@@ -56,7 +56,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 3 minuten, me
 
 Vraag daarna: "Welke regel past bij Fout 17?" (regel 9). Tweede vraag, uit D2.6 (elkaars code beoordelen): "Wat staat er in een opmerking waar de maker iets mee kan?" (waar, wat ik merkte en een voorstel). Vandaag schrijven ze zo'n opmerking over een app.
 
-Vroegen de exit-tickets van F1.2 om extra aandacht voor regel 5 en 9, gebruik dan bij moment 5 vooral Mand legen en Fout E-12.
+Vroegen de exit-tickets van F1.2 om extra aandacht voor regel 5 en 9, gebruik dan bij moment 5 vooral Mand legen.
 
 ## Uitleg in kleine stappen
 
@@ -75,7 +75,7 @@ Vroegen de exit-tickets van F1.2 om extra aandacht voor regel 5 en 9, gebruik da
 3. Slide 5, 3 minuten: laat eerst voorspellen hoeveel problemen het zijn. Vraag na elke klik "Wie had deze?" Bij de laatste: "Acht. Wie vond ze allemaal?" Niemand: één beoordelaar mist veel.
 4. Slide 6, 1 minuut: tweetallen kiezen twee van de acht die eerst moeten. De klas is het niet eens. Schrijf hun redenen op het bord ("komt vaak voor", "kost geld"); ze komen terug op slide 10.
 
-De acht problemen, met de regel: 1 Voeg toe geeft geen teken (1), 2 namen als M-3 (2), 3 reclamebalk (8), 4 hulp is een pdf (10), 5 Mand legen zonder vraag (3), 6 Fout E-12 en een leeg veld (9), 7 geen overzicht bij Betalen (6), 8 tweede tik betaalt nog eens (5). Regel 4 en 7 worden niet overtreden; zeg hardop dat een beoordeling ook zegt wat goed gaat.
+De acht problemen, met de regel: 1 Voeg toe geeft geen teken (1), 2 namen als M-3 (2), 3 reclamebalk (8), 4 hulp is een pdf (10), 5 Mand legen zonder vraag (3), 6 Fout E-12 en een leeg veld (9), 7 geen overzicht bij Betalen (6), 8 tweede tik betaalt nog eens (5). Geen van deze acht hoort bij regel 4 of 7; zeg hardop dat een beoordeling ook zegt wat goed gaat.
 
 **Slide 8, 1 minuut.** De klacht in drie delen uit F1.1 en de regels uit F1.2 komen nu samen in één beoordeling.
 
@@ -101,7 +101,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 13 | Ernst: Terug heet ook Vorige | 1 | 2 | Loop de drie vragen nog eens door |
 | 3 | 13 | Ernst: afspraak op een dag dat de praktijk dicht is | 3 | 2 | Herhaal de schaal met Mand legen |
 | 4 | 13 | Ernst: het rooster laadt acht seconden | 2 | 2 | Een lift die twee seconden wacht met sluiten |
-| 5 | 15 | Welke verbetering lost "Mand legen" op? | D (vragen of Ongedaan maken) | 3 | Fout E-12 wordt "Typ de tijd zo: 10:25" |
+| 5 | 15 | Welke verbetering lost "Mand legen" op? | D (vragen of Ongedaan maken) | 3 | "Een app verwijdert je account bij één tik. Welke verbetering?" (eerst het wachtwoord laten typen) |
 
 Wat een fout antwoord betekent:
 
@@ -115,13 +115,15 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 15 minuten.** Begin pas als moment 1 en 5 en minstens twee van moment 2 tot 4 goed gingen. Zo niet, doe dan eerst het eerste probleem van opdracht 2 samen en kort de tijd in tot 12 minuten. Er is geen computer nodig.
 
-De slide zegt het al: havo beoordeelt drie problemen, vwo vier, en iedereen maakt opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Het werkblad wordt ingeleverd en beoordeeld met de rubric.
+De slide zegt het al: havo beoordeelt drie problemen, vwo vier, en iedereen maakt opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Het werkblad wordt ingeleverd en beoordeeld met de rubric. Wie klaar is: vwo begint aan opdracht 5, havo maakt opdracht 6.
+
+De oplossingen van slide 14 en 15 tellen niet mee bij opdracht 3. Regels en cijfers die je hebt voorgedaan, mogen terugkomen: je beoordeelt de drie delen en de reden.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Welke problemen vind je? | samen (slide 4) | samen (slide 4) |
 | 2 | Beoordeel de problemen | drie in de les, afmaken tot vijf als huiswerk | vier in de les, alle drie de vragen bij de ernst |
-| 3 | Verbeter het ergste probleem | in de les | in de les |
+| 3 | Bedenk zelf een verbetering | in de les | in de les |
 | 4 | Controleer je werk met de rubric | in de les | in de les |
 | 5 | Kies met een beperkt budget (vwo) | overslaan | huiswerk |
 | 6 | Wat doet Pauzehap goed? (extra, met b en c) | extra | extra |
@@ -135,7 +137,7 @@ De rubric heeft vier criteria van 0 tot 3 punten, samen 12. Een voorstel voor he
 **Slide 17, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Pauzehap laat je twee keer betalen. Schrijf het in drie delen met de regel. (doel 1; regel 5)
-2. Het lettertype is op elk scherm een beetje anders. Welke ernst, en waarom? (doel 2; 1)
+2. Op elk scherm heeft het logo een iets andere kleur blauw. Welke ernst, en waarom? (doel 2; 1)
 3. Hulp is een pdf van 64 pagina's. Geef een verbetering. (doel 3)
 
 Na de les: vraag 1 goed … %. Vraag 2 cijfer 1 … %, hoog "omdat iedereen het ziet" … %. Vraag 3 lost het probleem op … %. Geeft een kwart of meer bij vraag 2 een hoog cijfer, bespreek de drie vragen dan opnieuw als je de werkbladen teruggeeft.
@@ -146,7 +148,7 @@ Na de les: vraag 1 goed … %. Vraag 2 cijfer 1 … %, hoog "omdat iedereen het 
 
 - **Havo:** minstens drie problemen met drie delen, regel, ernst en een korte reden, en één schets. Opdracht 2 afmaken tot vijf problemen is huiswerk.
 - **Vwo:** minstens vier problemen, met alle drie de vragen in elke reden. Opdracht 5 (huiswerk): drie problemen kiezen en de volgorde verdedigen met ernst en moeite. Dat is de aanloop naar kiezen bij het eindproject.
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** vwo begint aan opdracht 5, havo maakt opdracht 6.
 - **Meer steun nodig:** geef de ernstschaal met één voorbeeld per cijfer erbij.
 
 ## Misconcepties
