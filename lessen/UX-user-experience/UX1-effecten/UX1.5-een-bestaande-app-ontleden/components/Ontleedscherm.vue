@@ -45,7 +45,7 @@ const is = (i: number) => n.value >= i
         <span class="os-nr" :class="{ 'is-aan': is(1) }" style="left: 14px; top: 150px">1</span>
         <span class="os-nr" :class="{ 'is-aan': is(2) }" style="left: 210px; top: 300px">2</span>
         <span class="os-nr" :class="{ 'is-aan': is(3) }" style="right: 96px; top: 150px">3</span>
-        <span class="os-nr" :class="{ 'is-aan': is(4) }" style="right: 52px; top: 38px">4</span>
+        <span class="os-nr" :class="{ 'is-aan': is(4) }" style="right: 48px; top: 8px">4</span>
         <span class="os-nr" :class="{ 'is-aan': is(5) }" style="left: 112px; top: 64px">5</span>
         <span class="os-nr" :class="{ 'is-aan': is(6) }" style="right: 96px; top: 232px">6</span>
         <span class="os-nr" :class="{ 'is-aan': is(7) }" style="left: 40px; top: 4px">7</span>

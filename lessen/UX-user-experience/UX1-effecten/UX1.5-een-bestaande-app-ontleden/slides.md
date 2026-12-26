@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
 ---
 
-# Alles op een scherm is een keuze
+# Een bestaande app ontleden
 
-Een bestaande app ontleden
+Hoeveel besluiten zitten er in één scherm?
 
 <!--
 Les UX1.5. Vorige les: misleidend ontwerp herkennen (UX1.4). Dit is de laatste les van UX1 voor havo; het thema gaat daarna over zelf ontwerpen (UX2). Vwo doet later nog UX1.6.
@@ -21,8 +21,6 @@ clicks: 1
 ---
 
 # "Nog 1 kamer!" klopt niet. Welke soort is dit?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Druk', 'Moeite', 'Verstopt', 'Eerlijk']" :goed="0" />
 
@@ -36,7 +34,7 @@ Brug: "Vorige les zochten we ontwerp dat tegen je werkt. Vandaag gaan we alle on
 
 ---
 
-# Hoeveel ontwerpkeuzes tel je hier?
+# Hoeveel ontwerpkeuzes tel je? Schrijf een getal
 
 <Ontleedscherm :zonder="true" />
 
@@ -50,7 +48,7 @@ Dan houdt iedereen het bordje tegelijk omhoog. Ik turf op het bord en zeg niet w
 clicks: 8
 ---
 
-# Dit zijn er acht, en twee zie je niet
+# Welke keuzes had jij gemist?
 
 <Ontleedscherm />
 
@@ -77,9 +75,7 @@ Verbind met UX1.4: bij misleidend ontwerp zat er een reden achter. Dat geldt voo
 clicks: 1
 ---
 
-# Er staat geen klok. Is dat een ontwerpkeuze?
-
-Schrijf de letter op je wisbordje.
+# Een betaalapp vraagt nooit "Weet je het zeker?". Ontwerpkeuze?
 
 <Keuze :opties="['Nee, wat er niet staat, is geen keuze', 'Ja, ook weglaten is een keuze', 'Alleen als de ontwerper het wist', 'Alleen bij een betaalde app']" :goed="1" />
 
@@ -119,8 +115,8 @@ clicks: 3
 <Stagger :at="1">
 
 - Zes keuzes aanwijzen, ook de weggelaten
-- Ontleden: keuze, effect, voor wie
-- Beschrijven wat je zou tellen
+- Een keuze ontleden in drie delen
+- Zeggen hoe je een verwachting controleert
 
 </Stagger>
 
@@ -153,16 +149,14 @@ Ik zeg erbij: ik zeg 'verwacht', want ik heb het niet gemeten. Dat komt in stap 
 clicks: 1
 ---
 
-# De video start vanzelf. Welk effect?
-
-Schrijf de letter op je wisbordje.
+# Na elke video moet je op Volgende tikken. Welk effect?
 
 <Keuze :opties="['Denken', 'Voelen', 'Doen', 'Geen effect']" :goed="2" />
 
 <!--
 CONTROLE 2 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Goed: C (doen).
 Wie A kiest, kijkt naar wat je ziet in plaats van wat je moet doen. Wie B kiest, vergeet dat het gevoel pas daarna komt: de keuze zelf verandert wat je moet doen. Wie D kiest, vindt het ongevaarlijk: dan ga ik terug naar de keten, klik 2.
-Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld met doen: een knop "Volgende" in plaats van vanzelf doorgaan.
+Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld met doen: een webwinkel die je betaalgegevens al heeft ingevuld.
 -->
 
 ---
@@ -170,8 +164,6 @@ clicks: 1
 ---
 
 # Er staat nergens een klok. Welk effect komt het eerst?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Denken', 'Doen', 'Voelen', 'Geen effect']" :goed="0" />
 
@@ -208,16 +200,14 @@ Ik zeg erbij: het effect kan bij jou anders zijn dan bij je buur. Een verwacht e
 clicks: 1
 ---
 
-# "De teller maakt dat mensen langer kijken." Wat is beter?
-
-Schrijf de letter op je wisbordje.
+# "De grote deelknop maakt dat mensen meer delen." Wat is beter?
 
 <Keuze :opties="['Laten staan, het is logisch', 'Schrijven: “Ik verwacht dat ...” en noemen wat je zou tellen', 'Er “bewezen” voor zetten', 'Weghalen, je weet het niet']" :goed="1" />
 
 <!--
 CONTROLE 4 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Goed: B.
 Wie A kiest, vergeet dat logisch geen bewijs is. Wie C kiest, zet een stempel zonder meting. Wie D kiest, laat een bruikbare gok vallen: een verwachting mag, als je het zo noemt.
-Tweede vraag, ook op het wisbordje: "Je verwacht dat mensen langer kijken. Is 'wat mensen ervan vinden' dan een goed meetteken, ja of nee?" Goed: nee, bij een verwachting over doen tel je wat mensen doen. Bij een verwachting over voelen mag je het wel vragen en de antwoorden tellen.
+Tweede vraag, ook op het wisbordje: "Je verwacht dat mensen meer delen. Is 'wat mensen ervan vinden' dan een goed meetteken, ja of nee?" Goed: nee, bij een verwachting over doen tel je wat mensen doen. Bij een verwachting over voelen mag je het wel vragen en de antwoorden tellen.
 Heeft minder dan 80% het goed, dan klik ik slide 12, klik 2 en 4 nog eens door en zegt de klas de zin "ik verwacht" hardop.
 -->
 
@@ -225,7 +215,7 @@ Heeft minder dan 80% het goed, dan klik ik slide 12, klik 2 en 4 nog eens door e
 clicks: 3
 ---
 
-# Samen: het rode bolletje bij het belletje
+# Samen: ontleed het rode bolletje bij het belletje
 
 <Keten :rijen="[
   { naam: 'Keuze', tekst: 'Een rood bolletje met een 3 bij het belletje.' },
@@ -234,7 +224,7 @@ clicks: 3
 ]" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:31). Eerst zonder klikken: in tweetallen 2 minuten de drie delen op papier of op het wisbordje (werkblad opdracht 1a). Daarna klik ik per deel.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:31). Eerst zonder klikken: in tweetallen 2 minuten de drie delen op papier of op het wisbordje. Daarna klik ik per deel.
 Bij klik 2 zijn er twee goede antwoorden: doen (je tikt erop) en voelen (nieuwsgierigheid, onrust). Ik accepteer beide als de leerling een "omdat, daardoor" kan zeggen. Ik noem 'doen' hier het sterkste, want het bolletje vraagt om een tik.
 Controle 5 op het wisbordje: soort effect (doen of voelen). Schrijft iemand "denken", dan vraag ik wat de leerling hierdoor weet. Beide kanten zijn goed als er een reden bij staat.
 Heeft minder dan 80% het goed, dan laat ik stap 1 nog eens op het bord zien, met de zin "omdat, daardoor".
@@ -244,22 +234,17 @@ Heeft minder dan 80% het goed, dan laat ik stap 1 nog eens op het bord zien, met
 
 # Ontleed nu zelf het scherm van Stapjes
 
-- Havo: opdracht 1 en 2
-- Vwo: opdracht 1 tot en met 3
-- De eerste twee minuten geen hulp
-- Vast? Eerst je buur, dan ik
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 4. Ik kijk mee.
-
-</div>
+- Havo: 1 en 2. Vwo: 1, 2, 3
+- 1a samen, dan 1b alleen
+- Vast? Hint, buur. Klaar? 4
+- Thuis havo: rest 1. Vwo: 1, 3
 
 <Timer :minuten="14" />
 
 <!--
 ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2 tot en met 5 goed gingen. Gingen ze niet goed, doe dan opdracht 1, deel 1 klassikaal.
-Ik zeg de zes punten: wat (de route; steeds keuze, effect, voor wie), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4).
+Ik deel nu het werkblad uit. Opdracht 1a doen ze met hun buur, daarna 1b alleen.
+Ik zeg de zes punten: wat (de route; steeds keuze, effect, voor wie), hoe (1a met je buur, 1b de eerste twee minuten alleen), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4).
 Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1, deel 1. Ik loop eerst langs de leerlingen die bij een controle twijfelden. Ik zeg: "Gebruik de vorm omdat, daardoor." en ik vraag "Hoe controleer je dat het effect bij de keuze past?"
 De rest van opdracht 1 en opdracht 4 zijn huiswerk. Geen computer nodig.
 -->
@@ -269,12 +254,12 @@ De rest van opdracht 1 en opdracht 4 zijn huiswerk. Geen computer nodig.
 # Wat neem je mee uit deze les?
 
 1. Stapjes toont een reeks van 12 dagen. Ontleed dit.
-2. Noem een keuze die op het scherm ontbreekt
-3. Hoe controleer je je verwachting?
+2. Wat ontbreekt op Stapjes en staat niet op je blad?
+3. Je verwacht meer wandelen door de reeks. Hoe controleer je dat?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 (doel 2) keuze: de reeks met een vlam. Effect: voelen (je wilt de reeks niet kwijt) en doen (je gaat nog even lopen). Voor wie: de app, jij als je hierdoor echt vaker loopt. 2 (doel 1) bijvoorbeeld: een rustdag, een einde van de dag, een knop om de reeks te pauzeren. 3 (doel 3) tel hoeveel dagen mensen lopen met en zonder reeks.
+Antwoorden: 1 (doel 2) keuze: de reeks met een vlam. Effect: voelen (je wilt de reeks niet kwijt) en doen (je gaat nog even lopen). Voor wie: de app, jij als je hierdoor echt vaker loopt. 2 (doel 1) bijvoorbeeld: een einde van de dag, een knop om de reeks te pauzeren, uitleg bij de ranglijst. 3 (doel 3) tel hoeveel dagen mensen lopen met en zonder reeks.
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik UX2.1 met één minuut waarin de klas een verwachting omzet in "ik verwacht dat … en ik tel …".
 -->
 
