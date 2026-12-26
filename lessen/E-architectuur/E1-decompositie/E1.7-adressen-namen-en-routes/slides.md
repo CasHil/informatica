@@ -7,7 +7,7 @@ info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
 
-# Adres, naam en route
+# Adressen, namen en routes op internet
 
 Hoe vindt een pakketje zijn weg?
 
@@ -23,7 +23,7 @@ clicks: 1
 
 # Wat moest buiten op elk pakketje staan?
 
-In het pakketjesspel van vorige les. Schrijf de letter op je wisbordje.
+Denk aan het pakketjesspel van vorige les.
 
 <Keuze :opties="['Alleen de boodschap', 'De hele route die het neemt', 'Voor wie, van wie en welk stuk', 'Hoe snel het moet aankomen']" :goed="2" />
 
@@ -43,7 +43,7 @@ clicks: 1
 
 # Sam wil example.com bereiken
 
-Zeven van jullie spelen mee.
+Zeven spelen mee. Kijk je? Schrijf op wie de hele route kent.
 
 <!--
 ONTDEKKEN (0:04 tot 0:12). Rollenspel met de zeven rolkaarten: Sam, DNS, R1, R2, R3, R4 en de server.
@@ -61,7 +61,7 @@ layout: statement
 build: words
 ---
 
-# Een naam is geen adres. Niemand kent <Marker>de route</Marker>
+# Een naam is geen adres. Niemand kent <Marker>de hele route</Marker>
 
 <!--
 ONTDEKKEN (0:12). De ontdekking in twee zinnen, uit de monden van de klas. Nu krijgen de twee dingen een naam:
@@ -76,9 +76,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: wat IPv4 is en waarom IPv6
-- Omzetten: een naam in een adres, met DNS
-- Volgen: een pakketje langs de routers
+- Uitleggen wat IPv4 is en waarom IPv6
+- Met DNS een naam omzetten in een adres
+- Een pakketje volgen langs de routers
 
 </Stagger>
 
@@ -137,9 +137,9 @@ Daarna vraag ik de klas: "Hoeveel mensen zijn er op aarde?" (ruim 8 miljard). En
 
 # Er zijn te weinig adressen. Daarom bestaat IPv6
 
-<div style="font-family: var(--f-mono); font-size: 52px; font-weight: 700; color: var(--c-forest); margin-top: 40px">2001:db8::1a2b:3c4d</div>
+## `2001:db8::1a2b:3c4d`
 
-<div style="font-size: 32px; margin-top: 28px">Ongeveer 3,4 × 10³⁸ adressen: een 34 met 37 nullen.</div>
+Ongeveer 3,4 × 10³⁸ adressen: een 34 met 37 nullen.
 
 <!--
 UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: een langer adres lost het tekort op.
@@ -182,7 +182,7 @@ Nog niet: dat er duizenden DNS-servers zijn en dat antwoorden worden onthouden. 
 clicks: 1
 ---
 
-# Welk adres geeft DNS voor school.example.nl?
+# Welk adres heeft school.example.nl?
 
 | naam | adres |
 | --- | --- |
@@ -260,7 +260,7 @@ clicks: 1
 
 # Samen: volg het pakketje op je werkblad
 
-Opdracht 1c. Het antwoord gaat van D naar 198.51.100.25. Hoeveel routers?
+Opdracht 1c. Het antwoord gaat terug van D naar 198.51.100.25. Hoeveel routers?
 
 <Keuze :opties="['2', '3', '4', '5']" :goed="1" />
 
@@ -282,11 +282,7 @@ Heeft minder dan 80% het goed, dan doen we 1c klassikaal op het bord. Pas daarna
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 1d of 6.
-
-</div>
+Klaar? Opdracht 1d. Thuis havo en vwo: opdracht 6.
 
 <Timer :minuten="8" />
 

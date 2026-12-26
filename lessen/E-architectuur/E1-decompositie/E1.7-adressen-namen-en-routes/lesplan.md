@@ -1,6 +1,6 @@
 # Lesplan E1.7: Adressen, namen en routes op internet
 
-Sam wil een bericht sturen naar example.com, maar de eerste router kent alleen getallen. Zeven leerlingen spelen het na en het loopt meteen vast, tot iemand de telefoongids erbij haalt: DNS. En wie kende eigenlijk de hele route? Niemand. De leerlingen herkennen daarna een IP-adres, zoeken een adres op bij een naam en volgen een pakketje van router naar router, ook als er een uitvalt.
+Sam wil een bericht sturen naar example.com, maar de eerste router kent alleen getallen. Zeven leerlingen spelen het na en het loopt meteen vast, tot iemand het telefoonboek erbij haalt: DNS. En wie kende eigenlijk de hele route? Niemand. De leerlingen herkennen daarna een IP-adres, zoeken een adres op bij een naam en volgen een pakketje van router naar router, ook als er een uitvalt.
 
 | | |
 | --- | --- |
@@ -157,7 +157,7 @@ De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 3 en 5. De 
 | 5 | IPv6 narekenen, DNS in stappen | extra | in de les |
 | 6 | Python: `geldig_ipv4` voorspellen en aanpassen | huiswerk | huiswerk |
 
-Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Opdracht 6 kost thuis 15 tot 20 minuten met een computer.
+Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Opdracht 6 kost thuis 15 tot 20 minuten met een computer. Wie thuis geen computer heeft, maakt hem op een schoolcomputer.
 
 ## Afsluiting (exit-ticket)
 

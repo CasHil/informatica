@@ -81,7 +81,7 @@ def geldig_ipv4(adres):
 
 **c.** (T2) Uitvoer voor de vijf adressen: `True`, `False`, `False`, `False`, `False`. Uitgevoerd met Python 3.15; de uitvoer is hetzelfde vanaf 3.11.
 
-Deze functie keurt ook "01.2.3.4" goed (een voorloopnul). Voor deze opdracht is dat goed genoeg.
+**d.** (I) Bijvoorbeeld "01.2.3.4" of "000.0.0.1": een getal met een nul vooraan. De functie hierboven zegt `True`, want `int("01")` is 1. Veel mensen schrijven zo geen adres. Elk ander voorbeeld dat de leerling met de eigen functie laat zien, telt ook.
 
 ## Exit-ticket
 
