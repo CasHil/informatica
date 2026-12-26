@@ -49,7 +49,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 7 of 9: 5 minuten
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Ophaalvraag uit D1.13 en D1.15: wat is `scores` in `scores.append(12)`? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 4 minuten.** Ophaalvraag uit D1.13 (lijsten) en D1.15 (tekst): wat is `scores` in `scores.append(12)`? Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: B (het ding waar de methode mee werkt).
 - A: ziet niet welk deel de methode is.
@@ -87,28 +87,11 @@ Zeg er eerlijk bij dat Python dit niet afdwingt: `noor.saldo = -30` kun je gewoo
 
 **Slide 7, 5 minuten.** De klasse `Rekening` met `__init__` en twee objecten. Vraag steeds: "Aan welke kaart hangt `self`?" Laat de klas voor klik 7 de tweede kaart voorspellen.
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "class: Python onthoudt de mal Rekening. Er is nog geen enkele rekening. Een mal is geen kaart." |
-| 2 | 6 | "Rekening met haakjes: Python maakt eerst een nieuwe, lege kaart." |
-| 3 | 2 | "Python roept zelf `__init__` aan. `self` hangt aan de nieuwe kaart. Ik geef twee waarden en er zijn drie parameters: `self` vult Python zelf in." |
-| 4 | 3 | "`self.eigenaar`: op de kaart van self komt het attribuut eigenaar." |
-| 5 | 4 | "Hetzelfde voor saldo. De kaart heeft nu twee attributen." |
-| 6 | 6 | "`__init__` is klaar. `self` en de parameters verdwijnen; de kaart blijft en krijgt het naamkaartje sam." |
-| 7 | 7 | "Dezelfde mal, een tweede kaart: eigen eigenaar, eigen saldo." |
-| 8 | 8 | "Een attribuut lees je met object, punt, naam. Net als `scores.append`, maar zonder haakjes: het is een gegeven, geen actie." |
+De zinnen per klik staan in de notities.
 
 **Slide 9, 5 minuten.** Dezelfde klasse met de methode `storten`. Vraag steeds: "Wie staat er voor de punt?"
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "De mal van net, met een functie erbij: `storten`. Een functie in een klasse heet een methode." |
-| 2 | 9 | "Een nieuwe kaart, `__init__` vult hem, naamkaartje sam." |
-| 3 | 10 | "En een tweede kaart: noor." |
-| 4 | 6 | "`sam.storten(30)`. Wie staat er voor de punt? Sam. Aan die kaart hangt het kaartje self, en `bedrag` krijgt 30." |
-| 5 | 7 | "`self.saldo` is het saldo op de kaart van self: 100 plus 30 is 130. De kaart van Noor blijft zoals hij was." |
-| 6 | 11 | "De methode is klaar. Het kaartje self verdwijnt; de kaart houdt de nieuwe waarde." |
-| 7 | 12 | "Eén mal, twee kaarten, elk met eigen waarden: 130 en 20." |
+De zinnen per klik staan in de notities.
 
 Weet de klas niet meer aan welke kaart `self` hangt, zet de klik dan terug en laat een leerling het kaartje aanwijzen. Vraag na klik 7: "Aan welke kaart hangt self bij `noor.storten(5)`?"
 
@@ -125,7 +108,7 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Welke regel maakt een rekening voor Yara met saldo 50? | A (`yara = Rekening("Yara", 50)`) | 1 | Slide 7, klik 2 tot en met 6 nog eens; laat iedereen de regel voor Daan met saldo 0 schrijven |
+| 1 | 8 | Wat komt achter `yara =` voor saldo 50? | A (`Rekening("Yara", 50)`) | 1 | Slide 7, klik 2 tot en met 6 nog eens; laat iedereen de regel voor Daan met saldo 0 schrijven |
 | 1b | 8 | Is `sam` de klasse? (ja of nee) | Nee, `sam` is een object; de klasse is `Rekening` | 1 | Slide 7, klik 1 en 2: de mal en de kaart apart |
 | 2 | 10 | Python voert `noor.storten(10)` uit. Wat is `self`? | C (het object van noor) | 1 | Slide 9, klik 4 en 5; laat een leerling met een geel plakbriefje "self" naar de goede kaart lopen |
 | 2b | 10 | Is `len(lijst)` een methode? (ja of nee) | Nee, er staat geen object voor de punt en er is geen `self` | 1 | Slide 9, klik 4: een methode heeft een object voor de punt |
@@ -147,7 +130,7 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 2. Hoe: alleen, op papier; de eerste twee minuten zonder hulp.
 3. Hoe lang: acht minuten, met de timer.
 4. Hulp: eerst je buur, dan jij.
-5. Het werk: jij kijkt mee. Opdracht 4 en verder is huiswerk.
+5. Het werk: jij kijkt mee. Huiswerk: basisroute 3c en 4, verdiepingsroute 4 en 6.
 6. Klaar: opdracht 7.
 
 Wijs de basisroute aan wie twijfelde bij moment 1 of 4; de rest kiest zelf.
@@ -162,7 +145,7 @@ Wijs de basisroute aan wie twijfelde bij moment 1 of 4; de rest kiest zelf.
 | 6 | synthese | Een thermostaat ontwerpen (computer) | extra | huiswerk |
 | 7 | synthese | Een geschiedenis bijhouden in een lijst | extra | extra |
 
-Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 40 minuten. Wat je vaak ziet: bij opdracht 2 het saldo van de verkeerde kaart veranderen, bij 3a niet zien dat `saldo` zonder `self.` een gewone lokale naam is, en bij 5 een van beide kaarten vergeten. Vraag dan: "Welke kaart is self? Teken hem."
+Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 40 minuten. Wie thuis geen computer heeft, werkt opdracht 4 en 6 op papier uit en test ze later op school. Wat je vaak ziet: bij opdracht 2 het saldo van de verkeerde kaart veranderen, bij 3a niet zien dat `saldo` zonder `self.` een gewone lokale naam is, en bij 5 een van beide kaarten vergeten. Vraag dan: "Welke kaart is self? Teken hem."
 
 ## Afsluiting (exit-ticket)
 
@@ -200,8 +183,8 @@ Is minder dan 80% goed bij vraag 1 of 2, begin de volgende les dan met één ext
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, gele plakbriefjes.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3, niet eerder. Tot slide 5 doen ze alleen Ontdekken.
+- Per leerling een wisbordje, een stift en een briefje; enkele gele plakbriefjes.
 - Drie kaarten met een naam en een saldo (Sam 100, Noor 20, Daan 0) en een stift, voor het spel op slide 3.
 - Computers met Python, bijvoorbeeld met Thonny, voor opdracht 4, 6 en 7. De rest is op papier.
 - De foutmeldingen in opdracht 3 zijn die van Python 3.11 en nieuwer. Tot en met 3.10 staat bij de eerste `local variable 'saldo' referenced before assignment`; tot en met 3.9 staat bij de tweede `Rekening.` er niet voor.

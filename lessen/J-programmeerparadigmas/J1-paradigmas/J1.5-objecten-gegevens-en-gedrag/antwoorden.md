@@ -141,7 +141,9 @@ class Rekening:
         return True
 ```
 
-Bij het programma van opdracht 2 is de geschiedenis van `noor`: `[('storten', 15), ('opnemen', 35)]`. De mislukte opname van 30 staat er niet in.
+**a.** Bij het programma van opdracht 2 is de geschiedenis van `noor`: `[('storten', 15), ('opnemen', 35)]`. De mislukte opname van 30 staat er niet in.
+
+**b.** (I) Ja: stort een negatief bedrag. Bij saldo 20 maakt `noor.storten(-50)` er -30 van. Herstel: zet de regels van `storten` in `if bedrag > 0:`. Weiger ook in `opnemen` een bedrag onder nul, met `return False`. Anders wordt het saldo door "opnemen" hoger.
 
 ## Exit-ticket (slide 16)
 

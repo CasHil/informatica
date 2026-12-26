@@ -2,7 +2,25 @@
 
 Naam: ............................................  Klas: ..............
 
-In dit werkblad werk je met de klasse `Rekening`: een rekening met een eigenaar en een saldo.
+**Dit leer je.** Je leert een nieuwe manier om gegevens in een programma te bewaren.
+
+## Ontdekken: wie mag aan de kaart komen?
+
+Noor heeft een kaart met saldo 20.
+
+**a.** In ronde 1 pakte de docent de kaart af en schreef -30 op. Noem twee dingen die zo mis kunnen gaan bij een echte bank.
+
+**b.** In ronde 2 mocht de docent alleen iets tegen Noor roepen, en besliste Noor zelf. Vul in wat er op haar kaart staat.
+
+| bericht | mag het? | saldo daarna |
+| --- | --- | --- |
+| Noor, stort 30 | | |
+| Noor, neem 80 op | | |
+| Noor, neem 15 op | | |
+
+**c.** Wie weet in ronde 2 het saldo van Noor, en wie beslist of een opname mag?
+
+In de rest van dit werkblad werk je met de klasse `Rekening`: een rekening met een eigenaar en een saldo.
 
 ```python
 class Rekening:
@@ -22,25 +40,9 @@ class Rekening:
 
 > **Klasse en object.** Een **klasse** is de mal, een **object** is één ding dat met de mal is gemaakt, zoals `sam = Rekening("Sam", 100)`. `__init__` vult een nieuw object met zijn gegevens. In een methode is `self` het object dat voor de punt staat: bij `sam.storten(30)` is `self` het object `sam`.
 
-## Ontdekken: wie mag aan de kaart komen?
-
-Noor heeft een kaart met saldo 20.
-
-**a.** In ronde 1 pakte de docent de kaart af en schreef -30 op. Noem twee dingen die zo mis kunnen gaan bij een echte bank.
-
-**b.** In ronde 2 mocht de docent alleen iets tegen Noor roepen, en besliste Noor zelf. Vul in wat er op haar kaart staat.
-
-| bericht | mag het? | saldo daarna |
-| --- | --- | --- |
-| Noor, stort 30 | | |
-| Noor, neem 80 op | | |
-| Noor, neem 15 op | | |
-
-**c.** Wie weet in ronde 2 het saldo van Noor, en wie beslist of een opname mag?
-
 ## Opdracht 1: voorspel, pas aan en schrijf de klasse Boek
 
-**a.** Voorspel wat dit programma print, met de klasse `Rekening` van het begin.
+**a.** Voorspel wat dit programma print, met de klasse `Rekening` hierboven.
 
 ```python
 noor = Rekening("Noor", 20)
@@ -82,7 +84,7 @@ Antwoord: ........
 
 ## Opdracht 2: volg twee rekeningen
 
-Gebruik de klasse `Rekening` van het begin. Teken zo nodig twee kaarten naast elkaar.
+Gebruik de klasse `Rekening` van vóór opdracht 1. Teken zo nodig twee kaarten naast elkaar.
 
 ```python
 sam = Rekening("Sam", 100)
@@ -155,7 +157,7 @@ Het programma lijkt te werken. Een rekening heeft saldo 20. Bij welk bedrag gaat
 
 ## Opdracht 4: typ en test de klasse Rekening
 
-Voor deze opdracht heb je een computer nodig. Typ de klasse `Rekening` van het begin in je editor. Schrijf eerst op wat je verwacht bij deze test, en vergelijk het dan met de uitvoer:
+Voor deze opdracht heb je een computer nodig. Typ de klasse `Rekening` van vóór opdracht 1 in je editor. Schrijf eerst op wat je verwacht bij deze test, en vergelijk het dan met de uitvoer:
 
 ```python
 sam = Rekening("Sam", 100)
@@ -193,10 +195,31 @@ Ontwerp de klasse `Thermostaat`. De thermostaat heeft een `instelling` (de gewen
 
 ## Opdracht 7: houd een geschiedenis bij (extra)
 
-Geef elke `Rekening` een lijst `geschiedenis`. In `__init__` begint die leeg (`[]`). Bij elke gelukte storting of opname komt er een tupel achteraan, bijvoorbeeld `("storten", 30)`. Wat staat er na het programma van opdracht 2 in de geschiedenis van `noor`?
+Geef elke `Rekening` een lijst `geschiedenis`. In `__init__` begint die leeg (`[]`). Bij elke gelukte storting of opname komt er een tupel achteraan, bijvoorbeeld `("storten", 30)`. 
+**a.** Pas de klasse aan. Wat staat er na het programma van opdracht 2 in de geschiedenis van `noor`?
+
+**b.** Kun je met alleen `storten` en `opnemen` het saldo van `noor` toch onder nul krijgen? Schrijf de aanroep op en herstel de klasse.
 
 ## Controleer jezelf
 
 - Kan ik bij een aanroep zeggen welk object `self` is?
 - Kan ik uitleggen wat `__init__` doet op het moment dat een object wordt gemaakt?
 - Kan ik twee kenmerken van objectgeoriënteerd programmeren noemen en in code laten zien?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat is het saldo na `storten(5)`? Schrijf dat eerst op.
+- **Opdracht 1, hint 2.** Bij c en d: kijk hoe `__init__` en `opnemen` van `Rekening` zijn geschreven.
+- **Opdracht 2, hint 1.** Kijk per regel eerst wie er voor de punt staat.
+- **Opdracht 2, hint 2.** `sam.storten(50)` verandert alleen Sam: 100 + 50. Noor houdt 20.
+- **Opdracht 3, hint 1.** Waar staat het saldo van een object: in een los vakje of op de kaart?
+- **Opdracht 3, hint 2.** Bij c: probeer een bedrag dat precies even groot is als het saldo.
+- **Opdracht 4, hint 1.** Teken een kaart van Sam en streep na elke aanroep het saldo door.
+- **Opdracht 5, hint 1.** Van welke kaart gaat geld af, en op welke komt het erbij?
+- **Opdracht 5, hint 2.** Begin met `if self.opnemen(bedrag):`.
+- **Opdracht 6, hint 1.** Kijk naar `__init__` van `Rekening`. Welke waarde krijgt `instelling` meteen?
+- **Opdracht 6, hint 2.** `warmer` kijkt eerst: is `self.instelling` kleiner dan 25?
+- **Opdracht 7, hint 1.** Op welke regel is een storting of opname zeker gelukt?
+- **Opdracht 7, hint 2.** Bij b: wat gebeurt er met een bedrag dat kleiner is dan 0?

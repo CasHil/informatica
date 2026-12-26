@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J1 Al
 layout: cover
 ---
 
-# Gegevens en gedrag samen
+# Objectgeoriënteerd programmeren
 
-Objectgeoriënteerd programmeren
+Wie beslist wat er met je geld gebeurt?
 
 <!--
 Les J1.5. Vorige les: J1.4 Recursie in plaats van lussen. Volgende les: J1.6 Overerving en polymorfie: klassen uitbreiden.
@@ -35,7 +35,6 @@ Tweede ophaalvraag mondeling, uit B3.1: "Een garagedeur heeft één knop. Wat is
 
 ---
 layout: statement
-build: lines
 ---
 
 # Wie mag aan jouw kaart komen?
@@ -86,9 +85,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: attributen en self bij twee objecten
-- Schrijven: een methode die zijn saldo controleert
-- Benoemen: twee kenmerken van objecten
+- Voorspellen wat er met twee objecten gebeurt
+- Zelf een controle in een object schrijven
+- Twee kenmerken van zo'n programma noemen
 
 </Stagger>
 
@@ -130,7 +129,8 @@ const stappen = [
 
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:18). Eén nieuw idee: een klasse is de mal, een object is een kaart die met de mal is gemaakt, en __init__ vult de nieuwe kaart.
-Ik speel de computer. Bij elke klik hoort één denkstap, en de zinnen staan in het lesplan. Ik loop de code regel voor regel na en zeg de waarden van de attributen hardop. Vaste vraag: "Aan welke kaart hangt self?"
+Ik speel de computer. Bij elke klik hoort één denkstap: ik lees de zin onder de code hardop voor. Ik loop de code regel voor regel na en zeg de waarden van de attributen hardop. Vaste vraag: "Aan welke kaart hangt self?"
+Bij klik 1 zeg ik erbij: "Een mal is geen kaart." Bij klik 8: "Net als scores.append, maar zonder haakjes: het is een gegeven, geen actie."
 Klik 3: ik geef twee waarden mee en er zijn drie parameters. self vult Python zelf in.
 Vóór klik 7 vraag ik: "Wat komt er nu bij?" De klas voorspelt eerst, dan klik ik. De klas let op de kaart waar self aan hangt; een leerling verklaart waarom de tweede kaart eigen waarden heeft.
 Woorden: de kaart is een object, een regel op de kaart een attribuut. De mal is de klasse.
@@ -142,14 +142,14 @@ clicks: 1
 
 <script setup>
 const opties = [
-  '<code>yara = Rekening("Yara", 50)</code>',
-  '<code>yara = Rekening(self, "Yara", 50)</code>',
-  '<code>yara = __init__("Yara", 50)</code>',
-  '<code>yara = {"eigenaar": "Yara", "saldo": 50}</code>',
+  '<code>Rekening("Yara", 50)</code>',
+  '<code>Rekening(self, "Yara", 50)</code>',
+  '<code>__init__("Yara", 50)</code>',
+  '<code>{"eigenaar": "Yara", "saldo": 50}</code>',
 ]
 </script>
 
-# Welke regel maakt een rekening voor Yara met saldo 50?
+# Wat komt achter `yara =` voor saldo 50?
 
 <Keuze :opties="opties" :goed="0" />
 
@@ -195,6 +195,7 @@ const stappenB = [
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:20 tot 0:25). Eén nieuw idee: bij een aanroep van een methode wordt het object voor de punt self.
+Ik lees bij elke klik de zin onder de code hardop voor. Weet de klas niet meer aan welke kaart self hangt, dan zet ik de klik terug en laat ik een leerling het kaartje aanwijzen.
 Vaste vraag bij elke aanroep: "Wie staat er voor de punt?" De klas let op het kaartje self; een leerling verklaart waarom de kaart van noor niet verandert.
 Klik 4: de haakjes bevatten één getal, en toch heeft storten twee parameters. De eerste, self, krijgt het object voor de punt.
 Na klik 7: "Ik typ nu noor.storten(5). Aan welke kaart hangt self dan?" Aan die van noor. "En storten(noor, 5)?" Een NameError: de naam storten bestaat alleen in de klasse.
@@ -258,7 +259,7 @@ const stappenC = [
 
 <!--
 UITLEG stap 3 en VOORDOEN (0:27 tot 0:30). Eén nieuw idee: een methode kijkt naar de gegevens van self en beslist. Zo bewaakt het object zijn eigen gegevens.
-Eerst vraag ik hardop: "Wat print regel 13? En regel 14?" De klas voorspelt. De klas let op wat self.saldo is bij de vergelijking; een leerling verklaart waarom de weigering niets verandert. Dan klik ik, en de zinnen staan in het lesplan.
+Eerst vraag ik hardop: "Wat print regel 13? En regel 14?" De klas voorspelt. De klas let op wat self.saldo is bij de vergelijking; een leerling verklaart waarom de weigering niets verandert. Dan klik ik en lees ik de zin onder de code hardop voor.
 Klik 5: de kaart verandert niet bij een weigering. Dat is wat het programma van het spel ook zag.
 Klik 7 en 8: dezelfde methode, nu geslaagd. Ik zeg erbij: het programma buiten de klasse hoeft de regel niet te kennen.
 Return False of True is hier de manier waarop het object het resultaat meldt.
@@ -376,22 +377,20 @@ Heeft minder dan 80% het goed, maak dan 1d samen af op het bord en kort het zelf
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Opdracht 4 en verder is huiswerk. Klaar? Opdracht 7. Ik kijk mee.
-
-</div>
+Thuis basisroute: 3c en 4. Verdiepingsroute: 4 en 6. Klaar? Opdracht 7.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:47). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 4 en verder is huiswerk) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk is voor de basisroute 3c en 4, voor de verdiepingsroute 4 en 6) en klaar (opdracht 7).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Bijna alles is op papier: de computer opstarten kost al twee minuten.
 Basisroute: opdracht 2 (4 minuten) en 3a en 3b (4 minuten). Verdiepingsroute: 3c (3 minuten) en 5 op papier (5 minuten). Wat niet af is, wordt huiswerk.
 Vaste vraag aan wie vastloopt: "Welke kaart is self? Teken hem." Vraag over de aanpak: "Hoe controleer je dat je tabel klopt?"
 -->
 
+---
+class: code-compact
 ---
 
 # Laat zien wat je meeneemt
@@ -405,7 +404,7 @@ class Lamp:
         self.helderheid = self.helderheid + 1
 ```
 
-1. `a` en `b` zijn twee lampen; `a.helderder()`. Wat zijn `a.helderheid` en `b.helderheid`?
+1. Na `a.helderder()`: hoe helder zijn lamp `a` en `b`?
 2. Schrijf de methode `dimmen`: de helderheid gaat 1 omlaag, nooit onder 0.
 3. Noem twee kenmerken van objectgeoriënteerd programmeren.
 4. Wat snap je nog niet?
