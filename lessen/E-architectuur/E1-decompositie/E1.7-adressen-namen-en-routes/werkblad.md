@@ -10,7 +10,7 @@ De adressen op dit blad zijn voorbeeldadressen. Ze horen bij geen echte computer
 
 Er zijn vier routers: A, B, C en D. Noor zit met haar laptop (198.51.100.25) achter router A.
 
-> **Zo werkt een router.** Een router leest in de regel Aan alleen het begin van het adres: de eerste drie getallen. Hij zoekt dat begin op in zijn tabel en geeft het pakketje door aan wie daar staat. Staat er "bezorgen", dan is het pakketje bij zijn doel en levert de router het af.
+> **Zo werkt een router.** Een router leest in de regel Aan alleen het begin van het adres: de eerste drie getallen. Hij zoekt dat begin op in zijn tabel en geeft het pakketje door aan wie daar staat. Staat er "bezorgen", dan is het pakketje bij zijn doel en levert de router het af. In het echt kan het begin korter of langer zijn.
 
 | Tabel van A | | Tabel van B | |
 | --- | --- | --- | --- |
@@ -41,6 +41,10 @@ Route: ............................................  Aantal routers: ........
 **d. (extra)** Router C valt uit. A heeft daarom een reserveregel: voor 203.0.113 geeft hij het pakketje aan B. Langs welke routers gaat een pakketje van Noor naar 203.0.113.9 nu?
 
 Route: ............................................
+
+**e. (extra)** Alle routers werken weer. Verander één regel in één tabel, zodat een pakketje van Noor naar 203.0.113.9 rondjes blijft gaan.
+
+..................................................................................................
 
 ## Opdracht 2: is dit een geldig adres?
 
@@ -92,6 +96,8 @@ Dit is het DNS-boek van een school:
 
 Een traceroute laat zien langs welke routers een pakketje gaat en hoe lang dat duurt. Achter elke regel staat de tijd tot dat punt, in milliseconden (ms).
 
+In deze les geldt: beginnen twee adressen met dezelfde drie getallen, dan horen ze bij hetzelfde netwerk.
+
 ```
  1   192.0.2.1        1 ms
  2   198.51.100.1     9 ms
@@ -106,17 +112,17 @@ Een traceroute laat zien langs welke routers een pakketje gaat en hoe lang dat d
 
 Tussen regel ........ en ........, met ........ ms.
 
-**c.** Welke regels hebben een adres dat begint met 198.51.100? Wat zegt dat over de route?
+**c.** Welke twee routers horen bij hetzelfde netwerk? Is dat het netwerk van de laptop, van het doel of geen van beide? De laptop zit achter router 1.
 
 ..................................................................................................
 
-**d.** Welke twee regels beginnen hetzelfde als het doel? Wat zegt dat?
+**d.** Regel 5 is het doel. Welke router zit in hetzelfde netwerk als het doel? Wat doet die router met het pakketje?
 
 ..................................................................................................
 
 ## Opdracht 5: reken en denk verder (vwo)
 
-**a.** Een IPv4-adres heeft 32 bits, een IPv6-adres 128 bits. Hoeveel keer zoveel adressen heeft IPv6? Schrijf het als macht van 2 en schat het daarna als macht van 10.
+**a.** Een IPv4-adres heeft 32 bits, een IPv6-adres 128 bits. Hoeveel keer zoveel adressen heeft IPv6? Schrijf het als macht van 2 en schat het daarna als macht van 10. Tip: 2¹⁰ is ongeveer 10³.
 
 ..................................................................................................
 
@@ -132,7 +138,9 @@ Tussen regel ........ en ........, met ........ ms.
 
 ..................................................................................................
 
-## Opdracht 6: controleer een adres in Python (extra)
+## Opdracht 6: controleer een adres in Python
+
+Zonder Python: voorspel a en schrijf b op papier.
 
 Deze functie controleert alleen of er vier stukken zijn:
 

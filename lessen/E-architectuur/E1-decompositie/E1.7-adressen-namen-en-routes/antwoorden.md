@@ -14,6 +14,8 @@ Veelgemaakte fouten:
 - Noor als router tellen: een router geeft door, een laptop niet.
 - Naar de laatste getallen kijken (.9 of .80) in plaats van naar het begin: dan past geen enkele regel.
 
+**e.** (I) Bijvoorbeeld: C geeft 203.0.113 door aan A. Dan gaat het pakketje A, C, A, C, …
+
 ## Opdracht 2
 
 **a.** (T1)
@@ -48,13 +50,13 @@ Veelgemaakte fouten: 4 × 256 = 1024 (optellen in plaats van vermenigvuldigen); 
 
 **b.** (T2) Tussen regel 3 en regel 4: van 11 ms naar 24 ms, dus **13 ms** erbij. De andere sprongen: 1 → 2: 8 ms, 2 → 3: 2 ms, 4 → 5: 1 ms.
 
-**c.** (I) Regel 2 en 3. Het pakketje reist door een tussennetwerk (198.51.100), dat niet bij de laptop of het doel hoort.
+**c.** (I) Regel 2 en 3 (198.51.100). Geen van beide: het is een netwerk ertussen.
 
-**d.** (I) Regel 4 en 5 (203.0.113.1 en 203.0.113.80). De laatste router zit in het netwerk van het doel; vanaf daar is het bezorgen.
+**d.** (I) Regel 4 (203.0.113.1). Die router bezorgt het pakketje bij het doel.
 
 ## Opdracht 5
 
-**a.** (T2) 2¹²⁸ ÷ 2³² = 2⁹⁶ keer zoveel, ongeveer **7,9 × 10²⁸** keer zoveel. (Controle: 2⁹⁶ = 79 228 162 514 264 337 593 543 950 336.)
+**a.** (T2) 2¹²⁸ ÷ 2³² = 2⁹⁶ keer zoveel, ongeveer **7,9 × 10²⁸** keer zoveel. Een schatting rond 10²⁹ is goed. (Controle: 2⁹⁶ = 79 228 162 514 264 337 593 543 950 336.)
 
 **b.** (I) Volgorde: wortelserver (1), server voor .nl (2), server van example.nl (3). Op het werkblad: ( 3 ), ( 1 ), ( 2 ), van boven naar beneden.
 

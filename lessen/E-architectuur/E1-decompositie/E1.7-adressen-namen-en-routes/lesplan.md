@@ -72,7 +72,7 @@ Vraag daarna mondeling: "Een byte heeft acht bits. Wat is het grootste getal dat
 
 Zet de opstelling vóór de bel klaar: Sam vooraan links met DNS ernaast, dan R1, daarnaast R2 en R4 (boven en onder het pad), dan R3 en rechts de server.
 
-1. **Ronde 1, 3 minuten.** Sam krijgt het briefje "Stuur Hoi naar example.com" en schrijft Aan: example.com. R1 heeft alleen getallen in zijn tabel en loopt vast. Wacht tot de klas zegt wat er ontbreekt; zeg zelf niet "telefoonboek". Geef dan de DNS-speler het boek.
+1. **Ronde 1, 3 minuten.** Vouw de kaart van Sam om, zodat hij alleen ronde 1 leest. Houd de kaart van DNS zelf; dat is het boek dat je na ronde 1 geeft. Sam krijgt het briefje "Stuur Hoi naar example.com" en schrijft Aan: example.com. R1 heeft alleen getallen in zijn tabel en loopt vast. Wacht tot de klas zegt wat er ontbreekt; zeg zelf niet "telefoonboek". Geef dan de DNS-speler het boek.
 2. **Ronde 2, 3 minuten.** Sam vraagt het adres aan DNS en krijgt 203.0.113.80. R1, R2 en R3 lezen het begin (203.0.113), zoeken in hun tabel en geven door. De server krijgt de boodschap.
 3. **Ronde 3, 1 minuut.** R2 gaat zitten: uitgevallen. R1 neemt zijn reserveregel (R4). Het pakketje komt toch aan.
 4. **Nabespreking, 1 minuut.** De kijkers zeggen wie de hele route kende: niemand. Klik pas naar slide 4 als iemand dat zelf zegt.
@@ -146,22 +146,22 @@ Wie snel klaar is, doet 1d.
 
 **Slide 17, 8 minuten.** Begin pas als moment 4 en 5 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 3 en 5. De eerste twee minuten werkt iedereen alleen. Er is geen computer nodig.
+De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 2a en 5 (wie een controlevraag miste: heel opdracht 2 en 3). De eerste twee minuten werkt iedereen alleen. Er is geen computer nodig.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
-| 1 | Volg een pakketje | samen, d extra | samen, d extra |
-| 2 | Is dit een geldig adres? (b extra) | in de les | in de les |
-| 3 | Zoek op met DNS | in de les | in de les |
+| 1 | Volg een pakketje | samen, d en e extra | samen, d en e extra |
+| 2 | Is dit een geldig adres? (b extra) | in de les | alleen a |
+| 3 | Zoek op met DNS | in de les | overslaan |
 | 4 | Lees een traceroute | in de les | extra |
 | 5 | IPv6 narekenen, DNS in stappen | extra | in de les |
 | 6 | Python: `geldig_ipv4` voorspellen en aanpassen | huiswerk | huiswerk |
 
-Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Opdracht 6 kost thuis 15 tot 20 minuten met een computer. Wie thuis geen computer heeft, maakt hem op een schoolcomputer.
+Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Opdracht 6 kost thuis 15 tot 20 minuten met een computer. Wie thuis geen Python heeft, voorspelt 6a en schrijft 6b op papier.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
+**Slide 18, 3 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Waarom heeft IPv4 een opvolger nodig? (doel 1)
 2. Wat doet DNS? Geef een voorbeeld. (doel 2)
@@ -176,7 +176,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: "nee, alleen de volg
 
 - **Havo:** adressen beoordelen, een naam opzoeken, een route volgen met tabellen en een traceroute lezen (opdracht 4).
 - **Vwo:** opdracht 5: narekenen hoeveel meer IPv6-adressen er zijn (2⁹⁶ keer zoveel), en DNS als een reeks servers (wortel, .nl, example.nl) in plaats van één boek.
-- **Sneller klaar:** opdracht 1d of opdracht 6.
+- **Sneller klaar:** opdracht 1d, 1e of 6.
 - **Meer steun nodig:** geef bij opdracht 1b de route half ingevuld, en laat de leerling de rolkaart van R2 erbij pakken.
 
 ## Misconcepties
