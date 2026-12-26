@@ -63,7 +63,7 @@ Uitkomst: ............ (decimaal ........)
 
 Uitkomst in vier bits: ............
 
-**c.** 9 + 9 is 18. Leg uit waarom de uitkomst van b niet klopt, en schrijf op hoe dat heet.
+**c.** 9 + 9 is 18. Leg uit waarom de uitkomst van b niet klopt. Dit heet **overloop**.
 
 ....................................................
 
@@ -88,6 +88,8 @@ Uitkomst in vier bits: ............
 | 4 | uitkomst | |
 
 **c.** Lees de uitkomst van b als getal met min-teken (zoals bij negatieve getallen in binair). Schrijf het getal op: ........
+
+In vier bits zijn de plekken -8, 4, 2 en 1 waard. Zo is 1101 gelijk aan -8 + 4 + 1 = -3.
 
 ## Opdracht 4: bepaal uitkomst en nul-vlag (havo)
 
@@ -198,7 +200,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Wat komt eruit als je twee gelijke getallen aftrekt?
 - **Opdracht 5, hint 2.** Vergelijk in je tabel de twee regels. Wat is anders?
 - **Opdracht 6, hint 1.** Hoeveel poorten zijn er voor één kolom? Tel de XOR voor B mee.
-- **Opdracht 6, hint 2.** Bij c: welk getal plus 1 geeft in elke kolom een overdracht?
+- **Opdracht 6, hint 2.** Bij c: wat moet er in kolom 1 gebeuren, en daarna in elke volgende kolom?
 - **Opdracht 7, hint 1.** Reken eerst gewoon decimaal en schrijf het getal binair op.
-- **Opdracht 7, hint 2.** Bij c: wat is 1111 min 0101?
+- **Opdracht 7, hint 2.** Bij c: van welk getal kun je elk bit aftrekken zonder te lenen?
 - **Opdracht 7, hint 3.** Bij d: in welke plekken zijn OR en XOR verschillend?

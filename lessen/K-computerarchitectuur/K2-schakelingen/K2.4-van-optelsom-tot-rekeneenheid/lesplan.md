@@ -45,7 +45,7 @@ De doelen komen pas op slide 6: de klas ontdekt eerst zelf dat aftrekken geen ni
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 5 minuten, met een voorspelling voor elke klik.
 
-> **Loopt de les uit?** Laat eerst klik 4 en 5 van slide 13 vallen (de nul-vlag; sla dan ook slide 14 over) en doe slide 7 in twee kolommen per klik. Kort daarna het zelfstandig werken in tot opdracht 2 en 3 (havo) of 3 en 5 (vwo). Sla controle 2, controle 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat alleen klik 5 van slide 13 vallen en kort het zelfstandig werken in tot opdracht 2a en 3 (havo) of 3 en 5 (vwo). Sla controle 2, controle 4 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -135,19 +135,19 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 11 minuten.** Begin pas als moment 7 goed ging. Ging het niet goed, doe dan eerst opdracht 1b samen en houd 7 minuten over.
 
-De route staat op de slide: havo maakt opdracht 1b, 2, 3 en 4, vwo opdracht 3, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
+De route staat op de slide: havo maakt opdracht 2a, 3 en 4, vwo opdracht 3, 5, 6a en 6b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
-| 1 | vastzetting | De vier uitkomsten bij A en B | a samen, b in de les | a samen |
-| 2 | vastzetting | Optellen met vier optellers; overloop | in de les | overslaan |
+| 1 | vastzetting | De vier uitkomsten bij A en B | a samen, b huiswerk | a samen |
+| 2 | vastzetting | Optellen met vier optellers; overloop | a in de les, b en c huiswerk | overslaan |
 | 3 | verdieping | Aftrekken, ook met een negatieve uitkomst | in de les | in de les |
 | 4 | vastzetting | Uitkomst en nul-vlag | in de les | overslaan |
 | 5 | verdieping | Vergelijken met AFTREK | extra | in de les |
-| 6 | verdieping | Poorten tellen, wachten op de overdracht | extra | in de les |
-| 7 | synthese | De rekeneenheid in Python | huiswerk | huiswerk |
+| 6 | verdieping | Poorten tellen, wachten op de overdracht | extra | a en b in de les, c en d huiswerk |
+| 7 | synthese | De rekeneenheid in Python | 7a huiswerk, rest extra | huiswerk |
 
-Opdracht 1 tot en met 6 kan op papier. Wat niet af is, is huiswerk, samen met opdracht 7 (computer, ongeveer 20 minuten). Zonder computer: 7a met de hand, 7b tot en met 7d op papier.
+Huiswerk: havo ongeveer 15 minuten (1b, 2b, 2c en 7a), vwo ongeveer 25 minuten (6c, 6d en 7), plus wat niet af is. Opdracht 7 gaat met de computer. Zonder computer: 7a met de hand, 7b tot en met 7d op papier.
 
 Wie bij moment 7 onder de 80% zat, doet eerst met jou opdracht 1b (havo) of 3a (vwo). Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1, 2 en 6) of "Hoe controleer je dat?" (opdracht 3, 4 en 5). Een uitkomst controleren kan door de som decimaal na te rekenen.
 

@@ -94,7 +94,7 @@ clicks: 3
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking: je vond zelf dat één schakeling kan optellen en aftrekken.
 Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
-Waarom dit ertoe doet: elke opdracht TEL, AFTREK en vergelijken, en bijna elke sprong die je in E1.3 zag, heeft zo'n rekeneenheid nodig. Wie dit snapt, ziet dat een processor niets "weet", maar schakelt.
+Waarom dit ertoe doet: TEL, AFTREK, vergelijken en sprongen die eerst iets vergelijken, hebben zo'n rekeneenheid nodig. Wie dit snapt, ziet dat een processor niets "weet", maar schakelt.
 -->
 
 ---
@@ -108,7 +108,7 @@ clicks: 4
 <!--
 UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: de overdracht van elke kolom gaat naar de kolom links ernaast. Dat zijn vier volledige optellers uit K2.2 achter elkaar.
 Voor elke klik voorspelt de klas de som en de overdracht van die kolom. Ik zeg waarop de klas let: de overdracht die naar links loopt. Een leerling legt uit waarom kolom 3 een overdracht krijgt. Klik 1 (eerste kolom): 0 + 1 + 0 = 1, overdracht 0. Klik 2: 1 + 1 + 0 = 10. Klik 3: 1 + 1 + 1 = 11. Klik 4: 0 + 0 + 1 = 1.
-Uitkomst 1101 is 13 (6 + 7). Als de overdracht links uit 1 is, past de uitkomst niet in vier bits: overloop. Dat doen we in het werkblad.
+Uitkomst 1101 is 13 (6 + 7). Als bij optellen de overdracht links uit 1 is, past de uitkomst niet in vier bits: overloop. Dat doen we in het werkblad.
 Ik laat zien dat de eerste kolom overdracht-in 0 heeft.
 -->
 
@@ -252,12 +252,12 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1b samen en kort ik het zelf
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 1b, 2, 3 en 4
-- Vwo: 3, 5 en 6
+- Havo: 2a, 3 en 4
+- Vwo: 3, 5, 6a en 6b
 - Eerst twee minuten alleen
 - Vast? Eerst je buur, dan ik
 
-Klaar? Opdracht 7. Thuis: 7 en wat niet af is.
+Klaar? Opdracht 7. Thuis havo: 1b, 2b, 2c en 7a. Thuis vwo: 6c, 6d en 7.
 
 <Timer :minuten="11" />
 
@@ -266,7 +266,7 @@ ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 7 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, wordt huiswerk) en klaar (opdracht 7).
 Wie bij controle 7 onder de 80% zat, werkt eerst met mij aan opdracht 1b (havo) of 3a (vwo). Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
-Alles kan op papier. Wat niet af is, wordt huiswerk.
+Alles kan op papier. Wat niet af is, wordt ook huiswerk.
 -->
 
 ---
