@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "gegevens-bij-een-ding-zetten",
     "titel": "Gegevens bij een ding zetten",
-    "intro": "Bovenaan staat een kort verhaal. Elk gegeven daarin heeft een stippellijn zolang het nog bij geen enkel ding hoort. Klik op **Volgende**: er komen kaarten bij, en een gegeven dat een plek krijgt, wordt geel.",
+    "intro": "Bij wie of wat hoort elk gegeven? Je ziet een kort verhaal; een stippellijn betekent nog geen plek. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Ding",
@@ -27,15 +27,15 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Klik één keer op **Volgende**. Welke twee gegevens hebben nog geen plek?",
+        "vraag": "Klik op **Start**. Welke twee gegevens hebben nog geen plek?",
         "antwoord": "8:15 en 16:40. Ze horen niet bij Noor en ook niet bij de fiets. De kaarten Leerling en Fiets hebben er geen plek voor."
       },
       {
-        "vraag": "Klik nog een keer. Op welke kaart komen 8:15 en 16:40 terecht?",
+        "vraag": "Klik op **Volgende**. Op welke kaart komen 8:15 en 16:40 terecht?",
         "antwoord": "Op de kaart Uitlening. De uitlening is zelf een ding: een gebeurtenis. Ze wijst naar Noor en naar fiets 14, en heeft de tijden **mee om 8:15** en **terug om 16:40**."
       },
       {
-        "vraag": "Klik nog een keer. Het doel is: welke fietsen zijn nu uit? Welke regels worden doorgestreept, en waarom?",
+        "vraag": "Klik nog een keer op **Volgende**. Het doel is: welke fietsen zijn nu uit? Welke regels worden doorgestreept, en waarom?",
         "antwoord": "De naam Noor (twee keer) en de lekke band. Voor dit doel heb je alleen het fietsnummer en de tijden van de uitlening nodig."
       }
     ],
@@ -46,7 +46,7 @@
     "dia": 12,
     "slug": "nodige-gegevens-kiezen",
     "titel": "Nodige gegevens kiezen",
-    "intro": "Daan leent een boek uit de schoolbieb. Bovenaan staat het verhaal, daaronder de kaarten met de gegevens per ding. Klik op **Volgende** om eerst de kaarten te zien en dan het doel.",
+    "intro": "Welke gegevens heb je nodig voor één doel? Daan leent een boek uit de schoolbieb. Klik op **Start** voor de kaarten en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Ding",
@@ -64,7 +64,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Welke gegevens heb je nodig om te weten welke leerlingen te laat zijn? Klik daarna op **Volgende** en vergelijk.",
+        "vraag": "Klik op **Start**. Wat heb je nodig om te zien wie te laat is? Klik daarna op **Volgende** en vergelijk.",
         "antwoord": "De naam van de leerling (Daan) en de inleverdatum (vrijdag). Het boeknummer, de kaft en de uitleendatum heb je hiervoor niet nodig."
       },
       {

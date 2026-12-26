@@ -1,4 +1,4 @@
-# Antwoorden C1.1: Gegevens, informatie en waarvoor je ze verwerkt
+# Antwoorden C1.1: Gegevens en informatie: wat is het verschil?
 
 ## Opdracht 1
 
@@ -34,9 +34,9 @@ Veelgemaakte fout bij c: terugvinden. Het totaal is niet één rij die je opzoek
 | 2 | informatie | Welk cijfer heeft Sam voor wiskunde? |
 | 3 | gegevens | |
 | 4 | informatie | Hoe is de toets gemaakt? |
-| 5 | gegevens | |
+| 5 | informatie | Hoe laat kocht Noor thee? |
 
-Noemt een leerling regel 5 informatie ("Noor kocht thee") en schrijft die er een vraag bij, dan is dat ook goed. Het gaat om de vraag.
+Regel 5 is geen hele zin en toch informatie: 10:15 beantwoordt de vraag van Noor. Zonder die vraag is het een gegeven. Het gaat om de vraag, niet om de zin.
 
 **c.** (T2) Bijvoorbeeld: "Hoeveel minuten sport Sam gemiddeld per dag?" 30 + 50 + 20 + 80 + 60 + 50 = 290, en 290 gedeeld door 6 is ongeveer 48. Antwoord: "Sam sport gemiddeld 48 minuten per dag." Elke vraag met een passend antwoord is goed, zoals "Op welke dag sport Sam het meest?" (donderdag, 80 minuten).
 
@@ -82,6 +82,8 @@ Het punt: dezelfde metingen beantwoorden verschillende vragen.
 ## Opdracht 6
 
 (T2) Eigen antwoord. Controleer dat bij elk doel iets staat wat de app echt doet, met een passend gegeven. Veelgemaakte fout: één handeling bij twee doelen zetten ("de app bewaart en vindt terug"). Vraag dan: "Wat doet de app op dat ene moment?"
+
+**b.** (I) Bijvoorbeeld een bericht versturen of een foto bijsnijden. Versturen verplaatst gegevens en bijsnijden verandert ze; geen van de vier doelen zegt dat. "Alles past" is ook goed als de leerling uitlegt waar het voor dient, zoals bijsnijden om de foto zo te bewaren.
 
 ## Exit-ticket
 

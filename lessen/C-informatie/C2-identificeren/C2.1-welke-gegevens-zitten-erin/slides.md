@@ -2,18 +2,19 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C2.1 Welke gegevens zitten er in deze situatie?"
+title: "C2.1 Gegevens herkennen in een situatie"
 info: Informatica havo/vwo, domein C Informatie, subdomein C2 Identificeren.
 layout: cover
 ---
 
-# Welke gegevens zitten erin?
+# Gegevens herkennen in een situatie
 
-Gegevens vinden in een situatie
+Welke gegevens zitten er in een verhaal?
 
 <!--
-Les C2.1. Vorige les: C1.1 Gegevens, informatie en doelen. Volgende les: C3.1 Dezelfde gegevens, andere vorm.
-Klaarleggen: wisbordjes en stiften, werkblad C2.1 (één per leerling, de tekst van opdracht 1 staat bovenaan), exit-tickets.
+Les C2.1. Vorige les: C1.1 Gegevens en informatie: wat is het verschil? Volgende les: C3.1 Dezelfde gegevens op verschillende manieren opschrijven.
+Klaarleggen: wisbordjes en stiften, werkblad C2.1 (één per leerling, dubbelzijdig), exit-tickets.
+Opdracht 1 ligt boven. De leerlingen draaien het blad pas om bij opdracht 2 (slide 14).
 Geen computer nodig.
 -->
 
@@ -21,9 +22,7 @@ Geen computer nodig.
 clicks: 1
 ---
 
-# Je zoekt je chatbericht van gisteren. Welk doel?
-
-Uit C1.1. Schrijf de letter op je wisbordje.
+# Je zoekt een chatbericht van gisteren. Welk doel?
 
 <Keuze :opties="['Bewaren', 'Terugvinden', 'Besturen', 'Samenvatten']" :goed="1" />
 
@@ -57,6 +56,8 @@ layout: statement
 # Noor leent om 8:15 fiets 14 van school
 
 Om 16:40 brengt ze hem terug. De band is lek.
+
+Pak opdracht 1.
 
 <!--
 ONTDEKKEN (0:04 tot 0:09). Werkblad opdracht 1 heeft dezelfde tekst.
@@ -111,9 +112,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: de dingen in een situatie
-- Toewijzen: elk gegeven aan zijn ding
-- Kiezen: welke gegevens het doel nodig heeft
+- De dingen in een verhaal aanwijzen
+- Elk gegeven bij zijn ding zetten
+- Kiezen welke gegevens je nodig hebt
 
 </Stagger>
 
@@ -182,10 +183,10 @@ clicks: 3
 
 <!--
 UITLEG stap 2 en voordoen (0:19 tot 0:23). Eén nieuw idee: bij elk gegeven vraag je "van wie of wat is dit?".
-Per klik een kaart. Zeg hardop bij elk gegeven: "Daan: de naam van de leerling. Boek 207: het nummer van het boek. Gescheurd: hoort dat bij Daan? Nee. Bij de uitlening? Nee, het boek was ook gescheurd bij iemand anders. Dus bij het boek."
+Per klik een kaart. Zeg hardop bij elk gegeven: "Daan: de naam van de leerling. Boek 207: het nummer van het boek. Gescheurd: hoort dat bij Daan? Nee. Bij de uitlening? Nee, als Daan het boek terugbrengt, is de kaft nog steeds gescheurd. Dus bij het boek."
 Klik 3: "Maandag en vrijdag horen bij de uitlening. En de uitlening wijst naar wie en welk boek, zodat je weet bij wie en bij welk boek ze horen."
 Elk gegeven in de tekst heeft nu een kaart: de stippellijnen zijn weg. Dat is mijn controle: staat er nog een stippellijn, dan heb ik iets gemist.
-CONTROLE 2 op het wisbordje: "Horen 'kaft gescheurd' en 'uitgeleend op maandag' op dezelfde kaart, ja of nee?" (Nee: de kaft hoort bij het boek, maandag bij de uitlening.) Wie ja schrijft, vraag ik: "Als iemand anders het boek morgen leent, wat blijft dan hetzelfde?"
+CONTROLE 2 op het wisbordje: "Horen 'kaft gescheurd' en 'uitgeleend op maandag' op dezelfde kaart, ja of nee?" (Nee: de kaft hoort bij het boek, maandag bij de uitlening.) Wie ja schrijft, vraag ik: "Als de uitlening voorbij is, wat klopt dan nog voor het boek?"
 Niet in deze les: hoe je de verwijzing "wie: Daan" precies opslaat.
 -->
 
@@ -193,16 +194,14 @@ Niet in deze les: hoe je de verwijzing "wie: Daan" precies opslaat.
 clicks: 1
 ---
 
-# Welk gegeven hoort bij het boek?
-
-Niet bij de uitlening.
+# Welk gegeven hoort bij het boek zelf?
 
 <Keuze :opties="['Uitleendatum', 'Titel', 'Terugbrengdatum', 'Naam van de lener']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:23 tot 0:25). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed: B. De titel verandert niet als iemand anders het boek leent.
-Wie A of C kiest, plakt een gegeven van de gebeurtenis op het voorwerp. Test: "Als Sam het boek morgen leent, blijft dit dan hetzelfde?"
+Wie A of C kiest, plakt een gegeven van de gebeurtenis op het voorwerp. Test: "Als de uitlening voorbij is, klopt dit dan nog steeds voor het boek?"
 Wie D kiest, plakt iets van de persoon op het boek.
 Minder dan 80% goed: de test van de vorige slide nog twee keer hardop op andere gegevens.
 -->
@@ -238,7 +237,7 @@ clicks: 1
 
 Welke twee gegevens heb je nodig?
 
-<Keuze :opties="['Fietsnummer en soort schade', 'Naam van de lener en klas', 'Tijd van uitlenen en terugbrengen', 'Klas en soort schade']" :goed="0" />
+<Keuze :opties="['Fietsnummer en schade', 'Naam van de lener en klas', 'Tijd van uitlenen en terugbrengen', 'Klas en schade']" :goed="0" />
 
 <!--
 CONTROLE 4 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 3.
@@ -270,16 +269,17 @@ Wij doen stap 2: de klas zegt bij elk gegeven bij welk ding het hoort. Het bedra
 Jij doet stap 3 alleen: welke gegevens heb je nodig voor het doel "Welke zalen zijn vrijdag om 14:00 bezet?". Wisbordje: schrijf twee gegevens. Tegelijk omhoog.
 Klik 1: de drie kaarten. Klik 2: het doel en de doorgestreepte gegevens. Goed: zaalnummer en "vrijdag 14:00".
 Minder dan 80% goed: eerst opdracht 2c samen, daarna pas zelfstandig.
+Klaar met 2c? "Begin aan opdracht 3."
 -->
 
 ---
 
 # Nu jij: werk alleen verder
 
-- Havo: 3 en 4. Vwo: 3 en 5.
-- Alleen, de eerste twee minuten zonder hulp
-- Hulp: eerst je buur, dan ik
-- Klaar? Opdracht 6. De rest is huiswerk
+- Havo: 3 en 4. Thuis: afmaken
+- Vwo: 3a, 3b, 5a, 5b, 5c
+- Thuis vwo: 3c, 3d, 4, 5d
+- Eerst 2 minuten alleen. Klaar? Opdracht 6
 
 <Timer :minuten="11" />
 
@@ -292,15 +292,15 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af 
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
-1. Wat is bij het lenen van een boek de gebeurtenis, en welk gegeven hoort erbij?
+1. Welke gebeurtenis zie je bij het lenen van een boek? Noem één gegeven dat erbij hoort.
 2. Waar hoort "kaft gescheurd" bij: leerling, boek of uitlening?
-3. Daan leent boek 207 op maandag. Hij moet het vrijdag inleveren. Je wilt weten wie te laat is. Welk gegeven mist nog?
+3. Yara huurt om 14:00 een step. Ze moet hem om 15:00 terugbrengen. Je wilt weten wie te laat is. Welk gegeven mist nog?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.
-Antwoorden: 1 de uitlening, met bijvoorbeeld de uitleendatum. 2 boek. 3 de datum waarop het boek terugkwam (de inleverdatum staat al in de tekst).
+Antwoorden: 1 de uitlening, met bijvoorbeeld de uitleendatum. 2 boek. 3 de tijd waarop de step terugkwam (15:00 staat al in de tekst).
 Doel per vraag: vraag 1 is doel 1, vraag 2 is doel 2, vraag 3 is doel 3.
 Na de les noteer ik per antwoord het percentage. Zit een vraag onder de 80%, dan begin ik de volgende les met één extra situatie bij dat doel.
 -->
@@ -311,7 +311,7 @@ layout: end
 
 # Eén kaart per ding
 
-Volgende les: dezelfde gegevens, andere vorm
+Volgende les: dezelfde gegevens op verschillende manieren opschrijven
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op C3.1: elke kaart van vandaag is een dictionary, zoals in D1.17. Maar er zijn meer manieren om dezelfde gegevens in Python op te schrijven.

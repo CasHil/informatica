@@ -3,7 +3,7 @@
     "component": "KantineDoelen",
     "slug": "gegevens-en-doelen",
     "titel": "Gegevens en doelen",
-    "intro": "Links staan acht aankopen uit een schoolkantine, rechts vier mensen die er elk iets anders mee willen. Klik op **Volgende**: je ziet het antwoord van één persoon, en de rijen die die persoon nodig heeft, worden geel.",
+    "intro": "Wat doet ieder van deze vier met dezelfde rijen? Klik op **Start** en daarna op **Volgende**: de rijen die iemand nodig heeft, worden geel.",
     "begrippen": [
       {
         "term": "Bewaren",
@@ -60,7 +60,7 @@
     "dia": 10,
     "slug": "een-situatie-ontleden",
     "titel": "Een situatie uitpluizen",
-    "intro": "Een thermostaat meet de temperatuur en zet de verwarming aan of uit. Je pluist die situatie uit met drie vragen: wat zijn de gegevens, wat gebeurt ermee en wat wil iemand ermee? Klik op **Volgende** voor het antwoord op elke vraag.",
+    "intro": "Welk doel heeft een thermostaat? Je ziet drie vragen over één situatie. Klik op **Start** en daarna op **Volgende** voor elk antwoord.",
     "begrippen": [
       {
         "term": "Thermostaat",
