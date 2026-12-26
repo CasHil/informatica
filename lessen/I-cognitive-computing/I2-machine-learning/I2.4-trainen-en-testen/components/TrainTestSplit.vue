@@ -9,7 +9,10 @@
  *   <TrainTestSplit />            geen klikken nodig
  *   <TrainTestSplit :graad="2" />
  */
-import { computed, ref } from 'vue'
+import { computed, ref, useId } from 'vue'
+
+const knipId = `tt-knip-${useId()}`
+const schuifId = `tt-s-${useId()}`
 
 const props = withDefaults(defineProps<{ graad?: number }>(), { graad: 6 })
 
@@ -109,22 +112,22 @@ const tekst = computed(() => {
 <template>
   <div class="tt">
     <svg :viewBox="`0 0 ${W} ${H}`" class="tt-plot" role="img" aria-label="Punten van leerlingen met de lijn die van een deel ervan leerde">
-      <defs><clipPath id="tt-knip"><rect :x="L" :y="T" :width="W - L - R" :height="H - B - T" /></clipPath></defs>
+      <defs><clipPath :id="knipId"><rect :x="L" :y="T" :width="W - L - R" :height="H - B - T" /></clipPath></defs>
       <line :x1="L" :y1="py(0)" :x2="W - R" :y2="py(0)" class="tt-as" />
       <line :x1="L" :y1="py(0)" :x2="L" :y2="py(10)" class="tt-as" />
       <text v-for="t in [0, 2, 4, 6, 8, 10]" :key="'y' + t" :x="L - 8" :y="py(t) + 5" class="tt-tik" text-anchor="end">{{ t }}</text>
       <text v-for="t in [0, 2, 4, 6, 8, 10]" :key="'x' + t" :x="px(t)" :y="py(0) + 20" class="tt-tik" text-anchor="middle">{{ t }}</text>
       <text :x="(L + W - R) / 2" :y="H - 6" class="tt-label" text-anchor="middle">uren geoefend per week</text>
       <text :x="12" :y="(T + H - B) / 2" class="tt-label" text-anchor="middle" :transform="`rotate(-90 12 ${(T + H - B) / 2})`">cijfer</text>
-      <g clip-path="url(#tt-knip)">
+      <g :clip-path="`url(#${knipId})`">
         <path :d="lijn" class="tt-lijn" />
       </g>
       <circle v-for="(p, i) in test" :key="'t' + i" :cx="px(p.x)" :cy="py(p.y)" r="6" class="tt-test" />
       <circle v-for="(p, i) in train" :key="'r' + i" :cx="px(p.x)" :cy="py(p.y)" r="5.5" class="tt-train" />
     </svg>
     <div class="tt-schuif">
-      <label for="tt-s">Voor trainen: <strong>{{ procent }}%</strong> van de leerlingen ({{ nTrain }} van {{ N }}), voor testen {{ 100 - procent }}% ({{ N - nTrain }})</label>
-      <input id="tt-s" v-model.number="procent" type="range" min="10" max="90" step="10" @pointerdown.stop @click.stop>
+      <label :for="schuifId">Voor trainen: <strong>{{ procent }}%</strong> van de leerlingen ({{ nTrain }} van {{ N }}), voor testen {{ 100 - procent }}% ({{ N - nTrain }})</label>
+      <input :id="schuifId" v-model.number="procent" type="range" min="10" max="90" step="10" @pointerdown.stop @click.stop>
     </div>
     <div class="tt-fouten">
       <div class="tt-fout is-train"><span>Fout op de trainingsdata</span><b>{{ nl(foutTrain) }}</b><i :style="{ width: `${Math.min(100, (foutTrain / 4) * 100)}%` }" /></div>
