@@ -86,7 +86,7 @@ Niet op een echte micro:bit geprobeerd; op de computer met `sim_microbit.py` wel
 
 1. (T1) Doel 1. Afwijking 2, maal 25 is 50 procent. Veelgemaakte foute antwoorden: 25 (alleen KP), 450 (meting maal KP) en 2 (alleen de afwijking).
 2. (I) Doel 2. Op het doel is de afwijking 0, dus vraagt de regelaar 0 procent; de kamer verliest warmte, dus de temperatuur zakt weer. Er blijft een afwijking nodig om vermogen te krijgen. Veelgemaakt fout antwoord: "de verwarming is te zwak" of "er zit een fout in het programma".
-3. (T2) Doel 3. De blijvende afwijking wordt kleiner, maar de kamer schiet verder door en de regeling lijkt meer op aan/uit. Veelgemaakt fout antwoord: alleen "nauwkeuriger", zonder het doorschieten.
+3. (T2) Doel 3. De blijvende afwijking wordt groter (0,4 naar 1,3 graden) en de kamer schiet niet meer door het doel (hoogste 21,2 naar 19,5). Veelgemaakte foute antwoorden: "de afwijking wordt kleiner" (KP omgedraaid) of niets over het doorschieten.
 
 ## Wisbordvragen in de dia's
 

@@ -139,7 +139,7 @@ Wat de foute antwoorden zeggen:
 
 ## Zelfstandig werken
 
-**Slide 17, 8 minuten.** Begin pas als rij c en e bij ongeveer 80% goed zijn; anders eerst rij e klassikaal en 2 minuten korter zelfstandig werken. De slide toont de instructie:
+**Slide 17, 8 minuten.** De route kiest de leerling zo: had je moment 1 tot en met 4 goed? Doe de verdieping. Anders de basis. Begin pas als rij c en e bij ongeveer 80% goed zijn; anders eerst rij e klassikaal en 2 minuten korter zelfstandig werken. De slide toont de instructie:
 
 - Wat: eerst 1f en 1g. Daarna begint basis met opdracht 2, verdieping met opdracht 3.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
@@ -157,7 +157,7 @@ Wat de foute antwoorden zeggen:
 | 4 (extra) | De afwijking wegwerken met een geheugen | extra | extra | 20 |
 | 5 (extra) | De kamer op de micro:bit | extra | extra | 15 |
 
-Huiswerk is voor basis ongeveer 12 minuten en voor verdieping ongeveer 20 minuten. Opdracht 2 en 4 vragen een computer; zonder computers lezen de leerlingen de getallen van opdracht 2 af op slide 16. Wie thuis geen computer heeft, leest ze af bij de KP-visualisatie van deze les op de site.
+Huiswerk is voor basis ongeveer 12 minuten en voor verdieping ongeveer 20 minuten. Laat de leerlingen `regelaar.py` mee naar huis nemen of zet het op de gedeelde plek. Opdracht 2 en 4 vragen een computer; zonder computers lezen de leerlingen de getallen van opdracht 2 af op slide 16. Wie thuis geen computer heeft, leest ze af bij de KP-visualisatie van deze les op de site.
 
 Geef feedback op de aanpak, bijvoorbeeld "Hoe controleer je dat dit getal bij deze KP hoort?" of "Wat is je volgende stap?". Wie bij moment 1 of 2 twijfelde, werkt de eerste minuten met jou aan rij b en c van opdracht 1.
 
@@ -167,9 +167,9 @@ Geef feedback op de aanpak, bijvoorbeeld "Hoe controleer je dat dit getal bij de
 
 1. De meting is 18 en KP is 25. Wat vraagt de regelaar? (doel 1, goed: 50 procent)
 2. Waarom blijft de kamer onder het doel? (doel 2)
-3. Wat verandert er als KP groter wordt? (doel 3)
+3. KP gaat van 100 naar 20. Wat gebeurt er met de afwijking en met het doorschieten? (doel 3, goed: de afwijking wordt groter, 0,4 naar 1,3 graden; de kamer schiet niet meer door het doel, hoogste 21,2 naar 19,5)
 
-Noteer na de les per vraag het percentage goed. Typische fouten zijn 25, 2 of 450 bij vraag 1, "de verwarming is te zwak" bij vraag 2 en alleen "nauwkeuriger" zonder het doorschieten bij vraag 3. Is vraag 2 onder 80%, begin M2.8 dan met één minuut de balken van slide 13; is vraag 1 onder 80%, geef die leerlingen een rij uit opdracht 1 op het wisbordje.
+Noteer na de les per vraag het percentage goed. Typische fouten zijn 25, 2 of 450 bij vraag 1, "de verwarming is te zwak" bij vraag 2 en bij vraag 3 een kleinere afwijking (KP omgedraaid) of niets over het doorschieten. Is vraag 2 onder 80%, begin M2.8 dan met één minuut de balken van slide 13; is vraag 1 onder 80%, geef die leerlingen een rij uit opdracht 1 op het wisbordje.
 
 **Slide 19, 1 minuut.** Vooruitblik: een echte machine regelt niet alleen, hij knippert ook, luistert naar een knop en praat met een scherm. Hoe doet één processor dat tegelijk? Dat is M2.8.
 

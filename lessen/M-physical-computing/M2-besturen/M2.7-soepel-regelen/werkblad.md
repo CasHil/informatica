@@ -26,7 +26,7 @@ KP is 40. Rij a is al ingevuld. Vul rij b tot en met e in.
 
 ## Opdracht 2: KP veranderen op de computer
 
-Je docent geeft je het bestand `regelaar.py`. Open het in Thonny of een andere editor. Bovenaan staat `KP = 40`. Het programma tekent de kamer eerst met een aan/uit-regeling en daarna met jouw regelaar. Bij elk plaatje staan vier getallen.
+Je docent geeft je het bestand `regelaar.py`. Open het in Thonny of een andere editor. Wil je thuis verder? Neem `regelaar.py` mee naar huis of open het op de gedeelde plek. Bovenaan staat `KP = 40`. Het programma tekent de kamer eerst met een aan/uit-regeling en daarna met jouw regelaar. Bij elk plaatje staan vier getallen.
 
 **a.** Zet `KP` op 10, 100 en 400 en draai het programma telkens. Schrijf eerst op welke KP volgens jou de kleinste afwijking na 60 minuten geeft: ........ Draai dan en vul de tabel in met de getallen onder het tweede plaatje (na `--- proportioneel`).
 
