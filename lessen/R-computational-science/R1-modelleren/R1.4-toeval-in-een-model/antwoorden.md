@@ -113,6 +113,8 @@ print(totaal / RITTEN)
 
 Met seed 1: `5.023`. Andere seeds geven een getal rond de 5. Kijk vooral of de opbouw klopt: kans, lus over de haltes, herhalen en delen.
 
+**c.** (I) Nee. Bij 10 haltes is de kans 0,5¹⁰ ≈ 0,001. Bij 20 haltes is die 0,75²⁰ ≈ 0,003, ongeveer drie keer zo groot. Het gemiddelde is bij beide bussen 5.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. `random.random() < 0.2`. Veelgemaakte antwoorden: `> 0.2` (80% kans) en `< 20` (altijd waar).

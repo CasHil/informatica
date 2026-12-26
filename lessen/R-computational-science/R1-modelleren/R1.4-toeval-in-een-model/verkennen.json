@@ -3,7 +3,7 @@
     "component": "RitSpoor",
     "slug": "een-rit-met-toeval",
     "titel": "Een rit met toeval",
-    "intro": "Sam fietst langs vijf stoplichten. Bij elk licht trekt de computer een getal tussen 0 en 1: is het kleiner dan 1/3, dan is het licht rood en wacht Sam een minuut. Klik op **Volgende** om het volgende getal te trekken.",
+    "intro": "Wanneer moet Sam bij een stoplicht wachten? De computer trekt bij elk licht een getal. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Willekeurig getal",
@@ -34,7 +34,7 @@
     "component": "RitenHistogram",
     "slug": "veel-ritten-samen",
     "titel": "Veel ritten samen",
-    "intro": "Sam fietst vaak langs dezelfde vijf stoplichten. Elke balk is het deel van de ritten waarin hij 0, 1, 2, 3, 4 of 5 minuten wachtte. Klik op **Volgende**: er tellen steeds meer ritten mee.",
+    "intro": "Hoe lang wacht Sam meestal bij vijf stoplichten? Elke balk is een deel van alle ritten. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Gemiddelde",
@@ -74,7 +74,7 @@
     "slug": "het-zaad-van-toeval",
     "titel": "Toeval dat je kunt herhalen",
     "stappen": 4,
-    "intro": "De computer maakt willekeurige getallen vanuit één startgetal: de **seed**. Elke rit trekt vijf getallen; onder 1/3 is een licht rood. Klik op **Volgende**: rit 1 en 2 hebben dezelfde seed, rit 3 een andere.",
+    "intro": "Kun je toeval precies laten herhalen? Elke rit trekt vijf getallen vanuit een **seed**. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Seed",

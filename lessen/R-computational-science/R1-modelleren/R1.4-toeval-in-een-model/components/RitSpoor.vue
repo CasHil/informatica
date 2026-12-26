@@ -65,8 +65,8 @@ const gedachte = computed(() => {
     </div>
     <div class="rs-beeld">
       <div class="rs-balk">
-        <div class="rs-rood" :style="{ width: `${kans * 100}%` }">rood</div>
-        <div class="rs-groen">groen</div>
+        <div class="rs-rood" :style="{ width: `${kans * 100}%` }"><span class="rs-naam">rood</span></div>
+        <div class="rs-groen"><span class="rs-naam">groen</span></div>
         <div
           v-for="(x, i) in getallen"
           :key="i"
@@ -105,8 +105,11 @@ const gedachte = computed(() => {
   display: flex; align-items: center; justify-content: center;
   font-weight: 700; font-size: 20px; height: 100%;
 }
+.rs-rood .rs-naam { background: #A4161A; }
+.rs-groen .rs-naam { background: #CDE8C8; }
 .rs-rood { background: #A4161A; color: var(--c-cream); border-radius: var(--r-sm) 0 0 var(--r-sm); }
 .rs-groen { flex: 1; background: #CDE8C8; color: var(--c-ink); border-radius: 0 var(--r-sm) var(--r-sm) 0; }
+.rs-naam { position: relative; z-index: 1; background: inherit; padding: 0 6px; }
 .rs-stip {
   position: absolute; top: -26px; width: 0; opacity: 0;
   transition: opacity 0.3s ease, left 0.3s ease;

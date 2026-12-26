@@ -3,7 +3,7 @@
     "component": "StapGrootte",
     "slug": "de-tijdstap",
     "titel": "De tijdstap",
-    "intro": "Een bal valt 1 seconde lang. In het echt valt hij dan 4,9 meter: de gele lijn. Kies met de knoppen in hoeveel **tijdstappen** de computer die seconde uitrekent.",
+    "intro": "Hoeveel stappen heeft de computer nodig? De gele lijn is de echte val van 1 seconde. Kies het aantal **tijdstappen**.",
     "begrippen": [
       {
         "term": "Tijdstap",
@@ -38,7 +38,7 @@
     "component": "CodeSpoor",
     "slug": "een-stap-in-python",
     "titel": "Een tijdstap in Python",
-    "intro": "Dit programma laat een bal 1 seconde vallen, in 2 tijdstappen van een halve seconde. Rechts staan de **plaats** (gevallen meters) en de **snelheid** (meter per seconde). Klik op **Volgende** om één regel uit te voeren.",
+    "intro": "Hoe rekent de computer een vallende bal uit? Rechts staan de **plaats** en de **snelheid**. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Lus (`for`)",
@@ -70,7 +70,7 @@
     "slug": "fout-en-tijdstap",
     "titel": "Fout en tijdstap",
     "stappen": 4,
-    "intro": "Een bal valt 2 seconden. In het echt valt hij dan 19,6 meter: de gele lijn. Klik op **Volgende**: de computer rekent de val met een tijdstap van 1, 0,1 en 0,01 seconde.",
+    "intro": "Wat doet een kleinere tijdstap met de fout? De bal valt 2 seconden, echt 19,6 meter. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Tijdstap",

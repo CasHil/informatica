@@ -10,7 +10,7 @@ Sam fietst langs vijf stoplichten. Hoe lang staat hij stil? Iedereen gooit met e
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | R1.3 Stap voor stap in de tijd |
+| **Vorige les** | R1.3 Een model laten lopen: stap voor stap in de tijd |
 | **Volgende les** | R2.1 Een epidemie simuleren |
 | **Voorkennis** | `random.randint` en `import random` (D1.9, D1.21), `for` met `range` en een totaal opbouwen (D1.8), functies met `return` (D1.10, D1.11), constanten bovenaan het programma (D1.20); model, aanname, simulatie en instelling (R1.1); toestand en modelregel (R1.2); een lus die een toestand stap voor stap bijwerkt (R1.3) |
 
@@ -67,7 +67,7 @@ Brug: "De bal viel elke keer hetzelfde. Maar een fietser bij een stoplicht? Vand
 | 2 | 13 | Herhaal het model en neem het gemiddelde | Spreiding, kansverdelingen |
 | 3 | 15 | `random.seed` maakt toeval herhaalbaar | Hoe de formule achter `random` werkt |
 
-**Slides 4 tot 7, 10 minuten.** Zeg tot slide 7 niets over gemiddelden of kansen.
+**Slides 4 tot 7, 10 minuten.** Zeg tot slide 7 niets over kansen.
 
 1. Sam fietst langs 5 stoplichten. Iedereen schrijft eerst een voorspelling op: hoeveel minuten wacht Sam?
 2. Iedereen rijdt één rit: vijf keer gooien, een 1 of een 2 is rood. Zonder dobbelsteen gebruikt de leerling de rij cijfers op het werkblad.
@@ -85,15 +85,7 @@ Helpende vragen: "Wat blijft er bij elke klik hetzelfde?" en "Welke balk beweegt
 
 **Slide 10, 7 minuten.** Eén klik per licht. Zeg bij elk licht dezelfde drie zinnen: "Welk getal komt er?", "Is dat kleiner dan een derde?", "Dus rood of groen?" De getallen komen uit `random.seed(1)`.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Sam fietst weg. Wachten is nul. Rechts een balk van nul tot één. Het rode stuk is alles kleiner dan een derde." |
-| 1 | "Licht 1. De computer trekt 0,134. Kleiner dan een derde? Ja. Rood, wachten wordt 1." |
-| 2 | "Licht 2. 0,847. Veel groter dan een derde. Groen, ik fiets door." |
-| 3 | "Licht 3. 0,764. Groen." (de klas zegt mee) |
-| 4 | "Licht 4. 0,255. Kleiner dan een derde. Rood, wachten wordt 2." |
-| 5 | "Licht 5. 0,495. Groen." |
-| 6 | "Alle lichten gehad. De functie geeft 2 terug. Dit was één rit; de volgende trekt vijf nieuwe getallen." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Het rode stuk is een derde van de balk, dus een derde van de lichten is rood." Haakt iemand af, laat dan de balk van slide 9 zien en ga een klik terug.
 
@@ -103,19 +95,19 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 11 | Welke regel geeft 25% kans? | D (`random.random() < 0.25`) | 1 | Teken de balk van slide 9: welk stuk is dat? |
+| 1 | 11 | Welke regel geeft 40% kans? | D (`random.random() < 0.4`) | 1 | Teken de balk van slide 9: welk stuk is dat? |
 | 2 | 12 | Schrijf de regel voor 7 van de 10 keer | `random.random() < 0.7` | 1 | Doe werkblad opdracht 1d samen |
 | 3 | 13 | Een weermodel met toeval draait één keer en geeft 12 mm regen. Is 12 mm het gemiddelde, ja of nee? | Nee | 2 | Zeg opnieuw: één run is toeval, een gemiddelde maak je uit veel runs |
-| 4 | 14 | Het gemiddelde van 1000 ritten wordt ongeveer …? | A (1,7) | 2 | Terug naar slide 10: een derde van vijf lichten |
-| 5 | 16 | `random.seed(5)` bovenaan, twee keer draaien. Wat klopt? | C (twee keer hetzelfde) | 3 | Terug naar slide 15 |
+| 4 | 14 | 10 lichten, kans 0,4: welk gemiddelde verwacht je? | A (4) | 2 | Balk van slide 9: bij 0,4 zijn 4 van de 10 lichten rood |
+| 5 | 16 | Zelfde seed, andere `KANS_ROOD`. Wat blijft gelijk? | C (de getallen van `random`) | 3 | Terug naar slide 15 |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A (`< 25`): de kans in procenten; `random.random()` is nooit groter dan 1, dus dit is altijd waar. B (`> 0.25`): omgedraaid, 75% kans. C (`== 0.25`): een getal is bijna nooit precies 0,25.
+- Moment 1, A (`< 40`): de kans in procenten; `random.random()` is nooit groter dan 1, dus dit is altijd waar. B (`> 0.4`): omgedraaid, 60% kans. C (`== 0.4`): een getal is bijna nooit precies 0,4.
 - Moment 2, `> 0.7`: omgedraaid, 30% kans. `70`: dezelfde fout als A.
 - Moment 3, ja: de leerling ziet één enkele simulatie-uitkomst aan voor het gemiddelde.
-- Moment 4, B (3,3): rekent met 10 lichten. C (5): elk licht rood. D (precies 2): verwacht een rond getal.
-- Moment 5, A: denkt dat toeval altijd verandert. D: herhaalbaar is niet hetzelfde als voorspelbaar.
+- Moment 4, B (1,7): neemt de uitkomst van het oude model over. C (10): elk licht rood. D (0,4): geeft alleen de kans.
+- Moment 5, A: denkt dat toeval altijd verandert. B of D: denkt dat de seed de uitkomst vastlegt, niet alleen de getallen.
 
 **Samen oefenen vóór het zelfstandig werken (werkblad opdracht 1a).** Doe licht 1 en 2 van opdracht 1a samen op het wisbordje voordat de klas zelf verdergaat. Geef hulp als vraag: "Wat is de grens voor rood?", "Is 0,52 kleiner dan 0,3?". Daarna maken de leerlingen licht 3 en 4 en de rest van opdracht 1 alleen af.
 
@@ -133,7 +125,7 @@ Iedereen maakt opdracht 1 (op papier, alleen, terwijl de computers opstarten) en
 | 4 | Ritten zonder wachten, narekenen | extra | klaar of huiswerk |
 | 5 | Een busrit | extra | extra |
 
-Huiswerk: havo ongeveer 10 minuten (opdracht 3), vwo ongeveer 12 minuten (opdracht 4).
+Huiswerk: havo ongeveer 10 minuten (opdracht 3), vwo ongeveer 12 minuten (opdracht 4). Wie thuis geen computer heeft, maakt het op school. Achter op het werkblad staan hints.
 
 Loop eerst langs wie bij controle 1 of 2 twijfelde. Vraag bij opdracht 1 "Hoe controleer je dat?" en bij opdracht 2 "Wat is je volgende stap?".
 
@@ -167,12 +159,12 @@ Na de les: vraag 1: `< 0.2` … %, `> 0.2` … %, anders … %. Vraag 2: nee …
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een simulatie met toeval voorspelt één uitkomst (de volgende rit) | Moment 3, ja; "Het model zegt 4 minuten" (exit-ticket, vraag 2) | Eerst één rit, dan de hele klas (slide 5) | Slide 6: de eerste rit ligt ver van het gemiddelde | [Konold (1989)](https://doi.org/10.1207/s1532690xci0601_3), samenvatting, blz. 61 |
+| Een simulatie met toeval voorspelt één uitkomst (de volgende rit) | Moment 3, ja; "Het model zegt 4 minuten" (exit-ticket, vraag 2) | Eerst één rit, dan de hele klas (slide 5) | Slide 6: bij 1 rit is het gemiddelde 1,0, bij 1000 ritten 1,69 | [Konold (1989)](https://doi.org/10.1207/s1532690xci0601_3), samenvatting, blz. 61 |
 | Als je de volgende uitkomst niet kunt voorspellen, valt er niets te zeggen | "Dat weet je niet" bij controle 4 | Eerst voorspellen, dan de balken rustig zien worden | Slide 6 en controle 4 | [Konold (1989)](https://doi.org/10.1207/s1532690xci0601_3), blz. 62 |
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit na slide 7, want opdracht 2 verklapt de ontdekking. Wie geen dobbelsteen heeft, krijgt het op slide 4, dubbelgevouwen.
 - Dobbelstenen (een per tweetal) of een dobbelsteenapp; zonder dobbelsteen de rij cijfers op het werkblad.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor opdracht 2 tot en met 5.
