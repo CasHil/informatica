@@ -1,4 +1,4 @@
-# Antwoorden O1.2: Geheugen en aandacht
+# Antwoorden O1.2: Geheugen en aandacht van de gebruiker
 
 ## Opdracht 1
 
@@ -39,7 +39,7 @@ Veelgemaakte fout: 8 brokken bij ABCDEFGH. De leerling telt dan letters in plaat
 
 **a.**
 
-| gedraging | trekt aandacht? | kenmerk |
+| wat het scherm doet | trekt aandacht? | kenmerk |
 | --- | --- | --- |
 | Melding met geluid | ja | geluid |
 | Knipperende rode stip | ja | beweging en kleur |
@@ -56,7 +56,7 @@ Veelgemaakte fout: 8 brokken bij ABCDEFGH. De leerling telt dan letters in plaat
 
 ## Opdracht 5 (vwo)
 
-**a.** Bij Miller mochten de deelnemers herhalen in hun hoofd, en daarmee houd je meer vast. Bij Cowan werd herhalen voorkomen, dus bleef alleen de echte ruimte van het werkgeheugen over: ongeveer vier.
+**a.** Bij Miller konden mensen herhalen in hun hoofd en dingen groeperen, en daarmee houd je meer vast. Cowan keek naar proeven waarin dat niet lukte. Dan blijft alleen de ruimte van het werkgeheugen over: ongeveer vier.
 
 **b.** Bij een app onthoud je de opties meestal zonder ze te herhalen, terwijl je al naar iets anders kijkt. Dan geldt vier. Wie van zeven uitgaat, denkt dat zes opties passen, maar de gebruiker houdt ze niet allemaal vast.
 
@@ -68,8 +68,10 @@ Veelgemaakte fout: 8 brokken bij ABCDEFGH. De leerling telt dan letters in plaat
 
 Eigen antwoord. Verwacht: de rij met bekende brokken gaat beter dan de willekeurige rij, al zijn ze even lang. Dat past bij het model: je telt brokken, geen tekens. Gaat het anders, dan is een goede uitleg bijvoorbeeld dat de brokken voor de klasgenoot niet bekend waren.
 
+**d.** (extra) Ja. Afkortingen uit je eigen sport of game zijn voor jou brokken en voor een ander losse letters. Een ontwerper moet dus woorden gebruiken die de gebruiker al kent, niet die hij zelf kent.
+
 ## Exit-ticket
 
-1. Doel 1. Ongeveer vier brokken. Veelgemaakte antwoorden: zeven (Miller, zonder de situatie) en elf (letters in plaats van brokken).
+1. Doel 1. Vijf brokken (PDF, SMS, WIFI, NL, FAQ). Dat past niet: er passen er ongeveer vier. Veelgemaakte fout: 15 (letters in plaats van brokken).
 2. Doel 2. Bijvoorbeeld een menu met woorden (herkennen) en een opdrachtregel of een code die je moet onthouden (herinneren). Veelgemaakte fout: twee voorbeelden van hetzelfde soort.
 3. Doel 3. Je aandacht is beperkt, en een melding trekt die weg van je taak. Veelgemaakte antwoorden: "je ogen kunnen niet scherpstellen" of "het scherm is te klein" (het oog in plaats van aandacht).

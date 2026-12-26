@@ -24,7 +24,7 @@ const kop = computed(() => [
   'Straks zie je negen woorden uit een menu.',
   'Onthoud ze. ' + rest.value + ' s',
   'Schrijf op wat je nog weet.',
-  'Kruis aan wat erbij stond.',
+  'Welke stonden erbij? Schrijf ze op.',
   'De negen woorden van het menu zijn gemarkeerd.',
 ][stap.value])
 
