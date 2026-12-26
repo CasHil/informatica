@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je kiest wat bij een systeem het belangrijkst is en wat beveiligen kost.
+
 De systemen op dit werkblad bestaan niet echt.
 
 ## Opdracht 0: tien punten verdelen per systeem
@@ -22,7 +24,7 @@ De systemen op dit werkblad bestaan niet echt.
 | geheim (vertrouwelijkheid) | alleen wie het mag, ziet het |
 | kloppend (integriteit) | gegevens zijn juist en blijven heel |
 | bereikbaar (beschikbaarheid) | je kunt erbij als het nodig is |
-| belang | hoe zwaar een eigenschap weegt: de schade bij uitval, hoog, midden of laag, met een reden |
+| belang | hoe zwaar een eigenschap weegt: de schade als het misgaat, hoog, midden of laag, met een reden |
 | afweging | een maatregel verhoogt de ene eigenschap en kan een andere verlagen |
 | beschikbaarheidspercentage | het deel van de tijd dat het systeem werkt |
 
@@ -62,12 +64,12 @@ De systemen op dit werkblad bestaan niet echt.
 
 ## Opdracht 3: de uitvaltijd uitrekenen
 
-**a.** Vul de tabel in. Rij 2 is al ingevuld.
+**a.** Vul de tabel in. Rij 1 is al ingevuld.
 
 | Beschikbaarheid | Uitval | Uitvaltijd per jaar in uren |
 | --- | --- | --- |
-| 90% | 10% | |
-| 99% | 1% | 87,6 |
+| 90% | 10% | 876 |
+| 99% | 1% | |
 | 99,9% | 0,1% | |
 | 99,99% | 0,01% | |
 
@@ -87,7 +89,7 @@ Een app werkt alleen als de app én de server werken. De beschikbaarheid van het
 
 ## Opdracht 4: de uitvaltijd met Python
 
-Deze opdracht maak je thuis.
+Deze opdracht maak je thuis. Heb je thuis geen computer, maak dan **a** en **b** op papier.
 
 ```python
 def uitval_in_uren(percentage):
@@ -137,6 +139,29 @@ Kies een systeem uit je eigen leven: een spel met een account, het wifi-netwerk 
 **a.** Geef per eigenschap hoog, midden of laag, met een reden. ........
 
 **b.** Kies één maatregel en schrijf op wat omhoog gaat en wat omlaag kan. ........
+
+**c.** Bestaat er een maatregel die niets kost? Geef een voorbeeld of leg uit waarom niet. ........
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 0, hint 1.** Vraag per systeem: wat gebeurt er als dit misgaat, en voor wie?
+- **Opdracht 0, hint 2.** Kies eerst wat bij dit systeem het minst erg is. Geef dat de minste punten.
+- **Opdracht 1, hint 1.** Wat is na de maatregel moeilijker, trager of duurder geworden?
+- **Opdracht 1, hint 2.** Bij een back-up is er een tweede kopie. Wat kan daarmee gebeuren?
+- **Opdracht 2, hint 1.** Vraag per rij: wie kan nu niet meer wat eerst wel kon?
+- **Opdracht 2, hint 2.** Zie je geen eigenschap die omlaag gaat? Denk aan geld of werk.
+- **Opdracht 3, hint 1.** Gebruik de formule uit het kader. Reken eerst 100 min het percentage uit.
+- **Opdracht 3, hint 2.** Bij b: hoeveel uur staat de winkel stil, en wat kost elk uur?
+- **Opdracht 3, hint 3.** Bij d tot en met f: reken met 0,999 en 0,99 en maak er daarna weer een percentage van.
+- **Opdracht 4, hint 1.** Reken eerst uit wat tussen de haakjes staat.
+- **Opdracht 4, hint 2.** Bij d: een uur heeft 60 minuten. Welke functie kun je opnieuw gebruiken?
+- **Opdracht 4, hint 3.** Bij f: welke vergelijking met `max_uren` is soms waar en soms niet?
+- **Opdracht 5, hint 1.** Vergelijk de twee regels uitvoer. Wat vertellen ze je niet?
+- **Opdracht 5, hint 2.** Bij c: wat kan iemand doen die bij de tekst én bij de vingerafdruk kan?
+- **Opdracht 6, hint 1.** Stel per eigenschap dezelfde vraag als bij opdracht 0.
+- **Opdracht 6, hint 2.** Bij c: kijk verder dan de drie eigenschappen. Wat kost een maatregel nog meer?
 
 ## Exit-ticket (knip af en lever in)
 

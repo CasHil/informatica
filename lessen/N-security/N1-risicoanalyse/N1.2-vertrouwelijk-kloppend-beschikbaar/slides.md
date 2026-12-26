@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
 ---
 
-# Wat weegt het zwaarst?
+# Wat beveilig je?
 
-Vertrouwelijk, kloppend, beschikbaar
+Geheim, kloppend of bereikbaar: wat weegt het zwaarst?
 
 <!--
 Les N1.2. Vorige les: N1.1 (denken als een aanvaller). Volgende les: N1.3 (kwetsbaarheden in software).
@@ -21,9 +21,7 @@ De drie eigenschappen kennen de leerlingen uit E2.1. Vandaag gaat het erom hoe z
 clicks: 1
 ---
 
-# Cijfer 7 wordt stil een 4. Wat is geraakt?
-
-Schrijf de letter op je wisbordje.
+# Je 7 wordt stiekem een 4. Wat is geraakt?
 
 <Keuze :opties="['Vertrouwelijkheid (geheim)', 'Integriteit (kloppend)', 'Beschikbaarheid (bereikbaar)']" :goed="1" />
 
@@ -45,7 +43,7 @@ clicks: 1
 
 # Tien punten, vier systemen
 
-Verdeel per systeem 10 punten over geheim, kloppend en bereikbaar.
+Verdeel per systeem 10 punten. Doe dit in tweetallen bij opdracht 0.
 
 <!--
 ONTDEKKEN (0:03 tot 0:08). Werkblad opdracht 0. Vier systemen: het dossier op de spoedeisende hulp, een weer-app, het saldo in een bank-app, het rooster op de schoolsite.
@@ -74,9 +72,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Kiezen: hoog, midden of laag, met reden
-- Noemen: wat omhoog en omlaag gaat
-- Berekenen: de uitvaltijd uit een percentage
+- Hoog, midden of laag kiezen, met reden
+- Zeggen wat omhoog en omlaag gaat
+- De uitvaltijd uit een percentage berekenen
 
 </Stagger>
 
@@ -92,7 +90,7 @@ layout: statement
 build: words
 ---
 
-# Het <Marker>belang</Marker> hangt af van de schade bij uitval
+# Hoe groter de schade, hoe groter het <Marker>belang</Marker>
 
 Per eigenschap: hoog, midden of laag. Met een reden.
 
@@ -108,8 +106,6 @@ clicks: 1
 
 # Een brandmelder op school. Welke eigenschap weegt het zwaarst?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Geheim', 'Kloppend', 'Bereikbaar']" :goed="2" />
 
 <!--
@@ -117,7 +113,7 @@ CONTROLE 2 (0:14 tot 0:15), doel 1. De bordjes gaan tegelijk omhoog, dan klik ik
 Goed: C. Een melder die niet werkt als het brandt, is de ergste uitval. Er is niets geheims aan een alarm.
 Wie B kiest, vindt een vals alarm ook vervelend, maar dat is niet erger dan geen alarm. Ik vraag: "Wat is erger: één keer te veel of één keer te weinig?"
 Wie A kiest, krijgt de vraag: "Wie zou er iets willen weten van een alarm?"
-CONTROLE 2b, doel 1, mondeling op het wisbordje: "Iemand zegt: geheim is hoog, want ik vind het belangrijk. Is dat een goede reden? Ja of nee." Goed: nee. Het belang is de schade bij uitval, geen voorkeur. Wie ja zegt, noemt een voorkeur: ik vraag "Wat gaat er mis als het uitvalt, en voor wie?"
+CONTROLE 2b, doel 1, mondeling op het wisbordje: "Iemand zegt: geheim is hoog, want ik vind het belangrijk. Is dat een goede reden? Ja of nee." Goed: nee. Het belang is de schade als het misgaat, geen voorkeur. Wie ja zegt, noemt een voorkeur: ik vraag "Wat gaat er mis als het uitvalt, en voor wie?"
 Heeft minder dan 80% het goed, dan bespreek ik nog één geval, de weer-app van slide 4, en laat ik de klas de reden zeggen.
 -->
 
@@ -126,6 +122,8 @@ clicks: 3
 ---
 
 # Elke maatregel kost iets
+
+Voorspel bij elke klik: wat gaat omhoog, wat omlaag?
 
 <Afweging
   :stappen="[
@@ -149,9 +147,7 @@ Ik zeg: een afweging los je niet altijd op door één eigenschap te kiezen; soms
 clicks: 1
 ---
 
-# Bewaker bij het archief: wat gaat omhoog en omlaag?
-
-Schrijf de letter op je wisbordje.
+# Een bewaker bij het archief. Wat verandert er?
 
 <Keuze :opties="['Geheim omhoog, bereikbaar omlaag', 'Kloppend omhoog, geheim omlaag', 'Alles gaat omhoog', 'Bereikbaar omhoog, geheim omlaag']" :goed="0" />
 
@@ -170,7 +166,7 @@ build: words
 
 # Beschikbaarheid meet je in <Marker>procenten</Marker>
 
-99% klinkt als bijna altijd. Hoeveel uur is dat per jaar?
+Een dienst werkt 99% van de tijd. Schat: hoeveel uur per jaar niet?
 
 <!--
 UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: een beschikbaarheidspercentage is een afspraak over de tijd dat het systeem werkt. Het resterende deel is de uitvaltijd.
@@ -182,7 +178,7 @@ Dit gaat over de eigenschap bereikbaar, maar het idee (een eis meetbaar maken) g
 clicks: 3
 ---
 
-# Voorspel: hoeveel uitval per jaar?
+# Voorspel: hoelang ligt het per jaar stil?
 
 <Voorspel :breed="200" :rijen="[
   { code: '99 %', uit: '87,6', bij: 'uur: ruim 3,5 dag stil' },
@@ -202,7 +198,7 @@ class: code-compact
 clicks: 1
 ---
 
-# Dezelfde som in Python
+# Dezelfde som in Python: wat print dit?
 
 ```python
 def uitval_in_uren(percentage):
@@ -228,9 +224,7 @@ Eerst laat ik de klas voorspellen wat er verschijnt, dan klik ik. Ik loop de cod
 clicks: 1
 ---
 
-# Dienst belooft 99,9%: hoeveel uur uit de lucht?
-
-Schrijf de letter op je wisbordje.
+# Een dienst belooft 99,9%. Hoeveel uur stil per jaar?
 
 <Keuze :opties="['0,9 uur', '8,8 uur', '87,6 uur', '876 uur']" :goed="1" />
 
@@ -245,7 +239,7 @@ Heeft minder dan 80% het goed, dan reken ik samen met de klas de rij op het bord
 clicks: 3
 ---
 
-# Voordoen: een digitale toets op school
+# Samen kijken: een digitale toets op school
 
 <Voorspel :breed="260" :rijen="[
   { code: 'Geheim', uit: 'hoog', bij: 'Vragen mogen niet vooraf uitlekken' },
@@ -287,16 +281,16 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1b (ingevulde afwegingen) sa
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2 en 3a tot en met 3c
-- Vwo: opdracht 2 en 3a tot en met 3g
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: maak 2 en 3a tot en met 3c.
+- Vwo: maak 2 en 3a tot en met 3g.
+- De eerste twee minuten werk je alleen.
+- Vast? Lees een hint, vraag je buur.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 1b. Klaar? Opdracht 6.
+Lastig? Begin met 1b. Klaar? Maak opdracht 6.<br>Thuis havo: 4a tot en met 4e. Thuis vwo: 4 en 5.
 
 </div>
 
@@ -304,7 +298,7 @@ Lastig? Begin met 1b. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onder aan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 5 fout had, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond, eerst langs de leerlingen die bij de wisbordjes twijfelden, en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (maatregelen en afwegingen, 5 minuten) en 3 (uitvaltijd uitrekenen, 6 minuten). Vwo: opdracht 2 (4 minuten), 3a tot en met 3c (4 minuten) en 3d tot en met 3g (twee onderdelen na elkaar, 3 minuten).
 Opdracht 4, 5 en 6 hebben een computer nodig of zijn extra: huiswerk.
@@ -312,11 +306,11 @@ Opdracht 4, 5 en 6 hebben een computer nodig of zijn extra: huiswerk.
 
 ---
 
-# Wat neem je mee uit deze les?
+# Vul het exit-ticket in
 
-1. Webagenda huisarts: hoog, midden of laag, met reden
-2. Alles met één sleutel versleuteld: wat omhoog, wat omlaag?
-3. 99,99%: hoeveel minuten uit de lucht per jaar?
+1. Webagenda huisarts: hoog, midden of laag? Waarom?
+2. Alles met één sleutel: wat omhoog, wat omlaag?
+3. 99,99%: hoeveel minuten stil per jaar?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur.

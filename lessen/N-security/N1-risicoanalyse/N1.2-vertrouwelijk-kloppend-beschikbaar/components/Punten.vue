@@ -51,7 +51,7 @@ function stap(i: number, j: number, d: number) {
 .pt-rij { margin: 12px 0; }
 .pt-naam { font-weight: 700; font-size: 20px; line-height: 1.2; }
 .pt-cel { display: grid; grid-template-columns: 30px 1fr 22px 30px; gap: 4px; align-items: center; }
-.pt-cel .les-knop { padding: 0; font-size: 18px; height: 30px; }
+.pt-cel .les-knop { padding: 0; min-width: 0; width: 30px; font-size: 18px; height: 30px; }
 .pt-spoor { height: 24px; background: var(--c-sage); border-radius: 4px; overflow: hidden; display: block; }
 .pt-balk { display: block; height: 100%; background: var(--c-forest); transition: width 0.25s ease; }
 .pt-som { font-size: 18px; color: var(--c-moss); }

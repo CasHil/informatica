@@ -110,6 +110,8 @@ def haalbaar(percentage, max_uren):
 
 **b.** (I) Open. De maatregel noemt iets echts dat omlaag kan.
 
+**c.** (I) Bijna nooit. Ook een maatregel die niets aan de drie eigenschappen schaadt, kost tijd, geld of aandacht. Een update installeren kost bijvoorbeeld een herstart. Een goed antwoord noemt een voorbeeld en wat het toch kost, of legt uit waarom de prijs heel klein kan zijn.
+
 ## Exit-ticket
 
 1. (T2, doel 1) Een goed voorbeeld: geheim hoog (medische gegevens zijn privé), kloppend hoog (een verkeerde afspraak of medicijn kan schade geven), bereikbaar midden of hoog (zonder agenda geen afspraken, maar de praktijk kan bellen). De reden telt, niet het niveau. Veelgemaakt: alle drie hoog zonder reden, of alleen een niveau.
@@ -121,4 +123,4 @@ def haalbaar(percentage, max_uren):
 - Een maatregel noemen zonder prijs. Vraag: "Wat kost het?"
 - 99% lezen als "bijna altijd": het is 87,6 uur per jaar.
 - Bij opdracht 3d tot en met 3g de percentages optellen in plaats van vermenigvuldigen.
-- Het belang als gevoel opschrijven ("ik vind geheim belangrijk") in plaats van als schade bij uitval.
+- Het belang als gevoel opschrijven ("ik vind geheim belangrijk") in plaats van als schade als het misgaat.
