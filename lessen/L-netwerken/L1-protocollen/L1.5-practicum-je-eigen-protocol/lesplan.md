@@ -39,7 +39,7 @@ De doelen komen op slide 6, na het dobbelsteenspel. Zo vindt de klas eerst zelf 
 | 0:16 | Uitleg: twee functies en een test | 9 | Laat protocol.py en de test zien | Opent protocol.py, draait de test |
 | 0:18 | Voordoen | 10, 11 | Denkt hardop bij negen klikken, controle 3 | Zegt de volgende stap |
 | 0:22 | Begeleide inoefening | 12 tot 15 | Doet de ontvanger voor, bouwt de zender met de klas, controle 4 en 5 | Opdracht 1 |
-| 0:30 | Zelfstandig werken | 16 | Loopt rond, tekent mijlpalen af | Opdracht 2 en 3 (verdieping: 2 en 4) |
+| 0:30 | Zelfstandig werken | 16 | Loopt rond, tekent mijlpalen af | Opdracht 2 en 3 (verdieping: 2a-c en 4a-c) |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 4 minuten, met een voorspelling van de klas bij elke klik.
@@ -70,10 +70,10 @@ Minder dan 80% goed? Herhaal L1.3 slide 8 in één minuut voor je het spel start
 **Slide 3 tot en met 5, 9 minuten.** Het dobbelsteenspel in tweetallen, met een dobbelsteen en zes strookjes (0 Yara, 1 kom, 2 vanavond, 3 om, 4 zeven, 5 uur). Zeg niet welke regels nodig zijn en noem tot slide 5 geen bevestigingen, time-outs of vensters.
 
 1. **Regels bedenken, 2 minuten.** Elk tweetal schrijft hoogstens drie regels voor zender en ontvanger. Vaste regel: de zender zegt "klaar" als hij denkt dat alles binnen is.
-2. **Spelen, 4 minuten.** De zender legt per ronde hoogstens drie strookjes neer. Bij 1 of 2 op de dobbelsteen raakt een strookje of een bevestiging kwijt. Ze tellen alles wat ze neerleggen; het telt alleen als het bericht compleet is bij "klaar".
+2. **Spelen, 4 minuten.** De zender legt per ronde hoogstens drie strookjes neer. Bij 1 of 2 op de dobbelsteen raakt een strookje of een bevestiging kwijt. De ontvanger dobbelt achter een boek en zegt niet of het strookje kwijt is. Een bevestiging schrijft hij met potlood op een leeg strookje, dat hij daarna uitgumt. Ze tellen alles wat ze neerleggen; het telt alleen als het bericht compleet is bij "klaar".
 3. **Nabespreken, 3 minuten.** Schrijf op het bord wie slaagde, wie de minste strookjes had en welke regels ze hadden. Vraag: "Zou jullie protocol het ook de tweede keer halen?" Op slide 5 speelt een computer het spel twintig keer.
 
-Helpende vragen: "Wat doet de ontvanger als hij hetzelfde strookje twee keer krijgt?" en "Waarom leg je er niet alle zes in?"
+Helpende vragen: "Wat doet de ontvanger als hij hetzelfde strookje twee keer krijgt?" en "Wat doe je als er na een ronde niets terugkomt?"
 
 ## Voordoen (hardop denken)
 
@@ -114,10 +114,10 @@ Wat foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 16, 15 minuten.** Begin pas als controle 4 en 5 goed gingen. Zo niet, doe opdracht 1c en 1d klassikaal en kort het zelfstandig werken in tot 10 minuten; opdracht 2d en 3 vervallen dan.
+**Slide 16, 15 minuten: 1 minuut controle 6a en 6b, 14 minuten werken.** Begin pas als controle 4 en 5 goed gingen. Zo niet, doe opdracht 1c en 1d klassikaal en kort het zelfstandig werken in tot 10 minuten; opdracht 2d en 3 vervallen dan.
 
 - Voor de timer start (1 minuut): zeg "Het aantal pakketjes per ronde heet het venster" en stel controle 6a en 6b.
-- Wat: basis opdracht 2 en 3; verdieping opdracht 2 en 4. Klaar: opdracht 5.
+- Wat: basis opdracht 2 en 3; verdieping opdracht 2a tot en met 2c en 4a tot en met 4c. Klaar: opdracht 5.
 - Hoe: in vaste tweetallen. De bestuurder typt, de navigator denkt mee; ze wisselen elke vijf minuten.
 - Hulp: eerst een hint achter op het werkblad, dan de buur, dan de docent. De eerste twee minuten loop je alleen rond.
 - Mijlpalen die je aftekent: **M1** wisselvallig 20 van 20, **M2** druk 20 van 20 met minder dan 40 berichten, **M3** ver weg 20 van 20 met minder dan 40 berichten.
@@ -125,12 +125,13 @@ Wat foute antwoorden betekenen:
 | Opdracht | Inhoud | Basis | Verdieping | Minuten |
 | --- | --- | --- | --- | --- |
 | 2a tot en met 2c | Venster toevoegen, tabel voor venster 1 tot en met 8 | in de les | in de les | 7 |
-| 2d | Beste venster kiezen en uitleggen | in de les | in de les | 2 |
+| 2d | Beste venster kiezen en uitleggen | in de les | huiswerk | 2 |
 | 3 | Drie mislukte tests lezen | in de les | huiswerk | 4 |
-| 4 | Time-out op "ver weg" (M3) | huiswerk | in de les | 10, thuis 12 |
+| 4a tot en met 4c | Time-out op "ver weg" (M3) | huiswerk | in de les | 7 |
+| 4d en 4e | Beste time-out uitleggen | huiswerk | huiswerk | 5 |
 | 5 | Eén instelling op alle kanalen, eigen kanaal | extra | huiswerk | 10 |
 
-Vraag bij opdracht 2 "Wat is je volgende stap?" en bij 3 en 4 "Hoe controleer je dat?". Geef geen cijfer. **Huiswerk:** basis opdracht 4 (12 minuten); verdieping de rest van 4, opdracht 3 en 5 (20 minuten). Wie thuis geen computer heeft, doet opdracht 3 op papier en de rest op school.
+Vraag bij opdracht 2 "Wat is je volgende stap?" en bij 3 en 4 "Hoe controleer je dat?". Geef geen cijfer. **Huiswerk:** basis opdracht 4 (12 minuten); verdieping 2d, 3, 4d, 4e en 5 (ongeveer 20 minuten). Wie thuis geen computer heeft, doet opdracht 3 op papier en de rest op school.
 
 **Beoordeling, alleen als het practicum meetelt.** Op protocol.py en het werkblad:
 
@@ -146,7 +147,7 @@ Vraag bij opdracht 2 "Wat is je volgende stap?" en bij 3 en 4 "Hoe controleer je
 **Slide 17, 4 minuten; slide 18 sluit af.** Drie vragen op een briefje met naam:
 
 1. Een test geeft "wisselvallig: goed aangekomen 0 van 20". Noem één ding dat in het protocol kan ontbreken. (doel 3; goed: bevestigingen, of opnieuw sturen)
-2. Protocol P: 20 van 20, 51,0 berichten. Protocol Q: 20 van 20, 33,6 berichten, even snel. Welk kies je en waarom? (doel 2; goed: Q)
+2. Protocol R: 14 van 20, 38 berichten. Protocol S: 20 van 20, 51 berichten. Kies R of S en leg uit waarom. (doel 2; goed: S, eerst hoe vaak het aankomt, dan de kosten)
 3. Wat snap je nog niet helemaal?
 
 Noteer na de les per vraag het percentage goed. Antwoorden als "het kanaal is slecht" of "Python" laten zien dat iemand de testregel niet kan lezen; die leerling begint met opdracht 3.
@@ -155,7 +156,7 @@ Noteer na de les per vraag het percentage goed. Antwoorden als "het kanaal is sl
 
 - **Havo:** slaat deze les over en gaat door naar L2.1.
 - **Vwo, basis:** opdracht 2 en 3 in de les, opdracht 4 thuis.
-- **Vwo, verdieping:** opdracht 2 en 4 in de les, opdracht 3 en 5 thuis. Ze ontdekken dat de beste time-out volgt uit hoe lang een pakketje en zijn bevestiging onderweg zijn.
+- **Vwo, verdieping:** opdracht 2a tot en met 2c en 4a tot en met 4c in de les; 3, 5 en de rest van 2 en 4 thuis. Ze ontdekken dat de beste time-out volgt uit hoe lang een pakketje en zijn bevestiging onderweg zijn.
 - **Sneller klaar:** opdracht 5.
 - **Meer steun nodig:** de code van opdracht 1 staat op het werkblad. Laat de leerling die overtypen en dan met 2a beginnen.
 
@@ -174,8 +175,8 @@ Noteer na de les per vraag het percentage goed. Antwoorden als "het kanaal is sl
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Het blad verklapt de bevestiging: deel het uit bij slide 9.
-- In `materiaal/`: [kanaal.py](materiaal/kanaal.py) (de nabootsing, niet aanpassen) en [protocol.py](materiaal/protocol.py) (het beginbestand). Zet ze per leerling in dezelfde map. Python 3.11 of nieuwer, in elke editor.
-- Per tweetal: een dobbelsteen, zes strookjes (0 Yara, 1 kom, 2 vanavond, 3 om, 4 zeven, 5 uur) en twee lege strookjes. Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- In `materiaal/`: [kanaal.py](materiaal/kanaal.py) (de nabootsing, niet aanpassen) en [protocol.py](materiaal/protocol.py) (het beginbestand). Zet ze per tweetal in dezelfde map. Zet beide bestanden ook in de elektronische leeromgeving. Zorg dat allebei de leerlingen aan het eind `protocol.py` hebben, voor het huiswerk. Python 3.11 of nieuwer, in elke editor.
+- Per tweetal: een dobbelsteen, zes strookjes (0 Yara, 1 kom, 2 vanavond, 3 om, 4 zeven, 5 uur) en twee lege strookjes voor de bevestigingen, met potlood en gum. Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - De kanalen: **rustig** (niets kwijt), **wisselvallig** (30% van de pakketjes en bevestigingen kwijt), **druk** (20% kwijt, hoogstens vier pakketjes per ronde), **ver weg** (20% kwijt, en alles doet er een ronde langer over).
 - Een test gebruikt vaste dobbelzaden 1 tot en met 20, dus hetzelfde protocol geeft dezelfde getallen. Een andere goede oplossing mag een paar tienden afwijken.
 - Het model is sterk vereenvoudigd: vaste rondes, vast verlies, geen echte tijd. TCP doet hetzelfde, maar met een venster dat groeit en krimpt.

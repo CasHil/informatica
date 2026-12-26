@@ -24,10 +24,12 @@ def zender(staat, ronde, bevestigd):
         staat["klaar"] = True
     uit = []
     for nummer in staat["open"]:
+        if nummer in staat["laatst"]:
+            gewacht = ronde - staat["laatst"][nummer]
+            if gewacht < staat.get("timeout", 1):
+                continue
         if len(uit) == staat.get("venster", 99):
             break
-        if nummer in staat["laatst"] and ronde - staat["laatst"][nummer] < staat.get("timeout", 1):
-            continue
         uit.append((nummer, staat["stukken"][nummer]))
         staat["laatst"][nummer] = ronde
     return uit
@@ -135,5 +137,5 @@ Mijlpaal M3: voldoet aan time-out 3, 4 en 5 (alle onder 40).
 ## Exit-ticket
 
 1. (T2) Doel 3. Er kan bevestigen ontbreken (de ontvanger meldt niets terug), opnieuw sturen ontbreken (de zender stuurt alleen één keer), of de ontvanger bevestigt niet alles. Ook goed: de zender zegt te vroeg klaar. Fout: "het kanaal is slecht" (dat is de situatie, niet de oorzaak) of "Python". Veelgemaakte antwoorden: "het kanaal is slecht", "Python", "sneller sturen".
-2. (I) Doel 2. Q: even betrouwbaar (beide 20 van 20) en even snel (6,6 rondes) maar veel zuiniger (33,6 tegen 51,0 berichten). Veelgemaakte antwoorden: P "want meer berichten is veiliger", of Q zonder getallen als reden.
+2. (I) Doel 2. S. Kijk eerst hoe vaak het bericht aankomt: S 20 van 20, R maar 14. Daarna pas naar de kosten. Veelgemaakte antwoorden: R "want 38 berichten is zuiniger", of S "want meer berichten is veiliger".
 3. Open vraag, geen label. Noteer wat leerlingen zeggen.
