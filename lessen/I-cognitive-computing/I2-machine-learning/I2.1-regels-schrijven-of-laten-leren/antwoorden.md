@@ -1,4 +1,4 @@
-# Antwoorden I2.1: Regels schrijven of laten leren
+# Antwoorden I2.1: Zelf regels schrijven of een computer laten leren
 
 ## Opdracht 1
 
@@ -60,6 +60,8 @@ Controle: gratis staat in voorbeeld 1 en 3 (+2). Pizza in 1, 3 (+2) en 4 (-1): 1
 **c.** (T2) Eigen antwoord. Controleer of de som klopt met de scores uit `print(scores)`.
 
 **d.** (I) Vaak vergist het programma zich bij een gewoon bericht met een woord dat vooral in spam stond. Voeg dan gewone berichten met dat woord toe.
+
+**e.** (I) Ja. Het programma telt alleen scores op, dus de volgorde maakt niet uit. "de koffie is gratis" (reclame) en "is de koffie gratis" (een vraag) krijgen allebei −5: dezelfde woorden, dezelfde som. Schrijf ze zonder vraagteken: split() laat een vraagteken aan het woord vastzitten. Een goed antwoord noemt twee berichten met dezelfde woorden en zegt dat de volgorde niet meetelt.
 
 ## Exit-ticket
 

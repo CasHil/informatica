@@ -1,6 +1,8 @@
-# Werkblad I2.3: Een netwerk van binnen
+# Werkblad I2.3: Hoe een neuraal netwerk werkt
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je rekent zelf met een klein netwerk dat aan of uit kiest.
 
 > **Zo rekent een neuron.** som = w1 · x1 + w2 · x2 + b. Is de som **groter dan 0**, dan is de uitvoer 1. Anders is de uitvoer 0.
 
@@ -80,9 +82,9 @@ Dit netwerk heeft twee neuronen in de verborgen laag (de laag tussen invoer en u
 
 Elk neuron heeft evenveel gewichten als invoeren, plus één bias.
 
-**a.** Een netwerk heeft 2 invoeren, 2 neuronen in de verborgen laag en 1 uitvoerneuron. Hoeveel knoppen heeft het?
+**a.** Een netwerk heeft 3 invoeren, 2 neuronen in de verborgen laag en 1 uitvoerneuron. Hoeveel knoppen heeft het?
 
-**b.** Nu heeft de verborgen laag 3 neuronen. Er zijn nog steeds 2 invoeren en 1 uitvoerneuron. Hoeveel knoppen heeft het netwerk?
+**b.** Een ander netwerk heeft 2 invoeren, 3 neuronen in de verborgen laag en 1 uitvoerneuron. Hoeveel knoppen heeft het?
 
 **c.** Elke knop van het netwerk bij **b** kan 7 waarden hebben. Hoeveel knopstanden zijn er? Schrijf het op als macht.
 
@@ -108,7 +110,7 @@ w1 = ........  w2 = ........  b = ........
 | 1 | 0 | | | | | 0 |
 | 1 | 1 | | | | | 1 |
 
-**b.** Zoek een tweede stand die ook werkt, met een andere w1.
+**b.** Zoek een tweede stand die ook werkt, met een andere w1. Schrijf w1, w2 en b op.
 
 ## Opdracht 6: het netwerk in Python (extra)
 
@@ -157,4 +159,23 @@ print(aantal)
 | --- | --- | --- | --- |
 | aantal standen | | | |
 
-**d.** De computer probeert alle 343 standen. Leg uit waarom hij er voor XOR zo weinig vindt.
+**d.** De computer probeert alle 343 standen. Leg uit waarom hij er voor XOR geen enkele vindt.
+
+**e.** Bestaat er naast XOR nog een doel dat één neuron niet kan? Zoek met je programma en schrijf de tabel op.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Begin met w1 = 1 en w2 = 1. Verander daarna alleen b.
+- **Opdracht 1, hint 2.** Bij EN: rij (1, 1) heeft som w1 + w2 + b. Die moet boven 0.
+- **Opdracht 2, hint 1.** Vul x1 en x2 in de som in. Let op de min bij Q.
+- **Opdracht 2, hint 2.** Rij (0, 1) van P: 2 · 0 + 3 · 1 − 1. Is dat groter dan 0?
+- **Opdracht 3, hint 1.** Reken eerst h1 en h2 uit. Die twee zijn de invoer van `uit`.
+- **Opdracht 3, hint 2.** Rij (0, 1): som h1 is 1 · 0 + 1 · 1 − 1.
+- **Opdracht 4, hint 1.** Tel per neuron de gewichten en tel er één bias bij.
+- **Opdracht 4, hint 2.** Bij c: bij 3 knoppen waren het 7 ** 3 standen.
+- **Opdracht 5, hint 1.** Schrijf eerst per rij h1 en h2 op. Welke paren moeten 1 geven?
+- **Opdracht 5, hint 2.** Bij (0, 0) zijn h1 en h2 allebei 0. Wat moet b dan zijn?
+- **Opdracht 6, hint 1.** Bij d: denk aan het vierkant. Wat kan één lijn niet?
+- **Opdracht 6, hint 2.** Bij e: draai in de XOR-tabel alle uitvoeren om.

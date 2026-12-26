@@ -246,9 +246,9 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | --- | --- | --- |
 | I1.1 | [Wanneer noem je een computer intelligent?](lessen/I-cognitive-computing/I1-intelligentie/I1.1-wat-noemen-we-intelligent/lesplan.md) | hv |
 | I1.2 | [Wat AI doet: waarnemen, leren, redeneren, handelen](lessen/I-cognitive-computing/I1-intelligentie/I1.2-waarnemen-leren-redeneren-handelen/lesplan.md) | hv |
-| I2.1 | [Regels schrijven of laten leren](lessen/I-cognitive-computing/I2-machine-learning/I2.1-regels-schrijven-of-laten-leren/lesplan.md) | hv |
-| I2.2 | [Leren van voorbeelden: een lijn door punten](lessen/I-cognitive-computing/I2-machine-learning/I2.2-leren-van-voorbeelden/lesplan.md) | hv |
-| I2.3 | [Een neuraal netwerk van binnen](lessen/I-cognitive-computing/I2-machine-learning/I2.3-neuraal-netwerk/lesplan.md) | hv |
+| I2.1 | [Zelf regels schrijven of een computer laten leren](lessen/I-cognitive-computing/I2-machine-learning/I2.1-regels-schrijven-of-laten-leren/lesplan.md) | hv |
+| I2.2 | [Machine learning: leren van voorbeelden](lessen/I-cognitive-computing/I2-machine-learning/I2.2-leren-van-voorbeelden/lesplan.md) | hv |
+| I2.3 | [Hoe een neuraal netwerk werkt](lessen/I-cognitive-computing/I2-machine-learning/I2.3-neuraal-netwerk/lesplan.md) | hv |
 | I2.4 | [Een AI-model trainen en testen](lessen/I-cognitive-computing/I2-machine-learning/I2.4-trainen-en-testen/lesplan.md) | hv |
 | I2.5 | [Hoe een chatbot tekst schrijft](lessen/I-cognitive-computing/I2-machine-learning/I2.5-taalmodellen-het-volgende-woord/lesplan.md) | hv |
 | I2.6 | [Wanneer gebruik je AI, en wanneer niet?](lessen/I-cognitive-computing/I2-machine-learning/I2.6-past-dit-bij-ai/lesplan.md) | hv |
