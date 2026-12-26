@@ -208,8 +208,8 @@ const stappenV = [
 UITLEG stap 1 (0:11 tot 0:15). Eén nieuw idee: verkennen. Eerst uitvoeren, dan van elke functie de functiekaart. Je hoeft niet elke regel te snappen.
 Het hele programma staat op het werkblad, met regelnummers. Hardop: "Dit programma heb ik niet geschreven. Ik verander niets voor ik weet wat elk deel doet."
 Klik 1: uitvoeren. Klik 2: waar begint het (D2.1, eerst kijken). De def-regels worden alleen opgeslagen. Regel 29 (de lijst familie) draait als eerste, dan de tests van Sam (36 tot 43): daarom staat Alle tests geslaagd bovenaan. Regel 46 is het hoofdprogramma.
-Wie klaar is: "Bedenk een groep van vier personen die samen precies 13 euro betaalt." Bijvoorbeeld leeftijd 30, 8, 8 met pas en 2: 6 + 4 + 3 + 0.
 Vóór klik 3: "Vul op je werkblad de kaart van totaal en van prijs in. Erin, eruit. Eén minuut." Werkblad, onderdeel Verkennen.
+Wie klaar is: "Bedenk een groep van vier personen die samen precies 13 euro betaalt." Bijvoorbeeld leeftijd 30, 8, 8 met pas en 2: 6 + 4 + 3 + 0.
 Klik 3, 4 en 5: de kaarten. De klas zegt voor wat erin gaat en eruit komt, daarna klik ik.
 Na klik 5: "Ik heb nog geen enkele regel gespoord. Ik weet nu wat elk deel doet, nog niet hoe. Dat is genoeg om de weg te vinden."
 Niet in deze les: het hele programma regel voor regel sporen.

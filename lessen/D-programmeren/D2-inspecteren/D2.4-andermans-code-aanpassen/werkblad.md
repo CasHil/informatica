@@ -263,7 +263,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Stopt het programma? Lees in de melding bij welke regel.
 - **Opdracht 2, hint 2.** Spring de nieuwe `if` even ver in als `if heeft_pas:`.
 - **Opdracht 3, hint 1.** Welke regels van `bon` kiezen het woord `kind` of `volwassene`?
-- **Opdracht 3, hint 2.** Er komt een derde woord bij. Begin met `elif persoon["leeftijd"] >= 65:`.
+- **Opdracht 3, hint 2.** Er komt een derde woord bij. Met welk woord zet je een extra vraag tussen `if` en `else`?
 - **Opdracht 4, hint 1.** Kijk naar `totaal`. Ook daar loop je alle personen langs.
 - **Opdracht 4, hint 2.** Begin vóór de lus met `aantal = 0`.
 - **Opdracht 5, hint 1.** Reken elke test van Sam opnieuw uit met de nieuwe prijs.
