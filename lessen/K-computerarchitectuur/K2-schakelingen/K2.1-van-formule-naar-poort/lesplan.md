@@ -83,23 +83,13 @@ Zeg erbij: "Een NOT kun je niet maken met een gewone schakelaar. Daar is de poor
 
 **Slide 10, 4 minuten.** Drie poorten, A = 0, B = 1, C = 1. Laat vóór klik 1 voorspellen welke draad geel wordt.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik begin links bij de schakelaars: A is 0, B is 1, C is 1. Een gele draad is 1, een blauwe 0." |
-| 1 | "Welke poort kan ik uitrekenen? De OR: beide ingangen zijn bekend. B is 1, dus de OR geeft 1." |
-| 2 | "De NOT heeft alleen C nodig. C is 1, de NOT draait om: 0." |
-| 3 | "Nu kan de AND: 1 en 0. Dat geeft 0. De lamp blijft uit." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Een poort reken je pas uit als al zijn ingangen bekend zijn. Dus van links naar rechts." Sluit af met moment 3 op het wisbordje (doorrekenen).
 
 **Slide 12, 4 minuten.** `(A AND B) OR NOT C` bouwen. Laat eerst voorspellen hoeveel poorten er komen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Elke letter is een schakelaar: A, B en C." |
-| 1 | "Wat moet eerst? Het haakje: een AND-poort met A en B." |
-| 2 | "NOT C: een NOT-poort met C." |
-| 3 | "Wat blijft over? De OR tussen die twee. Hij krijgt hun uitgangen, en daarna komt de lamp." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Je bouwt van binnen naar buiten. De laatste operator is de laatste poort voor de lamp." Sluit af met moment 5 op het wisbordje (schakeling).
 
@@ -129,7 +119,7 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 4 minuten: werkblad opdracht 2.**
 
-1. Jij doet 2a voor op het bord: een AND-poort met een NOT erachter. "Eén operator, één poort."
+1. Ik doe 2a voor op het bord: een AND-poort met een NOT erachter. "Eén operator, één poort."
 2. Samen 2b: vraag "Welke poort teken je het eerst?" De klas zegt waar elke poort komt.
 3. Iedereen tekent 2c alleen. Klik daarna: de schakeling verschijnt en je kunt de schakelaars aanklikken. Test A = 1, B = 0, C = 1 (lamp uit) en A = 1, B = 0, C = 0 (lamp aan).
 
@@ -137,7 +127,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 12 minuten.** Begin pas als moment 7 goed ging.
 
-De route staat op de slide: havo maakt opdracht 3, 4a tot en met 4c en 5a tot en met 5c, vwo opdracht 4, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
+De route staat op de slide: havo maakt opdracht 3, 4a tot en met 4c en 5a tot en met 5c, vwo opdracht 4, 5 en 6a tot en met 6c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 8.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -148,10 +138,11 @@ De route staat op de slide: havo maakt opdracht 3, 4a tot en met 4c en 5a tot en
 | 4d tot en met 4f | verdieping | Schakeling naar formule en tabel | huiswerk | in de les |
 | 5a tot en met 5c | synthese | Van woorden naar schakeling | in de les | in de les |
 | 5d tot en met 5f | synthese | De sirene, met acht rijen | overslaan | in de les |
-| 6 | verdieping | Alles met NAND | extra | in de les, 6d mag huiswerk |
+| 6 | verdieping | Alles met NAND | extra | 6a tot en met 6c in de les, 6d huiswerk |
 | 7 | synthese | De schakeling in Python | huiswerk | huiswerk |
+| 8 | synthese | Een lamp met drie schakelaars | extra | extra |
 
-Huiswerk: havo ongeveer 20 minuten (4d tot en met 4f en 7), vwo ongeveer 15 minuten (7 en wat nog niet af is). Opdracht 7 vraagt een computer met Python.
+Huiswerk: havo ongeveer 20 minuten (4d tot en met 4f en 7), vwo ongeveer 15 minuten (6d, 7 en wat nog niet af is). Opdracht 7 vraagt een computer met Python. Zonder computer: 7a met de hand.
 
 Wie bij moment 7 onder de balk zat, doet eerst met jou opdracht 3 (havo) of 4a (vwo). Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 3 en 4) of "Hoe controleer je dat?" (opdracht 5 en 6).
 
@@ -171,7 +162,7 @@ Doel 2 controleer je bij moment 4 en in opdracht 3. Na de les: vraag 1 goed … 
 
 - **Havo:** schakelingen van hoogstens vier poorten doorrekenen en tekenen. Geen NAND.
 - **Vwo:** opdracht 4d tot en met 4f (de schakeling voor "precies één van de twee"), de sirene in 5d tot en met 5f, en opdracht 6: met alleen NAND maak je NOT, AND en OR. Daarom kan een chipfabriek volstaan met veel poorten van één soort.
-- **Sneller klaar:** opdracht 7 in de les.
+- **Sneller klaar:** opdracht 8 in de les.
 - **Meer steun nodig:** nummer de poorten van opdracht 3 en kleur de draden met potlood.
 
 ## Misconcepties
@@ -186,7 +177,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4.
 - Wisbordjes en stiften, ruitjespapier, briefjes voor het exit-ticket.
 - Slide 4, 5 en 14 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Met **Wis** begin je opnieuw.
 - Een computer met Python voor opdracht 7 (mag thuis).

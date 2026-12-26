@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K2 Digi
 layout: cover
 ---
 
-# Van formule naar poort
+# Logische poorten
 
-Hoe een chip AND, OR en NOT uitvoert
+Hoe voert een chip AND, OR en NOT uit?
 
 <!--
 Les K2.1. Vorige les: K1.2 (tabellen en vereenvoudigen). Volgende les: K2.2 (optellen met poorten).
@@ -21,8 +21,6 @@ clicks: 1
 ---
 
 # Welke formule is gelijk aan NOT (A AND B)?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['NOT A AND NOT B', 'A OR B', 'NOT A AND B', 'NOT A OR NOT B']" :goed="3" />
 
@@ -52,7 +50,7 @@ Wat de lessen verbindt: elke les gebruikt de poorten van vandaag.
 
 # Wanneer brandt de lamp?
 
-Voorspel eerst: schrijf op werkblad opdracht 1a bij welke standen de lamp brandt.
+Voorspel eerst. Vul op het werkblad opdracht 1a in.
 
 <Kring soort="serie" />
 
@@ -67,7 +65,7 @@ Het logboek rechts vult zich met de standen die ik probeer.
 
 # En als de schakelaars naast elkaar staan?
 
-Voorspel weer eerst: opdracht 1c.
+Voorspel weer eerst. Vul opdracht 1c in.
 
 <Kring soort="parallel" />
 
@@ -85,9 +83,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Benoemen: de poorten bij hun tekening
-- Bepalen: de waarde van elke draad
-- Tekenen: een formule als schakeling
+- De drie poorten herkennen en tekenen
+- Bij elke draad 1 of 0 schrijven
+- Een formule als schakeling tekenen
 
 </Stagger>
 
@@ -119,9 +117,9 @@ clicks: 3
 # Elke operator heeft een symbool
 
 <div style="display: flex; gap: 50px; justify-content: center; margin-top: 10px">
-  <div v-click><Poort soort="AND" :naam="true" /><div class="les-bijschrift" style="font-size: 22px">1 als beide 1</div></div>
-  <div v-click><Poort soort="OR" :naam="true" /><div class="les-bijschrift" style="font-size: 22px">1 als minstens één 1</div></div>
-  <div v-click><Poort soort="NOT" :naam="true" /><div class="les-bijschrift" style="font-size: 22px">draait om</div></div>
+  <div v-click><Poort soort="AND" :naam="true" /><div class="les-bijschrift">1 als beide 1 zijn</div></div>
+  <div v-click><Poort soort="OR" :naam="true" /><div class="les-bijschrift">1 als minstens één 1 is</div></div>
+  <div v-click><Poort soort="NOT" :naam="true" /><div class="les-bijschrift">draait 1 en 0 om</div></div>
 </div>
 
 <!--
@@ -179,7 +177,7 @@ CONTROLE 3 (wisbordje): "Schrijf je bij het doorrekenen van een schakeling de fo
 clicks: 1
 ---
 
-# Nu staat A = 1, B = 0, C = 0. Wat gebeurt er?
+# A = 1, B = 0, C = 0. Wat geven de poorten?
 
 <Schakeling modus="reken" :invoer="{ A: 1, B: 0, C: 0 }" :poorten="[
   { id: 'g1', soort: 'OR', in: ['A', 'B'] },
@@ -275,9 +273,9 @@ Jij doet (2 min): 2c, A AND (B OR NOT C), alleen op papier. Na de klik laat ik d
 clicks: 1
 ---
 
-# Hoeveel poorten heeft (A OR B) AND (NOT A OR NOT B)?
+# Hoeveel poorten heeft deze formule?
 
-Elke operator wordt één poort.
+`(A OR B) AND (NOT A OR NOT B)`
 
 <Keuze :opties="['3', '4', '5', '6']" :goed="2" />
 
@@ -293,25 +291,21 @@ Het zelfstandig werken begint pas als ongeveer 80% het goed heeft. Is het minder
 # Werk nu zelf verder op het werkblad
 
 - Havo: 3, 4a, 4b, 4c, 5a, 5b en 5c
-- Vwo: 4, 5 en 6
-- De eerste twee minuten werk je alleen
+- Vwo: 4, 5, 6a, 6b en 6c
+- Eerst twee minuten alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 7. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 8. Thuis havo: 4d, 4e, 4f en 7. Thuis vwo: 6d en 7.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 7 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 8).
 Wie bij controle 7 onder de 80% zat, werkt eerst met mij aan opdracht 3 (havo) of 4a (vwo). Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Havo: opdracht 3 (4 minuten, draden doorrekenen), 4a tot en met 4c (3 minuten), 5a tot en met 5c (4 minuten). Vwo: 4 (5 minuten), 5 (4 minuten), 6 (6 minuten; 6d mag huiswerk worden).
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 is huiswerk (computer).
-Huiswerk: havo ongeveer 20 minuten (4d tot en met 4f en 7), vwo ongeveer 15 minuten (7 en wat nog niet af is).
+Havo: opdracht 3 (4 minuten, draden doorrekenen), 4a tot en met 4c (3 minuten), 5a tot en met 5c (4 minuten). Vwo: 4 (5 minuten), 5 (4 minuten), 6a tot en met 6c (3 minuten).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 is huiswerk (computer). Zonder computer doe je 7a met de hand.
+Huiswerk: havo ongeveer 20 minuten (4d tot en met 4f en 7), vwo ongeveer 15 minuten (6d, 7 en wat nog niet af is). Opdracht 8 is voor wie eerder klaar is.
 -->
 
 ---

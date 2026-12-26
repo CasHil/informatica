@@ -122,6 +122,14 @@ for a in [False, True]:
 
 Uitvoer: `0 0 0`, `0 1 1`, `1 0 1`, `1 1 0`.
 
+## Opdracht 8
+
+**a.** (T2) Lamp voor 000 tot en met 111: 0 1 1 0 1 0 0 1. De lamp brandt als een oneven aantal schakelaars aan staat.
+
+**b.** (I) Gebruik schakeling 2 van opdracht 4 twee keer: eerst op A en B, daarna op die uitkomst en C. Dat zijn 8 poorten. Een andere schakeling met dezelfde tabel is ook goed.
+
+**c.** (I) Nee. Met alleen AND en OR kan een schakelaar aanzetten de lamp nooit uit doen. Hier gaat de lamp wel uit: van 001 (aan) naar 011 (uit). Daarvoor heb je NOT nodig.
+
 ## Exit-ticket
 
 1. (R, doel 1) NOT: een driehoek met een rondje aan de uitgang. AND: een rechte rug en twee ingangen. Veelgemaakte fouten: een NOT zonder rondje, of AND en OR verwisseld.
