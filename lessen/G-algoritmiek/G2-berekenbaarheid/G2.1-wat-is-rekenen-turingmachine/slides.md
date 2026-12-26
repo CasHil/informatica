@@ -12,7 +12,7 @@ layout: cover
 Hoe weinig heeft een computer nodig?
 
 <!--
-Les G2.1. Vorige les: goed genoeg, heuristieken (G1.5; vwo daarna G1.6). Volgende les: een Turingmachine programmeren (G2.2).
+Les G2.1. Vorige les: heuristieken, snel een oplossing die goed genoeg is (G1.5; vwo daarna G1.6). Volgende les: een Turingmachine programmeren (G2.2).
 Klaarleggen: werkblad G2.1 (één per leerling, met de regelkaart en de strook van opdracht 1), wisbordjes en stiften, briefjes voor het exit-ticket.
 Slide 4 en 5 horen bij elkaar: slide 4 is de opdracht, slide 5 laat de uitkomst zien.
 -->
