@@ -108,7 +108,7 @@ Taal: Python.
 | B1.3 | [Binair zoeken: snel zoeken in een gesorteerde lijst](lessen/B-grondslagen/B1-algoritmen/B1.3-binair-zoeken/lesplan.md) | B1, D2 | hv |
 | B1.4 | [Sorteren: een lijst op volgorde zetten](lessen/B-grondslagen/B1-algoritmen/B1.4-sorteren-waarom-en-hoe/lesplan.md) | B1 | hv |
 | B1.5 | [Twee sorteeralgoritmen vergelijken](lessen/B-grondslagen/B1-algoritmen/B1.5-twee-sorteeralgoritmen-vergelijken/lesplan.md) | B1 | hv |
-| B1.6 | [Verdeel en heers: merge sort](lessen/B-grondslagen/B1-algoritmen/B1.6-merge-sort/lesplan.md) | B1 | hv |
+| B1.6 | [Merge sort: een snelle manier om te sorteren](lessen/B-grondslagen/B1-algoritmen/B1.6-merge-sort/lesplan.md) | B1 | hv |
 | B1.7 | [Efficiëntie: hoeveel stappen kost een algoritme?](lessen/B-grondslagen/B1-algoritmen/B1.7-efficientie-stappen-tellen/lesplan.md) | B1 | hv |
 | B1.8 | [Correctheid: klopt het altijd?](lessen/B-grondslagen/B1-algoritmen/B1.8-correctheid/lesplan.md) | B1 | hv |
 | B1.9 | [De kortste route vinden](lessen/B-grondslagen/B1-algoritmen/B1.9-de-kortste-route/lesplan.md) | B1, B2 | hv |

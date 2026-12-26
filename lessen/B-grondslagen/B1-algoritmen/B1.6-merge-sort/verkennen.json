@@ -3,7 +3,7 @@
     "component": "Samenvoegen",
     "slug": "twee-gesorteerde-rijen-samenvoegen",
     "titel": "Twee gesorteerde rijen samenvoegen",
-    "intro": "Twee rijen staan al van klein naar groot. De wijzers **i** en **j** wijzen naar het eerste getal dat nog niet gebruikt is; de kleinste van die twee gaat achter in de **uitkomst**. Ga met **Volgende** door de stappen.",
+    "intro": "Hoe maak je van twee gesorteerde rijen snel één rij? De wijzers **i** en **j** wijzen naar de getallen die je nu vergelijkt. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Vergelijking",
@@ -47,7 +47,7 @@
     "component": "MergeBoom",
     "slug": "merge-sort",
     "titel": "Merge sort",
-    "intro": "Merge sort knipt een rij steeds in tweeën tot er losse kaarten zijn, en voegt die dan samen tot steeds langere gesorteerde rijtjes. Bij elke stap zie je wat er gebeurt en hoeveel vergelijkingen het al zijn. Ga met **Volgende** door de stappen.",
+    "intro": "Hoe vaak moet je vergelijken om acht getallen te sorteren? Je ziet bij elke stap de rijtjes en het aantal vergelijkingen. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Samenvoegen",
@@ -60,7 +60,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Hoe vaak moet je knippen tot er alleen losse kaarten zijn?",
+        "vraag": "Hoe vaak moet je splitsen tot er alleen losse kaarten zijn?",
         "antwoord": "Drie keer: van 8 naar 4, naar 2, naar 1. Een rijtje van één kaart is al gesorteerd, dus daarna hoef je alleen nog samen te voegen."
       },
       {

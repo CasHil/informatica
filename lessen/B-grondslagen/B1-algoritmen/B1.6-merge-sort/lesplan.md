@@ -1,4 +1,4 @@
-# Lesplan B1.6: Verdeel en heers: merge sort
+# Lesplan B1.6: Merge sort: een snelle manier om te sorteren
 
 Twee stapels kaarten liggen al op volgorde. Hoe maak je er snel één stapel van? Je hoeft steeds alleen naar de twee bovenste kaarten te kijken. Met dat idee sorteren de leerlingen een rij van acht getallen: ze knippen hem op tot losse kaarten en voegen die weer samen. Dit is merge sort. Havo doet het met de hand en leest de code van het samenvoegen, vwo leest ook de recursieve functie.
 
@@ -11,10 +11,10 @@ Twee stapels kaarten liggen al op volgorde. Hoe maak je er snel één stapel van
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | B1.5 Twee sorteeralgoritmen vergelijken |
-| **Volgende les** | B1.7 Efficiëntie: stappen tellen |
+| **Volgende les** | B1.7 Efficiëntie: hoeveel stappen kost een algoritme? |
 | **Voorkennis** | selection sort en insertion sort, vergelijkingen tellen, selection sort doet op 8 getallen altijd 28 vergelijkingen (B1.4, B1.5); een lijst, een index, `len()` en `append()` (D1.13); `while` met een voorwaarde en een tellus met `i = i + 1` (D1.7); `and` (D1.6); functies met parameters en `return` (D1.10, D1.11); testen met `assert`, gewoon geval en randgeval (D2.3). Alleen vwo: recursie met basisgeval en recursieve stap (D1.28), een stuk uit een tekst met `woord[0:3]` (D1.15, opdracht 5) |
 
-Gebruik beide namen op het bord: **merge sort** (sorteren door samenvoegen), en gebruik daarna steeds merge sort. Recursie is alleen voor vwo (opdracht 4); in de les bespreek je merge sort zonder recursie en de code alleen voor `samenvoegen`. De kaartjes 1 tot en met 8 komen uit B1.5.
+Gebruik beide namen op het bord: **merge sort** (sorteren door samenvoegen), en gebruik daarna steeds merge sort. Recursie is alleen voor vwo (opdracht 4); in de les bespreek je merge sort zonder recursie en de code alleen voor `samenvoegen`. De kaartjes 1 tot en met 8 komen uit B1.5, waar de klas er twee sorteeralgoritmen mee vergeleek.
 
 ## Leerdoelen
 
@@ -89,13 +89,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slide 13, 4 minuten.** Vraag bij elke klik: "Welke zin van de animatie is dit?" Loop `samenvoegen([2, 5], [3, 4])` na en noem de waarden hardop.
 
-| Regels | Wat je zegt |
-| --- | --- |
-| 2 tot 4 | "De uitkomst is leeg, `i` en `j` wijzen naar het begin." |
-| 5 | "Zolang er in allebei nog iets over is. Waarom `<` en niet `<=`? De laatste index is `len - 1`." |
-| 6 tot 8 | "Links is kleiner of gelijk: die gaat erachter, `i` schuift door." |
-| 9 tot 11 | "Anders gaat rechts erachter, `j` schuift door." |
-| 12 | "Na de lus is één rij op. Wat over is, gaat erachter; die twee lussen staan op het werkblad." |
+De zinnen per klik staan in de notities.
 
 Zeg tegen vwo: "Het splitsen kun je met recursie in een paar regels schrijven. Dat doen jullie in opdracht 4." Haakt iemand af, ga dan terug naar slide 6.
 
@@ -105,25 +99,13 @@ Zeg tegen vwo: "Het splitsen kun je met recursie in een paar regels schrijven. D
 
 **Slide 6, 4 minuten.** Links 4 9 12 20, rechts 3 7 15 18. Zeg elke stap dezelfde twee zinnen: "Welke twee getallen wijzen `i` en `j` aan?" en "De kleinste zet ik erachter, en die wijzer schuift op."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Allebei gesorteerd. `i` en `j` wijzen naar het eerste getal. De uitkomst is leeg." |
-| 1 | "4 of 3? 3 gaat erachter, en `j` schuift op." |
-| 2 | "4 of 7? 4 gaat erachter, en `i` schuift op." |
-| 3 tot 7 | De klas zegt het getal: 7, 9, 12, 15, 18. "Nu is rechts op." |
-| 8 | "De 20 gaat er zonder vergelijken achter. Zeven vergelijkingen voor acht getallen." |
+De zinnen per klik staan in de notities.
 
 Een leerling legt uit waarom de 20 er zonder vergelijken achter gaat. Vraag dan: "Kan het meer dan zeven zijn?" Nee: hoogstens één minder dan het aantal getallen.
 
 **Slide 10, 5 minuten.** De rij 6 2 8 4 7 1 5 3 als ruit. De klas voorspelt, daarna klik je.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik splits in twee helften. Ik kijk niet naar de getallen, ik knip in het midden." |
-| 2 en 3 | "Weer in tweeën, tot losse kaarten. Een rijtje van één is gesorteerd." |
-| 4 tot 7 | "6 en 2 samenvoegen: 2 6." De klas zegt de andere paren: 4 8, 1 7, 3 5. |
-| 8 en 9 | "2 6 en 4 8: drie vergelijkingen, 2 4 6 8." De klas zegt 1 3 5 7. |
-| 10 | "Laatste keer: zeven vergelijkingen. Samen 17. Selection sort deed er 28." |
+De zinnen per klik staan in de notities.
 
 Een leerling legt na klik 3 uit waarom splitsen niet naar de getallen kijkt. Geef daarna de naam: "Dit heet merge sort, en de aanpak heet verdeel en heers: je knipt een probleem in stukjes die vanzelf opgelost zijn."
 
@@ -147,7 +129,7 @@ Wat een fout antwoord betekent:
 - Moment 2, B: gestopt na de paren. C: op waarde gesplitst in plaats van in het midden; dit is de belangrijkste fout. D: alleen gesplitst.
 - Moment 2b, ja: de leerling noemt elk sorteeralgoritme verdeel en heers.
 - Moment 3, 3 14 9 21: rijtjes achter elkaar geplakt in plaats van samengevoegd.
-- Moment 4, A: `links[i]` gelezen als het eerste getal. C: de verkeerde wijzer schuift door. D: beide fouten.
+- Moment 4, A: neemt links zonder te vergelijken. C: de verkeerde wijzer schuift door. D: beide fouten.
 
 **Slide 12, 6 minuten: werkblad opdracht 1.** Merge sort op 14 3 9 21 7 18 2 11.
 
@@ -159,7 +141,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 7 minuten.** Begin pas als moment 3 en 4 goed gingen. Alles gaat op papier.
 
-De slide noemt de route: havo maakt opdracht 2a tot en met 2d, vwo opdracht 2c, 2d, 4a en 4b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5.
+De slide noemt de route: havo maakt opdracht 2a tot en met 2d, vwo opdracht 2c, 2d, 4a en 4b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. Je kijkt mee; wat niet af is, maken ze thuis.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -169,7 +151,7 @@ De slide noemt de route: havo maakt opdracht 2a tot en met 2d, vwo opdracht 2c, 
 | 4 | verdieping | De recursieve functie | niet | 4a en 4b in de les, 4c tot en met 4e huiswerk, 4f extra |
 | 5 | verdieping | Vergelijkingen bij 16 getallen | extra | extra |
 
-Huiswerk: havo opdracht 3 (ongeveer 15 minuten), vwo opdracht 3 en 4c tot en met 4e (ongeveer 25 minuten). Loop eerst langs wie bij moment 2 C koos: die splitst nog op waarde.
+Huiswerk: havo opdracht 3 (ongeveer 15 minuten), vwo opdracht 3 en 4c tot en met 4e (ongeveer 25 minuten). Zonder computer thuis: 3a, 3c en 3f op papier, de rest op school. Loop eerst langs wie bij moment 2 C koos: die splitst nog op waarde.
 
 ## Afsluiting (exit-ticket)
 
@@ -204,7 +186,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Per tweetal de kaartjes 1 tot en met 8 uit B1.5.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per tweetal de kaartjes 1 tot en met 8 uit B1.5, of speelkaarten: aas (1) tot en met 8.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Computers met Python voor opdracht 3 en 4 (huiswerk), bijvoorbeeld Thonny. Een mislukte `assert` geeft een `AssertionError`; vóór Python 3.11 ontbreken alleen de dakjes (`^^^^`) onder de regel.
 - Unplugged, als alternatief: [Slim tellen](https://www.informaticaunplugged.nl/de-werkvormen/leren-tellen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 10 minuten): de klas telt zichzelf in tweetallen, verdeel en heers. Haal de bestanden van hun site.
