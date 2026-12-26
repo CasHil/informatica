@@ -23,7 +23,7 @@ export const stappen: Koppel[][] = [
     {
       naam: 'Updatebeleid',
       afspraak: 'Elke eerste maandag werken we alles bij.',
-      techniek: 'Updates dichten bekende kwetsbaarheden in software',
+      techniek: 'Updates dichten bekende gaten in software',
       uitE2: true,
       zonder: 'Updates blijven op "later" staan. De bekende gaten blijven open.',
     },
@@ -39,7 +39,7 @@ export const stappen: Koppel[][] = [
     {
       naam: 'Minste rechten',
       afspraak: 'Iedereen krijgt alleen de rechten die hij nodig heeft.',
-      techniek: 'Accounts met rollen: toegangsbeheer',
+      techniek: 'Accounts met rollen: niet iedereen mag alles',
       uitE2: false,
       zonder: 'Iedereen is beheerder. Eén gekaapt account kan alles zien en wissen.',
     },

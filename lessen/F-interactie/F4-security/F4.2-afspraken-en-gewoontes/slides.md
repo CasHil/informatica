@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "F4.2 Afspraken en gewoontes als beveiliging"
+title: "F4.2 Veilig werken met afspraken en gewoontes"
 info: Informatica havo/vwo, domein F Interactie, subdomein F4 Security.
 layout: cover
 ---
 
-# Afspraken die werken
+# Veilig werken met afspraken en gewoontes
 
-Mensen en techniek samen
+Acht leden, één wachtwoord. Wat gaat er mis?
 
 <!--
 Les F4.2. Vorige les: F4.1 (social engineering). Daarna volgt het eindproject (P.1); deze les bouwt daar niet op voort.
-Klaarleggen: wisbordjes en stiften, werkblad F4.2 (één per leerling), exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad F4.2 (één per leerling), exit-tickets. Deel het werkblad pas uit bij slide 16.
 Vooraf: kijk bij de exit-tickets van F4.1 (vraag 2) of de klas "stop, controleer, meld" nog kent.
 -->
 
@@ -34,6 +34,8 @@ Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het ant
 ---
 
 # Fotoclub: één account, acht leden
+
+De voorzitter maakt drie regels voor het wachtwoord:
 
 - 16 tekens met een symbool
 - Elke maand een nieuw wachtwoord
@@ -83,9 +85,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: de techniek bij een afspraak
-- Uitleggen: waarom een zware regel mislukt
-- Schrijven: een afspraak die drie vragen haalt
+- De techniek bij een afspraak noemen
+- Uitleggen waarom een zware regel mislukt
+- Een goede afspraak schrijven en testen
 
 </Stagger>
 
@@ -100,7 +102,7 @@ We behandelen zes afspraken, in drie stappen van twee. Bij elk paar: wat doet de
 clicks: 2
 ---
 
-# Elke afspraak heeft een techniek als partner
+# Bij elke afspraak hoort een techniek
 
 <Koppel :stap="1" />
 
@@ -140,6 +142,7 @@ clicks: 2
 UITLEG stap 2 (0:17 tot 0:20). Eén nieuw idee: je beperkt de schade van één persoon of één fout. Ik laat eerst de techniek voorspellen. Deze twee technieken (goedkeuringsstap, rollen) komen niet uit E2. Ik zeg dat en leg ze kort uit als "wat het systeem doet"; leerlingen hoeven ze niet te onthouden, wel de afspraak.
 Klik 1: vierogenprincipe. Het systeem laat een betaling alleen door als een tweede persoon goedkeurt. Koppel aan F4.1: een nepbericht van "de voorzitter" werkt dan niet in je eentje.
 Klik 2: minste rechten. Accounts met rollen: een nieuw lid kan foto's plaatsen, niet het account verwijderen. Als een account gekaapt wordt, is de schade klein.
+Vraag: "Acht leden, één account. Kan een nieuw lid dan minder rechten krijgen?" Nee: wie inlogt, mag alles. Voor rollen krijgt elk lid een eigen login. Dan pas zie je ook wie iets deed.
 -->
 
 ---
@@ -161,13 +164,13 @@ Heeft minder dan 80% het goed, dan zeg ik: "Wie heeft welk recht?" Dat helpt bij
 clicks: 2
 ---
 
-# Als het misgaat, helpen afspraken en logboeken
+# Als het misgaat, helpen afspraken en logbestanden
 
 <Koppel :stap="3" />
 
 <!--
 UITLEG stap 3 (0:21 tot 0:24). Eén nieuw idee: je regelt vooraf wat er gebeurt als het mis is. Het logbestand is nieuw (niet uit E2); back-up en versleuteling kennen ze uit E2.2 en E2.3.
-Klik 1: meldcultuur. Het logbestand laat zien wat er gebeurde; een melding vertelt waarom en wanneer. Koppel aan F4.1: wie zich schaamt, meldt niet (de derde stap van "stop, controleer, meld"). De afspraak is "zonder straf".
+Klik 1: meldcultuur. Het logbestand laat zien wat er gebeurde; een melding vertelt waarom en wanneer. Een logbestand laat alleen zien wie iets deed als elk lid een eigen login heeft. Koppel aan F4.1: wie zich schaamt, meldt niet (de derde stap van "stop, controleer, meld"). De afspraak is "zonder straf".
 Klik 2: incidentplan. Eén A4: wie belt wie, welk wachtwoord wijzig je eerst, waar staat de back-up. De techniek (back-up) herstelt; de afspraak zorgt dat iemand weet wat te doen.
 -->
 
@@ -196,7 +199,7 @@ clicks: 4
 - Concreet: wie, wat en wanneer
 - Makkelijker dan de omweg
 - Een techniek steunt hem
-- Meldingen worden niet gestraft
+- Melden mag, zonder straf
 
 </Stagger>
 
@@ -227,7 +230,7 @@ VOORDOEN, hardop denken (0:27 tot 0:29). Ik pas de vier vragen toe op één wens
 Voor klik 1: "Gebruik sterke wachtwoorden. Is dat concreet? Nee. Wie doet wat, wanneer? Dat weet ik niet."
 Klik 1: "Concreet: het wachtwoord van de club staat in de wachtwoordmanager, en elk lid heeft daar toegang toe."
 Klik 2: "Is het makkelijker dan de omweg? Een geeltje is makkelijk. Dus de club betaalt de manager, en nieuwe leden regelen het op hun eerste avond. Dan is dit de makkelijkste weg."
-Klik 3: "Welke techniek steunt het? Tweestapsverificatie. Dus ook die zet de club aan."
+Klik 3: "Welke techniek steunt het? Tweestapsverificatie. Maar op wiens telefoon komt de code? Deelt de club één account, dan bewaart de manager van de club ook die code. Nog beter: elk lid een eigen login."
 Klik 4: "En wat als iemand het kwijtraakt of op een nepmail klikt? Dan meldt hij het bij de penningmeester, en er volgt geen straf."
 Samen: "Nu heb ik één afspraak: Het clubwachtwoord staat alleen in de wachtwoordmanager van de club. Nieuwe leden regelen die op hun eerste avond. Tweestapsverificatie staat aan. Wie het kwijtraakt of op een nepmail klikt, meldt dat bij de penningmeester, zonder straf."
 -->
@@ -251,7 +254,7 @@ Heeft minder dan 80% het goed, dan loop ik de vier vragen van slide 13 bij elk a
 
 # Samen: een afspraak over meldingen
 
-Werkblad opdracht 1. Schrijf in tweetallen één afspraak. Welke van de vier vragen haalt hij nog niet?
+Werkblad opdracht 1. Schrijf in tweetallen één afspraak. Op welke van de vier vragen is het antwoord nog nee?
 
 <Timer :minuten="3" />
 
@@ -264,20 +267,22 @@ Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon. Heef
 
 ---
 
-# Nu jij: vijf afspraken voor de club
+# Nu jij: afspraken voor de club
 
-- Havo 2a en 2b, vwo 2a tot en met 2d
-- Alleen; twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Havo: 2a en 2b, vijf afspraken
+- Vwo: 2a tot en met 2d, drie afspraken
+- Twee minuten alleen. Vast? Hint, dan buur
 - Klaar? Opdracht 5
+
+Thuis havo: 3 en 4a. Thuis vwo: 3 en 4.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 6 en 7 goed gingen.
 Havo kiest vijf van de zes afspraken uit de les, schrijft per afspraak wie, wat en wanneer en noteert de techniek. Ongeveer twee minuten per afspraak, plus een minuut opstarten.
-Vwo: dezelfde vijf, zonder zinsbouw, en daarna 2c en 2d: voor twee afspraken de omweg die mensen zullen kiezen en hoe je de veilige weg makkelijker maakt.
-Ik zeg de zes punten: wat (havo opdracht 2a en 2b met zinsbouw, vwo 2a tot en met 2d), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, niemand levert iets in; opdracht 3 en 4 zijn huiswerk) en klaar (opdracht 5).
+Vwo schrijft er drie, zonder zinsbouw, en daarna 2c en 2d: voor twee afspraken de omweg die mensen zullen kiezen en hoe je de veilige weg makkelijker maakt.
+Ik zeg de zes punten: wat (havo opdracht 2a en 2b met zinsbouw, vwo 2a tot en met 2d), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint op het werkblad, dan de buur, dan ik), het werk (ik kijk mee, niemand levert iets in; opdracht 3 en 4 zijn huiswerk) en klaar (opdracht 5).
 Wie bij controle 6 of 7 onder de 80% bleef, werkt eerst met mij aan één afspraak van opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat met de vier vragen?".
 -->
 
@@ -285,9 +290,9 @@ Wie bij controle 6 of 7 onder de 80% bleef, werkt eerst met mij aan één afspra
 
 # Laat zien wat je meeneemt
 
-1. Noem een afspraak, techniek en risico
+1. Afspraak, techniek en wat misgaat zonder afspraak
 2. Waarom mislukt "elke week nieuw wachtwoord"?
-3. Schrijf één afspraak die drie vragen haalt
+3. Schrijf een afspraak. Bij minstens drie van de vier vragen is het antwoord ja.
 
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.

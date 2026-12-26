@@ -1,4 +1,4 @@
-# Lesplan F4.1: De mens als zwakke plek (social engineering)
+# Lesplan F4.1: Social engineering: hoe oplichters mensen misleiden
 
 Zes berichten: echt of nep? De klas stemt en laat zich ook een keer foppen door een echt bericht. Een link bewijst dus niets. Wat de neppe berichten wel gemeen hebben, is dat ze je haast geven, bang maken of iets beloven. De leerlingen herkennen die trucs, leren drie vaste stappen om te reageren en bespreken waarom iemand die erin trapt dat vaak liever verzwijgt.
 
@@ -10,9 +10,9 @@ Zes berichten: echt of nep? De klas stemt en laat zich ook een keer foppen door 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | F3.3 Gemak tegen vrijheid: een dilemma |
-| **Volgende les** | F4.2 Afspraken en gewoontes als beveiliging |
-| **Voorkennis** | eigen ervaring met nepberichten. Uit E2.1 alleen de woorden bedreiging en vertrouwelijkheid; deze les leunt daar niet op |
+| **Vorige les** | F3.3 Privacy of gemak: een dilemma |
+| **Volgende les** | F4.2 Veilig werken met afspraken en gewoontes |
+| **Voorkennis** | eigen ervaring met nepberichten. Uit E2.1 (de les over digitale bedreigingen) alleen de woorden bedreiging en vertrouwelijkheid; die zijn niet nodig |
 
 De les begint bij de ervaring van de leerlingen; "social engineering" (slide 13) is het eerste vakwoord. Zeg "phishing" alleen als de klas het al gebruikt. De les is defensief: leerlingen herkennen, controleren en melden, en schrijven nooit zelf een bericht dat iemand moet misleiden. F4.2 bouwt voort op de hefbomen en op "stop, controleer, meld".
 
@@ -86,13 +86,7 @@ Helpende vragen: "Wat doet dit bericht met je hoofd?" en "Wat wil de afzender da
 
 **Slide 16, 5 minuten.** Bericht 1 opnieuw, nu met de namen van de hefbomen. Eén klik per aanwijzing, steeds hetzelfde patroon: voel, noem, controleer.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Mijn gevoel eerst: ik schrik, want ik wacht echt op een pakket. De afzender heet PakketPunt, maar het adres zegt pakket-bezorging. Dat klopt niet." |
-| 2 | "'Beste klant.' Ze kennen mijn naam niet. Dit gaat naar heel veel mensen tegelijk." |
-| 3 | "'Binnen 2 uur.' Dat is de hefboom haast. Mijn hartslag gaat omhoog, en dat is de bedoeling. Als ik dat voel, stop ik." |
-| 4 | "'Boete' en 'vernietigd': de hefboom angst. Twee hefbomen in één bericht, dat is veel." |
-| 5 | "Ik klik niet op de link. Ik controleer via een andere weg: ik open zelf de app van de bezorger. Daarna meld ik het bij ICT-beheer en verwijder ik de mail." |
+De zinnen per klik staan in de notities.
 
 Vraag na klik 5: "Welke zin was stop? Welke controleer? Welke meld?" Een leerling wijst ze aan.
 
@@ -128,7 +122,7 @@ Wat een fout antwoord betekent:
 
 **Slide 21, 11 minuten.** Begin pas als moment 5 en 6 goed gingen. Zo niet, doe dan eerst opdracht 3a klassikaal en kort de tijd in.
 
-De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3a, 4 en 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
+Havo maakt opdracht 3 en 4, vwo opdracht 3a, 4 en 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -147,7 +141,7 @@ Het huiswerk kost havo ongeveer 10 minuten, vwo ongeveer 15. Opdracht 3b (een ec
 
 1. Welke hefbomen zie je? (doel 1: autoriteit, angst en haast)
 2. Wat doe je als eerste, en wat daarna? (doel 2: stop, controleer bij de helpdesk zelf, meld bij ICT-beheer)
-3. Waarom zeggen mensen niets na een misser? (doel 3: schaamte, angst voor straf; de aanvaller krijgt meer tijd)
+3. Waarom zeggen mensen vaak niets als ze op een nepbericht klikten? Waarom helpt dat de aanvaller? (doel 3: schaamte, angst voor straf; de aanvaller krijgt meer tijd)
 
 Na de les: per vraag goed … %. Let bij vraag 2 op antwoorden zonder "controleer" of "meld". Heeft minder dan 80% vraag 2 goed, herhaal dan aan het begin van F4.2 "stop, controleer, meld" met één voorbeeld.
 
@@ -157,7 +151,7 @@ Na de les: per vraag goed … %. Let bij vraag 2 op antwoorden zonder "controlee
 
 - **Havo:** een bericht herkennen en reageren (opdracht 3), en een melding schrijven (opdracht 4). De nadruk ligt op de drie stappen en de gewoonte om te controleren.
 - **Vwo:** daarnaast opdracht 5: waarom "let op taalfouten" steeds minder werkt, wat een openbaar profiel verraadt, en of een waarschuwing bij elke link helpt. Dat verdiept F4.2.
-- **Sneller klaar:** begin alvast aan opdracht 6.
+- **Sneller klaar:** begin alvast aan opdracht 6. Echt snel: 6d (extra).
 - **Meer steun nodig:** doe opdracht 3a met de vijf hefbomen op het bord.
 
 ## Misconcepties
@@ -174,8 +168,8 @@ Na de les: per vraag goed … %. Let bij vraag 2 op antwoorden zonder "controlee
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met alle berichten als tekst).
-- Wisbordjes en stiften, briefjes voor het exit-ticket met het helpdeskbericht erop. Er is geen computer nodig.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met alle berichten als tekst). Laat het na slide 11 omdraaien: op de tweede pagina staan de hefbomen.
+- Per leerling een wisbordje, een stift en een briefje met het helpdeskbericht van slide 22 erop geprint. Geen computer nodig.
 - Slides 5 tot 10 en 16 zijn tikbaar: een leerling mag een stukje aanwijzen. Bedien ze in het venster dat de klas ziet.
 - De adressen in de berichten eindigen op example.nl en er komt geen echte organisatie of persoon in voor.
 - Meldkanalen buiten school: de eigen bank en de Fraudehelpdesk (https://www.fraudehelpdesk.nl/fraude-melden/, geraadpleegd 8 december 2026). Noem geen meldroute van een specifieke bank.

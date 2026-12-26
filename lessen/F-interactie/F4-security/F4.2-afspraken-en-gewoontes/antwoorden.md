@@ -1,4 +1,4 @@
-# Antwoorden F4.2: Afspraken en gewoontes als beveiliging
+# Antwoorden F4.2: Veilig werken met afspraken en gewoontes
 
 ## Controlemomenten in de les
 
@@ -29,11 +29,11 @@ Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon, of "
 | Wachtwoordmanager en tweestapsverificatie | Tweestapsverificatie | Het clubwachtwoord staat alleen in de wachtwoordmanager van de club. Nieuwe leden regelen die op hun eerste avond. Tweestapsverificatie staat aan |
 | Updatebeleid | Updates dichten kwetsbaarheden | Daan werkt elke eerste maandag de apparaten en apps van de club bij |
 | Vierogenprincipe | Goedkeuringsstap | Een betaling van de club gaat pas door als Noor en Daan allebei akkoord geven |
-| Minste rechten | Rollen | Nieuwe leden kunnen foto's plaatsen, niet het account verwijderen. Alleen Noor voegt leden toe |
+| Minste rechten | Rollen | Elk lid krijgt een eigen login. Nieuwe leden kunnen foto's plaatsen, niet het account verwijderen. Alleen Noor voegt leden toe |
 | Meldcultuur | Logbestand | Wie iets raars ziet, meldt het dezelfde dag bij Noor, zonder straf |
 | Incidentplan | Back-up | Er hangt een A4 met wie wat doet bij een inbraak. Daan maakt elke maand een back-up |
 
-**b.** (T2) Elke voorbeeldafspraak hierboven haalt alle vier de vragen, als er een melding zonder straf bij staat. "Iedereen is voorzichtig" haalt vraag 1 niet. Een afspraak die nieuwe leden veel tijd kost, haalt vraag 2 niet.
+**b.** (T2) De voorbeelden halen vraag 1, 2 en 3. Vraag 4 halen ze pas als er "meldt dat bij ..., zonder straf" bij staat. "Iedereen is voorzichtig" haalt vraag 1 niet. Een afspraak die nieuwe leden veel tijd kost, haalt vraag 2 niet.
 
 **c.** en **d.** (I) (vwo) Voorbeelden:
 
@@ -75,6 +75,8 @@ De verbetering werkt als de veilige weg minder stappen heeft dan de omweg.
 3. Noor logt alle andere apparaten uit.
 4. Daan haalt de foto's terug uit de back-up (waar staat de back-up: bijvoorbeeld op een schijf bij Daan) en verwijdert de vreemde foto's.
 5. Noor vertelt het de club en schrijft op wat er gebeurde, zonder iemand de schuld te geven.
+
+Extra vraag (I): bijvoorbeeld: Noor is op vakantie en niemand anders kan bij het account. Goed is een geval met een aangepaste regel, zoals een vervanger aanwijzen.
 
 ## Exit-ticket
 
