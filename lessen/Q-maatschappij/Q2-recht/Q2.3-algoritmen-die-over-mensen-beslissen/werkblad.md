@@ -14,11 +14,19 @@ Is het besluit uitsluitend geautomatiseerd? Dat is: het systeem beslist en een m
 
 **a.** Een webwinkel keurt een betaling automatisch goed of af op basis van een score. Niemand kijkt mee.
 
+..........................................................................................
+
 **b.** Bij de gemeente krijgt een medewerker 300 scores per dag. Hij heeft een knop "akkoord", ziet het dossier niet en mag niet afwijken.
+
+..........................................................................................
 
 **c.** Een medewerker krijgt de score als advies, leest het dossier, belt de aanvrager en wijkt in één op de tien gevallen af.
 
+..........................................................................................
+
 **d.** Een bank gebruikt een kredietscore van een ander bedrijf. De medewerker van de bank volgt die score bijna altijd. Volgens de Europese rechter kan zo'n score zelf een geautomatiseerd besluit zijn, ook al tekent de bank. Leg uit waarom. Gebruik de woorden "in beslissende mate" (dat is: de score bepaalt het besluit grotendeels).
+
+..........................................................................................
 
 ## Opdracht 2: herschrijf een brief
 
@@ -26,9 +34,25 @@ Yara krijgt een brief van Gemeente Dorpsveld: "Uw aanvraag is geselecteerd voor 
 
 **a.** Welke van de vier briefvragen beantwoordt de brief?
 
+..........................................................................................
+
 **b.** Bereken de score van Yara. Laat zien hoe.
 
+..........................................................................................
+
 **c.** Schrijf de brief opnieuw, zodat hij alle vier de briefvragen beantwoordt. Gebruik 5 of 6 zinnen.
+
+..........................................................................................
+
+..........................................................................................
+
+..........................................................................................
+
+..........................................................................................
+
+..........................................................................................
+
+..........................................................................................
 
 ## Opdracht 3: het echte geval
 
@@ -36,9 +60,15 @@ Bij de kinderopvangtoeslag gebruikte de Belastingdienst/Toeslagen een risicomode
 
 **a.** Welke van de vier briefvragen bleven volgens deze feiten onbeantwoord?
 
+..........................................................................................
+
 **b.** Er zijn drie waarborgen: een mens die echt meekijkt, uitleg en herstel. Kies er twee die ontbraken en leg bij elk uit waarom.
 
+..........................................................................................
+
 **c.** Wie was verantwoordelijk? Waarom is "het algoritme" geen goed antwoord?
+
+..........................................................................................
 
 ## Opdracht 4: een controle die zichzelf bevestigt
 
@@ -61,13 +91,31 @@ for ronde in range(1, 6):
 
 **a.** Bereken welk deel van de vondsten aan de start uit Zuid komt, in procenten met één decimaal.
 
+..........................................................................................
+
 **b.** Voorspel: is dat aandeel na vijf rondes groter, kleiner of even groot?
+
+..........................................................................................
 
 **c.** Voer de code uit. Schrijf de uitvoer op.
 
+..........................................................................................
+
+..........................................................................................
+
+..........................................................................................
+
+..........................................................................................
+
+..........................................................................................
+
 **d.** Verander `70` en `30` in `50` en `50`. Wat gebeurt er nu met het aandeel van Zuid?
 
+..........................................................................................
+
 **e.** Waarom merkt het systeem zelf niet dat het zichzelf bevestigt?
+
+..........................................................................................
 
 ## Opdracht 5: stel eisen aan het systeem
 
@@ -75,7 +123,15 @@ Dorpsveld wil de wijk laten meetellen, omdat in Zuid vroeger meer fouten zijn ge
 
 **a.** Waarom is dat een slecht argument? Gebruik de woorden "gecontroleerd" en "gevonden".
 
+..........................................................................................
+
 **b.** Schrijf drie eisen aan het systeem van Dorpsveld, elk in één zin: één over de mens, één over uitleg en één over herstel.
+
+..........................................................................................
+
+..........................................................................................
+
+..........................................................................................
 
 ## Opdracht 6: zoek een echt algoritme (extra)
 
@@ -83,11 +139,19 @@ Zoek op de computer in het Algoritmeregister van de Nederlandse overheid (algori
 
 **a.** Van welke organisatie is het algoritme?
 
+..........................................................................................
+
 **b.** Wat doet het algoritme?
+
+..........................................................................................
 
 **c.** Welke van de vier briefvragen beantwoordt het register?
 
+..........................................................................................
+
 **d.** Bestaat er een brief die alle vier de briefvragen beantwoordt en toch oneerlijk is? Geef een voorbeeld en leg het uit in twee zinnen.
+
+..........................................................................................
 
 ## Hints
 

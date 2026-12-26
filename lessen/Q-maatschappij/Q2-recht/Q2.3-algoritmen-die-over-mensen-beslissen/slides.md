@@ -61,7 +61,7 @@ Eerst speel ik de burger: één aanvraag, één uitkomst. Daarna mogen jullie on
 ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Het beeld hangt niet af van het aantal klikken.
 Stap 1, modus Burger (2 minuten): stel ik 2 verhuizingen, wisselend inkomen, wijk Zuid en geen fout in en klik ik op "Beoordeel". Uitkomst: extra controle. Meer zien ze niet.
 De klas let op welk kenmerk de uitkomst verandert. Een leerling verklaart waarom dezelfde aanvraag in Zuid anders uitvalt dan in Noord.
-Ik vraag in tweetallen: "Waarom wordt Noor gecontroleerd? Schrijf je gok op." Ik laat twee gokken horen.
+Ik noem de aanvrager Noor en vraag in tweetallen: "Waarom wordt Noor gecontroleerd? Schrijf je gok op." Ik laat twee gokken horen.
 Stap 2, modus Onderzoeker (5 minuten): de klas dicteert aanvragen. Ik vraag steeds: "Wat verander je, en wat verwacht je?" Ik verander één ding tegelijk. Goede reeks: 2 verhuizingen, wisselend, Noord (score 40, geen controle); dezelfde aanvraag in Zuid (65, controle); 0 verhuizingen, vast, Zuid (25).
 De klas ontdekt: wijk Zuid telt zwaar, en dezelfde persoon in een andere wijk krijgt een andere uitkomst. Dat zie je alleen als je onbeperkt mag proberen.
 Pas als de klas de regel zelf heeft geformuleerd, klik ik op "Toon de regel" (10 per verhuizing, 20 wisselend inkomen, 25 wijk Zuid, 15 eerdere fout, grens 50).
@@ -184,7 +184,7 @@ clicks: 1
 
 # Welke afwijzing is goed uitgelegd?
 
-<Keuze :opties="['Afgewezen: risicoscore te hoog.', 'Het systeem besliste. Wij kunnen er niets aan doen.', 'Afgewezen door een medewerker. Reden: score 65.', 'Afgewezen door een medewerker: verhuizingen 20, inkomen 20, wijk 25. Samen 65, grens 50. Bezwaar binnen zes weken.']" :goed="3" />
+<Keuze :opties="['Afgewezen: risicoscore te hoog.', 'Het systeem besliste. Wij kunnen er niets aan doen.', 'Afgewezen door een medewerker. Reden: score 55.', 'Afgewezen door een medewerker: te laat betaald 30, geen vast werk 25. Samen 55, grens 50. Bezwaar binnen zes weken.']" :goed="3" />
 
 <!--
 CONTROLE 2 (0:23 tot 0:24), doel 2. Alle bordjes gaan tegelijk omhoog.
@@ -284,17 +284,18 @@ Heeft minder dan 80% het goed, dan doe ik werkblad opdracht 1a samen met de klas
 
 # Werk nu zelf verder op het werkblad
 
-- Basis: maak opdracht 1a tot c en 2.
-- Verdieping: maak opdracht 1b tot d en 5.
+- Basis: maak opdracht 1a, b, c en 2.
+- Verdieping: maak opdracht 1b, c, d en 5.
 - Werk eerst twee minuten zonder hulp.
 - Vast? Lees een hint, vraag je buur.
 
-Thuis basis: 3. Thuis verdieping: 2, 3 en 4.
+Klaar? Begin aan je huiswerk. Thuis basis: 3. Thuis verdieping: 2, 3 en 4.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Ik begin pas als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 1a klassikaal en kort ik het zelfstandig werken in tot 7 minuten.
+Iedereen kiest zelf basis of verdieping. Wie bij controle 3 of 4 fout had, doet basis.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan de buur, dan ik), het werk (ik kijk mee) en klaar (beginnen aan het huiswerk).
 Ik loop rond, begin bij wie bij controle 3 of 4 twijfelde en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Alles is op papier; geen computer nodig. Opdracht 4 (Python) is huiswerk voor de verdieping.

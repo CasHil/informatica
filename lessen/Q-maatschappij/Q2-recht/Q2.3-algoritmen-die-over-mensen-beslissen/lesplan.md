@@ -68,7 +68,7 @@ Vraag daarna, met een naamstokje: "Met welk recht uit de AVG zie je welke gegeve
 **Slides 3 tot en met 5, 9 minuten.** Zeg nog niets over rechten of artikelen.
 
 1. Slide 3: Gemeente Dorpsveld laat een systeem kiezen wie bij de kamerhuursubsidie extra gecontroleerd wordt.
-2. Slide 4, modus **Burger** (2 minuten): vul in 2 verhuizingen, wisselend inkomen, wijk Zuid, geen fout, en klik op **Beoordeel deze aanvraag**. Uitkomst: extra controle, zonder score. Tweetallen schrijven op waarom Noor gecontroleerd wordt.
+2. Slide 4, modus **Burger** (2 minuten): vul in 2 verhuizingen, wisselend inkomen, wijk Zuid, geen fout, en klik op **Beoordeel deze aanvraag**. Uitkomst: extra controle, zonder score. Noem de aanvrager Noor. Tweetallen schrijven op waarom Noor gecontroleerd wordt.
 3. Modus **Onderzoeker** (5 minuten): de klas dicteert aanvragen, één verandering tegelijk. Vraag steeds: "Wat verander je, en wat verwacht je?" Goede reeks: Noord (40, geen controle), dezelfde aanvraag in Zuid (65, controle), 0 verhuizingen, vast, Zuid (25).
 4. Klik op **Toon de regel** pas als de klas hem zelf heeft gezegd. Vraag: "Welk kenmerk kan een proxy zijn, zoals in I2.6, en waarvoor?" (wijk, bijvoorbeeld voor afkomst)
 5. Slide 5: vraag één leerling: "Wat zou je als burger willen weten?" Laat het antwoord op het bord staan.
@@ -137,7 +137,7 @@ Sommige leerlingen of hun ouders kennen dit geval misschien. Blijf bij de feiten
 | 5 | Eisen aan het systeem | extra | in de les | 5 minuten |
 | 6 | Het Algoritmeregister (computer) | extra | extra | 10 minuten |
 
-In de les is alles op papier; opdracht 4 en 6 vragen een computer. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1a. Vraag bij het rondlopen: "Hoe weet je dat die mens echt meebeslist?"
+In de les is alles op papier; opdracht 4 en 6 vragen een computer. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1a. Leerlingen kiezen zelf basis of verdieping. Vraag bij het rondlopen: "Hoe weet je dat die mens echt meebeslist?"
 
 **Huiswerk:** basis ongeveer 10 minuten (opdracht 3), verdieping ongeveer 30 minuten (opdracht 2, 3 en 4). Opdracht 4 vraagt een computer met Python. Geen computer thuis? Dan op een computer op school.
 
