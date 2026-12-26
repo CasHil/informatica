@@ -22,7 +22,7 @@ Aan het eind van de les kan de leerling:
 2. rijen **tellen** met `COUNT(*)`, ook na een `WHERE`, en zeggen dat het resultaat één rij met één getal is (toepassen). Je laat het zien door het getal en het aantal rijen van het resultaat op te schrijven;
 3. per groep **tellen** met `GROUP BY` en voorspellen hoeveel resultaatrijen dat geeft (toepassen). Je laat het zien door te zeggen hoeveel resultaatrijen er komen en wat erin staat.
 
-De doelen komen pas op slide 6, na de ontdekking: de klas telt eerst zelf de cijfers per vak en ziet dat je het best eerst gelijke waarden bij elkaar zet en dan per hoop telt.
+De doelen komen pas op slide 6, na de ontdekking: de klas telt eerst zelf de cijfers per vak en ziet dat je het best eerst gelijke waarden bij elkaar zet en dan per stapel telt.
 
 Aanname: de klas kan uit C5.2 een vraag over één tabel vertalen met `SELECT`, `FROM`, `WHERE` en `AND`. Alles gaat vandaag per `vak_id` of `leerling_id`; de namen erbij zoeken kan pas met `JOIN` (C5.4). `HAVING`, `DISTINCT`, `LIMIT` en `COUNT(kolom)` komen niet voor; `AVG`, `MAX` en `MIN` alleen bij vwo.
 
@@ -66,7 +66,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3, 4, 5 | Eerst gelijke waarden bij elkaar zetten, dan per hoop tellen (zelf ontdekt) | Nog geen SQL |
+| 0 | 3, 4, 5 | Eerst gelijke waarden bij elkaar zetten, dan per stapel tellen (zelf ontdekt) | Nog geen SQL |
 | 1 | 7 | `ORDER BY` sorteert op een kolom, `DESC` draait om | Twee kolommen (vwo), `LIMIT` |
 | 2 | 9 | `COUNT(*)` maakt van de rijen één getal; `AS` geeft een naam | `AVG`, `MAX`, `MIN` (vwo), `DISTINCT` |
 | 3 | 11 | `GROUP BY` maakt één groep per waarde en telt per groep | `HAVING`, twee kolommen |
@@ -74,13 +74,13 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 **Slides 3 tot 5, 7 minuten.** Zeg tot slide 6 niets over `ORDER BY`, `COUNT` of `GROUP BY`.
 
 1. Slide 3 (3 minuten): werkblad opdracht 1. Tweetallen tellen de cijfers per vak en schrijven op hoe ze het deden. Zoek twee verschillende aanpakken: streepjes per vak, of eerst sorteren.
-2. Slide 4 (3 minuten): vraag eerst "Wat zou jij met deze rijen doen?" Klik 1: de rijen schuiven op `vak_id`. Klik 2: elke hoop een kleur. Klik 3: één regel per hoop met het aantal.
-3. Vraag: "Waar is vak 4?" Vak 4 heeft geen cijfers, dus er is geen hoop.
+2. Slide 4 (3 minuten): vraag eerst "Wat zou jij met deze rijen doen?" Klik 1: de rijen schuiven op `vak_id`. Klik 2: elke stapel een kleur. Klik 3: één regel per stapel met het aantal.
+3. Vraag: "Waar is vak 4?" Vak 4 heeft geen cijfers, dus er is geen stapel.
 4. Slide 5 (1 minuut): een leerling zegt de ontdekking in eigen woorden.
 
 **Slides 7, 9 en 11.** Laat steeds eerst voorspellen: wie bovenaan staat (7), hoeveel rijen het resultaat heeft (9) en hoeveel groepen er komen (11). Een leerling legt daarna uit wat er gebeurde.
 
-**Verbinding:** `GROUP BY` is het bij elkaar zetten van slide 4, `COUNT(*)` het tellen per hoop. Zeg op slide 13: "Zie je de kleuren van de hopen van daarnet?"
+**Verbinding:** `GROUP BY` is het bij elkaar zetten van slide 4, `COUNT(*)` het tellen per stapel. Zeg op slide 13: "Zie je de kleuren van de stapels van daarnet?"
 
 ## Voordoen (hardop denken)
 
@@ -88,7 +88,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 De zinnen per klik staan in de notities.
 
-Zeg daarna de volgorde van de delen: `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `ORDER BY`. "Ik schrijf SELECT eerst op, maar de computer doet het pas na FROM, WHERE en GROUP BY." Haakt iemand af, ga dan terug naar de hopen van slide 4.
+Zeg daarna de volgorde van de delen: `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `ORDER BY`. "Ik schrijf SELECT eerst op, maar de computer doet het pas na FROM, WHERE en GROUP BY." Haakt iemand af, ga dan terug naar de stapels van slide 4.
 
 Vraag: "Waarom verdwijnt vak 2 bij klik 5?" Vak 2 heeft geen cijfers na 31 oktober, dus geen groep.
 
@@ -122,25 +122,25 @@ Wat de foute antwoorden betekenen:
 
 **Slide 16, 11 minuten.** Begin pas als moment 3 en 4 goed gingen. Zo niet, doe dan eerst samen "de cijfers van vak 3, het hoogste bovenaan".
 
-Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opstarten kost zo'n drie minuten. De eerste twee minuten werkt iedereen zonder hulp. De slide noemt de route: iedereen opdracht 3 en 4, daarna havo 5a en 5b, vwo 6a en 6b. Wie klaar is, maakt opdracht 7. Wie vastzit, leest een hint achter op het werkblad.
+Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opstarten kost zo'n drie minuten. De eerste twee minuten werkt iedereen zonder hulp. De slide noemt de route: havo opdracht 3 en 4, dan 5a en 5b; vwo 3c, 3d, 4b, 4c, dan 6a en 6b. Wie klaar is, maakt opdracht 7. Wie vastzit, leest een hint achter op het werkblad.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | ontdekken | Cijfers per vak tellen | samen | samen |
 | 2 | vastzetting | Twee vragen vertalen | samen | samen |
-| 3 | vastzetting | Twee zoekopdrachten aanpassen, twee schrijven, en voorspellen | in de les | in de les |
-| 4 | vastzetting | Uitvoeren, vergelijken, twee fouten bekijken | in de les | in de les |
+| 3 | vastzetting | Twee zoekopdrachten aanpassen, twee schrijven, en voorspellen | in de les | c en d in de les, a en b vervallen |
+| 4 | vastzetting | Uitvoeren, vergelijken, twee fouten bekijken | in de les | b en c in de les, a vervalt |
 | 5 | verdieping | Onvoldoendes per vak en per leerling, sorteren | a, b in de les; c tot en met e huiswerk | extra |
 | 6 | verdieping | Twee kolommen sorteren, gemiddelde, `WHERE` tegenover `GROUP BY` | niet | a, b in de les; c tot en met e huiswerk |
 | 7 | synthese | Dezelfde telling met een dictionary in Python | a huiswerk | huiswerk |
 
-Wie bij moment 3 of 4 fout zat, maakt eerst 3a samen met jou. Vraag bij het rondlopen: "Hoe controleer je dat je telling klopt?" Is er geen computer, doe opdracht 4 dan klassikaal op het scherm.
+Moment 3 fout: begin met jou aan 3c. Moment 4 fout: 3a. Vraag bij het rondlopen: "Hoe controleer je dat je telling klopt?" Is er geen computer, doe opdracht 4 dan klassikaal op het scherm.
 
 **Huiswerk:** havo ongeveer 15 minuten (5c tot en met 5e en 7a), vwo ongeveer 20 minuten (6c tot en met 6e en 7a tot en met 7c, met 7d als extra). Zonder computer schrijft de leerling opdracht 7 op papier.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 17, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
+**Slide 17, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat geeft `SELECT COUNT(*) FROM cijfers WHERE vak_id = 3;`? (doel 2, antwoord: één rij met het getal 8)
 2. Schrijf de zoekopdracht: alle voornamen, van Z naar A. (doel 1, antwoord: `SELECT voornaam FROM leerlingen ORDER BY voornaam DESC;`)
@@ -165,7 +165,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: 3 rijen … %, 8 …
 | --- | --- | --- | --- | --- |
 | Sorteren | `ORDER BY` | De rijen van het resultaat in een volgorde zetten | `ORDER BY voornaam DESC` | `WHERE`, dat rijen weglaat |
 | Tellen | `COUNT(*)` | Het aantal rijen als één getal teruggeven | `SELECT COUNT(*) FROM cijfers`: één rij met 24 | De rijen zelf teruggeven |
-| Groep | groep | Alle rijen met dezelfde waarde in de kolom van `GROUP BY` (in de ontdekking: "hoop") | De 10 cijfers van vak 1 | Eén losse rij |
+| Groep | groep | Alle rijen met dezelfde waarde in de kolom van `GROUP BY` (in de ontdekking: "stapel") | De 10 cijfers van vak 1 | Eén losse rij |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |

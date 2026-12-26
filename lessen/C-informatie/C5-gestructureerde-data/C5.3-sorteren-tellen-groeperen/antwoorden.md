@@ -10,7 +10,7 @@ Alle zoekopdrachten zijn uitgevoerd met Python 3 (`sqlite3`, via `vraag.py`) op 
 | --- | --- | --- | --- | --- |
 | aantal cijfers | 10 | 6 | 8 | 0 |
 
-**b.** (T2) Goede aanpakken: streepjes per vak_id terwijl je de kolom afloopt; of eerst alle rijen van vak 1 aanstrepen, dan vak 2, enzovoort; of de rijen eerst op vak_id sorteren en dan per blok tellen. Alle drie zijn dezelfde twee stappen: gelijke waarden bij elkaar zetten, dan per hoop tellen. Dat is wat `GROUP BY` met `COUNT(*)` doet.
+**b.** (T2) Goede aanpakken: streepjes per vak_id terwijl je de kolom afloopt; of eerst alle rijen van vak 1 aanstrepen, dan vak 2, enzovoort; of de rijen eerst op vak_id sorteren en dan per blok tellen. Alle drie zijn dezelfde twee stappen: gelijke waarden bij elkaar zetten, dan per stapel tellen. Dat is wat `GROUP BY` met `COUNT(*)` doet.
 
 **c.** (T1) Ja: 10 + 6 + 8 + 0 = 24 rijen. Vak 4 (Biologie) heeft nog geen cijfers, dus 0.
 
@@ -80,7 +80,7 @@ Bij 3d zeggen veel leerlingen "8 rijen". Fenna heeft geen cijfers, dus er is gee
 | `SELECT vak_id, COUNT(*) AS aantal FROM cijfers GROUP BY vak_id WHERE aantal > 5;` | `Fout: near "WHERE": syntax error` |
 
 **c.** (I) Eerste: zonder `GROUP BY` telt `COUNT(*)` alle 24 rijen als één groep, en SQLite zet er een willekeurige `vak_id` naast (hier 1). Dat getal betekent niets. Andere databases geven hierbij een foutmelding. Regel: elke kolom in `SELECT` is de kolom waarop je groepeert, of een telling.
-Tweede: `WHERE` hoort vóór `GROUP BY`; de volgorde van de delen ligt vast. (Filteren op een telling kan wel, met `HAVING`; dat staat niet in deze les.) De tekst van de melding kan per SQLite-versie iets verschillen.
+Tweede: `WHERE` hoort vóór `GROUP BY`; de volgorde van de delen ligt vast. Alleen verplaatsen helpt niet: met `WHERE` vóór `GROUP BY` krijg je `misuse of aggregate: COUNT()`. `WHERE` kiest de rijen, en dan is er nog niet geteld. Vraagt iemand hoe het wel kan: dat heet `HAVING` en hoort niet bij deze les. De tekst van de melding kan per SQLite-versie iets verschillen.
 
 ## Opdracht 5 (havo)
 

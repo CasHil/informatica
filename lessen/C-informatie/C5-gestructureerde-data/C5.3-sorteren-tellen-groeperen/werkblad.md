@@ -66,6 +66,10 @@ Bij de opdrachten gebruik je deze drie tabellen. Het zijn dezelfde als vorige le
 > GROUP BY kolom
 > ORDER BY kolom;
 > ```
+>
+> `WHERE` kiest de rijen vóór het tellen. In `WHERE` kun je dus niet vragen naar een aantal.
+>
+> Tel je per groep? Zet dan in `SELECT` alleen de kolom van `GROUP BY` en de telling.
 
 ## Opdracht 1: tel de cijfers per vak
 
@@ -128,7 +132,7 @@ Pas eerst twee zoekopdrachten aan (a en b) en schrijf er daarna zelf twee (c en 
 
 Start `vraag.py` (of het programma in de browser met `schooldb.sql`), zoals je docent liet zien.
 
-**a.** Voer 3a tot en met 3d uit. Bij welke klopte je voorspelling niet? Schrijf op wat je verkeerd las.
+**a.** Voer 3a tot en met 3d uit. Bij welke klopte je voorspelling niet? Welk deel van de zoekopdracht had je verkeerd begrepen?
 
 ........................................................................................................
 
@@ -139,7 +143,7 @@ Start `vraag.py` (of het programma in de browser met `schooldb.sql`), zoals je d
 | `SELECT vak_id, COUNT(*) FROM cijfers;` | |
 | `SELECT vak_id, COUNT(*) AS aantal FROM cijfers GROUP BY vak_id WHERE aantal > 5;` | |
 
-**c.** Leg bij elke zoekopdracht van b uit wat er mis is.
+**c.** Leg bij elke zoekopdracht van b uit wat er mis is. De eerste geeft geen foutmelding. Hoort het getal 24 echt bij die ene `vak_id`?
 
 De eerste: ........................................................................................
 
@@ -199,7 +203,7 @@ from schooldata import lees_tabel
 cijfers = lees_tabel("cijfers")
 ```
 
-**a.** Schrijf een programma dat met een lus en een dictionary telt hoeveel cijfers elk vak_id heeft. Print de dictionary en vergelijk met 1a.
+**a.** Schrijf een programma dat met een lus en een dictionary telt hoeveel cijfers elk vak_id heeft. Print de dictionary en vergelijk met 1a. Kwijt hoe dat ging? Staat de sleutel er al in, tel er dan 1 bij op. Anders zet je hem erin met waarde 1.
 
 **b.** (vwo) Pas het programma aan zodat het alleen de onvoldoendes telt (onder 5.5).
 

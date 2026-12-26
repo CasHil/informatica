@@ -41,7 +41,6 @@ Zeg erna: "Je kreeg rijen terug. Vandaag laten we de database sorteren en tellen
 
 ---
 layout: statement
-build: lines
 ---
 
 # Hoeveel cijfers heeft elk vak?
@@ -51,7 +50,7 @@ Tel in tweetallen, op je werkblad. Bedenk een slimme manier.
 <!--
 ONTDEKKEN (0:03 tot 0:06). Werkblad opdracht 1: de tabel cijfers staat op het werkblad (24 rijen, kolom vak_id). Vier vakken: 1, 2, 3 en 4.
 In tweetallen 2,5 minuten: tel per vak_id hoeveel cijfers er zijn. Noteer het antwoord en hoe je het deed. Ik zeg nog niets over groeperen.
-Loop rond en kijk hoe ze tellen: streepjes per vak? Hoopjes? Alles onder elkaar zetten? Zoek twee leerlingen met een verschillende aanpak voor slide 4.
+Loop rond en kijk hoe ze tellen: streepjes per vak? Stapeltjes? Alles onder elkaar zetten? Zoek twee leerlingen met een verschillende aanpak voor slide 4.
 Goed: vak 1: 10, vak 2: 6, vak 3: 8, vak 4: 0 (Biologie heeft nog geen cijfers). Samen 24.
 -->
 
@@ -67,18 +66,18 @@ const gesorteerd = [0, 3, 6, 9, 11, 14, 18, 19, 20, 21, 1, 4, 7, 12, 15, 16, 2, 
 const stappen = [
   {},
   { volgorde: gesorteerd, zeg: 'Gesorteerd op vak_id: dezelfde nummers staan bij elkaar.' },
-  { volgorde: gesorteerd, groep: 'vak_id', zeg: 'Elke hoop heeft een kleur. Je ziet hoe groot elke hoop is.' },
-  { volgorde: gesorteerd, groep: 'vak_id', uit: { kolommen: ['vak_id', 'aantal'], rijen: [[1, 10], [2, 6], [3, 8]] }, zeg: 'Eén regel per hoop, met het aantal.' },
+  { volgorde: gesorteerd, groep: 'vak_id', zeg: 'Elke stapel heeft een kleur. Je ziet hoe groot elke stapel is.' },
+  { volgorde: gesorteerd, groep: 'vak_id', uit: { kolommen: ['vak_id', 'aantal'], rijen: [[1, 10], [2, 6], [3, 8]] }, zeg: 'Eén regel per stapel, met het aantal.' },
 ]
 </script>
 
 <TabelSpoor :tabel="cijfers" :toon="['cijfer_id', 'vak_id', 'cijfer']" :blokken="3" :stappen="stappen" />
 
 <!--
-ONTDEKKEN (0:06 tot 0:09). Eerst voorspellen, dan kijken. Vraag: "Wat zou jij met deze 24 rijen doen om te tellen?" Laat de twee aanpakken horen (hoopjes of sorteren).
-Klik 1: de rijen schuiven: gesorteerd op vak_id. Klik 2: elke hoop een kleur. Tel het aantal rijen per kleur: 10, 6 en 8. Klik 3: het antwoord, één regel per hoop.
+ONTDEKKEN (0:06 tot 0:09). Eerst voorspellen, dan kijken. Vraag: "Wat zou jij met deze 24 rijen doen om te tellen?" Laat de twee aanpakken horen (stapeltjes of sorteren).
+Klik 1: de rijen schuiven: gesorteerd op vak_id. Klik 2: elke stapel een kleur. Tel het aantal rijen per kleur: 10, 6 en 8. Klik 3: het antwoord, één regel per stapel.
 Vraag: "Wat is het verschil tussen klik 2 en klik 3?" Klik 2: alle rijen nog zichtbaar. Klik 3: nog maar één regel per vak.
-Vraag: "Waar is vak 4?" Er zijn geen cijfers voor vak 4, dus er is geen hoop. Dit komt straks terug.
+Vraag: "Waar is vak 4?" Er zijn geen cijfers voor vak 4, dus er is geen stapel. Dit komt straks terug.
 De klas let op welke rijen bij elkaar komen te staan. Een leerling verklaart het verschil tussen klik 2 en klik 3.
 Je ziet maar drie kolommen van de tabel (leerling_id en datum vallen weg om ruimte te maken).
 -->
@@ -88,10 +87,10 @@ layout: statement
 build: lines
 ---
 
-# Eerst bij elkaar zetten, dan per hoop tellen
+# Eerst bij elkaar zetten, dan per stapel tellen
 
 <!--
-ONTDEKKEN (0:09). De ontdekking in één zin, gezegd door een leerling: sorteren zet gelijke waarden bij elkaar, en tellen per hoop geeft één regel per hoop.
+ONTDEKKEN (0:09). De ontdekking in één zin, gezegd door een leerling: sorteren zet gelijke waarden bij elkaar, en tellen per stapel geeft één regel per stapel.
 Zeg: "Dat kan de database voor ons doen. Drie nieuwe stukken van de zoekopdracht: sorteren, tellen, groeperen."
 -->
 
@@ -293,10 +292,12 @@ const stappen = [
 
 <!--
 VOORDOEN, hardop denken (0:24 tot 0:29). De openingsvraag van de les, nu als zoekopdracht: hoeveel cijfers heeft elk vak, het vak met de meeste bovenaan? Eén klik per denkstap.
+Voor klik 1: "Wie durft, schrijft nu de hele zoekopdracht op en kijkt bij klik 4 na."
 Klik 1: "Eerst de tabel: de cijfers staan in cijfers. FROM cijfers."
-Klik 2: "Ik wil per vak tellen, dus per vak één groep: GROUP BY vak_id. Zie je de kleuren van de hopen van daarnet?"
+Klik 2: "Ik wil per vak tellen, dus per vak één groep: GROUP BY vak_id. Zie je de kleuren van de stapels van daarnet?"
 Klik 3: "Wat wil ik zien? Het vak en hoeveel cijfers: vak_id en COUNT(*). Ik geef de telling een naam: aantal." Drie resultaatrijen.
 Klik 4: "Het vak met de meeste bovenaan: ORDER BY aantal DESC. Ik mag sorteren op de naam die ik net met AS gaf."
+Voor klik 5: "Welk vak verdwijnt straks?"
 Klik 5: "Stel dat ik alleen de cijfers na 31 oktober wil tellen. Die eis kiest rijen, dus: WHERE datum > '2026-10-31'. WHERE staat vóór GROUP BY: eerst de rijen kiezen, dan groeperen." Resultaat: vak 1 heeft 4, vak 3 heeft 2; vak 2 verdwijnt omdat het geen november-cijfers heeft.
 Zeg de volgorde van de zoekopdracht: SELECT, FROM, WHERE, GROUP BY, ORDER BY. De computer werkt van boven naar beneden, behalve SELECT: dat komt als laatste (eerst FROM, dan WHERE, dan GROUP BY, dan SELECT, dan ORDER BY).
 -->
@@ -343,7 +344,7 @@ const stappen = [
 ]
 </script>
 
-<TabelSpoor :tabel="leerlingen" :stappen="stappen" />
+<TabelSpoor :tabel="leerlingen" :blokken="2" :stappen="stappen" />
 
 <!--
 CONTROLE 4 (0:32 tot 0:35). Doel 1: sorteren, samen met WHERE. Werkblad opdracht 2b. Iedereen schrijft de hele zoekopdracht op het wisbordje, 90 seconden, zonder te kijken. Op mijn teken gaan alle bordjes tegelijk omhoog. Dan klik ik.
@@ -356,8 +357,8 @@ Heeft minder dan 80% het goed, doe dan nog één vraag samen: "De cijfers van va
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Iedereen: opdracht 3, dan 4 (computer)
-- Daarna havo: 5a, 5b. Vwo: 6a, 6b
+- Havo: 3 en 4, dan 5a en 5b
+- Vwo: 3c, 3d, 4b, 4c, dan 6a en 6b
 - Eerste twee minuten zonder hulp
 - Vast? Lees een hint, dan je buur
 
@@ -369,11 +370,11 @@ Thuis havo: 5c tot en met 5e en 7a. Thuis vwo: 6c tot en met 6e en 7.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3 en 4 goed gingen; ging dat niet goed, doe dan eerst "De cijfers van vak 3, het hoogste bovenaan" klassikaal en werk korter.
-De instructie zeg ik hardop: wat (opdracht 3 en 4 voor iedereen, daarna havo 5a en 5b of vwo 6a en 6b), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 7).
-Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opstarten kost zo'n 3 minuten.
-Tijdsindeling: opdracht 3 vijf minuten (papier, computer start ondertussen), opdracht 4 vier minuten (invoeren en vergelijken), opdracht 5 of 6 twee minuten.
+De instructie zeg ik hardop: wat (havo 3, 4, 5a en 5b; vwo 3c, 3d, 4b, 4c, 6a en 6b), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, elf minuten), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 7).
+Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met opdracht 3 op papier." Opdracht 4 is op de computer. Opstarten kost zo'n 3 minuten.
+Tijdsindeling havo: opdracht 3 vijf minuten, opdracht 4 vier minuten, opdracht 5 twee minuten. Vwo: 3c, 3d, 4b en 4c vijf minuten, 6a en 6b zes minuten.
 Valt de computer uit: opdracht 4 doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.
-Ik loop eerst langs de leerlingen die bij controle 4 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat je telling klopt?" Wat niet af is, is huiswerk.
+Ik loop eerst langs de leerlingen die bij controle 4 twijfelden. Controle 3 fout: werk eerst met mij aan 3c. Controle 4 fout: 3a. Feedbackvraag onderweg: "Hoe controleer je dat je telling klopt?" Wat niet af is, is huiswerk.
 -->
 
 ---
@@ -390,7 +391,7 @@ FROM leerlingen GROUP BY woonplaats;
 ```
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Plus: "Wat snap je nog niet helemaal?"
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Plus: "Wat snap je nog niet helemaal?"
 Antwoorden: 1. Eén rij met het getal 8 (doel 2). 2. SELECT voornaam FROM leerlingen ORDER BY voornaam DESC; (doel 1). 3. Drie rijen: Bunnik 2, Utrecht 3, Zeist 3 (doel 3). De volgorde van de rijen mag anders zijn.
 Na de les noteer ik per vraag het percentage goed. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van C5.4 eerst één groepeer-vraag samen oplossen, voordat ik verder ga.
 -->
@@ -404,5 +405,5 @@ layout: end
 Volgende les: tabellen combineren met JOIN
 
 <!--
-AFSLUITING (0:49). Vooruitblik op C5.4: je telde cijfers per vak_id, maar je wilt de naam van het vak zien. Die staat in een andere tabel. De volgende les koppelt tabellen.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op C5.4: je telde cijfers per vak_id, maar je wilt de naam van het vak zien. Die staat in een andere tabel. De volgende les koppelt tabellen.
 -->
