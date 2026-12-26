@@ -1,4 +1,4 @@
-# Antwoorden Q3.1: Privacy beschermen: techniek, wet en gedrag
+# Antwoorden Q3.1: Privacy beschermen met techniek, wet en gedrag
 
 Bronnen: AVG (Verordening (EU) 2016/679) art. 5, 25, 32, 33 en 83, autoriteitpersoonsgegevens.nl, Sweeney (2000, 2002). Geraadpleegd 2026-12-07: eur-lex.europa.eu/eli/reg/2016/679/oj, Sweeney (2000) en Sweeney (2002), doi:10.1142/S0218488502001648.
 
@@ -65,6 +65,14 @@ Let bij het gat op de zin "werkt alleen als": dat is de test voor een goed gat. 
 - Technisch: berichten zijn versleuteld; automatisch uitloggen; een tweede stap bij het inloggen (zie E2.3).
 - Juridisch: de privacyverklaring noemt de bewaartermijn, de reden en hoe je inzage vraagt (zie F3.2); de app moet een lek melden.
 - Sociaal: wat jij zelf doet of afspreekt (minder invullen, een afspraak met vrienden). Een instelling die je zelf kiest (profiel op privé, locatie uit) is een mengvorm: jouw keuze is sociaal, de instelling technisch. Reken beide goed als de leerling zegt wie wat uitvoert.
+
+## Opdracht 6
+
+**a.** (I) Yara heeft diabetes. Er ging één lid weg en het aantal met diabetes daalde met één.
+
+**b.** (I) Het verschil tussen de twee berichten gaat over precies één persoon.
+
+**c.** (I) Elke redelijke maatregel met een gat is goed. Bijvoorbeeld: de club noemt het aantal maar één keer per jaar. Gat: stopt er in dat jaar maar één lid, dan zie je het verschil nog. Of: de club noemt geen medische aantallen meer. Gat: dan kan niemand die cijfers nog gebruiken, en oude berichten blijven bestaan.
 
 ## Het exit-ticket
 

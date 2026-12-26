@@ -1,6 +1,8 @@
-# Werkblad Q3.2: Onderzoek: werkt deze maatregel?
+# Werkblad Q3.2: Onderzoeken of een privacymaatregel werkt
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je onderzoekt of een maatregel echt werkt, en wat de uitkomst niet bewijst.
 
 > **Zo zet je een onderzoek op.** **Doel:** wat moet de maatregel tegenhouden? **Meting:** welk getal laat zien of dat lukt? Het getal moet over het doel gaan. **Vergelijking:** waarmee vergelijk je? Met een groep zonder de maatregel, of met dezelfde groep ervoor.
 
@@ -18,6 +20,8 @@ Naam: ............................................  Klas: ..............
 | B (standaard UIT) | | | |
 
 Verschil: ........ procentpunten (het verschil tussen de twee percentages, bijvoorbeeld 60% min 40% is 20 procentpunten).
+
+> **Zo lees je de schudtest.** Komt zo'n verschil bij schudden vaak voor, dan kan het toeval zijn. Komt het zelden voor (bijvoorbeeld 2 van de 100 keer), dan is het waarschijnlijk geen toeval. Ertussenin weet je het niet zeker.
 
 **c.** Na de schudtest: in ........ van de ........ keer was het verschil even groot of groter. Kan het verschil van de klas toeval zijn? Leg uit.
 
@@ -124,6 +128,34 @@ def kleinste_groep(leden, velden):
 **d.** (vwo) Pas een kopie van `kleinste_groep` aan en noem hem `aantal_alleen`. Hij geeft terug hoeveel groepen uit precies één lid bestaan: vervang de laatste regel door een lus over `groepen.values()` die die groepen telt. Test hem met `["jaar", "geslacht"]` en met `["jaar", "postcode"]`.
 
 **e.** (vwo) Wat valt op aan de twee uitkomsten van d? ........................................................
+
+## Opdracht 7: geen toeval, en toch niet de maatregel (extra)
+
+Bestaat er een onderzoek waarin het verschil bijna nooit toeval is, maar de maatregel toch niet de oorzaak is? Bedenk een voorbeeld en leg het uit in twee of drie zinnen.
+
+..........................................................................................
+
+..........................................................................................
+
+..........................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Bij b: kijk per rij hoeveel kaartjes er zijn en hoeveel met een D.
+- **Opdracht 1, hint 2.** Bij c: vergelijk het aantal keren met het totaal. Is dat vaak of zelden?
+- **Opdracht 2, hint 1.** Bij a: wat wil de school dat minder gebeurt?
+- **Opdracht 2, hint 2.** Bij d: denk aan alles wat in een schooljaar kan veranderen.
+- **Opdracht 3, hint 1.** Schrijf eerst het doel: wat moet er minder gebeuren?
+- **Opdracht 3, hint 2.** Kies dan iets wat je kunt tellen. Gaat dat getal over je doel?
+- **Opdracht 4, hint 1.** Zoek eerst de twee getallen in de tekst.
+- **Opdracht 4, hint 2.** Bij "Bewijst niet": lees de laatste twee zinnen van de tekst nog eens.
+- **Opdracht 5, hint 1.** Bij a: vergelijk de laatste kolom van de twee rijen.
+- **Opdracht 5, hint 2.** Bij b: wat moet er gebeuren voordat een lek in de telling komt?
+- **Opdracht 6, hint 1.** Bij a: tel per waarde hoeveel leden die waarde hebben.
+- **Opdracht 6, hint 2.** Bij d: kijk welke regel van de functie nu over alle aantallen gaat.
+- **Opdracht 7, hint 1.** Waar let de schudtest wel op, en waar niet?
 
 ## De kaartjes (alleen voor de docent: apart printen)
 

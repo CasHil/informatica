@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "Q3.1 Privacy beschermen: techniek, wet en gedrag"
+title: "Q3.1 Privacy beschermen met techniek, wet en gedrag"
 info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q3 Privacy.
 layout: cover
 ---
 
-# Wie beschermt jouw gegevens?
+# Privacy beschermen met techniek, wet en gedrag
 
-Techniek, wet en gedrag
+Wie beschermt jouw gegevens?
 
 <!--
-Les Q3.1. Vorige les in het thema: Q2.2 (wat mag niet, wie betaalt; vwo had daarna Q2.3, dat eindigde met "hoe bescherm je jezelf?"). Deze les is het antwoord. Volgende les: Q3.2 (onderzoek: werkt deze maatregel?). Voorkennis komt uit F3.1 (herleidbaar), F3.2 (AVG en AP) en F3.3 (afwegen).
+Les Q3.1. Vorige les in het thema: Q2.2 (wat mag niet, wie betaalt; vwo had daarna Q2.3, dat eindigde met "hoe bescherm je jezelf?"). Deze les is het antwoord. Volgende les: Q3.2 (onderzoeken of een privacymaatregel werkt). Voorkennis komt uit F3.1 (herleidbaar), F3.2 (AVG en AP) en F3.3 (afwegen).
 Klaarleggen: wisbordjes en stiften, werkblad Q3.1 (één per leerling), exit-tickets. Geen computer nodig.
 -->
 
@@ -22,7 +22,7 @@ clicks: 1
 
 # Waarom vind je iemand in een lijst zonder namen?
 
-Dit ken je van herleidbare gegevens. Schrijf de letter op je wisbordje.
+Dit ken je van herleidbare gegevens.
 
 <Keuze :opties="['De gegevens samen passen bij één persoon', 'De computer raadt de namen', 'Er staat altijd een verborgen naam', 'Dat kan niet: zonder naam is het anoniem']" :goed="0" />
 
@@ -39,12 +39,12 @@ layout: default
 
 # Twee lessen over gegevens beschermen
 
-- Vandaag: drie soorten maatregelen
-- Vandaag: wat een maatregel openlaat
-- Dan: onderzoeken of hij werkt
+- Vandaag: wat doe je tegen een lek?
+- Vandaag: wat lost dat niet op?
+- Volgende les: werkt het ook echt?
 
 <!--
-OVERZICHT van de unit (0:03). Dit duurt ongeveer een halve minuut. Ik lees de drie punten voor en zeg: "Vandaag kijken we wat je kunt doen tegen een lek en wat elke maatregel niet doet. Volgende les onderzoeken we of zo'n maatregel echt werkt."
+OVERZICHT van de unit (0:03). Dit duurt ongeveer een halve minuut. Ik lees de drie punten voor en zeg: "Vandaag kijken we wat je kunt doen tegen een lek en wat dat niet oplost. Volgende les onderzoeken we of zo'n maatregel echt werkt."
 -->
 
 ---
@@ -53,7 +53,7 @@ layout: statement
 
 # Zwemclub De Brasem lekt een lijst zonder namen
 
-Hoeveel gegevens over Noor heb je nodig om haar rij te vinden?
+Hoeveel gegevens over Noor heb je nodig voor haar rij? Schrijf 1 tot 4.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). De lijst heeft twaalf leden, zonder naam, met geboortejaar, postcode, geslacht en een bijzonderheid.
@@ -83,8 +83,10 @@ clicks: 4
 
 # Wie kan hier iets aan doen?
 
+Schrijf met je buur twee ideeën op.
+
 <div class="wk">
-<div v-click="1" class="wk-kol"><b>De club</b><span>past de lijst aan, voordat hij erin staat</span></div>
+<div v-click="1" class="wk-kol"><b>De club</b><span>past de lijst aan voordat hij uitlekt</span></div>
 <div v-click="2" class="wk-kol"><b>Een regel</b><span>verplicht de club om zuinig en veilig met gegevens om te gaan</span></div>
 <div v-click="3" class="wk-kol"><b>De leden</b><span>geven minder door en spreken iets af</span></div>
 </div>
@@ -114,9 +116,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Indelen: techniek, wet of gedrag, met reden
-- Tellen: k, de kleinste groep, en de kosten
-- Benoemen: wat een maatregel openlaat
+- Zeggen of iets techniek, wet of gedrag is
+- Tellen hoe klein de kleinste groep is
+- Zeggen wat een maatregel openlaat
 
 </Stagger>
 
@@ -148,7 +150,7 @@ clicks: 3
 </style>
 
 <!--
-UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: je herkent de soort aan wie of wat het uitvoert. Eerst vraag ik: "Bij klik 1 staat bij 'wie voert het uit' ..." en een leerling vult dat aan.
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: je herkent de soort aan wie of wat het uitvoert. Vraag: "Stel, het systeem maakt de lijst zelf grover. Wie voert de maatregel dan uit?"
 Klik 1: technisch. De maatregel zit in het systeem; niemand hoeft er iets voor te onthouden. Klik 2: juridisch. Een regel verplicht een organisatie, met toezicht en een boete. Uit de AVG: de club moet een datalek in de regel binnen 72 uur na ontdekking melden bij de Autoriteit Persoonsgegevens (artikel 33). Dit is nieuw voor wie alleen F3 had; wie Q2.2 had, kent het uit opdracht 2c. Uitzondering: geen melding als het lek waarschijnlijk geen risico geeft. Bron: Verordening (EU) 2016/679 (AVG), art. 33 lid 1; Autoriteit Persoonsgegevens. Over de boete zeg ik hier alleen het woord; ik noem bedragen alleen als een leerling ernaar vraagt (zie klik 2 van slide 14). Klik 3: sociaal. Het hangt af van wat mensen kiezen of afspreken.
 Wat er niet bij komt: de volledige lijst van wetten, en maatregelen die twee soorten mengen (een afspraak die door techniek wordt afgedwongen: zeg "dat is een mengvorm" en ga door).
 Let op de term: in de eindterm staat "technische, juridische en sociale maatregelen"; ik gebruik die woorden naast "techniek, wet en gedrag".
@@ -158,9 +160,7 @@ Let op de term: in de eindterm staat "technische, juridische en sociale maatrege
 clicks: 1
 ---
 
-# Een lek melden binnen 72 uur, anders boete. Welke soort?
-
-Schrijf de letter op je wisbordje.
+# Een club bewaart te veel en krijgt een boete. Welke soort?
 
 <Keuze :opties="['Technisch', 'Juridisch', 'Sociaal', 'Geen van de drie']" :goed="1" />
 
@@ -175,7 +175,7 @@ Heeft minder dan 80% het goed, dan doe ik slide 8 opnieuw: bij elke rij vraag ik
 clicks: 3
 ---
 
-# Maak de lijst grover
+# Maak de lijst grover, dus minder precies
 
 <Ledenlijst modus="grover" />
 
@@ -229,8 +229,6 @@ clicks: 1
 
 # Wat kost het om de lijst grover te maken?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Niets, de lijst blijft even goed', 'De lijst wordt langer', 'Je kunt minder vragen beantwoorden', 'De namen komen terug']" :goed="2" />
 
 <!--
@@ -244,7 +242,7 @@ Ik verbind het: "Maak ik de lijst zo grof dat iedereen in één groep zit, dan i
 clicks: 1
 ---
 
-# Groep van drie, en toch een lek
+# k is 3. Is nu iedereen veilig?
 
 <Ledenlijst modus="homogeen" />
 
@@ -258,7 +256,7 @@ Klik 1: de drie gele rijen: iedereen in die groep heeft diabetes. Wie weet dat Y
 clicks: 3
 ---
 
-# Elke maatregel heeft een gat
+# Elke maatregel laat iets open: het gat
 
 <div class="ga">
 <div class="ga-kop"><span>Soort</span><span>Houdt tegen</span><span>Het gat</span></div>
@@ -287,15 +285,13 @@ Ik zeg erbij: "Dit is geen reden om een maatregel weg te gooien. Het is de reden
 clicks: 1
 ---
 
-# Regel: bewaar niets langer dan nodig. Wat is het gat?
+# Regel: bewaar niets te lang. Wanneer helpt hij niet?
 
-Schrijf de letter op je wisbordje.
-
-<Keuze :opties="['Een regel is niet te lezen', 'De regel versleutelt de lijst', 'Oude gegevens zijn altijd veilig', 'Het werkt alleen als iemand zich eraan houdt en controleert']" :goed="3" />
+<Keuze :opties="['Als de regel moeilijk geschreven is', 'Als de lijst versleuteld is', 'Als een lid zijn gegevens wil zien', 'Als de club oude lijsten houdt en niemand controleert']" :goed="3" />
 
 <!--
 CONTROLE 4 (0:31 tot 0:33), doel 3. Alle bordjes gaan tegelijk omhoog.
-Goed is D. Wie A kiest, verwart een gat met moeilijk te lezen. Wie B kiest, haalt techniek erbij: een regel versleutelt niets. Wie C kiest, denkt dat een regel altijd werkt zodra hij bestaat.
+Goed is D. Wie A kiest, verwart een gat met moeilijke taal. Wie B kiest, haalt techniek erbij, en versleutelen lost te lang bewaren niet op. Wie C kiest, verwart het gat met het recht op inzage.
 Heeft minder dan 80% het goed, dan doe ik slide 14 klik 2 opnieuw en vraag ik: "Wat gebeurt er als de club zich er niet aan houdt?"
 Daarna begint de begeleide inoefening: controle 4 is de brug.
 -->
@@ -306,45 +302,43 @@ clicks: 2
 
 # Samen: de fietsapp Trapper
 
-Werkblad opdracht 1. Trapper bewaart je ritten. De maatregel: na 30 dagen worden ritten vanzelf gewist.
+Trapper bewaart je fietsritten. Opdracht 1: a samen, b met je buur, c alleen.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-Wat is het gat van deze maatregel?
-</div>
+<v-click at="1">
 
-<Keuze :opties="['In die 30 dagen kan er nog steeds iets lekken', 'De ritten worden nooit gewist', 'Niemand weet het', 'Het is een wet']" :goed="0" :at="2" />
+Trapper wist ritten na 30 dagen vanzelf. Wat is het gat?
+
+<Keuze :opties="['Binnen 30 dagen kan een rit nog lekken', 'Oude ritten blijven jaren liggen', 'Het werkt alleen als iedereen meedoet', 'Niemand mag meer fietsen']" :goed="0" :at="2" />
+
+</v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:33 tot 0:39), doel 3. Ik doe, wij doen, jij doet met de maatregelen van Trapper (werkblad opdracht 1).
-Ik doe 1a voor met de drie vragen: "Welke soort? Wie voert het uit? Wat houdt het tegen en wat is het gat?" Maatregel 1: automatisch wissen na 30 dagen. Soort: technisch (het systeem wist). Houdt tegen: dat een oude rit nog jaren ergens ligt. Gat: in die 30 dagen kan er nog steeds iets lekken.
+Ik doe 1a voor tot en met "Houdt tegen": "Welke soort? Wie voert het uit? Wat houdt het tegen?" Maatregel 1: automatisch wissen na 30 dagen. Soort: technisch (het systeem wist). Houdt tegen: dat een oude rit nog jaren ergens ligt. Het gat zeg ik niet: dat is controle 5.
+Controle 5 komt meteen daarna. Klik 1: de vraag met de keuzes. Klik 2: het antwoord, pas als alle bordjes omhoog zijn geweest.
+Goed is A. Wie B kiest, noemt wat de maatregel juist tegenhoudt. Wie C kiest, denkt aan een afspraak: hier wist het systeem zelf. Wie D kiest, leest de maatregel verkeerd.
+Heeft minder dan 80% het goed, dan vraag ik: "Wat kan er in die 30 dagen nog gebeuren?" en wordt het zelfstandig werken korter.
 Wij doen 1b in tweetallen en bespreken het klassikaal na: "Een regel verplicht Trapper een lek binnen 72 uur te melden." Soort: juridisch. Gat: melden voorkomt het lek niet, en het werkt alleen als Trapper het lek merkt en zich aan de regel houdt.
 Jij doet 1c alleen: "De leden van de fietsclub spreken af geen routes naar iemands huis te delen." Soort: sociaal. Gat: werkt alleen als iedereen zich eraan houdt.
-Controle 5 komt bij de volgende klik: de Keuze met het gat van maatregel 1. Klik 1: de vraag; klik 2: het antwoord.
-Goed is A. Wie B kiest, leest de maatregel verkeerd. Wie C kiest, haakt af. Wie D kiest, denkt dat alles met bewaren een wet is.
-Heeft minder dan 80% het goed, dan doe ik opdracht 1c eerst klassikaal en wordt het zelfstandig werken korter.
 -->
 
 ---
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2a, 3 en 4
-- De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Havo: maak opdracht 2 en 3.
+- Vwo: maak opdracht 2a en 4.
+- Werk eerst twee minuten zonder hulp.
+- Vast? Lees een hint, vraag je buur.
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Begin alvast aan opdracht 5. Ik kijk mee.
-
-</div>
+Klaar? Havo: 2d en 4. Vwo: opdracht 3. Thuis havo: rest, 2d en 5. Thuis vwo: 3 en 5.
 
 <Timer :minuten="7" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Ik begin pas als controle 2 en 5 goed gingen. Anders doe ik eerst opdracht 1c klassikaal en werken ze korter zelfstandig.
-Havo: opdracht 2 (de kleinste groep in een tabel van acht, 5 minuten) en een begin met opdracht 3 (2 minuten; de rest thuis). Vwo: opdracht 2a (1 minuut), 3 (3 minuten) en 4 (3 minuten; de rest thuis). Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (begin alvast aan opdracht 5).
+Havo: opdracht 2 (de kleinste groep in een tabel van acht, 5 minuten) en een begin met opdracht 3 (2 minuten; de rest thuis). Vwo: opdracht 2a (1 minuut) en 4 (4 minuten). Wie klaar is, begint aan 3; vwo maakt die anders thuis. Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten. Opdracht 6 is extra.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan de buur, dan ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (havo 2d en 4, vwo 3).
 Ik loop eerst langs wie bij controle 2 of 4 twijfelde en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Ze hebben alleen een werkblad en een pen nodig.
 -->
 
@@ -352,9 +346,9 @@ Ik loop eerst langs wie bij controle 2 of 4 twijfelde en vraag "Wat is je volgen
 
 # Wat neem je mee uit deze les?
 
-1. Welke soort maatregel is: geen lijst in de groepsapp zetten?
+1. De club spreekt af: geen lijst in de groepsapp. Welke soort?
 2. Wat betekent k = 3? En wat kost het?
-3. Een maatregel en zijn gat
+3. Noem een maatregel en zijn gat.
 4. Wat snap je nog niet?
 
 <!--
@@ -369,7 +363,7 @@ layout: end
 
 # Werkt een maatregel ook echt?
 
-Volgende les: onderzoek
+Volgende les onderzoek je het zelf.
 
 <!--
 AFSLUITING. Vooruitblik op Q3.2: tot nu toe zeiden we dat een maatregel werkt. In Q3.2 onderzoeken jullie dat zelf: hoe stel je de vraag, wat meet je, waarmee vergelijk je, en wat bewijst de uitkomst?
