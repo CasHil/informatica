@@ -10,14 +10,14 @@ Goed: brief, telegram, telefoon, sms, chat, videobellen. Alle volgordes zijn een
 
 | Kaart | Snelheid | Bereik | Blijvendheid |
 | --- | --- | --- | --- |
-| 1 Brief | 1 (dagen) | 1 (één huis) | 2 (bij jullie) |
-| 2 Telegram | 2 (minuten tot uren) | 1 (het huis van Sam) | 2 (het papier blijft in huis) |
-| 3 Telefoon | 3 (seconden) | 1 (het huis, niet de persoon) | 1 (niets bewaard) |
-| 4 Sms | 3 | 2 (de persoon, waar hij ook is) | 2 (op beide telefoons) |
-| 5 Chat | 3 | 3 (een groep) | 3 (ook bij het bedrijf, doorsturen kan) |
-| 6 Videobellen | 3 | 3 (meer mensen in één gesprek) | 1 (tenzij iemand opneemt) |
+| Chat | 3 | 3 (een groep) | 3 (ook bij het bedrijf, doorsturen kan) |
+| Telefoon | 3 (seconden) | 1 (het huis, niet de persoon) | 1 (niets bewaard) |
+| Brief | 1 (dagen) | 1 (één huis) | 2 (bij jullie) |
+| Videobellen | 3 | 3 (meer mensen in één gesprek) | 1 (tenzij iemand opneemt) |
+| Sms | 3 | 2 (de persoon, waar hij ook is) | 2 (op beide telefoons) |
+| Telegram | 2 (minuten tot uren) | 1 (het huis van Sam) | 2 (het papier blijft in huis) |
 
-De drie rijen hebben een eigen vorm:
+De drie rijen hebben een eigen vorm (van oud naar nieuw):
 
 - Snelheid: 1, 2, 3, 3, 3, 3. Na de telefoon stijgt hij niet meer.
 - Bereik: 1, 1, 1, 2, 3, 3. Hij groeit pas laat.
@@ -76,6 +76,14 @@ Beoordeling: drie cijfers met reden, en een gewoonte met K of V erbij.
 **a en b.** Internetwinkelen: PU (mensen wilden meer keuze, lagere prijs en thuisbezorgd; Amazon en bol.com antwoordden daarop). Tablet: PS (bijna niemand vroeg erom; eerdere tablets mislukten; de vraag kwam na de iPad van 2010). Digitale fotografie: PU (mensen wilden meer foto's maken en ze meteen zien, zonder rolletje; zo noemt de SLO-handreiking het). Sms: PS (een bijzaak die telefoonbedrijven eerst vooral voor meldingen gebruikten; pas later groeide de vraag). Bij b is de reden goed als die noemt of er vooraf een vraag was.
 
 **c tot en met e.** Voorbeelden. Cyberpesten: pesten gaat ook buiten school door, voor een groep, en een bericht blijft staan (techniek: chat heeft bereik 3 en blijvendheid 3); persoonlijke sfeer: thuis is geen veilige plek meer; dat mensen het doen is wat mensen ervan maken. Deeleconomie: je vertrouwt vreemden op basis van beoordelingen (Airbnb 2008); je kamer of auto is niet meer alleen van jou; dat het kan is techniek, dat mensen het doen is wat zij ervan maken. Internet of things: apparaten in huis sturen gegevens naar een bedrijf; wanneer je thuis bent of wat je zegt gaat het huis uit; dat het kan is techniek, wat een bedrijf ermee doet en of je het aanzet is wat mensen ervan maken.
+
+## Opdracht 8 (extra, I)
+
+**a.** Bijvoorbeeld een boete, een brief van de gemeente, een rouwkaart of een verjaardagskaart.
+
+**b.** Een goed antwoord noemt iets concreets: iedereen heeft een adres maar niet iedereen dezelfde app, er leest geen app-bedrijf mee, of je hebt een papier als bewijs. Dat zijn vragen die de drie niet stellen.
+
+**c.** Nee. Het oude middel blijft als het iets kan wat het nieuwe niet kan, of als mensen het anders vinden voelen.
 
 ## Exit-ticket
 

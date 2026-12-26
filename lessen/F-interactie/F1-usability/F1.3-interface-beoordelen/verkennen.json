@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "een-interface-testen-met-een-taak",
     "titel": "Een interface testen met een taak",
-    "intro": "Pauzehap is de bestel-app van een schoolkantine, met vier schermen: menu, mand, afhalen en betalen. Je taak: bestel een tosti en haal hem om 10:25 op. Doe de taak en schrijf elk probleem op dat je tegenkomt.",
+    "intro": "Lukt het om hier een tosti te bestellen? Pauzehap is de app van een schoolkantine. Haal je tosti om 10:25 op en noteer wat misgaat.",
     "opdrachten": [
       {
         "vraag": "Tik op **Voeg toe** bij de tosti. Wat zie je gebeuren?",
@@ -36,7 +36,7 @@
     "dia": 5,
     "slug": "problemen-en-vuistregels",
     "titel": "Problemen en vuistregels",
-    "intro": "Bij elk probleem in een interface hoort een vuistregel die het overtreedt. Bij elke klik op **Volgende** krijgt een probleem in Pauzehap een nummer, met de regel eronder. Raad eerst zelf welke regel het is.",
+    "intro": "Welke problemen zitten er in deze app? Bij elke klik op **Volgende** krijgt een probleem een nummer. Raad eerst zelf de regel.",
     "opdrachten": [
       {
         "vraag": "Hoeveel problemen denk je dat er zijn? Klik door tot het einde en tel.",
@@ -76,7 +76,7 @@
     "dia": 12,
     "slug": "de-ernst-van-een-probleem",
     "titel": "De ernst van een probleem",
-    "intro": "Je bepaalt de ernst van een probleem met drie vragen: hoe vaak komt het voor, hoe erg is het gevolg en kun je het omzeilen? Daar komt een cijfer van 1 tot 4 uit. Bedenk bij elk van de vijf problemen eerst zelf het antwoord en klik dan op **Volgende**.",
+    "intro": "Welk probleem is het ergst? Bedenk bij elk probleem zelf een cijfer van 1 tot 4. Klik dan op **Start** en **Volgende**.",
     "props": {
       "ids": [
         0,
@@ -157,7 +157,7 @@
     "dia": 14,
     "slug": "een-goede-verbetering",
     "titel": "Een goede verbetering",
-    "intro": "Het ergste probleem van Pauzehap is het betalen: tik je twee keer, dan betaal je twee keer. Links zie je het betaalscherm zoals het nu is. Klik op **Volgende** en kijk hoe het beter kan.",
+    "intro": "Hoe voorkom je dat iemand twee keer betaalt? Links zie je het betaalscherm van nu. Bedenk iets en klik dan op **Start**.",
     "opdrachten": [
       {
         "vraag": "Kijk eerst naar het scherm 'Nu'. Wat is het probleem met de knop **Betaal**?",

@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "contact-door-de-tijd",
     "titel": "Contact door de tijd",
-    "intro": "Je ziet zes manieren om contact te hebben, eerst door elkaar. Klik op **Volgende**: eerst komen ze op volgorde van opkomst, daarna komt per klik een rij bij voor snelheid, bereik en blijvendheid. Hoe hoger de balk, hoe meer.",
+    "intro": "Wat veranderde er echt aan contact? Je ziet zes middelen door elkaar. Zet ze zelf op volgorde en klik dan op **Start** en **Volgende**.",
     "props": {
       "vanaf": 0
     },
@@ -55,7 +55,7 @@
     "slug": "market-pull-en-technology-push",
     "titel": "Market pull en technology push",
     "stappen": 6,
-    "intro": "Bij **market pull** vragen mensen al om iets en bedenkt iemand het antwoord. Bij **technology push** is de techniek er eerst en komt het gebruik later. Klik op **Volgende**, kies bij elke uitvinding pull of push, en kijk daarna naar de reden.",
+    "intro": "Wat was er eerst: de vraag of de techniek? Bij **market pull** vroegen mensen erom, bij **technology push** was de techniek er eerst. Klik op **Start** en kies bij elke uitvinding.",
     "opdrachten": [
       {
         "vraag": "Kies bij alle zes de uitvindingen. Hoeveel had je goed?",
@@ -83,7 +83,7 @@
     "slug": "internet-of-things",
     "titel": "Internet of things",
     "stappen": 7,
-    "intro": "Het **internet of things** zijn dingen met een internetverbinding die zelf gegevens versturen, zoals een thermostaat of een deurbel met camera. Klik op **Volgende**: er komt steeds een apparaat bij, en rechts zie je wat het doorgeeft. Aan het eind zie je wie de gegevens kan zien.",
+    "intro": "Wat weet een huis vol apparaten over jou? Dit is het **internet of things**: dingen met internet. Klik op **Start** en **Volgende** en kijk wat elk apparaat doorgeeft.",
     "opdrachten": [
       {
         "vraag": "Ga naar stap 3. Wat weet het bedrijf achter de thermostaat, en wat het bedrijf achter de slimme speaker?",
