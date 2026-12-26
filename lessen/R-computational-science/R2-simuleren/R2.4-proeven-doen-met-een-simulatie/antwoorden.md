@@ -12,7 +12,7 @@ Alle getallen komen uit `epidemie.py`, nagerekend met Python 3.15. Een proef met
 | op gang (van 100 runs) | 20 | 62 | 74 | 85 | 96 |
 
 - **a.** (T1) Alleen de kans is veranderd (0,05 tot 0,30). Gelijk gebleven: 100 mensen, niemand gevaccineerd, 4 contacten per dag, herstel 0,2, 100 runs per kans. Het is dus een eerlijke proef.
-- **b.** (T2) Bijvoorbeeld: "In dit model groeit het gemiddeld aantal mensen dat ziek is geweest van 6,8 naar 95,8 als de kans op besmetting van 0,05 naar 0,30 gaat, en de epidemie komt in 20 tegen 96 van de 100 runs op gang (100 runs per kans, niemand gevaccineerd, 4 contacten per dag, herstel 0,2)." Drie delen: *in dit model*, *de getallen*, *de voorwaarden*.
+- **b.** (T2) Bijvoorbeeld: "In dit model stijgt het gemiddelde aantal mensen dat ziek is geweest van 6,8 naar 95,8 als de kans op besmetting van 0,05 naar 0,30 gaat, en de epidemie komt in 20 tegen 96 van de 100 runs op gang (100 runs per kans, niemand gevaccineerd, 4 contacten per dag, herstel 0,2)." Drie delen: *in dit model*, *de getallen*, *de voorwaarden*.
 - **c.** (I) Sam: praat over "een besmettelijke ziekte" in het algemeen en niet over het model, noemt geen getallen en geen voorwaarden, en "gevaarlijk" meet de proef niet (het model telt alleen hoeveel mensen ziek zijn geweest, niet hoe erg). Noor: begint met "in dit model", noemt getallen (96 en 20 van 100 runs) en de voorwaarden. Goed.
 - **d.** (I) In een enkele run besmette de eerste zieke niemand voor hij herstelde (hij herstelt per dag met kans 0,2). Ook bij kans 0,30 gebeurt dat ongeveer in 6 van de 100 runs (zie "Wat achter de getallen zit"). Daarom is de kleinste uitkomst 1.
 
@@ -37,7 +37,7 @@ Alle getallen komen uit `epidemie.py`, nagerekend met Python 3.15. Een proef met
 
 **b.** (T1) Alleen het aantal contacten verandert. Gelijk: niemand gevaccineerd, kans 0,15, herstel 0,2, 100 runs per waarde. Het is een eerlijke proef.
 
-**c.** (T2) Bijvoorbeeld: "In dit model stijgt het gemiddeld aantal mensen dat ziek is geweest van 3,2 bij 1 contact per dag naar 81,8 bij 5 contacten, en komt de epidemie in 8 tegen 84 van de 100 runs op gang (100 runs per waarde, niemand gevaccineerd, kans 0,15, herstel 0,2)." Een goed antwoord noemt twee getallen en de voorwaarden.
+**c.** (T2) Bijvoorbeeld: "In dit model stijgt het gemiddelde aantal mensen dat ziek is geweest van 3,2 bij 1 contact per dag naar 81,8 bij 5 contacten, en komt de epidemie in 8 tegen 84 van de 100 runs op gang (100 runs per waarde, niemand gevaccineerd, kans 0,15, herstel 0,2)." Een goed antwoord noemt twee getallen en de voorwaarden.
 
 **d.** (T2) Nee, meestal niet precies 74. Zonder seed krijg je elke keer andere toevalsgetallen; het aantal ligt meestal tussen ongeveer 65 en 83. Krijg je twee keer precies 74, dan staat de seed waarschijnlijk nog in het programma. Eén keer 74 kan ook toeval zijn.
 
@@ -103,7 +103,7 @@ Bij 70 te vaak, bij 75 net niet, bij 80 ruim binnen de grens. 5% van 400 is 20 r
 
 1. (I) Vijf runs is te weinig: het gemiddelde van vijf runs kan makkelijk van 1 tot 28 schommelen. Draai ongeveer honderd runs en kijk naar het gemiddelde, de kleinste en de grootste uitkomst en hoe vaak het op gang kwam (doel 1). Veelgemaakte antwoorden: "hij heeft gelijk" en "draai het nog een keer" (zonder te zeggen hoeveel keer en wat je dan meldt).
 2. (T1) Alle andere instellingen: het aantal gevaccineerden, de kans, herstel, het aantal mensen en het aantal runs (doel 2). Veelgemaakt antwoord: alleen het aantal runs, of "niets".
-3. (T2) "In dit model daalt het gemiddeld aantal mensen dat ziek is geweest van 45,2 naar 5,6 als het aantal gevaccineerden van 20 naar 60 gaat (100 runs per instelling, 4 contacten, kans 0,15, herstel 0,2)." Een zin zonder "in dit model" of zonder de getallen is onvoldoende; zonder voorwaarden is hij half. Veelgemaakt: "vaccineren werkt altijd" of een zin zonder getallen.
+3. (T2) "In dit model daalt het gemiddelde aantal mensen dat ziek is geweest van 45,2 naar 5,6 als het aantal gevaccineerden van 20 naar 60 gaat (100 runs per instelling, 4 contacten, kans 0,15, herstel 0,2)." Een zin zonder "in dit model" of zonder de getallen is onvoldoende; zonder voorwaarden is hij half. Veelgemaakt: "vaccineren werkt altijd" of een zin zonder getallen.
 
 ## Wat achter de getallen zit (voor de docent)
 

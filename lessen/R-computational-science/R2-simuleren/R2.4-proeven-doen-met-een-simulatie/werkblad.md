@@ -58,7 +58,7 @@ Noor: ..........................................
 
 ## Opdracht 2: een proef met de contacten
 
-Open `epidemie.py`. Typ onder de regel `# ---- Hier begint jouw proef ----` dit:
+Open de nieuwe `epidemie.py` van deze les, niet die van R2.1. Typ onder de regel `# ---- Hier begint jouw proef ----` dit:
 
 ```python
 for contacten in [1, 2, 3, 4, 5]:
@@ -190,5 +190,5 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Bij b: reken eerst uit hoeveel runs 1 op de 20 van 400 is.
 - **Opdracht 5, hint 2.** Typ `print(proef(70, 400, seed=1)[3])`. De `[3]` pakt het vierde getal: hoe vaak op gang.
 - **Opdracht 6, hint 1.** Reken eerst `1 ÷ basisgetal` uit, en trek dat daarna van 1 af.
-- **Opdracht 6, hint 2.** Bij e: hoe groot is de groep, en geldt de regel voor één uitbraak of gemiddeld?
+- **Opdracht 6, hint 2.** Bij e: lees de regel nog eens, woord voor woord. Vergelijk dat met wat jij bij d hebt gemeten.
 - **Opdracht 7, hint 1.** Wanneer doet toeval er niet meer toe? Kijk naar de getallen die je in `proef` kunt invullen.
