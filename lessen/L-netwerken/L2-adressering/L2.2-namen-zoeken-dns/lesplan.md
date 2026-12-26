@@ -69,8 +69,8 @@ Vraag daarna mondeling (L1.4): "Wat gebeurt er met een pakketje als de rij van e
 **Slide 3 tot en met 5, 8 minuten.** Noem tot slide 5 geen servers, resolver of hiërarchie.
 
 1. **Slide 3, 2 minuten.** "Het boek met alle namen staat niet op één computer. Waarom niet?" Laat twee antwoorden komen: te groot, te druk, valt uit, wie bepaalt wat erin staat. Noem in één zin de volle rij uit L1.4.
-2. **Slide 4, 5 minuten.** Vier loketten, elk met twee regels. Tweetallen schrijven vóór de eerste klik op in welke volgorde ze de loketten bezoeken voor `www.fietsclub.example`, en welk loket het adres geeft. Klik 1 tot 3 tonen de stappen; doe daarna `mail.fietsclub.example` zonder klikken.
-3. **Slide 5.** Laat een leerling zeggen hoe je de naam leest (van rechts naar links) en welk loket alles kent (geen). Dan de namen: P is de wortelserver, R de server van het topniveau, T de server van het domein. Vraag op het wisbordje: "Welk loket is de domeinserver van `bakkerij.example`?" Goed: U (controle 1a).
+2. **Slide 4, 5 minuten.** Vier loketten, elk met twee regels. Tweetallen schrijven vóór de eerste klik op in welke volgorde ze de loketten bezoeken voor `www.fietsclub.example`, en welk loket het adres geeft. Klik 1 tot 3 tonen de stappen; doe daarna `mail.fietsclub.example` zonder klikken. Vraag terwijl de loketten nog op het scherm staan op het wisbordje: "Bij welk loket hoort `bakkerij.example`?" Goed: U, dat staat bij loket R (controle 1a).
+3. **Slide 5.** Laat een leerling zeggen hoe je de naam leest (van rechts naar links) en welk loket alles kent (geen). Dan de namen: P is de wortelserver, R de server van het topniveau, T de server van het domein.
 
 ## Voordoen (hardop denken)
 
@@ -86,7 +86,7 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1a | 5 | Welk loket is de domeinserver van `bakkerij.example`? | U | 1 | Terug naar slide 4: welk loket kent `bakkerij`? |
+| 1a | 4 | Bij welk loket hoort `bakkerij.example`? | U | 1 | Wijs de regel `bakkerij` bij loket R aan |
 | 1b | 8 | Is jouw telefoon de resolver? (ja of nee) | Nee | 1 | Slide 7, klik 1: je vraagt de resolver, die zoekt voor je |
 | 1c | 8 | De wortelserver zegt: "vraag de .example-server". Is dat een verwijzing of een adres? | Verwijzing | 1 | Slide 7, klik 3: een adres staat in het geel |
 | 1 | 8 | In welke volgorde zoekt de resolver voor www.bakkerij.example? | C (wortelserver, .example-server, domeinserver) | 1 | Naam op het bord, met een pijl van rechts naar links |

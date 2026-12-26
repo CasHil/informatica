@@ -68,6 +68,7 @@ Ik zeg waarop de klas let: welk loket een verwijzing geeft en welk een adres. Kl
 Dan zonder klikken, op het wisbordje: "En mail.fietsclub.example? In welke volgorde?" (dezelfde route: P, R, T, nu met de regel mail).
 Ik vraag: "Welk loket kende het adres? Welk loket kende alles?" Antwoord: alleen T gaf een adres, geen enkel loket kende alles.
 Een leerling verklaart hoe hij de naam las: van rechts naar links. Ik noem het nog niet DNS-hiërarchie.
+Wisbordvraag (controle 1a), terwijl de loketten nog op het scherm staan: "Bij welk loket hoort bakkerij.example?" Goed is U, dat staat bij loket R. Wie T zegt, kijkt naar de naam die net aan bod kwam.
 -->
 
 ---
@@ -80,7 +81,6 @@ build: words
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, met de tweede helft erbij: elk loket wijst het volgende aan. Nu geef ik de namen en koppel ik ze aan E1.7: loket P is de wortelserver (kent alleen de uiteinden, zoals .nl en .com). Loket R is de server van het topniveaudomein, hier .example, in het echt .nl. Loket T is de server van het domein zelf. Samen heet dit DNS: het is de hiërarchie, een boom van servers.
 In het echt zijn er 13 adressen voor wortelservers (letters a tot en met m), met samen meer dan duizend machines verspreid over de wereld (bron: root-servers.org).
-Wisbordvraag (controle 1a): "Welk loket is de domeinserver van bakkerij.example?" Goed is U. Wie T of R zegt, kijkt naar de naam die net aan bod kwam.
 -->
 
 ---

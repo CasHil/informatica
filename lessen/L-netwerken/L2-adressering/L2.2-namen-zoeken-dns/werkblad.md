@@ -45,7 +45,7 @@ Volgorde: P, R, .......... Adres: ..............
 
 De resolver van school heeft een leeg geheugen. Tel elke vraag en elk antwoord apart, ook tussen jou en de resolver. Het zoeken van `www.fietsclub.example` kostte zo 8 berichten (4 vragen, 4 antwoorden).
 
-**a.** Iemand vraagt `www.bakkerij.example`. Hoeveel berichten zijn dat? ........
+**a.** Het geheugen is weer leeg. Iemand vraagt `www.bakkerij.example`. Hoeveel berichten zijn dat? ........
 
 **b.** Direct daarna vraagt iemand anders dezelfde naam. Hoeveel berichten zijn dat? ........
 
@@ -109,6 +109,8 @@ Een domeinserver geeft niet alleen adressen. Elk antwoord heeft een soort.
 | MX | |
 | CNAME | |
 
+NS is name server, MX is mail exchange, CNAME is canonical name (de echte naam).
+
 Betekenissen: **a** de mailserver van het domein; **b** welke server over het domein gaat (een verwijzing); **c** een IPv4-adres bij de naam; **d** een andere naam voor dezelfde computer; **e** een IPv6-adres bij de naam (een nieuwer, langer soort adres).
 
 **b.** In de loketten van dit werkblad is `fietsclub` in loket R een verwijzing en `www` in loket T een adres. Schrijf bij allebei de soort op.
@@ -117,7 +119,7 @@ Betekenissen: **a** de mailserver van het domein; **b** welke server over het do
 
 ..............................................................................
 
-## Opdracht 6: bouw een resolver in Python (extra)
+## Opdracht 6: bouw een resolver in Python (thuis)
 
 Je hebt een computer met Python nodig. Dit programma is de resolver van de loketten. Je kent dictionaries uit de kernlessen over programmeren.
 
@@ -170,7 +172,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Reken uit tot hoe laat de resolver het adres van 14:00 mag onthouden.
 - **Opdracht 3, hint 2.** Kijk per persoon: vraagt die vóór of na die tijd?
 - **Opdracht 4, hint 1.** Denk aan de volle rij in een router, uit de les over drukte.
-- **Opdracht 4, hint 2.** Wat merk jij als die ene computer uitvalt?
+- **Opdracht 4, hint 2.** Wie heeft er last van die ene computer, en wanneer?
 - **Opdracht 5, hint 1.** Kijk in de loketten welke antwoorden je verder sturen en welke een adres geven.
 - **Opdracht 5, hint 2.** Heeft de resolver na het antwoord bij c al een getal met punten?
 - **Opdracht 6, hint 1.** Speel de `while` na op papier. Wat zit er na elke ronde in `server`?
