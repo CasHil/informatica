@@ -12,7 +12,7 @@ layout: cover
 Van wie is het?
 
 <!--
-Les Q2.1. Vorige les: Q1.4 (voorspellen). Volgende les: Q2.2 (wat mag wel en niet). Q2.2 pakt "toestemming" van deze les weer op.
+Les Q2.1. Vorige les: Q1.4 (voorspellen). Volgende les: Q2.2 (computercriminaliteit en aansprakelijkheid). Q2.2 pakt "toestemming" van deze les weer op.
 Klaarleggen: wisbordjes en stiften, losse blaadjes, werkblad Q2.1 (één per leerling), exit-tickets.
 Dit is geen juridisch advies. Het is uitleg van de hoofdregels in de Auteurswet en de Creative Commons-licenties. Bronnen staan in het lesplan onder Materiaal.
 -->
@@ -337,7 +337,7 @@ layout: end
 
 # Wanneer is toestemming niet genoeg?
 
-Volgende les: Wat mag wel en niet
+Volgende les: computercriminaliteit
 
 <!--
 AFSLUITING (0:50). Vooruitblik op Q2.2: toestemming speelt ook bij computers en netwerken: binnendringen zonder toestemming is strafbaar, en wie schade veroorzaakt is soms aansprakelijk. Q2.2 start met de vraag "Wie gaf toestemming?".
