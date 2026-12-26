@@ -1,0 +1,4025 @@
+{
+  "version": 3,
+  "sha": "9fc960527a778e0498e992ee699cac2793f608d1",
+  "baseSha": "c96050467ea6ab819c49d55e5711b9b70e0674a0",
+  "preview": "https://pr-244.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "There is a practice test for Programmeerparadigma's",
+      "path": "/toetsen/j/havo-1/",
+      "options": {},
+      "steps": [
+        "Then see \"Oefentoets\"",
+        "When click \"Antwoord\"",
+        "Then see \"Herhaal les\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Oefentoets\", but it isn't on the page. /toetsen/j/havo-1/ answered 404."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/j/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/j/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "J Programmeerparadigma's"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "J Programmeerparadigma's"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        },
+        {
+          "before": "page-5-spot-6-before.png",
+          "after": "page-5-spot-6-after.png"
+        },
+        {
+          "before": "page-5-spot-7-before.png",
+          "after": "page-5-spot-7-after.png"
+        },
+        {
+          "before": "page-5-spot-8-before.png",
+          "after": "page-5-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeerparadigma's 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Zegt de regel vooral hoe of vooral wat? Geef bij elke regel een reden."
+        },
+        {
+          "kind": "added",
+          "text": "totaal = totaal + prijs"
+        },
+        {
+          "kind": "added",
+          "text": "kleinste = min(prijzen)"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een programmeerparadigma?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een taal waarin je programma's schrijft."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een manier van denken over programma's."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een programma dat code controleert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def verdubbel(getallen):"
+        },
+        {
+          "kind": "added",
+          "text": "for i in range(len(getallen)):"
+        },
+        {
+          "kind": "added",
+          "text": "getallen[i] = getallen[i] * 2"
+        },
+        {
+          "kind": "added",
+          "text": "return getallen"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit wat de bijwerking van deze functie is. Schrijf een zuivere versie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doen map, filter en reduce met een lijst?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def g(n):"
+        },
+        {
+          "kind": "added",
+          "text": "if n == 0:"
+        },
+        {
+          "kind": "added",
+          "text": "return 1"
+        },
+        {
+          "kind": "added",
+          "text": "return 2 * g(n - 1)"
+        },
+        {
+          "kind": "added",
+          "text": "print(g(3))"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat elke aanroep teruggeeft, te beginnen bij het basisgeval. Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel bewaart de levens van elke speler in losse variabelen: levens1, levens2 en levens3. Er komen misschien honderd spelers. Leg uit waarom een klasse Speler beter past. Noem ook een geval waarin een klasse overdreven is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Voertuig:"
+        },
+        {
+          "kind": "added",
+          "text": "def wielen(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return 4"
+        },
+        {
+          "kind": "added",
+          "text": "def tekst(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return \"wielen: \" + str(self.wielen())"
+        },
+        {
+          "kind": "added",
+          "text": "class Motor(Voertuig):"
+        },
+        {
+          "kind": "added",
+          "text": "def wielen(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return 2"
+        },
+        {
+          "kind": "added",
+          "text": "class Bus(Voertuig):"
+        },
+        {
+          "kind": "added",
+          "text": "pass"
+        },
+        {
+          "kind": "added",
+          "text": "for v in [Motor(), Bus()]:"
+        },
+        {
+          "kind": "added",
+          "text": "print(v.tekst())"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op. In welke klasse vindt Python de methode tekst voor een Motor?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Dier:"
+        },
+        {
+          "kind": "added",
+          "text": "def eet(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return \"gras\""
+        },
+        {
+          "kind": "added",
+          "text": "class Leeuw(Dier):"
+        },
+        {
+          "kind": "added",
+          "text": "def eet(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return \"vlees\""
+        },
+        {
+          "kind": "added",
+          "text": "class Koe(Dier):"
+        },
+        {
+          "kind": "added",
+          "text": "pass"
+        },
+        {
+          "kind": "added",
+          "text": "Wat geeft Leeuw().eet() en wat geeft Koe().eet()? Hoe heet het dat dezelfde aanroep bij verschillende klassen iets anders doet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma beheert een parkeerplaats. In de functionele versie geeft parkeer(plekken, auto) een nieuwe lijst terug. In de objectgeoriënteerde versie heeft een object plein de methode parkeer(auto). Schrijf voor beide versies de regel waarmee je \"XX-11\" parkeert. Wat moet je bij de functionele versie niet vergeten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elk probleem het paradigma dat het best past: functioneel, objectgeoriënteerd of imperatief. Geef bij elk een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Een spel met vijftig monsters die elk leven, een plek en een humeur hebben."
+        },
+        {
+          "kind": "added",
+          "text": "Uit een lijst metingen de fouten weghalen, omrekenen en het gemiddelde geven."
+        },
+        {
+          "kind": "added",
+          "text": "Een script dat elke nacht vijf vaste stappen achter elkaar doet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwikkelaar schrijft: \"Ik kies functioneel, want dat is modern en ik vind het mooi.\" Beoordeel dit argument. Schrijf een beter argument voor een programma dat kassabonnen optelt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je zet een programma om naar een ander paradigma. Zet de stappen in de goede volgorde."
+        },
+        {
+          "kind": "added",
+          "text": "a. Eén stuk code veranderen."
+        },
+        {
+          "kind": "added",
+          "text": "b. De uitvoer van het oude programma bewaren, met grensgevallen."
+        },
+        {
+          "kind": "added",
+          "text": "c. De nieuwe uitvoer vergelijken met de bewaarde uitvoer."
+        },
+        {
+          "kind": "added",
+          "text": "Waar zoek je als de uitvoer opeens niet meer klopt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt als eindopdracht een systeem voor een bibliotheek, waarin boeken worden uitgeleend en teruggebracht. Welk paradigma past daarbij? Geef een reden die uit het probleem volgt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/j/havo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        },
+        {
+          "before": "page-6-spot-8-before.png",
+          "after": "page-6-spot-8-after.png"
+        },
+        {
+          "before": "page-6-spot-9-before.png",
+          "after": "page-6-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeerparadigma's 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Zegt de regel vooral hoe of vooral wat? Geef bij elke regel een reden."
+        },
+        {
+          "kind": "added",
+          "text": "totaal = totaal + prijs"
+        },
+        {
+          "kind": "added",
+          "text": "kleinste = min(prijzen)"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een programmeerparadigma?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een taal waarin je programma's schrijft."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een manier van denken over programma's."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een programma dat code controleert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def verdubbel(getallen):"
+        },
+        {
+          "kind": "added",
+          "text": "for i in range(len(getallen)):"
+        },
+        {
+          "kind": "added",
+          "text": "getallen[i] = getallen[i] * 2"
+        },
+        {
+          "kind": "added",
+          "text": "return getallen"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit wat de bijwerking van deze functie is. Schrijf een zuivere versie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doen map, filter en reduce met een lijst?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def g(n):"
+        },
+        {
+          "kind": "added",
+          "text": "if n == 0:"
+        },
+        {
+          "kind": "added",
+          "text": "return 1"
+        },
+        {
+          "kind": "added",
+          "text": "return 2 * g(n - 1)"
+        },
+        {
+          "kind": "added",
+          "text": "print(g(3))"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat elke aanroep teruggeeft, te beginnen bij het basisgeval. Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel bewaart de levens van elke speler in losse variabelen: levens1, levens2 en levens3. Er komen misschien honderd spelers. Leg uit waarom een klasse Speler beter past. Noem ook een geval waarin een klasse overdreven is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Voertuig:"
+        },
+        {
+          "kind": "added",
+          "text": "def wielen(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return 4"
+        },
+        {
+          "kind": "added",
+          "text": "def tekst(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return \"wielen: \" + str(self.wielen())"
+        },
+        {
+          "kind": "added",
+          "text": "class Motor(Voertuig):"
+        },
+        {
+          "kind": "added",
+          "text": "def wielen(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return 2"
+        },
+        {
+          "kind": "added",
+          "text": "class Bus(Voertuig):"
+        },
+        {
+          "kind": "added",
+          "text": "pass"
+        },
+        {
+          "kind": "added",
+          "text": "for v in [Motor(), Bus()]:"
+        },
+        {
+          "kind": "added",
+          "text": "print(v.tekst())"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op. In welke klasse vindt Python de methode tekst voor een Motor?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Dier:"
+        },
+        {
+          "kind": "added",
+          "text": "def eet(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return \"gras\""
+        },
+        {
+          "kind": "added",
+          "text": "class Leeuw(Dier):"
+        },
+        {
+          "kind": "added",
+          "text": "def eet(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return \"vlees\""
+        },
+        {
+          "kind": "added",
+          "text": "class Koe(Dier):"
+        },
+        {
+          "kind": "added",
+          "text": "pass"
+        },
+        {
+          "kind": "added",
+          "text": "Wat geeft Leeuw().eet() en wat geeft Koe().eet()? Hoe heet het dat dezelfde aanroep bij verschillende klassen iets anders doet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma beheert een parkeerplaats. In de functionele versie geeft parkeer(plekken, auto) een nieuwe lijst terug. In de objectgeoriënteerde versie heeft een object plein de methode parkeer(auto). Schrijf voor beide versies de regel waarmee je \"XX-11\" parkeert. Wat moet je bij de functionele versie niet vergeten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elk probleem het paradigma dat het best past: functioneel, objectgeoriënteerd of imperatief. Geef bij elk een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Een spel met vijftig monsters die elk leven, een plek en een humeur hebben."
+        },
+        {
+          "kind": "added",
+          "text": "Uit een lijst metingen de fouten weghalen, omrekenen en het gemiddelde geven."
+        },
+        {
+          "kind": "added",
+          "text": "Een script dat elke nacht vijf vaste stappen achter elkaar doet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwikkelaar schrijft: \"Ik kies functioneel, want dat is modern en ik vind het mooi.\" Beoordeel dit argument. Schrijf een beter argument voor een programma dat kassabonnen optelt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je zet een programma om naar een ander paradigma. Zet de stappen in de goede volgorde."
+        },
+        {
+          "kind": "added",
+          "text": "a. Eén stuk code veranderen."
+        },
+        {
+          "kind": "added",
+          "text": "b. De uitvoer van het oude programma bewaren, met grensgevallen."
+        },
+        {
+          "kind": "added",
+          "text": "c. De nieuwe uitvoer vergelijken met de bewaarde uitvoer."
+        },
+        {
+          "kind": "added",
+          "text": "Waar zoek je als de uitvoer opeens niet meer klopt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt als eindopdracht een systeem voor een bibliotheek, waarin boeken worden uitgeleend en teruggebracht. Welk paradigma past daarbij? Geef een reden die uit het probleem volgt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/j/havo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        },
+        {
+          "before": "page-7-spot-5-before.png",
+          "after": "page-7-spot-5-after.png"
+        },
+        {
+          "before": "page-7-spot-6-before.png",
+          "after": "page-7-spot-6-after.png"
+        },
+        {
+          "before": "page-7-spot-7-before.png",
+          "after": "page-7-spot-7-after.png"
+        },
+        {
+          "before": "page-7-spot-8-before.png",
+          "after": "page-7-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeerparadigma's 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"Bij declaratief programmeren snapt de computer vanzelf wat je bedoelt.\" Beoordeel dat. Gebruik sorted(namen) als voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Gegeven is getallen = [3, 8, 2]. Schrijf code die de som uitrekent op een imperatieve manier. Schrijf daarna een declaratieve regel die hetzelfde doet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "stand = 0"
+        },
+        {
+          "kind": "added",
+          "text": "def a(x):"
+        },
+        {
+          "kind": "added",
+          "text": "return x * 2 + 1"
+        },
+        {
+          "kind": "added",
+          "text": "def b(x):"
+        },
+        {
+          "kind": "added",
+          "text": "global stand"
+        },
+        {
+          "kind": "added",
+          "text": "stand = stand + x"
+        },
+        {
+          "kind": "added",
+          "text": "return stand"
+        },
+        {
+          "kind": "added",
+          "text": "Welke functie is zuiver? Leg uit waarom de andere dat niet is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def plus_tien(x):"
+        },
+        {
+          "kind": "added",
+          "text": "return x + 10"
+        },
+        {
+          "kind": "added",
+          "text": "def is_groot(x):"
+        },
+        {
+          "kind": "added",
+          "text": "return x > 20"
+        },
+        {
+          "kind": "added",
+          "text": "getallen = [5, 15, 25]"
+        },
+        {
+          "kind": "added",
+          "text": "print(list(map(plus_tien, getallen)))"
+        },
+        {
+          "kind": "added",
+          "text": "print(list(filter(is_groot, getallen)))"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Gegeven is woorden = [\"ui\", \"banaan\", \"kiwi\", \"citroen\"]. Schrijf code met filter die alleen woorden van meer dan 4 letters overhoudt. Een hulpfunctie erbij mag. Wat is de uitkomst?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def f(lijst):"
+        },
+        {
+          "kind": "added",
+          "text": "if lijst == []:"
+        },
+        {
+          "kind": "added",
+          "text": "return 0"
+        },
+        {
+          "kind": "added",
+          "text": "return lijst[0] + f(lijst[1:])"
+        },
+        {
+          "kind": "added",
+          "text": "print(f([4, 1, 6]))"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op met welke lijsten f wordt aangeroepen, in volgorde. Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Spaarpot:"
+        },
+        {
+          "kind": "added",
+          "text": "def __init__(self, start):"
+        },
+        {
+          "kind": "added",
+          "text": "self.geld = start"
+        },
+        {
+          "kind": "added",
+          "text": "def haal(self, bedrag):"
+        },
+        {
+          "kind": "added",
+          "text": "if bedrag <= self.geld:"
+        },
+        {
+          "kind": "added",
+          "text": "self.geld = self.geld - bedrag"
+        },
+        {
+          "kind": "added",
+          "text": "rood = Spaarpot(10)"
+        },
+        {
+          "kind": "added",
+          "text": "blauw = Spaarpot(4)"
+        },
+        {
+          "kind": "added",
+          "text": "rood.haal(3)"
+        },
+        {
+          "kind": "added",
+          "text": "blauw.haal(6)"
+        },
+        {
+          "kind": "added",
+          "text": "print(rood.geld, blauw.geld)"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op. Welk object is self bij blauw.haal(6)?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Kaartje:"
+        },
+        {
+          "kind": "added",
+          "text": "def prijs(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return 12"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een subklasse Kinderkaartje waarvan de prijs de helft is van een gewoon kaartje. Als de gewone prijs verandert, moet de kinderprijs mee veranderen. Hoe reken je daarna de totale prijs uit van een lijst mand met allebei de soorten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Drie programma's tellen hoeveel fietsen er te huur zijn. Bij welk paradigma hoort elk kenmerk? Kies uit imperatief, functioneel en objectgeoriënteerd."
+        },
+        {
+          "kind": "added",
+          "text": "Een variabele n wordt in een lus steeds 1 hoger."
+        },
+        {
+          "kind": "added",
+          "text": "Elke fiets is een object dat zelf weet of het verhuurd is."
+        },
+        {
+          "kind": "added",
+          "text": "Het antwoord is één uitdrukking met filter, en er verandert niets."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma dat woorden telt, bestaat in een versie met een lus en in een functionele versie. Er komt een eis bij: woorden met een hoofdletter tellen niet mee. Leg voor beide versies uit waar je ingrijpt. In welke versie is de kans op een fout kleiner, en waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Met welke drie criteria vergelijk je twee oplossingen in verschillende paradigma's?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def aantal_warm(dagen):"
+        },
+        {
+          "kind": "added",
+          "text": "n = 0"
+        },
+        {
+          "kind": "added",
+          "text": "for graden in dagen:"
+        },
+        {
+          "kind": "added",
+          "text": "if graden >= 25:"
+        },
+        {
+          "kind": "added",
+          "text": "n = n + 1"
+        },
+        {
+          "kind": "added",
+          "text": "return n"
+        },
+        {
+          "kind": "added",
+          "text": "Zet deze functie om naar een functionele versie. Een hulpfunctie erbij mag. Welke test moet in elk geval in je vangnet zitten, en waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling schrijft in de verantwoording van de eindopdracht alleen voordelen van het gekozen paradigma. Wat ontbreekt er? Leg uit waarom dat de verantwoording minder sterk maakt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "7%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        }
+      ],
+      "path": "/toetsen/j/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        },
+        {
+          "before": "page-8-spot-5-before.png",
+          "after": "page-8-spot-5-after.png"
+        },
+        {
+          "before": "page-8-spot-6-before.png",
+          "after": "page-8-spot-6-after.png"
+        },
+        {
+          "before": "page-8-spot-7-before.png",
+          "after": "page-8-spot-7-after.png"
+        },
+        {
+          "before": "page-8-spot-8-before.png",
+          "after": "page-8-spot-8-after.png"
+        },
+        {
+          "before": "page-8-spot-9-before.png",
+          "after": "page-8-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeerparadigma's 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"Bij declaratief programmeren snapt de computer vanzelf wat je bedoelt.\" Beoordeel dat. Gebruik sorted(namen) als voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Gegeven is getallen = [3, 8, 2]. Schrijf code die de som uitrekent op een imperatieve manier. Schrijf daarna een declaratieve regel die hetzelfde doet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "stand = 0"
+        },
+        {
+          "kind": "added",
+          "text": "def a(x):"
+        },
+        {
+          "kind": "added",
+          "text": "return x * 2 + 1"
+        },
+        {
+          "kind": "added",
+          "text": "def b(x):"
+        },
+        {
+          "kind": "added",
+          "text": "global stand"
+        },
+        {
+          "kind": "added",
+          "text": "stand = stand + x"
+        },
+        {
+          "kind": "added",
+          "text": "return stand"
+        },
+        {
+          "kind": "added",
+          "text": "Welke functie is zuiver? Leg uit waarom de andere dat niet is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def plus_tien(x):"
+        },
+        {
+          "kind": "added",
+          "text": "return x + 10"
+        },
+        {
+          "kind": "added",
+          "text": "def is_groot(x):"
+        },
+        {
+          "kind": "added",
+          "text": "return x > 20"
+        },
+        {
+          "kind": "added",
+          "text": "getallen = [5, 15, 25]"
+        },
+        {
+          "kind": "added",
+          "text": "print(list(map(plus_tien, getallen)))"
+        },
+        {
+          "kind": "added",
+          "text": "print(list(filter(is_groot, getallen)))"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Gegeven is woorden = [\"ui\", \"banaan\", \"kiwi\", \"citroen\"]. Schrijf code met filter die alleen woorden van meer dan 4 letters overhoudt. Een hulpfunctie erbij mag. Wat is de uitkomst?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def f(lijst):"
+        },
+        {
+          "kind": "added",
+          "text": "if lijst == []:"
+        },
+        {
+          "kind": "added",
+          "text": "return 0"
+        },
+        {
+          "kind": "added",
+          "text": "return lijst[0] + f(lijst[1:])"
+        },
+        {
+          "kind": "added",
+          "text": "print(f([4, 1, 6]))"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op met welke lijsten f wordt aangeroepen, in volgorde. Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Spaarpot:"
+        },
+        {
+          "kind": "added",
+          "text": "def __init__(self, start):"
+        },
+        {
+          "kind": "added",
+          "text": "self.geld = start"
+        },
+        {
+          "kind": "added",
+          "text": "def haal(self, bedrag):"
+        },
+        {
+          "kind": "added",
+          "text": "if bedrag <= self.geld:"
+        },
+        {
+          "kind": "added",
+          "text": "self.geld = self.geld - bedrag"
+        },
+        {
+          "kind": "added",
+          "text": "rood = Spaarpot(10)"
+        },
+        {
+          "kind": "added",
+          "text": "blauw = Spaarpot(4)"
+        },
+        {
+          "kind": "added",
+          "text": "rood.haal(3)"
+        },
+        {
+          "kind": "added",
+          "text": "blauw.haal(6)"
+        },
+        {
+          "kind": "added",
+          "text": "print(rood.geld, blauw.geld)"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op. Welk object is self bij blauw.haal(6)?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Kaartje:"
+        },
+        {
+          "kind": "added",
+          "text": "def prijs(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return 12"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een subklasse Kinderkaartje waarvan de prijs de helft is van een gewoon kaartje. Als de gewone prijs verandert, moet de kinderprijs mee veranderen. Hoe reken je daarna de totale prijs uit van een lijst mand met allebei de soorten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Drie programma's tellen hoeveel fietsen er te huur zijn. Bij welk paradigma hoort elk kenmerk? Kies uit imperatief, functioneel en objectgeoriënteerd."
+        },
+        {
+          "kind": "added",
+          "text": "Een variabele n wordt in een lus steeds 1 hoger."
+        },
+        {
+          "kind": "added",
+          "text": "Elke fiets is een object dat zelf weet of het verhuurd is."
+        },
+        {
+          "kind": "added",
+          "text": "Het antwoord is één uitdrukking met filter, en er verandert niets."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma dat woorden telt, bestaat in een versie met een lus en in een functionele versie. Er komt een eis bij: woorden met een hoofdletter tellen niet mee. Leg voor beide versies uit waar je ingrijpt. In welke versie is de kans op een fout kleiner, en waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Met welke drie criteria vergelijk je twee oplossingen in verschillende paradigma's?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def aantal_warm(dagen):"
+        },
+        {
+          "kind": "added",
+          "text": "n = 0"
+        },
+        {
+          "kind": "added",
+          "text": "for graden in dagen:"
+        },
+        {
+          "kind": "added",
+          "text": "if graden >= 25:"
+        },
+        {
+          "kind": "added",
+          "text": "n = n + 1"
+        },
+        {
+          "kind": "added",
+          "text": "return n"
+        },
+        {
+          "kind": "added",
+          "text": "Zet deze functie om naar een functionele versie. Een hulpfunctie erbij mag. Welke test moet in elk geval in je vangnet zitten, en waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling schrijft in de verantwoording van de eindopdracht alleen voordelen van het gekozen paradigma. Wat ontbreekt er? Leg uit waarom dat de verantwoording minder sterk maakt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "7%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        }
+      ],
+      "path": "/toetsen/j/havo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        },
+        {
+          "before": "page-9-spot-7-before.png",
+          "after": "page-9-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeerparadigma's 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een programmeerparadigma?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een taal waarin je programma's schrijft."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een manier van denken over programma's."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een programma dat code controleert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Gegeven is getallen = [3, 8, 2]. Schrijf code die de som uitrekent op een imperatieve manier. Schrijf daarna een declaratieve regel die hetzelfde doet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def verdubbel(getallen):"
+        },
+        {
+          "kind": "added",
+          "text": "for i in range(len(getallen)):"
+        },
+        {
+          "kind": "added",
+          "text": "getallen[i] = getallen[i] * 2"
+        },
+        {
+          "kind": "added",
+          "text": "return getallen"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit wat de bijwerking van deze functie is. Schrijf een zuivere versie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand schrijft map(dubbel(), getallen) en krijgt een foutmelding. Leg uit wat er misgaat en waarom dubbel zonder haakjes wel werkt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Vul de functie aan, zodat grootste recursief het grootste getal van een niet-lege lijst geeft."
+        },
+        {
+          "kind": "added",
+          "text": "def grootste(lijst):"
+        },
+        {
+          "kind": "added",
+          "text": "if len(lijst) == 1:"
+        },
+        {
+          "kind": "added",
+          "text": "return ..."
+        },
+        {
+          "kind": "added",
+          "text": "rest = grootste(...)"
+        },
+        {
+          "kind": "added",
+          "text": "if lijst[0] > rest:"
+        },
+        {
+          "kind": "added",
+          "text": "return lijst[0]"
+        },
+        {
+          "kind": "added",
+          "text": "return ..."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een recursieve functie staat per ongeluk som(lijst) in plaats van som(lijst[1:]). Er is wel een basisgeval voor de lege lijst. Wat gebeurt er, en waarom helpt het basisgeval niet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel bewaart de levens van elke speler in losse variabelen: levens1, levens2 en levens3. Er komen misschien honderd spelers. Leg uit waarom een klasse Speler beter past. Noem ook een geval waarin een klasse overdreven is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Voertuig:"
+        },
+        {
+          "kind": "added",
+          "text": "def wielen(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return 4"
+        },
+        {
+          "kind": "added",
+          "text": "def tekst(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return \"wielen: \" + str(self.wielen())"
+        },
+        {
+          "kind": "added",
+          "text": "class Motor(Voertuig):"
+        },
+        {
+          "kind": "added",
+          "text": "def wielen(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return 2"
+        },
+        {
+          "kind": "added",
+          "text": "class Bus(Voertuig):"
+        },
+        {
+          "kind": "added",
+          "text": "pass"
+        },
+        {
+          "kind": "added",
+          "text": "for v in [Motor(), Bus()]:"
+        },
+        {
+          "kind": "added",
+          "text": "print(v.tekst())"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op. In welke klasse vindt Python de methode tekst voor een Motor?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma beheert een parkeerplaats. In de functionele versie geeft parkeer(plekken, auto) een nieuwe lijst terug. In de objectgeoriënteerde versie heeft een object plein de methode parkeer(auto). Schrijf voor beide versies de regel waarmee je \"XX-11\" parkeert. Wat moet je bij de functionele versie niet vergeten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elk probleem het paradigma dat het best past: functioneel, objectgeoriënteerd of imperatief. Geef bij elk een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Een spel met vijftig monsters die elk leven, een plek en een humeur hebben."
+        },
+        {
+          "kind": "added",
+          "text": "Uit een lijst metingen de fouten weghalen, omrekenen en het gemiddelde geven."
+        },
+        {
+          "kind": "added",
+          "text": "Een script dat elke nacht vijf vaste stappen achter elkaar doet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Met welke drie criteria vergelijk je twee oplossingen in verschillende paradigma's?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je zet een programma om naar een ander paradigma. Zet de stappen in de goede volgorde."
+        },
+        {
+          "kind": "added",
+          "text": "a. Eén stuk code veranderen."
+        },
+        {
+          "kind": "added",
+          "text": "b. De uitvoer van het oude programma bewaren, met grensgevallen."
+        },
+        {
+          "kind": "added",
+          "text": "c. De nieuwe uitvoer vergelijken met de bewaarde uitvoer."
+        },
+        {
+          "kind": "added",
+          "text": "Waar zoek je als de uitvoer opeens niet meer klopt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling schrijft in de verantwoording van de eindopdracht alleen voordelen van het gekozen paradigma. Wat ontbreekt er? Leg uit waarom dat de verantwoording minder sterk maakt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        }
+      ],
+      "path": "/toetsen/j/vwo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeerparadigma's 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een programmeerparadigma?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een taal waarin je programma's schrijft."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een manier van denken over programma's."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een programma dat code controleert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Gegeven is getallen = [3, 8, 2]. Schrijf code die de som uitrekent op een imperatieve manier. Schrijf daarna een declaratieve regel die hetzelfde doet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def verdubbel(getallen):"
+        },
+        {
+          "kind": "added",
+          "text": "for i in range(len(getallen)):"
+        },
+        {
+          "kind": "added",
+          "text": "getallen[i] = getallen[i] * 2"
+        },
+        {
+          "kind": "added",
+          "text": "return getallen"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit wat de bijwerking van deze functie is. Schrijf een zuivere versie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand schrijft map(dubbel(), getallen) en krijgt een foutmelding. Leg uit wat er misgaat en waarom dubbel zonder haakjes wel werkt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Vul de functie aan, zodat grootste recursief het grootste getal van een niet-lege lijst geeft."
+        },
+        {
+          "kind": "added",
+          "text": "def grootste(lijst):"
+        },
+        {
+          "kind": "added",
+          "text": "if len(lijst) == 1:"
+        },
+        {
+          "kind": "added",
+          "text": "return ..."
+        },
+        {
+          "kind": "added",
+          "text": "rest = grootste(...)"
+        },
+        {
+          "kind": "added",
+          "text": "if lijst[0] > rest:"
+        },
+        {
+          "kind": "added",
+          "text": "return lijst[0]"
+        },
+        {
+          "kind": "added",
+          "text": "return ..."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een recursieve functie staat per ongeluk som(lijst) in plaats van som(lijst[1:]). Er is wel een basisgeval voor de lege lijst. Wat gebeurt er, en waarom helpt het basisgeval niet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel bewaart de levens van elke speler in losse variabelen: levens1, levens2 en levens3. Er komen misschien honderd spelers. Leg uit waarom een klasse Speler beter past. Noem ook een geval waarin een klasse overdreven is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Voertuig:"
+        },
+        {
+          "kind": "added",
+          "text": "def wielen(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return 4"
+        },
+        {
+          "kind": "added",
+          "text": "def tekst(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return \"wielen: \" + str(self.wielen())"
+        },
+        {
+          "kind": "added",
+          "text": "class Motor(Voertuig):"
+        },
+        {
+          "kind": "added",
+          "text": "def wielen(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return 2"
+        },
+        {
+          "kind": "added",
+          "text": "class Bus(Voertuig):"
+        },
+        {
+          "kind": "added",
+          "text": "pass"
+        },
+        {
+          "kind": "added",
+          "text": "for v in [Motor(), Bus()]:"
+        },
+        {
+          "kind": "added",
+          "text": "print(v.tekst())"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op. In welke klasse vindt Python de methode tekst voor een Motor?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma beheert een parkeerplaats. In de functionele versie geeft parkeer(plekken, auto) een nieuwe lijst terug. In de objectgeoriënteerde versie heeft een object plein de methode parkeer(auto). Schrijf voor beide versies de regel waarmee je \"XX-11\" parkeert. Wat moet je bij de functionele versie niet vergeten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elk probleem het paradigma dat het best past: functioneel, objectgeoriënteerd of imperatief. Geef bij elk een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Een spel met vijftig monsters die elk leven, een plek en een humeur hebben."
+        },
+        {
+          "kind": "added",
+          "text": "Uit een lijst metingen de fouten weghalen, omrekenen en het gemiddelde geven."
+        },
+        {
+          "kind": "added",
+          "text": "Een script dat elke nacht vijf vaste stappen achter elkaar doet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Met welke drie criteria vergelijk je twee oplossingen in verschillende paradigma's?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je zet een programma om naar een ander paradigma. Zet de stappen in de goede volgorde."
+        },
+        {
+          "kind": "added",
+          "text": "a. Eén stuk code veranderen."
+        },
+        {
+          "kind": "added",
+          "text": "b. De uitvoer van het oude programma bewaren, met grensgevallen."
+        },
+        {
+          "kind": "added",
+          "text": "c. De nieuwe uitvoer vergelijken met de bewaarde uitvoer."
+        },
+        {
+          "kind": "added",
+          "text": "Waar zoek je als de uitvoer opeens niet meer klopt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling schrijft in de verantwoording van de eindopdracht alleen voordelen van het gekozen paradigma. Wat ontbreekt er? Leg uit waarom dat de verantwoording minder sterk maakt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        }
+      ],
+      "path": "/toetsen/j/vwo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeerparadigma's 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"Bij declaratief programmeren snapt de computer vanzelf wat je bedoelt.\" Beoordeel dat. Gebruik sorted(namen) als voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een team heeft honderd zuivere functies en één functie die alles naar een bestand schrijft. Een lid zegt: \"Die ene is niet zuiver, dus ons programma is niet functioneel.\" Beoordeel dat. Waarom is het handig dat de rest wel zuiver is?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Gegeven is woorden = [\"ui\", \"banaan\", \"kiwi\", \"citroen\"]. Schrijf code met filter die alleen woorden van meer dan 4 letters overhoudt. Een hulpfunctie erbij mag. Wat is de uitkomst?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def g(n):"
+        },
+        {
+          "kind": "added",
+          "text": "if n == 0:"
+        },
+        {
+          "kind": "added",
+          "text": "return 1"
+        },
+        {
+          "kind": "added",
+          "text": "return 2 * g(n - 1)"
+        },
+        {
+          "kind": "added",
+          "text": "print(g(3))"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat elke aanroep teruggeeft, te beginnen bij het basisgeval. Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is het verschil tussen een klasse en een object?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Kaartje:"
+        },
+        {
+          "kind": "added",
+          "text": "def prijs(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return 12"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een subklasse Kinderkaartje waarvan de prijs de helft is van een gewoon kaartje. Als de gewone prijs verandert, moet de kinderprijs mee veranderen. Hoe reken je daarna de totale prijs uit van een lijst mand met allebei de soorten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma dat woorden telt, bestaat in een versie met een lus en in een functionele versie. Er komt een eis bij: woorden met een hoofdletter tellen niet mee. Leg voor beide versies uit waar je ingrijpt. In welke versie is de kans op een fout kleiner, en waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Dit zijn de feiten: ouder(ann, bas), ouder(ann, cor), ouder(bas, dia) en ouder(cor, evi). Geef alle antwoorden op ouder(ann, X). Geef ook alle antwoorden op ouder(X, Y), ouder(Y, dia)."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def tellen():"
+        },
+        {
+          "kind": "added",
+          "text": "n = 1"
+        },
+        {
+          "kind": "added",
+          "text": "while True:"
+        },
+        {
+          "kind": "added",
+          "text": "yield n"
+        },
+        {
+          "kind": "added",
+          "text": "n = n + 1"
+        },
+        {
+          "kind": "added",
+          "text": "def test(x):"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"T\", x)"
+        },
+        {
+          "kind": "added",
+          "text": "return x % 3 == 0"
+        },
+        {
+          "kind": "added",
+          "text": "rij = filter(test, tellen())"
+        },
+        {
+          "kind": "added",
+          "text": "print(next(rij))"
+        },
+        {
+          "kind": "added",
+          "text": "Wat komt er op het scherm? Leg uit waarom dit programma niet eeuwig doorgaat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwikkelaar schrijft: \"Ik kies functioneel, want dat is modern en ik vind het mooi.\" Beoordeel dit argument. Schrijf een beter argument voor een programma dat kassabonnen optelt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def aantal_warm(dagen):"
+        },
+        {
+          "kind": "added",
+          "text": "n = 0"
+        },
+        {
+          "kind": "added",
+          "text": "for graden in dagen:"
+        },
+        {
+          "kind": "added",
+          "text": "if graden >= 25:"
+        },
+        {
+          "kind": "added",
+          "text": "n = n + 1"
+        },
+        {
+          "kind": "added",
+          "text": "return n"
+        },
+        {
+          "kind": "added",
+          "text": "Zet deze functie om naar een functionele versie. Een hulpfunctie erbij mag. Welke test moet in elk geval in je vangnet zitten, en waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt als eindopdracht een systeem voor een bibliotheek, waarin boeken worden uitgeleend en teruggebracht. Welk paradigma past daarbij? Geef een reden die uit het probleem volgt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "7%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        }
+      ],
+      "path": "/toetsen/j/vwo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        },
+        {
+          "before": "page-12-spot-8-before.png",
+          "after": "page-12-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeerparadigma's 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"Bij declaratief programmeren snapt de computer vanzelf wat je bedoelt.\" Beoordeel dat. Gebruik sorted(namen) als voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een team heeft honderd zuivere functies en één functie die alles naar een bestand schrijft. Een lid zegt: \"Die ene is niet zuiver, dus ons programma is niet functioneel.\" Beoordeel dat. Waarom is het handig dat de rest wel zuiver is?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Gegeven is woorden = [\"ui\", \"banaan\", \"kiwi\", \"citroen\"]. Schrijf code met filter die alleen woorden van meer dan 4 letters overhoudt. Een hulpfunctie erbij mag. Wat is de uitkomst?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def g(n):"
+        },
+        {
+          "kind": "added",
+          "text": "if n == 0:"
+        },
+        {
+          "kind": "added",
+          "text": "return 1"
+        },
+        {
+          "kind": "added",
+          "text": "return 2 * g(n - 1)"
+        },
+        {
+          "kind": "added",
+          "text": "print(g(3))"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat elke aanroep teruggeeft, te beginnen bij het basisgeval. Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is het verschil tussen een klasse en een object?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Kaartje:"
+        },
+        {
+          "kind": "added",
+          "text": "def prijs(self):"
+        },
+        {
+          "kind": "added",
+          "text": "return 12"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een subklasse Kinderkaartje waarvan de prijs de helft is van een gewoon kaartje. Als de gewone prijs verandert, moet de kinderprijs mee veranderen. Hoe reken je daarna de totale prijs uit van een lijst mand met allebei de soorten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma dat woorden telt, bestaat in een versie met een lus en in een functionele versie. Er komt een eis bij: woorden met een hoofdletter tellen niet mee. Leg voor beide versies uit waar je ingrijpt. In welke versie is de kans op een fout kleiner, en waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Dit zijn de feiten: ouder(ann, bas), ouder(ann, cor), ouder(bas, dia) en ouder(cor, evi). Geef alle antwoorden op ouder(ann, X). Geef ook alle antwoorden op ouder(X, Y), ouder(Y, dia)."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def tellen():"
+        },
+        {
+          "kind": "added",
+          "text": "n = 1"
+        },
+        {
+          "kind": "added",
+          "text": "while True:"
+        },
+        {
+          "kind": "added",
+          "text": "yield n"
+        },
+        {
+          "kind": "added",
+          "text": "n = n + 1"
+        },
+        {
+          "kind": "added",
+          "text": "def test(x):"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"T\", x)"
+        },
+        {
+          "kind": "added",
+          "text": "return x % 3 == 0"
+        },
+        {
+          "kind": "added",
+          "text": "rij = filter(test, tellen())"
+        },
+        {
+          "kind": "added",
+          "text": "print(next(rij))"
+        },
+        {
+          "kind": "added",
+          "text": "Wat komt er op het scherm? Leg uit waarom dit programma niet eeuwig doorgaat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwikkelaar schrijft: \"Ik kies functioneel, want dat is modern en ik vind het mooi.\" Beoordeel dit argument. Schrijf een beter argument voor een programma dat kassabonnen optelt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def aantal_warm(dagen):"
+        },
+        {
+          "kind": "added",
+          "text": "n = 0"
+        },
+        {
+          "kind": "added",
+          "text": "for graden in dagen:"
+        },
+        {
+          "kind": "added",
+          "text": "if graden >= 25:"
+        },
+        {
+          "kind": "added",
+          "text": "n = n + 1"
+        },
+        {
+          "kind": "added",
+          "text": "return n"
+        },
+        {
+          "kind": "added",
+          "text": "Zet deze functie om naar een functionele versie. Een hulpfunctie erbij mag. Welke test moet in elk geval in je vangnet zitten, en waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt als eindopdracht een systeem voor een bibliotheek, waarin boeken worden uitgeleend en teruggebracht. Welk paradigma past daarbij? Geef een reden die uit het probleem volgt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "7%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        }
+      ],
+      "path": "/toetsen/j/vwo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {},
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {
+        "phone": true
+      },
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    }
+  ]
+}
