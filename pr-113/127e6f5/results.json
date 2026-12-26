@@ -1,0 +1,1361 @@
+{
+  "version": 3,
+  "sha": "127e6f5e3984b05f32588ca7ee97dc80021e97fd",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-113.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of M2.5 opens with what the student learns",
+      "path": "/les/M2.5/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je maakt van jullie tekening een programma en test of het doet wat moet.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je maakt van jullie tekening een programma en test of het doet wat moet.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De besturing programmeren"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in drie lessen. Les 2: programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 2"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma draait. Maar doet het ook wat moet?"
+        }
+      ],
+      "path": "/dia/M2.5/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De besturing programmeren"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in drie lessen. Les 2: programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 2"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma draait. Maar doet het ook wat moet?"
+        }
+      ],
+      "path": "/dia/M2.5/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De besturing programmeren"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in drie lessen. Les 2: programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 2"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma draait. Maar doet het ook wat moet?"
+        }
+      ],
+      "path": "/dia/M2.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De besturing programmeren"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in drie lessen. Les 2: programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 2"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma draait. Maar doet het ook wat moet?"
+        }
+      ],
+      "path": "/dia/M2.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De eindopdracht afronden"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in drie lessen. Les 3: de toets en de demo"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 3"
+        },
+        {
+          "kind": "added",
+          "text": "Vorige keer werkte het. Werkt het vandaag ook?"
+        }
+      ],
+      "path": "/dia/M2.6/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De eindopdracht afronden"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in drie lessen. Les 3: de toets en de demo"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 3"
+        },
+        {
+          "kind": "added",
+          "text": "Vorige keer werkte het. Werkt het vandaag ook?"
+        }
+      ],
+      "path": "/dia/M2.6/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De eindopdracht afronden"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in drie lessen. Les 3: de toets en de demo"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 3"
+        },
+        {
+          "kind": "added",
+          "text": "Vorige keer werkte het. Werkt het vandaag ook?"
+        }
+      ],
+      "path": "/dia/M2.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De eindopdracht afronden"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in drie lessen. Les 3: de toets en de demo"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 3"
+        },
+        {
+          "kind": "added",
+          "text": "Vorige keer werkte het. Werkt het vandaag ook?"
+        }
+      ],
+      "path": "/dia/M2.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum: de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 2: programmeren en testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Eindopdracht: een systeem dat een proces bestuurt"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 3: toets en demo"
+        }
+      ],
+      "path": "/domein/m/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum: de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 2: programmeren en testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Eindopdracht: een systeem dat een proces bestuurt"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 3: toets en demo"
+        }
+      ],
+      "path": "/domein/m/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.5 Practicum: de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.5 Eindopdracht besturing 2: programmeren en testen"
+        }
+      ],
+      "path": "/les/M2.4/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.5 Practicum: de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.5 Eindopdracht besturing 2: programmeren en testen"
+        }
+      ],
+      "path": "/les/M2.4/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.5 Practicum: de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.5 Eindopdracht besturing 2: programmeren en testen"
+        }
+      ],
+      "path": "/les/M2.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.5 Practicum: de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.5 Eindopdracht besturing 2: programmeren en testen"
+        }
+      ],
+      "path": "/les/M2.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.5 Practicum: de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.5 Eindopdracht besturing 2: programmeren en testen"
+        }
+      ],
+      "path": "/les/M2.4/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.5 Practicum: de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.5 Eindopdracht besturing 2: programmeren en testen"
+        }
+      ],
+      "path": "/les/M2.4/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.5 Practicum: de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.5 Eindopdracht besturing 2: programmeren en testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden M2.5: Practicum, de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden M2.5: Eindopdracht besturing 2: programmeren en testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stap 4, extra. (I) Bij de kamer wel: in scenario 0 gaat K1 fout bij ronde 6000 (2,8 s buiten) en is hij goed bij ronde 8000 (1,8 s). Het hangt ervan af waar de blik net valt. Bij een ander proces is \"niet gevonden\" ook goed, als het tweetal de geprobeerde waarden laat zien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 rand ronde 5000, de grens uit M2.4 K3 goed, K1 net goed K1 0,0; K2 15 ja"
+        },
+        {
+          "kind": "added",
+          "text": "3 rand ronde 5000, de grens uit M2.4 K1 net goed K1 0,0; K2 15 ja"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Bij de slagboom ziet de ongeldige test er zo uit:"
+        },
+        {
+          "kind": "added",
+          "text": "soort wat je verandert of kiest verwachting uitkomst wat het betekent"
+        },
+        {
+          "kind": "added",
+          "text": "ongeldig auto = 0 de boom blijft dicht S3 fout: 3 auto's wachten nog de besturing merkt de storing niet"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpaal 4: de proefronde is getest. Je tekent af als: minstens zes tests; bij elke eis minstens één; van elke soort minstens één; verwachting vóór uitkomst; SCENARIO = 2 gedraaid; elke leerling heeft een regelvraag beantwoord."
+        },
+        {
+          "kind": "added",
+          "text": "Mijlpaal 4: de proefronde is getest. Je tekent af als: minstens zes tests; bij elke eis minstens één; van elke soort minstens één; verwachting vóór uitkomst; SCENARIO = 2 gedraaid; per tweetal is één regelvraag beantwoord (de andere leerling volgt in M2.6)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 C (open) B: niet gerekend of start niet afgetrokken; A: \"if not deur\" verkeerd gelezen; D: verwart met de kamer"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 C (open) B: niet gerekend of start niet afgetrokken; A: \"if deur == 0\" verkeerd gelezen; D: verwart met de kamer"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 10 B (precies 3000 ms) A, D: gewoon geval; C: ongeldig geval"
+        },
+        {
+          "kind": "added",
+          "text": "3 10 B (precies 12 s aan) A, D: niet op de grens; C: ongeldig geval"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.6 Eindopdracht: een systeem dat een proces bestuurt"
+        },
+        {
+          "kind": "added",
+          "text": "M2.6 Eindopdracht besturing 3: toets en demo"
+        }
+      ],
+      "path": "/les/M2.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.5 Practicum: de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.5 Eindopdracht besturing 2: programmeren en testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden M2.5: Practicum, de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden M2.5: Eindopdracht besturing 2: programmeren en testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Stap 4, extra. (I) Bij de kamer wel: in scenario 0 gaat K1 fout bij ronde 6000 (2,8 s buiten) en is hij goed bij ronde 8000 (1,8 s). Het hangt ervan af waar de blik net valt. Bij een ander proces is \"niet gevonden\" ook goed, als het tweetal de geprobeerde waarden laat zien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 rand ronde 5000, de grens uit M2.4 K3 goed, K1 net goed K1 0,0; K2 15 ja"
+        },
+        {
+          "kind": "added",
+          "text": "3 rand ronde 5000, de grens uit M2.4 K1 net goed K1 0,0; K2 15 ja"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Bij de slagboom ziet de ongeldige test er zo uit:"
+        },
+        {
+          "kind": "added",
+          "text": "soort wat je verandert of kiest verwachting uitkomst wat het betekent"
+        },
+        {
+          "kind": "added",
+          "text": "ongeldig auto = 0 de boom blijft dicht S3 fout: 3 auto's wachten nog de besturing merkt de storing niet"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpaal 4: de proefronde is getest. Je tekent af als: minstens zes tests; bij elke eis minstens één; van elke soort minstens één; verwachting vóór uitkomst; SCENARIO = 2 gedraaid; elke leerling heeft een regelvraag beantwoord."
+        },
+        {
+          "kind": "added",
+          "text": "Mijlpaal 4: de proefronde is getest. Je tekent af als: minstens zes tests; bij elke eis minstens één; van elke soort minstens één; verwachting vóór uitkomst; SCENARIO = 2 gedraaid; per tweetal is één regelvraag beantwoord (de andere leerling volgt in M2.6)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 C (open) B: niet gerekend of start niet afgetrokken; A: \"if not deur\" verkeerd gelezen; D: verwart met de kamer"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 C (open) B: niet gerekend of start niet afgetrokken; A: \"if deur == 0\" verkeerd gelezen; D: verwart met de kamer"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 10 B (precies 3000 ms) A, D: gewoon geval; C: ongeldig geval"
+        },
+        {
+          "kind": "added",
+          "text": "3 10 B (precies 12 s aan) A, D: niet op de grens; C: ongeldig geval"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.6 Eindopdracht: een systeem dat een proces bestuurt"
+        },
+        {
+          "kind": "added",
+          "text": "M2.6 Eindopdracht besturing 3: toets en demo"
+        }
+      ],
+      "path": "/les/M2.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.5 Practicum: de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.5 Eindopdracht besturing 2: programmeren en testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.4 Practicum: het proces modelleren en de opstelling bouwen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.4 Eindopdracht besturing 1: model en opstelling"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.6 Eindopdracht: een systeem dat een proces bestuurt"
+        },
+        {
+          "kind": "added",
+          "text": "M2.6 Eindopdracht besturing 3: toets en demo"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4: de proefronde is getest jij, met een regelvraag aan elke leerling"
+        },
+        {
+          "kind": "added",
+          "text": "4: de proefronde is getest jij, met één regelvraag per tweetal"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Deel het werkblad uit bij slide 6, na de ontdekking."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Het geheugen begint in dicht.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Eerste ronde: de sensor zegt dat de deur open is.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Is de deur dicht? Nee. Dan: toestand dicht én deur open. Dat is de pijl van dicht naar open.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De toestand wordt open.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Ik onthoud wanneer de deur openging, met running_time() uit M2.3.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Actie van open: het alarm blijft uit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Een paar rondes later, op 3500 ms. De deur is nog open.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"3500 min 500 is 3000. Dat is genoeg: de pijl van open naar alarm.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 \"De toestand wordt alarm.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 \"Actie van alarm: de zoemer aan.\""
+        },
+        {
+          "kind": "removed",
+          "text": "11 \"Later gaat de deur dicht.\""
+        },
+        {
+          "kind": "removed",
+          "text": "12 \"De eerste voorwaarde: de deur is dicht, dus naar dicht, uit welke toestand ook.\""
+        },
+        {
+          "kind": "removed",
+          "text": "13 \"Actie van dicht: de zoemer uit.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 10 Welke test is een randgeval bij een alarm na 3000 ms? B (precies 3000 ms) 2 Per optie: waar zit dit ten opzichte van de grens?"
+        },
+        {
+          "kind": "added",
+          "text": "3 10 De pomp mag hoogstens 12 s aan. Welke test is een randgeval? B (precies 12 s aan) 2 Per optie: waar zit dit ten opzichte van de grens?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, B: 3000 vergeleken met 3000 zonder start eraf te halen. A: if not deur verkeerd gelezen. D: verward met de kamer."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1, B: 3000 vergeleken met 3000 zonder start eraf te halen. A: if deur == 0 verkeerd gelezen. D: verward met de kamer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De tweetallen doen stap 1, 2 en 3 met het sjabloon van hun proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst het buurtweetal, dan jij. Typer en meelezer wisselen na stap 1b. Wie moment 3 of 4 fout had, begint met jou aan stap 1b, pijl voor pijl."
+        },
+        {
+          "kind": "added",
+          "text": "De tweetallen doen stap 1, 2 en 3 met het sjabloon van hun proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint achteraan het werkblad, dan het buurtweetal, dan jij. Typer en meelezer wisselen na stap 1b. Wie moment 3 of 4 fout had, begint met jou aan stap 1b, pijl voor pijl."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpaal 3 tekent het buurtweetal af; controleer dat af en toe. Mijlpaal 4 teken jij af, een halve minuut per tweetal: minstens zes tests (alle soorten, verwachting vooraf), SCENARIO = 2 gedraaid, en een regelvraag aan elke leerling over een regel die de ander typte:"
+        },
+        {
+          "kind": "added",
+          "text": "Mijlpaal 3 tekent het buurtweetal af; controleer dat af en toe. Teken mijlpaal 4 af terwijl je rondloopt, vanaf 0:35. Stel één regelvraag per tweetal, over een regel die de ander typte. De andere leerling krijgt zijn vraag in M2.6. Kom je niet aan een tweetal toe, kijk de testtabel dan na op het ingeleverde werk. Je kijkt naar minstens zes tests (alle soorten, verwachting vooraf) en of SCENARIO = 2 is gedraaid. Voorbeelden van regelvragen:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: wat niet af is. Havo ongeveer 15 minuten (de testtabel afmaken). Vwo ongeveer 20 minuten, met stap 4. Wie mijlpaal 4 heeft, vult alleen het logboek in."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: wat niet af is. Havo ongeveer 15 minuten (de testtabel afmaken). Vwo ongeveer 20 minuten, met stap 4. Wie mijlpaal 4 heeft, vult alleen het logboek in. Wie thuis geen computer heeft, schrijft de tests en verwachtingen op en draait ze aan het begin van M2.6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.6 Eindopdracht: een systeem dat een proces bestuurt"
+        },
+        {
+          "kind": "added",
+          "text": "M2.6 Eindopdracht besturing 3: toets en demo"
+        }
+      ],
+      "path": "/les/M2.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.5 Practicum: de besturing programmeren en testen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.5 Eindopdracht besturing 2: programmeren en testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.4 Practicum: het proces modelleren en de opstelling bouwen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.4 Eindopdracht besturing 1: model en opstelling"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.6 Eindopdracht: een systeem dat een proces bestuurt"
+        },
+        {
+          "kind": "added",
+          "text": "M2.6 Eindopdracht besturing 3: toets en demo"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4: de proefronde is getest jij, met een regelvraag aan elke leerling"
+        },
+        {
+          "kind": "added",
+          "text": "4: de proefronde is getest jij, met één regelvraag per tweetal"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Deel het werkblad uit bij slide 6, na de ontdekking."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Het geheugen begint in dicht.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Eerste ronde: de sensor zegt dat de deur open is.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Is de deur dicht? Nee. Dan: toestand dicht én deur open. Dat is de pijl van dicht naar open.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De toestand wordt open.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Ik onthoud wanneer de deur openging, met running_time() uit M2.3.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Actie van open: het alarm blijft uit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Een paar rondes later, op 3500 ms. De deur is nog open.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"3500 min 500 is 3000. Dat is genoeg: de pijl van open naar alarm.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 \"De toestand wordt alarm.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 \"Actie van alarm: de zoemer aan.\""
+        },
+        {
+          "kind": "removed",
+          "text": "11 \"Later gaat de deur dicht.\""
+        },
+        {
+          "kind": "removed",
+          "text": "12 \"De eerste voorwaarde: de deur is dicht, dus naar dicht, uit welke toestand ook.\""
+        },
+        {
+          "kind": "removed",
+          "text": "13 \"Actie van dicht: de zoemer uit.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 10 Welke test is een randgeval bij een alarm na 3000 ms? B (precies 3000 ms) 2 Per optie: waar zit dit ten opzichte van de grens?"
+        },
+        {
+          "kind": "added",
+          "text": "3 10 De pomp mag hoogstens 12 s aan. Welke test is een randgeval? B (precies 12 s aan) 2 Per optie: waar zit dit ten opzichte van de grens?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, B: 3000 vergeleken met 3000 zonder start eraf te halen. A: if not deur verkeerd gelezen. D: verward met de kamer."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1, B: 3000 vergeleken met 3000 zonder start eraf te halen. A: if deur == 0 verkeerd gelezen. D: verward met de kamer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De tweetallen doen stap 1, 2 en 3 met het sjabloon van hun proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst het buurtweetal, dan jij. Typer en meelezer wisselen na stap 1b. Wie moment 3 of 4 fout had, begint met jou aan stap 1b, pijl voor pijl."
+        },
+        {
+          "kind": "added",
+          "text": "De tweetallen doen stap 1, 2 en 3 met het sjabloon van hun proces. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint achteraan het werkblad, dan het buurtweetal, dan jij. Typer en meelezer wisselen na stap 1b. Wie moment 3 of 4 fout had, begint met jou aan stap 1b, pijl voor pijl."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpaal 3 tekent het buurtweetal af; controleer dat af en toe. Mijlpaal 4 teken jij af, een halve minuut per tweetal: minstens zes tests (alle soorten, verwachting vooraf), SCENARIO = 2 gedraaid, en een regelvraag aan elke leerling over een regel die de ander typte:"
+        },
+        {
+          "kind": "added",
+          "text": "Mijlpaal 3 tekent het buurtweetal af; controleer dat af en toe. Teken mijlpaal 4 af terwijl je rondloopt, vanaf 0:35. Stel één regelvraag per tweetal, over een regel die de ander typte. De andere leerling krijgt zijn vraag in M2.6. Kom je niet aan een tweetal toe, kijk de testtabel dan na op het ingeleverde werk. Je kijkt naar minstens zes tests (alle soorten, verwachting vooraf) en of SCENARIO = 2 is gedraaid. Voorbeelden van regelvragen:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: wat niet af is. Havo ongeveer 15 minuten (de testtabel afmaken). Vwo ongeveer 20 minuten, met stap 4. Wie mijlpaal 4 heeft, vult alleen het logboek in."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: wat niet af is. Havo ongeveer 15 minuten (de testtabel afmaken). Vwo ongeveer 20 minuten, met stap 4. Wie mijlpaal 4 heeft, vult alleen het logboek in. Wie thuis geen computer heeft, schrijft de tests en verwachtingen op en draait ze aan het begin van M2.6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.6 Eindopdracht: een systeem dat een proces bestuurt"
+        },
+        {
+          "kind": "added",
+          "text": "M2.6 Eindopdracht besturing 3: toets en demo"
+        }
+      ],
+      "path": "/les/M2.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
