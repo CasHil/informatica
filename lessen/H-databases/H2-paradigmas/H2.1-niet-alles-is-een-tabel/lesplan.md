@@ -26,7 +26,7 @@ Aan het eind van deze les kan de leerling:
 
 1. gegevens als document (een dictionary met lijsten en dictionaries erin) en als graaf (een dictionary van lijsten) **opschrijven** (toepassen). Je laat het zien door *Sterrenkijken* als document en een vriendengraaf als dictionary van lijsten op te schrijven;
 2. **voorspellen** wat een uitdrukking op een document oplevert, ook als een vakje ontbreekt (toepassen). Je laat het zien door de uitkomst of de foutmelding op het wisbordje te schrijven;
-3. bij een vraag de vorm die het eerst past (tabel, document of graaf) **kiezen** en zeggen waarom (analyseren). Je laat het zien door op het exit-ticket de vorm te noemen met een reden.
+3. bij een vraag de vorm die het best past (tabel, document of graaf) **kiezen** en zeggen waarom (analyseren). Je laat het zien door op het exit-ticket de vorm te noemen met een reden.
 
 Waarom dit ertoe doet: wie alleen tabellen kent, perst elk probleem in een tabel. De doelen komen op slide 7, na de ontdekking.
 
@@ -71,7 +71,7 @@ Heeft minder dan 80% het goed, ontleed de uitdrukking dan op het bord: eerst `le
 | 3 | 12 en 13 | In een graaf zijn de verbindingen het gegeven | Breedte eerst, gewichten |
 | 4 | 15 | Bij een graaf ligt het aantal stappen niet vast | Recursieve SQL, kosten (H2.2) |
 
-**Slide 4, 5 minuten, in tweetallen op papier.** Eerst elk boek op een eigen kaartje, met alles wat je weet; daarna alle drie in één tabel. Dit staat niet op het werkblad. Zeg niets over documenten. Helpende vragen: "Waar zet je Lisa Mol?" en "Wat zet je bij Sterrenkijken onder pagina's?"
+**Slide 4, 5 minuten, in tweetallen op kaartjes en kladpapier.** Eerst elk boek op een eigen kaartje, met alles wat je weet; daarna alle drie in één tabel. Dit staat niet op het werkblad. Zeg niets over documenten. Helpende vragen: "Waar zet je Lisa Mol?" en "Wat zet je bij Sterrenkijken onder pagina's?"
 
 **Slide 5, 2 minuten.** Laat eerst voorspellen: "Hoeveel vakjes in jullie tabel blijven leeg?" Klik 1: vijf lege vakjes lichten op. Klik 2: dezelfde gegevens op drie kaartjes, zonder lege vakjes. Laat een leerling uitleggen waarom het kaartje geen leeg vakje heeft.
 
@@ -87,12 +87,7 @@ Heeft minder dan 80% het goed, ontleed de uitdrukking dan op het bord: eerst `le
 
 **Slide 8, 4 minuten.** Eén klik per gedachte.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Elk vakje heeft een naam en een waarde. Titel en soort zijn tekst. Dit is de dictionary van D1.16." |
-| 2 | "Er zijn twee auteurs. Geen kolom auteur 2: de auteurs zijn zelf een lijst, de waarde van één vakje." |
-| 3 | "Pagina's, een getal. Een e-boek heeft dit vakje niet, en dat mag." |
-| 4 | "Reviews: een lijst met kleine dictionaries erin. Alles over dit boek staat op één plek." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna: "Zo staat het ook in `boeken.json`. JSON kennen jullie uit C5.6."
 
@@ -139,7 +134,7 @@ Wat een fout antwoord betekent:
 **Slide 18, 8 minuten.** Begin pas als controle 3, 4 en 5 goed gingen. Alles gaat op papier. Vertel:
 
 - Havo: opdracht 2a tot en met 2g en 3a tot en met 3c. Vwo: opdracht 3a tot en met 3c, 4a en 4b.
-- De eerste twee minuten werkt iedereen alleen. Hulp: eerst je buur, dan de docent.
+- De eerste twee minuten werkt iedereen alleen. Hulp: een hint op het werkblad, dan je buur, dan de docent.
 - Klaar: opdracht 6.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
@@ -162,8 +157,8 @@ Wie bij controle 3, 4 of 5 fout had, maakt eerst met jou opdracht 2. Vraag tijde
 **Slide 19, 3 minuten.** Vier vragen op een briefje met naam:
 
 1. Schrijf *Sterrenkijken* op als document. (doel 1)
-2. Schrijf de vriendengraaf op: Sam kent Noor en Daan, Noor kent ook Yara. (doel 1)
-3. Welke vorm past bij "via via"? Waarom? (doel 3; de graaf)
+2. Schrijf de vriendengraaf op als dictionary van lijsten: Sam kent Noor en Daan, Noor kent ook Yara. (doel 1)
+3. Welke vorm past bij "wie kent wie via via"? Waarom? (doel 3; de graaf)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 1 goed … %, `auteurs` zonder lijst … %. Vraag 2 goed … %, lijn maar één kant op … %. Vraag 3: graaf … %, tabel … %, document … %. Heeft minder dan 80% vraag 3 goed, begin H2.2 dan met één extra voorbeeld van een vraag over lijnen.
@@ -191,7 +186,7 @@ Na de les: vraag 1 goed … %, `auteurs` zonder lijst … %. Vraag 2 goed … %,
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 17: het verklapt de ontdekking.
 - Slide 5 en 12 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, kladpapier of kaartjes (drie per tweetal), briefjes voor het exit-ticket.
 - Voor opdracht 5 (huiswerk): `leesclub.py` en `boeken.json` uit deze map, samen in één map, en Python 3.11 of nieuwer. `KeyError: 'paginas'` is in elke versie van Python 3 gelijk; de tekst van een `JSONDecodeError` (een vergeten komma bij 5b) verschilt per versie.

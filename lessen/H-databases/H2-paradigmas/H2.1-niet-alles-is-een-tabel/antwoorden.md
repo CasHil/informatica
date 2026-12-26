@@ -137,6 +137,12 @@ def gemiddelde(boek):
 
 Na opdracht 5b staat ook *Tijd voor thee* in `boeken.json`: *Het stille meer* 4.5, *Code en koffie* 4.0, *Sterrenkijken* 4.0 en *Tijd voor thee* 5.0. Het hoogste gemiddelde heeft dan **Tijd voor thee** (één review). Wie 5b oversloeg, vindt **Het stille meer**; dat is ook goed.
 
+## Opdracht 6 (extra)
+
+**a.** Eigen antwoord. Controleer op een lijst, een lijst met dictionaries, aanhalingstekens en komma's. De klasgenoot controleert de vijf uitkomsten.
+
+**b.** Een goed antwoord noemt een vraag die veel documenten tegelijk nodig heeft. Twee voorbeelden: "Hoeveel afleveringen zijn er per jaar?" past beter bij een tabel, want je telt veel gelijke rijen. "Welke spelers hebben via via samen gespeeld?" past beter bij een graaf, want je volgt lijnen.
+
 ## Exit-ticket
 
 1. Doel 1. `{"titel": "Sterrenkijken", "soort": "e-boek", "auteurs": ["Eva Lind"], "bestandsgrootte_mb": 4.2, "jaar": 2022}`. Geen vakje `paginas`. Streng nakijken op: `auteurs` als lijst. Reviews mogen erbij, maar hoeven niet. Veelgemaakte fouten: `auteurs` als tekst zonder blokhaken, en `paginas` toch erbij zetten of op 0 laten staan.
