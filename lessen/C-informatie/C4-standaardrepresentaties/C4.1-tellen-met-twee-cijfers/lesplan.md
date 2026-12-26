@@ -1,4 +1,4 @@
-# Lesplan C4.1: Tellen met twee cijfers
+# Lesplan C4.1: Binaire getallen: tellen met alleen 0 en 1
 
 Vier kaarten met 1, 2, 4 en 8 stippen liggen open of dicht. Welke getallen kun je ermee maken? Tweetallen vinden ze allemaal, van 0 tot en met 15, en merken dat het voor elk getal maar op één manier kan. Pas daarna hoor je het woord binair. Aan het eind zetten de leerlingen getallen tot 255 om en weten ze hoeveel getallen er in n bits passen.
 
@@ -10,8 +10,8 @@ Vier kaarten met 1, 2, 4 en 8 stippen liggen open of dicht. Welke getallen kun j
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C3.2 Representaties vergelijken |
-| **Volgende les** | C4.2 Hexadecimaal en omrekenen |
+| **Vorige les** | C3.2 De beste vorm voor je gegevens kiezen |
+| **Volgende les** | C4.2 Hexadecimale getallen en omrekenen |
 | **Voorkennis** | de waarde van een plek in een gewoon getal (onderbouw wiskunde), `**` voor machten (D1.4), `int()` en tekst tussen aanhalingstekens (D1.3) |
 
 ## Leerdoelen
@@ -42,7 +42,7 @@ De doelen komen pas op slide 8, na het kaartenspel: de klas vindt eerst zelf dat
 
 Het langste stuk uitleg achter elkaar is het omzetten van 13 op slide 11: 4 minuten, en de klas zegt de zin mee.
 
-> **Loopt de les uit?** Sla slide 15 (Python) en slide 17 (Romeins) over, en laat 2b vervallen. Laat bij het zelfstandig werken alleen opdracht 3a en 3b maken. Sla moment 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 15 (Python) en slide 17 (Romeins) over, en laat 2b vervallen. Laat bij het zelfstandig werken alleen opdracht 3a en 3b maken. Dat kan: Python is alleen een controle en moment 1 tot en met 4 toetsen de doelen al. Sla moment 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -68,7 +68,7 @@ Vraag daarna: "Waarom is elke plek tien keer zoveel als de plek rechts ervan?" O
 
 **Slides 4 tot 7, 9 minuten.** Zeg tot slide 7 niets over bits, nullen of enen.
 
-1. Slide 4, 1 minuut: leg de spelregel uit en doe er twee voor. 8 en 1 open is 9, 4 en 2 open is 6.
+1. Slide 4, 1 minuut: leg de spelregel uit en doe er twee voor. 8 en 1 open is 9, 4 en 1 open is 5.
 2. Slide 5, 4 minuten: tweetallen maken werkblad opdracht 1. Vraag wie vastloopt: "Waarom die kaart open?"
 3. Slide 6, 3 minuten: de klas zegt wat ze vond, jij legt de kaarten. Controleer samen: "Kan 11 ook zonder de 8?" Laat dan voorspellen hoeveel getallen er met een vijfde kaart zijn, en klik op **Kaart erbij**: 32.
 4. Slide 7, 1 minuut: geef de namen bit, binair en decimaal.
@@ -77,29 +77,17 @@ Vraag daarna: "Waarom is elke plek tien keer zoveel als de plek rechts ervan?" O
 
 **Slide 15, 2 minuten.** Geen nieuw idee, een controle. De klas voorspelt de uitvoer van `bin(13)`; ze kennen 13 van slide 11. Zeg: "Reken eerst zelf, controleer daarna met Python."
 
-**Slide 17, 1 minuut.** Vraag: "Wat is de X in XIV waard, en wat de 1 in 14?" Klik daarna door. Een X is altijd 10; de waarde van de 1 hangt van de plek af. Sluit af met moment 6 op het wisbordje: "Bepaalt bij Romeinse getallen de plek de waarde van elk teken, ja of nee?" (Nee: een X is altijd 10.)
+**Slide 17, 1 minuut.** Vraag: "Wat is de X in XIV waard, en wat de 1 in 14?" Klik daarna in één keer door naar klik 3. Een X is altijd 10; de waarde van de 1 hangt van de plek af.
 
 ## Voordoen (hardop denken)
 
 **Slide 9, 4 minuten.** 1011 lezen. Zeg bij elke klik: "Is de kaart open of dicht? Telt hij mee?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Een 1: de kaart met 8 is open. Hij telt mee: 8." |
-| 2 | "Een 0: de kaart met 4 is dicht. Hij telt niet mee." |
-| 3 | "Een 1: de kaart met 2 telt mee." |
-| 4 | "Een 1: de kaart met 1 telt mee. 8 plus 2 plus 1 is 11." |
-
-Vanaf klik 3 zegt de klas de zin mee. Zeg erbij: "De bit links telt het zwaarst, net als de 3 in 3407."
+De zinnen per klik staan in de notities. Vanaf klik 3 zegt de klas de zin mee. Zeg erbij: "De bit links telt het zwaarst, net als de 3 in 3407."
 
 **Slide 11, 4 minuten.** 13 omzetten. Zeg bij elke klik: "Past deze kaart in wat er nog bij moet? Zo ja: open, en ik trek hem af."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Past 8 in 13? Ja, open. 13 min 8 is 5." |
-| 2 | "Past 4 in 5? Ja, open. 5 min 4 is 1." |
-| 3 | "Past 2 in 1? Nee, dicht. Die 0 schrijf ik ook op." |
-| 4 | "Past 1 in 1? Ja, open. Er moet niets meer bij: 1101." |
+De zinnen per klik staan in de notities.
 
 Controleer daarna hardop: "8 plus 4 plus 1 is 13." Laat de klas dat altijd doen.
 
@@ -113,8 +101,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 12 | Welk binair getal is 22? | B (10110) | 2 | Zet 19 samen om op het bord |
 | 3 | 13 | Is `1011` een byte, ja of nee? | Nee | 3 | Tel de bits van `1011` en vergelijk met acht bits op slide 13 |
 | 4 | 14 | Hoeveel getallen met 6 bits? | A (64) | 3 | Terug naar slide 13, klik 6 en 7 |
-| 5 | 16 | Zet 37 om naar binair | 100101 | 2 | Doe 2c samen; daarna alleen opdracht 3a en 3b |
-| 6 | 17 | Bepaalt bij Romeins de plek de waarde van elk teken, ja of nee? | Nee | 1 | Zet XIV naast 14: X is altijd 10, de 1 in 14 is 10 en in 41 is hij 1 |
+| 5 | 16 | Zet 37 om naar binair | 100101 | 2 | Schrijf 2c samen uit. Daarna alleen opdracht 3a en 3b |
 
 Wat een fout antwoord betekent:
 
@@ -123,7 +110,6 @@ Wat een fout antwoord betekent:
 - Moment 3, ja: de leerling noemt elke bitreeks een byte of verwart bit en byte. Vraag: "Hoeveel bits telt een byte?"
 - Moment 4, B (36): 6 keer 6. C (12): 6 keer 2. D (128): een bit te veel.
 - Moment 5, 10101: een nul vergeten. 100100: de laatste 1 vergeten.
-- Moment 6, ja: de leerling denkt dat elk talstelsel een plekstelsel is. Vraag: "Hoeveel is de X waard in IX en in XI?"
 
 **Slide 16, 6 minuten: werkblad opdracht 2.**
 
@@ -137,13 +123,13 @@ Wat een fout antwoord betekent:
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
-| 3 | Omzetten, en Sam met de enen | in de les | a en b in de les |
-| 4 | Bits en bytes | a tot en met c in de les | in de les, d thuis |
+| 3 | Omzetten, en Sam met de enen | in de les | b in de les, c thuis, a overslaan |
+| 4 | Bits en bytes | a tot en met c in de les | huiswerk |
 | 5 | Controleer met Python | huiswerk | huiswerk |
 | 6 | Omzetten door te delen | | a en b in de les, c en d thuis |
 | 7 | Romeins of binair | extra | extra |
 
-Wat niet af is, is huiswerk. Vraag tijdens het rondlopen "Hoe controleer je dat?" Let vooral op twee fouten: de enen tellen in plaats van de waarden optellen, en de 0 van een dichte kaart vergeten.
+Huiswerk is opdracht 5 en wat niet af is. Vwo maakt ook 3c, 4, 6c en 6d. Havo heeft ongeveer 10 minuten werk, vwo 30. Wie een controlevraag fout had, doet eerst de havo-route. Zonder computer: reken opdracht 5 met de hand terug en schrijf 6d op papier. Vraag tijdens het rondlopen "Hoe controleer je dat?" Let vooral op twee fouten: de enen tellen in plaats van de waarden optellen, en de 0 van een dichte kaart vergeten.
 
 ## Afsluiting (exit-ticket)
 
@@ -154,7 +140,7 @@ Wat niet af is, is huiswerk. Vraag tijdens het rondlopen "Hoe controleer je dat?
 3. Wat is het grootste getal in één byte? Waarom? (doel 3, antwoord: 255, want 0 telt mee)
 4. Wat snap je nog niet helemaal?
 
-Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% vraag 2 goed, zet dan aan het begin van C4.2 eerst één getal samen om.
+Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% vraag 2 goed, zet dan aan het begin van C4.2 (hexadecimaal) eerst één getal samen om.
 
 **Slide 20, 1 minuut.** Vooruitblik: "Probeer 11111010 10010101 zonder fout over te schrijven. Lastig, hè? Volgende les schrijf je het korter."
 
@@ -180,8 +166,8 @@ Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% v
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print dubbelzijdig. Opdracht 1 ligt boven; de leerlingen draaien het blad pas om bij opdracht 2 (slide 16).
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Als je wilt: vier A4-bladen met 1, 2, 4 en 8 grote stippen, om voor de klas vast te houden.
 - Slide 4 en 6 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - De binaire escaperoom (bovenaan deze les, bij Zelf proberen), op een telefoon of computer. Iedereen krijgt een ander lokaalnummer. Zet `?lokaal=22` achter het adres en de hele klas krijgt hetzelfde.

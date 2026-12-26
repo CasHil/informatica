@@ -27,7 +27,7 @@
         "uitleg": "Zet aan om onder elke kaart een 1 (open) of 0 (dicht) te zien."
       }
     },
-    "intro": "Elke kaart heeft 1, 2, 4, 8 of meer stippen en ligt open of dicht. Het grote getal rechts is de som van de open kaarten. Klik op een kaart om hem om te draaien; met **Kaart erbij** komt er links een kaart met dubbel zoveel stippen bij.",
+    "intro": "Welke getallen kun je met vier kaarten maken? Elke kaart heeft stippen en ligt open of dicht. Klik op een kaart om hem om te draaien.",
     "opdrachten": [
       {
         "vraag": "Leg met 4 kaarten het getal 11 neer. Welke kaarten zijn open?",
@@ -86,7 +86,7 @@
         ]
       }
     },
-    "intro": "Elke plek in een bitreeks is een kaart met een eigen waarde: van rechts naar links 1, 2, 4, 8. Een 1 is een open kaart die meetelt. Klik op **Volgende** om de kaarten van links naar rechts te bekijken.",
+    "intro": "Welk getal is 1011? Elke 0 of 1 hoort bij een kaart met een eigen waarde. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Loop `1011` stap voor stap door. Welke kaarten tellen mee, en wat is de som?",
@@ -131,7 +131,7 @@
         "stap": 1
       }
     },
-    "intro": "Je zet een getal om door bij elke kaart, van groot naar klein, te vragen: past hij nog in wat er over is? Past hij, dan gaat hij open (een 1) en trek je hem af. Klik op **Volgende** voor de volgende kaart.",
+    "intro": "Hoe schrijf je 13 met alleen nullen en enen? Je loopt de kaarten langs, van groot naar klein. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Loop 13 door. Welke kaarten gaan open, en wat staat er na de vier stappen bij 'Nog erbij'?",
@@ -176,7 +176,7 @@
       "Een zevende kaart, met 64. Met 7 bits zijn er 128 getallen: 0 tot en met 127.",
       "De achtste kaart, met 128. Acht bits samen heten een byte. Met een byte maak je 256 getallen: 0 tot en met 255."
     ],
-    "intro": "Hoeveel getallen kun je maken met een vast aantal bits? Bij elke klik op **Volgende** komt er links een kaart bij met dubbel zoveel stippen. Onder de kaarten zie je hoeveel getallen er zijn en wat het grootste is.",
+    "intro": "Hoeveel getallen passen er in acht bits? Onder de kaarten zie je hoeveel getallen je kunt maken. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Klik tot er 4 kaarten liggen. Hoeveel getallen kun je met 4 bits maken? Tot en met welk getal?",
@@ -218,7 +218,7 @@
         "stap": 1
       }
     },
-    "intro": "Binair optellen gaat net als optellen onder elkaar, maar met alleen 0 en 1. Komt er in een kolom 2 of meer uit, dan gaat er een 1 naar de kolom links. Klik op **Volgende** om een kolom af te maken, of kies zelf twee getallen bij **Probeer zelf**.",
+    "intro": "Hoe tel je twee binaire getallen op? Je rekent kolom voor kolom, net als onder elkaar. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Bit en byte",
@@ -282,7 +282,7 @@
         "stap": 1
       }
     },
-    "intro": "Hier staat hetzelfde getal als Romeins, decimaal en binair getal. Klik op **Volgende**: eerst zie je hoe je decimaal en binair uitrekent, dan hoe je een Romeins getal leest. Met de schuifbalk kies je een ander getal.",
+    "intro": "Wat is elk teken in een getal waard? Je ziet hetzelfde getal Romeins, decimaal en binair. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Kies 14 en ga naar de laatste stap. Wat is de X in XIV waard? En de 1 in 14?",
@@ -294,7 +294,7 @@
       },
       {
         "vraag": "Kies 255 en vergelijk hoeveel tekens elke schrijfwijze nodig heeft. Wat valt je op?",
-        "antwoord": "Romeins: CCLV, 4 tekens. Decimaal: 255, 3 tekens. Binair: 11111111, 8 tekens. Binair heeft de meeste tekens, maar maar twee soorten, en dat past bij een schakelaar die aan of uit staat."
+        "antwoord": "Romeins: CCLV, 4 tekens. Decimaal: 255, 3 tekens. Binair: 11111111, 8 tekens. Binair heeft de meeste tekens, maar het zijn maar twee soorten, en dat past bij een schakelaar die aan of uit staat."
       },
       {
         "vraag": "Probeer 4, 9 en 44. In welke Romeinse getallen staat een aftrekking en hoe zie je dat?",
@@ -318,7 +318,7 @@
         "uitleg": "Elke plek in een binair getal is twee keer zoveel waard als de plek rechts ervan. De plek helemaal rechts is 1 waard."
       }
     ],
-    "intro": "Je zit opgesloten in het computerlokaal. Zoek de aanwijzingen, zet de schakelaars goed en trek aan de hendel.",
+    "intro": "Kun je met nullen en enen ontsnappen? Je zit opgesloten in het computerlokaal. Zoek de aanwijzingen, zet de schakelaars goed en trek aan de hendel.",
     "opdrachten": [
       {
         "vraag": "Ontsnap. Welk lokaal had je, en welke schakelaars stonden aan?",

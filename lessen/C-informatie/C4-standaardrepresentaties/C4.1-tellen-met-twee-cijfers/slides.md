@@ -2,18 +2,19 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C4.1 Tellen met twee cijfers"
+title: "C4.1 Binaire getallen: tellen met alleen 0 en 1"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
 ---
 
-# Tellen met twee cijfers
+# Binaire getallen
 
-Binair, bit en byte
+Hoe tel je met maar twee cijfers?
 
 <!--
-Les C4.1. Vorige les in het domein: C3.2 (representaties vergelijken). Volgende les: hexadecimaal (C4.2).
-Klaarleggen: wisbordjes en stiften, werkblad C4.1 (één per leerling), exit-tickets. Optioneel: vier A4-bladen met 1, 2, 4 en 8 grote stippen, dicht te vouwen of om te draaien.
+Les C4.1. Vorige les in het domein: C3.2 De beste vorm voor je gegevens kiezen. Volgende les: hexadecimaal (C4.2).
+Klaarleggen: wisbordjes en stiften, werkblad C4.1 (één per leerling, dubbelzijdig), exit-tickets.
+Opdracht 1 ligt boven. De leerlingen draaien het blad pas om bij opdracht 2 (slide 16). Optioneel: vier A4-bladen met 1, 2, 4 en 8 grote stippen, dicht te vouwen of om te draaien.
 Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 5, dat is huiswerk.
 -->
 
@@ -21,9 +22,7 @@ Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 5, dat is huiswe
 clicks: 1
 ---
 
-# In 3407 telt de 4 voor hoeveel?
-
-Schrijf de letter op je wisbordje.
+# Hoeveel is de 4 waard in 3407?
 
 <Keuze :opties="['4', '400', '40', '4000']" :goed="1" />
 
@@ -57,18 +56,18 @@ Elke kaart ligt open of dicht. Je telt de stippen die je ziet.
 <Kaarten :aantal="4" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Ik bedien de kaarten in het venster dat de klas ziet. Open 8 en 1: "Hoeveel stippen zie je?" 9. Open 2 en 4: 6.
+ONTDEKKEN (0:03 tot 0:04). Ik bedien de kaarten in het venster dat de klas ziet. Open 8 en 1: "Hoeveel stippen zie je?" 9. Open 4 en 1: 5.
 Alleen de spelregel uitleggen: een kaart ligt open of dicht, je telt de stippen die je ziet. Ik zeg nog niets over binair, bits of nullen en enen.
 -->
 
 ---
 
-# Welke getallen kun je maken?
+# Opdracht 1: welke getallen kun je maken?
 
 - Maak 11 en 6
 - Kan 11 op twee manieren?
 - Wat is het grootste getal?
-- Ontbreekt er een getal daaronder?
+- Lukken alle getallen daaronder ook?
 
 <Timer :minuten="4" />
 
@@ -81,7 +80,7 @@ Nog niets uitleggen. Na vier minuten, ook als niet iedereen klaar is, naar de vo
 
 ---
 
-# Elk getal kan op precies één manier
+# Wat hebben jullie gevonden?
 
 <Kaarten :aantal="4" kaart-erbij toon-aantal />
 
@@ -116,9 +115,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Binair naar decimaal: schrijf de optelling op
-- Decimaal naar binair: noteer per kaart
-- Uitrekenen: aantal getallen en grootste getal
+- Een binair getal omzetten naar decimaal
+- Een decimaal getal omzetten naar binair
+- Uitrekenen hoeveel getallen er passen
 
 </Stagger>
 
@@ -219,6 +218,7 @@ clicks: 1
 
 <!--
 CONTROLE 4 (0:28 tot 0:29). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: 2 tot de macht 6 is 64.
+Weet je het meteen? "Schrijf erbij hoeveel bits je nodig hebt voor 1000 levels." (10)
 Wie 36 kiest, rekent 6 keer 6 (6 ** 2): de macht omgedraaid. Wie 12 kiest, rekent 6 keer 2. Wie 128 kiest, rekent 2 tot de macht 7: één bit te veel.
 Vervolgvraag: "En het grootste getal?" 63, niet 64. Dat komt terug in het exit-ticket (255 in plaats van 256).
 Minder dan 80% goed: terug naar slide 13, klik 6 en klik 7: de gele rij loopt van 2 tot 128.
@@ -228,7 +228,7 @@ Minder dan 80% goed: terug naar slide 13, klik 6 en klik 7: de gele rij loopt va
 clicks: 3
 ---
 
-# Laat Python narekenen
+# Voorspel: wat rekent Python uit?
 
 <Voorspel :breed="400" :rijen="[
   { code: 'bin(13)', uit: '0b1101', bij: '0b betekent: dit is binair' },
@@ -249,7 +249,7 @@ clicks: 1
 
 # Samen: zet 6, 19 en 37 om
 
-Opdracht 2 op je werkblad. Bij 37 schrijf je op je wisbordje.
+Maak opdracht 2 op je werkblad. Schrijf 37 ook op je wisbordje.
 
 <div v-click>
 
@@ -262,7 +262,7 @@ BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:37). Werkblad opdracht 2.
 2a (6): ik doe het op het bord, de klas zegt het mee: 4 past, 2 past, 1 niet: 110. 2b (19): in tweetallen, vijf kaarten: 16 past, 8 niet, 4 niet, 2 en 1 wel: 10011. 2c (37): alleen, zes kaarten: 32, 16, 8, 4, 2, 1.
 Na 2c: wisbordje omhoog. Dan klikken: 100101. Wie 10101 schrijft, laat een 0 weg: dat zijn vijf cijfers voor zes kaarten (en het is 21). Wie 100100 schrijft, laat de laatste 1 vallen terwijl er nog 1 bij moest (dat is 36).
 Wie 37 niet haalt, loopt nu vast bij het zelfstandig werken: samen 2c nog eens uitschrijven, met de rest erbij.
-Minder dan 80% goed: korte extra som op het bord (21) en het zelfstandig werken beperken tot opdracht 3a en 3b.
+Minder dan 80% goed: schrijf 2c samen uit. Daarna alleen opdracht 3a en 3b.
 -->
 
 ---
@@ -274,10 +274,9 @@ clicks: 3
 <RomeinsGetal :getal="14" />
 
 <!--
-VERBREDING (0:37 tot 0:38). Eerst voorspellen: "Is XIV een binair getal? Wat is het verschil met 1110?" Dan klikken.
+VERBREDING (0:37 tot 0:38). Vraag: "Wat is de X in XIV waard, en wat de 1 in 14?" Klik daarna in één keer door naar klik 3.
 Klik 1: bij decimaal en binair bepaalt de plek wat een teken waard is. Dat is het idee van vandaag, ook bij 14. Klik 2: Romeins telt tekens op en trekt soms af (IV is 5 min 1). Daar maakt de plek bijna niets uit: X is altijd 10. Klik 3: waarom een computer binair kiest: twee standen per plek, een nul, en vaste regels om te rekenen.
-Een leerling verklaart: wat is de X in XIV waard, en wat is de 1 in 14 waard? Neem het getal 99 of 255 met de schuifbalk als er tijd is.
-CONTROLE 6 op het wisbordje: "Bepaalt bij Romeinse getallen de plek de waarde van elk teken, ja of nee?" (Nee: een X is altijd 10.) Wie ja schrijft, vraag ik: "Hoeveel is de X waard in IX en in XI?"
+Neem het getal 99 of 255 met de schuifbalk als er tijd is.
 Niet in deze les: rekenregels van Romeinse getallen en getallen boven 255.
 Loopt de les uit: sla deze slide over.
 -->
@@ -286,14 +285,15 @@ Loopt de les uit: sla deze slide over.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 3, 4 en 6
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: 3 en 4a tot en met 4c
+- Vwo: 3b, 6a en 6b
+- Eerst 2 minuten alleen, daarna met je buur
+
+Thuis havo: 5. Thuis vwo: 3c, 4, 5, 6c en 6d.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7, 5 op de computer of de binaire escaperoom.
+Klaar? Opdracht 7, of de escaperoom: op de site, bij deze les.
 
 </div>
 
@@ -301,19 +301,19 @@ Klaar? Opdracht 7, 5 op de computer of de binaire escaperoom.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 5 goed ging.
-Ik zeg de instructie hardop: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik) en klaar (opdracht 7, 5 op de computer, of op de telefoon de binaire escaperoom).
-Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze acht minuten.
+Ik zeg de instructie hardop: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik) en klaar (opdracht 7, 5 op de computer, of op de telefoon de binaire escaperoom: op de site bij deze les, onder "Zelf proberen").
+Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Wie een controlevraag fout had, doet eerst de havo-route. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 5 (Python) is huiswerk, en wat niet af is ook. Computer opstarten kost te veel van deze acht minuten.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
 1. Zet 10110 om naar decimaal
 2. Zet 25 om naar binair
 3. Wat is het grootste getal in één byte? Waarom?
-4. Wat snap je nog niet?
+4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
