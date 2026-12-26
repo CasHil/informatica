@@ -164,4 +164,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 1.** Vergelijk je uitvoer met de rij `hoogte` van lijst C.
 - **Opdracht 6, hint 2.** Bij c: een functie geeft met `return` het product van de vier getallen terug.
 - **Opdracht 7, hint 1.** Teken één golf. Waar gaat de lijn door de 0?
-- **Opdracht 7, hint 2.** Bij c: zet de eerste meting precies op een plek waar de golf 0 is.
+- **Opdracht 7, hint 2.** Bij c: maakt het uit op welk moment je voor het eerst meet?

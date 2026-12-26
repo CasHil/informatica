@@ -255,7 +255,7 @@ clicks: 1
 BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:32). Werkblad opdracht 2.
 2a (ik doe): "8 000 samples per seconde, 1 byte, 1 kanaal, 60 seconden. Alles keer elkaar: 8 000 keer 1 keer 1 keer 60 is 480 000 bytes." 2b (wij doen, in tweetallen): 44 100 keer 2 keer 1 keer 10 is 882 000 bytes. 2c (jij doet): alleen, wisbordje omhoog, dan klikken: 22 050 keer 1 keer 2 keer 5 is 220 500 bytes.
 Wie 110 250 schrijft, vergeet het tweede kanaal. Wie 44 100 schrijft, vergeet de seconden. Wie 441 000 schrijft, rekent met 2 bytes in plaats van 1.
-Minder dan 80% goed: nog één voorbeeld op het bord (11 025 Hz, 1 byte, stereo, 2 seconden: 44 100 bytes) en het zelfstandig werken beperken tot opdracht 2d, 3a en 4a.
+Minder dan 80% goed: nog één voorbeeld op het bord (11 025 Hz, 1 byte, stereo, 2 seconden: 44 100 bytes) en het zelfstandig werken beperken tot opdracht 2d, 3a en 4a (vwo 3b, 3c en 4b).
 -->
 
 ---
@@ -285,6 +285,8 @@ Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 - Vast? Hint, dan buur, dan docent
 
 Thuis havo: 3d, 4e, 5b, 5e, 5f, 6. Thuis vwo: 2e, 4b, 4c, 4e, 5e, 5f, 6.
+
+Klaar? Opdracht 7.
 
 <Timer :minuten="10" />
 

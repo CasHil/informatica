@@ -44,7 +44,7 @@ De doelen komen pas op slide 7: de klas ontdekt eerst zelf dat je vaak genoeg mo
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 4 minuten, en de klas zegt de vragen mee. Het tempo is hoog tussen slide 9 en 14.
 
-> **Loopt de les uit?** Sla slide 16 over (opdracht 7 wordt huiswerk). Sla eventueel slide 13 en 14 over. Zeg dan: "Meet meer dan twee keer zo vaak als de toon trilt. Anders hoor je een toon die er niet was." Het exit-ticket vraagt dit. Opdracht 5 wordt huiswerk. Kort het zelfstandig werken in tot 2d, 3a en 4a. Sla moment 1, 2, 3 en 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 16 over (opdracht 7 wordt huiswerk). Sla eventueel slide 13 en 14 over. Zeg dan: "Meet meer dan twee keer zo vaak als de toon trilt. Anders hoor je een toon die er niet was." Het exit-ticket vraagt dit. Opdracht 5 wordt huiswerk. Kort het zelfstandig werken in tot 2d, 3a en 4a (vwo 3b, 3c en 4b). Sla moment 1, 2, 3 en 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -109,7 +109,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 10 | Wat verandert er van 8 naar 16 bits? | A (fijner afgerond) | 1 | Slide 9, klik 2 en 4: "meer bits, fijnere trap" |
 | 3 | 12 | Bytes van 10 seconden telefoongeluid? | D (80 000) | 2 | Slide 11: schrijf de vier getallen op |
 | 4 | 14 | Welke samplefrequentie is te weinig voor 1 000 Hz? | C (1 500 Hz) | 3 | Slide 13, klik 3 en 4: tel samples per golf |
-| 5 | 15 | 22 050 Hz, 1 byte, stereo, 5 seconden? | 220 500 | 2 | Op het bord: 11 025 Hz, 1 byte, stereo, 2 seconden (44 100); daarna alleen 2d, 3a en 4a |
+| 5 | 15 | 22 050 Hz, 1 byte, stereo, 5 seconden? | 220 500 | 2 | Op het bord: 11 025 Hz, 1 byte, stereo, 2 seconden (44 100); daarna alleen 2d, 3a en 4a (vwo 3b, 3c en 4b) |
 | 6 | 16 | Kun je een blaffende hond opslaan als notenschrift, ja of nee? | Nee | 1 | Zet notenschrift (noten) en opname (samples van elke golf) naast elkaar |
 
 Wat een fout antwoord betekent:
@@ -131,7 +131,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 17, 10 minuten.** Begin pas als moment 5 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 2d, 3a en 4a.
+**Slide 17, 10 minuten.** Begin pas als moment 5 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 2d, 3a en 4a (vwo 3b, 3c en 4b).
 
 De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, begint aan het huiswerk of aan opdracht 7.
 
