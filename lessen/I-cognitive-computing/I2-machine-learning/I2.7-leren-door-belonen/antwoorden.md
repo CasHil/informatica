@@ -91,7 +91,7 @@ Na heel veel tochten worden de waarden 0,81, 0,9 en 1,0 (vakje 0 tot en met 2).
 
 **b.** (T1) `[100, 0, 0]`, en 30 munten. Het programma trekt steeds A, zoals in opdracht 4d: zonder verkennen ziet het B en C nooit.
 
-**c.** (T1) 52 munten, keer getrokken [39, 35, 26], schattingen ongeveer 0,17, 0,59 en 0,90. Het programma leert wel welke automaat goed is, maar gebruikt dat nooit: het kiest altijd willekeurig.
+**c.** (T1) 52 munten, keer getrokken [39, 35, 26], schattingen ongeveer 0,17, 0,59 en 0,90 (de echte kansen zijn 0,3, 0,5 en 0,7). Het programma leert wel welke automaat goed is, maar gebruikt dat nooit: het kiest altijd willekeurig.
 
 **d.** (T2) Gemiddeld over 1000 keer spelen: 57,0 (57,022) met de standaard 0,2; 30,0 (29,968) zonder verkennen; 50,25 met altijd verkennen.
 

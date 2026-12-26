@@ -104,6 +104,8 @@ Een robot loopt door een gang van vier vakjes, van vakje 0 naar vakje 3. Eén ke
 >
 > Werk in elke tocht eerst vakje 0 af, dan 1, dan 2. Alle waarden beginnen op 0. Reken met drie decimalen.
 
+Tocht 1, vakje 2: doel = 1 + 0,9 · 0 = 1. Verrassing = 1 − 0 = 1. Nieuwe waarde = 0 + 0,5 · 1 = 0,500.
+
 | na tocht | waarde van vakje 0 | waarde van vakje 1 | waarde van vakje 2 |
 | --- | --- | --- | --- |
 | begin | 0 | 0 | 0 |
@@ -171,7 +173,7 @@ print("schattingen:", [round(s, 2) for s in schatting])
 
 **b.** Verander `speel(212)` in `speel(212, epsilon=0)` (epsilon is de kans om te verkennen). Wat zie je nu bij `keer getrokken`?
 
-**c.** Verander het in `speel(212, epsilon=1)`. De schattingen kloppen nu goed. Waarom haalt het programma toch minder munten dan bij a?
+**c.** Verander het in `speel(212, epsilon=1)`. Het programma ziet nu goed dat C de beste is. Waarom haalt het toch minder munten dan bij a?
 
 **d.** (verdieping) Eén keer spelen is toeval. Zet dit onderaan:
 
@@ -215,8 +217,9 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Zoek de vorige trekking van dezelfde automaat. Daar staat de schatting.
 - **Opdracht 3, hint 2.** Bij trekking 3 begint E op de waarde van trekking 1.
 - **Opdracht 4, hint 1.** Vergelijk eerst de cijfers in één kolom. Welk getal is het grootst?
-- **Opdracht 4, hint 2.** Bij c: elke automaat wordt even vaak getrokken. Wat is de gemiddelde kans?
-- **Opdracht 4, hint 3.** Bij d: kijk welke automaat het programma kiest bij een gelijke stand.
+- **Opdracht 4, hint 2.** Bij b: je weet al welke automaat de beste is. Wat kost een keer verkennen dan?
+- **Opdracht 4, hint 3.** Bij c: elke automaat wordt even vaak getrokken. Wat is de gemiddelde kans?
+- **Opdracht 4, hint 4.** Bij d: kijk welke automaat het programma kiest bij een gelijke stand.
 - **Opdracht 5, hint 1.** Begin bij tocht 2 met vakje 0: hoe hoog is de waarde van vakje 1 dan?
 - **Opdracht 5, hint 2.** Vakje 1 in tocht 2: doel = 0 + 0,9 maal 0,500.
 - **Opdracht 6, hint 1.** Kijk naar `aantal`: dat is hoe vaak elke automaat is getrokken.

@@ -129,7 +129,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 8 minuten.** Begin pas als moment 3 en 5 goed gingen; doe anders eerst opdracht 2 opnieuw klassikaal.
 
-De basisroute maakt opdracht 3 en 4, de verdiepingsroute opdracht 5 en 4a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6.
+Wie moment 3 (trekking 3) fout had, doet de basisroute: opdracht 3 en 4. Wie het goed had, doet de verdiepingsroute: opdracht 5 en 4a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6.
 
 Huiswerk: basis 6a tot en met 6c (ongeveer 20 minuten), verdieping 4b tot en met 4d en 6 (ongeveer 40 minuten). Wat niet af is ook. Zonder computer thuis: alleen de voorspelling van 6a, de rest op school.
 
@@ -180,6 +180,6 @@ Na de les: vraag 1 goed … %. Vraag 2: 0,44 … %, 0,50 of 1,00 … % (stapje v
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3 en zeg: lees alleen opdracht 1. Verderop staat wat ze nog ontdekken.
 - Eén wisbordje en stift per leerling, één briefje per leerling voor het exit-ticket.
-- Computers met Python voor opdracht 6 (mag thuis), zonder extra bibliotheken. `random.seed(212)` geeft iedereen dezelfde getallen.
+- Computers met Python voor opdracht 6 (mag thuis), zonder extra bibliotheken. Het bestand voor wie het niet zelf typt: [`automaten.py`](materiaal/automaten.py). `random.seed(212)` geeft iedereen dezelfde getallen.
 - Slide 4 is interactief. Bedien hem in het venster dat de klas ziet. De uitkomsten van de automaten liggen vast (twee sets van 30 per automaat), zodat de les herhaalbaar is. Merkt een leerling dat, zeg dan: "Het zijn vaste toevalsgetallen, net als met `random.seed`."
 - De getallen op slide 9 en 13 zijn met Python berekend. De lijnen op slide 13 komen uit `speel(212, epsilon=...)` van opdracht 6, de gemiddelden (30, 57 en 50) uit 1000 keer spelen (opdracht 6d).

@@ -309,7 +309,7 @@ Heeft minder dan 80% het goed, dan lees ik de vier regels hardop: "als het toeva
 
 # Nu jij: werk op het werkblad
 
-- Basis: opdracht 3 en 4. Verdieping: 5, 4a.
+- Trekking 3 fout? Opdracht 3 en 4. Goed? 5 en 4a.
 - Alleen, de eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 6.
@@ -321,6 +321,7 @@ Thuis basis: 6a tot 6c. Thuis verdieping: 4 en 6.
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 5 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 2 nog eens klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Wie de vraag over trekking 3 (controle 3) fout had, doet basis; wie hem goed had, doet verdieping.
 Basis: 3 (4 minuten) en 4 (4 minuten). Verdieping: 5 (6 minuten, een beloning die pas aan het eind komt) en 4a (2 minuten). Huiswerk: basis 6a tot en met 6c (ongeveer 20 minuten), verdieping 4b tot en met 4d en 6 (ongeveer 40 minuten). Opdracht 6 heeft een computer met Python nodig. Wie thuis geen computer heeft, schrijft bij 6a alleen de voorspelling op en draait het programma op school.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
