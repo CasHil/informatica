@@ -127,15 +127,15 @@ Nog niet in deze stap: filmen en terugkijken, twee waarnemers die uitkomsten ver
 clicks: 1
 ---
 
-# Welke regel voor "fout" kunnen twee waarnemers allebei tellen?
+# Welke regel voor "hulp nodig" tellen twee waarnemers gelijk?
 
-<Keuze :opties="['Een tik die er raar uitziet', 'Een tik op een knop die niet naar het doel leidt', 'Een zucht van de tester', 'Als de tester het niet snapt']" :goed="1" />
+<Keuze :opties="['De tester heeft het moeilijk', 'De tester stelt de waarnemer een vraag', 'De tester twijfelt lang', 'De tester snapt het niet']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:14 tot 0:15). Doel 1. Wisbordjes, tegelijk omhoog, en dan pas klik ik.
-Goed: B. Twee waarnemers zien dezelfde tik en weten of die naar het doel leidt.
+Goed: B. Dit is een nieuwe regel, niet die voor "fout". Twee waarnemers horen allebei dezelfde vraag.
 Wie A, C of D kiest: de regel hangt af van wat de waarnemer vindt of denkt, niet van wat hij ziet. Ik vraag: "Zou een tweede waarnemer dit ook tellen?"
-Heeft minder dan 80% het goed, dan bespreek ik slide 6, derde rij, en bepalen we samen of Terug een fout is (nee: herstel).
+Heeft minder dan 80% het goed, dan vraag ik bij elk antwoord: "Wat zie of hoor je?" en lopen we slide 6, derde rij, na.
 -->
 
 ---
@@ -276,7 +276,7 @@ Start: kaart neergelegd. Stop: scherm toont dat de pas is aangevraagd. Fout: een
 </v-click>
 
 <!--
-CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Klik 1: de klas schrijft zelfstandig, 2 minuten, en op mijn teken gaan de bordjes omhoog. Loopt iemand vast, dan help ik met een vraag ("Wat precies ziet een tweede waarnemer op het moment dat de klok start?"). Klik 2: het voorbeeld.
+CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1, nog zonder het blad. Klik 1: de klas schrijft zelfstandig, 2 minuten, en op mijn teken gaan de bordjes omhoog. Loopt iemand vast, dan help ik met een vraag ("Wat precies ziet een tweede waarnemer op het moment dat de klok start?"). Klik 2: het voorbeeld.
 Ik let op drie dingen: staat het begin op een gebeurtenis (iets wat je ziet), niet op "als de tester begint"? Staat het einde op wat het scherm toont, niet op wat de tester zegt? Is de fout een tik, geen gevoel?
 Ik ga pas door naar het zelfstandig werken als ongeveer 80% regels heeft die twee waarnemers allebei kunnen toepassen. Anders verbeteren we twee regels samen op het bord.
 -->
@@ -287,7 +287,7 @@ Ik ga pas door naar het zelfstandig werken als ongeveer 80% regels heeft die twe
 
 - Havo: opdracht 2 en 3. Thuis 4.
 - Vwo: opdracht 2, 3, 4. Thuis 5.
-- Eerst twee minuten alleen. Dan buur, docent.
+- Eerst twee minuten alleen, dan samen.
 - Vast? Lees een hint. Klaar? Opdracht 6.
 
 <Timer :minuten="12" />

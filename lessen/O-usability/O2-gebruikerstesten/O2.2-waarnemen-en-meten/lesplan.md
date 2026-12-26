@@ -108,7 +108,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Welke regel voor "fout" kunnen twee waarnemers allebei tellen? | B (een tik die niet naar het doel leidt) | 1 | Slide 6, derde rij: is Terug een fout? |
+| 1 | 7 | Welke regel voor "hulp nodig" tellen twee waarnemers gelijk? | B (de tester stelt de waarnemer een vraag) | 1 | Vraag bij elk antwoord: "Wat zie of hoor je?" |
 | 2 | 9 | Gelukt binnen 2 minuten: welke twee metingen? | C (taak gelukt en tijd) | 2 | Slide 8: "Past deze rij bij de vraag?" |
 | 3 | 11 | Stelling 2 (negatief), antwoord 5: hoeveel punten? | D (0) | 3 | Slide 10, klik 2 opnieuw |
 | 4 | 13 | Noor: 3 keer Terug, 2 foute knoppen. Hoeveel fouten? | C (2) | 1 | Slide 6, derde rij, met het telblad van Daan |
@@ -122,7 +122,7 @@ Wat een fout antwoord betekent:
 - Moment 4, A: telt Terug mee, zoals waarnemer A. B: telt alleen Terug. D: telt niets, omdat Noor het zelf herstelde.
 - Moment 5, "start als de tester begint": dat ziet een tweede waarnemer niet. Beter: kaart neergelegd.
 
-**Slide 14, 3 minuten.** Dit is werkblad opdracht 1. De klas schrijft 2 minuten alleen op het wisbordje. Loopt iemand vast, help dan met een vraag ("Wat precies ziet een tweede waarnemer op het moment dat de klok start?"). Klik daarna het voorbeeld.
+**Slide 14, 3 minuten.** Dit is werkblad opdracht 1, nog zonder het blad. De klas schrijft 2 minuten alleen op het wisbordje. Loopt iemand vast, help dan met een vraag ("Wat precies ziet een tweede waarnemer op het moment dat de klok start?"). Klik daarna het voorbeeld.
 
 ## Zelfstandig werken
 
@@ -176,7 +176,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Deel het werkblad pas uit bij slide 14: het kader bij opdracht 2 verklapt de meetregels.
+- Deel het werkblad pas uit bij slide 15: het kader bij opdracht 2 geeft de meetregels. Opdracht 1 heeft de klas dan al op het wisbordje gedaan (slide 14).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Vwo: een computer met Python voor opdracht 5 (thuis).
 - Bronnen (geraadpleegd 8 december 2026):

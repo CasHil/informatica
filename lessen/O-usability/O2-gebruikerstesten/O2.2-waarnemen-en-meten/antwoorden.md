@@ -119,7 +119,7 @@ Veelgemaakte fout: `plek % 2 == 1` voor de oneven stellingen. Plek 0 is stelling
 
 | Moment | Goed | Toelichting |
 | --- | --- | --- |
-| 1 (slide 7) | B | Twee waarnemers zien dezelfde tik en weten of die naar het doel leidt |
+| 1 (slide 7) | B | Twee waarnemers horen allebei dezelfde vraag |
 | 2 (slide 9) | C | Gelukt (ja of nee) en de tijd |
 | 3 (slide 11) | D | Even stelling: 5 min 5 is 0 |
 | 4 (slide 13) | C | Alleen de 2 foute knoppen tellen, Terug niet |
