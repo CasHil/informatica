@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Dit leer je.** Je lost een puzzel op en tekent alle mogelijkheden, zodat je het beste antwoord zeker weet.
+**Dit leer je.** Je beschrijft een puzzel zo precies dat zelfs een computer hem kan oplossen.
 
 > **De puzzel.** Een boer staat links van een rivier met een wolf, een geit en een kool. Alles moet naar de rechterkant.
 >
@@ -127,12 +127,12 @@ Nu mogen ook de wolf en de kool niet samen zijn zonder de boer.
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Bij `K | BWG` is de boer rechts. Wat kan hij mee terugnemen?
-- **Opdracht 1, hint 2.** Neemt hij de geit mee terug, dan krijg je `BGK | W`. Is dat veilig?
+- **Opdracht 1, hint 2.** Ook op de terugweg mag hij iets meenemen. Probeer alles en kijk wat veilig is.
 - **Opdracht 2, hint 1.** Tel de lijnen tussen het begin en het eind.
 - **Opdracht 2, hint 2.** Zoek voor d en e de lijn vanaf `BWGK | -`. Welk dier hoort daarbij?
 - **Opdracht 3, hint 1.** Probeer bij `GG_B` elke kikker. Kan hij stappen of springen?
-- **Opdracht 3, hint 2.** De linker groene kikker springt over de andere. Dan krijg je `_GGB`.
+- **Opdracht 3, hint 2.** Een kikker mag ook over een kikker van dezelfde kleur springen.
 - **Opdracht 4, hint 1.** Op hoeveel plekken kan de boer staan? En de wolf?
 - **Opdracht 4, hint 2.** Kijk bij d aan welke kant de boer is na 1, 2 en 3 overtochten.
 - **Opdracht 5, hint 1.** Laat de boer één ding meenemen. Wat blijft er samen achter?
-- **Opdracht 5, hint 2.** Bij b: begin met twee dingen. Aan de overkant mag je er ook één mee terugnemen.
+- **Opdracht 5, hint 2.** Bij b: kijk na elke overtocht naar beide kanten. Wat blijft er samen achter?

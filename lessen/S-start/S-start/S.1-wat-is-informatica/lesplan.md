@@ -129,7 +129,7 @@ Wat de foute antwoorden betekenen:
 
 **Slide 15, 9 minuten.** Begin pas als moment 4 en 5 goed gingen. Zo niet, loop de kaart van slide 13 lijn voor lijn na en doe 2a en 2b klassikaal; opdracht 3 wordt dan huiswerk.
 
-De slide noemt de route: havo opdracht 2a tot en met 2e en opdracht 3, vwo opdracht 2 en 3. Iedereen werkt alleen, de eerste twee minuten zonder hulp. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk; vwo maakt thuis ook opdracht 4.
+De slide noemt de route: havo opdracht 2a tot en met 2e en opdracht 3, vwo opdracht 2 en 3. Iedereen werkt alleen, de eerste twee minuten zonder hulp. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk; vwo maakt thuis ook opdracht 4.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |

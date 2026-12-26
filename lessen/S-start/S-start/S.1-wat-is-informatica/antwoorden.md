@@ -124,7 +124,7 @@ Er blijven 10 veilige over, en die staan alle 10 op de kaart.
 
 **a.** (I) Nee. Vaart de boer alleen of met één ding, dan blijven er links minstens twee dingen samen. Elk paar mag nu niet.
 
-**b.** (T2) Drie overtochten. Bijvoorbeeld: wolf en geit heen; de wolf zet de boer af en hij vaart met de geit terug; daarna geit en kool heen.
+**b.** (T2) Drie overtochten. Bijvoorbeeld: wolf en geit heen; de boer zet de wolf af en vaart met de geit terug; daarna geit en kool heen.
 
 **c.** (I) Meteen: vanaf het begin is geen overtocht veilig, dus er komt geen nieuwe toestand bij. Het eind staat niet op de kaart, dus er is geen oplossing.
 
