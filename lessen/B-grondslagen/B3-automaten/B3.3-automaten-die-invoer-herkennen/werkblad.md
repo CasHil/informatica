@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je voorspelt of een machine ja of nee zegt tegen een rij letters.
+
 > **Ja of nee?** Een **eindtoestand** heeft een dubbele cirkel: de **ring**. Een **woord** is hier een rij letters (symbolen), bijvoorbeeld abba. Sta je na het laatste symbool in een eindtoestand, dan **accepteert** de automaat het woord. Anders **wijst hij het af**. Het lege woord heeft geen symbolen, dus daarbij blijf je in de begintoestand.
 
 ## Opdracht 1: waar zet je de ring?
@@ -22,7 +24,7 @@ aab ........ aba ........ het lege woord ........
 
 aab ........ baa ........ het lege woord ........
 
-**e.** Je wilt de woorden die op **a** eindigen, en je zet de ring om de toestand niet b. Welk woord wordt dan ook geaccepteerd, terwijl het niet op a eindigt? ..................
+**e.** Je wilt de woorden die op **a** eindigen. Je zet de ring om de toestand niet b. Eén woord krijgt nu ja, maar eindigt niet op a. Schrijf dat woord op. ..................
 
 ## Opdracht 2: volg de woorden
 
@@ -55,7 +57,7 @@ abbaab ........ baba ........ bab ........ bba ........
 
 ..................................................................................
 
-**c.** Uit de toestand bb kom je nooit meer weg. Leg uit waarom dat klopt.
+**c.** Uit de toestand bb kom je nooit meer weg. Waarom is dat goed bij deze regel?
 
 ..................................................................................
 
@@ -105,3 +107,30 @@ ab ........ ba ........ aab ........ het lege woord ........
 ## Opdracht 6: bedenk er zelf een (extra)
 
 Bedenk een regel voor woorden van a en b, bijvoorbeeld "een even aantal symbolen". Teken op de achterkant een automaat die precies die woorden accepteert. Test hem met vier woorden die erbij horen en vier die er niet bij horen.
+
+**a.** Schrijf je regel en je testwoorden op.
+
+regel: ....................................................
+
+ja: ..................  nee: ..................
+
+**b.** Haal elke ring weg en zet een ring om elke andere toestand. Welke woorden accepteert hij nu? Werkt dat bij elke automaat? Leg uit.
+
+..................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Welke toestand zegt: het laatste symbool was een b?
+- **Opdracht 1, hint 2.** Het lege woord heeft geen symbolen. In welke toestand sta je dan?
+- **Opdracht 2, hint 1.** Leg je vinger op even. Bij welke letter verspring je?
+- **Opdracht 2, hint 2.** Bij aab: a naar oneven, a terug naar even, b blijft even.
+- **Opdracht 3, hint 1.** Wat moet je lezen om in bb te komen?
+- **Opdracht 3, hint 2.** abbaab: na a sta je in start, na ab in b. Ga zo verder.
+- **Opdracht 4, hint 1.** Hoeveel a's heb je gezien als je in nul staat? En in meer?
+- **Opdracht 4, hint 2.** Minstens één a mag ook twee of drie a's zijn.
+- **Opdracht 5, hint 1.** De eerste letter beslist. Waar ga je heen bij a, en waar bij b?
+- **Opdracht 5, hint 2.** Rij start: bij a naar goed, bij b naar fout.
+- **Opdracht 6, hint 1.** Wat moet je automaat onthouden? Geef elk antwoord een toestand.
+- **Opdracht 6, hint 2.** Bij b: probeer het op de automaat van opdracht 2 en test aab.

@@ -55,7 +55,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 7 en 8: 5 minuten
 Daarna twee vragen, mondeling:
 
 - "Wat gebeurt er als een overgang ontbreekt?" De automaat zit vast. Straks moet een automaat elk woord tot het eind kunnen lezen.
-- "Wat is `7 % 2`?" (D1.4) Eén, de rest. "Even of oneven" is straks het geheugen van de automaat.
+- "Wat is `7 % 2`?" (uit D1.4, rekenen met de rest) Eén, de rest. "Even of oneven" is straks het geheugen van de automaat.
 
 ## Uitleg in kleine stappen
 
@@ -82,14 +82,7 @@ Daarna twee vragen, mondeling:
 
 **Slides 7 en 8, 5 minuten.** Zeg bij elk symbool: "Waar staat mijn vinger? Wat is het volgende symbool? Welke pijl heeft dat label?" Zeg aan het eind: "Het woord is op. In welke toestand sta ik? Is dat een eindtoestand?"
 
-| Klik | Wat je zegt (baab) |
-| --- | --- |
-| 1 | "Vinger op even. B. De lus met b: ik blijf op even." |
-| 2 | "A. Naar oneven." |
-| 3 | "A. Terug naar even." |
-| 4 | "B. Lus, even. Het woord is op. Ik sta in even, en dat is een eindtoestand: de automaat accepteert het woord." |
-
-Op slide 8 (baaba) zegt de klas vanaf klik 2 de toestand voordat je klikt. Aan het eind: "Het woord is op. Ik sta in oneven. Dat is geen eindtoestand: de automaat wijst het woord af." Zeg erbij dat je tussendoor in even was, en dat dat niet telt.
+Op slide 8 (baaba) zegt de klas vanaf klik 2 de toestand voordat je klikt. Zeg erbij dat je tussendoor in even was, en dat dat niet telt. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -123,12 +116,14 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 11 minuten.** Begin pas als moment 2 en 3 goed gingen; doe anders eerst opdracht 1e klassikaal. Geen computer nodig.
 
+Wie klaar is, maakt opdracht 6.
+
 Op de slide staat:
 
 - Havo: opdracht 2, 3 en 4. Vwo: opdracht 3 en 5.
 - De eerste twee minuten werk je alleen.
 - Vast? Eerst je buur, dan ik.
-- Lastig? Maak opdracht 1 af. Klaar? Maak opdracht 6.
+- Lastig? Maak opdracht 1 af. Klaar? Opdracht 6. Thuis vwo: 2 en 4.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -139,7 +134,7 @@ Op de slide staat:
 | 5 | Een automaat ontwerpen: begint met a | extra | in de les, 6 min. |
 | 6 | Zelf een regel en automaat bedenken | extra | extra |
 
-Huiswerk: vwo ongeveer 8 minuten (opdracht 2 en 4). Wie bij moment 2 of 3 onder de 80% zat, maakt eerst met jou opdracht 1 af. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
+Huiswerk: vwo ongeveer 8 minuten (opdracht 2 en 4), havo geen. Wie bij moment 2 of 3 onder de 80% zat, maakt eerst met jou opdracht 1 af. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -172,6 +167,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) met de figuren, één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md).
+- Per leerling: het [werkblad](werkblad.md) met de figuren. Deel het pas uit bij slide 12: bovenaan staat wat een eindtoestand is.
+- Per leerling: een wisbordje met stift en een briefje voor het exit-ticket.
 - Slide 3 bedien je zelf met de knoppen a en b, in het venster dat de klas ziet, niet in de presentatorweergave.

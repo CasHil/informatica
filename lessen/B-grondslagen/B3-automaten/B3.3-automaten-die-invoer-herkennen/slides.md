@@ -7,13 +7,13 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
 ---
 
-# Ja of nee?
+# Automaten die invoer goedkeuren of afkeuren
 
-Automaten die invoer herkennen
+Mijn automaat zegt ja of nee. Waarom?
 
 <!--
 Les B3.3. Vorige les: B3.2 Een automaat tekenen en lezen. Volgende les: B3.4 Een automaat programmeren in Python.
-Klaarleggen: wisbordjes en stiften, werkblad B3.3 (één per leerling), exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad B3.3 (één per leerling, pas uitdelen bij slide 12), exit-tickets.
 Let op: slide 3 bedien je in het venster dat de klas ziet. De geheime regel: het aantal a's moet even zijn (b doet niets).
 -->
 
@@ -38,7 +38,7 @@ layout: default
 
 # Ik heb een geheime automaat
 
-Noem een woord met alleen a en b. Hij zegt ja of nee.
+Noem een woord met alleen a en b. Hij zegt ja of nee. Wat is zijn regel?
 
 <Automaat
   bedien
@@ -84,7 +84,7 @@ Daarna naar slide 5: nu laat ik zien hoe de machine het doet.
 clicks: 1
 ---
 
-# Eindigt het woord in de dubbele cirkel? Dan zegt hij ja
+# Welke toestand hoort bij ja?
 
 <Automaat
   :toestanden="[
@@ -98,6 +98,12 @@ clicks: 1
     { van: 'oneven', naar: 'oneven', label: 'b', lus: 'boven' },
   ]"
   :hoogte="250" />
+
+<div v-click>
+
+Eindig je in de dubbele cirkel, dan is het ja.
+
+</div>
 
 <!--
 NAAM GEVEN (0:11 tot 0:13). Eerst het plaatje zonder dubbele cirkel: twee toestanden, even en oneven (het geheugen uit B3.1: "even of oneven", niet "hoeveel").
@@ -117,7 +123,7 @@ clicks: 3
 
 - Bepalen of een woord ja of nee krijgt
 - De regel in één zin beschrijven
-- De ringen bij een regel kiezen
+- Bij een regel de eindtoestanden kiezen
 
 </Stagger>
 
@@ -217,7 +223,7 @@ Minder dan 80% goed: nog een woord, nu in tweetallen, met de vinger.
 clicks: 1
 ---
 
-# Hetzelfde plaatje, een andere eindtoestand
+# De ring verhuist. Krijgt baab nog ja?
 
 <Automaat
   :toestanden="[
@@ -247,7 +253,7 @@ Het lege woord: geen enkel symbool, dus je blijft in de begintoestand. In de eer
 clicks: 1
 ---
 
-# Welke woorden accepteert hij nu?
+# Ring om oneven: welke woorden accepteert hij?
 
 <Keuze :opties="['Een even aantal a\'s', 'Woorden die op a eindigen', 'Een oneven aantal a\'s', 'Alle woorden']" :goed="2" />
 
@@ -263,7 +269,9 @@ Minder dan 80% goed: terug naar slide 10 en vijf woorden samen doen.
 clicks: 2
 ---
 
-# Zet de ring waar hij hoort
+# Waar komt de ring?
+
+Eerst: woorden die op b eindigen. Daarna: woorden die niet op b eindigen.
 
 <Automaat
   :toestanden="[
@@ -282,7 +290,7 @@ clicks: 2
   :hoogte="250" />
 
 <!--
-BEGELEIDE INOEFENING (0:26 tot 0:32). Werkblad opdracht 1. De machine onthoudt alleen: was het laatste symbool een b? Eerst zonder ring.
+BEGELEIDE INOEFENING (0:26 tot 0:32). Deel nu het werkblad uit, opdracht 1. De machine onthoudt alleen: was het laatste symbool een b? Eerst zonder ring.
 Ik doe (voor de klik): "Ik wil woorden die op b eindigen. Dan moet de ring om de toestand waarin de machine zegt: het laatste was een b. Dat is b." Klik 1: ring om b. Test: aab geaccepteerd, aba afgewezen (reken het in je hoofd uit), en het lege woord: afgewezen, want je staat in niet b.
 Wij doen (klik 2): "Wil ik woorden die niet op b eindigen?" De klas zegt de ring: om niet b. Test: aab is nu afgewezen. Vraag: "En het lege woord?" Geaccepteerd: het eindigt niet op b.
 Jij doet: werkblad 1e (woorden die op a eindigen). Het lege woord is dan een valkuil.
@@ -327,11 +335,7 @@ Ik ga alleen verder met zelfstandig werken als dit goed gaat. Anders doe ik eers
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Lastig? Maak opdracht 1 af. Klaar? Maak opdracht 6.
-
-</div>
+Lastig? Maak opdracht 1 af. Klaar? Opdracht 6. Thuis vwo: 2 en 4.
 
 <Timer :minuten="11" />
 
@@ -363,7 +367,7 @@ Opdracht 2 en 4 zijn voor vwo huiswerk.
 
 1. Accepteert hij abbaab?
 2. Welke woorden accepteert hij?
-3. Een lamp (uit, zacht, fel) moet ja zeggen als hij brandt. Welke ringen?
+3. Een lamp (uit, zacht, fel) moet ja zeggen als hij brandt. Welke toestanden krijgen een ring?
 
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje met je naam; inleveren bij de deur.

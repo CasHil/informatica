@@ -10,7 +10,7 @@
         "uitleg": "Een rij letters die je invoert, hier alleen a en b, bijvoorbeeld `abba`. Het lege woord heeft geen letters."
       }
     ],
-    "intro": "Achter het scherm zit een **automaat**: hij leest een woord letter voor letter en zegt dan **Ja** of **Nee**. Voer een woord in met de knoppen **a** en **b**; na elke letter zie je het antwoord. Met **Opnieuw** begin je een nieuw woord.",
+    "intro": "Welke regel gebruikt deze automaat? Je ziet na elke letter Ja of Nee. Voer een woord in met de knoppen **a** en **b**.",
     "opdrachten": [
       {
         "vraag": "Probeer eerst alleen b's: b, b, b. Wat zegt de automaat?",
@@ -50,7 +50,7 @@
         "uitleg": "De automaat accepteert een woord als hij na de laatste letter in een eindtoestand staat: een cirkel met een dubbele rand. Anders wijst hij het woord af."
       }
     ],
-    "intro": "Deze automaat telt de a's: in **even** is het aantal a's tot nu toe even, in **oneven** oneven. Een b verandert niets. Klik op **Volgende** om te zien welke toestand de dubbele cirkel krijgt.",
+    "intro": "Welke toestand hoort bij ja? Deze automaat onthoudt of het aantal a's even is. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "Twee toestanden, even en oneven. Een a brengt je naar de andere toestand, een b laat je waar je bent. De pijl van buiten laat zien dat je in even begint, want nul a's is een even aantal.",
       "De toestand even krijgt een dubbele cirkel: het is een eindtoestand. Een woord met een even aantal a's eindigt in even en wordt dus geaccepteerd."
@@ -91,7 +91,7 @@
         "uitleg": "De automaat accepteert een woord als hij na de laatste letter in een eindtoestand staat: een cirkel met een dubbele rand. Anders wijst hij het woord af."
       }
     ],
-    "intro": "Deze automaat accepteert woorden met een even aantal a's: om **even** staat de dubbele cirkel. Ga met **Volgende** letter voor letter door het woord **baab**. De gele cirkel is de toestand waarin je nu staat.",
+    "intro": "Zegt de automaat ja tegen baab? De gele cirkel is waar je nu bent. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "De automaat begint in even. Onderaan staat het woord baab, dat nog niet is gelezen. De eerste letter is b.",
       "B: in even hoort bij b een lus, dus je blijft in even. Er zijn nog geen a's.",
@@ -141,7 +141,7 @@
         "uitleg": "De automaat accepteert een woord als hij na de laatste letter in een eindtoestand staat: een cirkel met een dubbele rand. Anders wijst hij het woord af."
       }
     ],
-    "intro": "Deze automaat onthoudt alleen of de laatste letter een b was. Het woord **aab** is al gelezen. Klik op **Volgende** om de dubbele cirkel eerst om **b** te zetten en dan om **niet b**.",
+    "intro": "Welke toestand krijgt de ring? Je ziet of het laatste symbool een b was. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "Het woord aab is gelezen en de automaat staat in b, want de laatste letter is een b. Geen toestand heeft nog een dubbele cirkel, dus het woord wordt afgewezen.",
       "De dubbele cirkel staat nu om b. Het woord eindigt in b en wordt geaccepteerd. Deze automaat accepteert nu woorden die op een b eindigen.",
