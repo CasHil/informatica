@@ -80,21 +80,13 @@ Schrijf 2³⁰ ≈ 1 miljard op het bord; je hebt het zo nodig. Vraag daarna mon
 
 **Slide 9, 3 minuten.** De functie `controleer` bij Daans voorstel. `keuze` is per getal `True` of `False`. Zeg na elk getal in de groep de waarde van `som` hardop. Haakt iemand af, reken Daans groep dan nog eens op papier en wijs per getal de regel aan.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik loop langs alle twaalf getallen. Zit het in de groep? Dan tel ik het erbij." |
-| 2 | "Aan het eind vergelijk ik de som met het doel. Dat is alles." |
-| 3 | "Er zit geen lus in een lus. Twee keer zo veel getallen is twee keer zo veel werk. Dat is lineair, dus polynomiaal." |
+De zinnen per klik staan in de notities.
 
 Stel op slide 9 meteen moment 1 op het wisbordje: "Is de som 267 een voorstel bij deze puzzel, ja of nee?" (Nee: 267 is het doel; het voorstel is Daans groep getallen.)
 
 **Slide 11, 4 minuten.** Vraag voor elke klik: "Wat komt er in deze cirkel?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Dit is NP: een voorstel is snel te controleren. Daans groep. Is er een rondreis van minder dan 900 km? Ik tel de afstanden op. Rugzak en kleuren ook." |
-| 2 | "Dit is P: problemen die ik zelf snel oplos. Sorteren, de kortste route van A naar B. Kan ik het zelf snel oplossen, dan kan ik een voorstel ook snel controleren. Daarom ligt P in NP." |
-| 3 | "Dit stuk is de vraag. Voor handelsreiziger, rugzak en kleuren kent niemand een snelle methode. Maar niemand heeft bewezen dat die niet bestaat." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna nadrukkelijk: "NP betekent niet 'niet polynomiaal'. NP betekent: een voorstel is snel te controleren." De N komt van "nondeterministic", een machinemodel; meer zeg je er niet over.
 
@@ -180,8 +172,8 @@ Na de les: vraag 1 goed … %. Vraag 2: P binnen NP … %, losse hokjes … %, N
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Papier met de twaalf getallen van de puzzel, wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 13, niet eerder: bovenaan staat wat de klas eerst zelf ontdekt.
+- Kladpapier voor elk tweetal (de twaalf getallen staan op slide 3). Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - [`som.py`](som.py) in de digitale leeromgeving voor opdracht 4; computers met Python (mag thuis).
 - Bedien de animaties op slide 5 en 11 in het venster dat de klas ziet.
 - De open vraag P = NP staat sinds 2000 op de lijst van zeven Millenniumproblemen van het Clay Mathematics Institute, met een prijs van een miljoen dollar, en is nog open (bron: Clay Mathematics Institute, Millennium Problems, https://www.claymath.org/millennium-problems, geraadpleegd 2026-12-08).

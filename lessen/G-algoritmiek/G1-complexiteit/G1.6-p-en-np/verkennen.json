@@ -10,7 +10,7 @@
         "uitleg": "Het resultaat van optellen. De som van 2, 3 en 4 is 9."
       }
     ],
-    "intro": "Je zoekt een groep getallen met som 267; elk getal mag je één keer gebruiken. Eerst zie je de puzzel, dan een voorstel dat je natelt, en tot slot hoeveel werk controleren en zoeken kosten. Klik op **Volgende**.",
+    "intro": "Hoeveel werk kost zoeken, en hoeveel kost controleren? Je ziet twaalf getallen en het doel 267. Klik op **Start** en daarna op **Volgende**.",
     "props": {
       "vanaf": 0
     },
@@ -62,7 +62,7 @@
         "uitleg": "Een vraag waarop het antwoord ja of nee is, bijvoorbeeld: is er een rondreis langs deze steden die korter is dan 100?"
       }
     ],
-    "intro": "Twee groepen ja-of-nee-vragen, getekend als ovalen. In **NP** zit alles waarvan je een voorstel snel kunt controleren, in **P** alles wat je ook snel kunt oplossen. Klik op **Volgende** om ze één voor één te zien.",
+    "intro": "Welke vragen horen bij P, en welke bij NP? Je ziet de twee groepen als ovalen. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 3,
     "onderschriften": [
       "Een kader met alle ja-of-nee-vragen. Straks komen er twee groepen in, P en NP.",

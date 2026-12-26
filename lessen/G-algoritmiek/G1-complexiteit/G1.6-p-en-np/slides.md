@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica,
 layout: cover
 ---
 
-# Controleren of vinden
+# P en NP: makkelijk te controleren, moeilijk te vinden
 
-P en NP
+Hier hoort een vraag van een miljoen dollar bij.
 
 <!--
 Les G1.6 (alleen vwo). Vorige les: G1.5 Heuristieken: snel een oplossing die goed genoeg is. Volgende les: G2.1 De Turingmachine.
@@ -21,8 +21,6 @@ clicks: 1
 ---
 
 # Een algoritme doet 2ⁿ stappen. Hoeveel bij n = 30?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['60', '900', 'ongeveer 1 miljard', 'ongeveer 1 biljoen']" :goed="2" />
 
@@ -41,7 +39,7 @@ Tweede vraag mondeling, uit B1.2: "Je zoekt met lineair zoeken in 1000 getallen.
 
 <ControleOfZoek :vast="0" />
 
-Elk getal mag je één keer gebruiken.
+Elk getal mag je één keer gebruiken. Schrijf je groep op papier.
 
 <Timer :minuten="3" />
 
@@ -72,6 +70,8 @@ clicks: 3
 ---
 
 # Hoeveel groepen zijn er? Voorspel eerst
+
+Schrijf één getal op: hoeveel groepen bij 12 getallen?
 
 <ControleOfZoek :vanaf="7" />
 
@@ -122,9 +122,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: voorstel en controle, met stappen
-- Uitleggen: P en NP, met een voorbeeld
-- Uitleggen: de vraag P = NP
+- Uitleggen hoe je een voorstel controleert
+- Uitleggen wat P en NP zijn
+- Uitleggen wat de vraag P = NP is
 
 </Stagger>
 
@@ -140,6 +140,8 @@ clicks: 3
 ---
 
 # Een voorstel controleren is een korte lus
+
+`keuze` zegt per getal of het meedoet.
 
 ```python {all|3-5|6|all}
 def controleer(getallen, keuze, doel):
@@ -202,6 +204,8 @@ clicks: 1
 
 # Hoe controleer je een route onder 900 km?
 
+Je krijgt één route als voorstel.
+
 <Keuze :opties="['Alle andere routes ook rekenen', 'Het aantal steden tellen', 'Elke stad een keer langs, afstanden optellen', 'De langste afstand schrappen']" :goed="2" />
 
 <!--
@@ -215,7 +219,7 @@ Wie B of D kiest, ziet niet wat bij een voorstel hoort: een volledige route met 
 clicks: 4
 ---
 
-# P, NP of onbekend? Voorspel per rij
+# Schrijf per rij op: P, NP of ?
 
 <Voorspel :breed="430" :rijen="[
   { code: 'Sorteren', uit: 'P', bij: 'snel te vinden' },
@@ -225,7 +229,7 @@ clicks: 4
 ]" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:23 tot 0:28). Doel 2. Per rij schrijft iedereen eerst "P of NP" op het wisbordje; daarna klik ik.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:23 tot 0:28). Doel 2. Deel nu het werkblad uit. Per rij schrijft iedereen eerst "P of NP" op het wisbordje; daarna klik ik.
 De klas let op wat het voorstel is en of ik het snel kan controleren; een leerling verklaart waarom de uitkomst klopt.
 Ik doe rij 1: "Sorteren vind ik zelf snel. Dus P. En dus ook in NP."
 Wij doen rij 2 en 3: "Wat is het voorstel? Kan ik het snel controleren? Kan ik het snel vinden?"
@@ -287,16 +291,13 @@ Pas daarna gaat de klas zelfstandig werken.
 
 # Werk nu zelf verder op het werkblad
 
-- Opdracht 1 voor iedereen
-- Basis: opdracht 2, verdieping: opdracht 3
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Iedereen eerst opdracht 1
+- Basis: daarna opdracht 2
+- Verdieping: daarna opdracht 3a–c
+- Eerst twee minuten zonder hulp
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? De opdracht van de andere route. Ik kijk mee.
-
-</div>
+Vast? Eerst je buur, dan ik. Klaar? Doe de andere route.
+Thuis basis: 4. Thuis verdieping: 3d, 4 en 5.
 
 <Timer :minuten="12" />
 
@@ -310,6 +311,8 @@ Opdracht 3d, 4 (Python) en 5 zijn huiswerk. Wie bij controle 4, 5 of 6 fout had,
 ---
 
 # Wat neem je mee uit deze les?
+
+Schrijf je antwoorden met je naam op een briefje.
 
 1. Wat is bij kleuren met 3 kleuren het voorstel, en hoe controleer je het?
 2. Wat zijn P en NP? Zit P in NP?
