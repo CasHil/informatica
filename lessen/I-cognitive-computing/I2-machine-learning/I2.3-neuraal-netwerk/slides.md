@@ -12,7 +12,7 @@ layout: cover
 Kan één neuron elke puzzel oplossen?
 
 <!--
-Les I2.3. Vorige les: I2.2 Leren van voorbeelden, een lijn door punten. Volgende les: I2.4 Een AI-model trainen en testen.
+Les I2.3. Vorige les: I2.2 Machine learning, leren van voorbeelden. Volgende les: I2.4 Een AI-model trainen en testen.
 Klaarleggen: wisbordjes en stiften, werkblad I2.3 (één per leerling, pas uitdelen bij slide 3), exit-tickets.
 -->
 
@@ -335,7 +335,7 @@ layout: end
 
 # Wie draait er aan negen knoppen?
 
-Volgende les: trainen, testen en waarom het misgaat
+Volgende les: een AI-model trainen en testen
 
 <!--
 AFSLUITING (0:49). Vooruitblik op I2.4: een klein netwerk heeft negen knoppen, een echt netwerk miljoenen. Hoe stel je die in zonder alles te proberen, en hoe weet je dat het netwerk ook werkt op voorbeelden die het nog nooit zag?
