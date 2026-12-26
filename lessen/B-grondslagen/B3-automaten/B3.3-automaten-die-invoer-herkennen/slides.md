@@ -184,11 +184,11 @@ clicks: 5
   :hoogte="250" />
 
 <!--
+Vóór klik 1: "Ja of nee, zonder de pijlen te volgen? Hoe weet je dat?" Nee: tel de a's, het zijn er drie.
 VOORDOEN, hardop denken (0:17 tot 0:19). Nu een woord dat niet past. Eén klik per symbool; de klas zegt de toestand voordat ik klik (vanaf klik 2).
 De klas voorspelt de toestand, ik zeg dat ze letten op het moment dat het woord eindigt, en een leerling verklaart waarom het woord toch wordt afgewezen.
 b: even. a: oneven. a: even. b: even. a: oneven. "Het woord is op. Ik sta in oneven. Dat is geen eindtoestand. De automaat wijst het woord af."
 Ik benadruk: tussendoor was ik een paar keer in even; dat telt niet, alleen waar je eindigt.
-Vóór klik 1: "Ja of nee, zonder de pijlen te volgen? Hoe weet je dat?" Nee: tel de a's, het zijn er drie.
 -->
 
 ---
@@ -335,7 +335,7 @@ Ik ga alleen verder met zelfstandig werken als dit goed gaat. Anders doe ik eers
 - Havo: opdracht 2, 3 en 4
 - Vwo: opdracht 3 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 Lastig? Maak opdracht 1 af. Klaar? Opdracht 6.
 
@@ -345,7 +345,7 @@ Thuis vwo: 2 en 4.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als controle 2 en 3 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 2 of 3 onder de balk zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig.
 Opdracht 2 en 4 zijn voor vwo huiswerk.
 -->
@@ -385,7 +385,7 @@ layout: end
 
 # Hoe bouw je dit als programma?
 
-Volgende les: van automaat naar programma
+Volgende les: een automaat programmeren in Python
 
 <!--
 AFSLUITING (0:49). Vooruitblik op B3.4. Een automaat die ja of nee zegt over een woord kan een programma worden. Dat is de volgende les.

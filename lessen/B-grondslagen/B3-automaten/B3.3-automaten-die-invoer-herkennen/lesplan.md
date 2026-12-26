@@ -124,7 +124,7 @@ Op de slide staat:
 
 - Havo: opdracht 2, 3 en 4. Vwo: opdracht 3 en 5.
 - De eerste twee minuten werk je alleen.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan je buur, dan ik.
 - Lastig? Maak opdracht 1 af. Klaar? Opdracht 6. Thuis vwo: 2 en 4.
 
 | Opdracht | Inhoud | Havo | Vwo |
