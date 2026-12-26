@@ -1,0 +1,3095 @@
+{
+  "version": 3,
+  "sha": "26ecdfe89e7581b46426e39400de1d4524c649ee",
+  "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
+  "preview": "https://pr-89.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "only the text and drawings of the lessons change, not how the site works.",
+  "criteria": [],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eén voor één"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vind je iets als alles door elkaar staat?"
+        }
+      ],
+      "path": "/dia/B1.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eén voor één"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vind je iets als alles door elkaar staat?"
+        }
+      ],
+      "path": "/dia/B1.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eén voor één"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vind je iets als alles door elkaar staat?"
+        }
+      ],
+      "path": "/dia/B1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eén voor één"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vind je iets als alles door elkaar staat?"
+        }
+      ],
+      "path": "/dia/B1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "Lineair zoeken: van voor naar achter"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "Lineair zoeken: van voor naar achter"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Een algoritme hoeft niets te herhalen. Het algoritme van d heeft geen lus en voldoet aan alle drie de eisen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        }
+      ],
+      "path": "/les/B1.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Een algoritme hoeft niets te herhalen. Het algoritme van d heeft geen lus en voldoet aan alle drie de eisen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        }
+      ],
+      "path": "/les/B1.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        },
+        {
+          "before": "page-9-spot-7-before.png",
+          "after": "page-9-spot-7-after.png"
+        },
+        {
+          "before": "page-9-spot-8-before.png",
+          "after": "page-9-spot-8-after.png"
+        },
+        {
+          "before": "page-9-spot-9-before.png",
+          "after": "page-9-spot-9-after.png"
+        },
+        {
+          "before": "page-9-spot-10-before.png",
+          "after": "page-9-spot-10-after.png"
+        },
+        {
+          "before": "page-9-spot-11-before.png",
+          "after": "page-9-spot-11-after.png"
+        },
+        {
+          "before": "page-9-spot-12-before.png",
+          "after": "page-9-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "while en een spoortabel (D1.7)"
+        },
+        {
+          "kind": "added",
+          "text": "while en een spoortabel (D1.7, herhalen met while)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, kladpapier voor de stappenplannen (slide 5), briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per tweetal een vel kladpapier (slide 5)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Voer bij de kassa maar één stappenplan uit en sla op slide 14 klik 5 tot en met 7 over. Kort daarna het zelfstandig werken in tot 7 minuten. Sla controle 4 en 5 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Voer bij de kassa maar één stappenplan uit en klik op slide 14 klik 5 tot en met 7 snel door. Kort daarna het zelfstandig werken in tot 7 minuten. Sla controle 4 en 5 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 22 min Welke opdracht kan de robot van S.2 uitvoeren? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 22 min Welke opdracht kan de robot van S.2 (de startles over stappenplannen) uitvoeren? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik acht keer: voor 60 cent licht elke stap in alle drie de vormen tegelijk op. Laat de klas vóór elke klik de regel en de vorm aanwijzen. Een leerling legt uit waarom de ruit \"munten[i] ≤ bedrag?\" bij stap 3 en bij stap 4 oplicht."
+        },
+        {
+          "kind": "added",
+          "text": "Klik acht keer: voor 60 cent licht elke stap in alle drie de vormen tegelijk op. Laat de klas alleen bij klik 1, 4 en 8 de regel en de vorm aanwijzen en klik de rest door. Een leerling legt uit waarom de ruit \"munten[i] ≤ bedrag?\" bij stap 3 en bij stap 4 oplicht. Goed: het is de vraag; ja is stap 3, nee is stap 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Stap Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 \"De invoer is 140 cent. Ik neem de grootste munt, 2 euro.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 4 \"Nog 140. 2 euro is 200 cent: past niet. Ik neem de volgende munt, 1 euro.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 3 \"Nog 140. 1 euro past. Ik geef hem en trek hem af. Nog 40.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 4 \"Nog 40. Ik heb nog steeds 1 euro. Past niet. Volgende: 50 cent.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 4 \"Nog 40. 50 cent past niet. Volgende: 20 cent.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 3 \"Nog 40. 20 past. Geven. Nog 20.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 3 \"Nog 20. Ik houd 20 vast en pak niet meteen de volgende. Past. Nog 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 2 \"Moet er nog iets terug? Nee, dus ik stop. De uitvoer is 100, 20, 20.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 2, 3a, 3b, 4a en 4b, vwo opdracht 2, 3a, 3c en 4a tot en met 4c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 2, 3a, 4a en 4b, vwo opdracht 2, 3a, 3c, 4b en 4c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt 3d en daarna opdracht 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 verdieping Het aftrekalgoritme uitvoeren 3a en 3b 3a en 3c"
+        },
+        {
+          "kind": "removed",
+          "text": "4 vastzetting De Python-functie: regels bij stappen, uitvoer 4a en 4b; 4d huiswerk 4a tot en met 4c; 4d huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "3 verdieping Het aftrekalgoritme uitvoeren 3a; 3b huiswerk; 3d extra 3a en 3c; 3d extra"
+        },
+        {
+          "kind": "added",
+          "text": "4 vastzetting De Python-functie: regels bij stappen, uitvoer 4a en 4b; 4d huiswerk 4b en 4c; 4d huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo opdracht 4d en 5 (ongeveer 20 minuten), vwo opdracht 4d, 5 en 6 (ongeveer 35 minuten). Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 2a. Vraag bij opdracht 2: \"Kun je deze stap op twee manieren uitvoeren?\""
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo opdracht 3b, 4d en 5 (ongeveer 20 minuten), vwo opdracht 4d, 5 en 6 (ongeveer 35 minuten). Zonder computer thuis: loop 4d met de hand na en schrijf 6d op papier."
+        },
+        {
+          "kind": "added",
+          "text": "Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 2a. Vraag bij opdracht 2: \"Kun je deze stap op twee manieren uitvoeren?\""
+        },
+        {
+          "kind": "added",
+          "text": "Schrijft iemand bij 2d \"nee, er wordt niets herhaald\"? Vraag: \"Welke van de drie eisen ontbreekt?\" Geen: herhalen is geen eis. Bespreek 2d daarom altijd even klassikaal. Doe dat in de laatste minuut van het zelfstandig werken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 3d, daarna 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        }
+      ],
+      "path": "/les/B1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        },
+        {
+          "before": "page-10-spot-9-before.png",
+          "after": "page-10-spot-9-after.png"
+        },
+        {
+          "before": "page-10-spot-10-before.png",
+          "after": "page-10-spot-10-after.png"
+        },
+        {
+          "before": "page-10-spot-11-before.png",
+          "after": "page-10-spot-11-after.png"
+        },
+        {
+          "before": "page-10-spot-12-before.png",
+          "after": "page-10-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "while en een spoortabel (D1.7)"
+        },
+        {
+          "kind": "added",
+          "text": "while en een spoortabel (D1.7, herhalen met while)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, kladpapier voor de stappenplannen (slide 5), briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per tweetal een vel kladpapier (slide 5)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Voer bij de kassa maar één stappenplan uit en sla op slide 14 klik 5 tot en met 7 over. Kort daarna het zelfstandig werken in tot 7 minuten. Sla controle 4 en 5 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Voer bij de kassa maar één stappenplan uit en klik op slide 14 klik 5 tot en met 7 snel door. Kort daarna het zelfstandig werken in tot 7 minuten. Sla controle 4 en 5 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 22 min Welke opdracht kan de robot van S.2 uitvoeren? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 22 min Welke opdracht kan de robot van S.2 (de startles over stappenplannen) uitvoeren? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik acht keer: voor 60 cent licht elke stap in alle drie de vormen tegelijk op. Laat de klas vóór elke klik de regel en de vorm aanwijzen. Een leerling legt uit waarom de ruit \"munten[i] ≤ bedrag?\" bij stap 3 en bij stap 4 oplicht."
+        },
+        {
+          "kind": "added",
+          "text": "Klik acht keer: voor 60 cent licht elke stap in alle drie de vormen tegelijk op. Laat de klas alleen bij klik 1, 4 en 8 de regel en de vorm aanwijzen en klik de rest door. Een leerling legt uit waarom de ruit \"munten[i] ≤ bedrag?\" bij stap 3 en bij stap 4 oplicht. Goed: het is de vraag; ja is stap 3, nee is stap 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Stap Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 \"De invoer is 140 cent. Ik neem de grootste munt, 2 euro.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 4 \"Nog 140. 2 euro is 200 cent: past niet. Ik neem de volgende munt, 1 euro.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 3 \"Nog 140. 1 euro past. Ik geef hem en trek hem af. Nog 40.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 4 \"Nog 40. Ik heb nog steeds 1 euro. Past niet. Volgende: 50 cent.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 4 \"Nog 40. 50 cent past niet. Volgende: 20 cent.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 3 \"Nog 40. 20 past. Geven. Nog 20.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 3 \"Nog 20. Ik houd 20 vast en pak niet meteen de volgende. Past. Nog 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 2 \"Moet er nog iets terug? Nee, dus ik stop. De uitvoer is 100, 20, 20.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 2, 3a, 3b, 4a en 4b, vwo opdracht 2, 3a, 3c en 4a tot en met 4c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 2, 3a, 4a en 4b, vwo opdracht 2, 3a, 3c, 4b en 4c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt 3d en daarna opdracht 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 verdieping Het aftrekalgoritme uitvoeren 3a en 3b 3a en 3c"
+        },
+        {
+          "kind": "removed",
+          "text": "4 vastzetting De Python-functie: regels bij stappen, uitvoer 4a en 4b; 4d huiswerk 4a tot en met 4c; 4d huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "3 verdieping Het aftrekalgoritme uitvoeren 3a; 3b huiswerk; 3d extra 3a en 3c; 3d extra"
+        },
+        {
+          "kind": "added",
+          "text": "4 vastzetting De Python-functie: regels bij stappen, uitvoer 4a en 4b; 4d huiswerk 4b en 4c; 4d huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo opdracht 4d en 5 (ongeveer 20 minuten), vwo opdracht 4d, 5 en 6 (ongeveer 35 minuten). Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 2a. Vraag bij opdracht 2: \"Kun je deze stap op twee manieren uitvoeren?\""
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo opdracht 3b, 4d en 5 (ongeveer 20 minuten), vwo opdracht 4d, 5 en 6 (ongeveer 35 minuten). Zonder computer thuis: loop 4d met de hand na en schrijf 6d op papier."
+        },
+        {
+          "kind": "added",
+          "text": "Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 2a. Vraag bij opdracht 2: \"Kun je deze stap op twee manieren uitvoeren?\""
+        },
+        {
+          "kind": "added",
+          "text": "Schrijft iemand bij 2d \"nee, er wordt niets herhaald\"? Vraag: \"Welke van de drie eisen ontbreekt?\" Geen: herhalen is geen eis. Bespreek 2d daarom altijd even klassikaal. Doe dat in de laatste minuut van het zelfstandig werken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 3d, daarna 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        }
+      ],
+      "path": "/les/B1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        },
+        {
+          "before": "page-11-spot-8-before.png",
+          "after": "page-11-spot-8-after.png"
+        },
+        {
+          "before": "page-11-spot-9-before.png",
+          "after": "page-11-spot-9-after.png"
+        },
+        {
+          "before": "page-11-spot-10-before.png",
+          "after": "page-11-spot-10-after.png"
+        },
+        {
+          "before": "page-11-spot-11-before.png",
+          "after": "page-11-spot-11-after.png"
+        },
+        {
+          "before": "page-11-spot-12-before.png",
+          "after": "page-11-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je schrijft stappen zo op dat een computer ze kan uitvoeren, en controleert ze."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voer het wisselgeld-algoritme uit voor 190 cent. Vul een regel in voor elke munt die je bekijkt. Regel 1 en 2 vul je samen met de klas in."
+        },
+        {
+          "kind": "added",
+          "text": "Voer het wisselgeld-algoritme uit voor 190 cent. Vul een regel in voor elke munt die je bekijkt. Schrijf bij \"past hij?\" ja of nee. Regel 1 en 2 vul je samen met de klas in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. Is het stappenplan geen algoritme, schrijf dan op welke eis ontbreekt en bij welke invoer het misgaat."
+        },
+        {
+          "kind": "added",
+          "text": "Vul de tabel onder d in met ja of nee. Schrijf bij nee ook de eis die ontbreekt en een invoer waarbij het misgaat. Is een stap niet precies? Schrijf dan in de laatste kolom welk woord je op meer manieren kunt uitvoeren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de spoortabel in voor a = 12 en b = 18. Eén ronde is één keer stap 2."
+        },
+        {
+          "kind": "added",
+          "text": "Vul de spoortabel in voor a = 12 en b = 18. Eén ronde is één keer stap 2. Je hebt misschien niet alle rijen nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(havo) Maak zelf een spoortabel voor a = 21 en b = 15. Wat is de uitvoer?"
+        },
+        {
+          "kind": "added",
+          "text": "(havo) Vul de spoortabel in voor a = 21 en b = 15."
+        },
+        {
+          "kind": "added",
+          "text": "ronde a b"
+        },
+        {
+          "kind": "added",
+          "text": "start 21 15"
+        },
+        {
+          "kind": "added",
+          "text": "Uitvoer: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Wat gebeurt er bij wisselgeld(3)? Is 3 een gewoon geval, een randgeval of ongeldige invoer?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Typ de functie over op de computer en controleer je antwoord bij b. Wat geeft de functie bij 0 en bij 5?"
+        },
+        {
+          "kind": "added",
+          "text": "Eerste regel: .................... Tweede regel: ...................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Leg uit wat er bij wisselgeld(3) gebeurt. Schrijf erbij of 3 een gewoon geval, een randgeval of ongeldige invoer is. Een randgeval is invoer die nog net mag. Ongeldige invoer mag niet."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Typ de functie over op de computer en controleer je antwoord bij b. Schrijf op wat de functie geeft bij 0 en bij 5. Geen computer? Loop de regels met de hand na."
+        },
+        {
+          "kind": "added",
+          "text": "Bij 0: .................... Bij 5: ...................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het algoritme van opdracht 3 als pseudocode."
+        },
+        {
+          "kind": "added",
+          "text": "Ruit: .................... Rechthoek: ...................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het algoritme van opdracht 3 als pseudocode, op een los papier. Tip: stap 2 heeft twee gevallen. Is a het grootst, of b?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Kan het met minder munten? Hoe?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Zoek een manier om 6 cent met minder munten te geven."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het algoritme van opdracht 3 als Python-functie aftrekken(a, b) die de uitvoer teruggeeft. Test hem met 12 en 18, en met twee getallen die al gelijk zijn."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het algoritme van opdracht 3 als Python-functie aftrekken(a, b) die de uitvoer teruggeeft. Test hem met 12 en 18, en met twee getallen die al gelijk zijn. Geen computer? Schrijf de functie op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat is de uitvoer?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat de uitvoer is."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk naar de eerste twee kolommen: hoeveel moet er nog terug, en is de munt groter?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Regel 1: 200 is groter dan 190, dus hij past niet. Op regel 2 pak je de volgende munt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Loop de drie eisen langs: precies, elke invoer, stopt altijd."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Probeer bij a een paar lijsten uit. Klopt de uitvoer elke keer?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Schrijf bij b de getallen op die je telt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Welk getal is nu het grootst? Alleen dat getal verandert."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Ronde 1 bij a: 18 is groter, dus b wordt 18 - 12."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Kijk bij d door welke getallen je 24 en 9 allebei kunt delen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Zoek per stap het woord while, if of else."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Houd bij b bij wat er nog terug moet. Begin met de munt van 200."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 3. Bij c: tel hoe vaak i omhoog gaat en kijk hoe lang de lijst is."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Vergelijk de pseudocode met het stappenplan bovenaan, regel voor regel."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Het eerste gat is de vraag van stap 2: wanneer ga je door?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 3. Bij c begin je met invoer: a, b. Daarna komt ZOLANG."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Volg bij a gewoon de regels: past 4 in 6?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij b: schrijf op welke andere manieren je met deze munten 6 cent maakt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 3. Lees bij c het doel: wat moet er zo klein mogelijk zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Wat weet de app van wat jij eerder deed?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Zoek bij c: wat kun jij niet zien van de app?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        }
+      ],
+      "path": "/les/B1.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        },
+        {
+          "before": "page-12-spot-8-before.png",
+          "after": "page-12-spot-8-after.png"
+        },
+        {
+          "before": "page-12-spot-9-before.png",
+          "after": "page-12-spot-9-after.png"
+        },
+        {
+          "before": "page-12-spot-10-before.png",
+          "after": "page-12-spot-10-after.png"
+        },
+        {
+          "before": "page-12-spot-11-before.png",
+          "after": "page-12-spot-11-after.png"
+        },
+        {
+          "before": "page-12-spot-12-before.png",
+          "after": "page-12-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je schrijft stappen zo op dat een computer ze kan uitvoeren, en controleert ze."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voer het wisselgeld-algoritme uit voor 190 cent. Vul een regel in voor elke munt die je bekijkt. Regel 1 en 2 vul je samen met de klas in."
+        },
+        {
+          "kind": "added",
+          "text": "Voer het wisselgeld-algoritme uit voor 190 cent. Vul een regel in voor elke munt die je bekijkt. Schrijf bij \"past hij?\" ja of nee. Regel 1 en 2 vul je samen met de klas in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. Is het stappenplan geen algoritme, schrijf dan op welke eis ontbreekt en bij welke invoer het misgaat."
+        },
+        {
+          "kind": "added",
+          "text": "Vul de tabel onder d in met ja of nee. Schrijf bij nee ook de eis die ontbreekt en een invoer waarbij het misgaat. Is een stap niet precies? Schrijf dan in de laatste kolom welk woord je op meer manieren kunt uitvoeren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de spoortabel in voor a = 12 en b = 18. Eén ronde is één keer stap 2."
+        },
+        {
+          "kind": "added",
+          "text": "Vul de spoortabel in voor a = 12 en b = 18. Eén ronde is één keer stap 2. Je hebt misschien niet alle rijen nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(havo) Maak zelf een spoortabel voor a = 21 en b = 15. Wat is de uitvoer?"
+        },
+        {
+          "kind": "added",
+          "text": "(havo) Vul de spoortabel in voor a = 21 en b = 15."
+        },
+        {
+          "kind": "added",
+          "text": "ronde a b"
+        },
+        {
+          "kind": "added",
+          "text": "start 21 15"
+        },
+        {
+          "kind": "added",
+          "text": "Uitvoer: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Wat gebeurt er bij wisselgeld(3)? Is 3 een gewoon geval, een randgeval of ongeldige invoer?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Typ de functie over op de computer en controleer je antwoord bij b. Wat geeft de functie bij 0 en bij 5?"
+        },
+        {
+          "kind": "added",
+          "text": "Eerste regel: .................... Tweede regel: ...................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Leg uit wat er bij wisselgeld(3) gebeurt. Schrijf erbij of 3 een gewoon geval, een randgeval of ongeldige invoer is. Een randgeval is invoer die nog net mag. Ongeldige invoer mag niet."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Typ de functie over op de computer en controleer je antwoord bij b. Schrijf op wat de functie geeft bij 0 en bij 5. Geen computer? Loop de regels met de hand na."
+        },
+        {
+          "kind": "added",
+          "text": "Bij 0: .................... Bij 5: ...................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het algoritme van opdracht 3 als pseudocode."
+        },
+        {
+          "kind": "added",
+          "text": "Ruit: .................... Rechthoek: ...................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het algoritme van opdracht 3 als pseudocode, op een los papier. Tip: stap 2 heeft twee gevallen. Is a het grootst, of b?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Kan het met minder munten? Hoe?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Zoek een manier om 6 cent met minder munten te geven."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het algoritme van opdracht 3 als Python-functie aftrekken(a, b) die de uitvoer teruggeeft. Test hem met 12 en 18, en met twee getallen die al gelijk zijn."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het algoritme van opdracht 3 als Python-functie aftrekken(a, b) die de uitvoer teruggeeft. Test hem met 12 en 18, en met twee getallen die al gelijk zijn. Geen computer? Schrijf de functie op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat is de uitvoer?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat de uitvoer is."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk naar de eerste twee kolommen: hoeveel moet er nog terug, en is de munt groter?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Regel 1: 200 is groter dan 190, dus hij past niet. Op regel 2 pak je de volgende munt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Loop de drie eisen langs: precies, elke invoer, stopt altijd."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Probeer bij a een paar lijsten uit. Klopt de uitvoer elke keer?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Schrijf bij b de getallen op die je telt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Welk getal is nu het grootst? Alleen dat getal verandert."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Ronde 1 bij a: 18 is groter, dus b wordt 18 - 12."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Kijk bij d door welke getallen je 24 en 9 allebei kunt delen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Zoek per stap het woord while, if of else."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Houd bij b bij wat er nog terug moet. Begin met de munt van 200."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 3. Bij c: tel hoe vaak i omhoog gaat en kijk hoe lang de lijst is."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Vergelijk de pseudocode met het stappenplan bovenaan, regel voor regel."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Het eerste gat is de vraag van stap 2: wanneer ga je door?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 3. Bij c begin je met invoer: a, b. Daarna komt ZOLANG."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Volg bij a gewoon de regels: past 4 in 6?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij b: schrijf op welke andere manieren je met deze munten 6 cent maakt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 3. Lees bij c het doel: wat moet er zo klein mogelijk zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Wat weet de app van wat jij eerder deed?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Zoek bij c: wat kun jij niet zien van de app?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        }
+      ],
+      "path": "/les/B1.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B1.2: Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B1.2: Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T2)"
+        },
+        {
+          "kind": "removed",
+          "text": "def zoek_leerling(leerlingen, naam):"
+        },
+        {
+          "kind": "removed",
+          "text": "for i in range(len(leerlingen)):"
+        },
+        {
+          "kind": "removed",
+          "text": "if leerlingen[i][\"naam\"] == naam:"
+        },
+        {
+          "kind": "removed",
+          "text": "return i"
+        },
+        {
+          "kind": "removed",
+          "text": "return -1"
+        },
+        {
+          "kind": "removed",
+          "text": "zoek_leerling(leerlingen, \"Daan\") geeft 2 en zoek_leerling(leerlingen, \"Yara\") geeft -1."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2)"
+        },
+        {
+          "kind": "removed",
+          "text": "plek = zoek_leerling(leerlingen, \"Noor\")"
+        },
+        {
+          "kind": "removed",
+          "text": "print(leerlingen[plek][\"cijfer\"])"
+        },
+        {
+          "kind": "removed",
+          "text": "Uitvoer: 5.0. Let op: met een naam die er niet in zit, geeft leerlingen[-1] geen fout maar de laatste leerling. Wie dat ziet, verdient een compliment. Controleer dus eerst of de plek niet -1 is."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) 31 staat op plek 0 (1 vergelijking), 19 op plek 1 (2) en 50 op plek 2 (3). Samen 20 × 1 + 10 × 2 + 70 × 3 = 250."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) [50, 31, 19]: wat je het vaakst zoekt, staat vooraan. Samen 70 × 1 + 20 × 2 + 10 × 3 = 140."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Ja. Voor één zoekactie naar 19 is [50, 31, 19] slechter: 3 vergelijkingen in plaats van 2. En gaat de app vooral 19 zoeken, dan is de hele volgorde slechter. De beste volgorde hangt af van wat je zoekt. Het ergste geval blijft 3."
+        }
+      ],
+      "path": "/les/B1.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B1.2: Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B1.2: Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T2)"
+        },
+        {
+          "kind": "removed",
+          "text": "def zoek_leerling(leerlingen, naam):"
+        },
+        {
+          "kind": "removed",
+          "text": "for i in range(len(leerlingen)):"
+        },
+        {
+          "kind": "removed",
+          "text": "if leerlingen[i][\"naam\"] == naam:"
+        },
+        {
+          "kind": "removed",
+          "text": "return i"
+        },
+        {
+          "kind": "removed",
+          "text": "return -1"
+        },
+        {
+          "kind": "removed",
+          "text": "zoek_leerling(leerlingen, \"Daan\") geeft 2 en zoek_leerling(leerlingen, \"Yara\") geeft -1."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2)"
+        },
+        {
+          "kind": "removed",
+          "text": "plek = zoek_leerling(leerlingen, \"Noor\")"
+        },
+        {
+          "kind": "removed",
+          "text": "print(leerlingen[plek][\"cijfer\"])"
+        },
+        {
+          "kind": "removed",
+          "text": "Uitvoer: 5.0. Let op: met een naam die er niet in zit, geeft leerlingen[-1] geen fout maar de laatste leerling. Wie dat ziet, verdient een compliment. Controleer dus eerst of de plek niet -1 is."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) 31 staat op plek 0 (1 vergelijking), 19 op plek 1 (2) en 50 op plek 2 (3). Samen 20 × 1 + 10 × 2 + 70 × 3 = 250."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) [50, 31, 19]: wat je het vaakst zoekt, staat vooraan. Samen 70 × 1 + 20 × 2 + 10 × 3 = 140."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Ja. Voor één zoekactie naar 19 is [50, 31, 19] slechter: 3 vergelijkingen in plaats van 2. En gaat de app vooral 19 zoeken, dan is de hele volgorde slechter. De beste volgorde hangt af van wat je zoekt. Het ergste geval blijft 3."
+        }
+      ],
+      "path": "/les/B1.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.3 Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "dat return de functie beëindigt (vwo in D1.11, opdracht 4; een return midden in een lus zag alleen wie D1.17 opdracht 7 maakte, dus voor de meeste havo-leerlingen is dat nieuw in deze les)"
+        },
+        {
+          "kind": "added",
+          "text": "dat return de functie beëindigt (D2.1, vwo al in D1.11, opdracht 4; een return midden in een lus is voor de meesten nieuw)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Ronde 3: \"Zoek 8, nu van voor naar achter.\" Klik op Van voor naar achter: vier kaarten."
+        },
+        {
+          "kind": "added",
+          "text": "Ronde 3: \"Zoek 8, nu van voor naar achter.\" Klik eerst op Ronde 3 en dan op Van voor naar achter: vier kaarten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Regel Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Welke plek is aan de beurt? Alle plekken, van 0 tot en met len - 1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Is het mijn doel? Eén vergelijking.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Gevonden. return stopt de functie meteen, ook midden in de lus.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Deze regel staat ná de lus. Hier kom je alleen zonder vondst. -1 is nooit een echte plek.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Plek 0. Daar staat 27. Is het 36? Nee. Eén vergelijking.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Plek 1: 8. Nee. Ik ga niet springen: de rij staat door elkaar, dus 8 zegt niets over de rest.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 tot 6 \"Plek 2: 41, nee. Plek 3: 15, nee. Plek 4: 63, nee. Plek 5: 4, nee.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Plek 6: 36. Gevonden, ik stop. Zeven vergelijkingen: de plek plus één.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"lijst krijgt de rij, doel krijgt 9.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Is lijst[0] gelijk aan 9? 12 is niet 9. Geen return.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 \"Nog een plek? range(3) is op. De lus is klaar.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 \"Nu pas regel 5: return -1. Drie vergelijkingen, en 9 zit er niet in.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan op de slide."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 2 en dan 3a en 3b, vwo opdracht 2d, 2e, 3a, 3b en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 2 en dan 3a en 3b, vwo opdracht 2d, 2e, 3a, 3b en 4a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 synthese Alle plekken van het doel teruggeven extra in de les"
+        },
+        {
+          "kind": "added",
+          "text": "4 synthese Alle plekken van het doel teruggeven extra 4a in de les; 4b huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 verdieping Een leerling zoeken op naam extra extra"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo opdracht 3c (ongeveer 15 minuten), vwo opdracht 3c en 5 (ongeveer 25 minuten). Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1b. Let op twee fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 return in de lus. Vraag dan: \"Wanneer stopt de functie?\""
+        },
+        {
+          "kind": "added",
+          "text": "6 verdieping De beste volgorde als je vaak zoekt extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo opdracht 3c (ongeveer 15 minuten), vwo opdracht 3c, 4b en 5 (ongeveer 25 minuten). Zonder computer thuis: vul bij 3c alleen de kolom \"verwacht\" in."
+        },
+        {
+          "kind": "added",
+          "text": "Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1b. Let op twee fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 return in de lus. Vraag dan: \"Wanneer stopt de functie?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: slaat het tellen in een kleine lijst over en schrijft op papier een functie die alle plekken teruggeeft (opdracht 4). Thuis: het gemiddelde geval, (n + 1) / 2, en waarom geen algoritme in een rij door elkaar minder dan n kan garanderen (opdracht 5)."
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6, zoeken in een lijst van dictionaries (D1.17)."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: slaat het tellen in een kleine lijst over en schrijft op papier een functie die alle plekken teruggeeft (opdracht 4a). Thuis: opdracht 4b, het gemiddelde geval, (n + 1) / 2, en waarom geen algoritme in een rij door elkaar minder dan n kan garanderen (opdracht 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 6, de beste volgorde als sommige getallen vaker gezocht worden."
+        }
+      ],
+      "path": "/les/B1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.3 Binair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "dat return de functie beëindigt (vwo in D1.11, opdracht 4; een return midden in een lus zag alleen wie D1.17 opdracht 7 maakte, dus voor de meeste havo-leerlingen is dat nieuw in deze les)"
+        },
+        {
+          "kind": "added",
+          "text": "dat return de functie beëindigt (D2.1, vwo al in D1.11, opdracht 4; een return midden in een lus is voor de meesten nieuw)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Ronde 3: \"Zoek 8, nu van voor naar achter.\" Klik op Van voor naar achter: vier kaarten."
+        },
+        {
+          "kind": "added",
+          "text": "Ronde 3: \"Zoek 8, nu van voor naar achter.\" Klik eerst op Ronde 3 en dan op Van voor naar achter: vier kaarten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Regel Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Welke plek is aan de beurt? Alle plekken, van 0 tot en met len - 1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Is het mijn doel? Eén vergelijking.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Gevonden. return stopt de functie meteen, ook midden in de lus.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Deze regel staat ná de lus. Hier kom je alleen zonder vondst. -1 is nooit een echte plek.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Plek 0. Daar staat 27. Is het 36? Nee. Eén vergelijking.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Plek 1: 8. Nee. Ik ga niet springen: de rij staat door elkaar, dus 8 zegt niets over de rest.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 tot 6 \"Plek 2: 41, nee. Plek 3: 15, nee. Plek 4: 63, nee. Plek 5: 4, nee.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Plek 6: 36. Gevonden, ik stop. Zeven vergelijkingen: de plek plus één.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"lijst krijgt de rij, doel krijgt 9.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Is lijst[0] gelijk aan 9? 12 is niet 9. Geen return.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 \"Nog een plek? range(3) is op. De lus is klaar.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 \"Nu pas regel 5: return -1. Drie vergelijkingen, en 9 zit er niet in.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan op de slide."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 2 en dan 3a en 3b, vwo opdracht 2d, 2e, 3a, 3b en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 2 en dan 3a en 3b, vwo opdracht 2d, 2e, 3a, 3b en 4a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 synthese Alle plekken van het doel teruggeven extra in de les"
+        },
+        {
+          "kind": "added",
+          "text": "4 synthese Alle plekken van het doel teruggeven extra 4a in de les; 4b huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 verdieping Een leerling zoeken op naam extra extra"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo opdracht 3c (ongeveer 15 minuten), vwo opdracht 3c en 5 (ongeveer 25 minuten). Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1b. Let op twee fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 return in de lus. Vraag dan: \"Wanneer stopt de functie?\""
+        },
+        {
+          "kind": "added",
+          "text": "6 verdieping De beste volgorde als je vaak zoekt extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo opdracht 3c (ongeveer 15 minuten), vwo opdracht 3c, 4b en 5 (ongeveer 25 minuten). Zonder computer thuis: vul bij 3c alleen de kolom \"verwacht\" in."
+        },
+        {
+          "kind": "added",
+          "text": "Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1b. Let op twee fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 return in de lus. Vraag dan: \"Wanneer stopt de functie?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: slaat het tellen in een kleine lijst over en schrijft op papier een functie die alle plekken teruggeeft (opdracht 4). Thuis: het gemiddelde geval, (n + 1) / 2, en waarom geen algoritme in een rij door elkaar minder dan n kan garanderen (opdracht 5)."
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6, zoeken in een lijst van dictionaries (D1.17)."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: slaat het tellen in een kleine lijst over en schrijft op papier een functie die alle plekken teruggeeft (opdracht 4a). Thuis: opdracht 4b, het gemiddelde geval, (n + 1) / 2, en waarom geen algoritme in een rij door elkaar minder dan n kan garanderen (opdracht 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 6, de beste volgorde als sommige getallen vaker gezocht worden."
+        }
+      ],
+      "path": "/les/B1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad B1.2: Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad B1.2: Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je zoekt een getal in een rij die door elkaar staat, en telt het werk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Laat de regels die je niet nodig hebt leeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Doel: .......... Vergelijkingen: .........."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Erbij: ...................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Uitvoer: ........ , ........ , ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de lege aanroepen en de kolom \"verwacht\" in. Typ daarna de functie en de lijst getallen over op de computer, voer de aanroepen uit en vul de kolom \"gekregen\" in."
+        },
+        {
+          "kind": "added",
+          "text": "Uitvoer: ........ , ........ Waarom: ........................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Vul de lege aanroepen en de kolom \"verwacht\" in. Typ daarna de functie en de lijst getallen over op de computer, voer de aanroepen uit en vul de kolom \"gekregen\" in. Geen computer? Vul alleen \"verwacht\" in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Pas lineair_zoeken op papier aan tot een functie alle_plekken(lijst, doel) die een lijst teruggeeft met alle plekken waar het doel staat. Zit het doel er niet in, dan geeft de functie een lege lijst."
+        },
+        {
+          "kind": "added",
+          "text": "Verander lineair_zoeken op een los papier in een functie alle_plekken(lijst, doel) die een lijst teruggeeft met alle plekken waar het doel staat. Zit het doel er niet in, dan geeft de functie een lege lijst."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Bij 10: .......... Bij n: .........."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 6: een leerling zoeken (extra)"
+        },
+        {
+          "kind": "removed",
+          "text": "leerlingen = ["
+        },
+        {
+          "kind": "removed",
+          "text": "{\"naam\": \"Sam\", \"cijfer\": 7.5},"
+        },
+        {
+          "kind": "removed",
+          "text": "{\"naam\": \"Noor\", \"cijfer\": 5.0},"
+        },
+        {
+          "kind": "removed",
+          "text": "{\"naam\": \"Daan\", \"cijfer\": 8.0},"
+        },
+        {
+          "kind": "removed",
+          "text": "]"
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf een functie zoek_leerling(leerlingen, naam) die de plek van de leerling met die naam teruggeeft, of -1."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Print met je functie het cijfer van Noor."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: welke volgorde is het slimst? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Een app zoekt 100 keer in de lijst [31, 19, 50], met lineair zoeken. Hij zoekt 70 keer 50, 20 keer 31 en 10 keer 19."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Bereken hoeveel vergelijkingen die 100 zoekacties samen kosten."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Zet de drie getallen in de volgorde met het minste werk. Reken het na."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een geval waarin jouw volgorde juist slechter is dan [31, 19, 50]? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Waar begin je: bij welke plek?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Na plek 0 kijk je op plek 1. Daar staat 8."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Kijk in de tabel op welke plek het doel staat."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij 90 is de plek 4. Tel de plekken 0 tot en met 4."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij d en e: hoeveel elementen bekijk je als het doel er niet in zit?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Stopt de functie bij de eerste 8 of bij de laatste?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Vergelijk bij b de twee namen letter voor letter."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij c is de eerste plek plek 0. Welk getal staat daar?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Wat doet return in de lus? Je wilt juist doorgaan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Begin met een lege lijst plekken = [] vóór de lus."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Tel bij a de vergelijkingen op voor elke plek. Deel dan door 10."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Stel dat haar algoritme plek 3 nooit bekijkt. Waar leg jij het doel dan neer?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 3. Bij c: wat weet je als je een getal ziet dat groter is dan het doel?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Hoeveel vergelijkingen kost het om 31 te vinden?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. 31 kost 1 vergelijking, en dat gebeurt 20 keer."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 3. Bij c: verander wat de app het vaakst zoekt."
+        }
+      ],
+      "path": "/les/B1.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad B1.2: Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad B1.2: Lineair zoeken: van voor naar achter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je zoekt een getal in een rij die door elkaar staat, en telt het werk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Laat de regels die je niet nodig hebt leeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Doel: .......... Vergelijkingen: .........."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Erbij: ...................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Uitvoer: ........ , ........ , ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de lege aanroepen en de kolom \"verwacht\" in. Typ daarna de functie en de lijst getallen over op de computer, voer de aanroepen uit en vul de kolom \"gekregen\" in."
+        },
+        {
+          "kind": "added",
+          "text": "Uitvoer: ........ , ........ Waarom: ........................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Vul de lege aanroepen en de kolom \"verwacht\" in. Typ daarna de functie en de lijst getallen over op de computer, voer de aanroepen uit en vul de kolom \"gekregen\" in. Geen computer? Vul alleen \"verwacht\" in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Pas lineair_zoeken op papier aan tot een functie alle_plekken(lijst, doel) die een lijst teruggeeft met alle plekken waar het doel staat. Zit het doel er niet in, dan geeft de functie een lege lijst."
+        },
+        {
+          "kind": "added",
+          "text": "Verander lineair_zoeken op een los papier in een functie alle_plekken(lijst, doel) die een lijst teruggeeft met alle plekken waar het doel staat. Zit het doel er niet in, dan geeft de functie een lege lijst."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Bij 10: .......... Bij n: .........."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 6: een leerling zoeken (extra)"
+        },
+        {
+          "kind": "removed",
+          "text": "leerlingen = ["
+        },
+        {
+          "kind": "removed",
+          "text": "{\"naam\": \"Sam\", \"cijfer\": 7.5},"
+        },
+        {
+          "kind": "removed",
+          "text": "{\"naam\": \"Noor\", \"cijfer\": 5.0},"
+        },
+        {
+          "kind": "removed",
+          "text": "{\"naam\": \"Daan\", \"cijfer\": 8.0},"
+        },
+        {
+          "kind": "removed",
+          "text": "]"
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf een functie zoek_leerling(leerlingen, naam) die de plek van de leerling met die naam teruggeeft, of -1."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Print met je functie het cijfer van Noor."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: welke volgorde is het slimst? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Een app zoekt 100 keer in de lijst [31, 19, 50], met lineair zoeken. Hij zoekt 70 keer 50, 20 keer 31 en 10 keer 19."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Bereken hoeveel vergelijkingen die 100 zoekacties samen kosten."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Zet de drie getallen in de volgorde met het minste werk. Reken het na."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een geval waarin jouw volgorde juist slechter is dan [31, 19, 50]? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Waar begin je: bij welke plek?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Na plek 0 kijk je op plek 1. Daar staat 8."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Kijk in de tabel op welke plek het doel staat."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij 90 is de plek 4. Tel de plekken 0 tot en met 4."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij d en e: hoeveel elementen bekijk je als het doel er niet in zit?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Stopt de functie bij de eerste 8 of bij de laatste?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Vergelijk bij b de twee namen letter voor letter."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij c is de eerste plek plek 0. Welk getal staat daar?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Wat doet return in de lus? Je wilt juist doorgaan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Begin met een lege lijst plekken = [] vóór de lus."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Tel bij a de vergelijkingen op voor elke plek. Deel dan door 10."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Stel dat haar algoritme plek 3 nooit bekijkt. Waar leg jij het doel dan neer?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 3. Bij c: wat weet je als je een getal ziet dat groter is dan het doel?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Hoeveel vergelijkingen kost het om 31 te vinden?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. 31 kost 1 vergelijking, en dat gebeurt 20 keer."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 3. Bij c: verander wat de app het vaakst zoekt."
+        }
+      ],
+      "path": "/les/B1.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        }
+      ],
+      "path": "/les/B1.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.2 Lineair zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "B1.2 Lineair zoeken: van voor naar achter"
+        }
+      ],
+      "path": "/les/B1.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
