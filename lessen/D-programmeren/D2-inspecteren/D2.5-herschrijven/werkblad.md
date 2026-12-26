@@ -2,12 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo herschrijf je.** Herschrijven is de code veranderen zonder dat het gedrag verandert. De tests blijven hetzelfde.
->
-> 1. **Het vangnet.** Je tests. Bewaar een kopie en voer alle tests uit. Is alles wat je gaat aanraken getest, ook bij de rand? Zo niet, schrijf eerst een test erbij.
-> 2. **Eén kleine stap.** Bijvoorbeeld een nieuwe functie met eigen tests, of één plek die de nieuwe functie gaat aanroepen.
-> 3. **Alle tests.** Slagen ze allemaal, zet dan de volgende stap. Gaat er een mis, draai je laatste stap terug (Ctrl+Z) en doe hem opnieuw. Geen enkele test roept `bon` aan: verander je iets in `bon`, vergelijk dan ook de bon met die van het begin.
-> 4. **Wat een test verwacht, verander je niet.** Krijgt een functie een andere naam, dan verander je in de test alleen die naam. Moet een verwachte uitkomst veranderen, dan is het geen herschrijven maar een wens.
+**Dit leer je.** Je maakt je code beter zonder dat het programma iets anders gaat doen.
 
 ## Het programma van Daan
 
@@ -101,6 +96,13 @@ Het zwembad verandert de regel: kinderen tot 13 jaar betalen 4 euro.
 
 ## Opdracht 1: schrijf samen de functie is_senior
 
+> **Zo herschrijf je.** Herschrijven is de code veranderen zonder dat het gedrag verandert. De tests blijven hetzelfde.
+>
+> 1. **Het vangnet.** Je tests. Bewaar een kopie en voer alle tests uit. Is alles wat je gaat aanraken getest, ook bij de rand? Zo niet, schrijf eerst een test erbij.
+> 2. **Eén kleine stap.** Bijvoorbeeld een nieuwe functie met eigen tests, of één plek die de nieuwe functie gaat aanroepen.
+> 3. **Alle tests.** Slagen ze allemaal, zet dan de volgende stap. Gaat er een mis, draai je laatste stap terug (Ctrl+Z) en doe hem opnieuw. Geen enkele test roept `bon` aan: verander je iets in `bon`, vergelijk dan ook de bon met die van het begin.
+> 4. **Wat een test verwacht, verander je niet.** Krijgt een functie een andere naam, dan verander je in de test alleen die naam. Moet een verwachte uitkomst veranderen, dan is het geen herschrijven maar een wens.
+
 De vraag "is dit een senior?" staat twee keer in het programma: op regel 7 en op regel 37.
 
 **a.** Schrijf de functie `is_senior(leeftijd)`. Erin een leeftijd, eruit `True` of `False`.
@@ -159,7 +161,7 @@ twaalf = [{"naam": "Ben", "leeftijd": 12, "pas": False}]
 assert tk(twaalf) == 0
 ```
 
-**b.** Stap 2 tot en met 5: maak de functie `is_kind(leeftijd)` met twee tests. Laat daarna regel 5, 26 en 35 de functie aanroepen, één regel per stap.
+**b.** Stap 2 tot en met 5: maak de functie `is_kind(leeftijd)` met twee tests. Laat daarna regel 5, 26 en 35 de functie aanroepen, één regel per stap. De nummers zijn die van het werkblad.
 
 **c.** Stap 6 tot en met 8: doe hetzelfde met `is_senior`, zoals in opdracht 1.
 
@@ -187,7 +189,7 @@ Je werkt verder in je kopie. Na elke stap: alle tests.
 
 **d.** (vwo) Maak de constanten voor de kindergrens, de seniorengrens en de grote groep. Eén constante per stap.
 
-**e.** (vwo) Loop de vijf vragen voor leesbare code na (werkblad D1.20: namen, constanten, commentaar, opbouw, zelfde uitvoer). Welke vraag is nog niet in orde?
+**e.** (vwo) Controleer vijf dingen: namen, constanten, commentaar, opbouw en dezelfde uitvoer. Wat is nog niet in orde?
 
 ............................................................................................
 
@@ -229,3 +231,18 @@ Neem je herschreven programma. Bouw nu de wens van het begin: kinderen tot 13 ja
 
 Open je programma van het practicum. Zoek een stuk code dat op twee of meer plekken staat, en herschrijf het in stappen, met tests ervoor en erna. Houd een logboek bij zoals bij opdracht 2. Volgende les beoordeelt een ander tweetal je programma.
 
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar regel 7. Welke vergelijking staat daar?
+- **Opdracht 1, hint 2.** Bij a: de regel in je functie begint met `return leeftijd`.
+- **Opdracht 1, hint 3.** Bij c: op regel 37 zit de leeftijd in `persoon`. Geef alleen de leeftijd mee.
+- **Opdracht 2, hint 1.** Begin met één regel: regel 5. Voer daarna alle tests uit.
+- **Opdracht 2, hint 2.** Krijg je een `TypeError`? Kijk wat je aan `is_kind` meegeeft.
+- **Opdracht 3, hint 1.** Zoek met Ctrl+F naar `tk(`.
+- **Opdracht 3, hint 2.** Bij c: wat telt de 12 op regel 32, jaren of mensen?
+- **Opdracht 4, hint 1.** Wat gaat er in de nieuwe functie: een leeftijd of een hele persoon?
+- **Opdracht 4, hint 2.** De functie heeft één regel onder `def`. Die begint met `return prijs(`.
+- **Opdracht 5, hint 1.** Waar staat de kindergrens nu nog? Zoek je functie `is_kind`.
+- **Opdracht 6, hint 1.** Zoek in je programma twee stukken die bijna hetzelfde zijn.

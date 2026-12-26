@@ -56,7 +56,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 7 minuten, en 
 - C: noemt één van de vijf vragen in plaats van de controle bij elke stap.
 - D (sneller): denkt aan de computer; opknappen is voor de lezer.
 
-Vraag daarna: "Hoe controleerde je dat in D1.20? En sinds D2.3?" Met het oog; nu met asserts. Schrijf op het bord `def is_groot(x):` met `return x > 10` en vraag: "Wat geeft `is_groot(12)`? En `is_groot(10)`?" `True` en `False`. Wie "niets" zegt, denkt dat een vergelijking alleen in een `if` iets doet; loop de functie dan eerst samen na.
+Vraag daarna: "Hoe controleerde je dat bij leesbare code (D1.20)? En sinds de les over testen (D2.3)?" Met het oog; nu met asserts. Schrijf op het bord `def is_groot(x):` met `return x > 10` en vraag: "Wat geeft `is_groot(12)`? En `is_groot(10)`?" `True` en `False`. Wie "niets" zegt, denkt dat een vergelijking alleen in een `if` iets doet; loop de functie dan eerst samen na.
 
 ## Uitleg in kleine stappen
 
@@ -75,7 +75,7 @@ Vraag daarna: "Hoe controleerde je dat in D1.20? En sinds D2.3?" Met het oog; nu
 4. Klik 3: Daan veranderde alle vier de twaalven. Weer groen, maar een groep van 13 krijgt geen melding meer. Regel 32 gaat over groepen.
 5. Een leerling zegt wat er bij allebei misging. Dan slide 5.
 
-**Slide 7, 3 minuten.** Links de wens uit D2.4, rechts herschrijven.
+**Slide 7, 3 minuten.** Links een wens zoals in de vorige les (D2.4), rechts herschrijven.
 
 - "Vorige les bouwde ik een wens. Het programma ging iets anders doen, en er kwam een test bij."
 - Klik: "Nu verander ik de code, maar het programma doet precies hetzelfde. Dat heet herschrijven. De tests verander ik niet; ze moeten na elke stap allemaal slagen."
@@ -87,28 +87,13 @@ Vraag daarna: "Hoe controleerde je dat in D1.20? En sinds D2.3?" Met het oog; nu
 
 **Slide 9, 7 minuten.** De vraag "is dit een kind?" staat drie keer in het programma. Eén klik is één stap. Stel jezelf steeds twee vragen: "Wat is de kleinste stap die ik nu kan zetten?" en "Zijn de tests nog groen?" Vóór klik 3, 4 en 5 zegt de klas "groen" of "rood".
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Drie keer `< 12`, drie keer dezelfde vraag. Eerst het vangnet: alle tests slagen." |
-| 1 | "Is alles wat ik aanraak getest? `tk` niet bij 12. Ik zet er eerst een test bij: Ben van 12, verwacht 0 kinderen." |
-| 2 | "De nieuwe functie `is_kind`, met twee tests: 11 is een kind, 12 niet. Nog niemand roept hem aan. Groen." |
-| 3 | "Eén plek: in `prijs` wordt het `if is_kind(leeftijd):`. Alle tests. Groen." |
-| 4 | "Dan `tk`: `is_kind(p["leeftijd"])`. Alle tests. Groen." |
-| 5 | "Dan de bon. Groen. De vraag staat nu op één plek." |
-| 6 | "Nu de wens: één regel, 12 wordt 13. Dat is geen herschrijven meer, dus tests over 12 veranderen mee." |
+De zinnen per klik staan in de notities.
 
 Haakt een leerling af, ga dan een klik terug en laat de klas voorspellen wat de tests doen.
 
 **Slide 11, 3 minuten.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Een andere keer. In `tk` typ ik snel `is_kind(p)`. Rood: een TypeError." |
-| vóór 1 | "Waar zit de fout? Vóór deze stap was alles groen. Het zoekgebied is die ene regel." |
-| 1 | "Ik repareer niet in code die rood is. Ctrl+Z: alles groen." |
-| 2 | "Dezelfde stap opnieuw. `is_kind` wil een leeftijd, geen hele persoon. Groen." |
-
-Sluit af met: "Kleine stappen zijn niet traag. Grote stappen zijn traag, want dan zoek je een fout in alles tegelijk."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -162,7 +147,7 @@ Loop eerst langs wie bij moment 4 `is_senior(persoon)` schreef. Vraag: "Was het 
 2. Schrijf `huur(dagen, dagprijs)` en de nieuwe regel in `huur_fiets`. (doel 2: `huur` met `if dagen >= 7: return dagen * dagprijs - 5` en anders `return dagen * dagprijs`; in `huur_fiets` wordt het `return huur(dagen, 8)`)
 3. Drie stappen: `huur` maken, `huur_fiets` laten aanroepen, `huur_step` laten aanroepen. Wanneer voer je de tests uit? (doel 3: vóór de eerste stap en na elke stap)
 
-Is minder dan 80% goed bij vraag 3, begin D2.6 dan met de wisbordvraag: "Wanneer voer je de tests uit als je iets verandert?"
+Is minder dan 80% goed bij vraag 3, begin de volgende les (D2.6) dan met de wisbordvraag: "Wanneer voer je de tests uit als je iets verandert?"
 
 **Slide 16, 1 minuut.** "Je kunt nu code lezen, fouten zoeken, testen, aanpassen en herschrijven. Maar wat is goede code? Volgende les beoordeel je elkaars practicumprogramma."
 
@@ -189,7 +174,7 @@ Is minder dan 80% goed bij vraag 3, begin D2.6 dan met de wisbordvraag: "Wanneer
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - [`zwembad2.py`](zwembad2.py): zet het klaar waar de leerlingen bestanden ophalen. Laat de leerlingen het bij binnenkomst openen; daarna gaat het scherm omlaag tot het zelfstandig werken.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
-- Computers met Python 3 voor opdracht 2.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes.
+- Eén computer met Python 3 per leerling voor opdracht 2.
 - Slide 4, 9, 11 en 13 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De `TypeError` op slide 11 (`'<' not supported between instances of 'dict' and 'int'`) is in elke versie van Python 3 gelijk; vanaf 3.11 staan er dakjes onder (nagelopen met 3.13 op 6 december 2026).

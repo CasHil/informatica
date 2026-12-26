@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "dezelfde-vraag-op-meerdere-plekken",
     "titel": "Dezelfde vraag op meerdere plekken",
-    "intro": "In dit zwembadprogramma bepalen `prijs`, `tk` (telt kinderen) en `bon` alle drie wie een kind is: jonger dan 12. Het getal 12 staat vier keer in de code, maar regel 32 gaat over de grootte van een groep. De wens: kinderen tot 13 jaar betalen 4 euro. Klik op **Volgende** en kijk hoe Noor en Daan het aanpakken.",
+    "intro": "Hoeveel regels verander je voor één wens? In dit zwembadprogramma kijken `prijs`, `tk` (telt kinderen) en `bon` wie een kind is. De wens is kinderen tot 13 jaar voor 4 euro: klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Test slaagt of is rood",
@@ -107,7 +107,7 @@
     "dia": 9,
     "slug": "herschrijven-in-kleine-stappen",
     "titel": "Herschrijven in kleine stappen",
-    "intro": "In dit zwembadprogramma staat drie keer dezelfde vraag: is deze persoon jonger dan 12? Je zet die vraag in één functie, `is_kind`, in kleine stappen. Klik op **Volgende** en kijk na elke stap naar de tests.",
+    "intro": "Hoe zet je dubbele code veilig in één functie? Dit programma vraagt drie keer of iemand jonger dan 12 is. Klik op **Start**, daarna op **Volgende**, en kijk na elke stap naar de tests.",
     "begrippen": [
       {
         "term": "Test slaagt of is rood",
@@ -285,7 +285,7 @@
     "dia": 11,
     "slug": "een-stap-terugdraaien",
     "titel": "Een stap terugdraaien",
-    "intro": "Een programmeur vervangt de vraag 'is deze persoon een kind?' door de functie `is_kind`, maar typt één stap te snel. Klik op **Volgende** en kijk wat er gebeurt.",
+    "intro": "Wat doe je als een test ineens mislukt? Een programmeur laat `tk` de functie `is_kind` gebruiken, maar typt te snel. Klik op **Start**, daarna op **Volgende**, en kijk wat er gebeurt.",
     "begrippen": [
       {
         "term": "Test slaagt of is rood",

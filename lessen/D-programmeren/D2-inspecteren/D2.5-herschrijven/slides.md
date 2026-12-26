@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D2 Inspecteren en a
 layout: cover
 ---
 
-# Herschrijven
+# Code herschrijven zonder dat het gedrag verandert
 
-Hetzelfde gedrag, betere code
+Hoeveel regels verander je voor één wens?
 
 <!--
 VOORAF. Les D2.5. Vorige les: andermans code aanpassen (D2.4). Volgende les: elkaars code beoordelen (D2.6).
@@ -23,7 +23,7 @@ clicks: 1
 
 # Wat controleerde je na elke stap van het opknappen?
 
-Denk aan de les over leesbare code. Schrijf de letter op je wisbordje.
+Denk aan de les over leesbare code.
 
 <Keuze :opties="['Dezelfde uitvoer bij dezelfde invoer', 'Het programma is korter', 'Er staat commentaar bij', 'Het programma is sneller']" :goed="0" />
 
@@ -106,9 +106,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Onderscheiden: herschrijven of wens, met reden
-- Zetten: één functie, overal aangeroepen
-- Herschrijven: na elke stap alle tests
+- Herschrijven en een wens uit elkaar houden
+- Dubbele code in één functie zetten
+- In kleine stappen herschrijven, met tests
 
 </Stagger>
 
@@ -357,16 +357,20 @@ Heeft minder dan 80% het goed, dan doen we klik 4 van slide 9 samen nog eens: we
 
 # Nu jij: herschrijf, één stap tegelijk
 
-- Opdracht 2; vwo daarna 4a en 4b
-- Alleen; eerste twee minuten geen hulp
-- Vast? Eerst je buur, dan ik
-- Ik kijk mee. Klaar? Opdracht 6
+- Havo: opdracht 2
+- Vwo: opdracht 2, dan 4a en 4b
+- Eerste twee minuten: alleen, zonder hulp
+- Vast? Lees een hint, dan je buur
+
+Klaar? Opdracht 6.
+
+Thuis havo: 3a tot en met 3c en 5. Thuis vwo: 3, 4c, 4d en 5.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders schrijf ik regel 7 en 37 samen met de klas op het bord.
-Ik zeg de zes punten: wat (opdracht 2, vwo daarna 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp, na elke stap uitvoeren en het logboek invullen), hoe lang (de timer van negen minuten), hulp (buur, dan ik), het werk (ik kijk mee; ik zeg erbij wat huiswerk is) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (opdracht 2, vwo daarna 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp, na elke stap uitvoeren en het logboek invullen), hoe lang (de timer van negen minuten), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk staat op de slide) en klaar (opdracht 6).
 Schermen omhoog: zwembad2.py staat open. Eerst een kopie, dan alle tests.
 Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2, alleen is_kind.
 Ik loop eerst langs wie bij controle 4 is_senior(persoon) schreef.
