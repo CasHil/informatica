@@ -38,8 +38,10 @@ Er zijn bij ontleden meer goede antwoorden. Kijk of de leerling de drie delen in
 
 (T2) Geen vast antwoord. Let op de drie delen en de vorm "omdat, daardoor".
 
+**b.** (I) Goed is dat het niet kan: ook een leeg scherm, een kleur of niets doen is besloten door de ontwerper. Een leerling die een tegenvoorbeeld zoekt en uitlegt waarom het toch een keuze is, heeft het goed.
+
 ## Exit-ticket
 
-1. (T1) Doel 2. Keuze: de reeks met een vlam. Effect: omdat je de reeks niet kwijt wilt, loop je nog even (doen), en je voelt je trots of onrustig (voelen). Voor wie: de app (je komt terug) en jij als je daardoor echt vaker loopt. Veelgemaakt fout: alleen de keuze noemen ("een vlam") zonder effect, of "voor wie: jij" zonder de app.
-2. (T2) Doel 1. Bijvoorbeeld: een rustdag, een einde van de dag, een knop om de reeks te pauzeren, een tekst over wat gezond is. Veelgemaakt fout: iets noemen wat er wel staat, zoals de ranglijst.
+1. (T2) Doel 2. Keuze: het percentage "87% past bij jou". Effect: omdat je denkt dat de film goed bij je past (denken), zet je hem eerder aan (doen). Voor wie: de app (je kijkt langer) en jij als het percentage klopt. Veelgemaakte fout: alleen de keuze noemen zonder effect, of "voor wie: jij" zonder de app.
+2. (T2) Doel 1. Bijvoorbeeld: een einde van de dag, een knop om de reeks te pauzeren, uitleg bij de ranglijst. Een rustdag of tekst over gezondheid staat al op het blad. Veelgemaakt fout: iets noemen wat er wel staat, zoals de ranglijst.
 3. (T1) Doel 3. Tel hoeveel dagen mensen lopen met en zonder reeks. Veelgemaakt fout: "vragen wat ze ervan vinden" (de verwachting gaat over doen, dus tel wat ze doen) of "het is logisch" (logisch is geen meting).

@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "ontwerpkeuzes-tellen",
     "titel": "Ontwerpkeuzes tellen",
-    "intro": "Alles op het scherm van een app is een ontwerpkeuze, en ook wat er niet staat is een keuze. Dit is het beginscherm van Flitsfilm, een app met korte filmpjes. Tel eerst zelf hoeveel keuzes je ziet en klik dan op **Volgende**: bij elke stap komt er een nummer bij een keuze.",
+    "intro": "Hoeveel keuzes zie jij op dit scherm? Dit is het beginscherm van Flitsfilm, een app met korte filmpjes. Tel eerst zelf en klik dan op **Start**.",
     "begrippen": [
       {
         "term": "Ontwerpkeuze",
@@ -32,7 +32,7 @@
     "dia": 9,
     "slug": "keuze-effect-en-voor-wie",
     "titel": "Keuze, effect en voor wie",
-    "intro": "Je ontleedt een ontwerpkeuze in drie delen: wat is de keuze, wat is het effect en voor wie is het goed? Hier ontleed je één keuze van Flitsfilm, een app met korte filmpjes. Voorspel elk deel voordat je op **Volgende** klikt.",
+    "intro": "Wat doet een video die vanzelf start, en voor wie? Je ontleedt een keuze van Flitsfilm, een app met korte filmpjes. Klik op **Start** en voorspel steeds eerst.",
     "begrippen": [
       {
         "term": "Ontwerpkeuze",
@@ -70,7 +70,7 @@
     "dia": 12,
     "slug": "verwacht-effect-en-meetteken",
     "titel": "Verwacht effect en meetteken",
-    "intro": "Wat een ontwerpkeuze doet, weet je pas zeker als je het meet; tot dan is het een verwachting. Je ontleedt het hartje met een teller bij een filmpje van Flitsfilm, met als vierde rij het meetteken: wat je telt om je verwachting te controleren. Klik op **Volgende** voor de volgende rij.",
+    "intro": "Hoe weet je of je verwachting klopt? Je ontleedt het hartje met een teller bij een filmpje van Flitsfilm. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Meetteken",

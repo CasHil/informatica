@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je haalt een scherm uit elkaar en zegt wat elk deel doet, en voor wie.
+
 > **Een ontleding in drie delen.** 1. **Keuze**: wat zit er op het scherm, of wat ontbreekt er? 2. **Effect**: denken, doen of voelen? Zeg het met "omdat ..., daardoor ...". 3. **Voor wie**: jij, de app of allebei? Een effect dat je niet gemeten hebt, is een **verwacht** effect.
 
 ## Het scherm van Stapjes
@@ -43,18 +45,47 @@ Kies een deel dat je zou veranderen.
 
 **a.** Schrijf op welk deel het is en wat je ervan maakt.
 
+...................................................................................
+
 **b.** Schrijf op welk effect er dan verandert: denken, doen of voelen.
 
+...................................................................................
+
 **c.** Schrijf op wie er dan wint.
+
+...................................................................................
 
 ## Opdracht 3: Bedenk hoe je meet (vwo)
 
 **a.** Kies een deel uit opdracht 1. Schrijf je verwachting op in de vorm "Ik verwacht dat ...".
 
+...................................................................................
+
 **b.** Beschrijf wat je kunt tellen om te controleren of dit klopt. Noem twee groepen die je vergelijkt.
+
+...................................................................................
 
 **c.** Bedenk een gebruiker bij wie dezelfde keuze het omgekeerde effect heeft. Leg uit waarom.
 
+...................................................................................
+
 ## Opdracht 4: Ontleed je eigen telefoon (extra)
 
-Kies een scherm op je eigen telefoon. Ontleed drie keuzes in de drie delen. Je hoeft niet te zeggen om welke app het gaat.
+**a.** Kies een scherm op je eigen telefoon. Ontleed drie keuzes in de drie delen. Je hoeft niet te zeggen om welke app het gaat.
+
+...................................................................................
+
+**b.** Bestaat er een scherm zonder ontwerpkeuzes? Teken het, of leg uit waarom het niet kan.
+
+...................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat wil je doen als je deze regel op je scherm ziet?
+- **Opdracht 1, hint 2.** Begin je zin met "Omdat" en schrijf eerst op wat je ziet.
+- **Opdracht 2, hint 1.** Kies een deel waar de app meer wint dan jij.
+- **Opdracht 3, hint 1.** Wat kun je zien of tellen als iemand de app gebruikt?
+- **Opdracht 3, hint 2.** Bij b: maak twee groepen die alleen in dat ene deel verschillen.
+- **Opdracht 4, hint 1.** Zoek ook naar iets wat er niet staat.

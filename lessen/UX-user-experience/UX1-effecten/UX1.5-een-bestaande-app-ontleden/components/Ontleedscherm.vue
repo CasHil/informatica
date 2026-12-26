@@ -44,10 +44,10 @@ const is = (i: number) => n.value >= i
       <template v-if="!zonder">
         <span class="os-nr" :class="{ 'is-aan': is(1) }" style="left: 14px; top: 150px">1</span>
         <span class="os-nr" :class="{ 'is-aan': is(2) }" style="left: 210px; top: 300px">2</span>
-        <span class="os-nr" :class="{ 'is-aan': is(3) }" style="right: 96px; top: 150px">3</span>
-        <span class="os-nr" :class="{ 'is-aan': is(4) }" style="right: 52px; top: 38px">4</span>
+        <span class="os-nr" :class="{ 'is-aan': is(3) }" style="right: 96px; top: 130px">3</span>
+        <span class="os-nr" :class="{ 'is-aan': is(4) }" style="right: 48px; top: 8px">4</span>
         <span class="os-nr" :class="{ 'is-aan': is(5) }" style="left: 112px; top: 64px">5</span>
-        <span class="os-nr" :class="{ 'is-aan': is(6) }" style="right: 96px; top: 232px">6</span>
+        <span class="os-nr" :class="{ 'is-aan': is(6) }" style="right: 96px; top: 212px">6</span>
         <span class="os-nr" :class="{ 'is-aan': is(7) }" style="left: 40px; top: 4px">7</span>
         <span class="os-nr" :class="{ 'is-aan': is(8) }" style="left: 14px; top: 344px">8</span>
       </template>
@@ -85,7 +85,7 @@ const is = (i: number) => n.value >= i
   background: var(--c-cream); color: var(--c-forest); font-size: 16px; font-weight: 900; text-align: center; line-height: 20px;
   box-shadow: inset 0 0 0 3px var(--c-forest);
 }
-.os-rechts { position: absolute; right: 12px; top: 150px; width: 76px; text-align: center; display: flex; flex-direction: column; gap: 4px; }
+.os-rechts { position: absolute; right: 12px; top: 130px; width: 76px; text-align: center; display: flex; flex-direction: column; gap: 4px; }
 .slidev-layout .os-hart { font-size: 34px; line-height: 1; color: var(--c-forest); }
 .slidev-layout .os-teller { font-size: 18px; font-weight: 700; color: var(--c-forest); }
 .slidev-layout .os-delen { margin-top: 18px; background: var(--c-forest); color: var(--c-cream); font-weight: 700; font-size: 20px; border-radius: 8px; padding: 8px 0; }
