@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "de-glider",
     "titel": "Het zweefvliegtuig",
-    "intro": "Elke cel in het rooster is levend of dood, en alle cellen veranderen tegelijk, generatie na generatie. Dit patroon van vijf cellen heet het **zweefvliegtuig**. Klik op **Volgende** om een generatie verder te gaan; een stippelrand betekent dat die cel net is doodgegaan.",
+    "intro": "Wat doen deze vijf cellen na een paar generaties? Klik op **Start** en daarna op **Volgende**. Een stippelrand betekent dat die cel net dood is gegaan.",
     "begrippen": [
       {
         "term": "De drie regels",
@@ -47,7 +47,7 @@
     "dia": 8,
     "slug": "de-r-pentomino",
     "titel": "De R-pentomino",
-    "intro": "Een groot rooster begint met vijf levende cellen: de **R-pentomino**. Klik op **Volgende** om naar generatie 10, 30, 60 en 100 te springen. Onder het rooster staat het aantal levende cellen.",
+    "intro": "Wat wordt er van vijf levende cellen? Klik op **Start** en daarna op **Volgende** tot generatie 100. Onder het rooster staat hoeveel cellen leven.",
     "begrippen": [
       {
         "term": "De drie regels",
@@ -81,7 +81,7 @@
     "component": "LifeTijd3D",
     "slug": "game-of-life-door-de-tijd",
     "titel": "Game of Life door de tijd",
-    "intro": "Hier ligt elke generatie als een laagje blokjes op de vorige: de oudste onderaan, de nieuwste bovenop in het geel. Klik op **Volgende** voor vier patronen en sleep om de stapel te draaien. In het kleine rooster zet je zelf cellen aan of uit.",
+    "intro": "Welke vorm krijg je als je alle generaties opstapelt? Elke laag is een generatie, de nieuwste boven. Klik op **Start** en **Volgende** voor vier patronen, en sleep om te draaien.",
     "begrippen": [
       {
         "term": "Generatie",
@@ -117,7 +117,7 @@
     "component": "BurenTeller",
     "slug": "buren-tellen",
     "titel": "Buren tellen",
-    "intro": "Om de volgende generatie te bepalen, tel je voor elke cel hoeveel van zijn acht buren leven. De cel waar je naar kijkt heeft een donkere rand, zijn buren een gele rand. Klik op **Volgende**; onder het rooster staat wat er met de cel gebeurt.",
+    "intro": "Wanneer leeft een cel in de volgende generatie? De gekozen cel heeft een donkere rand, zijn buren een gele. Klik op **Start**, dan **Volgende**, en lees de uitleg.",
     "opdrachten": [
       {
         "vraag": "Kijk naar de eerste cel, bovenaan (rij 0, kolom 1). Hoeveel levende buren heeft hij?",

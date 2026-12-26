@@ -9,7 +9,7 @@ layout: cover
 
 # Eenvoudige regels, ingewikkeld gedrag
 
-Een rooster van cellen, zonder toeval
+Wat kunnen drie simpele regels allemaal?
 
 <!--
 Les R2.2. Vorige les: R2.1 Een epidemie simuleren. Volgende les: R2.3 Klopt het model? Vergelijken met metingen.
@@ -49,11 +49,11 @@ Brug: "Vandaag zijn er maar twee toestanden: levend en dood. En geen toeval."
 
 # Drie regels voor een rooster van cellen
 
-- Levend, 2 of 3 buren: blijft levend
-- Dood, precies 3 buren: wordt levend
+- Levend met 2 of 3 buren: blijft levend
+- Dood met precies 3 buren: wordt levend
 - Alle andere cellen zijn dood
 
-Buren zijn de acht cellen eromheen. Alleen levende buren tellen.
+Buren zijn de levende cellen eromheen, hoogstens acht. Alles verandert tegelijk: dat is één generatie.
 
 <!--
 ONTDEKKEN (0:04 tot 0:06). Ik lees de drie regels voor, met de volledige zinnen van het werkblad ("levend met 2 of 3 levende buren blijft levend"). Elke cel is levend of dood: dat is de toestand van een cel (R1.2), en er zijn er maar twee. Een stap van het model heet hier een generatie (de tijdstap van R1.3). Alle cellen veranderen tegelijk (de kopie van R2.1). Aan de rand van het rooster tellen cellen buiten het rooster als dood.
@@ -80,13 +80,15 @@ Bij klik 2: weer de rij. Dit patroon heet de knipper. Heeft minder dan 80% het g
 clicks: 1
 ---
 
-# Een trap van vijf cellen. Wat zie je na 4 generaties?
+# Wat zie je van deze vorm na 4 generaties?
+
+<LifeSpoor :rijen="3" :kolommen="3" :gens="[0]" :cel="36" />
 
 <Keuze :opties="['Verdwenen', 'Dezelfde vorm, één cel opgeschoven', 'Precies hetzelfde, dezelfde plek', 'Een groot vierkant']" :goed="1" />
 
 <!--
-ONTDEKKEN (0:09 tot 0:10). Eerst voorspelt de klas: iedereen schrijft een letter en laat die nog niet zien. De vorm komt op de volgende slide. De klas kiest eerst, daarna klik ik op het antwoord.
-Goed: B (deze trap heet het zweefvliegtuig). Wie A kiest, denkt dat kleine patronen doodgaan. Wie C kiest, heeft de knipper nog in het hoofd. Het is een voorspelling: er valt niets te verliezen.
+ONTDEKKEN (0:09 tot 0:10). Eerst voorspelt de klas: iedereen schrijft een letter en laat die nog niet zien. De vorm staat op de dia. De klas kiest eerst, daarna klik ik op het antwoord.
+Goed: B (deze vorm heet het zweefvliegtuig). Wie A kiest, denkt dat kleine patronen doodgaan. Wie C kiest, heeft de knipper nog in het hoofd. Het is een voorspelling: er valt niets te verliezen.
 -->
 
 ---
@@ -109,9 +111,11 @@ Ik zeg nog niets over de regels.
 clicks: 4
 ---
 
-# Vijf cellen: hoeveel zijn het er na 100 generaties?
+# Hoeveel cellen leven er na 100 generaties?
 
-<LifeSpoor :rijen="30" :kolommen="60" :start="[[14, 37], [14, 38], [15, 36], [15, 37], [16, 37]]" :gens="[0, 10, 30, 60, 100]" :cel="11" />
+Schrijf één getal op.
+
+<LifeSpoor :rijen="30" :kolommen="60" :start="[[14, 37], [14, 38], [15, 36], [15, 37], [16, 37]]" :gens="[0, 10, 30, 60, 100]" :cel="10" />
 
 <!--
 ONTDEKKEN (0:12 tot 0:14). Eén klik per getoonde generatie: 0, 10, 30, 60 en 100. De klas voorspelt eerst. Ik vraag: "Hoeveel cellen leven er na 100 generaties?" Iedereen schrijft een getal op.
@@ -232,7 +236,7 @@ def volgende(rooster):
 UITLEG stap 2 en CONTROLE 5 (0:26 tot 0:30). Eén nieuw idee: dit is het voorbeeld van de vorige slides in code. Het is dezelfde vorm als dag() uit R2.1: lees uit het oude rooster, schrijf in een nieuw rooster.
 Bij klik 1: "Het nieuwe rooster begint helemaal dood. Alles wat ik niet op 1 zet, is dus dood: dat is regel 3, 'alle andere cellen zijn dood'."
 Bij klik 2: "De buitenste lus loopt over de rijen, de binnenste over de kolommen van die rij: samen komt elke cel één keer langs (een lus in een lus, ik lees hem alleen voor). Ik tel de buren, met de functie buren (die staat in leven.py; die telt de acht cellen om r en k en slaat cellen buiten het rooster over)."
-Bij klik 3: "Eerste regel: levend met 2 of 3 buren blijft levend." Bij klik 4: "Tweede regel: dood met precies 3 buren wordt levend." Bij klik 5: "En het nieuwe rooster is de volgende generatie."
+Bij klik 3: "Eerste regel: levend met 2 of 3 buren blijft levend. Voor rij 1, kolom 2 van de L is n gelijk aan 3." Bij klik 4: "Tweede regel: dood met precies 3 buren wordt levend." Bij klik 5: "En het nieuwe rooster is de volgende generatie."
 Wisbordvraag (controle 5, doel 1): "Je werkt in een rooster van 5 bij 5 alleen de eerste rij bij. Is dat één generatie, ja of nee?" Goed is nee: bij één generatie veranderen alle cellen van het hele rooster tegelijk.
 Dat doe ik nog niet: hoe buren zelf werkt (leerlingen mogen het lezen in het bestand), en een oneindig rooster.
 -->
@@ -256,10 +260,10 @@ Contrast met R2.1: de epidemie had toeval nodig om soms niet op gang te komen; d
 
 # Samen: de L-vorm van het werkblad
 
-Opdracht 1a. Drie cellen in een L. Teken de volgende generatie.
+Pak je werkblad, opdracht 1a. Teken de volgende generatie van de L.
 
 <!--
-BEGELEIDE INOEFENING (0:32 tot 0:35). Doel 1 en 2. Werkblad opdracht 1a, op het bord een raster van 6 bij 6 met de L (rij 1 kolom 1, rij 2 kolom 1, rij 2 kolom 2).
+BEGELEIDE INOEFENING (0:32 tot 0:35). Doel 1 en 2. Ik deel nu pas het werkblad uit: het verklapt dat een patroon beweegt. Opdracht 1a, op het bord een raster van 6 bij 6 met de L (rij 1 kolom 1, rij 2 kolom 1, rij 2 kolom 2).
 Ik doe de eerste cel hardop, de klas doet de rest in tweetallen. Daarna schrijft iedereen op het wisbordje hoeveel cellen er leven (4).
 De uitkomst is een blok van twee bij twee: het verandert niet meer (opdracht 2 laat zien dat het blok blijft).
 Heeft minder dan 80% het goed, dan wijs ik de dode cel rechtsboven in de L aan (rij 1, kolom 2): die heeft drie buren en wordt levend.
@@ -269,16 +273,16 @@ Heeft minder dan 80% het goed, dan wijs ik de dode cel rechtsboven in de L aan (
 
 # Werk nu zelf verder
 
-- Iedereen: opdracht 1b tot en met 1d, en 2
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
-- Klaar? Havo opdracht 3, vwo opdracht 4
+- Iedereen: opdracht 1b, 1c, 1d en 2
+- Daarna havo 3, vwo 4, dan 5
+- Niet af? Thuis havo 3, vwo 4
+- Twee minuten alleen. Vast? Hint, buur
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 3, 4 en 6 goed gingen; anders doe ik eerst de T van opdracht 1 klassikaal. Het bestand leven.py staat klaar op de leeromgeving.
-Ik zeg de zes punten: wat (opdracht 1b tot en met 1d en opdracht 2, daarna de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 4 of 5).
+Ik zeg de zes punten: wat (opdracht 1b tot en met 1d en opdracht 2, daarna de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het blad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is van opdracht 3 of 4 doe je thuis) en klaar (opdracht 5).
 Wie bij controle 3, 4 of 6 een fout antwoord gaf, werkt eerst met mij aan de T van opdracht 1. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 De T van opdracht 1 (3 minuten) is op papier en kan meteen, ook terwijl de computers opstarten. Opdracht 2 (6 minuten, de 2 minuten opstarten komen daar bovenop): leven.py draaien en een ander patroon kiezen.
 Opdracht 3 (havo) en 4 (vwo) zijn voor wie klaar is, anders huiswerk (ongeveer 12 minuten).
@@ -289,14 +293,14 @@ Ik loop eerst langs wie bij controle 3 of 4 twijfelde.
 
 # Wat neem je mee uit deze les?
 
-1. Een levende cel heeft één levende buur. Wat nu?
+1. Een levende cel heeft één levende buur. Wat wordt hij?
 2. Welke rij en kolom is rooster[2][4]?
-3. Waar staat de beweging van het zweefvliegtuig?
+3. Waar komt de beweging van het zweefvliegtuig vandaan?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Ze schrijven het op een briefje met hun naam en leveren dat bij de deur in.
-Antwoorden: 1 Dood (te weinig buren) (doel 1). 2 Rij 2, kolom 4: de derde rij en de vijfde kolom, want je telt vanaf 0 (doel 2). 3 Nergens in de regels: het komt uit het samenspel, dat heet emergent gedrag (doel 3).
+Antwoorden: 1 Dood (te weinig buren) (doel 1). 2 Rij 2, kolom 4: de derde rij en de vijfde kolom, want je telt vanaf 0 (doel 2). 3 Uit het samenspel van veel cellen: geen regel zegt iets over bewegen. Dat heet emergent gedrag (doel 3).
 Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 goed, dan laat ik aan het begin van R2.3 eerst op het bord zien dat een index bij 0 begint.
 -->
 

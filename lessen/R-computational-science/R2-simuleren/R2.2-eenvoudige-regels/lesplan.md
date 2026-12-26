@@ -12,7 +12,7 @@ Drie regels, een rooster en vijf levende hokjes. Meer is het niet. De klas teken
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | R2.1 Een epidemie simuleren |
 | **Volgende les** | R2.3 Klopt het model? Vergelijken met metingen |
-| **Voorkennis** | een model als toestanden plus regels, en alle toestanden tegelijk veranderen door te lezen uit het oude en te schrijven in een nieuw exemplaar (R2.1); twee haken achter elkaar lezen (D1.17, bij een lijst van dictionaries); `for` met `range` (D1.8); functies met `return` (D1.10, D1.11) |
+| **Voorkennis** | een model als toestanden plus regels, en alle toestanden tegelijk veranderen door te lezen uit het oude en te schrijven in een nieuw exemplaar (R2.1); twee haken achter elkaar lezen (D1.17, lijsten met dictionaries); `for` met `range` (D1.8, herhalen); functies met `return` (D1.10 en D1.11, functies) |
 
 **Nieuw.** Een lijst van lijsten (`rooster[r][k]`, eerst de rij, dan de kolom) en een lus in een lus zijn nog niet behandeld. Slide 13 en 14 leggen ze uit; leerlingen lezen ze alleen. Ook nieuw: het woord *emergent*. `volgende()` is de `dag()` van R2.1: lees uit het oude rooster, schrijf in een nieuw.
 
@@ -40,7 +40,7 @@ De doelen komen pas op slide 10: de klas ziet eerst zelf dat een patroon beweegt
 | 0:23 | Controle van begrip | 12 en 13 | Twee wisbordvragen (controle 3 en 4) | Schrijft op |
 | 0:26 | Uitleg: de code | 14 | Loopt `volgende` door, controle 5 | Wijst regels aan, schrijft op |
 | 0:30 | Controle van begrip | 15 | Wisbordvraag over emergent gedrag (controle 6) | Schrijft een letter op |
-| 0:32 | Begeleide inoefening | 16 | Doet de eerste cel van opdracht 1a voor | Opdracht 1a in tweetallen |
+| 0:32 | Begeleide inoefening | 16 | Deelt het werkblad uit, doet 1a voor | Opdracht 1a in tweetallen |
 | 0:35 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelde | Werkblad, eigen route |
 | 0:46 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
@@ -78,12 +78,7 @@ Daarna mondeling: "`leerlingen = [{"naam": "Mo", "cijfer": 6}, {"naam": "Eva", "
 
 **Slide 13, 2 minuten.** "Het rooster is een lijst met lijsten erin. `rooster[0]` is de hele bovenste rij. Met de tweede haak pak je daar één cel uit: eerst waar je moet zijn, dan wat je daar pakt." Dezelfde twee haken als bij `leerlingen[1]["cijfer"]`.
 
-**Slide 14, 4 minuten.** Vraag bij elke klik: "Welke zin van slide 11 is dit?"
-
-1. Klik 1: "Het nieuwe rooster begint helemaal dood. Wat ik niet op 1 zet, blijft dood: dat is regel 3."
-2. Klik 2: "De buitenste lus gaat over de rijen, de binnenste over de kolommen. Zo komt elke cel één keer langs." Lees de lus voor; leerlingen schrijven hem niet.
-3. Klik 3 en 4: de eerste en de tweede regel. Zeg bij `n = buren(rooster, r, k)`: "Voor rij 1, kolom 2 is dat 3."
-4. Klik 5: "Het nieuwe rooster is de volgende generatie."
+**Slide 14, 4 minuten.** Vraag bij elke klik: "Welke zin van slide 11 is dit?" De zinnen per klik staan in de notities. Lees de lus in een lus voor; leerlingen schrijven hem niet.
 
 Zeg over `buren` alleen dat hij de acht cellen om `r` en `k` telt en cellen buiten het rooster overslaat. Vraag aan het eind van slide 14 op het wisbordje: "Je werkt in een rooster van 5 bij 5 alleen de eerste rij bij. Is dat één generatie, ja of nee?" (controle 5).
 
@@ -96,14 +91,7 @@ Zeg over `buren` alleen dat hij de acht cellen om `r` en `k` telt en cellen buit
 3. "Welke regel past?"
 4. "Wat wordt hij?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Dit is generatie 0. Alle cellen veranderen tegelijk, dus ik kijk steeds naar dit rooster." |
-| 1 | "De cel bovenaan leeft. Eén levende buur. Te weinig, dus dood." |
-| 2 | "Deze cel is dood. Drie levende buren. Precies drie, dus hij wordt levend." |
-| 3 | "Deze cel is dood. Vijf levende buren. Niet precies drie, dus hij blijft dood." |
-| 4 | "Deze cel leeft, met drie buren. Twee of drie is goed, dus hij blijft levend." |
-| 5 | "Zo doe ik alle 25 cellen. Dit is de nieuwe generatie." Wijs aan welke cellen doodgingen en welke erbij kwamen. |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 3 zegt de klas de vier zinnen mee. Vraag na klik 1 op het wisbordje: "Telt een levende cel zichzelf mee als buur, ja of nee?" (controle 2).
 
@@ -141,7 +129,9 @@ Onder de 80%: wijs de dode cel in rij 1, kolom 2 aan. Die heeft drie levende bur
 
 **Slide 17, 11 minuten.** Begin pas als controle 3, 4 en 6 goed gingen; doe anders eerst de T van opdracht 1 klassikaal. De T is op papier, dus leerlingen beginnen terwijl de computer opstart.
 
-Iedereen maakt opdracht 1b tot en met 1d en opdracht 2. Wie klaar is: havo opdracht 3, vwo opdracht 4, daarna opdracht 5. De eerste twee minuten werkt iedereen alleen.
+Iedereen maakt opdracht 1b, 1c, 1d en 2. Daarna doet havo opdracht 3 en vwo opdracht 4, en wie dan klaar is opdracht 5. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint achter op het werkblad, dan je buur, dan jij.
+
+Huiswerk is wat niet af is: havo opdracht 3, vwo opdracht 4, ongeveer 12 minuten. Wie thuis geen computer heeft, doet dat in een tussenuur op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -158,12 +148,12 @@ Werk de eerste minuten met wie bij controle 3, 4 of 6 fout zat aan de T. Vraag t
 
 **Slide 18, 4 minuten.** Op een briefje met naam, inleveren bij de deur:
 
-1. Een levende cel heeft één levende buur. Wat nu? (doel 1, antwoord dood)
+1. Een levende cel heeft één levende buur. Wat wordt hij? (doel 1, antwoord dood)
 2. Welke rij en kolom is `rooster[2][4]`? (doel 2, antwoord rij 2, kolom 4: de derde rij en de vijfde kolom)
-3. Waar staat de beweging van het zweefvliegtuig? (doel 3, antwoord nergens: het komt uit het samenspel)
+3. Waar komt de beweging van het zweefvliegtuig vandaan? (doel 3, antwoord: uit het samenspel van veel cellen; geen regel gaat over bewegen)
 4. Wat snap je nog niet?
 
-Na de les: vraag 1: dood … %, blijft levend … %. Vraag 2: goed … %, verwisseld … %, vanaf 1 geteld … %. Vraag 3: nergens … %, een regel of toeval … %. Heeft minder dan 80% vraag 2 goed, laat dan aan het begin van R2.3 op het bord zien dat een index bij 0 begint.
+Na de les: vraag 1: dood … %, blijft levend … %. Vraag 2: goed … %, verwisseld … %, vanaf 1 geteld … %. Vraag 3: samenspel … %, een regel of toeval … %. Heeft minder dan 80% vraag 2 goed, laat dan aan het begin van R2.3 op het bord zien dat een index bij 0 begint.
 
 **Slide 19.** "Tot nu toe bouwden we modellen en draaiden we ze. Klopt een model ook met de werkelijkheid? Dat controleren we in R2.3." Noem nu pas de naam: het Spel van het leven (Game of Life), van John Conway, 1970.
 
@@ -190,9 +180,9 @@ Na de les: vraag 1: dood … %, blijft levend … %. Vraag 2: goed … %, verwis
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Op het bord een leeg rooster van 6 bij 6.
-- Het bestand [leven.py](leven.py) op de leeromgeving. Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit bij slide 16: het verklapt dat een patroon beweegt.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Op het bord een leeg rooster van 6 bij 6.
+- Het bestand [leven.py](leven.py) op de leeromgeving, en een computer per leerling. Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny).
 - De roosters op de dia's rekenen met dezelfde drie regels en dezelfde dode rand als `leven.py` en geven dezelfde getallen.
 - De regels zijn het "Spel van het leven" van John Conway: M. Gardner, "Mathematical Games: The fantastic combinations of John Conway's new solitaire game 'life'", Scientific American 223 (4), oktober 1970, blz. 120-123, https://www.ibiblio.org/lifepatterns/october1970.html (geraadpleegd 8 december 2026). De R-pentomino stopt op een rooster zonder rand na 1103 generaties, bij 116 cellen.
 - Voor de vwo-leerling die ernaar vraagt: het segregatiemodel van Schelling is een model uit de sociale wetenschap met eenvoudige regels per persoon (T. C. Schelling, "Dynamic Models of Segregation", Journal of Mathematical Sociology 1, 143-186, 1971, https://www.suz.uzh.ch/dam/jcr:00000000-68cb-72db-ffff-ffffff8071db/04.02%7B_%7Dschelling%7B_%7D71.pdf, geraadpleegd 8 december 2026).
