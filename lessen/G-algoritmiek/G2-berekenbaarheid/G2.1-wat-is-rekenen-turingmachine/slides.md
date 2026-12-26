@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica,
 layout: cover
 ---
 
-# Wat is rekenen?
+# De Turingmachine: wat is rekenen?
 
-De Turingmachine
+Hoe weinig heeft een computer nodig?
 
 <!--
 Les G2.1. Vorige les: goed genoeg, heuristieken (G1.5; vwo daarna G1.6). Volgende les: een Turingmachine programmeren (G2.2).
@@ -62,7 +62,7 @@ const regels = ['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q
 
 # Jij bent een machine zonder verstand
 
-Strook: 111+11. Begin links, in q0. Doe precies wat de kaart zegt.
+Opdracht 1, met je buur. Strook: 111+11. Begin links, in q0. Doe precies wat de kaart zegt.
 
 <Turingmachine tabel :regels="regels" />
 
@@ -124,14 +124,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: een spoortabel invullen
-- Uitleggen: een regel in woorden lezen
-- Beschrijven: dezelfde som op drie niveaus
+- De machine stap voor stap volgen
+- Een regel in gewone woorden lezen
+- Dezelfde som op drie manieren opschrijven
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen na het spel: jullie hebben de machine zelf al gebruikt.
+DOELEN (0:12 tot 0:13). Deel nu de rest van het werkblad uit. De doelen komen na het spel: jullie hebben de machine zelf al gebruikt.
 Waarom dit ertoe doet: dit is de kleinste computer die er bestaat. Alles wat je programma's doen, kan zo'n machine ook, alleen veel trager. Wie dit begrijpt, weet wat "rekenen" in de kern is, en kan straks vragen wat een computer niet kan.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 4 en 7 en in het exit-ticket (vraag 1). Doel 2 bij controle 1, 2, 3 en 5 en in vraag 2. Doel 3 bij controle 6 en in vraag 3.
@@ -229,7 +229,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 12 en doen we deze str
 clicks: 3
 ---
 
-# Soms past er geen regel
+# Voorspel: wat doet de machine met 111?
 
 <Turingmachine band="111" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
 
@@ -288,7 +288,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 16 en vraag ik per rij
 clicks: 6
 ---
 
-# Strook 1+11: maak zelf de spoortabel
+# Strook 1+11: samen opdracht 2 invullen
 
 <Turingmachine spoor band="1+11" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
 
@@ -302,16 +302,13 @@ Goed: 111 en stop, na 6 stappen. Wie 11 of 1111 schrijft, vergeet de laatste 1 t
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 3, 4 en 5
-- Vwo: opdracht 4, 5 en 6
-- Eerste twee minuten: geen hulp
+- Havo: opdracht 3, 4a, 5a en 5b
+- Vwo: opdracht 4a, 5a, 5b en 6a–c
+- Eerst twee minuten alleen, zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Twijfel je? Begin met opdracht 3. Klaar? Begin aan opdracht 7.
-
-</div>
+Klaar? Begin aan opdracht 7.
+Thuis havo: 4b, 5c en 7. Thuis vwo: 3, 4b, 5c, 6d en 7.
 
 <Timer :minuten="10" />
 
@@ -324,6 +321,8 @@ Wie bij controle 4 of 7 fout had, werkt eerst met mij aan opdracht 3. Daarna loo
 ---
 
 # Wat heb je in deze les geleerd?
+
+Schrijf je antwoorden met je naam op een briefje.
 
 1. Strook 1+1: wat staat er na afloop op de band, na hoeveel stappen?
 2. Lees de regel q1 1 1 → q1 in woorden. Wat gebeurt er als er geen regel past?

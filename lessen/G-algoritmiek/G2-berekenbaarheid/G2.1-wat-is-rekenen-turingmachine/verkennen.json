@@ -3,7 +3,7 @@
     "component": "Onderdelen",
     "slug": "onderdelen-van-een-turingmachine",
     "titel": "Onderdelen van een Turingmachine",
-    "intro": "Een Turingmachine is een rekenmachine op papier, bedacht door Alan Turing. Hij heeft maar vier onderdelen. Klik op **Volgende**: bij elke klik is één onderdeel geel omlijnd en lees je eronder wat het doet.",
+    "intro": "Uit welke vier onderdelen bestaat een Turingmachine? Dit is een rekenmachine op papier, bedacht door Alan Turing. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Symbool",
@@ -34,7 +34,7 @@
     "component": "RegelLezen",
     "slug": "een-regel-lezen",
     "titel": "Een Turingmachine-regel lezen",
-    "intro": "Een Turingmachine doet in elke stap wat één regel zegt. Zo'n regel heeft vijf delen, bijvoorbeeld `q1 1 1 → q1`. Klik op **Volgende**: elk deel krijgt zijn naam, en aan het eind staat de hele regel in een gewone zin.",
+    "intro": "Wat zegt één regel van de machine? Je ziet de vijf delen van `q1 1 1 → q1`. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Toestand",
@@ -66,7 +66,7 @@
     "dia": 5,
     "slug": "optellen-met-een-turingmachine",
     "titel": "Optellen met een Turingmachine",
-    "intro": "Deze machine telt twee rijen enen op: `111+11` is 3 + 2. De regel die net is gebruikt, is gemarkeerd. Klik op **Volgende** voor één stap; bij **Probeer zelf** kies je een andere band.",
+    "intro": "Wat doet deze machine met `111+11`? De regel die hij net gebruikte, is gemarkeerd. Klik op **Start** en daarna op **Volgende**; bij **Probeer zelf** kies je een andere band.",
     "stappenMax": 8,
     "instellingen": {
       "band": {
@@ -117,7 +117,7 @@
     "dia": 12,
     "slug": "spoortabel-van-een-machine",
     "titel": "De spoortabel van een machine",
-    "intro": "In een spoortabel schrijf je elke stap van de machine op: één rij per stap. Hier rekent de machine `11+1` uit, 2 + 1. Klik op **Volgende** voor de volgende stap.",
+    "intro": "Hoe schrijf je elke stap van de machine op? Je ziet de machine op `11+1` en de tabel eronder. Klik op **Start** en daarna op **Volgende**.",
     "stappenMax": 7,
     "instellingen": {
       "band": {
@@ -166,7 +166,7 @@
     "component": "Niveaus",
     "slug": "drie-niveaus-van-rekenen",
     "titel": "Python, machinetaal en Turingmachine",
-    "intro": "Dezelfde som, 3 + 2, op drie niveaus: Python, machinetaal en de Turingmachine. Klik op **Volgende** en vergelijk per niveau hoeveel stappen het kost en wat de uitvoerder moet kunnen.",
+    "intro": "Hoeveel stappen kost 3 + 2 op elk niveau? Je ziet Python, machinetaal en de Turingmachine. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Machinetaal",

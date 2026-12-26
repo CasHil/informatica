@@ -100,6 +100,8 @@ print("band na afloop:", als_tekst(band), "na", stappen, "stappen")
 
 Uitvoer: `band na afloop: 0100_ na 5 stappen`. De richting bij de stopregel maakt niet uit. Veelgemaakte fout: geen regel voor `_`; dan loopt de machine na 4 stappen vast.
 
+**e.** (extra) Ja. Bijvoorbeeld `q0 _ _ → q0` op een lege strook. Rechts is elk vakje leeg, dus dezelfde regel past altijd weer en `stop` komt nooit. In Python: `draai({"q0": {"_": ["_", "rechts", "q0"]}}, [])`. Stop het programma met Ctrl + C.
+
 ## Exit-ticket
 
 1. `11`, na 5 stappen (doel 1). Veelgemaakt: `111` (de laatste 1 niet gewist), `1+1` en 4 of 6 stappen.
