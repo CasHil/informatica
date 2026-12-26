@@ -12,7 +12,7 @@ layout: cover
 Alle tests kloppen. Is je programma dan goed?
 
 <!--
-VOORAF. Les D2.3. Vorige les: debuggen (D2.2). Volgende les: andermans code aanpassen (D2.4).
+VOORAF. Les D2.3. Vorige les: debuggen (D2.2). Volgende les: de code van iemand anders aanpassen (D2.4).
 Lees vooraf de exit-tickets van D2.2, vraag 3: schreven veel leerlingen "de code doorlezen" of "het vragen", dan herhaal ik bij de ophaalvraag ook de eerste twee stappen (naspelen en inperken).
 Klaarleggen: wisbordjes en stiften, werkblad D2.3 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) zijn handig bij opdracht 3, maar de les kan op papier.
 Slide 4 en 13 zijn interactief: bedien ze in het venster dat de klas ziet.
@@ -337,7 +337,7 @@ layout: end
 
 # Wat als de code niet van jou is?
 
-Volgende les: andermans code aanpassen
+Volgende les: de code van iemand anders aanpassen
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op D2.4. Lezen, fouten zoeken en testen heb je nu alle drie. Volgende les heb je ze samen nodig: je verandert code die iemand anders schreef.
