@@ -24,6 +24,7 @@ import { bouwVis } from './vis-bouw.mjs'
 import { kiesChromium } from './chromium.mjs'
 import { THEMA } from './paden.mjs'
 import { KOP, PORTFOLIO, PRIVACY, kopDeel } from './kop.mjs'
+import { ditLeerJe, hintsBijOpdrachten, koppelInhoud, koppelTijdlijn, metFeiten, stapelTabellen, splitsVraag, vouwDeel, zonderTags } from './lesopbouw.ts'
 import { leesToetsen } from './toets/bank.ts'
 import { bouwToetsen, toetsLijst, toetsPaden } from './toets/paginas.ts'
 import { eindtermenLijst, eindtermenVanLes, introVanLesplan, leesDomein, linkLessen, voorkennisLijst } from './eindtermen.ts'
@@ -292,10 +293,17 @@ if(a.getAttribute('aria-current')==='page'){e.preventDefault();return}
 if(kies(a.closest('.tabs'),a.dataset.deel,a.href,true))e.preventDefault()})
 addEventListener('popstate',()=>{const nav=document.querySelector('.tabs');if(!nav)return
 const a=[...nav.querySelectorAll('a[data-deel]')].find((x)=>new URL(x.href).pathname===location.pathname);if(a)kies(nav,a.dataset.deel,a.href,false)})
-const inh=document.querySelector('.inhoud');if(inh&&'IntersectionObserver' in window){const links=new Map([...inh.querySelectorAll('a')].map((a)=>[a.hash.slice(1),a]))
+const toonDoel=()=>{const doel=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(!doel)return
+const vouw=doel.closest('details')||doel.querySelector(':scope > details');if(vouw&&!vouw.open){vouw.open=true;doel.scrollIntoView()}}
+addEventListener('hashchange',toonDoel);addEventListener('DOMContentLoaded',toonDoel)
+addEventListener('click',(e)=>{const a=e.target.closest&&e.target.closest('.lesplan-raam a[href^="#"]');if(a&&a.hash===location.hash)toonDoel()})
+const dicht=()=>document.querySelectorAll('.lp-vouw:not([open])');let voorPrint=[]
+addEventListener('beforeprint',()=>{voorPrint=[...dicht()];voorPrint.forEach((d)=>{d.open=true})})
+addEventListener('afterprint',()=>voorPrint.forEach((d)=>{d.open=false}))
+addEventListener('DOMContentLoaded',()=>{const inh=document.querySelector('.inhoud');if(inh&&'IntersectionObserver' in window){const links=new Map([...inh.querySelectorAll('a')].map((a)=>[a.hash.slice(1),a]))
 const zicht=new Set();const io=new IntersectionObserver((es)=>{es.forEach((e)=>e.isIntersecting?zicht.add(e.target.id):zicht.delete(e.target.id))
 const eerste=[...links.keys()].find((id)=>zicht.has(id));if(eerste)links.forEach((a,id)=>{if(id===eerste)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})},{rootMargin:'0px 0px -55% 0px'})
-document.querySelectorAll('.lp-deel').forEach((d)=>io.observe(d))}
+document.querySelectorAll('.lp-deel').forEach((d)=>io.observe(d))}})
 })()`
 
 function pagina({ titel, inhoud, klasse = '', beschrijving = '', kopExtra = '' }) {
@@ -337,7 +345,15 @@ function aantallen(rijen) {
   const v = telNiveau(rijen, 'v')
   return h === v ? `${lessenTekst(rijen.length)}, havo en vwo` : `havo ${h} lessen, vwo ${v}`
 }
-const lesRij = (r) => `<li><a href="/les/${r.code}/"><span class="code">${esc(r.code)}</span><span class="naam">${esc(r.titel)}</span>${r.niveau.startsWith('hv') ? '' : `<span class="niveau">${esc(niveauTekst(r.niveau.split(' ')[0]))}</span>`}</a></li>`
+const leerdoelVan = (code) => {
+  const pad = join(perCode.get(code).map, 'werkblad.md')
+  return existsSync(pad) ? ditLeerJe(readFileSync(pad, 'utf8')) : ''
+}
+const leerRegel = (code) => {
+  const zin = leerdoelVan(code)
+  return zin && `<small>${md.renderInline(zin, { stapel: [] })}</small>`
+}
+const lesRij = (r) => `<li><a href="/les/${r.code}/"><span class="code">${esc(r.code)}</span><span class="naam">${esc(r.titel)}${leerRegel(r.code)}</span>${r.niveau.startsWith('hv') ? '' : `<span class="niveau">${esc(niveauTekst(r.niveau.split(' ')[0]))}</span>`}</a></li>`
 
 // ---------- lesson plan and worksheet layout ----------
 
@@ -351,7 +367,6 @@ const lesRij = (r) => `<li><a href="/les/${r.code}/"><span class="code">${esc(r.
 //   letter badge.
 const cellen = (rij) => [...rij.matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/g)].map((m) => m[1].trim())
 const rijen = (tabel) => [...tabel.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map((m) => cellen(m[1]))
-const zonderTags = (h) => [...h.matchAll(/(?:^|>)([^<]*)/g)].map((m) => m[1]).join('')
 
 function feitenKaart(html) {
   return html.replace(/<div class="tabel"[^>]*><table>\s*<thead>\s*<tr>\s*<th><\/th>\s*<th><\/th>\s*<\/tr>\s*<\/thead>([\s\S]*?)<\/table><\/div>/, (_, body) => {
@@ -381,7 +396,7 @@ function tijdlijn(html) {
 const chipsMoment = (html) => html.replace(/<p><strong>(Slides? [^<,]+?)(?:, (\d+(?:[,.]\d+)?) minuten?)?\.<\/strong>\s*/g,
   (_, slide, min) => `<p class="moment"><span class="chip">${slide.replace(/^Slide (?=\d+(?:,| en| tot) )/, 'Slides ')}</span>${min ? `<span class="chip zacht">${min} min</span>` : ''} `)
 
-function secties(html, klasse) {
+function secties(html, klasse, vouw = (deel) => deel) {
   const delen = html.split(/(?=<h2>)/)
   const voor = delen[0].startsWith('<h2>') ? '' : delen.shift()
   // A teacher gathers the material before the lesson, so it comes right after the goals.
@@ -395,21 +410,21 @@ function secties(html, klasse) {
     while (gebruikt.has(id)) id += '-2'
     gebruikt.add(id)
     lijst.push([id, titel])
-    return `<section class="${klasse}" id="${esc(id)}" aria-labelledby="${esc(id)}-kop">${d.replace('<h2>', `<h2 id="${esc(id)}-kop">`)}</section>`
+    return `<section class="${klasse}" id="${esc(id)}" aria-labelledby="${esc(id)}-kop">${vouw(d.replace('<h2>', `<h2 id="${esc(id)}-kop">`), id)}</section>`
   }).join('\n')
   return { voor, body, lijst }
 }
 
 function lesplanHtml(html) {
-  const { voor, body, lijst } = secties(chipsMoment(tijdlijn(feitenKaart(html))), 'lp-deel')
+  const { voor, body, lijst } = secties(chipsMoment(stapelTabellen(tijdlijn(feitenKaart(html)))), 'lp-deel', vouwDeel)
   const inhoud = `<nav class="inhoud" aria-label="Inhoud van het lesplan"><p>In dit lesplan</p><ol>${lijst.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}</ol></nav>`
-  return `<div class="lesplan-raam">${inhoud}<div class="lp-kolom">${voor}${body}</div></div>`
+  return `<div class="lesplan-raam">${inhoud}<div class="lp-kolom">${metFeiten(voor, koppelTijdlijn(body))}</div></div>`
 }
 
-function werkbladHtml(html) {
+function werkbladHtml(html, code) {
   const letters = html.replace(/<p><strong>([a-h])\.<\/strong>\s*/g, '<p class="deelvraag"><span class="letterbol" aria-label="Vraag $1">$1</span> ')
   const { voor, body } = secties(letters, 'wb-opdracht')
-  return voor + body
+  return hintsBijOpdrachten(voor + body, `${code} werkblad.md`)
 }
 
 // ---------- lesson pages ----------
@@ -451,7 +466,7 @@ function lesPaginas(les) {
   const titelVan = (label) => `${code} ${i.titel}: ${label.toLowerCase()} | ${config.titel}`
   // Every page of a lesson holds all its parts; the tab bar switches between them in place, so
   // the pill can slide as on cashil.dev. Without JavaScript the tabs are plain links.
-  const opmaak = { lesplan: lesplanHtml, werkblad: werkbladHtml }
+  const opmaak = { lesplan: lesplanHtml, werkblad: werkbladHtml, antwoorden: (html) => koppelInhoud(html, anker) }
   const delenHtml = delen.map(([sleutel, , bestand]) => {
     const tekst = readFileSync(join(map, bestand), 'utf8').replace(intro, '')
     const melding = nakijkMelding(telNakijken(tekst, code))
@@ -460,7 +475,7 @@ function lesPaginas(les) {
       ? '<p class="melding">Achter elke opdracht staat het niveau (RTTI): <b>R</b> reproductie, <b>T1</b> toepassen zoals geoefend, <b>T2</b> toepassen in een nieuwe situatie, <b>I</b> inzicht.</p>' : ''
     return [sleutel, `${melding}${rtti}
 <article class="tekst ${sleutel}-tekst">
-${opmaak[sleutel] ? opmaak[sleutel](render(tekst, join(map, bestand), code)) : render(tekst, join(map, bestand), code)}
+${opmaak[sleutel](render(tekst, join(map, bestand), code), code)}
 </article>
 ${bestanden}`]
   })
@@ -483,7 +498,7 @@ ${html}
 <nav class="buren" aria-label="Andere lessen">${buur(vorige, 'prev')}${buur(volgende, 'next')}</nav>`
     schrijf(sitePad, pagina({
       titel: titelVan(label),
-      beschrijving: `${label} bij les ${code} ${i.titel}, informatica ${niveauTekst(i.niveau.split(' ')[0])}.`,
+      beschrijving: `${label} bij les ${code} ${i.titel}, informatica ${niveauTekst(i.niveau.split(' ')[0])}. ${leerdoelVan(code)}`.trim(),
       klasse: sleutel,
       inhoud,
     }))
@@ -545,9 +560,9 @@ function domeinStart(d) {
     const t = slo.eindtermen[c]
     return `<li><span class="letter">${c}</span><div><h3>${esc(t.naam)}</h3>${md.render(t.tekst, { stapel: [] })}<p><a href="${t.url}" rel="noopener">${c} bij SLO</a></p></div></li>`
   }).join('')
-  return `${vooraf ? `<section class="blok vooraf"><h2>Voor je begint</h2>${linkLessen(render(vooraf, d.bestand), (c) => info.has(c))}</section>\n` : ''}<section class="blok"><h2>Eindtermen</h2>
+  return { vooraf: vooraf ? `<section class="blok vooraf"><h2>Voor je begint</h2>${linkLessen(render(vooraf, d.bestand), (c) => info.has(c))}</section>\n` : '', eindtermen: `<section class="blok"><h2>Eindtermen</h2>
 <p class="onder">Letterlijk uit de <a href="${slo.bron}" rel="noopener">handreiking schoolexamen van SLO</a>, geraadpleegd op ${esc(slo.geraadpleegd)}.</p>
-<ul class="eindtermen">${termen}</ul></section>`
+<ul class="eindtermen">${termen}</ul></section>` }
 }
 
 const plaatsVan = (d) => (d.letter === 'S' && d.groep === 'kern' ? 0 : 1)
@@ -604,7 +619,7 @@ function voorpagina() {
 <p>De lessen zijn gemaakt met hulp van AI. Bij elke misconceptie in een lesplan staat het onderzoek waar ze vandaan komt.${config.antwoorden ? '' : ' De antwoorden staan niet op deze site, zodat je de werkbladen ook als huiswerk kunt geven.'} Werkvormen van anderen, zoals Informatica Unplugged, staan bij <a href="/bronnen/">Bronnen</a>.</p>
 <p>In de dia's ga je met het pijltje naar rechts naar de volgende stap. Met <kbd>o</kbd> zie je alle dia's, en de presentatorweergave met notities open je via het menu linksonder.</p>
 </section>`
-  schrijf('/', pagina({ titel: `${config.titel}: alle lessen`, beschrijving: `${volgorde.length} lessen informatica voor havo en vwo, met decks, lesplannen en werkbladen.`, klasse: 'home', inhoud }))
+  schrijf('/', pagina({ titel: `${config.titel}: alle lessen`, beschrijving: `${volgorde.length} lessen informatica voor havo en vwo, met dia's, lesplannen en werkbladen.`, klasse: 'home', inhoud }))
 }
 
 function domeinPagina(d) {
@@ -614,6 +629,7 @@ function domeinPagina(d) {
     if (!units.length || units.at(-1).code !== u.code) units.push({ ...u, rijen: [] })
     units.at(-1).rijen.push(r)
   }
+  const { vooraf, eindtermen } = domeinStart(d)
   const intro = d.intro && !d.start ? `<div class="tekst intro">${render(d.intro, join(root, 'curriculum.md'))}</div>` : ''
   const inhoud = `<section class="paneel">
 <p class="pad"><a href="/">Alle domeinen</a></p>
@@ -622,9 +638,10 @@ function domeinPagina(d) {
 ${d.start ? `<div class="lead">${render(d.start.intro, d.bestand)}</div>` : ''}
 </section>
 ${intro}
-${domeinStart(d)}
+${vooraf}
 ${units.map((u) => `<section class="blok"><h2>${esc(u.code)} ${esc(u.naam)}</h2>${d.start?.delen.has(u.code) ? `<div class="unit-intro">${render(d.start.delen.get(u.code), d.bestand)}</div>` : ''}<ul class="lijst">${u.rijen.map(lesRij).join('')}</ul></section>`).join('\n')}
-${toetsLijst(toetsdomeinen.find((t) => t.slug === d.slug), 'Toetsen')}`
+${toetsLijst(toetsdomeinen.find((t) => t.slug === d.slug), 'Toetsen')}
+${eindtermen}`
   schrijf(`/domein/${d.slug}/`, pagina({ titel: `${d.letter} ${d.naam} | ${config.titel}`, beschrijving: `Lessen informatica, domein ${d.letter} ${d.naam}: ${aantallen(d.rijen)}.`, klasse: 'domein', inhoud }))
 }
 
@@ -647,7 +664,7 @@ function lesmodelPagina() {
 
 function bronnenPagina() {
   const bestand = join(root, 'bronnen.md')
-  schrijf('/bronnen/', pagina({ titel: `Bronnen | ${config.titel}`, inhoud: `<article class="tekst los">${render(readFileSync(bestand, 'utf8'), bestand)}</article>` }))
+  schrijf('/bronnen/', pagina({ titel: `Bronnen | ${config.titel}`, inhoud: `<article class="tekst los">${stapelTabellen(render(readFileSync(bestand, 'utf8'), bestand))}</article>` }))
 }
 
 function nietGevondenPagina() {
@@ -886,16 +903,22 @@ const visBlok = (t, v) => md.render(zonderOpen(t ?? ''), visMd(v))
 const visRegel = (t, v) => md.renderInline(zonderOpen(t ?? ''), visMd(v))
 const visBuur = (w, rel) => (w ? `<a href="${visPad(w)}" rel="${rel}"><small>${rel === 'prev' ? 'Vorige' : 'Volgende'}</small>${esc(w.titel)}</a>` : '<span></span>')
 
+function visKop(v, les) {
+  const { vraag, rest: intro } = splitsVraag(v.intro ?? '')
+  return `<section class="paneel vis-kop">
+<p class="pad"><a href="/visualisaties/">Zelf proberen</a> <span aria-hidden="true">/</span> <a href="/les/${v.code}/">${esc(v.code)} ${esc(les.titel)}</a></p>
+<h1>${esc(v.titel)}</h1>
+${vraag ? `<p class="vis-vraag">${visRegel(vraag, v)}</p>` : ''}
+${intro ? `<div class="lead">${visBlok(intro, v)}</div>` : ''}
+</section>`
+}
+
 function visPagina(v, { vorige, volgende, kopExtra }) {
   const i = info.get(v.code)
   const data = { id: v.id, stappen: v.stappen, stappenMax: v.stappenMax, instellingen: v.instellingen, onderschriften: v.onderschriften?.map((t) => visRegel(t, v)) }
   const begrippen = (v.begrippen ?? []).map((b) => `<div><dt>${visRegel(b.term, v)}</dt><dd>${visRegel(b.uitleg, v)}</dd></div>`).join('')
   const opdrachten = (v.opdrachten ?? []).map((o) => `<li><div class="vraag">${visRegel(o.vraag, v)}</div>${o.antwoord ? `<details><summary>Wat zie je?</summary><div>${visRegel(o.antwoord, v)}</div></details>` : ''}</li>`).join('')
-  const inhoud = `<section class="paneel vis-kop">
-<p class="pad"><a href="/visualisaties/">Zelf proberen</a> <span aria-hidden="true">/</span> <a href="/les/${v.code}/">${esc(v.code)} ${esc(i.titel)}</a></p>
-<h1>${esc(v.titel)}</h1>
-${v.intro ? `<div class="lead">${visBlok(v.intro, v)}</div>` : ''}
-</section>
+  const inhoud = `${visKop(v, i)}
 ${begrippen ? `<details class="vis-begrippen"><summary><span class="titel">Wat je moet weten</span><span class="termen">${(v.begrippen ?? []).map((b) => `<span>${visRegel(b.term, v)}</span>`).join('')}</span></summary><dl>${begrippen}</dl></details>` : ''}
 <div id="verkenner" class="verkenner"><noscript><p class="melding">Voor deze visualisatie heb je JavaScript nodig.</p></noscript></div>
 <script type="application/json" id="vis-data">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
@@ -914,7 +937,10 @@ ${v.kern ? `<section class="blok vis-kern"><h2>Waar het om gaat</h2>${visBlok(v.
 
 const metVis = (d) => d.rijen.map((r) => r.code).filter((c) => info.get(c).domein === d && (visPerLes.get(c) ?? []).length)
 const metVisualisaties = (groep) => groepOpLetter(groep).filter((d) => metVis(d).length)
-const visItem = (v, metCode) => `<li data-zoek="${esc(`${v.titel} ${v.code} ${info.get(v.code).titel}`.toLowerCase())}"><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}${metCode ? ` <span class="code">${esc(v.code)}</span>` : ''}</span></a></li>`
+const visItem = (v, metCode) => {
+  const { vraag } = splitsVraag(v.intro ?? '')
+  return `<li data-zoek="${esc([v.titel, v.code, info.get(v.code).titel, vraag].filter(Boolean).join(' ').toLowerCase())}"><a href="${visPad(v)}"><span class="naam">${esc(v.titel)}${metCode ? ` <span class="code">${esc(v.code)}</span>` : ''}${vraag ? `<small>${visRegel(vraag, v)}</small>` : ''}</span></a></li>`
+}
 
 function visDomein(d) {
   const cs = metVis(d)
