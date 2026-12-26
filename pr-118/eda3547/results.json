@@ -1,0 +1,1293 @@
+{
+  "version": 3,
+  "sha": "eda3547a884b7820cb13c0956d01d4264cb312d4",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-118.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D2.3 opens with what the student learns",
+      "path": "/les/D2.3/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je kiest slimme voorbeelden om te controleren of je programma doet wat het moet doen.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je kiest slimme voorbeelden om te controleren of je programma doet wat het moet doen.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Testen"
+        },
+        {
+          "kind": "removed",
+          "text": "Testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma testen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle tests kloppen. Is je programma dan goed?"
+        }
+      ],
+      "path": "/dia/D2.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Testen"
+        },
+        {
+          "kind": "removed",
+          "text": "Testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma testen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle tests kloppen. Is je programma dan goed?"
+        }
+      ],
+      "path": "/dia/D2.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Testen"
+        },
+        {
+          "kind": "removed",
+          "text": "Testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma testen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle tests kloppen. Is je programma dan goed?"
+        }
+      ],
+      "path": "/dia/D2.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Testen"
+        },
+        {
+          "kind": "removed",
+          "text": "Testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma testen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle tests kloppen. Is je programma dan goed?"
+        }
+      ],
+      "path": "/dia/D2.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Andermans code aanpassen"
+        },
+        {
+          "kind": "removed",
+          "text": "Eerst begrijpen, dan veranderen"
+        },
+        {
+          "kind": "added",
+          "text": "De code van iemand anders aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "Twee nieuwe regels. Waar zet je ze?"
+        }
+      ],
+      "path": "/dia/D2.4/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Andermans code aanpassen"
+        },
+        {
+          "kind": "removed",
+          "text": "Eerst begrijpen, dan veranderen"
+        },
+        {
+          "kind": "added",
+          "text": "De code van iemand anders aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "Twee nieuwe regels. Waar zet je ze?"
+        }
+      ],
+      "path": "/dia/D2.4/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Andermans code aanpassen"
+        },
+        {
+          "kind": "removed",
+          "text": "Eerst begrijpen, dan veranderen"
+        },
+        {
+          "kind": "added",
+          "text": "De code van iemand anders aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "Twee nieuwe regels. Waar zet je ze?"
+        }
+      ],
+      "path": "/dia/D2.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Andermans code aanpassen"
+        },
+        {
+          "kind": "removed",
+          "text": "Eerst begrijpen, dan veranderen"
+        },
+        {
+          "kind": "added",
+          "text": "De code van iemand anders aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "Twee nieuwe regels. Waar zet je ze?"
+        }
+      ],
+      "path": "/dia/D2.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Testen: testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Andermans code aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "De code van iemand anders aanpassen"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Testen: testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Andermans code aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "De code van iemand anders aanpassen"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.3 Testen: testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.3 Je programma testen"
+        }
+      ],
+      "path": "/les/D2.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.3 Testen: testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.3 Je programma testen"
+        }
+      ],
+      "path": "/les/D2.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.3 Testen: testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.3 Je programma testen"
+        }
+      ],
+      "path": "/les/D2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.3 Testen: testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.3 Je programma testen"
+        }
+      ],
+      "path": "/les/D2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.3 Testen: testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.3 Je programma testen"
+        }
+      ],
+      "path": "/les/D2.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.3 Testen: testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.3 Je programma testen"
+        }
+      ],
+      "path": "/les/D2.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.3 Testen: testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.3 Je programma testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D2.3: Testen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D2.3: Je programma testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "f. (I) \"Hij werkt.\" Haar drie tests kloppen alle drie. Ze heeft twee gewone gevallen en één ongeldige invoer getest, en geen enkele rand."
+        },
+        {
+          "kind": "added",
+          "text": "f. (I) Nee. Haar drie tests kloppen alle drie. Ze heeft twee gewone gevallen en één ongeldige invoer getest, en geen enkele rand."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.4 Andermans code aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.4 De code van iemand anders aanpassen"
+        }
+      ],
+      "path": "/les/D2.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.3 Testen: testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.3 Je programma testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D2.3: Testen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D2.3: Je programma testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "f. (I) \"Hij werkt.\" Haar drie tests kloppen alle drie. Ze heeft twee gewone gevallen en één ongeldige invoer getest, en geen enkele rand."
+        },
+        {
+          "kind": "added",
+          "text": "f. (I) Nee. Haar drie tests kloppen alle drie. Ze heeft twee gewone gevallen en één ongeldige invoer getest, en geen enkele rand."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.4 Andermans code aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.4 De code van iemand anders aanpassen"
+        }
+      ],
+      "path": "/les/D2.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 8,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.3 Testen: testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.3 Je programma testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.2 Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "D2.2 Debuggen: fouten in code vinden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.4 Andermans code aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.4 De code van iemand anders aanpassen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4 en 13 zijn interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Versie A rekent 5,5 als onvoldoende, B rekent 10 als ongeldig, C rekent alles onder de 1 als onvoldoende. Ga je van de slide af, dan zijn de tests gewist."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4 en 13 zijn interactief: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Versie A rekent 5,5 als onvoldoende, B rekent 10 als ongeldig, C rekent alles onder de 1 als onvoldoende. Ga je van de slide af, dan zijn de tests gewist."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbinding: een test is het naspelen uit D2.2, met een verwachte uitkomst. De assert op slide 11 is het opnieuw testen uit D1.24, maar dan door de computer."
+        },
+        {
+          "kind": "added",
+          "text": "Verbinding: een test is het naspelen uit de les over debuggen (D2.2), met een verwachte uitkomst. De assert op slide 11 is het opnieuw testen uit het practicum (D1.24), maar dan door de computer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Ik lees de code niet. Ik lees de eis.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Drie groepen, dus drie gewone waarden: 8, 30 en 70. Ik verwacht kind, volwassene, senior.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Waar houdt kind op? Bij 11. Volwassene begint bij 12. Aan elke kant één.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"De tweede grens: 64 is nog volwassene, 65 is senior.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Wat mag niet? Een leeftijd onder de 0: ongeldig.\""
+        },
+        {
+          "kind": "removed",
+          "text": "vóór 5 \"Verwacht is vol en ik heb nog niets uitgevoerd. Wie durft te zeggen dat alle negen kloppen?\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Acht kloppen. Bij 65 verwacht ik senior en krijg ik volwassene: een fout op de rand.\""
+        },
+        {
+          "kind": "removed",
+          "text": "na 5 \"Had ik verwacht pas na het uitvoeren ingevuld, dan had ik deze fout goedgekeurd.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen staan op de slide, de vragen vóór een klik in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"assert betekent: ik beweer dat dit waar is. Is het waar, dan gebeurt er niets. Geen nieuws is goed nieuws.\""
+        },
+        {
+          "kind": "removed",
+          "text": "vóór 1 \"Regel 11 en 12 kloppen. Wat gebeurt er bij regel 13?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Niet waar: het programma stopt met een AssertionError op regel 13. De print komt niet meer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik herstel de functie en voer opnieuw uit. Nu zie ik alleen mijn print. Deze tests bewaar ik.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit moet in de les af. Havo: 2a tot en met 2e. Vwo: 4a tot en met 4c."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 Verzendkosten: testtabel, de fout vinden en herstellen in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "2 Verzendkosten: testtabel, de fout vinden en herstellen in de les 2a tot en met 2e huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3b tot en met 3d De asserts uitvoeren en aanvullen huiswerk huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Randen bij een lijst, en een gat in de eis extra 4a tot en met 4c in de les, rest thuis"
+        },
+        {
+          "kind": "added",
+          "text": "3b tot en met 3d De asserts uitvoeren en aanvullen huiswerk 3b en 3c huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "4 Randen bij een lijst, en een gat in de eis extra 4a tot en met 4d in de les, rest thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 25 minuten, met een computer. Opdracht 2 en 4 kunnen op papier: de leerling spoort de code om \"gekregen\" te vinden."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 30 minuten, met een computer. Wie thuis geen computer heeft, volgt de code met de hand en schrijft op wat er zou verschijnen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Twee randgevallen aan dezelfde kant (120 en 121) of 120 als gewoon geval: het paar zit er nog niet in. Is minder dan 80% goed bij vraag 1, begin D2.4 met één eis waarbij de klas het paar op het wisbordje schrijft. Is minder dan 80% goed bij vraag 3, laat de klas daar eerst bij één rij voorspellen wat de assert doet."
+        },
+        {
+          "kind": "added",
+          "text": "Twee randgevallen aan dezelfde kant (120 en 121) of 120 als gewoon geval: het paar zit er nog niet in. Is minder dan 80% goed bij vraag 1, begin de volgende les (D2.4) met één eis waarbij de klas het paar op het wisbordje schrijft. Is minder dan 80% goed bij vraag 3, laat de klas daar eerst bij één rij voorspellen wat de assert doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: kiest randgevallen bij een functie met een lijst (opdracht 4) en ontdekt dat een test ook een gat in de eis kan aanwijzen. Thuis opdracht 5: invoer die geen getal is."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: kiest randgevallen bij een functie met een lijst (opdracht 4) en ontdekt dat een test ook een gat in de eis kan aanwijzen. Thuis opdracht 2 en opdracht 5: invoer die geen getal is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.4 Andermans code aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.4 De code van iemand anders aanpassen"
+        }
+      ],
+      "path": "/les/D2.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.3 Testen: testgevallen en randen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.3 Je programma testen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.2 Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "D2.2 Debuggen: fouten in code vinden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.4 Andermans code aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.4 De code van iemand anders aanpassen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4 en 13 zijn interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Versie A rekent 5,5 als onvoldoende, B rekent 10 als ongeldig, C rekent alles onder de 1 als onvoldoende. Ga je van de slide af, dan zijn de tests gewist."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4 en 13 zijn interactief: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Versie A rekent 5,5 als onvoldoende, B rekent 10 als ongeldig, C rekent alles onder de 1 als onvoldoende. Ga je van de slide af, dan zijn de tests gewist."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbinding: een test is het naspelen uit D2.2, met een verwachte uitkomst. De assert op slide 11 is het opnieuw testen uit D1.24, maar dan door de computer."
+        },
+        {
+          "kind": "added",
+          "text": "Verbinding: een test is het naspelen uit de les over debuggen (D2.2), met een verwachte uitkomst. De assert op slide 11 is het opnieuw testen uit het practicum (D1.24), maar dan door de computer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Ik lees de code niet. Ik lees de eis.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Drie groepen, dus drie gewone waarden: 8, 30 en 70. Ik verwacht kind, volwassene, senior.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Waar houdt kind op? Bij 11. Volwassene begint bij 12. Aan elke kant één.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"De tweede grens: 64 is nog volwassene, 65 is senior.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Wat mag niet? Een leeftijd onder de 0: ongeldig.\""
+        },
+        {
+          "kind": "removed",
+          "text": "vóór 5 \"Verwacht is vol en ik heb nog niets uitgevoerd. Wie durft te zeggen dat alle negen kloppen?\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Acht kloppen. Bij 65 verwacht ik senior en krijg ik volwassene: een fout op de rand.\""
+        },
+        {
+          "kind": "removed",
+          "text": "na 5 \"Had ik verwacht pas na het uitvoeren ingevuld, dan had ik deze fout goedgekeurd.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen staan op de slide, de vragen vóór een klik in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"assert betekent: ik beweer dat dit waar is. Is het waar, dan gebeurt er niets. Geen nieuws is goed nieuws.\""
+        },
+        {
+          "kind": "removed",
+          "text": "vóór 1 \"Regel 11 en 12 kloppen. Wat gebeurt er bij regel 13?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Niet waar: het programma stopt met een AssertionError op regel 13. De print komt niet meer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik herstel de functie en voer opnieuw uit. Nu zie ik alleen mijn print. Deze tests bewaar ik.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit moet in de les af. Havo: 2a tot en met 2e. Vwo: 4a tot en met 4c."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 Verzendkosten: testtabel, de fout vinden en herstellen in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "2 Verzendkosten: testtabel, de fout vinden en herstellen in de les 2a tot en met 2e huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3b tot en met 3d De asserts uitvoeren en aanvullen huiswerk huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Randen bij een lijst, en een gat in de eis extra 4a tot en met 4c in de les, rest thuis"
+        },
+        {
+          "kind": "added",
+          "text": "3b tot en met 3d De asserts uitvoeren en aanvullen huiswerk 3b en 3c huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "4 Randen bij een lijst, en een gat in de eis extra 4a tot en met 4d in de les, rest thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 25 minuten, met een computer. Opdracht 2 en 4 kunnen op papier: de leerling spoort de code om \"gekregen\" te vinden."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 30 minuten, met een computer. Wie thuis geen computer heeft, volgt de code met de hand en schrijft op wat er zou verschijnen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Twee randgevallen aan dezelfde kant (120 en 121) of 120 als gewoon geval: het paar zit er nog niet in. Is minder dan 80% goed bij vraag 1, begin D2.4 met één eis waarbij de klas het paar op het wisbordje schrijft. Is minder dan 80% goed bij vraag 3, laat de klas daar eerst bij één rij voorspellen wat de assert doet."
+        },
+        {
+          "kind": "added",
+          "text": "Twee randgevallen aan dezelfde kant (120 en 121) of 120 als gewoon geval: het paar zit er nog niet in. Is minder dan 80% goed bij vraag 1, begin de volgende les (D2.4) met één eis waarbij de klas het paar op het wisbordje schrijft. Is minder dan 80% goed bij vraag 3, laat de klas daar eerst bij één rij voorspellen wat de assert doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: kiest randgevallen bij een functie met een lijst (opdracht 4) en ontdekt dat een test ook een gat in de eis kan aanwijzen. Thuis opdracht 5: invoer die geen getal is."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: kiest randgevallen bij een functie met een lijst (opdracht 4) en ontdekt dat een test ook een gat in de eis kan aanwijzen. Thuis opdracht 2 en opdracht 5: invoer die geen getal is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.4 Andermans code aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.4 De code van iemand anders aanpassen"
+        }
+      ],
+      "path": "/les/D2.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
