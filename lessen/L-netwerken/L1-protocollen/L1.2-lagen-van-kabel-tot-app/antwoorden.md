@@ -129,6 +129,14 @@ Veelgemaakte fouten: `pakketje["inhoud"]["van"]` gebruiken in plaats van `pakket
 
 **b.** (I) Het internet is gebouwd met de vier lagen van het TCP/IP-model; in de praktijk zitten sessie en presentatie in de toepassing zelf. Voor het begrijpen van het internet zijn vier lagen genoeg; de zeven lagen zijn vooral een leermodel.
 
+## Opdracht 7
+
+**a.** (I) Met de poort in de kop transport. De router houdt bij welk apparaat welke poort gebruikte. Deze router leest dus meer dan verbinding en internet.
+
+**b.** (I) De router verandert op de heenweg een van de twee poorten in een vrij nummer. Hij onthoudt de oude en de nieuwe, en zet op de terugweg de oude terug. Dit heet NAPT, een vorm van NAT. Bron: P. Srisuresh & K. Egevang (2001), RFC 3022, sectie 2.2 (https://www.rfc-editor.org/rfc/rfc3022.txt).
+
+Goed is elk idee waarbij de router iets onthoudt van de heenweg en op de terugweg de poort gebruikt.
+
 ## Exit-ticket
 
 1. (R) Doel 1. Van buiten naar binnen: verbinding (wifi of kabel), internet (IP), transport (TCP), toepassing (HTTP). Goed is de volgorde en minstens twee protocollen. Veelgemaakte antwoorden: de volgorde van binnen naar buiten, of "router" en "server" als laag.

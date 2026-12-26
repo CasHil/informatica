@@ -30,7 +30,7 @@ Waarom dit ertoe doet: wie de lagen kent, ziet waarom een router je pagina nooit
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over E1.6 | Schrijft een letter op |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over de netwerklagen | Schrijft een letter op |
 | 0:04 | Ontdekken | 3 tot 5 | Toont het pakketje, bespreekt na | Bepaalt in tweetallen wie welke regel leest |
 | 0:12 | De naam: kop | 6 | Noemt het woord | Schrijft het woord op |
 | 0:13 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
@@ -83,15 +83,7 @@ Had een deel van de klas op het exit-ticket van L1.1 alleen "een afspraak" gesch
 
 **Slide 10, 6 minuten.** De reis van het pakketje, één klik per denkstap. Vraag vóór elke klik: "Wat verandert er nu?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het pakketje is bij router-thuis. De router leest alleen verbinding en internet, de gele rijen. Hij ziet Aan 198.51.100.7 en kiest een buur. Hij maakt een nieuwe kop verbinding: van router-thuis naar router-aanbieder." |
-| 2 | "Weer een router, weer een nieuwe kop verbinding. Het adres is niet veranderd. Deze router weet nog steeds niet wat er in het bericht staat." |
-| 3 | "Het pakketje is heel aangekomen. Nu pakt de server uit, van buiten naar binnen." |
-| 4 | "Verbinding leest zijn kop: dit komt van router-aanbieder, voor mij." |
-| 5 | "Verbinding haalt zijn kop weg. Nu leest internet: Aan is mijn adres." |
-| 6 | "Internet haalt zijn kop weg. Nu transport: poort 80, het webprogramma. Daar kom ik zo op terug." |
-| 7 | "Transport haalt zijn kop weg. Alleen het bericht blijft over, voor het webprogramma." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Wat bij Sam is ingepakt, wordt aan de overkant van buiten naar binnen uitgepakt. Elke laag praat met dezelfde laag aan de andere kant." Vraagt iemand wat een poort is, zeg dan: "Dat komt zo."
 
@@ -102,7 +94,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1a | 6 | Leest router-thuis regel 4, `GET /over.html`? (ja of nee) | Nee | 1 | Zeg: een router leest alleen de regels die hij nodig heeft om door te sturen, regel 1 en 2 |
-| 1 | 9 | De kop zegt Van en Aan, bijvoorbeeld 192.0.2.10. Welke laag? | C (internet) | 1 | Slide 8, klik 2 en 3: wijs de rij aan en lees "de kop bevat" voor |
+| 1 | 9 | Een kop heeft het adres 192.0.2.10. Welke laag? | C (internet) | 1 | Slide 8, klik 2 en 3: wijs de rij aan en lees "de kop bevat" voor |
 | 1b | 9 | Is een router een laag? (ja of nee) | Nee | 1 | Zeg: een laag is een taak. De laptop doet er vier, de router twee |
 | 2 | 11 | Wat is bij de server nog hetzelfde als bij Sam? | B (internet, transport en het bericht) | 2 | Slide 10, klik 1 en 2, met de vinger op de rij verbinding |
 | 3 | 13 | Welke kop kiest het programma? | D (transport) | 1 | Slide 12, klik 1 en 2: één adres, twee poorten |
@@ -127,7 +119,7 @@ Jij doet slide 10 voor; bij controle 2 redeneert de klas samen welke kop gelijk 
 
 **Slide 16, 12 minuten.** Begin pas als controle 2 tot en met 4 goed gingen. Anders maak je eerst opdracht 1a samen en kort je in tot 9 minuten. Alles in de les kan op papier; alleen opdracht 5 vraagt een computer met Python.
 
-De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 5. De tabel met de vier lagen staat op het werkblad.
+De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, doet opdracht 5a op papier. Achter op het werkblad staan hints: die lees je voordat je je buur of mij vraagt.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -137,8 +129,9 @@ De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1, 3 en 
 | 4 | verdieping | Redeneren over de lagen | huiswerk, extra | in de les (5 min) |
 | 5 | synthese | Python: inpakken en uitpakken | huiswerk, a tot en met e | huiswerk, a tot en met g |
 | 6 | verdieping | Het model met zeven lagen | extra | huiswerk (5 min) |
+| 7 | synthese | Eén adres voor het hele huis | extra | extra |
 
-Huiswerk: havo ongeveer 20 minuten (opdracht 5a tot en met 5e), vwo ongeveer 25 minuten (opdracht 5 en 6). Opdracht 5 gebruikt alleen dictionaries, functies, `for` en `range`.
+Huiswerk: havo ongeveer 20 minuten (opdracht 5a tot en met 5e), vwo ongeveer 25 minuten (opdracht 5 en 6). Opdracht 5 gebruikt alleen dictionaries, functies, `for` en `range`. Wie thuis geen computer heeft, doet 5a op papier en de rest op school.
 
 Wie bij controle 2 of 3 onder de 80% zat, maakt de eerste minuten met jou opdracht 1. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
@@ -146,7 +139,7 @@ Wie bij controle 2 of 3 onder de 80% zat, maakt de eerste minuten met jou opdrac
 
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
-1. Noem de vier lagen, van buiten naar binnen, met bij twee lagen een protocol. (doel 1: verbinding, internet, transport, toepassing, met minstens twee protocollen)
+1. Noem de vier lagen van buiten naar binnen. Geef twee protocollen. (doel 1: verbinding, internet, transport, toepassing, met minstens twee protocollen)
 2. Een router stuurt een pakketje door. Welke kop is nieuw? (doel 2: de kop verbinding)
 3. Waarom hoeft een app niets te weten van wifi of een kabel? (doel 3: elke laag gebruikt alleen zijn eigen kop; de lagen eronder regelen het)
 4. Wat snap je nog niet helemaal?
@@ -159,7 +152,7 @@ Na de les: vraag 1 goed … %, volgorde fout … %. Vraag 2: kop verbinding … 
 
 - **Havo:** de lagen en koppen benoemen en volgen (opdracht 1 tot en met 3). Python (5a tot en met 5e) is huiswerk.
 - **Vwo:** redeneren over het ontwerp van de lagen (opdracht 4), de reis in Python nabouwen met een lus (5f en 5g) en het OSI-model vergelijken (6).
-- **Sneller klaar:** opdracht 5 of 6.
+- **Sneller klaar:** opdracht 5a, 6 of 7.
 - **Meer steun nodig:** opdracht 1 samen met de tabel; doe 1c eerst voor.
 
 ## Misconcepties
@@ -176,8 +169,8 @@ Na de les: vraag 1 goed … %, volgorde fout … %. Vraag 2: kop verbinding … 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; bovenaan het ontdekken).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print het deel "Ontdekken" op een los blad en deel dat uit bij slide 3. De rest verklapt wie wat leest: deel die uit na slide 6.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Een computer met Python voor opdracht 5 (thuis).
 - De IP-adressen komen uit 192.0.2.0/24 en 198.51.100.0/24, die voor voorbeelden zijn gereserveerd (J. Arkko, M. Cotton & L. Vegoda (2010), RFC 5737, https://www.rfc-editor.org/rfc/rfc5737, geraadpleegd 2026-12-08).
 - Poort 80 (web), 25 (mail) en 53 (naamdienst) zijn de vaste poorten van HTTP, SMTP en DNS. Poort 50312 is een voorbeeld van een nummer dat het besturingssysteem zelf kiest (IANA, Service Name and Transport Protocol Port Number Registry; RFC 6335, https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml, geraadpleegd 2026-12-08).

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunic
 layout: cover
 ---
 
-# Lagen: van kabel tot app
+# Netwerklagen: van kabel tot app
 
-Wie leest welke kop?
+Wie leest wat op een pakketje?
 
 <!--
 Les L1.2. Vorige les: L1.1 Protocollen: afspraken tussen computers. Volgende les: L1.3 Wat als een pakketje zoekraakt?.
@@ -22,7 +22,7 @@ clicks: 1
 
 # Welke laag zet Aan en Van op het pakketje?
 
-Dit ken je uit de kernlessen over netwerken. Schrijf de letter op je wisbordje.
+Dit ken je uit de eerdere lessen over netwerken.
 
 <Keuze :opties="['Verbinding', 'Internet', 'Transport', 'Toepassing']" :goed="1" />
 
@@ -51,6 +51,8 @@ layout: default
 
 Sam stuurt dit pakketje. Het gaat via **router-thuis** naar een server.
 
+Maak met je buur a tot en met c op het werkblad.
+
 <!--
 ONTDEKKEN (0:04 tot 0:07). Het pakketje staat ook op het werkblad bij "Ontdekken". Ik zeg nog niets over lagen of koppen. De lagen heten pas na de ontdekking.
 Opdracht in tweetallen, 3 minuten, op het werkblad: (1) Welke regels heeft router-thuis nodig om het pakketje door te sturen? Zet een kruis. (2) Welke regel is anders als het pakketje daarna bij de volgende router is? (3) Welke regels zijn alleen voor de computers aan het eind, niet voor de routers?
@@ -63,8 +65,6 @@ clicks: 1
 ---
 
 # Welke regels heeft router-thuis nodig?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Alle vier', 'Alleen regel 4', 'Regel 2 en 4', 'Regel 1 en 2']" :goed="3" />
 
@@ -79,12 +79,12 @@ Vraag: "Waarom hoeft de router regel 4 niet te lezen?" Omdat hij alleen moet wet
 clicks: 3
 ---
 
-# Wat leest wie? Wat is anders?
+# Wie leest wat? En wat verandert?
 
 <Voorspel :breed="370" :rijen="[
-  { code: 'router leest', uit: '1 en 2', bij: 'verbinding en internet' },
-  { code: 'na router anders', uit: 'regel 1', bij: 'de volgende buur' },
-  { code: 'regel 3 en 4 lezen', uit: 'server', bij: 'alleen het eind' },
+  { code: 'router-thuis leest', uit: '1 en 2', bij: 'verbinding en internet' },
+  { code: 'na de router anders', uit: 'regel 1', bij: 'de volgende buur' },
+  { code: 'wie leest 3 en 4?', uit: 'server', bij: 'alleen het eind' },
 ]" />
 
 <!--
@@ -101,6 +101,8 @@ build: words
 
 # Elke laag heeft zijn eigen <Marker>kop</Marker>
 
+Een kop is de regel die een laag erbij zet.
+
 <!--
 DE NAAM (0:12). Regel 1, 2 en 3 zijn de koppen van verbinding, internet en transport. Regel 4 hoort bij de laag toepassing: dat is het bericht zelf. In E1.6 heette dit de buitenkant van het pakketje en in E1.8 kopregels bij HTTP: dat is dezelfde gedachte, nu voor elke laag.
 Een laag leest alleen zijn eigen kop. Dat verklaart waarom een router de pagina niet hoeft te openen.
@@ -116,9 +118,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: de vier lagen in volgorde
-- Aanwijzen: welke kop een router vervangt
-- Uitleggen: waarom je lagen kunt vervangen
+- De vier lagen op volgorde noemen
+- De kop aanwijzen die een router vervangt
+- Uitleggen waarom je een laag kunt vervangen
 
 </Stagger>
 
@@ -150,7 +152,7 @@ Wat hier nog niet aan bod komt: de zeven lagen van het OSI-model (alleen opdrach
 clicks: 1
 ---
 
-# De kop zegt Van en Aan, bijvoorbeeld 192.0.2.10. Welke laag?
+# Een kop heeft het adres 192.0.2.10. Welke laag?
 
 <Keuze :opties="['Verbinding', 'Toepassing', 'Internet', 'Transport']" :goed="2" />
 
@@ -263,35 +265,31 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 14 en laat ik zien wel
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk op het werkblad
 
-- Havo: 1, 2, 3
-- Vwo: 1, 3, 4
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo: opdracht 1, 2 en 3
+- Vwo: opdracht 1, 3 en 4
+- Eerst twee minuten alleen
+- Vast? Hint, buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5 (computer). Ik kijk mee.
-
-</div>
+Klaar? Doe 5a op papier. Thuis havo: 5a tot en met 5e. Thuis vwo: 5 en 6.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 2 tot en met 4 goed gingen.
 Eerst doen we regel 1 van opdracht 1a samen: "Wat staat er in regel 1?" De klas zet de laag op het wisbordje (goed: verbinding). Ik geef alleen een vraag als hulp.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5a op papier).
 Opdracht 1 voor iedereen (3 minuten). Havo daarna opdracht 2 (4 minuten) en 3 (3 minuten). Vwo slaat 2 over, doet 3 (3 minuten) en 4 (5 minuten).
 Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer.
-Huiswerk: opdracht 5 (computer) voor allebei, havo a tot en met e; opdracht 6 voor vwo.
+Huiswerk: opdracht 5 (computer) voor allebei, havo a tot en met e; opdracht 6 voor vwo. Opdracht 7 is extra, voor wie meer wil.
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
-1. Noem de vier lagen, van buiten naar binnen, met bij twee lagen een protocol
+1. Noem de vier lagen van buiten naar binnen. Geef twee protocollen.
 2. Een router stuurt door. Welke kop is nieuw?
 3. Waarom hoeft een app niets van wifi te weten?
 4. Wat snap je nog niet?
@@ -308,7 +306,7 @@ layout: end
 
 # En als een pakketje zoekraakt?
 
-Volgende les: betrouwbaar
+Volgende les: betrouwbaar versturen
 
 <!--
 AFSLUITING (0:49). Vooruitblik op L1.3, Betrouwbaar over een onbetrouwbaar net. De reis van het pakketje liep goed. Wat als een router het pakketje kwijtraakt of een kabel stuk is? Wie merkt dat, en wat gebeurt er dan? Dat is werk van de laag transport.
