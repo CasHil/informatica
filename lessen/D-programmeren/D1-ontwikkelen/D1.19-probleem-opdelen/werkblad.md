@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je knipt een groot programma in kleine stukken die je één voor één bouwt.
 
-> **Zo bouw je een groot programma.** Deel het probleem op in deeltaken: elke deeltaak begint met een werkwoord en doet één ding. Schrijf bij elke deeltaak een functiekaart: de naam, wat erin gaat en wat eruit komt. Schrijf dan eerst het hoofdprogramma (de regels buiten de functies, die ze aanroepen), geef elke functie een voorlopige versie, en maak daarna één functie tegelijk af.
+> **Zo bouw je een groot programma.** Deel het probleem op in deeltaken: elke deeltaak begint met een werkwoord en doet één ding. Leg je deeltaken naast de opdracht: hoort bij elke eis een deeltaak? Schrijf bij elke deeltaak een functiekaart: de naam, wat erin gaat en wat eruit komt. Schrijf dan eerst het hoofdprogramma (de regels buiten de functies, die ze aanroepen), geef elke functie een voorlopige versie. Dan kun je het programma meteen uitvoeren. Maak daarna één functie tegelijk af. Gaat er iets mis, dan zit de fout in de functie die je het laatst hebt veranderd. Een hoofdprogramma met voorlopige versies heet een geraamte.
 
 | naam | erin (parameters) | eruit (return) |
 | --- | --- | --- |
@@ -15,6 +15,19 @@ def geef_oordeel(score, aantal):    # voorlopige versie: goede naam, goede param
     return "nog niet af"            # en iets van de goede soort terug
 
 print(geef_oordeel(3, 3))           # los testen: straks moet hier "Alles goed!" uitkomen
+```
+
+> **Een functie met ja of nee als antwoord.** `True` en `False` zijn waarden, net als `8` of `"Sam"`. Schrijf ze met een hoofdletter en zonder aanhalingstekens. Een functie kan ze teruggeven, en de aanroep zet je dan achter `if`.
+
+```python
+def is_volwassen(leeftijd):
+    if leeftijd >= 18:
+        return True
+    else:
+        return False
+
+if is_volwassen(20):
+    print("Je mag naar binnen")
 ```
 
 ## Opdracht 1: het cijferrapport opdelen
@@ -110,6 +123,8 @@ Breid het programma van opdracht 2 uit met de derde deeltaak.
 | `is_over(7.5, 3)` | |
 
 **c.** Maak `is_over` af en test de functie los met de vier tests uit b. Schrijf op of Sam over is: ............
+
+Weet je nog uit D1.6? Moeten twee voorwaarden allebei waar zijn, dan zet je er `and` tussen.
 
 ## Opdracht 4: een wachtwoordtest opdelen (vwo)
 

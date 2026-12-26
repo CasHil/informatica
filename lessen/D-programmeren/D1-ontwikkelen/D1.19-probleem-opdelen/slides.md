@@ -13,7 +13,7 @@ Waar begin je als iets te groot is?
 
 <!--
 VOORAF. Les D1.19. Vorige les: bestanden lezen en schrijven (D1.18). Volgende les: leesbare code (D1.20).
-Klaarleggen: wisbordjes en stiften (één per tweetal bij het ontdekken, daarna één per leerling), werkblad D1.19, briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
+Klaarleggen: wisbordjes en stiften (één per tweetal bij het ontdekken, daarna één per leerling), werkblad D1.19, briefjes voor het exit-ticket. Deel het werkblad pas uit bij slide 13. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 -->
 
 ---
@@ -112,7 +112,7 @@ clicks: 2
 <!--
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: bij elke deeltaak hoort een functie, en van die functie schrijf ik drie dingen op voordat ik code typ: de naam, wat erin gaat, wat eruit komt. Dat noem ik de functiekaart.
 Klik 1: de namen. Een functie doet iets, dus de naam begint met een werkwoord: speel, stel, geef. "Toon de uitslag" is twee keer print. Dat is zo klein dat het in het hoofdprogramma blijft.
-Vuistregel (beloofd in D1.10): een deeltaak wordt een functie als hij één ding doet en je hem los kunt testen. Heb je het woord "en" nodig om te zeggen wat hij doet, dan deel je hem verder op.
+Vuistregel (beloofd in D1.10): een deeltaak wordt een functie als hij één ding doet en je hem los kunt testen. Heb je het woord "en" nodig om te zeggen wat hij doet, kijk dan of je hem verder kunt opdelen.
 Klik 2: erin en eruit. Erin zijn de parameters, eruit is wat return teruggeeft. Ik lees stel_vraag voor: "Er gaat één vraag in. Eruit komt True of False: goed of fout."
 speel_quiz roept zelf stel_vraag aan. Dat mag: een functie mag een andere functie gebruiken, net zoals hij print gebruikt.
 -->
@@ -139,7 +139,7 @@ clicks: 2
 
 # Schrijf eerst het hoofdprogramma
 
-Dat zijn de regels buiten de functies. Doe alsof alle functies al bestaan.
+Dat zijn de regels buiten de functies. Doe alsof die al bestaan. Met voorlopige versies heet het een geraamte.
 
 <Bouwplaats />
 
@@ -165,7 +165,11 @@ Goed is A: een voorlopige versie geeft iets terug van de soort die de kaart belo
 Wie B kiest, haalt print en return door elkaar (D1.11): de functie geeft dan None terug, en het hoofdprogramma print None.
 Wie C kiest: een kale return geeft ook None terug.
 Wie D kiest: na een def moet een ingesprongen blok komen, anders krijg je een IndentationError.
-Heeft minder dan 80% het goed, dan typ ik versie B in en voer ik uit. De klas ziet dan None verschijnen.
+Heeft minder dan 80% het goed, dan voer ik versie B uit. Zet dit klaar:
+def geef_oordeel(score, aantal):
+    print("nog niet af")
+print(geef_oordeel(3, 3))
+Er komt eerst nog niet af, en dan None.
 -->
 
 ---
@@ -179,9 +183,10 @@ clicks: 4
 <!--
 UITLEG stap 3 en VOORDOEN (0:23 tot 0:27). Eén nieuw idee: ik maak één functie tegelijk af, en test die los van de rest voordat ik verder ga.
 Klik 1: "Ik begin met geef_oordeel. Die kan ik testen zonder de rest: ik roep hem zelf aan met getallen waarvan ik de uitkomst al weet. Drie van de drie moet Alles goed zijn, twee van de drie Voldoende en nul Nog even oefenen." Een test heeft een invoer en een verwachte uitkomst, net als in D1.9.
+Wie vooruitloopt: "Bedenk een foute geef_oordeel die toch slaagt voor de test (3, 3)." Bijvoorbeeld een functie die altijd "Alles goed!" teruggeeft.
 Klik 2: "Nu het hele programma weer. De score is nog de voorlopige 0, maar het oordeel is echt."
 Klik 3: "Dan stel_vraag. Ik test hem met de eerste vraag en typ het goede antwoord. Er komt True uit, en bij een fout antwoord False."
-Ik loop de regels van het hoofdprogramma één voor één na en noem de waarden hardop. Voor klik 4: "Wat is er nog voorlopig?" De klas let op wat nog niet af is; een leerling verklaart het. Klik: "speel_quiz is de lus die stel_vraag gebruikt en de punten telt. Nu werkt alles."
+Ik loop de regels van het hoofdprogramma één voor één na en noem de waarden hardop. Voor klik 4: "Wat is er nog voorlopig?" De klas let op wat nog niet af is; een leerling verklaart het. Klik: "speel_quiz bepaalt de score. Daarvoor gebruikt hij stel_vraag. Nu werkt alles."
 "Gaat er iets mis, dan weet ik waar: in de functie die ik het laatst heb veranderd."
 -->
 
@@ -212,7 +217,8 @@ Werkblad opdracht 1. Eerst de boom, dan de kaarten, dan het hoofdprogramma.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:34). Werkblad opdracht 1.
-1a, de boom: de eerste deeltaak vul ik op het bord in en de klas zegt wat ik moet opschrijven (ik doe). De andere twee in tweetallen (wij doen). Bordjes omhoog met de drie deeltaken: reken het gemiddelde uit, tel de onvoldoendes, bepaal of Sam over is. Andere woorden zijn goed als elke deeltaak één ding doet.
+1a, de boom: de eerste deeltaak vul ik op het bord in en de klas zegt wat ik moet opschrijven (ik doe). De andere twee in tweetallen (wij doen). Bordjes omhoog met de drie deeltaken: reken het gemiddelde uit, tel de onvoldoendes, bepaal of Sam over is. Andere woorden zijn goed als elke deeltaak één ding doet. "Maak het rapport" is het hele probleem, geen deeltaak. Bij "reken uit en print" laat ik het woord "en" aanwijzen.
+Vraag: "Welke eis van de opdracht hoort bij welke deeltaak? Is er een eis over?"
 1b, de kaarten: gemiddelde samen, de andere twee in tweetallen.
 1c, het hoofdprogramma: alleen (jij doet). Dan klikken: de regel op het wisbordje.
 Goed: gem = gemiddelde(cijfers). Een andere naam voor het vakje is ook goed.
@@ -225,22 +231,22 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Het zelfstandig
 # Nu jij: bouw het rapport stap voor stap
 
 - Havo: opdracht 2
-- Vwo: opdracht 2, dan 4a tot 4d
+- Vwo: opdracht 4
 - Eerste twee minuten alleen, zonder hulp
 - Vast? Lees een hint, vraag je buur
 
-Thuis havo: 3. Thuis vwo: 3 en 5. Klaar? Opdracht 6.
+Thuis havo: 3. Thuis vwo: 2, 3 en 5. Klaar? Opdracht 6.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 5 goed ging.
-Opdracht 2 is op de computer: het geraamte overtypen, uitvoeren, dan één functie tegelijk afmaken en testen.
+Havo doet opdracht 2 op de computer: het geraamte overtypen, uitvoeren, dan één functie tegelijk afmaken en testen. Vwo doet opdracht 4 op papier.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik let op wie alles tegelijk typt en pas aan het eind uitvoert: "Wanneer heb je voor het laatst uitgevoerd?"
 Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
 Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a. Ik vraag bij het rondlopen "Hoe controleer je dat?".
 De hints staan op het werkblad. Helpt een hint en je buur niet, dan kom ik.
-Opdracht 3 is huiswerk voor iedereen. Vwo maakt ook opdracht 5 thuis.
+Opdracht 3 is huiswerk voor iedereen. Vwo maakt ook opdracht 2 en 5 thuis.
 -->
 
 ---
@@ -269,5 +275,5 @@ layout: end
 Volgende les: leesbare code
 
 <!--
-AFSLUITING (0:50). Vooruitblik op D1.20. Je programma is nu netjes opgedeeld. Maar snapt een klasgenoot over drie weken nog wat erin staat? En jijzelf?
+AFSLUITING (0:50, terwijl ik de briefjes ophaal). Vooruitblik op D1.20. Je programma is nu netjes opgedeeld. Maar snapt een klasgenoot over drie weken nog wat erin staat? En jijzelf?
 -->
