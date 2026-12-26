@@ -12,7 +12,7 @@ layout: cover
 Weet hij eigenlijk wat hij zegt?
 
 <!--
-Les I2.5. Vorige les: trainen, testen en waarom het misgaat (I2.4). Volgende les: past dit probleem bij AI (I2.6).
+Les I2.5. Vorige les: een AI-model trainen en testen (I2.4). Volgende les: past dit probleem bij AI (I2.6).
 Klaarleggen: wisbordjes en stiften, werkblad I2.5 (één per leerling), exit-tickets.
 -->
 
