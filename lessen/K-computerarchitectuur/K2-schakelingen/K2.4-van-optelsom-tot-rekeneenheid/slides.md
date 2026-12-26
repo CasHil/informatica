@@ -12,7 +12,7 @@ layout: cover
 Hoe rekent een processor?
 
 <!--
-Les K2.4. Vorige les: onthouden met poorten, de flipflop (K2.3). Volgende les in het thema: K3.1 de instructieset.
+Les K2.4. Vorige les: de flipflop, hoe een chip één bit onthoudt (K2.3). Volgende les in het thema: K3.1 de instructieset.
 Klaarleggen: wisbordjes en stiften, werkblad K2.4 (één per leerling), briefjes voor het exit-ticket. Het werkblad deel ik pas uit bij slide 15.
 -->
 
