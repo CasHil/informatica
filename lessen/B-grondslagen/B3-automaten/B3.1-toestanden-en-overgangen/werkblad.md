@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je beschrijft met een tabel hoe een apparaat reageert op knoppen en munten.
+
 > **Zo lees je een overgangstabel.** Zoek de rij van de toestand waarin de machine nu zit, en de kolom van de invoer. Waar die twee elkaar kruisen, staat de volgende toestand. Doe dat voor elke invoer opnieuw, vanuit de nieuwe toestand.
 
 ## Opdracht 1: volg de kluis
@@ -121,3 +123,20 @@ Kies een apparaat thuis of op school met minstens drie toestanden, zoals een ver
 **b.** Maak de overgangstabel.
 
 **c.** Controleer je tabel met een rij van vier invoeren.
+
+**d.** Bestaat er een apparaat waarvoor een paar toestanden niet genoeg zijn? Geef een voorbeeld en leg uit.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk in de rij van de toestand waar je nu bent, niet waar je begon.
+- **Opdracht 1, hint 2.** Start in `leeg`. Bij B blijft de kluis `leeg`. Ga zo stap voor stap verder.
+- **Opdracht 2, hint 1.** Schrijf na elke druk de toestand op. Gebruik die bij de volgende druk.
+- **Opdracht 2, hint 2.** Bij c: kijk in de tabel in de kolom `kort`. Wat staat er in elke rij?
+- **Opdracht 3, hint 1.** Stel je het rolluik voor. Waar is het na **op**, als het nu midden staat?
+- **Opdracht 3, hint 2.** In de rij `midden` komt onder **op** de stand `boven`. Vul zo de andere vakjes in.
+- **Opdracht 4, hint 1.** Wat moet de kluis onthouden? Alleen hoeveel van de code al goed is.
+- **Opdracht 4, hint 2.** In `leeg` brengt A je naar `A`. Wat gebeurt er in `leeg` bij B?
+- **Opdracht 5, hint 1.** Wat moet het hek weten om te beslissen wat een duw doet?
+- **Opdracht 6, hint 1.** Kies een apparaat met knoppen. Welke standen kan het hebben?

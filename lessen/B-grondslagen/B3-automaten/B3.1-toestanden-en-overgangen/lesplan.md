@@ -22,7 +22,7 @@ Aan het eind van de les kan de leerling:
 2. met een overgangstabel de toestand **bepalen** na een rij invoer (toepassen). Je laat het zien door elke stap in de tabel te volgen.
 3. in eigen woorden **uitleggen** wat een toestand onthoudt en wat niet (begrijpen). Je laat het zien door in twee zinnen te zeggen waarom een draaihek niet hoeft te tellen.
 
-Waarom het ertoe doet: wasmachines, pinautomaten en verkeerslichten werken zo. Dit is de eerste stap naar de eindige automaat (B3.2 tot en met B3.4, B4.4). De doelen komen op slide 7: de klas vindt eerst zelf dat één woord genoeg is, daarna krijgt dat woord een naam.
+Waarom het ertoe doet: wasmachines, pinautomaten en verkeerslichten werken zo. Dit is de eerste stap naar de eindige automaat (in B3.2 tot en met B3.4 teken, herken en programmeer je die; ook in B4.4). De doelen komen op slide 7: de klas vindt eerst zelf dat één woord genoeg is, daarna krijgt dat woord een naam.
 
 ## Lesverloop in één oogopslag
 
@@ -77,13 +77,7 @@ Het langste stuk uitleg achter elkaar is de lamp op slide 10 en 11: 5 minuten, w
 
 **Slides 10 en 11, 5 minuten: de lamp.** De lamp begint uit; de invoer is kort, kort, lang, kort, kort. Zeg bij elke klik dezelfde drie zinnen: "In welke toestand ben ik? Wat komt er binnen? Wat zegt de tabel?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik ben uit. Er komt kort. Rij uit, kolom kort: zacht." |
-| 2 | "Ik ben zacht. Weer kort. Rij zacht, kolom kort: fel. Dezelfde invoer, een andere uitkomst, want ik was ergens anders." |
-| 3 | "Ik ben fel. Er komt lang. Rij fel, kolom lang: uit. De lamp weet niet meer hoe ver hij was, en dat hoeft ook niet." |
-| 4 | De klas zegt de toestand voordat je klikt: zacht. |
-| 5 | De klas zegt: fel. |
+De zinnen per klik staan in de notities.
 
 Een leerling verklaart daarna waarom kort bij zacht iets anders geeft dan kort bij uit. Tekenen en lezen van het plaatje komt volgende les.
 
@@ -121,7 +115,7 @@ Wat een fout antwoord betekent:
 
 Op de slide staat:
 
-- Havo: opdracht 2, 3 en 5. Vwo: opdracht 3 en 4.
+- Havo: opdracht 1d, 2, 3 en 5. Vwo: opdracht 1d, 3 en 4.
 - De eerste twee minuten werk je alleen.
 - Vast? Eerst je buur, dan ik.
 - Lastig? Begin met 1b. Klaar? Opdracht 6.
@@ -135,11 +129,11 @@ Op de slide staat:
 | 5 | Uitleggen wat de toestand onthoudt | in de les, 2 min. | huiswerk |
 | 6 | Een eigen apparaat bedenken | extra | extra |
 
-Huiswerk: vwo ongeveer 5 minuten (opdracht 2 en 5). Wie bij controle 3 of 4 onder de 80% zat, begint met jou aan opdracht 1b. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
+Huiswerk: vwo ongeveer 5 minuten (opdracht 2 en 5). Havo heeft geen huiswerk. Wie bij controle 3 of 4 onder de 80% zat, begint met jou aan opdracht 1b. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur.
+**Slide 18, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur.
 
 1. Een garagedeur heeft één knop; elke druk wisselt tussen open en dicht. Noem de toestanden en de invoer. (doel 1: open en dicht; drukken op de knop. Fout: de knop als toestand)
 2. Een rolluik staat boven, midden of onder. Het begint in het midden: op, op, neer, neer, neer. Waar staat het nu? (doel 2: onder)
@@ -170,7 +164,8 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 onder de 80%, begin d
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) op het grote scherm.
+- Per leerling: een [werkblad](werkblad.md), een wisbordje met stift en een briefje voor het exit-ticket.
+- Een bakje naamstokjes.
 - De automaat op slide 6, 11 en 15 komt ook terug in B3.2 en B3.3. Slide 15 bedien je zelf, in het venster dat de klas ziet.
 - Unplugged-alternatief: [Nooddienstregeling bij de spoorwegen](https://www.informaticaunplugged.nl/de-werkvormen/nooddienstregeling-bij-de-spoorwegen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten): een kaart met treinverbindingen A en B als toestandsdiagram, voor doel 1. Haal de PowerPoint en het werkblad van de site.

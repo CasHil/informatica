@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
 ---
 
-# Wat onthoudt een machine?
+# Toestanden
 
-Toestanden en overgangen
+Wat onthoudt een machine?
 
 <!--
 Les B3.1. Vorige les in dit domein: B2 (datastructuren). Volgende les: B3.2 Een automaat tekenen en lezen.
@@ -84,7 +84,7 @@ Iedereen houdt tegelijk zijn bordje omhoog, dan klik ik. Ik zeg nog niets over w
 clicks: 1
 ---
 
-# Nu mag er maar één woord op je bordje staan
+# Nu maar één woord op je bordje
 
 Verandert het? Veeg het weg en schrijf een nieuw woord.
 
@@ -234,7 +234,7 @@ VOORDOEN, hardop denken (0:18 tot 0:22). Eén klik per invoer. Drie zinnen, stee
 Klik 1: "Ik ben uit. Er komt kort. Tabel: rij uit, kolom kort: zacht."
 Klik 2: "Ik ben zacht. Er komt weer kort. Rij zacht, kolom kort: fel. Dezelfde invoer als net, maar nu fel, want ik was ergens anders."
 Klik 3: "Ik ben fel. Er komt lang. Rij fel, kolom lang: uit. Ik ben alles kwijt, en dat is prima: de lamp weet niet meer hoe ver hij was."
-Klik 4 en 5: de klas zegt de toestand voordat ik klik (voorspellen). Ik zeg waar ze op let: dezelfde invoer, een andere uitkomst (waarnemen). Daarna verklaart een leerling waarom kort bij zacht iets anders geeft dan kort bij uit.
+Klik 4 en 5: de klas zegt de toestand voordat ik klik (voorspellen): zacht, daarna fel. Ik zeg waar ze op let: dezelfde invoer, een andere uitkomst (waarnemen). Daarna verklaart een leerling waarom kort bij zacht iets anders geeft dan kort bij uit.
 Het plaatje is dezelfde tabel in een andere vorm (verbinding met slide 10). Tekenen en lezen doen we volgende les; hier kijken we alleen welke cirkel brandt.
 -->
 
@@ -242,7 +242,7 @@ Het plaatje is dezelfde tabel in een andere vorm (verbinding met slide 10). Teke
 clicks: 1
 ---
 
-# Lamp uit. Kort, kort, kort, lang, kort. Welke stand?
+# Lamp uit. Kort, kort, kort, lang, kort. Welke toestand?
 
 | Toestand | kort | lang |
 | --- | --- | --- |
@@ -265,7 +265,9 @@ Minder dan 80% goed: nog één rij samen, met de vinger op de tabel.
 clicks: 2
 ---
 
-# De kluis: ik, wij, jij
+# Volg samen de kluis
+
+De kluis begint leeg. Zoek bij elke invoer de nieuwe toestand.
 
 | Toestand | A | B |
 | --- | --- | --- |
@@ -363,14 +365,14 @@ Minder dan 80% goed: kort herhalen en bij het exit-ticket extra letten op vraag 
 
 # Nu jij: werk zelfstandig verder op het werkblad
 
-- Havo: opdracht 2, 3 en 5
-- Vwo: opdracht 3 en 4
+- Havo: opdracht 1d, 2, 3 en 5
+- Vwo: opdracht 1d, 3 en 4
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 1b. Klaar? Maak opdracht 6.
+Lastig? Begin met 1b. Klaar? Maak opdracht 6. Thuis vwo: 2 en 5.
 
 </div>
 
@@ -379,7 +381,7 @@ Lastig? Begin met 1b. Klaar? Maak opdracht 6.
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 3 en 4 goed gingen. Gaat het niet goed, dan doe ik eerst opdracht 1b klassikaal.
 Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Geen computer nodig. Opdracht 2 en 5 zijn voor vwo huiswerk.
 -->
@@ -393,7 +395,7 @@ Geen computer nodig. Opdracht 2 en 5 zijn voor vwo huiswerk.
 3. Moet het rolluik onthouden hoe vaak je op "op" hebt gedrukt? Leg uit.
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje met je naam; inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Op een briefje met je naam; inleveren bij de deur.
 Antwoorden: 1 toestanden open en dicht, invoer: drukken op de knop (doel 1). 2 onder: midden, boven, boven, midden, onder, onder (doel 2).
 3 Nee, alleen de stand (boven, midden of onder) telt: de toestand is het hele geheugen (doel 3).
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 3, dan begin ik de volgende les met een goed antwoord van een leerling en met de kluis-demo.
@@ -408,5 +410,5 @@ layout: end
 Volgende les: automaten tekenen en lezen
 
 <!--
-AFSLUITING (0:49). Vooruitblik op B3.2. Het plaatje met de gele cirkel op slide 6 en 11 leren jullie dan zelf tekenen en lezen.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op B3.2. Het plaatje met de gele cirkel op slide 6 en 11 leren jullie dan zelf tekenen en lezen.
 -->

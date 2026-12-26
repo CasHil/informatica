@@ -73,6 +73,8 @@ Veelgemaakte fout: bij een B in `A` terugkeren naar `A` in plaats van naar `leeg
 
 **c.** (T2) Controleer dat de rij van vier invoeren goed is uitgerekend met de eigen tabel.
 
+**d.** (I) Ja. Bijvoorbeeld een teller die elke druk telt, zonder maximum. Elk getal is een andere toestand, dus er komt geen einde aan. Een goed antwoord noemt iets dat onbeperkt veel moet onthouden.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Toestanden: open en dicht. Invoer: drukken op de knop (één soort). Veelgemaakte fout: de knop als toestand noemen, of alleen "de deur" zeggen.
