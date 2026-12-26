@@ -87,14 +87,7 @@ Bij slide 11 let de klas op wie met wie praat; laat iemand uitleggen waarom Sam 
 
 **Slide 15, 4 minuten.** Café-wifi, met elke klik een van de vier vragen. Laat de klas bij klik 3 en 4 eerst zelf antwoorden.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Waar zit de aanvaller? Wie op de wifi van het café meekijkt, zit aan het begin van de route." |
-| 2 | "Wat doet hij? Hij leest alleen. Hij verandert niets en houdt niets tegen." |
-| 3 | "Welke eigenschap? Een vreemde ziet wat hij niet mag zien: vertrouwelijkheid." |
-| 4 | "Passief of actief? Hij raakt het pakketje niet aan, dus passief. Daarom merk ik het nooit." |
-
-Sluit af met: "Plek, wat doet hij, eigenschap, passief of actief. Die vier vragen gebruiken jullie nu zelf."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -106,7 +99,7 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | 1a | 6 | Kan ook de router van de bank een slecht station zijn? (ja of nee) | Ja | 1 | Slide 4: de route heeft vijf stations, elk kan lezen en veranderen |
 | 2 | 9 | Welke aanval is actief? | B (een bedrag onderweg veranderen) | 1 | Slide 5, klik 1 en 2: wat merken Sam en de bank? |
 | 2b | 9 | Een bedrag onderweg veranderen: is dat passief? (ja of nee) | Nee | 1 | Slide 8: passief is alleen meelezen, het pakketje blijft ongemoeid |
-| 3 | 12 | Zonder afspraken: wat kan de tussenman? | D (lezen, veranderen en tegenhouden) | 2 | Slide 5 terug; een leerling noemt de drie |
+| 3 | 12 | Zonder beveiliging: wat kan de tussenman? | D (lezen, veranderen en tegenhouden) | 2 | Slide 5 terug; een leerling noemt de drie |
 | 3b | 12 | Een server is traag door drukte. Is dat een tussenman? (ja of nee) | Nee | 2 | Slide 11: een tussenman zit tussen twee partijen en speelt beide kanten |
 | 4 | 14 | Nepverkeer van 1000 adressen: waarom helpt blokkeren niet? | A (je blokkeert ook echte klanten) | 3 | Slide 13, klik 3 |
 | 4b | 14 | Een server valt uit door een stroomstoring. Is dat platleggen? (ja of nee) | Nee | 3 | Slide 13: platleggen is nepverkeer, geen storing |
@@ -131,7 +124,7 @@ Wat foute antwoorden betekenen:
 
 - Wat: opdracht 2 en 3a tot en met 3c, voor havo en vwo.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
-- Hulp: eerst je buur, dan de docent.
+- Hulp: eerst een hint achteraan op het werkblad, dan je buur, dan de docent.
 - Klaar: opdracht 3d, of opdracht 5 als je een computer hebt.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
@@ -141,7 +134,7 @@ Wat foute antwoorden betekenen:
 | 3d | Waarom blokkeren van 1000 adressen niet goed helpt | thuis | thuis | 3 |
 | 3e, 3f | Meer servers erbij: is dat genoeg? | niet | thuis | 4 |
 | 4 | Een peer geeft een veranderde kopie door | niet | thuis | 6 |
-| 5 | Python: welk aandeel van de echte klanten komt erdoor? | extra | extra | 12, met computer |
+| 5 | Python: welk aandeel komt erdoor, en kan het ooit veilig zijn (5f)? | extra | extra | 12, met computer |
 
 Vraag bij opdracht 2 "Wat is je volgende stap?" en bij 3a tot en met 3c "Hoe controleer je dat?". Geef geen cijfer. **Huiswerk:** havo 3d (3 minuten); vwo 3d tot en met 3f en 4 (13 minuten).
 
@@ -179,7 +172,8 @@ Noteer na de les per vraag het percentage goed. Is minder dan 80% vraag 1 goed, 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit op slide 16: het kader noemt de ontdekking al.
+- Onderaan het werkblad staan hints.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine voor opdracht 3.
 - Computers met Python voor opdracht 5; de code draait op elke Python 3.
 - Slide 5, 11 en 13 zijn animaties; terugklikken werkt.

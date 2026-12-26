@@ -67,6 +67,8 @@ Wat telt: elke plek een bruikbare aanvaller en een kloppende handeling; de leerl
 
 **e.** (I) Bijvoorbeeld: in het echt valt niets precies willekeurig weg; de server kan trager worden voor iedereen; echte klanten proberen het opnieuw (L1.3) en maken de volle rij nog voller (L1.4); en de functie zegt niets over wie de nepverzoeken zijn.
 
+**f.** (I) Nee. Bij elk vast aantal servers bestaat een aantal nepverzoeken dat groter is dan wat ze samen aankunnen. Meer servers maken de aanval duurder, niet onmogelijk.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Lezen (vertrouwelijkheid, passief), veranderen (integriteit, actief) en tegenhouden (beschikbaarheid, actief). Vervalsen (integriteit, actief) mag als vierde. Veelgemaakte fouten: "veranderen" bij vertrouwelijkheid zetten, tegenhouden bij integriteit zetten, of alleen "hacken" schrijven zonder handeling of eigenschap.

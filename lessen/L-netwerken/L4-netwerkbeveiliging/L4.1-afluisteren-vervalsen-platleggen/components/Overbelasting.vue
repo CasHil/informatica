@@ -26,7 +26,7 @@ const zin = computed(() => [
   'Een gewone dag: 6 verzoeken. De server kan er 10 aan.',
   'Eén afzender stuurt 30 nepverzoeken. Er past maar 10.',
   'Het ene adres wordt geblokkeerd. Het is weer goed.',
-  'Nu komen de 30 van 30 verschillende afzenders. Blokkeren per adres helpt niet meer.',
+  'Nu komen de 30 nepverzoeken van 30 verschillende afzenders. Blokkeren per adres helpt niet meer.',
 ][stap.value])
 </script>
 
