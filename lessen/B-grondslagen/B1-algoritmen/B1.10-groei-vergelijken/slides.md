@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.10 Groei vergelijken: van lineair tot exponentieel"
+title: "B1.10 Hoe snel groeit het aantal stappen?"
 info: Informatica vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Groei vergelijken
+# Hoe snel groeit het aantal stappen?
 
-Van lineair tot exponentieel
+Wat levert een snellere computer echt op?
 
 <!--
 Les B1.10, alleen vwo. Deze les valt in leerjaar 5: B1.7 (stappen tellen) en B1.9 (de kortste route, met voor vwo opdracht 5 over het aantal routes) waren in leerjaar 4. Ik houd er dus rekening mee dat ik de verdubbelproef moet ophalen. Volgende les: B2.1.
@@ -22,7 +22,7 @@ clicks: 1
 
 # Hoe groeit het werk van dit algoritme?
 
-Bij n = 10, 20, 40 en 80 doet het 5, 20, 80 en 320 stappen. Schrijf de letter op je wisbordje.
+Bij n = 10, 20, 40 en 80 doet het 5, 20, 80 en 320 stappen.
 
 <Keuze :opties="['zoals binair zoeken', 'lineair', 'kwadratisch', 'dat kun je niet zeggen']" :goed="2" />
 
@@ -39,7 +39,7 @@ Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 clicks: 4
 ---
 
-# Hoe groot mag n zijn als je 1 seconde wacht?
+# Gok: hoe groot mag n zijn in 1 seconde?
 
 <Wacht />
 
@@ -54,7 +54,7 @@ Vraag: "Waarom zo klein?" Een leerling verklaart het: 2¹⁰ is ongeveer 1000, d
 clicks: 4
 ---
 
-# En met een computer die 1000 keer sneller is?
+# 1000 keer zo snel: hoe groot wordt n?
 
 <Wacht snel />
 
@@ -87,9 +87,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitrekenen: de grootste n bij een tijd
-- Bepalen: de O-notatie van een formule
-- Uitleggen: O(n²) met c en n₀
+- Uitrekenen hoe groot n mag zijn
+- Een formule in O-notatie schrijven
+- Uitleggen wat O(n²) precies zegt
 
 </Stagger>
 
@@ -120,7 +120,7 @@ clicks: 1
 
 # n = 40 kost 18 minuten. Hoe lang duurt n = 42?
 
-Een algoritme met 2ⁿ stappen. Schrijf de letter op je wisbordje.
+Het algoritme doet 2ⁿ stappen.
 
 <Keuze :opties="['73 minuten', '20 minuten', '37 minuten', '146 minuten']" :goed="0" />
 
@@ -128,7 +128,7 @@ Een algoritme met 2ⁿ stappen. Schrijf de letter op je wisbordje.
 CONTROLE 1 en 1b (0:15 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is A: twee erbij is 2 × 2 = 4 keer zoveel: 18,3 × 4 = 73 minuten.
 Wie B kiest, telt 2 minuten erbij (lineair denken). Wie C kiest, verdubbelt één keer. Wie D kiest, verdubbelt drie keer in plaats van twee keer.
-CONTROLE 1b (wisbordje): "Is n¹⁰ exponentieel? Ja of nee." Goed: nee, bij 2ⁿ staat n in de macht, bij n¹⁰ staat n onderaan.
+CONTROLE 1b (wisbordje): "Is n¹⁰ exponentieel? Ja of nee." Goed: nee, bij 2ⁿ staat n in de macht, bij n¹⁰ is n het grondtal en 10 de macht.
 Heeft minder dan 80% het goed, ga dan terug naar slide 7, klik 1 en 2: één erbij is twee keer zoveel.
 -->
 
@@ -155,8 +155,6 @@ clicks: 1
 
 # Welk algoritme groeit bij grote n het snelst?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['100n', '2ⁿ', 'n¹⁰', 'n³ + 5000n²']" :goed="1" />
 
 <!--
@@ -180,7 +178,7 @@ VOORDOEN, hardop denken (0:21 tot 0:26). Eén nieuw idee: de O-notatie als regel
 Klik 1: n = 10: 3n² = 300, de rest is 70. Totaal 370, ongeveer 3,7 keer n². Klik 2: n = 100: 3n² is bijna alles. Totaal ÷ n² is 3,05. Klik 3: n = 1000: 3,005. Klik 4: n = 10 000: 3,0005.
 "De 5n en de 20 worden steeds onbelangrijker. De 3 blijft staan: dat is een vaste factor. Een vaste factor verandert niet wat verdubbelen doet, en dat is wat ik wilde weten."
 De regel: houd de grootste term, laat de vaste factor weg. 3n² + 5n + 20 is O(n²). In de O-notatie staat alleen wat bij grote n overblijft.
-Ik vergelijk dit met B1.7, opdracht 5c: toen zeiden we al dat de / 2 wegvalt. Nu zien we waarom.
+Ik vergelijk dit met B1.7, opdracht 5e: toen zeiden we al dat de / 2 wegvalt. Nu zien we waarom.
 -->
 
 ---
@@ -188,8 +186,6 @@ clicks: 1
 ---
 
 # 5n³ + 40n² + 100: welke O-notatie?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['O(n²)', 'O(n⁵)', 'O(2ⁿ)', 'O(n³)']" :goed="3" />
 
@@ -206,7 +202,7 @@ clicks: 4
 
 # O(n²): vanaf n = 8 hoogstens 4 · n²
 
-Reken 3n² + 5n + 20 uit en vergelijk met 4n². Zeg het voordat je klikt.
+Reken 3n² + 5n + 20 uit en vergelijk met 4n².
 
 <Voorspel :rijen="[
   { code: 'n = 7', uit: '202 > 196', bij: 'nog te veel' },
@@ -221,7 +217,7 @@ Reken 3n² + 5n + 20 uit en vergelijk met 4n². Zeg het voordat je klikt.
 
 <div v-click="4" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Vaste factor c = 4, grens n₀ = 8: vanaf n₀ hoogstens c · n² stappen.
+c = 4 en n₀ = 8: vanaf n₀ hoogstens c · n² stappen.
 
 </div>
 
@@ -239,7 +235,7 @@ clicks: 1
 
 # Algoritme P: 100n stappen. Q: n². Wanneer heeft Q meer?
 
-Bij welke n heeft Q meer stappen dan P? Schrijf de letter.
+Bij welke n heeft Q meer stappen dan P?
 
 <Keuze :opties="['200', '100', '50', '10']" :goed="0" />
 
@@ -266,7 +262,7 @@ Werkblad opdracht 1a. De eerste rij doen we samen.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Een algoritme met 2ⁿ stappen: n = 40 kost 18 minuten. De computer wordt 1024 keer zo snel. Tot welke n kom je nu in 18 minuten?
+Een algoritme met 2ⁿ stappen: n = 40 kost 18 minuten. De computer wordt 1024 keer zo snel. Tot welke n kom je nu in 18 minuten? Schrijf het op.
 
 </div>
 
@@ -281,14 +277,14 @@ Heeft minder dan 80% het goed, ga dan terug naar slide 7 en laat de rij 30, 31, 
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Basis: opdracht 2 en 3
-- Verdieping: opdracht 3a, 4, 5
+- Basis: opdracht 2a, 2b en 3
+- Verdieping: 4a, 4b, 5 en de laatste twee rijen van 3a
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 6.
+Klaar? Maak opdracht 6. Thuis basis: 2c, 2d en 6. Thuis verdieping: 4c–4e, de rest van 5 en 6.
 
 </div>
 
@@ -296,18 +292,18 @@ Klaar? Maak opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Ik begin pas als controle 3, 4 en 5 goed gingen. De klas werkt op papier en een rekenmachine mag.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a (basis) of 3a (verdieping). Ik loop eerst langs de leerlingen die bij controle 4 antwoord B of C kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Huiswerk basis: de rest van opdracht 2 en 3 en opdracht 6 (ongeveer 15 minuten). Verdieping: opdracht 4c tot en met 4e, 5b en 6 (ongeveer 20 minuten). Opdracht 7 is extra en heeft een computer nodig.
+Huiswerk basis: de rest van opdracht 2 en 3 en opdracht 6 (ongeveer 15 minuten). Verdieping: opdracht 4c tot en met 4e, de rest van 5 en 6 (ongeveer 20 minuten). Opdracht 7 is extra en heeft een computer nodig.
 -->
 
 ---
 
 # Laat zien wat je meeneemt
 
-1. Een computer van 1000 keer zo snel: wat levert dat op bij 2ⁿ en bij n²?
+1. Een computer wordt 1000 keer zo snel. Wat levert dat op bij 2ⁿ en bij n²?
 2. Zet n², 2ⁿ, n en n³ op volgorde van groei. Schrijf 7n³ + 100n in O-notatie.
-3. Wat zegt "is O(n²)"? Waarom wint O(n) niet bij elke n?
+3. Wat betekent: dit algoritme is O(n²)? Waarom wint O(n) niet bij elke n?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
@@ -321,7 +317,7 @@ layout: end
 
 # Hoe sla je al die gegevens op?
 
-Volgende les: rij of keten
+Volgende les: twee manieren om gegevens op te slaan
 
 <!--
 AFSLUITING (0:49). Vooruitblik: B2.1, de eerste les over datastructuren. Hoe je gegevens opslaat, bepaalt hoe snel een algoritme is.

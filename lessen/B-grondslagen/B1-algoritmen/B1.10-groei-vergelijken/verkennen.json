@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "grootste-n-in-een-seconde",
     "titel": "Grootste n in één seconde",
-    "intro": "Een computer doet 1 miljard stappen per seconde. Hoe groot mag n zijn als je 1 seconde wacht, bij een algoritme met n, n², n³ of 2ⁿ stappen? Voorspel steeds de volgende rij en klik dan op **Volgende**.",
+    "intro": "Hoe groot mag n zijn als je 1 seconde wacht? De computer doet 1 miljard stappen per seconde. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "n",
@@ -47,7 +47,7 @@
     "dia": 4,
     "slug": "een-snellere-computer",
     "titel": "Een snellere computer",
-    "intro": "Helpt een computer die 1000 keer zo snel is? De tabel toont per soort algoritme hoe groot n mag zijn in 1 seconde, op een gewone en op de snelle computer, en de **winst**. Voorspel steeds de winst en klik dan op **Volgende**.",
+    "intro": "Helpt een computer die 1000 keer zo snel is? Voorspel steeds de **winst**. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "n",
@@ -89,7 +89,7 @@
     "component": "Exp",
     "slug": "exponentiele-groei",
     "titel": "Exponentiële groei",
-    "intro": "Een algoritme doet 2ⁿ stappen op een computer van 1 miljard stappen per seconde. De tabel toont voor steeds grotere n het aantal stappen en de tijd. Voorspel steeds de tijd van de volgende rij en klik dan op **Volgende**.",
+    "intro": "Hoeveel tijd kost één erbij bij 2ⁿ? De computer doet 1 miljard stappen per seconde. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "n",
@@ -133,7 +133,7 @@
     "component": "Groei",
     "slug": "groeisnelheden-vergelijken",
     "titel": "Groeisnelheden vergelijken",
-    "intro": "De grafiek toont het aantal stappen van n, n², n³ en 2ⁿ, voor n van 0 tot 20 en tot 10 000 stappen. Elke klik tekent een lijn erbij. Ga met **Volgende** door de stappen en let op welke lijn bovenaan eindigt.",
+    "intro": "Welke lijn wint als n groot wordt? Elke klik tekent een lijn erbij. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "n",
@@ -180,7 +180,7 @@
     "component": "Term",
     "slug": "grootste-term-bij-grote-n",
     "titel": "Grootste term bij grote n",
-    "intro": "Een algoritme doet 3n² + 5n + 20 stappen; die drie delen heten termen. De tabel toont voor n = 10, 100, 1000 en 10 000 wat elke term bijdraagt, en het totaal gedeeld door n². Ga met **Volgende** door de rijen.",
+    "intro": "Welk deel van 3n² + 5n + 20 telt echt mee? Die drie delen heten termen. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "n",
@@ -223,7 +223,7 @@
     "slug": "groeiklassen-en-constanten",
     "titel": "Groeiklassen en constanten",
     "stappen": 7,
-    "intro": "Informatici delen groei in klassen in met de notatie O(…), met n voor de grootte van de invoer. In de grafiek verschijnen de klassen een voor een; daarna zie je waarom een vaste factor, zoals de 3 in 3n², niet meetelt. Ga met **Volgende** door de stappen.",
+    "intro": "Wat betekent de notatie O(…)? Je ziet de soorten groei, met n voor de grootte van de invoer. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "n",
