@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "zwakke-plekken-in-een-netwerk",
     "titel": "Zwakke plekken in een netwerk",
-    "intro": "Hier zie je het netwerk van Beweegwijs, een voorbeeldpraktijk met vijf zwakke plekken. Klik op **Volgende**: bij elke klik komt er een genummerd merkteken bij. Rechts staat wat er mis kan gaan en welke eigenschap (vertrouwelijkheid, integriteit of beschikbaarheid) het raakt.",
+    "intro": "Waar kan het misgaan in het netwerk van een kleine praktijk? Je ziet het netwerk van Beweegwijs, een voorbeeld. Klik op **Start** en kijk welke plekken een nummer krijgen.",
     "begrippen": [
       {
         "term": "Vertrouwelijkheid",
