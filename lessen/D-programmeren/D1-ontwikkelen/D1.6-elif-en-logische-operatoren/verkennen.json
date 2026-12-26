@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "losse-ifs",
     "titel": "Losse if-vragen",
-    "intro": "Drie losse `if`-vragen bepalen de prijs van een kaartje. De munt met de leeftijd valt langs alle vragen. Voorspel wat er op het scherm komt en klik dan op **Volgende**.",
+    "intro": "Hoeveel prijzen krijgt een kind van 8? De munt met de leeftijd valt langs drie `if`-vragen. Voorspel en klik op **Start**.",
     "begrippen": [
       {
         "term": "if",
@@ -44,7 +44,7 @@
     "dia": 7,
     "slug": "if-elif-else",
     "titel": "if, elif en else",
-    "intro": "Met `elif` (anders als) en `else` (anders) maak je van losse vragen één keten. De munt stopt bij de eerste vraag die `True` is. Klik op **Volgende**.",
+    "intro": "Wat verandert er als je `elif` en `else` gebruikt? Je ziet dezelfde kaartjes als een keten. Voorspel per munt en klik op **Start**.",
     "begrippen": [
       {
         "term": "Blok",
@@ -84,7 +84,7 @@
     "dia": 9,
     "slug": "volgorde-van-elif",
     "titel": "De volgorde van elif",
-    "intro": "Dezelfde keten, maar de eerste twee vragen zijn omgewisseld. Een kind van 8 hoort 5 euro te betalen. Klik op **Volgende** en kijk wat het programma doet.",
+    "intro": "Maakt de volgorde van de vragen iets uit? Twee vragen zijn omgewisseld. Een kind van 8 hoort 5 euro te betalen; klik op **Start**.",
     "begrippen": [
       {
         "term": "elif",
@@ -120,7 +120,7 @@
     "dia": 10,
     "slug": "and",
     "titel": "De voorwaarde and",
-    "intro": "De regel: je mag naar binnen als je 16 of ouder bent en een kaartje hebt. Bedenk bij elke rij of je naar binnen mag. Klik dan op **Volgende**.",
+    "intro": "Wanneer mag je de zaal in? Je moet 16 of ouder zijn en een kaartje hebben. Bedenk per rij ja of nee en klik op **Start**.",
     "begrippen": [
       {
         "term": "True en False",
@@ -156,7 +156,7 @@
     "dia": 11,
     "slug": "or",
     "titel": "De voorwaarde or",
-    "intro": "De regel: je krijgt korting met een schoolpas of met een kortingsbon. Bedenk bij elke rij of je korting krijgt. Klik dan op **Volgende**.",
+    "intro": "Wanneer krijg je korting? Je hebt een schoolpas of een kortingsbon nodig. Bedenk per rij ja of nee en klik op **Start**.",
     "begrippen": [
       {
         "term": "True en False",
@@ -193,7 +193,7 @@
     "titel": "Not, and en or samen",
     "stappen": 3,
     "stappenMax": 5,
-    "intro": "Python rekent eerst uit wat tussen haakjes staat, dan `not`, dan `and` en als laatste `or`. Elke regel is één stap van het uitrekenen. Klik op **Volgende** en let op welke twee waarden Python samen neemt.",
+    "intro": "Wat rekent Python als eerste uit: `and` of `or`? Elke regel is één stap van het uitrekenen. Klik op **Start** en kijk welke waarden samengaan.",
     "begrippen": [
       {
         "term": "True en False",

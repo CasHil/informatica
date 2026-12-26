@@ -165,6 +165,26 @@ Dit heet een regel van De Morgan. De naam hoeft de leerling niet te kennen.
 
 Veelgemaakte fouten: bij d `and` laten staan (het woord draait mee om: `and` wordt `or`), en bij e `x > 5 and x < 10` schrijven. Het omgekeerde van `<` is `>=`, niet `>`.
 
+## Opdracht 8
+
+**a.** (T2)
+
+```python
+leeftijd = int(input("Leeftijd? "))
+if leeftijd < 12:
+    print("5 euro")
+if leeftijd >= 12 and leeftijd < 18:
+    print("8 euro")
+if leeftijd >= 18:
+    print("12 euro")
+```
+
+Elke `if` moet nu zelf zeggen waar zijn groep begint en ophoudt.
+
+**b.** (I) Bij de losse `if`s pas je twee getallen aan: in de eerste en in de tweede `if`. In de keten van 3a pas je er één aan.
+
+**c.** (I) Bij de losse `if`s. Vergeet je één van de twee getallen, dan krijgt iemand van 10 of 11 twee prijzen of geen prijs. In de keten regelt de volgorde dat.
+
 ## Exit-ticket
 
 1. (T1) `goud`. De eerste vraag (`25 >= 20`) is True. Het blok eronder draait en de rest van de keten wordt overgeslagen, ook al is `25 >= 10` op zichzelf ook waar.

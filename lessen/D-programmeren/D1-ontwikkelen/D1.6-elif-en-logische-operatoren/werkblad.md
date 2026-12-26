@@ -2,7 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo werkt een keten.** `elif` is kort voor "anders, als". Python stelt de vragen van `if`, `elif` en `else` van boven naar beneden. Bij de eerste vraag die `True` is, draait het blok eronder en slaat Python de rest van de keten over. Is geen enkele vraag `True`, dan draait het blok onder `else`.
+**Dit leer je.** Je laat een programma kiezen uit meer dan twee mogelijkheden, ook met twee eisen tegelijk.
+
+> **Zo werkt een keten.** `elif` is kort voor "anders, als". `if`, `elif` en `else` samen heten een keten. Python stelt de vragen van boven naar beneden. Bij de eerste vraag die `True` is, draait het blok eronder. De rest van de keten slaat Python over. Is geen enkele vraag `True`, dan draait het blok onder `else`.
 
 ```python
 if leeftijd < 12:
@@ -44,7 +46,7 @@ Vul de tabel in. Schrijf bij elke vraag True of False. Stelt Python een vraag ni
 | **b.** | 5 | | | | |
 | **c.** | 25 | | | | |
 
-**d.** Dit programma doe je alleen. Vul de tabel in, te beginnen met de eerste rij.
+**d.** Dit programma doe je alleen. Vul de tabel in. Begin met de eerste rij.
 
 ```python
 dag = input("Dag? ")
@@ -63,7 +65,7 @@ else:
 
 ## Opdracht 2: True of False? (havo)
 
-In de vakjes zit dit: `leeftijd = 15`, `pas = "ja"` en `saldo = 0`. Schrijf bij elke voorwaarde de uitkomst. Reken eerst de linkerkant en de rechterkant uit.
+In de vakjes zit dit: `leeftijd = 15`, `pas = "ja"` en `saldo = 0`. Schrijf bij elke voorwaarde `True` of `False`. Reken eerst de linkerkant en de rechterkant uit.
 
 | voorwaarde | uitkomst |
 | --- | --- |
@@ -92,7 +94,7 @@ if leeftijd >= 18:
 
 **a.** Typ het programma over en maak er één keten van met `elif` en `else`.
 
-**b.** Test je programma. Wat komt er op het scherm?
+**b.** Test je programma met elke invoer. Schrijf op wat er op het scherm komt.
 
 | invoer | op het scherm |
 | --- | --- |
@@ -102,9 +104,9 @@ if leeftijd >= 18:
 | 12 | |
 | 18 | |
 
-**c.** Wie 65 of ouder is, betaalt voortaan 7 euro. Pas je programma aan en test het met 70 en met 65.
+**c.** Wie 65 of ouder is, betaalt voortaan 7 euro. Pas je programma aan. Test met 70 en met 65 en schrijf op wat er op het scherm komt.
 
-**d.** Daan lost c zo op. Wat betaalt iemand van 70 bij Daan? Leg uit waarom.
+**d.** Daan lost c zo op. Schrijf op wat iemand van 70 bij Daan betaalt. Leg in één zin uit waarom.
 
 ```python
 leeftijd = int(input("Leeftijd? "))
@@ -138,7 +140,7 @@ else:
 | 14 | ja | |
 | 14 | nee | |
 
-**b.** Yara wil weten of het weekend is. Ze typt `maandag`, en er komt zonder foutmelding `weekend` op het scherm. Wat is er mis met de voorwaarde? Schrijf de regel goed op.
+**b.** Yara wil weten of het weekend is. Ze typt `maandag`, en er komt zonder foutmelding `weekend` op het scherm. Leg in één zin uit wat er mis is met de voorwaarde. Schrijf daarna de goede regel op.
 
 ```python
 dag = input("Dag? ")
@@ -209,7 +211,7 @@ else:
     print("Je bent te jong.")
 ```
 
-**d.** Waarom lukt het programma van c niet met één `if` en `and`?
+**d.** Waarom lukt het programma van c niet met één `if` en `and`? Leg uit in een of twee zinnen.
 
 ## Opdracht 7: dezelfde voorwaarde anders schrijven (vwo)
 
@@ -222,10 +224,42 @@ else:
 | False | True | | | | | |
 | False | False | | | | | |
 
-**b.** Vergelijk de vierde en de laatste kolom. Wat valt je op?
+**b.** Vergelijk de vierde en de laatste kolom. Schrijf in één zin wat je opvalt.
 
 **c.** Je mag de zaal in met `A and B`, dus als je 16 of ouder bent en een kaartje hebt. Wanneer mag je dus niet de zaal in? Zeg het in een gewone zin.
 
 **d.** Schrijf zonder `not`: `not (leeftijd >= 16 and kaartje == "ja")`.
 
 **e.** Schrijf zonder `not`: `not (x < 5 or x > 10)`. Controleer je antwoord met x = 4, 5, 10 en 11.
+
+## Opdracht 8 (extra): kan het zonder elif?
+
+De bioscoop wil de kindergrens veranderen van 12 naar 10 jaar.
+
+**a.** Schrijf het kaartjesprogramma met drie losse `if`s, zonder `elif` en `else`. Elke leeftijd moet precies één prijs krijgen.
+
+**b.** Verander de grens van 12 naar 10. Schrijf op hoeveel getallen je in a moet aanpassen, en hoeveel in je keten van 3a.
+
+**c.** Bij welke van de twee programma's maak je sneller een fout? Leg uit in een of twee zinnen.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Begin bij de bovenste vraag. Wat doet Python als het antwoord `True` is?
+- **Opdracht 1, hint 2.** Bij invoer 20 is `temperatuur < 0` False. Dus stelt Python ook de volgende vraag.
+- **Opdracht 2, hint 1.** Zet onder elke vergelijking eerst `True` of `False`. Kijk dan pas naar `and` of `or`.
+- **Opdracht 2, hint 2.** In de eerste rij is `15 >= 12` True en `15 < 18` ook True. Kijk nu in de tabel bovenaan bij `and`.
+- **Opdracht 3, hint 1.** Welke vraag hoeft Python niet meer te stellen als een eerdere al `True` was?
+- **Opdracht 3, hint 2.** De eerste stap bij a: de tweede `if` wordt `elif leeftijd < 18:`.
+- **Opdracht 3, hint 3.** Bij c: in welk blok komt iemand van 70 nu terecht? Die vraag van 65 moet daarvóór komen.
+- **Opdracht 4, hint 1.** Bij a: welk woord uit de regel wordt `and` of `or`?
+- **Opdracht 4, hint 2.** Bij b: kijk wat er rechts van `or` staat. Is dat een vergelijking?
+- **Opdracht 5, hint 1.** Reken eerst uit wat tussen de haakjes staat. Draai die uitkomst daarna om.
+- **Opdracht 5, hint 2.** Bij c: welke leeftijden zijn niet "16 of ouder"? Kijk goed naar 16 zelf.
+- **Opdracht 6, hint 1.** Python stelt de tweede vraag alleen als de eerste `True` is.
+- **Opdracht 6, hint 2.** Bij b: welke twee dingen moeten allebei kloppen voor `Loop maar door.`?
+- **Opdracht 7, hint 1.** Vul de kolommen van links naar rechts in. `not` draait een uitkomst om.
+- **Opdracht 7, hint 2.** Bij d: kijk naar kolom b. Wat gebeurt er met `and` als `not` naar binnen gaat?
+- **Opdracht 8, hint 1.** Welke leeftijden horen bij 8 euro? Dat zijn twee eisen tegelijk.
+- **Opdracht 8, hint 2.** De eerste `if` mag blijven. De tweede begint zo: `if leeftijd >= 12 and`

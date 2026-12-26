@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Meer dan twee wegen
+# Meer keuzes met elif, and, or en not
 
-elif, and en or
+Meer dan twee wegen: hoe kiest Python?
 
 <!--
 VOORAF. Les D1.6. Vorige les: keuzes maken met if en else (D1.5). Volgende les: herhalen met while (D1.7).
@@ -164,7 +164,7 @@ Bij 15: de vraag "is 15 < 18" wordt alleen gesteld omdat de eerste vraag False w
 clicks: 1
 ---
 
-# Je typt 9. Wat print dit programma?
+# Je typt 9. Wat print het? Kies een letter.
 
 ```python
 cijfer = float(input("Cijfer? "))
@@ -190,7 +190,7 @@ Heeft minder dan 80% het goed, dan teken ik de keten als muntsorteerder op het b
 clicks: 3
 ---
 
-# Wat betaalt een kind van 8 nu?
+# Schrijf op: wat betaalt een kind van 8 nu?
 
 <script setup>
 const code = `leeftijd = int(input("Leeftijd? "))
@@ -225,7 +225,7 @@ clicks: 5
 
 # Wie mag de zaal in?
 
-Je mag naar binnen als je 16 of ouder bent en een kaartje hebt.
+Je mag naar binnen als je 16 of ouder bent en een kaartje hebt. Schrijf per rij ja of nee op.
 
 <script setup>
 const code = 'leeftijd >= 16 and kaartje == "ja"'
@@ -248,7 +248,7 @@ clicks: 5
 
 # Wie krijgt er korting?
 
-Je krijgt korting met een schoolpas of met een kortingsbon.
+Je krijgt korting met een schoolpas of met een kortingsbon. Schrijf per rij ja of nee op.
 
 <script setup>
 const code = 'pas == "ja" or bon == "ja"'
@@ -268,7 +268,7 @@ Wie bij rij 1 nee schrijft, leest "of" als "het een of het ander, niet allebei".
 clicks: 4
 ---
 
-# Links en rechts staat een hele vergelijking
+# Links en rechts van and staat een hele vergelijking
 
 <script setup>
 const code = `leeftijd = int(input("Leeftijd? "))
@@ -338,7 +338,7 @@ else:
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Opdracht 1d, zaterdag en 19: schrijf de uitvoer op je wisbordje.
+Zoek 1d op je werkblad. Wat komt er bij zaterdag en 19? Schrijf het op je wisbordje.
 
 </div>
 
@@ -356,16 +356,16 @@ Heeft minder dan 80% het goed, dan doen we 1d samen op het bord. Pas daarna werk
 
 # Nu jij: werk verder op het werkblad
 
+- Eerste twee minuten alleen: maak 1d af
 - Havo: opdracht 2 en 3. Vwo: 3 en 5
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 4, daarna 6
+- Vast? Lees een hint, dan je buur
+- Klaar? Opdracht 4, daarna 6 en 8
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 6 en 7 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, daarna 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, daarna 6 en 8).
 Opdracht 3 is op de computer: het kaartjesprogramma repareren met elif. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Wie bij controle 6 of 7 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Veel gezien: elif laten inspringen, een voorwaarde achter else zetten, en bij and of or maar aan één kant een vergelijking schrijven.
