@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde da
 layout: cover
 ---
 
-# Hoe stel je een tabel een vraag?
+# SQL: gegevens opzoeken met SELECT en WHERE
 
-In SQL, de taal van databases: SELECT en WHERE
+Hoe stel je een tabel een vraag?
 
 <!--
 Les C5.2. Vorige les: C5.1 (tabellen en hun verbanden). Volgende les: C5.3 (sorteren, tellen en groeperen).
@@ -83,9 +83,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: wat SELECT, FROM en WHERE kiezen
-- Vertalen: een vraag in een zoekopdracht
-- Voorspellen: welke rijen een zoekopdracht geeft
+- Aanwijzen wat SELECT, FROM en WHERE kiezen
+- Een vraag vertalen in een zoekopdracht
+- Voorspellen welke rijen een zoekopdracht geeft
 
 </Stagger>
 
@@ -152,7 +152,7 @@ const lang = ['SELECT voornaam, klas', 'FROM leerlingen', "WHERE woonplaats = 'Z
 const stappen = [
   { sql: kort, kol: ['voornaam', 'klas'] },
   { sql: lang, regel: [2], kol: ['voornaam', 'klas'], zeg: "WHERE: een voorwaarde. De computer controleert elke rij." },
-  { sql: lang, regel: [2], rij: [0, 4, 7], zeg: "Alleen de rijen waar de voorwaarde klopt blijven over." },
+  { sql: lang, regel: [2], rij: [0, 4, 7], zeg: "Alleen de rijen waarvoor de voorwaarde klopt, blijven over." },
   { sql: lang, regel: [0, 1, 2], rij: [0, 4, 7], kol: ['voornaam', 'klas'], uit: { kolommen: ['voornaam', 'klas'], rijen: [['Sam', '4H'], ['Milan', '4H'], ['Fenna', '4V']] }, zeg: 'Het resultaat: 3 rijen, 2 kolommen.' },
 ]
 </script>
@@ -161,7 +161,7 @@ const stappen = [
 
 <!--
 UITLEG stap 2 (0:14 tot 0:17). Eén nieuw idee: WHERE kiest de rijen met een voorwaarde.
-Klik 0: de vorige slide, het eindpunt. Zeg: "Dit gaf alle acht de rijen."
+Klik 0: SELECT voornaam, klas zonder WHERE. Zeg: "Dit geeft alle acht de rijen."
 Klik 1: "WHERE woonplaats = 'Zeist'. Voor elke rij vraagt de computer: klopt dit?" Klik 2: "Sam ja, Noor nee, Daan nee ... Milan ja, Fenna ja." Klik 3: het resultaat.
 Let op: WHERE kijkt naar woonplaats, maar SELECT laat woonplaats niet eens zien. Je mag in WHERE een kolom gebruiken die je niet selecteert.
 Tekst staat tussen enkele aanhalingstekens ('Zeist'), een enkel gelijkteken is "is gelijk aan". In Python is dat ==: niet door elkaar halen.
@@ -194,7 +194,7 @@ CONTROLE 2b op het wisbordje: "Is voornaam in SELECT voornaam FROM leerlingen WH
 clicks: 2
 ---
 
-# Een voorwaarde vergelijkt met een waarde
+# Je kunt ook getallen vergelijken
 
 <script setup lang="ts">
 import { cijfers } from './schooldata'
@@ -238,7 +238,7 @@ const stappen = [
 
 <!--
 UITLEG stap 4 (0:20 tot 0:23). Eén nieuw idee: AND voegt een voorwaarde toe; de rij moet aan beide voldoen.
-Klik 0: de gele rijen van Zeist. Voorspel: "Welke van de drie valt af als er bij komt: klas is 4H?" Klik 1: de tweede voorwaarde. Klik 2: Fenna valt af.
+Klik 0: de gele rijen van Zeist. Voorspel: "Welke van de drie valt af als erbij komt: klas is 4H?" Klik 1: de tweede voorwaarde. Klik 2: Fenna valt af.
 De klas let op welke rij uit de gele groep verdwijnt. Een leerling verklaart waarom Fenna afvalt.
 Zeg: "Meer voorwaarden betekent minder rijen." (AND maakt het resultaat kleiner of gelijk.)
 Niet erbij: OR en haakjes (alleen vwo, werkblad opdracht 5).
@@ -268,7 +268,7 @@ Heeft minder dan 80% het goed, laat dan slide 11 nog eens zien en laat per leerl
 clicks: 4
 ---
 
-# Van vraag naar zoekopdracht, hardop
+# Zo maak ik van een vraag een zoekopdracht
 
 Vraag: cijfer_id en cijfer van Informatica (vak_id 3), 8 of hoger.
 
@@ -329,7 +329,7 @@ Vraag bij het resultaat: "Welk vak komt twee keer voor?" Vak 1 (Wiskunde): twee 
 clicks: 1
 ---
 
-# Nu jij: schrijf de zoekopdracht
+# Schrijf de zoekopdracht op je wisbordje
 
 Voornaam en klas van de leerlingen uit Utrecht die in 4V zitten.
 
@@ -371,16 +371,20 @@ Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Iedereen: opdracht 3 (3e tot en met 3g op de computer)
-- Daarna havo: 4a en 4b / vwo: 5a tot en met 5c
+- Iedereen: opdracht 3 (3e tot 3g: computer)
+- Daarna havo: 4a, 4b. Vwo: 5a tot 5c
 - Eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik. Klaar: opdracht 6
+- Vast? Lees een hint, dan je buur
+
+Klaar? Opdracht 6.
+
+Thuis havo: 4c tot en met 4e en 6a. Thuis vwo: 5d, 5e en 6.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 5 goed gingen; ging dat niet goed, doe dan eerst "Voornaam van de leerlingen uit 4H die in Zeist wonen" klassikaal en werk korter.
-De instructie zeg ik hardop: wat (opdracht 3 voor iedereen; daarna havo 4a en 4b, vwo 5a tot en met 5c), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, negen minuten), hulp (eerst je buur, dan ik) en klaar (opdracht 6).
+De instructie zeg ik hardop: wat (opdracht 3 voor iedereen; daarna havo 4a en 4b, vwo 5a tot en met 5c), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, negen minuten), hulp (een hint op het werkblad, dan je buur, dan ik) en klaar (opdracht 6).
 Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met 3a tot en met 3d op papier." Opstarten kost zo'n 3 minuten.
 Tijdsindeling: 3a tot en met 3d vier minuten op papier, 3e tot en met 3g drie minuten op de computer, daarna twee minuten voor 4a en 4b (havo) of 5a tot en met 5c (vwo). Wat niet af is, is huiswerk.
 Valt de computer uit: 3e tot en met 3g doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.

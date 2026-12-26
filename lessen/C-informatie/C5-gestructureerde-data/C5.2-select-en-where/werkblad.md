@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je haalt met een paar regels precies de gegevens die je wilt uit een tabel.
+
 Bij de opdrachten gebruik je deze drie tabellen. Het zijn dezelfde als vorige les.
 
 **leerlingen**
@@ -73,9 +75,15 @@ Op het scherm lichten in de tabel leerlingen een aantal cellen op. Dat is het an
 
 ........................................................................................................
 
-**b.** Welke kolommen kiest de vraag? En welke rijen?
+**b.** Schrijf op welke kolommen en welke rijen de vraag kiest.
 
-**c.** Bedenk zelf een vraag over de tabel vakken. Welke kolommen en welke rijen kiest jouw vraag?
+Kolommen: .............................. Rijen: ..............................
+
+**c.** Bedenk zelf een vraag over de tabel vakken. Schrijf ook op wat hij kiest.
+
+Vraag: ................................................................................
+
+Kolommen: .............................. Rijen: ..............................
 
 ## Opdracht 2: voorspel, pas aan en schrijf een zoekopdracht
 
@@ -93,7 +101,7 @@ Voornamen: ........................................ Rijen: ........
 
 ........................................................................................................
 
-**a.** Geef cijfer_id, vak_id en cijfer van alle cijfers onder 5.5.
+**a.** Vul de zoekopdracht in: cijfer_id, vak_id en cijfer van alle cijfers onder 5.5.
 
 ```sql
 SELECT ...........................
@@ -118,7 +126,9 @@ Pas eerst twee zoekopdrachten aan (a en b) en schrijf er daarna zelf twee (c en 
 
 Start nu `vraag.py` (of het programma in de browser met `schooldb.sql`). Je docent laat zien hoe.
 
-**e.** Voer 3a tot en met 3d uit. Bij welke klopte je voorspelling niet, en wat had je anders moeten lezen?
+**e.** Voer 3a tot en met 3d uit. Bij welke klopte je voorspelling niet? Schrijf op wat je verkeerd las.
+
+........................................................................................................
 
 **f.** Typ deze drie regels. Schrijf op wat er gebeurt.
 
@@ -130,23 +140,41 @@ Start nu `vraag.py` (of het programma in de browser met `schooldb.sql`). Je doce
 
 **g.** Leg bij elke regel van f uit wat de oorzaak is.
 
+Regel 1: ..........................................................................................
+
+Regel 2: ..........................................................................................
+
+Regel 3: ..........................................................................................
+
 ## Opdracht 4: zelf zoekopdrachten maken (havo)
 
 **a.** Schrijf een zoekopdracht voor: cijfer_id en cijfer van alle cijfers voor Engels (vak_id 2) van 8 of hoger.
 
+........................................................................................................
+
 **b.** Schrijf een zoekopdracht voor: alle kolommen van de cijfers van na 31 oktober. De datum staat als tekst, jaar-maand-dag: `'2026-10-31'`.
 
-**c.** Waarom werkt `>` bij zo'n datum?
+........................................................................................................
+
+**c.** Leg in één zin uit waarom `>` bij zo'n datum werkt.
+
+........................................................................................................
 
 **d.** Schrijf een zoekopdracht voor: alle kolommen van de cijfers van leerling 3 die lager dan 6 zijn.
 
+........................................................................................................
+
 **e.** Schrijf een zoekopdracht voor: de voornamen van de leerlingen die niet in Zeist wonen. Gebruik `<>`.
+
+........................................................................................................
 
 ## Opdracht 5: OR en haakjes (vwo)
 
 Met `OR` is het genoeg dat één van de twee voorwaarden klopt.
 
 **a.** Voorspel bij beide zoekopdrachten welke voornamen eruit komen. Voer ze daarna uit.
+
+Eerste: .............................. Tweede: ..............................
 
 ```sql
 SELECT voornaam FROM leerlingen
@@ -156,17 +184,25 @@ SELECT voornaam FROM leerlingen
 WHERE (klas = '4V' OR woonplaats = 'Bunnik') AND voornaam = 'Ravi';
 ```
 
-**b.** Wat doen de haakjes? Welke regel volgt hieruit?
+**b.** Schrijf op wat de haakjes doen en welke regel daaruit volgt.
+
+........................................................................................................
 
 **c.** Pas de eerste zoekopdracht van a aan zodat hij de voornamen geeft van de leerlingen die in 4V zitten of in Bunnik wonen. Voorspel eerst het aantal rijen.
 
+Rijen: ........ ................................................................................
+
 **d.** Schrijf met haakjes een zoekopdracht voor: alle kolommen van de onvoldoendes (onder 5.5) voor Wiskunde (vak_id 1) of Informatica (vak_id 3). Hoeveel rijen geeft hij?
 
-**e.** Hoeveel rijen krijg je als je bij d de haakjes weglaat? Leg uit waarom.
+........................................................................................................
+
+**e.** Laat bij d de haakjes weg. Schrijf op hoeveel rijen je krijgt en waarom.
+
+........................................................................................................
 
 ## Opdracht 6: dezelfde vraag in Python
 
-Je docent geeft je `schooldata.py` en `schooldb.sql`. Zet ze in dezelfde map als je programma. Met `lees_tabel` krijg je een tabel als lijst van dictionaries.
+Je docent geeft je `schooldata.py` en `schooldb.sql`. Zet ze in dezelfde map als je programma. Met `lees_tabel` krijg je een tabel als lijst van dictionaries. In een lus pak je met `rij["naam"]` de waarde uit de kolom `naam`. Heb je thuis geen computer? Schrijf de lus dan op papier.
 
 ```python
 from schooldata import lees_tabel
@@ -214,3 +250,29 @@ Bij Query by Example vraag je iets door een formulier in te vullen. Elke kolom v
 **d.** Schrijf de SQL bij jouw formulier van c.
 
 **e.** Noem één voordeel en één nadeel van een formulier, vergeleken met SQL typen.
+
+........................................................................................................
+
+**f.** Bestaat er een manier om met zo'n formulier te vragen: wie zit in 4V óf woont in Bunnik? Bedenk wat je aan het formulier zou veranderen.
+
+........................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar de gele rijen. Wat hebben die leerlingen hetzelfde?
+- **Opdracht 1, hint 2.** Begin je vraag met "Geef de ... van de leerlingen die ...".
+- **Opdracht 2, hint 1.** Stel drie vragen: welke tabel, welke rijen, welke kolommen?
+- **Opdracht 2, hint 2.** Begin bij a met `FROM cijfers`. Moet 5.5 zelf meetellen?
+- **Opdracht 3, hint 1.** Welk deel van de zoekopdracht kiest de rijen, en welk deel de kolommen?
+- **Opdracht 3, hint 2.** Bij b wil je alle vakken. Heb je dan nog een voorwaarde nodig?
+- **Opdracht 3, hint 3.** Bij g: kijk bij elke regel naar de spelling, de aanhalingstekens en de hoofdletters.
+- **Opdracht 4, hint 1.** Heb je één voorwaarde nodig of twee? Twee voorwaarden verbind je met `AND`.
+- **Opdracht 4, hint 2.** Bij b vergelijk je `datum` met een tekst tussen aanhalingstekens. Welk teken past bij "na"?
+- **Opdracht 5, hint 1.** Controleer bij a elke leerling apart: welke voorwaarden kloppen voor hem?
+- **Opdracht 5, hint 2.** Bij d: zet de twee vakken samen tussen haakjes. Daarna komt `AND`.
+- **Opdracht 6, hint 1.** Wat in SQL na `WHERE` staat, komt in Python in een `if`.
+- **Opdracht 6, hint 2.** Begin met `for leerling in leerlingen:`. Op de volgende regel komt je `if`.
+- **Opdracht 7, hint 1.** Vinkjes horen bij `SELECT`. Waar horen de voorwaarden bij?
+- **Opdracht 7, hint 2.** Bij f: wat kun je met een tweede regel voorwaarden laten betekenen?

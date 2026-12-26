@@ -65,9 +65,9 @@ WHERE woonplaats = 'Utrecht' AND klas = '4V';
 | c (T1) | `SELECT cijfer_id, cijfer FROM cijfers WHERE leerling_id = 7;` | 3 | (17, 4.0), (18, 6.0), (24, 5.0) |
 | d (T1) | `SELECT voornaam FROM leerlingen WHERE klas = '4H' AND woonplaats = 'Zeist';` | 2 | Sam en Milan |
 
-Bij 3b haal je de `WHERE` weg en voeg je een kolom toe: alle rijen doen mee. Wie hier `WHERE` toevoegt, heeft de ontdekking van slide 3 niet onthouden (kolommen én rijen: rijen mag "alle" zijn).
+Bij 3b haal je de `WHERE` weg en voeg je een kolom toe: alle rijen doen mee. Wie hier `WHERE` toevoegt: een vraag kiest ook rijen, maar dat mogen ze allemaal zijn.
 
-**e.** (T1) De voorspellingen uit 3a tot en met 3d kloppen met de tabel hierboven.
+**e.** (T1) Eigen antwoord. Goed is: de leerling vergelijkt met de tabel hierboven en noemt wat hij verkeerd las (tabel, rijen of kolommen).
 
 **f.** (I)
 
@@ -205,6 +205,8 @@ De vinkjes bij voornaam en klas bepalen de kolommen van `SELECT`. De twee voorwa
 **d.** (T2) `SELECT voornaam, klas FROM leerlingen WHERE leerling_id < 4;` Resultaat: Sam (4H), Noor (4V) en Daan (4H).
 
 **e.** (I) Voorbeeld: een voordeel is dat je geen regels hoeft te onthouden en geen schrijffout in `SELECT` of `WHERE` kunt maken. Een nadeel is dat een formulier minder kan dan SQL en dat SQL overal werkt waar een database is. Elk redelijk antwoord met één voordeel en één nadeel is goed.
+
+**f.** (I) Niet met één regel voorwaarden: voorwaarden in twee kolommen betekenen samen `AND`. Goed is bijvoorbeeld: een tweede regel voorwaarden die "of" betekent (`4V` onder klas op regel 1, `Bunnik` onder woonplaats op regel 2). Een rij doet mee als hij aan minstens één regel voldoet. In SQL: `WHERE klas = '4V' OR woonplaats = 'Bunnik'`: 5 rijen (Noor, Yara, Lotte, Ravi, Fenna). Ook goed: het formulier twee keer invullen en de dubbele namen weghalen.
 
 ## Exit-ticket
 

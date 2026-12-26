@@ -12,7 +12,7 @@ In een tabel lichten een paar vakjes geel op. Dat is het antwoord, maar wat was 
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C5.1 Databases: tabellen en hun verbanden |
 | **Volgende les** | C5.3 SQL: sorteren, tellen en groeperen |
-| **Voorkennis** | tabel, rij, kolom, primaire sleutel en verwijzing (C5.1); de tabel als lijst van dictionaries (D1.17); `if` met `and` (D1.5, D1.6) en een lus met `if` (D1.14) voor opdracht 6 |
+| **Voorkennis** | tabel, rij, kolom, primaire sleutel en verwijzing (C5.1); de tabel als lijst van dictionaries (D1.17, een lijst van dictionaries); `if` met `and` (D1.5 en D1.6, keuzes maken) en een lus met `if` (D1.14, door een lijst lopen) voor opdracht 6 |
 
 ## Leerdoelen
 
@@ -32,7 +32,7 @@ Woorden: **zoekopdracht** (of **query**), **SQL**, **SELECT** (welke kolommen), 
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag uit C5.1 | Schrijft een letter op het wisbordje |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag uit C5.1 (tabellen en verbanden) | Schrijft een letter op het wisbordje |
 | 0:03 | Ontdekken | 3, 4 | Toont gemarkeerde cellen | Schrijft in tweetallen de vraag erbij |
 | 0:09 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
 | 0:10 | Uitleg stap 1 en controle 1 | 6, 7 | `SELECT` en `FROM` | Schrijft, houdt het bordje omhoog |
@@ -48,7 +48,7 @@ Woorden: **zoekopdracht** (of **query**), **SQL**, **SELECT** (welke kolommen), 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 13: 5 minuten. Stap 1 tot en met 4 duren samen 13 minuten, maar worden vier keer onderbroken.
 
-> **Loopt de les uit?** Sla slide 16 over (opdracht 7 wordt huiswerk) en noem slide 10 in één zin bij het voordoen. Kort het zelfstandig werken in tot 7 minuten: alleen 3a tot en met 3e. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 16 over (het formulier zit niet in het exit-ticket; opdracht 7 wordt huiswerk) en noem slide 10 in één zin bij het voordoen. Kort het zelfstandig werken in tot 7 minuten: alleen 3a tot en met 3e. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -58,7 +58,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 13: 5 minuten. St
 - A: zoekt in de tabel waar de verwijzing staat; kent het verschil tussen verwijzing en primaire sleutel niet.
 - B: zoekt in de verkeerde tabel. C: zoekt in de verkeerde kolom, `klas` is geen sleutel.
 
-Vraag daarna mondeling (D1.6): "`klas` is "4V" en `woonplaats` is "Zeist". Loopt `if klas == "4V" and woonplaats == "Utrecht":` de code in?" Nee, `and` eist allebei; dat heb je straks nodig bij `AND`. Wacht drie seconden en kies iemand met een naamstokje.
+Vraag daarna mondeling (uit D1.6, over `and` en `or`): "`klas` is "4V" en `woonplaats` is "Zeist". Loopt `if klas == "4V" and woonplaats == "Utrecht":` de code in?" Nee, `and` eist allebei; dat heb je straks nodig bij `AND`. Wacht drie seconden en kies iemand met een naamstokje.
 
 Zeg: "Vorige les lazen we in tabellen. Vandaag stellen we er zelf vragen aan, in een taal die een computer snapt."
 
@@ -90,12 +90,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slide 13, 5 minuten.** "cijfer_id en cijfer van Informatica (vak_id 3), 8 of hoger." Eén klik per denkstap. Je denkt in een andere volgorde dan je schrijft.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik begin niet bij SELECT. Uit welke tabel komen de gegevens? Cijfers, dus FROM cijfers." |
-| 2 | "Welke rijen? Alleen Informatica, dat is vak_id 3. Dus WHERE vak_id = 3. Ik tel acht rijen." |
-| 3 | "Nog een eis: 8 of hoger. Dus AND cijfer >= 8. Er blijven drie rijen over: 3, 11 en 23." |
-| 4 | "Welke kolommen wil ik zien? cijfer_id en cijfer. Dat schrijf ik bovenaan bij SELECT." |
+De zinnen per klik staan in de notities.
 
 Laat de klas daarna de drie vragen meezeggen: welke tabel (`FROM`), welke rijen (`WHERE`), welke kolommen (`SELECT`). Haakt iemand af, lees dan per rij voor of de voorwaarde klopt.
 
@@ -136,7 +131,7 @@ Wat de foute antwoorden betekenen:
 
 **Slide 17, 9 minuten.** Begin pas als moment 4 en 5 goed gingen. Zo niet, vertaal eerst samen "voornaam van de leerlingen uit 4H die in Zeist wonen".
 
-Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3a tot en met 3d op papier." Opstarten kost zo'n drie minuten. De eerste twee minuten werkt iedereen zonder hulp. De slide noemt de route: iedereen opdracht 3, daarna havo 4a en 4b, vwo 5a tot en met 5c. Wie klaar is, maakt opdracht 6.
+Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3a tot en met 3d op papier." Opstarten kost zo'n drie minuten. De eerste twee minuten werkt iedereen zonder hulp. De slide noemt de route: iedereen opdracht 3, daarna havo 4a en 4b, vwo 5a tot en met 5c. Wie klaar is, maakt opdracht 6. Wie vastzit, leest een hint achter op het werkblad.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -150,7 +145,7 @@ Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3a to
 
 Wie bij moment 4 of 5 fout zat, maakt eerst 3a samen met jou. Vraag bij het rondlopen: "Hoe controleer je dat je zoekopdracht klopt?" Is er geen computer, doe 3e tot en met 3g dan klassikaal op het scherm.
 
-**Huiswerk:** havo ongeveer 17 minuten (4c tot en met 4e en 6a), vwo ongeveer 22 minuten (5d, 5e en 6a tot en met 6d). Ook wat van 4a en 4b (havo) of 5a tot en met 5c (vwo) in de les niet af kwam.
+**Huiswerk:** havo ongeveer 17 minuten (4c tot en met 4e en 6a), vwo ongeveer 22 minuten (5d, 5e en 6a tot en met 6d). Ook wat van 4a en 4b (havo) of 5a tot en met 5c (vwo) in de les niet af kwam. Zonder computer schrijft de leerling de lus van opdracht 6 op papier.
 
 ## Afsluiting (exit-ticket)
 
@@ -192,7 +187,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: 2 … %, 3 … %, an
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de drie tabellen erop.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Computers voor het zelfstandig werken (of jouw scherm als terugvaloptie).
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Per leerling een computer voor het zelfstandig werken (of jouw scherm als terugvaloptie).
 - `schooldb.sql`: dezelfde schooldatabase als in C5.1, met `leerlingen` (8 rijen), `vakken` (4) en `cijfers` (24).
 - `vraag.py`: zet het naast `schooldb.sql`, start het (bijvoorbeeld in Thonny) en typ een zoekopdracht achter `sql>`. Elke start is een verse database, dus er gaat niets stuk. Vraagt Python 3.8 of nieuwer.
 - Als alternatief kan een gratis hulpmiddel in de browser dienen, zoals sqliteonline.com of de SQLite-modus van DB Fiddle: plak `schooldb.sql` in het venster, druk op Run en typ daarna de zoekopdrachten. Ook de gratis app DB Browser for SQLite kan het bestand importeren. Nakijken: beschikbaarheid en bediening op de schoolcomputers; niets in deze les hangt van één hulpmiddel af.
