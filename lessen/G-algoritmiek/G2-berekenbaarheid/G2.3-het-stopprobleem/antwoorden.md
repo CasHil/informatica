@@ -47,7 +47,7 @@ We geven `dwars` zichzelf als invoer: **dwars(dwars)**. Stel dat `stopt` True ze
 
 Beide antwoorden kunnen niet. De enige **aanname** was dat `stopt` bestaat. Dus `stopt` **bestaat niet**.
 
-## Opdracht 5 (havo)
+## Opdracht 5
 
 **a.** De tool moet voor elk programma zeggen of het ooit stopt. Dat is het stopprobleem, en daarvoor bestaat geen programma. Goed is ook: "de tool zou `stopt` zijn, en die bestaat niet".
 
@@ -124,8 +124,28 @@ Uitvoer: `None True`.
 
 **d.** Met een limiet van 50 zegt de functie "weet ik niet", terwijl 27 wel stopt (na 111 stappen). Een hogere limiet helpt bij dit getal, maar er is geen limiet die voor elk programma werkt. Een uur wachten geeft dus geen antwoord.
 
+**e. (extra)** Komt `n` terug op een eerder getal, dan volgt daarna steeds dezelfde reeks: de lus stopt nooit, dus `False`.
+
+```python
+def stopt_misschien(n, maximum):
+    gezien = []
+    while n != 1:
+        if n in gezien:
+            return False
+        if len(gezien) >= maximum:
+            return None
+        gezien.append(n)
+        if n % 2 == 0:
+            n = n // 2
+        else:
+            n = 3 * n + 1
+    return True
+```
+
+Bij een lus waarin `n` alleen maar groter wordt, komt geen getal terug. De functie zegt dan bij elke limiet `None`. Met `stopt_misschien(0, 100)` zie je wel `False`: 0 blijft 0.
+
 ## Exit-ticket
 
 1. Na een uur "nee" zeggen kan fout zijn: het programma kan later nog stoppen (doel 1). Veelgemaakt: "het kost te veel tijd" of "de computer is te traag".
-2. `dwars(dwars)` gaat eeuwig door, terwijl `stopt` zei dat hij stopt: een tegenspraak. De fout zit in de aanname dat `stopt` bestaat (doel 2). Veelgemaakt: geen tegenspraak noemen, of "de fout zit in dwars".
+2. `dwars(dwars)` gaat dan eeuwig door, terwijl `stopt` zei dat hij stopt: een tegenspraak. De fout zit in de aanname dat `stopt` bestaat (doel 2). Veelgemaakt: geen tegenspraak noemen, of "de fout zit in dwars".
 3. Onmogelijk: het stopprobleem. Alleen te traag: de kortste route langs veel steden (doel 3). Veelgemaakt: een te traag probleem onmogelijk noemen.
