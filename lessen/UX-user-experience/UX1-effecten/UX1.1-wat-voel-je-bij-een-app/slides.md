@@ -28,7 +28,7 @@ clicks: 1
 VOORKENNIS (0:00 tot 0:04), CONTROLE 1. Ophalen uit F1.1 (de les over de drie vragen van een gebruiker).
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Wie D kiest, ziet een fout van het ontwerp nog als fout van de gebruiker (F1.1 stap 1): terug naar de deur.
-Wie A of C kiest, kent de drie vragen niet meer: ik pak de kaart van F1.1 erbij.
+Wie A of C kiest, kent de drie vragen niet meer. Ik schrijf ze op het bord: Wat kan ik hier doen? Wat als ik iets fout doe? Wat gebeurt er nu?
 Tweede vraag, mondeling, uit F2.2: "Wat is het verschil tussen een uitspraak die je kunt toetsen en een mening?" Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Toetsbaar: je kunt het meten of vergelijken. Ik heb dit straks nodig bij het verwacht effect.
 Brug: "Een app kan alle drie de vragen goed beantwoorden en toch rot voelen. Daar gaat dit thema over."
 -->
@@ -38,7 +38,7 @@ Brug: "Een app kan alle drie de vragen goed beantwoorden en toch rot voelen. Daa
 # Dit thema gaat over wat een ontwerp met je doet
 
 - Vandaag: wat voel je bij een app?
-- Daarna: denken, doen en gewoontes
+- Daarna: gewoontes
 - Dan: misleidend ontwerp herkennen
 - Tot slot: een app ontleden, ethiek
 
@@ -88,7 +88,7 @@ clicks: 6
 
 <!--
 ONTDEKKEN (0:07 tot 0:14). Ik klik per scherm. Klik 1 laat het foutscherm zien, klik 2 het klaarscherm.
-Deel nu het werkblad uit. Stop na klik 2 en geef twee minuten: in tweetallen opschrijven wat er anders is, in eigen woorden (werkblad opdracht 1). Loop rond.
+Deel nu het werkblad uit. Stop na klik 2 en geef twee minuten: in tweetallen opschrijven wat er anders is, in eigen woorden (werkblad opdracht 1). Loop rond. Klik na klik 2 terug en laat elk van de drie schermen veertig seconden staan.
 Bij klik 3 tot 6 lichten de vier verschillen op. Per klik vraag ik eerst "Wat voel je hierbij?" en laat twee leerlingen een woord geven (vriendelijk, streng, snel, koud, speels).
 Waarop de klas let: wat de maker koos (woorden, kleur, vorm), niet wat de app doet. Na elk verschil verklaart een leerling wat hij voelt en waarom.
 Zeg nog niet "ontwerpkeuze" of "effect": dat is de volgende slide.
@@ -303,7 +303,7 @@ layout: end
 
 # Je voelt iets. En wat doe je dan?
 
-Volgende les: denken, doen en voelen
+Volgende les: wat doet een app nog meer met je?
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op UX1.2: een ontwerpkeuze doet meer dan alleen een gevoel geven.

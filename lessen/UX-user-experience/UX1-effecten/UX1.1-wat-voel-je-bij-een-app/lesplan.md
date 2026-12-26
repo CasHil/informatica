@@ -54,7 +54,7 @@ De doelen komen pas op slide 8. Eerst ontdekken de leerlingen zelf dat even goed
 
 **Slide 2, 3 minuten.** Vraag uit F1.1, de les over de drie vragen van een gebruiker: je tikt op Wissen en alles is weg. Welke vraag hoort erbij? Iedereen steekt het wisbordje tegelijk op.
 
-1. Goed is B: "Wat als ik iets fout doe?" Wie D kiest, ziet een ontwerpfout nog als fout van de gebruiker. Wie A of C kiest, kent de drie vragen niet meer; pak dan de kaart van F1.1 erbij.
+1. Goed is B: "Wat als ik iets fout doe?" Wie D kiest, ziet een ontwerpfout nog als fout van de gebruiker. Wie A of C kiest, kent de drie vragen niet meer. Schrijf ze op het bord: Wat kan ik hier doen? Wat als ik iets fout doe? Wat gebeurt er nu?
 2. Vraag mondeling, uit F2.2: "Wat is het verschil tussen een toetsbare uitspraak en een mening?" Kies met een naamstokje. Een voorbeeld: "Jongeren zitten meer dan twee uur per dag in de app" kun je toetsen, "de app is leuk" niet.
 3. Zeg: "Een app kan alle drie de vragen goed beantwoorden en toch rot voelen. Daar gaat dit thema over."
 
@@ -92,7 +92,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Valt het tegen? |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | Wissen en alles is weg: welke vraag? | B | voorkennis | De kaart van F1.1 erbij |
+| 1 | 2 | Wissen en alles is weg: welke vraag? | B | voorkennis | De drie vragen van F1.1 op het bord |
 | 2 | 10 | Welke klacht gaat over gebruikerservaring? | A (alles werkt, maar het voelt koud en streng) | 1 | Twee klachten op het bord laten sorteren |
 | 3 | 12 | Een bank-app wil rust en veiligheid uitstralen: welke keuze past? | D (rustige kleuren en kalme woorden) | 3 | Terug naar de boete: eerst het gevoel |
 | 4 | 14 | Plantje: schrijf het effect van de melding in één zin | Een passend gevoel (schuldig, verantwoordelijk, geamuseerd) | 2 | Nog een melding: "Je plant is vandaag blij" |
