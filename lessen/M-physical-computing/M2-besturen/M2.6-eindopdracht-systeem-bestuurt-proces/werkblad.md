@@ -25,19 +25,24 @@ Je systeem werkt in de oefenronde (scenario 0). Vandaag laat je zien of het ook 
 | 5 | de toets is gedaan en verbeterd, de eindbalans is ingevuld (vandaag) | docent | | |
 | 6 | ingeleverd en gedemonstreerd (vandaag) | docent | | |
 
-Is mijlpaal 4 nog niet af? Begin daarmee: je docent stelt je een vraag over een regel van je besturing.
+Is mijlpaal 4 nog niet af? Begin daarmee. Kreeg je nog geen vraag over een regel van je besturing? Die stelt je docent vandaag.
 
 ## Stap 1: de toets op alle scenario's
 
-Je docent geeft je het bestand `draai_scenarios.py`. Zet het in de map van je programma. Typ in het terminalvenster `python3 draai_scenarios.py` met de naam van je programma erachter, bijvoorbeeld `python3 draai_scenarios.py kamer.py`. Het script draait scenario 0 (de oefenronde), 1 (een andere dag) en 2 (de storing). Voorspel eerst: welk scenario haalt jouw besturing volgens jou niet, en bij welke eis? Schrijf het hier op: ............................................ Draai dan de toets en schrijf per eis de uitkomst op. Klopte je voorspelling?
+Je docent geeft je het bestand `draai_scenarios.py`. Zet dat bestand in de map van je programma. Open het in Thonny en start het met de groene knop. Typ de naam van je programma, bijvoorbeeld `kamer.py`. Het script draait scenario 0 (de oefenronde), 1 (een andere dag) en 2 (de storing). Voorspel eerst: welk scenario haalt jouw besturing volgens jou niet, en bij welke eis? Schrijf het hier op: ............................................ Draai dan de toets en schrijf per eis de uitkomst op. Klopte je voorspelling?
 
 | scenario | eis | uitkomst | goed of fout |
 | --- | --- | --- | --- |
 | 0 | | | |
 | 0 | | | |
+| 0 | | | |
+| 1 | | | |
 | 1 | | | |
 | 1 | | | |
 | 2 | | | |
+| 2 | | | |
+
+Je hebt misschien niet alle rijen nodig.
 
 ## Stap 2: verbeteren
 
@@ -77,6 +82,8 @@ In de demo laat je een proef zien: je zegt vooraf wat je verwacht, draait de toe
 
 Elk tweetal krijgt vier minuten, voor een ander tweetal. Zeg je voorspelling, draai de toets en vergelijk. Het andere tweetal schrijft een top en een tip op.
 
+Luister je? Schrijf op een briefje: de voorspelling, de uitkomst van de toets en wie er aan het woord was. Lever dat briefje in.
+
 | van wie | top: wat werkte goed? Geef een voorbeeld. | tip: wat kan beter? Geef een voorbeeld. |
 | --- | --- | --- |
 | | | |
@@ -94,7 +101,7 @@ Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat je docent va
 | Realtime: de ronde | 10% | de ronde komt uit deadline min actuator en staat in het programma | samen |
 | Testen en de storing | 15% | zes tests met soort en verwachting vooraf; scenario 1 en 2 gedraaid; één fout verbeterd; eindbalans ingevuld | samen |
 | Samenwerken en proces | 10% | logboek elke les ingevuld; mijlpalen gehaald; bruikbare tops en tips | alleen |
-| Je eigen besturing uitleggen | 15% | bij twee regelvragen leg je uit wat een regel doet en waarom | alleen |
+| Je eigen besturing uitleggen | 15% | bij een regelvraag en in je reflectie leg je uit wat een regel doet en waarom | alleen |
 | Demo en terugblik | 5% | een voorbereide proef; een reflectieformulier met wat werkt, wat niet en een verbeterpunt | alleen |
 
 Kun je je eigen besturing niet uitleggen, dan volgt eerst een gesprek en krijg je nog geen cijfer.
