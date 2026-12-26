@@ -109,4 +109,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 1.** Stel je voor dat je al jaren spaart. Wat doet confetti dan met je?
 - **Opdracht 4, hint 2.** Bij d: met wie vergelijk je Sara, en wat vraag je hun?
 - **Opdracht 5, hint 1.** Open de app en kijk naar het eerste scherm. Wat heeft iemand daar gekozen?
-- **Opdracht 6, hint 1.** Denk aan iemand die de taal niet leest, haast heeft of slecht ziet.
+- **Opdracht 6, hint 1.** Kies iemand die heel anders is dan jij. Wanneer gebruikt die de app?
