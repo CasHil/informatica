@@ -12,7 +12,7 @@ layout: cover
 Hoe begrijpt de processor Python?
 
 <!--
-Les E1.5. Vorige les: E1.4 Wat doet het besturingssysteem?. Volgende les: E1.6 Hoe komt een bericht aan?
+Les E1.5. Vorige les: E1.4 Wat doet het besturingssysteem? Volgende les: E1.6 Hoe komt een bericht aan?
 Klaarleggen: wisbordjes, werkblad E1.5, exit-tickets, per groepje van drie strookjes papier en een geheugenblaadje (zie lesplan, Materiaal). Het vertaalblad staat bovenaan het werkblad.
 Voor de demo op slide 13: een computer met Python 3.11 of nieuwer, een bestand met regels `print("een")`, `print("twee")`, `print("drie"` en het stukje `dis.dis`.
 -->
@@ -307,7 +307,7 @@ Valt het tegen, dan doe ik regel 2 nog eens hardop en daarna pas opdracht 1c.
 - Havo: opdracht 1c en 1d, 2 en 3
 - Vwo: opdracht 2, 3 en 4
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 Klaar? Opdracht 1e en 6. Thuis: opdracht 5.
 

@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je ontdekt hoe jouw Python-code verandert in opdrachten die de processor kan uitvoeren.
 
-Je gebruikt de kleine machine van de les over ophalen en uitvoeren, met twee nieuwe dingen: een `#` voor een getal betekent het getal zelf, en `TOON` laat een cel op het scherm zien. Een opdracht van de machine heet hier een kaartje.
+Je gebruikt de kleine machine van de les over hoe een processor je programma uitvoert, met twee nieuwe dingen: een `#` voor een getal betekent het getal zelf, en `TOON` laat een cel op het scherm zien. Een opdracht van de machine heet hier een kaartje.
 
 | kaartje | wat de machine doet |
 | --- | --- |
@@ -160,7 +160,7 @@ Tweede keer: ..............................................................
 
 ## Opdracht 6: kan de compiler ook meer werk hebben? (extra)
 
-Neem de interpreter en de compiler van opdracht 2. Het programma draait maar één keer.
+Deze interpreter vertaalt een regel pas als die aan de beurt is, en elke keer opnieuw. De compiler vertaalt alle regels één keer vooraf. Het programma draait maar één keer.
 
 **a.** Bestaat er een programma waarbij de interpreter minder regels vertaalt dan de compiler? Schrijf zo'n programma op, of leg uit waarom het niet kan.
 
@@ -184,4 +184,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 2.** Bij c: welke fout zie je al aan de tekst, zonder iets uit te voeren?
 - **Opdracht 5, hint 1.** Zoek in de uitvoer eerst de namen in hoofdletters.
 - **Opdracht 6, hint 1.** Wordt bij elk programma elke regel uitgevoerd?
-- **Opdracht 6, hint 2.** Denk aan een `if` waarvan de vraag niet waar is.
+- **Opdracht 6, hint 2.** Kijk naar de regels uit eerdere lessen die bepalen of iets wel of niet draait.

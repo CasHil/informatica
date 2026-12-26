@@ -92,13 +92,9 @@ Zeg: "Python vertaalt eerst de hele tekst. Een vergeten haakje maakt vertalen on
 
 ## Voordoen (hardop denken)
 
-**Slide 15, 3 minuten.** Welke vertaalwijze past bij een spel dat twee miljoen mensen op hun telefoon zetten? Eén vraag per klik:
+**Slide 15, 3 minuten.** Welke vertaalwijze past bij een spel dat twee miljoen mensen op hun telefoon zetten? Eén vraag per klik.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Hoe vaak draait het? Op twee miljoen telefoons, elke dag. Elke keer opnieuw vertalen is zonde. Dus vertaal ik één keer, vooraf." |
-| 2 | "Wie draait het? Spelers hebben geen vertaler. Ik lever dus machinecode, niet mijn broncode." |
-| 3 | "Voor welke processor? Een telefoon en een oudere laptop hebben een andere soort. Ik vertaal dus voor elke soort apart." |
+De zinnen per klik staan in de notities.
 
 Daarna het tegenvoorbeeld: "Mijn scriptje dat ik elke dag aanpas en alleen zelf draai? Dan wil ik meteen zien of het werkt. Daar past een interpreter beter." Zeg erbij dat de drie vragen ook op het werkblad staan, bij opdracht 3.
 
