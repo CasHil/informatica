@@ -12,7 +12,7 @@ layout: cover
 Eerst het plan, dan de tabellen
 
 <!--
-Les H1.1, de eerste les van thema H Databases. Er is geen vaste vorige les, want dit is een keuzethema en de kern eindigt bij C5.4. De volgende les is H1.2 (een ER-diagram tekenen).
+Les H1.1, de eerste les van thema H Databases. Er is geen vaste vorige les, want dit is een keuzethema en de kern eindigt bij C5.4. De volgende les is H1.2 (ER-diagram, je database tekenen).
 Ik leg klaar: wisbordjes en stiften, werkblad H1.1 (één per leerling, dubbelzijdig), potloden en briefjes voor het exit-ticket. De les is op papier, dus er zijn geen computers nodig.
 -->
 
@@ -342,7 +342,7 @@ layout: end
 
 # Waar bewaar je dat de inschrijving betaald is?
 
-Volgende les: een ER-diagram tekenen
+Volgende les: ER-diagram, je database tekenen
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik. Het verhaal zei dat de club bijhoudt of een inschrijving betaald is. Dat hoort niet bij het lid en niet bij het toernooi, maar bij allebei samen.
