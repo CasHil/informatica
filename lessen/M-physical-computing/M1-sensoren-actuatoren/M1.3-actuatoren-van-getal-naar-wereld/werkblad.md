@@ -40,7 +40,7 @@ sleep(2000)
 pin1.write_digital(0)
 ```
 
-**a.** Voorspel eerst: hoeveel regels met `pin1` staan er in de uitvoer van de simulatie, en op welke tijd? Voer het programma uit in de simulatie en vergelijk. Op een echte micro:bit zonder ledje op pin1 zie je niets.
+**a.** Voorspel eerst: hoeveel regels met `pin1` staan er in de uitvoer van de simulatie, en op welke tijd? Voer het programma uit in de simulatie en vergelijk. Op een echte micro:bit zonder ledje op pin1 zie je niets. Zet dan onder elke regel met `pin1` de regel `print(running_time())`.
 
 ......................................................
 
