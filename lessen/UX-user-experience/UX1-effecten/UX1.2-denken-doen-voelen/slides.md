@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "UX1.2 Denken, doen en voelen"
+title: "UX1.2 Drie effecten van een app: denken, doen en voelen"
 info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
 ---
 
-# Denken, doen en voelen
+# Wat doet een melding met jou?
 
-Drie soorten effect
+Effecten van een app
 
 <!--
 Les UX1.2. Vorige les: UX1.1 (ontwerpkeuze, effect, verwacht effect). Volgende les: UX1.3 (gewoontes bouwen).
-Klaarleggen: wisbordjes en stiften, werkblad UX1.2 (één per leerling), exit-tickets.
+Klaarleggen: wisbordjes en stiften, een leeg blaadje per leerling, werkblad UX1.2 (één per leerling, uitdelen bij slide 8), exit-tickets.
 -->
 
 ---
@@ -39,11 +39,11 @@ layout: statement
 
 # Je reeks van 12 dagen is bijna weg!
 
-Melding van Taaltik, een taalapp. Een reeks is het aantal dagen achter elkaar dat je oefent. Schrijf drie zinnen op: wat doet dit met jou?
+Melding van taalapp Taaltik. Je reeks: het aantal dagen achter elkaar oefenen. Schrijf op een blaadje drie zinnen: wat doet dit met jou?
 
 <!--
 ONTDEKKEN (0:04 tot 0:06). Taaltik is een taalapp; de melding is: "Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur."
-Iedereen schrijft in twee minuten drie losse zinnen op, over zichzelf, zo eerlijk mogelijk (werkblad opdracht 1). Ik geef geen voorbeelden en zeg niet welke soorten er zijn.
+Iedereen schrijft in twee minuten drie losse zinnen op een blaadje, over zichzelf, zo eerlijk mogelijk. Ik geef geen voorbeelden en zeg niet welke soorten er zijn.
 Ik loop rond en kijk of de zinnen ongeveer drie soorten zijn. Dat laat ik nu nog in het midden.
 -->
 
@@ -57,7 +57,7 @@ Ik loop rond en kijk of de zinnen ongeveer drie soorten zijn. Dat laat ik nu nog
 <Timer :minuten="3" />
 
 <!--
-ONTDEKKEN (0:06 tot 0:09). In tweetallen leggen ze hun zes zinnen in groepjes en geven elk groepje een eigen naam (werkblad opdracht 1b).
+ONTDEKKEN (0:06 tot 0:09). In tweetallen leggen ze hun zes zinnen in groepjes en geven elk groepje een eigen naam, op het blaadje.
 Ik zeg niet hoeveel groepjes het moeten zijn. Ik loop rond en schrijf drie namen op het bord die ik hoor (bijvoorbeeld "gevoel", "wat ik deed", "wat ik snapte").
 Loopt iemand vast, dan vraag ik: "Wat is het verschil tussen 'ik schrik' en 'ik open de app'?"
 -->
@@ -105,7 +105,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- De soort effect bepalen met de camera-toets
+- Bij een effect de soort bepalen
 - Uitleggen hoe effecten elkaar opvolgen
 - Een keuze bij het gewenste effect noemen
 
@@ -126,14 +126,14 @@ clicks: 3
 <Stagger :at="1">
 
 - Kan een camera het zien? Dan doen
-- Merk, snap, onthoud of besluit je iets? Dan denken
+- Merk, snap, onthoud of besluit je? Denken
 - Is het een gevoel? Dan voelen
 
 </Stagger>
 
 <!--
-UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: een toets om de soort te bepalen. Ik klik per vraag.
-Voorbeelden hardop: "Ik tik op Opnieuw": camera ziet het, doen. "Ik begrijp wat de knop doet": geen camera, het zit in je hoofd, denken. "Ik besluit te blijven": een besluit zie je niet, denken. "Ik voel me opgelucht": voelen.
+UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: een toets om de soort te bepalen. Ik klik per vraag. Na klik 3 deel ik het werkblad uit: opdracht 1 doen we nu, met de zinnen van het blaadje.
+Voorbeelden hardop: "Ik veeg de melding weg": camera ziet het, doen. "Ik zie dat er 3 berichten zijn": geen camera ziet wat je merkt, denken. "Ik word er vrolijk van": voelen.
 Lastig: "Ik aarzel" kan beide zijn: het gevoel is voelen, het stilstaan van je vinger is doen. Laat de klas zeggen welk deel ze bedoelen.
 -->
 
@@ -157,7 +157,7 @@ Daarna twee ja/nee-vragen op het wisbordje. "Ik besluit te blijven", is dat doen
 clicks: 4
 ---
 
-# Hardop: wat doet de melding met Noor?
+# Wat doet de melding met Noor?
 
 <EffectBanen
   keuze="Taaltik meldt: je reeks van 12 dagen is bijna weg. Nog 2 uur."
@@ -182,7 +182,7 @@ Ik zeg erbij: één ontwerpkeuze heeft meestal effecten van meer dan één soort
 clicks: 1
 ---
 
-# Ongerust, dus je opent de app. Welke volgorde?
+# Je bent ongerust en opent de app. Welke volgorde?
 
 <Keuze :opties="['Eerst voelen, dan doen', 'Eerst doen, dan voelen', 'Alleen denken', 'Alleen voelen']" :goed="0" />
 
@@ -197,7 +197,7 @@ Heeft minder dan 80% het goed, dan klik ik slide 10 nog eens door en zegt de kla
 clicks: 3
 ---
 
-# Wij nu: wat doet de reeks van Woordje?
+# Oefenapp Woordje: schrijf een effect en de soort
 
 <EffectBanen
   keuze="Woordje toont na elke oefening: je reeks is 5 dagen. Goed bezig!"
@@ -209,9 +209,9 @@ clicks: 3
 />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:25 tot 0:29). Wij doen. Woordje is een oefenapp.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:25 tot 0:29). Wij doen. Woordje is een oefenapp. Dit is werkblad opdracht 2.
 Voordat ik klik, schrijft iedereen op het wisbordje één effect van de keuze en de soort, bijvoorbeeld "Denken: ik tel mijn dagen". Als iemand vastzit, vraag ik: "Wat weet je nu al: wat merk je, wat doe je, wat voel je?" Daarna gaan de bordjes omhoog. Ik kies twee antwoorden van verschillende soorten.
-Klik 1, 2 en 3 geven het voorbeeld. De klas let op de zin bij elke soort; een leerling verklaart welk effect uit welk volgt. Het gaat er niet om dat de zin hetzelfde is, maar dat de soort bij de zin past.
+Klik 1, 2 en 3 geven het voorbeeld. Na de klikken vult iedereen 2a in; 2b doe je mondeling. De klas let op de zin bij elke soort; een leerling verklaart welk effect uit welk volgt. Het gaat er niet om dat de zin hetzelfde is, maar dat de soort bij de zin past.
 Zet iemand een soort bij de verkeerde zin, dan pas ik de camera-toets toe. Schrijft iemand een oordeel ("leuk"), dan vraag ik: "Wat voel je dan?"
 Heeft minder dan 80% zin en soort goed, dan zet ik nog één melding op het bord ("Je hebt vandaag nog niet geoefend") en noemt de klas drie effecten.
 -->
@@ -220,7 +220,7 @@ Heeft minder dan 80% zin en soort goed, dan zet ik nog één melding op het bord
 clicks: 1
 ---
 
-# Een leer-app wil dat je beter onthoudt. Welke keuze past?
+# Een leerapp wil dat je beter onthoudt. Welke keuze?
 
 <Keuze :opties="['Felle kleuren bij elke vraag', 'Een melding elke ochtend', 'Aan het eind een korte herhaling van de moeilijke woorden', 'Een grappig geluid na elk antwoord']" :goed="2" />
 
@@ -236,17 +236,17 @@ Ik laat ze pas zelfstandig werken als controle 2, 3, 4 en 5 goed gingen.
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 3 en 6. Vwo: opdracht 3 en 4
-- Alleen, de eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Begin aan opdracht 5
+- Havo: 3 en 6. Vwo: 3 en 4
+- Twee minuten alleen. Vast? Hint, buur
+- Klaar? Havo 4, vwo 7
+- Thuis havo: 5. Thuis vwo: 5, 6
 
 <Timer :minuten="15" />
 
 <!--
 ZELFSTANDIG WERKEN (0:30 tot 0:45). Begin pas als controle 2 tot en met 5 goed gingen.
 Havo: opdracht 3 (6 minuten) en opdracht 6 (5 minuten). Vwo: opdracht 3 (5 minuten) en opdracht 4 (7 minuten). Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis, ongeveer 10 minuten) en klaar (opdracht 5 beginnen, havo ook opdracht 4).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; thuis maakt havo opdracht 5, vwo opdracht 5 en 6) en klaar (havo opdracht 4, vwo opdracht 7).
 Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 3. Tijdens het rondlopen vraag ik bij opdracht 3 "Hoe controleer je dat?" en bij opdracht 4 en 6 "Wat is je volgende stap?".
 -->
 
@@ -256,7 +256,7 @@ Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 3. Ti
 
 1. Noem de drie soorten, met een voorbeeld van Taaltik
 2. Noem twee effecten van verschillende soort. Hoe hangen ze samen?
-3. Een app wil dat je langer leest. Keuze, verwacht effect en soort?
+3. Een app wil dat je langer leest. Welke keuze, effect en soort?
 4. Wat snap je nog niet?
 
 <!--

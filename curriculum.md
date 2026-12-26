@@ -367,8 +367,8 @@ De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| UX1.1 | [Wat voel je bij een app?](lessen/UX-user-experience/UX1-effecten/UX1.1-wat-voel-je-bij-een-app/lesplan.md) | hv |
-| UX1.2 | [Denken, doen en voelen: drie soorten effect](lessen/UX-user-experience/UX1-effecten/UX1.2-denken-doen-voelen/lesplan.md) | hv |
+| UX1.1 | [User experience: wat voel je bij een app?](lessen/UX-user-experience/UX1-effecten/UX1.1-wat-voel-je-bij-een-app/lesplan.md) | hv |
+| UX1.2 | [Drie effecten van een app: denken, doen en voelen](lessen/UX-user-experience/UX1-effecten/UX1.2-denken-doen-voelen/lesplan.md) | hv |
 | UX1.3 | [Hoe apps gewoontes bouwen](lessen/UX-user-experience/UX1-effecten/UX1.3-gewoontes-bouwen/lesplan.md) | hv |
 | UX1.4 | [Misleidend ontwerp herkennen](lessen/UX-user-experience/UX1-effecten/UX1.4-misleidend-ontwerp-herkennen/lesplan.md) | hv |
 | UX1.5 | [Een bestaande app ontleden](lessen/UX-user-experience/UX1-effecten/UX1.5-een-bestaande-app-ontleden/lesplan.md) | hv |

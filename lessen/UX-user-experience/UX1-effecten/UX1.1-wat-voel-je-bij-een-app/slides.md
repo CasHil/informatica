@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "UX1.1 Wat voel je bij een app?"
+title: "UX1.1 User experience: wat voel je bij een app?"
 info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
 ---
 
 # Wat voel je bij een app?
 
-User experience
+Twee apps doen hetzelfde. Welke kies jij?
 
 <!--
 Les UX1.1, eerste les van het keuzethema User experience. Vorige les: geen (keuzethema's komen na de kern). Volgende les: UX1.2 (drie soorten effect).
@@ -20,15 +20,15 @@ Klaarleggen: wisbordjes en stiften, werkblad UX1.1 (één per leerling), exit-ti
 clicks: 1
 ---
 
-# Een app zegt alleen "Fout 409". Wat blijft onbeantwoord?
+# Je tikt op Wissen en alles is weg. Welke vraag?
 
 <Keuze :opties="['Wat kan ik hier doen?', 'Wat als ik iets fout doe?', 'Wat gebeurt er nu?', 'Niets: dat is de fout van de gebruiker']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04), CONTROLE 1. Ophalen uit F1.1: de drie vragen van een gebruiker.
+VOORKENNIS (0:00 tot 0:04), CONTROLE 1. Ophalen uit F1.1 (de les over de drie vragen van een gebruiker).
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: B. Wie D kiest, ziet een fout van het ontwerp nog als fout van de gebruiker (F1.1 stap 1): terug naar de deur.
-Wie A of C kiest, kent de drie vragen niet meer: ik pak de kaart van F1.1 erbij.
+Wie A of C kiest, kent de drie vragen niet meer. Ik schrijf ze op het bord: Wat kan ik hier doen? Wat als ik iets fout doe? Wat gebeurt er nu?
 Tweede vraag, mondeling, uit F2.2: "Wat is het verschil tussen een uitspraak die je kunt toetsen en een mening?" Ik wacht minstens drie seconden en kies een leerling met een naamstokje. Toetsbaar: je kunt het meten of vergelijken. Ik heb dit straks nodig bij het verwacht effect.
 Brug: "Een app kan alle drie de vragen goed beantwoorden en toch rot voelen. Daar gaat dit thema over."
 -->
@@ -38,7 +38,7 @@ Brug: "Een app kan alle drie de vragen goed beantwoorden en toch rot voelen. Daa
 # Dit thema gaat over wat een ontwerp met je doet
 
 - Vandaag: wat voel je bij een app?
-- Daarna: denken, doen en gewoontes
+- Daarna: gewoontes
 - Dan: misleidend ontwerp herkennen
 - Tot slot: een app ontleden, ethiek
 
@@ -82,13 +82,13 @@ Volgende slide: samen door de twee apps lopen.
 clicks: 6
 ---
 
-# Wat is er anders aan de twee apps?
+# Wat is er anders? Schrijf het bij opdracht 1
 
 <TweeApps />
 
 <!--
 ONTDEKKEN (0:07 tot 0:14). Ik klik per scherm. Klik 1 laat het foutscherm zien, klik 2 het klaarscherm.
-Stop na klik 2 en geef twee minuten: in tweetallen opschrijven wat er anders is, in eigen woorden (werkblad opdracht 1). Loop rond.
+Deel nu het werkblad uit. Stop na klik 2 en geef twee minuten: in tweetallen opschrijven wat er anders is, in eigen woorden (werkblad opdracht 1). Loop rond. Klik na klik 2 terug en laat elk van de drie schermen veertig seconden staan.
 Bij klik 3 tot 6 lichten de vier verschillen op. Per klik vraag ik eerst "Wat voel je hierbij?" en laat twee leerlingen een woord geven (vriendelijk, streng, snel, koud, speels).
 Waarop de klas let: wat de maker koos (woorden, kleur, vorm), niet wat de app doet. Na elk verschil verklaart een leerling wat hij voelt en waarom.
 Zeg nog niet "ontwerpkeuze" of "effect": dat is de volgende slide.
@@ -115,9 +115,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen in twee zinnen waarom apps verschillen
-- Keuze en effect in één zin aanwijzen
-- Een keuze kiezen die bij het gevoel past
+- Uitleggen waarom even goede apps anders voelen
+- Bij een scherm keuze en effect noemen
+- Een ontwerpkeuze kiezen bij een gevoel
 
 </Stagger>
 
@@ -182,7 +182,7 @@ clicks: 1
 
 Confetti na een spelletje: feestelijk.
 
-Confetti na het betalen van je boete:
+En na het betalen van een boete?
 
 <span v-click><Marker>vreemd, bijna spottend</Marker></span>
 
@@ -211,7 +211,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de boete: eerst het gevoel, 
 clicks: 4
 ---
 
-# Hardop: wat doet de confetti van Pot?
+# Wat doet de confetti van spaarapp Pot?
 
 <Keten :rijen="[
   { kop: 'Ontwerpkeuze', tekst: 'Na elke storting komt confetti en staat er: Goed bezig, Daan!' },
@@ -232,7 +232,7 @@ Klik 4: "Ik schrijf het als verwacht effect op, niet als feit: ik verwacht dat. 
 clicks: 3
 ---
 
-# Wij nu: wat doet de melding van Plantje?
+# Plantje: schrijf het effect van deze melding op
 
 <Keten :vooraf="1" :rijen="[
   { kop: 'Ontwerpkeuze', tekst: 'De melding zegt: Je ficus heeft dorst en rekent op jou.' },
@@ -253,7 +253,7 @@ Past bij minder dan 80% het effect niet bij de keuze, dan zet ik nog een melding
 clicks: 1
 ---
 
-# Welke zin zegt ontwerpkeuze én effect?
+# Welke zin noemt de keuze én het effect?
 
 <Keuze :opties="['De app is stom', 'De knop is groot en groen', 'Een grote groene knop met Klaar geeft een gevoel van succes', 'Ik voel me blij']" :goed="2" />
 
@@ -269,18 +269,18 @@ Ik laat ze pas zelfstandig werken als controle 3, 4 en 5 goed gingen.
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2 en 3. Vwo: opdracht 3 en 4
-- Alleen, de eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Begin aan opdracht 5
+- Havo: 2 en 3. Vwo: 3 en 4
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Lees een hint, vraag je buur
+- Thuis: 5. Klaar? Havo 4, vwo 6
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3, 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (opdracht 5 beginnen, havo ook opdracht 4).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (havo opdracht 4, vwo opdracht 6).
 Wie bij controle 3, 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag bij opdracht 2 "Hoe weet je dat het over het gevoel gaat?" en bij opdracht 3 en 4 "Hoe controleer je dat?". Havo: opdracht 2 (3 minuten) en 3 (5 minuten). Vwo: opdracht 3 (5 minuten) en 4 (5 minuten).
-Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten.
+Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten. Wie thuis geen app heeft, ontleedt een kaartautomaat of een ander scherm.
 -->
 
 ---
@@ -288,8 +288,8 @@ Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten.
 # Wat neem je mee uit deze les?
 
 1. Twee apps zijn even bruikbaar maar voelen anders. Hoe kan dat?
-2. Noem een keuze uit een app van jou, plus het effect
-3. Een mediteer-app wil rust. Noem één keuze
+2. Noem een keuze uit jouw app. Wat doet die?
+3. Een mediteerapp wil rust. Noem één keuze
 4. Wat snap je nog niet?
 
 <!--
@@ -303,7 +303,7 @@ layout: end
 
 # Je voelt iets. En wat doe je dan?
 
-Volgende les: denken, doen en voelen
+Volgende les: wat doet een app nog meer met je?
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op UX1.2: een ontwerpkeuze doet meer dan alleen een gevoel geven.
