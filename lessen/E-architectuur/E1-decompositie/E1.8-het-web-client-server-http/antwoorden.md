@@ -62,6 +62,8 @@ Veelgemaakte fout: 500 bij a, omdat de leerling denkt dat elke fout een serverfo
 
 **b.** (T2) Verwacht: 404 (niet gevonden). Bij example.com kan dit veranderen, bijvoorbeeld in een 3xx. Waar het om gaat: een pad dat niet bestaat, geeft 4xx en geen 5xx.
 
+**c.** (I) Ja. De code zegt alleen dat de server iets kon sturen. Bijvoorbeeld: een server stuurt een pagina met de tekst "niet gevonden" met code 200. Of je vraagt een pagina en krijgt met 200 een inlogscherm.
+
 ## Exit-ticket
 
 1. (T1) Schema `https`, host `www.example.nl`, pad `/nieuws.html`. (doel 1) Veelgemaakte antwoorden: de host en het pad omdraaien, of `www.example.nl/nieuws.html` als één deel laten staan.

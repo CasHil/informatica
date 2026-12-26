@@ -140,7 +140,7 @@ De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 3 en 5. De 
 | 6 | Kijk mee in je browser | huiswerk | huiswerk |
 | 7 | Python: het verzoek sturen en aanpassen | extra | huiswerk |
 
-Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Opdracht 6 en 7 kosten thuis 10 en 15 minuten, met een computer.
+Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Opdracht 6 en 7 kosten thuis 10 en 15 minuten, met een computer. Wie thuis geen computer heeft, maakt ze op een schoolcomputer.
 
 ## Afsluiting (exit-ticket)
 

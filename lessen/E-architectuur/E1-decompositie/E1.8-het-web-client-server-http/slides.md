@@ -7,7 +7,7 @@ info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
 
-# Browser en server
+# Hoe een website op je scherm komt
 
 Wat zegt je browser echt?
 
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Sam typt www.example.nl. Wat gebeurt er eerst?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Het pakketje gaat naar de server', 'De naam wordt opgezocht bij DNS', 'De pagina verschijnt', 'Een router kiest de weg']" :goed="1" />
 
@@ -52,7 +50,7 @@ Content-Length: 1256
 ...
 ```
 
-Een vereenvoudigd en ingekort voorbeeld. Het echte antwoord heeft meer regels.
+Schrijf met je buur op een briefje wat de browser stuurde.
 
 <!--
 ONTDEKKEN (0:04 tot 0:12). Dit is (afgekort) wat example.com terugstuurt als je de site opent. Nog geen woorden als verzoek, client of statuscode.
@@ -115,9 +113,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opdelen: een URL in drie delen
-- Aanwijzen: pad, host en statuscode
-- Uitleggen: waarom een pagina meerdere verzoeken kost
+- Een URL in drie delen opdelen
+- Pad, host en statuscode aanwijzen
+- Uitleggen waarom een pagina meer verzoeken kost
 
 </Stagger>
 
@@ -319,11 +317,7 @@ Heeft minder dan 80% het goed, dan doen we 1c klassikaal op het bord.
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 3e of 6.
-
-</div>
+Klaar? Opdracht 3e. Thuis havo: 6. Thuis vwo: 5c, 6 en 7.
 
 <Timer :minuten="8" />
 
