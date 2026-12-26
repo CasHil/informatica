@@ -41,7 +41,7 @@ Brug naar vandaag: "Iemand moet die stappen opschrijven. Vandaag ben jij dat."
 </svg>
 <div>
 
-In tweetallen, hoogstens zes zinnen.
+Schrijf in tweetallen op kladpapier, hoogstens zes zinnen.
 
 Ik ben de robot. Ik doe precies wat er staat.
 
@@ -86,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: zeggen waar de robot eindigt en kijkt
-- Schrijven: een stappenplan, een fout verbeteren
-- Opschrijven: een herhaling met herhaal
+- Voorspellen waar de robot eindigt en kijkt
+- Een stappenplan schrijven en verbeteren
+- Een herhaling kort opschrijven met herhaal
 
 </Stagger>
 
@@ -121,11 +121,14 @@ clicks: 5
 <RobotSpoor opbouw :opdrachten="['vooruit', 'vooruit', 'draai rechts', 'vooruit', 'vooruit']" start="C1" doel="E3" />
 
 <!--
-VOORDOEN, hardop denken (0:15 tot 0:19). Eén klik per regel die ik schrijf. De zinnen staan in het lesplan.
-Voor de eerste klik splits ik: "De vlag staat twee rijen hoger en twee kolommen naar rechts. Eerst omhoog, dan draaien, dan naar rechts. Drie stukken."
+VOORDOEN, hardop denken (0:15 tot 0:19). Eén klik per regel die ik schrijf. Bij elke regel zeg ik: "Waar staat hij? Waar kijkt hij heen? Wat moet er nu gebeuren?"
+Start: "De vlag staat twee rijen hoger en twee kolommen naar rechts. Drie stukken: omhoog, draaien, naar rechts."
+Klik 1: "Hij staat op C1 en kijkt omhoog, de goede kant. Eén vakje omhoog: vooruit."
+Klik 2: "Hij staat op C2 en moet naar rij 3. 'Twee keer vooruit' kent hij niet, dus ik schrijf de regel nog een keer."
+Klik 3: "Nu naar rechts. 'Ga naar rechts' kent hij niet. Eerst draaien: draai rechts. Hij blijft op C3."
+Klik 4: "Hij kijkt naar rechts. Vooruit: hij staat op D3."
+Klik 5: "Nog een keer vooruit. Hij staat op de vlag. Vijf regels, drie stukken."
 Ik loop het stappenplan regel voor regel na en noem het vakje en de kijkrichting hardop. Haakt een leerling af, dan voer ik één regel opnieuw uit met een gum op het raster.
-Bij elke regel zeg ik: "Waar staat hij? Waar kijkt hij heen? Wat moet er nu gebeuren?"
-Bij klik 3: "Hij moet naar rechts. Maar 'ga naar rechts' kent hij niet. Draaien en lopen zijn twee opdrachten."
 Vanaf klik 4 zegt de klas de regel voordat ik klik.
 -->
 
@@ -152,7 +155,7 @@ Minder dan 80% goed: nog één op het bord vanaf A1 (vooruit, vooruit, draai rec
 clicks: 5
 ---
 
-# Sam wil naar de vlag. Lukt dat?
+# Lukt het Sam? Schrijf zijn eindvakje op.
 
 <RobotSpoor :opdrachten="['vooruit', 'vooruit', 'draai links', 'vooruit', 'vooruit']" start="C1" doel="E3" />
 
@@ -201,7 +204,7 @@ Minder dan 80% goed: werkblad opdracht 2a samen voor we verder gaan.
 clicks: 12
 ---
 
-# Welke figuur loopt de robot?
+# Teken eerst: welke figuur loopt de robot?
 
 <RobotSpoor :opdrachten="['vooruit', 'vooruit', 'draai rechts', 'vooruit', 'vooruit', 'draai rechts', 'vooruit', 'vooruit', 'draai rechts', 'vooruit', 'vooruit', 'draai rechts']" start="B2" />
 
@@ -257,11 +260,7 @@ Minder dan 80% goed: ik schrijf de zes opdrachten uit op het bord en zet er hake
 - Hoe: alleen, eerste twee minuten zonder hulp
 - Hulp: eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 6. Thuis havo: 4b en 4c. Thuis vwo: 5b tot en met 5e.
 
 <Timer :minuten="9" />
 

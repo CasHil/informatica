@@ -4,7 +4,7 @@
     "dia": 6,
     "slug": "opdrachten-voor-een-robot",
     "titel": "Opdrachten voor een robot",
-    "intro": "De robot kent drie opdrachten: **vooruit** (één vakje in de richting waarin hij kijkt), **draai links** en **draai rechts** (een kwartslag op zijn plek). Klik op een knop: de robot voert de opdracht meteen uit. Met **Stap terug** haal je de laatste opdracht weg.",
+    "intro": "Wat doet de robot bij elke opdracht? Klik op **vooruit**, **draai links** of **draai rechts**. Met **Stap terug** haal je de laatste weg.",
     "begrippen": [
       {
         "term": "Raster",
@@ -63,7 +63,7 @@
     "dia": 7,
     "slug": "een-probleem-splitsen",
     "titel": "Een probleem splitsen",
-    "intro": "De robot staat op C1, kijkt omhoog en moet naar de vlag op E3. Klik op **Volgende**: bij elke klik komt er een regel in het stappenplan bij, en de robot voert die meteen uit.",
+    "intro": "Hoe komt de robot bij de vlag? Hij begint op C1 en kijkt omhoog. Klik op **Start** en kijk hoe het stappenplan groeit.",
     "begrippen": [
       {
         "term": "Raster",
@@ -99,7 +99,7 @@
     "dia": 9,
     "slug": "een-fout-in-een-stappenplan",
     "titel": "Een fout in een stappenplan",
-    "intro": "Dit stappenplan moet de robot van C1 (kijkt omhoog) naar de vlag op E3 brengen. Klik op **Volgende**: de robot voert elke regel uit. Let op waar hij heen kijkt.",
+    "intro": "Komt de robot op de vlag? Hij begint op C1 en kijkt omhoog. Klik op **Start** en let op zijn kijkrichting.",
     "begrippen": [
       {
         "term": "Raster",
@@ -135,7 +135,7 @@
     "dia": 11,
     "slug": "een-stappenplan-schrijven",
     "titel": "Een stappenplan schrijven",
-    "intro": "De robot staat op A1, de vlag op D4. Bouw een stappenplan met de knoppen **vooruit**, **draai links** en **draai rechts**. Zie je een fout, klik dan op **Stap terug**.",
+    "intro": "Welke opdrachten brengen de robot bij de vlag? De robot staat op A1. Klik op de knoppen; **Stap terug** haalt een fout weg.",
     "begrippen": [
       {
         "term": "Raster",
@@ -205,7 +205,7 @@
     "dia": 13,
     "slug": "herhaling-in-een-stappenplan",
     "titel": "Herhaling in een stappenplan",
-    "intro": "Bovenaan staat 'herhaal 4 keer'. De regels die eronder inspringen, worden herhaald. Klik op **Volgende**: bij elke klik voert de robot een hele ronde uit.",
+    "intro": "Welke figuur maakt dit korte stappenplan? De ingesprongen regels worden herhaald. Klik op **Start**: elke klik is een ronde.",
     "begrippen": [
       {
         "term": "Ingesprongen",

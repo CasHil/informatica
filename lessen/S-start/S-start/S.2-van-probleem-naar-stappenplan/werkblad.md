@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je geeft een robot zulke precieze opdrachten dat hij doet wat jij wilt.
+
 > **De robot.** De robot staat op een raster van 5 bij 5 vakjes. De kolommen heten A tot en met E, de rijen 1 tot en met 5; rij 1 is de onderste rij. Het pijltje laat zien waar de robot staat en waar hij heen kijkt. Wil de robot van het raster af, dan botst hij en stopt hij.
 
 De robot kent precies drie opdrachten:
@@ -40,7 +42,7 @@ De robot staat op A1 en kijkt omhoog. De vlag staat op D4.
 | 4 | | | 9 | |
 | 5 | | | 10 | |
 
-**c.** Ruil met je buur. Voer het stappenplan van je buur letterlijk uit met je vinger. Komt de robot op de vlag? ........
+**c.** Ruil met je buur. Voer zijn stappenplan precies uit met je vinger. Komt de robot op de vlag? ........
 
 **d.** Hoeveel opdrachten heeft jouw stappenplan? ........
 
@@ -109,7 +111,7 @@ vooruit
 vooruit
 ```
 
-**a.** Voer het stappenplan van Noor uit. Waar eindigt de robot?
+**a.** Voer het stappenplan van Noor uit. Waar eindigt de robot? ........
 
 **b.** Wat is Noor vergeten? Schrijf het verbeterde stappenplan op.
 
@@ -125,7 +127,7 @@ vooruit
 vooruit
 ```
 
-**c.** Komt de robot van Daan op de vlag?
+**c.** Komt de robot van Daan op de vlag? ........
 
 **d.** Wat is het verschil met het verbeterde stappenplan van Noor?
 
@@ -197,18 +199,35 @@ Leg uit waarom de robot altijd eindigt waar hij begon, met dezelfde kijkrichting
 
 **e.** De robot staat op A1 en kijkt omhoog. De vlag staat k kolommen naar rechts en m rijen omhoog (k en m zijn allebei minstens 1). Uit hoeveel opdrachten bestaat het kortste stappenplan zonder `herhaal`? Leg uit waarom het niet korter kan.
 
-## Opdracht 6: een trap en een eigen opdracht (extra)
+## Opdracht 6: kom je altijd terug? (extra)
 
-**a.** De robot staat op A1 en kijkt omhoog. Laat hem met een stappenplan van hoogstens vijf regels een trap lopen naar E5.
+**a.** De robot staat op B2 en kijkt omhoog. Voorspel waar hij eindigt. Controleer het met je gum.
 
-**b.** Bedenk een opdracht voor je buur. Teken in het raster een beginvakje met een pijltje, een vlag en drie kruisjes: vakjes waar de robot niet mag komen.
+```text
+herhaal 4 keer:
+    vooruit
+    vooruit
+    draai rechts
+    vooruit
+```
 
-| | A | B | C | D | E |
-| --- | --- | --- | --- | --- | --- |
-| **5** | | | | | |
-| **4** | | | | | |
-| **3** | | | | | |
-| **2** | | | | | |
-| **1** | | | | | |
+**b.** Bedenk een stuk waarbij de robot na `herhaal 4 keer` niet terug is op zijn beginvakje.
 
-**c.** Schrijf zelf het kortste stappenplan op, voordat je de opdracht aan je buur geeft.
+**c.** Wanneer komt de robot na vier keer altijd terug? Leg uit. Denk aan een veld zonder rand.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Hoeveel rijen moet de robot omhoog? En hoeveel kolommen opzij?
+- **Opdracht 1, hint 2.** Begin met drie keer `vooruit`. Dan staat hij op A4.
+- **Opdracht 2, hint 1.** Leg na elke regel je gum neer. Welke kant wijst hij op?
+- **Opdracht 2, hint 2.** Bij a: na `vooruit` en `draai links` staat hij op C2 en kijkt naar links.
+- **Opdracht 3, hint 1.** Tel de stappen van kolom B naar kolom E.
+- **Opdracht 3, hint 2.** Na regel 3 staat Noor op B3. Voer nu de rest uit.
+- **Opdracht 4, hint 1.** Welk groepje regels zie je steeds terugkomen?
+- **Opdracht 4, hint 2.** Bij a bestaat het groepje uit vier regels. Het begint met `vooruit`, `draai rechts`.
+- **Opdracht 5, hint 1.** Bij een rechthoek: welk stuk komt twee keer terug?
+- **Opdracht 5, hint 2.** Bij b: welke kant kijkt de robot na elke ronde op?
+- **Opdracht 6, hint 1.** Kijk na één ronde. Kijkt de robot nog dezelfde kant op?
+- **Opdracht 6, hint 2.** Probeer eens een stuk zonder draai.
