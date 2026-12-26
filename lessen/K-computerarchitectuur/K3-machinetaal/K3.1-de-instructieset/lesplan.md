@@ -43,7 +43,7 @@ De doelen komen pas op slide 8: de klas ontdekt eerst zelf dat een instructie ee
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 13: hoogstens 7 minuten, met controle 6 erbij. Vanaf klik 3 zegt de klas de opcode en de operand.
 
-> **Loopt de les uit?** Laat de mondelinge vraag over K2.4 en opdracht 1d weg, en bespreek op slide 6 maar één antwoord. Kort daarna het zelfstandig werken in: havo alleen opdracht 3, vwo opdracht 3 en 5. Sla controle 3, 4, 6, 7 en 8 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat de mondelinge vraag over K2.4 en opdracht 1d weg, en bespreek op slide 6 maar één antwoord. Kort daarna het zelfstandig werken in: havo alleen opdracht 3, vwo opdracht 4a en 5. Sla controle 3, 4, 6, 7 en 8 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -84,7 +84,7 @@ Helpende vragen: "Wat hebben 108 en 209 gemeen?", "Wat is anders aan 310 en 411?
 
 ## Voordoen (hardop denken)
 
-**Slide 13, 7 minuten.** Het programma 609, 804, 701, 410, 910, 0. Eén klik per instructie. Stel bij elke klik dezelfde drie vragen: "Wat is de opcode? Wat is de operand? Wat verandert er?"
+**Slide 13, 5 minuten.** Het programma 609, 804, 701, 410, 910, 0. Eén klik per instructie. Stel bij elke klik dezelfde drie vragen: "Wat is de opcode? Wat is de operand? Wat verandert er?"
 
 De zinnen per klik staan in de notities.
 
@@ -126,18 +126,18 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 11 minuten.** Begin pas als controle 6, 7 en 8 goed gingen. Anders doe je eerst opdracht 2e en 2f samen en houd je minder tijd over. Alles kan op papier.
 
-De route staat op de slide: havo maakt opdracht 2e, 2f, 3 en 4, vwo opdracht 3, 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
+De route staat op de slide: havo maakt opdracht 2e, 2f, 3 en 4, vwo opdracht 4a, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie bij havo klaar is, maakt opdracht 6.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | ontdekken | Wat betekent elk getal? | samen | samen |
 | 2 | vastzetting | Omzetten (a tot en met d samen) | e en f | overslaan |
-| 3 | vastzetting | Een programma van getallen uitvoeren | in de les | in de les |
-| 4 | synthese | 5 × x bouwen, in woorden en getallen | in de les | in de les |
+| 3 | vastzetting | Een programma van getallen uitvoeren | in de les | huiswerk |
+| 4 | synthese | 5 × x bouwen, in woorden en getallen | in de les | a in de les, b huiswerk |
 | 5 | verdieping | Een instructie `MAAL` erbij | extra | in de les |
-| 6 | synthese | 10 × x in hoogstens 10 instructies | extra | extra |
+| 6 | synthese | 10 × x in hoogstens 10 instructies | extra | in de les |
 
-Wat niet af is, is huiswerk (ongeveer 10 minuten). Wie bij controle 6, 7 of 8 onder de 80% zat, doet eerst met jou opdracht 2e. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4: probeer x is 3).
+Huiswerk, ongeveer 10 minuten: havo wat niet af is, vwo opdracht 3 en 4b. Wie bij controle 6, 7 of 8 onder de 80% zat, doet eerst met jou opdracht 2e. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4: probeer x is 3).
 
 ## Afsluiting (exit-ticket)
 

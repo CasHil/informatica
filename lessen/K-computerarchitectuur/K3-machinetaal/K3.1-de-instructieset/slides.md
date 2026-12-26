@@ -215,7 +215,7 @@ clicks: 6
 <InstructieMachine :programma="[609, 804, 701, 410, 910, 0]" toon="beide" />
 
 <!--
-VOORDOEN, hardop denken (0:19 tot 0:26). Eén klik per instructie. De klas kijkt eerst naar de getallen, ik zeg hardop wat ik doe. Voor elke klik vraag ik: "Welke instructie is dit, en wat gebeurt er?"
+VOORDOEN, hardop denken (0:19 tot 0:24). Eén klik per instructie. De klas kijkt eerst naar de getallen, ik zeg hardop wat ik doe. Voor elke klik vraag ik: "Welke instructie is dit, en wat gebeurt er?"
 Beginstand: "Het geheugen bevat 609, 804, 701, 410, 910 en 0. De teller staat op 0. A is 0."
 Klik 1: "Teller 0: daar staat 609. Opcode 6: LAAD #. Operand 9. A wordt 9. Teller wordt 1."
 Klik 2: "Teller 1: 804. Opcode 8: AFTREK #. Operand 4. 9 min 4 is 5. A is 5."
@@ -239,7 +239,7 @@ De getallen staan in cel 0 tot en met 3.
 <Keuze :opties="['8', '7', '11', '15']" :goed="3" />
 
 <!--
-CONTROLE 6 (0:25 tot 0:26). Doel 3. Wisbordjes. Kaart erbij. Iedereen rekent eerst zelf, twee minuten kladpapier mag.
+CONTROLE 6 (0:24 tot 0:26). Doel 3. Wisbordjes. Kaart erbij. Iedereen rekent eerst zelf, twee minuten kladpapier mag.
 Goed: D. 608: LAAD #8, A is 8. 707: TEL #7, A is 15. 411: BEWAAR 11, cel 11 wordt 15. 0: STOP.
 Wie A kiest, houdt na de eerste instructie op. Wie B kiest, neemt de laatste operand. Wie C kiest, neemt het celnummer van BEWAAR 11 in plaats van wat erin komt.
 Heeft minder dan 80% het goed, dan doe ik de drie stappen per instructie nog eens voor met 608: opcode, operand, wat verandert.
@@ -309,19 +309,19 @@ Heeft minder dan 80% het goed, dan doe ik nog twee omzettingen op het bord. Pas 
 # Werk nu zelf verder
 
 - Havo: 2e, 2f, 3 en 4
-- Vwo: 3, 4 en 5
+- Vwo: 4a, 5 en 6
 - Eerst twee minuten alleen
 - Vast? Eerst je buur, dan ik
 
-Klaar? Opdracht 6. Thuis: wat niet af is.
+Klaar? Havo: opdracht 6. Thuis havo: wat niet af is. Thuis vwo: 3 en 4b.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 6, 7 en 8 goed gingen. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 De instructie telt mee in de elf minuten. De eerste twee minuten werkt iedereen zonder hulp. Ik kijk tijdens het rondlopen mee; wat huiswerk is, doe je thuis. Wie bij een controle onder de 80% zat, werkt eerst met mij aan opdracht 2e. Feedbackvragen op aanpakniveau: "Wat is je volgende stap?" en "Hoe controleer je dat?"
-Richttijd: havo opdracht 2e en 2f (2 minuten), 3 (4 minuten) en 4 (5 minuten); vwo opdracht 3 (3 minuten), 4 (3 minuten) en 5 (5 minuten). Alles op papier, geen computer nodig.
-Huiswerk: wat niet af is, ongeveer 10 minuten.
+Richttijd: havo opdracht 2e en 2f (2 minuten), 3 (4 minuten) en 4 (5 minuten); vwo opdracht 4a (3 minuten), 5 (5 minuten) en 6 (3 minuten). Alles op papier, geen computer nodig.
+Huiswerk: havo wat niet af is, vwo 3 en 4b. Allebei ongeveer 10 minuten.
 -->
 
 ---
