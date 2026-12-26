@@ -1,4 +1,4 @@
-# Lesplan K2.2: Optellen met poorten
+# Lesplan K2.2: Optellen met logische poorten
 
 In een computer komt er bij 1 + 1 een 0 uit, met een 1 die je moet onthouden. De leerlingen schrijven de vier kleinste sommen onder elkaar en kijken per kolom. De linker kennen ze al: dat is AND. De rechter lijkt op OR, op één rij na. Met die twee poorten bouwen ze een schakeling die kan optellen, en daarna een die ook de onthouden 1 meeneemt.
 
@@ -10,9 +10,9 @@ In een computer komt er bij 1 + 1 een 0 uit, met een 1 die je moet onthouden. De
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K2.1 Van formule naar poort |
-| **Volgende les** | K2.3 Onthouden met poorten: de flipflop |
-| **Voorkennis** | binair tellen en optellen met overdracht (C4.1, [lesplan](../../../C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md)); waarheidstabellen voor AND, OR en NOT (K1.1, K1.2); een formule tekenen als schakeling van poorten (K2.1); de processor rekent met bits (E1.2, E1.3) |
+| **Vorige les** | K2.1 Logische poorten: een formule als schakeling |
+| **Volgende les** | K2.3 De flipflop: hoe een chip één bit onthoudt |
+| **Voorkennis** | binair tellen (C4.1, [lesplan](../../../C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md)); binair optellen met overdracht (C4.3, [lesplan](../../../C-informatie/C4-standaardrepresentaties/C4.3-negatieve-getallen-en-kommagetallen/lesplan.md)); waarheidstabellen voor AND, OR en NOT (K1.1, K1.2); een formule tekenen als schakeling van poorten (K2.1); de processor rekent met bits (E1.2, E1.3) |
 
 ## Leerdoelen
 
@@ -76,20 +76,13 @@ Vraag daarna mondeling: "Wat geeft A OR B als A = 1 en B = 1?" Goed is 1. Dat he
 
 **Slide 10, 2 minuten.** Wijs de middelste kolom aan: 1 + 0 + de overdracht. "Kan de halve opteller dit?" Nee, hij heeft maar twee ingangen.
 
-**Verbinding:** op slide 3 en 4 koppel je optellen op papier (C4.1) aan de waarheidstabellen uit K1. Op slide 10 en 11 is de kolom met drie bits de volledige opteller.
+**Verbinding:** op slide 3 en 4 koppel je optellen op papier (C4.3) aan de waarheidstabellen uit K1. Op slide 10 en 11 is de kolom met drie bits de volledige opteller.
 
 ## Voordoen (hardop denken)
 
 **Slide 11, 7 minuten.** Laat de klas voor elke klik som en `Ouit` voorspellen. `Oin` is de overdracht die van rechts binnenkomt, `Ouit` gaat naar links.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik begin met een halve opteller voor A en B. 1 plus 1 is 10: som 0, overdracht 1. Die overdracht bewaar ik." |
-| 1 | "De tweede halve opteller telt die som op bij `Oin`. `Oin` is 0, dus er verandert niets." |
-| 2 | "Nu kan er op twee plekken een overdracht ontstaan. Is er één 1, dan moet `Ouit` 1 zijn. Dus een OR. Er komt 10 uit." |
-| 3 | "`Oin` wordt 1. 1 plus 1 plus 1 is drie, binair 11. De tweede halve opteller maakt van som 0 en `Oin` 1 de som 1." |
-| 4 | "1 plus 0 plus 1 is 10. Nu komt de overdracht uit de tweede halve opteller. Daarom de OR." |
-| 5 | "0 plus 0 plus 1 is 01. Nergens een overdracht." |
+De zinnen per klik staan in de notities.
 
 Vraag na klik 3: "Kunnen beide halve optellers tegelijk een overdracht maken?" Laat dat open; vwo-opdracht 5 gaat erover.
 
@@ -103,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 8 | Heeft een halve opteller een ingang `Oin` voor de overdracht van rechts? | Nee | 1 | Wijs slide 8 aan: een halve opteller heeft alleen A en B |
 | 3 | 9 | A = 1 en B = 1: wat komt eruit? | B (som 0, overdracht 1) | 1 | Slide 3: 1 + 1 is twee, binair 10 |
 | 4 | 12 | Waarom drie ingangen? | A (overdracht van de kolom ernaast) | 2 | Slide 10: de middelste kolom |
-| 5 | 14 | A = 1, B = 0, Oin = 1: wat komt eruit? | D (som 0, overdracht 1) | 3 | Reken 1 + 0 + 1 samen door, draad voor draad |
+| 5 | 14 | A = 1, B = 0, Oin = 1: wat komt eruit? | D (som 0, overdracht 1) | 3 | Doe rij 6 en 8 opnieuw samen, draad voor draad, en houd 8 minuten over. |
 
 Wat een fout antwoord betekent:
 
@@ -115,14 +108,14 @@ Wat een fout antwoord betekent:
 
 **Slide 13, 6 minuten: werkblad opdracht 1.**
 
-1. Jij doet rij 2 (0 + 0 + 1) op het bord: eerst x en e, dan f, som en Ouit.
+1. Deel het werkblad uit. Ik doe rij 2 (0 + 0 + 1) op het bord: eerst x en e, dan f, som en Ouit.
 2. Samen rij 4 (0 + 1 + 1): "Wat is de volgende draad?"
 3. Iedereen doet rij 6 en 8 alleen. De controle uit het kader helpt: tel de enen.
 4. Klik na ongeveer 4 minuten de uitkomsten van rij 2, 4 en 8. Rij 6 klik je niet: die is moment 5.
 
 ## Zelfstandig werken
 
-**Slide 15, 12 minuten.** Begin pas als moment 5 goed ging. Ging het niet goed, doe dan rij 5 tot en met 8 samen en houd 8 minuten over.
+**Slide 15, 12 minuten.** Begin pas als moment 5 goed ging. Ging het niet goed: doe rij 6 en 8 opnieuw samen, draad voor draad, en houd 8 minuten over.
 
 De route staat op de slide: havo maakt opdracht 1, 2a, 2b en 3, vwo opdracht 1, 2b, 4a en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
 
@@ -136,11 +129,11 @@ De route staat op de slide: havo maakt opdracht 1, 2a, 2b en 3, vwo opdracht 1, 
 | 4b | synthese | De volledige opteller in Python | extra | huiswerk |
 | 4c | verdieping | Poorten tellen voor 8 en 32 bits | extra | huiswerk |
 | 5 | verdieping | Kunnen e en f allebei 1 zijn? | extra | in de les |
-| 6 | synthese | Drie bits optellen | extra | extra |
+| 6 | synthese | Zeven stemmen tellen met optellers | extra | extra |
 
-Huiswerk: havo ongeveer 5 minuten (2c), vwo ongeveer 17 minuten (2c, 4b en 4c). Opdracht 4b vraagt een computer met Python.
+Huiswerk: havo ongeveer 5 minuten (2c), vwo ongeveer 17 minuten (2c, 4b en 4c). Opdracht 4b vraagt een computer met Python. Zonder computer: alleen de puntjes invullen.
 
-Wie bij moment 5 onder de balk zat, doet eerst met jou rij 1, 3, 5 en 7 van opdracht 1. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 5; tel de enen).
+Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 5; tel de enen).
 
 ## Afsluiting (exit-ticket)
 
@@ -173,7 +166,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 13, niet eerder: het kader verklapt XOR.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 4b (mag thuis).
 - Slide 8 en 11 tekenen de poorten in dezelfde vorm als K2.1, met de naam erin. Een draad met een 1 is dik en donker, een draad met een 0 dun en lichtpaars.

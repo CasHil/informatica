@@ -1,4 +1,4 @@
-# Antwoorden K2.2: Optellen met poorten
+# Antwoorden K2.2: Optellen met logische poorten
 
 Alle tabellen en de code zijn nagerekend met Python.
 
@@ -91,15 +91,11 @@ Alle acht regels eindigen op `True`, bijvoorbeeld `1 1 1 -> 1 1 True` en `0 1 1 
 
 ## Opdracht 6
 
-(T2)
+**a.** (T1) Drie bits: 7 is 111.
 
-| | A | B | Oin | som | overdracht |
-| --- | --- | --- | --- | --- | --- |
-| bit 0 | 1 | 0 | geen | 1 | 0 |
-| bit 1 | 0 | 1 | 0 | 1 | 0 |
-| bit 2 | 1 | 1 | 0 | 0 | 1 |
+**b.** (R) Een blok met drie ingangen en twee uitgangen, `Ouit` en `som`.
 
-Uitkomst **1011**. Decimaal: 5 + 6 = 11, en 1011 is 8 + 2 + 1 = 11.
+**c.** (I) Vier blokken. Blok 1 telt stem 1, 2 en 3. Blok 2 telt stem 4, 5 en 6. Blok 3 telt de twee sommen en stem 7: zijn `som` is het rechtse bit. Blok 4 telt de drie `Ouit`-bits van blok 1, 2 en 3: zijn `som` is het middelste bit, zijn `Ouit` het linkse. Nagerekend voor alle 128 standen.
 
 ## Exit-ticket
 

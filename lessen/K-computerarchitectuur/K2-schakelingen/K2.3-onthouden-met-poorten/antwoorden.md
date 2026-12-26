@@ -1,4 +1,4 @@
-# Antwoorden K2.3: Onthouden met poorten
+# Antwoorden K2.3: De flipflop: hoe een chip één bit onthoudt
 
 Alle reeksen en tikken zijn nagerekend met een kleine simulatie van twee NOR-poorten in Python.
 
@@ -106,7 +106,9 @@ Veelgemaakte fout bij d: 10 × 2 = 20 of 10² = 100.
 
 **b.** (T1) 4 000 000 000 × 8 = **32 000 000 000 bits**, 32 miljard.
 
-**c.** (I) Een flipflop van twee poorten heeft per bit meerdere transistors en draden. Bij 32 miljard bits kost dat te veel ruimte en stroom. Het werkgeheugen gebruikt een kleinere cel: een condensator die steeds ververst wordt. Registers en cache gebruiken wel flipflops, omdat die sneller zijn. Dit laatste: nakijken.
+**c.** (I) Een flipflop van twee poorten heeft per bit meerdere transistors en draden. Bij 32 miljard bits kost dat te veel ruimte en stroom. Het werkgeheugen gebruikt een kleinere cel: een condensator die steeds ververst wordt. Registers gebruiken wel flipflops en cache iets wat daarop lijkt, omdat dat sneller is.
+
+**d.** (I) Nee. Begin je de eerste uitgang op 1, dan geeft de tweede 0, de derde 1, en die maakt de eerste 0. Dat klopt niet met de 1 van het begin, en bij 0 gaat het net zo. De kring blijft dus omslaan. Met twee NOT-poorten klopt het wel: 1 en 0 blijft 1 en 0. Zo'n kring kan een bit bewaren.
 
 ## Exit-ticket
 
