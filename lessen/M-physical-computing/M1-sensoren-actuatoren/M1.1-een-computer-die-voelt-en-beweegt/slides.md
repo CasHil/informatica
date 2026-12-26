@@ -9,7 +9,7 @@ layout: cover
 
 # Een computer die voelt en beweegt
 
-Physical computing
+Wat heeft een schuifdeur met een rookmelder te maken?
 
 <!--
 Les M1.1, de eerste les van thema M. Vorige les: geen (de kern is klaar). Volgende les: M1.2 Sensoren, van de wereld naar een getal.
@@ -61,7 +61,7 @@ layout: statement
 
 # Een schuifdeur gaat open als jij eraan komt
 
-Hoe weet de deur dat jij er bent?
+Schrijf in tweetallen op: wat merkt de deur, en wat doet hij? Doe dat ook bij een rookmelder en een thermostaat.
 
 <!--
 ONTDEKKEN (0:04 tot 0:07). Ik zeg nog niets over sensoren.
@@ -105,9 +105,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: sensor en actuator opschrijven
-- Noemen: sensor en actuator van de micro:bit
-- Schrijven: een knopprogramma dat werkt
+- Bij een apparaat sensor en actuator aanwijzen
+- Sensor en actuator op de micro:bit noemen
+- Een programma schrijven dat een knop leest
 
 </Stagger>
 
@@ -285,7 +285,7 @@ class: cols-2-slide
 
 1. Open de editor
 2. Plak de regels uit `start.py` (van je docent)
-3. Zet het programma erachter
+3. Zet het programma eronder
 4. Start op de micro:bit of computer
 
 </div>
@@ -295,13 +295,13 @@ class: cols-2-slide
 
 Werkblad, opdracht 1: voorspel eerst wat het display toont, start het programma en vergelijk.
 
-Laat het zien aan je buur.
+Laat het zien aan je buur. Vast? Lees een hint onderaan.
 
 </div>
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:30 tot 0:35). Ik doe: ik doe op het bord de eerste twee stappen met de editor voor (micro:bit: open python.microbit.org, verbind, "Send to micro:bit"; simulatie: Thonny of een andere editor met start.py en sim_microbit.py in dezelfde map).
+BEGELEIDE INOEFENING (0:30 tot 0:35). Ik doe: ik doe op het bord de eerste twee stappen met de editor voor (micro:bit: open python.microbit.org en klik op "Send to micro:bit"; simulatie: Thonny of een andere editor met start.py en sim_microbit.py in dezelfde map).
 Wij doen: samen vullen we de eerste twee rijen van opdracht 1a in; bij aarzeling vraag ik: "Welke voorwaarde bekijkt de computer als eerste?" Daarna doet één tweetal stap 3 en 4 hardop voor. Jij doet: alle tweetallen maken opdracht 1 af (eerst voorspellen, dan starten en vergelijken).
 CONTROLE 6 (einde): "Laat je buur zien dat A een blij gezicht geeft." Ik loop langs de tweetallen en tel bij hoeveel het werkt. Ik ga pas naar zelfstandig werken als ongeveer 80% het doet. Anders zoek ik eerst met de rest samen de fout (meestal: inspringing of een ontbrekende dubbele punt).
 -->
@@ -310,23 +310,19 @@ CONTROLE 6 (einde): "Laat je buur zien dat A een blij gezicht geeft." Ik loop la
 
 # Werk nu zelf verder
 
-- Iedereen: opdracht 2 en 3
-- Havo: opdracht 4. Vwo: opdracht 5
+- Maak 2 en 3a. Havo 4, vwo 5
 - De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
+- Thuis havo: 6. Thuis vwo: 4, 6
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Maak opdracht 3b. Ik kijk mee.
-
-</div>
+Klaar? Maak 3b. Daarna opdracht 7.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 6 goed ging.
 Tijdsindeling: opdracht 2 (onderzoeken en herstellen zonder else) 3 minuten; opdracht 3 (programma aanpassen, hardware of simulatie) 5 minuten; opdracht 4 (havo, keten tekenen) 3 minuten of opdracht 5 (vwo) 3 minuten. Opdracht 6 is huiswerk.
-Ik zeg de zes punten: wat (opdracht 2 en 3, daarna havo 4 of vwo 5), hoe (opdracht 2a alleen op papier, opdracht 2b en 3 in je tweetal; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 6 en wat niet af is doe je thuis) en klaar (opdracht 3b, een eigen gezicht).
+Ik zeg de zes punten: wat (opdracht 2 en 3a, daarna havo 4 of vwo 5), hoe (opdracht 2a alleen op papier, opdracht 2b en 3 in je tweetal; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; thuis havo opdracht 6, vwo 4 en 6, en wat niet af is) en klaar (opdracht 3b, een eigen gezicht, daarna opdracht 7).
 Wie bij controle 5 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de tweetallen die bij controle 6 aarzelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->
