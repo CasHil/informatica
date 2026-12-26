@@ -46,7 +46,7 @@ Waarom dit ertoe doet: gegevens staan verspreid over losse bronnen, van scholen,
 
 Het langste stuk uitleg achter elkaar is slide 8: 5 minuten, met daarna een wisbordvraag.
 
-> **Loopt de les uit?** Kort het zelfstandig werken in tot 6 minuten: iedereen maakt opdracht 3 en 4, opdracht 2 en 5 worden huiswerk. Sla de vooruitblik op slide 19 over. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Kort het zelfstandig werken in tot 7 minuten: iedereen maakt opdracht 3 en 4, opdracht 2 en 5 worden huiswerk. Sla de vooruitblik op slide 19 over. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -69,9 +69,9 @@ Vraag daarna: "En als twee scholen allebei een leerling 12 hebben?" Laat het ant
 | 2 | 10 | Elk ding krijgt een eigen adres; teksten en getallen zijn waarden zonder adres | Echte webadressen |
 | 3 | 13 | Turtle: één triple per regel, met `ex:` als afkorting | De puntkomma (vwo, opdracht 5) |
 
-**Slide 4, 3 minuten tekenen, werkblad opdracht 0.** In tweetallen tekenen ze de vier feiten als puntjes en pijlen. Zeg niets over triples.
+**Slide 4, 6 minuten, werkblad opdracht 0.** In tweetallen tekenen ze drie minuten de vier feiten als puntjes en pijlen. Zeg niets over triples.
 
-**Slide 5, 5 minuten.** Laat de tekening zien die de meeste tweetallen maken: één Sam, één Utrecht. Vraag: "Is de Sam van de school de trainer?" Klik 1 laat de twee pijlen bij Sam oplichten. Een leerling legt uit waarom dezelfde naam geen bewijs is. Koppel het aan C5.1: daar maakte de sleutel twee gelijke namen toch verschillend.
+**Slide 5, 3 minuten.** Laat de tekening zien die de meeste tweetallen maken: één Sam, één Utrecht. Vraag: "Is de Sam van de school de trainer?" Goed: weet je niet. Klik 1 laat de twee pijlen bij Sam oplichten. Een leerling legt uit waarom dezelfde naam geen bewijs is. Koppel het aan C5.1: daar maakte de sleutel twee gelijke namen toch verschillend.
 
 **Slide 6, 1 minuut.** "Dezelfde naam is niet hetzelfde ding." Bij Utrecht klopt het gelijkstellen waarschijnlijk, bij Sam is het een gok.
 
@@ -167,6 +167,6 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4.
 - Slide 5, 8 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Voor opdracht 6 (huiswerk): een computer met Python. Zonder computer schrijft de leerling de uitvoer en de regels op papier.
 - De adressen met `http://example.org/` zijn voorbeeldadressen. Bronnen: W3C, OWL 2 Web Ontology Language, 2012 (`owl:sameAs`, met als namespace `http://www.w3.org/2002/07/owl#`), en W3C, Turtle, 2014 (de puntkomma).

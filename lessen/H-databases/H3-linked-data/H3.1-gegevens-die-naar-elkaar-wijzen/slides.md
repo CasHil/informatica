@@ -84,12 +84,12 @@ clicks: 1
 
 <TriplesTekening soort="fout" />
 
-Schrijf ja of nee op.
+Schrijf op: ja, nee of weet je niet.
 
 <!--
 ONTDEKKEN (0:10 tot 0:13). Dit is wat de meeste tweetallen tekenden: één Sam, één Utrecht, één Rijnoord. Bij Utrecht klopt dat waarschijnlijk, bij Sam is het een gok.
 Klik 1: de twee pijlen bij Sam lichten op. Ik vraag: "Mogen we uit deze tekening afleiden dat de trainer in Utrecht woont?"
-Een leerling zegt: dezelfde naam is geen bewijs. Ik koppel terug naar de ophaalvraag: de leerling_id maakte de twee Sams in de tabel verschillend.
+Goed: weet je niet. Dezelfde naam is geen bewijs. Ik koppel terug naar de ophaalvraag: de leerling_id maakte de twee Sams in de tabel verschillend.
 De klas let op de twee pijlen bij Sam. Een leerling legt uit waarom dezelfde naam geen bewijs is.
 Dit is de ontdekking: (1) elk feit is een pijl tussen twee dingen en (2) een naam is niet genoeg om twee bronnen aan elkaar te knopen.
 Ik zeg nog niets over adressen.

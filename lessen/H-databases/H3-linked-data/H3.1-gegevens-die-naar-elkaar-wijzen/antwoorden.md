@@ -14,7 +14,7 @@
 
 **a.** leerling5 en leerling31.
 
-**b.** Hun woonplaats: leerling5 woont in zwolle, leerling31 in houten.
+**b.** Hun woonplaats: leerling5 woont in zwolle, leerling31 in houten. En leerling31 heeft in deze regels geen naam.
 
 **c.** Zes: leerling5, "Mees", zwolle, klas4a, leerling31, houten.
 
@@ -52,7 +52,7 @@ De puntkomma betekent: zelfde onderwerp, nieuw predicaat en object. Alleen de la
 
 **b.** `ex:utrecht_stad owl:sameAs ex:utrecht .` (met `@prefix owl: <http://www.w3.org/2002/07/owl#> .` erbij; bron: W3C, OWL 2 Web Ontology Language, 2012.)
 
-**c.** Bijvoorbeeld: spelling en hoofdletters ("Utrecht", "utrecht", "Utr."), en twee plaatsen met dezelfde naam (er zijn meer plaatsen met een naam die elders ook voorkomt). Tekst vergelijken is gokken; een adres is afgesproken.
+**c.** Bijvoorbeeld: spelling en hoofdletters ("Utrecht", "utrecht", "Utr."), en twee verschillende plaatsen kunnen dezelfde naam hebben. Tekst vergelijken is gokken; een adres is afgesproken.
 
 ## Opdracht 6
 

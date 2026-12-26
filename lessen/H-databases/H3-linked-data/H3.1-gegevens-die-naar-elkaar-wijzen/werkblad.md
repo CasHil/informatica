@@ -52,7 +52,7 @@ ex:leerling31 ex:woontIn ex:houten .
 
 .........................................................................................................
 
-**b.** Waarin verschillen ze?
+**b.** Kijk naar de twee leerlingen van a. Wat is bij hen anders? Noem twee dingen.
 
 .........................................................................................................
 
@@ -165,7 +165,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 2.** Een ding begint met `ex:`. Een tekst staat tussen aanhalingstekens.
 - **Opdracht 4, hint 1.** Vergelijk de adressen letter voor letter. Zijn ze gelijk?
 - **Opdracht 5, hint 1.** Bij a: achter de eerste regel komt `;`, en het onderwerp laat je daarna weg.
-- **Opdracht 5, hint 2.** Bij b: onderwerp is `ex:utrecht_stad`, predicaat is `owl:sameAs`.
+- **Opdracht 5, hint 2.** Bij b: een triple heeft drie delen. Welk deel is `owl:sameAs`, en wat komt er voor en achter?
 - **Opdracht 6, hint 1.** `feit[0]` is het onderwerp, `feit[1]` het predicaat en `feit[2]` het object.
 - **Opdracht 6, hint 2.** Bij c: zoek in de tweede lus de regel met hetzelfde onderwerp en `naam`.
 - **Opdracht 6, hint 3.** Bij e: verzamel eerst in een lijst alle adressen die hetzelfde zijn als `utrecht`.

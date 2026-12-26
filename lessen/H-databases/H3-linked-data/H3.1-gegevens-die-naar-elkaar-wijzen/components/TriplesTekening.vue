@@ -39,7 +39,7 @@ const plekBreed: Record<string, [number, number]> = {
   Noor: [90, 45], Houten: [310, 45], Utrecht: [580, 45], Sam: [230, 205], Rijnoord: [700, 205],
   houten: [120, 40], utrecht: [480, 40], '"Hockeyclub Rijnoord"': [700, 40],
   leerling31: [120, 140], leerling12: [300, 140], rijnoord: [700, 140],
-  '"Noor"': [120, 240], '"Sam"': [300, 240], '"Sam"#2': [430, 245], trainer3: [630, 245],
+  '"Noor"': [120, 240], '"Sam"': [300, 240], '"Sam"#2': [405, 245], trainer3: [645, 245],
 }
 const plek = computed(() => (smal.value ? plekSmal : plekBreed))
 const legenda = 'Doorgetrokken: de school. Gestippeld: de sportclub.'
