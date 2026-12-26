@@ -13,11 +13,11 @@
         "uitleg": "Een computer of account gebruiken waarvoor je geen toestemming hebt, ook al is het niet beveiligd of denk je er niets slechts mee te doen."
       }
     ],
-    "intro": "Vier keer dezelfde situatie: Sam zit naast Daans laptop, en steeds doet Sam iets anders. Klik op **Volgende**: eerst zie je de vier versies, daarna per versie of Sam binnendringt, of er schade is en wat het gevolg is.",
+    "intro": "Wanneer gaat Sam te ver? Sam zit naast Daans laptop en doet steeds iets anders. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 7,
     "onderschriften": [
       "Er is nog niets te zien. Hier komen vier versies van dezelfde situatie met Sam en Daans laptop.",
-      "Versie 1: Sam kijkt mee over Daans schouder, de laptop staat open.",
+      "Versie 1: Sam kijkt naar het open scherm en raakt niets aan.",
       "Versie 2: Sam raadt Daans wachtwoord en leest zijn chats.",
       "Versie 3: Sam raadt het wachtwoord, ziet een gat in de beveiliging en vertelt dat meteen aan Daan.",
       "Versie 4: Sam raadt het wachtwoord en wist Daans huiswerk.",
@@ -27,7 +27,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "In versie 1 kijkt Sam mee over Daans schouder. Is dat binnendringen?",
+        "vraag": "In versie 1 kijkt Sam alleen naar het open scherm. Is dat binnendringen?",
         "antwoord": "Nee. De laptop staat open en Sam doet niets op de computer, dus er is niet binnengedrongen."
       },
       {
