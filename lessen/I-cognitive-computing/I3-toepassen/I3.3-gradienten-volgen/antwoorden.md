@@ -79,6 +79,12 @@ Rij 2: 7,06 min 6,45 is 0,61, gedeeld door 0,01 is 61. Stap is −0,002 · 61 = 
 
 **f.** (I) 1 000 001 aanroepen per ronde, en dat duizenden rondes lang: te veel rekenwerk. Echte netwerken rekenen alle hellingen tegelijk uit, achteruit door het netwerk: terugrekenen (backpropagation). Dat gebruikt de kettingregel uit de wiskunde.
 
+## Opdracht 7: het verkeerde dal (extra)
+
+- **a.** (T2) Een kromme met twee dalen van verschillende diepte.
+- **b.** (I) Het kruisje staat op de helling die naar het ondiepe dal loopt. Op de bodem daarvan is de helling 0, dus de stap is 0. De helling zegt alleen iets over de plek waar je staat, niet over een ander dal.
+- **c.** (I) Op veel plekken beginnen en het laagste eindpunt kiezen. Zeker is dat niet: tussen twee beginpunten kan nog een smal, dieper dal zitten. De fout van onze rechte lijn heeft maar één dal, dus daar speelt dit niet.
+
 ## Exit-ticket
 
 1. (T1) Verschil 349,62 min 344,32 is 5,30. Gedeeld door 0,01 is 530. De helling is positief, dus *a* omlaag. (doel 1) Veelgemaakt: 5,30 (niet gedeeld door 0,01) of "omhoog" (de helling gevolgd in plaats van er tegenin).

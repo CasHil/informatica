@@ -93,13 +93,7 @@ Laat een leerling uitleggen waarom de rechter wegspringt. Zeg: "Te klein is traa
 
 **Slide 8, 4 minuten.** Het recept met stapgrootte 0,002, vanaf *a* = 0, één klik per stap. Vraag eerst: "Helling min 286, stapgrootte 0,002. Hoe ver en welke kant?" Zeg bij elke stap dezelfde drie zinnen: wat is de helling hier, de stap is min de stapgrootte maal de helling, de nieuwe a is de oude a plus die stap.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "We staan op a is nul. De fout is 103,52. Ik meet de helling." |
-| 1 | "Helling min 286. Min 0,002 maal min 286 is plus 0,572. a wordt 0,57. De fout is 5,87: van 103 naar 6 in één stap." |
-| 2 | "De helling is nu min 53, veel vlakker. De stap is plus 0,106. a wordt 0,68." |
-| 3 | "Helling min 8. Een heel klein stapje: a wordt 0,70." |
-| 4 | "De helling is nul, dus de stap is nul. We staan op de bodem: de fout is 2,16." |
+De zinnen per klik staan in de notities.
 
 Benadruk dat de stap vanzelf kleiner wordt als de helling afneemt. Reken zoals op het werkblad: de helling op een geheel getal, a op twee decimalen.
 
@@ -142,7 +136,7 @@ Iedereen antwoordt op het wisbordje. Wacht drie seconden en kies de beurt met ee
 3. Hoe lang: acht minuten, met de timer.
 4. Hulp: eerst je buur, dan jij.
 5. Het werk: jij kijkt mee. Wat niet af komt en opdracht 6 zijn huiswerk.
-6. Klaar: begin aan opdracht 6.
+6. Klaar: doe opdracht 7.
 
 | Opdracht | Soort | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- | --- |
@@ -152,6 +146,7 @@ Iedereen antwoordt op het wisbordje. Wacht drie seconden en kies de beurt met ee
 | 5c, 5d | verdieping | Hetzelfde voor b, en de koppeling met I3.1 | niet | huiswerk, 5 minuten |
 | 6a tot en met 6c | synthese | Het programma uitvoeren en aanpassen | huiswerk, 20 minuten | huiswerk, 20 minuten |
 | 6d tot en met 6f | verdieping | Aanroepen tellen bij meer knoppen | niet | huiswerk, 15 minuten |
+| 7 (extra) | synthese | Een kromme met twee dalen | wie klaar is | wie klaar is |
 
 Opdracht 1 tot en met 5 kunnen op papier; opdracht 6 heeft een computer met Python nodig. Begin bij wie twijfelde bij moment 3 of 6: werk de eerste minuten samen aan opdracht 3. Vraag bij opdracht 3 en 4: "Hoe controleer je dat je stap de goede kant op gaat?"
 
@@ -186,9 +181,9 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3, gevouwen op opdracht 1. Na slide 4 mag de rest open: het recept verklapt de ontdekking.
 - Wisbordjes en stiften, rekenmachines (opdracht 2 tot en met 5), briefjes voor het exit-ticket.
-- Een computer met Python voor opdracht 6 (thuis mag ook). Er zijn geen extra bibliotheken nodig.
+- Een computer met Python voor opdracht 6 (thuis mag ook; wie thuis geen computer heeft, werkt op school). Er zijn geen extra bibliotheken nodig.
 - Slide 3 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De kromme blijft verborgen tot "Toon het landschap".
 - De getallen op slide 6, 8 en 12 zijn met Python berekend, afgerond zoals de klas rekent. De getallen van opdracht 6 komen uit het programma op het werkblad.
 - De uren en cijfers zijn dezelfde als in I2.2.

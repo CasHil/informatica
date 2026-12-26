@@ -3,7 +3,7 @@
     "component": "Mist",
     "slug": "zoeken-in-de-mist",
     "titel": "Zoeken in de mist",
-    "intro": "Je zoekt de a met de laagste fout voor de lijn cijfer = a · uren + 2,7, maar de grafiek van de fout zit in de mist. Typ een a in en klik op **Meet**: je krijgt de fout bij a en bij a + 0,01, en de helling. Met **Toon het landschap** haal je de mist weg.",
+    "intro": "Met welke a is de fout het kleinst? De lijn is cijfer = a · uren + 2,7, maar de grafiek van de fout zit in de mist. Typ een a, klik op **Meet** en lees de fout en de helling.",
     "begrippen": [
       {
         "term": "Fout",
@@ -38,7 +38,7 @@
     "component": "HellingMeten",
     "slug": "de-helling-meten",
     "titel": "De helling meten",
-    "intro": "De helling meet je door de fout twee keer uit te rekenen: bij a en een stukje verder, bij a + 0,01. Klik op **Volgende**: eerst de ene fout, dan de andere, dan het verschil en dan de helling. Rechts zie je de driehoek die erbij hoort.",
+    "intro": "Hoe steil is de fout bij a = 0? Je ziet twee fouten: bij a en een stukje verder. Klik op **Volgende** en kijk hoe daar de helling uit komt.",
     "begrippen": [
       {
         "term": "Fout",
@@ -77,7 +77,7 @@
     "dia": 8,
     "slug": "stap-voor-stap-dalen",
     "titel": "Stap voor stap dalen",
-    "intro": "Om de laagste fout te vinden, meet je steeds de helling en zet je een stap tegen de helling in, als een bol die in een dal rolt. Rechts staat bij elke stap de berekening: helling, stap (min de stapgrootte maal de helling) en de nieuwe a. Klik op **Volgende** en kijk wat er met a en met de fout gebeurt.",
+    "intro": "Hoe kom je beneden als je alleen de helling meet? Je ziet een bol in een dal en rechts de berekening van elke stap. Klik op **Volgende** en volg a en de fout.",
     "begrippen": [
       {
         "term": "Fout",
@@ -139,7 +139,7 @@
     "dia": 12,
     "slug": "de-stapgrootte-kiezen",
     "titel": "De stapgrootte kiezen",
-    "intro": "De stapgrootte bepaalt hoe ver je per stap gaat. Hier dalen drie bollen in hetzelfde dal, met stapgrootte 0,0005, 0,002 en 0,006, allemaal vanaf a = 0. Klik op **Volgende** en kijk welke bol het best beneden komt.",
+    "intro": "Welke stapgrootte komt het best beneden? Drie bollen beginnen bij a = 0, elk met een eigen stapgrootte. Klik op **Volgende** en vergelijk ze.",
     "begrippen": [
       {
         "term": "Fout",
@@ -197,7 +197,7 @@
     "component": "Dal3D",
     "slug": "dalen-met-twee-knoppen",
     "titel": "Dalen met twee knoppen",
-    "intro": "Hoe vind je de beste lijn als je **twee** getallen moet kiezen, a en b in **cijfer = a · uren + b**? Maak er een landschap van: elke plek op de grond is een keuze voor a en b, de hoogte is de fout van die lijn. Een bol rolt naar het laagste punt, en daar past de lijn het best. Klik op **Start** voor het verhaal en probeer het daarna zelf.",
+    "intro": "Waar komt de bol uit als a en b allebei veranderen? Elke plek op de grond is een lijn, de hoogte is de fout. Klik op **Start**, en probeer het daarna zelf.",
     "begrippen": [
       {
         "term": "Fout",
