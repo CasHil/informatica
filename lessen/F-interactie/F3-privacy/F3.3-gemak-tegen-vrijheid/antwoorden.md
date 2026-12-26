@@ -1,6 +1,6 @@
 # Antwoorden F3.3: Privacy of gemak: een dilemma
 
-Bron: Verordening (EU) 2016/679 (AVG); UAVG; Verordening (EU) 2024/1689 (AI-verordening), art. 5 lid 1 onder f; autoriteitpersoonsgegevens.nl. Het leerwerk (opdracht 1 tot en met 6) hangt er niet van af.
+Bron: Verordening (EU) 2016/679 (AVG); UAVG art. 29; Verordening (EU) 2024/1689 (AI-verordening), art. 5 lid 1 onder f; AKD (akd.eu). Het leerwerk (opdracht 1 tot en met 6) hangt er niet van af.
 
 ## Opdracht 1
 
@@ -81,7 +81,7 @@ Andere goede uitkomsten tellen mee als ze een reden noemen. Een leerling kan bij
 
 ## Opdracht 7
 
-**a.** (T1) Regel 1: gegevens alleen gebruiken voor het doel waarvoor ze zijn gegeven (gedragsregel 5 van de VRI-gedragscode, versie 2021). De andere twee staan niet in de code.
+**a.** (T1) Regel 1: gegevens alleen gebruiken waarvoor je ze kreeg (gedragsregel 5 van de VRI-gedragscode, versie 2021). Regel 2 of 3 is ook goed als de leerling uitlegt wie er last van heeft.
 
 **b.** (I) Voor: de baas beslist, de klant merkt niets en het scheelt tijd. Tegen: de school gaf de gezichten voor de deur, niet voor een test; de gegevens zijn gevoelig; en de code zegt dat je handelen toetsbaar moet zijn. Een argument heeft een reden.
 
@@ -92,7 +92,7 @@ Andere goede uitkomsten tellen mee als ze een reden noemen. Een leerling kan bij
 ## Exit-ticket
 
 1. (T1) Doel 1. Bijvoorbeeld school (veiligheid) en leerling (privacy); ook ouders (zorg) of leverancier (winst). Fout: alleen de leerling en de school noemen zonder waarde, of een waarde bij de verkeerde persoon.
-2. (T1) Doel 2. Voor: vreemden komen er niet in, want de deur kent alleen leerlingen. Tegen: een gelekt gezicht kun je niet vervangen. Een argument heeft altijd een reden. Fout: een mening zonder "want", zoals "ik vind het eng".
+2. (T1) Doel 2. Voor: vreemden komen er niet in, want de deur kent alleen leerlingen. Tegen: een gelekt gezicht kun je niet vervangen. Een argument heeft altijd een reden. Fout: een mening zonder reden, zoals "ik vind het eng".
 3. (I) Doel 3. Een keuze met een reden en het sterkste tegenargument van een andere belanghebbende. Een voorwaarde is een mooie extra (alleen een pasje, alleen met toestemming, gegevens snel wissen). Vwo noemt ook de lens. Fout: een tegenargument van de eigen kant, of geen tegenargument.
 4. Eigen antwoord; geen label.
 

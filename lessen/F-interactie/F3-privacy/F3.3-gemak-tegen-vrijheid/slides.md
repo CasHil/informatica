@@ -172,7 +172,7 @@ clicks: 4
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:21). Eén klik per denkstap, dezelfde drie zinnen: "Ik kies ...", "Ik zeg ...", "Want ..."
 Klik 1: "Ik kies de school. Wat wil de school? Veiligheid: geen vreemden binnen. Dat is haar waarde."
-Klik 2: "Ik zeg: de gezichtsdeur is goed, want vreemden komen er niet in. De deur kent alleen leerlingen. Dat is een argument: een bewering plus een reden. Zonder 'want' is het een mening."
+Klik 2: "Ik zeg: de gezichtsdeur is goed, want vreemden komen er niet in. De deur kent alleen leerlingen. Dat is een argument: een bewering plus een reden. Vaak staat er 'want' voor."
 Klik 3: "Nu kies ik de leerling. Wat wil de leerling? Privacy: ik wil niet dat mijn gezicht in een bestand staat."
 Klik 4: "Ik zeg: de gezichtsdeur is slecht, want je gezicht is geen wachtwoord. Lekt het bestand, dan kun je je gezicht niet veranderen. Dat is mijn tegenargument."
 Ik zeg erbij: ik heb nog niet gekozen. Elke belanghebbende heeft een argument. Pas daarna weeg ik. Vanaf klik 3 zegt de klas de drie zinnen zelf.
@@ -188,7 +188,7 @@ clicks: 1
 
 <!--
 CONTROLE 4 (0:21 tot 0:22), doel 2. De klas houdt de wisbordjes tegelijk omhoog.
-Goed: D. Het is een bewering met een reden: het risico blijft.
+Goed: D. D is de reden. De hele zin is: "De deur is slecht, want een gelekt gezicht kun je niet vervangen."
 Wie A kiest, geeft een mening zonder reden. Wie B kiest, noemt een gevoel ("eng"), geen reden. Wie C kiest, geeft een argument voor, geen tegen (en "iedereen doet het" is zwak).
 Ik vraag bij A tot C: "Waarom?" en blijf vragen tot er een reden staat.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 9, klik 4: een bewering plus een reden.
@@ -215,7 +215,7 @@ UITLEG stap 3 (0:22 tot 0:24). Eén nieuw idee: je kiest niet alleen "ja" of "ne
 Klik 1: nodig voor het doel. "Wil de school alleen weten wie binnen is? Dan is een gezicht misschien te veel."
 Klik 2: minder ingrijpend. Een pasje doet hetzelfde, zonder je gezicht. Dit is het idee achter dataminimalisatie (AVG artikel 5 lid 1 onder c): niet meer gegevens dan nodig. Bron: Verordening (EU) 2016/679 (AVG), art. 5 lid 1 onder c.
 Klik 3: nee kunnen zeggen. Uit F3.2: toestemming moet vrij zijn. Op school is nee zeggen lastig, want je wilt gewoon naar binnen. Dat telt mee.
-Achtergrond, alleen voor mijzelf: gezichtsherkenning om iemand te identificeren is in de AVG een bijzondere categorie, met een verbod en uitzonderingen (AVG artikel 9). Nederland heeft er een eigen regel bij (UAVG artikel 29, met een hoge drempel volgens de AP). Ik zeg nooit uit mijn hoofd "het mag" of "het mag niet". Bron: Verordening (EU) 2016/679 (AVG), art. 9; Uitvoeringswet AVG (UAVG), art. 29; Autoriteit Persoonsgegevens, Gezichtsherkenning / Biometrie (autoriteitpersoonsgegevens.nl).
+Achtergrond, alleen voor mijzelf: gezichtsherkenning om iemand te identificeren is in de AVG een bijzondere categorie, met een verbod en uitzonderingen (AVG artikel 9). Nederland heeft er een eigen regel bij (UAVG artikel 29: alleen als het nodig is voor inloggen of beveiliging). Ik zeg nooit uit mijn hoofd "het mag" of "het mag niet". Bron: Verordening (EU) 2016/679 (AVG), art. 9; Uitvoeringswet AVG (UAVG), art. 29; AKD, De UAVG en het gebruik van biometrische gegevens (akd.eu).
 Wat er niet bij komt: een volledige juridische toets.
 -->
 
@@ -289,7 +289,7 @@ Een beroepscode zijn de regels van je vak.
 
 - Vertrouwelijk: gegevens gebruik je alleen waarvoor je ze kreeg
 - Niet meewerken aan systemen die mensen schaden
-- Eerlijk zijn over de gevolgen voor de samenleving
+- Nadenken over de gevolgen voor de samenleving
 
 </Stagger>
 
@@ -317,6 +317,7 @@ CONTROLE 7 (0:29 tot 0:30), doel 4. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B. Gedragsregel 5 van de VRI-code: gegevens uit de opdracht alleen gebruiken voor het doel waarvoor ze zijn verstrekt.
 Wie A of C kiest, ziet geen verschil tussen kunnen en mogen. Wie D kiest, hoort bij "niemand merkt het": de code zegt dat je handelen toetsbaar moet zijn (regel 6). Ik vraag: "Zou je het ook doen als de klant meekeek?"
 Heeft minder dan 80% het goed, dan lees ik regel 5 voor en doen we de vraag nog een keer met een andere situatie (een ziekenhuisadministratie).
+Na de klik, voor wie snel is: "En als je de klantgegevens gebruikt om deze webshop zelf te verbeteren?" Dat mag open blijven: is dat nog hetzelfde doel?
 -->
 
 ---

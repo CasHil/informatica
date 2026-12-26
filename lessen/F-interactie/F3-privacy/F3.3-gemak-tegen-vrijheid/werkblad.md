@@ -132,17 +132,21 @@ De kantine van het Lindehof wil dat leerlingen met hun gezicht betalen, zonder p
 
 Je werkt als ICT'er bij het bedrijf dat de gezichtsdeur van het Lindehof bouwt. Je ziet dat de gezichten van de leerlingen ook worden gebruikt om een nieuw product te testen voor een andere klant. Je baas zegt: "Dat merkt niemand."
 
-**a.** Kies de regel uit de gedragscode voor ICT’ers (de VRI-gedragscode) die hierbij past. Zet er een cirkel om.
+Dit zijn drie regels uit de gedragscode voor ICT’ers (de VRI-gedragscode):
 
-1. Gebruik gegevens alleen voor het doel waarvoor ze zijn gegeven.
-2. Kies altijd de goedkoopste oplossing.
-3. Zeg nooit nee tegen een klant.
+1. Gebruik gegevens alleen waarvoor je ze kreeg.
+2. Werk niet mee aan systemen die mensen schaden.
+3. Denk na over de gevolgen voor de samenleving.
 
-**b.** Schrijf een argument voor en een argument tegen doen wat je baas zegt.
+**a.** Welke regel past hier het best? Zet er een cirkel om en leg uit waarom.
 
 ...........................................................................................
 
-**c.** Wat kies je, en wie kun je erover aanspreken?
+**b.** Schrijf één argument om te doen wat je baas zegt, en één argument om het niet te doen.
+
+...........................................................................................
+
+**c.** Wat kies je? Met wie praat je erover als je baas niet luistert?
 
 ...........................................................................................
 
@@ -156,7 +160,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 2, hint 1.** Wat krijgt deze belanghebbende als de deur er komt?
 - **Opdracht 3, hint 1.** Wie kijkt op de app, en over wie gaat het?
-- **Opdracht 3, hint 2.** Bij c: verander iets aan de tijd, de plek of wie mag kiezen.
+- **Opdracht 3, hint 2.** Bij c: lees de zin over de app nog eens. Welk stukje zou jij veranderen?
 - **Opdracht 4, hint 1.** Bij c: kies eerst een andere belanghebbende dan jezelf. Wat zou die zeggen?
 - **Opdracht 5, hint 1.** Begin bij gevolgen: noem iets goeds en iets slechts.
 - **Opdracht 5, hint 2.** Bij rechten: wat mag een leerling altijd verwachten op school?

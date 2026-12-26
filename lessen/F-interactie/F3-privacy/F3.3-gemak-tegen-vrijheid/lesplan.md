@@ -83,7 +83,7 @@ Helpende vraag: "Wat won de school hier? Wat leverde jij in?"
 
 **Slide 13, 1 minuut.** Geef bij elke lens één voorbeeld (de notities). Havo hoeft de lenzen alleen te herkennen.
 
-**Slide 15, 2 minuten.** Een beroepscode is geen wet: hij bindt wie hem onderschrijft. De drie regels staan in de notities, letterlijk uit de code.
+**Slide 15, 2 minuten.** Een beroepscode is geen wet: hij bindt wie hem onderschrijft. De drie regels staan in de notities: regel 5 letterlijk, regel 8 en 2 in eigen woorden.
 
 ## Voordoen (hardop denken)
 
@@ -185,8 +185,8 @@ Doel 4 toets je bij moment 7 en in opdracht 7. Na de les: per vraag goed … %. 
 - Slide 4 heeft een stap-voor-stap-animatie. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - De school (het Lindehof), het systeem en de personen bestaan niet echt; er staat geen echt incident in.
 - De drie lenzen zijn standaardbegrippen uit de ethiek. De namen van de stromingen (gevolgenethiek, plichtethiek, deugdethiek) staan alleen in de notities. Gebruik de termen van je eigen methode als die afwijken.
-- **nakijken** voor je het zegt (de les werkt ook zonder; het staat alleen in de notities):
-  - dat biometrische gegevens voor identificatie een bijzondere categorie zijn, met een verbod en uitzonderingen (AVG art. 9 lid 1 en 2), en wat UAVG art. 29 en de AP over gezichtsherkenning op scholen zeggen;
-  - dat de AI-verordening emoties afleiden op school verbiedt, behalve om medische of veiligheidsredenen (Verordening (EU) 2024/1689, art. 5 lid 1 onder f), sinds 2 februari 2025;
-  - dat dataminimalisatie (AVG art. 5 lid 1 onder c) de basis is voor "kan het minder ingrijpend?".
+- Achtergrond, niet nodig voor de les (nagekeken op 26 december 2026):
+  - Biometrische gegevens om iemand te herkennen zijn verboden, met uitzonderingen ([AVG art. 9](https://gdpr-text.com/nl/read/article-9)). Nederland staat ze toe als dat nodig is voor inloggen of beveiliging ([UAVG art. 29, uitleg van AKD](https://www.akd.eu/nl/insights/de-uavg-en-het-gebruik-van-biometrische-gegevens)).
+  - De AI-verordening verbiedt sinds 2 februari 2025 emoties afleiden op school, behalve om medische of veiligheidsredenen ([art. 5 lid 1 onder f](https://artificialintelligenceact.eu/article/5/)).
+  - "Kan het minder ingrijpend?" sluit aan bij dataminimalisatie ([AVG art. 5 lid 1 onder c](https://gdpr-text.com/nl/read/article-5)).
 - Beroepscode: Gedragscode VRI, Vereniging Register voor Informatici, versie 2021 (https://www.vri.nl/wp-content/uploads/2021/08/GedragscodeVRI-2021.pdf), geraadpleegd 12 december 2026. De SLO-handreiking noemt deze code als voorbeeld. In de les: gedragsregel 2 (gevolgen voor de samenleving), 5 (gegevens vertrouwelijk, alleen voor het doel waarvoor ze verstrekt zijn), 6 (handelen toetsbaar) en 8 (niet meewerken aan systemen die schaden). Zeg nooit uit het hoofd "de code verbiedt …".
