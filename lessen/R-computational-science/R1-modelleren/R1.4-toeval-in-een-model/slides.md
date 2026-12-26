@@ -235,7 +235,7 @@ Dat doe ik nog niet: hoe zeker het gemiddelde is (spreiding).
 clicks: 1
 ---
 
-# Tien lichten, kans op rood 0,4. Gemiddeld aantal minuten?
+# Tien lichten, kans op rood 0,4. Gemiddelde wachttijd?
 
 De computer rijdt 1000 ritten.
 
