@@ -20,7 +20,7 @@ Woorden in deze les: **n** (het aantal getallen), **stap** (één vergelijking),
 
 Aan het eind van de les kan de leerling:
 
-1. voor lineair zoeken, binair zoeken en selection sort het aantal stappen bij n, 2n, 4n en 8n **invullen** door te verdubbelen (toepassen). Je laat het zien door de verdubbeltabel van opdracht 1 af te maken.
+1. voor lineair zoeken, binair zoeken en insertion sort (ergste geval) het aantal stappen bij n, 2n, 4n en 8n **invullen** door te verdubbelen (toepassen). Je laat het zien door de verdubbeltabel van opdracht 1 af te maken.
 2. met een verdubbelproef **uitleggen** hoe een aantal stappen groeit (+ 1, × 2 of × 4) en waarom selection sort vier keer zoveel werk doet (begrijpen). Je laat het zien door de groei te noemen met een reden in één zin.
 3. met een tabel of groeigrafiek **voorspellen** welk van twee algoritmen bij grote n het minste werk doet (toepassen). Je laat het zien door beide rijen te verdubbelen tot de ene de andere inhaalt.
 
@@ -118,7 +118,7 @@ Wat een fout antwoord betekent:
 - Moment 3b, ja: de leerling denkt dat elke groei die sneller is dan één erbij kwadratisch is.
 - Moment 2, C: kijkt naar de verschillen (+ 50, + 100) in plaats van te delen. A: ziet alleen dat er iets bij komt. D: denkt dat je een formule nodig hebt.
 - Moment 3, rond 39 600: × 2 in plaats van × 4. Rond 4953: + 1, zoals binair zoeken.
-- Moment 4, B: kijkt alleen naar het begin. Schrijf uit: K 100, 200, 400, 800; L 30, 120, 480, 1920. C of D: denkt dat het van de computer afhangt; terug naar slide 6.
+- Moment 4, B: kijkt alleen naar het begin. Schrijf uit: K 100, 200, 400, 800; L 30, 120, 480, 1920. C: heeft de rijen niet uitgerekend. D: denkt dat het van de computer afhangt; terug naar slide 6.
 
 **Slide 11, 6 minuten: werkblad opdracht 1.** Een verdubbeltabel voor n = 100 tot en met 800.
 
@@ -128,20 +128,20 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 13, 9 minuten.** Begin pas als moment 3 en 4 goed gingen. Ging moment 4 slecht, schrijf dan de rijen van K en L samen uit; havo maakt opdracht 4 dan thuis. Haalt een vwo-leerling 5e niet, dan vervalt die.
+**Slide 13, 9 minuten.** Begin pas als moment 3 en 4 goed gingen. Ging moment 4 slecht, schrijf dan de rijen van K en L samen uit; havo maakt opdracht 4 dan thuis.
 
 De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op papier, een rekenmachine mag. Wie klaar is, maakt opdracht 7; daarvoor is een laptop met Python nodig.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
-| 2 | Drie rijen: welke groei? | in de les | in de les |
-| 3 | Een miljoen getallen: hoe lang duurt het? | a tot en met d in de les, e en f thuis | thuis |
+| 2 | Drie rijen: welke groei, en waarom × 4? | a en b in de les, c thuis | thuis |
+| 3 | Een miljoen getallen: hoe lang duurt het? | b tot en met d in de les, e en f thuis | c tot en met f in de les |
 | 4 | P en Q: wie haalt wie in? | a en b in de les | in de les |
-| 5 | Formules en de O-notatie | overslaan | in de les |
+| 5 | Formules en de O-notatie | overslaan | thuis |
 | 6 | `verdubbelproef.py` uitvoeren, merge sort toevoegen | a thuis | thuis |
 | 7 | Seconden meten | extra | extra |
 
-Opdracht 6a begint met een voorspelling: de leerling schrijft op hoeveel keer zo groot het aantal bij selection sort wordt en vergelijkt dat daarna met de uitvoer. Huiswerk: havo ongeveer 20 minuten, vwo ongeveer 30 minuten. Wie thuis geen computer heeft, maakt opdracht 6 op school. Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 2. Loop eerst langs wie bij moment 4 B koos, en vraag "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4).
+Opdracht 6a begint met een voorspelling: de leerling schrijft op hoeveel keer zo groot het aantal bij selection sort wordt en vergelijkt dat daarna met de uitvoer. Huiswerk: havo opdracht 2c, 3e, 3f en 6a (ongeveer 25 minuten), vwo opdracht 2, 5 en 6 (ongeveer 33 minuten), en wat niet af is. 3a is een voorbeeld. Wie thuis geen computer heeft, maakt opdracht 6 op school. Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 2a. Loop eerst langs wie bij moment 4 B koos, en vraag "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4).
 
 ## Afsluiting (exit-ticket)
 

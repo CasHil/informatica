@@ -180,7 +180,7 @@ clicks: 1
 
 # Samen: maak de verdubbeltabel af
 
-Werkblad opdracht 1. Verdubbel steeds vanuit de eerste kolom.
+Werkblad opdracht 1. n wordt steeds twee keer zo groot. Wat gebeurt er met de stappen: + 1, × 2 of × 4?
 
 | n | 100 | 200 | 400 | 800 |
 | --- | --- | --- | --- | --- |
@@ -188,9 +188,9 @@ Werkblad opdracht 1. Verdubbel steeds vanuit de eerste kolom.
 | binair zoeken | 7 | | | |
 | insertion sort, ergste geval | 4950 | | | |
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
-Hoeveel stappen doet insertion sort in het ergste geval bij n = 800, ongeveer? Schrijf het op je wisbordje.
+Hoeveel stappen doet insertion sort in het ergste geval bij n&nbsp;=&nbsp;800, ongeveer? Schrijf het op je wisbordje.
 
 </div>
 
@@ -198,6 +198,7 @@ Hoeveel stappen doet insertion sort in het ergste geval bij n = 800, ongeveer? S
 BEGELEIDE INOEFENING en CONTROLE 3 en 3b (0:30 tot 0:36), doel 1. Lineair zoeken doe ik voor op het bord: 100, 200, 400, 800.
 Binair zoeken in tweetallen: 7, 8, 9, 10. Insertion sort alleen: 4950, dan steeds × 4.
 Iedereen schrijft het eerst op het wisbordje. Daarna klik ik. Goed: ongeveer 317 000 (alles tussen 300 000 en 320 000). Precies is het 319 600.
+Klaar? "Blijf verdubbelen. Bij welke n doet insertion sort in het ergste geval voor het eerst meer dan een miljard stappen?" Antwoord: 51 200.
 Wie rond 39 600 uitkomt, rekent × 2. Wie rond 4953 uitkomt, denkt aan binair zoeken.
 CONTROLE 3b (wisbordje): "Z doet 5, 10, 20 stappen bij n = 10, 20, 40. Groeit Z kwadratisch? Ja of nee." Goed: nee, kwadratisch is × 4 bij elke verdubbeling, en hier is het × 2.
 Heeft minder dan 80% het goed, maak dan de rij samen op het bord, met de pijlen × 4.
@@ -216,7 +217,7 @@ K: 100 stappen bij n = 10, groeit lineair. L: 30 stappen bij n = 10, groeit kwad
 <!--
 CONTROLE 4 (0:36 tot 0:38), doel 3. Wisbordjes, tegelijk omhoog. Rekenen mag op het bordje.
 Goed is A. K: 100, 200, 400, 800. L: 30, 120, 480, 1920. Bij n = 20 is L nog zuiniger, vanaf n = 40 niet meer.
-Wie B kiest, kijkt alleen naar het begin. Wie D kiest, gaat terug naar Sam en Noor.
+Wie B kiest, kijkt alleen naar het begin. Wie C kiest, heeft de rijen niet uitgerekend. Wie D kiest, denkt dat het van de computer afhangt: terug naar Sam en Noor op slide 6.
 Heeft minder dan 80% het goed, verdubbel dan de twee rijen samen op het bord.
 -->
 
@@ -224,25 +225,23 @@ Heeft minder dan 80% het goed, verdubbel dan de twee rijen samen op het bord.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3a–3d, 4a, 4b
-- Vwo: opdracht 2, 4 en 5
+- Havo: opdracht 2a, 2b, 3b–3d, 4a, 4b
+- Vwo: opdracht 3c–3f, dan 4
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Maak opdracht 7.
 
-Klaar? Maak opdracht 7. Thuis havo: 3e, 3f en 6a. Thuis vwo: 3 en 6.
-
-</div>
+Thuis havo: 2c, 3e, 3f en 6a. Thuis vwo: 2, 5 en 6.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. De klas werkt op papier en een rekenmachine mag. Opdracht 7 (voor wie klaar is) vraagt een laptop met Python.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 2. Ik loop eerst langs de leerlingen die bij controle 4 antwoord B kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Havo maakt van opdracht 3 onderdeel a tot en met d; 3e en 3f zijn huiswerk.
-Huiswerk havo: opdracht 3e, 3f en 6a (ongeveer 20 minuten). Vwo: opdracht 3 en 6 (ongeveer 30 minuten).
+3a is een voorbeeld. Havo maakt 3b tot en met 3d; 3e en 3f zijn huiswerk.
+Huiswerk havo: opdracht 2c, 3e, 3f en 6a (ongeveer 25 minuten). Vwo: opdracht 2, 5 en 6 (ongeveer 33 minuten).
 -->
 
 ---

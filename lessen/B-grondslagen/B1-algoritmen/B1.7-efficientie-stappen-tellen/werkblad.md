@@ -14,7 +14,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: maak de verdubbeltabel af
 
-Vul de tabel in. Verdubbel steeds vanuit de eerste kolom. Bij insertion sort is ongeveer × 4 goed genoeg.
+Vul de tabel in. n wordt steeds twee keer zo groot. Wat gebeurt er met de stappen: + 1, × 2 of × 4? Bij insertion sort is ongeveer × 4 goed genoeg.
 
 | n | 100 | 200 | 400 | 800 |
 | --- | --- | --- | --- | --- |
@@ -38,15 +38,17 @@ Dit zijn de stappen van drie onbekende algoritmen.
 
 P groeit ......................  Q groeit ......................  R groeit ......................
 
+**c.** Verdubbelt n, dan doet selection sort vier keer zoveel stappen. Leg uit waarom. Gebruik het aantal rondes en de lengte van een ronde.
+
+............................................................................
+
 ## Opdracht 3: hoe lang duurt een miljoen getallen?
 
 Een computer doet 1 miljard (1 000 000 000) vergelijkingen per seconde. Je hebt een lijst met 1 miljoen getallen.
 
-> Deel het aantal vergelijkingen door 1 000 000 000. Dan weet je het aantal seconden. Voorbeeld: 3 000 000 000 vergelijkingen duren 3 seconden.
+> **Van vergelijkingen naar tijd.** Tijd in seconden = aantal vergelijkingen ÷ 1 000 000 000.
 
-**a.** Hoe lang duurt lineair zoeken in het ergste geval?
-
-............................................................................
+**a.** (voorbeeld) Lineair zoeken kost in het ergste geval 1 000 000 vergelijkingen. 1 000 000 ÷ 1 000 000 000 = 0,001 seconde.
 
 **b.** Binair zoeken in 1 miljoen getallen kost hoogstens 20 vergelijkingen. Hoe lang duurt dat?
 
@@ -64,7 +66,7 @@ Een computer doet 1 miljard (1 000 000 000) vergelijkingen per seconde. Je hebt 
 
 ............................................................................
 
-**f.** De lijst wordt daarna 1000 keer zo lang: 1 miljard getallen. Hoe lang doet de snelle computer er dan over? 1000 keer zo lang is ongeveer tien keer verdubbelen.
+**f.** De lijst wordt daarna 1000 keer zo lang: 1 miljard getallen. Hoe lang doet de snelle computer van e dan over selection sort? Tip: 1000 keer zo lang is ongeveer tien keer verdubbelen. Wat doet elke verdubbeling met de stappen van selection sort?
 
 ............................................................................
 
@@ -209,7 +211,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Kijk naar twee getallen naast elkaar. Komt er iets bij, of gaat het keer iets?
 - **Opdracht 2, hint 2.** Bij Q: deel 80 door 20.
 - **Opdracht 3, hint 1.** Welk getal deel je door 1 000 000 000?
-- **Opdracht 3, hint 2.** Bij a doet lineair zoeken 1 000 000 vergelijkingen.
+- **Opdracht 3, hint 2.** Bij c: deel eerst door 1 000 000 000. Reken de seconden daarna om naar minuten.
 - **Opdracht 3, hint 3.** Bij f: elke verdubbeling is × 4, en dat tien keer achter elkaar.
 - **Opdracht 4, hint 1.** Welke groei heeft P, en wat is dus het volgende getal?
 - **Opdracht 4, hint 2.** P gaat van 500 naar 1000. Q groeit kwadratisch, dus 5 × 4.

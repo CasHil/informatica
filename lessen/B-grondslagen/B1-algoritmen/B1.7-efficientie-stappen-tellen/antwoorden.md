@@ -28,9 +28,11 @@ Veelgemaakte fouten: × 2 gebruiken bij insertion sort (39 600 bij n = 800), en 
 
 **b.** (T1) P groeit zoals binair zoeken (+ 1), Q groeit kwadratisch (× 4), R groeit lineair (× 2).
 
+**c.** (T2) Er zijn twee keer zoveel rondes, en elke ronde is twee keer zo lang: 2 × 2 = 4.
+
 ## Opdracht 3
 
-**a.** (T1) 1 000 000 / 1 000 000 000 = 0,001 seconde (een duizendste seconde).
+**a.** Voorbeeld op het werkblad: 0,001 seconde (een duizendste seconde).
 
 **b.** (T1) 20 / 1 000 000 000 = 0,000 000 02 seconde. Onmerkbaar.
 
