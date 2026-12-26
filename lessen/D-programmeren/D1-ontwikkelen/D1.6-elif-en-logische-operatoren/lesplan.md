@@ -101,30 +101,13 @@ Stelt een leerling voor de tweede vraag strenger te maken ("12 of ouder en jonge
 1. "Wat is de volgende vraag?"
 2. "True of False? Bij True stop ik, bij False ga ik door."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik typ 8. In het vakje leeftijd zit 8." |
-| 2 | "Wat is de eerste vraag? Is 8 kleiner dan 12?" |
-| 3 | "True. Ik stop: '5 euro'. De rest van de keten stelt Python niet eens." |
-| 4 | "Opnieuw, nu typ ik 15." |
-| 5 | "Is 15 kleiner dan 12?" |
-| 6 | "False, dus ik ga door. Is 15 kleiner dan 18?" |
-| 7 | "True: '8 euro'. Hier kom ik alleen als de eerste vraag False was." |
-| 8 | "Nu 30." |
-| 9 | "Is 30 kleiner dan 12?" |
-| 10 | "False, door. Is 30 kleiner dan 18?" |
-| 11 | "Weer False, en er zijn geen vragen meer. Dan draait het blok onder else: '12 euro'." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 5 zegt de klas de twee vragen mee, en voor de laatste klik van elke munt voorspelt de klas het bakje. Sluit af met: "Er draait altijd precies één blok." Haakt iemand af, ga dan terug naar slide 4.
 
 **Slide 12, 3 minuten.** De regel van de zaal als programma, met 17 en nee.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik typ 17. Dat wordt een getal." |
-| 2 | "Ik typ nee. Dat blijft tekst." |
-| 3 | "Eerst links: 17 is groter dan of gelijk aan 16, True. Dan rechts: is 'nee' gelijk aan 'ja'? False. True and False is False." |
-| 4 | "De hele voorwaarde is False, dus het blok onder else draait: 'Helaas.'" |
+De zinnen staan op de slide.
 
 Schrijf bij klik 3 `True and False` op het bord en daaronder `False`. Zeg erbij: "Ik schrijf niet `leeftijd >= 16 and "ja"`. Links en rechts van and staat een hele vergelijking." Sluit af met moment 5 op het wisbordje: "Is `leeftijd >= 16 and "ja"` een goede voorwaarde, ja of nee?" (nee).
 
@@ -175,9 +158,9 @@ De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 5. Iedere
 | 7 | verdieping | Een voorwaarde met `not` herschrijven (De Morgan) | overslaan | huiswerk |
 | 8 | verdieping | De kaartjes zonder `elif`: wat kost een nieuwe grens? | extra | extra |
 
-Huiswerk: havo maakt 3c, 3d, 4 en 5 (ongeveer 25 minuten), vwo 4, 6 en 7 (ongeveer 30 minuten). Wie thuis geen Python heeft, schrijft de programma's op papier. Zet bij het begin van D1.7 (herhalen met while) de antwoorden van opdracht 5 op het bord; de leerlingen kijken zelf na.
+Huiswerk: havo maakt 3c, 3d, 4 en 5 (ongeveer 25 minuten), vwo 4, 6 en 7 (ongeveer 30 minuten). Wie thuis geen Python heeft, schrijft de programma's op papier. Krijgt vwo opdracht 5 niet af, dan maken ze die thuis en is opdracht 7 vrijwillig. Leg bij binnenkomst van D1.7 (herhalen met while) de antwoorden van opdracht 5 klaar; de leerlingen kijken zelf na.
 
-Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 6 of 7 fout had, begint met jou aan 3a. Vraag "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4). Veel gezien:
+Ga na de eerste twee minuten naar wie moment 6 of 7 fout had; samen doen jullie opdracht 3a. Vraag "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4). Veel gezien:
 
 - `elif` of `else` laten inspringen;
 - een voorwaarde achter `else` zetten, of `else if` typen;
@@ -192,7 +175,7 @@ Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 6 of 7 fout had, be
 3. Schrijf de voorwaarde: jonger dan 12 of 65 of ouder. (doel 3, `leeftijd < 12 or leeftijd >= 65`)
 4. Wat snap je nog niet helemaal?
 
-Na de les: vraag 1 `goud` … %, `zilver` of beide … %. Vraag 2 goed … %, andersom … %. Vraag 3 goed … %, `and` … %, rechts geen hele vergelijking … %. Heeft minder dan 80% vraag 3 goed, schrijf dan aan het begin van D1.7 samen één voorwaarde op: `teller > 0`.
+Na de les: vraag 1 `goud` … %, `zilver` of beide … %. Vraag 2 goed … %, andersom … %. Vraag 3 goed … %, `and` … %, rechts geen hele vergelijking … %. Heeft minder dan 80% vraag 3 goed, zet dan bij het begin van D1.7 `leeftijd < 12 or >= 65` op het bord en laat de klas die verbeteren.
 
 **Slide 17, 1 minuut.** Vooruitblik: je programma kan nu kiezen, maar loopt nog steeds één keer van boven naar beneden. Hoe laat je iets herhalen?
 

@@ -67,6 +67,8 @@ else:
 
 In de vakjes zit dit: `leeftijd = 15`, `pas = "ja"` en `saldo = 0`. Schrijf bij elke voorwaarde `True` of `False`. Reken eerst de linkerkant en de rechterkant uit.
 
+Weet je nog? `!=` betekent: is niet gelijk aan.
+
 | voorwaarde | uitkomst |
 | --- | --- |
 | `leeftijd >= 12 and leeftijd < 18` | |
@@ -152,7 +154,7 @@ else:
 
 ## Opdracht 5: draai een voorwaarde om met not
 
-> **Zo werkt not.** `not` draait een uitkomst om: `not True` is `False`, en `not False` is `True`. Zet haakjes om de voorwaarde die je omdraait.
+> **Zo werkt not.** `not` maakt van `True` `False`, en van `False` `True`. Zet haakjes om de voorwaarde die je omdraait.
 >
 > ```python
 > if not (leeftijd >= 16):
