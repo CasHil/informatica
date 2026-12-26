@@ -1,0 +1,1903 @@
+{
+  "version": 3,
+  "sha": "89c1f8895aa44da2b054db91d21ace25f8bfa733",
+  "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
+  "preview": "https://pr-91.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "only the text and drawings of the lesson change, not how the site works.",
+  "criteria": [],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Kleiner maken"
+        },
+        {
+          "kind": "removed",
+          "text": "Compressie: een bestand kleiner maken"
+        },
+        {
+          "kind": "added",
+          "text": "Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe past een liedje van 40 MB in 4 MB?"
+        }
+      ],
+      "path": "/dia/C4.6/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Kleiner maken"
+        },
+        {
+          "kind": "removed",
+          "text": "Compressie: een bestand kleiner maken"
+        },
+        {
+          "kind": "added",
+          "text": "Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe past een liedje van 40 MB in 4 MB?"
+        }
+      ],
+      "path": "/dia/C4.6/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Kleiner maken"
+        },
+        {
+          "kind": "removed",
+          "text": "Compressie: een bestand kleiner maken"
+        },
+        {
+          "kind": "added",
+          "text": "Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe past een liedje van 40 MB in 4 MB?"
+        }
+      ],
+      "path": "/dia/C4.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Kleiner maken"
+        },
+        {
+          "kind": "removed",
+          "text": "Compressie: een bestand kleiner maken"
+        },
+        {
+          "kind": "added",
+          "text": "Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe past een liedje van 40 MB in 4 MB?"
+        }
+      ],
+      "path": "/dia/C4.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "Compressie: bestanden kleiner maken"
+        }
+      ],
+      "path": "/domein/c/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "Compressie: bestanden kleiner maken"
+        }
+      ],
+      "path": "/domein/c/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        }
+      ],
+      "path": "/les/C4.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        }
+      ],
+      "path": "/les/C4.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        }
+      ],
+      "path": "/les/C4.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        }
+      ],
+      "path": "/les/C4.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        }
+      ],
+      "path": "/les/C4.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        }
+      ],
+      "path": "/les/C4.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden C4.6: Compressie"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden C4.6: Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Logo met drie kleuren alleen zonder verlies grote vlakken: run-length werkt goed en de randen blijven scherp"
+        },
+        {
+          "kind": "added",
+          "text": "Logo met drie kleuren liefst zonder verlies een klein verschil valt op in grote vlakken; met een goede reden mag het andere antwoord ook"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 7 (vwo)"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (vwo, havo extra)"
+        }
+      ],
+      "path": "/les/C4.6/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden C4.6: Compressie"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden C4.6: Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Logo met drie kleuren alleen zonder verlies grote vlakken: run-length werkt goed en de randen blijven scherp"
+        },
+        {
+          "kind": "added",
+          "text": "Logo met drie kleuren liefst zonder verlies een klein verschil valt op in grote vlakken; met een goede reden mag het andere antwoord ook"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 7 (vwo)"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (vwo, havo extra)"
+        }
+      ],
+      "path": "/les/C4.6/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en verbanden (andere lessenreeks)"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden (andere lessenreeks)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "bit, byte en 2 ** n (C4.1)"
+        },
+        {
+          "kind": "removed",
+          "text": "een zwart-wit plaatje als rijen pixels van één bit (C4.4)"
+        },
+        {
+          "kind": "removed",
+          "text": "samples per seconde en bits per sample (C4.5)"
+        },
+        {
+          "kind": "removed",
+          "text": "een boom met wortel, kant en blad (B2.3)"
+        },
+        {
+          "kind": "added",
+          "text": "bit, byte en 2 ** n (C4.1, binaire getallen)"
+        },
+        {
+          "kind": "added",
+          "text": "een zwart-wit plaatje als rijen pixels van één bit (C4.4, beeld)"
+        },
+        {
+          "kind": "added",
+          "text": "samples per seconde en bits per sample (C4.5, geluid)"
+        },
+        {
+          "kind": "added",
+          "text": "een boom met wortel, kant en blad (B2.3, bomen)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, kladpapier met een rooster van 24 bij 12 hokjes voor slide 3, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 9."
+        },
+        {
+          "kind": "added",
+          "text": "Wisbordjes en stiften, ruitjespapier voor slide 3 (de tekenaar zet eerst een rand om 24 bij 12 hokjes), per leerling een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3, 3 minuten in tweetallen: de een dicteert het huis (24 bij 12), de ander tekent het na op kladpapier met hokjes. Elk getal dat je zegt, kost een euro."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3, 3 minuten in tweetallen: de een dicteert het huis (24 bij 12), de ander tekent het na. Zeg: \"Je partner zit met de rug naar het bord en tekent het na. Zeg zo min mogelijk getallen.\" Elk getal dat je zegt, kost een euro."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt 2a tot en met 2c, 3a tot en met 3c en 4a, vwo 3a tot en met 3c en 5a tot en met 5d. Wie opdracht 1 lastig vond, begint met 1d. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, is huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt per route wat in de les gebeurt. Wie opdracht 1 lastig vond, begint met 1d. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk, ongeveer 20 minuten (vwo 30), zonder computer: havo 2d, 2e en 4b tot en met 4e; vwo 3d, 3e, 4, 5e en 7. Ook wat in de les niet af kwam, hoort erbij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "7 Kan alles kleiner? overslaan huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "Wie bij moment 3, 5 of 7 fout zat, begint met jou aan 1d. Loop daarna eerst langs wie twijfelde. Vraag \"Wat is je volgende stap?\" (opdracht 1 en 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4)."
+        },
+        {
+          "kind": "added",
+          "text": "7 Kan alles kleiner? extra huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3 fout: begin met jou aan 1d. Moment 5 fout: 3b. Moment 7 fout: 4a. Loop daarna eerst langs wie twijfelde. Vraag \"Wat is je volgende stap?\" (opdracht 1 en 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4)."
+        }
+      ],
+      "path": "/les/C4.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "C5.1 Tabellen en verbanden (andere lessenreeks)"
+        },
+        {
+          "kind": "added",
+          "text": "C5.1 Databases: tabellen en hun verbanden (andere lessenreeks)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "bit, byte en 2 ** n (C4.1)"
+        },
+        {
+          "kind": "removed",
+          "text": "een zwart-wit plaatje als rijen pixels van één bit (C4.4)"
+        },
+        {
+          "kind": "removed",
+          "text": "samples per seconde en bits per sample (C4.5)"
+        },
+        {
+          "kind": "removed",
+          "text": "een boom met wortel, kant en blad (B2.3)"
+        },
+        {
+          "kind": "added",
+          "text": "bit, byte en 2 ** n (C4.1, binaire getallen)"
+        },
+        {
+          "kind": "added",
+          "text": "een zwart-wit plaatje als rijen pixels van één bit (C4.4, beeld)"
+        },
+        {
+          "kind": "added",
+          "text": "samples per seconde en bits per sample (C4.5, geluid)"
+        },
+        {
+          "kind": "added",
+          "text": "een boom met wortel, kant en blad (B2.3, bomen)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, kladpapier met een rooster van 24 bij 12 hokjes voor slide 3, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 9."
+        },
+        {
+          "kind": "added",
+          "text": "Wisbordjes en stiften, ruitjespapier voor slide 3 (de tekenaar zet eerst een rand om 24 bij 12 hokjes), per leerling een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3, 3 minuten in tweetallen: de een dicteert het huis (24 bij 12), de ander tekent het na op kladpapier met hokjes. Elk getal dat je zegt, kost een euro."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3, 3 minuten in tweetallen: de een dicteert het huis (24 bij 12), de ander tekent het na. Zeg: \"Je partner zit met de rug naar het bord en tekent het na. Zeg zo min mogelijk getallen.\" Elk getal dat je zegt, kost een euro."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt 2a tot en met 2c, 3a tot en met 3c en 4a, vwo 3a tot en met 3c en 5a tot en met 5d. Wie opdracht 1 lastig vond, begint met 1d. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, is huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt per route wat in de les gebeurt. Wie opdracht 1 lastig vond, begint met 1d. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk, ongeveer 20 minuten (vwo 30), zonder computer: havo 2d, 2e en 4b tot en met 4e; vwo 3d, 3e, 4, 5e en 7. Ook wat in de les niet af kwam, hoort erbij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "7 Kan alles kleiner? overslaan huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "Wie bij moment 3, 5 of 7 fout zat, begint met jou aan 1d. Loop daarna eerst langs wie twijfelde. Vraag \"Wat is je volgende stap?\" (opdracht 1 en 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4)."
+        },
+        {
+          "kind": "added",
+          "text": "7 Kan alles kleiner? extra huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3 fout: begin met jou aan 1d. Moment 5 fout: 3b. Moment 7 fout: 4a. Loop daarna eerst langs wie twijfelde. Vraag \"Wat is je volgende stap?\" (opdracht 1 en 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4)."
+        }
+      ],
+      "path": "/les/C4.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 14,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad C4.6: Compressie"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad C4.6: Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo schrijf je een rij als stukken. # is zwart, . is wit. Je schrijft op hoe lang elk stuk van dezelfde kleur is. Het eerste getal is altijd wit. Begint de rij met zwart, dan is het eerste getal 0."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je maakt plaatjes en berichten kleiner en kiest wanneer je iets mag weggooien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zo schrijf je een rij als stukken. # is zwart, . is wit. Je schrijft op hoe lang elk stuk van dezelfde kleur is. Het eerste getal is altijd wit. Begint de rij met zwart, dan is het eerste getal 0."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Elk getal past in 4 bits. Hoeveel bits kost het plaatje met stukken?"
+        },
+        {
+          "kind": "added",
+          "text": "Elk getal past in 4 bits. Hoeveel bits kost het plaatje met stukken? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel bits kost het plaatje zonder stukken, met één bit per pixel?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel bits kost het plaatje zonder stukken, met één bit per pixel? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Deze codes horen bij een weerbericht: zon is 0, wolk is 10, regen is 110, storm is 111."
+        },
+        {
+          "kind": "added",
+          "text": "Dit is de codeboom van het weerbericht. Links is 0, rechts is 1."
+        },
+        {
+          "kind": "added",
+          "text": "*"
+        },
+        {
+          "kind": "added",
+          "text": "0 / \\ 1"
+        },
+        {
+          "kind": "added",
+          "text": "zon *"
+        },
+        {
+          "kind": "added",
+          "text": "0 / \\ 1"
+        },
+        {
+          "kind": "added",
+          "text": "wolk *"
+        },
+        {
+          "kind": "added",
+          "text": "0 / \\ 1"
+        },
+        {
+          "kind": "added",
+          "text": "regen storm"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Een dag van 24 uur heeft 10 uur zon, 8 uur wolk, 4 uur regen en 2 uur storm. Hoeveel bits kost dat bericht met deze codes?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel bits kost hetzelfde bericht met een vaste code van 2 bits per uur?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Een dag heeft 24 uur storm. Hoeveel bits kost dat met de codes van a?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Een dag van 24 uur heeft 10 uur zon, 8 uur wolk, 4 uur regen en 2 uur storm. Hoeveel bits kost dat bericht met deze codes? .............."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel bits kost hetzelfde bericht met een vaste code van 2 bits per uur? .............."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Een dag heeft 24 uur storm. Hoeveel bits kost dat met deze codes? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag bij elk bestand: merk je een klein verschil, en is dat erg?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel megabyte kost 1 minuut op een cd?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel megabyte kost 1 minuut op een cd? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel megabyte kost 1 minuut als mp3?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel megabyte kost 1 minuut als mp3? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel keer kleiner is de mp3?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel keer kleiner is de mp3? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel liedjes van 3,5 minuut passen er als mp3 in 1000 megabyte?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel liedjes van 3,5 minuut passen er als mp3 in 1000 megabyte? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel bits kost dit bericht met een vaste code van 3 bits per melding?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel bits kost dit bericht met een vaste code van 3 bits per melding? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel bits kost het bericht nu? Hoeveel minder is dat dan bij a?"
+        },
+        {
+          "kind": "added",
+          "text": "G: ...... B: ...... C: ...... D: ...... E: ......"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel bits kost het bericht nu? Hoeveel minder is dat dan bij a? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat geven deze twee regels? Voorspel eerst en draai ze daarna."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf eerst op wat deze twee regels geven. Draai ze daarna."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 7: kan alles kleiner? (vwo)"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7: kan alles kleiner? (vwo, havo extra)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "3 bits: .............. korter: .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Wijs met je vinger en tel tot de kleur wisselt. Dat is één getal."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Tel je getallen op. Komt er geen 24 uit, dan mis je een stuk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Tel eerst alle getallen in je tabel. Elk getal kost 4 bits."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij d: de rij begint met zwart. Welk getal staat dan vooraan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Begin bovenaan de boom en volg elke bit een tak. Kom je bij een woord? Schrijf het op en begin weer bovenaan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: reken per soort weer het aantal uur keer het aantal bits van de code."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Wat gebeurt er als er in het bestand één klein ding anders wordt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: reken eerst de bits van 60 seconden uit. Deel dan door 8."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Zoek steeds de twee kleinste aantallen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Begin met D en E. Samen hebben ze aantal 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kijk bij b welke regel de eerste kleur bepaalt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: begin met een lege tekst. Wissel na elk getal van kleur."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Schrijf alle rijen van 0, 1 en 2 bits op en tel ze."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij b: hoeveel verschillende uitkomsten heb je nodig? En hoeveel zijn er?"
+        }
+      ],
+      "path": "/les/C4.6/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 18,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad C4.6: Compressie"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad C4.6: Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo schrijf je een rij als stukken. # is zwart, . is wit. Je schrijft op hoe lang elk stuk van dezelfde kleur is. Het eerste getal is altijd wit. Begint de rij met zwart, dan is het eerste getal 0."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je maakt plaatjes en berichten kleiner en kiest wanneer je iets mag weggooien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zo schrijf je een rij als stukken. # is zwart, . is wit. Je schrijft op hoe lang elk stuk van dezelfde kleur is. Het eerste getal is altijd wit. Begint de rij met zwart, dan is het eerste getal 0."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Elk getal past in 4 bits. Hoeveel bits kost het plaatje met stukken?"
+        },
+        {
+          "kind": "added",
+          "text": "Elk getal past in 4 bits. Hoeveel bits kost het plaatje met stukken? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel bits kost het plaatje zonder stukken, met één bit per pixel?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel bits kost het plaatje zonder stukken, met één bit per pixel? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Deze codes horen bij een weerbericht: zon is 0, wolk is 10, regen is 110, storm is 111."
+        },
+        {
+          "kind": "added",
+          "text": "Dit is de codeboom van het weerbericht. Links is 0, rechts is 1."
+        },
+        {
+          "kind": "added",
+          "text": "*"
+        },
+        {
+          "kind": "added",
+          "text": "0 / \\ 1"
+        },
+        {
+          "kind": "added",
+          "text": "zon *"
+        },
+        {
+          "kind": "added",
+          "text": "0 / \\ 1"
+        },
+        {
+          "kind": "added",
+          "text": "wolk *"
+        },
+        {
+          "kind": "added",
+          "text": "0 / \\ 1"
+        },
+        {
+          "kind": "added",
+          "text": "regen storm"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Een dag van 24 uur heeft 10 uur zon, 8 uur wolk, 4 uur regen en 2 uur storm. Hoeveel bits kost dat bericht met deze codes?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel bits kost hetzelfde bericht met een vaste code van 2 bits per uur?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Een dag heeft 24 uur storm. Hoeveel bits kost dat met de codes van a?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Een dag van 24 uur heeft 10 uur zon, 8 uur wolk, 4 uur regen en 2 uur storm. Hoeveel bits kost dat bericht met deze codes? .............."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel bits kost hetzelfde bericht met een vaste code van 2 bits per uur? .............."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Een dag heeft 24 uur storm. Hoeveel bits kost dat met deze codes? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag bij elk bestand: merk je een klein verschil, en is dat erg?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel megabyte kost 1 minuut op een cd?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel megabyte kost 1 minuut op een cd? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel megabyte kost 1 minuut als mp3?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel megabyte kost 1 minuut als mp3? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel keer kleiner is de mp3?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel keer kleiner is de mp3? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel liedjes van 3,5 minuut passen er als mp3 in 1000 megabyte?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel liedjes van 3,5 minuut passen er als mp3 in 1000 megabyte? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel bits kost dit bericht met een vaste code van 3 bits per melding?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel bits kost dit bericht met een vaste code van 3 bits per melding? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel bits kost het bericht nu? Hoeveel minder is dat dan bij a?"
+        },
+        {
+          "kind": "added",
+          "text": "G: ...... B: ...... C: ...... D: ...... E: ......"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel bits kost het bericht nu? Hoeveel minder is dat dan bij a? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat geven deze twee regels? Voorspel eerst en draai ze daarna."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf eerst op wat deze twee regels geven. Draai ze daarna."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 7: kan alles kleiner? (vwo)"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7: kan alles kleiner? (vwo, havo extra)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "3 bits: .............. korter: .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Wijs met je vinger en tel tot de kleur wisselt. Dat is één getal."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Tel je getallen op. Komt er geen 24 uit, dan mis je een stuk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Tel eerst alle getallen in je tabel. Elk getal kost 4 bits."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij d: de rij begint met zwart. Welk getal staat dan vooraan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Begin bovenaan de boom en volg elke bit een tak. Kom je bij een woord? Schrijf het op en begin weer bovenaan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: reken per soort weer het aantal uur keer het aantal bits van de code."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Wat gebeurt er als er in het bestand één klein ding anders wordt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: reken eerst de bits van 60 seconden uit. Deel dan door 8."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Zoek steeds de twee kleinste aantallen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Begin met D en E. Samen hebben ze aantal 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kijk bij b welke regel de eerste kleur bepaalt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: begin met een lege tekst. Wissel na elk getal van kleur."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Schrijf alle rijen van 0, 1 en 2 bits op en tel ze."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij b: hoeveel verschillende uitkomsten heb je nodig? En hoeveel zijn er?"
+        }
+      ],
+      "path": "/les/C4.6/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        }
+      ],
+      "path": "/les/C5.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        }
+      ],
+      "path": "/les/C5.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
