@@ -1,0 +1,2205 @@
+{
+  "version": 3,
+  "sha": "de9587ca2d554f94eebde3ee9e0f9e7495b1dc84",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-102.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D1.1 opens with what the student learns",
+      "path": "/les/D1.1/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je schrijft je eerste programma, voorspelt wat het doet en herstelt fouten.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je schrijft je eerste programma, voorspelt wat het doet en herstelt fouten.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je eerste programma"
+        },
+        {
+          "kind": "removed",
+          "text": "Opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "Je eerste programma in Python"
+        },
+        {
+          "kind": "added",
+          "text": "Kun jij voorspellen wat de computer doet?"
+        }
+      ],
+      "path": "/dia/D1.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je eerste programma"
+        },
+        {
+          "kind": "removed",
+          "text": "Opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "Je eerste programma in Python"
+        },
+        {
+          "kind": "added",
+          "text": "Kun jij voorspellen wat de computer doet?"
+        }
+      ],
+      "path": "/dia/D1.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je eerste programma"
+        },
+        {
+          "kind": "removed",
+          "text": "Opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "Je eerste programma in Python"
+        },
+        {
+          "kind": "added",
+          "text": "Kun jij voorspellen wat de computer doet?"
+        }
+      ],
+      "path": "/dia/D1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je eerste programma"
+        },
+        {
+          "kind": "removed",
+          "text": "Opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "Je eerste programma in Python"
+        },
+        {
+          "kind": "added",
+          "text": "Kun jij voorspellen wat de computer doet?"
+        }
+      ],
+      "path": "/dia/D1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe onthoudt een programma iets?"
+        }
+      ],
+      "path": "/dia/D1.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe onthoudt een programma iets?"
+        }
+      ],
+      "path": "/dia/D1.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe onthoudt een programma iets?"
+        }
+      ],
+      "path": "/dia/D1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe onthoudt een programma iets?"
+        }
+      ],
+      "path": "/dia/D1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "Variabelen: waarden onthouden"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "Variabelen: waarden onthouden"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.1: Je eerste programma"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.1: Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.2 Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.2 Variabelen: waarden onthouden"
+        }
+      ],
+      "path": "/les/D1.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.1: Je eerste programma"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.1: Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.2 Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.2 Variabelen: waarden onthouden"
+        }
+      ],
+      "path": "/les/D1.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        },
+        {
+          "before": "page-13-spot-9-before.png",
+          "after": "page-13-spot-9-after.png"
+        },
+        {
+          "before": "page-13-spot-10-before.png",
+          "after": "page-13-spot-10-after.png"
+        },
+        {
+          "before": "page-13-spot-11-before.png",
+          "after": "page-13-spot-11-after.png"
+        },
+        {
+          "before": "page-13-spot-12-before.png",
+          "after": "page-13-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.2 Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.2 Variabelen: waarden onthouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, stift en exit-briefje. Naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Laat iedereen bij binnenkomst inloggen. Daarna gaat het scherm dicht of uit, tot slide 16. Lukt inloggen niet, dan werkt die leerling met de buur achter één computer. Leg de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 12 en 13 Eén ontbrekend teken en het programma start niet; de melding zegt waar en wat Fouten tijdens het uitvoeren (vwo: opdracht 5)"
+        },
+        {
+          "kind": "removed",
+          "text": "4 15 Alles na een # is commentaar Wanneer commentaar goed is (D1.20)"
+        },
+        {
+          "kind": "added",
+          "text": "3 12 en 13 Ontbreekt een aanhalingsteken of haakje, dan start het programma niet; de melding zegt waar en wat Fouten tijdens het uitvoeren (vwo: opdracht 5)"
+        },
+        {
+          "kind": "added",
+          "text": "4 15 Alles na een # is commentaar Wanneer commentaar goed is (latere les over leesbare code)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4: werkblad opdracht 1 in tweetallen, computers dicht. Let bij 1b op wie print of de aanhalingstekens mee opschrijft."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4: werkblad opdracht 1 in tweetallen, computers dicht. Maak de tweetallen met de briefjes van S.2: wie vraag 2 miste, zit naast iemand die hem goed had. Let bij 1b op wie print of de aanhalingstekens mee opschrijft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 122 min In regel 2 ontbreekt een aanhalingsteken: wat gebeurt er? Dit is een voorspelvraag, geen controle; de meesten kiezen A of C. Goed is D. Zeg: \"Python leest eerst het hele programma door. Klopt er één teken niet, dan begint hij niet eens.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 122 min In regel 2 ontbreekt een aanhalingsteken: wat gebeurt er? Dit is een voorspelvraag, geen controle; de meesten kiezen A of C. Goed is D. Zeg: \"Python leest eerst het hele programma door. Ontbreekt er een aanhalingsteken of een haakje, dan kan hij het niet lezen en begint hij niet eens.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik begin bovenaan. Er staat print: zet iets op het scherm. Alles tussen de aanhalingstekens; die zelf laat ik weg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Regel 1 is klaar. Ik ga één regel omlaag. Weer print, dus een nieuwe regel op het scherm.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Eén omlaag, hetzelfde werk. Daarna is er geen regel meer, dus ik stop.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik zoek eerst een getal: line 2. De fout zit in regel 2, of vlak daarvoor.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Het pijltje wijst naar de plek waar Python vastliep: hier begint een tekst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"De laatste regel zegt wat er mis is: een tekst die niet is afgesloten.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt 3a, 3b, 4 en 5a tot en met 5c, vwo 3c, 3d, 4, 5 en begint aan 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 6 is huiswerk (havo ongeveer 15 minuten, vwo 10 minuten afmaken), samen met wat niet af is."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt 3a, 3b, 4 en 5a tot en met 5c, vwo 3c, 3d, 4, 5 en begint aan 6. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt opdracht 7. Opdracht 6 is huiswerk (havo ongeveer 15 minuten, vwo 10 minuten afmaken), samen met wat niet af is. Wie thuis geen Python heeft, schrijft het programma op papier, met eronder precies wat er op het scherm komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.2 Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.2 Variabelen: waarden onthouden"
+        }
+      ],
+      "path": "/les/D1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        },
+        {
+          "before": "page-14-spot-11-before.png",
+          "after": "page-14-spot-11-after.png"
+        },
+        {
+          "before": "page-14-spot-12-before.png",
+          "after": "page-14-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.2 Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.2 Variabelen: waarden onthouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, stift en exit-briefje. Naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Laat iedereen bij binnenkomst inloggen. Daarna gaat het scherm dicht of uit, tot slide 16. Lukt inloggen niet, dan werkt die leerling met de buur achter één computer. Leg de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 12 en 13 Eén ontbrekend teken en het programma start niet; de melding zegt waar en wat Fouten tijdens het uitvoeren (vwo: opdracht 5)"
+        },
+        {
+          "kind": "removed",
+          "text": "4 15 Alles na een # is commentaar Wanneer commentaar goed is (D1.20)"
+        },
+        {
+          "kind": "added",
+          "text": "3 12 en 13 Ontbreekt een aanhalingsteken of haakje, dan start het programma niet; de melding zegt waar en wat Fouten tijdens het uitvoeren (vwo: opdracht 5)"
+        },
+        {
+          "kind": "added",
+          "text": "4 15 Alles na een # is commentaar Wanneer commentaar goed is (latere les over leesbare code)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4: werkblad opdracht 1 in tweetallen, computers dicht. Let bij 1b op wie print of de aanhalingstekens mee opschrijft."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4: werkblad opdracht 1 in tweetallen, computers dicht. Maak de tweetallen met de briefjes van S.2: wie vraag 2 miste, zit naast iemand die hem goed had. Let bij 1b op wie print of de aanhalingstekens mee opschrijft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 122 min In regel 2 ontbreekt een aanhalingsteken: wat gebeurt er? Dit is een voorspelvraag, geen controle; de meesten kiezen A of C. Goed is D. Zeg: \"Python leest eerst het hele programma door. Klopt er één teken niet, dan begint hij niet eens.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 122 min In regel 2 ontbreekt een aanhalingsteken: wat gebeurt er? Dit is een voorspelvraag, geen controle; de meesten kiezen A of C. Goed is D. Zeg: \"Python leest eerst het hele programma door. Ontbreekt er een aanhalingsteken of een haakje, dan kan hij het niet lezen en begint hij niet eens.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik begin bovenaan. Er staat print: zet iets op het scherm. Alles tussen de aanhalingstekens; die zelf laat ik weg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Regel 1 is klaar. Ik ga één regel omlaag. Weer print, dus een nieuwe regel op het scherm.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Eén omlaag, hetzelfde werk. Daarna is er geen regel meer, dus ik stop.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik zoek eerst een getal: line 2. De fout zit in regel 2, of vlak daarvoor.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Het pijltje wijst naar de plek waar Python vastliep: hier begint een tekst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"De laatste regel zegt wat er mis is: een tekst die niet is afgesloten.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt 3a, 3b, 4 en 5a tot en met 5c, vwo 3c, 3d, 4, 5 en begint aan 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 6 is huiswerk (havo ongeveer 15 minuten, vwo 10 minuten afmaken), samen met wat niet af is."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt 3a, 3b, 4 en 5a tot en met 5c, vwo 3c, 3d, 4, 5 en begint aan 6. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt opdracht 7. Opdracht 6 is huiswerk (havo ongeveer 15 minuten, vwo 10 minuten afmaken), samen met wat niet af is. Wie thuis geen Python heeft, schrijft het programma op papier, met eronder precies wat er op het scherm komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.2 Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.2 Variabelen: waarden onthouden"
+        }
+      ],
+      "path": "/les/D1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad D1.1: Je eerste programma"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D1.1: Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je schrijft je eerste programma, voorspelt wat het doet en herstelt fouten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werk met je buur, zonder computer. Deze vijf opdrachten horen bij één programma, maar ze staan door elkaar. print zet de tekst tussen de aanhalingstekens op het scherm."
+        },
+        {
+          "kind": "added",
+          "text": "Werk met je buur, zonder computer. Deze vijf opdrachten horen bij één programma, maar ze staan door elkaar. print zet de tekst tussen de aanhalingstekens (\" \") op het scherm."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kijk hoe je docent jouw programma uitvoert. Schrijf twee dingen op die je nu weet over hoe de computer een programma uitvoert."
+        },
+        {
+          "kind": "added",
+          "text": "Kijk hoe je docent het programma uitvoert. Schrijf twee dingen op die je nu over de computer weet."
+        },
+        {
+          "kind": "added",
+          "text": "...................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "...................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat staat er op de laatste regel van de foutmelding?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de laatste regel van de foutmelding over. ............................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Staat Hallo, ik ben er! nog op het scherm? ........"
+        },
+        {
+          "kind": "added",
+          "text": "Kijk alleen naar wat er nu bij kwam. Hoort Hallo, ik ben er! daarbij? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In welke regel zit de fout?"
+        },
+        {
+          "kind": "added",
+          "text": "In welke regel zit de fout? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat stond er op het scherm vóór de foutmelding?"
+        },
+        {
+          "kind": "added",
+          "text": "Wat stond er op het scherm vóór de foutmelding? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel fouten meldt Python per keer?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel fouten meldt Python per keer? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Een klop-klopmop begint met kloppen. Wat zegt de ander dan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Eerst B, dan D. Welk antwoord hoort daarna?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Lukt uitvoeren niet? Vergelijk elk haakje en aanhalingsteken met het voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Kijk per regel: staat er een hekje voor? Waar staan komma's?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Kijk naar elke komma. Staat die binnen of buiten de aanhalingstekens?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Zoek in de melding het woord line."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Tel in die regel de aanhalingstekens. Het zijn er altijd twee per tekst."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Lees het regelnummer en de laatste regel van de melding."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Controleer in die regel elk ( en elk \". Heeft het een partner?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Begin met de commentaarregel. Die begint met #."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Typ eerst één print en voer uit. Werkt dat? Voeg dan de volgende toe."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Probeer elke regel los uit en kijk goed naar de uitvoer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.2 Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.2 Variabelen: waarden onthouden"
+        }
+      ],
+      "path": "/les/D1.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad D1.1: Je eerste programma"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D1.1: Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je schrijft je eerste programma, voorspelt wat het doet en herstelt fouten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werk met je buur, zonder computer. Deze vijf opdrachten horen bij één programma, maar ze staan door elkaar. print zet de tekst tussen de aanhalingstekens op het scherm."
+        },
+        {
+          "kind": "added",
+          "text": "Werk met je buur, zonder computer. Deze vijf opdrachten horen bij één programma, maar ze staan door elkaar. print zet de tekst tussen de aanhalingstekens (\" \") op het scherm."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kijk hoe je docent jouw programma uitvoert. Schrijf twee dingen op die je nu weet over hoe de computer een programma uitvoert."
+        },
+        {
+          "kind": "added",
+          "text": "Kijk hoe je docent het programma uitvoert. Schrijf twee dingen op die je nu over de computer weet."
+        },
+        {
+          "kind": "added",
+          "text": "...................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "...................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat staat er op de laatste regel van de foutmelding?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de laatste regel van de foutmelding over. ............................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Staat Hallo, ik ben er! nog op het scherm? ........"
+        },
+        {
+          "kind": "added",
+          "text": "Kijk alleen naar wat er nu bij kwam. Hoort Hallo, ik ben er! daarbij? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In welke regel zit de fout?"
+        },
+        {
+          "kind": "added",
+          "text": "In welke regel zit de fout? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat stond er op het scherm vóór de foutmelding?"
+        },
+        {
+          "kind": "added",
+          "text": "Wat stond er op het scherm vóór de foutmelding? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel fouten meldt Python per keer?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel fouten meldt Python per keer? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Een klop-klopmop begint met kloppen. Wat zegt de ander dan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Eerst B, dan D. Welk antwoord hoort daarna?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Lukt uitvoeren niet? Vergelijk elk haakje en aanhalingsteken met het voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Kijk per regel: staat er een hekje voor? Waar staan komma's?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Kijk naar elke komma. Staat die binnen of buiten de aanhalingstekens?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Zoek in de melding het woord line."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Tel in die regel de aanhalingstekens. Het zijn er altijd twee per tekst."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Lees het regelnummer en de laatste regel van de melding."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Controleer in die regel elk ( en elk \". Heeft het een partner?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Begin met de commentaarregel. Die begint met #."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Typ eerst één print en voer uit. Werkt dat? Voeg dan de volgende toe."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Probeer elke regel los uit en kijk goed naar de uitvoer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.2 Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.2 Variabelen: waarden onthouden"
+        }
+      ],
+      "path": "/les/D1.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.2 Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.2 Variabelen: waarden onthouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.2: Variabelen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.2: Variabelen: waarden onthouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Na regel 3: a 11, b 8. Na regel 4: a 11, b 3. Na regel 5: a 8, b 3. Op het scherm komt 8 3."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Ja, met hele getallen. In a staat eerst de som. Som min de oude b is de oude a. Som min de nieuwe b is de oude b. Met kommagetallen kan er een klein afrondverschil komen: probeer 0.1 en 0.2."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) a = a + b plakt tot \"SamNoor\". Bij b = a - b stopt Python met een TypeError: van tekst kun je niets aftrekken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        }
+      ],
+      "path": "/les/D1.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.2 Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.2 Variabelen: waarden onthouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.2: Variabelen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.2: Variabelen: waarden onthouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Na regel 3: a 11, b 8. Na regel 4: a 11, b 3. Na regel 5: a 8, b 3. Op het scherm komt 8 3."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Ja, met hele getallen. In a staat eerst de som. Som min de oude b is de oude a. Som min de nieuwe b is de oude b. Met kommagetallen kan er een klein afrondverschil komen: probeer 0.1 en 0.2."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) a = a + b plakt tot \"SamNoor\". Bij b = a - b stopt Python met een TypeError: van tekst kun je niets aftrekken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        }
+      ],
+      "path": "/les/D1.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.2 Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.2 Variabelen: waarden onthouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.3 Invoer en datatypes"
+        },
+        {
+          "kind": "added",
+          "text": "D1.3 Invoer van de gebruiker en datatypes"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, stift en exit-briefje. Naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 23 min Wat zet print(\"Hoi\", \"Sam\") met daaronder # print(\"Doei\") op het scherm? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 23 min Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na. Wat zet print(\"Hoi\", \"Sam\") met daaronder # print(\"Doei\") op het scherm? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Een variabele is een vakje met een naam; er past één waarde in Datatypes (D1.3)"
+        },
+        {
+          "kind": "removed",
+          "text": "2 9 Eerst de waarde rechts bepalen, dan links bewaren; b = a kopieert Lijsten, waar kopiëren anders werkt (D1.13)"
+        },
+        {
+          "kind": "removed",
+          "text": "3 11 = betekent \"wordt\": punten = punten + 1 Ander rekenwerk, += (D1.4)"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Een variabele is een vakje met een naam; er past één waarde in Datatypes (volgende les)"
+        },
+        {
+          "kind": "added",
+          "text": "2 9 Eerst de waarde rechts bepalen, dan links bewaren; b = a kopieert Lijsten, waar kopiëren anders werkt (veel later)"
+        },
+        {
+          "kind": "added",
+          "text": "3 11 = betekent \"wordt\": punten = punten + 1 Ander rekenwerk, += (les over rekenen)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik maak een vakje, plak de naam score erop en stop er 10 in. Op het scherm gebeurt niets.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Geen aanhalingstekens, dus score is een naam. Ik kijk in het vakje en zet de 10 op het scherm.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Het vakje bestaat al. Ik stop er 25 in. De 10 is weg, voorgoed.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Dezelfde regel als regel 2, andere uitvoer. Het hangt af van wat er nu in het vakje zit.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Vakje a, daar gaat 5 in.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik begin rechts. Daar staat a, en in a zit 5. Dan links: die 5 gaat in een nieuw vakje b. Er loopt geen draadje tussen de vakjes.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"In a gaat 7. Over b staat niets in deze regel, dus b blijft 5.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ik kijk in a: 7. In b: 5. Op het scherm komt 7 5.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Vakje punten, daar gaat 10 in.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik lees = als wordt: punten wordt punten plus 1. Eerst rechts: 10 plus 1 is 11. Dan links: 11 gaat in punten.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"print laat zien wat er nu in het vakje zit: 11.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 4d en 5a tot en met 5d. Wie moment 7 lastig vond, begint met 3a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6. Huiswerk: havo 4b en 6 (ongeveer 20 minuten), vwo 4a, 4b en 6 (ongeveer 25 minuten). Opdracht 6 heeft een computer nodig."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 4d en 5a tot en met 5d. Wie moment 7 lastig vond, begint met 3a. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, begint aan opdracht 6; vwo maakt eerst 5e. Huiswerk: havo 4b en 6 (ongeveer 20 minuten), vwo 4a, 4b en 6 (ongeveer 25 minuten). Opdracht 6 heeft een computer nodig; wie thuis geen Python heeft, doet 6b tot en met 6e op papier, met precies wat er op het scherm komt. Opdracht 7 is extra."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4c, 4d verdieping Een tikfout in een naam extra in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "5a tot 5d verdieping 5 = aantal en de wisselpuzzel extra in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "5e verdieping Drie waarden doorschuiven extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "4c, 4d verdieping Een tikfout in een naam mag, na opdracht 6 in de les"
+        },
+        {
+          "kind": "added",
+          "text": "5a tot 5d verdieping 5 = aantal en de wisselpuzzel mag, na opdracht 6 in de les"
+        },
+        {
+          "kind": "added",
+          "text": "5e verdieping Drie waarden doorschuiven mag, na opdracht 6 extra"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 verdieping Wisselen zonder extra variabele, met + en - extra extra"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6 op de computer."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 6 op de computer; vwo maakt eerst 5e."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        }
+      ],
+      "path": "/les/D1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.2 Variabelen: een naam voor een waarde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.2 Variabelen: waarden onthouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.3 Invoer en datatypes"
+        },
+        {
+          "kind": "added",
+          "text": "D1.3 Invoer van de gebruiker en datatypes"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, stift en exit-briefje. Naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 23 min Wat zet print(\"Hoi\", \"Sam\") met daaronder # print(\"Doei\") op het scherm? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 23 min Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na. Wat zet print(\"Hoi\", \"Sam\") met daaronder # print(\"Doei\") op het scherm? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Een variabele is een vakje met een naam; er past één waarde in Datatypes (D1.3)"
+        },
+        {
+          "kind": "removed",
+          "text": "2 9 Eerst de waarde rechts bepalen, dan links bewaren; b = a kopieert Lijsten, waar kopiëren anders werkt (D1.13)"
+        },
+        {
+          "kind": "removed",
+          "text": "3 11 = betekent \"wordt\": punten = punten + 1 Ander rekenwerk, += (D1.4)"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Een variabele is een vakje met een naam; er past één waarde in Datatypes (volgende les)"
+        },
+        {
+          "kind": "added",
+          "text": "2 9 Eerst de waarde rechts bepalen, dan links bewaren; b = a kopieert Lijsten, waar kopiëren anders werkt (veel later)"
+        },
+        {
+          "kind": "added",
+          "text": "3 11 = betekent \"wordt\": punten = punten + 1 Ander rekenwerk, += (les over rekenen)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik maak een vakje, plak de naam score erop en stop er 10 in. Op het scherm gebeurt niets.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Geen aanhalingstekens, dus score is een naam. Ik kijk in het vakje en zet de 10 op het scherm.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Het vakje bestaat al. Ik stop er 25 in. De 10 is weg, voorgoed.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Dezelfde regel als regel 2, andere uitvoer. Het hangt af van wat er nu in het vakje zit.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Vakje a, daar gaat 5 in.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik begin rechts. Daar staat a, en in a zit 5. Dan links: die 5 gaat in een nieuw vakje b. Er loopt geen draadje tussen de vakjes.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"In a gaat 7. Over b staat niets in deze regel, dus b blijft 5.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ik kijk in a: 7. In b: 5. Op het scherm komt 7 5.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Vakje punten, daar gaat 10 in.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik lees = als wordt: punten wordt punten plus 1. Eerst rechts: 10 plus 1 is 11. Dan links: 11 gaat in punten.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"print laat zien wat er nu in het vakje zit: 11.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 4d en 5a tot en met 5d. Wie moment 7 lastig vond, begint met 3a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6. Huiswerk: havo 4b en 6 (ongeveer 20 minuten), vwo 4a, 4b en 6 (ongeveer 25 minuten). Opdracht 6 heeft een computer nodig."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 4d en 5a tot en met 5d. Wie moment 7 lastig vond, begint met 3a. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, begint aan opdracht 6; vwo maakt eerst 5e. Huiswerk: havo 4b en 6 (ongeveer 20 minuten), vwo 4a, 4b en 6 (ongeveer 25 minuten). Opdracht 6 heeft een computer nodig; wie thuis geen Python heeft, doet 6b tot en met 6e op papier, met precies wat er op het scherm komt. Opdracht 7 is extra."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4c, 4d verdieping Een tikfout in een naam extra in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "5a tot 5d verdieping 5 = aantal en de wisselpuzzel extra in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "5e verdieping Drie waarden doorschuiven extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "4c, 4d verdieping Een tikfout in een naam mag, na opdracht 6 in de les"
+        },
+        {
+          "kind": "added",
+          "text": "5a tot 5d verdieping 5 = aantal en de wisselpuzzel mag, na opdracht 6 in de les"
+        },
+        {
+          "kind": "added",
+          "text": "5e verdieping Drie waarden doorschuiven mag, na opdracht 6 extra"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 verdieping Wisselen zonder extra variabele, met + en - extra extra"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6 op de computer."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 6 op de computer; vwo maakt eerst 5e."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        }
+      ],
+      "path": "/les/D1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
