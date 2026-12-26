@@ -12,7 +12,7 @@ const props = withDefaults(defineProps<{
 }>(), {
   rijen: () => [
     { systeem: 'Rekenmachine', nieuw: 'een som die nog nooit is ingetikt', doet: 'rekent hem uit met dezelfde regels' },
-    { systeem: 'Automatische deur', nieuw: 'iemand die er nog nooit was', doet: 'opent: sensor ziet beweging' },
+    { systeem: 'Automatische deur', nieuw: 'iemand die er nog nooit was', doet: 'gaat open door de sensor' },
     { systeem: 'Schaakprogramma', nieuw: 'een stand die nog nooit is gespeeld', doet: 'kiest toch een goede zet' },
     { systeem: 'Thermostaat', nieuw: 'een kamer van 17 graden', doet: 'zet de ketel aan: één regel' },
   ],
