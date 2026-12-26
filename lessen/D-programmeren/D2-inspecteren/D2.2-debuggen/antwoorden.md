@@ -1,4 +1,4 @@
-# Antwoorden D2.2: Fouten zoeken
+# Antwoorden D2.2: Debuggen: fouten in code vinden
 
 Alle programma's zijn uitgevoerd met Python 3.11, 3.12 en 3.13. De foutmeldingen zijn die van deze versies. In de meldingen met meerdere blokken zijn de regels met streepjes en dakjes weggelaten: die verschillen per versie (zie het lesplan, Materiaal).
 
@@ -53,13 +53,13 @@ Gemiddelde: 3.0
 
 **b.** (T1)
 
-| print | laat zien | wat ik verwacht | klopt het? |
+| print | wat ik verwacht | laat zien | klopt het? |
 | --- | --- | --- | --- |
-| `print(totaal)` na regel 4 | `60` | 60 | ja |
-| `print(duurste)` na regel 8 | `30` | 30 | ja |
-| `print(korting)` na regel 9 | `15.0` | 15.0 | ja |
+| `print(totaal)` na de lus, vóór regel 5 | 60 | `60` | ja |
+| `print(duurste)` na de lus, vóór regel 9 | 30 | `30` | ja |
+| `print(korting)` na regel 9 | 15.0 | `15.0` | ja |
 
-**c.** (T1) Regel 1 tot en met 9 zijn bewezen goed. Alleen regel 10 is over: daar zit de fout.
+**c.** (T1) Regel 1 tot en met 9: bij deze invoer kloppen ze. Alleen regel 10 is over: daar zit de fout.
 
 **d.** (T1) Bijvoorbeeld: "Regel 10 trekt de hele prijs van het duurste artikel af, want er staat `duurste` waar `korting` moet staan. Daardoor is het duurste artikel gratis."
 
@@ -176,6 +176,8 @@ De melding bij fout 2 heeft twee blokken: regel 15 (de aanroep) en regel 5 (waar
 ## Opdracht 6
 
 (I) Eigen werk. Goede verstopplekken: de startwaarde van `totaal`, het teken in `totaal + cijfer`, of het teken in `totaal / len(cijfers)`. Let bij het nabespreken op het logboek: is er bij elke print vooraf een verwachting opgeschreven?
+
+Ja, een fout kan bij `[7, 5, 9]` onzichtbaar zijn. Verander `len(cijfers)` in `3`: het gemiddelde blijft `7.0`. Bij `[6, 8]` komt er `4.666666666666667` in plaats van `7.0`.
 
 ## Controlevragen op de slides
 
