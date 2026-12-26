@@ -1,0 +1,1843 @@
+{
+  "version": 3,
+  "sha": "e8d715ef48ec43683bec63a803747d1af6899ebb",
+  "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
+  "preview": "https://pr-99.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "only the text and drawings of the lesson change, not how the site works.",
+  "criteria": [],
+  "pages": [
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/dia/O1.2/404",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/dia/O1.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/dia/O1.2/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/dia/O1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "Geheugen en aandacht van de gebruiker"
+        }
+      ],
+      "path": "/domein/o/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "Geheugen en aandacht van de gebruiker"
+        }
+      ],
+      "path": "/domein/o/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        }
+      ],
+      "path": "/les/O1.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        }
+      ],
+      "path": "/les/O1.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        }
+      ],
+      "path": "/les/O1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        }
+      ],
+      "path": "/les/O1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        }
+      ],
+      "path": "/les/O1.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        }
+      ],
+      "path": "/les/O1.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden O1.2: Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden O1.2: Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "gedraging trekt aandacht? kenmerk"
+        },
+        {
+          "kind": "added",
+          "text": "wat het scherm doet trekt aandacht? kenmerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. Bij Miller mochten de deelnemers herhalen in hun hoofd, en daarmee houd je meer vast. Bij Cowan werd herhalen voorkomen, dus bleef alleen de echte ruimte van het werkgeheugen over: ongeveer vier."
+        },
+        {
+          "kind": "added",
+          "text": "a. Bij Miller konden mensen herhalen in hun hoofd en dingen groeperen, en daarmee houd je meer vast. Cowan keek naar proeven waarin dat niet lukte. Dan blijft alleen de ruimte van het werkgeheugen over: ongeveer vier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (extra) Ja. Afkortingen uit je eigen sport of game zijn voor jou brokken en voor een ander losse letters. Een ontwerper moet dus woorden gebruiken die de gebruiker al kent, niet die hij zelf kent."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Doel 1. Ongeveer vier brokken. Veelgemaakte antwoorden: zeven (Miller, zonder de situatie) en elf (letters in plaats van brokken)."
+        },
+        {
+          "kind": "added",
+          "text": "Doel 1. Vijf brokken (PDF, SMS, WIFI, NL, FAQ). Dat past niet: er passen er ongeveer vier. Veelgemaakte fout: 15 (letters in plaats van brokken)."
+        }
+      ],
+      "path": "/les/O1.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden O1.2: Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden O1.2: Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "gedraging trekt aandacht? kenmerk"
+        },
+        {
+          "kind": "added",
+          "text": "wat het scherm doet trekt aandacht? kenmerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. Bij Miller mochten de deelnemers herhalen in hun hoofd, en daarmee houd je meer vast. Bij Cowan werd herhalen voorkomen, dus bleef alleen de echte ruimte van het werkgeheugen over: ongeveer vier."
+        },
+        {
+          "kind": "added",
+          "text": "a. Bij Miller konden mensen herhalen in hun hoofd en dingen groeperen, en daarmee houd je meer vast. Cowan keek naar proeven waarin dat niet lukte. Dan blijft alleen de ruimte van het werkgeheugen over: ongeveer vier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (extra) Ja. Afkortingen uit je eigen sport of game zijn voor jou brokken en voor een ander losse letters. Een ontwerper moet dus woorden gebruiken die de gebruiker al kent, niet die hij zelf kent."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Doel 1. Ongeveer vier brokken. Veelgemaakte antwoorden: zeven (Miller, zonder de situatie) en elf (letters in plaats van brokken)."
+        },
+        {
+          "kind": "added",
+          "text": "Doel 1. Vijf brokken (PDF, SMS, WIFI, NL, FAQ). Dat past niet: er passen er ongeveer vier. Veelgemaakte fout: 15 (letters in plaats van brokken)."
+        }
+      ],
+      "path": "/les/O1.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 9,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 16: het kader bovenaan verklapt de ontdekking."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Baddeley en Hitch (1974), werkgeheugenmodel (alleen vwo, opdracht 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Baddeley en Hitch (1974), werkgeheugenmodel (alleen vwo, opdracht 5). Over de fonologische lus: woordenlijst van Lancaster University, geraadpleegd 26 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "Herhalen voorkomen geeft een grens van 3 tot 5: Cowan (2010), https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034, geraadpleegd 26 december 2026."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Schrijft op, kruist aan"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Schrijft twee keer op wat hij weet"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Laat op slide 8 alleen aankruisen (sla het opschrijven over), doe op slide 11 alleen lijst B, en kort het zelfstandig werken in tot opdracht 1 en 2a. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Laat op slide 8 alleen de lijst van achttien zien (sla het opschrijven over), doe op slide 11 alleen lijst B, en kort het zelfstandig werken in tot opdracht 1 en 2a. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 24 min Welk doel vind je zonder te zoeken? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 24 min Wat vind je zonder te zoeken? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slides 8 tot 106 min Het menuspel: negen woorden, acht seconden. De klas schrijft eerst op wat ze nog weet (herinneren) en kruist dan aan in een lijst van achttien (herkennen). Geef daarna de naam. Koppel het aan regel 6: \"Daarom zegt de regel: laat herkennen. Herkennen kost geen plek in je werkgeheugen.\" Slide 10 is moment 3."
+        },
+        {
+          "kind": "added",
+          "text": "Slides 8 tot 106 min Het menuspel: negen woorden, acht seconden. De klas schrijft eerst op wat ze nog weet (herinneren) en schrijft dan op welke uit een lijst van achttien erbij stonden (herkennen). Geef daarna de naam. Koppel het aan regel 6: \"Daarom zegt de regel: laat herkennen. Herkennen kost geen plek in je werkgeheugen.\" Slide 10 is moment 3."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"De code is 4 8 3 9 1 7. Houd ik elk cijfer los vast, dan zijn dat zes brokken. Er passen er ongeveer vier. Twee vallen eruit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik maak er twee groepen van: 483 en 917. Dat zijn twee brokken. Er passen er nog twee bij.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik moet ook weten bij welke winkel en voor welk bedrag. Dat zijn er nog twee. Nu is het vol.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Er komt een melding binnen. Die neemt een vakje, dus de eerste groep valt eruit. Ik ben de code kwijt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Het kan ook anders: de app vult de code zelf in. Niets onthouden, niets kwijt. Dat is regel 6.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij klik 4 legt een leerling uit waarom de code eruit valt."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities. Bij klik 4 legt een leerling uit waarom de code eruit valt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 2 Welk doel vind je zonder te zoeken? B (één groot rondje) voorkennis Nog één voorbeeld uit O1.1"
+        },
+        {
+          "kind": "removed",
+          "text": "2 7 USBTVDVDGPS: hoeveel brokken? C (4) 1 FIETSBOOMKAARTLAMP op het bord"
+        },
+        {
+          "kind": "added",
+          "text": "1 2 Wat vind je zonder te zoeken? B (één groot rondje) voorkennis Nog één voorbeeld uit O1.1"
+        },
+        {
+          "kind": "added",
+          "text": "2 7 NOSVWOAVG: hoeveel brokken? B (3) 1 FIETSBOOMKAARTLAMP op het bord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, A (11): de leerling telt letters in plaats van brokken."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, B (3) of D (1): de leerling telt te grof. USB en TV zijn twee afkortingen."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 2, A (9): de leerling telt letters in plaats van brokken."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 2, C (4) of D (1): de leerling telt de afkortingen verkeerd. Het zijn NOS, VWO en AVG."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 1, 2a en 3, vwo opdracht 1, 2a en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, en opdracht 4, maken ze thuis (ongeveer 15 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 1, 2a en 3, vwo opdracht 1, 2a en 5. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 6. Thuis maken havo en vwo 2b en 4, plus wat niet af is (ongeveer 15 minuten)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Een code over twee schermen in de les thuis"
+        },
+        {
+          "kind": "added",
+          "text": "3 Een code over twee schermen in de les overslaan"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel brokken houdt je werkgeheugen ongeveer vast? (doel 1)"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel brokken is PDFSMSWIFINLFAQ voor wie de afkortingen kent? Past dat in je werkgeheugen? (doel 1)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1: vier … %, zeven … %, elf … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin O1.3 dan met één brokkenopgave op het bord."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 18 Vat samen: \"Het scherm onthoudt, de gebruiker kiest.\" Volgende les: mikken en kiezen."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1: vijf … %, vijftien … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin O1.3 dan met één brokkenopgave op het bord."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 18 Vat samen: \"Het scherm onthoudt, de gebruiker kiest.\" Volgende les: snel de juiste knop raken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: opdracht 5: waarom Miller zeven vond en Cowan vier (herhalen in je hoofd, bij Baddeley en Hitch de fonologische lus; nakijken), en wat dat betekent voor een menu."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: opdracht 5: waarom Miller zeven vond en Cowan vier (herhalen in je hoofd, dat doet bij Baddeley en Hitch de fonologische lus), en wat dat betekent voor een menu."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Meer steun nodig: opdracht 1 samen met de buur, met slide 14 nog op het scherm."
+        },
+        {
+          "kind": "added",
+          "text": "Meer steun nodig: opdracht 1 samen met de buur, met streepjes tussen de brokken."
+        }
+      ],
+      "path": "/les/O1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 9,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 16: het kader bovenaan verklapt de ontdekking."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Baddeley en Hitch (1974), werkgeheugenmodel (alleen vwo, opdracht 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Baddeley en Hitch (1974), werkgeheugenmodel (alleen vwo, opdracht 5). Over de fonologische lus: woordenlijst van Lancaster University, geraadpleegd 26 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "Herhalen voorkomen geeft een grens van 3 tot 5: Cowan (2010), https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034, geraadpleegd 26 december 2026."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Schrijft op, kruist aan"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Schrijft twee keer op wat hij weet"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Laat op slide 8 alleen aankruisen (sla het opschrijven over), doe op slide 11 alleen lijst B, en kort het zelfstandig werken in tot opdracht 1 en 2a. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Laat op slide 8 alleen de lijst van achttien zien (sla het opschrijven over), doe op slide 11 alleen lijst B, en kort het zelfstandig werken in tot opdracht 1 en 2a. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 24 min Welk doel vind je zonder te zoeken? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 24 min Wat vind je zonder te zoeken? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slides 8 tot 106 min Het menuspel: negen woorden, acht seconden. De klas schrijft eerst op wat ze nog weet (herinneren) en kruist dan aan in een lijst van achttien (herkennen). Geef daarna de naam. Koppel het aan regel 6: \"Daarom zegt de regel: laat herkennen. Herkennen kost geen plek in je werkgeheugen.\" Slide 10 is moment 3."
+        },
+        {
+          "kind": "added",
+          "text": "Slides 8 tot 106 min Het menuspel: negen woorden, acht seconden. De klas schrijft eerst op wat ze nog weet (herinneren) en schrijft dan op welke uit een lijst van achttien erbij stonden (herkennen). Geef daarna de naam. Koppel het aan regel 6: \"Daarom zegt de regel: laat herkennen. Herkennen kost geen plek in je werkgeheugen.\" Slide 10 is moment 3."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"De code is 4 8 3 9 1 7. Houd ik elk cijfer los vast, dan zijn dat zes brokken. Er passen er ongeveer vier. Twee vallen eruit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik maak er twee groepen van: 483 en 917. Dat zijn twee brokken. Er passen er nog twee bij.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik moet ook weten bij welke winkel en voor welk bedrag. Dat zijn er nog twee. Nu is het vol.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Er komt een melding binnen. Die neemt een vakje, dus de eerste groep valt eruit. Ik ben de code kwijt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Het kan ook anders: de app vult de code zelf in. Niets onthouden, niets kwijt. Dat is regel 6.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij klik 4 legt een leerling uit waarom de code eruit valt."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities. Bij klik 4 legt een leerling uit waarom de code eruit valt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 2 Welk doel vind je zonder te zoeken? B (één groot rondje) voorkennis Nog één voorbeeld uit O1.1"
+        },
+        {
+          "kind": "removed",
+          "text": "2 7 USBTVDVDGPS: hoeveel brokken? C (4) 1 FIETSBOOMKAARTLAMP op het bord"
+        },
+        {
+          "kind": "added",
+          "text": "1 2 Wat vind je zonder te zoeken? B (één groot rondje) voorkennis Nog één voorbeeld uit O1.1"
+        },
+        {
+          "kind": "added",
+          "text": "2 7 NOSVWOAVG: hoeveel brokken? B (3) 1 FIETSBOOMKAARTLAMP op het bord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, A (11): de leerling telt letters in plaats van brokken."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, B (3) of D (1): de leerling telt te grof. USB en TV zijn twee afkortingen."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 2, A (9): de leerling telt letters in plaats van brokken."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 2, C (4) of D (1): de leerling telt de afkortingen verkeerd. Het zijn NOS, VWO en AVG."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 1, 2a en 3, vwo opdracht 1, 2a en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, en opdracht 4, maken ze thuis (ongeveer 15 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 1, 2a en 3, vwo opdracht 1, 2a en 5. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 6. Thuis maken havo en vwo 2b en 4, plus wat niet af is (ongeveer 15 minuten)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Een code over twee schermen in de les thuis"
+        },
+        {
+          "kind": "added",
+          "text": "3 Een code over twee schermen in de les overslaan"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel brokken houdt je werkgeheugen ongeveer vast? (doel 1)"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel brokken is PDFSMSWIFINLFAQ voor wie de afkortingen kent? Past dat in je werkgeheugen? (doel 1)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1: vier … %, zeven … %, elf … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin O1.3 dan met één brokkenopgave op het bord."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 18 Vat samen: \"Het scherm onthoudt, de gebruiker kiest.\" Volgende les: mikken en kiezen."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1: vijf … %, vijftien … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin O1.3 dan met één brokkenopgave op het bord."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 18 Vat samen: \"Het scherm onthoudt, de gebruiker kiest.\" Volgende les: snel de juiste knop raken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: opdracht 5: waarom Miller zeven vond en Cowan vier (herhalen in je hoofd, bij Baddeley en Hitch de fonologische lus; nakijken), en wat dat betekent voor een menu."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: opdracht 5: waarom Miller zeven vond en Cowan vier (herhalen in je hoofd, dat doet bij Baddeley en Hitch de fonologische lus), en wat dat betekent voor een menu."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Meer steun nodig: opdracht 1 samen met de buur, met slide 14 nog op het scherm."
+        },
+        {
+          "kind": "added",
+          "text": "Meer steun nodig: opdracht 1 samen met de buur, met streepjes tussen de brokken."
+        }
+      ],
+      "path": "/les/O1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad O1.2: Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad O1.2: Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Brokken. Een brok is een stukje dat je als één geheel onthoudt, omdat je het al kent. USB is één brok, ook al heeft het drie letters. Je werkgeheugen houdt ongeveer vier brokken tegelijk vast."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je ontdekt wat een gebruiker kan onthouden en hoe een scherm daarbij helpt."
+        },
+        {
+          "kind": "added",
+          "text": "Brokken. Een brok is een stukje dat je als één geheel onthoudt, omdat je het al kent. USB is één brok, ook al heeft het drie letters. Ook een rij met een vaste volgorde die je kent, is één brok. Je werkgeheugen houdt ongeveer vier brokken tegelijk vast."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. Ga uit van iemand die bekende woorden en afkortingen kent. Voorbeeld: USBTV heeft 5 losse tekens en 2 brokken (USB en TV)."
+        },
+        {
+          "kind": "added",
+          "text": "Vul de tabel in. Ga uit van iemand die bekende woorden en afkortingen kent. Tel bij losse tekens elke letter en elk cijfer apart. Voorbeeld: USBTV heeft 5 losse tekens en 2 brokken (USB en TV)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel brokken moet je onthouden als je elk cijfer los onthoudt? En als je er twee groepen van drie van maakt?"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Je onthoudt de code als twee groepen. Je moet ook onthouden bij welke winkel je koopt en voor welk bedrag. Dan verschijnt er een melding. Wat gebeurt er volgens het model in je werkgeheugen?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op hoeveel brokken je moet onthouden."
+        },
+        {
+          "kind": "added",
+          "text": "Elk cijfer los: ............ brokken"
+        },
+        {
+          "kind": "added",
+          "text": "Twee groepen van drie: ............ brokken"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Je onthoudt de code als twee groepen. Je moet ook onthouden bij welke winkel je koopt en voor welk bedrag. Dan verschijnt er een melding. Wat gebeurt er in je werkgeheugen?"
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies een regel uit de tabel die je taak nooit mag storen. Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Kies iets uit de tabel dat jou nooit mag storen bij het invullen. Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Miller (1956) vond dat mensen ongeveer zeven brokken onthouden. Cowan (2001) vond er ongeveer vier. Bij Miller mochten de deelnemers de brokken in hun hoofd herhalen. Bij Cowan werd dat zo veel mogelijk voorkomen."
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Leg uit waarom Miller op meer brokken uitkwam dan Cowan."
+        },
+        {
+          "kind": "added",
+          "text": "Miller (1956) schreef dat mensen ongeveer zeven dingen kunnen nazeggen. Cowan (2001) kwam op ongeveer vier brokken. Hij keek naar proeven waarin mensen niet konden herhalen of groeperen."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit waarom Miller op een groter getal uitkwam dan Cowan."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Welk getal neemt een ontwerper het veiligst als bovengrens?"
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Van welk getal kan een ontwerper het veiligst uitgaan? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een rij die voor jou vier brokken is en voor je klasgenoot veel meer? Maak er een. Wat betekent dat voor een ontwerper?"
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Zoek per rij naar stukjes die je al kent of die een regel volgen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Kijk naar het voorbeeld USBTV. Zet op dezelfde manier streepjes tussen de stukjes."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Vraag je bij elk ontwerp af: staat het antwoord ergens op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Teken vier vakjes. Zet in elk vakje één ding dat je moet onthouden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: kijk wat jij moet onthouden tussen scherm 1 en 2. Moet dat echt in jouw hoofd?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Stel je voor dat je aan het typen bent. Waar zou je van opkijken?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Lees de laatste zin van het verhaaltje. Kon dat bij Miller wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: reken uit wat er met zes opties gebeurt bij elk van de twee getallen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kies voor de tweede rij stukjes die jullie allebei kennen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij d: waarom is USB voor jou één brok? Voor wie zou dat niet zo zijn?"
+        }
+      ],
+      "path": "/les/O1.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 7,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad O1.2: Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad O1.2: Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Brokken. Een brok is een stukje dat je als één geheel onthoudt, omdat je het al kent. USB is één brok, ook al heeft het drie letters. Je werkgeheugen houdt ongeveer vier brokken tegelijk vast."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je ontdekt wat een gebruiker kan onthouden en hoe een scherm daarbij helpt."
+        },
+        {
+          "kind": "added",
+          "text": "Brokken. Een brok is een stukje dat je als één geheel onthoudt, omdat je het al kent. USB is één brok, ook al heeft het drie letters. Ook een rij met een vaste volgorde die je kent, is één brok. Je werkgeheugen houdt ongeveer vier brokken tegelijk vast."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. Ga uit van iemand die bekende woorden en afkortingen kent. Voorbeeld: USBTV heeft 5 losse tekens en 2 brokken (USB en TV)."
+        },
+        {
+          "kind": "added",
+          "text": "Vul de tabel in. Ga uit van iemand die bekende woorden en afkortingen kent. Tel bij losse tekens elke letter en elk cijfer apart. Voorbeeld: USBTV heeft 5 losse tekens en 2 brokken (USB en TV)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel brokken moet je onthouden als je elk cijfer los onthoudt? En als je er twee groepen van drie van maakt?"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Je onthoudt de code als twee groepen. Je moet ook onthouden bij welke winkel je koopt en voor welk bedrag. Dan verschijnt er een melding. Wat gebeurt er volgens het model in je werkgeheugen?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op hoeveel brokken je moet onthouden."
+        },
+        {
+          "kind": "added",
+          "text": "Elk cijfer los: ............ brokken"
+        },
+        {
+          "kind": "added",
+          "text": "Twee groepen van drie: ............ brokken"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Je onthoudt de code als twee groepen. Je moet ook onthouden bij welke winkel je koopt en voor welk bedrag. Dan verschijnt er een melding. Wat gebeurt er in je werkgeheugen?"
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies een regel uit de tabel die je taak nooit mag storen. Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Kies iets uit de tabel dat jou nooit mag storen bij het invullen. Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Miller (1956) vond dat mensen ongeveer zeven brokken onthouden. Cowan (2001) vond er ongeveer vier. Bij Miller mochten de deelnemers de brokken in hun hoofd herhalen. Bij Cowan werd dat zo veel mogelijk voorkomen."
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Leg uit waarom Miller op meer brokken uitkwam dan Cowan."
+        },
+        {
+          "kind": "added",
+          "text": "Miller (1956) schreef dat mensen ongeveer zeven dingen kunnen nazeggen. Cowan (2001) kwam op ongeveer vier brokken. Hij keek naar proeven waarin mensen niet konden herhalen of groeperen."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit waarom Miller op een groter getal uitkwam dan Cowan."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Welk getal neemt een ontwerper het veiligst als bovengrens?"
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Van welk getal kan een ontwerper het veiligst uitgaan? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een rij die voor jou vier brokken is en voor je klasgenoot veel meer? Maak er een. Wat betekent dat voor een ontwerper?"
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Zoek per rij naar stukjes die je al kent of die een regel volgen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Kijk naar het voorbeeld USBTV. Zet op dezelfde manier streepjes tussen de stukjes."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Vraag je bij elk ontwerp af: staat het antwoord ergens op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Teken vier vakjes. Zet in elk vakje één ding dat je moet onthouden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: kijk wat jij moet onthouden tussen scherm 1 en 2. Moet dat echt in jouw hoofd?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Stel je voor dat je aan het typen bent. Waar zou je van opkijken?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Lees de laatste zin van het verhaaltje. Kon dat bij Miller wel?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: reken uit wat er met zes opties gebeurt bij elk van de twee getallen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kies voor de tweede rij stukjes die jullie allebei kennen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij d: waarom is USB voor jou één brok? Voor wie zou dat niet zo zijn?"
+        }
+      ],
+      "path": "/les/O1.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        }
+      ],
+      "path": "/les/O1.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        }
+      ],
+      "path": "/les/O1.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
