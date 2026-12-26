@@ -21,9 +21,9 @@ Bedien de interactieve slides in het venster dat de klas ziet.
 clicks: 1
 ---
 
-# Hoeveel stappen kosten zoeken en namen[500]?
+# Een naam zoeken of namen[500] opvragen: hoeveel stappen?
 
-Een rij met 10 000 namen, in het ergste geval.
+Een rij van 10 000 namen. Tel het ergste geval.
 
 <Keuze :opties="['1 en 10&nbsp;000', '10&nbsp;000 en 1', '10&nbsp;000 en 500', '5000 en 1']" :goed="1" />
 
@@ -53,6 +53,7 @@ Rij 2: opvragen op index. Rij 1: de vakjes liggen naast elkaar. Keten: van de ko
 Rij 3: toevoegen als de plek niet uitmaakt. Rij: append, 1. Keten: voorin, een nieuwe knoop en de kop aanpassen, 2. Boom: 14 knopen bekijken en 1 maken, 15. Deze bewerking beslist bijna nooit de keuze.
 Rij 4: voorin invoegen. Rij: 10 000 opschuiven en 1 neerzetten, 10 001. Keten: 2. Boom: kan niet, een boom heeft geen voorkant.
 "Kan niet" is geen groot getal: de structuur heeft de bewerking niet en valt dan af. We tellen stappen, geen seconden, en doen alsof er steeds 10 000 elementen zijn.
+Vraagt iemand naar binair zoeken? "Dat kan alleen in een gesorteerde rij, en die op volgorde houden kost bij elke nieuwe naam veel opschuiven. In een keten kan het nooit: je kunt niet naar het midden springen."
 Tupel en record staan niet in de tabel. Ze bewaren een vast, klein aantal gegevens: één gegeven opvragen is 1 stap, toevoegen kan niet. Slide 9 laat zien wanneer je ze kiest.
 -->
 
@@ -238,6 +239,7 @@ UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: efficiëntie is niet het enige. 
 Links een rij met twee gegevens, rechts een record met veldnamen. Beide kosten 1 stap: dat merkt niemand. Dan beslist de elegantie. Wat is `leerling[1]`? Je moet het onthouden. Rechts staat het er: `cijfer`. Verandert iemand de volgorde in de rij, dan wijst `[1]` ineens naar iets anders.
 Een tupel is zoals de rij links, maar je kunt hem niet veranderen: `leerling[1] = 10` geeft een foutmelding. Dat is elegant voor een gegeven dat vast moet blijven, zoals een punt (3, 4) of een datum.
 Bij 10 000 gegevens in een rij of keten telt efficiëntie wel: dan is een zoekboom 700 keer zo snel bij zoeken. Dus: weinig gegevens, kies de elegantste. Veel gegevens, tel.
+Kort is niet hetzelfde als snel: binair zoeken heeft meer regels dan lineair zoeken en is bij veel gegevens toch sneller.
 De regel in één zin: eerst de vorm, dan het totaal aantal stappen tellen, en kies bij een kleine n voor de eenvoudigste.
 -->
 
@@ -267,8 +269,8 @@ clicks: 3
 
 <div style="display: grid; grid-template-columns: 150px 1fr 1fr; gap: 14px 22px; align-items: baseline; font-size: 24px; margin-top: 12px">
 <strong>Ik doe</strong>
-<span>Webwinkel: 20&nbsp;000 keer per dag zoeken op productnummer, in 10&nbsp;000 producten</span>
-<span v-click="1"><strong>Zoekboom</strong>: zoeken kost 14 stappen</span>
+<span>Webwinkel: 20&nbsp;000 keer per dag zoeken op productnaam, in 10&nbsp;000 producten; er komen steeds producten bij</span>
+<span v-click="1"><strong>Zoekboom in balans</strong>: zoeken kost 14 stappen</span>
 <strong>Wij doen</strong>
 <span>Eén leerling met naam, klas en cijfer</span>
 <span v-click="2"><strong>Record</strong>: één ding, elk gegeven met een naam</span>
@@ -279,7 +281,8 @@ clicks: 3
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:35). Werkblad opdracht 1a. Elk geval: de vorm, dan de bewerking die het vaakst voorkomt, dan de structuur.
-Ik doe, hardop: "Webwinkel. Wat is de vorm? Veel producten, elk met een nummer. Wat doe ik het vaakst? Zoeken op nummer, 20 000 keer. Zoekboom in balans: 14 stappen per keer. Dat is 280 000 stappen in totaal; met een rij zouden het er 200 miljoen zijn." Dan klik 1.
+Ik doe, hardop: "Webwinkel. Wat is de vorm? Veel producten, elk met een naam. Wat doe ik het vaakst? Zoeken op naam, 20 000 keer. Zoekboom in balans: 14 stappen per keer. Dat is 280 000 stappen in totaal; met een rij zouden het er 200 miljoen zijn." Dan klik 1.
+Wie klaar is, rekent tijdens "wij doen" uit: vanaf hoeveel keer opvragen wint op slide 11 de rij? Bij 1000 keer zijn ze gelijk (10 002 000 stappen), vanaf 1001 wint de rij.
 Wij doen: de klas zegt voor, ik schrijf. Eerst de vorm (één ding met een paar gegevens die elk een naam hebben), dan de bewerking (een gegeven opvragen, 1 stap). Dan klik 2. Vraag: wat is het verschil met een tupel? Een tupel heeft geen namen, alleen plekken.
 Jij doet: CONTROLE 4. Op het wisbordje: structuur en één woord waarom. Daarna klik 3.
 Wie Boom kiest bij het toernooi, kiest de snelste ondanks de kleine n: terug naar slide 13. Wie Keten kiest, kiest op iets wat hier niet gebeurt (voorin invoegen); je loopt maar één keer door de rij en je voegt niets toe, een rij is dan genoeg.
@@ -316,7 +319,7 @@ Huiswerk: 2c en opdracht 4 voor iedereen (4f op de computer); vwo ook 5c tot en 
 
 # Laat zien wat je meeneemt
 
-1. 5000 keer voorin invoegen, 5 keer opvragen op index: rij of keten?
+1. Bij 10 000 elementen: 5000 keer voorin invoegen, 5 keer opvragen op index. Rij of keten? Gebruik de kostentabel
 2. Een adres: straat, huisnummer, plaats. Welke structuur?
 3. Tien namen, één keer doorlopen: waarom hoef je niet te tellen?
 4. Wat snap je nog niet?

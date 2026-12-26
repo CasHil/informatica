@@ -70,6 +70,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 4 minuten, wa
 - "Kan niet" is geen traag antwoord maar geen antwoord: een boom heeft geen index en geen voorkant, dus hij valt af.
 - 10 001 en 2 zijn de 1001 en 2 van B2.1. Wie 10 000 schrijft, vergeet het neerzetten; reken dat goed.
 - De 14 en 15 gelden voor een zoekboom in balans; een scheve boom is een keten.
+- Vraagt iemand naar binair zoeken? "Dat kan alleen in een gesorteerde rij, en die op volgorde houden kost bij elke nieuwe naam veel opschuiven. In een keten kan het nooit: je kunt niet naar het midden springen."
 
 ## Uitleg in kleine stappen
 
@@ -126,7 +127,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 6 minuten: werkblad opdracht 1a.** Bij elk geval: de vorm, de bewerking die het vaakst voorkomt, de structuur.
 
-- Ik doe (webwinkel): "Veel producten, elk met een nummer. Het vaakst: zoeken op nummer, 20 000 keer. Zoekboom: 14 stappen per keer, samen 280 000. Met een rij 200 miljoen."
+- Ik doe (webwinkel): "Veel producten, elk met een naam. Het vaakst: zoeken op naam, 20 000 keer. Zoekboom: 14 stappen per keer, samen 280 000. Met een rij 200 miljoen."
 - Wij doen (één leerling met naam, klas en cijfer): de klas zegt voor, jij schrijft. Record. Vraag: "Wat is het verschil met een tupel?" Een tupel heeft plekken, geen namen.
 - Jij doet (toernooi): alleen, op het wisbordje (moment 4).
 

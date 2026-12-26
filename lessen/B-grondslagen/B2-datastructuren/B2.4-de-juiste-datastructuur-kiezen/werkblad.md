@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je kiest hoe je gegevens bewaart, en rekent uit welke keuze het minste werk kost.
 
-> **De kostentabel.** Dit zijn de stappen bij **n = 10 000** elementen, geteld zoals bij rij en keten en bij bomen. De keten is de gekoppelde lijst uit de les over rij en keten, met alleen een kop. De boom is een zoekboom in balans met 14 niveaus. "Kan niet" betekent: de structuur heeft die bewerking niet.
+> **De kostentabel.** Dit zijn de stappen bij **n = 10 000** elementen, geteld zoals bij rij en keten en bij bomen. De keten is de gekoppelde lijst uit de les over rij en keten, met alleen een kop. De boom is een zoekboom in balans met 14 niveaus. De elementen in de rij en de keten staan niet op volgorde. "Kan niet" betekent: de structuur heeft die bewerking niet.
 
 | Bewerking | Rij | Keten | Boom |
 | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ Tupels en records staan niet in de tabel. Ze bewaren één ding met een vast aan
 
 | Geval | Vorm | Vaakste bewerking | Structuur |
 | --- | --- | --- | --- |
-| Webwinkel: 20 000 keer per dag zoeken op productnummer, in 10 000 producten | veel producten met een nummer | zoeken op waarde | Zoekboom |
+| Webwinkel: 20 000 keer per dag zoeken op productnaam, in 10 000 producten; er komen steeds producten bij | veel producten met een naam | zoeken op waarde | Zoekboom in balans |
 | Eén leerling met naam, klas en cijfer | | | |
 | Toernooi met 8 teams in vaste volgorde, één keer doorlopen | | | |
 
@@ -64,7 +64,7 @@ Vul bij elke situatie de vorm in en kies een structuur: tupel, record, rij, kete
 | c. Eén leerling met naam, klas en cijfer | | | |
 | d. De top 10 van een hitlijst | | | |
 | e. Een logboek van 10 000 regels waar steeds de nieuwste regel voorin komt | | | |
-| f. Een telefoonboek van 10 000 namen waarin je vaak een nummer zoekt | | | |
+| f. Een telefoonboek van 10 000 namen waarin je vaak een nummer zoekt en waar steeds namen bij komen | | | |
 
 ## Opdracht 4: kies de elegantste manier
 
@@ -96,6 +96,20 @@ Rij: ................ Tupel: ................ Record: ................
 1. de top 3 van je favoriete nummers, in volgorde;
 2. de plek (4, 7) op een raster van een spel;
 3. de mappen Documenten met daarin School en Foto's, en in School de mappen Informatica en Wiskunde.
+
+   Een map is een record met een naam en een rij mappen. Vul de map School aan:
+
+   ```python
+   documenten = {
+       "naam": "Documenten",
+       "mappen": [
+           {"naam": "Foto's", "mappen": []},
+           {"naam": "School", "mappen": []},
+       ],
+   }
+   ```
+
+   Extra: schrijf de regel die `"Wiskunde"` uit `documenten` haalt en print.
 
 Zeg bij elk waarom je die structuur koos.
 
