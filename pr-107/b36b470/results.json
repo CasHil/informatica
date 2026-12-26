@@ -1,0 +1,1385 @@
+{
+  "version": 3,
+  "sha": "b36b470cb940c1d20a823498b8428fffde5357a6",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-107.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of E2.2 opens with what the student learns",
+      "path": "/les/E2.2/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je maakt berichten onleesbaar voor anderen en ontdekt wat het slotje in je browser doet.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je maakt berichten onleesbaar voor anderen en ontdekt wat het slotje in je browser doet.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geheim bericht"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Kun jij een geheim briefje kraken?"
+        }
+      ],
+      "path": "/dia/E2.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geheim bericht"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Kun jij een geheim briefje kraken?"
+        }
+      ],
+      "path": "/dia/E2.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geheim bericht"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Kun jij een geheim briefje kraken?"
+        }
+      ],
+      "path": "/dia/E2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geheim bericht"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Kun jij een geheim briefje kraken?"
+        }
+      ],
+      "path": "/dia/E2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een gelekte database"
+        },
+        {
+          "kind": "removed",
+          "text": "Wachtwoorden, hashes en meer"
+        },
+        {
+          "kind": "added",
+          "text": "Wachtwoorden veilig opslaan en andere beveiliging"
+        },
+        {
+          "kind": "added",
+          "text": "Wat kan een dief met een gelekte database?"
+        }
+      ],
+      "path": "/dia/E2.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een gelekte database"
+        },
+        {
+          "kind": "removed",
+          "text": "Wachtwoorden, hashes en meer"
+        },
+        {
+          "kind": "added",
+          "text": "Wachtwoorden veilig opslaan en andere beveiliging"
+        },
+        {
+          "kind": "added",
+          "text": "Wat kan een dief met een gelekte database?"
+        }
+      ],
+      "path": "/dia/E2.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een gelekte database"
+        },
+        {
+          "kind": "removed",
+          "text": "Wachtwoorden, hashes en meer"
+        },
+        {
+          "kind": "added",
+          "text": "Wachtwoorden veilig opslaan en andere beveiliging"
+        },
+        {
+          "kind": "added",
+          "text": "Wat kan een dief met een gelekte database?"
+        }
+      ],
+      "path": "/dia/E2.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een gelekte database"
+        },
+        {
+          "kind": "removed",
+          "text": "Wachtwoorden, hashes en meer"
+        },
+        {
+          "kind": "added",
+          "text": "Wachtwoorden veilig opslaan en andere beveiliging"
+        },
+        {
+          "kind": "added",
+          "text": "Wat kan een dief met een gelekte database?"
+        }
+      ],
+      "path": "/dia/E2.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "Versleuteling: berichten geheimhouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wachtwoorden, hashes en andere technische maatregelen"
+        },
+        {
+          "kind": "added",
+          "text": "Wachtwoorden veilig opslaan en andere beveiliging"
+        }
+      ],
+      "path": "/domein/e/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "Versleuteling: berichten geheimhouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wachtwoorden, hashes en andere technische maatregelen"
+        },
+        {
+          "kind": "added",
+          "text": "Wachtwoorden veilig opslaan en andere beveiliging"
+        }
+      ],
+      "path": "/domein/e/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E2.2 Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "E2.2 Versleuteling: berichten geheimhouden"
+        }
+      ],
+      "path": "/les/E2.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E2.2 Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "E2.2 Versleuteling: berichten geheimhouden"
+        }
+      ],
+      "path": "/les/E2.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E2.2 Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "E2.2 Versleuteling: berichten geheimhouden"
+        }
+      ],
+      "path": "/les/E2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E2.2 Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "E2.2 Versleuteling: berichten geheimhouden"
+        }
+      ],
+      "path": "/les/E2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E2.2 Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "E2.2 Versleuteling: berichten geheimhouden"
+        }
+      ],
+      "path": "/les/E2.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E2.2 Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "E2.2 Versleuteling: berichten geheimhouden"
+        }
+      ],
+      "path": "/les/E2.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E2.2 Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "E2.2 Versleuteling: berichten geheimhouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden E2.2: Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden E2.2: Versleuteling: berichten geheimhouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "de site gebruikt HTTPS onleesbare tekens; hij ziet wel dat je met een server praat, maar niet wat erin staat"
+        },
+        {
+          "kind": "added",
+          "text": "de site gebruikt HTTPS onleesbare tekens; hij ziet met welke server je praat, niet wat je stuurt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) Het slotje zegt dat niemand onderweg meeleest. Het zegt niet dat de winkel eerlijk is of goed op je gegevens past."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Nee. Elke reeks verschuivingen levert een andere tekst op, ook elk ander woord of elke andere zin van dezelfde lengte. Je kunt niet zien welke de echte is. Het lastige: de reeks is net zo lang als het bericht, je mag hem maar één keer gebruiken en je moet hem eerst veilig bij de ander krijgen. Dat is het sleutelprobleem weer. In het Engels heet dit de one-time pad."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2, doel 3) Onleesbare tekens en dat je met een server praat; de eigenschap is vertrouwelijkheid, de laag is de logische laag (waar de pakketjes reizen). Veelgemaakt: \"je wachtwoord\" of \"de pagina\" (dat is HTTP, niet HTTPS), of \"toepassingslaag\" omdat het versleutelen daar gebeurt."
+        },
+        {
+          "kind": "added",
+          "text": "(T2, doel 3) Onleesbare tekens, en met welke server je praat, niet wat je stuurt. Hij zit in de logische laag (waar de pakketjes reizen); beschermd is de vertrouwelijkheid. Veelgemaakt: \"je wachtwoord\" of \"de pagina\" (dat is HTTP, niet HTTPS), of \"toepassingslaag\" omdat het versleutelen daar gebeurt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 16 D, dat je met een server praat"
+        },
+        {
+          "kind": "added",
+          "text": "5 16 D, met welke server je praat, niet wat je stuurt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.3 Wachtwoorden, hashes en andere technische maatregelen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.3 Wachtwoorden veilig opslaan en andere beveiliging"
+        }
+      ],
+      "path": "/les/E2.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E2.2 Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "E2.2 Versleuteling: berichten geheimhouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden E2.2: Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden E2.2: Versleuteling: berichten geheimhouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "de site gebruikt HTTPS onleesbare tekens; hij ziet wel dat je met een server praat, maar niet wat erin staat"
+        },
+        {
+          "kind": "added",
+          "text": "de site gebruikt HTTPS onleesbare tekens; hij ziet met welke server je praat, niet wat je stuurt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) Het slotje zegt dat niemand onderweg meeleest. Het zegt niet dat de winkel eerlijk is of goed op je gegevens past."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Nee. Elke reeks verschuivingen levert een andere tekst op, ook elk ander woord of elke andere zin van dezelfde lengte. Je kunt niet zien welke de echte is. Het lastige: de reeks is net zo lang als het bericht, je mag hem maar één keer gebruiken en je moet hem eerst veilig bij de ander krijgen. Dat is het sleutelprobleem weer. In het Engels heet dit de one-time pad."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2, doel 3) Onleesbare tekens en dat je met een server praat; de eigenschap is vertrouwelijkheid, de laag is de logische laag (waar de pakketjes reizen). Veelgemaakt: \"je wachtwoord\" of \"de pagina\" (dat is HTTP, niet HTTPS), of \"toepassingslaag\" omdat het versleutelen daar gebeurt."
+        },
+        {
+          "kind": "added",
+          "text": "(T2, doel 3) Onleesbare tekens, en met welke server je praat, niet wat je stuurt. Hij zit in de logische laag (waar de pakketjes reizen); beschermd is de vertrouwelijkheid. Veelgemaakt: \"je wachtwoord\" of \"de pagina\" (dat is HTTP, niet HTTPS), of \"toepassingslaag\" omdat het versleutelen daar gebeurt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 16 D, dat je met een server praat"
+        },
+        {
+          "kind": "added",
+          "text": "5 16 D, met welke server je praat, niet wat je stuurt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.3 Wachtwoorden, hashes en andere technische maatregelen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.3 Wachtwoorden veilig opslaan en andere beveiliging"
+        }
+      ],
+      "path": "/les/E2.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E2.2 Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "E2.2 Versleuteling: berichten geheimhouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.1 Wat kan er misgaan? Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.1 Digitale bedreigingen: wat kan er misgaan?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.3 Wachtwoorden, hashes en andere technische maatregelen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.3 Wachtwoorden veilig opslaan en andere beveiliging"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine voor vwo."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's, en het werkblad: één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Vwo ook een rekenmachine."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 153 min Vraag bij klik 0: \"Wat ziet de meeluisteraar bij gewoon HTTP?\" (alles, ook het wachtwoord). Zeg per klik:"
+        },
+        {
+          "kind": "removed",
+          "text": "\"De server geeft zijn open slot.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"De browser bedenkt een sessiesleutel, doet die in een kistje met het slot en stuurt het.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"De server opent het kistje. Nu hebben ze allebei dezelfde sleutel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Vanaf nu gaat alles versleuteld. Een sessiesleutel is veel sneller dan het slot.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Zeg dat het slotje in de adresbalk HTTPS betekent. Laat een leerling uitleggen waarom na klik 4 niets leesbaar is."
+        },
+        {
+          "kind": "removed",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 125 min Vraag eerst: \"Hoe kan Noor Sam iets sturen dat alleen Sam open kan maken, zonder dat ze iets geheims afspreken?\" Laat 30 seconden denken. Klik dan per denkstap:"
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Sam heeft een slot en een sleutel. De sleutel blijft bij hem, altijd.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Sam stuurt het open slot naar Noor. De meeluisteraar ziet het ook. Wat kan hij ermee? Niets: een open slot kan alleen dicht.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Noor doet haar bericht in een kistje en klikt het slot dicht. Nu kan zelfs Noor het niet meer openmaken.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Het kistje reist. De meeluisteraar ziet het, maar hij heeft Sams sleutel niet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Sam gebruikt zijn sleutel. Alleen Sam kan het openmaken.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 153 min Vraag vóór je de slide opent: \"Wat ziet de meeluisteraar bij gewoon HTTP?\" (alles, ook het wachtwoord). De zinnen per klik staan in de notities. Laat een leerling uitleggen waarom na klik 4 niets leesbaar is."
+        },
+        {
+          "kind": "added",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 125 min Vraag eerst: \"Hoe kan Noor Sam iets sturen dat alleen Sam open kan maken, zonder dat ze iets geheims afspreken?\" Laat 30 seconden denken. Klik dan per denkstap; de zinnen staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 16 Open wifi, HTTPS: wat ziet de meeluisteraar? D (alleen dat je met een server praat) 3 Slide 15, klik 0 naast klik 4"
+        },
+        {
+          "kind": "added",
+          "text": "5 16 Open wifi, HTTPS: wat ziet de meeluisteraar? D (met welke server je praat) 3 Slide 15, klik 0 naast klik 4"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, A of C: denkt dat de inhoud nog te zien is. B: de naam van de pagina hangt af van de uitvoering; houd het bij \"dat je met een server praat\"."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 5, A of C: denkt dat de inhoud nog te zien is. B: de pagina die je opent, is versleuteld. Met welke site je praat, ziet hij vaak wel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 HTTP en HTTPS a tot en met c in de les, d huiswerk huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "3 HTTP en HTTPS a tot en met c in de les, d en e huiswerk huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 Hoeveel sleutels? extra extra"
+        },
+        {
+          "kind": "removed",
+          "text": "Wie bij moment 5 of 6 fout had, maakt eerst met jou opdracht 2a. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 2 en 4) of \"Hoe controleer je dat?\" (opdracht 3). Huiswerk kost havo ongeveer 18 minuten en vwo ongeveer 30 minuten; opdracht 5 vraagt een computer."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 19, vwo, 2 minuten. Noor en Sam spreken openlijk een getal af terwijl iemand meeluistert (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14, want (5^7)^3 = (5^3)^7. (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14, want (5^7)^3 = (5^3)^7. Zeg: \"Bij echte getallen heeft p meer dan 600 cijfers. Dan kun je het geheim niet meer vinden door te proberen.\" Bij p = 23 kan dat wel: opdracht 4c."
+        },
+        {
+          "kind": "added",
+          "text": "6 Hoeveel sleutels, en een code die niet te kraken is extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Moment 5 fout: samen opdracht 3a. Moment 6 fout: samen de rest van opdracht 1c. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 2 en 4) of \"Hoe controleer je dat?\" (opdracht 3). Huiswerk kost havo ongeveer 20 minuten en vwo ongeveer 32 minuten; opdracht 5 vraagt een computer."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 19, vwo, 2 minuten. Noor en Sam spreken openlijk een getal af terwijl iemand meeluistert (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14. Waarom dat zo is, zoeken ze zelf uit in 4b. Zeg: \"Bij echte getallen heeft p meer dan 600 cijfers. Dan kun je het geheim niet meer vinden door te proberen.\" Bij p = 23 kan dat wel: opdracht 4c."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat ziet een meeluisteraar op open wifi bij HTTPS? Welke eigenschap en welke laag? (doel 3)"
+        },
+        {
+          "kind": "added",
+          "text": "Wat ziet een meeluisteraar op open wifi bij HTTPS? In welke laag zit hij, en welke eigenschap is beschermd? (doel 3)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "HTTPS beschermt je tegen een slechte site Opmerking bij de afsluiting Zeg bij slide 15 dat HTTPS over de verbinding gaat De verbinding is vertrouwelijk, de site niet vanzelf goed von Zezschwitz e.a. (2022), samenvatting en §IV.A"
+        },
+        {
+          "kind": "added",
+          "text": "HTTPS beschermt je tegen een slechte site Moment 5b: \"ja\" Zeg bij slide 15 dat HTTPS over de verbinding gaat De verbinding is vertrouwelijk, de site niet vanzelf goed von Zezschwitz e.a. (2022), samenvatting en §IV.A"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.3 Wachtwoorden, hashes en andere technische maatregelen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.3 Wachtwoorden veilig opslaan en andere beveiliging"
+        }
+      ],
+      "path": "/les/E2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E2.2 Versleuteling"
+        },
+        {
+          "kind": "added",
+          "text": "E2.2 Versleuteling: berichten geheimhouden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.1 Wat kan er misgaan? Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.1 Digitale bedreigingen: wat kan er misgaan?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.3 Wachtwoorden, hashes en andere technische maatregelen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.3 Wachtwoorden veilig opslaan en andere beveiliging"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine voor vwo."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's, en het werkblad: één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Vwo ook een rekenmachine."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 153 min Vraag bij klik 0: \"Wat ziet de meeluisteraar bij gewoon HTTP?\" (alles, ook het wachtwoord). Zeg per klik:"
+        },
+        {
+          "kind": "removed",
+          "text": "\"De server geeft zijn open slot.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"De browser bedenkt een sessiesleutel, doet die in een kistje met het slot en stuurt het.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"De server opent het kistje. Nu hebben ze allebei dezelfde sleutel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Vanaf nu gaat alles versleuteld. Een sessiesleutel is veel sneller dan het slot.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Zeg dat het slotje in de adresbalk HTTPS betekent. Laat een leerling uitleggen waarom na klik 4 niets leesbaar is."
+        },
+        {
+          "kind": "removed",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 125 min Vraag eerst: \"Hoe kan Noor Sam iets sturen dat alleen Sam open kan maken, zonder dat ze iets geheims afspreken?\" Laat 30 seconden denken. Klik dan per denkstap:"
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Sam heeft een slot en een sleutel. De sleutel blijft bij hem, altijd.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Sam stuurt het open slot naar Noor. De meeluisteraar ziet het ook. Wat kan hij ermee? Niets: een open slot kan alleen dicht.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Noor doet haar bericht in een kistje en klikt het slot dicht. Nu kan zelfs Noor het niet meer openmaken.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Het kistje reist. De meeluisteraar ziet het, maar hij heeft Sams sleutel niet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Sam gebruikt zijn sleutel. Alleen Sam kan het openmaken.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 153 min Vraag vóór je de slide opent: \"Wat ziet de meeluisteraar bij gewoon HTTP?\" (alles, ook het wachtwoord). De zinnen per klik staan in de notities. Laat een leerling uitleggen waarom na klik 4 niets leesbaar is."
+        },
+        {
+          "kind": "added",
+          "text": "Voordoen (hardop denken)"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 125 min Vraag eerst: \"Hoe kan Noor Sam iets sturen dat alleen Sam open kan maken, zonder dat ze iets geheims afspreken?\" Laat 30 seconden denken. Klik dan per denkstap; de zinnen staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 16 Open wifi, HTTPS: wat ziet de meeluisteraar? D (alleen dat je met een server praat) 3 Slide 15, klik 0 naast klik 4"
+        },
+        {
+          "kind": "added",
+          "text": "5 16 Open wifi, HTTPS: wat ziet de meeluisteraar? D (met welke server je praat) 3 Slide 15, klik 0 naast klik 4"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, A of C: denkt dat de inhoud nog te zien is. B: de naam van de pagina hangt af van de uitvoering; houd het bij \"dat je met een server praat\"."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 5, A of C: denkt dat de inhoud nog te zien is. B: de pagina die je opent, is versleuteld. Met welke site je praat, ziet hij vaak wel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 HTTP en HTTPS a tot en met c in de les, d huiswerk huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "3 HTTP en HTTPS a tot en met c in de les, d en e huiswerk huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 Hoeveel sleutels? extra extra"
+        },
+        {
+          "kind": "removed",
+          "text": "Wie bij moment 5 of 6 fout had, maakt eerst met jou opdracht 2a. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 2 en 4) of \"Hoe controleer je dat?\" (opdracht 3). Huiswerk kost havo ongeveer 18 minuten en vwo ongeveer 30 minuten; opdracht 5 vraagt een computer."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 19, vwo, 2 minuten. Noor en Sam spreken openlijk een getal af terwijl iemand meeluistert (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14, want (5^7)^3 = (5^3)^7. (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14, want (5^7)^3 = (5^3)^7. Zeg: \"Bij echte getallen heeft p meer dan 600 cijfers. Dan kun je het geheim niet meer vinden door te proberen.\" Bij p = 23 kan dat wel: opdracht 4c."
+        },
+        {
+          "kind": "added",
+          "text": "6 Hoeveel sleutels, en een code die niet te kraken is extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Moment 5 fout: samen opdracht 3a. Moment 6 fout: samen de rest van opdracht 1c. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 2 en 4) of \"Hoe controleer je dat?\" (opdracht 3). Huiswerk kost havo ongeveer 20 minuten en vwo ongeveer 32 minuten; opdracht 5 vraagt een computer."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 19, vwo, 2 minuten. Noor en Sam spreken openlijk een getal af terwijl iemand meeluistert (Diffie-Hellman, met p = 23). Klik 4: ze komen allebei op 14. Waarom dat zo is, zoeken ze zelf uit in 4b. Zeg: \"Bij echte getallen heeft p meer dan 600 cijfers. Dan kun je het geheim niet meer vinden door te proberen.\" Bij p = 23 kan dat wel: opdracht 4c."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat ziet een meeluisteraar op open wifi bij HTTPS? Welke eigenschap en welke laag? (doel 3)"
+        },
+        {
+          "kind": "added",
+          "text": "Wat ziet een meeluisteraar op open wifi bij HTTPS? In welke laag zit hij, en welke eigenschap is beschermd? (doel 3)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "HTTPS beschermt je tegen een slechte site Opmerking bij de afsluiting Zeg bij slide 15 dat HTTPS over de verbinding gaat De verbinding is vertrouwelijk, de site niet vanzelf goed von Zezschwitz e.a. (2022), samenvatting en §IV.A"
+        },
+        {
+          "kind": "added",
+          "text": "HTTPS beschermt je tegen een slechte site Moment 5b: \"ja\" Zeg bij slide 15 dat HTTPS over de verbinding gaat De verbinding is vertrouwelijk, de site niet vanzelf goed von Zezschwitz e.a. (2022), samenvatting en §IV.A"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.3 Wachtwoorden, hashes en andere technische maatregelen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.3 Wachtwoorden veilig opslaan en andere beveiliging"
+        }
+      ],
+      "path": "/les/E2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
