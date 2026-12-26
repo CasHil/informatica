@@ -3,7 +3,7 @@ theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
 title: "M2.7 Soepel regelen: een kamer op precies 20 graden"
-info: Informatica vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
+info: Informatica vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---
 
