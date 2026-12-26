@@ -1,0 +1,1309 @@
+{
+  "version": 3,
+  "sha": "7c5eadd8a16708e1b0be1d5a19a7b5b86b55e0af",
+  "baseSha": "9fa736a215cf0d572f989977f134d4da88b7f9cf",
+  "preview": "https://pr-229.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of UX1.1 opens with what the student learns",
+      "path": "/les/UX1.1/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je zegt wat een app met je doet en kiest zelf wat daarbij past.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je zegt wat een app met je doet en kiest zelf wat daarbij past.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "User experience"
+        },
+        {
+          "kind": "added",
+          "text": "Twee apps doen hetzelfde. Welke kies jij?"
+        }
+      ],
+      "path": "/dia/UX1.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "User experience"
+        },
+        {
+          "kind": "added",
+          "text": "Twee apps doen hetzelfde. Welke kies jij?"
+        }
+      ],
+      "path": "/dia/UX1.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "User experience"
+        },
+        {
+          "kind": "added",
+          "text": "Twee apps doen hetzelfde. Welke kies jij?"
+        }
+      ],
+      "path": "/dia/UX1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "User experience"
+        },
+        {
+          "kind": "added",
+          "text": "Twee apps doen hetzelfde. Welke kies jij?"
+        }
+      ],
+      "path": "/dia/UX1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Denken, doen en voelen"
+        },
+        {
+          "kind": "removed",
+          "text": "Drie soorten effect"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doet een melding met jou?"
+        },
+        {
+          "kind": "added",
+          "text": "Effecten van een app"
+        }
+      ],
+      "path": "/dia/UX1.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Denken, doen en voelen"
+        },
+        {
+          "kind": "removed",
+          "text": "Drie soorten effect"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doet een melding met jou?"
+        },
+        {
+          "kind": "added",
+          "text": "Effecten van een app"
+        }
+      ],
+      "path": "/dia/UX1.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Denken, doen en voelen"
+        },
+        {
+          "kind": "removed",
+          "text": "Drie soorten effect"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doet een melding met jou?"
+        },
+        {
+          "kind": "added",
+          "text": "Effecten van een app"
+        }
+      ],
+      "path": "/dia/UX1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Denken, doen en voelen"
+        },
+        {
+          "kind": "removed",
+          "text": "Drie soorten effect"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doet een melding met jou?"
+        },
+        {
+          "kind": "added",
+          "text": "Effecten van een app"
+        }
+      ],
+      "path": "/dia/UX1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "User experience: wat voel je bij een app?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Denken, doen en voelen: drie soorten effect"
+        },
+        {
+          "kind": "added",
+          "text": "Drie effecten van een app: denken, doen en voelen"
+        }
+      ],
+      "path": "/domein/ux/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "User experience: wat voel je bij een app?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Denken, doen en voelen: drie soorten effect"
+        },
+        {
+          "kind": "added",
+          "text": "Drie effecten van een app: denken, doen en voelen"
+        }
+      ],
+      "path": "/domein/ux/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX1.1 Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.1 User experience: wat voel je bij een app?"
+        }
+      ],
+      "path": "/les/O1.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX1.1 Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.1 User experience: wat voel je bij een app?"
+        }
+      ],
+      "path": "/les/O1.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX1.1 Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.1 User experience: wat voel je bij een app?"
+        }
+      ],
+      "path": "/les/O1.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX1.1 Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.1 User experience: wat voel je bij een app?"
+        }
+      ],
+      "path": "/les/O1.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX1.1 Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.1 User experience: wat voel je bij een app?"
+        }
+      ],
+      "path": "/les/O1.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX1.1 Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.1 User experience: wat voel je bij een app?"
+        }
+      ],
+      "path": "/les/O1.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX1.1 Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.1 User experience: wat voel je bij een app?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Twee apps om een fiets te huren. Ze werken even goed, en toch heeft bijna iedereen een voorkeur. Waar ligt dat aan? De leerlingen leggen de schermen naast elkaar en vinden kleine verschillen in woorden, kleur en plaatjes. Zo ontdekken ze dat elke keuze van een ontwerper iets met je doet, en voorspellen ze welk gevoel hun eigen ontwerpkeuze zal geven."
+        },
+        {
+          "kind": "added",
+          "text": "Twee apps om een fiets te reserveren. Ze werken even goed, en toch heeft bijna iedereen een voorkeur. Waar ligt dat aan? De leerlingen leggen de schermen naast elkaar en vinden kleine verschillen in woorden, kleur en plaatjes. Zo ontdekken ze dat elke keuze van een ontwerper iets met je doet, en voorspellen ze welk gevoel hun eigen ontwerpkeuze zal geven."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden UX1.1: Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden UX1.1: User experience: wat voel je bij een app?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) de gebruiker is niet te voorspellen; een gevoel hangt af van wie het ziet en van wat hij eerder meemaakte. Je kunt het wel toetsen: vraag gebruikers erna hoe zij zich voelden."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) De gebruiker is niet te voorspellen; een gevoel hangt af van wie het ziet en van wat hij eerder meemaakte. Je kunt het wel toetsen: vraag gebruikers erna hoe zij zich voelden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Eigen antwoord, bijvoorbeeld een hard alarmgeluid dat schrik geeft."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Goed is een persoon of moment met een ander effect. Bij het alarm: een dove merkt niets, of iemand die eraan gewend is schrikt niet meer."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Nee. Je hebt niet iedereen op elk moment getest. Eén tegenvoorbeeld is genoeg om de uitspraak te weerleggen, veel voorbeelden bewijzen haar niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 B Een foutmelding hoort te zeggen wat er mis is en wat je kunt doen"
+        },
+        {
+          "kind": "added",
+          "text": "1 B Alles is weg en je kunt niet terug: \"Wat als ik iets fout doe?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX1.2 Denken, doen en voelen: drie soorten effect"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.2 Drie effecten van een app: denken, doen en voelen"
+        }
+      ],
+      "path": "/les/UX1.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX1.1 Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.1 User experience: wat voel je bij een app?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Twee apps om een fiets te huren. Ze werken even goed, en toch heeft bijna iedereen een voorkeur. Waar ligt dat aan? De leerlingen leggen de schermen naast elkaar en vinden kleine verschillen in woorden, kleur en plaatjes. Zo ontdekken ze dat elke keuze van een ontwerper iets met je doet, en voorspellen ze welk gevoel hun eigen ontwerpkeuze zal geven."
+        },
+        {
+          "kind": "added",
+          "text": "Twee apps om een fiets te reserveren. Ze werken even goed, en toch heeft bijna iedereen een voorkeur. Waar ligt dat aan? De leerlingen leggen de schermen naast elkaar en vinden kleine verschillen in woorden, kleur en plaatjes. Zo ontdekken ze dat elke keuze van een ontwerper iets met je doet, en voorspellen ze welk gevoel hun eigen ontwerpkeuze zal geven."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden UX1.1: Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden UX1.1: User experience: wat voel je bij een app?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) de gebruiker is niet te voorspellen; een gevoel hangt af van wie het ziet en van wat hij eerder meemaakte. Je kunt het wel toetsen: vraag gebruikers erna hoe zij zich voelden."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) De gebruiker is niet te voorspellen; een gevoel hangt af van wie het ziet en van wat hij eerder meemaakte. Je kunt het wel toetsen: vraag gebruikers erna hoe zij zich voelden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Eigen antwoord, bijvoorbeeld een hard alarmgeluid dat schrik geeft."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Goed is een persoon of moment met een ander effect. Bij het alarm: een dove merkt niets, of iemand die eraan gewend is schrikt niet meer."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Nee. Je hebt niet iedereen op elk moment getest. Eén tegenvoorbeeld is genoeg om de uitspraak te weerleggen, veel voorbeelden bewijzen haar niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 B Een foutmelding hoort te zeggen wat er mis is en wat je kunt doen"
+        },
+        {
+          "kind": "added",
+          "text": "1 B Alles is weg en je kunt niet terug: \"Wat als ik iets fout doe?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX1.2 Denken, doen en voelen: drie soorten effect"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.2 Drie effecten van een app: denken, doen en voelen"
+        }
+      ],
+      "path": "/les/UX1.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX1.1 Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.1 User experience: wat voel je bij een app?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Twee apps om een fiets te huren. Ze werken even goed, en toch heeft bijna iedereen een voorkeur. Waar ligt dat aan? De leerlingen leggen de schermen naast elkaar en vinden kleine verschillen in woorden, kleur en plaatjes. Zo ontdekken ze dat elke keuze van een ontwerper iets met je doet, en voorspellen ze welk gevoel hun eigen ontwerpkeuze zal geven."
+        },
+        {
+          "kind": "added",
+          "text": "Twee apps om een fiets te reserveren. Ze werken even goed, en toch heeft bijna iedereen een voorkeur. Waar ligt dat aan? De leerlingen leggen de schermen naast elkaar en vinden kleine verschillen in woorden, kleur en plaatjes. Zo ontdekken ze dat elke keuze van een ontwerper iets met je doet, en voorspellen ze welk gevoel hun eigen ontwerpkeuze zal geven."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX1.2 Denken, doen en voelen: drie soorten effect"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.2 Drie effecten van een app: denken, doen en voelen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 6, niet eerder."
+        },
+        {
+          "kind": "added",
+          "text": "Geen app bij de hand voor opdracht 5? Dan ontleedt de leerling een kaartautomaat of ander scherm."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "0:00 Voorkennis, controle 1, overzicht 2, 3 Ophaalvraag over F1.1, overzicht van het thema Schrijft een letter op het wisbordje"
+        },
+        {
+          "kind": "added",
+          "text": "0:00 Voorkennis, controle 1, overzicht 2, 3 Vraagt F1.1 op, toont het thema Schrijft een letter op het wisbordje"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Vat slide 5 in één zin samen. Kort het zelfstandig werken in tot 8 minuten: opdracht 2 en 4 vallen af, opdracht 3 blijft. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Vat slide 5 in één zin samen. Kort het zelfstandig werken in tot 8 minuten: havo doet 2 en 3, vwo alleen 3. Opdracht 3 toetst doel 3, dus die blijft. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 23 min Vraag uit F1.1: een app zegt alleen \"Fout 409\". Welke van de drie vragen van een gebruiker blijft onbeantwoord? Iedereen steekt het wisbordje tegelijk op."
+        },
+        {
+          "kind": "removed",
+          "text": "Goed is B: \"Wat als ik iets fout doe?\" Wie D kiest, ziet een ontwerpfout nog als fout van de gebruiker. Wie A of C kiest, kent de drie vragen niet meer; pak dan de kaart van F1.1 erbij."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 23 min Vraag uit F1.1, de les over de drie vragen van een gebruiker: je tikt op Wissen en alles is weg. Welke vraag hoort erbij? Iedereen steekt het wisbordje tegelijk op."
+        },
+        {
+          "kind": "added",
+          "text": "Goed is B: \"Wat als ik iets fout doe?\" Wie D kiest, ziet een ontwerpfout nog als fout van de gebruiker. Wie A of C kiest, kent de drie vragen niet meer. Schrijf ze op het bord: Wat kan ik hier doen? Wat als ik iets fout doe? Wat gebeurt er nu?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 6: klik naar het foutscherm en het klaarscherm. Laat tweetallen twee minuten verschillen zoeken (opdracht 1). Klik daarna de vier verschillen aan en vraag bij elk: \"Wat voel je hierbij?\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 6: deel het werkblad uit. Klik naar het foutscherm en het klaarscherm. Laat tweetallen twee minuten verschillen zoeken (opdracht 1). Klik daarna de vier verschillen aan en vraag bij elk: \"Wat voel je hierbij?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 134 min Pot is een spaarapp. Je klikt per denkstap en zegt elke stap in dezelfde vorm."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst wat de ontwerper koos, als feit en zonder oordeel: na elke storting komt confetti en staat er Goed bezig, Daan.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Nu het effect: wat doet dit met mij? Ik voel me even beloond. 'Leuk' of 'stom' zegt niets over wat er gebeurt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Bij wie? Bij Daan, die net begint, werkt het. Iemand die al jaren elke week spaart, vindt het misschien kinderachtig.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ik schrijf het op als verwacht effect: ik verwacht dat beginners zich beloond voelen. Ik heb het niet getoetst, maar het kan wel: ik kan het vragen.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 134 min Pot is een spaarapp. Je klikt per denkstap. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 2 \"Fout 409\": welke vraag blijft onbeantwoord? B voorkennis De kaart van F1.1 erbij"
+        },
+        {
+          "kind": "added",
+          "text": "1 2 Wissen en alles is weg: welke vraag? B voorkennis De drie vragen van F1.1 op het bord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Klaar? Begin aan opdracht 5, die je thuis afmaakt. Havo mag ook opdracht 4 doen.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"De eerste twee minuten werk je alleen. Vast? Lees een hint onderaan het blad, dan je buur, dan ik.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Klaar? Havo begint aan opdracht 4, vwo aan opdracht 6. Opdracht 5 doe je thuis.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "6 Een keuze die bij iedereen werkt? extra extra 5"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Snel klaar: havo doet opdracht 4. Of bedenk een app die niet leuk wil zijn, zoals een bank of een alarm."
+        },
+        {
+          "kind": "added",
+          "text": "Snel klaar: havo doet opdracht 4, vwo opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX1.2 Denken, doen en voelen: drie soorten effect"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.2 Drie effecten van een app: denken, doen en voelen"
+        }
+      ],
+      "path": "/les/UX1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 7,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX1.1 Wat voel je bij een app?"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.1 User experience: wat voel je bij een app?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Twee apps om een fiets te huren. Ze werken even goed, en toch heeft bijna iedereen een voorkeur. Waar ligt dat aan? De leerlingen leggen de schermen naast elkaar en vinden kleine verschillen in woorden, kleur en plaatjes. Zo ontdekken ze dat elke keuze van een ontwerper iets met je doet, en voorspellen ze welk gevoel hun eigen ontwerpkeuze zal geven."
+        },
+        {
+          "kind": "added",
+          "text": "Twee apps om een fiets te reserveren. Ze werken even goed, en toch heeft bijna iedereen een voorkeur. Waar ligt dat aan? De leerlingen leggen de schermen naast elkaar en vinden kleine verschillen in woorden, kleur en plaatjes. Zo ontdekken ze dat elke keuze van een ontwerper iets met je doet, en voorspellen ze welk gevoel hun eigen ontwerpkeuze zal geven."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX1.2 Denken, doen en voelen: drie soorten effect"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.2 Drie effecten van een app: denken, doen en voelen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 6, niet eerder."
+        },
+        {
+          "kind": "added",
+          "text": "Geen app bij de hand voor opdracht 5? Dan ontleedt de leerling een kaartautomaat of ander scherm."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "0:00 Voorkennis, controle 1, overzicht 2, 3 Ophaalvraag over F1.1, overzicht van het thema Schrijft een letter op het wisbordje"
+        },
+        {
+          "kind": "added",
+          "text": "0:00 Voorkennis, controle 1, overzicht 2, 3 Vraagt F1.1 op, toont het thema Schrijft een letter op het wisbordje"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Vat slide 5 in één zin samen. Kort het zelfstandig werken in tot 8 minuten: opdracht 2 en 4 vallen af, opdracht 3 blijft. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Vat slide 5 in één zin samen. Kort het zelfstandig werken in tot 8 minuten: havo doet 2 en 3, vwo alleen 3. Opdracht 3 toetst doel 3, dus die blijft. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 23 min Vraag uit F1.1: een app zegt alleen \"Fout 409\". Welke van de drie vragen van een gebruiker blijft onbeantwoord? Iedereen steekt het wisbordje tegelijk op."
+        },
+        {
+          "kind": "removed",
+          "text": "Goed is B: \"Wat als ik iets fout doe?\" Wie D kiest, ziet een ontwerpfout nog als fout van de gebruiker. Wie A of C kiest, kent de drie vragen niet meer; pak dan de kaart van F1.1 erbij."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 23 min Vraag uit F1.1, de les over de drie vragen van een gebruiker: je tikt op Wissen en alles is weg. Welke vraag hoort erbij? Iedereen steekt het wisbordje tegelijk op."
+        },
+        {
+          "kind": "added",
+          "text": "Goed is B: \"Wat als ik iets fout doe?\" Wie D kiest, ziet een ontwerpfout nog als fout van de gebruiker. Wie A of C kiest, kent de drie vragen niet meer. Schrijf ze op het bord: Wat kan ik hier doen? Wat als ik iets fout doe? Wat gebeurt er nu?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 6: klik naar het foutscherm en het klaarscherm. Laat tweetallen twee minuten verschillen zoeken (opdracht 1). Klik daarna de vier verschillen aan en vraag bij elk: \"Wat voel je hierbij?\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 6: deel het werkblad uit. Klik naar het foutscherm en het klaarscherm. Laat tweetallen twee minuten verschillen zoeken (opdracht 1). Klik daarna de vier verschillen aan en vraag bij elk: \"Wat voel je hierbij?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 134 min Pot is een spaarapp. Je klikt per denkstap en zegt elke stap in dezelfde vorm."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst wat de ontwerper koos, als feit en zonder oordeel: na elke storting komt confetti en staat er Goed bezig, Daan.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Nu het effect: wat doet dit met mij? Ik voel me even beloond. 'Leuk' of 'stom' zegt niets over wat er gebeurt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Bij wie? Bij Daan, die net begint, werkt het. Iemand die al jaren elke week spaart, vindt het misschien kinderachtig.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ik schrijf het op als verwacht effect: ik verwacht dat beginners zich beloond voelen. Ik heb het niet getoetst, maar het kan wel: ik kan het vragen.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 134 min Pot is een spaarapp. Je klikt per denkstap. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 2 \"Fout 409\": welke vraag blijft onbeantwoord? B voorkennis De kaart van F1.1 erbij"
+        },
+        {
+          "kind": "added",
+          "text": "1 2 Wissen en alles is weg: welke vraag? B voorkennis De drie vragen van F1.1 op het bord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Klaar? Begin aan opdracht 5, die je thuis afmaakt. Havo mag ook opdracht 4 doen.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"De eerste twee minuten werk je alleen. Vast? Lees een hint onderaan het blad, dan je buur, dan ik.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Klaar? Havo begint aan opdracht 4, vwo aan opdracht 6. Opdracht 5 doe je thuis.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "6 Een keuze die bij iedereen werkt? extra extra 5"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Snel klaar: havo doet opdracht 4. Of bedenk een app die niet leuk wil zijn, zoals een bank of een alarm."
+        },
+        {
+          "kind": "added",
+          "text": "Snel klaar: havo doet opdracht 4, vwo opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX1.2 Denken, doen en voelen: drie soorten effect"
+        },
+        {
+          "kind": "added",
+          "text": "UX1.2 Drie effecten van een app: denken, doen en voelen"
+        }
+      ],
+      "path": "/les/UX1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
