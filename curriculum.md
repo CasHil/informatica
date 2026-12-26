@@ -412,7 +412,7 @@ De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 | R2.5 | [Practicum: een eigen model](lessen/R-computational-science/R2-simuleren/R2.5-practicum-een-eigen-model/lesplan.md) | hv |
 | R2.6 | [Eindopdracht: een vraag uit een ander vak beantwoorden](lessen/R-computational-science/R2-simuleren/R2.6-eindopdracht-een-vraag-uit-een-ander-vak/lesplan.md) | hv |
 | R1.5 | [Hoe gevoelig is het model?](lessen/R-computational-science/R1-modelleren/R1.5-hoe-gevoelig-is-het-model/lesplan.md) | v |
-| R2.7 | [Rekenfouten die oplopen](lessen/R-computational-science/R2-simuleren/R2.7-rekenfouten-die-oplopen/lesplan.md) | v |
+| R2.7 | [Afrondingsfouten die oplopen](lessen/R-computational-science/R2-simuleren/R2.7-rekenfouten-die-oplopen/lesplan.md) | v |
 
 ## Bouwvolgorde
 
