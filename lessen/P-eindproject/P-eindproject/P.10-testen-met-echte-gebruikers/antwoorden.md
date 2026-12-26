@@ -120,7 +120,9 @@ Sorteren op ernst, dan op aantal testers: E (3, drie testers), D (3, één teste
 
 ## Opdracht 6 (I)
 
-Eigen antwoord. Een goed antwoord noemt ten minste één probleem dat verdween en kijkt of er een nieuw probleem is bijgekomen door de verandering (zoals in D1.24: alle tests opnieuw).
+**a en b.** Eigen antwoord. Een goed antwoord noemt ten minste één probleem dat verdween en kijkt of er een nieuw probleem is bijgekomen door de verandering (zoals in D1.24: alle tests opnieuw).
+
+**c.** Ja. Een test vindt alleen wat tijdens de taken gebeurt. Voorbeelden: een fout die pas na een week of bij honderd klussen optreedt, of een functie die in geen taak voorkomt. Zulke problemen vind je met een eigen test met die invoer, of door de code te lezen. Goed is een voorbeeld uit het eigen product met een manier om het te vinden.
 
 ## Exit-ticket
 

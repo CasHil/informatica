@@ -7,9 +7,9 @@ info: Informatica havo/vwo, eindproject kern (P).
 layout: cover
 ---
 
-# Test met echte gebruikers
+# Eindproject 10: testen met echte gebruikers
 
-Kijken wat een ander doet met jouw product
+Wat doet een ander met jouw product?
 
 <!--
 Les P.10. Vorige les: P.9 Bouwronde 4. Volgende les: P.11 Eindproject 11: presenteren en opleveren.
@@ -21,9 +21,7 @@ De beoordeling van het eindproject staat in P.1 (Beoordeling eindproject). Deze 
 clicks: 1
 ---
 
-# Welk probleem krijgt een 4 op de schaal?
-
-Schrijf de letter op je wisbordje.
+# Welk probleem krijgt ernst 4, de zwaarste?
 
 <Keuze :opties="['Het lettertype wisselt per scherm', 'Elke leerling wacht acht seconden', 'Eén tik wist je account, zonder terug', 'Terug heet ergens Vorige']" :goed="2" />
 
@@ -39,9 +37,9 @@ Brug: "Vandaag zoeken jullie problemen niet zelf, maar bij een ander. Dan weten 
 
 # Daan zegt: dit snapt iedereen
 
-Ria, een moeder uit de doelgroep, probeert Kluslijst. Hoeveel problemen komt zij tegen?
+Daan maakte Kluslijst, een programma voor klussen thuis. Ria, een moeder, probeert het.
 
-Schrijf een getal. Noteer straks elk moment dat Ria vastloopt.
+Hoeveel problemen komt ze tegen? Schrijf een getal op.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Daan en Yara hebben Kluslijst gemaakt, een Python-programma voor een gezin: klussen per dag op een lijst, afvinken, bekijken.
@@ -88,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: zwijgen en alleen waarnemingen noteren
-- Uitwerken: een probleem met regel en ernst
-- Kiezen: eerst op ernst, binnen de tijd
+- Een test doen en daarbij zwijgen
+- Van wat je zag een probleem maken
+- Kiezen welke problemen je eerst oplost
 
 </Stagger>
 
@@ -114,6 +112,8 @@ clicks: 3
 3. Zwijg en schrijf op wat je ziet
 
 </Stagger>
+
+Wat je zo opschrijft, heet een waarneming.
 
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de opzet van de test. Bij elke regel een voorbeeld uit Kluslijst.
@@ -193,9 +193,9 @@ Wie A of B kiest, telt alleen hoe vaak. Dan ga ik terug naar de slide Notitie: "
 
 ---
 
-# Jullie: maak er twee tot een probleem
+# Maak van twee notities een probleem
 
-Werkblad opdracht 2. Notitie A en B, elk in drie delen met vuistregel en ernst.
+Opdracht 2. Notitie A samen, notitie B alleen.
 
 <Timer :minuten="3" />
 
@@ -214,6 +214,8 @@ Ik ga pas verder als controle 2 en 3 goed gingen. Wie onder de balk zit, doet no
 - Notulist: schrijft op wat hij ziet
 - Maker: zet het product klaar, zwijgt
 
+Maak met je groep opdracht 3a, b en c.
+
 <!--
 OVERGANG (0:24 tot 0:26). Werkblad opdracht 3a tot en met c. Eerst taak 2 kiezen: taak 1 is de hoofdtaak van de opdrachtkaart uit P.7, taak 2 een andere moet-eis uit P.2, in één zin zonder de naam van een knop. Een groep van vier heeft een tweede notulist die de tijd bewaakt.
 De tester krijgt een taak op papier (werkblad). De gespreksleider zegt: "Denk hardop. Ik help niet. Ik heb niets aan het goede antwoord, ik wil zien wat jij doet."
@@ -225,7 +227,7 @@ Het product staat klaar, de tester zit achter het scherm of de maker houdt het b
 
 # Twee tests, vijf minuten per tester
 
-- Wat: opdracht 3, twee tests
+- Wat: opdracht 3d en 3e
 - Hoe: in je groep, vaste rollen
 - Hulp: eerst je groep, dan ik
 - Klaar: waarnemingen nalopen
@@ -244,7 +246,7 @@ Een derde test is huiswerk.
 clicks: 2
 ---
 
-# Los eerst de ernstigste op
+# Welke problemen los je op?
 
 <Sorteer />
 
@@ -281,8 +283,10 @@ Wie D kiest, vindt één tester te weinig. Zeg: "Met drie testers vind je ongeve
 
 - Zet alle problemen op één lijst
 - Geef elk een ernst en een tijd
-- Kies wat past, de rest wacht
-- Klaar? Opdracht 5 of derde test
+- Kies wat in 25 minuten past
+- De rest is een bekend gebrek
+
+Opdracht 4. Thuis: oplossen en afmaken. Vwo ook 5.
 
 <Timer :minuten="5" />
 

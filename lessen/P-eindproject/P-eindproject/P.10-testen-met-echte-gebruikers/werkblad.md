@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Product van de groep: ......................................................
 
+**Dit leer je.** Je laat iemand je programma proberen, zwijgt en lost de ergste problemen eerst op.
+
 De vuistregelkaart en de ernstschaal staan achteraan. Je mag ze bij elke opdracht gebruiken.
 
 ## Opdracht 1: kijk naar Ria
@@ -153,6 +155,10 @@ Doe dezelfde test met een derde tester, nadat jullie de gekozen problemen hebben
 
 **b.** Wat gaat er nu nieuw mis? ......................................................................
 
+**c.** Bestaat er in jullie product een probleem dat geen tester vindt, hoeveel testers je ook vraagt? Geef een voorbeeld en zeg hoe jullie het toch kunnen vinden.
+
+......................................................................
+
 ## Vuistregelkaart
 
 | Nr | Regel | Wat het betekent |
@@ -178,3 +184,17 @@ Drie vragen: hoe vaak, hoe erg, te omzeilen? Daarna een cijfer.
 | 2 | Klein | Elke leerling wacht acht seconden |
 | 3 | Groot | Een afspraak voor een dag dat de praktijk dicht is |
 | 4 | Ramp | Eén tik wist je account, zonder terug |
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar wat Ria typt en wat het scherm daarna doet.
+- **Opdracht 1, hint 2.** Schrijf ook op als ze iets vraagt. Dan weet ze niet hoe het verder moet.
+- **Opdracht 2, hint 1.** Wat zie je de gebruiker doen? Schrijf dat bij het eerste onderdeel.
+- **Opdracht 2, hint 2.** Zoek op de vuistregelkaart welke regel het programma niet volgt. Bij A: wat vertelt de foutmelding aan Ria?
+- **Opdracht 3, hint 1.** Begin een taak met wat de tester wil: ‘Je wilt …’.
+- **Opdracht 4, hint 1.** Zagen beide testers hetzelfde? Dan is het één probleem met 2 van 2.
+- **Opdracht 4, hint 2.** Sorteer eerst alleen op ernst. Kijk daarna naar het aantal testers bij gelijke ernst.
+- **Opdracht 5, hint 1.** Reken voor n = 2 eerst 0,69 keer 0,69 uit. Haal dat van 1 af.
+- **Opdracht 6, hint 1.** Wat gebeurt er pas na een week, of bij een heel lange lijst?

@@ -12,7 +12,7 @@
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | P.9 Eindproject 9: afmaken en opruimen |
 | **Volgende les** | P.11 Eindproject 11: presenteren en opleveren |
-| **Voorkennis** | de drie vragen voor de ernst en de schaal 1 tot 4 (F1.3), een probleem in drie delen met een vuistregel (F1.1, F1.2), alle tests opnieuw na een verandering en een bekend gebrek opschrijven (D1.24, D1.25), het eigen product met eisenlijst en ontwerp (P.1 tot en met P.3), de demo waarbij de gebruiker bedient en de makers zwijgen, met opdrachtkaart en haakmoment (P.7) |
+| **Voorkennis** | de drie vragen voor de ernst en de schaal 1 tot 4 (F1.3, een interface beoordelen), een probleem in drie delen met een vuistregel (F1.1, F1.2), alle tests opnieuw na een verandering en een bekend gebrek opschrijven (D1.24, D1.25), het eigen product met eisenlijst en ontwerp (P.1 tot en met P.3), de demo waarbij de gebruiker bedient en de makers zwijgen, met opdrachtkaart en haakmoment (P.7) |
 
 **Mijlpaal 10: het testrapport.** Het is bewijs voor onderdeel 6, gebruikerstest en feedback verwerken. Een goed rapport heeft:
 
@@ -106,15 +106,7 @@ Helpende vragen: "Wat zei Ria, en wat deed ze?" en "Wat had Daan gehoord als hij
 
 **Slide 9, 3 minuten.** Eén notitie wordt in zes klikken een probleem. De klas zegt de volgende vraag mee.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "De notulist schreef: 10:42, Ria aarzelt bij Dag (1-7). Zegt: maandag is één, denk ik. Typt 4. Dat is een waarneming: geen oordeel." |
-| 1 | "Wat deed ze? Ze wachtte tien seconden en typte 4." |
-| 2 | "Wat verwachtte ze? Dat zei ze niet letterlijk. Ik leid het af uit haar vraag of de week op zondag begint: ze verwacht niet te hoeven raden." |
-| 3 | "Wat gebeurde er? Het programma vroeg een getal en zei niet welke dag 1 is." |
-| 4 | "Welke vuistregel? Het programma spreekt niet de taal van de gebruiker. Regel 2." |
-| 5 | "Ernst. Hoe vaak? Bij elke klus. Hoe erg? Je kunt een verkeerde dag kiezen. Te omzeilen? Niet goed, de lijst toont ook een getal. Ik geef een 2." |
-| 6 | "De verbetering: vraag naar ma, di, wo, en toon de naam in de lijst." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Een waarneming gaat over wat iemand doet. Het probleem gaat over het product. Ria is niet het probleem."
 
@@ -179,7 +171,7 @@ Let bij het rondlopen op drie dingen: zwijgt de gespreksleider, staan er waarnem
 
 Vraag bij het ordenen: "Klopt de ernst met de drie vragen?"
 
-**Huiswerk** (ongeveer 15 minuten per leerling in een groep van vier, 20 in een groep van drie): de gekozen problemen oplossen, na elke verandering alle tests opnieuw, en het testrapport afmaken. Vwo ook opdracht 5 (10 minuten). Het product blijft bevroren. In P.11 laten de groepen zien wat ze door de test veranderden.
+**Huiswerk** (ongeveer 15 minuten per leerling in een groep van vier, 20 in een groep van drie): de gekozen problemen oplossen, na elke verandering alle tests opnieuw, en het testrapport afmaken. Vwo ook opdracht 5 (10 minuten). Het product blijft bevroren. Zonder computer thuis lost de leerling de problemen op school op, vóór P.11. In P.11 laten de groepen zien wat ze door de test veranderden.
 
 ## Afsluiting (exit-ticket)
 
@@ -217,7 +209,7 @@ Na de les: vraag 1 goed … % (helpen of uitleggen … %), vraag 2 drie delen go
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print opdracht 3 apart als notulistblad.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print per groep drie keer extra de bladzijde met opdracht 3, als notulistblad.
 - De vuistregelkaart (F1.2) en de ernstschaal (F1.3) staan achteraan het werkblad.
 - Per groep een computer met het product klaar op de hoofdtaak, en twee testers.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
