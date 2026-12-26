@@ -23,6 +23,7 @@ Lees elke les vier keer en schrijf bij elke lezing op waar die lezer een vraag h
 - `<Keuze>` heeft geen extra regel nodig als "Schrijf een letter op": de letters zeggen het al, en de docent zegt het. Zet geen `<div style=…>` om tekst voor wat ruimte: het thema regelt de afstand.
 - Kop hoogstens tien woorden, tekst eronder hoogstens dertig, lijsten hoogstens vier punten.
 - Bekijk de schermafbeeldingen (`blad-*.jpg`). Los op wat lelijk of onleesbaar is: tekst die botst, uitsteekt of te klein is, een lege of scheve dia, een beeld dat iets anders laat zien dan de zin ernaast.
+- De dia "Nu jij" toont per route wat je in de les doet en het hele huiswerk (`Thuis havo: 3d en 5. Thuis vwo: 4 en 6.`), gelijk aan het lesplan.
 - Notities alleen aanpassen waar ze niet meer kloppen of waar een docent na het lezen nog een vraag heeft.
 
 ### `werkblad.md` (de leerling leest)
@@ -41,6 +42,8 @@ Lees elke les vier keer en schrijf bij elke lezing op waar die lezer een vraag h
   ```
 
   Een hint helpt één stap verder en verklapt het antwoord niet. De eerste is een vraag of een aanwijzing waar je moet kijken, de laatste doet de eerste stap voor. De site zet elke hint dichtgevouwen onder de opdracht; op papier staan ze achteraan.
+- Geef in een uitlegblok niet het antwoord van een opdracht op hetzelfde blad: neem een ander voorbeeld. Heeft een opdracht iets nodig uit een eerdere les, herhaal dat dan in één regel.
+- De snelle route begint niet met overschrijven van wat net op de dia stond.
 - De laatste opdracht heet `(extra)` en is een echte volgende uitdaging: een vraag die verder denkt ("Bestaat er een geval waarin …?"), geen langere versie van een eerdere opdracht. Is de extra opdracht er niet of is hij meer van hetzelfde, vervang hem dan, met het antwoord in `antwoorden.md`. Nummers van de andere opdrachten blijven gelijk. Een `(extra)` elders op het blad mag blijven staan.
 
 ### `lesplan.md` (de docent leest)
@@ -48,6 +51,9 @@ Lees elke les vier keer en schrijf bij elke lezing op waar die lezer een vraag h
 - De site toont bovenaan alleen de leerdoelen, het materiaal en het lesverloop, en vouwt de rest dicht. Zorg dat die drie samen genoeg zijn om de les te plannen: het lesverloop noemt per fase wat de docent doet in hoogstens twaalf woorden, en het materiaal zegt precies wat en hoeveel er klaar moet liggen.
 - Beantwoord elke vraag van lezer 4 op de plek waar die opkomt. Schrap daarvoor iets anders: dubbele zinnen, verantwoording, wat al in een tabel staat. Het lesplan wordt niet langer.
 - Een code als D1.6 zegt een docent niets. Zet er bij de eerste keer bij wat daar gebeurde.
+- **Zinnen per klik staan op één plek: de notities van de slide.** Staat er in het lesplan een tabel met wat je per klik zegt, zet dan wat in de notities ontbreekt daar neer en vervang de tabel door: `De zinnen per klik staan in de notities.` Vaste vragen aan de klas en wat je bij een fout antwoord doet, blijven in het lesplan. Notities verwijzen nooit naar een tabel in het lesplan.
+- **De tijden kloppen.** De fasen passen samen in de lesduur, elke route past in de tijd voor zelfstandig werken, en bij "Loopt de les uit?" staat wat vervalt en waarom dat kan.
+- Is er huiswerk met de computer, dan staat er wat een leerling zonder computer thuis doet.
 - De kopteksten en de tabelkolommen blijven zoals ze zijn.
 
 ### `antwoorden.md`
