@@ -134,6 +134,10 @@ Er is geen vijfde bit: de overdracht uit kolom 4 is 0.
 
 **b.** (I) `& 0b1111` houdt van -2 de laatste vier bits over: 1110. Lees je die als gewoon getal, dan is het 14. Lees je ze als getal met min-teken (C4.3), dan is het -2. De bits zijn hetzelfde; het hangt ervan af hoe je ze leest.
 
+**c.** (I) Code 01 (AFTREK) met A = 1111 en B = 0101: 1111 min 0101 = 1010. Elk bit is omgedraaid, want van een 1 haal je 0 of 1 af en leen je nooit.
+
+**d.** (I) Reken eerst A OR B (code 11) en A AND B (code 10). Trek daarna de tweede van de eerste af (code 01). Voor 0110 en 0011: 0111 min 0010 = 0101, en dat is 0110 XOR 0011. Nagerekend voor alle 256 paren.
+
 ## Exit-ticket
 
 1. (T1, doel 1) 0110 + 0011 = 1001 (6 + 3 = 9). Veelgemaakte fouten: 0101 (de overdracht van kolom 2 naar kolom 3 vergeten) en 1111.

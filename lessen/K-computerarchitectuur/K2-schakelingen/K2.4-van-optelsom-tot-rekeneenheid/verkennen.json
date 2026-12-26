@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "vier-bits-optellen",
     "titel": "Vier bits optellen",
-    "intro": "Een chip telt getallen van vier bits op met vier optellers achter elkaar, kolom voor kolom van rechts naar links. Elke klik op **Volgende** maakt één kolom af. Met **Probeer zelf** kies je andere getallen voor **A** en **B**.",
+    "intro": "Hoe tel je twee getallen van vier bits op? Klik op **Start** en daarna op **Volgende**: per klik één kolom. Met **Probeer zelf** kies je andere getallen.",
     "stappenMax": 5,
     "instellingen": {
       "a": {
@@ -91,7 +91,7 @@
     "dia": 11,
     "slug": "aftrekken-met-optellers",
     "titel": "Aftrekken met optellers",
-    "intro": "Een chip trekt af met dezelfde optellers: draai alle bits van B om en tel op, met 1 als overdracht in de eerste kolom. De eerste klik op **Volgende** draait B om, daarna maakt elke klik één kolom af. Met **Probeer zelf** kies je andere getallen.",
+    "intro": "Hoe trek je af met alleen optellers? Klik op **Start** en daarna op **Volgende**: eerst draait B om, dan komen de kolommen. Met **Probeer zelf** kies je andere getallen.",
     "stappenMax": 5,
     "instellingen": {
       "a": {
@@ -178,7 +178,7 @@
     "dia": 13,
     "slug": "rekeneenheid",
     "titel": "De rekeneenheid",
-    "intro": "De rekeneenheid rekent vier uitkomsten tegelijk uit: TEL, AFTREK, AND en OR. Een **opdrachtcode** van twee bits kiest welke uitkomst naar buiten gaat. Klik op **Volgende** en kijk welke rij gekozen wordt.",
+    "intro": "Wat doet de **opdrachtcode**? Je ziet vier uitkomsten tegelijk: TEL, AFTREK, AND en OR. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Voorspel bij A = 0101 en B = 0011: welke opdrachtcode geeft de uitkomst 0111? Klik daarna door.",

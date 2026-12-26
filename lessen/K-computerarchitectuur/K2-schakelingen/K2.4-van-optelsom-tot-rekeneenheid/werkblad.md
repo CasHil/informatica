@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je ziet hoe een processor met poorten optelt en aftrekt.
+
 > **De rekeneenheid.** Ze rekent met getallen van vier bits. De opdrachtcode kiest welke uitkomst naar buiten gaat.
 >
 > | opdrachtcode | bewerking | uitkomst |
@@ -61,7 +63,9 @@ Uitkomst: ............ (decimaal ........)
 
 Uitkomst in vier bits: ............
 
-**c.** 9 + 9 is 18. Waarom klopt de uitkomst van b niet? Hoe heet dit?
+**c.** 9 + 9 is 18. Leg uit waarom de uitkomst van b niet klopt, en schrijf op hoe dat heet.
+
+....................................................
 
 ## Opdracht 3: trek af met de opteller
 
@@ -83,7 +87,7 @@ Uitkomst in vier bits: ............
 | 3 | A + omgedraaide B + Oin | |
 | 4 | uitkomst | |
 
-**c.** Lees de uitkomst van b als getal met min-teken (zoals bij negatieve getallen in binair). Welk getal is het?
+**c.** Lees de uitkomst van b als getal met min-teken (zoals bij negatieve getallen in binair). Schrijf het getal op: ........
 
 ## Opdracht 4: bepaal uitkomst en nul-vlag (havo)
 
@@ -98,20 +102,26 @@ Uitkomst in vier bits: ............
 
 **b.** In de vierde regel zijn A en B niet gelijk. Toch is de nul-vlag 1. Leg uit hoe dat kan.
 
+....................................................
+
 ## Opdracht 5: vergelijk met de rekeneenheid (vwo)
 
 Een processor heeft geen aparte schakeling om twee getallen te vergelijken. Hij gebruikt de rekeneenheid.
 
-**a.** Je wilt weten of A gelijk is aan B. Welke opdrachtcode kies je, en welk bit lees je af?
+**a.** Je wilt weten of A gelijk is aan B. Schrijf op welke opdrachtcode je kiest en welk bit je afleest.
 
-**b.** Kijk terug naar opdracht 3a en 3b. Was de overdracht uit kolom 4 een 1 of een 0? Vul in.
+....................................................
+
+**b.** Kijk terug naar opdracht 3a en 3b. Vul de tabel in.
 
 | aftrekking | A groter of kleiner dan B? | overdracht uit kolom 4 |
 | --- | --- | --- |
 | 0110 min 0100 | | |
 | 0100 min 0110 | | |
 
-**c.** Hoe zie je na AFTREK of A groter dan of gelijk aan B is, zonder naar de uitkomst te kijken?
+**c.** Schrijf op hoe je na AFTREK ziet of A groter dan of gelijk aan B is, zonder naar de uitkomst te kijken.
+
+....................................................
 
 ## Opdracht 6: tel de poorten en de wachttijd (vwo)
 
@@ -125,15 +135,19 @@ Een volledige opteller heeft 5 poorten (de les over optellen). Voor aftrekken ko
 | 8 | |
 | 32 | |
 
-**b.** Reken 0111 + 0001 uit. Welke kolom moet op welke kolom wachten?
+**b.** Reken 0111 + 0001 uit. Schrijf op welke kolom op welke kolom moet wachten.
 
-**c.** Geef twee getallen van vier bits waarbij de overdracht door alle vier de kolommen loopt.
+....................................................
 
-**d.** Waarom maakt zo'n lange keten de schakeling langzamer? Eén zin.
+**c.** Schrijf twee getallen van vier bits op waarbij de overdracht door alle vier de kolommen loopt: ........ en ........
+
+**d.** Leg in één zin uit waarom zo'n lange keten de schakeling langzamer maakt.
+
+....................................................
 
 ## Opdracht 7: de rekeneenheid in Python (extra)
 
-`&` is AND en `|` is OR. `0b1111` is 1111 binair. `& 0b1111` houdt alleen de laatste vier bits over.
+`&` is AND en `|` is OR. `0b1111` is 1111 binair. `& 0b1111` houdt alleen de laatste vier bits over. Geen computer? Doe a met de hand.
 
 ```python
 def rekeneenheid(a, b, code):
@@ -159,3 +173,32 @@ print(rekeneenheid(6, 6, 1))
 ```
 
 **b.** `rekeneenheid(4, 6, 1)` geeft 14, terwijl 4 min 6 gelijk is aan -2. Leg uit waarom allebei klopt.
+
+....................................................
+
+**c.** De rekeneenheid heeft geen NOT. Maak toch alle bits van A = 0101 omgedraaid. Schrijf op welke opdrachtcode je kiest en welke twee getallen.
+
+....................................................
+
+**d.** Ze heeft ook geen XOR. Maak A XOR B met alleen de vier bewerkingen, in meer stappen. Test je idee met A = 0110 en B = 0011.
+
+....................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Bij AFTREK: draai eerst B om. Wat is Oin?
+- **Opdracht 1, hint 2.** AND en OR doe je per plek. Er is geen overdracht.
+- **Opdracht 2, hint 1.** Begin bij het rechtse cijfer van A en B.
+- **Opdracht 2, hint 2.** De overdracht uit kolom 1 is de overdracht in van kolom 2.
+- **Opdracht 3, hint 1.** Draaien: elke 0 wordt 1, elke 1 wordt 0.
+- **Opdracht 3, hint 2.** Bij a is B omgedraaid 1011. Tel nu A, die B en 1 op.
+- **Opdracht 4, hint 1.** Bereken eerst de uitkomst. Kijk daarna of hij 0000 is.
+- **Opdracht 5, hint 1.** Wat komt eruit als je twee gelijke getallen aftrekt?
+- **Opdracht 5, hint 2.** Vergelijk in je tabel de twee regels. Wat is anders?
+- **Opdracht 6, hint 1.** Hoeveel poorten zijn er voor één kolom? Tel de XOR voor B mee.
+- **Opdracht 6, hint 2.** Bij c: welk getal plus 1 geeft in elke kolom een overdracht?
+- **Opdracht 7, hint 1.** Reken eerst gewoon decimaal en schrijf het getal binair op.
+- **Opdracht 7, hint 2.** Bij c: wat is 1111 min 0101?
+- **Opdracht 7, hint 3.** Bij d: in welke plekken zijn OR en XOR verschillend?

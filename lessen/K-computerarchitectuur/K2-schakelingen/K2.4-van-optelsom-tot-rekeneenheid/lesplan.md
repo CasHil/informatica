@@ -97,14 +97,7 @@ Zeg erbij dat een echte processor meer bewerkingen en meer vlaggen heeft. Sluit 
 
 **Slide 11, 5 minuten.** A is 0110 (6), B is 0011 (3). Eén klik per denkstap; de klas voorspelt voor elke klik de som en de overdracht.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik wil 6 min 3. A is 0110, B is 0011." |
-| 1 | "Eerst B omdraaien: 1100. Oin van de eerste kolom wordt 1. Dat is de 1 erbij van net." |
-| 2 | "Eerste kolom: 0 plus 0 plus 1 is 1. Som 1, geen overdracht." |
-| 3 | "Tweede kolom: 1 plus 0 plus 0 is 1. Geen overdracht." |
-| 4 | "Derde kolom: 1 plus 1 plus 0 is 10. Som 0, overdracht naar links." |
-| 5 | "Vierde kolom: 0 plus 1 plus 1 is 10. Som 0. De uitkomst is 0011, dat is 3. De overdracht links valt weg, net als in C4.3." |
+De zinnen per klik staan in de notities.
 
 Vraag een leerling waarom de overdracht links van kolom 4 wegvalt.
 
@@ -134,7 +127,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 6 minuten: werkblad opdracht 1a.**
 
-1. Jij doet TEL voor: "1 plus 0 is 1, 1 plus 1 is 10, 1 plus 0 plus 1 is 10, 0 plus 0 plus 1 is 1. Dat is 1001."
+1. Deel het werkblad uit. Ik doe TEL voor: "1 plus 0 is 1, 1 plus 1 is 10, 1 plus 0 plus 1 is 10, 0 plus 0 plus 1 is 1. Dat is 1001."
 2. Samen AFTREK: vraag "Wat wordt B na het omdraaien, en wat wordt Oin?" (1101 en 1). Uitkomst 0101.
 3. Iedereen doet AND en OR alleen, per plek. Daarna moment 7: alle vier de uitkomsten op het wisbordje.
 
@@ -154,7 +147,7 @@ De route staat op de slide: havo maakt opdracht 1b, 2, 3 en 4, vwo opdracht 3, 5
 | 6 | verdieping | Poorten tellen, wachten op de overdracht | extra | in de les |
 | 7 | synthese | De rekeneenheid in Python | huiswerk | huiswerk |
 
-Opdracht 1 tot en met 6 kan op papier. Wat niet af is, is huiswerk, samen met opdracht 7 (computer, ongeveer 12 minuten).
+Opdracht 1 tot en met 6 kan op papier. Wat niet af is, is huiswerk, samen met opdracht 7 (computer, ongeveer 20 minuten). Zonder computer: 7a met de hand, 7b tot en met 7d op papier.
 
 Wie bij moment 7 onder de 80% zat, doet eerst met jou opdracht 1b (havo) of 3a (vwo). Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1, 2 en 6) of "Hoe controleer je dat?" (opdracht 3, 4 en 5). Een uitkomst controleren kan door de som decimaal na te rekenen.
 
@@ -192,7 +185,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: allebei goed … %, 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 15, niet eerder: het kader verklapt het aftrekken.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 7 (mag thuis).
 - Echte processors hebben meer registers en snellere optellers dan hier ("lookahead carry"). Bronnen: Intel, IA-32 Intel Architecture Software Developer's Manual, Vol. 1 (2005), https://srl.cs.jhu.edu/manuals/25366516.pdf; G. Shute, University of Minnesota Duluth, Lookahead Carry, https://www.d.umn.edu/~gshute/logic/lookahead-carry.html (allebei geraadpleegd 8 december 2026).
