@@ -107,6 +107,21 @@ Python 3.13 laat de kolom met posities weg. Vanaf 3.14 heten twee instructies an
 
 **b.** (T2) De eerste keer alleen `SyntaxError: '(' was never closed`; er wordt niets geprint. De tweede keer eerst "een" en "twee", dan `NameError: name 'pritn' is not defined. Did you mean: 'print'?` Dat past bij 4c.
 
+## Opdracht 6
+
+**a.** (I) Ja. Regels die nooit aan de beurt komen, vertaalt de interpreter niet en de compiler wel. Voorbeeld:
+
+```python
+x = 1
+if x > 5:
+    print("groot")
+print("klaar")
+```
+
+De interpreter vertaalt regel 1, 2 en 4: drie regels. De compiler vertaalt er vier. Met meer regels onder de `if` wordt het verschil groter.
+
+**b.** (I) De interpreter. Hij vertaalt de regel in de lus elke ronde opnieuw, dus 100 keer. De compiler vertaalt elke regel één keer: samen twee. Dit geldt voor de interpreter van deze les; Python maakt daarom eerst bytecode.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. De processor kent alleen machinecode, dus Python moet eerst vertaald worden. Wie alleen "Python is een andere taal" schrijft, noemt machinecode niet.

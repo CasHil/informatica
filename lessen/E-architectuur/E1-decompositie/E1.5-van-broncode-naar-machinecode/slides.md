@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
 
-# Hoe begrijpt de processor Python?
+# Van Python-code naar machinecode
 
-Van broncode naar machinecode
+Hoe begrijpt de processor Python?
 
 <!--
 Les E1.5. Vorige les: E1.4 Wat doet het besturingssysteem?. Volgende les: E1.6 Hoe komt een bericht aan?
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Wat kan een processor rechtstreeks uitvoeren?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Python-regels zoals print(b)', 'Opdrachten in machinecode', 'Elke programmeertaal', 'Alleen het besturingssysteem']" :goed="1" />
 
@@ -78,6 +76,8 @@ layout: statement
 
 # Wat was het verschil tussen ronde 1 en 2?
 
+Bedenk één verschil en zeg het straks hardop.
+
 <!--
 ONTDEKKEN, nabespreking (0:11 tot 0:13). Ik vraag drie of vier antwoorden uit de klas en schrijf ze op het bord.
 Verwacht: "in ronde 2 zag je de fout eerder", "de vertaler hoefde maar één keer te werken", "in ronde 1 was er al wat uitgevoerd".
@@ -93,9 +93,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: waarom een programma vertaald moet worden
-- Vergelijken: een interpreter en een compiler
-- Benoemen: wat Python tussendoor maakt
+- Uitleggen waarom een programma vertaald moet worden
+- Een interpreter en een compiler vergelijken
+- Noemen wat Python tussendoor maakt
 
 </Stagger>
 
@@ -183,7 +183,7 @@ layout: statement
 build: words
 ---
 
-# Vertalen tijdens het draaien heet <Marker>interpreter</Marker>, vooraf vertalen <Marker>compiler</Marker>
+# Tijdens het draaien vertaalt een <Marker>interpreter</Marker>, vooraf een <Marker>compiler</Marker>
 
 <!--
 UITLEG stap 2, namen (0:21 tot 0:22). Nu krijgen de twee manieren hun naam.
@@ -197,7 +197,7 @@ clicks: 1
 
 # Regel 3 heeft een fout. Wie ziet die vooraf?
 
-<Keuze :opties="['Bij de compiler', 'Bij de interpreter', 'Bij allebei', 'Bij geen van beide']" :goed="0" />
+<Keuze :opties="['De compiler', 'De interpreter', 'Allebei', 'Geen van beide']" :goed="0" />
 
 <!--
 CONTROLE 2 (0:22 tot 0:23), doel 2. De bordjes gaan tegelijk omhoog.
@@ -214,12 +214,12 @@ clicks: 2
 
 # Python vertaalt eerst naar bytecode
 
-Uit de functie `stap(a)`, met `dis.dis(stap)`. Bytecode is een tussenstap: eenvoudiger dan Python, nog geen machinecode.
+Bytecode is een tussenstap: eenvoudiger dan Python, nog geen machinecode.
 
 <Vertaling :rijen="[
   { bron: 'b = a + 1', doel: ['LOAD_FAST a', 'LOAD_CONST 1', 'BINARY_OP +', 'STORE_FAST b'] },
   { bron: 'return b', doel: ['LOAD_FAST b', 'RETURN_VALUE'] },
-]" bronTitel="Python" doelTitel="Bytecode (ingekort)" />
+]" bronTitel="Python, in de functie stap(a)" doelTitel="Bytecode (ingekort)" />
 
 <!--
 UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: Python vertaalt de hele tekst eerst naar bytecode.
@@ -238,7 +238,7 @@ clicks: 1
 
 # Wat doet Python met je tekst voordat regel 1 draait?
 
-<Keuze :opties="['Python is alleen een compiler', 'Python vertaalt eerst alles, en voert de vertaling dan uit', 'Python leest regel voor regel', 'Python heeft geen vertaler']" :goed="1" />
+<Keuze :opties="['Alles vertalen en daarna stoppen', 'Eerst alles vertalen, dan de vertaling uitvoeren', 'Regel voor regel lezen en meteen uitvoeren', 'Niets: de processor leest je tekst zelf']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:26 tot 0:27), doel 3. De bordjes gaan tegelijk omhoog.
@@ -285,11 +285,7 @@ print(y)
 
 x staat in cel 0, y in cel 1. Wat laat `TOON 1` zien?
 
-<div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)">
-
-LAAD #9, AFTREK #4, BEWAAR 0, LAAD 0, TEL #1, BEWAAR 1, TOON 1. Op het scherm staat 6.
-
-</div>
+<p v-click>LAAD #9, AFTREK #4, BEWAAR 0, LAAD 0, TEL #1, BEWAAR 1, TOON 1. Op het scherm staat 6.</p>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1 en 2. Werkblad opdracht 1a en 1b.
@@ -310,11 +306,7 @@ Valt het tegen, dan doe ik regel 2 nog eens hardop en daarna pas opdracht 1c.
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 1e. Opdracht 5 maak je thuis.
-
-</div>
+Klaar? Opdracht 1e en 6. Thuis: opdracht 5.
 
 <Timer :minuten="11" />
 
@@ -323,7 +315,7 @@ ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging.
 Ik zeg wat er op de slide staat en wijs de timer aan.
 Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 1c. Ik vraag bij opdracht 1 en 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
-Opdracht 5 heeft een computer nodig en is huiswerk.
+Opdracht 5 heeft een computer nodig en is huiswerk. Opdracht 6 is extra, voor wie klaar is.
 -->
 
 ---

@@ -136,7 +136,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 11 minuten.** Begin pas als moment 4 goed ging.
 
-De slide zegt het al: havo maakt opdracht 1c en 1d, 2 en 3; vwo opdracht 2, 3 en 4. De eerste twee minuten werkt iedereen alleen. Opdracht 5 is huiswerk, want daar is een computer voor nodig.
+De slide zegt het al: havo maakt opdracht 1c en 1d, 2 en 3; vwo opdracht 2, 3 en 4. De eerste twee minuten werkt iedereen alleen. Opdracht 5 is huiswerk van ongeveer 15 minuten, want daar is een computer voor nodig. Wie thuis geen computer heeft, maakt het op een schoolcomputer. Opdracht 6 is extra.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -147,6 +147,7 @@ De slide zegt het al: havo maakt opdracht 1c en 1d, 2 en 3; vwo opdracht 2, 3 en
 | 3 | Welke vertaalwijze past? | in de les | in de les |
 | 4 | Bytecode | extra | in de les (d mag thuis) |
 | 5 | Probeer het zelf in Python | huiswerk | huiswerk |
+| 6 | Kan de compiler meer werk hebben? | extra | extra |
 
 Wie bij moment 4 fout had, begint met jou aan opdracht 1c. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3).
 
@@ -167,7 +168,7 @@ Na de les: vraag 1 goed (de processor kent alleen machinecode) … %, "Python is
 
 - **Havo:** machinecode, de twee vertalers vergelijken en een keuze beargumenteren. Bytecode is een kijkje, geen toetsstof.
 - **Vwo:** in opdracht 4 bytecode naast de kleine machine leggen, uitleggen waarom Python naar bytecode vertaalt, en het verschil tussen een `SyntaxError` en een `NameError` verklaren.
-- **Sneller klaar:** opdracht 1e.
+- **Sneller klaar:** opdracht 1e en 6.
 - **Meer steun nodig:** vertaal bij opdracht 1c één regel tegelijk, met het vertaalblad ernaast.
 
 ## Misconcepties
