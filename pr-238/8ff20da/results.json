@@ -1,0 +1,3593 @@
+{
+  "version": 3,
+  "sha": "8ff20da5ae021605c9fffef3bdbfaeb6553cd617",
+  "baseSha": "2d5118669f75c81268c14bba18e65d855b1522e7",
+  "preview": "https://pr-238.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "There is a practice test for Informatie",
+      "path": "/toetsen/c/havo-1/",
+      "options": {},
+      "steps": [
+        "Then see \"Oefentoets\"",
+        "When click \"Antwoord\"",
+        "Then see \"Herhaal les\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Oefentoets\", but it isn't on the page. /toetsen/c/havo-1/ answered 404."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        },
+        {
+          "before": "page-1-spot-3-before.png",
+          "after": "page-1-spot-3-after.png"
+        },
+        {
+          "before": "page-1-spot-4-before.png",
+          "after": "page-1-spot-4-after.png"
+        },
+        {
+          "before": "page-1-spot-5-before.png",
+          "after": "page-1-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/c/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        },
+        {
+          "before": "page-2-spot-4-before.png",
+          "after": "page-2-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/c/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        },
+        {
+          "before": "page-3-spot-4-before.png",
+          "after": "page-3-spot-4-after.png"
+        },
+        {
+          "before": "page-3-spot-5-before.png",
+          "after": "page-3-spot-5-after.png"
+        },
+        {
+          "before": "page-3-spot-6-before.png",
+          "after": "page-3-spot-6-after.png"
+        },
+        {
+          "before": "page-3-spot-7-before.png",
+          "after": "page-3-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Informatie 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke handeling het doel: bewaren, terugvinden, samenvatten of besturen."
+        },
+        {
+          "kind": "added",
+          "text": "Een lift gaat naar de etage waarvan de knop is ingedrukt."
+        },
+        {
+          "kind": "added",
+          "text": "Een school rekent het gemiddelde aantal lesuren per klas uit."
+        },
+        {
+          "kind": "added",
+          "text": "Een museum zoekt op waar schilderij 88 hangt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een kapper bewaart: Joost, 14 mei, 10.30 uur, wassen en knippen, 06-12345678, 28 euro. Joost is een klant. Bij welke twee dingen horen deze gegevens? Zet elk gegeven bij het goede ding."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Van drie eilanden weet je de naam, het aantal inwoners en de oppervlakte. Iemand bewaart ze zo: {\"Texel\": 13600, \"Vlieland\": 1200, \"Ameland\": 3800}. Welk gegeven ontbreekt? Leg uit of je dat met een lus kunt terugkrijgen. Schrijf op hoe de eerste kaart eruitziet in een vorm waarin alles past. De oppervlakte van Texel is 170."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lijst heeft 800 kaarten. Een lus zoekt van voor naar achter en stopt als de goede kaart gevonden is. Hoeveel kaarten bekijkt de lus als de kaart achteraan staat? En hoeveel als de gegevens in een dictionary staan, met de sleutel waarop je zoekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "bedrag = 0.1 + 0.2"
+        },
+        {
+          "kind": "added",
+          "text": "if bedrag == 0.3:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"niet gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "Er komt niet gepast op het scherm. Een klasgenoot zegt: \"De computer kan niet rekenen.\" Leg uit wat er echt aan de hand is en verbeter de voorwaarde."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een foto is 200 pixels breed en 150 pixels hoog. Elke pixel heeft drie bytes, zonder compressie. Hoeveel bytes is de foto? Wat betekenen de drie bytes?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een rij pixels wordt opgeslagen als stukken: om en om wit en zwart, altijd beginnend met wit. Wat staat er bij 3 5 1 3? En hoe schrijf je ZZZZWWWWWWZZ als stukken?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een zangschool bewaart alles in één tabel: per les de datum, de naam van de leerling en het telefoonnummer van de leerling. Een leerling krijgt een nieuw nummer. Leg uit wat er mis kan gaan en hoe twee tabellen dat oplossen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "bergen"
+        },
+        {
+          "kind": "added",
+          "text": "naam land hoogte"
+        },
+        {
+          "kind": "added",
+          "text": "Zugspitze Duitsland 2962"
+        },
+        {
+          "kind": "added",
+          "text": "Eiger Zwitserland 3967"
+        },
+        {
+          "kind": "added",
+          "text": "Matterhorn Zwitserland 4478"
+        },
+        {
+          "kind": "added",
+          "text": "Watzmann Duitsland 2713"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT naam"
+        },
+        {
+          "kind": "added",
+          "text": "FROM bergen"
+        },
+        {
+          "kind": "added",
+          "text": "WHERE land = 'Duitsland' AND hoogte > 2800;"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het resultaat op. Wat komt eruit als je AND hoogte > 2800 weghaalt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een festival heeft een tabel kaarten met de kolommen kaart_id, dag en soort. Schrijf een zoekopdracht die per dag telt hoeveel kaarten van de soort vip er zijn verkocht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel boeken heeft de kolommen boek_id, titel en schrijver_id. De tabel schrijvers heeft schrijver_id, naam en land. Schrijf een zoekopdracht die de titels geeft van alle boeken van schrijvers uit België."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "In welke vorm staat elke waarde tussen een openingstag en een sluittag?"
+        },
+        {
+          "kind": "added",
+          "text": "A. CSV"
+        },
+        {
+          "kind": "added",
+          "text": "B. JSON"
+        },
+        {
+          "kind": "added",
+          "text": "C. XML"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/c/havo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        },
+        {
+          "before": "page-4-spot-5-before.png",
+          "after": "page-4-spot-5-after.png"
+        },
+        {
+          "before": "page-4-spot-6-before.png",
+          "after": "page-4-spot-6-after.png"
+        },
+        {
+          "before": "page-4-spot-7-before.png",
+          "after": "page-4-spot-7-after.png"
+        },
+        {
+          "before": "page-4-spot-8-before.png",
+          "after": "page-4-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Informatie 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke handeling het doel: bewaren, terugvinden, samenvatten of besturen."
+        },
+        {
+          "kind": "added",
+          "text": "Een lift gaat naar de etage waarvan de knop is ingedrukt."
+        },
+        {
+          "kind": "added",
+          "text": "Een school rekent het gemiddelde aantal lesuren per klas uit."
+        },
+        {
+          "kind": "added",
+          "text": "Een museum zoekt op waar schilderij 88 hangt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een kapper bewaart: Joost, 14 mei, 10.30 uur, wassen en knippen, 06-12345678, 28 euro. Joost is een klant. Bij welke twee dingen horen deze gegevens? Zet elk gegeven bij het goede ding."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Van drie eilanden weet je de naam, het aantal inwoners en de oppervlakte. Iemand bewaart ze zo: {\"Texel\": 13600, \"Vlieland\": 1200, \"Ameland\": 3800}. Welk gegeven ontbreekt? Leg uit of je dat met een lus kunt terugkrijgen. Schrijf op hoe de eerste kaart eruitziet in een vorm waarin alles past. De oppervlakte van Texel is 170."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lijst heeft 800 kaarten. Een lus zoekt van voor naar achter en stopt als de goede kaart gevonden is. Hoeveel kaarten bekijkt de lus als de kaart achteraan staat? En hoeveel als de gegevens in een dictionary staan, met de sleutel waarop je zoekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "bedrag = 0.1 + 0.2"
+        },
+        {
+          "kind": "added",
+          "text": "if bedrag == 0.3:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"niet gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "Er komt niet gepast op het scherm. Een klasgenoot zegt: \"De computer kan niet rekenen.\" Leg uit wat er echt aan de hand is en verbeter de voorwaarde."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een foto is 200 pixels breed en 150 pixels hoog. Elke pixel heeft drie bytes, zonder compressie. Hoeveel bytes is de foto? Wat betekenen de drie bytes?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een rij pixels wordt opgeslagen als stukken: om en om wit en zwart, altijd beginnend met wit. Wat staat er bij 3 5 1 3? En hoe schrijf je ZZZZWWWWWWZZ als stukken?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een zangschool bewaart alles in één tabel: per les de datum, de naam van de leerling en het telefoonnummer van de leerling. Een leerling krijgt een nieuw nummer. Leg uit wat er mis kan gaan en hoe twee tabellen dat oplossen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "bergen"
+        },
+        {
+          "kind": "added",
+          "text": "naam land hoogte"
+        },
+        {
+          "kind": "added",
+          "text": "Zugspitze Duitsland 2962"
+        },
+        {
+          "kind": "added",
+          "text": "Eiger Zwitserland 3967"
+        },
+        {
+          "kind": "added",
+          "text": "Matterhorn Zwitserland 4478"
+        },
+        {
+          "kind": "added",
+          "text": "Watzmann Duitsland 2713"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT naam"
+        },
+        {
+          "kind": "added",
+          "text": "FROM bergen"
+        },
+        {
+          "kind": "added",
+          "text": "WHERE land = 'Duitsland' AND hoogte > 2800;"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het resultaat op. Wat komt eruit als je AND hoogte > 2800 weghaalt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een festival heeft een tabel kaarten met de kolommen kaart_id, dag en soort. Schrijf een zoekopdracht die per dag telt hoeveel kaarten van de soort vip er zijn verkocht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel boeken heeft de kolommen boek_id, titel en schrijver_id. De tabel schrijvers heeft schrijver_id, naam en land. Schrijf een zoekopdracht die de titels geeft van alle boeken van schrijvers uit België."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "In welke vorm staat elke waarde tussen een openingstag en een sluittag?"
+        },
+        {
+          "kind": "added",
+          "text": "A. CSV"
+        },
+        {
+          "kind": "added",
+          "text": "B. JSON"
+        },
+        {
+          "kind": "added",
+          "text": "C. XML"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/c/havo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        },
+        {
+          "before": "page-5-spot-6-before.png",
+          "after": "page-5-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Informatie 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een sporthorloge bewaart elke minuut je hartslag. Een klasgenoot zegt: \"Dat is al informatie, want het zijn cijfers over mij.\" Beoordeel dat, en noem een vraag waarvoor deze cijfers wel informatie opleveren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gemeente wil weten welke straatlampen aan vervanging toe zijn. Een lamp gaat 12 jaar mee. Ze heeft van elke lamp: het nummer, de straat, de kleur van de paal en de naam van de monteur. Welke gegevens zijn nodig voor dit doel, en welk gegeven ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "planten = ["
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"varen\", \"water\": 3},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"cactus\", \"water\": 1},"
+        },
+        {
+          "kind": "added",
+          "text": "]"
+        },
+        {
+          "kind": "added",
+          "text": "schema = {}"
+        },
+        {
+          "kind": "added",
+          "text": "for plant in planten:"
+        },
+        {
+          "kind": "added",
+          "text": "schema[plant[\"naam\"]] = plant[\"water\"]"
+        },
+        {
+          "kind": "added",
+          "text": "print(schema)"
+        },
+        {
+          "kind": "added",
+          "text": "print(schema[\"cactus\"])"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een app voor een camping bewaart van elke gast de naam, het plaatsnummer en de datum van vertrek. De receptie zoekt de hele dag op plaatsnummer. Op elke plaats staat één gast. Kies een lijst van dictionaries of een dictionary met het plaatsnummer als sleutel. Geef twee redenen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Reken 01011010 om naar decimaal. Schrijf ook 37 als byte. Laat zien hoe je eraan komt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een pagina heeft de kleur #FF8000. Hoe sterk zijn rood, groen en blauw, van 0 tot en met 255? Je wilt groen half zo sterk maken. Wat wordt de kleurcode?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een byte is geschreven in twee-complement."
+        },
+        {
+          "kind": "added",
+          "text": "Welk getal is 11111011?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf −9 als byte. Laat je stappen zien."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is de samplefrequentie, en wat is de bitdiepte van een geluidsopname?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een primaire sleutel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel fietsen heeft de kolommen fiets_id, merk, kleur en prijs. Schrijf een zoekopdracht die het merk en de prijs geeft van alle rode fietsen van hoogstens 300 euro."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Bij een zoekopdracht staat JOIN klassen ON leerlingen.klas_id = klassen.klas_id. Leg uit wat het deel na ON doet. Wat gebeurt er als je dat deel vergeet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een query geeft een antwoord zonder foutmelding. Sara zegt: \"Dan klopt het antwoord.\" Leg uit waarom dat niet zo hoeft te zijn en noem een manier om het antwoord te controleren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In prijzen.csv staat onder de kolomnamen product en prijs de rij melk en 2. In prijzen.json staat [{\"product\": \"melk\", \"prijs\": 2}]. Een programma leest het eerste met csv.DictReader in a en het tweede met json.load in b, allebei als lijst. Wat geeft a[0][\"prijs\"] * 3? En b[0][\"prijs\"] * 3?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/c/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Informatie 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een sporthorloge bewaart elke minuut je hartslag. Een klasgenoot zegt: \"Dat is al informatie, want het zijn cijfers over mij.\" Beoordeel dat, en noem een vraag waarvoor deze cijfers wel informatie opleveren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gemeente wil weten welke straatlampen aan vervanging toe zijn. Een lamp gaat 12 jaar mee. Ze heeft van elke lamp: het nummer, de straat, de kleur van de paal en de naam van de monteur. Welke gegevens zijn nodig voor dit doel, en welk gegeven ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "planten = ["
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"varen\", \"water\": 3},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"cactus\", \"water\": 1},"
+        },
+        {
+          "kind": "added",
+          "text": "]"
+        },
+        {
+          "kind": "added",
+          "text": "schema = {}"
+        },
+        {
+          "kind": "added",
+          "text": "for plant in planten:"
+        },
+        {
+          "kind": "added",
+          "text": "schema[plant[\"naam\"]] = plant[\"water\"]"
+        },
+        {
+          "kind": "added",
+          "text": "print(schema)"
+        },
+        {
+          "kind": "added",
+          "text": "print(schema[\"cactus\"])"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een app voor een camping bewaart van elke gast de naam, het plaatsnummer en de datum van vertrek. De receptie zoekt de hele dag op plaatsnummer. Op elke plaats staat één gast. Kies een lijst van dictionaries of een dictionary met het plaatsnummer als sleutel. Geef twee redenen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Reken 01011010 om naar decimaal. Schrijf ook 37 als byte. Laat zien hoe je eraan komt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een pagina heeft de kleur #FF8000. Hoe sterk zijn rood, groen en blauw, van 0 tot en met 255? Je wilt groen half zo sterk maken. Wat wordt de kleurcode?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een byte is geschreven in twee-complement."
+        },
+        {
+          "kind": "added",
+          "text": "Welk getal is 11111011?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf −9 als byte. Laat je stappen zien."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is de samplefrequentie, en wat is de bitdiepte van een geluidsopname?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een primaire sleutel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel fietsen heeft de kolommen fiets_id, merk, kleur en prijs. Schrijf een zoekopdracht die het merk en de prijs geeft van alle rode fietsen van hoogstens 300 euro."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Bij een zoekopdracht staat JOIN klassen ON leerlingen.klas_id = klassen.klas_id. Leg uit wat het deel na ON doet. Wat gebeurt er als je dat deel vergeet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een query geeft een antwoord zonder foutmelding. Sara zegt: \"Dan klopt het antwoord.\" Leg uit waarom dat niet zo hoeft te zijn en noem een manier om het antwoord te controleren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In prijzen.csv staat onder de kolomnamen product en prijs de rij melk en 2. In prijzen.json staat [{\"product\": \"melk\", \"prijs\": 2}]. Een programma leest het eerste met csv.DictReader in a en het tweede met json.load in b, allebei als lijst. Wat geeft a[0][\"prijs\"] * 3? En b[0][\"prijs\"] * 3?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/c/havo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        },
+        {
+          "before": "page-7-spot-5-before.png",
+          "after": "page-7-spot-5-after.png"
+        },
+        {
+          "before": "page-7-spot-6-before.png",
+          "after": "page-7-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Informatie 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke handeling het doel: bewaren, terugvinden, samenvatten of besturen."
+        },
+        {
+          "kind": "added",
+          "text": "Een lift gaat naar de etage waarvan de knop is ingedrukt."
+        },
+        {
+          "kind": "added",
+          "text": "Een school rekent het gemiddelde aantal lesuren per klas uit."
+        },
+        {
+          "kind": "added",
+          "text": "Een museum zoekt op waar schilderij 88 hangt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gemeente wil weten welke straatlampen aan vervanging toe zijn. Een lamp gaat 12 jaar mee. Ze heeft van elke lamp: het nummer, de straat, de kleur van de paal en de naam van de monteur. Welke gegevens zijn nodig voor dit doel, en welk gegeven ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Van drie eilanden weet je de naam, het aantal inwoners en de oppervlakte. Iemand bewaart ze zo: {\"Texel\": 13600, \"Vlieland\": 1200, \"Ameland\": 3800}. Welk gegeven ontbreekt? Leg uit of je dat met een lus kunt terugkrijgen. Schrijf op hoe de eerste kaart eruitziet in een vorm waarin alles past. De oppervlakte van Texel is 170."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "kluisjes = {}"
+        },
+        {
+          "kind": "added",
+          "text": "kluisjes[\"Sam\"] = 14"
+        },
+        {
+          "kind": "added",
+          "text": "kluisjes[\"Lina\"] = 20"
+        },
+        {
+          "kind": "added",
+          "text": "kluisjes[\"Sam\"] = 31"
+        },
+        {
+          "kind": "added",
+          "text": "Er zitten twee leerlingen met de naam Sam op school. Wat zit er na deze regels in kluisjes? Leg uit wat er misgaat en kies een betere sleutel."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een pagina heeft de kleur #FF8000. Hoe sterk zijn rood, groen en blauw, van 0 tot en met 255? Je wilt groen half zo sterk maken. Wat wordt de kleurcode?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "bedrag = 0.1 + 0.2"
+        },
+        {
+          "kind": "added",
+          "text": "if bedrag == 0.3:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"niet gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "Er komt niet gepast op het scherm. Een klasgenoot zegt: \"De computer kan niet rekenen.\" Leg uit wat er echt aan de hand is en verbeter de voorwaarde."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een plaatje is 5 pixels breed: 1 is zwart en 0 is wit. De bits zijn 0111010001011101000001110. Hoe hoog is het plaatje? Schrijf de rijen onder elkaar."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is de samplefrequentie, en wat is de bitdiepte van een geluidsopname?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een zangschool bewaart alles in één tabel: per les de datum, de naam van de leerling en het telefoonnummer van de leerling. Een leerling krijgt een nieuw nummer. Leg uit wat er mis kan gaan en hoe twee tabellen dat oplossen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "bergen"
+        },
+        {
+          "kind": "added",
+          "text": "naam land hoogte"
+        },
+        {
+          "kind": "added",
+          "text": "Zugspitze Duitsland 2962"
+        },
+        {
+          "kind": "added",
+          "text": "Eiger Zwitserland 3967"
+        },
+        {
+          "kind": "added",
+          "text": "Matterhorn Zwitserland 4478"
+        },
+        {
+          "kind": "added",
+          "text": "Watzmann Duitsland 2713"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT naam"
+        },
+        {
+          "kind": "added",
+          "text": "FROM bergen"
+        },
+        {
+          "kind": "added",
+          "text": "WHERE land = 'Duitsland' AND hoogte > 2800;"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het resultaat op. Wat komt eruit als je AND hoogte > 2800 weghaalt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "kamers"
+        },
+        {
+          "kind": "added",
+          "text": "kamer_id naam"
+        },
+        {
+          "kind": "added",
+          "text": "1 Zee"
+        },
+        {
+          "kind": "added",
+          "text": "2 Duin"
+        },
+        {
+          "kind": "added",
+          "text": "3 Bos"
+        },
+        {
+          "kind": "added",
+          "text": "boekingen"
+        },
+        {
+          "kind": "added",
+          "text": "boeking_id kamer_id gast"
+        },
+        {
+          "kind": "added",
+          "text": "7 1 Ali"
+        },
+        {
+          "kind": "added",
+          "text": "8 3 Mies"
+        },
+        {
+          "kind": "added",
+          "text": "9 1 Tom"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT kamers.naam, boekingen.gast"
+        },
+        {
+          "kind": "added",
+          "text": "FROM kamers"
+        },
+        {
+          "kind": "added",
+          "text": "JOIN boekingen ON kamers.kamer_id = boekingen.kamer_id;"
+        },
+        {
+          "kind": "added",
+          "text": "De eigenaar zegt: \"Hiermee zie ik al mijn kamers.\" Beoordeel dat. Hoeveel rijen komen eruit?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "In welke vorm staat elke waarde tussen een openingstag en een sluittag?"
+        },
+        {
+          "kind": "added",
+          "text": "A. CSV"
+        },
+        {
+          "kind": "added",
+          "text": "B. JSON"
+        },
+        {
+          "kind": "added",
+          "text": "C. XML"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        }
+      ],
+      "path": "/toetsen/c/vwo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        },
+        {
+          "before": "page-8-spot-5-before.png",
+          "after": "page-8-spot-5-after.png"
+        },
+        {
+          "before": "page-8-spot-6-before.png",
+          "after": "page-8-spot-6-after.png"
+        },
+        {
+          "before": "page-8-spot-7-before.png",
+          "after": "page-8-spot-7-after.png"
+        },
+        {
+          "before": "page-8-spot-8-before.png",
+          "after": "page-8-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Informatie 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke handeling het doel: bewaren, terugvinden, samenvatten of besturen."
+        },
+        {
+          "kind": "added",
+          "text": "Een lift gaat naar de etage waarvan de knop is ingedrukt."
+        },
+        {
+          "kind": "added",
+          "text": "Een school rekent het gemiddelde aantal lesuren per klas uit."
+        },
+        {
+          "kind": "added",
+          "text": "Een museum zoekt op waar schilderij 88 hangt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gemeente wil weten welke straatlampen aan vervanging toe zijn. Een lamp gaat 12 jaar mee. Ze heeft van elke lamp: het nummer, de straat, de kleur van de paal en de naam van de monteur. Welke gegevens zijn nodig voor dit doel, en welk gegeven ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Van drie eilanden weet je de naam, het aantal inwoners en de oppervlakte. Iemand bewaart ze zo: {\"Texel\": 13600, \"Vlieland\": 1200, \"Ameland\": 3800}. Welk gegeven ontbreekt? Leg uit of je dat met een lus kunt terugkrijgen. Schrijf op hoe de eerste kaart eruitziet in een vorm waarin alles past. De oppervlakte van Texel is 170."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "kluisjes = {}"
+        },
+        {
+          "kind": "added",
+          "text": "kluisjes[\"Sam\"] = 14"
+        },
+        {
+          "kind": "added",
+          "text": "kluisjes[\"Lina\"] = 20"
+        },
+        {
+          "kind": "added",
+          "text": "kluisjes[\"Sam\"] = 31"
+        },
+        {
+          "kind": "added",
+          "text": "Er zitten twee leerlingen met de naam Sam op school. Wat zit er na deze regels in kluisjes? Leg uit wat er misgaat en kies een betere sleutel."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een pagina heeft de kleur #FF8000. Hoe sterk zijn rood, groen en blauw, van 0 tot en met 255? Je wilt groen half zo sterk maken. Wat wordt de kleurcode?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "bedrag = 0.1 + 0.2"
+        },
+        {
+          "kind": "added",
+          "text": "if bedrag == 0.3:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"niet gepast\")"
+        },
+        {
+          "kind": "added",
+          "text": "Er komt niet gepast op het scherm. Een klasgenoot zegt: \"De computer kan niet rekenen.\" Leg uit wat er echt aan de hand is en verbeter de voorwaarde."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een plaatje is 5 pixels breed: 1 is zwart en 0 is wit. De bits zijn 0111010001011101000001110. Hoe hoog is het plaatje? Schrijf de rijen onder elkaar."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is de samplefrequentie, en wat is de bitdiepte van een geluidsopname?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een zangschool bewaart alles in één tabel: per les de datum, de naam van de leerling en het telefoonnummer van de leerling. Een leerling krijgt een nieuw nummer. Leg uit wat er mis kan gaan en hoe twee tabellen dat oplossen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "bergen"
+        },
+        {
+          "kind": "added",
+          "text": "naam land hoogte"
+        },
+        {
+          "kind": "added",
+          "text": "Zugspitze Duitsland 2962"
+        },
+        {
+          "kind": "added",
+          "text": "Eiger Zwitserland 3967"
+        },
+        {
+          "kind": "added",
+          "text": "Matterhorn Zwitserland 4478"
+        },
+        {
+          "kind": "added",
+          "text": "Watzmann Duitsland 2713"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT naam"
+        },
+        {
+          "kind": "added",
+          "text": "FROM bergen"
+        },
+        {
+          "kind": "added",
+          "text": "WHERE land = 'Duitsland' AND hoogte > 2800;"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het resultaat op. Wat komt eruit als je AND hoogte > 2800 weghaalt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "kamers"
+        },
+        {
+          "kind": "added",
+          "text": "kamer_id naam"
+        },
+        {
+          "kind": "added",
+          "text": "1 Zee"
+        },
+        {
+          "kind": "added",
+          "text": "2 Duin"
+        },
+        {
+          "kind": "added",
+          "text": "3 Bos"
+        },
+        {
+          "kind": "added",
+          "text": "boekingen"
+        },
+        {
+          "kind": "added",
+          "text": "boeking_id kamer_id gast"
+        },
+        {
+          "kind": "added",
+          "text": "7 1 Ali"
+        },
+        {
+          "kind": "added",
+          "text": "8 3 Mies"
+        },
+        {
+          "kind": "added",
+          "text": "9 1 Tom"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT kamers.naam, boekingen.gast"
+        },
+        {
+          "kind": "added",
+          "text": "FROM kamers"
+        },
+        {
+          "kind": "added",
+          "text": "JOIN boekingen ON kamers.kamer_id = boekingen.kamer_id;"
+        },
+        {
+          "kind": "added",
+          "text": "De eigenaar zegt: \"Hiermee zie ik al mijn kamers.\" Beoordeel dat. Hoeveel rijen komen eruit?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "In welke vorm staat elke waarde tussen een openingstag en een sluittag?"
+        },
+        {
+          "kind": "added",
+          "text": "A. CSV"
+        },
+        {
+          "kind": "added",
+          "text": "B. JSON"
+        },
+        {
+          "kind": "added",
+          "text": "C. XML"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        }
+      ],
+      "path": "/toetsen/c/vwo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        },
+        {
+          "before": "page-9-spot-7-before.png",
+          "after": "page-9-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Informatie 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een sporthorloge bewaart elke minuut je hartslag. Een klasgenoot zegt: \"Dat is al informatie, want het zijn cijfers over mij.\" Beoordeel dat, en noem een vraag waarvoor deze cijfers wel informatie opleveren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een bibliotheek bewaart de datum van uitlenen bij het boek. Elk boek wordt vaak uitgeleend. Leg uit wat er misgaat en bij welk ding de datum wel hoort."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "planten = ["
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"varen\", \"water\": 3},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"cactus\", \"water\": 1},"
+        },
+        {
+          "kind": "added",
+          "text": "]"
+        },
+        {
+          "kind": "added",
+          "text": "schema = {}"
+        },
+        {
+          "kind": "added",
+          "text": "for plant in planten:"
+        },
+        {
+          "kind": "added",
+          "text": "schema[plant[\"naam\"]] = plant[\"water\"]"
+        },
+        {
+          "kind": "added",
+          "text": "print(schema)"
+        },
+        {
+          "kind": "added",
+          "text": "print(schema[\"cactus\"])"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lijst heeft 800 kaarten. Een lus zoekt van voor naar achter en stopt als de goede kaart gevonden is. Hoeveel kaarten bekijkt de lus als de kaart achteraan staat? En hoeveel als de gegevens in een dictionary staan, met de sleutel waarop je zoekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een slot heeft een rij schakelaars die elk aan of uit staan. Er moeten minstens 1000 verschillende codes zijn. Hoeveel schakelaars zijn er minstens nodig? Laat je berekening zien."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel bewaart de score in één byte met twee-complement. Een speler heeft 120 punten en haalt er 10 bij. Welke score staat er dan? Leg uit waarom, met het bereik van zo'n byte."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een meetapparaat neemt een hondenfluitje op. De toon is 22 000 Hz. Het apparaat meet 40 000 keer per seconde. Is dat genoeg? Leg uit met de regel, en noem een samplefrequentie die wel genoeg is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een notaris wil contracten kleiner bewaren en kiest compressie met verlies, \"want dat wordt het kleinst\". Beoordeel die keuze. Noem ook een bestand waarbij verlies wel kan, met een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een primaire sleutel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel fietsen heeft de kolommen fiets_id, merk, kleur en prijs. Schrijf een zoekopdracht die het merk en de prijs geeft van alle rode fietsen van hoogstens 300 euro."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "ritten"
+        },
+        {
+          "kind": "added",
+          "text": "rit_id lijn reizigers"
+        },
+        {
+          "kind": "added",
+          "text": "1 5 40"
+        },
+        {
+          "kind": "added",
+          "text": "2 8 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 5 25"
+        },
+        {
+          "kind": "added",
+          "text": "4 5 31"
+        },
+        {
+          "kind": "added",
+          "text": "5 8 50"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het resultaat op van elke zoekopdracht."
+        },
+        {
+          "kind": "added",
+          "text": "SELECT rit_id FROM ritten WHERE lijn = 5 ORDER BY reizigers DESC;"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT lijn, COUNT(*) FROM ritten GROUP BY lijn;"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een query geeft een antwoord zonder foutmelding. Sara zegt: \"Dan klopt het antwoord.\" Leg uit waarom dat niet zo hoeft te zijn en noem een manier om het antwoord te controleren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        }
+      ],
+      "path": "/toetsen/c/vwo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Informatie 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een sporthorloge bewaart elke minuut je hartslag. Een klasgenoot zegt: \"Dat is al informatie, want het zijn cijfers over mij.\" Beoordeel dat, en noem een vraag waarvoor deze cijfers wel informatie opleveren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een bibliotheek bewaart de datum van uitlenen bij het boek. Elk boek wordt vaak uitgeleend. Leg uit wat er misgaat en bij welk ding de datum wel hoort."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "planten = ["
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"varen\", \"water\": 3},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"cactus\", \"water\": 1},"
+        },
+        {
+          "kind": "added",
+          "text": "]"
+        },
+        {
+          "kind": "added",
+          "text": "schema = {}"
+        },
+        {
+          "kind": "added",
+          "text": "for plant in planten:"
+        },
+        {
+          "kind": "added",
+          "text": "schema[plant[\"naam\"]] = plant[\"water\"]"
+        },
+        {
+          "kind": "added",
+          "text": "print(schema)"
+        },
+        {
+          "kind": "added",
+          "text": "print(schema[\"cactus\"])"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lijst heeft 800 kaarten. Een lus zoekt van voor naar achter en stopt als de goede kaart gevonden is. Hoeveel kaarten bekijkt de lus als de kaart achteraan staat? En hoeveel als de gegevens in een dictionary staan, met de sleutel waarop je zoekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een slot heeft een rij schakelaars die elk aan of uit staan. Er moeten minstens 1000 verschillende codes zijn. Hoeveel schakelaars zijn er minstens nodig? Laat je berekening zien."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom past één hexadecimaal teken precies bij vier bits?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel bewaart de score in één byte met twee-complement. Een speler heeft 120 punten en haalt er 10 bij. Welke score staat er dan? Leg uit waarom, met het bereik van zo'n byte."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een meetapparaat neemt een hondenfluitje op. De toon is 22 000 Hz. Het apparaat meet 40 000 keer per seconde. Is dat genoeg? Leg uit met de regel, en noem een samplefrequentie die wel genoeg is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een notaris wil contracten kleiner bewaren en kiest compressie met verlies, \"want dat wordt het kleinst\". Beoordeel die keuze. Noem ook een bestand waarbij verlies wel kan, met een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een primaire sleutel?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel fietsen heeft de kolommen fiets_id, merk, kleur en prijs. Schrijf een zoekopdracht die het merk en de prijs geeft van alle rode fietsen van hoogstens 300 euro."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "ritten"
+        },
+        {
+          "kind": "added",
+          "text": "rit_id lijn reizigers"
+        },
+        {
+          "kind": "added",
+          "text": "1 5 40"
+        },
+        {
+          "kind": "added",
+          "text": "2 8 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 5 25"
+        },
+        {
+          "kind": "added",
+          "text": "4 5 31"
+        },
+        {
+          "kind": "added",
+          "text": "5 8 50"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het resultaat op van elke zoekopdracht."
+        },
+        {
+          "kind": "added",
+          "text": "SELECT rit_id FROM ritten WHERE lijn = 5 ORDER BY reizigers DESC;"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT lijn, COUNT(*) FROM ritten GROUP BY lijn;"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een query geeft een antwoord zonder foutmelding. Sara zegt: \"Dan klopt het antwoord.\" Leg uit waarom dat niet zo hoeft te zijn en noem een manier om het antwoord te controleren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        }
+      ],
+      "path": "/toetsen/c/vwo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "C Informatie"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "C Informatie"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {},
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {
+        "phone": true
+      },
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    }
+  ]
+}
