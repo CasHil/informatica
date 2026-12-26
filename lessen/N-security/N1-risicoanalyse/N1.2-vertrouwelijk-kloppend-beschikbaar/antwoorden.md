@@ -1,4 +1,4 @@
-# Antwoorden N1.2: Vertrouwelijk, kloppend, beschikbaar
+# Antwoorden N1.2: Wat beveilig je? Vertrouwelijk, kloppend, beschikbaar
 
 Alle rekenwerk en alle code is met Python 3 gecontroleerd.
 

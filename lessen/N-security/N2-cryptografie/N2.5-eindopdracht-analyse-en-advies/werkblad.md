@@ -1,4 +1,4 @@
-# Werkblad N2.5: Eindopdracht, analyse en advies voor een toepassing
+# Werkblad N2.5: Eindopdracht: beveiligingsadvies voor een echte toepassing
 
 Naam: ............................................  Klas: ..............
 

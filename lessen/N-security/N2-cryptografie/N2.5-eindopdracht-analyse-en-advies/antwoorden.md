@@ -1,4 +1,4 @@
-# Antwoorden N2.5: Eindopdracht, analyse en advies voor een toepassing
+# Antwoorden N2.5: Eindopdracht: beveiligingsadvies voor een echte toepassing
 
 Inhoud:
 

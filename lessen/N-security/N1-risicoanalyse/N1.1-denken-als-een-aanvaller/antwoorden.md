@@ -1,4 +1,4 @@
-# Antwoorden N1.1: Denken als een aanvaller
+# Antwoorden N1.1: Beveiliging: denken als een aanvaller
 
 ## Opdracht 0
 

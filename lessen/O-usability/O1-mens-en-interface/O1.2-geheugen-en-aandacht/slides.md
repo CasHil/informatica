@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "O1.2 Geheugen en aandacht"
+title: "O1.2 Geheugen en aandacht van de gebruiker"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
 layout: cover
 ---

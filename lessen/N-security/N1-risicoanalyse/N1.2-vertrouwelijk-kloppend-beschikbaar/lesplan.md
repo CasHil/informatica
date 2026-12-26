@@ -1,4 +1,4 @@
-# Lesplan N1.2: Vertrouwelijk, kloppend, beschikbaar
+# Lesplan N1.2: Wat beveilig je? Vertrouwelijk, kloppend, beschikbaar
 
 Geheim, kloppend en bereikbaar: verdeel tien punten voor een ziekenhuisdossier, een weer-app en je banksaldo. Alles even belangrijk vinden mag niet. De klas ontdekt dat het antwoord afhangt van wat er misgaat als het stukgaat. Daarna zien de leerlingen dat elke maatregel ook iets kost, en rekenen ze uit hoeveel uur storing er schuilgaat achter een mooi percentage.
 
@@ -10,8 +10,8 @@ Geheim, kloppend en bereikbaar: verdeel tien punten voor een ziekenhuisdossier, 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N1.1 Denken als een aanvaller |
-| **Volgende les** | N1.3 Kwetsbaarheden in software |
+| **Vorige les** | N1.1 Beveiliging: denken als een aanvaller |
+| **Volgende les** | N1.3 Kwetsbare software: hoe een aanvaller binnenkomt |
 | **Voorkennis** | de drie eigenschappen vertrouwelijkheid, integriteit en beschikbaarheid (E2.1); activum, aanvaller, bedreiging en kwetsbaarheid (N1.1); een functie met een parameter en `return` (D1.11), rekenen met haakjes en `/` (D1.4); alleen vwo-opdracht 5: `hashlib` en een hash (E2.3) |
 
 E2.1 liet de leerlingen gevallen indelen naar de eigenschap die geraakt wordt; dat herhaal je alleen in de ophaalvraag. Nieuw is dat de eigenschappen niet even zwaar wegen, dat een maatregel een andere eigenschap kan schaden en dat je beschikbaarheid kunt meten. Naast de vaktermen gebruik je de korte namen geheim, kloppend en bereikbaar; ze staan al bij de antwoorden van slide 2.

@@ -1,4 +1,4 @@
-# Werkblad N1.3: Kwetsbaarheden in software
+# Werkblad N1.3: Kwetsbare software: hoe een aanvaller binnenkomt
 
 Naam: ............................................  Klas: ..............
 

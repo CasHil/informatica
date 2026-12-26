@@ -1,4 +1,4 @@
-# Werkblad O1.4: Ontwerpen voor iedereen
+# Werkblad O1.4: Toegankelijk ontwerpen voor iedereen
 
 Naam: ............................................  Klas: ..............
 

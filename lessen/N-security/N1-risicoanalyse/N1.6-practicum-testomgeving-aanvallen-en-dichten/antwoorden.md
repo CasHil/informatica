@@ -1,4 +1,4 @@
-# Antwoorden N1.6: Een testomgeving aanvallen en dichten
+# Antwoorden N1.6: Practicum: een testomgeving aanvallen en beveiligen
 
 Alle code en alle uitvoer zijn met Python 3.13 gedraaid. De tests lopen eerst, de probes daarna, in hetzelfde bestand.
 

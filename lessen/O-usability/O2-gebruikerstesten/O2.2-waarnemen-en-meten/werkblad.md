@@ -1,4 +1,4 @@
-# Werkblad O2.2: Waarnemen en meten
+# Werkblad O2.2: Een gebruikerstest afnemen: waarnemen en meten
 
 Naam: ............................................  Klas: ..............
 

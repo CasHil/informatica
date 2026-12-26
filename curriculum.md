@@ -329,18 +329,18 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| N1.1 | [Denken als een aanvaller](lessen/N-security/N1-risicoanalyse/N1.1-denken-als-een-aanvaller/lesplan.md) | hv |
-| N1.2 | [Vertrouwelijk, kloppend, beschikbaar](lessen/N-security/N1-risicoanalyse/N1.2-vertrouwelijk-kloppend-beschikbaar/lesplan.md) | hv |
-| N1.3 | [Kwetsbaarheden in software](lessen/N-security/N1-risicoanalyse/N1.3-kwetsbaarheden-in-software/lesplan.md) | hv |
-| N1.4 | [Kwetsbaarheden in mensen](lessen/N-security/N1-risicoanalyse/N1.4-kwetsbaarheden-in-mensen/lesplan.md) | hv |
+| N1.1 | [Beveiliging: denken als een aanvaller](lessen/N-security/N1-risicoanalyse/N1.1-denken-als-een-aanvaller/lesplan.md) | hv |
+| N1.2 | [Wat beveilig je? Vertrouwelijk, kloppend, beschikbaar](lessen/N-security/N1-risicoanalyse/N1.2-vertrouwelijk-kloppend-beschikbaar/lesplan.md) | hv |
+| N1.3 | [Kwetsbare software: hoe een aanvaller binnenkomt](lessen/N-security/N1-risicoanalyse/N1.3-kwetsbaarheden-in-software/lesplan.md) | hv |
+| N1.4 | [Kwetsbare mensen: phishing en andere trucs](lessen/N-security/N1-risicoanalyse/N1.4-kwetsbaarheden-in-mensen/lesplan.md) | hv |
 | N1.5 | [Een risicoanalyse maken](lessen/N-security/N1-risicoanalyse/N1.5-een-risicoanalyse-maken/lesplan.md) | hv |
-| N2.1 | [Geheimschrift met één sleutel](lessen/N-security/N2-cryptografie/N2.1-geheimschrift-met-een-sleutel/lesplan.md) | hv |
-| N2.2 | [Geheimschrift met twee sleutels](lessen/N-security/N2-cryptografie/N2.2-geheimschrift-met-twee-sleutels/lesplan.md) | hv |
-| N2.3 | [Bewijzen wie je bent](lessen/N-security/N2-cryptografie/N2.3-bewijzen-wie-je-bent/lesplan.md) | hv |
-| N2.4 | [Organisatie: beleid, back-ups en oefenen](lessen/N-security/N2-cryptografie/N2.4-organisatie-beleid-backups-oefenen/lesplan.md) | hv |
-| N2.5 | [Eindopdracht: analyse en advies voor een echte toepassing](lessen/N-security/N2-cryptografie/N2.5-eindopdracht-analyse-en-advies/lesplan.md) | hv |
-| N2.6 | [Zo werkt RSA](lessen/N-security/N2-cryptografie/N2.6-zo-werkt-rsa/lesplan.md) | v |
-| N1.6 | [Practicum: een testomgeving aanvallen en dichten](lessen/N-security/N1-risicoanalyse/N1.6-practicum-testomgeving-aanvallen-en-dichten/lesplan.md) | v |
+| N2.1 | [Versleutelen met één sleutel](lessen/N-security/N2-cryptografie/N2.1-geheimschrift-met-een-sleutel/lesplan.md) | hv |
+| N2.2 | [Versleutelen met twee sleutels](lessen/N-security/N2-cryptografie/N2.2-geheimschrift-met-twee-sleutels/lesplan.md) | hv |
+| N2.3 | [Digitaal bewijzen wie je bent](lessen/N-security/N2-cryptografie/N2.3-bewijzen-wie-je-bent/lesplan.md) | hv |
+| N2.4 | [Beveiliging organiseren: beleid, back-ups en oefenen](lessen/N-security/N2-cryptografie/N2.4-organisatie-beleid-backups-oefenen/lesplan.md) | hv |
+| N2.5 | [Eindopdracht: beveiligingsadvies voor een echte toepassing](lessen/N-security/N2-cryptografie/N2.5-eindopdracht-analyse-en-advies/lesplan.md) | hv |
+| N2.6 | [Hoe RSA-versleuteling werkt](lessen/N-security/N2-cryptografie/N2.6-zo-werkt-rsa/lesplan.md) | v |
+| N1.6 | [Practicum: een testomgeving aanvallen en beveiligen](lessen/N-security/N1-risicoanalyse/N1.6-practicum-testomgeving-aanvallen-en-dichten/lesplan.md) | v |
 
 ### Groep 2: O tot en met R
 
@@ -349,17 +349,17 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | Code | Les | Niveau |
 | --- | --- | --- |
 | O1.1 | [Hoe je ogen een scherm lezen](lessen/O-usability/O1-mens-en-interface/O1.1-hoe-je-ogen-een-scherm-lezen/lesplan.md) | hv |
-| O1.2 | [Geheugen en aandacht](lessen/O-usability/O1-mens-en-interface/O1.2-geheugen-en-aandacht/lesplan.md) | hv |
-| O1.3 | [Mikken en kiezen: de wetten van Fitts en Hick](lessen/O-usability/O1-mens-en-interface/O1.3-mikken-en-kiezen/lesplan.md) | hv |
-| O1.4 | [Ontwerpen voor iedereen](lessen/O-usability/O1-mens-en-interface/O1.4-ontwerpen-voor-iedereen/lesplan.md) | hv |
+| O1.2 | [Geheugen en aandacht van de gebruiker](lessen/O-usability/O1-mens-en-interface/O1.2-geheugen-en-aandacht/lesplan.md) | hv |
+| O1.3 | [Snel de juiste knop raken: de wetten van Fitts en Hick](lessen/O-usability/O1-mens-en-interface/O1.3-mikken-en-kiezen/lesplan.md) | hv |
+| O1.4 | [Toegankelijk ontwerpen voor iedereen](lessen/O-usability/O1-mens-en-interface/O1.4-ontwerpen-voor-iedereen/lesplan.md) | hv |
 | O2.1 | [Een gebruikerstest opzetten](lessen/O-usability/O2-gebruikerstesten/O2.1-een-gebruikerstest-opzetten/lesplan.md) | hv |
-| O2.2 | [Waarnemen en meten](lessen/O-usability/O2-gebruikerstesten/O2.2-waarnemen-en-meten/lesplan.md) | hv |
-| O2.3 | [Van resultaten naar verbeterpunten](lessen/O-usability/O2-gebruikerstesten/O2.3-van-resultaten-naar-verbeterpunten/lesplan.md) | hv |
-| O3.1 | [Schetsen en prototypes](lessen/O-usability/O3-ontwerpen/O3.1-schetsen-en-prototypes/lesplan.md) | hv |
-| O3.2 | [Practicum: ontwerpen, testen, verbeteren](lessen/O-usability/O3-ontwerpen/O3.2-practicum-ontwerpen-testen-verbeteren/lesplan.md) | hv |
+| O2.2 | [Een gebruikerstest afnemen: waarnemen en meten](lessen/O-usability/O2-gebruikerstesten/O2.2-waarnemen-en-meten/lesplan.md) | hv |
+| O2.3 | [Van testresultaten naar verbeterpunten](lessen/O-usability/O2-gebruikerstesten/O2.3-van-resultaten-naar-verbeterpunten/lesplan.md) | hv |
+| O3.1 | [Schetsen en prototypes maken](lessen/O-usability/O3-ontwerpen/O3.1-schetsen-en-prototypes/lesplan.md) | hv |
+| O3.2 | [Practicum: een interface ontwerpen, testen en verbeteren](lessen/O-usability/O3-ontwerpen/O3.2-practicum-ontwerpen-testen-verbeteren/lesplan.md) | hv |
 | O3.3 | [Eindopdracht: een interface met onderbouwing](lessen/O-usability/O3-ontwerpen/O3.3-eindopdracht-interface-met-onderbouwing/lesplan.md) | hv |
-| O2.4 | [Twee versies vergelijken: wat mag je concluderen?](lessen/O-usability/O2-gebruikerstesten/O2.4-twee-versies-vergelijken/lesplan.md) | v |
-| O1.5 | [Mentale modellen](lessen/O-usability/O1-mens-en-interface/O1.5-mentale-modellen/lesplan.md) | v |
+| O2.4 | [Twee ontwerpen vergelijken: is B echt beter?](lessen/O-usability/O2-gebruikerstesten/O2.4-twee-versies-vergelijken/lesplan.md) | v |
+| O1.5 | [Mentale modellen: wat verwacht de gebruiker?](lessen/O-usability/O1-mens-en-interface/O1.5-mentale-modellen/lesplan.md) | v |
 
 #### P: User experience
 

@@ -10,8 +10,8 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O1.4 Ontwerpen voor iedereen |
-| **Volgende les** | O2.2 Waarnemen en meten |
+| **Vorige les** | O1.4 Toegankelijk ontwerpen voor iedereen |
+| **Volgende les** | O2.2 Een gebruikerstest afnemen: waarnemen en meten |
 | **Voorkennis** | een test met drie regels (geef een taak, laat hardop denken, zwijg), een waarneming tegenover een oordeel, tester, taak, bekend gebrek en "vijf testers vinden veel" (P.10); drie delen per probleem en de ernstschaal 1 tot 4 (F1.1, F1.3); persoonsgegevens en toestemming (F3.2); vwo: de formule van Nielsen en Landauer (P.10, opdracht 5); alleen voor opdracht 3c: `while` (D1.7) |
 
 De drie regels van een test, waarneming tegenover oordeel en toestemming kent de klas uit P.10 en F3.2; die herhaal je niet. Nieuw zijn het scenario, de testvraag met succescriterium, de doelgroep, het draaiboek en de proefronde. O2.2 gebruikt het testplan van Leesplein uit deze les verder. Ging vraag 2 van het exit-ticket van O1.4 slecht, stel dan op slide 2 één extra contrastvraag ("#888888 op wit is 3,54 : 1: haalt gewone tekst dat?") en haal die minuut van het zelfstandig werken af.

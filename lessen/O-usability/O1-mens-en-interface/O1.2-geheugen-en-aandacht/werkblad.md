@@ -1,4 +1,4 @@
-# Werkblad O1.2: Geheugen en aandacht
+# Werkblad O1.2: Geheugen en aandacht van de gebruiker
 
 Naam: ............................................  Klas: ..............
 

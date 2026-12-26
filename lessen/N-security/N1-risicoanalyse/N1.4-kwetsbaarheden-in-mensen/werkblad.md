@@ -1,4 +1,4 @@
-# Werkblad N1.4: Kwetsbaarheden in mensen
+# Werkblad N1.4: Kwetsbare mensen: phishing en andere trucs
 
 Naam: ............................................  Klas: ..............
 

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "N2.5 Eindopdracht: analyse en advies voor een echte toepassing"
+title: "N2.5 Eindopdracht: beveiligingsadvies voor een echte toepassing"
 info: Informatica havo/vwo, keuzethema N Security. Eindopdracht.
 layout: cover
 ---

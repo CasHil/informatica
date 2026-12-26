@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "O3.2 Practicum: ontwerpen, testen, verbeteren"
+title: "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O3 Ontwerp.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Practicum in tweetallen
 
 <!--
-Les O3.2, een practicumles. Vorige les: O3.1 Schetsen en prototypes. Volgende les: O3.3 Eindopdracht.
+Les O3.2, een practicumles. Vorige les: O3.1 Schetsen en prototypes maken. Volgende les: O3.3 Eindopdracht.
 Klaarleggen: werkblad O3.2 (één per leerling, het dossier), papier en stiften, kaartjes voor de schermen, wisbordjes, briefjes voor het exit-ticket. Een computer met `prototype.py` en `klikbaar.html` (uit deze map) voor wie een klikbaar prototype wil; papier is de standaard.
 Groepen van vier: twee tweetallen die elkaar testen. Bij een oneven aantal tweetallen speel ik zelf tester of maak ik één groep van zes (zie lesplan).
 De apps in dit practicum zijn Studieplek, Broodkar, Roosterbord en Fietsklik.

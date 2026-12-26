@@ -1,4 +1,4 @@
-# Antwoorden N2.6: Zo werkt RSA
+# Antwoorden N2.6: Hoe RSA-versleuteling werkt
 
 Alle getallen zijn met Python nagerekend (Python 3.13; elke versie vanaf 3.8 geeft hetzelfde).
 

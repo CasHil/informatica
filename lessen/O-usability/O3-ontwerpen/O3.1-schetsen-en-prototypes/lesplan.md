@@ -1,4 +1,4 @@
-# Lesplan O3.1: Schetsen en prototypes
+# Lesplan O3.1: Schetsen en prototypes maken
 
 Teken een scherm waarop je een lening verlengt. Geef het aan je buur, die tikt met zijn vinger, en jij zegt niets. Dan blijkt al snel dat er een scherm ontbreekt. Met een paar velletjes papier vindt de klas fouten die in een echte app veel tijd hadden gekost. De leerlingen maken daarna een compleet prototype van papier, ook voor als er iets mislukt.
 
@@ -10,8 +10,8 @@ Teken een scherm waarop je een lening verlengt. Geef het aan je buur, die tikt m
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O2.3 Van resultaten naar verbeterpunten |
-| **Volgende les** | O3.2 Practicum: ontwerpen, testen, verbeteren |
+| **Vorige les** | O2.3 Van testresultaten naar verbeterpunten |
+| **Volgende les** | O3.2 Practicum: een interface ontwerpen, testen en verbeteren |
 | **Voorkennis** | een verbeterpunt in drie delen: probleem met bewijs, verandering, controle (O2.3); een test met hardop denken en zwijgen (O2.1, P.10); een melding in gewone taal als regel 9 (F1.2); voor opdracht 4 de modellen van O1.1 tot en met O1.4 (opvallen, groeperen, werkgeheugen, herkennen, aandacht, Fitts, Hick, kleur en contrast) |
 
 Leenbox, de klok bij Verlengen en afzeggen zonder vraag komen uit O2.3. Zwijgen en hardop laten denken komen uit P.10. Opdracht 4 gebruikt de modellen van O1.1 tot en met O1.4 (de tabel staat op het werkblad) en is de aanloop naar de onderbouwing in O3.3. De leerlingen hebben geen computer nodig: het prototype is van papier.

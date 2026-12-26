@@ -1,4 +1,4 @@
-# Lesplan O1.5: Mentale modellen
+# Lesplan O1.5: Mentale modellen: wat verwacht de gebruiker?
 
 Het is 12 graden in de kamer en je wilt snel 20. Zet je de thermostaat dan op 30? De meeste leerlingen denken dat dat helpt, en het klopt niet. In hun hoofd is de thermostaat een kraan, in het echt is hij een schakelaar. Je vwo-leerlingen onderzoeken hoe zulke ideeën ontstaan, waarom ze zo logisch lijken en hoe een scherm mensen op het juiste spoor kan zetten.
 
@@ -10,7 +10,7 @@ Het is 12 graden in de kamer en je wilt snel 20. Zet je de thermostaat dan op 30
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O2.4 Twee versies vergelijken (er is niets uit O2.4 nodig) |
+| **Vorige les** | O2.4 Twee ontwerpen vergelijken: is B echt beter? (er is niets uit O2.4 nodig) |
 | **Volgende les** | geen vaste volgende les: O1.5 is de laatste les van thema O |
 | **Voorkennis** | een model is een vereenvoudigd plaatje waarmee je iets voorspelt (O1.1); de tien vuistregels, vooral regel 1 (F1.2) en het beoordelen van een interface (F1.3); alleen voor opdracht 4: `if` en `while` (D1.5, D1.7) en functies met `return` (D1.10, D1.11) |
 

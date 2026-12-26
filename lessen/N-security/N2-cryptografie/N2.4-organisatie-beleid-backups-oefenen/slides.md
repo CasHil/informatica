@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "N2.4 Organisatie: beleid, back-ups en oefenen"
+title: "N2.4 Beveiliging organiseren: beleid, back-ups en oefenen"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen.
 layout: cover
 ---

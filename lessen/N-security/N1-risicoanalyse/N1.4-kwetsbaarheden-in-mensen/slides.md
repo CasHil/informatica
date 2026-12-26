@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "N1.4 Kwetsbaarheden in mensen"
+title: "N1.4 Kwetsbare mensen: phishing en andere trucs"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
 ---

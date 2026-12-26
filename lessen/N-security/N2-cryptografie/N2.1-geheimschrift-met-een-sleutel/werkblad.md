@@ -1,4 +1,4 @@
-# Werkblad N2.1: Geheimschrift met één sleutel
+# Werkblad N2.1: Versleutelen met één sleutel
 
 Naam: ............................................  Klas: ..............
 

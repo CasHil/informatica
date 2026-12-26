@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "N1.6 Practicum: een testomgeving aanvallen en dichten"
+title: "N1.6 Practicum: een testomgeving aanvallen en beveiligen"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse. Alleen vwo.
 layout: cover
 ---

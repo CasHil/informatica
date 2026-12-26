@@ -1,4 +1,4 @@
-# Antwoorden O3.1: Schetsen en prototypes
+# Antwoorden O3.1: Schetsen en prototypes maken
 
 Bij ontwerpopdrachten is er niet één goed antwoord. Hieronder staan voorbeelden en wat een antwoord moet hebben.
 

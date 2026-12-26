@@ -1,4 +1,4 @@
-# Lesplan O1.3: Mikken en kiezen: de wetten van Fitts en Hick
+# Lesplan O1.3: Snel de juiste knop raken: de wetten van Fitts en Hick
 
 Tien seconden zo snel mogelijk heen en weer tikken met je pen, op vier verschillende borden. Welk bord gaat het snelst? Tweetallen voorspellen het eerst en meten het dan. Ver weg en smal blijkt dubbel lastig. De leerlingen gebruiken dat om knoppen op een betere plek te zetten en voorspellen ook hoeveel tijd het kost als je iemand meer keuzes geeft.
 
@@ -10,8 +10,8 @@ Tien seconden zo snel mogelijk heen en weer tikken met je pen, op vier verschill
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O1.2 Geheugen en aandacht |
-| **Volgende les** | O1.4 Ontwerpen voor iedereen |
+| **Vorige les** | O1.2 Geheugen en aandacht van de gebruiker |
+| **Volgende les** | O1.4 Toegankelijk ontwerpen voor iedereen |
 | **Voorkennis** | model, biologisch en cognitief model (O1.1); werkgeheugen en brokken (O1.2); "elke verdubbeling is één halvering erbij" bij binair zoeken (B1.3; vwo kent daar ook log2); regel 5 van de vuistregels, foutpreventie (F1.2) |
 
 Er is geen computer nodig. Havo vergelijkt met de verhouding D : W, vwo rekent ook met de logaritme.

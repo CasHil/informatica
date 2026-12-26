@@ -1,4 +1,4 @@
-# Antwoorden O2.3: Van resultaten naar verbeterpunten
+# Antwoorden O2.3: Van testresultaten naar verbeterpunten
 
 ## Opdracht 1
 

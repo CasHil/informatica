@@ -1,4 +1,4 @@
-# Lesplan O2.4: Twee versies vergelijken, wat mag je concluderen?
+# Lesplan O2.4: Twee ontwerpen vergelijken: is B echt beter?
 
 Twee knoppen die precies gelijk zijn, en toch wint de ene met 8 tegen 6. Tweetallen spelen de test na met een dobbelsteen en zien hoe vaak toeval een winnaar maakt. Wanneer mag je dan wél zeggen dat een versie beter is? Je vwo-leerlingen laten Python duizend keer schudden, lezen af wat de kans op toeval is en kiezen een conclusie die niet te veel belooft.
 
@@ -10,8 +10,8 @@ Twee knoppen die precies gelijk zijn, en toch wint de ene met 8 tegen 6. Tweetal
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O2.3 Van resultaten naar verbeterpunten |
-| **Volgende les** | O1.5 Mentale modellen (ander onderwerp; deze les wordt daar niet hervat) |
+| **Vorige les** | O2.3 Van testresultaten naar verbeterpunten |
+| **Volgende les** | O1.5 Mentale modellen: wat verwacht de gebruiker? (ander onderwerp; deze les wordt daar niet hervat) |
 | **Voorkennis** | een meting (een getal dat een tweede waarnemer ook vindt) en "taak gelukt" als ja of nee per tester, geteld als "x van n" (O2.2); een controle bij de volgende test, de nieuwe versie tegenover de oude (O2.3); `for` met `range()` (D1.8); lijsten en `append` (D1.13); `import random` en `random.shuffle`, dat de lijst zelf verandert en niets teruggeeft (D1.21); de variabele `vaker = vaker + 1` als teller (D1.2, D1.14) |
 
 De klas kent geen statistiek, wel percentages. "Taak gelukt" (ja of nee per tester) komt uit O2.2, de controle bij de volgende test uit O2.3. Drie dingen in de code geef je als regel, zonder uitleg: `[1] * 28` (een lijst met 28 enen), `sum(...)` (de getallen optellen) en `pot[:20]` en `pot[20:]` (de eerste 20 elementen en de rest). De leerlingen schrijven geen code; ze veranderen alleen de getallen bovenaan.

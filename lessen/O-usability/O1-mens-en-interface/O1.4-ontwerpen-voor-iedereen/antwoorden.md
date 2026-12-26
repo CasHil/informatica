@@ -1,4 +1,4 @@
-# Antwoorden O1.4: Ontwerpen voor iedereen
+# Antwoorden O1.4: Toegankelijk ontwerpen voor iedereen
 
 Alle getallen zijn nagerekend met de Python-code van opdracht 5.
 

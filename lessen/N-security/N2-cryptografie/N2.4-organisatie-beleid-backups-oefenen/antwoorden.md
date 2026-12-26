@@ -1,4 +1,4 @@
-# Antwoorden N2.4: Organisatie: beleid, back-ups en oefenen
+# Antwoorden N2.4: Beveiliging organiseren: beleid, back-ups en oefenen
 
 Alle getallen zijn nagerekend met Python 3 (`%` over de klok, de bedragen van opdracht 3).
 

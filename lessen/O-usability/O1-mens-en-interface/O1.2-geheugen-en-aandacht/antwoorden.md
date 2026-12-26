@@ -1,4 +1,4 @@
-# Antwoorden O1.2: Geheugen en aandacht
+# Antwoorden O1.2: Geheugen en aandacht van de gebruiker
 
 ## Opdracht 1
 

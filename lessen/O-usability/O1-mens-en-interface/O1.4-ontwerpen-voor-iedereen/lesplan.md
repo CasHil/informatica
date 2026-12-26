@@ -1,4 +1,4 @@
-# Lesplan O1.4: Ontwerpen voor iedereen
+# Lesplan O1.4: Toegankelijk ontwerpen voor iedereen
 
 Hoeveel treinen zijn er vertraagd? Drie, dat zie je zo aan de kleur. Tot jij het bord laat zien zoals iemand het ziet die rood en groen verwart. Nu moet de klas gokken. De leerlingen ontdekken waarom je nooit alleen met kleur iets mag vertellen. Ze beoordelen of tekst genoeg afsteekt en bedenken aanpassingen waar uiteindelijk bijna iedereen iets aan heeft.
 
@@ -10,7 +10,7 @@ Hoeveel treinen zijn er vertraagd? Drie, dat zie je zo aan de kleur. Tot jij het
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O1.3 Mikken en kiezen: de wetten van Fitts en Hick |
+| **Vorige les** | O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick |
 | **Volgende les** | O2.1 Een gebruikerstest opzetten |
 | **Voorkennis** | de tien vuistregels, vooral regel 6 en 9 (F1.2); een kleur als drie getallen rood, groen en blauw (C4.4); een functie met `return` (D1.10 en D1.11, alleen voor opdracht 5) |
 

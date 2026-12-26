@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "O1.4 Ontwerpen voor iedereen"
+title: "O1.4 Toegankelijk ontwerpen voor iedereen"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
 layout: cover
 ---

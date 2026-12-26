@@ -1,4 +1,4 @@
-# Werkblad N1.2: Vertrouwelijk, kloppend, beschikbaar
+# Werkblad N1.2: Wat beveilig je? Vertrouwelijk, kloppend, beschikbaar
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Werkblad O1.3: Mikken en kiezen
+# Werkblad O1.3: Snel de juiste knop raken: de wetten van Fitts en Hick
 
 Naam: ............................................  Klas: ..............
 

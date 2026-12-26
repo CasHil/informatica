@@ -1,4 +1,4 @@
-# Werkblad O3.3: Eindopdracht, een interface met onderbouwing
+# Werkblad O3.3: Eindopdracht: een interface met onderbouwing
 
 Naam: ............................................  Klas: ..............
 

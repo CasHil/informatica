@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "O2.3 Van resultaten naar verbeterpunten"
+title: "O2.3 Van testresultaten naar verbeterpunten"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O2 Gebruikersonderzoek.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Van testnotities naar verbeterpunten
 
 <!--
-Les O2.3. Vorige les: O2.2 Waarnemen en meten. Volgende les: O3.1 Schetsen en prototypes.
+Les O2.3. Vorige les: O2.2 Een gebruikerstest afnemen: waarnemen en meten. Volgende les: O3.1 Schetsen en prototypes maken.
 Klaarleggen: wisbordjes en stiften, werkblad O2.3 (één per leerling, met de twaalf notities van Leenbox en de tien notities van Kluis), briefjes voor het exit-ticket. Geen computers voor de leerlingen.
 -->
 

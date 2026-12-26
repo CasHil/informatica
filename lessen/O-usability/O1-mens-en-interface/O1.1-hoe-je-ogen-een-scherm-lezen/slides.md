@@ -12,7 +12,7 @@ layout: cover
 Mens en interface
 
 <!--
-Les O1.1, de eerste les van keuzethema O Usability. Vorige les: F1.3 (kern), of een andere les in het keuzegedeelte. Volgende les: O1.2 Geheugen en aandacht.
+Les O1.1, de eerste les van keuzethema O Usability. Vorige les: F1.3 (kern), of een andere les in het keuzegedeelte. Volgende les: O1.2 Geheugen en aandacht van de gebruiker.
 Klaarleggen: wisbordjes en stiften, werkblad O1.1 (één per leerling), exit-tickets, een liniaal per leerling (opdracht 2).
 Ik zeg in één zin wat dit thema is: in F1 beoordeelde je interfaces met vuistregels. In thema O vragen we waarom die regels kloppen: wat doen oog en brein van de gebruiker?
 -->

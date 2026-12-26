@@ -1,4 +1,4 @@
-# Antwoorden O2.4: Twee versies vergelijken
+# Antwoorden O2.4: Twee ontwerpen vergelijken: is B echt beter?
 
 Alle toevalskansen zijn exact uitgerekend (hypergeometrische verdeling) en met de schudtest gecontroleerd. De uitvoer van een leerling wijkt per keer iets af. Een uitvoer binnen 0,03 van het antwoord is goed, als de conclusie hetzelfde is.
 

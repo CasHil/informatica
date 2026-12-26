@@ -1,4 +1,4 @@
-# Werkblad O1.5: Mentale modellen
+# Werkblad O1.5: Mentale modellen: wat verwacht de gebruiker?
 
 Naam: ............................................  Klas: ..............
 

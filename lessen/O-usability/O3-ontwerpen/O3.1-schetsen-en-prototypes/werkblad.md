@@ -1,4 +1,4 @@
-# Werkblad O3.1: Schetsen en prototypes
+# Werkblad O3.1: Schetsen en prototypes maken
 
 Naam: ............................................  Klas: ..............
 

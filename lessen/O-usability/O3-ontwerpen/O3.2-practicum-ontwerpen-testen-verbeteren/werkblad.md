@@ -1,4 +1,4 @@
-# Werkblad O3.2: Practicum ontwerpen, testen, verbeteren (het dossier)
+# Werkblad O3.2: Practicum: een interface ontwerpen, testen en verbeteren
 
 Namen: ............................................ en ............................................  Klas: ..............
 

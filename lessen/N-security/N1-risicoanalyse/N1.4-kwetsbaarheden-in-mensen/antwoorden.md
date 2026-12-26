@@ -1,4 +1,4 @@
-# Antwoorden N1.4: Kwetsbaarheden in mensen
+# Antwoorden N1.4: Kwetsbare mensen: phishing en andere trucs
 
 Alle getallen zijn met Python nagerekend. Formule: kans = 1 min (1 min p) tot de macht n.
 

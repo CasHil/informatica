@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "O1.5 Mentale modellen"
+title: "O1.5 Mentale modellen: wat verwacht de gebruiker?"
 info: Informatica vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
 layout: cover
 ---

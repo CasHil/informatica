@@ -1,4 +1,4 @@
-# Werkblad N2.2: Geheimschrift met twee sleutels
+# Werkblad N2.2: Versleutelen met twee sleutels
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Lesplan N2.6: Zo werkt RSA
+# Lesplan N2.6: Hoe RSA-versleuteling werkt
 
 De halve klas vermenigvuldigt twee priemgetallen, de andere helft moet uit zo'n uitkomst de twee getallen terugvinden. De eersten zijn na een halve minuut klaar, de rest zit nog te puzzelen. Op dat verschil steunt RSA. Je vwo-leerlingen maken met kleine getallen zelf een sleutelpaar, versleutelen een letter en krijgen hem weer terug. Ook leggen ze uit waarom een aanvaller vastloopt.
 
@@ -10,7 +10,7 @@ De halve klas vermenigvuldigt twee priemgetallen, de andere helft moet uit zo'n 
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N2.5 Eindopdracht: analyse en advies voor een echte toepassing (de laatste hv-les van het thema); inhoudelijk leunt deze les op N2.2 en N2.3 |
+| **Vorige les** | N2.5 Eindopdracht: beveiligingsadvies voor een echte toepassing (de laatste hv-les van het thema); inhoudelijk leunt deze les op N2.2 en N2.3 |
 | **Volgende les** | geen in het thema (N1.6 is de andere vwo-les; die staat los van deze) |
 | **Voorkennis** | het open slot en de private sleutel, het kistje dat alleen Sam kan openen (E2.2, N2.2); de rest bij deling `%` en machtsverheffen `**` (D1.4); `while` (D1.7); `for` over een tekst (D1.15); een functie met `return` (D1.11); een lijst met `append` (D1.13) en een dictionary (D1.16), alleen opdracht 2 en 5; de woorden activum, kwetsbaarheid, bedreiging en risico uit N1.1 en N1.5, alleen op slide 16 |
 

@@ -1,4 +1,4 @@
-# Lesplan N2.3: Bewijzen wie je bent
+# Lesplan N2.3: Digitaal bewijzen wie je bent
 
 "Geef Noor 5 euro", met een handtekening eronder. De buur krijgt het briefje en maakt er 50 van. Zo makkelijk gaat dat op papier. De klas zoekt een stempel die van het bericht zelf afhangt, zodat elke verandering opvalt. De leerlingen begrijpen daarna hoe een digitale handtekening werkt, hoe je weet van wie een slot is en hoe je inlogt zonder je geheim te versturen.
 
@@ -10,8 +10,8 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N2.2 Geheimschrift met twee sleutels |
-| **Volgende les** | N2.4 Organisatie: beleid, back-ups en oefenen |
+| **Vorige les** | N2.2 Versleutelen met twee sleutels |
+| **Volgende les** | N2.4 Beveiliging organiseren: beleid, back-ups en oefenen |
 | **Voorkennis** | de hash als vingerafdruk (een kleine verandering geeft een totaal andere hash) en een site die een hash bewaart in plaats van het wachtwoord (E2.3); het sleutelpaar met open slot en private sleutel, en dat een open slot openbaar mag zijn (E2.2, N2.2); het slotje bij HTTPS (E2.2); een bibliotheek importeren (D1.21) en een functie met `return` (D1.11), alleen opdracht 2 en 5 |
 
 **Aansluiting.** N2.2 gaf het sleutelpaar, de regel dat een open slot openbaar mag zijn en de slotvraag "hoe weet Noor dat het open slot echt van Sam is?". E2.2 liet het slotje van HTTPS zien, E2.3 de hash en de tweede stap. Wie L4.2 (TLS) deed, kent het slotje al; voor die klas is slide 10 een verdieping.

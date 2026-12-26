@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "O2.2 Waarnemen en meten"
+title: "O2.2 Een gebruikerstest afnemen: waarnemen en meten"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O2 Gebruikersonderzoek.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Van wat je ziet naar een getal
 
 <!--
-Les O2.2. Vorige les: O2.1 Een gebruikerstest opzetten. Volgende les: O2.3 Van resultaten naar verbeterpunten.
+Les O2.2. Vorige les: O2.1 Een gebruikerstest opzetten. Volgende les: O2.3 Van testresultaten naar verbeterpunten.
 Klaarleggen: wisbordjes en stiften, werkblad O2.2 (één per leerling), exit-tickets.
 -->
 

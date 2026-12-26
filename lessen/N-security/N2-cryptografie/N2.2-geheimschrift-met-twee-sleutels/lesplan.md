@@ -1,4 +1,4 @@
-# Lesplan N2.2: Geheimschrift met twee sleutels
+# Lesplan N2.2: Versleutelen met twee sleutels
 
 Zes vrienden willen elkaar geheime berichten sturen, en elk tweetal heeft een eigen sleutel nodig. Hoeveel zijn dat er? Vijftien, en met een hele school loopt het compleet uit de hand. Met een open slot en een eigen sleutel per persoon is het probleem weg. De leerlingen ontdekken met een wedstrijd waarom zo'n slot openbaar mag zijn, en kiezen wat in welke situatie past.
 
@@ -10,8 +10,8 @@ Zes vrienden willen elkaar geheime berichten sturen, en elk tweetal heeft een ei
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N2.1 Geheimschrift met één sleutel |
-| **Volgende les** | N2.3 Bewijzen wie je bent |
+| **Vorige les** | N2.1 Versleutelen met één sleutel |
+| **Volgende les** | N2.3 Digitaal bewijzen wie je bent |
 | **Voorkennis** | het hangslot met een open slot (publieke sleutel) en een eigen sleutel (private sleutel), HTTPS met een sessiesleutel en de sleutel afspreken met een vreemde (E2.2); de drie eigenschappen en de bedreiging afluisteren (E2.1); rest bij deling, `%` en `//` (D1.4); lineair en binair zoeken met het aantal stappen (B1.2, B1.3); `for` en `while` (D1.7, D1.8) en een dictionary (D1.16), alleen opdracht 5 en 6 |
 
 **Aansluiting.** N2.1 eindigde met de vraag "hoe krijgt de ander de sleutel?"; het hangslot uit E2.2 is het antwoord. Van N2.1 gebruikt deze les alleen "één sleutel voor versleutelen en ontsleutelen". De woorden zijn "gedeelde sleutel" en "sleutelpaar"; symmetrisch en asymmetrisch staan alleen tussen haakjes op het werkblad.

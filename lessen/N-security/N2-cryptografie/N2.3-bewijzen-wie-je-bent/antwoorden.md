@@ -1,4 +1,4 @@
-# Antwoorden N2.3: Bewijzen wie je bent
+# Antwoorden N2.3: Digitaal bewijzen wie je bent
 
 Alle hashes en stempels zijn berekend met Python 3 (`hashlib.sha256`, `hmac`, eerste 8 tekens).
 

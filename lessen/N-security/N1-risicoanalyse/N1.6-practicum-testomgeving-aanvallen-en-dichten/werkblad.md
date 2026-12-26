@@ -1,4 +1,4 @@
-# Werkblad N1.6: Een testomgeving aanvallen en dichten
+# Werkblad N1.6: Practicum: een testomgeving aanvallen en beveiligen
 
 Naam: ............................................  Klas: ..............
 

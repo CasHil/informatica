@@ -1,4 +1,4 @@
-# Antwoorden O2.2: Waarnemen en meten
+# Antwoorden O2.2: Een gebruikerstest afnemen: waarnemen en meten
 
 ## Opdracht 1
 

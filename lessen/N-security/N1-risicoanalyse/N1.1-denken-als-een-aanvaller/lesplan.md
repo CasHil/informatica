@@ -1,4 +1,4 @@
-# Lesplan N1.1: Denken als een aanvaller
+# Lesplan N1.1: Beveiliging: denken als een aanvaller
 
 Een slimme fietsenstalling: je opent het slot met je telefoon, een camera kijkt mee en de beheerder ziet wie er staat. Waar kan dat allemaal misgaan? Tweetallen schrijven zo veel mogelijk plekken op en missen er meestal een paar, vaak die waar mensen werken. Daarna kijken ze door de ogen van een dief, een buurman en een oud-medewerker. Zo leren ze een systeem onderzoeken zoals een aanvaller dat doet.
 
@@ -11,7 +11,7 @@ Een slimme fietsenstalling: je opent het slot met je telefoon, een camera kijkt 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen in N; uit de kern E2.3 Wachtwoorden veilig opslaan en andere beveiliging (en F4.2 voor de mens) |
-| **Volgende les** | N1.2 Vertrouwelijk, kloppend, beschikbaar |
+| **Volgende les** | N1.2 Wat beveilig je? Vertrouwelijk, kloppend, beschikbaar |
 | **Voorkennis** | de drie eigenschappen vertrouwelijkheid, integriteit en beschikbaarheid, de bedreiging afluisteren en de drie lagen (E2.1); social engineering als vorm van misbruik van de mens (F4.1, alleen als voorbeeld); een lijst van dictionaries met een lijst als waarde, `len()`, een `for`-lus over een lijst met een teller (D1.8, D1.14, D1.16, D1.17); de lus over een dictionary is niet nodig, want die is voor havo geen leerstof (D1.16) |
 
 Deze les geeft de kernwoorden die elke volgende les van thema N gebruikt: aanvalsoppervlak, activum, aanvaller met motief, kwetsbaarheid en bedreiging. In E2.1 heette een kwetsbaarheid nog "de zwakke plek"; hier krijgt die zijn vaste naam, en een bedreiging wordt preciezer: wat een aanvaller met een kwetsbaarheid kan doen. Kans en schade (N1.5), menselijke zwakke plekken in detail (N1.4) en maatregelen (N2) komen later.

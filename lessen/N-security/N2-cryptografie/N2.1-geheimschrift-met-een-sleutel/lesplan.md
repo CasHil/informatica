@@ -1,4 +1,4 @@
-# Lesplan N2.1: Geheimschrift met één sleutel
+# Lesplan N2.1: Versleutelen met één sleutel
 
 Er zijn meer manieren om het alfabet te husselen dan een computer in miljoenen jaren kan proberen. Dat moet wel veilig zijn. Toch kraakt je klas zo'n briefje in een paar minuten, door de letters te tellen. De code verandert wel de letters, maar niet hoe vaak ze voorkomen. Daarna versleutelen de leerlingen met een sleutelwoord en beoordelen ze welke geheimschriften nog een patroon verraden.
 
@@ -11,7 +11,7 @@ Er zijn meer manieren om het alfabet te husselen dan een computer in miljoenen j
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | N1.5 Een risicoanalyse maken |
-| **Volgende les** | N2.2 Geheimschrift met twee sleutels |
+| **Volgende les** | N2.2 Versleutelen met twee sleutels |
 | **Voorkennis** | uit E2.2: een Caesar-code met sleutel 1 tot en met 25, dat de sleutel het geheim is en niet de methode, dat een computer 25 sleutels direct probeert, en het sleutelprobleem; `%` en tekst als rij tekens (D1.4, D1.15), een dictionary (D1.16, alleen opdracht 6); `.find` op een tekst is nieuw en wordt in opdracht 6 zelf in één zin uitgelegd |
 
 **Aansluiting.** N1.5 leerde dat je bij een hoog risico een maatregel kiest; versleuteling is de maatregel bij "iemand leest mee" (vertrouwelijkheid, E2.1). Is N1.5 niet gedaan, dan werkt de les ook, want dat risico kennen ze uit E2.1. De slotvraag (hoe krijgt de ander de sleutel?) komt uit E2.2 en is de opstap naar N2.2.

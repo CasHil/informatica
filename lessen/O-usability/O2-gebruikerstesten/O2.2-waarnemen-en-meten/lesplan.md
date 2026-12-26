@@ -1,4 +1,4 @@
-# Lesplan O2.2: Waarnemen en meten
+# Lesplan O2.2: Een gebruikerstest afnemen: waarnemen en meten
 
 De hele klas kijkt naar dezelfde test van Yara, met een klok erbij. Hoe lang deed ze erover, en hoeveel fouten maakte ze? Iedereen komt op iets anders uit. Wanneer start je eigenlijk, en wat telt als fout? De leerlingen spreken regels af tot twee kijkers hetzelfde opschrijven. Daarna kiezen ze wat je meet bij welke vraag, en berekenen ze hoe tevreden gebruikers zijn.
 
@@ -11,7 +11,7 @@ De hele klas kijkt naar dezelfde test van Yara, met een klok erbij. Hoe lang dee
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | O2.1 Een gebruikerstest opzetten |
-| **Volgende les** | O2.3 Van resultaten naar verbeterpunten |
+| **Volgende les** | O2.3 Van testresultaten naar verbeterpunten |
 | **Voorkennis** | een testvraag met succescriterium ("gelukt bij 4 van de 5 testers binnen 2 minuten"), een taak als scenario, tester, draaiboek, proefronde (O2.1); een waarneming tegenover een oordeel, notulist, tester, taak (P.10); alleen voor opdracht 5: een functie met een lus over `range(len(...))` en `%` (D1.4, D1.8, D1.11, D1.14) |
 
 De klas gebruikt de app Leesplein uit O2.1. Yara (slide 3) doet taak B van O2.1. De leerlingen doen vandaag geen eigen test: ze oefenen met de sessies van Yara, Daan en Mees. O2.3 gaat verder met "x van 5 testers" en de opmerkingen op het telblad; O2.4 (vwo) met "een meting is een getal dat iedere waarnemer vindt".

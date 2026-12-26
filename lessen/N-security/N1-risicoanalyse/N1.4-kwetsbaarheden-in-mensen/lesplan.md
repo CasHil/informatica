@@ -1,4 +1,4 @@
-# Lesplan N1.4: Kwetsbaarheden in mensen
+# Lesplan N1.4: Kwetsbare mensen: phishing en andere trucs
 
 Honderd medewerkers krijgen een nepmail, en elk van hen klikt maar in één op de twintig gevallen. Hoe groot is de kans dat het ergens misgaat? Bijna zeker, en dat verwacht niemand. De klas ziet het gebeuren bij een klein en een groot bedrijf. De leerlingen rekenen het na, onderscheiden drie soorten menselijke fouten en kiezen per soort iets wat echt helpt.
 
@@ -10,7 +10,7 @@ Honderd medewerkers krijgen een nepmail, en elk van hen klikt maar in één op d
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N1.3 Kwetsbaarheden in software |
+| **Vorige les** | N1.3 Kwetsbare software: hoe een aanvaller binnenkomt |
 | **Volgende les** | N1.5 Een risicoanalyse maken |
 | **Voorkennis** | uit F4.1: de hefboom haast en stop, controleer, meld, en dat schaamte meldingen tegenhoudt; uit F4.2: het vierogenprincipe, minste rechten en dat de veilige weg de makkelijkste moet zijn; uit E2.1: vertrouwelijkheid; uit N1.1: kwetsbaarheid (een zwakke plek in het systeem, ook een mens, zie plek 1 en 9 van de fietsenstalling en de kantine-app) en aanvaller; uit N1.3: een programma dat zijn invoer vertrouwt en injectie (alleen in één zin als overgang); machtsverheffen met `**` en een functie met `return` (D1.4, D1.11) |
 

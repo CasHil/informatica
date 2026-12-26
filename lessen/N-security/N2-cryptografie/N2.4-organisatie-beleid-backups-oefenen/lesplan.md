@@ -1,4 +1,4 @@
-# Lesplan N2.4: Organisatie: beleid, back-ups en oefenen
+# Lesplan N2.4: Beveiliging organiseren: beleid, back-ups en oefenen
 
 Een fotostudio heeft alle foto's op één laptop. De tas wordt gestolen, een virus slaat toe, er komt water binnen: welke van vier back-ups overleeft wat? De klas speelt de rampen na en merkt dat een cloudmap netjes elke fout meekopieert. De leerlingen verbeteren daarna een back-upplan, rekenen uit hoeveel werk je kwijtraakt en maken afspraken die ook werken als er paniek is.
 
@@ -10,8 +10,8 @@ Een fotostudio heeft alle foto's op één laptop. De tas wordt gestolen, een vir
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N2.3 Bewijzen wie je bent |
-| **Volgende les** | N2.5 Eindopdracht: analyse en advies voor een echte toepassing |
+| **Vorige les** | N2.3 Digitaal bewijzen wie je bent |
+| **Volgende les** | N2.5 Eindopdracht: beveiligingsadvies voor een echte toepassing |
 | **Voorkennis** | een back-up als maatregel die herstelt, niet voorkomt, en als antwoord op water of een virus (E2.3); risico als kans maal gevolg met schalen van 1 tot 3 en de vier manieren om met een risico om te gaan (N1.5); activum, bedreiging en kwetsbaarheid (N1.1); mensen als kwetsbaarheid (N1.4); rest bij deling `%` (D1.4), `for` (D1.8) en een functie met `return` (D1.11), alleen opdracht 5 |
 
 **Aansluiting.** De woorden uit N1 zijn bekend: activum, bedreiging en kwetsbaarheid (N1.1), de mens als zwakke plek (N1.4) en risico als kans maal gevolg met vier keuzes (N1.5). Koppel ze aan elke maatregel: een back-up, minste rechten en een draaiboek verkleinen het gevolg, de kans blijft gelijk. N2.1 tot en met N2.3 gaven technische maatregelen; deze les vult ze aan met organisatorische en beantwoordt de slotvraag van N2.3.

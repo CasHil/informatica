@@ -1,4 +1,4 @@
-# Werkblad N2.6: Zo werkt RSA
+# Werkblad N2.6: Hoe RSA-versleuteling werkt
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Antwoorden O3.3: Eindopdracht, een interface met onderbouwing
+# Antwoorden O3.3: Eindopdracht: een interface met onderbouwing
 
 Hier staan het beoordelingsmodel met de berekening van het cijfer, een uitgewerkte onderbouwing, de regels over eigen werk en AI-hulp, de handleiding voor het gesprek en de antwoorden bij de slides.
 

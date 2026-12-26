@@ -1,4 +1,4 @@
-# Werkblad O2.3: Van resultaten naar verbeterpunten
+# Werkblad O2.3: Van testresultaten naar verbeterpunten
 
 Naam: ............................................  Klas: ..............
 

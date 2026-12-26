@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "N2.6 Zo werkt RSA"
+title: "N2.6 Hoe RSA-versleuteling werkt"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen. Alleen vwo.
 layout: cover
 ---

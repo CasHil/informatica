@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "N1.1 Denken als een aanvaller"
+title: "N1.1 Beveiliging: denken als een aanvaller"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
 ---

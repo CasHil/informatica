@@ -12,7 +12,7 @@ layout: cover
 Voor je kijkt, plan je
 
 <!--
-Les O2.1. Vorige les: O1.4 Ontwerpen voor iedereen. Volgende les: O2.2 Waarnemen en meten.
+Les O2.1. Vorige les: O1.4 Toegankelijk ontwerpen voor iedereen. Volgende les: O2.2 Een gebruikerstest afnemen: waarnemen en meten.
 Klaarleggen: wisbordjes en stiften, werkblad O2.1 (één per leerling), exit-tickets.
 -->
 

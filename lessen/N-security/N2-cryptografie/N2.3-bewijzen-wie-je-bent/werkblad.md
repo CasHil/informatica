@@ -1,4 +1,4 @@
-# Werkblad N2.3: Bewijzen wie je bent
+# Werkblad N2.3: Digitaal bewijzen wie je bent
 
 Naam: ............................................  Klas: ..............
 

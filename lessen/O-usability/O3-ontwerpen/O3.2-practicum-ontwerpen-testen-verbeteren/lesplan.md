@@ -1,4 +1,4 @@
-# Lesplan O3.2: Practicum ontwerpen, testen, verbeteren
+# Lesplan O3.2: Practicum: een interface ontwerpen, testen en verbeteren
 
 Een kleine knop in de hoek, een menu met negen links en lichtgrijze tekst: welke van de drie gaat het eerst mis? De klas voorspelt en geeft er een reden bij. Dat doen de leerlingen nu ook bij hun eigen ontwerp. Ze maken een prototype, voorspellen wat er gebeurt, laten twee mensen het proberen en verbeteren het. Jij loopt rond en tekent vier stappen af.
 
@@ -10,7 +10,7 @@ Een kleine knop in de hoek, een menu met negen links en lichtgrijze tekst: welke
 | **Niveau** | havo en vwo, met eigen basiseisen (havo: vier schermen, drie keuzes, twee verbeterpunten; vwo: vijf schermen, vier keuzes, drie verbeterpunten) |
 | **Duur** | 50 minuten; practicumles, de voorlaatste van het thema |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O3.1 Schetsen en prototypes |
+| **Vorige les** | O3.1 Schetsen en prototypes maken |
 | **Volgende les** | O3.3 Eindopdracht: een interface met onderbouwing |
 | **Voorkennis** | een papieren prototype met schermen en pijlen, de toestanden normaal, bezig, gelukt en mislukt, en computer spelen (O3.1); de matrix, de ernst, de score en de ramp, en het verbeterpunt in drie delen (O2.3); een taak geven zonder aanwijzing, hardop denken en zwijgen (O2.1); de modellenkaart van O3.1 (opvallen, groeperen, werkgeheugen, herkennen, aandacht, Fitts, Hick, kleur en contrast, zoals O1.1 tot en met O1.4 ze leren) |
 

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "O3.1 Schetsen en prototypes"
+title: "O3.1 Schetsen en prototypes maken"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O3 Ontwerp.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Schetsen en prototypes
 
 <!--
-Les O3.1. Vorige les: O2.3 Van resultaten naar verbeterpunten. Volgende les: O3.2 Practicum: ontwerpen, testen, verbeteren.
+Les O3.1. Vorige les: O2.3 Van testresultaten naar verbeterpunten. Volgende les: O3.2 Practicum: een interface ontwerpen, testen en verbeteren.
 Klaarleggen: per leerling twee vellen papier (half A4 of A5) en een stift, werkblad O3.1, wisbordjes, briefjes voor het exit-ticket. Voor mijn demo: drie kaartjes (A6) met de schermen van slide 9, zelf getekend, plus een vierde met het scherm "Verlengen kan niet". Geen computers voor de leerlingen.
 Leenbox is de app van O2.3.
 -->

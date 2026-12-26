@@ -1,4 +1,4 @@
-# Lesplan O1.2: Geheugen en aandacht
+# Lesplan O1.2: Geheugen en aandacht van de gebruiker
 
 Je krijgt zeven seconden voor een rij van elf letters. Bijna niemand onthoudt ze. Dan een nieuwe rij van elf, en die lukt wel: USB, TV, DVD, GPS. De klas ontdekt dat je geen letters onthoudt maar brokken, en dat er maar een paar in je hoofd passen. Met dat inzicht maken de leerlingen een ontwerp beter, zodat de gebruiker minder hoeft te onthouden en minder wordt afgeleid.
 
@@ -11,7 +11,7 @@ Je krijgt zeven seconden voor een rij van elf letters. Bijna niemand onthoudt ze
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | O1.1 Hoe je ogen een scherm lezen |
-| **Volgende les** | O1.3 Mikken en kiezen: de wetten van Fitts en Hick |
+| **Volgende les** | O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick |
 | **Voorkennis** | opvallen: één kenmerk valt op, een combinatie niet; model, biologisch model en cognitief model (O1.1); regel 6 van de vuistregels ("Laat herkennen, niet onthouden") en de vuistregelkaart (F1.2) |
 
 Er is geen computer nodig. Is O1.1 niet gegeven, dan kost moment 1 twee minuten extra uitleg.

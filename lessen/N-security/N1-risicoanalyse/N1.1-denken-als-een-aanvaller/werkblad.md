@@ -1,4 +1,4 @@
-# Werkblad N1.1: Denken als een aanvaller
+# Werkblad N1.1: Beveiliging: denken als een aanvaller
 
 Naam: ............................................  Klas: ..............
 

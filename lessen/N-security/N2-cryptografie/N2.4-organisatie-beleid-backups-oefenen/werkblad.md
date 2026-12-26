@@ -1,4 +1,4 @@
-# Werkblad N2.4: Organisatie: beleid, back-ups en oefenen
+# Werkblad N2.4: Beveiliging organiseren: beleid, back-ups en oefenen
 
 Naam: ............................................  Klas: ..............
 

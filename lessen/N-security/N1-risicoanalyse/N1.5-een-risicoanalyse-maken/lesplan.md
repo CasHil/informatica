@@ -10,8 +10,8 @@ Zwemclub De Dolfijn heeft zes zorgen en geld voor twee oplossingen. Welke kies j
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N1.4 Kwetsbaarheden in mensen |
-| **Volgende les** | N2.1 Geheimschrift met één sleutel |
+| **Vorige les** | N1.4 Kwetsbare mensen: phishing en andere trucs |
+| **Volgende les** | N2.1 Versleutelen met één sleutel |
 | **Voorkennis** | uit N1.4: de kans op minstens één misser in een groep (1 − (1 − p)^n) en dat de kans bij mensen nooit nul is; uit N1.1: kwetsbaarheid en bedreiging; uit N1.2: het belang als schade bij uitval met hoog, midden of laag en een reden, en dat dit een schatting is; uit N1.3 en N1.4: technische en menselijke kwetsbaarheden en de drie soorten fouten (alleen als bron van de zorgen); uit E2.3 en F4: de maatregelen (back-up, tweede stap, versleuteling, stop-controleer-meld); een lijst van dictionaries en een functie met `return` (D1.11, D1.17, alleen opdracht 6) |
 
 **Aansluiting.** N1.1 gaf bedreiging en kwetsbaarheid, N1.2 het belang als schade bij uitval: dat wordt hier het gevolg, nu met een cijfer van 1 tot 3. De zorgen van de zwemclub mengen techniek (D, de website) uit N1.3 en mensen (A, E, F) uit N1.4. Let op het woord kans: in N1.4 was het een percentage per persoon, hier een cijfer voor hoe vaak iets per jaar in de club gebeurt.

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "N1.2 Vertrouwelijk, kloppend, beschikbaar"
+title: "N1.2 Wat beveilig je? Vertrouwelijk, kloppend, beschikbaar"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
 ---

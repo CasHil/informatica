@@ -1,4 +1,4 @@
-# Antwoorden N2.2: Geheimschrift met twee sleutels
+# Antwoorden N2.2: Versleutelen met twee sleutels
 
 Alle getallen zijn nagerekend met Python 3 (`n * (n - 1) // 2`, het halveren en doorlopen op de kluislijst, de dictionary van opdracht 6).
 

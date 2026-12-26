@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "N1.3 Kwetsbaarheden in software"
+title: "N1.3 Kwetsbare software: hoe een aanvaller binnenkomt"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
 ---

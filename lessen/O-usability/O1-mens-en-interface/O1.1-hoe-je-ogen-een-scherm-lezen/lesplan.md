@@ -11,7 +11,7 @@ Steek je hand op als je hem ziet. Een geel rondje tussen blauwe vind je meteen, 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen vaste vorige les: keuzethema's komen na de hele kern. De leerlingen kennen F1.1 tot en met F1.3 (usability, tien vuistregels, een heuristische evaluatie) |
-| **Volgende les** | O1.2 Geheugen en aandacht |
+| **Volgende les** | O1.2 Geheugen en aandacht van de gebruiker |
 | **Voorkennis** | de drie vragen van een gebruiker en het woord uitnodiging (F1.1); waarom het vuistregels heten en geen wetten (F1.2); verder alleen als achtergrond: de tien vuistregels (F1.2) en een interface beoordelen (F1.3) |
 
 Dit is de eerste les van keuzethema O. Er is geen computer en geen programmeerkennis nodig. In F1 kozen de leerlingen een vuistregel bij een probleem; thema O vraagt waarom die regels kloppen.

@@ -1,4 +1,4 @@
-# Werkblad O2.4: Twee versies vergelijken
+# Werkblad O2.4: Twee ontwerpen vergelijken: is B echt beter?
 
 Naam: ............................................  Klas: ..............
 

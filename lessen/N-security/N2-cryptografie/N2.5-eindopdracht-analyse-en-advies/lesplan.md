@@ -1,4 +1,4 @@
-# Lesplan N2.5: Eindopdracht: analyse en advies voor een toepassing
+# Lesplan N2.5: Eindopdracht: beveiligingsadvies voor een echte toepassing
 
 Fietsdeel verhuurt fietsen met een app, en de klas vindt zes zwakke plekken. Welke is het ergst? Niet de versleuteling, zoals veel leerlingen denken. Met die blik beginnen ze aan de eindopdracht. Ze onderzoeken een toepassing, geven elk risico een score en kiezen maatregelen voor techniek en voor mensen. Ze vertellen ook wat er daarna nog mis kan gaan.
 
@@ -10,7 +10,7 @@ Fietsdeel verhuurt fietsen met een app, en de klas vindt zes zwakke plekken. Wel
 | **Niveau** | havo en vwo, met eigen eisen per niveau |
 | **Duur** | 50 minuten in de les, plus 35 minuten (havo) of 45 minuten (vwo) thuis |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N2.4 Organisatie: beleid, back-ups en oefenen |
+| **Vorige les** | N2.4 Beveiliging organiseren: beleid, back-ups en oefenen |
 | **Volgende les** | geen in het havo-vwo-pad van dit thema; vwo kan daarna N2.6 (RSA) en N1.6 (testomgeving) los doen |
 | **Voorkennis** | risico = kans maal gevolg op een schaal van 1 tot 3, klassen laag, midden en hoog, en de vier manieren om met een risico om te gaan (N1.5); mens, techniek en organisatie als kwetsbaarheid (N1.4); versleuteling met een gedeelde sleutel, een sleutelpaar en hybride (N2.2); hash met zout en tweede stap (E2.3); handtekening, certificaat, passkey met uitdaging en antwoord (N2.3); 3-2-1, minste rechten, beleid en draaiboek (N2.4) |
 

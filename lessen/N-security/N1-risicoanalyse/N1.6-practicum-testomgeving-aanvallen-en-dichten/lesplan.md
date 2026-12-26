@@ -1,4 +1,4 @@
-# Lesplan N1.6: Practicum: een testomgeving aanvallen en dichten
+# Lesplan N1.6: Practicum: een testomgeving aanvallen en beveiligen
 
 Alle tests slagen. Is de kluis dan veilig? Je vwo-leerlingen bouwen een eigen inlogprogramma en vallen het daarna zelf aan. Een lus probeert elke pincode, en de foutmelding verraadt ook nog welke namen bestaan. Ze dichten beide gaten en bewijzen met dezelfde aanval dat het nu niet meer lukt. Eerst spreek je met de klas af dat iedereen alleen op zijn eigen programma oefent.
 
@@ -10,7 +10,7 @@ Alle tests slagen. Is de kluis dan veilig? Je vwo-leerlingen bouwen een eigen in
 | **Niveau** | alleen vwo; havo slaat deze les over. In het practicum is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N1.5 Een risicoanalyse maken (de laatste hv-les van N1); N2.6 Zo werkt RSA is de andere vwo-les van het thema en staat los van deze |
+| **Vorige les** | N1.5 Een risicoanalyse maken (de laatste hv-les van N1); N2.6 Hoe RSA-versleuteling werkt is de andere vwo-les van het thema en staat los van deze |
 | **Volgende les** | geen in het thema (dit is de laatste les) |
 | **Voorkennis** | de woorden activum, aanvaller, kwetsbaarheid en bedreiging (N1.1); de eigenschappen vertrouwelijkheid, integriteit en beschikbaarheid (E2.1) en dat een maatregel een andere eigenschap kan schaden (N1.2); de spelregels, ongeldige testgevallen en `assert` (N1.3, D2.3); kans, gevolg en de vier keuzes bij een risico (N1.5, alleen opdracht 7); een dictionary: opzoeken, `in` en een waarde veranderen (D1.16); een functie met `return` (D1.10, D1.11); `if` (D1.5); `for` met `range` (D1.8); `assert` als test en de soorten testgevallen (D2.3); een dictionary verander je op zijn plaats, zonder `global` (D1.12); alleen verdieping: een hash met zout en `import hashlib` (E2.3, D1.21) |
 

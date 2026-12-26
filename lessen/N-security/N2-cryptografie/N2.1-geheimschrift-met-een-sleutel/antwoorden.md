@@ -1,4 +1,4 @@
-# Antwoorden N2.1: Geheimschrift met één sleutel
+# Antwoorden N2.1: Versleutelen met één sleutel
 
 Alle antwoorden zijn met Python nagerekend.
 

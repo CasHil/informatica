@@ -1,4 +1,4 @@
-# Lesplan O3.3: Eindopdracht, een interface met onderbouwing
+# Lesplan O3.3: Eindopdracht: een interface met onderbouwing
 
 "Deze knop is mooi." "Deze knop is groot, en in de test vond iedereen hem." Welke uitspraak overtuigt je? De klas zet vier uitspraken op volgorde en ziet wat een ontwerp sterk maakt: een idee over mensen, een test en een aanpassing. Zo schrijven de leerlingen het nu ook op voor hun eigen ontwerp. Ze vertellen eerlijk wat anders uitpakte en wat twee testers nog niet bewijzen.
 
@@ -10,7 +10,7 @@
 | **Niveau** | havo en vwo, met eigen aantallen (havo: drie onderbouwingen, vwo: vier) |
 | **Duur** | 50 minuten; de laatste les van thema O, met huiswerk voor de les |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O3.2 Practicum: ontwerpen, testen, verbeteren |
+| **Vorige les** | O3.2 Practicum: een interface ontwerpen, testen en verbeteren |
 | **Volgende les** | geen vaste volgende les in het thema; de vwo-lessen O2.4 en O1.5 zijn een aparte route en niet nodig voor deze opdracht |
 | **Voorkennis** | het dossier uit O3.2 (ontwerp, keuzetabel met model en verwachting, notulistblad, matrix, verbeterpunten, versie 2); de modellen van O1.1 tot en met O1.4 zoals de modellenkaart van O3.1 ze noemt (opvallen, groeperen, werkgeheugen, herkennen, aandacht, Fitts, Hick, kleur en contrast); de matrix, de score en de ramp en het verbeterpunt in drie delen (O2.3); schetsen, prototypes en toestanden (O3.1); "klopt niet" als bruikbare uitslag (O3.2) |
 

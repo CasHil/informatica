@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "O1.3 Mikken en kiezen"
+title: "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O1 Gebruikersinterfaces.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 De wetten van Fitts en Hick
 
 <!--
-Les O1.3. Vorige les: O1.2 Geheugen en aandacht. Volgende les: O1.4 Ontwerpen voor iedereen.
+Les O1.3. Vorige les: O1.2 Geheugen en aandacht van de gebruiker. Volgende les: O1.4 Toegankelijk ontwerpen voor iedereen.
 Klaarleggen: wisbordjes en stiften, werkblad O1.3, tikbladen (print `tikbladen.svg` op 100%, één blad per tweetal, of laat tweetallen zelf vier borden tekenen met een liniaal), pennen, een klok of stopwatch, exit-tickets.
 Brug: O1.1 ging over wat je ziet, O1.2 over wat je onthoudt. Vandaag: hoe lang duurt het om iets te raken en hoe lang om te kiezen. Ook dat zijn modellen van de gebruiker.
 -->
