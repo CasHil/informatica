@@ -183,8 +183,6 @@ print(kleurcode(31, 29, 82))
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Maak groepjes van de bits. Zorg dat elk groepje even lang is.
-- **Opdracht 1, hint 2.** Geef elk soort groepje een eigen teken. Hoeveel tekens heb je dan nodig?
 - **Opdracht 2, hint 1.** Splits de byte in twee groepjes van vier. Reken elk groepje apart uit.
 - **Opdracht 2, hint 2.** Bij b: hoe vaak past 16 in 90? Dat is het linkse teken.
 - **Opdracht 3, hint 1.** Elk hexteken is precies vier bits, ook als er nullen vooraan staan.

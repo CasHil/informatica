@@ -271,10 +271,11 @@ Minder dan 80% goed bij controle 6 of 7: samen nog één voorbeeld op het bord (
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 3, 4a. Thuis: 4b–d, 5ab
-- Vwo: 3d, 4c, 6a, 6c
-- Thuis vwo: 3c, 4abd, 5, 6bde
-- Eerst 2 minuten alleen. Daarna: buur
+- Havo: 3 en 4a
+- Vwo: 3d, 4c, 6a en 6c
+- Eerst 2 minuten alleen, daarna met je buur
+
+Thuis havo: 4b tot en met 4d, 5a en 5b. Thuis vwo: 3c, 4a, 4b, 4d, 5, 6b, 6d en 6e.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
