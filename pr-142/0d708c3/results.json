@@ -1,0 +1,1425 @@
+{
+  "version": 3,
+  "sha": "0d708c35840d91b49496bb6eeb78ee536bfe1343",
+  "baseSha": "75ded3062e33839152034b1c90e54c4585992a48",
+  "preview": "https://pr-142.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D1.11 opens with what the student learns",
+      "path": "/les/D1.11/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je leert een stukje code maken dat met steeds andere getallen werkt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je leert een stukje code maken dat met steeds andere getallen werkt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Iets erin, iets eruit"
+        },
+        {
+          "kind": "removed",
+          "text": "Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "Functies met parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "Kan één functie Sam én Noor groeten?"
+        }
+      ],
+      "path": "/dia/D1.11/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Iets erin, iets eruit"
+        },
+        {
+          "kind": "removed",
+          "text": "Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "Functies met parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "Kan één functie Sam én Noor groeten?"
+        }
+      ],
+      "path": "/dia/D1.11/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Iets erin, iets eruit"
+        },
+        {
+          "kind": "removed",
+          "text": "Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "Functies met parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "Kan één functie Sam én Noor groeten?"
+        }
+      ],
+      "path": "/dia/D1.11/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Iets erin, iets eruit"
+        },
+        {
+          "kind": "removed",
+          "text": "Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "Functies met parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "Kan één functie Sam én Noor groeten?"
+        }
+      ],
+      "path": "/dia/D1.11/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat een functie wel en niet kan zien"
+        },
+        {
+          "kind": "removed",
+          "text": "Eigen vakjes"
+        },
+        {
+          "kind": "added",
+          "text": "Scope: welke variabelen een functie kan zien"
+        },
+        {
+          "kind": "added",
+          "text": "De functie rekent iets uit. Waar blijft het antwoord?"
+        }
+      ],
+      "path": "/dia/D1.12/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat een functie wel en niet kan zien"
+        },
+        {
+          "kind": "removed",
+          "text": "Eigen vakjes"
+        },
+        {
+          "kind": "added",
+          "text": "Scope: welke variabelen een functie kan zien"
+        },
+        {
+          "kind": "added",
+          "text": "De functie rekent iets uit. Waar blijft het antwoord?"
+        }
+      ],
+      "path": "/dia/D1.12/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat een functie wel en niet kan zien"
+        },
+        {
+          "kind": "removed",
+          "text": "Eigen vakjes"
+        },
+        {
+          "kind": "added",
+          "text": "Scope: welke variabelen een functie kan zien"
+        },
+        {
+          "kind": "added",
+          "text": "De functie rekent iets uit. Waar blijft het antwoord?"
+        }
+      ],
+      "path": "/dia/D1.12/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat een functie wel en niet kan zien"
+        },
+        {
+          "kind": "removed",
+          "text": "Eigen vakjes"
+        },
+        {
+          "kind": "added",
+          "text": "Scope: welke variabelen een functie kan zien"
+        },
+        {
+          "kind": "added",
+          "text": "De functie rekent iets uit. Waar blijft het antwoord?"
+        }
+      ],
+      "path": "/dia/D1.12/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "Functies met parameters en return"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een functie wel en niet kan zien (scope)"
+        },
+        {
+          "kind": "added",
+          "text": "Scope: welke variabelen een functie kan zien"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "Functies met parameters en return"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een functie wel en niet kan zien (scope)"
+        },
+        {
+          "kind": "added",
+          "text": "Scope: welke variabelen een functie kan zien"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.11 Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "D1.11 Functies met parameters en return"
+        }
+      ],
+      "path": "/les/D1.10/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.11 Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "D1.11 Functies met parameters en return"
+        }
+      ],
+      "path": "/les/D1.10/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.11 Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "D1.11 Functies met parameters en return"
+        }
+      ],
+      "path": "/les/D1.10/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.11 Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "D1.11 Functies met parameters en return"
+        }
+      ],
+      "path": "/les/D1.10/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.11 Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "D1.11 Functies met parameters en return"
+        }
+      ],
+      "path": "/les/D1.10/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.11 Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "D1.11 Functies met parameters en return"
+        }
+      ],
+      "path": "/les/D1.10/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.11 Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "D1.11 Functies met parameters en return"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.11: Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.11: Functies met parameters en return"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "f. (T2) In antwoord zit None, en bij niets kun je geen 1 optellen. Met de uitkomst van een functie die print kun je dus niet verder rekenen."
+        },
+        {
+          "kind": "added",
+          "text": "f. (T2) In antwoord zit None, en bij None kun je geen 1 optellen. Met de uitkomst van een functie die print kun je dus niet verder rekenen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Steeds het middelste getal van wat nog kan. Elke poging valt ongeveer de helft af, dus na hoogstens 7 pogingen is het geraden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.12 Wat een functie wel en niet kan zien (scope)"
+        },
+        {
+          "kind": "added",
+          "text": "D1.12 Scope: welke variabelen een functie kan zien"
+        }
+      ],
+      "path": "/les/D1.11/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.11 Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "D1.11 Functies met parameters en return"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.11: Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.11: Functies met parameters en return"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "f. (T2) In antwoord zit None, en bij niets kun je geen 1 optellen. Met de uitkomst van een functie die print kun je dus niet verder rekenen."
+        },
+        {
+          "kind": "added",
+          "text": "f. (T2) In antwoord zit None, en bij None kun je geen 1 optellen. Met de uitkomst van een functie die print kun je dus niet verder rekenen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Steeds het middelste getal van wat nog kan. Elke poging valt ongeveer de helft af, dus na hoogstens 7 pogingen is het geraden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.12 Wat een functie wel en niet kan zien (scope)"
+        },
+        {
+          "kind": "added",
+          "text": "D1.12 Scope: welke variabelen een functie kan zien"
+        }
+      ],
+      "path": "/les/D1.11/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.11 Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "D1.11 Functies met parameters en return"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.12 Wat een functie wel en niet kan zien (scope)"
+        },
+        {
+          "kind": "added",
+          "text": "D1.12 Scope: welke variabelen een functie kan zien"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's. Per leerling een werkblad, een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Naamstokjes, één per leerling."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna mondeling, uit S.2: \"herhaal 3 keer: vooruit, draai links. Hoeveel opdrachten voert de robot uit?\" Zes; wie drie zegt, schrijft ze alle zes uit. Sluit af met: \"groet() zegt elke keer hetzelfde. Ik wil Sam groeten en daarna Noor. Moet ik dan twee functies schrijven?\" Laat de vraag hangen tot slide 7."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna mondeling, uit S.2 (het stappenplan voor de robot): \"herhaal 3 keer: vooruit, draai links. Hoeveel opdrachten voert de robot uit?\" Zes; wie drie zegt, schrijft ze alle zes uit. Sluit af met: \"groet() zegt elke keer hetzelfde. Ik wil Sam groeten en daarna Noor. Moet ik dan twee functies schrijven?\" Laat de vraag hangen tot slide 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"def: ik onthoud de naam groet. Tussen de haakjes staat naam: een vakje van de functie. Het is nog leeg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Een aanroep. Tussen de haakjes staat \"Sam\". Die waarde neem ik mee naar de functie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik spring naar de functie en stop Sam in het vakje naam.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"print(\"Hoi\", naam). In het vakje zit Sam: Hoi Sam.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"De functie is klaar en het vakje is weer weg. Volgende regel: weer een aanroep, nu met \"Noor\".\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Een nieuw vakje naam, nu met Noor erin.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Dezelfde regel als net, maar met iets anders in het vakje: Hoi Noor.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik kan dubbel(4) + 1 nog niet uitrekenen: er staat een aanroep in. Eerst doet de functie haar werk.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat gaat erin? De 4, in het vakje x.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wat rekent de functie uit? return x * 2, en x is 4. Dus 4 keer 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Dat is 8. Achter return staat nu één waarde.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Wat komt er terug? De 8, precies op de plek van de aanroep. Er stond dubbel(4), nu staat er 8.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Nu is het een gewone som: 8 plus 1 is 9. De functie zelf heeft niets geprint; de 9 komt van de print in het programma.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Rechts van de = staat groet(\"Sam\"). Eerst de functie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat gaat erin? Sam, in het vakje naam.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"De functie print. Kijk waar dat heen gaat: naar het scherm, niet terug naar het programma.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Wat komt er terug? Kijk naar de pijl: niets. Er staat geen return, dus zet Python None op de plek van de aanroep. None betekent niets.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"In resultaat zit dus None, en dat laat de laatste regel zien.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4 is een voorspelling vóór de uitleg en telt niet als bewijs voor doel 3; moment 6 wel. Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A (woord woord): de parameter gelezen als tekst. Een naam zonder aanhalingstekens is een vakje (D1.2). B: gestopt na de eerste aanroep."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1b, ja: de leerling haalt het vakje en wat erin gaat door elkaar."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, B (25): x + 10 in de som geplakt en 5 + 10 * 2 uitgerekend. C (15): de rest van de regel vergeten."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, A (7): niet op de volgorde gelet."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, B (twee keer Hoi Sam): wat geprint is, wordt volgens de leerling ook teruggegeven. Dit is de belangrijkste misconceptie van de les."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, 10.5: de haakjes in (a + b) / 2 vergeten (D1.4)."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 6, alleen 7.5: print of return maakt volgens de leerling niet uit. Twee keer 7.5: dezelfde fout als B bij moment 4."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4 is een voorspelling vóór de uitleg en telt niet als bewijs voor doel 3; moment 6 wel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1610 min Begin pas als moment 5 goed ging. Anders doe je 1d en 1e samen op het bord en maakt iedereen alleen opdracht 2 (havo) of 3a en 3b (vwo)."
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 2 is op papier, opdracht 3 en 4 op de computer."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1610 min Begin pas als moment 5 goed ging. Anders doe je 1d en 1e samen op het bord en maakt iedereen alleen opdracht 2 (havo) of 4a tot en met 4d (vwo)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 2 en 5 zijn op papier, opdracht 3 en 4 op de computer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3a tot c vastzetting oppervlakte en omtrek schrijven en in een som gebruiken in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "3a tot c vastzetting oppervlakte en omtrek schrijven en in een som gebruiken in de les huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 verdieping Functies koppelen, verband met wiskunde overslaan huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "5 verdieping Functies koppelen, verband met wiskunde overslaan in de les, de rest thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk havo: opdracht 3d, 3e en 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 3d, 3e, 5 en 6, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij."
+        },
+        {
+          "kind": "added",
+          "text": "Dit moet in de les af. Havo: opdracht 2 en 3a. Vwo: opdracht 4 en 5a."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo: opdracht 3d, 3e en 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 3, 6 en de rest van 5, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij. Zonder computer thuis schrijft de leerling opdracht 3d op papier en test hem de volgende les."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: slaat opdracht 2 over en maakt opdracht 4: een functie die kiest met if, en return die de functie stopt. Thuis opdracht 5: functies koppelen, zoals samengestelde functies bij wiskunde. Dat is de aanloop naar functies die functies aanroepen in D1.12."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: slaat opdracht 2 over en maakt opdracht 4: een functie die kiest met if, en return die de functie stopt. In de les ook opdracht 5: functies koppelen, zoals samengestelde functies bij wiskunde. Dat is de aanloop naar functies die functies aanroepen in D1.12."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.12 Wat een functie wel en niet kan zien (scope)"
+        },
+        {
+          "kind": "added",
+          "text": "D1.12 Scope: welke variabelen een functie kan zien"
+        }
+      ],
+      "path": "/les/D1.11/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 7,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.11 Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "D1.11 Functies met parameters en return"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.12 Wat een functie wel en niet kan zien (scope)"
+        },
+        {
+          "kind": "added",
+          "text": "D1.12 Scope: welke variabelen een functie kan zien"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's. Per leerling een werkblad, een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Naamstokjes, één per leerling."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna mondeling, uit S.2: \"herhaal 3 keer: vooruit, draai links. Hoeveel opdrachten voert de robot uit?\" Zes; wie drie zegt, schrijft ze alle zes uit. Sluit af met: \"groet() zegt elke keer hetzelfde. Ik wil Sam groeten en daarna Noor. Moet ik dan twee functies schrijven?\" Laat de vraag hangen tot slide 7."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna mondeling, uit S.2 (het stappenplan voor de robot): \"herhaal 3 keer: vooruit, draai links. Hoeveel opdrachten voert de robot uit?\" Zes; wie drie zegt, schrijft ze alle zes uit. Sluit af met: \"groet() zegt elke keer hetzelfde. Ik wil Sam groeten en daarna Noor. Moet ik dan twee functies schrijven?\" Laat de vraag hangen tot slide 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"def: ik onthoud de naam groet. Tussen de haakjes staat naam: een vakje van de functie. Het is nog leeg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Een aanroep. Tussen de haakjes staat \"Sam\". Die waarde neem ik mee naar de functie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik spring naar de functie en stop Sam in het vakje naam.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"print(\"Hoi\", naam). In het vakje zit Sam: Hoi Sam.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"De functie is klaar en het vakje is weer weg. Volgende regel: weer een aanroep, nu met \"Noor\".\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Een nieuw vakje naam, nu met Noor erin.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Dezelfde regel als net, maar met iets anders in het vakje: Hoi Noor.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik kan dubbel(4) + 1 nog niet uitrekenen: er staat een aanroep in. Eerst doet de functie haar werk.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat gaat erin? De 4, in het vakje x.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wat rekent de functie uit? return x * 2, en x is 4. Dus 4 keer 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Dat is 8. Achter return staat nu één waarde.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Wat komt er terug? De 8, precies op de plek van de aanroep. Er stond dubbel(4), nu staat er 8.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Nu is het een gewone som: 8 plus 1 is 9. De functie zelf heeft niets geprint; de 9 komt van de print in het programma.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Rechts van de = staat groet(\"Sam\"). Eerst de functie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat gaat erin? Sam, in het vakje naam.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"De functie print. Kijk waar dat heen gaat: naar het scherm, niet terug naar het programma.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Wat komt er terug? Kijk naar de pijl: niets. Er staat geen return, dus zet Python None op de plek van de aanroep. None betekent niets.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"In resultaat zit dus None, en dat laat de laatste regel zien.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4 is een voorspelling vóór de uitleg en telt niet als bewijs voor doel 3; moment 6 wel. Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A (woord woord): de parameter gelezen als tekst. Een naam zonder aanhalingstekens is een vakje (D1.2). B: gestopt na de eerste aanroep."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1b, ja: de leerling haalt het vakje en wat erin gaat door elkaar."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, B (25): x + 10 in de som geplakt en 5 + 10 * 2 uitgerekend. C (15): de rest van de regel vergeten."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, A (7): niet op de volgorde gelet."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, B (twee keer Hoi Sam): wat geprint is, wordt volgens de leerling ook teruggegeven. Dit is de belangrijkste misconceptie van de les."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, 10.5: de haakjes in (a + b) / 2 vergeten (D1.4)."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 6, alleen 7.5: print of return maakt volgens de leerling niet uit. Twee keer 7.5: dezelfde fout als B bij moment 4."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4 is een voorspelling vóór de uitleg en telt niet als bewijs voor doel 3; moment 6 wel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1610 min Begin pas als moment 5 goed ging. Anders doe je 1d en 1e samen op het bord en maakt iedereen alleen opdracht 2 (havo) of 3a en 3b (vwo)."
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 2 is op papier, opdracht 3 en 4 op de computer."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1610 min Begin pas als moment 5 goed ging. Anders doe je 1d en 1e samen op het bord en maakt iedereen alleen opdracht 2 (havo) of 4a tot en met 4d (vwo)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 2 en 5 zijn op papier, opdracht 3 en 4 op de computer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3a tot c vastzetting oppervlakte en omtrek schrijven en in een som gebruiken in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "3a tot c vastzetting oppervlakte en omtrek schrijven en in een som gebruiken in de les huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 verdieping Functies koppelen, verband met wiskunde overslaan huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "5 verdieping Functies koppelen, verband met wiskunde overslaan in de les, de rest thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk havo: opdracht 3d, 3e en 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 3d, 3e, 5 en 6, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij."
+        },
+        {
+          "kind": "added",
+          "text": "Dit moet in de les af. Havo: opdracht 2 en 3a. Vwo: opdracht 4 en 5a."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo: opdracht 3d, 3e en 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 3, 6 en de rest van 5, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij. Zonder computer thuis schrijft de leerling opdracht 3d op papier en test hem de volgende les."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: slaat opdracht 2 over en maakt opdracht 4: een functie die kiest met if, en return die de functie stopt. Thuis opdracht 5: functies koppelen, zoals samengestelde functies bij wiskunde. Dat is de aanloop naar functies die functies aanroepen in D1.12."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: slaat opdracht 2 over en maakt opdracht 4: een functie die kiest met if, en return die de functie stopt. In de les ook opdracht 5: functies koppelen, zoals samengestelde functies bij wiskunde. Dat is de aanloop naar functies die functies aanroepen in D1.12."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.12 Wat een functie wel en niet kan zien (scope)"
+        },
+        {
+          "kind": "added",
+          "text": "D1.12 Scope: welke variabelen een functie kan zien"
+        }
+      ],
+      "path": "/les/D1.11/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
