@@ -295,8 +295,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| L1.1 | [Afspraken om te kunnen praten: protocollen](lessen/L-netwerken/L1-protocollen/L1.1-afspraken-om-te-kunnen-praten/lesplan.md) | hv |
-| L1.2 | [Lagen: van kabel tot app](lessen/L-netwerken/L1-protocollen/L1.2-lagen-van-kabel-tot-app/lesplan.md) | hv |
+| L1.1 | [Protocollen: afspraken tussen computers](lessen/L-netwerken/L1-protocollen/L1.1-afspraken-om-te-kunnen-praten/lesplan.md) | hv |
+| L1.2 | [Netwerklagen: van kabel tot app](lessen/L-netwerken/L1-protocollen/L1.2-lagen-van-kabel-tot-app/lesplan.md) | hv |
 | L1.3 | [Betrouwbaar over een onbetrouwbaar net](lessen/L-netwerken/L1-protocollen/L1.3-betrouwbaar-over-een-onbetrouwbaar-net/lesplan.md) | hv |
 | L1.4 | [Wat gebeurt er als het druk wordt?](lessen/L-netwerken/L1-protocollen/L1.4-druk-op-het-net/lesplan.md) | hv |
 | L2.1 | [Adressen en routes](lessen/L-netwerken/L2-adressering/L2.1-adressen-en-routes/lesplan.md) | hv |

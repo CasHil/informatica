@@ -1,4 +1,4 @@
-# Antwoorden L1.1: Afspraken om te kunnen praten
+# Antwoorden L1.1: Protocollen: afspraken tussen computers
 
 ## Ontdekken
 
@@ -130,6 +130,14 @@ Veelgemaakte fouten: het bericht aan de lijst toevoegen vóór de controle, waar
 **e.** (T2) In de volgorde: het bericht zelf heeft een goed formaat.
 
 **f.** (I) Allebei volgen ze dezelfde openbare standaard (RFC 5321). Het merk of het bedrijf doet er niet toe.
+
+## Opdracht 7
+
+**a.** (T2) De server denkt dat de tekst klaar is bij die punt. De rest van de mail leest hij als opdrachten, en die snapt hij niet of hij voert ze uit.
+
+**b.** (I) Een goede afspraak: begint een regel met een punt, dan zet het mailprogramma er een punt voor. De server haalt bij zo'n regel de eerste punt weer weg. Een regel met `.` gaat dus als `..` en komt aan als `.`. Een regel met `..` gaat als `...` en komt aan als `..`. Zo doet SMTP het echt. Bron: J. Postel (1982), RFC 821, sectie 4.5.2 (https://freesoft.org/CIE/RFC/821/23.htm); de opvolger RFC 5321 heeft dezelfde sectie.
+
+Goed is elk idee waarbij de server de oude regel altijd kan terugkrijgen. Veelgemaakte fouten: een ander eindteken kiezen (dat kan ook in een mail staan) en alleen een regel met precies één punt veranderen (dan is `..` niet meer te onderscheiden).
 
 ## Exit-ticket
 

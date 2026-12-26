@@ -22,7 +22,7 @@
         "uitleg": "Een computer die op vragen wacht en antwoorden terugstuurt, bijvoorbeeld de computer met de website van school."
       }
     ],
-    "intro": "Het werk van een netwerk is verdeeld over **vier lagen**, en elke laag heeft één klus. Bij de verzender zet elke laag een eigen **kop** voor het bericht; bij de ontvanger haalt elke laag zijn kop er weer af. Klik op **Volgende** en volg één pakketje van de laptop van Sam via een router naar de server; het rode kader toont welke laag aan het werk is.",
+    "intro": "Wie leest onderweg wat er op een pakketje staat? Je volgt een pakketje van Sam via een router naar de server. Klik op **Start**; het rode kader toont welke laag werkt.",
     "opdrachten": [
       {
         "vraag": "Kijk bij stap 1 tot 4. In welke volgorde komen de koppen erbij, en welke kop zit aan de buitenkant?",
@@ -52,7 +52,7 @@
     "dia": 12,
     "slug": "poorten",
     "titel": "Poorten",
-    "intro": "Op één computer draaien veel programma's die iets van het internet willen, zoals een browser en een muziekapp. Een **poort** is een nummer dat zegt voor welk programma een pakketje bedoeld is. Klik op **Volgende** en kijk welk programma op de laptop van Sam of op de server elk pakketje krijgt.",
+    "intro": "Eén adres, veel programma's: wie krijgt het pakketje? Je ziet de laptop van Sam en een server. Klik op **Start** en kijk welk programma oplicht.",
     "begrippen": [
       {
         "term": "Pakketje",
@@ -92,7 +92,7 @@
     "dia": 14,
     "slug": "een-laag-vervangen",
     "titel": "Een laag vervangen",
-    "intro": "Omdat elke laag één eigen klus heeft, kun je een laag vervangen zonder dat de andere lagen iets merken. Je ziet de vier lagen met wat Sam gebruikt: wifi en een browser. Klik op **Volgende**: Sam wisselt eerst naar een kabel en daarna naar een andere browser; een laag die verandert, krijgt het label 'nieuw'.",
+    "intro": "Wat moet er veranderen als Sam een kabel pakt? Je ziet de vier lagen die Sam gebruikt. Klik op **Start**; een laag die verandert, krijgt het label 'nieuw'.",
     "begrippen": [
       {
         "term": "Laag",
@@ -105,7 +105,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: Sam pakt een kabel. Welke lagen veranderen? Klik daarna op Volgende.",
+        "vraag": "Voorspel eerst: Sam pakt een kabel. Welke lagen veranderen? Klik daarna op **Start**.",
         "antwoord": "Alleen de laag **Verbinding** (wifi wordt kabel). Transport, Internet en Toepassing blijven gelijk."
       },
       {

@@ -4,7 +4,7 @@
     "dia": 9,
     "slug": "protocol-en-beurtvolgorde",
     "titel": "Protocol en beurtvolgorde",
-    "intro": "Een **protocol** is een afspraak over hoe computers met elkaar praten: hoe een bericht eruitziet en wie wanneer iets mag zeggen. Hier bestelt een klant jam bij een server; elk bericht is een pijl, en boven de lijnen licht op wie aan de beurt is. Klik op **Volgende** voor het volgende bericht, en bedenk eerst zelf wat er gezegd wordt.",
+    "intro": "Wie mag wanneer iets zeggen? Hier bestelt een klant jam bij een server. Klik op **Start**, daarna steeds op **Volgende**, en voorspel elk bericht.",
     "begrippen": [
       {
         "term": "Klant en server",
@@ -26,7 +26,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Klik twee keer op **Volgende**. Wie is nu aan de beurt, en wat zegt die volgens het gesprek?",
+        "vraag": "Klik op **Start** en daarna op **Volgende**. Wie is nu aan de beurt, en wat zegt die volgens het gesprek?",
         "antwoord": "De klant. Hij bestelt: `BESTEL 2 jam`."
       },
       {
@@ -49,7 +49,7 @@
     "dia": 13,
     "slug": "een-bericht-controleren",
     "titel": "Een bericht controleren",
-    "intro": "Een server controleert elk bericht tegen de regels van het protocol, en elke regel is een vraag met ja of nee. Hier stuurt een klant `BESTEL drie spek`; bovenaan staan de drie woorden. Klik op **Volgende** voor de volgende controle; de woorden waar het om gaat, lichten op.",
+    "intro": "Wat doet de server met `BESTEL drie spek`? Je ziet de drie woorden en de vragen van de server. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Protocol",
@@ -88,7 +88,7 @@
     "dia": 16,
     "slug": "het-protocol-smtp",
     "titel": "Het protocol SMTP",
-    "intro": "Mailprogramma's sturen e-mail naar een mailserver met het protocol **SMTP**: ook een afspraak over welke berichten, in welke volgorde en wie begint. Je ziet het begin van zo'n gesprek tussen een mailprogramma (de klant) en een mailserver; de adressen zijn voorbeelden. Klik op **Volgende** om bericht voor bericht te volgen.",
+    "intro": "Wie begint er als je een e-mail verstuurt? Je ziet een mailprogramma (de klant) en een mailserver. Klik op **Start** en volg daarna de berichten.",
     "begrippen": [
       {
         "term": "Mailserver",
@@ -100,7 +100,7 @@
       }
     ],
     "onderschriften": [
-      "Een mailprogramma (de klant) gaat contact maken met een mailserver. Klik op **Volgende** om het gesprek op te bouwen.",
+      "Een mailprogramma (de klant) gaat contact maken met een mailserver. Klik op **Start** om het gesprek op te bouwen.",
       "De server begint: `220` en zijn naam. Hij zegt daarmee dat hij klaar is om te luisteren.",
       "De klant stelt zich voor met `HELO` en de naam van zijn computer.",
       "De server antwoordt `250` en begroet de klant. Het getal `250` betekent dat het goed ging.",

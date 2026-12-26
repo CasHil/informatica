@@ -1,4 +1,4 @@
-# Lesplan L1.1: Afspraken om te kunnen praten: protocollen
+# Lesplan L1.1: Protocollen: afspraken tussen computers
 
 Noor reserveert een tafel, en jij schrijft dat zo kort mogelijk op: alleen haar naam en cijfers. De buur moet eruit halen wat je bedoelt. Is 3-4 nu 3 april of 4 maart? In ronde twee spreekt de klas eerst één vorm af, en dan lukt het. De leerlingen ontdekken zo wat een protocol is, controleren berichten met de regels en snappen waarom zulke afspraken openbaar moeten zijn.
 
@@ -11,7 +11,7 @@ Noor reserveert een tafel, en jij schrijft dat zo kort mogelijk op: alleen haar 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen (eerste les van keuzethema L; de kern eindigt met E2.3) |
-| **Volgende les** | L1.2 Lagen: van kabel tot app |
+| **Volgende les** | L1.2 Netwerklagen: van kabel tot app |
 | **Voorkennis** | HTTP als afspraak tussen browser en server, verzoek, antwoord en statuscode (E1.8); een pakketje met Aan, Van en stuknummer, en een router (E1.6, E1.7); een bericht splitsen met `split` (D1.15, alleen opdracht 5) |
 
 **Aansluiting.** E1.6 tot en met E1.8 spraken steeds van een "afspraak"; het woord protocol viel daar nog niet. Deze eerste les van keuzethema L voert de kernwoorden van het thema in: **formaat**, **volgorde**, **protocol** en **standaard**. E1.8 liet een HTTP-bericht lezen; deze les laat zien waarom zo'n bericht een vaste vorm en volgorde heeft. L1.2 laat zien dat een web-bericht meer dan één protocol gebruikt; noem dat alleen op de laatste slide. Verlies en opnieuw sturen komen pas in L1.3.
@@ -68,7 +68,7 @@ Toon slide 3 een halve minuut: de unit gaat van protocollen (L1.1) via lagen (L1
 | 3 | 12 en 13 | Je kunt een bericht controleren tegen de regels van een protocol | Een programma dat dat doet (opdracht 5) |
 | 4 | 16 en 17 | Echte protocollen zijn hetzelfde soort afspraak; een openbare standaard laat apparaten van verschillende makers praten | De onderdelen van SMTP, versleuteling (L4) |
 
-**Slides 4 tot 7, 13 minuten.** Zeg tot slide 7 niets over formaat, volgorde of protocol.
+**Slides 4 tot 7, 10 minuten.** Zeg tot slide 7 niets over formaat, volgorde of protocol.
 
 1. Slide 4, 3 minuten: de kaart toont Noor, 3 april, 19:30 uur, 4 personen. Iedereen schrijft dit in één minuut zo kort mogelijk op, alleen met cijfers en de naam. Dan schuift het werkblad naar de buur, die in één minuut het formulier invult zonder iets te vragen.
 2. Slide 5, 2 minuten: "Hoeveel buren vulden het goed in?" Schrijf twee of drie echte briefjes op het bord, met wat de buur las. Klik dan de drie vragen bij `3-4  4  Noor  19.30`. Bijna niemand heeft alles goed: de betekenis zat in het hoofd van de schrijver.
@@ -87,12 +87,7 @@ Helpt het, vraag dan: "Wat wist jij dat je buur niet wist?" of "Welke keuze moes
 
 **Slides 12 en 13, 5 minuten.** Slide 12 zet de regels van BESTEL neer: links het formaat, rechts de volgorde. Slide 13: wat doet de server met `BESTEL drie spek`? Vraag vóór klik 1: "Waar begin je met controleren?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik lees het bericht woord voor woord. Eerste woord: `BESTEL`. Hoofdletters, en het staat in de lijst. Dat klopt." |
-| 2 | "Na `BESTEL` komen een aantal en een soort. Ik tel: `BESTEL`, drie, spek. Drie delen, dat klopt ook." |
-| 3 | "Nu het aantal. De afspraak zegt: een cijfer van 1 tot en met 9. 'drie' is een woord, geen cijfer. Hier gaat het mis." |
-| 4 | "Ik hoef niet verder te zoeken. Eén geschonden regel is genoeg: de server antwoordt `FOUT aantal`." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Ik controleer van links naar rechts en stop bij de eerste fout." Zo werkt de klas bij controle 2 en 3 en in de opdrachten.
 
@@ -103,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1a | 7 | Is "eerst de naam, dan de datum" een afspraak over het formaat? (ja of nee) | Ja | 1 | Terug naar ronde 2: de klas koos de vorm van het bericht, niet de gegevens zelf |
-| 1 | 11 | Het eerste bericht is `BESTEL 2 jam`: welk deel is geschonden? | B (de volgorde) | 1 | Nog een voorbeeld: `HOI` met een cijfer in plaats van een naam. Formaat of volgorde? |
+| 1 | 11 | Het eerste bericht is `BESTEL 2 jam`: welk deel is geschonden? | B (de volgorde) | 1 | Nog een voorbeeld: `HOI Sam Jansen`. Formaat of volgorde? (formaat: een naam is één woord) |
 | 1b | 11 | Is het protocol BESTEL een programma? (ja of nee) | Nee | 1 | Zeg: een protocol is de afspraak; een programma volgt die afspraak |
 | 2 | 14 | Vier berichten: geldig of fout? | geldig, fout, fout, geldig | 2 | Doe slide 13 opnieuw voor met `bestel 2 kaas` |
 | 3 | 15 | Welk bericht komt op het verkeerde moment? | D (bericht 5) | 2 | Slide 12, rechterkolom: volg de regels met je vinger |
@@ -126,7 +121,7 @@ Wat een fout antwoord betekent:
 
 **Slide 19, 12 minuten.** Begin pas als controle 2 tot en met 4 goed gingen. Anders maak je eerst opdracht 1b samen en kort je in tot 9 minuten. Alles in de les kan op papier; alleen opdracht 5 vraagt een computer met Python.
 
-De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1c tot en met 1e, 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 5. Het protocol BESTEL staat op het werkblad.
+De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1c tot en met 1e, 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, doet opdracht 5a op papier. Achter op het werkblad staan hints: die lees je voordat je je buur of mij vraagt.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -136,8 +131,9 @@ De route staat op de slide: havo maakt opdracht 1, 2 en 3, vwo opdracht 1c tot e
 | 4 | synthese | Een protocol ontwerpen voor een deurbel | huiswerk (8 min) | in de les (5 min) |
 | 5 | verdieping | Python: een server die antwoordt | huiswerk, a tot en met d | huiswerk, a tot en met e |
 | 6 | verdieping | Een mailgesprek lezen | extra | huiswerk (5 min) |
+| 7 | synthese | Een punt in de mail | extra | extra |
 
-Huiswerk: havo ongeveer 20 minuten (opdracht 4 en 5a tot en met 5d), vwo ongeveer 20 minuten (opdracht 5 en 6). Opdracht 5 gebruikt alleen `split`, `isdigit` en `str`.
+Huiswerk: havo ongeveer 20 minuten (opdracht 4 en 5a tot en met 5d), vwo ongeveer 20 minuten (opdracht 5 en 6). Opdracht 5 gebruikt alleen `split`, `isdigit` en `str`. Wie thuis geen computer heeft, doet 5a op papier en de rest op school.
 
 Wie bij controle 2 of 3 onder de 80% zat, maakt de eerste minuten met jou opdracht 1b. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
@@ -158,7 +154,7 @@ Na de les: vraag 1 goed … %, alleen "een afspraak" … %. Vraag 2 goed … %, 
 
 - **Havo:** een bericht en een gesprek controleren tegen een protocol (opdracht 1 tot en met 3). Een eigen protocol ontwerpen (4) en Python (5a tot en met 5d) zijn huiswerk.
 - **Vwo:** meer ontwerp en abstractie: een eigen protocol met formaat én volgorde (opdracht 4), in Python bijhouden wat al gebeurd is om de volgorde te controleren (5e) en een echt protocol lezen (6).
-- **Sneller klaar:** opdracht 5 of 6.
+- **Sneller klaar:** opdracht 5a, 6 of 7.
 - **Meer steun nodig:** opdracht 1a is een uitgewerkt voorbeeld. Volg samen de regels van slide 12 met de vinger.
 
 ## Misconcepties
@@ -176,8 +172,8 @@ Na de les: vraag 1 goed … %, alleen "een afspraak" … %. Vraag 2 goed … %, 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; bovenaan het briefjesspel).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print het deel "Ontdekken" op een los blad en deel dat uit bij slide 4. De rest verklapt formaat en volgorde: deel die uit na slide 10.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Een computer met Python voor opdracht 5 (thuis).
 - Bronnen: SMTP staat in RFC 5321 en HTTP in RFC 9110 (J. Klensin (2008), Simple Mail Transfer Protocol, RFC 5321; R. Fielding, M. Nottingham & J. Reschke (2022), HTTP Semantics, RFC 9110, https://www.rfc-editor.org/rfc/rfc5321, geraadpleegd 2026-12-08). De codes 220 (klaar), 250 (gelukt) en 503 (verkeerde volgorde) komen uit RFC 5321. Het mailgesprek op slide 16 is ingekort en gebruikt voorbeeldadressen onder example.nl en example.org.
 - Kent je klas een andere gewoonte voor datums dan dag-maand, kies dan zelf een voorbeeld voor het briefje.
