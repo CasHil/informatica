@@ -226,4 +226,4 @@ WHERE cijfers.cijfer_id IS NULL;
 - ON vergeten: te veel rijen (4 keer 8 is 32).
 - Een kolomnaam die in twee tabellen bestaat zonder tabelnaam: `ambiguous column name`.
 - De tabel vergeten waar de voorwaarde in staat: `no such column: leerlingen.voornaam`.
-- Denken dat een JOIN gegevens "verplaatst". Een JOIN verandert niets aan de tabellen; het resultaat is een nieuwe tabel die alleen bestaat zolang je hem bekijkt.
+- Denken dat een JOIN gegevens "verplaatst". Een JOIN verandert niets aan de tabellen; het resultaat is een antwoord dat je niet bewaart.

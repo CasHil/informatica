@@ -138,8 +138,8 @@ De slide noemt de route: havo 3a tot en met 3c en 4a tot en met 4c, vwo 3b tot e
 | 4a tot en met 4c | vastzetting | Aantal cijfers per vak; een JOIN met twee voorwaarden | in de les | overslaan |
 | 4d | synthese | Onvoldoendes per docent | extra | overslaan |
 | 5a tot en met 5c | verdieping | `LEFT JOIN`, `COUNT(*)` tegenover `COUNT(kolom)` | extra | in de les |
-| 5d | synthese | Leerlingen zonder cijfer voor Wiskunde | overslaan | extra |
-| 6 | vastzetting | Alles op de computer controleren | huiswerk | huiswerk |
+| 5d, 5e | synthese | Leerlingen zonder cijfer voor Wiskunde; twee keer Sam | overslaan | extra |
+| 6 (6c extra) | vastzetting | Alles op de computer controleren | huiswerk | huiswerk |
 
 Wie bij controle 3 of 4 fout zat, werkt eerst met jou aan 2c of 3a. Vraag bij het rondlopen "Wat is je volgende stap?" of, bij 3b en 4c, "Hoe controleer je dat het aantal rijen klopt?".
 
