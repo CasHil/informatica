@@ -50,7 +50,7 @@ Je ziet alleen je buur. Wat zegt iedereen?
 ONTDEKKEN (0:04 tot 0:08). Vier leerlingen staan op een rij voor de klas, elk met een kaartje: 3, 1, 4 en 2. Naast de laatste staat een lege stoel.
 Eerst de gewone manier, één minuut: ik loop langs de rij met een totaal op het bord en kras het door bij elk getal: 0, 3, 4, 8, 10. Het vakje totaal verandert vier keer.
 Dan de nieuwe regel (zoals in J1.2: een functie verandert niets buiten zichzelf): op het bord mag niets doorgekrast worden en niemand houdt een tussentotaal bij. Iedereen ziet alleen zijn eigen kaartje en zijn buur rechts. Ik vraag alleen de eerste leerling: "Wat is de som van de hele rij?"
-De klas bedenkt in tweetallen wat iedereen zegt (werkblad, opdracht Ontdekken a en b). Ik zeg nog niets over recursie. Vragen die helpen: "Wat kan Sam zelf weten?" "Wat moet hij aan Noor vragen?" "Wat zegt de laatste leerling aan de lege stoel?"
+De klas bedenkt in tweetallen wat iedereen zegt (werkblad, opdracht Ontdekken a). Bij deze slide alleen vraag a. De tabel van b vullen we in bij slide 4. Ik zeg nog niets over recursie. Vragen die helpen: "Wat kan Sam zelf weten?" "Wat moet hij aan Noor vragen?" "Wat zegt de laatste leerling aan de lege stoel?"
 Vwo-leerlingen kennen recursie uit D1.28. Ik laat hen eerst meedoen als leerling in de rij en verklap niets.
 -->
 
@@ -234,6 +234,7 @@ IndexError: list index out of range
 <!--
 UITLEG stap 3, vervolg (0:25 tot 0:26). Ik zeg hardop: "Ik haal regel 2 en 3 weg. Wat gebeurt er bij som([3, 1])?" De klas voorspelt eerst. Veel leerlingen zeggen: het blijft eeuwig doorgaan, of het geeft 4.
 De klas let op wat er bij de lege lijst gebeurt; een leerling verklaart de foutmelding. Dan klik ik. Mijn zinnen: "som([3, 1]) vraagt som([1]). Die vraagt som([]). Nu staat er lijst[0] bij een lege lijst. Er is geen eerste element: IndexError."
+Niet elk ontbrekend basisgeval geeft deze fout. In aantal staat geen lijst[0], en de rest van [] is weer []. Dan krijg je een RecursionError.
 Het basisgeval is dus ook een beveiliging: het vangt de lege lijst op, voordat lijst[0] een fout geeft.
 -->
 
@@ -284,7 +285,7 @@ def product(lijst):
 <!--
 CONTROLE 2 (0:27 tot 0:29). Wisbordjes gaan tegelijk omhoog. Doel 2.
 Goed is A: er is een basisgeval, maar [0:] geeft de hele lijst door. De lijst wordt niet kleiner, dus het basisgeval komt nooit.
-Wie B kiest, verwart dit met een ontbrekend basisgeval: dat gaf IndexError, hier is er wel een. Wie C kiest, leest wat de functie had moeten doen en ziet [0:] niet. Wie D kiest, denkt dat het basisgeval altijd wordt bereikt.
+Wie B kiest, denkt aan som zonder basisgeval: dat gaf IndexError. Hier is er wel een basisgeval. Wie C kiest, leest wat de functie had moeten doen en ziet [0:] niet. Wie D kiest, denkt dat het basisgeval altijd wordt bereikt.
 Vervolgvraag: "Welk stukje moet anders?" [0:] wordt [1:]. Dan geeft product([2, 3]) 6.
 Heeft minder dan 80% het goed, doe dan som([3, 1]) van slide 12 nog eens op het bord en vraag: "Wordt de lijst kleiner?"
 -->
@@ -402,7 +403,7 @@ def dubbel_som(lijst):
 
 1. Wat hoort op de puntjes?
 2. Wat geeft `dubbel_som([4, 1])`?
-3. Welk vakje verandert in de lus, en wat in de recursie?
+3. Een lus voor deze som heeft een vakje dat verandert. Welk? En wat verandert er in de recursie?
 4. Wat snap je nog niet?
 
 <!--
@@ -421,5 +422,5 @@ layout: end
 Volgende les: objecten
 
 <!--
-AFSLUITING (0:49). Vooruitblik op J1.5. Vandaag zat de herhaling in een functie die zichzelf aanroept. Volgende les kijken we naar een ander paradigma: gegevens en de functies die erbij horen in één ding.
+AFSLUITING (0:49, terwijl de briefjes worden ingeleverd). Vooruitblik op J1.5. Vandaag zat de herhaling in een functie die zichzelf aanroept. Volgende les kijken we naar een ander paradigma: gegevens en de functies die erbij horen in één ding.
 -->

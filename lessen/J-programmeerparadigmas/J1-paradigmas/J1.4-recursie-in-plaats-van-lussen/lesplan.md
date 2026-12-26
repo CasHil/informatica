@@ -75,20 +75,20 @@ Valt de ophaalvraag tegen, speel de lus dan op het bord na met een vakje `totaal
 | 0 | 3 tot 5 | Je kunt een rij optellen zonder dat iets verandert: elk geeft zijn getal plus het antwoord van de buur (zelf ontdekt) | Nog geen code of namen |
 | 1 | 7 | `lijst[0]` is het eerste, `lijst[1:]` de rest, als nieuwe lijst | Andere vormen van `[a:b]` |
 | 2 | 8 en 9 | Een functie mag zichzelf aanroepen; elke aanroep krijgt een eigen kader en wacht bij zijn bladwijzer | Nog geen namen voor de twee delen |
-| 3 | 10 tot 13 | Basisgeval en stap; zonder basisgeval een `IndexError`, zonder kleinere lijst een `RecursionError` | Recursie met twee aanroepen per stap |
+| 3 | 10 tot 13 | Basisgeval en stap; bij `som` zonder basisgeval een `IndexError`, zonder kleinere lijst een `RecursionError` | Recursie met twee aanroepen per stap |
 | 4 | 14 en 15 | De beginwaarde van de lus wordt het basisgeval; in de recursie verandert niets | De versie met een extra parameter (opdracht 6) |
 
 **Slide 3, 4 minuten.** Vier leerlingen staan voor de klas met de kaartjes 3, 1, 4 en 2, met een lege stoel ernaast. Loop eerst langs de rij met een totaal op het bord en kras het steeds door: 0, 3, 4, 8, 10.
 
-Dan de nieuwe regel: niets doorkrassen, geen tussentotaal, en iedereen mag alleen zijn buur rechts iets vragen. Vraag de eerste leerling: "Wat is de som van de hele rij?" Tweetallen bedenken wat iedereen zegt (werkblad Ontdekken a en b); daarna spreken de vier leerlingen het uit. Komt niemand op het idee, vraag dan: "Wat kan Sam zelf weten? Wat moet hij aan Noor vragen?"
+Dan de nieuwe regel: niets doorkrassen, geen tussentotaal, en iedereen mag alleen zijn buur rechts iets vragen. Vraag de eerste leerling: "Wat is de som van de hele rij?" Tweetallen bedenken wat iedereen zegt (werkblad Ontdekken a); daarna spreken de vier leerlingen het uit. Komt niemand op het idee, vraag dan: "Wat kan Sam zelf weten? Wat moet hij aan Noor vragen?"
 
-**Slide 4, 3 minuten.** Dezelfde rij in beeld. Laat de klas per klik het getal zeggen en vraag wie als eerste het antwoord weet: de lege stoel. Vraag bij klik 5: "Waarom zegt de lege stoel niet 1?" Bespreek mondeling Ontdekken c, d en e van het werkblad.
+**Slide 4, 3 minuten.** Dezelfde rij in beeld. Nu vult de klas de tabel van Ontdekken b in. Laat de klas per klik het getal zeggen en vraag wie als eerste het antwoord weet: de lege stoel. Vraag bij klik 5: "Waarom zegt de lege stoel niet 1?" Bespreek mondeling Ontdekken c, d en e van het werkblad.
 
 **Slide 5, 1 minuut.** De ontdekking in één zin, en de naam: recursie. Zeg tot hier de woorden recursie en basisgeval niet. Vraag vwo-leerlingen die dit uit D1.28 kennen om niets te verklappen.
 
 **Slide 7, 3 minuten.** Laat bij elke rij eerst schrijven, dan klikken. "`lijst[0]` is het eerste getal, 3. `lijst[1:]` is alles vanaf index 1: een nieuwe lijst, `[1, 4]`. En `[4][1:]` is de lege lijst: dat is de lege stoel."
 
-**Slides 10 tot 12, 3 minuten.** Slide 10 benoemt de twee delen: regel 2 en 3 zijn het basisgeval, regel 4 de stap met een kortere lijst. Laat op slide 11 en 12 eerst voorspellen. Zonder basisgeval komt `som([])` bij `lijst[0]` van een lege lijst: `IndexError`. Zonder `[1:]` wordt de lijst nooit kleiner en grijpt Python na ongeveer duizend kaders in: `RecursionError`.
+**Slides 10 tot 12, 3 minuten.** Slide 10 benoemt de twee delen: regel 2 en 3 zijn het basisgeval, regel 4 de stap met een kortere lijst. Laat op slide 11 en 12 eerst voorspellen. Zonder basisgeval komt `som([])` bij `lijst[0]` van een lege lijst: `IndexError`. Niet elk ontbrekend basisgeval geeft deze fout. In `aantal` staat geen `lijst[0]`, en de rest van `[]` is weer `[]`. Dan krijg je een `RecursionError`. Zonder `[1:]` wordt de lijst nooit kleiner en grijpt Python na ongeveer duizend kaders in: `RecursionError`.
 
 **Slide 14, 3 minuten.** Links de lus, rechts de recursie. Klik 1: "`totaal = 0` is de som van niemand: het basisgeval." Klik 2: "De lus telt elk getal erbij; de recursie telt het eerste erbij en geeft de rest door." Klik 3: "Links verandert `totaal` vier keer, rechts verandert niets." Zeg er eerlijk bij dat de lus in Python korter en sneller is; de winst van recursie is hier dat niets verandert.
 
@@ -116,7 +116,7 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 | 4 | 16 | Werkblad 1c: wat geeft `aantal([7, 7, 7])`? | 3 | 1 en 2 | Maak de tabel van 1c samen af en kort het zelfstandig werken in |
 
 - Moment 1, A (2): vergeet dat de lege lijst een eigen kader heeft; dit is de belangrijkste misvatting. C (4): telt het hoofdprogramma mee. D (7): geeft de uitkomst.
-- Moment 2, B: verwart een ontbrekend basisgeval met een lijst die niet kleiner wordt. C: ziet de `[0:]` niet. D: denkt dat het basisgeval altijd komt.
+- Moment 2, B: denkt aan `som` zonder basisgeval. Hier is er wel een, maar de lijst wordt niet kleiner. C: ziet de `[0:]` niet. D: denkt dat het basisgeval altijd komt.
 - Moment 3, A: kopieert het basisgeval van `som`, dus elk product wordt 0. B: kijkt in een lege lijst. C: met `None` kun je niet rekenen.
 - Moment 4, 1: telt alleen het eerste kader. 4: telt de lege lijst als element. 7: telt de waarden op.
 
@@ -154,12 +154,12 @@ Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 40 minuten, 
 
 1. Wat hoort op de puntjes? (doel 2; goed: `0`)
 2. Wat geeft `dubbel_som([4, 1])`? (doel 1; goed: 10)
-3. Een lus voor `dubbel_som` heeft een vakje dat steeds verandert. Welk, en wat verandert er in de recursieve versie? (doel 3; goed: `totaal`; in de recursie niets)
+3. Een lus voor deze som heeft een vakje dat verandert. Welk? En wat verandert er in de recursie? (doel 3; goed: `totaal`; in de recursie niets)
 4. Wat snap je nog niet?
 
 Is minder dan 80% goed bij vraag 1 of 2, begin de volgende les dan met één recursieve functie om op het bord na te spelen, twee kaders ver. Geef wie iets anders dan 0 schreef het briefje terug met de vraag `dubbel_som([])` hardop te beantwoorden.
 
-**Slide 19, 1 minuut.** Vooruitblik: vandaag zat de herhaling in een functie die zichzelf aanroept. Volgende les komt een ander paradigma.
+**Slide 19, terwijl de briefjes worden ingeleverd.** Vooruitblik: vandaag zat de herhaling in een functie die zichzelf aanroept. Volgende les komt een ander paradigma.
 
 ## Differentiatie havo/vwo
 

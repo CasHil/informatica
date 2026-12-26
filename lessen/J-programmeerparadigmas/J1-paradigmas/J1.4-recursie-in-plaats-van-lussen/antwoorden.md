@@ -71,7 +71,7 @@ De som van de rij is 10 (3 + 1 + 4 + 2 = 10).
 
 ## Opdracht 3
 
-**a.** (T1) `IndexError: list index out of range`. Het gaat mis bij `som_kapot([])`: de lijst is leeg, dus `lijst[0]` bestaat niet. Er is geen basisgeval dat de lege lijst opvangt. De lijst wordt wel steeds kleiner (`[3, 1]`, `[1]`, `[]`).
+**a.** (T1) `IndexError: list index out of range`. Het gaat mis bij `som_kapot([])`: de lijst is leeg, dus `lijst[0]` bestaat niet. Er liggen dan vier kaders op de stapel. Er is geen basisgeval dat de lege lijst opvangt. De lijst wordt wel steeds kleiner (`[4, 2, 6]`, `[2, 6]`, `[6]`, `[]`).
 
 **b.** (T1) `RecursionError: maximum recursion depth exceeded`. In de stap staat `aantal_kapot(lijst)` in plaats van `aantal_kapot(lijst[1:])`. De lijst wordt nooit kleiner, dus de lege lijst komt nooit en het basisgeval wordt nooit gebruikt. Er komen steeds meer wachtende kaders totdat Python na ongeveer duizend kaders ingrijpt.
 

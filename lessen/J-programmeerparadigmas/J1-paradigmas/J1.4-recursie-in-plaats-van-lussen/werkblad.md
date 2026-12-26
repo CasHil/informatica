@@ -94,7 +94,7 @@ def som_kapot(lijst):
     return lijst[0] + som_kapot(lijst[1:])
 ```
 
-Je roept `som_kapot([3, 1])` aan. Welke foutmelding krijg je, en bij welke aanroep gaat het mis?
+Je roept `som_kapot([4, 2, 6])` aan. Welke foutmelding krijg je? Bij welke aanroep gaat het mis, en hoeveel kaders liggen er dan op de stapel?
 
 **b.** Hier is wel een basisgeval, maar de lijst wordt niet kleiner.
 
@@ -166,7 +166,7 @@ for getal in [3, 1, 4]:
     totaal = totaal + getal
 ```
 
-Welk vakje van de lus zit in `som_acc` als parameter in de aanroep?
+Welk vakje uit de lus is in `som_acc` een parameter geworden?
 
 **c.** Probeer `som_acc(list(range(2000)), 0)`. Wat gebeurt er, en waarom helpt de parameter niet?
 
@@ -197,10 +197,10 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Schrijf de aanroepen onder elkaar. Wordt de lijst steeds kleiner?
 - **Opdracht 3, hint 2.** Kom je bij de lege lijst uit? Kijk wat de functie daar doet.
 - **Opdracht 4, hint 1.** Kijk naar `som`. Wat moet anders als je gaat vermenigvuldigen?
-- **Opdracht 4, hint 2.** Bij b geeft een lege lijst een lege lijst terug: `return []`.
+- **Opdracht 4, hint 2.** Bij b: wat is het kwadraat van niets? Let op wat je teruggeeft: welke soort waarde?
 - **Opdracht 5, hint 1.** Stel dat de rest al is omgekeerd. Waar komt het eerste teken?
 - **Opdracht 5, hint 2.** Voor `"ab"` heb je eerst `"b"` nodig en daarna `"a"`.
 - **Opdracht 6, hint 1.** Schrijf per aanroep op wat er in `lijst` en in `totaal` staat.
 - **Opdracht 6, hint 2.** De tweede aanroep is `som_acc([1, 4], 3)`.
 - **Opdracht 7, hint 1.** Wat is het grootste getal van een lijst met alleen 5?
-- **Opdracht 7, hint 2.** Vergelijk in de stap `lijst[0]` met het grootste getal van de rest.
+- **Opdracht 7, hint 2.** Stel dat je het grootste getal van de rest al weet. Wat moet je dan nog doen?
