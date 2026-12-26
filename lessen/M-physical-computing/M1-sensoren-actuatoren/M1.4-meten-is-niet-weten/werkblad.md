@@ -173,7 +173,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 1.** Staan de bestanden in dezelfde map? Kijk in de uitvoer naar de drie regels met `spreiding`.
 - **Opdracht 4, hint 2.** Bij d: hoe lang duurt één meting, en hoeveel zijn het er?
 - **Opdracht 5, hint 1.** Zoek bovenaan in het bestand de twee lijsten. Welke hoort bij 0 graden?
-- **Opdracht 5, hint 2.** Bij b: de sensor geeft 140 bij 0 graden en 3,2 meer per graad.
+- **Opdracht 5, hint 2.** Bij b: kijk naar de twee ijkpunten. Hoeveel stijgt de ruwe waarde per graad?
 - **Opdracht 6, hint 1.** Teken de drie punten uit de tabel. Liggen ze op één rechte lijn?
 - **Opdracht 6, hint 2.** Bij b: bij het tweede paar ijkpunten hoort een ander verschil in ruwe waarde.
 - **Opdracht 7, hint 1.** Haal eerst de tijd van het besluit van de 100 ms af.

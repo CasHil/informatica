@@ -98,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | 203, 207, 201, 205, 204, 206: wat is de spreiding? | B (6) | 1 | Nog een rij op het bord: 198, 202, 200, 205 |
 | 2 | 11 | Gemiddelde van 16 met `sleep(10)`: wat verandert er? | D (minder ruis, 16 keer zo langzaam) | 2 | Slide 9: lees spreiding en tijd samen voor |
-| 3 | 14 | Ruw 172: hoeveel graden? | A (10) | 3 | Nog een voorbeeld: ruw 204 (20 graden) |
+| 3 | 14 | Ruw 172: hoeveel graden? | A (10) | 3 | Nog een voorbeeld: ruw 212 (22,5 graden) |
 | 4 | 15 | In ijswater rustig 150 in plaats van 140: wat helpt? | B (ijken) | 2, 3 | Slide 4: wat laat het gemiddelde wel en niet zien? |
 | 5 | 16 | Ruw 252 omrekenen | 35 graden | 3 | Nog een voorbeeld: ruw 156 (5 graden) |
 

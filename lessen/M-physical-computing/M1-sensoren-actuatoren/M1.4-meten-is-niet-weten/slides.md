@@ -285,7 +285,7 @@ CONTROLE 3 (0:31 tot 0:32), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. (172 min 140) is 32, keer 40 gedeeld door 128 is 10.
 Wie B (32 graden) kiest, trekt 140 af maar vergeet de verhouding: ruwe eenheden zijn geen graden.
 Wie C (54) kiest, deelt alleen door 3,2 zonder het begin eraf te halen. Ik ga dan terug naar klik 1 van de lijn.
-Wie D (40) kiest, pakt het tweede ijkpunt. Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld samen met de klas op het bord: ruw 204 (20 graden).
+Wie D (40) kiest, pakt het tweede ijkpunt. Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld samen met de klas op het bord: ruw 212 (22,5 graden).
 -->
 
 ---
@@ -335,11 +335,11 @@ Heeft minder dan 80% 252 goed, dan doe ik eerst nog een voorbeeld samen op het b
 # Werk nu zelf verder op het werkblad
 
 - Maak opdracht 2 en 3 alleen
-- De eerste twee minuten zonder hulp
-- Vast? Hint, dan buur, dan ik
-- Thuis havo: 4, 5. Vwo: 4, 6, 7
+- Werk eerst twee minuten zonder hulp
+- Vast? Lees een hint onderaan
+- Nog vast? Vraag buur, dan mij
 
-Klaar? Begin aan opdracht 4.
+Thuis havo: 4, 5. Vwo: 4, 6, 7. Klaar? Doe 4.
 
 <Timer :minuten="8" />
 
