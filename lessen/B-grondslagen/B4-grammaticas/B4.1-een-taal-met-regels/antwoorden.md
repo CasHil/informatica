@@ -1,4 +1,4 @@
-# Antwoorden B4.1: Een taal met regels
+# Antwoorden B4.1: Wat is een grammatica?
 
 Alle woorden en afleidingen zijn nagelopen met een programma dat de taal opsomt (tot en met negen terminals).
 
@@ -26,7 +26,7 @@ Na stap 4 staan er alleen terminals: A07 is een woord.
 | 3 | CIJFER → 9 | C 9 CIJFER |
 | 4 | CIJFER → 9 | C 9 9 |
 
-Let op de volgorde: steeds het meest linkse hoofdletterwoord.
+Let op de volgorde: steeds de meest linkse nonterminal. A, B en C zijn terminals.
 
 **c.** (T1) Een letter A, B of C gevolgd door twee cijfers, bijvoorbeeld B42.
 
@@ -108,6 +108,16 @@ Foutmeldingen vanaf Python 3.11: bij `07` "leading zeros in decimal integer lite
 **b.** (I) Goed is bijvoorbeeld: een getal begint niet met een nul als er nog cijfers volgen, behalve als het alleen nullen zijn. De precieze regel komt in B4.3.
 
 **c.** (T2) Eigen antwoord. Voorbeelden: `5 = x` (links van = moet een naam staan), `print("a"` (haakje niet gesloten), `x = = 5`.
+
+**d.** (I) Bijvoorbeeld, met startsymbool GETAL:
+
+```text
+GETAL   → NULLEN | NIETNUL | NIETNUL CIJFERS
+NULLEN  → 0 | 0 NULLEN
+CIJFERS → CIJFER | CIJFER CIJFERS
+NIETNUL → 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
+CIJFER  → 0 | NIETNUL
+```
 
 ## Exit-ticket
 

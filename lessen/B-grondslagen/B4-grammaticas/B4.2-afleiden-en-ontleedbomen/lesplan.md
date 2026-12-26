@@ -1,4 +1,4 @@
-# Lesplan B4.2: Afleiden en ontleedbomen
+# Lesplan B4.2: Woorden maken met een grammatica: afleiden en ontleedbomen
 
 Wat is 2+3*4? Bijna iedereen zegt 14, maar nergens in die vijf tekens staat dat je eerst moet vermenigvuldigen. Zonder haakjes bedenken tweetallen een tekening die het wel laat zien, en zo komen ze uit bij de ontleedboom. Daarna maken de leerlingen een som stap voor stap met de regels van een grammatica, tekenen ze de boom erbij en zien ze dat Python van zo'n som ook een boom maakt.
 
@@ -10,9 +10,9 @@ Wat is 2+3*4? Bijna iedereen zegt 14, maar nergens in die vijf tekens staat dat 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B4.1 Een taal met regels: wat is een grammatica? |
-| **Volgende les** | B4.3 Syntaxdiagrammen en BNF |
-| **Voorkennis** | grammatica, regel, terminal, nonterminal, startsymbool, een woord maken met regels (B4.1); wortel, knoop, kind, blad en kant van een boom (B2.3); een SyntaxError is een fout in de vorm (D2.2) |
+| **Vorige les** | B4.1 Wat is een grammatica? |
+| **Volgende les** | B4.3 Een grammatica opschrijven: syntaxdiagram en BNF |
+| **Voorkennis** | grammatica, regel, terminal, nonterminal, startsymbool, een woord maken met regels (B4.1, de eerste les over grammatica's); wortel, knoop, kind, blad en kant van een boom (B2.3, de les over bomen); een SyntaxError is een fout in de vorm (D2.2, de les over foutmeldingen) |
 
 Zeg bij slide 5 en 10 twee verschillen met de zoekboom uit B2.3: een knoop kan hier drie kinderen hebben, en links en rechts zeggen niets over groter of kleiner. De volgorde van de kinderen is de volgorde in het woord.
 
@@ -43,7 +43,7 @@ Waarom het ertoe doet: wat Python met je code doet, begint met zo'n boom. Past j
 
 Het langste stuk uitleg achter elkaar is slide 7 en 8: 6 minuten, en de klas zegt vanaf klik 5 de regel mee.
 
-> **Loopt de les uit?** Sla slide 13 (de boom van Python) over en doe slide 12 in één minuut. Kort het zelfstandig werken in tot 5 minuten; opdracht 3 en 4 worden dan huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 13 (de boom van Python) over en doe slide 12 in één minuut. Kort het zelfstandig werken in tot 5 minuten; wat niet af is, wordt huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -58,12 +58,14 @@ Daarna, mondeling:
 - "Wat is een blad van een boom?" (B2.3) Een knoop zonder kinderen. Weet de klas het niet, haal dan wortel, kind en blad kort op.
 - Ging vraag 1 van het vorige exit-ticket slecht? Bouw dan eerst samen 4+5 met de Somtaal op het bord.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 tot 5 | De tekens zeggen niet wat bij elkaar hoort, een boom wel | Regels, afleiding |
-| 1 | 7 en 8 | Een afleiding schrijft elke stap op | De boom, een andere volgorde |
+| 1 | 7 en 8 | Een afleiding schrijft elke stap op | De boom |
 | 2 | 10 | Bij elke regel hangen er symbolen onder één knoop | Dubbelzinnigheid (vwo, opdracht 5) |
 | 3 | 12 en 13 | Zonder boom is het geen woord van de taal | Hoe een computer ontleedt |
 
@@ -71,9 +73,9 @@ Daarna, mondeling:
 
 1. Slide 3: iedereen schrijft de uitkomst van 2 + 3 * 4 op. Laat iemand met 20 uitleggen hoe die eraan komt. Klik: 14, want keer gaat voor plus.
 2. Slide 4: "De tekens zelf zeggen dat niet." Tweetallen, 3 minuten: teken zonder haakjes een plaatje waarin je ziet dat 3 en 4 eerst samenkomen. Kies er twee uit om te laten zien, liefst een boom.
-3. Slide 5: de ontleedboom van 2 + 3 * 4. "Lees de bladeren van links naar rechts: dat is het woord. Wat het diepst hangt, reken je eerst uit." De klas vergelijkt met de eigen tekeningen.
+3. Slide 5: de ontleedboom van 2 + 3 * 4. "Lees de bladeren van links naar rechts: dat is het woord. Wat onder een symbool hangt, reken je eerst uit." De klas vergelijkt met de eigen tekeningen.
 
-**Slide 10, 5 minuten.** Dezelfde afleiding als op slide 8, nu met de boom ernaast. De gele knoop is het symbool dat net is vervangen. Vraag bij elke klik: "Welke knoop gaat open? Wat hangt eronder?" Na klik 8: "Lees de bladeren. Welk stuk hangt het diepst? Wat reken je dus eerst uit?"
+**Slide 10, 5 minuten.** Dezelfde afleiding als op slide 8, nu met de boom ernaast. De gele knoop is het symbool dat net is vervangen. Vraag bij elke klik: "Welke knoop gaat open? Wat hangt eronder?" Na klik 8: "Lees de bladeren. Welk stuk moet klaar zijn voordat je de plus kunt uitrekenen?"
 
 **Slide 12, 2 minuten.** Het woord `2 + * 3`: "SOM wordt TERM + SOM, TERM wordt 2. Dan moet SOM `* 3` worden. Maar elke SOM begint met een cijfer. Geen boom, dus geen woord: Python zegt SyntaxError." Vraag dan: "Heeft `5*` een boom?" Goed: nee, na het sterretje moet een TERM komen en die begint met een cijfer.
 
@@ -85,16 +87,7 @@ Daarna, mondeling:
 
 **Slide 8, 4 minuten.** Je leidt 2+3*4 af. Zeg bij elke stap: "Welk hoofdletterwoord staat het meest links? Welke regel past daarbij?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik begin bij SOM. Er zit een plus in het woord, dus SOM → TERM + SOM." |
-| 2 | "Het meest linkse hoofdletterwoord is TERM. Voor de 2 hoeft geen sterretje, dus TERM → CIJFER." |
-| 3 | "CIJFER → 2. Links staat nu een terminal; ik ga verder naar rechts." |
-| 4 | "Nu SOM. Er komt geen tweede plus, dus SOM → TERM." |
-| 5 | "Ik wil 3 * 4: TERM → CIJFER * TERM." |
-| 6 | "CIJFER → 3." |
-| 7 | "Na 3 * komt nog maar één cijfer: TERM → CIJFER." |
-| 8 | "CIJFER → 4. Alleen terminals: 2 + 3 * 4 is een woord, in acht stappen." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 5 zegt de klas de regel voordat je klikt.
 
@@ -116,7 +109,7 @@ Wat een fout antwoord betekent:
 - Moment 1, B: de leerling vervangt op de verkeerde plek. C: de leerling begint rechts. D: drie stappen in één.
 - Moment 1b, ja: de leerling denkt dat afleiding en ontleedboom hetzelfde zijn.
 - Moment 2b, ja: de leerling denkt dat de volgorde van de bladeren niet uitmaakt.
-- Moment 2, A: de leerling rekent van links naar rechts; terug naar slide 3. B: 4 en 5 zijn geen buren in de boom. C: de leerling noemt de wortel in plaats van het diepste stuk.
+- Moment 2, A: de leerling rekent van links naar rechts; terug naar slide 3. B: 4 en 5 zijn geen buren in de boom. C: de leerling noemt de wortel in plaats van wat eerst klaar moet zijn.
 - Moment 3, B: de leerling denkt dat één cijfer geen woord is. SOM → TERM → CIJFER → 5.
 - Moment 4, 2 + 4 (uitkomst 18): de leerling pakt twee getallen die in de boom geen buren zijn.
 
@@ -136,15 +129,16 @@ Op de slide staat:
 
 - Havo: opdracht 2, 3 en 4. Vwo: opdracht 2, 3 en 5.
 - De eerste twee minuten werk je alleen.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan je buur, dan ik.
 - Klaar? Maak opdracht 6 of 7.
+- Thuis: wat niet af is. Vwo ook 5c.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | 3*2+4 afleiden en de boom (begeleid) | in de les | in de les |
 | 2 | Een boom lezen | in de les, 2 min. | in de les, 2 min. |
 | 3 | Kun je een boom maken? | in de les, 3 min. | in de les, 2 min. |
-| 4 | Een eigen woord afleiden | in de les, 3 min. | overslaan |
+| 4 | Een eigen woord afleiden | in de les: a en de afleiding van b, 3 min.; de boom, c en d thuis | overslaan |
 | 5 | Twee bomen voor 8-3-2 | extra | in de les, 4 min.; 5c thuis |
 | 6 | Dezelfde woorden, een andere grammatica | extra | extra |
 | 7 | Python bouwt een boom (computer) | extra | extra |
@@ -184,7 +178,7 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op overgeslagen 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, kladpapier voor slide 4, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 15: bovenaan staat wat de klas eerst zelf ontdekt.
+- Een wisbordje en stift per leerling, een vel kladpapier per tweetal (slide 4) en een briefje per leerling (exit-ticket).
 - Een computer met Python, op het scherm dat de klas ziet, voor slide 13. `ast.dump(..., indent=2)` werkt vanaf Python 3.9; de weergave kan per versie iets verschillen.
 - De Rekentaal heeft geen aftrekken of delen. Aftrekken staat alleen in opdracht 5, om dubbelzinnigheid te laten zien.

@@ -2,25 +2,25 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B4.1 Een taal met regels"
+title: "B4.1 Wat is een grammatica?"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
 ---
 
-# Een taal met regels
+# Wat is een grammatica?
 
-Wat is een grammatica?
+Waarom mag 3+4 wel en 34 niet?
 
 <!--
-Les B4.1. Vorige les: B3 (eindige automaten). Volgende les: B4.2 Afleiden en ontleedbomen.
-Klaarleggen: wisbordjes en stiften, werkblad B4.1 (één per leerling), exit-tickets, een computer met Python (Thonny of de editor van school) voor slide 17.
+Les B4.1. Vorige les: B3 (eindige automaten). Volgende les: B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen.
+Klaarleggen: wisbordjes en stiften, werkblad B4.1 (één per leerling, pas uitdelen bij slide 15), exit-tickets, een computer met Python (Thonny of de editor van school) voor slide 17.
 -->
 
 ---
 clicks: 1
 ---
 
-# Welke regel geeft een SyntaxError, ook als x bestaat?
+# Welke code geeft een SyntaxError, ook als x bestaat?
 
 <Keuze :opties="['x = 5', '5 = x', 'x = &quot;5&quot;', 'x = x + 1']" :goed="1" />
 
@@ -38,9 +38,9 @@ Tweede ophaalvraag, mondeling, uit B3.3: "Wanneer accepteert een automaat een wo
 # Deze unit gaat over regels voor talen
 
 - Nu: met regels woorden maken
-- Daarna: een boom toont de structuur
-- Dan: dezelfde regels als diagram en patroon
-- Vwo: grammatica en automaat vergeleken
+- Daarna: zo'n woord als boom tekenen
+- Dan: de regels als plaatje en zoekpatroon
+- Vwo: grammatica en automaat vergelijken
 
 <!--
 OVERZICHT (0:03, een halve minuut). Dit is de eerste les van de unit. Ik zeg in één adem wat de vijf lessen opleveren: B4.1 woorden maken met regels, B4.2 de boom bij een woord, B4.3 en B4.4 dezelfde regels als diagram, als BNF en als patroon, B4.5 (alleen vwo) hoe grammatica en automaat samenhangen.
@@ -52,6 +52,8 @@ clicks: 1
 ---
 
 # Welke woorden horen bij de Somtaal?
+
+Een woord is hier een rijtje tekens.
 
 <div class="cols-2">
 <div>
@@ -160,7 +162,7 @@ Doel 1 controleer ik met controle 2 en 4, doel 2 met controle 1, doel 3 met cont
 
 ---
 
-# Een regel zegt: vervang de linkerkant door de rechterkant
+# Een regel zegt: vervang links door rechts
 
 <div class="rg">
 
@@ -168,7 +170,7 @@ Doel 1 controleer ik met controle 2 en 4, doel 2 met controle 1, doel 3 met cont
 
 </div>
 
-Een woord in hoofdletters heet een **nonterminal**. Het moet nog worden vervangen.
+Een naam die links van een pijl staat, zoals SOM, heet een **nonterminal**. Die moet je nog vervangen.
 
 <style>
 .rg p { font-size: 52px; margin: 0.5em 0 0.6em; }
@@ -194,7 +196,7 @@ Nog niet: eindsymbolen, startsymbool.
 
 </div>
 
-Het plusteken en de cijfers heten **terminals**. Ze zijn af.
+Het plusteken en de cijfers heten **terminals**. Die blijven staan.
 
 <style>
 .rg p { font-size: 52px; margin: 0.5em 0 0.6em; }
@@ -264,11 +266,12 @@ CONTROLE 2 (0:21 tot 0:23), doel 1. Wisbordjes. De klas doet het nu zelf, ik doe
 Goed: D. Dan staat er 7 + CIJFER en volgt CIJFER → 2.
 Wie A kiest, wil nog een plus erbij: laat zien dat het woord dan 7+2+... wordt. Wie B kiest, probeert 2 neer te zetten terwijl er nog geen CIJFER staat: er is geen CIJFER om te vervangen. Wie C kiest, heeft de 7 al.
 Minder dan 80% goed: nog één keer samen bouwen op het bord: 5+1.
+Wie klaar is: "Hoeveel stappen kost een woord met 10 cijfers? En met n?" (20 en 2n)
 -->
 
 ---
 
-# Een regel die zichzelf noemt, maakt oneindig veel woorden
+# SOM staat ook rechts. Wat krijg je dan?
 
 <div class="rg">
 
@@ -324,18 +327,21 @@ LETTER → A | B | C
 CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Een bijna-woord lijkt op een woord, maar hoort er niet bij.
+
+<div v-click>
 
 Startsymbool: PLEK. Zoals A07 of C99.
 
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:26 tot 0:30), doel 1. Werkblad opdracht 1.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:26 tot 0:30), doel 1. Deel nu het werkblad uit, opdracht 1.
 Ik doe, wij doen, jij doet: ik bouw A07 hardop op het bord (1a). Dan bouwen de tweetallen C99 (1b). Dan schrijft iedereen alleen een woord van de Stallingtaal en een bijna-woord dat er niet in zit op het wisbordje (1c en 1d).
 Controle: ik loop langs de bordjes. Goede woorden hebben een letter A, B of C en daarna twee cijfers. Veelgemaakte fouten: A7 (te kort), D12 (D is geen LETTER), 12A (volgorde omgedraaid).
 Klik: het startsymbool en twee voorbeelden, na de controle.
 Minder dan 80% goed: opdracht 1 samen doen, ronde voor ronde met de regels op het bord.
+Zeg erbij: "A, B en C zijn hier terminals. Ze staan nergens links van een pijl, dus ze blijven staan."
 -->
 
 ---
@@ -364,7 +370,7 @@ clicks: 4
   :breed="190"
   :rijen="[
     { code: '42', uit: 'ja', bij: 'Gewoon een getal' },
-    { code: '007', uit: 'nee', bij: 'SyntaxError: nullen vooraan mogen niet' },
+    { code: '007', uit: 'nee', bij: 'SyntaxError: na een 0 vooraan mogen alleen nullen komen' },
     { code: '0', uit: 'ja', bij: 'Eén nul is een getal' },
     { code: '4 2', uit: 'nee', bij: 'SyntaxError: een spatie mag niet in een getal' },
   ]"
@@ -385,19 +391,17 @@ De klas zegt eerst ja of nee en let op wat bij 007 en 4 2 misgaat. Een leerling 
 - Havo: opdracht 3, 4 en 5
 - Vwo: opdracht 3, 4 en 6
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Lastig? Begin met opdracht 2. Klaar? Opdracht 7.
 
-Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.
-
-</div>
+Thuis havo: 4c, 5b en 5c. Vwo: 4c, 5 en 6c.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 heeft een computer nodig en is extra of huiswerk.
 -->
 
@@ -418,7 +422,7 @@ Vraag 1: doel 1 (maken). Goed: elke stap met een regel, tot er alleen terminals 
 layout: end
 ---
 
-# Wie leest zo'n boom?
+# Wat komt er uit 2+3*4?
 
 Volgende les: afleiden en ontleedbomen
 

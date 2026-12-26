@@ -14,7 +14,7 @@ Alle code is met Python 3.13 uitgevoerd en alle uitkomsten zijn nagerekend. Dat 
 
 **e.** (T1) `()` (goed) en `((()` (fout).
 
-**f.** (I) Met k toestanden neem je k + 1 voorvoegsels (a<sup>0</sup> tot en met a<sup>k</sup>), dus er eindigen altijd twee in dezelfde toestand, hoe groot k ook is. De rest van het argument verandert niet.
+**f.** (I) Met k toestanden neem je k + 1 voorvoegsels: nul tot en met k keer `(`. Er eindigen dus altijd twee in dezelfde toestand, hoe groot k ook is. De rest van het argument verandert niet.
 
 ## Opdracht 2
 
@@ -42,7 +42,7 @@ Veelgemaakte fout bij d: "te groot". 1000 is een eindig getal, een automaat met 
 
 **f.** (I) Ja, met 2 000 001 toestanden. Dat is een gigantische automaat, maar eindig.
 
-**g.** (I) Nee. Voor elke n heb je oneindig veel toestanden nodig, en een eindige automaat heeft er een vast aantal.
+**g.** (I) Nee. Hoe groter n, hoe meer toestanden je nodig hebt. Voor alle n samen is geen enkel vast aantal genoeg.
 
 ## Opdracht 4
 
