@@ -89,7 +89,7 @@ Veelgemaakte fout: twee toestanden, zonder fout. Dan heeft start bij b geen over
 
 ## Opdracht 6
 
-**a.** (I) Eigen antwoord. Voorbeeld bij "een even aantal symbolen": twee toestanden, even (begintoestand, ring) en oneven. Zowel a als b brengt je naar de andere toestand. Controleer: een begintoestand, minstens één ring, per toestand per symbool precies één pijl, en de testwoorden kloppen.
+**a.** (I) Eigen antwoord. Voorbeeld bij "een even aantal symbolen": twee toestanden, even (begintoestand, ring) en oneven. Zowel a als b brengt je naar de andere toestand. Controleer: een begintoestand, minstens één ring, per toestand per symbool precies één pijl, en de testwoorden kloppen. Bij "een even aantal a's én een even aantal b's" heb je vier toestanden nodig: even of oneven a's, en even of oneven b's. a wisselt het eerste, b het tweede. De toestand even-even is de begintoestand en heeft de ring.
 
 **b.** (I) Hij accepteert nu precies de woorden die hij eerst afwees. Het lezen verandert niet: elk woord eindigt in dezelfde toestand, alleen het antwoord draait om. Dit werkt bij elke automaat met per toestand per symbool precies één pijl. Ontbreekt er een pijl, dan loopt de automaat vast en zegt hij beide keren nee.
 

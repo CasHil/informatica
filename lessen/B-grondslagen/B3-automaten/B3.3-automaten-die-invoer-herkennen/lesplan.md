@@ -57,6 +57,8 @@ Daarna twee vragen, mondeling:
 - "Wat gebeurt er als een overgang ontbreekt?" De automaat zit vast. Straks moet een automaat elk woord tot het eind kunnen lezen.
 - "Wat is `7 % 2`?" (uit D1.4, rekenen met de rest) Eén, de rest. "Even of oneven" is straks het geheugen van de automaat.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
@@ -94,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1b | 9 | Je komt tijdens het woord langs een eindtoestand, maar eindigt in een andere toestand. Accepteert hij het woord? (ja of nee) | Nee | 1 | Herhaal: alleen waar je eindigt telt, niet waar je langskomt |
 | 2 | 11 | Ring om oneven: welke woorden accepteert hij? | C (een oneven aantal a's) | 2 | Terug naar slide 10, vijf woorden samen |
 | 2b | 11 | Ring om oneven. Accepteert hij het lege woord? (ja of nee) | Nee | 2 | Herhaal: bij het lege woord blijf je in de begintoestand, en die heeft hier geen ring |
-| 3 | 13 | Precies één a: welke toestand krijgt de ring? | B (een) | 3 | Opdracht 1e klassikaal, dan opnieuw |
+| 3 | 13 | Precies één a: welke toestand krijgt de ring? | B (een) | 3 | Doe samen de eerste twee rijen van opdracht 4a, met de vinger op de tekening |
 | 3b | 13 | Is een toestand een eindtoestand omdat je er tijdens het woord langs komt? (ja of nee) | Nee | 3 | Herhaal: een eindtoestand heeft een ring, en alleen het eind van het woord telt |
 
 Wat een fout antwoord betekent:
@@ -114,7 +116,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 14, 11 minuten.** Begin pas als moment 2 en 3 goed gingen; doe anders eerst opdracht 1e klassikaal. Geen computer nodig.
+**Slide 14, 11 minuten.** Begin pas als moment 2 en 3 goed gingen; doe anders eerst samen de eerste twee rijen van opdracht 4a. Geen computer nodig.
 
 Wie klaar is, maakt opdracht 6.
 
@@ -142,7 +144,7 @@ Huiswerk: vwo ongeveer 8 minuten (opdracht 2 en 4), havo geen. Wie bij moment 2 
 
 1. Accepteert hij abbaab? (doel 1; ja)
 2. Welke woorden accepteert hij? (doel 2; woorden met twee b's direct na elkaar)
-3. Een lamp (uit, zacht, fel) moet ja zeggen als hij brandt. Welke toestanden krijgen een ring? (doel 3; zacht en fel)
+3. Een andere automaat heeft de toestanden uit, zacht en fel. Hij zegt ja als de lamp brandt. Welke toestanden krijgen een ring? (doel 3; zacht en fel)
 
 Noteer na de les per vraag het percentage goed, en bij vraag 2 hoe vaak "eindigt op bb" voorkomt. Is vraag 3 onder de 80%, begin de volgende les dan met een regel op het bord waarbij de klas de ringen zet. Is vraag 1 onder de 80%, volg dan samen nog een woord met de vinger.
 

@@ -24,7 +24,7 @@ aab ........ aba ........ het lege woord ........
 
 aab ........ baa ........ het lege woord ........
 
-**e.** Je wilt de woorden die op **a** eindigen. Je zet de ring om de toestand niet b. Eén woord krijgt nu ja, maar eindigt niet op a. Schrijf dat woord op. ..................
+**e.** Je wilt de woorden die op **a** eindigen. Je zet de ring om de toestand "niet b". Test: a, ba en het lege woord. Welk woord wordt geaccepteerd, maar eindigt niet op a? ..................
 
 ## Opdracht 2: volg de woorden
 
@@ -106,7 +106,7 @@ ab ........ ba ........ aab ........ het lege woord ........
 
 ## Opdracht 6: bedenk er zelf een (extra)
 
-Bedenk een regel voor woorden van a en b, bijvoorbeeld "een even aantal symbolen". Teken op de achterkant een automaat die precies die woorden accepteert. Test hem met vier woorden die erbij horen en vier die er niet bij horen.
+Bedenk een regel voor woorden van a en b, bijvoorbeeld "een even aantal symbolen". Lastiger: een even aantal a's én een even aantal b's. Teken op de achterkant een automaat die precies die woorden accepteert. Test hem met vier woorden die erbij horen en vier die er niet bij horen.
 
 **a.** Schrijf je regel en je testwoorden op.
 

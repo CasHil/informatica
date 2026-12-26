@@ -188,6 +188,7 @@ VOORDOEN, hardop denken (0:17 tot 0:19). Nu een woord dat niet past. Eén klik p
 De klas voorspelt de toestand, ik zeg dat ze letten op het moment dat het woord eindigt, en een leerling verklaart waarom het woord toch wordt afgewezen.
 b: even. a: oneven. a: even. b: even. a: oneven. "Het woord is op. Ik sta in oneven. Dat is geen eindtoestand. De automaat wijst het woord af."
 Ik benadruk: tussendoor was ik een paar keer in even; dat telt niet, alleen waar je eindigt.
+Vóór klik 1: "Ja of nee, zonder de pijlen te volgen? Hoe weet je dat?" Nee: tel de a's, het zijn er drie.
 -->
 
 ---
@@ -271,7 +272,8 @@ clicks: 2
 
 # Waar komt de ring?
 
-Eerst: woorden die op b eindigen. Daarna: woorden die niet op b eindigen.
+Eerst: woorden die op b eindigen.<br>
+Daarna: woorden die niet op b eindigen.
 
 <Automaat
   :toestanden="[
@@ -323,7 +325,7 @@ clicks: 1
 CONTROLE 3 en 3b (0:32 tot 0:34). Doel 3, zonder mijn hulp. De toestanden tellen de a's: nul, één, meer dan één. Woorden met precies één a eindigen in de toestand een.
 Wie A kiest, wil "geen a". Wie C kiest, wil "minstens twee a's". Wie D kiest, accepteert dan ook woorden als aa (twee a's, toestand meer), en die hebben niet precies één a.
 CONTROLE 3b (wisbordje): "Is een toestand een eindtoestand omdat je er tijdens het woord langs komt? Ja of nee." Goed: nee, een eindtoestand heeft een ring, en alleen het eind van het woord telt.
-Ik ga alleen verder met zelfstandig werken als dit goed gaat. Anders doe ik eerst opdracht 1e klassikaal.
+Ik ga alleen verder met zelfstandig werken als dit goed gaat. Anders doe ik eerst samen de eerste twee rijen van opdracht 4a, met de vinger op de tekening.
 -->
 
 ---
@@ -335,7 +337,9 @@ Ik ga alleen verder met zelfstandig werken als dit goed gaat. Anders doe ik eers
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-Lastig? Maak opdracht 1 af. Klaar? Opdracht 6. Thuis vwo: 2 en 4.
+Lastig? Maak opdracht 1 af. Klaar? Opdracht 6.
+
+Thuis vwo: 2 en 4.
 
 <Timer :minuten="11" />
 
@@ -367,7 +371,7 @@ Opdracht 2 en 4 zijn voor vwo huiswerk.
 
 1. Accepteert hij abbaab?
 2. Welke woorden accepteert hij?
-3. Een lamp (uit, zacht, fel) moet ja zeggen als hij brandt. Welke toestanden krijgen een ring?
+3. Een andere automaat heeft de toestanden uit, zacht en fel. Hij zegt ja als de lamp brandt. Welke toestanden krijgen een ring?
 
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje met je naam; inleveren bij de deur.
