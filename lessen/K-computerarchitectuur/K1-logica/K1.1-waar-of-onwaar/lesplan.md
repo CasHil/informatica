@@ -85,12 +85,7 @@ Helpende vragen: "Bij welke stand brandt de lamp?" en "Welke doos laat de lamp h
 
 **Slide 11, 2 minuten.** `A AND NOT B` met A = 1 en B = 0. Eén klik per denkstap.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Wat komt eruit als A 1 is en B 0?" |
-| 1 | "Eerst vul ik de waarden in. A wordt 1, B wordt 0." |
-| 2 | "Wat reken ik eerst? NOT hoort alleen bij B, en NOT gaat voor AND. NOT 0 is 1. Nu staat er 1 AND 1." |
-| 3 | "1 AND 1 is 1. De uitkomst is 1." |
+De zinnen per klik staan in de notities.
 
 Sluit slide 11 af met moment 3 op het wisbordje (wel of geen formule).
 
@@ -98,10 +93,7 @@ Sluit slide 11 af met moment 3 op het wisbordje (wel of geen formule).
 
 **Slide 14, 4 minuten.** De tabel van `A AND NOT B`. Laat de klas elke kolom voorspellen voordat je klikt.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik begin met het deel dat voorgaat: NOT B. B is 0 in rij 1 en 3, dus daar staat een 1." |
-| 2 | "Nu de AND van A en de kolom hiernaast. Alleen in rij 3 zijn ze allebei 1." |
+De zinnen per klik staan in de notities.
 
 Sluit slide 14 af met moment 5 op het wisbordje (wat is een tussenkolom).
 
@@ -123,7 +115,7 @@ Wat een fout antwoord betekent:
 
 - Moment 1, Ja: de leerling denkt dat een waarheidstabel alleen de 1-gevallen toont.
 - Moment 2, B (0): de leerling leest OR als "het een of het ander, niet allebei".
-- Moment 3, Ja: de leerling ziet `+` als onderdeel van dezelfde rekentaal met 1 en 0.
+- Moment 3, Ja: de leerling ziet niet dat AND en OR aan beide kanten een waarde nodig hebben.
 - Moment 4, B: de leerling zet haakjes om `A OR B`. NOT geldt alleen voor wat er direct achter staat.
 - Moment 4, A: OR gelezen als AND. C: de leerling denkt dat NOT 0 gelijk is aan 0.
 - Moment 5, Ja: de leerling haalt een tussenstap en de einduitkomst door elkaar.
@@ -140,7 +132,7 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 10 minuten.** Begin pas als moment 7 goed ging.
 
-De route staat op de slide: havo maakt opdracht 3, 4a, 4b en 5a tot en met 5c, vwo opdracht 3c, 3d, 4c, 4d en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6 of 7.
+De route staat op de slide: havo maakt opdracht 3, 4a, 4b en 5a tot en met 5c, vwo opdracht 3c, 3d, 4c, 4d en 5. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, maakt opdracht 6 of 7.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -153,7 +145,7 @@ De route staat op de slide: havo maakt opdracht 3, 4a, 4b en 5a tot en met 5c, v
 | 6 | synthese | Een tabel in Python | huiswerk | huiswerk |
 | 7 | synthese | Hoeveel tabellen zijn er? | extra | extra, anders huiswerk |
 
-Huiswerk: havo ongeveer 15 minuten (4c, 4d en 6), vwo ongeveer 12 minuten (6 en wat nog niet af is). Opdracht 6 vraagt een computer met Python.
+Huiswerk: havo ongeveer 15 minuten (4c, 4d en 6), vwo ongeveer 12 minuten (6 en wat nog niet af is). Opdracht 6 vraagt een computer met Python. Wie die thuis niet heeft, schrijft de voorspelling op en controleert op school.
 
 Wie bij moment 7 onder de balk zat, doet eerst met jou opdracht 2b. Vraag tijdens het rondlopen: "Welke operator reken je eerst, en waarom?" (opdracht 3) of "Hoe controleer je je tabel?" (opdracht 4).
 
@@ -162,7 +154,7 @@ Wie bij moment 7 onder de balk zat, doet eerst met jou opdracht 2b. Vraag tijden
 **Slide 19, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wanneer is A AND B gelijk aan 1? En A OR B? (doel 1)
-2. Reken uit: A = 1, B = 1, formule `NOT (A AND B)`. (doel 2, antwoord 0)
+2. Reken uit: `NOT (A AND B)` met A = 1 en B = 1. (doel 2, antwoord 0)
 3. Wat snap je nog niet helemaal?
 
 Na de les: vraag 1 beide goed … %, één goed … %, fout … %. Vraag 2: 0 … %, 1 … %, anders … %. Heeft minder dan 80% vraag 2 goed, begin K1.2 dan met een extra uitrekenopgave.
@@ -190,7 +182,7 @@ Na de les: vraag 1 beide goed … %, één goed … %, fout … %. Vraag 2: 0 �
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 5 (de dozen) is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Met **Wis** begin je opnieuw.
 - Een computer met Python voor opdracht 6 (mag thuis).

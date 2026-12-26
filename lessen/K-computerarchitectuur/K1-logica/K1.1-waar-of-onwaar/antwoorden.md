@@ -96,6 +96,8 @@ True True False
 
 **c.** (I) Ja: `(A OR B) AND NOT (A AND B)` uit opdracht 4c geeft 0 1 1 0.
 
+**d.** (I) Maak voor elke rij met een 1 een stukje dat alleen daar 1 is: A en B met AND, met NOT voor de letter die 0 is. Zet de stukjes aan elkaar met OR. Voor 1 0 0 1: `(NOT A AND NOT B) OR (A AND B)`. De kolom 0 0 0 0 heeft geen rij met een 1; neem dan `A AND NOT A`.
+
 ## Exit-ticket
 
 1. (R, doel 1) A AND B is 1 als A en B allebei 1 zijn. A OR B is 1 als minstens één van de twee 1 is. Veelgemaakte fouten: OR is 0 bij 1 1 ("het een of het ander"), of AND en OR verwisseld.

@@ -7,13 +7,13 @@ info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K1 Bool
 layout: cover
 ---
 
-# Waar of onwaar
+# AND, OR en NOT
 
-Rekenen met AND, OR en NOT
+Kun je rekenen met alleen 1 en 0?
 
 <!--
 Les K1.1, eerste les van keuzethema K. Vorige les in het kernprogramma: E1.3 (ophalen en uitvoeren). Volgende les: K1.2 (tabellen en vereenvoudigen).
-Klaarleggen: wisbordjes en stiften, werkblad K1.1 (één per leerling), exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad K1.1 (één per leerling, uitdelen bij slide 4), exit-tickets.
 Het thema gaat over wat er onder de processor zit: schakelingen die met 1 en 0 rekenen. Vandaag het rekenen zelf.
 -->
 
@@ -23,7 +23,7 @@ clicks: 1
 
 # Wat geeft deze voorwaarde?
 
-`leeftijd = 15` en `heeft_kaartje = False`. Wat geeft `leeftijd >= 12 and heeft_kaartje`? Schrijf de letter op.
+`leeftijd = 15` en `heeft_kaartje = False`. Wat geeft `leeftijd >= 12 and heeft_kaartje`?
 
 <Keuze :opties="['True', 'False', 'Een foutmelding', '15']" :goed="1" />
 
@@ -39,7 +39,7 @@ Ik zeg erbij: "Python rekent hier met twee waarden, True en False. Vandaag kijke
 layout: default
 ---
 
-# Twee lessen: rekenen met 1 en 0
+# Wat komt er in dit thema?
 
 - Vandaag: rekenen met AND, OR en NOT
 - Volgende les: formules korter schrijven
@@ -95,9 +95,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: wanneer AND, OR, NOT 1 geven
-- Uitrekenen: schrijf elke tussenstap op
-- Opstellen: een tabel, een kolom per stap
+- Uitleggen wanneer AND, OR, NOT 1 geven
+- Een formule stap voor stap uitrekenen
+- Een tabel maken met elke tussenstap
 
 </Stagger>
 
@@ -116,7 +116,7 @@ clicks: 1
 
 <div style="display: flex; gap: 80px; align-items: center">
 <Waarheidstabel :vars="['A', 'B']" :kolommen="[{ kop: 'A AND B', expr: 'A AND B' }]" />
-<div style="font-size: 26px; max-width: 420px">
+<div>
 
 1 betekent aan, of waar. 0 betekent uit, of onwaar.
 
@@ -138,11 +138,11 @@ Daarna toepassen op het wisbordje: "Regen is 1 en jas is 0. Wat geeft regen AND 
 clicks: 1
 ---
 
-# OR: minstens één keer 1
+# OR: minstens één invoer is 1
 
 <div style="display: flex; gap: 80px; align-items: center">
 <Waarheidstabel :vars="['A', 'B']" :kolommen="[{ kop: 'A OR B', expr: 'A OR B' }]" />
-<div style="font-size: 26px; max-width: 420px">
+<div>
 
 Doos 2 is een **OR**: 1 als A of B 1 is. Ook als ze allebei 1 zijn.
 
@@ -164,7 +164,7 @@ clicks: 1
 
 <div style="display: flex; gap: 80px; align-items: center">
 <Waarheidstabel :vars="['A']" :kolommen="[{ kop: 'NOT A', expr: 'NOT A' }]" />
-<div style="font-size: 26px; max-width: 420px">
+<div>
 
 Doos 3 is een **NOT**: 1 wordt 0 en 0 wordt 1. Hij heeft maar één invoer.
 
@@ -297,7 +297,7 @@ clicks: 1
 
 Maak de tabel van `A OR NOT B`. Daarna alleen: `NOT (A OR B)`.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Zet de laatste kolom van de tweede formule op je wisbordje.
 
@@ -331,24 +331,20 @@ Het zelfstandig werken begint pas als ongeveer 80% het goed heeft. Is het minder
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: verder op het werkblad
 
-- Havo: 3, 4a, 4b, 5a, 5b en 5c
-- Vwo: 3c, 3d, 4c, 4d en 5
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo: 3, 4a, 4b, 5a-c. Thuis: 4c, 4d, 6
+- Vwo: 3c, 3d, 4c, 4d, 5. Thuis: 6
+- Eerst twee minuten alleen en zonder hulp
+- Vast? Hint, dan buur, dan docent
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6 of 7. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 6 of 7.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 7 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 of 7). Wie bij controle 7 onder de 80% zat, werkt eerst met mij aan opdracht 2b. Onderweg vraag ik: "Welke operator reken je eerst, en waarom?"
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 of 7). Wie bij controle 7 onder de 80% zat, werkt eerst met mij aan opdracht 2b. Onderweg vraag ik: "Welke operator reken je eerst, en waarom?"
 Havo: opdracht 3 (3 minuten), 4a en 4b (3 minuten), 5a tot en met 5c (3 minuten). Vwo: 3c en 3d (1 minuut), 4c en 4d (4 minuten), 5 (3 minuten); 7 (3 minuten) als er tijd over is.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 is huiswerk (computer nodig).
 Wat niet af is, wordt huiswerk: havo ongeveer 15 minuten, vwo ongeveer 12 minuten.
@@ -359,7 +355,7 @@ Wat niet af is, wordt huiswerk: havo ongeveer 15 minuten, vwo ongeveer 12 minute
 # Wat neem je mee uit deze les?
 
 1. Wanneer is A AND B gelijk aan 1? En A OR B?
-2. Reken uit: A = 1, B = 1, formule NOT (A AND B)
+2. Reken uit: NOT (A AND B) met A = 1 en B = 1
 3. Wat snap je nog niet helemaal?
 
 <!--
