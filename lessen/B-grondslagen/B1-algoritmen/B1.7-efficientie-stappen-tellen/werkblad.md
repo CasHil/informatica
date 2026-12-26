@@ -207,7 +207,7 @@ print(round(eind - begin, 3), "seconden")
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Zoek in de tabel bovenaan wat verdubbelen bij elk algoritme doet.
-- **Opdracht 1, hint 2.** Lineair zoeken doe je × 2. Van 100 ga je dus naar 200.
+- **Opdracht 1, hint 2.** Bij lineair zoeken wordt het × 2: van 100 naar 200.
 - **Opdracht 2, hint 1.** Kijk naar twee getallen naast elkaar. Komt er iets bij, of gaat het keer iets?
 - **Opdracht 2, hint 2.** Bij Q: deel 80 door 20.
 - **Opdracht 3, hint 1.** Welk getal deel je door 1 000 000 000?

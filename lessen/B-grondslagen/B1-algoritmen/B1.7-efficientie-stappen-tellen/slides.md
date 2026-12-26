@@ -12,7 +12,7 @@ layout: cover
 Hoe groeit het werk?
 
 <!--
-Les B1.7. Vorige les: merge sort (B1.6). Volgende les: correctheid (B1.8).
+Les B1.7. Vorige les: merge sort (B1.6). Volgende les: klopt een algoritme altijd? (B1.8).
 Klaarleggen: wisbordjes en stiften, werkblad B1.7 (één per leerling), exit-tickets, rekenmachines.
 Het bestand verdubbelproef.py staat klaar in de digitale leeromgeving (huiswerk).
 -->
@@ -228,7 +228,7 @@ Heeft minder dan 80% het goed, verdubbel dan de twee rijen samen op het bord.
 - Havo: opdracht 2a, 2b, 3b–3d, 4a, 4b
 - Vwo: opdracht 3c–3f, dan 4
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 Klaar? Maak opdracht 7.
 
@@ -238,7 +238,7 @@ Thuis havo: 2c, 3e, 3f en 6a. Thuis vwo: 2, 5 en 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. De klas werkt op papier en een rekenmachine mag. Opdracht 7 (voor wie klaar is) vraagt een laptop met Python.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 2. Ik loop eerst langs de leerlingen die bij controle 4 antwoord B kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 3a is een voorbeeld. Havo maakt 3b tot en met 3d; 3e en 3f zijn huiswerk.
 Huiswerk havo: opdracht 2c, 3e, 3f en 6a (ongeveer 25 minuten). Vwo: opdracht 2, 5 en 6 (ongeveer 33 minuten).
@@ -264,7 +264,7 @@ layout: end
 
 # Snel is mooi. Maar klopt het ook?
 
-Volgende les: correctheid
+Volgende les: klopt een algoritme altijd?
 
 <!--
 AFSLUITING (0:49). Eerst de vraag van B1.6 beantwoorden: "En bij een miljoen? Selection sort ruim 8 minuten, merge sort twee honderdste seconde." (opdracht 3)
