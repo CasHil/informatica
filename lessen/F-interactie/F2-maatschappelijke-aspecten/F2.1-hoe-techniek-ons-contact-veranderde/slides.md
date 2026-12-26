@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein F Interactie, subdomein F2 Maatschappelijke a
 layout: cover
 ---
 
-# Van brief tot videobellen
+# Hoe techniek ons contact veranderde
 
-Hoe techniek ons contact veranderde
+Wat is er sinds de brief echt anders?
 
 <!--
 Les F2.1. Vorige les: F1.3 (een interface beoordelen). Volgende les: F2.2 (aandacht, algoritmen en sociale media).
@@ -34,8 +34,8 @@ Tweede vraag mondeling, uit E1.6: "Waarom gaat een bericht in genummerde pakketj
 
 # Twee lessen over techniek en omgang
 
-- F2.1 (vandaag): drie vragen over elk contactmiddel
-- F2.2: wat een feed met je aandacht doet
+- Vandaag: drie vragen over elk contactmiddel
+- Volgende les: sociale media en je aandacht
 - Samen: wat techniek kan, wat mensen ervan maken
 
 <!--
@@ -49,7 +49,7 @@ Ik zeg erbij dat ze vandaag eerst zelf kaarten gaan leggen, voordat de vragen ee
 
 Zes middelen: brief, telegram, telefoon, sms, chat en videobellen.
 
-Leg de zes kaarten met je buurman of buurvrouw van oud naar nieuw.
+Leg de kaarten met je buur van oud naar nieuw. Schrijf de volgorde bij opdracht 1.
 
 <!--
 ONTDEKKEN ronde 1 (0:03 tot 0:06). Ik deel de kaartensets uit (de kaarten van het werkblad). De kaarten hebben nog geen jaartal.
@@ -98,10 +98,10 @@ clicks: 4
 
 <Stagger :at="1">
 
-- Beschrijven: zes middelen met drie vragen
-- Bepalen: de drie cijfers voor een nieuw middel
-- Uitleggen: een gewoonte, kan of vinden
-- Onderscheiden: market pull en technology push
+- Zes middelen met drie vragen beschrijven
+- Een nieuw middel drie cijfers geven
+- Zeggen of iets kan of vinden is
+- Uitleggen: eerst de vraag of techniek?
 
 </Stagger>
 
@@ -218,7 +218,7 @@ clicks: 1
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Wat de techniek kan, staat vast. Wat mensen ervan vinden, is te bespreken.
+Wat de techniek kan, staat vast. Over wat mensen ervan vinden, kun je praten.
 
 </div>
 
@@ -368,16 +368,16 @@ Opmerking: e-mail is al 1971 uitgevonden maar werd pas in de jaren negentig gewo
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3 en 5
+- Havo: 3b, 3c en 5
 - Vwo: opdracht 5 en 6
-- Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 5d
+- Vast? Buur, dan ik. Klaar? 5d.
+- Thuis: 4, 7 en wat niet af is
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:47). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Vwo begint met opdracht 3 als e-mail lastig was.
+Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Vraag 3a van opdracht 3 hebben we net samen gedaan. Vwo begint met opdracht 3 als e-mail lastig was. Wie na 5d klaar is, doet opdracht 8.
 Ik loop eerst langs de tweetallen die bij controle 5 twijfelden. Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3. Ik vraag "Hoe controleer je dat je cijfer bij de kaart past?".
 Havo: opdracht 3 (3 minuten) en 5 (4 minuten), plus 1 minuut beginnen. Vwo: opdracht 5 (4 minuten) en het begin van 6, plus 1 minuut beginnen.
 Huiswerk: havo opdracht 4, 7 en wat niet af is (ongeveer 10 minuten); vwo opdracht 4, 7 en wat van 6 niet af is (ongeveer 15 minuten).
@@ -387,9 +387,9 @@ Huiswerk: havo opdracht 4, 7 en wat niet af is (ongeveer 10 minuten); vwo opdrac
 
 # Laat zien wat je meeneemt
 
-1. Waar ging blijvendheid omlaag, en waarom?
-2. Verdwijnend bericht: geef de drie cijfers, met een reden
-3. Een nieuwe gewoonte: kan of vinden?
+1. Bij welk middel ging blijvendheid omlaag? Waarom?
+2. Verdwijnend bericht: geef de drie cijfers, met een reden.
+3. Noem een nieuwe gewoonte. Is het kan of vinden?
 
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
@@ -403,9 +403,9 @@ Vraag 1 meet doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vra
 layout: end
 ---
 
-# Eén bericht aan duizenden?
+# Wat als duizenden mensen je bericht krijgen?
 
-Volgende les: wat kiest een feed voor jou?
+Volgende les: hoe sociale media je aandacht vasthouden
 
 <!--
 AFSLUITING (0:49). Vooruitblik op F2.2. Bij chat werd de ontvanger een groep. Wat als de ontvanger duizenden mensen zijn, en een programma bepaalt wie wat ziet?

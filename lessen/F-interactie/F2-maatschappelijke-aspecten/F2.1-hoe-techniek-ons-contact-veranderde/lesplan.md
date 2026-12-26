@@ -14,7 +14,7 @@ Brief, telegram, telefoon, sms, chat, videobellen: wat kwam wanneer? Tweetallen 
 | **Volgende les** | F2.2 Hoe sociale media je aandacht vasthouden |
 | **Voorkennis** | alleen ervaring: leerlingen gebruiken zelf chat, sms en videobellen. Geen vakkennis nodig |
 
-De les heeft geen kennis uit F1 nodig, en ook geen programmeerkennis. F2.2 bouwt voort op twee dingen uit deze les: bij chat bewaart een bedrijf een kopie, en wat de techniek kan is iets anders dan wat mensen ervan maken. Wat dat bedrijf met de kopie mag, komt in F3.
+De les heeft geen kennis uit F1 nodig, en ook geen programmeerkennis. F2.2 (sociale media) bouwt voort op twee dingen uit deze les: bij chat bewaart een bedrijf een kopie, en wat de techniek kan is iets anders dan wat mensen ervan maken. Wat dat bedrijf met de kopie mag, komt in F3 (privacy).
 
 ## Leerdoelen
 
@@ -53,7 +53,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 20: 3 minuten, wa
 
 - Schrijft iemand "niets": vraag wat er toen gebeurde.
 - Vraag daarna: "Hoe deden jullie ouders of grootouders dit?" Zo komen telefoon en brief vanzelf in beeld.
-- Tweede vraag, uit E1.6: "Waarom gaat een bericht in genummerde pakketjes met Aan en Van?" (Aan en Van zeggen waarheen en van wie; het nummer herstelt de volgorde.) Weet niemand het, zeg dan dat dit een chatbericht onderweg is, en ga verder.
+- Tweede vraag, uit E1.6 (berichten in pakketjes door een netwerk): "Waarom gaat een bericht in genummerde pakketjes met Aan en Van?" (Aan en Van zeggen waarheen en van wie; het nummer herstelt de volgorde.) Weet niemand het, zeg dan dat dit een chatbericht onderweg is, en ga verder.
 
 **Slide 3, een halve minuut.** Vandaag drie vragen over elk middel; in F2.2 gebruik je die voor sociale media.
 
@@ -87,12 +87,7 @@ Zeg de uitkomst niet; slide 8 tot 13 onthullen de rijen. Helpende vragen: "Wat s
 
 **Slide 20, 3 minuten.** Een spraakbericht aan Sam. Stel steeds dezelfde drie vragen, in dezelfde volgorde; de klas zegt vóór elke klik het cijfer.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Snelheid. Het bericht is binnen seconden bij Sam. Niveau 3, net als chat." |
-| 2 | "Bereik. Het gaat naar Sam, één persoon, waar hij ook is. Niveau 2. In de groepsapp is het 3." |
-| 3 | "Blijvendheid. Het staat bij Sam, bij Noor en bij het bedrijf. Niveau 3, anders dan bij de telefoon." |
-| 4 | "Wat is nieuw? De stem van de telefoon, die bewaard blijft zoals een chat. Eerst de drie cijfers, dan pas deze vraag." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -122,7 +117,7 @@ Wat een fout antwoord betekent:
 
 **Slide 22, 8 minuten.** Begin pas als moment 4 en 5 goed gingen. Zo niet, doe dan eerst opdracht 3 klassikaal.
 
-De slide zegt het al: havo maakt opdracht 3 en 5, vwo opdracht 5 en 6. Vwo begint met opdracht 3 als e-mail lastig was. De eerste twee minuten werkt iedereen alleen.
+De slide zegt het al: havo maakt 3b, 3c en opdracht 5, vwo opdracht 5 en 6. Vwo begint met opdracht 3 als e-mail lastig was. De eerste twee minuten werkt iedereen alleen.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -133,6 +128,7 @@ De slide zegt het al: havo maakt opdracht 3 en 5, vwo opdracht 5 en 6. Vwo begin
 | 5 | Een nieuw middel (5d extra) | in de les | in de les |
 | 6 | Klopt deze bewering? (vwo) | overslaan | in de les, rest huiswerk |
 | 7 | Eerst de vraag of eerst de techniek? | huiswerk | huiswerk |
+| 8 | Waarom bestaat de brief nog? (extra) | extra | extra |
 
 Het huiswerk kost havo ongeveer 10 minuten, vwo ongeveer 15. Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 3. Vraag tijdens het rondlopen "Hoe controleer je dat je cijfer bij de kaart past?" (opdracht 3 en 5) of "Meet je wat de bewering zegt?" (opdracht 6).
 
@@ -140,7 +136,7 @@ Het huiswerk kost havo ongeveer 10 minuten, vwo ongeveer 15. Wie bij moment 4 of
 
 **Slide 23, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Waar ging blijvendheid omlaag, en waarom? (doel 1; bij telefoon en videobellen, omdat het live is)
+1. Bij welk middel ging blijvendheid omlaag? Waarom? (doel 1; bij telefoon en videobellen, omdat het live is)
 2. Een verdwijnend bericht: geef de drie cijfers, met een reden. (doel 2)
 3. Noem een nieuwe gewoonte, en zeg erbij: kan of vinden? (doel 3)
 
@@ -152,7 +148,7 @@ Doel 4 toets je met moment 6 en opdracht 7. Na de les: vraag 1 goed … %. Vraag
 
 - **Havo:** de drie vragen toepassen op e-mail en op een nieuw middel, plus kan of vinden.
 - **Vwo:** opdracht 6: een bewering over smartphones en jongeren onderzoeken, met een meting, een andere verklaring en een voorzichtige conclusie. Dat is de aanloop naar de beweringen in F2.2.
-- **Sneller klaar:** opdracht 5d.
+- **Sneller klaar:** opdracht 5d, daarna opdracht 8.
 - **Meer steun nodig:** onderstreep op de kaarten de zin die bij elke vraag hoort, en maak opdracht 3 samen.
 
 ## Misconcepties
@@ -171,7 +167,7 @@ Doel 4 toets je met moment 6 en opdracht 7. Na de les: vraag 1 goed … %. Vraag
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Eén geknipte set kaarten per tweetal (de kaarten van het werkblad), wisbordjes en stiften, briefjes voor het exit-ticket.
+- Eén geknipte set kaarten per tweetal (de kaarten van het werkblad), per leerling een wisbordje, stift en briefje, en voor jou een computer met beamer.
 - Slide 5, 8, 10, 12 en 19 hebben een stap-voor-stap-animatie; op slide 17 kiezen leerlingen per uitvinding pull of push. Bedien slide 17 in het venster dat de klas ziet, niet in de presentatorweergave.
 - Jaartallen (geraadpleegd 6 december 2026, niet allemaal in een primaire bron nagelopen): telegraaf vanaf ongeveer 1840, telefoon 1876, eerste sms 3 december 1992, e-mail 1971, chat voor gewone gebruikers rond 1996, videobellen rond 2003 en grootschalig sinds 2020. Ze staan op de slides als volgorde en orde van grootte; zeg dat ook tegen de klas. Nog na te kijken: de start van het telegraaf- en telefoonnet in Nederland.
 - Pull en push, deeleconomie, internet of things en cyberpesten: SLO, Handreiking schoolexamen informatica havo/vwo, geraadpleegd 12 december 2026. Pull of push per uitvinding is een keuze van deze les; de grens is niet scherp. Jaartallen: digitale camera 1975 (niet in een primaire bron nagelopen), Amazon 1995, bol.com 1999, Airbnb 2008, iPad 2010, slimme speaker 2014.

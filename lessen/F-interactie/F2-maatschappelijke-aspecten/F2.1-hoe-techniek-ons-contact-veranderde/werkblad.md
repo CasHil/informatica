@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je vergelijkt brief, telefoon, chat en andere middelen, en ziet wat ze met ons contact doen.
+
 Noor en Sam wonen in verschillende steden. Je kijkt hoe Noor contact heeft met Sam, met zes middelen.
 
 ## De zes kaarten
@@ -139,3 +141,31 @@ Soms wilden mensen iets en kwam de techniek daarna: dat heet **market pull**. So
 **e.** Is wat je bij c en d schreef iets wat de techniek kan, of iets wat mensen ervan maken?
 
 ........................................................................................................
+
+## Opdracht 8: waarom bestaat de brief nog? (extra)
+
+Chat krijgt bij alle drie de vragen een 3. Toch worden er nog brieven verstuurd.
+
+**a.** Noem een bericht dat je nu nog per brief krijgt.
+
+**b.** Waarom gaat dat niet per chat? Leg uit met de drie vragen, of met een vraag die ontbreekt.
+
+**c.** Wint een nieuw middel dus altijd van het oude? Schrijf je antwoord in twee zinnen.
+
+.......................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Welke middelen hebben geen stroom nodig, of geen mobiele telefoon?
+- **Opdracht 2, hint 1.** Zoek in de kaart de zin over tijd, de zin over wie het krijgt en de zin over bewaren.
+- **Opdracht 2, hint 2.** Kaart 1: "een paar dagen" hoort bij snelheid. Welk cijfer staat daarbij?
+- **Opdracht 3, hint 1.** Lees de drie zinnen boven vraag a. Elke zin hoort bij één vraag.
+- **Opdracht 3, hint 2.** Bij b: hoe begin je een e-mail, en hoe een chatbericht?
+- **Opdracht 4, hint 1.** Vraag je af: kun je dit zien op het toestel, of moet je het aan mensen vragen?
+- **Opdracht 5, hint 1.** Beantwoord voor je middel eerst: wanneer heeft de ander het, wie krijgt het, waar blijft het?
+- **Opdracht 6, hint 1.** Stel je twee groepen voor, met en zonder smartphone. Wat tel je bij allebei?
+- **Opdracht 6, hint 2.** Bij b: wat verandert er nog meer als je ouder wordt?
+- **Opdracht 7, hint 1.** Vraag bij elke uitvinding: vroeg iemand erom voordat het er was?
+- **Opdracht 8, hint 1.** Denk aan post van de overheid. Wat moet die zeker weten?

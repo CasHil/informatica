@@ -77,6 +77,14 @@ Beoordeling: drie cijfers met reden, en een gewoonte met K of V erbij.
 
 **c tot en met e.** Voorbeelden. Cyberpesten: pesten gaat ook buiten school door, voor een groep, en een bericht blijft staan (techniek: chat heeft bereik 3 en blijvendheid 3); persoonlijke sfeer: thuis is geen veilige plek meer; dat mensen het doen is wat mensen ervan maken. Deeleconomie: je vertrouwt vreemden op basis van beoordelingen (Airbnb 2008); je kamer of auto is niet meer alleen van jou; dat het kan is techniek, dat mensen het doen is wat zij ervan maken. Internet of things: apparaten in huis sturen gegevens naar een bedrijf; wanneer je thuis bent of wat je zegt gaat het huis uit; dat het kan is techniek, wat een bedrijf ermee doet en of je het aanzet is wat mensen ervan maken.
 
+## Opdracht 8 (extra, I)
+
+**a.** Bijvoorbeeld een boete, een brief van de gemeente, een rouwkaart of een verjaardagskaart.
+
+**b.** Een goed antwoord noemt iets concreets: iedereen heeft een adres maar niet iedereen dezelfde app, er leest geen app-bedrijf mee, of je hebt een papier als bewijs. Dat zijn vragen die de drie niet stellen.
+
+**c.** Nee. Het oude middel blijft als het iets kan wat het nieuwe niet kan, of als mensen het anders vinden voelen.
+
 ## Exit-ticket
 
 1. (doel 1, R) Bij de telefoon en bij videobellen, omdat het live gebeurt en er niets overblijft (tenzij iemand opneemt).
