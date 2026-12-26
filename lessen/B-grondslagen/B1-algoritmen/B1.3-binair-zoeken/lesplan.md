@@ -1,4 +1,4 @@
-# Lesplan B1.3: Binair zoeken
+# Lesplan B1.3: Binair zoeken: snel zoeken in een gesorteerde lijst
 
 Een getal onder de 100 raden: dat raadspel opent de les. Je klas merkt dat met elke goede vraag de helft van de getallen afvalt. Daarna zoeken de leerlingen op dezelfde manier in een gesorteerde lijst en herkennen ze elke stap in de Python-code. Aan het eind kunnen ze voorspellen dat je bij een miljoen getallen hoogstens 20 keer hoeft te vergelijken.
 
@@ -10,8 +10,8 @@ Een getal onder de 100 raden: dat raadspel opent de les. Je klas merkt dat met e
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | B1.2 Lineair zoeken |
-| **Volgende les** | B1.4 Sorteren: waarom en hoe |
+| **Vorige les** | B1.2 Lineair zoeken: van voor naar achter |
+| **Volgende les** | B1.4 Sorteren: een lijst op volgorde zetten |
 | **Voorkennis** | lijsten en indexen (D1.13), `while` (D1.7), functies met return (D1.10, D1.11), lineair zoeken en het ergste geval (B1.2) |
 
 ## Leerdoelen
@@ -78,7 +78,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 Helpende vragen: "Waarom dat vakje?" en "Wat weet je nu over alles links ervan?"
 
-**Slide 13, 2 minuten.** De klas voorspelt hoeveel vergelijkingen 1000 getallen hoogstens kosten. Klik dan en tel de balken. Een leerling legt uit waarom het er zo weinig zijn.
+**Slide 13, 2 minuten.** De klas voorspelt hoeveel vergelijkingen 1000 getallen hoogstens kosten. Klik dan en tel de balken. Een leerling legt uit waarom het er zo weinig zijn. De vraag over regels code staat in de notities.
 
 **Verbinding:** op slide 11 wijst een leerling bij elke regel code de zin van slide 8 aan. Op slide 8 en 13 zet je binair zoeken naast lineair zoeken uit B1.2.
 
@@ -90,16 +90,7 @@ Helpende vragen: "Waarom dat vakje?" en "Wat weet je nu over alles links ervan?"
 2. "Wat staat daar?"
 3. "Welke helft valt af?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het kan nog overal zitten. Laag is 0, hoog is 14." |
-| 2 | "Waar is het midden? 0 plus 14 is 14, gedeeld door 2 is 7. Daar staat 31." |
-| 3 | "31 is kleiner dan 37. Alles links ervan valt af, en 31 zelf ook. Laag wordt 8." |
-| 4 | "Waar is het midden? 8 plus 14 is 22, de helft is 11. Daar staat 52." |
-| 5 | "52 is te groot. Alles rechts ervan valt af. Hoog wordt 10." |
-| 6 | "Midden: 8 plus 10 is 18, de helft is 9. Daar staat 41." |
-| 7 | "Te groot. Hoog wordt 8. Laag en hoog wijzen nu naar hetzelfde vakje." |
-| 8 | "Midden is 8. Daar staat 37. Gevonden, in vier vergelijkingen. Lineair waren het er negen." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 4 zegt de klas de drie zinnen mee. Zeg duidelijk dat het midden zelf ook afvalt.
 
@@ -149,16 +140,16 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 9 minuten.** Begin pas als moment 4 en 5 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 3, 4 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer nodig, ongeveer 15 minuten).
+De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 3, 4b, 4c, 6b en 6c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Huiswerk: havo opdracht 4b, 4c en 5 (ongeveer 25 minuten), vwo opdracht 5 en 6a (ongeveer 20 minuten), en wat niet af is. Opdracht 5 vraagt een computer. Zonder computer: schrijf de nieuwe regels op papier en tel bij opdracht 1.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Zoek 23 | samen | samen |
 | 2 | vastzetting | Zoek 60, dat er niet in staat | in de les | overslaan |
 | 3 | vastzetting | Vergelijkingen voorspellen | in de les | in de les |
-| 4 | verdieping | Uitvoer voorspellen, een fout opsporen | in de les | in de les |
+| 4 | verdieping | Uitvoer voorspellen, een fout opsporen | 4a; 4b en 4c huiswerk | 4b en 4c |
 | 5 | synthese | Python: een teller toevoegen | huiswerk | huiswerk |
-| 6 | verdieping | De formule, en waarom het algoritme klopt | extra | in de les |
+| 6 | verdieping | De formule, en waarom het algoritme klopt | extra | 6b en 6c in de les; 6a huiswerk |
 | 7 | synthese | De computer raadt jouw getal | extra | extra |
 
 Wie bij moment 4 of 5 fout had, zoekt eerst met jou 90 op en gaat daarna zelf verder. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
@@ -186,7 +177,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 7 … %, 6 … %, 50 … %, 100 … %, a
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Binair zoeken | binair zoeken | Zoeken in een gesorteerde lijst, waarbij elke vergelijking de helft weggooit | Een woord opzoeken in een woordenboek | Elk element langslopen |
+| Binair zoeken | binair zoeken | Zoeken in een gesorteerde lijst, waarbij bij elke vergelijking de helft afvalt | Een woord opzoeken in een woordenboek | Elk element langslopen |
 | Midden | midden | De index halverwege het stuk dat nog over is | `laag` = 0 en `hoog` = 9 geeft index 4 | Het gemiddelde van de getallen |
 | Ergste geval | ergste geval | Het grootste aantal vergelijkingen dat je ooit nodig hebt | 7 bij 100 getallen | Het getal meteen in ronde 1 vinden |
 
@@ -197,7 +188,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 7 … %, 6 … %, 50 … %, 100 … %, a
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Computers met Python voor opdracht 5 en 7 (mag ook thuis).
 - Slide 4 en 13 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Unplugged, als opening of herhaling: [Zeeslag](https://www.informaticaunplugged.nl/de-werkvormen/zeeslag/) (ronde 1 en 2, ongeveer 20 minuten) of [Communiceren met knipperen](https://www.informaticaunplugged.nl/de-werkvormen/communiceren-met-knipperen/) (ongeveer 15 minuten), allebei van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0). Ze dienen doel 3. Haal de bestanden van hun site.

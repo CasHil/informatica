@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.3 Binair zoeken"
+title: "B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Slim zoeken
+# Binair zoeken
 
-Binair zoeken
+Hoe vind je snel één getal tussen een miljoen?
 
 <!--
 Les B1.3. Vorige les: lineair zoeken (B1.2). Volgende les: sorteren (B1.4).
@@ -22,7 +22,7 @@ clicks: 1
 
 # Hoeveel vergelijkingen kost lineair zoeken bij 1000 elementen?
 
-In het ergste geval. Schrijf de letter op je wisbordje.
+In het ergste geval.
 
 <Keuze :opties="['10', '500', '1000', '1 000 000']" :goed="2" />
 
@@ -84,8 +84,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: laag, hoog en midden noteren
-- Uitleggen waarom sorteren moet, in twee zinnen
+- Binair zoeken met de hand uitvoeren
+- Uitleggen wanneer je binair mag zoeken
 - Voorspellen hoeveel vergelijkingen je nodig hebt
 
 </Stagger>
@@ -101,7 +101,7 @@ layout: default
 class: cols-2-slide
 ---
 
-# Zonder volgorde weet je niet welke helft afvalt
+# Werkt dit ook als de rij door elkaar staat?
 
 Je zoekt 23. Je kijkt in het midden en ziet 14.
 
@@ -121,7 +121,7 @@ Je zoekt 23. Je kijkt in het midden en ziet 14.
 
 `19  3  28  14  7  23  11`
 
-14 is te klein. En nu?
+14 is te klein. Maar 23 kan links én rechts staan: je weet niet welke helft afvalt.
 
 </div>
 </div>
@@ -145,6 +145,16 @@ clicks: 8
 <!--
 VOORDOEN, hardop denken (0:16 tot 0:22). Bij elke klik hoort één denkstap: ik lees de gedachte onder de rij voor en vul aan.
 Zeg steeds dezelfde drie zinnen: "Waar is het midden?" "Wat staat daar?" "Welke helft valt af?"
+Mijn zinnen per klik:
+1: "Het kan nog overal zitten. Laag is 0, hoog is 14."
+2: "Waar is het midden? 0 plus 14 is 14, gedeeld door 2 is 7. Daar staat 31."
+3: "31 is kleiner dan 37. Alles links ervan valt af, en 31 zelf ook. Laag wordt 8."
+4: "Waar is het midden? 8 plus 14 is 22, de helft is 11. Daar staat 52."
+5: "52 is te groot. Alles rechts ervan valt af. Hoog wordt 10."
+6: "Midden: 8 plus 10 is 18, de helft is 9. Daar staat 41."
+7: "Te groot. Hoog wordt 8. Laag en hoog wijzen nu naar hetzelfde vakje."
+8: "Midden is 8. Daar staat 37. Gevonden, in vier vergelijkingen. Lineair waren het er negen."
+Vanaf klik 4 zegt de klas de drie zinnen mee.
 Ik zeg erbij dat midden zelf ook afvalt (laag = midden + 1). Delen en naar beneden afronden komt terug op de volgende slide.
 Bij klik 8: vier vergelijkingen voor vijftien elementen. Lineair waren het er negen geweest (37 staat op index 8): dat is het contrast met B1.2.
 -->
@@ -217,7 +227,7 @@ Opdracht 1. Vul per ronde laag, hoog en midden in.
 
 `2  5  8  12  16  23  38  45  46  56  72  81  90  95  99`
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Hoeveel vergelijkingen had je nodig? Schrijf het getal op je wisbordje.
 
@@ -225,6 +235,7 @@ Hoeveel vergelijkingen had je nodig? Schrijf het getal op je wisbordje.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34). Ronde 1 vul ik op het bord in en de klas zegt wat ik moet invullen. Ronde 2 in tweetallen, ronde 3 alleen.
+Klaar met 23? "Hoeveel getallen in deze rij vind je in precies 1, 2, 3 en 4 vergelijkingen?" Antwoord: 1, 2, 4 en 8.
 Na ronde 3 op het wisbordje: laag, hoog en midden van die ronde (4, 6, 5). Daarna klik ik: het aantal vergelijkingen (3).
 Wie 4 schrijft, zoekt door na de vondst. Wie 2 schrijft, telt de ronde waarin het getal gevonden wordt niet mee.
 Heeft minder dan 80% het goed, dan zoek ik met de klas nog één getal op het bord: 90 (ronde 1: laag 0, hoog 14, midden 7, daar staat 45, te klein).
@@ -239,7 +250,9 @@ Heeft minder dan 80% het goed, dan zoek ik met de klas nog één getal op het bo
 <!--
 UITLEG stap 3 (0:34 tot 0:36). Bedien deze slide in het venster dat de klas ziet. De klas voorspelt eerst op het wisbordje, daarna klik ik. Ik zeg waarop de klas let: het aantal balken.
 Elke balk is wat er nog over is als ik in het midden kijk. Het aantal balken is het aantal vergelijkingen.
-"De lijst is 1000 lang. Hoeveel vergelijkingen?" Laat ze gokken, klik dan 1000. Daarna 1 miljoen. 8 miljard (alle mensen op aarde) alleen als er tijd is.
+"De lijst is 1000 lang. Hoeveel vergelijkingen?" Laat ze gokken, klik dan 1000. Daarna 1 miljoen.
+Vraag: "Binair zoeken heeft 12 regels code, lineair zoeken maar 5. Is lineair zoeken dus sneller?" Nee: bij 1000 getallen doet binair zoeken hoogstens 10 vergelijkingen en lineair zoeken 1000. We tellen vergelijkingen, geen regels.
+8 miljard (alle mensen op aarde) alleen als er tijd is.
 Een leerling verklaart waarom het er zo weinig zijn. Havo: tel hoe vaak je kunt halveren tot er één over is, plus die laatste. Vwo: dat is ⌊log₂ n⌋ + 1.
 -->
 
@@ -262,22 +275,20 @@ CONTROLE 5b (wisbordje): "Je vindt het getal in ronde 1. Is 1 vergelijking het e
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 3, 4 en 6
+- Havo: opdracht 2, 3 en 4a
+- Vwo: opdracht 3, 4b, 4c, 6b, 6c
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Maak opdracht 7.
 
-Klaar? Opdracht 7. Opdracht 5 maak je thuis.
-
-</div>
+Thuis havo: 4b, 4c en 5. Thuis vwo: 5 en 6a.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 5 is huiswerk, want daar is een computer voor nodig.
+Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, doe je thuis, samen met het huiswerk op de slide. Opdracht 5 is huiswerk, want daar is een computer voor nodig.
 Wie bij controle 4 of 5 fout had, zoekt eerst met mij 90 op. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
 
