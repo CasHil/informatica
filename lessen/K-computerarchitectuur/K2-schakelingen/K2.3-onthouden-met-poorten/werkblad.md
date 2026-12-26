@@ -55,6 +55,8 @@ S en R zijn allebei 0. Er zijn dan twee mogelijke standen, X en Y.
 | X | 1 | 0 | | | | | | |
 | Y | 0 | 1 | | | | | | |
 
+Schrijf bij "= Q?" en "= niet Q?" ja of nee. Een stand klopt als er twee keer ja staat.
+
 **b.** Schrijf op of stand X klopt, en of stand Y klopt: ........
 
 **c.** Schrijf op waarvan het afhangt in welke stand de flipflop staat.

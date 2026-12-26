@@ -112,7 +112,7 @@ clicks: 3
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: je vond zelf dat de schakeling onthoudt.
 Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
-Waarom dit ertoe doet: elk geheugen begint met een bit dat blijft. Registers in de processor, zoals de accumulator A uit E1.3, zijn acht van zulke flipflops naast elkaar.
+Waarom dit ertoe doet: elk geheugen begint met een bit dat blijft. Registers in de processor, zoals de accumulator A uit E1.3, zijn een rij van zulke flipflops.
 -->
 
 ---
@@ -192,7 +192,7 @@ Schrijf alle vier de waarden van Q op je wisbordje.
   { code: 'S = 0, R = 0', uit: 'Q = 1' },
   { code: 'S = 0, R = 1', uit: 'Q = 0' },
   { code: 'S = 0, R = 0', uit: 'Q = 0' },
-]" :breed="220" />
+]" :breed="260" />
 
 <!--
 CONTROLE 4 (0:17 tot 0:19). Doel 1. Iedereen schrijft vier keer 0 of 1 (of "1 1 0 0") en houdt het tegelijk omhoog. Daarna klik ik de uitkomsten één voor één.
@@ -311,7 +311,7 @@ Eerst laat ik ze voorspellen, dan klik ik. Heeft minder dan 80% het goed, dan do
 - Eerst twee minuten alleen
 - Vast? Eerst je buur, dan ik
 
-Klaar? Opdracht 7. Thuis havo: 7 en de rest. Thuis vwo: 3b, 3d en 7.
+Klaar? Opdracht 7. Thuis havo: 7a, 7b en de rest. Thuis vwo: 3b, 3d en 7.
 
 <Timer :minuten="11" />
 

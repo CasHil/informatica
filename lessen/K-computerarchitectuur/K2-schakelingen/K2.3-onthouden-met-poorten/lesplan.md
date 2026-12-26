@@ -45,7 +45,7 @@ De doelen komen pas op slide 6: de klas ontdekt eerst zelf dat dezelfde invoer e
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 6 minuten, met een voorspelvraag voor klik 2, 3 en 5.
 
-> **Loopt de les uit?** Laat klik 5 van slide 4 vallen en stop het voordoen op slide 11 na klik 3. Kort het zelfstandig werken in tot opdracht 2 en 3 (havo) of 3 en 5 (vwo). Sla controle 2 en 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat klik 5 van slide 4 vallen. Klik op slide 11 klik 1 tot en met 3 in één keer door en vraag alleen bij klik 5 wat er gebeurt. Kort het zelfstandig werken in tot opdracht 2 en 3 (havo) of 3 en 5 (vwo). Sla controle 2 en 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -131,9 +131,9 @@ De route staat op de slide: havo maakt opdracht 2, 3 en 4, vwo opdracht 3, 5 en 
 | 4 | verdieping | Hoeveel flipflops minstens? | in de les | overslaan |
 | 5 | verdieping | De verboden stand, tik voor tik | extra | in de les |
 | 6 | synthese | Eén schrijflijn met twee extra AND-poorten | extra | in de les |
-| 7 | verdieping | Hoe groot is een geheugen? | huiswerk | extra |
+| 7 | verdieping | Hoe groot is een geheugen? | 7a en 7b huiswerk | extra |
 
-Huiswerk: havo ongeveer 15 minuten (opdracht 7 en wat niet af is), vwo ongeveer 8 minuten (3b, 3d en 7). Alles kan op papier.
+Huiswerk: havo ongeveer 15 minuten (7a, 7b en wat niet af is), vwo ongeveer 8 minuten (3b, 3d en 7). Alles kan op papier.
 
 Wie bij moment 7 onder de balk zat, doet eerst met jou opdracht 3a. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 3) of "Hoe controleer je dat?" (opdracht 2 en 4).
 
@@ -173,4 +173,4 @@ Na de les: vraag 1: 1 … %, 0 … %. Vraag 2: goed … %, "er zit een geheugen 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 15, niet eerder: het kader verklapt de commando's.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 7 is interactief. Klik op S en R in het venster dat de klas ziet, niet in de presentatorweergave.
-- Een SR-latch van twee NOR-poorten is een standaardschakeling; S = R = 1 is de verboden stand. Werkgeheugen (DRAM) bewaart een bit in een condensator die steeds ververst wordt (University of Texas at Austin, CS350c, DRAM Notes, https://www.cs.utexas.edu/~hunt/class/2016-spring/cs350c/lectures/DRAMNotes.pdf, geraadpleegd 8 december 2026). Dat registers en cache flipflops gebruiken: nakijken in een boek over computerarchitectuur.
+- Een SR-latch van twee NOR-poorten is een standaardschakeling; S = R = 1 is de verboden stand. Werkgeheugen (DRAM) bewaart een bit in een condensator die steeds ververst wordt (University of Texas at Austin, CS350c, DRAM Notes, https://www.cs.utexas.edu/~hunt/class/2016-spring/cs350c/lectures/DRAMNotes.pdf, geraadpleegd 8 december 2026). Registers zijn rijen flipflops en cachecellen lijken erop (Cornell University, CS 3410, Memory, https://www.cs.cornell.edu/courses/cs3410/2018sp/schedule/slides/05-memory-pre-bw.pdf, geraadpleegd 26 december 2026).
