@@ -24,7 +24,7 @@ Aan het eind van de les kan de leerling:
 
 De doelen komen pas op slide 7: de klas ziet eerst zelf dat een dictionary een Sam laat verdwijnen en dat een lus meegroeit met de lijst.
 
-Gebruik geen "lineair zoeken", "ergste geval" of logaritmen: die komen in B1. Tel alleen hoeveel kaarten de computer bekijkt. Hoe een dictionary zo snel opzoekt, valt buiten de les; zeg alleen: "één laatje".
+Gebruik geen "lineair zoeken", "ergste geval" of logaritmen: die komen in B1 (algoritmen). Tel alleen hoeveel kaarten de computer bekijkt. Hoe een dictionary zo snel opzoekt, valt buiten de les; zeg alleen: "één laatje".
 
 ## Lesverloop in één oogopslag
 
@@ -42,7 +42,7 @@ Gebruik geen "lineair zoeken", "ergste geval" of logaritmen: die komen in B1. Te
 
 Het langste stuk uitleg achter elkaar is het tellen op slide 10: 5 minuten, met per rij een voorspelling van de klas.
 
-> **Loopt de les uit?** Sla slide 6 over. Laat bij het zelfstandig werken alleen opdracht 3a tot en met 3c en 4a en 4b maken; opdracht 5 wordt huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 6 over; een leerling zei dan al bij slide 5 wat opvalt. Laat bij het zelfstandig werken alleen opdracht 3a tot en met 3c en 4a en 4b maken; opdracht 5 wordt huiswerk. Dat kan, want moment 1 tot en met 5 hebben de drie doelen al getoetst. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -76,7 +76,7 @@ Goed: 12. Loop de rondes hardop na: 0, 3, 7, 12. Wie 5 noemt, kijkt alleen naar 
 
 1. Slide 3, 2 minuten: wat is `len(cijfers)`? Veel leerlingen schrijven 3. Zeg niet waarom.
 2. Slide 4, 2 minuten: één klik per regel. Bij klik 4 zegt de klas het zelf: "Het laatje Sam bestaat al." Vraag: "Hoe zorg je dat beide Sams blijven?" Laat twee of drie ideeën horen, zonder oordeel.
-3. Slide 5, 4 minuten: "Je zoekt de laatste leerling. Hoeveel kaarten bekijkt een lus, en hoeveel een dictionary?" Tweetallen voorspellen voor een groepje van 4, dan voor een school. Klik daarna door tot het land. Vraag: "Wat valt je op?"
+3. Slide 5, 4 minuten: "Je zoekt de laatste leerling. Hoeveel kaarten bekijkt een lus, en hoeveel een dictionary?" De slide toont al een groepje van 4. Tweetallen voorspellen voor een school. Klik daarna door tot het land. Vraag: "Wat valt je op?"
 4. Slide 6, 1 minuut: een leerling zegt in eigen woorden wat er gebeurde.
 
 **Slide 8, 4 minuten.** Begin met de vraag van slide 4: "Hoe houd je twee Sams?" Met iets wat voor elke leerling anders is: een nummer. Vraag "Wat print dit?" en klik dan. Zeg: "Bij elke sleutel vraag ik me af: is hij voor elk ding anders?"
@@ -85,20 +85,9 @@ Goed: 12. Loop de rondes hardop na: 0, 3, 7, 12. Wie 5 noemt, kijkt alleen naar 
 
 **Slide 10, 5 minuten.** Stel eerst moment 2 op het wisbordje: "Is een hele lijst van 10 leerlingen één kaart, ja of nee?" (Nee: elke leerling is een eigen kaart; de lijst bevat 10 kaarten.) Daarna voorspelt de klas elke rij, en klik je.
 
-| Rij | Wat je zegt |
-| --- | --- |
-| 1 | "Een lus langs 10 kaarten. Ik zoek de laatste, dus ik bekijk ze alle 10." |
-| 2 | "2000 kaarten, 200 keer zoveel. Ik bekijk er 2000. De lus groeit mee." |
-| 3 | "Een dictionary: ik pak het laatje met de sleutel. Eén." |
-| 4 | "En bij 2000? Nog steeds één laatje." |
+De zinnen per klik staan in de notities.
 
-**Slide 12, 3 minuten.** Een webshop zoekt duizenden keren per seconde de prijs bij een productcode. Klik bij elke vraag één rij erbij:
-
-1. "Heeft elk ding meer gegevens? Alleen de prijs. Een dictionary kan dat."
-2. "Zoek ik op een sleutel? Ja, steeds, en snel. Dictionary."
-3. "Is de productcode voor elk ding anders? Ja, dus er wordt niets overschreven."
-
-Zeg daarna het tegenvoorbeeld: "Een cijferlijst met naam, klas en cijfer heeft drie gegevens per ding. Dan kies ik een lijst van dictionaries."
+**Slide 12, 3 minuten.** Een webshop zoekt duizenden keren per seconde de prijs bij een productcode. Klik bij elke vraag één rij erbij. De zinnen per klik en het tegenvoorbeeld staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -139,7 +128,7 @@ Wat een fout antwoord betekent:
 | 5 | Eén gegeven op vijftien kaarten | 7 | extra | a tot en met c in de les, d huiswerk |
 | 6 | Ontwerp een app | 10 | extra | extra |
 
-Wat niet af is, is huiswerk. Vraag tijdens het rondlopen: "Welke van de drie vragen beslist hier?"
+Huiswerk havo: 1, 3d, 4d en 4e, ongeveer 6 minuten. Huiswerk vwo: 3c, 3d, 4 en 5d, ongeveer 10 minuten. Wat niet af is, hoort er ook bij. Een computer is niet nodig. Vraag tijdens het rondlopen: "Welke van de drie vragen beslist hier?"
 
 ## Afsluiting (exit-ticket)
 
@@ -151,12 +140,12 @@ Wat niet af is, is huiswerk. Vraag tijdens het rondlopen: "Welke van de drie vra
 
 Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%, begin de volgende les dan met één extra opgave bij dat doel.
 
-**Slide 17.** Vooruitblik: "Onder al deze vormen slaat de computer alles op als bits. Daar gaat het in C4 over."
+**Slide 17.** Vooruitblik: "Onder al deze vormen slaat de computer alles op als bits. Daar gaat het in C4 (bits) over."
 
 ## Differentiatie havo/vwo
 
 - **Havo:** opdracht 3 en 4: kaarten tellen, een sleutel kiezen en een vorm kiezen met de drie vragen.
-- **Vwo:** opdracht 3a en 3b, en opdracht 5. Dezelfde mentor op vijftien kaarten is vijftien keer aanpassen. Een tweede dictionary lost dat op, maar kost een opzoeking extra: elegantie tegenover efficiëntie, en een opstap naar C5.
+- **Vwo:** opdracht 3a en 3b, en opdracht 5. Dezelfde mentor op vijftien kaarten is vijftien keer aanpassen. Een tweede dictionary lost dat op, maar kost een opzoeking extra: elegantie tegenover efficiëntie, en een opstap naar C5 (tabellen).
 - **Sneller klaar:** opdracht 6.
 - **Meer steun nodig:** doe opdracht 4a met de leerling samen.
 
@@ -175,5 +164,5 @@ Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%,
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Geen computer nodig.
 - Voor jezelf: op een gewone computer met Python 3.13 doet een lus langs een miljoen kaarten er ongeveer 50 milliseconden over, een dictionary minder dan een microseconde. Het hangt van de computer af; daarom staat er "ongeveer".

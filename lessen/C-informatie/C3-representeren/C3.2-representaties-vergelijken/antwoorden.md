@@ -61,7 +61,9 @@ Bij c kan ook een lijst van dictionaries met `"speler"` en `"score"`. De diction
 
 ## Opdracht 6
 
-(I) Eigen antwoord. Controleer dat bij elk ding een vorm staat, dat de reden een van de drie vragen is en dat de sleutel voor elk ding anders is.
+**a.** (I) Eigen antwoord. Controleer dat bij elk ding een vorm staat, dat de reden een van de drie vragen is en dat de sleutel voor elk ding anders is.
+
+**b.** (I) Bijvoorbeeld: spelers staan per nummer in een dictionary, maar je zoekt op naam. Dan moet een lus alle spelers langs. Een tweede dictionary van naam naar nummers maakt dat snel. Het kost extra geheugen, en je moet beide bijwerken. Een goed antwoord noemt de trage vraag, een oplossing en een nadeel.
 
 ## Exit-ticket
 

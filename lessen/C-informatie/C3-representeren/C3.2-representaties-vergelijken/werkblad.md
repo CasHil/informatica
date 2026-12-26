@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert kiezen welke vorm bij je gegevens past, en uitleggen waarom.
+
 ## Opdracht 1: twee keer dezelfde sleutel (havo)
 
 ```python
@@ -14,9 +16,15 @@ print(len(punten))
 
 **a.** Wat print dit programma?
 
+................................................................................
+
 **b.** Wat staat er aan het eind in `punten`?
 
+................................................................................
+
 **c.** Wat is er met de 5.0 van Daan gebeurd?
+
+................................................................................
 
 > **Drie vragen om een vorm te kiezen.**
 >
@@ -26,7 +34,7 @@ print(len(punten))
 
 ## Opdracht 2: welke vorm past?
 
-Kies bij elke situatie een vorm: lijst, dictionary of lijst van dictionaries. Schrijf als reden een van de drie vragen op.
+Kies bij elke situatie een vorm: lijst, dictionary of lijst van dictionaries. Schrijf bij de reden het nummer van een van de drie vragen, met een paar woorden erbij.
 
 | situatie | vorm | reden |
 | --- | --- | --- |
@@ -48,13 +56,19 @@ Je zoekt de laatste leerling. De lus loopt langs alle kaarten, de dictionary ope
 
 **b.** De lijst van 1 000 leerlingen wordt twee keer zo lang. Hoeveel kaarten komen erbij voor de lus? En hoeveel laatjes voor de dictionary?
 
+................................................................................
+
 **c.** Een school heeft 1 200 leerlingen. De docenten zoeken op een dag 2 000 keer een leerling op, steeds de laatste in de lijst. Hoeveel kaarten bekijkt de lus die dag?
+
+................................................................................
 
 **d.** Je zoekt met een lus op naam. De lus stopt bij de eerste leerling met die naam. Wat gebeurt er met een tweede leerling die zo heet?
 
+................................................................................
+
 ## Opdracht 4: kies en leg uit
 
-Kies bij elke situatie een vorm. Schrijf als reden een van de drie vragen op.
+Kies bij elke situatie een vorm. Schrijf bij de reden het nummer van een van de drie vragen, met een paar woorden erbij.
 
 | situatie | vorm | reden |
 | --- | --- | --- |
@@ -65,24 +79,56 @@ Kies bij elke situatie een vorm. Schrijf als reden een van de drie vragen op.
 
 **e.** Het woord "bank" kan een zitbank zijn of een bank voor geld. Wat betekent dat voor je keuze bij b?
 
+................................................................................
+
 ## Opdracht 5: één gegeven op vijftien kaarten (vwo)
 
 Een school bewaart de leerlingen als lijst van dictionaries. Elke kaart heeft `"naam"`, `"klas"` en `"mentor"`. In klas 4B zitten 15 leerlingen, en ze hebben allemaal dezelfde mentor.
 
 **a.** De mentor van 4B wordt iemand anders. In hoeveel kaarten moet je dat aanpassen?
 
+................................................................................
+
 **b.** Bedenk een opzet met twee structuren, zodat je de mentor op één plek aanpast. Schrijf de kaart van een leerling en de tweede structuur op.
+
+................................................................................
+
+................................................................................
 
 **c.** Hoeveel keer moet je opzoeken om de mentor van Sam te vinden? Geef het antwoord voor je nieuwe opzet en voor de oude.
 
+................................................................................
+
 **d.** Een lus langs een miljoen kaarten duurt ongeveer 50 milliseconden. Een docent zoekt 2 000 leerlingen op, elke keer met de lus. Hoe lang is de computer daarmee bezig? Eén keer opzoeken in een dictionary duurt minder dan 1 microseconde (een miljoenste seconde). Hoelang duurt het dan hoogstens met een dictionary?
+
+................................................................................
 
 ## Opdracht 6: ontwerp een app (extra)
 
-Bedenk een app die drie soorten dingen bijhoudt, bijvoorbeeld spelers, wedstrijden en teams. Vul de tabel in.
+**a.** Bedenk een app die drie soorten dingen bijhoudt, bijvoorbeeld spelers, wedstrijden en teams. Vul de tabel in.
 
 | ding | vorm | reden | sleutel |
 | --- | --- | --- | --- |
 | | | | |
 | | | | |
 | | | | |
+
+**b.** Is er een vraag in jouw app waarvoor je gekozen vorm traag is? Bedenk hoe je die vraag toch snel maakt. Wat kost dat?
+
+................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Schrijf na elke regel op welke laatjes er in `punten` zitten.
+- **Opdracht 1, hint 2.** Na de eerste twee toewijzingen zijn er twee laatjes: Daan en Yara. Welk laatje gebruikt de derde?
+- **Opdracht 2, hint 1.** Stel bij elke situatie de drie vragen uit het kader.
+- **Opdracht 2, hint 2.** Bij a: wat gebeurt er in een dictionary als een liedje twee keer in je lijst staat?
+- **Opdracht 3, hint 1.** Je zoekt de laatste. Welke kaarten bekijkt de lus voordat hij die heeft?
+- **Opdracht 3, hint 2.** Bij c: hoeveel kaarten kost één keer zoeken? Doe dat daarna voor alle keren.
+- **Opdracht 4, hint 1.** Tel eerst hoeveel gegevens elk ding heeft.
+- **Opdracht 4, hint 2.** Bij e: probeer `woorden["bank"]` twee keer een andere waarde te geven.
+- **Opdracht 5, hint 1.** Bij b: de mentor hoort bij de klas, niet bij de leerling.
+- **Opdracht 5, hint 2.** Maak een dictionary met de klas als sleutel. Wat is dan de waarde?
+- **Opdracht 6, hint 1.** Bij b: je sleutel is een nummer. Wat als je op naam wilt zoeken?

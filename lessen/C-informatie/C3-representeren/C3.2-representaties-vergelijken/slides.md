@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C3 Representeren (B2 
 layout: cover
 ---
 
-# Welke vorm kies je?
+# De beste vorm voor je gegevens kiezen
 
-Representaties vergelijken
+Welke vorm kies je?
 
 <!--
 Les C3.2. Vorige les: C3.1 Dezelfde gegevens op verschillende manieren opschrijven. Volgende les: C4.1 Binaire getallen: tellen met twee cijfers.
@@ -21,9 +21,9 @@ Een computer is niet nodig. Op de slides staan twee programma's die ik stap voor
 clicks: 1
 ---
 
-# Een dictionary van naam naar cijfer. Wat bewaart hij niet?
+# Wat bewaart deze dictionary niet?
 
-Uit C3.1. Schrijf de letter op je wisbordje.
+Leerlingen hebben een naam, klas en cijfer. De dictionary gaat van naam naar cijfer.
 
 <Keuze :opties="['De naam', 'Het cijfer', 'De klas', 'Het aantal leerlingen']" :goed="2" />
 
@@ -97,8 +97,8 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:08 tot 0:12). Eerst voorspellen. Voor ik klik, zeg ik de situatie: "Je zoekt de laatste leerling. Een lus loopt langs alle kaarten, een dictionary zoekt op sleutel. Hoeveel kaarten bekijkt elk?"
-Tweetallen schrijven twee getallen voor een groepje van 4. Klik 0 laat het zien: 4 en 1.
-Dan voorspellen ze voor de school (1000). Klik 1. Daarna de stad (100 000) en het land (1 000 000), klik 2 en 3.
+Klik 0 toont het groepje van 4 al: 4 en 1. Ik leg daarmee de balken uit.
+Dan voorspellen de tweetallen twee getallen voor de school (1000). Klik 1. Daarna de stad (100 000) en het land (1 000 000), klik 2 en 3.
 Vraag: "Wat valt je op?" De lus groeit mee met het aantal kaarten. De dictionary blijft op 1.
 De klas let op welke balk meegroeit. Een leerling verklaart: de lus groeit mee, de dictionary niet.
 Zeg niets over hoe de dictionary dat doet: dat valt buiten de les. Alleen: wat je merkt.
@@ -124,9 +124,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Kiezen: een sleutel die nooit dubbel is
-- Voorspellen: hoeveel kaarten een lus bekijkt
-- Onderbouwen: een vormkeuze met een reden
+- Een sleutel kiezen die nooit dubbel is
+- Voorspellen hoeveel kaarten een lus bekijkt
+- Een vorm kiezen en uitleggen waarom
 
 </Stagger>
 
@@ -147,6 +147,8 @@ clicks: 1
 leerlingen = {"101": "Sam", "102": "Noor", "103": "Sam"}
 print(len(leerlingen))
 ```
+
+<p>Wat print dit? Schrijf een getal op.</p>
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -181,7 +183,7 @@ Minder dan 80% goed: de vraag "is hij voor elk ding anders?" nog twee keer, met 
 clicks: 4
 ---
 
-# Wat kost zoeken in elke vorm?
+# Voorspel per regel: hoeveel kaarten of laatjes?
 
 <Voorspel :breed="330" :rijen="[
   { code: 'lus, 10 kaarten', uit: '10', bij: 'tot de laatste kaart' },
@@ -246,7 +248,7 @@ clicks: 1
 
 # Een webshop zoekt de prijs bij een productcode
 
-Duizenden keer per seconde. Welke vorm?
+Dat gebeurt duizenden keren per seconde. Welke vorm?
 
 <Keuze :opties="['Een tekstbestand', 'Een dictionary met de productcode als sleutel', 'Een lijst van dictionaries', 'Twee lijsten']" :goed="1" />
 
@@ -268,6 +270,8 @@ a. Een afspeellijst. De volgorde telt.
 b. Een telefoonboek. Zoek het nummer bij een naam.  
 c. Een cijferlijst met naam, klas en cijfer.
 
+<p>Kies bij c zelf een vorm en schrijf hem op.</p>
+
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
 a lijst, b dictionary, c lijst van dictionaries
@@ -286,23 +290,23 @@ Wie dictionary schrijft, ziet de drie gegevens niet: er is maar één waarde per
 
 # Nu jij: werk alleen verder
 
-- Havo: 3 en 4. Vwo: 3 en 5.
-- Alleen, de eerste twee minuten zonder hulp
-- Hulp: eerst je buur, dan ik
-- Klaar? Opdracht 6. De rest is huiswerk
+- Havo: 3a–c, 4a–c. Thuis: 1, 3d, 4de
+- Vwo: 3ab, 5a–c. Thuis: 3cd, 4, 5d
+- Eerst 2 minuten alleen
+- Klaar? Opdracht 6
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de instructie hardop: wat, hoe, hoe lang (de timer), hulp, en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
-Tijdsindeling: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5a tot en met c ongeveer 7 minuten. Alles op papier. Wat niet af is: huiswerk.
+Tijdsindeling: havo doet 3a tot en met c (4 minuten) en 4a tot en met c (5 minuten). Vwo doet 3a en 3b (2 minuten) en 5a tot en met c (7 minuten). Alles op papier. Wat niet af is, is ook huiswerk.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
 1. Waarom kies je het leerlingnummer en niet de voornaam als sleutel?
 2. Een lijst heeft 5000 kaarten. Hoeveel bekijkt de lus voor de laatste?
