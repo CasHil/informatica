@@ -221,6 +221,7 @@ Verbinding: de code links en de kaders rechts zijn twee weergaven van dezelfde t
 Na klik 4 staan er twee vakjes met dezelfde naam op het scherm. Dat is het hele idee: twee vakjes, twee plekken.
 Na klik 6: daarom gaf het tweede programma een NameError. Het vakje totaal zat in een kader dat al weg was.
 Woorden: een vakje in het kader is lokaal, een vakje van het hoofdprogramma is globaal.
+Waar je een variabele kunt gebruiken, heet de scope. Dat is het woord uit de titel.
 Had je opdracht 1 helemaal goed? Zoek dan nu uit: hoe pas je programma c aan, zodat er 11 komt? Er mag geen print in de functie.
 -->
 
@@ -429,8 +430,9 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord met kaders. Pas 
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 3, 4. Vwo: bord, dan 4, 6
-- Twee minuten alleen. Vast? Buur, ik
+- Havo: 3 en 4. Vwo: eerst bij het bord, dan 4 en 6
+- De eerste twee minuten werk je alleen
+- Vast? Lees een hint, vraag je buur
 - Klaar? Begin aan opdracht 7
 
 Thuis havo: 5a-d en 7. Thuis vwo: 5 en de rest van 6.
@@ -439,7 +441,7 @@ Thuis havo: 5a-d en 7. Thuis vwo: 5 en de rest van 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route; opdracht 3, 4 en 6), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route; opdracht 3, 4 en 6), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint, dan je buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Havo begint meteen. De vwo-leerlingen komen drie minuten bij het bord voor de volgende slide en beginnen daarna aan opdracht 4 en 6.
 Opdracht 3 en 6 zijn op papier, opdracht 4 is op de computer. Ik loop na de vwo-instructie eerst langs de leerlingen die bij de wisbordjes twijfelden.

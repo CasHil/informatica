@@ -58,6 +58,7 @@ print(score)
 > - Bij elke aanroep krijgt een functie een **eigen kader** met vakjes. Als de functie klaar is, verdwijnt het kader.
 > - Een vakje in zo'n kader heet een **lokale variabele**. Ook een parameter is een lokale variabele.
 > - Het **hoofdprogramma** zijn de regels die niet in een `def` staan. Een vakje daarvan heet een **globale variabele**.
+> - Waar je een variabele kunt gebruiken, heet de **scope** van die variabele. Bij een lokale variabele is dat alleen binnen de functie.
 > - Een functie krijgt gegevens **via de parameters** en geeft de uitkomst terug **met return**. Zo zie je al aan de aanroep wat de functie gebruikt.
 >
 > ```python
@@ -363,15 +364,15 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Volg de regels in de volgorde waarin Python ze uitvoert. Gok gerust: het is een voorspelling.
 - **Opdracht 2, hint 1.** Maak voor elke naam een vakje. Staat het bij het hoofdprogramma of in het kader van de functie?
-- **Opdracht 2, hint 2.** Bij de aanroep gaat alleen de waarde de functie in. Is de functie klaar, dan is het kader weg.
+- **Opdracht 2, hint 2.** Wat gaat er bij de aanroep de functie in: het vakje of de waarde? Lees in het kader wat er na afloop gebeurt.
 - **Opdracht 3, hint 1.** Teken eerst voor elk programma twee vakken: hoofdprogramma en kader.
-- **Opdracht 3, hint 2.** Bij a maakt `score = 0` een vakje in het kader van `reset`. Welke `score` print regel 6?
+- **Opdracht 3, hint 2.** Bij a: in welk vak zet je het vakje van `score = 0`? Kijk dan waar regel 6 staat.
 - **Opdracht 4, hint 1.** Waar zit het vakje `totaal`? Bestaat dat nog op regel 5?
-- **Opdracht 4, hint 2.** Eerst moet de waarde de functie uit. Daarna moet je hem bij regel 4 bewaren.
+- **Opdracht 4, hint 2.** Bij d: welk woord stuurt een waarde uit de functie? Kijk daarna wat regel 4 met die waarde doet.
 - **Opdracht 5, hint 1.** Zoek bij elke naam eerst in het kader, daarna bij het hoofdprogramma.
 - **Opdracht 5, hint 2.** Bij c begin je met `def geef_bonus(punten, bonus):`. Hoe komt de uitkomst terug?
 - **Opdracht 6, hint 1.** Begin op regel 7. Teken een kader bij elke aanroep en streep het door als de functie klaar is.
 - **Opdracht 6, hint 2.** Eerst komt het kader van `som_kwadraten`, met `x` 3 en `y` 4. Wat komt daarbovenop?
 - **Opdracht 7, hint 1.** Wat gebeurt er op de regel `maak_naam()` met de waarde die terugkomt?
-- **Opdracht 7, hint 2.** Bij g: maak één `getal` in het hoofdprogramma en één in elke functie.
-- **Opdracht 7, hint 3.** Laat de eerste functie de tweede aanroepen. Zet vóór en na die aanroep een `print`.
+- **Opdracht 7, hint 2.** Bij g: hoeveel vakjes `getal` kunnen er tegelijk bestaan?
+- **Opdracht 7, hint 3.** Bij g: teken de kaders. Wanneer kan een eerder `getal` nog een keer op het scherm komen?
