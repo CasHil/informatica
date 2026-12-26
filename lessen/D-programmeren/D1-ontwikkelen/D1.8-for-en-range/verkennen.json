@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "range",
     "titel": "range",
-    "intro": "Op de getallenlijn is de start een dichte stip en de stop een open rondje: de stop doet niet mee. Klik op **Volgende** en zie de getallen één voor één verschijnen.",
+    "intro": "Welke getallen geeft `range(5)`? De dichte stip is de start, het open rondje de stop. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Lus",
@@ -60,7 +60,7 @@
     "dia": 13,
     "slug": "een-totaal-optellen",
     "titel": "Een totaal optellen in een lus",
-    "intro": "Dit programma telt 1 + 2 + 3 + 4 op. Het totaal begint op 0 en groeit elke ronde. Klik op **Volgende** en kijk naar de vakjes `i` en `totaal`.",
+    "intro": "Hoe telt een lus getallen bij elkaar op? Dit programma telt 1 + 2 + 3 + 4. Klik op **Start** en kijk naar `i` en `totaal`.",
     "begrippen": [
       {
         "term": "for",
@@ -96,7 +96,7 @@
     "props": {
       "start": 3
     },
-    "intro": "Links telt een `for`-lus af, rechts een `while`-lus. Klik op **Volgende**: in beide programma's licht steeds hetzelfde onderdeel op, de start, de voorwaarde of de stap.",
+    "intro": "Wat doet `for` vanzelf, dat je bij `while` zelf typt? Links staat `for`, rechts `while`. Klik op **Start** en vergelijk.",
     "begrippen": [
       {
         "term": "Teller",

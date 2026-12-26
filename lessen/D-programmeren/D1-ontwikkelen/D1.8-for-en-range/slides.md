@@ -7,12 +7,12 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Tellen in één regel
+# Herhalen met for en range
 
-Herhalen met for en range
+Tellen met een lus: kan dat korter?
 
 <!--
-VOORAF. Les D1.8. Vorige les: herhalen met while (D1.7). Volgende les: practicum, lussen en keuzes in één spel (D1.9).
+VOORAF. Les D1.8. Vorige les: herhalen met while (D1.7). Volgende les: practicum: een raadspel programmeren (D1.9).
 Klaarleggen: wisbordjes en stiften, werkblad D1.8 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 -->
 
@@ -43,7 +43,7 @@ Ophaalvraag uit S.2, mondeling, beurt willekeurig: "In S.2 stond bij het vierkan
 clicks: 1
 ---
 
-# Wat denk je dat dit programma print?
+# Gok en schrijf op: wat print dit programma?
 
 ```python
 for i in range(5):
@@ -97,7 +97,7 @@ for i in range(5):
 </div>
 </div>
 
-Beide programma's printen 0 tot en met 4.
+Beide programma's printen 0 tot en met 4. Overleg met je buur.
 
 <!--
 ONTDEKKEN (0:05 tot 0:08). Links de tellus van vorige les, rechts het nieuwe programma. De uitvoer is gelijk.
@@ -128,9 +128,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: de getallen van een range
-- Kiezen: for of while
-- Uitvoeren: een totaal per ronde bijhouden
+- Je voorspelt de getallen van een range
+- Je kiest tussen for en while
+- Je volgt een totaal per ronde
 
 </Stagger>
 
@@ -189,7 +189,7 @@ clicks: 6
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: range(start, stop). Hetzelfde plaatje, de dichte stip schuift op.
 Eerst voorspellen op het wisbordje: "Welke getallen levert range(2, 7)?" Dan klikken.
 Klik 1 tot en met 5: 2, 3, 4, 5, 6. Klik 6: 7 is de stop en doet niet mee. De klas let op de dichte stip en het open rondje. Een leerling verklaart waarom 7 niet meedoet.
-Op het wisbordje: "Hoe schrijf je 1 tot en met 10 met range?" (range(1, 11)). De stop is altijd één verder dan het laatste getal dat je wilt.
+Op het wisbordje: "Hoe schrijf je 1 tot en met 10 met range?" (range(1, 11)). Tel je steeds 1 verder, dan is de stop één meer dan het laatste getal dat je wilt. "Wil ik de 7 erbij, dan is de stop 8."
 "Hoeveel getallen levert range(2, 7)?" 5: stop min start.
 -->
 
@@ -223,6 +223,7 @@ Goed is B. De stop moet voorbij de 8 liggen, anders doet de 8 niet mee.
 Wie A kiest, vergeet dat de stop niet meedoet: dat levert 2, 4, 6.
 Wie C kiest, vergeet de stap: dat levert 2 tot en met 8.
 Wie D kiest, denkt dat het tweede getal de stap is: dat levert niets.
+Zegt iemand range(2, 9, 2)? Ook goed: de stop moet voorbij de 8 liggen.
 Op de volgende slide stel ik de antwoorden in en laat ik zien wat ze opleveren.
 -->
 
@@ -236,7 +237,7 @@ Op de volgende slide stel ik de antwoorden in en laat ik zien wat ze opleveren.
 CONTROLE 3, vervolg (0:23 tot 0:24). Bedien deze slide in het venster dat de klas ziet.
 De knoppen min en plus veranderen start, stop en stap. Na elke verandering zijn de getallen weer verborgen: eerst voorspellen, dan Volgende of Alles.
 Hij staat klaar op antwoord A van net: range(2, 8, 2). Klik Alles: 2, 4, 6. Zet de stop op 10: nu doet de 8 mee.
-Als er tijd is: "Welke range levert 4, 8, 12, 16?" Laat een leerling het zeggen, stel het in. (Bijvoorbeeld range(4, 17, 4); met stop 16 valt de 16 af.) De lijn loopt tot 20: kies geen voorbeeld met een stop boven de 20.
+Als er tijd is: "Vind twee verschillende ranges die 2, 4, 6, 8 opleveren." Stel ze in. (range(2, 10, 2) en range(2, 9, 2).) De lijn loopt tot 20.
 Vwo, als iemand ernaar vraagt: stap -1 met start 10 en stop 0 telt af van 10 naar 1.
 Heeft minder dan 80% het goed bij de vorige slide, dan doe ik hier twee extra voorbeelden voordat ik verder ga.
 -->
@@ -271,7 +272,7 @@ const stappenT = [
 
 <!--
 UITLEG stap 4 en VOORDOEN, hardop denken (0:24 tot 0:29). Eén nieuw idee: een vakje dat je vóór de lus op 0 zet en waar elke ronde iets bij komt.
-Ik wil 1 + 2 + 3 + 4 uitrekenen. Ik speel de computer. Eén klik per stap, de zinnen staan in het lesplan.
+Ik wil 1 + 2 + 3 + 4 uitrekenen. Ik speel de computer. Eén klik per stap. De zinnen staan op de slide.
 Bij elke ronde dezelfde twee zinnen: "Wat zat er in totaal? Wat komt erbij?" Vanaf klik 7 zegt de klas mee.
 Voor klik 2: "Welke waarde krijgt i als eerste?" 1, want de start is 1.
 Klik 10: for stelt geen vraag zoals while. Hij pakt het volgende getal, en als de getallen op zijn, is de lus klaar.
@@ -325,7 +326,7 @@ Heeft minder dan 80% het goed, dan herhaal ik nu niets: deze vraag komt terug aa
 clicks: 1
 ---
 
-# Samen: schrijf de tellus als for
+# Samen: schrijf de while-lus als for-lus
 
 Werkblad opdracht 1. Start, voorwaarde en stap worden één regel.
 
@@ -358,16 +359,18 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna werk
 
 - Havo: 2, 3 en 4a. Vwo: 3, 4 en 6a
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 4e of 7
+- Vast? Lees een hint, dan je buur
+- Klaar? Opdracht 4e, 7 of 8
+
+Thuis havo: 4b, 4c, 4d en 5. Thuis vwo: 5, 6b, 6c en 7.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4e of 7).
-Wie bij controle 4 of 6 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 2 en 4a zijn op papier. Opdracht 3 en 4b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4e, 7 of 8).
+Na de eerste twee minuten ga ik naar wie bij controle 4 of 6 fout zat. Samen doen we opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Opdracht 2 en 4a zijn op papier. Opdracht 3, 4b tot en met 4e, 6, 7 en 8 zijn op de computer.
 Veel gezien: range(1, 10) voor 1 tot en met 10, de dubbele punt vergeten, en totaal = 0 in het blok zetten.
 Huiswerk havo, ongeveer 15 minuten: 4b, 4c, 4d en 5. Huiswerk vwo, ongeveer 20 minuten: 5, 6b, 6c en 7.
 -->
@@ -412,5 +415,5 @@ layout: end
 Volgende les: je bouwt een raadspel
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.9. Je kunt nu kiezen (if), herhalen tot er iets gebeurt (while) en een vast aantal keer herhalen (for). Volgende les zet je dat bij elkaar in één programma: de computer neemt een getal in gedachten en jij raadt.
+AFSLUITING, terwijl ik de briefjes ophaal. Vooruitblik op D1.9. Je kunt nu kiezen (if), herhalen tot er iets gebeurt (while) en een vast aantal keer herhalen (for). Volgende les zet je dat bij elkaar in één programma: de computer neemt een getal in gedachten en jij raadt.
 -->

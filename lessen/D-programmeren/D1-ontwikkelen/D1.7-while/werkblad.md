@@ -2,7 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo werkt een while-lus.** Een lus herhaalt een blok; elke keer dat het blok draait, heet een ronde. Een lus die telt, met een start, een voorwaarde en een stap, heet een tellus. De computer stelt de vraag van de voorwaarde vóór elke ronde, ook vóór de eerste. Na het blok springt hij terug naar de vraag.
+**Dit leer je.** Je laat de computer iets herhalen zolang dat nodig is, zonder het steeds over te typen.
+
+> **Zo werkt een while-lus.** Een lus herhaalt een blok. Elke keer dat het blok draait, heet een ronde. De computer stelt de vraag van de voorwaarde vóór elke ronde, ook vóór de eerste. Na het blok springt hij terug naar de vraag. Alleen daar kan de lus stoppen. Verandert het antwoord halverwege het blok, dan maakt de computer het blok eerst af. Een lus die telt, heet een tellus. Die heeft een start, een voorwaarde en een stap.
 
 ```python
 teller = 3              # start
@@ -66,11 +68,11 @@ print("klaar")
 
 **b.** Wat staat er op het scherm als het programma klaar is? Schrijf alle regels op.
 
-**c.** Hoe vaak is de vraag gesteld? En hoe vaak is het blok uitgevoerd?
+**c.** Schrijf op hoe vaak de vraag is gesteld en hoe vaak het blok is uitgevoerd.
 
 ## Opdracht 3: schrijf tellussen
 
-**a.** Wat komt er op het scherm? Voorspel het, typ het programma over en controleer.
+**a.** Schrijf eerst op wat er volgens jou op het scherm komt. Typ het programma daarna over en controleer.
 
 ```python
 teller = 5
@@ -80,7 +82,7 @@ while teller > 0:
 print("Start!")
 ```
 
-**b.** Laat het programma aftellen vanaf 100. Hoeveel regels moest je veranderen?
+**b.** Laat het programma aftellen vanaf 100. Schrijf op hoeveel regels je moest veranderen.
 
 **c.** Schrijf een programma dat optelt: 1, 2, 3, tot en met 20. Vul eerst in:
 
@@ -92,7 +94,7 @@ print("Start!")
 
 ## Opdracht 4: zoek de fout in de lus
 
-Voer deze programma's niet uit. Vul bij elk programma de drie regels in.
+Voer deze programma's niet uit. Beantwoord bij elk programma drie vragen: wat komt er op het scherm, wat is er mis en hoe herstel je het?
 
 **a.** De schrijver wil 1 tot en met 5 printen.
 
@@ -183,9 +185,11 @@ print("Welkom!")
 
 **a.** Je typt `open`, daarna `Sesam` en daarna `sesam`. Wat staat er op het scherm? Voorspel het en controleer het daarna op de computer.
 
-**b.** Waarom staat de regel met `input` er twee keer in?
+**b.** Waarom staat de regel met `input` er twee keer in? Leg uit in een of twee zinnen.
 
 **c.** Laat het programma tellen hoe vaak je een wachtwoord hebt ingetypt. Aan het eind print het bijvoorbeeld: `Welkom! Je had 3 pogingen nodig.`
+
+Test met `open`, `abc` en `sesam`: er moet 3 uitkomen. Klopt het niet? Kijk bij welk getal je begint te tellen.
 
 ## Opdracht 6: wanneer is je spaargeld verdubbeld? (vwo)
 
@@ -199,7 +203,7 @@ Je zet 1000 euro op een spaarrekening. Elk jaar komt er 3% rente bij. Dat reken 
 
 **d.** De bank verlaagt de rente naar 0%. Wat doet je programma dan? Leg het uit zonder het te proberen.
 
-**e.** Waarom kun je bij deze opdracht niet vooraf zeggen hoeveel rondes de lus maakt?
+**e.** Bij opdracht 3c zie je aan de code hoeveel rondes de lus maakt. Waarom zie je dat hier niet? Kun je het met machten toch uitrekenen?
 
 ## Opdracht 7: de rij van 3n + 1 (extra)
 
@@ -212,3 +216,24 @@ Voorbeeld met 6: 6, 3, 10, 5, 16, 8, 4, 2, 1. Dat zijn 8 stappen.
 **b.** Hoeveel stappen kost het getal 27?
 
 Niemand heeft ooit een getal gevonden waarbij deze lus niet stopt. Niemand heeft ook kunnen bewijzen dat zo'n getal niet bestaat.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk bij elke vraag eerst wat er nu in `saldo` zit.
+- **Opdracht 1, hint 2.** In ronde 1 is `50 < 100` waar. Tel dan 15 bij `saldo` op en 1 bij `weken`.
+- **Opdracht 2, hint 1.** Neem de laatste `n` uit de regel erboven. Is die groter dan 0?
+- **Opdracht 2, hint 2.** In vraag 2 is `n` 7. Dat is groter dan 0, dus print je 7 en reken je 7 - 3 uit.
+- **Opdracht 3, hint 1.** Kijk naar de drie onderdelen. Waar begin je, tot wanneer ga je door, wat verandert er?
+- **Opdracht 3, hint 2.** Bij c begin je met `teller = 1`. Moet 20 nog wel of niet meer door de lus?
+- **Opdracht 3, hint 3.** Bij d: de eerste regel is `getal = 7`. Hoeveel komt er elke ronde bij?
+- **Opdracht 4, hint 1.** Speel de computer voor twee of drie rondes. Wat verandert er?
+- **Opdracht 4, hint 2.** Kijk per programma naar drie dingen: de stap, de richting van de stap en de voorwaarde.
+- **Opdracht 5, hint 1.** Wat moet er in het vakje zitten voordat de vraag voor het eerst wordt gesteld?
+- **Opdracht 5, hint 2.** Is `Sesam` dezelfde tekst als `sesam`? Kijk naar de hoofdletter.
+- **Opdracht 5, hint 3.** Bij c: maak vóór de lus een vakje `pogingen`. Hoe vaak is er dan al gevraagd?
+- **Opdracht 6, hint 1.** Kijk naar opdracht 1. Welk vakje telt daar de rondes?
+- **Opdracht 6, hint 2.** Begin met `saldo = 1000` en `jaren = 0`. Zolang wat waar is, ga je door?
+- **Opdracht 7, hint 1.** In de lus staat een `if`. Welke vraag stel je over het getal?
+- **Opdracht 7, hint 2.** Begin met `while n != 1:`.

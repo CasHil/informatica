@@ -11,7 +11,7 @@ Wat zou `for i in range(5)` doen? De klas gokt en is verbaasd: het begint bij 0,
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.7 Herhalen met while |
-| **Volgende les** | D1.9 Practicum: lussen en keuzes in één spel |
+| **Volgende les** | D1.9 Practicum: een raadspel programmeren |
 | **Voorkennis** | de tellus met `while`: start, voorwaarde en stap, een spoortabel invullen, een lus die stopt als er iets gebeurt (D1.7); `x = x + 1` met "eerst rechts uitrekenen" (D1.2); `input()` en `int()` (D1.3); `%` (D1.4); `if`, `elif`, `else` (D1.5, D1.6) |
 
 ## Leerdoelen
@@ -45,7 +45,7 @@ De doelen komen pas op slide 6: de klas ziet eerst zelf dat `range` drie regels 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 13: 5 minuten, en vanaf klik 7 zegt de klas mee.
 
-> **Loopt de les uit?** Sla eerst het instellen op slide 12 over, daarna slide 15; die keuze komt terug bij de start van D1.9. Sla het totaal (slide 13 en 14) en het exit-ticket nooit over; laat bij tijdnood vraag 4 van het exit-ticket weg.
+> **Loopt de les uit?** Sla eerst het instellen op slide 12 over, daarna slide 15; die keuze komt terug bij de start van D1.9 (het raadspel). Sla het totaal (slide 13 en 14) en het exit-ticket nooit over; laat bij tijdnood vraag 4 van het exit-ticket weg.
 
 ## Voorkennis activeren
 
@@ -57,7 +57,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 13: 5 minuten, en
 Vraag daarna mondeling:
 
 - "Wijs aan: de start, de voorwaarde, de stap." Regel 1, 2 en 4.
-- Uit S.2: "Bij het vierkant stond `herhaal 4 keer:`. Hoe vaak werd het blok uitgevoerd?" Vier keer. Dat is straks `range(4)`.
+- Uit S.2 (de les met de robot): "Bij het vierkant stond `herhaal 4 keer:`. Hoe vaak werd het blok uitgevoerd?" Vier keer. Dat is straks `range(4)`.
 
 Dezelfde lus staat op slide 4 naast de `for`-lus. Wie hier 0 1 2 zegt, heeft straks ook de verklaring voor `range(3)`.
 
@@ -66,7 +66,7 @@ Dezelfde lus staat op slide 4 naast de `for`-lus. Wie hier 0 1 2 zegt, heeft str
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 tot 5 | Eén regel met `range` doet het werk van start, voorwaarde en stap | Namen, start of stap tussen de haakjes |
-| 1 | 7 | `range(n)` levert n getallen: 0 tot en met n - 1. De stop doet niet mee | Waarom computers bij 0 beginnen (D1.13) |
+| 1 | 7 | `range(n)` levert n getallen: 0 tot en met n - 1. De stop doet niet mee | Waarom computers bij 0 beginnen (D1.13, lijsten) |
 | 2 | 9 | Met twee getallen kies je de start | De stap |
 | 3 | 10 | Het derde getal is de stap | Een negatieve stap (vwo, opdracht 6) |
 | 4 | 13 | Een totaal staat vóór de lus op 0 en groeit elke ronde | `+=`, gemiddelde, grootste of kleinste |
@@ -92,11 +92,7 @@ Stap 1 tot en met 3 zijn hetzelfde plaatje met telkens één getal erbij. In dez
 
 Op slide 7 zegt de klas elk getal hardop vóór je klikt. Op slide 9 en 10 schrijft iedereen eerst de getallen op het wisbordje.
 
-| Slide | Wat je zegt bij de laatste klik |
-| --- | --- |
-| 7 | "Het volgende getal zou 5 zijn. Dat is de stop, het open rondje: die doet niet mee. Ik tel vijf stippen. Het getal tussen de haakjes is het aantal rondes." |
-| 9 | "Het volgende zou 7 zijn, weer de stop. Wil ik de 7 erbij, dan is de stop 8." Vraag op het wisbordje: "Hoe schrijf je 1 tot en met 10 met `range`?" (`range(1, 11)`). |
-| 10 | "1, 4, 7. Het volgende zou 10 zijn, de stop. Start, stop en stap: dezelfde drie onderdelen als bij de tellus, nu op één regel." |
+De zinnen per klik staan in de notities.
 
 **Slide 15, 2 minuten.** De regel: "Weet je vooraf hoe vaak? Dan for. Moet het doorgaan tot er iets gebeurt? Dan while." Daarna moment 5. Laat daarna drie keer kiezen met de hand (duim omhoog voor `for`, vuist voor `while`): de tafel van 7 printen (`for`), sparen tot je 100 euro hebt (`while`), tien sommen vragen (`for`).
 
@@ -107,19 +103,7 @@ Op slide 7 zegt de klas elk getal hardop vóór je klikt. Op slide 9 en 10 schri
 1. "Wat zat er in totaal?"
 2. "Wat komt erbij?"
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "Ik begin met 0. Deze regel staat boven de lus, dus hij draait één keer." |
-| 2 | 2 | "range(1, 5). Waar begin ik? Bij 1. i wordt 1." |
-| 3 | 3 | "Eerst rechts uitrekenen. Wat zat er in totaal? 0. Wat komt erbij? 1. Samen 1." |
-| 4 | 2 | "Terug naar boven. for geeft i het volgende getal: 2." |
-| 5 | 3 | "Wat zat er in totaal? 1. Wat komt erbij? 2. Samen 3." |
-| 6 | 2 | "Het volgende getal: 3." |
-| 7 | 3 | "Wat zat er in totaal? 3. Wat komt erbij? 3. Samen 6." |
-| 8 | 2 | "Het volgende getal: 4." |
-| 9 | 3 | "Wat zat er in totaal? 6. Wat komt erbij? 4. Samen 10." |
-| 10 | 2 | "Het volgende getal zou 5 zijn, de stop. De getallen zijn op, dus de lus is klaar. Ik hoef geen vraag te stellen zoals bij while." |
-| 11 | 4 | "In totaal zit 10. Klopt dat? 1 plus 2 plus 3 plus 4 is 10." |
+De zinnen staan op de slide.
 
 Vanaf klik 7 zegt de klas de twee zinnen mee. Haakt iemand af, ga dan terug naar klik 1 en laat een leerling het totaal van de vorige ronde noemen. Vraag na klik 11: "Waarom staat `totaal = 0` boven de lus en niet erin?" Dan begint het totaal elke ronde opnieuw. Zeg erbij dat `totaal = totaal + i` werkt zoals `x = x + 1` uit D1.2.
 
@@ -143,10 +127,10 @@ Wat een fout antwoord betekent:
 - Moment 2, A (3 keer): de stop weggelaten en bij 1 begonnen. C (5 keer): 0 tot en met 4 geteld. D: denkt dat er niets gebeurt als `i` niet in het blok staat.
 - Moment 3, A: de stop doet niet mee, dus dit levert 2, 4, 6. C: de stap vergeten. D: het tweede getal als stap gelezen.
 - Moment 4, A (10): denkt dat het totaal elke ronde opnieuw begint. B (20): twee rondes geteld. D (3): de rondes geteld.
-- Moment 5, A: "je telt pogingen, dus for". Tellen kan ook in een `while` (D1.7, opdracht 5c); het gaat erom of je vooraf weet hoe vaak.
+- Moment 5, A: "je telt pogingen, dus for". Tellen kan ook in een `while` (D1.7, het wachtwoord in opdracht 5c); het gaat erom of je vooraf weet hoe vaak.
 - Moment 6, `range(5, 45, 5)`: de laatste stap van de stop afgetrokken. `range(5, 50)`: de stap vergeten. `range(50, 5, 5)`: start en stop omgedraaid.
 
-**Slide 12.** De getallenlijn die je zelf bedient; hij staat op antwoord A van moment 3. Klik op "Alles" (2, 4, 6) en zet de stop op 10. Is er tijd, vraag dan: "Welke range levert 4, 8, 12, 16?" en stel het antwoord in, bijvoorbeeld `range(4, 17, 4)`. De lijn loopt tot 20.
+**Slide 12.** De getallenlijn die je zelf bedient; hij staat op antwoord A van moment 3. Klik op "Alles" (2, 4, 6) en zet de stop op 10. Is er tijd, vraag dan: "Vind twee verschillende ranges die 2, 4, 6, 8 opleveren." Bijvoorbeeld `range(2, 10, 2)` en `range(2, 9, 2)`.
 
 **Slide 16, 4 minuten: werkblad opdracht 1.** Drie tellussen herschrijven als `for`.
 
@@ -158,7 +142,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 9 minuten.** Begin pas als moment 4 en 6 goed gingen. Anders doe je 1c op het bord en maakt iedereen alleen opdracht 2a (havo) of 3a (vwo).
 
-De slide geeft de route: havo maakt opdracht 2, 3 en 4a, vwo opdracht 3, 4 en 6a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt 4e of opdracht 7. Opdracht 3, 4b tot en met 4e, 6 en 7 zijn op de computer.
+De slide geeft de route: havo maakt opdracht 2, 3 en 4a, vwo opdracht 3, 4 en 6a. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt 4e, opdracht 7 of 8. Opdracht 3, 4b tot en met 4e, 6, 7 en 8 zijn op de computer.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -169,17 +153,18 @@ De slide geeft de route: havo maakt opdracht 2, 3 en 4a, vwo opdracht 3, 4 en 6a
 | 5 | verdieping | Zes situaties: `for` of `while`? | huiswerk | huiswerk |
 | 6 | verdieping | Aftellen met een negatieve stap | extra | a in de les, b en c thuis |
 | 7 | verdieping | Een lus in een lus: een tabel van tafels | extra | huiswerk |
+| 8 | verdieping | Andere rijen maken met `range(5)` | extra | extra |
 
-Huiswerk: havo maakt 4b tot en met 4d en opdracht 5 (ongeveer 15 minuten), vwo opdracht 5, 6b, 6c en 7 (ongeveer 20 minuten).
+Huiswerk: havo maakt 4b tot en met 4d en opdracht 5 (ongeveer 15 minuten), vwo opdracht 5, 6b, 6c en 7 (ongeveer 20 minuten). Wie thuis geen Python heeft, schrijft de programma's op papier en loopt de eerste drie rondes na met een spoortabel.
 
-Wie moment 4 of 6 fout had, begint met jou aan 3a. Vraag "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4). Veel gezien:
+Ga na de eerste twee minuten naar wie moment 4 of 6 fout had; samen doen jullie 3a. Krijgt vwo 6a niet af, dan maken ze heel opdracht 6 thuis en is opdracht 7 vrijwillig. Vraag "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4). Veel gezien:
 
 - `range(1, 10)` voor 1 tot en met 10;
 - de dubbele punt vergeten;
 - `range(10)` voor de tafel, zodat hij bij 0 keer 7 begint;
 - `totaal = 0` in het blok.
 
-Opdracht 7 leg je niet klassikaal uit; een lus in een lus komt terug bij D1.17.
+Opdracht 7 leg je niet klassikaal uit; een lus in een lus komt terug bij D1.17 (lijst van dictionaries).
 
 ## Afsluiting (exit-ticket)
 
@@ -192,13 +177,13 @@ Opdracht 7 leg je niet klassikaal uit; een lus in een lus komt terug bij D1.17.
 
 Na de les: vraag 1 goed … %, 1 2 3 4 bij `range(4)` … %. Vraag 2 `range(1, 6)` … %, `range(1, 5)` of `range(5)` … %. Vraag 3 6 … %, 10 of 4 … %. Vraag 4 `for` … %. Heeft minder dan 80% vraag 4 goed, neem dan bij de start van D1.9 een minuut extra voor de regel. Heeft minder dan 80% vraag 1 goed, geef opdracht 2 dan als extra huiswerk aan vwo.
 
-**Slide 19, 1 minuut.** Vooruitblik: kiezen, herhalen tot er iets gebeurt en een vast aantal keer herhalen komen volgende les samen in één spel.
+**Slide 19, terwijl je de briefjes ophaalt.** Vooruitblik: kiezen, herhalen tot er iets gebeurt en een vast aantal keer herhalen komen volgende les samen in één spel.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** ranges lezen en schrijven op papier (opdracht 2) hoort bij de basis. Een negatieve stap en een lus in een lus zijn extra.
 - **Vwo:** slaat opdracht 2 over, maakt opdracht 4 in de les en werkt met een negatieve stap (opdracht 6). Opdracht 7 is een voorproefje van een lus in een lus.
-- **Sneller klaar:** 4e (het gemiddelde) of opdracht 7.
+- **Sneller klaar:** 4e (het gemiddelde), opdracht 7 of 8.
 - **Meer steun nodig:** laat bij elke range een getallenlijn tekenen, met een dichte stip voor de start en een open rondje voor de stop. Bij opdracht 3 staat het programma klaar op de range na.
 
 ## Misconcepties
@@ -218,6 +203,6 @@ Na de les: vraag 1 goed … %, 1 2 3 4 bij `range(4)` … %. Vraag 2 `range(1, 6
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4, 6 en 7.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Een computer met Python (bijvoorbeeld Thonny) per leerling, voor opdracht 3, 4, 6, 7 en 8.
 - Slide 12 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
