@@ -12,7 +12,7 @@ layout: cover
 Het werkt bij jou. Werkt het ook bij Dewi?
 
 <!--
-VOORAF. Les P.9. Vorige les: bouwronde 3 (P.8). Volgende les: testen met echte gebruikers (P.10).
+VOORAF. Les P.9. Vorige les: feedback verwerken (P.8). Volgende les: testen met echte gebruikers (P.10).
 Klaarleggen: werkblad P.9 (één per leerling), het plan en bouwlogboek van elke groep uit P.8, wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen.
 Elke groep heeft een computer met het product. Het voorbeeld is de voorraadhulp voor Dewi uit P.7 en P.8.
 Vooraf maak ik de koppeling van de groepen voor de README-test (om 0:40), dezelfde paren als in P.7.
