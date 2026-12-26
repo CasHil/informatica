@@ -38,16 +38,16 @@ Router 2 per tik, 6 plekken, elke afzender 1 per tik.
 
 **a.** (T2) Met 2 afzenders komen er 2 per tik binnen en gaan er 2 uit. De rij is steeds leeg (0) en er valt niets weg.
 
-**b.** (T2) Met 3 afzenders:
+**b.** (T2) Met 5 plekken en 3 afzenders:
 
 | tik | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
 | komt binnen | 3 | 3 | 3 | 3 | 3 | 3 |
-| valt weg | 0 | 0 | 0 | 0 | 1 | 1 |
-| blijft in de rij | 1 | 2 | 3 | 4 | 4 | 4 |
+| valt weg | 0 | 0 | 0 | 1 | 1 | 1 |
+| blijft in de rij | 1 | 2 | 3 | 3 | 3 | 3 |
 | wachttijd (tikken) | 1 | 1 | 2 | 2 | 2 | 2 |
 
-Voor het eerst valt er iets weg in tik 5: de rij heeft dan 4 van 6 en er komen 3 bij, plek voor 2.
+Voor het eerst valt er iets weg in tik 4: de rij heeft dan 3 van 5 en er komen 3 bij, plek voor 2.
 
 **c.** (T2) **Tik 3**. Na tik 1 is de rij 2, na tik 2 is die 4; in tik 3 is er plek voor 2 van de 4.
 
@@ -166,6 +166,6 @@ Sam en Noor komen nooit hoger dan een paar pakketjes. Yara houdt er 8.
 
 ## Exit-ticket
 
-1. (T1) Doel 1. De rij is na tik 1 gelijk aan **2** (4 binnen, 2 verstuurd). Het laatste pakketje heeft 3 pakketjes voor zich: 3 gedeeld door 2 is 1, dus **1 tik** wachttijd. Veelgemaakte antwoorden: rij 4 (de verstuurde pakketjes niet afgetrokken) en wachttijd 2 of 4 (pakketjes geteld in plaats van tikken).
+1. (T1) Doel 1. De rij is na tik 1 gelijk aan **4** (6 binnen, 2 verstuurd). Het laatste pakketje heeft 5 pakketjes voor zich: 5 gedeeld door 2 is 2, naar beneden afgerond, dus **2 tikken** wachttijd. Veelgemaakte antwoorden: rij 6 (de verstuurde pakketjes niet afgetrokken) en wachttijd 5 of 6 (pakketjes geteld in plaats van tikken).
 2. (T2) Doel 2. Het opnieuw sturen telt mee als extra aanbod. Er komt dan nog meer binnen dan de router kan doorgeven, dus de rij blijft vol en er valt nog meer weg. Alleen minder sturen lost het op. Veelgemaakte antwoorden: "het helpt wel, want alles komt dan aan" en "de rij is te klein".
 3. (T1) Doel 3. Bij succes **9** (één erbij). Bij verlies **4** (de helft). Veelgemaakte antwoorden: 8 of 10 bij succes, 7 of 6 bij verlies (eerst één afgehaald in plaats van gehalveerd).

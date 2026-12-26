@@ -50,7 +50,7 @@ Router: **2 per tik**, rij van **6 plekken**. Elke afzender stuurt elke tik **1*
 
 ..............................................................
 
-**b.** Er zijn 3 afzenders. Vul de tabel in.
+**b.** De rij heeft nu **5 plekken** en er zijn 3 afzenders. Vul de tabel in.
 
 | tik | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ Router: **2 per tik**, rij van **6 plekken**. Elke afzender stuurt elke tik **1*
 | blijft in de rij | | | | | | |
 | wachttijd (tikken) | | | | | | |
 
-**c.** Er zijn 4 afzenders. In welke tik valt er voor het eerst iets weg? ........
+**c.** De rij heeft weer **6 plekken**. Er zijn 4 afzenders. In welke tik valt er voor het eerst iets weg? ........
 
 **d.** Hoeveel pakketjes vallen er vanaf dan per tik weg? ........
 
@@ -76,6 +76,8 @@ Router: **2 per tik**, rij van **6 plekken**. Elke afzender stuurt elke tik **1*
 **a.** Een klasgenoot zegt: "Stuur verloren pakketjes gewoon opnieuw, dan komt alles alsnog aan." Leg in twee zinnen uit waarom dat bij een volle rij niet genoeg is.
 
 ..............................................................
+
+Wachtrij: de rij in de router. Vertraging: het wachten in die rij. Verlies: wat wegvalt omdat de rij vol is.
 
 **b.** Het is zaterdagavond en iedereen in huis kijkt een serie. Je videogesprek hapert. Beschrijf wat er in de router van het huis gebeurt. Gebruik de woorden wachtrij, vertraging en verlies.
 
@@ -149,7 +151,7 @@ def router(binnen_per_tik, snelheid, plekken):
 router([5, 5, 5, 2, 2, 2], 3, 5)
 ```
 
-**a.** Voorspel wat de laatste regel afdrukt.
+**a.** Voorspel de laatste regel die op het scherm komt.
 
 ..............................................................
 
@@ -219,10 +221,10 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Kijk bij a naar wat er in de volgende tik allemaal binnenkomt.
 - **Opdracht 3, hint 2.** Bij b: vertraging is wachten. Verlies is wegvallen. Wat gebeurt er eerst?
 - **Opdracht 4, hint 1.** Kijk eerst bij "verlies?". Daarna weet je welke regel je gebruikt.
-- **Opdracht 4, hint 2.** Ronde 4 komt na verlies. Neem de helft van 3 en van 9 en rond naar beneden af.
+- **Opdracht 4, hint 2.** Kijk voor ronde 4 wat er in ronde 3 gebeurde. Welke zin uit de regel hoort daarbij?
 - **Opdracht 5, hint 1.** Reken per regel eerst Sam en Noor uit, en daarna pas het verschil.
 - **Opdracht 5, hint 2.** Bij b: probeer het met twee getallen die je zelf kiest.
 - **Opdracht 6, hint 1.** Speel het programma na met de tabel van opdracht 1.
 - **Opdracht 6, hint 2.** Bij f: zoek elke regel met `noor`. Yara heeft zo'n regel ook nodig.
 - **Opdracht 7, hint 1.** Tel elke ronde alle drie bij elkaar op. Is het meer dan 12?
-- **Opdracht 7, hint 2.** Bij c: de router ziet van wie elk pakketje komt.
+- **Opdracht 7, hint 2.** Bij c: wat kan de router allemaal aan een pakketje zien?

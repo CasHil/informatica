@@ -109,7 +109,7 @@ Wat een fout antwoord betekent:
 - Moment 1a, verlies: haalt wachten en wegvallen door elkaar.
 - Moment 1b, ja: haalt capaciteit en plekken in de rij door elkaar.
 - Moment 1, A (0): denkt dat wie achter vier anderen staat niet wacht. B (1): telt een tik te weinig. D (4): telt pakketjes in plaats van tikken.
-- Moment 2, A of B: trekt het versturen af voordat de plekken geteld zijn. C: trekt de 2 af van de rij in plaats van van de plekken.
+- Moment 2, A of B: trekt het versturen af voordat de plekken geteld zijn. C: noemt het aantal vrije plekken (2), niet wat er wegvalt.
 - Moment 2b, ja: ziet een weggevallen pakketje als nog wachtend.
 - Moment 3, A: denkt dat opnieuw sturen het oplost. B of D: ziet de rij niet als het knelpunt.
 - Moment 4, B (6): blijft hetzelfde sturen. C (7): doet er één bij, zoals bij succes. D (12): haalt opnieuw sturen en halveren door elkaar.
@@ -125,7 +125,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 10 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders doe je eerst opdracht 1c klassikaal en kort je in tot 8 minuten. Opdracht 2 tot en met 5 kunnen op papier.
 
-De route staat op de slide: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 5. Wie opdracht 1 lastig vond, begint met 1c. De eerste twee minuten werkt iedereen alleen. Wie klaar is: havo doet opdracht 5, vwo 2e tot en met 2g. Achter op het werkblad staan hints: die lees je voordat je je buur of mij vraagt.
+De route staat op de slide: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 5. Wie opdracht 1 lastig vond, begint met 1c. De eerste twee minuten werkt iedereen alleen. Wie klaar is: havo doet opdracht 7, vwo 2e tot en met 2g. Achter op het werkblad staan hints: die lees je voordat je je buur of mij vraagt.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -133,7 +133,7 @@ De route staat op de slide: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 
 | 2 | verdieping | Hoeveel afzenders kan de router aan? | a tot en met d in de les (3 min), e tot en met g extra | a tot en met d in de les (3 min), e tot en met g huiswerk |
 | 3 | verdieping | Uitleggen: opnieuw sturen en drukte thuis | in de les (3 min) | overslaan |
 | 4 | vastzetting | De zaagtand voortzetten | in de les (4 min) | in de les (3 min) |
-| 5 | verdieping | Waarom Sam en Noor naar elkaar toe groeien | extra | a tot en met c in de les (4 min), d huiswerk |
+| 5 | verdieping | Waarom Sam en Noor naar elkaar toe groeien | niet | a tot en met c in de les (4 min), d huiswerk |
 | 6 | synthese | Python: de router en de afzenders | huiswerk (20 min) | huiswerk (20 min) |
 | 7 | synthese | Een afzender die niet afremt | extra | extra |
 
@@ -145,7 +145,7 @@ Wie bij de wisbordjes onder de 80% zat, maakt de eerste minuten met jou opdracht
 
 **Slide 17, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. In een lege rij komen 4 pakketjes. De router stuurt 2 per tik. Hoe lang is de rij na tik 1? Hoe lang wacht het laatste pakketje? (doel 1: rij 2, wachttijd 1 tik)
+1. In een lege rij van 6 plekken komen 6 pakketjes. De router stuurt 2 per tik. Hoe lang is de rij na tik 1? Hoe lang wacht het laatste pakketje? (doel 1: rij 4, wachttijd 2 tikken)
 2. Waarom lost opnieuw sturen een volle rij niet op? (doel 2: het telt mee als extra aanbod; er komt meer binnen dan eruit kan, dus de rij blijft vol)
 3. Noor stuurt 8 en alles past. Wat stuurt Noor de volgende ronde? En als er iets wegvalt? (doel 3: 9; 4)
 
