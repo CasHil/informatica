@@ -7,13 +7,13 @@ info: Informatica havo/vwo, thema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
 ---
 
-# Een netwerk van binnen
+# Hoe een neuraal netwerk werkt
 
-Neuronen, gewichten en lagen
+Kan één neuron elke puzzel oplossen?
 
 <!--
 Les I2.3. Vorige les: I2.2 Leren van voorbeelden, een lijn door punten. Volgende les: I2.4 Een AI-model trainen en testen.
-Klaarleggen: wisbordjes en stiften, werkblad I2.3 (één per leerling), exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad I2.3 (één per leerling, pas uitdelen bij slide 3), exit-tickets.
 -->
 
 ---
@@ -36,14 +36,14 @@ Mondelinge vraag uit een eerdere unit (D1.6): "Wat geeft `True and False`, en wa
 
 ---
 
-# Zoek knopstanden voor EN en voor OF
+# Opdracht 1: zoek knopstanden voor EN en OF
 
-De uitvoer is 1 als `w1 · x1 + w2 · x2 + b` groter is dan 0. EN: 1 als allebei 1 zijn. OF: 1 als minstens één 1 is.
+De uitvoer is 1 als `w1 · x1 + w2 · x2 + b` groter is dan 0. EN: allebei 1. OF: minstens één 1.
 
 <NeuronKnoppen doel="EN" />
 
 <!--
-ONTDEKKEN (0:04 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Een machine met drie knoppen: w1, w2 en b. De som is w1 · x1 + w2 · x2 + b. Is de som groter dan 0, dan geeft de machine 1, anders 0.
+ONTDEKKEN (0:04 tot 0:08). Ik deel nu het werkblad uit en laat het onder opdracht 1 omvouwen: verderop staat het antwoord op de XOR-puzzel. Bedien deze slide in het venster dat de klas ziet. Een machine met drie knoppen: w1, w2 en b. De som is w1 · x1 + w2 · x2 + b. Is de som groter dan 0, dan geeft de machine 1, anders 0.
 Opdracht aan de klas (werkblad opdracht 1a): "Welke stand van de knoppen geeft alleen 1 als x1 en x2 allebei 1 zijn?" In tweetallen, twee minuten, op het wisbordje: w1, w2, b. Ik voer in wat ze roepen en kijk naar de vinkjes. Kloppen alle vier de rijen, dan zegt de machine "Gelukt".
 Er zijn meer goede antwoorden: voor EN werken 10 standen met knoppen van −3 tot en met 3, bijvoorbeeld 1, 1, −1 en ook 2, 2, −3. Ik laat leerlingen verschillende standen noemen.
 Dan doel OF (knop "OF"): "Nu 1 als minstens één van de twee 1 is." Voorbeeld 1, 1, 0 (14 goede standen).
@@ -52,7 +52,7 @@ Ik zeg nog niets over gewichten, bias of neuronen. Het vinkje "Toon het vierkant
 
 ---
 
-# Lukt het ook voor XOR?
+# Opdracht 1c: lukt het ook voor XOR?
 
 XOR: 1 als precies één van de twee 1 is.
 
@@ -89,9 +89,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitrekenen: som en uitvoer van een neuron
-- Uitleggen: waarom XOR twee lagen nodig heeft
-- Berekenen: een netwerk, laag voor laag
+- De uitvoer van een neuron uitrekenen
+- Uitleggen waarom XOR twee lagen vraagt
+- Een netwerk laag voor laag doorrekenen
 
 </Stagger>
 
@@ -154,7 +154,7 @@ clicks: 1
 
 # Waarom lukt XOR niet met één neuron?
 
-<Keuze :opties="['Te weinig knopstanden', 'Een computer kan geen XOR', 'Eén lijn scheidt de enen niet af', 'De bias is te klein']" :goed="2" />
+<Keuze :opties="['Te weinig knopstanden', 'Een computer kan geen XOR', 'Eén lijn kan de enen niet apart zetten', 'De bias is te klein']" :goed="2" />
 
 <!--
 CONTROLE 2 (0:19 tot 0:20). Iedereen houdt het wisbordje tegelijk omhoog.
@@ -201,7 +201,7 @@ Heeft minder dan 80% het goed, dan laat ik slide 11 nog eens zien, klik 3, en wi
 clicks: 3
 ---
 
-# Samen: wat doet dit netwerk?
+# Samen: opdracht 3. Wat doet dit netwerk?
 
 <NetwerkSpoor soort="gelijk" :invoer="[0, 0]" />
 
@@ -219,7 +219,7 @@ clicks: 1
 
 # Wanneer geeft het netwerk 1?
 
-Uitvoer bij de vier invoeren: 1, 0, 0 en 1.
+Bij (0,0), (0,1), (1,0), (1,1) komt er 1, 0, 0, 1 uit.
 
 <Keuze :opties="['Als x1 en x2 gelijk zijn', 'Als alleen x1 aan is', 'Als minstens één aan is', 'Als beide uit zijn']" :goed="0" />
 
@@ -282,7 +282,7 @@ Heeft minder dan 80% het goed, dan laat ik de definitie van neuron nog eens zien
 clicks: 2
 ---
 
-# Hoeveel knopstanden hebben we straks?
+# Hoeveel knopstanden heeft ons netwerk?
 
 Elke knop kan een waarde van −3 tot en met 3 hebben.
 
@@ -301,22 +301,18 @@ CONTROLE 6 (wisbordje): "Hoort invoer x1 bij de knoppen van een neuron, ja of ne
 
 - Havo: opdracht 2, 4a tot en met 4c
 - Vwo: opdracht 2, dan 5
-- Alleen, de eerste twee minuten zonder hulp
+- Alleen, eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 6. Thuis havo: wat niet af is. Thuis vwo: opdracht 4.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 3 en 5 goed gingen. Anders doe ik eerst opdracht 2 voor één neuron klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 6).
 Wie bij een controle een fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel klaar is.
+Opdracht 6 (Python) is extra en heeft een computer nodig.
 -->
 
 ---

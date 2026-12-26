@@ -98,7 +98,9 @@ Dat is XOR: de kolom rechts geeft 1 als precies één van de twee 1 is.
 
 **c.** (T2) EN: **10**. OF: **14**. XOR: **0** (tabellen: OF `[[0,0,0],[0,1,1],[1,0,1],[1,1,1]]`, XOR `[[0,0,0],[0,1,1],[1,0,1],[1,1,0]]`).
 
-**d.** (I) Hij vindt er geen enkele. Dat ligt niet aan te weinig proberen. Eén neuron trekt één rechte lijn (waar de som 0 is), en geen rechte lijn scheidt de hoeken (0, 1) en (1, 0) van de hoeken (0, 0) en (1, 1).
+**d.** (I) Dat ligt niet aan te weinig proberen. Eén neuron trekt één rechte lijn (waar de som 0 is), en geen rechte lijn scheidt de hoeken (0, 1) en (1, 0) van de hoeken (0, 0) en (1, 1).
+
+**e.** (I) Ja, "gelijk": uitvoer 1, 0, 0, 1, de tabel `[[0,0,1],[0,1,0],[1,0,0],[1,1,1]]`. Het is XOR omgedraaid, met dezelfde schuine hoeken. Van de 16 mogelijke doelen lukken alleen deze twee niet. Dit is ook het netwerk van opdracht 3.
 
 ## Exit-ticket
 
