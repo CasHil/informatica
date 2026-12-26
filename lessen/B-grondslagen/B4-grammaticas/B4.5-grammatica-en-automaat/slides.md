@@ -129,6 +129,7 @@ Verbinding: de regels en de tekening zijn twee weergaven van dezelfde automaat.
 Hardop denken: "Klik 1: A → aB. Links van de pijl staat waar ik vandaan kom, rechts wat ik lees en waar ik heen ga. Een a lezen en dan B: een pijl van A naar B met a. Klik 2: A → ε. Er komt niets meer: het woord mag hier stoppen. Dus A is een eindtoestand. Klik 3: S is het startsymbool. Daar begint de afleiding, dus daar begint de automaat."
 Ik zeg erbij: alles wat de automaat leest, staat in de regels. Een regel die nog iets achter de nonterminal zet (zoals A → aBb) heeft geen pijl; dat komt in stap 2.
 Nog niet erbij: regels met twee hulpsymbolen, en de omzetting van een regel naar meerdere pijlen.
+Vraagt iemand naar S → b? Dat is een pijl met b naar een nieuwe eindtoestand waar niets meer uit vertrekt. Op het werkblad komt die vorm niet voor.
 -->
 
 ---
@@ -155,7 +156,7 @@ clicks: 4
 
 <Nesten :n="3" />
 
-<p v-click="4" class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">S staat in het midden: de stukken zitten in elkaar. Dat heet nesten.</p>
+<p v-click="4" class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">S staat in het midden: elke a komt samen met een b. Dat heet nesten.</p>
 
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:23). Eén nieuw idee: een regel waarbij de nonterminal in het midden staat. We leiden aaabbb af. Eerst vraag ik: "Wat denk je dat er bij een regel met S in het midden gebeurt?" Dan klik ik.
@@ -221,6 +222,7 @@ Klik 1: links. Een postcode heeft een vaste vorm: vier cijfers, twee letters. (U
 Klik 2: rechts. Haakjes: je moet onthouden hoe diep je zit, en dat kan elk getal zijn. Evenveel a's als b's: B3.5. Een som met haakjes: haakjes in haakjes, zo diep als je wilt. Dat vraagt een regel zoals S → aSb, of S → (S).
 Klik 3: een compiler (het programma dat jouw code omzet) knipt de tekst eerst in woorden, en dat kan met patronen (is dit een getal, een naam?). Daarna haalt hij met een grammatica de opbouw eruit (haakjes, blokken). De taalreferentie van Python is ook zo ingedeeld: eerst de woorden, zoals de regel voor een getal uit B4.3, dan de grammatica.
 De vakwoorden zeg ik één keer: wiskundigen noemen de talen links "regulier" en de talen rechts "contextvrij". Niet toetsen, wel herkennen als ze het ergens lezen.
+Twijfelgeval: "haakjes die kloppen, hoogstens drie diep". Patroon of grammatica? Een patroon, want er is een grens.
 -->
 
 ---
@@ -272,7 +274,7 @@ Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S �
 
 Klaar? Maak opdracht 6.<br>
 Thuis basis: 2c, 2d, 4, 5e t/m 5g.<br>
-Verdieping: 5a t/m 5d en 6.
+Verdieping: 2c, 2d, 4d, 5a t/m 5d en 6.
 
 </div>
 
@@ -283,6 +285,7 @@ ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik start alleen als controle 3 en 4 goed gin
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1e tot en met 1g. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Alles kan op papier; er is geen computer nodig.
 Huiswerk basis: opdracht 2c, 2d, 4 en 5e tot en met 5g. Huiswerk verdieping: opdracht 5a tot en met 5d en 6.
+Huiswerk verdieping: opdracht 2c, 2d, 4d, 6 en de rest van 5. Geef de antwoorden van het huiswerk mee.
 -->
 
 ---
@@ -310,5 +313,5 @@ layout: end
 Patroon, automaat en grammatica
 
 <!--
-AFSLUITING (0:49). Een reguliere taal heeft drie beschrijvingen die elkaar vertalen: een patroon, een automaat en een grammatica in pijlvorm. Een grammatica met nesten kan meer, maar is dan geen automaat meer. Dat is het eind van domein B3 en B4.
+AFSLUITING (0:49). Een reguliere taal heeft drie beschrijvingen die elkaar vertalen: een patroon, een automaat en een grammatica in pijlvorm. Een grammatica met nesten kan ook talen maken die geen enkele automaat aankan. Dat is het eind van domein B3 en B4.
 -->

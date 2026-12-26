@@ -68,7 +68,7 @@ Let op wat hier wel en niet uit volgt. "Nee" betekent: deze regel kun je niet re
 
 **b.** (T1) S ⇒ (S)S ⇒ ((S)S)S ⇒ (()S)S ⇒ (())S ⇒ (()). Er zijn ook andere volgordes; die zijn goed als elke stap één regel op één S toepast.
 
-**c.** (T2) `S → (S)S`: S staat in het midden en erachter. De automaat moet bij elke `(` onthouden dat er een `)` bij hoort, en dat zijn er onbegrensd veel.
+**c.** (T2) `S → (S)S`: S staat in het midden en erachter. De automaat moet bij elke `(` onthouden dat er een `)` bij hoort, en dat zijn er onbegrensd veel. Evenveel haakjes: elke keer dat je de regel gebruikt, komen er één `(` en één `)` tegelijk bij.
 
 **d.** (I) Voorbeeld van een goed antwoord: stel dat een eindige automaat met k toestanden alle goede haakjeswoorden accepteert. Neem de k + 1 voorvoegsels `(`<sup>0</sup> tot en met `(`<sup>k</sup>: er zijn k toestanden, dus twee ervan, `(`<sup>i</sup> en `(`<sup>j</sup> met i kleiner dan j, eindigen in dezelfde toestand. Plak `)`<sup>i</sup> erachter: `(`<sup>i</sup>`)`<sup>i</sup> klopt, `(`<sup>j</sup>`)`<sup>i</sup> niet. Dezelfde toestand en dezelfde staart geven hetzelfde antwoord: tegenspraak.
 

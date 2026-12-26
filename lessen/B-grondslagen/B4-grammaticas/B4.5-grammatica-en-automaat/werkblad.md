@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je ziet hoe regels en een tekening bij elkaar horen, en wanneer alleen regels genoeg zijn.
 
-> **Woorden.** Een **hoofdletter** is een nonterminal, een **kleine letter** is een terminal: die komt in het woord. **S** is het startsymbool. **ε** is het lege woord: met de regel `A → ε` mag A verdwijnen, en dan stopt het woord.
+> **Woorden.** Een **hoofdletter** is een nonterminal, een **kleine letter** is een terminal: die komt in het woord. **S** is het startsymbool. **ε** is het lege woord: met de regel `A → ε` verdwijnt A en komt er niets voor in de plaats. Staan er nog andere hoofdletters, dan ga je daarmee verder.
 
 > **Van regel naar automaat.** Een nonterminal is een toestand, en S is de begintoestand. De regel `A → aB` is een pijl van A naar B met a. De regel `A → ε` maakt van A een eindtoestand. Staat de nonterminal in het midden, zoals in `S → aSb`, dan zitten stukken in elkaar: dat heet **nesten**.
 
@@ -71,7 +71,7 @@ T → ε
 
 ## Opdracht 3: kan een regel een pijl worden? (basis)
 
-Een regel wordt alleen een pijl of een eindtoestand als de nonterminal helemaal achteraan staat. Omcirkel ja of nee en schrijf de reden op.
+Een regel wordt een pijl als rechts één terminal staat met daarachter één nonterminal, en verder niets. Staat rechts alleen ε, dan wordt het een eindtoestand. Omcirkel ja of nee en schrijf de reden op.
 
 | regel | pijl of eindtoestand? | reden |
 | --- | --- | --- |
@@ -102,7 +102,13 @@ S ⇒ ..................................................................
 
 ..................................................................................
 
+Hoe zorgt die regel ervoor dat er precies evenveel `(` als `)` komen?
+
+..................................................................................
+
 **d.** Leg in drie of vier zinnen uit waarom geen eindige automaat alle goede haakjeswoorden herkent. Gebruik het duivenhokargument uit de les over wat een automaat niet kan: zijn er meer woordbegins dan toestanden, dan eindigen er twee in dezelfde toestand.
+
+Kwijt hoe het ging? Pak het kader van werkblad B3.5 erbij. Vervang elke a door ( en elke b door ).
 
 ..................................................................................
 
@@ -147,7 +153,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 3.** Bij g begint het zo: `S ⇒ aT ⇒ abT`. Welke regel van T heeft een a?
 - **Opdracht 2, hint 1.** Hoeveel verschillende hoofdletters zie je? Zoveel cirkels teken je.
 - **Opdracht 2, hint 2.** `S → aS` is een pijl van S terug naar S. Welke regel zegt waar het woord mag stoppen?
-- **Opdracht 3, hint 1.** Staat de hoofdletter helemaal achteraan in de regel?
+- **Opdracht 3, hint 1.** Staat rechts precies één kleine letter met daarachter één hoofdletter? Of alleen ε?
 - **Opdracht 3, hint 2.** Bij `S → aSb`: wat komt er na de S nog?
 - **Opdracht 4, hint 1.** Vervang steeds eerst de linkse S.
 - **Opdracht 4, hint 2.** Bij b: de eerste S tussen de haakjes moet zelf weer `(S)S` worden.

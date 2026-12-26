@@ -64,6 +64,8 @@ Daarna, mondeling:
 - "Welke taal is dit? En welk patroon hoort erbij?" Nul of meer a's en dan een b: `a*b`.
 - "Welke taal kan een eindige automaat niet herkennen, en waarom?" Goed: evenveel a's als b's, want een automaat heeft een eindig geheugen en kan niet zonder grens tellen. Dat heb je op slide 8 nodig.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
@@ -134,18 +136,18 @@ Op de slide staat:
 - De eerste twee minuten werk je alleen.
 - Vast? Eerst je buur, dan ik.
 - Klaar? Maak opdracht 6.
-- Thuis basis: 2c, 2d, 4, 5e t/m 5g. Verdieping: 5a t/m 5d en 6.
+- Thuis basis: 2c, 2d, 4, 5e t/m 5g. Verdieping: 2c, 2d, 4d, 5a t/m 5d en 6.
 
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
 | 1 | Regels bij een automaat (begeleid) | in de les | in de les |
-| 2 | Automaat bij een grammatica | in de les, 4 min. (a en b); c en d thuis | in de les, 3 min. (a tot en met d) |
+| 2 | Automaat bij een grammatica | in de les, 4 min. (a en b); c en d thuis | in de les, 4 min. (a en b); c en d thuis |
 | 3 | Kan een regel een pijl worden? | in de les, 2 min. | overslaan |
-| 4 | Haakjes | thuis | in de les, 5 min. |
+| 4 | Haakjes | thuis | in de les, 4 min. (a tot en met c); d thuis |
 | 5 | Patroon of grammatica? | in de les, 4 min. (a tot en met d); rest thuis | in de les, 2 min. (e tot en met g); rest thuis |
 | 6 | Grammatica voor palindromen | extra | extra; thuis |
 
-Huiswerk, ongeveer 15 minuten: basis 2c, 2d, 4 en 5e tot en met 5g; verdieping 5a tot en met 5d en 6. Wie bij moment 3 of 4 onder de 80% zat, maakt eerst met jou opdracht 1e tot en met 1g. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
+Huiswerk, ongeveer 15 minuten: basis 2c, 2d, 4 en 5e tot en met 5g; verdieping 2c, 2d, 4d, 5a tot en met 5d en 6. Geef de antwoorden van het huiswerk mee. Wie bij moment 3 of 4 onder de 80% zat, maakt eerst met jou opdracht 1e tot en met 1g. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
