@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed
 layout: cover
 ---
 
-# Nieuws en democratie
+# Nieuws, filterbubbels en democratie
 
-Wat doet techniek met wat we weten?
+Wat doet je telefoon met wat jij weet?
 
 <!--
 Les Q1.3. Vorige les: Q1.2 (werk en automatisering). Volgende les: Q1.4 (voorspellen). Deze les belooft daar niets van.
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Wat is een filterbubbel volgens de les over sociale media?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een bewezen feit', 'Een claim waar onderzoekers het over oneens zijn', 'Een soort sociale app', 'Een fout in de feed']" :goed="1" />
 
@@ -42,6 +40,8 @@ Tweede vraag, mondeling, uit F3.3: "Wat is een belanghebbende?" Iemand die iets 
 - B. Op een nieuwssite
 - C. Op tv of radio
 - D. Van iemand verteld
+
+Schrijf je letter op je wisbordje.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Iedereen schrijft een letter op en houdt het bordje op mijn teken omhoog. Ik turf op het bord en laat de klas het zien. Dit zijn de cijfers van jullie klas, niet van het land.
@@ -71,6 +71,8 @@ In het model delen 8 van de 10 mensen het bericht door en 4 van de 10 de correct
 - C. Evenveel
 - D. Geen van beide
 
+Schrijf je letter op je wisbordje en bij opdracht 1a.
+
 <!--
 ONTDEKKEN (0:06 tot 0:07). Voorspellen vóór kijken. Werkblad opdracht 1a. Iedereen schrijft een letter op het wisbordje en houdt het bordje omhoog. Ik tel op het bord, ik zeg niets.
 De meeste leerlingen kiezen A, sommigen C. In het model is A goed, maar het verschil zit in hoeveel mensen en wanneer. Ik zeg dat nog niet.
@@ -88,7 +90,7 @@ clicks: 8
 ONTDEKKEN (0:07 tot 0:13). Bedien deze slide in het venster dat de klas ziet. Eén klik is één ronde. Werkblad opdracht 1b: de tabel invullen.
 Klik 0: één geel punt, het bericht. Klik 1 en 2: het bericht groeit (5 en 13 mensen). Klik 3: 25 mensen zien het bericht; nu komt de correctie (1 persoon). Klik 4: 32 en 5. Klik 5: 36 en 11. Het bericht heeft iedereen bereikt. Klik 6 en 7: de correctie groeit (17, 25). Klik 8: 36 en 28.
 Ik zeg waarop de klas let: welk getal het snelst groeit en wie beide berichten ziet. Na klik 8 verklaart een leerling waarom de correctie achterblijft, en een tweede leerling zegt dat in eigen woorden na.
-Vragen per klik: "Welk getal groeit snelst?" "Wie ziet nu beide? Wie zag het bericht eerst?" Een donker punt met gele rand zag eerst het bericht en daarna de correctie.
+Vragen per klik: "Welk getal groeit snelst?" "Wie ziet nu beide? Wie zag het bericht eerst?" Een donker punt met gele rand zag beide.
 In het model zagen de 28 mensen die beide berichten zagen, de correctie gemiddeld ongeveer drie rondes na het bericht.
 Ik zeg: dit is een speelgoedmodel. Het laat zien wat er kan gebeuren, niet wat in een echte groep gebeurt (kan en vinden uit F2.1). Of in het echt onjuist nieuws verder reist dan juist nieuws, is onderzocht: één bekende studie (2018) vond van wel, op Twitter in 2006–2017. Bron: Vosoughi, Roy en Aral, The spread of true and false news online, Science 359(6380), 2018.
 -->
@@ -112,9 +114,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: twee redenen voor de achterstand
-- Onderscheiden: de schakel en plus of min
-- Noemen: winnaar en verliezer van een maatregel
+- Uitleggen waarom een correctie achterloopt
+- Schakel en plus of min onderscheiden
+- Winnaar en verliezer van een maatregel noemen
 
 </Stagger>
 
@@ -152,16 +154,16 @@ Wat er niet bij komt: waarom mensen een bericht delen (psychologie), wat een bed
 clicks: 1
 ---
 
-# De correctie bleef achter. Welke reden zit in het model?
+# Stel: ze starten tegelijk. Wat is nog het nadeel?
 
-Schrijf de letter op je wisbordje.
+Denk aan het model met de 36 mensen.
 
-<Keuze :opties="['Ze begon later en minder mensen deelden haar', 'Niemand las haar', 'De correctie was langer', 'Het bericht was waar']" :goed="0" />
+<Keuze :opties="['Minder mensen sturen de correctie door', 'De correctie begint later', 'Niemand leest de correctie', 'De correctie is langer']" :goed="0" />
 
 <!--
 CONTROLE 1 (0:17 tot 0:18), doel 1. Alle bordjes gaan tegelijk omhoog.
-Goed: A. Dat zijn de twee verschillen die het model heeft.
-Wie B kiest, bedenkt zelf een reden: in het model las iedereen die het zag. Wie C kiest, kijkt naar de inhoud; het model zegt niets over lengte. Wie D kiest, begrijpt de vraag niet: het gaat om een nepbericht en een correctie.
+Goed: A. Het model heeft twee verschillen: later beginnen en minder doorgevers. Het eerste is hier weg.
+Wie B kiest, leest niet dat ze tegelijk starten. Wie C kiest, bedenkt zelf een reden: in het model las iedereen die het zag. Wie D kiest, kijkt naar de inhoud; het model zegt niets over lengte.
 Bij elk fout antwoord vraag ik: "Staat dat in het model?" en ik wijs slide 9 aan.
 Heeft minder dan 80% het goed, dan doe ik slide 6 klik 3 tot en met 5 nog eens, met de vraag "Wat verschilt tussen de twee?"
 -->
@@ -200,16 +202,14 @@ Wat er niet bij komt: de naam van de wet (die hoort bij stap 3), en wat een plat
 clicks: 1
 ---
 
-# Mensen delen een bericht met één tik. Welke schakel?
-
-Schrijf de letter op je wisbordje.
+# Een app meldt jou een nieuw bericht. Welke schakel?
 
 <Keuze :opties="['Maken', 'Controleren', 'Verspreiden', 'Geen van de drie']" :goed="2" />
 
 <!--
 CONTROLE 2 (0:20 tot 0:21), doel 2. Alle bordjes gaan tegelijk omhoog.
-Goed: C (verspreiden). Delen is het doorgeven van wat al gemaakt is.
-Wie A kiest, kijkt naar het begin: het bericht bestaat al. Wie B kiest, denkt dat delen een soort nakijken is: delen is juist het tegenovergestelde. Wie D kiest, ziet de schakels niet.
+Goed: C (verspreiden). De melding brengt iets wat al gemaakt is bij jou.
+Wie A kiest, kijkt naar het begin: het bericht bestaat al. Wie B kiest, denkt dat een melding een soort nakijken is. Wie D kiest, ziet de schakels niet.
 Bij een fout antwoord vraag ik: "Is het bericht al gemaakt? Is het al nagekeken?"
 Heeft minder dan 80% het goed, dan doe ik slide 11 opnieuw met een eigen voorbeeld bij elke schakel.
 -->
@@ -278,16 +278,14 @@ Wat er niet bij komt: een volledige juridische toets en wat de rechter ervan vin
 clicks: 1
 ---
 
-# Een platform verwijdert alles wat twijfelachtig is. Welk risico?
+# Een school blokkeert alle nieuwsapps. Welk risico?
 
-Schrijf de letter op je wisbordje.
-
-<Keuze :opties="['Meer nepberichten', 'Echte berichten verdwijnen ook', 'Mensen delen meer', 'Correcties gaan sneller']" :goed="1" />
+<Keuze :opties="['Meer nepberichten', 'Leerlingen missen ook echt nieuws', 'Mensen delen meer', 'Correcties gaan sneller']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:28 tot 0:29), doel 3. Alle bordjes gaan tegelijk omhoog.
 Goed: B. Een brede maatregel raakt ook wat niet fout is.
-Wie A kiest, draait het om: verwijderen vermindert juist nepberichten, maar kost iets anders. Wie C kiest, noemt een mogelijk neveneffect zonder verband met verwijderen. Wie D kiest, denkt dat verwijderen een correctie is.
+Wie A kiest, draait het om: blokkeren vermindert juist nepberichten, maar kost iets anders. Wie C kiest, noemt een gevolg zonder verband met blokkeren. Wie D kiest, denkt dat blokkeren een correctie is.
 Bij een fout antwoord vraag ik: "Wie verliest hier?" en ik wijs slide 14, rij 2 aan.
 Heeft minder dan 80% het goed, dan doe ik slide 14 opnieuw met één eigen voorbeeld: een leerling die terecht kritiek schrijft.
 -->
@@ -300,11 +298,11 @@ clicks: 1
 
 Welke schakel is dit? Maken, verspreiden of controleren. Schrijf M, V of C op je wisbordje.
 
-<div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)">
+<v-click>
 
 Het is C, controleren: het kost tijd, en het bericht was al verspreid.
 
-</div>
+</v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:34), doel 2 en 3. Werkblad opdracht 2: drie effecten. Ik doe 2a voor met de vier vragen van slide 13 (schakel, plus of min, wie wint, keten). Wij doen 2b in tweetallen (1,5 minuut). Jij doet controle 4: je schrijft de schakel (C) op je wisbordje, en daarna 2c, de maatregel.
@@ -317,21 +315,17 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2a klassikaal en kort ik het 
 # Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 3 en 4
-- Vwo: opdracht 4, 5a, 5b
+- Vwo: opdracht 4, 5a en 5b
 - De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Eerst een hint, je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Dan maak je opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? Maak opdracht 7. Thuis havo: 6. Thuis vwo: 5c en 6.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, doe dan eerst opdracht 2b klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7). Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4.
 Havo: opdracht 3 (5 minuten), opdracht 4 (4 minuten). Vwo: opdracht 4 (4 minuten), opdracht 5a en 5b (5 minuten). Opstarten en materiaal pakken kost 2 minuten. Reken niet meer in. Opdracht 5c en 6 zijn huiswerk.
 Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aanpak: "Hoe controleer je dat?" Bij vwo vraag ik: "Welke maatregel kost de vrijheid van wie?"
 -->
@@ -340,13 +334,15 @@ Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aa
 
 # Wat neem je mee uit deze les?
 
-1. Waarom loopt een correctie achter?
-2. Een effect, de schakel en plus of min
-3. Een maatregel, een winnaar en een verliezer
+Schrijf op je briefje, met je naam.
+
+1. Geef twee redenen waarom de correctie achterliep.
+2. Lezers melden fouten onder een bericht. Welke schakel, plus of min?
+3. Een gemeente-app toont alleen erkende kranten. Wie wint, wie verliest?
 
 <!--
-EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen: 1 Noem twee redenen waarom de correctie in het model achterliep. (doel 1) 2 Een app laat gebruikers met één knop een nepfoto maken van een gebouw dat brandt. Welke schakel, en plus of min? Leg uit. (doel 2) 3 Een gemeente laat alleen berichten van erkende kranten zien in haar nieuws-app. Noem een winnaar en een verliezer. (doel 3)
-Antwoorden: 1 later begonnen en minder doorgevers. 2 maken, min (iemand kan goedkoop misleiden); een plus kan ook met reden. 3 bijvoorbeeld winnaar: inwoners die betrouwbaar nieuws willen; verliezer: een nieuwe lokale nieuwssite of buurtblog die er niet bij mag, of inwoners die zo minder stemmen horen. Elk antwoord met een reden telt als goed.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen: 1 Noem twee redenen waarom de correctie in het model achterliep. (doel 1) 2 Lezers kunnen onder een bericht melden dat iets niet klopt. Welke schakel, en plus of min? Leg uit. (doel 2) 3 Een gemeente laat alleen berichten van erkende kranten zien in haar nieuws-app. Noem een winnaar en een verliezer. (doel 3)
+Antwoorden: 1 later begonnen en minder doorgevers. 2 controleren, plus (veel ogen vinden fouten); een min kan ook met reden. 3 bijvoorbeeld winnaar: inwoners die betrouwbaar nieuws willen; verliezer: een nieuwe lokale nieuwssite of buurtblog die er niet bij mag, of inwoners die zo minder stemmen horen. Elk antwoord met een reden telt als goed.
 Ik sorteer de briefjes na de les op vraag 3: komt er een groep die de maatregel niet kiest, maar wel merkt? Ik noteer per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan geef ik aan het begin van Q1.4 één extra voorbeeld van een groep die een maatregel niet koos maar er last van heeft.
 -->
 

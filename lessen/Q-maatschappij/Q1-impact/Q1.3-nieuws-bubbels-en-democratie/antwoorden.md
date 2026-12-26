@@ -71,8 +71,14 @@ Schrijft een leerling bij de eerste rij "verspreiden", dan ziet die het bereik; 
 
 (T2) Eigen nieuws. Controleer drie dingen: (1) een schakel bij het bericht dat de leerling zag (meestal verspreiden); (2) één plus en één min met reden; (3) wie het bericht maakte, verspreidde en controleerde, met "weet ik niet" waar de leerling het niet weet (dat is eerlijk). Vwo-vraag (I): een goed antwoord noemt wat de factcheck-site doet (bronnen vergelijken, ontkenning vragen, publiceren met bewijs) en wat de leerling niet kon vinden.
 
+## Opdracht 7 (extra)
+
+**a.** (I) Ja. Laat bijvoorbeeld maar 4 van de 10 het nepbericht doorsturen en 8 van de 10 de correctie. Het bericht blijft dan steken bij 20 mensen. De correctie bereikt na acht rondes alle 36. Alleen de correctie sneller maken is niet genoeg: het bericht bereikt iedereen al in ronde 5.
+
+**b.** (I) Ja, dicht bij persoon 9, waar de correctie begint. In het model zien drie mensen de correctie in dezelfde ronde als het bericht (in ronde 3, 4 en 5). Elk antwoord met ‘dicht bij het begin van de correctie, ver van het begin van het bericht’ is goed.
+
 ## Exit-ticket
 
 1. (R) Doel 1. Later begonnen en minder doorgevers (beide uit het model). Veelgemaakte fouten: "het bericht was leuker" of "de correctie was saai" (niet in het model), of maar één reden noemen.
-2. (T1) Doel 2. Maken, min (iemand maakt goedkoop een nepfoto); een plus kan ook, als de leerling die uitlegt (bijvoorbeeld grapfoto's). Veelgemaakte fout: de schakel verspreiden noemen, of "min" zonder reden.
+2. (T1) Doel 2. Controleren, plus (veel ogen vinden fouten); een min kan ook, als de leerling die uitlegt (bijvoorbeeld valse meldingen). Veelgemaakte fout: de schakel verspreiden noemen, of "plus" zonder reden.
 3. (T2) Doel 3. Nieuws-app met alleen erkende kranten: winnaar bijvoorbeeld inwoners die betrouwbaar nieuws willen, verliezer een nieuwe lokale nieuwssite of buurtblog; elke winnaar en verliezer met reden is goed. Let erop dat de verliezer een groep is die de maatregel niet koos. Veelgemaakte fout: "de gemeente" als verliezer zonder reden, of alleen winnaars noemen.

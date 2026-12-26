@@ -81,12 +81,7 @@ Zeg erbij: "Dit is een eenvoudig model. Het laat zien wat er kan gebeuren, niet 
 
 **Slide 13, 4 minuten.** Een nepopname van de stem van de burgemeester. Stel steeds dezelfde vier vragen. Vanaf klik 3 zegt de klas het antwoord.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de schakel. Iemand maakt de opname met een programma: dus maken." |
-| 2 | "Plus of min? Voor de maker is het goedkoop. Voor wie het hoort, misleidend. Voor de democratie een min: kiezers kunnen niet meer afgaan op wat ze horen." |
-| 3 | "Wie wint, wie verliest? Wie wil misleiden, wint. De kiezers verliezen, en de burgemeester ook, al heeft hij niets gedaan." |
-| 4 | "De keten: een stem is goedkoop te maken, dus er komen nepopnames, dus mensen geloven straks ook echte opnames niet meer. Dat laatste is voor een democratie misschien het ergste." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Dit is een voorbeeld. Of het in het echt zo gaat, kun je onderzoeken."
 
@@ -96,27 +91,27 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | De correctie bleef achter. Welke reden zit in het model? | A (ze begon later en minder mensen deelden haar) | 1 | Slide 6, klik 3 tot en met 5: "Wat verschilt tussen de twee?" |
+| 1 | 10 | Stel: ze starten tegelijk. Wat is nog het nadeel? | A (minder mensen sturen de correctie door) | 1 | Slide 6, klik 3 tot en met 5: "Wat verschilt tussen de twee?" |
 | 1b | 10 | Het nepbericht zelf. Is dat een correctie? (ja of nee) | Nee | 1 | Vraag: "Wat spreekt het tegen?" Een correctie spreekt een bericht tegen |
-| 2 | 12 | Mensen delen een bericht met één tik. Welke schakel? | C (verspreiden) | 2 | Slide 11 opnieuw, met een eigen voorbeeld bij elke schakel |
+| 2 | 12 | Een app meldt jou een nieuw bericht. Welke schakel? | C (verspreiden) | 2 | Slide 11 opnieuw, met een eigen voorbeeld bij elke schakel |
 | 2b | 12 | "Nieuws is tegenwoordig onbetrouwbaar." Is dat een schakel? (ja of nee) | Nee | 2 | Vraag: "Maken, verspreiden of controleren?" Een schakel is een stap in de reis |
-| 3 | 15 | Een platform verwijdert alles wat twijfelachtig is. Welk risico? | B (echte berichten verdwijnen ook) | 3 | Slide 14 opnieuw met een leerling die terecht kritiek schrijft |
+| 3 | 15 | Een school blokkeert alle nieuwsapps. Welk risico? | B (leerlingen missen ook echt nieuws) | 3 | Slide 14 opnieuw met een leerling die terecht kritiek schrijft |
 | 3b | 15 | "Een app maakt met één knop een nepfoto." Is dat een maatregel tegen nepnieuws? (ja of nee) | Nee | 3 | Zeg: een maatregel doet een school of platform tegen nepnieuws; dit is een effect van techniek |
 | 4 | 16 | Een factcheck komt pas na een dag. Welke schakel? | C (controleren) | 2 | Opdracht 2a klassikaal; maak het zelfstandig werken korter |
 
 Wat een fout antwoord betekent:
 
 - Moment 1b, ja: de leerling ziet elk bericht over hetzelfde onderwerp als een correctie. Moment 2b, ja: hij noemt een mening, geen stap. Moment 3b, ja: hij verwart een effect met een maatregel.
-- Moment 1, B: bedenkt een reden; in het model las iedereen wat hij zag. C: kijkt naar de inhoud; het model zegt niets over lengte. D: begrijpt de vraag niet. Vraag: "Staat dat in het model?"
-- Moment 2, A: kijkt naar het begin; het bericht bestaat al. B: denkt dat delen nakijken is. D: ziet de schakels niet.
-- Moment 3, A: draait het om; verwijderen vermindert juist nepberichten. C: een gevolg zonder verband. D: denkt dat verwijderen een correctie is. Vraag: "Wie verliest hier?"
+- Moment 1, B: leest niet dat ze tegelijk starten. C: bedenkt een reden; in het model las iedereen wat hij zag. D: het model zegt niets over lengte. Vraag: "Staat dat in het model?"
+- Moment 2, A: kijkt naar het begin; het bericht bestaat al. B: denkt dat een melding nakijken is. D: ziet de schakels niet.
+- Moment 3, A: draait het om; blokkeren vermindert juist nepberichten. C: een gevolg zonder verband. D: denkt dat blokkeren een correctie is. Vraag: "Wie verliest hier?"
 - Moment 4, M: ziet de factcheck als iets nieuws maken. V: kijkt naar het bericht in plaats van de factcheck. Vraag: "Wat doet de factcheck met het bericht?"
 
 **Slide 16, 5 minuten: werkblad opdracht 2.** Doe 2a voor met de vier vragen uit het kader (de nepfoto). Laat 2b in tweetallen maken (1,5 minuut). Doe dan controle 4, en laat daarna iedereen 2c maken.
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst opdracht 2b klassikaal. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Opdracht 6."
+**Slide 17, 11 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst opdracht 2b klassikaal. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 7."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -125,6 +120,7 @@ Wat een fout antwoord betekent:
 | 5a en b | Het model: voorspellen en aannames | extra | in de les | 5 minuten |
 | 5c | Misinformatie en desinformatie | extra | huiswerk | 4 minuten |
 | 6 | Je eigen nieuws | huiswerk | huiswerk | 10 minuten |
+| 7 (extra) | Kan de correctie winnen? | wie klaar is | wie klaar is | 8 minuten |
 
 Wie bij moment 3 of 4 twijfelde, begint met jou aan opdracht 4. Vraag bij het rondlopen: "Hoe controleer je dat?"
 
@@ -135,7 +131,7 @@ Wie bij moment 3 of 4 twijfelde, begint met jou aan opdracht 4. Vraag bij het ro
 **Slide 18, 4 minuten.** Drie vragen op een briefje, alleen, met naam:
 
 1. Noem twee redenen waarom de correctie in het model achterliep. (doel 1)
-2. Een app laat gebruikers met één knop een nepfoto maken van een gebouw dat brandt. Welke schakel, en plus of min? Leg uit. (doel 2)
+2. Lezers kunnen onder een bericht melden dat iets niet klopt. Welke schakel, en plus of min? Leg uit. (doel 2)
 3. Een gemeente laat in haar nieuwsapp alleen berichten van erkende kranten zien. Noem een winnaar en een verliezer. (doel 3)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (een verliezer die niet koos … %). Is vraag 3 bij minder dan 80% goed, begin Q1.4 dan met één voorbeeld van zo'n verliezer. Bij vraag 1 of 2: laat dan slide 6 of 11 nog één keer zien.
@@ -146,7 +142,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (een verli
 
 - **Havo:** een effect bij een schakel zetten, plus of min met een reden, en een maatregel afwegen met een winnaar en een verliezer (opdracht 3 en 4).
 - **Vwo:** opdracht 5: voorspellen wat een andere regel in het model doet, de aannames van het model benoemen, en misinformatie en desinformatie onderscheiden.
-- **Sneller klaar:** opdracht 6 alvast beginnen.
+- **Sneller klaar:** opdracht 7, kan de correctie winnen?
 - **Meer steun nodig:** opdracht 2a nog een keer samen, met de vier vragen uit het kader.
 
 ## Misconcepties
@@ -164,7 +160,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (een verli
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 5 en zeg: "Alleen opdracht 1." De hints staan achteraan. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Het model: 36 punten op een cirkel; elk punt kent de punten 3 en 8 stappen verderop, links en rechts. Het bericht begint bij punt 0, de correctie in ronde 3 bij punt 9. Punt u deelt het bericht door als (7u + 1) mod 10 < 8, en de correctie als (7u + 4) mod 10 < 4. De tellers (1, 5, 13, 25, 32, 36 en 0, 0, 0, 1, 5, 11, 17, 25, 28) zijn nagerekend.
 - **Bronnen** (alleen in de sprekersnotities; de les werkt ook zonder):
