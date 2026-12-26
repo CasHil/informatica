@@ -9,7 +9,7 @@ layout: cover
 
 # Welk paradigma past bij welk probleem?
 
-Kiezen en dat verantwoorden
+Is één manier van programmeren altijd de beste?
 
 <!--
 Les J2.1. Vorige les: J1.7 Eén programma in drie paradigma's. Volgende les: J2.2 Practicum, een programma in een nieuw paradigma.
@@ -20,7 +20,7 @@ Klaarleggen: wisbordjes en stiften, werkblad J2.1 (één per leerling), exit-tic
 clicks: 1
 ---
 
-# Vorige les gaven drie programma's 18. Wat verschilde?
+# Drie programma's kwamen op 18 uit. Wat verschilde?
 
 <Keuze :opties="['De uitkomst', 'Wat verandert en waar de regel staat', 'De programmeertaal', 'Hoe snel ze waren']" :goed="1" />
 
@@ -60,7 +60,7 @@ clicks: 6
 
 <!--
 ONTDEKKEN (0:03 tot 0:12). Eerst kiezen, dan kijken. Klik 0: de zes problemen liggen op de stapel.
-Stap 1 (0:03 tot 0:06). In tweetallen, werkblad opdracht 1: per probleem één letter (I, F of O) en vijf woorden waarom. De tweetallen overleggen niet met andere tweetallen.
+Stap 1 (0:03 tot 0:06). Ik deel nu het werkblad uit. In tweetallen, werkblad opdracht 1: per probleem één letter (I, F of O) en vijf woorden waarom. De tweetallen overleggen niet met andere tweetallen.
 Stap 2 (0:06 tot 0:11). Per klik legt de kaart zich in zijn kolom. Vóór elke klik vraag ik: "Wie zei imperatief? Functioneel? Objectgeoriënteerd?" Handen. Dan klik ik en lees ik de reden.
 Bij kaart 4 en 5 verschillen de meningen: dat is goed. Ik vraag: "Wat zou jij nodig hebben om hierover te beslissen?"
 De klas voorspelt de kolom en let op de kolom waar de kaart in valt en op de reden eronder. Bij een twijfelgeval verklaart een leerling, gekozen met een naamstokje, waarom de kaart daar ligt.
@@ -72,7 +72,7 @@ layout: statement
 build: words
 ---
 
-# Je kiest op grond van het <Marker>probleem</Marker>
+# Het <Marker>probleem</Marker> bepaalt wat je kiest
 
 <!--
 ONTDEKKEN (0:12). De ontdekking in één zin, net door de klas gevonden: je keek naar het probleem, niet naar je favoriete paradigma.
@@ -87,9 +87,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Kiezen: noem de vraag die ja was
-- Onderbouwen: twee criteria en een nadeel
-- Aanwijzen: zeg wat het zwakke argument mist
+- Een paradigma kiezen bij een probleem
+- Je keuze uitleggen, ook het nadeel
+- Een zwak argument herkennen
 
 </Stagger>
 
@@ -108,9 +108,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Blijven er dingen bestaan die veranderen?
-- Gaan gegevens door een reeks bewerkingen?
-- Is het een vaste volgorde van stappen?
+- Blijvende dingen die veranderen? Objectgeoriënteerd
+- Gegevens door een reeks bewerkingen? Functioneel
+- Vaste volgorde van stappen? Imperatief
 
 </Stagger>
 
@@ -187,8 +187,8 @@ clicks: 3
 <Stagger :at="1">
 
 - Begrijpelijk: leest een ander het snel?
-- Wijzigbaar: hoe groot is een nieuwe eis?
-- Testbaar: test je een deel los?
+- Wijzigbaar: hoeveel moet je aanpassen?
+- Testbaar: kun je een deel apart testen?
 
 </Stagger>
 
@@ -202,7 +202,7 @@ Het zijn drie van meer criteria; snelheid en geheugen komen in G1 en K aan bod. 
 clicks: 1
 ---
 
-# Een nieuwe eis is één klasse erbij. Welk criterium?
+# Een nieuwe eis kost één klasse extra. Welk criterium?
 
 <Keuze :opties="['Wijzigbaar', 'Begrijpelijk', 'Testbaar', 'Snel']" :goed="0" />
 
@@ -219,7 +219,7 @@ Heeft minder dan 80% het goed, dan zet ik nog drie zinnen op het bord en zegt de
 clicks: 3
 ---
 
-# Drie zwakke argumenten
+# Drie zwakke argumenten: wat ontbreekt?
 
 <Stagger :at="1">
 
@@ -254,9 +254,9 @@ Heeft minder dan 80% het goed, dan doe ik slide 12 nog eens met één voorbeeld 
 
 ---
 
-# Jij doet: kies en onderbouw
+# Samen: kies en leg uit
 
-Werkblad opdracht 2. Een app rekent elk uur de temperaturen van 100 sensoren om en middelt ze per dag.
+Werkblad opdracht 2. Een app rekent elk uur de temperaturen van 100 sensoren om naar Celsius en middelt ze per dag.
 
 1. Welk paradigma, en waarom?
 2. Welke twee criteria helpen?
@@ -271,27 +271,23 @@ Ook goed als iemand imperatief kiest met een goede reden, bijvoorbeeld begrijpel
 
 ---
 
-# Zelfstandig werken: kies je route
+# Nu jij: kies je route
 
-- Havo: 3a en 3b
-- Vwo: 3a en 4
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: 3a en 3b. Thuis: 3b
+- Vwo: 3a en 4. Thuis: 3b, 4c
+- Eerst twee minuten alleen en zonder hulp
+- Vast? Hint, dan buur, dan docent
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 5.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG (0:36 tot 0:46). Begin pas als controle 3 en 4 goed gingen. Gaan die niet goed, dan doe ik eerst opdracht 2 klassikaal en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 3a. Tijdens het rondlopen vraag ik "Hoe controleer je dat je keuze bij het probleem past?"
 Havo: opdracht 3a en 3b, twee problemen, elk een keuzekaart, 5 minuten per probleem. Vwo: opdracht 3a (5 minuten) en opdracht 4 (5 minuten, de afweging bij een probleem waar de drie vragen twee keer ja zeggen). Alles op papier: geen computer nodig.
-Huiswerk: havo ongeveer 10 minuten (3b afmaken, of opdracht 5). Vwo ongeveer 15 minuten (3b en 4 afmaken, of opdracht 5).
+Huiswerk: havo ongeveer 10 minuten (3b afmaken, of opdracht 5). Vwo ongeveer 15 minuten (3b en 4c, of opdracht 5).
 Ik loop eerst langs wie bij een controle twijfelde.
 -->
 
@@ -301,7 +297,7 @@ Ik loop eerst langs wie bij een controle twijfelde.
 
 1. Een app volgt zestig bankrekeningen. Welk paradigma? Eén reden.
 2. Noem twee criteria en één nadeel van je keuze.
-3. "Het is sneller." Wat zeg je?
+3. Iemand zegt: "Het is sneller." Wat antwoord je?
 
 <!--
 AFSLUITING (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam en leveren het in bij de deur. 4 minuten.
