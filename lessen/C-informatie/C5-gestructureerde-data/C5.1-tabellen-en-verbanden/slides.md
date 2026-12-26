@@ -60,7 +60,6 @@ Loop de vier punten langs: eerst lezen (vandaag), dan vragen stellen (C5.2 en C5
 
 ---
 layout: statement
-build: lines
 ---
 
 # Sam verhuist naar Bunnik
@@ -319,7 +318,7 @@ Heeft minder dan 80% het goed, doe dan eerst nog één cijfer samen (cijfer 6) v
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 3, 4a tot en met 4c
-- Vwo: opdracht 3, 4a tot en met 4c, 5a, 5b
+- Vwo: 3b, 3c, 4a tot en met 4c, 5a, 5b
 - Eerst twee minuten zonder hulp
 - Vast? Hint, dan buur, dan docent
 
@@ -331,7 +330,7 @@ Thuis havo: 4d. Thuis vwo: 5c. Klaar? Opdracht 6.
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 en 5 goed gingen; ging dat niet goed, doe dan eerst cijfer 6 en 13 klassikaal.
 De instructie zeg ik hardop, in deze volgorde: wat (opdrachten per route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee en loop rond; wat niet af is, is huiswerk) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 4 of 5 onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat de nummers kloppen?"
-Havo: opdracht 3 (5 minuten) en opdracht 4a tot en met 4c (7 minuten, ontwerp op papier). Vwo: opdracht 3, 4a tot en met 4c en 5a, 5b (7 minuten).
+Havo: opdracht 3 (5 minuten) en opdracht 4a tot en met 4c (7 minuten, ontwerp op papier). Vwo: 3b, 3c, 4a tot en met 4c en 5a, 5b.
 Opdracht 4d (havo) en 5c (vwo) zijn huiswerk. Opdracht 6 is extra en heeft een computer nodig.
 -->
 
@@ -342,9 +341,10 @@ Opdracht 4d (havo) en 5c (vwo) zijn huiswerk. Opdracht 6 is extra en heeft een c
 1. Wat is de primaire sleutel van vakken?
 2. Sam verhuist. Welke tabel pas je aan, en hoeveel rijen?
 3. Een cijfer heeft leerling_id 4 en vak_id 3. Wie en welk vak?
+4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Plus: "Wat snap je nog niet helemaal?"
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 Antwoorden: 1. vak_id (doel 1). 2. leerlingen, één rij; in de platte lijst waren het er 4 (doel 2). 3. Yara en Informatica (doel 3).
 Na de les sorteer ik de briefjes op vraag 3 en noteer ik het percentage goed per vraag. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van C5.2 de klas eerst nog een cijfer opzoeken met de drie stappen.
 -->

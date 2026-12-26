@@ -58,6 +58,8 @@ Veelgemaakte fouten: de titel of naam als primaire sleutel kiezen (kan dubbel vo
 
 **c.** (I) In leden moet de sleutel elk lid precies één keer aanwijzen. In uitleningen is lid_id geen sleutel maar een verwijzing: één lid mag meerdere boeken lenen, dus dezelfde waarde komt vaker voor. De primaire sleutel van uitleningen is uitlening_id.
 
+**d.** (I) In uitleningen staat alleen een boek_id. Je weet niet welk van de drie exemplaren is uitgeleend. Oplossing: een tabel `exemplaren` met exemplaar_id en boek_id. Een uitlening wijst dan naar een exemplaar_id in plaats van een boek_id.
+
 ## Opdracht 6 (extra)
 
 **a.** (T1) Uitvoer:

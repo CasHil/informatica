@@ -104,7 +104,7 @@ Bij de opdrachten hierna gebruik je deze drie tabellen.
 
 In de tabel cijfers staat geen naam en geen vak, alleen nummers. Zoek de naam en het vak erbij in de drie tabellen.
 
-> **Zo zoek je een verwijzing op.** Pak het nummer. Zoek het op in de eerste kolom van de andere tabel. Lees die rij.
+> **Zo zoek je een verwijzing op.** Pak het nummer. Zoek het op in de kolom met de primaire sleutel van de andere tabel. Hier is dat de eerste kolom. Lees die rij.
 
 | cijfer_id | leerling_id | wie? | vak_id | welk vak? | cijfer |
 | --- | --- | --- | --- | --- | --- |
@@ -132,7 +132,7 @@ In de tabel cijfers staat geen naam en geen vak, alleen nummers. Zoek de naam en
 
 Een bibliotheek wil bewaren: van elk boek de titel en de schrijver, van elk lid de naam en de woonplaats, en wie welk boek op welke datum heeft geleend.
 
-> **Zo werkt het.** Elke soort ding krijgt een eigen tabel, zoals leerlingen, vakken en cijfers hierboven. Een uitlening is ook een soort ding.
+> **Zo werkt het.** Elke soort ding krijgt een eigen tabel, zoals leerlingen, vakken en cijfers hierboven. Een uitlening is ook een soort ding. Begin bijvoorbeeld met boeken: boek_id, titel, schrijver.
 
 **a.** Welke tabellen maak je? Geef elke tabel een naam en schrijf de kolommen op.
 
@@ -171,6 +171,10 @@ jouw ontwerp: ..............  grote lijst: ..............
 ..................................................................
 
 **c.** In de tabel leden komt elk lid_id maar één keer voor. In de tabel uitleningen komt hetzelfde lid_id vaker voor. Leg uit waarom dat allebei klopt.
+
+..................................................................
+
+**d.** (extra) De bibliotheek koopt drie exemplaren van hetzelfde boek. Wat past er niet meer in jouw ontwerp? Hoe los je het op?
 
 ..................................................................
 

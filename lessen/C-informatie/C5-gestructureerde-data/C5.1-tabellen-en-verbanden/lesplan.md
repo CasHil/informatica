@@ -68,7 +68,7 @@ Vraag daarna, mondeling: "Je zet in een dictionary twee keer dezelfde sleutel. W
 | 2 | 11 | De primaire sleutel maakt elke rij anders | Samengestelde sleutels |
 | 3 | 13 | Een verwijzing wijst naar een rij in een andere tabel | Opzoeken met één opdracht (JOIN) |
 
-**Slides 4 tot 7, 9 minuten.** Zeg tot slide 9 niets over "tabel", "sleutel" of "verwijzing".
+**Slides 4 tot 7, 9 minuten.** Zeg tot slide 9 niets over "primaire sleutel" of "verwijzing". Het woord tabel mag.
 
 1. Slide 4: deel het werkblad uit. Werkblad opdracht 1a in tweetallen: "Sam verhuist naar Bunnik. Bij welke regels pas je de woonplaats aan?"
 2. Slide 5: klik 1 toont de vier regels van Sam, klik 2 de tien regels van docent Smit. Samen 14. Vraag: "Wat gebeurt er als je er één vergeet?" Laat een leerling zeggen dat de lijst zichzelf dan tegenspreekt.
@@ -127,9 +127,9 @@ Huiswerk, ongeveer 10 minuten, zonder computer: havo 4d, vwo 5c. Ook wat in de l
 | --- | --- | --- | --- |
 | 1 | Eén grote lijst aanpassen | samen (slide 4 en 5) | samen (slide 4 en 5) |
 | 2 | Een cijfer opzoeken | samen | samen |
-| 3 | Zelf opzoeken | in de les | in de les |
+| 3 | Zelf opzoeken | in de les | b en c in de les, a vervalt |
 | 4 | Een bibliotheek ontwerpen | a tot en met c in de les, d huiswerk | a tot en met c in de les |
-| 5 | Wat gaat er mis? | overslaan | a en b in de les, c huiswerk |
+| 5 | Wat gaat er mis? | overslaan | a en b in de les, c huiswerk, d extra |
 | 6 | Opzoeken met Python | extra | extra |
 
 Wie bij moment 4 of 5 fout zat, begint met jou aan 3a. Loop daarna eerst langs wie twijfelde. Vraag "Hoe controleer je dat de nummers kloppen?" of "Wat is je volgende stap?".
