@@ -7,13 +7,13 @@ info: Informatica havo/vwo, keuzethema I Cognitive computing, subdomein I1 Intel
 layout: cover
 ---
 
-# Wat is intelligent?
+# Wanneer noem je een computer intelligent?
 
-Cognitive computing, les 1
+Mens of programma: merk jij het verschil?
 
 <!--
 Les I1.1. Eerste les van keuzethema I. Volgende les: I1.2 Wat AI doet: waarnemen, leren, redeneren, handelen.
-Klaarleggen: wisbordjes en stiften, werkblad I1.1 (één per leerling), exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad I1.1 (één per leerling, pas uitdelen bij slide 16), exit-tickets.
 -->
 
 ---
@@ -68,7 +68,7 @@ clicks: 2
 ONTDEKKEN (0:04 tot 0:08). Ik typ dezelfde zinnen naar twee onbekenden, P en Q. Bij elke klik komt er één zin.
 Na klik 2: iedereen schrijft P, Q of "weet ik niet" op het wisbordje en houdt het tegelijk omhoog. Dat is de eerste stemming.
 Verwacht een verdeelde klas. Ik vraag een leerling die P koos: "Waarom?" en een leerling die Q koos: "Waarom?"
-Vóór de stemming voorspelt de klas wie het programma is en let op wat P zegt bij iets onverwachts. Ik zeg nog niet wie het programma is. Ik vraag: "Hoe kunnen we het zeker weten?" Ik wil horen: stel een vraag die het niet verwacht.
+Ik zeg nog niet wie het programma is. Ik vraag: "Hoe kunnen we het zeker weten?" Ik wil horen: stel een vraag die het niet verwacht.
 -->
 
 ---
@@ -102,7 +102,7 @@ def antwoord(zin):
 ```
 
 <!--
-ONTDEKKEN (0:11 tot 0:14). Het zijn vier regels met een vaste vorm, en geen enkele regel begrijpt iets. Per klik één stuk: welk antwoord uit het gesprek komt hieruit? Ik loop de code na met "Ik ben moe" en noem de waarden hardop: zin is "ik ben moe", zin[7:] is "moe". Haken leerlingen af, dan laat ik hen zelf een zin door de regels volgen.
+ONTDEKKEN (0:11 tot 0:14). P heeft vier vaste regels: drie keer een if en één vaste reactie. Geen enkele regel begrijpt iets. Per klik één stuk: welk antwoord uit het gesprek komt hieruit? Ik loop de code na met "Ik ben moe" en noem de waarden hardop: zin is "ik ben moe", zin[7:] is "moe". Haken leerlingen af, dan laat ik hen zelf een zin door de regels volgen.
 "Ik ben moe" komt in regel 3 en 4 terecht, "Ik heb slecht geslapen" in regel 5 en 6. "Wat is groter?" valt door naar regel 9.
 Voor wie vraagt: `startswith` is waar als de zin zo begint, `strip` haalt tekens van begin en eind weg, `zin[7:]` is de zin vanaf teken 7, dus zonder "ik ben ". Dit is een eenvoudige versie van ELIZA, een gespreksprogramma uit 1966 dat veel mensen voor de gek hield.
 Ik vraag: "Hoeveel regels moet ik erbij schrijven om elke vraag te beantwoorden?" De klas voelt: te veel.
@@ -128,9 +128,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beoordelen: intelligent of niet, met reden
-- Aanwijzen: vaste regels of AI
-- Omschrijven: cognitive computing in één zin
+- Zeggen of gedrag intelligent is, en waarom
+- Vaste regels en AI uit elkaar houden
+- Cognitive computing in één zin uitleggen
 
 </Stagger>
 
@@ -150,9 +150,9 @@ clicks: 4
 
 <!--
 UITLEG stap 1 (0:15 tot 0:18). Eén nieuw idee: de test voor intelligent gedrag. Wat doet het systeem in een situatie die niemand specifiek heeft uitgeschreven?
-Voor elke klik zegt de klas wat ze verwacht. Dan klik ik. Ik zeg waarop de klas let: is de situatie echt nieuw? Een leerling legt uit waarom het schaakprogramma wel en de rekenmachine niet met iets nieuws omgaat.
+Vóór elke klik zegt de klas wat ze verwacht. Dan klik ik. Ik zeg waarop de klas let: is de situatie echt nieuw? Een leerling legt uit waarom het schaakprogramma wel en de rekenmachine niet met iets nieuws omgaat.
 Bij de rekenmachine, deur en thermostaat is er niets nieuws: één regel dekt alle gevallen. Bij het schaakprogramma is de stand echt nieuw, en toch kiest het een goede zet.
-Ik zeg erbij: het schaakprogramma zoekt vooruit met een slimme regel die een mens schreef. Intelligent gedrag betekent dus niet automatisch dat het systeem leert. Hoe het werkt is een andere vraag. Daarover gaat stap 2.
+Ik zeg erbij: het schaakprogramma zoekt vooruit met een slimme regel die een mens schreef. Intelligent gedrag betekent dus niet automatisch dat het systeem leert. Hoe het werkt is een andere vraag.
 Nieuw voorbeeld voor de klas: "Een kassa scant een nieuwe streepjescode. Is de situatie nieuw?" (Nee, één regel zoekt de prijs op in een lijst.)
 -->
 
@@ -175,7 +175,7 @@ clicks: 1
 class: cols-2-slide
 ---
 
-# Een programma doet alleen wat de schrijver voorzag
+# Vaste regels doen alleen wat de schrijver voorzag
 
 <div class="cols-2">
 <div>
@@ -262,7 +262,7 @@ Er is geen vooraf geschreven regel voor elk geval. Het systeem redt zich ook als
 UITLEG stap 3 (0:28 tot 0:30). Eén nieuw idee: cognitive computing is de naam van dit thema. Het gaat om AI-systemen die waarnemen, leren van data en redeneren en anders werken dan programma's met vaste regels.
 Waarnemen, leren en redeneren werk ik hier nog niet uit: dat is de volgende les. Ik zeg dat: "Volgende week ontleden we die drie."
 Een voorbeeld dat de klas kent: een systeem dat röntgenfoto's bekijkt en de arts een lijst met kansen geeft.
-CONTROLE 3 (wisbordje), nieuw voorbeeld: "Een app zet gesproken zinnen om in tekst. Hij leerde van duizenden opnames en leidt uit de rest van de zin af of je 'mij' of 'mei' zegt. Is dat cognitive computing, ja of nee?" (Antwoord: ja, het neemt geluid waar, leert van opnames en redeneert welk woord het beste past. Wie nee schrijft, denkt alleen aan robots of medische foto's.)
+CONTROLE 3 (wisbordje). Ik lees dit nieuwe voorbeeld voor: "Een app zet gesproken zinnen om in tekst. Hij leerde van duizenden opnames en leidt uit de rest van de zin af of je 'mij' of 'mei' zegt. Is dat cognitive computing, ja of nee?" (Antwoord: ja, het neemt geluid waar, leert van opnames en redeneert welk woord het beste past. Wie nee schrijft, denkt alleen aan robots of medische foto's.)
 Het examenprogramma definieert cognitive computing niet: I1 vraagt naar de processen voor intelligent gedrag en I2 naar de kenmerken en het verschil met traditionele digitale artefacten. In de praktijk lopen "cognitive computing" en "AI" door elkaar; dat zeg ik er eerlijk bij. Bron: Examenprogramma informatica havo/vwo (vanaf 2019), examenblad.nl; keuzethemas.nl/keuzemodule/cognitive-computing.
 -->
 
@@ -286,16 +286,16 @@ clicks: 1
 
 # Samen: opdracht 1 op het werkblad
 
-Vul de tabel in en schrijf bij elk systeem waarom.
+Vul per systeem de hele rij in.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Systeem 3, alleen: vaste regels of AI? Schrijf V of A op je wisbordje.
 
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:32 tot 0:37). Opdracht 1 heeft vier systemen en gebruikt de drie vragen uit de les.
+BEGELEIDE INOEFENING (0:32 tot 0:37). Ik deel nu het werkblad uit, niet eerder: bovenaan staat de test. Opdracht 1 heeft vier systemen en gebruikt de drie vragen uit de les.
 Systeem 1 (verkeerslicht op een timer) doe ik voor op het bord. Systeem 2 (stemassistent die nieuwe zinnen verstaat) doen we samen op wisbordjes; ik help met een vraag ("Wat is hier nieuw?"), niet met het antwoord. Systeem 3 (een webwinkel met een lijstje dat een medewerker schreef: wie een tent koopt, ziet een slaapzak) doet iedereen alleen.
 Dan klik ik. Iedereen schrijft V (vaste regels) of A (AI) op het wisbordje. CONTROLE 5 (0:36): wie dit kan, mag door naar zelfstandig werken.
 Antwoord systeem 3: V. Ik zeg erbij: als het systeem zelf patronen zocht in wat klanten kochten, dan past het ook bij een nieuwe klant, en dan was het wel AI.
@@ -307,23 +307,19 @@ Heeft minder dan 80% het goed, dan doe ik systeem 4 van opdracht 1 klassikaal vo
 # Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 2 en 3
-- Vwo: opdracht 2 en 4
-- De eerste twee minuten geen hulp
+- Vwo: opdracht 2, 4a en 4b
+- Alleen, eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 5. Thuis havo: wat niet af is. Thuis vwo: 4c en 4d.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Begin pas als controle 1 tot 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is en opdracht 5 doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5).
 Wie bij controle 1 tot 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a en b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Alles is op papier te doen. Opdracht 5 (computer) is huiswerk of extra. Havo: opdracht 2 (5 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a en 4b (4 min), 4c en 4d zijn huiswerk.
+Opdracht 5 is extra en vraagt een computer; zonder computer kun je a, c en d op papier doen. Havo: opdracht 2 (5 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a en 4b (4 min), 4c en 4d zijn huiswerk.
 -->
 
 ---

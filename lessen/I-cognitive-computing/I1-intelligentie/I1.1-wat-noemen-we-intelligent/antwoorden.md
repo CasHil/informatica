@@ -15,7 +15,7 @@ Let op bij systeem 3: een lijstje dat een mens schreef, zijn vaste regels. Een k
 
 ## Opdracht 2
 
-**a.** (R) Bijvoorbeeld: "Kijk wat het systeem doet bij een situatie die niemand vooraf had uitgeschreven. Gaat het daar goed mee om, dan is het gedrag intelligent." Elk antwoord met "nieuwe situatie" en "goed mee omgaan" is goed.
+**a.** (T1) Bijvoorbeeld: "Kijk wat het systeem doet bij iets wat niemand vooraf had uitgeschreven. Gaat het daar goed mee om, dan is het gedrag intelligent. Een navigatie-app die een nieuwe afsluiting omzeilt, is zo'n voorbeeld." Goed met "nieuwe situatie", "goed mee omgaan" en een eigen voorbeeld dat klopt.
 
 **b.** (T1)
 
@@ -61,6 +61,8 @@ Test met `antwoord("Ik vind school moeilijk")`; dat geeft `Hoe gaat het op schoo
 - `antwoord("Wat is 2 + 2?")` geeft ook `Wat denk jij zelf?`.
 
 Een programma met vaste regels doet alleen goed wat de maker bedacht. Elke nieuwe situatie vraagt een nieuwe regel.
+
+**d.** (I) Nee. Je kunt eindeloos veel zinnen bedenken, ook na een miljoen regels. Een goed antwoord zegt dat er altijd een zin is die de maker niet voorzag. Ook goed: een regel die op een woord let, past soms bij een zin die iets anders bedoelt.
 
 ## Exit-ticket
 

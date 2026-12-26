@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je ontdekt wanneer je een computer intelligent noemt, en wanneer niet.
+
 > **Drie vragen om een systeem te beoordelen.**
 > 1. Wat is het doel?
 > 2. Wat is nieuw? Wat doet het bij een situatie die niemand vooraf uitschreef?
@@ -9,7 +11,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: vaste regels of AI?
 
-Vul de tabel in.
+Vul de tabel in. Is er niets nieuws? Schrijf dan "niets".
 
 | Systeem | Wat is nieuw? | Doet het daar iets goeds mee? | Vaste regels (V) of AI (A)? |
 | --- | --- | --- | --- |
@@ -20,7 +22,7 @@ Vul de tabel in.
 
 ## Opdracht 2: intelligent of niet?
 
-**a.** Schrijf in eigen woorden op wat de test voor intelligent gedrag is.
+**a.** Een klasgenoot was er niet. Leg in twee zinnen uit hoe je test of gedrag intelligent is. Geef er een eigen voorbeeld bij.
 
 **b.** Is het gedrag van deze systemen intelligent? Schrijf bij elk systeem ja of nee, met één reden.
 
@@ -28,7 +30,7 @@ Vul de tabel in.
 2. Een spamfilter dat een nieuwe phishingmail tegenhoudt die het nog nooit zag.
 3. Een rolluik dat om 22:00 uur dichtgaat.
 
-**c.** In de les hield de klas P eerst voor een mens. P is het programma met vier regels uit opdracht 5. Gebruik je test uit **a** en leg uit waarom P geen intelligent gedrag laat zien.
+**c.** In de les hield de klas P eerst voor een mens. P is het programma met vier vaste regels. Je ziet het bij opdracht 5. Gebruik je test uit **a** en leg uit waarom P geen intelligent gedrag laat zien.
 
 ## Opdracht 3: klopt de stelling? (havo)
 
@@ -75,3 +77,21 @@ print(antwoord("Ik ben blij."))
 **b.** Voeg een regel toe voor zinnen met het woord "school". Schrijf op met welke zin je hem test.
 
 **c.** Bedenk drie zinnen waarop P een raar antwoord geeft. Wat zegt dat over een programma met vaste regels?
+
+**d.** Stel dat je P een miljoen regels geeft. Geeft P dan nooit meer een raar antwoord? Leg uit.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk per systeem: kan er iets gebeuren wat niemand vooraf heeft opgeschreven?
+- **Opdracht 1, hint 2.** Verkeerslicht: het wisselt elke 40 seconden, wat er ook gebeurt. Wat is daar nieuw?
+- **Opdracht 2, hint 1.** Denk aan de olifantvraag. Waarom ging P daar de mist in?
+- **Opdracht 2, hint 2.** Vraag je bij elk systeem af: dekt één regel alle gevallen?
+- **Opdracht 3, hint 1.** Zoek bij elke stelling een voorbeeld waarbij hij niet klopt.
+- **Opdracht 3, hint 2.** Bij 1: een rekenmachine is heel snel. Wat doet hij bij iets nieuws?
+- **Opdracht 4, hint 1.** Gebruik de drie vragen boven aan het blad. Wat is nieuw bij een schaakpartij?
+- **Opdracht 4, hint 2.** Bij c: wat verandert er in je hoofd als je weet hoe een goocheltruc werkt?
+- **Opdracht 5, hint 1.** Loop de regels van boven naar beneden langs. Welke regel past als eerste?
+- **Opdracht 5, hint 2.** Bij b: zet je nieuwe regel vóór de laatste `return`.
+- **Opdracht 5, hint 3.** Bij d: hoeveel verschillende zinnen kan iemand typen?

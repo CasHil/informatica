@@ -53,7 +53,7 @@ Het langste stuk uitleg achter elkaar is slide 11 en 12: 6 minuten, en vanaf kli
 
 Zeg erbij: "Dit programma doet alleen wat de schrijver heeft bedacht. Onthoud dat." Vraag daarna mondeling: "Wat is een algoritme?" (B1.1: precieze stappen die voor elke invoer werken en altijd stoppen.)
 
-**Slide 3, 1 minuut.** Het overzicht van de unit: vandaag de test voor intelligent gedrag, in I1.2 de vier processen erachter, daarna leren van voorbeelden (I2). Verklap de ontdekking niet.
+**Slide 3, 1 minuut.** Het overzicht van de unit: vandaag de test voor intelligent gedrag, in I1.2 de vier processen erachter, daarna leren van voorbeelden (I2, het volgende deel van dit thema). Verklap de ontdekking niet.
 
 ## Uitleg in kleine stappen
 
@@ -124,7 +124,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 8 minuten.** Begin pas als moment 1 tot 5 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk.
+Havo maakt opdracht 2 (5 minuten) en 3 (3 minuten), vwo opdracht 2 (4 minuten) en 4a en 4b (4 minuten). De eerste twee minuten werkt iedereen zonder hulp. Huiswerk is wat niet af is, en voor vwo 4c en 4d (ongeveer 10 minuten).
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -132,7 +132,7 @@ De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste
 | 2 | vastzetting | De test, drie systemen, P | in de les | in de les |
 | 3 | vastzetting | Klopt de stelling? | in de les | overslaan |
 | 4 | verdieping | Schaken en het AI-effect | extra | a en b in de les, c en d thuis |
-| 5 | synthese | Het programma P aanpassen (computer) | extra | extra |
+| 5 | synthese | Het programma P aanpassen (computer; a, c en d kan op papier) | extra | extra |
 
 Wie bij een moment fout had, maakt eerst met jou opdracht 2a en 2b. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
@@ -171,8 +171,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het blad pas uit bij slide 16, want bovenaan staat de test.
+- Een wisbordje en stift per leerling, en een briefje per leerling voor het exit-ticket.
 - Een computer met Python alleen voor opdracht 5 (mag thuis).
 - Het programma P (slide 6) is getest met Python 3 en geeft precies de antwoorden op slide 4 en 5. Het is een eenvoudige versie van ELIZA (1966). De nieuwe Python erin (`startswith`, `strip`, `zin[7:]`) legt het werkblad uit.
 - Feit bij opdracht 4: in 1997 versloeg Deep Blue wereldkampioen Garri Kasparov in een match van zes partijen (IBM History: Deep Blue, https://ibm.com/history/deep-blue, geraadpleegd 2026-12-08).
