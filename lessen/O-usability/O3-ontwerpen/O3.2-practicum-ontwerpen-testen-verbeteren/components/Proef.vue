@@ -31,13 +31,14 @@ const menu = ['Home', 'Plekken', 'Kaart', 'Uren', 'Regels', 'Help', 'Over', 'Mai
       <div class="pf-datum">Donderdag 12 dec, 10 uur<i class="pf-tag" style="top: 0; right: -6px;">C</i></div>
     </div>
     <div class="pf-uit">
+      <p v-if="klik === 0" class="pf-vraag">Schrijf A, B of C op je wisbordje, met één reden.</p>
       <div v-for="(r, i) in rijen" :key="r.l" class="pf-rij" :class="{ 'is-aan': klik > i }">
         <b class="pf-l">{{ r.l }}</b>
         <span class="pf-k">{{ r.keuze }}<small>{{ r.model }}</small></span>
         <span class="pf-u">{{ r.uitslag }}</span>
         <b class="pf-e">{{ r.ernst }}</b>
       </div>
-      <p class="pf-les" :class="{ 'is-aan': klik >= 4 }">De regel stond vooraf niet op papier. Daarom kon niemand zien wie gelijk had.</p>
+      <p class="pf-les" :class="{ 'is-aan': klik >= 4 }">Niemand schreef vooraf een verwachting op. Wie had er nu gelijk?</p>
       <p class="pf-bijschrift" :class="{ 'is-aan': klik >= 1 }">Test met vier testers. Het cijfer is de ernst (1 tot 4).</p>
     </div>
   </div>
@@ -59,6 +60,7 @@ const menu = ['Home', 'Plekken', 'Kaart', 'Uren', 'Regels', 'Help', 'Over', 'Mai
 .pf-k { display: flex; flex-direction: column; font-weight: 700; }
 .pf-k small { font-weight: 400; color: var(--c-moss); font-size: 16px; }
 .pf-e { color: var(--c-forest); font-size: 26px; text-align: center; }
+.slidev-layout p.pf-vraag { font-size: 24px; font-weight: 700; margin: 0; }
 .slidev-layout p.pf-les { font-size: 24px; font-weight: 700; margin: 8px 0 0; opacity: 0; transition: opacity 0.4s; max-width: 480px; }
 .slidev-layout p.pf-bijschrift { font-size: 16px; color: var(--c-moss); margin: 0; opacity: 0; transition: opacity 0.4s; }
 .slidev-layout p.pf-les.is-aan, .slidev-layout p.pf-bijschrift.is-aan { opacity: 1; }

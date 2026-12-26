@@ -1,13 +1,15 @@
-# Werkblad O3.3: Eindopdracht, een interface met onderbouwing
+# Werkblad O3.3: Eindopdracht: een interface met onderbouwing
 
 Naam: ............................................  Klas: ..............
 
-Vandaag leg je uit waarom jullie ontwerp van de vorige les (O3.2) werkt. Leg het dossier van die les naast je. Het ontwerp en de test zijn van jullie tweetal. De onderbouwing, de terugblik en het logboek schrijf je alleen.
+**Dit leer je.** Je legt uit waarom jullie ontwerp werkt, en wat je nog niet weet.
+
+Leg het dossier van de vorige les naast je. Het ontwerp en de test zijn van jullie tweetal. De onderbouwing, de terugblik en het logboek schrijf je alleen.
 
 ## Wat lever je in?
 
 - Het dossier van de vorige les: blad 1 tot en met 4 compleet, versie 2 getekend.
-- Alle vier de mijlpalen afgetekend, of met een reden genoteerd.
+- Mijlpaal 1 en 2 afgetekend. Mijlpaal 3 en 4 kijkt je docent na de les na.
 - Een onderbouwing van elke ontwerpkeuze: havo drie, vwo vier.
 - De terugblik.
 - Het logboek, met de hulp die je gebruikte.
@@ -16,15 +18,16 @@ Vandaag leg je uit waarom jullie ontwerp van de vorige les (O3.2) werkt. Leg het
 
 | Wanneer | Wat | Wie tekent af |
 | --- | --- | --- |
-| Vorige les (O3.2) | Mijlpaal 1 en 2, zoveel mogelijk van 3 | docent, testers |
+| Vorige les | Mijlpaal 1 en 2, zoveel mogelijk van 3 | docent, testers |
 | Thuis, vóór deze les | Dossier afmaken: blad 1 tot en met 4, en versie 2 tekenen | jij |
 | Vandaag, 0:00 tot 0:15 | Instructie en uitleg van de beoordeling | |
-| Vandaag, 0:15 tot 0:44 | Onderbouwing, terugblik en logboek schrijven, check door je buur om 0:30. Docent tekent mijlpaal 3 en 4 af, met een vraag aan jullie allebei | jij schrijft, docent tekent af |
-| Vandaag, 0:44 | Inleveren, of een dag afspreken voor wat niet af is | docent |
+| Vandaag, 0:15 tot 0:44 | Onderbouwing, terugblik en logboek schrijven, check door je buur om 0:30. Je docent stelt jullie allebei een vraag. Vwo maakt onderbouwing 4 thuis | jij schrijft, docent vraagt |
+| Vandaag, 0:44 | Inleveren. Niet af? Spreek een dag af en neem het mee | docent |
+| Na de les | Mijlpaal 3 en 4 nakijken op papier | docent |
 
-## 1 Onderbouw je ontwerpkeuzes
+## Opdracht 1: onderbouw je ontwerpkeuzes
 
-Vul per keuze de vier delen in. Haal de keuzes en de verwachtingen uit blad 1 van je dossier, en de uitslag uit blad 2 en 3. Havo vult onderbouwing 1 tot en met 3 in, vwo ook 4. Vwo schrijft bij "Wat het betekent" ook wat twee testers hier niet kunnen zeggen. Lees eerst het voorbeeld.
+Vul per keuze de vier delen in. Haal de keuzes en de verwachtingen uit blad 1 van je dossier, en de uitslag uit blad 2 en 3. Havo vult onderbouwing 1 tot en met 3 in, vwo ook 4 (thuis). Vwo schrijft bij "Wat het betekent" ook wat twee testers hier niet kunnen zeggen. Lees eerst het voorbeeld.
 
 | Voorbeeld (Studieplek) | |
 | --- | --- |
@@ -61,7 +64,7 @@ Vul per keuze de vier delen in. Haal de keuzes en de verwachtingen uit blad 1 va
 | **Verwachting en uitslag** | |
 | **Wat het betekent, en wat twee testers hier niet kunnen zeggen** | |
 
-## 2 Schrijf je terugblik
+## Opdracht 2: schrijf je terugblik
 
 Schrijf een alinea. Havo: twee dingen die twee testers niet kunnen zeggen en één ding dat je nu anders zou doen. Vwo: drie dingen die twee testers niet kunnen zeggen, één ding dat je anders zou doen, en een volgende test (welke taak, hoeveel testers, wat meet je) die het antwoord zou geven, met de reden.
 
@@ -73,7 +76,7 @@ Schrijf een alinea. Havo: twee dingen die twee testers niet kunnen zeggen en é�
 
 ..............................................................................................................................
 
-## 3 Check de onderbouwing van je buur (om 0:30, 4 minuten)
+## Opdracht 3: check de onderbouwing van je buur (om 0:30, 4 minuten)
 
 Ruil je werkblad met je buur. Zoek in de onderbouwing van je buur drie dingen: een model in eigen woorden, een getal en een uitslag. Schrijf twee tips op: één over wat al sterk is, één over wat nog mist.
 
@@ -81,7 +84,7 @@ Ruil je werkblad met je buur. Zoek in de onderbouwing van je buur drie dingen: e
 | --- | --- |
 | | |
 
-## 4 Vul je logboek in
+## Opdracht 4: vul je logboek in
 
 **Wat deed ik en wat deed mijn partner?** ..........................................................................
 
@@ -95,6 +98,16 @@ Ruil je werkblad met je buur. Zoek in de onderbouwing van je buur drie dingen: e
 
 ..............................................................................................................................
 
+## Opdracht 5: klopt het om de goede reden? (extra)
+
+Twee testers tikten meteen goed, precies zoals het model voorspelde.
+
+**a.** Bedenk een geval waarin dat niet door jouw ontwerpkeuze komt. ..........................................
+
+**b.** Beschrijf een test die dat uitzoekt: wat verander je, en wat tel je?
+
+..............................................................................................................................
+
 ## Zo word je beoordeeld
 
 Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3 (0 nog niet, 1 begin, 2 op niveau, 3 sterk). Niveau 2 is wat je docent van iedereen verwacht. Vijftig punten zijn voor het tweetal samen (onderdeel 1 tot en met 4), vijftig punten zijn alleen van jou (onderdeel 5 tot en met 8).
@@ -104,9 +117,9 @@ Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3 (0 n
 | **1 Opdracht en ontwerp** (15, samen) | Geen gebruiker of taak. Schermen ontbreken | Gebruiker en taak staan er, maar de taak bevat een aanwijzing, of er zijn te weinig schermen, of de toestand mislukt ontbreekt | Gebruiker, taak in één zin zonder aanwijzing en de beperking staan er. Havo: minstens vier schermen, vwo: vijf, met een scherm voor mislukt. Bij elk scherm staat waar de tik heen leidt | Als 2, en minstens twee keuzes volgen aantoonbaar uit de beperking. Bezig, gelukt en mislukt zijn uitgewerkt |
 | **2 Prototype** (10, samen) | Er is geen prototype waar iemand iets mee kan | Het prototype is een schets zonder pad, of de taak is niet te doen omdat schermen ontbreken | Een tester kan de taak van begin tot eind doen. Elke knop leidt ergens heen. Versie 1 en versie 2 zijn bewaard | Als 2, en versie 2 verwerkt het bovenste verbeterpunt (en de ramp, als die er is). Een nieuwe tester kan de taak zonder uitleg doen |
 | **3 Testopzet en waarnemen** (10, samen) | Geen test gedaan | Eén tester, of de taak had een aanwijzing, of de notities zijn meningen | Twee testers, taak zonder aanwijzing, de computer zweeg. De afspraak vooraf staat op het blad (wanneer is de taak gelukt, wat is een tik zonder scherm). Het notulistblad heeft waarnemingen zonder oordeel, taak gelukt en aantal tikken, en tikken zonder scherm, met handtekeningen | Als 2, en de notities scheiden wat de tester deed of zei van wat hij verwachtte. De afspraak is zo scherp dat een tweede waarnemer dezelfde aantallen zou tellen |
-| **4 Verbeterlijst** (15, samen) | Geen lijst | Een lijst van problemen zonder matrix, ernst of score. Verbeterpunten zonder bewijs of controle | De matrix klopt (een rij per oorzaak). Ernst met reden, score en volgorde kloppen, de ramp gaat mee. Havo twee, vwo drie verbeterpunten in drie delen, met een controle die je kunt uitvoeren | Als 2, en de keuze wat wel en niet wordt aangepakt is verdedigd, met een reden voor wat blijft liggen. De controles zijn getallen die de volgende test kan halen |
+| **4 Verbeterlijst** (15, samen) | Geen lijst | Een lijst van problemen zonder matrix, ernst of score. Verbeterpunten zonder bewijs of controle | De matrix klopt (een rij per oorzaak). Ernst met reden, score en volgorde kloppen, de ramp gaat mee. Havo twee, vwo drie verbeterpunten in drie delen (minder mag als er minder problemen waren), met een controle die je kunt uitvoeren | Als 2, en de keuze wat wel en niet wordt aangepakt is verdedigd, met een reden voor wat blijft liggen. De controles zijn getallen die de volgende test kan halen |
 | **5 Onderbouwing van keuzes** (25, alleen) | Geen onderbouwing, of alleen meningen ("mooi", "fijn") | Een model wordt genoemd zonder uitleg, of er is geen koppeling aan de test | Havo drie, vwo vier keuzes. Bij elke keuze: het model in eigen woorden, een verwachting met een getal, wat de test liet zien (klopt of klopt niet, met een reden uit de notities) en wat het betekent | Als 2, en bij een verwachting die niet klopte staat wat dat zegt over het model of het ontwerp en wat daarom veranderde (klopten alle verwachtingen: wat er nog mis kan zijn). Elk model past bij zijn keuze |
-| **6 Terugblik** (10, alleen) | Geen terugblik | Algemene zinnen ("het ging goed") | Havo twee, vwo drie dingen die twee testers niet kunnen zeggen (zoals geen percentage, geen andere gebruikers), en één concreet ding dat je nu anders zou doen | Als 2, en een volgende test is beschreven (taak, aantal testers, wat meten) met de reden waarom hij het antwoord geeft |
+| **6 Terugblik** (10, alleen) | Geen terugblik | Algemene zinnen ("het ging goed") | Havo twee, vwo drie dingen die twee testers niet kunnen zeggen (zoals geen percentage, geen andere gebruikers), en één concreet ding dat je nu anders zou doen. Vwo ook een volgende test | Als 2, en er staat waarom die volgende test (taak, aantal testers, wat meten) het antwoord geeft |
 | **7 Proces en logboek** (5, alleen) | Logboek leeg | Logboek voor een deel ingevuld, mijlpalen niet bijgehouden | Logboek ingevuld met de eigen bijdrage en de gebruikte hulp. Mijlpalen afgetekend of met een reden genoteerd | Als 2, en de leerling beschrijft een moment waarop de uitslag van de test de planning of het ontwerp veranderde |
 | **8 Uitleg in gesprek** (10, alleen) | Kan een eigen keuze niet uitleggen | Zegt wat er staat, niet waarom | Legt in eigen woorden een eigen keuze uit met model, verwachting en uitslag, ook een keuze die de partner bedacht | Als 2, en voorspelt wat er zou gebeuren bij een andere beperking of een andere gebruiker |
 
@@ -114,3 +127,15 @@ Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3 (0 n
 Punten per onderdeel = het getal tussen haakjes x niveau : 3. Het cijfer is 1 + 9 x (totaal aantal punten : 100), afgerond op één decimaal. Alles op niveau 2 geeft een 7,0. Alles op niveau 1 geeft een 4,0. De grens voor een 5,5 ligt bij 50 punten. Hoe zwaar dit cijfer meetelt, staat in het PTA van je school.
 
 **Eigen werk.** Het ontwerp, de notities, de verwachtingen en de zinnen zijn van jou en je partner. Gebruik je hulp, dan schrijf je in het logboek welke en waarvoor. Je docent kan een keuze aanwijzen en vragen waarom die er is; kun je die niet uitleggen, dan krijg je eerst een gesprek en nog geen cijfer voor dat onderdeel.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Pak blad 1 van je dossier. Welke keuze kun je het makkelijkst tekenen?
+- **Opdracht 1, hint 2.** Leg het model uit zonder de naam te gebruiken. Lukt dat?
+- **Opdracht 1, hint 3.** Zoek in blad 2 wat de testers deden op dit scherm. Schrijf dat eerst op.
+- **Opdracht 2, hint 1.** Denk aan wie je testers waren. Wie heb je niet getest?
+- **Opdracht 3, hint 1.** Dek de naam van het model af. Snap je de zin dan nog?
+- **Opdracht 4, hint 1.** Loop de vier mijlpalen langs. Wat deed jij bij elke mijlpaal?
+- **Opdracht 5, hint 1.** Draai in gedachten je keuze terug. Wat zou de tester dan doen?
