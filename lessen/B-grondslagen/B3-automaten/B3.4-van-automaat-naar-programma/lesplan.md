@@ -63,6 +63,8 @@ Daarna, mondeling:
 - Leg uit waarom de toestanden nu q0, q1 en q2 heten. "Welke naam had q1 in de vorige les gekregen?" Bijvoorbeeld: a gezien.
 - `d = {"a": 1, "b": 2}`. "Wat geeft `d["b"]`?" Twee. Wie "b" zegt, geeft de sleutel in plaats van de waarde: haal D1.16 kort terug.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
@@ -132,9 +134,9 @@ Op de slide staat:
 - Havo: opdracht 2 en 3. Vwo: opdracht 2, 3 en 5.
 - Opdracht 3 maak je met z'n tweeën.
 - Vast? Eerst je buur, dan ik.
-- Klaar? Maak opdracht 6. Thuis havo en vwo: opdracht 4.
+- Klaar? Begin aan opdracht 4, daarna 6. Thuis havo en vwo: opdracht 4.
 
-Zeg erbij: opdracht 2 en 5 maak je alleen, op papier. Bij opdracht 3 typt de een en denkt de ander mee; wissel na 3b. Stel de tweetallen zelf samen en zet de computers vooraf aan. Wie klaar is, maakt opdracht 6.
+Zeg erbij: opdracht 2 en 5 maak je alleen, op papier. Bij opdracht 3 typt de een en denkt de ander mee; wissel na 3b. Stel de tweetallen zelf samen en zet de computers vooraf aan. Wie klaar is, begint aan opdracht 4 en doet daarna 6.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -145,7 +147,7 @@ Zeg erbij: opdracht 2 en 5 maak je alleen, op papier. Bij opdracht 3 typt de een
 | 5 | Van tabel naar tekening; 100 b's | extra | in de les, 3 min. |
 | 6 | Eén functie voor elke automaat | extra | extra |
 
-Huiswerk: opdracht 4, ongeveer 10 minuten, en wat van opdracht 3 niet af is. Zonder computer thuis: opdracht 4a, 4d en 4e op papier. Wie bij moment 4 of 5 onder de 80% zat, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
+Huiswerk: opdracht 4, ongeveer 10 minuten, en wat van opdracht 3 niet af is. Wie thuis geen Python heeft, maakt 4a en 4e op papier; 4b tot en met 4d vervallen. Wie bij moment 4 of 5 onder de 80% zat, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
 ## Afsluiting (exit-ticket)
 

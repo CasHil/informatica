@@ -107,7 +107,7 @@ eind = ["q2"]
 
 ## Opdracht 4: als een pijl ontbreekt
 
-Geen computer thuis? Maak dan a, d en e op papier.
+Geen computer thuis? Maak dan a en e op papier.
 
 Deze automaat accepteert alleen het woord `ab`. Veel pijlen ontbreken, en q2 heeft een leeg laatje. Ontbreekt de pijl, dan zit de automaat vast en is het woord afgewezen.
 
@@ -134,7 +134,7 @@ eind = ["q2"]
 
 **d.** Welke sleutel kon Python niet vinden, en in welk laatje? ..................
 
-**e.** Zet de twee regels terug. Leg in één zin uit wat ze doen.
+**e.** Leg in één zin uit wat de regels met `if` en `return False` doen. Heb je ze weggehaald, zet ze dan terug.
 
 ..................................................................................
 

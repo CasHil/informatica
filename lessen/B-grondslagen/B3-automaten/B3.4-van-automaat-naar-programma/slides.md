@@ -61,9 +61,9 @@ q2 + b → q0
 </div>
 <div>
 
-`q0 + a → q1` betekent: van q0 ga je met a naar q1.
-
 Is het woord **abaab** geaccepteerd? Werk het uit op papier, met je buur.
+
+`q0 + a → q1` betekent: sta je in q0 en lees je een a, ga dan naar q1.
 
 </div>
 </div>
@@ -204,6 +204,7 @@ Klik 2 tot 4 (eerste a): "q0 en a. Staat a in het laatje q0? Ja. De tabel zegt q
 Klik 11 (regel 7): "Het woord is op. Zit ik in een eindtoestand? q2 staat in eind: True." Ik benoem dat de lus niet zelf beslist: hij houdt alleen de toestand bij, de laatste regel beslist.
 Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar de tekening, noem ik bij de lichtende cirkel de waarde van toestand en begin ik de ronde met de a opnieuw.
 Vanaf klik 5 laat ik de klas de drie zinnen meezeggen (voorspellen). Ik zeg dat ze letten op de waarde van toestand en de cirkel die oplicht (waarnemen), en een leerling verklaart waarom toestand na elk symbool verandert. Verbinding: de cirkel die oplicht is de waarde van toestand (van code terug naar tekening). Daarna CONTROLE 2.
+Vóór klik 5: "Stel, de laatste regel springt vier spaties verder in en staat in de lus. Wat geeft de functie dan voor aab?" False: hij stopt al na de eerste a.
 -->
 
 ---
@@ -328,7 +329,9 @@ Minder dan 80% goed: opdracht 1c eerst klassikaal, dan pas zelfstandig werken.
 - Opdracht 3 maak je met z'n tweeën
 - Vast? Eerst je buur, dan ik
 
-Klaar? Maak opdracht 6. Thuis havo en vwo: opdracht 4.
+Klaar? Begin aan opdracht 4, daarna 6.
+
+Thuis havo en vwo: opdracht 4.
 
 <Timer :minuten="12" />
 
