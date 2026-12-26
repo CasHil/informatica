@@ -1,4 +1,4 @@
-# Antwoorden J2.3: Eindopdracht, bouwen en de keuze verantwoorden
+# Antwoorden J2.3: Eindopdracht: een programma bouwen en je paradigma verantwoorden
 
 Alle code in deze antwoorden is uitgevoerd met Python 3.13. Er is geen "juist" paradigma bij een probleem: ik beoordeel of de keuze volgt uit het probleem en of de leerling haar verdedigt. Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school; dat heb ik niet kunnen nakijken. De regels van de school over AI-hulp gaan vóór wat hier staat.
 
@@ -262,6 +262,10 @@ def opruimen_f(namen):
 
 Uitkomst (uitgevoerd) voor de zes namen uit het werkblad, in beide versies: `['foto_zomer_1.jpg', 'foto_zomer_2.jpg', 'notities_les_3.txt', 'verslag_final.docx']`. Randgevallen: een lege lijst; een naam met drie spaties achter elkaar; een naam die al in de goede vorm staat.
 
+### Klaar met alles? (extra)
+
+(I) Een goed antwoord noemt een eis, voert hem in beide versies door en telt de regels. Voorbeeld bij B (functioneel als kern): "onthoud per station de hoogste temperatuur tot nu toe, en werk die bij na elke meting". Dan moet er iets onthouden worden, en past een klasse beter. Ook goed: uitleggen dat de eis die de leerling bedacht in beide versies op evenveel plekken ingrijpt, met de telling erbij.
+
 ## Een sterke en een zwakke verantwoording
 
 De zwakke is de tekst van Sam op slide 3: "Ik koos functioneel, want dat is nieuwer en sneller. Mijn programma werkt. Ik heb het getest." Dit is niveau 0 voor onderdeel 2: er is geen probleem, geen criterium met reden, geen nadeel, geen alternatief en geen bewijs.
@@ -306,13 +310,13 @@ Ik raad aan AI-hulp niet te verbieden zonder gesprek, en niet vrij te laten zond
 - Mondelinge vraag uit D2.3: (T1) `ZeroDivisionError`, want `len` is 0. Wie "0" zegt, vergeet de deling aan het eind.
 - Controle 1 (slide 8): (R) C, twee versies van één onderdeel.
 - Controle 2 (slide 10): (T1) B, hoogstens niveau 1.
-- Controle 3 (slide 12): (T2) D, uur 1 kern, uur 2 vergelijking, uur 3 tekst.
+- Controle 3 (slide 12): (T2) D, eerst de kern met tests, dan de tweede versie, dan de tekst.
 - Controle 4 (slide 13): (T2) de leerling schrijft de letter van zijn probleem, ja of nee bij de drie vragen en het paradigma. Goed is een paradigma dat uit de drie vragen volgt, met een reden.
 
 **Exit-ticket.**
 
 1. (T2, doel 1 en 3) Een plan in drie zinnen: probleem en drie vragen, keuze met reden, uren. Goed als de keuze volgt uit het probleem en de uren optellen tot de beschikbare tijd (3 of 4 uur). Veelgemaakte fouten: een paradigma zonder reden ("ik ken functioneel"), uren die niet optellen, een plan zonder tests.
-2. (R, doel 2) Mijlpaal 2: de kern en de tests, op de datum die de school vaststelt; mijlpaal 3: alles. Mijlpaal 4 is het gesprek. Veelgemaakte fouten: de mijlpalen omdraaien, of mijlpaal 4 vergeten.
+2. (R, doel 2) De afweging en het programma werkt, elk 20 punten. Veelgemaakte fout: alleen het programma noemen.
 
 ## Veelgemaakte fouten
 

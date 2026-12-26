@@ -22,7 +22,7 @@
         "uitleg": "Een controle die de code met een vaste invoer uitvoert en kijkt of de uitkomst klopt. Een vinkje is goed, een kruisje is fout."
       }
     ],
-    "intro": "Hier wordt een functie die met een dictionary werkt, in kleine stappen een methode van de klasse `Leerling`. Links staat de code, met het nieuwe stuk gemarkeerd; rechts staan de tests, met een vinkje of een kruisje. Klik op **Volgende** na elke stap en kijk wat de tests zeggen.",
+    "intro": "Hoe merk je meteen dat een stap iets stuk maakt? Links staat de code, rechts staan drie tests. Klik op **Start** en kijk na elke stap naar de tests.",
     "onderschriften": [
       "De functie is_voldoende kijkt of het gemiddelde van de cijfers van een leerling minstens 5,5 is. Rechts staan drie tests, alle drie goed. Dit moet zo blijven.",
       "Stap 1: je maakt de klasse Leerling met een __init__, maar de oude functie blijft staan. Alle drie de tests blijven goed. Dit is de kleinste stap die je kunt zetten.",

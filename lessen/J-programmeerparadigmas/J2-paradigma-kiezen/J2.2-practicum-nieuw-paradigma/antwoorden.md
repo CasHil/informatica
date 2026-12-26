@@ -1,4 +1,4 @@
-# Antwoorden J2.2: Practicum, een programma in een nieuw paradigma
+# Antwoorden J2.2: Practicum: een programma omzetten naar een ander paradigma
 
 Alle code is uitgevoerd met Python 3.13 en geeft de zes regels van het vangnet:
 
@@ -201,6 +201,8 @@ Objectgeoriënteerde versie, in `Leerling.regel`:
 Typische telling: oude versie 3 regels vervangen door 7 (één functie), functionele versie één functie erbij van 8 regels en 1 regel aangepast, objectgeoriënteerde versie 3 regels vervangen door 7 (één methode). Alle drie grijpen in op één plek.
 
 **b.** Het goede antwoord: bij dit kleine programma maakt het paradigma voor deze eis geen verschil, want de uitslag werd al op één plek bepaald. Een leerling die schrijft dat het nieuwe paradigma "veel beter" wijzigbaar is, heeft de data niet gelezen. Het verschil zou groot worden bij een eis die veel soorten leerlingen of uitslagen invoert; daarover ging J1.7 (de fles).
+
+**c.** (I) Een goed antwoord noemt een eis en telt de plekken in beide versies. Voorbeeld: leerlingen met een extra herexamencijfer rekenen hun gemiddelde anders. Objectgeoriënteerd maak je een subklasse met een eigen `gemiddelde`. In de oude versie komt er een `if` in elke functie die het gemiddelde anders nodig heeft, of in `gemiddelde` zelf. Ook goed: "bij dit programma niet, want elke regel staat al op één plek".
 
 Gevaar bij de oude versie: de regel `if not is_voldoende(...)` blijft misschien staan naast de nieuwe `if`. Controleer de volgorde: de eerste voorwaarde moet 5,5 zijn.
 

@@ -1,6 +1,8 @@
-# Werkblad J2.2: Practicum, een programma in een nieuw paradigma
+# Werkblad J2.2: Practicum: een programma omzetten naar een ander paradigma
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je bouwt een programma om naar een andere stijl en controleert of het nog klopt.
 
 Je zet een programma om van imperatief naar een ander paradigma. De code verandert, het gedrag niet. Het vangnet is de uitvoer.
 
@@ -74,7 +76,7 @@ Let op Yara: zij heeft precies 5,5 gemiddeld, en dat is voldoende.
 
 ## Mijlpalen
 
-| # | Mijlpaal | Paraaf docent |
+| # | Mijlpaal | Paraaf |
 | --- | --- | --- |
 | 1 | Route gekozen, en `startcode.py` geeft de uitvoer van het vangnet | |
 | 2 | Eerste stuk omgezet, de uitvoer klopt nog, en ik wijs aan waar het paradigma zit | |
@@ -117,12 +119,16 @@ klas = [
 
 - In een methode schrijf je `self.cijfers`, niet `cijfers`.
 - Een methode mag een andere methode van hetzelfde object aanroepen: `self.gemiddelde()`.
+- Laat de oude functies en de oude lijst staan. Zet de klasse en `klas` erboven of eronder.
+- Controleer met `print(klas[3].gemiddelde(), klas[3].is_voldoende())`. Er moet `5.5 True` komen.
 
 ## Stap 4: zet `namen_voldoende` en `beste` om
 
 **Functionele route.** Voor `beste` gebruik je `reduce` (`from functools import reduce`). Schrijf een functie `hoogste(a, b)` die van twee leerlingen degene met het hoogste gemiddelde teruggeeft; bij gelijke gemiddelden is dat `a`. Dan geeft `reduce(hoogste, leerlingen, leerlingen[0])` de beste leerling: `reduce` vergelijkt steeds de beste tot nu toe met de volgende leerling.
 
-**Objectgeoriënteerde route.** Schrijf een klasse `Klas` met `__init__(self, leerlingen)` en de methoden `namen_voldoende(self)` en `beste(self)`. `Klas` bewaart de lijst met `Leerling`-objecten in `self.leerlingen`. Een methode van `Klas` roept methoden van `Leerling` aan, zoals `leerling.is_voldoende()`.
+**Objectgeoriënteerde route.** Schrijf een klasse `Klas` met `__init__(self, leerlingen)` en de methoden `namen_voldoende(self)` en `beste(self)`. `Klas` bewaart de lijst met `Leerling`-objecten in `self.leerlingen`. Een methode van `Klas` roept methoden van `Leerling` aan, zoals `leerling.is_voldoende()`. Maak daarna `mijn_klas = Klas(klas)` en print daarmee uitvoerregel 1 en 2.
+
+**Beide routes.** Vervang onderaan de twee oude print-regels door die van jouw versie. Haal de controleregel van stap 3 weg. Vwo doet bij stap 5 hetzelfde met `rapport(leerlingen)`.
 
 ## Stap 5: zet `rapport` om (vwo)
 
@@ -144,7 +150,7 @@ Vul de tabel in. Gebruik de keuzekaart van vorige les (probleem, keuze, voordeel
 
 ## Stap 7: voer een nieuwe eis door (vwo)
 
-Nieuwe eis: een gemiddelde van 5,0 tot 5,5 is niet "onvoldoende" maar "herkansing". Noor krijgt dan "Noor 5.0 herkansing".
+Nieuwe eis: een gemiddelde vanaf 5,0 en onder 5,5 is niet "onvoldoende" maar "herkansing". Noor krijgt dan "Noor 5.0 herkansing".
 
 **a.** Voer de eis door in `startcode.py` en in jouw nieuwe versie. Tel per versie wat je aanpast.
 
@@ -157,8 +163,27 @@ Nieuwe eis: een gemiddelde van 5,0 tot 5,5 is niet "onvoldoende" maar "herkansin
 
 ........................................................................
 
+**c.** (extra) Bedenk een eis die in je nieuwe versie op minder plekken ingrijpt dan in de oude. Lukt dat niet bij dit programma? Leg uit waarom.
+
+........................................................................
+
 ## Logboek
 
 Wat is af, en wat doe je thuis?
 
 ........................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Vergelijk regel voor regel. Bij welke leerling zie je het verschil?
+- **Stap 3, hint 1.** Kies één functie. Verander alleen die en voer het programma uit.
+- **Stap 3, hint 2.** Functioneel: welke functie telt een lijst op, en welke telt de getallen? Kijk ook wat `map` je geeft.
+- **Stap 3, hint 3.** Objectgeoriënteerd: begin met `class Leerling:`. Wat moet `__init__` op `self` bewaren?
+- **Stap 4, hint 1.** Functioneel: welke van twee leerlingen geeft `hoogste(a, b)` terug?
+- **Stap 4, hint 2.** Objectgeoriënteerd: kopieer de oude lus. Waar haalt de methode nu de lijst en de naam vandaan?
+- **Stap 5, hint 1.** Laat `regel` de tekst met `return` teruggeven. Het printen gebeurt daarbuiten.
+- **Stap 6, hint 1.** Leg de oude en nieuwe `is_voldoende` naast elkaar. Wat moet een lezer weten om ze te snappen?
+- **Stap 7, hint 1.** Zoek eerst waar het woord `onvoldoende` wordt gekozen.
+- **Stap 7, hint 2.** Bij c: in welke versie staat elk soort gedrag op een eigen plek?
