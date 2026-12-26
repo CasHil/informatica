@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "de-instructie-spring0",
     "titel": "De instructie SPRING0",
-    "intro": "Met een sprong gaat de machine ergens anders verder. **SPRING0 n** springt alleen als **A** nul is: dan wordt de teller n, en anders gaat de machine gewoon door. Klik op **Volgende** om de nieuwe instructie op de kaart te zien.",
+    "intro": "Wanneer springt de machine, en wanneer niet? Je ziet de instructiekaart met een nieuwe instructie. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Teller",
@@ -49,7 +49,7 @@
     "dia": 5,
     "slug": "een-lus-die-nooit-stopt",
     "titel": "Een lus die nooit stopt",
-    "intro": "Dit programma moet 2 keer 4 uitrekenen door steeds 4 bij de uitkomst op te tellen en het aantal met 1 te verlagen. In cel 1 staat `TEL #0`, en dat doet niets: er is dus niets dat de lus laat stoppen. Elke klik op **Volgende** is één ronde; kijk naar **aantal** (cel 13) en **uitkomst** (cel 12).",
+    "intro": "Wanneer stopt deze lus? Hij moet 4 keer 2 uitrekenen. Klik op **Start** en let op **aantal** en **uitkomst**.",
     "opdrachten": [
       {
         "vraag": "Na twee rondes is aantal 0, maar de lus gaat nog door. Hoe komt dat?",
@@ -94,7 +94,7 @@
     "dia": 9,
     "slug": "een-lus-in-machinetaal",
     "titel": "Een lus in machinetaal",
-    "intro": "Nu staat in cel 1 `SPRING0 8`: als A nul is, springt de teller naar cel 8, waar `STOP` staat. De lus rekent 2 keer 4 uit. Elke klik op **Volgende** is één instructie.",
+    "intro": "Stopt de lus nu op tijd? In cel 1 staat `SPRING0 8`. Klik op **Start**: elke klik is één instructie.",
     "instellingen": {
       "toon": {
         "label": "Hoe zie je de instructies?",
@@ -153,7 +153,7 @@
     "dia": 10,
     "slug": "de-vier-delen-van-een-lus",
     "titel": "De vier delen van een lus",
-    "intro": "Een lus heeft vier delen: een **test** (nog een keer?), **aftellen**, het **werk** en de sprong **terug**. Links staat de lus in machinetaal, rechts dezelfde lus in Python. Bij elke klik op **Volgende** licht één deel op, in allebei tegelijk.",
+    "intro": "Uit welke delen bestaat een lus? Links staat machinetaal, rechts Python. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Welke twee regels van de lus in machinetaal horen bij de ene Python-regel `while aantal != 0:`?",
@@ -196,7 +196,7 @@
     "dia": 13,
     "slug": "een-programma-dat-zichzelf-overschrijft",
     "titel": "Een programma dat zichzelf overschrijft",
-    "intro": "Dit is het productprogramma met één fout: in cel 6 staat `BEWAAR 7` in plaats van `BEWAAR 12`. De donkere cellen zijn het programma. Klik op **Volgende** en volg het programma tot het misgaat.",
+    "intro": "Wat gaat er mis met `BEWAAR 7`? Dat staat nu in cel 6. Klik op **Start** en volg het programma.",
     "opdrachten": [
       {
         "vraag": "Welke cel wordt overschreven, en welke instructie stond daar?",
@@ -236,7 +236,7 @@
     "dia": 12,
     "slug": "programma-en-gegevens-in-een-geheugen",
     "titel": "Programma en gegevens in één geheugen",
-    "intro": "Het programma en de gegevens staan in hetzelfde geheugen, en in elke cel staat een getal. De legenda laat zien wat de programmeur in welke cel heeft gezet. Hier hoef je niet te klikken: kijk goed en maak de opdrachten.",
+    "intro": "Welke cellen mag je gebruiken? Programma en gegevens staan in hetzelfde geheugen. Bekijk de kleuren en maak de opdrachten.",
     "begrippen": [
       {
         "term": "Instructie als getal",

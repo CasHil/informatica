@@ -103,6 +103,16 @@ Cel 7 bevatte `SPRING 0` (500); de uitkomst 4 staat er nu overheen. Het programm
 
 **c.** (I) `machine.MachineFout: na 2000 stappen nog niet gestopt: zit er een lus in?` Het aantal wordt 9, 5, 1, -3, … en is nooit 0, dus de lus stopt nooit. Een test op nul werkt hier niet.
 
+## Opdracht 7
+
+**a.** (I) Het programma past zijn eigen `TEL`-instructie aan. `TEL 16` is het getal 216; 1 erbij geeft `TEL 17`. Een goed programma staat in cel 0 tot en met 11:
+
+`LAAD 15`, `SPRING0 11`, `AFTREK 13`, `BEWAAR 15`, `LAAD 14`, `TEL 16`, `BEWAAR 14`, `LAAD 5`, `TEL #1`, `BEWAAR 5`, `SPRING 0`, `STOP`
+
+Cel 14 wordt 24, na 47 instructies.
+
+**b.** (I) Bij dit programma staat in cel 5 het getal 220 (`TEL 20`). Elke ronde kwam er 1 bij, ook na het laatste getal.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Cel 9 (A is 0, 1009 is `SPRING0 9`, de sprong wordt genomen). Bij A gelijk aan 3 zou het cel 5 zijn. Veelgemaakte fouten: cel 5 (1009 gelezen als `LAAD 9`, of gedacht dat bij nul niet wordt gesprongen) en cel 10 (de opcode als celnummer).

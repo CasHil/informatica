@@ -2,15 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Je werkt met dezelfde machine als in de vorige lessen: twintig cellen (0 tot en met 19), A en de teller beginnen op 0. De instructiekaart staat op de achterkant.
+**Dit leer je.** Je laat de machine iets herhalen en zorgt dat hij op tijd stopt.
 
-> **Nieuw: SPRING0.** Is A nul, dan wordt de teller n. Anders gaat de machine gewoon naar de volgende cel. A verandert niet. Let op: `SPRING 0` (met spatie) springt altijd naar cel 0; `SPRING0` (zonder spatie) is de nieuwe instructie.
->
-> | getal | instructie |
-> | --- | --- |
-> | 10nn | `SPRING0 n` |
->
-> Dus 1008 is `SPRING0 8`: opcode 10, operand 08.
+Je werkt met dezelfde machine als in de vorige lessen: twintig cellen (0 tot en met 19), A en de teller beginnen op 0. De instructiekaart staat op de achterkant.
 
 **Het productprogramma** rekent aantal × getal uit. Opdracht 1, 3 en 4 gebruiken het.
 
@@ -23,6 +17,8 @@ Je werkt met dezelfde machine als in de vorige lessen: twintig cellen (0 tot en 
 Cel 9, 10, 11 en 16 tot en met 19 zijn leeg (0).
 
 ## Opdracht 1: voer de lus uit
+
+Heb je de tabel al op een blaadje? Begin dan bij b.
 
 Werk samen met je buur. In cel 1 staat `TEL #0`: die telt 0 op, dus er gebeurt niets.
 
@@ -45,6 +41,14 @@ Werk samen met je buur. In cel 1 staat `TEL #0`: die telt 0 op, dus er gebeurt n
 .................................................................................................
 
 ## Opdracht 2: tel 3 + 2 + 1 op
+
+> **Nieuw: SPRING0.** Is A nul, dan wordt de teller n. Anders gaat de machine gewoon naar de volgende cel. A verandert niet. Let op: `SPRING 0` (met spatie) springt altijd naar cel 0; `SPRING0` (zonder spatie) is de nieuwe instructie.
+>
+> | getal | instructie |
+> | --- | --- |
+> | 10nn | `SPRING0 n` |
+>
+> Dus 1008 is `SPRING0 8`: opcode 10, operand 08.
 
 Cel 12 is de som (begint op 0), cel 13 is n (begint op 3) en cel 14 is een (1). De lus heeft vier delen: test, werk, aftellen en terug.
 
@@ -162,6 +166,20 @@ print(m.cellen[12], m.stappen)   # uitkomst en aantal instructies
 
 .................................................................................................
 
+## Opdracht 7: tel een rij cellen op met één TEL (extra)
+
+Cel 13 is een (1), cel 14 is de som (0) en cel 15 is het aantal (4). Cel 16 tot en met 19 bevatten 3, 5, 7 en 9.
+
+**a.** Schrijf een lus die de vier getallen optelt in cel 14. Gebruik maar één `TEL` met een celnummer. `TEL #1` mag ook.
+
+.................................................................................................
+
+.................................................................................................
+
+**b.** Wat staat er na afloop in de cel van je `TEL`-instructie? Leg uit waarom.
+
+.................................................................................................
+
 ## De instructiekaart
 
 | getal | instructie | wat gebeurt er |
@@ -179,3 +197,23 @@ print(m.cellen[12], m.stappen)   # uitkomst en aantal instructies
 | 10nn | `SPRING0 n` | als A nul is: de teller wordt n |
 
 nn is een celnummer en ww een getal, allebei met twee cijfers. Een lege cel bevat 0, en dat is `STOP`.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Schrijf na elke instructie op wat er in A staat.
+- **Opdracht 1, hint 2.** Na ronde 1 is het aantal 1 en de uitkomst 4. Doe ronde 2 net zo.
+- **Opdracht 2, hint 1.** Kijk naar het productprogramma. Welke regels doen de test?
+- **Opdracht 2, hint 2.** Cel 1 is `SPRING0 8`. Dan staat n nog in A: tel de som erbij.
+- **Opdracht 3, hint 1.** Elke ronde komt het getal één keer bij de uitkomst.
+- **Opdracht 3, hint 2.** Kijk bij c naar de eerste twee instructies. Wat staat er dan in A?
+- **Opdracht 4, hint 1.** Zoek de opcode op de kaart. Welke cel krijgt nu een nieuwe waarde?
+- **Opdracht 4, hint 2.** Loop ronde 1 na. Schrijf op wat er in die cel komt.
+- **Opdracht 5, hint 1.** Wat gebeurt er elke ronde met wat er over is? En met de uitkomst?
+- **Opdracht 5, hint 2.** Cel 2 is `AFTREK 14`. Daarna bewaar je wat er over is.
+- **Opdracht 6, hint 1.** Elke ronde heeft 8 instructies. Hoeveel rondes zijn er?
+- **Opdracht 6, hint 2.** Begin met `DEEL = """` en zet elke instructie op een eigen regel.
+- **Opdracht 7, hint 1.** Een instructie is ook een getal. Welk getal is `TEL 16`, en `TEL 17`?
+- **Opdracht 7, hint 2.** Je kunt een instructie laden, er 1 bij tellen en weer bewaren.
+- **Opdracht 7, hint 3.** Begin met de test: `LAAD 15`, `SPRING0`. Zet daarna het aftellen.
