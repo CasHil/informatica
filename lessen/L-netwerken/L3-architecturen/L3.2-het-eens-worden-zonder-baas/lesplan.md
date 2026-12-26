@@ -126,7 +126,7 @@ Wat foute antwoorden betekenen:
 | 5 | `pat_kans`: twee knopen willen tegelijk leider zijn | thuis, extra | 5a en 5b in de les, de rest thuis | 5, thuis 8 |
 | 6 | Lees- en schrijfgroepen: R + W > n | extra | thuis | 10 |
 
-Opdracht 3 kost de meeste tijd: elke run duurt een paar seconden. Vraag bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?". Geef geen cijfer. **Huiswerk:** basis wat niet af is, eventueel opdracht 5 (8 minuten); verdieping opdracht 4, 5c tot en met 5e en 6 (20 minuten). Iedereen heeft thuis Python nodig; wie geen computer heeft, doet opdracht 4 en 6.
+Opdracht 3 kost de meeste tijd: het invullen en vergelijken. Vraag bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?". Geef geen cijfer. **Huiswerk:** basis wat niet af is, eventueel opdracht 5 (8 minuten); verdieping opdracht 4, 5c tot en met 5e en 6 (20 minuten). Iedereen heeft thuis Python nodig; wie geen computer heeft, doet opdracht 4 en 6.
 
 ## Afsluiting (exit-ticket)
 
@@ -134,7 +134,7 @@ Opdracht 3 kost de meeste tijd: elke run duurt een paar seconden. Vraag bij opdr
 
 1. Waarom moet het een meerderheid van álle knopen zijn, en niet de helft? (doel 1; goed: twee meerderheden delen een knoop die maar één keer ja zegt)
 2. Bij zeven knopen: wat is een meerderheid, en hoeveel knopen mogen uitvallen? (doel 2; goed: 4 en 3)
-3. Van zes knopen vallen er drie uit. Kan de groep nog besluiten? Wat gebeurt er? (doel 3; goed: nee, 3 is minder dan 4, dus de kaart blijft vrij)
+3. Van 10 knopen vallen er 5 uit. Kan de groep nog besluiten? (doel 3; goed: nee, een meerderheid is 6 en er werken er maar 5)
 4. Wat snap je nog niet helemaal?
 
 Noteer na de les per vraag het percentage goed. Antwoorden als "een meerderheid is eerlijker" missen de gedeelde knoop; is minder dan 80% vraag 1 goed, begin de volgende les dan met slide 9.

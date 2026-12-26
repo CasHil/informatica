@@ -283,12 +283,12 @@ Huiswerk: basis wat niet af is, plus eventueel opdracht 5 (ongeveer 8 minuten); 
 
 1. Waarom moet het een meerderheid van álle knopen zijn?
 2. Bij 7 knopen: wat is een meerderheid, en hoeveel mogen uitvallen?
-3. Van 6 knopen vallen er 3 uit. Kan de groep nog besluiten?
+3. Van 10 knopen vallen er 5 uit. Kan de groep nog besluiten?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden. Vraag 1 (doel 1): twee meerderheden delen altijd een knoop, dus niet twee verschillende besluiten. Bij de helft kunnen twee helften naast elkaar passen. Vraag 2 (doel 2): meerderheid 4, uitval 3. Vraag 3 (doel 3): nee, 3 werkende knopen is minder dan 4. Er wordt niets besloten: de kaart blijft vrij.
+Antwoorden. Vraag 1 (doel 1): twee meerderheden delen altijd een knoop, dus niet twee verschillende besluiten. Bij de helft kunnen twee helften naast elkaar passen. Vraag 2 (doel 2): meerderheid 4, uitval 3. Vraag 3 (doel 3): nee, een meerderheid is 6 en er werken er maar 5. Er wordt niets besloten: de kaart blijft vrij.
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan begin ik de volgende les met de animatie van slide 9 en vraag ik: welke knoop zit in beide groepen? Antwoorden als "een meerderheid is eerlijker" laten zien dat de kern ontbreekt.
 -->
 
