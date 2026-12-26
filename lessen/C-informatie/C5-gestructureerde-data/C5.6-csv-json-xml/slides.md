@@ -13,7 +13,7 @@ Drie bestanden, dezelfde gegevens. Welke kies jij?
 
 <!--
 Les C5.6. Vorige les: C5.5 Practicum SQL: van vraag naar query. Volgende les: E1.1 Een computer in lagen: van app tot chip (nieuw domein).
-Klaarleggen: wisbordjes en stiften, werkblad C5.6 (één per leerling; opdracht 1 bevat de drie bestanden op papier), exit-tickets. De map met leerlingen.csv, leerlingen.json, leerlingen.xml, cijfers.csv, cijfers.json en cijfers.xml op de computers (voor de begeleide inoefening en thuis).
+Klaarleggen: wisbordjes en stiften, werkblad C5.6 (één per leerling; opdracht 1 bevat de drie bestanden op papier), exit-tickets. De map met leerlingen.csv, leerlingen.json, leerlingen.xml, cijfers.csv, cijfers.json en cijfers.xml op de computers (voor opdracht 6 en voor thuis).
 In de eerste minuut: de werkbladen van het practicum C5.5 innemen (zie slide 2).
 -->
 
@@ -51,7 +51,7 @@ Maak in tweetallen opdracht 1. Jullie hebben vijf minuten.
 
 <!--
 ONTDEKKEN (0:04 tot 0:09). Deel het werkblad uit. Op het papier staan twee leerlingen (Sam en Noor) in drie bestandsvormen: CSV, JSON en XML. De namen zeg ik nog niet als vaknaam; ik zeg "bestand 1, 2 en 3".
-Zes vragen: a) streep Noors woonplaats aan in alle drie. b) hoe vaak staat het woord woonplaats erin? c) welk bestand lees je het makkelijkst? d) welk bestand is het kortst? e) Sam heeft twee cijfers (Wiskunde 6,5 en Engels 7,0): schrijf ze erbij in alle drie. f) bij welk bestand vond je e het lastigst?
+Opdracht 1a tot en met 1f. Laat a tot en met d snel maken (2 minuten). De meeste tijd is voor e: Sam krijgt twee cijfers, in elk van de drie bestanden.
 Loop rond. Verwacht bij e: in bestand 1 (CSV) weten leerlingen niet waar de cijfers heen moeten: ze maken extra kolommen of herhalen Sam. In bestand 2 en 3 (JSON, XML) zetten ze een lijst of tags in Sam.
 Zeg niets over "plat" of "genest". Vragen die helpen: "Waar zet je het tweede cijfer?" "Wat gebeurt er als Sam tien cijfers heeft?"
 -->
@@ -138,6 +138,7 @@ const stappen = [
 
 <!--
 UITLEG stap 1 en VOORDOEN (0:12 tot 0:16). Eén nieuw idee: csv.DictReader maakt van elke regel een dictionary, met de kopregel als sleutels. Eén klik per denkstap.
+Klik 1 tot en met 3 vlot achter elkaar: dit kennen ze.
 Klik 1: "csv is een bibliotheek, zoals random in D1.21. Ik haal hem binnen."
 Klik 2: "Eerst een lege lijst, zoals altijd."
 Klik 3: "Ik open het bestand, dat is D1.18."
@@ -208,7 +209,9 @@ Verschil met CSV: er hoeft niets met int() te gebeuren, want 8.5 is hier al een 
 clicks: 1
 ---
 
-# Welk vak is leerlingen[2]["cijfers"][1]["vak"]?
+# Welk vak geeft dit pad?
+
+`leerlingen[2]["cijfers"][1]["vak"]`
 
 Daan is de derde leerling in cijfers.json. Zijn cijfers: 4.5 Wiskunde, 6.0 Engels, 7.0 Informatica, 6.0 Wiskunde.
 
@@ -240,6 +243,8 @@ clicks: 3
   </cijfers>
 </leerling>
 ```
+
+`<klas>` is de begintag, `</klas>` de eindtag. De waarde staat ertussen.
 
 <!--
 UITLEG stap 3 (0:21 tot 0:23). Eén nieuw idee: XML schrijft elk ding tussen een begintag en een eindtag; ertussen staat de inhoud, en dat mag weer andere dingen zijn.
@@ -331,7 +336,7 @@ print(totaal)
 <Keuze :opties="['6', '7.0', '39.5', 'TypeError']" :goed="2" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:33). Werkblad opdracht 2. Computers aan, map met de bestanden.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:33). Werkblad opdracht 2. Alleen jouw computer staat aan. De leerlingen schrijven mee op het werkblad.
 2a ik doe (2 minuten): leerlingen.csv lezen en alle voornamen printen. Ik schrijf het programma van slide 7 op, met print(rij["voornaam"]) in de lus. Uitvoer: acht namen, Sam tot Fenna.
 2b wij doen (2 minuten): cijfers.json: alle cijfers van Noor printen. Help wie twijfelt met een vraag: "Wat weet je nu al?" De klas zegt de regels voor: leerlingen[1]["cijfers"], dan een lus. Uitvoer: 8.5, 9.0, 7.5, 8.5.
 2c jij doet (2 minuten): dit programma op papier, 2 minuten. Dan op het wisbordje, dan klikken.
@@ -358,7 +363,7 @@ Thuis havo: 4d. Thuis vwo: 5e en 5f.
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Anders doe ik eerst 2c klassikaal op het bord en kort ik de tijd in.
 Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan 4a (vwo: 3). Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Controle 4 fout: werk eerst met mij aan 3. Controle 5 fout: 4a (vwo 5a). Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Papier is de norm: opdracht 3, 4a tot en met 4c en 5a tot en met 5d zijn op papier. De computer is voor opdracht 6 en voor thuis.
 Havo: opdracht 3 (4 minuten), 4a (3 minuten), 4b en 4c (3 minuten). Vwo: opdracht 3 (3 minuten), 5a en 5b (4 minuten), 5c en 5d (4 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.

@@ -118,6 +118,8 @@ for c in ...........................:
 
 **c.** Schrijf op wat dit programma print.
 
+In `cijfers.csv` staan zes regels met Engels. De cijfers zijn 7.0, 9.0, 6.0, 5.5, 8.0 en 4.0.
+
 ```python
 import csv
 totaal = 0
@@ -229,7 +231,7 @@ Je maakt van `cijfers.csv` een JSON-bestand zoals `cijfers.json`: per leerling e
 
 ........................................................................................................
 
-**b.** Schrijf het programma.
+**b.** Schrijf het programma. Opslaan doe je met `json.dump(groepen, bestand, indent=2)`. Open het bestand met `"w"`.
 
 ## Tabel: aantal cijfers per leerling (voor 4a)
 

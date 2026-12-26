@@ -45,7 +45,7 @@ Woorden: **CSV**, **kopregel** (de eerste regel met de kolomnamen), **JSON**, **
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 4 minuten, en de klas zegt mee.
 
-> **Loopt de les uit?** Sla slide 11 en 12 over; de klas zag XML al op slide 4. Kort het zelfstandig werken in tot 8 minuten: havo opdracht 3 en 4a, vwo opdracht 3, 5a en 5b. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 11 en 12 over; de klas zag XML al op slide 4. Zeg dan bij slide 4: "In XML staat de waarde tussen een begintag en een eindtag." Kort het zelfstandig werken in tot 8 minuten: havo opdracht 3 en 4a, vwo opdracht 3, 5a en 5b. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -119,7 +119,7 @@ Wat de foute antwoorden betekenen:
 - Moment 4. B of C: kiest dingen in dingen, terwijl de klaslijst plat is. D: denkt dat een spreadsheet alleen eigen bestanden opent.
 - Moment 5. A (6): telt het aantal Engelse cijfers. B (7.0): pakt alleen het eerste. D: denkt dat `float` niet mag.
 
-**Slide 15, 6 minuten: werkblad opdracht 2.** Computers aan, met de map met de bestanden.
+**Slide 15, 6 minuten: werkblad opdracht 2.** Alleen jouw computer staat aan. De leerlingen schrijven mee op het werkblad.
 
 1. 2a (2 minuten): lees `leerlingen.csv` en print alle voornamen. Uitvoer: acht namen, Sam tot en met Fenna.
 2. 2b (2 minuten): de klas zegt de regels voor om de cijfers van Noor uit `cijfers.json` te printen. Help wie twijfelt met een vraag: "Wat weet je nu al?" Uitvoer: 8.5, 9.0, 7.5, 8.5.
@@ -144,7 +144,7 @@ De slide noemt de route: havo opdracht 3 en 4a tot en met 4c, vwo opdracht 3 en 
 | 5e, 5f | synthese | CSV naar JSON schrijven (computer) | overslaan | huiswerk |
 | 6 | synthese | Cijfers uit CSV per leerling groeperen | extra | extra |
 
-Wie bij moment 4 of 5 fout zat, begint met jou aan 4a (vwo: 3). Vraag bij het rondlopen "Waarom past juist deze vorm?" (opdracht 3), "Hoe controleer je dat?" (4a en 5a) of "Wat is je volgende stap?".
+Moment 4 fout: begin met jou aan 3. Moment 5 fout: 4a (vwo 5a). Vraag bij het rondlopen "Waarom past juist deze vorm?" (opdracht 3), "Hoe controleer je dat?" (4a en 5a) of "Wat is je volgende stap?".
 
 **Huiswerk:** havo ongeveer 15 minuten (4d, met 6 als extra), vwo ongeveer 20 minuten (5e en 5f, met 6 als extra). Zonder computer schrijft de leerling 4d of 5e op papier.
 
@@ -188,6 +188,6 @@ Na de les: vraag 1: XML, 4H … %, HTML … %, anders … %. Vraag 2: tekst … 
 - Python 3.8 of nieuwer met de ingebouwde bibliotheken `csv`, `json` en `xml.etree.ElementTree`.
 - De foutmelding `TypeError: can only concatenate str (not "int") to str` is gelijk in Python 3.8 en nieuwer.
 - SVG en RSS (slide 13) zijn XML-toepassingen, en Excel gebruikt bij Nederlandse regio-instellingen een puntkomma als scheidingsteken (opdracht 5c). Excel opent een CSV alleen direct in aparte kolommen als het scheidingsteken overeenkomt met de regio-instelling; een komma-CSV belandt bij direct openen in Nederlandse Excel vaak in één kolom en moet dan via Gegevens > Uit tekst/CSV worden geïmporteerd (bron: Microsoft Support, Import or export text (.txt or .csv) files; W3C SVG 2 (w3.org); RSS Advisory Board, RSS 2.0 Specification (rssboard.org), https://support.microsoft.com/en-us/office/import-or-export-text-txt-or-csv-files-5250ac4c-663c-47ce-937b-339e391393ba, geraadpleegd 2026-12-08).
-- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Per leerling een computer voor opdracht 2.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Per leerling een computer voor opdracht 6.
 - Op slide 4 en in opdracht 1 is de kolom `leerling_id` weggelaten om ruimte te besparen; de bestanden hebben hem wel.
 - Slide 4 is een klikanimatie: je kunt terugklikken en naar de slide springen.
