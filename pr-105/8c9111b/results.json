@@ -1,0 +1,2005 @@
+{
+  "version": 3,
+  "sha": "8c9111b742ab48f7326aabe2a545c1a95a9507df",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-105.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of B3.5 opens with what the student learns",
+      "path": "/les/B3.5/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je bepaalt of een automaat een regel aankan, en legt uit waarom.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je bepaalt of een automaat een regel aankan, en legt uit waarom.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een taal met regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Waarom mag 3+4 wel en 34 niet?"
+        }
+      ],
+      "path": "/dia/B4.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een taal met regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Waarom mag 3+4 wel en 34 niet?"
+        }
+      ],
+      "path": "/dia/B4.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een taal met regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Waarom mag 3+4 wel en 34 niet?"
+        }
+      ],
+      "path": "/dia/B4.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een taal met regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Waarom mag 3+4 wel en 34 niet?"
+        }
+      ],
+      "path": "/dia/B4.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat zegt de structuur van een woord?"
+        },
+        {
+          "kind": "added",
+          "text": "In 2+3*4 staan geen haakjes. Wat gaat eerst?"
+        }
+      ],
+      "path": "/dia/B4.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat zegt de structuur van een woord?"
+        },
+        {
+          "kind": "added",
+          "text": "In 2+3*4 staan geen haakjes. Wat gaat eerst?"
+        }
+      ],
+      "path": "/dia/B4.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat zegt de structuur van een woord?"
+        },
+        {
+          "kind": "added",
+          "text": "In 2+3*4 staan geen haakjes. Wat gaat eerst?"
+        }
+      ],
+      "path": "/dia/B4.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat zegt de structuur van een woord?"
+        },
+        {
+          "kind": "added",
+          "text": "In 2+3*4 staan geen haakjes. Wat gaat eerst?"
+        }
+      ],
+      "path": "/dia/B4.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een taal met regels: wat is een grammatica?"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een grammatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Afleiden en ontleedbomen"
+        },
+        {
+          "kind": "added",
+          "text": "Woorden maken met een grammatica: afleiden en ontleedbomen"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een taal met regels: wat is een grammatica?"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een grammatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Afleiden en ontleedbomen"
+        },
+        {
+          "kind": "added",
+          "text": "Woorden maken met een grammatica: afleiden en ontleedbomen"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "f. (I) Met k toestanden neem je k + 1 voorvoegsels (a0 tot en met ak), dus er eindigen altijd twee in dezelfde toestand, hoe groot k ook is. De rest van het argument verandert niet."
+        },
+        {
+          "kind": "added",
+          "text": "f. (I) Met k toestanden neem je k + 1 voorvoegsels: nul tot en met k keer (. Er eindigen dus altijd twee in dezelfde toestand, hoe groot k ook is. De rest van het argument verandert niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "g. (I) Nee. Voor elke n heb je oneindig veel toestanden nodig, en een eindige automaat heeft er een vast aantal."
+        },
+        {
+          "kind": "added",
+          "text": "g. (I) Nee. Hoe groter n, hoe meer toestanden je nodig hebt. Voor alle n samen is geen enkel vast aantal genoeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.1 Een taal met regels: wat is een grammatica?"
+        },
+        {
+          "kind": "added",
+          "text": "B4.1 Wat is een grammatica?"
+        }
+      ],
+      "path": "/les/B3.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "f. (I) Met k toestanden neem je k + 1 voorvoegsels (a0 tot en met ak), dus er eindigen altijd twee in dezelfde toestand, hoe groot k ook is. De rest van het argument verandert niet."
+        },
+        {
+          "kind": "added",
+          "text": "f. (I) Met k toestanden neem je k + 1 voorvoegsels: nul tot en met k keer (. Er eindigen dus altijd twee in dezelfde toestand, hoe groot k ook is. De rest van het argument verandert niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "g. (I) Nee. Voor elke n heb je oneindig veel toestanden nodig, en een eindige automaat heeft er een vast aantal."
+        },
+        {
+          "kind": "added",
+          "text": "g. (I) Nee. Hoe groter n, hoe meer toestanden je nodig hebt. Voor alle n samen is geen enkel vast aantal genoeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.1 Een taal met regels: wat is een grammatica?"
+        },
+        {
+          "kind": "added",
+          "text": "B4.1 Wat is een grammatica?"
+        }
+      ],
+      "path": "/les/B3.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        },
+        {
+          "before": "page-13-spot-9-before.png",
+          "after": "page-13-spot-9-after.png"
+        },
+        {
+          "before": "page-13-spot-10-before.png",
+          "after": "page-13-spot-10-after.png"
+        },
+        {
+          "before": "page-13-spot-11-before.png",
+          "after": "page-13-spot-11-after.png"
+        },
+        {
+          "before": "page-13-spot-12-before.png",
+          "after": "page-13-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.4 Van automaat naar programma"
+        },
+        {
+          "kind": "added",
+          "text": "B3.4 Een automaat programmeren in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.1 Een taal met regels: wat is een grammatica? (havo gaat van B3.4 direct naar B4.1)"
+        },
+        {
+          "kind": "added",
+          "text": "B4.1 Wat is een grammatica? (havo gaat van B3.4 direct naar B4.1)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, kladpapier voor slide 3, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling: het werkblad. Deel het pas uit bij slide 15: bovenaan staat het bewijs van slide 10."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling: een wisbordje met stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per tweetal kladpapier voor slide 3."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4, 2 minuten: \"Ik heb een woord dat jouw automaat niet kan: aaabbb.\" Laat voorspellen en klik het door de machine: bij de derde a ontbreekt de pijl."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4, 2 minuten: zeg de regel: eerst a's, dan evenveel b's, dus ook aaabbb. Laat voorspellen en klik het door de machine: bij de derde a ontbreekt de pijl."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Ik geef hem alleen a's: niets, a, aa, aaa. Vier voorvoegsels. Waar eindigt elk?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Het lege woord: hij staat nog in q0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Eén a: bijvoorbeeld q1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Twee a's: q2. Tot nu toe allemaal verschillend.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Drie a's. Vier voorvoegsels, drie toestanden: één toestand is dubbel. Hier a en aaa, allebei q1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Ik zet er een b achter. ab hoort erbij, aaab niet. Maar dezelfde toestand met dezelfde b geeft hetzelfde antwoord. Tegenspraak.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Stel dat het (( en ((( zijn: welke staart? Op het wisbordje (moment 4)."
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat het (( en ((( zijn: welke staart? Op het wisbordje (moment 4). Vraag daarna 1c mondeling: \"Waarom kan zo'n automaat dus niet bestaan?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vast? Eerst je buur, dan ik."
+        },
+        {
+          "kind": "removed",
+          "text": "Thuis: opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "Vast? Hint, dan je buur, dan ik."
+        },
+        {
+          "kind": "added",
+          "text": "Thuis basis: 1f en 5. Verdieping: 1f, 4d en 5."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Thuis: basis opdracht 1f en 5, verdieping opdracht 1f, 4d en 5. Wie thuis geen Python heeft, voorspelt 5a met een spoortabel en maakt 5b tot en met 5d op papier. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 Haakjes die kloppen (begeleid) in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "1 Haakjes die kloppen (begeleid) in de les; 1f thuis in de les; 1f thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.1 Een taal met regels: wat is een grammatica?"
+        },
+        {
+          "kind": "added",
+          "text": "B4.1 Wat is een grammatica?"
+        }
+      ],
+      "path": "/les/B3.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        },
+        {
+          "before": "page-14-spot-11-before.png",
+          "after": "page-14-spot-11-after.png"
+        },
+        {
+          "before": "page-14-spot-12-before.png",
+          "after": "page-14-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.4 Van automaat naar programma"
+        },
+        {
+          "kind": "added",
+          "text": "B3.4 Een automaat programmeren in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.1 Een taal met regels: wat is een grammatica? (havo gaat van B3.4 direct naar B4.1)"
+        },
+        {
+          "kind": "added",
+          "text": "B4.1 Wat is een grammatica? (havo gaat van B3.4 direct naar B4.1)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, kladpapier voor slide 3, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling: het werkblad. Deel het pas uit bij slide 15: bovenaan staat het bewijs van slide 10."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling: een wisbordje met stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per tweetal kladpapier voor slide 3."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4, 2 minuten: \"Ik heb een woord dat jouw automaat niet kan: aaabbb.\" Laat voorspellen en klik het door de machine: bij de derde a ontbreekt de pijl."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4, 2 minuten: zeg de regel: eerst a's, dan evenveel b's, dus ook aaabbb. Laat voorspellen en klik het door de machine: bij de derde a ontbreekt de pijl."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Ik geef hem alleen a's: niets, a, aa, aaa. Vier voorvoegsels. Waar eindigt elk?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Het lege woord: hij staat nog in q0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Eén a: bijvoorbeeld q1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Twee a's: q2. Tot nu toe allemaal verschillend.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Drie a's. Vier voorvoegsels, drie toestanden: één toestand is dubbel. Hier a en aaa, allebei q1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Ik zet er een b achter. ab hoort erbij, aaab niet. Maar dezelfde toestand met dezelfde b geeft hetzelfde antwoord. Tegenspraak.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Stel dat het (( en ((( zijn: welke staart? Op het wisbordje (moment 4)."
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat het (( en ((( zijn: welke staart? Op het wisbordje (moment 4). Vraag daarna 1c mondeling: \"Waarom kan zo'n automaat dus niet bestaan?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vast? Eerst je buur, dan ik."
+        },
+        {
+          "kind": "removed",
+          "text": "Thuis: opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "Vast? Hint, dan je buur, dan ik."
+        },
+        {
+          "kind": "added",
+          "text": "Thuis basis: 1f en 5. Verdieping: 1f, 4d en 5."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Thuis: basis opdracht 1f en 5, verdieping opdracht 1f, 4d en 5. Wie thuis geen Python heeft, voorspelt 5a met een spoortabel en maakt 5b tot en met 5d op papier. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 Haakjes die kloppen (begeleid) in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "1 Haakjes die kloppen (begeleid) in de les; 1f thuis in de les; 1f thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.1 Een taal met regels: wat is een grammatica?"
+        },
+        {
+          "kind": "added",
+          "text": "B4.1 Wat is een grammatica?"
+        }
+      ],
+      "path": "/les/B3.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je bepaalt of een automaat een regel aankan, en legt uit waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul in."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het argument eerst zelf op de achterkant, voor k toestanden. Kom je er niet uit, vul dan de zinnen hieronder in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kan de automaat vastzitten (geen pijl hebben) terwijl hij een voorvoegsel ai leest? Leg uit waarom niet."
+        },
+        {
+          "kind": "added",
+          "text": "Kan de automaat vastzitten (geen pijl hebben) terwijl hij een voorvoegsel ai leest? Leg uit waarom niet. Tip: welk goed woord begint met ai?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Deze functie controleert of haakjes kloppen. Typ hem over."
+        },
+        {
+          "kind": "added",
+          "text": "Deze functie controleert of haakjes kloppen. Typ hem over. Geen computer thuis? Doe a tot en met d op papier. Maak voor a een spoortabel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een automaat leest een binair getal van links naar rechts, bijvoorbeeld 110 voor 6. Hij accepteert het getal als het deelbaar is door 3. De toestand is de rest na delen door 3: r0, r1 of r2 (hier staat r dus voor rest). Begintoestand en eindtoestand zijn r0. Lees je het cijfer d in rest r, dan wordt de nieuwe rest (2 × r + d) mod 3. Hier is mod 3 de rest na delen door 3: 7 mod 3 = 1."
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat leest een binair getal van links naar rechts, bijvoorbeeld 110 voor 6. Hij accepteert het getal als het deelbaar is door 3. De toestand is de rest na delen door 3: r0, r1 of r2 (hier staat r dus voor rest). Begintoestand en eindtoestand zijn r0. Binair telt elk cijfer dubbel zo zwaar als het cijfer rechts ervan: 110 is 4 + 2 + 0 = 6. Lees je het cijfer d in rest r, dan wordt de nieuwe rest (2 × r + d) mod 3. Hier is mod 3 de rest na delen door 3: 7 mod 3 = 1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Een voorvoegsel is een begin. Begin met het lege woord."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij b: hoeveel ) heeft (( nodig om te kloppen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Wat moet de automaat onthouden? Kan dat getal steeds groter worden?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij a: stel dat je al heel veel tekens hebt gelezen. Wat moet je dan nog weten?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Volg aabb met je vinger. Wat weet je in elke toestand?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Tel apart de q-toestanden en de r-toestanden. Doe dat voor n tot en met 3."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Leg het kader bovenaan ernaast. Daar was k gelijk aan 3."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij 1: tel a⁰ tot en met a³. Zijn dat er drie of vier?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Houd aantal bij naast elk teken van de tekst."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij \"())(\": aantal wordt 1, 0 en dan -1. Wat doet de functie dan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Neem r1 en cijfer 0. Reken uit: 2 × 1 + 0."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Rij r0: cijfer 0 geeft r0, cijfer 1 geeft r1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.1 Een taal met regels: wat is een grammatica?"
+        },
+        {
+          "kind": "added",
+          "text": "B4.1 Wat is een grammatica?"
+        }
+      ],
+      "path": "/les/B3.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je bepaalt of een automaat een regel aankan, en legt uit waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul in."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het argument eerst zelf op de achterkant, voor k toestanden. Kom je er niet uit, vul dan de zinnen hieronder in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kan de automaat vastzitten (geen pijl hebben) terwijl hij een voorvoegsel ai leest? Leg uit waarom niet."
+        },
+        {
+          "kind": "added",
+          "text": "Kan de automaat vastzitten (geen pijl hebben) terwijl hij een voorvoegsel ai leest? Leg uit waarom niet. Tip: welk goed woord begint met ai?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Deze functie controleert of haakjes kloppen. Typ hem over."
+        },
+        {
+          "kind": "added",
+          "text": "Deze functie controleert of haakjes kloppen. Typ hem over. Geen computer thuis? Doe a tot en met d op papier. Maak voor a een spoortabel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een automaat leest een binair getal van links naar rechts, bijvoorbeeld 110 voor 6. Hij accepteert het getal als het deelbaar is door 3. De toestand is de rest na delen door 3: r0, r1 of r2 (hier staat r dus voor rest). Begintoestand en eindtoestand zijn r0. Lees je het cijfer d in rest r, dan wordt de nieuwe rest (2 × r + d) mod 3. Hier is mod 3 de rest na delen door 3: 7 mod 3 = 1."
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat leest een binair getal van links naar rechts, bijvoorbeeld 110 voor 6. Hij accepteert het getal als het deelbaar is door 3. De toestand is de rest na delen door 3: r0, r1 of r2 (hier staat r dus voor rest). Begintoestand en eindtoestand zijn r0. Binair telt elk cijfer dubbel zo zwaar als het cijfer rechts ervan: 110 is 4 + 2 + 0 = 6. Lees je het cijfer d in rest r, dan wordt de nieuwe rest (2 × r + d) mod 3. Hier is mod 3 de rest na delen door 3: 7 mod 3 = 1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Een voorvoegsel is een begin. Begin met het lege woord."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij b: hoeveel ) heeft (( nodig om te kloppen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Wat moet de automaat onthouden? Kan dat getal steeds groter worden?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij a: stel dat je al heel veel tekens hebt gelezen. Wat moet je dan nog weten?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Volg aabb met je vinger. Wat weet je in elke toestand?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Tel apart de q-toestanden en de r-toestanden. Doe dat voor n tot en met 3."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Leg het kader bovenaan ernaast. Daar was k gelijk aan 3."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij 1: tel a⁰ tot en met a³. Zijn dat er drie of vier?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Houd aantal bij naast elk teken van de tekst."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij \"())(\": aantal wordt 1, 0 en dan -1. Wat doet de functie dan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Neem r1 en cijfer 0. Reken uit: 2 × 1 + 0."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Rij r0: cijfer 0 geeft r0, cijfer 1 geeft r1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.1 Een taal met regels: wat is een grammatica?"
+        },
+        {
+          "kind": "added",
+          "text": "B4.1 Wat is een grammatica?"
+        }
+      ],
+      "path": "/les/B3.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B4.1 Een taal met regels: wat is een grammatica?"
+        },
+        {
+          "kind": "added",
+          "text": "B4.1 Wat is een grammatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B4.1: Een taal met regels"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B4.1: Wat is een grammatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Let op de volgorde: steeds het meest linkse hoofdletterwoord."
+        },
+        {
+          "kind": "added",
+          "text": "Let op de volgorde: steeds de meest linkse nonterminal. A, B en C zijn terminals."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Bijvoorbeeld, met startsymbool GETAL:"
+        },
+        {
+          "kind": "added",
+          "text": "GETAL → NULLEN | NIETNUL | NIETNUL CIJFERS"
+        },
+        {
+          "kind": "added",
+          "text": "NULLEN → 0 | 0 NULLEN"
+        },
+        {
+          "kind": "added",
+          "text": "CIJFERS → CIJFER | CIJFER CIJFERS"
+        },
+        {
+          "kind": "added",
+          "text": "NIETNUL → 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9"
+        },
+        {
+          "kind": "added",
+          "text": "CIJFER → 0 | NIETNUL"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.2 Afleiden en ontleedbomen"
+        },
+        {
+          "kind": "added",
+          "text": "B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen"
+        }
+      ],
+      "path": "/les/B4.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B4.1 Een taal met regels: wat is een grammatica?"
+        },
+        {
+          "kind": "added",
+          "text": "B4.1 Wat is een grammatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B4.1: Een taal met regels"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B4.1: Wat is een grammatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Let op de volgorde: steeds het meest linkse hoofdletterwoord."
+        },
+        {
+          "kind": "added",
+          "text": "Let op de volgorde: steeds de meest linkse nonterminal. A, B en C zijn terminals."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Bijvoorbeeld, met startsymbool GETAL:"
+        },
+        {
+          "kind": "added",
+          "text": "GETAL → NULLEN | NIETNUL | NIETNUL CIJFERS"
+        },
+        {
+          "kind": "added",
+          "text": "NULLEN → 0 | 0 NULLEN"
+        },
+        {
+          "kind": "added",
+          "text": "CIJFERS → CIJFER | CIJFER CIJFERS"
+        },
+        {
+          "kind": "added",
+          "text": "NIETNUL → 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9"
+        },
+        {
+          "kind": "added",
+          "text": "CIJFER → 0 | NIETNUL"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.2 Afleiden en ontleedbomen"
+        },
+        {
+          "kind": "added",
+          "text": "B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen"
+        }
+      ],
+      "path": "/les/B4.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B4.1 Een taal met regels: wat is een grammatica?"
+        },
+        {
+          "kind": "added",
+          "text": "B4.1 Wat is een grammatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.4 Van automaat naar programma (vwo: daarna B3.5 Wat een eindige automaat niet kan)"
+        },
+        {
+          "kind": "added",
+          "text": "B3.4 Een automaat programmeren in Python (vwo: daarna B3.5 Wat een eindige automaat niet kan)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.2 Afleiden en ontleedbomen"
+        },
+        {
+          "kind": "added",
+          "text": "B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Op de slides heet een nonterminal ook \"hoofdletterwoord\", als hulp. De vaste term blijft nonterminal."
+        },
+        {
+          "kind": "removed",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Op de slides heet een nonterminal ook \"hoofdletterwoord\", als hulp. De vaste term blijft nonterminal. In de Stallingtaal zijn de hoofdletters A, B en C terminals."
+        },
+        {
+          "kind": "added",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "added",
+          "text": "De dia's."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling: het werkblad. Deel het pas uit bij slide 15: bovenaan staat wat de regels betekenen."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling: een wisbordje met stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De foutmeldingen op slide 2 en 17 zijn van Python 3.11 en nieuwer. Slide 2: cannot assign to literal here. Maybe you meant '==' instead of '='?; oudere versies zeggen alleen cannot assign to literal. Bij 007 kan de tekst in oudere versies afwijken, maar de boodschap is dezelfde: voorloopnullen mogen niet."
+        },
+        {
+          "kind": "added",
+          "text": "De foutmeldingen op slide 2 en 17 zijn van Python 3.11 en nieuwer. Slide 2: cannot assign to literal here. Maybe you meant '==' instead of '='?; oudere versies zeggen alleen cannot assign to literal. Bij 007 kan de tekst in oudere versies afwijken, maar de boodschap is dezelfde: na een 0 vooraan mogen alleen nullen komen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Ik begin bij SOM, het startsymbool: daar begint elk woord. Is dit al een woord? Nee, er staat een nonterminal.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik wil een plus, dus ik kies SOM → CIJFER + SOM. SOM gaat weg, de rechterkant komt ervoor in de plaats.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Het meest linkse hoofdletterwoord is CIJFER. Ik wil 3: CIJFER → 3.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Er staat nog een SOM. Ik wil geen plus meer, dus SOM → CIJFER.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Nog één CIJFER: ik kies 4. Alleen terminals: 3+4 is een woord van de Somtaal.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Samen: C99 in tweetallen (opdracht 1b). Help wie twijfelt met een vraag: \"Wat weet je nu al?\" of \"Welk hoofdletterwoord staat het meest links?\""
+        },
+        {
+          "kind": "added",
+          "text": "Samen: C99 in tweetallen (opdracht 1b). Help wie twijfelt met een vraag: \"Wat weet je nu al?\" of \"Welke nonterminal staat het meest links?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vast? Eerst je buur, dan ik."
+        },
+        {
+          "kind": "removed",
+          "text": "Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Vast? Hint, dan je buur, dan ik."
+        },
+        {
+          "kind": "added",
+          "text": "Lastig? Begin met opdracht 2. Klaar? Opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Thuis havo: 4c, 5b en 5c. Vwo: 4c, 5 en 6c."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo de rest van opdracht 4 en 5, ongeveer 10 minuten; vwo de rest van opdracht 6 en opdracht 5, ongeveer 15 minuten. Wie bij moment 4 of 5 onder de 80% zat, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 2 en 3) of \"Hoe controleer je dat?\" (opdracht 4 en 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo opdracht 4c, 5b en 5c, ongeveer 10 minuten; vwo opdracht 4c, 5 en 6c, ongeveer 15 minuten. Wie klaar is, maakt opdracht 7. Wie bij moment 4 of 5 onder de 80% zat, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 2 en 3) of \"Hoe controleer je dat?\" (opdracht 4 en 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Vast bij 6b? \"Je hebt ab en je wilt aabb. Waar komt de nieuwe a, en waar de nieuwe b?\" Vast bij 6c? \"Hoeveel a's en hoeveel b's komen er bij elke regel bij?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.2 Afleiden en ontleedbomen"
+        },
+        {
+          "kind": "added",
+          "text": "B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen"
+        }
+      ],
+      "path": "/les/B4.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B4.1 Een taal met regels: wat is een grammatica?"
+        },
+        {
+          "kind": "added",
+          "text": "B4.1 Wat is een grammatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.4 Van automaat naar programma (vwo: daarna B3.5 Wat een eindige automaat niet kan)"
+        },
+        {
+          "kind": "added",
+          "text": "B3.4 Een automaat programmeren in Python (vwo: daarna B3.5 Wat een eindige automaat niet kan)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.2 Afleiden en ontleedbomen"
+        },
+        {
+          "kind": "added",
+          "text": "B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Op de slides heet een nonterminal ook \"hoofdletterwoord\", als hulp. De vaste term blijft nonterminal."
+        },
+        {
+          "kind": "removed",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Op de slides heet een nonterminal ook \"hoofdletterwoord\", als hulp. De vaste term blijft nonterminal. In de Stallingtaal zijn de hoofdletters A, B en C terminals."
+        },
+        {
+          "kind": "added",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "added",
+          "text": "De dia's."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling: het werkblad. Deel het pas uit bij slide 15: bovenaan staat wat de regels betekenen."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling: een wisbordje met stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De foutmeldingen op slide 2 en 17 zijn van Python 3.11 en nieuwer. Slide 2: cannot assign to literal here. Maybe you meant '==' instead of '='?; oudere versies zeggen alleen cannot assign to literal. Bij 007 kan de tekst in oudere versies afwijken, maar de boodschap is dezelfde: voorloopnullen mogen niet."
+        },
+        {
+          "kind": "added",
+          "text": "De foutmeldingen op slide 2 en 17 zijn van Python 3.11 en nieuwer. Slide 2: cannot assign to literal here. Maybe you meant '==' instead of '='?; oudere versies zeggen alleen cannot assign to literal. Bij 007 kan de tekst in oudere versies afwijken, maar de boodschap is dezelfde: na een 0 vooraan mogen alleen nullen komen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Ik begin bij SOM, het startsymbool: daar begint elk woord. Is dit al een woord? Nee, er staat een nonterminal.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik wil een plus, dus ik kies SOM → CIJFER + SOM. SOM gaat weg, de rechterkant komt ervoor in de plaats.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Het meest linkse hoofdletterwoord is CIJFER. Ik wil 3: CIJFER → 3.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Er staat nog een SOM. Ik wil geen plus meer, dus SOM → CIJFER.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Nog één CIJFER: ik kies 4. Alleen terminals: 3+4 is een woord van de Somtaal.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Samen: C99 in tweetallen (opdracht 1b). Help wie twijfelt met een vraag: \"Wat weet je nu al?\" of \"Welk hoofdletterwoord staat het meest links?\""
+        },
+        {
+          "kind": "added",
+          "text": "Samen: C99 in tweetallen (opdracht 1b). Help wie twijfelt met een vraag: \"Wat weet je nu al?\" of \"Welke nonterminal staat het meest links?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vast? Eerst je buur, dan ik."
+        },
+        {
+          "kind": "removed",
+          "text": "Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Vast? Hint, dan je buur, dan ik."
+        },
+        {
+          "kind": "added",
+          "text": "Lastig? Begin met opdracht 2. Klaar? Opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Thuis havo: 4c, 5b en 5c. Vwo: 4c, 5 en 6c."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo de rest van opdracht 4 en 5, ongeveer 10 minuten; vwo de rest van opdracht 6 en opdracht 5, ongeveer 15 minuten. Wie bij moment 4 of 5 onder de 80% zat, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 2 en 3) of \"Hoe controleer je dat?\" (opdracht 4 en 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo opdracht 4c, 5b en 5c, ongeveer 10 minuten; vwo opdracht 4c, 5 en 6c, ongeveer 15 minuten. Wie klaar is, maakt opdracht 7. Wie bij moment 4 of 5 onder de 80% zat, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 2 en 3) of \"Hoe controleer je dat?\" (opdracht 4 en 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Vast bij 6b? \"Je hebt ab en je wilt aabb. Waar komt de nieuwe a, en waar de nieuwe b?\" Vast bij 6c? \"Hoeveel a's en hoeveel b's komen er bij elke regel bij?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B4.2 Afleiden en ontleedbomen"
+        },
+        {
+          "kind": "added",
+          "text": "B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen"
+        }
+      ],
+      "path": "/les/B4.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
