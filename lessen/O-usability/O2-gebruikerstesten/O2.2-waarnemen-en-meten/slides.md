@@ -321,7 +321,7 @@ layout: end
 
 # Wat zeggen al die getallen?
 
-Volgende les: van resultaten naar verbeterpunten
+Volgende les: van testresultaten naar verbeterpunten
 
 <!--
 AFSLUITING (0:49 tot 0:50). Je hebt nu vijf telbladen en vijf scores. Welke problemen zitten erachter, en welke verbeter je eerst? Dat is O2.3.
