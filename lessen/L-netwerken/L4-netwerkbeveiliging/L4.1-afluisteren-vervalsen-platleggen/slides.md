@@ -12,7 +12,7 @@ layout: cover
 Wie zit er onderweg?
 
 <!--
-Les L4.1. Vorige les in het thema: L3.1 (client-server, peer-to-peer, cloud). Volgende les: L4.2 (verdedigen).
+Les L4.1. Vorige les in het thema: L3.1 (client-server, peer-to-peer, cloud). Volgende les: L4.2 (een netwerk beveiligen).
 Dit is een conceptuele les over wat aanvallers kunnen, zodat je ze kunt tegenhouden. Er komt geen gereedschap, geen stappenplan en geen opdracht om iets uit te proberen op een echt systeem.
 Klaarleggen: wisbordjes en stiften, werkblad L4.1 (één per leerling), exit-tickets.
 -->
@@ -369,7 +369,7 @@ layout: end
 
 # Wat helpt tegen welke aanval?
 
-Volgende les: verdedigen
+Volgende les: een netwerk beveiligen
 
 <!--
 AFSLUITING (0:49). Vooruitblik op L4.2: "Tegen lezen, veranderen, vervalsen en platleggen: welke maatregel past bij welke?" L4.2 begint met een portier die alleen de buitenkant van een pakketje ziet.
