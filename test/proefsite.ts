@@ -135,7 +135,7 @@ export function maakProefsite(): Proefsite {
     writeFileSync(join(root, pad), tekst)
   }
   const lees = (pad: string) => readFileSync(join(root, pad), 'utf8')
-  for (const f of ['site.mjs', 'vis-data.mjs', 'paden.mjs', 'kop.mjs', 'chromium.mjs', 'eindtermen.ts', 'site.css', 'lesgolf.svg', 'toets']) cpSync(join(REPO, 'scripts', f), join(root, 'scripts', f), { recursive: true })
+  for (const f of ['site.mjs', 'vis-data.mjs', 'paden.mjs', 'kop.mjs', 'chromium.mjs', 'eindtermen.ts', 'lesopbouw.ts', 'site.css', 'lesgolf.svg', 'toets']) cpSync(join(REPO, 'scripts', f), join(root, 'scripts', f), { recursive: true })
   for (const f of ['site.json', 'eindtermen.json', 'package.json']) cpSync(join(REPO, f), join(root, f))
   zet('scripts/vis-bouw.mjs', NEPBOUW_VIS)
   zet('scripts/site-dia.mjs', NEPBOUW_DIA)
