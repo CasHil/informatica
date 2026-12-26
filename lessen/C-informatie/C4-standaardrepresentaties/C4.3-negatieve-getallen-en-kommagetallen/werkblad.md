@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: lees en schrijf een byte
 
-> **Zo werkt een byte met min-teken.** Dezelfde byte kun je op twee manieren lezen: 11111111 is gewoon 255 en met min-teken -1. Met min-teken zijn de plekken zijn **-128**, 64, 32, 16, 8, 4, 2 en 1. Staat er vooraan een 1, dan telt -128 mee. Een negatief getal schrijf je in drie stappen:
+> **Zo werkt een byte met min-teken.** Dezelfde byte kun je op twee manieren lezen: 11111111 is gewoon 255 en met min-teken -1. Met min-teken zijn de plekken **-128**, 64, 32, 16, 8, 4, 2 en 1. Staat er vooraan een 1, dan telt -128 mee. Een negatief getal schrijf je in drie stappen:
 >
 > 1. Schrijf het getal zonder min-teken als byte.
 > 2. Draai alle bits om.
