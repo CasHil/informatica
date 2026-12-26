@@ -1,0 +1,2105 @@
+{
+  "version": 3,
+  "sha": "cb006fb201a50f9200dbb55cd815164bba550132",
+  "baseSha": "8034bbd9b7f32636770feff31ee9d82c1ac9b4dd",
+  "preview": "https://pr-233.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of R2.3 opens with what the student learns",
+      "path": "/les/R2.3/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je zoekt uit hoe goed een model van afkoelende thee bij metingen past.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je zoekt uit hoe goed een model van afkoelende thee bij metingen past.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        },
+        {
+          "before": "page-1-spot-3-before.png",
+          "after": "page-1-spot-3-after.png"
+        },
+        {
+          "before": "page-1-spot-4-before.png",
+          "after": "page-1-spot-4-after.png"
+        },
+        {
+          "before": "page-1-spot-5-before.png",
+          "after": "page-1-spot-5-after.png"
+        },
+        {
+          "before": "page-1-spot-6-before.png",
+          "after": "page-1-spot-6-after.png"
+        },
+        {
+          "before": "page-1-spot-7-before.png",
+          "after": "page-1-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden R2.3: Klopt het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden R2.3: Klopt het model? Vergelijken met metingen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T2) Een waarde tussen 0,025 en 0,030, bijvoorbeeld 0,027 of 0,028; goed als de leerling uitlegt dat daar de afwijking laag is en 0,030 maar iets slechter is dan 0,025. Met factor = 0,027 is de gemiddelde afwijking 0,57. Niet goed: 0,040 (waarden aan de verkeerde kant), of \"0,025, want die is het laagst\" zonder verder te zoeken."
+        },
+        {
+          "kind": "added",
+          "text": "c. (T2) Ja, 0,027 ligt tussen 0,020 en 0,030. Met factor = 0,027 is de gemiddelde afwijking 0,57."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De afwijkingen voor het glas met factor = 0,028 zijn 0,0 · +3,7 · +5,7 · +7,2 · +8,2 · +8,9 · +8,4 · +8,4 · +8,5 · +8,0 · +7,9 · +7,7 · +6,7 (gemiddelde afwijking 6,9 graden)."
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T2) Alle afwijkingen zijn plus (op minuut 0 na, daar is het 0): het model zit steeds te hoog."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (I) Sneller: het model met factor = 0,028 zit steeds te hoog."
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) Groter dan 0,028. Een grotere factor laat de temperatuur sneller dalen. De computer vindt factor = 0,039 met een gemiddelde afwijking van 0,3 graden."
+        },
+        {
+          "kind": "added",
+          "text": "De afwijkingen voor de thermosbeker met factor = 0,028 zijn 0,0 · −5,3 · −9,3 · −12,8 · −14,8 · −17,6 · −18,6 · −20,1 · −21,0 · −21,0 · −21,6 · −21,3 · −21,3 (gemiddelde afwijking 15,7 graden)."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Alle afwijkingen zijn min (op minuut 0 na): het model zit steeds te laag."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Langzamer."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Kleiner dan 0,028: een kleinere factor laat de temperatuur langzamer dalen. De computer vindt 0,012."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Nee. Elke meting apart vraagt een iets andere factor. Minuut 5 (80,0 graden) past bij een factor van 0,0304, minuut 60 (33,5 graden) bij 0,0271. Eén factor kan niet allebei zijn. De metingen schommelen ook en zijn afgerond op een halve graad. Een goed antwoord noemt twee metingen die een andere factor vragen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Een waarde tussen 0,025 en 0,030 (bijvoorbeeld 0,027 of 0,028), want de laagste afwijking zit bij 0,025 en 0,030 is maar weinig slechter (doel 2). Ook goed: \"kleiner dan 0,030 en groter dan 0,020\". Veelgemaakte antwoorden: 0,035 of hoger (de verkeerde kant op) en 0,025 (de beste uit de tabel, zonder te zoeken)."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Tussen 0,015 en 0,020, bijvoorbeeld 0,017, want 0,015 heeft de kleinste afwijking en 0,020 is beter dan 0,010 (doel 2). Ook goed: tussen 0,010 en 0,020. Veelgemaakte antwoorden: 0,025 of hoger (de verkeerde kant op) en 0,015 (de beste van de drie, zonder te zoeken)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De metingen laten toevallig zien dat het model, met een stijve factor, in het begin iets te hoog en later iets te laag zit (zie de afwijkingen bij factor = 0,028: eerst +0,7, later tot −2,0). Dat is een patroon in de afwijkingen: het zegt dat het model iets mist. In deze les komt dat alleen voor bij het glas (opdracht 4)."
+        },
+        {
+          "kind": "added",
+          "text": "De metingen laten toevallig zien dat het model, met een stijve factor, in het begin iets te hoog en later iets te laag zit (zie de afwijkingen bij factor = 0,028: eerst +0,7, later tot −2,0). Dat is een patroon in de afwijkingen: het zegt dat het model iets mist. In deze les komt dat alleen voor bij het glas (slide 15)."
+        }
+      ],
+      "path": "/les/R2.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        },
+        {
+          "before": "page-2-spot-4-before.png",
+          "after": "page-2-spot-4-after.png"
+        },
+        {
+          "before": "page-2-spot-5-before.png",
+          "after": "page-2-spot-5-after.png"
+        },
+        {
+          "before": "page-2-spot-6-before.png",
+          "after": "page-2-spot-6-after.png"
+        },
+        {
+          "before": "page-2-spot-7-before.png",
+          "after": "page-2-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden R2.3: Klopt het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden R2.3: Klopt het model? Vergelijken met metingen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T2) Een waarde tussen 0,025 en 0,030, bijvoorbeeld 0,027 of 0,028; goed als de leerling uitlegt dat daar de afwijking laag is en 0,030 maar iets slechter is dan 0,025. Met factor = 0,027 is de gemiddelde afwijking 0,57. Niet goed: 0,040 (waarden aan de verkeerde kant), of \"0,025, want die is het laagst\" zonder verder te zoeken."
+        },
+        {
+          "kind": "added",
+          "text": "c. (T2) Ja, 0,027 ligt tussen 0,020 en 0,030. Met factor = 0,027 is de gemiddelde afwijking 0,57."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De afwijkingen voor het glas met factor = 0,028 zijn 0,0 · +3,7 · +5,7 · +7,2 · +8,2 · +8,9 · +8,4 · +8,4 · +8,5 · +8,0 · +7,9 · +7,7 · +6,7 (gemiddelde afwijking 6,9 graden)."
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T2) Alle afwijkingen zijn plus (op minuut 0 na, daar is het 0): het model zit steeds te hoog."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (I) Sneller: het model met factor = 0,028 zit steeds te hoog."
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) Groter dan 0,028. Een grotere factor laat de temperatuur sneller dalen. De computer vindt factor = 0,039 met een gemiddelde afwijking van 0,3 graden."
+        },
+        {
+          "kind": "added",
+          "text": "De afwijkingen voor de thermosbeker met factor = 0,028 zijn 0,0 · −5,3 · −9,3 · −12,8 · −14,8 · −17,6 · −18,6 · −20,1 · −21,0 · −21,0 · −21,6 · −21,3 · −21,3 (gemiddelde afwijking 15,7 graden)."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Alle afwijkingen zijn min (op minuut 0 na): het model zit steeds te laag."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Langzamer."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Kleiner dan 0,028: een kleinere factor laat de temperatuur langzamer dalen. De computer vindt 0,012."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Nee. Elke meting apart vraagt een iets andere factor. Minuut 5 (80,0 graden) past bij een factor van 0,0304, minuut 60 (33,5 graden) bij 0,0271. Eén factor kan niet allebei zijn. De metingen schommelen ook en zijn afgerond op een halve graad. Een goed antwoord noemt twee metingen die een andere factor vragen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Een waarde tussen 0,025 en 0,030 (bijvoorbeeld 0,027 of 0,028), want de laagste afwijking zit bij 0,025 en 0,030 is maar weinig slechter (doel 2). Ook goed: \"kleiner dan 0,030 en groter dan 0,020\". Veelgemaakte antwoorden: 0,035 of hoger (de verkeerde kant op) en 0,025 (de beste uit de tabel, zonder te zoeken)."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Tussen 0,015 en 0,020, bijvoorbeeld 0,017, want 0,015 heeft de kleinste afwijking en 0,020 is beter dan 0,010 (doel 2). Ook goed: tussen 0,010 en 0,020. Veelgemaakte antwoorden: 0,025 of hoger (de verkeerde kant op) en 0,015 (de beste van de drie, zonder te zoeken)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De metingen laten toevallig zien dat het model, met een stijve factor, in het begin iets te hoog en later iets te laag zit (zie de afwijkingen bij factor = 0,028: eerst +0,7, later tot −2,0). Dat is een patroon in de afwijkingen: het zegt dat het model iets mist. In deze les komt dat alleen voor bij het glas (opdracht 4)."
+        },
+        {
+          "kind": "added",
+          "text": "De metingen laten toevallig zien dat het model, met een stijve factor, in het begin iets te hoog en later iets te laag zit (zie de afwijkingen bij factor = 0,028: eerst +0,7, later tot −2,0). Dat is een patroon in de afwijkingen: het zegt dat het model iets mist. In deze les komt dat alleen voor bij het glas (slide 15)."
+        }
+      ],
+      "path": "/les/R2.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        },
+        {
+          "before": "page-3-spot-4-before.png",
+          "after": "page-3-spot-4-after.png"
+        },
+        {
+          "before": "page-3-spot-5-before.png",
+          "after": "page-3-spot-5-after.png"
+        },
+        {
+          "before": "page-3-spot-6-before.png",
+          "after": "page-3-spot-6-after.png"
+        },
+        {
+          "before": "page-3-spot-7-before.png",
+          "after": "page-3-spot-7-after.png"
+        },
+        {
+          "before": "page-3-spot-8-before.png",
+          "after": "page-3-spot-8-after.png"
+        },
+        {
+          "before": "page-3-spot-9-before.png",
+          "after": "page-3-spot-9-after.png"
+        },
+        {
+          "before": "page-3-spot-10-before.png",
+          "after": "page-3-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R2.4 Proeven doen met een simulatie"
+        },
+        {
+          "kind": "added",
+          "text": "R2.4 Experimenteren met een simulatie"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het pas uit op slide 16: het kader verklapt hoe je de getallen samenvat."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Uitleg: een ander glas slide 15"
+        },
+        {
+          "kind": "added",
+          "text": "Uitleg: een glas slide 15"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Ik doe, wij doen, jij doet: opdracht 1"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Deelt werkblad uit; samen opdracht 1"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Je hebt nu twaalf getallen per model. Hoe maak je daar één getal van?\" Tweetallen, 30 seconden. Laat twee of drie ideeën horen; \"optellen\" laat je even liggen."
+        },
+        {
+          "kind": "added",
+          "text": "\"Je hebt nu dertien getallen per model. Hoe maak je daar één getal van?\" Tweetallen, 30 seconden. Laat twee of drie ideeën horen; \"optellen\" laat je even liggen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 en 2 \"Wat het model zegt en wat we maten, op dezelfde minuten. Plek 0 hoort bij plek 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik begin met totaal 0, net als bij het optellen van een lijst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 en 5 \"Punt 0: 72 min 72 is 0. abs van 0 is 0, het totaal blijft 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 en 7 \"Punt 1: 58 min 60 is min 2. abs maakt er 2 van. Totaal 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 en 9 \"Punt 2: 48 min 51 is min 3. abs: 3. Totaal 5.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 en 11 \"Punt 3: 41 min 43,5 is min 2,5. abs: 2,5. Totaal 7,5.\""
+        },
+        {
+          "kind": "removed",
+          "text": "12 \"Delen door 4: 1,875. Gemiddeld zit dit model 1,9 graden ernaast.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 4a. Wie klaar is, maakt opdracht 4 of 7a. De eerste twee minuten werkt iedereen alleen."
+        },
+        {
+          "kind": "added",
+          "text": "Iedereen maakt opdracht 2 en 3. Wie klaar is: havo opdracht 4, vwo opdracht 6. Alles kan op papier. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint achter op het werkblad, dan je buur, dan jij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Het glas huiswerk 4a in de les, 4b en 4c huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "4 De thermosbeker klaar of huiswerk huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 Kwadraten niet huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "6 Kwadraten niet klaar of huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 35 minuten. Wie thuis geen computer heeft, doet opdracht 5a op papier."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 40 minuten. Wie thuis geen computer heeft, doet opdracht 5a op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Factor 0,025 geeft 1,7, factor 0,030 geeft 2,0 en factor 0,035 geeft 5,1. Wat probeer je nu? (doel 2, antwoord een waarde tussen 0,025 en 0,030)"
+        },
+        {
+          "kind": "added",
+          "text": "Soep: factor 0,010 geeft afwijking 3,2, factor 0,015 geeft 0,9 en 0,020 geeft 1,6. Welke factor probeer je nu? (doel 2, antwoord tussen 0,015 en 0,020; ook goed: tussen 0,010 en 0,020)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1: 1,5 … %, 0 … %, anders … %. Vraag 2: tussen 0,025 en 0,030 … %, anders … %. Vraag 3: nieuwe metingen … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin R2.4 dan met één rekenvoorbeeld met plus, min en abs. Bij vraag 3: laat de laatste klik van slide 13 nog eens zien."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1: 1,5 … %, 0 … %, anders … %. Vraag 2: tussen 0,010 en 0,020 … %, anders … %. Vraag 3: nieuwe metingen … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin R2.4 dan met één rekenvoorbeeld met plus, min en abs. Bij vraag 3: laat de laatste klik van slide 13 nog eens zien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: opdracht 4a in de les. Aan het teken van de afwijkingen zie je wat het model mist. Opdracht 6: waarom je soms kwadraten gebruikt."
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 7a, de beste factor voor het glas zoeken."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: opdracht 6 als ze klaar zijn: waarom je soms kwadraten gebruikt. Opdracht 4 thuis: aan het teken van de afwijkingen zie je wat het model mist."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: havo opdracht 4, vwo opdracht 6. Thuis met een computer: opdracht 7a."
+        }
+      ],
+      "path": "/les/R2.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        },
+        {
+          "before": "page-4-spot-5-before.png",
+          "after": "page-4-spot-5-after.png"
+        },
+        {
+          "before": "page-4-spot-6-before.png",
+          "after": "page-4-spot-6-after.png"
+        },
+        {
+          "before": "page-4-spot-7-before.png",
+          "after": "page-4-spot-7-after.png"
+        },
+        {
+          "before": "page-4-spot-8-before.png",
+          "after": "page-4-spot-8-after.png"
+        },
+        {
+          "before": "page-4-spot-9-before.png",
+          "after": "page-4-spot-9-after.png"
+        },
+        {
+          "before": "page-4-spot-10-before.png",
+          "after": "page-4-spot-10-after.png"
+        },
+        {
+          "before": "page-4-spot-11-before.png",
+          "after": "page-4-spot-11-after.png"
+        },
+        {
+          "before": "page-4-spot-12-before.png",
+          "after": "page-4-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R2.4 Proeven doen met een simulatie"
+        },
+        {
+          "kind": "added",
+          "text": "R2.4 Experimenteren met een simulatie"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het pas uit op slide 16: het kader verklapt hoe je de getallen samenvat."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Uitleg: een ander glas slide 15"
+        },
+        {
+          "kind": "added",
+          "text": "Uitleg: een glas slide 15"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Ik doe, wij doen, jij doet: opdracht 1"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Deelt werkblad uit; samen opdracht 1"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Je hebt nu twaalf getallen per model. Hoe maak je daar één getal van?\" Tweetallen, 30 seconden. Laat twee of drie ideeën horen; \"optellen\" laat je even liggen."
+        },
+        {
+          "kind": "added",
+          "text": "\"Je hebt nu dertien getallen per model. Hoe maak je daar één getal van?\" Tweetallen, 30 seconden. Laat twee of drie ideeën horen; \"optellen\" laat je even liggen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 en 2 \"Wat het model zegt en wat we maten, op dezelfde minuten. Plek 0 hoort bij plek 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik begin met totaal 0, net als bij het optellen van een lijst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 en 5 \"Punt 0: 72 min 72 is 0. abs van 0 is 0, het totaal blijft 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 en 7 \"Punt 1: 58 min 60 is min 2. abs maakt er 2 van. Totaal 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 en 9 \"Punt 2: 48 min 51 is min 3. abs: 3. Totaal 5.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 en 11 \"Punt 3: 41 min 43,5 is min 2,5. abs: 2,5. Totaal 7,5.\""
+        },
+        {
+          "kind": "removed",
+          "text": "12 \"Delen door 4: 1,875. Gemiddeld zit dit model 1,9 graden ernaast.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 4a. Wie klaar is, maakt opdracht 4 of 7a. De eerste twee minuten werkt iedereen alleen."
+        },
+        {
+          "kind": "added",
+          "text": "Iedereen maakt opdracht 2 en 3. Wie klaar is: havo opdracht 4, vwo opdracht 6. Alles kan op papier. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint achter op het werkblad, dan je buur, dan jij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Het glas huiswerk 4a in de les, 4b en 4c huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "4 De thermosbeker klaar of huiswerk huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 Kwadraten niet huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "6 Kwadraten niet klaar of huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 35 minuten. Wie thuis geen computer heeft, doet opdracht 5a op papier."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 40 minuten. Wie thuis geen computer heeft, doet opdracht 5a op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Factor 0,025 geeft 1,7, factor 0,030 geeft 2,0 en factor 0,035 geeft 5,1. Wat probeer je nu? (doel 2, antwoord een waarde tussen 0,025 en 0,030)"
+        },
+        {
+          "kind": "added",
+          "text": "Soep: factor 0,010 geeft afwijking 3,2, factor 0,015 geeft 0,9 en 0,020 geeft 1,6. Welke factor probeer je nu? (doel 2, antwoord tussen 0,015 en 0,020; ook goed: tussen 0,010 en 0,020)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1: 1,5 … %, 0 … %, anders … %. Vraag 2: tussen 0,025 en 0,030 … %, anders … %. Vraag 3: nieuwe metingen … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin R2.4 dan met één rekenvoorbeeld met plus, min en abs. Bij vraag 3: laat de laatste klik van slide 13 nog eens zien."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1: 1,5 … %, 0 … %, anders … %. Vraag 2: tussen 0,010 en 0,020 … %, anders … %. Vraag 3: nieuwe metingen … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin R2.4 dan met één rekenvoorbeeld met plus, min en abs. Bij vraag 3: laat de laatste klik van slide 13 nog eens zien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: opdracht 4a in de les. Aan het teken van de afwijkingen zie je wat het model mist. Opdracht 6: waarom je soms kwadraten gebruikt."
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 7a, de beste factor voor het glas zoeken."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: opdracht 6 als ze klaar zijn: waarom je soms kwadraten gebruikt. Opdracht 4 thuis: aan het teken van de afwijkingen zie je wat het model mist."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: havo opdracht 4, vwo opdracht 6. Thuis met een computer: opdracht 7a."
+        }
+      ],
+      "path": "/les/R2.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        },
+        {
+          "before": "page-5-spot-6-before.png",
+          "after": "page-5-spot-6-after.png"
+        },
+        {
+          "before": "page-5-spot-7-before.png",
+          "after": "page-5-spot-7-after.png"
+        },
+        {
+          "before": "page-5-spot-8-before.png",
+          "after": "page-5-spot-8-after.png"
+        },
+        {
+          "before": "page-5-spot-9-before.png",
+          "after": "page-5-spot-9-after.png"
+        },
+        {
+          "before": "page-5-spot-10-before.png",
+          "after": "page-5-spot-10-after.png"
+        },
+        {
+          "before": "page-5-spot-11-before.png",
+          "after": "page-5-spot-11-after.png"
+        },
+        {
+          "before": "page-5-spot-12-before.png",
+          "after": "page-5-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werkblad R2.3: Klopt het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad R2.3: Klopt het model? Vergelijken met metingen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je zoekt uit hoe goed een model van afkoelende thee bij metingen past."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo reken je. De afwijking van een meetpunt is model min meting. Bij plus zit het model te hoog, bij min te laag. De gemiddelde afwijking is het gemiddelde van de afwijkingen zonder teken, dus zonder plus of min."
+        },
+        {
+          "kind": "added",
+          "text": "Zo reken je. De afwijking van een meetpunt is model min meting. Bij plus zit het model te hoog, bij min te laag. De gemiddelde afwijking is het gemiddelde van de afwijkingen zonder teken, dus zonder plus of min. In Python haalt abs het teken weg: abs(-2) is 2."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welk model past op deze vijf punten beter? .................."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke factor op deze vijf punten beter past. .................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De allerbeste factor hoeft niet in de tabel te staan. Kijk naar de factor met de kleinste afwijking en naar zijn buur links en rechts. Tussen welke twee buren ligt de allerbeste factor zeker? Leg uit hoe je dat ziet."
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke factor probeer je nu? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Maak je de factor steeds groter, dan daalt de afwijking eerst en daarna stijgt hij. Tussen welke twee factoren uit de tabel ligt de beste factor zeker? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "Tussen .......... en .........."
+        },
+        {
+          "kind": "added",
+          "text": "Zo zie ik dat: .........................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "De computer vond 0,027. Past dat bij je antwoord op b? ja / nee"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Daan zegt: \"0,5 graden is klein, dus ik hoef niet op nieuwe metingen te toetsen.\" Wat zeg jij tegen Daan?"
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 4: een glas in plaats van een mok"
+        },
+        {
+          "kind": "removed",
+          "text": "Dezelfde thee, nu in een glas. Met factor = 0,028 zijn dit de afwijkingen (model min meting) op minuut 0, 5, 10, ..., 60:"
+        },
+        {
+          "kind": "removed",
+          "text": "0,0 · +3,7 · +5,7 · +7,2 · +8,2 · +8,9 · +8,4 · +8,4 · +8,5 · +8,0 · +7,9 · +7,7 · +6,7"
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat valt je op aan de tekens?"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Koelt het glas sneller of langzamer af dan het model met factor = 0,028?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Moet de factor voor het glas groter of kleiner zijn dan 0,028? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Daan zegt: \"0,5 graden is klein, dus ik hoef niet op nieuwe metingen te toetsen.\" Schrijf je antwoord aan Daan."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4: een thermosbeker in plaats van een mok"
+        },
+        {
+          "kind": "added",
+          "text": "Dezelfde thee, nu in een thermosbeker. Met factor = 0,028 zijn dit de afwijkingen (model min meting) op minuut 0, 5, 10, ..., 60:"
+        },
+        {
+          "kind": "added",
+          "text": "0,0 · −5,3 · −9,3 · −12,8 · −14,8 · −17,6 · −18,6 · −20,1 · −21,0 · −21,0 · −21,6 · −21,3 · −21,3"
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat je opvalt aan de tekens. .........................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Koelt de thermosbeker sneller of langzamer af dan dit model? .................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Moet de factor voor de thermosbeker groter of kleiner zijn dan 0,028? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat print de lus onderaan? Schrijf je voorspelling op voordat je het programma draait. Gebruik de tabel van opdracht 2."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Typ het programma over en draai het. Klopte je voorspelling?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Zet factor 0.027 erbij in de lijst onderaan (Python schrijft een punt, geen komma). Wat is de gemiddelde afwijking bij 0,027?"
+        },
+        {
+          "kind": "added",
+          "text": "Voorspel wat de lus onderaan print, vóórdat je iets draait. Gebruik de tabel van opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "factor 0.02 0.025 0.03 0.035"
+        },
+        {
+          "kind": "added",
+          "text": "voorspelling"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Typ het programma over en draai het. Klopte je voorspelling? ja / nee"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Zet factor 0.027 erbij in de lijst onderaan (Python schrijft een punt, geen komma). Schrijf de gemiddelde afwijking bij 0,027 op. .................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bereken de gemiddelde afwijking van P en van Q."
+        },
+        {
+          "kind": "added",
+          "text": "Bereken de gemiddelde afwijking. P: .......... Q: .........."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Neem van elke afwijking het kwadraat (1 wordt 1, 4 wordt 16). Bereken voor P en voor Q het gemiddelde van die kwadraten."
+        },
+        {
+          "kind": "added",
+          "text": "Neem van elke afwijking het kwadraat (1 wordt 1, 4 wordt 16). Bereken het gemiddelde van die kwadraten. P: .......... Q: .........."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zet in het programma van opdracht 5 de metingen van het glas in de lijst metingen. Probeer factoren van 0.030 tot 0.050 (met een punt). Welke factor geeft de kleinste gemiddelde afwijking?"
+        },
+        {
+          "kind": "added",
+          "text": "Zet in het programma van opdracht 5 de metingen van het glas in de lijst metingen. Probeer factoren van 0.030 tot 0.050 (met een punt). Schrijf de factor met de kleinste gemiddelde afwijking op. .................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Meet thuis zelf een kop thee een uur lang, elke vijf minuten. Pas op met heet water. Zet je metingen in het programma. Welke factor past het best?"
+        },
+        {
+          "kind": "added",
+          "text": "Meet thuis zelf een kop thee een uur lang, elke vijf minuten. Pas op met heet water. Zet je metingen in het programma. Schrijf de beste factor op. .................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een factor waarbij het model bij élke meting van de mok precies klopt? Onderzoek het en leg uit."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Lees het kader bovenaan. Welk getal trek je van welk getal af?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Begin bij minuut 20 en factor 0,025: reken 62,2 min 60,0 uit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zoek de kleinste afwijking. Kijk dan links en rechts ervan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij b: zou een nog betere factor links van 0,025 kunnen liggen? Wat weet je uit de tabel?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Bij a: vergelijk 1,3 graden met de temperaturen van minuut 35 tot 60."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: op welke metingen heeft Noor de factor gekozen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij c: over welke metingen zegt die 0,5 graden niets?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Lees de getallen één voor één. Staat er een plus of een min voor?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: lees in het kader wat een plus betekent. Vergelijk dan de thee met het model."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 3. Bij c: wat doet een grotere factor met de thee? Lees de eerste alinea van het blad."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: zoek elke factor uit de lijst op in de tabel van opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Krijg je een foutmelding? Kijk naar het inspringen en de haakjes."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Een gemiddelde: tel de vier getallen op en deel door 4."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij d: denk aan dingen waarbij één grote fout al gevaarlijk is."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Bij a: probeer eerst 0.030, 0.040 en 0.050. Waar is de afwijking het kleinst?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij c: kijk eerst naar één meting. Welke factor past daar precies bij? Neem daarna een meting veel later."
+        }
+      ],
+      "path": "/les/R2.3/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        },
+        {
+          "before": "page-6-spot-8-before.png",
+          "after": "page-6-spot-8-after.png"
+        },
+        {
+          "before": "page-6-spot-9-before.png",
+          "after": "page-6-spot-9-after.png"
+        },
+        {
+          "before": "page-6-spot-10-before.png",
+          "after": "page-6-spot-10-after.png"
+        },
+        {
+          "before": "page-6-spot-11-before.png",
+          "after": "page-6-spot-11-after.png"
+        },
+        {
+          "before": "page-6-spot-12-before.png",
+          "after": "page-6-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 7,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werkblad R2.3: Klopt het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad R2.3: Klopt het model? Vergelijken met metingen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je zoekt uit hoe goed een model van afkoelende thee bij metingen past."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo reken je. De afwijking van een meetpunt is model min meting. Bij plus zit het model te hoog, bij min te laag. De gemiddelde afwijking is het gemiddelde van de afwijkingen zonder teken, dus zonder plus of min."
+        },
+        {
+          "kind": "added",
+          "text": "Zo reken je. De afwijking van een meetpunt is model min meting. Bij plus zit het model te hoog, bij min te laag. De gemiddelde afwijking is het gemiddelde van de afwijkingen zonder teken, dus zonder plus of min. In Python haalt abs het teken weg: abs(-2) is 2."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welk model past op deze vijf punten beter? .................."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke factor op deze vijf punten beter past. .................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De allerbeste factor hoeft niet in de tabel te staan. Kijk naar de factor met de kleinste afwijking en naar zijn buur links en rechts. Tussen welke twee buren ligt de allerbeste factor zeker? Leg uit hoe je dat ziet."
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke factor probeer je nu? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Maak je de factor steeds groter, dan daalt de afwijking eerst en daarna stijgt hij. Tussen welke twee factoren uit de tabel ligt de beste factor zeker? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "Tussen .......... en .........."
+        },
+        {
+          "kind": "added",
+          "text": "Zo zie ik dat: .........................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "De computer vond 0,027. Past dat bij je antwoord op b? ja / nee"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Daan zegt: \"0,5 graden is klein, dus ik hoef niet op nieuwe metingen te toetsen.\" Wat zeg jij tegen Daan?"
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 4: een glas in plaats van een mok"
+        },
+        {
+          "kind": "removed",
+          "text": "Dezelfde thee, nu in een glas. Met factor = 0,028 zijn dit de afwijkingen (model min meting) op minuut 0, 5, 10, ..., 60:"
+        },
+        {
+          "kind": "removed",
+          "text": "0,0 · +3,7 · +5,7 · +7,2 · +8,2 · +8,9 · +8,4 · +8,4 · +8,5 · +8,0 · +7,9 · +7,7 · +6,7"
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat valt je op aan de tekens?"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Koelt het glas sneller of langzamer af dan het model met factor = 0,028?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Moet de factor voor het glas groter of kleiner zijn dan 0,028? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Daan zegt: \"0,5 graden is klein, dus ik hoef niet op nieuwe metingen te toetsen.\" Schrijf je antwoord aan Daan."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4: een thermosbeker in plaats van een mok"
+        },
+        {
+          "kind": "added",
+          "text": "Dezelfde thee, nu in een thermosbeker. Met factor = 0,028 zijn dit de afwijkingen (model min meting) op minuut 0, 5, 10, ..., 60:"
+        },
+        {
+          "kind": "added",
+          "text": "0,0 · −5,3 · −9,3 · −12,8 · −14,8 · −17,6 · −18,6 · −20,1 · −21,0 · −21,0 · −21,6 · −21,3 · −21,3"
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat je opvalt aan de tekens. .........................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Koelt de thermosbeker sneller of langzamer af dan dit model? .................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Moet de factor voor de thermosbeker groter of kleiner zijn dan 0,028? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat print de lus onderaan? Schrijf je voorspelling op voordat je het programma draait. Gebruik de tabel van opdracht 2."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Typ het programma over en draai het. Klopte je voorspelling?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Zet factor 0.027 erbij in de lijst onderaan (Python schrijft een punt, geen komma). Wat is de gemiddelde afwijking bij 0,027?"
+        },
+        {
+          "kind": "added",
+          "text": "Voorspel wat de lus onderaan print, vóórdat je iets draait. Gebruik de tabel van opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "factor 0.02 0.025 0.03 0.035"
+        },
+        {
+          "kind": "added",
+          "text": "voorspelling"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Typ het programma over en draai het. Klopte je voorspelling? ja / nee"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Zet factor 0.027 erbij in de lijst onderaan (Python schrijft een punt, geen komma). Schrijf de gemiddelde afwijking bij 0,027 op. .................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bereken de gemiddelde afwijking van P en van Q."
+        },
+        {
+          "kind": "added",
+          "text": "Bereken de gemiddelde afwijking. P: .......... Q: .........."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Neem van elke afwijking het kwadraat (1 wordt 1, 4 wordt 16). Bereken voor P en voor Q het gemiddelde van die kwadraten."
+        },
+        {
+          "kind": "added",
+          "text": "Neem van elke afwijking het kwadraat (1 wordt 1, 4 wordt 16). Bereken het gemiddelde van die kwadraten. P: .......... Q: .........."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zet in het programma van opdracht 5 de metingen van het glas in de lijst metingen. Probeer factoren van 0.030 tot 0.050 (met een punt). Welke factor geeft de kleinste gemiddelde afwijking?"
+        },
+        {
+          "kind": "added",
+          "text": "Zet in het programma van opdracht 5 de metingen van het glas in de lijst metingen. Probeer factoren van 0.030 tot 0.050 (met een punt). Schrijf de factor met de kleinste gemiddelde afwijking op. .................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Meet thuis zelf een kop thee een uur lang, elke vijf minuten. Pas op met heet water. Zet je metingen in het programma. Welke factor past het best?"
+        },
+        {
+          "kind": "added",
+          "text": "Meet thuis zelf een kop thee een uur lang, elke vijf minuten. Pas op met heet water. Zet je metingen in het programma. Schrijf de beste factor op. .................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een factor waarbij het model bij élke meting van de mok precies klopt? Onderzoek het en leg uit."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Lees het kader bovenaan. Welk getal trek je van welk getal af?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Begin bij minuut 20 en factor 0,025: reken 62,2 min 60,0 uit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zoek de kleinste afwijking. Kijk dan links en rechts ervan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij b: zou een nog betere factor links van 0,025 kunnen liggen? Wat weet je uit de tabel?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Bij a: vergelijk 1,3 graden met de temperaturen van minuut 35 tot 60."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: op welke metingen heeft Noor de factor gekozen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij c: over welke metingen zegt die 0,5 graden niets?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Lees de getallen één voor één. Staat er een plus of een min voor?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: lees in het kader wat een plus betekent. Vergelijk dan de thee met het model."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 3. Bij c: wat doet een grotere factor met de thee? Lees de eerste alinea van het blad."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: zoek elke factor uit de lijst op in de tabel van opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Krijg je een foutmelding? Kijk naar het inspringen en de haakjes."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Een gemiddelde: tel de vier getallen op en deel door 4."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij d: denk aan dingen waarbij één grote fout al gevaarlijk is."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Bij a: probeer eerst 0.030, 0.040 en 0.050. Waar is de afwijking het kleinst?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij c: kijk eerst naar één meting. Welke factor past daar precies bij? Neem daarna een meting veel later."
+        }
+      ],
+      "path": "/les/R2.3/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een model past altijd goed op de metingen waarmee je het hebt afgesteld. Daarom stel je de factor af op de eerste metingen en toets je hem op de rest. Klik op Volgende; donkere punten tellen mee, lichte niet."
+        },
+        {
+          "kind": "added",
+          "text": "Past een model ook bij metingen die het niet kent? Klik op Start en daarna op Volgende. Donkere punten tellen mee, lichte niet."
+        }
+      ],
+      "path": "/visualisaties/R2.3/afstellen-en-toetsen/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een model past altijd goed op de metingen waarmee je het hebt afgesteld. Daarom stel je de factor af op de eerste metingen en toets je hem op de rest. Klik op Volgende; donkere punten tellen mee, lichte niet."
+        },
+        {
+          "kind": "added",
+          "text": "Past een model ook bij metingen die het niet kent? Klik op Start en daarna op Volgende. Donkere punten tellen mee, lichte niet."
+        }
+      ],
+      "path": "/visualisaties/R2.3/afstellen-en-toetsen/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De computer rekent de gemiddelde afwijking uit met een lus: per meting het verschil, dat zonder plus of min bij het totaal komt, en aan het eind delen door het aantal. Hier zijn het vier metingen. Klik op Volgende om de computer regel voor regel te volgen."
+        },
+        {
+          "kind": "added",
+          "text": "Hoe rekent de computer de gemiddelde afwijking uit? Het programma gebruikt vier metingen. Klik op Start en daarna op Volgende."
+        }
+      ],
+      "path": "/visualisaties/R2.3/afwijking-uitrekenen-in-python/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De computer rekent de gemiddelde afwijking uit met een lus: per meting het verschil, dat zonder plus of min bij het totaal komt, en aan het eind delen door het aantal. Hier zijn het vier metingen. Klik op Volgende om de computer regel voor regel te volgen."
+        },
+        {
+          "kind": "added",
+          "text": "Hoe rekent de computer de gemiddelde afwijking uit? Het programma gebruikt vier metingen. Klik op Start en daarna op Volgende."
+        }
+      ],
+      "path": "/visualisaties/R2.3/afwijking-uitrekenen-in-python/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De punten zijn metingen van een kop thee die afkoelt. Klik op Volgende om steeds een andere factor te proberen. Onder de grafiek staat de gemiddelde afwijking: hoeveel graden het model gemiddeld naast de metingen zit."
+        },
+        {
+          "kind": "added",
+          "text": "Welke factor past het best bij de thee? Klik op Start en daarna op Volgende. Onder de grafiek staat hoeveel graden het model gemiddeld ernaast zit."
+        }
+      ],
+      "path": "/visualisaties/R2.3/de-beste-factor-zoeken/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De punten zijn metingen van een kop thee die afkoelt. Klik op Volgende om steeds een andere factor te proberen. Onder de grafiek staat de gemiddelde afwijking: hoeveel graden het model gemiddeld naast de metingen zit."
+        },
+        {
+          "kind": "added",
+          "text": "Welke factor past het best bij de thee? Klik op Start en daarna op Volgende. Onder de grafiek staat hoeveel graden het model gemiddeld ernaast zit."
+        }
+      ],
+      "path": "/visualisaties/R2.3/de-beste-factor-zoeken/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Dezelfde thee, nu in een glas. Klik op Volgende: eerst zie je factor 0,028, die bij een mok paste, daarna een tweede factor."
+        },
+        {
+          "kind": "added",
+          "text": "Past de factor van de mok ook bij een glas? Klik op Start en daarna op Volgende. Je ziet dezelfde thee, nu in een glas."
+        }
+      ],
+      "path": "/visualisaties/R2.3/een-factor-voor-een-ander-glas/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Dezelfde thee, nu in een glas. Klik op Volgende: eerst zie je factor 0,028, die bij een mok paste, daarna een tweede factor."
+        },
+        {
+          "kind": "added",
+          "text": "Past de factor van de mok ook bij een glas? Klik op Start en daarna op Volgende. Je ziet dezelfde thee, nu in een glas."
+        }
+      ],
+      "path": "/visualisaties/R2.3/een-factor-voor-een-ander-glas/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een kop thee van 90 graden koelt af in een kamer van 20 graden. De punten zijn metingen, de lijnen twee modellen met een andere factor: A (donker) en B (geel). Klik op Volgende om te zien hoe ver elk model ernaast zit."
+        },
+        {
+          "kind": "added",
+          "text": "Welk model past beter bij de metingen? De punten zijn metingen van thee, de lijnen zijn model A (donker) en B (geel). Klik op Start en daarna op Volgende."
+        }
+      ],
+      "path": "/visualisaties/R2.3/gemiddelde-afwijking/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een kop thee van 90 graden koelt af in een kamer van 20 graden. De punten zijn metingen, de lijnen twee modellen met een andere factor: A (donker) en B (geel). Klik op Volgende om te zien hoe ver elk model ernaast zit."
+        },
+        {
+          "kind": "added",
+          "text": "Welk model past beter bij de metingen? De punten zijn metingen van thee, de lijnen zijn model A (donker) en B (geel). Klik op Start en daarna op Volgende."
+        }
+      ],
+      "path": "/visualisaties/R2.3/gemiddelde-afwijking/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een model vergelijken met metingen"
+        },
+        {
+          "kind": "added",
+          "text": "Twee modellen, dezelfde thee: welk geloof je?"
+        }
+      ],
+      "path": "/dia/R2.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een model vergelijken met metingen"
+        },
+        {
+          "kind": "added",
+          "text": "Twee modellen, dezelfde thee: welk geloof je?"
+        }
+      ],
+      "path": "/dia/R2.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een model vergelijken met metingen"
+        },
+        {
+          "kind": "added",
+          "text": "Twee modellen, dezelfde thee: welk geloof je?"
+        }
+      ],
+      "path": "/dia/R2.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een model vergelijken met metingen"
+        },
+        {
+          "kind": "added",
+          "text": "Twee modellen, dezelfde thee: welk geloof je?"
+        }
+      ],
+      "path": "/dia/R2.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
