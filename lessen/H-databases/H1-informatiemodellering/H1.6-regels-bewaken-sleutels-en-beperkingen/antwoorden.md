@@ -132,6 +132,8 @@ CREATE TABLE kaartjes (
 
 **c.** Eerst Zomerfestival (2026-07-04) in `concerten` en Sam (Laan 12) in `bezoekers`, dan het kaartje.
 
+**d.** (extra) Ja. Bijvoorbeeld een bezoeker met een lege tekst als naam: `INSERT INTO bezoekers (bezoeker, adres) VALUES ('', 'Laan 12');`. Dat lukt, want `''` is niet `NULL`. Andere goede voorbeelden: een concert met datum `gisteren`, of twee keer een kaartje voor Sam bij hetzelfde concert. Een goed antwoord noemt ook de regel die ontbreekt, zoals `CHECK` of `UNIQUE`.
+
 ## Exit-ticket
 
 1. Doel 1. `CREATE TABLE kaartjes (kaart INTEGER PRIMARY KEY, bezoeker TEXT NOT NULL REFERENCES bezoekers(bezoeker), concert TEXT NOT NULL REFERENCES concerten(concert));` Zonder `NOT NULL` is ook goed, als beide `REFERENCES` kloppen. Veelgemaakte fouten: een `REFERENCES` vergeten, `REFERENCES` bij `kaart`, of `NOT NULL` vóór het type.

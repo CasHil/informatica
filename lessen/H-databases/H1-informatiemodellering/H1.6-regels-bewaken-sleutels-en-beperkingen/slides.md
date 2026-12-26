@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodel
 layout: cover
 ---
 
-# Een database die nee zegt
+# Sleutels en regels: fouten in een database tegenhouden
 
-Regels bewaken: sleutels en beperkingen
+Wat als iemand onzin in je database typt?
 
 <!--
 Les H1.6. Vorige les: H1.5 (een database bouwen met SQL). Volgende les: H2.1 (niet alles is een tabel). Dit is de laatste les van subdomein H1.
@@ -38,7 +38,7 @@ Daarna zeg ik: "Vorige les kwam er nooit een fout. Vandaag kijken we of dat wel 
 clicks: 5
 ---
 
-# Welke rijen accepteert de database?
+# Goed of fout? Voorspel bij opdracht 1a
 
 <script setup lang="ts">
 import { ontdek } from './components/sql.json'
@@ -57,16 +57,16 @@ Ik noem nog niets over NOT NULL of REFERENCES. Vragen die helpen: "Was dit wat w
 
 ---
 
-# Welke gelukte rij had niet mogen lukken?
+# Welke rij had niet mogen lukken?
 
-| gelukt | regel die het had tegengehouden |
+| gelukt | welke regel had dat tegengehouden? |
 | --- | --- |
 | lid zonder naam | ? |
 | uitlening van lid 9 | ? |
 | lid in klas 5X | ? |
 | nieuw boek | geen: dit is goed |
 
-Schrijf de regels op in gewone woorden.
+Schrijf de regels bij opdracht 1b, in gewone woorden.
 
 <!--
 ONTDEKKEN (0:08 tot 0:11). Werkblad opdracht 1b, in tweetallen, twee minuten. De klas schrijft de regel in gewone woorden op.
@@ -93,9 +93,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: tabellen met NOT NULL en REFERENCES
-- Voorspellen: wordt deze INSERT geweigerd, en waarom?
-- Bouwen: de bieb in de goede volgorde
+- Tabellen maken met NOT NULL en REFERENCES
+- Voorspellen of de database een rij weigert
+- De bieb in de goede volgorde bouwen
 
 </Stagger>
 
@@ -130,7 +130,7 @@ Standaardwaarden (DEFAULT) komen er niet bij. Een eigenaardigheid van SQLite hoo
 clicks: 1
 ---
 
-# Welke kolom zet je op NOT NULL?
+# Hoe schrijf je de kolom titel?
 
 Een boek heeft altijd een titel.
 
@@ -150,7 +150,7 @@ clicks: 3
 
 # REFERENCES: een verwijzing moet kloppen
 
-SQLite controleert dit na `PRAGMA foreign_keys = ON`. `bouw.py` doet dat voor je.
+`bouw.py` zet deze controle voor je aan.
 
 <script setup lang="ts">
 import { verwijzing } from './components/sql.json'
@@ -171,7 +171,7 @@ ON DELETE CASCADE komt er niet bij (wat er met rijen gebeurt als je de rij weggo
 clicks: 1
 ---
 
-# Welke kolom van uitleningen krijgt REFERENCES?
+# Welke kolommen van uitleningen krijgen REFERENCES?
 
 uitleningen(uitleen_id, lid_id, boek_id, datum)
 
@@ -208,17 +208,17 @@ Ik teken de pijlen op het bord, zoals in H1.3: uitleningen wijst naar leden en b
 clicks: 1
 ---
 
-# Welke INSERT wordt geweigerd?
+# Welke rij weigert de database?
 
-Er zijn leden 1 en 2 en boeken 1 en 2.
+uitleningen(uitleen_id, lid_id, boek_id, datum). Er zijn leden 1 en 2 en boeken 1 en 2.
 
-<Keuze :opties="['INSERT INTO uitleningen VALUES (1, 1, 1, \'2026-09-07\');', 'INSERT INTO uitleningen VALUES (2, 2, 2, \'2026-09-08\');', 'INSERT INTO uitleningen VALUES (3, 3, 1, \'2026-09-09\');', 'INSERT INTO uitleningen VALUES (4, 1, 2, \'2026-09-10\');']" :goed="2" />
+<Keuze :opties="['(1, 1, 1, \'2026-09-07\')', '(2, 2, 2, \'2026-09-08\')', '(3, 3, 1, \'2026-09-09\')', '(4, 1, 2, \'2026-09-10\')']" :goed="2" />
 
 <!--
 CONTROLE 3 (0:24 tot 0:25). Doel 2. De klas gebruikt de wisbordjes. Daarna klik ik.
 Goed: C. Het tweede getal is lid_id: lid 3 bestaat niet.
 Wie A, B of D kiest, kijkt niet naar de verwijzende kolommen. Ik vraag: "Welk getal is het lid_id en welk is het boek_id?"
-Heeft minder dan 80% het goed, dan zet ik de kolommen van uitleningen er hardop bij: (uitleen_id, lid_id, boek_id, datum).
+Heeft minder dan 80% het goed, dan wijs ik de kolommen op de slide aan en zeg ik bij elk getal de naam van de kolom.
 Controle 3b, mondeling: "Een app controleert dat de naam niet leeg is, maar naam heeft geen NOT NULL. Is dat een beperking van de database, ja of nee?" Goed: nee. Alleen een regel in CREATE TABLE is een beperking.
 -->
 
@@ -269,6 +269,8 @@ Heeft minder dan 80% het goed, dan zet ik de drie meldingen naast elkaar op het 
 3. Jij: `leden` met REFERENCES
 4. Voeg rijen toe, eerst de klassen
 
+Dit is opdracht 2 en 3 op je werkblad.
+
 <!--
 BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, samen) en 3 (leden, alleen). Computers aan.
 Regel 1 (2 minuten): de klas start bouw.py, in de versie van deze les. `nieuw` gooit de H1.5-database weg.
@@ -285,19 +287,17 @@ Is minder dan 80% van de leerlingen na 3 minuten bij `leden`? Dan laat ik regel 
 - Havo: 4, 5a en 5b
 - Vwo: 4, 5a, 5b, 6a en 6b
 - Eerste twee minuten zonder hulp
-- Vast? Lees de melding, dan je buur, dan ik
+- Vast? Lees de melding, dan je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Doe 5c en 5d, dan 7.
 
-Klaar? Opdracht 7. Ik kijk mee.
-
-</div>
+Thuis havo: 5c, 5d en 7. Thuis vwo: 5c, 5d, 6c tot en met 6f en 7.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als bij de begeleide inoefening de meeste leerlingen `leden` hebben. Lukt dat niet, dan gaan we eerst samen verder.
-Ik zeg wat op de slide staat: de route, de eerste twee minuten zonder hulp, de timer, hulp (eerst de melding lezen, dan de buur, dan ik) en klaar (opdracht 7).
+Ik zeg wat op de slide staat: de route, de eerste twee minuten zonder hulp, de timer, hulp (eerst de melding lezen, dan de buur, dan ik) en klaar (eerst 5c en 5d, dan 7, want 7 begint met `nieuw`).
 Wie bij controle 1 tot 4 een fout antwoord had, werkt eerst met mij aan opdracht 4a.
 Tijd: havo opdracht 4 (boeken en uitleningen, 2 CREATE TABLEs) in 5 minuten, opdracht 5 (@rijen.sql en testen) in 4. Vwo opdracht 4 in 4, 5 in 3, 6a en 6b (TEXT PRIMARY KEY) in 2; de rest van opdracht 6 is huiswerk.
 Ik loop eerst langs de leerlingen die bij controle 1 tot 4 een fout antwoord hadden en vraag "Hoe controleer je dat de regel werkt?" of "Wat is je volgende stap?".
@@ -308,8 +308,8 @@ Huiswerk: havo opdracht 5c, 5d en 7, vwo opdracht 5c, 5d, 6c tot en met 6f en 7.
 
 # Wat neem je mee uit deze les?
 
-1. Schrijf de tabel `kaartjes` met regels
-2. Vul de tabellen: in welke volgorde?
+1. Schrijf `CREATE TABLE` voor kaartjes, met regels
+2. In welke volgorde vul je de drie tabellen?
 3. Wat snap je nog niet helemaal?
 
 `kaartjes(kaart, bezoeker, concert)`, `bezoekers(bezoeker, adres)`, `concerten(concert, datum)`

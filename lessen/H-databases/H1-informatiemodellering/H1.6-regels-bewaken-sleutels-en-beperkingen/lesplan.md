@@ -79,12 +79,7 @@ Vraag daarna mondeling: "Een uitlening heeft `lid_id` 9, maar lid 9 bestaat niet
 
 **Slide 13, 3 minuten.** De tabel `leden` met regels; `klassen` staat er al. Voorspel bij klik 3 en 4 eerst hardop.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "`lid_id` is het getal en de sleutel. De naam mag niet leeg: `NOT NULL`. De klas mag niet leeg en moet in `klassen` staan: `NOT NULL REFERENCES klassen(klas)`." |
-| 2 | "Sam in klas 4H. De naam is er, de klas bestaat. Dit gaat goed." |
-| 3 | "Een lid zonder naam. Ik voorspel een fout, want `naam` is `NOT NULL`. Ja: `NOT NULL constraint failed`." |
-| 4 | "Noor in klas 5X. Ik voorspel een fout, want 5X staat niet in `klassen`. Ja: `FOREIGN KEY constraint failed`." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna: "Eén woord in de melding vertelt de regel. `NOT NULL` is een lege kolom, `FOREIGN KEY` een verwijzing naar niets, `UNIQUE` een dubbele sleutel." Haakt iemand af, teken dan de pijlen op het bord: `uitleningen` verwijst naar `leden` en `boeken`.
 
@@ -94,10 +89,10 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Een boek heeft altijd een titel. Welke kolomregel? | A (`titel TEXT NOT NULL`) | 1 | Slide 7: "naam, type, regel." De klas zegt mee |
+| 1 | 8 | Een boek heeft altijd een titel. Hoe schrijf je de kolom? | A (`titel TEXT NOT NULL`) | 1 | Slide 7: "naam, type, regel." De klas zegt mee |
 | 1b | 8 | Mondeling: in een rij is de naam niet ingevuld. Staat daar `NULL`, ja of nee? En bij de naam Sam? | Ja, en nee | 1 | Slide 7: "`NULL` betekent leeg: er staat niets" |
 | 2 | 10 | Welke kolommen van `uitleningen` krijgen `REFERENCES`? | D (`lid_id` en `boek_id`) | 1 | Kolommen met `_id` zijn verwijzingen, behalve de eigen sleutel |
-| 3 | 12 | Welke `INSERT` wordt geweigerd? | C (lid 3 bestaat niet) | 2 | Wijs in elke rij het `lid_id` aan |
+| 3 | 12 | Welke rij weigert de database? | C (lid 3 bestaat niet) | 2 | Wijs in elke rij het `lid_id` aan |
 | 3b | 12 | Mondeling: een app controleert dat de naam niet leeg is, maar `naam` heeft geen `NOT NULL`. Is dat een beperking van de database, ja of nee? | Nee (alleen een regel in `CREATE TABLE` is een beperking) | 2 | Slide 5: "Regels horen in de database" |
 | 4 | 14 | `FOREIGN KEY constraint failed`: wat is mis? | B | 2 | De drie meldingen met hun regel op het bord |
 
@@ -123,7 +118,7 @@ Wat een fout antwoord betekent:
 
 - Havo: opdracht 4, 5a en 5b. Vwo: opdracht 4, 5a, 5b, 6a en 6b.
 - De eerste twee minuten werkt iedereen alleen. Hulp: lees eerst de melding, dan je buur, dan de docent.
-- Klaar: opdracht 7.
+- Klaar: eerst 5c en 5d, dan opdracht 7 (die begint met `nieuw`).
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -172,7 +167,7 @@ Na de les: vraag 1 goed … %, `REFERENCES` vergeten … %. Vraag 2 goed … %, 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad uit bij slide 3.
 - Slide 3, 7, 9, 11 en 13 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. De tabellen en meldingen erin komen uit echt uitgevoerde SQL.
 - Per leerling één map met `bouw.py` van deze les, `rijen.sql` en `bieb_zonder_regels.sql`, en Python 3.8 of nieuwer. Test vooraf op één schoolcomputer. Gebruik je DB Browser for SQLite of een online tool, controleer dan dat verwijzingen aanstaan (SQLite Foreign Key Support, https://www.sqlite.org/foreignkeys.html, geraadpleegd 8 december 2026).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

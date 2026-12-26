@@ -2,15 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Je bouwt de bieb van de vorige les opnieuw, nu met regels. Je docent deelt `bouw.py`, `rijen.sql` en `bieb_zonder_regels.sql` uit. Zet ze in één map. Gebruik deze `bouw.py`: alleen die controleert verwijzingen.
+**Dit leer je.** Je zorgt dat er geen onzin in je database kan komen.
 
-> **De drie regels van vandaag.** Je schrijft een regel achter het type van een kolom. `NULL` betekent: leeg.
->
-> | regel | wat hij doet | voorbeeld |
-> | --- | --- | --- |
-> | `PRIMARY KEY` | elke waarde komt maar één keer voor | `lid_id INTEGER PRIMARY KEY` |
-> | `NOT NULL` | de kolom mag niet leeg zijn | `naam TEXT NOT NULL` |
-> | `REFERENCES` | de waarde moet in een andere tabel staan | `klas TEXT REFERENCES klassen(klas)` |
+Je bouwt de bieb van de vorige les opnieuw, nu met regels. Je docent deelt `bouw.py`, `rijen.sql` en `bieb_zonder_regels.sql` uit. Zet ze in één map. Gebruik deze `bouw.py`: alleen die controleert verwijzingen.
 
 ## Opdracht 1: wat accepteert de database?
 
@@ -32,17 +26,25 @@ De database van de vorige les heeft geen regels, behalve de primaire sleutels. J
 
 .........................................................................................................
 
+> **De drie regels van vandaag.** Je schrijft een regel achter het type van een kolom. `NULL` betekent: leeg.
+>
+> | regel | wat hij doet | voorbeeld |
+> | --- | --- | --- |
+> | `PRIMARY KEY` | elke waarde komt maar één keer voor | `lid_id INTEGER PRIMARY KEY` |
+> | `NOT NULL` | de kolom mag niet leeg zijn | `naam TEXT NOT NULL` |
+> | `REFERENCES` | de waarde moet in een andere tabel staan | `klas TEXT REFERENCES klassen(klas)` |
+
 ## Opdracht 2: maak samen de tabel klassen
 
 Typ eerst `nieuw`, zodat je met een lege database begint.
 
-**a.** Vul aan. `klas` en `mentor` mogen allebei niet leeg zijn.
+**a.** Vul aan en typ de opdracht in. `klas` en `mentor` mogen allebei niet leeg zijn.
 
 ```sql
 CREATE TABLE klassen (klas TEXT ........ PRIMARY KEY, mentor TEXT ........);
 ```
 
-**b.** Schrijf de opdrachten die de rijen (4H, Jansen) en (4V, De Wit) toevoegen.
+**b.** Schrijf de opdrachten die de rijen (4H, Jansen) en (4V, De Wit) toevoegen, en typ ze.
 
 .........................................................................................................
 
@@ -64,13 +66,13 @@ CREATE TABLE klassen (klas TEXT ........ PRIMARY KEY, mentor TEXT ........);
 
 De tabel `leden` heeft de kolommen `lid_id` (heel getal, de sleutel), `naam` (tekst, niet leeg) en `klas` (tekst, niet leeg, moet in `klassen` staan).
 
-**a.** Schrijf de opdracht die de tabel maakt.
+**a.** Schrijf de opdracht die de tabel maakt, en typ hem.
 
 .........................................................................................................
 
 .........................................................................................................
 
-**b.** Schrijf de opdrachten die Sam (4H), Noor (4V) en Daan (4H) toevoegen, met `lid_id` 1, 2 en 3.
+**b.** Schrijf de opdrachten die Sam (4H), Noor (4V) en Daan (4H) toevoegen, met `lid_id` 1, 2 en 3, en typ ze.
 
 .........................................................................................................
 
@@ -86,11 +88,11 @@ De tabel `leden` heeft de kolommen `lid_id` (heel getal, de sleutel), `naam` (te
 
 ## Opdracht 4: maak boeken en uitleningen
 
-**a.** Schrijf de opdracht die `boeken(boek_id, titel, schrijver)` maakt. Geen enkele kolom mag leeg zijn.
+**a.** Schrijf de opdracht die `boeken(boek_id, titel, schrijver)` maakt. Geen enkele kolom mag leeg zijn. Typ hem daarna.
 
 .........................................................................................................
 
-**b.** Schrijf de opdracht die `uitleningen(uitleen_id, lid_id, boek_id, datum)` maakt. `lid_id` verwijst naar `leden`, `boek_id` naar `boeken`. Geen enkele kolom mag leeg zijn.
+**b.** Schrijf de opdracht die `uitleningen(uitleen_id, lid_id, boek_id, datum)` maakt. `lid_id` verwijst naar `leden`, `boek_id` naar `boeken`. Geen enkele kolom mag leeg zijn. Typ hem daarna.
 
 .........................................................................................................
 
@@ -167,3 +169,27 @@ Bouw de tabellen `concerten(concert, datum)`, `bezoekers(bezoeker, adres)` en `k
 **c.** Welke rijen moet je eerst toevoegen?
 
 .........................................................................................................
+
+**d.** (extra) Bestaat er een rij die door al je regels komt, maar toch niet klopt? Bedenk er een en typ hem. Schrijf op welke regel je nog zou willen.
+
+.........................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Vraag je bij elke rij af: heeft de database hiervoor een regel?
+- **Opdracht 1, hint 2.** De database kent nu alleen de primaire sleutels. Welke kolommen zijn dat?
+- **Opdracht 2, hint 1.** Kijk in het kader boven opdracht 2. Welke regel gaat over leeg zijn?
+- **Opdracht 2, hint 2.** Bij e: welke waarde uit je opdracht van c bestaat al in `klassen`?
+- **Opdracht 3, hint 1.** Kijk naar de voorbeelden in het kader. Elke regel komt achter het type.
+- **Opdracht 3, hint 2.** De laatste kolom krijgt twee regels: `klas TEXT NOT NULL REFERENCES klassen(klas)`.
+- **Opdracht 4, hint 1.** Welke kolommen van `uitleningen` wijzen naar een andere tabel?
+- **Opdracht 4, hint 2.** Begin zo: `lid_id INTEGER NOT NULL REFERENCES leden(lid_id)`.
+- **Opdracht 5, hint 1.** Lees het woord vóór `constraint failed`. In het kader staat welke regel erbij hoort.
+- **Opdracht 5, hint 2.** Bij c: kijk of boek 1 nog in `uitleningen` staat.
+- **Opdracht 6, hint 1.** Bij b: welke regel uit het kader verbiedt een lege waarde?
+- **Opdracht 6, hint 2.** Bij e: zet `CHECK (...)` op de plek waar anders `NOT NULL` staat.
+- **Opdracht 7, hint 1.** Welke tabel verwijst naar de andere twee? Die maak je als laatste.
+- **Opdracht 7, hint 2.** De eerste is `CREATE TABLE concerten (concert TEXT NOT NULL PRIMARY KEY, datum TEXT NOT NULL);`.
+- **Opdracht 7, hint 3.** Bij d: is een lege tekst `''` hetzelfde als `NULL`?
