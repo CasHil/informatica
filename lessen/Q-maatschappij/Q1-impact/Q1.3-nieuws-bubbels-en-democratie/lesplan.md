@@ -14,7 +14,7 @@ Een nepbericht gaat rond bij 36 mensen. Drie rondes later begint de correctie. W
 | **Volgende les** | Q1.4 De gevolgen van techniek voorspellen |
 | **Voorkennis** | filterbubbel als claim, de feed als lus ([F2.2](../../../F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md)); een dilemma met winnaars en verliezers ([F3.3](../../../F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md)); winnaar, verliezer, bedoeld effect, neveneffect en keten ([Q1.1](../Q1.1-winnaars-en-verliezers/lesplan.md)) |
 
-**Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6. De les bouwt op F2.2 (een filterbubbel is een claim, geen feit), op winnaars en verliezers (F3.3, Q1.1) en op kan en vinden (F2.1). De filterbubbel komt niet opnieuw aan bod: de les kijkt naar wat het model laat zien, een bericht tegenover een correctie, en wat dat betekent voor een democratie.
+**Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6. De les bouwt op F2.2 (sociale media: een filterbubbel is een claim, geen feit), op winnaars en verliezers (F3.3 over privacy, Q1.1 over de routeapp) en op kan en vinden (F2.1). De filterbubbel komt niet opnieuw aan bod: de les kijkt naar wat het model laat zien, een bericht tegenover een correctie, en wat dat betekent voor een democratie.
 
 ## Leerdoelen
 
@@ -160,11 +160,10 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (een verli
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 5 en zeg: "Alleen opdracht 1." De hints staan achteraan. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 5, gevouwen zodat alleen opdracht 1 te zien is. De rest gaat open bij slide 16. De hints staan achteraan. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Het model: 36 punten op een cirkel; elk punt kent de punten 3 en 8 stappen verderop, links en rechts. Het bericht begint bij punt 0, de correctie in ronde 3 bij punt 9. Punt u deelt het bericht door als (7u + 1) mod 10 < 8, en de correctie als (7u + 4) mod 10 < 4. De tellers (1, 5, 13, 25, 32, 36 en 0, 0, 0, 1, 5, 11, 17, 25, 28) zijn nagerekend.
 - **Bronnen** (alleen in de sprekersnotities; de les werkt ook zonder):
-  - Nieuwsgebruik in Nederland: Reuters Institute for the Study of Journalism, Digital News Report 2026 – Netherlands, https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/netherlands, geraadpleegd 2026-12-07.
   - Onjuist nieuws verspreidt zich verder en sneller dan juist nieuws, volgens één bekend onderzoek op Twitter (2006–2017): Vosoughi, Roy en Aral, The spread of true and false news online, Science 359(6380), 2018, pp. 1146–1151, https://doi.org/10.1126/science.aap9559. Zeg "één onderzoek vond".
   - De Europese verordening digitale diensten (DSA) vraagt van zeer grote platforms dat ze risico's voor onder meer democratische processen beoordelen en beperken; in Nederland houdt de Autoriteit Consument en Markt toezicht. Bron: Verordening (EU) 2022/2065, artikel 34 en 35, https://eur-lex.europa.eu/eli/reg/2022/2065/oj, en acm.nl, geraadpleegd 2026-12-07.
 - Gebruik voor misinformatie en desinformatie de definities van je eigen methode als die afwijken.

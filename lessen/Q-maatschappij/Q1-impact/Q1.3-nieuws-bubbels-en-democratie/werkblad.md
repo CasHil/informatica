@@ -70,7 +70,7 @@ Een school wil nepnieuws tegengaan. Ze bedenkt: **(1)** elke leerling krijgt een
 
 ## Opdracht 4: zet elk effect bij een schakel
 
-Schrijf bij elk effect de schakel (**M**aken, **V**erspreiden of **C**ontroleren) en plus (+) of min (−).
+Schrijf bij elk effect de schakel (**M**aken, **V**erspreiden of **C**ontroleren). Zet er plus (+) of min (−) bij: helpt of schaadt het wat mensen weten?
 
 | Effect | Schakel | + of − |
 | --- | --- | --- |
@@ -131,5 +131,5 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Bij a: welk van de twee verschillen verandert door het label?
 - **Opdracht 5, hint 2.** Bij b: hoe kent in het model iedereen elkaar?
 - **Opdracht 6, hint 1.** Denk terug: waar was je, en welk scherm of wie vertelde het?
-- **Opdracht 7, hint 1.** Je mag aan beide berichten iets veranderen, niet alleen aan de correctie.
+- **Opdracht 7, hint 1.** Kijk in je tabel: hoeveel mensen zijn er, en hoeveel zagen het nepbericht al?
 - **Opdracht 7, hint 2.** Bij b: kijk waar de correctie begint en hoe ver dat van het begin van het bericht is.

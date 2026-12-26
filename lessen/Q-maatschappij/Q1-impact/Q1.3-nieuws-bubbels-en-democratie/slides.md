@@ -46,7 +46,6 @@ Schrijf je letter op je wisbordje.
 <!--
 ONTDEKKEN (0:03 tot 0:05). Iedereen schrijft een letter op en houdt het bordje op mijn teken omhoog. Ik turf op het bord en laat de klas het zien. Dit zijn de cijfers van jullie klas, niet van het land.
 Ik vraag: "Wie bepaalt wat jij te zien krijgt, in elk van de vier?" Antwoorden: een redactie (B, C), een feed (A), een persoon (D). Ik zeg nog niets over de gevolgen.
-Vergelijken met landelijke cijfers mag, maar ik noem alleen getallen die ik heb opgezocht: de jaarlijkse Digital News Report van het Reuters Institute heeft een pagina over Nederland. Bron: Reuters Institute for the Study of Journalism, Digital News Report 2026 – Netherlands.
 -->
 
 ---
@@ -55,7 +54,7 @@ layout: statement
 
 # Een nepbericht en een correctie
 
-Een groep van 36 mensen. Het bericht begint bij één persoon, de correctie drie rondes later.
+36 mensen, elk met vier contacten. Eén plaatst een nepbericht. Drie rondes later begint een correctie.
 
 <!--
 ONTDEKKEN (0:05 tot 0:06). "Zesendertig mensen. Elk punt kent vier anderen. Eén persoon plaatst een nepbericht. Wie het ziet, stuurt het soms door. Drie rondes later komt een correctie bij een andere persoon, en die wordt ook soms doorgestuurd."
@@ -115,7 +114,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Uitleggen waarom een correctie achterloopt
-- Schakel en plus of min onderscheiden
+- Zeggen wat techniek met nieuws doet
 - Winnaar en verliezer van een maatregel noemen
 
 </Stagger>
@@ -165,6 +164,7 @@ CONTROLE 1 (0:17 tot 0:18), doel 1. Alle bordjes gaan tegelijk omhoog.
 Goed: A. Het model heeft twee verschillen: later beginnen en minder doorgevers. Het eerste is hier weg.
 Wie B kiest, leest niet dat ze tegelijk starten. Wie C kiest, bedenkt zelf een reden: in het model las iedereen die het zag. Wie D kiest, kijkt naar de inhoud; het model zegt niets over lengte.
 Bij elk fout antwoord vraag ik: "Staat dat in het model?" en ik wijs slide 9 aan.
+Daarna mondeling: "Het nepbericht zelf, is dat een correctie?" (nee)
 Heeft minder dan 80% het goed, dan doe ik slide 6 klik 3 tot en met 5 nog eens, met de vraag "Wat verschilt tussen de twee?"
 -->
 
@@ -173,6 +173,8 @@ clicks: 3
 ---
 
 # Drie schakels, elk met plus en min
+
+Een schakel is een stap in de reis van nieuws.
 
 <div class="sk">
 
@@ -211,6 +213,7 @@ CONTROLE 2 (0:20 tot 0:21), doel 2. Alle bordjes gaan tegelijk omhoog.
 Goed: C (verspreiden). De melding brengt iets wat al gemaakt is bij jou.
 Wie A kiest, kijkt naar het begin: het bericht bestaat al. Wie B kiest, denkt dat een melding een soort nakijken is. Wie D kiest, ziet de schakels niet.
 Bij een fout antwoord vraag ik: "Is het bericht al gemaakt? Is het al nagekeken?"
+Daarna mondeling: ""Nieuws is tegenwoordig onbetrouwbaar." Is dat een schakel?" (nee, het is een mening)
 Heeft minder dan 80% het goed, dan doe ik slide 11 opnieuw met een eigen voorbeeld bij elke schakel.
 -->
 
@@ -287,6 +290,7 @@ CONTROLE 3 (0:28 tot 0:29), doel 3. Alle bordjes gaan tegelijk omhoog.
 Goed: B. Een brede maatregel raakt ook wat niet fout is.
 Wie A kiest, draait het om: blokkeren vermindert juist nepberichten, maar kost iets anders. Wie C kiest, noemt een gevolg zonder verband met blokkeren. Wie D kiest, denkt dat blokkeren een correctie is.
 Bij een fout antwoord vraag ik: "Wie verliest hier?" en ik wijs slide 14, rij 2 aan.
+Daarna mondeling: "Een app maakt met één knop een nepfoto. Is dat een maatregel tegen nepnieuws?" (nee, het is een effect van techniek)
 Heeft minder dan 80% het goed, dan doe ik slide 14 opnieuw met één eigen voorbeeld: een leerling die terecht kritiek schrijft.
 -->
 
@@ -296,7 +300,7 @@ clicks: 1
 
 # Samen: een factcheck komt pas na een dag
 
-Welke schakel is dit? Maken, verspreiden of controleren. Schrijf M, V of C op je wisbordje.
+Werkblad opdracht 2. Een factcheck zoekt uit of een bericht klopt. Maken, verspreiden of controleren? Schrijf M, V of C op je wisbordje.
 
 <v-click>
 
