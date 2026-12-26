@@ -187,6 +187,8 @@ Met `if jaar % 5 == 0:` en `print(jaar, round(aantal, 1), '#' * round(aantal / 1
 
 Een tweede controlefeit voor model B: zolang het aantal klein is, groeit het elk jaar met ongeveer de helft (20, 29,8, 44,3).
 
+**c.** (I) Voorbeelden: B met groei 2,5 springt heen en weer en gaat boven de plaats uit. C met c = 0,2 blijft heen en weer springen, soms zelfs onder nul, en komt niet bij de wortel van g gedeeld door c (7 m/s). D met rente 0: de formule deelt door nul en werkt niet meer. Goed als de leerling één instelling noemt, laat zien wat er gebeurt en zegt of het model of het controlefeit niet meer klopt.
+
 ## Criteria mijlpaal 1 en 2
 
 Mijlpaal 1 (modelkaart goedgekeurd), alle vier:
