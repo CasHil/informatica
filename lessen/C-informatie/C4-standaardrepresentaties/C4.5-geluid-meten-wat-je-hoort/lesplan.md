@@ -1,6 +1,6 @@
-# Lesplan C4.5: Geluid, meten wat je hoort
+# Lesplan C4.5: Hoe een computer geluid opslaat
 
-Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de golf verdwenen, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen.
+Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de vorm van de golf weg, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen.
 
 | | |
 | --- | --- |
@@ -10,11 +10,11 @@ Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de golf 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C4.4 Beeld: pixels en kleur |
-| **Volgende les** | C4.6 Compressie: kleiner zonder verlies, en met |
-| **Voorkennis** | bit, byte en `2 ** n` niveaus in n bits (C4.1), de grootte van een plaatje als pixels keer bytes per pixel en kleurdiepte (C4.4), `round` en `range` met stap (D1) |
+| **Vorige les** | C4.4 Hoe een computer beeld opslaat: pixels en kleur |
+| **Volgende les** | C4.6 Compressie: bestanden kleiner maken |
+| **Voorkennis** | bit, byte en `2 ** n` niveaus in n bits (C4.1, binaire getallen), de grootte van een plaatje als pixels keer bytes per pixel en kleurdiepte (C4.4, beeld), `round` en `range` met stap (D1, programmeren) |
 
-Deze les volgt C4.4: de samplefrequentie is voor geluid wat de resolutie is voor een plaatje, de bitdiepte wat de kleurdiepte is. Alle groottes zijn zonder compressie; C4.6 gebruikt de cd-getallen van deze les.
+Deze les volgt C4.4: de samplefrequentie is voor geluid wat de resolutie is voor een plaatje, de bitdiepte wat de kleurdiepte is. Alle groottes zijn zonder compressie; C4.6 (compressie) gebruikt de cd-getallen van deze les.
 
 ## Leerdoelen
 
@@ -44,7 +44,7 @@ De doelen komen pas op slide 7: de klas ontdekt eerst zelf dat je vaak genoeg mo
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 4 minuten, en de klas zegt de vragen mee. Het tempo is hoog tussen slide 9 en 14.
 
-> **Loopt de les uit?** Sla slide 16 over (opdracht 7 wordt huiswerk). Sla eventueel slide 13 en 14 over: zeg de regel dan in één zin op het bord, en opdracht 5 wordt huiswerk. Kort het zelfstandig werken in tot 2d, 3a en 4a. Sla moment 1, 2, 3 en 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 16 over (opdracht 7 wordt huiswerk). Sla eventueel slide 13 en 14 over. Zeg dan: "Meet meer dan twee keer zo vaak als de toon trilt. Anders hoor je een toon die er niet was." Het exit-ticket vraagt dit. Opdracht 5 wordt huiswerk. Kort het zelfstandig werken in tot 2d, 3a en 4a (vwo 3b, 3c en 4b). Sla moment 1, 2, 3 en 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -72,7 +72,7 @@ Daarna twee vragen, mondeling:
 | 3 | 13 en 14 | Te weinig samples geven een toon die er niet was | Het woord aliasing, het bewijs |
 | 4 | 16 | Notenschrift beschrijft (zoals een vector), een opname meet (zoals een bitmap) | Noten lezen, MIDI |
 
-Op slide 9 zeg je dat de bitdiepte dezelfde regel volgt als de kleurdiepte uit C4.4. Op slide 6 zeg je dat de samplefrequentie voor geluid is wat de resolutie voor een plaatje is. Hertz kennen de meeste leerlingen van natuurkunde als trillingen per seconde; zeg het anders op slide 6.
+Op slide 9 zeg je dat de bitdiepte dezelfde regel volgt als de kleurdiepte uit C4.4. Op slide 6 zeg je dat de samplefrequentie voor geluid is wat de resolutie voor een plaatje is. Hertz kennen de meeste leerlingen van natuurkunde als trillingen per seconde; kennen ze dat niet, leg het dan uit op slide 6.
 
 **Slides 3 tot 6, 10 minuten.** Zeg tot slide 5 niets over samples of hertz.
 
@@ -109,7 +109,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 10 | Wat verandert er van 8 naar 16 bits? | A (fijner afgerond) | 1 | Slide 9, klik 2 en 4: "meer bits, fijnere trap" |
 | 3 | 12 | Bytes van 10 seconden telefoongeluid? | D (80 000) | 2 | Slide 11: schrijf de vier getallen op |
 | 4 | 14 | Welke samplefrequentie is te weinig voor 1 000 Hz? | C (1 500 Hz) | 3 | Slide 13, klik 3 en 4: tel samples per golf |
-| 5 | 15 | 22 050 Hz, 1 byte, stereo, 5 seconden? | 220 500 | 2 | Op het bord: 11 025 Hz, 1 byte, stereo, 2 seconden (44 100); daarna alleen 2d, 3a en 4a |
+| 5 | 15 | 22 050 Hz, 1 byte, stereo, 5 seconden? | 220 500 | 2 | Op het bord: 11 025 Hz, 1 byte, stereo, 2 seconden (44 100); daarna alleen 2d, 3a en 4a (vwo 3b, 3c en 4b) |
 | 6 | 16 | Kun je een blaffende hond opslaan als notenschrift, ja of nee? | Nee | 1 | Zet notenschrift (noten) en opname (samples van elke golf) naast elkaar |
 
 Wat een fout antwoord betekent:
@@ -131,21 +131,23 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 17, 10 minuten.** Begin pas als moment 5 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 2d, 3a en 4a.
+**Slide 17, 10 minuten.** Begin pas als moment 5 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 2d, 3a en 4a (vwo 3b, 3c en 4b).
 
-De slide zegt het al: havo maakt 2d, 3a, 4a, 4b en 5a, vwo 2e, 3a tot en met 3c, 4b en 4d. De eerste twee minuten werkt iedereen alleen. Wie klaar is, gaat verder met opdracht 5. Wat niet af is, en opdracht 6 (computer nodig), is huiswerk.
+De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, begint aan het huiswerk of aan opdracht 7.
+
+Huiswerk, ongeveer 30 minuten: havo 3d, 4e, 5b, 5e, 5f en 6; vwo 2e, 4b, 4c, 4e, 5e, 5f en 6. Ook wat in de les niet af kwam, hoort erbij. Opdracht 6 heeft een computer nodig. Wie die thuis niet heeft, voorspelt 6a op papier en doet de rest later op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Een golf tekenen uit metingen | samen (slide 3) | samen (slide 3) |
-| 2 | Samples en bytes uitrekenen | a tot en met c samen, d in de les | a tot en met c samen, e in de les |
-| 3 | Bitdiepte | a in de les, d huiswerk | a tot en met c in de les |
-| 4 | Hoe groot is geluid? | a en b in de les, e huiswerk | b en d in de les, c en e huiswerk |
-| 5 | Hoe vaak moet je meten? | a in de les, b, e en f huiswerk | b tot en met f huiswerk |
+| 2 | Samples en bytes uitrekenen | a tot en met c samen, d in de les | a tot en met c samen, e huiswerk |
+| 3 | Bitdiepte | a in de les, d huiswerk | b en c in de les, a vervalt |
+| 4 | Hoe groot is geluid? | a en b in de les, e huiswerk | d in de les, b, c en e huiswerk |
+| 5 | Hoe vaak moet je meten? | a in de les, b, e en f huiswerk | b tot en met d in de les, e en f huiswerk |
 | 6 | Python: lijst C voorspellen, aanpassen, grootte, afronden | huiswerk | huiswerk |
-| 7 | Notenschrift of opname | extra | extra |
+| 7 | Notenschrift, opname en een denkvraag | extra | extra |
 
-Wie bij moment 4 of 5 fout zat, begint met jou aan 3a. Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5). Wat je veel ziet: het tweede kanaal vergeten, bits en bytes door elkaar, samplefrequentie en bitdiepte verwisseld.
+Moment 4 fout: begin met jou aan 5a (vwo 5b). Moment 5 fout: 4a (vwo 4b). Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5). Wat je veel ziet: het tweede kanaal vergeten, bits en bytes door elkaar, samplefrequentie en bitdiepte verwisseld.
 
 ## Afsluiting (exit-ticket)
 
@@ -157,7 +159,7 @@ Wie bij moment 4 of 5 fout zat, begint met jou aan 3a. Loop daarna eerst langs w
 4. Hoeveel bytes is 3 seconden mono, 8 000 Hz, 1 byte per sample? (doel 2, 24 000)
 5. Wat snap je nog niet helemaal?
 
-Na de les: per vraag goed … %. Let bij vraag 4 op 8 000, 3 000 en 192 000. Heeft minder dan 80% vraag 4 goed, reken dan aan het begin van C4.6 een som met vier getallen op het bord uit.
+Na de les: per vraag goed … %. Let bij vraag 4 op 8 000 en 192 000. Heeft minder dan 80% vraag 4 goed, reken dan aan het begin van C4.6 een som met vier getallen op het bord uit.
 
 **Slide 19, 2 minuten.** Open vraag: een minuut cd-geluid is ruim 10 MB, een liedje op je telefoon vaak 4 of 5 MB. Hoe kan dat? Laat een paar gokken horen zonder commentaar; C4.6 geeft het antwoord.
 
@@ -184,9 +186,9 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Ruitjespapier en potloden voor opdracht 1.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python voor opdracht 6 (mag thuis). Er staan geen foutmeldingen in deze les.
+- Computers met Python voor opdracht 6 (mag thuis).
 - Slide 16 heeft een knop **Luister** die de vier noten afspeelt: zet het geluid aan.
 - Feiten die kunnen veranderen, met bron:
   - Een cd gebruikt 44 100 Hz, 16 bits en twee kanalen (bron: IEC 60908:1999 (Audio recording – Compact disc digital audio system); Philips & Sony Red Book (1980), https://webstore.iec.ch/, geraadpleegd 2026-12-08).
-  - Mensen horen tot ongeveer 20 000 Hz; dat is een grens voor jonge, gezonde oren en wordt met de leeftijd lager. Nakijken: bron, bijvoorbeeld een natuurkundeboek of een nationale gezondheidsinstantie.
-  - Een gewone telefoonverbinding meet 8 000 keer per seconde met 8 bits; de goed doorgegeven tonen liggen ruwweg tussen 300 en 3 400 Hz. Nakijken: de exacte getallen verschillen per standaard (smalband, breedband).
+  - Mensen horen tot ongeveer 20 000 Hz; dat is een grens voor jonge, gezonde oren en wordt met de leeftijd lager. Bron: [The Physics Factbook, Ambrose (2003)](https://hypertextbook.com/facts/2003/ChrisDAmbrose.shtml), geraadpleegd 2026-12-26.
+  - Een gewone telefoonverbinding meet 8 000 keer per seconde met 8 bits; de goed doorgegeven tonen liggen ruwweg tussen 300 en 3 400 Hz. De grenzen verschillen per soort verbinding. Bron voor 8 000 keer en 8 bits: [Cisco, Waveform Coding Techniques](https://www.cisco.com/c/en/us/support/docs/voice/h323/8123-waveform-coding.html), geraadpleegd 2026-12-26.
