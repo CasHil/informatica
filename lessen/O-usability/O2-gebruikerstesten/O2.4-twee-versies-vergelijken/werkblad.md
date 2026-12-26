@@ -154,7 +154,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Verander alleen de drie regels bovenaan en draai het programma opnieuw.
 - **Opdracht 2, hint 2.** Leg het getal achter `toevalskans:` naast 0,05. Is het groter of kleiner?
 - **Opdracht 3, hint 1.** Bij b: hoeveel van de 200 tests gaven een vals alarm? Schrijf dat als deel van 200.
-- **Opdracht 3, hint 2.** Stel dat je 20 keer mag gooien. Is de kans op een zeldzame worp dan groter?
+- **Opdracht 3, hint 2.** Denk aan een dobbelsteen. Hoe vaak verwacht je een zes in 20 worpen?
 - **Opdracht 4, hint 1.** Gebruik je rijen b en c van opdracht 2.
 - **Opdracht 5, hint 1.** Wat levert het verschil op, en wat kost het?
 - **Opdracht 6, hint 1.** Vergelijk de grootste en de kleinste uitkomst bij 1000 en bij 100 rondes.

@@ -311,8 +311,8 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (20 pe
 
 - Basis: opdracht 2. Thuis 4.
 - Verdieping: 2a, 2c, 3a. Thuis 2b, 2d, 3, 5.
-- Eerst alleen, dan buur, dan docent.
-- Vast? Lees een hint. Klaar? 6.
+- Werk eerst twee minuten alleen.
+- Vast? Lees een hint. Klaar? Opdracht 6.
 
 <Timer :minuten="10" />
 
