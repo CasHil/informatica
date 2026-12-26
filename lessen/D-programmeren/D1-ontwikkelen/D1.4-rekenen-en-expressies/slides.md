@@ -12,7 +12,7 @@ layout: cover
 Rekent Python net als jij?
 
 <!--
-VOORAF. Les D1.4. Vorige les: invoer en datatypes (D1.3). Volgende les: keuzes maken met if en else (D1.5).
+VOORAF. Les D1.4. Vorige les: invoer van de gebruiker en datatypes (D1.3). Volgende les: keuzes maken met if en else (D1.5).
 Klaarleggen: wisbordjes en stiften, werkblad D1.4 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 -->
 
