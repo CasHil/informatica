@@ -12,7 +12,7 @@ layout: cover
 Kun je rekenen met alleen 1 en 0?
 
 <!--
-Les K1.1, eerste les van keuzethema K. Vorige les in het kernprogramma: E1.3 (ophalen en uitvoeren). Volgende les: K1.2 (tabellen en vereenvoudigen).
+Les K1.1, eerste les van keuzethema K. Vorige les in het kernprogramma: E1.3 (hoe een processor je programma uitvoert). Volgende les: K1.2 (tabellen en vereenvoudigen).
 Klaarleggen: wisbordjes en stiften, werkblad K1.1 (één per leerling, uitdelen bij slide 4), exit-tickets.
 Het thema gaat over wat er onder de processor zit: schakelingen die met 1 en 0 rekenen. Vandaag het rekenen zelf.
 -->
