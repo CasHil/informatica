@@ -113,7 +113,7 @@ Bestaat er een gewoonte die je volhoudt zonder beloning?
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Kijk naar de langste rij tikken zonder ster vóór tik 12.
+- **Opdracht 1, hint 1.** Denk terug aan de eerste twaalf tikken van elke app. Wat was daar gewoon?
 - **Opdracht 2, hint 1.** Stel bij elke zin de vier vragen uit het kader.
 - **Opdracht 2, hint 2.** Neem zin a. Komt dit vóór je iets doet, of erna?
 - **Opdracht 3, hint 1.** Begin bij de actie. Wat is het kleinste dat je kunt doen?
