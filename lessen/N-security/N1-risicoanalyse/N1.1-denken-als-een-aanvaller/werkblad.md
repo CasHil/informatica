@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je zoekt in een systeem wat iemand wil hebben en waar hij kan beginnen.
+
 > **Alleen op papier.** De systemen op dit werkblad bestaan niet echt. Je schrijft op wat er mis kan gaan, zodat je het kunt voorkomen. Je probeert niets uit op een echt systeem.
 
 ## Opdracht 0: zwakke plekken zoeken in een fietsenstalling
@@ -17,18 +19,20 @@ Je opent het slot met een qr-code in de app. Een camera kijkt mee. De beheerder 
 5. ................................................................
 6. ................................................................
 
-**b.** Zet een kruisje bij elke plek van jou die ook op de kaart van slide 5 stond.
+Heb je er meer? Schrijf ze ernaast.
+
+**b.** Zet een kruisje bij elke plek van jou die ook op de kaart van dia 5 staat.
 
 ## Wat je nu weet
 
-| Woord | Wat het is | In de stalling |
+| Woord | Wat het is | Bij je kluisje op school |
 | --- | --- | --- |
-| aanvalsoppervlak | alle plekken waar een aanvaller iets kan proberen | de negen plekken van de kaart |
-| activum | wat de moeite waard is om te beschermen | de fietsen, de gegevens, de dienst |
-| aanvaller | wie een activum wil hebben of kapot wil maken | de dief, de scholier |
-| motief | waarom hij dat wil | geld, gemak, nieuwsgierigheid, wraak |
-| kwetsbaarheid | een zwakke plek in het systeem zelf | een slot dat elke code goedkeurt |
-| bedreiging | wat een aanvaller met die zwakke plek kan doen | iemand loopt met een fiets weg |
+| aanvalsoppervlak | alle plekken waar een aanvaller iets kan proberen | het slot, de sleutel, de deur |
+| activum | wat de moeite waard is om te beschermen | je telefoon en je jas |
+| aanvaller | wie een activum wil hebben of kapot wil maken | iemand die jouw telefoon wil |
+| motief | waarom hij dat wil | hij wil de telefoon verkopen |
+| kwetsbaarheid | een zwakke plek in het systeem zelf | het cijferslot staat op 0000 |
+| bedreiging | wat een aanvaller met die zwakke plek kan doen | iemand raadt 0000 en pakt je telefoon |
 
 > **De aanvallersblik.** Stel steeds dezelfde drie vragen, in deze volgorde:
 >
@@ -89,7 +93,7 @@ kantine = [
 
 ## Opdracht 4: de ingangen tellen met Python
 
-Deze opdracht maak je thuis. Je hebt deze lijst en deze functie:
+Deze opdracht maak je thuis. Heb je thuis geen computer, maak dan **a** en **b** op papier. Je hebt deze lijst en deze functie:
 
 ```python
 kantine = [
@@ -129,7 +133,32 @@ Een collega zegt: "Haal de app weg, dan is het aanvalsoppervlak van de kantine o
 
 ## Opdracht 6: een eigen systeem bekijken (extra)
 
-Kies iets uit je eigen leven: de ov-chipkaart, de wifi thuis of een spel met een account. Beantwoord de drie vragen van de aanvallersblik in drie zinnen. Test niets op het echte systeem: je schrijft het alleen op. ........
+Kies iets uit je eigen leven: de ov-chipkaart, de wifi thuis of een spel met een account. Beantwoord de drie vragen van de aanvallersblik. Test niets op het echte systeem: je schrijft het alleen op.
+
+**a.** Schrijf drie zinnen op. ........
+
+**b.** Kan een systeem nul plekken hebben en toch nuttig zijn? Leg uit. ........
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 0, hint 1.** Loop het systeem onderdeel voor onderdeel na. Wat kan er bij de camera misgaan?
+- **Opdracht 0, hint 2.** Kijk ook naar wat er tussen twee onderdelen gebeurt.
+- **Opdracht 1, hint 1.** Wat zou de eigenaar van de deurbel niet kwijt willen?
+- **Opdracht 1, hint 2.** Kies voor rij 2 een ander activum dan in rij 1. Wie wil juist dat hebben?
+- **Opdracht 1, hint 3.** Bij b: gaat de zin over iets waardevols, over een persoon, over iets zwaks of over wat er gebeurt?
+- **Opdracht 2, hint 1.** Wat wil de kantine niet verliezen? Denk ook aan wat je op een scherm ziet.
+- **Opdracht 2, hint 2.** Begin bij de aanvaller. Kies een persoon en bedenk wat die wil.
+- **Opdracht 2, hint 3.** Bij c: gaat het om lezen, veranderen of niet meer kunnen gebruiken?
+- **Opdracht 3, hint 1.** Tel per onderdeel de teksten tussen de blokhaken.
+- **Opdracht 3, hint 2.** Bij c: waar moet de beheerder nu naartoe?
+- **Opdracht 4, hint 1.** `totaal` begint op 0. Kijk per ronde hoeveel erbij komt.
+- **Opdracht 4, hint 2.** Bij c: welke plek in de lijst heeft de kassa? Tel vanaf 0.
+- **Opdracht 4, hint 3.** Bij e: onthoud in de lus het grootste aantal tot nu toe en de naam die erbij hoort.
+- **Opdracht 5, hint 1.** Wie gebruikt de app, en wat doet die persoon als de app weg is?
+- **Opdracht 6, hint 1.** Gebruik de drie vragen uit het kader, in die volgorde.
+- **Opdracht 6, hint 2.** Wat moet het systeem voor de gebruiker doen? Kan dat zonder plek?
 
 ## Exit-ticket (knip af en lever in)
 

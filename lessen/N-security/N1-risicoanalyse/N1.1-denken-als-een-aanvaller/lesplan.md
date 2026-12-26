@@ -14,7 +14,7 @@ Een slimme fietsenstalling: je opent het slot met je telefoon, een camera kijkt 
 | **Volgende les** | N1.2 Wat beveilig je? Vertrouwelijk, kloppend, beschikbaar |
 | **Voorkennis** | de drie eigenschappen vertrouwelijkheid, integriteit en beschikbaarheid, de bedreiging afluisteren en de drie lagen (E2.1); social engineering als vorm van misbruik van de mens (F4.1, alleen als voorbeeld); een lijst van dictionaries met een lijst als waarde, `len()`, een `for`-lus over een lijst met een teller (D1.8, D1.14, D1.16, D1.17); de lus over een dictionary is niet nodig, want die is voor havo geen leerstof (D1.16) |
 
-Deze les geeft de kernwoorden die elke volgende les van thema N gebruikt: aanvalsoppervlak, activum, aanvaller met motief, kwetsbaarheid en bedreiging. In E2.1 heette een kwetsbaarheid nog "de zwakke plek"; hier krijgt die zijn vaste naam, en een bedreiging wordt preciezer: wat een aanvaller met een kwetsbaarheid kan doen. Kans en schade (N1.5), menselijke zwakke plekken in detail (N1.4) en maatregelen (N2) komen later.
+Deze les geeft de kernwoorden die elke volgende les van thema N gebruikt: aanvalsoppervlak, activum, aanvaller met motief, kwetsbaarheid en bedreiging. In E2.1 (de les met de drie eigenschappen en de drie lagen) heette een kwetsbaarheid nog "de zwakke plek"; hier krijgt die zijn vaste naam, en een bedreiging wordt preciezer: wat een aanvaller met een kwetsbaarheid kan doen. Kans en schade (N1.5), menselijke zwakke plekken in detail (N1.4) en maatregelen (N2) komen later.
 
 **Alleen defensief.** Alle systemen in deze les bestaan niet echt: een fietsenstalling, een schoolportaal, een deurbel en een kantine-app. Leerlingen noemen plekken en zwakke plekken in woorden; ze proberen niets uit en bedenken niet hoe je een echt wachtwoord raadt. Zegt een leerling "dan ga ik het op school proberen", zeg dan: "Zonder toestemming is dat strafbaar. Wel kun je de school melden dat je een zwakke plek denkt te zien."
 
@@ -32,7 +32,7 @@ De doelen komen pas op slide 7: de klas heeft dan zelf negen plekken en vier soo
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 en 3 | Moment 1, een mondelinge vraag over `len`, overzicht van het thema | Schrijft een letter op, antwoordt |
+| 0:00 | Voorkennis activeren | 1 tot 3 | Moment 1, een mondelinge vraag over `len`, overzicht van het thema | Schrijft een letter op, antwoordt |
 | 0:03 | Ontdekken | 4 tot 6 | Beschrijft de stalling, toont de kaart en vier personen met een doel | Schrijft in tweetallen plekken op, koppelt personen aan plekken |
 | 0:12 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
 | 0:13 | Uitleg: aanvalsoppervlak | 8 tot 10 | Geeft de naam, laat de code voorspellen, moment 2 | Voorspelt de uitvoer, schrijft op |
@@ -130,8 +130,8 @@ Wat de foute antwoorden zeggen:
 - Wat: havo opdracht 2 en 3, vwo opdracht 2 en 5. Vond je opdracht 1 lastig, begin dan met 1b.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
 - Hoe lang: 10 minuten, met de timer op de slide.
-- Hulp: eerst de buur, dan jij.
-- Klaar: opdracht 6. Opdracht 4 is huiswerk.
+- Hulp: eerst een hint onder aan het werkblad, dan de buur, dan jij.
+- Klaar: opdracht 6. Opdracht 4 is huiswerk, ongeveer 10 tot 15 minuten. Zonder computer maakt de leerling 4a en 4b op papier.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -182,7 +182,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, geef dan a
 ## Materiaal
 
 - De [dia's](slides.md). Slide 5 en 17 gaan per klik, ook terug.
-- Het [werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan.
+- Het [werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan. Deel het uit bij slide 4. De hints staan achteraan.
 - Wisbordjes en stiften.
 - Een computer met Python, thuis, voor opdracht 4.
 - Voor jou als achtergrond: binnendringen in een computer of netwerk zonder toestemming is computervredebreuk (artikel 138ab Wetboek van Strafrecht). Hoe je een zwakke plek meldt, staat op ncsc.nl.

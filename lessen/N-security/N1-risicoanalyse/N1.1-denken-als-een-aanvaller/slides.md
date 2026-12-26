@@ -9,7 +9,7 @@ layout: cover
 
 # Denken als een aanvaller
 
-Security
+Waar zou een dief beginnen?
 
 <!--
 Les N1.1, eerste les van keuzethema N. Vorige les in de kern: E2.3 (en F4.2 voor de mens). Volgende les: N1.2 (vertrouwelijk, kloppend, beschikbaar).
@@ -21,9 +21,7 @@ Ik zeg bij de start: alle systemen in dit thema bestaan niet echt, en we werken 
 clicks: 1
 ---
 
-# Een vreemde leest op open wifi je berichten. Welke eigenschap?
-
-Schrijf de letter op je wisbordje.
+# Een vreemde leest je berichten mee. Wat raakt dat?
 
 <Keuze :opties="['Vertrouwelijkheid', 'Integriteit', 'Beschikbaarheid']" :goed="0" />
 
@@ -64,7 +62,7 @@ clicks: 1
 
 # Jij bent eigenaar van een slimme fietsenstalling
 
-Je opent het slot met een app en een qr-code. Waar kan het misgaan?
+Je opent het slot met een qr-code in de app. Waar kan het misgaan? Schrijf de plekken op.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Werkblad opdracht 0. Ik beschrijf de stalling in drie zinnen: je opent het slot met een qr-code in de app, een camera kijkt mee, de beheerder ziet op een pagina wie er staat.
@@ -125,6 +123,8 @@ clicks: 4
 
 </Stagger>
 
+Welke plek op de kaart kiest ieder?
+
 <!--
 ONTDEKKEN (0:10 tot 0:12). Vier personen met elk een eigen doel; per klik één. Ik vraag eerst: "Welke plek van de kaart kiest deze persoon?"
 Dief: het slot of de qr-code. Buurtbewoner: de app of de betaling. Scholier: de code van de app. Ex-medewerker: de beheerpagina.
@@ -140,9 +140,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Tellen: de ingangen van de kantine
-- Aanwijzen: vier woorden in een geval
-- Toepassen: buit en zwakke plek noemen
+- De ingangen van een systeem tellen
+- In een geval de aanvaller aanwijzen
+- Bij een deurbel de zwakke plek noemen
 
 </Stagger>
 
@@ -160,7 +160,7 @@ build: words
 ---
 
 # Alle plekken samen: het <Marker>aanvalsoppervlak</Marker>
-Een plek is een ingang: waar iets binnenkomt, zoals een knop of een verbinding.
+Elke plek waar een aanvaller iets kan proberen, telt mee.
 
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de naam voor wat ze net zelf vonden. Aanvalsoppervlak is: alle plekken waar een aanvaller iets kan proberen. Een plek is een plek waar iets binnenkomt, weggaat of een mens iets doet.
@@ -173,7 +173,7 @@ class: code-compact
 clicks: 1
 ---
 
-# Tel de ingangen per onderdeel
+# Wat print dit? Schrijf één getal op.
 
 <style>.slidev-layout pre.shiki, .slidev-layout .slidev-code { font-size: 17px !important; padding: 10px 16px !important; }</style>
 
@@ -211,9 +211,9 @@ Een "ingang" is een plek waar iets binnenkomt: invoer, een knop, een verbinding.
 clicks: 1
 ---
 
-# Je haalt "instellingen" weg. Wat print het nu?
+# Wat print de teller zonder "instellingen"?
 
-Het beheer kan alleen nog op locatie. Schrijf de letter op.
+Instellen kan de beheerder voortaan alleen in de stalling.
 
 <Keuze :opties="['5', '6', '7', '8']" :goed="1" />
 
@@ -262,8 +262,6 @@ clicks: 1
 
 # Een dief wil de fiets. Wat is het activum?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Het slot', 'De dief', 'De fiets', 'De wens om te stelen']" :goed="2" />
 
 <!--
@@ -310,7 +308,7 @@ clicks: 1
 
 # Het slot controleert alleen het begin. Wat is dat?
 
-De code moet met ST beginnen. Daarna gaat het slot open. Schrijf de letter op.
+Elke qr-code die met ST begint, opent het slot.
 
 <Keuze :opties="['Een aanvaller', 'Een activum', 'Een bedreiging', 'Een kwetsbaarheid']" :goed="3" />
 
@@ -327,7 +325,7 @@ Heeft minder dan 80% het goed, dan zet ik nog één geval op het bord: "Het wach
 clicks: 5
 ---
 
-# Voordoen: het schoolportaal met cijfers
+# Samen kijken: het schoolportaal met cijfers
 
 <Systeemkaart
   :telt="false"
@@ -384,16 +382,16 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1b (ingevuld voorbeeld) same
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2 en 5
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: maak opdracht 2 en 3.
+- Vwo: maak opdracht 2 en 5.
+- De eerste twee minuten werk je alleen.
+- Vast? Lees een hint, vraag je buur.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 1b. Klaar? Opdracht 6.
+Lastig? Begin met 1b. Klaar? Maak opdracht 6.<br>Thuis havo: 4a tot en met 4d. Thuis vwo: heel 4.
 
 </div>
 
@@ -401,7 +399,7 @@ Lastig? Begin met 1b. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen; anders eerst opdracht 1b klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 4 doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onder aan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; opdracht 4 doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond, eerst langs de leerlingen die bij de wisbordjes twijfelden, en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (kantine-app, 6 minuten) en 3 (oppervlak tellen en verkleinen, 4 minuten). Vwo: opdracht 2 (5 minuten) en 5 (afwegen, 5 minuten).
 Opdracht 4 (Python) is huiswerk voor iedereen.
@@ -409,11 +407,11 @@ Opdracht 4 (Python) is huiswerk voor iedereen.
 
 ---
 
-# Wat neem je mee uit deze les?
+# Vul het exit-ticket in
 
-1. Tel de ingangen van de kantine
-2. Slot dat alleen "ST" controleert: kwetsbaarheid en bedreiging?
-3. Zwakke plek in de school-app: uitproberen?
+1. Hoeveel ingangen heeft de kantine?
+2. Slot kijkt alleen naar "ST". Wat is zwak?
+3. Mag je een zwakke plek uitproberen?
 4. Wat snap je nog niet?
 
 <!--

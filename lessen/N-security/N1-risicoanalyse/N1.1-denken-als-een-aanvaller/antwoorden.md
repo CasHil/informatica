@@ -75,7 +75,9 @@ Bij `kantine` geeft hij `"app"` (3 ingangen).
 
 ## Opdracht 6
 
-(I) Open vraag. Kijk of de drie vragen in de goede volgorde staan (buit, zwakste plek, wat kan hij daar doen), of er een zwakke plek staat en geen bedreiging als zwakke plek, en of er niets is uitgeprobeerd op het echte systeem.
+**a.** (I) Open vraag. Kijk of de drie vragen in de goede volgorde staan (buit, zwakste plek, wat kan hij daar doen), of er een zwakke plek staat en geen bedreiging als zwakke plek, en of er niets is uitgeprobeerd op het echte systeem.
+
+**b.** (I) Meestal niet. Een nuttig systeem neemt iets aan of geeft iets door, en dat is een plek. Een rekenmachine zonder internet heeft wel weinig plekken: de knoppen, de batterij en wie hem vasthoudt. Een goed antwoord noemt dat je het oppervlak kleiner kunt maken, maar bijna nooit nul.
 
 ## Exit-ticket
 

@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "plekken-waar-het-misgaat",
     "titel": "Waar kan het misgaan",
-    "intro": "Een slimme fietsenstalling: je opent het slot met een qr-code in de app, een camera kijkt mee en de beheerder ziet wie er staat. Bedenk eerst zelf hoeveel plekken je ziet waar iets mis kan gaan. Klik daarna op **Volgende**: elke klik voegt een genummerde plek toe.",
+    "intro": "Op hoeveel plekken kan het misgaan? Je ziet een fietsenstalling met een app en een qr-code. Tel eerst zelf en klik dan op **Start** en **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Ga met **Volgende** door de kaart. Welke plekken had je zelf niet bedacht?",
@@ -44,7 +44,7 @@
     "dia": 17,
     "slug": "de-aanvallersblik",
     "titel": "De aanvallersblik",
-    "intro": "Een schoolportaal met een leerling, een docent, het portaal en de cijferlijst. In vijf stappen komt er telkens een vraag bij die een aanvaller zich stelt, met het antwoord eronder. Klik op **Volgende** en lees bij elke stap het antwoord.",
+    "intro": "Welke vragen stelt een aanvaller zich? Je ziet een schoolportaal met cijfers. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Stap 1 en 2: wat is hier de buit?",
