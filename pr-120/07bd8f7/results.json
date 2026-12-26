@@ -1,0 +1,2393 @@
+{
+  "version": 3,
+  "sha": "07bd8f782309e48d61322285540519be75fc37d9",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-120.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of C4.5 opens with what the student learns",
+      "path": "/les/C4.5/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je zet geluid om in getallen en rekent uit hoe groot een opname is.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je zet geluid om in getallen en rekent uit hoe groot een opname is.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geluid is een rij metingen"
+        },
+        {
+          "kind": "removed",
+          "text": "Samples en bitdiepte"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe maak je van een liedje een rij getallen?"
+        }
+      ],
+      "path": "/dia/C4.5/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geluid is een rij metingen"
+        },
+        {
+          "kind": "removed",
+          "text": "Samples en bitdiepte"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe maak je van een liedje een rij getallen?"
+        }
+      ],
+      "path": "/dia/C4.5/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geluid is een rij metingen"
+        },
+        {
+          "kind": "removed",
+          "text": "Samples en bitdiepte"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe maak je van een liedje een rij getallen?"
+        }
+      ],
+      "path": "/dia/C4.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geluid is een rij metingen"
+        },
+        {
+          "kind": "removed",
+          "text": "Samples en bitdiepte"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe maak je van een liedje een rij getallen?"
+        }
+      ],
+      "path": "/dia/C4.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe een computer geluid opslaat"
+        }
+      ],
+      "path": "/domein/c/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe een computer geluid opslaat"
+        }
+      ],
+      "path": "/domein/c/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        }
+      ],
+      "path": "/les/C4.4/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        }
+      ],
+      "path": "/les/C4.4/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        }
+      ],
+      "path": "/les/C4.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        }
+      ],
+      "path": "/les/C4.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        }
+      ],
+      "path": "/les/C4.4/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        }
+      ],
+      "path": "/les/C4.4/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de golf verdwenen, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen."
+        },
+        {
+          "kind": "added",
+          "text": "Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de vorm van de golf weg, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden C4.5: Geluid, meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden C4.5: Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) Minstens 4 metingen per golf. Bij B (4 per golf) herken je de golf nog, met hoeken. Bij A (2 per golf) niet. Neem 3 tot 8 aan als de leerling het kan uitleggen. Op slide 13 komt de regel \"meer dan 2 per golf\": dat is het minimum voor de toonhoogte, voor een mooie vorm heb je er meer nodig."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Minstens 4 metingen per golf. Bij B (4 per golf) zie je de vorm nog, met hoeken. Bij A (2 per golf) niet. Neem 3 tot 8 aan als de leerling het kan uitleggen. Op slide 13 komt de regel \"meer dan 2 per golf\": dat is het minimum voor de toonhoogte, voor een mooie vorm heb je er meer nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "e. (T2) 4 000 Hz, de helft van 8 000."
+        },
+        {
+          "kind": "added",
+          "text": "e. (T2) Onder 4 000 Hz, de helft van 8 000. Precies 4 000 Hz is net niet genoeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) Een opname. Blaffen is geen reeks noten met een toonhoogte en een lengte, dus notenschrift kan het niet beschrijven. Een opname meet de golf, welk geluid het ook is."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Ja. Twee metingen per golf liggen een halve golf uit elkaar. Valt de eerste meting op 0, dan vallen alle metingen op 0. De opname is dan stil. Daarom moet je meer dan twee keer per golf meten, en niet precies twee keer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1, doel 2) 8 000 × 1 × 1 × 3 = 24 000 bytes. Veelgemaakte fouten: 8 000 (de seconden vergeten), 3 000 (de samples per seconde vergeten) en 192 000 (met bits gerekend)."
+        },
+        {
+          "kind": "added",
+          "text": "(T1, doel 2) 8 000 × 1 × 1 × 3 = 24 000 bytes. Veelgemaakte fouten: 8 000 (de seconden vergeten) en 192 000 (met bits gerekend)."
+        }
+      ],
+      "path": "/les/C4.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de golf verdwenen, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen."
+        },
+        {
+          "kind": "added",
+          "text": "Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de vorm van de golf weg, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden C4.5: Geluid, meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden C4.5: Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) Minstens 4 metingen per golf. Bij B (4 per golf) herken je de golf nog, met hoeken. Bij A (2 per golf) niet. Neem 3 tot 8 aan als de leerling het kan uitleggen. Op slide 13 komt de regel \"meer dan 2 per golf\": dat is het minimum voor de toonhoogte, voor een mooie vorm heb je er meer nodig."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Minstens 4 metingen per golf. Bij B (4 per golf) zie je de vorm nog, met hoeken. Bij A (2 per golf) niet. Neem 3 tot 8 aan als de leerling het kan uitleggen. Op slide 13 komt de regel \"meer dan 2 per golf\": dat is het minimum voor de toonhoogte, voor een mooie vorm heb je er meer nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "e. (T2) 4 000 Hz, de helft van 8 000."
+        },
+        {
+          "kind": "added",
+          "text": "e. (T2) Onder 4 000 Hz, de helft van 8 000. Precies 4 000 Hz is net niet genoeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) Een opname. Blaffen is geen reeks noten met een toonhoogte en een lengte, dus notenschrift kan het niet beschrijven. Een opname meet de golf, welk geluid het ook is."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Ja. Twee metingen per golf liggen een halve golf uit elkaar. Valt de eerste meting op 0, dan vallen alle metingen op 0. De opname is dan stil. Daarom moet je meer dan twee keer per golf meten, en niet precies twee keer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1, doel 2) 8 000 × 1 × 1 × 3 = 24 000 bytes. Veelgemaakte fouten: 8 000 (de seconden vergeten), 3 000 (de samples per seconde vergeten) en 192 000 (met bits gerekend)."
+        },
+        {
+          "kind": "added",
+          "text": "(T1, doel 2) 8 000 × 1 × 1 × 3 = 24 000 bytes. Veelgemaakte fouten: 8 000 (de seconden vergeten) en 192 000 (met bits gerekend)."
+        }
+      ],
+      "path": "/les/C4.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de golf verdwenen, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen."
+        },
+        {
+          "kind": "added",
+          "text": "Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de vorm van de golf weg, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "C4.4 Beeld: pixels en kleur"
+        },
+        {
+          "kind": "added",
+          "text": "C4.4 Hoe een computer beeld opslaat: pixels en kleur"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "bit, byte en 2 ** n niveaus in n bits (C4.1)"
+        },
+        {
+          "kind": "removed",
+          "text": "de grootte van een plaatje als pixels keer bytes per pixel en kleurdiepte (C4.4)"
+        },
+        {
+          "kind": "removed",
+          "text": "round en range met stap (D1)"
+        },
+        {
+          "kind": "removed",
+          "text": "Deze les volgt C4.4: de samplefrequentie is voor geluid wat de resolutie is voor een plaatje, de bitdiepte wat de kleurdiepte is. Alle groottes zijn zonder compressie; C4.6 gebruikt de cd-getallen van deze les."
+        },
+        {
+          "kind": "added",
+          "text": "bit, byte en 2 ** n niveaus in n bits (C4.1, binaire getallen)"
+        },
+        {
+          "kind": "added",
+          "text": "de grootte van een plaatje als pixels keer bytes per pixel en kleurdiepte (C4.4, beeld)"
+        },
+        {
+          "kind": "added",
+          "text": "round en range met stap (D1, programmeren)"
+        },
+        {
+          "kind": "added",
+          "text": "Deze les volgt C4.4: de samplefrequentie is voor geluid wat de resolutie is voor een plaatje, de bitdiepte wat de kleurdiepte is. Alle groottes zijn zonder compressie; C4.6 (compressie) gebruikt de cd-getallen van deze les."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Computers met Python voor opdracht 6 (mag thuis). Er staan geen foutmeldingen in deze les."
+        },
+        {
+          "kind": "added",
+          "text": "Computers met Python voor opdracht 6 (mag thuis)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mensen horen tot ongeveer 20 000 Hz; dat is een grens voor jonge, gezonde oren en wordt met de leeftijd lager. Nakijken: bron, bijvoorbeeld een natuurkundeboek of een nationale gezondheidsinstantie."
+        },
+        {
+          "kind": "removed",
+          "text": "Een gewone telefoonverbinding meet 8 000 keer per seconde met 8 bits; de goed doorgegeven tonen liggen ruwweg tussen 300 en 3 400 Hz. Nakijken: de exacte getallen verschillen per standaard (smalband, breedband)."
+        },
+        {
+          "kind": "added",
+          "text": "Mensen horen tot ongeveer 20 000 Hz; dat is een grens voor jonge, gezonde oren en wordt met de leeftijd lager. Bron: The Physics Factbook, Ambrose (2003), geraadpleegd 2026-12-26."
+        },
+        {
+          "kind": "added",
+          "text": "Een gewone telefoonverbinding meet 8 000 keer per seconde met 8 bits; de goed doorgegeven tonen liggen ruwweg tussen 300 en 3 400 Hz. De grenzen verschillen per soort verbinding. Bron voor 8 000 keer en 8 bits: Cisco, Waveform Coding Techniques, geraadpleegd 2026-12-26."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla slide 16 over (opdracht 7 wordt huiswerk). Sla eventueel slide 13 en 14 over: zeg de regel dan in één zin op het bord, en opdracht 5 wordt huiswerk. Kort het zelfstandig werken in tot 2d, 3a en 4a. Sla moment 1, 2, 3 en 5 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Sla slide 16 over (opdracht 7 wordt huiswerk). Sla eventueel slide 13 en 14 over. Zeg dan: \"Meet meer dan twee keer zo vaak als de toon trilt. Anders hoor je een toon die er niet was.\" Het exit-ticket vraagt dit. Opdracht 5 wordt huiswerk. Kort het zelfstandig werken in tot 2d, 3a en 4a (vwo 3b, 3c en 4b). Sla moment 1, 2, 3 en 5 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Op slide 9 zeg je dat de bitdiepte dezelfde regel volgt als de kleurdiepte uit C4.4. Op slide 6 zeg je dat de samplefrequentie voor geluid is wat de resolutie voor een plaatje is. Hertz kennen de meeste leerlingen van natuurkunde als trillingen per seconde; zeg het anders op slide 6."
+        },
+        {
+          "kind": "added",
+          "text": "Op slide 9 zeg je dat de bitdiepte dezelfde regel volgt als de kleurdiepte uit C4.4. Op slide 6 zeg je dat de samplefrequentie voor geluid is wat de resolutie voor een plaatje is. Hertz kennen de meeste leerlingen van natuurkunde als trillingen per seconde; kennen ze dat niet, leg het dan uit op slide 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 15 22 050 Hz, 1 byte, stereo, 5 seconden? 220 500 2 Op het bord: 11 025 Hz, 1 byte, stereo, 2 seconden (44 100); daarna alleen 2d, 3a en 4a"
+        },
+        {
+          "kind": "added",
+          "text": "5 15 22 050 Hz, 1 byte, stereo, 5 seconden? 220 500 2 Op het bord: 11 025 Hz, 1 byte, stereo, 2 seconden (44 100); daarna alleen 2d, 3a en 4a (vwo 3b, 3c en 4b)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1710 min Begin pas als moment 5 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 2d, 3a en 4a."
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt 2d, 3a, 4a, 4b en 5a, vwo 2e, 3a tot en met 3c, 4b en 4d. De eerste twee minuten werkt iedereen alleen. Wie klaar is, gaat verder met opdracht 5. Wat niet af is, en opdracht 6 (computer nodig), is huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1710 min Begin pas als moment 5 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 2d, 3a en 4a (vwo 3b, 3c en 4b)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, begint aan het huiswerk of aan opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk, ongeveer 30 minuten: havo 3d, 4e, 5b, 5e, 5f en 6; vwo 2e, 4b, 4c, 4e, 5e, 5f en 6. Ook wat in de les niet af kwam, hoort erbij. Opdracht 6 heeft een computer nodig. Wie die thuis niet heeft, voorspelt 6a op papier en doet de rest later op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 Samples en bytes uitrekenen a tot en met c samen, d in de les a tot en met c samen, e in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "3 Bitdiepte a in de les, d huiswerk a tot en met c in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Hoe groot is geluid? a en b in de les, e huiswerk b en d in de les, c en e huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "5 Hoe vaak moet je meten? a in de les, b, e en f huiswerk b tot en met f huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "2 Samples en bytes uitrekenen a tot en met c samen, d in de les a tot en met c samen, e huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "3 Bitdiepte a in de les, d huiswerk b en c in de les, a vervalt"
+        },
+        {
+          "kind": "added",
+          "text": "4 Hoe groot is geluid? a en b in de les, e huiswerk d in de les, b, c en e huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "5 Hoe vaak moet je meten? a in de les, b, e en f huiswerk b tot en met d in de les, e en f huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "7 Notenschrift of opname extra extra"
+        },
+        {
+          "kind": "removed",
+          "text": "Wie bij moment 4 of 5 fout zat, begint met jou aan 3a. Loop daarna eerst langs wie twijfelde. Vraag \"Wat is je volgende stap?\" (opdracht 2 en 3) of \"Hoe controleer je dat?\" (opdracht 4 en 5). Wat je veel ziet: het tweede kanaal vergeten, bits en bytes door elkaar, samplefrequentie en bitdiepte verwisseld."
+        },
+        {
+          "kind": "added",
+          "text": "7 Notenschrift, opname en een denkvraag extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4 fout: begin met jou aan 5a (vwo 5b). Moment 5 fout: 4a (vwo 4b). Loop daarna eerst langs wie twijfelde. Vraag \"Wat is je volgende stap?\" (opdracht 2 en 3) of \"Hoe controleer je dat?\" (opdracht 4 en 5). Wat je veel ziet: het tweede kanaal vergeten, bits en bytes door elkaar, samplefrequentie en bitdiepte verwisseld."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: per vraag goed … %. Let bij vraag 4 op 8 000, 3 000 en 192 000. Heeft minder dan 80% vraag 4 goed, reken dan aan het begin van C4.6 een som met vier getallen op het bord uit."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: per vraag goed … %. Let bij vraag 4 op 8 000 en 192 000. Heeft minder dan 80% vraag 4 goed, reken dan aan het begin van C4.6 een som met vier getallen op het bord uit."
+        }
+      ],
+      "path": "/les/C4.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de golf verdwenen, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen."
+        },
+        {
+          "kind": "added",
+          "text": "Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de vorm van de golf weg, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "C4.4 Beeld: pixels en kleur"
+        },
+        {
+          "kind": "added",
+          "text": "C4.4 Hoe een computer beeld opslaat: pixels en kleur"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "C4.6 Compressie: kleiner zonder verlies, en met"
+        },
+        {
+          "kind": "added",
+          "text": "C4.6 Compressie: bestanden kleiner maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "bit, byte en 2 ** n niveaus in n bits (C4.1)"
+        },
+        {
+          "kind": "removed",
+          "text": "de grootte van een plaatje als pixels keer bytes per pixel en kleurdiepte (C4.4)"
+        },
+        {
+          "kind": "removed",
+          "text": "round en range met stap (D1)"
+        },
+        {
+          "kind": "removed",
+          "text": "Deze les volgt C4.4: de samplefrequentie is voor geluid wat de resolutie is voor een plaatje, de bitdiepte wat de kleurdiepte is. Alle groottes zijn zonder compressie; C4.6 gebruikt de cd-getallen van deze les."
+        },
+        {
+          "kind": "added",
+          "text": "bit, byte en 2 ** n niveaus in n bits (C4.1, binaire getallen)"
+        },
+        {
+          "kind": "added",
+          "text": "de grootte van een plaatje als pixels keer bytes per pixel en kleurdiepte (C4.4, beeld)"
+        },
+        {
+          "kind": "added",
+          "text": "round en range met stap (D1, programmeren)"
+        },
+        {
+          "kind": "added",
+          "text": "Deze les volgt C4.4: de samplefrequentie is voor geluid wat de resolutie is voor een plaatje, de bitdiepte wat de kleurdiepte is. Alle groottes zijn zonder compressie; C4.6 (compressie) gebruikt de cd-getallen van deze les."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Computers met Python voor opdracht 6 (mag thuis). Er staan geen foutmeldingen in deze les."
+        },
+        {
+          "kind": "added",
+          "text": "Computers met Python voor opdracht 6 (mag thuis)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mensen horen tot ongeveer 20 000 Hz; dat is een grens voor jonge, gezonde oren en wordt met de leeftijd lager. Nakijken: bron, bijvoorbeeld een natuurkundeboek of een nationale gezondheidsinstantie."
+        },
+        {
+          "kind": "removed",
+          "text": "Een gewone telefoonverbinding meet 8 000 keer per seconde met 8 bits; de goed doorgegeven tonen liggen ruwweg tussen 300 en 3 400 Hz. Nakijken: de exacte getallen verschillen per standaard (smalband, breedband)."
+        },
+        {
+          "kind": "added",
+          "text": "Mensen horen tot ongeveer 20 000 Hz; dat is een grens voor jonge, gezonde oren en wordt met de leeftijd lager. Bron: The Physics Factbook, Ambrose (2003), geraadpleegd 2026-12-26."
+        },
+        {
+          "kind": "added",
+          "text": "Een gewone telefoonverbinding meet 8 000 keer per seconde met 8 bits; de goed doorgegeven tonen liggen ruwweg tussen 300 en 3 400 Hz. De grenzen verschillen per soort verbinding. Bron voor 8 000 keer en 8 bits: Cisco, Waveform Coding Techniques, geraadpleegd 2026-12-26."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla slide 16 over (opdracht 7 wordt huiswerk). Sla eventueel slide 13 en 14 over: zeg de regel dan in één zin op het bord, en opdracht 5 wordt huiswerk. Kort het zelfstandig werken in tot 2d, 3a en 4a. Sla moment 1, 2, 3 en 5 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Sla slide 16 over (opdracht 7 wordt huiswerk). Sla eventueel slide 13 en 14 over. Zeg dan: \"Meet meer dan twee keer zo vaak als de toon trilt. Anders hoor je een toon die er niet was.\" Het exit-ticket vraagt dit. Opdracht 5 wordt huiswerk. Kort het zelfstandig werken in tot 2d, 3a en 4a (vwo 3b, 3c en 4b). Sla moment 1, 2, 3 en 5 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Op slide 9 zeg je dat de bitdiepte dezelfde regel volgt als de kleurdiepte uit C4.4. Op slide 6 zeg je dat de samplefrequentie voor geluid is wat de resolutie voor een plaatje is. Hertz kennen de meeste leerlingen van natuurkunde als trillingen per seconde; zeg het anders op slide 6."
+        },
+        {
+          "kind": "added",
+          "text": "Op slide 9 zeg je dat de bitdiepte dezelfde regel volgt als de kleurdiepte uit C4.4. Op slide 6 zeg je dat de samplefrequentie voor geluid is wat de resolutie voor een plaatje is. Hertz kennen de meeste leerlingen van natuurkunde als trillingen per seconde; kennen ze dat niet, leg het dan uit op slide 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 15 22 050 Hz, 1 byte, stereo, 5 seconden? 220 500 2 Op het bord: 11 025 Hz, 1 byte, stereo, 2 seconden (44 100); daarna alleen 2d, 3a en 4a"
+        },
+        {
+          "kind": "added",
+          "text": "5 15 22 050 Hz, 1 byte, stereo, 5 seconden? 220 500 2 Op het bord: 11 025 Hz, 1 byte, stereo, 2 seconden (44 100); daarna alleen 2d, 3a en 4a (vwo 3b, 3c en 4b)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1710 min Begin pas als moment 5 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 2d, 3a en 4a."
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt 2d, 3a, 4a, 4b en 5a, vwo 2e, 3a tot en met 3c, 4b en 4d. De eerste twee minuten werkt iedereen alleen. Wie klaar is, gaat verder met opdracht 5. Wat niet af is, en opdracht 6 (computer nodig), is huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1710 min Begin pas als moment 5 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 2d, 3a en 4a (vwo 3b, 3c en 4b)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, begint aan het huiswerk of aan opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk, ongeveer 30 minuten: havo 3d, 4e, 5b, 5e, 5f en 6; vwo 2e, 4b, 4c, 4e, 5e, 5f en 6. Ook wat in de les niet af kwam, hoort erbij. Opdracht 6 heeft een computer nodig. Wie die thuis niet heeft, voorspelt 6a op papier en doet de rest later op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 Samples en bytes uitrekenen a tot en met c samen, d in de les a tot en met c samen, e in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "3 Bitdiepte a in de les, d huiswerk a tot en met c in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Hoe groot is geluid? a en b in de les, e huiswerk b en d in de les, c en e huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "5 Hoe vaak moet je meten? a in de les, b, e en f huiswerk b tot en met f huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "2 Samples en bytes uitrekenen a tot en met c samen, d in de les a tot en met c samen, e huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "3 Bitdiepte a in de les, d huiswerk b en c in de les, a vervalt"
+        },
+        {
+          "kind": "added",
+          "text": "4 Hoe groot is geluid? a en b in de les, e huiswerk d in de les, b, c en e huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "5 Hoe vaak moet je meten? a in de les, b, e en f huiswerk b tot en met d in de les, e en f huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "7 Notenschrift of opname extra extra"
+        },
+        {
+          "kind": "removed",
+          "text": "Wie bij moment 4 of 5 fout zat, begint met jou aan 3a. Loop daarna eerst langs wie twijfelde. Vraag \"Wat is je volgende stap?\" (opdracht 2 en 3) of \"Hoe controleer je dat?\" (opdracht 4 en 5). Wat je veel ziet: het tweede kanaal vergeten, bits en bytes door elkaar, samplefrequentie en bitdiepte verwisseld."
+        },
+        {
+          "kind": "added",
+          "text": "7 Notenschrift, opname en een denkvraag extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4 fout: begin met jou aan 5a (vwo 5b). Moment 5 fout: 4a (vwo 4b). Loop daarna eerst langs wie twijfelde. Vraag \"Wat is je volgende stap?\" (opdracht 2 en 3) of \"Hoe controleer je dat?\" (opdracht 4 en 5). Wat je veel ziet: het tweede kanaal vergeten, bits en bytes door elkaar, samplefrequentie en bitdiepte verwisseld."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: per vraag goed … %. Let bij vraag 4 op 8 000, 3 000 en 192 000. Heeft minder dan 80% vraag 4 goed, reken dan aan het begin van C4.6 een som met vier getallen op het bord uit."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: per vraag goed … %. Let bij vraag 4 op 8 000 en 192 000. Heeft minder dan 80% vraag 4 goed, reken dan aan het begin van C4.6 een som met vier getallen op het bord uit."
+        }
+      ],
+      "path": "/les/C4.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 13,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de golf verdwenen, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen."
+        },
+        {
+          "kind": "added",
+          "text": "Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de vorm van de golf weg, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad C4.5: Geluid, meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad C4.5: Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je zet geluid om in getallen en rekent uit hoe groot een opname is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welke lijst laat de golf het best zien? En welke het slechtst?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke lijst de golf het best laat zien en welke het slechtst."
+        },
+        {
+          "kind": "added",
+          "text": "best: .............. slechtst: .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Eén golf is hier 8 stappen lang. Hoeveel metingen per golf heb je minstens nodig om de golf nog te herkennen?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Eén golf is hier 8 stappen lang. Hoeveel metingen per golf heb je minstens nodig om de vorm van de golf te zien? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Telefoongeluid: 8 000 samples per seconde, 1 byte per sample, mono, 60 seconden. Hoeveel bytes is dat?"
+        },
+        {
+          "kind": "added",
+          "text": "Telefoongeluid: 8 000 samples per seconde, 1 byte per sample, mono, 60 seconden. Hoeveel bytes is dat? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "44 100 samples per seconde, 2 bytes per sample, mono, 10 seconden. Hoeveel bytes is dat?"
+        },
+        {
+          "kind": "added",
+          "text": "44 100 samples per seconde, 2 bytes per sample, mono, 10 seconden. Hoeveel bytes is dat? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "22 050 samples per seconde, 1 byte per sample, stereo, 5 seconden. Hoeveel bytes is dat?"
+        },
+        {
+          "kind": "added",
+          "text": "22 050 samples per seconde, 1 byte per sample, stereo, 5 seconden. Hoeveel bytes is dat? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(havo) Een cd meet 44 100 keer per seconde. Hoeveel samples zijn dat in 1 minuut, voor één kanaal?"
+        },
+        {
+          "kind": "added",
+          "text": "(havo) Een cd meet 44 100 keer per seconde. Hoeveel samples zijn dat in 1 minuut, voor één kanaal? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Bij 8 000 Hz wordt er elke seconde 8 000 keer gemeten. Hoeveel milliseconden zitten er tussen twee samples? 1 seconde is 1000 milliseconden."
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Bij 8 000 Hz wordt er elke seconde 8 000 keer gemeten. Hoeveel milliseconden zitten er tussen twee samples? 1 seconde is 1000 milliseconden. .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Hoeveel hele bytes per sample is dat?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "(havo) Noor neemt haar stem op met 4 bits per sample, Daan met 16 bits per sample. Ze meten even vaak. Wie klinkt zuiverder? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Hoeveel hele bytes per sample is dat? .............."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(havo) Noor neemt haar stem op met 4 bits per sample, Daan met 16 bits per sample. Ze meten even vaak. Bij wie lijkt de opname het meest op de echte stem? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(havo) Een spraakbericht: 8 000 Hz, 1 byte per sample, mono, 2 minuten. Hoeveel bytes is dat?"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Een liedje van 3 minuten op een cd: 44 100 Hz, 16 bits, stereo. Hoeveel bytes is dat? En ongeveer hoeveel MB?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Een studio-opname: 48 000 Hz, 24 bits, stereo, 1 uur. Hoeveel bytes is dat? En ongeveer hoeveel GB?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Hoeveel hele minuten cd-geluid (44 100 Hz, 16 bits, stereo) passen in 1 GB?"
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "Je zet een opname om van stereo naar mono. Hoeveel keer kleiner wordt het bestand?"
+        },
+        {
+          "kind": "added",
+          "text": "(havo) Een spraakbericht: 8 000 Hz, 1 byte per sample, mono, 2 minuten. Hoeveel bytes is dat? .............."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Een liedje van 3 minuten op een cd: 44 100 Hz, 16 bits, stereo. Reken de grootte uit."
+        },
+        {
+          "kind": "added",
+          "text": "bytes: .............. ongeveer MB: .............."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Een studio-opname: 48 000 Hz, 24 bits, stereo, 1 uur. Reken de grootte uit."
+        },
+        {
+          "kind": "added",
+          "text": "bytes: .............. ongeveer GB: .............."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Hoeveel hele minuten cd-geluid (44 100 Hz, 16 bits, stereo) passen in 1 GB? .............."
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Je zet een opname om van stereo naar mono. Hoeveel keer kleiner wordt het bestand? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(havo) Een toon heeft een frequentie van 500 Hz. Hoe vaak per seconde moet je minstens meten?"
+        },
+        {
+          "kind": "added",
+          "text": "(havo) Een toon heeft een frequentie van 500 Hz. Meer dan hoeveel keer per seconde moet je meten? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Een toon van 900 Hz wordt 1 000 keer per seconde gemeten. Je hoort dan een toon die er niet was, van 1000 − 900 hertz. Welke toon hoor je?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Een toon van 900 Hz wordt 1 000 keer per seconde gemeten. Je hoort dan een toon die er niet was, van 1000 − 900 hertz. Welke toon hoor je? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "Een telefoon meet 8 000 keer per seconde. Wat is de hoogste toon die hij goed kan opnemen?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Een telefoon meet 8 000 keer per seconde. Onder welke frequentie moet een toon blijven om goed opgenomen te worden? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Verander range(17) in range(0, 17, 2). Welke lijst van opdracht 1 krijg je? En met range(0, 17, 4)?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Verander range(17) in range(0, 17, 2) en daarna in range(0, 17, 4). Schrijf op welke lijst van opdracht 1 je krijgt."
+        },
+        {
+          "kind": "added",
+          "text": "stap 2: .............. stap 4: .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 7: notenschrift of opname? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7: noten, opnames en stilte (extra)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat staat er in het notenschrift over elke noot? En wat niet?"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "De opname heeft 44 100 samples per seconde, 2 bytes per sample en is mono. Hoeveel bytes is de opname?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Je wilt een blaffende hond bewaren. Past notenschrift of een opname beter? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat er in het notenschrift over elke noot staat, en wat niet."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "De opname heeft 44 100 samples per seconde, 2 bytes per sample en is mono. Hoeveel bytes is de opname? .............."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Je meet een toon van 8 Hz precies 16 keer per seconde, dus twee keer per golf. Bestaat er een geval waarin je alleen nullen meet? Leg uit met een tekening."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Teken eerst alle punten van één lijst. Trek daarna de lijnen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Lijst A begint zo: punt bij tijd 0 op hoogte 2, dan bij tijd 4 op hoogte -2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zet de vier getallen uit het kader onder elkaar. Welk getal hoort bij mono?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij a: begin met 8 000 × 1 × 1. Dat is het aantal bytes per seconde."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Elke bit erbij verdubbelt het aantal niveaus."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: reken 2 × 2 × 2 en ga door tot je bij 1000 of meer bent."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Reken de tijd eerst om naar seconden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: 3 minuten is 180 seconden. 16 bits is 2 bytes per sample."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Wat is de hoogste toon? Doe die keer 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij e draai je het om: deel het aantal metingen door 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Vergelijk je uitvoer met de rij hoogte van lijst C."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: een functie geeft met return het product van de vier getallen terug."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Teken één golf. Waar gaat de lijn door de 0?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij c: maakt het uit op welk moment je voor het eerst meet?"
+        }
+      ],
+      "path": "/les/C4.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 18,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de golf verdwenen, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen."
+        },
+        {
+          "kind": "added",
+          "text": "Teken een golf na met 5 metingen, met 9 en met 17. Bij vijf metingen is de vorm van de golf weg, bij zeventien klopt hij bijna. Zo begrijpen de leerlingen wat een geluidsopname is: heel vaak per seconde meten en de getallen bewaren. Ze rekenen uit hoe groot een minuut cd-geluid is en bepalen of je vaak genoeg meet om de hoogste toon nog goed op te nemen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad C4.5: Geluid, meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad C4.5: Hoe een computer geluid opslaat"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je zet geluid om in getallen en rekent uit hoe groot een opname is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welke lijst laat de golf het best zien? En welke het slechtst?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke lijst de golf het best laat zien en welke het slechtst."
+        },
+        {
+          "kind": "added",
+          "text": "best: .............. slechtst: .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Eén golf is hier 8 stappen lang. Hoeveel metingen per golf heb je minstens nodig om de golf nog te herkennen?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Eén golf is hier 8 stappen lang. Hoeveel metingen per golf heb je minstens nodig om de vorm van de golf te zien? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Telefoongeluid: 8 000 samples per seconde, 1 byte per sample, mono, 60 seconden. Hoeveel bytes is dat?"
+        },
+        {
+          "kind": "added",
+          "text": "Telefoongeluid: 8 000 samples per seconde, 1 byte per sample, mono, 60 seconden. Hoeveel bytes is dat? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "44 100 samples per seconde, 2 bytes per sample, mono, 10 seconden. Hoeveel bytes is dat?"
+        },
+        {
+          "kind": "added",
+          "text": "44 100 samples per seconde, 2 bytes per sample, mono, 10 seconden. Hoeveel bytes is dat? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "22 050 samples per seconde, 1 byte per sample, stereo, 5 seconden. Hoeveel bytes is dat?"
+        },
+        {
+          "kind": "added",
+          "text": "22 050 samples per seconde, 1 byte per sample, stereo, 5 seconden. Hoeveel bytes is dat? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(havo) Een cd meet 44 100 keer per seconde. Hoeveel samples zijn dat in 1 minuut, voor één kanaal?"
+        },
+        {
+          "kind": "added",
+          "text": "(havo) Een cd meet 44 100 keer per seconde. Hoeveel samples zijn dat in 1 minuut, voor één kanaal? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Bij 8 000 Hz wordt er elke seconde 8 000 keer gemeten. Hoeveel milliseconden zitten er tussen twee samples? 1 seconde is 1000 milliseconden."
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Bij 8 000 Hz wordt er elke seconde 8 000 keer gemeten. Hoeveel milliseconden zitten er tussen twee samples? 1 seconde is 1000 milliseconden. .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Hoeveel hele bytes per sample is dat?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "(havo) Noor neemt haar stem op met 4 bits per sample, Daan met 16 bits per sample. Ze meten even vaak. Wie klinkt zuiverder? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Hoeveel hele bytes per sample is dat? .............."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(havo) Noor neemt haar stem op met 4 bits per sample, Daan met 16 bits per sample. Ze meten even vaak. Bij wie lijkt de opname het meest op de echte stem? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(havo) Een spraakbericht: 8 000 Hz, 1 byte per sample, mono, 2 minuten. Hoeveel bytes is dat?"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Een liedje van 3 minuten op een cd: 44 100 Hz, 16 bits, stereo. Hoeveel bytes is dat? En ongeveer hoeveel MB?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Een studio-opname: 48 000 Hz, 24 bits, stereo, 1 uur. Hoeveel bytes is dat? En ongeveer hoeveel GB?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Hoeveel hele minuten cd-geluid (44 100 Hz, 16 bits, stereo) passen in 1 GB?"
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "Je zet een opname om van stereo naar mono. Hoeveel keer kleiner wordt het bestand?"
+        },
+        {
+          "kind": "added",
+          "text": "(havo) Een spraakbericht: 8 000 Hz, 1 byte per sample, mono, 2 minuten. Hoeveel bytes is dat? .............."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Een liedje van 3 minuten op een cd: 44 100 Hz, 16 bits, stereo. Reken de grootte uit."
+        },
+        {
+          "kind": "added",
+          "text": "bytes: .............. ongeveer MB: .............."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Een studio-opname: 48 000 Hz, 24 bits, stereo, 1 uur. Reken de grootte uit."
+        },
+        {
+          "kind": "added",
+          "text": "bytes: .............. ongeveer GB: .............."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Hoeveel hele minuten cd-geluid (44 100 Hz, 16 bits, stereo) passen in 1 GB? .............."
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Je zet een opname om van stereo naar mono. Hoeveel keer kleiner wordt het bestand? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(havo) Een toon heeft een frequentie van 500 Hz. Hoe vaak per seconde moet je minstens meten?"
+        },
+        {
+          "kind": "added",
+          "text": "(havo) Een toon heeft een frequentie van 500 Hz. Meer dan hoeveel keer per seconde moet je meten? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Een toon van 900 Hz wordt 1 000 keer per seconde gemeten. Je hoort dan een toon die er niet was, van 1000 − 900 hertz. Welke toon hoor je?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Een toon van 900 Hz wordt 1 000 keer per seconde gemeten. Je hoort dan een toon die er niet was, van 1000 − 900 hertz. Welke toon hoor je? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "e"
+        },
+        {
+          "kind": "removed",
+          "text": "Een telefoon meet 8 000 keer per seconde. Wat is de hoogste toon die hij goed kan opnemen?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Een telefoon meet 8 000 keer per seconde. Onder welke frequentie moet een toon blijven om goed opgenomen te worden? .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Verander range(17) in range(0, 17, 2). Welke lijst van opdracht 1 krijg je? En met range(0, 17, 4)?"
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Verander range(17) in range(0, 17, 2) en daarna in range(0, 17, 4). Schrijf op welke lijst van opdracht 1 je krijgt."
+        },
+        {
+          "kind": "added",
+          "text": "stap 2: .............. stap 4: .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 7: notenschrift of opname? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7: noten, opnames en stilte (extra)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat staat er in het notenschrift over elke noot? En wat niet?"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "De opname heeft 44 100 samples per seconde, 2 bytes per sample en is mono. Hoeveel bytes is de opname?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Je wilt een blaffende hond bewaren. Past notenschrift of een opname beter? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat er in het notenschrift over elke noot staat, en wat niet."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "De opname heeft 44 100 samples per seconde, 2 bytes per sample en is mono. Hoeveel bytes is de opname? .............."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Je meet een toon van 8 Hz precies 16 keer per seconde, dus twee keer per golf. Bestaat er een geval waarin je alleen nullen meet? Leg uit met een tekening."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Teken eerst alle punten van één lijst. Trek daarna de lijnen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Lijst A begint zo: punt bij tijd 0 op hoogte 2, dan bij tijd 4 op hoogte -2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zet de vier getallen uit het kader onder elkaar. Welk getal hoort bij mono?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij a: begin met 8 000 × 1 × 1. Dat is het aantal bytes per seconde."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Elke bit erbij verdubbelt het aantal niveaus."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: reken 2 × 2 × 2 en ga door tot je bij 1000 of meer bent."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Reken de tijd eerst om naar seconden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: 3 minuten is 180 seconden. 16 bits is 2 bytes per sample."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Wat is de hoogste toon? Doe die keer 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij e draai je het om: deel het aantal metingen door 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Vergelijk je uitvoer met de rij hoogte van lijst C."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: een functie geeft met return het product van de vier getallen terug."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Teken één golf. Waar gaat de lijn door de 0?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij c: maakt het uit op welk moment je voor het eerst meet?"
+        }
+      ],
+      "path": "/les/C4.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        }
+      ],
+      "path": "/les/C4.6/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "C4.5 Geluid: meten wat je hoort"
+        },
+        {
+          "kind": "added",
+          "text": "C4.5 Hoe een computer geluid opslaat"
+        }
+      ],
+      "path": "/les/C4.6/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
