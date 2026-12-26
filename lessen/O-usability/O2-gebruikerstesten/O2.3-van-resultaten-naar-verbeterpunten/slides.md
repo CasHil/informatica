@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "O2.3 Van resultaten naar verbeterpunten"
+title: "O2.3 Van testresultaten naar verbeterpunten"
 info: Informatica havo/vwo, keuzethema O Usability, subdomein O2 Gebruikersonderzoek.
 layout: cover
 ---
 
-# Wat doe je met de uitslag?
+# Van testresultaten naar verbeterpunten
 
-Van testnotities naar verbeterpunten
+Wat doe je met de uitslag?
 
 <!--
-Les O2.3. Vorige les: O2.2 Waarnemen en meten. Volgende les: O3.1 Schetsen en prototypes.
+Les O2.3. Vorige les: O2.2 Een gebruikerstest afnemen: waarnemen en meten. Volgende les: O3.1 Schetsen en prototypes maken.
 Klaarleggen: wisbordjes en stiften, werkblad O2.3 (één per leerling, met de twaalf notities van Leenbox en de tien notities van Kluis), briefjes voor het exit-ticket. Geen computers voor de leerlingen.
 -->
 
@@ -22,7 +22,7 @@ clicks: 1
 
 # Hoe bepaal je de ernst van een probleem?
 
-Welke drie vragen? Schrijf de letter op je wisbordje.
+Welke drie vragen stel je?
 
 <Keuze :opties="['Hoe vaak, hoe erg, te omzeilen', 'Hoe mooi, hoe duur, hoe nieuw', 'Wie, wanneer, waar', 'Hoeveel testers, tijd en geld']" :goed="0" />
 
@@ -54,6 +54,9 @@ De notities zijn de waarnemingen van de notulist, zonder oordeel: wat O2.2 "opme
 # Welke drie pak je als eerste aan?
 
 <Prioriteit />
+
+Eerst alleen, dan samen. Werkblad opdracht 1.
+
 <Timer :minuten="4" />
 
 <!--
@@ -84,9 +87,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Ordenen: notities in een matrix zetten
-- Rangschikken: score berekenen, ramp meenemen
-- Schrijven: verbeterpunt in drie delen
+- Notities ordenen tot problemen in een matrix
+- Problemen op volgorde zetten met een score
+- Een verbeterpunt schrijven in drie delen
 
 </Stagger>
 
@@ -100,13 +103,13 @@ Doel 1 wordt gecontroleerd op slide 8, doel 2 op slide 10 en 12, doel 3 op slide
 clicks: 2
 ---
 
-# Hoeveel problemen zitten in twaalf notities?
+# Hoeveel problemen zijn het? Schrijf een getal.
 
 <Prioriteit />
 
 <!--
 UITLEG STAP 1 (0:12 tot 0:15). Eén nieuw idee: je ordent notities tot problemen, en zet ze in een matrix. Dit is ook het voordoen, hardop denken.
-Eerst voorspellen: "Hoeveel verschillende problemen zitten in deze twaalf?" Wisbordje, getal. Dan klik ik. De klas let op de stippen per rij; een leerling verklaart waarom notitie 1 tot 4 één rij zijn. Verbinding: de notities zijn de opmerkingen van het telblad uit O2.2.
+Eerst voorspellen: "Hoeveel verschillende problemen zitten in deze twaalf?" Wisbordje, getal. Dan klik ik. De klas let op de stippen per rij; een leerling verklaart waarom notitie 1 tot 4 één rij zijn. Verbinding: de twaalf notities zijn zulke opmerkingen als op het telblad van O2.2, nu van een andere app.
 Klik 1: "Ik leg notities bij elkaar die dezelfde oorzaak hebben. Notitie 1 tot en met 4: allemaal zoeken ze naar de knop. Dat is één probleem: de knop staat onder aan de pagina en je ziet hem pas na scrollen. Zo maak ik zes rijen. Elke stip is een tester die dit probleem tegenkwam. Notitie 5 en 6 beschrijven samen één probleem: je krijgt geen teken dat het gelukt is."
 Klik 2: "Nu tel ik per rij hoeveel van de vijf testers het kregen. Reserveerknop: vier van vijf. De klok: drie van vijf. Een kleur die Noor lelijk vindt: één van vijf. Ik schrijf 'vier van vijf' en geen percentage: 80 procent klinkt stelliger dan vijf testers rechtvaardigen."
 Wat er niet bij komt: ernst en volgorde komen op slide 9.
@@ -118,7 +121,7 @@ clicks: 1
 
 # Eén probleem of twee?
 
-Sam zoekt 40 s naar Reserveer. Daan zoekt 90 s en geeft op.
+Sam kan de datum niet lezen: te klein. Daan ook, en geeft op.
 
 <Keuze :opties="['Twee problemen, want twee testers', 'Twee problemen: opgeven is anders', 'Eén probleem, twee testers', 'Geen probleem, alleen waarnemingen']" :goed="2" />
 
@@ -165,7 +168,7 @@ Vervolgvraag: "Kan score 6 ook een ernst 2 met drie testers zijn?" Ja. Dat versc
 clicks: 1
 ---
 
-# Een ramp laat je nooit liggen
+# Tijd voor drie verbeteringen. Welke drie?
 
 <Prioriteit :start="4" />
 
@@ -188,7 +191,6 @@ clicks: 1
 CONTROLE 3 (0:22 tot 0:23). Doel 2. Wisbordjes, tegelijk omhoog.
 Goed is D. Wie A kiest, vertrouwt op het aantal testers en vergeet wat het probleem doet. Wie B kiest, wil bewijs voor wat al ernstig is: de test kost tijd, de ramp niet. Wie C kiest, zet een ramp bij de problemen die je mag laten liggen. Ik vraag dan: "Wat verlies je als iemand het tegenkomt?"
 Valt het tegen, dan laat ik slide 11 nog een keer zien en vraag ik: "Wie is de gebruiker die dit overkomt?"
-Is er zo weinig tijd dat ook de ramp niet past, dan wordt het een bekend gebrek en schrijf je dat eerlijk op (zie P.9, D1.25).
 -->
 
 ---
@@ -218,20 +220,21 @@ clicks: 1
 
 # Welk verbeterpunt kan een team gebruiken?
 
-<Keuze :opties="['Maak de app gebruiksvriendelijker.', '4 van 5 zochten lang. Knop vast onder. Meten: 5 van 5 binnen 10 s.', 'Knop vast onder in beeld, dan kijken of het beter is.', 'De testers moeten beter leren kijken.']" :goed="1" />
+<Keuze :opties="['Maak de app gebruiksvriendelijker.', '5 van 5 zochten het tabblad. Tabblad groter. Meten: 5 van 5 binnen 1 s.', 'Tabblad groter en donker, dan kijken of het beter is.', 'De testers moeten beter leren kijken.']" :goed="1" />
 
 <!--
 CONTROLE 4 (0:26 tot 0:27). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is B: bewijs, verandering en een meting.
 Wie A kiest, schrijft een wens, geen punt. Wie C kiest, heeft verandering maar de controle is niet te meten ("beter" voor wie, hoeveel?). Wie D legt de schuld bij de gebruiker (F1.1).
 Valt het tegen, dan werken we A samen om tot drie delen, met slide 13 erbij.
+Het voorbeeld is probleem F: het tabblad Mijn leningen valt niet op.
 -->
 
 ---
 
 # Bouw de matrix van een nieuwe test
 
-Kluis: vier testers, tien notities. Werkblad opdracht 2.
+Kluis: vier testers, tien notities. Werkblad opdracht 2. Notitie 1 tot 3 doen we samen.
 
 <Timer :minuten="5" />
 
@@ -247,16 +250,17 @@ Jij doet: notities 4 tot en met 10 zelfstandig, vier minuten. Loopt iemand vast,
 
 # Aan het werk, op jouw route
 
-- Opdracht 3 en 4; vwo ook 5a
-- De eerste twee minuten werk je zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Begin aan opdracht 6
+- Havo: opdracht 3 en 4. Thuis 5, 6.
+- Vwo: 3, 4, 5a. Thuis 5b, 5c, 6.
+- Eerst twee minuten alleen, dan samen.
+- Vast? Lees een hint. Klaar? Opdracht 7.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging (ongeveer 80%). Anders doen we eerst rij P en R samen en kort ik de tijd in tot 9 minuten.
-Ik zeg de zes punten: wat (havo opdracht 3 en 4, vwo ook 5a), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk mee; de rest van 5 en opdracht 6 zijn huiswerk) en klaar (begin aan opdracht 6).
+Ik zeg de zes punten: wat (havo opdracht 3 en 4, vwo ook 5a), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (eerst je buur, dan ik), het werk (ik kijk mee; de rest van 5 en opdracht 6 zijn huiswerk) en klaar (opdracht 7).
+Achteraan op het werkblad staan hints per opdracht.
 Wie bij controle 1 tot en met 5 fout had, werkt eerst met mij aan opdracht 3. Ik vraag "Hoe controleer je dat je de ramp niet mist?" en "Hoe controleer je dat de controle te meten is?".
 Havo: opdracht 3 (score en volgorde, ernst gegeven, 5 minuten), opdracht 4 (een verbeterpunt voor het eerste probleem, 5 minuten), 2 minuten overgang.
 Vwo: opdracht 3 met eigen ernst en reden, 5 minuten; opdracht 4, 4 minuten; opdracht 5a, 3 minuten (5b en 5c zijn huiswerk).
@@ -268,16 +272,16 @@ Ik loop eerst langs de leerlingen die bij controle 1 en 4 twijfelden.
 
 # Exit-ticket
 
-Probleem Z: Sam, Noor en Yara liepen er tegenaan, Daan en Mo niet. Ernst 2.
+Probleem Z: de zoekbalk vindt Oplader niet met een hoofdletter. Sam, Noor en Yara liepen er tegenaan, Daan en Mo niet. Ernst 2.
 
 1. Teken de rij van Z in de matrix
 2. Wat is de score van Z?
-3. Probleem Y: ernst 4, één tester. Aanpakken?
-4. Schrijf een verbeterpunt voor Z
+3. Scores: V 9, W 8, X 6 (ernst 2), Y 4 (ernst 4). Tijd voor twee. Welke pak je aan?
+4. Schrijf een verbeterpunt voor Z in drie delen
 
 <!--
-AFSLUITING (0:45 tot 0:49). Briefje met naam. Z is het probleem "de zoekbalk vindt 'Oplader' niet als je een hoofdletter typt"; Sam, Noor en Yara typten het opnieuw. Ik lees dat voor.
-Vraag 1 toetst doel 1 (drie stippen, 3 van 5), vraag 2 en 3 doel 2 (score 6, ja meenemen), vraag 4 doel 3 (drie delen). Onderaan het briefje: "Wat snap je nog niet?"
+AFSLUITING (0:45 tot 0:49). Briefje met naam. Ik lees Z voor en zeg erbij dat Sam, Noor en Yara het opnieuw typten.
+Vraag 1 toetst doel 1 (drie stippen, 3 van 5), vraag 2 en 3 doel 2 (score 6; V en W, en Y erbij omdat het een ramp is), vraag 4 doel 3 (drie delen). Onderaan het briefje: "Wat snap je nog niet?"
 Na de les noteer ik per vraag het percentage goed en fout. Schrijft meer dan een kwart alleen een wens, dan schrijf ik aan het begin van O3.1, vóór de ophaalvraag, één minuut samen met de klas het verbeterpunt voor Z op het bord.
 -->
 

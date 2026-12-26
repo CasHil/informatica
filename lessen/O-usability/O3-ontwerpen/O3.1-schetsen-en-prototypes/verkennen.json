@@ -4,7 +4,7 @@
     "dia": 9,
     "slug": "een-prototype-met-schermen",
     "titel": "Een prototype met schermen",
-    "intro": "Een prototype is een reeks schermen met pijlen ertussen: wat gebeurt er als je op een knop tikt? Dit prototype van de app Leenbox laat zien hoe je de lening van een oplader verlengt; de gele rand wijst de knop aan waarop je tikt. Met **Volgende** komen de volgende schermen en de pijlen erbij.",
+    "intro": "Wat zie je nadat je op Verleng tikt? Dit is de app Leenbox, en de gele rand wijst de knop aan. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Prototype",
@@ -41,7 +41,7 @@
     "component": "Ladder",
     "slug": "soorten-prototypes",
     "titel": "Van schets tot gebouwd",
-    "intro": "Een ontwerp kun je uitproberen met een schets, een prototype of een echt gebouwde app; hoe verder je gaat, hoe duurder. Bij elke trede staat welke vraag je ermee beantwoordt en ongeveer wat het kost. Ga met **Volgende** door de vier treden.",
+    "intro": "Hoe ver moet je bouwen om antwoord te krijgen? Je ziet vier manieren om een ontwerp te proberen, met de prijs in tijd. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Prototype",
@@ -76,7 +76,7 @@
     "dia": 13,
     "slug": "toestanden-van-een-knop",
     "titel": "Toestanden van een knop",
-    "intro": "Na een tik kan een scherm klaarstaan, bezig zijn, gelukt zijn of mislukken: dat zijn de toestanden. Bedenk eerst wat er bij **Verleng** in de app Leenbox nog meer kan gebeuren dan dat het lukt. Ga dan met **Volgende** door de vier schermen.",
+    "intro": "Wat kan er na een tik op Verleng gebeuren? Bedenk eerst zelf twee dingen. Klik dan op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Toestand",

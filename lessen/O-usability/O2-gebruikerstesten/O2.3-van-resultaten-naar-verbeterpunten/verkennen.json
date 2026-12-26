@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "problemen-op-volgorde-zetten",
     "titel": "Problemen op volgorde zetten",
-    "intro": "Vijf testers hebben de app Leenbox getest, waarmee je spullen leent. Je ziet twaalf losse notities. Met **Volgende** maak je er problemen van, met een score en een volgorde.",
+    "intro": "Welk probleem in deze app pak je als eerste aan? Je ziet twaalf notities van vijf testers van Leenbox, een app om spullen te lenen. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Ernst",
@@ -49,7 +49,7 @@
     "dia": 13,
     "slug": "een-bruikbaar-verbeterpunt",
     "titel": "Een bruikbaar verbeterpunt",
-    "intro": "Een zin als ‘maak de knop duidelijker’ helpt niemand: je weet niet wat er verandert en of het gelukt is. Een bruikbaar verbeterpunt heeft drie delen: het probleem met bewijs, de verandering en een controle. Klik op **Volgende** en bouw het verbeterpunt deel voor deel.",
+    "intro": "Wat moet er staan zodat een team iets kan doen? Je ziet een vage zin over een knop. Klik op **Start** en daarna op **Volgende** om er een verbeterpunt van te maken.",
     "begrippen": [
       {
         "term": "Tester",

@@ -354,8 +354,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | O1.4 | [Ontwerpen voor iedereen](lessen/O-usability/O1-mens-en-interface/O1.4-ontwerpen-voor-iedereen/lesplan.md) | hv |
 | O2.1 | [Een gebruikerstest opzetten](lessen/O-usability/O2-gebruikerstesten/O2.1-een-gebruikerstest-opzetten/lesplan.md) | hv |
 | O2.2 | [Waarnemen en meten](lessen/O-usability/O2-gebruikerstesten/O2.2-waarnemen-en-meten/lesplan.md) | hv |
-| O2.3 | [Van resultaten naar verbeterpunten](lessen/O-usability/O2-gebruikerstesten/O2.3-van-resultaten-naar-verbeterpunten/lesplan.md) | hv |
-| O3.1 | [Schetsen en prototypes](lessen/O-usability/O3-ontwerpen/O3.1-schetsen-en-prototypes/lesplan.md) | hv |
+| O2.3 | [Van testresultaten naar verbeterpunten](lessen/O-usability/O2-gebruikerstesten/O2.3-van-resultaten-naar-verbeterpunten/lesplan.md) | hv |
+| O3.1 | [Schetsen en prototypes maken](lessen/O-usability/O3-ontwerpen/O3.1-schetsen-en-prototypes/lesplan.md) | hv |
 | O3.2 | [Practicum: ontwerpen, testen, verbeteren](lessen/O-usability/O3-ontwerpen/O3.2-practicum-ontwerpen-testen-verbeteren/lesplan.md) | hv |
 | O3.3 | [Eindopdracht: een interface met onderbouwing](lessen/O-usability/O3-ontwerpen/O3.3-eindopdracht-interface-met-onderbouwing/lesplan.md) | hv |
 | O2.4 | [Twee versies vergelijken: wat mag je concluderen?](lessen/O-usability/O2-gebruikerstesten/O2.4-twee-versies-vergelijken/lesplan.md) | v |
