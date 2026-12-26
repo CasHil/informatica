@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "geheugen-en-bestanden",
     "titel": "Geheugen en bestanden",
-    "intro": "Dit gastenboek bewaart de namen in een lijst. Links staat de code, rechts het geheugen en de uitvoer. Klik op **Volgende** en let op het geheugen als het programma stopt en opnieuw start.",
+    "intro": "Weet een programma na een herstart je naam nog? Dit gastenboek bewaart namen in een lijst. Klik op **Start**, daarna op **Volgende**, en let op het geheugen.",
     "begrippen": [
       {
         "term": "Geheugen",
@@ -36,7 +36,7 @@
     "dia": 7,
     "slug": "een-bestand-lezen",
     "titel": "Een bestand lezen",
-    "intro": "In het bestand `gasten.txt` staan drie namen. De regel die gelezen wordt, licht op. Klik op **Volgende** en kijk wat er op het scherm komt.",
+    "intro": "Hoe leest een programma een bestand met drie namen? De regel die gelezen wordt, licht op. Klik op **Start**, daarna op **Volgende**, en kijk naar het scherm.",
     "begrippen": [
       {
         "term": "Bestand",
@@ -72,7 +72,7 @@
     "dia": 8,
     "slug": "regeleinden-en-strip",
     "titel": "Regeleinden en strip",
-    "intro": "Elke regel uit een bestand eindigt met een regeleinde, `\\n`. Hier zie je de regeleinden in het bestand. Klik op **Volgende** en kijk wat er in `regel` en `naam` zit.",
+    "intro": "Waar komen de lege regels op het scherm vandaan? Je ziet nu ook het regeleinde `\\n` in het bestand. Klik op **Start**, daarna op **Volgende**, en kijk naar `regel`.",
     "begrippen": [
       {
         "term": "Regeleinde",
@@ -178,7 +178,7 @@
     "dia": 10,
     "slug": "naar-een-bestand-schrijven",
     "titel": "Naar een bestand schrijven",
-    "intro": "Dit programma schrijft twee namen naar `gasten.txt`. Het regeleinde zet je er zelf achter. Klik op **Volgende** en kijk hoe het bestand groeit.",
+    "intro": "Hoe komt elke naam op een eigen regel? Dit programma schrijft twee namen naar `gasten.txt`. Klik op **Start**, daarna op **Volgende**, en kijk naar het bestand.",
     "begrippen": [
       {
         "term": "Bestand",
@@ -218,7 +218,7 @@
     "dia": 11,
     "slug": "schrijfmodus-w-en-a",
     "titel": "Schrijfmodus w en a",
-    "intro": "In `gasten.txt` staan al twee namen, en het programma schrijft er een derde naam bij. Eerst met `\"w\"`, daarna met `\"a\"`. Klik op **Volgende** en vergelijk.",
+    "intro": "Blijven de oude namen staan als je iets schrijft? Het programma schrijft een derde naam, eerst met `\"w\"`, dan met `\"a\"`. Klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Bestand",

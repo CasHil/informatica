@@ -2,7 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo werkt een bestand.** Wat in variabelen staat, is weg als het programma stopt. Een bestand op de schijf van de computer blijft. Aan het eind van elke regel in een bestand staat een regeleinde: `\n`. Dat is één teken.
+**Dit leer je.** Je laat een programma gegevens bewaren, zodat ze er de volgende keer nog zijn.
+
+> **Zo werkt een bestand.** Wat in variabelen staat, is weg als het programma stopt. Een bestand op de schijf van de computer blijft. Een regel in een bestand eindigt met een regeleinde: `\n`. Dat is één teken. Alleen achter de laatste regel kan het ontbreken.
 
 ```python
 # schrijven
@@ -34,7 +36,7 @@ kaas
 appels
 ```
 
-**a.** Wat zet dit programma op het scherm?
+**a.** Schrijf onder dit programma op wat er op het scherm komt.
 
 ```python
 with open("boodschappen.txt", encoding="utf-8") as bestand:
@@ -42,7 +44,13 @@ with open("boodschappen.txt", encoding="utf-8") as bestand:
         print("-", regel.strip())
 ```
 
-**b.** Daarna wordt dit programma uitgevoerd. Wat staat er nu in het bestand?
+............................................
+
+............................................
+
+............................................
+
+**b.** Daarna draait dit programma. Schrijf op wat er nu in het bestand staat, regel voor regel. Je hoeft niet alle regels te gebruiken.
 
 ```python
 with open("boodschappen.txt", "a", encoding="utf-8") as bestand:
@@ -50,7 +58,21 @@ with open("boodschappen.txt", "a", encoding="utf-8") as bestand:
     bestand.write("thee")
 ```
 
-**c.** Daarna wordt dit programma uitgevoerd. Wat staat er nu in het bestand?
+............................................
+
+............................................
+
+............................................
+
+............................................
+
+............................................
+
+............................................
+
+............................................
+
+**c.** Daarna draait dit programma. Schrijf op wat er nu in het bestand staat. Je hoeft niet alle regels te gebruiken.
 
 ```python
 producten = []
@@ -62,6 +84,20 @@ with open("boodschappen.txt", "w", encoding="utf-8") as bestand:
     bestand.write(producten[0] + "\n")
     bestand.write(producten[4] + "\n")
 ```
+
+............................................
+
+............................................
+
+............................................
+
+............................................
+
+............................................
+
+............................................
+
+............................................
 
 ## Opdracht 2: een bestand maken en bekijken (havo)
 
@@ -77,11 +113,11 @@ with open("hobbys.txt", "w", encoding="utf-8") as bestand:
 print("Klaar")
 ```
 
-**b.** Voer het programma nog een keer uit. Hoeveel regels heeft het bestand nu?
+**b.** Voer het programma nog een keer uit. Tel de regels in het bestand: ........
 
-**c.** Verander `"w"` in `"a"` en voer het programma twee keer uit. Hoeveel regels heeft het bestand nu? Leg het verschil met b uit.
+**c.** Verander `"w"` in `"a"` en voer het programma twee keer uit. Tel de regels: ........ Leg uit waarom dat anders is dan bij b.
 
-**d.** Zet `"w"` terug en haal `+ "\n"` weg. Voer het programma uit. Wat staat er nu in het bestand, en hoe komt dat? Zet `+ "\n"` daarna weer terug en voer het programma nog een keer uit.
+**d.** Zet `"w"` terug en haal `+ "\n"` weg. Voer het programma uit. Schrijf op wat er nu in het bestand staat en hoe dat komt. Zet `+ "\n"` daarna weer terug en voer het programma nog een keer uit.
 
 **e.** Schrijf een tweede programma dat `hobbys.txt` leest en elke hobby op het scherm zet, zonder lege regels ertussen.
 
@@ -89,7 +125,7 @@ print("Klaar")
 
 Doe dit op de computer.
 
-**a.** Dit gastenboek moet elke naam bewaren in `gasten.txt` en daarna alle gasten printen. Voorspel wat er gebeurt als je het twee keer uitvoert, eerst met `Sam` en daarna met `Noor`. Voer het programma uit en vergelijk.
+**a.** Dit gastenboek moet elke naam bewaren in `gasten.txt` en daarna alle gasten printen. Schrijf op wat er volgens jou gebeurt als je het twee keer uitvoert: eerst met `Sam`, daarna met `Noor`. Voer het programma uit en vergelijk.
 
 ```python
 naam = input("Wie ben jij? ")
@@ -104,9 +140,9 @@ with open("gasten.txt", encoding="utf-8") as bestand:
 
 Pas het programma aan zodat het gastenboek alle namen onthoudt, en voer het drie keer uit met drie verschillende namen.
 
-**b.** Welke modus had je nodig om het op te lossen? Waarom?
+**b.** Schrijf op welke modus je nodig had, en waarom.
 
-**c.** Zet voor elke gast een nummer en print aan het eind hoeveel gasten er zijn. Gebruik een vakje dat elke ronde 1 groter wordt.
+**c.** Print vóór elke naam een nummer, en print aan het eind hoeveel gasten er zijn. In het bestand verandert niets. Gebruik een vakje dat elke ronde 1 groter wordt.
 
 ```text
 1 Sam
@@ -123,7 +159,7 @@ Met `if naam in gasten:` vraag je of de naam in de lijst staat. Lezen uit een be
 
 Doe dit op papier, zonder computer.
 
-**a.** Wat staat er na dit programma in `test.txt`?
+**a.** Schrijf op wat er na dit programma in `test.txt` staat. Antwoord: ........................
 
 ```python
 with open("test.txt", "w", encoding="utf-8") as bestand:
@@ -132,14 +168,14 @@ with open("test.txt", "w", encoding="utf-8") as bestand:
     bestand.write("drie\n")
 ```
 
-**b.** Daarna wordt dit programma twee keer achter elkaar uitgevoerd. Wat staat er nu in `test.txt`?
+**b.** Daarna wordt dit programma twee keer achter elkaar uitgevoerd. Schrijf op wat er nu in `test.txt` staat. Antwoord: ........................
 
 ```python
 with open("test.txt", "w", encoding="utf-8") as bestand:
     bestand.write("vier\n")
 ```
 
-**c.** Daarna wordt dit programma uitgevoerd. Wat komt er op het scherm?
+**c.** Daarna draait dit programma. Schrijf op wat er op het scherm komt. Antwoord: ........................
 
 ```python
 with open("test.txt", encoding="utf-8") as bestand:
@@ -147,9 +183,9 @@ with open("test.txt", encoding="utf-8") as bestand:
         print(len(regel), len(regel.strip()))
 ```
 
-**d.** Waarom zijn de twee getallen bij c verschillend?
+**d.** Leg uit waarom de twee getallen bij c verschillen.
 
-**e.** Dit programma geeft een foutmelding die eindigt met `io.UnsupportedOperation: not writable`. Wat is er mis, en hoe los je het op?
+**e.** Dit programma geeft een foutmelding die eindigt met `io.UnsupportedOperation: not writable`. Schrijf op wat er mis is en hoe je het oplost.
 
 ```python
 with open("test.txt", encoding="utf-8") as bestand:
@@ -173,13 +209,13 @@ print("De highscore is", highscore)
 
 **c.** Breid het programma van a uit. Het vraagt om je score. Is die hoger dan de highscore, dan print het `Nieuw record!` en schrijft het de nieuwe highscore in het bestand. Test met een paar scores.
 
-**d.** Vervang in je programma van c alles tussen de haakjes van `write` door alleen `score` en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand?
+**d.** Vervang in je programma van c alles tussen de haakjes van `write` door alleen `score` en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand? Herstel je programma daarna, en voer het programma van b nog een keer uit.
 
 **e.** Waarom gebruik je hier `"w"` en niet `"a"`?
 
 ## Opdracht 6: een tabel in een tekstbestand (vwo)
 
-Doe dit op de computer. Maak met een teksteditor het bestand `cijfers.txt` met deze vier regels. Druk ook na de laatste regel op Enter.
+Doe dit op de computer. Maak met een teksteditor het bestand `cijfers.txt` met deze vier regels. Druk ook na de laatste regel op Enter. Bewaar het in dezelfde map als je programma.
 
 ```text
 Sam;4A;6.5
@@ -196,7 +232,7 @@ Yara;4B;7.0
 
 **c.** Print het gemiddelde cijfer.
 
-**d.** Laat het programma aan het eind een regel voor Tess (4A, 7.5) achter in het bestand zetten. Voer het programma nog een keer uit. Wat is het gemiddelde nu?
+**d.** Laat het programma aan het eind een regel voor Tess (4A, 7.5) achter in het bestand zetten. Voer het programma nog een keer uit. Schrijf het nieuwe gemiddelde op.
 
 **e.** Waarom staat er een puntkomma tussen de gegevens, en geen spatie? Noem een naam waarbij een spatie misgaat.
 
@@ -208,4 +244,27 @@ Schrijf een programma met twee functies: `lees_lijst()`, die de lijst uit `boods
 - Daarna toont het een menu: `t` = tonen, `n` = nieuw product, `w` = alles wissen, `s` = stoppen. Het menu komt terug tot je `s` kiest.
 - Bij het stoppen schrijft het programma de hele lijst terug naar het bestand.
 
-Welke modus gebruikt `schrijf_lijst`? Waarom?
+**a.** Schrijf op welke modus `schrijf_lijst` gebruikt, en waarom.
+
+**b.** Voeg een product toe en stop het programma met Ctrl + C. Start het opnieuw: is het product er nog? Verander je programma zo dat je dan niets kwijtraakt.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk in de tabel bovenaan wat de modus van elk `open` met het bestand doet.
+- **Opdracht 1, hint 2.** Bij c: zet eerst alle regels van het bestand in een rij vakjes. Het eerste vakje heeft index 0.
+- **Opdracht 2, hint 1.** Zie je het bestand niet? Kijk in de map waarin je je programma hebt bewaard.
+- **Opdracht 2, hint 2.** Kijk bij `open` naar de modus. Wat gebeurt er met de oude regels?
+- **Opdracht 2, hint 3.** Bij e: begin met `with open("hobbys.txt", encoding="utf-8") as bestand:`.
+- **Opdracht 3, hint 1.** Kijk bij de eerste `open` naar de modus.
+- **Opdracht 3, hint 2.** Bij c: zet `teller = 0` vóór de lus. Wat doe je elke ronde?
+- **Opdracht 3, hint 3.** Bij d: maak eerst `gasten = []` en vul die lijst zoals in opdracht 1c.
+- **Opdracht 4, hint 1.** Schrijf elk teken dat `write` schrijft achter elkaar. Bij `\n` begin je een nieuwe regel.
+- **Opdracht 4, hint 2.** Bij c: tel in `vier` de letters. Wat staat er nog achter?
+- **Opdracht 5, hint 1.** Lees de laatste regel van de foutmelding. Welk woord zegt wat er ontbreekt?
+- **Opdracht 5, hint 2.** Bij c: vraag de score met `int(input(...))`. Vergelijk die daarna met `highscore`.
+- **Opdracht 6, hint 1.** Maak eerst een lege lijst. Wat voeg je per regel toe?
+- **Opdracht 6, hint 2.** Begin in de lus met `delen = regel.strip().split(";")`. Daarna is `delen[0]` de naam.
+- **Opdracht 7, hint 1.** Kijk naar opdracht 3d: hoe zorg je dat het bestand bestaat?
+- **Opdracht 7, hint 2.** Bij b: op welke regel schrijft je programma nu naar het bestand? Komt het daar altijd?
