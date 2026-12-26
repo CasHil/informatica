@@ -12,7 +12,7 @@ layout: cover
 Wie bepaalt wat we mooi vinden?
 
 <!--
-Les Q4.1. Vorige les: Q3.2 (onderzoek: werkt deze maatregel?). Volgende les: Q4.2 (eindopdracht: een onderbouwd standpunt). Kern: F2.2 (aandacht en algoritmen).
+Les Q4.1. Vorige les: Q3.2 (onderzoeken of een privacymaatregel werkt). Volgende les: Q4.2 (eindopdracht, een standpunt onderbouwen). Kern: F2.2 (aandacht en algoritmen).
 Klaarleggen: wisbordjes en stiften, werkblad Q4.1 (één per leerling, met de zes stellingen), exit-tickets, mijn lijst om mijlpaal 1 af te tekenen. Geen computer nodig.
 Deze les opent het eindopdracht-traject van thema Q: in het laatste deel kiezen de leerlingen hun stelling (mijlpaal 1). Q4.2 sluit het thema af.
 -->
@@ -338,5 +338,5 @@ layout: end
 Volgende les: eindopdracht
 
 <!--
-AFSLUITING. Vooruitblik op Q4.2: de eindopdracht, een onderbouwd standpunt. Ik breng mijn lijst met afgetekende mijlpalen mee; wie mijlpaal 1 nog niet heeft, tekent in de eerste minuten van Q4.2 af. Het beoordelingsmodel krijgen ze dan.
+AFSLUITING. Vooruitblik op Q4.2: de eindopdracht, een standpunt onderbouwen. Ik breng mijn lijst met afgetekende mijlpalen mee; wie mijlpaal 1 nog niet heeft, tekent in de eerste minuten van Q4.2 af. Het beoordelingsmodel krijgen ze dan.
 -->
