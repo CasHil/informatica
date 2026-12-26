@@ -1,0 +1,1165 @@
+{
+  "version": 3,
+  "sha": "dd63dfc6396579f5563fe08447dc6e7b633df3ab",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-119.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of B3.1 opens with what the student learns",
+      "path": "/les/B3.1/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je beschrijft met een tabel hoe een apparaat reageert op knoppen en munten.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je beschrijft met een tabel hoe een apparaat reageert op knoppen en munten.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "Een draaihek, een lamp en een kluis"
+        }
+      ],
+      "path": "/dia/B3.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "Een draaihek, een lamp en een kluis"
+        }
+      ],
+      "path": "/dia/B3.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "Een draaihek, een lamp en een kluis"
+        }
+      ],
+      "path": "/dia/B3.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "Een draaihek, een lamp en een kluis"
+        }
+      ],
+      "path": "/dia/B3.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een machine tekenen"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "Leg een draaihek uit zonder één zin. Lukt dat?"
+        }
+      ],
+      "path": "/dia/B3.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een machine tekenen"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "Leg een draaihek uit zonder één zin. Lukt dat?"
+        }
+      ],
+      "path": "/dia/B3.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een machine tekenen"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "Leg een draaihek uit zonder één zin. Lukt dat?"
+        }
+      ],
+      "path": "/dia/B3.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een machine tekenen"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "Leg een draaihek uit zonder één zin. Lukt dat?"
+        }
+      ],
+      "path": "/dia/B3.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "Toestanden: wat een machine onthoudt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat tekenen en lezen"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "Toestanden: wat een machine onthoudt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat tekenen en lezen"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.1 Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.1 Toestanden: wat een machine onthoudt"
+        }
+      ],
+      "path": "/les/B2.4/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.1 Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.1 Toestanden: wat een machine onthoudt"
+        }
+      ],
+      "path": "/les/B2.4/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.1 Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.1 Toestanden: wat een machine onthoudt"
+        }
+      ],
+      "path": "/les/B2.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.1 Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.1 Toestanden: wat een machine onthoudt"
+        }
+      ],
+      "path": "/les/B2.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.1 Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.1 Toestanden: wat een machine onthoudt"
+        }
+      ],
+      "path": "/les/B2.4/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.1 Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.1 Toestanden: wat een machine onthoudt"
+        }
+      ],
+      "path": "/les/B2.4/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.1 Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.1 Toestanden: wat een machine onthoudt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B3.1: Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B3.1: Toestanden: wat een machine onthoudt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) leeg, A, AB en open. In leeg: A naar A, B blijft leeg. In A: A blijft A, B naar AB. In AB: A naar open, B naar leeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Ja. Bijvoorbeeld een teller die elke druk telt, zonder maximum. Elk getal is een andere toestand, dus er komt geen einde aan. Een goed antwoord noemt iets dat onbeperkt veel moet onthouden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.2 Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.2 Een automaat tekenen en lezen"
+        }
+      ],
+      "path": "/les/B3.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.1 Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.1 Toestanden: wat een machine onthoudt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B3.1: Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B3.1: Toestanden: wat een machine onthoudt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) leeg, A, AB en open. In leeg: A naar A, B blijft leeg. In A: A blijft A, B naar AB. In AB: A naar open, B naar leeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Ja. Bijvoorbeeld een teller die elke druk telt, zonder maximum. Elk getal is een andere toestand, dus er komt geen einde aan. Een goed antwoord noemt iets dat onbeperkt veel moet onthouden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.2 Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.2 Een automaat tekenen en lezen"
+        }
+      ],
+      "path": "/les/B3.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.1 Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.1 Toestanden: wat een machine onthoudt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.2 Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.2 Een automaat tekenen en lezen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom het ertoe doet: wasmachines, pinautomaten en verkeerslichten werken zo. Dit is de eerste stap naar de eindige automaat (B3.2 tot en met B3.4, B4.4). De doelen komen op slide 7: de klas vindt eerst zelf dat één woord genoeg is, daarna krijgt dat woord een naam."
+        },
+        {
+          "kind": "removed",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Waarom het ertoe doet: wasmachines, pinautomaten en verkeerslichten werken zo. Dit is de eerste stap naar de eindige automaat (in B3.2 tot en met B3.4 teken, herken en programmeer je die; ook in B4.4). De doelen komen op slide 7: de klas vindt eerst zelf dat één woord genoeg is, daarna krijgt dat woord een naam."
+        },
+        {
+          "kind": "added",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "added",
+          "text": "De dia's op het grote scherm."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling: een werkblad, een wisbordje met stift en een briefje voor het exit-ticket. Deel het werkblad pas uit bij slide 13."
+        },
+        {
+          "kind": "added",
+          "text": "Een bakje naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3, een halve minuut. Vijf lessen, één idee: vandaag de toestand, dan tekenen en lezen, invoer herkennen, programmeren, en wat een automaat niet kan."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3, een halve minuut. Vijf lessen, één idee: vandaag wat een machine onthoudt, dan tekenen en lezen, invoer herkennen, programmeren, en wat een automaat niet kan."
+        },
+        {
+          "kind": "added",
+          "text": "Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 62 min Ronde 2 op het scherm. De klas zegt voor elke klik de toestand en let op de gele cirkel. Een leerling verklaart na de laatste klik waarom de cirkel soms blijft staan. Noem het nu een toestand. Zeg erbij dat het plaatje dezelfde tabel is als op slide 8, in een andere vorm."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 62 min Ronde 2 op het scherm. De klas zegt voor elke klik de toestand en let op de gele cirkel. Een leerling verklaart na de laatste klik waarom de cirkel soms blijft staan. Noem het nu een toestand. Zeg erbij dat het plaatje dezelfde tabel is als op slide 5, in een andere vorm."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik ben uit. Er komt kort. Rij uit, kolom kort: zacht.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik ben zacht. Weer kort. Rij zacht, kolom kort: fel. Dezelfde invoer, een andere uitkomst, want ik was ergens anders.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik ben fel. Er komt lang. Rij fel, kolom lang: uit. De lamp weet niet meer hoe ver hij was, en dat hoeft ook niet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 De klas zegt de toestand voordat je klikt: zacht."
+        },
+        {
+          "kind": "removed",
+          "text": "5 De klas zegt: fel."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Havo: opdracht 2, 3 en 5. Vwo: opdracht 3 en 4."
+        },
+        {
+          "kind": "added",
+          "text": "Havo: opdracht 1d, 2, 3 en 5. Vwo: opdracht 1d, 3 en 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vast? Eerst je buur, dan ik."
+        },
+        {
+          "kind": "added",
+          "text": "Vast? Hint, dan je buur, dan ik."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: vwo ongeveer 5 minuten (opdracht 2 en 5). Wie bij controle 3 of 4 onder de 80% zat, begint met jou aan opdracht 1b. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: vwo ongeveer 5 minuten (opdracht 2 en 5). Havo heeft geen huiswerk. Wie bij controle 3 of 4 onder de 80% zat, begint met jou aan opdracht 1b. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 184 min Drie vragen op een briefje met naam, inleveren bij de deur."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 183 min Drie vragen op een briefje met naam, inleveren bij de deur."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.2 Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.2 Een automaat tekenen en lezen"
+        }
+      ],
+      "path": "/les/B3.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.1 Toestanden en overgangen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.1 Toestanden: wat een machine onthoudt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.2 Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.2 Een automaat tekenen en lezen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom het ertoe doet: wasmachines, pinautomaten en verkeerslichten werken zo. Dit is de eerste stap naar de eindige automaat (B3.2 tot en met B3.4, B4.4). De doelen komen op slide 7: de klas vindt eerst zelf dat één woord genoeg is, daarna krijgt dat woord een naam."
+        },
+        {
+          "kind": "removed",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Waarom het ertoe doet: wasmachines, pinautomaten en verkeerslichten werken zo. Dit is de eerste stap naar de eindige automaat (in B3.2 tot en met B3.4 teken, herken en programmeer je die; ook in B4.4). De doelen komen op slide 7: de klas vindt eerst zelf dat één woord genoeg is, daarna krijgt dat woord een naam."
+        },
+        {
+          "kind": "added",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "added",
+          "text": "De dia's op het grote scherm."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling: een werkblad, een wisbordje met stift en een briefje voor het exit-ticket. Deel het werkblad pas uit bij slide 13."
+        },
+        {
+          "kind": "added",
+          "text": "Een bakje naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3, een halve minuut. Vijf lessen, één idee: vandaag de toestand, dan tekenen en lezen, invoer herkennen, programmeren, en wat een automaat niet kan."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3, een halve minuut. Vijf lessen, één idee: vandaag wat een machine onthoudt, dan tekenen en lezen, invoer herkennen, programmeren, en wat een automaat niet kan."
+        },
+        {
+          "kind": "added",
+          "text": "Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 62 min Ronde 2 op het scherm. De klas zegt voor elke klik de toestand en let op de gele cirkel. Een leerling verklaart na de laatste klik waarom de cirkel soms blijft staan. Noem het nu een toestand. Zeg erbij dat het plaatje dezelfde tabel is als op slide 8, in een andere vorm."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 62 min Ronde 2 op het scherm. De klas zegt voor elke klik de toestand en let op de gele cirkel. Een leerling verklaart na de laatste klik waarom de cirkel soms blijft staan. Noem het nu een toestand. Zeg erbij dat het plaatje dezelfde tabel is als op slide 5, in een andere vorm."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik ben uit. Er komt kort. Rij uit, kolom kort: zacht.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik ben zacht. Weer kort. Rij zacht, kolom kort: fel. Dezelfde invoer, een andere uitkomst, want ik was ergens anders.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik ben fel. Er komt lang. Rij fel, kolom lang: uit. De lamp weet niet meer hoe ver hij was, en dat hoeft ook niet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 De klas zegt de toestand voordat je klikt: zacht."
+        },
+        {
+          "kind": "removed",
+          "text": "5 De klas zegt: fel."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Havo: opdracht 2, 3 en 5. Vwo: opdracht 3 en 4."
+        },
+        {
+          "kind": "added",
+          "text": "Havo: opdracht 1d, 2, 3 en 5. Vwo: opdracht 1d, 3 en 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vast? Eerst je buur, dan ik."
+        },
+        {
+          "kind": "added",
+          "text": "Vast? Hint, dan je buur, dan ik."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: vwo ongeveer 5 minuten (opdracht 2 en 5). Wie bij controle 3 of 4 onder de 80% zat, begint met jou aan opdracht 1b. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: vwo ongeveer 5 minuten (opdracht 2 en 5). Havo heeft geen huiswerk. Wie bij controle 3 of 4 onder de 80% zat, begint met jou aan opdracht 1b. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 184 min Drie vragen op een briefje met naam, inleveren bij de deur."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 183 min Drie vragen op een briefje met naam, inleveren bij de deur."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.2 Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.2 Een automaat tekenen en lezen"
+        }
+      ],
+      "path": "/les/B3.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
