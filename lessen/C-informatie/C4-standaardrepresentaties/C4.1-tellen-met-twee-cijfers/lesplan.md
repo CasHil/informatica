@@ -42,7 +42,7 @@ De doelen komen pas op slide 8, na het kaartenspel: de klas vindt eerst zelf dat
 
 Het langste stuk uitleg achter elkaar is het omzetten van 13 op slide 11: 4 minuten, en de klas zegt de zin mee.
 
-> **Loopt de les uit?** Sla slide 15 (Python) en slide 17 (Romeins) over, en laat 2b vervallen. Laat bij het zelfstandig werken alleen opdracht 3a en 3b maken. Sla moment 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 15 (Python) en slide 17 (Romeins) over, en laat 2b vervallen. Laat bij het zelfstandig werken alleen opdracht 3a en 3b maken. Dat kan: Python is alleen een controle en moment 1 tot en met 4 toetsen de doelen al. Sla moment 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -83,23 +83,11 @@ Vraag daarna: "Waarom is elke plek tien keer zoveel als de plek rechts ervan?" O
 
 **Slide 9, 4 minuten.** 1011 lezen. Zeg bij elke klik: "Is de kaart open of dicht? Telt hij mee?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Een 1: de kaart met 8 is open. Hij telt mee: 8." |
-| 2 | "Een 0: de kaart met 4 is dicht. Hij telt niet mee." |
-| 3 | "Een 1: de kaart met 2 telt mee." |
-| 4 | "Een 1: de kaart met 1 telt mee. 8 plus 2 plus 1 is 11." |
-
-Vanaf klik 3 zegt de klas de zin mee. Zeg erbij: "De bit links telt het zwaarst, net als de 3 in 3407."
+De zinnen per klik staan in de notities. Vanaf klik 3 zegt de klas de zin mee. Zeg erbij: "De bit links telt het zwaarst, net als de 3 in 3407."
 
 **Slide 11, 4 minuten.** 13 omzetten. Zeg bij elke klik: "Past deze kaart in wat er nog bij moet? Zo ja: open, en ik trek hem af."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Past 8 in 13? Ja, open. 13 min 8 is 5." |
-| 2 | "Past 4 in 5? Ja, open. 5 min 4 is 1." |
-| 3 | "Past 2 in 1? Nee, dicht. Die 0 schrijf ik ook op." |
-| 4 | "Past 1 in 1? Ja, open. Er moet niets meer bij: 1101." |
+De zinnen per klik staan in de notities.
 
 Controleer daarna hardop: "8 plus 4 plus 1 is 13." Laat de klas dat altijd doen.
 
@@ -137,13 +125,13 @@ Wat een fout antwoord betekent:
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
-| 3 | Omzetten, en Sam met de enen | in de les | a en b in de les |
+| 3 | Omzetten, en Sam met de enen | in de les | a en b in de les, c thuis |
 | 4 | Bits en bytes | a tot en met c in de les | in de les, d thuis |
 | 5 | Controleer met Python | huiswerk | huiswerk |
 | 6 | Omzetten door te delen | | a en b in de les, c en d thuis |
 | 7 | Romeins of binair | extra | extra |
 
-Wat niet af is, is huiswerk. Vraag tijdens het rondlopen "Hoe controleer je dat?" Let vooral op twee fouten: de enen tellen in plaats van de waarden optellen, en de 0 van een dichte kaart vergeten.
+Huiswerk is opdracht 5 en wat niet af is. Vwo maakt ook 3c, 4d, 6c en 6d. Havo heeft ongeveer 10 minuten werk, vwo 25. Zonder computer: reken opdracht 5 met de hand terug en schrijf 6d op papier. Vraag tijdens het rondlopen "Hoe controleer je dat?" Let vooral op twee fouten: de enen tellen in plaats van de waarden optellen, en de 0 van een dichte kaart vergeten.
 
 ## Afsluiting (exit-ticket)
 
@@ -154,7 +142,7 @@ Wat niet af is, is huiswerk. Vraag tijdens het rondlopen "Hoe controleer je dat?
 3. Wat is het grootste getal in één byte? Waarom? (doel 3, antwoord: 255, want 0 telt mee)
 4. Wat snap je nog niet helemaal?
 
-Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% vraag 2 goed, zet dan aan het begin van C4.2 eerst één getal samen om.
+Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% vraag 2 goed, zet dan aan het begin van C4.2 (hexadecimaal) eerst één getal samen om.
 
 **Slide 20, 1 minuut.** Vooruitblik: "Probeer 11111010 10010101 zonder fout over te schrijven. Lastig, hè? Volgende les schrijf je het korter."
 
@@ -181,7 +169,7 @@ Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% v
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Als je wilt: vier A4-bladen met 1, 2, 4 en 8 grote stippen, om voor de klas vast te houden.
 - Slide 4 en 6 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - De binaire escaperoom (bovenaan deze les, bij Zelf proberen), op een telefoon of computer. Iedereen krijgt een ander lokaalnummer. Zet `?lokaal=22` achter het adres en de hele klas krijgt hetzelfde.

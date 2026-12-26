@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresent
 layout: cover
 ---
 
-# Tellen met twee cijfers
+# Binaire getallen
 
-Binair, bit en byte
+Hoe tel je met maar twee cijfers?
 
 <!--
 Les C4.1. Vorige les in het domein: C3.2 (representaties vergelijken). Volgende les: hexadecimaal (C4.2).
@@ -21,9 +21,7 @@ Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 5, dat is huiswe
 clicks: 1
 ---
 
-# In 3407 telt de 4 voor hoeveel?
-
-Schrijf de letter op je wisbordje.
+# Hoeveel is de 4 waard in 3407?
 
 <Keuze :opties="['4', '400', '40', '4000']" :goed="1" />
 
@@ -63,12 +61,12 @@ Alleen de spelregel uitleggen: een kaart ligt open of dicht, je telt de stippen 
 
 ---
 
-# Welke getallen kun je maken?
+# Opdracht 1: welke getallen kun je maken?
 
 - Maak 11 en 6
 - Kan 11 op twee manieren?
 - Wat is het grootste getal?
-- Ontbreekt er een getal daaronder?
+- Lukken alle getallen daaronder ook?
 
 <Timer :minuten="4" />
 
@@ -81,7 +79,7 @@ Nog niets uitleggen. Na vier minuten, ook als niet iedereen klaar is, naar de vo
 
 ---
 
-# Elk getal kan op precies één manier
+# Wat hebben jullie gevonden?
 
 <Kaarten :aantal="4" kaart-erbij toon-aantal />
 
@@ -116,9 +114,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Binair naar decimaal: schrijf de optelling op
-- Decimaal naar binair: noteer per kaart
-- Uitrekenen: aantal getallen en grootste getal
+- Een binair getal omzetten naar decimaal
+- Een decimaal getal omzetten naar binair
+- Uitrekenen hoeveel getallen er passen
 
 </Stagger>
 
@@ -228,7 +226,7 @@ Minder dan 80% goed: terug naar slide 13, klik 6 en klik 7: de gele rij loopt va
 clicks: 3
 ---
 
-# Laat Python narekenen
+# Voorspel: wat rekent Python uit?
 
 <Voorspel :breed="400" :rijen="[
   { code: 'bin(13)', uit: '0b1101', bij: '0b betekent: dit is binair' },
@@ -249,7 +247,7 @@ clicks: 1
 
 # Samen: zet 6, 19 en 37 om
 
-Opdracht 2 op je werkblad. Bij 37 schrijf je op je wisbordje.
+Maak opdracht 2 op je werkblad. Schrijf 37 ook op je wisbordje.
 
 <div v-click>
 
@@ -286,14 +284,14 @@ Loopt de les uit: sla deze slide over.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 3, 4 en 6
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: 3 en 4a–c. Thuis: 5
+- Vwo: 3ab, 4a–c, 6ab
+- Thuis vwo: 3c, 4d, 5, 6cd
+- Eerst 2 minuten alleen. Daarna: buur
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7, 5 op de computer of de binaire escaperoom.
+Klaar? Opdracht 7 of de binaire escaperoom.
 
 </div>
 
@@ -303,17 +301,17 @@ Klaar? Opdracht 7, 5 op de computer of de binaire escaperoom.
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de instructie hardop: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik) en klaar (opdracht 7, 5 op de computer, of op de telefoon de binaire escaperoom).
 Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze acht minuten.
+Opdracht 5 (Python) is huiswerk, en wat niet af is ook. Computer opstarten kost te veel van deze acht minuten.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
 1. Zet 10110 om naar decimaal
 2. Zet 25 om naar binair
 3. Wat is het grootste getal in één byte? Waarom?
-4. Wat snap je nog niet?
+4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.

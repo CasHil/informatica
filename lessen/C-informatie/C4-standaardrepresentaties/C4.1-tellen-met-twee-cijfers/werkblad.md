@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert hoe een computer getallen opschrijft, en rekent ze zelf om.
+
 ## Opdracht 1: welke getallen kun je maken?
 
 Je hebt vier kaarten met 8, 4, 2 en 1 stippen. Elke kaart ligt open (o) of dicht (d). Je telt de stippen die je ziet.
@@ -15,9 +17,15 @@ Je hebt vier kaarten met 8, 4, 2 en 1 stippen. Elke kaart ligt open (o) of dicht
 
 **b.** Kun je 11 ook op een andere manier maken? Leg uit.
 
+................................................................................
+
 **c.** Wat is het grootste getal dat je kunt maken? Welke kaarten liggen dan open?
 
+................................................................................
+
 **d.** Kun je elk getal van 0 tot en met dat grootste getal maken? Ook 0?
+
+................................................................................
 
 ## Opdracht 2: zet om naar binair
 
@@ -33,29 +41,45 @@ Controleer elk antwoord: tel de waarden van de enen op.
 
 ## Opdracht 3: omzetten
 
-**a.** Zet om naar een decimaal getal. Schrijf de optelling op, bijvoorbeeld 1011 = 8 + 2 + 1 = 11.
+**a.** Zet om naar een decimaal getal (een gewoon getal). Schrijf de optelling op, bijvoorbeeld 1011 = 8 + 2 + 1 = 11.
 
-1. 101
-2. 1001
-3. 11110
-4. 10000000
+1. 101 = ........................................................
+2. 1001 = ........................................................
+3. 11110 = ........................................................
+4. 10000000 = ........................................................
 
 **b.** Zet om naar binair. Schrijf bij elke kaart op wat er nog bij moet.
 
 - Havo: 9, 20 en 45.
 - Vwo: 45, 100 en 200.
 
+................................................................................
+
+................................................................................
+
+................................................................................
+
 **c.** Sam zegt: "10111 is groter dan 11001, want er staan meer enen in." Reken beide getallen uit. Heeft Sam gelijk?
+
+................................................................................
 
 ## Opdracht 4: bits en bytes
 
 **a.** Hoeveel verschillende getallen kun je maken met 3 bits? En met 10 bits?
 
+................................................................................
+
 **b.** Wat is het grootste getal met 5 bits? Schrijf het binair en decimaal.
+
+................................................................................
 
 **c.** Een agenda geeft elke dag van de week een eigen getal. Hoeveel bits heb je minstens nodig? Leg uit waarom twee bits niet genoeg zijn.
 
+................................................................................
+
 **d.** (vwo) Een spel heeft 100 levels. Hoeveel bits heb je minstens nodig om elk level een eigen nummer te geven? Hoeveel hele bytes zijn dat?
+
+................................................................................
 
 ## Opdracht 5: controleer met Python
 
@@ -77,7 +101,11 @@ for n in range(8):
 
 **c.** Welk patroon zie je in de laatste bit?
 
+................................................................................
+
 **d.** Waarom print Python bij `bin(5)` geen nullen vooraan, zoals `0b00000101`?
+
+................................................................................
 
 ## Opdracht 6: omzetten door te delen (vwo)
 
@@ -96,7 +124,11 @@ Je kunt een getal ook omzetten door steeds door 2 te delen en de rest op te schr
 
 **b.** Lees de kolom `n % 2` van onder naar boven. Vergelijk met opdracht 2c.
 
+................................................................................
+
 **c.** Leg uit waarom die kolom de bits van rechts naar links geeft.
+
+................................................................................
 
 **d.** Schrijf een functie `naar_binair(getal)` met een `while`-lus die een tekst met nullen en enen teruggeeft. Test haar met `bin(...)`.
 
@@ -106,6 +138,33 @@ De Romeinen schreven 14 als XIV. Binair is het 1110.
 
 **a.** Schrijf 19 als Romeins getal.
 
+................................................................................
+
 **b.** In 14 is de 1 tien waard, in 41 is hij één waard. Is een X ook op elke plek iets anders waard? Kijk naar IX en XI.
 
+................................................................................
+
 **c.** Noem twee redenen waarom een computer beter met binair kan rekenen dan met Romeinse getallen.
+
+................................................................................
+
+**d.** Stel dat een computer drie standen had: 0, 1 en 2. De kaarten zijn dan 9, 3 en 1. Schrijf 14 zo op. Tot welk getal kom je met drie kaarten?
+
+................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Begin bij de grootste kaart. Past die in het getal?
+- **Opdracht 1, hint 2.** Bij 11: leg eerst de kaart met 8 open. Hoeveel moet er dan nog bij?
+- **Opdracht 2, hint 1.** Welke kaart is de grootste die in het getal past?
+- **Opdracht 2, hint 2.** Bij 19: 16 past. Dan moet er nog 3 bij. Past 8 in 3?
+- **Opdracht 3, hint 1.** Schrijf boven elke 0 en 1 de waarde van de kaart. Begin rechts met 1.
+- **Opdracht 3, hint 2.** Bij b: begin bij de grootste kaart die past en trek die af.
+- **Opdracht 4, hint 1.** Met 1 bit maak je 2 getallen. Wat gebeurt er bij elke bit erbij?
+- **Opdracht 4, hint 2.** Bij c: tel eerst hoeveel verschillende getallen je nodig hebt.
+- **Opdracht 5, hint 1.** Zet de tekst binnen `int("...", 2)` tussen aanhalingstekens.
+- **Opdracht 6, hint 1.** Neem de uitkomst van `n // 2` als de nieuwe `n` in de volgende rij.
+- **Opdracht 6, hint 2.** Bij d: herhaal zolang `getal > 0`. Zet elke rest vóór de tekst die je al hebt.
+- **Opdracht 7, hint 1.** Bij d: je mag een kaart nul, één of twee keer gebruiken.

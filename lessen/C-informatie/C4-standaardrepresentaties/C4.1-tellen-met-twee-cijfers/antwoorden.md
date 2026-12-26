@@ -128,6 +128,8 @@ Uitvoer: `100101` en `True`. Elke rest komt vóór de bits die er al staan, omda
 
 **c.** (I) Twee van deze redenen: binair heeft maar twee tekens, en dat past bij een schakelaar die aan of uit staat; rekenen gaat met vaste regels per plek; Romeins heeft zeven soorten tekens, geen 0 en lastige rekenregels.
 
+**d.** (I) 14 = 9 + 3 + 1 + 1, dus 112. Met drie kaarten kom je tot 222 = 9 + 9 + 3 + 3 + 1 + 1 = 26. Dat zijn 27 getallen: 3 × 3 × 3.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. 10110 = 16 + 4 + 2 = 22. Veelgemaakte fouten: 3 (de enen geteld) en 13 (van rechts naar links gelezen).
