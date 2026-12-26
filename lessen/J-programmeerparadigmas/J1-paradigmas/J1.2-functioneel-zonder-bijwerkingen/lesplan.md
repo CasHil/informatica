@@ -62,7 +62,7 @@ Lieten de briefjes van J1.1 zien dat veel leerlingen een paradigma voor een taal
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 tot 6 | Een functie kan een meegegeven lijst veranderen (zelf ontdekt) | Nog geen naam; geen `copy()` |
-| 1 | 8 | Bijwerking: alles wat een functie doet buiten zijn `return`, in drie soorten | Geen formele definitie van zuiver |
+| 1 | 8 | Bijwerking: iets wat je buiten de functie merkt, in drie soorten | Geen formele definitie van zuiver |
 | 2 | 10 | Zuivere functie: zelfde invoer, zelfde uitkomst, geen bijwerking | Nog niet waarom het functioneel heet |
 | 3 | 12 | Een nieuwe lijst teruggeven in plaats van de oude te veranderen | Geen `map` en `filter` (J1.3), geen recursie (J1.4) |
 | 4 | 14 | Functioneel: de kern van het programma bestaat uit zuivere functies | Geen talen als Haskell |
@@ -79,7 +79,7 @@ Lieten de briefjes van J1.1 zien dat veel leerlingen een paradigma voor een taal
 
 **Slide 10, 3 minuten.** Zuiver: zelfde invoer, zelfde uitkomst, geen bijwerking. Leg `random()` in één zin uit: het geeft elke keer een ander getal tussen 0 en 1.
 
-**Slide 14, 2 minuten.** Functioneel: je bouwt de kern van een programma uit zuivere functies; bijwerkingen (invoer, tonen, opslaan) zet je aan de rand. Koppel het aan J1.1: imperatief verandert de toestand, functioneel maakt nieuwe waarden. Stel daarna moment 3b: is `som(kwadrateer(lijst))` functioneel, en een functie die de globale `totaal` ophoogt?
+**Slide 14, 2 minuten.** Functioneel: je bouwt de kern van een programma uit zuivere functies; bijwerkingen (invoer, tonen, opslaan) zet je aan de rand. Koppel het aan J1.1: imperatief verandert de toestand, functioneel maakt nieuwe waarden. Stel daarna moment 3b: is `sorted(met_extra(cijfers, 4))` functioneel, en een functie die de globale `totaal` ophoogt?
 
 ## Voordoen (hardop denken)
 
@@ -100,7 +100,7 @@ Iedereen antwoordt tegelijk op het wisbordje. Wacht drie seconden en kies de beu
 | 1 | 9 | Welke functie heeft een bijwerking? | C (`l.append(1)`) | 1 | Slide 4 nog eens: wat gebeurt er met de rij van de aanroeper? |
 | 2 | 11 | Zuiver of niet, vijf functies | Z N N Z N | 2 | Vraag per functie: zelfde invoer, zelfde uitkomst? Verandert er iets buiten? |
 | 3 | 13 | Wat print `print(cijfers)` na `sorted(cijfers)`? | D (`[3, 1, 2]`) | 2 en 3 | Slide 12: `sorted` maakt een nieuwe lijst, net als `+` |
-| 3b | 14 | Is een programma van `som(kwadrateer(lijst))` functioneel? En een functie die de globale `totaal` ophoogt? (ja of nee) | Ja, nee | 1 | Herhaal: functioneel is een kern van zuivere functies; een globale variabele veranderen is een bijwerking |
+| 3b | 14 | Is `sorted(met_extra(cijfers, 4))` functioneel? En een functie die de globale `totaal` ophoogt? (ja of nee) | Ja, nee | 1 | Herhaal: functioneel is een kern van zuivere functies; een globale variabele veranderen is een bijwerking |
 | 4 | 15 | Schrijf `voeg_toe` zuiver | `return lijst + [naam]` | 3 | Doe slide 12 samen, met `voeg_toe` in plaats van `met_extra` |
 
 - Moment 1, B (`l + [1]`): denkt dat `+` de lijst verandert. A of D: vraag "Wat verandert er buiten de functie?"
@@ -135,7 +135,7 @@ Huiswerk: havo en vwo ongeveer 15 minuten. Begin bij wie fout zat bij moment 3 o
 **Slide 17, 4 minuten.** Op een briefje, met naam, inleveren bij de deur:
 
 1. Wat is een bijwerking? Noem drie soorten. (doel 1)
-2. Is `def f(l): l.append(1)` zuiver? Schrijf een zuivere versie. (doel 2 en 3; goed: nee, `def f(l): return l + [1]`)
+2. Is `def f(l): l.append(len(l))` zuiver? Schrijf een zuivere versie. (doel 2 en 3; goed: nee, `def f(l): return l + [len(l)]`)
 3. Wat snap je nog niet helemaal?
 
 Is minder dan 80% goed bij vraag 2, begin J1.3 dan met één extra functie om zuiver te maken op het bord.
@@ -145,7 +145,8 @@ Is minder dan 80% goed bij vraag 2, begin J1.3 dan met één extra functie om zu
 ## Differentiatie havo/vwo
 
 - **Havo:** naamkaartjes tekenen, bijwerkingen herkennen en wegwerken met een nieuwe lijst (opdracht 1, 2 en 3).
-- **Vwo:** ook dat `append` op een lijst die de functie zelf maakt geen bijwerking is, en `sort` tegenover `sorted` (opdracht 3c en 4). Daarbij: bijwerkingen kun je niet weglaten, dus je zet ze aan de rand van het programma.
+- **Vwo:** ook `sort` tegenover `sorted` (opdracht 4). Daarbij: bijwerkingen kun je niet weglaten, dus je zet ze aan de rand van het programma.
+- **Havo en vwo:** opdracht 3c, waarom `append` op een lijst die de functie zelf maakt geen bijwerking is.
 - **Extra (beide):** opdracht 5, drie zuivere functies samenstellen.
 - **Meer steun:** neem bij opdracht 3 de vorm van slide 12 over.
 
@@ -153,7 +154,7 @@ Is minder dan 80% goed bij vraag 2, begin J1.3 dan met één extra functie om zu
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Bijwerking | bijwerking | Alles wat een functie doet buiten zijn `return` | `lijst.append(5)` op een meegegeven lijst | `return x + 1` |
+| Bijwerking | bijwerking | Alles wat een functie naast zijn `return` doet en wat je buiten de functie merkt | `lijst.append(5)` op een meegegeven lijst | `return x + 1` |
 | Zuivere functie | zuivere functie | Zelfde invoer, zelfde uitkomst, geen bijwerking | `sorted(lijst)` | `random()` |
 | Functioneel | functioneel | De kern van een programma bestaat uit zuivere functies | `som(kwadrateer(lijst))` | Een functie die de globale `totaal` ophoogt |
 

@@ -180,8 +180,10 @@ clicks: 3
 
 </Stagger>
 
+Globaal: een vakje van het hoofdprogramma, buiten elke functie.
+
 <!--
-UITLEG stap 1 (0:13 tot 0:16). Eén idee: bijwerking. "Alles wat een functie doet buiten zijn return."
+UITLEG stap 1 (0:13 tot 0:16). Eén idee: bijwerking. "Alles wat een functie naast zijn return doet en wat je buiten de functie merkt."
 Eerste soort: slide 4. Tweede: D1.12 raadde het al af. Derde: print, een bestand schrijven, input vragen. Het scherm staat buiten de functie.
 Bijwerkingen zijn niet slecht: programma's moeten iets tonen. Het gaat erom dat je weet waar ze zitten.
 -->
@@ -192,7 +194,7 @@ clicks: 1
 
 # Welke functie heeft een bijwerking?
 
-<Keuze :opties="['<code>def f(x): return x * 2</code>', '<code>def f(l): return l + [1]</code>', '<code>def f(l): l.append(1)</code>', '<code>def f(l): return sorted(l)</code>']" :goed="2" />
+<Keuze :opties="['<code>def f(x):<br>return x * 2</code>', '<code>def f(l):<br>return l + [1]</code>', '<code>def f(l):<br>l.append(1)</code>', '<code>def f(l):<br>return sorted(l)</code>']" :goed="2" />
 
 <!--
 CONTROLE 1 (0:16 tot 0:17). Wisbordjes gaan tegelijk omhoog. Antwoord C: append verandert de lijst van de aanroeper.
@@ -311,7 +313,7 @@ build: words
 <!--
 FUNCTIONEEL (0:30 tot 0:32). De naam: in het functionele paradigma bouw je programma's met zuivere functies. Je verandert niets, je maakt nieuwe waarden.
 Ik vergelijk het met J1.1: imperatief verandert de toestand stap voor stap. Python mag beide, zoals je net zag.
-Daarna stel ik controle 3b op het wisbordje: "Is som(kwadrateer(lijst)) functioneel, ja of nee? En een functie die de globale totaal ophoogt?" Ja, nee: die tweede heeft een bijwerking. Heeft minder dan 80% het goed, herhaal dan: functioneel is een kern van zuivere functies, met bijwerkingen zoals tonen en opslaan aan de rand.
+Daarna stel ik controle 3b op het wisbordje: "Is sorted(met_extra(cijfers, 4)) functioneel, ja of nee? En een functie die de globale totaal ophoogt?" Ja, nee: die tweede heeft een bijwerking. Heeft minder dan 80% het goed, herhaal dan: functioneel is een kern van zuivere functies, met bijwerkingen zoals tonen en opslaan aan de rand.
 -->
 
 ---
@@ -368,12 +370,12 @@ Huiswerk: havo opdracht 3, vwo 3b, 3c en 4.
 # Schrijf dit op een briefje, met naam
 
 1. Wat is een bijwerking? Noem drie soorten.
-2. Is <code>def f(l): l.append(1)</code> zuiver? Maak hem zuiver.
+2. Is <code>def f(l): l.append(len(l))</code> zuiver? Maak hem zuiver.
 3. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1 iets doen buiten de return: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of opslaan. 2 nee; def f(l): return l + [1]. 
+Antwoorden: 1 iets wat je buiten de functie merkt: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of opslaan. 2 nee; def f(l): return l + [len(l)]. 
 Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage.
 -->
 

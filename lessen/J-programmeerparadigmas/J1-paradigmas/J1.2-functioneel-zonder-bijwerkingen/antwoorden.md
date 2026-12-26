@@ -116,5 +116,5 @@ print(som(kwadrateer(alleen_even(getallen))))   # 56
 ## Exit-ticket
 
 1. (R) Een bijwerking is alles wat een functie naast zijn `return` doet en wat je buiten de functie merkt. Drie soorten: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen (`print`) of opslaan. Veelgemaakte fouten: "een fout in de functie" of alleen `print` noemen.
-2. (T1) Nee, die functie verandert de lijst van de aanroeper. Zuivere versie: `def f(l): return l + [1]`. Veelgemaakte fouten: "ja, want er staat geen `print`", of `l.append(1)` houden en `return l` toevoegen (de oude lijst is dan nog steeds veranderd).
+2. (T1) Nee, die functie verandert de lijst van de aanroeper. Zuivere versie: `def f(l): return l + [len(l)]`. Veelgemaakte fouten: "ja, want er staat geen `print`", of `l.append(len(l))` houden en `return l` toevoegen (de oude lijst is dan nog steeds veranderd).
 3. Eigen antwoord, geen label.

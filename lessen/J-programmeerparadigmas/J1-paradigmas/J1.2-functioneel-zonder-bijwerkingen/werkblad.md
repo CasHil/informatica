@@ -146,7 +146,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Bij a: hoe maakte `met_extra` een nieuwe rij?
 - **Opdracht 3, hint 2.** Begin met `def voeg_toe(lijst, x):` en daaronder `return`.
 - **Opdracht 3, hint 3.** Bij c: wie kon `resultaat` al zien voordat de functie begon?
-- **Opdracht 4, hint 1.** Een functie zonder `return` geeft `None`. Kijk wat `y` krijgt.
+- **Opdracht 4, hint 1.** Bij a: kijk apart naar `x` en naar `y`. Wat geeft `sort` terug en wat doet hij met `x`?
 - **Opdracht 4, hint 2.** Bij c: de eerste functie eindigt met `return`, niet met `print`.
 - **Opdracht 5, hint 1.** Begin elke functie met een lege lijst, of met `totaal = 0`.
 - **Opdracht 5, hint 2.** Bij b: is het kwadraat van een even getal even? En van een oneven getal?
