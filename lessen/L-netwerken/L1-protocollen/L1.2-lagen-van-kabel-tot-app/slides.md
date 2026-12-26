@@ -309,5 +309,5 @@ layout: end
 Volgende les: betrouwbaar versturen
 
 <!--
-AFSLUITING (0:49). Vooruitblik op L1.3, Betrouwbaar over een onbetrouwbaar net. De reis van het pakketje liep goed. Wat als een router het pakketje kwijtraakt of een kabel stuk is? Wie merkt dat, en wat gebeurt er dan? Dat is werk van de laag transport.
+AFSLUITING (0:49). Vooruitblik op L1.3, Wat als een pakketje zoekraakt? De reis van het pakketje liep goed. Wat als een router het pakketje kwijtraakt of een kabel stuk is? Wie merkt dat, en wat gebeurt er dan? Dat is werk van de laag transport.
 -->
