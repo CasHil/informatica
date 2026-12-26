@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.9 Practicum: lussen en keuzes in één spel"
+title: "D1.9 Practicum: een raadspel programmeren"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Raad het getal
+# Practicum: een raadspel programmeren
 
-Practicum: lussen en keuzes in één spel
+Durf jij tegen je eigen programma te spelen?
 
 <!--
 VOORAF. Les D1.9, een practicum. Vorige les: for en range (D1.8). Volgende les: functies (D1.10).
@@ -33,7 +33,7 @@ Wie A kiest, kiest een vast aantal rondes: je weet niet vooraf hoe vaak de spele
 Wie C kiest, herhaalt niet: if doet het blok één keer.
 Wie D kiest, schrijft op wanneer de lus stopt in plaats van wanneer hij doorgaat.
 Vervolgvraag: "Hoe lees je != hardop?" Is niet gelijk aan.
-Traceervraag, mondeling: "Het geheim is 5 en gok is 0. Is gok != geheim waar? Gaat de lus draaien?" Waar, dus ja. Dat heb ik straks nodig bij planvraag c van fase 2.
+Traceervraag, mondeling: "Het geheim is 5 en gok is 9. Is gok != geheim waar? Gaat de lus draaien?" Waar, dus ja. Dat heb ik straks nodig bij planvraag c van fase 2.
 Ophaalvraag uit S.2, mondeling, beurt willekeurig: "In S.2 vond je de fout in het stappenplan van Sam door het zelf regel voor regel uit te voeren. Hoe heet dat bij een programma?" Testen, of nalopen met een spoortabel.
 -->
 
@@ -75,9 +75,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opstellen: eisen en een plan, dan typen
-- Bouwen: lus en keuzes in één programma
-- Testen: elke fase met een testtabel
+- Je schrijft eerst eisen en een plan
+- Je bouwt een spel met een lus
+- Je test elke fase met een tabel
 
 </Stagger>
 
@@ -96,7 +96,7 @@ clicks: 10
 <Spelverloop />
 
 <!--
-VOORDOEN, hardop denken (0:09 tot 0:11). Het plan in een plaatje, nog geen code. Ik speel de computer. Eén klik per stap.
+VOORDOEN, hardop denken (0:09 tot 0:11). Het plan in een plaatje, nog geen code. Ik speel de computer. Eén klik per stap. De zinnen staan op de slide.
 Voor klik 1: "Wat doe ik als eerste?" Voor klik 5: "De speler zat ernaast. Naar welk blokje ga ik nu?" Laat aanwijzen. Niet naar "Kies een geheim getal": dan zou het getal veranderen.
 De klas let op waar de pijl terugkomt; een leerling verklaart waarom hij niet naar het begin gaat.
 Klik 5 en 8: de gele pijl is de lus. Alles tussen "Vraag een gok" en "Zeg Lager of Hoger" wordt herhaald.
@@ -148,6 +148,7 @@ else:
 
 <!--
 VOORDOEN, hardop denken (0:12 tot 0:16). Ik typ dit live in de editor en voer na elk stukje uit. De slide is het spiekbriefje: per klik het stuk dat ik net typte.
+Zeg vooraf: "Wie het zonder voorbeeld aandurft, bouwt fase 1 nu zelf. Bij de volgende vraag doet iedereen weer mee."
 Klik 1: "Regel 1 en 3 krijg je cadeau. random.randint(1, 100) kiest een heel getal van 1 tot en met 100, beide grenzen doen mee. Hoe import werkt, komt in D1.21." Ik zet er tijdelijk print("Spiek:", geheim) onder en voer uit: elke keer een ander getal.
 Klik 2: "Eis 2. Ik vraag een gok. input geeft tekst, dus int eromheen." Uitvoeren: werkt het vragen?
 Klik 3: "Eis 3. Ik begin met één geval: de gok is te hoog. Dan is het geheim lager." Uitvoeren met een gok boven het spiekgetal.
@@ -213,6 +214,7 @@ Goed is C: vragen en vergelijken worden herhaald.
 Wie A kiest, kiest elke ronde een nieuw geheim getal: dan is het spel niet te winnen. Terug naar het schema: "Kies een geheim getal" staat boven de pijl terug.
 Wie B kiest, herhaalt alleen het vragen: de speler krijgt geen Hoger of Lager.
 Wie D kiest, vraagt nooit opnieuw: de gok verandert niet, dus een oneindige lus (D1.7).
+Na het goede antwoord: "Alles wat in de lus komt, schuift vier spaties op. De printregels staan dan acht spaties naar rechts."
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 6, klik 5. Dit moet goed gaan voor ik ze loslaat.
 De regel met while geef ik niet: die stond op slide 2.
 Daarna formuleren we samen het plan van fase 1 in drie zinnen op het bord (voor op het werkblad). Ik help met een vraag ("Wat doet het programma als eerste?") in plaats van het voor te zeggen.
@@ -224,15 +226,18 @@ Daarna formuleren we samen het plan van fase 1 in drie zinnen op het bord (voor 
 
 1. Fase 1, 2 en 3 van het werkblad
 2. De eerste twee minuten werk je alleen
-3. Vast? Eerst je buur, dan ik
-4. Klaar? Laat aftekenen, ga door
+3. Vast? Lees een hint, dan je buur
+4. Klaar? Je buur tekent af, ga door
 
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM, deel 1 (0:20 tot 0:32). Werkblad. Per fase: eerst het plan in woorden, dan typen, dan testen, dan aftekenen.
-Ik zeg de zes punten: wat (fase 1 tot en met 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken af; wat niet af is, is huiswerk) en klaar (laat aftekenen, ga door).
-Ik teken af aan de tafel. De leerling laat de tests zien en beantwoordt één vraag van mij (de aftekenvragen staan in het lesplan).
+Ik zeg de zes punten: wat (fase 1 tot en met 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (aftekenen; wat niet af is, is huiswerk) en klaar (je buur tekent af, ga door).
+Fase 1 en 2 (vwo ook fase 3) tekent een buur af: plan ingevuld, alle tests van het werkblad gezien. Ik teken alleen de laatste fase af (havo 3, vwo 4), met één vraag:
+Fase 3: "Wat zegt je programma als pogingen = 0 bovenaan in de lus staat?" Altijd 1 poging.
+Fase 4: "Wat gebeurt er als je bij de zevende poging goed raadt?" Je wint; laat de test zien.
+Niemand wacht op mij: wie klaar is, zet zijn naam op het bord en bouwt door.
 Ik loop eerst langs de leerlingen die bij controle 5 fout zaten. Wie nog onder de balk zit, bouwt fase 1 met mij. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Wie vastloopt in fase 1, mag slide 8 zien: fase 1 is voorgedaan. Ik zet hem niet standaard terug.
 Veel gezien in fase 2: gok bestaat nog niet als de while de vraag stelt (NameError), en de input staat niet in het blok (oneindige lus: stopknop).
@@ -263,12 +268,12 @@ Heeft minder dan 80% het goed, dan maak ik op het bord een spoortabel met de kol
 
 - Havo: tot en met fase 3
 - Vwo: tot en met fase 4
-- Niet af? Dat wordt huiswerk
+- Thuis: fase afmaken en de terugblik
 
 <Timer :minuten="11" />
 
 <!--
-PRACTICUM, deel 2 (0:34 tot 0:45). Verder met het werkblad. Ik teken af. Vwo dat fase 4 af heeft, gaat door met fase 5; havo dat fase 3 af heeft, mag verder met fase 4.
+PRACTICUM, deel 2 (0:34 tot 0:45). Verder met het werkblad. Ik teken de laatste fase af. Vwo dat fase 4 af heeft, gaat door met fase 5; havo dat fase 3 af heeft, mag verder met fase 4.
 Veel gezien in fase 3: de teller staat in de else en telt alleen de goede gok.
 Fase 4: de voorwaarde krijgt een tweede deel met and. Let op de zevende poging: raadt de speler dan goed, dan heeft hij gewonnen.
 Bij fase 4 staat de vraag "Lukt het jou altijd binnen zeven keer?" Ik verklap de tactiek niet.
@@ -303,5 +308,5 @@ layout: end
 Volgende les: functies
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.10. Het spel is nu één lang stuk code van boven naar beneden. Bij fase 5 merk je dat het onoverzichtelijk wordt. Volgende les geef je een stuk code een naam, zodat je het kunt gebruiken zonder het opnieuw te lezen.
+AFSLUITING, terwijl ik de briefjes ophaal. Vooruitblik op D1.10. Het spel is nu één lang stuk code van boven naar beneden. Bij fase 5 merk je dat het onoverzichtelijk wordt. Volgende les geef je een stuk code een naam, zodat je het kunt gebruiken zonder het opnieuw te lezen.
 -->

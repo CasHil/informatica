@@ -72,7 +72,7 @@ Taal: Python.
 | D1.6 | [Meer keuzes: elif, and, or, not](lessen/D-programmeren/D1-ontwikkelen/D1.6-elif-en-logische-operatoren/lesplan.md) | D1 | hv |
 | D1.7 | [Herhalen met while](lessen/D-programmeren/D1-ontwikkelen/D1.7-while/lesplan.md) | D1 | hv |
 | D1.8 | [Herhalen met for en range](lessen/D-programmeren/D1-ontwikkelen/D1.8-for-en-range/lesplan.md) | D1 | hv |
-| D1.9 | [Practicum: lussen en keuzes in één spel](lessen/D-programmeren/D1-ontwikkelen/D1.9-practicum-raadspel/lesplan.md) | D1, A1 | hv |
+| D1.9 | [Practicum: een raadspel programmeren](lessen/D-programmeren/D1-ontwikkelen/D1.9-practicum-raadspel/lesplan.md) | D1, A1 | hv |
 | D1.10 | [Functies: een stuk code een naam geven](lessen/D-programmeren/D1-ontwikkelen/D1.10-functies/lesplan.md) | D1 | hv |
 | D1.11 | [Parameters en return](lessen/D-programmeren/D1-ontwikkelen/D1.11-parameters-en-return/lesplan.md) | D1 | hv |
 | D1.12 | [Wat een functie wel en niet kan zien (scope)](lessen/D-programmeren/D1-ontwikkelen/D1.12-scope/lesplan.md) | D1 | hv |

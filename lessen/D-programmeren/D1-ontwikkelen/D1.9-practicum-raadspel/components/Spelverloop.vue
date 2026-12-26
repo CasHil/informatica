@@ -11,8 +11,11 @@
  * Aantal klikken: 1 + 3 per gok. Voor het standaardspel: 10. Zet `clicks:` daaraan gelijk.
  * De laatste gok moet het geheime getal zijn.
  */
-import { computed } from 'vue'
+import { computed, useId } from 'vue'
 import { useStap } from '../../../../../addon/gedeeld/stap'
+
+const pijlId = `sv-pijl-${useId()}`
+const pijlAanId = `sv-pijl-aan-${useId()}`
 
 const props = withDefaults(defineProps<{
   geheim?: number
@@ -74,25 +77,25 @@ const nu = (b: Blok) => beeld.value.blok === b
   <div class="sv">
     <svg class="sv-schema" viewBox="0 0 548 372" role="img" aria-label="stroomschema van het raadspel">
       <defs>
-        <marker id="sv-pijl" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse">
+        <marker :id="pijlId" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse">
           <path d="M 0 0 L 10 5 L 0 10 z" class="sv-punt" />
         </marker>
-        <marker id="sv-pijl-aan" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse">
+        <marker :id="pijlAanId" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse">
           <path d="M 0 0 L 10 5 L 0 10 z" class="sv-punt is-aan" />
         </marker>
       </defs>
 
       <!-- pijlen omlaag -->
-      <path d="M 289 46 V 74" class="sv-lijn" marker-end="url(#sv-pijl)" />
-      <path d="M 289 124 V 150" class="sv-lijn" marker-end="url(#sv-pijl)" />
-      <path d="M 199 208 L 115 262" class="sv-lijn" marker-end="url(#sv-pijl)" />
-      <path d="M 289 222 V 262" class="sv-lijn" marker-end="url(#sv-pijl)" />
-      <path d="M 379 208 L 463 262" class="sv-lijn" marker-end="url(#sv-pijl)" />
+      <path d="M 289 46 V 74" class="sv-lijn" :marker-end="`url(#${pijlId})`" />
+      <path d="M 289 124 V 150" class="sv-lijn" :marker-end="`url(#${pijlId})`" />
+      <path d="M 199 208 L 115 262" class="sv-lijn" :marker-end="`url(#${pijlId})`" />
+      <path d="M 289 222 V 262" class="sv-lijn" :marker-end="`url(#${pijlId})`" />
+      <path d="M 379 208 L 463 262" class="sv-lijn" :marker-end="`url(#${pijlId})`" />
       <!-- de lus: terug naar "Vraag een gok" -->
       <path
         d="M 289 310 V 346 H 14 V 100 H 165"
         class="sv-lijn is-lus" :class="{ 'is-aan': beeld.terug }"
-        :marker-end="beeld.terug ? 'url(#sv-pijl-aan)' : 'url(#sv-pijl)'"
+        :marker-end="beeld.terug ? `url(#${pijlAanId})` : `url(#${pijlId})`"
       />
       <path d="M 115 310 V 346" class="sv-lijn is-lus" :class="{ 'is-aan': beeld.terug }" />
       <text x="32" y="226" class="sv-bij" :class="{ 'is-aan': beeld.terug }" transform="rotate(-90 32 226)">nog niet geraden</text>
@@ -125,7 +128,7 @@ const nu = (b: Blok) => beeld.value.blok === b
         <rect x="388" y="266" width="156" height="44" rx="6" />
         <text x="466" y="295">Zeg "Goed!"</text>
       </g>
-      <path d="M 466 310 V 338" class="sv-lijn" marker-end="url(#sv-pijl)" />
+      <path d="M 466 310 V 338" class="sv-lijn" :marker-end="`url(#${pijlId})`" />
       <text x="466" y="362" class="sv-einde">klaar</text>
     </svg>
 

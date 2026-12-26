@@ -1,4 +1,4 @@
-# Lesplan D1.9: Practicum, lussen en keuzes in één spel
+# Lesplan D1.9: Practicum: een raadspel programmeren
 
 De computer heeft een getal in gedachten en je klas raadt het, hoger of lager. Daarna bouwen de leerlingen dat spel zelf na. Eerst schrijven ze op wat het moet kunnen, dan werken ze het in drie fasen uit en testen ze elke fase. Alles van de afgelopen lessen komt samen: invoer, keuzes en een lus. Aan het eind heeft iedereen een werkend spel, sommigen met een eigen uitbreiding.
 
@@ -24,7 +24,7 @@ Aan het eind van de les kan de leerling:
 
 De doelen komen pas op slide 5, nadat de klas het spel heeft gespeeld en zelf heeft opgeschreven wat het moet kunnen.
 
-Dit is een practicum: er komt geen nieuwe programmeerstof bij. Nieuw is de werkwijze (eisen, plan, bouwen, testen). De uitleg is daarom kort, en de leerlingen bouwen 23 minuten zelf. De controle van begrip zit in drie wisbordvragen en in het aftekenen per fase.
+Dit is een practicum: er komt geen nieuwe programmeerstof bij. Nieuw is de werkwijze (eisen, plan, bouwen, testen). De uitleg is daarom kort, en de leerlingen bouwen 23 minuten zelf. De controle van begrip zit in wisbordvragen en in het aftekenen.
 
 ## Lesverloop in één oogopslag
 
@@ -33,7 +33,7 @@ Dit is een practicum: er komt geen nieuwe programmeerstof bij. Nieuw is de werkw
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over de regel van de lus | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 en 4 | Speelt het spel met de klas, laat opschrijven wat het moet kunnen | Raadt, schrijft drie zinnen met "Het programma …" |
 | 0:08 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
-| 0:09 | Voordoen | 6 tot 8 | Speelt de computer in het schema, bouwt fase 1 live en test elke tak | Wijst het volgende blokje aan, zegt mee |
+| 0:09 | Voordoen | 6 tot 8 | Speelt de computer, bouwt en test fase 1 live | Wijst het volgende blokje aan, zegt mee |
 | 0:16 | Controle van begrip | 9 en 10 | Twee wisbordvragen | Schrijft op |
 | 0:20 | Practicum, deel 1 | 11 | Loopt rond, tekent fasen af | Bouwt fase 1 en 2 |
 | 0:32 | Controle van begrip | 12 | Wisbordvraag over de teller | Schrijft op |
@@ -55,7 +55,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 6 tot en met 8: 7
 Vraag daarna mondeling:
 
 - "Hoe lees je `!=` hardop?" Is niet gelijk aan.
-- "Het geheim is 5 en `gok` is 0. Is `gok != geheim` waar? Gaat de lus dan draaien?" Waar, dus ja. Dat heb je nodig bij planvraag c van fase 2.
+- "Het geheim is 5 en `gok` is 9. Is `gok != geheim` waar? Gaat de lus dan draaien?" Waar, dus ja. Dat heb je nodig bij planvraag c van fase 2.
 - Uit S.2: "Je vond de fout in het stappenplan van Sam door het regel voor regel uit te voeren. Hoe heet dat bij een programma?" Testen. Vandaag test je elke fase voordat je verdergaat.
 
 Ging vraag 4 van het exit-ticket van D1.8 slecht, of is slide 15 daar vervallen, zeg dan hier de regel: "Weet je vooraf hoe vaak, dan for. Moet het doorgaan tot er iets gebeurt, dan while." Doe slide 7 dan korter.
@@ -65,7 +65,7 @@ Ging vraag 4 van het exit-ticket van D1.8 slecht, of is slide 15 daar vervallen,
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 en 4 | Je kunt opschrijven wat een programma moet kunnen voordat er code is. Dat heet een eis | Soorten eisen (P.2) |
-| 1 | 6 | Een plan in een schema: wat doet de computer één keer, en wat steeds opnieuw? | Officiële symbolen van een stroomschema |
+| 1 | 6 | Een plan in een schema: wat doet de computer één keer, en wat steeds opnieuw? | Officiële symbolen van een stroomdiagram |
 | 2 | 7 en 8 | Klein beginnen: fase 1 heeft geen lus. Elke eis wordt een stukje code, en elk stukje test je meteen | Hoe `import` en `random` werken (D1.21) |
 | 3 | 11 tot 13 | Per fase: plan, bouwen, testen, aftekenen. Een test heeft een invoer en een verwachte uitkomst | Functies, `break`, controle van de invoer |
 
@@ -85,36 +85,17 @@ Niet in deze les: `def` (D1.10), de halveertactiek (komt terug in B1.3) en foute
 
 **Slide 6, 2 minuten: het plan in een schema.** Je speelt de computer. Het geheim is 37, de speler gokt 50, 25 en 37.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst kies ik een getal: 37. Dat doe ik één keer." |
-| 2 | "Ik vraag een gok. De speler zegt 50." |
-| 3 | "Ik vergelijk. 50 is groter dan 37." |
-| 4 | "De gok is te hoog, dus het geheim is lager. Ik zeg Lager." |
-| 5 | Vraag eerst: "Naar welk blokje ga ik nu?" Klik dan. "Niet naar boven, want dan kies ik een nieuw getal. Terug naar Vraag een gok. Deze pijl is de lus." |
-| 6 en 7 | "25 is kleiner dan 37. Ik zeg Hoger." |
-| 8 | "Weer terug langs de pijl. Een nieuwe gok: 37." |
-| 9 en 10 | "Gelijk. Goed geraden, en nu ga ik niet terug. Drie gokken, één geheim getal." |
+De zinnen staan op de slide. Vraag vóór klik 5: "Naar welk blokje ga ik nu?" Niet naar boven, want dan kiest de computer een nieuw getal.
 
 **Slide 7, 1 minuut: de eisen van fase 1.** Zeg: "Ik begin met het kleinste stuk dat al iets doet: één gok, geen lus."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De computer kiest een geheim getal van 1 tot en met 100. Daar krijg je een regel voor." |
-| 2 | "De speler doet één gok. Dat is input, en ik wil vergelijken, dus int." |
-| 3 | "Het programma zegt Lager, Hoger of Goed: if, elif, else. Afspraak: Lager betekent dat het geheim lager is dan de gok." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna: "Hoe weet ik of het klopt als ik het geheim niet ken? Tijdens het bouwen laat ik het printen: de spiekregel."
 
 **Slide 8, 4 minuten: fase 1 bouwen.** Typ live in de editor. Klik na elk stukje, zodat de klas ziet waar je bent, en voer het programma uit.
 
-| Klik | Regels | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 tot 3 | "Eis 1. Deze twee regels krijg je cadeau. Ik zet de spiekregel eronder en voer twee keer uit: steeds een ander getal." |
-| 2 | 4 | "Eis 2. input geeft tekst, dus int eromheen. Uitvoeren: hij vraagt iets en stopt. Goed." |
-| 3 | 5 en 6 | "Eis 3, eerst één geval. Is de gok groter dan het geheim, dan zit het geheim lager. Ik typ iets boven het spiekgetal: Lager. Klopt." |
-| 4 | 7 en 8 | "De gok is te laag: elif. Ik typ iets onder het spiekgetal: Hoger." |
-| 5 | 9 en 10 | "Niet te hoog en niet te laag? Dan is hij goed: else. Ik typ het spiekgetal: Goed geraden." |
+De zinnen per klik staan in de notities.
 
 Sluit af met: "Drie tests, voor elke tak één. Fase 1 werkt en ik bewaar hem. Gaat fase 2 stuk, dan zit de fout in het nieuwe stuk." Stel moment 3 op het wisbordje: "Is 'ik heb het gespeeld en het werkte' een goede test, ja of nee?" (nee: een test noemt een invoer en de verwachte uitkomst). Haakt iemand af, zet slide 8 dan terug en laat een leerling zeggen welke tak nu draait. De regel met `while` doe je niet voor: die stond op slide 2.
 
@@ -141,27 +122,11 @@ Wat een fout antwoord betekent:
 
 Formuleer na moment 5 samen met de klas het plan van fase 1 op het bord (drie zinnen voor op het werkblad). Help met een vraag ("Wat doet het programma als eerste?") in plaats van het voor te zeggen. Daarna begint het practicum.
 
-**Het aftekenen.** De leerling steekt een hand op als een fase klaar is. Je doet drie dingen:
-
-1. Kijk of het plan op het werkblad is ingevuld. Leeg plan: eerst invullen.
-2. Laat de leerling de tests van het werkblad uitvoeren terwijl je kijkt.
-3. Stel één vraag over de eigen code.
-
-| Fase | Aftekenvraag | Goed antwoord |
-| --- | --- | --- |
-| 1 | Wat gebeurt er als je `int()` weghaalt? | TypeError: tekst kun je niet met een getal vergelijken |
-| 2 | Waarom staat de regel met `randint` niet in de lus? | Dan kiest de computer elke ronde een nieuw getal |
-| 3 | Wat zegt je programma als `pogingen = 0` bovenaan in de lus staat? | Altijd 1 poging |
-| 4 | Wat gebeurt er als de speler bij de zevende poging goed raadt? | De speler wint; de leerling laat de test zien |
-| 5 | Welke regels moesten mee de buitenste lus in? | Het kiezen van het geheim en de twee startwaarden |
-
-Fase 1 mag een buur aftekenen die zelf fase 1 door jou afgetekend heeft. Fase 2 en hoger teken je zelf af. Wat je niet haalt, teken je af tijdens het zelfstandig werken van D1.10.
-
 ## Zelfstandig werken
 
 **Slides 11 tot 13, 23 minuten**, met de wisbordvraag van slide 12 ertussen. Begin pas als moment 5 goed ging. Wie daarna nog twijfelt, bouwt fase 1 de eerste minuten met jou, met slide 8 erbij.
 
-Slide 11 geeft de route: fase 1, 2 en 3. De eerste twee minuten werkt iedereen alleen. Slide 13: havo tot en met fase 3, vwo tot en met fase 4. Wie in een tweetal werkt aan één computer: wie niet typt, leest het plan voor en bedenkt de test, en per fase wissel je. Bij het aftekenen kies jij wie antwoordt.
+Slide 11 geeft de route: fase 1, 2 en 3. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Slide 13: havo tot en met fase 3, vwo tot en met fase 4. Wie in een tweetal werkt aan één computer: wie niet typt, leest het plan voor en bedenkt de test, en per fase wissel je. Bij het aftekenen kies jij wie antwoordt.
 
 | Fase | Soort | Inhoud | Havo | Vwo | Richttijd |
 | --- | --- | --- | --- | --- | --- |
@@ -171,6 +136,7 @@ Slide 11 geeft de route: fase 1, 2 en 3. De eerste twee minuten werkt iedereen a
 | 4 | synthese | Hoogstens zeven pogingen, eigen eisen en tests | extra | in de les beginnen, thuis afmaken | 12 minuten |
 | 5 | synthese | Nog een keer spelen | extra | extra | 8 minuten |
 | Uitbreiden | synthese | Gok buiten de grenzen, enkelvoud, niveaus | extra | extra | |
+| De verstopte fout | synthese | Een fout maken die de tests van fase 1 niet vinden | extra | extra | |
 | Terugblik | verdieping | Twee vragen over testen in fasen | huiswerk | huiswerk | |
 
 Let op de tijd:
@@ -178,6 +144,18 @@ Let op de tijd:
 - 0:26: help eerst wie fase 1 nog niet af heeft.
 - 0:32: wisbordvraag van slide 12, ook voor wie nog in fase 2 zit.
 - 0:43: "Bewaar je programma. Schrijf op je werkblad tot welke fase je bent gekomen."
+
+### Het aftekenen
+
+Fase 1 en 2 (vwo ook fase 3) tekent een buur af: plan ingevuld, alle tests van het werkblad gezien. Jij tekent alleen de eindfase af (havo 3, vwo 4), met één aftekenvraag. Niemand wacht op jou: wie klaar is, zet zijn naam op het bord en bouwt door. Wie aan het eind nog op het bord staat, teken je af in D1.10 (de les over functies). Haalt een leerling de eindfase niet, stel dan daar de vraag bij zijn hoogste fase.
+
+| Fase | Aftekenvraag | Goed antwoord |
+| --- | --- | --- |
+| 1 | Wat gebeurt er als je `int()` weghaalt? | TypeError: tekst kun je niet met een getal vergelijken |
+| 2 | Waarom staat de regel met `randint` niet in de lus? | Dan kiest de computer elke ronde een nieuw getal |
+| 3 | Wat zegt je programma als `pogingen = 0` bovenaan in de lus staat? | Altijd 1 poging |
+| 4 | Wat gebeurt er als de speler bij de zevende poging goed raadt? | De speler wint; de leerling laat de test zien |
+| 5 | Welke regels moesten mee de buitenste lus in? | Het kiezen van het geheim en de twee startwaarden |
 
 Geef geen code; wijs naar het plan of stel een vraag. Veel gezien:
 
@@ -199,17 +177,17 @@ Geef geen code; wijs naar het plan of stel een vraag. Veel gezien:
 
 Let bij vraag 1 op twee dingen: is de eis te testen (er staat een getal in, niet "bijna"), en heeft de test een invoer én een verwachte uitkomst?
 
-Huiswerk: het spel afmaken tot en met de eigen fase (havo 3, vwo 4) en de terugblik. Havo ongeveer 15 minuten, vwo ongeveer 25. Fase 5 en de uitbreidingen zijn vrijwillig. Inleveren: het programma en het werkblad. Beoordeel op plan, eisen, werking, testen, leesbaarheid en uitleg bij het aftekenen.
+Huiswerk: het spel afmaken tot en met de eigen fase (havo 3, vwo 4) en de terugblik. Havo ongeveer 15 minuten, vwo ongeveer 25. Fase 5 en de uitbreidingen zijn vrijwillig. Wie thuis geen Python heeft, schrijft de volgende fase op papier en typt en test die tijdens het zelfstandig werken van D1.10. Inleveren: het programma en het werkblad, aan het eind van D1.10. Beoordeel op plan, eisen, werking, testen, leesbaarheid en uitleg bij het aftekenen.
 
-Na de les: vraag 1 eis en test goed … %, eis zonder test … %, eis niet te testen … %. Vraag 2 goed … %. Vraag 3 fase 3 of hoger … %, fase 2 … %, fase 1 of niets … %. Wie fase 2 niet haalde, krijgt de oplossing van fase 2 mee en maakt er thuis een spoortabel bij (geheim 37, gokken 50, 25 en 37). Loop in D1.10 tijdens het zelfstandig werken eerst bij die leerlingen langs. Heeft minder dan 80% vraag 1 goed, bespreek dan de beste eis met test klassikaal.
+Na de les: vraag 1 eis en test goed … %, eis zonder test … %, eis niet te testen … %. Vraag 2 goed … %. Vraag 3 fase 3 of hoger … %, fase 2 … %, fase 1 of niets … %. Wie fase 2 niet haalde, krijgt de oplossing van fase 2 mee en maakt er thuis een spoortabel bij (geheim 37, gokken 50, 25 en 37). Daarna bouwt die leerling vanaf deze oplossing fase 3. Werkt fase 3, geef dan voor Werking 1 punt, want fase 2 is niet eigen werk. Loop in D1.10 tijdens het zelfstandig werken eerst bij die leerlingen langs. Heeft minder dan 80% vraag 1 goed, bespreek dan de beste eis met test klassikaal.
 
-**Slide 15, 1 minuut.** Vooruitblik: het programma is één lang stuk code geworden. Volgende les geef je een stuk code een naam.
+**Slide 15, terwijl je de briefjes ophaalt.** Vooruitblik: het programma is één lang stuk code geworden. Volgende les geef je een stuk code een naam.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** het doel is fase 3. De eisen staan op het werkblad, het plan maakt de leerling met gerichte vragen. Een eigen eis schrijft havo één keer, in het exit-ticket.
 - **Vwo:** het doel is fase 4. Vanaf fase 4 schrijft de leerling de eisen en de tests zelf, met een randgeval (winnen bij de zevende poging). De voorwaarde krijgt twee delen met `and`, en na de lus zoekt de leerling uit waarom de lus stopte.
-- **Sneller klaar:** fase 5 (een lus in een lus) of een uitbreiding.
+- **Sneller klaar:** fase 5 (een lus in een lus), een uitbreiding of "De verstopte fout".
 - **Meer steun nodig:** fase 1 mag worden nagebouwd met slide 8 erbij. Het schema op het werkblad is het plan voor fase 2. Wie vastloopt, speelt het programma na in een spoortabel met `gok` en `pogingen`.
 
 ## Misconcepties
@@ -233,4 +211,4 @@ Na de les: vraag 1 eis en test goed … %, eis zonder test … %, eis niet te te
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Een computer met Python per leerling (bijvoorbeeld Thonny), of per tweetal. Controleer vooraf dat leerlingen een bestand kunnen bewaren.
 - Het spel (de oplossing van fase 3) klaar in de editor op het grote scherm, voor slide 3.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Een pen om af te tekenen.
