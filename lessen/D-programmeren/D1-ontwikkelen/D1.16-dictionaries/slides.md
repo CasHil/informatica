@@ -13,6 +13,7 @@ Hoe krijgt Daan opeens het cijfer van een ander?
 
 <!--
 VOORAF. Les D1.16. Vorige les: tekst als rij tekens (D1.15). Volgende les: een lijst van dictionaries (D1.17).
+Deel het werkblad pas uit bij slide 13. Bovenaan staat al een dictionary.
 Klaarleggen: wisbordjes en stiften, werkblad D1.16 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 -->
 
@@ -259,6 +260,7 @@ Klik 0: iedereen schrijft een voorspelling op het wisbordje. De klas let op wat 
 Klik 1: "Ik zoek het laatje Finn. Het is er niet." Klik 2: "Python stopt met een KeyError. Key betekent sleutel." Ik lees de fout zoals in D1.1: de laatste regel zegt wat er mis is, en noemt de sleutel.
 De link met D1.13: een index die niet bestaat gaf een IndexError. Een sleutel die niet bestaat geeft een KeyError. Hetzelfde soort fout.
 Het verschil met de vorige slide zeg ik hardop: "Toekennen aan een sleutel die er niet is, mag: dan komt hij erbij. Opzoeken met een sleutel die er niet is, mag niet."
+Voor klik 3, wie vooruitloopt: "En cijfers["Finn"] = cijfers["Finn"] + 1? Wel of geen fout?" Een KeyError: Python zoekt eerst rechts op.
 Klik 3: "Daarom vraag ik het eerst. Het antwoord is True of False. Hier False." Klik 4: "Dus het blok onder else. Geen fout."
 Bij klik 3 en 4: het woord in. Het woord in kennen ze uit de for-regel (D1.14); hier stelt het een vraag met True of False als antwoord, net als == of <.
 Let op: in kijkt naar de sleutels, niet naar de waarden. Dat komt terug in opdracht 2d.
@@ -322,11 +324,11 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, dan 3a en 3b
-- Vwo: opdracht 3, dan 5a en 5b
+- Vwo: opdracht 3a en 3b, dan 5a en 5b
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-Klaar? Opdracht 7. Thuis havo: 3c tot en met 3e en 4. Thuis vwo: 4, 5c en 6.
+Klaar? Opdracht 7. Thuis havo: 3c tot en met 3e en 4. Thuis vwo: 3c tot en met 3e, 4, 5c en 6.
 
 <Timer :minuten="10" />
 
@@ -336,7 +338,8 @@ Opdracht 2 en 5a zijn op papier. Opdracht 3 en 5b zijn op de computer. Ik loop e
 Dit gaat vaak mis: ronde haken in plaats van rechte, de aanhalingstekens om de sleutel vergeten (dan zoekt Python een variabele: NameError), en een hoofdletter die niet klopt.
 Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Huiswerk havo, ongeveer 20 minuten: 3c tot en met 3e, en 4. Huiswerk vwo, ongeveer 25 minuten: 4, 5c en 6.
+Huiswerk havo, ongeveer 20 minuten: 3c tot en met 3e, en 4. Huiswerk vwo, ongeveer 30 minuten: 3c tot en met 3e, 4, 5c en 6.
+Wat van de route niet af is, komt bij het huiswerk.
 -->
 
 ---
@@ -378,5 +381,5 @@ layout: end
 Volgende les: een lijst van dictionaries
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.17. Bij een naam hoort nu één waarde. Maar een leerling heeft ook een klas, en een speler heeft levens en punten. Volgende les: dictionaries in een lijst.
+AFSLUITING (0:49), terwijl je de briefjes ophaalt. Vooruitblik op D1.17. Bij een naam hoort nu één waarde. Maar een leerling heeft ook een klas, en een speler heeft levens en punten. Volgende les: dictionaries in een lijst.
 -->

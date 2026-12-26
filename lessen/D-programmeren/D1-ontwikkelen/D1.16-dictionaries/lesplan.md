@@ -45,7 +45,7 @@ Vaste woorden: **dictionary**, **sleutel**, **waarde**, **paar**. Op de slides i
 
 Het langste stuk uitleg achter elkaar is 4 minuten (slide 7, 9 of 11). Na elk stuk volgt een wisbordvraag.
 
-> **Loopt de les uit?** Sla op slide 7 de tweede opzoeking (klik 3 en 4) over en doe 1b klassikaal. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt opdracht 2, vwo opdracht 3. Sla slide 11 en 12 en het exit-ticket nooit over: zonder `in` lopen de programma's van D1.17 vast.
+> **Loopt de les uit?** Sla op slide 7 de tweede opzoeking (klik 3 en 4) over en doe 1b klassikaal. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt opdracht 2, vwo opdracht 3a en 3b. Sla slide 11 en 12 en het exit-ticket nooit over: zonder `in` lopen de programma's van D1.17 vast.
 
 ## Voorkennis activeren
 
@@ -57,6 +57,8 @@ Het langste stuk uitleg achter elkaar is 4 minuten (slide 7, 9 of 11). Na elk st
 - D (foutmelding): denkt dat index 2 niet bestaat, of dat er een naam tussen de haken hoort.
 
 Vraag daarna: "Welke index heeft Yara? Hoe weet je dat?" Index 3: je moet de lijst aflopen en tellen. Dat tellen is de eerste van de twee stappen op slide 3.
+
+Daarna mondeling, uit S.1: "In de puzzel van de wolf, de geit en de kool schreef je een toestand op, zoals `BWK | G`. Wat staat daar?" De boer, de wolf en de kool links van de rivier, de geit rechts.
 
 ## Uitleg in kleine stappen
 
@@ -106,13 +108,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 4 | 12 | `if "Daan" in punten:` met een `else`: wat komt er op het scherm? | A (onbekend) | 3 | Speel het programma na met laatjes op het bord |
 | 5 | 13 | Werkblad 1c: de uitvoer | `10 11` | 2 en 3 | Doe 1c samen op het bord |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, Ja: de leerling ziet het verschil niet tussen een lijst (waarden op index) en een dictionary (paren van sleutel en waarde).
-- Moment 2, B (thee): denkt dat je de sleutel terugkrijgt. C (2.5): pakt de eerste waarde. D (fout): verwacht een getal tussen de haken.
-- Moment 3, B (twee keer levens): denkt dat toekennen altijd een paar toevoegt. C (levens is 5): telt op. D (fout): denkt dat een nieuwe sleutel niet mag.
-- Moment 4, C (KeyError): ziet niet dat de opzoeking wordt overgeslagen. B (0): denkt dat een ontbrekende sleutel 0 is. D (Daan): leest de voorwaarde als een opdracht.
-- Moment 5, KeyError: leest `voorraad["peer"] = 10` als opzoeken. `10 12`: vergeet de verandering uit 1b. Alleen `10`: denkt dat de laatste regel bij het `else`-blok hoort.
+Wat een fout antwoord betekent, staat in de notities.
 
 Bij moment 3 beschrijft de dictionary voor het eerst één ding. Zeg: "De sleutels zijn hier de eigenschappen van één speler." D1.17 (een lijst van dictionaries) begint met deze speler.
 
@@ -126,21 +122,23 @@ Bij moment 3 beschrijft de dictionary voor het eerst één ding. Zeg: "De sleute
 
 **Slide 14, 10 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders doe je 1c samen op het bord en kort je het zelfstandig werken in.
 
-De slide zegt het al: havo maakt opdracht 2, dan 3a en 3b; vwo maakt opdracht 3, dan 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
+De slide zegt het al: havo maakt opdracht 2, dan 3a en 3b; vwo maakt opdracht 3a en 3b, dan 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | De voorraad bijhouden | samen | samen |
 | 2 | vastzetting | Vijf voorspellingen, met een `KeyError` door een hoofdletter | in de les | overslaan |
 | 3a en 3b | vastzetting | De kantine: programma testen en aanpassen met `in`, een product toevoegen | in de les | in de les |
-| 3c tot 3e | verdieping | Het totaal; hoofdletters opvangen met `.lower()` | huiswerk | in de les of huiswerk |
+| 3c tot 3e | verdieping | Het totaal; hoofdletters opvangen met `.lower()` | huiswerk | huiswerk |
 | 4 | verdieping | Lijst of dictionary kiezen | huiswerk | huiswerk |
 | 5a en 5b | verdieping | Stemmen tellen met een dictionary | extra | in de les |
 | 5c | verdieping | Waarom de `if` met `in` nodig is | extra | huiswerk |
 | 6 | verdieping | Met `for` door een dictionary: gemiddelde en hoogste | overslaan | huiswerk |
 | 7 | synthese | Een overhoorprogramma | extra | extra |
 
-Huiswerk havo: opdracht 3c tot en met 3e en 4, ongeveer 20 minuten. Huiswerk vwo: opdracht 4, 5c en 6, ongeveer 25 minuten. Wie thuis geen computer heeft, schrijft de code op papier en test die de volgende les. Wie bij moment 4 of 5 fout had, maakt eerst met jou havo 2a of vwo 3a.
+Wat van de route niet af is, komt bij het huiswerk.
+
+Huiswerk havo: opdracht 3c tot en met 3e en 4, ongeveer 20 minuten. Huiswerk vwo: opdracht 3c tot en met 3e, 4, 5c en 6, ongeveer 30 minuten. Wie thuis geen computer heeft, schrijft de code op papier en test die de volgende les. Wie bij moment 4 of 5 fout had, maakt eerst met jou havo 2a of vwo 3a.
 
 Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3a) of "Hoe controleer je dat?" (3b en 5). Wat je vaak ziet:
 
@@ -185,6 +183,7 @@ Na de les: vraag 1 goed … %, twee keer Sam … %. Vraag 2: `KeyError` met `in`
 ## Materiaal
 
 - De [dia's](slides.md), en per leerling één [werkblad](werkblad.md).
+- Deel het werkblad pas uit bij slide 13. Bovenaan staat al een dictionary.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Voor de beurten: naamstokjes.
 - Per leerling een computer met Python (bijvoorbeeld Thonny) voor opdracht 3, 5b, 6 en 7. Opdracht 1, 2, 4 en 5a zijn op papier.
 - De laatste regel van een `KeyError` is in elke versie van Python 3 gelijk. Vanaf 3.11 staat er een extra regel met `~` en `^` onder het stuk code waar het misging.

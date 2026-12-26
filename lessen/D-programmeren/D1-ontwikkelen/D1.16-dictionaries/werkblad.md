@@ -132,7 +132,7 @@ print("Dat kost", prijzen[keuze], "euro")
 
 **a.** Voorspel wat het programma doet bij `tosti` en bij `pizza`. Voer het programma uit en vergelijk. Pas het daarna aan met `if keuze in prijzen:`, zodat het bij `pizza` niet stopt met een foutmelding maar `Dat hebben we niet` print.
 
-**b.** De kantine verkoopt voortaan ook soep voor 3.0 euro, en de tosti wordt 4.0 euro. Regel dat met twee nieuwe regels direct onder regel 1. Verander regel 1 zelf niet. Test met `soep` en met `tosti`.
+**b.** De kantine verkoopt voortaan ook soep voor 3.0 euro, en de tosti wordt 4.0 euro. Schrijf daarvoor twee nieuwe regels code, direct onder regel 1. Verander regel 1 zelf niet. Test met `soep` en met `tosti`.
 
 **c.** Laat het programma ook vragen hoeveel de klant er wil, en print het totaal. Drie tosti's kosten 12.0 euro.
 
