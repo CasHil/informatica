@@ -97,7 +97,7 @@ const cellen = computed(() => {
       <span v-for="k in 3" :key="`k${k}`" class="rm-as" :style="{ left: `${MX + (k - 1) * CW}px`, top: `${MY + 3 * CH + 4}px`, width: `${CW}px` }">{{ k }}</span>
       <span v-for="g in 3" :key="`g${g}`" class="rm-as rm-as-g" :style="{ left: `${MX - 34}px`, top: `${MY + (3 - g) * CH + CH / 2 - 14}px` }">{{ g }}</span>
       <span class="rm-naam" :style="{ left: `${MX}px`, top: `${MY + 3 * CH + 34}px`, width: `${3 * CW}px` }">kans →</span>
-      <span class="rm-naam rm-naam-g" :style="{ left: `${MX - 34}px`, top: `${MY - 20}px` }">gevolg</span>
+      <span class="rm-naam rm-naam-g" :style="{ left: `${MX - 34}px`, top: `${MY - 28}px` }">gevolg</span>
     </div>
     <div
       v-for="z in zorgen"

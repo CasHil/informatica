@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J1.6 Overerving en polymorfie"
+title: "J1.6 Overerving en polymorfie: klassen uitbreiden"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
 ---
 
-# Eén klasse, meer soorten
+# Overerving en polymorfie
 
-Overerving en polymorfie
+Moet je code kopiëren voor een nieuwe rekening?
 
 <!--
-Les J1.6. Vorige les: J1.5 Objectgeoriënteerd. Volgende les: J1.7 Eén probleem, drie paradigma's.
+Les J1.6. Vorige les: J1.5 Objectgeoriënteerd. Volgende les: J1.7 Eén programma in drie paradigma's.
 Klaarleggen: wisbordjes en stiften, werkblad J1.6 (één per leerling), exit-tickets, de klasse Rekening van J1.5 op papier of op het bord.
 -->
 
@@ -31,7 +31,7 @@ print(sam.opnemen(200), sam.saldo)
 <Keuze :opties="['True 130', 'False 100', 'False 130', 'False 230']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit J1.5: de klasse Rekening met storten en opnemen. Hij staat op het bord en bovenaan het werkblad.
+VOORKENNIS (0:00 tot 0:04). Ophalen uit J1.5: de klasse Rekening met storten en opnemen. Hij staat op het bord.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Goed is C: na storten is het saldo 130; opnemen(200) is meer dan 130, dus False en het saldo blijft 130. Wie A kiest, vergeet de controle. Wie B kiest, vergeet de storting. Wie D telt de 200 erbij.
 Vervolgvraag, mondeling: "Wie is self bij sam.opnemen(200)?" De kaart van sam.
@@ -40,10 +40,9 @@ Tweede vraag, mondeling, uit D1.14: "Wat print for x in [2, 5, 7]: print(x + 1)?
 
 ---
 layout: statement
-build: lines
 ---
 
-# Een betaalrekening mag 100 rood staan
+# Een betaalrekening mag tot 100 euro onder nul staan
 
 Welke regels van Rekening verander je?
 
@@ -87,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: kop en regel van Bonusrekening
-- Voorspellen: de klasse waar Python zoekt
-- Uitleggen: polymorfie, in één zin
+- Een klasse maken die van een andere erft
+- Voorspellen welke methode Python uitvoert
+- In één zin uitleggen wat polymorfie is
 
 </Stagger>
 
@@ -133,6 +132,7 @@ class Betaalrekening(Rekening):
 UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:18). Eén nieuw idee: tussen haakjes achter de naam staat de bovenklasse, en een subklasse kan alles wat de bovenklasse kan. Python zoekt een methode eerst in de klasse van het object en gaat daarna omhoog.
 Klik 1: "noor = Betaalrekening(...). Python zoekt __init__. Staat die in Betaalrekening? Nee, die klasse is leeg. Dan omhoog naar Rekening: daar staat hij. Die wordt uitgevoerd, en noor krijgt eigenaar en saldo."
 Klik 2: "noor.storten(10). Dezelfde zoekweg: eerst Betaalrekening, daar niet, dan Rekening. Het saldo wordt 30."
+Het woord pass betekent hier: deze klasse heeft zelf niets.
 Ik wijs op wat er niet staat: geen enkele methode in Betaalrekening, en toch werkt het. De haakjes zeggen: erft van Rekening.
 -->
 
@@ -187,7 +187,7 @@ class Betaalrekening(Rekening):
 <!--
 UITLEG stap 2 (0:20 tot 0:24). Eén nieuw idee: overschrijven. Staat een methode met dezelfde naam in de subklasse, dan wint die, want Python zoekt daar eerst. De methode van de bovenklasse blijft bestaan voor de andere soorten.
 Aan de code: regel 3 is het enige verschil met Rekening: het saldo mag tot 100 onder nul. Dat is de regel waar de klas in de ontdekking naar wees.
-Eerst laat ik de klas voorspellen: "Sam heeft een gewone Rekening met saldo 20, Noor een Betaalrekening met saldo 20." Klik 1: noor.opnemen(100). Python zoekt in Betaalrekening, vindt het direct. 20 min 100 is -80, niet onder -100, dus True. Klik 2: sam.opnemen(100): Sam is een gewone Rekening, de eigen opnemen van Rekening beslist: 100 is meer dan 20, False. Klik 3: noor.storten(5): Betaalrekening heeft geen storten, dus Rekening: -80 plus 5 is -75.
+Eerst laat ik de klas voorspellen: "Sam heeft een gewone Rekening met saldo 20, Noor een Betaalrekening met saldo 20." Klik 1: noor.opnemen(100). Python zoekt in Betaalrekening, vindt het direct. 20 min 100 is -80, niet onder -100, dus True. Klik 2: sam.opnemen(100): Sam is een gewone Rekening, de eigen opnemen van Rekening beslist: 100 is meer dan 20, False. De methode van Rekening is dus niet weg. Klik 3: noor.storten(5): Betaalrekening heeft geen storten, dus Rekening: -80 plus 5 is -75.
 De klas let op de klasse waar de pijl van de zoekweg eindigt. Een leerling verklaart waarom sam.opnemen niet verandert. Ik loop de code regel voor regel na en zeg de waarden hardop.
 Het woord overschrijven: de methode in de subklasse overschrijft die van de bovenklasse, alleen voor objecten van de subklasse.
 -->
@@ -237,9 +237,9 @@ const klassen4 = [
   { naam: 'Spaarrekening', van: 'Rekening', methoden: ['opnemen'] },
 ]
 const aanroepen4 = [
-  { tekst: 'r = sam    r.opnemen(120)', klasse: 'Rekening', methode: 'opnemen', uit: 'False, saldo 80' },
-  { tekst: 'r = noor    r.opnemen(120)', klasse: 'Betaalrekening', methode: 'opnemen', uit: 'True, saldo -40' },
-  { tekst: 'r = daan    r.opnemen(120)', klasse: 'Spaarrekening', methode: 'opnemen', uit: 'False, saldo 80' },
+  { tekst: 'r is sam: r.opnemen(120)', klasse: 'Rekening', methode: 'opnemen', uit: 'False, saldo 80' },
+  { tekst: 'r is noor: r.opnemen(120)', klasse: 'Betaalrekening', methode: 'opnemen', uit: 'True, saldo -40' },
+  { tekst: 'r is daan: r.opnemen(120)', klasse: 'Spaarrekening', methode: 'opnemen', uit: 'False, saldo 80' },
 ]
 </script>
 
@@ -332,11 +332,7 @@ Heeft minder dan 80% het goed, dan maken we 1d samen af op het bord en kort ik h
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Huiswerk: opdracht 4, basisroute ook 3c, verdiepingsroute ook 6. Klaar? Opdracht 7.
-
-</div>
+Thuis basisroute: 3c en 4. Verdiepingsroute: 4 en 6. Klaar? Opdracht 7.
 
 <Timer :minuten="8" />
 
@@ -352,20 +348,16 @@ Vaste vraag aan wie vastloopt: "Welke klasse zoekt Python eerst?" Over de aanpak
 
 # Laat zien wat je meeneemt
 
-```python
-class Kluisrekening(Rekening):
-    def opnemen(self, bedrag):
-        return False
-```
+Een `Kluisrekening` is een `Rekening`. Storten kan, opnemen kan nooit.
 
-1. Je maakt `k = Kluisrekening("Sam", 100)`. Wat geeft `k.storten(20)` en wat staat daarna in `k.saldo`?
-2. Wat geeft `k.opnemen(5)`, en welke methode voert Python uit?
+1. Schrijf de klasse `Kluisrekening`.
+2. `k = Kluisrekening("Sam", 100)`. Wat is `k.saldo` na `k.storten(20)` en `k.opnemen(5)`? In welke klasse staat elke methode?
 3. Wat is polymorfie, in één zin?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1. Niets (storten geeft None, er staat geen return): storten komt uit Rekening, het saldo is 120 (doel 2). 2. False; de opnemen van Kluisrekening, want Python zoekt eerst in de klasse van het object (doel 2). 3. Een lus of functie roept dezelfde methode aan op objecten van verschillende soorten, en elk object doet wat bij zijn soort hoort (doel 3).
+Antwoorden: 1. De klasse met opnemen, die alleen return False heeft (doel 1). 2. 120; storten in Rekening, opnemen in Kluisrekening (doel 2). 3. Een lus of functie roept dezelfde methode aan op objecten van verschillende soorten, en elk object doet wat bij zijn soort hoort (doel 3).
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met de zoekweg en de vraag "Welke klasse zoekt Python eerst?" Wie Rekening noemt, ziet de zoekweg nog niet; die leerlingen krijgen hun briefje terug met de vraag "Welke klasse zoekt Python eerst?"
 -->
 

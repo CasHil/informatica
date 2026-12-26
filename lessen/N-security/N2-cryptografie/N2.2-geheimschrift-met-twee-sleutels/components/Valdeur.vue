@@ -35,7 +35,7 @@ const rijen = [
       <span class="vd-getal" :class="{ 'is-uit': klik < r.vanafLang }">{{ r.lang }}</span>
     </div>
     <p class="vd-noot" :class="{ 'is-uit': klik < 5 }">
-      Een echt slot gebruikt geen boek maar een som met een geheim. Welke som, zie N2.6 (vwo).
+      Een echt slot gebruikt geen boek maar een som met een geheim. Welke som? Dat komt in een latere les (vwo).
     </p>
   </div>
 </template>

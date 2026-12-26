@@ -1,4 +1,4 @@
-# Lesplan D1.24: Practicum eigen programma, uitbreiden en opknappen
+# Lesplan D1.24: Eigen programma 3: uitbreiden en opknappen
 
 De nieuwe uitbreiding werkt, dus klaar? In het voorbeeld blijkt een test die vorige les nog slaagde ineens te mislukken. Daarom doen de leerlingen na elke verandering alle tests opnieuw. Ze breiden hun eigen programma uit, laten een ander tweetal het proberen en krijgen meldingen terug waar ze iets mee kunnen. Daarna knappen ze de code op zonder iets aan de werking te veranderen.
 
@@ -10,8 +10,8 @@ De nieuwe uitbreiding werkt, dus klaar? In het voorbeeld blijkt een test die vor
 | **Niveau** | havo en vwo, met eigen basiseisen voor het programma |
 | **Duur** | 50 minuten; les 3 van een practicum van vier lessen (D1.22 tot en met D1.25) |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.23 Practicum eigen programma: de kern bouwen en testen |
-| **Volgende les** | D1.25 Practicum eigen programma: afronden, presenteren en terugkijken |
+| **Vorige les** | D1.23 Eigen programma 2: de kern bouwen en testen |
+| **Volgende les** | D1.25 Eigen programma 4: afronden en presenteren |
 | **Voorkennis** | de eigen kern met tests (D1.23); de eigen lijst met uitbreidingen (D1.22); tests vooraf opschrijven, randgeval, zoekgebied (D1.23); de vijf vragen voor leesbare code en opknappen zonder dat de uitvoer verandert (D1.20); `.lower()` geeft een nieuwe tekst terug (D1.15, D1.16) |
 
 De opzet van het practicum (mijlpalen, tweetallen, beoordeling) staat in het [lesplan van D1.22](../D1.22-practicum-idee-en-ontwerp/lesplan.md).
@@ -37,13 +37,13 @@ Dit is een practicumles: er komt geen nieuwe Python bij. De uitleg is in twee st
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over opknappen | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 en 4 | Voert na een uitbreiding de tests opnieuw uit | Schrijft op welke tests nog moeten |
 | 0:07 | Leerdoelen en route | 5 en 6 | Noemt de doelen, wijst les 3 aan | Luistert |
-| 0:08 | Voordoen | 7 | Loopt de vier stappen van een uitbreiding langs | Zegt wat de volgende stap is |
+| 0:08 | Voordoen | 7 | Loopt de vier stappen van een uitbreiding langs | Zegt waarom elke stap nodig is |
 | 0:11 | Controle van begrip | 8 | Wisbordvraag | Schrijft een letter op |
-| 0:13 | Practicum, deel 1 | 9 | Tekent mijlpaal 3 af waar nodig, dan mijlpaal 4 | Werkblad stap 1 tot en met 4 |
+| 0:13 | Practicum, deel 1 | 9 | Stelt regelvragen; buurtweetallen tekenen mijlpaal 4 af | Werkblad stap 1 tot en met 4 |
 | 0:27 | Uitleg en controle | 10 | Legt een bruikbare melding uit, wisbordvraag | Handen van het toetsenbord |
 | 0:29 | Testronde | 11 | Bewaakt de tijd, luistert mee | Werkblad stap 5 |
 | 0:37 | Controle van begrip | 12 | Wisbordvraag over opknappen | Schrijft een letter op |
-| 0:39 | Practicum, deel 2 | 13 | Tekent mijlpaal 4 af met een regelvraag | Werkblad stap 6 en 7 |
+| 0:39 | Practicum, deel 2 | 13 | Gaat door met de regelvragen | Werkblad stap 6 en 7 |
 | 0:46 | Afsluiting | 14 en 15 | Exit-ticket, vooruitblik | Bewaart, stuurt door, vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is 3 minuten (slide 7); daarna volgt controle 2.
@@ -73,15 +73,14 @@ Brugzin: "Bij een uitbreiding wil je dat er iets bij komt en dat de rest hetzelf
 | 1 | 7 | Een uitbreiding in vier stappen: kopie, eis en test, bouwen, alle tests | Versiebeheer (P.4) |
 | 2 | 10 | Een melding heeft drie delen: wat ik deed, verwachtte, zag | Code beoordelen (D2.6) |
 
-Opknappen leg je niet opnieuw uit: dat is D1.20, en de vijf vragen staan op het werkblad. `try` en `except` heeft de klas niet gehad; wie foute invoer wil weigeren, doet dat met een `if` of een `while`.
+Opknappen leg je niet opnieuw uit: dat was de les over leesbare code (D1.20), en de vijf vragen staan op het werkblad. `try` en `except` heeft de klas niet gehad; wie foute invoer wil weigeren, doet dat met een `if` of een `while`.
 
 **Slides 3 en 4, 4 minuten.**
 
 1. "Mijn kern werkte: vier tests, alle vier goed. Mijn eerste uitbreiding: hoofdletters maken niet uit. Ik veranderde één regel in `tel_spullen`. Test 5 is nieuw, en hij is goed."
 2. "Welke tests voer ik nu nog uit? Schrijf de nummers op, of: geen." Wisbordje, alleen, één minuut.
-3. Klik 1: alle vijf opnieuw. Test 2 is fout: `Noor` geeft nu 0. "Die was goed. Ik heb hem stukgemaakt."
-4. Vraag: "Waarom gaat `noor` goed en `Noor` fout?" Een leerling legt uit. Klik 2: links staat altijd kleine letters, rechts wat de gebruiker typte. Klik 3: beide kanten in kleine letters, en alle vijf opnieuw.
-5. Een leerling zegt wat de les is. Dan slide 4: iets nieuws kan iets ouds breken.
+3. Klik 1 tot en met 3. De zinnen per klik staan in de notities. Vraag na klik 1: "Waarom gaat `noor` goed en `Noor` fout?"
+4. Een leerling zegt wat de les is. Dan slide 4: iets nieuws kan iets ouds breken.
 
 Helpende vragen: "Welke tests gebruiken de functie die ik veranderde?" (2, 3 en 5) en "Waarom dan toch ook 1 en 4?" (je weet niet altijd wat een verandering raakt, en ze kosten een halve minuut).
 
@@ -91,14 +90,9 @@ Helpende vragen: "Welke tests gebruiken de functie die ik veranderde?" (2, 3 en 
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 3 minuten: een uitbreiding in vier stappen.** Vertel hoe je de uitbreiding van slide 3 had moeten bouwen en wijs per stap de regel aan. Laat de klas bij elke stap voorspellen wat de volgende is. Haakt een tweetal af, laat dan een leerling de vier stappen voorlezen met een voorbeeld uit het eigen programma.
+**Slide 7, 3 minuten: een uitbreiding in vier stappen.** Vertel hoe je de uitbreiding van slide 3 had moeten bouwen en wijs per stap de regel aan. Alle vier de stappen staan in beeld. Vraag bij elke stap een leerling waarom die nodig is. Haakt een tweetal af, laat dan een leerling de vier stappen voorlezen met een voorbeeld uit het eigen programma.
 
-| Stap | Wat je zegt |
-| --- | --- |
-| 1 Kopie | "Mijn kern werkt. Voor ik iets verander, bewaar ik een kopie: `uitleenlijst_les2.py` blijft zoals hij is, ik werk verder in `uitleenlijst_les3.py`." |
-| 2 Eis en test | "Het programma telt ook goed als ik de naam zonder hoofdletter typ. Test: `p`, `noor`, verwacht 2. Nog geen code." |
-| 3 Bouwen | "Ik verander één regel in `tel_spullen`, dus daar zit mijn zoekgebied. `noor` wordt `noor`, `Noor` wordt ook `noor`: gelijk. Bij een grote uitbreiding maak ik eerst een functiekaart en een voorlopige versie." |
-| 4 Alle tests | "Niet alleen de nieuwe test: alle tests, van boven naar beneden. Pas als alles goed is, kruis ik de uitbreiding aan en bewaar ik." |
+De zinnen per stap staan in de notities.
 
 Slotzin: "Vier stappen, en dan opnieuw voor de volgende uitbreiding. Eén tegelijk."
 
@@ -113,22 +107,11 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2 tot en met 4 pas v
 | 3 | 10 | Welke melding helpt de makers het meest? | C (ik typte noor, verwachtte 2, kreeg 0) | 3 | Per optie: "Kunnen de makers dit nadoen?" |
 | 4 | 12 | Welke verandering is opknappen? | B (een functie een betere naam geven) | 2 | De vijf vragen hardop; per optie: "Verandert de uitvoer?" |
 
-Wat een fout antwoord betekent:
+Wat een fout antwoord betekent, staat in de notities.
 
-- Moment 1, "geen" of alleen 5: denkt dat wat getest is, goed blijft; daar draait de les om. "2, 3 en 5" is sterk geredeneerd; zeg erbij dat je dat bij een groot programma niet altijd overziet.
-- Moment 2, B (meteen typen): dan is er niets om op terug te vallen. C en D: nuttig, maar niet eerst. Opknappen en uitbreiden door elkaar maakt een fout moeilijk te vinden.
-- Moment 3, A: de makers weten niet wat er getypt is. B: aardig, maar je kunt er niets mee. D: de tester raadt naar de oorzaak.
-- Moment 4, A en D: uitbreidingen. C: een fout herstellen verandert de uitvoer, en dat hoort zo. Alleen bij opknappen blijft de uitvoer gelijk.
+**Regelvragen.** Begin bij de tweetallen die in D1.23 nog geen functie af hadden. Je doet er deze les ongeveer acht, twee minuten per tweetal; hoe je ze stelt, staat in het lesplan van D1.23. Wie mijlpaal 3 nog niet heeft, laat eerst een buurtweetal aftekenen.
 
-**Mijlpaal 3 inhalen.** Teken aan het begin van deel 1 mijlpaal 3 af bij wie hem nog niet heeft, in de volgorde van de exit-tickets van D1.23. Wie de kern nog niet af heeft, maakt die eerst af.
-
-**Mijlpaal 4: één uitbreiding werkt.** Het tweetal steekt de hand op.
-
-1. Kijk naar de eis en de test van de uitbreiding, en naar de kolom "opnieuw getest" bij de oude tests.
-2. Laat de nieuwe test uitvoeren en één oude test die jij aanwijst.
-3. Stel elke leerling een regelvraag over de nieuwe code en noteer de score (0 tot en met 3).
-
-Wat je vandaag niet haalt, teken je af in D1.25.
+**Mijlpaal 4: één uitbreiding werkt.** Een buurtweetal laat de nieuwe test en één oude test uitvoeren en tekent af. Het kijkt ook of de kolom "opnieuw getest" is ingevuld. Is mijlpaal 4 vandaag niet af, dan tekent het buurtweetal af in D1.25.
 
 **Slide 11, 8 minuten: de testronde.** Wie alleen werkt, test ook alleen.
 
@@ -167,7 +150,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 - Een `KeyError` na een nieuwe sleutel in de dictionary: "Hebben je proefgegevens die sleutel ook?"
 - Opknappen en uitbreiden door elkaar: "Wat verwacht je van de uitvoer: gelijk, of anders?"
 
-**Huiswerk:** de meldingen verwerken, opknappen met de vijf vragen (na elke verandering alle tests) en het logboek. Controleer met de basiseisen van D1.22 of alles erin zit. Havo ongeveer 20 minuten; vwo ongeveer 35 minuten, met de tweede uitbreiding.
+**Huiswerk:** de meldingen verwerken, opknappen met de vijf vragen (na elke verandering alle tests) en het logboek. Controleer met de basiseisen van D1.22 of alles erin zit. Havo ongeveer 20 minuten; vwo ongeveer 35 minuten, met de tweede uitbreiding. Wie thuis geen Python heeft, schrijft de veranderingen op papier en typt ze aan het begin van D1.25.
 
 ## Afsluiting (exit-ticket)
 
@@ -178,7 +161,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 3. Schrijf één melding op die je vandaag gaf: wat deed je, wat verwachtte je, wat gebeurde er? (doel 3)
 4. Wat moet er nog gebeuren voor je kunt inleveren?
 
-Na de les: vraag 1 met reden … %. Vraag 2 met controle … %. Vraag 3 met drie delen … %. Heeft minder dan 80% vraag 3 goed, laat dan aan het begin van D1.25 een melding met drie delen zien. Spreek wie bij vraag 4 schrijft dat de kern nog niet werkt vóór D1.25 aan: dat tweetal levert de kern in, zonder uitbreiding, en besteedt het afronden aan de tests. Een melding met drie delen telt als niveau 2 voor "samenwerken".
+Na de les: vraag 1 met reden … %. Vraag 2 met controle … %. Vraag 3 met drie delen … %. Heeft minder dan 80% vraag 3 goed, laat dan aan het begin van D1.25 een melding met drie delen zien. Spreek wie bij vraag 4 schrijft dat de kern nog niet werkt vóór D1.25 aan: dat tweetal levert de kern in, zonder uitbreiding, en besteedt het afronden aan de tests. Een melding met drie delen is niveau 2 in de kolom "Meldingen testronde". Voor samenwerken tellen ook het logboek en de planning mee.
 
 **Slide 15.** Vooruitblik: volgende les lever je in en laat je in twee minuten zien wat je programma kan.
 
@@ -186,7 +169,7 @@ Na de les: vraag 1 met reden … %. Vraag 2 met controle … %. Vraag 3 met drie
 
 - **Havo:** één uitbreiding in vier stappen, minstens twee meldingen, en opknappen met de vijf vragen. Met de uitbreiding erbij voldoet het programma aan de basiseisen van havo.
 - **Vwo:** twee uitbreidingen, de tweede thuis. Minstens één leest of schrijft een tekstbestand, en het programma heeft daarna minstens vier functies. Bij het testen ook randgevallen en minstens drie meldingen. Het werkblad laat zien hoe je een lijst van dictionaries bewaart (met `split`, D1.18 opdracht 6).
-- **Sneller klaar:** de volgende uitbreiding, één tegelijk.
+- **Sneller klaar:** de volgende uitbreiding, één tegelijk. Daarna: de extra opdracht op het werkblad.
 - **Meer steun nodig:** kies een uitbreiding die één bestaande functie verandert, zoals hoofdletters negeren. Wie de kern niet af heeft, krijgt in deel 1 jouw hulp bij de laatste functie.
 
 ## Misconcepties
@@ -206,5 +189,6 @@ Na de les: vraag 1 met reden … %. Vraag 2 met controle … %. Vraag 3 met drie
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - Een computer met Python per tweetal. De werkbladen van D1.22 en D1.23.
 - De koppeling van de tweetallen voor de testronde.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket, je lijst voor de regelvragen.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Naamstokjes en je lijst voor de regelvragen.
 - Bij fouten tijdens het uitbreiden (zoals een `KeyError`, `IndexError` of `ValueError`) wijst Python 3.11 en nieuwer met `~~~~^^^^^` aan waar het misging; oudere versies niet.

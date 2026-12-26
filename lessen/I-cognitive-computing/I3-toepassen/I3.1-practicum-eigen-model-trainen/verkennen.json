@@ -3,7 +3,7 @@
     "component": "Gewichtenkaart",
     "slug": "gewichten-leren-op-een-raster",
     "titel": "Gewichten leren op een raster",
-    "intro": "Een model moet een T van een L onderscheiden op een raster van 5 bij 5 vakjes. Het leert van zes tekeningen door bij elk vakje een gewicht bij te stellen: blauw trekt naar T, geel naar L, wit maakt niets uit. Klik op **Volgende** om te zien hoe de gewichten veranderen na steeds meer rondes.",
+    "intro": "Welke vakjes verraden of het een T of een L is? Het model leert van zes tekeningen: blauw trekt naar T, geel naar L. Klik op **Start** en volg de getallen.",
     "begrippen": [
       {
         "term": "Gewicht",

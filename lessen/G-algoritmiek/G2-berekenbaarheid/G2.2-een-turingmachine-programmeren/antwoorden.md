@@ -6,7 +6,7 @@ Alle uitkomsten en aantallen stappen zijn nagerekend met een simulator in Python
 
 **a.** Bijvoorbeeld: "In welke fase ik zat: nog naar rechts lopen, of al optellen." Een goed antwoord noemt de fase, niet de plek. De plek onthoudt de band zelf.
 
-**b.** Fase 1: naar rechts lopen tot het lege vakje. Fase 2: terug naar links en optellen met overdracht (een 1 wordt 0, een 0 wordt 1).
+**b.** Twee stukken, later fasen genoemd. Fase 1: naar rechts lopen tot het lege vakje. Fase 2: terug naar links en optellen met overdracht (een 1 wordt 0, een 0 wordt 1).
 
 Ronde 2: 111 wordt 1000. De kop schrijft de laatste 1 in het lege vakje links van het getal: het getal wordt één cijfer langer.
 
@@ -107,7 +107,7 @@ Band 101 wordt 1010 in 4 stappen.
 | 1110 | 4 | 0 | 6 |
 | 1111 | 4 | 4 | 10 |
 
-**b.** Ja: 4 + 1 + 2 = 7, 4 + 0 + 2 = 6 en 4 + 4 + 2 = 10.
+**b.** Stappen = n + k + 2. Controle: 4 + 1 + 2 = 7, 4 + 0 + 2 = 6 en 4 + 4 + 2 = 10.
 
 **c.** Bij alleen enen, k = n: n + n + 2 = 2n + 2 stappen. De kop loopt n vakjes naar rechts, één stap op het lege vakje, en dan n vakjes terug plus één schrijfstap.
 
@@ -133,6 +133,8 @@ Band 101 wordt 1010 in 4 stappen.
 | 0 | 3 | 1 | vast: q1 leest het lege vakje links van het getal, en daar is geen regel voor |
 
 **c.** Er is geen vast antwoord; het gaat om de redenering. Vastlopen is eerlijk: 0 min 1 bestaat niet bij natuurlijke getallen. Een regel `q1 _ _ → stop` zou stoppen met 1 op de band, en dat is fout. Wie ook ziet dat 1000 de uitkomst 0111 geeft (met een nul vooraan), heeft goed nagedacht.
+
+**d.** (extra) Ja. Verander `q0 _ _ ← q1` in `q0 _ _ ← q2`. Voeg `q2 0 0 ← q1` en `q2 1 1 ← q1` toe: q2 slaat het laatste cijfer over. De rest blijft. 1 wordt 11, 10 wordt 100 en 111 wordt 1001.
 
 ## Exit-ticket
 

@@ -1,4 +1,4 @@
-# Lesplan UX2.6: Effecten meten
+# Lesplan UX2.6: Meten wat je ontwerp doet
 
 Versie A levert de meeste abonnees op, dus A wint. Dan bekijk je wat gebruikers ervan vinden, en B staat voor. Wat je meet, bepaalt wie er wint. Je vwo-leerlingen kiezen bij een effect een maat die erbij past en zeggen wat die niet laat zien. Met Python onderzoeken ze of een verschil toeval kan zijn, en ze nemen een besluit dat ze in drie zinnen kunnen verdedigen.
 
@@ -10,7 +10,7 @@ Versie A levert de meeste abonnees op, dus A wint. Dan bekijk je wat gebruikers 
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | UX2.5 Eindopdracht: een toepassing met verantwoording (hv-les; deze les hangt er niet van af) |
+| **Vorige les** | UX2.5 Eindopdracht: je app en je keuzes verantwoorden (hv-les; deze les hangt er niet van af). In een gemengde klas komt UX1.6 tussen UX2.5 en deze les |
 | **Volgende les** | geen: dit is de laatste les van het thema User experience |
 | **Voorkennis** | de schudtest, de toevalskans en "aangetoond of niet aangetoond" (O2.4); `random.shuffle` verandert de lijst zelf (D1.21); de drie soorten effect denken, doen en voelen (UX1.2); het Fitrun-voorbeeld (UX1.6) |
 
@@ -35,7 +35,7 @@ Vaste woorden: **maat**, **snelle maat** (makkelijk te meten, ver van het doel),
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag uit O2.4 | Schrijft een letter op |
-| 0:03 | Ontdekken | 3 tot en met 5 | Fitrun, drie maten, laat na elke maat stemmen | Opdracht 1, stemt A of B |
+| 0:03 | Ontdekken | 3 tot en met 5 | Fitrun, drie maten, laat na elke maat stemmen | Stemt A of B, dan opdracht 1 |
 | 0:12 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:13 | Uitleg en controle 1 | 7 en 8 | Een maat bij elk effect | Kiest de maat |
 | 0:16 | Uitleg en controle 2 | 9 en 10 | De pot met cijfers | Kiest wat de computer doet |
@@ -71,8 +71,8 @@ Stel met een naamstokje een tweede vraag, uit D1.21: "Wat doet `random.shuffle(p
 **Slides 3 tot en met 5, 9 minuten.** Zeg tot slide 5 niets over hoofdmaat of tegenmaat.
 
 1. Slide 3 (2 minuten): "Fitrun heeft 200 gebruikers per versie. Schrijf één ding op dat je zou meten." Zet drie of vier antwoorden op het bord.
-2. Slide 4 (6 minuten): klik per maat en laat na elke klik stemmen: A of B? Iedereen vult opdracht 1a in. Dag 8: A 124, B 82. Cijfer na 30 dagen: A 2,9, B 3,8. Dag 60: A 54, B 62.
-3. Vraag: "Waarom wint niet steeds dezelfde versie?" (opdracht 1b). Vraagt iemand of het verschil op dag 60 groot genoeg is, zeg dan: "Dat zoeken we straks uit, met de schudtest."
+2. Slide 4 (6 minuten): klik per maat en laat na elke klik stemmen: A of B? Dag 8: A 124, B 82. Cijfer na 30 dagen: A 2,9, B 3,8. Dag 60: A 54, B 62.
+3. Vraag: "Waarom wint niet steeds dezelfde versie?" Vraagt iemand of het verschil op dag 60 groot genoeg is, zeg dan: "Dat zoeken we straks uit, met de schudtest." Deel na klik 3 het werkblad uit; iedereen vult opdracht 1 in.
 4. Slide 5 (1 minuut): "Wat je meet, bepaalt wie wint."
 
 **Verbinding:** op slide 3 en 13 hangt Fitrun uit UX1.6 samen met de schudtest uit O2.4: het eerlijke ontwerp heeft misschien minder abonnees, en de test zegt of dat verschil toeval kan zijn.
@@ -81,13 +81,7 @@ Stel met een naamstokje een tweede vraag, uit D1.21: "Wat doet `random.shuffle(p
 
 **Slides 11 en 12, 5 minuten.** De code van `schudscores.py`, één klik per stap. Loop de code regel voor regel na en zeg de waarden hardop. Herhaal steeds drie vragen: "Wat is het echte verschil? Wat doet toeval? Hoe vaak is toeval zo groot?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Bovenaan twee lijsten met cijfers: A en B, elk van tien gebruikers." |
-| 1 | "Wat is het echte verschil? De som van B min de som van A: 9. Alle cijfers gaan in één pot, de teller op nul." |
-| 2 | "Wat doet toeval? Duizend keer schudden. De lijst verandert zelf, dus er staat geen `pot =` voor." |
-| 3 | "De eerste tien zijn nep-A, de rest nep-B. Is nep-B minstens 9 hoger? Dan telt de ronde mee." |
-| 4 | "Hoe vaak is toeval zo groot? Delen door duizend: ongeveer 0,011." |
+De zinnen per klik staan in de notities.
 
 Slide 12: de uitvoer ligt meestal tussen 0,004 en 0,018. Zeg: "In ongeveer 1 van de 100 rondes geeft toeval zo'n verschil. Dat is onder 5%: aangetoond dat B hoger scoort. Uitgesloten is toeval niet, en de toevalskans zegt niet hoe groot het verschil is." Haakt een leerling af bij `sum(pot[10:]) - sum(pot[:10])`, doe dan één ronde met een pot van zes cijfers op het bord.
 
@@ -97,8 +91,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Voelen mensen zich eerlijk behandeld? Welke maat? | C (cijfer 1 tot 5 op "eerlijk behandeld") | 1 | Slide 7 opnieuw: "Welk effect meet dit?" |
-| 2 | 10 | Wat doet de computer per ronde met de pot? | A (schudden, twee groepen, sommen vergelijken) | 2 | Zet slide 9 naast slide 9 van O2.4 |
+| 1 | 8 | Snappen mensen hoe ze moeten opzeggen? Welke maat? | D (vraag "hoe zeg je op?", goed of fout) | 1 | Slide 7 opnieuw: "Welk effect meet dit?" |
+| 2 | 10 | Het echte verschil is 9. Welke ronde telt mee? | A (nep-B is 10 punten hoger) | 2 | Zet slide 9 naast slide 9 van O2.4 |
 | 3 | 14 | Hoofdmaat beter, tegenmaat slechter. Wat doe je? | B (eerst wegen) | 3 | Slide 13, klik 1 en 3, opnieuw |
 | 3b | 14 | Abonnee na dag 8: is dat de hoofdmaat van Fitrun? (ja of nee) | Nee (dat is de snelle maat) | 3 | Slide 13, klik 1 en 2: welke maat meet het echte doel? |
 | 3c | 14 | Het cijfer na 30 dagen: is dat de tegenmaat? (ja of nee) | Ja | 3 | Slide 13, klik 3: wat mag niet slechter worden? |
@@ -106,8 +100,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A, B of D: leest een gevoel uit gedrag. Vraag: "Kun je uit een klik zien hoe iemand zich voelt?"
-- Moment 2, B of D: blijft bij nullen en enen. C: kiest de uitkomst vooraf.
+- Moment 1, A of B: leest begrip uit gedrag. C: een cijfer is een mening. Vraag: "Kun je hiermee zien dat iemand het fout heeft?"
+- Moment 2, B: telt elk verschil voor B mee. C: let niet op de richting. D: zoekt rondes zonder verschil.
 - Moment 3, A of D: laat één maat alleen beslissen. C: denkt dat meer rondes de uitslag veranderen.
 - Moment 3b, ja: de leerling kiest de maat die het eerst klaar is. 3c, nee: de leerling haalt tegenmaat en snelle maat door elkaar.
 - Moment 4, "gelijk", "15% kans dat B beter is" of "bewezen". Lees twee zinnen zonder naam voor en laat de klas het verschil horen.
@@ -129,7 +123,7 @@ Reservevoorbeeld als het tegenvalt: A 3 3 3 4 3 2 3 4 3 3 (som 31), B 3 3 4 4 3 
 | 3a tot en met d | De drie maten van Fitrun testen | in de les | in de les | 5 minuten, plus 3 voor lezen en opstarten |
 | 4 | Het besluit in drie zinnen | in de les | thuis | 4 minuten |
 | 5 | Twintig maten: vals alarm | thuis | in de les | 4 minuten |
-| 6 | Maten voor een eigen app | thuis | thuis | 4 minuten |
+| 6 | Maten voor een eigen app (extra) | thuis | thuis | 6 minuten |
 
 Een uitvoer binnen 0,03 van het antwoord is goed, als de conclusie hetzelfde is. Wie bij opdracht 3c de versies niet omdraait, krijgt ongeveer 1,0; daar gaat opdracht 3d over.
 
@@ -137,9 +131,9 @@ Een uitvoer binnen 0,03 van het antwoord is goed, als de conclusie hetzelfde is.
 
 **Slide 17, 4 minuten.** Briefje met naam, inleveren bij de deur:
 
-1. Welk effect, en welke maat past bij "snappen mensen de prijs op het bestelscherm?" (doel 1; denken, een vraag naar de prijs, goed of fout)
+1. Welke maat past bij "vinden mensen de melding vervelend?" En wat zie je er niet mee? (doel 1; effect voelen; een cijfer van 1 tot 5 dat de gebruiker zelf geeft; je ziet niet wat mensen doen, bijvoorbeeld of ze de melding uitzetten)
 2. De schudtest op de cijfers van twee versies geeft 0,31. Wat concludeer je? (doel 2; niet aangetoond, niet "gelijk")
-3. De hoofdmaat is aangetoond beter, de tegenmaat aangetoond slechter. Wat besluit je? (doel 3; niet zomaar invoeren, eerst wegen)
+3. Gebruikers komen vaker terug (aangetoond). Hun cijfer voor "ik slaap goed" daalt (aangetoond). Wat besluit je? (doel 3; niet zomaar invoeren, eerst wegen)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, "gelijk" … %, vraag 3 goed … %. Zegt een kwart of meer "gelijk" bij vraag 2, bespreek dan de volgende keer de vergelijking met de rechter van O2.4 (slide 13).
@@ -170,7 +164,7 @@ Deze les is alleen voor vwo; havo verantwoordt ontwerpkeuzes met de test van UX2
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 4, na klik 3. Achteraan staan hints.
 - `schudscores.py` (bij deze les) en `schudtest.py` (van les O2.4) in de digitale leeromgeving; overtypen kost ongeveer 4 minuten. Python 3.11 of nieuwer.
 - Een computer per leerling vanaf 0:34, wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 4 en 13 zijn animaties: elke klik is één stap. Bedien ze in het venster dat de klas ziet.

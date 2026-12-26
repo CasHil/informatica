@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 280" width="656" height="224" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Netwerk van Z naar O via A tot en met E">
+<rect width="820" height="280" fill="#FBF7EC"/>
+<path fill="none" stroke="#1F1D52" stroke-width="3" d="M60 140L230 50 M60 140L230 230 M230 50L410 140 M230 230L410 140 M230 50L590 50 M230 230L590 230 M410 140L590 50 M410 140L590 230 M590 50L760 140 M590 230L760 140"/>
+<g fill="#FBF7EC" stroke="#1F1D52" stroke-width="3"><circle cx="60" cy="140" r="28"/><circle cx="230" cy="50" r="28"/><circle cx="230" cy="230" r="28"/><circle cx="410" cy="140" r="28"/><circle cx="590" cy="50" r="28"/><circle cx="590" cy="230" r="28"/><circle cx="760" cy="140" r="28"/></g>
+<g fill="#1F1D52" font-size="26" font-weight="700" text-anchor="middle"><text x="60" y="149">Z</text><text x="230" y="59">A</text><text x="230" y="239">B</text><text x="410" y="149">C</text><text x="590" y="59">D</text><text x="590" y="239">E</text><text x="760" y="149">O</text></g>
+</svg>

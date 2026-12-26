@@ -1,4 +1,4 @@
-# Lesplan O2.4: Twee versies vergelijken, wat mag je concluderen?
+# Lesplan O2.4: Twee ontwerpen vergelijken: is B echt beter?
 
 Twee knoppen die precies gelijk zijn, en toch wint de ene met 8 tegen 6. Tweetallen spelen de test na met een dobbelsteen en zien hoe vaak toeval een winnaar maakt. Wanneer mag je dan wél zeggen dat een versie beter is? Je vwo-leerlingen laten Python duizend keer schudden, lezen af wat de kans op toeval is en kiezen een conclusie die niet te veel belooft.
 
@@ -10,8 +10,8 @@ Twee knoppen die precies gelijk zijn, en toch wint de ene met 8 tegen 6. Tweetal
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O2.3 Van resultaten naar verbeterpunten |
-| **Volgende les** | O1.5 Mentale modellen (ander onderwerp; deze les wordt daar niet hervat) |
+| **Vorige les** | O3.3 Eindopdracht: een interface met onderbouwing (deze les bouwt voort op O2.3) |
+| **Volgende les** | O1.5 Mentale modellen: wat verwacht de gebruiker? (ander onderwerp; deze les wordt daar niet hervat) |
 | **Voorkennis** | een meting (een getal dat een tweede waarnemer ook vindt) en "taak gelukt" als ja of nee per tester, geteld als "x van n" (O2.2); een controle bij de volgende test, de nieuwe versie tegenover de oude (O2.3); `for` met `range()` (D1.8); lijsten en `append` (D1.13); `import random` en `random.shuffle`, dat de lijst zelf verandert en niets teruggeeft (D1.21); de variabele `vaker = vaker + 1` als teller (D1.2, D1.14) |
 
 De klas kent geen statistiek, wel percentages. "Taak gelukt" (ja of nee per tester) komt uit O2.2, de controle bij de volgende test uit O2.3. Drie dingen in de code geef je als regel, zonder uitleg: `[1] * 28` (een lijst met 28 enen), `sum(...)` (de getallen optellen) en `pot[:20]` en `pot[20:]` (de eerste 20 elementen en de rest). De leerlingen schrijven geen code; ze veranderen alleen de getallen bovenaan.
@@ -84,14 +84,7 @@ Helpende vragen: "Wat had je geroepen als je alleen deze ronde had gezien?" en "
 
 **Slide 11, 4 minuten.** Eén klik per regel. Noem de waarden hardop. Haakt iemand af, ga dan terug naar slide 9 en doe één schudronde met de klas.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "28 enen en 12 nullen. Een één is een gebruiker bij wie het lukte. `[1] * 28` is een lijst met 28 enen; dat neem je gewoon aan." |
-| 2 | "`vaker` is mijn teller: hoe vaak geeft toeval minstens zo'n groot verschil als wij vonden?" |
-| 3 | "Duizend keer: schud de pot. De lijst verandert zelf, dus geen `pot =` ervoor." |
-| 4 | "De eerste 20 zijn versie A, de rest versie B. `sum` telt de enen." |
-| 5 | "Is B min A minstens 4? Dat was ons echte verschil, 16 min 12. Dan telt deze ronde mee." |
-| 6 | "Aan het eind deel ik door 1000. Dat is het deel van de rondes waarin toeval +4 of meer gaf." |
+De zinnen per klik staan in de notities.
 
 **Slide 12, 1 minuut.** Klik 0: tien rondes. "Is dit genoeg?" Klik 1: duizend rondes, 142 van de 1000. "Dit is de toevalskans: het deel van de schudrondes waarin toeval een even groot verschil geeft." Exact is het 15,0%; zelf draaien geeft ongeveer 0,12 tot 0,18.
 
@@ -127,7 +120,9 @@ Wat een fout antwoord betekent:
 | 3 | Een vals alarm | overslaan | 3a in de les, 3b en 3c thuis |
 | 4 | Een advies in drie zinnen | huiswerk | overslaan |
 | 5 | Aangetoond, maar de moeite waard? | overslaan | huiswerk |
-| 6 | Hoe precies is de schudtest? | extra | extra |
+| 6 | Hoe precies is de schudtest? (extra) | klaar? | klaar? |
+
+Zonder computer thuis: maak 2b, 2d, 3 en 5 voor de les uit op school. Achteraan op het werkblad staan hints.
 
 Een uitvoer binnen 0,03 van het antwoord is goed, als de conclusie hetzelfde is. Alle uitkomsten van opdracht 2 liggen ver van 5% (2%, 21% en 9%). Vraag tijdens het rondlopen: "Past je conclusie bij de toevalskans?"
 
@@ -171,11 +166,12 @@ Deze les is alleen voor vwo; havo gaat verder met O3.1. Een havoleerling die de 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Print opdracht 1 los en deel die uit bij slide 5. De rest, met het kader over toeval, deel je uit bij slide 18.
 - Per tweetal een dobbelsteen, wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python 3.11 of nieuwer per leerling. Zet `schudtest.py` en `valsalarm.py` klaar in de digitale leeromgeving; de code van allebei staat op het werkblad.
 - Bedien slide 6, 9, 12 en 15 in het venster dat de klas ziet.
 - Exacte waarden ter referentie: bij 10 gebruikers per versie en kans 2/3 verschilt het aantal geslaagden in 47,6% met 2 of meer, en is B in 23,8% minstens 2 hoger (binomiaal). Toevalskansen (hypergeometrisch): slide 15: 31,4%, 15,0%, 2,4% en 0,16%; werkblad: 2a 1,95%, 2b 20,6%, 2c 8,7%, opdracht 5 2,1%; vals alarm per test 2,7%.
 - Bronnen (geraadpleegd 8 december 2026):
   - De schudtest is een permutatietoets; de toevalskans heet ook p-waarde. De grens van 0,05: R.A. Fisher (1925), *Statistical Methods for Research Workers*, en Cowles en Davis (1982), "On the Origins of the .05 Level of Statistical Significance", *American Psychologist* 37(5), 553–558, https://doi.org/10.1037/0003-066X.37.5.553.
-  - Greenland e.a. (2016), "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations", *European Journal of Epidemiology* (nakijken).
+  - Greenland e.a. (2016), "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations", *European Journal of Epidemiology* 31, 337–350, https://doi.org/10.1007/s10654-016-0149-3.
   - Tussentijds kijken bij A/B-testen vergroot de kans op een vals alarm: Johari e.a. (2017), "Peeking at A/B Tests", ACM KDD '17, https://doi.org/10.1145/3097983.3097992, en Kohavi, Tang en Xu (2020), *Trustworthy Online Controlled Experiments*, Cambridge University Press.

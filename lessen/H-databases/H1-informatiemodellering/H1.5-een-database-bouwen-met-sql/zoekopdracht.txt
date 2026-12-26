@@ -1,0 +1,7 @@
+SELECT uitleningen.uitleen_id, leden.naam, leden.klas, klassen.mentor,
+       boeken.titel, boeken.schrijver, uitleningen.datum
+FROM uitleningen
+JOIN leden ON uitleningen.lid_id = leden.lid_id
+JOIN klassen ON leden.klas = klassen.klas
+JOIN boeken ON uitleningen.boek_id = boeken.boek_id
+ORDER BY uitleningen.uitleen_id;

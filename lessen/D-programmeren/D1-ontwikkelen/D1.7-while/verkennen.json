@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "de-while-lus",
     "titel": "De while-lus",
-    "intro": "Dit programma telt af van 3. Klik op **Volgende** en let op wat er na regel 4 gebeurt: de computer springt terug naar de vraag op regel 2.",
+    "intro": "Wat doet de computer als het blok klaar is? Dit programma telt af van 3. Klik op **Start** en kijk waar de computer heen springt.",
     "begrippen": [
       {
         "term": "Lus",
@@ -22,7 +22,7 @@
     "opdrachten": [
       {
         "vraag": "Hoe vaak wordt de vraag `teller > 0` gesteld, en hoe vaak draait het blok? Tel mee tijdens het klikken.",
-        "antwoord": "De vraag wordt 4 keer gesteld, het blok draait 3 keer. De vierde keer is de vraag `False` en wordt het blok overgeslagen."
+        "antwoord": "De vraag wordt 4 keer gesteld, het blok draait 3 keer. De vierde keer is het antwoord niet waar en wordt het blok overgeslagen."
       },
       {
         "vraag": "Wat zit er in `teller` als de lus stopt? Op welk moment wordt dat gecontroleerd?",
@@ -33,14 +33,14 @@
         "antwoord": "`3`, `2`, `1` en daarna `Start!`. De regel `print(\"Start!\")` staat niet ingesprongen, dus hij draait pas als de lus klaar is."
       }
     ],
-    "kern": "`while` stelt de vraag vóór elke ronde opnieuw. Is het antwoord `True`, dan draait het blok; is het `False`, dan gaat het programma verder onder het blok."
+    "kern": "`while` stelt de vraag vóór elke ronde opnieuw. Is het antwoord waar, dan draait het blok. Is het niet waar, dan gaat het programma verder onder het blok."
   },
   {
     "component": "CodeSpoor",
     "dia": 11,
     "slug": "een-oneindige-lus",
     "titel": "Een oneindige lus",
-    "intro": "Hetzelfde programma, maar zonder de regel `teller = teller - 1`. Klik op **Volgende** en kijk wat er met het vakje `teller` gebeurt.",
+    "intro": "Stopt dit programma ooit? De regel `teller = teller - 1` is weg. Klik op **Start** en kijk naar het vakje `teller`.",
     "begrippen": [
       {
         "term": "Lus",
@@ -48,7 +48,7 @@
       },
       {
         "term": "Oneindige lus",
-        "uitleg": "Een lus die nooit stopt, omdat de vraag altijd `True` blijft."
+        "uitleg": "Een lus die nooit stopt, omdat de vraag altijd waar blijft."
       }
     ],
     "opdrachten": [
@@ -57,14 +57,14 @@
         "antwoord": "Steeds 3. Niemand verandert het vakje."
       },
       {
-        "vraag": "Daardoor is `teller > 0` elke keer `True`. Houdt dit programma ooit op?",
+        "vraag": "Daardoor is `teller > 0` elke keer waar. Houdt dit programma ooit op?",
         "antwoord": "Nee. Het is een oneindige lus: het blok blijft draaien en `3` komt steeds opnieuw op het scherm."
       },
       {
         "vraag": "Wat moet je veranderen aan het programma zodat het wél stopt?",
-        "antwoord": "Zet in het blok een regel die `teller` verandert, bijvoorbeeld `teller = teller - 1`. Dan wordt de vraag ooit `False`."
+        "antwoord": "Zet in het blok een regel die `teller` verandert, bijvoorbeeld `teller = teller - 1`. Dan is de vraag op een keer niet meer waar."
       }
     ],
-    "kern": "Een `while`-lus stopt alleen als het blok iets verandert waardoor de vraag ooit `False` wordt."
+    "kern": "Een `while`-lus stopt alleen als het blok iets verandert waardoor de vraag een keer niet meer waar is."
   }
 ]

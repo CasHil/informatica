@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "waarnemen-leren-redeneren-handelen",
     "titel": "Waarnemen, leren, redeneren, handelen",
-    "intro": "Een zelfrijdende auto komt een fietser tegen. Klik op **Volgende** en zie vak voor vak wat de auto doet: waarnemen, leren, redeneren en handelen.",
+    "intro": "Wat doet een slimme auto als hij een fietser ziet? Je ziet vier vakken. Klik op **Start** en kijk vak voor vak.",
     "begrippen": [
       {
         "term": "Sensor",
@@ -20,7 +20,7 @@
       "Waarnemen: camera en radar leveren ruwe meetwaarden. De auto weet nog niet wat hij ziet.",
       "Leren: de auto heeft vooraf uit duizenden voorbeelden geleerd hoe een fietser eruitziet. Daardoor kan hij die nu herkennen.",
       "Redeneren: een fietser kan oversteken, en dan is remmen veiliger. De auto kiest wat hij gaat doen.",
-      "Handelen: de rem gaat aan. De auto voert het besluit uit.",
+      "Handelen: de auto remt. Hij voert het besluit uit.",
       "Na het remmen is de situatie anders. De auto kijkt opnieuw of de weg vrij is en begint weer bij waarnemen."
     ],
     "opdrachten": [
@@ -44,7 +44,7 @@
     "dia": 13,
     "slug": "slimme-thermostaat",
     "titel": "Een slimme thermostaat",
-    "intro": "Een slimme thermostaat leert wanneer je thuiskomt en zet de ketel op tijd aan. Hier zie je één ronde. Klik op **Volgende** en reken in elk vak eerst zelf mee.",
+    "intro": "Wanneer moet de slimme thermostaat de ketel aanzetten? Je ziet één ronde in vier vakken. Klik op **Start** en reken eerst zelf.",
     "begrippen": [
       {
         "term": "Gemiddelde",

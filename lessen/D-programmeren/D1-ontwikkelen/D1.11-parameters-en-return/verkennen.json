@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "een-functie-als-machine",
     "titel": "Een functie als machine",
-    "intro": "Een functie lijkt op een machine met een dichte doos: er gaat een getal in en er komt een getal uit. Klik op **Volgende** om steeds een getal erin te doen. Bij het laatste getal bedenk je zelf wat eruit komt.",
+    "intro": "Wat doet deze machine met een getal? Klik op **Start** om getallen in de machine te doen. Voorspel de laatste uitkomst zelf.",
     "begrippen": [
       {
         "term": "Functie",
@@ -35,7 +35,7 @@
     "dia": 4,
     "slug": "parameter-en-return",
     "titel": "Parameter en return",
-    "intro": "Weer een machine met een dichte doos. Klik op **Volgende** om steeds een getal erin te doen. Bij de laatste klik gaat de doos open en zie je de functie.",
+    "intro": "Welke regel zit er in deze machine? Klik op **Start** en raad de regel. Aan het eind gaat de doos open.",
     "begrippen": [
       {
         "term": "Parameter",
@@ -52,7 +52,7 @@
       "Er gaat 4 in en er komt 9 uit. Zoek de regel die bij 2 → 5 en 4 → 9 past.",
       "Nu gaat 10 erin. De uitkomst is een vraagteken: bedenk zelf wat eruit komt.",
       "Er komt 21 uit: eerst verdubbelen, dan 1 erbij.",
-      "De doos gaat open. Dit is de functie: De doos gaat open. Dit is de functie: `x` is de parameter, het vakje waarin het getal terechtkomt, en `return` geeft het resultaat terug., en `return` geeft het resultaat terug."
+      "De doos gaat open. Dit is de functie: `x` is de parameter, het vakje waarin het getal terechtkomt. `return` geeft het resultaat terug."
     ],
     "opdrachten": [
       {
@@ -71,7 +71,7 @@
     "dia": 7,
     "slug": "een-waarde-meegeven",
     "titel": "Een waarde meegeven",
-    "intro": "Met een parameter geef je een functie bij elke aanroep een andere waarde mee. Links staat het programma, rechts het geheugen en de uitvoer. Klik op **Volgende** en kijk wat er bij elke aanroep met het vakje `naam` gebeurt.",
+    "intro": "Kan één functie twee verschillende namen groeten? Klik op **Start**. Kijk wat er in het vakje `naam` komt.",
     "begrippen": [
       {
         "term": "Parameter",
@@ -103,7 +103,7 @@
     "dia": 9,
     "slug": "return",
     "titel": "return",
-    "intro": "Met `return` geeft een functie een waarde terug aan de plek waar ze werd aangeroepen. Rechts staat de functie als machine. Klik op **Volgende** en volg wat er met `dubbel(4)` gebeurt.",
+    "intro": "Wat staat er op de plek van een aanroep? Klik op **Start**. Volg wat er met `dubbel(4)` gebeurt.",
     "begrippen": [
       {
         "term": "Parameter",
@@ -135,7 +135,7 @@
     "dia": 11,
     "slug": "twee-parameters",
     "titel": "Twee parameters",
-    "intro": "Een functie kan meer dan één parameter hebben. Deze functie `verschil` heeft er twee: `a` en `b`. Klik op **Volgende** en kijk welk getal in welk vakje komt.",
+    "intro": "Welk getal komt in welk vakje? Deze functie heeft `a` en `b`. Klik op **Start** en volg de twee getallen.",
     "begrippen": [
       {
         "term": "Parameter",
@@ -163,7 +163,7 @@
     "dia": 14,
     "slug": "print-of-return",
     "titel": "print of return",
-    "intro": "Deze functie `groet` heeft een `print` en geen `return`. Klik op **Volgende** en kijk wat er op het scherm komt en wat er in `resultaat` terechtkomt.",
+    "intro": "Wat komt er terug als een functie alleen print? Klik op **Start**. Kijk naar het scherm en naar `resultaat`.",
     "begrippen": [
       {
         "term": "None",

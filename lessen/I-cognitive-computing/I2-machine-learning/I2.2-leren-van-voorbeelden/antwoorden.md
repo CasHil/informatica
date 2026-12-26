@@ -1,4 +1,4 @@
-# Antwoorden I2.2: Een lijn die leert
+# Antwoorden I2.2: Machine learning: leren van voorbeelden
 
 Alle getallen zijn nagerekend met Python (zie ook de code in opdracht 6).
 

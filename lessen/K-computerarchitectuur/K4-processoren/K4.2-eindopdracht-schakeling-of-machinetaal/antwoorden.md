@@ -1,6 +1,6 @@
-# Antwoorden K4.2: Eindopdracht computerarchitectuur
+# Antwoorden K4.2: Eindopdracht: een schakeling of machinetaalprogramma maken
 
-Alle schakelingen en programma's in deze antwoorden zijn uitgevoerd: de schakelingen met een Python-controle over alle rijen, de programma's met `machine.py`, dat je bij deze les downloadt. Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school; dat heb ik niet kunnen nakijken.
+Alle schakelingen en programma's in deze antwoorden zijn uitgevoerd: de schakelingen met een Python-controle over alle rijen, de programma's met `machine.py`, dat je bij deze les downloadt. Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school.
 
 ## Inhoud
 
@@ -87,9 +87,10 @@ Tabel (16 rijen): uitgang 1 bij 0000, 0101, 1010 en 1111 (P1 P0 Q1 Q0), anders 0
 | versie | formule | poorten | diepte |
 | --- | --- | --- | --- |
 | 1 (met XOR) | NOT((P1 XOR Q1) OR (P0 XOR Q0)) | 4 | 3 |
+| 2 (met XOR) | NOT (P1 XOR Q1) AND NOT (P0 XOR Q0) | 5 | 3 |
 | 3 (zonder XOR, vwo) | ((P1 AND Q1) OR (NOT P1 AND NOT Q1)) AND ((P0 AND Q0) OR (NOT P0 AND NOT Q0)) | 11 | 4 |
 
-De XOR-versie geeft 1 als de bits gelijk zijn door de verschillen te tellen. Conclusie: een XOR-poort bespaart 7 poorten en een laag. In een chip betekent dat minder oppervlak en energie; in een horloge (energie telt) kies je de versie met XOR, tenzij de chip geen XOR-poort heeft. Havo vergelijkt versie 1 met een eigen tweede schakeling met dezelfde tabel, bijvoorbeeld de variant zonder XOR-poort (11 poorten); vwo doet dat als derde versie, naast een eigen tweede versie.
+Versie 2 klopt op alle 16 rijen, maar heeft een poort meer dan versie 1. De XOR-versie geeft 1 als de bits gelijk zijn door de verschillen te tellen. Conclusie: een XOR-poort bespaart 7 poorten en een laag. In een chip betekent dat minder oppervlak en energie; in een horloge (energie telt) kies je de versie met XOR, tenzij de chip geen XOR-poort heeft. Havo vergelijkt versie 1 met een eigen tweede schakeling met dezelfde tabel, bijvoorbeeld de variant zonder XOR-poort (11 poorten); vwo doet dat als derde versie, naast een eigen tweede versie.
 
 ### A3: optellen (vwo)
 
@@ -98,9 +99,10 @@ Uitgangen S2 S1 S0 voor P1 P0 plus Q1 Q0, bijvoorbeeld 11 + 11 = 110, 01 + 11 = 
 | versie | opbouw | poorten | diepte |
 | --- | --- | --- | --- |
 | 1 (met XOR) | S0 = P0 XOR Q0; O0 = P0 AND Q0; X1 = P1 XOR Q1; S1 = X1 XOR O0; S2 = (P1 AND Q1) OR (X1 AND O0) | 7 | 3 |
+| 2 (met XOR) | als versie 1, maar S2 = (P1 AND Q1) OR (O0 AND (P1 OR Q1)) | 8 | 3 |
 | 3 (zonder XOR, vwo) | zelfde, met XOR = (A AND NOT B) OR (NOT A AND B) | 19 | 6 |
 
-Conclusie: de versie zonder XOR is bijna drie keer zo groot (19 tegen 7) en twee keer zo diep (6 tegen 3). De kolom van P1 en Q1 is de volledige opteller van K2.2 (O0 is de overdracht-in, S1 de som, S2 de overdracht-uit), de kolom van P0 en Q0 een halve opteller. Een snelle conclusie van een goede leerling: de XOR-poort is zo nuttig dat chips hem als bouwsteen aanbieden; dat is hetzelfde type afweging als een extra instructie (K4.1).
+Versie 2 klopt op alle 16 rijen en kost een poort meer dan versie 1. Conclusie: de versie zonder XOR is bijna drie keer zo groot (19 tegen 7) en twee keer zo diep (6 tegen 3). De kolom van P1 en Q1 is de volledige opteller van K2.2 (O0 is de overdracht-in, S1 de som, S2 de overdracht-uit), de kolom van P0 en Q0 een halve opteller. Een snelle conclusie van een goede leerling: de XOR-poort is zo nuttig dat chips hem als bouwsteen aanbieden; dat is hetzelfde type afweging als een extra instructie (K4.1).
 
 ### B1: kassa met drie producten (havo)
 
@@ -181,8 +183,16 @@ Exit-ticket:
 
 1. (T2) Doel 2. Een gekozen opdracht met reden (bijvoorbeeld "A1, omdat ik van poorten hou" is zwak; "B1, omdat ik tijdelijke cellen wil oefenen" is goed). Veelgemaakt: alleen een opdracht noemen zonder reden, of een opdracht kiezen die niet bij de route past.
 2. (T2) Doel 3. Een test met uitkomst die niet uit het ontwerp komt. Veelgemaakt: een invoer zonder verwachte uitkomst, of een uitkomst die uit het programma is overgenomen.
-3. (R) Doel 2. Een datum en een aantal uren (havo ongeveer 2 uur, vwo ongeveer 3 uur). Veelgemaakt: alleen de datum, of een aantal uren dat niet bij de route past.
+3. (R) Doel 2. Een datum en een aantal uren (havo ongeveer 2 uur, vwo ruim 3 uur). Veelgemaakt: alleen de datum, of een aantal uren dat niet bij de route past.
 4. Eigen antwoord, zonder label.
+
+**Opdracht 2 (extra)**
+
+**a.** (I) Bijvoorbeeld (A AND B) OR (B AND C): de AND van A en C ontbreekt. Alleen rij 101 gaat fout.
+
+**b.** (I) Wie zeven rijen test, kan precies die ene rij overslaan. Dan lijkt de schakeling goed.
+
+**c.** (I) Elk programma met verwisselde prijzen, bijvoorbeeld 3b + 4d + 2k. Het geeft 9 bij 1, 1, 1 en 0 bij 0, 0, 0, maar 26 bij 2, 3, 4. Test dus ook met aantallen die van elkaar verschillen.
 
 ## Veelgemaakte fouten
 

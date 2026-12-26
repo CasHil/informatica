@@ -53,8 +53,8 @@ const niveaus = ['0 ontbreekt', '1 begin', '2 voldoende', '3 sterk']
 .bq-rij i { display: block; height: 22px; }
 .bq-rij u { display: block; height: 22px; background: var(--c-forest); border-radius: 4px; text-decoration: none; }
 .bq-rij b { font-size: 24px; color: var(--c-forest); text-align: right; }
-.bq-rechts { display: flex; flex-direction: column; gap: 18px; }
-.bq-niveaus, .bq-cijfer { display: flex; flex-direction: column; gap: 6px; background: #F3EDDD; border-radius: var(--r-sm); padding: 14px 16px; font-size: 20px; opacity: 0; transform: translateY(-6px); transition: opacity 0.35s, transform 0.35s; }
+.bq-rechts { display: flex; flex-direction: column; gap: 10px; }
+.bq-niveaus, .bq-cijfer { display: flex; flex-direction: column; gap: 4px; background: #F3EDDD; border-radius: var(--r-sm); padding: 10px 16px; font-size: 20px; opacity: 0; transform: translateY(-6px); transition: opacity 0.35s, transform 0.35s; }
 .bq-niveaus.is-zicht, .bq-cijfer.is-zicht { opacity: 1; transform: none; }
 .bq-niveaus b, .bq-cijfer b { font-size: 20px; color: var(--c-forest); }
 @media (prefers-reduced-motion: reduce) { .bq-niveaus, .bq-cijfer { transition: none; } }

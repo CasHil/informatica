@@ -30,43 +30,43 @@ const tekst = computed(() => [
 </script>
 
 <template>
-  <div class="vk">
-    <div class="vk-rij">
-      <div v-for="(e, i) in eigenaar" :key="i" class="vk-vak" :class="[kleur(e), { 'is-geweigerd': stap === 3 && i === 4 }]">
-        <span class="vk-naam">{{ e ?? '' }}</span>
-        <span class="vk-nr">{{ i + 1 }}</span>
+  <div class="gv">
+    <div class="gv-rij">
+      <div v-for="(e, i) in eigenaar" :key="i" class="gv-vak" :class="[kleur(e), { 'is-geweigerd': stap === 3 && i === 4 }]">
+        <span class="gv-naam">{{ e ?? '' }}</span>
+        <span class="gv-nr">{{ i + 1 }}</span>
       </div>
     </div>
-    <div class="vk-pijl" :class="{ 'is-aan': stap === 3 }">
-      <span class="vk-pijl-tekst">Spel wil schrijven in vakje 5</span>
+    <div class="gv-pijl" :class="{ 'is-aan': stap === 3 }">
+      <span class="gv-pijl-tekst">Spel wil schrijven in vakje 5</span>
     </div>
-    <p class="vk-uitleg">{{ tekst }}</p>
+    <p class="gv-uitleg">{{ tekst }}</p>
   </div>
 </template>
 
 <style>
-.vk { margin-top: 14px; max-width: 860px; }
-.vk-rij { display: grid; grid-template-columns: repeat(12, 1fr); gap: 5px; }
-.vk-vak { display: flex; flex-direction: column; align-items: center; gap: 4px; }
-.vk-naam {
+.gv { margin-top: 14px; max-width: 860px; }
+.gv-rij { display: grid; grid-template-columns: repeat(12, 1fr); gap: 5px; }
+.gv-vak { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.gv-naam {
   width: 100%; height: 64px; display: flex; align-items: center; justify-content: center;
   border-radius: var(--r-sm); font-size: 15px; font-weight: 700; background: var(--c-sage); opacity: 0.35;
   color: var(--c-ink); transition: background-color 0.3s ease, opacity 0.3s ease; overflow: hidden;
 }
-.vk-nr { font-size: 15px; color: var(--c-moss); font-variant-numeric: tabular-nums; }
-.vk-vak.is-a .vk-naam { background: var(--c-forest); color: var(--c-cream); opacity: 1; }
-.vk-vak.is-b .vk-naam { background: var(--c-moss); color: var(--c-cream); opacity: 1; }
-.vk-vak.is-c .vk-naam { background: var(--c-sunflower); color: var(--c-ink); opacity: 1; }
-.vk-vak.is-d .vk-naam { background: var(--c-ink); color: var(--c-cream); opacity: 1; }
-.vk-vak.is-geweigerd .vk-naam { box-shadow: 0 0 0 4px var(--c-sunflower); }
-.vk-pijl { height: 38px; margin-top: 8px; opacity: 0; transition: opacity 0.3s ease; }
-.vk-pijl.is-aan { opacity: 1; }
-.vk-pijl-tekst { font-size: 20px; font-weight: 700; color: var(--c-forest); }
-.slidev-layout p.vk-uitleg { font-size: var(--t-body); min-height: 2.6em; margin-top: 8px; }
+.gv-nr { font-size: 15px; color: var(--c-moss); font-variant-numeric: tabular-nums; }
+.gv-vak.is-a .gv-naam { background: var(--c-forest); color: var(--c-cream); opacity: 1; }
+.gv-vak.is-b .gv-naam { background: var(--c-moss); color: var(--c-cream); opacity: 1; }
+.gv-vak.is-c .gv-naam { background: var(--c-sunflower); color: var(--c-ink); opacity: 1; }
+.gv-vak.is-d .gv-naam { background: var(--c-ink); color: var(--c-cream); opacity: 1; }
+.gv-vak.is-geweigerd .gv-naam { box-shadow: 0 0 0 4px var(--c-sunflower); }
+.gv-pijl { height: 38px; margin-top: 8px; opacity: 0; transition: opacity 0.3s ease; }
+.gv-pijl.is-aan { opacity: 1; }
+.gv-pijl-tekst { font-size: 20px; font-weight: 700; color: var(--c-forest); }
+.slidev-layout p.gv-uitleg { font-size: var(--t-body); min-height: 2.6em; margin-top: 8px; }
 @container dia (max-width: 700px) {
-  .vk { max-width: 100%; }
-  .vk-rij { grid-template-columns: repeat(6, 1fr); gap: 8px 5px; }
-  .vk-naam, .vk-nr { font-size: 16px; }
-  .vk-pijl-tekst { font-size: 18px; }
+  .gv { max-width: 100%; }
+  .gv-rij { grid-template-columns: repeat(6, 1fr); gap: 8px 5px; }
+  .gv-naam, .gv-nr { font-size: 16px; }
+  .gv-pijl-tekst { font-size: 18px; }
 }
 </style>

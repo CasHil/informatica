@@ -71,7 +71,7 @@ De som van de rij is 10 (3 + 1 + 4 + 2 = 10).
 
 ## Opdracht 3
 
-**a.** (T1) `IndexError: list index out of range`. Het gaat mis bij `som_kapot([])`: de lijst is leeg, dus `lijst[0]` bestaat niet. Er is geen basisgeval dat de lege lijst opvangt. De lijst wordt wel steeds kleiner (`[3, 1]`, `[1]`, `[]`).
+**a.** (T1) `IndexError: list index out of range`. Het gaat mis bij `som_kapot([])`: de lijst is leeg, dus `lijst[0]` bestaat niet. Er liggen dan vier kaders op de stapel. Er is geen basisgeval dat de lege lijst opvangt. De lijst wordt wel steeds kleiner (`[4, 2, 6]`, `[2, 6]`, `[6]`, `[]`).
 
 **b.** (T1) `RecursionError: maximum recursion depth exceeded`. In de stap staat `aantal_kapot(lijst)` in plaats van `aantal_kapot(lijst[1:])`. De lijst wordt nooit kleiner, dus de lege lijst komt nooit en het basisgeval wordt nooit gebruikt. Er komen steeds meer wachtende kaders totdat Python na ongeveer duizend kaders ingrijpt.
 
@@ -140,7 +140,21 @@ def maximum(lijst):
     return max(lijst[0], maximum(lijst[1:]))
 ```
 
-`maximum([4, 9, 2])` is 9. Het basisgeval is een lijst met één getal, omdat er voor een lege lijst geen grootste getal is. Een alternatief met 0 als basisgeval klopt niet voor lijsten met negatieve getallen.
+**a.** `maximum([4, 9, 2])` is 9. Het basisgeval is een lijst met één getal, omdat er voor een lege lijst geen grootste getal is.
+
+**b.** (I) Ja, elke lijst met alleen negatieve getallen. Voor `[-3, -5]` komt er dan 0 uit, en 0 zit niet in de lijst.
+
+**c.** (I)
+
+```python
+def maximum(lijst):
+    if len(lijst) == 1:
+        return lijst[0]
+    helft = len(lijst) // 2
+    return max(maximum(lijst[:helft]), maximum(lijst[helft:]))
+```
+
+Met helften liggen er bij acht getallen hoogstens 4 kaders tegelijk op de stapel (8, 4, 2 en 1 getal). De functie van a heeft er 8. De tweede helft begint pas als de eerste klaar is.
 
 ## Exit-ticket (slide 18)
 

@@ -24,50 +24,50 @@ const pad = (y: number[]) => y.map((v, i) => `${px(i)},${py(v)}`).join(' ')
 </script>
 
 <template>
-  <div class="vk">
-    <svg :viewBox="`0 0 ${W} ${H}`" class="vk-plot" role="img" aria-label="Muntenopbrengst per manier van kiezen">
-      <line :x1="L" :y1="py(0)" :x2="W - R" :y2="py(0)" class="vk-as" />
-      <line :x1="L" :y1="py(0)" :x2="L" :y2="py(60)" class="vk-as" />
-      <text v-for="t in [0, 20, 40, 60]" :key="'y' + t" :x="L - 8" :y="py(t) + 5" class="vk-tik" text-anchor="end">{{ t }}</text>
-      <text v-for="t in [0, 5, 10]" :key="'x' + t" :x="px(t)" :y="py(0) + 24" class="vk-tik" text-anchor="middle">{{ t * 10 }}</text>
-      <text :x="W - R" :y="H - 4" class="vk-tik" text-anchor="end">trekkingen</text>
+  <div class="vb">
+    <svg :viewBox="`0 0 ${W} ${H}`" class="vb-plot" role="img" aria-label="Muntenopbrengst per manier van kiezen">
+      <line :x1="L" :y1="py(0)" :x2="W - R" :y2="py(0)" class="vb-as" />
+      <line :x1="L" :y1="py(0)" :x2="L" :y2="py(60)" class="vb-as" />
+      <text v-for="t in [0, 20, 40, 60]" :key="'y' + t" :x="L - 8" :y="py(t) + 5" class="vb-tik" text-anchor="end">{{ t }}</text>
+      <text v-for="t in [0, 5, 10]" :key="'x' + t" :x="px(t)" :y="py(0) + 24" class="vb-tik" text-anchor="middle">{{ t * 10 }}</text>
+      <text :x="W - R" :y="H - 4" class="vb-tik" text-anchor="end">trekkingen</text>
       <polyline
         v-for="(r, i) in REEKSEN"
         :key="i"
         :points="pad(r.y)"
-        class="vk-lijn"
+        class="vb-lijn"
         :class="{ 'is-zichtbaar': n > i }"
         :style="{ stroke: r.kleur }"
       />
     </svg>
-    <div class="vk-leg">
-      <div v-for="(r, i) in REEKSEN" :key="i" class="vk-regel" :class="{ 'is-zichtbaar': n > i }">
-        <span class="vk-kleur" :style="{ background: r.kleur }" />
-        <span class="vk-naam">{{ r.naam }}</span>
+    <div class="vb-leg">
+      <div v-for="(r, i) in REEKSEN" :key="i" class="vb-regel" :class="{ 'is-zichtbaar': n > i }">
+        <span class="vb-kleur" :style="{ background: r.kleur }" />
+        <span class="vb-naam">{{ r.naam }}</span>
         <b>{{ r.y[10] }} munten</b>
-        <span class="vk-gem">gemiddeld {{ r.gem }}</span>
+        <span class="vb-gem">gemiddeld {{ r.gem }}</span>
       </div>
     </div>
   </div>
 </template>
 
 <style>
-.vk { display: grid; grid-template-columns: 520px 1fr; gap: 28px; align-items: center; }
-.vk-plot { width: 520px; height: auto; }
-.vk-as { stroke: var(--c-moss); stroke-width: 2; }
-.vk-tik { fill: var(--c-moss); font-size: 14px; font-family: var(--f-sans); }
-.vk-lijn { fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transition: opacity 0.4s; }
-.vk-lijn.is-zichtbaar { opacity: 1; }
-.vk-leg { display: flex; flex-direction: column; gap: 14px; font-size: 22px; }
-.vk-regel { display: grid; grid-template-columns: 20px 1fr; gap: 2px 10px; opacity: 0; transition: opacity 0.4s; }
-.vk-regel.is-zichtbaar { opacity: 1; }
-.vk-kleur { width: 18px; height: 18px; border-radius: 50%; align-self: center; grid-row: 1 / 4; }
-.vk-naam { font-weight: 700; color: var(--c-forest); }
-.vk-regel b { grid-column: 2; font-size: 28px; font-variant-numeric: tabular-nums; }
-.vk-gem { grid-column: 2; color: var(--c-moss); font-size: 18px; margin-top: -4px; }
+.vb { display: grid; grid-template-columns: 520px 1fr; gap: 28px; align-items: center; }
+.vb-plot { width: 520px; height: auto; }
+.vb-as { stroke: var(--c-moss); stroke-width: 2; }
+.vb-tik { fill: var(--c-moss); font-size: 14px; font-family: var(--f-sans); }
+.vb-lijn { fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; opacity: 0; transition: opacity 0.4s; }
+.vb-lijn.is-zichtbaar { opacity: 1; }
+.vb-leg { display: flex; flex-direction: column; gap: 14px; font-size: 22px; }
+.vb-regel { display: grid; grid-template-columns: 20px 1fr; gap: 2px 10px; opacity: 0; transition: opacity 0.4s; }
+.vb-regel.is-zichtbaar { opacity: 1; }
+.vb-kleur { width: 18px; height: 18px; border-radius: 50%; align-self: center; grid-row: 1 / 4; }
+.vb-naam { font-weight: 700; color: var(--c-forest); }
+.vb-regel b { grid-column: 2; font-size: 28px; font-variant-numeric: tabular-nums; }
+.vb-gem { grid-column: 2; color: var(--c-moss); font-size: 18px; margin-top: -4px; }
 @container dia (max-width: 700px) {
-  .vk { grid-template-columns: 1fr; gap: 12px; }
-  .vk-plot { width: 100%; }
-  .vk-tik { font-size: 19px; }
+  .vb { grid-template-columns: 1fr; gap: 12px; }
+  .vb-plot { width: 100%; }
+  .vb-tik { font-size: 19px; }
 }
 </style>

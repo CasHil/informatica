@@ -13,7 +13,7 @@
         "uitleg": "Bij elke stap wordt het aantal met hetzelfde getal vermenigvuldigd. Bij teams is dat getal 2: 2ⁿ."
       }
     ],
-    "intro": "Links schudt iedereen in een groep van **n** spelers elkaar één keer de hand: elke lijn is een handdruk. Rechts staat elk vierkantje voor een team van 0 tot en met n spelers. Klik op **Volgende** om een speler erbij te zetten, en kijk welk getal het hardst groeit.",
+    "intro": "Wat groeit harder: handdrukken of teams? Links is elke lijn een handdruk, rechts elk vierkantje een team. Klik op **Start**, daarna op **Volgende**, voor een speler erbij.",
     "stappen": 5,
     "onderschriften": [
       "Twee spelers (n = 2). Ze schudden één keer de hand. Er zijn vier teams: niemand, alleen de een, alleen de ander, of allebei.",
@@ -65,7 +65,7 @@
         "uitleg": "Het aantal stappen is een vast getal tot de macht n, zoals 2ⁿ. Dan verdubbelt het werk al bij één n erbij."
       }
     ],
-    "intro": "Vier algoritmen: A doet 5·n stappen, B n², C n³ en D 2ⁿ. Je doet twee proefjes: n wordt twee keer zo groot, en n wordt één groter. Klik op **Volgende** en kijk met welke factor het werk groeit.",
+    "intro": "Wat doet een grotere n met het werk? A doet 5·n stappen, B n², C n³ en D 2ⁿ. Klik op **Start** en kijk met welke factor het werk groeit.",
     "stappen": 3,
     "onderschriften": [
       "Bij n = 10 doen de vier algoritmen bijna evenveel werk: A 50 stappen, B 100, C 1000 en D 1024.",
@@ -107,7 +107,7 @@
         "uitleg": "Een algoritme is haalbaar als het binnen een dag klaar is. Duurt het langer, dan is het in de praktijk onhaalbaar."
       }
     ],
-    "intro": "Een computer doet 1 miljard stappen per seconde. De balken laten zien hoe lang drie algoritmen erover doen: met n² stappen, n³ stappen en 2ⁿ stappen. De gele lijn is één dag; klik op **Volgende** voor een grotere n.",
+    "intro": "Tot welke n is de computer binnen een dag klaar? Elke balk is de tijd voor n², n³ of 2ⁿ stappen. De gele lijn is één dag; klik op **Start**.",
     "stappen": 7,
     "onderschriften": [
       "n = 10. Alle drie de balken zijn heel kort: n² duurt 100 nanoseconden, n³ en 2ⁿ ongeveer 1 microseconde. De computer is bijna meteen klaar.",

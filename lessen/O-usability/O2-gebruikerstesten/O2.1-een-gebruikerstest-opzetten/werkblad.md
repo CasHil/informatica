@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je maakt een plan om mensen een app te laten uitproberen, zonder iets te verklappen.
+
 > **Fietsklik.** Met de app Fietsklik huur je een deelfiets bij een station. Het scherm "Fiets huren" is nieuw. De app is voor mensen die voor het eerst in een stad zijn, zoals bezoekers en toeristen, en die de app nog nooit gebruikten. Een testplan heeft vijf vakken: **vraag, testers, taak, draaiboek** (wat je tegen elke tester zegt) en **proefronde** (een test vooraf met één persoon).
 
 ## Opdracht 1: schrijf de taak
@@ -12,7 +14,7 @@ Je wilt morgenochtend om acht uur een fiets bij het station. Schrijf een taak vo
 
 ...............................................................................................
 
-Controleer: staat er een doel en een situatie in? En geen woord van het scherm, zoals huur, reserveer, menu of scan?
+Controleer: staat er een doel en een situatie in? En geen woord van een knop of menu, zoals huur, reserveer of scan? Het woord fiets mag wel.
 
 ## Opdracht 2: het testplan van Fietsklik
 
@@ -22,11 +24,15 @@ Havo mag deze zin invullen: Kunnen ............................................ 
 
 ...............................................................................................
 
-**b.** Wie test je, hoeveel testers zijn het, en waar vind je ze?
+**b.** Schrijf op wie je test.
 
-...............................................................................................
+Wie: ...............................................................
 
-**c.** Je vindt die testers niet. Wat doe je dan, en wat zet je in je verslag?
+Hoeveel: ..........................................................
+
+Waar vind je ze: ...................................................
+
+**c.** Je vindt die testers niet. Met wie test je dan wel, en wat schrijf je daarover in je verslag?
 
 ...............................................................................................
 
@@ -73,14 +79,14 @@ while 1 - (1 - p) ** n < 0.8:
 print(p, n)
 ```
 
-Voorspel eerst wat dit programma print, en draai het om te controleren. Pas het daarna aan met een `for`-lus zodat het hetzelfde print voor `p = 0.5`, `0.31`, `0.1` en `0.05`.
+Voorspel eerst wat dit programma print: ............ Draai het daarna om te controleren. Pas het daarna aan met een `for`-lus zodat het hetzelfde print voor `p = 0.5`, `0.31`, `0.1` en `0.05`.
 
 ## Opdracht 4: een proefronde thuis
 
-Doe de proefronde met iemand thuis, op papier:
+Doe de proefronde met iemand thuis, zonder app, op papier:
 
 1. Lees je vier zinnen uit het draaiboek voor.
-2. Geef je taak van opdracht 1 en vraag: "Wat zou je gaan doen?"
+2. Geef je taak van opdracht 2d en vraag: "Wat zou je gaan doen?"
 3. Schrijf op wat je ziet en hoort: waarnemingen, geen oordelen.
 
 Wat verander je daarna aan je testplan? Noem twee dingen.
@@ -88,3 +94,25 @@ Wat verander je daarna aan je testplan? Noem twee dingen.
 ...............................................................................................
 
 ...............................................................................................
+
+## Opdracht 5: kan een taak toch mislukken? (extra)
+
+**a.** Bestaat er een taak met een doel en zonder schermwoorden die je test toch verpest? Schrijf er een.
+
+...............................................................................................
+
+**b.** Wat gaat er mis, en hoe had de proefronde dat kunnen laten zien?
+
+...............................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Begin met "Je ..." en vertel wat de tester wil en waarom juist dan.
+- **Opdracht 2, hint 1.** Kijk in het kader voor wie de app bedoeld is. Dat heb je nodig bij a en b.
+- **Opdracht 2, hint 2.** Bij e: wat wil jij zelf horen voordat iemand meekijkt terwijl je iets probeert?
+- **Opdracht 3, hint 1.** Vul bij a voor p het getal uit de rij in en reken eerst 1 − p uit.
+- **Opdracht 3, hint 2.** Bij c: volg de lus met n = 1, 2, 3 en schrijf steeds de kans op.
+- **Opdracht 4, hint 1.** Schrijf tijdens de proef alleen op wat de ander doet en letterlijk zegt.
+- **Opdracht 5, hint 1.** Lees je taak eens als iemand die je bedoeling niet kent. Wat zou die allemaal kunnen doen?

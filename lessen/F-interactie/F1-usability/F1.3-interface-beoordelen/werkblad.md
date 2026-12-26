@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je zoekt problemen in een app, bepaalt hoe erg ze zijn en bedenkt een betere versie.
+
 Je beoordeelt **Pauzehap**, de bestel-app van een schoolkantine. De taak: bestel een tosti en haal hem om 10:25 op. Onder elk scherm staat wat er gebeurt als je tikt. De vuistregelkaart staat achterop.
 
 ![Pauzehap: vier schermen van een bestel-app](pauzehap.svg)
@@ -26,7 +28,7 @@ Aantal problemen dat ik vond: ........     Aantal van de klas: ........
 > | 1 | cosmetisch | Je ziet het, maar het hindert niet. |
 > | 2 | klein | Het hindert, maar de taak lukt. |
 > | 3 | groot | De taak mislukt of kost veel moeite. |
-> | 4 | ramp | Schade aan geld of gegevens. |
+> | 4 | ramp | Geld of gegevens kwijt, niet te herstellen. |
 
 ## Opdracht 2: beoordeel de problemen
 
@@ -46,9 +48,9 @@ Aantal problemen dat ik vond: ........     Aantal van de klas: ........
 | 4 | | | | |
 | 5 | | | | |
 
-## Opdracht 3: verbeter het ergste probleem
+## Opdracht 3: bedenk zelf een verbetering
 
-**a.** Welk probleem uit opdracht 2 is het ergst? Nummer: ........
+**a.** Kies uit opdracht 2 het ergste probleem dat we nog niet samen hebben verbeterd. Het scherm Betalen en de knop Mand legen tellen dus niet mee. Heb je geen ander probleem? Kies er dan een van het bord. Nummer: ........
 
 **b.** Teken het scherm na je verbetering. Zet een label bij elk onderdeel dat verandert.
 
@@ -106,7 +108,28 @@ De school heeft tijd voor drie verbeteringen aan Pauzehap. Dit zijn de acht prob
 
 ## Opdracht 6: wat doet Pauzehap goed? (extra)
 
-Noem twee dingen die Pauzehap goed doet. Bij welke regels horen ze?
+**a.** Noem twee dingen die Pauzehap goed doet. Bij welke regels horen ze?
+
+**b.** Bestaat er een verbetering die één probleem oplost en een nieuw probleem maakt? Geef er een bij Pauzehap.
+
+**c.** Zou je die verbetering toch doorvoeren? Leg uit met de drie vragen van de ernst.
+
+.......................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk per scherm onder de tekening: wat gebeurt er als je tikt?
+- **Opdracht 1, hint 2.** Doe alsof je haast hebt. Waar kan het dan misgaan?
+- **Opdracht 2, hint 1.** Begin met "Ik tikte op". Schrijf daarna wat je verwachtte.
+- **Opdracht 2, hint 2.** Voor de ernst: stel eerst de vraag wat je kwijt bent als het misgaat.
+- **Opdracht 3, hint 1.** Schrijf eerst op wat er precies misgaat. Wat moet er gebeuren zodat dat niet meer kan?
+- **Opdracht 4, hint 1.** Lees per rij het vak onder 3. Staat dat er al in jouw werk?
+- **Opdracht 5, hint 1.** Kijk eerst welke problemen geld of je bestelling kosten.
+- **Opdracht 5, hint 2.** Tel per scherm hoeveel problemen erop staan.
+- **Opdracht 5, hint 3.** Bij d: schrijf achter elk probleem het nummer van de regel. Welke twee nummers houd je over?
+- **Opdracht 6, hint 1.** Loop de vier schermen langs. Wat gaat meteen goed, zonder nadenken?
 
 <div style="page-break-before: always"></div>
 

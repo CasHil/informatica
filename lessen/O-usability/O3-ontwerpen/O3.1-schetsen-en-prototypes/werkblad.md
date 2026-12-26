@@ -1,6 +1,8 @@
-# Werkblad O3.1: Schetsen en prototypes
+# Werkblad O3.1: Schetsen en prototypes maken
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je probeert een ontwerp voor een app uit, voordat iemand het bouwt.
 
 Je tekent met potlood of stift in de kaders, of op losse velletjes papier.
 
@@ -34,7 +36,9 @@ In de app Leenbox van de mediatheek verleng je een lening met een knop met een k
 | | |
 | | |
 
-**c.** Teken op een tweede vel het scherm dat verschijnt na zijn tik. Je buur doet de taak opnieuw. Schrijf weer op wat hij zegt of doet.
+Aantal problemen: ........
+
+**c.** Kies samen één van de twee schetsen. Wie die maakte, tekent op een tweede vel het scherm erna. De ander doet de taak opnieuw. Schrijf op wat die zegt of doet.
 
 | Wat zei of deed hij? | Wat verwachtte hij? |
 | --- | --- |
@@ -42,15 +46,17 @@ In de app Leenbox van de mediatheek verleng je een lening met een knop met een k
 | | |
 | | |
 
-**d.** Welk probleem zag je bij c, dat je bij b nog niet zag?
+Aantal problemen: ........
+
+**d.** Schrijf op welk probleem je bij c zag, en bij b nog niet.
 
 ...............................................................................................
 
 ## Opdracht 2: teken het prototype van Reserveren
 
-Taak: een oplader voor morgen reserveren. Scherm 1 tot en met 3 teken je samen met je docent, scherm 4 alleen.
+Taak: een oplader voor morgen reserveren. Scherm 1 tot en met 3 teken je samen met je docent, de rest alleen.
 
-**a.** Teken de vier schermen. Zet een dikke rand om de knop waarop de tester tikt, en schrijf eronder naar welk scherm die tik gaat.
+**a.** Teken elk scherm dat je prototype nodig heeft. Je hoeft niet alle kaders te gebruiken. Zet een dikke rand om de knop waarop de tester tikt, en schrijf eronder naar welk scherm die tik gaat.
 
 Scherm 1
 
@@ -132,7 +138,27 @@ Scherm 4
 
 Tik op ........................ en ga naar scherm ........
 
-**b.** Hoeveel schermen heeft dit prototype minstens nodig? ........
+Scherm 5
+
+```
++--------------------------+
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
++--------------------------+
+```
+
+Tik op ........................ en ga naar scherm ........
+
+**b.** Schrijf op hoeveel schermen dit prototype minstens nodig heeft. ........
 
 ## Opdracht 3: maak een prototype voor afzeggen
 
@@ -140,7 +166,7 @@ In Leenbox zeg je een reservering af zonder dat de app iets vraagt. Tik je per o
 
 **a.** Teken minstens vier schermen op losse velletjes. Nummer ze.
 
-**b.** Vul de tabel van je prototype in. Zo zou een rij voor opdracht 1 eruitzien: Mijn leningen | Verleng | Verleng | scherm 2.
+**b.** (thuis) Vul de tabel van je prototype in. Zo zou een rij voor opdracht 1 eruitzien: 1 | Mijn leningen | Verleng | Verleng | 2.
 
 | Scherm | Titel | Knoppen | Tik op | Gaat naar scherm |
 | --- | --- | --- | --- | --- |
@@ -150,7 +176,7 @@ In Leenbox zeg je een reservering af zonder dat de app iets vraagt. Tik je per o
 | 4 | | | | |
 | 5 | | | | |
 
-**c.** Welke toestanden heb je getekend? Kies uit normaal, bezig, gelukt en mislukt.
+**c.** Schrijf op welke toestanden je hebt getekend. Kies uit normaal, bezig, gelukt en mislukt.
 
 ...............................................................................................
 
@@ -173,7 +199,7 @@ Kies twee ontwerpkeuzes uit je prototype van opdracht 3. Schrijf bij elke keuze 
 | Werkgeheugen | Je onthoudt ongeveer vier dingen tegelijk | Laat de gebruiker niet meer dan vier dingen onthouden |
 | Herkennen | Herkennen is makkelijker dan herinneren | Laat zien wat kan, zodat de gebruiker niets hoeft te onthouden |
 | Aandacht | Je let op één ding tegelijk; iets opvallends trekt je weg van je taak | Geen meldingen of beweging die niet bij de taak horen |
-| Fitts | Een doel raak je sneller als het dichtbij en breed is. Een doel aan de rand telt als heel breed | Maak vaak gebruikte knoppen groot en dichtbij, of zet ze aan de rand |
+| Fitts | Een doel raak je sneller als het dichtbij en breed is | Maak vaak gebruikte knoppen groot en zet ze dichtbij, op een telefoon bij de duim |
 | Hick | Elke verdubbeling van het aantal keuzes kost een vast stukje tijd extra | Minder keuzes per scherm |
 | Kleur en contrast | Sommige mensen zien het verschil tussen rood en groen niet. Gewone tekst heeft een contrast van minstens 4,5 : 1 nodig | Gebruik naast kleur ook tekst of vorm, en donkere tekst op een lichte achtergrond |
 
@@ -208,3 +234,29 @@ Een zoekveld in Leenbox kan in meer toestanden staan dan alleen leeg en gevuld.
 | 5. | |
 
 **b.** Teken twee van die toestanden.
+
+## Opdracht 7: een knop die niet kan mislukken (extra)
+
+**a.** Zoek in een app die je kent een knop waarvoor je nooit een scherm Mislukt nodig hebt. Schrijf op waarom.
+
+...............................................................................................
+
+**b.** Stel dat de telefoon kapot kan gaan of het bereik wegvalt. Schrijf op of je antwoord bij a nog klopt.
+
+...............................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Teken wat iemand ziet voordat hij iets tikt. Waar staat zijn lening?
+- **Opdracht 2, hint 1.** Loop de taak van begin tot eind na. Wat ziet de tester na elke tik?
+- **Opdracht 2, hint 2.** Denk aan de vier toestanden. Welke heb je nog niet bekeken?
+- **Opdracht 3, hint 1.** Begin met het scherm waarop je je reserveringen ziet.
+- **Opdracht 3, hint 2.** Stel dat je per ongeluk tikt. Welk scherm houdt je dan tegen, en welk scherm helpt je terug?
+- **Opdracht 3, hint 3.** Teken bij elke knop op elk scherm een pijl. Mist er ergens een scherm?
+- **Opdracht 4, hint 1.** Kies een knop uit je prototype. Waarom is hij zo groot, en waarom staat hij daar?
+- **Opdracht 5, hint 1.** Vraag bij elke regel: wat moet de tester kunnen doen om dit te weten te komen?
+- **Opdracht 6, hint 1.** Typ zelf iets in een zoekveld. Kijk wat er verandert, van leeg tot klaar.
+- **Opdracht 7, hint 1.** Vraag je per knop af: wie of wat zou nee kunnen zeggen?
+

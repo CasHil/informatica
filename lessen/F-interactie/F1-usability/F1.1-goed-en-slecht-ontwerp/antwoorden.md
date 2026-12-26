@@ -59,6 +59,14 @@ Er zijn meer goede antwoorden. Voorbeelden:
 
 Eigen antwoorden. Let op bij b: de klacht heeft alle drie de delen, en gaat over het ontwerp, niet over de gebruiker. Bij c past de vraag bij de klacht uit b. Bij d lost de verbetering de klacht op.
 
+## Opdracht 6 (extra)
+
+**a.** (T2) Meestal "Wat kan ik hier doen?": je ziet niet meteen hoe de dop opengaat. Een andere vraag met uitleg is ook goed.
+
+**b.** (I) Een goed antwoord zegt dat het goed is voor de veiligheid van kleine kinderen, en lastig voor mensen met stijve handen. Of een ontwerp goed is, hangt af van wie het gebruikt en wat mis mag gaan.
+
+**c.** (I) Eigen antwoord, bijvoorbeeld een nooduitgang met een extra klep, met uitleg op de klep zelf.
+
 ## Exit-ticket
 
 1. (doel 1, T1) Voorbeeld: "Ik trok aan het handvat, ik verwachtte dat de deur zou opengaan, er gebeurde niets. Het moest duwen." Alle drie delen moeten erin zitten.

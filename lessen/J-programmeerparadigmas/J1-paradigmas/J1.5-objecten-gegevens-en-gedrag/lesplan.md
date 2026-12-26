@@ -1,4 +1,4 @@
-# Lesplan J1.5: Objectgeoriënteerd: gegevens en gedrag samen
+# Lesplan J1.5: Objectgeoriënteerd programmeren: gegevens en gedrag samen
 
 Noor heeft 20 euro, en jij schrijft zomaar -30 op haar kaart. Kan dat bij een echte bank? In de tweede ronde beslist elke kaart zelf: genoeg saldo, anders gaat het niet door. Zo ontdekken de leerlingen wat een object is, een ding met gegevens en gedrag bij elkaar. Ze schrijven zelf een methode die eerst nadenkt en dan pas het saldo verandert.
 
@@ -11,7 +11,7 @@ Noor heeft 20 euro, en jij schrijft zomaar -30 op haar kaart. Kan dat bij een ec
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | J1.4 Recursie in plaats van lussen |
-| **Volgende les** | J1.6 Overerving en polymorfie |
+| **Volgende les** | J1.6 Overerving en polymorfie: klassen uitbreiden |
 | **Voorkennis** | een methode aanroepen met een punt (`scores.append(12)`, `naam.upper()`; D1.13, D1.15); functies met parameters en `return` (D1.10, D1.11); `if` (D1.5); het kader met tijdelijke vakjes dat bij een aanroep ontstaat en verdwijnt (D1.12); een dictionary per ding met sleutels als eigenschappen (D1.16, D1.17); het woord paradigma, de naam objectgeoriënteerd en toestand (J1.1); zuivere functie en bijwerking (J1.2) |
 
 **Aansluiting op de buurlessen.** Gebruik paradigma, de vier namen en toestand uit J1.1, en zuivere functie en bijwerking uit J1.2. Havo heeft D1.26 en D1.27 (klassen en objecten) niet gehad, dus je begint bij nul; voor vwo is het een snelle herhaling met een nieuw perspectief: het object beheert zijn eigen gegevens. Het woord methode kennen ze uit D1.13 en D1.15 (`append`, `upper`). J1.6 en J1.7 gebruiken de klasse `Rekening` en de woorden uit deze les.
@@ -49,7 +49,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 7 of 9: 5 minuten
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Ophaalvraag uit D1.13 en D1.15: wat is `scores` in `scores.append(12)`? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 4 minuten.** Ophaalvraag uit D1.13 (lijsten) en D1.15 (tekst): wat is `scores` in `scores.append(12)`? Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: B (het ding waar de methode mee werkt).
 - A: ziet niet welk deel de methode is.
@@ -79,7 +79,7 @@ Streep -30 door en zet het saldo van Noor weer op 20. Ronde 2: je mag alleen iet
 
 **Slide 11, 3 minuten.** Laat eerst voorspellen wat regel 13 en 14 printen. "`noor.opnemen(50)`: self is de kaart van Noor. Is 50 groter dan 20? Ja, dus `return False`, en er verandert niets." "`noor.opnemen(15)`: 15 is niet groter dan 20, dus het saldo wordt 5 en het object zegt True." Het programma buiten de klasse weet niet hoe `opnemen` beslist; het vraagt het alleen.
 
-**Slide 13, 2 minuten.** Links een dictionary, rechts een object. Klik 1: gegevens en methode zitten samen in één klasse. Klik 2: je vraagt het object iets, en het object beheert zijn eigen gegevens. Vraag dan: "Waar zie je beide kenmerken in de klasse `Boek` van opdracht 1?" Goed: `titel` en `uitgeleend` zijn de gegevens, `uitlenen` is het gedrag, en ze zitten in één klasse.
+**Slide 13, 2 minuten.** Links een dictionary, rechts een object. Klik 1: gegevens en methode zitten samen in één klasse. Klik 2: je vraagt het object iets, en het object beheert zijn eigen gegevens.
 
 Zeg er eerlijk bij dat Python dit niet afdwingt: `noor.saldo = -30` kun je gewoon typen; het is een afspraak. Koppel het aan J1.2: `opnemen` verandert de kaart, dus het heeft een bijwerking.
 
@@ -87,28 +87,11 @@ Zeg er eerlijk bij dat Python dit niet afdwingt: `noor.saldo = -30` kun je gewoo
 
 **Slide 7, 5 minuten.** De klasse `Rekening` met `__init__` en twee objecten. Vraag steeds: "Aan welke kaart hangt `self`?" Laat de klas voor klik 7 de tweede kaart voorspellen.
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "class: Python onthoudt de mal Rekening. Er is nog geen enkele rekening. Een mal is geen kaart." |
-| 2 | 6 | "Rekening met haakjes: Python maakt eerst een nieuwe, lege kaart." |
-| 3 | 2 | "Python roept zelf `__init__` aan. `self` hangt aan de nieuwe kaart. Ik geef twee waarden en er zijn drie parameters: `self` vult Python zelf in." |
-| 4 | 3 | "`self.eigenaar`: op de kaart van self komt het attribuut eigenaar." |
-| 5 | 4 | "Hetzelfde voor saldo. De kaart heeft nu twee attributen." |
-| 6 | 6 | "`__init__` is klaar. `self` en de parameters verdwijnen; de kaart blijft en krijgt het naamkaartje sam." |
-| 7 | 7 | "Dezelfde mal, een tweede kaart: eigen eigenaar, eigen saldo." |
-| 8 | 8 | "Een attribuut lees je met object, punt, naam. Net als `scores.append`, maar zonder haakjes: het is een gegeven, geen actie." |
+De zinnen per klik staan in de notities.
 
 **Slide 9, 5 minuten.** Dezelfde klasse met de methode `storten`. Vraag steeds: "Wie staat er voor de punt?"
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "De mal van net, met een functie erbij: `storten`. Een functie in een klasse heet een methode." |
-| 2 | 9 | "Een nieuwe kaart, `__init__` vult hem, naamkaartje sam." |
-| 3 | 10 | "En een tweede kaart: noor." |
-| 4 | 6 | "`sam.storten(30)`. Wie staat er voor de punt? Sam. Aan die kaart hangt het kaartje self, en `bedrag` krijgt 30." |
-| 5 | 7 | "`self.saldo` is het saldo op de kaart van self: 100 plus 30 is 130. De kaart van Noor blijft zoals hij was." |
-| 6 | 11 | "De methode is klaar. Het kaartje self verdwijnt; de kaart houdt de nieuwe waarde." |
-| 7 | 12 | "Eén mal, twee kaarten, elk met eigen waarden: 130 en 20." |
+De zinnen per klik staan in de notities.
 
 Weet de klas niet meer aan welke kaart `self` hangt, zet de klik dan terug en laat een leerling het kaartje aanwijzen. Vraag na klik 7: "Aan welke kaart hangt self bij `noor.storten(5)`?"
 
@@ -120,12 +103,13 @@ Weet de klas niet meer aan welke kaart `self` hangt, zet de klik dan terug en la
 - Ik doe 1c: "De titel komt van buiten, dus `self.titel = titel`. Een nieuw boek is niet uitgeleend: `self.uitgeleend = False`."
 - Wij doen 1d in tweetallen: is het boek al uitgeleend, `return False`; anders `self.uitgeleend = True` en `return True`. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 - Jij doet 1e: voorspel op het wisbordje wat `print(b.uitlenen(), b.uitlenen())` geeft.
+- Vraag na 1e: "Waar zie je beide kenmerken in de klasse `Boek`?" Goed: `titel` en `uitgeleend` zijn de gegevens, `uitlenen` is het gedrag, en ze zitten in één klasse.
 
 Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamstokje.
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Welke regel maakt een rekening voor Yara met saldo 50? | A (`yara = Rekening("Yara", 50)`) | 1 | Slide 7, klik 2 tot en met 6 nog eens; laat iedereen de regel voor Daan met saldo 0 schrijven |
+| 1 | 8 | Wat komt achter `yara =` voor saldo 50? | A (`Rekening("Yara", 50)`) | 1 | Slide 7, klik 2 tot en met 6 nog eens; laat iedereen de regel voor Daan met saldo 0 schrijven |
 | 1b | 8 | Is `sam` de klasse? (ja of nee) | Nee, `sam` is een object; de klasse is `Rekening` | 1 | Slide 7, klik 1 en 2: de mal en de kaart apart |
 | 2 | 10 | Python voert `noor.storten(10)` uit. Wat is `self`? | C (het object van noor) | 1 | Slide 9, klik 4 en 5; laat een leerling met een geel plakbriefje "self" naar de goede kaart lopen |
 | 2b | 10 | Is `len(lijst)` een methode? (ja of nee) | Nee, er staat geen object voor de punt en er is geen `self` | 1 | Slide 9, klik 4: een methode heeft een object voor de punt |
@@ -147,7 +131,7 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 2. Hoe: alleen, op papier; de eerste twee minuten zonder hulp.
 3. Hoe lang: acht minuten, met de timer.
 4. Hulp: eerst je buur, dan jij.
-5. Het werk: jij kijkt mee. Opdracht 4 en verder is huiswerk.
+5. Het werk: jij kijkt mee. Huiswerk: basisroute 3c en 4, verdiepingsroute 4 en 6.
 6. Klaar: opdracht 7.
 
 Wijs de basisroute aan wie twijfelde bij moment 1 of 4; de rest kiest zelf.
@@ -162,7 +146,7 @@ Wijs de basisroute aan wie twijfelde bij moment 1 of 4; de rest kiest zelf.
 | 6 | synthese | Een thermostaat ontwerpen (computer) | extra | huiswerk |
 | 7 | synthese | Een geschiedenis bijhouden in een lijst | extra | extra |
 
-Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 40 minuten. Wat je vaak ziet: bij opdracht 2 het saldo van de verkeerde kaart veranderen, bij 3a niet zien dat `saldo` zonder `self.` een gewone lokale naam is, en bij 5 een van beide kaarten vergeten. Vraag dan: "Welke kaart is self? Teken hem."
+Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 40 minuten. Wie thuis geen computer heeft, werkt opdracht 4 en 6 op papier uit en test ze later op school. Wat je vaak ziet: bij opdracht 2 het saldo van de verkeerde kaart veranderen, bij 3a niet zien dat `saldo` zonder `self.` een gewone lokale naam is, en bij 5 een van beide kaarten vergeten. Vraag dan: "Welke kaart is self? Teken hem."
 
 ## Afsluiting (exit-ticket)
 
@@ -175,7 +159,7 @@ Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 40 minuten. 
 
 Is minder dan 80% goed bij vraag 1 of 2, begin de volgende les dan met één extra kaartenopgave op het bord. Geef wie `self` of de controle vergat het briefje terug met de vraag: "Welke kaart is self? Wat moet er gebeuren als de helderheid al 0 is?"
 
-**Slide 17, 1 minuut.** Vooruitblik: wat als er twee soorten rekeningen zijn die veel delen en op één punt verschillen?
+**Slide 17, terwijl de briefjes worden ingeleverd.** Vooruitblik: wat als er twee soorten rekeningen zijn die veel delen en op één punt verschillen?
 
 ## Differentiatie havo/vwo
 
@@ -200,8 +184,8 @@ Is minder dan 80% goed bij vraag 1 of 2, begin de volgende les dan met één ext
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, gele plakbriefjes.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3, niet eerder. Tot slide 5 doen ze alleen Ontdekken.
+- Per leerling een wisbordje, een stift en een briefje; enkele gele plakbriefjes.
 - Drie kaarten met een naam en een saldo (Sam 100, Noor 20, Daan 0) en een stift, voor het spel op slide 3.
 - Computers met Python, bijvoorbeeld met Thonny, voor opdracht 4, 6 en 7. De rest is op papier.
 - De foutmeldingen in opdracht 3 zijn die van Python 3.11 en nieuwer. Tot en met 3.10 staat bij de eerste `local variable 'saldo' referenced before assignment`; tot en met 3.9 staat bij de tweede `Rekening.` er niet voor.

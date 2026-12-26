@@ -1,6 +1,8 @@
-# Werkblad H2.1: Niet alles is een tabel
+# Werkblad H2.1: Databases zonder tabellen: documenten en grafen
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je bewaart gegevens op twee nieuwe manieren, naast de tabel.
 
 Opdracht 1 tot en met 4 en 6 doe je op papier. Voor opdracht 5 heb je een computer nodig.
 
@@ -86,6 +88,8 @@ vrienden = {
 }
 ```
 
+Niet elke lijn werkt twee kanten op. Volgt Kim op een app Bo, maar Bo niet Kim? Dan staat Bo bij Kim, en Kim niet bij Bo: `{"Kim": ["Bo"], "Bo": []}`.
+
 **b.** Vul de tabel in. Een stap is één vriendenlijn. Schrijf bij pad de namen onder elkaar met pijlen, bijvoorbeeld Noor → Yara → Milan.
 
 | van | naar | aantal stappen | pad |
@@ -129,4 +133,23 @@ Je docent deelt `leesclub.py` en `boeken.json` uit. Zet ze in dezelfde map en st
 
 ## Opdracht 6: maak je eigen document (extra)
 
-Kies een serie, spel of band die je kent. Schrijf één item als document, met minstens één lijst en één lijst met dictionaries. Schrijf er vijf uitdrukkingen bij zoals in opdracht 2, en laat een klasgenoot de uitkomsten voorspellen.
+**a.** Kies een serie, spel of band die je kent. Schrijf één item als document, met minstens één lijst en één lijst met dictionaries. Schrijf er vijf uitdrukkingen bij zoals in opdracht 2, en laat een klasgenoot de uitkomsten voorspellen.
+
+**b.** Bedenk een vraag over je onderwerp die je met losse documenten lastig beantwoordt. Schrijf op welke vorm dan beter past en waarom.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Een lijst staat tussen blokhaken. Welke vakjes zijn een lijst?
+- **Opdracht 1, hint 2.** De eerste regel van b is `"auteurs": ["Mira Vos"],`.
+- **Opdracht 2, hint 1.** Waar begint Python te tellen in een lijst?
+- **Opdracht 2, hint 2.** Bij c: pak eerst `film["beoordelingen"][1]`. Zoek daarin het vakje `kijker`.
+- **Opdracht 2, hint 3.** Bij h: kijk naar de vraag bij f. Daarmee vraag je of een vakje bestaat.
+- **Opdracht 3, hint 1.** Bij a: loop de vier vriendschappen langs. Staat elke vriendschap bij allebei de lezers?
+- **Opdracht 3, hint 2.** Bij c: schrijf eerst op wie de vrienden van Yara zijn. Kijk dan wat zij lazen.
+- **Opdracht 4, hint 1.** Vraag je af: lijken de dingen op elkaar, of gaat het om wie met wie verbonden is?
+- **Opdracht 5, hint 1.** Krijg je `JSONDecodeError`? Kijk naar de komma's rond je nieuwe boek.
+- **Opdracht 5, hint 2.** Bij d: loop met `for` door `boeken`. In welk vakje van een boek staan de namen van de auteurs?
+- **Opdracht 5, hint 3.** Begin met `def boeken_van(auteur, boeken):` en `titels = []`. Eindig met `return titels`.
+- **Opdracht 6, hint 1.** Bij b: denk aan een vraag die iets over al je items tegelijk wil weten.

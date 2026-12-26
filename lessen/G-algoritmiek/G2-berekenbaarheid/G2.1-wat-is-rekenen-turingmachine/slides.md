@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G2.1 Wat is rekenen? De Turingmachine"
+title: "G2.1 De Turingmachine: wat is rekenen?"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G2 Berekenbaarheid.
 layout: cover
 ---
 
-# Wat is rekenen?
+# De Turingmachine: wat is rekenen?
 
-De Turingmachine
+Hoe weinig heeft een computer nodig?
 
 <!--
-Les G2.1. Vorige les: goed genoeg, heuristieken (G1.5; vwo daarna G1.6). Volgende les: een Turingmachine programmeren (G2.2).
+Les G2.1. Vorige les: heuristieken, snel een oplossing die goed genoeg is (G1.5; vwo daarna G1.6). Volgende les: een Turingmachine programmeren (G2.2).
 Klaarleggen: werkblad G2.1 (één per leerling, met de regelkaart en de strook van opdracht 1), wisbordjes en stiften, briefjes voor het exit-ticket.
 Slide 4 en 5 horen bij elkaar: slide 4 is de opdracht, slide 5 laat de uitkomst zien.
 -->
@@ -62,7 +62,7 @@ const regels = ['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q
 
 # Jij bent een machine zonder verstand
 
-Strook: 111+11. Begin links, in q0. Doe precies wat de kaart zegt.
+Opdracht 1, met je buur. Strook: 111+11. Begin links, in q0. Doe precies wat de kaart zegt.
 
 <Turingmachine tabel :regels="regels" />
 
@@ -124,14 +124,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: een spoortabel invullen
-- Uitleggen: een regel in woorden lezen
-- Beschrijven: dezelfde som op drie niveaus
+- De machine stap voor stap volgen
+- Een regel in gewone woorden lezen
+- Dezelfde som op drie manieren opschrijven
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). De doelen komen na het spel: jullie hebben de machine zelf al gebruikt.
+DOELEN (0:12 tot 0:13). Deel nu de rest van het werkblad uit. De doelen komen na het spel: jullie hebben de machine zelf al gebruikt.
 Waarom dit ertoe doet: dit is de kleinste computer die er bestaat. Alles wat je programma's doen, kan zo'n machine ook, alleen veel trager. Wie dit begrijpt, weet wat "rekenen" in de kern is, en kan straks vragen wat een computer niet kan.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien: dat zijn de criteria, ik kom er bij het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 4 en 7 en in het exit-ticket (vraag 1). Doel 2 bij controle 1, 2, 3 en 5 en in vraag 2. Doel 3 bij controle 6 en in vraag 3.
@@ -194,13 +194,13 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en lees ik één re
 clicks: 6
 ---
 
-# Ik doe 11+1 en noteer elke stap
+# Hoeveel stappen kost 11+1?
 
 <Turingmachine spoor band="11+1" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
 
 <!--
 VOORDOEN (0:19 tot 0:23). Eén klik per stap. Ik doe de spoortabel, zoals bij een programma in D1: één rij per stap. De regels staan bovenaan het werkblad. Drie vragen per stap: in welke toestand ben ik? Wat leest de kop? Welke rij hoort daarbij?
-Klik 0: "Ik doe 11+1. Ik schrijf elke stap in een spoortabel: toestand, wat de kop las, wat hij schreef, welke kant op, nieuwe toestand en hoe de band eruit ziet."
+Klik 0: "Eerst voorspellen: hoeveel stappen kost 11+1? Schrijf een getal op je bordje." Dan: "Ik doe 11+1. Ik schrijf elke stap in een spoortabel: toestand, wat de kop las, wat hij schreef, welke kant op, nieuwe toestand en hoe de band eruit ziet."
 Klik 1: "q0, ik zie een 1. Rij 1: schrijf een 1, ga rechts, blijf in q0. De band blijft 11+1."
 Klik 2: "Weer q0 en weer een 1. Dezelfde regel."
 Klik 3: "q0 en nu een plus. Rij 2: schrijf een 1 op de plaats van de plus, ga rechts, naar q1. De band is nu 1111: de plus is weg."
@@ -229,7 +229,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 12 en doen we deze str
 clicks: 3
 ---
 
-# Soms past er geen regel
+# Voorspel: wat doet de machine met 111?
 
 <Turingmachine band="111" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
 
@@ -288,7 +288,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 16 en vraag ik per rij
 clicks: 6
 ---
 
-# Strook 1+11: maak zelf de spoortabel
+# Strook 1+11: samen opdracht 2 invullen
 
 <Turingmachine spoor band="1+11" :regels="['q0 1 1 → q0', 'q0 + 1 → q1', 'q1 1 1 → q1', 'q1 _ _ ← q2', 'q2 1 _ → stop']" />
 
@@ -302,28 +302,27 @@ Goed: 111 en stop, na 6 stappen. Wie 11 of 1111 schrijft, vergeet de laatste 1 t
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 3, 4 en 5
-- Vwo: opdracht 4, 5 en 6
-- Eerste twee minuten: geen hulp
+- Havo: opdracht 3, 4a, 5a en 5b
+- Vwo: opdracht 4a, 5a, 5b en 6a–c
+- Eerst twee minuten alleen, zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Twijfel je? Begin met opdracht 3. Klaar? Begin aan opdracht 7.
-
-</div>
+Klaar? Maak 4b en 7e op papier.
+Thuis havo: 4b, 5c en 7. Thuis vwo: 3, 4b, 5c, 6d en 7.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 7 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (begin aan opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (4b en 7e op papier).
 Wie bij controle 4 of 7 fout had, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Hoe houd je de toestand bij?" of "Hoe controleer je dat?". Opdracht 7 (Python met turing.py) is huiswerk: daar is een computer voor nodig.
 -->
 
 ---
 
 # Wat heb je in deze les geleerd?
+
+Schrijf je antwoorden met je naam op een briefje.
 
 1. Strook 1+1: wat staat er na afloop op de band, na hoeveel stappen?
 2. Lees de regel q1 1 1 → q1 in woorden. Wat gebeurt er als er geen regel past?

@@ -3,7 +3,7 @@
     "component": "Pwm",
     "slug": "dimmen-met-pwm",
     "titel": "Dimmen met PWM",
-    "intro": "Een lamp kent alleen aan en uit. Toch kun je hem dimmen door hem heel snel aan en uit te zetten. Kies **Vertraagd** om te zien wat er echt gebeurt en **Echt snel** om te zien wat je oog ziet; met de schuif kies je hoe lang de lamp per keer aan is. Het signaal bovenin is hoog als de lamp aan staat en laag als hij uit staat.",
+    "intro": "Hoe fel is een lamp die knippert? Je ziet de lamp en zijn signaal. Kies **Vertraagd** of **Echt snel** en schuif.",
     "begrippen": [
       {
         "term": "Inschakelduur",
@@ -29,7 +29,7 @@
       },
       {
         "vraag": "Wat gebeurt er bij 0% en bij 100%?",
-        "antwoord": "Bij 0% is het signaal altijd laag: de lamp is bijna uit. Bij 100% is het altijd hoog: de lamp brandt vol."
+        "antwoord": "Bij 0% is het signaal altijd laag: de lamp is uit. Bij 100% is het altijd hoog: de lamp brandt vol."
       }
     ],
     "kern": "Een lamp die alleen aan of uit kan, dim je door hem heel snel aan en uit te zetten. De inschakelduur bepaalt hoe fel hij lijkt."
@@ -39,7 +39,7 @@
     "dia": 12,
     "slug": "een-schaal-omrekenen",
     "titel": "Een schaal omrekenen",
-    "intro": "De lichtsensor geeft 0 tot 255, de pin van de lamp gaat van 0 tot 1023. De dimmer maakt de lamp feller als het donkerder wordt. Ga met **Volgende** door de regels en kijk hoe de waarden veranderen.",
+    "intro": "Hoe wordt een lichtwaarde een getal voor de lamp? Je ziet het programma regel voor regel. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Pin en write_analog",

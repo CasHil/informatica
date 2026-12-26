@@ -53,7 +53,7 @@ const cellen = computed(() => {
 </script>
 
 <template>
-  <div class="ls">
+  <div class="ls" :class="{ 'is-klein': cel < 20 }">
     <svg :width="kolommen * cel" :height="rijen * cel" :viewBox="`0 0 ${kolommen * cel} ${rijen * cel}`">
       <rect
         v-for="c in cellen"
@@ -76,6 +76,7 @@ const cellen = computed(() => {
 .ls-dood { fill: var(--c-sage); opacity: 0.35; }
 .ls-leeft { fill: var(--c-forest); }
 .ls-spoor { fill: none; stroke: var(--c-moss); stroke-width: 2.5; stroke-dasharray: 5 4; }
+.ls.is-klein .ls-spoor { fill: var(--c-moss); opacity: 0.3; stroke: none; }
 .slidev-layout p.ls-tekst { font-size: 26px; margin: 10px 0 0; }
 @container dia (max-width: 700px) {
 .ls svg { max-width: 100%; height: auto; }

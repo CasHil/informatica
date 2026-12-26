@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E1.3 Ophalen en uitvoeren"
+title: "E1.3 Hoe een processor je programma uitvoert"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Hoe weet een processor wat hij moet doen?
 
 <!--
-Les E1.3. Vorige les: E1.2 Processor en geheugen. Volgende les: E1.4 Het besturingssysteem.
+Les E1.3. Vorige les: E1.2 Processor en geheugen. Volgende les: E1.4 Wat doet het besturingssysteem?
 Klaarleggen: wisbordjes en stiften, werkblad E1.3 (één per leerling, met de twee geheugenbladen achteraan), kladpapier, exit-tickets.
 Woorden uit eerdere lessen: fysieke laag (E1.1); adres, inhoud, werkgeheugen, LEES, SCHRIJF (E1.2). Vandaag zitten we nog steeds in de fysieke laag.
 -->
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # A is 9. Wat doet SCHRIJF A naar 4?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Leest adres 4 naar A', 'Zet 9 op adres 4', 'Telt 9 en 4 op', 'Wist het vakje A']" :goed="1" />
 
@@ -44,7 +42,7 @@ layout: statement
 
 # Wie vertelt de processor wat hij moet doen?
 
-Vandaag staat het programma zelf in het geheugen
+Speel met je buur voor processor en geheugen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik zeg de regels hardop en laat de slide staan.
@@ -79,7 +77,7 @@ clicks: 0
 
 <Timer :minuten="7" />
 
-Ronde 1: voer het programma uit en schrijf op wat er in cel 11 komt.
+Ronde 1: wat komt er in cel 11? Schrijf het op. Klaar? Wissel van rol voor ronde 2.
 
 <!--
 ONTDEKKEN (0:06 tot 0:13). Werkblad opdracht 1. Zeven minuten: ronde 1 duurt ongeveer 3 minuten, daarna wisselen ze van rol voor ronde 2 (het tweede geheugenblad, andere getallen).
@@ -94,12 +92,12 @@ Na zeven minuten stop ik, ook als niet iedereen klaar is.
 clicks: 0
 ---
 
-# Wat hield je tussendoor bij?
+# Je hield twee dingen bij
 
 <MiniMachine namen />
 
 <!--
-UITLEG stap 1 (0:13 tot 0:15). Eerst vraag ik de klas: "Wat stond er op je klad?" Verwachte antwoorden: een getal waarmee je rekende, en een nummer van waar je was in het programma.
+UITLEG stap 1 (0:13 tot 0:15). Voordat ik naar deze slide ga, vraag ik de klas: "Wat stond er op je klad?" Verwachte antwoorden: een getal waarmee je rekende, en een nummer van waar je was in het programma.
 Dan geef ik de namen. Eén nieuw idee: de processor heeft twee dingen die hij zelf bijhoudt.
 "Het getal waarmee je rekent heet de accumulator, A. Het is een register, zoals A en B vorige les."
 "Het nummer van de cel waar je volgende opdracht staat heet de programmateller, ik zeg kortweg teller. Die springt niet uit zichzelf: de processor zet hem één verder."
@@ -138,9 +136,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: ophalen, decoderen, uitvoeren in volgorde
-- Uitvoeren: een programma van de machine
-- Voorspellen: wat een sprong doet
+- De drie stappen in volgorde noemen
+- Een programma van de machine uitvoeren
+- Voorspellen wat een sprong doet
 
 </Stagger>
 
@@ -165,6 +163,7 @@ Goed: D. Eerst moet de opdracht er zijn (ophalen), dan begrijp je hem (decoderen
 Wie A of C kiest, zet uitvoeren of decoderen voor het ophalen. Ik vraag: "Wat is er om uit te voeren als je hem nog niet hebt opgehaald?"
 Wie B kiest, voert uit voordat hij de opdracht begrijpt. Ik vraag: "Wat doe je bij LAAD 8 als je niet weet wat LAAD betekent?"
 Heeft minder dan 80% het goed, dan doe ik de drie stappen nog één keer met de klas. Bij elke stap zegt een leerling wat hij deed in het spel.
+Meteen daarna, duim omhoog of omlaag: "Is het getal 7 in cel 8 een opdracht?" (nee)
 -->
 
 ---
@@ -176,11 +175,12 @@ clicks: 15
 <MiniMachine />
 
 <!--
-VOORDOEN (0:20 tot 0:25). Elke klik is één stap, dus drie klikken per opdracht. Voor klik 1, 4, 7, 10 en 13 vraag ik: "Welke opdracht haal ik nu op, en waar staat de teller daarna?" Twee leerlingen gokken.
-Beginstand: "Het programma staat in cel 0 tot 4. De getallen 7, 5 en 3 staan in cel 8 tot 10. De teller staat op 0."
+VOORDOEN (0:20 tot 0:25). Elke klik is één stap, dus drie klikken per opdracht. Voor klik 1 vraag ik: "Welke opdracht haal ik nu op, en waar staat de teller daarna?" Twee leerlingen gokken.
+Beginstand: "Het programma staat in cel 0 tot en met 4. De getallen 7, 5 en 3 staan in cel 8 tot en met 10. De teller staat op 0."
 Klik 1: "Ophalen: ik lees cel 0. Daar staat LAAD 8. Ik zet de teller op 1, want dan weet ik waar de volgende opdracht staat."
 Klik 2: "Decoderen: LAAD 8 betekent: de inhoud van cel 8 naar A."
 Klik 3: "Uitvoeren: cel 8 bevat 7, dus A wordt 7."
+Vanaf klik 4 schrijft iedereen eerst op wat de teller en A na deze opdracht zijn. Daarna klik ik de drie stappen achter elkaar door.
 Klik 4: "Ophalen: ik kijk waar de teller staat. Op 1. Cel 1 bevat TEL 9. Teller wordt 2."
 Klik 5: "Decoderen: TEL 9: tel de inhoud van cel 9 bij A op."
 Klik 6: "Uitvoeren: 7 plus 5 is 12. A is 12."
@@ -195,7 +195,7 @@ De klas let op de teller en op A. Na klik 15 verklaart een leerling (naamstokje)
 clicks: 1
 ---
 
-# AFTREK 10 staat in cel 2. Teller na ophalen?
+# AFTREK 10 staat in cel 2. Wat wordt de teller?
 
 <Keuze :opties="['3', '2', '10', '12']" :goed="0" />
 
@@ -206,6 +206,7 @@ Wie B kiest, laat de teller staan op de cel van de opdracht. De teller gaat al b
 Wie C kiest, neemt het adres uit de opdracht (10) als teller. Het getal bij de opdracht zegt waar de gegevens staan, niet waar de volgende opdracht staat.
 Wie D kiest, neemt de waarde van A. A is een getal om mee te rekenen, de teller een celnummer.
 Heeft minder dan 80% het goed, dan speel ik klik 7 en 8 van slide 10 nog eens af. Bij de teller zegt de klas dan: "wijst naar de volgende opdracht".
+Meteen daarna, duim omhoog of omlaag: "Na LAAD 8 is A gelijk aan 7. Is cel 8 dan ook A?" (nee)
 -->
 
 ---
@@ -213,6 +214,8 @@ clicks: 0
 ---
 
 # Samen: een programma met een sprong
+
+Werkblad opdracht 2. De teller begint op 0.
 
 <MiniMachine modus="kaal" programma="sprong" />
 
@@ -230,7 +233,7 @@ Antwoord: A = 12, cel 9 = 12, teller 6 na STOP. Cel 8 (50) wordt nooit gelezen.
 clicks: 1
 ---
 
-# Na SPRING 4 haalt de machine welke cel op?
+# Na SPRING 4: welke cel haalt de machine op?
 
 <Keuze :opties="['Cel 3', 'Cel 5', 'Cel 4', 'Cel 2']" :goed="2" />
 
@@ -287,13 +290,9 @@ clicks: 0
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6 of 7. Opdracht 6 maak je thuis af.
-
-</div>
+Thuis: opdracht 6 en wat niet af is. Klaar? Opdracht 6 of 7.
 
 <Timer :minuten="8" />
 
@@ -303,6 +302,7 @@ Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 6 is voor iederee
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 3. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 ongeveer 5 minuten, opdracht 4 ongeveer 4. Vwo: opdracht 4 ongeveer 3, opdracht 5 ongeveer 6.
 Alles is op papier. Opdracht 6 is huiswerk en heeft een computer met Python nodig.
+Wat niet af is, maak je thuis.
 -->
 
 ---
@@ -311,8 +311,10 @@ clicks: 0
 
 # Wat neem je mee uit deze les?
 
+Schrijf op een briefje, met je naam erop.
+
 1. Noem de drie stappen en zeg wat de teller doet
-2. Voer uit: cel 0 LAAD 5, cel 1 TEL 5, cel 2 BEWAAR 6, cel 3 STOP, cel 5 bevat 4. Wat komt in cel 6?
+2. Voer uit: cel 0 LAAD 5, cel 1 TEL 5, cel 2 BEWAAR 6, cel 3 STOP, cel 5 bevat 4. Wat komt in cel 6?
 3. Wat doet SPRING 7 met de teller?
 4. Wat snap je nog niet helemaal?
 

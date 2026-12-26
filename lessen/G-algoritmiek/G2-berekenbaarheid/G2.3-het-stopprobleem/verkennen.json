@@ -3,7 +3,7 @@
     "component": "Hagelsteen",
     "slug": "het-3n-plus-1-programma",
     "titel": "Het 3n+1-programma",
-    "intro": "Dit programma neemt een getal. Is het even, dan deelt het door 2; is het oneven, dan doet het keer 3 plus 1. Dat herhaalt het tot het getal 1 is. De lijn toont alle getallen onderweg, de gele stip het hoogste. Klik op **Volgende** voor een nieuw startgetal.",
+    "intro": "Hoeveel stappen kost het voordat een getal 1 is? Even getallen deelt het programma door 2, oneven doet het keer 3 plus 1. Klik op **Start** en daarna op **Volgende**; de gele stip is het hoogste getal.",
     "props": {
       "starts": [
         6,
@@ -43,7 +43,7 @@
     "component": "Tegenspreker",
     "slug": "het-stopprobleem",
     "titel": "Het stopprobleem",
-    "intro": "Kan een programma van elk ander programma zeggen of het ooit stopt? Neem aan dat zo'n programma `stopt` bestaat, en bouw daarmee `dwars`, dat precies het tegenovergestelde doet. Klik op **Volgende** en volg beide antwoorden op de vraag of `dwars(dwars)` stopt: links ja, rechts nee.",
+    "intro": "Kan een programma zeggen of elk ander programma stopt? Neem aan dat `stopt` bestaat, en dat `dwars` het tegenovergestelde doet. Klik op **Start** en volg links het antwoord ja en rechts nee.",
     "opdrachten": [
       {
         "vraag": "Klik naar het antwoord ja. Wat doet `dwars(dwars)` dan?",
@@ -98,7 +98,7 @@
     "slug": "stopt-hij-wel",
     "titel": "Stoppen of eindeloos doorgaan",
     "stappen": 12,
-    "intro": "Eén Turingmachine met vier regels krijgt twee invoeren, A en B. Bij de ene stopt hij, bij de andere gaat hij eeuwig door. Klik op **Volgende** en volg beide banden stap voor stap.",
+    "intro": "Stopt deze machine bij elke invoer? Eén Turingmachine met vier regels krijgt invoer A en invoer B. Klik op **Start** en volg beide banden.",
     "begrippen": [
       {
         "term": "Band",

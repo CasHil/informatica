@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "oude-tests-opnieuw-uitvoeren",
     "titel": "Oude tests opnieuw uitvoeren",
-    "intro": "Een programma houdt bij aan wie je spullen hebt uitgeleend. De nieuwe uitbreiding: hoofdletters maken niet meer uit (`Noor` en `noor` zijn dezelfde persoon). Klik op **Volgende** en kijk wat er met de tests gebeurt.",
+    "intro": "Welke tests doe je nog na een uitbreiding? Nieuw is dat `Noor` en `noor` dezelfde persoon zijn. Klik op **Start** en kijk naar de tests.",
     "begrippen": [
       {
         "term": "Test",

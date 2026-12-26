@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C4.4 Beeld: pixels en kleur"
+title: "C4.4 Hoe een computer beeld opslaat: pixels en kleur"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
 ---
 
-# Een plaatje is een rij getallen
+# Hoe een computer beeld opslaat
 
-Pixels en kleur
+Welk plaatje zit er in een rij nullen en enen?
 
 <!--
 Les C4.4. Vorige les: negatieve getallen en kommagetallen (C4.3). Volgende les: geluid, meten wat je hoort (C4.5).
-Klaarleggen: wisbordjes en stiften, werkblad C4.4 (één per leerling) en ruitjespapier of het raster op het werkblad, exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad C4.4 (één per leerling), exit-tickets. Het raster om in te kleuren staat op het werkblad.
 -->
 
 ---
@@ -21,8 +21,6 @@ clicks: 1
 ---
 
 # Hoeveel verschillende codes passen in 3 bits?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['6', '8', '9', '3']" :goed="1" />
 
@@ -35,11 +33,11 @@ Vervolgvraag mondeling: "Getallen kunnen we in bits zetten. Wat denk je dat we n
 
 ---
 
-# Welk plaatje zit in deze bits?
+# Welk plaatje zit er in de bits?
 
-- Elk vakje is zwart (1) of wit (0)
-- Teken de bits op ruitjespapier
-- Probeer eerst breedte 8
+- Pak opdracht 1 op je werkblad
+- Een 1 is zwart, een 0 wit
+- Begin met 8 vakjes per rij
 
 <Timer :minuten="4" />
 
@@ -75,11 +73,11 @@ build: words
 
 # Elk vakje heet een <Marker>pixel</Marker>
 
-Bits en een breedte
+Een plaatje is bits plus een breedte
 
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking krijgt een naam: een pixel is één vakje van het plaatje, het hele rooster heet een bitmap. Een plaatje is een rij getallen plus de breedte.
-Voor zwart-wit is één bit per pixel genoeg. Dat is het kleinste plaatje dat bestaat. Straks: wat als je meer dan twee kleuren wilt?
+Voor zwart-wit is één bit per pixel genoeg. Minder kan niet als je elke pixel apart opslaat. Straks: wat als je meer dan twee kleuren wilt?
 -->
 
 ---
@@ -90,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Berekenen: de hoogte uit bits en breedte
-- Bepalen: tinten bij n bits per pixel
-- Uitrekenen: de bytes van een plaatje
+- De hoogte van een plaatje berekenen
+- Tinten en bytes per pixel bepalen
+- De grootte van een plaatje uitrekenen
 
 </Stagger>
 
@@ -109,7 +107,7 @@ clicks: 1
 
 # Hoe hoog is dit plaatje?
 
-Zwart-wit, 48 bits, breed 8 pixels. Schrijf de letter op je wisbordje.
+Zwart-wit, 48 bits, 8 pixels breed.
 
 <Keuze :opties="['6', '8', '5', '40']" :goed="0" />
 
@@ -140,8 +138,6 @@ clicks: 1
 ---
 
 # Hoeveel tinten geven 4 bits per pixel?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['4', '8', '16', '64']" :goed="2" />
 
@@ -190,7 +186,7 @@ clicks: 1
 
 # Welke kleur is (200, 200, 200)?
 
-Rood, groen en blauw. Schrijf de letter op je wisbordje.
+De getallen zijn rood, groen en blauw.
 
 <Keuze :opties="['Wit', 'Geel', 'Lichtblauw', 'Lichtgrijs']" :goed="3" />
 
@@ -204,7 +200,7 @@ Minder dan 80% goed: terug naar slide 11, klik 4 (128, 128, 128), de klas zegt z
 clicks: 4
 ---
 
-# Meer pixels geven een scherper plaatje
+# Wat doen meer pixels met een plaatje?
 
 <Resolutie />
 
@@ -239,7 +235,7 @@ clicks: 1
 
 # Hoeveel bytes is een plaatje van 100 bij 50?
 
-Drie bytes per pixel. Schrijf de letter op je wisbordje.
+Drie bytes per pixel.
 
 <Keuze :opties="['1 500', '15 000', '150 000', '5 150']" :goed="1" />
 
@@ -269,21 +265,22 @@ clicks: 1
 BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:34). Werkblad opdracht 2.
 2a (ik doe): "Zwart-wit is één bit per pixel. 640 keer 480 is 307 200 pixels, dus 307 200 bits. Een byte is acht bits, dus gedeeld door 8: 38 400 bytes." 2b (wij doen, in tweetallen): 10 keer 10 is 100 pixels, keer 3 is 300 bytes. 2c (jij doet): alleen, wisbordje omhoog, dan klikken: 20 keer 10 is 200 pixels, keer 3 is 600 bytes.
 Wie 60 schrijft, vergeet de bytes per pixel of deelt door 10. Wie 200 schrijft, vergeet de bytes per pixel. Wie 30 schrijft, telt 20 plus 10.
-Minder dan 80% goed: nog één voorbeeld op het bord (30 bij 10, drie bytes: 900) en het zelfstandig werken beperken tot opdracht 3a, 4a en 5a.
+Minder dan 80% goed: nog één voorbeeld op het bord (30 bij 10, drie bytes: 900) en het zelfstandig werken beperken tot opdracht 3a, 4a en 5a (vwo 3b, 4b en 5a).
+Vwo klaar met 2c? Begin aan 6a.
 -->
 
 ---
 clicks: 4
 ---
 
-# Een plaatje kan ook een beschrijving zijn
+# Een plaatje kan ook uit vormen bestaan
 
 <VectorBitmap />
 
 <!--
 VERBREDING (0:34 tot 0:36). Tot nu toe was een plaatje een raster van pixels (bitmap). Er is nog een manier: een beschrijving van vormen met coördinaten en kleuren (vector). Voorspel eerst: "Ik zoom in. Wat blijft scherp, links of rechts?" Dan klikken.
 Klik 1 tot en met 4: ×2, ×4, ×8, ×16. Links rekent de computer de cirkel en de lijn opnieuw uit, dus de rand blijft scherp. Rechts zie je steeds minder pixels, elk een groot blok: er komt niets bij wat er niet was. Een leerling verklaart dat verschil.
-Bestandsgrootte: links ongeveer 250 bytes tekst, rechts 3 072 bytes voor 32 × 32 pixels (32 × 32 × 3). Vraag: "Wat gebeurt er rechts met de grootte als het plaatje 10 keer zo breed en 10 keer zo hoog wordt, en wat links?" Rechts 100 keer zo groot, links gelijk.
+Bestandsgrootte: links ongeveer 200 bytes tekst, rechts 3 072 bytes voor 32 × 32 pixels (32 × 32 × 3). Vraag: "Wat gebeurt er rechts met de grootte als het plaatje 10 keer zo breed en 10 keer zo hoog wordt, en wat links?" Rechts 100 keer zo groot, links gelijk.
 Klik 4 laat zien wanneer je wat kiest: logo en tekening vector, foto bitmap. Een foto heeft geen vormen om te beschrijven.
 CONTROLE 7 op het wisbordje: "Is een vakantiefoto meestal een vector, ja of nee?" (Nee: een foto is een bitmap van pixels.) Wie ja schrijft, vraag ik: "Welke losse vormen zie je in een foto van een strand?"
 Niet in deze les: SVG zelf schrijven, bestandsformaten (JPEG, PNG), Bézierkrommen.
@@ -295,22 +292,20 @@ Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: 3a tot en met 3c, 4a, 5a
-- Vwo: 3b tot en met 3e, 4a, 4b, 5a, 5b
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vwo: 3b tot en met 3e, 4b, dan 6
+- Eerst twee minuten zonder hulp
+- Vast? Hint, dan buur, dan docent
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Thuis havo: 4c, 5b tot en met 5d, 7. Thuis vwo: 4c, 4d, 5b tot en met 5e, 7.
 
-Klaar? Havo opdracht 7, vwo opdracht 6.
-
-</div>
+Klaar? Havo opdracht 7, vwo 5e.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:44). Begin pas als controle 6 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (wat niet af is, is huiswerk) en klaar (havo opdracht 7, vwo opdracht 6).
-Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 4a.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (huiswerk staat op de dia) en klaar (begin aan het huiswerk).
+Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 5a.
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Wat ik veel zie: bits en bytes door elkaar halen, de bytes per pixel vergeten, en breedte en hoogte optellen in plaats van vermenigvuldigen.
 -->
 

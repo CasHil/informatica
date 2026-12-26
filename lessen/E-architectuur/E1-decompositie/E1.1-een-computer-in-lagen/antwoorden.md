@@ -1,4 +1,4 @@
-# Antwoorden E1.1: Een computer in lagen
+# Antwoorden E1.1: Een computer in lagen: van app tot chip
 
 ## Opdracht 1
 
@@ -84,6 +84,8 @@ Stap 2 is T: de app stelt de vraag. Wie L invult, ziet "vraagt het besturingssys
 | fysieke laag | microfoon, luidspreker, processor, wifi-chip |
 
 **b.** (T2) Voorbeeld: "Ik zeg: speel muziek. De microfoon legt het geluid vast (fysiek). Het stuurprogramma geeft het geluid door aan het besturingssysteem (logisch). De spraakassistent begrijpt wat ik vraag (toepassing). Het besturingssysteem laat de luidspreker de muziek spelen (logisch, daarna fysiek)." Let op de volgorde: de vraag gaat omlaag.
+
+**c.** (I) Beide keuzes kunnen goed zijn, als de argumenten kloppen. Voor de toepassingslaag: jij werkt er zelf mee en de browser stuurt de onderdelen niet zelf aan. Tegen: andere programma's draaien in de browser, zoals programma's op een besturingssysteem. In de indeling van deze les blijft de browser een toepassing.
 
 ## Exit-ticket
 

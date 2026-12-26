@@ -1,4 +1,4 @@
-# Lesplan D1.20: Leesbare code, namen, commentaar, opbouw
+# Lesplan D1.20: Leesbare code schrijven
 
 Twee programma's doen precies hetzelfde. Bij het ene heeft de klas na een minuut nog geen idee waar het voor is, bij het andere na tien seconden wel. Alleen de namen, het commentaar en de opbouw verschillen. De computer maakt dat niets uit, een mens wel. De leerlingen knappen een onleesbaar programma op zonder dat de uitvoer verandert.
 
@@ -10,11 +10,11 @@ Twee programma's doen precies hetzelfde. Bij het ene heeft de klas na een minuut
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.19 Een groot probleem opdelen |
-| **Volgende les** | D1.21 Bibliotheken gebruiken |
+| **Vorige les** | D1.19 Een groot programma opdelen in functies |
+| **Volgende les** | D1.21 Bibliotheken: code van anderen gebruiken |
 | **Voorkennis** | commentaar met `#` (D1.1); variabelen als vakjes, regels voor namen en `NameError` (D1.2); `if` (D1.5); functies, parameters en `return` (D1.10, D1.11); een functie leest liever geen vakjes van het hoofdprogramma (D1.12); de functiekaart en het hoofdprogramma (D1.19); een lijst (D1.13) en er met `for` doorheen lopen en tellen (D1.14); de lijst in het meervoud, de lusvariabele in het enkelvoud (D1.17); alleen in opdracht 5: een lijst van dictionaries (D1.17) |
 
-**Aansluiting.** Er komt geen nieuwe Python bij. Opdracht 1 is het telrecept van D1.14; de regel "lijst in het meervoud, lusvariabele in het enkelvoud" uit D1.17 wordt nu een vaste regel. Een teller `i` in `for i in range(len(lijst))` (D1.14) blijft goed. Opdracht 2 heeft één regel met `round`, dat D1.4 niet behandelde; de leerling hoeft die alleen te lezen.
+**Aansluiting.** Er komt geen nieuwe Python bij. Opdracht 1 telt zoals in D1.14 (door een lijst lopen). Opdracht 2 heeft één regel met `round`; die hoeft de leerling alleen te lezen.
 
 ## Leerdoelen
 
@@ -23,8 +23,6 @@ Aan het eind van de les kan de leerling:
 1. in een bestaand programma variabelen, functies en getallen met een betekenis een naam **geven** die zegt wat ze zijn (een getal als constante in hoofdletters), zonder dat de uitvoer verandert (toepassen). Je laat het zien door betere namen op te schrijven.
 2. van een commentaarregel **beoordelen** of hij nuttig, overbodig of fout is (evalueren). Je laat het zien door een van de drie te kiezen en in een paar woorden te zeggen waarom.
 3. een programma in de vaste opbouw **zetten**: constanten, functies, hoofdprogramma, met witregels ertussen (toepassen). Je laat het zien door de drie delen in de goede volgorde op te schrijven.
-
-De doelen komen op slide 6, nadat de klas het verschil tussen de twee programma's zelf heeft gevoeld. In het practicum (D1.22 tot en met D1.25) moet een ander het programma van de leerling kunnen lezen.
 
 ## Lesverloop in één oogopslag
 
@@ -91,34 +89,21 @@ Je knapt het programma van slide 3 op tot het programma van slide 4. Vraag bij e
 
 **Slide 7, 4 minuten: namen.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Wat zit er in `a`? Dat zie ik niet, dus ik zoek waar hij vandaan komt. Regel 7: `f(x, 12.5)`, en `x` is het aantal dat de gebruiker typt. `b` is 12.5, een prijs. `c` is het totaal." |
-| 1 | "Ik verander elke naam op elke plek. Vergeet ik er één, dan krijg ik een `NameError`. Daarom voer ik na elke naam uit. 12 erin, 135.0 eruit." |
-| 2 | "Een functie doet iets, dus de naam begint met een werkwoord: `bereken_totaal`. Kleine letters, een onderstreepje tussen de woorden." |
+De zinnen per klik staan in de notities.
 
 Daarna: "Als ik `totaal` in `banaan` verander, werkt het programma precies zo. De naam is er voor de lezer."
 
 **Slide 9, 2 minuten: constanten.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Er staan nog drie getallen: 10, 15 en 12.5. Wat betekenen ze?" Laat de klas ze aanwijzen. |
-| 1 | "Elk getal krijgt een naam in hoofdletters, bovenaan. Dat is een constante: dit vakje verander ik nergens. Gaat de korting naar 20, dan verander ik één regel." |
+De zinnen per klik staan in de notities.
 
 **Slide 11, 2 minuten: commentaar.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Wat kan een lezer nog niet aan de code zien? Wat de functie doet, zonder het blok te lezen. En waarom de korting van het totaal af gaat." |
-| 1 | "Boven de functie zet ik één zin: mijn functiekaart. Bij de korting: één korting per groep, niet per kaartje. `# trek de korting af` schrijf ik niet, want dat staat er al." |
+De zinnen per klik staan in de notities.
 
 **Slide 13, 2 minuten: opbouw.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Uit welke drie soorten regels bestaat dit programma?" De klas noemt ze. |
-| 1 | "Witregels ertussen, en altijd dezelfde volgorde. Python leest van boven naar beneden, dus een functie moet er staan voordat het hoofdprogramma hem aanroept." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -131,14 +116,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 12 | Welk commentaar is nuttig boven `prijs = prijs * 1.21`? | C (`# 21% btw erbij`) | 2 | Per optie: "Weet ik nu iets nieuws?" |
 | 4 | 14 | Wat staat er onderaan je programma? | B (het hoofdprogramma) | 3 | Een leerling zet de drie delen op volgorde |
 | 5 | 15 | Werkblad 1b: jouw naam voor de functie `g` | een werkwoord plus wat er geteld wordt (`tel_volwassenen`) | 1 | Drie namen op het bord, de klas kiest |
-
-Wat een fout antwoord betekent:
-
-- Moment 1, A (`x`): kort typen, maar de lezer moet alles lezen. B (`fout`): een aantal, een tekst of `True`? D: klopt, maar te lang om te lezen.
-- Moment 2, B, C of D: denkt dat elk getal een constante moet worden. De toets: vraagt een lezer zich af waarom juist dit getal?
-- Moment 3, A (`# keer 1.21`): herhaalt de code; de fout die je het meest verwacht. B zegt niets, D legt Python uit in plaats van het programma.
-- Moment 4, C: dan roept het hoofdprogramma een functie aan die Python nog niet kent. A: constanten staan bovenaan.
-- Moment 5: `tel` is te vaag, `volwassenen` heeft geen werkwoord, `bereken_n` houdt de oude naam.
 
 **Slide 15, 6 minuten: werkblad opdracht 1.**
 
@@ -155,12 +132,14 @@ Wat een fout antwoord betekent:
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Een telprogramma opknappen (op papier) | samen | samen |
 | 2 | vastzetting | Zes commentaarregels beoordelen (op papier) | in de les | overslaan |
-| 3 | vastzetting | De fietsverhuur opknappen; uitvoer blijft 21 en 53 | a tot c in de les, d en e thuis | in de les |
-| 4 | verdieping | Docstring, namen voor `True`/`False`, constanten | overslaan | a tot c in de les, d en e thuis |
+| 3 | vastzetting | De fietsverhuur opknappen; uitvoer blijft 21 en 53 | a tot en met c in de les, d en e thuis | b tot en met d in de les, e thuis |
+| 4 | verdieping | Docstring, namen voor `True`/`False`, constanten | overslaan | a tot en met c in de les, d en e thuis |
 | 5 | verdieping | De quiz uit D1.19 opknappen | huiswerk | huiswerk |
-| 6 | synthese | Het eigen cijferrapport van D1.19 | extra | extra |
+| 6 | synthese | Een nette functie die toch misleidt | extra | extra |
 
-Huiswerk is voor havo en vwo ongeveer 25 minuten; laat leerlingen controleren dat de uitvoer na elke verandering gelijk blijft. Wie bij moment 5 fout had, begint met jou aan havo 2a of vwo 3a.
+Wat van de route niet af is, komt bij het huiswerk.
+
+Huiswerk is havo 3d, 3e en 5, vwo 3e, 4d, 4e en 5, ongeveer 25 minuten. Wie thuis geen computer heeft, maakt 5 op papier en beantwoordt 3e en 4e zonder uit te voeren. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad; laat leerlingen controleren dat de uitvoer na elke verandering gelijk blijft. Wie bij moment 5 fout had, begint met jou aan havo 2a of vwo 3b.
 
 Vraag tijdens het rondlopen "Hoe controleer je dat je uitvoer nog gelijk is?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4). Let op:
 
@@ -179,13 +158,13 @@ Vraag tijdens het rondlopen "Hoe controleer je dat je uitvoer nog gelijk is?" (o
 
 Na de les: vraag 1 goed … %. Vraag 2 "niet nuttig" … %. Vraag 3 goed … %. Wie het commentaar nuttig vindt, krijgt het briefje terug met de vraag: "Wat weet je hierdoor dat je niet aan de code zag?" Heeft minder dan 80% vraag 2 goed, zet dan aan het begin van D1.21 één overbodig en één nuttig commentaar op het bord.
 
-**Slide 18.** Vooruitblik: moet je alles zelf schrijven? Sommige functies heeft iemand anders al voor je gemaakt.
+**Slide 18.** Terwijl je de briefjes ophaalt. Vooruitblik: moet je alles zelf schrijven? Sommige functies heeft iemand anders al voor je gemaakt.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** namen, constanten, commentaar en opbouw toepassen op een kort programma, en commentaar beoordelen (opdracht 2 en 3).
 - **Vwo:** doet opdracht 3 sneller en gaat verder met opdracht 4: een docstring met `help()` (opstap naar D1.21), namen voor `True`/`False`, een naam die niet klopt, en een constante die Python niet beschermt.
-- **Sneller klaar:** opdracht 6: het eigen cijferrapport nalopen met de vijf vragen.
+- **Sneller klaar:** opdracht 6: een nette functie bouwen die toch misleidt, en een zesde vraag bedenken.
 - **Meer steun nodig:** laat bij opdracht 3 eerst in de beschrijving de zelfstandige naamwoorden onderstrepen (dagen, helm, korting). Dat zijn de namen.
 
 ## Misconcepties
@@ -203,8 +182,8 @@ Na de les: vraag 1 goed … %. Vraag 2 "niet nuttig" … %. Vraag 3 goed … %. 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket. De exit-tickets van D1.19 (vraag 2) voor de ophaalvraag.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 15. Bovenaan staat het programma van slide 4.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes. De exit-tickets van D1.19 (vraag 2) voor de ophaalvraag.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4 en 6. Opdracht 1, 2 en 5 zijn op papier; 5d mag op de computer.
 - Wie bij opdracht 3 een naam op één plek vergeet, krijgt vanaf Python 3.11 `NameError: name 'd' is not defined. Did you mean: 'id'?`. De suggestie slaat hier nergens op. Oudere versies geven geen suggestie.
 - Slide 3, 4, 7, 9, 11 en 13 tonen hetzelfde programma in zes standen, met geel wat in die stap is veranderd. Voer beide versies eventueel live uit met invoer 12 om te laten zien dat de uitvoer gelijk is.

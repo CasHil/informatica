@@ -9,10 +9,10 @@ layout: cover
 
 # Een database voor een echte situatie
 
-Practicum: model, regels en vragen
+Kan jouw database elke vraag beantwoorden?
 
 <!--
-Les H2.3, practicum. Vorige les: H2.2 (welk paradigma past bij welke toepassing). Volgende les: H2.4 (de eindopdracht, individueel).
+Les H2.3, practicum. Vorige les: H2.2 (welke soort database past bij welke toepassing?). Volgende les: H2.4 (de eindopdracht, individueel).
 Ik leg klaar: computers met Python (bijvoorbeeld Thonny), één per tweetal, en per tweetal de map met bouw.py, rijen.sql en tabellen_sjabloon.sql (havo). Verder het werkblad H2.3 (één per leerling), wisbordjes, kladpapier of A3 voor het model, briefjes voor het exit-ticket en een pen om af te tekenen.
 Ik test `python3 bouw.py` op één computer. De tweetallen staan vooraf op een lijst bij de deur: typer en meelezer, die per mijlpaal wisselen.
 Dit is een practicumles: de instructie duurt 18 minuten en de rest van de tijd werken de tweetallen.
@@ -82,9 +82,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Testen: een model met vragen
-- Bouwen: een database met regels
-- Omzetten: een pad naar SELECT
+- Een model testen met vragen
+- Een database met regels bouwen
+- Een pad omzetten in een SELECT
 
 </Stagger>
 
@@ -99,16 +99,16 @@ Doel 1 controleren we bij controle 3 en bij mijlpaal 1. Doel 2 bij controle 4 en
 
 # Repaircafé De Schroef
 
-Elke eerste zaterdag repareren vrijwilligers kapotte spullen van bezoekers, aan drie tafels. Het café wil de gegevens bewaren.
+Elke eerste zaterdag repareren vrijwilligers kapotte spullen, aan drie tafels. Het café wil weten:
 
 - Hoeveel spullen bracht elke bezoeker?
 - Hoeveel repareerde elke vrijwilliger?
 - Hoeveel zijn er per ruimte gerepareerd?
 
-Past hier een tabel? Beantwoord het met de drie vragen van vorige les.
+Past hier een database met tabellen?
 
 <!--
-CASUS (0:09 tot 0:10). We kiezen de vorm (30 seconden, de klas antwoordt in koor): "Lijken alle reparaties op elkaar? Ja: dezelfde zes gegevens. Wat gebeurt het vaakst? Tellen per bezoeker, vrijwilliger en ruimte. Hoe erg is een tegenspraak? Erg: dan klopt een telling niet meer. Dus een tabel met regels, zoals in H2.2." De afweging met een ander paradigma schrijft de klas pas in H2.4.
+CASUS (0:09 tot 0:10). We kiezen de vorm (30 seconden). Ik stel de drie vragen van vorige les en de klas antwoordt in koor: "Lijken alle reparaties op elkaar? Ja: dezelfde zes gegevens. Wat gebeurt het vaakst? Tellen per bezoeker, vrijwilliger en ruimte. Hoe erg is een tegenspraak? Erg: dan klopt een telling niet meer. Dus een tabel met regels, zoals in H2.2." De afweging met een ander paradigma schrijft de klas pas in H2.4.
 Het verhaal staat in het werkblad, met alle details: bezoekers, vrijwilligers, tafels (Fietsen in de Hal, Elektronica in Zaal 1, Kleding in Zaal 2), reparaties met voorwerp, datum en uitkomst (gerepareerd, niet gelukt, onderdeel besteld).
 Ik lees het verhaal niet voor, want de leerlingen lezen het zelf tijdens mijlpaal 1. Ik noem alleen de drie vragen van de organisator. "Gerepareerd" bij vraag 2 betekent: uitkomst gerepareerd.
 Ik zeg: "Dit zijn jullie vragen. Elk tweetal bouwt de database die ze kan beantwoorden, en bewijst het."
@@ -116,13 +116,13 @@ Ik zeg: "Dit zijn jullie vragen. Elk tweetal bouwt de database die ze kan beantw
 
 ---
 
-# Drie mijlpalen, en bij elke teken ik af
+# Drie mijlpalen, en elke wordt afgetekend
 
 <script setup lang="ts">
 const stappen = [
   { titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' },
   { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' },
-  { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' },
+  { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'buurtweetal' },
 ]
 </script>
 
@@ -130,9 +130,9 @@ const stappen = [
 
 <!--
 DE ROUTE (0:10 tot 0:11). Er zijn drie mijlpalen. De leerlingen werken met een partner: de typer typt, de meelezer leest het model voor en bedenkt de test. Ze wisselen bij elke mijlpaal.
-Mijlpaal 1: het model op papier, afgetekend door mij. Zonder mijlpaal 1 begint niemand te typen. Ik kijk naar: entiteiten met sleutel, verbanden met 1 en N, en de vragentest op alle drie de vragen.
+Mijlpaal 1: het model op papier, afgetekend door mij. Zonder mijlpaal 1 begint niemand te typen. Waar ik op let, staat in de notities bij mijlpaal 1.
 Mijlpaal 2: tabellen.sql draait zonder fout en rijen.sql staat erin. Een buurtweetal kijkt mee en tekent af. Het buurtweetal zegt: "typ tabellen" en leest de verwijzingen voor.
-Mijlpaal 3: drie foute rijen geweigerd, met de melding erbij, en vraag 1 beantwoord. Ik teken af. Vraag 2 en 3 zijn huiswerk (havo). Vwo doet ze na vraag 1, als er tijd is.
+Mijlpaal 3: drie foute rijen geweigerd, met de melding erbij, en vraag 1 beantwoord. Het buurtweetal tekent af. Vraag 2 en 3 zijn huiswerk (havo). Vwo doet ze na vraag 1, als er tijd is.
 Havo krijgt een sjabloon met gaten voor tabellen.sql; vwo schrijft het zelf. Dit is geen cijfer: het is oefenen voor de eindopdracht van de volgende les.
 Dit plaatje komt bij elke mijlpaal terug.
 -->
@@ -174,7 +174,7 @@ clicks: 1
 
 # Pad met vier tabellen: hoeveel JOINs?
 
-`bezoekers`, `reparaties`, `vrijwilligers`, `tafels`
+`klassen`, `leden`, `uitleningen`, `boeken`
 
 <Keuze :opties="['1', '2', '3', '4']" :goed="2" />
 
@@ -183,7 +183,7 @@ CONTROLE 2 (0:15 tot 0:17, met wij doen). Doel 3. De klas houdt de wisbordjes te
 Goed is C: drie. Een JOIN per stap van het pad, en vier tabellen hebben drie stappen ertussen.
 Wie D kiest, telt de tabellen. Wie B kiest, telt alleen de tabellen na de eerste twee. Wie A kiest, denkt dat alles in één JOIN kan.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, klik 3, en tellen we hardop mee: "FROM, dan een JOIN per stap".
-Wij doen: de klas schrijft samen op het wisbordje de eerste regel van dit pad. Ik vraag: "Welke tabel heeft de verwijzingen?" Goed: FROM reparaties, de tabel in het midden.
+Wij doen: de klas schrijft samen op het wisbordje de eerste regel van dit pad. Ik vraag: "Welke tabel heeft de meeste verwijzingen?" Goed: FROM uitleningen. Die wijst naar leden en naar boeken; leden wijst door naar klassen.
 -->
 
 ---
@@ -204,6 +204,7 @@ CONTROLE 3 (0:17 tot 0:18). Doel 1, de vragentest nu zonder plaatje. De klas hou
 Goed is D. Het model heeft nergens een prijs. Dat is een ontbrekende kolom, geen ontbrekende verwijzing: een pad dat niet kan stoppen, want er is niets om naartoe te lopen.
 Wie A kiest: datum staat in bestellingen. Wie B kiest: tellen per klant kan met klant_id. Wie C kiest: klas staat in klanten en broodje in bestellingen.
 Heeft minder dan 80% het goed, dan nemen we vraag C samen door: welke kolommen heeft de vraag nodig? Staan ze er?
+Controle 3b, mondeling: "bestellingen heeft maar één verwijzing, naar klanten. Is dat een tussentabel, ja of nee?" Goed: nee, een tussentabel heeft twee verwijzingen.
 Daarna zeg ik: "Hierna begint het practicum. Pennen en papier, geen computers."
 -->
 
@@ -211,9 +212,9 @@ Daarna zeg ik: "Hierna begint het practicum. Pennen en papier, geen computers."
 
 # Mijlpaal 1: teken het model op papier
 
-<MijlpalenRij :nu="1" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
+<MijlpalenRij :nu="1" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'buurtweetal' }]" />
 
-- Teken het model, loop de vragen na
+- Opdracht 3: teken en test
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je partner, dan ik
 
@@ -221,10 +222,10 @@ Daarna zeg ik: "Hierna begint het practicum. Pennen en papier, geen computers."
 
 <!--
 PRACTICUM, deel 1 (0:18 tot 0:26). Werkblad opdracht 3. Geen computers. Het tweetal leest het verhaal, tekent het ER-diagram (H1.2) en doet de vragentest met een potlood: bij elke vraag schrijven ze het pad op en kijken ze of het doorloopt.
-Ik loop langs elk tweetal en teken mijlpaal 1 af als: (1) er vier entiteiten met een sleutel zijn, (2) alle lijnen een 1 en een N hebben, (3) het model de tussentabel goed heeft: bezoekers en vrijwilligers horen via reparaties bij elkaar, (4) de drie paden doorlopen. Het lesplan zegt wat ik daarbij zie en wat ik vraag.
-Bij het aftekenen geef ik het namenblad (laatste bladzijde van het werkblad, af te knippen): de namen voor tabellen en kolommen, zodat rijen.sql past. Wie ik niet heb gezien, krijgt het om 0:26 toch. Die tweetallen loop ik tijdens mijlpaal 2 langs.
-Ik zeg de zes punten: wat (het model en de vragentest, daarna mijlpaal 2 en 3), hoe (in het tweetal dat ik heb samengesteld, typer en meelezer; de eerste twee minuten zonder hulp), hoe lang (de timer: acht, elf en zeven minuten), hulp (partner, ik), het werk (ik teken de mijlpalen af, er is geen cijfer, en huiswerk doe je thuis) en klaar (een vierde vraag voor het café bedenken en zijn pad volgen).
-Wie bij controle 3 of 4 een fout antwoord had, werkt eerst met mij aan het model van het bord. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Ik loop langs de tweetallen en teken mijlpaal 1 af. Ik kijk naar vier dingen: elke entiteit heeft een sleutel; elke lijn heeft een 1 en een N; de reparatie verbindt bezoeker en vrijwilliger en heeft voorwerp, datum en uitkomst; alle drie de paden lopen door.
+Bij het aftekenen geef ik het namenblad (laatste bladzijde van het werkblad, af te knippen): de namen voor tabellen en kolommen, zodat rijen.sql past. Wie ik om 0:26 niet heb gezien, krijgt het namenblad en kijkt zijn eigen model daarmee na.
+Ik zeg de zes punten: wat (het model en de vragentest, daarna mijlpaal 2 en 3), hoe (in het tweetal dat ik heb samengesteld, typer en meelezer; de eerste twee minuten zonder hulp), hoe lang (de timer: acht, elf en zeven minuten), hulp (partner, ik), het werk (de mijlpalen worden afgetekend, er is geen cijfer, en huiswerk doe je thuis) en klaar (een vierde vraag voor het café bedenken en zijn pad volgen).
+Wie bij controle 2 of 3 een fout antwoord had, werkt eerst met mij aan het model van het bord. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik start de timer op 8 minuten. Wie klaar en afgetekend is, begint met opdracht 4a op papier (de volgorde van de rijen) en wacht tot 0:28 met de computer.
 -->
 
@@ -248,10 +249,10 @@ De computers gaan aan en de typers wisselen van plek.
 
 # Mijlpaal 2: laat de database draaien
 
-<MijlpalenRij :nu="2" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
+<MijlpalenRij :nu="2" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'buurtweetal' }]" />
 
-- Schrijf tabellen.sql met regels
-- Typ nieuw, dan @tabellen.sql
+- Opdracht 4: schrijf tabellen.sql
+- Typ in bouw.py: nieuw, @tabellen.sql
 - Typ @rijen.sql, dan tabellen
 
 <Timer :minuten="11" />
@@ -268,9 +269,9 @@ Wie na 11 minuten niet draait, gaat tijdens deel 3 samen met mij verder. Mijlpaa
 
 # Mijlpaal 3: bewijs dat het werkt
 
-<MijlpalenRij :nu="3" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'docent' }]" />
+<MijlpalenRij :nu="3" :stappen="[{ titel: 'Het model op papier', tijd: '8 minuten', tekent: 'docent' }, { titel: 'De database draait', tijd: '11 minuten', tekent: 'buurtweetal' }, { titel: 'Regels en vragen getest', tijd: '7 minuten', tekent: 'buurtweetal' }]" />
 
-- Probeer drie foute rijen
+- Opdracht 5: typ drie foute rijen
 - Lees elke melding hardop
 - Beantwoord vraag 1 met een SELECT
 
@@ -279,7 +280,7 @@ Wie na 11 minuten niet draait, gaat tijdens deel 3 samen met mij verder. Mijlpaa
 <!--
 PRACTICUM, deel 3 (0:39 tot 0:46). Werkblad opdracht 5. Drie foute rijen (staan op het werkblad, zonder uitkomst): een reparatie van een vrijwilliger die niet bestaat, een vrijwilliger zonder tafel, een tweede tafel met naam Kleding. De klas voorspelt eerst welke melding komt en typt dan: FOREIGN KEY, NOT NULL, UNIQUE.
 Dan vraag 1: SELECT met één JOIN, COUNT en GROUP BY. Vraag 2 en 3 zijn huiswerk (havo), of komen na vraag 1 (vwo, als er tijd is).
-Ik teken af bij elk tweetal: de drie meldingen staan op het scherm en een leerling legt uit welke regel elke melding afdwong. Ik vraag de ene leerling: "Welk pad loopt vraag 1?" en de andere: "Waarom staat er GROUP BY?"
+Het buurtweetal tekent af: de drie meldingen en de uitkomst van vraag 1 staan op het scherm. Ik vraag bij een paar tweetallen de ene leerling: "Welk pad loopt vraag 1?" en de andere: "Waarom staat er GROUP BY?"
 -->
 
 ---
@@ -289,7 +290,8 @@ Ik teken af bij elk tweetal: de drie meldingen staan op het scherm en een leerli
 1. Wat ontbreekt in het model?
 2. In welke volgorde vul je de tabellen?
 3. Schrijf de JOIN-regels voor het pad.
-De volledige vragen staan onderaan je werkblad.
+
+De hele vragen staan op je werkblad.
 
 <!--
 AFSLUITING (0:46 tot 0:49). Op een briefje, alleen, naam erop, inleveren bij de deur. De vragen staan ook op het werkblad, vóór het namenblad.
@@ -307,6 +309,8 @@ layout: end
 # Volgende les: de eindopdracht
 
 Dezelfde stappen, nu alleen, met een eigen situatie
+
+Thuis havo: 5c en 5d. Vwo: 5c, 5d en 6.
 
 <!--
 VOORUITBLIK (0:49 tot 0:50). In H2.4 kiest iedereen een eigen situatie en maakt model, database en vragen, plus een verantwoording met een afweging tegenover een ander databaseparadigma. De beoordeling met niveaus staat op het werkblad van H2.4.

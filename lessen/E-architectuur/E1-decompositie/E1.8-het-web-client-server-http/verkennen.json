@@ -3,7 +3,7 @@
     "component": "HttpGesprek",
     "slug": "verzoek-en-antwoord-http",
     "titel": "Verzoek en antwoord (HTTP)",
-    "intro": "Je browser en een server praten met **HTTP**: de browser stuurt een verzoek, de server een antwoord, allebei in gewone tekst. Links staat het verzoek, rechts het antwoord. Klik op **Volgende**: bij elke stap licht een stukje op, met eronder wat het betekent.",
+    "intro": "Wat zegt je browser tegen een website? Links zie je straks het bericht van de browser, rechts dat van de server. Klik op **Start** en lees wat er oplicht.",
     "opdrachten": [
       {
         "vraag": "Ga naar stap 2. Welke drie dingen staan er in de eerste twee regels van het verzoek?",
@@ -42,7 +42,7 @@
     "component": "UrlDelen",
     "slug": "de-delen-van-een-url",
     "titel": "De delen van een URL",
-    "intro": "Een **URL** is het adres van één pagina op het web, zoals https://www.example.nl/nieuws/sport.html. Hij bestaat uit drie delen: het schema, de host en het pad. Klik op **Volgende**: elke klik laat één deel zien.",
+    "intro": "Uit welke delen bestaat een webadres? Je ziet één **URL**, het adres van een pagina. Klik op **Start**: elke klik laat één deel zien.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst welke drie delen er in `https://www.example.nl/nieuws/sport.html` zitten. Klik daarna door tot het einde.",
@@ -73,7 +73,7 @@
     "component": "Waterval",
     "slug": "het-laden-van-een-webpagina",
     "titel": "Het laden van een webpagina",
-    "intro": "Een webpagina bestaat uit meer bestanden, zoals een stijlblad en plaatjes, en de browser vraagt elk bestand apart op. Elke rij is één verzoek; de balk laat zien hoe lang het duurt. Klik op **Volgende** en lees onder het overzicht wat de browser doet.",
+    "intro": "Hoe vaak moet je browser iets vragen voor één pagina? Elke rij is iets dat de browser vraagt, de balk is de tijd. Klik op **Start** en lees wat er gebeurt.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoeveel verzoeken kost het openen van één pagina? Klik door tot het einde.",

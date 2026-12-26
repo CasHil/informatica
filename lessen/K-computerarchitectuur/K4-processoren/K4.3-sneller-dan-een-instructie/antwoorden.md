@@ -1,4 +1,4 @@
-# Antwoorden K4.3: Sneller dan één instructie tegelijk
+# Antwoorden K4.3: Snellere processors: pijplijn en meer kernen
 
 De Python-uitkomsten komen uit de functie van opdracht 6. Het aantal instructies en sprongen van de lussen komt uit `machine.py` van K3.3.
 
@@ -113,6 +113,16 @@ def klokslagen(spoor):
 **f.** (T2) Ongeveer 2,3 keer (249 / 107). Meer dan 3 keer kan nooit. Zonder sprongen zouden 83 instructies 85 klokslagen kosten, bijna 3 keer sneller; de sprongen drukken de winst.
 
 Veelgemaakte fout: `range(len(spoor))` in plaats van `range(len(spoor) - 1)`. Dan geeft `spoor[i + 1]` de fout `IndexError: list index out of range`.
+
+## Opdracht 7
+
+De lus gaat n keer rond: 8n + 3 instructies. Zonder pijplijn kost dat 24n + 9 klokslagen.
+
+**a.** (T2) Zonder gokken neemt de machine n + 1 sprongen: 8n + 3 + 2 + 2 × (n + 1) = **10n + 7**.
+
+**b.** (I) Nee. 24n + 9 is altijd minder dan 2,5 × (10n + 7) = 25n + 17,5. De factor komt steeds dichter bij 2,4.
+
+**c.** (I) Ja, vanaf 3 rondes. Met gokken kost het 8n + 7. Bij n = 2 is het 57 : 23 = 2,48, bij n = 3 is het 81 : 31 = 2,6.
 
 ## Controlemomenten en exit-ticket
 

@@ -1,4 +1,4 @@
-# Lesplan R2.7: Rekenfouten die oplopen
+# Lesplan R2.7: Afrondingsfouten die oplopen
 
 Tel tien keer 0,1 bij elkaar op. Is dat 1? Volgens de computer niet helemaal. Het scheelt bijna niets, tot je het een miljoen keer doet. Je vwo-leerlingen schatten hoe snel zo'n foutje groeit en zien dat een lus er zelfs een ronde te veel door kan draaien. Daarna herschrijven ze hun code zo dat de fout zich niet meer opstapelt.
 
@@ -21,7 +21,7 @@ Tel tien keer 0,1 bij elkaar op. Is dat 1? Volgens de computer niet helemaal. He
 Aan het eind van de les kan de leerling:
 
 1. de afwijking van een herhaalde optelling **berekenen** met `abs(som - verwacht)` (toepassen). Je ziet het aan die regel in het exit-ticket.
-2. **uitleggen** waarom `while t < grens` met een kommastap soms een ronde te veel draait (begrijpen). Je ziet het aan de uitleg waarom `while t < 0.8` negen keer draait.
+2. **uitleggen** waarom `while t < grens` met een kommastap soms een ronde te veel draait (begrijpen). Je ziet het aan de uitleg waarom `while t < 1.1` twaalf keer draait.
 3. een tijdlus **herschrijven** met een stapteller, `round(duur / dt)` en `for stap in range(...)`, zodat de fout niet oploopt (toepassen). Je ziet het aan de herschreven lus in het exit-ticket.
 
 De doelen komen op slide 6, nadat de klas zelf heeft gezien dat de fout veel sneller groeit dan het aantal stappen.
@@ -36,7 +36,7 @@ De doelen komen op slide 6, nadat de klas zelf heeft gezien dat de fout veel sne
 | 0:12 | Uitleg stap 1 | 7 en 8 | De som stap voor stap, controle 1 | Voorspelt, schrijft een letter op |
 | 0:16 | Uitleg stap 2 en voordoen | 9, 10 en 11 | Laat het aantal stappen voorspellen, doet de tijdlijn voor, controle 2 | Voorspelt, schrijft een letter op |
 | 0:21 | Uitleg stap 3 | 12, 13 en 14 | Vermenigvuldigen, de stapteller, controle 3 | Voorspelt, schrijft een letter op |
-| 0:25 | Begeleide inoefening | 15 | Opdracht 1: a voor, b samen, c alleen | Werkblad opdracht 1, controle 4 |
+| 0:25 | Begeleide inoefening | 15 | Deelt werkblad uit; a voor, b samen, c alleen | Werkblad opdracht 1, controle 4 |
 | 0:30 | Zelfstandig werken | 16 | Loopt rond, begint bij wie twijfelde | Opdracht 2 en 3 op de computer |
 | 0:46 | Afsluiting | 17 en 18 | Exit-ticket | Vult het briefje in |
 
@@ -70,16 +70,11 @@ Tweede vraag, mondeling: "Hoe vaak draait `for stap in range(10)`?" Tien keer, m
 
 **Slide 4, 6 minuten.** Laat eerst schatten: "Na een miljoen keer 0,1 optellen: hoe ver zit je naast 100000?" Laat bij elke rij een leerling de afwijking schatten en klik dan. Wijs op de exponenten: −16, −14, −12, −10, −8, −6. Zeg nog niets over de oorzaak; na de laatste rij beschrijft een leerling het patroon.
 
-**Slide 5, 30 seconden.** De klas zegt de ontdekking: "Tien keer zoveel stappen, honderd keer zoveel fout." Zeg erbij dat het een ruwe regel is: bij deze som ligt de factor tussen 70 en 180.
+**Slide 5, 30 seconden.** De klas zegt de ontdekking: "In deze som geven tien keer zoveel stappen ongeveer honderd keer zoveel fout." Zeg erbij dat het een ruwe regel is: de factor ligt tussen 70 en 180.
 
 **Slide 7, 3 minuten.** Laat bij elke klik eerst het getal voorspellen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Na één stap is de som 0.1. Ook dat is al afgerond, maar het is het dichtst bij 0,1." |
-| 2 | "Na drie stappen zie je de afronding: 0.30000000000000004. Dat is nu mijn som, niet 0,3." |
-| 3 | "Na acht stappen zit ik eronder. Elke stap telt 0,1 bij de som die er al staat en rondt weer af. De fouten van eerdere stappen zitten in de som." |
-| 4 | "Na tien stappen: 0.9999999999999999. Geen enkele stap was grof fout, maar samen maken ze het verschil." |
+De zinnen per klik staan in de notities.
 
 **Slide 12, 2 minuten.** De rechterkolom laat zien hoe ver *aantal keer 0,1* ernaast zit: bij deze zes aantallen precies 0. "Bij vermenigvuldigen rond je één keer af, bij optellen elke stap opnieuw." Zeg erbij dat vermenigvuldigen niet altijd precies is (`3 * 0.1` is 0.30000000000000004), maar dat de fout niet groeit.
 
@@ -87,11 +82,7 @@ Tweede vraag, mondeling: "Hoe vaak draait `for stap in range(10)`?" Tien keer, m
 
 **Slide 9 en 10, 4 minuten.** Laat op slide 9 iedereen opschrijven hoeveel stappen de lus doet; de meesten zeggen 10. Loop op slide 10 de tijdlijn door en noem bij elke klik de waarde van `t`. Ga rustig bij klik 1, 2, 10 en 11, sneller daartussen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 tot 9 | "Stap k. `t` is nu dit. Is dat kleiner dan 1,0? Ja, dus nog een ronde." |
-| 10 | "Stap 10. Het zou 1,0 moeten zijn, maar `t` is 0.9999999999999999. Is dat kleiner dan 1,0? Ja! Dus nog een ronde." |
-| 11 | "Stap 11. `t` is 1.0999999999999999. Nu pas stopt de lus: elf stappen in plaats van tien." |
+De zinnen per klik staan in de notities.
 
 Zeg tot slot: "Een simulatie van één seconde draait nu 1,1 seconde." Haakt iemand af, ga dan terug naar slide 7.
 
@@ -107,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1b | 8 | Een simulatie geeft 4,41 m en de meting is 4,9 m. Is dat de afwijking van vandaag? (ja of nee) | Nee | 1 | Zeg: vandaag meet je het verschil tussen een som en het getal dat het moet zijn |
 | 2 | 11 | Hoe vaak draait `while t < 0.8` met tijdstap 0,1? | C (9) | 2 | Terug naar slide 10, klik 8 |
 | 2b | 11 | Is één ronde van de lus hetzelfde als één seconde simulatietijd? (ja of nee) | Nee | 2 | Zeg: een ronde is één keer het blok; bij dt = 0,1 is dat een tiende seconde |
-| 3 | 14 | Welke lus telt bij elke grens goed? | B (`range(round(grens / dt))`) | 3 | Terug naar slide 13, noem de drie fouten |
+| 3 | 14 | Welke lus doet altijd het juiste aantal ronden? | B (`range(round(grens / dt))`) | 3 | Terug naar slide 13, noem de drie fouten |
 | 4 | 15 | Opdracht 1c: hoeveel ronden bij grens 0,5? | 5 | 2 | Opdracht 1c samen doen |
 
 Wat een fout antwoord betekent:
@@ -125,7 +116,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 16 minuten.** Begin pas als controle 3 en 4 goed gingen; doe anders eerst opdracht 1c samen. Zet de computers vooraf aan; opstarten kost ongeveer 2 minuten.
 
-Iedereen maakt opdracht 2 en 3 (samen ongeveer 14 minuten). Wie klaar is, gaat door met opdracht 5 (extra). De eerste twee minuten werkt iedereen alleen.
+Iedereen maakt opdracht 2 en 3 (samen ongeveer 14 minuten). Wie klaar is, gaat door met opdracht 5 of 7 (extra). De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint achter op het werkblad, dan de buur, dan jij.
 
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
@@ -134,8 +125,9 @@ Iedereen maakt opdracht 2 en 3 (samen ongeveer 14 minuten). Wie klaar is, gaat d
 | 4 | De vallende bal: wat kost een ronde te veel? | huiswerk | huiswerk |
 | 5 | `sum`, `math.fsum` en grote getallen | niet | als je klaar bent; anders thuis |
 | 6 | Andere tijdstappen dan 0,1 | huiswerk | huiswerk |
+| 7 | De ronde te veel voorspellen | extra | extra |
 
-Huiswerk: opdracht 4 en 6, samen ongeveer 20 minuten. Opdracht 2e (100 miljoen stappen) duurt een paar seconden: zeg dat de computer even bezig is.
+Huiswerk: opdracht 4 en 6, samen ongeveer 20 minuten. Wie thuis geen computer heeft, doet ze in een tussenuur op school. Opdracht 2e (100 miljoen stappen) duurt een paar seconden: zeg dat de computer even bezig is.
 
 Begin bij wie bij controle 3 of 4 fout zat, met opdracht 1c en de tabel van `t` erbij. Vraag bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 3d "Wat is je volgende stap?".
 
@@ -144,8 +136,8 @@ Begin bij wie bij controle 3 of 4 fout zat, met opdracht 1c en de tabel van `t` 
 **Slide 17, 4 minuten.** Op een briefje met naam, inleveren bij de deur:
 
 1. Schrijf de regel die de afwijking van `som` ten opzichte van 100000.0 uitrekent. (doel 1; goed: `abs(som - 100000.0)`)
-2. Waarom draait `while t < 0.8` met tijdstap 0,1 negen keer? (doel 2; goed: de som wordt elke ronde afgerond, en na 8 ronden is `t` 0.7999999999999999, kleiner dan 0,8)
-3. Herschrijf die lus met een stapteller. (doel 3; goed: `for stap in range(round(0.8 / 0.1))` met `t = (stap + 1) * 0.1`)
+2. `while t < 1.1` met tijdstap 0,1 draait 12 keer. Hoe kan dat? (doel 2; goed: na 11 ronden is `t` 1.0999999999999999, kleiner dan 1,1, dus komt er een ronde bij)
+3. Herschrijf die lus met een stapteller. (doel 3; goed: `for stap in range(round(1.1 / 0.1))` met `t = (stap + 1) * 0.1`)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Wie alleen "kommagetallen zijn onnauwkeurig" schrijft, mist het oplopen. Heeft minder dan 80% vraag 2 goed, begin dan de volgende les met die leerlingen met de vraag hoeveel stappen er waren.
 
@@ -172,8 +164,8 @@ Deze les is alleen voor vwo; havo slaat hem over.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Slide 4, 10 en 12 zijn animaties: bedien ze in het venster dat de klas ziet.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python 3.11 of nieuwer, bijvoorbeeld Thonny. De getallen zijn nagerekend met Python 3.15. Alleen `sum([0.1] * 10)` in opdracht 5a verschilt per versie: 1.0 vanaf 3.12, 0.9999999999999999 daarvoor. De lussen geven op elke versie hetzelfde.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit bij slide 15: het verklapt de ronde te veel. Slide 4, 10 en 12 zijn animaties: bedien ze in het venster dat de klas ziet.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Per leerling een computer met Python 3.11 of nieuwer, bijvoorbeeld Thonny. De getallen zijn nagerekend met Python 3.15. Alleen `sum([0.1] * 10)` in opdracht 5a verschilt per versie: 1.0 vanaf 3.12, 0.9999999999999999 daarvoor. De lussen geven op elke versie hetzelfde.
 - De getallen op slide 4, 10 en 12 zijn naast Python gelegd en gelijk.
 - Opdracht 4 gebruikt de bal van R1.3, zodat de leerlingen hun 4,41 m terugzien.

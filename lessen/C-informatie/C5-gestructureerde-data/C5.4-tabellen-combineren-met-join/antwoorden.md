@@ -1,4 +1,4 @@
-# Antwoorden C5.4: Tabellen combineren met JOIN
+# Antwoorden C5.4: SQL: tabellen combineren met JOIN
 
 Alle uitkomsten zijn uitgevoerd op `schooldb.sql` (SQLite 3, via Python `sqlite3`). Zonder `ORDER BY` ligt de volgorde van de rijen niet vast: een andere volgorde is niet fout.
 
@@ -204,11 +204,15 @@ WHERE cijfers.cijfer_id IS NULL;
 
 2 rijen. Zet je `cijfers.vak_id = 1` in `WHERE` in plaats van in `ON`, dan krijg je geen enkele rij: `WHERE` filtert de rijen nadat de JOIN klaar is, en een rij zonder partner heeft geen `vak_id`. Verder dan dit gaat de les niet; daarom staat de tip in de opdracht.
 
+**e.** (I) `GROUP BY leerlingen.leerling_id, leerlingen.voornaam`. Dan krijgt elke Sam een eigen rij.
+
 ## Opdracht 6
 
 **a.** (T1) Controle van de aantallen: 2a 4 rijen, 2b 8, 2c 3, 3a 3, 3b 32, 4a 3, 4c 6, 4d 3, 5a 4, 5d 2.
 
 **b.** (T1) Een afwijkend aantal betekent meestal: een ON-regel met twee verkeerde kolommen, een vergeten ON-regel (te veel rijen) of een vergeten JOIN (een kolom die niet bestaat).
+
+**c.** (I) Ja. Met de sleutel heeft elk cijfer precies één partner: 24 rijen. Is de ON-regel voor meer dan één rij waar, dan krijgt een cijfer meer partners. Bijvoorbeeld `JOIN vakken ON vakken.vak_id <= cijfers.vak_id` geeft 46 rijen (10 keer 1, 6 keer 2 en 8 keer 3), en `ON cijfers.cijfer > 0` geeft 96 rijen (24 keer 4). Goed is elke ON-regel met een kloppende voorspelling.
 
 ## Exit-ticket
 
@@ -222,4 +226,4 @@ WHERE cijfers.cijfer_id IS NULL;
 - ON vergeten: te veel rijen (4 keer 8 is 32).
 - Een kolomnaam die in twee tabellen bestaat zonder tabelnaam: `ambiguous column name`.
 - De tabel vergeten waar de voorwaarde in staat: `no such column: leerlingen.voornaam`.
-- Denken dat een JOIN gegevens "verplaatst". Een JOIN verandert niets aan de tabellen; het resultaat is een nieuwe tabel die alleen bestaat zolang je hem bekijkt.
+- Denken dat een JOIN gegevens "verplaatst". Een JOIN verandert niets aan de tabellen; het resultaat is een antwoord dat je niet bewaart.

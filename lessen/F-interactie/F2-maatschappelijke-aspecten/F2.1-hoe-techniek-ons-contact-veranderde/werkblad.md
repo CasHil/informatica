@@ -2,23 +2,25 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je vergelijkt brief, telefoon, chat en andere middelen, en ziet wat ze met ons contact doen.
+
 Noor en Sam wonen in verschillende steden. Je kijkt hoe Noor contact heeft met Sam, met zes middelen.
 
 ## De zes kaarten
 
 Knip de kaarten uit. Per tweetal is één set genoeg.
 
-**Kaart 1: Brief.** Noor schrijft een brief aan Sam en gooit hem in de brievenbus. Op de envelop staat het adres van het huis waar Sam woont. Een bezorger brengt de brief. Dat duurt een paar dagen. Sam bewaart de brief in een la.
+**Kaart Chat.** Noor stuurt een bericht in de groepschat van de klas. Dertig mensen zien het binnen seconden. Het staat op alle toestellen, ook op de computers van het bedrijf achter de app. Iedereen kan het doorsturen of er een schermafbeelding van maken.
 
-**Kaart 2: Telegram.** Noor geeft een korte tekst af op het telegraafkantoor. Elk woord kost geld. Een medewerker stuurt de tekst met elektrische signalen naar het kantoor in Sams stad. Daar schrijft iemand hem op en een bezorger brengt het papier naar het huis van Sam. Dat duurt minuten tot uren. Het papier blijft in huis.
+**Kaart Telefoon.** Noor kiest het nummer van het huis van Sam. Het toestel in de gang rinkelt. Wie opneemt, praat direct met Noor, ook al is dat niet Sam. Is er niemand thuis, dan lukt het niet. Na het gesprek is er niets bewaard.
 
-**Kaart 3: Telefoon.** Noor kiest het nummer van het huis van Sam. Het toestel in de gang rinkelt. Wie opneemt, praat direct met Noor, ook al is dat niet Sam. Is er niemand thuis, dan lukt het niet. Na het gesprek is er niets bewaard.
+**Kaart Brief.** Noor schrijft een brief aan Sam en gooit hem in de brievenbus. Op de envelop staat het adres van het huis waar Sam woont. Een bezorger brengt de brief. Dat duurt een paar dagen. Sam bewaart de brief in een la.
 
-**Kaart 4: Sms.** Noor tikt een bericht van hoogstens 160 tekens en stuurt het naar het nummer van Sams mobiele telefoon. Sam leest het binnen seconden, waar hij ook is, en antwoordt wanneer het hem uitkomt. Het bericht blijft op de telefoon van Noor en van Sam staan.
+**Kaart Videobellen.** Noor en Sam praten met beeld en geluid, ook met meer mensen in één gesprek. Ze zien elkaars gezicht en het gaat live. Als niemand een opname start, blijft er na afloop niets over.
 
-**Kaart 5: Chat.** Noor stuurt een bericht in de groepschat van de klas. Dertig mensen zien het binnen seconden. Het staat op alle toestellen, ook op de computers van het bedrijf achter de app. Iedereen kan het doorsturen of er een schermafbeelding van maken.
+**Kaart Sms.** Noor tikt een bericht van hoogstens 160 tekens en stuurt het naar het nummer van Sams mobiele telefoon. Sam leest het binnen seconden, waar hij ook is, en antwoordt wanneer het hem uitkomt. Het bericht blijft op de telefoon van Noor en van Sam staan.
 
-**Kaart 6: Videobellen.** Noor en Sam praten met beeld en geluid, ook met meer mensen in één gesprek. Ze zien elkaars gezicht en het gaat live. Als niemand een opname start, blijft er na afloop niets over.
+**Kaart Telegram.** Noor geeft een korte tekst af op het telegraafkantoor. Elk woord kost geld. Een medewerker stuurt de tekst met elektrische signalen naar het kantoor in Sams stad. Daar schrijft iemand hem op en een bezorger brengt het papier naar het huis van Sam. Dat duurt minuten tot uren. Het papier blijft in huis.
 
 ## Opdracht 1: welk middel kwam het eerst?
 
@@ -38,12 +40,12 @@ Zet de zes middelen in de volgorde waarin ze opkwamen, van eerst naar laatst. Go
 
 | kaart | snelheid | bereik | blijvendheid |
 | --- | --- | --- | --- |
-| 1 Brief | | | |
-| 2 Telegram | | | |
-| 3 Telefoon | | | |
-| 4 Sms | | | |
-| 5 Chat | | | |
-| 6 Videobellen | | | |
+| Chat | | | |
+| Telefoon | | | |
+| Brief | | | |
+| Videobellen | | | |
+| Sms | | | |
+| Telegram | | | |
 
 **b.** Welke rij verbaasde je? Leg uit waarom.
 
@@ -119,9 +121,9 @@ Soms wilden mensen iets en kwam de techniek daarna: dat heet **market pull**. So
 
 **a.** Zet **PU** (pull) of **PS** (push) bij elke uitvinding.
 
-**b.** Schrijf bij één van de vier uitvindingen een reden.
+**b.** Schrijf bij elke uitvinding de reden: vroeg iemand erom voordat het er was?
 
-| uitvinding | PU of PS | reden (bij één van de vier) |
+| uitvinding | PU of PS | reden |
 | --- | --- | --- |
 | Internetwinkelen | | |
 | Tablet | | |
@@ -139,3 +141,32 @@ Soms wilden mensen iets en kwam de techniek daarna: dat heet **market pull**. So
 **e.** Is wat je bij c en d schreef iets wat de techniek kan, of iets wat mensen ervan maken?
 
 ........................................................................................................
+
+## Opdracht 8: waarom bestaat de brief nog? (extra)
+
+Chat krijgt bij alle drie de vragen een 3. Toch worden er nog brieven verstuurd.
+
+**a.** Noem een bericht dat je nu nog per brief krijgt.
+
+**b.** Waarom gaat dat niet per chat? Leg uit met de drie vragen, of met een vraag die ontbreekt.
+
+**c.** Wint een nieuw middel dus altijd van het oude? Schrijf je antwoord in twee zinnen.
+
+.......................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Welke middelen konden je opa en oma als kind al gebruiken?
+- **Opdracht 2, hint 1.** Zoek in de kaart de zin over tijd, de zin over wie het krijgt en de zin over bewaren.
+- **Opdracht 2, hint 2.** Kaart Brief: "een paar dagen" hoort bij snelheid. Welk cijfer staat daarbij?
+- **Opdracht 3, hint 1.** Lees de drie zinnen boven vraag a. Elke zin hoort bij één vraag.
+- **Opdracht 3, hint 2.** Bij b: denk aan je laatste e-mail. Wat deed je anders dan in een chat?
+- **Opdracht 4, hint 1.** Vraag je af: kun je dit zien op het toestel, of moet je het aan mensen vragen?
+- **Opdracht 5, hint 1.** Beantwoord voor je middel eerst: wanneer heeft de ander het, wie krijgt het, waar blijft het?
+- **Opdracht 6, hint 1.** Stel je twee groepen voor, met en zonder smartphone. Wat tel je bij allebei?
+- **Opdracht 6, hint 2.** Bij b: wat is er de laatste jaren nog meer veranderd voor jongeren?
+- **Opdracht 6, hint 3.** Bij c, begin zo: "De twee komen vaker samen voor. Maar dat zegt nog niet dat ..."
+- **Opdracht 7, hint 1.** Vraag bij elke uitvinding: vroeg iemand erom voordat het er was?
+- **Opdracht 8, hint 1.** Kijk eens wat er bij jou thuis op de mat valt.

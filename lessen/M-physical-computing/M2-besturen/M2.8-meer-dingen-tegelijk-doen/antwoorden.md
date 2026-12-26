@@ -1,4 +1,4 @@
-# Antwoorden M2.8: Meer dingen tegelijk doen
+# Antwoorden M2.8: Meer taken tegelijk op één processor
 
 Alle getallen komen uit de rapporten van de simulatie (`sim_microbit.py` van M1.1 met `taken_wereld.py`, 7000 ms).
 
@@ -20,7 +20,7 @@ Rij a tot en met e: (T1).
 Veelgemaakte fouten:
 
 - Bij c `500` als verschil: de leerling vergeet dat `laatste_knipper` bij b is bijgewerkt.
-- Bij d `laatste_knipper` blijft 500: bijwerken vergeten (zelfde fout als moment 1 antwoord B).
+- Bij d `laatste_knipper` blijft 500: bijwerken vergeten (zelfde fout als moment 1 antwoord C).
 - Bij f twee wissels: de leerling denkt dat het programma de gemiste wissel inhaalt. Het programma kijkt alleen naar het verschil met de laatste keer.
 
 ## Opdracht 2
@@ -36,7 +36,7 @@ a. (T1)
 | knop 5207 tot 6400 ms | gezien na 793 ms (te laat) | gezien na 3 ms (op tijd) | gezien na 3 ms (op tijd) |
 
 - b. (T1) `taken_1_slaap.py` en `taken_3_trage_sensor.py`. De voorspelling bij a is eigen werk en telt alleen als ze vooraf is opgeschreven.
-- c. (T2) Het programma kijkt het programma maar één keer per seconde naar de knop (bij 4000 en 5000 ms); de druk valt tussen die twee blikken. (Bij taken_3 zit het programma tussen 4000 en 4770 ms in `sleep(750)` en ziet het de druk van 100 ms ook niet.)
+- c. (T2) Het programma kijkt maar één keer per seconde naar de knop (bij 4000 en 5000 ms); de druk valt tussen die twee blikken. (Bij taken_3 zit het programma tussen 4000 en 4770 ms in `sleep(750)` en ziet het de druk van 100 ms ook niet.)
 - d. (T2) Als de sensor meet (`sleep(750)`), blijft de lamp in dezelfde stand tot de meting klaar is. Daarna wisselt hij pas. Bijvoorbeeld rond 3780 en 4780 ms: 1000 ms ertussen.
 - e. (T2) In `taken_1_slaap.py` slaapt het programma 500 ms achter elkaar. In `taken_2_klok.py` kijkt het steeds op de klok (`running_time()`) en houdt het bij wanneer de lamp voor het laatst wisselde; de enige `sleep` is 10 ms.
 - f. (T2) 27 wissels, elke 250 ms; de knop blijft op tijd (gezien na 7, 5 en 3 ms). De lamp verandert, de knop niet: elke taak heeft een eigen klok.
@@ -76,10 +76,12 @@ d. (I) Het programma kijkt elke ronde naar de knop, ook als een andere taak aan 
 
 ## Opdracht 6 (extra)
 
-Niet op een echte micro:bit geprobeerd (nakijken). Verwachting:
+Niet op een echte micro:bit geprobeerd. Verwachting:
 
 - a. (T1) Bij `sleep(10)` gaat het noodstoplampje bij elke druk aan, ook bij een heel korte.
 - b. (T1) Bij `sleep(1000)` blijft de lamp een seconde in dezelfde stand. Knop A reageert pas na hooguit een seconde, of bij een korte druk helemaal niet.
+
+- c. (I) Ja, bijvoorbeeld `sleep(110)`: de drukken worden gezien na 17, 5 en 3 ms. Veilig is dat niet. De kortste druk duurt 95 ms. Een ronde van 110 ms kan er net omheen vallen; hier is het geluk. Bij `sleep(130)` wordt die druk gemist.
 
 ## Exit-ticket
 

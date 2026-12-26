@@ -3,7 +3,7 @@
     "component": "Galgje",
     "slug": "letters-zoeken-in-een-woord",
     "titel": "Letters zoeken in een woord",
-    "intro": "Elk teken van een woord zit in een eigen vakje, met de index eronder. Kies letters en raad het woord. Zet **Toon hoe de computer zoekt** aan om te zien welke vakjes de computer bekijkt.",
+    "intro": "Hoeveel vakjes bekijkt de computer voor één letter? Raad het woord met de letters. Zet **Toon hoe de computer zoekt** aan en kijk mee.",
     "instellingen": {
       "maxFout": {
         "label": "Hoeveel fouten mag je maken?",
@@ -48,7 +48,7 @@
     "dia": 6,
     "slug": "een-tekst-is-een-rij-tekens",
     "titel": "Een tekst is een rij tekens",
-    "intro": "Een tekst werkt bijna zoals een lijst. Hier is `woord = \"banaan\"`. Bedenk eerst het antwoord en klik dan op **Volgende**.",
+    "intro": "Werkt een tekst hetzelfde als een lijst? Hier is `woord = \"banaan\"`. Bedenk eerst het antwoord en klik dan op **Start**.",
     "opdrachten": [
       {
         "vraag": "Wat geven `woord[0]` en `woord[3]`?",
@@ -80,7 +80,7 @@
     "dia": 8,
     "slug": "door-een-tekst-lopen",
     "titel": "Door een tekst lopen",
-    "intro": "Dit programma telt hoeveel a's er in `banaan` zitten. Rechts staat de tekst als rij vakjes, met de index eronder. Klik op **Volgende** en let op `teken` en `aantal`.",
+    "intro": "Hoe telt de computer de a's in `banaan`? Rechts staat het woord in vakjes. Klik op **Start** en let op `teken` en `aantal`.",
     "opdrachten": [
       {
         "vraag": "Welke tekens krijgt `teken`, en in welke volgorde?",
@@ -194,7 +194,7 @@
     "dia": 10,
     "slug": "een-tekst-opbouwen",
     "titel": "Een nieuwe tekst opbouwen",
-    "intro": "Een tekst kun je niet veranderen. Wil je een andere tekst, dan bouw je een nieuwe op. Klik op **Volgende** en kijk hoe `beeld` elke ronde langer wordt.",
+    "intro": "Hoe maakt de computer de streepjes van galgje? Hij bouwt een nieuwe tekst, `beeld`. Klik op **Start** en kijk wat erbij komt.",
     "opdrachten": [
       {
         "vraag": "Waarmee begint `beeld`, en wat gebeurt er in elke ronde?",
@@ -226,7 +226,7 @@
     "dia": 12,
     "slug": "tekstmethodes-upper-en-lower",
     "titel": "De methoden upper en lower",
-    "intro": "Een methode roep je aan met een punt achter een waarde, zoals `naam.upper()`. Hier is `naam = \"Sam\"`. Bedenk eerst het antwoord en klik dan op **Volgende**.",
+    "intro": "Verandert `naam.upper()` de tekst in `naam`? Hier is `naam = \"Sam\"`. Bedenk eerst het antwoord en klik dan op **Start**.",
     "opdrachten": [
       {
         "vraag": "Wat geven `naam.upper()` en `naam.lower()`?",
@@ -250,7 +250,7 @@
     "slug": "tekst-is-onveranderlijk",
     "titel": "Een tekst kun je niet veranderen",
     "stappen": 4,
-    "intro": "Je kunt een teken uit een tekst lezen, maar niet vervangen. Klik op **Volgende** en kijk wat er gebeurt als je het eerste teken probeert te veranderen.",
+    "intro": "Kun je het eerste teken van een tekst vervangen? Het programma probeert het. Klik op **Start** en kijk wat Python doet.",
     "begrippen": [
       {
         "term": "Index",
@@ -291,7 +291,7 @@
       "start": 1,
       "stop": 4
     },
-    "intro": "Met `woord[start:stop]` haal je een stuk uit een tekst. Denk aan streepjes tussen de vakjes: daar knip je. Klik op **Volgende** en verander daarna bij **Probeer zelf** de getallen.",
+    "intro": "Hoe haal je een stuk uit een tekst? Dat doe je met `woord[start:stop]`. Denk aan streepjes tussen de vakjes: daar knip je. Klik op **Volgende** en verander daarna bij **Probeer zelf** de getallen.",
     "begrippen": [
       {
         "term": "Index",

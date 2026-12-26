@@ -1,4 +1,4 @@
-# Lesplan G1.6: P en NP, makkelijk te controleren, moeilijk te vinden
+# Lesplan G1.6: P en NP: makkelijk te controleren, moeilijk te vinden
 
 Vind in deze twaalf getallen een groepje dat samen precies 267 is. Na drie minuten heeft bijna niemand het. Dan geeft Daan zijn antwoord, en iedereen ziet binnen een halve minuut dat het klopt. Controleren is makkelijk, vinden niet. Met dat verschil leren je vwo-leerlingen wat P en NP betekenen, en waarom de vraag of die twee gelijk zijn nog steeds openstaat.
 
@@ -10,8 +10,8 @@ Vind in deze twaalf getallen een groepje dat samen precies 267 is. Na drie minut
 | **Niveau** | alleen vwo, met een basis- en een verdiepingsroute bij het zelfstandig werken (havo slaat deze les over en gaat van G1.5 naar G2.1) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | G1.5 Goed genoeg: heuristieken |
-| **Volgende les** | G2.1 Wat is rekenen? De Turingmachine |
+| **Vorige les** | G1.5 Heuristieken: snel een oplossing die goed genoeg is |
+| **Volgende les** | G2.1 De Turingmachine: wat is rekenen? |
 | **Voorkennis** | 2ⁿ en "tien erbij is ongeveer 1000 keer zoveel" (G1.1, B1.10); polynomiaal tegenover exponentieel (G1.1); het handelsreizigersprobleem (G1.3); kandidaat en nakijken bij rugzak en kleuren (G1.4); lijsten en `for` met index (D1.13, D1.14); een functie met `return` (D1.10, D1.11) |
 
 **Nieuwe woorden.** **Voorstel**: een mogelijke oplossing (in G1.4 heette dat kandidaat). **Controleren**: van één voorstel nagaan of het klopt (in G1.4: nakijken). **P**: problemen die je in polynomiale tijd oplost. **NP**: problemen waarvan je een voorstel in polynomiale tijd controleert. **P = NP**: de open vraag of die twee hetzelfde zijn. De vraag is steeds een ja-nee-vraag: "Is er een groep met som 267?"
@@ -45,7 +45,7 @@ De doelen komen op slide 8, na de puzzel: de klas heeft dan zelf gemerkt dat con
 
 Het langste stuk uitleg achter elkaar is slide 11: 4 minuten, en de klas voorspelt bij elke klik wat er in de cirkel hoort.
 
-> **Loopt de les uit?** Sla slide 6 over. Kort het zelfstandig werken met drie minuten in: alleen opdracht 1 en 2a tot en met 2c, de rest is huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 6 over. Kort het zelfstandig werken met drie minuten in: basis alleen opdracht 1 en 2a tot en met 2c, verdieping alleen 1 en 3d, de rest is huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -71,7 +71,7 @@ Schrijf 2³⁰ ≈ 1 miljard op het bord; je hebt het zo nodig. Vraag daarna mon
 1. Slide 3, 3 minuten: tweetallen zoeken op papier een groep met som 267 uit 57, 90, 31, 96, 49, 72, 39, 85, 64, 78, 95, 70. Elk getal één keer. Er is precies één groep: 31, 49, 39, 78 en 70.
 2. Slide 4, 2 minuten: iedereen rekent Daans groep na. Vraag: "Hoe lang deed je erover? Moest je nadenken?" Zet het verschil op het bord: zoeken drie minuten en meestal mislukt, controleren een halve minuut. Zeg: "In G1.4 zeiden we kandidaat en nakijken. Vandaag zeggen we voorstel en controleren."
 3. Slide 5, 2 minuten: vraag eerst: "Elk getal zit er wel of niet in. Hoeveel groepen zijn er bij 12 getallen?" Klik dan: 4096, bij 20 getallen ruim een miljoen, bij 30 ruim een miljard. Links staat dat controleren steeds n stappen kost.
-4. Slide 6, 1 minuut: wisbordvraag over 60 getallen (2⁶⁰ ≈ 1,15 · 10¹⁸ groepen, ongeveer 36 jaar). B of C: de leerling stopt bij 40 of 50 getallen.
+4. Slide 6, 1 minuut: wisbordvraag over 60 getallen (2⁶⁰ ≈ 1,15 · 10¹⁸ groepen, ongeveer 37 jaar). B of C: de leerling stopt bij 40 of 50 getallen.
 5. Slide 7, 1 minuut: de ontdekking in één zin. Een leerling zegt hem in eigen woorden.
 
 **Verbinding:** op slide 9 laat je zien dat de lus dezelfde controle is als het natellen op slide 4. Op slide 11 zeg je dat de problemen van G1.3 en G1.4 in NP staan.
@@ -80,21 +80,13 @@ Schrijf 2³⁰ ≈ 1 miljard op het bord; je hebt het zo nodig. Vraag daarna mon
 
 **Slide 9, 3 minuten.** De functie `controleer` bij Daans voorstel. `keuze` is per getal `True` of `False`. Zeg na elk getal in de groep de waarde van `som` hardop. Haakt iemand af, reken Daans groep dan nog eens op papier en wijs per getal de regel aan.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik loop langs alle twaalf getallen. Zit het in de groep? Dan tel ik het erbij." |
-| 2 | "Aan het eind vergelijk ik de som met het doel. Dat is alles." |
-| 3 | "Er zit geen lus in een lus. Twee keer zo veel getallen is twee keer zo veel werk. Dat is lineair, dus polynomiaal." |
+De zinnen per klik staan in de notities.
 
 Stel op slide 9 meteen moment 1 op het wisbordje: "Is de som 267 een voorstel bij deze puzzel, ja of nee?" (Nee: 267 is het doel; het voorstel is Daans groep getallen.)
 
 **Slide 11, 4 minuten.** Vraag voor elke klik: "Wat komt er in deze cirkel?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Dit is NP: een voorstel is snel te controleren. Daans groep. Is er een rondreis van minder dan 900 km? Ik tel de afstanden op. Rugzak en kleuren ook." |
-| 2 | "Dit is P: problemen die ik zelf snel oplos. Sorteren, de kortste route van A naar B. Kan ik het zelf snel oplossen, dan kan ik een voorstel ook snel controleren. Daarom ligt P in NP." |
-| 3 | "Dit stuk is de vraag. Voor handelsreiziger, rugzak en kleuren kent niemand een snelle methode. Maar niemand heeft bewezen dat die niet bestaat." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna nadrukkelijk: "NP betekent niet 'niet polynomiaal'. NP betekent: een voorstel is snel te controleren." De N komt van "nondeterministic", een machinemodel; meer zeg je er niet over.
 
@@ -124,31 +116,31 @@ Wat een fout antwoord betekent:
 
 **Slide 13, 5 minuten.** Per rij schrijft iedereen P, NP of ? op, daarna klik je.
 
-1. Rij 1, jij doet: "Sorteren doe ik zelf snel. Dus P, en dus ook NP."
+1. Rij 1, jij doet: "De kortste route van A naar B vind ik zelf snel, dat was B1.9. Dus P, en dus ook NP."
 2. Rij 2 en 3, samen: "Wat is het voorstel? Kan ik het snel controleren? Kan ik het snel vinden?"
-3. Rij 4, alleen: "Is dit de kortste rondreis?" krijgt een vraagteken: controleren vraagt om alle andere rondreizen. De vorm "Is er een rondreis van minder dan 900 km?" is wel snel te controleren. De kortste route van A naar B (B1.9) is iets anders en zit in P.
+3. Rij 4, alleen: "Is dit de kortste rondreis?" krijgt een vraagteken: controleren vraagt om alle andere rondreizen. De vorm "Is er een rondreis van minder dan 900 km?" is wel snel te controleren.
 
 ## Zelfstandig werken
 
 **Slide 17, 12 minuten.** Begin pas als moment 4 tot en met 6 goed gingen. Anders doe je eerst opdracht 1 klassikaal en wordt het zelfstandig werken vier minuten korter.
 
-De slide zegt het al: iedereen maakt opdracht 1, daarna de basis opdracht 2 en de verdieping opdracht 3a tot en met 3c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt de opdracht van de andere route.
+De slide zegt het al: iedereen maakt opdracht 1, daarna de basis opdracht 2 en de verdieping opdracht 3d, 5a tot en met 5c en 5f. Zeg: "Had je controle 4 en 5 goed? Kies de verdieping." De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt de opdracht van de andere route.
 
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
 | 1 | Voorstel, controle en P of NP bij vijf problemen | in de les | in de les |
 | 2 | Een kleuring controleren en voorstellen tellen | in de les | overslaan |
-| 3 | Controleren tegenover alles proberen, in stappen | extra | a tot en met c in de les, d huiswerk |
+| 3 | Controleren tegenover alles proberen, in stappen | extra | d in de les, a tot en met c huiswerk |
 | 4 | Python: controleren en alles proberen, met de tijd | huiswerk | huiswerk |
-| 5 | Factoriseren | extra | huiswerk |
+| 5 | Factoriseren | extra | a tot en met c en f in de les, d en e huiswerk |
 
-Huiswerk: basis opdracht 4 (ongeveer 15 minuten), verdieping opdracht 3d, 4 en 5 (ongeveer 30 minuten). Opdracht 4 heeft een computer nodig.
+Huiswerk: basis opdracht 4 (ongeveer 15 minuten), verdieping opdracht 3a tot en met 3c, 4, 5d en 5e (ongeveer 30 minuten). Opdracht 4 heeft een computer nodig.
 
 Wie bij moment 4, 5 of 6 fout had, vult eerst met jou de tweede regel van opdracht 1 in. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 1 en 2) of "Wat is je volgende stap?" (opdracht 3).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
+**Slide 18, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat is bij kleuren met drie kleuren het voorstel, en hoe controleer je het? (doel 1)
 2. Wat zijn P en NP? Zit P in NP? (doel 2)
@@ -156,14 +148,14 @@ Wie bij moment 4, 5 of 6 fout had, vult eerst met jou de tweede regel van opdrac
 
 Na de les: vraag 1 goed … %. Vraag 2: P binnen NP … %, losse hokjes … %, NP als "niet polynomiaal" … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één voorbeeld van een probleem in P dat ook in NP ligt.
 
-**Slide 19.** Vooruitblik: met P en NP vergeleken we hoe snel algoritmen zijn. Wat een computer überhaupt kan, is de vraag van G2.
+**Slide 19, 1 minuut.** Vooruitblik: met P en NP vergeleken we hoe snel algoritmen zijn. Wat een computer überhaupt kan, is de vraag van G2.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** slaat deze les over.
 - **Vwo basis:** voorstel en controle benoemen en tellen (opdracht 1 en 2). Geen formules.
-- **Vwo verdieping:** n stappen tegenover n · 2ⁿ stappen in getallen (opdracht 3), en thuis waarom "nee" lastiger te controleren is (opdracht 3d).
-- **Sneller klaar:** opdracht 5, factoriseren.
+- **Vwo verdieping:** waarom "nee" lastiger te controleren is (opdracht 3d) en factoriseren (opdracht 5), thuis het rekenen met n · 2ⁿ (3a tot en met 3c).
+- **Sneller klaar:** de opdracht van de andere route.
 - **Meer steun nodig:** vul de tweede regel van opdracht 1 samen in.
 
 ## Misconcepties
@@ -171,17 +163,17 @@ Na de les: vraag 1 goed … %. Vraag 2: P binnen NP … %, losse hokjes … %, N
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Een mogelijke oplossing | voorstel | Een mogelijke oplossing, goed of niet | Daans groep getallen | De som 267 (dat is het doel) |
-| Snel op te lossen | P | Problemen die je zelf in polynomiale tijd oplost | Sorteren | Kortste rondreis |
+| Snel op te lossen | P | Problemen die je zelf in polynomiale tijd oplost | Is er een route van A naar B korter dan 10 km? | Kortste rondreis |
 | Snel te controleren | NP | Problemen waarvan je een voorstel in polynomiale tijd controleert | Is er een rondreis van minder dan 900 km? | Is dit de kortste rondreis? |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| 60 getallen kosten hooguit een paar minuten of dagen (de groei wordt onderschat) | Slide 6: kiest "18 minuten" of "13 dagen" | Slide 6: de klas voorspelt eerst | Slide 6: 2⁶⁰ groepen, ongeveer 36 jaar; tien getallen erbij is 1000 keer zoveel | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt bij schatten sterk onderschat) |
+| 60 getallen kosten hooguit een paar minuten of dagen (de groei wordt onderschat) | Slide 6: kiest "18 minuten" of "13 dagen" | Slide 6: de klas voorspelt eerst | Slide 6: 2⁶⁰ groepen, ongeveer 37 jaar; tien getallen erbij is 1000 keer zoveel | [Wagenaar en Sagaria (1975)](https://doi.org/10.3758/BF03204114), samenvatting (exponentiële groei wordt bij schatten sterk onderschat) |
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Papier met de twaalf getallen van de puzzel, wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 13, niet eerder: bovenaan staat wat de klas eerst zelf ontdekt.
+- Kladpapier voor elk tweetal (de twaalf getallen staan op slide 3). Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - [`som.py`](som.py) in de digitale leeromgeving voor opdracht 4; computers met Python (mag thuis).
 - Bedien de animaties op slide 5 en 11 in het venster dat de klas ziet.
 - De open vraag P = NP staat sinds 2000 op de lijst van zeven Millenniumproblemen van het Clay Mathematics Institute, met een prijs van een miljoen dollar, en is nog open (bron: Clay Mathematics Institute, Millennium Problems, https://www.claymath.org/millennium-problems, geraadpleegd 2026-12-08).

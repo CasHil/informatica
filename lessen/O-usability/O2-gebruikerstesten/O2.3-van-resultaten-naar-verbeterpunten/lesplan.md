@@ -1,4 +1,4 @@
-# Lesplan O2.3: Van resultaten naar verbeterpunten
+# Lesplan O2.3: Van testresultaten naar verbeterpunten
 
 Vijf testers, twaalf notities, en je mag er maar drie als eerste aanpakken. Elk tweetal kiest andere, met heel goede redenen. Hoe kom je dan tot één lijst? De leerlingen ontdekken dat sommige notities over hetzelfde probleem gaan. Ze zetten ze in een overzicht, geven elk probleem een score en schrijven een verbeterpunt dat een ontwikkelaar meteen kan gebruiken.
 
@@ -10,11 +10,11 @@ Vijf testers, twaalf notities, en je mag er maar drie als eerste aanpakken. Elk 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O2.2 Waarnemen en meten |
-| **Volgende les** | O3.1 Schetsen en prototypes (vwo: O2.4 Twee versies vergelijken komt later in het thema) |
+| **Vorige les** | O2.2 Een gebruikerstest afnemen: waarnemen en meten |
+| **Volgende les** | O3.1 Schetsen en prototypes maken (vwo: O2.4 Twee ontwerpen vergelijken komt later in het thema) |
 | **Voorkennis** | de ernstschaal 1 tot 4 met de drie vragen hoe vaak, hoe erg, te omzeilen (F1.3), een probleem in drie delen met een vuistregel (F1.1, F1.2), tester, taak, hardop denken, waarneming, bekend gebrek en "eerst op ernst, dan op het aantal testers" (P.10) |
 
-De twaalf notities van Leenbox zijn de opmerkingen van het telblad uit O2.2. O3.1 gaat verder met de verbeterpunten voor Leenbox uit opdracht 6 (de klok krijgt het woord "Verleng"; controle 5 van 5 binnen 20 seconden): verander die antwoorden niet zonder O3.1 mee te nemen. Opdracht 5 is de aanloop naar O2.4 (vwo). De leerlingen hebben geen computer nodig.
+De twaalf notities zijn zulke opmerkingen als op het telblad van O2.2, nu van een andere app. O3.1 gaat verder met de verbeterpunten voor Leenbox uit opdracht 6 (de klok krijgt het woord "Verleng"; controle 5 van 5 binnen 20 seconden): verander die antwoorden niet zonder O3.1 mee te nemen. Opdracht 5 is de aanloop naar O2.4 (vwo). De leerlingen hebben geen computer nodig.
 
 ## Leerdoelen
 
@@ -70,7 +70,7 @@ Vraag daarna mondeling: "Wat is ernst 4?" (een ramp: je verliest iets en krijgt 
 **Slides 3 tot 5, 8 minuten.** Zeg niets over groeperen.
 
 1. Slide 3, 1 minuut: Leenbox is een app van de mediatheek, met drie taken en vijf testers. Het team heeft tijd voor drie verbeteringen.
-2. Slide 4, 5 minuten: werkblad opdracht 1 in tweetallen. Eerst twee minuten alleen kiezen, dan overleggen. Luister naar de redenen. Ziet iemand dat notities over hetzelfde gaan, zeg dan alleen: "Schrijf het erbij."
+2. Slide 4, 5 minuten: werkblad opdracht 1 in tweetallen (alleen dat blad). Eerst twee minuten alleen kiezen, dan overleggen. Luister naar de redenen. Ziet iemand dat notities over hetzelfde gaan, zeg dan alleen: "Schrijf het erbij."
 3. Slide 5, 2 minuten: vingerstem per notitie, schrijf de aantallen op het bord. Drie tweetallen zeggen waarom. Vraag tot slot: "Drie teams, drie lijsten. Hoe kom je tot één?"
 
 Helpende vragen: "Gaat deze notitie over iets nieuws, of zag je dit net ook al?" en "Wat als je alleen op het aantal testers let?"
@@ -81,33 +81,21 @@ Laat bij slide 7, 9 en 11 eerst voorspellen. Na de klik legt een leerling uit wa
 
 **Slide 7, 3 minuten.** Voorspel: "Hoeveel problemen zitten in deze twaalf notities?" (zes)
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik leg notities met dezelfde oorzaak bij elkaar. Notitie 1 tot en met 4 zoeken allemaal de knop: die staat onder aan de pagina en je ziet hem pas na scrollen. Dat is één probleem. Zo maak ik zes rijen. Elke stip is een tester." |
-| 2 | "Nu tel ik per rij. Reserveerknop: vier van vijf. De klok: drie van vijf. Ik schrijf 'vier van vijf', geen percentage: bij vijf testers zegt tachtig procent te veel." |
+De zinnen per klik staan in de notities.
 
 **Slide 9, 3 minuten.** Voorspel vóór klik 2: "Welk probleem staat straks bovenaan?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Bij elk probleem zet ik de ernst, met de drie vragen. Reserveerknop: Daan gaf op, dus drie. Afzeggen zonder vraag: weg en niet terug, vier. De kleur is smaak: één." |
-| 2 | "Score is ernst keer testers. Reserveerknop: drie keer vier is twaalf. De klok: negen. Het tabblad: één keer vijf is vijf. Afzeggen en reserveren hebben allebei vier; bij gelijke score gaat de ernst voor." |
+De zinnen per klik staan in de notities.
 
 Zeg erna: "De score helpt je bij het gesprek, maar is geen wet."
 
 **Slide 11, 2 minuten.** Voorspel: "We hebben tijd voor drie. Welke drie?" (A, B en F)
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Bovenaan staan A, B en F. Nu controleer ik: zit er een ramp in de rest? Afzeggen zonder vraag, ernst vier. Eén tester, maar die is zijn reservering kwijt. Een ramp laat ik niet liggen, dus E gaat erbij. C valt af." |
+De zinnen per klik staan in de notities.
 
 **Slide 13, 3 minuten.** Vraag eerst: "Wat is er vaag aan deze zin?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst het probleem met bewijs: vier van vijf zochten lang naar Reserveer en Daan gaf op. Wat ik zag, met aantallen." |
-| 2 | "Dan de verandering: de knop blijft onder in beeld, ook als je scrolt. Iets wat ik kan tekenen, niet 'duidelijker'." |
-| 3 | "Dan de controle: dezelfde taak, nieuwe testers. Vinden vijf van vijf de knop binnen tien seconden?" |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -115,7 +103,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Sam zoekt 40 s, Daan zoekt 90 s en geeft op: één probleem of twee? | C (één probleem, twee testers) | 1 | Slide 7, klik 1: noem per rij de oorzaak |
+| 1 | 8 | Sam en Daan kunnen de datum niet lezen, Daan geeft op: één of twee? | C (één probleem, twee testers) | 1 | Slide 7, klik 1: noem per rij de oorzaak |
 | 2 | 10 | Ernst 3 en twee testers: score? | B (6) | 2 | Reken rij B van slide 9 samen na |
 | 3 | 12 | Ernst 4, één tester, score 4: wat doe je? | D (meenemen) | 2 | Slide 11 opnieuw: "Wie overkomt dit?" |
 | 4 | 14 | Welk verbeterpunt kan een team gebruiken? | B (bewijs, verandering, meting) | 3 | Bouw A samen om tot drie delen |
@@ -148,6 +136,9 @@ Wat een fout antwoord betekent:
 | 4 | Een verbeterpunt in drie delen | in de les | in de les |
 | 5 | Wat mag je concluderen bij vier testers? | huiswerk | 5a in de les, 5b en 5c thuis |
 | 6 | Twee verbeterpunten voor Leenbox | huiswerk | huiswerk |
+| 7 | Plus of keer? (extra) | klaar? | klaar? |
+
+Huiswerk: havo opdracht 5 en 6 (ongeveer 18 minuten), vwo 5b, 5c en 6 (ongeveer 15 minuten). Achteraan op het werkblad staan hints.
 
 Wie bij moment 1 tot en met 5 fout had, begint opdracht 3 met jou. Vraag tijdens het rondlopen: "Hoe weet je zeker dat je geen ramp mist?" en "Kun je de controle echt meten?"
 
@@ -157,7 +148,7 @@ Wie bij moment 1 tot en met 5 fout had, begint opdracht 3 met jou. Vraag tijdens
 
 1. Teken de rij van Z in de matrix. (doel 1; stippen bij Sam, Noor en Yara)
 2. Wat is de score van Z? (doel 2; 6)
-3. Y heeft ernst 4 en één tester. Pak je Y aan? (doel 2; ja)
+3. Scores: V 9, W 8, X 6 (ernst 2), Y 4 (ernst 4). Tijd voor twee. Welke pak je aan? (doel 2; V en W, en Y erbij: ramp)
 4. Schrijf een verbeterpunt voor Z in drie delen. (doel 3)
 
 Onderaan: "Wat snap je nog niet?" Na de les: noteer per vraag hoeveel procent goed is. Schrijft meer dan een kwart bij vraag 4 alleen een wens, schrijf dan aan het begin van O3.1 samen het verbeterpunt voor Z op het bord.
@@ -168,7 +159,7 @@ Onderaan: "Wat snap je nog niet?" Na de les: noteer per vraag hoeveel procent go
 
 - **Havo:** de ernst is gegeven. Ordenen, de score, de ramp en één verbeterpunt (opdracht 3 en 4).
 - **Vwo:** bepaalt de ernst zelf met een reden (3a), en onderzoekt in opdracht 5 wat je bij vier testers mag concluderen. Dat is de aanloop naar O2.4.
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** opdracht 7.
 - **Meer steun nodig:** vul bij opdracht 2 rij P samen in (stippen bij Fenna, Ravi en Joris, 3 van 4). Bij opdracht 4 staan de drie delen in een kader.
 
 ## Misconcepties
@@ -187,6 +178,7 @@ Onderaan: "Wat snap je nog niet?" Na de les: noteer per vraag hoeveel procent go
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Print opdracht 1 los en deel die uit bij slide 4. De rest deel je uit bij slide 15: daarop staat hoe je groepeert en rekent.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computers.
 - Slide 7, 9 en 11 bouwen stap voor stap dezelfde matrix verder op.
 - Er zijn geen echte merken of personen gebruikt (Leenbox, Kluis en de testers).

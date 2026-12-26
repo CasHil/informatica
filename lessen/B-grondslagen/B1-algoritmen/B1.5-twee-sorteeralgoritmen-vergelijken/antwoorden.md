@@ -38,9 +38,9 @@ Totaal: **15 vergelijkingen en 5 wissels**.
 
 ## Opdracht 3
 
-**a.** (T2) Insertion sort. De 30 oude namen liggen elk na één vergelijking goed; alleen de nieuwe naam zakt een stuk. Samen hoogstens 29 + 30 = 59 vergelijkingen. Selection sort doet er altijd 30 + 29 + … + 1 = 465.
+**a.** (T2) Insertion sort. De rij staat bijna in het beste geval van insertion sort. De 30 oude namen liggen elk na één vergelijking goed; alleen de nieuwe naam schuift een stuk. Samen hoogstens 29 + 30 = 59 vergelijkingen. Selection sort doet er altijd 30 + 29 + … + 1 = 465.
 
-**b.** (T2) Selection sort. Allebei doen 190 vergelijkingen, maar selection sort wisselt maar 10 keer en insertion sort 190 keer. Als wisselen het zware werk is, kies je selection sort.
+**b.** (T2) Selection sort. Allebei doen 190 vergelijkingen, maar selection sort wisselt maar 10 keer en insertion sort 190 keer. Als wisselen het zware werk is, kies je selection sort. De omgekeerde rij is het ergste geval van insertion sort. Havo: "ongeveer 10, en veel meer" is genoeg.
 
 Nagerekend: omgekeerde rij van 20 geeft selection sort (190, 10) en insertion sort (190, 190).
 
@@ -50,11 +50,9 @@ Nagerekend: omgekeerde rij van 20 geeft selection sort (190, 10) en insertion so
 
 **a.** (T2) 1 + 2 + … + 99: dat zijn 49 paren die samen 100 zijn (99 + 1, 98 + 2, …, 51 + 49), plus de 50 die overblijft. 49 × 100 + 50 = **4950**. Voor n getallen: n(n − 1)/2. Controle: n = 8 geeft 8 × 7 / 2 = 28, zoals in de les.
 
-**b.** (T2) Beste geval: een gesorteerde rij, **99** vergelijkingen (één per ronde). Ergste geval: een omgekeerde rij, **4950** vergelijkingen (in ronde i zakt de kaart i plekken, zonder "nee" aan het eind).
+**b.** (T2) Beste geval: een gesorteerde rij, **99** vergelijkingen (één per ronde). Ergste geval: een omgekeerde rij, **4950** vergelijkingen (in ronde i schuift de kaart i plekken, zonder "nee" aan het eind).
 
 **c.** (I) In ronde i heeft insertion sort links van de kaart i getallen staan. Hij kan dus hoogstens i vergelijkingen doen. Samen hoogstens 1 + 2 + … + (n − 1) = n(n − 1)/2. Selection sort doet altijd precies dat aantal. Insertion sort doet dus hooguit evenveel, nooit meer.
-
-**d.** (I) Selection sort doet hoogstens één wissel per ronde, en er zijn n − 1 rondes. (Vwo heeft dit in B1.4, opdracht 6b, al beredeneerd; hier is het herhaling.)
 
 Wie verder denkt: insertion sort doet evenveel wissels als er paren in de verkeerde volgorde staan. Elke wissel van buren lost precies één zo'n paar op.
 
@@ -76,7 +74,7 @@ De voorspelling die het vaakst niet klopt: 50 wissels voor selection sort bij de
 
 **c.** (T2) Alleen de getallen bij "door elkaar" veranderen, want `random.shuffle` maakt elke keer een andere rij. (Binnen één uitvoering krijgen beide algoritmen wel dezelfde rij: het programma geeft elk een kopie.) Bij selection sort veranderen alleen de wissels, nooit de vergelijkingen.
 
-**d.** (I) Een nieuwe kaart zakt gemiddeld tot ongeveer het midden van het gesorteerde deel. Dat is de helft van het ergste geval, waarin hij helemaal naar voren zakt. Een goed antwoord noemt "gemiddeld halverwege"; een exacte uitleg is niet nodig.
+**d.** (I) Een nieuwe kaart schuift gemiddeld tot ongeveer het midden van het gesorteerde deel. Dat is de helft van het ergste geval, waarin hij helemaal naar voren schuift. Een goed antwoord noemt "gemiddeld halverwege"; een exacte uitleg is niet nodig.
 
 ## Opdracht 6
 
@@ -91,6 +89,8 @@ De voorspelling die het vaakst niet klopt: 50 wissels voor selection sort bij de
 ```
 
 en `"bijna"` in de lijst van het hoofdprogramma. Uitvoer: `selection sort: (4950, 1)` en `insertion sort: (100, 1)`.
+
+**c.** (I) Ja: verwissel de eerste en de laatste kaart, `8 2 3 4 5 6 7 1`. Selection sort doet 1 wissel. Insertion sort doet 13 wissels: de 8 schuift niet, elke kaart van 2 tot en met 7 moet langs de 8 (6 wissels) en de 1 moet langs alle zeven. "Bijna goed" betekent voor insertion sort dus: elke kaart staat dicht bij zijn plek.
 
 ## Exit-ticket
 

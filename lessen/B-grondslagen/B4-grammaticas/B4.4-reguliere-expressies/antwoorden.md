@@ -1,4 +1,4 @@
-# Antwoorden B4.4: Reguliere expressies
+# Antwoorden B4.4: Reguliere expressies: tekst zoeken met een patroon
 
 Alle patronen zijn met `re.fullmatch` in Python 3.15 getest en alle uitkomsten zijn nagerekend. De automaten van de slides zijn met een programma vergeleken met hun patroon, voor alle woorden tot en met zeven tekens.
 

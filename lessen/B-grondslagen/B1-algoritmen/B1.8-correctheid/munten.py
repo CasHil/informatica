@@ -1,4 +1,4 @@
-# Hulpfunctie voor werkblad B1.8, opdracht 5d (vwo).
+# Hulpfunctie voor werkblad B1.8, opdracht 5f (vwo).
 # gulzig: het algoritme van B1.1 (steeds de grootste munt die past).
 # minimaal: het echte kleinste aantal munten (je hoeft niet te snappen hoe dit werkt).
 

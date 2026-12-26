@@ -47,7 +47,7 @@ const zin = computed(() => {
   <div class="vs">
     <div class="vs-links">
       <div class="vs-titel">Mila</div>
-      <div class="vs-rij vs-kop"><span>Gegeven</span><span>Alleen</span></div>
+      <div class="vs-rij vs-kop"><span>Gegeven</span><span>Alleen dit</span></div>
       <div v-for="(g, i) in gegevens.slice(0, stap)" :key="g.tekst" class="vs-rij">
         <span>{{ g.tekst }}</span><span class="vs-alleen">{{ alleen[i] }}%</span>
       </div>

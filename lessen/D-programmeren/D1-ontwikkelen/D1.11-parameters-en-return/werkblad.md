@@ -1,6 +1,8 @@
-# Werkblad D1.11: Parameters en return
+# Werkblad D1.11: Functies met parameters en return
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je leert een stukje code maken dat met steeds andere getallen werkt.
 
 > **Zo werkt een functie met parameters en return**
 >
@@ -9,13 +11,16 @@ Naam: ............................................  Klas: ..............
 >     return x * 2        # return geeft een waarde terug aan de aanroep
 >
 > print(dubbel(4) + 1)    # 4 is het argument. dubbel(4) wordt 8, dus hier staat print(8 + 1)
+>
+> getal = 10
+> print(dubbel(getal))    # 20: de 10 gaat in x. De namen mogen verschillen
 > ```
 >
 > - Een **parameter** is een vakje van de functie. Het wordt bij elke aanroep gevuld.
 > - Een **argument** is de waarde die je bij de aanroep tussen de haakjes zet.
 > - Bij meer parameters telt de volgorde: het eerste argument gaat in de eerste parameter.
 > - `return` geeft een waarde terug. Die waarde komt op de plek van de aanroep.
-> - `print` zet iets op het scherm. `return` geeft iets terug aan het programma. Een functie zonder `return` geeft `None` terug: niets.
+> - `print` zet iets op het scherm. `return` geeft iets terug aan het programma. Een functie zonder `return` geeft `None` terug: er is geen waarde. Print je dat, dan staat het woord `None` op het scherm. Rekenen met `None` kan niet: dan stopt Python met een foutmelding.
 
 ## Opdracht 1: bouw je eigen machines
 
@@ -136,7 +141,7 @@ print(totaal)
 
 **d.** Maak er een programma van dat de gebruiker om de lengte en de breedte vraagt. Het programma laat de oppervlakte en de omtrek zien.
 
-**e.** Staan de `input()`-regels in je functies of erbuiten? Leg uit waarom.
+**e.** Staan de `input()`-regels in je functies of erbuiten? Leg uit waarom. Denk aan opdracht b: wat gebeurt er als `input()` in de functie staat?
 
 ..............................................................................
 
@@ -275,3 +280,26 @@ In D1.9 maakte je het spel "raad het getal". Schrijf een functie `vergelijk(gok,
 **c.** De functie print zelf niets. Waarom is dat handig als je het spel later iets anders wilt laten zeggen, bijvoorbeeld in het Engels?
 
 ..............................................................................
+
+**d.** Nu raadt de computer een getal van 1 tot en met 100, met jouw functie `vergelijk`. Welk getal moet hij steeds kiezen? Hoeveel pogingen heeft hij dan hoogstens nodig?
+
+..............................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Vul eerst het getal in op de plek van `getal`. Wat komt er terug?
+- **Opdracht 1, hint 2.** Bij d blijven `a` en `b` staan. Hoe reken jij een gemiddelde uit?
+- **Opdracht 2, hint 1.** Kijk per programma of er ergens een `print` wordt uitgevoerd.
+- **Opdracht 2, hint 2.** Bij c: wat komt er in `antwoord`? Lees in het kader wat een functie zonder `return` teruggeeft.
+- **Opdracht 3, hint 1.** Welke twee waarden gaan erin, en welke som komt eruit?
+- **Opdracht 3, hint 2.** Begin met `def oppervlakte(lengte, breedte):`. De volgende regel begint met `return`.
+- **Opdracht 4, hint 1.** Welke twee gevallen zijn er bij a? Denk aan `if` en `else`.
+- **Opdracht 4, hint 2.** Volg `test(15)` regel voor regel. Wat doet Python direct na `return`?
+- **Opdracht 5, hint 1.** Zoek de binnenste aanroep. Reken die eerst uit en schrijf de regel opnieuw op.
+- **Opdracht 5, hint 2.** Bij `dubbel(plus_een(3))` begin je met `plus_een(3)`. Dat is 4.
+- **Opdracht 6, hint 1.** Kijk per tabel naar één rij. Controleer je idee daarna bij de andere rijen.
+- **Opdracht 6, hint 2.** Bij b: wat geeft `btw(100)` terug? Kijk of er `return` staat.
+- **Opdracht 7, hint 1.** Welke drie gevallen kunnen er zijn als je `gok` met `geheim` vergelijkt?
+- **Opdracht 7, hint 2.** Begin met `if gok < geheim:`. Is het geheime getal dan hoger of lager?

@@ -1,4 +1,4 @@
-# Antwoorden D2.5: Herschrijven
+# Antwoorden D2.5: Code herschrijven zonder dat het gedrag verandert
 
 Alle programma's zijn uitgevoerd met Python 3.13 op 2026-12-06. De herschreven versie onderaan geeft precies dezelfde uitvoer als `zwembad2.py`; dat is met `diff` nagelopen.
 

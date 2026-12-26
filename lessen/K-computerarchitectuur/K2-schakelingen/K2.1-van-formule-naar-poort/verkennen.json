@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "schakelaars-in-serie",
     "titel": "Schakelaars in serie",
-    "intro": "Twee schakelaars, **A** en **B**, staan achter elkaar op dezelfde draad. 1 is een dichte schakelaar, 0 een open schakelaar. Klik op een schakelaar om hem om te zetten; elke stand komt in de tabel.",
+    "intro": "Wanneer brandt de lamp? De schakelaars **A** en **B** staan achter elkaar. Klik op een schakelaar: 1 is dicht, 0 is open.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -36,7 +36,7 @@
     "dia": 5,
     "slug": "schakelaars-parallel",
     "titel": "Schakelaars parallel",
-    "intro": "Nu staan **A** en **B** naast elkaar, elk op een eigen draad. De stroom kan dus twee wegen nemen. Klik op een schakelaar om hem om te zetten en kijk wanneer de lamp brandt.",
+    "intro": "Wanneer brandt de lamp nu? **A** en **B** staan naast elkaar, elk op een eigen draad. Klik op een schakelaar om hem om te zetten.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -68,7 +68,7 @@
     "dia": 10,
     "slug": "schakeling-doorrekenen",
     "titel": "Een schakeling doorrekenen",
-    "intro": "Drie schakelaars (A, B en C), drie poorten en een lamp. Klik op **Volgende** en kijk welke draad geel wordt. Onder de schakeling staat wat er gebeurt.",
+    "intro": "Welke draden worden geel, en brandt de lamp? Je ziet drie schakelaars en drie poorten. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -108,7 +108,7 @@
     "dia": 12,
     "slug": "formule-omzetten-in-schakeling",
     "titel": "Formule omzetten in een schakeling",
-    "intro": "Je zet `(A AND B) OR NOT C` om in een schakeling: elke operator wordt één poort, elke letter een schakelaar. Klik op **Volgende**; bij elke klik komt er een stuk bij.",
+    "intro": "Hoeveel poorten heb je nodig voor deze formule? Je maakt een schakeling van `NOT A OR (B AND C)`. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Poort",
@@ -120,7 +120,7 @@
       },
       {
         "term": "Formule",
-        "uitleg": "Een som met bits, zoals `(A AND B) OR NOT C`. Wat tussen haakjes staat, reken je eerst uit."
+        "uitleg": "Een som met bits, zoals `NOT A OR (B AND C)`. Wat tussen haakjes staat, reken je eerst uit."
       }
     ],
     "opdrachten": [
@@ -130,7 +130,7 @@
       },
       {
         "vraag": "Waarom komt de OR-poort als laatste, vlak voor de lamp?",
-        "antwoord": "De OR gebruikt de uitkomst van het haakje en van `NOT C`. Je bouwt van binnen naar buiten, zoals je een formule uitrekent."
+        "antwoord": "De OR gebruikt de uitkomst van `NOT A` en van het haakje. Je bouwt van binnen naar buiten, zoals je een formule uitrekent."
       },
       {
         "vraag": "Hoeveel poorten heeft `NOT (A AND B)`?",
@@ -144,7 +144,7 @@
     "dia": 14,
     "slug": "schakeling-uitproberen",
     "titel": "Een schakeling uitproberen",
-    "intro": "De schakeling van `A AND (B OR NOT C)`. Klik op een schakelaar om hem om te zetten, en kijk hoe de draden en de lamp veranderen.",
+    "intro": "Bij welke standen brandt de lamp? Je ziet de schakeling van `A AND (B OR NOT C)`. Klik op een schakelaar en kijk naar de draden.",
     "begrippen": [
       {
         "term": "Poort",
@@ -180,7 +180,7 @@
     "slug": "poorten-en-waarheidstabellen",
     "titel": "Poorten en hun tabellen",
     "stappen": 4,
-    "intro": "Elke poort heeft een eigen tekening, met daaronder zijn waarheidstabel. Klik op **Volgende** om de vier poorten een voor een te zien.",
+    "intro": "Wat doet elke poort met 0 en 1? Je ziet vier poorten met hun tekening en tabel. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Bit",

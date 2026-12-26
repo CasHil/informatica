@@ -1,17 +1,17 @@
-# Lesplan M2.7: Soepel regelen
+# Lesplan M2.7: Soepel regelen: een kamer op precies 20 graden
 
 De klas is de verwarming. Elke drie minuten kiezen jullie samen hoe hard hij brandt, en in de eerste ronde schiet de temperatuur er flink overheen. In de tweede ronde gaat het beter. Welke regel gebruikten jullie? Vol aan als het koud is, zachter als je in de buurt komt. Je vwo-leerlingen maken daar een formule van en ontdekken waarom de kamer dan toch net geen 20 graden wordt.
 
 | | |
 | --- | --- |
 | **Code** | M2.7 |
-| **Domein** | M Physical computing, subdomein M2 Ontwikkeling |
+| **Domein** | M Physical computing, subdomein M2 Besturen |
 | **Eindtermen** | M2 (fysieke systemen en processen modelleren met het oog op realtime besturing en daarmee een systeem bouwen dat ze bewaakt en bestuurt) |
 | **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.6 Eindopdracht: een systeem dat een proces bestuurt |
-| **Volgende les** | M2.8 Meer dingen tegelijk doen |
+| **Vorige les** | M2.6 Eindopdracht besturing 3: toets en demo |
+| **Volgende les** | M2.8 Meer taken tegelijk op één processor |
 | **Voorkennis** | de regelkring en de aan/uit-regelaar `regel(temperatuur)` die slingert (M2.2), `if` en `else` (D1.5), een functie lezen die een waarde teruggeeft (D1.11), een dictionary veranderen (D1.16, alleen opdracht 4) |
 
 Deze les is het vervolg op M2.2: daar slingerde de aan/uit-regelaar tot 21,9 graden en schakelde hij 7 keer in een uur. De kamer in `materiaal/regelaar.py` heeft dezelfde regels en namen (`DOEL`, `BUITEN`, `regel`) als `kamer_wereld.py` van M2.2. Nieuw is dat `regel` een vermogen van 0 tot 100 teruggeeft in plaats van 1 of 0; zeg dat op slide 8 hardop.
@@ -139,12 +139,12 @@ Wat de foute antwoorden zeggen:
 
 ## Zelfstandig werken
 
-**Slide 17, 8 minuten.** Begin pas als rij c en e bij ongeveer 80% goed zijn; anders eerst rij e klassikaal en 2 minuten korter zelfstandig werken. De slide toont de instructie:
+**Slide 17, 8 minuten.** De route kiest de leerling zo: had je moment 1 tot en met 4 goed? Doe de verdieping. Anders de basis. Begin pas als rij c en e bij ongeveer 80% goed zijn; anders eerst rij e klassikaal en 2 minuten korter zelfstandig werken. De slide toont de instructie:
 
 - Wat: eerst 1f en 1g. Daarna begint basis met opdracht 2, verdieping met opdracht 3.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
 - Hoe lang: 8 minuten, met de timer op de slide.
-- Hulp: eerst de buur, dan jij.
+- Hulp: eerst een hint achteraan het werkblad, dan de buur, dan jij.
 - Klaar: opdracht 4.
 
 | Opdracht | Inhoud | Basis | Verdieping | Minuten |
@@ -157,7 +157,7 @@ Wat de foute antwoorden zeggen:
 | 4 (extra) | De afwijking wegwerken met een geheugen | extra | extra | 20 |
 | 5 (extra) | De kamer op de micro:bit | extra | extra | 15 |
 
-Huiswerk is voor basis ongeveer 12 minuten en voor verdieping ongeveer 20 minuten. Opdracht 2 en 4 vragen een computer; zonder computers lezen de leerlingen de getallen van opdracht 2 af op slide 16.
+Huiswerk is voor basis ongeveer 12 minuten en voor verdieping ongeveer 20 minuten. Laat de leerlingen `regelaar.py` mee naar huis nemen of zet het op de gedeelde plek. Opdracht 2 en 4 vragen een computer; zonder computers lezen de leerlingen de getallen van opdracht 2 af op slide 16. Wie thuis geen computer heeft, leest ze af bij de KP-visualisatie van deze les op de site.
 
 Geef feedback op de aanpak, bijvoorbeeld "Hoe controleer je dat dit getal bij deze KP hoort?" of "Wat is je volgende stap?". Wie bij moment 1 of 2 twijfelde, werkt de eerste minuten met jou aan rij b en c van opdracht 1.
 
@@ -167,9 +167,9 @@ Geef feedback op de aanpak, bijvoorbeeld "Hoe controleer je dat dit getal bij de
 
 1. De meting is 18 en KP is 25. Wat vraagt de regelaar? (doel 1, goed: 50 procent)
 2. Waarom blijft de kamer onder het doel? (doel 2)
-3. Wat verandert er als KP groter wordt? (doel 3)
+3. KP gaat van 100 naar 20. Wat gebeurt er met de afwijking en met het doorschieten? (doel 3, goed: de afwijking wordt groter, 0,4 naar 1,3 graden; de kamer schiet niet meer door het doel, hoogste 21,2 naar 19,5)
 
-Noteer na de les per vraag het percentage goed. Typische fouten zijn 25, 2 of 450 bij vraag 1, "de verwarming is te zwak" bij vraag 2 en alleen "nauwkeuriger" zonder het doorschieten bij vraag 3. Is vraag 2 onder 80%, begin M2.8 dan met één minuut de balken van slide 13; is vraag 1 onder 80%, geef die leerlingen een rij uit opdracht 1 op het wisbordje.
+Noteer na de les per vraag het percentage goed. Typische fouten zijn 25, 2 of 450 bij vraag 1, "de verwarming is te zwak" bij vraag 2 en bij vraag 3 een kleinere afwijking (KP omgedraaid) of niets over het doorschieten. Is vraag 2 onder 80%, begin M2.8 dan met één minuut de balken van slide 13; is vraag 1 onder 80%, geef die leerlingen een rij uit opdracht 1 op het wisbordje.
 
 **Slide 19, 1 minuut.** Vooruitblik: een echte machine regelt niet alleen, hij knippert ook, luistert naar een knop en praat met een scherm. Hoe doet één processor dat tegelijk? Dat is M2.8.
 
@@ -197,7 +197,7 @@ Havo slaat deze les over. Binnen vwo zijn er twee routes:
 ## Materiaal
 
 - De [dia's](slides.md). Slide 4 en 16 zijn interactief en hangen niet aan de klikken: bedien ze in het venster dat de klas ziet.
-- Het [werkblad](werkblad.md), één per leerling. De uitkomsten van opdracht 2 (hoogste temperatuur, laagste na minuut 20, afwijking na 60 minuten) zijn: KP 10: 18,0, 17,3 en 2,3; KP 40: 20,5, 18,9 en 0,6; KP 100: 21,2, 19,3 en 0,4; KP 400: 21,6, 19,7 en 0,1. Aan/uit haalt 21,9. Bij KP 40 is de blijvende afwijking 0,7 (opdracht 3b), met KP 400 komt de kamer het dichtst bij 20 maar schiet hij het verst door.
+- Het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 17: het kader verklapt de ontdekking. De uitkomsten van opdracht 2 (hoogste temperatuur, laagste na minuut 20, afwijking na 60 minuten) zijn: KP 10: 18,0, 17,3 en 2,3; KP 40: 20,5, 18,9 en 0,6; KP 100: 21,2, 19,3 en 0,4; KP 400: 21,6, 19,7 en 0,1. Aan/uit haalt 21,9. Bij KP 40 is de blijvende afwijking 0,7 (opdracht 3b), met KP 400 komt de kamer het dichtst bij 20 maar schiet hij het verst door.
 - Wisbordjes, stiften en briefjes voor het exit-ticket.
 - `materiaal/regelaar.py`: de nagebootste kamer met de regelaar, voor Python 3.11 of nieuwer (bijvoorbeeld Thonny). Alle getallen in de dia's en op het werkblad komen hieruit. Hij rekent in hele minuten zonder `sleep` of pinnen, zodat de getallen niet verschuiven door afronding van een ruwe meting.
 - `materiaal/microbit_kamer.py`: dezelfde kamer op een micro:bit, voor opdracht 5 en als demonstratie; er is geen sensor of verwarming nodig. Op de computer draait hij met `sim_microbit.py` uit `M1.1/materiaal/` in dezelfde map. Het bestand is niet op een echte micro:bit getest en gebruikt geen f-strings, omdat oudere MicroPython-versies die niet kennen.

@@ -1,4 +1,4 @@
-# Lesplan P.7: Tussentijdse demo en feedback
+# Lesplan P.7: Eindproject 7: demo en feedback
 
 De maker bedient zijn programma en alles gaat goed. Dan probeert Dewi van de kantine het zelf, en ze blijft een paar keer steken op dingen die de maker nooit zag. Daarom geven je leerlingen vandaag een demo waarin ze niets aanraken en niets uitleggen: de gebruiker doet het. Ze schrijven op waar het hapert en kiezen daarna met hun groep wat ze aanpakken en wat ze bewust laten liggen.
 
@@ -10,13 +10,13 @@ De maker bedient zijn programma en alles gaat goed. Dan probeert Dewi van de kan
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 7 van een eindproject van twaalf lessen |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.6 Bouwronde 2: verder bouwen en testen |
-| **Volgende les** | P.8 Bouwronde 3: verwerken wat de demo opleverde |
-| **Voorkennis** | een opmerking in drie delen (waar, wat ik merkte, voorstel) en een top en een tip (D2.6); een melding in drie delen (wat ik deed, verwachtte, zag gebeuren) en testen als iemand anders typt (D1.24); de gebruiker, probleemstelling en contextkaart (P.1); de eisenlijst met criteria (P.2); het takenbord, de gedeelde versie en de stand-up (P.4, P.5); de testtabel en bugkaarten (P.6) |
+| **Vorige les** | P.6 Eindproject 6: verder bouwen en testen |
+| **Volgende les** | P.8 Eindproject 8: feedback verwerken |
+| **Voorkennis** | een opmerking in drie delen (waar, wat ik merkte, voorstel) en een top en een tip (D2.6, elkaars code beoordelen); een melding in drie delen (wat ik deed, verwachtte, zag gebeuren) en testen als iemand anders typt (D1.24, het eigen programma uitbreiden); de gebruiker, probleemstelling en contextkaart (P.1); de eisenlijst met criteria (P.2); het takenbord, de gedeelde versie en de stand-up (P.4, P.5); de testtabel en bugkaarten (P.6) |
 
 **Mijlpaal 7: demo en feedback.** De groep geeft een demo bij een andere groep (en bij de echte gebruiker als die er is) en maakt een feedbacklijst met last, werk, drie tot vijf keuzes en minstens één opmerking die blijft liggen. Dat is bewijs voor onderdeel 6 (gebruikerstest en feedback, samen) en onderdeel 8 (samenwerken, alleen). Na deze les vullen de leerlingen ook de eerste beoordeling van hun groepsgenoten in (werkblad opdracht 6).
 
-**Wat de groep nodig heeft:** een gedeelde versie waarin minstens de eerste moet-eis werkt (mijlpaal 5), en de opdrachtkaart (huiswerk van P.6, werkblad opdracht 1). Werkt alleen de kern, dan vervalt opdracht 2 op de kaart.
+**Wat de groep nodig heeft:** een gedeelde versie waarin minstens de eerste moet-eis werkt (mijlpaal 5), en de opdrachtkaart (huiswerk van P.6, werkblad opdracht 1). Werkt alleen de kern, dan vervalt taak 2 op de kaart.
 
 **Het voorbeeld:** Eva, Tim en Mo maakten een voorraadhulp voor Dewi, de beheerder van de schoolkantine. Het is een ander product dan de aanwezigheidslijst van Noor uit P.1 tot en met P.6, zodat het niet lijkt op wat de leerlingen zelf maken. Dewi komt terug in P.8 en P.9.
 
@@ -35,7 +35,7 @@ Dit is een projectles: ongeveer 15 minuten instructie (12 aan het begin, 3 na de
 Vaste woorden:
 
 - **Opdrachtkaart:** één taak in één zin, in de woorden van de gebruiker. Dat is iets anders dan een kaart op het takenbord.
-- **Hoofdtaak:** opdracht 1 op de kaart, uit de eerste moet-eis.
+- **Hoofdtaak:** taak 1 op de kaart, uit de eerste moet-eis.
 - **Haakmoment:** de gebruiker twijfelt, doet iets verkeerds of heeft hulp nodig. Het wordt een tip; wat goed ging is een top.
 - **Gelukt:** zonder hulp, met hulp of niet gelukt.
 - **Last** (1 tot 3, de ernst uit F1.3 in drie stappen) en **werk** (klein, middel, groot). Het **besluit** op de feedbacklijst is nu, later of laten.
@@ -81,7 +81,7 @@ Vraag daarna mondeling, met een naamstokje: "Welke drie delen had een melding va
 
 **Slides 3 tot 5, 4 minuten.** Zeg tot slide 5 niets over regels.
 
-1. Slide 3: vertel over Eva, Tim, Mo en Dewi. De opdracht: "Je hebt drie pakken melk gekocht. Zet ze in de lijst." Iedereen schrijft op hoe vaak Dewi blijft haken. Turf 0, 1 tot 2, en 3 of meer.
+1. Slide 3: vertel over Eva, Tim, Mo en Dewi. De opdracht: "Je hebt drie pakken melk gekocht. Zet ze in de lijst." Iedereen schrijft op hoe vaak Dewi even niet verder weet. Turf 0, 1 tot 2, en 3 of meer.
 2. Slide 4, klik 1: de maker bedient, alles gaat goed. Klik 2 tot 5: Dewi bedient. Ze zoekt "gekocht" maar het menu zegt "levering"; ze typt "Melk" en de maker moet helpen; ze typt "3 pakken" en het programma stopt; ze vraagt "15 wat?". Klik 6: vier haakmomenten, één keer hulp.
 3. Een leerling zegt in eigen woorden wat de maker niet zag. Dan slide 5: "Jij kent de weg. De gebruiker niet."
 
@@ -100,12 +100,7 @@ Helpende vragen: "Wat dacht de maker bij deze stap?" en "Wat zou je zien als de 
 
 **Slide 8, 1,5 minuut.** Schrijf het vierde haakmoment van Dewi op, één regel per klik.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de opdracht als geheel. Dewi kreeg de melk erin, maar de maker moest één keer helpen. Dus: gelukt met hulp." |
-| 2 | "Waar? Niet in de code, want ik ben nu gebruiker. Bij het resultaat, na het invoeren." |
-| 3 | "Wat ik merkte: Dewi zei '15 wat?'. Niet: de uitvoer is onduidelijk. Dat is mijn oordeel." |
-| 4 | "Voorstel: zet er pakken achter. Dat is een idee; de maker mag nee zeggen." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Gaat iets goed, dan schrijf ik dat ook op. Dewi begreep de lijst met producten meteen. Dat mag niet verdwijnen."
 
@@ -139,7 +134,7 @@ Wat een fout antwoord betekent:
 - Moment 3, A: overschat de last ("Kon Dewi haar taak doen?"). B of D: overschat het werk; een knoptekst veranderen kost twee minuten.
 - Moment 3b, ja: de leerling noemt elke ergernis last 3.
 
-**Slides 11 tot 13, 17 minuten: de demoronde.** Maak de paren groepen vooraf. Bij een oneven aantal laat één groep aan twee groepen zien (4 minuten bedienen per groep), of je kijkt zelf mee. Per ronde:
+**Slides 11 tot 13, 17 minuten: de demoronde.** Maak de paren groepen vooraf. Bij een oneven aantal maak je één drietal: in ronde 1 laat groep A zien aan B en C. In ronde 2 laten B en C tegelijk zien; groep A verdeelt zich. Per ronde:
 
 1. 1 minuut: de makers lezen de opdrachtkaart voor; de gebruiker pakt het toetsenbord.
 2. 4 minuten: de gebruiker bedient en denkt hardop. De makers zwijgen en noteren. De kijkers vullen opdracht 2 in: één kijkt naar de gebruiker, één naar het scherm.
@@ -149,7 +144,7 @@ Bedienen doet de echte gebruiker als die er is. Anders bedient een leerling van 
 
 **Aftekenen, mijlpaal 7.** Je hebt de demo zelf gezien. Teken af als:
 
-1. de lijst tips bevat van de andere groep (en van de echte gebruiker als die er was), elk in drie delen, en minstens één top;
+1. er minstens vier opmerkingen op de lijst staan, ook van de andere groep (en van de echte gebruiker als die er was), elk in drie delen, en er minstens één top is;
 2. bij elke opmerking last en werk staan, en elke keuze een reden over de gebruiker heeft;
 3. er drie tot vijf opmerkingen gekozen zijn en minstens één bewust blijft liggen;
 4. een lid van de groep antwoord geeft op "Welke opmerking hielp jullie het meest, en van wie kwam die?". Wissel per groep wie je het vraagt.
@@ -168,9 +163,9 @@ Ging de demo niet door, omdat er geen werkend product was? Teken dan niet af. De
 | 3b en 3c | Last en werk (eerst alleen), besluit | 4 minuten | in de les | in de les |
 | 3d | Van wie is elke opmerking? | 1 minuut | | in de les |
 | 4 | Drie tot vijf kiezen, één laten liggen | 3 minuten | drie kiezen | drie tot vijf |
-| | Aftekenen | 3 minuten | in de les | in de les |
+| | Aftekenen | 2 minuten | in de les | in de les |
 | 5 | Wat zag de gebruiker dat wij niet zagen? | 10 minuten | | thuis |
-| 7 | Taken van minder dan 20 minuten | | extra | extra |
+| 7 | Taken van hoogstens 12 minuten | | extra | extra |
 
 De groep schrijft opmerkingen over van de formulieren; open bugkaarten uit P.6 horen er ook bij. Wie bij controle 3 fout zat, begint met jou aan opdracht 3a. Vraag bij 3b "Hoe weet je dat dit last 3 is?" en bij 4 "Past dit in één les?".
 
@@ -207,9 +202,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 ## Differentiatie havo/vwo
 
-- **Havo:** per demo minstens twee haakmomenten en één top; minstens zes opmerkingen op de lijst; drie kiezen.
+- **Havo:** per demo minstens twee haakmomenten en één top; minstens vier opmerkingen op de lijst; drie kiezen.
 - **Vwo:** per demo minstens drie haakmomenten en één top; bij elke opmerking de bron (opdracht 3d); drie tot vijf kiezen; thuis opdracht 5.
-- **Sneller klaar:** opdracht 7, zonder te bouwen.
+- **Sneller klaar:** opdracht 7, zonder te bouwen. Bij 7b zoekt de groep een oplossing die de fout onmogelijk maakt.
 - **Meer steun nodig:** de beginzinnen bij opdracht 2b. Laat de groep beginnen bij de opmerkingen over de hoofdtaak.
 
 ## Misconcepties
@@ -229,5 +224,5 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 - De opdrachtkaart van elke groep (huiswerk van P.6). Controleer aan het begin of elke groep er een heeft; zo niet, schrijf hem tijdens slide 11 samen uit het criterium.
 - Per groep een computer met het product. Werkt het product niet, gebruik dan de gedeelde versie van mijlpaal 5.
 - Een lijst met de echte gebruiker van elke groep, en of die er is (op school of via een beeldverbinding). Zeg vooraf tegen de groepen wie er bedient.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst voor de vraag bij het aftekenen.
+- Wisbordjes en stiften en een briefje voor het exit-ticket, één per leerling. Je lijst voor de vraag bij het aftekenen.
 - Slide 4 en 14 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

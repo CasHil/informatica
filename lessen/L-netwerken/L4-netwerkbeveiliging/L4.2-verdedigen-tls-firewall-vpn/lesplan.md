@@ -1,4 +1,4 @@
-# Lesplan L4.2: Verdedigen: TLS, firewalls en VPN
+# Lesplan L4.2: Een netwerk beveiligen: TLS, firewall en VPN
 
 Jij bent de portier van het schoolnetwerk. Zes pakketjes staan voor de deur, en je mag alleen naar de buitenkant kijken. Wie laat je binnen? De leerlingen schrijven op welke regels ze gebruikten, en dat is hun eerste firewall. Daarna onderzoeken ze wat het slotje in de browser belooft en wat een VPN doet. Bij elke maatregel vertellen ze ook waar hij niet tegen helpt.
 
@@ -10,7 +10,7 @@ Jij bent de portier van het schoolnetwerk. Zes pakketjes staan voor de deur, en 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L4.1 Afluisteren, vervalsen en platleggen |
+| **Vorige les** | L4.1 Aanvallen op een netwerk: afluisteren, vervalsen, platleggen |
 | **Volgende les** | L4.3 Eindopdracht: een netwerk ontwerpen en beveiligen |
 | **Voorkennis** | een tussenstation kan lezen, veranderen, vervalsen en tegenhouden, passief of actief, en welke eigenschap het raakt (L4.1); versleutelen, HTTPS, publieke en private sleutel (E2.2); hash (E2.3, alleen als vergelijking bij TLS); firewall als naam en updates en back-up als maatregel (E2.3); de kop internet met Van en Aan, de kop transport met de poort en TCP als protocol van die laag (L1.2); een netwerk als begin van het adres met /n, zoals /24 (L2.1); een naam die via DNS een adres wordt (L2.2); dictionary en lijst (D1.16, alleen opdracht 5) |
 
@@ -78,14 +78,7 @@ Bij slide 7 let de klas op de eerste regel die past; laat iemand uitleggen waaro
 
 **Slide 13, 3 minuten.** Daan werkt in een café en wil een bestand van school ophalen. Stel bij elke klik een van de vier vragen; laat de klas bij klik 3 en 4 eerst zelf antwoorden.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wat is de dreiging? De wifi is van een vreemde, dus iemand kan meelezen en iets veranderen: vertrouwelijkheid en integriteit." |
-| 2 | "Welke maatregel hoort daarbij? Het slotje: versleuteld, niet veranderd, de naam klopt. Voor een bestand van school kan een VPN erbij." |
-| 3 | "Wat dekt het? De tussenman ziet alleen onleesbare tekens, en kan zich niet voor de school uitgeven: hij heeft geen certificaat op die naam." |
-| 4 | "En wat niet? Een nepsite heeft ook een slotje. En staat er al iets kwaadaardigs op zijn laptop, dan helpt een tunnel niet." |
-
-Sluit af met: "Dreiging, maatregel, wat dekt het, wat niet. Die vier vragen gebruiken jullie nu zelf, en in de eindopdracht weer."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -116,7 +109,7 @@ Wat foute antwoorden betekenen:
 
 - Wat: opdracht 2a tot en met 2d en 3, voor havo en vwo.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
-- Hulp: eerst je buur, dan de docent.
+- Hulp: eerst een hint achteraan op het werkblad, dan je buur, dan de docent.
 - Klaar: opdracht 2e tot en met 2g, of opdracht 5 als je een computer hebt.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
@@ -134,7 +127,7 @@ Vraag bij opdracht 2 "Hoe controleer je dat?" en bij 3 "Wat is je volgende stap?
 
 **Slide 16, 4 minuten.** Vier vragen op een briefje met naam:
 
-1. Schrijf een firewallregel in de vorm "doe dit, als Van ..., poort ...": iedereen mag de beveiligde site zien. Welke regel komt als laatste? (doel 1; goed: toelaten, elk, 443, en als laatste blokkeren, elk, elk)
+1. Schrijf de regel: alleen 10.0.0.5 mag bureaublad op afstand gebruiken (poort 3389). Welke regel komt als laatste? (doel 1; goed: toelaten, Van 10.0.0.5, poort 3389, en als laatste blokkeren, elk, elk)
 2. Noem drie dingen die het slotje belooft. (doel 2; goed: versleuteld, niet veranderd, de naam klopt)
 3. Wat verandert er door een VPN, en wat niet? (doel 3; goed: wie meekijkt, verschuift naar de VPN-aanbieder; een site wordt er niet veiliger van)
 4. Wat snap je nog niet helemaal?
@@ -166,7 +159,8 @@ Noteer na de les per vraag het percentage goed. Is bij een vraag minder dan 80% 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit op slide 14: het noemt de regels al.
+- Onderaan het werkblad staan hints.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 5; de code draait op elke Python 3.
 - Slide 7, 9 en 11 zijn animaties; terugklikken werkt.

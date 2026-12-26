@@ -1,4 +1,4 @@
-# Antwoorden I2.4: Trainen, testen en waarom het misgaat
+# Antwoorden I2.4: Een AI-model trainen en testen
 
 Alle getallen zijn nagerekend met Python.
 
@@ -13,7 +13,7 @@ Alle getallen zijn nagerekend met Python.
 | 4,6 | 5 | 6,5 | 6,5 | 0,0 | 0,00 |
 | 6,4 | 6 | 6,0 | 6,5 | −0,5 | 0,25 |
 
-Totale fout: 2,25 + 4 + 0 + 0,25 = **6,5**. Gemiddeld per leerling: 6,5 / 4 = 1,625, afgerond **1,6**.
+Totale fout: 2,25 + 4 + 0 + 0,25 = **6,5**. Gemiddeld kwadraat per leerling: 6,5 / 4 = 1,625, afgerond **1,6**.
 
 Veelgemaakte fouten: bij 3,4 de 4 als dichtstbijzijnde nemen (3 ligt dichterbij); delen door 8 in plaats van 4. Een omgedraaid verschil geeft andere tekens, maar dezelfde kwadraten.
 
@@ -50,13 +50,13 @@ Veelgemaakte fouten: B kiezen om de trainingsfout van 0,0; A kiezen om het klein
 
 | ronde | proef a | proef b | fout van de proef | houden? | a en b daarna | beste daarna |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | −0,073 | 0,208 | 314,99 | nee | 0 en 0 | 299,0 |
-| 2 | 0,053 | −0,147 | 287,57 | ja | 0,053 en −0,147 | 287,57 |
-| 3 | 0,052 | −0,177 | 290,81 | nee | 0,053 en −0,147 | 287,57 |
-| 4 | 0,083 | 0,026 | 258,06 | ja | 0,083 en 0,026 | 258,06 |
-| 5 | 0,002 | −0,257 | 322,74 | nee | 0,083 en 0,026 | 258,06 |
+| 1 | 0,091 | 0,269 | 233,82 | ja | 0,091 en 0,269 | 233,82 |
+| 2 | 0,003 | 0,020 | 295,95 | nee | 0,091 en 0,269 | 233,82 |
+| 3 | 0,158 | 0,410 | 195,27 | ja | 0,158 en 0,410 | 195,27 |
+| 4 | 0,192 | 0,295 | 190,91 | ja | 0,192 en 0,295 | 190,91 |
+| 5 | 0,213 | 0,359 | 178,20 | ja | 0,213 en 0,359 | 178,20 |
 
-De proeven komen uit het programma met `random.seed(1)`.
+De proeven komen uit het programma met `random.seed(2)`.
 
 **b.** (T2) Minstens **201** keer: één keer vóór de lus en in elke ronde één keer in de `if`. Elke ronde die gehouden wordt, roept `fout` nog een keer aan.
 
@@ -112,8 +112,10 @@ for n in [2, 4, 8, 16, 32, 64]:
 
 **b.** (I) Nee, niet echt. Elk cijfer heeft toeval tussen −1 en 1, en de gemiddelde kwadratische fout daarvan is 1/3, ongeveer 0,33. Dat toeval kan geen model voorspellen. De 0,32 bij *n* = 64 komt doordat deze 200 testvoorbeelden toevallig iets meevallen.
 
+**c.** (I) Bij *n* = 2 zijn beide fouten 0,0: de lijn door twee punten is precies 0,7 · uren + 2,7, en die staat bij de lijnen die het programma probeert. Daan voorspelt nieuwe leerlingen nog steeds niet allemaal goed. Hij geeft het cijfer van een leerling met andere uren. Zonder toeval overfit de lijn niet meer, maar onthouden blijft geen verband.
+
 ## Exit-ticket
 
 1. (R) Anders weet je alleen hoe goed het model is op wat het al kent, zoals een toets die je al geoefend had. (doel 1) Veelgemaakt: "om het model te verbeteren". Testen meet alleen.
-2. (T2) Overfitten. Verzamel meer en gevarieerdere voorbeelden, of kies een eenvoudiger model. (doel 2) Wie "langer trainen" zegt, begrijpt het probleem nog niet.
+2. (T2) Overfitten. Verzamel meer en gevarieerdere voorbeelden (een eenvoudiger model is ook goed, maar hoeft niet). (doel 2) Wie "langer trainen" zegt, begrijpt het probleem nog niet.
 3. (T1) De proef wordt weggegooid, de oude stand blijft. (doel 3) Veelgemaakt: "de proef wordt de nieuwe stand" of "de computer stopt".

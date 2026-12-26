@@ -1,4 +1,4 @@
-# Antwoorden UX1.6: Ethiek van beïnvloeden
+# Antwoorden UX1.6: Mag je gebruikers beïnvloeden?
 
 De toetsen en het oordeel zijn een hulpmiddel om te redeneren, geen rekenregel. Bij elk antwoord telt de reden meer dan het kruisje. Een leerling die een toets anders beoordeelt met een goede reden, heeft het goed.
 
@@ -25,7 +25,7 @@ Bij het vooraf aangevinkte vakje kan de klas splitsen. N met reden: het werkt vo
 | toets | slaagt of zakt | reden |
 | --- | --- | --- |
 | 1 Hardop | zakt | "Ik laat je dom voelen als je nee zegt": hardop gezegd werkt het niet meer |
-| 2 Mijn doel | slaagt | 10% korting helpt de klant echt |
+| 2 Mijn doel | slaagt | Jij wilde de jas voor minder geld, en de korting helpt daarbij |
 
 **b.** (T1)
 
@@ -73,7 +73,7 @@ Controleer drie dingen: staat het doel van de maker erin; slaagt toets 1 echt (g
 
 ## Opdracht 5
 
-**a.** (T2) Toets 1 slaagt: het slot staat bij het installeren op het scherm. Toets 3 slaagt grotendeels: uitzetten kost één tik, al gebeurt dat overdag en niet op het moment dat je het slot voelt. Toets 2 is het lastigst: de maker heeft besloten dat jij om 23:00 wilt stoppen, jij hebt het niet gekozen. Oordeel: wegen (één toets twijfelachtig). Goed als de leerling dat zegt met een reden.
+**a.** (T2) Toets 1 slaagt: het slot staat bij het installeren op het scherm. Toets 3 slaagt grotendeels: uitzetten kost één tik, al gebeurt dat overdag en niet op het moment dat je het slot voelt. Toets 2 is het lastigst: de maker heeft besloten dat jij om 23:00 wilt stoppen, jij hebt het niet gekozen. Oordeel: wegen (één toets twijfelachtig). Een goede verandering: vraag bij het installeren of je het slot wilt en hoe laat. Dan kies je het doel zelf en slaagt toets 2.
 
 **b.** (I) Mogelijke antwoorden, per lens:
 
@@ -90,6 +90,12 @@ Een mogelijke uitkomst: vraag bij installeren "Wil je Dommel Slot aanzetten, en 
 ## Opdracht 6
 
 (T2) Geen vast antwoord. Controle bij het volgende lesuur: staat er een ontwerpkeuze, zijn drie toetsen gedaan met een reden, en is een oordeel gegeven? Een voorbeeld: Kletsnet toont een rode stip bij elke nieuwe reactie, ook bij reclame. Hardop zakt, mijn doel zakt (jij wilde berichten lezen), uitweg slaagt: manipuleren; effect: doen.
+
+## Opdracht 7
+
+**a.** (I) Voorbeeld: een nieuwsapp toont alleen berichten die kloppen, maar kiest steeds de spannendste. De maker kan dat zeggen, je wilde nieuws lezen en je kunt stoppen. Toch krijg je een verkeerd beeld van de wereld.
+
+**b.** (I) Goed is bijvoorbeeld een toets op wat je niet te zien krijgt, of toets 2 scherper maken: dient het mijn doel als ik alles zou weten? Een leerling die uitlegt waarom zijn ontwerp toch een toets laat zakken, heeft het ook goed.
 
 ## Exit-ticket
 

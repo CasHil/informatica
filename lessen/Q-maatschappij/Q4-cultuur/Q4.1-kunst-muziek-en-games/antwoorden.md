@@ -74,7 +74,7 @@ Voorbeeld van een afgetekende mijlpaal 1 (stelling f):
 
 ## Opdracht 4: feiten zoeken (mijlpaal 2)
 
-(T2) Geen vast antwoord. Controle aan het begin van Q4.2: bij elk feit staat een bron met een naam (niet "internet") en een jaar, en het is iets wat je kunt nakijken. Een feit met een cijfer zonder jaar of zonder bron is nog geen feit voor de eindopdracht. Voorbeelden van goede feiten:
+(T2) Geen vast antwoord. Controle door de buur in Q4.2: bij elk feit staat een bron met een naam (niet "internet") en een jaar, en het is iets wat je kunt nakijken. Een feit met een cijfer zonder jaar of zonder bron is nog geen feit voor de eindopdracht. Voorbeelden van goede feiten:
 
 - AVG artikel 25 lid 2: standaardinstellingen moeten zo zijn dat alleen de nodige gegevens worden verwerkt (stelling b; bron: Verordening (EU) 2016/679, art. 25 lid 2 en 99; van toepassing sinds 25 mei 2018, in werking getreden op 24 mei 2016).
 - Salganik, Dodds en Watts (Science, 2006): in een experiment met onbekende nummers werd de ongelijkheid groter en de uitkomst onvoorspelbaarder als deelnemers zagen wat anderen kozen (stelling a, f; bron: Salganik, Dodds en Watts, Science 311(5762), 2006).
@@ -88,9 +88,11 @@ Wat telt als feit of mening: "Een nummer krijgt per stream weinig" is een beweri
 
 **b.** (I) Voorbeeld: doel: onderzoeken of tellers de keuze van luisteraars veranderen. Meting: hoeveel luisteraars het populairste nummer krijgt, en welk nummer dat is. Vergelijking: twee groepen luisteraars die willekeurig worden ingedeeld, de ene met zichtbare tellers en de andere zonder, met dezelfde nummers. Controle: vraag of de groepen willekeurig zijn ingedeeld (Q3.2) en wat de uitkomst niet bewijst (het was een groep van een bepaalde leeftijd).
 
+**c.** (I) Elke regel die de lus doorbreekt, met iemand die verliest. Voorbeeld: nieuwe nummers staan een week bovenaan, ook zonder luisteraars. Dan verliezen de populaire nummers hun plek, en de luisteraar die snel wil vinden wat anderen goed vinden, moet verder zoeken. Ook goed: de tellers verbergen; dan zie je niet meer wat anderen kiezen.
+
 ## Het exit-ticket
 
 1. (T1) Doel 1. Maken: een nummer in een uur, een beeld uit een tekstregel, een eigen level. Verspreiden: streaming, een app store, een portfolio. Kiezen: een hitlijst, een aanbeveling, "nieuw voor jou". Elke goede indeling is goed. Veelgemaakte fout: een voorbeeld bij de verkeerde plek, vooral "het nummer staat online" (verspreiden) bij maken, of een aanbeveling bij verspreiden.
 2. (R) Doel 2. Een nummer dat gezien wordt, wordt gekozen, en wordt dan nog zichtbaarder. Het is een lus: de uitkomst (meer luisteraars) is weer de eerste stap. Het werkt ook andersom: een nummer dat niet gezien wordt, wordt niet gekozen. Veelgemaakte fouten: "omdat het nummer beter is" (kwaliteit wint altijd) en een antwoord zonder lus, zoals "mensen houden van populaire muziek".
-3. (T1) Doel 3. Erbij: bijna alle muziek altijd binnen handbereik. Weg: de plaat of cd die je koopt en bezit. Voor wie: luisteraars winnen keus; nieuwe makers moeten opvallen in een lijst. Veelgemaakte fouten: "voor iedereen" (geen groep), en "streaming is slecht" (een oordeel zonder erbij, weg en voor wie).
+3. (T1) Doel 3. Erbij: spelen zonder te betalen. Weg: een spel dat je koopt, uitleent of doorverkoopt. Voor wie: spelers zonder geld winnen; makers van betaalde spellen verliezen. Veelgemaakte fouten: "voor iedereen" (geen groep), en "gratis games zijn slecht" (een oordeel zonder erbij, weg en voor wie).
 4. Een stelling uit de lijst, met voor of tegen. Wie nog geen stelling heeft: in de pauze of aan het begin van Q4.2 begeleiden.

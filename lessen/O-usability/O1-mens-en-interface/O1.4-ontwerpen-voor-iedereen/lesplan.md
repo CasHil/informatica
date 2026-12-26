@@ -1,4 +1,4 @@
-# Lesplan O1.4: Ontwerpen voor iedereen
+# Lesplan O1.4: Toegankelijk ontwerpen voor iedereen
 
 Hoeveel treinen zijn er vertraagd? Drie, dat zie je zo aan de kleur. Tot jij het bord laat zien zoals iemand het ziet die rood en groen verwart. Nu moet de klas gokken. De leerlingen ontdekken waarom je nooit alleen met kleur iets mag vertellen. Ze beoordelen of tekst genoeg afsteekt en bedenken aanpassingen waar uiteindelijk bijna iedereen iets aan heeft.
 
@@ -10,7 +10,7 @@ Hoeveel treinen zijn er vertraagd? Drie, dat zie je zo aan de kleur. Tot jij het
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O1.3 Mikken en kiezen: de wetten van Fitts en Hick |
+| **Vorige les** | O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick |
 | **Volgende les** | O2.1 Een gebruikerstest opzetten |
 | **Voorkennis** | de tien vuistregels, vooral regel 6 en 9 (F1.2); een kleur als drie getallen rood, groen en blauw (C4.4); een functie met `return` (D1.10 en D1.11, alleen voor opdracht 5) |
 
@@ -86,13 +86,7 @@ Zeg tot slide 4 niets over kleurenblindheid. Vraag bij klik 1: "Wat is er verand
 
 **Slide 13, 4 minuten.** Een bestelscherm voor een treinkaartje. Stel steeds dezelfde drie vragen; vanaf klik 2 zegt de klas de vraag mee. Vraag na elke klik: "Wie heeft hier last van, en wanneer nog meer?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik kijk eerst naar het hele scherm: een naamveld, een datumveld met een rood randje en een knop." |
-| 1 | "Vraag 1: wat als de kleur wegvalt? Dan is het randje grijs, en er staat niets bij dat de datum fout is. Kleur is hier de enige boodschapper." |
-| 2 | "Vraag 2: is de tekst donker genoeg? Naam en Reisdatum zijn lichtgrijs, ongeveer 2,3 tegen 1. De grens is 4,5. Dat haalt het niet." |
-| 3 | "Vraag 3: kan ik alles goed raken? De knop Koop is 12 pixels hoog, de grens is 24. In een rijdende trein mis je hem." |
-| 4 | "Verbeterd: tekst bij de fout, met een driehoek. Donkere labels, 7 tegen 1. Een grote knop. Daar heeft ook iedereen in de zon of met één hand iets aan." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -103,23 +97,23 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 7 | Wat helpt iemand die rood en groen verwart? | B (tekst of vorm erbij) | 1 | Slide 3, klik 3: "Wat staat er nu bij de kleur?" |
 | 2 | 9 | Welke tekst haalt de grens niet? | A (4,48 : 1) | 2 | Zet 4,48 en 4,5 naast elkaar op het bord |
 | 3 | 12 | Waarom helpen ondertitels ook wie goed hoort? | C (stille of lawaaiige ruimte) | 3 | Loop de kolom "Nu even" van slide 10 samen na |
-| 4 | 14 | #999999 op wit is 2,85 : 1. Wat doe je? | D (donkerder, tot 4,5 : 1) | 2 | Kies samen een kleur op slide 8 (#595959: 7,0) |
+| 4 | 14 | Grijze tekst op wit haalt 2,85 : 1. Wat doe je? | D (donkerder, tot 4,5 : 1) | 2 | Kies samen een kleur op slide 8 (#595959: 7,0) |
 | 5 | 15 | Drie gevallen: groep en aanpassing | 1 horen, 2 bewegen, 3 zien | 1 en 3 | Los geval 3 samen op |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A, C of D: de leerling zoekt de oplossing nog in de kleur zelf. Het verschil moet via tekst, vorm of plaats komen.
+- Moment 1, A, C of D: de leerling zoekt de oplossing in de kleur zelf. Het verschil moet via tekst, vorm of plaats komen. Een donkerder groen helpt een beetje, maar zegt niet welke stip "vertraagd" is.
 - Moment 2, B: de leerling leest de grens verkeerd; 4,54 mag. C of D: de leerling denkt dat een hoger getal slechter is.
 - Moment 4, A: groter lettertype betekent een grens van 3 : 1, maar 2,85 haalt ook die niet.
 - Moment 5, "horen" bij geval 3: de leerling kijkt naar de lijn, niet naar wie die niet kan zien.
 
-**Slide 15, 3 minuten.** Dit is werkblad opdracht 1. De klas schrijft per geval de groep en een aanpassing op het wisbordje, alleen, in 2 minuten. Loopt iemand vast, help dan met een vraag ("Wat mist de gebruiker hier precies: beeld, geluid, beweging of overzicht?").
+**Slide 15, 3 minuten.** Dit zijn de gevallen van werkblad opdracht 1; het blad komt pas hierna. De klas schrijft per geval de groep en een aanpassing op het wisbordje, alleen, in 2 minuten. Loopt iemand vast, help dan met een vraag ("Wat mist de gebruiker hier precies: beeld, geluid, beweging of overzicht?").
 
 ## Zelfstandig werken
 
 **Slide 16, 12 minuten.** Begin pas als moment 4 en 5 goed gingen. Ging moment 5 slecht, doe geval 3 dan eerst klassikaal.
 
-De slide noemt de route: havo maakt opdracht 2 en 4, vwo opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5 of 6. Huiswerk: havo opdracht 6 (ongeveer 8 minuten), vwo opdracht 5 (ongeveer 20 minuten, computer met Python nodig).
+De slide noemt de route: havo maakt opdracht 2 en 4, vwo opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 7. Huiswerk: havo opdracht 6 (ongeveer 8 minuten), vwo opdracht 5 (ongeveer 20 minuten, computer met Python nodig), allebei ook wat niet af is. Wie thuis geen computer heeft, doet opdracht 5 of 6b en 6d op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -129,6 +123,7 @@ De slide noemt de route: havo maakt opdracht 2 en 4, vwo opdracht 3 en 4. De eer
 | 4 | Een aanmeldscherm verbeteren | in de les, drie problemen | in de les, vier problemen |
 | 5 | Contrast in Python | extra | thuis |
 | 6 | Wat zegt de wet? | thuis | extra |
+| 7 | Kan helpen ook hinderen? | extra | extra |
 
 Wie bij moment 4 of 5 fout had, doet opdracht 2 eerst met jou. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4).
 
@@ -137,8 +132,8 @@ Wie bij moment 4 of 5 fout had, doet opdracht 2 eerst met jou. Vraag tijdens het
 **Slide 17, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Waarom zijn rood en groen soms niet te onderscheiden? (doel 1)
-2. Is wit op #888888 goed genoeg? Het contrast is 3,54 : 1. (doel 2)
-3. Noem een aanpassing voor horen, en wie die nog meer helpt. (doel 3)
+2. Grijze tekst heeft een contrast van 4,2 : 1. Goed voor gewone tekst? En voor grote? (doel 2)
+3. Noem een aanpassing voor bewegen, en wie die ook helpt. (doel 3)
 
 Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 2 goed, begin O2.1 dan met één contrastvraag op het bord.
 
@@ -148,7 +143,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 - **Havo:** beoordelen met verhoudingen die er al staan (opdracht 2), drie problemen in opdracht 4. De formule hoort niet bij havo.
 - **Vwo:** de verhouding zelf uitrekenen (opdracht 3), vier problemen in opdracht 4, en de berekening in Python (opdracht 5).
-- **Sneller klaar:** opdracht 5 of 6.
+- **Sneller klaar:** opdracht 7.
 - **Meer steun nodig:** laat bij opdracht 1 de tabel van slide 11 op het scherm staan; opdracht 4 heeft een voorbeeldregel.
 
 ## Misconcepties
@@ -161,7 +156,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Feller of donkerder maken helpt | Moment 1, A, C of D | Slide 6, klik 2: allebei 70 | Het verschil moet via tekst, vorm of plaats | [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html), criterium 1.4.1 |
+| Een andere kleur is genoeg | Moment 1, A, C of D | Slide 6, klik 2: allebei 70 | Het verschil moet via tekst, vorm of plaats | [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html), criterium 1.4.1 |
 | Contrast is smaak | "Ik kan het best lezen" | Laat op slide 8 eerst kiezen, dan pas de getallen | #767676 haalt het op wit net, op crème niet | [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), criterium 1.4.3 |
 | Grote tekst mag alles | Moment 4, A | Noem op slide 8 beide grenzen | Groot is vanaf ongeveer 24 px, en dan nog 3 : 1 | [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), criterium 1.4.3 en definitie van large scale (text) in WCAG 2.2 |
 | Kleurenblind is zwart-wit zien | "Die ziet alleen grijs" | Laat op slide 3, klik 1 zien dat er kleur blijft | Sommige kleuren worden hetzelfde, niet alle | [National Eye Institute](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness), "What are the types of color vision deficiency?" |
@@ -169,7 +164,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 16: het kader bovenaan verklapt de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, en een goede projector: slide 3 en 8 hangen van kleur af.
 - Slide 3 gebruikt een kleurfilter. Laat de dia's zien in het venster dat de klas ziet; in de presentatorweergave kan het filter ontbreken.
 - Vwo: een computer met Python voor opdracht 5 (mag thuis).
@@ -178,5 +173,6 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
   - Besluit digitale toegankelijkheid overheid (BWBR0040936), https://wetten.overheid.nl/BWBR0040936, en digitoegankelijk.nl. De verplichte norm via EN 301 549 is nog WCAG 2.1 A en AA; EN 301 549 v4.1.1 met WCAG 2.2 is in september 2026 gepubliceerd maar nog niet geharmoniseerd.
   - Richtlijn (EU) 2019/882, https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX%3A32019L0882, ingevoerd met de Implementatiewet toegankelijkheidsvoorschriften producten en diensten (Stb. 2024, 87), sinds 28 juni 2025.
   - Kleurenblindheid bij ongeveer 1 op de 12 mannen en 1 op de 200 vrouwen van Noord-Europese afkomst: Birch (2012), *JOSA A* 29(3), 313–320, https://doi.org/10.1364/JOSAA.29.000313.
+  - Contrast meten in de browser (opdracht 6d): Chrome for Developers, https://developer.chrome.com/docs/devtools/accessibility/contrast, geraadpleegd 26 december 2026.
   - De simulatie op slide 3: Viénot, Brettel en Mollon (1999), *Color Research & Application* 24(4), 243–252, voor deuteranopie in lineaire RGB. Een benadering, geen exacte weergave.
   - "Altijd, een tijdje, nu even": Microsoft Design (2016), *Inclusive 101 Guidebook*, Persona Spectrum, p. 42, https://inclusive.microsoft.design/.

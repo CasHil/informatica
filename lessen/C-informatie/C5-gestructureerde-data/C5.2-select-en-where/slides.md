@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C5.2 Vragen stellen met SELECT en WHERE"
+title: "C5.2 SQL: gegevens opzoeken met SELECT en WHERE"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
 ---
 
-# Hoe stel je een tabel een vraag?
+# SQL: gegevens opzoeken met SELECT en WHERE
 
-In SQL, de taal van databases: SELECT en WHERE
+Hoe stel je een tabel een vraag?
 
 <!--
 Les C5.2. Vorige les: C5.1 (tabellen en hun verbanden). Volgende les: C5.3 (sorteren, tellen en groeperen).
@@ -83,9 +83,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: wat SELECT, FROM en WHERE kiezen
-- Vertalen: een vraag in een zoekopdracht
-- Voorspellen: welke rijen een zoekopdracht geeft
+- Aanwijzen wat SELECT, FROM en WHERE kiezen
+- Een vraag vertalen in een zoekopdracht
+- Voorspellen welke rijen een zoekopdracht geeft
 
 </Stagger>
 
@@ -152,7 +152,7 @@ const lang = ['SELECT voornaam, klas', 'FROM leerlingen', "WHERE woonplaats = 'Z
 const stappen = [
   { sql: kort, kol: ['voornaam', 'klas'] },
   { sql: lang, regel: [2], kol: ['voornaam', 'klas'], zeg: "WHERE: een voorwaarde. De computer controleert elke rij." },
-  { sql: lang, regel: [2], rij: [0, 4, 7], zeg: "Alleen de rijen waar de voorwaarde klopt blijven over." },
+  { sql: lang, regel: [2], rij: [0, 4, 7], zeg: "Alleen de rijen waarvoor de voorwaarde klopt, blijven over." },
   { sql: lang, regel: [0, 1, 2], rij: [0, 4, 7], kol: ['voornaam', 'klas'], uit: { kolommen: ['voornaam', 'klas'], rijen: [['Sam', '4H'], ['Milan', '4H'], ['Fenna', '4V']] }, zeg: 'Het resultaat: 3 rijen, 2 kolommen.' },
 ]
 </script>
@@ -161,7 +161,7 @@ const stappen = [
 
 <!--
 UITLEG stap 2 (0:14 tot 0:17). Eén nieuw idee: WHERE kiest de rijen met een voorwaarde.
-Klik 0: de vorige slide, het eindpunt. Zeg: "Dit gaf alle acht de rijen."
+Klik 0: SELECT voornaam, klas zonder WHERE. Zeg: "Dit geeft alle acht de rijen."
 Klik 1: "WHERE woonplaats = 'Zeist'. Voor elke rij vraagt de computer: klopt dit?" Klik 2: "Sam ja, Noor nee, Daan nee ... Milan ja, Fenna ja." Klik 3: het resultaat.
 Let op: WHERE kijkt naar woonplaats, maar SELECT laat woonplaats niet eens zien. Je mag in WHERE een kolom gebruiken die je niet selecteert.
 Tekst staat tussen enkele aanhalingstekens ('Zeist'), een enkel gelijkteken is "is gelijk aan". In Python is dat ==: niet door elkaar halen.
@@ -191,14 +191,15 @@ CONTROLE 2b op het wisbordje: "Is voornaam in SELECT voornaam FROM leerlingen WH
 -->
 
 ---
-clicks: 2
+clicks: 3
 ---
 
-# Een voorwaarde vergelijkt met een waarde
+# Je kunt ook getallen vergelijken
 
 <script setup lang="ts">
 import { cijfers } from './schooldata'
 const stappen = [
+  { sql: ['SELECT *', 'FROM cijfers', 'WHERE cijfer < 5.5'], regel: [2], zeg: 'Hoeveel rijen worden geel? Tel eerst zelf.' },
   { sql: ['SELECT *', 'FROM cijfers', 'WHERE cijfer < 5.5'], regel: [2], rij: [6, 11, 16, 23], zeg: 'Een getal staat zonder aanhalingstekens. Hier: 4 rijen.' },
   { sql: ['SELECT *', 'FROM cijfers', 'WHERE cijfer >= 8'], regel: [2], rij: [2, 3, 4, 10, 14, 15, 21, 22], zeg: '8 of hoger: 8 rijen. Ook <= en > bestaan.' },
   { sql: ['SELECT *', 'FROM cijfers', 'WHERE vak_id <> 1'], regel: [2], rij: [1, 2, 4, 5, 7, 8, 10, 12, 13, 15, 16, 17, 22, 23], zeg: '<> betekent: is niet gelijk aan. 14 rijen.' },
@@ -209,7 +210,7 @@ const stappen = [
 
 <!--
 UITLEG stap 3 (0:18 tot 0:20). Eén nieuw idee: de voorwaarde mag ook een getal vergelijken, met = < > <= >= en <>.
-Klik 0: "cijfer < 5.5: de onvoldoendes. Hoeveel? Tel de gele rijen." Voorspel eerst in tweetallen, dan klikken. Klik 1: "8 of hoger." Klik 2: "<> is: niet gelijk aan." (SQLite begrijpt ook !=.)
+Klik 0: "cijfer < 5.5: de onvoldoendes. Hoeveel?" Voorspel eerst in tweetallen. Klik 1: de gele rijen. Klik 2: "8 of hoger." Klik 3: "<> is: niet gelijk aan." (SQLite begrijpt ook !=.)
 Regel om op te schrijven: tekst tussen enkele aanhalingstekens, getallen zonder. Vraag: "Waarom 'Zeist' met aanhalingstekens en 5.5 zonder?" Tekst is geen getal.
 De tabel cijfers heeft vijf kolommen; hier zie je er drie (leerling_id en datum vallen weg om ruimte te maken). De cijfers hebben een punt als decimaalteken, geen komma.
 De klas let op de gele rijen. Een leerling verklaart waarom een getal geen aanhalingstekens krijgt.
@@ -238,9 +239,9 @@ const stappen = [
 
 <!--
 UITLEG stap 4 (0:20 tot 0:23). Eén nieuw idee: AND voegt een voorwaarde toe; de rij moet aan beide voldoen.
-Klik 0: de gele rijen van Zeist. Voorspel: "Welke van de drie valt af als er bij komt: klas is 4H?" Klik 1: de tweede voorwaarde. Klik 2: Fenna valt af.
+Klik 0: de gele rijen van Zeist. Voorspel: "Welke van de drie valt af als erbij komt: klas is 4H?" Klik 1: de tweede voorwaarde. Klik 2: Fenna valt af.
 De klas let op welke rij uit de gele groep verdwijnt. Een leerling verklaart waarom Fenna afvalt.
-Zeg: "Meer voorwaarden betekent minder rijen." (AND maakt het resultaat kleiner of gelijk.)
+Zeg: "Een AND erbij geeft nooit meer rijen."
 Niet erbij: OR en haakjes (alleen vwo, werkblad opdracht 5).
 -->
 
@@ -268,7 +269,7 @@ Heeft minder dan 80% het goed, laat dan slide 11 nog eens zien en laat per leerl
 clicks: 4
 ---
 
-# Van vraag naar zoekopdracht, hardop
+# Van vraag naar zoekopdracht
 
 Vraag: cijfer_id en cijfer van Informatica (vak_id 3), 8 of hoger.
 
@@ -322,6 +323,7 @@ const stappen = [
 BEGELEIDE INOEFENING, wij doen (0:29 tot 0:32). Werkblad opdracht 2. Eerst een minuut alleen: de voorspelvraag (Noor, Yara, Lotte en Fenna, 4 rijen) en de aanpasvraag (voornaam en woonplaats van 4H). Dan 2a: de klas zegt, ik klik.
 Klik 1: de klas antwoordt: "Welke tabel?" Klik 2: "Welke rijen? Welke voorwaarde?" Laat een leerling het vergelijkteken zeggen (<, niet <=: 5.5 is een voldoende). Klik 3: "Welke kolommen?" Het resultaat staat er.
 De klas zegt de drie vragen mee: tabel, rijen, kolommen. Een leerling schrijft de zoekopdracht uit het hoofd op het bord, voor klik 3.
+Vwo klaar met de aanpasvraag? Voorspel alvast 5a op papier.
 Vraag bij het resultaat: "Welk vak komt twee keer voor?" Vak 1 (Wiskunde): twee onvoldoendes.
 -->
 
@@ -329,7 +331,7 @@ Vraag bij het resultaat: "Welk vak komt twee keer voor?" Vak 1 (Wiskunde): twee 
 clicks: 1
 ---
 
-# Nu jij: schrijf de zoekopdracht
+# Schrijf de zoekopdracht op je wisbordje
 
 Voornaam en klas van de leerlingen uit Utrecht die in 4V zitten.
 
@@ -371,18 +373,23 @@ Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Iedereen: opdracht 3 (3e tot en met 3g op de computer)
-- Daarna havo: 4a en 4b / vwo: 5a tot en met 5c
+- Havo: 3, dan 4a en 4b (3e tot 3g: computer)
+- Vwo: 3c, 3d, dan 5a tot en met 5c
 - Eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik. Klaar: opdracht 6
+- Vast? Lees een hint, dan je buur
+
+Klaar? Opdracht 6.
+
+Thuis havo: 4c tot en met 4e en 6a. Thuis vwo: 3f, 3g, 5d, 5e, 6a en 6b.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 5 goed gingen; ging dat niet goed, doe dan eerst "Voornaam van de leerlingen uit 4H die in Zeist wonen" klassikaal en werk korter.
-De instructie zeg ik hardop: wat (opdracht 3 voor iedereen; daarna havo 4a en 4b, vwo 5a tot en met 5c), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, negen minuten), hulp (eerst je buur, dan ik) en klaar (opdracht 6).
-Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen met 3a tot en met 3d op papier." Opstarten kost zo'n 3 minuten.
-Tijdsindeling: 3a tot en met 3d vier minuten op papier, 3e tot en met 3g drie minuten op de computer, daarna twee minuten voor 4a en 4b (havo) of 5a tot en met 5c (vwo). Wat niet af is, is huiswerk.
+De instructie zeg ik hardop: wat (havo 3, 4a en 4b; vwo 3c, 3d en 5a tot en met 5c), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, negen minuten), hulp (een hint op het werkblad, dan je buur, dan ik) en klaar (opdracht 6).
+Zeg: "Zet je computer nu aan en open vraag.py. Begin ondertussen op papier: havo met 3a, vwo met 3c." Opstarten kost zo'n 3 minuten.
+Doe het één keer voor op het scherm (halve minuut): SELECT * FROM vakken;
+Tijdsindeling havo: 3a tot en met 3d vier minuten, 3e tot en met 3g drie minuten, 4a en 4b twee minuten. Vwo: 3c en 3d twee minuten, 5a tot en met 5c zeven minuten. Wat niet af is, is huiswerk.
 Valt de computer uit: 3e tot en met 3g doe ik klassikaal op het scherm, de leerlingen schrijven de uitvoer op.
 Ik loop eerst langs de leerlingen die bij controle 5 twijfelden. Wie onder de balk bleef, werkt eerst met mij aan opdracht 3a. Feedbackvraag onderweg: "Hoe controleer je dat je zoekopdracht klopt?" Wat niet af is, is huiswerk.
 -->
@@ -401,7 +408,7 @@ WHERE vak_id = 2 AND cijfer > 7;
 ```
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Plus: "Wat snap je nog niet helemaal?"
+EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Plus: "Wat snap je nog niet helemaal?"
 Antwoorden: 1. SELECT kiest de kolommen, WHERE de rijen (doel 1). 2. SELECT voornaam FROM leerlingen WHERE klas = '4H'; (doel 2). 3. 2 rijen: cijfer_id 5 (9.0) en 16 (8.0) (doel 3). Wie 3 antwoordt, telt 7.0 mee: 7 is niet groter dan 7.
 Na de les noteer ik per vraag het percentage goed. Is minder dan 80% goed bij vraag 2, dan laat ik aan het begin van C5.3 eerst één vertaalvraag samen oplossen, voordat ik de ophaalvraag stel.
 -->
@@ -415,5 +422,5 @@ layout: end
 Volgende les: sorteren, tellen en groeperen
 
 <!--
-AFSLUITING (0:49). Vooruitblik op C5.3: tot nu toe kreeg je rijen terug in de volgorde van de tabel en moest je ze zelf tellen. De volgende les laat de database sorteren, tellen en per groep tellen.
+AFSLUITING (0:49 tot 0:50). Vooruitblik op C5.3: tot nu toe kreeg je rijen terug in de volgorde van de tabel en moest je ze zelf tellen. De volgende les laat de database sorteren, tellen en per groep tellen.
 -->

@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.6 Verdeel en heers: merge sort"
+title: "B1.6 Merge sort: een snelle manier om te sorteren"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Verdeel en heers
+# Merge sort
 
-Merge sort
+Verdeel en heers
 
 <!--
 Les B1.6. Vorige les: twee sorteeralgoritmen vergelijken (B1.5). Volgende les: stappen tellen (B1.7).
@@ -22,7 +22,7 @@ clicks: 1
 
 # Selection sort op 8 getallen: hoeveel vergelijkingen?
 
-Het maakt niet uit welke rij. Schrijf de letter op je wisbordje.
+Het maakt niet uit welke getallen het zijn.
 
 <Keuze :opties="['7', '8', '28', '64']" :goed="2" />
 
@@ -88,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Samenvoegen: schrijf uitkomst en vergelijkingen
-- Uitvoeren: schrijf alle rijtjes op
-- Voorspellen: wat één lusronde doet
+- Twee rijen samenvoegen en vergelijkingen tellen
+- Een rij sorteren met merge sort
+- Voorspellen wat één ronde van de lus doet
 
 </Stagger>
 
@@ -103,14 +103,16 @@ Vwo leest daarnaast de recursieve functie, in het werkblad.
 clicks: 8
 ---
 
-# Zet de kleinste erachter en ga met die wijzer verder
+# Zet de kleinste in de uitkomst
 
 <Samenvoegen />
 
 <!--
 VOORDOEN, hardop denken (0:11 tot 0:15). Elke stap twee zinnen: "Welke twee getallen wijzen i en j aan?" en "De kleinste zet ik erachter, en die wijzer schuift een plek op."
-Vanaf klik 3 zegt de klas het getal voordat ik klik. Waarop de klas let: de twee wijzers. Na klik 8 verklaart een leerling waarom de 20 er zonder vergelijken achter gaat.
-Klik 7: rechts is op, j staat voorbij het eind. Klik 8: de 20 gaat er zonder vergelijken achter.
+Ik begin met: "Allebei gesorteerd. i en j wijzen naar het eerste getal. De uitkomst is leeg."
+Klik 1: "4 of 3? 3 gaat erachter, en j schuift op." Klik 2: "4 of 7? 4 gaat erachter, en i schuift op."
+Vanaf klik 3 zegt de klas het getal voordat ik klik: 7, 9, 12, 15, 18. Waarop de klas let: de twee wijzers. Na klik 8 verklaart een leerling waarom de 20 er zonder vergelijken achter gaat.
+Klik 7: rechts is op, j staat voorbij het eind. Klik 8: "De 20 gaat er zonder vergelijken achter. Zeven vergelijkingen voor acht getallen."
 Daarna: "Kan het meer dan zeven zijn?" Nee: elke vergelijking zet één getal in de uitkomst, het laatste gaat er altijd zo achter.
 -->
 
@@ -120,7 +122,7 @@ clicks: 1
 
 # Links 2 5 9, rechts 3 4 10. Hoeveel vergelijkingen?
 
-Samenvoegen tot één gesorteerde rij. Schrijf de letter op je wisbordje.
+Je voegt ze samen tot één gesorteerde rij.
 
 <Keuze :opties="['3', '6', '9', '5']" :goed="3" />
 
@@ -136,7 +138,7 @@ Heeft minder dan 80% het goed, dan doen we het samen met de kaarten van een twee
 
 # Mijn acht kaarten liggen door elkaar. Wat nu?
 
-Samenvoegen werkt alleen met gesorteerde stapels. Waar haal je die vandaan?
+Samenvoegen werkt alleen met gesorteerde stapels. Waar haal je die vandaan? Probeer het samen met je kaarten.
 
 <!--
 ONTDEKKEN 2 (0:17 tot 0:20). Tweetallen, kaarten door elkaar op tafel, twee minuten.
@@ -159,14 +161,15 @@ ONTDEKKEN 2 (0:20 tot 0:21). "Dus: knip tot je losse kaarten hebt, en voeg dan s
 clicks: 10
 ---
 
-# Knip tot losse kaarten, voeg dan samen
+# Splits tot losse kaarten, voeg dan samen
 
 <MergeBoom />
 
 <!--
 UITLEG stap 2 (0:21 tot 0:26). De klas voorspelt eerst, daarna klik ik. Waarop de klas let: de rijtjes in het midden en onderaan. Na klik 3 verklaart een leerling waarom het splitsen niet naar de getallen kijkt. "Bovenaan door elkaar, in het midden losse kaarten, onderaan gesorteerd."
-Klik 1: "Ik kijk nog niet naar de getallen, ik knip gewoon in het midden."
-Klik 3: "Losse kaarten. Nu begint het echte werk."
+Klik 1: "Ik splits in twee helften. Ik kijk niet naar de getallen, ik knip in het midden."
+Klik 3: "Losse kaarten. Een rijtje van één is gesorteerd. Nu begint het echte werk."
+Klik 4: "6 en 2 samenvoegen: 2 6." De klas zegt de andere paren: 4 8, 1 7, 3 5.
 Klik 5 tot en met 7 en klik 9: de klas zegt het samengevoegde rijtje voordat ik klik.
 Klik 8: hardop samenvoegen zoals op slide 6: 2 of 4, 6 of 4, 6 of 8, de 8 erachter.
 Klik 10: samen 17 vergelijkingen. Selection sort: 28.
@@ -179,7 +182,7 @@ clicks: 1
 
 # Rij 5 1 7 3 8 2 6 4. Welke rijtjes van vier?
 
-Merge sort, na de tweede samenvoegronde. Schrijf de letter op je wisbordje.
+Je sorteert met merge sort en hebt twee keer samengevoegd.
 
 <Keuze :opties="['1 3 5 7 en 2 4 6 8', '1 5 3 7 en 2 8 4 6', '1 2 3 4 en 5 6 7 8', '5 1 7 3 en 8 2 6 4']" :goed="0" />
 
@@ -202,7 +205,7 @@ Opdracht 1. Vul de tabel in en tel de vergelijkingen.
 
 <p class="rij-groot">14  3  9  21  7  18  2  11</p>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Schrijf de twee rijtjes van vier op je wisbordje.
 
@@ -216,6 +219,7 @@ Schrijf de twee rijtjes van vier op je wisbordje.
 BEGELEIDE INOEFENING en CONTROLE 3 (0:28 tot 0:34), doel 1 en 2. Het splitsen en het eerste paar doe ik voor op het bord: "14 of 3? 3. Eén vergelijking: 3 14."
 De andere paren en het eerste rijtje van vier in tweetallen. Het tweede rijtje van vier en het samenvoegen tot acht alleen.
 Na de rijtjes van vier klik ik: wisbordjes omhoog. Goed: 3 9 14 21 en 2 7 11 18. Totaal na de laatste ronde: 17 vergelijkingen.
+Klaar? "Kan merge sort 1 tot en met 8 ook met minder dan 17 vergelijkingen sorteren? Zoek zo'n volgorde." Verklap het minimum niet: dat is opdracht 5d.
 Wie 3 14 9 21 schrijft, plakt de paren achter elkaar in plaats van samen te voegen.
 Heeft minder dan 80% het goed, dan doen we laag 2 samen op het bord.
 -->
@@ -262,14 +266,14 @@ clicks: 1
 
 # links = [2, 5], rechts = [3, 4], i = 1, j = 0
 
-Wat doet de volgende ronde van de lus? Schrijf de letter op je wisbordje.
+Wat doet de volgende ronde van de lus?
 
 <Keuze :opties="['append(5), i wordt 2', 'append(3), j wordt 1', 'append(3), i wordt 2', 'append(5), j wordt 1']" :goed="1" />
 
 <!--
 CONTROLE 4 (0:38 tot 0:40), doel 3. Wisbordjes, tegelijk omhoog.
 Goed is B. links[1] is 5, rechts[0] is 3. 5 <= 3 is niet waar, dus het else-blok: append(3) en j = j + 1.
-Wie A kiest, leest links[i] als het kleinere getal of vergeet dat i al 1 is. Wie C kiest, pakt het goede getal maar schuift de verkeerde wijzer door. Wie D kiest, doet beide fout.
+Wie A kiest, neemt links zonder te vergelijken. Wie C kiest, pakt het goede getal maar schuift de verkeerde wijzer door. Wie D kiest, doet beide fout.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 13 en doen we één ronde samen met de animatie van slide 6.
 -->
 
@@ -280,19 +284,17 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 13 en doen we één ro
 - Havo: opdracht 2a tot en met 2d
 - Vwo: opdracht 2c, 2d, 4a en 4b
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+- Vast? Hint, dan buur, dan ik
 
 Klaar? Maak opdracht 5.
 
-</div>
+Thuis havo: 3. Thuis vwo: 3 en 4c–4e.
 
 <Timer :minuten="7" />
 
 <!--
 ZELFSTANDIG WERKEN (0:40 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. Alles op papier.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 5).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan de makkelijkste opdracht van de route.
 Ik loop eerst langs wie bij controle 2 antwoord C koos.
 Huiswerk havo: opdracht 3 (ongeveer 15 minuten). Vwo: opdracht 3 en 4c tot en met 4e (ongeveer 25 minuten).
@@ -303,7 +305,7 @@ Huiswerk havo: opdracht 3 (ongeveer 15 minuten). Vwo: opdracht 3 en 4c tot en me
 # Laat zien wat je meeneemt
 
 1. Voeg 1 6 8 en 2 3 9 samen. Hoeveel vergelijkingen?
-2. Merge sort op 7 3 5 1. Schrijf alle rijtjes op.
+2. Sorteer 7 3 5 1 met merge sort. Schrijf alle rijtjes op.
 3. Wat geeft `samenvoegen([1, 4], [2, 3])` terug? Hoe vaak draait de eerste lus?
 
 <!--

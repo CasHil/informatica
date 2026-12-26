@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L4.2 Verdedigen: TLS, firewalls en VPN"
+title: "L4.2 Een netwerk beveiligen: TLS, firewall en VPN"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L4 Netwerksecurity.
 layout: cover
 ---
 
-# Wat houdt aanvallers tegen?
+# Een netwerk beveiligen
 
-Verdedigen: firewall, TLS en VPN
+Wat houdt aanvallers tegen?
 
 <!--
 Les L4.2. Vorige les: L4.1 (afluisteren, vervalsen, platleggen). Volgende les: L4.3 (eindopdracht).
@@ -36,7 +36,6 @@ Ophaalvraag uit een eerdere unit, mondeling (L2.1): "Hoeveel adressen heeft een 
 
 ---
 layout: statement
-build: lines
 ---
 
 # Jij bent de portier
@@ -52,7 +51,7 @@ Ik schrijf op het bord: 443 beveiligd web, 80 gewoon web, 22 beheer op afstand, 
 clicks: 6
 ---
 
-# Wie laat je binnen?
+# Wie laat je binnen? Schrijf het op.
 
 | # | Van | poort | Jouw besluit |
 | --- | --- | --- | --- |
@@ -94,9 +93,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beslissen: firewallregels toepassen op pakketjes
-- Uitleggen: drie beloften van het slotje
-- Kiezen: een maatregel, met zijn grens
+- Met firewallregels beslissen over een pakketje
+- Uitleggen wat het slotje belooft
+- Een maatregel kiezen en zijn grens noemen
 
 </Stagger>
 
@@ -146,12 +145,12 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 7, pakketje 3, en laat
 clicks: 4
 ---
 
-# Wat zegt het slotje in je browser?
+# Wat zegt het slotje (TLS) in je browser?
 
 <SlotBeeld />
 
 <!--
-UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: het slotje (TLS) is drie beloften, met een grens. De klas voorspelt eerst: "Wat betekent het slotje?" Ik zeg waarop de klas let: welke belofte hoort bij welke aanval uit L4.1. Na klik 4 verklaart een leerling wat het slotje van een nepsite wel en niet zegt.
+UITLEG stap 2 (0:17 tot 0:21). De echte bank is bank-van-sam.example. Het andere adres is nep. Eén nieuw idee: het slotje (TLS) is drie beloften, met een grens. De klas voorspelt eerst: "Wat betekent het slotje?" Ik zeg waarop de klas let: welke belofte hoort bij welke aanval uit L4.1. Na klik 4 verklaart een leerling wat het slotje van een nepsite wel en niet zegt.
 Klik 1: versleuteld. Dat kennen jullie uit E2.2 (HTTPS). Tegen lezen (L4.1).
 Klik 2: onveranderd. TLS stuurt bij elk stukje een controlegetal mee. Het lijkt op de hash uit E2.3, maar je kunt het alleen maken met een geheime sleutel die jouw browser en de server samen hebben. De tussenman heeft die niet, dus een verandering valt op. Tegen veranderen.
 Klik 3: de naam klopt. Denk aan L2.2: een naam wordt via DNS een adres. Het certificaat hoort bij de naam, niet bij het adres. Wordt je naar een ander adres gestuurd, dan moet dat adres toch een certificaat op de naam laten zien. De server laat een certificaat zien: een bewijs dat een sleutel bij deze naam hoort, ondertekend door een instantie die jouw browser vertrouwt. Een tussenman kan zichzelf bank noemen, maar krijgt geen certificaat op de naam van de bank. Tegen vervalsen.
@@ -164,7 +163,9 @@ Wat hier niet aan bod komt: hoe een certificaat is ondertekend, en de uitwisseli
 clicks: 1
 ---
 
-# Slotje bij inlog-bank-sam.example. Wat weet je zeker?
+# Sam ziet een slotje. Wat weet je zeker?
+
+Het adres is inlog-bank-sam.example.
 
 <Keuze :opties="['De site is van de bank', 'De verbinding is veilig en de naam klopt met het certificaat', 'Er staat geen malware op', 'Je gegevens zijn veilig bij de site']" :goed="1" />
 
@@ -178,7 +179,7 @@ Wie A kiest, leest "slot" als "echt". Dan ga ik terug naar slide 9, klik 4. Wie 
 clicks: 2
 ---
 
-# Een VPN verlegt wie meekijkt
+# Wie ziet met een VPN je sites?
 
 <Tunnel />
 
@@ -209,7 +210,7 @@ Heeft minder dan 80% het goed, dan zet ik slide 11, klik 1 en 2, naast elkaar.
 clicks: 4
 ---
 
-# Daan werkt op café-wifi: ik adviseer
+# Daan werkt op café-wifi: ik doe het voor
 
 <div v-click class="les-stap">
 
@@ -255,7 +256,7 @@ clicks: 1
 
 # Welke maatregel helpt niet tegen een tussenman op de wifi?
 
-<Keuze :opties="['TLS met certificaat', 'Een VPN naar school', 'Een firewall op de server', 'Alleen eigen netwerken gebruiken']" :goed="2" />
+<Keuze :opties="['Het slotje (TLS) met certificaat', 'Een VPN naar school', 'Een firewall op de server', 'Alleen eigen netwerken gebruiken']" :goed="2" />
 
 <!--
 BEGELEIDE INOEFENING (0:31 tot 0:36), CONTROLE 5. Werkblad opdracht 1: ik doe 1a hardop met mijn vier vragen. Wij doen 1b en 1c in tweetallen ("Poort 22 staat in de kop transport. Wat leest de firewall, en wat niet?"). Jij doet 1d alleen; 1d is deze wisbordvraag.
@@ -268,16 +269,18 @@ Heeft minder dan 80% het goed, dan doen we 1d samen. Het zelfstandig werken word
 
 # Werk nu zelf verder op het werkblad
 
-- Wat: opdracht 2a-d en 3
-- Hoe: alleen; eerste twee minuten geen hulp
-- Hulp: eerst je buur, dan ik
-- Klaar? 2e tot en met 2g, of 5 met computer
+- Iedereen: doe 2a-d en 3
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Eerst een hint, dan je buur
+- Klaar? 2e-g, of 5 met computer
+
+Thuis havo: 2e-g en 4. Thuis vwo: 2e-g, 4, 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst 1d samen met de klas.
-Ik zeg de zes punten: wat (opdracht 2a tot en met 2d en 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (2e tot en met 2g, of 5 met een computer).
+Ik zeg de zes punten: wat (opdracht 2a tot en met 2d en 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (eerst een hint achteraan op het blad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (2e tot en met 2g, of 5 met een computer).
 Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Wie onder de 80% zat, werkt eerst met mij aan 1d. Ik vraag bij opdracht 2 "Hoe controleer je dat?" en bij opdracht 3 "Wat is je volgende stap?".
 Huiswerk: havo opdracht 2e tot en met 2g en 4 (ongeveer 6 minuten); vwo opdracht 2e tot en met 2g, 4 en 6 (ongeveer 12 minuten). Opdracht 5 is extra en heeft een computer nodig.
 -->
@@ -286,14 +289,14 @@ Huiswerk: havo opdracht 2e tot en met 2g en 4 (ongeveer 6 minuten); vwo opdracht
 
 # Wat neem je mee uit deze les?
 
-1. Iedereen mag de beveiligde site zien. Schrijf die firewallregel en de laatste regel
-2. Noem drie dingen die het slotje zegt
-3. VPN: wat verandert er, wat niet?
+1. Alleen 10.0.0.5 mag bureaublad op afstand (poort 3389). Schrijf de regel. Welke komt als laatste?
+2. Noem drie dingen die het slotje belooft.
+3. Wat verandert er door een VPN, en wat niet?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-1. Doel 1: bijvoorbeeld "toelaten, Van elk, poort 443", met een laatste regel "blokkeren, elk".
+1. Doel 1: "toelaten, Van 10.0.0.5, poort 3389", met als laatste "blokkeren, elk, elk".
 2. Doel 2: versleuteld, onveranderd, naam klopt. Bonus: en wat het niet zegt.
 3. Doel 3: wie meekijkt verschuift van wifi naar VPN-aanbieder; een VPN maakt een site niet veiliger.
 Na de les noteer ik per antwoord het percentage. Is bij een vraag minder dan 80% goed, dan neem ik aan het begin van L4.3 een minuut voor de vier vragen van slide 13 en dat antwoord.

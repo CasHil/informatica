@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "ip-adres-en-netwerkdeel",
     "titel": "IP-adres en netwerkdeel",
-    "intro": "Een IP-adres heeft een **netwerkdeel** en een **apparaatdeel**; het getal na de streep, zoals /24, is het aantal bits van het netwerkdeel. Hier zie je `10.4.8.77` als 32 bits. Klik op **Volgende** om de streep te verschuiven en kijk hoeveel adressen er in het netwerk passen.",
+    "intro": "Hoeveel apparaten passen er in een netwerk? Je ziet `10.4.8.77` als 32 bits. Klik op **Start** en daarna op **Volgende** om de streep te schuiven.",
     "begrippen": [
       {
         "term": "IP-adres",
@@ -59,7 +59,7 @@
     "dia": 10,
     "slug": "eigen-netwerk-of-via-de-router",
     "titel": "Eigen netwerk of via de router",
-    "intro": "Zit de bestemming in je eigen netwerk, dan bezorg je het pakketje direct; anders gaat het naar de **router**. Bovenaan staat je eigen adres, met het netwerkdeel gemarkeerd. Klik op **Volgende** om de bestemmingen een voor een te beoordelen.",
+    "intro": "Wanneer bezorg je direct, en wanneer via de router? Bovenaan staat jouw adres, met het netwerkdeel gekleurd. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "IP-adres",
@@ -110,7 +110,7 @@
     "dia": 12,
     "slug": "routetabel-de-langste-regel-wint",
     "titel": "Routetabel, de langste regel wint",
-    "intro": "Een router kiest met een tabel waar een pakketje heen gaat. Passen er meerdere regels, dan wint de regel met de **langste** lengte. Klik op **Volgende**, of vul zelf een adres in.",
+    "intro": "Wat doet een router als meer regels passen? Je ziet zijn tabel en een pakketje. Klik op **Start**, of vul zelf een adres in.",
     "begrippen": [
       {
         "term": "Router",
@@ -157,7 +157,7 @@
     "component": "Netmasker",
     "slug": "netwerkadres-en-netmasker",
     "titel": "Netwerkadres en netmasker",
-    "intro": "Een computer scheidt netwerkdeel en apparaatdeel met een **netmasker**: 32 bits, eerst enen en dan nullen. Leg je het adres en het masker bit voor bit over elkaar met EN, dan houd je het **netwerkadres** over. Verschuif het masker of typ eigen adressen, en kijk of A en B hetzelfde netwerkadres krijgen.",
+    "intro": "Hoe weet een computer of twee adressen buren zijn? Hij legt elk adres met EN op een **netmasker**: eerst enen, dan nullen. Verschuif het masker en vergelijk wat bij A en B overblijft.",
     "begrippen": [
       {
         "term": "Bit",

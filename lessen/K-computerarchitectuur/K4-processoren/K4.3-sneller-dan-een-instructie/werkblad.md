@@ -1,6 +1,8 @@
-# Werkblad K4.3: Sneller dan één instructie tegelijk
+# Werkblad K4.3: Snellere processors: pijplijn en meer kernen
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je rekent uit hoe een processor sneller klaar is door slim te plannen.
 
 ## Opdracht 1: Plan de wasserette
 
@@ -27,7 +29,7 @@ Werk samen met je buur. Er zijn vier ladingen was. Elke lading wordt eerst **gew
 
 ## Opdracht 2: Tel de klokslagen van een lus
 
-> **De pijplijn.** De processor haalt een instructie op, decodeert hem en voert hem uit. Elke stap kost een klokslag. De stappen van instructies na elkaar overlappen, zoals in de wasserette. Een sprong die de machine neemt, kost 2 klokslagen extra. Dan geldt:
+> **De pijplijn.** Elke stap van een instructie (ophalen, decoderen, uitvoeren) kost een klokslag. Een sprong die de machine neemt, kost 2 klokslagen extra. Dan geldt:
 >
 > **klokslagen = instructies + 2 + 2 × genomen sprongen**
 >
@@ -39,6 +41,8 @@ Dit is het productprogramma met de lus, uit de les over sprongen en lussen. In c
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **getal** | 113 | 1008 | 314 | 413 | 112 | 215 | 412 | 500 | 0 |
 | **instructie** | LAAD 13 | SPRING0 8 | AFTREK 14 | BEWAAR 13 | LAAD 12 | TEL 15 | BEWAAR 12 | SPRING 0 | STOP |
+
+`SPRING 0` springt altijd naar cel 0. `SPRING0 8` springt alleen naar cel 8 als A nul is.
 
 Bij 4 keer 2 is het aantal 2 en het getal 4. De machine voert dan 19 instructies uit.
 
@@ -116,7 +120,7 @@ Elke taak kost één tijdvak. Een taak mag pas beginnen als de taken waarop hij 
 
 ## Opdracht 5: Reken met een processor die gokt (verdieping)
 
-> **Gokken.** De machine gokt bij elke SPRING dat hij springt, en bij elke SPRING0 dat hij niet springt. Klopt de gok, dan kost de sprong niets extra. Klopt de gok niet, dan kost hij 2 klokslagen.
+> **Gokken.** De machine gokt bij elke SPRING dat hij springt, en bij elke SPRING0 dat hij niet springt. Klopt de gok, dan kost de sprong niets extra. Klopt de gok niet, dan kost hij 2 klokslagen. Neem aan dat de machine al bij het ophalen ziet dat het een sprong is, en waarheen.
 
 Gebruik het programma van opdracht 2.
 
@@ -158,3 +162,38 @@ def klokslagen(spoor):
 **e.** Hoeveel klokslagen kost dezelfde lus zonder pijplijn (3 per instructie)? ........
 
 **f.** Hoeveel keer sneller is de pijplijn? ........
+
+## Opdracht 7: hoeveel keer sneller kan de lus worden? (extra)
+
+De lus van opdracht 2 gaat n keer rond. De machine voert dan 8n + 3 instructies uit.
+
+**a.** Schrijf de klokslagen met pijplijn op als formule met n, zonder gokken.
+
+.................................................................................................
+
+**b.** Bestaat er een n waarbij de pijplijn minstens 2,5 keer sneller is dan geen pijplijn? Leg uit.
+
+.................................................................................................
+
+**c.** Beantwoord vraag b nog een keer voor de gokkende processor van opdracht 5.
+
+.................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk per uur welke van de drie niets doet.
+- **Opdracht 1, hint 2.** Wanneer is de wasmachine weer vrij? Wat kan dan al?
+- **Opdracht 2, hint 1.** Een sprong telt alleen als de machine echt naar een andere cel gaat.
+- **Opdracht 2, hint 2.** Loop de lus na. Kijk bij `SPRING0 8` of A nul is.
+- **Opdracht 3, hint 1.** Elke klokslag haalt de machine de volgende cel op. Ook na de sprong?
+- **Opdracht 3, hint 2.** Zoek de klokslag waarin `SPRING 4` wordt uitgevoerd. Welke cellen zitten er dan al achter?
+- **Opdracht 4, hint 1.** Kijk bij elke taak of er een letter van een andere taak in staat.
+- **Opdracht 4, hint 2.** Welke taken hoeven op niets te wachten, en welke daarvan houden een andere taak op?
+- **Opdracht 5, hint 1.** Loop de sprongen van opdracht 2 na. Wat gokt de machine, wat gebeurt er echt?
+- **Opdracht 5, hint 2.** Alleen een foute gok telt mee als sprong in de formule.
+- **Opdracht 6, hint 1.** Vergelijk de volgende cel met `spoor[i] + 1`.
+- **Opdracht 6, hint 2.** Wat moet er met `sprongen` gebeuren als die twee verschillen?
+- **Opdracht 7, hint 1.** Hoe vaak springt de machine bij 2 rondes, en bij 3 rondes?
+- **Opdracht 7, hint 2.** Reken de factor uit bij n = 2, n = 10 en n = 100.

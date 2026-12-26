@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "F4.1 De mens als zwakke plek"
+title: "F4.1 Social engineering: hoe oplichters mensen misleiden"
 info: Informatica havo/vwo, domein F Interactie, subdomein F4 Security.
 layout: cover
 ---
 
-# De mens als zwakke plek
+# Hoe oplichters mensen misleiden
 
-Social engineering herkennen
+Zou jij het doorhebben?
 
 <!--
-Les F4.1. Vorige les: F3.3 (gemak tegen vrijheid). Volgende les: F4.2 (afspraken en gewoontes).
-Klaarleggen: wisbordjes en stiften, werkblad F4.1 (één per leerling, met de zes berichten op de eerste pagina), exit-tickets.
+Les F4.1. Vorige les: F3.3 (privacy of gemak, een dilemma). Volgende les: F4.2 (afspraken en gewoontes).
+Klaarleggen: wisbordjes en stiften, werkblad F4.1 (één per leerling, met de zes berichten op de eerste pagina), exit-tickets met het helpdeskbericht van slide 22 erop geprint.
 De adressen in de berichten eindigen op example.nl; de bedrijven bestaan niet.
 -->
 
@@ -24,7 +24,7 @@ De adressen in de berichten eindigen op example.nl; de bedrijven bestaan niet.
 Schrijf op je wisbordje: waar kwam het binnen? Mail, app, sms, telefoon of nooit.
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog.
+VOORKENNIS (0:00 tot 0:04). Iedereen schrijft op waar het binnenkwam en houdt het bordje op mijn teken tegelijk omhoog.
 Ik tel hardop: hoeveel mail, hoeveel app, hoeveel telefoon, hoeveel nooit. De meeste klassen hebben bijna allemaal iets gezien.
 Ik vraag twee leerlingen: "Hoe wist je dat het nep was?" Ik schrijf hun woorden op het bord; ze komen straks terug.
 Brug uit F3.3: "Vorige keer ging het erom wat een bedrijf of school van je mag weten. Vandaag: wat als iemand het gewoon aan jou vraagt?"
@@ -36,8 +36,8 @@ Tweede vraag mondeling, uit F3.2 (een eerdere unit): "Een bedrijf heeft een rede
 
 # Beveiliging begint bij mensen, en bij afspraken
 
-- F4.1: neppe berichten herkennen en melden
-- F4.2: afspraken zodat het niet aan één klik hangt
+- Vandaag: neppe berichten herkennen en melden
+- Daarna: afspraken, zodat één klik weinig kwaad kan
 
 <!--
 OVERZICHT (binnen de vier minuten van de opener, een halve minuut). Ik klik niet. De voorstructurering van de unit: wat levert hij op en hoe de lessen samenhangen.
@@ -62,7 +62,7 @@ Ik schrijf drie goede woorden op het bord voor het klassengesprek.
 clicks: 1
 ---
 
-# Bericht 1: echt of nep?
+# Bericht 1: echt (E) of nep (N)?
 
 <Berichtkaart :nr="1" />
 
@@ -78,7 +78,7 @@ Een leerling mag zelf een stukje aantikken. Niet langer dan een minuut per beric
 clicks: 1
 ---
 
-# Bericht 2: echt of nep?
+# Bericht 2: echt (E) of nep (N)?
 
 <Berichtkaart :nr="2" />
 
@@ -92,7 +92,7 @@ Dit bericht is belangrijk: een link is geen bewijs, en een tijdslimiet ook niet.
 clicks: 1
 ---
 
-# Bericht 3: echt of nep?
+# Bericht 3: echt (E) of nep (N)?
 
 <Berichtkaart :nr="3" />
 
@@ -105,7 +105,7 @@ Ik wijs erop wat er gebeurt: de aanvaller doet alsof hij iemand is van wie je ho
 clicks: 1
 ---
 
-# Bericht 4: echt of nep?
+# Bericht 4: echt (E) of nep (N)?
 
 <Berichtkaart :nr="4" />
 
@@ -118,7 +118,7 @@ Ik vraag: "Wat mist er in dit bericht?" Antwoord: haast, dreiging, een prijs, ee
 clicks: 1
 ---
 
-# Bericht 5: echt of nep?
+# Bericht 5: echt (E) of nep (N)?
 
 <Berichtkaart :nr="5" />
 
@@ -131,7 +131,7 @@ Ik vraag: "Wat doet dit gesprek met je hoofd?" Ik laat ze het gevoel noemen: sch
 clicks: 1
 ---
 
-# Bericht 6: echt of nep?
+# Bericht 6: echt (E) of nep (N)?
 
 <Berichtkaart :nr="6" />
 
@@ -155,6 +155,7 @@ Klik 1 tot en met 5: één kolom per klik. Ik zeg bij elke kolom de naam en laat
 De klas let op: de stippen per kolom. Een leerling legt uit waarom haast in alle vier de neppe berichten zit.
 Haast zit in alle vier de neppe berichten. De naam voor zo'n gevoel dat iemand bij jou oproept is een hefboom.
 Klik 6: de echte mail met de tijdslimiet (lege ring). Ook echte berichten zetten soms druk. Dus druk is een alarm, geen bewijs.
+Draai na klik 6 het werkblad om: daar staan de twee kaders voor opdracht 2.
 -->
 
 ---
@@ -163,11 +164,13 @@ clicks: 3
 
 # Na deze les kun je drie dingen
 
+Een hefboom is een gevoel waarmee een bericht druk zet.
+
 <Stagger :at="1">
 
-- Aanwijzen: hefbomen, gevoelens die druk zetten
-- Reageren: stop, controleer, meld
-- Uitleggen: waarom schaamte meldingen tegenhoudt
+- Hefbomen in een bericht aanwijzen
+- Reageren met stop, controleer, meld
+- Uitleggen waarom mensen niet durven melden
 
 </Stagger>
 
@@ -203,6 +206,7 @@ clicks: 1
 CONTROLE 2 (0:17 tot 0:18). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B (beloning). Wie A kiest, denkt aan het dreigement dat vaak volgt; dat is een andere zin.
 Wie C of D kiest, leest te veel in de afzender in plaats van in de zin zelf. Heeft minder dan 80% het goed, dan noem ik nog twee zinnen ("Dit is de directeur", "Ik ben het, je oma") en laat ik per zin de hefboom kiezen.
+Na de klik, voor wie snel is: "Bestaat er een nepbericht zonder hefboom? Hoe merk je het dan?" Wie het wil uitschrijven, doet dat bij opdracht 6d.
 -->
 
 ---
@@ -214,8 +218,8 @@ clicks: 3
 <Stagger :at="1">
 
 1. Stop: klik niet en geef niets
-2. Controleer: kies een andere weg
-3. Meld: vertel het meteen
+2. Controleer: zelf, niet via het bericht
+3. Meld: vertel het meteen aan iemand
 
 </Stagger>
 
@@ -224,7 +228,7 @@ UITLEG stap 2 (0:18 tot 0:20). Eén nieuw idee: je reageert niet op het bericht 
 Stop: niet klikken, niet terugbellen op het nummer in het bericht, geen code, geen wachtwoord.
 Controleer: zelf de site of app openen, de persoon bellen op een nummer dat je al had, of het aan iemand vragen.
 Meld: aan je mentor of ICT-beheer op school, thuis aan een ouder. Wat er misgaat als je het niet meldt, zie je zo.
-Wat er niet bij komt: techniek zoals filters en een spamfilter. Die houden de aanvaller niet tegen; hier gaat het om jou.
+Wat er niet bij komt: techniek zoals filters en een spamfilter. Die houden veel tegen, maar niet alles. Hier gaat het om jou.
 CONTROLE 3 (doel 2): ik vraag op wisbordjes: "Je klikt op de link in de mail om te kijken of de site er echt uitziet. Is dat controleren via een andere weg, ja of nee?" Goed: nee, je gebruikt het bericht zelf; open zelf de app of bel een nummer dat je al had. Onder de 80%: zet "zelf de app openen" naast "op de link klikken".
 -->
 
@@ -268,6 +272,8 @@ build: words
 
 # Wie zich schaamt, <Marker>meldt niet</Marker>
 
+Zwijgen geeft de aanvaller tijd: hij kan meer schade doen en anderen hetzelfde bericht sturen.
+
 <!--
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: melden telt ook als je al geklikt hebt.
 "Stel, je klikte. Wat doe je? Veel mensen doen niets, omdat ze zich schamen. En dan is de aanvaller de enige die het weet."
@@ -294,9 +300,9 @@ Heeft minder dan 80% het goed, dan vraag ik waarom "zwijgen" voor de aanvaller e
 clicks: 1
 ---
 
-# Bericht 7: wat zie je?
+# Bericht 7: welke hefbomen zie je?
 
-<Berichtkaart :nr="7" />
+<Berichtkaart :nr="7" namen />
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:29 tot 0:34). Werkblad opdracht 2.
@@ -312,10 +318,12 @@ Heeft minder dan 80% het goed, dan doen we opdracht 3a samen, voordat ze zelfsta
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo 3 en 4, vwo 3a, 4 en 5a tot en met 5c
-- Alleen; twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Havo 3 en 4. Vwo 3a, 4, 5a-5c
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Lees een hint, dan je buur
 - Klaar? Begin aan opdracht 6
+
+Thuis havo: 6. Thuis vwo: 5d, 5e en 6.
 
 <Timer :minuten="11" />
 
@@ -330,9 +338,9 @@ Loopt de les uit, dan wordt opdracht 5 helemaal huiswerk.
 
 # Laat zien wat je meeneemt
 
-1. Welke hefbomen zie je in dit bericht? (op het briefje)
+1. Welke hefbomen zitten in het bericht op je briefje?
 2. Wat doe je als eerste, en wat daarna?
-3. Waarom zeggen mensen niets na een misser?
+3. Waarom zeggen mensen vaak niets als ze op een nepbericht klikten? Waarom helpt dat de aanvaller?
 
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Het bericht staat op het briefje:
@@ -345,7 +353,7 @@ Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goe
 layout: end
 ---
 
-# Wie alleen oplet, verliest vroeg of laat
+# Alleen opletten is niet genoeg
 
 Volgende les: afspraken die helpen
 

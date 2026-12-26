@@ -10,7 +10,7 @@
         "uitleg": "Een route die in één stad begint, langs alle andere steden gaat (elke stad één keer) en weer terugkomt bij het begin."
       }
     ],
-    "intro": "Hoeveel rondreizen zijn er langs een aantal steden? Je begint in stad A, en elk vakje is een volgende plek in de rondreis; het getal is het aantal steden dat je daar nog kunt kiezen. Klik op **Volgende** om de vakjes één voor één te vullen.",
+    "intro": "Hoeveel rondreizen zijn er langs een paar steden? Je begint in A; elk vakje is de volgende plek. Klik op **Start** en zie hoeveel steden je daar nog kunt kiezen.",
     "stappen": 5,
     "stappenMax": 7,
     "onderschriften": [
@@ -64,7 +64,7 @@
         "uitleg": "Een berekening is haalbaar als de computer er binnen een dag mee klaar is."
       }
     ],
-    "intro": "Een computer probeert alle rondreizen, een miljard per seconde. De tabel laat per aantal steden zien hoeveel rondreizen er zijn en hoe lang dat duurt; rijen die langer dan een dag duren, zijn donker. Klik op **Volgende** voor meer steden.",
+    "intro": "Hoe lang duurt het om alle rondreizen te proberen? De computer bekijkt er een miljard per seconde; donker duurt langer dan een dag. Klik op **Start** voor meer steden.",
     "stappen": 6,
     "onderschriften": [
       "Een lege tabel. Per aantal steden komt er een rij met het aantal rondreizen en de tijd om ze allemaal te proberen.",
@@ -105,7 +105,7 @@
         "uitleg": "De afstanden van alle stukken tussen twee steden bij elkaar opgeteld, inclusief het stuk terug naar het begin."
       }
     ],
-    "intro": "Iemand stelt een rondreis voor langs vijf steden, A tot en met E. Je kijkt hem na door de afstanden op te tellen; het getal bij een lijn is de afstand. Klik op **Volgende** om de rondreis stuk voor stuk op te tellen.",
+    "intro": "Hoeveel werk is het om één rondreis na te kijken? Het getal bij een lijn is de afstand tussen twee steden. Klik op **Start** om de rondreis stuk voor stuk op te tellen.",
     "stappen": 6,
     "onderschriften": [
       "Vijf steden met alle wegen ertussen. De voorgestelde rondreis is A, B, C, D, E en weer terug naar A. Je gaat de lengte uitrekenen.",

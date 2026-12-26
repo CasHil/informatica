@@ -1,6 +1,6 @@
 # Lesplan Q4.1: Kunst, muziek en games in een digitale wereld
 
-Acht nummers, allemaal even goed, en veertig luisteraars. Zien ze niet wat anderen kiezen, dan blijven de nummers dicht bij elkaar. Zien ze dat wel, dan loopt er één ver vooruit, en elke keer een ander. Kwaliteit is dus niet het hele verhaal. De leerlingen zoeken uit waar techniek invloed heeft op muziek, kunst en games, en kiezen een stelling voor hun eindopdracht.
+Acht nummers, allemaal even goed, en veertig luisteraars. Zien ze niet wat anderen kiezen, dan blijven de nummers dicht bij elkaar. Zien ze dat wel, dan loopt er één ver vooruit, en elke keer een ander. Kwaliteit is dus niet het hele verhaal. De leerlingen zoeken uit waar techniek muziek, kunst en games verandert, en kiezen een stelling voor hun eindopdracht.
 
 | | |
 | --- | --- |
@@ -10,17 +10,17 @@ Acht nummers, allemaal even goed, en veertig luisteraars. Zien ze niet wat ander
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q3.2 Onderzoek: werkt deze maatregel? |
-| **Volgende les** | Q4.2 Eindopdracht: een onderbouwd standpunt |
+| **Vorige les** | Q3.2 Onderzoeken of een privacymaatregel werkt |
+| **Volgende les** | Q4.2 Eindopdracht: een standpunt onderbouwen |
 | **Voorkennis** | een feed stuurt op kijktijd, en de lus tussen doel, gedrag en wat je ziet ([F2.2](../../../F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md)); een model of voorbeeld bewijst niet hoe het echt gaat en "wat bewijst dit niet?" ([Q3.2](../../Q3-privacy/Q3.2-onderzoek-werkt-de-maatregel/lesplan.md)) |
 
-**Voor de les.** Uit F2.2 kent de klas feed, lus en kijktijd; uit Q1.1 winnaar en verliezer; uit Q3.2 dat een model laat zien wat kan gebeuren, maar niets bewijst. Auteursrecht (Q2.1) komt alleen in één opmerking bij slide 14 voor. Geen echte merken, artiesten of spellen. Deze les start de eindopdracht: aan het eind kiest iedereen een stelling en teken je mijlpaal 1 af. Q4.2 controleert mijlpaal 2 in de eerste minuten.
+**Voor de les.** Uit F2.2 kent de klas feed, lus en kijktijd; uit Q1.1 winnaar en verliezer; uit Q3.2 dat een model laat zien wat kan gebeuren, maar niets bewijst. Auteursrecht (Q2.1) komt alleen in één opmerking bij slide 14 voor. Geen echte merken, artiesten of spellen. Deze les start de eindopdracht: aan het eind kiest iedereen een stelling en teken je mijlpaal 1 af. In Q4.2 tekent een buur mijlpaal 2 af.
 
 ## Leerdoelen
 
 Aan het eind van deze les kan de leerling:
 
-1. een voorbeeld uit muziek, kunst of games **indelen** bij de plek waar techniek ingrijpt: maken, verspreiden of kiezen (begrijpen). Je ziet het bij controle 1 en exit-ticket vraag 1;
+1. een voorbeeld uit muziek, kunst of games **indelen** bij de plek waar techniek iets verandert: maken, verspreiden of kiezen (begrijpen). Je ziet het bij controle 1 en exit-ticket vraag 1;
 2. **uitleggen** waarom populair populairder wordt (een lus) en wat dat doet met wat mensen te horen krijgen (begrijpen). Je ziet het bij controle 2 en exit-ticket vraag 2;
 3. een bewering over een effect op cultuur **onderbouwen** met de drie vragen (wat komt erbij, wat verdwijnt, voor wie) en een reden (toepassen). Je ziet het bij controle 3 en 4, opdracht 2 en exit-ticket vraag 3.
 
@@ -33,7 +33,7 @@ De doelen komen op slide 7, nadat de klas heeft gezien dat even goede nummers on
 | 0:00 | Voorkennis activeren | 2 en 3 | Wisbordvraag uit F2.2, mondelinge vraag uit Q1.1, overzicht | Schrijft een letter op |
 | 0:03 | Ontdekken | 4 tot en met 6 | Acht even goede nummers, zonder en met zicht op de tellers | Opdracht 1, zegt wie won en waarom |
 | 0:12 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
-| 0:13 | Uitleg en controle 1 | 8 en 9 | Drie plekken waar techniek ingrijpt | Kiest de plek |
+| 0:13 | Uitleg en controle 1 | 8 en 9 | Drie plekken waar techniek cultuur verandert | Kiest de plek |
 | 0:18 | Uitleg, voordoen, controle 2 | 10 en 11 | De lus, hardop | Zegt de volgende stap mee |
 | 0:25 | Uitleg, voordoen, controle 3 | 12 en 13 | Drie vragen bij streaming | Kiest de bewering met een reden |
 | 0:31 | Begeleide inoefening, controle 4 | 14 | Een beeldgenerator | Opdracht 2 |
@@ -61,7 +61,7 @@ Vraag daarna, met een naamstokje: "In Q1.1 ging het om de routeapp in De Lindewi
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 4 tot en met 6 | Bij even goede nummers wint er één zodra mensen de tellers zien | De lus, de drie plekken |
-| 1 | 8 | Techniek grijpt op drie plekken in: maken, verspreiden, kiezen | Geschiedenis, auteursrecht |
+| 1 | 8 | Techniek verandert cultuur op drie plekken: maken, verspreiden, kiezen | Geschiedenis, auteursrecht |
 | 2 | 10 | Populair wordt populairder is een lus, ook de andere kant op | Echte gegevens |
 | 3 | 12 | Bij een effect vraag je: wat komt erbij, wat verdwijnt, voor wie? | Een totaaloordeel (Q4.2) |
 
@@ -71,7 +71,7 @@ Vraag daarna, met een naamstokje: "In Q1.1 ging het om de routeapp in De Lindewi
 2. Slide 5: klik op **Zonder te zien wat anderen kiezen**, wereld 1 tot en met 3 (7, 7 en 8 luisteraars). Iedereen vult opdracht 1c in.
 3. Klik op **Met zicht op de tellers**, wereld 1 tot en met 3 (14, 15 en 14, steeds een ander nummer). Vraag: "Welk nummer won? Was dat het beste?" en "Wat gebeurt er met nummer 6 in wereld 2?" (nul luisteraars).
 4. Een leerling legt uit waarom de winnaar per wereld kan verschillen, terwijl alle nummers even goed zijn.
-5. Slide 6: noem nu pas de naam: populair wordt populairder. Zeg: "Dit is een model. Het laat zien wat kan gebeuren, het bewijst niet hoe het echt gaat."
+5. Slide 6: iedereen schrijft nu opdracht 1d. Noem daarna pas de naam: populair wordt populairder. Zeg: "Dit is een model. Het laat zien wat kan gebeuren, het bewijst niet hoe het echt gaat."
 
 **Slide 8, 3 minuten.** Vraag eerst: "Noem een manier waarop techniek muziek verandert." Sorteer drie antwoorden bij de drie plekken en klik dan. Verspreiden gaat over of het werk bij mensen kán komen; kiezen over wat zij te zien krijgen.
 
@@ -81,23 +81,13 @@ Vraag daarna, met een naamstokje: "In Q1.1 ging het om de routeapp in De Lindewi
 
 **Slide 10, 5 minuten.** De lus, één klik per stap. Vanaf klik 3 zegt de klas mee.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Wat gebeurt er eerst? Een nummer krijgt luisteraars. Eén is genoeg om te beginnen." |
-| 1 | "Wat betekent dat voor de lijst? Het stijgt, want de tellers tellen luisteraars." |
-| 2 | "En voor de volgende luisteraar? Meer mensen zien het nummer." |
-| 3 | "Meer mensen zien het, dus meer mensen kiezen het. De uitkomst is weer de eerste stap. Dat is een lus, en hij gaat steeds sneller." |
-| 4 | "Nu de andere kant: een nummer met weinig luisteraars zakt, niemand ziet het, het krijgt nog minder. Dat overkwam nummer 6 in wereld 2, en het was even goed." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij dat de lus niet goed of slecht is: zo werkt een lijst waarin iedereen de tellers ziet.
 
-**Slide 12, 4 minuten.** Streaming als voorbeeld.
+**Slide 12, 4 minuten.** Streaming als voorbeeld, één klik per vraag.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wat komt erbij? Bijna alle muziek, altijd, in één app." |
-| 2 | "Wat verdwijnt? De plaat of cd die je koopt en bezit. Dat is een verandering, geen oordeel." |
-| 3 | "Voor wie? Luisteraars krijgen meer keus. Nieuwe makers moeten opvallen in een lijst, en daar werkt de lus tegen hen. Het antwoord verschilt per groep: het is een afweging." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -105,16 +95,16 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Iemand maakt in een uur een nummer. Waar grijpt techniek in? | A (maken) | 1 | Slide 8 en nog een voorbeeld: "De app toont je nieuwe nummers" (kiezen) |
+| 1 | 9 | Een app zingt je valse stem zuiver. Welke plek? | A (maken) | 1 | Slide 8 en nog een voorbeeld: "De app toont je nieuwe nummers" (kiezen) |
 | 2 | 11 | Met zicht op de tellers: wat klopt? | C (welk nummer wint, kun je niet voorspellen) | 2 | Slide 5, met zicht: kwam de winst door het nummer? |
-| 3 | 13 | Welke bewering heeft een reden? | D (nieuwe makers vallen minder op, want …) | 3 | Vraag bij elke zin: "Waarom?" |
+| 3 | 13 | Welke bewering heeft een reden die je kunt nakijken? | D (nieuwe makers vallen minder op, want …) | 3 | Vraag bij elke zin: "Waarom?" |
 | 4 | 14 | Beeldgenerator: voor wie? | Een groep met een kloppend effect | 3 | Maak opdracht 2c klassikaal |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, B: denkt aan online zetten (verspreiden). C: denkt aan aanbevelingen. D: ziet de drie plekken niet.
+- Moment 1, B: denkt aan het nummer online (verspreiden). C: denkt aan aanbevelingen. D: ziet de drie plekken niet.
 - Moment 2, A: denkt dat kwaliteit altijd wint. B: denkt dat de volgorde beslist. D: ziet de lus niet.
-- Moment 3, A: een mening zonder reden. B: "iedereen" is geen bewijs. C: een mening over smaak.
+- Moment 3, A: een mening zonder reden. B: "iedereen weet dat" kun je niet nakijken. C: een mening over smaak.
 - Moment 4, "iedereen": geen groep. Vraag: "Voor wie niet?"
 
 **Slide 14, 5 minuten: werkblad opdracht 2.**
@@ -129,7 +119,7 @@ Wat een fout antwoord betekent:
 
 1. Slide 15 (1 minuut): de route van de eindopdracht. Vandaag mijlpaal 1 (opdracht 3), thuis mijlpaal 2 (opdracht 4), in Q4.2 het standpunt zelf.
 2. Slide 16 (1 minuut): de zes stellingen. De kolom "past bij" is een tip, geen voorschrift. Je mag later van mening veranderen als het bewijs anders wijst.
-3. Slide 17 (8 minuten): zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik."
+3. Slide 17 (8 minuten): zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -137,7 +127,7 @@ Wat een fout antwoord betekent:
 | 4 | Per invalshoek een feit met bron en jaar | huiswerk | huiswerk | havo 20, vwo 25 minuten |
 | 5 | Model en werkelijkheid | extra, alleen 5a | extra | 5 minuten |
 
-**Mijlpaal 1 aftekenen.** Loop rond en teken af als alle vijf kloppen:
+**Mijlpaal 1 aftekenen.** Met dertig leerlingen lukt niet iedereen in acht minuten. Teken de rest af aan het begin van Q4.2. Teken af als alle vijf kloppen:
 
 1. Er is een stelling gekozen, met voor of tegen.
 2. Het aantal invalshoeken klopt (havo drie, vwo vier), elk is maatschappij, recht, privacy of cultuur.
@@ -153,7 +143,7 @@ Stel één vraag: "Waarom deze kant?" Wie vastzit, begint met "Ik vind dat … o
 
 1. Maken, verspreiden of kiezen? Noem bij elke plek een voorbeeld. (doel 1)
 2. Waarom wordt populair populairder? (doel 2; een nummer dat gezien wordt, wordt gekozen en daardoor nog zichtbaarder)
-3. Streaming: wat komt erbij, wat verdwijnt, voor wie? (doel 3)
+3. Gratis games op je telefoon: wat komt erbij, wat verdwijnt, voor wie? (doel 3)
 4. Wat is je stelling? Ben je voor of tegen?
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft minder dan 80% vraag 2 of 3 goed, laat die leerlingen dan aan het begin van Q4.2 hun antwoord in één zin uitleggen. Wie bij vraag 4 nog geen stelling heeft, spreek je in de pauze of aan het begin van Q4.2.
@@ -164,7 +154,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 - **Havo:** drie invalshoeken, de drie vragen bij een gegeven voorbeeld (opdracht 2), een stelling kiezen en de eerste bewering schrijven.
 - **Vwo:** vier invalshoeken, en bij opdracht 5 kritiek op het model en een onderzoeksplan met doel, meting en vergelijking (Q3.2).
-- **Sneller klaar:** opdracht 4 alvast beginnen, of opdracht 5.
+- **Sneller klaar:** opdracht 5.
 - **Meer steun nodig:** opdracht 3 met zinsbeginnen: "Ik vind dat … omdat …", "Dit raakt … want …".
 
 ## Misconcepties
@@ -172,7 +162,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Populair wordt populairder | lus | Een nummer dat gezien wordt, wordt gekozen en daardoor nog zichtbaarder | De hitlijst met zicht op de tellers | Een nummer dat wint omdat het beter is |
-| Waar techniek ingrijpt | maken, verspreiden, kiezen | Het moment waarop techniek cultuur verandert | Een nummer in een uur maken | De geschiedenis van de cd |
+| Waar techniek iets verandert | maken, verspreiden, kiezen | Het moment waarop techniek cultuur verandert | Een nummer in een uur maken | De geschiedenis van de cd |
 | Een stelling onderbouwen | bewering met een reden | Een zin met "want" die een ander kan nakijken | "Nieuwe makers vallen minder op, want luisteraars kiezen vaker nummers die al veel beluisterd zijn" | "Streaming is slecht" |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
@@ -182,7 +172,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad uit bij slide 4.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst om mijlpaal 1 af te tekenen.
 - Slide 5 (de hitlijst) is interactief en dient doel 2: bedien hem in het venster dat de klas ziet. Dezelfde wereld geeft altijd hetzelfde beeld. Slide 10 (de lus) bedien je met klikken; slide 15 (de route van de eindopdracht) staat stil.
 - Geen computer nodig.

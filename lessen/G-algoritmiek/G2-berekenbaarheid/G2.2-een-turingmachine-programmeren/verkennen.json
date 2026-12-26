@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "een-turingmachine-ontwerpen",
     "titel": "Een Turingmachine ontwerpen",
-    "intro": "Deze machine telt 1 op bij een binair getal: 1011 wordt 1100. Hij heeft twee fasen: naar rechts lopen tot het einde van het getal, en dan terug naar links terwijl hij optelt. Klik op **Volgende**: de regels komen één voor één in de tabel.",
+    "intro": "Welke regels heeft een machine nodig om 1 op te tellen? Je ziet `1011` en een lege tabel. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Hoeveel toestanden heeft de machine, en wat doet elke toestand?",
@@ -48,7 +48,7 @@
     "dia": 9,
     "slug": "een-binair-getal-ophogen",
     "titel": "Een binair getal ophogen",
-    "intro": "De machine plus één draait op een binair getal. De regel die net is gebruikt, is gemarkeerd. Klik op **Volgende** voor één stap; bij **Probeer zelf** kies je een ander getal.",
+    "intro": "Wat doet de machine plus één met `1011`? De regel die hij net gebruikte, is gemarkeerd. Klik op **Start** en daarna op **Volgende**; bij **Probeer zelf** kies je een ander getal.",
     "stappenMax": 10,
     "instellingen": {
       "band": {
@@ -104,7 +104,7 @@
     "dia": 13,
     "slug": "even-of-oneven-aantal-enen",
     "titel": "Even of oneven aantal enen",
-    "intro": "Deze machine schrijft `E` achter de rij als er een even aantal enen op de band staat, en `N` (niet even) als het oneven is. Er staan pas twee regels; de rest typ je zelf in het veld **Regels**, bijvoorbeeld `even 0 0 → even`. Geen → op je toetsenbord? Typ `>` voor → en `<` voor ←. Met **Stap** doe je één stap, met **Speel af** loopt de machine door.",
+    "intro": "Hoe onthoudt een machine of het aantal enen even is? Typ de ontbrekende regels in het veld **Regels**, met `>` voor → en `<` voor ←. Met **Stap** doe je één stap, met **Speel af** loopt de machine door.",
     "opdrachten": [
       {
         "vraag": "Druk een paar keer op **Stap**. Waarom loopt de machine vast?",

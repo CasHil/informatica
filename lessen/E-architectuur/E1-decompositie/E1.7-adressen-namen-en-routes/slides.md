@@ -2,28 +2,29 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E1.7 Het internet: adressen, namen en routes"
+title: "E1.7 Adressen, namen en routes op internet"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
 
-# Adres, naam en route
+# Adressen, namen en routes op internet
 
 Hoe vindt een pakketje zijn weg?
 
 <!--
-Les E1.7. Vorige les: pakketjes en lagen (E1.6). Volgende les: het web (E1.8).
+Les E1.7. Vorige les: pakketjes en lagen (E1.6). Volgende les: hoe een website op je scherm komt (E1.8).
 Klaarleggen: de rolkaarten (zeven rollen, afgedrukt), briefjes voor de pakketjes, wisbordjes, werkblad E1.7, exit-tickets.
 Vóór de bel geef ik zeven leerlingen een rol en zet ik de opstelling in het lokaal klaar (zie lesplan, Uitleg in kleine stappen).
+De kaart van Sam vouw ik om, zodat hij alleen ronde 1 leest. De kaart van DNS houd ik zelf tot na ronde 1.
 -->
 
 ---
 clicks: 1
 ---
 
-# Wat moest buiten op elk pakketje staan?
+# Wat stond er op de buitenkant van elk pakketje?
 
-In het pakketjesspel van vorige les. Schrijf de letter op je wisbordje.
+Denk aan het pakketjesspel van vorige les.
 
 <Keuze :opties="['Alleen de boodschap', 'De hele route die het neemt', 'Voor wie, van wie en welk stuk', 'Hoe snel het moet aankomen']" :goed="2" />
 
@@ -43,7 +44,7 @@ clicks: 1
 
 # Sam wil example.com bereiken
 
-Zeven van jullie spelen mee.
+Zeven spelen mee. Kijk je? Schrijf op wie de hele route kent.
 
 <!--
 ONTDEKKEN (0:04 tot 0:12). Rollenspel met de zeven rolkaarten: Sam, DNS, R1, R2, R3, R4 en de server.
@@ -61,7 +62,7 @@ layout: statement
 build: words
 ---
 
-# Een naam is geen adres. Niemand kent <Marker>de route</Marker>
+# Een naam is geen adres. Niemand kent <Marker>de hele route</Marker>
 
 <!--
 ONTDEKKEN (0:12). De ontdekking in twee zinnen, uit de monden van de klas. Nu krijgen de twee dingen een naam:
@@ -76,9 +77,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: wat IPv4 is en waarom IPv6
-- Omzetten: een naam in een adres, met DNS
-- Volgen: een pakketje langs de routers
+- Uitleggen wat IPv4 is en waarom IPv6
+- Met DNS een naam omzetten in een adres
+- Een pakketje volgen langs de routers
 
 </Stagger>
 
@@ -117,6 +118,7 @@ CONTROLE 1 (0:16 tot 0:17). De bordjes gaan tegelijk omhoog, daarna klik ik. Goe
 Wie A of C kiest, denkt dat een kort getal of een getal met één cijfer ongeldig is. Dan ga ik terug naar slide 6, klik 2.
 Wie D kiest, vindt 250 te groot: 250 is kleiner dan 255.
 Heeft minder dan 80% het goed, dan doe ik twee voorbeelden op het bord (3.14.15 mag niet: te weinig getallen; 10.0.0.300 mag niet: te groot).
+Meteen daarna, duim omhoog of omlaag: "Is school.example.nl een IPv4-adres?" (nee)
 -->
 
 ---
@@ -137,9 +139,9 @@ Daarna vraag ik de klas: "Hoeveel mensen zijn er op aarde?" (ruim 8 miljard). En
 
 # Er zijn te weinig adressen. Daarom bestaat IPv6
 
-<div style="font-family: var(--f-mono); font-size: 52px; font-weight: 700; color: var(--c-forest); margin-top: 40px">2001:db8::1a2b:3c4d</div>
+## `2001:db8::1a2b:3c4d`
 
-<div style="font-size: 32px; margin-top: 28px">Ongeveer 3,4 × 10³⁸ adressen: een 34 met 37 nullen.</div>
+Ongeveer 3,4 × 10³⁸ adressen: een 34 met 37 nullen.
 
 <!--
 UITLEG stap 2 (0:19 tot 0:21). Eén nieuw idee: een langer adres lost het tekort op.
@@ -147,6 +149,7 @@ Dit is een IPv6-adres: acht groepen van vier hexadecimale tekens (zoals bij C4.2
 128 bits tegen 32 bits: 2^96 keer zoveel adressen, dus voor het aantal apparaten is er nooit meer een tekort. Ik noem dat getal niet: het gaat om het idee.
 Nog niet: IPv6 uitleggen of laten omrekenen. Havo: het idee. Vwo: opdracht 5 van het werkblad rekent het na.
 Ik noem dit feit: in 2011 deelde de wereldwijde beheerder (IANA) de laatste IPv4-blokken uit. Bron: NRO (3 februari 2011), Free Pool of IPv4 Address Space Depleted (nro.net).
+Vraagt iemand hoe een nieuwe telefoon dan nog een IPv4-adres krijgt? Zeg: "Thuis delen al je apparaten naar buiten toe één adres. Zo houden we het vol, maar het blijft krap."
 -->
 
 ---
@@ -155,7 +158,7 @@ clicks: 1
 
 # Waarom is IPv6 nodig?
 
-<Keuze :opties="['Webpagina\'s laden dan sneller', 'Namen worden dan korter', 'Dan hoeft DNS niet meer', 'Er zijn te weinig IPv4-adressen voor alle apparaten']" :goed="3" />
+<Keuze :opties="['Webpagina\'s laden dan sneller', 'Namen worden dan korter', 'Dan hoeft DNS niet meer', 'Er zijn te weinig adressen voor alle apparaten']" :goed="3" />
 
 <!--
 CONTROLE 2 (0:21 tot 0:22). Goed: D. Wie A kiest, denkt dat een groter getal sneller betekent: een adres zegt niets over snelheid.
@@ -182,7 +185,7 @@ Nog niet: dat er duizenden DNS-servers zijn en dat antwoorden worden onthouden. 
 clicks: 1
 ---
 
-# Welk adres geeft DNS voor school.example.nl?
+# Welk adres heeft school.example.nl?
 
 | naam | adres |
 | --- | --- |
@@ -197,6 +200,7 @@ clicks: 1
 CONTROLE 3 (0:26 tot 0:27). De klas zoekt de naam op in de tabel: eerst de naam, dan het adres in dezelfde rij.
 Goed: C (192.0.2.40). A: cijfer weggelaten, de leerling leest slordig. B: het adres van www.example.nl, de leerling pakt de verkeerde rij. D: het adres van example.com.
 Heeft minder dan 80% het goed, dan laat ik de tabel opnieuw zien en zoeken we samen: eerst de naam, dan het adres in dezelfde rij.
+Meteen daarna, duim omhoog of omlaag: "Bezorgt DNS het pakketje bij de server?" (nee)
 -->
 
 ---
@@ -212,6 +216,7 @@ VOORDOEN, uitleg stap 4 (0:27 tot 0:31). Ik denk hardop, bij elke klik één sta
 Klik 0 (voor de eerste klik): "Sam kent alleen de naam. Dat is niet genoeg."
 Klik 1: "Dus vraagt hij het aan DNS." Klik 2: "DNS zoekt in het boek en antwoordt: 203.0.113.80."
 Klik 3: "Nu schrijft Sam Aan en Van op het pakketje. Het begin van het adres, 203.0.113, is geel: hierop letten de routers."
+Vóór klik 4, 5 en 6 wijst iedereen aan wie het pakketje nu krijgt.
 Klik 4: "R1 leest het begin van het adres. Staat het in de tabel? Ja, tweede regel: geef door aan R2."
 Klik 5: "R2 doet precies hetzelfde: begin lezen, tabel zoeken, doorgeven. Hij weet niet wie Sam is en niet waar de server staat."
 Klik 6: "R3 ziet 203.0.113: dat is zijn eigen netwerk, dus bezorgt hij het."
@@ -237,6 +242,7 @@ CONTROLE 4 (0:31 tot 0:32). Het adres eindigt op .9, niet op .80: het begin telt
 Goed: A. Wie B kiest, volgt de eerste regel van de tabel in plaats van de passende. Wie C kiest, denkt dat een router de hele route of de server kent.
 Wie D kiest, denkt dat een pakketje terug moet naar de afzender.
 Heeft minder dan 80% het goed, dan teken ik op het bord R2 met de twee pijlen en laten de leerlingen het begin van het adres onderstrepen.
+Meteen daarna, duim omhoog of omlaag: "Is de server een router?" (nee)
 -->
 
 ---
@@ -260,12 +266,12 @@ clicks: 1
 
 # Samen: volg het pakketje op je werkblad
 
-Opdracht 1c. Het antwoord gaat van D naar 198.51.100.25. Hoeveel routers?
+Opdracht 1c. Het antwoord gaat terug van D naar 198.51.100.25. Hoeveel routers?
 
 <Keuze :opties="['2', '3', '4', '5']" :goed="1" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:38).
+BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:38). Nu deel ik het werkblad uit.
 Ik doe (1a): van A naar 192.0.2.40, op het bord, hardop. "Begin bij A. Het adres begint met 192.0.2. In de tabel van A staat: B. Bij B staat: bezorgen." Twee routers.
 Wij doen (1b): in tweetallen van A naar 203.0.113.80 (A, C, D). Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?"
 Jij doet (1c): alleen, het antwoord gaat terug van D naar 198.51.100.25: D, C, A (drie routers, bij A staat: bezorgen bij Noor). Dan schrijven ze het op het wisbordje en klik ik: goed is B (3).
@@ -278,15 +284,11 @@ Heeft minder dan 80% het goed, dan doen we 1c klassikaal op het bord. Pas daarna
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 2, 3 en 5
+- Vwo: opdracht 2a en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 1d of 6.
-
-</div>
+Klaar? Opdracht 1d of 1e. Thuis: opdracht 6.
 
 <Timer :minuten="8" />
 
@@ -294,7 +296,7 @@ Klaar? Opdracht 1d of 6.
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Zo niet, dan doe ik eerst 1c klassikaal.
 Ik zeg wat er op de slide staat en wijs de timer aan.
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?".
-Opdracht 6 is huiswerk (computer nodig).
+Opdracht 6 is huiswerk (computer nodig). Wie een controlevraag miste, maakt heel opdracht 2 en 3.
 -->
 
 ---
@@ -307,7 +309,7 @@ Opdracht 6 is huiswerk (computer nodig).
 4. Wat snap je nog niet helemaal?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Er zijn maar ruim 4 miljard IPv4-adressen en er zijn meer apparaten (doel 1). 2. Een naam omzetten in een adres, bijvoorbeeld school.example.nl wordt 192.0.2.40 (doel 2). 3. Nee, hij kent alleen de volgende stap voor het begin van het adres (doel 3).
 Na de les noteer ik per antwoord het percentage. Is bij vraag 3 minder dan 80% goed, dan stel ik aan het begin van E1.8 één extra mondelinge vraag: "Welk deel van het adres leest een router?"
 -->
@@ -318,8 +320,8 @@ layout: end
 
 # Het pakketje is er. Wat vraagt de browser?
 
-Volgende les: het web
+Volgende les: hoe een website op je scherm komt
 
 <!--
-AFSLUITING (0:50). Vooruitblik op E1.8: op de plek waar het pakketje aankomt, draait een server. Wat zegt een browser tegen die server, en wat antwoordt hij?
+AFSLUITING (0:49 tot 0:50). Vooruitblik op E1.8: op de plek waar het pakketje aankomt, draait een server. Wat zegt een browser tegen die server, en wat antwoordt hij?
 -->

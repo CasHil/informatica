@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "wat-een-slecht-tussenstation-kan",
     "titel": "Wat een slecht tussenstation kan",
-    "intro": "Sam stuurt de bank een briefje: 'Maak 10 euro over aan Noor'. Het middelste tussenstation op de route is slecht. Klik op **Volgende** en kijk wat dat station met het briefje kan doen.",
+    "intro": "Wat kan een slecht tussenstation met jouw bericht doen? Sam stuurt de bank: 'Maak 10 euro over aan Noor'. Klik op **Start** en volg het briefje.",
     "begrippen": [
       {
         "term": "Tussenstation",
@@ -48,7 +48,7 @@
     "dia": 11,
     "slug": "man-in-the-middle",
     "titel": "Man-in-the-middle",
-    "intro": "Bij een **tussenman** (man-in-the-middle) zit er stiekem iemand tussen twee partijen die denken dat ze rechtstreeks praten. Hier praat Sam met zijn bank. Klik op **Volgende** en kijk wie denkt met wie te praten, en wie echt met wie praat.",
+    "intro": "Merk je het als iemand tussen jou en je bank zit? Hier praat Sam met zijn bank. Klik op **Start** en kijk wie echt met wie praat.",
     "begrippen": [
       {
         "term": "Tussenman",
@@ -76,7 +76,7 @@
     "dia": 13,
     "slug": "een-server-platleggen-dos",
     "titel": "Een server platleggen (DoS)",
-    "intro": "Deze server kan 10 verzoeken tegelijk aan; een aanvaller stuurt er veel meer (een **DoS-aanval**). Elk stipje is een verzoek: donker is een echte klant, geel een nepverzoek, doorzichtig valt weg. Klik op **Volgende** en kijk hoeveel echte klanten er nog doorkomen.",
+    "intro": "Hoeveel echte klanten komen erdoor als iemand een server overlaadt? Elk stipje is een verzoek; deze server kan er 10 aan. Klik op **Start** en tel de donkere stippen.",
     "begrippen": [
       {
         "term": "Verzoek",

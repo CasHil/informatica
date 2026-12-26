@@ -3,7 +3,7 @@
     "component": "Adres",
     "slug": "het-ip-adres",
     "titel": "Het IP-adres",
-    "intro": "Elk apparaat op het internet heeft een **IP-adres**: vier getallen met punten ertussen. Klik op **Volgende** om het adres van een laptop stap voor stap te ontleden. Bij **Probeer zelf** kies je een ander adres.",
+    "intro": "Hoe groot kan één getal in een adres worden? Je ziet het **IP-adres** van een laptop. Klik op **Start**; bij **Probeer zelf** kies je een ander adres.",
     "stappenMax": 2,
     "instellingen": {
       "adres": {
@@ -47,10 +47,10 @@
     "component": "DnsBoek",
     "slug": "dns-het-telefoonboek",
     "titel": "DNS, het telefoonboek",
-    "intro": "Mensen onthouden namen als example.com, maar het internet werkt met adressen. **DNS** zet een naam om in een adres, zoals een telefoonboek een naam omzet in een nummer. Klik op **Volgende**: elke klik is één keer opzoeken.",
+    "intro": "Hoe vindt Sam het adres dat bij een naam hoort? Je ziet het boek van **DNS** met namen en adressen. Klik op **Start**: elke klik is één keer opzoeken.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: welk adres hoort bij www.example.nl? Klik daarna op **Volgende**.",
+        "vraag": "Voorspel eerst: welk adres hoort bij www.example.nl? Klik daarna op **Start**.",
         "antwoord": "198.51.100.25. DNS zoekt de naam op in het boek en geeft het adres terug."
       },
       {
@@ -85,7 +85,7 @@
     "dia": 13,
     "slug": "routers-en-routetabellen",
     "titel": "Routers en routetabellen",
-    "intro": "Sam stuurt een pakketje naar example.com. Hij zoekt eerst het adres op bij **DNS**, daarna gaat het pakketje langs de routers R1, R2 en R3. Klik op **Volgende** en kijk in de tabel onder het plaatje wat elke router doet.",
+    "intro": "Weet één router de hele weg naar de server? Sam stuurt een pakketje naar example.com langs een paar routers. Klik op **Start** en kijk in de tabel onder het plaatje.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: weet R1 de hele route naar de server? Klik door tot het pakketje bij R1 is.",
@@ -121,10 +121,10 @@
     "dia": 15,
     "slug": "reserveroute-bij-een-storing",
     "titel": "Reserveroute bij een storing",
-    "intro": "Router R2 is uitgevallen, en het pakketje van Sam staat bij R1. Klik op **Volgende** en kijk welke weg R1 nu kiest. Onder het plaatje staat de tabel van de router waar het pakketje is.",
+    "intro": "Komt het pakketje nog aan als R2 uitvalt? Het pakketje van Sam staat bij R1. Klik op **Start** en kijk in de tabel wat R1 kiest.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: wat doet R1 als R2 niet meer werkt? Klik op **Volgende**.",
+        "vraag": "Voorspel eerst: wat doet R1 als R2 niet meer werkt? Klik op **Start**.",
         "antwoord": "R1 neemt de reserveregel in zijn tabel: geef het pakketje aan R4."
       },
       {

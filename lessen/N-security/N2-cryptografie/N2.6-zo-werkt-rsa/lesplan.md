@@ -1,4 +1,4 @@
-# Lesplan N2.6: Zo werkt RSA
+# Lesplan N2.6: Hoe RSA-versleuteling werkt
 
 De halve klas vermenigvuldigt twee priemgetallen, de andere helft moet uit zo'n uitkomst de twee getallen terugvinden. De eersten zijn na een halve minuut klaar, de rest zit nog te puzzelen. Op dat verschil steunt RSA. Je vwo-leerlingen maken met kleine getallen zelf een sleutelpaar, versleutelen een letter en krijgen hem weer terug. Ook leggen ze uit waarom een aanvaller vastloopt.
 
@@ -10,7 +10,7 @@ De halve klas vermenigvuldigt twee priemgetallen, de andere helft moet uit zo'n 
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N2.5 Eindopdracht: analyse en advies voor een echte toepassing (de laatste hv-les van het thema); inhoudelijk leunt deze les op N2.2 en N2.3 |
+| **Vorige les** | N2.5 Eindopdracht: beveiligingsadvies voor een echte toepassing (de laatste hv-les van het thema); inhoudelijk leunt deze les op N2.2 en N2.3 |
 | **Volgende les** | geen in het thema (N1.6 is de andere vwo-les; die staat los van deze) |
 | **Voorkennis** | het open slot en de private sleutel, het kistje dat alleen Sam kan openen (E2.2, N2.2); de rest bij deling `%` en machtsverheffen `**` (D1.4); `while` (D1.7); `for` over een tekst (D1.15); een functie met `return` (D1.11); een lijst met `append` (D1.13) en een dictionary (D1.16), alleen opdracht 2 en 5; de woorden activum, kwetsbaarheid, bedreiging en risico uit N1.1 en N1.5, alleen op slide 16 |
 
@@ -55,7 +55,7 @@ Het langste stuk uitleg is stap 2 op slide 9: 5 minuten, met een voorspelling bi
 
 Tijdsom: 2 + 2 + 3 + 5 + 1 + 4 + 2 + 5 + 2 + 5 + 2 + 5 + 8 + 3 + 1 = 50 minuten (de minuten staan in de sprekersnotities).
 
-> **Loopt de les uit?** Laat de tweede en derde rij van slide 7 vallen (reken alleen de H) en ook de laatste klik van slide 5. Kort het zelfstandig werken in tot 6 minuten; alles na opdracht 2b is dan huiswerk. Het exit-ticket en slide 16 blijven altijd.
+> **Loopt de les uit?** Laat de tweede en derde rij van slide 7 vallen (reken alleen de H) en ook de laatste klik van slide 5; zeg dan de naam RSA en stel moment 2b na klik 3. Kort het zelfstandig werken in tot 6 minuten; alles na opdracht 2b is dan huiswerk. Het exit-ticket en slide 16 blijven altijd.
 
 ## Voorkennis activeren
 
@@ -93,32 +93,11 @@ Stel na klik 4 een mondelinge vraag (moment 2b): "Is 47 × 53 = 2491 uitrekenen 
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 5 minuten.** Jij bent de computer en zegt wat er in de vakjes komt, één klik per stap.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst n. 55. Dat is de klok. Iedereen mag n weten." |
-| 2 | "Dan e. 3. Samen met n is dat het open slot. Ook openbaar." |
-| 3 | "En d. 27. Dit is de sleutel. Alleen Sam kent die. Waar hij vandaan komt, zien we zo." |
-| 4 | "Noor wil de H sturen. H is de achtste letter, dus m is 8." |
-| 5 | "Noor doet het slot dicht: 8 tot de derde is 512, rest bij 55 is 17. In Python: `pow(8, 3, 55)`. De 17 gaat over het internet." |
-| 6 | "Sam doet het open: 17 tot de 27, rest bij 55. Wat komt er uit? Ik vraag het eerst aan jullie." (Voorspellen; daarna klikken: 8.) |
-| 7 | "De 17 was onderweg te zien, de 8 niet. Wie alleen het slot heeft, kan van 17 niet terug naar 8." |
+**Slide 9, 5 minuten.** Jij bent de computer en zegt wat er in de vakjes komt, één klik per stap. De zinnen per klik staan in de notities.
 
 Laat bij klik 6 een leerling verklaren waarom `terug` gelijk is aan `m`. Haken leerlingen af, ga dan terug naar de klok van slide 3 en reken één voorbeeld met de hand. Vraag na klik 6: "Waarom niet `17 ** 27 % 55`?" 17 tot de 27 heeft 34 cijfers, en `pow` neemt de rest onderweg. Sluit af met een nieuw geval: "Noor stuurde de G en kreeg 13 (slide 8). Sam ontsleutelt de 13 met d = 27 en n = 55. Wat komt eruit?" (`pow(13, 27, 55)` is 7, de G).
 
-**Slide 11, 5 minuten.** Doe Sams kant voor.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Sam kiest een priemgetal. 5." |
-| 2 | "En een tweede. 11. Die twee houdt hij voor zich." |
-| 3 | "De klok is het product: 5 maal 11 is 55." |
-| 4 | "Nu phi. 4 maal 10 is 40. Hier heb je p en q voor nodig: dit getal komt nergens anders vandaan." |
-| 5 | "Dan e. 3. Ik kies hem zelf, maar hij mag geen deler gemeen hebben met 40." |
-| 6 | "Nu zoek ik d. Ik begin bij 1." |
-| 7 | "De lus probeert 1, 2, 3, tot e maal d, rest bij 40, gelijk is aan 1. Bij 27: 3 maal 27 is 81, en 81 min 2 maal 40 is 1. Stop." |
-| 8 | "Dat is de d van de vorige slide. Wie phi niet kent, kan hem niet zo vinden." |
+**Slide 11, 5 minuten.** Doe Sams kant voor. De zinnen per klik staan in de notities.
 
 Noem de waarden van `d` hardop terwijl de lus loopt. Zeg dat het bewijs wiskunde is (de stelling van Euler) en dat de leerlingen het met Python testen in opdracht 2d: voor elke m van 0 tot 54 komt m terug. Sluit af met een nieuw geval: "p = 3 en q = 19, e = 5. Wat zijn n en phi?" (57 en 36; d is 29, want 5 × 29 is 145 en 145 min 4 × 36 is 1).
 
@@ -160,8 +139,8 @@ De instructie staat ook op de slide:
 
 - Wat: basis 1c, 2a en 2b; verdieping 2a en 4a tot en met 4c.
 - Hoe: 1c op papier; opdracht 2 en 4 in tweetallen met een bestuurder (typt en zegt wat hij doet) en een navigator (let op fouten). Stel de tweetallen samen op route en laat ze na vier minuten wisselen. De eerste twee minuten werkt iedereen zonder hulp.
-- Hulp: eerst je buur, dan de docent.
-- Klaar: opdracht 3, 5 of 6.
+- Hulp: de hints onderaan het werkblad, dan de buur, dan jij.
+- Klaar: opdracht 6. Thuis: basis 1d, 1e, 2c tot en met 2h, 3, 4a tot en met 4d; verdieping 1d, 1e, 2b, 2d tot en met 2h, 4d tot en met 4f en 5.
 
 Zet het beginprogramma van opdracht 2 kopieerbaar in de elektronische leeromgeving. Laat iedereen Python in de eerste minuut starten; wie dat niet lukt, begint met 1c op papier.
 
@@ -185,7 +164,7 @@ In de les: basis 2 + 3 + 2 = 7 minuten plus 1 minuut ruimte; verdieping 3 + 5 = 
 
 **Huiswerk:** basis ongeveer 25 minuten (1d/1e, 2c–2h, 3, 4a–4d: 3 + 2 + 3 + 2 + 8 + 5 + 2). Verdieping ongeveer 26 minuten (1d/1e, 2b, 2d–2h, 4d, 4e/4f en 5: 3 + 2 + 3 + 2 + 2 + 6 + 8). Opdracht 6 is extra (10 minuten).
 
-**Uitkomsten.** 1c: n = 69, phi = 44, d = 15. 1d en 1e: 26 en weer 5. 2a: `[17, 14]`. 2b: ronde 2 is m = 9, `pow` geeft 14. 2c: ZOEK. 2d: 0 fouten; 2e (d = 26): 51 fouten. 3: n = 77, phi = 60, d = 43, de T wordt 48. 4: 11 en 13, phi = 120, d = 103, het bericht is ZOEK; de meting is ongeveer 0,4 seconde. 5: HALLO. 6a: 2 en daarna weer 8.
+**Uitkomsten.** 1c: n = 69, phi = 44, d = 15. 1d en 1e: 26 en weer 5. 2a: `[17, 14]`. 2b: ronde 2 is m = 9, `pow` geeft 14. 2c: ZOEK. 2d: 0 fouten; 2e (d = 26): 51 fouten. 3: n = 77, phi = 60, d = 43, de T wordt 48. 4: 11 en 13, phi = 120, d = 103, het bericht is ZOEK; de meting is ongeveer 0,4 seconde. 5: APPEL. 6a: 2 en daarna weer 8.
 
 Loop eerst langs wie bij moment 5 of 6 twijfelde; die leerlingen doen de eerste minuten 1c met jou. Vraag bij opdracht 1 en 2 "Hoe controleer je dat?" en bij opdracht 4 "Wat is je volgende stap?". Let op wie phi en n verwart en wie `ord(letter) - 64` niet snapt; `ord()` en `chr()` staan uitgelegd op het werkblad.
 
@@ -199,7 +178,7 @@ Loop eerst langs wie bij moment 5 of 6 twijfelde; die leerlingen doen de eerste 
 
 Noteer na de les per vraag het percentage: vraag 2 ook 64 (rest vergeten), vraag 3 ook phi als 65. Is vraag 3 onder 80%, doe dan opdracht 1c opnieuw in de eerstvolgende vwo-les. Is vraag 1 onder 80%, zet dan slide 12 nog eens op het scherm.
 
-**Slide 16, 1 minuut.** Zeg dat dit speelgoed is, en noem het restrisico in de taal van N1.5. Een te kleine n is de kwetsbaarheid, een aanvaller die ontbindt de bedreiging, het gevolg is groot, en elke twee cijfers erbij maken het honderd keer zoveel werk. Een echte n van 2048 bit heeft 617 cijfers, en echte RSA versleutelt een korte sessiesleutel in plaats van letters (opdracht 5, E2.2).
+**Slide 16, 1 minuut.** Zeg dat dit speelgoed is, en noem het restrisico in de taal van N1.5. Een te kleine n is de kwetsbaarheid, een aanvaller die ontbindt de bedreiging, het gevolg is groot, en elke twee cijfers per priemgetal erbij maken het honderd keer zoveel werk. Een echte n van 2048 bit heeft 617 cijfers, en echte RSA versleutelt een korte sessiesleutel in plaats van letters (opdracht 5, E2.2).
 
 ## Differentiatie havo/vwo
 
@@ -225,7 +204,7 @@ Alleen vwo heeft deze les; havo slaat hem over. De routes zijn het verschil binn
 ## Materiaal
 
 - De [dia's](slides.md). Slide 5 dient doel 1, slide 7 doel 2, slide 9 en 11 doel 2 en 3. Het beeld hangt alleen aan het kliknummer.
-- Het [werkblad](werkblad.md), één per leerling. Het beginprogramma van opdracht 2 kopieerbaar klaar.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een timer (staat in de slides).
+- Het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 13; eerder verklapt het de ontdekking. Zet het beginprogramma van opdracht 2 kopieerbaar klaar.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. De timer staat in de slides.
 - Computers met Python 3.11 of nieuwer. `pow(e, -1, phi)` werkt vanaf Python 3.8, maar in de les staat alleen de lus.
 - Feiten: een RSA-sleutel van 2048 bit heeft 617 cijfers (2048 maal log10(2) is 616,5). Het heelal is ongeveer 4 maal 10 tot de macht 17 seconden oud (13,8 miljard jaar; bron: Planck Collaboration (2020), Planck 2018 results. VI. Cosmological parameters, Astronomy & Astrophysics 641, A6, https://doi.org/10.1051/0004-6361/201833910, geraadpleegd 2026-12-08). De pogingen op slide 5 komen uit priemparen (47, 53), (1009, 1013), (100003, 100019), (10000019, 10000079), pogingen = kleinste priemgetal min 1.

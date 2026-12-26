@@ -1,4 +1,4 @@
-# Lesplan F3.2: Jouw rechten: de AVG
+# Lesplan F3.2: Jouw privacyrechten: de AVG
 
 Een sportclub heeft je mailadres verkeerd en een bedrijf weet meer over je dan je wilt. Wat zou je willen eisen? De klas schrijft het in eigen woorden op en ontdekt dat bijna al die wensen al in de wet staan, de AVG. De leerlingen kiezen het recht dat bij een situatie past, beoordelen of toestemming geldig is en schrijven een verzoek om hun gegevens in te zien.
 
@@ -10,9 +10,9 @@ Een sportclub heeft je mailadres verkeerd en een bedrijf weet meer over je dan j
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | F3.1 Wat weten ze van jou? |
-| **Volgende les** | F3.3 Gemak tegen vrijheid: een dilemma |
-| **Voorkennis** | een profiel (wat je afleidt uit gegevens die je bij elkaar zet) en "een nummer zonder naam kan herleidbaar zijn" ([F3.1](../F3.1-wat-weten-ze-van-jou/lesplan.md)) |
+| **Vorige les** | F3.1 Wat apps en websites over jou weten |
+| **Volgende les** | F3.3 Privacy of gemak: een dilemma |
+| **Voorkennis** | een profiel (wat je afleidt uit gegevens die je bij elkaar zet) en "een nummer zonder naam kan herleidbaar zijn", uit de les over profielen ([F3.1](../F3.1-wat-weten-ze-van-jou/lesplan.md)) |
 
 De les gaat over de AVG zoals die in Nederland geldt. De meeste leerlingen zijn 15 of 16, daarom krijgt de leeftijdsgrens voor toestemming aandacht. De les is op papier, zonder computer.
 
@@ -38,7 +38,7 @@ De doelen komen pas op slide 6: de klas bedenkt eerst zelf wat ze zouden willen 
 | 0:17 | Uitleg: grondslag | 10 en 11 | Drie grondslagen, wisbordvraag | Kiest |
 | 0:20 | Uitleg: toestemming | 12 en 13 | Vrij, duidelijk, terug te nemen; wisbordvraag | Kiest |
 | 0:23 | Uitleg: inzageverzoek | 14 en 15 | Vier stappen, de Autoriteit Persoonsgegevens | Zegt mee |
-| 0:26 | Voordoen | 16 | Schrijft hardop de brief voor Noor | Kijkt |
+| 0:26 | Voordoen | 16 | Schrijft hardop de brief voor Sam | Kijkt |
 | 0:30 | Controle 5 | 17 | Wisbordvraag over de termijn | Kiest |
 | 0:31 | Begeleide inoefening | 18 | Voordoen, samen, alleen | Opdracht 4a en 4b |
 | 0:36 | Zelfstandig werken | 19 | Loopt rond | Werkblad, eigen route |
@@ -85,15 +85,9 @@ Helpende vragen: "Wat wil je dat het bedrijf doet?" en "Welk woord past daarbij?
 
 ## Voordoen (hardop denken)
 
-**Slide 16, 4 minuten.** Schrijf de brief voor Noor, één klik per onderdeel. Stel steeds de vraag: "Wat moet de lezer weten om dit uit te voeren?"
+**Slide 16, 4 minuten.** Schrijf een voorbeeldbrief voor Sam, één klik per onderdeel. Noor bewaar je voor opdracht 4. Stel steeds de vraag: "Wat moet de lezer weten om dit uit te voeren?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst zeg ik wat dit is. Met 'inzage' en het artikel in het onderwerp weet de lezer meteen waar het heen moet." |
-| 2 | "Dan wie ik ben. Ze moeten mijn gegevens kunnen vinden, dus noem ik mijn account." |
-| 3 | "Nu de kern: een kopie en vier vragen. Ik schrijf ze uit, anders krijg ik alleen een bestand en geen uitleg." |
-| 4 | "Ze mogen controleren wie ik ben, maar niet standaard om mijn ID vragen. Ik mail vanaf mijn account. Blijft er twijfel, dan scherm ik BSN en pasfoto af." |
-| 5 | "Tot slot de termijn. Ik noem de maand, zodat ze weten dat ik het weet." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij dat de brief de vier stappen van slide 14 volgt.
 
@@ -128,7 +122,7 @@ Wat een fout antwoord betekent:
 
 **Slide 19, 8 minuten.** Begin pas als moment 5 en 6 goed gingen. Zo niet, doe dan eerst opdracht 4b klassikaal en kort de tijd in.
 
-De slide zegt het al: iedereen maakt eerst 4c tot en met 4e af, daarna havo opdracht 2 en 3, vwo opdracht 2 (alleen de sterretjes) en 5a en 5b. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
+Iedereen maakt eerst 4c tot en met 4e af, daarna havo opdracht 2 en 3, vwo opdracht 2 (alleen de sterretjes) en 5a en 5b. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -137,7 +131,8 @@ De slide zegt het al: iedereen maakt eerst 4c tot en met 4e af, daarna havo opdr
 | 3 | Welke grondslag? | in de les | overslaan |
 | 4 | Een inzageverzoek voor Noor | a en b samen, c tot en met e alleen | a en b samen, c tot en met e alleen |
 | 5 | Wissen en bewaren (vwo) | extra | a en b in de les, c huiswerk |
-| 6 | Kijk bij een echte app | huiswerk, 10 minuten | huiswerk, 10 minuten |
+| 6 | Kijk bij een echte app | a tot en met d huiswerk, 10 minuten | a tot en met d huiswerk, 10 minuten |
+| 6e | Echt anoniem? (extra) | wie klaar is | wie klaar is |
 
 Wie bij moment 5 of 6 fout had, maakt eerst met jou opdracht 4b. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 4) of "Hoe controleer je dat?" (opdracht 2, 3 en 5).
 
@@ -158,7 +153,7 @@ Na de les: per vraag goed … %. Let bij vraag 2 op wie toch "toestemming" noemt
 
 - **Havo:** rechten en grondslagen toepassen op herkenbare voorbeelden (opdracht 2 en 3). De brief (opdracht 4) is de kern.
 - **Vwo:** opdracht 5 laat zien dat een recht grenzen heeft: vergetelheid botst met een wettelijke bewaarplicht. Dat bereidt het afwegen in F3.3 voor.
-- **Sneller klaar:** begin alvast aan opdracht 6.
+- **Sneller klaar:** 6e (extra).
 - **Meer steun nodig:** doe opdracht 4b klassikaal; de vragen staan in het kader op het werkblad.
 
 ## Misconcepties
@@ -177,14 +172,15 @@ Na de les: per vraag goed … %. Let bij vraag 2 op wie toch "toestemming" noemt
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Er is geen computer nodig.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. In de les is geen computer nodig.
+- Huiswerk (opdracht 6a tot en met 6d) vraagt een telefoon of computer. Zonder: print een privacyverklaring mee, of laat het op school doen.
 - Slide 4 heeft een stap-voor-stap-animatie. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Gebruikte artikelen van de AVG (Verordening (EU) 2016/679, sinds 25 mei 2018): art. 4 (persoonsgegeven), 6 (grondslagen), 7 en 8 (toestemming, kinderen), 9 (bijzondere categorieën), 12 (termijn), 15 tot 17, 20 en 21 (de rechten), 77 (klacht bij de toezichthouder). Verder de Uitvoeringswet AVG (art. 5) en autoriteitpersoonsgegevens.nl.
-- **nakijken** voor je het zegt:
-  - de leeftijd voor toestemming in Nederland (16, UAVG art. 5; AVG art. 8 laat 13 tot 16 toe), en dat je vanaf 12 jaar toestemming zelf mag intrekken;
-  - de termijn van een maand en de verlenging met twee maanden (art. 12 lid 3);
-  - de voorbeeldbrief van de AP en het advies om BSN en pasfoto af te schermen;
-  - de fiscale bewaartermijn van zeven jaar voor facturen;
-  - de boetes (art. 83: tot 20 miljoen euro of 4% van de wereldwijde jaaromzet);
-  - dat dataportabiliteit alleen geldt voor gegevens die jij zelf gaf, op basis van toestemming of een overeenkomst;
-  - dat een bedrijf bezwaar tegen reclame altijd moet honoreren.
+- Bronnen (nagekeken op 26 december 2026):
+  - Toestemming: vanaf 12 jaar zelf intrekken sinds 1 september 2026 ([Stb. 2026, 196](https://zoek.officielebekendmakingen.nl/stb-2026-196.odt), [NJB](https://www.njb.nl/wetgeving/staatsbladen/verzamelwet-gegevensbescherming/)).
+  - Termijn van een maand, twee maanden verlengen: [AVG art. 12 lid 3](https://gdpr.algolia.com/gdpr-article-12).
+  - Pasfoto en BSN afschermen: [Rijksoverheid](https://www.rijksoverheid.nl/vraag-en-antwoord/identiteitsfraude/ben-ik-verplicht-om-een-kopie-van-mijn-identiteitsbewijs-te-geven-aan-een-bedrijf).
+  - Zeven jaar bewaren: [AWR art. 52 lid 4](https://wetten-overheid.nl/wet/BWBR0002320/artikel/52).
+  - Boetes: [AVG art. 83 lid 5](https://gdpr-info.eu/art-83-gdpr/).
+  - Meenemen geldt voor gegevens die jij gaf, met toestemming of een overeenkomst: [AVG art. 20 lid 1](https://gdpr-info.eu/art-20-gdpr/).
+  - Bezwaar tegen reclame moet een bedrijf altijd volgen: [AVG art. 21 lid 2 en 3](https://gdpr-info.eu/art-21-gdpr/).

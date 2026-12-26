@@ -1,4 +1,4 @@
-# Antwoorden D1.3: Invoer en datatypes
+# Antwoorden D1.3: Invoer van de gebruiker en datatypes
 
 Alle code is uitgevoerd met Python 3.15. De foutmeldingen zijn letterlijk overgenomen; in een oudere versie van Python kan de tekst iets afwijken.
 
@@ -105,7 +105,7 @@ Veelgemaakte fouten: ook de naam door `int()` halen (ValueError), de tweede haak
 ValueError: invalid literal for int() with base 10: 'vijftien'
 ```
 
-`int()` kan van deze tekst geen getal maken. Wat je daaraan doet, komt later (D1.5 en D2.3).
+`int()` kan van deze tekst geen getal maken. Wat je daaraan doet, komt in latere lessen.
 
 ## Opdracht 5
 
@@ -170,6 +170,8 @@ print("Gebruikersnaam:", naam + jaar)
 ```
 
 **d.** (T2) Nee. `input()` geeft al tekst terug, en je wilt hier plakken, niet rekenen. Wie eerst `int()` gebruikt en daarna `str()`, krijgt hetzelfde resultaat met twee stappen te veel.
+
+**e.** (I) Nee. Bij twee of meer cijfers is het geplakte antwoord twee keer zo lang als de invoer, en het dubbele hoogstens één cijfer langer. Bij één cijfer: 0 geeft `00` en `0`, 1 tot en met 4 geven 11 tot en met 44 en 2 tot en met 8, en 5 tot en met 9 geven 55 tot en met 99 en 10 tot en met 18. Bij een negatief getal staat er na het plakken een tweede min in het midden.
 
 ## Exit-ticket
 

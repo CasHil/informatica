@@ -45,7 +45,7 @@ const vorm = computed(() => ({ width: '300px', height: `${Math.round(300 * props
 .bg-vlak { display: flex; align-items: center; justify-content: center; background: var(--c-sage); box-shadow: inset 0 0 0 3px var(--c-forest); border-radius: 4px; font-size: 24px; font-weight: 700; color: var(--c-forest); }
 .bg-links .les-bijschrift { margin-top: 10px; }
 .bg-sommen { flex: 1; }
-.slidev-layout p.bg-regel { font-size: 34px; margin: 0 0 22px; opacity: 0; transition: opacity 0.3s ease; }
+.slidev-layout p.bg-regel { font-size: 30px; margin: 0 0 22px; opacity: 0; transition: opacity 0.3s ease; }
 .slidev-layout p.bg-regel.is-aan { opacity: 1; }
 .bg-regel b { color: var(--c-forest); font-variant-numeric: tabular-nums; }
 .slidev-layout p.bg-regel.is-groot { font-size: 52px; font-weight: 900; margin-top: 34px; }

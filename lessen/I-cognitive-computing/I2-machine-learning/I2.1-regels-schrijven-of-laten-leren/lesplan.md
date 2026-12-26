@@ -1,4 +1,4 @@
-# Lesplan I2.1: Regels schrijven of laten leren
+# Lesplan I2.1: Zelf regels schrijven of een computer laten leren
 
 Schrijf één regel die spam herkent. "Gratis", roept de halve klas. Dan komen er zes nieuwe berichten, en de regel van bijna iedereen laat iets door of houdt een gewoon bericht tegen. Kan een programma het zelf leren? De leerlingen tellen in tien voorbeelden welke woorden bij spam horen en geven elk woord een score. Daarna beoordelen ze berichten zoals de computer dat doet.
 
@@ -10,8 +10,8 @@ Schrijf één regel die spam herkent. "Gratis", roept de halve klas. Dan komen e
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I1.2 Waarnemen, leren, redeneren, handelen |
-| **Volgende les** | I2.2 Leren van voorbeelden: een lijn door punten |
+| **Vorige les** | I1.2 Wat AI doet: waarnemen, leren, redeneren, handelen |
+| **Volgende les** | I2.2 Machine learning: leren van voorbeelden |
 | **Voorkennis** | de vier processen, vooral leren (I1.2); vaste regels tegenover AI (I1.1); dictionaries met `get` (D1.16); een lijst van dictionaries (D1.17); `for`-lussen (D1.14); functies met return (D1.10, D1.11) |
 
 ## Leerdoelen
@@ -59,7 +59,7 @@ Vraag daarna mondeling: "Welke vraag stelden we om te beoordelen of gedrag intel
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 5 en 6 | Een zelfgeschreven regel breekt; tellen helpt | Scores, code |
-| 1 | 8 | Gedrag uit een regel of uit voorbeelden | Hoe goed het leert (I2.4) |
+| 1 | 8 | Gedrag uit een regel of uit voorbeelden | Hoe goed het leert (I2.4, trainen en testen) |
 | 2 | 9 | Een score per woord, uit tien voorbeelden | Kansen en formules |
 | 3 | 11 | `leer` en `beoordeel` als twee functies | Zelf schrijven (opdracht 5) |
 | 4 | 12 en 13 | Een bericht beoordelen; een fout herstellen met meer voorbeelden | Waarom het misgaat in het algemeen (I2.4) |
@@ -75,7 +75,7 @@ Helpende vragen: "En als spammers een nieuw woord kiezen?" en "Wie moet je regel
 
 **Slide 8, 2 minuten.** Vraag links: "Wat hebben jullie net gedaan?" (een regel geschreven). Klik voor rechts. Pas het verschil daarna toe op een nieuw voorbeeld: "Een muziek-app beveelt nummers aan op basis van wat jij eerder luisterde. Regel of leren?" (Leren: het gebruikt eerdere voorbeelden.)
 
-**Slide 9, 4 minuten.** Zeg dat de score precies is wat de klas net zei: "Ik zie het vaak in spam." Laat bij elke klik voorspellen welke balken bewegen.
+**Slide 9, 5 minuten.** Zeg dat de score precies is wat de klas net zei: "Ik zie het vaak in spam." Laat bij elke klik voorspellen welke balken bewegen.
 
 **Slide 11, 2 minuten.** Loop de code regel voor regel na, met de waarden hardop. Bij "gratis prijs claim nu" met punt 1: "Regel 6: `scores.get("gratis", 0)` is 0, plus 1 is 1." Bij `beoordeel`: "Een onbekend woord geeft 0." Zeg in één zin dat `split()` een tekst in woorden knipt. Haakt iemand af, ga dan terug naar slide 9 en wijs aan wat `woord` is.
 
@@ -125,7 +125,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 8 minuten.** Begin pas als moment 1 tot 4 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk.
+Havo maakt opdracht 2a en 2b (6 minuten) en 3 (2 minuten), vwo opdracht 2 (5 minuten) en 4a en 4b (3 minuten). De eerste twee minuten werkt iedereen zonder hulp. Huiswerk is de rest van de route en wat niet af is (ongeveer 10 minuten).
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -143,7 +143,7 @@ Wie bij een moment fout had, maakt eerst met jou opdracht 1 af. Vraag tijdens he
 
 1. Wat is het verschil tussen een regel en leren? (doel 1)
 2. Wat is de score van een woord dat in drie spamberichten en in één gewoon bericht staat? (doel 2, antwoord: 2)
-3. Waarom geeft een ander lijstje voorbeelden ander gedrag? (doel 1 en 3)
+3. Waarom doet het programma anders bij andere voorbeelden? (doel 1 en 3)
 
 Na de les: vraag 1 goed … %. Vraag 2: 2 … %, 4 … %, 3 … %, anders … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 3 goed, begin I2.2 dan met de vraag "Wat verandert er als de voorbeelden veranderen?"
 
@@ -170,8 +170,8 @@ Na de les: vraag 1 goed … %. Vraag 2: 2 … %, 4 … %, 3 … %, anders … %.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, kladpapier, briefjes voor het exit-ticket.
-- Een computer met Python alleen voor opdracht 5 (mag thuis).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het blad pas uit bij slide 16, want bovenaan staat hoe het leren werkt.
+- Per leerling een wisbordje, stift, vel kladpapier en briefje voor het exit-ticket.
+- Een computer met Python alleen voor opdracht 5 (extra, mag thuis). Zonder computer: a en e op papier.
 - De code `leer` en `beoordeel` is getest met Python 3 en geeft de getallen uit de dia's: nu 3, klik 3, hier 3; de zes nieuwe berichten 6, −5, −1, 8, 2 en 3; "ik ben nu thuis" 2, en met twee gewone voorbeelden erbij −1.
 - Dit is de eenvoudigste vorm van leren uit voorbeelden: tellen. Echte spamfilters rekenen met kansen (naïeve Bayes). Zeg dat als iemand ernaar vraagt.

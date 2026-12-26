@@ -1,4 +1,4 @@
-# Antwoorden C5.3: Sorteren, tellen en groeperen
+# Antwoorden C5.3: SQL: sorteren, tellen en groeperen
 
 Alle zoekopdrachten zijn uitgevoerd met Python 3 (`sqlite3`, via `vraag.py`) op `schooldb.sql`. De resultaten hieronder zijn de echte uitvoer. Zonder `ORDER BY` belooft SQL geen volgorde; bij gelijke waarden in een `ORDER BY` ook niet. In SQLite komen gelijke waarden hier in de volgorde van de tabel; zeg dat niet als regel tegen de leerlingen.
 
@@ -10,7 +10,7 @@ Alle zoekopdrachten zijn uitgevoerd met Python 3 (`sqlite3`, via `vraag.py`) op 
 | --- | --- | --- | --- | --- |
 | aantal cijfers | 10 | 6 | 8 | 0 |
 
-**b.** (T2) Goede aanpakken: streepjes per vak_id terwijl je de kolom afloopt; of eerst alle rijen van vak 1 aanstrepen, dan vak 2, enzovoort; of de rijen eerst op vak_id sorteren en dan per blok tellen. Alle drie zijn dezelfde twee stappen: gelijke waarden bij elkaar zetten, dan per hoop tellen. Dat is wat `GROUP BY` met `COUNT(*)` doet.
+**b.** (T2) Goede aanpakken: streepjes per vak_id terwijl je de kolom afloopt; of eerst alle rijen van vak 1 aanstrepen, dan vak 2, enzovoort; of de rijen eerst op vak_id sorteren en dan per blok tellen. Alle drie zijn dezelfde twee stappen: gelijke waarden bij elkaar zetten, dan per stapel tellen. Dat is wat `GROUP BY` met `COUNT(*)` doet.
 
 **c.** (T1) Ja: 10 + 6 + 8 + 0 = 24 rijen. Vak 4 (Biologie) heeft nog geen cijfers, dus 0.
 
@@ -70,7 +70,7 @@ Bij 3d zeggen veel leerlingen "8 rijen". Fenna heeft geen cijfers, dus er is gee
 
 ## Opdracht 4
 
-**a.** (T1) De voorspellingen uit 3a tot en met 3d kloppen met de resultaten hierboven.
+**a.** (T1) Eigen antwoord. Goed is: de leerling vergelijkt met de resultaten hierboven en noemt wat hij verkeerd las.
 
 **b.** (I)
 
@@ -80,7 +80,7 @@ Bij 3d zeggen veel leerlingen "8 rijen". Fenna heeft geen cijfers, dus er is gee
 | `SELECT vak_id, COUNT(*) AS aantal FROM cijfers GROUP BY vak_id WHERE aantal > 5;` | `Fout: near "WHERE": syntax error` |
 
 **c.** (I) Eerste: zonder `GROUP BY` telt `COUNT(*)` alle 24 rijen als één groep, en SQLite zet er een willekeurige `vak_id` naast (hier 1). Dat getal betekent niets. Andere databases geven hierbij een foutmelding. Regel: elke kolom in `SELECT` is de kolom waarop je groepeert, of een telling.
-Tweede: `WHERE` hoort vóór `GROUP BY`; de volgorde van de delen ligt vast. (Filteren op een telling kan wel, met `HAVING`; dat staat niet in deze les.) De tekst van de melding kan per SQLite-versie iets verschillen.
+Tweede: `WHERE` hoort vóór `GROUP BY`; de volgorde van de delen ligt vast. Alleen verplaatsen helpt niet: met `WHERE` vóór `GROUP BY` krijg je `misuse of aggregate: COUNT()`. `WHERE` kiest de rijen, en dan is er nog niet geteld. Vraagt iemand hoe het wel kan: dat heet `HAVING` en hoort niet bij deze les. De tekst van de melding kan per SQLite-versie iets verschillen.
 
 ## Opdracht 5 (havo)
 
@@ -180,6 +180,19 @@ print(aantallen)
 Uitvoer: `{1: 2, 2: 1, 3: 1}`.
 
 **c.** (I) De `if cijfer["cijfer"] < 5.5` is de `WHERE`. De dictionary die per `vak_id` telt is de `GROUP BY` met `COUNT(*)`.
+
+**d.** (I) Met alleen `cijfers` kan het niet: vak 4 komt in die tabel niet voor. Lees ook de tabel `vakken`, geef elk vak eerst 0 en tel daarna.
+
+```python
+aantallen = {}
+for vak in lees_tabel("vakken"):
+    aantallen[vak["vak_id"]] = 0
+for cijfer in cijfers:
+    aantallen[cijfer["vak_id"]] += 1
+print(aantallen)
+```
+
+Uitvoer: `{1: 10, 2: 6, 3: 8, 4: 0}`. Typ je `4` er zelf bij, dan werkt het ook, maar niet meer als er een vak bij komt.
 
 ## Exit-ticket
 

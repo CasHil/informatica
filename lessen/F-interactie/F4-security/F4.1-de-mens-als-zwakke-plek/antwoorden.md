@@ -1,4 +1,4 @@
-# Antwoorden F4.1: De mens als zwakke plek
+# Antwoorden F4.1: Social engineering: hoe oplichters mensen misleiden
 
 ## Opdracht 1
 
@@ -68,6 +68,8 @@ Goed is: wat, wanneer, kanaal, wat je deed. Fout is: "iemand heeft mij proberen 
 ## Opdracht 6
 
 (T2) Geen vast antwoord, niet inleveren. Goed is: een echt voorbeeld (a), minstens één hefboom met naam (b) en een concrete afspraak (c), bijvoorbeeld een codewoord, en eerst terugbellen op het nummer dat je al had.
+
+**d.** (I) Ja. Een nepbericht kan rustig en saai zijn, zoals een gewone rekening van een onbekende. Je merkt het door te kijken wat het vraagt (geld, code, inloggen) en dat zelf na te gaan.
 
 ## Controlemomenten en exit-ticket
 

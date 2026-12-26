@@ -1,6 +1,8 @@
-# Werkblad C5.3: Sorteren, tellen en groeperen
+# Werkblad C5.3: SQL: sorteren, tellen en groeperen
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je laat de computer gegevens op volgorde zetten en tellen.
 
 Bij de opdrachten gebruik je deze drie tabellen. Het zijn dezelfde als vorige les.
 
@@ -64,6 +66,10 @@ Bij de opdrachten gebruik je deze drie tabellen. Het zijn dezelfde als vorige le
 > GROUP BY kolom
 > ORDER BY kolom;
 > ```
+>
+> `WHERE` kiest de rijen vóór het tellen. In `WHERE` kun je dus niet vragen naar een aantal.
+>
+> Tel je per groep? Zet dan in `SELECT` alleen de kolom van `GROUP BY` en de telling.
 
 ## Opdracht 1: tel de cijfers per vak
 
@@ -77,7 +83,9 @@ Bij de opdrachten gebruik je deze drie tabellen. Het zijn dezelfde als vorige le
 
 ........................................................................................................
 
-**c.** Klopt het totaal met het aantal rijen van de tabel cijfers?
+**c.** Tel je vier getallen op. Klopt dat met het aantal rijen van de tabel cijfers?
+
+........................................................................................................
 
 ## Opdracht 2: voorspel, pas aan en schrijf een zoekopdracht
 
@@ -124,7 +132,9 @@ Pas eerst twee zoekopdrachten aan (a en b) en schrijf er daarna zelf twee (c en 
 
 Start `vraag.py` (of het programma in de browser met `schooldb.sql`), zoals je docent liet zien.
 
-**a.** Voer 3a tot en met 3d uit. Bij welke klopte je voorspelling niet, en wat had je anders moeten lezen?
+**a.** Voer 3a tot en met 3d uit. Bij welke klopte je voorspelling niet? Welk deel van de zoekopdracht had je verkeerd begrepen?
+
+........................................................................................................
 
 **b.** Voer deze twee zoekopdrachten uit. Schrijf op wat je ziet.
 
@@ -133,35 +143,59 @@ Start `vraag.py` (of het programma in de browser met `schooldb.sql`), zoals je d
 | `SELECT vak_id, COUNT(*) FROM cijfers;` | |
 | `SELECT vak_id, COUNT(*) AS aantal FROM cijfers GROUP BY vak_id WHERE aantal > 5;` | |
 
-**c.** Leg bij elke zoekopdracht van b uit wat er mis is.
+**c.** Leg bij elke zoekopdracht van b uit wat er mis is. De eerste geeft geen foutmelding. Hoort het getal 24 echt bij die ene `vak_id`?
+
+De eerste: ........................................................................................
+
+De tweede: ........................................................................................
 
 ## Opdracht 5: zelf zoekopdrachten maken (havo)
 
 **a.** Schrijf een zoekopdracht: hoeveel onvoldoendes (onder 5.5) heeft elk vak? Geef per vak_id het aantal.
 
+........................................................................................................
+
 **b.** Schrijf een zoekopdracht: hoeveel cijfers zijn 8 of hoger?
+
+........................................................................................................
 
 **c.** Schrijf een zoekopdracht: hoeveel onvoldoendes heeft elke leerling? Geef per leerling_id het aantal.
 
+........................................................................................................
+
 **d.** Welke leerling_id's staan niet in het resultaat van c, en waarom?
 
+........................................................................................................
+
 **e.** Schrijf een zoekopdracht: cijfer_id en cijfer van alle cijfers van leerling 3, het hoogste cijfer bovenaan.
+
+........................................................................................................
 
 ## Opdracht 6: meer met groepen (vwo)
 
 **a.** Je sorteert op twee kolommen: `SELECT cijfer_id, cijfer FROM cijfers ORDER BY vak_id DESC, cijfer DESC`. Eerst op vak_id van hoog naar laag, en binnen een vak het hoogste cijfer eerst. Voorspel welke drie cijfer_id's bovenaan staan, en voer hem dan uit.
 
+Bovenaan: ........................................................................................
+
 **b.** Naast `COUNT(*)` bestaan `AVG` (gemiddelde), `MAX` en `MIN`. Schrijf een zoekopdracht die per vak_id het gemiddelde cijfer geeft, met de naam `gemiddelde`, en voer hem uit.
+
+........................................................................................................
 
 **c.** Voer `SELECT voornaam, COUNT(*) FROM leerlingen GROUP BY klas;` uit. Welke voornaam staat er bij elke klas?
 
+........................................................................................................
+
 **d.** Leg uit waarom die voornaam bij c geen betekenis heeft.
+
+........................................................................................................
 
 **e.** `WHERE` en `GROUP BY` doen allebei iets met rijen. Leg het verschil uit met `WHERE cijfer < 5.5 GROUP BY vak_id`: welke van de twee gebeurt eerst?
 
+........................................................................................................
+
 ## Opdracht 7: groeperen in Python
 
-Je docent geeft je `schooldata.py` en `schooldb.sql`. Zet ze in dezelfde map. Je hebt eerder met een dictionary geteld.
+Je docent geeft je `schooldata.py` en `schooldb.sql`. Zet ze in dezelfde map. Je hebt eerder met een dictionary geteld. Heb je thuis geen computer? Schrijf je programma dan op papier.
 
 ```python
 from schooldata import lees_tabel
@@ -169,8 +203,31 @@ from schooldata import lees_tabel
 cijfers = lees_tabel("cijfers")
 ```
 
-**a.** Schrijf een programma dat met een lus en een dictionary telt hoeveel cijfers elk vak_id heeft. Print de dictionary en vergelijk met 1a.
+**a.** Schrijf een programma dat met een lus en een dictionary telt hoeveel cijfers elk vak_id heeft. Print de dictionary en vergelijk met 1a. Kwijt hoe dat ging? Staat de sleutel er al in, tel er dan 1 bij op. Anders zet je hem erin met waarde 1.
 
 **b.** (vwo) Pas het programma aan zodat het alleen de onvoldoendes telt (onder 5.5).
 
 **c.** (vwo) Welk deel van je programma is de `WHERE`, en welk deel de `GROUP BY`?
+
+........................................................................................................
+
+**d.** (extra) Laat je programma ook vak 4 noemen, met 0 cijfers. Kan dat met alleen de tabel `cijfers`? Leg uit en probeer het.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk alleen naar de kolom `vak_id`. Hoe houd je vier tellingen tegelijk bij?
+- **Opdracht 1, hint 2.** Zet bij elke rij een streepje onder het goede vak.
+- **Opdracht 2, hint 1.** Zoek eerst de rijen van `WHERE`. Zet ze daarna pas op volgorde.
+- **Opdracht 2, hint 2.** Bij a begin je met `SELECT woonplaats, COUNT(*) AS aantal`.
+- **Opdracht 3, hint 1.** Stel drie vragen: welke rijen, per welke kolom een groep, wat wil je zien?
+- **Opdracht 3, hint 2.** Bij c staat "elke", bij d "per". De kolom die daarna komt, zet je na `GROUP BY`.
+- **Opdracht 4, hint 1.** Kijk bij b naar de volgorde van de delen in het kader bovenaan.
+- **Opdracht 5, hint 1.** Wat staat er na "per" of "elke"? Daarop groepeer je.
+- **Opdracht 5, hint 2.** Bij a kies je eerst de onvoldoendes met `WHERE`. Daarna komt `GROUP BY`.
+- **Opdracht 6, hint 1.** Bij a: welke kolom beslist eerst? Wanneer telt de tweede pas mee?
+- **Opdracht 6, hint 2.** Bij b schrijf je `AVG(cijfer)` op de plek waar je eerder `COUNT(*)` schreef.
+- **Opdracht 7, hint 1.** Elke `vak_id` is een sleutel. Wat is de waarde erbij?
+- **Opdracht 7, hint 2.** Begin met een lege dictionary en `for cijfer in cijfers:`. Kijk dan of het vak al een sleutel is.
+- **Opdracht 7, hint 3.** Bij d: in welke tabel staan alle vakken?

@@ -1,4 +1,4 @@
-# Lesplan D1.11: Parameters en return
+# Lesplan D1.11: Functies met parameters en return
 
 Er gaat een getal in de machine en er komt een ander getal uit. Welke regel zit erin? Tweetallen bedenken zulke machines voor elkaar en ontdekken zo wat een functie met parameters en `return` doet. Daarna bouwen ze hun machines in Python. Lastig blijft het verschil tussen een waarde laten zien en een waarde teruggeven, dus daar neemt de les ruim de tijd voor.
 
@@ -11,7 +11,7 @@ Er gaat een getal in de machine en er komt een ander getal uit. Welke regel zit 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.10 Functies: een stuk code een naam geven |
-| **Volgende les** | D1.12 Wat een functie wel en niet kan zien (scope) |
+| **Volgende les** | D1.12 Scope: welke variabelen een functie kan zien |
 | **Voorkennis** | een functie definiëren met `def` en aanroepen, definitie tegenover aanroep (D1.10); variabelen als vakjes (D1.2); een expressie wordt eerst één waarde, rekenvolgorde en haakjes (D1.4); `if`, `elif`, `else` (D1.5, D1.6, alleen in opdracht 4 en 7); het spel "raad het getal" (D1.9, alleen in opdracht 7); het functiebegrip uit de wiskundeles (bij elke invoer één uitkomst) |
 
 ## Leerdoelen
@@ -51,7 +51,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 4 minuten, waa
 - D (3 keer): de definitie telt mee als uitvoering. Herhaal: definiëren is onthouden, aanroepen is uitvoeren.
 - B (1 keer): een functie werkt volgens de leerling maar één keer.
 
-Vraag daarna mondeling, uit S.2: "`herhaal 3 keer: vooruit, draai links`. Hoeveel opdrachten voert de robot uit?" Zes; wie drie zegt, schrijft ze alle zes uit. Sluit af met: "`groet()` zegt elke keer hetzelfde. Ik wil Sam groeten en daarna Noor. Moet ik dan twee functies schrijven?" Laat de vraag hangen tot slide 7.
+Vraag daarna mondeling, uit S.2 (het stappenplan voor de robot): "`herhaal 3 keer: vooruit, draai links`. Hoeveel opdrachten voert de robot uit?" Zes; wie drie zegt, schrijft ze alle zes uit. Sluit af met: "`groet()` zegt elke keer hetzelfde. Ik wil Sam groeten en daarna Noor. Moet ik dan twee functies schrijven?" Laat de vraag hangen tot slide 7.
 
 ## Uitleg in kleine stappen
 
@@ -81,15 +81,7 @@ Zeg bij alle code de waarden hardop: wat er in het vakje zit en wat er terugkomt
 
 **Slide 7, 3 minuten.** De functie `groet(naam)` met twee aanroepen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "`def`: ik onthoud de naam `groet`. Tussen de haakjes staat `naam`: een vakje van de functie. Het is nog leeg." |
-| 2 | "Een aanroep. Tussen de haakjes staat `"Sam"`. Die waarde neem ik mee naar de functie." |
-| 3 | "Ik spring naar de functie en stop Sam in het vakje `naam`." |
-| 4 | "`print("Hoi", naam)`. In het vakje zit Sam: Hoi Sam." |
-| 5 | "De functie is klaar en het vakje is weer weg. Volgende regel: weer een aanroep, nu met `"Noor"`." |
-| 6 | "Een nieuw vakje `naam`, nu met Noor erin." |
-| 7 | "Dezelfde regel als net, maar met iets anders in het vakje: Hoi Noor." |
+De zinnen per klik staan in de notities.
 
 Vraag voor klik 3: "Waar blijft die Sam?" en voor klik 7: "Wat komt er nu op het scherm?" Geef na klik 4 de twee woorden: "De parameter is het vakje, het argument is wat erin gaat."
 
@@ -99,14 +91,7 @@ Vraag voor klik 3: "Waar blijft die Sam?" en voor klik 7: "Wat komt er nu op het
 2. "Wat rekent de functie uit?"
 3. "Wat komt er terug, en waar komt dat te staan?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik kan `dubbel(4) + 1` nog niet uitrekenen: er staat een aanroep in. Eerst doet de functie haar werk." |
-| 2 | "Wat gaat erin? De 4, in het vakje `x`." |
-| 3 | "Wat rekent de functie uit? `return x * 2`, en `x` is 4. Dus 4 keer 2." |
-| 4 | "Dat is 8. Achter `return` staat nu één waarde." |
-| 5 | "Wat komt er terug? De 8, precies op de plek van de aanroep. Er stond `dubbel(4)`, nu staat er 8." |
-| 6 | "Nu is het een gewone som: 8 plus 1 is 9. De functie zelf heeft niets geprint; de 9 komt van de `print` in het programma." |
+De zinnen per klik staan in de notities.
 
 Zeg de kernzin bij klik 5 en na klik 6: "De aanroep wordt vervangen door de waarde die terugkomt."
 
@@ -114,13 +99,7 @@ Zeg de kernzin bij klik 5 en na klik 6: "De aanroep wordt vervangen door de waar
 
 **Slide 14, 3 minuten.** De klas heeft op slide 13 voorspeld. Nu de machine met een functie die print en niets teruggeeft.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Rechts van de `=` staat `groet("Sam")`. Eerst de functie." |
-| 2 | "Wat gaat erin? Sam, in het vakje `naam`." |
-| 3 | "De functie print. Kijk waar dat heen gaat: naar het scherm, niet terug naar het programma." |
-| 4 | "Wat komt er terug? Kijk naar de pijl: niets. Er staat geen `return`, dus zet Python `None` op de plek van de aanroep. `None` betekent niets." |
-| 5 | "In `resultaat` zit dus `None`, en dat laat de laatste regel zien." |
+De zinnen per klik staan in de notities.
 
 Sluit af met: "`print` is voor de mens die naar het scherm kijkt. `return` is voor het programma, dat met de waarde verder wil."
 
@@ -138,15 +117,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 5 | 15 | Werkblad 1e: wat print `print(gemiddelde(6, 9))`? | 7.5 | 1 en 2 | 1d en 1e samen op het bord |
 | 6 | 15 | Werkblad 1f: en als er `print` staat in plaats van `return`? | 7.5 en dan None | 3 | Slide 14 opnieuw vanaf klik 3; ook vwo maakt dan eerst 2c, 2e en 2f |
 
-Moment 4 is een voorspelling vóór de uitleg en telt niet als bewijs voor doel 3; moment 6 wel. Wat een fout antwoord betekent:
-
-- Moment 1, A (woord woord): de parameter gelezen als tekst. Een naam zonder aanhalingstekens is een vakje (D1.2). B: gestopt na de eerste aanroep.
-- Moment 1b, ja: de leerling haalt het vakje en wat erin gaat door elkaar.
-- Moment 2, B (25): `x + 10` in de som geplakt en `5 + 10 * 2` uitgerekend. C (15): de rest van de regel vergeten.
-- Moment 3, A (7): niet op de volgorde gelet.
-- Moment 4, B (twee keer Hoi Sam): wat geprint is, wordt volgens de leerling ook teruggegeven. Dit is de belangrijkste misconceptie van de les.
-- Moment 5, `10.5`: de haakjes in `(a + b) / 2` vergeten (D1.4).
-- Moment 6, alleen `7.5`: print of return maakt volgens de leerling niet uit. Twee keer `7.5`: dezelfde fout als B bij moment 4.
+Moment 4 is een voorspelling vóór de uitleg en telt niet als bewijs voor doel 3; moment 6 wel.
 
 **Slide 15, 6 minuten: werkblad opdracht 1.**
 
@@ -158,21 +129,23 @@ Kijk bij het rondlopen naar één ding: staat er `return` of `print` in de funct
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten.** Begin pas als moment 5 goed ging. Anders doe je 1d en 1e samen op het bord en maakt iedereen alleen opdracht 2 (havo) of 3a en 3b (vwo).
+**Slide 16, 10 minuten.** Begin pas als moment 5 goed ging. Anders doe je 1d en 1e samen op het bord en maakt iedereen alleen opdracht 2 (havo) of 4a tot en met 4d (vwo).
 
-De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 2 is op papier, opdracht 3 en 4 op de computer.
+De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 2 en 5 zijn op papier, opdracht 3 en 4 op de computer.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 2 | vastzetting | Vier keer bijna hetzelfde programma: `print` of `return`? | in de les | overslaan |
-| 3a tot c | vastzetting | `oppervlakte` en `omtrek` schrijven en in een som gebruiken | in de les | in de les |
+| 3a tot c | vastzetting | `oppervlakte` en `omtrek` schrijven en in een som gebruiken | in de les | huiswerk |
 | 3d en e | verdieping | Het programma met invoer, en waar de `input()` hoort | huiswerk | huiswerk |
 | 4 | verdieping | Een functie met `if`, en `return` die de functie stopt | overslaan | in de les |
-| 5 | verdieping | Functies koppelen, verband met wiskunde | overslaan | huiswerk |
+| 5 | verdieping | Functies koppelen, verband met wiskunde | overslaan | in de les, de rest thuis |
 | 6 | verdieping | Raad de machine, en een fout met `print` | huiswerk | huiswerk |
 | 7 | synthese | "Hoger of lager" uit D1.9 als functie | extra | extra |
 
-Huiswerk havo: opdracht 3d, 3e en 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 3d, 3e, 5 en 6, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij.
+Dit moet in de les af. Havo: opdracht 2 en 3a. Vwo: opdracht 4 en 5a.
+
+Huiswerk havo: opdracht 3d, 3e en 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 3, 6 en de rest van 5, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij. Zonder computer thuis schrijft de leerling opdracht 3d op papier en test hem de volgende les.
 
 Wie bij moment 5 of 6 fout had, begint met jou aan opdracht 3a. Loop daarna eerst langs wie bij de wisbordjes twijfelde. Vraag bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 6 "Wat is je volgende stap?". Veel gezien:
 
@@ -196,7 +169,7 @@ Na de les: vraag 1 met `return` … %, met `print` … %. Vraag 2 goed … %, 6 
 ## Differentiatie havo/vwo
 
 - **Havo:** functies met één en twee parameters schrijven, de uitkomst in een som gebruiken en `print` en `return` herkennen in gegeven programma's (opdracht 2 en 3).
-- **Vwo:** slaat opdracht 2 over en maakt opdracht 4: een functie die kiest met `if`, en `return` die de functie stopt. Thuis opdracht 5: functies koppelen, zoals samengestelde functies bij wiskunde. Dat is de aanloop naar functies die functies aanroepen in D1.12.
+- **Vwo:** slaat opdracht 2 over en maakt opdracht 4: een functie die kiest met `if`, en `return` die de functie stopt. In de les ook opdracht 5: functies koppelen, zoals samengestelde functies bij wiskunde. Dat is de aanloop naar functies die functies aanroepen in D1.12.
 - **Sneller klaar:** opdracht 7, de vergelijking uit "raad het getal" als functie die niets print.
 - **Meer steun nodig:** maak bij opdracht 3 eerst op papier een tabel zoals bij 1a voor `oppervlakte(3, 5)`: wat gaat erin, wat komt terug? Daarna pas typen.
 
@@ -217,8 +190,8 @@ Na de les: vraag 1 met `return` … %, met `print` … %. Vraag 2 goed … %, 6 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
+- De [dia's](slides.md). Per leerling een [werkblad](werkblad.md), een wisbordje, een stift en een briefje voor het exit-ticket.
+- Naamstokjes, één per leerling.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4 en 7. Opdracht 1, 2, 5 en 6 zijn op papier.
 - De `TypeError`-meldingen bij opdracht 1, 2e en 6b zijn in alle versies van Python 3 gelijk. Op de slides staat geen foutmelding.
 - Slide 3, 4, 9, 11 en 14 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.

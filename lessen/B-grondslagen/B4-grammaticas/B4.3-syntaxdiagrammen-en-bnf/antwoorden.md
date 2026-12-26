@@ -1,4 +1,4 @@
-# Antwoorden B4.3: Syntaxdiagrammen en BNF
+# Antwoorden B4.3: Een grammatica opschrijven: syntaxdiagram en BNF
 
 De woorden en de aantallen zijn nagelopen met een programma (reguliere expressies voor de minitaal en de decinteger, een eigen parser voor de haakjestaal), en `decinteger` is vergeleken met wat Python doet voor alle rijtjes cijfers tot lengte 4 (geen verschillen). Python is gecontroleerd met Python 3.15.
 
@@ -78,7 +78,9 @@ Het tweede mag alleen als de leerling de haakjes uitlegt: de groep tussen haakje
 
 **b.** (I) Twee van: cijfers in een naam (`a1`), spaties (`x = 5`), meer dan één nul (`00`), underscores in getallen (`1_000`).
 
-**c.** (T2) De underscore `_`. In de huidige documentatie staat `decinteger: nonzerodigit (["_"] digit)*`, met de nullen apart in `zerointeger: "0"+ (["_"] "0")*`. Een underscore tussen cijfers mag dus, zoals in 1_000. In Python 3.15 nagegaan: `1_000` en `0_0` zijn geldig.
+**c.** (T2) De underscore `_`, hoogstens één achter elkaar. In de huidige documentatie staat `decinteger: nonzerodigit (["_"] digit)*`, met de nullen apart in `zerointeger: "0"+ (["_"] "0")*`. Een underscore tussen cijfers mag dus, zoals in 1_000. In Python 3.15 nagegaan: `1_000` en `0_0` zijn geldig.
+
+**d.** (I) `<getal> ::= "0" | <niet_nul> (<cijfer> | "_" <cijfer>)*`. Na elke `_` komt zo altijd een cijfer. Daarom kunnen er nooit twee achter elkaar staan en staat er nooit een aan het eind.
 
 ## Exit-ticket
 

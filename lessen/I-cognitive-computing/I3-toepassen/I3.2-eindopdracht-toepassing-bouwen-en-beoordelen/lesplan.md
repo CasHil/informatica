@@ -1,4 +1,4 @@
-# Lesplan I3.2: Eindopdracht, een toepassing bouwen en beoordelen
+# Lesplan I3.2: Eindopdracht: een AI-toepassing bouwen en beoordelen
 
 "Ons model haalt 98 procent." Klinkt goed, tot je leest dat het alleen op de eigen tekeningen is getest. De klas vergelijkt twee verslagen en ontdekt wat een eerlijk verslag nodig heeft. Daarna kiezen de leerlingen een probleem voor hun eindopdracht en maken ze een planning. Ze bouwen een toepassing met een eigen model en vertellen ook wat het niet kan.
 
@@ -8,10 +8,10 @@
 | **Domein** | I Cognitive computing, subdomein I3 Toepassen |
 | **Eindtermen** | I3 (een eenvoudige toepassing realiseren), I2 (beoordelen of een probleem zich voor cognitive computing leent, en de kenmerken en grenzen uitleggen), A1 (ontwerpen en ontwikkelen: plannen, bouwen, testen en terugkijken), F2 (maatschappelijke gevolgen van informatiesystemen beoordelen) |
 | **Niveau** | havo en vwo, met eigen eisen voor havo en vwo |
-| **Duur** | 50 minuten in de les (startles), daarna ongeveer 3 uur (havo) of 4 uur (vwo) thuis; sluit het thema Cognitive computing af |
+| **Duur** | 50 minuten in de les (startles), daarna ongeveer 3 uur (havo) of 4 uur (vwo) thuis |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I3.1 Practicum: een eigen model trainen |
-| **Volgende les** | geen: dit is de laatste les van het thema Cognitive computing |
+| **Vorige les** | I3.1 Practicum: je eigen AI-model trainen |
+| **Volgende les** | havo: geen, dit is de laatste les van het thema. Vwo: I3.3 Gradiënten |
 | **Voorkennis** | het eigen model uit I3.1 (`leer.py`, `voorbeelden.txt`, `test.txt`, logboek) en trainingsdata, testdata en overfitten (I2.4) en trainen en testen op andermans tekeningen (I3.1); de drie vragen en vooroordelen in data (I2.6); een taalmodel voorspelt wat past (I2.5); dictionaries, bestanden en functies (D1.10, D1.16, D1.18) |
 
 **Aansluiting op de buurlessen.** Gebruik de woorden van I2.2 tot en met I2.4 en I3.1: *model*, *knoppen* (gewichten en bias), *trainen*, *trainingsdata*, *testdata* en *overfitten*. De drie vragen komen uit I2.6. Slide 2 haalt de scores op trainingsdata en testdata uit I3.1 terug; in het verslag heet de testdata ook "andermans data".
@@ -42,7 +42,7 @@ De doelen komen op slide 6, nadat de klas twee verslagen heeft vergeleken.
 | 0:25 | Controle van begrip | 12 | Wisbordvraag over bewijs van eerlijkheid | Schrijft een letter op |
 | 0:27 | Begeleide inoefening | 13 | Loopt rond, tekent mijlpaal 1 af | Maakt het planblad |
 | 0:33 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Begint met de data |
-| 0:44 | Afsluiting | 15 en 16 | Exit-ticket, afsluiting van het thema | Schrijft het plan in drie zinnen |
+| 0:44 | Afsluiting | 15 en 16 | Exit-ticket, afsluiting | Schrijft het plan in drie zinnen |
 
 Het langste stuk uitleg achter elkaar is slide 10 en 11: 7 minuten, met daarna de wisbordvraag van slide 12.
 
@@ -86,12 +86,7 @@ Bij elke klik verschijnt de naam van een onderdeel: eerlijke test, fouten verkla
 
 **Slide 10, 4 minuten.** Maak hardop een plan voor "berichten in de klassenchat sorteren op sport en school". Eén regel per klik.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de drie vragen. Kan ik de regel opschrijven? Nee: 'training' hoort bij sport, maar 'de les' kan ook over gym gaan. Veel voorbeelden? Ja, ik kan er twintig maken. Wat kost een fout? Weinig: een bericht komt in de verkeerde map. Dus een model past." |
-| 2 | "Data: ik schrijf zelf twintig berichten en haal er twintig van een ander tweetal bij voor de test. Mijn berichten zijn allemaal van mij: dat zwakke punt moet in het verslag." |
-| 3 | "Test: de score op mijn eigen berichten én op die van het andere tweetal. Ik verwacht dat de tweede lager is. Bij elke fout kijk ik welke woorden het model de verkeerde kant op duwden." |
-| 4 | "Grens: twijfelt het model, dan zegt het 'weet ik niet' en kijkt een mens. En wie benadeelt het model? Berichten in een andere taal, of met veel typefouten." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Vier regels, en ik weet wat ik ga bouwen, testen en opschrijven." Stel daarna moment 2 op het wisbordje: "Het model geeft zekerheid 0,55. Geeft de toepassing een vast antwoord, of zegt hij 'weet ik niet zeker'?" (Weet ik niet zeker, zodat een mens kijkt.) Haakt de klas af, stel de drie vragen dan nog eens bij een tweede voorbeeld.
 
@@ -103,7 +98,7 @@ Slotzin: "Vier regels, en ik weet wat ik ga bouwen, testen en opschrijven." Stel
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Welk plan past volgens de drie vragen? | C (berichten sorteren op onderwerp) | 1 | Loop de drie vragen bij elk antwoord langs: kun je de regel opschrijven? |
 | 2 | 10 | Het model geeft zekerheid 0,55. Vast antwoord of "weet ik niet zeker"? | Weet ik niet zeker | 1 | Slide 10, klik 4: bij twijfel kijkt een mens |
-| 3 | 12 | "Het model is eerlijk." Welk bewijs hoort erbij? | A (de score per groep apart) | 2 | Terug naar slide 4, klik 3 en 4: wie benadeelt het model? |
+| 3 | 12 | "Het model is eerlijk." Welk bewijs hoort erbij? | A (de score per groep apart) | 2 | Zet op het bord: totaal 90% goed; zonder typefouten 98%, met typefouten 50%. Vraag: wie merkt dat het totaal iets verbergt? |
 
 - Controle 1, A en D (btw, tafels): daarvoor bestaat een vaste regel. B (een boete): grote gevolgen, dus een mens beslist (I2.6).
 - Controle 2, vast antwoord: de leerling denkt dat twijfel toegeven betekent dat het model mislukt is.
@@ -125,9 +120,9 @@ Klopt het plan niet, zeg dan wat ontbreekt en kom terug.
 | 1 Plan goedgekeurd | Planblad met de drie vragen, vier regels en de planning | In de les |
 | 2 Het model werkt | Eigen data, model getraind, de toepassing geeft een antwoord en een zekerheid | Inlevermoment 1 |
 | 3 Getest | Score op eigen en andermans data, minstens één fout verklaard | Inlevermoment 2 |
-| 4 Ingeleverd en besproken | Verslag, programma, data en logboek, plus een gesprek van 5 minuten | Inleverdatum |
+| 4 Ingeleverd en besproken | Verslag, programma, data en logboek, plus een gesprek van 6 minuten per tweetal | Inleverdatum |
 
-Spreek met de school twee inlevermomenten en een inleverdatum af in de weken na deze les. De inlevermomenten kunnen digitaal en kosten dan geen les. Het gesprek over de eigen code (vijf minuten) voer je met elke leerling apart: wijs twee regels aan (één eigen regel en één van de partner of met hulp) en vraag wat die regel doet, waarom hij er staat en wat er gebeurt als je hem verandert.
+Spreek met de school twee inlevermomenten en een inleverdatum af in de weken na deze les. De inlevermomenten kunnen digitaal en kosten dan geen les. Voer het gesprek over de eigen code per tweetal, in twee werklessen van 50 minuten na inlevermoment 2: 6 minuten per tweetal, samen ongeveer 1 uur en 25 minuten voor veertien tweetallen. Elke leerling legt twee regels uit (één eigen regel en één van de partner of met hulp): wat doet de regel, waarom staat hij er en wat gebeurt er als je hem verandert.
 
 ## Zelfstandig werken
 
@@ -143,7 +138,7 @@ Spreek met de school twee inlevermomenten en een inleverdatum af in de weken na 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | Planblad | synthese | Plan afmaken, route kiezen, mijlpaal 1 laten aftekenen | in de les | in de les |
-| Data maken | synthese | Eigen voorbeelden in het juiste formaat | minstens 8 per klasse, 45 minuten | minstens 12 per klasse, 60 minuten |
+| Data maken | synthese | Eigen voorbeelden in het juiste formaat | minstens 8 per soort, 45 minuten | minstens 12 per soort, 60 minuten |
 | Model en toepassing | synthese | Model trainen, toepassing met "weet ik niet zeker" schrijven | 45 minuten | 45 minuten |
 | Testen | verdieping | Testen op andermans data, één fout verklaren | 30 minuten | 45 minuten, met verwarringstabel en één verbetering |
 | Verslag | synthese | Het sjabloon op het werkblad invullen | 60 minuten | 75 minuten |
@@ -170,13 +165,14 @@ Wat je vaak ziet:
 
 Lees de briefjes na de les op vraag 1. Heeft minder dan 80% die goed, loop dan de plannen van die tweetallen na vóór het eerste inlevermoment. Wie "het model beslist" schrijft bij een probleem met grote gevolgen, spreek je dan aan.
 
-**Slide 16, 2 minuten.** Sluit het thema af: je hebt een model gebouwd, getest en beoordeeld. In die volgorde beoordeel je elk AI-systeem.
+**Slide 16, 2 minuten.** Havo is klaar met de theorie. Vwo krijgt nog één les. Vat samen: je hebt een model gebouwd, getest en beoordeeld. In die volgorde beoordeel je elk AI-systeem.
 
 ## Differentiatie havo/vwo
 
-- **Havo:** één route, minstens 8 eigen voorbeelden per klasse, een test op andermans data, één verklaarde fout, en in het verslag de data, de grens en één mogelijk vooroordeel. Route A gebruikt `leer.py` uit I3.1; bij route B is `model.py` af en schrijft de leerling de toepassing.
-- **Vwo:** daarbij minstens 12 voorbeelden per klasse, een verwarringstabel, onderzoeken wat er bij een andere drempel gebeurt, één verbetering met een meting, en in het verslag de score per groep en een voorstel voor toezicht door een mens.
-- **Extra (havo):** de drempel voor "weet ik niet zeker" verschuiven en meten wat er met de score en het aantal keer "weet ik niet" gebeurt.
+- **Havo:** één route, minstens 8 eigen voorbeelden per soort, een test op andermans data, één verklaarde fout, en in het verslag de data, de grens en één mogelijk vooroordeel. Route A gebruikt `leer.py` uit I3.1; bij route B is `model.py` af en schrijft de leerling de toepassing.
+- **Vwo:** daarbij minstens 12 voorbeelden per soort, een verwarringstabel, onderzoeken wat er bij een andere drempel gebeurt, één verbetering met een meting, en in het verslag de score per groep en een voorstel voor toezicht door een mens.
+- **Extra:** stap 6 op het werkblad: een invoer zoeken waarbij het model zeker is en toch fout zit.
+- **Ook voor havo:** de drempel voor "weet ik niet zeker" verschuiven en meten wat er met de score en het aantal keer "weet ik niet" gebeurt.
 - **Meer steun:** start vanuit `herken_tekening.py` (route A) of `herken_bericht.py` (route B) en maak alleen eigen data. Het verslag blijft verplicht.
 
 ## Misconcepties
@@ -193,9 +189,11 @@ Lees de briefjes na de les op vraag 1. Heeft minder dan 80% die goed, loop dan d
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (routes, planblad, mijlpalen, eisen, verslagsjabloon, regels voor hulp van een chatbot, controlelijst en logboek), één per tweetal.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per tweetal. Deel het uit na slide 5: het verslagsjabloon verklapt de ontdekking.
 - Bestanden bij deze les: [`model.py`](materiaal/model.py) (een model voor elke lijst getallen met doel 0 of 1), `tekst.py` (berichten omzetten in getallen), `herken_tekening.py` en `herken_bericht.py` (voorbeeldtoepassingen met "weet ik niet zeker"), en `berichten_voorbeeld.txt` en `berichten_test.txt` (berichten over sport en school). Route A gebruikt ook `leer.py` en `voorbeelden.txt` uit I3.1.
 - Een computer met Python 3.11 of nieuwer per tweetal. Er zijn geen extra bibliotheken nodig.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Zet de map `materiaal` en de inleverplek klaar in de elektronische leeromgeving (ELO).
+- Wie thuis geen computer heeft, werkt op school, bijvoorbeeld in de mediatheek. Spreek dat vooraf af.
 - De percentages op de dia's (95%, 70%, 98%, 71%) zijn voorbeelden.
 - Stem de inlevermomenten, gesprekken en weging voor het schoolexamen (PTA) vooraf af met de sectie.

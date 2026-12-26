@@ -21,9 +21,11 @@ De getallen in dit model horen bij geen echte ziekte.
 clicks: 1
 ---
 
-# random.random() < 0.15 is waar. Hoe vaak bij 1000 keer?
+# Hoe vaak is deze regel waar?
 
-Het gaat om een schatting. Schrijf de letter op je wisbordje.
+`random.random() < 0.15`
+
+Je probeert het 1000 keer. Schat het aantal.
 
 <Keuze :opties="['15 keer', '150 keer', '850 keer', '1000 keer']" :goed="1" />
 
@@ -92,7 +94,7 @@ clicks: 1
 
 <!--
 ONTDEKKEN (0:06 tot 0:08). Eerst voorspelt de klas: iedereen schrijft een letter en laat die nog niet zien. Als er tijd is, tekent iedereen ook de curve op het wisbordje.
-Ik ga pas na de simulatie naar de volgende slide, of laat de letter pas na de curves zien: dan is het een echte voorspelling.
+Niet klikken, anders staat het antwoord er al. Ik ga met de pijl omlaag naar slide 7. Na klik 1 daar kom ik even terug en klik ik het antwoord aan.
 Wie C kiest, vergeet dat mensen herstellen. Wie A kiest, vergeet dat er steeds minder gezonde mensen over zijn.
 -->
 
@@ -135,7 +137,7 @@ clicks: 3
 <Stagger :at="1">
 
 - De toestanden en overgangen noemen
-- De rij "nieuw" invullen
+- Eén dag met de hand naspelen
 - Concluderen waarom één run niet genoeg is
 
 </Stagger>
@@ -295,9 +297,9 @@ Brug: "Dit is een proef met het model. In R2.4 doen we er veel meer."
 clicks: 1
 ---
 
-# Vier van de 20 runs mislukten. Hoeveel bij 100 runs?
+# 4 van 20 runs komen niet op gang. Bij 100?
 
-Ongeveer hoeveel runs komen niet op gang?
+Hoeveel runs verwacht je ongeveer?
 
 <Keuze :opties="['0 tot 2', 'Ongeveer 20 tot 25', 'Ongeveer 50', 'Ongeveer 100']" :goed="1" />
 
@@ -310,20 +312,21 @@ Ik zeg erbij: "Eén run zegt weinig. Twintig is beter. Met 1000 weet je het veel
 
 ---
 
-# Draai nu zelf het model
+# Nu jij: draai zelf het model
 
 - Iedereen: opdracht 1 en 2
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
-- Klaar? Havo opdracht 3, vwo opdracht 4
+- Twee minuten alleen. Vast? Hint, buur, docent
+- Klaar? Havo 3, vwo 4, dan 5
+
+Thuis havo: 3. Thuis vwo: 4.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 6 goed gingen; anders doe ik eerst heel opdracht 1 klassikaal.
-Eerst doen we persoon 1 van opdracht 1a samen op het wisbordje, met hulpvragen ("Wat is de toestand van persoon 3 gisteren?", "Is 0,35 kleiner dan 0,4?", "In welke rij schrijf je het resultaat?"). Daarna werken ze zelf verder.
+Nu deel ik het werkblad uit. Eerst doen we persoon 1 van opdracht 1a samen op het wisbordje, met hulpvragen ("Wat is de toestand van persoon 3 gisteren?", "Is 0,35 kleiner dan 0,4?", "In welke rij schrijf je het resultaat?"). Daarna werken ze zelf verder.
 Het bestand epidemie.py staat klaar op de leeromgeving.
-Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 4 of 5).
+Ik zeg de zes punten: wat (opdracht 1 en 2, daarna de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint achter op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3, 4 of 5).
 Wie bij controle 5 of 6 een fout antwoord gaf, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 1 is op papier: een dag nalopen met gegeven getallen, ook terwijl de computers opstarten (4 minuten). Opdracht 2: epidemie.py openen en draaien, mislukte runs tellen (5 minuten, met opstarten).
 Opdracht 3 en 4 zijn voor wie klaar is, anders huiswerk (ongeveer 10 minuten).
@@ -335,7 +338,7 @@ Ik loop eerst langs wie bij controle 2 of 3 twijfelde.
 # Wat neem je mee uit deze les?
 
 1. Noem de drie toestanden
-2. Een besmette ontmoet een gezonde. Worp 0,31, KANS 0,15. Wat nu?
+2. Besmet ontmoet gezond. Worp 0,31, KANS 0,15. En dan?
 3. Waarom is één run niet genoeg?
 4. Wat snap je nog niet?
 

@@ -1,6 +1,8 @@
-# Werkblad D1.28: Recursie
+# Werkblad D1.28: Recursie: een functie die zichzelf aanroept
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je speelt een functie na die zichzelf aanroept, en je weet wanneer zo'n functie handig is.
 
 ## Opdracht 1: tel de blokjes van een trap
 
@@ -21,11 +23,13 @@ Werk met je buur, op papier. Een trap van hoogte 4 ziet er zo uit. De eerste kol
 
 ............................................................
 
-**c.** Hoe vond je b zo snel? Maak de zin af:
+**c.** Hoe vond je b zo snel? Maak de zinnen af:
+
+Een trap van hoogte 10 heeft ........ blokjes meer dan een trap van hoogte ........
 
 Het aantal blokjes in een trap van hoogte n is ........ plus het aantal blokjes in een trap van hoogte ........
 
-**d.** Stel dat niemand je een antwoord cadeau geeft. Bij welke hoogte weet je het aantal blokjes toch meteen, zonder te rekenen?
+**d.** Stel dat je van geen enkele trap het antwoord krijgt. Bij welke hoogte weet je het aantal blokjes toch meteen?
 
 ............................................................
 
@@ -49,8 +53,10 @@ Het aantal blokjes in een trap van hoogte n is ........ plus het aantal blokjes 
 | Woord | Betekenis | In `blokjes` |
 | --- | --- | --- |
 | recursieve functie | een functie die zichzelf aanroept | regel 4 roept `blokjes` aan |
-| basisgeval | de waarde van `n` waarbij de functie het antwoord meteen geeft, zonder zichzelf aan te roepen | regel 2 en 3 |
+| basisgeval | de waarde waarbij de functie zichzelf niet meer aanroept; vaak geeft hij dan meteen het antwoord | regel 2 en 3: `n` is 1 |
 | recursieve stap | de functie roept zichzelf aan met een waarde die dichter bij het basisgeval ligt | regel 4: `n - 1` |
+
+Een **kader** is het blok met de vakjes van één aanroep. De **bladwijzer** is de regel waar die aanroep wacht.
 
 Naspelen doe je met een tabel: eerst de vragen van boven naar beneden, dan de antwoorden van onder naar boven.
 
@@ -96,7 +102,7 @@ De faculteit van 4 is 4 × 3 × 2 × 1. Dat is het product van alle getallen van
 
 ............................................................
 
-## Opdracht 3: print voor of na de aanroep (basisroute)
+## Opdracht 3: print voor of na de aanroep (basisroute, 3d voor beide)
 
 Op papier. Teken bij elke vraag de stapel kaders.
 
@@ -130,7 +136,7 @@ tellen(3)
 
 ............................................................
 
-**d.** Wat komt er op het scherm?
+**d.** Beide routes. Wat komt er op het scherm?
 
 ```python
 def heen_en_terug(n):
@@ -144,7 +150,7 @@ heen_en_terug(2)
 
 ............................................................
 
-**e.** Deze drie functies hebben geen `return` en geen regel die begint met `if n == ...: return`. Waar zit hun basisgeval?
+**e.** Deze drie functies hebben geen `return`. Bij welke waarde van `n` roepen ze zichzelf niet meer aan? Dat is hun basisgeval.
 
 ............................................................
 
@@ -178,7 +184,7 @@ def som_even(n):
 | --- | --- | --- |
 | | | |
 
-**c.** Wat gebeurt er bij `omhoog(3)`?
+**c.** Alleen de basisroute. Wat gebeurt er bij `omhoog(3)`?
 
 ```python
 def omhoog(n):
@@ -258,7 +264,7 @@ doos = [5, [2, 3], [1, [4, 6]]]
 
 Test: `som_alles(doos)` moet 21 geven, `som_alles([1, 2, 3])` moet 6 geven en `som_alles([])` moet 0 geven.
 
-**d.** Waar zit in jouw functie het basisgeval?
+**d.** Bij welke dozen roept jouw functie zichzelf niet aan? Dat is het basisgeval.
 
 ............................................................
 
@@ -268,7 +274,7 @@ Test: `som_alles(doos)` moet 21 geven, `som_alles([1, 2, 3])` moet 6 geven en `s
 
 **f.** Schrijf een functie `diepte(doos)` die teruggeeft hoeveel lagen diep de dozen gaan. `diepte([1, 2])` is 1, `diepte(doos)` is 3.
 
-## Opdracht 7: tel de aanroepen van Fibonacci (verdiepingsroute)
+## Opdracht 7: tel de aanroepen van Fibonacci (extra)
 
 De rij van Fibonacci begint met 1 en 1. Elk volgend getal is de som van de twee ervoor: 1, 1, 2, 3, 5, 8, ...
 
@@ -306,3 +312,23 @@ def fib(n):
 **h.** Wat zegt dit over de keuze tussen een lus en recursie?
 
 ............................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat is er bij hoogte 10 nieuw, vergeleken met hoogte 9?
+- **Opdracht 1, hint 2.** Bij c: tel voor hoogte 4 de laatste kolom en de rest van de trap apart.
+- **Opdracht 2, hint 1.** Leg de code van `faculteit` naast die van `blokjes`. Wat is hetzelfde?
+- **Opdracht 2, hint 2.** Bij d: de tweede rij begint met `faculteit(3)`. Vul eerst alle vragen in, van boven naar beneden.
+- **Opdracht 3, hint 1.** Teken voor elke aanroep een kader. Wat doet dat kader als eerste: printen of aanroepen?
+- **Opdracht 3, hint 2.** Bij b: `tellen(3)` roept eerst `tellen(2)` aan. De `print(3)` moet dus wachten.
+- **Opdracht 4, hint 1.** Schrijf de waarden van `n` op die na elkaar komen. Waar stopt het?
+- **Opdracht 4, hint 2.** Bij b: begin met 5 en trek er steeds 2 af. Kom je op 0?
+- **Opdracht 5, hint 1.** Kijk naar `blokjes`. Wat wordt jouw basisgeval, en wat jouw stap?
+- **Opdracht 5, hint 2.** Begin met `if n == 0:` en daaronder `return 1`.
+- **Opdracht 6, hint 1.** Wat doe je als `ding` een getal is? En wie kan een kleinere doos optellen?
+- **Opdracht 6, hint 2.** Begin met `totaal = 0` en `for ding in doos:`, en daarbinnen een `if` met `type(ding) == list`.
+- **Opdracht 6, hint 3.** Speel je functie na met alleen de binnenste doos. Wat komt eruit, en waar heb je dat nodig?
+- **Opdracht 7, hint 1.** Zet onder `fib(5)` eerst `fib(4)` en `fib(3)`. Wat roept elk daarvan aan?
+- **Opdracht 7, hint 2.** Bij f: onthoud steeds alleen de laatste twee getallen van de rij.

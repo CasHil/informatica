@@ -104,6 +104,8 @@ R₀ (het basisreproductiegetal) is het gemiddelde aantal nieuwe besmettingen do
 
 **b.** (T2) Uitvoer (seed, piek, ziek geweest): 1 57 100, 2 64 100, 3 1 2, 4 42 100, 5 57 100, 6 51 100, 7 1 1, 8 68 100, 9 45 99, 10 49 99. De piek wordt veel hoger (42 tot 68 in plaats van 24 tot 36) en bijna iedereen is ziek geweest (99 of 100). Mensen blijven langer besmet en besmetten dus meer anderen. Seed 3 en 7 komen nog steeds niet op gang: toeval in de eerste dagen.
 
+**c.** (I) Ongeveer `KANS = 0.075`, de helft. Dan zijn de pieken 27 tot 43. Twee keer zo lang besmet en half zo grote kans heffen elkaar ongeveer op: een besmette besmet gemiddeld evenveel mensen. De epidemie duurt wel langer per persoon.
+
 ## Exit-ticket
 
 1. (R) Vatbaar (gezond), besmet, hersteld (doel 1). Veelgemaakte antwoorden: gezond, ziek, dood (de dood zit niet in het model), of de Engelse letters S, I en R zonder de woorden.

@@ -1,4 +1,4 @@
-# Antwoorden K1.1: Waar of onwaar
+# Antwoorden K1.1: AND, OR en NOT: rekenen met waar en onwaar
 
 Alle tabellen zijn nagerekend met Python (`and`, `or`, `not` over alle standen).
 
@@ -38,7 +38,7 @@ Veelgemaakte fout: bij doos 2 de laatste rij op 0 zetten ("het een of het ander"
 
 **a.** (T1) 1 AND NOT 1, dan 1 AND 0, uitkomst **0**.
 
-**b.** (T1) NOT 0 AND NOT 0, dan 1 AND 1, uitkomst **1**.
+**b.** (T2) NOT B is 0. Dan AND: 1 AND 0 is 0. Dan OR: 1 OR 0 is **1**. Wie eerst de OR rekent, krijgt 0.
 
 **c.** (T2) NOT (1 AND 0), dan NOT 0, uitkomst **1**.
 
@@ -95,6 +95,8 @@ True True False
 **b.** (T1) Bijvoorbeeld `A AND B` (0 0 0 1), `A OR B` (0 1 1 1), `NOT (A OR B)` (1 0 0 0), `A AND NOT B` (0 0 1 0) en `A OR NOT B` (1 0 1 1).
 
 **c.** (I) Ja: `(A OR B) AND NOT (A AND B)` uit opdracht 4c geeft 0 1 1 0.
+
+**d.** (I) Maak voor elke rij met een 1 een stukje dat alleen daar 1 is: A en B met AND, met NOT voor de letter die 0 is. Zet de stukjes aan elkaar met OR. Voor 1 0 0 1: `(NOT A AND NOT B) OR (A AND B)`. De kolom 0 0 0 0 heeft geen rij met een 1; neem dan `A AND NOT A`.
 
 ## Exit-ticket
 

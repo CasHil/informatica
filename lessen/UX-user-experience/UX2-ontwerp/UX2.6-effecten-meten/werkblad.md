@@ -1,6 +1,8 @@
-# Werkblad UX2.6: Effecten meten
+# Werkblad UX2.6: Meten wat je ontwerp doet
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je zoekt uit welke versie van een app beter is, en hoe zeker dat is.
 
 > **Zo gebruik je de schudtest.** Je schudt alle uitkomsten van A en B in één pot, deelt ze opnieuw in twee groepen en telt hoe vaak toeval een verschil geeft dat minstens zo groot is als het echte. Dat deel is de **toevalskans**. De docent deelt `schudtest.py` en `schudscores.py` uit. Gebruik `schudtest.py` voor uitkomsten als gelukt of niet (nullen en enen), en `schudscores.py` voor cijfers. Bovenin het bestand verander je alleen de getallen. De uitvoer wijkt bij elke run een beetje af; dat hoort. Ligt de toevalskans onder 5% (0,05), dan is het verschil aangetoond; anders is het niet aangetoond.
 
@@ -71,7 +73,7 @@ Een team meet 20 verschillende dingen aan twee versies die precies hetzelfde zij
 
 **d.** Wat doe je vooraf om dat te voorkomen? ........................................................
 
-## Opdracht 6: kies maten voor een app die jij gebruikt
+## Opdracht 6: kies maten voor een app die jij gebruikt (extra)
 
 Deze opdracht maak je thuis. Kies een app en een ontwerpkeuze in die app.
 
@@ -84,3 +86,22 @@ Deze opdracht maak je thuis. Kies een app en een ontwerpkeuze in die app.
 | Voelen | | |
 
 **b.** Welke maat is je hoofdmaat, en welke je tegenmaat? Hoofdmaat: ........................ Tegenmaat: ........................
+
+**c.** Bedenk hoe de maker je hoofdmaat omhoog kan krijgen terwijl de app voor jou slechter wordt. Ziet je tegenmaat dat? ........................
+
+........................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Bij b: wat telt elke maat precies, en op welk moment?
+- **Opdracht 2, hint 1.** Reken eerst de som van A uit en daarna die van B.
+- **Opdracht 2, hint 2.** Bij d: begin met "Toeval geeft zo'n verschil in ... van de rondes."
+- **Opdracht 3, hint 1.** Heb je de getallen bovenin het bestand veranderd en opgeslagen?
+- **Opdracht 3, hint 2.** Bij d: kijk in het bestand welk getal van welk getal wordt afgetrokken.
+- **Opdracht 4, hint 1.** Neem uit opdracht 3 de woorden "aangetoond" of "niet aangetoond" over.
+- **Opdracht 5, hint 1.** Bij a: als er niets verschilt, hoe vaak zit de toevalskans dan onder 5%?
+- **Opdracht 5, hint 2.** Bij c: vergelijk wat de lezer te horen krijgt met je antwoord bij a.
+- **Opdracht 6, hint 1.** Kies één knop of melding. Wat wil de maker dat je daar doet?
+- **Opdracht 6, hint 2.** Bij c: denk aan meldingen, vinkjes die al aanstaan en opzeggen.

@@ -3,7 +3,7 @@
     "component": "DagSpoor",
     "slug": "een-dag-in-een-epidemie",
     "titel": "Een dag in een epidemie",
-    "intro": "Acht mensen zijn **gezond**, **besmet** of **hersteld**. De bovenste rij is gisteren; in de onderste rij komt vandaag. Klik op **Volgende** en volg elke besmette persoon.",
+    "intro": "Wie is er morgen besmet? De bovenste rij is gisteren, de onderste rij is vandaag. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Gezond, besmet, hersteld",
@@ -42,7 +42,7 @@
     "component": "EpidemieCurves",
     "slug": "een-epidemie-in-een-grafiek",
     "titel": "Een epidemie in een grafiek",
-    "intro": "Honderd mensen, van wie er één besmet is. Elke besmette ontmoet per dag vier mensen, met 15% kans om een gezonde te besmetten, en herstelt met 20% kans per dag. Klik op **Volgende**: eerst één run, daarna steeds meer runs met dezelfde regels.",
+    "intro": "Hoe verloopt een ziekte onder honderd mensen? Eén van hen is besmet. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Run",

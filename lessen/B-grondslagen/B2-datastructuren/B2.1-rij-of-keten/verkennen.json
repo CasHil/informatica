@@ -10,7 +10,7 @@
         "uitleg": "Een stukje dat zegt waar iets anders staat. Zoals een pijl op een bordje die naar de volgende plek wijst."
       }
     ],
-    "intro": "In een **keten** zit elke naam in een eigen **knoop**, en elke knoop weet alleen welke knoop er na hem komt. Hier zie je een keten van vijf namen. Ga met **Volgende** door de stappen: bij elke stap licht een onderdeel op.",
+    "intro": "Hoe weet een keten wie er na wie komt? Je ziet een keten van vijf namen. Klik op **Start** en daarna op **Volgende**: steeds licht een onderdeel op.",
     "opdrachten": [
       {
         "vraag": "Wat zit er in een knoop?",
@@ -54,7 +54,7 @@
         "uitleg": "Het ene vaste punt van een keten: hij wijst naar de eerste knoop."
       }
     ],
-    "intro": "Yara moet voorin, voor Sam. Boven zie je de **rij** met genummerde vakjes, daaronder de **keten**. Een element verplaatsen, een knoop maken of een wijzer aanpassen is één stap; ga met **Volgende** door de stappen en vergelijk het aantal stappen.",
+    "intro": "Wie heeft het meeste werk als Yara voordringt? Boven zie je de **rij**, onder de **keten**. Klik op **Start** en daarna op **Volgende**, en tel de stappen.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst hoeveel stappen het kost om Yara voorin te zetten, bij de rij en bij de keten. Klik daarna naar het eind.",
@@ -94,7 +94,7 @@
         "uitleg": "Het stukje in een knoop dat zegt welke knoop er daarna komt."
       }
     ],
-    "intro": "Je wilt het element met index 4 uit een lijst namen halen. Boven staat de **rij**, onder de **keten**; elk vakje of elke knoop bekijken is één stap. Ga met **Volgende** door de stappen en kijk wie het snelst is.",
+    "intro": "Wie vindt de vijfde naam het snelst? Boven staat de **rij**, onder de **keten**. Klik op **Start** en daarna op **Volgende**, en tel de stappen.",
     "opdrachten": [
       {
         "vraag": "Hoeveel stappen kost het bij de rij, en hoeveel bij de keten?",
@@ -126,7 +126,7 @@
         "uitleg": "Een lijst waarin elke naam in een knoop zit, en elke knoop wijst naar de volgende. De kop wijst naar de eerste."
       }
     ],
-    "intro": "Mila moet in een lijst van vijf namen komen, vlak na Noor. In de **rij** schuiven namen op; in de **keten** zoek je eerst de plek en pas je daarna twee wijzers aan. Ga met **Volgende** door de stappen en let op het aantal stappen.",
+    "intro": "Wat kost het om Mila na Noor te zetten? Je ziet de **rij** en de **keten**. Klik op **Start** en daarna op **Volgende**, en tel de stappen.",
     "opdrachten": [
       {
         "vraag": "Hoeveel stappen kost het bij de rij, en waar zit het werk?",
@@ -165,7 +165,7 @@
         "uitleg": "Een vakje of knoop bekijken, een naam verplaatsen, een knoop maken of een wijzer aanpassen telt elk als één stap."
       }
     ],
-    "intro": "Een lijst van 1000 namen staat in een **rij** of in een **keten**. De tabel toont voor drie taken hoeveel stappen elk nodig heeft. Bedenk het getal bij het vraagteken en klik dan op **Volgende**.",
+    "intro": "Wie wint bij 1000 namen: de rij of de keten? De tabel toont de stappen voor drie taken. Bedenk elk getal en klik dan op **Start** of **Volgende**.",
     "onderschriften": [
       "Drie taken, twee manieren om 1000 namen te bewaren. Alle vakjes zijn nog verborgen.",
       "Index 500 opvragen in een rij: 1 stap. Je springt direct naar vakje 500.",

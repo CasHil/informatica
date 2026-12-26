@@ -1,4 +1,4 @@
-# Antwoorden H1.6: Regels bewaken
+# Antwoorden H1.6: Sleutels en regels: fouten in een database tegenhouden
 
 Alle meldingen zijn uitgevoerd met `bouw.py` en `sqlite3` (met `PRAGMA foreign_keys = ON`). Een andere SQLite-versie kan een melding iets anders formuleren; de oorzaak is dezelfde.
 
@@ -106,7 +106,7 @@ CREATE TABLE uitleningen (
 
 **c.** `UNIQUE constraint failed: bezoekers.email`.
 
-**d.** Een tabel heeft één primaire sleutel, maar meer kolommen kunnen `UNIQUE` zijn. Een `UNIQUE`-kolom mag in SQLite bovendien meer keren leeg zijn, als je er geen `NOT NULL` bij zet.
+**d.** `UNIQUE` bij twee kolommen lukt. Bij `PRIMARY KEY` op twee kolommen meldt SQLite `table "..." has more than one primary key`. Een tabel heeft dus één primaire sleutel, maar meer kolommen kunnen `UNIQUE` zijn. Een `UNIQUE`-kolom mag in SQLite bovendien meer keren leeg zijn, als je er geen `NOT NULL` bij zet.
 
 **e.** `CHECK constraint failed: datum LIKE '____-__-__'`.
 
@@ -131,6 +131,8 @@ CREATE TABLE kaartjes (
 **b.** `FOREIGN KEY constraint failed`.
 
 **c.** Eerst Zomerfestival (2026-07-04) in `concerten` en Sam (Laan 12) in `bezoekers`, dan het kaartje.
+
+**d.** (extra) Ja. Bijvoorbeeld een bezoeker met een lege tekst als naam: `INSERT INTO bezoekers (bezoeker, adres) VALUES ('', 'Laan 12');`. Dat lukt, want `''` is niet `NULL`. Andere goede voorbeelden: een concert met datum `gisteren`, of twee keer een kaartje voor Sam bij hetzelfde concert. Een goed antwoord noemt ook de regel die ontbreekt, zoals `CHECK` of `UNIQUE`.
 
 ## Exit-ticket
 

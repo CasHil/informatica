@@ -10,8 +10,8 @@ Vijftig vissen die groeien en eten, een recept met vaste stappen, een berg metin
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | J1.7 Eén probleem, drie paradigma's |
-| **Volgende les** | J2.2 Practicum: een programma in een nieuw paradigma |
+| **Vorige les** | J1.7 Eén programma in drie paradigma's |
+| **Volgende les** | J2.2 Practicum: een programma omzetten naar een ander paradigma |
 | **Voorkennis** | de drie paradigma's imperatief, functioneel en objectgeoriënteerd, en waarin ze verschillen: wat er verandert en waar de regel staat (J1.7); een nieuwe eis die in elk programma ergens anders ingrijpt (J1.7, de fles); functies zonder bijwerkingen, `map` en `filter` (J1.2, J1.3); klasse, object, polymorfie (J1.5, J1.6); een lijst van dictionaries (D1.17) |
 
 **Aansluiting.** De termen komen uit J1.1 tot en met J1.7: paradigma, toestand, bijwerking, `map` en `filter`, klasse, subklasse, polymorfie en "overheerst". Het logische paradigma (J1.8, alleen vwo) komt niet voor. De keuzekaart is nieuw; J2.2 en J2.3 gebruiken hem.
@@ -87,14 +87,7 @@ Vraag daarna mondeling: "`leden = [{"naam": "Sam"}, {"naam": "Noor"}]`. Wat geef
 
 **Slide 9, 7 minuten.** De keuzekaart voor de bibliotheek, één klik per zin.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst het probleem in één zin: leden lenen boeken en brengen ze terug. Blijft er iets bestaan dat verandert? Ja: een boek is uitgeleend of staat in de kast." |
-| 2 | "Dus ik kies objectgeoriënteerd, omdat elk boek een status heeft die verandert. Een keuze zonder 'omdat' is een gok." |
-| 3 | "Wat levert het op? Wijzigbaar: komt er een dvd bij, dan maak ik één klasse erbij en blijft de rest staan." |
-| 4 | "Wat kost het? Meer regels vooraf. Voor drie boeken is een lijst met dictionaries genoeg. Een keuze waar niets tegenover staat, is geen afweging." |
-
-Noem bij klik 4 ook het alternatief: imperatief met een lijst van dictionaries kan, maar dan staan de uitleenregels verspreid in de lussen. Vwo herkent de afweging uit J1.7 opdracht 4c (veertig soorten producten).
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -103,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Vijftig vissen groeien, eten en sterven: welk paradigma? | C (objectgeoriënteerd) | 1 | Terug naar slide 7: "Wat blijft bestaan en verandert?" |
-| 2 | 11 | "Een nieuwe eis is één klasse erbij": welk criterium? | A (wijzigbaar) | 2 | Drie zinnen op het bord; de klas noemt het criterium |
+| 2 | 11 | "Een nieuwe eis kost één klasse extra": welk criterium? | A (wijzigbaar) | 2 | Drie zinnen op het bord; de klas noemt het criterium |
 | 3 | 13 | Welk argument is zwak? | D (nieuwer) | 3 | Slide 12 nog eens, met een voorbeeld per argument |
 | 4 | 14 | Sensoren: paradigma, twee criteria en nadeel | Functioneel, testbaar en begrijpelijk, een echt nadeel | 1 en 2 | Maak opdracht 2 samen, zin voor zin |
 
@@ -124,7 +117,7 @@ Imperatief is ook goed, als de reden klopt.
 
 ## Zelfstandig werken
 
-**Slide 15, 10 minuten.** Begin pas als moment 3 en 4 goed gingen; maak anders eerst opdracht 2 klassikaal. De slide noemt de routes. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst de buur, dan jij. Alles is op papier.
+**Slide 15, 10 minuten.** Begin pas als moment 3 en 4 goed gingen; maak anders eerst opdracht 2 klassikaal. De slide noemt de routes. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint achter op het werkblad, dan de buur, dan jij. Alles is op papier.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -147,7 +140,7 @@ Wie bij moment 3 of 4 fout had, maakt eerst met jou 3a. Wat je vaak ziet, en wat
 
 1. Een app volgt zestig bankrekeningen. Welk paradigma? Eén reden. (doel 1; objectgeoriënteerd, want elke rekening heeft een saldo dat verandert)
 2. Noem twee criteria en één nadeel van je keuze. (doel 2)
-3. "Het is sneller." Wat zeg je daarop? (doel 3; een zwak argument: snelheid hangt vooral af van het algoritme)
+3. Iemand zegt: "Het is sneller." Wat antwoord je? (doel 3; een zwak argument: snelheid hangt vooral af van het algoritme)
 
 Na de les: vraag 2 met nadeel … %, zonder nadeel … %. Is minder dan 80% goed, begin J2.2 dan met de keuzekaart van de bibliotheek en laat de klas het nadeel aanwijzen. Vooruitblik: volgende les zet je een programma om naar een ander paradigma, met de uitvoer als vangnet.
 
@@ -170,7 +163,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4; het kader na opdracht 1 is uitleg voor daarna.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket, de gesorteerde exit-tickets van J1.7.
 - Geen computers nodig; de les toont geen code.
 - Slide 4 is interactief en werkt met klikken. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.

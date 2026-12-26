@@ -14,8 +14,8 @@ const stap = useStap(props)
 // x: werk voor ons (0 weinig, 1 veel). y: last voor de gebruiker (0 weinig, 1 veel).
 const items = [
   { t: 'Melk met hoofdletter is onbekend', x: 0.08, y: 0.92 },
-  { t: '3 pakken laat het programma stoppen', x: 0.14, y: 0.77 },
-  { t: 'Menu zegt levering, niet gekocht', x: 0.02, y: 0.6 },
+  { t: '3 pakken laat het programma stoppen', x: 0.14, y: 0.755 },
+  { t: 'Menu zegt levering, niet gekocht', x: 0.02, y: 0.59 },
   { t: 'Zoekfunctie voor 80 producten', x: 0.62, y: 0.82 },
   { t: 'Menu in kleur', x: 0.1, y: 0.1 },
   { t: 'Bestellijst automatisch mailen', x: 0.62, y: 0.2 },

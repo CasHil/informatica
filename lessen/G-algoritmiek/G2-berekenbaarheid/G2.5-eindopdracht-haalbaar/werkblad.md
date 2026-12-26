@@ -1,6 +1,8 @@
-# Werkblad G2.5: Eindopdracht: is dit probleem haalbaar?
+# Werkblad G2.5: Eindopdracht: is dit probleem haalbaar voor een computer?
 
 Naam: ______________________  Klas: __________  Spoor van mijn meetkaart: A rondreis / B rugzak
+
+**Dit leer je.** Je geeft advies: kan een computer dit, hoe lang duurt het, en wat weet je niet?
 
 Je schrijft een advies aan drie mensen: Yara, Sam en Noor. Schrijf je antwoorden op dit werkblad; je levert het aan het eind in. Je meetkaart van het practicum heb je erbij, en een rekenmachine mag. Je schrijft je **eigen** advies, ook als je het practicum samen deed.
 
@@ -13,7 +15,7 @@ Je hebt 25 minuten. Begin na 4 minuten aan casus 2, na 14 minuten aan casus 3 en
 
 > **Zo schrijf je een advies.** Een advies heeft vier zinnen: de soort, de cijfers, je advies en wat je niet zeker weet. Dit is het advies voor Daan uit de les, die een toetsrooster voor 40 vakken wil:
 >
-> 1. **Soort.** Dit is een kleurprobleem. Alles proberen is te traag.
+> 1. **Soort.** Te traag: dit is een kleurprobleem en alles proberen duurt jaren.
 > 2. **Cijfers.** 5⁴⁰ roosters, ongeveer 9 × 10²⁷. Bij 10⁹ per seconde ongeveer 3 × 10¹¹ jaar.
 > 3. **Advies.** Gebruik een gulzige regel: elk vak het eerste tijdstip dat nog vrij is.
 > 4. **Niet zeker.** Ik heb niet gemeten hoe goed die regel is.
@@ -37,21 +39,21 @@ Je hebt 25 minuten. Begin na 4 minuten aan casus 2, na 14 minuten aan casus 3 en
 
 ## Casus 1: Yara (4 minuten)
 
-Yara heeft 100 000 scores en wil weten of er twee dezelfde in zitten. Ze wil elk paar scores vergelijken. Het aantal paren is ongeveer n × n gedeeld door 2.
+Yara heeft 200 000 scores en wil weten of er twee dezelfde in zitten. Ze wil elk paar scores vergelijken. Het aantal paren is ongeveer n × n gedeeld door 2.
 
 **a.** Reken uit hoeveel paren dat ongeveer zijn. ............................
 
 **b.** Reken uit hoeveel seconden dat duurt bij 10⁹ vergelijkingen per seconde. ............................
 
-**c.** Schrijf je advies aan Yara in vier zinnen. Begin zo: "Dit is een probleem van de soort ... ."
+**c.** Schrijf je advies aan Yara in vier zinnen. Begin zo: "Dit is haalbaar / te traag / onmogelijk, want ..."
 
 ............................................................................................
 
 ............................................................................................
 
-### Een miljoen scores (vwo)
+### Twee miljoen scores (vwo)
 
-Yara krijgt later 1 miljoen scores.
+Yara krijgt later 2 miljoen scores.
 
 **d.** Reken uit hoeveel keer zoveel paren dat zijn, en hoeveel seconden het vergelijken dan duurt.
 
@@ -70,13 +72,13 @@ Sam rijdt als fietskoerier en wil iedere ochtend het beste antwoord op één vra
 
 Je vier antwoorden hieronder samen zijn je advies aan Sam.
 
-**a.** Schrijf op welke soort probleem dit is.
+**a.** Kies: haalbaar, te traag of onmogelijk. Welk bekend probleem is het?
 
 ............................................................................................
 
 **b.** Reken met je meetkaart uit hoe lang alles proberen duurt.
 
-- Spoor A: tijd bij 20 adressen = jouw tijd bij je grootste n × (19! gedeeld door (n − 1)! van je grootste n). Gebruik de hulpgetallen.
+- Spoor A: tijd bij 20 adressen = jouw tijd bij je grootste n × (19! gedeeld door (n − 1)! van je grootste n). Gebruik de hulpgetallen. Het programma telt elke ronde twee keer, heen en terug. Daarom 19! en niet 19! : 2.
 - Spoor B: tijd bij 50 pakketten = jouw tijd bij je grootste n × 2 voor elk voorwerp erbij. Van 20 naar 50 voorwerpen is dat 2³⁰ keer zoveel.
 
 Mijn rekensom: ......................................................................................
@@ -91,25 +93,25 @@ Uitkomst, in jaren: ............................
 
 ............................................................................................
 
-**Schrijfframe (mag je gebruiken).** Dit is een probleem van de soort ... Alles proberen duurt bij ... zo'n ... jaar. Ik adviseer ... Op mijn kaarten of sets was dat gemiddeld ... %. Ik weet niet ... .
+**Schrijfframe (mag je gebruiken).** Dit is haalbaar / te traag / onmogelijk, want ... Alles proberen duurt bij ... zo'n ... jaar. Ik adviseer ... Op mijn kaarten of sets was dat gemiddeld ... %. Ik weet niet ... .
 
 Mijlpaal 4: de docent stelt je een vraag. Schrijf de vraag op: ......................................
 
 ### Een snellere computer (vwo)
 
-**e.** Sam krijgt een computer die 1000 keer zo snel is. Reken uit hoeveel adressen of pakketten extra hij dan aankan in dezelfde tijd. Je deed dit in het practicum, stap 2f.
+**e.** Sam krijgt een computer die 1000 keer zo snel is. Hoeveel adressen of pakketten kan hij dan extra aan in dezelfde tijd? Gebruik je antwoord van G2.4, 2f.
 
 ............................................................................................
 
-**f.** Leg uit waarom die snellere computer Sam toch niet echt helpt.
+**f.** (extra) Leg uit waarom die snellere computer Sam toch niet echt helpt.
 
 ............................................................................................
 
-**g.** De gulzige regel doet ongeveer n × n stappen, alles proberen (n − 1)! of 2ⁿ. Schrijf voor jouw n (20 of 50) beide getallen op.
+**g.** (extra) De gulzige regel doet ongeveer n × n stappen, alles proberen (n − 1)! of 2ⁿ. Schrijf voor jouw n (20 of 50) beide getallen op.
 
 ............................................................................................
 
-**h.** Reken uit hoeveel keer zoveel stappen alles proberen doet. ............................
+**h.** (extra) Reken uit hoeveel keer zoveel stappen alles proberen doet. ............................
 
 ## Casus 3: Noor (7 minuten)
 
@@ -121,7 +123,7 @@ Je antwoorden a tot en met d zijn samen je advies aan Noor. Antwoord d zegt wat 
 
 ............................................................................................
 
-**b.** Leg uit waarom, zodat Noor het begrijpt. Gebruik de woorden van de les over het stopprobleem: stopprobleem, onberekenbaar en tegenspraak.
+**b.** Leg uit waarom, zodat Noor het begrijpt. Gebruik de woorden stopprobleem en onberekenbaar.
 
 ............................................................................................
 
@@ -183,3 +185,15 @@ Je cijfer voor thema G komt uit het practicum (je meetkaart, samen met je partne
 | Uitleggen | je legt uit waar een getal vandaan komt | 10 |
 
 Niveau 3 haal je door verder te denken dan de vraag: een gevolg, een verband of een eerlijke beperking.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Casus 1, hint 1.** Vul voor n het aantal scores in: n × n, gedeeld door 2.
+- **Casus 1, hint 2.** Seconden zijn het aantal paren gedeeld door 10⁹.
+- **Casus 2, hint 1.** Kijk op je meetkaart bij regel 1: welke n en welke tijd heb je gemeten?
+- **Casus 2, hint 2.** Bereken eerst hoeveel keer zoveel werk het is. Vermenigvuldig dat met je tijd.
+- **Casus 2, hint 3.** Seconden naar jaren: deel door 31 500 000.
+- **Casus 3, hint 1.** Welk probleem uit de les over `dwars` lijkt op de vraag van Noor?
+- **Casus 3, hint 2.** Bij c: wat kun je doen als je niet oneindig wilt wachten?

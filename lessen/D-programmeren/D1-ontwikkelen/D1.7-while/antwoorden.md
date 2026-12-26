@@ -20,6 +20,7 @@ Regel 6 blijft leeg. Het programma print: **4**.
 Veelgemaakte fouten:
 
 - 3: gestopt bij 95. De vraag is `saldo < 100`, en 95 is kleiner dan 100. Er komt dus nog een ronde.
+- 3: midden in het blok gestopt zodra `saldo` 110 is. De computer maakt het blok eerst af, dus er komt nog 1 bij `weken`.
 - 5: de vraag die "niet waar" oplevert, is meegeteld als ronde. Na die vraag wordt het blok niet uitgevoerd, dus het is geen ronde.
 - 110: dat is het saldo. Het programma print `weken`.
 
@@ -150,7 +151,7 @@ Uitvoer: `Na 24 jaar heb je 2032.794106460404 euro.` Het antwoord is **24 jaar**
 
 **d.** (I) Het programma stopt nooit. `saldo * 1.00` is gelijk aan `saldo`, dus het vakje verandert niet en `saldo < 2000` blijft waar. Er staat wel een stap in het blok, maar die verandert niets aan het antwoord op de vraag.
 
-**e.** (I) Het aantal rondes hangt af van het percentage en volgt niet direct uit de code. Je moet de rondes uitvoeren om het te weten. Bij een tellus zie je het aantal rondes aan start, voorwaarde en stap. (Met wiskunde kan het hier wel: 1,03 tot de macht n moet minstens 2 zijn. Dat reken je uit met een logaritme.)
+**e.** (I) Bij een tellus zie je het aantal rondes aan start, voorwaarde en stap. Hier staat het niet in de code: de lus stopt als het saldo hoog genoeg is. Met machten kun je het toch uitrekenen. 1,03 tot de macht 23 is ongeveer 1,97 en 1,03 tot de macht 24 ongeveer 2,03. Dus zijn het 24 rondes.
 
 ## Opdracht 7
 

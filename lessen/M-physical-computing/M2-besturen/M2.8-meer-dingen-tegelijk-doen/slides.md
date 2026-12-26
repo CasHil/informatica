@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.8 Meer dingen tegelijk doen"
-info: Informatica vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
+title: "M2.8 Meer taken tegelijk op één processor"
+info: Informatica vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---
 
-# Meer dingen tegelijk doen
+# Meer taken op één processor
 
-Eén processor, drie taken
+Hoe mis je niets terwijl je iets anders doet?
 
 <!--
-Les M2.8 (alleen vwo). Vorige les in het thema: M2.7 Soepel regelen. Dit is de laatste les van thema M.
+Les M2.8 (alleen vwo). Vorige les in het thema: M2.7 Soepel regelen: een kamer op precies 20 graden. Dit is de laatste les van thema M.
 Klaarleggen: wisbordjes en stiften, werkblad M2.8 (één per leerling), exit-tickets, computers met Thonny en de map materiaal/ (sim_microbit.py, taken_wereld.py en taken_1 tot en met taken_4). Een micro:bit is niet nodig.
 -->
 
@@ -22,7 +22,7 @@ clicks: 1
 
 # Je drukt 0,2 seconde. Ziet het programma het?
 
-Het programma doet `sleep(1000)` en kijkt daarna met `button_a.is_pressed()` (waar zolang je de knop vasthoudt). Schrijf de letter.
+Het programma doet `sleep(1000)` en kijkt daarna met `button_a.is_pressed()` (waar zolang je de knop vasthoudt).
 
 <Keuze :opties="['Meteen', 'Na hooguit een seconde', 'Misschien helemaal niet', 'Altijd, want de micro:bit onthoudt het']" :goed="2" />
 
@@ -109,9 +109,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: wat sleep een andere taak kost
-- Schrijven: elke taak een eigen klok
-- Opknippen: een trage taak in toestanden
+- Uitleggen wat wachten een andere taak kost
+- Meer taken in één programma schrijven
+- Een trage taak in stukken knippen
 
 </Stagger>
 
@@ -307,20 +307,23 @@ Mondeling erachteraan: "Is `sleep(750)` een toestand?" Goed: nee, `meting_bezig 
 
 # Eerst samen, daarna zelf
 
-- Basis: 1f, 1g, 2, 3a. Verdieping: 1f, 1g, 2, 4
-- Alleen werken, eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Maak opdracht 6
+Vragen over 1340, variabelen, één seconde en taak A goed? Doe de verdieping. Anders de basis.
+
+- Basis maakt nu 1f, 1g, 2a–2c, 3a. Thuis 2d–2f, 3b–3d.
+- Verdieping maakt nu 1f, 1g, 2a–2c, 4. Thuis 2d–2f, 4, 5.
+- Eerst twee minuten alleen. Vast? Lees een hint.
+- Klaar? Maak opdracht 6.
 
 <Timer :minuten="10" />
 
 <!--
 BEGELEIDE INOEFENING (0:32 tot 0:36) en ZELFSTANDIG WERKEN (0:36 tot 0:46).
-Ik zeg de zes punten: wat (de route; opdracht 1 deden we samen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
+De route: had je moment 1 tot en met 4 (slide 9, 10, 12 en 16) goed, dan doe je de verdieping. Anders doe je de basis.
+Ik zeg de zes punten: wat (de route; opdracht 1 deden we samen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achteraan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
 Ik vraag naar de aanpak: "Hoe controleer je dat dit getal bij dit programma hoort?" en "Wat is je volgende stap?".
 Eerst opdracht 1: de spoortabel van de lamp. Ik doe rij a (nu 490, laatste 0: nee), we doen rij b samen (nu 500), rij c tot en met e doen ze zelf. Na rij d schrijft iedereen het nieuwe laatste_knipper op het wisbordje en houdt het omhoog.
 Ik begin pas met zelfstandig werken als ongeveer 80% 1d goed heeft (laatste wordt 1000). Anders doe ik eerst 1d en 1e klassikaal.
-Eerst 1f en 1g (1 minuut). Basis: opdracht 2 (Python, 6 minuten met opstarten) en 3a (de drie stukjes code, 3 minuten); 3b tot en met 3d zijn huiswerk. Verdieping: opdracht 2 (4 minuten, rapport lezen) en beginnen aan opdracht 4 (de trage sensor met toestanden, 5 minuten); de rest van 4 en opdracht 5 (rekenen aan de rondetijd) zijn huiswerk.
+Eerst 1f en 1g (1 minuut). Basis: opdracht 2 (Python, 6 minuten met opstarten) en 3a (de drie stukjes code, 3 minuten); 2d tot en met 2f en 3b tot en met 3d zijn huiswerk. Verdieping: opdracht 2 (4 minuten, rapport lezen) en beginnen aan opdracht 4 (de trage sensor met toestanden, 5 minuten); de rest van 4 en opdracht 5 (rekenen aan de rondetijd) zijn huiswerk.
 Zijn er geen computers? Dan lees ik de rapporten van de drie programma's voor of schrijf ik ze op het bord, en gebruiken we de tijdlijnen op slide 5, 11 en 14.
 Is er een micro:bit? Dan is opdracht 6 (extra) taken_2_klok.py op het bordje.
 -->

@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B4.5 Grammatica en automaat: twee kanten van één taal"
+title: "B4.5 Grammatica en automaat vergelijken"
 info: Informatica vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
 ---
 
-# Twee kanten van één taal
+# Grammatica en automaat
 
-Grammatica en automaat
+Een rijtje regels en een tekening. Wat hebben ze samen?
 
 <!--
 Les B4.5, alleen vwo. Vorige les: reguliere expressies (B4.4). Hier komen B3 (automaten), B4 (grammatica's) en vooral B3.5 (wat een automaat niet kan) samen.
-Klaarleggen: wisbordjes en stiften, werkblad B4.5 (één per leerling), exit-tickets, kladpapier voor de ontdekking.
+Klaarleggen: wisbordjes en stiften, werkblad B4.5 (één per leerling, pas uitdelen bij slide 12), exit-tickets, kladpapier voor de ontdekking.
 -->
 
 ---
@@ -49,6 +49,8 @@ import { aPlusBPlus, regelsAPlusBPlus } from './components/automaten'
 # Zoek bij elke regel de pijl
 
 <GrammaticaAutomaat :regels="regelsAPlusBPlus" :automaat="aPlusBPlus" />
+
+Schrijf achter elke regel zijn pijl. `ε` betekent: niets.
 
 <!--
 ONTDEKKEN (0:03 tot 0:10). Links een grammatica, rechts een automaat. Beide beschrijven dezelfde taal, maar ik zeg dat nog niet.
@@ -127,15 +129,16 @@ Verbinding: de regels en de tekening zijn twee weergaven van dezelfde automaat.
 Hardop denken: "Klik 1: A → aB. Links van de pijl staat waar ik vandaan kom, rechts wat ik lees en waar ik heen ga. Een a lezen en dan B: een pijl van A naar B met a. Klik 2: A → ε. Er komt niets meer: het woord mag hier stoppen. Dus A is een eindtoestand. Klik 3: S is het startsymbool. Daar begint de afleiding, dus daar begint de automaat."
 Ik zeg erbij: alles wat de automaat leest, staat in de regels. Een regel die nog iets achter de nonterminal zet (zoals A → aBb) heeft geen pijl; dat komt in stap 2.
 Nog niet erbij: regels met twee hulpsymbolen, en de omzetting van een regel naar meerdere pijlen.
+Vraagt iemand naar S → b? Dat is een pijl met b naar een nieuwe eindtoestand waar niets meer uit vertrekt. Op het werkblad komt die vorm niet voor.
 -->
 
 ---
 clicks: 1
 ---
 
-# Wat wordt de regel A → bC in de automaat?
+# Wat wordt A → bC in de automaat?
 
-<Keuze :opties="['Een eindtoestand C', 'Een pijl van A naar C met b', 'Een pijl van C naar A met b', 'Een pijl van b naar A met C']" :goed="1" />
+<Keuze :opties="['Eindtoestand C', 'Pijl van A naar C met b', 'Pijl van C naar A met b', 'Pijl van b naar A met C']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:16 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
@@ -149,11 +152,11 @@ CONTROLE 1b, doel 1, mondeling op een wisbordje: "In S → aA, A → bA, A → �
 clicks: 4
 ---
 
-# Nu de regel S → aSb
+# Wat maakt de regel S → aSb?
 
 <Nesten :n="3" />
 
-<p class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">S staat in het midden: de stukken zitten in elkaar. Dat heet nesten.</p>
+<p v-click="4" class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">S staat in het midden: elke a komt samen met een b. Dat heet nesten.</p>
 
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:23). Eén nieuw idee: een regel waarbij de nonterminal in het midden staat. We leiden aaabbb af. Eerst vraag ik: "Wat denk je dat er bij een regel met S in het midden gebeurt?" Dan klik ik.
@@ -219,6 +222,7 @@ Klik 1: links. Een postcode heeft een vaste vorm: vier cijfers, twee letters. (U
 Klik 2: rechts. Haakjes: je moet onthouden hoe diep je zit, en dat kan elk getal zijn. Evenveel a's als b's: B3.5. Een som met haakjes: haakjes in haakjes, zo diep als je wilt. Dat vraagt een regel zoals S → aSb, of S → (S).
 Klik 3: een compiler (het programma dat jouw code omzet) knipt de tekst eerst in woorden, en dat kan met patronen (is dit een getal, een naam?). Daarna haalt hij met een grammatica de opbouw eruit (haakjes, blokken). De taalreferentie van Python is ook zo ingedeeld: eerst de woorden, zoals de regel voor een getal uit B4.3, dan de grammatica.
 De vakwoorden zeg ik één keer: wiskundigen noemen de talen links "regulier" en de talen rechts "contextvrij". Niet toetsen, wel herkennen als ze het ergens lezen.
+Twijfelgeval: "haakjes die kloppen, hoogstens drie diep". Patroon of grammatica? Een patroon, want er is een grens.
 -->
 
 ---
@@ -249,7 +253,7 @@ import { evenA, regelsEvenA } from './components/automaten'
 <GrammaticaAutomaat :regels="regelsEvenA" :automaat="evenA" :onthul="true" />
 
 <!--
-BEGELEIDE INOEFENING (0:31 tot 0:36), werkblad opdracht 1. Dezelfde automaat als in B3.3, B3.4 en B3.5 (even aantal a's), nu met de toestanden S en T. De tekening is zichtbaar; de regels komen pas bij de klik.
+BEGELEIDE INOEFENING (0:31 tot 0:36). Deel nu het werkblad uit, opdracht 1. Dezelfde automaat als in B3.3, B3.4 en B3.5 (even aantal a's), nu met de toestanden S en T. De tekening is zichtbaar; de regels komen pas bij de klik.
 Eerst doen de leerlingen 1a en 1b alleen, in een minuut: voorspellen welke woorden (ab en aab) bij de grammatica van de ontdekking horen en een regel toevoegen zodat ook a een woord is (A → ε).
 Ik doe 1c: de pijl van S naar T met a. "Links van de pijl komt waar ik vandaan kom, rechts wat ik lees en waar ik heen ga: S → aT." Klik 1.
 Wij doen 1d, CONTROLE 4 (schrijf-en-laat-zien): de regels voor de pijlen uit T. Help wie twijfelt met een vraag: "Wat weet je nu al?" Iedereen schrijft ze op het wisbordje en laat ze zien. Goed: T → aS en T → bT. Dan klik ik 2 en 3 (de pijlen verschijnen mee).
@@ -259,16 +263,18 @@ Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S �
 
 ---
 
-# Nu jij: werk zelfstandig verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
 - Basis: opdracht 2, 3 en 5
 - Verdieping: opdracht 2, 4 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 6.
+Klaar? Maak opdracht 6.<br>
+Thuis basis: 2c, 2d, 4, 5e t/m 5g.<br>
+Verdieping: 2c, 2d, 4d, 5a t/m 5d en 6.
 
 </div>
 
@@ -276,17 +282,17 @@ Klaar? Maak opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik start alleen als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 1e tot en met 1g klassikaal en kort ik de tijd in tot 7 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1e tot en met 1g. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Alles kan op papier; er is geen computer nodig.
-Huiswerk basis: opdracht 4 en de rest van 5. Huiswerk verdieping: opdracht 6 en de rest van 5.
+Huiswerk basis: opdracht 2c, 2d, 4 en 5e tot en met 5g. Huiswerk verdieping: opdracht 2c, 2d, 4d, 5a tot en met 5d en 6. Geef de antwoorden van het huiswerk mee.
 -->
 
 ---
 
 # Laat zien wat je meeneemt
 
-1. Een pijl a van S naar A, een lus b op A en A als eindtoestand. Welke regels?
-2. Haakjes die kloppen: automaat of grammatica? Leg uit
+1. Schrijf de regels: pijl a van S naar A, lus b op A, A is eindtoestand.
+2. Haakjes die kloppen: automaat of grammatica? Leg uit.
 3. Wat snap je nog niet helemaal?
 
 <!--
@@ -306,5 +312,5 @@ layout: end
 Patroon, automaat en grammatica
 
 <!--
-AFSLUITING (0:49). Een reguliere taal heeft drie beschrijvingen die elkaar vertalen: een patroon, een automaat en een grammatica in pijlvorm. Een grammatica met nesten kan meer, maar is dan geen automaat meer. Dat is het eind van domein B3 en B4.
+AFSLUITING (0:49). Een reguliere taal heeft drie beschrijvingen die elkaar vertalen: een patroon, een automaat en een grammatica in pijlvorm. Een grammatica met nesten kan ook talen maken die geen enkele automaat aankan. Dat is het eind van domein B3 en B4.
 -->

@@ -1,4 +1,4 @@
-# Antwoorden K3.3: Sprongen, lussen en het geheugen
+# Antwoorden K3.3: Lussen en geheugen in machinetaal
 
 Alle uitkomsten zijn uitgerekend met `machine.py`, dat je bij deze les downloadt. Het productprogramma met `SPRING0`: 113, 1008, 314, 413, 112, 215, 412, 500, 0, met cel 12 tot en met 15 gelijk aan 0, 2, 1, 4.
 
@@ -102,6 +102,16 @@ Cel 7 bevatte `SPRING 0` (500); de uitkomst 4 staat er nu overheen. Het programm
 **b.** (T2) `DEEL` is dezelfde tekst als `PRODUCT`; alleen de gegevens zijn anders. Cel 12 wordt 3, na 27 instructies.
 
 **c.** (I) `machine.MachineFout: na 2000 stappen nog niet gestopt: zit er een lus in?` Het aantal wordt 9, 5, 1, -3, … en is nooit 0, dus de lus stopt nooit. Een test op nul werkt hier niet.
+
+## Opdracht 7
+
+**a.** (I) Het programma past zijn eigen `TEL`-instructie aan. `TEL 16` is het getal 216; 1 erbij geeft `TEL 17`. Een goed programma staat in cel 0 tot en met 11:
+
+`LAAD 15`, `SPRING0 11`, `AFTREK 13`, `BEWAAR 15`, `LAAD 14`, `TEL 16`, `BEWAAR 14`, `LAAD 5`, `TEL #1`, `BEWAAR 5`, `SPRING 0`, `STOP`
+
+Cel 14 wordt 24, na 47 instructies.
+
+**b.** (I) Bij dit programma staat in cel 5 het getal 220 (`TEL 20`). Elke ronde kwam er 1 bij, ook na het laatste getal.
 
 ## Exit-ticket
 

@@ -1,4 +1,4 @@
-# Antwoorden H3.2: Bronnen combineren met SPARQL
+# Antwoorden H3.2: SPARQL: gegevens uit meer bronnen combineren
 
 Volgorde van de rijen in een uitkomst mag verschillen; kijk naar de inhoud. Alle uitkomsten zijn gedraaid met `sparql.py` (Python 3.11 tot en met 3.13) op `school.ttl`, `club.ttl` en `gemeente.ttl`.
 
@@ -34,7 +34,7 @@ Volgorde van de rijen in een uitkomst mag verschillen; kijk naar de inhoud. Alle
 
 **b.** `SELECT ?naam WHERE { ?l ex:woontIn ex:utrecht . ?l ex:speeltBij ?club . ?l ex:naam ?naam . }` Uitkomst: "Daan". Sam woont in Utrecht maar speelt nergens.
 
-**c.** `SELECT ?clubnaam WHERE { ?l ex:zitInKlas ex:klas4b . ?l ex:speeltBij ?club . ?club ex:naam ?clubnaam . }` Uitkomst: "Hockeyclub Rijnoord", twee keer (voor leerling7 en leerling9). Ja, de naam mag twee keer staan: er zijn twee manieren om de variabelen in te vullen.
+**c.** `SELECT ?clubnaam WHERE { ?l ex:zitInKlas ex:klas4b . ?l ex:speeltBij ?club . ?club ex:naam ?clubnaam . }` Uitkomst: "Hockeyclub Rijnoord", twee keer (voor leerling7 en leerling9). Ja, de naam komt twee keer: er zijn twee manieren om de variabelen in te vullen.
 
 ## Opdracht 4 (vwo)
 
@@ -94,6 +94,8 @@ Uitkomst: Daan en Yara.
 
 **b.** Voordeel: een nummer is in alle talen hetzelfde en verandert niet als een naam verandert. Nadeel: een mens kan het nummer niet lezen en moet de naam erbij opzoeken.
 
+**c.** (I) Nee. Een patroon vindt alleen feiten die er staan, en geen enkel feit zegt dat iemand nergens speelt. Met de hand vind je Sam (leerling12). Echte SPARQL heeft daarvoor een extra woord, `FILTER NOT EXISTS`. `sparql.py` kent dat niet.
+
 ## Controlemomenten en exit-ticket
 
 - Voorkennis (slide 2): C, leerling9 speelt bij rijnoord.
@@ -107,5 +109,5 @@ Uitkomst: Daan en Yara.
 
 1. Doel 2. `?leerling ex:woontIn ex:zeist .` (uitkomst leerling9). Veelgemaakte fouten: de punt vergeten, de variabele zonder vraagteken schrijven (`leerling`), of `ex:zeist` als variabele schrijven.
 2. Doel 1. ijsselstreek (één rij). Veelgemaakte fouten: leerling5 als antwoord (de `SELECT` vraagt om `?c`, de club) en twee rijen noemen.
-3. Doel 3. ?c, want dezelfde variabele op twee plekken betekent dezelfde waarde; en het werkt omdat beide bronnen hetzelfde adres (`ex:ijsselstreek`) gebruiken. Veelgemaakte fouten: `?l` noemen (staat maar op één plek) en "omdat de computer de naam herkent" (het adres telt, niet de naam).
+3. Doel 3. ?l. Het eerste patroon komt uit de clubgegevens, het tweede uit de schoolgegevens. Het werkt omdat beide bronnen hetzelfde adres gebruiken: `ex:leerling5`. Veelgemaakte fouten: `?c` noemen (staat maar in één patroon) en "omdat de computer de naam herkent" (het adres telt, niet de naam).
 4. Eigen antwoord.

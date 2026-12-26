@@ -3,7 +3,7 @@
     "component": "TweeLijsten",
     "slug": "twee-lijsten-die-bij-elkaar-horen",
     "titel": "Twee lijsten die bij elkaar horen",
-    "intro": "Hier staan de namen en de cijfers van een klas in twee lijsten. Wat dezelfde index heeft, hoort bij elkaar. Klik op **Volgende** en kijk wat er gebeurt als er een leerling uit `namen` gaat.",
+    "intro": "Wat gaat er mis als je maar één lijst aanpast? Namen en cijfers staan in twee lijsten. Klik op **Start** en volg Daan.",
     "begrippen": [
       {
         "term": "Index",
@@ -31,7 +31,7 @@
     "dia": 7,
     "slug": "opzoeken-met-een-sleutel",
     "titel": "Opzoeken met een sleutel",
-    "intro": "Een dictionary is als een kast met laatjes: op het laatje staat de sleutel, erin zit de waarde. Je zoekt op met de sleutel. Klik op **Volgende** en kijk welk laatje Python opent.",
+    "intro": "Hoe vindt Python het cijfer van Daan in één stap? Elk laatje heeft een naam. Klik op **Start** en kijk welk laatje opengaat.",
     "begrippen": [
       {
         "term": "Dictionary",
@@ -63,7 +63,7 @@
     "dia": 9,
     "slug": "een-waarde-toekennen",
     "titel": "Een waarde toekennen",
-    "intro": "Met `d[sleutel] = waarde` zet je een waarde bij een sleutel. Wat er gebeurt, hangt af van de vraag: bestaat de sleutel al? Klik op **Volgende** en kijk wat er met de laatjes gebeurt.",
+    "intro": "Verandert Python een laatje, of komt er een bij? Dat zie je aan de laatjes. Klik op **Start** en kijk mee.",
     "begrippen": [
       {
         "term": "Dictionary",
@@ -91,7 +91,7 @@
     "dia": 11,
     "slug": "een-sleutel-die-niet-bestaat",
     "titel": "Een sleutel die niet bestaat",
-    "intro": "Finn staat niet in de dictionary. Klik op **Volgende** en kijk wat Python doet als je het laatje van Finn zoekt, en hoe `in` dat voorkomt.",
+    "intro": "Wat doet Python als er geen laatje voor Finn is? Finn zit niet in deze klas. Klik op **Start** en kijk wat er gebeurt.",
     "begrippen": [
       {
         "term": "Dictionary",

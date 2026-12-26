@@ -1,4 +1,4 @@
-# Antwoorden B1.10: Groei vergelijken
+# Antwoorden B1.10: Hoe snel groeit het aantal stappen?
 
 ## Opdracht 1
 
@@ -48,7 +48,7 @@ Bij n = 7 is 202 groter dan 196, bij n = 8 en n = 9 niet. Daarna blijft het zo: 
 
 **d.** (I) Nee: n² / n = n wordt willekeurig groot, dus geen vaste c werkt.
 
-**e.** (I) O is een bovengrens, en log n ≤ n, dus O(n) klopt ook. Maar O(log n) is de kleinste klasse die past, en zegt dus het meest over de echte groei.
+**e.** (I) O(log n) zegt dat het aantal stappen hoogstens met log n meegroeit: n verdubbelen geeft maar één stap erbij. O(n) laat ook toe dat het werk met n meegroeit. O(log n) is de scherpste grens en zegt dus het meest.
 
 ## Opdracht 5
 
@@ -73,6 +73,8 @@ Bij n = 7 is 202 groter dan 196, bij n = 8 en n = 9 niet. Daarna blijft het zo: 
 **b.** (I) De tijden verdubbelen ongeveer bij elke n erbij, maar steeds iets meer dan dat: n = 20 kost eerder 20 dan 16 keer zoveel als n = 16 (bij het nalopen gemeten op een drukke computer: 0,065 s bij n = 16 en 1,5 s bij n = 20, een factor 23; de getallen verschillen per computer en per keer). Er zijn twee oorzaken. De computer doet ook andere dingen, dus elke meting schommelt. En het programma bekijkt bij elke combinatie alle n cadeaus: het doet n · 2ⁿ stappen, niet 2ⁿ. In O-notatie is dat O(n · 2ⁿ); de 2ⁿ bepaalt het beeld.
 
 **c.** (T2) Met 1,4 seconden bij n = 20 en steeds een verdubbeling: n = 30 is 2¹⁰ = 1024 keer zoveel, ongeveer 1400 seconden; n = 31 ongeveer 2900 seconden; n = 32 ongeveer 5800 seconden, en dat is meer dan een uur. Je komt dus tot n = 31. Reken je de extra factor n mee, dan is het n = 30. Hoe dan ook: een uur wachten in plaats van een seconde levert maar ongeveer elf cadeaus extra op.
+
+**d.** (I) Kies de cadeaus één voor één. Is het totaal al hoger dan het budget, dan hoef je niets meer toe te voegen: elke grotere combinatie is ook te duur, want prijzen zijn positief. Dat scheelt veel werk bij een laag budget. Past alles in het budget, dan zijn er nog steeds 2ⁿ combinaties.
 
 ## Exit-ticket
 

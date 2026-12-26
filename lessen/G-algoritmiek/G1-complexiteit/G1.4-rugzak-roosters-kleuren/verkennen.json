@@ -9,7 +9,7 @@
         "uitleg": "Een klassiek rekenprobleem: uit een aantal voorwerpen kies je er een paar, zodat ze samen niet te zwaar zijn en zoveel mogelijk punten opleveren."
       }
     ],
-    "intro": "Elk voorwerp heeft een gewicht en een aantal punten, en je rugzak mag niet te zwaar worden. Klik op een voorwerp om het erin te doen of eruit te halen, en zoek de meeste punten. Met **Toon de beste** zie je de beste rugzak.",
+    "intro": "Welke rugzak geeft de meeste punten zonder te zwaar te zijn? Klik op een voorwerp om het erin of eruit te doen. Met **Toon de beste** controleer je jezelf.",
     "instellingen": {
       "maximum": {
         "label": "Maximaal gewicht (kg)",
@@ -50,7 +50,7 @@
         "uitleg": "Een keuze uit de voorwerpen: elk voorwerp zit er wel of niet in. Of de rugzak niet te zwaar is, maakt voor het tellen nog niet uit."
       }
     ],
-    "intro": "Elk voorwerp gaat wel of niet mee. De tabel laat zien hoeveel rugzakken er dan zijn, en hoe lang het duurt om ze allemaal na te kijken bij een miljard per seconde. Klik op **Volgende** voor een nieuwe rij.",
+    "intro": "Hoeveel verschillende rugzakken kun je maken? Elk voorwerp gaat wel of niet mee; de computer kijkt er een miljard per seconde na. Klik op **Start** voor de eerste rij.",
     "stappen": 7,
     "stappenMax": 10,
     "onderschriften": [
@@ -105,7 +105,7 @@
         "uitleg": "Elke knoop krijgt een kleur. Een kleuring is goed als geen twee knopen met een lijn ertussen dezelfde kleur hebben. Deze pagina telt alle kleuringen, ook de slechte."
       }
     ],
-    "intro": "Elke knoop krijgt één van drie kleuren. De tabel laat zien hoeveel kleuringen er dan zijn, en hoe lang het duurt om ze allemaal na te kijken bij een miljard per seconde. Klik op **Volgende** voor een nieuwe rij.",
+    "intro": "Hoeveel kleuringen zijn er met drie kleuren? Elke knoop krijgt één kleur; de computer kijkt een miljard kleuringen per seconde na. Klik op **Start** voor de eerste rij.",
     "stappen": 7,
     "stappenMax": 10,
     "onderschriften": [
@@ -160,7 +160,7 @@
         "uitleg": "Een lijn waar de twee knopen dezelfde kleur hebben. Dat mag niet in een goede kleuring."
       }
     ],
-    "intro": "Knopen met een lijn ertussen mogen niet dezelfde kleur hebben. Klik op een knoop om hem een kleur te geven, en nog eens voor de volgende kleur. Een botsing maakt de lijn dik; je bent klaar als er 0 botsingen zijn.",
+    "intro": "Kun jij alle knopen kleuren zonder botsingen? Klik op een knoop voor een kleur, en nog eens voor de volgende. Een dikke lijn betekent dat twee buren dezelfde kleur hebben.",
     "props": {
       "vrij": true,
       "toonBotsing": true
@@ -207,7 +207,7 @@
         "uitleg": "Een knoop waar een lijn naartoe gaat. Buren mogen niet dezelfde kleur hebben."
       }
     ],
-    "intro": "Een graaf wordt in acht stappen gekleurd met de kleuren 1, 2 en 3. De knoop met de rand is aan de beurt; onder de graaf staat waarom die kleur past. Klik op **Volgende**.",
+    "intro": "Hoe kleur je een graaf zonder botsingen? De knoop met de rand is aan de beurt, en eronder staat waarom. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Waarom begint de kleuring bij knoop D, en niet bij een knoop met één of twee buren?",
@@ -242,7 +242,7 @@
         "uitleg": "wi is wiskunde, na natuurkunde, sk scheikunde, ec economie, bi biologie en in informatica."
       }
     ],
-    "intro": "Zes leerlingen maken elk een paar toetsen, en twee toetsen van dezelfde leerling mogen niet tegelijk. Hoe maak je een rooster met zo weinig mogelijk tijdsloten? Klik op **Volgende** en zie hoe toetsen knopen worden en tijdsloten kleuren.",
+    "intro": "Hoeveel tijdsloten heeft dit toetsrooster minstens nodig? Een leerling kan niet twee toetsen tegelijk maken. Klik op **Start** en kijk hoe het een tekening wordt.",
     "opdrachten": [
       {
         "vraag": "Kijk naar de stap met de lijnen. Waarom is er een lijn tussen wi en na?",

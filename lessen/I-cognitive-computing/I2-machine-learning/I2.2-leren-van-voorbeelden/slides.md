@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I2.2 Leren van voorbeelden: een lijn door punten"
+title: "I2.2 Machine learning: leren van voorbeelden"
 info: Informatica havo/vwo, thema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
 ---
 
-# Een lijn die leert
+# Machine learning
 
-Leren van voorbeelden
+Kan een computer jouw cijfer voorspellen?
 
 <!--
-Les I2.2. Vorige les: I2.1 Regels schrijven of laten leren. Volgende les: I2.3 Een neuraal netwerk van binnen.
-Klaarleggen: wisbordjes en stiften, werkblad I2.2 (één per leerling, mét het raster), linialen, exit-tickets.
+Les I2.2. Vorige les: I2.1 Zelf regels schrijven of een computer laten leren. Volgende les: I2.3 Hoe een neuraal netwerk werkt.
+Klaarleggen: wisbordjes en stiften, werkblad I2.2 (één per leerling, mét het raster, uitdelen bij slide 3), linialen, exit-tickets.
 -->
 
 ---
@@ -47,10 +47,10 @@ layout: statement
 
 # Acht leerlingen: uren geoefend, cijfer gehaald
 
-Teken op je werkblad de lijn die het best past.
+Vouw je blad om onder opdracht 1. Doe 1a en 1b.
 
 <!--
-ONTDEKKEN (0:04 tot 0:07). Opdracht 1 op het werkblad: de acht punten staan op het raster. Linialen erbij.
+ONTDEKKEN (0:04 tot 0:07). Opdracht 1 op het werkblad: de acht punten staan op het raster. Linialen erbij. Ik deel nu het werkblad uit en laat het onder opdracht 1 omvouwen: daaronder staat hoe je de fout uitrekent.
 De klas tekent twee minuten en vergelijkt daarna één minuut met de buurman of buurvrouw: wiens lijn past beter? Hoe weet je dat?
 Ik zeg nog niets over fout, kwadraten of a en b. Ik loop rond en kijk welke lijnen steil zijn, welke vlak.
 Ook op het werkblad: wat haalt iemand die 5,5 uur oefent? (opdracht 1b)
@@ -92,9 +92,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Berekenen: de fout van een lijn
-- Uitleggen: wat leren hier betekent
-- Voorspellen: een cijfer met het model
+- De fout van een lijn berekenen
+- Uitleggen wat leren voor een computer is
+- Met een model een cijfer voorspellen
 
 </Stagger>
 
@@ -118,7 +118,7 @@ UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de lijn als model met twee knopp
 "Dit is ons model: een regeltje dat uit uren een cijfer maakt. De computer kent a en b niet vooraf. Dat zijn de knoppen waaraan we draaien." Dit kennen ze uit wiskunde: y = ax + b.
 Hier nog niets over fout of leren. Het gaat alleen om dit: met a en b kun je voor elke waarde van uren een voorspelling maken.
 Voorbeeld hardop: a = 0,5 en b = 2. Voor 4 uur: 0,5 maal 4 is 2, plus 2 is 4.
-CONTROLE 1 (wisbordje): "Zijn de acht stippen in de grafiek het model, ja of nee?" (Nee: de stippen zijn voorbeelden, de lijn is het model.)
+CONTROLE 1 (wisbordje): "Zijn de acht stippen in de grafiek het model, ja of nee?" (Nee: de stippen zijn voorbeelden, de lijn is het model.) Onder de 80%: ik ga terug naar slide 4 en wijs daar de stippen en de lijn aan.
 CONTROLE 2 (wisbordje): "Is het aantal uren een knop van het model, ja of nee?" (Nee: a en b zijn de knoppen, uren is de invoer.)
 -->
 
@@ -161,11 +161,10 @@ Het recept blijft in drie woorden: lijn min echt, kwadraat, optellen. Ik zeg erb
 clicks: 1
 ---
 
-# Alle verschillen tellen op tot 0
+# De verschillen zijn samen 0. Goede lijn?
 
-<div class="i22-vlak" style="display: flex; gap: 20px; align-items: flex-start">
+<div class="i22-vlak">
 <LijnPassen :a0="0" :b0="5.875" vast />
-<div style="font-size: 24px; max-width: 360px">Een vlakke lijn. Is dit een goede lijn?</div>
 </div>
 
 <Keuze :opties="['Ja, de som is 0', 'Nee, plus en min heffen elkaar op', 'Ja, hij ligt in het midden', 'Nee, een lijn moet schuin']" :goed="1" />
@@ -187,7 +186,7 @@ clicks: 1
 
 # Samen: de totale fout van deze lijn
 
-Lijn: voorspeld = 1 · uren + 1
+Opdracht 2. Lijn: voorspeld = 1 · uren + 1
 
 | uur | lijn | echt | verschil | kwadraat |
 | --- | --- | --- | --- | --- |
@@ -305,7 +304,6 @@ De computer zocht zelf de beste knoppen bij de acht leerlingen: `a = 0,7` en `b 
 <!--
 CONTROLE 7 (0:35 tot 0:37). Het getrainde model gebruiken (doel 3). Goed: A. 0,7 maal 6 is 4,2, plus 2,7 is 6,9.
 Wie B kiest, vergeet b. Wie C kiest, vergeet a (6 plus 2,7). Wie D kiest, vermenigvuldigt 0,7 met 2,7.
-Ik waarschuw mondeling: bij 14 uur geeft het model 12,5. Dat is geen cijfer meer: het model kent alleen uren tussen 1 en 8.
 -->
 
 ---
@@ -313,37 +311,31 @@ Ik waarschuw mondeling: bij 14 uur geeft het model 12,5. Dat is geen cijfer meer
 # Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 3, dan 4
-- Vwo: opdracht 3, dan 5
-- Alleen, de eerste twee minuten zonder hulp
+- Vwo: opdracht 3, dan 5a-e
+- Alleen, eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 6. Thuis havo: wat niet af is. Thuis vwo: 4 en 5f.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 6 goed gingen. Anders doe ik eerst opdracht 3a klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 6).
 Wie bij een controle een fout had, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 6 (Python) heeft een computer nodig en is huiswerk, tenzij iemand snel klaar is.
+Opdracht 6 (Python) is extra en heeft een computer nodig.
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
-1. Bereken de fout van de lijn
-2. Wat betekent leren hier?
-3. Welk cijfer voorspelt het model voor 4 uur?
-
-Lijn: voorspeld = 2 · uren, punten (1, 3) en (2, 3). Model: a = 0,7 en b = 2,7.
+1. Lijn: voorspeld = 2 · uren. Leerlingen: 1 uur geoefend, cijfer 3, en 2 uur geoefend, cijfer 3. Wat is de totale fout?
+2. Wat betekent leren voor de computer?
+3. Model: a = 0,7 en b = 2,7. Cijfer bij 4 uur?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Voorspeld 2 en 4; verschillen −1 en 1; kwadraten 1 en 1; fout 2 (doel 1). 2. De knoppen a en b zo zetten dat de fout zo klein mogelijk is, door veel te proberen (doel 2). 3. 0,7 maal 4 is 2,8, plus 2,7 is 5,5 (doel 3).
 Na de les noteer ik per antwoord het percentage. Ik sorteer de briefjes op vraag 1. Is minder dan 80% goed, dan begin ik I2.3 met één rekenvoorbeeld van de fout.
 -->
@@ -354,7 +346,7 @@ layout: end
 
 # Twee knoppen. Wat als het er duizend zijn?
 
-Volgende les: een neuraal netwerk van binnen
+Volgende les: hoe een neuraal netwerk werkt
 
 <!--
 AFSLUITING (0:49). Vooruitblik op I2.3: een lijn heeft twee knoppen. Een neuraal netwerk heeft er veel meer, en dezelfde gedachte: draai aan de knoppen tot de fout klein is. Hoe ziet zo'n netwerk eruit van binnen? Daar gaat de volgende les over.
