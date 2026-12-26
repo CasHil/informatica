@@ -54,6 +54,8 @@ Het langste stuk uitleg achter elkaar is de lamp op slide 10 en 11: 5 minuten, w
 
 **Slide 3, een halve minuut.** Vijf lessen, één idee: vandaag de toestand, dan tekenen en lezen, invoer herkennen, programmeren, en wat een automaat niet kan.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het ene nieuwe idee | Wat er niet bij komt |
@@ -69,7 +71,7 @@ Het langste stuk uitleg achter elkaar is de lamp op slide 10 en 11: 5 minuten, w
 2. Ronde 2 (slide 5): nu mag er maar één woord op het bordje, dat je mag wegvegen. Lees voor: munt, munt, duw, munt, duw, duw, munt, duw, munt, munt, munt, duw. Antwoord: dicht.
 3. Vraag: "Wat had je echt nodig om te onthouden?" Alleen of het hek open of dicht is.
 
-**Slide 6, 2 minuten.** Ronde 2 op het scherm. De klas zegt voor elke klik de toestand en let op de gele cirkel. Een leerling verklaart na de laatste klik waarom de cirkel soms blijft staan. Noem het nu een toestand. Zeg erbij dat het plaatje dezelfde tabel is als op slide 8, in een andere vorm.
+**Slide 6, 2 minuten.** Ronde 2 op het scherm. De klas zegt voor elke klik de toestand en let op de gele cirkel. Een leerling verklaart na de laatste klik waarom de cirkel soms blijft staan. Noem het nu een toestand. Zeg erbij dat het plaatje dezelfde tabel is als op slide 5, in een andere vorm.
 
 **Slide 15, 4 minuten: dezelfde toestand, dezelfde toekomst.** Vraag: "Maak twee heel verschillende rijen die allebei in half eindigen", bijvoorbeeld B B A A en A. Voer ze in met **Opnieuw** ertussen. De klas voorspelt wat een B daarna doet: beide keren open. Een leerling verklaart waarom het niet uitmaakt hoe de kluis in half kwam.
 
@@ -165,7 +167,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 onder de 80%, begin d
 ## Materiaal
 
 - De [dia's](slides.md) op het grote scherm.
-- Per leerling: een [werkblad](werkblad.md), een wisbordje met stift en een briefje voor het exit-ticket.
+- Per leerling: een [werkblad](werkblad.md), een wisbordje met stift en een briefje voor het exit-ticket. Deel het werkblad pas uit bij slide 13.
 - Een bakje naamstokjes.
 - De automaat op slide 6, 11 en 15 komt ook terug in B3.2 en B3.3. Slide 15 bedien je zelf, in het venster dat de klas ziet.
 - Unplugged-alternatief: [Nooddienstregeling bij de spoorwegen](https://www.informaticaunplugged.nl/de-werkvormen/nooddienstregeling-bij-de-spoorwegen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten): een kaart met treinverbindingen A en B als toestandsdiagram, voor doel 1. Haal de PowerPoint en het werkblad van de site.

@@ -259,6 +259,7 @@ Wie uit kiest, stopt bij de lange druk of vergeet de laatste invoer. Wie fel kie
 Wie kapot kiest: de tabel heeft voor elke toestand en invoer een uitkomst, er is nooit iets onbekend.
 CONTROLE 2b (wisbordje): "Is 'zacht' een overgang? Ja of nee." Goed: nee, een overgang is toestand plus invoer, en geeft de volgende toestand.
 Minder dan 80% goed: nog één rij samen, met de vinger op de tabel.
+Wie klaar is: "De lamp brandt fel. Weet je hoe vaak er gedrukt is?" Nee: 2, 5, 8 en zo verder keer kort geeft ook fel.
 -->
 
 ---
@@ -372,7 +373,9 @@ Minder dan 80% goed: kort herhalen en bij het exit-ticket extra letten op vraag 
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 1b. Klaar? Maak opdracht 6. Thuis vwo: 2 en 5.
+Lastig? Begin met 1b. Klaar? Maak opdracht 6.
+
+Thuis vwo: 2 en 5.
 
 </div>
 
@@ -391,7 +394,7 @@ Geen computer nodig. Opdracht 2 en 5 zijn voor vwo huiswerk.
 # Laat zien wat je meeneemt
 
 1. Een garagedeur heeft één knop. Elke druk wisselt tussen open en dicht. Noem de toestanden en de invoer.
-2. Een rolluik staat boven, midden of onder. Op zet het één stand omhoog, neer één stand omlaag, aan de rand blijft het staan. Het begint in het midden: op, op, neer, neer, neer. Waar staat het nu?
+2. Een rolluik staat boven, midden of onder. Op zet het één stand omhoog, neer één stand omlaag. Staat het al boven, dan doet op niets. Staat het al onder, dan doet neer niets. Het begint in het midden: op, op, neer, neer, neer. Waar staat het nu?
 3. Moet het rolluik onthouden hoe vaak je op "op" hebt gedrukt? Leg uit.
 
 <!--

@@ -61,6 +61,8 @@ Alle rijen zijn nagerekend met een kort Python-script waarin de tabellen een dic
 
 Veelgemaakte fout: bij een B in `A` terugkeren naar `A` in plaats van naar `leeg`. Na A B is de laatste invoer een B en die helpt niet bij de code.
 
+**e.** (I) `leeg`, `A`, `AB` en `open`. In `leeg`: A naar `A`, B blijft `leeg`. In `A`: A blijft `A`, B naar `AB`. In `AB`: A naar `open`, B naar `leeg`.
+
 ## Opdracht 5
 
 (I) Voorbeeld: "Nee, het hek hoeft alleen te weten of het open of dicht is. Wat er eerder gebeurd is, maakt niet uit voor wat er nu gebeurt." Goed is ook: de toestand is al het geheugen dat het hek nodig heeft. Fout: "het hek onthoudt alle munten" (dat zou veel meer toestanden vragen en dat is niet nodig).

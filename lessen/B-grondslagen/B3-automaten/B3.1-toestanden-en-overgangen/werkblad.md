@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je beschrijft met een tabel hoe een apparaat reageert op knoppen en munten.
 
-> **Zo lees je een overgangstabel.** Zoek de rij van de toestand waarin de machine nu zit, en de kolom van de invoer. Waar die twee elkaar kruisen, staat de volgende toestand. Doe dat voor elke invoer opnieuw, vanuit de nieuwe toestand.
+> **Zo lees je een overgangstabel.** Zoek de rij van de toestand waarin de machine nu zit, en de kolom van de invoer. Waar die twee elkaar kruisen, staat de volgende toestand. Doe dat voor elke invoer opnieuw, vanuit de nieuwe toestand. Een **toestand** is wat de machine onthoudt, zoals dicht of open. Verder onthoudt hij niets, ook geen aantal.
 
 ## Opdracht 1: volg de kluis
 
@@ -103,6 +103,10 @@ Een nieuwe kluis gaat open na de code A, A, B (direct na elkaar, in die volgorde
 **c.** De invoer is A A A B. Gaat de kluis open? ..................
 
 **d.** Waarom heb je geen aparte toestand nodig voor "AAA"?
+
+..................................................................................
+
+**e.** Klaar? De code wordt A, B, A. Welke toestanden heb je nu nodig, en wat onthoudt elke toestand?
 
 ..................................................................................
 
