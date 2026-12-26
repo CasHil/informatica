@@ -135,9 +135,9 @@ De slide noemt de route: havo opdracht 2a tot en met 2e en opdracht 3, vwo opdra
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | De kaart afmaken | samen | samen |
 | 2a tot en met 2e | vastzetting | De kaart lezen: kortste oplossing, aantal oplossingen, waarom "eerst de wolf" niet kan | in de les | in de les |
-| 2f | verdieping | Kan het in 8 overtochten? En in 9? | extra | in de les |
+| 2f | verdieping | Kan het in 8 overtochten? En in 9? | extra, bij slide 12 | in de les |
 | 3 | synthese | Nieuwe puzzel (kikkers): toestanden opschrijven en de kaart tekenen | in de les, met een voorgedrukte kaart | in de les, zonder hulp |
-| 4a tot en met 4d | verdieping | Hoeveel toestanden er zijn, waarom het aantal overtochten oneven is | extra | huiswerk |
+| 4a tot en met 4d | verdieping | Hoeveel toestanden er zijn, waarom het aantal overtochten oneven is | mag, na opdracht 5 | huiswerk |
 | 4e, 4f | verdieping | Waarom de kaart bewijst dat 7 het kortst is, en waarom de werkwijze stopt bij eindig veel toestanden | niet | huiswerk |
 | 5 | verdieping | Een strengere regel en een grotere boot | extra | extra |
 
@@ -178,6 +178,6 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Schrijven
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Per leerling een wisbordje, stift en exit-briefje; per tweetal een kladblaadje. Geen leerlingcomputers.
+- Per leerling een wisbordje, stift en exit-briefje; per tweetal een kladblaadje. Naamstokjes. Geen leerlingcomputers.
 - Slide 5 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Bron van de puzzel: het klassieke raadsel van de boer, de wolf, de geit en de kool (10 veilige toestanden, 2 kortste oplossingen van 7 overtochten).

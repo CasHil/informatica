@@ -210,6 +210,8 @@ clicks: 1
 
 Opdracht 1. Probeer bij elke toestand alle overtochten. Teken alleen wat veilig is.
 
+Klaar? Opdracht 2f.
+
 <div v-click>
 
 Hoeveel toestanden heeft jouw kaart? Schrijf het getal op je wisbordje.

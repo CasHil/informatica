@@ -51,7 +51,7 @@ Sam zegt: "Ik breng eerst de wolf naar de overkant."
 
 **e.** Leg met je kaart uit waarom dat geen goed begin is.
 
-**f.** (vwo) Kan het ook in precies 8 overtochten? En in precies 9? Leg uit.
+**f.** (vwo, of als je klaar bent) Kan het ook in precies 8 overtochten? En in precies 9? Leg uit.
 
 ## Opdracht 3: los een nieuwe puzzel op
 
@@ -64,12 +64,15 @@ De regels:
 - Een groene kikker gaat alleen naar rechts, de bruine alleen naar links.
 - Een kikker stapt naar het lege blad vlak naast hem, of springt over precies één andere kikker naar het lege blad.
 - Er zit nooit meer dan één kikker op een blad.
+- Een zet is één stap of één sprong van één kikker.
 
 Een toestand schrijf je op als vier tekens, zoals `GG_B`.
 
 **a.** Vanuit `GG_B` zijn drie zetten mogelijk. Schrijf de drie toestanden op die dan ontstaan.
 
 **b.** Teken de kaart van alle toestanden. Een zet teken je als een pijl, want een kikker kan niet terug.
+
+*Vwo:* teken de kaart zelf op de achterkant van dit blad. Gebruik de kaart hieronder niet.
 
 *Havo:* de vorm van de kaart staat hieronder. Vul op elke stippellijn de toestand in.
 
@@ -84,8 +87,6 @@ GG_B  --->  G_GB  --->  .......  --->  GB_G  --->  .......  --->  B_GG
                              \                                      |
                               ->  .......  --->  .......  ----------+
 ```
-
-*Vwo:* teken de kaart zelf op de achterkant van dit blad.
 
 **c.** Hoeveel zetten heeft een oplossing? ........
 
