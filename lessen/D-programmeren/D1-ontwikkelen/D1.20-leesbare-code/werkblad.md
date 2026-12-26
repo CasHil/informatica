@@ -84,7 +84,7 @@ Nieuwe naam: ............................................
 
 ## Opdracht 2: nuttig, overbodig of fout? (havo)
 
-**a.** Is het commentaar nuttig, overbodig of fout? Schrijf in een paar woorden waarom.
+**a.** Is het commentaar nuttig, overbodig (niet nodig, want de code zegt het al) of fout? Schrijf in een paar woorden waarom.
 
 | | commentaar en code | nuttig, overbodig of fout? | waarom? |
 | --- | --- | --- | --- |
@@ -94,6 +94,8 @@ Nieuwe naam: ............................................
 | 4 | `# Geeft True terug als de leeftijd 18 of hoger is.`<br>`def is_volwassen(leeftijd):` | | |
 | 5 | `# hier begint de lus`<br>`for cijfer in cijfers:` | | |
 | 6 | `# de kassa kent geen halve centen`<br>`bedrag = round(bedrag, 2)` | | |
+
+`round(x, 2)` rondt `x` af op twee cijfers achter de komma.
 
 **b.** Nummer 2 kan ook zonder commentaar. Schrijf de regels code op die dat doen.
 
@@ -134,7 +136,7 @@ print(h(7, False))
 | `5` | |
 | `10` | |
 
-**b.** Typ het programma over op de computer, meteen met je nieuwe namen. Zet de vier constanten bovenaan en houd de vaste opbouw aan.
+**b.** Typ het programma over op de computer en gebruik meteen betere namen. Zet de vier constanten bovenaan en houd de vaste opbouw aan.
 
 **c.** Voer je programma uit. Print het nog steeds `21` en `53`? Zo niet: wat heb je behalve de namen veranderd?
 

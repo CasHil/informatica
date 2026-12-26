@@ -117,14 +117,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 4 | 14 | Wat staat er onderaan je programma? | B (het hoofdprogramma) | 3 | Een leerling zet de drie delen op volgorde |
 | 5 | 15 | Werkblad 1b: jouw naam voor de functie `g` | een werkwoord plus wat er geteld wordt (`tel_volwassenen`) | 1 | Drie namen op het bord, de klas kiest |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, A (`x`): kort typen, maar de lezer moet alles lezen. B (`fout`): een aantal, een tekst of `True`? D: klopt, maar te lang om te lezen.
-- Moment 2, B, C of D: denkt dat elk getal een constante moet worden. De toets: vraagt een lezer zich af waarom juist dit getal?
-- Moment 3, A (`# keer 1.21`): herhaalt de code; de fout die je het meest verwacht. B zegt niets, D legt Python uit in plaats van het programma.
-- Moment 4, C: dan roept het hoofdprogramma een functie aan die Python nog niet kent. A: constanten staan bovenaan.
-- Moment 5: `tel` is te vaag, `volwassenen` heeft geen werkwoord, `bereken_n` houdt de oude naam.
-
 **Slide 15, 6 minuten: werkblad opdracht 1.**
 
 1. 1a: doe `l` voor op het bord. "Bij de aanroep zie ik `g(p)`, en `p` is een lijst met getallen die met 18 vergeleken worden. Leeftijden. Een lijst krijgt een meervoud: `leeftijden`." Vraag bij `i`: "Hoe heette de lusvariabele bij de lijst `leerlingen`?"
@@ -140,12 +132,14 @@ Wat een fout antwoord betekent:
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Een telprogramma opknappen (op papier) | samen | samen |
 | 2 | vastzetting | Zes commentaarregels beoordelen (op papier) | in de les | overslaan |
-| 3 | vastzetting | De fietsverhuur opknappen; uitvoer blijft 21 en 53 | a tot c in de les, d en e thuis | in de les |
-| 4 | verdieping | Docstring, namen voor `True`/`False`, constanten | overslaan | a tot c in de les, d en e thuis |
+| 3 | vastzetting | De fietsverhuur opknappen; uitvoer blijft 21 en 53 | a tot en met c in de les, d en e thuis | b tot en met d in de les, e thuis |
+| 4 | verdieping | Docstring, namen voor `True`/`False`, constanten | overslaan | a tot en met c in de les, d en e thuis |
 | 5 | verdieping | De quiz uit D1.19 opknappen | huiswerk | huiswerk |
 | 6 | synthese | Een nette functie die toch misleidt | extra | extra |
 
-Huiswerk is havo 3d, 3e en 5, vwo 4d, 4e en 5, ongeveer 25 minuten. Wie thuis geen computer heeft, maakt 5 op papier en beantwoordt 3e en 4e zonder uit te voeren. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad; laat leerlingen controleren dat de uitvoer na elke verandering gelijk blijft. Wie bij moment 5 fout had, begint met jou aan havo 2a of vwo 3a.
+Wat van de route niet af is, komt bij het huiswerk.
+
+Huiswerk is havo 3d, 3e en 5, vwo 3e, 4d, 4e en 5, ongeveer 25 minuten. Wie thuis geen computer heeft, maakt 5 op papier en beantwoordt 3e en 4e zonder uit te voeren. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad; laat leerlingen controleren dat de uitvoer na elke verandering gelijk blijft. Wie bij moment 5 fout had, begint met jou aan havo 2a of vwo 3b.
 
 Vraag tijdens het rondlopen "Hoe controleer je dat je uitvoer nog gelijk is?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4). Let op:
 
@@ -164,7 +158,7 @@ Vraag tijdens het rondlopen "Hoe controleer je dat je uitvoer nog gelijk is?" (o
 
 Na de les: vraag 1 goed … %. Vraag 2 "niet nuttig" … %. Vraag 3 goed … %. Wie het commentaar nuttig vindt, krijgt het briefje terug met de vraag: "Wat weet je hierdoor dat je niet aan de code zag?" Heeft minder dan 80% vraag 2 goed, zet dan aan het begin van D1.21 één overbodig en één nuttig commentaar op het bord.
 
-**Slide 18.** Vooruitblik: moet je alles zelf schrijven? Sommige functies heeft iemand anders al voor je gemaakt.
+**Slide 18.** Terwijl je de briefjes ophaalt. Vooruitblik: moet je alles zelf schrijven? Sommige functies heeft iemand anders al voor je gemaakt.
 
 ## Differentiatie havo/vwo
 
@@ -188,7 +182,7 @@ Na de les: vraag 1 goed … %. Vraag 2 "niet nuttig" … %. Vraag 3 goed … %. 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 15. Bovenaan staat het programma van slide 4.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes. De exit-tickets van D1.19 (vraag 2) voor de ophaalvraag.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 4 en 6. Opdracht 1, 2 en 5 zijn op papier; 5d mag op de computer.
 - Wie bij opdracht 3 een naam op één plek vergeet, krijgt vanaf Python 3.11 `NameError: name 'd' is not defined. Did you mean: 'id'?`. De suggestie slaat hier nergens op. Oudere versies geven geen suggestie.

@@ -13,7 +13,7 @@ Snapt iemand anders wat jij schreef?
 
 <!--
 VOORAF. Les D1.20. Vorige les: een groot probleem opdelen (D1.19). Volgende les: bibliotheken gebruiken (D1.21).
-Klaarleggen: wisbordjes en stiften, werkblad D1.20 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
+Klaarleggen: wisbordjes en stiften, werkblad D1.20 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken. Deel het werkblad pas uit bij slide 15: bovenaan staat het programma van slide 4.
 Lees vooraf de exit-tickets van D1.19, vraag 2: wie daar bij "eruit" een print noemde, vraag ik bij de ophaalvraag door.
 -->
 
@@ -145,7 +145,7 @@ clicks: 1
 UITLEG stap 2 en VOORDOEN (0:17 tot 0:19). Eén nieuw idee: een getal dat iets betekent, zet ik bovenaan in een vakje met een naam in hoofdletters. Dat heet een constante.
 Voor de klik: "Welke getallen betekenen hier iets?" 10, 15 en 12.5. Een leerling verklaart waarom juist deze getallen een naam krijgen.
 Klik: "Drie vakjes bovenaan. De hoofdletters zijn een afspraak tussen programmeurs: dit vakje verander ik nergens in het programma. Gaat de korting naar 20, dan pas ik één regel aan, bovenaan."
-In D1.12 zei ik: een functie kijkt liever niet naar vakjes van het hoofdprogramma. Een constante is de uitzondering: hij verandert nooit, dus er kan niets stiekem misgaan.
+In D1.12 zei ik: een functie kijkt liever niet naar vakjes van het hoofdprogramma. Een constante is de uitzondering: je spreekt af dat je hem nergens verandert. Python houdt je niet tegen, dus je moet je er zelf aan houden.
 -->
 
 ---
@@ -226,6 +226,7 @@ CONTROLE 4 (0:27 tot 0:28). Wisbordjes, tegelijk omhoog.
 Goed is B. De volgorde is: constanten, functies, hoofdprogramma.
 Wie C kiest: dan roept het hoofdprogramma een functie aan die Python nog niet kent, en volgt een NameError. Wie A kiest: constanten staan juist bovenaan, daar vindt iedereen ze terug. Wie D kiest: commentaar staat bij de regel waar het over gaat.
 Minder dan 80% goed: de drie delen op het bord, een leerling zet ze in de goede volgorde en zegt waarom.
+Wie vooruitloopt: "Mag een constante ook tussen twee functies staan? Doet het programma het dan nog?" Ja, als hij er maar staat vóór de aanroep. Netjes is het niet.
 -->
 
 ---
@@ -251,12 +252,12 @@ Minder dan 80% goed bij de naam: drie namen van bordjes op het bord, de klas kie
 
 # Nu jij: maak code leesbaar
 
-- Havo: opdracht 2, dan 3a tot 3c
-- Vwo: opdracht 3, dan 4a tot 4c
+- Havo: opdracht 2, dan 3a tot en met 3c
+- Vwo: opdracht 3b tot en met 3d, dan 4
 - Eerste twee minuten alleen, zonder hulp
 - Vast? Lees een hint, vraag je buur
 
-Thuis havo: 3d, 3e en 5. Thuis vwo: 4d, 4e en 5. Klaar? Opdracht 6.
+Thuis havo: 3d, 3e en 5. Thuis vwo: 3e, 4d, 4e en 5. Klaar? Opdracht 6.
 
 <Timer :minuten="12" />
 
@@ -265,9 +266,9 @@ ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 5 goed ging.
 Opdracht 2 is op papier, opdracht 3 op de computer: de leerlingen typen een onleesbaar programma over en geven het tijdens het typen betere namen. De uitvoer moet 21 en 53 blijven.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik let op wie een naam op één plek verandert en de NameError niet snapt.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Hoe controleer je dat je uitvoer nog gelijk is?".
+Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a of 3b. Ik vraag bij het rondlopen "Hoe controleer je dat je uitvoer nog gelijk is?".
 De hints staan op het werkblad. Helpt een hint en je buur niet, dan kom ik.
-Thuis: havo maakt 3d, 3e en 5, vwo 4d, 4e en 5.
+Thuis: havo maakt 3d, 3e en 5, vwo 3e, 4d, 4e en 5.
 -->
 
 ---
@@ -302,5 +303,5 @@ layout: end
 Volgende les: bibliotheken gebruiken
 
 <!--
-AFSLUITING (0:50). Vooruitblik op D1.21. Je kunt nu een programma opdelen en leesbaar opschrijven. Maar sommige functies heeft iemand anders al voor je gemaakt.
+AFSLUITING (0:50, terwijl ik de briefjes ophaal). Vooruitblik op D1.21. Je kunt nu een programma opdelen en leesbaar opschrijven. Maar sommige functies heeft iemand anders al voor je gemaakt.
 -->
