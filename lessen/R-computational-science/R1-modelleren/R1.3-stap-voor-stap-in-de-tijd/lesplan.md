@@ -76,7 +76,7 @@ Heeft minder dan 80% het goed, reken de som dan eerst in drie stappen voor op he
 
 Helpende vragen: "Waarom valt de bal in de eerste stap niets?" (de snelheid is nog 0) en "Wat verandert er als je de stap halveert?"
 
-**Slide 7, 2 minuten.** Laat rij voor rij voorspellen: 10, 100, 1000 stappen. Zeg: "Dit is de verdubbelproef van B1.7, nu met een tien keer kleinere tijdstap. Tien keer zo nauwkeurig kost tien keer zoveel werk." Vraag op het wisbordje: "Een weermodel voorspelt 18 graden en de thermometer meet 20 graden. Is 20 graden de fout, ja of nee?" (controle 2).
+**Slide 7, 2 minuten.** Laat rij voor rij voorspellen: 1, 10, 100 stappen. Zeg: "Dit is de verdubbelproef van B1.7, waar je n verdubbelde en de stappen telde, nu met een tien keer kleinere tijdstap. Tien keer zo nauwkeurig kost tien keer zoveel werk." Vraag op het wisbordje: "Een weermodel voorspelt 18 graden en de thermometer meet 20 graden. Is 20 graden de fout, ja of nee?" (controle 2).
 
 **Slide 11, 2 minuten.** De regel in één zin: "In één stap reken je met de waarden van het begin van de stap. Daarom eerst de plaats, dan de snelheid." Slide 12 laat zien wat er gebeurt als je de regels omdraait.
 
@@ -84,22 +84,9 @@ Helpende vragen: "Waarom valt de bal in de eerste stap niets?" (de snelheid is n
 
 **Slide 9, 5 minuten.** De lus met 2 stappen, in 12 klikken. Zeg de waarden van plaats en snelheid hardop.
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "De zwaartekracht, 9,8. Een instelling." |
-| 2 | 2 | "Twee stappen in 1 seconde. Ook een instelling." |
-| 3 | 3 | "De tijdstap is 1 gedeeld door 2: een halve seconde. Zo past hij altijd bij het aantal stappen." |
-| 4 | 4 | "Toestand 1: de plaats. De bal is nog niet gevallen." |
-| 5 | 5 | "Toestand 2: de snelheid. Die is 0." |
-| 6 | 6 | "Ronde 1 van 2." |
-| 7 | 7 | "Eerst de plaats, met de snelheid van het begin van de stap: 0 keer 0,5 is 0." |
-| 8 | 8 | "Dan de nieuwe snelheid: 0 plus 9,8 keer 0,5 is 4,9." |
-| 9 | 6 | "Ronde 2 van 2." |
-| 10 | 7 | "De plaats, met de snelheid van het begin van deze ronde: 4,9 keer 0,5 is 2,45." |
-| 11 | 8 | "Dan de nieuwe snelheid: 4,9 plus 4,9 is 9,8." |
-| 12 | 9 | "Gevallen na 1 seconde: 2,45 meter. Dat zagen we ook in de demo." |
+De zinnen per klik staan in de notities.
 
-Vraag bij klik 7: "Welke snelheid gebruik ik, de oude of de nieuwe?" De oude. Vraag na klik 5 op het wisbordje: "Is `g` een toestand van dit model, ja of nee?" (controle 4). Haakt iemand af, laat dan de tabel van slide 3 zien en ga een klik terug.
+Vraag bij klik 7: "Welke snelheid gebruik ik, de oude of de nieuwe?" De oude. Vraag na klik 5 op het wisbordje: "Is `g` een toestand van dit model, ja of nee?" (controle 4). Haakt iemand af, laat dan de tabel van opdracht 1a zien en ga een klik terug.
 
 Zeg bij klik 3 ook waarom je `1 / stappen` uitrekent en niet steeds 0,1 bij de tijd optelt: kommagetallen zijn een benadering (C4.3), en dan stopt de lus soms een ronde te laat.
 
@@ -113,7 +100,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 7 | Een weermodel voorspelt 18 graden, de meting is 20 graden. Is 20 graden de fout, ja of nee? | Nee | 1 | Reken het verschil uit: 20 min 18 is 2 graden, dát is de fout |
 | 3 | 8 | Tijdstap 100 keer kleiner: hoeveel stappen? | A (100 keer zoveel) | 1 | Slide 7: leg 10 en 100 stappen naast elkaar |
 | 4 | 9 | Is `g = 9.8` een toestand van dit model, ja of nee? | Nee | 2 | Wijs op slide 9 aan welke twee getallen elke ronde veranderen |
-| 5 | 10 | Na ronde 2: plaats en snelheid? | B (2,45 en 9,8) | 2 | Slide 9, klik 6 tot 11, met twee vakjes hardop |
+| 5 | 10 | 4 stappen: plaats en snelheid na ronde 2? | B (0,6125 en 4,9) | 2 | Slide 9, klik 6 tot 11, met twee vakjes hardop |
 | 6 | 12 | Regels omgedraaid, `stappen = 1`: wat print het? | C (9.8) | 2 | Samen doorrekenen met de vakjes plaats en snelheid |
 | 7 | 13 | Welke regel verander je voor stappen van 0,001 s? | D (`stappen = 1000`) | 3 | Slide 9, klik 2 en 3: waar komt de tijdstap vandaan? |
 | 8 | 14 | Maan, 4 stappen: plaats na stap 3? | 0,3 | 2 | Stap 3 samen in een tabel: stap, plaats, snelheid |
@@ -124,7 +111,7 @@ Wat een fout antwoord betekent:
 - Moment 2, ja: de leerling noemt de echte meting de fout, niet het verschil tussen model en meting.
 - Moment 3, B (10 keer): de leerling denkt aan de fout, niet aan het aantal stappen. C (2 keer): verdubbelen in plaats van vermenigvuldigen. D (100 erbij): optellen in plaats van vermenigvuldigen.
 - Moment 4, ja: de leerling haalt een vaste instelling (`g`) en een toestand die elke ronde verandert door elkaar.
-- Moment 5, A (0 en 4,9): de waarden na ronde 1. C (4,9 en 9,8): de plaats met de nieuwe snelheid gerekend. D (2,45 en 4,9): de snelheid van ronde 1.
+- Moment 5, A (0 en 2,45): de waarden na ronde 1. C (1,225 en 4,9): de plaats met de nieuwe snelheid gerekend. D (0,6125 en 2,45): de snelheid van ronde 1.
 - Moment 6, A (0): de leerling rekent met het gewone programma. B (4.9): het gemiddelde, maar de computer middelt niet. D (19.6): de snelheid twee keer geteld.
 - Moment 7, A (`dt = 0.001`): de lus draait dan nog steeds 10 keer. B: de zwaartekracht verandert. C: `range` wil een geheel getal en geeft een `TypeError`.
 - Moment 8, 0,4 of 0,6: de nieuwe snelheid voor de plaats gebruikt. 1,2: de snelheid in plaats van de plaats.
@@ -139,7 +126,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 11 minuten.** Begin pas als moment 8 goed ging; doe anders eerst stap 4 van opdracht 1c klassikaal. Alles in de les gaat op papier met een rekenmachine.
 
-De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 2, 4a, 4c en 4d. Iedereen maakt eerst opdracht 1 af. Klaar? Havo opdracht 4, vwo opdracht 3 en 4b. Opdracht 6 (met een computer) is extra voor thuis.
+De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 2, 4a, 4c en 4d. Iedereen maakt eerst opdracht 1 af. Vastgelopen? Achter op het werkblad staan hints. Klaar? Havo opdracht 4, vwo opdracht 3 en 4b. Opdracht 6 (met een computer) is extra voor thuis.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -150,7 +137,7 @@ De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 2, 4a, 4c en 4
 | 5 | De val in Python | huiswerk (15 min) | huiswerk (15 min) |
 | 6 | 20 meter vallen op de maan | extra | extra |
 
-Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 35 minuten.
+Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 35 minuten. Wie thuis geen computer heeft, maakt opdracht 5 op school.
 
 Loop eerst langs wie bij de wisbordjes twijfelde. Bij opdracht 2a vergeten leerlingen vaak dat de bal in de eerste stap 0 meter valt. Vraag dan: "Staat de bal na stap 1 al beneden?"
 
@@ -190,7 +177,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 0,4 … %, 0,8 … % (de snelheid), 1,2 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit op slide 3: daar begint opdracht 1a.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine per leerling.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 5 en 6; mag thuis. Slide 13, antwoord C, noemt `TypeError: 'float' object cannot be interpreted as an integer` (Python 3.11 en nieuwer; oudere versies geven vrijwel dezelfde tekst).
 - De valversnelling is ongeveer 9,81 m/s² op aarde en 1,62 m/s² op de maan; de les rekent met 9,8 en 1,6, als gegeven.
