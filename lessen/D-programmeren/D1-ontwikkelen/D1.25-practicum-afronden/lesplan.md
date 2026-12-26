@@ -42,7 +42,7 @@ Dit is een practicumles: er komt geen nieuwe Python bij. De uitleg is in twee st
 | 0:03 | Ontdekken | 3 en 4 | Gebruikt de uitleenlijst één keer echt | Schrijft op wat er moet staan en wat er staat |
 | 0:07 | Leerdoelen en route | 5 en 6 | Noemt de doelen, wijst les 4 aan | Luistert |
 | 0:08 | Controle van begrip | 7 | Wisbordvraag over een late fout | Schrijft een letter op |
-| 0:10 | Practicum: afronden | 8 | Tekent mijlpaal 4 af, stelt regelvragen | Werkblad stap 1 tot en met 5, levert in |
+| 0:10 | Practicum: afronden | 8 | Stelt de laatste regelvragen | Werkblad stap 1 tot en met 5, levert in |
 | 0:22 | Voordoen | 9 | Geeft zelf een demo van anderhalve minuut | Benoemt de vier onderdelen |
 | 0:25 | Controle van begrip | 10 | Wisbordvraag over het begin van een demo | Schrijft een letter op |
 | 0:27 | Demoronde | 11 | Bewaakt de tijd, kijkt bij elke groep | Geeft een demo, schrijft tops en tips |
@@ -111,18 +111,18 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2 en 3 pas verder al
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 3 | Wat moet er staan, en wat denk je dat er staat? | Moet: 1. Staat: 2 | 1 | Niets: klik 1 geeft het antwoord |
-| 2 | 7 | Vijf minuten vóór het inleveren vind je een fout. Wat nu? | B (opschrijven als bekend gebrek) | 1 | Slide 3, klik 3: de twee eerlijke keuzes |
+| 2 | 7 | Twee minuten vóór het inleveren vind je een fout. Wat nu? | B (opschrijven als bekend gebrek) | 1 | Slide 3, klik 3: de twee eerlijke keuzes |
 | 3 | 10 | Waarmee begin je je demo? | D (voor wie het is en wat het kan) | 2 | De vier onderdelen van slide 9 nog eens |
 | 4 | 11 | Bij elke demo: één top en één tip op je werkblad | Over het programma of de uitleg | 2 | Lees na ronde 1 een goede tip voor |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, "staat 1": vertrouwt erop dat goede tests een goed programma betekenen. Wie 2 voorspelt, zag dat `tel_spullen` niets weet van afvinken.
-- Moment 2, A (snel herstellen): herstellen én alle tests haal je niet in vijf minuten. C (de eis schrappen): dan klopt de balans niet meer met de afspraak. D (niets zeggen): telt zwaarder als je het bij het nakijken vindt.
+- Moment 2, A (snel herstellen): in twee minuten herstel je niet én doe je niet alle tests opnieuw. C (de eis schrappen): dan klopt de balans niet meer met de afspraak. D (niets zeggen): telt zwaarder als je het bij het nakijken vindt.
 - Moment 3, A (de code voorlezen): de kijker weet nog niet wat het programma doet. B en C horen later in de demo.
 - Moment 4: "leuk gedaan" is geen top, "kan beter" geen tip. Een goede tip is een melding zoals in D1.24.
 
-**Mijlpaal 4 inhalen.** Teken tijdens het afronden mijlpaal 4 af bij wie hem nog mist, met een regelvraag aan beide leerlingen. Bevraag ook wie op je lijst nog een regelvraag mist of op niveau 0 staat.
+**De laatste regelvragen.** Stel ze aan wie op je lijst nog leeg is of op 0 staat, vóór 0:22. Lukt dat niet, dan telt reflectievraag 2 als regelvraag. Wie mijlpaal 4 nog mist, laat een buurtweetal aftekenen.
 
 **Mijlpaal 5: ingeleverd en gedemonstreerd.** Om 0:22 is het programma ingeleverd; in de demo laat je zien wat je inleverde. Zet mijlpaal 5 op je lijst als het programma binnen is en je het tweetal bij de demoronde bezig zag.
 
@@ -181,7 +181,7 @@ Lees na de les:
 - vraag 3: geven beide partners hetzelfde beeld?
 - vraag 4: staat er een echt moment ("toen de test van Noor ineens 0 gaf") en geen algemene zin ("beter plannen")?
 
-Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijken en om te kiezen wie nog een regelvraag of een gesprek krijgt. De niveaus staan in het beoordelingsmodel.
+Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijken en om te kiezen wie nog een gesprek krijgt. De niveaus staan in het beoordelingsmodel.
 
 **Slide 13, 2 minuten.** De leerlingen leveren per tweetal alle werkbladen in, D1.22 tot en met D1.25. Sluit af: "Vier lessen geleden hadden jullie een idee. Nu is er een programma dat werkt, met tests die het bewijzen. Kern, tests, één ding tegelijk: zo doe je het bij elk volgend programma weer."
 

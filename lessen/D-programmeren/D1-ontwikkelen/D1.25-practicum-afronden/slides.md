@@ -7,7 +7,7 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Eigen programma 4: afronden en presenteren
+# Eigen programma&nbsp;4: afronden en presenteren
 
 Wanneer mag je zeggen: mijn programma is af?
 
@@ -101,13 +101,13 @@ Wie mijlpaal 4 nog niet heeft: ik kom tijdens het afronden langs.
 clicks: 1
 ---
 
-# Vijf minuten vóór het inleveren vind je een fout. Wat nu?
+# Twee minuten vóór het inleveren vind je een fout. Wat nu?
 
 <Keuze :opties="['Snel herstellen en inleveren', 'Opschrijven als bekend gebrek', 'De eis van je lijst halen', 'Niets zeggen']" :goed="1" />
 
 <!--
 CONTROLE 2 (0:08 tot 0:10). Wisbordjes, tegelijk omhoog.
-Goed is B. In vijf minuten haal je herstellen en alle tests opnieuw niet.
+Goed is B: in twee minuten herstel je niet én doe je niet alle tests opnieuw.
 Wie A kiest: een reparatie zonder tests kan iets anders breken. Wie C kiest: dan klopt de lijst met het programma, maar niet met wat je hebt afgesproken. Wie D kiest: ik vind het bij het nakijken, en dan telt het zwaarder.
 Vervolgvraag: "En met een kwartier?" Herstellen, een test erbij, alle tests opnieuw.
 Minder dan 80% goed: slide 3 terug, klik 3.
@@ -128,8 +128,8 @@ Thuis: geen huiswerk.
 
 <!--
 PRACTICUM, afronden (0:10 tot 0:22). Werkblad stap 1 tot en met 5. Geen nieuwe uitbreidingen.
-Ik zeg de zes punten: wat (stap 1 tot en met 5), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (om 0:22 ingeleverd; ik teken af en stel regelvragen) en klaar (de demo oefenen, niets meer veranderen).
-Ik teken mijlpaal 4 af bij wie dat nog moet, met een regelvraag aan elk van de twee. Ook wie op mijn lijst nog een regelvraag mist, stel ik nu een regelvraag.
+Ik zeg de zes punten: wat (stap 1 tot en met 5), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (om 0:22 ingeleverd; ik teken af en stel de laatste regelvragen) en klaar (de demo oefenen, niets meer veranderen).
+Wie mijlpaal 4 nog mist, laat een buurtweetal aftekenen. Ik stel de laatste regelvragen aan wie op mijn lijst nog leeg is of op 0 staat.
 Een eindbalans met overal "goed" zonder test: "Laat me de test van deze eis zien."
 Een lege lijst met bekende gebreken: "Wat gebeurt er als ik hier een letter typ?"
 Om 0:20: "Nog twee minuten. Niets meer veranderen. Inleveren, en je demo voorbereiden."
@@ -149,7 +149,7 @@ Om 0:22: handen van het toetsenbord. Wat je in de demo laat zien, is wat je hebt
 VOORDOEN (0:22 tot 0:25). Uitleg stap 1. Ik geef eerst zelf een demo van anderhalve minuut, met de uitleenlijst op het grote scherm. Dan pas wijs ik naar de lijst.
 1: "Ik leen vaak spullen uit en weet dan niet meer aan wie. Het programma houdt bij wie wat heeft, telt per persoon en vinkt af wat terug is."
 2: Ik typ wat ik heb voorbereid: l, dan a, 1, weer l, dan p, noor. "De rekenmachine is terug, en Noor, met een kleine letter, heeft er nog één."
-3: tel_spullen. "Erin de lijst en een naam, eruit een getal. Hij telt alleen wat bij die naam hoort en nog niet terug is."
+3: tel_spullen. "Erin de lijst en een naam, eruit een getal. Hij telt alleen wat bij die naam hoort en nog niet terug is." Ik loop hem regel voor regel na en noem de waarden hardop.
 4: "Een letter waar een nummer moet: dan stopt het programma. En de lijst wordt nog niet bewaard."
 "Wat deed ik achter elkaar?" De klas noemt de vier onderdelen. "Wat deed ik niet?" De code voorlezen, en ter plekke bedenken wat ik typ.
 Jullie zijn met zijn tweeën: de een laat zien, de ander legt de functie uit.
@@ -167,8 +167,7 @@ clicks: 1
 CONTROLE 3 (0:25 tot 0:27). De vorige slide is uit beeld. Wisbordjes, tegelijk omhoog.
 Goed is D: de kijker moet eerst weten wat het programma doet.
 Wie A kiest, leest code voor aan iemand die nog niet weet waar het over gaat. Wie B of C kiest: dat komt later, bij onderdeel 3 en 4.
-Bij onderdeel 3 loop ik tel_spullen regel voor regel na en noem ik de waarden hardop. De klas noemt daarna de vier onderdelen.
-Vervolgvraag: "Wat typ je bij onderdeel 2?" Wat je hebt voorbereid: de proef van je werkblad.
+Vervolgvraag: "Je hebt nog maar één minuut. Welk onderdeel schrap je, en waarom?" Meer antwoorden zijn goed, als onderdeel 2 blijft.
 Minder dan 80% goed: de vier onderdelen nog een keer, een leerling zegt bij elk waarom.
 -->
 

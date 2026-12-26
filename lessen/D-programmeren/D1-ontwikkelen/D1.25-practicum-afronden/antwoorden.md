@@ -5,7 +5,7 @@ Deze antwoorden horen bij de laatste les van het practicum en bij het nakijken. 
 1. [De eindbalans en het eindprogramma van de uitleenlijst](#de-eindbalans-van-de-uitleenlijst)
 2. [De controlemomenten, de demo en de tops en tips](#de-controlemomenten)
 3. [Het beoordelingsmodel](#het-beoordelingsmodel): acht onderdelen met niveaus en weging, en hoe het cijfer wordt berekend
-4. [Individueel beoordelen in een tweetal](#individueel-beoordelen-in-een-tweetal), met de lijst voor de regelvragen
+4. [Individueel beoordelen in een tweetal](#individueel-beoordelen-in-een-tweetal), met de lijst voor de regelvraag
 5. [Het planningsblad en het logboek lezen](#het-planningsblad-en-het-logboek-lezen)
 6. [Het reflectieformulier lezen](#het-reflectieformulier-lezen)
 7. [Eigen werk, plagiaat en AI-hulp](#eigen-werk-plagiaat-en-ai-hulp), met het mondelinge gesprek
@@ -137,7 +137,7 @@ Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niv
 | 4 | Testen | A1 | 10 | samen | de testtabellen van D1.23 en D1.24, de eindbalans |
 | 5 | Leesbare code | D1 | 10 | samen | het programma, de vijf vragen op werkblad D1.24 |
 | 6 | Samenwerken en proces | A3 | 10 | alleen | het logboek, het planningsblad, de meldingen in de testronde |
-| 7 | De eigen code uitleggen | D1, A3 | 15 | alleen | de regelvragen bij mijlpaal 3 en 4, reflectievraag 2 |
+| 7 | De eigen code uitleggen | D1, A3 | 15 | alleen | de regelvraag, reflectievraag 2 |
 | 8 | Demo en terugblik | A1, A3 | 5 | alleen | de demoronde, het reflectieformulier |
 | | **Totaal** | | **100** | 70 samen, 30 alleen | |
 
@@ -156,7 +156,7 @@ Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niv
 
 **Havo en vwo.** Het model is hetzelfde; het verschil zit in de basiseisen waar onderdeel 2, 3 en 4 naar verwijzen. Havo: drie functies, een lijst of dictionary, een bestand of een bibliotheek, één uitbreiding, bij één functie een randgeval. Vwo: vier functies, een lijst van dictionaries, een tekstbestand, twee uitbreidingen, bij twee functies een randgeval.
 
-**Onderdeel 7** bepaal ik zo: het gemiddelde van de twee regelvragen (mijlpaal 3 en 4), naar beneden afgerond. Reflectievraag 2 geeft de doorslag als het gemiddelde op een half uitkomt: klopt de uitleg daar met de code, dan rond ik naar boven af.
+**Onderdeel 7** is het gemiddelde van de regelvraag en reflectievraag 2. Bij een half geeft de regelvraag de doorslag.
 
 ### Het cijfer berekenen
 
@@ -181,30 +181,30 @@ Leerling B heeft hetzelfde programma ingeleverd, maar hield het logboek half bij
 
 ### Voorwaarden
 
-- **Wie de eigen code niet kan uitleggen, krijgt nog geen cijfer.** Staat onderdeel 7 na twee regelvragen op niveau 0, dan volgt eerst het gesprek dat hieronder staat. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 2, 3 en 5. Dat is de afspraak van les 1.
+- **Wie de eigen code niet kan uitleggen, krijgt nog geen cijfer.** Staat onderdeel 7 op niveau 0, ook na een tweede kans, dan volgt eerst het gesprek dat hieronder staat. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 2, 3 en 5. Dat is de afspraak van les 1.
 - **Niet op tijd ingeleverd:** de laatste kopie die er wel is (les 2 of les 3) wordt beoordeeld. Voor te laat inleveren zonder geldige reden gelden de regels van de school.
-- **Een partner valt uit** (ziek, of afwezig bij de demo): de ander werkt door en wordt niet benadeeld. De afwezige leerling doet de regelvragen en het reflectieformulier op een later moment. Het product telt voor beiden, als uit het logboek en de regelvragen blijkt dat beiden eraan gewerkt hebben.
+- **Een partner valt uit** (ziek, of afwezig bij de demo): de ander werkt door en wordt niet benadeeld. De afwezige leerling doet de regelvraag en het reflectieformulier op een later moment. Het product telt voor beiden, als uit het logboek en de regelvraag blijkt dat beiden eraan gewerkt hebben.
 - **Wie alleen werkte,** wordt met hetzelfde model beoordeeld. Bij onderdeel 6 vervalt "wat de partner deed"; de meldingen in de testronde en het planningsblad blijven.
 
 ## Individueel beoordelen in een tweetal
 
 Het risico van werken in tweetallen is dat één leerling het werk doet en de ander het cijfer krijgt. De opzet vangt dat op vier plekken op:
 
-1. **De regelvragen** bij mijlpaal 3 en 4: elke leerling krijgt zijn eigen vraag, bij mijlpaal 3 over een functie die de ander typte. De soorten vragen en de niveaus staan in de [antwoorden van D1.23](../D1.23-practicum-kern-bouwen/antwoorden.md).
+1. **De regelvraag** in D1.23 tot en met D1.25: elke leerling krijgt zijn eigen vraag, over een functie die de ander typte. De soorten vragen en de niveaus staan in de [antwoorden van D1.23](../D1.23-practicum-kern-bouwen/antwoorden.md).
 2. **Het logboek**: elke les schrijft elke leerling op wat hij zelf deed en wat de partner deed. Twee logboeken die elkaar tegenspreken, zijn een reden voor een vraag.
 3. **De exit-tickets** van D1.22 tot en met D1.24: individueel, over het eigen programma. Wie daar drie keer de eigen functies niet kan noemen, kent het programma niet.
 4. **Het reflectieformulier**, vraag 2 en 3: de uitleg van een functie van de partner, en ieders beeld van de samenwerking.
 
 De typer en de meelezer wisselen per functie. Bij de functiekaarten (werkblad D1.22, stap 5) en in de testtabel (werkblad D1.23, stap 4) staat wie wat typte.
 
-### De lijst voor de regelvragen
+### De lijst voor de regelvraag
 
 Eén regel per leerling. Ik vul hem in tijdens het aftekenen.
 
-| Leerling | Tweetal | Mijlpaal 1 | Mijlpaal 2 | Mijlpaal 3 | Regelvraag 1 (0 tot 3) | Mijlpaal 4 | Regelvraag 2 (0 tot 3) | Meldingen testronde (0 tot 3) | Mijlpaal 5 | Gesprek nodig? |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | | | | | |
-| | | | | | | | | | | |
+| Leerling | Tweetal | Mijlpaal 1 | Mijlpaal 2 | Mijlpaal 3 | Mijlpaal 4 | Regelvraag (0 tot 3) | Meldingen testronde (0 tot 3) | Mijlpaal 5 | Gesprek nodig? |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | | | | |
+| | | | | | | | | | |
 
 Bij de mijlpalen zet ik de datum. Zo zie ik achteraf ook het tempo: een tweetal dat mijlpaal 3 pas in les 4 haalt en dan een compleet programma met drie uitbreidingen inlevert, vraagt om een gesprek.
 
@@ -285,7 +285,7 @@ Hulpmiddelen die beweren te herkennen of een tekst door een AI is geschreven, ge
 
 ### Het mondelinge gesprek
 
-**Wanneer.** Bij onderdeel 7 op niveau 0 na twee regelvragen, bij een of meer signalen, of bij twee logboeken die elkaar tegenspreken. Ik voer het ook met een paar leerlingen bij wie niets aan de hand is. Zo is het geen beschuldiging, maar een gewoon onderdeel van het practicum.
+**Wanneer.** Bij onderdeel 7 op niveau 0, ook na een tweede kans, bij een of meer signalen, of bij twee logboeken die elkaar tegenspreken. Ik voer het ook met een paar leerlingen bij wie niets aan de hand is. Zo is het geen beschuldiging, maar een gewoon onderdeel van het practicum.
 
 **Hoe.** Vijf minuten, met één leerling, het eigen programma open op het scherm. De partner is er niet bij. Ik begin met: "Ik wil graag dat je me je programma uitlegt." Vier soorten vragen, van makkelijk naar moeilijk:
 
