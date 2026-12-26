@@ -1,0 +1,1213 @@
+{
+  "version": 3,
+  "sha": "af9a5010c5d53ba38bfa42b6e917e753e0e1fb39",
+  "baseSha": "f4541887415b4c759d42302650de7d46184ce477",
+  "preview": "https://pr-218.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of M2.1 opens with what the student learns",
+      "path": "/les/M2.1/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je beschrijft stap voor stap hoe een apparaat reageert en maakt daar een programma van.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je beschrijft stap voor stap hoe een apparaat reageert en maakt daar een programma van.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "removed",
+          "text": "Van voetgangerslicht tot programma"
+        },
+        {
+          "kind": "added",
+          "text": "Een apparaat beschrijven met een toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom doet een knop soms niets?"
+        }
+      ],
+      "path": "/dia/M2.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "removed",
+          "text": "Van voetgangerslicht tot programma"
+        },
+        {
+          "kind": "added",
+          "text": "Een apparaat beschrijven met een toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom doet een knop soms niets?"
+        }
+      ],
+      "path": "/dia/M2.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "removed",
+          "text": "Van voetgangerslicht tot programma"
+        },
+        {
+          "kind": "added",
+          "text": "Een apparaat beschrijven met een toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom doet een knop soms niets?"
+        }
+      ],
+      "path": "/dia/M2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "removed",
+          "text": "Van voetgangerslicht tot programma"
+        },
+        {
+          "kind": "added",
+          "text": "Een apparaat beschrijven met een toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom doet een knop soms niets?"
+        }
+      ],
+      "path": "/dia/M2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Meten, beslissen, bijsturen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe blijft een kamer vanzelf op 20 graden?"
+        }
+      ],
+      "path": "/dia/M2.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Meten, beslissen, bijsturen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe blijft een kamer vanzelf op 20 graden?"
+        }
+      ],
+      "path": "/dia/M2.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Meten, beslissen, bijsturen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe blijft een kamer vanzelf op 20 graden?"
+        }
+      ],
+      "path": "/dia/M2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Meten, beslissen, bijsturen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe blijft een kamer vanzelf op 20 graden?"
+        }
+      ],
+      "path": "/dia/M2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "Een apparaat beschrijven met een toestandsdiagram"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Meten, beslissen, bijsturen: de regelkring"
+        },
+        {
+          "kind": "added",
+          "text": "De regelkring: meten, beslissen en bijsturen"
+        }
+      ],
+      "path": "/domein/m/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "Een apparaat beschrijven met een toestandsdiagram"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Meten, beslissen, bijsturen: de regelkring"
+        },
+        {
+          "kind": "added",
+          "text": "De regelkring: meten, beslissen en bijsturen"
+        }
+      ],
+      "path": "/domein/m/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.1 Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "M2.1 Een apparaat beschrijven met een toestandsdiagram"
+        }
+      ],
+      "path": "/les/M1.4/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.1 Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "M2.1 Een apparaat beschrijven met een toestandsdiagram"
+        }
+      ],
+      "path": "/les/M1.4/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.1 Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "M2.1 Een apparaat beschrijven met een toestandsdiagram"
+        }
+      ],
+      "path": "/les/M1.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.1 Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "M2.1 Een apparaat beschrijven met een toestandsdiagram"
+        }
+      ],
+      "path": "/les/M1.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.1 Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "M2.1 Een apparaat beschrijven met een toestandsdiagram"
+        }
+      ],
+      "path": "/les/M1.4/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.1 Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "M2.1 Een apparaat beschrijven met een toestandsdiagram"
+        }
+      ],
+      "path": "/les/M1.4/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.1 Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "M2.1 Een apparaat beschrijven met een toestandsdiagram"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden M2.1: Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden M2.1: Een apparaat beschrijven met een toestandsdiagram"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Eigen antwoord. Bijvoorbeeld één regel voor beide toestanden: if toestand in [\"ingeschakeld\", \"alarm\"] and button_a.was_pressed():, of een dictionary met een overgangstabel zoals in B3.4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) Eigen antwoord. Bijvoorbeeld één regel voor beide toestanden: if toestand in [\"ingeschakeld\", \"alarm\"] and button_a.was_pressed():, of een dictionary met een overgangstabel zoals in B3.4."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Nee, niet met één druk. Net na het oversteken zit het systeem in \"herstel\". De druk wordt onthouden, maar de regel button_a.was_pressed() na sleep(4000) gooit hem weg. Hij moet nog een keer drukken."
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Zet de regel button_a.was_pressed() vóór sleep(4000). Een druk van tijdens het oversteken vervalt dan nog steeds. Een druk tijdens \"herstel\" blijft onthouden. Na de 4 seconden groen wordt het meteen oranje. Uitgevoerd: het display toont dan bij 14100 ms O, door de druk na 11 s."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1, doel 2) Niets: bij \"oversteken\" staat geen pijl voor de knop. Veelgemaakte fouten: \"dan wordt het herstel\" (dat is de pijl van 5 s) of \"de lamp gaat uit\"."
+        },
+        {
+          "kind": "added",
+          "text": "(T1, doel 2) Herstel: bij \"oversteken\" en bij \"herstel\" staat geen pijl voor de knop, dus beide drukken doen niets. Veelgemaakte fouten: \"groen\" (de 4 s van herstel zijn nog niet voorbij) of \"oranje\" (een druk als pijl gelezen)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.2 Meten, beslissen, bijsturen: de regelkring"
+        },
+        {
+          "kind": "added",
+          "text": "M2.2 De regelkring: meten, beslissen en bijsturen"
+        }
+      ],
+      "path": "/les/M2.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.1 Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "M2.1 Een apparaat beschrijven met een toestandsdiagram"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden M2.1: Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden M2.1: Een apparaat beschrijven met een toestandsdiagram"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Eigen antwoord. Bijvoorbeeld één regel voor beide toestanden: if toestand in [\"ingeschakeld\", \"alarm\"] and button_a.was_pressed():, of een dictionary met een overgangstabel zoals in B3.4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) Eigen antwoord. Bijvoorbeeld één regel voor beide toestanden: if toestand in [\"ingeschakeld\", \"alarm\"] and button_a.was_pressed():, of een dictionary met een overgangstabel zoals in B3.4."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Nee, niet met één druk. Net na het oversteken zit het systeem in \"herstel\". De druk wordt onthouden, maar de regel button_a.was_pressed() na sleep(4000) gooit hem weg. Hij moet nog een keer drukken."
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Zet de regel button_a.was_pressed() vóór sleep(4000). Een druk van tijdens het oversteken vervalt dan nog steeds. Een druk tijdens \"herstel\" blijft onthouden. Na de 4 seconden groen wordt het meteen oranje. Uitgevoerd: het display toont dan bij 14100 ms O, door de druk na 11 s."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1, doel 2) Niets: bij \"oversteken\" staat geen pijl voor de knop. Veelgemaakte fouten: \"dan wordt het herstel\" (dat is de pijl van 5 s) of \"de lamp gaat uit\"."
+        },
+        {
+          "kind": "added",
+          "text": "(T1, doel 2) Herstel: bij \"oversteken\" en bij \"herstel\" staat geen pijl voor de knop, dus beide drukken doen niets. Veelgemaakte fouten: \"groen\" (de 4 s van herstel zijn nog niet voorbij) of \"oranje\" (een druk als pijl gelezen)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.2 Meten, beslissen, bijsturen: de regelkring"
+        },
+        {
+          "kind": "added",
+          "text": "M2.2 De regelkring: meten, beslissen en bijsturen"
+        }
+      ],
+      "path": "/les/M2.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.1 Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "M2.1 Een apparaat beschrijven met een toestandsdiagram"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M1.4 Meten is niet weten: ruis en ijken"
+        },
+        {
+          "kind": "added",
+          "text": "M1.4 Meetfouten: ruis en ijken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.2 De regelkring"
+        },
+        {
+          "kind": "added",
+          "text": "M2.2 De regelkring: meten, beslissen en bijsturen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit op slide 14."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3, 1 minuut. Lees de lessen van de unit voor: toestanden, de regelkring, op tijd reageren, het practicum en de eindopdracht. Vwo heeft daarna nog soepel regelen en meer dingen tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3, 1 minuut. Lees de lessen van de unit voor: toestanden, de regelkring, hoe snel een besturing moet reageren, het practicum en de eindopdracht. Vwo heeft daarna nog soepel regelen en meer taken tegelijk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 (regel 1 en 2) \"Het systeem onthoudt een toestand. Dat wordt een variabele, toestand, en die begint op groen. De lus stopt nooit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 (regel 3 tot en met 6) \"Ben ik in groen? Dan laat ik G zien: de actie. Dan de pijl: is de knop ingedrukt? Dan wordt de toestand oranje. Een pijl met een knop is een if.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 (regel 7 tot en met 10) \"Oranje: actie O. Deze pijl is tijd: twee seconden wachten, dan oversteken. Een pijl met tijd is een sleep.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Zeg erbij: \"was_pressed() is waar als de knop is ingedrukt sinds de vorige keer dat je het vroeg.\" En: \"Tijdens sleep luistert het programma niet naar de knop. Hier is dat goed, want de knop doet in oranje niets.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik 1 (regel 11 tot en met 14): oversteken, hetzelfde patroon. Actie V, vijf seconden wachten, dan herstel."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik 2 (regel 15 tot en met 19): herstel. Actie G, vier seconden wachten. Zeg bij regel 18: \"Drukt iemand tijdens die vier seconden op de knop, dan onthoudt de micro:bit dat. Regel 18 gooit die druk weg, want in herstel doet de knop niets.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik 3 (regel 20): een korte pauze per ronde."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2d. Wie opdracht 1 lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten."
+        },
+        {
+          "kind": "added",
+          "text": "Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2d. Wie opdracht 1 lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 synthese Een toestand knipperen toevoegen 15 extra huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo opdracht 4 (ongeveer 15 minuten, computer nodig); vwo opdracht 3, 4 en 5 (ongeveer 40 minuten). Vraag tijdens het rondlopen \"Hoe controleer je dat?\" (loop je tabel na met een reeks gebeurtenissen) of \"Wat is je volgende stap?\"."
+        },
+        {
+          "kind": "added",
+          "text": "5 synthese Knipperen toevoegen en de knop onthouden 20 extra huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo opdracht 4 (ongeveer 15 minuten, computer nodig); vwo opdracht 3, 4 en 5 (ongeveer 45 minuten). Vraag tijdens het rondlopen \"Hoe controleer je dat?\" (loop je tabel na met een reeks gebeurtenissen) of \"Wat is je volgende stap?\"."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het systeem zit in \"oversteken\" en iemand drukt op de knop. Wat gebeurt er? (doel 2; niets, er staat geen pijl)"
+        },
+        {
+          "kind": "added",
+          "text": "Het systeem zit in \"oversteken\". Dan: knop, 5 s, knop. In welke toestand zit het? (doel 2; herstel, beide drukken doen niets)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.2 Meten, beslissen, bijsturen: de regelkring"
+        },
+        {
+          "kind": "added",
+          "text": "M2.2 De regelkring: meten, beslissen en bijsturen"
+        }
+      ],
+      "path": "/les/M2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.1 Een proces als toestandsdiagram"
+        },
+        {
+          "kind": "added",
+          "text": "M2.1 Een apparaat beschrijven met een toestandsdiagram"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M1.4 Meten is niet weten: ruis en ijken"
+        },
+        {
+          "kind": "added",
+          "text": "M1.4 Meetfouten: ruis en ijken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.2 De regelkring"
+        },
+        {
+          "kind": "added",
+          "text": "M2.2 De regelkring: meten, beslissen en bijsturen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit op slide 14."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3, 1 minuut. Lees de lessen van de unit voor: toestanden, de regelkring, op tijd reageren, het practicum en de eindopdracht. Vwo heeft daarna nog soepel regelen en meer dingen tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3, 1 minuut. Lees de lessen van de unit voor: toestanden, de regelkring, hoe snel een besturing moet reageren, het practicum en de eindopdracht. Vwo heeft daarna nog soepel regelen en meer taken tegelijk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 (regel 1 en 2) \"Het systeem onthoudt een toestand. Dat wordt een variabele, toestand, en die begint op groen. De lus stopt nooit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 (regel 3 tot en met 6) \"Ben ik in groen? Dan laat ik G zien: de actie. Dan de pijl: is de knop ingedrukt? Dan wordt de toestand oranje. Een pijl met een knop is een if.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 (regel 7 tot en met 10) \"Oranje: actie O. Deze pijl is tijd: twee seconden wachten, dan oversteken. Een pijl met tijd is een sleep.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Zeg erbij: \"was_pressed() is waar als de knop is ingedrukt sinds de vorige keer dat je het vroeg.\" En: \"Tijdens sleep luistert het programma niet naar de knop. Hier is dat goed, want de knop doet in oranje niets.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik 1 (regel 11 tot en met 14): oversteken, hetzelfde patroon. Actie V, vijf seconden wachten, dan herstel."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik 2 (regel 15 tot en met 19): herstel. Actie G, vier seconden wachten. Zeg bij regel 18: \"Drukt iemand tijdens die vier seconden op de knop, dan onthoudt de micro:bit dat. Regel 18 gooit die druk weg, want in herstel doet de knop niets.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik 3 (regel 20): een korte pauze per ronde."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2d. Wie opdracht 1 lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten."
+        },
+        {
+          "kind": "added",
+          "text": "Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2d. Wie opdracht 1 lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 synthese Een toestand knipperen toevoegen 15 extra huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo opdracht 4 (ongeveer 15 minuten, computer nodig); vwo opdracht 3, 4 en 5 (ongeveer 40 minuten). Vraag tijdens het rondlopen \"Hoe controleer je dat?\" (loop je tabel na met een reeks gebeurtenissen) of \"Wat is je volgende stap?\"."
+        },
+        {
+          "kind": "added",
+          "text": "5 synthese Knipperen toevoegen en de knop onthouden 20 extra huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo opdracht 4 (ongeveer 15 minuten, computer nodig); vwo opdracht 3, 4 en 5 (ongeveer 45 minuten). Vraag tijdens het rondlopen \"Hoe controleer je dat?\" (loop je tabel na met een reeks gebeurtenissen) of \"Wat is je volgende stap?\"."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het systeem zit in \"oversteken\" en iemand drukt op de knop. Wat gebeurt er? (doel 2; niets, er staat geen pijl)"
+        },
+        {
+          "kind": "added",
+          "text": "Het systeem zit in \"oversteken\". Dan: knop, 5 s, knop. In welke toestand zit het? (doel 2; herstel, beide drukken doen niets)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.2 Meten, beslissen, bijsturen: de regelkring"
+        },
+        {
+          "kind": "added",
+          "text": "M2.2 De regelkring: meten, beslissen en bijsturen"
+        }
+      ],
+      "path": "/les/M2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
