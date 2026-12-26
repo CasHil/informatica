@@ -274,7 +274,7 @@ clicks: 1
 
 # Wat betekent "onberekenbaar"?
 
-<Keuze :opties="['Nog niemand is slim genoeg', 'Het duurt te lang', 'Het werkt alleen op oude computers', 'Geen enkel programma kan het, ook later niet']" :goed="3" />
+<Keuze :opties="['Nog niemand is slim genoeg', 'Het duurt te lang', 'Het werkt alleen op oude computers', 'Er komt nooit een programma dat het altijd kan']" :goed="3" />
 
 <!--
 CONTROLE 5 (0:27 tot 0:28), doel 3. De klas gebruikt de wisbordjes, daarna klik ik.
@@ -295,15 +295,15 @@ Schrijf per vraag M, T of O op.
 <thead><tr><th>Vraag</th><th>Antwoord</th></tr></thead>
 <tbody>
 <tr><td>Staat er <code>while True</code> in dit programma?</td><td><span v-click="1">Makkelijk: zoek in de tekst</span></td></tr>
-<tr><td>Wat is de kortste route langs 40 steden?</td><td><span v-click="2">Te traag: veel te veel routes</span></td></tr>
-<tr><td>Gaat dit programma ooit eeuwig door?</td><td><span v-click="3">Onmogelijk voor alle programma's</span></td></tr>
+<tr><td>Wat is de beste rugzak uit 100 voorwerpen?</td><td><span v-click="2">Te traag: veel te veel rugzakken</span></td></tr>
+<tr><td>Is dit programma ooit klaar, welk programma je ook geeft?</td><td><span v-click="3">Onmogelijk voor alle programma's</span></td></tr>
 </tbody>
 </table>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:28 tot 0:32), doel 3. Nu deel ik het werkblad uit: dit is opdracht 2. Per rij schrijft iedereen op het wisbordje M (makkelijk), T (te traag) of O (onmogelijk) en houdt het op mijn teken omhoog. Dan klik ik.
 Ik doe rij 1 (hardop): "Staat er `while True`? Dat is zoeken in tekst. Ik hoef het programma niet uit te voeren. Makkelijk." Dit is het verschil tussen kijken naar wat er staat en uitrekenen wat het doet.
-Wij doen rij 2 op het wisbordje; ik help met een vraag ("Bestaat er een programma dat het kan uitrekenen, of niet?"): te traag (G1.3: bij 40 steden zijn er ongeveer 10^46 routes). Wie O kiest, haalt onberekenbaar en te traag door elkaar: er bestaat wel een programma.
+Wij doen rij 2 op het wisbordje; ik help met een vraag ("Bestaat er een programma dat het kan uitrekenen, of niet?"): te traag (G1.4: bij 100 voorwerpen zijn er 2^100, ongeveer 10^30, rugzakken). Wie O kiest, haalt onberekenbaar en te traag door elkaar: er bestaat wel een programma.
 Jij doet rij 3: de klas antwoordt: onmogelijk. Wie T kiest, denkt dat het een kwestie van tijd is: een uur wachten is geen antwoord (controle 2).
 Ik ga door als ongeveer 80% rij 2 en 3 goed heeft. Anders ga ik terug naar slide 14.
 -->
@@ -315,9 +315,9 @@ Ik ga door als ongeveer 80% rij 2 en 3 goed heeft. Anders ga ik terug naar slide
 - Havo: 3, 4, 5ab. Vwo: 3, 4, 6abc
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
-- Klaar? Begin aan opdracht 7
+- Klaar? Schrijf de functie van 7c op papier
 
-Thuis havo: 5c en 7. Thuis vwo: 5, 6d en 7.
+Thuis havo: 5c, 7a en 7b. Thuis vwo: 5, 6d, 7a en 7b.
 
 <Timer :minuten="12" />
 
@@ -325,7 +325,7 @@ Thuis havo: 5c en 7. Thuis vwo: 5, 6d en 7.
 ZELFSTANDIG WERKEN (0:32 tot 0:44). Begin pas als controle 5 en 6 goed gingen.
 Opdracht 2 (makkelijk, te traag of onmogelijk) hebben ze net samen gedaan. Wie nog twijfelt, begint bij opdracht 3.
 Tijdsindeling, 12 minuten met opstarten: havo opdracht 3 vier minuten, opdracht 4 vier minuten, opdracht 5 drie minuten. Vwo: opdracht 3 drie minuten, opdracht 4 drie minuten, opdracht 6 vijf minuten. Alles op papier.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; wat niet af is, is huiswerk) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; wat niet af is, is huiswerk) en klaar (de functie van 7c op papier).
 Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Welke aanname maak je hier?".
 Wat niet af is, is huiswerk (zie lesplan). Opdracht 7 (Python) is huiswerk en heeft een computer nodig.
 Gingen controle 5 en 6 slecht, dan doe ik opdracht 4 nog een keer klassikaal. Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3.

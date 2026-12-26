@@ -98,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 8 | Waarom is "wacht een uur" geen `stopt`? | C (na een uur nee zeggen kan fout zijn) | 1 | Terug naar slide 4: na 50 stappen "nee" zeggen was bij 27 fout geweest |
 | 3 | 11 | `stopt(p, p)` zegt True. Wat doet `dwars(p)`? | A (eeuwig door) | 2 | Terug naar slide 10, met een voorbeeldprogramma voor p |
 | 4 | 13 | `stopt` zegt nee voor `dwars(dwars)`. Wat doet dwars echt? | B (stopt meteen) | 2 | Terug naar slide 12, klik 4 tot en met 6 |
-| 5 | 15 | Wat betekent onberekenbaar? | D (geen enkel programma kan het, ook later niet) | 3 | Terug naar slide 14: wat is het verschil met de tweede rij? |
+| 5 | 15 | Wat betekent onberekenbaar? | D (er komt nooit een programma dat het altijd kan) | 3 | Terug naar slide 14: wat is het verschil met de tweede rij? |
 | 6 | 16 | Drie vragen: M, T of O? | M, T, O | 3 | Terug naar slide 14 |
 
 Wat een fout antwoord betekent:
@@ -120,7 +120,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 12 minuten.** Begin pas als moment 5 en 6 goed gingen. Ging dat slecht, doe opdracht 4 dan klassikaal en laat iedereen alleen opdracht 3 maken.
 
-Havo maakt opdracht 3, 4, 5a en 5b, vwo opdracht 3, 4 en 6a tot en met 6c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7.
+Havo maakt opdracht 3, 4, 5a en 5b, vwo opdracht 3, 4 en 6a tot en met 6c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, schrijft de functie van 7c op papier.
 
 **Huiswerk, ongeveer 15 minuten.** Havo: 5c en 7a en 7b. Vwo: 5, 6d, 7a en 7b. 7c tot en met 7e zijn extra. Geen computer thuis? Dan maakt de leerling opdracht 7 op school in een tussenuur.
 
@@ -152,7 +152,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed, met tegenspraak … %. Vraag 3 goed
 
 - **Havo:** de vraag stellen, 3n+1 als voorbeeld van "niet te voorspellen", het bewijs volgen en invullen (opdracht 4) en wat dat betekent voor een bugzoeker (opdracht 5).
 - **Vwo:** daarnaast waarom `dwars` het tegenovergestelde moet doen en wat "weet ik niet" verandert (opdracht 6), en mondeling Turings machine die andere machines nadoet (slide 9).
-- **Sneller klaar:** opdracht 7, 3n+1 in Python.
+- **Sneller klaar:** de functie van 7c op papier.
 - **Meer steun nodig:** begin met opdracht 3; reken bij opdracht 4 slide 12 nog eens met de hand na.
 
 ## Misconcepties

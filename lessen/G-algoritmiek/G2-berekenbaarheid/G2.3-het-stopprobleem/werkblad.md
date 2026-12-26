@@ -40,8 +40,8 @@ Makkelijk: een programma doet het snel. Te traag: het kan, maar duurt veel te la
 | Vraag | M, T of O? |
 | --- | --- |
 | Staat er `while True` in dit programma? | |
-| Wat is de kortste route langs 40 steden? | |
-| Gaat dit programma ooit eeuwig door? (voor elk programma) | |
+| Wat is de beste rugzak uit 100 voorwerpen? | |
+| Is dit programma ooit klaar, welk programma je ook geeft? | |
 
 ## Opdracht 3: stopt het?
 
@@ -117,7 +117,7 @@ Schrijf de antwoorden van opdracht 6 op een los blad.
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Is `n` even of oneven? Kies de regel die daarbij hoort.
-- **Opdracht 1, hint 2.** 6 is even, dus het wordt 3. 3 is oneven, dus het wordt 3 × 3 + 1.
+- **Opdracht 1, hint 2.** 6 is even, dus je deelt door 2. Doe daarna hetzelfde met de uitkomst: eerst kijken of hij even is.
 - **Opdracht 3, hint 1.** Schrijf bij programma 3 en 4 de waarden van `n` achter elkaar op.
 - **Opdracht 3, hint 2.** Komt `n` precies op 0 uit, of schiet hij eroverheen?
 - **Opdracht 4, hint 1.** Zoek eerst de zin over wat we aannemen. Wat nemen we aan dat er bestaat?

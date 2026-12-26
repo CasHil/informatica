@@ -19,8 +19,8 @@ Alle getallen en code zijn met Python nagerekend.
 | Vraag | M, T of O? |
 | --- | --- |
 | Staat er `while True` in dit programma? | M: je zoekt in de tekst |
-| Wat is de kortste route langs 40 steden? | T: alles proberen kan, maar duurt veel te lang (G1) |
-| Gaat dit programma ooit eeuwig door? (voor elk programma) | O: het stopprobleem; geen programma kan dit voor alle programma's |
+| Wat is de beste rugzak uit 100 voorwerpen? | T: alles proberen kan, maar duurt veel te lang (G1) |
+| Is dit programma ooit klaar, welk programma je ook geeft? | O: het stopprobleem; geen programma kan dit voor alle programma's |
 
 ## Opdracht 3
 
