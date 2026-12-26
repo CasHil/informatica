@@ -1,4 +1,4 @@
-# Lesplan M2.6: Eindopdracht, een systeem dat een proces bestuurt
+# Lesplan M2.6: Eindopdracht besturing 3: toets en demo
 
 Dezelfde slagboom werkt op dag één perfect en laat op dag twee een auto te lang wachten. Is hij dan goed? De klas ontdekt waarom één geslaagde dag niets bewijst. In deze les laten de tweetallen hun eigen besturing los op andere dagen, met een storing erbij. Ze verbeteren één ding, laten hun systeem zien aan de klas en schrijven eerlijk op wat er nog niet lukt.
 
@@ -10,8 +10,8 @@ Dezelfde slagboom werkt op dag één perfect en laat op dag twee een auto te lan
 | **Niveau** | havo en vwo, met een eigen extra opdracht voor vwo |
 | **Duur** | 50 minuten; les 3 van een practicum van drie lessen (M2.4 tot en met M2.6) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.5 Practicum: de besturing programmeren en testen |
-| **Volgende les** | geen (sluit keuzethema M af) |
+| **Vorige les** | M2.5 Eindopdracht besturing 2: programmeren en testen |
+| **Volgende les** | havo: geen; vwo: M2.7 Soepel regelen |
 | **Voorkennis** | het programma en de testtabel uit M2.5 (toestand, `if`/`elif`, gewoon, rand en ongeldig geval); de som deadline min actuator en de ronde (M2.3); de eisen en de ijking uit M2.4; een fout inperken (D2.2) |
 
 Vandaag draait elk tweetal de toets op alle drie de scenario's, verbetert één fout, vult de eindbalans in en laat het systeem zien in een demo. De uitwerkingen van M2.5 halen alle eisen op alle scenario's. Het beoordelingsmodel (acht onderdelen, niveaus 0 tot en met 3, het cijfer) staat in het lesplan onder Beoordeling; het werkblad toont de korte versie. Wie mijlpaal 4 in M2.5 niet haalde, doet die als eerste. Kon een tweetal bij het exit-ticket van M2.5 geen pijl aanwijzen, begin dan bij hen. M2.7 en M2.8 zijn alleen voor vwo en staan los van het practicum.
@@ -43,7 +43,7 @@ De doelen komen pas op slide 5: de klas ziet eerst dat dezelfde besturing op de 
 | 0:13 | Controle van begrip | 9 | Moment 1 | Schrijft op |
 | 0:14 | Voordoen | 10 | Verbetert de slagboom met één verandering | Zegt de volgende stap |
 | 0:17 | Controle van begrip | 11 en 12 | Moment 2 en 3 | Schrijft op |
-| 0:19 | Practicum | 13 | Doet één rij van de eindbalans samen, loopt langs, tekent mijlpaal 4 en 5 af | Stap 1 tot en met 4 |
+| 0:19 | Practicum | 13 | Doet één rij samen, loopt langs, stelt regelvragen | Stap 1 tot en met 4 |
 | 0:36 | Demoronde | 14 | Luistert mee | Laat de proef zien, geeft top en tip |
 | 0:46 | Afsluiting | 15 en 16 | Exit-ticket, inleveren | Vult alleen een briefje in |
 
@@ -111,13 +111,13 @@ Wat een fout antwoord betekent:
 - Moment 2, A: leest voor. B: slaat de besturing over. C: bouwt iets nieuws in de demo.
 - Moment 3, B: laat het gebrek weg. C: vaag ("bijna goed"). D: geeft de toets de schuld zonder bewijs.
 
-Mijlpaal 5 teken je af tijdens het practicum: de toets is op alle scenario's gedraaid, één fout is verbeterd (of het gebrek staat in de eindbalans) en de eindbalans is ingevuld. Stel daarbij aan elke leerling een regelvraag (regelvraag 2; de vragen staan onder Beoordeling). Wie mijlpaal 4 nog mist, krijgt eerst regelvraag 1.
+Mijlpaal 5 teken je na de les af uit het dossier: de toets is op alle scenario's gedraaid, één fout is verbeterd (of het gebrek staat in de eindbalans) en de eindbalans is ingevuld. Tijdens het practicum stel je één regelvraag per tweetal, aan de leerling die in M2.5 nog geen vraag kreeg (de vragen staan onder Beoordeling). Kreeg een tweetal in M2.5 geen vraag, vraag dan allebei.
 
 ## Zelfstandig werken
 
 **Slide 13, 17 minuten.** Begin pas als moment 1 tot en met 3 goed gingen. Anders doe je eerst een voorbeeld samen en wordt de demoronde korter.
 
-Vóór de timer start doe je één rij van de eindbalans samen, voor de slagboom: S2, scenario 1, 3900 ms, ronde 2000 naar 1500, daarna 2400 ms. Vraag: "Welke kolom vul je nu in, en waarom met een getal?" Help met vragen, niet met antwoorden. De tweetallen doen stap 1 tot en met 4 met hun eigen besturing; bij stap 1 voorspellen ze eerst welk scenario hun besturing niet haalt. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst het buurtweetal, dan jij. Wie moment 1 tot en met 3 fout had, begint met jou aan stap 1 en de eis die fout ging.
+Vóór de timer start doe je één rij van de eindbalans samen, voor de slagboom: S2, scenario 1, 3900 ms, ronde 2000 naar 1500, daarna 2400 ms. Vraag: "Welke kolom vul je nu in, en waarom met een getal?" Help met vragen, niet met antwoorden. De tweetallen doen stap 1 tot en met 4 met hun eigen besturing; bij stap 1 voorspellen ze eerst welk scenario hun besturing niet haalt. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint achteraan het werkblad, dan het buurtweetal, dan jij. Wie moment 1 tot en met 3 fout had, begint met jou aan stap 1 en de eis die fout ging.
 
 | Stap | Soort | Inhoud | Minuten |
 | --- | --- | --- | --- |
@@ -143,9 +143,9 @@ Wat je vaak ziet, en wat je dan vraagt:
 
 Lukt de verbetering niet, dan schrijft het tweetal het gebrek in de eindbalans en gaat het door.
 
-**Slide 14, 10 minuten: de demoronde.** Steeds twee tweetallen samen, vier minuten per tweetal. Het tweetal zegt de voorspelling, draait de toets en vergelijkt; het andere tweetal schrijft een top en een tip op. Loop rond en geef per leerling een niveau voor onderdeel 8 (de criteria staan onder Beoordeling).
+**Slide 14, 10 minuten: de demoronde.** Steeds twee tweetallen samen, vier minuten per tweetal. Het tweetal zegt de voorspelling, draait de toets en vergelijkt; het andere tweetal schrijft een top en een tip op. Bij een oneven aantal maak je één groep van drie tweetallen, met drie minuten per tweetal. Wie luistert, schrijft op een briefje de voorspelling, de uitkomst van de toets en wie er aan het woord was. Beoordeel onderdeel 8 met dat briefje en het reflectieformulier. Luister zelf bij twee of drie tweetallen mee. De criteria staan onder Beoordeling.
 
-Huiswerk: het reflectieformulier (alleen, ongeveer 15 minuten) en wat niet af is van de eindbalans. Vwo doet ook stap 5, en het onderzoek naar de ronde uit M2.5 als dat nog niet gedaan is (samen ongeveer 20 minuten). Zeg de deadline voor het dossier hardop en schrijf hem op het bord.
+Huiswerk: het reflectieformulier (alleen, ongeveer 15 minuten) en wat niet af is van de eindbalans. Vwo doet ook stap 5, en het onderzoek naar de ronde uit M2.5 als dat nog niet gedaan is (samen ongeveer 20 minuten). Wie thuis geen computer heeft, bedenkt bij stap 5 het scenario en een voorspelling en draait het op school. Zeg de deadline voor het dossier hardop en schrijf hem op het bord.
 
 ### Beoordeling
 
@@ -159,7 +159,7 @@ Het practicum levert één cijfer per leerling op. Hoe zwaar het meetelt, staat 
 | 4 | Realtime: de ronde | 10 | samen | de som op werkblad M2.4, `RONDE` in het programma, de testtabel |
 | 5 | Testen en de storing | 15 | samen | testtabel van M2.5, de toets op scenario 1 en 2, de eindbalans |
 | 6 | Samenwerken en proces | 10 | alleen | de logboeken, de mijlpalen, de tops en tips |
-| 7 | De eigen besturing uitleggen | 15 | alleen | de regelvragen bij mijlpaal 4 en 5, reflectievraag 2 |
+| 7 | De eigen besturing uitleggen | 15 | alleen | de regelvraag van M2.5 of M2.6, reflectievraag 2 |
 | 8 | Demo en terugblik | 5 | alleen | de demoronde, het reflectieformulier |
 
 | Onderdeel | 0 Nog niet | 1 Begin | 2 Op niveau | 3 Sterk |
@@ -175,7 +175,7 @@ Het practicum levert één cijfer per leerling op. Hoe zwaar het meetelt, staat 
 
 **Havo en vwo.** Het model is hetzelfde. Havo: één ronde bepaald en de som uitgelegd; het onderzoek naar de ronde is geen eis. Vwo: een onderzoek met drie waarden, en bij onderdeel 5 een eigen scenario (stap 5) om op niveau 3 uit te komen. Een havoleerling die die extra's doet, mag niveau 3 halen.
 
-**Onderdeel 7:** het gemiddelde van de regelvragen bij mijlpaal 4 en 5. Komt dat op een half uit, dan bepaalt reflectievraag 2 of je naar boven of naar beneden afrondt.
+**Onderdeel 7:** de regelvraag van M2.5 of M2.6 en reflectievraag 2, samen gemiddeld. Geef ook reflectievraag 2 een niveau van 0 tot en met 3. Een half niveau mag.
 
 **Het cijfer.** Punten per onderdeel = weging × niveau : 3. Cijfer = 1 + 9 × (totaal aantal punten : 100), op één decimaal. Alles op niveau 1 geeft 33,3 punten (4,0), alles op niveau 2 geeft 66,7 (7,0), alles op niveau 3 geeft 100 (10,0). Een 5,5 ligt bij 50 punten.
 
@@ -183,18 +183,18 @@ Voorbeeld van één tweetal met twee cijfers: het product krijgt voor onderdeel 
 
 Voorwaarden:
 
-- **Wie de eigen besturing niet kan uitleggen, krijgt nog geen cijfer.** Staat onderdeel 7 na twee regelvragen op niveau 0, dan volgt eerst een gesprek van vijf minuten met het eigen programma open (de partner niet erbij): rondleiding, een regel, wat-als en een kleine verandering. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 3, 4 en 5. Hulpmiddelen die beweren te herkennen of een tekst door een AI is geschreven, gelden niet als bewijs.
+- **Wie de eigen besturing niet kan uitleggen, krijgt nog geen cijfer.** Staat onderdeel 7 na de regelvraag en reflectievraag 2 op niveau 0, dan volgt eerst een gesprek van vijf minuten met het eigen programma open (de partner niet erbij): rondleiding, een regel, wat-als en een kleine verandering. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 3, 4 en 5. Hulpmiddelen die beweren te herkennen of een tekst door een AI is geschreven, gelden niet als bewijs.
 - **Niet op tijd ingeleverd:** de laatste versie die er wel is (M2.5 of M2.6) wordt beoordeeld. Voor te laat gelden de regels van de school.
-- **Een partner valt uit:** de ander werkt door en wordt niet benadeeld. De afwezige doet de regelvragen en het reflectieformulier later.
+- **Een partner valt uit:** de ander werkt door en wordt niet benadeeld. De afwezige doet de regelvraag en het reflectieformulier later.
 - **Wie alleen werkte,** wordt met hetzelfde model beoordeeld. Bij onderdeel 6 vervalt "wat de partner deed".
 
-**Individueel beoordelen in een tweetal.** Eén leerling kan het werk doen en de ander het cijfer krijgen. Dat vang je op met de regelvragen, het logboek (twee logboeken die elkaar tegenspreken zijn een reden voor een vraag), de exit-tickets en reflectievraag 2 en 3. Houd per leerling een lijst bij: tweetal, mijlpaal 1 tot en met 6, regelvraag 1 en 2 (0 tot 3) en of een gesprek nodig is.
+**Individueel beoordelen in een tweetal.** Eén leerling kan het werk doen en de ander het cijfer krijgen. Dat vang je op met de regelvragen, het logboek (twee logboeken die elkaar tegenspreken zijn een reden voor een vraag), de exit-tickets en reflectievraag 2 en 3. Houd per leerling een lijst bij: tweetal, mijlpaal 1 tot en met 6, regelvraag (0 tot 3) en of een gesprek nodig is.
 
 Voorbeelden van regelvragen, per soort: rondleiding ("Laat de storing zien en wijs de regels aan die hem opvangen"), een regel ("Waarom staat de test op `fout` bovenaan?"), wat-als ("Wat gebeurt er met K1 als de ronde 6000 wordt? Voorspel, dan draaien"), een kleine verandering ("Laat de verwarming ook uitgaan boven 25 graden"; "Laat de pomp nooit langer dan 8 s achter elkaar draaien").
 
 Signalen dat het eigen werk niet klopt (elk is een reden voor een vraag, geen bewijs): code met dingen die we niet hebben gehad (klassen, `try` en `except`, `asyncio`), toestanden die niet in het diagram staan, een ronde die niet uit de som van M2.4 komt, twee tweetallen met dezelfde besturing en dezelfde fouten, en een sprong tussen M2.5 en M2.6 zonder bijgewerkte testtabel. Hulp vragen om iets te begrijpen mag; code van een ander of een AI-hulp neem je niet over.
 
-**In de demoronde** geef je per leerling een niveau voor onderdeel 8: een voorspelling vooraf met een getal (anders niveau 1); draaien en vergelijken met de toets, en bij een verschil een verklaring (niveau 2); beide partners aan het woord en een proef die een eis of scenario raakt dat ze zelf verbeterden (niveau 3 kan). Een goede top: "Jullie proef liet zien dat de kamer bij een sensorfout meteen uitgaat." Een goede tip: "Bij de storing duurde het even; ik had een kortere ronde verwacht." Niet bruikbaar: "leuk gedaan", "kan beter".
+**Bij de demo** geef je per leerling een niveau voor onderdeel 8: een voorspelling vooraf met een getal (anders niveau 1); draaien en vergelijken met de toets, en bij een verschil een verklaring (niveau 2); beide partners aan het woord en een proef die een eis of scenario raakt dat ze zelf verbeterden (niveau 3 kan). Een goede top: "Jullie proef liet zien dat de kamer bij een sensorfout meteen uitgaat." Een goede tip: "Bij de storing duurde het even; ik had een kortere ronde verwacht." Niet bruikbaar: "leuk gedaan", "kan beter".
 
 ### Wat de toets laat zien
 
@@ -228,7 +228,7 @@ Een goede eindbalans voor de kamer: K1 (scenario 0 en 1: 0,0 s en 0,0 s, gehaald
 
 Goed: 1. één verandering met de eis die viel en het getal erna, bijvoorbeeld "RONDE van 2000 naar 1500: S2 ging van 3900 naar 2400". Fout: twee veranderingen, of geen getal ("het werkt nu"). 2. Een andere dag kan andere aankomsten, een andere buitentemperatuur of een storing hebben, waardoor een eis alsnog valt. Fout: "het was toeval" zonder te zeggen wat er anders was. 3. Een voorspelling met een getal en wat de toets zei. Fout: een voorspelling zonder getal, of achteraf opgeschreven.
 
-Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Er is geen volgende les in dit thema. Lees de briefjes vóór je het dossier beoordeelt. Is vraag 2 onder de 80%, kijk dan in de dossiers extra of scenario 1 en 2 echt gedraaid zijn, en schrijf bij de beoordeling wat robuust betekent.
+Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Havo heeft hierna geen les in dit thema; vwo gaat door met M2.7 Soepel regelen. Lees de briefjes vóór je het dossier beoordeelt. Is vraag 2 onder de 80%, kijk dan in de dossiers extra of scenario 1 en 2 echt gedraaid zijn, en schrijf bij de beoordeling wat robuust betekent.
 
 **Slide 16.** Sluit het thema af: wat de klas maakte (een besturing, een toets en een eerlijke eindbalans) en wat er ingeleverd moet worden.
 
@@ -253,7 +253,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Er is gee
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), naast de werkbladen van M2.4 en M2.5. De uitkomsten van de toets, het beoordelingsmodel met cijfer, de regelvragen, de criteria voor de demo en de afspraken over eigen werk staan in dit lesplan onder Beoordeling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), naast de werkbladen van M2.4 en M2.5. Deel het werkblad uit bij slide 6, na de ontdekking. De uitkomsten van de toets, het beoordelingsmodel met cijfer, de regelvragen, de criteria voor de demo en de afspraken over eigen werk staan in dit lesplan onder Beoordeling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst voor de regelvragen.
 - `materiaal/`: `sim_microbit.py` (gelijk aan dat van M1.1), `scenarios.py` (gelijk aan dat van M2.4) en `draai_scenarios.py`, dat het programma van een tweetal op scenario 0, 1 en 2 draait. Alles in dezelfde map als het programma.
 - Eén computer per tweetal met Python 3.11 of nieuwer en een editor zoals Thonny.

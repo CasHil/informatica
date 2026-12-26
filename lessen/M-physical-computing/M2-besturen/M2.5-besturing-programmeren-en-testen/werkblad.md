@@ -1,6 +1,8 @@
-# Werkblad M2.5: Practicum, de besturing programmeren en testen
+# Werkblad M2.5: Eindopdracht besturing 2: programmeren en testen
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
+
+**Dit leer je.** Je maakt van jullie tekening een programma en test of het doet wat moet.
 
 Leg het werkblad van M2.4 naast dit blad. Daar staan jullie proces, eisen, toestandsdiagram en ronde.
 
@@ -25,7 +27,7 @@ Leg het werkblad van M2.4 naast dit blad. Daar staan jullie proces, eisen, toest
 | | | |
 | | | |
 
-**c.** Zet onderaan de lus de actie van elke toestand: `pin1.write_digital(...)`. Bij de kamer en de plantenbak zet de toestand `fout` pin1 op 0. Welke toestand zet pin1 op 1?
+**c.** Zet onderaan de lus de actie van elke toestand: `pin1.write_digital(...)`. Bij de kamer en de plantenbak zet de toestand `fout` pin1 op 0. Welke toestand zet pin1 op 1? `toestand == "alarm"` is `True` of `False`. `int()` maakt daar 1 of 0 van. Een `if` en `else` die 1 of 0 schrijven, mag ook.
 
 ......................................................
 
@@ -65,11 +67,11 @@ Is een eis fout? Verander **één ding**, start het programma opnieuw en schrijf
 | | | | | |
 | | | | | |
 
-Waren alle eisen al goed? Maak dan met opzet een fout, bijvoorbeeld `BOVEN = ONDER`. Kijk welke eis fout gaat en haal de fout daarna weer weg.
+Waren alle eisen al goed? Maak dan met opzet een fout, bijvoorbeeld `BOVEN = ONDER` (slagboom: `RONDE = 3000`). Kijk welke eis fout gaat en haal de fout daarna weer weg.
 
 ## Mijlpaal 4: de proefronde is getest
 
-De proefronde zijn jullie eigen tests uit stap 2 en 3. Je docent kijkt of de testtabel minstens zes tests heeft, met een soort en een verwachting vooraf, en of `SCENARIO = 2` is gedraaid. Daarna krijgt ieder van jullie een vraag over een regel uit jullie programma.
+De proefronde zijn jullie eigen tests uit stap 2 en 3. Je docent kijkt of de testtabel minstens zes tests heeft, met een soort en een verwachting vooraf, en of `SCENARIO = 2` is gedraaid. Daarna krijgt een van jullie een vraag over een regel die de ander typte. De ander krijgt zijn vraag in de volgende les.
 
 Paraaf: ............
 
@@ -83,6 +85,10 @@ Draai de oefenronde met drie waarden van `RONDE`: de grootste ronde uit M2.4, ee
 | | | | |
 | | | | |
 
+**(extra)** Bestaat er een ronde waarbij een eis fout gaat, terwijl een grotere ronde hem wel haalt? Probeer nieuwe waarden en schrijf op wat je vindt.
+
+......................................................
+
 ## Logboek M2.5
 
 | wie | wat deed ik | wat deed mijn partner | hulp die ik kreeg of gebruikte |
@@ -92,3 +98,16 @@ Draai de oefenronde met drie waarden van `RONDE`: de grootste ronde uit M2.4, ee
 Wat is af? ......................................................
 
 Wat doe je thuis (ongeveer 15 minuten)? ......................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Bij a: zoek de waarden op in je werkblad van M2.4, bij stap 2c en 3c.
+- **Stap 1, hint 2.** Bij b: neem één pijl. Van welke toestand vertrekt hij, en wat moet de sensor dan zien?
+- **Stap 1, hint 3.** Bij b: zo begint de regel van een pijl: `elif toestand == "..." and ...:`
+- **Stap 2, hint 1.** Kies bij elke test eerst een eis. Bedenk dan wat je in het programma of bij `SCENARIO` verandert.
+- **Stap 2, hint 2.** Zoek in je eis of je diagram een getal dat een grens is. Daar maak je een randgeval van.
+- **Stap 3, hint 1.** Kijk welke eis fout is. Welk getal in je programma heeft daar het meest mee te maken?
+- **Stap 3, hint 2.** Verander alleen dat getal een beetje. Schrijf de uitkomst ervoor en erna op.
+- **Stap 4, hint 1.** Begin bij de ronde uit M2.4 en maak hem steeds 1000 ms groter.
