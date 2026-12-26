@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "een-lijn-door-punten",
     "titel": "Een lijn door punten",
-    "intro": "Acht leerlingen: de uren die ze oefenden en het cijfer dat ze haalden. Draai met **+** en **−** aan **a** en **b** tot de lijn zo goed mogelijk past. Zet daarna **Toon afstanden** en **Toon totale fout** aan.",
+    "intro": "Welke lijn past het best bij de stippen? Elke stip is een leerling: uren geoefend en cijfer. Draai aan **a** en **b** en zet daarna **Toon totale fout** aan.",
     "begrippen": [
       {
         "term": "a en b",
@@ -39,7 +39,7 @@
     "component": "FoutSpoor",
     "slug": "de-fout-van-een-lijn",
     "titel": "De fout van een lijn",
-    "intro": "De lijn voorspelt bij elk aantal uren een cijfer. Per stip reken je het verschil uit (lijn min echt) en kwadrateer je dat. Ga met **Volgende** stip voor stip door de tabel.",
+    "intro": "Hoe meet je hoe slecht een lijn past? Je ziet acht stippen en een lijn. Klik op **Start** en reken stip voor stip mee.",
     "begrippen": [
       {
         "term": "Voorspelling",
@@ -94,7 +94,7 @@
     "component": "ZoekSpoor",
     "slug": "alle-lijnen-proberen",
     "titel": "Alle lijnen proberen",
-    "intro": "De computer probeert heel veel lijnen. Voor elke waarde van **a** probeert hij alle waarden van **b**, en hij onthoudt de lijn met de kleinste fout. Ga met **Volgende** door de stappen.",
+    "intro": "Hoeveel lijnen probeert de computer? Hij onthoudt steeds de lijn met de kleinste fout. Klik op **Start** en volg die fout.",
     "begrippen": [
       {
         "term": "Fout",

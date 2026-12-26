@@ -142,7 +142,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 9 minuten.** Begin pas als moment 5 en 6 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 3 en dan 4, vwo opdracht 3 en dan 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, is huiswerk.
+Havo maakt opdracht 3 (5 minuten) en 4 (4 minuten), vwo opdracht 3 (4 minuten) en 5a tot en met 5e (5 minuten). De eerste twee minuten werkt iedereen zonder hulp. Huiswerk is wat niet af is, en voor vwo opdracht 4 en 5f (ongeveer 10 minuten).
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -189,8 +189,8 @@ Na de les: vraag 1: 2 … %, 0 … %, anders … %. Vraag 2 goed … %. Vraag 3:
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) met het raster `raster.svg` (één per leerling).
-- Wisbordjes en stiften, linialen, briefjes voor het exit-ticket.
-- Een computer met Python alleen voor opdracht 6 (mag thuis). Opdracht 6f gebruikt `statistics.linear_regression`, dat bestaat vanaf Python 3.10.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) met het raster `raster.svg` (één per leerling). Deel het uit bij slide 3, omgevouwen onder opdracht 1: daaronder staat hoe je de fout uitrekent.
+- Per leerling een wisbordje, stift, liniaal en briefje voor het exit-ticket.
+- Een computer met Python alleen voor opdracht 6 (extra, mag thuis). Opdracht 6f gebruikt `statistics.linear_regression`, dat bestaat vanaf Python 3.10.
 - Slide 4 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - De uren en cijfers komen niet van echte leerlingen.
