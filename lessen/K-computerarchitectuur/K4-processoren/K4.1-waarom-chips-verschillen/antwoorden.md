@@ -1,6 +1,6 @@
-# Antwoorden K4.1: Van telefoon tot supercomputer
+# Antwoorden K4.1: Waarom chips van telefoon tot supercomputer verschillen
 
-Alle getallen met het model zijn nagerekend in Python (tijd = 100 / klok × ((1 − p) + p / kernen), vermogen = 0,25 × kernen × klok³). De feitenkaart en de transistortellingen zijn afgerond. Controleer ze vóór de les met de bronnen onder Materiaal in het lesplan.
+Alle getallen met het model zijn nagerekend in Python (tijd = 100 / klok × ((1 − p) + p / kernen), vermogen = 0,25 × kernen × klok³). De feitenkaart geeft ruwe ordes van grootte; de transistortellingen zijn afgerond (bronnen onder Materiaal in het lesplan).
 
 ## Opdracht 1
 
@@ -73,6 +73,14 @@ Een antwoord is goed als het bij elk apparaat de grens noemt, het werk benoemt (
 
 **d.** (T2) Een goed antwoord noemt: de grens (batterij van maanden of jaren, klein, goedkoop: energie telt het zwaarst), het werk (af en toe een kort berichtje, niet te verdelen), de keuze (één kern, lage klok, kleine instructieset, weinig geheugen), en liefst één afweging (bijvoorbeeld: een hogere klok kost veel meer energie). Een antwoord met "zo snel mogelijk" voor een fietsslot is niet goed.
 
+## Opdracht 7
+
+**a.** (I) Eén kern op 4 GHz: altijd 25. Vier kernen op 2 GHz: 50 × ((1 − p) + p : 4) = 50 − 37,5 × p. Gelijk aan 25 geeft p = 2/3 (ongeveer 0,67).
+
+**b.** (T2) Vier kernen op 2 GHz: 8 W. Eén kern op 4 GHz: 16 W. Even snel, maar de vier kernen gebruiken de helft. Die keuze is dan beter.
+
+**c.** (I) Nee. De tijd is 100 × ((1 − p) + p : 4). Zelfs bij p = 1 is dat 25, dus alleen even snel.
+
 ## Controlevragen en exit-ticket
 
 | Moment | Goed antwoord |
@@ -85,8 +93,8 @@ Een antwoord is goed als het bij elk apparaat de grens noemt, het werk benoemt (
 
 Exit-ticket:
 
-1. (R) Doel 2. Moore gaf steeds meer transistors, maar een hogere klok kost veel meer energie en een chip kan maar een beperkte hoeveelheid warmte kwijt; dus kregen de transistors elk een eigen kern. Veelgemaakte antwoorden: "kernen zijn goedkoper dan GHz" (de reden is warmte, niet prijs) en "een hogere klok kan niet meer" (hij kan wel, maar de energie stijgt veel sneller dan de snelheid).
+1. (R) Doel 2. Moore gaf steeds meer transistors, maar een hogere klok kost veel meer energie en een chip kan maar een beperkte hoeveelheid warmte kwijt; dus gebruikten de ontwerpers de extra transistors voor extra kernen. Veelgemaakte antwoorden: "kernen zijn goedkoper dan GHz" (de reden is warmte, niet prijs) en "een hogere klok kan niet meer" (hij kan wel, maar de energie stijgt veel sneller dan de snelheid).
 2. (T1) Doel 1. Veel kernen: weerberekening, beeld bewerken, veel gebruikers tegelijk; één kern: een reeks stappen die elk het resultaat van de vorige nodig hebben. Veelgemaakt: twee taken noemen zonder te zeggen of ze te verdelen zijn, of "een spel" voor veel kernen zonder reden.
 3. (R) Doel 3. Voordeel: kortere programma's; nadeel: een ingewikkelder chip (meer transistors) of een langzamere instructie. Veelgemaakte antwoorden: "altijd sneller" (MAAL duurt langer dan TEL) en alleen het voordeel noemen.
-4. Eigen antwoord, zonder label. Gebruik de antwoorden voor de start van K4.2.
+4. Eigen antwoord, zonder label. Gebruik de antwoorden voor de start van de volgende les.
 
