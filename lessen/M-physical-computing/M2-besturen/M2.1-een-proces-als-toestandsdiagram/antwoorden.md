@@ -150,6 +150,10 @@ De eerste `V` van het knipperen geeft geen nieuwe regel, want het display toonde
 
 **c.** (I) Eigen antwoord. Bijvoorbeeld één regel voor beide toestanden: `if toestand in ["ingeschakeld", "alarm"] and button_a.was_pressed():`, of een dictionary met een overgangstabel zoals in B3.4.
 
+**d.** (I) Nee, niet met één druk. Net na het oversteken zit het systeem in "herstel". De druk wordt onthouden, maar de regel `button_a.was_pressed()` na `sleep(4000)` gooit hem weg. Hij moet nog een keer drukken.
+
+**e.** (I) Zet de regel `button_a.was_pressed()` vóór `sleep(4000)`. Een druk van tijdens het oversteken vervalt dan nog steeds. Een druk tijdens "herstel" blijft onthouden. Na de 4 seconden groen wordt het meteen oranje. Uitgevoerd: het display toont dan bij 14100 ms `O`, door de druk na 11 s.
+
 ## Controlevragen en exit-ticket
 
 - Slide 2: A (open).

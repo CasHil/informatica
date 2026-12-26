@@ -90,7 +90,7 @@ const RS = 72
         <text v-if="k >= 2" :x="t.x" :y="t.y + 33" class="dg-actie">{{ t.actie.split(' ')[1] }}</text>
       </g>
     </svg>
-    <p v-if="k >= 5" class="dg-tekst">Geen pijl voor de knop? Dan doet de knop niets en het systeem blijft waar het is.</p>
+    <p v-if="k >= 5" class="dg-tekst">Geen pijl voor de knop? Dan gebeurt er niets.</p>
   </div>
 </template>
 

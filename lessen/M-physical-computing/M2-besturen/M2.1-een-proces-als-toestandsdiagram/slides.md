@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Ontwik
 layout: cover
 ---
 
-# Een proces als toestandsdiagram
+# Een apparaat beschrijven met een toestandsdiagram
 
-Van voetgangerslicht tot programma
+Waarom doet een knop soms niets?
 
 <!--
 Les M2.1. Vorige les: meten is niet weten (M1.4). Volgende les: meten, beslissen, bijsturen (M2.2).
@@ -21,7 +21,7 @@ Hardware is niet nodig: de code draait ook op de computer met de nagebootste mic
 clicks: 1
 ---
 
-# Dicht. Munt, duw, munt. Hoe staat het hek?
+# Het hek is dicht. Munt, duw, munt. En nu?
 
 Een munt opent een dicht hek. Een duw sluit een open hek.
 
@@ -40,10 +40,10 @@ Brugzin: "Een draaihek is een machine met een toestand. Vandaag bouwen we er zel
 
 # Dit komt er in M2: van proces tot systeem
 
-- M2.1 en M2.2: toestand, dan meten en bijsturen
-- M2.3: op tijd reageren
-- M2.4 en M2.5: model, opstelling, besturing
-- M2.6: de eindopdracht
+- Eerst toestanden, dan meten en bijsturen
+- Daarna op tijd reageren
+- Dan een model, opstelling en besturing
+- Tot slot de eindopdracht
 
 <!--
 OVERZICHT (0:03 tot 0:04). Eerste les van de unit, dus eerst de lijn van het geheel.
@@ -92,9 +92,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: toestand, gebeurtenis en actie noteren
-- Voorspellen: de eindtoestand na een reeks
-- Omzetten: elke cirkel en pijl in code
+- Toestanden, gebeurtenissen en acties aanwijzen
+- Voorspellen in welke toestand je eindigt
+- Een toestandsdiagram omzetten in code
 
 </Stagger>
 
@@ -282,22 +282,18 @@ Wat er nog niet bij komt: hoe je dit met sleep programmeert. Tijdens een sleep v
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 2a, 2b, 3a
-- Vwo: 2a tot en met 2d
-- De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Havo maakt 2a, 2b en 3a
+- Vwo maakt 2a tot en met 2d
+- Werk eerst twee minuten zonder hulp
+- Vast? Lees een hint onderaan
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Ik kijk mee. Klaar? Maak opdracht 4 op de computer.
-
-</div>
+Thuis havo: 4. Vwo: 3, 4, 5. Klaar? Doe 4.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 tot en met 6 goed gingen.
-Ik zeg de zes punten: wat (de route: havo 2a, 2b en 3a; vwo 2a tot en met 2d; vond je opdracht 1 lastig, begin daar), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 met de computer).
+Ik zeg de zes punten: wat (de route: havo 2a, 2b en 3a; vwo 2a tot en met 2d; vond je opdracht 1 lastig, begin daar), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 met de computer).
 Wie bij controle 4 tot en met 6 fout had, werkt eerst met mij aan opdracht 1. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 2 en 3 kunnen op papier (havo: 2a, 2b en 3a; vwo: 2a tot en met 2d, en opdracht 3 is huiswerk). Opdracht 4 en 5 (oversteek.py in de nagebootste micro:bit) zijn huiswerk, of in de les voor wie klaar is en een computer heeft. Leerlingen starten de computer pas op als ze klaar zijn met opdracht 2 en 3.
