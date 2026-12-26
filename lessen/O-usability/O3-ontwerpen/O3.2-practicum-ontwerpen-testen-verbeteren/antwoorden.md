@@ -77,6 +77,12 @@ Score: A is 1 keer 2 is 2, B is 2 keer 1 is 2, C is 3 keer 1 is 3. A en B hebben
 
 Opmerking bij het voorbeeld: de verwachting bij keuze 1 klopte niet, en dat is een goed resultaat: het model voorspelde de knoppen goed (scherm 2), maar de test liet iets zien wat het model niet voorspelde (de tester dacht dat de hele regel een knop was). Dat is precies waarom je de verwachting vóór de test opschrijft.
 
+## Heb je nu gelijk? (extra)
+
+**a.** (I) Bijvoorbeeld: een derde tester zoekt wel, omdat hij de app niet kent, linkshandig is of buiten in de zon staat. "Iedereen" gaat over meer mensen dan er getest zijn.
+
+**b.** (I) De ene tester die hem niet vindt. Die laat zien dat "iedereen" niet klopt. Twee testers die hem wel vinden, passen bij de verwachting, maar bewijzen haar niet.
+
 ## Goede en slechte verwachtingen
 
 | Goed (telbaar, weerlegbaar) | Niet goed |
@@ -91,9 +97,9 @@ Opmerking bij het voorbeeld: de verwachting bij keuze 1 klopte niet, en dat is e
 | Moment | Vraag | Antwoord |
 | --- | --- | --- |
 | Voorkennis | Tik op iets zonder scherm | B (niets laten gebeuren, opschrijven wat hij verwachtte) |
-| 1 | Welke verwachting kan een test weerleggen | C (2 van 2 testers vinden Boek zonder hulp) |
-| 2 | Welke taak geef je de tester | B (Boek een plek voor morgen om tien uur) |
-| 3 | Twee testers ernst 3, of één tester ernst 1 | D (het eerste: score 6 tegen 1) |
+| 1 | Welke verwachting kan een test weerleggen | C (2 van 2 testers bestellen binnen 30 seconden) |
+| 2 | Welke taak geef je de tester | B (Zoek een vrije plek voor je fiets) |
+| 3 | P (ernst 3, twee testers) of Q (ernst 1, één tester) eerst | D (P: score 6 tegen 1) |
 
 ## Exit-ticket
 

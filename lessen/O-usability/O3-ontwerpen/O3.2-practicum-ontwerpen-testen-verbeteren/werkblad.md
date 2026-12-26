@@ -2,7 +2,9 @@
 
 Namen: ............................................ en ............................................  Klas: ..............
 
-Dit werkblad is je dossier. Je vult het in deze les in, maakt het thuis af en neemt het mee naar de volgende les, de eindopdracht (O3.3).
+**Dit leer je.** Je bedenkt een scherm voor een app en kijkt of anderen ermee overweg kunnen.
+
+Dit werkblad is je dossier. Je vult het in deze les in en maakt het thuis af. Neem het mee naar de volgende les, de eindopdracht.
 
 ## De planning en de mijlpalen
 
@@ -13,9 +15,9 @@ Een mijlpaal is een moment waarop je laat zien wat er al ligt. Afgetekend beteke
 | 1 Ontwerp v1 klaar | 0:23 | Opdracht, taak, minstens vier schermen, drie keuzes met model en verwachting | docent, tijdens de testronde | |
 | 2 Twee tests gedaan | 0:34 | Notulistblad van twee testers, ondertekend door de testers | de testers zelf | |
 | 3 Verbeterlijst | 0:44 | Matrix met ernst en score, twee (havo) of drie (vwo) verbeterpunten in drie delen | docent, met een vraag aan jullie allebei | |
-| 4 Versie 2 | 0:46 of thuis | Minstens één verbetering getekend in versie 2, de kolom "Klopt het?" ingevuld | docent, begin van O3.3 | |
+| 4 Versie 2 | 0:46 of thuis | Minstens één verbetering getekend in versie 2, de kolom "Klopt het?" ingevuld | docent, volgende les | |
 
-Wat niet af is, maak je thuis af voor O3.3.
+Wat niet af is, maak je thuis af voor de volgende les.
 
 ## Kies een opdracht
 
@@ -72,6 +74,8 @@ Controleer voor mijlpaal 1:
 
 De notulist schrijft op wat de tester deed en zei, zonder oordeel. Tikt de tester op iets waar geen scherm voor is, zet dan een kruisje in de laatste kolom.
 
+> **Zeg eerst tegen de tester:** "Ik test het ontwerp, niet jou. Denk hardop. Je mag stoppen wanneer je wilt." Zeg daarna de taak en zwijg.
+
 **Afspraak vooraf:** de taak is gelukt als ................................... Een tik zonder scherm is: ...................................
 
 **Tester 1:** ............................................ Taak gelukt? ja / nee Aantal tikken: ........
@@ -99,6 +103,8 @@ Handtekening tester 2: ..............................
 ## Blad 3: het verbeterblad (mijlpaal 3 en 4)
 
 **De matrix.** Notities met dezelfde oorzaak zijn één probleem: één rij. Zet een stip bij elke tester die het probleem kreeg. Score = ernst × aantal testers.
+
+> **Ernst.** 1 is een kleine ergernis, 4 is een ramp: je raakt iets kwijt en krijgt het niet terug. Vraag je af: hoe vaak, hoe erg, kun je eromheen?
 
 | Letter | Probleem (korte naam) | Tester 1 | Tester 2 | Aantal | Ernst (1 tot 4) | Score | Plek in de volgorde |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -141,6 +147,16 @@ Welk probleem heeft ernst 4? Dat pak je altijd aan. ..........................
 
 Maak blad 1 tot en met 3 af, ook de laatste kolom van de ontwerpkeuzes. Vwo schrijft bij elke keuze ook waarom de test de verwachting wel of niet bevestigt, en wat twee testers daarover niet kunnen zeggen.
 
+## Heb je nu gelijk? (extra)
+
+Een tweetal verwachtte: "Iedereen vindt de knop Bestel meteen." Twee testers vonden hem meteen.
+
+**a.** Bedenk een geval waarin de verwachting toch niet klopt. ..........................................
+
+**b.** Wat vertelt je meer: twee testers die de knop vinden, of één tester die hem niet vindt? Leg uit.
+
+...............................................................................................
+
 <div style="page-break-before: always"></div>
 
 ## De modellen uit thema O
@@ -163,3 +179,15 @@ Papier is genoeg. Wil je toch een klikbaar prototype, dan kan dat op twee manier
 
 - `klikbaar.html`: dubbelklik op het bestand, het opent in je browser. Elk blok `<section class="scherm" id="naam">` is een scherm; een knop is `<a class="knop" href="#naam">` en leidt naar het scherm met die naam.
 - `prototype.py`: een tekstversie in Python (Thonny of een andere editor). Pas het woordenboek `SCHERMEN` aan: elk scherm heeft een tekst en de toetsen die naar een volgend scherm leiden. Het programma telt de tikken, de tikken zonder scherm en de seconden.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Blad 1, hint 1.** Lees je taak voor aan je partner. Hoor je de naam van een knop?
+- **Blad 1, hint 2.** Loop de taak na met je vinger. Wat ziet de tester na elke tik?
+- **Blad 1, hint 3.** Kies een knop of tekst die je bewust zo maakte. Kijk dan in de tabel met modellen.
+- **Blad 1, hint 4.** Kun je na de test ja of nee zeggen tegen je verwachting? Wat tel je dan?
+- **Blad 2, hint 1.** Vraag je bij elke zin af: heb ik dit gezien en gehoord, of vind ik dit?
+- **Blad 3, hint 1.** Leg twee notities naast elkaar. Ging het door hetzelfde mis?
+- **Blad 3, hint 2.** Stel je het nieuwe scherm voor. Wat zou je daarop kunnen tekenen?
