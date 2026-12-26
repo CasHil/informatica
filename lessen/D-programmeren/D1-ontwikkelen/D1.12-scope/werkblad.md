@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert waarom een programma soms niet kan vinden wat je net hebt uitgerekend.
+
 ## Opdracht 1: voorspel
 
 Doe deze opdracht met je buur. Schrijf bij elk programma op wat er volgens jullie op het scherm komt. Probeer het niet uit: het gaat om jullie voorspelling.
@@ -348,3 +350,24 @@ print(som(2, 3), product(2, 3))
 **f.** Stel dat twee klasgenoten elk een van deze functies hebben geschreven, zonder te overleggen. Waarom is het dan prettig dat variabelen in een functie lokaal zijn?
 
 ..............................................................................
+
+**g.** (extra) Schrijf een programma dat `1`, `2`, `3`, `2`, `1` onder elkaar print. Elke variabele heet `getal`. Gebruik twee functies zonder parameters.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Volg de regels in de volgorde waarin Python ze uitvoert. Gok gerust: het is een voorspelling.
+- **Opdracht 2, hint 1.** Maak voor elke naam een vakje. Staat het bij het hoofdprogramma of in het kader van de functie?
+- **Opdracht 2, hint 2.** Bij de aanroep gaat alleen de waarde de functie in. Is de functie klaar, dan is het kader weg.
+- **Opdracht 3, hint 1.** Teken eerst voor elk programma twee vakken: hoofdprogramma en kader.
+- **Opdracht 3, hint 2.** Bij a maakt `score = 0` een vakje in het kader van `reset`. Welke `score` print regel 6?
+- **Opdracht 4, hint 1.** Waar zit het vakje `totaal`? Bestaat dat nog op regel 5?
+- **Opdracht 4, hint 2.** Eerst moet de waarde de functie uit. Daarna moet je hem bij regel 4 bewaren.
+- **Opdracht 5, hint 1.** Zoek bij elke naam eerst in het kader, daarna bij het hoofdprogramma.
+- **Opdracht 5, hint 2.** Bij c begin je met `def geef_bonus(punten, bonus):`. Hoe komt de uitkomst terug?
+- **Opdracht 6, hint 1.** Begin op regel 7. Teken een kader bij elke aanroep en streep het door als de functie klaar is.
+- **Opdracht 6, hint 2.** Eerst komt het kader van `som_kwadraten`, met `x` 3 en `y` 4. Wat komt daarbovenop?
+- **Opdracht 7, hint 1.** Wat gebeurt er op de regel `maak_naam()` met de waarde die terugkomt?
+- **Opdracht 7, hint 2.** Bij g: maak één `getal` in het hoofdprogramma en één in elke functie.
+- **Opdracht 7, hint 3.** Laat de eerste functie de tweede aanroepen. Zet vóór en na die aanroep een `print`.

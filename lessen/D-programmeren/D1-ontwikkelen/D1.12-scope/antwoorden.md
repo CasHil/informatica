@@ -165,6 +165,25 @@ Dit print `1`. Met `global teller` als eerste regel van de functie werkt het oor
 
 **f.** (I) Je hoeft niet te weten welke namen een ander in een functie gebruikt. Jouw `uitkomst` en die van je klasgenoot zijn verschillende vakjes. Zonder lokale variabelen zou elke naam in het hele programma uniek moeten zijn, en zou een nieuwe functie een bestaande stuk kunnen maken.
 
+**g.** (I) Drie vakjes `getal`: een in het hoofdprogramma en een in elk kader.
+
+```python
+def binnen():
+    getal = 3
+    print(getal)
+
+def midden():
+    getal = 2
+    print(getal)
+    binnen()
+    print(getal)
+
+getal = 1
+print(getal)
+midden()
+print(getal)
+```
+
 ## Exit-ticket
 
 1. (T1, doel 1) `7`. De functie maakt een eigen vakje `getal` met 100 erin, in haar eigen kader. Dat kader verdwijnt als de functie klaar is. Het vakje `getal` van het hoofdprogramma is nooit veranderd. Veelgemaakt antwoord: `100`, de leerling denkt dat er één vakje is.

@@ -52,7 +52,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten, met
 - C (`None`): `print` en `return` door elkaar gehaald. Laat een leerling het verschil in één zin zeggen.
 - D (12): eerst 1 opgeteld en dan verdubbeld.
 
-Vraag daarna mondeling, uit S.1: "Je schreef daar een toestand op, zoals `WK | BG`. Wat zegt zo'n toestand?" Wie er op dat moment staat: een momentopname. Zeg: "Vandaag tekenen we ook een momentopname: welke vakjes bestaan er op dit punt in het programma?"
+Vraag daarna mondeling, uit S.1 (het raadsel van de boer met wolf, geit en kool): "Je schreef daar een toestand op, zoals `WK | BG`. Wat zegt zo'n toestand?" Wie er op dat moment staat: een momentopname. Zeg: "Vandaag tekenen we ook een momentopname: welke vakjes bestaan er op dit punt in het programma?"
 
 ## Uitleg in kleine stappen
 
@@ -81,31 +81,13 @@ Zeg bij elke regel in welk kader je bent. Kan een leerling dat niet zeggen, ga d
 
 **Slide 8, 5 minuten.** Programma 1a, met rechts de vakjes van het hoofdprogramma en het tijdelijke kader van de functie. Stel bij elke regel hardop de vraag: "In welk kader ben ik nu?"
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "`def`: ik onthoud de naam `feest`. Er komt nog geen vakje bij." |
-| 2 | 5 | "Ik ben in het hoofdprogramma. Ik maak daar een vakje `leeftijd` met 15." |
-| 3 | 6 | "Een aanroep: bladwijzer bij regel 6. De functie krijgt een eigen kader. De stippellijn betekent: tijdelijk." |
-| 4 | 2 | "Ik ben in het kader van `feest`. `leeftijd = 16` is een toekenning, dus ik maak een vakje hier, in dit kader. Het vakje van het hoofdprogramma is nog 15: er zijn nu twee vakjes `leeftijd`." |
-| 5 | 3 | "Welke `leeftijd` print ik? Ik kijk eerst in mijn eigen kader: 16." |
-| 6 | 6 | "Het blok is op. Terug naar de bladwijzer. Het kader verdwijnt met alles erin; de 16 is weg." |
-| 7 | 7 | "Ik ben weer in het hoofdprogramma: `leeftijd` is 15. Nooit veranderd." |
+De zinnen per klik staan in de notities.
 
 Vraag voor klik 4: "Waar komt dit vakje?" en voor klik 6: "Wat gebeurt er met het kader?" Zeg na klik 6: "Daarom kreeg je bij programma b een `NameError`. Het vakje `totaal` zat in een kader dat al weg was." Geef daarna de woorden: een vakje in een kader is een lokale variabele, een vakje van het hoofdprogramma een globale; in het Engels heet dat scope.
 
 **Slide 10, 4 minuten.** Programma 1c, hersteld: de functie heeft een `return`, en op regel 6 staat `score =` voor de aanroep. De klas voorspelt eerst wat `score` wordt.
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "`def`: ik onthoud de naam `verhoog`." |
-| 2 | 5 | "Hoofdprogramma: een vakje `score` met 10." |
-| 3 | 6 | "Een toekenning, dus eerst rechts. Daar staat een aanroep. In `score` zit 10; die waarde neem ik mee. Bladwijzer, nieuw kader." |
-| 4 | 1 | "De parameter `x` is een vakje in het kader. Wat gaat erin: het vakje `score`, of de 10? De 10. Net als bij `b = a` in D1.2." |
-| 5 | 2 | "`x` wordt 11, in het kader van `verhoog`. In `score` zit nog steeds 10." |
-| 6 | 3 | "`return x`: de 11 gaat mee terug." |
-| 7 | 6 | "Het kader verdwijnt. Alleen de 11 blijft over, op de plek van de aanroep." |
-| 8 | 6 | "Nu pas links van de `=`: de 11 gaat in `score`." |
-| 9 | 7 | "`score` is 11." |
+De zinnen per klik staan in de notities.
 
 Zeg na klik 9: "Zonder `return` en zonder `score =` was de 11 met het kader verdwenen. Een functie krijgt wat ze nodig heeft via haar parameters, en geeft haar uitkomst terug met `return`."
 
@@ -164,7 +146,7 @@ De slide geeft de route: havo maakt opdracht 3 en 4, vwo komt eerst drie minuten
 | 6 | verdieping | Een stapel kaders tekenen; vooruitblik op recursie | overslaan | in de les, f en g thuis als het niet af is |
 | 7 | vastzetting | Twee keer dezelfde naam in twee functies | huiswerk | huiswerk |
 
-Huiswerk havo: opdracht 5a tot en met 5d en opdracht 7, ongeveer 25 minuten. Huiswerk vwo: opdracht 5 en 7, ongeveer 30 minuten.
+Huiswerk havo: opdracht 5a tot en met 5d en opdracht 7, ongeveer 25 minuten. Huiswerk vwo: opdracht 5 en 7, ongeveer 30 minuten. Opdracht 7g is extra. Zonder computer thuis beredeneert de leerling opdracht 5 op papier en test hem de volgende les.
 
 Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 3a. Loop na de vwo-instructie eerst langs wie twijfelde. Vraag bij opdracht 3 en 4 "Hoe controleer je dat?" en bij 6 "Wat is je volgende stap?". Veel gezien bij opdracht 4: wel `return totaal`, maar de waarde niet opvangen bij de aanroep, zodat de `NameError` blijft (daar gaat 4e over). Zet iemand `print` in de functie, wijs dan op de opdracht: de functie print niet zelf.
 
@@ -206,8 +188,8 @@ Na de les: vraag 1 goed … %, 100 … %. Vraag 2 `return` en opvangen … %, al
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
+- De [dia's](slides.md). Per leerling een [werkblad](werkblad.md), een wisbordje, een stift en een briefje voor het exit-ticket.
+- Naamstokjes, één per leerling.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4 en 5. Opdracht 1, 2, 3, 6 en 7 zijn op papier.
 - De `NameError` is in elke versie van Python 3 gelijk. De `UnboundLocalError` van opdracht 5e luidt in Python 3.10 en ouder `local variable 'teller' referenced before assignment`.
 - Slide 8, 10 en 17 zijn animaties met een tijdelijk kader per aanroep. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde. Slide 17 is alleen voor de vwo-groep; de klok van slide 16 is dan niet in beeld, dus houd de tijd zelf bij.

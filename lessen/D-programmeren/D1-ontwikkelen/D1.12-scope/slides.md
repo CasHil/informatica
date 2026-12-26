@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Wat een functie wel en niet kan zien
+# Scope: welke variabelen een functie kan zien
 
-Eigen vakjes
+De functie rekent iets uit. Waar blijft het antwoord?
 
 <!--
 VOORAF. Les D1.12. Vorige les: parameters en return (D1.11). Volgende les: lijsten (D1.13).
@@ -46,6 +46,8 @@ clicks: 1
 ---
 
 # Twee keer leeftijd: wat komt er op het scherm?
+
+Werkblad, opdracht 1a tot en met 1c. Voorspel met je buur.
 
 <div class="cols-2">
 <div>
@@ -164,9 +166,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: uitvoer en de twee kaders tekenen
-- Herstellen: NameError met return en toekenning
-- Uitleggen: hoe een functie gegevens krijgt
+- De uitvoer voorspellen en de vakjes tekenen
+- Een NameError herstellen met return
+- Uitleggen hoe een functie gegevens krijgt
 
 </Stagger>
 
@@ -205,7 +207,14 @@ const stappenA = [
 
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:17). Eén nieuw idee: een functie krijgt bij de aanroep een eigen kader met vakjes, en dat kader verdwijnt als de functie klaar is.
-Dit is het eerste programma van het werkblad. Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan.
+Dit is het eerste programma van het werkblad. Ik speel de computer, één klik per denkstap:
+Klik 1: "`def`: ik onthoud de naam `feest`. Er komt nog geen vakje bij."
+Klik 2: "Ik ben in het hoofdprogramma. Ik maak daar een vakje `leeftijd` met 15."
+Klik 3: "Een aanroep: bladwijzer bij regel 6. De functie krijgt een eigen kader. De stippellijn betekent: tijdelijk."
+Klik 4: "Ik ben in het kader van `feest`. `leeftijd = 16` is een toekenning, dus ik maak een vakje hier, in dit kader. Het vakje van het hoofdprogramma is nog 15: er zijn nu twee vakjes `leeftijd`."
+Klik 5: "Welke `leeftijd` print ik? Ik kijk eerst in mijn eigen kader: 16."
+Klik 6: "Het blok is op. Terug naar de bladwijzer. Het kader verdwijnt met alles erin; de 16 is weg."
+Klik 7: "Ik ben weer in het hoofdprogramma: `leeftijd` is 15. Nooit veranderd."
 Bij elke regel stel ik dezelfde vraag: "In welk kader ben ik nu?" Voor klik 4: "Waar komt dit vakje?" Voor klik 6: "Wat gebeurt er met het kader?"
 De klas let op welk kader actief is. Een leerling verklaart na klik 7 waarom leeftijd buiten nog 15 is.
 Verbinding: de code links en de kaders rechts zijn twee weergaven van dezelfde toestand.
@@ -272,6 +281,15 @@ const stappenB = [
 <!--
 UITLEG stap 2 en VOORDOEN (0:19 tot 0:23). Eén nieuw idee: een parameter is ook een lokaal vakje. Er gaat een waarde in, geen vakje. De enige weg terug is return.
 Dit is het derde programma van het werkblad, nu gerepareerd: regel 3 is erbij gekomen, en op regel 6 staat score = ervoor.
+Klik 1: "`def`: ik onthoud de naam `verhoog`."
+Klik 2: "Hoofdprogramma: een vakje `score` met 10."
+Klik 3: "Een toekenning, dus eerst rechts. Daar staat een aanroep. In `score` zit 10; die waarde neem ik mee. Bladwijzer, nieuw kader."
+Klik 4: "De parameter `x` is een vakje in het kader. Wat gaat erin: het vakje `score`, of de 10? De 10. Net als bij `b = a` in D1.2."
+Klik 5: "`x` wordt 11, in het kader van `verhoog`. In `score` zit nog steeds 10."
+Klik 6: "`return x`: de 11 gaat mee terug."
+Klik 7: "Het kader verdwijnt. Alleen de 11 blijft over, op de plek van de aanroep."
+Klik 8: "Nu pas links van de `=`: de 11 gaat in `score`."
+Klik 9: "`score` is 11."
 Voor klik 4: "Wat gaat er de functie in: het vakje score, of de 10?" Voor klik 5: "Verandert score nu?" Voor klik 7: "Wat blijft er over als het kader weg is?"
 De klas voorspelt vooraf wat score wordt en let op de waarde die het kader in gaat en eruit komt. Een leerling verklaart waarom x en score niet gelijk blijven. Verbinding met D1.2: de waarde gaat erin, geen draadje, net als bij b = a.
 Na klik 9: "Zonder regel 3 en zonder score = was de 11 samen met het kader verdwenen. Dat zagen jullie net: de score bleef 10."
@@ -408,10 +426,10 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord met kaders. Pas 
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 3 en 4. Vwo: eerst bij het bord, dan 4 en 6
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo: 3, 4. Vwo: bord, dan 4, 6
+- Twee minuten alleen. Vast? Buur, ik
 - Klaar? Begin aan opdracht 7
+- Thuis havo: 5a-d, 7. Vwo: 5, 7
 
 <Timer :minuten="10" />
 

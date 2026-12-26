@@ -4,7 +4,7 @@
     "dia": 8,
     "slug": "variabelen-in-een-functie",
     "titel": "Variabelen in een functie",
-    "intro": "Een variabele die je in een functie maakt, hoort bij die functie. Bij elke aanroep krijgt de functie een kader met eigen vakjes. Klik op **Volgende** en kijk wanneer het kader verschijnt en wanneer het weer weg is.",
+    "intro": "Verandert een functie de `leeftijd` van het hoofdprogramma? Klik op **Start**. Kijk wanneer er een kader komt en verdwijnt.",
     "begrippen": [
       {
         "term": "Hoofdprogramma",
@@ -40,7 +40,7 @@
     "dia": 10,
     "slug": "waarden-in-en-uit-een-functie",
     "titel": "Waarden in en uit een functie",
-    "intro": "Een waarde komt een functie in via een parameter, en eruit via `return`. De functie `verhoog` krijgt `score` mee en geeft een nieuwe waarde terug. Klik op **Volgende** en kijk wat er in `score` en in `x` zit.",
+    "intro": "Hoe komt een nieuwe waarde in `score`? Klik op **Start**. Kijk wat er in `score` en in `x` zit.",
     "begrippen": [
       {
         "term": "Parameter",
@@ -76,7 +76,7 @@
     "dia": 17,
     "slug": "een-functie-in-een-functie",
     "titel": "Een functie in een functie",
-    "intro": "Een functie kan zelf een andere functie aanroepen. Elke aanroep krijgt een eigen kader, en de kaders liggen op elkaar. Klik op **Volgende** en kijk welke `x` bij welk kader hoort.",
+    "intro": "Welke `x` gebruikt Python als er twee zijn? Klik op **Start**. Kijk hoe de kaders op elkaar komen.",
     "begrippen": [
       {
         "term": "Kader",
