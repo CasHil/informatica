@@ -534,63 +534,45 @@
   {
    "tabellen": [
     {
-     "naam": "klassen",
+     "naam": "tandartsen",
      "kolommen": [
       {
-       "naam": "klas",
+       "naam": "tandarts",
        "type": "TEXT",
        "sleutel": true
-      },
-      {
-       "naam": "mentor",
-       "type": "TEXT"
       }
      ],
      "rijen": [
       [
-       "4H",
-       "Jansen"
-      ],
-      [
-       "4V",
-       "De Wit"
+       "Kok"
       ]
      ]
     }
    ]
   },
   {
-   "sql": "CREATE TABLE leden (\n  lid_id INTEGER PRIMARY KEY,\n  naam TEXT NOT NULL,\n  klas TEXT NOT NULL REFERENCES klassen(klas)\n);",
+   "sql": "CREATE TABLE afspraken (\n  afspraak_id INTEGER PRIMARY KEY,\n  naam TEXT NOT NULL,\n  tandarts TEXT NOT NULL\n    REFERENCES tandartsen(tandarts)\n);",
    "tabellen": [
     {
-     "naam": "klassen",
+     "naam": "tandartsen",
      "kolommen": [
       {
-       "naam": "klas",
+       "naam": "tandarts",
        "type": "TEXT",
        "sleutel": true
-      },
-      {
-       "naam": "mentor",
-       "type": "TEXT"
       }
      ],
      "rijen": [
       [
-       "4H",
-       "Jansen"
-      ],
-      [
-       "4V",
-       "De Wit"
+       "Kok"
       ]
      ]
     },
     {
-     "naam": "leden",
+     "naam": "afspraken",
      "kolommen": [
       {
-       "naam": "lid_id",
+       "naam": "afspraak_id",
        "type": "INTEGER",
        "sleutel": true
       },
@@ -599,7 +581,7 @@
        "type": "TEXT"
       },
       {
-       "naam": "klas",
+       "naam": "tandarts",
        "type": "TEXT"
       }
      ],
@@ -609,37 +591,28 @@
    ]
   },
   {
-   "sql": "INSERT INTO leden (lid_id, naam, klas)\nVALUES (1, 'Sam', '4H');",
+   "sql": "INSERT INTO afspraken VALUES (1, 'Sam', 'Kok');",
    "tabellen": [
     {
-     "naam": "klassen",
+     "naam": "tandartsen",
      "kolommen": [
       {
-       "naam": "klas",
+       "naam": "tandarts",
        "type": "TEXT",
        "sleutel": true
-      },
-      {
-       "naam": "mentor",
-       "type": "TEXT"
       }
      ],
      "rijen": [
       [
-       "4H",
-       "Jansen"
-      ],
-      [
-       "4V",
-       "De Wit"
+       "Kok"
       ]
      ]
     },
     {
-     "naam": "leden",
+     "naam": "afspraken",
      "kolommen": [
       {
-       "naam": "lid_id",
+       "naam": "afspraak_id",
        "type": "INTEGER",
        "sleutel": true
       },
@@ -648,7 +621,7 @@
        "type": "TEXT"
       },
       {
-       "naam": "klas",
+       "naam": "tandarts",
        "type": "TEXT"
       }
      ],
@@ -656,7 +629,7 @@
       [
        1,
        "Sam",
-       "4H"
+       "Kok"
       ]
      ],
      "vers": [
@@ -666,38 +639,29 @@
    ]
   },
   {
-   "sql": "INSERT INTO leden (lid_id, naam, klas)\nVALUES (2, NULL, '4V');",
-   "fout": "NOT NULL constraint failed: leden.naam",
+   "sql": "INSERT INTO afspraken VALUES (2, NULL, 'Kok');",
+   "fout": "NOT NULL constraint failed: afspraken.naam",
    "tabellen": [
     {
-     "naam": "klassen",
+     "naam": "tandartsen",
      "kolommen": [
       {
-       "naam": "klas",
+       "naam": "tandarts",
        "type": "TEXT",
        "sleutel": true
-      },
-      {
-       "naam": "mentor",
-       "type": "TEXT"
       }
      ],
      "rijen": [
       [
-       "4H",
-       "Jansen"
-      ],
-      [
-       "4V",
-       "De Wit"
+       "Kok"
       ]
      ]
     },
     {
-     "naam": "leden",
+     "naam": "afspraken",
      "kolommen": [
       {
-       "naam": "lid_id",
+       "naam": "afspraak_id",
        "type": "INTEGER",
        "sleutel": true
       },
@@ -706,7 +670,7 @@
        "type": "TEXT"
       },
       {
-       "naam": "klas",
+       "naam": "tandarts",
        "type": "TEXT"
       }
      ],
@@ -714,45 +678,36 @@
       [
        1,
        "Sam",
-       "4H"
+       "Kok"
       ]
      ]
     }
    ]
   },
   {
-   "sql": "INSERT INTO leden (lid_id, naam, klas)\nVALUES (2, 'Noor', '5X');",
+   "sql": "INSERT INTO afspraken VALUES (2, 'Noor', 'Vos');",
    "fout": "FOREIGN KEY constraint failed",
    "tabellen": [
     {
-     "naam": "klassen",
+     "naam": "tandartsen",
      "kolommen": [
       {
-       "naam": "klas",
+       "naam": "tandarts",
        "type": "TEXT",
        "sleutel": true
-      },
-      {
-       "naam": "mentor",
-       "type": "TEXT"
       }
      ],
      "rijen": [
       [
-       "4H",
-       "Jansen"
-      ],
-      [
-       "4V",
-       "De Wit"
+       "Kok"
       ]
      ]
     },
     {
-     "naam": "leden",
+     "naam": "afspraken",
      "kolommen": [
       {
-       "naam": "lid_id",
+       "naam": "afspraak_id",
        "type": "INTEGER",
        "sleutel": true
       },
@@ -761,7 +716,7 @@
        "type": "TEXT"
       },
       {
-       "naam": "klas",
+       "naam": "tandarts",
        "type": "TEXT"
       }
      ],
@@ -769,7 +724,7 @@
       [
        1,
        "Sam",
-       "4H"
+       "Kok"
       ]
      ]
     }

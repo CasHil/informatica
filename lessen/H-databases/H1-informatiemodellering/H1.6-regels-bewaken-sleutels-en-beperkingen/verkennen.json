@@ -18,7 +18,7 @@
         "uitleg": "Een regel van de database. Overtreedt een rij de regel, dan weigert de database de rij en geeft hij een foutmelding met het woord constraint."
       }
     ],
-    "intro": "Een schoolbieb heeft een database met de tabellen leden, klassen, boeken en uitleningen. Behalve de sleutels staan er geen regels in. Voorspel bij elke opdracht of hij lukt, en klik dan op **Volgende**.",
+    "intro": "Welke van deze vijf rijen komen erin? De database heeft alleen sleutels. Klik op **Start**, voorspel en klik op **Volgende**.",
     "onderschriften": [
       "Je hebt vijf opdrachten om rijen toe te voegen. De database heeft alleen de regels van de primaire sleutels. Onder elke opdracht verschijnt Gedaan of een foutmelding.",
       "Lid 3 bestaat al en je voegt nog een lid met lid_id 3 toe. De database weigert: UNIQUE constraint failed, de waarde is niet uniek. Een primaire sleutel mag niet twee keer voorkomen.",
@@ -62,7 +62,7 @@
         "uitleg": "Een regel van de database. Overtreedt een rij de regel, dan weigert de database de rij en geeft hij een foutmelding met het woord constraint."
       }
     ],
-    "intro": "Met NOT NULL achter een kolom mag die kolom niet leeg zijn. Links staan de SQL-opdrachten, rechts de tabel. Klik op **Volgende** en kijk wat er gebeurt met een lid zonder naam.",
+    "intro": "Wat doet de database met een lid zonder naam? Achter de kolom naam staat NOT NULL. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "Een lege database. Je maakt een tabel leden met een extra regel.",
       "CREATE TABLE maakt de tabel leden. Achter de kolom naam staat nu NOT NULL: deze kolom mag niet leeg zijn. De tabel heeft nog geen rijen.",
@@ -100,7 +100,7 @@
         "uitleg": "Het Engelse woord voor zo'n verwijzing. Bij een foutmelding met FOREIGN KEY wees een rij naar iets dat niet bestaat."
       }
     ],
-    "intro": "Met REFERENCES bewaakt de database een verwijzing: een lid moet in een klas zitten die bestaat. De tabel klassen bestaat al. Klik op **Volgende** en kijk wat er gebeurt met een lid in een klas die niet bestaat.",
+    "intro": "Mag een lid in een klas die niet bestaat? Achter de kolom klas staat REFERENCES. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "De tabel klassen bestaat al, met twee klassen: 4H met mentor Jansen en 4V met mentor De Wit. Nu komt er een tabel leden bij die naar klassen moet verwijzen.",
       "CREATE TABLE leden. Achter klas staat REFERENCES klassen(klas): elke waarde in klas moet in de kolom klas van de tabel klassen staan. De tabel leden is nog leeg.",
@@ -138,7 +138,7 @@
         "uitleg": "De SQL-opdracht waarmee je rijen uit een tabel verwijdert."
       }
     ],
-    "intro": "Je ziet twee lege tabellen, klassen en leden. De klas van een lid moet in klassen staan. Klik op **Volgende** en kijk wat wel en niet lukt.",
+    "intro": "Wat moet er eerst zijn: de klas of het lid? Je ziet twee lege tabellen. Klik op **Start** en kijk wat lukt.",
     "onderschriften": [
       "Twee lege tabellen: klassen en leden. In leden moet de kolom klas verwijzen naar een klas in klassen.",
       "Je voegt Sam toe in klas 4H, maar de tabel klassen is nog leeg. De database weigert: FOREIGN KEY constraint failed. De klas 4H bestaat nog niet.",
@@ -181,7 +181,7 @@
         "uitleg": "Een regel van de database. Overtreedt een rij de regel, dan weigert de database de rij en geeft hij een foutmelding met het woord constraint."
       }
     ],
-    "intro": "Je ziet de tabel leden met een sleutel, NOT NULL en REFERENCES, naast de tabel klassen. Klik op **Volgende** en kijk welke opdrachten de database weigert.",
+    "intro": "Welke rijen komen door alle regels heen? Je ziet de tabellen klassen en leden. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "De tabel klassen heeft twee rijen: 4H en 4V. Nu maak je de tabel leden met alle regels.",
       "CREATE TABLE leden. lid_id is de primaire sleutel. De naam is NOT NULL (verplicht). De klas is NOT NULL en heeft REFERENCES klassen(klas): verplicht, en de klas moet bestaan.",
@@ -219,7 +219,7 @@
         "uitleg": "Er is er maar één van. Een kolom is uniek als er geen twee dezelfde waarden in staan."
       }
     ],
-    "intro": "Je ziet twee tabellen van een bibliotheek: leden en uitleningen. Klik op **Volgende** om te zien welke kolom welke rol heeft en waar de lijnen heen gaan.",
+    "intro": "Naar welke rij wijst het nummer in een uitlening? Je ziet de tabellen leden en uitleningen. Klik op **Start** en volg de lijnen.",
     "stappen": 5,
     "opdrachten": [
       {
@@ -251,7 +251,7 @@
         "uitleg": "Een kolom met het nummer van een rij in een andere tabel. Hier wijst lid_id in uitleningen naar het lid in leden. De database let erop dat zo'n verwijzing blijft kloppen."
       }
     ],
-    "intro": "UPDATE verandert waarden in bestaande rijen, DELETE gooit rijen weg, en WHERE bepaalt welke rijen. Klik op **Volgende** en let op wat er gebeurt als je een lid weggooit waar nog een uitlening naar verwijst.",
+    "intro": "Kun je een lid weggooien dat nog een boek heeft? UPDATE verandert rijen en DELETE gooit ze weg. Klik op **Start** en daarna op **Volgende**.",
     "stappen": 5,
     "opdrachten": [
       {
@@ -283,7 +283,7 @@
         "uitleg": "Het bedrag dat er op een rekening staat."
       }
     ],
-    "intro": "Bij een overboeking gaat geld bij de een af en bij de ander bij. Een **transactie** zorgt dat beide opdrachten lukken of geen van beide. Klik op **Volgende** en kijk wat er gebeurt als de tweede opdracht mislukt.",
+    "intro": "Wat als een overboeking halverwege misgaat? Een **transactie** laat beide opdrachten lukken of geen van beide. Klik op **Start**.",
     "stappen": 4,
     "instellingen": {
       "mislukt": {
