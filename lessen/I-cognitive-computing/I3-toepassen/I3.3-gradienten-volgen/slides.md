@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I3.3 Onder de motorkap: gradiënten volgen"
+title: "I3.3 Gradiënten: hoe een AI-model zichzelf verbetert"
 info: Informatica vwo, thema I Cognitive computing, subdomein I3 Toepassen.
 layout: cover
 ---
 
-# Dalen in de mist
+# Hoe een AI-model zichzelf verbetert
 
-Gradiënten volgen
+Kun je een dal vinden in de mist?
 
 <!--
-Les I3.3 (alleen vwo). Vorige les: I2.7 Leren door belonen (de laatste vwo-les van I2). Daarna sluit dit de verdieping van thema I af.
+Les I3.3 (alleen vwo). Vorige les: I2.7 Reinforcement learning: leren door belonen (de laatste vwo-les van I2). Daarna sluit dit de verdieping van thema I af.
 Klaarleggen: wisbordjes en stiften, werkblad I3.3 (één per leerling), exit-tickets, rekenmachines. Ik bedien de ontdekslide (3) in het venster dat de klas ziet.
 -->
 
@@ -20,9 +20,9 @@ Klaarleggen: wisbordjes en stiften, werkblad I3.3 (één per leerling), exit-tic
 clicks: 1
 ---
 
-# Schatting 0,60, beloning 1, stap 0,2. Nieuwe schatting?
+# Wat wordt de nieuwe schatting?
 
-Stapgrootte 0,2, zoals bij leren door belonen.
+Schatting 0,60, beloning 1, stapgrootte 0,2, zoals bij leren door belonen.
 
 <Keuze :opties="['0,80', '0,72', '0,68', '1,00']" :goed="2" />
 
@@ -38,12 +38,13 @@ Brug: "In I2.7 wisten we hoe ver we ernaast zaten: de verrassing. En de stap was
 
 # Vind de laagste fout in de mist
 
-Je ziet de kromme niet. a is het getal dat je verandert. Elke meting geeft de fout bij a en bij a + 0,01.
+Je ziet de grafiek van de fout niet. Welke a meten we? Elke meting geeft de fout bij a en bij a + 0,01.
 
 <Mist />
 
 <!--
 ONTDEKKEN (0:04 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Eerst leg ik het idee uit: je staat in de mist op een berg en voelt alleen de grond. Je mag meten waar je wilt tussen min 0,5 en 2,5, en de klas bepaalt waar.
+Nu krijgt iedereen het werkblad, gevouwen: alleen opdracht 1 is te zien. Verder staat het recept, en dat verklapt de ontdekking.
 Opdracht: vind de a met de laagste fout in zo weinig mogelijk metingen. Het doel is een fout onder 2,5.
 Ik start bij a = 0, typ 0 in het veld en klik op Meet. Dan vraag ik: "De helling is min 286. Wat betekent dat? Welke a meten we nu?" De klas kiest eerst op het wisbordje (werkblad opdracht 1a: schrijf je volgende a), ik turf en kies de meest gekozen a.
 Ik verwacht dat de eerste keuze vaak een grote stap is (0,5 tot 1) of juist een kleine (0,1). Ik vraag steeds: "Waarom die a? Waar zegt de helling dat je heen moet?" De ontdekking: een grote negatieve helling betekent een lange stap naar rechts, een kleine helling een korte stap. De klas zegt de verhouding zelf; ik zeg het niet.
@@ -72,15 +73,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bepalen: de helling uit twee fouten
-- Uitrekenen: een stap tegen de helling in
-- Aanwijzen: waar Python de hellingen meet
+- De helling uit twee fouten bepalen
+- Een stap tegen de helling uitrekenen
+- Aanwijzen waar Python de hellingen meet
 
 </Stagger>
 
 <!--
 DOELEN (0:13 tot 0:14). De doelen komen pas na het spel: de klas heeft zelf gevonden hoe je stapt.
-Waarom dit ertoe doet: elk groot model, ook een taalmodel, leert door steeds de helling te meten en een stukje omlaag te stappen. Wie dit snapt, ziet wat training is.
+Waarom dit ertoe doet: een groot neuraal netwerk, ook een taalmodel, leert door steeds de helling te meten en een stukje omlaag te stappen. Wie dit snapt, ziet wat training is.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien. Controle: doel 1 bij controle 1, doel 2 bij controle 2, 3 en 4, doel 3 bij controle 5, 6 en 7. Alle drie komen terug in het exit-ticket.
 -->
 
@@ -103,7 +104,9 @@ Het woord afgeleide laat ik hier weg. Wie het kent uit wiskunde: dit is hetzelfd
 clicks: 1
 ---
 
-# Fout 19,92 bij a = 1 en 21,14 bij 1,01. Wat nu?
+# Welke helling, en welke kant gaat a op?
+
+Fout bij a = 1: 19,92. Fout bij a = 1,01: 21,14.
 
 <Keuze :opties="['Helling +122, a omhoog', 'Helling +122, a omlaag', 'Helling −122, a omlaag', 'Helling +1,22, a omlaag']" :goed="1" />
 
@@ -125,6 +128,7 @@ clicks: 4
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:21). Eén klik per stap. Voor de eerste klik vraag ik: "Helling min 286, stapgrootte 0,002. Hoe ver, en welke kant?" Dan klik ik.
 Bij elke stap zeg ik dezelfde drie zinnen: "Wat is de helling hier?" "Stap is min de stapgrootte maal de helling." "Nieuwe a is de oude a plus die stap."
+Klik 0: "We staan op a is nul. De fout is 103,52. Ik meet de helling."
 Klik 1: "Helling min 286. Min 0,002 maal min 286 is plus 0,572. a wordt 0,57. De fout is nu 5,87, van 103 naar 6."
 Klik 2: "Nu is de helling min 53: veel vlakker. De stap is plus 0,106. a wordt 0,68."
 Klik 3: "Helling min 8. Een heel klein stapje: a wordt 0,70."
@@ -137,7 +141,9 @@ Het recept staat op het werkblad: nieuwe a = oude a min stapgrootte maal helling
 clicks: 1
 ---
 
-# Helling −53, stapgrootte 0,002, a = 0,57. Nieuwe a?
+# Wat wordt de nieuwe a?
+
+Helling −53, stapgrootte 0,002, a = 0,57.
 
 <Keuze :opties="['0,46', '0,11', '0,57', '0,68']" :goed="3" />
 
@@ -154,7 +160,7 @@ clicks: 1
 
 # Nu jij: drie stappen na elkaar
 
-Stapgrootte 0,002. Rond a af op twee decimalen.
+Stapgrootte 0,002, a op twee decimalen. Reken rij 3 uit.
 
 | a | fout bij a | fout bij a + 0,01 | helling | stap | nieuwe a |
 | --- | --- | --- | --- | --- | --- |
@@ -224,6 +230,7 @@ class: code-compact
 # Twee knoppen: één helling per knop
 
 `f` is de fout hier. `h` is een klein stapje.
+De hellingen van alle knoppen samen heten de gradiënt.
 
 ```python {all|6-8|9-10}
 a = 0
@@ -253,7 +260,9 @@ CONTROLE 5 (wisbordje): "Een model heeft drie knoppen. Hoeveel getallen zitten e
 clicks: 1
 ---
 
-# Wat berekent `helling_b = (fout(a, b + h) - f) / h`?
+# Wat berekent deze regel?
+
+`helling_b = (fout(a, b + h) - f) / h`
 
 <Keuze :opties="['De nieuwe waarde van b', 'De fout bij b = h', 'Hoe de fout verandert als b een beetje groter wordt', 'Hoeveel b nog moet veranderen']" :goed="2" />
 
@@ -268,7 +277,9 @@ Heeft minder dan 80% het goed, dan lees ik de regel in drie stukken: "fout hier"
 clicks: 1
 ---
 
-# Bij een miljoen knoppen: hoeveel keer fout() per stap?
+# Hoe vaak roept Python fout() aan per stap?
+
+Stel: het model heeft een miljoen knoppen.
 
 <Keuze :opties="['2', '3', '1000', '1 000 001']" :goed="3" />
 
@@ -284,22 +295,24 @@ Brug naar I3.1: het recept daar was gewicht min leersnelheid maal fout maal invo
 
 # Werk nu zelf verder op het werkblad
 
-- Basis: opdracht 3, dan 4
-- Verdieping: opdracht 4, dan 5
-- Alleen, de eerste twee minuten zonder hulp
+- Rij 3 fout? Opdracht 3, dan 4 (basis)
+- Rij 3 goed? 4, 5a, 5b (verdieping)
+- Alleen, eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
+
+Thuis basis: 6a tot 6c. Verdieping: 5c, 5d, 6. Klaar? Opdracht 7.
 
 <Timer :minuten="8" />
 
 <!--
-ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 6 goed gingen. Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af komt is huiswerk) en klaar (opdracht 6 met Python). Anders doe ik eerst opdracht 2 nog eens klassikaal.
-Basis: 3 (4 minuten) en 4 (4 minuten). Verdieping: 4 (4 minuten) en 5a, 5b (4 minuten); 5c en 5d zijn huiswerk. Opdracht 6 is huiswerk en heeft een computer met Python nodig.
+ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 6 goed gingen. Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af komt is huiswerk) en klaar (opdracht 7 op het werkblad). Anders doe ik eerst opdracht 2 nog eens klassikaal.
+Wie rij 3 (controle 3) fout had, doet de basis; wie hem goed had, de verdieping. Basis: 3 (4 minuten) en 4 (4 minuten). Verdieping: 4 (4 minuten) en 5a, 5b (4 minuten); 5c en 5d zijn huiswerk. Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
 
 ---
 
-# Wat neem je mee uit deze les?
+# Schrijf dit op een briefje, met naam
 
 1. Fout bij a = 2 is 344,32, bij 2,01 is 349,62. Helling, en welke kant op?
 2. Helling 530, stapgrootte 0,002, a = 2,00. Nieuwe a?
@@ -318,8 +331,8 @@ layout: end
 
 # Meten, dalen, opnieuw
 
-Zo leert elk model
+Zo leren neurale netwerken
 
 <!--
-AFSLUITING (0:49 tot 0:50). Dit is de laatste les van thema I. Vat in één zin samen: elk model dat leert, meet hoe de fout verandert als een knop beweegt, en stapt een stukje omlaag, vaak, met veel knoppen tegelijk. Wat in I2.2 een lijn was, is in een taalmodel hetzelfde recept met miljarden knoppen.
+AFSLUITING (0:49 tot 0:50). Dit is de laatste les van thema I. Vat in één zin samen: een neuraal netwerk leert door te meten hoe de fout verandert als een knop beweegt, en stapt een stukje omlaag, vaak, met veel knoppen tegelijk. Wat in I2.2 een lijn was, is in een taalmodel hetzelfde recept met miljarden knoppen.
 -->
