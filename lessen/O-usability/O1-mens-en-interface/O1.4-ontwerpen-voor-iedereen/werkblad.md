@@ -18,7 +18,7 @@ Vul de tabel in. Schrijf bij elk geval één groep en één aanpassing.
 
 ## Opdracht 2: haalt het de grens? (havo)
 
-**a.** Vul de tabel in: zet bij elke rij ja of nee.
+**a.** Omcirkel in elke rij ja of nee.
 
 | rij | tekst op achtergrond | verhouding | gewone tekst (4,5 : 1) | grote tekst (3 : 1) |
 | --- | --- | --- | --- | --- |
@@ -29,11 +29,11 @@ Vul de tabel in. Schrijf bij elk geval één groep en één aanpassing.
 | 5 | donkergroen #3F6A4B op crème #F5EFE0 | 5,42 : 1 | ja / nee | ja / nee |
 | 6 | zonnebloemgeel #F2B705 op wit | 1,82 : 1 | ja / nee | ja / nee |
 
-**b.** Welke rij ziet er goed leesbaar uit, maar haalt de grens voor gewone tekst net niet? Je ziet het niet, maar het getal laat het wel zien. Leg het uit in één zin.
+**b.** Welke rij haalt de grens voor gewone tekst net niet? Leg in één zin uit waarom je dat niet op het oog ziet.
 
 ...............................................................................................
 
-**c.** De tekst van rij 6 moet geel blijven. Wat doe je? Tip: geel #F2B705 op donkergroen #1E3A2B heeft 6,81 : 1.
+**c.** De letters van rij 6 moeten geel blijven. Wat verander je, zodat de tekst de grens haalt?
 
 ...............................................................................................
 
@@ -73,17 +73,15 @@ Het aanmeldscherm van een schoolapp heeft vijf problemen:
 4. De uitleg is een video zonder ondertitels.
 5. Een kaartje laat met een groene of rode cirkel zien of je bent aangemeld.
 
-Vul de tabel in voor minstens drie problemen (vwo: minstens vier). In de laatste kolom schrijf je wie de aanpassing ook helpt, bijvoorbeeld iemand die in de zon zit of haast heeft.
+Probleem 1 staat al als voorbeeld in de tabel. Vul de tabel in voor minstens twee andere problemen (vwo: drie andere). In de laatste kolom schrijf je wie de aanpassing ook helpt, bijvoorbeeld iemand die in de zon zit of haast heeft.
 
 | nr | groep | aanpassing | wie helpt het ook? |
 | --- | --- | --- | --- |
+| 1 | zien | tekst donkerder, tot minstens 4,5 : 1 | wie in de zon kijkt |
 | | | | |
 | | | | |
 | | | | |
 | | | | |
-| | | | |
-
-Voorbeeld: *probleem 1: zien; maak de tekst donkerder, tot minstens 4,5 : 1; helpt ook wie in de zon kijkt.*
 
 ## Opdracht 5: contrast in Python (vwo)
 
@@ -104,9 +102,11 @@ def helderheid(kleur):
 
 def contrast(a, b):
     # maak af: lichtste en donkerste helderheid, dan de verhouding
+    pass
 
 def haalt_aa(tekst, achtergrond, groot=False):
     # maak af: geef True als het contrast minstens 4,5 is (3 bij grote tekst)
+    pass
 ```
 
 **a.** Voorspel eerst wat `int("#767676"[1:3], 16)` en `lineair(255)` teruggeven. Voer daarna de bovenste functie uit en vergelijk met je voorspelling.
@@ -125,15 +125,17 @@ Lees dit fragment.
 
 ...............................................................................................
 
-**b.** Zoek op rijksoverheid.nl of digitoegankelijk.nl welke Europese regel sinds 28 juni 2025 onder andere voor webwinkels geldt. Schrijf de naam op en waar je het las.
+**b.** Zoek op rijksoverheid.nl of digitoegankelijk.nl welke Europese regel sinds 28 juni 2025 onder andere voor webwinkels geldt.
 
-...............................................................................................
+Naam van de regel: .............................................
+
+Gelezen op: .....................................................
 
 **c.** Waarom staat er in de regels een getal als 4,5 : 1, en niet gewoon "goed leesbaar"?
 
 ...............................................................................................
 
-**d.** Kies een stuk tekst op de website van je school of gemeente. Meet het contrast met een kleurkiezer of met de contrastmeter van je browser. Haalt het 4,5 : 1?
+**d.** Kies een stuk tekst op de website van je school of gemeente. Meet het contrast met een contrastmeter op internet (zoek op "contrast checker"). Haalt het 4,5 : 1?
 
 ...............................................................................................
 
@@ -157,9 +159,9 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Volg de stappen uit het kader van boven naar beneden. Rond pas aan het eind af.
 - **Opdracht 3, hint 2.** Bij c: vergelijk je twee uitkomsten en de twee getallen waarmee je begon.
 - **Opdracht 4, hint 1.** Vraag bij elk probleem: wie merkt hier niets van wat het scherm wil zeggen?
-- **Opdracht 4, hint 2.** Kijk naar de voorbeeldregel onder de tabel en doe het zo voor probleem 2.
+- **Opdracht 4, hint 2.** Kijk naar de voorbeeldrij in de tabel en doe het zo voor probleem 2.
 - **Opdracht 5, hint 1.** Kijk in opdracht 3 welke stap elke functie doet.
 - **Opdracht 5, hint 2.** Begin met `helderheid`: roep `lineair` drie keer aan en gebruik de drie gewichten.
 - **Opdracht 6, hint 1.** Onderstreep in het fragment welke organisaties genoemd worden.
 - **Opdracht 6, hint 2.** Bij c: stel dat twee mensen het oneens zijn over "goed leesbaar". Hoe beslis je dat?
-- **Opdracht 7, hint 1.** Neem de aanpassingen van vandaag en stel je een heel klein scherm of een stille klas voor.
+- **Opdracht 7, hint 1.** Ga de aanpassingen van vandaag langs. Stel je bij elke een heel andere gebruiker of plek voor.

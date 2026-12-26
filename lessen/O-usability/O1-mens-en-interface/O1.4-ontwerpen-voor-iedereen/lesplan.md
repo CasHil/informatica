@@ -97,7 +97,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 7 | Wat helpt iemand die rood en groen verwart? | B (tekst of vorm erbij) | 1 | Slide 3, klik 3: "Wat staat er nu bij de kleur?" |
 | 2 | 9 | Welke tekst haalt de grens niet? | A (4,48 : 1) | 2 | Zet 4,48 en 4,5 naast elkaar op het bord |
 | 3 | 12 | Waarom helpen ondertitels ook wie goed hoort? | C (stille of lawaaiige ruimte) | 3 | Loop de kolom "Nu even" van slide 10 samen na |
-| 4 | 14 | #999999 op wit is 2,85 : 1. Wat doe je? | D (donkerder, tot 4,5 : 1) | 2 | Kies samen een kleur op slide 8 (#595959: 7,0) |
+| 4 | 14 | Grijze tekst op wit haalt 2,85 : 1. Wat doe je? | D (donkerder, tot 4,5 : 1) | 2 | Kies samen een kleur op slide 8 (#595959: 7,0) |
 | 5 | 15 | Drie gevallen: groep en aanpassing | 1 horen, 2 bewegen, 3 zien | 1 en 3 | Los geval 3 samen op |
 
 Wat een fout antwoord betekent:
@@ -113,7 +113,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 12 minuten.** Begin pas als moment 4 en 5 goed gingen. Ging moment 5 slecht, doe geval 3 dan eerst klassikaal.
 
-De slide noemt de route: havo maakt opdracht 2 en 4, vwo opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 7. Huiswerk: havo opdracht 6 (ongeveer 8 minuten), vwo opdracht 5 (ongeveer 20 minuten, computer met Python nodig), allebei ook wat niet af is. Wie thuis geen computer heeft, doet opdracht 5 op school.
+De slide noemt de route: havo maakt opdracht 2 en 4, vwo opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 7. Huiswerk: havo opdracht 6 (ongeveer 8 minuten), vwo opdracht 5 (ongeveer 20 minuten, computer met Python nodig), allebei ook wat niet af is. Wie thuis geen computer heeft, doet opdracht 5 of 6b en 6d op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -132,7 +132,7 @@ Wie bij moment 4 of 5 fout had, doet opdracht 2 eerst met jou. Vraag tijdens het
 **Slide 17, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Waarom zijn rood en groen soms niet te onderscheiden? (doel 1)
-2. Is wit op #888888 goed genoeg? Het contrast is 3,54 : 1. (doel 2)
+2. Wit op grijs haalt 3,54 : 1. Genoeg voor gewone tekst? En voor grote? (doel 2)
 3. Noem een aanpassing voor horen, en wie die nog meer helpt. (doel 3)
 
 Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 2 goed, begin O2.1 dan met één contrastvraag op het bord.

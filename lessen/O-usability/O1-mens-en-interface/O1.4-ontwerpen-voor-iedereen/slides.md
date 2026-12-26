@@ -39,7 +39,7 @@ Vervolgvraag, nog zonder antwoord: "Wie ziet dat rode randje niet?" Ik laat de v
 clicks: 3
 ---
 
-# Hoeveel treinen zijn vertraagd?
+# Hoeveel treinen zijn te laat? Schrijf op.
 
 <KleurBord />
 
@@ -74,7 +74,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen waarom rood en groen verdwijnen
+- Uitleggen waarom iemand rood en groen verwart
 - Met een getal beoordelen of tekst leesbaar is
 - Een aanpassing noemen en wie die helpt
 
@@ -82,7 +82,7 @@ clicks: 3
 
 <!--
 DOELEN (0:09 tot 0:10). Waarom dit ertoe doet: wat voor jou vanzelf werkt, werkt niet voor iedereen, en bijna iedereen zit weleens in zo'n situatie.
-Per doel staan het werkwoord en het criterium op de slide. Elk doel komt terug: doel 1 bij controle 1, doel 2 bij controle 2 en 4, doel 3 bij controle 3 en 5 en in het exit-ticket.
+Elk doel komt terug: doel 1 bij controle 1, doel 2 bij controle 2 en 4, doel 3 bij controle 3 en 5 en in het exit-ticket.
 -->
 
 ---
@@ -122,7 +122,7 @@ Heeft minder dan 80% het goed, dan laat ik slide 3 klik 3 nog eens zien en vraag
 clicks: 5
 ---
 
-# Welke tekst kun je goed lezen?
+# Welke teksten lees je goed? Schrijf op.
 
 <ContrastRij :rijen="[
   { kleur: '#BBBBBB', achtergrond: '#FFFFFF' },
@@ -161,7 +161,7 @@ Heeft minder dan 80% het goed, dan laat ik slide 8 staan en zet ik de grens nog 
 clicks: 4
 ---
 
-# Wie heeft dit nodig? Meer mensen dan je denkt
+# Wanneer heb jij zelf hulp van een ontwerp nodig?
 
 <Onthul :kop="['Gaat over', 'Altijd', 'Een tijdje', 'Nu even']" :breed="[150, 210, 220, 270]" :rijen="[
   ['zien', 'blind', 'oogdruppels', 'zon op je scherm'],
@@ -187,7 +187,7 @@ clicks: 4
 <Onthul :kop="['Gaat over', 'Aanpassing']" :breed="[160, 720]" :rijen="[
   ['zien', 'Tekst bij elke afbeelding, contrast van 4,5 : 1'],
   ['horen', 'Ondertitels bij elke video'],
-  ['bewegen', 'Knoppen van minstens 24 px, alles ook met het toetsenbord'],
+  ['bewegen', 'Knoppen van minstens 24 pixels, alles ook met het toetsenbord'],
   ['denken', 'Korte zinnen, laten herkennen in plaats van onthouden'],
 ]" />
 
@@ -204,7 +204,7 @@ clicks: 1
 
 # Waarom helpen ondertitels ook wie goed hoort?
 
-<Keuze :opties="['Ze zijn gratis', 'Ze zien er mooi uit', 'In een stille of lawaaiige ruimte hoor je niets', 'Ze maken de video korter']" :goed="2" />
+<Keuze :opties="['Ze zijn gratis', 'Ze zien er mooi uit', 'Soms is het te druk of moet het stil zijn', 'Ze maken de video korter']" :goed="2" />
 
 <!--
 CONTROLE 3 (0:23 tot 0:24). Doel 3. Wisbordjes, tegelijk omhoog.
@@ -226,7 +226,7 @@ VOORDOEN, hardop denken (0:24 tot 0:28). Eén klik per denkstap. Het scherm: een
 Vóór klik 1: "Ik kijk eerst naar het hele scherm. Ik zie een veld met een rood randje."
 Klik 1: "Vraag 1: wat als de kleur wegvalt? Het rode randje is dan grijs, en er staat niets bij wat zegt dat het fout is. Probleem: kleur is de enige boodschapper."
 Klik 2: "Vraag 2: is de tekst donker genoeg? De woorden Naam en Reisdatum zijn lichtgrijs, ongeveer 2,3 tegen 1. Dat is onder de 4,5. Probleem."
-Klik 3: "Vraag 3: kan ik alles goed raken? De knop Koop is 12 pixels hoog. Onder de 24. Met een trillende hand of in de trein mis je hem. Probleem."
+Klik 3: "Vraag 3: kan ik alles goed raken? De knop Koop is 14 pixels hoog. Onder de 24. Met een trillende hand of in de trein mis je hem. Probleem."
 Klik 4: "Verbeterd: een tekst bij de fout met een driehoek, donkere labels met 7 tegen 1, een grote knop."
 Ik zeg bij elke klik de drie vragen mee met de klas. De goede vervolgvraag is steeds: "Wie heeft hier last van, en wanneer nog meer?"
 -->
@@ -235,7 +235,7 @@ Ik zeg bij elke klik de drie vragen mee met de klas. De goede vervolgvraag is st
 clicks: 1
 ---
 
-# Tekst #999999 op wit is 2,85 : 1. Wat doe je?
+# Grijze tekst op wit haalt 2,85 : 1. Wat doe je?
 
 <Keuze :opties="['Een groter lettertype', 'Een andere lichte achtergrond', 'Meer kleur gebruiken', 'De tekst donkerder maken, tot minstens 4,5 : 1']" :goed="3" />
 
@@ -250,10 +250,10 @@ Heeft minder dan 80% het goed, dan laat ik slide 8 zien en kiezen we samen één
 clicks: 2
 ---
 
-# Jij doet: groep en aanpassing
+# Welke groep, en welke aanpassing?
 
 1. Een video met spraak, zonder ondertitels
-2. Een knop van 14 px in de hoek
+2. Een knop van 14 pixels in de hoek
 3. Een grafiek met lijnen die alleen door kleur verschillen
 
 <v-click>
@@ -300,8 +300,10 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij cont
 # Wat neem je mee uit deze les?
 
 1. Waarom zijn rood en groen soms niet te onderscheiden?
-2. Is wit op #888888 goed genoeg? Het contrast is 3,54 : 1.
+2. Wit op grijs haalt 3,54 : 1. Genoeg voor gewone tekst? En voor grote?
 3. Noem een aanpassing voor horen en wie die ook helpt.
+
+Schrijf op een briefje met je naam.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
