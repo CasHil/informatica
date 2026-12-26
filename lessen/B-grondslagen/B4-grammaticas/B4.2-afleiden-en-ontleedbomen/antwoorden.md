@@ -38,7 +38,7 @@ SOM
 
 **c.** (T1) 3 \* 2: dat stuk hangt onder een eigen TERM.
 
-**d.** (T1) 3 \* 2 = 6, en 6 + 4 = 10. Veelgemaakte fout: 2 + 4 als eerste nemen; dat geeft 18. In de boom zitten 2 en 4 in verschillende takken en 3 \* 2 hangt dieper.
+**d.** (T1) 3 \* 2 = 6, en 6 + 4 = 10. Veelgemaakte fout: 2 + 4 als eerste nemen; dat geeft 18. In de boom zitten 2 en 4 in verschillende takken. 3 \* 2 hangt onder de TERM links van de plus en moet dus eerst klaar zijn.
 
 ## Opdracht 2
 
@@ -107,7 +107,7 @@ SOM
          └─ 5
 ```
 
-**b.** (I) 4 + 5 hangt het diepst. Dan is de uitkomst 3 \* 9 = 27.
+**b.** (I) 4 + 5 reken je als eerste uit: het hangt onder de SOM na het sterretje. Dan is de uitkomst 3 \* 9 = 27.
 
 **c.** (T1) 3 \* 4 = 12, en 12 + 5 = 17.
 
@@ -115,7 +115,7 @@ SOM
 
 ## Opdracht 7 (extra)
 
-**a.** (T2) Python geeft `Expression(body=BinOp(left=BinOp(left=Constant(value=3), op=Mult(), right=Constant(value=2)), op=Add(), right=Constant(value=4)))`, verdeeld over regels met inspringing. Het diepste stuk is 3 \* 2; dat klopt met de boom uit opdracht 1.
+**a.** (T2) Python geeft `Expression(body=BinOp(left=BinOp(left=Constant(value=3), op=Mult(), right=Constant(value=2)), op=Add(), right=Constant(value=4)))`, verdeeld over regels met inspringing. Je rekent eerst 3 \* 2; dat klopt met de boom uit opdracht 1.
 
 **b.** (T1) Veel leerlingen verwachten bij `4**5` een SyntaxError, omdat de Rekentaal geen `**` kent. `4**5` geeft 1024: dat is 4 tot de macht 5. `*4+5` geeft een SyntaxError. De tekst van de melding verschilt per Python-versie.
 

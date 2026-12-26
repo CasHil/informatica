@@ -58,12 +58,14 @@ Daarna, mondeling:
 - "Wat is een blad van een boom?" (B2.3) Een knoop zonder kinderen. Weet de klas het niet, haal dan wortel, kind en blad kort op.
 - Ging vraag 1 van het vorige exit-ticket slecht? Bouw dan eerst samen 4+5 met de Somtaal op het bord.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 tot 5 | De tekens zeggen niet wat bij elkaar hoort, een boom wel | Regels, afleiding |
-| 1 | 7 en 8 | Een afleiding schrijft elke stap op | De boom, een andere volgorde |
+| 1 | 7 en 8 | Een afleiding schrijft elke stap op | De boom |
 | 2 | 10 | Bij elke regel hangen er symbolen onder één knoop | Dubbelzinnigheid (vwo, opdracht 5) |
 | 3 | 12 en 13 | Zonder boom is het geen woord van de taal | Hoe een computer ontleedt |
 
@@ -71,9 +73,9 @@ Daarna, mondeling:
 
 1. Slide 3: iedereen schrijft de uitkomst van 2 + 3 * 4 op. Laat iemand met 20 uitleggen hoe die eraan komt. Klik: 14, want keer gaat voor plus.
 2. Slide 4: "De tekens zelf zeggen dat niet." Tweetallen, 3 minuten: teken zonder haakjes een plaatje waarin je ziet dat 3 en 4 eerst samenkomen. Kies er twee uit om te laten zien, liefst een boom.
-3. Slide 5: de ontleedboom van 2 + 3 * 4. "Lees de bladeren van links naar rechts: dat is het woord. Wat het diepst hangt, reken je eerst uit." De klas vergelijkt met de eigen tekeningen.
+3. Slide 5: de ontleedboom van 2 + 3 * 4. "Lees de bladeren van links naar rechts: dat is het woord. Wat onder een symbool hangt, reken je eerst uit." De klas vergelijkt met de eigen tekeningen.
 
-**Slide 10, 5 minuten.** Dezelfde afleiding als op slide 8, nu met de boom ernaast. De gele knoop is het symbool dat net is vervangen. Vraag bij elke klik: "Welke knoop gaat open? Wat hangt eronder?" Na klik 8: "Lees de bladeren. Welk stuk hangt het diepst? Wat reken je dus eerst uit?"
+**Slide 10, 5 minuten.** Dezelfde afleiding als op slide 8, nu met de boom ernaast. De gele knoop is het symbool dat net is vervangen. Vraag bij elke klik: "Welke knoop gaat open? Wat hangt eronder?" Na klik 8: "Lees de bladeren. Welk stuk moet klaar zijn voordat je de plus kunt uitrekenen?"
 
 **Slide 12, 2 minuten.** Het woord `2 + * 3`: "SOM wordt TERM + SOM, TERM wordt 2. Dan moet SOM `* 3` worden. Maar elke SOM begint met een cijfer. Geen boom, dus geen woord: Python zegt SyntaxError." Vraag dan: "Heeft `5*` een boom?" Goed: nee, na het sterretje moet een TERM komen en die begint met een cijfer.
 
@@ -107,7 +109,7 @@ Wat een fout antwoord betekent:
 - Moment 1, B: de leerling vervangt op de verkeerde plek. C: de leerling begint rechts. D: drie stappen in één.
 - Moment 1b, ja: de leerling denkt dat afleiding en ontleedboom hetzelfde zijn.
 - Moment 2b, ja: de leerling denkt dat de volgorde van de bladeren niet uitmaakt.
-- Moment 2, A: de leerling rekent van links naar rechts; terug naar slide 3. B: 4 en 5 zijn geen buren in de boom. C: de leerling noemt de wortel in plaats van het diepste stuk.
+- Moment 2, A: de leerling rekent van links naar rechts; terug naar slide 3. B: 4 en 5 zijn geen buren in de boom. C: de leerling noemt de wortel in plaats van wat eerst klaar moet zijn.
 - Moment 3, B: de leerling denkt dat één cijfer geen woord is. SOM → TERM → CIJFER → 5.
 - Moment 4, 2 + 4 (uitkomst 18): de leerling pakt twee getallen die in de boom geen buren zijn.
 
@@ -136,7 +138,7 @@ Op de slide staat:
 | 1 | 3*2+4 afleiden en de boom (begeleid) | in de les | in de les |
 | 2 | Een boom lezen | in de les, 2 min. | in de les, 2 min. |
 | 3 | Kun je een boom maken? | in de les, 3 min. | in de les, 2 min. |
-| 4 | Een eigen woord afleiden | in de les, 3 min. | overslaan |
+| 4 | Een eigen woord afleiden | in de les: a en de afleiding van b, 3 min.; de boom, c en d thuis | overslaan |
 | 5 | Twee bomen voor 8-3-2 | extra | in de les, 4 min.; 5c thuis |
 | 6 | Dezelfde woorden, een andere grammatica | extra | extra |
 | 7 | Python bouwt een boom (computer) | extra | extra |

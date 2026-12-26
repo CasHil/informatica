@@ -98,7 +98,7 @@ Ik zeg niets over ontleedbomen. Daarna naar slide 5.
 
 <!--
 ONTDEKKEN, de naam (0:09 tot 0:11). Dit is de boom die de Rekentaal bij 2+3*4 maakt. Ik wijs: 3 * 4 hangt onder één TERM, die eerst klaar is. De som komt daarna.
-"Dit heet een ontleedboom. Kijk onderaan, van links naar rechts: 2 + 3 * 4. Dat is het woord. Hoe dieper in de boom, hoe eerder het wordt uitgerekend."
+"Dit heet een ontleedboom. Kijk onderaan, van links naar rechts: 2 + 3 * 4. Dat is het woord. Je rekent van onder naar boven. 3 * 4 hangt onder de SOM na de plus, dus die moet eerst klaar zijn."
 Ik vergelijk de boom met de tekeningen van de leerlingen en vraag waar het verband zit.
 Hoe de boom ontstaat, zien ze zo meteen bij de afleiding.
 Verbinding: de boom is een tweede weergave van het woord dat ze net zelf tekenden.
@@ -220,8 +220,9 @@ Per klik zeg ik kort: "Welke knoop gaat open? Wat hangt eronder?" Klik 1: SOM kr
 Na klik 8: "Lees de bladeren van links naar rechts: 2 + 3 * 4. Dat is het woord."
 Voor elke klik voorspelt de klas welke knoop opengaat. Ze letten op wat er onder de gele knoop komt te hangen, en een leerling verklaart waarom de boom na klik 8 het woord geeft.
 Verbinding: dezelfde acht stappen als op slide 8, nu als boom (van afleiding naar boom).
-Dan de vraag: "Welk stuk hangt het diepst?" 3 * 4. "En wat rekent dus eerst?" Dat stuk. De structuur zit in de boom, niet in de tekens.
+Dan de vraag: "Welk stuk moet klaar zijn voordat je de plus kunt uitrekenen?" 3 * 4. "En wat rekent dus eerst?" Dat stuk. De structuur zit in de boom, niet in de tekens.
 Termen uit B2.3: wortel (bovenaan, startsymbool), knoop, kind, kant (tak), blad (een terminal). Nieuw ten opzichte van B2.3: een knoop heeft hier drie kinderen, en hun volgorde is de volgorde van het woord.
+Vóór klik 1: "Stel, je vervangt steeds het meest rechtse hoofdletterwoord. Krijg je dan een andere boom?" Na klik 8: nee, de stappen staan in een andere volgorde, de boom is dezelfde.
 -->
 
 ---
@@ -234,7 +235,7 @@ clicks: 1
 
 <!--
 CONTROLE 2 (0:25 tot 0:27), doel 2. Wisbordjes. Ik laat ze de boom even schetsen als ze het niet zien.
-Goed: D. 2 * 5 hangt onder één TERM, dat is het diepste stuk. Wie A kiest, rekent van links naar rechts: terug naar slide 3. Wie B kiest, koppelt 4 en 5: dat zijn geen buren in de boom, want de 2 staat ertussen. Wie C kiest, noemt de wortel, niet het diepste stuk.
+Goed: D. 2 * 5 hangt onder één TERM, die moet klaar zijn voordat je kunt optellen. Wie A kiest, rekent van links naar rechts: terug naar slide 3. Wie B kiest, koppelt 4 en 5: dat zijn geen buren in de boom, want de 2 staat ertussen. Wie C kiest, noemt de wortel, niet wat eerst klaar moet zijn.
 Minder dan 80% goed: teken de boom van 4 + 2 * 5 op het bord en wijs hardop aan wat eerst wordt uitgerekend.
 CONTROLE 2b, doel 2, mondeling op een wisbordje: "De bladeren van een boom zijn van links naar rechts 3, plus, 5. Is het woord 5+3, ja of nee?" Goed: nee. De volgorde van de bladeren is de volgorde van het woord.
 -->
@@ -243,7 +244,7 @@ CONTROLE 2b, doel 2, mondeling op een wisbordje: "De bladeren van een boom zijn 
 
 # Ontleden: van woord naar boom
 
-Lukt het niet om een boom te maken, dan is het geen woord van de Rekentaal.
+Loop je vast? Probeer een andere regel. Lukt het met geen enkele regel, dan is het geen woord.
 
 <div class="groot">
 
@@ -284,11 +285,12 @@ Expression(
 ```
 
 <!--
-UITLEG echte taal (0:29 tot 0:31). Geen nieuw begrip. Ik voer de code live uit. De boom van Python is wat soberder (Constant en Add in plaats van SOM, TERM en CIJFER), maar de vorm is dezelfde: het stuk met maal hangt dieper dan het stuk met plus.
+UITLEG echte taal (0:29 tot 0:31). Geen nieuw begrip. Ik voer de code live uit. De boom van Python is wat soberder (Constant en Add in plaats van SOM, TERM en CIJFER), voor dit woord is de vorm dezelfde: het stuk met maal hangt dieper dan het stuk met plus.
 Ik lees voor: "BinOp: twee getallen en een teken. Rechts hangt weer een BinOp: 3 maal 4. Links staat de 2."
 Typ ik 2+*3, dan krijg ik een SyntaxError: Python kan geen boom maken.
 De klas voorspelt eerst of de boom op die van slide 10 lijkt en let op welk stuk dieper hangt. Een leerling verklaart waarom 3 maal 4 rechts hangt.
 Ik leg niet uit wat ast is. Het gaat om de vorm. Voor wie het wil proberen: werkblad opdracht 7.
+Wie klaar is: "Teken de boom van 1+2+3 en vergelijk hem met die van Python. Wat is anders?" De Rekentaal hangt 2+3 onder de rechter SOM, Python doet eerst 1+2. De uitkomst is hetzelfde.
 -->
 
 ---

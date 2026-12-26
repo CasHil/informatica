@@ -14,6 +14,8 @@ CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 
 > **Zo werkt het.** In een afleiding vervang je in elke stap het meest linkse hoofdletterwoord. In een ontleedboom staan de terminals onderaan: de bladeren. Lees je de bladeren van links naar rechts, dan krijg je het woord.
 
+> **Rekenen met de boom.** Je rekent van onder naar boven: wat onder een symbool hangt, moet klaar zijn voordat je met dat symbool verder kunt. In 2+3\*4 hangt 3\*4 onder de SOM na de plus. Dus eerst 3\*4, dan pas de plus.
+
 ## Opdracht 1: leid 3\*2+4 af en teken de boom
 
 **a.** Leid het woord **3\*2+4** af. Vul de tabel in; de eerste drie stappen staan er al.
@@ -48,7 +50,7 @@ CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 
 ## Opdracht 2: lees de boom
 
-Dit is de boom van een woord. Wat ingesprongen staat, hangt onder het symbool erboven.
+Dit is de boom van een woord. Hij groeit naar rechts: wat aan een lijntje hangt, hoort onder het symbool waar dat lijntje begint.
 
 ```text
 SOM
@@ -68,13 +70,13 @@ SOM
 
 **a.** Welk woord staat in de bladeren? Lees ze van boven naar beneden. ..................
 
-**b.** Welk stuk hangt het diepst in de boom? ..................
+**b.** Welk stuk moet klaar zijn voordat je de plus kunt uitrekenen? ..................
 
 **c.** Wat is de uitkomst van het woord? ........
 
 ## Opdracht 3: kun je een boom maken?
 
-Probeer van elk woord een boom te maken met de regels van de Rekentaal. Lukt het niet, schrijf dan op waar het vastloopt. Lukt het wel, zet dan een streepje in de laatste kolom.
+Probeer van elk woord een boom te maken met de regels van de Rekentaal. Loop je vast, probeer dan eerst een andere regel. Lukt het met geen enkele regel, schrijf dan op waar het vastloopt. Lukt het wel, zet dan een streepje in de laatste kolom.
 
 | woord | boom: ja of nee? | waar loopt het vast? |
 | --- | --- | --- |
@@ -90,9 +92,9 @@ Probeer van elk woord een boom te maken met de regels van de Rekentaal. Lukt het
 
 **b.** Leid je woord af en teken de boom, op de achterkant.
 
-**c.** Ruil met je buur. Controleer zijn of haar afleiding: is in elke stap het meest linkse hoofdletterwoord vervangen?
+**c.** Ruil met je buur, of controleer thuis je eigen afleiding: is in elke stap het meest linkse hoofdletterwoord vervangen?
 
-**d.** Wat is de uitkomst van het woord van je buur? ........
+**d.** Wat is de uitkomst van het woord? ........
 
 ## Opdracht 5: twee bomen voor één woord (vwo)
 
@@ -124,7 +126,7 @@ CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 
 **a.** Teken de boom van **3\*4+5** met deze grammatica, op de achterkant.
 
-**b.** Welk stuk hangt het diepst, en wat is dan de uitkomst? ..................
+**b.** Welk stuk moet je als eerste uitrekenen, en wat is dan de uitkomst? ..................
 
 **c.** Wat is de uitkomst van 3\*4+5 met de Rekentaal? ........
 
@@ -143,7 +145,7 @@ import ast
 print(ast.dump(ast.parse("3*2+4", mode="eval"), indent=2))
 ```
 
-Welk stuk hangt het diepst? Klopt dat met je boom uit opdracht 1? ..................
+Welk stuk reken je als eerste uit? Klopt dat met je boom uit opdracht 1? ..................
 
 **b.** Wat verwacht je dat er gebeurt als je `4**5` en `*4+5` elk apart in de shell typt (het venster onderaan in Thonny)? Typ ze daarna en schrijf op wat er gebeurt.
 
