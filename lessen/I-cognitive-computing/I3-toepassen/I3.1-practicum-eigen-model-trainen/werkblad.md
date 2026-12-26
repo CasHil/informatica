@@ -1,16 +1,18 @@
-# Werkblad I3.1: Practicum, een eigen model trainen
+# Werkblad I3.1: Practicum: je eigen AI-model trainen
 
 Namen: ............................................  Klas: ..............
 
+**Dit leer je.** Je laat de computer twee letters herkennen aan je eigen tekeningen en controleert of dat lukt.
+
 Je traint een klein model dat op een raster van 5 bij 5 vakjes een **T** van een **L** onderscheidt. Je maakt zelf de voorbeelden, schrijft één stuk van het model en test het op de tekeningen van een ander tweetal.
 
-Je krijgt van de docent twee bestanden: `leer.py` (het model, met een gat) en `voorbeelden.txt` (zes startvoorbeelden). Zet ze samen in één map.
+Je krijgt van de docent twee bestanden: `leer.py` (het model, waarin een stuk ontbreekt) en `voorbeelden.txt` (zes startvoorbeelden). Zet ze samen in één map.
 
 ## De mijlpalen
 
-Laat elke mijlpaal aftekenen door de docent. Zonder paraaf (handtekening) ga je niet verder.
+Laat mijlpaal 1 en 2 aftekenen door een ander tweetal. Mijlpaal 3 tekent de docent af. Wacht niet op een paraaf (handtekening): werk door.
 
-| Mijlpaal | Wat de docent ziet | Paraaf |
+| Mijlpaal | Wat je laat zien | Paraaf |
 | --- | --- | --- |
 | 1 Data klaar | minstens 6 voorbeelden van elke letter, waarvan minstens 4 per letter van jou; `leer.py` leest het bestand zonder foutmelding | |
 | 2 Het model leert | je hebt `voorspel` zelf geschreven; de score op de trainingsdata is 100% (of je legt uit waarom niet) | |
@@ -41,7 +43,7 @@ Gebruik hoofdletters: elk voorbeeld van de T begint met de regel `T`, elk voorbe
 
 ## Deel 1: data klaar en een model dat leert
 
-**Stap 1 (2 minuten).** Open `leer.py` en `voorbeelden.txt` naast elkaar. Draai `leer.py`. Het model heeft nog een gat, dus de score is ongeveer 50%. Dat klopt.
+**Stap 1 (2 minuten).** Open `leer.py` en `voorbeelden.txt` naast elkaar. Draai `leer.py`. Er ontbreekt nog een stuk, dus de score is ongeveer 50%. Dat klopt.
 
 **Stap 2 (4 minuten).** Typ vier eigen tekeningen van de T en vier van de L onder de zes die er al staan. Kopieer een blok en verander een paar vakjes: zet de letter een rij lager, maak hem dikker of kleiner. Maak er ook één waarvan je twijfelt welke letter het is. Je hebt dan 7 voorbeelden per letter.
 
@@ -77,11 +79,11 @@ Vraag mijlpaal 1 en 2 aan.
 | Score op de testdata (tekeningen van het andere tweetal) | |
 | Welke tekeningen gaan fout? Teken er één na. | |
 
-**Stap 7 (3 minuten).** Kies één fout. Geen fout? Voeg aan `test.txt` lastige tekeningen toe, bijvoorbeeld een L met de stam in de middelste kolom, tot het model zich vergist. Kijk naar de gewichten die het programma bovenaan laat zien.
+**Stap 7 (3 minuten).** Kies één fout. Geen fout? Voeg aan `test.txt` lastige tekeningen toe, bijvoorbeeld een L waarvan de rechte streep in de middelste kolom staat, tot het model zich vergist. Kijk naar de gewichten die het programma bovenaan laat zien.
 
 1. Door welk vakje of welke vakjes ging het model de fout in? Schrijf rij en kolom op.
 2. Is dit vakje positief (trekt naar T) of negatief (trekt naar L)? Past dat bij de fout?
-3. Waarom had het model dit niet kunnen weten uit jullie trainingsdata?
+3. Leg uit waarom het model dit niet uit jullie trainingsdata kon leren.
 
 Vraag mijlpaal 3 aan.
 
@@ -96,9 +98,13 @@ Vraag mijlpaal 3 aan.
 | niets (begin) | | |
 | | | |
 
-Wat veranderde er, en wat niet? Schrijf het op in één zin.
+Schrijf in één zin op wat er veranderde en wat niet.
+
+.....................................................................................................
 
 ## Een verwarringstabel (vwo)
+
+Dit is huiswerk.
 
 Een score van 90% zegt niet welke fouten het model maakt. Schrijf in `leer.py` een functie `verwarring(gewichten, bias, voorbeelden, letters)` die deze tabel telt en print:
 
@@ -109,15 +115,29 @@ Een score van 90% zegt niet welke fouten het model maakt. Schrijf in `leer.py` e
 
 Tip: gebruik een dictionary met als sleutel `(echte_letter, gok)`. Hoe je `gok` berekent, zie je in `beoordeel`.
 
-Welke fout maakt het model vaker? Wat zegt dat over je tekeningen?
+Schrijf op welke fout het model vaker maakt, en wat dat over je tekeningen zegt.
+
+.....................................................................................................
 
 ## Twee andere letters (extra)
 
 Kies twee andere letters, bijvoorbeeld O en X, of E en F. Maak eigen voorbeelden, train en meet. Is het makkelijker of moeilijker dan T en L? Leg uit waarom.
 
+## Fop je model (extra)
+
+**a.** Teken een T waarvan het model denkt dat het een L is. Zet hem in `test.txt` en draai `leer.py`.
+
+**b.** Leg met de gewichten uit waarom het model zich vergist.
+
+.....................................................................................................
+
+**c.** Kun je met meer tekeningen zorgen dat het model elke T herkent, waar hij ook staat? Leg uit.
+
+.....................................................................................................
+
 ## Logboek
 
-Vul na elke stap één regel in. Dit logboek lever je in bij de eindopdracht.
+Vul na stap 2, 4, 6 en 8 één regel in. Dit logboek lever je in bij de eindopdracht.
 
 | tijd | wat deden we | wat ging goed of fout | wat doen we nu |
 | --- | --- | --- | --- |
@@ -128,12 +148,22 @@ Vul na elke stap één regel in. Dit logboek lever je in bij de eindopdracht.
 
 ## Reflectieformulier
 
-Vul dit alleen in, aan het eind van de les.
+Dit krijg je op een los blad. Ieder vult er zelf een in.
 
-1. Wat staat er in `voorbeelden.txt`, en waarom moeten er voorbeelden van beide letters in staan?
+## Hints
 
-2. Vergelijk je score op je eigen tekeningen met die op de tekeningen van het andere tweetal. Wat zegt dat over het model?
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-3. Kies een fout die het model maakte. Welk vakje of welke vakjes verklaren die?
-
-4. Noem één ding dat je de volgende keer anders doet.
+- **Stap 2, hint 1.** Kopieer een heel blok, met de regel met de letter erbij.
+- **Stap 2, hint 2.** Zet er een lege regel tussen. Tel daarna de regels en de tekens per regel.
+- **Stap 3, hint 1.** Wat moet bij `som` komen voor vakje 0? En voor vakje 1?
+- **Stap 3, hint 2.** De eerste regel is `for i in range(AANTAL):`.
+- **Stap 3, hint 3.** In de lus tel je iets bij `som` op: `gewichten[i]` keer iets van hetzelfde vakje.
+- **Stap 4, hint 1.** Onder `gewichten per vakje` staan vijf regels. Zoek het grootste en het kleinste getal.
+- **Stap 6, hint 1.** Kijk naar de regels die met `fout:` beginnen.
+- **Stap 7, hint 1.** Leg de foute tekening naast het raster met gewichten. Welke zwarte vakjes hebben een groot getal?
+- **Stap 7, hint 2.** Vraag je af of zo'n tekening in `voorbeelden.txt` stond.
+- **Stap 8, hint 1.** Verander maar één ding en noteer eerst de oude scores.
+- **Verwarringstabel, hint 1.** Begin met een lege dictionary en loop met `for pixels, letter in voorbeelden:`.
+- **Fop je model, hint 1.** Welke vakjes hebben een negatief gewicht?
+- **Fop je model, hint 2.** Maak de T kleiner en schuif hem naar linksonder.

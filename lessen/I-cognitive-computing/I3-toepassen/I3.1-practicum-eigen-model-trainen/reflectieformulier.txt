@@ -1,0 +1,22 @@
+Reflectieformulier I3.1: je eigen AI-model trainen
+
+Naam: ............................................  Klas: ..............
+
+Vul dit alleen in, aan het eind van de les.
+
+1. Wat staat er in voorbeelden.txt, en waarom moeten er voorbeelden van beide letters in staan?
+
+
+
+2. Vergelijk je score op je eigen tekeningen met die op de tekeningen van het andere tweetal. Wat zegt dat over het model?
+
+
+
+3. Kies een fout die het model maakte. Welk vakje of welke vakjes verklaren die?
+
+
+
+4. Noem één ding dat je de volgende keer anders doet.
+
+
+
