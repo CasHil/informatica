@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein E Architectuur, subdomein E2 Security.
 layout: cover
 ---
 
-# Wat kan er misgaan?
+# Digitale bedreigingen
 
-Bedreigingen
+Wat kan er allemaal misgaan?
 
 <!--
 Les E2.1. Vorige les: E1.9 (een app ontleden in lagen). Volgende les: E2.2 (versleuteling).
@@ -56,7 +56,7 @@ clicks: 1
 
 # Zes keer ging er iets mis
 
-Maak in tweetallen groepen. Geef elke groep een naam.
+Werkblad opdracht 0: maak met je buur groepen. Geef elke groep een naam.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). De zes gevallen staan op het werkblad (opdracht 0). Ik lees ze kort voor.
@@ -88,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Benoemen: de eigenschap, op je wisbordje
-- Aanwijzen: de laag, met reden erbij
-- Indelen: een nieuw geval in één zin
+- Zeggen welke eigenschap in gevaar is
+- De laag aanwijzen en zeggen waarom
+- Een nieuw geval in één zin indelen
 
 </Stagger>
 
@@ -104,7 +104,7 @@ Waarom dit ertoe doet: je kunt niets beveiligen als je niet weet wat er mis kan 
 clicks: 4
 ---
 
-# Vier dingen moeten kloppen
+# Vier eigenschappen moeten kloppen
 
 <Stagger :at="1">
 
@@ -126,7 +126,7 @@ Nog niet: hoe je ze beschermt. Dat komt in E2.2 en E2.3.
 clicks: 1
 ---
 
-# Wat is hier geraakt?
+# Welke eigenschap is geraakt?
 
 Een leerling kopieert stiekem het toetsbestand. De docent kan er nog bij.
 
@@ -154,6 +154,9 @@ Voor de eerste klik zeg ik: "Zet de zes kaartjes op de drie lagen." De klas krij
 Ik denk hardop bij het kaartje "usb-stick": "Waar zit de zwakke plek? In het ding zelf: je kunt hem pakken. Dus de fysieke laag. Welke eigenschap? Vertrouwelijkheid."
 Bij "open wifi": "Het signaal gaat door de lucht, maar dat is niet de zwakke plek. De zwakke plek is dat de pakketjes leesbaar zijn voor wie meeluistert. Pakketjes horen bij de logische laag (E1.9)."
 Bij "4 wordt 8": "De zwakke plek zit in het programma zelf dat het cijfer opslaat: de toepassingslaag."
+Bij "trui van 1 euro": "Weer het programma van de winkel: toepassingslaag, integriteit. Twee kaartjes in één vak mag."
+Bij "lekkage": "Water in de serverruimte raakt hardware: fysieke laag. Niemand komt erbij: beschikbaarheid."
+Bij "ticketsite": "Te veel mensen tegelijk; de pakketjes komen er niet doorheen. Logische laag, beschikbaarheid."
 Klik 1: de kaartjes staan op de lagen. Klik 2: vier lege vakjes. Ik vraag: "Bestaat dit ook? Bedenk een geval." Eén minuut, in tweetallen.
 Klik 3: onze voorbeelden. Ik zeg erbij dat elk vakje gevuld kan worden.
 -->
@@ -271,10 +274,10 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1 nog een keer met een ander 
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2 en 4
-- Vast? Eerst je buur, dan ik
+- Havo: opdracht 2, 3. Vwo: 2, 4
+- Twee minuten alleen. Vast? Buur, dan ik
 - Klaar? Begin aan opdracht 5
+- Thuis havo: 5. Vwo: 4c, 5
 
 <Timer :minuten="12" />
 

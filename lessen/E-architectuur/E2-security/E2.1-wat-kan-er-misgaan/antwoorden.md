@@ -80,6 +80,8 @@ Veelgemaakte fouten:
 
 **c.** (T1) Niet op de link klikken. Controleer de afzender, en open de site van de bezorger of je bank zelf.
 
+**d.** (I) Ja: iemand gebruikt iets zonder toestemming. Meerdere antwoorden zijn goed met een reden. Integriteit: er is een programma bijgezet, dus het systeem is veranderd. Beschikbaarheid: de computers zijn voor anderen trager of kosten meer stroom. Of: er ontbreekt een eigenschap, want de drie gaan vooral over gegevens en niet over wie een computer mag gebruiken.
+
 ## Exit-ticket
 
 1. (T1, doel 1) Vertrouwelijkheid. (Wie het niet mag, ziet de adressen. Er is niets veranderd en de beheerder kan er nog bij.)

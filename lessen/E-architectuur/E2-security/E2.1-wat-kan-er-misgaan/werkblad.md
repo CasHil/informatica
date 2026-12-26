@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je ontdekt wat er mis kan gaan met gegevens en waar de zwakke plek zit.
+
 ## Opdracht 0: welke gevallen horen bij elkaar?
 
 Zes keer ging er iets mis.
@@ -70,9 +72,15 @@ Vul bij elk geval de eigenschap en de laag in. Raakt een geval meer dan één ei
 
 **a.** Bedenk een geval waarin iets misgaat met je telefoon, je school of een spel. Schrijf het op in twee zinnen. Noem de eigenschap en de laag nog niet, en gebruik geen echte namen.
 
-**b.** Ruil met je buur. Schrijf bij het geval van je buur de eigenschap en de laag, en in één zin waarom.
+.................................................................................................
 
-**c.** Klopt wat je buur bij jouw geval schreef? Zo niet: wat is het verschil?
+.................................................................................................
+
+**b.** Ruil met je buur. Schrijf onder het geval van je buur de eigenschap, de laag en in één zin waarom.
+
+**c.** Klopt wat je buur bij jouw geval schreef? Zo niet, schrijf dan het verschil op.
+
+.................................................................................................
 
 ## Opdracht 4: licht een site door (vwo)
 
@@ -88,7 +96,11 @@ De leerlingenraad verkoopt kaartjes voor het schoolfeest op een eigen site. Bezo
 
 **b.** Welke van de drie vind jij het ergst voor het schoolfeest? Leg je keuze uit in twee zinnen.
 
-**c.** Een streng slot kan een andere eigenschap schaden. Geef een voorbeeld waarin meer beveiliging de beschikbaarheid kleiner maakt. Hoe zou jij de afweging maken?
+.................................................................................................
+
+**c.** Soms zorgt meer beveiliging dat je er minder goed bij kunt. Geef een voorbeeld. Hoe zou jij dan kiezen?
+
+.................................................................................................
 
 ## Opdracht 5: wat zou je eraan doen?
 
@@ -103,7 +115,7 @@ Schrijf bij elke bedreiging één idee op wat je ertegen kunt doen. Gebruik je e
 | Een virus versleutelt alle bestanden | |
 | Water of brand in de serverruimte | |
 
-## Opdracht 6: onloochenbaarheid en phishing (extra)
+## Opdracht 6: verder dan de vier namen (extra)
 
 **a.** Je koopt online een telefoon en zegt later: "Ik heb dit niet besteld." Welke eigenschap wil de winkel dan kunnen aantonen? En wat kan de winkel daarvoor bewaren?
 
@@ -119,6 +131,28 @@ Je krijgt een mail: "Je pakket kan niet bezorgd worden. Betaal 1,99 euro via dez
 
 .................................................................................................
 
+**d.** Een vreemde laat 's nachts de computers van school voor zichzelf rekenen. Hij leest en verandert geen bestanden, en 's ochtends werkt alles. Is er iets mis? Welke eigenschap past, of ontbreekt er een? Geef een reden.
+
+.................................................................................................
+
 ## Wat snap je nog niet?
 
 Schrijf één vraag op voor het begin van de volgende les.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 0, hint 1.** Vraag bij elk geval: wat is hier precies misgegaan?
+- **Opdracht 0, hint 2.** Zet geval 1 en 2 naast elkaar. Wat doet de vreemde in allebei?
+- **Opdracht 1, hint 1.** Kijk eerst naar de eigenschap: leest iemand mee, verandert er iets, of kan niemand erbij?
+- **Opdracht 1, hint 2.** Voor de laag: welk onderdeel wordt misbruikt of is kapot?
+- **Opdracht 2, hint 1.** Stel twee vragen: wat is er mis, en waar zit de zwakke plek?
+- **Opdracht 2, hint 2.** Kun je het onderdeel aanraken, dan is het de fysieke laag.
+- **Opdracht 2, hint 3.** Bij G: de laptop is weg. Wat kan de dief nu, en wat kan de eigenaar niet meer?
+- **Opdracht 3, hint 1.** Denk aan iets wat geheim is, iets wat moet kloppen of iets wat moet werken.
+- **Opdracht 4, hint 1.** Loop de stappen van een bezoeker na: inloggen, kiezen, betalen. Wat kan daar misgaan?
+- **Opdracht 4, hint 2.** Bij c: denk aan een extra code op je telefoon. Wie komt er dan niet in?
+- **Opdracht 5, hint 1.** Vraag bij elke rij: hoe zorg je dat het niet gebeurt, of dat de schade klein blijft?
+- **Opdracht 6, hint 1.** Bij a: zoek in de tabel met eigenschappen.
+- **Opdracht 6, hint 2.** Bij d: van wie zijn de computers, en wie mag bepalen wat ze doen?

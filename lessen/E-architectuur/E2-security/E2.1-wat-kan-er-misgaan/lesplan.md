@@ -14,7 +14,7 @@ Zes keer ging er iets mis, van een gelekt bestand tot een server zonder stroom. 
 | **Volgende les** | E2.2 Versleuteling: berichten geheimhouden |
 | **Voorkennis** | de drie lagen fysiek, logisch en toepassing, en dat elk digitaal artefact uit zulke lagen bestaat (E1.1); dat een bericht als pakketjes over meerdere computers reist (E1.6); client en server (E1.8) |
 
-De regel voor deze les, en ook voor E2.2 en E2.3: de laag van een bedreiging is **de laag waar de zwakke plek zit**, niet waar je de schade ziet. Bij open wifi gaat het signaal door de lucht, maar de zwakke plek is dat de pakketjes leesbaar zijn: logische laag. Een schadelijk programma rekent de les tot de logische laag; legt een leerling goed uit waarom het de toepassingslaag is, dan is dat ook goed.
+De regel voor deze les, en ook voor E2.2 (versleuteling) en E2.3 (wachtwoorden): de laag van een bedreiging is **de laag waar de zwakke plek zit**, niet waar je de schade ziet. Bij open wifi gaat het signaal door de lucht, maar de zwakke plek is dat de pakketjes leesbaar zijn: logische laag. Een schadelijk programma rekent de les tot de logische laag; legt een leerling goed uit waarom het de toepassingslaag is, dan is dat ook goed.
 
 ## Leerdoelen
 
@@ -85,14 +85,7 @@ Zeg tot klik 2 niets over de drie eigenschappen. Helpende vragen: "Wat is er bes
 1. "Waar zit de zwakke plek?"
 2. "Welke eigenschap raakt het?"
 
-| Kaartje | Wat je zegt |
-| --- | --- |
-| Usb-stick | "De zwakke plek is het ding zelf: je kunt hem oppakken. Fysieke laag. Een vinder ziet wat hij niet mag zien: vertrouwelijkheid." |
-| Open wifi | "Het signaal gaat door de lucht, maar de zwakke plek is dat het pakketje leesbaar is. Pakketjes: logische laag. Vertrouwelijkheid." |
-| 4 wordt 8 | "De zwakke plek zit in het programma: toepassingslaag. Er is iets veranderd: integriteit." |
-| Trui van 1 euro | "Weer het programma van de winkel: toepassingslaag, integriteit. Twee kaartjes in één vak mag." |
-| Lekkage | "Water in de serverruimte raakt hardware: fysieke laag. Niemand komt erbij: beschikbaarheid." |
-| Ticketsite | "Te veel mensen tegelijk; de pakketjes komen er niet doorheen. Logische laag, beschikbaarheid." |
+De zinnen per kaartje staan in de notities.
 
 Klik 2 laat vier lege vakjes zien. Vraag: "Bestaat dit ook? Bedenk een geval." Tweetallen krijgen een minuut. Klik 3 toont voorbeelden; schrijf goede voorbeelden van de klas erbij.
 
@@ -143,7 +136,7 @@ De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste
 | 3 | Bedenk zelf een geval | in de les | overslaan |
 | 4 | Licht een site door | extra | a en b in de les, c huiswerk |
 | 5 | Wat zou je eraan doen? | huiswerk | huiswerk |
-| 6 | Onloochenbaarheid en phishing | extra | extra |
+| 6 | Onloochenbaarheid, phishing en een lastig geval | extra | extra |
 
 Wie bij moment 4 of 5 fout had, maakt eerst met jou geval G tot en met I van opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4). Opdracht 5 kost thuis ongeveer 10 minuten; in E2.3 vergelijkt de klas die ideeën met de vakwoorden.
 
@@ -181,8 +174,8 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %, laag fout … %, eigenschap f
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Er is geen computer nodig.
+- De [dia's](slides.md), en het [werkblad](werkblad.md): één per leerling.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Er is geen computer nodig.
 - Slide 5 en 9 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - De gevallen gebruiken geen echte bedrijven, personen of gegevens.
 - BIV (beschikbaarheid, integriteit, vertrouwelijkheid) heet in het Engels de CIA-triade. Bron: ISO/IEC 27000:2018 (iso.org), https://www.iso.org/standard/73906.html; NCSC (ncsc.nl). Geraadpleegd 8 december 2026.
