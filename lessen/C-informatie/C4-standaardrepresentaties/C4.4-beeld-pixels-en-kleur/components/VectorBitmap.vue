@@ -78,9 +78,9 @@ const nl = new Intl.NumberFormat('nl-NL')
 
 const zeg = computed(() => {
   if (zoom.value === 1) {
-    return `Links beschrijft de computer de tekening met ${svgRegels.length} vormen. Rechts is hij een raster van ${N.value} × ${N.value} pixels met elk één kleur. Zo klein lijken ze bijna op elkaar. Zoom in met de schuifbalk of met Volgende.`
+    return `Links staan ${svgRegels.length} vormen, rechts ${N.value} × ${N.value} pixels. Wat blijft scherp als je inzoomt?`
   }
-  return `Je zoomt ×${zoom.value} in op de rand van de cirkel. Links rekent de computer de vormen opnieuw uit, dus de rand blijft scherp. Rechts zie je nog ${zichtbarePixels.value} × ${zichtbarePixels.value} pixels van het raster, elk een groot blok: bij inzoomen komt er geen informatie bij.`
+  return `Links rekent de computer de vormen opnieuw uit: scherp. Rechts worden de pixels grote blokken.`
 })
 </script>
 
@@ -127,7 +127,7 @@ lijn ({{ lijn.x1 }}, {{ lijn.y1 }}) naar ({{ lijn.x2 }}, {{ lijn.y2 }}) dikte {{
     </div>
 
     <p class="vb2-zeg">{{ zeg }}</p>
-    <p v-if="zoom === 16" class="vb2-kies">Vector past bij logo's, tekeningen en letters: vormen met een duidelijke rand die je op elke grootte wilt tekenen. Bitmap past bij foto's: die hebben geen vormen om te beschrijven, alleen miljoenen pixels met elk een eigen kleur.</p>
+    <p v-if="zoom === 16" class="vb2-kies">Vector: logo's, tekeningen en letters. Bitmap: foto's.</p>
   </div>
 </template>
 
@@ -148,8 +148,8 @@ lijn ({{ lijn.x1 }}, {{ lijn.y1 }}) naar ({{ lijn.x2 }}, {{ lijn.y2 }}) dikte {{
 .slidev-layout pre.vb2-code { font-size: 12px !important; line-height: 1.4 !important; padding: 0 !important; background: none; }
 .slidev-layout p.vb2-pix { font-size: 15px; margin: 0; }
 .slidev-layout p.vb2-getal { font-size: 16px; margin: 4px 0 0; color: var(--c-moss); font-variant-numeric: tabular-nums; }
-.slidev-layout p.vb2-zeg { font-size: 17px; margin: 8px 0 0; line-height: 1.3; min-height: 3.2em; }
-.slidev-layout p.vb2-kies { font-size: 16px; font-weight: 700; margin: 6px 0 0; color: var(--c-forest); line-height: 1.3; }
+.slidev-layout p.vb2-zeg { font-size: 22px; margin: 8px 0 0; line-height: 1.3; min-height: 3.2em; }
+.slidev-layout p.vb2-kies { font-size: 22px; font-weight: 700; margin: 6px 0 0; color: var(--c-forest); line-height: 1.3; }
 @container dia (max-width: 700px) {
   .vb2-zoom input { height: 34px; }
   .vb2-kol h4 span { font-size: 16px; }

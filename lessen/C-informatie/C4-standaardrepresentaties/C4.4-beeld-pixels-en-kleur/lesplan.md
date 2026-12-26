@@ -12,9 +12,9 @@ Op het werkblad staat één lange rij van 64 bits. Tweetallen kleuren de enen zw
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C4.3 Negatieve getallen en kommagetallen in de computer |
 | **Volgende les** | C4.5 Hoe een computer geluid opslaat |
-| **Voorkennis** | bit, byte en `2 ** n` codes in n bits (C4.1), een kleurcode `#RRGGBB` als drie bytes (C4.2) |
+| **Voorkennis** | bit, byte en `2 ** n` codes in n bits (C4.1, binaire getallen), een kleurcode `#RRGGBB` als drie bytes (C4.2, hexadecimaal) |
 
-Alle groottes in deze les zijn zonder compressie; hoe een jpg kleiner wordt, komt in C4.6. Spreek af: 1 kB is 1000 bytes, 1 MB is 1 000 000 bytes.
+Alle groottes in deze les zijn zonder compressie; hoe een jpg kleiner wordt, komt in C4.6 (compressie). Spreek af: 1 kB is 1000 bytes, 1 MB is 1 000 000 bytes.
 
 ## Leerdoelen
 
@@ -132,7 +132,9 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 8 minuten.** Begin pas als moment 6 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 3a, 4a en 5a.
 
-De slide zegt het al: havo maakt 3a tot en met 3c, 4a en 5a, vwo 3b tot en met 3e, 4a, 4b, 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is: havo opdracht 7, vwo opdracht 6. Wat niet af is, is huiswerk.
+De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, begint aan het huiswerk.
+
+Huiswerk, ongeveer 20 minuten (vwo 30), zonder computer: havo 4c, 5b tot en met 5d en 7; vwo 4c, 4d, 5c tot en met 5e, 6 en 7. Ook wat in de les niet af kwam, hoort erbij.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -141,8 +143,8 @@ De slide zegt het al: havo maakt 3a tot en met 3c, 4a en 5a, vwo 3b tot en met 3
 | 3 | Van plaatje naar bits en terug | a tot en met c in de les | b tot en met e in de les |
 | 4 | Tinten en RGB | a in de les, c huiswerk | a en b in de les, c en d huiswerk |
 | 5 | Hoe groot is een plaatje? | a in de les, b tot en met d huiswerk | a en b in de les, c tot en met e huiswerk |
-| 6 | Kleiner maken: kleurdiepte en palet | overslaan | klaar of huiswerk |
-| 7 | Vector of bitmap | klaar of huiswerk | klaar of huiswerk |
+| 6 | Kleiner maken: kleurdiepte en palet | overslaan | huiswerk |
+| 7 | Vector of bitmap, met 7c als denkvraag | huiswerk | huiswerk |
 
 Wie bij moment 5 of 6 fout zat, begint met jou aan 4a. Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 3 en 4) of "Hoe controleer je dat?" (opdracht 5). Wat je veel ziet: bits en bytes door elkaar, de bytes per pixel vergeten, en breedte en hoogte optellen.
 
@@ -164,7 +166,7 @@ Na de les: per vraag goed … %. Let bij vraag 4 op 300, 1 000 en 70. Heeft mind
 
 - **Havo:** een zwart-witplaatje lezen en tekenen, tinten uitrekenen met 2 tot de macht n, een kleur lezen uit drie getallen, de grootte van een plaatje uitrekenen.
 - **Vwo:** daarnaast de breedtes die bij een aantal bits passen (3d en 3e), hoeveel bits je minstens nodig hebt (4b), waarom 24 bits (4d), video (5e) en kleiner maken met kleurdiepte en palet (opdracht 6).
-- **Sneller klaar:** havo opdracht 7, vwo opdracht 6 en 7.
+- **Sneller klaar:** begin aan het huiswerk; 7c is de denkvraag.
 - **Meer steun nodig:** schrijf de drie getallen (breedte, hoogte, bytes per pixel) eerst onder elkaar en vermenigvuldig dan twee keer.
 
 ## Misconcepties
@@ -183,6 +185,6 @@ Na de les: per vraag goed … %. Let bij vraag 4 op 300, 1 000 en 70. Heeft mind
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Het werkblad heeft de roosters voor opdracht 1 en 3.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje met stift en een briefje voor het exit-ticket.
 - Slide 17 heeft een inzoomschuif. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - De animaties op slide 10 en 11 tonen echte rood, groen en blauw licht. De andere beelden gebruiken de kleuren van de huisstijl.

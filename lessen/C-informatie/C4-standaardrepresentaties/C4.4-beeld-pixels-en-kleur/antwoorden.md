@@ -114,6 +114,8 @@ Veelgemaakte fout: (255, 0, 255) als groen lezen. Het middelste getal is groen, 
 
 **b.** (I) Bitmap. Een foto heeft geen duidelijke vormen met een rand en één kleur, maar miljoenen kleine kleurverschillen. Die kun je niet als vormen beschrijven, dus je bewaart de kleur van elke pixel.
 
+**c.** (I) Ja. Neem een klein plaatje waarin elke pixel een andere kleur heeft, zoals 8 bij 8 pixels. De bitmap is 8 × 8 × 3 = 192 bytes. De vector moet 64 vakjes als vorm beschrijven, met plaats en kleur. Dat kost per vakje veel meer dan 3 bytes.
+
 ## Exit-ticket
 
 1. (R, doel 1) De breedte (of: de breedte en de hoogte). Veelgemaakte fouten: "de hoogte alleen" en "hoeveel bits er zijn".
