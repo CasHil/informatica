@@ -181,7 +181,7 @@ clicks: 1
 
 # Een kraam: wat meet je het eerst nauwkeuriger?
 
-Elk getal is een keer 10% hoger gezet.
+Elk getal is om de beurt 10% hoger gezet.
 
 <Keuze :opties="['prijs: winst +6%', 'klanten: winst +8%', 'huur: winst −12%', 'maakt niet uit']" :goed="2" />
 
