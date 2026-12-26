@@ -105,6 +105,8 @@ def naam_is_geldig(naam):
     return True
 ```
 
+`naam.lower()` maakt van alle letters kleine letters: `"Sam"` wordt `"sam"`.
+
 **a.** Vul de tabel met de hand in: wat geeft `naam_is_geldig(...)`?
 
 | Invoer | `True` of `False`? | Welke regel van de functie beslist? |

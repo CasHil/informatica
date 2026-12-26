@@ -135,6 +135,7 @@ def bestel_veilig(aantal):
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: een invoercontrole. Ik lees de code met de klas: eerst het type (D1.3: type()), dan het bereik (D2.3: de eis), pas daarna wordt er gerekend.
 Ik zeg: "De controle volgt uit de eis. De eis was 1 tot en met 10 broodjes, dus alles daarbuiten wijst de functie af. Dat zijn de ongeldige testgevallen van D2.3, maar nu in de code zelf."
+Typt iemand "drie", dan stopt het programma al bij int(input()), vóór onze controle. Hoe je dat voorkomt, is vwo-stof (D2.3).
 De functie geeft hier een tekst terug. Wat een echt programma doet met een afgewezen invoer (een melding, opnieuw vragen), laat ik nu weg.
 -->
 
@@ -354,7 +355,7 @@ Ik doe: korting(40, 25) is 30.0, werkt. Ik stel mijn drie vragen: invoer komt bi
 Wij doen: de controle erbij, en de klas zegt wat ik moet schrijven: if percentage < 0 or percentage > 100: return "ongeldig".
 Jij doet: op het wisbordje één andere invoer die ook breekt (de prijs negatief, of een tekst in plaats van een getal) en de controle ervoor (2 minuten).
 Dan klik ik: de bordjes gaan omhoog, ik loop langs en kies twee goede en één fout.
-Goed: een negatieve prijs (korting(-40, 25) geeft -30.0), tekst als prijs (TypeError), percentage 100 met prijs 0 is geen fout. Fout: "een groot getal" zonder te zeggen wat er breekt.
+Goed: een negatieve prijs (korting(-40, 25) geeft -30.0), tekst als prijs (TypeError). Fout: "een groot getal" zonder te zeggen wat er breekt.
 Heeft minder dan 80% het goed, dan doen we opdracht 1b samen voordat het zelfstandig werken begint.
 -->
 
