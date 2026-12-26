@@ -1,4 +1,4 @@
-# Antwoorden P.5: Bouwronde 1, de kern
+# Antwoorden P.5: Eindproject 5: de kern bouwen
 
 De code is uitgevoerd met Python 3.13. Het voorbeeld is de aanwezigheidslijst voor Noor, trainer van een jeugdteam; M1 is het percentage aanwezig per speler tonen.
 
@@ -138,6 +138,10 @@ Niet in deze les: een speler zonder trainingen (0 van 0) geeft `ZeroDivisionErro
 
 **c.** (I) Python laat het toe (in het voorbeeld werkt het nog, omdat `logica.py` de functies van `scherm.py` niet gebruikt bij het inladen), maar de logica hangt dan af van het scherm. Je kunt `logica.py` niet testen of hergebruiken zonder het scherm; als je later een ander scherm maakt (bijvoorbeeld een webpagina), moet je ook de logica veranderen. En bij `from scherm import ...` in beide bestanden krijg je een foutmelding over een circulaire import. Elk antwoord dat "testen" of "ander scherm" noemt, is goed.
 
+## Extra: groen, maar toch kapot?
+
+(I) Ja. De tests van opdracht 6 roepen alleen `percentage` aan. Haal je in `scherm.py` `+ "%"` weg, of print je `s["aanwezig"]` in plaats van het percentage, dan slagen ze nog. De gebruiker ziet `Mila 80` of `Mila 8`. Controleren: iemand leest het scherm naast het criterium, zoals in opdracht 7.
+
 ## Exit-ticket
 
 1. (T2) Doel 1. Eén eis (bijvoorbeeld M1), de onderdelen die hij raakt (scherm, logica, gegevens) en wat nog voorlopig is. Veelgemaakte fouten: "de logica" (een onderdeel) of "alle moet-eisen" (te breed).
@@ -159,4 +163,4 @@ Niet in deze les: een speler zonder trainingen (0 van 0) geeft `ZeroDivisionErro
 ## Materiaalcontrole
 
 - Het geraamte van de aanwezigheidslijst (vier bestanden), de uitvoer met voorlopige en met echte `percentage`, en de test zijn uitgevoerd met Python 3.13.
-- De delen-opdrachten (`clone`, `pull`, `push`) en de weigering met `rejected` zijn in een proefopstelling met twee computers en een gedeelde repository uitgevoerd; de melding hierboven komt daaruit. **Nakijken:** de knoppen en menu's van het gekozen programma.
+- De delen-opdrachten (`clone`, `pull`, `push`) en de weigering met `rejected` zijn in een proefopstelling met twee computers en een gedeelde repository uitgevoerd; de melding hierboven komt daaruit. De knoppen en menu's verschillen per programma en staan hier niet.

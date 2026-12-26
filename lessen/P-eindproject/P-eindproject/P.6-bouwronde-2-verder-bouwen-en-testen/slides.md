@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.6 Bouwronde 2: verder bouwen en testen"
+title: "P.6 Eindproject 6: verder bouwen en testen"
 info: Informatica havo/vwo, eindproject P.
 layout: cover
 ---
 
-# Bouwronde 2
+# Verder bouwen en testen
 
-Verder bouwen, testen en repareren
+De kern werkt. Weet je dat zeker?
 
 <!--
-Les P.6. Vorige les: bouwronde 1, de kern (P.5). Volgende les: tussentijdse demo en feedback (P.7).
+Les P.6. Vorige les: de kern bouwen (P.5). Volgende les: demo en feedback (P.7).
 Klaarleggen: werkblad P.6 (één per leerling, plus één groepsblad per groep), wisbordjes en stiften, briefjes voor het exit-ticket. Het takenbord van elke groep en de eisenlijst uit P.2 liggen op tafel.
 Het delen van versies staat sinds P.5 klaar. Groepen die de kern in P.5 niet af kregen, laten hem vandaag aftekenen.
 -->
@@ -86,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opschrijven: een test bij elk criterium
-- Herstellen: een rode test, dan alle tests
-- Noteren: een bug als kaart met eigenaar
+- Bij elk criterium een test schrijven
+- Een fout herstellen en alles testen
+- Een bug op een kaart zetten
 
 </Stagger>
 
@@ -229,16 +229,12 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 10 en vullen we samen 
 
 # Deel 1: criteria, tests en bugkaarten
 
-1. Stand-up gedaan? Bord klopt?
-2. Een test per criterium van de kern
-3. Alles uitvoeren: wat is rood?
-4. Rode test? Bugkaart maken of repareren
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+1. Opdracht 1: per criterium een test
+2. Opdracht 2: alles uitvoeren, wat is rood?
+3. Opdracht 3: bugkaart maken en herstellen
+4. Klaar? Lees bugkaarten van buurgroep
 
 Vast? Eerst je groep, dan ik.
-
-</div>
 
 <Timer :minuten="12" />
 
@@ -274,19 +270,15 @@ Wie door wil bouwen, begint met de volgende moet-eis door alle onderdelen, met z
 1. Opdracht 4 en 5, vwo 6 thuis
 2. Eerste twee minuten: geen hulp
 3. Vast? Eerst je groep, dan ik
-4. Klaar? Test voor de volgende eis
+4. Klaar? Doe de extra onderaan
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Afteken-punt klaar? Hand omhoog.
-
-</div>
+Klaar voor aftekenen? Hand omhoog. Thuis: test, bord, logboek en demokaart.
 
 <Timer :minuten="14" />
 
 <!--
 PRACTICUM, deel 2 (0:32 tot 0:46). Werkblad opdracht 4 en 5.
-Ik zeg de zes punten: wat (opdracht 4 en 5, vwo 6 thuis), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik loop langs de borden en teken het afteken-punt af) en klaar (de test van de volgende eis schrijven).
+Ik zeg de zes punten: wat (opdracht 4 en 5, vwo 6 thuis), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik loop langs de borden en teken het afteken-punt af) en klaar (de test van de volgende eis of de extra opdracht).
 Pak de volgende moet-eis. Schrijf eerst de test, dan de code. Rood? Naspelen tot opnieuw testen. Ik vraag "Waar komt het verwachte antwoord vandaan?" en "Hoe controleer je dat?".
 Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 1.
 Afteken-punt: elke gebouwde moet-eis heeft een test per criterium, de tests staan in de gedeelde versie, minstens twee moet-eisen werken en slagen voor al hun tests, en voor elke rode test staat een bugkaart. Ik voer `tests.py` uit op de gedeelde versie en stel één leerling een vraag: "Welke stap van D2.2 doe je nu?"
