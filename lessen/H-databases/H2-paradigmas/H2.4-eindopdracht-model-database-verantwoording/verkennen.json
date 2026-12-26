@@ -18,7 +18,7 @@
         "uitleg": "Een SQL-opdracht die rijen uit twee tabellen aan elkaar koppelt."
       }
     ],
-    "intro": "Een goede verantwoording van een keuze heeft vier delen: wat is nodig, wat is het voordeel, wat kost het en wat kies je daarom. Hier staat de uitleg van iemand die een database kiest voor een repaircafé, waar vrijwilligers kapotte spullen repareren. Klik op **Volgende**: bij elke klik krijgt één zin zijn naam.",
+    "intro": "Welke vier delen heeft een goede verantwoording? Hier staat de uitleg van iemand die een database kiest voor een repaircafé, waar vrijwilligers kapotte spullen repareren. Klik op **Volgende**: bij elke klik krijgt één zin zijn naam.",
     "onderschriften": [
       "De verantwoording van één keuze voor het repaircafé, in vier zinnen. Welke zin zegt wat het café nodig heeft, welke wat goed gaat en welke wat het kost?",
       "De eerste zin is de eis: wat het café nodig heeft. Het legt zes gegevens per reparatie vast en telt per vrijwilliger en per ruimte.",

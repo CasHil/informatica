@@ -1,24 +1,24 @@
-# Werkblad H2.3: Practicum, een database voor een echte situatie
+# Werkblad H2.3: Practicum: een database voor een echte situatie
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Dit leer je.** Je ontwerpt en bouwt een database die de vragen van zijn gebruikers kan beantwoorden.
+
 Je bouwt met je partner de database van een repaircafé, in drie mijlpalen. Eén van jullie typt, de ander leest mee. Wissel bij elke mijlpaal. Je docent deelt `bouw.py`, `rijen.sql` en `tabellen_sjabloon.sql` uit.
 
-| Mijlpaal | Wat | Af om | Afgetekend door |
+| Mijlpaal | Wat | Tijd | Afgetekend door |
 | --- | --- | --- | --- |
-| 1 | Het model op papier, met de vragentest | | docent |
-| 2 | De database draait: tabellen met regels, rijen geladen | | buurtweetal (het tweetal naast je) |
-| 3 | De regels bewezen met drie foute rijen, en vraag 1 beantwoord | | docent |
+| 1 | Het model op papier, getest met de vragen | 8 min | docent |
+| 2 | De database draait: tabellen met regels, rijen geladen | 11 min | buurtweetal (het tweetal naast je) |
+| 3 | De regels bewezen met drie foute rijen, en vraag 1 beantwoord | 7 min | buurtweetal |
 
 ## Opdracht 1: test het model van de kantine
-
-> **Zo werkt het.** Een pad is de rij tabellen waar je langs komt om een vraag te beantwoorden, met een verwijzing tussen elke twee. Stopt het pad ergens, dan mist je model iets. Dat testen heet de vragentest.
 
 De kantine heeft drie tabellen: `leerlingen(leerling_id, naam, klas)`, `bestellingen(bestelling_id, leerling_id, datum)` en `broodjes(broodje_id, broodje, prijs)`.
 
 **a.** Voorspel bij elke vraag of dit model hem kan beantwoorden. Schrijf J of N op voordat de docent klikt.
 
-| | vraag | mijn voorspelling | wat gebeurt er |
+| | vraag | mijn voorspelling | na de klik: J of N |
 | --- | --- | --- | --- |
 | 1 | Hoeveel bestellingen deed elke leerling? | | |
 | 2 | Hoe vaak is broodje kaas besteld? | | |
@@ -31,6 +31,8 @@ De kantine heeft drie tabellen: `leerlingen(leerling_id, naam, klas)`, `bestelli
 **c.** Hoeveel vragen gaan er mis door die ene ontbrekende kolom?
 
 .........................................................................................................
+
+> **Zo werkt het.** Een pad is de rij tabellen waar je langs komt om een vraag te beantwoorden, met een verwijzing tussen elke twee. Stopt het pad ergens, dan mist je model iets. Dat testen heet de vragentest.
 
 ## Opdracht 2: zet een pad om in een SELECT
 
@@ -93,7 +95,7 @@ De drie vragen van het café:
 
 **b.** Schrijf `tabellen.sql` met de namen van het namenblad. Havo: open `tabellen_sjabloon.sql`, vul de puntjes in en sla het op als `tabellen.sql`. Vwo: schrijf het zelf. Elke tabel krijgt een sleutel, `NOT NULL` waar het verhaal zegt dat iets er altijd is, en `REFERENCES` bij elke verwijzing. De wijk mag leeg blijven.
 
-**c.** Start `bouw.py` en typ deze vier regels:
+**c.** Open `bouw.py` in Thonny en klik op de groene startknop. Typ deze vier regels:
 
 ```
 nieuw
@@ -131,7 +133,7 @@ Uitkomst:
 
 .........................................................................................................
 
-Docent tekent af: ............
+Het buurtweetal tekent af: ............ (naam)
 
 **c.** Beantwoord vraag 2: hoeveel spullen repareerde elke vrijwilliger? Alleen `gerepareerd` telt. Schrijf de `SELECT` en de uitkomst op.
 
@@ -151,7 +153,7 @@ Docent tekent af: ............
 
 .........................................................................................................
 
-**b.** Typ daarna een reparatie met uitkomst `kapot`. Schrijf de melding op.
+**b.** Typ `nieuw`, `@tabellen.sql` en `@rijen.sql`. Voeg dan een reparatie toe met uitkomst `kapot`. Schrijf de melding op.
 
 .........................................................................................................
 
@@ -165,11 +167,34 @@ Docent tekent af: ............
 
 .........................................................................................................
 
+**e.** (extra) Bestaat er een foute rij die al je regels toch toelaten? Typ er een. Bedenk daarna een regel die hem tegenhoudt.
+
+.........................................................................................................
+
 ## Exit-ticket (alleen, op een apart briefje met je naam)
 
 1. Het model is `klanten(klant_id, naam)`, `bestellingen(bestelling_id, klant_id, datum)` en `producten(product_id, naam, prijs)`. De vraag is: welke klanten kochten een fietsbel? Wat ontbreekt?
 2. In welke volgorde vul je `klanten`, `bestellingen` en `producten`?
 3. Het pad is `reparaties`, `vrijwilligers`, `tafels`. Schrijf de twee `JOIN`-regels. `FROM reparaties` staat er al.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Leg je vinger op de eerste tabel van de vraag. Kun je over een verwijzing naar de volgende?
+- **Opdracht 1, hint 2.** Kijk welke kolommen `bestellingen` heeft. Welke wijst naar `leerlingen`, en welke naar `broodjes`?
+- **Opdracht 2, hint 1.** Welke tabel wijst naar de andere twee? Die komt achter `FROM`.
+- **Opdracht 2, hint 2.** Na `ON` staat links de kolom die wijst: `bestellingen.leerling_id`.
+- **Opdracht 3, hint 1.** Onderstreep in het verhaal de dingen waarvan het café iets bewaart.
+- **Opdracht 3, hint 2.** Bij elke lijn: hoeveel van het ene horen bij één van het andere? Kijk daarna andersom.
+- **Opdracht 3, hint 3.** Begin met de kaders tafel en vrijwilliger. Een vrijwilliger zit aan één tafel.
+- **Opdracht 4, hint 1.** Welke tabel verwijst nergens naar? Die kun je als eerste vullen.
+- **Opdracht 4, hint 2.** Krijg je een foutmelding? Lees hem voor. Vergelijk je namen met het namenblad.
+- **Opdracht 5, hint 1.** Wat is er vreemd aan de rij: iets leeg, iets dubbel of iets dat niet bestaat?
+- **Opdracht 5, hint 2.** Bij b: zoek in welke tabel de verwijzing naar de bezoeker staat. Die komt achter `FROM`.
+- **Opdracht 5, hint 3.** Bij c is de volgorde: `SELECT`, `FROM`, `JOIN ... ON`, `WHERE`, `GROUP BY`.
+- **Opdracht 6, hint 1.** Voorbeeld met een andere kolom: `maat TEXT NOT NULL CHECK (maat IN ('S', 'M', 'L'))`. Alleen die drie waarden mogen.
+- **Opdracht 6, hint 2.** Bij c: `helpers` lijkt op `reparaties`. Hij heeft ook twee verwijzingen.
 
 &nbsp;
 

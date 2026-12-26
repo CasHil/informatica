@@ -1,4 +1,4 @@
-# Lesplan H2.4: Eindopdracht: model, database en verantwoording
+# Lesplan H2.4: Eindopdracht: je eigen database ontwerpen en bouwen
 
 Twee leerlingen leggen uit waarom ze voor tabellen kozen. De klas vindt één uitleg veel beter, en zoekt uit waarom: hij noemt een eis, een voordeel, een nadeel en een keuze. Met die vier delen beginnen de leerlingen aan hun eindopdracht. Ze kiezen een eigen situatie, maken een model en een database en verantwoorden wat ze gekozen hebben.
 
@@ -11,19 +11,19 @@ Twee leerlingen leggen uit waarom ze voor tabellen kozen. De klas vindt één ui
 | **Duur** | 50 minuten in de les; de opdracht loopt thuis door (ongeveer 65 minuten havo, 90 vwo) tot de inleverdatum |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | H2.3 Practicum: een database voor een echte situatie |
-| **Volgende les** | H3.1 Linked data: gegevens die naar elkaar wijzen (een apart onderwerp) |
+| **Volgende les** | H3.1 Linked data: gegevens op het web die naar elkaar wijzen (een apart onderwerp) |
 | **Voorkennis** | het hele pad van H1: model, tabellen, normaliseren, `CREATE TABLE`, regels, de volgorde van vullen (H1.1 tot en met H1.6); de vragentest, de `SELECT` bouwen uit een pad, het repaircafé en `bouw.py` (H2.3); documenten en grafen en welk paradigma waarbij past (H2.1, H2.2); `COUNT`, `GROUP BY` en `JOIN` (C5.3, C5.4) |
 
 **De kern van de les.** Elke leerling maakt alleen een database voor een situatie naar keuze, met een verantwoording waarin de keuze voor tabellen wordt afgewogen tegen een ander paradigma. Alles komt uit H1, H2.1 tot en met H2.3 en C5; nieuw is alleen de afweging als schrijfvorm. In de les begint het werk, thuis maakt de leerling het af.
 
 | Mijlpaal | Wat | Waar | Wie tekent af |
 | --- | --- | --- | --- |
-| 1 | Het model, met de vragentest | in de les, 12 min | docent |
+| 1 | Het model, met de vragentest | in de les, 12 min | je buur |
 | 2 | De database draait | start in de les, thuis af | de leerling, met bewijs in het werkblad |
 | 3 | Vragen en foute rijen | thuis | de leerling, met bewijs |
 | 4 | De verantwoording | thuis | de leerling, met bewijs |
 
-**Vooraf beslissen.** Kies de inleverdatum (bijvoorbeeld zeven dagen na de les) en zet hem op het werkblad. Beslis ook of een AI-hulp mag en waarvoor; dezelfde keuze maakte je bij D1.25 (Practicum afronden). Je zegt beide bij slide 7.
+**Vooraf beslissen.** Kies de inleverdatum (bijvoorbeeld zeven dagen na de les) en zet hem op het werkblad. Beslis ook of een AI-hulp mag en waarvoor; De twee keuzes staan in de antwoorden van D1.25 (Practicum afronden), bij "Een keuze die ik vooraf maak". Voorstel voor deze opdracht: alleen als uitleg, met een regel in het logboek. Je zegt datum en keuze bij slide 7.
 
 **Nieuwe woorden.** **Afweging**: een tekst met vier delen. De **eis** komt uit de situatie, het **voordeel** en de **prijs** zeggen wat een paradigma voor die eis makkelijk en moeilijk maakt, en de **keuze** volgt daaruit.
 
@@ -31,7 +31,7 @@ Twee leerlingen leggen uit waarom ze voor tabellen kozen. De klas vindt één ui
 
 Aan het eind van deze les kan de leerling:
 
-1. een eigen situatie **uitwerken** tot een model en de eerste tabellen, met de vragentest op drie vragen (creëren). Je laat het zien door het model met drie paden te laten aftekenen (mijlpaal 1) en op het exit-ticket je tussentabel aan te wijzen;
+1. een eigen situatie **uitwerken** tot een model en de eerste tabellen, met de vragentest op drie vragen (creëren). Je laat het zien door je buur het model met drie paden te laten nalopen (mijlpaal 1) en op het exit-ticket je tussentabel aan te wijzen;
 2. de vier delen van een afweging **aanwijzen** (analyseren). Je laat het zien door bij controle 2 de prijs te kiezen en op het exit-ticket de eis voor je eigen situatie te schrijven;
 3. het niveau van een tekst **bepalen** met de beoordeling (beoordelen). Je laat het zien door bij controle 3 het niveau te kiezen en op het exit-ticket je zwakste onderdeel met een actie te noemen.
 
@@ -47,13 +47,13 @@ Waarom dit ertoe doet: een opdrachtgever wil niet alleen een database, maar ook 
 | 0:10 | Opdracht, planning en beoordeling | 7 tot en met 9 | Legt uit wat er wordt gevraagd en hoe het wordt beoordeeld | Leest mee op het werkblad |
 | 0:14 | Voordoen | 10 | Schrijft hardop een afweging voor een graaf | Zegt mee |
 | 0:18 | Controle 2, 3 en 4 | 11 tot en met 13 | Wij doen, de prijs, het niveau, de vragentest | Schrijft een letter op |
-| 0:22 | Mijlpaal 1 | 14 | Keurt situaties goed, tekent af | Kiest een situatie, tekent het model |
+| 0:22 | Mijlpaal 1 | 14 | Keurt situaties goed, helpt wie vastzit | Kiest een situatie, tekent het model |
 | 0:34 | Mijlpaal 2 | 15 | Loopt `tabellen.sql` na | Schrijft de eerste tabellen |
 | 0:46 | Afsluiting | 16 en 17 | Exit-ticket, inleverdatum | Vult het briefje in |
 
 Een eindopdrachtles wijkt af van de gewone lesopbouw: 22 minuten instructie met drie controles, 24 minuten werken en 4 minuten exit-ticket. Het langste stuk uitleg achter elkaar is slide 7 tot en met 10: 8 minuten, onderbroken doordat de klas bij slide 9 en 10 meedoet.
 
-> **Loopt de les uit?** Sla controle 4 (slide 13) over en doe bij het voordoen alleen de eis en de prijs. Je wint zo 2 minuten: het werken wordt dan twee keer 13 minuten. Sla mijlpaal 1, de beoordeling en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla controle 4 (slide 13) over en doe bij het voordoen alleen de eis en de prijs. Je wint zo 2 minuten, en het werken blijft twee keer 12 minuten. Sla mijlpaal 1, de beoordeling en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -78,28 +78,21 @@ Er komt geen nieuwe SQL bij, wel één nieuw idee: de afweging in vier delen.
 
 Vraagt iemand naar andere databasesoorten, zeg dan: "Die mag je noemen als je ze kunt beschrijven, maar ze tellen niet mee voor het minimum." Wie `ALTER TABLE`, views of triggers wil gebruiken, mag dat als hij elke regel kan uitleggen.
 
-**Slide 3, 2 minuten, werkblad opdracht 1a.** Lees beide uitleggen voor. Iedereen schrijft A of B op het wisbordje. Vraag twee leerlingen: "Wat doet B wat A niet doet?" Schrijf hun woorden op het bord, zonder een naam te geven.
+**Slide 3, 2 minuten.** Lees beide uitleggen voor. Iedereen schrijft A of B op het wisbordje. Vraag twee leerlingen: "Wat doet B wat A niet doet?" Schrijf hun woorden op het bord, zonder een naam te geven.
 
-**Slide 4, 3 minuten, werkblad opdracht 1b.** Vraag voor elke klik: "Welke zin zegt wat het café nodig heeft?" Een leerling wijst aan, dan klik je: eis, voordeel, prijs, keuze. Helpende vragen: "Staat dit in de situatie of in het paradigma?" en "Kan B ook kiezen voor documenten?" (ja, met een andere eis).
+**Slide 4, 3 minuten.** Vraag voor elke klik: "Welke zin zegt wat het café nodig heeft?" Een leerling wijst aan, dan klik je: eis, voordeel, prijs, keuze. Helpende vragen: "Staat dit in de situatie of in het paradigma?" en "Kan B ook kiezen voor documenten?" (ja, met een andere eis).
 
-**Slide 5, 1 minuut.** Noem nu pas het woord afweging. Zeg: "Dit vraagt de eindterm: een paradigma beschrijven én afwegen. Zonder prijs is het reclame."
+**Slide 5, 1 minuut.** Noem nu pas het woord afweging. Zeg: "Dit vraagt de eindterm: een paradigma beschrijven én afwegen. Zonder prijs is het geen afweging."
+
+**Slide 16, foto's.** Iedereen zet vóór het exit-ticket een foto van het model in de leeromgeving. Laat vóór het bouwen thuis weten of iemand verder kan.
 
 **Slide 7 tot en met 9, 4 minuten.** De opdracht, de vier mijlpalen en de beoordeling. Zeg de inleverdatum en of een AI-hulp mag. Lees de niveaus niet voor, maar noem één ding: de afweging telt even zwaar als de database.
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 4 minuten.** Een afweging voor een graaf in het repaircafé. Eén klik per gedachte:
+**Slide 10, 4 minuten.** Een afweging voor een graaf in het repaircafé. De zinnen per klik staan in de notities. Leg de link met H2.2 (welke database past): de eis komt uit vraag 1 en 2, de prijs uit vraag 2 en 3.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik begin niet bij het paradigma, maar bij wat het café wil. Stel dat het wil weten welke bezoekers elkaar kennen via dezelfde vrijwilliger. Dat is mijn eis." |
-| 2 | "Het voordeel van een graaf voor deze eis: bezoeker, vrijwilliger, bezoeker is twee lijnen volgen. In tabellen waren het twee `JOIN`s en een vergelijking." |
-| 3 | "Nu de prijs, het deel dat je moet durven schrijven. Tellen per vrijwilliger en per ruimte wordt lastiger, en de regels van vorige les ook. Ik schrijf 'meestal', want het hangt van het systeem af." |
-| 4 | "De keuze volgt uit de rest. Ik zeg erbij wanneer ik anders zou kiezen: als 'wie kent wie' de hoofdvraag wordt." |
-
-Leg de link met H2.2: de eis komt uit vraag 1 en 2, de prijs uit vraag 2 en 3. Sluit af met: "Wie met de keuze begint, schrijft naar het antwoord toe."
-
-**Slide 11, wij doen en controle 2 (2 minuten van de 4 voor controle 2 tot en met 4).** Slide 12 en 13 krijgen elk 1 minuut. Voordat de klas de prijs kiest, schrijft ze samen op het wisbordje de eis van een afweging voor tabellen in het repaircafé. Hulp is een vraag: "Staat dit in de situatie of in het paradigma?" Goed: een zin uit de situatie, zoals "Het café telt per vrijwilliger".
+**Slides 11 tot en met 13, 4 minuten.** Slide 11 krijgt 2 minuten, slide 12 en 13 elk 1. Voordat de klas de prijs kiest, schrijft ze samen op het wisbordje de eis van een afweging voor tabellen in het repaircafé. Hulp is een vraag: "Staat dit in de situatie of in het paradigma?" Goed: een zin uit de situatie, zoals "Het café telt per vrijwilliger".
 
 ## Begeleide inoefening en controle van begrip
 
@@ -121,7 +114,7 @@ Wat een fout antwoord betekent:
 - Moment 3, A: ziet niet dat er wel iets staat. C of D: rekent een eis of prijs mee die er niet is.
 - Moment 4, A, B of D: doet de vragentest niet.
 
-**Mijlpaal 1, slide 14, 12 minuten, werkblad stap 1 en 2.** Geen computers. Drie minuten om te kiezen (wie twijfelt, neemt de Padelclub), negen voor het model en de vragentest. Keur een eigen situatie nu goed of af. Teken af als:
+**Mijlpaal 1, slide 14, 12 minuten, werkblad stap 1 en 2.** Geen computers. Drie minuten om te kiezen (wie twijfelt, neemt de Padelclub), negen voor het model en de vragentest. Keur een eigen situatie nu goed of af. Kijk zelf naar die eigen situaties en naar wie bij controle 3 of 4 een fout had. De buur loopt de punten van mijlpaal 1 na en zet een paraaf:
 
 1. er drie entiteiten zijn, elk met een sleutel (vwo bedenkt de vierde later);
 2. elke lijn een 1 en een N op de goede plek heeft;
@@ -151,7 +144,7 @@ De eindopdracht is het zelfstandig werken: 24 minuten in de les, de rest thuis. 
 | 3 | Het model omzetten in tabellen | als er tijd over is | | |
 | 4 | `tabellen.sql` met rijen | de eerste twee tabellen | 20 minuten | 30 minuten, met `CHECK` en een vierde tabel |
 | 5 | Vragen en foute rijen | | 15 minuten | 20 minuten |
-| 6 | Verantwoording | | 25 minuten, één paradigma | 35 minuten, twee |
+| 6 | Verantwoording, met vooraf opdracht 1 en 2 | | 25 minuten, één paradigma | 35 minuten, twee |
 | 7 | Inleverlijst en logboek | | 5 minuten | 5 minuten |
 
 Veel leerlingen halen in de les één tabel, niet twee. Dat is goed: twee tabellen is het doel, geen eis.
@@ -196,8 +189,10 @@ Na de les: vraag 1 goed … %, een tabel met alleen eigen gegevens … %. Vraag 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de regels, de planning, de zeven stappen, de beoordeling en de bijlage met vier situaties.
+- Deel het werkblad uit bij slide 7, niet eerder: het noemt de vier delen al.
 - Slide 4 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Per leerling een computer met Python 3.11 of nieuwer en `bouw.py` van H2.3. Het databasebestand heet daarin `cafe.db`; dat maakt voor het werk niet uit.
 - De meldingen komen uit SQLite 3.55; oudere versies kunnen andere woorden gebruiken.
-- Wisbordjes, briefjes voor het exit-ticket en een pen om af te tekenen.
+- Wisbordjes, briefjes voor het exit-ticket en naamstokjes.
+- Een inleverplek in de leeromgeving voor de foto's van het model.
 - Zoek vooraf op of het PTA van de school iets zegt over de weging van deze opdracht.
