@@ -13,7 +13,7 @@ Hoe past een liedje van 40 MB in 4 MB?
 
 <!--
 Les C4.6. Vorige les: geluid (C4.5). Volgende les: tabellen en verbanden (C5.1).
-Klaarleggen: wisbordjes en stiften, werkblad C4.6 (één per leerling), exit-tickets, kladpapier voor de dicteeropdracht.
+Klaarleggen: wisbordjes en stiften, werkblad C4.6 (één per leerling), exit-tickets, ruitjespapier voor de dicteeropdracht.
 De les heeft drie ideeën na elkaar: stukken tellen, korte codes voor wat vaak komt, en afronden (verlies). Houd de tijd in de gaten.
 -->
 
@@ -41,11 +41,11 @@ Zeg: dit getal, 288, onthoudt iedereen. Zo meteen proberen we eronder te komen.
 
 <RunBeeld />
 
-Je buur kijkt niet en tekent. Zeg zo min mogelijk getallen.
+Je partner zit met de rug naar het bord en tekent het na. Zeg zo min mogelijk getallen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Het plaatje is gesorteerd op rij: rij 1 staat bovenaan. Ik zeg nog niets over run-length.
-Tweetallen, drie minuten. Wie tekent, zit met de rug naar het scherm. Eén dicteert, de ander tekent op kladpapier (24 bij 12 hokjes, de rijen alvast getekend). Wissel na anderhalve minuut niet: één ronde is genoeg.
+Tweetallen, drie minuten. Zeg: "Je partner zit met de rug naar het bord en tekent het na. Zeg zo min mogelijk getallen." De tekenaar gebruikt ruitjespapier en zet eerst een rand om 24 bij 12 hokjes. Wissel na anderhalve minuut niet: één ronde is genoeg.
 Wat ik verwacht: "rij 1 leeg" en "rij 2: 11 wit, 2 zwart, 11 wit". Sommigen noemen elke pixel (te duur). Loop rond en turf hoeveel getallen ze zeggen.
 Vragen die helpen: "Wat zeg je bij een lege rij?" "Hoe weet je partner dat het eerste getal wit is?"
 Spreek af: elke rij begint met wit. Begint de rij met zwart, dan is het eerste getal 0.
@@ -251,6 +251,7 @@ clicks: 2
 <!--
 CONTROLE 5 (0:27 tot 0:29). Doel 2, rekenen. Iedereen rekent zelf, anderhalve minuut: 14 maal 1, 6 maal 2, 3 maal 3, 1 maal 3. Wisbordje, tegelijk omhoog.
 Klik 1: 38 is goed (14 + 12 + 9 + 3). Klik 2: het bericht met de korte codes eronder.
+Klaar? Bedenk een bericht van 24 uur dat met deze codes juist meer dan 48 bits kost.
 Wie 24 kiest, geeft elk uur één bit. Wie 36 kiest, geeft storm één bit in plaats van drie. Wie 48 kiest, rekent nog met de vaste code.
 Zeg: van 48 naar 38 bits is ongeveer een vijfde kleiner. Dat komt alleen doordat zon vaak voorkomt. Hoe scheefer het bericht, hoe groter de winst. Het bericht blijft precies hetzelfde: je kunt het terugkrijgen.
 Minder dan 80% goed: samen de bits van wolk uitrekenen (6 keer 2 is 12) en de klas de rest zelf laten doen.
@@ -282,8 +283,8 @@ layout: stats
 # Een mp3 is elf keer kleiner dan een cd
 
 <div class="stats-row">
-  <Stat :value="1411" label="duizend bits per seconde op een cd" />
-  <Stat :value="128" label="duizend bits per seconde als mp3" />
+  <Stat :value="1411" label="duizend bits per seconde, cd" />
+  <Stat :value="128" label="duizend bits per seconde, mp3" />
 </div>
 
 <!--
@@ -325,7 +326,7 @@ Thuis havo: 2d, 2e, 4b tot en met 4e. Thuis vwo: 3d, 3e, 4, 5e, 7.
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3, 5 en 7 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (huiswerk staat op de dia) en klaar (opdracht 6, als de computer er staat). Wie opdracht 1 lastig vond, begint met 1d.
-Wie bij controle 3, 5 of 7 fout had, werkt eerst met mij aan opdracht 1d. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Controle 3 fout: werk eerst met mij aan 1d. Controle 5 fout: 3b. Controle 7 fout: 4a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Havo: opdracht 2a tot en met 2c (3 min), 3a tot en met 3c (4 min), 4a (3 min). Vwo: eerst één minuut aan het bord voor de vwo-leerlingen: de vier aantallen 5, 2, 1, 1 samenvoegen tot 2, 4, 9 en de codes aflezen (A 0, B 10, C 110, D 111). Daarna opdracht 3a tot en met 3c (3 min) en 5a tot en met 5d (6 min). De rest is huiswerk (havo 2d, 2e en 4b tot en met 4e, vwo 3d, 3e, 4, 5e en 7), opdracht 6 (Python) is extra. De computer opstarten kost te veel van deze tien minuten.
 -->

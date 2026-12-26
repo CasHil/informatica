@@ -72,7 +72,7 @@ Daarna twee vragen, mondeling:
 
 **Slides 3 tot 5, 7 minuten.** Zeg tot slide 5 niets over run-length.
 
-1. Slide 3, 3 minuten in tweetallen: de een dicteert het huis (24 bij 12), de ander tekent het na op kladpapier met hokjes. De tekenaar zit met de rug naar het scherm. Elk getal dat je zegt, kost een euro.
+1. Slide 3, 3 minuten in tweetallen: de een dicteert het huis (24 bij 12), de ander tekent het na. Zeg: "Je partner zit met de rug naar het bord en tekent het na. Zeg zo min mogelijk getallen." Elk getal dat je zegt, kost een euro.
 2. Loop rond en turf de getallen. Helpende vragen: "Wat zeg je bij een lege rij?" en "Hoe weet je partner dat het eerste getal wit is?"
 3. Slide 4: laat eerst voorspellen hoeveel getallen het hele plaatje nodig heeft. Klik dan: 39 getallen. Een getal tot en met 24 past in 5 bits, dus 39 keer 5 is 195 bits tegen 288.
 4. Slide 5: de naam. "Een run is een stuk gelijke pixels. Je bewaart de lengtes."
@@ -153,7 +153,7 @@ Doe voor vwo bij de start één minuut voor aan het bord hoe je een boom bouwt: 
 | 6 | Run-length in Python | extra | extra |
 | 7 | Kan alles kleiner? | extra | huiswerk |
 
-Wie bij moment 3, 5 of 7 fout zat, begint met jou aan 1d. Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
+Moment 3 fout: begin met jou aan 1d. Moment 5 fout: 3b. Moment 7 fout: 4a. Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -188,7 +188,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 9.
-- Wisbordjes en stiften, per tweetal kladpapier met een rooster van 24 bij 12 hokjes voor slide 3, per leerling een briefje voor het exit-ticket.
+- Wisbordjes en stiften, ruitjespapier voor slide 3 (de tekenaar zet eerst een rand om 24 bij 12 hokjes), per leerling een briefje voor het exit-ticket.
 - Slide 15 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Computers met Python voor opdracht 6 (mag thuis).
 - Het cd-getal: 44 100 samples per seconde × 16 bits × 2 kanalen = 1 411 200 bits per seconde (Red Book, uit C4.5). 128 kbit per seconde is een veelgebruikte bitrate voor mp3, geen vaste regel. Streamingdiensten gebruiken meestal AAC of Ogg Vorbis, bijvoorbeeld 96, 160 of 320 kbit/s bij Spotify en 256 kbit/s AAC bij Apple Music (bron: Spotify Support, Audiokwaliteit; Apple Support, Lossless-audio in Apple Music, https://support.spotify.com/nl/article/audio-quality/, geraadpleegd 2026-12-08).

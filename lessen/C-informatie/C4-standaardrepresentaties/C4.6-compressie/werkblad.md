@@ -61,7 +61,17 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 3: codes lezen en bits tellen
 
-Deze codes horen bij een weerbericht: zon is `0`, wolk is `10`, regen is `110`, storm is `111`.
+Dit is de codeboom van het weerbericht. Links is 0, rechts is 1.
+
+```
+      *
+   0 / \ 1
+   zon  *
+     0 / \ 1
+   wolk   *
+       0 / \ 1
+    regen   storm
+```
 
 **a.** Wat staat er in `1110100110`?
 
@@ -71,7 +81,7 @@ Deze codes horen bij een weerbericht: zon is `0`, wolk is `10`, regen is `110`, 
 
 **c.** Hoeveel bits kost hetzelfde bericht met een vaste code van 2 bits per uur? ..............
 
-**d.** (vwo) Een dag heeft 24 uur storm. Hoeveel bits kost dat met de codes van a? ..............
+**d.** (vwo) Een dag heeft 24 uur storm. Hoeveel bits kost dat met deze codes? ..............
 
 **e.** (vwo) Wat zegt dat over deze codes?
 
@@ -80,6 +90,8 @@ Deze codes horen bij een weerbericht: zon is `0`, wolk is `10`, regen is `110`, 
 ## Opdracht 4: met of zonder verlies?
 
 **a.** Mag dit bestand met verlies kleiner gemaakt worden, of alleen zonder verlies? Zet een kruisje en schrijf erbij waarom.
+
+Vraag bij elk bestand: merk je een klein verschil, en is dat erg?
 
 | Bestand | Met verlies mag | Alleen zonder verlies | Waarom |
 | --- | --- | --- | --- |
