@@ -1,4 +1,4 @@
-# Lesplan I3.3: Onder de motorkap, gradiënten volgen
+# Lesplan I3.3: Gradiënten: hoe een AI-model zichzelf verbetert
 
 Je staat op een berg in de mist en voelt alleen de grond onder je voeten. Hoe vind je het laagste punt? De klas roept waar je moet meten en ontdekt dat de helling zegt welke kant je op moet. Precies zo zoekt een model de kleinste fout. Je vwo-leerlingen rekenen een paar stappen met de hand uit en wijzen daarna in de Python-code aan waar hetzelfde gebeurt.
 
@@ -10,7 +10,7 @@ Je staat op een berg in de mist en voelt alleen de grond onder je voeten. Hoe vi
 | **Niveau** | alleen vwo (verdiepingsles; havo slaat deze les over), met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I2.7 Leren door belonen |
+| **Vorige les** | I2.7 Reinforcement learning: leren door belonen |
 | **Volgende les** | geen: dit is de laatste vwo-verdiepingsles van het thema Cognitive computing |
 | **Voorkennis** | het model met knoppen, de fout als som van kwadraten en de functie `fout(a, b)` (I2.2); het getal 7 tot de macht 9 knopstanden bij negen knoppen (I2.3, I2.4); de trainingslus met kleine stapjes (I2.4); de schatting die met een stap van een vijfde van de verrassing opschuift (I2.7); `for`, functies met `return` (D1.8, D1.11); het recept "gewicht min leersnelheid maal fout maal invoer" (I3.1, alleen in de laatste opdracht) |
 
@@ -73,7 +73,7 @@ Brugzin: "In I2.7 wisten we hoe ver we ernaast zaten: de verrassing. Vandaag kun
 | 4 | 12 en 13 | Te klein is traag, te groot springt over het dal | Geen regel voor de beste stapgrootte |
 | 5 | 14 tot 16 | Twee knoppen, twee hellingen: de gradiënt; bij miljoenen knoppen kost meten te veel | Het terugrekenen zelf; alleen de naam |
 
-**Slide 3, 8 minuten.** De fout hangt af van knop *a*; *b* staat vast op 2,7. De klas ziet de kromme niet. Het doel is een fout onder 2,5 in zo weinig mogelijk metingen.
+**Slide 3, 8 minuten.** De fout hangt af van knop *a*; *b* staat vast op 2,7. De klas ziet de grafiek van de fout niet. Het doel is een fout onder 2,5 in zo weinig mogelijk metingen.
 
 Begin bij *a* = 0 en toon de eerste meting: helling −286. Iedereen schrijft daarna de volgende *a* op het wisbordje en op het werkblad (opdracht 1a). Neem de meest gekozen *a*, meet en laat twee of drie leerlingen uitleggen waarom.
 
@@ -93,13 +93,7 @@ Laat een leerling uitleggen waarom de rechter wegspringt. Zeg: "Te klein is traa
 
 **Slide 8, 4 minuten.** Het recept met stapgrootte 0,002, vanaf *a* = 0, één klik per stap. Vraag eerst: "Helling min 286, stapgrootte 0,002. Hoe ver en welke kant?" Zeg bij elke stap dezelfde drie zinnen: wat is de helling hier, de stap is min de stapgrootte maal de helling, de nieuwe a is de oude a plus die stap.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "We staan op a is nul. De fout is 103,52. Ik meet de helling." |
-| 1 | "Helling min 286. Min 0,002 maal min 286 is plus 0,572. a wordt 0,57. De fout is 5,87: van 103 naar 6 in één stap." |
-| 2 | "De helling is nu min 53, veel vlakker. De stap is plus 0,106. a wordt 0,68." |
-| 3 | "Helling min 8. Een heel klein stapje: a wordt 0,70." |
-| 4 | "De helling is nul, dus de stap is nul. We staan op de bodem: de fout is 2,16." |
+De zinnen per klik staan in de notities.
 
 Benadruk dat de stap vanzelf kleiner wordt als de helling afneemt. Reken zoals op het werkblad: de helling op een geheel getal, a op twee decimalen.
 
@@ -122,7 +116,7 @@ Iedereen antwoordt op het wisbordje. Wacht drie seconden en kies de beurt met ee
 | 3 | 11 | Rij 3 van opdracht 2: nieuwe a? | A (0,70) | 2 | Rij 3 samen op het bord |
 | 4 | 13 | Stapgrootte 0,006: wat zie je? | B (de bol springt heen en weer en de fout groeit) | 2 | Slide 12 nog eens, let op het rechter paneel |
 | 5 | 14 | Een model heeft drie knoppen. Hoeveel getallen zitten er in de gradiënt? | 3 | 3 | Slide 14, klik 1: elke knop heeft zijn eigen helling |
-| 6 | 15 | Wat berekent `helling_b = (fout(a, b + h) - f) / h`? | C (hoe de fout verandert als b een beetje groter wordt) | 3 | Lees de regel in drie stukken |
+| 6 | 15 | Wat berekent deze regel? `helling_b = (fout(a, b + h) - f) / h` | C (hoe de fout verandert als b een beetje groter wordt) | 3 | Lees de regel in drie stukken |
 | 7 | 16 | Een miljoen knoppen: hoe vaak `fout()` per stap? | D (1 000 001) | 3 | De code nog eens: één keer f, en één keer extra per knop |
 
 - Moment 1, A: rekent goed, maar gaat met de helling mee. C: verkeerd teken. D: vergeet te delen door 0,01.
@@ -137,12 +131,12 @@ Iedereen antwoordt op het wisbordje. Wacht drie seconden en kies de beurt met ee
 
 **Slide 17, 8 minuten.** Begin pas als moment 3 en 6 goed gingen; doe anders eerst opdracht 2 nog eens klassikaal. Zeg de zes punten:
 
-1. Wat: basis opdracht 3 en 4, verdieping opdracht 4 en 5a, 5b.
+1. Wat: rij 3 (controle 3) fout: basis, opdracht 3 en 4. Rij 3 goed: verdieping, opdracht 4 en 5a, 5b.
 2. Hoe: alleen; de eerste twee minuten zonder hulp.
 3. Hoe lang: acht minuten, met de timer.
 4. Hulp: eerst je buur, dan jij.
 5. Het werk: jij kijkt mee. Wat niet af komt en opdracht 6 zijn huiswerk.
-6. Klaar: begin aan opdracht 6.
+6. Klaar: doe opdracht 7.
 
 | Opdracht | Soort | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- | --- |
@@ -152,6 +146,7 @@ Iedereen antwoordt op het wisbordje. Wacht drie seconden en kies de beurt met ee
 | 5c, 5d | verdieping | Hetzelfde voor b, en de koppeling met I3.1 | niet | huiswerk, 5 minuten |
 | 6a tot en met 6c | synthese | Het programma uitvoeren en aanpassen | huiswerk, 20 minuten | huiswerk, 20 minuten |
 | 6d tot en met 6f | verdieping | Aanroepen tellen bij meer knoppen | niet | huiswerk, 15 minuten |
+| 7 (extra) | synthese | Een kromme met twee dalen | wie klaar is | wie klaar is |
 
 Opdracht 1 tot en met 5 kunnen op papier; opdracht 6 heeft een computer met Python nodig. Begin bij wie twijfelde bij moment 3 of 6: werk de eerste minuten samen aan opdracht 3. Vraag bij opdracht 3 en 4: "Hoe controleer je dat je stap de goede kant op gaat?"
 
@@ -165,7 +160,7 @@ Opdracht 1 tot en met 5 kunnen op papier; opdracht 6 heeft een computer met Pyth
 
 Sorteer de briefjes op vraag 1: wie 5,30 schrijft, deelt niet door 0,01; wie "omhoog" schrijft, volgt de helling. Er is geen volgende les in dit thema. Is minder dan 80% goed bij vraag 1 of 2, bespreek die fout dan bij het teruggeven van het werkblad.
 
-**Slide 19, 1 minuut.** Sluit het thema af: elk model dat leert, meet hoe de fout verandert als een knop beweegt en stapt een stukje omlaag. Wat in I2.2 een lijn was, is in een taalmodel hetzelfde recept met miljarden knoppen.
+**Slide 19, 1 minuut.** Sluit het thema af: een neuraal netwerk leert door te meten hoe de fout verandert als een knop beweegt en stapt een stukje omlaag. Wat in I2.2 een lijn was, is in een taalmodel hetzelfde recept met miljarden knoppen.
 
 ## Differentiatie havo/vwo
 
@@ -186,9 +181,10 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3, gevouwen op opdracht 1. Na slide 4 mag de rest open: het recept verklapt de ontdekking.
 - Wisbordjes en stiften, rekenmachines (opdracht 2 tot en met 5), briefjes voor het exit-ticket.
-- Een computer met Python voor opdracht 6 (thuis mag ook). Er zijn geen extra bibliotheken nodig.
+- Een computer met Python voor opdracht 6 (thuis mag ook; wie thuis geen computer heeft, werkt op school). Er zijn geen extra bibliotheken nodig.
+- Bestand bij opdracht 6: [`daal.py`](materiaal/daal.py).
 - Slide 3 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De kromme blijft verborgen tot "Toon het landschap".
 - De getallen op slide 6, 8 en 12 zijn met Python berekend, afgerond zoals de klas rekent. De getallen van opdracht 6 komen uit het programma op het werkblad.
 - De uren en cijfers zijn dezelfde als in I2.2.

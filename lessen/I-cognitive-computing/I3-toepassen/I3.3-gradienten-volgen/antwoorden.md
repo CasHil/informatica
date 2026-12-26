@@ -1,4 +1,4 @@
-# Antwoorden I3.3: Gradiënten volgen
+# Antwoorden I3.3: Gradiënten: hoe een AI-model zichzelf verbetert
 
 Alle getallen zijn met Python berekend en met de hand nagerekend. De foutfunctie is die van I2.2: de som van de kwadraten van (a maal uren plus b min cijfer), met uren 1 tot en met 8 en cijfers 3,5; 4,5; 4,0; 6,0; 6,5; 6,0; 8,0; 8,5. Bij opdracht 1 tot en met 3 staat *b* vast op 2,7.
 
@@ -78,6 +78,12 @@ Rij 2: 7,06 min 6,45 is 0,61, gedeeld door 0,01 is 61. Stap is −0,002 · 61 = 
 **e.** (I) Alles proberen: 7 tot de macht 9 is 40 353 607 lijnen. Deze methode: 10 aanroepen per ronde (1 plus 9 knoppen), dus 10 000 bij 1000 rondes.
 
 **f.** (I) 1 000 001 aanroepen per ronde, en dat duizenden rondes lang: te veel rekenwerk. Echte netwerken rekenen alle hellingen tegelijk uit, achteruit door het netwerk: terugrekenen (backpropagation). Dat gebruikt de kettingregel uit de wiskunde.
+
+## Opdracht 7: het verkeerde dal (extra)
+
+- **a.** (T2) Een kromme met twee dalen van verschillende diepte.
+- **b.** (I) Het kruisje staat op de helling die naar het ondiepe dal loopt. Op de bodem daarvan is de helling 0, dus de stap is 0. De helling zegt alleen iets over de plek waar je staat, niet over een ander dal.
+- **c.** (I) Op veel plekken beginnen en het laagste eindpunt kiezen. Zeker is dat niet: tussen twee beginpunten kan nog een smal, dieper dal zitten. De fout van onze rechte lijn heeft maar één dal, dus daar speelt dit niet.
 
 ## Exit-ticket
 
