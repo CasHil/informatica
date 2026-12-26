@@ -12,7 +12,7 @@ layout: cover
 Wat als iemand onzin in je database typt?
 
 <!--
-Les H1.6. Vorige les: H1.5 (een database bouwen met SQL). Volgende les: H2.1 (niet alles is een tabel). Dit is de laatste les van subdomein H1.
+Les H1.6. Vorige les: H1.5 (een database bouwen met SQL). Volgende les: H2.1 (databases zonder tabellen, documenten en grafen). Dit is de laatste les van subdomein H1.
 Ik leg klaar: computers met Python (bijvoorbeeld Thonny) en per leerling de map met bouw.py (de versie van deze les, die verwijzingen aanzet), rijen.sql en bieb_zonder_regels.sql. Verder het werkblad H1.6, wisbordjes en exit-tickets.
 Ik test bouw.py op één computer: `python3 bouw.py`. Ik gebruik niet de bouw.py van H1.5, want die controleert geen verwijzingen.
 Heeft een leerling de H1.5-database niet meer, dan typt die `@bieb_zonder_regels.sql`.
@@ -328,7 +328,7 @@ layout: end
 
 # Is een tabel altijd het beste?
 
-Volgende les: niet alles is een tabel
+Volgende les: databases zonder tabellen
 
 <!--
 AFSLUITING (0:49 tot 0:50). Met H1.6 is het relationele model af: model, tabellen, normaliseren, bouwen, bewaken. In H2.1 komen documenten en grafen: een andere manier om gegevens te bewaren.
