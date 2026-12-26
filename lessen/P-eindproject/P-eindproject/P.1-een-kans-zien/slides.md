@@ -7,7 +7,7 @@ info: Informatica havo/vwo, eindproject kern, les 1.
 layout: cover
 ---
 
-# Een kans zien
+# Een probleem en een gebruiker kiezen
 
 Voor wie maak je wat?
 
@@ -23,8 +23,6 @@ clicks: 1
 
 # Noor zegt: "De app is stom." Wat weet je nog niet?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Wat ze deed, verwachtte en zag gebeuren', 'Haar leeftijd', 'Een cijfer van 1 tot 10', 'Een betere app']" :goed="0" />
 
 <!--
@@ -39,10 +37,10 @@ Brug: "Een klacht in drie delen is eigenlijk een klein verhaal. Vandaag halen we
 
 # Twaalf lessen naar een echt product
 
-- P.1 tot P.3: onderzoeken en ontwerpen
-- P.4 tot P.9: plannen, bouwen, bijsturen
-- P.10 tot P.12: testen, presenteren, terugkijken
-- Elke les levert één mijlpaal op
+- Les 1 tot en met 3: onderzoeken, ontwerpen
+- Les 4 tot en met 9: plannen, bouwen
+- Les 10 tot en met 12: testen, presenteren
+- Elke les levert één tussenresultaat op
 
 <!--
 OVERZICHT (binnen 0:00 tot 0:03, ongeveer een halve minuut). Dit is de voorstructurering: wat het project oplevert en hoe de lessen samenhangen.
@@ -116,9 +114,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Interviewen: vraag naar verhalen, vind een feit
-- Beschrijven: noem mensen, woorden en gegevens
-- Schrijven: probleemstelling in één zin, drie toetsen
+- Vragen naar wat er echt gebeurde
+- De wereld van je gebruiker beschrijven
+- Het probleem in één zin opschrijven
 
 </Stagger>
 
@@ -153,11 +151,11 @@ Een chat met een herinnering.
 </div>
 </div>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Begin bij het probleem. Een oplossing bedenk je later.
 
-</div>
+</v-click>
 
 <!--
 UITLEG stap 1 (0:14 tot 0:16). Eén nieuw idee: een probleem zit in het leven van de gebruiker, een oplossing in jouw hoofd.
@@ -265,11 +263,11 @@ Haal het verhaal op. Schrijf het feit op dat het probleem laat zien.
 </div>
 </div>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Pen neer. Schrijf het ene feit op je wisbordje.
 
-</div>
+</v-click>
 
 <Timer :minuten="3" />
 
@@ -290,7 +288,7 @@ clicks: 3
 
 - Wie doet mee, en wie niet?
 - Welke woorden gebruiken ze?
-- Welke gegevens horen erbij?
+- Welke gegevens en regels horen erbij?
 
 </Stagger>
 
@@ -308,23 +306,19 @@ clicks: 2
 
 # Eén zin zegt voor wie, wanneer en wat misgaat
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
 **Wie** heeft in **welke situatie** last van **wat**, waardoor **gevolg**.
 
-</div>
-
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 26px">
+<v-click>
 
 Noor, trainer van een jeugdteam, weet bij regen te laat wie er komt, waardoor kinderen voor niets naar het veld gaan.
 
-</div>
+</v-click>
 
-<div v-click style="margin-top: 22px; font-size: 22px; color: var(--c-forest); font-weight: 700">
+<v-click>
 
-Er staat geen app in. Het is een probleem, geen oplossing.
+**Er staat geen app in. Het is een probleem, geen oplossing.**
 
-</div>
+</v-click>
 
 <!--
 UITLEG stap 3b (0:32 tot 0:34). Eén nieuw idee: de probleemstelling is één zin met vier delen.
@@ -376,19 +370,15 @@ Minder dan 80% goed: samen zin A herschrijven met de vier delen.
 - Blad 1 en 2, in de groep
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je groep, dan ik
-- Klaar? Breid je interviewplan uit
+- Klaar? Doe de extra opdracht
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Ik keur je gebruiker goed.
-
-</div>
+Ik keur je gebruiker goed. Thuis: interview en contextkaart. Vwo ook: tweede persoon of onderzoeksvraag.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN, in de groep (0:36 tot 0:46). Begin pas als controle 2 en 5 goed gingen. Blad 1 en 2 van het werkblad.
-Ik zeg de zes punten: wat (blad 1 en 2: een gebruiker kiezen, contextkaart, probleemstelling, interviewplan), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik keur de gebruiker goed, wat niet af is, is huiswerk) en klaar (het interviewplan uitbreiden).
+Ik zeg de zes punten: wat (blad 1 en 2: een gebruiker kiezen, contextkaart, probleemstelling, interviewplan), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik keur de gebruiker goed, wat niet af is, is huiswerk) en klaar (de extra opdracht onderaan het werkblad).
 Tijden: stap 1 en 2 samen 4 minuten, stap 3 drie minuten, stap 4 drie minuten. Wat niet af is, is huiswerk.
 Ik loop langs elke groep en keur de keuze van de gebruiker goed (mijlpaal 1, deel a). Drie vragen: kun je hem drie keer spreken? Is het een echt iemand buiten de groep? Past het probleem bij een programma?
 -->

@@ -54,7 +54,7 @@ Het langste stuk uitleg achter elkaar is het voordoen van het interview op slide
 
 **Slide 2, 3 minuten.** "Noor zegt: de app is stom. Wat mis je?" Iedereen schrijft een letter en houdt het bordje op jouw teken omhoog.
 
-- Goed: A (wat ze deed, verwachtte en zag gebeuren), de drie delen van een klacht uit F1.1.
+- Goed: A (wat ze deed, verwachtte en zag gebeuren), de drie delen van een klacht uit F1.1 (de les over goed en slecht ontwerp).
 - B (leeftijd) of C (een cijfer): zegt niet wat er misging.
 - D (een betere app): springt naar een oplossing. Laat het nu liggen; je komt erop terug bij slide 9.
 
@@ -145,7 +145,7 @@ Wat een fout antwoord betekent:
 | 3 | Contextkaart en eerste probleemstelling | 3 minuten | in de les | in de les; de vraag van de onderzoeker thuis |
 | 4 | Het interviewplan | 3 minuten | in de les | in de les |
 
-De eerste twee minuten werkt iedereen zonder hulp. Alleen stap 2 moet vandaag af: jouw paraaf is mijlpaal 1, deel a. Wat niet af is, is huiswerk; wie klaar is, breidt het interviewplan uit met een tweede situatie.
+De eerste twee minuten werkt iedereen zonder hulp. Alleen stap 2 moet vandaag af: jouw paraaf is mijlpaal 1, deel a. Wat niet af is, is huiswerk; wie klaar is, doet de extra opdracht onderaan het werkblad.
 
 Wie bij moment 2 of 5 fout zat, begint met jou aan stap 1. Vraag bij stap 2: "Hoe weet je dat je hem drie keer kunt spreken?" en bij stap 3: "Hoe weet je dat er geen oplossing in je zin staat?"
 
@@ -187,7 +187,7 @@ Slide 21: "Eerst het interview, daarna maken we er eisen van."
 
 - **Havo:** een gebruiker uit een herkenbare omgeving (school, club, bijbaan, thuis). De contextkaart heeft vier vragen. Eén interview.
 - **Vwo:** de vijfde regel van de contextkaart (A6): welk vak of onderzoeksgebied speelt een rol, en welke vraag zou een onderzoeker stellen? Bij een biologiepracticum bijvoorbeeld: wat meet je, en hoe betrouwbaar is dat? Vwo-groepen spreken ook een tweede betrokkene, of leggen uit waarom dat niet nodig is. **Nakijken:** of A6 in het examenprogramma (examenblad.nl) hiermee goed is ingevuld.
-- **Sneller klaar:** het interviewplan uitbreiden met een tweede situatie en de bestaande oplossing van de gebruiker beschrijven.
+- **Sneller klaar:** de extra opdracht: een oplossing zonder programma bedenken en vergelijken.
 - **Meer steun nodig:** kies uit de voorbeelden op blad 1 en gebruik de uitgeschreven interviewvragen.
 
 ## Misconcepties
@@ -204,7 +204,7 @@ Slide 21: "Eerst het interview, daarna maken we er eisen van."
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
+- De [dia's](slides.md) en het [werkblad](werkblad.md): één per leerling, plus blad 1 tot en met 3 één keer per groep.
 - De groepsindeling, bij de deur.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computers.
 - **Noor-script (slide 5):** op een wensvraag zegt Noor "Een rooster en een chat" of "Ja, vast". Op een vraag naar de laatste keer: "Vorige week donderdag regende het. Om 16:30 appte ik de groep, om 18:00 hadden 9 van de 14 ouders gereageerd. Ik zei de training af, maar 3 kinderen stonden toch op het veld. Ik belde 5 ouders (20 minuten). Minimaal 8 spelers is de clubregel."

@@ -103,6 +103,10 @@ Dit is wat een goede groep na de les en het huiswerk heeft. Gebruik het als maat
 | Interview: "Wat wil je dat het programma doet?" (vijf keer) | Alleen wensvragen | Terug naar slide 11: de laatste keer, wat deed je, wat gebeurde er daarna |
 | Het interviewblad bevat geen getallen | Het verhaal is een mening | "Hoeveel? Hoe laat? Hoe vaak?" bij het volgende gesprek |
 
+## Extra: kan het ook zonder programma?
+
+(I) Goed is een concrete oplossing zonder programma, getoetst aan de probleemstelling. Voor Noor: ouders melden altijd vóór vier uur af, en wie niets zegt, komt. Een programma doet dan nog het tellen en laat zien wie niets zei. "Niets wordt beter" mag ook, met uitleg. Dan kijkt de groep opnieuw naar de toets Software.
+
 ## Beoordeling eindproject
 
 Dit onderdeel is de norm voor het hele eindproject (P.1 tot en met P.12). Het lesplan van elke les noemt de mijlpaal die er hoort, en verwijst hiernaar. Hoe zwaar het cijfer meetelt in het schoolexamen, staat in het PTA van de school en niet hier. Het model volgt het model van het eerste practicum, met dezelfde niveaus van 0 tot en met 3 en dezelfde berekening, zodat de leerlingen het kennen ([de antwoorden van D1.25](../../../D-programmeren/D1-ontwikkelen/D1.25-practicum-afronden/antwoorden.md)).

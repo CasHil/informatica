@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Groep: ..............
 
+**Dit leer je.** Je ontdekt waar iemand echt last van heeft, voordat je iets gaat maken.
+
 Groepsleden: ............................................................................
 
 **Bewaar dit werkblad.** Je gebruikt het in de eerste drie lessen van het eindproject en levert het in als kansblad.
@@ -155,3 +157,32 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 - **Vwo:** ongeveer 10 minuten extra voor een tweede persoon uit de wereld van de gebruiker of de vraag van de onderzoeker.
 
 Neem blad 1 tot en met 3 mee naar de volgende les.
+
+## Extra: kan het ook zonder programma? (extra)
+
+Bedenk de beste oplossing voor jullie probleem **zonder** programma, bijvoorbeeld met papier of een afspraak.
+
+Oplossing zonder programma: ............................................................................
+
+Wat doet een programma dan nog beter? Of wordt er niets beter? Leg uit.
+
+............................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Met wie heb je deze week gepraat over iets wat vaak misgaat?
+- **Stap 1, hint 2.** Begin met je eigen week. Wie regelt iets voor jouw club, werk of huis?
+- **Stap 2, hint 1.** Kijk per toets naar één gebruiker. Wanneer zou je hem de tweede keer spreken?
+- **Stap 2, hint 2.** Begin met Bereikbaar. Noem drie momenten in de komende weken. Lukt dat niet, zet dan nee.
+- **Stap 3a, hint 1.** Stel je voor dat je een dag met hem meeloopt. Wie zie je allemaal?
+- **Stap 3a, hint 2.** Begin met de eerste rij. Schrijf de gebruiker op en één ander die erbij hoort.
+- **Stap 3b, hint 1.** Wat gaat er mis, en bij wie?
+- **Stap 3b, hint 2.** Vul eerst alleen **wie** en **welke situatie** in. Bedenk daarna wat er dan misgaat.
+- **Stap 4, hint 1.** Welke vraag begint met iets wat echt een keer gebeurd is?
+- **Stap 4, hint 2.** Begin je vraag met "Wat gebeurde er de vorige keer dat".
+- **Blad 3, hint 1.** Krijg je een kort antwoord? Vraag naar één bepaalde dag.
+- **Blad 3, hint 2.** Zegt hij "vaak" of "altijd"? Vraag dan: "Wanneer was dat voor het laatst?"
+- **Extra, hint 1.** Hoe deden mensen dit toen er nog geen computers waren?
+- **Extra, hint 2.** Neem jullie probleemstelling. Bedenk één afspraak die het gevolg voorkomt.
