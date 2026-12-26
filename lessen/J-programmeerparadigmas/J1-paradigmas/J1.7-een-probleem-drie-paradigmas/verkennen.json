@@ -21,7 +21,7 @@
         "uitleg": "Je stopt gegevens en de regels erbij samen in objecten. Elk object weet zelf wat het moet doen."
       }
     ],
-    "intro": "Een winkel rekent de totaalprijs van een mand uit. Sam, Noor en Daan doen dat elk met een ander paradigma. Klik op **Volgende** en kijk bij elk programma wat er verandert en waar de regel voor de korting staat.",
+    "intro": "Kunnen drie heel verschillende programma's hetzelfde doen? Sam, Noor en Daan rekenen dezelfde mand af. Klik op **Start** en kijk wat er verandert.",
     "onderschriften": [
       "De mand heeft vier producten met de prijzen 3, 7, 1 en 9. Producten van 5 euro of meer krijgen 1 euro korting. Sam, Noor en Daan rekenen de totaalprijs elk op hun eigen manier uit.",
       "Sam werkt imperatief: één vakje som dat steeds een nieuwe waarde krijgt. Het wordt 3, 9, 10 en tot slot 18. De oude waarden zijn weg.",
@@ -71,7 +71,7 @@
         "uitleg": "Code die steeds opnieuw wordt uitgevoerd voor elk element van een lijst."
       }
     ],
-    "intro": "De functie telt hoeveel cijfers voldoende zijn (5,5 of hoger). Links staat de code, met het nieuwe stuk in het geel; rechts staan de tests. Klik op **Volgende** na elke verandering en kijk wat de tests zeggen.",
+    "intro": "Hoe weet je dat je niets stuk maakt? Links staat de code, rechts drie tests. Klik op **Start** en kijk na elke stap naar de tests.",
     "onderschriften": [
       "De functie telt met een lus hoeveel cijfers 5,5 of hoger zijn. Rechts staan drie tests, alle drie goed.",
       "Je haalt de voorwaarde uit de lus in een eigen functie is_voldoende. De nieuwe regels zijn geel. Alle drie de tests blijven goed: alleen de vorm is anders.",
