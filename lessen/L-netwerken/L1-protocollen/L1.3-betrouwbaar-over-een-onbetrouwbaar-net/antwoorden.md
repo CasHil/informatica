@@ -1,4 +1,4 @@
-# Antwoorden L1.3: Betrouwbaar over een onbetrouwbaar net
+# Antwoorden L1.3: Wat als een pakketje zoekraakt?
 
 ## Ontdekken
 
@@ -22,7 +22,7 @@ Veelgemaakte fouten: bij c 5 antwoorden (stuk 2 niet meegeteld omdat het was aan
 
 ## Opdracht 2
 
-**a.** (T1)
+**a.** (T1) Regel 5 blijft leeg.
 
 | ronde | zender stuurt | worpen | kwijt | ontvanger bevestigt | worpen | kwijt |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -45,12 +45,12 @@ Veelgemaakte fouten: de worpen in een andere volgorde gebruiken (de reeks van 15
 
 | toepassing | TCP of UDP | reden |
 | --- | --- | --- |
-| een bestand downloaden | TCP | één byte die mist maakt het bestand stuk |
-| videobellen | UDP | een stukje beeld dat te laat komt, is niets meer waard; wachten is erger dan een gat |
-| een e-mail versturen | TCP | er mag geen woord kwijt |
-| een online spel | UDP | de positie van een halve seconde geleden hoeft niet meer opnieuw |
+| een werkstuk inleveren | TCP | één byte die mist maakt het bestand stuk |
+| live meekijken met een wedstrijd | UDP | een stukje beeld dat te laat komt, is niets meer waard; wachten is erger dan een gat |
+| een betaling doen | TCP | er mag niets kwijt |
+| een walkietalkie-app | UDP | geluid dat te laat komt, heeft geen zin meer |
 
-**b.** (T2) Bevestigen en opnieuw sturen kosten tijd. Een stukje informatie dat na een halve seconde alsnog aankomt, is voor een spel waardeloos: het volgende stukje is al onderweg.
+**b.** (T2) Bevestigen en opnieuw sturen kosten tijd. Een stukje beeld dat na een halve seconde alsnog aankomt, is bij live meekijken niets meer waard: het volgende stukje is al onderweg.
 
 Veelgemaakte fouten: "UDP is sneller" als enige reden (dat is waar, maar het gaat om waarom je het gat accepteert); alles TCP kiezen omdat het "veiliger" is (betrouwbaar is niet hetzelfde als beveiligd, dat komt in L4).
 
@@ -100,9 +100,19 @@ def gemiddeld(kans, stukken, herhalingen):
 
 Veelgemaakte fouten: `random.random() < kans` gebruiken (dan wordt de kans op aankomst omgedraaid); de `return` binnen de `while` vergeten; bij h het kwadraat vergeten (6 / 0,75 = 8).
 
+## Opdracht 6
+
+**a.** (T2) Bijvoorbeeld: de zender bevestigt de bevestiging.
+
+**b.** (I) Niets. De afzender van het laatste bericht weet niet of het is aangekomen.
+
+**c.** (I) Nee. Er is altijd een laatste bericht, en dat kan zoekraken. Een extra bevestiging schuift het probleem alleen op. Dit heet het probleem van de twee generaals, en het is bewezen onoplosbaar. Bron: Wikipedia, Two Generals' Problem (https://en.wikipedia.org/wiki/Two_Generals%27_Problem).
+
+Goed is elk antwoord dat zegt dat het laatste bericht nooit zeker is. In de praktijk stuurt de zender daarom gewoon opnieuw tot hij iets hoort, en gooit de ontvanger dubbele stukken weg.
+
 ## Exit-ticket
 
 1. (R) Doel 1. De zender wacht een tijd (de time-out) en stuurt het stuk opnieuw. Veelgemaakte antwoorden: "hij stopt" of "hij stuurt het hele woord opnieuw".
 2. (T1) Doel 2. 6 + stuk 2 opnieuw + stuk 4 opnieuw = **8**. Hij weet niet dat stuk 4 wel was aangekomen. Veelgemaakte antwoorden: 7 (het stuk bij de verloren bevestiging niet meegeteld) en 6 (alleen de eerste keer).
-3. (T2) Doel 3. Bijvoorbeeld videobellen of een online spel: een stukje dat te laat komt, is niets meer waard, dus wachten is erger dan een gat. Veelgemaakte antwoorden: "TCP, want betrouwbaar is altijd beter" of "UDP, want sneller" zonder reden.
+3. (T2) Doel 3. UDP: de volgende plek van de bus komt er al aan, dus een oude plek opnieuw sturen heeft geen zin. Veelgemaakte antwoorden: "TCP, want betrouwbaar is altijd beter" of "UDP, want sneller" zonder reden.
 4. Open vraag, geen label. Noteer wat leerlingen zeggen en gebruik het aan het begin van L1.4.
