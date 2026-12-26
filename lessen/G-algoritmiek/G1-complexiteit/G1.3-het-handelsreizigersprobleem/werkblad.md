@@ -2,9 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Je mag bij alle opdrachten een rekenmachine gebruiken.
+**Dit leer je.** Je telt alle mogelijke rondreizen en rekent uit of een computer ze kan proberen.
 
-> **Wat je nodig hebt.** Een **rondreis** gaat langs alle steden en weer terug naar de stad waar je begon. Bij n steden zijn er **(n − 1)! / 2** rondreizen. Hierin is n! (spreek uit: n faculteit) het product n · (n − 1) · … · 2 · 1. Een computer bekijkt 10⁹ rondreizen per seconde. Een dag is 86 400 seconden, dus 8,64 · 10¹³ rondreizen.
+Je mag bij alle opdrachten een rekenmachine gebruiken.
 
 ## Opdracht 0: de kortste rondreis
 
@@ -33,6 +33,8 @@ Kortste rondreis: ............................  lengte: ........
 
 **b.** Hoeveel rondreizen zijn er, denk je? ........
 
+> **Wat je nodig hebt.** Een **rondreis** gaat langs alle steden en weer terug naar de stad waar je begon. Bij n steden zijn er **(n − 1)! / 2** rondreizen. Hierin is n! (spreek uit: n faculteit) het product n · (n − 1) · … · 2 · 1. Een computer bekijkt 10⁹ rondreizen per seconde. Een dag is 86 400 seconden, dus 8,64 · 10¹³ rondreizen.
+
 ## Opdracht 1: rondreizen tellen
 
 Reken het aantal rondreizen uit met (n − 1)! / 2.
@@ -55,7 +57,7 @@ Hulp: 11! = 39 916 800, 13! = 6 227 020 800, 16! = 20 922 789 888 000 en 17! = 3
 | 14 | | | |
 | 18 | | | |
 
-**b.** Tot hoeveel steden is alles proberen binnen een dag klaar?
+**b.** Tot hoeveel steden is alles proberen binnen een dag klaar? ........ steden
 
 ## Opdracht 3: nakijken en vinden
 
@@ -77,7 +79,7 @@ Hulp: 18! = 6 402 373 705 728 000, 19! = 121 645 100 408 832 000, 20! = 2 432 90
 
 **a.** Een computer die 1000 keer sneller is, bekijkt 8,64 · 10¹⁶ rondreizen per dag. Tot hoeveel steden is alles proberen nu binnen een dag klaar? Hoeveel steden is dat meer dan in opdracht 2b? (Maak 2b eerst.)
 
-**b.** In de vorige lessen zag je dat een computer die 1000 keer sneller is, bij 2ⁿ er maar 10 bij n bij geeft. Hier zijn het er minder. Leg uit waarom. Vergelijk hoeveel keer zoveel werk de stap van 19 naar 20 steden kost met één n erbij bij 2ⁿ.
+**b.** Bij 2ⁿ geeft een 1000 keer snellere computer 10 erbij. Bij rondreizen is de winst veel kleiner. Leg uit waarom. Vergelijk daarvoor de stap van 19 naar 20 steden met één n erbij bij 2ⁿ.
 
 **c.** Een computer is een miljoen keer sneller: 8,64 · 10¹⁹ rondreizen per dag. Tot hoeveel steden is alles proberen nu binnen een dag klaar?
 
@@ -121,3 +123,24 @@ Je docent geeft je het bestand `rondreis.py`. Open het in je programmeeromgeving
 **d.** Het programma probeert (n − 1)! volgordes, maar er zijn (n − 1)! / 2 rondreizen. Wat probeert het programma dubbel?
 
 **e.** Schat hoe lang n = 13 zou duren. Draai n = 13 niet echt.
+
+**f.** (extra) Stel dat heen en terug niet even ver zijn, door eenrichtingsstraten. Hoeveel rondreizen zijn er dan bij 10 steden? Doet het programma dan nog iets dubbel?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 0, hint 1.** Kies eerst de eerste stad na A. Zet daarna de andere drie in elke volgorde.
+- **Opdracht 0, hint 2.** Probeer eerst alle rondreizen die met A, B beginnen. Dat zijn er zes.
+- **Opdracht 1, hint 1.** Welke stad ligt vast? Hoeveel keuzes heb je daarna?
+- **Opdracht 1, hint 2.** Bij a reken je eerst 5 · 4 · 3 · 2 · 1 uit.
+- **Opdracht 2, hint 1.** Bij 12 steden gebruik je 11!. Deel dat door 2.
+- **Opdracht 2, hint 2.** Deel het aantal rondreizen door 10⁹. Dat is de tijd in seconden.
+- **Opdracht 3, hint 1.** Zoek elk stukje van de rondreis op in de tabel van opdracht 0.
+- **Opdracht 3, hint 2.** Bij d: je hebt drie rondreizen bekeken. Hoeveel zijn er in totaal?
+- **Opdracht 4, hint 1.** Reken per aantal steden (n − 1)! / 2 uit en vergelijk met 8,64 · 10¹⁶.
+- **Opdracht 4, hint 2.** Bij b: hoeveel keer zo groot is 19! als 18!?
+- **Opdracht 5, hint 1.** Bij a met 10 steden reken je 10 · 10 · 2¹⁰ uit.
+- **Opdracht 5, hint 2.** Bij f: met welk getal vermenigvuldig je om van n! naar (n + 1)! te gaan?
+- **Opdracht 6, hint 1.** Bij a: het programma houdt stad 0 vast. Hoeveel volgordes hebben de andere negen?
+- **Opdracht 6, hint 2.** Bij e: van 10 naar 13 steden doe je 10 · 11 · 12 keer zoveel werk.

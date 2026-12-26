@@ -9,7 +9,7 @@ layout: cover
 
 # Het handelsreizigersprobleem
 
-Een rondreis langs alle steden
+Hoe vind je de kortste rondreis?
 
 <style>
 .cover h1 { font-size: 58px !important; }
@@ -24,7 +24,9 @@ Klaarleggen: wisbordjes en stiften, werkblad G1.3 (één per leerling, met de af
 clicks: 1
 ---
 
-# X doet 100 · n stappen, Y doet n². Bij welke n evenveel?
+# Bij welke n doen ze evenveel stappen?
+
+X doet 100 · n stappen. Y doet n² stappen.
 
 <Keuze :opties="['n = 100', 'n = 10', 'n = 1000', 'n = 10 000']" :goed="0" />
 
@@ -42,7 +44,7 @@ layout: default
 
 # Wat is de kortste rondreis langs vijf steden?
 
-Begin in A, bezoek elke stad één keer en ga terug naar A. De getallen zijn kilometers.
+Begin in A, bezoek elke stad één keer en eindig in A. Getallen zijn kilometers. Werkblad: opdracht 0.
 
 | | A | B | C | D | E |
 | --- | --- | --- | --- | --- | --- |
@@ -106,9 +108,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitrekenen: rondreizen bij n steden
-- Bepalen: past alles proberen in een dag?
-- Uitleggen: waarom dit probleem moeilijk is
+- Het aantal rondreizen bij n steden uitrekenen
+- Bepalen of alles proberen binnen een dag kan
+- Uitleggen waarom dit probleem moeilijk is
 
 </Stagger>
 
@@ -123,7 +125,7 @@ clicks: 3
 
 # n! groeit nog harder dan 2ⁿ
 
-Een product als 5 · 4 · 3 · 2 · 1 heet een faculteit. Je schrijft het als 5!. Bij n steden zijn er (n − 1)! / 2 rondreizen.
+5 · 4 · 3 · 2 · 1 heet 5 faculteit, kort 5!. Bij n steden zijn er (n − 1)! / 2 rondreizen.
 
 <Voorspel :rijen="[
   { code: '5!', uit: '120', bij: '2⁵ is maar 32' },
@@ -181,7 +183,7 @@ Ik zeg eerlijk: "Ik stop niet bij de eerste uitkomst. Ik controleer met een klei
 clicks: 1
 ---
 
-# Alles proberen bij 18 steden: een dag genoeg?
+# Is een dag genoeg voor 18 steden?
 
 Er zijn 1,8 · 10¹⁴ rondreizen. De computer bekijkt er 10⁹ per seconde.
 
@@ -246,11 +248,11 @@ layout: default
 
 # Nu jij: tel de rondreizen
 
-Schrijf het antwoord op en laat het zien.
+Opdracht 1. Hoeveel rondreizen zijn er? Schrijf het op.
 
-1. 6 steden
-2. 8 steden
-3. 9 steden
+- **a.** 6 steden
+- **b.** 8 steden
+- **c.** 9 steden
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Werkblad opdracht 1. Ik doe 1a: "Zes steden. A ligt vast, vijf keuzes erna: 5 · 4 · 3 · 2 · 1 = 120, delen door 2: 60." Wij doen 1b samen op het wisbordje (acht steden): ik help met een vraag ("A ligt vast. Hoeveel keuzes heb je voor de eerste stad erna?") en kom pas daarna uit op 7! / 2 = 2520. Jij doet 1c alleen: negen steden.
@@ -272,7 +274,7 @@ layout: default
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Havo 4b, vwo 5c. De rest maak je thuis.
+Klaar? Havo 4b, vwo 5c.<br>Thuis havo: 3e, 4b, 4c en 6.<br>Thuis vwo: 2b, 3e, 5c tot en met 5f en 6.
 
 </div>
 
@@ -291,7 +293,7 @@ layout: default
 
 1. Hoeveel rondreizen bij 6 steden?
 2. 15 en 25 steden: past alles proberen in een dag?
-3. Een rondreis nakijken is snel, de beste vinden niet. Leg uit.
+3. Waarom gaat nakijken snel, maar de beste vinden niet?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 is doel 1: 60. Vraag 2 is doel 2: 15 steden ongeveer 44 seconden, ja; 25 steden ongeveer 10 miljoen jaar, nee. Vraag 3 is doel 3: nakijken is n optellingen, vinden is (n − 1)! / 2 rondreizen en niemand kent een snelle methode.

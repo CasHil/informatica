@@ -112,6 +112,8 @@ Eén uitvoer (de tijden verschillen per computer):
 
 **e.** (T2) Van n = 10 naar n = 13 is 10 · 11 · 12 = 1320 keer zoveel werk. 0,98 · 1320 ≈ 1290 seconden, ongeveer 21 minuten.
 
+**f.** (I) Dan telt achterstevoren als een andere rondreis. Er zijn 9! = 362 880 rondreizen, en het programma probeert er geen dubbel. In het programma moet dan wel de afstand van a naar b anders zijn dan van b naar a.
+
 ## Controlemomenten (slides)
 
 | Moment | Goed | Toelichting |

@@ -46,7 +46,7 @@ De doelen komen pas op slide 6: de klas telt eerst zelf de rondreizen en ziet de
 
 Het langste stuk uitleg achter elkaar is 5 minuten: het voordoen op slide 9, en slide 11 en 12 samen. De klas voorspelt bij elke klik.
 
-> **Loopt de les uit?** Sla slide 12 over en zeg de zin bij controle 4. Klik op slide 5 alleen tot 20 steden. Het zelfstandig werken wordt dan 8 minuten: opdracht 2a en 3a tot en met 3d. Sla controle 1 tot en met 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 12 over en zeg de zin bij controle 4. Klik op slide 5 alleen tot 20 steden en zeg de rest. Het zelfstandig werken wordt dan 8 minuten: opdracht 2a en 3a tot en met 3d. Sla controle 1 tot en met 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -78,16 +78,7 @@ Helpende vragen: "Wat is hier anders dan bij 2ⁿ?" en "Waarom deel ik door 2?"
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 5 minuten.** Zeven steden, één klik per denkstap.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik begin in A. Dat ligt vast, want een ronde heeft geen begin. Hoeveel keuzes heb ik voor de eerste stad erna?" |
-| 1 | "Zes steden over, dus zes keuzes." |
-| 2 | "Eén stad is gebruikt, dus vijf keuzes." |
-| 3 tot 5 | "Vier. Drie. Twee." |
-| 6 | "Nog één stad, één keuze. 6 · 5 · 4 · 3 · 2 · 1 = 720." |
-| 7 | "Maar heen en achterstevoren is dezelfde ronde. Elke ronde zit er twee keer in. Ik deel door 2: 360." |
+**Slide 9, 5 minuten.** Zeven steden, één klik per denkstap. De zinnen per klik staan in de notities.
 
 Sluit af met: "Ik controleer met een kleiner geval: bij vijf steden kwam ik op 12, en dat klopte met onze lijst."
 
@@ -133,7 +124,7 @@ Wat een fout antwoord betekent:
 | 5c tot en met 5f | Nog steeds exponentieel; n! tegenover cⁿ | niet | klaar of huiswerk |
 | 6 | Python: alle rondreizen proberen | huiswerk | huiswerk |
 
-Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 4 of 5 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie thuis geen computer heeft, maakt het op een schoolcomputer. Vraag 6f is extra. Wie bij moment 4 of 5 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -168,7 +159,7 @@ Na de les: vraag 1 goed … %, vraag 2 beide goed … %, vraag 3 met het verschi
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de afstanden voor slide 3).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de afstanden voor slide 3). Deel het uit bij slide 3. De formule staat pas onder opdracht 0; laat de klas daar stoppen.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`rondreis.py`](rondreis.py) voor opdracht 6, klaargezet in de digitale leeromgeving. Het draait zonder foutmelding in elke Python 3-versie. n = 11 duurt ongeveer tien seconden, n = 13 ongeveer twintig minuten.
 - Feiten: (n − 1)! / 2 geldt als de afstand heen en terug gelijk is. Held, M. en Karp, R.M. (1962), "A Dynamic Programming Approach to Sequencing Problems", J. SIAM 10(1), 196-210, doi:10.1137/0110015. De Concorde-oplosser loste een rondreis langs 85 900 steden op: W. Cook, https://math.uwaterloo.ca/tsp/pla85900/index.html. De leeftijd van het heelal komt van Planck Collaboration (2020), A&A 641, A6, arXiv:1807.06209. Alle drie geraadpleegd op 8 december 2026.
