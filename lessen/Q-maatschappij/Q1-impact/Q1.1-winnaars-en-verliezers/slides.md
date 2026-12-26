@@ -55,7 +55,7 @@ layout: statement
 
 # Een routeapp wijst de snelste weg
 
-De Lindewijk heeft een drukke hoofdweg en een rustige woonstraat.
+Tien auto's rijden over een drukke weg. Ernaast ligt een stille woonstraat.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). "Tien bestuurders rijden elke ochtend dezelfde kant op. De hoofdweg staat vol: 30 minuten. De woonstraat ernaast is leeg, maar langer om te rijden. Dan komt er een app die elke dag de snelste route zoekt."
@@ -117,8 +117,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Twee groepen noemen, ook zonder app
-- Bedoeld effect en neveneffect uit elkaar houden
+- Noemen wie wint en wie verliest
+- Zeggen of een effect bedoeld was
 - Een effect verklaren met drie schakels
 
 </Stagger>
@@ -172,6 +172,7 @@ clicks: 1
 CONTROLE 1 (0:16 tot 0:17), doel 1. Alle bordjes gaan tegelijk omhoog.
 Goed: C. De buren betalen met hun rust, en ze bestellen niets.
 Wie A kiest, noemt wie de drones inzet: die doet mee. Wie B kiest, noemt de gebruikers. Wie D kiest, ziet alleen de snelle bezorging. Dan vraag ik: "Wie hoort de drones?"
+Daarna mondeling: "Een bestuurder komt met de app sneller aan. Is hij een verliezer?" (nee)
 Heeft minder dan 80% het goed, dan doe ik slide 9 opnieuw en vraag ik bij elke groep: "Gebruikt hij het, en wat merkt hij ervan?"
 -->
 
@@ -218,12 +219,13 @@ clicks: 1
 
 # Oordoppen dempen lawaai. Wat was niet de bedoeling?
 
-<Keuze :opties="['Je hoort de fietsbel niet', 'Je hoort minder lawaai', 'Je leert rustiger in de trein', 'Je hoort je muziek beter']" :goed="0" />
+<Keuze :opties="['Je hoort de fietsbel niet', 'Je hoort minder lawaai', 'Je schrikt minder van knallen', 'Je oren zijn beter beschermd']" :goed="0" />
 
 <!--
 CONTROLE 2 (0:19 tot 0:20), doel 2. Alle bordjes gaan tegelijk omhoog.
 Goed: A. Voor de drie andere zijn de oordoppen gemaakt.
 Wie B, C of D kiest, noemt een bedoeld effect. Ik vraag: "Waarvoor zijn de oordoppen gemaakt?" en zet de zin "ik wil minder lawaai" op het bord.
+Daarna mondeling: "Een bestuurder komt met de routeapp sneller aan. Is dat een neveneffect?" (nee)
 Heeft minder dan 80% het goed, dan doe ik slide 11 opnieuw met één nieuwe techniek (bijvoorbeeld een zonnebril: bedoeld is minder licht, neveneffect is dat je minder gezichten ziet).
 -->
 
@@ -270,6 +272,7 @@ CONTROLE 3 (0:23 tot 0:24), doel 3. Alle bordjes gaan tegelijk omhoog.
 Goed: B. Wie gamet, kijkt naar zijn scherm, dus wordt er minder gepraat.
 Wie A kiest, haalt een gevolg uit een andere keten (geld). Wie C kiest, verzint een oplossing in plaats van een gevolg. Wie D kiest, noemt iets wat niet uit het gamen volgt.
 Bij elk fout antwoord vraag ik: "Volgt het uit de vorige schakel? Ik zeg: dus ..."
+Daarna mondeling: "Meer auto's. Minder geld bij de gemeente. Meer fietsen. Is dat een keten?" (nee, je kunt er geen "dus" tussen zetten)
 Heeft minder dan 80% het goed, dan doe ik slide 13 opnieuw. Nu zegt de klas de volgende schakel voordat ik klik.
 -->
 
@@ -311,7 +314,7 @@ clicks: 1
 
 # Samen: een deelstep bij het station
 
-Je huurt hem met een app en zet hem overal neer. Schrijf op je wisbordje één verliezer die er niet op rijdt.
+Werkblad opdracht 2. Je huurt de step met een app. Schrijf op je wisbordje één verliezer die niet meerijdt.
 
 <v-click>
 

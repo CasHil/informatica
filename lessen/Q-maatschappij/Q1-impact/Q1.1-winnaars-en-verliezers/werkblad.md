@@ -29,7 +29,7 @@ Tien bestuurders rijden elke ochtend dezelfde kant op. Een routeapp wijst de sne
 
 ## Opdracht 2: zoek winnaars en verliezers bij een deelstep (samen)
 
-Een bedrijf zet deelsteps (steps die je met een app huurt) bij het station. Je pakt er een met een app en zet hem neer waar je wilt.
+Een bedrijf zet deelsteps (steps die je met een app huurt) bij het station. Je rijdt ermee en zet hem neer waar je wilt.
 
 > **De vier vragen.** 1 Wie gebruikt het? 2 Wie gebruikt het niet, maar merkt het wel? 3 Wat was niet de bedoeling? 4 Wat is de keten?
 >
@@ -135,9 +135,9 @@ De gemeente wil een grens: hoogstens zoveel auto's per ochtend door de woonstraa
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Kijk in de simulatie ook naar plekken waar niemand de app gebruikt.
+- **Opdracht 1, hint 1.** Kijk in de simulatie naar beide wegen. Voor wie verandert daar iets?
 - **Opdracht 1, hint 2.** Vergelijk voor elke groep het begin met het eind. Wat is er veranderd?
-- **Opdracht 2, hint 1.** Denk aan het station. Wie loopt, woont of werkt daar?
+- **Opdracht 2, hint 1.** Stel je de stoep bij het station voor. Wie komt daar op een dag langs?
 - **Opdracht 2, hint 2.** Vraag bij elk effect: heeft het bedrijf de step hiervoor gemaakt?
 - **Opdracht 3, hint 1.** Stel je een straat met betaald parkeren voor. Wie komt daar allemaal?
 - **Opdracht 3, hint 2.** Wat heb je nodig om de app te gebruiken? Wie heeft dat niet?

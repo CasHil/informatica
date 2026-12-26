@@ -14,7 +14,7 @@ Tien automobilisten staan elke ochtend in de file. Eén van hen krijgt een app d
 | **Volgende les** | Q1.2 Automatisering: wat gebeurt er met ons werk? |
 | **Voorkennis** | belanghebbende en waarde in een dilemma ([F3.3](../../../F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md)); wat de techniek kan tegenover wat mensen ervan vinden of maken ([F2.1](../../../F-interactie/F2-maatschappelijke-aspecten/F2.1-hoe-techniek-ons-contact-veranderde/lesplan.md), [F2.2](../../../F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md)) |
 
-**Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6. De leerlingen hebben F2 en F3 gehad en weten wat een belanghebbende is (F3.3, slide 7). Dit is de eerste les van thema Q. Hij voert de begrippen in die Q1.2 tot en met Q1.4 gebruiken: winnaar en verliezer (ook wie de techniek niet gebruikt), bedoeld effect, neveneffect en keten. Voorspellen komt pas in Q1.4.
+**Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6. De leerlingen hebben de lessen over contact (F2) en privacy (F3) gehad en weten wat een belanghebbende is (F3.3, slide 7). Dit is de eerste les van thema Q. Hij voert de begrippen in die de lessen over werk, nieuws en voorspellen (Q1.2 tot en met Q1.4) gebruiken: winnaar en verliezer (ook wie de techniek niet gebruikt), bedoeld effect, neveneffect en keten. Voorspellen komt pas in Q1.4.
 
 ## Leerdoelen
 
@@ -38,7 +38,7 @@ De doelen komen op slide 8, nadat de klas zelf heeft gezien dat de bewoners van 
 | 0:20 | Uitleg en controle 3 | 13 en 14 | De keten, wisbordvraag | Zegt de volgende schakel, schrijft een letter op |
 | 0:24 | Voordoen | 15 | Denkt hardop bij FlitsMarkt | Zegt de vragen mee |
 | 0:28 | Begeleide inoefening, controle 4 | 16 | De deelstep | Opdracht 2, schrijft een verliezer op |
-| 0:33 | Zelfstandig werken | 17 | Loopt rond | Havo opdracht 3 en 4, vwo 4 en 5 |
+| 0:33 | Zelfstandig werken | 17 | Loopt rond | Havo opdracht 3 en 4, vwo 4 en 5a tot en met c |
 | 0:45 | Afsluiting | 18 | Exit-ticket | Vult het briefje in |
 | 0:49 | Vooruitblik | 19 | Eén zin over Q1.2 | Luistert |
 
@@ -158,6 +158,6 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 5 en zeg: "Alleen opdracht 1." De hints staan achteraan. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 5, gevouwen zodat alleen opdracht 1 te zien is. De rest gaat open bij slide 16. De hints staan achteraan. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - **Achtergrond, alleen als de klas ernaar vraagt:** navigatie-apps sturen in het echt verkeer door woonwijken (bron: Rijkswaterstaat, factsheet Beïnvloeden navigatiesystemen bij wegwerkzaamheden, https://www.rijkswaterstaat.nl/zakelijk/openbaar-bestuur/toolbox-slim-reizen/factsheets/beinvloeden-navigatiesystemen-bij-wegwerkzaamheden, geraadpleegd 2026-12-07). Noem een plaats of jaar alleen als je een recent bericht of gemeentelijk stuk hebt.
