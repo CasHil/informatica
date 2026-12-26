@@ -124,9 +124,9 @@ Pas eerst twee zoekopdrachten aan (a en b) en schrijf er daarna zelf twee (c en 
 | c | Schrijf zelf: cijfer_id en cijfer van alle cijfers van leerling 7 | | |
 | d | Schrijf zelf: de voornamen van de leerlingen uit 4H die in Zeist wonen | | |
 
-Start nu `vraag.py` (of het programma in de browser met `schooldb.sql`). Je docent laat zien hoe.
+Open `vraag.py` en start het programma. Typ je zoekopdracht achter `sql>` en eindig met een puntkomma. Druk op Enter.
 
-**e.** Voer 3a tot en met 3d uit. Bij welke klopte je voorspelling niet? Schrijf op wat je verkeerd las.
+**e.** Voer 3a tot en met 3d uit. Bij welke klopte je voorspelling niet? Welk deel van de zoekopdracht had je verkeerd begrepen?
 
 ........................................................................................................
 
@@ -156,7 +156,7 @@ Regel 3: .......................................................................
 
 ........................................................................................................
 
-**c.** Leg in één zin uit waarom `>` bij zo'n datum werkt.
+**c.** Leg in één zin uit waarom `>` bij zo'n datum werkt. Tip: vergelijk `'2026-10-31'` en `'2026-11-06'` teken voor teken, van links naar rechts.
 
 ........................................................................................................
 

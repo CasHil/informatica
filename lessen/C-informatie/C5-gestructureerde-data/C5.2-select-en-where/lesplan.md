@@ -131,25 +131,25 @@ Wat de foute antwoorden betekenen:
 
 **Slide 17, 9 minuten.** Begin pas als moment 4 en 5 goed gingen. Zo niet, vertaal eerst samen "voornaam van de leerlingen uit 4H die in Zeist wonen".
 
-Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3a tot en met 3d op papier." Opstarten kost zo'n drie minuten. De eerste twee minuten werkt iedereen zonder hulp. De slide noemt de route: iedereen opdracht 3, daarna havo 4a en 4b, vwo 5a tot en met 5c. Wie klaar is, maakt opdracht 6. Wie vastzit, leest een hint achter op het werkblad.
+Zeg: "Zet je computer aan en open vraag.py. Begin ondertussen met opdracht 3a tot en met 3d op papier." Opstarten kost zo'n drie minuten. De eerste twee minuten werkt iedereen zonder hulp. De slide noemt de route: havo opdracht 3, dan 4a en 4b; vwo 3c, 3d, dan 5a tot en met 5c. Wie klaar is, maakt opdracht 6. Wie vastzit, leest een hint achter op het werkblad.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | ontdekken | De vraag bij een markering | samen | samen |
 | 2 | vastzetting | Twee vragen vertalen | samen | samen |
-| 3 | vastzetting | Zoekopdrachten aanpassen, verbeteren, schrijven, uitvoeren en fouten bekijken | in de les | in de les |
+| 3 | vastzetting | Zoekopdrachten aanpassen, verbeteren, schrijven, uitvoeren en fouten bekijken | in de les | c en d in de les, f en g huiswerk |
 | 4 | verdieping | Eigen zoekopdrachten met getallen, een datum en `<>` | a, b in de les; rest huiswerk | extra |
 | 5 | verdieping | `OR` en haakjes voorspellen, onderzoeken, aanpassen en schrijven | niet | a tot en met c in de les; d, e huiswerk |
-| 6 | synthese | Dezelfde vraag als Python-lus | a huiswerk | huiswerk |
+| 6 | synthese | Dezelfde vraag als Python-lus | a huiswerk | a en b huiswerk, c en d vrijwillig |
 | 7 | verbreding | Query by Example | extra | extra |
 
 Wie bij moment 4 of 5 fout zat, maakt eerst 3a samen met jou. Vraag bij het rondlopen: "Hoe controleer je dat je zoekopdracht klopt?" Is er geen computer, doe 3e tot en met 3g dan klassikaal op het scherm.
 
-**Huiswerk:** havo ongeveer 17 minuten (4c tot en met 4e en 6a), vwo ongeveer 22 minuten (5d, 5e en 6a tot en met 6d). Ook wat van 4a en 4b (havo) of 5a tot en met 5c (vwo) in de les niet af kwam. Zonder computer schrijft de leerling de lus van opdracht 6 op papier.
+**Huiswerk:** havo ongeveer 17 minuten (4c tot en met 4e en 6a), vwo ongeveer 22 minuten (3f, 3g, 5d, 5e, 6a en 6b; 6c en 6d vrijwillig). Ook wat van 4a en 4b (havo) of 5a tot en met 5c (vwo) in de les niet af kwam. Zonder computer schrijft de leerling de lus van opdracht 6 op papier.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
+**Slide 18, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Welk deel van een zoekopdracht kiest de kolommen, en welk de rijen? (doel 1, antwoord: `SELECT` de kolommen, `WHERE` de rijen)
 2. Schrijf de zoekopdracht die de voornamen van alle leerlingen uit 4H geeft. (doel 2, antwoord: `SELECT voornaam FROM leerlingen WHERE klas = '4H'`)
@@ -180,7 +180,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: 2 … %, 3 … %, an
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | `WHERE` kiest kolommen, `SELECT` rijen | Draait ze om in het exit-ticket | Laat bij slide 3 kolommen en rijen apart benoemen | "Welke kolommen? Welke rijen?" met de tabel erbij | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), tabel 2, nr. 28 en 29 |
-| `AND` geeft meer rijen (zoals "en" in gewone taal) | Moment 4, A | Laat bij slide 11 voorspellen welke rij afvalt | Slide 11 klik 2: Fenna valt af. Meer voorwaarden, minder rijen | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), tabel 4, nr. 39 en §4.2.1 |
+| `AND` geeft meer rijen (zoals "en" in gewone taal) | Moment 4, A | Laat bij slide 11 voorspellen welke rij afvalt | Slide 11 klik 2: Fenna valt af. Een AND erbij geeft nooit meer rijen | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), tabel 4, nr. 39 en §4.2.1 |
 | Tekst zonder aanhalingstekens, of een getal met | `no such column: Zeist` | Vraag bij slide 10 waarom 5.5 geen aanhalingstekens krijgt | "Tekst is geen getal." De computer zoekt een kolom met die naam | [Taipalus e.a. (2018)](https://doi.org/10.1145/3231712), tabel 2, nr. 11 en tabel 5, nr. 65 |
 | `==` uit Python in SQL | Moment 5 | Zeg bij slide 8 dat SQL één `=` gebruikt | SQLite slikt `==`, andere databases niet | [Miedema e.a. (2021)](https://doi.org/10.1145/3446871.3469759), §5.1.2 (Confusing == and =) |
 
