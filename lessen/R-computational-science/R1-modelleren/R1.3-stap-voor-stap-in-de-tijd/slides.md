@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "R1.3 Stap voor stap in de tijd"
+title: "R1.3 Een model laten lopen: stap voor stap in de tijd"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R1 Modelleren.
 layout: cover
 ---
 
-# Hoe groot is een stap?
+# Een model laten lopen
 
-Een vallende bal
+Hoe ver valt een bal in één seconde?
 
 <!--
-Les R1.3. Vorige les: R1.2 Van verschijnsel naar regels. Volgende les: R1.4 Toeval in een model.
+Les R1.3. Vorige les: R1.2 Een model maken: van metingen naar regels. Volgende les: R1.4 Toeval in een model.
 Ik leg klaar: wisbordjes en stiften, werkblad R1.3 (één per leerling), exit-tickets, rekenmachine.
 -->
 
@@ -40,11 +40,11 @@ Tweede vraag mondeling, uit B1.7, aan een leerling die ik met een naamstokje kie
 - Begin: snelheid 0 en plaats 0 (meters gevallen)
 - Eerst komt er snelheid × stap bij de plaats
 - Dan komt er 9,8 × stap bij de snelheid
-- Probeer stappen van 1 en 0,5 seconde
+- Schrijf op: stappen van 1 en 0,5 seconde
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Een bal wordt losgelaten, zonder luchtweerstand (dat is een aanname, R1.1). De snelheid neemt elke seconde met 9,8 meter per seconde toe: dat is de zwaartekracht.
-Ik lees de regels voor. Iedereen rekent zelf, in tweetallen: eerst met stappen van 1 seconde (één stap), dan met stappen van 0,5 seconde (twee stappen). Het werkblad heeft hiervoor een tabel (opdracht 1a). Wie sneller is: stappen van 0,25.
+Ik deel nu het werkblad uit en lees de regels voor. Iedereen rekent zelf, in tweetallen: eerst met stappen van 1 seconde (één stap), dan met stappen van 0,5 seconde (twee stappen). Het werkblad heeft hiervoor een tabel (opdracht 1a). Wie sneller is: stappen van 0,25.
 Verwacht: stap 1 s geeft 0 meter (de snelheid begint op 0, dus de eerste stap valt niets), daarna is de snelheid 9,8. Stap 0,5 s geeft 2,45 meter. Leerlingen reageren: "0 meter? Dat kan niet!"
 Volgorde in elke stap: eerst de afstand, met de snelheid van het begin van de stap, dan de nieuwe snelheid. Ik zeg dat nu zonder uitleg; de reden komt op slide 11.
 -->
@@ -102,7 +102,7 @@ Controle: doel 1 bij controle 1, 2 en 3, doel 2 bij controle 4, 5, 6 en 8, doel 
 clicks: 3
 ---
 
-# Tien keer kleiner betekent tien keer meer stappen
+# Wat kost een kleinere tijdstap?
 
 De echte afstand is 4,9 meter.
 
@@ -133,7 +133,7 @@ Dat doe ik nog niet: waarom de fout precies zo groeit (vwo doet dat in opdracht 
 clicks: 1
 ---
 
-# De tijdstap wordt 100 keer kleiner. Hoeveel stappen komen erbij?
+# Tijdstap 100 keer kleiner: wat doet het aantal stappen?
 
 <Keuze :opties="['100 keer zoveel', '10 keer zoveel', '2 keer zoveel', 'Er komen 100 stappen bij']" :goed="0" />
 
@@ -189,8 +189,9 @@ const stappen = [
 </script>
 
 <!--
-UITLEG stap 2 en CONTROLE 4 (0:18 tot 0:23). Doel 2. Eén klik per denkstap; ik zeg de zin op de slide hardop en de klas zegt mee vanaf klik 6. Ik loop de code regel voor regel na en zeg de waarden van plaats en snelheid hardop. Haakt iemand af, dan laat ik de tabel van slide 3 weer zien en ga ik een klik terug. Twee toestanden: plaats en snelheid.
+UITLEG stap 2 en CONTROLE 4 (0:18 tot 0:23). Doel 2. Eén klik per denkstap; ik zeg de zin op de slide hardop en de klas zegt mee vanaf klik 6. Ik loop de code regel voor regel na en zeg de waarden van plaats en snelheid hardop. Haakt iemand af, dan laat ik de tabel van opdracht 1a weer zien en ga ik een klik terug. Twee toestanden: plaats en snelheid.
 Bij klik 1 tot 3: de instellingen, de tijdstap volgt uit het aantal stappen. Bij klik 4 en 5: de twee toestanden. Wisbordvraag na klik 5 (controle 4, doel 2): "Is g = 9.8 een toestand van dit model, ja of nee?" Goed is nee: g blijft gelijk, alleen plaats en snelheid veranderen elke ronde. Bij klik 6 tot 8: ronde 1. Bij klik 9 tot 11: ronde 2. Bij klik 12: de uitvoer.
+Per klik zeg ik: "De zwaartekracht, 9,8, een instelling." "Twee stappen in 1 seconde." "De tijdstap is 1 gedeeld door 2." "De bal is nog niet gevallen." "De snelheid is 0." "Ronde 1 van 2." "Eerst de plaats: 0 keer 0,5 is 0." "Dan de snelheid: 0 plus 9,8 keer 0,5 is 4,9." "Ronde 2." "De plaats: 4,9 keer 0,5 is 2,45." "De snelheid: 4,9 plus 4,9 is 9,8." "Gevallen na 1 seconde: 2,45 meter."
 Bij klik 7 vraag ik: "Welke snelheid gebruik ik, de oude of de nieuwe?" De oude, die van het begin van de stap.
 Waarom dt = 1 / stappen en niet steeds 0.1 optellen: kommagetallen zijn niet precies (C4.3), na tien keer 0.1 optellen is het resultaat niet precies 1. Zo vermijden we dat.
 In Python staat in het geheugen 2.45 en print(round(plaats, 2)) toont 2.45. Bij 10 stappen komt 4.410000000000001 uit; round maakt er 4.41 van.
@@ -200,14 +201,16 @@ In Python staat in het geheugen 2.45 en print(round(plaats, 2)) toont 2.45. Bij 
 clicks: 1
 ---
 
-# Na ronde 2: wat zijn plaats en snelheid?
+# Nu g = 10: wat geldt na ronde 2?
 
-<Keuze :opties="['0 en 4,9', '2,45 en 9,8', '4,9 en 9,8', '2,45 en 4,9']" :goed="1" />
+`stappen = 2`, dus `dt = 0.5`. Geef plaats en snelheid.
+
+<Keuze :opties="['0 en 5', '2,5 en 10', '7,5 en 10', '2,5 en 5']" :goed="1" />
 
 <!--
 CONTROLE 5 (0:23 tot 0:24). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
-Goed is B: plaats 2,45 en snelheid 9,8.
-Wie A kiest, geeft de waarden na ronde 1 (plaats 0, snelheid 4,9). Wie C kiest, rekent de plaats met de nieuwe snelheid (9,8 maal 0,5 is 4,9 erbij): de volgorde is verkeerd. Wie D kiest, heeft de snelheid van ronde 1 genomen.
+Hetzelfde programma, nu met g = 10 en 2 stappen. Goed is B: plaats 2,5 en snelheid 10.
+Wie A kiest, geeft de waarden na ronde 1 (plaats 0, snelheid 5). Wie C kiest, rekent de plaats met de nieuwe snelheid (2,5 en daarna 2,5 plus 5 is 7,5): de volgorde is verkeerd. Wie D kiest, heeft de snelheid van ronde 1 genomen.
 Heeft minder dan 80% het goed, dan laat ik slide 9 nog eens zien, klik 6 tot en met 11, en zeg ik de twee vakjes hardop.
 -->
 
@@ -270,7 +273,7 @@ Heeft minder dan 80% het goed, dan reken ik het samen door met de twee vakjes pl
 clicks: 1
 ---
 
-# Je wilt stappen van 0,001 seconde. Welke regel verander je?
+# Je wilt stappen van 0,001 seconde. Wat verander je?
 
 <div class="regel-vraag">
 <div>
@@ -290,7 +293,7 @@ print(round(plaats, 2))
 </div>
 <div>
 
-<Keuze :opties="['Regel 3: dt = 0.001', 'Regel 1: g = 0.001', 'Regel 6: range(0.001)', 'Regel 2: stappen = 1000']" :goed="3" />
+<Keuze :opties="['dt = 0.001', 'g = 0.001', 'range(0.001)', 'stappen = 1000']" :goed="3" />
 
 </div>
 </div>
@@ -336,24 +339,20 @@ Eindresultaat na stap 4: 0,6 meter. Echt: 0,8. Dezelfde fout als op de aarde.
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2, 4a, 4c en 4d
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo: 1 afmaken, 2 en 3
+- Vwo: 1 afmaken, 2, 4a, 4c, 4d
+- Twee minuten alleen. Vast? Hint, buur, docent
+- Klaar? Havo 4c en 4d, vwo 3 en 4b
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Maak eerst opdracht 1 af. Klaar? Havo: opdracht 4. Vwo: 3 en 4b. Thuis: opdracht 5, vwo ook 3 en 4b.
-
-</div>
+Thuis havo: 5. Thuis vwo: 3, 4b en 5.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 8 voor ongeveer 80% goed ging; anders doe ik eerst opdracht 1 klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (havo opdracht 4, vwo opdracht 3 en 4b).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint achter op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (havo 4c en 4d, vwo opdracht 3 en 4b).
 Wie bij controle 8 onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". De les kan helemaal op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, omdat het opstarten van de computer anders de tijd opeet.
 Opdracht 6 vraagt een computer en is extra voor thuis.
 -->
@@ -362,8 +361,8 @@ Opdracht 6 vraagt een computer en is extra voor thuis.
 
 # Wat neem je mee uit deze les?
 
-1. Tijdstap 10 keer kleiner: effect op stappen en fout?
-2. `g = 1.6`, 2 stappen in 1 s: plaats na stap 2?
+1. De tijdstap wordt 10 keer kleiner. Stappen en fout?
+2. `g = 1.6`, 2 stappen in 1 seconde. Plaats na stap 2?
 3. Een programma begint met `stappen = 10` en `dt = 1 / stappen`. Wat verander je voor stappen van 0,01 s?
 4. Wat snap je nog niet helemaal?
 

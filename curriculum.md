@@ -403,7 +403,7 @@ De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 | --- | --- | --- |
 | R1.1 | [Modellen en simulaties: de werkelijkheid nabouwen](lessen/R-computational-science/R1-modelleren/R1.1-waarom-nabouwen/lesplan.md) | hv |
 | R1.2 | [Een model maken: van metingen naar regels](lessen/R-computational-science/R1-modelleren/R1.2-van-verschijnsel-naar-regels/lesplan.md) | hv |
-| R1.3 | [Stap voor stap in de tijd](lessen/R-computational-science/R1-modelleren/R1.3-stap-voor-stap-in-de-tijd/lesplan.md) | hv |
+| R1.3 | [Een model laten lopen: stap voor stap in de tijd](lessen/R-computational-science/R1-modelleren/R1.3-stap-voor-stap-in-de-tijd/lesplan.md) | hv |
 | R1.4 | [Toeval in een model](lessen/R-computational-science/R1-modelleren/R1.4-toeval-in-een-model/lesplan.md) | hv |
 | R2.1 | [Een epidemie simuleren](lessen/R-computational-science/R2-simuleren/R2.1-een-epidemie-simuleren/lesplan.md) | hv |
 | R2.2 | [Eenvoudige regels, ingewikkeld gedrag](lessen/R-computational-science/R2-simuleren/R2.2-eenvoudige-regels/lesplan.md) | hv |
