@@ -12,7 +12,7 @@ layout: cover
 Wie doet wat?
 
 <!--
-Les L3.1. Vorige les in het thema: L2.2 (DNS). Volgende les: L4.1 (afluisteren, vervalsen en platleggen).
+Les L3.1. Vorige les in het thema: L2.2 (DNS). Volgende les: L4.1 (aanvallen op een netwerk, afluisteren, vervalsen, platleggen).
 Klaarleggen: wisbordjes en stiften, werkblad L3.1 (één per leerling), exit-tickets. Scherm met het venster dat de klas ziet: slide 5 en 10 zijn interactief.
 -->
 
@@ -346,7 +346,7 @@ layout: end
 
 # Wat kan een aanvaller hiermee?
 
-Volgende les: afluisteren, vervalsen en platleggen
+Volgende les: aanvallen op een netwerk, afluisteren, vervalsen, platleggen
 
 <!--
 AFSLUITING (0:49). Vooruitblik op L4.1. Eén server met alles is een mooi doelwit. "Als jij een ander wilt dwarszitten, welke computer kies je?" Ik laat het even hangen.
