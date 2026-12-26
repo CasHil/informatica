@@ -89,24 +89,9 @@ Helpende vragen: "Waarom 20? Waarom 100?" en "Is 13 uur een fout van de sensor, 
 
 **Slide 7, 4 minuten.** De drempel in code, één klik per denkstap. Noem de waarden hardop: bij `licht` 80 en `DREMPEL` 100 is `80 < 100` waar, dus het hartje.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Dit is het knopprogramma van vorige les, maar nu met een getal in plaats van een knop." |
-| 1 | "`DREMPEL` staat bovenaan, met hoofdletters. Dat getal kan ik veranderen zonder de rest aan te raken." |
-| 2 | "`licht` is wat de sensor nu meet, van 0 tot 255. Het display meet dat met zijn eigen lampjes." |
-| 3 | "`licht < DREMPEL`: is het getal kleiner dan mijn grens? Dat is het besluit." |
-| 4 | "Ja: het hartje aan. Nee: het display leeg." |
-| 5 | "`sleep(200)`: vijf keer per seconde kijken is genoeg." |
+De zinnen per klik staan in de notities.
 
-**Slide 12, 3 minuten.** Omrekenen, één klik per stap:
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De sensor geeft 512. Dat ligt tussen 0 en 1023, maar wat zegt dat mij?" |
-| 2 | "Ik wil procent. Keer 100 is 51200. Gedeeld door 1023, het grootste getal van de sensor, is bijna 50,05. Afgerond 50." |
-| 3 | "Dat is een halve draai van de knop: 50 procent. Dat klopt met de schuif van net." |
-
-Zeg erbij: "Waarde gedeeld door het maximum is een deel van het geheel. Keer 100 maakt er procent van."
+**Slide 12, 3 minuten.** Omrekenen, één klik per stap. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -135,7 +120,7 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 6 minuten: werkblad opdracht 1.**
 
-1. Jij doet het voor: zet `print(licht)` in het programma en laat zien waar de getallen verschijnen. Op de micro:bit is dat de seriële console van de editor (nakijken); in de simulatie de gewone uitvoer.
+1. Jij doet het voor: zet `print(licht)` in het programma en laat zien waar de getallen verschijnen. Op de micro:bit klik je na "Send to micro:bit" op "Show serial"; in de simulatie is het de gewone uitvoer.
 2. Samen met de klas: één tweetal laat zijn getallen zien, zonder en met de hand op het display. Kies samen een drempel ertussen; vraag bij aarzeling: "Welk getal ligt tussen donker en licht, en wanneer wil je dat de lamp aangaat?"
 3. Alle tweetallen meten, passen `DREMPEL` in het programma aan en testen opnieuw. De een typt, de ander let op fouten.
 4. Moment 6: iedereen schrijft het getal met de hand erop op het wisbordje. In de simulatie is dat het laagste getal (2).
@@ -144,7 +129,9 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 10 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders doe je opdracht 4a eerst samen.
 
-Iedereen maakt opdracht 2 tot en met 5. Thuis maakt havo opdracht 6 en vwo opdracht 7; wie klaar is, begint daar al aan. De eerste twee minuten werkt iedereen zonder hulp.
+Iedereen maakt opdracht 2 tot en met 5. Thuis maakt havo opdracht 6 en vwo opdracht 7; wie klaar is, begint daar al aan. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints.
+
+Huiswerk, ongeveer 10 minuten, plus wat niet af is. Havo kan opdracht 6c zonder computer op papier maken.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
@@ -189,9 +176,9 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit op slide 14.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Micro:bits met USB-kabels, of computers met `start.py` en `sim_microbit.py` uit M1.1. De afspraken over de simulatie staan in het lesplan van M1.1. Een draaiknop op pin0 is een mooi extra, maar niet nodig.
 - Slide 3, 4 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
-- Het bereik van `display.read_light_level()` (0 tot en met 255) en `pin0.read_analog()` (0 tot en met 1023) en de seriële console voor `print` (bron: BBC micro:bit MicroPython docs, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, en Python Editor user guide, geraadpleegd 2026-12-07). Flikkert het display als lamp en lichtsensor tegelijk, laat de leerling dan alleen `print(licht)` gebruiken.
+- Het bereik van `display.read_light_level()` (0 tot en met 255) en `pin0.read_analog()` (0 tot en met 1023) (bron: BBC micro:bit MicroPython docs, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, geraadpleegd 2026-12-07). De uitvoer van `print` zie je met "Show serial" (bron: micro:bit support, https://support.microbit.org/support/solutions/articles/19000135210, geraadpleegd 2026-12-26). Flikkert het display als lamp en lichtsensor tegelijk, laat de leerling dan alleen `print(licht)` gebruiken.
 - Computers met Python (of python.microbit.org).

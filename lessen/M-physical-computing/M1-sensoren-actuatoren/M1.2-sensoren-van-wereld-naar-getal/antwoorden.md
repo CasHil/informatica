@@ -8,6 +8,8 @@ Ziet een leerling met de hand erop een getal boven de 150, dan dekt de hand de l
 
 **b.** (T1) Eigen antwoord: een drempel tussen de twee getallen. Een drempel dicht bij het donkere getal gaat pas aan als het echt donker is; een drempel dicht bij het lichte getal gaat al aan bij een beetje schaduw. Beide zijn goed.
 
+**c.** (T1) Ja, als de drempel boven het donkere en onder het lichte getal ligt. Bij nee staat de drempel buiten die twee getallen of is het programma niet opnieuw gestart.
+
 In de simulatie met `DREMPEL = 100` (uitgevoerd): hartje bij 0 ms, leeg bij 8000 ms, hartje bij 13000 ms, leeg bij 14000 ms, hartje bij 18000 ms. Dat zijn precies de uren uit opdracht 2a.
 
 ## Opdracht 2
@@ -104,6 +106,8 @@ Een echte sensor heeft zijn eigen verhouding. Die bepaal je met ijken (M1.4).
 **b.** (T2) 40 / 4095 = 0,00977 °C, ongeveer 0,01 °C per stap. Meer bits geven fijnere stappen.
 
 **c.** (I) Een stap is het kleinste verschil dat de computer ziet. Is een stap 0,04 °C, dan kun je geen verschil van 0,00001 °C zien. De extra decimalen lijken nauwkeurig, maar zeggen niets. (De sensor zelf is ook niet zo nauwkeurig; daarover gaat M1.4.)
+
+**d.** (I) Nee. De sensor kan maar 64 verschillende waarden geven en er zijn 101 procenten. Er ontbreken er dus minstens 37. Zo komt 1 procent nooit voor: 0 geeft 0 en 1 geeft al 2.
 
 ## Exit-ticket
 

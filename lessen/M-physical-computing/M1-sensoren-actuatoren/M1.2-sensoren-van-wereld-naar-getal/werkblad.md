@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je laat de computer licht meten en een lamp aanzetten als het donker is.
+
 ## Opdracht 1: meet jouw licht
 
 Dit is het programma van de les, met `print(licht)` erbij. Zet het onder de regels uit `start.py` van vorige les (heb je ze niet meer, vraag ze dan aan je docent).
@@ -27,13 +29,15 @@ Werk je in de simulatie? Zet dan deze drie regels in `start.py`, onder `except I
     sim.stop_na = 24000
 ```
 
-**a.** Start het programma. De getallen die `print` schrijft, staan in de uitvoer (op de micro:bit: de console van de editor). Op de micro:bit: leg je hand op het display en haal hem weer weg. Schrijf het laagste en het hoogste getal op dat je ziet.
+**a.** Start het programma. De getallen die `print` schrijft, staan in de uitvoer. Op de micro:bit klik je daarvoor op "Show serial" onder in de editor. Op de micro:bit: leg je hand op het display en haal hem weer weg. Schrijf het laagste en het hoogste getal op dat je ziet.
 
 laagste getal: ........  hoogste getal: ........
 
-**b.** Kies een drempel voor een nachtlamp, ergens tussen die twee getallen. Pas `DREMPEL` in het programma aan en controleer of het hartje nu op het juiste moment aangaat.
+**b.** Kies een drempel voor een nachtlamp, ergens tussen die twee getallen.
 
 drempel: ........
+
+**c.** Zet jouw drempel bij `DREMPEL` en start opnieuw. Gaat het hartje aan als het donker is? Omcirkel: ja / nee
 
 ## Opdracht 2: de dag en de drempel
 
@@ -90,7 +94,13 @@ def naar_procent(waarde):
     return round(waarde * 100 / 1023)
 ```
 
-Pas de functie aan naar `naar_procent(waarde, maximum)`, zodat hij voor elk maximum werkt. Test hem met deze drie aanroepen en schrijf de uitkomsten op:
+Pas de functie aan naar `naar_procent(waarde, maximum)`, zodat hij voor elk maximum werkt. Schrijf hem hier op.
+
+......................................................
+
+......................................................
+
+Test hem met deze drie aanroepen en schrijf de uitkomsten op:
 
 - `naar_procent(512, 1023)`: ........
 - `naar_procent(128, 255)`: ........
@@ -99,6 +109,10 @@ Pas de functie aan naar `naar_procent(waarde, maximum)`, zodat hij voor elk maxi
 ## Opdracht 5: een drempel in code
 
 **a.** Schrijf een functie `lamp_aan(licht, drempel)` die `True` teruggeeft als het licht kleiner is dan de drempel, en anders `False`.
+
+......................................................
+
+......................................................
 
 **b.** Wat geeft `lamp_aan(meting, 100)` bij elke meting? Schrijf `True` of `False`.
 
@@ -124,9 +138,11 @@ Een oefensensor geeft 0 bij 0 °C en 1023 bij 40 °C. Alles daartussen is gelijk
 
 ......................................................
 
-**c.** Schrijf een functie `naar_graden(waarde)` en controleer er je antwoorden bij a mee.
+**c.** Schrijf een functie `naar_graden(waarde)` en controleer er je antwoorden bij a mee. Zonder computer schrijf je hem op papier en reken je één waarde na.
 
-## Opdracht 7: hoe groot is één stap? (vwo)
+......................................................
+
+## Opdracht 7: hoe groot is één stap? (vwo, extra)
 
 Een sensor die van 0 tot en met 1023 gaat, kent 1024 getallen. Dat zijn 10 bits, want 2¹⁰ = 1024. Tussen 0 en 1023 zitten 1023 stappen.
 
@@ -141,3 +157,24 @@ Een sensor die van 0 tot en met 1023 gaat, kent 1024 getallen. Dat zijn 10 bits,
 **c.** Een leerling print de temperatuur met vijf decimalen. Leg uit waarom dat meestal geen zin heeft. Gebruik het woord "stap".
 
 ......................................................
+
+**d.** Een sensor geeft alleen 0 tot en met 63. Je rekent dat om met `naar_procent(waarde, 63)`. Kan er elk heel getal van 0 tot en met 100 uitkomen? Leg uit.
+
+......................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk in de uitvoer terwijl je de lampjes afdekt. Wat gebeurt er met de getallen?
+- **Opdracht 2, hint 1.** Ga de uren één voor één langs. Stel bij elk uur de vraag uit het programma.
+- **Opdracht 2, hint 2.** Bij b: kijk naar het grootste getal van 0 tot en met 4 uur, en naar 13 uur.
+- **Opdracht 3, hint 1.** Tel hoeveel verschillende antwoorden de sensor kan geven.
+- **Opdracht 4, hint 1.** Doe eerst de som voor 512: keer 100, gedeeld door 1023, dan afronden.
+- **Opdracht 4, hint 2.** Bij c: welk getal in de functie is bij elke sensor anders?
+- **Opdracht 5, hint 1.** Schrijf eerst de vraag uit het programma van opdracht 1 op, met `licht` en `drempel`.
+- **Opdracht 5, hint 2.** Bij c: vergelijk elke meting met 100. Bij welke moet je goed naar het teken kijken?
+- **Opdracht 6, hint 1.** Kijk hoe de formule bij procent werkt. Welk getal hoort nu bij 1023?
+- **Opdracht 6, hint 2.** Bij b: reken andersom. Welke waarde geeft precies 25?
+- **Opdracht 7, hint 1.** Verdeel 40 °C over het aantal stappen.
+- **Opdracht 7, hint 2.** Bij d: tel hoeveel verschillende waarden erin gaan en hoeveel procenten er bestaan.
