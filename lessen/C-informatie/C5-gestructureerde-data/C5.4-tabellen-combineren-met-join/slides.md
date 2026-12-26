@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C5.4 Tabellen combineren met JOIN"
+title: "C5.4 SQL: tabellen combineren met JOIN"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
 ---
 
-# Tabellen combineren
+# SQL: tabellen combineren met JOIN
 
-JOIN: een query (zoekopdracht) over meer tabellen
+Wie haalde welke onvoldoende?
 
 <!--
-Les C5.4. Vorige les: C5.3 Sorteren, tellen en groeperen. Volgende les: C5.5 Practicum: van vraag naar query.
+Les C5.4. Vorige les: C5.3 SQL: sorteren, tellen en groeperen. Volgende les: C5.5 Practicum SQL: van vraag naar query.
 Klaarleggen: wisbordjes en stiften, werkblad C5.4 (één per leerling, opdracht 1 staat bovenaan), exit-tickets.
 De database is schooldb.sql (dezelfde als in C5.1 tot en met C5.3). Voor het zelfstandig werken is papier de norm; een computer is voor thuis.
 -->
@@ -50,11 +50,12 @@ Dan: "Deze vier rijen gebruiken we nu."
 | 17 | 7 | 2 | 4,0 |
 | 24 | 7 | 3 | 5,0 |
 
-Zoek het uit met de andere tabellen. Werkblad, opdracht 1.
+Zoek het in tweetallen uit: werkblad, opdracht 1.
 
 <!--
 ONTDEKKEN (0:03 tot 0:08). Tweetallen, 5 minuten, op papier. Op het werkblad staan ook de tabellen leerlingen en vakken.
 Opdracht: schrijf bij elk van de vier cijfers de voornaam en de naam van het vak. Ik zeg niets over JOIN.
+Klaar? Schrijf bij c je zoekstappen zo op dat een computer ze kan volgen.
 Loop rond en kijk hoe leerlingen zoeken: ze zetten hun vinger op leerling_id en zoeken dat getal in de andere tabel. Dat is precies wat ik straks wil laten zien.
 Vragen die helpen: "Waar zoek je Daan?" "Hoe weet je dat het Daan is?" "Waarom staat Ravi twee keer in je antwoord?"
 Verwacht: Daan Wiskunde, Milan Wiskunde, Ravi Engels, Ravi Informatica.
@@ -64,7 +65,7 @@ Verwacht: Daan Wiskunde, Milan Wiskunde, Ravi Engels, Ravi Informatica.
 clicks: 4
 ---
 
-# Zo zocht je: bij elke rij hoort een partner
+# Hoe zocht je de naam en het vak?
 
 <JoinSpoor />
 
@@ -96,9 +97,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Koppelen: je schrijft een query met JOIN
-- Uitleggen: je zegt wat ON doet
-- Voorspellen: je noemt het aantal rijen
+- Tabellen koppelen met JOIN
+- Uitleggen wat de regel na ON doet
+- Voorspellen hoeveel rijen een JOIN geeft
 
 </Stagger>
 
@@ -125,7 +126,7 @@ WHERE cijfers.cijfer < 5.5;
 UITLEG stap 1 en VOORDOEN (0:12 tot 0:17). Eén nieuw idee: JOIN ... ON. Eén klik per denkstap.
 Bij aankomst (alles): "Dit is de vraag van net: de voornaam erbij, bij de cijfers onder een 5,5."
 Klik 1 (regel 2): "Ik begin bij de tabel waar ik mee start: cijfers. Daar staan de cijfers."
-Klik 2 (regel 3 en 4): "Ik haal er leerlingen bij met JOIN. Maar welke rij hoort bij welke? Dat zeg ik na ON: de leerling_id in cijfers moet gelijk zijn aan de leerling_id in leerlingen. Dat is wat jullie net met je vinger deden."
+Klik 2 (regel 3 en 4): "Ik haal er leerlingen bij met JOIN. Maar welke rij hoort bij welke? Dat zeg ik na ON: de leerling_id in cijfers moet gelijk zijn aan de leerling_id in leerlingen. Dat is wat jullie net met je vinger deden." Ik zeg erbij dat de volgorde aan de twee kanten van = niet uitmaakt.
 Ik loop de query regel voor regel na en zeg de waarden hardop: leerling_id 3 in cijfers, leerling_id 3 in leerlingen: dat is Daan. Wie afhaakt, ziet eerst de gele rijen van slide 4 terug.
 Verbinding: de gele rijen van slide 4 en de ON-regel zijn twee weergaven van hetzelfde zoeken.
 Klik 3 (regel 1): "Nu mag ik kolommen uit allebei de tabellen kiezen. Ik schrijf er de tabelnaam voor, want leerling_id bestaat in twee tabellen."
@@ -221,6 +222,7 @@ CONTROLE 3 (0:23 tot 0:26). Doel 3. Eerst voorspellen: veel leerlingen zeggen 8.
 Goed: A (7). Fenna heeft nog geen cijfers. Er is geen cijfers-rij met leerling_id 8, dus er is geen paar, en dus geen resultaatrij.
 Wie B kiest, ziet de leerlingentabel en negeert de JOIN. Wie C kiest, telt alle cijfers. Wie D kiest, telt de vakken.
 Vraag na de klik: "Waar is Fenna gebleven?" en laat een leerling het zeggen in eigen woorden.
+Vraag daarna: "Er komt een tweede Sam bij, met één cijfer. Hoeveel rijen met Sam zie je dan?" Eén, met 5: de database telt beide Sams bij elkaar. Een voornaam is geen primaire sleutel (C5.1). Hier gaat het goed, omdat elke voornaam één keer voorkomt.
 Dit is een verrassing, geen fout: een JOIN houdt alleen rijen met een partner. Slide 12 zegt het.
 -->
 
@@ -252,7 +254,7 @@ GROUP BY leerlingen.voornaam;
 Fenna krijgt 0. Met `COUNT(*)` kreeg ze 1.
 
 <!--
-UITLEG stap 3, vwo (0:26 tot 0:29). Havo kijkt mee en gaat met opdracht 2 en 3 verder; LEFT JOIN is geen havostof.
+UITLEG stap 3, vwo (0:26 tot 0:29). Havo kijkt mee. LEFT JOIN is geen havostof. In een havoklas sla je deze slide over.
 Bij aankomst (alles): "Dit is dezelfde telling als op slide 11, maar met LEFT JOIN."
 Klik 1 (regel 2 tot 4): "LEFT JOIN: alle rijen van de tabel links (leerlingen), ook zonder partner. De rij zonder partner krijgt lege waarden voor de kolommen van cijfers."
 Klik 2 (regel 1): "Daarom tel ik cijfers.cijfer_id: die is leeg bij Fenna, en COUNT van een kolom telt lege waarden niet. COUNT(*) telt de rij zelf, en dan krijgt Fenna 1."
@@ -263,9 +265,9 @@ Resultaat: 8 rijen, Fenna 0. Havo: zeg dat het bestaat en dat het er is voor als
 clicks: 1
 ---
 
-# Samen: hoeveel rijen geeft 2c op het werkblad?
+# Hoeveel rijen verwacht je bij opdracht 2c?
 
-Welke docent, welk vak en welk cijfer hoort bij Ravi?
+Welke docent, welk vak en welk cijfer horen bij Ravi?
 
 <Keuze :opties="['2', '3', '4', '8']" :goed="1" />
 
@@ -286,20 +288,18 @@ Minder dan 80% goed: 2c samen op het bord opbouwen voor ik de klas loslaat.
 
 - Havo: 3a tot en met 3c, 4a tot en met 4c
 - Vwo: 3b tot en met 3e, 5a tot en met 5c
-- Eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Alleen, op papier, eerst zonder hulp
+- Vast? Lees een hint, dan je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Dan 4d (havo) of 5d (vwo).
 
-Alleen, op papier. Klaar? Dan 4d of 5d.
-
-</div>
+Thuis havo: 3d, 3e en 6. Thuis vwo: 6.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging. Anders doe ik eerst 2c klassikaal op het bord.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (4d of 5d).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (4d of 5d).
 Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan 2c of 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat het aantal rijen klopt?".
 Op papier. Een computer opstarten kost zo drie minuten: dat is huiswerk, met de database van C5.1 tot en met C5.3.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
@@ -311,12 +311,12 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 
 1. Maak af: `FROM cijfers JOIN vakken ON ...`
 2. Wat doet de regel na ON?
-3. Staat Fenna, zonder cijfers, in het resultaat van een JOIN?
+3. Staat Fenna, zonder cijfers, in het resultaat van een JOIN? Waarom?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-1 is doel 1: cijfers.vak_id = vakken.vak_id. 2 is doel 2: de regel zegt welke rijen bij elkaar horen: de sleutel in de ene tabel is gelijk aan de sleutel in de andere. 3 is doel 3: nee, ze heeft geen partner. Vwo: en met LEFT JOIN wel. Ik zeg erbij dat ze bij vraag 3 ook uitleggen waarom.
+1 is doel 1: cijfers.vak_id = vakken.vak_id. 2 is doel 2: de regel zegt welke rijen bij elkaar horen: de sleutel in de ene tabel is gelijk aan de sleutel in de andere. 3 is doel 3: nee, ze heeft geen partner. Vwo: en met LEFT JOIN wel.
 Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 3 goed, dan begin ik C5.5 met één voorbeeld waarbij een JOIN een leerling laat verdwijnen.
 -->
 
