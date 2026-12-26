@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "een-opmerking-die-helpt",
     "titel": "Een opmerking die helpt",
-    "intro": "Sem schreef een programma dat uitrekent hoeveel weken het duurt om een bedrag te sparen. Drie klasgenoten geven een opmerking: A, B en C. Klik op **Volgende** en kijk bij elke opmerking wat Sem ermee kan.",
+    "intro": "Welke opmerking kan de maker echt gebruiken? Sem rekent met zijn programma uit hoeveel weken hij moet sparen, en drie klasgenoten reageren. Klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Een goede opmerking",
@@ -36,7 +36,7 @@
     "dia": 9,
     "slug": "een-code-beoordelen",
     "titel": "Een code beoordelen",
-    "intro": "Iemand beoordeelt het spaarprogramma van Sem op drie criteria: werkt het, is het leesbaar en is het getest? Klik op **Volgende** en kijk hoe elke opmerking is opgebouwd.",
+    "intro": "Hoe beoordeel je code van een ander? Je ziet het spaarprogramma van Sem en opmerkingen over werkt, leesbaar en getest. Klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Beoordelen op drie criteria",
@@ -108,7 +108,7 @@
     "dia": 11,
     "slug": "tips-verwerken",
     "titel": "Tips verwerken",
-    "intro": "Sem kreeg drie tips op zijn spaarprogramma. Bij elke tip kiest hij: overnemen, niet overnemen met een reden, of navragen. Klik op **Volgende** en kijk wat hij besluit.",
+    "intro": "Moet je elke tip overnemen? Sem kreeg drie tips op zijn spaarprogramma. Klik op **Start**, daarna op **Volgende**, en kijk wat hij besluit.",
     "begrippen": [
       {
         "term": "Overnemen, niet overnemen of navragen",
@@ -122,7 +122,7 @@
       },
       {
         "vraag": "Ga naar stap 2. Tip 2 zegt: gebruik een `for`-lus in plaats van `while`. Sem neemt hem niet over. Wat moet hij erbij schrijven?",
-        "antwoord": "Een reden die de beoordelaar kan lezen: hij weet vooraf niet hoeveel weken het worden, dus is `while` hier de goede keuze."
+        "antwoord": "Een reden die de beoordelaar kan lezen: de lus stopt als het doel gehaald is, niet na een vast aantal rondes. Dat zie je aan `while` meteen."
       },
       {
         "vraag": "Ga naar stap 3. Tip 3 zegt dat een naam verwarrend is. Wat doet Sem?",

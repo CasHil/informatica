@@ -39,7 +39,7 @@ Veelgemaakte fouten:
 | tip | besluit | waarom |
 | --- | --- | --- |
 | Regel 12: waarom 10? Een constante `MAX_WEKEN`? | overnemen | Sem moest het zelf ook raden. Dit is herschrijven: de tests blijven gelijk |
-| Gebruik een for-lus in plaats van while | niet overnemen | Je weet vooraf niet hoeveel weken het wordt; daarvoor is `while` (D1.7, D1.8). Zonder "wat ik merkte" is deze tip smaak |
+| Gebruik een for-lus in plaats van while | niet overnemen | De lus stopt als het doel gehaald is, niet na een vast aantal rondes; dat zie je aan `while` meteen (D1.7, D1.8). Zonder "wat ik merkte" is deze tip smaak |
 | Regel 3: de naam is verwarrend | navragen | Welke naam, `weken` of `doel`? En wat verwachtte de beoordelaar? |
 
 Als Sem ook de tip bij werkt overneemt (een melding bij 0 euro), is dat een wens: het gedrag verandert. Eerst afspreken wat eruit moet komen, bijvoorbeeld -1, dan de test `assert weken(50, 0) == -1`, dan de verandering. Daarna alle tests: die slagen, want geen test roept `kan(50, 0)` aan. Toch geeft `kan(50, 0)` nu `True`, want -1 is kleiner dan 10. Kijk dus ook waar `weken` gebruikt wordt: voeg `assert kan(50, 0) == False` toe, pas `kan` aan en doe alle tests opnieuw (D2.4).
@@ -68,6 +68,26 @@ Wat leerlingen vaak vinden bij werkt: tekst waar een getal hoort (een `ValueErro
 ## Opdracht 5
 
 (T2) Een voorbeeld: "Jullie tip bij regel 8 hielp het meest: we wisten niet dat een lege naam het programma liet stoppen. Met jullie invoer konden we de fout meteen naspelen."
+
+## Opdracht 6
+
+**a.** (I) `True`: `weken(50, 0)` geeft -1, en -1 is kleiner dan of gelijk aan 10. Dat klopt niet, want met 0 euro per week haal je het doel nooit.
+
+**b.** (T2) `assert kan(50, 0) == False`
+
+**c.** (T2) Bijvoorbeeld:
+
+```python
+def kan(doel, per_week):
+    aantal = weken(doel, per_week)
+    if aantal >= 0 and aantal <= 10:
+        return True
+    return False
+```
+
+Ook goed: bovenaan `kan` een `if per_week <= 0:` met `return False`.
+
+**d.** (I) Bijvoorbeeld: "Regel 12: ik riep `kan(50, 0)` aan en verwachtte `False`, maar kreeg `True`. Misschien eerst kijken of `weken` -1 geeft?"
 
 ## Exit-ticket
 
