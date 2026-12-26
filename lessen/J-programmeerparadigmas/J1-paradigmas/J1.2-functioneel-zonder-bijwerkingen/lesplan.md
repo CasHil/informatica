@@ -14,7 +14,7 @@ Je geeft een lijst met punten aan een functie en krijgt een nieuwe lijst terug. 
 | **Volgende les** | J1.3 Functies doorgeven: map, filter en reduce |
 | **Voorkennis** | functies met parameters en `return`, een parameter krijgt de waarde (D1.11, D1.12); lijsten, `append` (D1.13); `for` over een lijst (D1.14); `random.randint` (D1.9; `random()` zonder argumenten wordt op slide 10 en 11 in één zin uitgelegd); toestand, imperatief en declaratief, het woord paradigma (J1.1) |
 
-**Aansluiting op de buurlessen.** Gebruik de woorden paradigma, imperatief, declaratief en toestand uit J1.1. Dat een functie een meegegeven lijst kan veranderen, kennen alleen vwo-leerlingen uit D1.13 (opdracht 5); voor havo is het nieuw, en daarmee begint de les. J1.3 gebruikt de woorden zuiver en bijwerking uit deze les.
+**Aansluiting op de buurlessen.** Gebruik de woorden paradigma, imperatief, declaratief en toestand uit J1.1. Dat een functie een meegegeven lijst kan veranderen, kennen alleen vwo-leerlingen uit D1.13 (opdracht 6); voor havo is het nieuw, en daarmee begint de les. J1.3 gebruikt de woorden zuiver en bijwerking uit deze les.
 
 ## Leerdoelen
 
