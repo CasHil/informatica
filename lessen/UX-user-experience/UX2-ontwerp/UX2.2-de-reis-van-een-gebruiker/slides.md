@@ -198,7 +198,7 @@ Noor weet niet hoe lang ze moet wachten.
 
 <!--
 CONTROLE 3 (0:24 tot 0:25). Doel 3. Wisbordjes, tegelijk omhoog.
-Goed is D: het pakt de oorzaak aan en heeft een meetteken (het aantal foute pogingen). Wie A kiest, ontwerpt mooier maar lost de oorzaak niet op. Wie B kiest, werkt na het dalpunt, bij een stap die goed ging. Wie C kiest, zet meer tekst neer die Noor niet leest; het effect is moeilijk te meten.
+Goed is D: het pakt de oorzaak aan en heeft een meetteken (hoeveel testers de wachttijd kunnen noemen). Wie A kiest, ontwerpt mooier maar lost de oorzaak niet op. Wie B kiest, werkt na het dalpunt, bij een stap die goed ging. Wie C kiest, zet meer tekst neer die Noor niet leest; het effect is moeilijk te meten.
 Tweede vraag, op het wisbordje: "'Ze vindt het fijner': is dat een meetteken, ja of nee?" Goed: nee, want je kunt het niet zien of tellen. Zegt iemand ja, dan vraag ik: "Wat zie je in de test?"
 Valt het tegen, dan lopen we slide 11 klik 1 tot en met 3 samen na en vraag ik bij A, B en C: "Wat zie je in de test als dit werkt?"
 -->

@@ -19,7 +19,7 @@ Wat je wilt horen bij het vergelijken: "Mijn lijn zakt ook bij het formulier." H
 | **Voelt** | Balen | Neutraal | Gefrustreerd | Tevreden | Onzeker |
 | **Cijfer** | 2 | 3 | 2 | 4 | 1 |
 
-**b.** Het dalpunt is stap 5 (cijfer 1). De oorzaak in de rij Denkt: hij weet niet of het pakket is aangekomen. Stap 3 (cijfer 2) is het tweede dal; wie dat kiest, heeft een goede tweede keuze maar geen dalpunt: het laagste cijfer wint.
+**b.** Het dalpunt is stap 5 (cijfer 1). De oorzaak in de rij Denkt: hij weet niet of het pakket is aangekomen. Stap 3 (cijfer 2) is het tweede dal; wie dat kiest, heeft een goede tweede keuze maar geen dalpunt: het laagste cijfer wint. Wie zelf ook stap 3 een 1 gaf, kiest stap 3 of stap 5 met een reden.
 
 Ontwerpidee: een automatische mail na het wegbrengen: "Wij hebben je pakket ontvangen, het geld staat binnen vijf werkdagen op je rekening." Effect: op voelen (zekerheid), op denken (hij weet wat er nu gebeurt) en op doen (hij zoekt minder). Meetteken: de tester zegt zonder hulp wat er nu met zijn pakket gebeurt, en kijkt niet meer op de site naar de status.
 
@@ -79,7 +79,7 @@ Dalpunt: stap 5, cijfer 1. De oorzaak zit een stap eerder: bij stap 4 kreeg ze g
 | Voorkennis | Wat is een scenario? | A (een kort verhaal over wat de persona wil doen) |
 | 1 | Noor sluit de pagina en zoekt verder: welke rij? | B (Doet) |
 | 2 | Gevoel van Sam: 4, 3, 5, 2, 4. Dalpunt? | C (stap 4, cijfer 2) |
-| 3 | Welk idee heeft een meetbaar effect? | D (regels naast het vak, fouten tellen) |
+| 3 | Welk idee heeft een meetbaar effect? | D (de wachttijd tonen en tellen wie hem kan noemen) |
 | 4 | Daan stap 3: cijfer en woord | cijfer 1 of 2, gefrustreerd of geërgerd |
 
 De goede letters zijn A, B, C, D en bij moment 4 een eigen antwoord: ze volgen elkaar niet op dezelfde letter.
