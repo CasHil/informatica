@@ -14,7 +14,7 @@ Een woord van zes letters, op zes strookjes, door de handen van een leerling die
 | **Volgende les** | L1.4 Drukte op het netwerk |
 | **Voorkennis** | de reis van een pakketje en dat een router alleen de kop verbinding vervangt (L1.2); een protocol als afspraak over formaat en volgorde (L1.1); een ontvanger vraagt een gemist stuk opnieuw en pakketjes hebben een stuknummer (E1.6); alleen opdracht 5: functies, `while`, `random` (D1.7, D1.10, D1.21) |
 
-**Aansluiting.** In E1.6 vroeg de ontvanger een gemist stuk opnieuw en zette hij met het stuknummer de zin weer in elkaar. Wat daar open bleef: de zender weet niet dat er iets kwijt is, tenzij er een bevestiging komt. Nieuw zijn **bevestiging**, **time-out**, **opnieuw sturen** en de twee protocollen van de laag transport, **TCP** en **UDP**. L1.4 gebruikt het woord venster; deze les niet, want hier stuurt de zender alle stukken tegelijk en wacht daarna. L1.5 rekent op de drie nieuwe woorden en op het idee dat de zender alleen het stuk opnieuw stuurt dat niet bevestigd is.
+**Aansluiting.** In E1.6 vroeg de ontvanger een gemist stuk opnieuw en zette hij met het stuknummer de zin weer in elkaar. Wat daar open bleef: de zender weet niet dat er iets kwijt is, tenzij er een bevestiging komt. Nieuw zijn **bevestiging**, **time-out**, **opnieuw sturen** en de twee protocollen van de laag transport, **TCP** en **UDP**. L1.5 voert het woord venster in; deze les gebruikt het niet, want hier stuurt de zender alle stukken tegelijk en wacht daarna. L1.5 rekent op de drie nieuwe woorden en op het idee dat de zender alleen het stuk opnieuw stuurt dat niet bevestigd is.
 
 ## Leerdoelen
 
@@ -63,11 +63,11 @@ Vraag daarna mondeling (E1.6): "Een pakketje heeft een stuknummer. Waarvoor is d
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 tot 6 | Zonder terugmelding weet de zender niet of er iets kwijt is: de bevestiging | De woorden time-out en TCP |
-| 1 | 8 | Bevestiging, time-out en opnieuw sturen herstellen een kwijt stuk | Hoe lang de time-out is, het venster (L1.4) |
+| 1 | 8 | Bevestiging, time-out en opnieuw sturen herstellen een kwijt stuk | Hoe lang de time-out is, het venster (L1.5) |
 | 2 | 10 | Ook een bevestiging kan zoekraken. De zender ziet het verschil niet en stuurt opnieuw; de ontvanger gooit het dubbele stuk weg | De volgorde van aankomst |
 | 3 | 13 en 14 | TCP bevestigt en stuurt opnieuw, UDP stuurt en vergeet. Je kiest wat bij de toepassing past | De details van TCP en UDP |
 
-**Slides 3 tot 6, 11 minuten: het kanaalspel.** Groepjes van drie: zender (Z), kanaal (K) en ontvanger (O). Z en O zien elkaar niet en praten niet; alleen K geeft strookjes door. Zeg tot slide 6 niets over bevestigen of opnieuw sturen.
+**Slides 3 tot 6, 11 minuten: het kanaalspel.** Groepjes van drie: zender (Z), kanaal (K) en ontvanger (O). Z en O zitten met hun rug naar elkaar, K zit ernaast en geeft de strookjes door. Z en O praten niet. Blijft er een tweetal over, dan is O ook K. Blijft er één leerling over, dan leest die in een groepje de kanaalkaart voor. Zeg tot slide 6 niets over bevestigen of opnieuw sturen.
 
 1. Deel per groepje een kanaalkaart, strookjes papier en voor Z het woord van ronde 1 uit (zie Materiaal).
 2. Ronde 1, 3 minuten: Z schrijft zes strookjes met nummer en letter, zoals `3 N`, en geeft ze één voor één aan K. K kijkt per strookje naar het volgende getal op de kaart: bij 1 of 2 legt K het weg, anders geeft K het aan O. O vult de tabel op het werkblad in. Het woord is daarna bijna nooit compleet; dat is de bedoeling.
@@ -143,7 +143,7 @@ Wie bij controle 1, 2 of 3 onder de 80% zat, maakt de eerste minuten met jou opd
 
 1. Wat doet de zender als hij geen bevestiging krijgt? (doel 1: hij wacht de time-out af en stuurt het stuk opnieuw)
 2. Zes stukken. Stuk 2 en de bevestiging van stuk 4 raken zoek. Hoeveel stukken verstuurt de zender in totaal? (doel 2: 8)
-3. Noem een toepassing die UDP gebruikt. Waarom? (doel 3: bijvoorbeeld videobellen of een online spel; wachten is erger dan een gat)
+3. Een app laat elke seconde zien waar de bus rijdt. TCP of UDP? Waarom? (doel 3: UDP, de volgende plek komt al)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 1 goed … %. Vraag 2: 8 … %, 7 … %, 6 … %. Vraag 3: UDP met reden … %, TCP … %. Wie 7 schrijft, telt het stuk bij de verloren bevestiging niet mee. Heeft minder dan 80% vraag 2 goed, begin L1.4 dan met één extra telopgave.
@@ -179,5 +179,5 @@ Na de les: vraag 1 goed … %. Vraag 2: 8 … %, 7 … %, 6 … %. Vraag 3: UDP 
   - Kaart C (SERVER, daarna SCHERM): 5 6 1 1 6 4 | 3 6 1 3 1 6 4 1 4 1 1 3 4 1 3 1 3 3 1 3 4 1 4 4. In ronde 1 zijn strookje 3 en 4 kwijt (S E _ _ E R).
   - Meer groepjes? Geef twee groepjes dezelfde kaart met een ander woord.
 - Een computer met Python voor opdracht 5 (thuis).
-- Vereenvoudiging: echt TCP stuurt meerdere stukken tegelijk met een venster (L1.4) en bevestigt het hoogste stuknummer dat zonder gat is aangekomen, niet elk stuk apart. Bronnen: W. Eddy (2022), Transmission Control Protocol (TCP), RFC 9293; J. Postel (1980), User Datagram Protocol, RFC 768 (https://www.rfc-editor.org/rfc/rfc9293, geraadpleegd 2026-12-08).
+- Vereenvoudiging: echt TCP stuurt meerdere stukken tegelijk met een venster (L1.5) en bevestigt het hoogste stuknummer dat zonder gat is aangekomen, niet elk stuk apart. Bronnen: W. Eddy (2022), Transmission Control Protocol (TCP), RFC 9293; J. Postel (1980), User Datagram Protocol, RFC 768 (https://www.rfc-editor.org/rfc/rfc9293, geraadpleegd 2026-12-08).
 - Videobellen en online spellen gebruiken vaak UDP, niet altijd. Noemt iemand een uitzondering, bespreek die dan bij slide 14.

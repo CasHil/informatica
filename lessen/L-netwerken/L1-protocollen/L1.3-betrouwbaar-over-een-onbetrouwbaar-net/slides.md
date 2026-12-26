@@ -43,7 +43,8 @@ layout: statement
 Drie spelers: zender, kanaal en ontvanger. Het kanaal raakt soms iets kwijt.
 
 <!--
-ONTDEKKEN (0:04 tot 0:14). Groepjes van drie: zender (Z), kanaal (K) en ontvanger (O). Ze zitten in een rij, K in het midden. Z en O zien elkaar niet en praten niet: ze kunnen alleen strookjes doorgeven via K.
+ONTDEKKEN (0:04 tot 0:15). Groepjes van drie: zender (Z), kanaal (K) en ontvanger (O).
+Z en O zitten met hun rug naar elkaar, K zit ernaast en geeft de strookjes door. Z en O praten niet. Blijft er een tweetal over, dan is O ook K. Blijft er één leerling over, dan leest die in een groepje de kanaalkaart voor.
 Ik deel per groepje een kanaalkaart uit (voor K) en geef Z het woord van ronde 1 (op een briefje). Dat woord heeft zes letters. De groepjes hebben verschillende woorden.
 Op het werkblad staat bovenaan "Ontdekken" met een tabel voor de ontvanger en ruimte voor ronde 2.
 -->
@@ -135,7 +136,7 @@ Klik 2: stuk 2 raakt kwijt. De ontvanger heeft vijf stukken en een gat.
 Klik 3: de ontvanger bevestigt de vijf stukken die hij heeft. Het gat blijft een gat.
 Klik 4: bij stuk 2 komt niets. De zender wacht een tijdje: dat is de time-out. Daarna stuurt hij alleen stuk 2 opnieuw.
 Klik 5: stuk 2 komt aan, de ontvanger bevestigt, het woord is compleet. Zeven stukken verstuurd, zes nodig.
-Wat hier nog niet aan bod komt: wat er gebeurt als een bevestiging zoekraakt (volgende stap), hoe lang de time-out duurt en hoeveel stukken tegelijk onderweg mogen zijn (L1.4).
+Wat hier nog niet aan bod komt: wat er gebeurt als een bevestiging zoekraakt (volgende stap), hoe lang de time-out duurt en hoeveel stukken tegelijk onderweg mogen zijn (L1.5).
 -->
 
 ---
@@ -294,12 +295,12 @@ Huiswerk: havo opdracht 4 en 5a tot en met 5g, vwo opdracht 5. Zonder computer d
 
 1. Wat doet de zender zonder bevestiging?
 2. Zes stukken: stuk 2 en de bevestiging van stuk 4 raken zoek. Hoeveel stukken verstuurt de zender?
-3. Noem een toepassing die UDP gebruikt. Waarom?
+3. Een app toont elke seconde de bus. TCP of UDP?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 Hij wacht (time-out) en stuurt het stuk opnieuw. 2 Zes plus stuk 2 en stuk 4 opnieuw is 8. 3 Bijvoorbeeld videobellen of een online spel: een stukje dat te laat komt is niets meer waard, wachten is erger dan een gat.
+Antwoorden: 1 Hij wacht (time-out) en stuurt het stuk opnieuw. 2 Zes plus stuk 2 en stuk 4 opnieuw is 8. 3 UDP: de volgende plek van de bus komt al, dus opnieuw sturen heeft geen zin. Vraag erbij: waarom?
 Vraag 1 hoort bij doel 1, vraag 2 bij doel 2, vraag 3 bij doel 3. Na de les noteer ik per vraag het percentage goed. Wie 7 schrijft, telt het stuk bij de verloren bevestiging niet mee: de zender weet niet dat dat stuk wel aankwam. Heeft minder dan 80% vraag 2 goed, dan begin ik L1.4 met één extra telopgave.
 -->
 

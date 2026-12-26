@@ -45,12 +45,12 @@ Veelgemaakte fouten: de worpen in een andere volgorde gebruiken (de reeks van 15
 
 | toepassing | TCP of UDP | reden |
 | --- | --- | --- |
-| een bestand downloaden | TCP | één byte die mist maakt het bestand stuk |
-| videobellen | UDP | een stukje beeld dat te laat komt, is niets meer waard; wachten is erger dan een gat |
-| een e-mail versturen | TCP | er mag geen woord kwijt |
-| een online spel | UDP | de positie van een halve seconde geleden hoeft niet meer opnieuw |
+| een werkstuk inleveren | TCP | één byte die mist maakt het bestand stuk |
+| live meekijken met een wedstrijd | UDP | een stukje beeld dat te laat komt, is niets meer waard; wachten is erger dan een gat |
+| een betaling doen | TCP | er mag niets kwijt |
+| een walkietalkie-app | UDP | geluid dat te laat komt, heeft geen zin meer |
 
-**b.** (T2) Bevestigen en opnieuw sturen kosten tijd. Een stukje informatie dat na een halve seconde alsnog aankomt, is voor een spel waardeloos: het volgende stukje is al onderweg.
+**b.** (T2) Bevestigen en opnieuw sturen kosten tijd. Een stukje beeld dat na een halve seconde alsnog aankomt, is bij live meekijken niets meer waard: het volgende stukje is al onderweg.
 
 Veelgemaakte fouten: "UDP is sneller" als enige reden (dat is waar, maar het gaat om waarom je het gat accepteert); alles TCP kiezen omdat het "veiliger" is (betrouwbaar is niet hetzelfde als beveiligd, dat komt in L4).
 
@@ -114,5 +114,5 @@ Goed is elk antwoord dat zegt dat het laatste bericht nooit zeker is. In de prak
 
 1. (R) Doel 1. De zender wacht een tijd (de time-out) en stuurt het stuk opnieuw. Veelgemaakte antwoorden: "hij stopt" of "hij stuurt het hele woord opnieuw".
 2. (T1) Doel 2. 6 + stuk 2 opnieuw + stuk 4 opnieuw = **8**. Hij weet niet dat stuk 4 wel was aangekomen. Veelgemaakte antwoorden: 7 (het stuk bij de verloren bevestiging niet meegeteld) en 6 (alleen de eerste keer).
-3. (T2) Doel 3. Bijvoorbeeld videobellen of een online spel: een stukje dat te laat komt, is niets meer waard, dus wachten is erger dan een gat. Veelgemaakte antwoorden: "TCP, want betrouwbaar is altijd beter" of "UDP, want sneller" zonder reden.
+3. (T2) Doel 3. UDP: de volgende plek van de bus komt er al aan, dus een oude plek opnieuw sturen heeft geen zin. Veelgemaakte antwoorden: "TCP, want betrouwbaar is altijd beter" of "UDP, want sneller" zonder reden.
 4. Open vraag, geen label. Noteer wat leerlingen zeggen en gebruik het aan het begin van L1.4.

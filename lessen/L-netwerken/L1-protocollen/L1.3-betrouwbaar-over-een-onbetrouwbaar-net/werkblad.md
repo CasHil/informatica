@@ -90,12 +90,12 @@ TCP bevestigt elk stuk en stuurt opnieuw bij verlies. UDP stuurt en vergeet.
 
 | toepassing | TCP of UDP | reden |
 | --- | --- | --- |
-| een bestand downloaden | | |
-| videobellen | | |
-| een e-mail versturen | | |
-| een online spel | | |
+| een werkstuk inleveren | | |
+| live meekijken met een wedstrijd | | |
+| een betaling doen | | |
+| een walkietalkie-app | | |
 
-**b.** Leg uit waarom TCP voor een online spel niet altijd handig is.
+**b.** Leg uit waarom TCP voor live meekijken niet altijd handig is.
 
 ..................................................................
 
@@ -204,5 +204,5 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 2.** Bij f: de ontvanger krijgt twee keer de letter A. Is dat dezelfde?
 - **Opdracht 5, hint 1.** Kijk wanneer `bevestigd` waar is. Wat moet daarvoor gelukt zijn?
 - **Opdracht 5, hint 2.** Bij f: tel in een lus de uitkomsten bij elkaar op. Deel daarna.
-- **Opdracht 6, hint 1.** Stel dat de zender de bevestiging ook bevestigt. Wie twijfelt er nu?
+- **Opdracht 6, hint 1.** Kijk na jouw afspraak wie er nog iets niet zeker weet.
 - **Opdracht 6, hint 2.** Kijk steeds naar het allerlaatste bericht van je afspraak.
