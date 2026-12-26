@@ -120,7 +120,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Berekenen welk deel een machine overneemt
-- Drie uitkomsten voor vrije uren onderscheiden
+- Zeggen wat er met vrije uren gebeurt
 - Uitleggen waarom percentages over banen verschillen
 
 </Stagger>
@@ -175,6 +175,7 @@ CONTROLE 1 (0:16 tot 0:17), doel 1. Alle bordjes gaan tegelijk omhoog.
 Goed: C (10 van 40 is 25%).
 Wie A kiest, noemt het aantal uren als procent. Wie B kiest, rekent 12 van 40 (de uren van de hele taak, niet wat overgenomen wordt). Wie D kiest, rekent 10 van 12: het deel van één taak.
 Bij een fout antwoord vraag ik: "Welk getal staat bovenaan, welk onderaan?" De overgenomen uren staan bovenaan, alle uren onderaan.
+Daarna mondeling, ja of nee: "Een collega helpt Noor met schappen vullen. Is dat automatisering?" (nee) En: "De kassa neemt 10 van de 12 scanuren over. Is het deel van Noors uren dan 10 van 12?" (nee, 10 van 36)
 Heeft minder dan 80% het goed, dan doe ik slide 9 opnieuw met een ander getal: 6 uur van 30 is 20%.
 -->
 
@@ -288,6 +289,7 @@ clicks: 1
 CONTROLE 3 (0:27 tot 0:28), doel 3. Alle bordjes gaan tegelijk omhoog.
 Goed: D. De andere drie vragen kunnen later nuttig zijn, maar ze zeggen niets over hoe het getal is gemaakt.
 Wie A kiest, stelt een bronvraag: nuttig, maar de eerste vraag gaat over de telwijze. Wie B kiest, kijkt naar de tijd. Dat is ook een goede vraag (voor wanneer geldt het?), maar hij gaat niet over wat het getal betekent. Wie C kiest, vraagt naar bereik, niet naar inhoud.
+Daarna mondeling: "De drempel is 50%. Is een beroep met 40% dan in gevaar?" (nee)
 Heeft minder dan 80% het goed, dan doe ik slide 14 nog eens, klik 1 tot en met 3, met de vraag "Wat telde hier als in gevaar?"
 -->
 
@@ -297,7 +299,7 @@ clicks: 1
 
 # Samen: een bibliotheek met uitleenpalen
 
-Een uitleenpaal neemt werk aan de balie over: van 10 naar 2 uur. De baan heeft 36 uur. Schrijf op je wisbordje welk deel de paal overneemt.
+Werkblad opdracht 2. Een uitleenpaal neemt werk aan de balie over: van 10 naar 2 uur. De baan heeft 36 uur. Schrijf op je wisbordje welk deel de paal overneemt.
 
 <v-click>
 
@@ -336,9 +338,9 @@ Ik loop rond en begin bij wie bij controle 1 of 3 twijfelde. Ik vraag naar de aa
 
 # Wat neem je mee uit deze les?
 
-Een bakker werkt 40 uur. Bestellen kost 8 uur. Een app neemt er 6 over.
+Een bakker werkt 40 uur, waarvan 8 uur bestellen. Een app neemt 6 uur over. Schrijf op je briefje, met je naam.
 
-1. Welk deel van de uren neemt de app over?
+1. Welk deel van alle uren neemt de app over?
 2. Noem de drie uitkomsten. Bij één: wie wint, wie verliest?
 3. "Een kwart van de banen verdwijnt." Wat vraag je eerst?
 

@@ -14,7 +14,7 @@ Noor werkt 36 uur in een supermarkt, en er komen zelfscankassa's. Is ze haar baa
 | **Volgende les** | Q1.3 Nieuws, filterbubbels en democratie |
 | **Voorkennis** | winnaar en verliezer (ook onder niet-gebruikers) en neveneffect uit [Q1.1](../Q1.1-winnaars-en-verliezers/lesplan.md); wat de techniek kan tegenover wat mensen ervan maken ([F2.1](../../../F-interactie/F2-maatschappelijke-aspecten/F2.1-hoe-techniek-ons-contact-veranderde/lesplan.md)); procenten en delen uit de onderbouw |
 
-**Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6 en 14. Een rekenmachine mag. De les bouwt op winnaar, verliezer en neveneffect uit Q1.1 en op kan en vinden uit F2.1. Alle getallen zijn voorbeeldgetallen, behalve de twee onderzoeken op slide 13. De economie als geheel (inflatie, belasting) en voorspellen (Q1.4) komen niet aan bod.
+**Voor de les.** De les is op papier, zonder computer; alleen jij bedient slide 6 en 14. Een rekenmachine mag. De les bouwt op winnaar, verliezer en neveneffect uit Q1.1 (de routeapp) en op kan en vinden uit F2.1 (de les over contact). Alle getallen zijn voorbeeldgetallen, behalve de twee onderzoeken op slide 13. De economie als geheel (inflatie, belasting) en voorspellen (Q1.4) komen niet aan bod.
 
 ## Leerdoelen
 
@@ -166,7 +166,7 @@ Na de les: vraag 1 goed … % (75%, het deel van de taak … %), vraag 2 goed �
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4 en zeg: "Alleen opdracht 1." De hints staan achteraan. Slide 6 en 14 zijn interactief: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 6 dient doel 1 en slide 14 doel 3.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4, gevouwen zodat alleen opdracht 1 te zien is. De rest gaat open bij slide 16. De hints staan achteraan. Slide 6 en 14 zijn interactief: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 6 dient doel 1 en slide 14 doel 3.
 - Wisbordjes, briefjes voor het exit-ticket, bord voor het turven, een rekenmachine per leerling.
 - Alle getallen op de slides en het werkblad zijn voorbeeldgetallen, behalve de twee percentages op slide 13.
 - **Bronnen voor slide 13** (bron: Frey en Osborne, Technological Forecasting and Social Change 114 (2017), pp. 254–280, https://doi.org/10.1016/j.techfore.2016.08.019; Arntz, Gregory en Zierahn, OECD Working Paper 189 (2016), https://doi.org/10.1787/5jlz9h56dvq7-en; geraadpleegd 2026-12-07): een onderzoek van Carl Benedikt Frey en Michael Osborne, "The future of employment" (2013, later gepubliceerd in Technological Forecasting and Social Change), dat voor de Verenigde Staten op ongeveer 47% van de banen met een hoge kans op automatisering kwam; en een studie van Melanie Arntz, Terry Gregory en Ulrich Zierahn voor de OECD (2016), die uitging van taken binnen banen en voor 21 OECD-landen op gemiddeld ongeveer 9% kwam. Zeg "ongeveer": Frey en Osborne tellen een kans boven 0,7 als hoog risico; Arntz, Gregory en Zierahn tellen een kans boven 70% als hoog automatiseerbaar. De les werkt ook als je ze weglaat: de acht beroepen op slide 14 dragen het idee. Zet geen onderzoeker neer als fout: de onderzoeken beantwoorden een andere vraag.

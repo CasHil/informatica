@@ -126,7 +126,7 @@ Vwo ook: wat moet er in de samenleving veranderen zodat "andere taken" vaker geb
 
 Een krant onderzoekt zes beroepen. Jij bedenkt per beroep welk deel van de uren een programma kan overnemen.
 
-**a.** Kunnen alle zes "in gevaar" zijn, terwijl gemiddeld maar de helft van de uren kan? Laat het zien of leg uit waarom niet.
+**a.** Je kiest zelf de drempel. Kunnen alle zes "in gevaar" zijn, terwijl gemiddeld maar de helft van de uren kan? Laat het zien of leg uit waarom niet.
 
 ...........................................................................................
 
@@ -143,7 +143,7 @@ Een krant onderzoekt zes beroepen. Jij bedenkt per beroep welk deel van de uren 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Denk aan machines die je in winkels hebt gezien. Wat doen die?
-- **Opdracht 1, hint 2.** Bij c: kijk in de simulatie naar de bovenste balk. Wie moet er bij de kassa zijn?
+- **Opdracht 1, hint 2.** Bij c: kijk in de simulatie naar de bovenste balk. Wat kan een zelfscankassa niet alleen?
 - **Opdracht 2, hint 1.** Vergelijk in de tabel de twee kolommen. In welke rij verandert het getal?
 - **Opdracht 2, hint 2.** Bij c: volg de drie stappen in het kader. Welke uren horen onderaan?
 - **Opdracht 3, hint 1.** Denk bij elke uitkomst aan drie mensen: de medewerker, de baas en de bezoeker.
