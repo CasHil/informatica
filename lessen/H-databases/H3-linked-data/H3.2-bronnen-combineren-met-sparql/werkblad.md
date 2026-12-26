@@ -97,7 +97,7 @@ Schrijf de query zonder de `PREFIX`-regel, en daarna de uitkomst.
 
 .........................................................................................................
 
-**c.** (havo) Geef de namen van de clubs waar leerlingen uit klas4b spelen. Mag een naam twee keer in de uitkomst staan?
+**c.** (havo) Geef de namen van de clubs waar leerlingen uit klas4b spelen. Komt een naam twee keer in de uitkomst? Leg uit waarom.
 
 .........................................................................................................
 
@@ -192,7 +192,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 0, hint 1.** Zoek eerst in de tabel Clubs welke clubs in Utrecht liggen.
 - **Opdracht 1, hint 1.** Welk ding ken je niet? Daar komt een `?` met een naam.
-- **Opdracht 1, hint 2.** Bij b: het nieuwe patroon gebruikt `speeltBij` en dezelfde `?club`.
+- **Opdracht 1, hint 2.** Bij b: welk predicaat zegt waar iemand speelt? Welke variabele uit a heb je weer nodig?
 - **Opdracht 2, hint 1.** Begin bij het patroon met de meeste vaste delen. Welke feiten passen daarop?
 - **Opdracht 2, hint 2.** Neem elk antwoord mee naar het volgende patroon. Past er niets, dan valt de rij weg.
 - **Opdracht 3, hint 1.** Zoek je een naam? Dan heb je een patroon met `ex:naam` nodig.
@@ -200,6 +200,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 1.** Bij a: gebruik twee keer dezelfde `?plaats`.
 - **Opdracht 4, hint 2.** Bij b: je hebt een patroon voor de naam en een voor `aantalLeden` nodig.
 - **Opdracht 5, hint 1.** Elk patroon wordt een eigen kopie van de tabel `triples`.
-- **Opdracht 5, hint 2.** Bij b: begin met `FROM triples AS c WHERE c.predicaat = 'ligtIn'`.
+- **Opdracht 5, hint 2.** Bij b: begin met `FROM triples AS c`. De `WHERE` met `c.predicaat = 'ligtIn'` komt pas na de twee `JOIN`s.
 - **Opdracht 6, hint 1.** Krijg je een foutmelding? Kijk of elk patroon met een punt eindigt.
 - **Opdracht 7, hint 1.** Een patroon vindt alleen feiten die er staan. Welk feit zou hier moeten staan?

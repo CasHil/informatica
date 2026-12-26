@@ -48,7 +48,7 @@ Waarom dit ertoe doet: gemeenten, musea en kennisbanken publiceren gegevens als 
 
 Het langste stuk uitleg achter elkaar is slide 7 en 8: 6 minuten, waarin de klas voorspelt en meeschrijft.
 
-> **Loopt de les uit?** Sla slide 13 en 14 over. Laat opdracht 3c en 4 thuis maken. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 13 en 14 over. Zeg dan bij slide 12: "In de query staat nergens een bron. De gedeelde adressen doen het werk." Laat opdracht 3c en 4 thuis maken. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -72,9 +72,9 @@ Vraag daarna mondeling: "Wat deed `SELECT` in SQL, en wat deed `WHERE`?" (C5.2: 
 
 **Slide 3, 3 minuten.** In tweetallen op kladpapier: welke leerlingen spelen bij een club in Utrecht? (leerling7 en leerling9.) Zeg nog niets over patronen.
 
-**Slide 4, 4 minuten.** De namen staan in een andere bron, bij de school: Daan en Yara. Vraag: "Hoe vaak moest je zoeken, en wat nam je mee van de ene stap naar de andere?"
+**Slide 4, 3 minuten.** De namen staan in een andere bron, bij de school: Daan en Yara. Vraag: "Hoe vaak moest je zoeken, en wat nam je mee van de ene stap naar de andere?"
 
-**Slide 5, 1 minuut.** "Een vraag is een feit met een gat. `?club ligtIn utrecht` is een feit waarin de club ontbreekt." Noem nu pas de woorden patroon en variabele.
+**Slide 5, 2 minuten.** "Een vraag is een feit met een gat. `?club ligtIn utrecht` is een feit waarin de club ontbreekt." Noem nu pas de woorden patroon en variabele.
 
 **Slide 7, 3 minuten.** Laat eerst voorspellen welke feiten op `?club ligtIn utrecht` passen. Klik 1: "Ik loop alle feiten langs. Past het feit, dan komt de waarde van `?club` in de tabel. Rijnoord en domtoren passen; zwaluwen niet, want dat ligt in Houten."
 
@@ -144,8 +144,8 @@ Wie bij controle 4 of 5 fout had, maakt eerst met jou opdracht 2. Vraag tijdens 
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam:
 
 1. Schrijf het patroon: welke leerlingen wonen in Zeist? (doel 2; `?leerling ex:woontIn ex:zeist .`)
-2. Wat levert `?l ex:speeltBij ?c . ?c ex:ligtIn ex:zwolle .` op met `SELECT ?c`? (doel 1; ijsselstreek)
-3. Welke variabele koppelt, en waarom werkt dat? (doel 3; `?c`: dezelfde waarde op twee plekken, en beide bronnen gebruiken hetzelfde adres)
+2. Wat levert `?l ex:speeltBij ?c . ?l ex:woontIn ex:zwolle .` op met `SELECT ?c`? (doel 1; ijsselstreek)
+3. Welke variabele koppelt, en waarom werkt dat? (doel 3; `?l`: het eerste patroon komt van de club, het tweede van de school, en beide gebruiken `ex:leerling5`)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Er komt geen les meer in thema H. Heeft minder dan 80% vraag 3 goed, herhaal slide 10, klik 3 dan als je het werkblad terugbespreekt.
@@ -176,8 +176,8 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit bij slide 15: het verklapt anders de ontdekking.
 - Kladpapier voor slide 3 en 4.
 - Slide 7, 10 en 13 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
-- In één map op de computer van de docent, en voor opdracht 5 en 6 ook bij de leerlingen: `sparql.py`, `school.ttl`, `club.ttl`, `gemeente.ttl`, `vraag.rq` en `naar_sql.py`. Alles werkt offline met Python 3.11 of nieuwer, zonder iets te installeren.
+- Zet de map vóór de les in de leeromgeving, ook voor opdracht 5 en 6. In één map op de computer van de docent en bij de leerlingen: `sparql.py`, `school.ttl`, `club.ttl`, `gemeente.ttl`, `vraag.rq` en `naar_sql.py`. Alles werkt offline met Python 3.11 of nieuwer, zonder iets te installeren.
 - `sparql.py` is een kleine SPARQL-machine voor de les. Het kent `PREFIX`, `SELECT` (ook `DISTINCT` en `*`), patronen, `FILTER` met één vergelijking, `ORDER BY` en `LIMIT`; geen `OPTIONAL`, `UNION` of `GROUP BY`. De foutmeldingen wijken af van echte SPARQL-machines.
 - Opdracht 7 gebruikt Wikidata en is niet offline te controleren. Probeer de query zelf voordat je hem uitdeelt.
 - Bron: W3C, SPARQL 1.1 Query Language (2013).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.

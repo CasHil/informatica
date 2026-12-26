@@ -166,7 +166,7 @@ ex:leerling9 ex:woontIn ex:zeist .
 SELECT ?x WHERE { ?x ex:woontIn ex:utrecht . }
 ```
 
-<Keuze :opties="['1', '2', '3', '5']" :goed="1" />
+<Keuze :opties="['1', '2', '3', '4']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:19 tot 0:20). De klas houdt de wisbordjes tegelijk omhoog. Doel 1. Gegevens: de vier regels op de slide. Goed: B, twee rijen (leerling12 en leerling7).
@@ -233,7 +233,7 @@ SELECT ?leerling ?club WHERE {
 <!--
 CONTROLE 3 (0:26 tot 0:27). De klas gebruikt de wisbordjes. Doel 3. Goed: D. ?club staat in beide patronen.
 Wie A kiest, kiest de variabele die maar op één plek staat. Wie B kiest, ziet geen verschil tussen variabele en predicaat. Wie C kiest, kiest een vast adres. Dat is een patroon met een vaste waarde, geen koppeling. (Gegevens van slide 3. De tabel heeft twee rijen.)
-Ik vraag door: "Waarom werkt het als beide bronnen ex:rijnoord schrijven?" (dezelfde adressen, zoals in H3.1).
+Ik vraag door: "Waarom moet in beide feiten precies ex:rijnoord staan?" (hetzelfde adres is hetzelfde ding, zoals in H3.1).
 Heeft minder dan 80% het goed, dan laat ik slide 10, klik 3, nog eens zien.
 Controle 3b, mondeling: "Is ex:utrecht een variabele, ja of nee? En ?club?" Goed: nee, en ja. Een variabele begint met een vraagteken.
 -->
@@ -253,7 +253,7 @@ Klik 1: "?leerling speeltBij ?club. Feiten van de club. Vier spelers."
 Klik 2: "?club ligtIn ?plaats. Ook de club. Rijnoord en Zwaluwen en IJsselstreek."
 Klik 3: "?plaats inProvincie provincieUtrecht. Nu de gemeente: Zwolle valt weg, die ligt in Overijssel. Dus Mees valt af."
 Klik 4: "?leerling naam ?naam. Nu de school. Drie namen: Daan, Yara en Noor. Mees is al bij klik 3 afgevallen."
-Ik zeg: "In de query staat nergens school, club of gemeente. De gedeelde adressen doen het werk. Voeg ik morgen een vierde bron toe die ex:utrecht gebruikt, dan telt die vanzelf mee."
+Ik zeg: "In de query staat nergens school, club of gemeente. De gedeelde adressen doen het werk."
 De tabel krijgt bij elke klik een kolom erbij.
 -->
 
@@ -315,13 +315,13 @@ Wie bij controle 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 
 # Wat neem je mee uit deze les?
 
 1. Schrijf het patroon: welke leerlingen wonen in Zeist?
-2. Wat levert dit op? `?l ex:speeltBij ?c . ?c ex:ligtIn ex:zwolle .` (SELECT ?c)
+2. Wat levert dit op? `?l ex:speeltBij ?c . ?l ex:woontIn ex:zwolle .` (SELECT ?c)
 3. Welke variabele koppelt, en waarom werkt dat?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoord 1 (doel 2): ?leerling ex:woontIn ex:zeist . Antwoord 2 (doel 1): ijsselstreek, één rij. Antwoord 3 (doel 3): ?c, want dezelfde variabele op twee plekken betekent dezelfde waarde, en het werkt omdat beide bronnen hetzelfde adres gebruiken.
+Antwoord 1 (doel 2): ?leerling ex:woontIn ex:zeist . Antwoord 2 (doel 1): ijsselstreek, één rij. Antwoord 3 (doel 3): ?l. Het eerste patroon komt uit de clubgegevens, het tweede uit de schoolgegevens. Het werkt omdat beide bronnen hetzelfde adres gebruiken: ex:leerling5.
 Na de les noteer ik per vraag het percentage goed en fout. Dit is het laatste exit-ticket van thema H. Heeft minder dan 80% vraag 3 goed, dan herhaal ik de les over variabelen kort bij het inleveren van het werkblad.
 -->
 
