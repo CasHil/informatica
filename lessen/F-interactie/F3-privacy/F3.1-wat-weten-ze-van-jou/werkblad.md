@@ -1,10 +1,12 @@
-# Werkblad F3.1: Wat weten ze van jou?
+# Werkblad F3.1: Wat apps en websites over jou weten
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert wat iemand uit jouw gegevens kan halen, en hoe zeker dat is.
+
 ## Opdracht 1: Daan, laag voor laag
 
-Je krijgt drie lagen gegevens over Daan (16).
+Je docent laat drie soorten gegevens over Daan (16) zien. Elke soort is een laag.
 
 **a.** Schrijf na elke laag één zin op: wat weet je nu over Daan?
 
@@ -16,7 +18,7 @@ Je krijgt drie lagen gegevens over Daan (16).
 | 2 plekken erbij | | |
 | 3 aankopen erbij | | |
 
-**c.** Wat valt je op aan je cijfers?
+**c.** Schrijf in één zin wat je opvalt aan je cijfers.
 
 ...........................................................................................
 
@@ -28,13 +30,13 @@ Je krijgt drie lagen gegevens over Daan (16).
 
 | ik zie | dus | hoe zeker? |
 | --- | --- | --- |
-| Station Noord, elke werkdag om 7:41 | | |
-| Bibliotheek, elke dinsdag om 16:00 | | |
-| Supermarkt, zondag: glutenvrij brood | | |
+| 1. Station Noord, elke werkdag om 7:41 | | |
+| 2. Bibliotheek, elke dinsdag om 16:00 | | |
+| 3. Supermarkt, zondag: glutenvrij brood | | |
 
-**b.** Welke van de drie conclusies is het minst zeker? ........
+**b.** Schrijf het nummer van de minst zekere conclusie op. ........
 
-**c.** Leg uit waarom.
+**c.** Leg in één zin uit waarom.
 
 ...........................................................................................
 
@@ -42,7 +44,7 @@ Je krijgt drie lagen gegevens over Daan (16).
 
 Yara's profiel: ze is op werkdagen om 7:41 op station Noord, ze zit dinsdag om 16:00 in de bibliotheek en iemand in haar huis eet glutenvrij.
 
-**a.** Vul de tabel in.
+**a.** Schrijf per rij wat die kan doen, en of dat fijn of vervelend is voor Yara.
 
 | wie ziet het profiel? | wat kan die ermee? | fijn of vervelend voor Yara? waarom? |
 | --- | --- | --- |
@@ -58,7 +60,7 @@ Yara's profiel: ze is op werkdagen om 7:41 op station Noord, ze zit dinsdag om 1
 
 ...........................................................................................
 
-## Opdracht 4: anoniem? (vwo)
+## Opdracht 4: anoniem? (vwo, of als je klaar bent)
 
 Een bedrijf bewaart de plekken van zes gebruikers. Er staan geen namen bij, alleen een nummer. Over Noor weet je dit: ze was maandag om 8:00 op het station, dinsdag om 16:00 in de bibliotheek en woensdag om 19:00 in de sporthal.
 
@@ -71,17 +73,17 @@ Een bedrijf bewaart de plekken van zes gebruikers. Er staan geen namen bij, alle
 | 5 | school | school | sporthal | zwembad |
 | 6 | station | bibliotheek | thuis | winkelcentrum |
 
-**a.** Welke gebruikers passen bij het eerste gegeven (ma 8:00, station)? ................
+**a.** Schrijf de nummers op van wie maandag om 8:00 op het station was. ................
 
-**b.** Welke gebruikers passen er nog als je het tweede gegeven erbij neemt (wo 19:00, sporthal)? ................
+**b.** Wie van hen was ook woensdag om 19:00 in de sporthal? ................
 
-**c.** Welk nummer is Noor, als je alle drie de gegevens gebruikt? ................
+**c.** Gebruik nu ook dinsdag. Welk nummer is Noor? ................
 
-**d.** Iemand zegt: "Er staat geen naam bij, dus het is anoniem." Klopt dat? Leg uit.
+**d.** Iemand zegt: "Er staat geen naam bij, dus het is anoniem." Klopt dat? Leg uit in een of twee zinnen.
 
 ...........................................................................................
 
-**e.** Het bedrijf wil het moeilijker maken om iemand te herkennen. Noem een aanpassing aan de gegevens. Wat kost die aan bruikbaarheid?
+**e.** Het bedrijf wil het moeilijker maken om iemand te herkennen. Noem een aanpassing aan de gegevens. Wat kan het bedrijf daarna minder goed?
 
 ...........................................................................................
 
@@ -89,7 +91,7 @@ Een bedrijf bewaart de plekken van zes gebruikers. Er staan geen namen bij, alle
 
 Denk aan gisteren. Je hoeft dit niet in te leveren: het gaat over jezelf.
 
-**a.** Schrijf in je schrift vijf sporen op die je achterliet zonder iets te typen, zoals een pas, een app of een camera.
+**a.** Schrijf in je schrift vijf dingen op die gisteren iets over jou opsloegen zonder dat je iets typte, zoals een pas, een app of een camera. Dat zijn jouw sporen.
 
 **b.** Schrijf bij elk spoor wie het kan bewaren.
 
@@ -97,7 +99,7 @@ Denk aan gisteren. Je hoeft dit niet in te leveren: het gaat over jezelf.
 
 ## Opdracht 6: tabel of tekst, en een voorspelling
 
-**a.** Zet bij elk gegeven een **G** (gestructureerd: een vaste vorm, zoals een kolom) of een **O** (ongestructureerd: vrije tekst, beeld of geluid).
+**a.** Schrijf bij elk gegeven een **G** (gestructureerd: een vaste vorm, zoals een kolom) of een **O** (ongestructureerd: vrije tekst, beeld of geluid).
 
 | gegeven | G of O |
 | --- | --- |
@@ -111,10 +113,26 @@ Denk aan gisteren. Je hoeft dit niet in te leveren: het gaat over jezelf.
 
 ...........................................................................................
 
-**c.** Waarom zegt geen van de drie gegevens dat alleen?
+**c.** Waarom kun je dat niet uit één van de drie gegevens halen?
 
 ...........................................................................................
 
 **d.** Wat gaat er mis als de winkel deze voorspelling als zeker behandelt? Geef een voorbeeld.
 
 ...........................................................................................
+
+**e.** (extra) Kan een nieuw gegeven de kans ook kleiner maken? Verzin er een en leg uit.
+
+...........................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 2, hint 1.** Kijk hoe vaak iets gebeurt. Is het elke week of één keer?
+- **Opdracht 2, hint 2.** Vraag bij elke regel: kan het ook iets anders betekenen?
+- **Opdracht 3, hint 1.** Bedenk eerst wat deze ontvanger zelf wil.
+- **Opdracht 4, hint 1.** Streep in de tabel de gebruikers weg die niet passen.
+- **Opdracht 4, hint 2.** Voor d: kijk hoe je bij c Noor vond. Wat had je daarvoor nodig?
+- **Opdracht 6, hint 1.** Bij a: past het gegeven in een kolom van een tabel?
+- **Opdracht 6, hint 2.** Bij e: welk nieuw gegeven zou jou aan de voorspelling laten twijfelen?

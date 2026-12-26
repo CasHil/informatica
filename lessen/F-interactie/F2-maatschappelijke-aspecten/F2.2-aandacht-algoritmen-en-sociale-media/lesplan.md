@@ -1,4 +1,4 @@
-# Lesplan F2.2: Aandacht, algoritmen en sociale media
+# Lesplan F2.2: Hoe sociale media je aandacht vasthouden
 
 Je kiest twee onderwerpen en de feed doet de rest. Na acht rondes gaat nog maar een kwart van de berichten over jouw keuze, want ophef houdt je langer vast. Zet je het doel anders, dan verandert de hele feed. De leerlingen ontdekken waarom een gratis app op kijktijd stuurt. Ze onderzoeken wat er over filterbubbels te bewijzen is en verdedigen een eigen standpunt.
 
@@ -11,8 +11,8 @@ Je kiest twee onderwerpen en de feed doet de rest. Na acht rondes gaat nog maar 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F2.1 Hoe techniek ons contact veranderde |
-| **Volgende les** | F3.1 Wat weten ze van jou? |
-| **Voorkennis** | F2.1: de drie vragen snelheid, bereik en blijvendheid, en het onderscheid tussen wat de techniek kan en wat mensen ervan vinden of maken. Verder alleen ervaring met een feed |
+| **Volgende les** | F3.1 Wat apps en websites over jou weten |
+| **Voorkennis** | F2.1 (contact vroeger en nu): de drie vragen snelheid, bereik en blijvendheid, en het onderscheid tussen wat de techniek kan en wat mensen ervan vinden of maken. Verder alleen ervaring met een feed |
 
 Kranten en televisie verdienden ook al aan de aandacht van hun publiek. Nieuw is hoe precies en hoe snel een feed per persoon stuurt; zeg dat bij slide 10.
 
@@ -52,7 +52,7 @@ Het langste stuk uitleg achter elkaar is slide 13 en 14: 5 minuten, met op slide
 - Goed: C (chat); in F2.1 was dat blijvendheid 3.
 - B (sms): de sms staat bij jullie, niet bij een bedrijf. Herhaal de drie niveaus van blijvendheid. A of D: pak de kaarten van F2.1 erbij.
 
-Brug: "Bij chat ziet een bedrijf wat er gebeurt. Vandaag: wat doet een bedrijf met wat het ziet?" Tweede vraag, uit C1.1: "Wat is het verschil tussen gegevens en informatie?" (gegevens zijn losse feiten, informatie beantwoordt een vraag). Kijktijd is een gegeven.
+Brug: "Bij chat ziet een bedrijf wat er gebeurt. Vandaag: wat doet een bedrijf met wat het ziet?" Tweede vraag, uit C1.1 (wat zijn gegevens): "Wat is het verschil tussen gegevens en informatie?" (gegevens zijn losse feiten, informatie beantwoordt een vraag). Kijktijd is een gegeven.
 
 Had bij het exit-ticket van F2.1 minder dan 80% vraag 3 goed, laat de klas dan eerst twee zinnen sorteren in kan en vinden.
 
@@ -75,33 +75,21 @@ Had bij het exit-ticket van F2.1 minder dan 80% vraag 3 goed, laat de klas dan e
 
 Voor wie verder is: kies ook Ophef als interesse. Dan past bij beide doelen 98 tot 99%, met 44 tegen 28 seconden kijktijd. Vraag: "Wanneer vallen de twee doelen samen?" (als wat je kiest ook is wat je vasthoudt).
 
-Zeg bij slide 4 letterlijk: "Dit model neemt aan dat ophef iedereen langer vasthoudt. Of dat echt zo is, is onderzocht en niet overal gevonden. Het laat zien wat een doel kan doen, niet wat een echte app doet." Dat is kan tegenover vinden uit F2.1.
-
 **Slides 13 en 14, 5 minuten.** Een filterbubbel is een claim: je kunt hem toetsen. Laat op slide 13 de klas een meting noemen. Slide 14 geeft onderzoek dat ervoor en ertegen pleit, even zwaar; zeg niet wie gelijk heeft.
 
-**Slide 10, 1 minuut.** De app is gratis, maar adverteerders betalen voor je aandacht. Sluit af met een wisbordvraag (moment 2): "Een app is gratis te downloaden. Heeft die app een verdienmodel, ja of nee?" (ja: de app verdient aan advertenties).
+**Slide 10, 1 minuut.** De app is gratis, maar adverteerders betalen voor je aandacht. Sluit af met een wisbordvraag (moment 2): "Een gratis spelletje zit vol reclame. Wie betaalt de maker: jij, de adverteerder of niemand?" (de adverteerder).
 
 ## Voordoen (hardop denken)
 
 **Slide 11, 3 minuten.** Wat levert tien minuten langer kijken op? Rekenvoorbeeld: elke halve minuut een advertentie, 0,2 cent per advertentie. De klas zegt vóór elke klik het getal.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Een uur is zestig minuten. Elke halve minuut een advertentie: 120 advertenties." |
-| 2 | "120 keer 0,2 cent is 24 cent per dag, bij een uur kijken." |
-| 3 | "Tien minuten langer is twintig advertenties: 4 cent. Dat lijkt niets." |
-| 4 | "Maar het zijn een miljoen gebruikers: 40 000 euro, elke dag. Daarom wil een app dat jij blijft." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij dat echte bedragen verschillen per app en per land.
 
 **Slide 16, 3 minuten.** Een ander voorbeeld, zodat je je eigen mening over feeds niet geeft: "Mag een snoepwinkel snoep bij de kassa zetten?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wie raakt het? De klant, vooral kinderen. De winkel. De ouder die nee moet zeggen." |
-| 2 | "Sterkste argument ervoor: niemand dwingt je iets te kopen." |
-| 3 | "Sterkste argument ertegen: een kind kan zich slecht verweren tegen snoep op ooghoogte, en de winkel weet dat." |
-| 4 | "Wat weet ik niet? Of kinderen er echt meer door kopen. Dat kan ik meten, en mijn standpunt hangt er deels van af." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -110,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Je kijkt kort naar een bericht. Wat doet de feed? | B (laat er minder van zien) | 1 | Loop de lus van slide 8 door met een getal erbij |
-| 2 | 10 | Een app is gratis. Heeft die een verdienmodel, ja of nee? | Ja (verdient aan advertenties) | 1 | Vergelijk met een gratis krant vol advertenties |
+| 2 | 10 | Gratis spelletje vol reclame: wie betaalt de maker? | De adverteerder | 1 | Vergelijk met een gratis krant vol advertenties |
 | 3 | 12 | Vijf minuten langer: wat verdient de app extra? | C (2 cent) | 1 | Nog een som: 3 minuten (6 advertenties, 1,2 cent) |
 | 4 | 15 | Welke zin kun je met onderzoek toetsen? | B (minder verschillende onderwerpen) | 2 | Sorteer twee zinnen: één te meten, één mening |
 | 5 | 17 | Standpunt: J, V of N | geen goed antwoord; tel | 3 | Kiest iedereen hetzelfde, verdedig dan de andere kant |
@@ -119,7 +107,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, C: draait de lus om. D: denkt aan het andere doel van slide 5. A: denkt dat het bericht wordt gewist.
-- Moment 2, nee: denkt dat "gratis voor de gebruiker" betekent dat niemand betaalt. Vraag: "Wie betaalt dan voor de app?"
+- Moment 2, niemand: denkt dat gratis betekent dat niemand betaalt. Jij: denkt aan geld uit je eigen zak. Vraag: "Waar komt de reclame vandaan?"
 - Moment 3, A (1 cent): rekent 5 advertenties. B (10 cent): rekent 1 cent per advertentie. D (20 cent): rekent 100 advertenties.
 - Moment 4, C ("gevaarlijk"): zegt niet voor wie en hoe je dat meet. A of D: een mening of een norm.
 - Moment 6, A, B of C: argumenten ervoor. Vraag: "Wat zou de andere kant antwoorden?"
@@ -148,13 +136,13 @@ Het huiswerk kost ongeveer 4 minuten. Vraag bij elk standpunt: "Wat is het sterk
 
 **Slide 20, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Een app stuurt op kijktijd. Wat verandert er in je feed, en waarom? (doel 1)
+1. Een app stuurt op kijktijd. Wat zie je dan, en waarom? (doel 1)
 2. Is een filterbubbel een feit? Hoe toets je dat? (doel 2)
 3. Wat is je standpunt nu, met een argument ervoor en ertegen? (doel 3)
 
 Bij vraag 3 beoordeel je alleen de redenering; hetzelfde of een ander standpunt dan bij moment 5 mag allebei. Na de les: vraag 1 lus en verdienmodel … %. Vraag 2 claim met meting … %, "een feit" … %. Vraag 3 met tegenargument … %. Heeft minder dan 80% vraag 2 goed, begin F3.1 dan met twee zinnen die de klas sorteert: één te meten, één mening.
 
-**Slide 21.** Vooruitblik: de app weet wat je kijkt, omdat hij het meet. Wat bedrijven nog meer van je weten, komt in F3.
+**Slide 21.** Vooruitblik: de app weet wat je kijkt, omdat hij het meet. Wat bedrijven nog meer van je weten, komt in F3 (privacy).
 
 ## Differentiatie havo/vwo
 
@@ -179,14 +167,14 @@ Bij vraag 3 beoordeel je alleen de redenering; hetzelfde of een ander standpunt 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) met de argumentkaarten (één per leerling).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Voor jou: een computer met beamer.
 - Slide 4 en 5 tonen de interactieve feedsimulatie. Bedien die in het venster dat de klas ziet, niet in de presentatorweergave. Spring je direct naar slide 4 of 5, kies dan bovenaan eerst het juiste doel.
 - De simulatie gebruikt een eenvoudig model: acht rondes, zes onderwerpen, vaste getallen. Het is geen model van een echt platform. Ook de bedragen in de som zijn rekenvoorbeelden. Er komen geen echte personen of platformnamen in de les.
 - Echte platforms gebruiken meer signalen dan kijktijd (likes, delen, wie je volgt), en niet elke app verdient aan advertenties. Zeg dat als een leerling het inbrengt.
-- Bronnen (geraadpleegd 6 december 2026, nog niet in een primaire bron nagelopen; kijk ze na voordat je ze noemt):
-  - Het woord filterbubbel komt van Eli Pariser (2011).
-  - Flaxman, Goel en Rao (2016, Public Opinion Quarterly): wie nieuws via sociale media leest, ziet verder uit elkaar liggend nieuws, maar ook meer andere standpunten.
-  - Dubois en Blank (2018, Information, Communication & Society): de meeste mensen gebruiken veel bronnen; de echokamer wordt overdreven.
-  - Onderzoek uit 2023 rond de Amerikaanse verkiezingen van 2020 (Science en Nature, met Meta): een andere volgorde van de feed veranderde na enkele maanden geen meetbare standpunten. Critici wijzen op de korte duur en op aanpassingen die Meta zelf deed.
-  - Of ophef iedereen langer vasthoudt, is gemengd onderzocht; het model gebruikt het als aanname.
+- Het model neemt aan dat ophef iedereen langer vasthoudt. Dat is niet vast bewezen.
+- Bronnen (nagekeken op 26 december 2026):
+  - Het woord filterbubbel komt van Eli Pariser, [The Filter Bubble](https://search.worldcat.org/title/682892628) (2011).
+  - Flaxman, Goel en Rao (2016) en Dubois en Blank (2018): zie de tabel bij Misconcepties.
+  - [Guess e.a. (2023, Science)](https://doi.org/10.1126/science.abp9364): rond de Amerikaanse verkiezingen van 2020 kregen gebruikers drie maanden een andere volgorde in hun feed. Hun standpunten veranderden niet meetbaar. [Critici](https://www.umass.edu/news/article/team-led-umass-amherst-debunks-research-showing-facebooks-news-feed-algorithm-curbs) wijzen op aanpassingen die Meta zelf tijdens de proef deed.
 - Digital Services Act: Verordening (EU) 2022/2065, art. 38, https://eur-lex.europa.eu/eli/reg/2022/2065/oj, geraadpleegd 8 december 2026.

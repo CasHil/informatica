@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "het-algoritme-van-een-feed",
     "titel": "Het algoritme van een feed",
-    "intro": "Een **algoritme** kiest welke berichten je in een feed ziet, en leert van wat jij doet. Kies boven het doel: zo lang mogelijk laten kijken, of geven wat jij koos. Klik op **Volgende** voor een ronde van tien berichten; je interesses zijn donker, en met een tik op een naam wissel je.",
+    "intro": "Wie bepaalt wat jij in je feed ziet? Een **algoritme** kiest de berichten; donkere namen zijn jouw interesses. Kies boven een doel en klik op **Start** en **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Kies het doel **zo lang mogelijk kijken**. Welk onderwerp komt na acht rondes het meest voor? Voorspel het en klik dan door tot het einde.",
@@ -48,7 +48,7 @@
     "slug": "filterbubbel",
     "titel": "Filterbubbel",
     "stappen": 4,
-    "intro": "De feed van een kijker in vier rondes: acht berichten uit zes onderwerpen. De kijker klikt alleen op games en op één muziekbericht; die berichten zijn omrand. Klik op **Volgende** en kijk wat er met de variatie gebeurt.",
+    "intro": "Hoe ziet deze feed er na vier rondes uit? De kijker klikt alleen op games en één muziekbericht. Klik op **Start** en tel de onderwerpen.",
     "begrippen": [
       {
         "term": "Algoritme van een feed",
