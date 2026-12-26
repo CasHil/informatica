@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je ontdekt wat er misgaat met een lange lijst en hoe je hem beter opzet.
 
-In deze lijsten komt elke naam maar één keer voor. In het echt kies je een nummer als sleutel, zoals lid_id.
+In deze lijsten hebben twee verschillende mensen of dingen nooit dezelfde naam. In het echt kies je een nummer als sleutel, zoals lid_id.
 
 ## Opdracht 1: wat gaat er mis in de uitleenlijst?
 
@@ -234,7 +234,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 2.** Maak een tabel voor het ding waar de gekke kolom bij hoort.
 - **Opdracht 3, hint 1.** Een rij gaat over één bezoek. Zeg bij elke kolom "de ... van het bezoek".
 - **Opdracht 3, hint 2.** De kolommen die gek klinken: zijn die van het dier of van de eigenaar?
-- **Opdracht 3, hint 3.** Begin met drie tabellen: `bezoeken`, `dieren` en `eigenaren`.
+- **Opdracht 3, hint 3.** Maak eerst de tabel `bezoeken`. Welke kolommen klonken daar goed?
 - **Opdracht 4, hint 1.** Sam doet twee activiteiten. Hoeveel rijen heeft Sam dan nodig?
 - **Opdracht 4, hint 2.** Over welke dingen gaat de nieuwe tabel: deelnemer, hut of activiteit?
 - **Opdracht 5, hint 1.** Zeg bij elke kolom: "de ... van de rij". Klinkt er een gek?
@@ -243,5 +243,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 2.** Begin met `nr`. Elk nummer staat maar één keer in de lijst.
 - **Opdracht 7, hint 1.** Stel dat de prijs volgend jaar stijgt. Wat moet er op de oude bestelling staan?
 - **Opdracht 7, hint 2.** Bij b: wat moet je allemaal doen als een lid een boek leent?
+- **Opdracht 7, hint 3.** Bij c: `SELECT lid_id, COUNT(*) FROM ... GROUP BY ...;` `GROUP BY` maakt één groep per lid, `COUNT` telt de rijen in die groep.
 - **Opdracht 8, hint 1.** Zoek in de lijst wie de eigenaar is bij bezoek 4.
 - **Opdracht 8, hint 2.** Hoeveel dieren heeft die eigenaar?

@@ -18,7 +18,7 @@
 
 **Nieuwe woorden.** **Redundantie**: hetzelfde feit staat op meer dan één plek. **Normaliseren**: een tabel zo opdelen dat elk feit op één plek staat. **Eén waarde per cel.** **De test "de ... van de ..."**: is een kolom een eigenschap van waar de rij over gaat, of van iets anders? Een "ding" is een entiteit uit H1.1. "Anomalie" noem je alleen. De namen eerste, tweede en derde normaalvorm staan alleen in de vwo-opdracht 6.
 
-**Namen als sleutel.** De lijsten gebruiken namen als sleutel om kort te blijven, terwijl de klas in H1.2 leerde dat een naam geen goede sleutel is. Zeg vooraf (slide 14) dat elke naam hier maar één keer voorkomt en dat je in het echt een nummer kiest; het werkblad zegt het ook. De bieb krijgt op slide 5 (klik 3) nummers: dat zijn de vier tabellen die H1.5 bouwt.
+**Namen als sleutel.** De lijsten gebruiken namen als sleutel om kort te blijven, terwijl de klas in H1.2 leerde dat een naam geen goede sleutel is. Zeg vooraf (slide 14): "In deze lijsten hebben twee verschillende mensen of dingen nooit dezelfde naam." In het echt kies je een nummer; het werkblad zegt het ook. De bieb krijgt op slide 5 (klik 3) nummers: dat zijn de vier tabellen die H1.5 bouwt.
 
 ## Leerdoelen
 
@@ -79,7 +79,7 @@ Vraag daarna mondeling, uit C5.4 (tabellen combineren met JOIN): "Hoe zet je twe
 
 Vraag: "Alle drie komen door hetzelfde. Waardoor?" Een leerling zegt dat verschillende dingen door elkaar staan, en dat gegevens dubbel staan.
 
-**Slide 5, 2 minuten: werkblad opdracht 1d.** De tweetallen zetten letters onder de kolommen die bij hetzelfde ding horen (1 minuut). Klik 1 toont de vier groepen in kleur, klik 2 de vier tabellen. Laat een leerling uitleggen waarom `klas` en `mentor` samen een tabel krijgen. Vraag: "Hoe weet je nu welk lid bij uitlening 4 hoort?" Klik 3: met een nummer, zoals in C5.1.
+**Slide 5, 2 minuten: werkblad opdracht 1d.** De tweetallen zetten letters onder de kolommen die bij hetzelfde ding horen (1 minuut). Klik 1 toont de vier groepen in kleur, klik 2 de vier tabellen. Laat een leerling uitleggen waarom `klas` en `mentor` samen een tabel krijgen. Vraag: "Bij uitlening 4 staat Noor. Wat als er twee leden Noor heten?" Dan weet je niet welke Noor. Klik 3: een nummer, zoals in C5.1.
 
 **Slide 6.** "Elke tabel gaat over één soort ding." Een leerling zegt het in eigen woorden. Zeg dan: "Dit knippen heet normaliseren."
 
@@ -91,7 +91,7 @@ Vraag: "Alle drie komen door hetzelfde. Waardoor?" Een leerling zegt dat verschi
 
 ## Voordoen (hardop denken)
 
-**Slide 14, 5 minuten.** De pizzeria: `bestellingen(bestel_id, klant, adres, pizza, prijs)`. Zeg vooraf: "Hier komt elke naam maar één keer voor. In het echt kies je een nummer." Eén klik per denkstap, steeds met de zin "de ... van de bestelling".
+**Slide 14, 5 minuten.** De pizzeria: `bestellingen(bestel_id, klant, adres, pizza, prijs)`. Zeg vooraf: "In deze lijsten hebben twee verschillende mensen of dingen nooit dezelfde naam. In het echt kies je een nummer." Eén klik per denkstap, steeds met de zin "de ... van de bestelling".
 
 De zinnen per klik staan in de notities.
 
@@ -110,37 +110,29 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 4 | 16 | Welke tabellen horen bij de concertkaartjes? | C | 3 | Opdracht 3a en 3b klassikaal |
 | 4b | 16 | Mondeling: je haalt de kolom `mentor` uit de uitleenlijst zodat hij niet dubbel staat. Is dat normaliseren, ja of nee? | Nee (je raakt de mentor kwijt; de kolom krijgt een eigen tabel) | 3 | Terug naar slide 6: elke tabel gaat over één soort ding, er gaat niets verloren |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, A: de leerling denkt dat wissen alleen dat kaartje raakt. C: verwart wat dubbel staat (Zee) met wat één keer staat (Wolk). D: telt kaartjes.
-- Moment 2, A, B of C: het lijstje blijft in de cel staan. Vraag: "Staan er nu twee waarden in één cel?"
-- Moment 3, B of C: de leerling doet de test niet. D: denkt dat de sleutel er niet bij hoort.
-- Moment 1b, ja: de leerling denkt dat elke waarde die vaker voorkomt dubbel is. Moment 4b, ja: de leerling ziet weghalen voor splitsen aan.
-- Moment 4, A: het adres staat nog bij het kaartje. B: concert en datum hangen aan de bezoeker. D: het kaartje verwijst nergens meer naar. Vraag: "Kun je kaart 3 nog teruglezen?"
-
 **Slide 15, 3 minuten: werkblad opdracht 2a tot en met 2d.** De klas zegt de test, jij klikt. Klik 1: de trainer hoort bij de sport. Klik 2: twee tabellen; lees samen inschrijving 5 terug. Zegt een leerling dat Sam nog twee keer staat: "Klopt, en dat mag. In `inschrijvingen` is Sam een verwijzing, geen feit over Sam."
 
-**Slide 16, 3 minuten: controle 4 en opdracht 2e.** Eén minuut stil nadenken met de test, dan de wisbordjes. Daarna schrijft iedereen de tabellen op.
+**Slide 16, 3 minuten: controle 4 en opdracht 2e.** Eerst stil nadenken met de test en de tabellen opschrijven bij 2e, dan de wisbordjes.
 
 ## Zelfstandig werken
 
 **Slide 17, 11 minuten.** Begin pas als moment 3 en 4 goed gingen. Vertel:
 
-- Havo: opdracht 3 en 4. Vwo: opdracht 3 en 6a tot en met 6c.
+- Havo: opdracht 3. Vwo: opdracht 3 en 6a tot en met 6c.
 - De eerste twee minuten werkt iedereen alleen. Hulp: eerst je buur, dan de docent.
-- Klaar: opdracht 5, dan 8. Wat af is, kijk je rondlopend na; er komt geen cijfer.
+- Klaar: havo opdracht 4, vwo opdracht 8. Wat af is, kijk je rondlopend na; er komt geen cijfer.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
-| 3 | Dierenarts: drie tabellen uit één lijst | in de les | in de les | havo 7, vwo 5 |
-| 4 | Zomerkamp: één waarde per cel, dan splitsen | in de les | thuis | 4 |
+| 3 | Dierenarts: drie tabellen uit één lijst | in de les | in de les | havo 11, vwo 5 |
+| 4 | Zomerkamp: één waarde per cel, dan splitsen | klaar, anders thuis | thuis | 4 |
 | 5 | Is deze tabel goed? | thuis | extra | |
 | 6a tot en met 6c | Wat bepaalt wat? | niet | in de les | 6 |
 | 6d en 6e | Normaalvormen | niet | thuis | |
 | 7 | Soms mag het dubbel | thuis | thuis | |
 | 8 | Extra: goed geknipt? | als je klaar bent | als je klaar bent | 5 |
 
-**Huiswerk.** Havo: opdracht 5 en 7, ongeveer 15 minuten. Vwo: opdracht 4, 6d, 6e en 7, ongeveer 25 minuten. Wie opdracht 3 niet af heeft, maakt 3e en 3f thuis.
+**Huiswerk.** Havo: opdracht 4, 5 en 7, ongeveer 20 minuten. Vwo: opdracht 4, 6d, 6e en 7, ongeveer 25 minuten. Wie opdracht 3 niet af heeft, maakt 3e en 3f thuis.
 
 Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 3a tot en met 3c. Vraag bij elke kolom: "Zeg de test hardop." Vraag bij opdracht 3 en 4: "Hoe controleer je dat je niets kwijt bent?"
 
@@ -160,7 +152,7 @@ Na de les: vraag 2 goed … %, `patiënt` weggehaald … %, `kamer` laten staan 
 
 - **Havo:** de test en het splitsen (opdracht 3 en 4).
 - **Vwo:** opdracht 6: pijlen tussen kolommen en de namen eerste, tweede en derde normaalvorm. Een kolom die van een deel van een sleutel van twee kolommen afhangt (6d) is nieuw.
-- **Sneller klaar:** opdracht 5 (5e controleert de tabellen van H1.3), dan opdracht 8.
+- **Sneller klaar:** havo opdracht 4, vwo opdracht 8.
 - **Meer steun nodig:** opdracht 3a tot en met 3c samen, kolom voor kolom met de test.
 
 ## Misconcepties
@@ -173,11 +165,12 @@ Na de les: vraag 2 goed … %, `patiënt` weggehaald … %, `kamer` laten staan 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een naam of nummer dat in het voorbeeld uniek lijkt, is een goede sleutel | "Wat als er twee Sams zijn?" | Slide 14: zeg vooraf dat elke naam hier maar één keer voorkomt en dat je in het echt een nummer kiest | Goed gezien: in het echt een nummer, zoals de bieb op slide 5 (klik 3) | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 7 (§3.1) |
+| Een naam of nummer dat in het voorbeeld uniek lijkt, is een goede sleutel | "Wat als er twee Sams zijn?" | Slide 14: "In deze lijsten hebben twee verschillende mensen of dingen nooit dezelfde naam." | Goed gezien: in het echt een nummer, zoals de bieb op slide 5 (klik 3) | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 7 (§3.1) |
 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3.
 - Per leerling een wisbordje met stift, een potlood en een briefje voor het exit-ticket.
+- Naamstokjes om beurten te geven.
 - Er zijn geen computers nodig.
-- De namen eerste, tweede en derde normaalvorm (Codd, jaren 70) komen uit de databasetheorie; het examenprogramma zegt alleen "een informatiemodel opstellen". Kijk na welke woorden jouw schoolboek gebruikt.
+- De namen eerste, tweede en derde normaalvorm (Codd, jaren 70) komen uit de databasetheorie; het examenprogramma zegt alleen "een informatiemodel opstellen".
