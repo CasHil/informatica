@@ -13,7 +13,7 @@
         "uitleg": "Alle gegevens van één ding bij elkaar, als een lijstje van naam en waarde, zoals pagina's: 312. Elk document mag andere gegevens hebben."
       }
     ],
-    "intro": "Je ziet dezelfde drie boeken eerst in één tabel en daarna als documenten. Klik op **Volgende**: eerst tel je de lege vakjes in de tabel, daarna zie je de documenten.",
+    "intro": "Hoeveel vakjes blijven er leeg in één tabel? Je ziet drie boeken, eerst in een tabel. Klik op **Start**, tel en klik op **Volgende**.",
     "onderschriften": [
       "Drie boeken in één tabel. Elk boek is een rij, en elke kolom is één soort gegeven. Let op de vakjes die leeg zijn.",
       "De lege vakjes zijn gemarkeerd: 5 in totaal. Twee boeken hebben maar één auteur, twee boeken hebben geen megabytes (het zijn geen e-boeken) en het e-boek heeft geen pagina's.",
@@ -49,7 +49,7 @@
         "uitleg": "Een tekening van cirkels (de dingen) en lijnen (hoe ze met elkaar verbonden zijn). Je vindt een antwoord door de lijnen te volgen."
       }
     ],
-    "intro": "Bovenaan staan zes lezers, met doorlopende lijnen tussen vrienden. Onderaan staan drie boeken, met stippellijnen naar wie ze las. Klik op **Volgende** en volg de lijnen: welke boeken lazen de vrienden van Sam, die Sam zelf nog niet las?",
+    "intro": "Welke boeken moet Sam nog lezen? Lijnen tonen wie bevriend is en wie wat las. Klik op **Start** en volg de lijnen.",
     "opdrachten": [
       {
         "vraag": "Wie zijn de vrienden van Sam?",

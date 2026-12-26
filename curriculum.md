@@ -233,8 +233,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | H1.4 | [Normaliseren: dubbele gegevens voorkomen](lessen/H-databases/H1-informatiemodellering/H1.4-dubbele-gegevens-voorkomen/lesplan.md) | hv |
 | H1.5 | [Een database bouwen met SQL](lessen/H-databases/H1-informatiemodellering/H1.5-een-database-bouwen-met-sql/lesplan.md) | hv |
 | H1.6 | [Sleutels en regels: fouten in een database tegenhouden](lessen/H-databases/H1-informatiemodellering/H1.6-regels-bewaken-sleutels-en-beperkingen/lesplan.md) | hv |
-| H2.1 | [Niet alles is een tabel: documenten en grafen](lessen/H-databases/H2-paradigmas/H2.1-niet-alles-is-een-tabel/lesplan.md) | hv |
-| H2.2 | [Welk paradigma past bij welke toepassing?](lessen/H-databases/H2-paradigmas/H2.2-welk-paradigma-past-waarbij/lesplan.md) | hv |
+| H2.1 | [Databases zonder tabellen: documenten en grafen](lessen/H-databases/H2-paradigmas/H2.1-niet-alles-is-een-tabel/lesplan.md) | hv |
+| H2.2 | [Welke soort database past bij welke toepassing?](lessen/H-databases/H2-paradigmas/H2.2-welk-paradigma-past-waarbij/lesplan.md) | hv |
 | H2.3 | [Practicum: een database voor een echte situatie](lessen/H-databases/H2-paradigmas/H2.3-practicum-database-voor-echte-situatie/lesplan.md) | hv |
 | H2.4 | [Eindopdracht: je eigen database ontwerpen en bouwen](lessen/H-databases/H2-paradigmas/H2.4-eindopdracht-model-database-verantwoording/lesplan.md) | hv |
 | H3.1 | [Linked data: gegevens die naar elkaar wijzen](lessen/H-databases/H3-linked-data/H3.1-gegevens-die-naar-elkaar-wijzen/lesplan.md) | hv |
