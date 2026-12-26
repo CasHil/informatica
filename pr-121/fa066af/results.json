@@ -1,0 +1,2765 @@
+{
+  "version": 3,
+  "sha": "fa066aff2c0ca91f3d7f15efc092ce7d035ba6bd",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-121.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D1.5 opens with what the student learns",
+      "path": "/les/D1.5/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je laat een programma zelf kiezen wat het doet, bijvoorbeeld wie erin mag.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je laat een programma zelf kiezen wat het doet, bijvoorbeeld wie erin mag.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Meer dan twee wegen"
+        },
+        {
+          "kind": "removed",
+          "text": "elif, and en or"
+        },
+        {
+          "kind": "added",
+          "text": "Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "added",
+          "text": "Meer dan twee wegen: hoe kiest Python?"
+        }
+      ],
+      "path": "/dia/D1.6/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Meer dan twee wegen"
+        },
+        {
+          "kind": "removed",
+          "text": "elif, and en or"
+        },
+        {
+          "kind": "added",
+          "text": "Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "added",
+          "text": "Meer dan twee wegen: hoe kiest Python?"
+        }
+      ],
+      "path": "/dia/D1.6/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Meer dan twee wegen"
+        },
+        {
+          "kind": "removed",
+          "text": "elif, and en or"
+        },
+        {
+          "kind": "added",
+          "text": "Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "added",
+          "text": "Meer dan twee wegen: hoe kiest Python?"
+        }
+      ],
+      "path": "/dia/D1.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Meer dan twee wegen"
+        },
+        {
+          "kind": "removed",
+          "text": "elif, and en or"
+        },
+        {
+          "kind": "added",
+          "text": "Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "added",
+          "text": "Meer dan twee wegen: hoe kiest Python?"
+        }
+      ],
+      "path": "/dia/D1.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "Meer keuzes met elif, and, or en not"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "Meer keuzes met elif, and, or en not"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "d. (I) Nee. > en >= verschillen alleen als de twee getallen gelijk zijn. Dan draait er een ander blok, maar beide blokken laten hetzelfde getal zien. Een leerling die een eigen melding per blok schreef, mag wel een verschil noemen bij gelijke getallen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        }
+      ],
+      "path": "/les/D1.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "d. (I) Nee. > en >= verschillen alleen als de twee getallen gelijk zijn. Dan draait er een ander blok, maar beide blokken laten hetzelfde getal zien. Een leerling die een eigen melding per blok schreef, mag wel een verschil noemen bij gelijke getallen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        }
+      ],
+      "path": "/les/D1.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        },
+        {
+          "before": "page-9-spot-7-before.png",
+          "after": "page-9-spot-7-after.png"
+        },
+        {
+          "before": "page-9-spot-8-before.png",
+          "after": "page-9-spot-8-after.png"
+        },
+        {
+          "before": "page-9-spot-9-before.png",
+          "after": "page-9-spot-9-after.png"
+        },
+        {
+          "before": "page-9-spot-10-before.png",
+          "after": "page-9-spot-10-after.png"
+        },
+        {
+          "before": "page-9-spot-11-before.png",
+          "after": "page-9-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.4 Rekenen en expressies"
+        },
+        {
+          "kind": "added",
+          "text": "D1.4 Rekenen in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "removed",
+          "text": "Computers met Python 3.11 of nieuwer voor opdracht 3, 6 en 7."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Een computer met Python 3.11 of nieuwer per leerling, voor opdracht 3, 4, 6 en 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Klik op slide 4 snel door de tweede bezoeker (120). Havo maakt opdracht 2 en 4 dan thuis. Sla slide 11 en 13 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Klik op slide 4 snel door de tweede bezoeker (120), want slide 10 laat 120 opnieuw zien. Havo maakt opdracht 2 en 4 dan thuis. Sla slide 11 en 13 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna mondeling: \"En als je 8 typt?\" (0). \"Aan de rest zie je dus of een getal even is.\" Dat heb je bij opdracht 1 nodig. Tweede vraag, uit S.1: \"Bij de puzzel met de wolf, de geit en de kool zei je van elke toestand of die mocht. Welke twee antwoorden kon je geven?\" (ja of nee). Zeg: \"Een vraag met ja of nee: daar draait vandaag alles om.\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna mondeling: \"En als je 8 typt?\" (0). \"Aan de rest zie je dus of een getal even is.\" Dat heb je bij opdracht 1 nodig. Tweede vraag, uit S.1 (de puzzel): \"Bij de puzzel met de wolf, de geit en de kool zei je van elke toestand of die mocht. Welke twee antwoorden kon je geven?\" (ja of nee). Zeg: \"Een vraag met ja of nee: daar draait vandaag alles om.\""
+        },
+        {
+          "kind": "added",
+          "text": "Ging vraag 3 van het exit-ticket van D1.4 (rekenen met // en %) slecht? Teken dan eerst de balk op het bord: 7 verdeeld in stukken van 2."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik typ 150. Regel 1 maakt er een getal van en stopt het in lengte.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat is de vraag? Is 150 groter dan of gelijk aan 140?\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"True. Dan draait het blok: regel 3 en 4, want die springen in.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Regel 5 springt niet in. Die hoort niet bij de if en draait altijd.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Opnieuw, nu typ ik 120.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Wat is de vraag? Is 120 groter dan of gelijk aan 140?\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"False. Python slaat het hele blok over en gaat verder bij regel 5.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 124 min Hetzelfde poortje met else. Wijs aan: else staat recht onder if, heeft geen voorwaarde en wel een dubbele punt. Vanaf klik 2 zegt de klas de drie vragen mee."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 en 2 \"Ik typ 120. Is 120 groter dan of gelijk aan 140?\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"False. Het blok onder if sla ik over, het blok onder else draait.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Regel 6 springt niet in en draait altijd. De twee wegen komen weer samen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 en 6 \"Nu typ ik 140, de grens van het begin. Is 140 groter dan of gelijk aan 140?\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Er staat 'of gelijk aan', dus True. Het blok onder if draait, else sla ik over.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"En weer regel 6. Er draait altijd precies één van de twee blokken.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 124 min Hetzelfde poortje met else. Wijs aan: else staat recht onder if, heeft geen voorwaarde en wel een dubbele punt. Laat vóór klik 1 iedereen opschrijven wat er bij 120 op het scherm komt. Vanaf klik 2 zegt de klas de drie vragen mee. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5. Wie moment 5 of 6 lastig vond, begint met 3. Opdracht 2 is op papier, opdracht 3 op de computer. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Huiswerk: havo maakt 4 af en doet 6 (ongeveer 20 minuten), vwo doet 5d, 5e en 6 (ongeveer 15 minuten). Wie thuis geen Python heeft, schrijft opdracht 6 op papier en vult de tabel met de hand in."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 4, 5 en 7. Opdracht 2 is op papier, opdracht 3 en 4b op de computer. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Havo die klaar is, maakt opdracht 7. Huiswerk: havo maakt 4 af en doet 6, vwo maakt 5 en 7 af en doet 6 (allebei ongeveer 20 minuten). Wie thuis geen Python heeft, schrijft opdracht 6 en 7 op papier en vult de tabel met de hand in. Zonder Python thuis vervalt 4b."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 synthese Het poortje van de achtbaan, testen, de regel aanpassen in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "3 synthese Het poortje van de achtbaan, testen, de regel aanpassen in de les overslaan"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 verdieping Grenswaarden kiezen; wat er misgaat zonder int() extra 5a tot 5c in de les, de rest thuis"
+        },
+        {
+          "kind": "added",
+          "text": "5 verdieping Grenswaarden kiezen; wat er misgaat zonder int() extra in de les, wat niet af is thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "7 synthese Het grootste van twee getallen extra extra"
+        },
+        {
+          "kind": "removed",
+          "text": "Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 5 of 6 fout had, begint met jou aan opdracht 3. Laat een foutmelding eerst zelf lezen, zoals in D1.1: welke regel, welk woord? Vraag over de aanpak: \"Hoe controleer je dat?\" of \"Wat is je volgende stap?\" Veel gezien:"
+        },
+        {
+          "kind": "added",
+          "text": "7 synthese Het grootste van twee getallen extra in de les, wat niet af is thuis"
+        },
+        {
+          "kind": "added",
+          "text": "Ga na de eerste twee minuten naar wie moment 5 of 6 fout had; samen doen jullie opdracht 3. Laat een foutmelding eerst zelf lezen, zoals in D1.1 (de eerste programma's): welke regel, welk woord? Vraag over de aanpak: \"Hoe controleer je dat?\" of \"Wat is je volgende stap?\" Veel gezien:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: slaat opdracht 2 over en redeneert in opdracht 5 over testen: welke drie waarden heb je minstens nodig bij een grens (net eronder, erop, net erboven)? En waarom is \"18\" == 18 gevaarlijker dan een programma dat stopt?"
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: slaat opdracht 2 en 3 over en redeneert in opdracht 5 over testen: welke drie waarden heb je minstens nodig bij een grens (net eronder, erop, net erboven)? En waarom is \"18\" == 18 gevaarlijker dan een programma dat stopt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        }
+      ],
+      "path": "/les/D1.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        },
+        {
+          "before": "page-10-spot-9-before.png",
+          "after": "page-10-spot-9-after.png"
+        },
+        {
+          "before": "page-10-spot-10-before.png",
+          "after": "page-10-spot-10-after.png"
+        },
+        {
+          "before": "page-10-spot-11-before.png",
+          "after": "page-10-spot-11-after.png"
+        },
+        {
+          "before": "page-10-spot-12-before.png",
+          "after": "page-10-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.4 Rekenen en expressies"
+        },
+        {
+          "kind": "added",
+          "text": "D1.4 Rekenen in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "removed",
+          "text": "Computers met Python 3.11 of nieuwer voor opdracht 3, 6 en 7."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Een computer met Python 3.11 of nieuwer per leerling, voor opdracht 3, 4, 6 en 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Klik op slide 4 snel door de tweede bezoeker (120). Havo maakt opdracht 2 en 4 dan thuis. Sla slide 11 en 13 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Klik op slide 4 snel door de tweede bezoeker (120), want slide 10 laat 120 opnieuw zien. Havo maakt opdracht 2 en 4 dan thuis. Sla slide 11 en 13 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna mondeling: \"En als je 8 typt?\" (0). \"Aan de rest zie je dus of een getal even is.\" Dat heb je bij opdracht 1 nodig. Tweede vraag, uit S.1: \"Bij de puzzel met de wolf, de geit en de kool zei je van elke toestand of die mocht. Welke twee antwoorden kon je geven?\" (ja of nee). Zeg: \"Een vraag met ja of nee: daar draait vandaag alles om.\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna mondeling: \"En als je 8 typt?\" (0). \"Aan de rest zie je dus of een getal even is.\" Dat heb je bij opdracht 1 nodig. Tweede vraag, uit S.1 (de puzzel): \"Bij de puzzel met de wolf, de geit en de kool zei je van elke toestand of die mocht. Welke twee antwoorden kon je geven?\" (ja of nee). Zeg: \"Een vraag met ja of nee: daar draait vandaag alles om.\""
+        },
+        {
+          "kind": "added",
+          "text": "Ging vraag 3 van het exit-ticket van D1.4 (rekenen met // en %) slecht? Teken dan eerst de balk op het bord: 7 verdeeld in stukken van 2."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik typ 150. Regel 1 maakt er een getal van en stopt het in lengte.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat is de vraag? Is 150 groter dan of gelijk aan 140?\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"True. Dan draait het blok: regel 3 en 4, want die springen in.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Regel 5 springt niet in. Die hoort niet bij de if en draait altijd.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Opnieuw, nu typ ik 120.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Wat is de vraag? Is 120 groter dan of gelijk aan 140?\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"False. Python slaat het hele blok over en gaat verder bij regel 5.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 124 min Hetzelfde poortje met else. Wijs aan: else staat recht onder if, heeft geen voorwaarde en wel een dubbele punt. Vanaf klik 2 zegt de klas de drie vragen mee."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 en 2 \"Ik typ 120. Is 120 groter dan of gelijk aan 140?\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"False. Het blok onder if sla ik over, het blok onder else draait.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Regel 6 springt niet in en draait altijd. De twee wegen komen weer samen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 en 6 \"Nu typ ik 140, de grens van het begin. Is 140 groter dan of gelijk aan 140?\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Er staat 'of gelijk aan', dus True. Het blok onder if draait, else sla ik over.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"En weer regel 6. Er draait altijd precies één van de twee blokken.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 124 min Hetzelfde poortje met else. Wijs aan: else staat recht onder if, heeft geen voorwaarde en wel een dubbele punt. Laat vóór klik 1 iedereen opschrijven wat er bij 120 op het scherm komt. Vanaf klik 2 zegt de klas de drie vragen mee. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5. Wie moment 5 of 6 lastig vond, begint met 3. Opdracht 2 is op papier, opdracht 3 op de computer. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Huiswerk: havo maakt 4 af en doet 6 (ongeveer 20 minuten), vwo doet 5d, 5e en 6 (ongeveer 15 minuten). Wie thuis geen Python heeft, schrijft opdracht 6 op papier en vult de tabel met de hand in."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 4, 5 en 7. Opdracht 2 is op papier, opdracht 3 en 4b op de computer. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Havo die klaar is, maakt opdracht 7. Huiswerk: havo maakt 4 af en doet 6, vwo maakt 5 en 7 af en doet 6 (allebei ongeveer 20 minuten). Wie thuis geen Python heeft, schrijft opdracht 6 en 7 op papier en vult de tabel met de hand in. Zonder Python thuis vervalt 4b."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 synthese Het poortje van de achtbaan, testen, de regel aanpassen in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "3 synthese Het poortje van de achtbaan, testen, de regel aanpassen in de les overslaan"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 verdieping Grenswaarden kiezen; wat er misgaat zonder int() extra 5a tot 5c in de les, de rest thuis"
+        },
+        {
+          "kind": "added",
+          "text": "5 verdieping Grenswaarden kiezen; wat er misgaat zonder int() extra in de les, wat niet af is thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "7 synthese Het grootste van twee getallen extra extra"
+        },
+        {
+          "kind": "removed",
+          "text": "Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 5 of 6 fout had, begint met jou aan opdracht 3. Laat een foutmelding eerst zelf lezen, zoals in D1.1: welke regel, welk woord? Vraag over de aanpak: \"Hoe controleer je dat?\" of \"Wat is je volgende stap?\" Veel gezien:"
+        },
+        {
+          "kind": "added",
+          "text": "7 synthese Het grootste van twee getallen extra in de les, wat niet af is thuis"
+        },
+        {
+          "kind": "added",
+          "text": "Ga na de eerste twee minuten naar wie moment 5 of 6 fout had; samen doen jullie opdracht 3. Laat een foutmelding eerst zelf lezen, zoals in D1.1 (de eerste programma's): welke regel, welk woord? Vraag over de aanpak: \"Hoe controleer je dat?\" of \"Wat is je volgende stap?\" Veel gezien:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: slaat opdracht 2 over en redeneert in opdracht 5 over testen: welke drie waarden heb je minstens nodig bij een grens (net eronder, erop, net erboven)? En waarom is \"18\" == 18 gevaarlijker dan een programma dat stopt?"
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: slaat opdracht 2 en 3 over en redeneert in opdracht 5 over testen: welke drie waarden heb je minstens nodig bij een grens (net eronder, erop, net erboven)? En waarom is \"18\" == 18 gevaarlijker dan een programma dat stopt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        }
+      ],
+      "path": "/les/D1.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        },
+        {
+          "before": "page-11-spot-8-before.png",
+          "after": "page-11-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je laat een programma zelf kiezen wat het doet, bijvoorbeeld wie erin mag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Let op: één = stopt een waarde in een vakje. Twee == vraagt of twee waarden gelijk zijn. Dat mag ook met tekst: \"ja\" == \"ja\" is True."
+        },
+        {
+          "kind": "removed",
+          "text": "Zo werkt een keuze. Achter if staat de voorwaarde: een vergelijking met True of False als uitkomst. Is die True, dan draait het blok onder if (de ingesprongen regels); is hij False, dan het blok onder else. Achter de voorwaarde en achter else staat een dubbele punt, en de regels van een blok springen vier spaties in."
+        },
+        {
+          "kind": "removed",
+          "text": "if lengte >= 140:"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"Stap maar in!\")"
+        },
+        {
+          "kind": "added",
+          "text": "Let op: één = stopt een waarde in een vakje. Twee == vraagt of twee waarden gelijk zijn. Dat mag ook met tekst: \"ja\" == \"ja\" is True. Hoofdletters tellen mee: \"Ja\" == \"ja\" is False."
+        },
+        {
+          "kind": "added",
+          "text": "Zo werkt een keuze. Achter if staat de voorwaarde: een vergelijking met True of False als uitkomst. Is die True, dan draait het blok onder if: Python voert de ingesprongen regels uit. Is hij False, dan draait het blok onder else. Achter de voorwaarde en achter else staat een dubbele punt, en de regels van een blok springen vier spaties in."
+        },
+        {
+          "kind": "added",
+          "text": "if saldo >= 5:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Kaartje gekocht.\")"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"Helaas, te klein.\")"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Te weinig geld.\")"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Weet je nog? % geeft de rest van een deling: 9 % 4 is 1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Python meldt de fouten één voor één. Welke fout meldt Python als eerste, en op welke regel?"
+        },
+        {
+          "kind": "added",
+          "text": "Typ het foute programma precies over en voer het uit. Welke fout meldt Python als eerste, en op welke regel? Verbeter die fout en voer het opnieuw uit, tot het programma werkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Verander in je programma > in >=, of andersom. Bestaan er twee getallen waarbij je nu iets anders ziet? Leg uit in één zin."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Reken eerst getal % 2 uit. Vergelijk die uitkomst dan met 0."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Kijk bij elke regel of hij inspringt. Bij welk blok hoort hij dan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zet eerst de waarde uit het vakje op de plek van de naam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. De eerste rij wordt 5 < 8. Is dat waar?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Achter if staat een vergelijking met lengte en 140."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Welk teken past bij \"of langer\"? Kijk in de tabel bovenaan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Kijk per regel naar drie dingen: het teken, de dubbele punt en het inspringen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Eén regel heeft twee fouten. Begin bij de regel met if."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: bij welke leeftijd verandert het antwoord van het programma?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b en c: is de uitkomst van input() een getal of tekst?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 3. Bij e: stopt het programma bij d? Hoe merk je dan dat er iets fout is?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Wanneer moet het bedrag veranderen? Dat wordt je voorwaarde."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. In het blok verander je het vakje bedrag. Reken rechts met wat er nu in zit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Vraag twee getallen met int(), zoals in opdracht 3."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. De voorwaarde vergelijkt het eerste getal met het tweede."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        }
+      ],
+      "path": "/les/D1.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        },
+        {
+          "before": "page-12-spot-8-before.png",
+          "after": "page-12-spot-8-after.png"
+        },
+        {
+          "before": "page-12-spot-9-before.png",
+          "after": "page-12-spot-9-after.png"
+        },
+        {
+          "before": "page-12-spot-10-before.png",
+          "after": "page-12-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je laat een programma zelf kiezen wat het doet, bijvoorbeeld wie erin mag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Let op: één = stopt een waarde in een vakje. Twee == vraagt of twee waarden gelijk zijn. Dat mag ook met tekst: \"ja\" == \"ja\" is True."
+        },
+        {
+          "kind": "removed",
+          "text": "Zo werkt een keuze. Achter if staat de voorwaarde: een vergelijking met True of False als uitkomst. Is die True, dan draait het blok onder if (de ingesprongen regels); is hij False, dan het blok onder else. Achter de voorwaarde en achter else staat een dubbele punt, en de regels van een blok springen vier spaties in."
+        },
+        {
+          "kind": "removed",
+          "text": "if lengte >= 140:"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"Stap maar in!\")"
+        },
+        {
+          "kind": "added",
+          "text": "Let op: één = stopt een waarde in een vakje. Twee == vraagt of twee waarden gelijk zijn. Dat mag ook met tekst: \"ja\" == \"ja\" is True. Hoofdletters tellen mee: \"Ja\" == \"ja\" is False."
+        },
+        {
+          "kind": "added",
+          "text": "Zo werkt een keuze. Achter if staat de voorwaarde: een vergelijking met True of False als uitkomst. Is die True, dan draait het blok onder if: Python voert de ingesprongen regels uit. Is hij False, dan draait het blok onder else. Achter de voorwaarde en achter else staat een dubbele punt, en de regels van een blok springen vier spaties in."
+        },
+        {
+          "kind": "added",
+          "text": "if saldo >= 5:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Kaartje gekocht.\")"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"Helaas, te klein.\")"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Te weinig geld.\")"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Weet je nog? % geeft de rest van een deling: 9 % 4 is 1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Python meldt de fouten één voor één. Welke fout meldt Python als eerste, en op welke regel?"
+        },
+        {
+          "kind": "added",
+          "text": "Typ het foute programma precies over en voer het uit. Welke fout meldt Python als eerste, en op welke regel? Verbeter die fout en voer het opnieuw uit, tot het programma werkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Verander in je programma > in >=, of andersom. Bestaan er twee getallen waarbij je nu iets anders ziet? Leg uit in één zin."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Reken eerst getal % 2 uit. Vergelijk die uitkomst dan met 0."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Kijk bij elke regel of hij inspringt. Bij welk blok hoort hij dan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zet eerst de waarde uit het vakje op de plek van de naam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. De eerste rij wordt 5 < 8. Is dat waar?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Achter if staat een vergelijking met lengte en 140."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Welk teken past bij \"of langer\"? Kijk in de tabel bovenaan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Kijk per regel naar drie dingen: het teken, de dubbele punt en het inspringen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Eén regel heeft twee fouten. Begin bij de regel met if."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: bij welke leeftijd verandert het antwoord van het programma?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b en c: is de uitkomst van input() een getal of tekst?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 3. Bij e: stopt het programma bij d? Hoe merk je dan dat er iets fout is?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Wanneer moet het bedrag veranderen? Dat wordt je voorwaarde."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. In het blok verander je het vakje bedrag. Reken rechts met wat er nu in zit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Vraag twee getallen met int(), zoals in opdracht 3."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. De voorwaarde vergelijkt het eerste getal met het tweede."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        }
+      ],
+      "path": "/les/D1.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.6: Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.6: Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 8"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2)"
+        },
+        {
+          "kind": "added",
+          "text": "leeftijd = int(input(\"Leeftijd? \"))"
+        },
+        {
+          "kind": "added",
+          "text": "if leeftijd < 12:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"5 euro\")"
+        },
+        {
+          "kind": "added",
+          "text": "if leeftijd >= 12 and leeftijd < 18:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"8 euro\")"
+        },
+        {
+          "kind": "added",
+          "text": "if leeftijd >= 18:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"12 euro\")"
+        },
+        {
+          "kind": "added",
+          "text": "Elke if moet nu zelf zeggen waar zijn groep begint en ophoudt."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Bij de losse ifs pas je twee getallen aan: in de eerste en in de tweede if. In de keten van 3a pas je er één aan."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Bij de losse ifs. Vergeet je één van de twee getallen, dan krijgt iemand van 10 of 11 twee prijzen of geen prijs. In de keten regelt de volgorde dat."
+        }
+      ],
+      "path": "/les/D1.6/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.6: Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.6: Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 8"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2)"
+        },
+        {
+          "kind": "added",
+          "text": "leeftijd = int(input(\"Leeftijd? \"))"
+        },
+        {
+          "kind": "added",
+          "text": "if leeftijd < 12:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"5 euro\")"
+        },
+        {
+          "kind": "added",
+          "text": "if leeftijd >= 12 and leeftijd < 18:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"8 euro\")"
+        },
+        {
+          "kind": "added",
+          "text": "if leeftijd >= 18:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"12 euro\")"
+        },
+        {
+          "kind": "added",
+          "text": "Elke if moet nu zelf zeggen waar zijn groep begint en ophoudt."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Bij de losse ifs pas je twee getallen aan: in de eerste en in de tweede if. In de keten van 3a pas je er één aan."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Bij de losse ifs. Vergeet je één van de twee getallen, dan krijgt iemand van 10 of 11 twee prijzen of geen prijs. In de keten regelt de volgorde dat."
+        }
+      ],
+      "path": "/les/D1.6/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De doelen komen pas op slide 6, na de fout met de kaartjes: de klas ziet eerst zelf dat losse ifs niet genoeg zijn."
+        },
+        {
+          "kind": "added",
+          "text": "De doelen komen pas op slide 6, na de fout met de kaartjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "removed",
+          "text": "Computers met Python 3.11 of nieuwer voor opdracht 3, 4 en 6."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Een computer met Python 3.11 of nieuwer per leerling, voor opdracht 3, 4, 6 en 8."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Het kaartjesprogramma, dan de muntsorteerder"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Laat de fout zoeken, toont de muntsorteerder"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Uit S.2: \"Wat doet de robot als je twee opdrachten in de verkeerde volgorde zet?\" Hij voert ze gewoon in die volgorde uit. Dat heb je nodig op slide 9."
+        },
+        {
+          "kind": "removed",
+          "text": "Viel vraag 2 van het exit-ticket van D1.5 tegen, teken dan eerst het diagram van D1.5 op het bord, met 12 als balletje."
+        },
+        {
+          "kind": "added",
+          "text": "Uit S.2 (de les met de robot): \"Wat doet de robot als je twee opdrachten in de verkeerde volgorde zet?\" Hij voert ze gewoon in die volgorde uit. Dat heb je nodig op slide 9."
+        },
+        {
+          "kind": "added",
+          "text": "Ging vraag 2 van het exit-ticket van D1.5 (keuzes met if en else) slecht? Teken dan eerst het stroomdiagram van die les op het bord, met 12 als balletje."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik typ 8. In het vakje leeftijd zit 8.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat is de eerste vraag? Is 8 kleiner dan 12?\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"True. Ik stop: '5 euro'. De rest van de keten stelt Python niet eens.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Opnieuw, nu typ ik 15.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Is 15 kleiner dan 12?\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"False, dus ik ga door. Is 15 kleiner dan 18?\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"True: '8 euro'. Hier kom ik alleen als de eerste vraag False was.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"Nu 30.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 \"Is 30 kleiner dan 12?\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 \"False, door. Is 30 kleiner dan 18?\""
+        },
+        {
+          "kind": "removed",
+          "text": "11 \"Weer False, en er zijn geen vragen meer. Dan draait het blok onder else: '12 euro'.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik typ 17. Dat wordt een getal.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik typ nee. Dat blijft tekst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Eerst links: 17 is groter dan of gelijk aan 16, True. Dan rechts: is 'nee' gelijk aan 'ja'? False. True and False is False.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De hele voorwaarde is False, dus het blok onder else draait: 'Helaas.'\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen staan op de slide."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 5. Iedereen vult eerst de laatste twee rijen van 1d in. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 4 en daarna 6. Opdracht 3 en 4a zijn op de computer."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 5. Iedereen vult eerst de laatste twee rijen van 1d in. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, begint aan opdracht 4, daarna 6 en 8. Opdracht 3, 4a, 6 en 8 zijn op de computer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo maakt 3c, 3d, 4 en 5 (ongeveer 25 minuten), vwo 4, 6 en 7 (ongeveer 30 minuten). Wie thuis geen Python heeft, schrijft de programma's op papier. Zet bij het begin van D1.7 de antwoorden van opdracht 5 op het bord; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "removed",
+          "text": "Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 6 of 7 fout had, begint met jou aan 3a. Vraag \"Wat is je volgende stap?\" (opdracht 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4). Veel gezien:"
+        },
+        {
+          "kind": "added",
+          "text": "8 verdieping De kaartjes zonder elif: wat kost een nieuwe grens? extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo maakt 3c, 3d, 4 en 5 (ongeveer 25 minuten), vwo 4, 6 en 7 (ongeveer 30 minuten). Wie thuis geen Python heeft, schrijft de programma's op papier. Krijgt vwo opdracht 5 niet af, dan maken ze die thuis en is opdracht 7 vrijwillig. Leg bij binnenkomst van D1.7 (herhalen met while) de antwoorden van opdracht 5 klaar; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "added",
+          "text": "Ga na de eerste twee minuten naar wie moment 6 of 7 fout had; samen doen jullie opdracht 3a. Vraag \"Wat is je volgende stap?\" (opdracht 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4). Veel gezien:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1 goud … %, zilver of beide … %. Vraag 2 goed … %, andersom … %. Vraag 3 goed … %, and … %, rechts geen hele vergelijking … %. Heeft minder dan 80% vraag 3 goed, schrijf dan aan het begin van D1.7 samen één voorwaarde op: teller > 0."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1 goud … %, zilver of beide … %. Vraag 2 goed … %, andersom … %. Vraag 3 goed … %, and … %, rechts geen hele vergelijking … %. Heeft minder dan 80% vraag 3 goed, zet dan bij het begin van D1.7 leeftijd < 12 or >= 65 op het bord en laat de klas die verbeteren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 4, daarna opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 4, dan 6 en 8."
+        }
+      ],
+      "path": "/les/D1.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De doelen komen pas op slide 6, na de fout met de kaartjes: de klas ziet eerst zelf dat losse ifs niet genoeg zijn."
+        },
+        {
+          "kind": "added",
+          "text": "De doelen komen pas op slide 6, na de fout met de kaartjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "removed",
+          "text": "Computers met Python 3.11 of nieuwer voor opdracht 3, 4 en 6."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Een computer met Python 3.11 of nieuwer per leerling, voor opdracht 3, 4, 6 en 8."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Het kaartjesprogramma, dan de muntsorteerder"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Laat de fout zoeken, toont de muntsorteerder"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Uit S.2: \"Wat doet de robot als je twee opdrachten in de verkeerde volgorde zet?\" Hij voert ze gewoon in die volgorde uit. Dat heb je nodig op slide 9."
+        },
+        {
+          "kind": "removed",
+          "text": "Viel vraag 2 van het exit-ticket van D1.5 tegen, teken dan eerst het diagram van D1.5 op het bord, met 12 als balletje."
+        },
+        {
+          "kind": "added",
+          "text": "Uit S.2 (de les met de robot): \"Wat doet de robot als je twee opdrachten in de verkeerde volgorde zet?\" Hij voert ze gewoon in die volgorde uit. Dat heb je nodig op slide 9."
+        },
+        {
+          "kind": "added",
+          "text": "Ging vraag 2 van het exit-ticket van D1.5 (keuzes met if en else) slecht? Teken dan eerst het stroomdiagram van die les op het bord, met 12 als balletje."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik typ 8. In het vakje leeftijd zit 8.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat is de eerste vraag? Is 8 kleiner dan 12?\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"True. Ik stop: '5 euro'. De rest van de keten stelt Python niet eens.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Opnieuw, nu typ ik 15.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Is 15 kleiner dan 12?\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"False, dus ik ga door. Is 15 kleiner dan 18?\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"True: '8 euro'. Hier kom ik alleen als de eerste vraag False was.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"Nu 30.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 \"Is 30 kleiner dan 12?\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 \"False, door. Is 30 kleiner dan 18?\""
+        },
+        {
+          "kind": "removed",
+          "text": "11 \"Weer False, en er zijn geen vragen meer. Dan draait het blok onder else: '12 euro'.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik typ 17. Dat wordt een getal.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik typ nee. Dat blijft tekst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Eerst links: 17 is groter dan of gelijk aan 16, True. Dan rechts: is 'nee' gelijk aan 'ja'? False. True and False is False.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De hele voorwaarde is False, dus het blok onder else draait: 'Helaas.'\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen staan op de slide."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 5. Iedereen vult eerst de laatste twee rijen van 1d in. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 4 en daarna 6. Opdracht 3 en 4a zijn op de computer."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 5. Iedereen vult eerst de laatste twee rijen van 1d in. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, begint aan opdracht 4, daarna 6 en 8. Opdracht 3, 4a, 6 en 8 zijn op de computer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo maakt 3c, 3d, 4 en 5 (ongeveer 25 minuten), vwo 4, 6 en 7 (ongeveer 30 minuten). Wie thuis geen Python heeft, schrijft de programma's op papier. Zet bij het begin van D1.7 de antwoorden van opdracht 5 op het bord; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "removed",
+          "text": "Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 6 of 7 fout had, begint met jou aan 3a. Vraag \"Wat is je volgende stap?\" (opdracht 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4). Veel gezien:"
+        },
+        {
+          "kind": "added",
+          "text": "8 verdieping De kaartjes zonder elif: wat kost een nieuwe grens? extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo maakt 3c, 3d, 4 en 5 (ongeveer 25 minuten), vwo 4, 6 en 7 (ongeveer 30 minuten). Wie thuis geen Python heeft, schrijft de programma's op papier. Krijgt vwo opdracht 5 niet af, dan maken ze die thuis en is opdracht 7 vrijwillig. Leg bij binnenkomst van D1.7 (herhalen met while) de antwoorden van opdracht 5 klaar; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "added",
+          "text": "Ga na de eerste twee minuten naar wie moment 6 of 7 fout had; samen doen jullie opdracht 3a. Vraag \"Wat is je volgende stap?\" (opdracht 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4). Veel gezien:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1 goud … %, zilver of beide … %. Vraag 2 goed … %, andersom … %. Vraag 3 goed … %, and … %, rechts geen hele vergelijking … %. Heeft minder dan 80% vraag 3 goed, schrijf dan aan het begin van D1.7 samen één voorwaarde op: teller > 0."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1 goud … %, zilver of beide … %. Vraag 2 goed … %, andersom … %. Vraag 3 goed … %, and … %, rechts geen hele vergelijking … %. Heeft minder dan 80% vraag 3 goed, zet dan bij het begin van D1.7 leeftijd < 12 or >= 65 op het bord en laat de klas die verbeteren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 4, daarna opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 4, dan 6 en 8."
+        }
+      ],
+      "path": "/les/D1.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad D1.6: Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D1.6: Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo werkt een keten. elif is kort voor \"anders, als\". Python stelt de vragen van if, elif en else van boven naar beneden. Bij de eerste vraag die True is, draait het blok eronder en slaat Python de rest van de keten over. Is geen enkele vraag True, dan draait het blok onder else."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je laat een programma kiezen uit meer dan twee mogelijkheden, ook met twee eisen tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Zo werkt een keten. elif is kort voor \"anders, als\". if, elif en else samen heten een keten. Python stelt de vragen van boven naar beneden. Bij de eerste vraag die True is, draait het blok eronder. De rest van de keten slaat Python over. Is geen enkele vraag True, dan draait het blok onder else."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit programma doe je alleen. Vul de tabel in, te beginnen met de eerste rij."
+        },
+        {
+          "kind": "added",
+          "text": "Dit programma doe je alleen. Vul de tabel in. Begin met de eerste rij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In de vakjes zit dit: leeftijd = 15, pas = \"ja\" en saldo = 0. Schrijf bij elke voorwaarde de uitkomst. Reken eerst de linkerkant en de rechterkant uit."
+        },
+        {
+          "kind": "added",
+          "text": "In de vakjes zit dit: leeftijd = 15, pas = \"ja\" en saldo = 0. Schrijf bij elke voorwaarde True of False. Reken eerst de linkerkant en de rechterkant uit."
+        },
+        {
+          "kind": "added",
+          "text": "Weet je nog? != betekent: is niet gelijk aan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Test je programma. Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Test je programma met elke invoer. Schrijf op wat er op het scherm komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wie 65 of ouder is, betaalt voortaan 7 euro. Pas je programma aan en test het met 70 en met 65."
+        },
+        {
+          "kind": "added",
+          "text": "Wie 65 of ouder is, betaalt voortaan 7 euro. Pas je programma aan. Test met 70 en met 65 en schrijf op wat er op het scherm komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Daan lost c zo op. Wat betaalt iemand van 70 bij Daan? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Daan lost c zo op. Schrijf op wat iemand van 70 bij Daan betaalt. Leg in één zin uit waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Yara wil weten of het weekend is. Ze typt maandag, en er komt zonder foutmelding weekend op het scherm. Wat is er mis met de voorwaarde? Schrijf de regel goed op."
+        },
+        {
+          "kind": "added",
+          "text": "Yara wil weten of het weekend is. Ze typt maandag, en er komt zonder foutmelding weekend op het scherm. Leg in één zin uit wat er mis is met de voorwaarde. Schrijf daarna de goede regel op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo werkt not. not draait een uitkomst om: not True is False, en not False is True. Zet haakjes om de voorwaarde die je omdraait."
+        },
+        {
+          "kind": "added",
+          "text": "Zo werkt not. not True is False, en not False is True. Zet haakjes om de hele voorwaarde achter not."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom lukt het programma van c niet met één if en and?"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom lukt het programma van c niet met één if en and? Leg uit in een of twee zinnen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vergelijk de vierde en de laatste kolom. Wat valt je op?"
+        },
+        {
+          "kind": "added",
+          "text": "Vergelijk de vierde en de laatste kolom. Schrijf in één zin wat je opvalt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 8 (extra): kan het zonder elif?"
+        },
+        {
+          "kind": "added",
+          "text": "De bioscoop wil de kindergrens veranderen van 12 naar 10 jaar."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het kaartjesprogramma met drie losse ifs, zonder elif en else. Elke leeftijd moet precies één prijs krijgen."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Verander de grens van 12 naar 10. Schrijf op hoeveel getallen je in a moet aanpassen, en hoeveel in je keten van 3a."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Bij welke van de twee programma's maak je sneller een fout? Leg uit in een of twee zinnen."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Begin bij de bovenste vraag. Wat doet Python als het antwoord True is?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij invoer 20 is temperatuur < 0 False. Dus stelt Python ook de volgende vraag."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zet onder elke vergelijking eerst True of False. Kijk dan pas naar and of or."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. In de eerste rij is 15 >= 12 True en 15 < 18 ook True. Kijk nu in de tabel bovenaan bij and."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Welke vraag hoeft Python niet meer te stellen als een eerdere al True was?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. De eerste stap bij a: de tweede if wordt elif leeftijd < 18:."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij c: loop het programma door met 70. Bij welke vraag is het antwoord voor het eerst True?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Bij a: welk woord uit de regel wordt and of or?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: kijk wat er rechts van or staat. Is dat een vergelijking?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Reken eerst uit wat tussen de haakjes staat. Neem daarna het tegenovergestelde."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij c: welke leeftijden zijn niet \"16 of ouder\"? Kijk goed naar 16 zelf."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kijk naar het inspringen. Wanneer komt Python bij de tweede vraag?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij b: welke twee dingen moeten allebei kloppen voor Loop maar door.?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Vul de kolommen van links naar rechts in. not geeft steeds het tegenovergestelde."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij d: kijk naar kolom b. Wat gebeurt er met and als not naar binnen gaat?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 8, hint 1. Welke leeftijden horen bij 8 euro? Dat zijn twee eisen tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 8, hint 2. De eerste if mag blijven. De tweede begint zo: if leeftijd >= 12 and"
+        }
+      ],
+      "path": "/les/D1.6/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad D1.6: Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D1.6: Meer keuzes met elif, and, or en not"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo werkt een keten. elif is kort voor \"anders, als\". Python stelt de vragen van if, elif en else van boven naar beneden. Bij de eerste vraag die True is, draait het blok eronder en slaat Python de rest van de keten over. Is geen enkele vraag True, dan draait het blok onder else."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je laat een programma kiezen uit meer dan twee mogelijkheden, ook met twee eisen tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Zo werkt een keten. elif is kort voor \"anders, als\". if, elif en else samen heten een keten. Python stelt de vragen van boven naar beneden. Bij de eerste vraag die True is, draait het blok eronder. De rest van de keten slaat Python over. Is geen enkele vraag True, dan draait het blok onder else."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit programma doe je alleen. Vul de tabel in, te beginnen met de eerste rij."
+        },
+        {
+          "kind": "added",
+          "text": "Dit programma doe je alleen. Vul de tabel in. Begin met de eerste rij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In de vakjes zit dit: leeftijd = 15, pas = \"ja\" en saldo = 0. Schrijf bij elke voorwaarde de uitkomst. Reken eerst de linkerkant en de rechterkant uit."
+        },
+        {
+          "kind": "added",
+          "text": "In de vakjes zit dit: leeftijd = 15, pas = \"ja\" en saldo = 0. Schrijf bij elke voorwaarde True of False. Reken eerst de linkerkant en de rechterkant uit."
+        },
+        {
+          "kind": "added",
+          "text": "Weet je nog? != betekent: is niet gelijk aan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Test je programma. Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Test je programma met elke invoer. Schrijf op wat er op het scherm komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wie 65 of ouder is, betaalt voortaan 7 euro. Pas je programma aan en test het met 70 en met 65."
+        },
+        {
+          "kind": "added",
+          "text": "Wie 65 of ouder is, betaalt voortaan 7 euro. Pas je programma aan. Test met 70 en met 65 en schrijf op wat er op het scherm komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Daan lost c zo op. Wat betaalt iemand van 70 bij Daan? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Daan lost c zo op. Schrijf op wat iemand van 70 bij Daan betaalt. Leg in één zin uit waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Yara wil weten of het weekend is. Ze typt maandag, en er komt zonder foutmelding weekend op het scherm. Wat is er mis met de voorwaarde? Schrijf de regel goed op."
+        },
+        {
+          "kind": "added",
+          "text": "Yara wil weten of het weekend is. Ze typt maandag, en er komt zonder foutmelding weekend op het scherm. Leg in één zin uit wat er mis is met de voorwaarde. Schrijf daarna de goede regel op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo werkt not. not draait een uitkomst om: not True is False, en not False is True. Zet haakjes om de voorwaarde die je omdraait."
+        },
+        {
+          "kind": "added",
+          "text": "Zo werkt not. not True is False, en not False is True. Zet haakjes om de hele voorwaarde achter not."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom lukt het programma van c niet met één if en and?"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom lukt het programma van c niet met één if en and? Leg uit in een of twee zinnen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vergelijk de vierde en de laatste kolom. Wat valt je op?"
+        },
+        {
+          "kind": "added",
+          "text": "Vergelijk de vierde en de laatste kolom. Schrijf in één zin wat je opvalt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 8 (extra): kan het zonder elif?"
+        },
+        {
+          "kind": "added",
+          "text": "De bioscoop wil de kindergrens veranderen van 12 naar 10 jaar."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het kaartjesprogramma met drie losse ifs, zonder elif en else. Elke leeftijd moet precies één prijs krijgen."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Verander de grens van 12 naar 10. Schrijf op hoeveel getallen je in a moet aanpassen, en hoeveel in je keten van 3a."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Bij welke van de twee programma's maak je sneller een fout? Leg uit in een of twee zinnen."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Begin bij de bovenste vraag. Wat doet Python als het antwoord True is?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij invoer 20 is temperatuur < 0 False. Dus stelt Python ook de volgende vraag."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zet onder elke vergelijking eerst True of False. Kijk dan pas naar and of or."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. In de eerste rij is 15 >= 12 True en 15 < 18 ook True. Kijk nu in de tabel bovenaan bij and."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Welke vraag hoeft Python niet meer te stellen als een eerdere al True was?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. De eerste stap bij a: de tweede if wordt elif leeftijd < 18:."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij c: loop het programma door met 70. Bij welke vraag is het antwoord voor het eerst True?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Bij a: welk woord uit de regel wordt and of or?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: kijk wat er rechts van or staat. Is dat een vergelijking?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Reken eerst uit wat tussen de haakjes staat. Neem daarna het tegenovergestelde."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij c: welke leeftijden zijn niet \"16 of ouder\"? Kijk goed naar 16 zelf."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kijk naar het inspringen. Wanneer komt Python bij de tweede vraag?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij b: welke twee dingen moeten allebei kloppen voor Loop maar door.?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Vul de kolommen van links naar rechts in. not geeft steeds het tegenovergestelde."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij d: kijk naar kolom b. Wat gebeurt er met and als not naar binnen gaat?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 8, hint 1. Welke leeftijden horen bij 8 euro? Dat zijn twee eisen tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 8, hint 2. De eerste if mag blijven. De tweede begint zo: if leeftijd >= 12 and"
+        }
+      ],
+      "path": "/les/D1.6/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        }
+      ],
+      "path": "/les/D1.7/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.6 Meer keuzes: elif, and, or, not"
+        },
+        {
+          "kind": "added",
+          "text": "D1.6 Meer keuzes met elif, and, or en not"
+        }
+      ],
+      "path": "/les/D1.7/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
