@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodel
 layout: cover
 ---
 
-# Een database kent alleen tabellen
+# Van ER-diagram naar tabellen
 
-Van model naar tabellen
+Een database kent alleen tabellen
 
 <!--
 Les H1.3. Vorige les: H1.2 (een ER-diagram tekenen). Volgende les: H1.4 (dubbele gegevens voorkomen: normaliseren).
@@ -35,7 +35,7 @@ Daarna zeg ik: "Vorige les tekenden we het model. Een database kent geen kaders 
 
 # Smash in de database: waar bewaar je wat?
 
-Werkblad opdracht 1. Je kent lid, team en toernooi uit de vorige les.
+Maak opdracht 1 op je werkblad en stop dan. Schrijf op wat je waar bewaart.
 
 <!--
 ONTDEKKEN (0:04 tot 0:08). Werkblad opdracht 1, alleen of in tweetallen, vier minuten. Op het werkblad staan drie tabellen: leden (lid_id, naam), teams (team_id, naam) en toernooien (toernooi_id, naam).
@@ -59,7 +59,7 @@ const stappen = [
   { toon: { lidA: { cellen: [[0, 'toernooi_id'], [3, 'toernooi_id']] } }, zeg: 'Een kolom toernooi_id: Yara heeft er drie in één cel.' },
   { toon: { lidB: { licht: ['toernooi_1', 'toernooi_2', 'toernooi_3'] } }, zeg: 'Een kolom per toernooi: bijna alles blijft leeg. En een vierde toernooi?' },
   { toon: { lidB: { cellen: [[0, 'toernooi_3']] } }, zeg: 'Waar zet je dat Yara voor de Herfstcup nog niet betaald heeft?' },
-  { toon: { lidKort: {}, inschrijving: { rijen: [0, 1, 2, 4, 7, 9] }, toernooiKort: {} }, zeg: 'Elke inschrijving krijgt een eigen rij. Daar past betaald.' },
+  { toon: { lidKort: {}, inschrijving: { rijen: [0, 1, 2, 4, 7, 9] }, toernooiKort: {} }, zeg: 'Elke inschrijving krijgt een eigen rij. Daar past betaald bij.' },
 ]
 </script>
 
@@ -94,9 +94,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Maken: van een kader een tabel
-- Plaatsen: de verwijzing aan de N-kant
-- Maken: een tussentabel bij veel-op-veel
+- Van een kader een tabel maken
+- De verwijzing aan de N-kant zetten
+- Een tussentabel maken bij veel-op-veel
 
 </Stagger>
 
@@ -217,10 +217,10 @@ clicks: 3
   { van: 'lid', naar: 'inschrijving', naam: 'heeft', vanGraad: '1', naarGraad: 'N', vanaf: 2, naamVanaf: 2, graadVanaf: 3 },
   { van: 'inschrijving', naar: 'toernooi', naam: 'is voor', vanGraad: 'N', naarGraad: '1', vanaf: 2, naamVanaf: 2, graadVanaf: 3 },
 ]" :kader-breedte="180" :hoogte="170" :zeg="[
-  'Lid en Toernooi: veel-op-veel. Eén lijn kan dit niet dragen.',
+  'Lid en Toernooi: veel-op-veel. Eén kolom is dan niet genoeg.',
   'Het gegeven betaald krijgt een eigen kader: Inschrijving.',
   'Twee lijnen: een lid heeft inschrijvingen, een inschrijving is voor een toernooi.',
-  'Beide lijnen zijn nu één-op-veel. Daar weten we de regel.',
+  'Beide lijnen zijn nu één-op-veel. Daarvoor kennen we de regel.',
 ]" />
 
 <!--
@@ -255,7 +255,7 @@ const stappen = [
 UITLEG stap 3, tabellen (0:27 tot 0:29). Klik 0: de tussentabel is leeg maar heeft de kolommen: een eigen sleutel, twee verwijzingen (donker) en het gegeven betaald.
 Klik 1: een rij per inschrijving. Klik 2: Yara staat drie keer, in elke rij met een ander toernooi. Dat is wat in opdracht 1 niet lukte.
 Ik laat de klas de tabel lezen: "Rij 5: lid 1, toernooi 2, betaald ja. Wie is dat?" (Yara, Beachtoernooi.)
-In de tabel staan maar zes van de tien rijen, zodat het past. Het werkblad toont er tien.
+In de tabel staan maar zes van de tien inschrijvingen, zodat het op de dia past.
 -->
 
 ---
@@ -279,7 +279,7 @@ Heeft minder dan 80% het goed, dan laat ik slide 4, klik 2 en 3, nog eens zien m
 clicks: 2
 ---
 
-# Wij doen: de bieb van De Leeshoek
+# Samen: de bieb van De Leeshoek
 
 <ErDiagram :entiteiten="[
   { id: 'afdeling', naam: 'Afdeling', attributen: ['afdeling_id', 'naam'], sleutel: 'afdeling_id', x: 0, y: 5 },
@@ -305,7 +305,7 @@ Ik controleer op het werkblad of de verwijzing in Boek staat en of de tussentabe
 clicks: 1
 ---
 
-# Jij doet: welke tabellen heeft De Leeshoek?
+# Welke tabellen heeft De Leeshoek?
 
 Een afdeling bevat meerdere boeken. Een boek wordt door meerdere leden geleend, en een lid leent meerdere boeken.
 
@@ -322,17 +322,19 @@ Heeft minder dan 80% het goed, dan begin ik nog niet aan het zelfstandig werken.
 
 # Nu jij: werk alleen verder
 
-- Havo: opdracht 3, 4. Vwo: 3, 5
-- Werk alleen, eerst twee minuten zonder hulp
+- Havo: 3, 4. Vwo: 3, 5a-c
+- Eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 6
+- Klaar? Opdracht 7
+
+Thuis havo: 6. Thuis vwo: 4, 5d en 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Opdracht 3 (sportschool naar tabellen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig. Opdracht 6 is huiswerk.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Opdracht 3 (sportschool naar tabellen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig. Huiswerk: havo opdracht 6, vwo opdracht 4, 5d en 6.
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Bij opdracht 3 controleer ik drie dingen: elke tabel een primaire sleutel, de verwijzing aan de N-kant, en een tussentabel bij het veel-op-veel verband met de attributen van de combinatie erin.
 -->
 
@@ -340,7 +342,7 @@ Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2. Da
 
 # Wat neem je mee uit deze les?
 
-1. Klant en bestelling: teken de twee tabellen
+1. Klant en bestelling: schrijf de twee tabellen op
 2. Leerling en vak: welke tabellen?
 3. Wat snap je nog niet helemaal?
 

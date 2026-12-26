@@ -55,7 +55,7 @@ Het langste stuk uitleg is het voordoen op slide 9: 5 minuten, en bij elke pogin
 - Goed: B (twee leden kunnen dezelfde naam hebben).
 - A en C kijken naar de tekening in plaats van naar uniek zijn. D draait het om: een goede sleutel verandert nooit.
 
-Vraag daarna, uit C5.4: "Je combineert `cijfers` en `leerlingen` met JOIN. Welke kolom staat in allebei?" (`leerling_id`). Dat heb je nodig bij slide 9. Zeg dan: "Vorige les tekenden we het model. Vandaag zetten we het om in tabellen: het bouwplan."
+Vraag daarna, uit C5.4 (tabellen combineren met JOIN): "Je combineert `cijfers` en `leerlingen` met JOIN. Welke kolom staat in allebei?" (`leerling_id`). Dat heb je nodig bij slide 9. Zeg dan: "Vorige les tekenden we het model. Vandaag zetten we het om in tabellen: het bouwplan."
 
 ## Uitleg in kleine stappen
 
@@ -80,12 +80,7 @@ Vraag daarna, uit C5.4: "Je combineert `cijfers` en `leerlingen` met JOIN. Welke
 
 **Slide 9, 5 minuten.** Lid en Team. Vraag bij elke stap: "Past dit in één cel?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Lid N, Team 1: een lid speelt in één team. Komt de verwijzing bij Lid of bij Team? Ik probeer het." |
-| 1 | "Eerst maak ik van elk kader een tabel." |
-| 2 | "Eerste poging: bij Team. Dames 1 heeft drie leden; dat past niet in één cel." |
-| 3 | "Tweede poging: bij Lid. Elk lid heeft één team, dus één `team_id`. Dat past. Dit is een verwijzing, net als `leerling_id` in C5.1." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna de regel en laat de klas hem opschrijven: de verwijzing komt in de tabel aan de N-kant.
 
@@ -120,7 +115,9 @@ Foute antwoorden:
 - Wat: havo opdracht 3 en 4, vwo opdracht 3 en 5a tot en met 5c.
 - Hoe: alleen. De eerste twee minuten loop je alleen rond.
 - Hulp: eerst de buur, dan de docent.
-- Klaar: opdracht 6.
+- Klaar: opdracht 7.
+
+Wat leerlingen af hebben, kijk je tijdens het rondlopen na. Er komt geen cijfer.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -129,6 +126,7 @@ Foute antwoorden:
 | 5a tot en met 5c | Sleutels in de tussentabel | niet | in de les | 3 |
 | 5d | Alle tabellen van Smash | niet | thuis | 10 |
 | 6 | Een eigen situatie in tabellen | thuis | thuis | 20 |
+| 7 | Extra: teams tegen elkaar | als je klaar bent | als je klaar bent | 5 |
 
 Begin bij wie bij controle 3 of 4 twijfelde: werk de eerste minuten samen aan opdracht 2. Kijk bij opdracht 3 of elke tabel een primaire sleutel heeft, de verwijzing aan de N-kant staat en de tussentabel twee verwijzingen en de datum heeft.
 
@@ -150,7 +148,7 @@ Is minder dan 80% goed bij vraag 1, zet dan aan het begin van H1.4 één extra v
 
 - **Havo:** de regel toepassen op een diagram met een één-op-veel- en een veel-op-veel-lijn, en tabellen terug lezen (opdracht 3 en 4).
 - **Vwo:** nadenken over de sleutel van de tussentabel en over een tussentabel zonder eigen gegevens (opdracht 5); het volledige Smash-schema thuis.
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** opdracht 7.
 - **Meer steun nodig:** bij opdracht 3 eerst alleen de tabellen met sleutels, en bij elke lijn "Waar staat de N?" in de kantlijn.
 
 ## Misconcepties
@@ -168,6 +166,7 @@ Is minder dan 80% goed bij vraag 1, zet dan aan het begin van H1.4 één extra v
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, potloden, briefjes voor het exit-ticket. Er zijn geen computers nodig.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3.
+- Per leerling een wisbordje met stift, een potlood en een briefje met de exit-vragen.
+- Er zijn geen computers nodig.
 - Slide 4, 7, 9, 10, 11, 12 en 14 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
