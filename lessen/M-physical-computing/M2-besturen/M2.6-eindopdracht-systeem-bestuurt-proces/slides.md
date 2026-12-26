@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Bestur
 layout: cover
 ---
 
-# De eindopdracht afronden
+# Eindopdracht besturing 3
 
-Practicum in drie lessen. Les 3: de toets en de demo
+Vorige keer werkte het. Werkt het vandaag ook?
 
 <!--
 Les M2.6, de laatste van drie practicumlessen en de afsluiting van keuzethema M. Vorige les: de besturing programmeren en testen (M2.5). Er is geen volgende les in dit thema.
@@ -74,9 +74,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Testen: scenario 0, 1 en 2 draaien
-- Verbeteren: één verandering, eerlijk opschrijven
-- Laten zien: voorspellen, draaien, vergelijken
+- Je besturing testen op drie scenario's
+- Eén fout verbeteren en eerlijk opschrijven
+- Je besturing laten zien met een voorspelling
 
 </Stagger>
 
@@ -94,7 +94,7 @@ Waarom dit ertoe doet: een besturing die op één dag werkt, zegt weinig. Een be
 
 <!--
 DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 5 en 6. Mijlpaal 4 uit M2.5 staat nog open bij elk tweetal dat niet klaar is: ik loop langs terwijl jullie de toets draaien en stel jullie een regelvraag.
-Mijlpaal 5: de toets is gedaan en verbeterd, de eindbalans is ingevuld. Ik teken af. Mijlpaal 6: ingeleverd en gedemonstreerd: de demoronde in de les, het dossier bij mij.
+Mijlpaal 5: de toets is gedaan en verbeterd, de eindbalans is ingevuld. Ik teken af uit het dossier. Mijlpaal 6: ingeleverd en gedemonstreerd: de demoronde in de les, het dossier bij mij.
 -->
 
 ---
@@ -194,19 +194,19 @@ Wie B kiest, laat het weg: dan is de balans niet eerlijk. Wie C kiest, is vaag: 
 
 # Toets, verbeter en bereid nu je demo voor
 
-- Wat: stap 1 tot en met 4
-- Hoe: tweetal, eerste twee minuten zonder hulp
-- Vast? Eerst het buurtweetal, dan ik
-- Klaar? Logboek, daarna tweede proef
+- Maak in je tweetal stap 1 tot en met 4.
+- Thuis: het formulier. Vwo ook stap 5.
+- Eerst twee minuten zelf. Daarna een hint.
+- Klaar? Vul je logboek in.
 
 <Timer :minuten="17" />
 
 <!--
 PRACTICUM (0:19 tot 0:36). Begin pas als controle 1 tot en met 3 goed gingen.
 Eerst doen we één rij van de eindbalans samen, voor de slagboom: S2, scenario 1, 3900 ms, ronde 2000 naar 1500, daarna 2400 ms. Ik vraag: "Welke kolom vul je nu in, en waarom met een getal?" Bij stap 1 voorspelt elk tweetal eerst welk scenario hun besturing niet haalt.
-Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het buurtweetal, dan ik), het werk (ik teken mijlpaal 5 af, de rest is huiswerk) en klaar (het logboek, daarna een tweede proef).
+Ik zeg de zes punten: wat (stap 1 tot en met 4), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achteraan het werkblad, dan het buurtweetal, dan ik), het werk (mijlpaal 5 teken ik af uit het dossier, wat niet af is, is huiswerk) en klaar (het logboek, daarna een tweede proef).
 Ik vraag naar de aanpak: "Hoe weet je dat deze verandering de fout verhielp?" en "Hoe controleer je dat dit getal klopt?".
-Ik loop langs. Eerst de tweetallen die mijlpaal 4 nog moeten afronden: regelvraag aan elke leerling. Dan mijlpaal 5 per tweetal: de toets is gedaan, één fout is verbeterd, de eindbalans is ingevuld.
+Ik loop langs. Eerst de tweetallen die mijlpaal 4 nog moeten afronden: regelvraag aan elke leerling. Daarna regelvraag 2, ongeveer een minuut per leerling. Met dertig leerlingen haal ik er ongeveer vijftien; de rest stel ik in een volgend lesuur.
 Tijdcontrole: om 0:25 heeft elk tweetal de toets gedraaid; om 0:31 is de eindbalans bezig; om 0:34 zeg ik: "Bedenk je proef en zeg de voorspelling hardop aan je partner."
 -->
 

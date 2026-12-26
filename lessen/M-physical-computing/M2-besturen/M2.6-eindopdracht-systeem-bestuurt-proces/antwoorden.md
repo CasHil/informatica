@@ -42,6 +42,8 @@ Die laatste kolom is wat "eerlijk" betekent: ook als alle eisen gehaald zijn, ka
 
 **Als het proces een eis echt niet haalt.** Voorbeeld: een leerling kiest voor de kamer een eigen scenario met `buiten=0`. Dan is de verwarming te zwak om 20 graden te houden (bij 20 graden verliest de kamer meer warmte dan de verwarming levert). K1 kan dan niet gehaald worden, wat de ronde ook is. Dat is een goed gebrek om op te schrijven: de eis en het proces passen niet bij elkaar. Een leerling die dat zegt, begrijpt het model.
 
+**Stap 5, extra.** (I) Ja. Voorbeeld: een kamer met `buiten=4`. De verwarming is dan te zwak: de kamer komt niet boven 18,8 graden. K1 gaat fout, welke `RONDE`, `ONDER` of `BOVEN` je ook kiest. Het programma bepaalt alleen wanneer de verwarming aan staat, niet hoe sterk ze is. Elk ander voorbeeld met zo'n uitleg is goed.
+
 ## Niveau per opdracht (RTTI)
 
 | Opdracht | Niveau |

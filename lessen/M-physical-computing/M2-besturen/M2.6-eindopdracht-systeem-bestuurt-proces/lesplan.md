@@ -43,7 +43,7 @@ De doelen komen pas op slide 5: de klas ziet eerst dat dezelfde besturing op de 
 | 0:13 | Controle van begrip | 9 | Moment 1 | Schrijft op |
 | 0:14 | Voordoen | 10 | Verbetert de slagboom met één verandering | Zegt de volgende stap |
 | 0:17 | Controle van begrip | 11 en 12 | Moment 2 en 3 | Schrijft op |
-| 0:19 | Practicum | 13 | Doet één rij van de eindbalans samen, loopt langs, tekent mijlpaal 4 en 5 af | Stap 1 tot en met 4 |
+| 0:19 | Practicum | 13 | Doet één rij samen, loopt langs, stelt regelvragen | Stap 1 tot en met 4 |
 | 0:36 | Demoronde | 14 | Luistert mee | Laat de proef zien, geeft top en tip |
 | 0:46 | Afsluiting | 15 en 16 | Exit-ticket, inleveren | Vult alleen een briefje in |
 
@@ -111,13 +111,13 @@ Wat een fout antwoord betekent:
 - Moment 2, A: leest voor. B: slaat de besturing over. C: bouwt iets nieuws in de demo.
 - Moment 3, B: laat het gebrek weg. C: vaag ("bijna goed"). D: geeft de toets de schuld zonder bewijs.
 
-Mijlpaal 5 teken je af tijdens het practicum: de toets is op alle scenario's gedraaid, één fout is verbeterd (of het gebrek staat in de eindbalans) en de eindbalans is ingevuld. Stel daarbij aan elke leerling een regelvraag (regelvraag 2; de vragen staan onder Beoordeling). Wie mijlpaal 4 nog mist, krijgt eerst regelvraag 1.
+Mijlpaal 5 teken je na de les af uit het dossier: de toets is op alle scenario's gedraaid, één fout is verbeterd (of het gebrek staat in de eindbalans) en de eindbalans is ingevuld. Tijdens het practicum stel je regelvraag 2 (de vragen staan onder Beoordeling), ongeveer een minuut per leerling. Wie mijlpaal 4 nog mist, krijgt eerst regelvraag 1. Met dertig leerlingen haal je vandaag ongeveer vijftien vragen; de rest stel je in een volgend lesuur.
 
 ## Zelfstandig werken
 
 **Slide 13, 17 minuten.** Begin pas als moment 1 tot en met 3 goed gingen. Anders doe je eerst een voorbeeld samen en wordt de demoronde korter.
 
-Vóór de timer start doe je één rij van de eindbalans samen, voor de slagboom: S2, scenario 1, 3900 ms, ronde 2000 naar 1500, daarna 2400 ms. Vraag: "Welke kolom vul je nu in, en waarom met een getal?" Help met vragen, niet met antwoorden. De tweetallen doen stap 1 tot en met 4 met hun eigen besturing; bij stap 1 voorspellen ze eerst welk scenario hun besturing niet haalt. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst het buurtweetal, dan jij. Wie moment 1 tot en met 3 fout had, begint met jou aan stap 1 en de eis die fout ging.
+Vóór de timer start doe je één rij van de eindbalans samen, voor de slagboom: S2, scenario 1, 3900 ms, ronde 2000 naar 1500, daarna 2400 ms. Vraag: "Welke kolom vul je nu in, en waarom met een getal?" Help met vragen, niet met antwoorden. De tweetallen doen stap 1 tot en met 4 met hun eigen besturing; bij stap 1 voorspellen ze eerst welk scenario hun besturing niet haalt. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint achteraan het werkblad, dan het buurtweetal, dan jij. Wie moment 1 tot en met 3 fout had, begint met jou aan stap 1 en de eis die fout ging.
 
 | Stap | Soort | Inhoud | Minuten |
 | --- | --- | --- | --- |
@@ -143,9 +143,9 @@ Wat je vaak ziet, en wat je dan vraagt:
 
 Lukt de verbetering niet, dan schrijft het tweetal het gebrek in de eindbalans en gaat het door.
 
-**Slide 14, 10 minuten: de demoronde.** Steeds twee tweetallen samen, vier minuten per tweetal. Het tweetal zegt de voorspelling, draait de toets en vergelijkt; het andere tweetal schrijft een top en een tip op. Loop rond en geef per leerling een niveau voor onderdeel 8 (de criteria staan onder Beoordeling).
+**Slide 14, 10 minuten: de demoronde.** Steeds twee tweetallen samen, vier minuten per tweetal. Het tweetal zegt de voorspelling, draait de toets en vergelijkt; het andere tweetal schrijft een top en een tip op. Bij een oneven aantal maak je één groep van drie tweetallen, met drie minuten per tweetal. Loop rond en geef per leerling een niveau voor onderdeel 8 (de criteria staan onder Beoordeling).
 
-Huiswerk: het reflectieformulier (alleen, ongeveer 15 minuten) en wat niet af is van de eindbalans. Vwo doet ook stap 5, en het onderzoek naar de ronde uit M2.5 als dat nog niet gedaan is (samen ongeveer 20 minuten). Zeg de deadline voor het dossier hardop en schrijf hem op het bord.
+Huiswerk: het reflectieformulier (alleen, ongeveer 15 minuten) en wat niet af is van de eindbalans. Vwo doet ook stap 5, en het onderzoek naar de ronde uit M2.5 als dat nog niet gedaan is (samen ongeveer 20 minuten). Wie thuis geen computer heeft, bedenkt bij stap 5 het scenario en een voorspelling en draait het op school. Zeg de deadline voor het dossier hardop en schrijf hem op het bord.
 
 ### Beoordeling
 
@@ -253,7 +253,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Er is gee
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), naast de werkbladen van M2.4 en M2.5. De uitkomsten van de toets, het beoordelingsmodel met cijfer, de regelvragen, de criteria voor de demo en de afspraken over eigen werk staan in dit lesplan onder Beoordeling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), naast de werkbladen van M2.4 en M2.5. Deel het werkblad uit bij slide 6, na de ontdekking. De uitkomsten van de toets, het beoordelingsmodel met cijfer, de regelvragen, de criteria voor de demo en de afspraken over eigen werk staan in dit lesplan onder Beoordeling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst voor de regelvragen.
 - `materiaal/`: `sim_microbit.py` (gelijk aan dat van M1.1), `scenarios.py` (gelijk aan dat van M2.4) en `draai_scenarios.py`, dat het programma van een tweetal op scenario 0, 1 en 2 draait. Alles in dezelfde map als het programma.
 - Eén computer per tweetal met Python 3.11 of nieuwer en een editor zoals Thonny.

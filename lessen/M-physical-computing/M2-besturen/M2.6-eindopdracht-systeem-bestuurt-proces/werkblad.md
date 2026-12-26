@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Dit leer je.** Je test je besturing op andere dagen, verbetert wat misgaat en laat hem zien.
+
 Leg de werkbladen van M2.4 en M2.5 naast dit blad. Samen met je programma vormen ze je dossier.
 
 ## De eindopdracht
@@ -110,7 +112,13 @@ sim.stil = True
 atexit.register(scenarios._einde, kamer, "kamer", 1, 180000)   # K1 telt vanaf 180 s
 ```
 
-Start het programma en lees het rapport. Haalt je besturing de eisen uit M2.4? Schrijf in de eindbalans wat er gebeurde. Zet daarna de regel met `scenarios.wereld(...)` weer terug.
+Start het programma en lees het rapport. Haalt je besturing de eisen uit M2.4? Schrijf in de eindbalans wat er gebeurde.
+
+**(extra)** Bestaat er een wereld waarin je besturing een eis nooit haalt, welke waarden je ook in je programma zet? Zoek er een en leg uit waarom.
+
+......................................................
+
+Zet daarna de regel met `scenarios.wereld(...)` weer terug.
 
 ## Het reflectieformulier
 
@@ -147,3 +155,16 @@ Handtekening: ............................................  Datum: .............
 | wie | wat deed ik | wat deed mijn partner | hulp die ik kreeg of gebruikte |
 | --- | --- | --- | --- |
 | | | | |
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Wat is er op een andere dag of bij een storing anders dan in de oefenronde?
+- **Stap 1, hint 2.** Zoek in de uitvoer bij elk scenario de regels onder `--- toets`.
+- **Stap 2, hint 1.** Kijk welke eis fout ging. Welk getal of welke regel in je programma heeft daarmee te maken?
+- **Stap 2, hint 2.** Gaat de eis over tijd? Kijk dan terug naar je som van M2.4, stap 2c.
+- **Stap 3, hint 1.** Zet je eisen van M2.4 onder elkaar. Zoek bij elke eis het getal in de uitvoer.
+- **Stap 4, hint 1.** Denk aan iets wat je bij stap 2 zag gebeuren. Welk getal verwacht je als je dat herhaalt?
+- **Stap 5, hint 1.** Verander eerst één instelling van de wereld, in kleine stappen.
+- **Stap 5, hint 2.** Bij (extra): lees in het rapport eerst de hoogste en de laagste waarde. Vergelijk die met je eis.
