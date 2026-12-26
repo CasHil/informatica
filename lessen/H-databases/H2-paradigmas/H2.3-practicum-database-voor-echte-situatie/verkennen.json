@@ -13,7 +13,7 @@
         "uitleg": "De 1 en de N bij een lijn zeggen hoeveel er aan die kant bij één ding horen: 1 is één, N is veel."
       }
     ],
-    "intro": "Voordat je een database bouwt, test je of het model je vragen kan beantwoorden. Je volgt voor elke vraag een pad van tabel naar tabel, langs de lijnen; ontbreekt een lijn, dan stopt het pad bij een vraagteken. Klik op **Volgende**: eerst komt een vraag, dan het pad.",
+    "intro": "Kan dit model elke vraag van de kantine beantwoorden? Je ziet drie tabellen met lijnen ertussen. Klik op **Start** en voorspel bij elke vraag eerst.",
     "onderschriften": [
       "Het model van een schoolkantine: leerlingen, bestellingen en broodjes. Een lijn betekent dat de ene tabel naar de andere verwijst. Tussen leerlingen en bestellingen staat een lijn: één leerling heeft veel bestellingen.",
       "Vraag 1: Hoeveel bestellingen deed elke leerling? Voorspel eerst: kan het model dit beantwoorden? Het pad moet van leerlingen naar bestellingen lopen.",
@@ -62,7 +62,7 @@
         "uitleg": "Een kolom met het nummer van een rij in een andere tabel. In bestellingen wijst leerling_id naar een rij in leerlingen."
       }
     ],
-    "intro": "Een vraag over meer tabellen schrijf je in SQL door het pad van de vraag te volgen: elke stap is een JOIN. Bovenaan staat het pad van de kantine: leerlingen, bestellingen en broodjes. Klik op **Volgende**: bij elke klik komt er een regel SQL bij.",
+    "intro": "Hoe maak je van een pad een SELECT? Bovenaan staan de drie tabellen van de kantine. Klik op **Start**: bij elke klik komt er SQL bij.",
     "onderschriften": [
       "De vraag is: welke leerling bestelde welk broodje? Het pad loopt van leerlingen via bestellingen naar broodjes. Hoe wordt dat SQL?",
       "Je begint bij FROM bestellingen: de tabel in het midden, want die heeft de verwijzingen (leerling_id en broodje_id) naar de andere twee.",
