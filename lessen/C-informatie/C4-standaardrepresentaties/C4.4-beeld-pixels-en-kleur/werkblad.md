@@ -83,6 +83,20 @@ bits: ..............  bytes: ..............
 
 **a.** (havo) Teken een plusteken in een rooster van 5 bij 5 vakjes: de middelste rij en de middelste kolom zijn zwart. Schrijf het plaatje op als 25 bits, rij na rij.
 
+```
++--+--+--+--+--+
+|  |  |  |  |  |
++--+--+--+--+--+
+|  |  |  |  |  |
++--+--+--+--+--+
+|  |  |  |  |  |
++--+--+--+--+--+
+|  |  |  |  |  |
++--+--+--+--+--+
+|  |  |  |  |  |
++--+--+--+--+--+
+```
+
 ..................................................................
 
 **b.** Deze 24 bits horen bij een plaatje dat 6 vakjes breed is. Hoeveel rijen heeft het plaatje? ..............

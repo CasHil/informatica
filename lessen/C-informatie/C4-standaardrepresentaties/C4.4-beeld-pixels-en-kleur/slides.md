@@ -77,7 +77,7 @@ Een plaatje is bits plus een breedte
 
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking krijgt een naam: een pixel is één vakje van het plaatje, het hele rooster heet een bitmap. Een plaatje is een rij getallen plus de breedte.
-Voor zwart-wit is één bit per pixel genoeg. Dat is het kleinste plaatje dat bestaat. Straks: wat als je meer dan twee kleuren wilt?
+Voor zwart-wit is één bit per pixel genoeg. Minder kan niet als je elke pixel apart opslaat. Straks: wat als je meer dan twee kleuren wilt?
 -->
 
 ---
@@ -265,7 +265,8 @@ clicks: 1
 BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:34). Werkblad opdracht 2.
 2a (ik doe): "Zwart-wit is één bit per pixel. 640 keer 480 is 307 200 pixels, dus 307 200 bits. Een byte is acht bits, dus gedeeld door 8: 38 400 bytes." 2b (wij doen, in tweetallen): 10 keer 10 is 100 pixels, keer 3 is 300 bytes. 2c (jij doet): alleen, wisbordje omhoog, dan klikken: 20 keer 10 is 200 pixels, keer 3 is 600 bytes.
 Wie 60 schrijft, vergeet de bytes per pixel of deelt door 10. Wie 200 schrijft, vergeet de bytes per pixel. Wie 30 schrijft, telt 20 plus 10.
-Minder dan 80% goed: nog één voorbeeld op het bord (30 bij 10, drie bytes: 900) en het zelfstandig werken beperken tot opdracht 3a, 4a en 5a.
+Minder dan 80% goed: nog één voorbeeld op het bord (30 bij 10, drie bytes: 900) en het zelfstandig werken beperken tot opdracht 3a, 4a en 5a (vwo 3b en 4b).
+Vwo klaar met 2c? Begin aan 6a.
 -->
 
 ---
@@ -291,18 +292,20 @@ Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: 3a tot en met 3c, 4a, 5a
-- Vwo: 3b tot en met 3e, 4a, 4b, 5a, 5b
+- Vwo: 3b tot en met 3e, 4b, dan 6
 - Eerst twee minuten zonder hulp
 - Vast? Hint, dan buur, dan docent
 
-Thuis havo: 4c, 5b tot en met 5d, 7. Thuis vwo: 4c, 4d, 5c tot en met 5e, 6, 7.
+Thuis havo: 4c, 5b tot en met 5d, 7. Thuis vwo: 4c, 4d, 5b tot en met 5e, 7.
+
+Klaar? Havo opdracht 7, vwo 5e.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:44). Begin pas als controle 6 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (huiswerk staat op de dia) en klaar (begin aan het huiswerk).
-Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 4a.
+Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 5a.
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Wat ik veel zie: bits en bytes door elkaar halen, de bytes per pixel vergeten, en breedte en hoogte optellen in plaats van vermenigvuldigen.
 -->
 
