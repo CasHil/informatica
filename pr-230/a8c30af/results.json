@@ -1,0 +1,2441 @@
+{
+  "version": 3,
+  "sha": "a8c30af744288dcaf9b1c94a6c320a44b2925457",
+  "baseSha": "9fa736a215cf0d572f989977f134d4da88b7f9cf",
+  "preview": "https://pr-230.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of UX1.5 opens with what the student learns",
+      "path": "/les/UX1.5/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je haalt een scherm uit elkaar en zegt wat elk deel doet, en voor wie.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je haalt een scherm uit elkaar en zegt wat elk deel doet, en voor wie.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Voor wie ontwerp je?"
+        }
+      ],
+      "path": "/dia/UX2.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Voor wie ontwerp je?"
+        }
+      ],
+      "path": "/dia/UX2.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Voor wie ontwerp je?"
+        }
+      ],
+      "path": "/dia/UX2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Voor wie ontwerp je?"
+        }
+      ],
+      "path": "/dia/UX2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "Persona's en scenario's: voor wie ontwerp je?"
+        }
+      ],
+      "path": "/domein/ux/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "Persona's en scenario's: voor wie ontwerp je?"
+        }
+      ],
+      "path": "/domein/ux/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "b. (I) Goed is dat het niet kan: ook een leeg scherm, een kleur of niets doen is besloten door de ontwerper. Een leerling die een tegenvoorbeeld zoekt en uitlegt waarom het toch een keuze is, heeft het goed."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1) Doel 2. Keuze: de reeks met een vlam. Effect: omdat je de reeks niet kwijt wilt, loop je nog even (doen), en je voelt je trots of onrustig (voelen). Voor wie: de app (je komt terug) en jij als je daardoor echt vaker loopt. Veelgemaakt fout: alleen de keuze noemen (\"een vlam\") zonder effect, of \"voor wie: jij\" zonder de app."
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Doel 1. Bijvoorbeeld: een rustdag, een einde van de dag, een knop om de reeks te pauzeren, een tekst over wat gezond is. Veelgemaakt fout: iets noemen wat er wel staat, zoals de ranglijst."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Doel 2. Keuze: het percentage \"87% past bij jou\". Effect: omdat je denkt dat de film goed bij je past (denken), zet je hem eerder aan (doen). Voor wie: de app (je kijkt langer) en jij als het percentage klopt. Veelgemaakte fout: alleen de keuze noemen zonder effect, of \"voor wie: jij\" zonder de app."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Doel 1. Bijvoorbeeld: een einde van de dag, een knop om de reeks te pauzeren, uitleg bij de ranglijst. Een rustdag of tekst over gezondheid staat al op het blad. Veelgemaakt fout: iets noemen wat er wel staat, zoals de ranglijst."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        }
+      ],
+      "path": "/les/UX1.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "b. (I) Goed is dat het niet kan: ook een leeg scherm, een kleur of niets doen is besloten door de ontwerper. Een leerling die een tegenvoorbeeld zoekt en uitlegt waarom het toch een keuze is, heeft het goed."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1) Doel 2. Keuze: de reeks met een vlam. Effect: omdat je de reeks niet kwijt wilt, loop je nog even (doen), en je voelt je trots of onrustig (voelen). Voor wie: de app (je komt terug) en jij als je daardoor echt vaker loopt. Veelgemaakt fout: alleen de keuze noemen (\"een vlam\") zonder effect, of \"voor wie: jij\" zonder de app."
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Doel 1. Bijvoorbeeld: een rustdag, een einde van de dag, een knop om de reeks te pauzeren, een tekst over wat gezond is. Veelgemaakt fout: iets noemen wat er wel staat, zoals de ranglijst."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Doel 2. Keuze: het percentage \"87% past bij jou\". Effect: omdat je denkt dat de film goed bij je past (denken), zet je hem eerder aan (doen). Voor wie: de app (je kijkt langer) en jij als het percentage klopt. Veelgemaakte fout: alleen de keuze noemen zonder effect, of \"voor wie: jij\" zonder de app."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Doel 1. Bijvoorbeeld: een einde van de dag, een knop om de reeks te pauzeren, uitleg bij de ranglijst. Een rustdag of tekst over gezondheid staat al op het blad. Veelgemaakt fout: iets noemen wat er wel staat, zoals de ranglijst."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        }
+      ],
+      "path": "/les/UX1.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        },
+        {
+          "before": "page-9-spot-7-before.png",
+          "after": "page-9-spot-7-after.png"
+        },
+        {
+          "before": "page-9-spot-8-before.png",
+          "after": "page-9-spot-8-after.png"
+        },
+        {
+          "before": "page-9-spot-9-before.png",
+          "after": "page-9-spot-9-after.png"
+        },
+        {
+          "before": "page-9-spot-10-before.png",
+          "after": "page-9-spot-10-after.png"
+        },
+        {
+          "before": "page-9-spot-11-before.png",
+          "after": "page-9-spot-11-after.png"
+        },
+        {
+          "before": "page-9-spot-12-before.png",
+          "after": "page-9-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's (alleen vwo daarna ook UX1.6, na UX2.5)"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je? (alleen vwo: direct na UX1.5 ook UX1.6; gemengde klas: na UX2.5)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "Het werkblad, één per leerling. Deel het uit bij slide 15: eerder verklapt het dat weglaten ook een keuze is."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk kan zonder telefoon. Alleen opdracht 4 gebruikt er een."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "0:27 Begeleide inoefening, controle 5 14 Tweetallen ontleden het rode bolletje Schrijft de drie delen (opdracht 1a)"
+        },
+        {
+          "kind": "added",
+          "text": "0:27 Begeleide inoefening, controle 5 14 Tweetallen ontleden het rode bolletje Schrijft de drie delen op het wisbordje"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst de keuze in mijn eigen woorden, zonder vakwoord: de volgende video start vanzelf.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Dan het effect. Om te blijven kijken hoef ik niets te doen, om te stoppen wel. Dat gaat over doen. Omdat het vanzelf gaat, kost doorkijken niets en stoppen een handeling.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wie wint? De app: langer kijken betekent meer advertenties. Ik heb gemak, en dat is geen misleiding. Dus allebei, maar vooral de app.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 6 \"Er staat geen klok.\" Is dat een ontwerpkeuze? B (ja, ook weglaten is een keuze) 1 Terug naar slide 4, klik 7 en 8"
+        },
+        {
+          "kind": "removed",
+          "text": "2 10 \"De video start vanzelf\": welk effect? C (doen) 2 Terug naar slide 9, klik 2"
+        },
+        {
+          "kind": "removed",
+          "text": "3 11 \"Er staat nergens een klok\": welk effect? A (denken) 2 Deel 6 van opdracht 1b samen invullen"
+        },
+        {
+          "kind": "removed",
+          "text": "4 13 \"De teller maakt dat mensen langer kijken\": wat is beter? B (\"Ik verwacht dat ...\" met wat je zou tellen) 3 Slide 12 nog eens, \"ik verwacht\" laten zeggen"
+        },
+        {
+          "kind": "removed",
+          "text": "4b 13 Je verwacht dat mensen langer kijken. Is \"wat mensen ervan vinden\" dan een goed meetteken? (ja of nee) Nee (bij een verwachting over doen tel je wat ze doen) 3 Terug naar slide 12, klik 4: wat zie of tel je?"
+        },
+        {
+          "kind": "added",
+          "text": "1 6 Je kunt niet zien wie je profiel bekeek. Ontwerpkeuze? B (ja, ook weglaten is een keuze) 1 Terug naar slide 4, klik 7 en 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 10 \"Meldingen uitzetten kost vijf tikken\": welk effect? C (doen) 2 Terug naar slide 9, klik 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 11 \"Er staat nergens een klok\": welk effect? A (denken) 2 Deel 7 van opdracht 1b samen invullen"
+        },
+        {
+          "kind": "added",
+          "text": "4 13 \"De grote deelknop maakt dat mensen meer delen\": wat is beter? B (\"Ik verwacht dat ...\" met wat je zou tellen) 3 Slide 12 nog eens, \"ik verwacht\" laten zeggen"
+        },
+        {
+          "kind": "added",
+          "text": "4b 13 Je verwacht dat mensen meer delen. Is \"wat mensen ervan vinden\" dan een goed meetteken? (ja of nee) Nee (bij een verwachting over doen tel je wat ze doen) 3 Terug naar slide 12, klik 4: wat zie of tel je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 144 min Dit is opdracht 1a. Tweetallen schrijven 2 minuten de drie delen op. Klik daarna per deel. Doen (je tikt erop) en voelen (nieuwsgierig of onrustig) zijn allebei goed."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 144 min Tweetallen schrijven 2 minuten de drie delen op. Klik daarna per deel. Doen (je tikt erop) en voelen (nieuwsgierig of onrustig) zijn allebei goed."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Havo maakt opdracht 1 en 2, vwo opdracht 1 tot en met 3. Gebruik steeds keuze, effect en voor wie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Havo maakt opdracht 1 en 2, vwo opdracht 1 tot en met 3. Begin met 1a, samen met je buur.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Bij 1b werk je eerst twee minuten alleen. Vast? Lees een hint, dan je buur, dan ik.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1b De delen van Stapjes ontleden deel 1, 2, 3 en 5; de rest thuis ook deel 6; de rest thuis 8 (vwo 9)"
+        },
+        {
+          "kind": "added",
+          "text": "1a, 1b De delen van Stapjes ontleden deel 1, 2, 3 en 5; de rest thuis ook deel 6; de rest thuis 8 (vwo 9)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Een scherm op je eigen telefoon extra thuis zelf"
+        },
+        {
+          "kind": "added",
+          "text": "4 Een scherm op je telefoon, en een scherm zonder keuzes extra extra zelf"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Stapjes toont een reeks van 12 dagen. Ontleed dit in keuze, effect en voor wie. (Doel 2)"
+        },
+        {
+          "kind": "removed",
+          "text": "Noem een keuze die op het scherm van Stapjes ontbreekt. (Doel 1)"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe controleer je je verwachting? (Doel 3)"
+        },
+        {
+          "kind": "added",
+          "text": "Een filmapp toont: \"87% past bij jou\". Ontleed dit in keuze, effect en voor wie. (Doel 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Noem iets wat bij Stapjes ontbreekt en niet op je werkblad staat. (Doel 1)"
+        },
+        {
+          "kind": "added",
+          "text": "Je verwacht meer wandelen door de reeks. Hoe controleer je dat? (Doel 3)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        }
+      ],
+      "path": "/les/UX1.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        },
+        {
+          "before": "page-10-spot-9-before.png",
+          "after": "page-10-spot-9-after.png"
+        },
+        {
+          "before": "page-10-spot-10-before.png",
+          "after": "page-10-spot-10-after.png"
+        },
+        {
+          "before": "page-10-spot-11-before.png",
+          "after": "page-10-spot-11-after.png"
+        },
+        {
+          "before": "page-10-spot-12-before.png",
+          "after": "page-10-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's (alleen vwo daarna ook UX1.6, na UX2.5)"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je? (alleen vwo: direct na UX1.5 ook UX1.6; gemengde klas: na UX2.5)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "Het werkblad, één per leerling. Deel het uit bij slide 15: eerder verklapt het dat weglaten ook een keuze is."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk kan zonder telefoon. Alleen opdracht 4 gebruikt er een."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "0:27 Begeleide inoefening, controle 5 14 Tweetallen ontleden het rode bolletje Schrijft de drie delen (opdracht 1a)"
+        },
+        {
+          "kind": "added",
+          "text": "0:27 Begeleide inoefening, controle 5 14 Tweetallen ontleden het rode bolletje Schrijft de drie delen op het wisbordje"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst de keuze in mijn eigen woorden, zonder vakwoord: de volgende video start vanzelf.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Dan het effect. Om te blijven kijken hoef ik niets te doen, om te stoppen wel. Dat gaat over doen. Omdat het vanzelf gaat, kost doorkijken niets en stoppen een handeling.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wie wint? De app: langer kijken betekent meer advertenties. Ik heb gemak, en dat is geen misleiding. Dus allebei, maar vooral de app.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 6 \"Er staat geen klok.\" Is dat een ontwerpkeuze? B (ja, ook weglaten is een keuze) 1 Terug naar slide 4, klik 7 en 8"
+        },
+        {
+          "kind": "removed",
+          "text": "2 10 \"De video start vanzelf\": welk effect? C (doen) 2 Terug naar slide 9, klik 2"
+        },
+        {
+          "kind": "removed",
+          "text": "3 11 \"Er staat nergens een klok\": welk effect? A (denken) 2 Deel 6 van opdracht 1b samen invullen"
+        },
+        {
+          "kind": "removed",
+          "text": "4 13 \"De teller maakt dat mensen langer kijken\": wat is beter? B (\"Ik verwacht dat ...\" met wat je zou tellen) 3 Slide 12 nog eens, \"ik verwacht\" laten zeggen"
+        },
+        {
+          "kind": "removed",
+          "text": "4b 13 Je verwacht dat mensen langer kijken. Is \"wat mensen ervan vinden\" dan een goed meetteken? (ja of nee) Nee (bij een verwachting over doen tel je wat ze doen) 3 Terug naar slide 12, klik 4: wat zie of tel je?"
+        },
+        {
+          "kind": "added",
+          "text": "1 6 Je kunt niet zien wie je profiel bekeek. Ontwerpkeuze? B (ja, ook weglaten is een keuze) 1 Terug naar slide 4, klik 7 en 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 10 \"Meldingen uitzetten kost vijf tikken\": welk effect? C (doen) 2 Terug naar slide 9, klik 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 11 \"Er staat nergens een klok\": welk effect? A (denken) 2 Deel 7 van opdracht 1b samen invullen"
+        },
+        {
+          "kind": "added",
+          "text": "4 13 \"De grote deelknop maakt dat mensen meer delen\": wat is beter? B (\"Ik verwacht dat ...\" met wat je zou tellen) 3 Slide 12 nog eens, \"ik verwacht\" laten zeggen"
+        },
+        {
+          "kind": "added",
+          "text": "4b 13 Je verwacht dat mensen meer delen. Is \"wat mensen ervan vinden\" dan een goed meetteken? (ja of nee) Nee (bij een verwachting over doen tel je wat ze doen) 3 Terug naar slide 12, klik 4: wat zie of tel je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 144 min Dit is opdracht 1a. Tweetallen schrijven 2 minuten de drie delen op. Klik daarna per deel. Doen (je tikt erop) en voelen (nieuwsgierig of onrustig) zijn allebei goed."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 144 min Tweetallen schrijven 2 minuten de drie delen op. Klik daarna per deel. Doen (je tikt erop) en voelen (nieuwsgierig of onrustig) zijn allebei goed."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Havo maakt opdracht 1 en 2, vwo opdracht 1 tot en met 3. Gebruik steeds keuze, effect en voor wie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Havo maakt opdracht 1 en 2, vwo opdracht 1 tot en met 3. Begin met 1a, samen met je buur.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Bij 1b werk je eerst twee minuten alleen. Vast? Lees een hint, dan je buur, dan ik.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1b De delen van Stapjes ontleden deel 1, 2, 3 en 5; de rest thuis ook deel 6; de rest thuis 8 (vwo 9)"
+        },
+        {
+          "kind": "added",
+          "text": "1a, 1b De delen van Stapjes ontleden deel 1, 2, 3 en 5; de rest thuis ook deel 6; de rest thuis 8 (vwo 9)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Een scherm op je eigen telefoon extra thuis zelf"
+        },
+        {
+          "kind": "added",
+          "text": "4 Een scherm op je telefoon, en een scherm zonder keuzes extra extra zelf"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Stapjes toont een reeks van 12 dagen. Ontleed dit in keuze, effect en voor wie. (Doel 2)"
+        },
+        {
+          "kind": "removed",
+          "text": "Noem een keuze die op het scherm van Stapjes ontbreekt. (Doel 1)"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe controleer je je verwachting? (Doel 3)"
+        },
+        {
+          "kind": "added",
+          "text": "Een filmapp toont: \"87% past bij jou\". Ontleed dit in keuze, effect en voor wie. (Doel 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Noem iets wat bij Stapjes ontbreekt en niet op je werkblad staat. (Doel 1)"
+        },
+        {
+          "kind": "added",
+          "text": "Je verwacht meer wandelen door de reeks. Hoe controleer je dat? (Doel 3)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        }
+      ],
+      "path": "/les/UX1.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        },
+        {
+          "before": "page-11-spot-8-before.png",
+          "after": "page-11-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je haalt een scherm uit elkaar en zegt wat elk deel doet, en voor wie."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een scherm zonder ontwerpkeuzes? Teken het, of leg uit waarom het niet kan."
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Wat wil je doen als je deze regel op je scherm ziet?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Begin je zin met \"Omdat\" en schrijf eerst op wat je ziet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Kies een deel waar de app meer wint dan jij."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Wat kun je zien of tellen als iemand de app gebruikt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: maak twee groepen die alleen in dat ene deel verschillen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Zoek ook naar iets wat er niet staat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        }
+      ],
+      "path": "/les/UX1.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        },
+        {
+          "before": "page-12-spot-8-before.png",
+          "after": "page-12-spot-8-after.png"
+        },
+        {
+          "before": "page-12-spot-9-before.png",
+          "after": "page-12-spot-9-after.png"
+        },
+        {
+          "before": "page-12-spot-10-before.png",
+          "after": "page-12-spot-10-after.png"
+        },
+        {
+          "before": "page-12-spot-11-before.png",
+          "after": "page-12-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je haalt een scherm uit elkaar en zegt wat elk deel doet, en voor wie."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een scherm zonder ontwerpkeuzes? Teken het, of leg uit waarom het niet kan."
+        },
+        {
+          "kind": "added",
+          "text": "..................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Wat wil je doen als je deze regel op je scherm ziet?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Begin je zin met \"Omdat\" en schrijf eerst op wat je ziet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Kies een deel waar de app meer wint dan jij."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Wat kun je zien of tellen als iemand de app gebruikt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: maak twee groepen die alleen in dat ene deel verschillen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Zoek ook naar iets wat er niet staat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        }
+      ],
+      "path": "/les/UX1.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas heeft al gekozen als Bep van 74 binnenkomt, haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft."
+        },
+        {
+          "kind": "added",
+          "text": "Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas kiest eerst zelf. Dan komt Bep van 74 binnen, en haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden UX2.1: Voor wie ontwerp je?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden UX2.1: Persona's en scenario's: voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Ja. Eén gesprek kan van iemand zijn die de app heel anders gebruikt dan de meeste gebruikers. Voorbeeld: Fenna pakt elke ochtend dezelfde bus, maar veel reizigers zoeken juist een nieuwe route. Goed is: een voorbeeld en de reden dat één echte persoon niet voor iedereen spreekt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Voorbeeld: Lieke staat bij de halte en heeft haast. Ze opent de app en moet eerst inloggen. Hierdoor mist ze haar bus. (doel 2) Veelgemaakte antwoorden: een lijst functies, of een verhaal zonder hindernis."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Voorbeeld: \"Lieke staat bij de halte en haar bus komt zo.\" Wat misgaat: de app vraagt eerst om in te loggen. (doel 2) Veelgemaakte antwoorden: een lijst functies, of geen hindernis."
+        }
+      ],
+      "path": "/les/UX2.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas heeft al gekozen als Bep van 74 binnenkomt, haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft."
+        },
+        {
+          "kind": "added",
+          "text": "Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas kiest eerst zelf. Dan komt Bep van 74 binnen, en haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden UX2.1: Voor wie ontwerp je?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden UX2.1: Persona's en scenario's: voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Ja. Eén gesprek kan van iemand zijn die de app heel anders gebruikt dan de meeste gebruikers. Voorbeeld: Fenna pakt elke ochtend dezelfde bus, maar veel reizigers zoeken juist een nieuwe route. Goed is: een voorbeeld en de reden dat één echte persoon niet voor iedereen spreekt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Voorbeeld: Lieke staat bij de halte en heeft haast. Ze opent de app en moet eerst inloggen. Hierdoor mist ze haar bus. (doel 2) Veelgemaakte antwoorden: een lijst functies, of een verhaal zonder hindernis."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Voorbeeld: \"Lieke staat bij de halte en haar bus komt zo.\" Wat misgaat: de app vraagt eerst om in te loggen. (doel 2) Veelgemaakte antwoorden: een lijst functies, of geen hindernis."
+        }
+      ],
+      "path": "/les/UX2.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas heeft al gekozen als Bep van 74 binnenkomt, haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft."
+        },
+        {
+          "kind": "added",
+          "text": "Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas kiest eerst zelf. Dan komt Bep van 74 binnen, en haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het werkblad, één per tweetal."
+        },
+        {
+          "kind": "added",
+          "text": "Het werkblad, één per leerling. Deel het pas uit bij slide 18."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "0:30 Uitleg, controle 4 16, 17 Twee vragen aan echte gebruikers Schrijft een letter"
+        },
+        {
+          "kind": "removed",
+          "text": "0:33 Zelfstandig werken 18 Loopt rond Werkblad per tweetal"
+        },
+        {
+          "kind": "added",
+          "text": "0:30 Uitleg, controle 4 16, 17 Legt uit waar een persona vandaan komt Schrijft een letter"
+        },
+        {
+          "kind": "added",
+          "text": "0:33 Zelfstandig werken 18 Loopt rond Werkblad, in tweetallen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Lars, 15. Een naam helpt me aan één mens te denken in plaats van aan jongeren. De naam is niet van iemand die ik ken.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Zijn doel is niet sporten, daar kan ik niets mee. Het doel in de app: voor 18:00 laten weten of hij komt trainen. Of dat lukt, kan ik zien.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"De frustratie: elke keer inloggen en zijn team zoeken tussen veertien teams. Hier zie ik wat ik kan verbeteren.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 123 min Het scenario van Lars, een klik per zin."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"De aanleiding, waarom nu: Lars fietst naar huis en bedenkt dat hij morgen een toets heeft.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat hij wil: zijn trainer laten weten dat hij niet komt. Dat is zijn doel, nu in een situatie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wat hij doet: Zaalklaar openen en weer inloggen. Ik schrijf wat hij doet, geen schermnamen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De hindernis: zijn team zoeken tussen veertien. Dat is zijn frustratie, in actie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"De afloop: het lukt pas thuis, te laat. Een oplossing schrijf ik niet; die komt bij het ontwerpen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 123 min Het scenario van Lars, een klik per zin. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 15 Welk besluit steunt op een persona? A (grote letters, want Bep legt haar bril vaak weg) 3 Twee besluiten op het bord: \"persona of smaak?\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 17 Je maakt een persona: wat doe je eerst? D (een of twee echte gebruikers vragen) 1 Slide 16 nog eens"
+        },
+        {
+          "kind": "added",
+          "text": "3 15 Welk ontwerpbesluit komt uit een persona? A (grote letters, want Bep legt haar bril vaak weg) 3 Twee besluiten op het bord: \"persona of smaak?\""
+        },
+        {
+          "kind": "added",
+          "text": "4 17 Twee reizigers met een ander doel: wat doe je? D (één persona met één van die doelen) 1 Slide 16 nog eens"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, B: smaak als reden. C en D: een groep of \"gebruikers\" in het algemeen."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A: begint bij naam en foto. B: ontwerpt voor zichzelf. C: een gemiddelde persoon die niemand is."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3, B: smaak als reden. C: de leerling kijkt naar andere apps. D: \"gebruikers\" in het algemeen."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, A: twee doelen in één persoon. B: de leerling ontwerpt voor zichzelf. C: een gemiddelde dat niemand is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1812 min Begin pas als controle 3 en 4 goed gingen. Anders doe je opdracht 1 en 2 eerst klassikaal. Elk tweetal krijgt één werkblad."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1812 min Begin pas als controle 3 en 4 goed gingen. Anders doe je opdracht 1 en 2 eerst klassikaal. Elke leerling krijgt een werkblad; in het tweetal schrijven ze allebei op wat ze samen bedenken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Achteraan op het werkblad staan hints. Laat een leerling er één tegelijk lezen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf in drie zinnen een scenario voor die persona. (Doel 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Scenario voor die persona: schrijf de eerste zin (waarom nu) en wat er misgaat. (Doel 2)"
+        }
+      ],
+      "path": "/les/UX2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas heeft al gekozen als Bep van 74 binnenkomt, haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft."
+        },
+        {
+          "kind": "added",
+          "text": "Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas kiest eerst zelf. Dan komt Bep van 74 binnen, en haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het werkblad, één per tweetal."
+        },
+        {
+          "kind": "added",
+          "text": "Het werkblad, één per leerling. Deel het pas uit bij slide 18."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "0:30 Uitleg, controle 4 16, 17 Twee vragen aan echte gebruikers Schrijft een letter"
+        },
+        {
+          "kind": "removed",
+          "text": "0:33 Zelfstandig werken 18 Loopt rond Werkblad per tweetal"
+        },
+        {
+          "kind": "added",
+          "text": "0:30 Uitleg, controle 4 16, 17 Legt uit waar een persona vandaan komt Schrijft een letter"
+        },
+        {
+          "kind": "added",
+          "text": "0:33 Zelfstandig werken 18 Loopt rond Werkblad, in tweetallen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Lars, 15. Een naam helpt me aan één mens te denken in plaats van aan jongeren. De naam is niet van iemand die ik ken.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Zijn doel is niet sporten, daar kan ik niets mee. Het doel in de app: voor 18:00 laten weten of hij komt trainen. Of dat lukt, kan ik zien.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"De frustratie: elke keer inloggen en zijn team zoeken tussen veertien teams. Hier zie ik wat ik kan verbeteren.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 123 min Het scenario van Lars, een klik per zin."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"De aanleiding, waarom nu: Lars fietst naar huis en bedenkt dat hij morgen een toets heeft.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat hij wil: zijn trainer laten weten dat hij niet komt. Dat is zijn doel, nu in een situatie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wat hij doet: Zaalklaar openen en weer inloggen. Ik schrijf wat hij doet, geen schermnamen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De hindernis: zijn team zoeken tussen veertien. Dat is zijn frustratie, in actie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"De afloop: het lukt pas thuis, te laat. Een oplossing schrijf ik niet; die komt bij het ontwerpen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 123 min Het scenario van Lars, een klik per zin. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 15 Welk besluit steunt op een persona? A (grote letters, want Bep legt haar bril vaak weg) 3 Twee besluiten op het bord: \"persona of smaak?\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 17 Je maakt een persona: wat doe je eerst? D (een of twee echte gebruikers vragen) 1 Slide 16 nog eens"
+        },
+        {
+          "kind": "added",
+          "text": "3 15 Welk ontwerpbesluit komt uit een persona? A (grote letters, want Bep legt haar bril vaak weg) 3 Twee besluiten op het bord: \"persona of smaak?\""
+        },
+        {
+          "kind": "added",
+          "text": "4 17 Twee reizigers met een ander doel: wat doe je? D (één persona met één van die doelen) 1 Slide 16 nog eens"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, B: smaak als reden. C en D: een groep of \"gebruikers\" in het algemeen."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A: begint bij naam en foto. B: ontwerpt voor zichzelf. C: een gemiddelde persoon die niemand is."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3, B: smaak als reden. C: de leerling kijkt naar andere apps. D: \"gebruikers\" in het algemeen."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, A: twee doelen in één persoon. B: de leerling ontwerpt voor zichzelf. C: een gemiddelde dat niemand is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1812 min Begin pas als controle 3 en 4 goed gingen. Anders doe je opdracht 1 en 2 eerst klassikaal. Elk tweetal krijgt één werkblad."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1812 min Begin pas als controle 3 en 4 goed gingen. Anders doe je opdracht 1 en 2 eerst klassikaal. Elke leerling krijgt een werkblad; in het tweetal schrijven ze allebei op wat ze samen bedenken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Achteraan op het werkblad staan hints. Laat een leerling er één tegelijk lezen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf in drie zinnen een scenario voor die persona. (Doel 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Scenario voor die persona: schrijf de eerste zin (waarom nu) en wat er misgaat. (Doel 2)"
+        }
+      ],
+      "path": "/les/UX2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas heeft al gekozen als Bep van 74 binnenkomt, haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft."
+        },
+        {
+          "kind": "added",
+          "text": "Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas kiest eerst zelf. Dan komt Bep van 74 binnen, en haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad UX2.1: Voor wie ontwerp je?"
+        },
+        {
+          "kind": "removed",
+          "text": "Namen van het tweetal: ............................................ Klas: .............."
+        },
+        {
+          "kind": "removed",
+          "text": "Je maakt samen een persona en een scenario voor een app. Bewaar dit werkblad, want je hebt het volgende les nodig."
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad UX2.1: Persona's en scenario's: voor wie ontwerp je?"
+        },
+        {
+          "kind": "added",
+          "text": "Naam: ............................................ Klas: .............."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je bedenkt een gebruiker voor een app en schrijft op wat die meemaakt."
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt in een tweetal een persona en een scenario voor een app. Schrijf allebei op wat jullie samen bedenken. Bewaar dit werkblad, want je hebt het volgende les nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Stel deze twee vragen aan iemand die zo'n app gebruikt. Havo vraagt het aan elkaar, vwo aan een leerling van een ander tweetal. Schrijf de antwoorden in je eigen woorden op, zonder naam."
+        },
+        {
+          "kind": "added",
+          "text": "Stel deze twee vragen aan elkaar. (vwo) Stel ze aan een leerling van een ander tweetal. Schrijf de antwoorden in je eigen woorden op, zonder naam. Gebruikt de ander zo'n app niet? Vraag dan wanneer die hem zou gebruiken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kom je niet verder? Begin met \"... wil in de app ...\" en \"... ergert zich eraan dat ...\"."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bedenk een tweede persona voor dezelfde app, met een doel dat botst met het doel van je eerste persona. Schrijf dat doel op."
+        },
+        {
+          "kind": "added",
+          "text": "Bedenk een tweede persona voor dezelfde app, met een doel dat botst met het doel van je eerste persona. Schrijf de naam en dat doel op."
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 7: Controleer je persona op aannames (vwo)"
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7: Controleer je persona op aannames (extra)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat alles in je persona uit een echt gesprek komt. Kan het dan toch de verkeerde persona zijn om voor te ontwerpen? Leg uit met een voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Denk aan de laatste keer dat je zo'n app opende. Waar was je?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Kijk naar Lars op de slides. Kun je zien of zijn doel gelukt is?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Begin met \"... wil in de app ...\" en \"... ergert zich eraan dat ...\"."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Kijk naar de frustratie van je persona. Wanneer heeft die daar het meest last van?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Begin je eerste zin met waar je persona is en wat er net gebeurde."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Lees je scenario. Waar ging het mis?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Schrijf eerst wat de app daar moet doen. Zet er dan \"want\" en de naam achter."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Wie opent dezelfde app om een heel andere reden?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Leg elk onderdeel van je persona naast de antwoorden van opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij c: bedenk wie de app allemaal openen. Waarom doen ze dat?"
+        }
+      ],
+      "path": "/les/UX2.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas heeft al gekozen als Bep van 74 binnenkomt, haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft."
+        },
+        {
+          "kind": "added",
+          "text": "Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas kiest eerst zelf. Dan komt Bep van 74 binnen, en haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad UX2.1: Voor wie ontwerp je?"
+        },
+        {
+          "kind": "removed",
+          "text": "Namen van het tweetal: ............................................ Klas: .............."
+        },
+        {
+          "kind": "removed",
+          "text": "Je maakt samen een persona en een scenario voor een app. Bewaar dit werkblad, want je hebt het volgende les nodig."
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad UX2.1: Persona's en scenario's: voor wie ontwerp je?"
+        },
+        {
+          "kind": "added",
+          "text": "Naam: ............................................ Klas: .............."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je bedenkt een gebruiker voor een app en schrijft op wat die meemaakt."
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt in een tweetal een persona en een scenario voor een app. Schrijf allebei op wat jullie samen bedenken. Bewaar dit werkblad, want je hebt het volgende les nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Stel deze twee vragen aan iemand die zo'n app gebruikt. Havo vraagt het aan elkaar, vwo aan een leerling van een ander tweetal. Schrijf de antwoorden in je eigen woorden op, zonder naam."
+        },
+        {
+          "kind": "added",
+          "text": "Stel deze twee vragen aan elkaar. (vwo) Stel ze aan een leerling van een ander tweetal. Schrijf de antwoorden in je eigen woorden op, zonder naam. Gebruikt de ander zo'n app niet? Vraag dan wanneer die hem zou gebruiken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kom je niet verder? Begin met \"... wil in de app ...\" en \"... ergert zich eraan dat ...\"."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bedenk een tweede persona voor dezelfde app, met een doel dat botst met het doel van je eerste persona. Schrijf dat doel op."
+        },
+        {
+          "kind": "added",
+          "text": "Bedenk een tweede persona voor dezelfde app, met een doel dat botst met het doel van je eerste persona. Schrijf de naam en dat doel op."
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 7: Controleer je persona op aannames (vwo)"
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7: Controleer je persona op aannames (extra)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat alles in je persona uit een echt gesprek komt. Kan het dan toch de verkeerde persona zijn om voor te ontwerpen? Leg uit met een voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Denk aan de laatste keer dat je zo'n app opende. Waar was je?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Kijk naar Lars op de slides. Kun je zien of zijn doel gelukt is?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Begin met \"... wil in de app ...\" en \"... ergert zich eraan dat ...\"."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Kijk naar de frustratie van je persona. Wanneer heeft die daar het meest last van?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Begin je eerste zin met waar je persona is en wat er net gebeurde."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Lees je scenario. Waar ging het mis?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Schrijf eerst wat de app daar moet doen. Zet er dan \"want\" en de naam achter."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Wie opent dezelfde app om een heel andere reden?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Leg elk onderdeel van je persona naast de antwoorden van opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij c: bedenk wie de app allemaal openen. Waarom doen ze dat?"
+        }
+      ],
+      "path": "/les/UX2.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        }
+      ],
+      "path": "/les/UX2.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        }
+      ],
+      "path": "/les/UX2.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
