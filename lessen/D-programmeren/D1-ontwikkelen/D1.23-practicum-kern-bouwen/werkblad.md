@@ -1,6 +1,8 @@
-# Werkblad D1.23: Practicum eigen programma, de kern
+# Werkblad D1.23: Eigen programma 2: de kern bouwen en testen
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
+
+**Dit leer je.** Je bouwt de basis van je eigen programma en controleert of alles klopt.
 
 Leg je werkblad van D1.22 ernaast: je bouwt wat in je ontwerp staat. De **typer** typt, de **meelezer** leest het ontwerp voor en bedenkt de test. Na elke functie wissel je.
 
@@ -44,7 +46,7 @@ Onze proefgegevens: ............................................................
 
 Voer je programma uit en probeer elke keuze.
 
-**Mijlpaal 2: het geraamte draait.** Een buurtweetal met een draaiend geraamte tekent af. Het zet een kruisje bij wat klopt.
+**Mijlpaal 2: het geraamte draait.** Een buurtweetal met een draaiend geraamte tekent af. Het zet een kruisje bij wat klopt. Is nog geen ander tweetal zover, dan tekent je docent af.
 
 | | Klopt |
 | --- | --- |
@@ -60,8 +62,8 @@ Begin met een functie die je los kunt testen. Test steeds een gewoon geval en ee
 
 1. Schrijf de tests in de tabel: wat roep je aan of wat typ je, en wat verwacht je? Voorbeeld: `tel_spullen(spullen, "Noor")`, gewoon, verwacht 2.
 2. Vervang de voorlopige versie door de echte code.
-3. Test de functie los. Geeft de functie iets terug, zet dan tijdelijk een regel onder je proefgegevens, zoals `print(tel_spullen(spullen, "Noor"))`. Laat de functie alleen iets zien, roep hem dan daar aan.
-4. Vul de uitkomst in. Klopt het niet: de fout zit in deze functie.
+3. Test de functie los. Geeft de functie iets terug, zet dan tijdelijk een regel onder je proefgegevens, zoals `print(tel_spullen(spullen, "Noor"))`. Zet de functie alleen iets op het scherm? Roep hem dan aan onder je proefgegevens, bijvoorbeeld `toon_lijst(spullen)`.
+4. Vul de uitkomst in. Klopt het niet? Kijk eerst of je verwachting klopt met je proefgegevens. Zoek daarna in deze functie.
 5. Voer het hele programma uit. Haal de testregels weg. Bewaar.
 
 | functie | getypt door | test: aanroep, of wat ik typ | gewoon of rand | verwacht | uitkomst |
@@ -79,7 +81,7 @@ Havo: bij minstens één functie een randgeval. Vwo: bij minstens twee functies 
 
 > **Loop je vast?** De fout zit in wat nieuw is sinds het programma voor het laatst werkte: dat is je **zoekgebied**.
 >
-> - Lees de laatste regel van de foutmelding, en het regelnummer erboven.
+> - Lees de laatste regel van de foutmelding, en het regelnummer erboven. Daar liep Python vast. De fout zelf kan in de nieuwe code zitten, die iets verkeerds doorgaf.
 > - Zet de nieuwe functie terug op zijn voorlopige versie. Werkt het dan weer? Dan zit de fout in die functie.
 > - Speel de computer: maak een spoortabel met je proefgegevens.
 
@@ -94,9 +96,15 @@ Neem de kern-eisen en de tests over van stap 2 van je werkblad van D1.22. Voer z
 | K3 | | | |
 | K4 | | | |
 
-**Mijlpaal 3: de kern werkt.** Steek je hand op. Je docent laat twee tests uitvoeren en stelt jullie allebei een vraag over een regel, misschien een regel die je partner typte.
+**Mijlpaal 3: de kern werkt.** Een buurtweetal kiest twee tests, laat ze uitvoeren en tekent af. Je docent stelt jullie in deze lessen allebei één keer een vraag over een regel die je partner typte.
 
-Afgetekend: ............
+Afgetekend door: ............................................
+
+## Een fout die je tests missen (extra)
+
+Maak in een kopie één regel van een functie fout, zo dat al je tests toch goed blijven. Kan dat? Welke test miste je?
+
+De foute regel: ............................................ Mijn nieuwe test: ............................................
 
 ## Aan het eind van de les
 
@@ -114,4 +122,16 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 
 ## Huiswerk
 
-Maak de kern af en vul de tabel van stap 5 in. Spreek af wie wat doet. Verander je thuis iets, stuur het programma dan vóór de volgende les naar je partner en schrijf in je logboek wat er veranderd is. Bouw nog geen uitbreiding: eerst mijlpaal 3.
+Maak de kern af en vul de tabel van stap 5 in. Spreek af wie wat doet. Verander je thuis iets, stuur het programma dan vóór de volgende les naar je partner en schrijf in je logboek wat er veranderd is. Bouw nog geen uitbreiding: eerst mijlpaal 3. Geen Python thuis? Schrijf de code op papier en typ die volgende les.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Kijk naar je boom. Welke deeltaken krijgen een aanroep?
+- **Stap 1, hint 2.** Typ eerst één keuze van het menu met één aanroep. Voeg daarna de rest toe.
+- **Stap 2, hint 1.** Kijk op je functiekaart bij "eruit". Welke rij van de tabel is dat?
+- **Stap 3, hint 1.** Zie je een NameError? Welke naam noemt de melding, en staat die functie boven je hoofdprogramma?
+- **Stap 4, hint 1.** Wat geef je deze functie in een gewoon geval? Welke uitkomst verwacht je?
+- **Stap 4, hint 2.** Wat zit bij deze functie op de rand? Denk aan een lege lijst, 0 of een naam die niet voorkomt.
+- **Stap 5, hint 1.** Kijk op werkblad D1.22, stap 2. Wat typte je daar bij de test van K1?

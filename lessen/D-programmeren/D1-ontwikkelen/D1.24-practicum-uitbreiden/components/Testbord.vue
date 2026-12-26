@@ -32,7 +32,7 @@ const regel = computed(() => stap.value >= 3
 const zinnen = [
   'De uitbreiding werkt: test 5 is goed. Welke tests voer je nu nog uit?',
   'Alle tests opnieuw. Test 2 was goed in les 2 en is nu fout.',
-  'Links staat nu altijd kleine letters. Rechts staat wat de gebruiker typte.',
+  'Links staan nu altijd kleine letters. Rechts staat wat de gebruiker typte.',
   'Beide kanten in kleine letters. Alle vijf de tests opnieuw: goed.',
 ]
 </script>
