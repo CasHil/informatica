@@ -19,7 +19,7 @@ In twaalf lessen maak je met je groep van drie of vier een echt product voor een
 | P.3 | Ontwerpen | 3: het ontwerp |
 | P.4 | Taken verdelen, plannen, versiebeheer | 4: plan en afspraken |
 | P.5 en P.6 | Bouwen en testen | 5: de kern werkt; 6: alle moet-eisen (wat echt nodig is) werken en zijn getest |
-| P.7 | Tussentijdse demo en feedback | 7: de feedbacklijst |
+| P.7 | Demo en feedback | 7: de feedbacklijst |
 | P.8 en P.9 | Feedback verwerken, afmaken en opruimen | 8: plan en een taak klaar; 9: het product is af en opgeruimd |
 | P.10 | Testen met echte gebruikers | 10: het testrapport |
 | P.11 | Presenteren en opleveren | 11: opgeleverd en gepresenteerd |
