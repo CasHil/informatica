@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je geeft een organisatie raad over hoe ze haar gegevens beschermt.
+
 Jij adviseert een kleine organisatie: je tekent haar toepassing, zoekt de zwakke plekken, kiest maatregelen met hun grens en zegt wat er overblijft. Je probeert niets uit op een echt systeem: dat is strafbaar. De organisaties bestaan niet echt. Overleggen mag, maar je schrijft je eigen advies en je kunt elke keuze zelf uitleggen.
 
 > **De vier vragen bij elke rij**
@@ -152,9 +154,31 @@ Terugblik (één zin): wat doe ik een volgende keer anders? ....................
 
 Uitleg voorbereiden: ik kies rij nummer ...... en kan de vier vragen daarbij zeggen.
 
+## Stap 7: Val je eigen advies aan (extra)
+
+Bestaat er een aanval of fout die langs twee van je maatregelen tegelijk komt? Beschrijf hem in drie zinnen. Geef de score (kans maal gevolg) en zeg wat je nu aan je advies verandert. Is er geen? Leg dan uit waarom niet.
+
+............................................................................................................
+
 ## Exit-ticket (inleveren bij de deur)
 
 1. Mijn zwaarste risico met plek, soort en score: ............................................
 2. Een technische en een organisatorische maatregel erbij, met de grens: ............................................
 3. Wat blijft er over, met een nieuwe score? Verklein of accepteer ik het, en waarom? ............................................
 4. Thuis nog nodig: ............ minuten. Wat moet ik nog doen? ............................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 2, hint 1.** Wie gebruikt de toepassing, en op welk apparaat?
+- **Stap 2, hint 2.** Volg één gegeven: waar wordt het ingevoerd, bewaard en gelezen?
+- **Stap 3, hint 1.** Loop de pijlen in je schets langs. Wat kan daar misgaan?
+- **Stap 3, hint 2.** Denk ook aan een vergissing van een medewerker en aan een ontbrekende afspraak.
+- **Stap 3, hint 3.** Kans: hoe vaak gebeurt dit? Gevolg: wie heeft er last van, en hoe erg?
+- **Stap 4, hint 1.** Begin bij je hoogste score. Wat maakt die aanval mogelijk?
+- **Stap 4, hint 2.** Zoek in de tabel wat precies die oorzaak aanpakt.
+- **Stap 4, hint 3.** Voor de grens: stel dat de maatregel er is. Hoe kan het dan toch misgaan?
+- **Stap 5, hint 1.** Geef het risico opnieuw een kans en een gevolg, met je maatregelen erbij.
+- **Stap 5, hint 2.** Is nog een maatregel meer waard dan hij kost?
+- **Stap 7, hint 1.** Kijk naar de grenzen van twee maatregelen bij hetzelfde risico. Kunnen die tegelijk gebeuren?

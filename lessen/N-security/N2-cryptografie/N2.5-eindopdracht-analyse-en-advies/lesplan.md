@@ -79,14 +79,7 @@ Koppel op slide 9 elke maatregel aan zijn les: de passkey aan N2.3, minste recht
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 3 minuten.** Doe één rij van het Fietsdeel-advies voor, plek 1. Schrijf bij elke klik mee in de tabel van het werkblad en zeg:
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het risico: een beheerder hergebruikt zijn wachtwoord. Dat is een mens. Kans 3, want het gebeurt vaak. Gevolg 3, want het beheerportaal ziet alle ritten. Score 9." |
-| 2 | "Techniek: een passkey (N2.3). De server bewaart alleen het open slot, dus er is geen wachtwoord om te hergebruiken. De grens: de beheerder raakt de telefoon kwijt." |
-| 3 | "Organisatie: minste rechten (N2.4), elk kwartaal nakijken. De grens: mensen omzeilen een regel die lastig is." |
-| 4 | "Restrisico: een beheerder met te veel rechten of een kwijtgeraakte telefoon. Kans 1, gevolg 2, score 2: laag. Ik verklein en accepteer wat overblijft, met een reden. Het kost 50 euro per maand en een extra handeling; dat noem ik, zodat Fietsdeel kan kiezen." |
+**Slide 9, 3 minuten.** Doe één rij van het Fietsdeel-advies voor, plek 1. Schrijf bij elke klik mee in de tabel van het werkblad. De zinnen per klik staan in de notities.
 
 Zeg erbij dat de vier klikken de vier vragen zijn die straks de kolommen vormen.
 
@@ -133,8 +126,8 @@ Op slide 12 staat:
 - Wat: in deel 1 een scenario, de schets en drie risico's; in deel 2 maatregelen met grens en het restrisico.
 - Hoe: alleen of met overleg. De eerste twee minuten loop je alleen rond.
 - Hoe lang: tien minuten voor deel 1 en elf voor deel 2, met de timer.
-- Hulp: eerst je buur, dan de docent.
-- Klaar: de controlelijst van stap 6 en de uitleg van één rij voorbereiden.
+- Hulp: de hints onderaan het werkblad, dan de buur, dan jij.
+- Klaar: de controlelijst van stap 6, de uitleg van één rij, en daarna stap 7 (extra).
 
 | Stap op het werkblad | Inhoud | Richttijd in de les |
 | --- | --- | --- |
@@ -153,7 +146,7 @@ Een maatregelrij kost ongeveer drie minuten; wat in de les niet past, is thuiswe
 
 **Eigen werk en AI-hulp.** Elke leerling moet elke keuze zelf kunnen uitleggen. Wie hulp gebruikt (AI, boek, klasgenoot), schrijft in het logboek wat en waarvoor. In het gesprek (M4) stel je de regelvragen uit de beoordeling hieronder; wie een keuze niet kan uitleggen, krijgt voor dat onderdeel geen punten. Wie in zijn advies een echt systeem heeft getest of aangevallen, krijgt geen cijfer voor die rij en een gesprek met jou: dat is niet de opdracht en het is strafbaar.
 
-**Beoordeling.** Zeven onderdelen met een weging, vier niveaus (0 tot en met 3) en een formule voor het cijfer, zoals bij het practicum D1.22 tot en met D1.25. De leerlingen kennen de onderdelen en de weging vanaf slide 8, en op het werkblad wat niveau 2 betekent.
+**Beoordeling.** Zeven onderdelen met een weging, vier niveaus (0 tot en met 3) en een formule voor het cijfer, zoals bij het programmeerpracticum (D1.22 tot en met D1.25). De leerlingen kennen de onderdelen en de weging vanaf slide 8, en op het werkblad wat niveau 2 betekent.
 
 | Onderdeel | Weging | Niveau 0 | Niveau 1 | Niveau 3 |
 | --- | --- | --- | --- | --- |
@@ -218,8 +211,8 @@ Tel na de les per vraag hoeveel procent goed is en noteer bij vraag 4 wie achter
 ## Materiaal
 
 - De [dia's](slides.md). De tekening van Fietsdeel (slide 4) dient doel 1, het routeoverzicht (slide 7) bewaakt dat maatregelen en restrisico er komen.
-- Het [werkblad](werkblad.md), één per leerling, met het planningsblad en wat niveau 2 betekent. Het hele beoordelingsmodel, de cijferformule en de regelvragen staan in dit lesplan, bij "Zelfstandig werken".
-- Wisbordjes, stiften, je lijst voor aftekenen, briefjes voor het exit-ticket en papier voor de schets.
+- Het [werkblad](werkblad.md), één per leerling, met het planningsblad en wat niveau 2 betekent. Deel het pas uit op slide 7; eerder verklapt het de ontdekking. Het hele beoordelingsmodel, de cijferformule en de regelvragen staan in dit lesplan, bij "Zelfstandig werken".
+- Per leerling een wisbordje, een stift, een briefje voor het exit-ticket en een vel papier voor de schets. Voor jezelf een lijst voor aftekenen.
 - Een inleverplek (elektronische leeromgeving of gedeelde map), vooraf klaargezet, met de datum voor M3.
 - De organisaties, apps en bedragen bestaan niet echt. De zwakke plekken zijn denkoefeningen op papier: niets wordt aangevallen of uitgeprobeerd, want dat is computervredebreuk (bron: Wetboek van Strafrecht, art. 138ab, https://wetten.overheid.nl/BWBR0001854, geraadpleegd 2026-12-08).
 - Het cijfer volgt de formule van het practicum D1.22 tot en met D1.25: 1 + 9 × punten : 100. Reken de voorbeeldrij na: 3 × 3 = 9, nieuwe score 1 × 2 = 2.
