@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Slim zoeken
+# Binair zoeken
 
-Binair zoeken
+Hoe vind je snel één getal tussen een miljoen?
 
 <!--
 Les B1.3. Vorige les: lineair zoeken (B1.2). Volgende les: sorteren (B1.4).
@@ -22,7 +22,7 @@ clicks: 1
 
 # Hoeveel vergelijkingen kost lineair zoeken bij 1000 elementen?
 
-In het ergste geval. Schrijf de letter op je wisbordje.
+In het ergste geval.
 
 <Keuze :opties="['10', '500', '1000', '1 000 000']" :goed="2" />
 
@@ -84,8 +84,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: laag, hoog en midden noteren
-- Uitleggen waarom sorteren moet, in twee zinnen
+- Binair zoeken met de hand uitvoeren
+- Uitleggen waarom de lijst gesorteerd moet zijn
 - Voorspellen hoeveel vergelijkingen je nodig hebt
 
 </Stagger>
@@ -145,6 +145,16 @@ clicks: 8
 <!--
 VOORDOEN, hardop denken (0:16 tot 0:22). Bij elke klik hoort één denkstap: ik lees de gedachte onder de rij voor en vul aan.
 Zeg steeds dezelfde drie zinnen: "Waar is het midden?" "Wat staat daar?" "Welke helft valt af?"
+Mijn zinnen per klik:
+1: "Het kan nog overal zitten. Laag is 0, hoog is 14."
+2: "Waar is het midden? 0 plus 14 is 14, gedeeld door 2 is 7. Daar staat 31."
+3: "31 is kleiner dan 37. Alles links ervan valt af, en 31 zelf ook. Laag wordt 8."
+4: "Waar is het midden? 8 plus 14 is 22, de helft is 11. Daar staat 52."
+5: "52 is te groot. Alles rechts ervan valt af. Hoog wordt 10."
+6: "Midden: 8 plus 10 is 18, de helft is 9. Daar staat 41."
+7: "Te groot. Hoog wordt 8. Laag en hoog wijzen nu naar hetzelfde vakje."
+8: "Midden is 8. Daar staat 37. Gevonden, in vier vergelijkingen. Lineair waren het er negen."
+Vanaf klik 4 zegt de klas de drie zinnen mee.
 Ik zeg erbij dat midden zelf ook afvalt (laag = midden + 1). Delen en naar beneden afronden komt terug op de volgende slide.
 Bij klik 8: vier vergelijkingen voor vijftien elementen. Lineair waren het er negen geweest (37 staat op index 8): dat is het contrast met B1.2.
 -->
@@ -217,7 +227,7 @@ Opdracht 1. Vul per ronde laag, hoog en midden in.
 
 `2  5  8  12  16  23  38  45  46  56  72  81  90  95  99`
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Hoeveel vergelijkingen had je nodig? Schrijf het getal op je wisbordje.
 
@@ -267,11 +277,9 @@ CONTROLE 5b (wisbordje): "Je vindt het getal in ronde 1. Is 1 vergelijking het e
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Maak opdracht 7.
 
-Klaar? Opdracht 7. Opdracht 5 maak je thuis.
-
-</div>
+Thuis havo en vwo: opdracht 5.
 
 <Timer :minuten="9" />
 

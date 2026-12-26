@@ -109,7 +109,7 @@ Let op: wie bij "niet gevonden" alleen `return -1` laat staan, krijgt `-1` in pl
 
 ## Opdracht 7
 
-(I) Eén mogelijke oplossing:
+**a.** (T2) Eén mogelijke oplossing:
 
 ```python
 laag = 1
@@ -130,7 +130,9 @@ else:
     print("Dat kan niet kloppen. Heb je steeds eerlijk geantwoord?")
 ```
 
-Tien gokken zijn altijd genoeg: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1 zijn tien stappen. Anders gezegd: 2¹⁰ = 1024 is meer dan 1000.
+**b.** (I) Tien gokken zijn altijd genoeg: 1000, 500, 250, 125, 62, 31, 15, 7, 3, 1 zijn tien stappen. Anders gezegd: 2¹⁰ = 1024 is meer dan 1000.
+
+**c.** (I) **489** getallen. Met gok 1 vind je 1 getal, met gok 2 nog 2, dan 4, 8 en zo verder. Na 9 gokken heb je er 1 + 2 + 4 + … + 256 = 511 gehad. De andere 1000 − 511 = 489 getallen kosten 10 gokken.
 
 ## Exit-ticket
 
