@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Opzoeken op naam
+# Dictionaries: opzoeken op naam
 
-Dictionaries
+Hoe krijgt Daan opeens het cijfer van een ander?
 
 <!--
 VOORAF. Les D1.16. Vorige les: tekst als rij tekens (D1.15). Volgende les: een lijst van dictionaries (D1.17).
@@ -42,6 +42,8 @@ clicks: 4
 ---
 
 # Welk cijfer heeft Daan?
+
+Schrijf het cijfer op je wisbordje.
 
 <TweeLijsten />
 
@@ -109,9 +111,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: dictionary maken, uitvoer voorspellen
-- Veranderen: opschrijven hoe het resultaat eruitziet
-- Uitleggen: waarom een KeyError ontstaat
+- Een dictionary maken en erin opzoeken
+- Een waarde veranderen of toevoegen
+- Uitleggen wanneer je een KeyError krijgt
 
 </Stagger>
 
@@ -142,8 +144,9 @@ const stappenA = [
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:16). Eén nieuw idee: zo schrijf je een dictionary, en zo zoek je erin op.
 Het beeld: elk paar is een laatje. Op het laatje staat de sleutel, erin zit de waarde.
-Klik 0: de schrijfwijze. Ik wijs aan: accolades, sleutel, dubbele punt, waarde, komma. De sleutel is hier tekst, dus met aanhalingstekens.
-Klik 1 en 2: opzoeken. Bij elke opzoeking twee vragen hardop: "Welke sleutel staat er tussen de haken?" "Wat zit er in dat laatje?"
+Klik 0: "Accolades. Elk paar is een sleutel, een dubbele punt en een waarde." Ik wijs aan: accolades, sleutel, dubbele punt, waarde, komma. De sleutel is hier tekst, dus met aanhalingstekens.
+Klik 1: "Tussen de haken staat geen index maar een sleutel. Ik zoek het laatje Daan." Klik 2: "Daarin zit 5.5. Eén stap, en ik hoef niet te weten waar het laatje staat." Klik 3 en 4: "Wat komt er bij Sam op het scherm? 6.5."
+Bij elke opzoeking twee vragen hardop: "Welke sleutel staat er tussen de haken?" "Wat zit er in dat laatje?"
 Klik 3: de klas zegt de uitkomst voordat ik klik.
 Vergelijk met de lijst: namen[2] zoekt met een index, cijfers["Daan"] zoekt met een sleutel. De haken zijn dezelfde.
 CONTROLE 1 (wisbordje): "Is [6.5, 8.0, 5.5] een dictionary, ja of nee?" Goed: nee, dat is een lijst (rechte haken, geen sleutels); een dictionary heeft accolades en paren van sleutel en waarde.
@@ -196,9 +199,9 @@ const stappenB = [
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:18 tot 0:22). Eén nieuw idee: met = geef je een sleutel een waarde. Bestaat de sleutel al, dan verandert de waarde. Bestaat hij niet, dan komt er een paar bij.
 Bij elke toekenning stel ik hardop dezelfde vraag: "Bestaat de sleutel al?"
-Klik 0: de klas voorspelt en let op wat er met de laatjes gebeurt. Klik 1 en 2: Daan bestaat, de waarde wordt vervangen. Een leerling verklaart waarom de 5.5 weg is.
-Voor klik 3: "En als de sleutel er niet is?" Laat ze gokken: een fout, of een nieuw laatje. Klik 3 en 4: een nieuw paar.
-Klik 5: opzoeken werkt meteen.
+Klik 0: "Daan heeft een herkansing gemaakt. Wat gebeurt er met de laatjes?" De klas voorspelt. Klik 1 en 2: "Bestaat de sleutel Daan al? Ja. Dan komt de nieuwe waarde in de plaats van de oude." Een leerling verklaart waarom de 5.5 weg is.
+Voor klik 3: "En als de sleutel er niet is?" Laat ze gokken: een fout, of een nieuw laatje. Klik 3 en 4: "Bestaat Tess al? Nee. Python maakt een nieuw paar: Tess, 7.5."
+Klik 5: "Een sleutel komt maar één keer voor. Toekennen is dus veranderen of toevoegen."
 Dezelfde regel als bij een vakje (D1.2): eerst rechts uitrekenen, dan bewaren. Alleen is het vakje nu een laatje met een sleutel.
 Een paar weghalen komt hier niet aan bod; dat staat op het werkblad bij opdracht 7.
 -->
@@ -253,10 +256,11 @@ const stappenC = [
 <!--
 UITLEG stap 3 en VOORDOEN, hardop denken (0:24 tot 0:28). Eén nieuw idee: opzoeken met een sleutel die niet bestaat geeft een KeyError, en met in vraag je eerst of de sleutel er is.
 Klik 0: iedereen schrijft een voorspelling op het wisbordje. De klas let op wat Python doet: een fout, 0, niets of een nieuw laatje. Veel leerlingen verwachten 0, niets, of een nieuw laatje (dat gebeurde net bij Tess). Dit is een voorspelling, geen controle. Na klik 2 verklaart een leerling in eigen woorden waarom Python stopt.
-Klik 1 en 2: de KeyError. Ik lees de fout zoals in D1.1: de laatste regel zegt wat er mis is, en noemt de sleutel.
+Klik 1: "Ik zoek het laatje Finn. Het is er niet." Klik 2: "Python stopt met een KeyError. Key betekent sleutel." Ik lees de fout zoals in D1.1: de laatste regel zegt wat er mis is, en noemt de sleutel.
 De link met D1.13: een index die niet bestaat gaf een IndexError. Een sleutel die niet bestaat geeft een KeyError. Hetzelfde soort fout.
 Het verschil met de vorige slide zeg ik hardop: "Toekennen aan een sleutel die er niet is, mag: dan komt hij erbij. Opzoeken met een sleutel die er niet is, mag niet."
-Klik 3 en 4: in. Het woord in kennen ze uit de for-regel (D1.14); hier stelt het een vraag met True of False als antwoord, net als == of <.
+Klik 3: "Daarom vraag ik het eerst. Het antwoord is True of False. Hier False." Klik 4: "Dus het blok onder else. Geen fout."
+Bij klik 3 en 4: het woord in. Het woord in kennen ze uit de for-regel (D1.14); hier stelt het een vraag met True of False als antwoord, net als == of <.
 Let op: in kijkt naar de sleutels, niet naar de waarden. Dat komt terug in opdracht 2d.
 -->
 
@@ -297,7 +301,7 @@ Werkblad opdracht 1. Schrijf na elke stap op hoe de dictionary eruitziet.
 voorraad = {"appel": 12, "banaan": 7, "koek": 20}
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Opdracht 1c: schrijf de uitvoer op je wisbordje.
 
@@ -322,11 +326,7 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 7. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 7. Thuis havo: 3c tot en met 3e en 4. Thuis vwo: 4, 5c en 6.
 
 <Timer :minuten="10" />
 
@@ -347,8 +347,8 @@ Huiswerk havo, ongeveer 20 minuten: 3c tot en met 3e, en 4. Huiswerk vwo, ongeve
 <div>
 
 1. Hoe ziet `punten` er nu uit?
-2. `punten["Yara"]` opzoeken: wat gaat er mis, en hoe voorkom je dat?
-3. De prijs per product: lijst of dictionary?
+2. Je zoekt `punten["Yara"]` op. Wat gaat er mis? Hoe voorkom je dat?
+3. Je bewaart de prijs van elk product. Lijst of dictionary?
 4. Wat snap je nog niet?
 
 </div>

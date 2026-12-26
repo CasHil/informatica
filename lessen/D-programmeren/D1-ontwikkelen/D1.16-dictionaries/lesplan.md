@@ -74,7 +74,7 @@ Vraag daarna: "Welke index heeft Yara? Hoe weet je dat?" Index 3: je moet de lij
 3. Slide 4: tweetallen, één minuut: "Schrijf de gegevens zo op dat een naam en zijn cijfer nooit uit elkaar raken." Laat twee bordjes zien. Vraag: "Noor gaat weg. Wat streep je door?" Klik.
 4. Slide 5: bewaar elke waarde bij zijn eigen naam. Nu pas de woorden dictionary, sleutel, waarde en paar.
 
-**Verbinding:** op slide 5 haal je de vraag uit D1.15 terug: een telefoonnummer zoek je op naam. Op slide 7 zet je `namen[2]` naast `cijfers["Daan"]`: dezelfde haken, maar een index tegenover een sleutel.
+**Verbinding:** op slide 5 haal je de vraag uit D1.15 (tekst) terug: een telefoonnummer zoek je op naam. Op slide 7 zet je `namen[2]` naast `cijfers["Daan"]`: dezelfde haken, maar een index tegenover een sleutel.
 
 ## Voordoen (hardop denken)
 
@@ -82,33 +82,15 @@ Op slide 7, 9 en 11 staat dezelfde dictionary `cijfers` als rij laatjes. Eén kl
 
 **Slide 7, 4 minuten: maken en opzoeken.** Je vaste vragen: "Welke sleutel staat tussen de haken?" en "Wat zit er in dat laatje?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Accolades. Elk paar is een sleutel, een dubbele punt en een waarde. Tussen de paren komma's." |
-| 1 | "`cijfers["Daan"]`: tussen de haken staat geen index maar een sleutel. Ik zoek het laatje Daan." |
-| 2 | "Daarin zit 5.5. Eén stap, en ik hoef niet te weten waar het laatje staat." |
-| 3 | "`cijfers["Sam"]`: wat komt er op het scherm?" De klas zegt het. |
-| 4 | "Welke sleutel? Sam. Wat zit erin? 6.5." |
+De zinnen per klik staan in de notities.
 
 **Slide 9, 4 minuten: veranderen en toevoegen.** Je vaste vraag: "Bestaat de sleutel al?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "`cijfers["Daan"] = 6.0`. Daan heeft een herkansing gemaakt. Wat gebeurt er met de laatjes?" |
-| 1 en 2 | "Bestaat de sleutel Daan al? Ja. Dan komt de nieuwe waarde in de plaats van de oude." |
-| 3 | "`cijfers["Tess"] = 7.5`. Bestaat Tess al? Nee. Een fout, of een nieuw laatje?" Laat de klas gokken. |
-| 4 | "Python maakt een nieuw paar: Tess, 7.5." |
-| 5 | "Een sleutel komt maar één keer voor. Toekennen is dus veranderen of toevoegen." |
+De zinnen per klik staan in de notities.
 
 **Slide 11, 4 minuten: de sleutel bestaat niet.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "`cijfers["Finn"]`. Finn zit niet in deze klas. Wat doet Python? Schrijf het op." |
-| 1 | "Ik zoek het laatje Finn. Het is er niet." |
-| 2 | "Python stopt met een KeyError. Key betekent sleutel. In D1.13 gaf een index die niet bestaat een IndexError; dit is hetzelfde soort fout." |
-| 3 | "Daarom vraag ik het eerst: `if "Finn" in cijfers:`. Het antwoord is True of False. Hier False." |
-| 4 | "Dus het blok onder else. Geen fout." |
+De zinnen per klik staan in de notities.
 
 Zeg na klik 2: "Toekennen aan een sleutel die er niet is, mag: dan komt hij erbij. Opzoeken met een sleutel die er niet is, mag niet."
 
@@ -132,7 +114,7 @@ Wat een fout antwoord betekent:
 - Moment 4, C (KeyError): ziet niet dat de opzoeking wordt overgeslagen. B (0): denkt dat een ontbrekende sleutel 0 is. D (Daan): leest de voorwaarde als een opdracht.
 - Moment 5, KeyError: leest `voorraad["peer"] = 10` als opzoeken. `10 12`: vergeet de verandering uit 1b. Alleen `10`: denkt dat de laatste regel bij het `else`-blok hoort.
 
-Bij moment 3 beschrijft de dictionary voor het eerst één ding. Zeg: "De sleutels zijn hier de eigenschappen van één speler." D1.17 begint met deze speler.
+Bij moment 3 beschrijft de dictionary voor het eerst één ding. Zeg: "De sleutels zijn hier de eigenschappen van één speler." D1.17 (een lijst van dictionaries) begint met deze speler.
 
 **Slide 13, 6 minuten: werkblad opdracht 1.**
 
@@ -158,7 +140,7 @@ De slide zegt het al: havo maakt opdracht 2, dan 3a en 3b; vwo maakt opdracht 3,
 | 6 | verdieping | Met `for` door een dictionary: gemiddelde en hoogste | overslaan | huiswerk |
 | 7 | synthese | Een overhoorprogramma | extra | extra |
 
-Huiswerk havo is ongeveer 20 minuten, vwo ongeveer 25 minuten. Wie bij moment 4 of 5 fout had, maakt eerst met jou havo 2a of vwo 3a.
+Huiswerk havo: opdracht 3c tot en met 3e en 4, ongeveer 20 minuten. Huiswerk vwo: opdracht 4, 5c en 6, ongeveer 25 minuten. Wie thuis geen computer heeft, schrijft de code op papier en test die de volgende les. Wie bij moment 4 of 5 fout had, maakt eerst met jou havo 2a of vwo 3a.
 
 Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3a) of "Hoe controleer je dat?" (3b en 5). Wat je vaak ziet:
 
@@ -172,8 +154,8 @@ Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3a) of "Ho
 **Slide 15, 4 minuten.** Op de slide staat `punten = {"Sam": 3, "Noor": 5}`, daarna `punten["Sam"] = 4` en `punten["Daan"] = 1`. Vier vragen op een briefje met naam:
 
 1. Hoe ziet `punten` er nu uit? (doel 1 en 2, antwoord `{"Sam": 4, "Noor": 5, "Daan": 1}`)
-2. `punten["Yara"]` opzoeken: wat gaat er mis, en hoe voorkom je dat? (doel 3)
-3. De prijs per product: lijst of dictionary? (dictionary, want je zoekt op naam)
+2. Je zoekt `punten["Yara"]` op. Wat gaat er mis? Hoe voorkom je dat? (doel 3)
+3. Je bewaart de prijs van elk product. Lijst of dictionary? (dictionary, want je zoekt op naam)
 4. Wat snap je nog niet?
 
 Na de les: vraag 1 goed … %, twee keer Sam … %. Vraag 2: `KeyError` met `in` … %, alleen `KeyError` … %. Vraag 3: dictionary … %. Heeft minder dan 80% vraag 1 goed, teken dan aan het begin van D1.17 de laatjes op het bord.
@@ -202,8 +184,8 @@ Na de les: vraag 1 goed … %, twee keer Sam … %. Vraag 2: `KeyError` met `in`
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 5b, 6 en 7. Opdracht 1, 2, 4 en 5a zijn op papier.
+- De [dia's](slides.md), en per leerling één [werkblad](werkblad.md).
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Voor de beurten: naamstokjes.
+- Per leerling een computer met Python (bijvoorbeeld Thonny) voor opdracht 3, 5b, 6 en 7. Opdracht 1, 2, 4 en 5a zijn op papier.
 - De laatste regel van een `KeyError` is in elke versie van Python 3 gelijk. Vanaf 3.11 staat er een extra regel met `~` en `^` onder het stuk code waar het misging.
 - Python zet in een geprinte dictionary enkele aanhalingstekens om tekst: `{'Sam': 6.5}`. Dat betekent hetzelfde; het werkblad zegt het ook.

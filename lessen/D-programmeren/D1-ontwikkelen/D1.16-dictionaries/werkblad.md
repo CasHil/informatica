@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je bewaart gegevens zo dat je ze op naam terugvindt, zoals prijzen of cijfers.
+
 > **Zo werkt een dictionary.** Een dictionary bewaart paren: een **sleutel** met de **waarde** die erbij hoort. Je zoekt op met de sleutel, en elke sleutel komt maar één keer voor.
 
 ```python
@@ -75,6 +77,8 @@ Schrijf bij elk stukje code op wat er op het scherm komt. Elk stukje begint met 
 print(hoofdsteden["België"])
 ```
 
+Uitvoer: ..............
+
 **b.** Wat komt er op het scherm? En hoeveel paren heeft de dictionary daarna?
 
 ```python
@@ -83,11 +87,15 @@ hoofdsteden["Spanje"] = "Madrid"
 print(hoofdsteden["Spanje"])
 ```
 
+Uitvoer: ..............  Aantal paren: ..........
+
 **c.**
 
 ```python
 print(hoofdsteden["belgië"])
 ```
+
+Uitvoer: ..............
 
 **d.**
 
@@ -98,13 +106,19 @@ else:
     print("nee")
 ```
 
+Uitvoer: ..............
+
 **e.**
 
 ```python
 print(hoofdsteden[0])
 ```
 
+Uitvoer: ..............
+
 **f.** Bij c en e gaat het mis. Leg bij allebei in één zin uit waarom.
+
+..............................................................................
 
 ## Opdracht 3: de kantine
 
@@ -124,6 +138,8 @@ print("Dat kost", prijzen[keuze], "euro")
 
 **d.** Typ als bestelling `Cola`, met een hoofdletter. Wat gebeurt er, en waarom?
 
+..............................................................................
+
 **e.** Los dat op met `keuze = keuze.lower()`. Die regel maakt van wat je typt kleine letters.
 
 ## Opdracht 4: lijst of dictionary?
@@ -140,6 +156,8 @@ print("Dat kost", prijzen[keuze], "euro")
 | 6. De voorraad van elk product in een winkel | | |
 
 **b.** Hoe kies je tussen een lijst en een dictionary? Leg het uit in één of twee zinnen.
+
+..............................................................................
 
 **c.** Schrijf situatie 4 als dictionary in Python, met drie spelers. Schrijf daaronder de regel die één speler een doelpunt erbij geeft.
 
@@ -212,3 +230,25 @@ woorden = {"hond": "dog", "kat": "cat", "vis": "fish"}
 - Met `del woorden["kat"]` haal je een paar weg. Typ je `vergeet`, dan vraagt het programma welk woord weg moet en haalt het dat paar weg.
 
 Wat moet je controleren voordat je `del` gebruikt?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Vraag bij elke regel met `=`: bestaat deze sleutel al?
+- **Opdracht 1, hint 2.** Bij b: reken eerst `voorraad["appel"] - 1` uit. Bewaar dat bij `appel`.
+- **Opdracht 2, hint 1.** Kijk wat er precies tussen de haken staat. Is dat een sleutel, teken voor teken?
+- **Opdracht 2, hint 2.** `in` zoekt alleen bij de sleutels. Welke zijn dat hier?
+- **Opdracht 3, hint 1.** Bij a: vraag eerst of `keuze` in `prijzen` zit, en zoek pas daarna op.
+- **Opdracht 3, hint 2.** Bij b: een toekenning verandert een prijs of voegt een product toe.
+- **Opdracht 3, hint 3.** Bij c: wat `input` geeft, is tekst. Maak er met `int()` een getal van.
+- **Opdracht 4, hint 1.** Vraag bij elke situatie: zoek je op een naam, of gaat het om de volgorde?
+- **Opdracht 4, hint 2.** Bij c: de sleutels zijn de namen van de spelers.
+- **Opdracht 5, hint 1.** Vraag bij elke ronde: staat deze stem al als sleutel in `telling`?
+- **Opdracht 5, hint 2.** In ronde 1 is `telling` leeg. De sleutel `pizza` krijgt de waarde 1.
+- **Opdracht 6, hint 1.** Wat zit er in `naam`: de sleutel of de waarde?
+- **Opdracht 6, hint 2.** Bij b: zet vóór de lus `totaal = 0` en tel elke ronde `cijfers[naam]` erbij.
+- **Opdracht 6, hint 3.** Bij c: is `cijfers[naam]` hoger dan `hoogste`, dan veranderen beide vakjes.
+- **Opdracht 7, hint 1.** Welke drie dingen kan iemand typen? Denk aan `stop`, `vergeet` en een woord.
+- **Opdracht 7, hint 2.** Begin met een `while`-lus die doorgaat zolang het woord niet `stop` is.
+- **Opdracht 7, hint 3.** Vraag vóór `del` met `in` of het woord er is.
