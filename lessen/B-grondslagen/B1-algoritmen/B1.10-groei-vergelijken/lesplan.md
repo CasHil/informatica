@@ -79,7 +79,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slide 9, 4 minuten.** Vraag voor elke klik: "Waar gaat deze lijn heen?" Bij n = 10 haalt 2ⁿ de lijn van n³ in. Geef de namen: machten van n heten polynomiaal, 2ⁿ exponentieel. Ook n¹⁰ verliest, vanaf n = 59 (opdracht 5). Daarna controle 2.
 
-**Verbinding:** op slide 11 komt B1.7 opdracht 5c terug: de "/ 2" in n(n − 1)/2 mocht weg, en nu zie je waarom. Op slide 13 komen K en L uit B1.7 terug: bij kleine n kan het O(n²)-algoritme minder stappen doen.
+**Verbinding:** op slide 11 komt B1.7 opdracht 5e terug: de "/ 2" in n(n − 1)/2 mocht weg, en nu zie je waarom. Op slide 13 komen K en L uit B1.7 terug: bij kleine n kan het O(n²)-algoritme minder stappen doen.
 
 ## Voordoen (hardop denken)
 

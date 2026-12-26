@@ -178,7 +178,7 @@ VOORDOEN, hardop denken (0:21 tot 0:26). Eén nieuw idee: de O-notatie als regel
 Klik 1: n = 10: 3n² = 300, de rest is 70. Totaal 370, ongeveer 3,7 keer n². Klik 2: n = 100: 3n² is bijna alles. Totaal ÷ n² is 3,05. Klik 3: n = 1000: 3,005. Klik 4: n = 10 000: 3,0005.
 "De 5n en de 20 worden steeds onbelangrijker. De 3 blijft staan: dat is een vaste factor. Een vaste factor verandert niet wat verdubbelen doet, en dat is wat ik wilde weten."
 De regel: houd de grootste term, laat de vaste factor weg. 3n² + 5n + 20 is O(n²). In de O-notatie staat alleen wat bij grote n overblijft.
-Ik vergelijk dit met B1.7, opdracht 5c: toen zeiden we al dat de / 2 wegvalt. Nu zien we waarom.
+Ik vergelijk dit met B1.7, opdracht 5e: toen zeiden we al dat de / 2 wegvalt. Nu zien we waarom.
 -->
 
 ---
@@ -280,7 +280,7 @@ Heeft minder dan 80% het goed, ga dan terug naar slide 7 en laat de rij 30, 31, 
 - Basis: opdracht 2a, 2b en 3
 - Verdieping: 4a, 4b, 5 en de laatste twee rijen van 3a
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -292,7 +292,7 @@ Klaar? Maak opdracht 6. Thuis basis: 2c, 2d en 6. Thuis verdieping: 4c–4e, de 
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Ik begin pas als controle 3, 4 en 5 goed gingen. De klas werkt op papier en een rekenmachine mag.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a (basis) of 3a (verdieping). Ik loop eerst langs de leerlingen die bij controle 4 antwoord B of C kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk basis: de rest van opdracht 2 en 3 en opdracht 6 (ongeveer 15 minuten). Verdieping: opdracht 4c tot en met 4e, de rest van 5 en 6 (ongeveer 20 minuten). Opdracht 7 is extra en heeft een computer nodig.
 -->

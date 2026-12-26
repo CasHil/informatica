@@ -160,5 +160,5 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Schrijf beide uitkomsten als een getal maal een macht van 10.
 - **Opdracht 6, hint 1.** Schrijf alle combinaties op van 2 cadeaus, en daarna van 3.
 - **Opdracht 6, hint 2.** Bij c: deel het aantal combinaties door 10⁹.
-- **Opdracht 7, hint 1.** Van n = 16 naar n = 20 verdubbel je vier keer.
-- **Opdracht 7, hint 2.** Bij d: stel dat de eerste twee cadeaus samen al te duur zijn.
+- **Opdracht 7, hint 1.** Hoeveel keer zo lang duurt het met één cadeau erbij?
+- **Opdracht 7, hint 2.** Bij d: kies de cadeaus één voor één. Waar let je na elke keuze op?
