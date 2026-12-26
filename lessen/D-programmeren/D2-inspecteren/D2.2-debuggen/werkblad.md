@@ -74,7 +74,7 @@ Het programma print `30`. Er komt geen foutmelding.
 
 Verwacht: ........  Gekregen: `30`
 
-**b.** Inperken. Noor heeft drie prints gezet. Vul bij elke print in wat je verwacht en of hij klopt.
+**b.** Inperken. Noor heeft drie prints gezet. Vul eerst bij elke print in wat je verwacht. Daarna schrijft je docent op het bord wat de print laat zien. Klopt het?
 
 | print | wat ik verwacht | laat zien | klopt het? |
 | --- | --- | --- | --- |
@@ -149,7 +149,7 @@ KeyError: 'melk'
 
 ## Opdracht 4: zoek zelf een denkfout
 
-Hiervoor heb je een computer nodig. Open `voldoendes.py`. De eis: het programma telt hoeveel cijfers voldoende zijn (5,5 of hoger) en print welk percentage dat is.
+Hiervoor heb je een computer nodig. Je docent zet het bestand `voldoendes.py` voor je klaar. Heb je het niet, bijvoorbeeld thuis? Typ de code hieronder dan precies zo over in een nieuw bestand met die naam. De eis: het programma telt hoeveel cijfers voldoende zijn (5,5 of hoger) en print welk percentage dat is.
 
 ```python
 def tel_voldoendes(cijfers):
@@ -236,7 +236,7 @@ Neem het werkende programma van Ontdekken. Verander één teken of één getal, 
 
 Je buur zoekt de fout met de vijf stappen en houdt een logboek bij. Hoeveel prints had je buur nodig?
 
-Kun je ook een fout verstoppen die je bij `[7, 5, 9]` niet ziet? Met welke lijst zie je hem wel?
+Kun je ook een fout verstoppen die je bij `[7, 5, 9]` niet ziet? Je mag nu ook een heel stuk van een regel veranderen. Met welke lijst zie je hem wel?
 
 ## Hints
 
@@ -250,8 +250,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Begin bij de onderste regel van de melding en lees naar boven.
 - **Opdracht 3, hint 2.** Bij e: welke producten staan in `prijzen`, en welke in het mandje?
 - **Opdracht 4, hint 1.** Hoe vaak draait de lus? Zet een `print` als eerste regel in de lus.
-- **Opdracht 4, hint 2.** Kijk hoe ver `return aantal` is ingesprongen.
-- **Opdracht 4, hint 3.** Bij e en f: is 5,5 voldoende volgens de eis? En volgens `>`?
+- **Opdracht 4, hint 2.** Komt je print minder vaak dan je verwacht? Kijk welke regels bij de lus horen.
+- **Opdracht 4, hint 3.** Bij f: welk cijfer uit de lijst van e had mee moeten tellen? Spoor de lus alleen voor dat cijfer.
 - **Opdracht 5, hint 1.** Voer het programma uit. Herstel alleen wat de melding noemt en voer het opnieuw uit.
 - **Opdracht 5, hint 2.** Bij de derde fout: reken `warmste` na. Met welk getal begint `hoogste`?
 - **Opdracht 6, hint 1.** Kies een regel die rekent. Welke kleine verandering geeft toch een getal?

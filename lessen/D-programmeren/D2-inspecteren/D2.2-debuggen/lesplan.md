@@ -88,7 +88,7 @@ Noem bij code de waarden hardop. Kan de klas niet zeggen wat een print laat zien
 
 **Slide 11, 7 minuten.** De eis: het eindcijfer is het gemiddelde van je cijfers, zonder het laagste cijfer. Vóór klik 3 en 4 zegt de klas wat de print laat zien. Na klik 3 legt een leerling uit waarom de fout in regel 8 of 9 zit.
 
-De zinnen per klik staan in de notities.
+De zinnen staan op de slide, de vragen vóór een klik in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -174,7 +174,7 @@ Wie bij vraag 3 "de code doorlezen" of "het vragen" schrijft, heeft de aanpak no
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één werkblad per leerling.
 - Per leerling een wisbordje met stift en een briefje voor het exit-ticket. Verder naamstokjes.
-- Per leerling een computer met Python 3 voor opdracht 4 (vwo in de les, havo thuis) en opdracht 5. Zet het bestand van opdracht 4, [`voldoendes.py`](voldoendes.py), klaar.
+- Per leerling een computer met Python 3 voor opdracht 4 (vwo in de les, havo thuis) en opdracht 5. Zet vóór de les het bestand van opdracht 4, [`voldoendes.py`](voldoendes.py), klaar op een plek waar de leerlingen erbij kunnen, ook thuis. Het staat onder dit lesplan bij "Bestanden bij deze les". De code staat ook op het werkblad: zonder het bestand typt een leerling die over.
 - Slide 9 en 11 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De foutmeldingen zijn die van Python 3.11 en nieuwer (nagelopen met 3.11, 3.12 en 3.13 op 6 december 2026). Wat verschilt:
   - De streepjes en dakjes onder coderegels verschillen per versie; daarom zijn ze weggelaten uit de meldingen met meerdere blokken (slide 9, 10 en 15, opdracht 3).
