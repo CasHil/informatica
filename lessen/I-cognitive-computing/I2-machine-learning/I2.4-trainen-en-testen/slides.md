@@ -57,7 +57,7 @@ clicks: 5
 
 <!--
 ONTDEKKEN (0:05 tot 0:11). Eén klik per stap, de klas voorspelt steeds eerst.
-Klik 1: Noors lijn. Gemiddelde fout per leerling 0,3. "Dat kennen jullie van I2.2."
+Klik 1: Noors lijn. Gemiddeld kwadraat per leerling 0,3. "Dat kennen jullie van I2.2."
 Klik 2: Daans onthouder, de trapjes. Hij zit er op alle acht precies op: fout 0,0. Ik vraag de klas: "Wie wint, Noor of Daan?" De klas kiest. De meesten zeggen Daan.
 Ik stop voor klik 3 en vraag op het wisbordje: "Wie voorspelt de vier NIEUWE leerlingen straks het best: N of D?" Iedereen schrijft een letter op en houdt het bordje omhoog. Ik turf op het bord.
 De klas let op de lengte van de streepjes per model. Een leerling legt straks uit waarom Daan verliest.
@@ -141,7 +141,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 4 (klik 5): de testlee
 | Noor (lijn) | 0,3 | 0,6 |
 | Daan (onthouder) | 0,0 | 1,6 |
 
-Gemiddelde fout per leerling.
+Gemiddeld kwadraat per leerling.
 
 <!--
 UITLEG stap 2 (0:17 tot 0:19). Eén nieuw idee: overfitten. "Daan heeft zijn model te precies op de oefenstof afgestemd: hij heeft ook het toeval in elk cijfer onthouden. Dat toeval is er bij nieuwe leerlingen niet meer."
@@ -177,7 +177,7 @@ Heeft minder dan 80% het goed, dan kijken we samen alleen naar het verschil per 
 clicks: 6
 ---
 
-# Meer voorbeelden dichten de kloof
+# Meer voorbeelden maken de kloof kleiner
 
 De kloof is het verschil tussen de twee fouten. Ruis is toeval in de cijfers.
 
@@ -246,7 +246,7 @@ Klik 2 (ronde 2): 287,57 is kleiner dan 299,0. Houden: dit is de nieuwe stand.
 Klik 3 en 4: weer weggooien, dan houden.
 Klik 5: een ronde die niets oplevert: weggooien. Klik 6: ronde 12, fout 187,36.
 Klik 7 tot 10: ronde 20, 50, 100, 200: de lijn schuift steeds dichter naar de punten, de fout zakt naar 2,16.
-"In 200 rondes bijna dezelfde lijn als in I2.2, waar we 1281 lijnen probeerden. Dit werkt ook als er miljoenen knoppen zijn: elke ronde draai je een beetje aan alle knoppen." Echte netwerken gebruiken een slimmere stap dan toeval, maar het idee is hetzelfde.
+"In 200 rondes bijna dezelfde lijn als in I2.2, waar we 1281 lijnen probeerden. Met miljoenen knoppen is toevallig draaien te traag. Echte netwerken kiezen de stap slimmer. Het idee blijft: een beetje draaien en kijken of de fout kleiner wordt."
 -->
 
 ---
@@ -337,9 +337,9 @@ Huiswerk: havo opdracht 4 en 6, vwo opdracht 1 en 6, samen ongeveer 30 minuten. 
 Schrijf je antwoorden met je naam op een briefje.
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1. Anders weet je alleen hoe goed het model is op wat het al kent (een toets met open boek): je meet niet of het ook werkt op nieuw materiaal (doel 1). 2. Overfitten: het model heeft de trainingsdata uit het hoofd geleerd. Je verzamelt meer (en gevarieerdere) voorbeelden of kiest een eenvoudiger model (doel 2). 3. De proef wordt weggegooid, de oude stand blijft (doel 3).
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik I2.5 met één rekenvoorbeeld van overfitten (training 0,0, test 2,0). Ik sorteer de briefjes op vraag 2. Wie alleen "meer data" of alleen "simpeler" noemt, heeft één goed antwoord; wie "langer trainen" zegt, begrijpt het probleem nog niet.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+Antwoorden: 1. Anders weet je alleen hoe goed het model is op wat het al kent (een toets met open boek): je meet niet of het ook werkt op nieuw materiaal (doel 1). 2. Overfitten: het model heeft de trainingsdata uit het hoofd geleerd. Je verzamelt meer en gevarieerdere voorbeelden (een eenvoudiger model is ook goed, maar hoeft niet) (doel 2). 3. De proef wordt weggegooid, de oude stand blijft (doel 3).
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik I2.5 met één rekenvoorbeeld van overfitten (training 0,0, test 2,0). Ik sorteer de briefjes op vraag 2. Ik turf alleen "meer voorbeelden"; wie "langer trainen" zegt, begrijpt het probleem nog niet.
 -->
 
 ---

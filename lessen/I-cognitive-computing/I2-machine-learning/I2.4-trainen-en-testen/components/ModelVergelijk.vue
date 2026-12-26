@@ -95,7 +95,7 @@ const { W, H, L, R, px, py } = tekenvlak(460)
         <b>{{ stap >= 2 ? nl(daanTrain) : '' }}</b>
         <b :class="{ 'is-leeg': stap < 5 }">{{ stap >= 5 ? nl(daanNieuw) : '' }}</b>
       </div>
-      <p class="les-bijschrift">Gemiddelde fout per leerling.</p>
+      <p class="les-bijschrift">Gemiddeld kwadraat per leerling.</p>
       <p class="mv-uitleg">{{ ['Acht leerlingen: uren geoefend en het cijfer dat ze haalden.', 'Noor trekt de beste lijn.', 'Daan onthoudt elk cijfer: hij zit er overal precies op.', 'Vier nieuwe leerlingen (open cirkels).', 'Elk model voorspelt een cijfer voor hen. De streepjes tonen hoe ver het naast het echte cijfer zit.', 'De gemiddelde fout op de nieuwe leerlingen.'][stap] }}</p>
     </div>
   </div>

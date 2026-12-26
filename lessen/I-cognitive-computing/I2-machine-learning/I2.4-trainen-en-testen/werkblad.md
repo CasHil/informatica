@@ -31,9 +31,9 @@ Dit zijn vier nieuwe leerlingen. Daan kent ze niet: ze zijn de testdata.
 
 Totale fout van Daan (de kwadraten opgeteld): ........
 
-Gemiddelde fout per leerling (het totaal gedeeld door 4): ........
+Gemiddeld kwadraat per leerling (het totaal gedeeld door 4): ........
 
-**b.** Noors lijn heeft op dezelfde vier leerlingen een gemiddelde fout van 0,6. Wie voorspelt de nieuwe leerlingen beter? Schrijf Noor of Daan op.
+**b.** Noors lijn heeft op dezelfde vier leerlingen een gemiddeld kwadraat van 0,6. Wie voorspelt de nieuwe leerlingen beter? Schrijf Noor of Daan op.
 
 Antwoord: ........................
 
@@ -96,11 +96,11 @@ for ronde in range(200):
 
 | ronde | proef a | proef b | fout van de proef | houden? (ja of nee) | a en b daarna | beste daarna |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | −0,073 | 0,208 | 314,99 | | | |
-| 2 | 0,053 | −0,147 | 287,57 | | | |
-| 3 | 0,052 | −0,177 | 290,81 | | | |
-| 4 | 0,083 | 0,026 | 258,06 | | | |
-| 5 | 0,002 | −0,257 | 322,74 | | | |
+| 1 | 0,091 | 0,269 | 233,82 | | | |
+| 2 | 0,003 | 0,020 | 295,95 | | | |
+| 3 | 0,158 | 0,410 | 195,27 | | | |
+| 4 | 0,192 | 0,295 | 190,91 | | | |
+| 5 | 0,213 | 0,359 | 178,20 | | | |
 
 **b.** Schrijf op hoe vaak dit programma `fout` minstens aanroept.
 
@@ -199,7 +199,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 2.** Is het verschil klein? Kijk dan of de fouten zelf groot of klein zijn.
 - **Opdracht 3, hint 1.** Bij c: volg de tien foto's van één persoon. Waar kunnen die terechtkomen?
 - **Opdracht 4, hint 1.** Vergelijk de fout van de proef met `beste` uit de regel erboven.
-- **Opdracht 4, hint 2.** In ronde 1 vergelijk je 314,99 met 299,0. Is 314,99 kleiner?
+- **Opdracht 4, hint 2.** Vergelijk in ronde 2 met `beste` van dat moment, niet met 299,0.
 - **Opdracht 4, hint 3.** Bij b: zoek alle regels met `fout(`. Hoe vaak draait elke regel minstens?
 - **Opdracht 5, hint 1.** Waarvoor gebruik je de testdata in vraag a? Alleen om te testen?
 - **Opdracht 5, hint 2.** Kun je een derde groepje voorbeelden gebruiken om te kiezen?

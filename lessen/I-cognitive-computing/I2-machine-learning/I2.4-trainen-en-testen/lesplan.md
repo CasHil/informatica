@@ -94,7 +94,7 @@ De getallen zijn gemiddelden over 30 keer trainen; vwo rekent ze na in opdracht 
 
 **Slide 14, 4 minuten.** Vraag eerst: "Alles proberen kan niet. Wat zou jij doen?" Geef één klik per ronde. De zinnen per klik staan in de notities.
 
-Zeg daarna: "Dit werkt ook met miljoenen knoppen: je draait een beetje aan alle knoppen. Echte netwerken kiezen de stap slimmer dan toeval, maar het idee is hetzelfde."
+Zeg daarna: "Met miljoenen knoppen is toevallig draaien te traag. Echte netwerken kiezen de stap slimmer. Het idee blijft: een beetje draaien en kijken of de fout kleiner wordt."
 
 **Slide 16, 1 minuut.** Loop de code regel voor regel na en zeg de waarden hardop: "In ronde 1 is nieuw_a 0 plus min 0,073, en nieuw_b is 0 plus 0,208. De fout is 314,99. Kleiner dan 299? Nee. Dus a en b blijven 0." Haakt iemand af, ga dan terug naar slide 14.
 
@@ -148,13 +148,13 @@ Wie bij een moment fout had, maakt eerst met jou opdracht 2 af. Vraag tijdens he
 
 ## Afsluiting (exit-ticket)
 
-**Slide 19, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
+**Slide 19, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Waarom test je een model op nieuwe voorbeelden? (doel 1: anders weet je alleen hoe goed het is op wat het al kent)
-2. Training 0,0 en test 2,0. Wat is dat, en wat doe je eraan? (doel 2: overfitten; meer voorbeelden of een eenvoudiger model)
+2. Training 0,0 en test 2,0. Wat is dat, en wat doe je eraan? (doel 2: overfitten; meer en gevarieerdere voorbeelden, een eenvoudiger model is ook goed maar hoeft niet)
 3. Een proef geeft een grotere fout. Wat gebeurt er? (doel 3: de proef gaat weg, de oude stand blijft)
 
-Na de les: vraag 1 goed … %. Vraag 2: beide oplossingen … %, één … %, "langer trainen" … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin I2.5 dan met één rekenvoorbeeld van overfitten.
+Na de les: vraag 1 goed … %. Vraag 2: "meer voorbeelden" … %, "langer trainen" … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin I2.5 dan met één rekenvoorbeeld van overfitten.
 
 **Slide 20.** Vooruitblik: ook een taalmodel heeft knoppen die getraind en getest worden, met heel veel tekst.
 

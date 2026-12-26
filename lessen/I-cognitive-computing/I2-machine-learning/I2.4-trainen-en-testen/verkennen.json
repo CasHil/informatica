@@ -107,7 +107,7 @@
         "antwoord": "De proef moet kleiner zijn dan de beste fout tot dan toe, en die is 5,27. Een slechte proef kost dus nooit iets."
       }
     ],
-    "kern": "Trainen is in kleine stapjes bijstellen: probeer iets nieuws en houd het alleen als de fout kleiner wordt. Dat werkt ook met miljoenen knoppen."
+    "kern": "Trainen is in kleine stapjes bijstellen: probeer iets nieuws en houd het alleen als de fout kleiner wordt. Met heel veel knoppen is toevallig proberen te traag, en kies je de stap slimmer."
   },
   {
     "component": "VerwarringsTabel",
