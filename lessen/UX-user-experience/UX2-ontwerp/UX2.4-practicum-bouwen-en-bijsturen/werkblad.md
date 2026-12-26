@@ -3,6 +3,8 @@
 Naam: ............................................  Klas: ..............
 Naam van je partner: ............................................
 
+**Dit leer je.** Je laat iemand anders je app proberen en maakt hem daarna beter.
+
 Je werkt met je partner aan jullie prototype van de vorige les. Het logboek vul je alleen in. Bewaar dit werkblad: je hebt het nodig in UX2.5.
 
 ## Opdracht 1: bouw versie 1 af
@@ -98,3 +100,21 @@ Laat een nieuwe tester versie 2 testen.
 **a.** Klopt je verwachting uit opdracht 4? ........
 
 **b.** Klopt je verwachting, wat is dan het volgende probleem? Klopt ze niet, wat zegt dat? ................................................
+
+**c.** Bestaat er een geval waarin versie 2 minder tikken kost en toch slechter is? Leg uit met een voorbeeld. ................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Werkt een knop niet? Leg de twee namen letter voor letter naast elkaar.
+- **Opdracht 1, hint 2.** Bij de taakkaart: wat wil je persona voor elkaar krijgen?
+- **Opdracht 2, hint 1.** Kijk naar de vinger van de tester, niet naar zijn gezicht.
+- **Opdracht 2, hint 2.** Bij "Nodig?": had de tester ook zonder deze tik klaar kunnen komen?
+- **Opdracht 3, hint 1.** Kijk in de testnotitie naar de rijen met "nee".
+- **Opdracht 3, hint 2.** Komen twee extra tikken door dezelfde fout? Zet ze in één rij.
+- **Opdracht 4, hint 1.** Welke knop of tekst zat de tester in de weg?
+- **Opdracht 4, hint 2.** Streep in je notitie de tikken door die door je wijziging verdwijnen. Tel de rest.
+- **Opdracht 5, hint 1.** Denk aan een moment waarop je vastzat. Wie of wat hielp toen?
+- **Opdracht 6, hint 1.** Leg de twee testnotities naast elkaar, scherm voor scherm.
+- **Opdracht 7, hint 1.** Bij c: wat heb je bij een test opgeschreven naast het aantal tikken?

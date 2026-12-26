@@ -79,6 +79,8 @@ In de les haal je ongeveer twaalf tweetallen. Wie niet aan de beurt komt, laat h
 
 **a en b.** (I) De hertest levert een getal. Klopt het met de verwachting, dan is het gekozen probleem op te lossen gebleken (bij één tester). Klopt het niet, dan staat er in het logboek wat het zegt: het probleem was niet de enige oorzaak, of de wijziging werkte anders dan gedacht. Beide zijn bruikbaar voor de verantwoording van UX2.5.
 
+**c.** (I) Ja. Voorbeeld: zonder controlescherm heb je een tik minder, maar de tester verstuurt de verkeerde tijd of voelt zich onzeker. Goed is: een voorbeeld waarin het gevoel, een fout of het doel van de persona slechter wordt.
+
 ## Controlevragen
 
 | Moment | Vraag | Antwoord |

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema UX User experience, subdomein UX2 Ontwerp
 layout: cover
 ---
 
-# Bouwen en bijsturen
+# Je app bouwen en bijsturen
 
-Practicum
+Hoeveel tikken heeft een ander nodig?
 
 <!--
 Les UX2.4, het practicum. Vorige les: UX2.3 Van schets naar klikbaar prototype. Volgende les: UX2.5 Eindopdracht.
@@ -26,11 +26,11 @@ clicks: 1
 
 Dit hadden we vorige les. Schrijf de letter op je wisbordje.
 
-<Keuze :opties="['Een onbereikbaar scherm', 'Een toestand', 'Een doodlopende knop', 'Een persona']" :goed="2" />
+<Keuze :opties="['Een onbereikbaar scherm', 'Een scherm voor mislukt', 'Een doodlopende knop', 'Een persona']" :goed="2" />
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit UX2.3. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
-Goed is C. Wie A kiest, haalt de twee fouten door elkaar: onbereikbaar is een scherm zonder knop die ernaar wijst. Wie B kiest, denkt aan het scherm mislukt uit UX2.3 (een toestand van de app); wie D kiest, kijkt naar iets uit UX2.1.
+Goed is C. Wie A kiest, haalt de twee fouten door elkaar: onbereikbaar is een scherm zonder knop die ernaar wijst. Wie B kiest, denkt aan het scherm mislukt uit UX2.3; wie D kiest, kijkt naar iets uit UX2.1.
 Terwijl ze schrijven, loop ik langs en teken ik mijlpaal 2 af bij wie die nog niet had (schermenlijst klopt).
 Ophaalvraag uit een eerdere les, mondeling (UX1.2): "Een melding laat je je schuldig voelen. Is dat een effect op denken, doen of voelen?" Voelen (affectief). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Wie dit niet weet, kent de drie soorten effect nog niet goed; dan herhaal ik ze kort bij slide 6, klik 4.
 Brug: "Een prototype dat klopt, is nog niet een prototype dat werkt voor een ander. Dat testen we vandaag."
@@ -42,7 +42,7 @@ clicks: 3
 
 # Hoeveel tikken heeft een nieuwe tester nodig?
 
-Ik als maker: 3. Schrijf je voorspelling op voor een tester die de app nog nooit zag.
+Ik heb er 3 nodig. En iemand die de app niet kent? Schrijf een getal op.
 
 <Tikpad fase="sporen" />
 
@@ -73,9 +73,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noteren bij een test: tikken, plek, uitspraak, gevoel
+- Bij een test opschrijven wat je ziet
 - Een probleem kiezen en een getal verwachten
-- Uitleggen waarom één wijziging per versie
+- Uitleggen waarom je één ding verandert
 
 </Stagger>
 
@@ -172,16 +172,12 @@ Rooster: bouwen 11 minuten, testen 9, bijsturen 8. Ik zeg de overgangen hardop e
 
 # Bouw versie 1 af
 
-- Opdracht 1: maak versie 1 af, bewaar hem als v1
-- Tweetal; eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
-- Laat mij mijlpaal 3 aftekenen
+- Opdracht 1: bewaar versie 1 als v1
+- Tweetal, twee minuten zonder hulp
+- Vast? Hint, buur, dan ik
+- Klaar? Laat mij mijlpaal 3 aftekenen
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Havo: minstens vijf schermen, vwo: zes. Klaar? Check of je meetteken te tellen is.
-
-</div>
+Havo: minstens vijf schermen. Vwo: minstens zes.
 
 <Timer :minuten="11" />
 
@@ -192,7 +188,7 @@ Zit een tweetal bij controle 2 of 3 onder de 80%? Dan werk ik eerst met dat twee
 Havo: minstens vijf schermen, een scherm voor mislukt, de twee controlevragen goed (schermenlijst uit UX2.3), bewaard als v1 (een kopie die niet meer verandert). Vwo: minstens zes schermen, ook een scherm voor mislukt, padcheck.py gedraaid (wie opdracht 7 van UX2.3 niet deed, draait het nu).
 Taakkaart: in de laatste twee minuten schrijft elk tweetal de taakkaart: één zin uit het scenario, zonder aanwijzing (onderaan werkblad opdracht 1). Controle 3 toetst die zin.
 Ik loop eerst langs de tweetallen die in UX2.3 niet af waren. Mijlpaal 3 teken ik af zodra een tweetal klaar is: ze tikken de hele taak voor mij. Dat kost ongeveer een halve minuut per tweetal.
-Wie klaar is, kijkt of het meetteken uit UX2.2 telbaar is in het prototype.
+Achteraan op het werkblad staan hints: lees er één tegelijk. Wie klaar is, kijkt of het meetteken uit UX2.2 telbaar is in het prototype.
 Valt het tegen, dan geldt: wie na 8 minuten nog geen vijf schermen heeft, test met wat er is (minstens de route van de taak) en maakt versie 1 thuis af.
 -->
 
@@ -217,7 +213,7 @@ Valt het tegen, dan schrijven we de taak uit het scenario van elk tweetal klassi
 - Opdracht 2: vier minuten per test, dan wisselen
 - De tester kent het prototype niet
 - Eén telt tikken, de ander noteert
-- Niemand helpt de tester
+- Niemand helpt de tester, ook de maker niet
 
 <Timer :minuten="9" />
 
@@ -237,6 +233,8 @@ Vwo: een tweede tester doet het thuis of in de pauze (niet in de les; zie het le
 - Schrijf je verwachting als getal op
 - Opdracht 5: vul je logboek in
 
+Vast? Zie de hints. Thuis: wat niet af is. Vwo ook opdracht 6.
+
 <Timer :minuten="8" />
 
 <!--
@@ -251,8 +249,8 @@ Mijlpaal 4 en 5 teken ik af. Wat niet af is, is huiswerk van 10 minuten (versie 
 
 1. Waarom zwijg je als de tester vastloopt?
 2. Een test: 7 tikken, 3 nodig. Wat is het meetteken?
-3. A kostte 1 extra tik, B kostte er 3. Wat pak je eerst aan?
-4. Versie 2: wat verander je, wat verwacht je?
+3. Probleem A kost 1 extra tik, B kost er 3. Wat eerst?
+4. Wat verander je in versie 2, en wat verwacht je?
 
 Achterkant: wat snap je nog niet?
 

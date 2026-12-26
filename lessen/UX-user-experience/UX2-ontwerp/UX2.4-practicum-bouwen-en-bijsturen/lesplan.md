@@ -87,25 +87,9 @@ Vraag daarna: "Wat was jullie meetteken in UX2.2?" Stel met een naamstokje een t
 
 ## Voordoen (hardop denken)
 
-**Slide 6, 3 minuten.** Vraag eerst: "Wat zou jij opschrijven?"
+**Slide 6, 3 minuten.** Vraag eerst: "Wat zou jij opschrijven?" De zinnen per klik staan in de notities. Zeg erbij: "Eén tester is geen bewijs, wel een eerste signaal."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Taak: maak een afspraak voor woensdag. Niet: tik op Afspraak maken. Dan zeg ik het antwoord al." |
-| 1 | "Ik tel de tikken en weet hoeveel er nodig waren. Zes, drie nodig. Het verschil is mijn meetteken." |
-| 2 | "Waar zocht hij? Ik schrijf op wat ik zie: hij tikte op Andere tijd kiezen. Geen oordeel." |
-| 3 | "Wat zei hij? Vraagt hij wat hij moet doen, dan antwoord ik niet. Ik schrijf op wat hij vroeg." |
-| 4 | "Achteraf vraag ik: hoe voelde dit, van 1 tot 5? Dat vergelijk ik met het cijfer uit de reis." |
-
-Zeg erbij: "Eén tester is geen bewijs, wel een eerste signaal."
-
-**Slide 8, 2 minuten.** Vraag eerst: "Wat verandert er als ik hier een link van maak?"
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het grootste probleem zit bij Andere tijd kiezen. Mijn ene wijziging: een klein tekstlinkje in plaats van een knop. Ik bewaar versie 1 en verander alleen de kopie." |
-| 2 | "Mijn verwachting: 3 tikken. Ik schrijf het op vóór de test, anders zeg ik achteraf dat ik het al wist." |
-| 3 | "De uitslag: 4 tikken. De tik op de titel is gebleven. Geen mislukking: het eerste probleem is weg en ik heb het volgende gevonden." |
+**Slide 8, 2 minuten.** Vraag eerst: "Wat verandert er als ik hier een link van maak?" De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -114,6 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | De tester vraagt: waar moet ik tikken? | B (zwijgen en opschrijven) | 1 | Slide 6, klik 3: zijn vraag is een waarneming |
+| 1b | 7 | "Een tik op Afspraak maken die nodig was: is dat een extra tik?" (ja of nee) | Nee (hij was nodig) | 1 | Vraag: "Kon de tester de taak doen zonder die tik?" |
 | 2 | 9 | Twee wijzigingen, 4 tikken (was 6). Wat weet je? | D (niet welke hielp) | 3 | Slide 8, klik 1 en 2: één wijziging, één verschil |
 | 2b | 9 | "Het wordt beter": is dat een verwachting? (ja of nee) | Nee (er staat geen getal in) | 3 | Slide 8, klik 2: wat kan de test tegenspreken? |
 | 3 | 12 | Welke taak geef je de tester? | C (Maak een afspraak voor woensdag) | 1 | Herschrijf klassikaal de taak van een tweetal |
@@ -150,7 +135,7 @@ Begin pas met blok A als controle 1 en 2 goed gingen; doe anders eerst slide 8 n
 | 6 Tweede tester | thuis | nee | ja, ongeveer 18 minuten |
 | 7 Versie 2 testen | extra | wie klaar is | wie klaar is |
 
-Huiswerk havo: versie 2 en het logboek afmaken, ongeveer 10 minuten. Vwo: daarbij opdracht 6, samen ongeveer 20 minuten.
+Huiswerk havo: versie 2 en het logboek afmaken, ongeveer 10 minuten. Vwo: daarbij opdracht 6, samen ongeveer 20 minuten. Wie thuis geen computer heeft, schrijft de wijziging op en bouwt `v2` op school.
 
 ### Wat je aftekent
 
@@ -193,7 +178,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %, vraag 4 g
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling). Deel het uit bij slide 11; achteraan staan hints.
 - Een computer per tweetal, de bestanden uit UX2.3 (`klikbaar.html`, `padcheck.py`) en een stick, gedeelde map of schoolcloud om ze te bewaren.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst met mijlpalen en de indeling in groepen van vier.
 - Slide 3, 6 en 8 zijn animaties: elke klik is één stap. Slide 10 en 16 tonen de route van UX2.2 tot en met UX2.5.
