@@ -12,7 +12,7 @@ layout: cover
 Wie beschermt jouw gegevens?
 
 <!--
-Les Q3.1. Vorige les in het thema: Q2.2 (wat mag niet, wie betaalt; vwo had daarna Q2.3, dat eindigde met "hoe bescherm je jezelf?"). Deze les is het antwoord. Volgende les: Q3.2 (onderzoek: werkt deze maatregel?). Voorkennis komt uit F3.1 (herleidbaar), F3.2 (AVG en AP) en F3.3 (afwegen).
+Les Q3.1. Vorige les in het thema: Q2.2 (wat mag niet, wie betaalt; vwo had daarna Q2.3, dat eindigde met "hoe bescherm je jezelf?"). Deze les is het antwoord. Volgende les: Q3.2 (onderzoeken of een privacymaatregel werkt). Voorkennis komt uit F3.1 (herleidbaar), F3.2 (AVG en AP) en F3.3 (afwegen).
 Klaarleggen: wisbordjes en stiften, werkblad Q3.1 (één per leerling), exit-tickets. Geen computer nodig.
 -->
 
