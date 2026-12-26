@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je knipt een groot programma in kleine stukken die je één voor één bouwt.
+
 > **Zo bouw je een groot programma.** Deel het probleem op in deeltaken: elke deeltaak begint met een werkwoord en doet één ding. Schrijf bij elke deeltaak een functiekaart: de naam, wat erin gaat en wat eruit komt. Schrijf dan eerst het hoofdprogramma (de regels buiten de functies, die ze aanroepen), geef elke functie een voorlopige versie, en maak daarna één functie tegelijk af.
 
 | naam | erin (parameters) | eruit (return) |
@@ -56,7 +58,7 @@ else:
 
 Doe dit op de computer. `is_over` komt pas in opdracht 3.
 
-**a.** Dit geraamte heeft alleen voorlopige versies. Voorspel eerst wat het op het scherm zet. Typ het daarna over, voer het uit en vergelijk.
+**a.** Dit geraamte heeft alleen voorlopige versies. Schrijf eerst op wat het volgens jou op het scherm zet: ........................ Typ het daarna over, voer het uit en vergelijk.
 
 ```python
 def gemiddelde(cijfers):
@@ -86,13 +88,17 @@ print("Onvoldoendes:", onvoldoendes)
 3. Test de functie los met `print(tel_onvoldoendes([5.5, 5.4, 3]))`.
 4. Voer het hele programma uit. Wat komt er op het scherm?
 
-**d.** Haal de twee testregels weg. Waarom is het handig om je programma zo vaak uit te voeren, in plaats van één keer aan het eind?
+**d.** Haal de twee testregels weg. Leg uit waarom je beter vaak uitvoert dan één keer aan het eind.
+
+............................................................................
+
+............................................................................
 
 ## Opdracht 3: is Sam over?
 
 Breid het programma van opdracht 2 uit met de derde deeltaak.
 
-**a.** Schrijf een voorlopige versie van `is_over` die altijd `True` teruggeeft. Zet onderaan het hoofdprogramma de `if` en `else` uit opdracht 1c. Wat komt er op het scherm?
+**a.** Schrijf een voorlopige versie van `is_over` die altijd `True` teruggeeft. Zet onderaan het hoofdprogramma de `if` en `else` uit opdracht 1c. Schrijf op wat er op het scherm komt: ........................
 
 **b.** Wat moet `is_over` teruggeven? Vul de tabel in. Sam is over bij een gemiddelde van 6 of hoger en hoogstens 2 onvoldoendes.
 
@@ -103,7 +109,7 @@ Breid het programma van opdracht 2 uit met de derde deeltaak.
 | `is_over(5.9, 0)` | |
 | `is_over(7.5, 3)` | |
 
-**c.** Maak `is_over` af en test de functie los met de vier tests uit b. Is Sam over?
+**c.** Maak `is_over` af en test de functie los met de vier tests uit b. Schrijf op of Sam over is: ............
 
 ## Opdracht 4: een wachtwoordtest opdelen (vwo)
 
@@ -113,13 +119,37 @@ Een programma vraagt om een wachtwoord en zegt hoe sterk het is:
 - het krijgt een punt als er een cijfer in zit;
 - 2 punten is "sterk", 1 punt is "matig", 0 punten is "zwak".
 
-**a.** Teken een boom met twee lagen: bovenaan "wachtwoordtest", eronder de deeltaken. Eén deeltaak is nog te groot: deel die verder op.
+**a.** Teken een boom met twee lagen: bovenaan "wachtwoordtest", eronder de deeltaken. Eén deeltaak is nog te groot: deel die verder op. Teken hier:
 
-**b.** Maak een functiekaart voor elke deeltaak die een functie wordt.
+&nbsp;
 
-**c.** Schrijf het hoofdprogramma, in hoogstens drie regels.
+&nbsp;
+
+&nbsp;
+
+**b.** Vul een functiekaart in voor elke deeltaak die een functie wordt.
+
+| naam van de functie | erin | eruit |
+| --- | --- | --- |
+| | | |
+| | | |
+| | | |
+
+**c.** Schrijf hier het hoofdprogramma, in hoogstens drie regels.
+
+............................................................................
+
+............................................................................
 
 **d.** Schrijf van elke functie een voorlopige versie. Let op wat eruit moet komen: een tekst, een getal, of `True` of `False`.
+
+............................................................................
+
+............................................................................
+
+............................................................................
+
+............................................................................
 
 Heb je tijd over? Maak dan e en f op de computer.
 
@@ -129,11 +159,19 @@ Heb je tijd over? Maak dan e en f op de computer.
 
 ## Opdracht 5: wat maakt een deeltaak goed? (vwo)
 
-**a.** Een klasgenoot heeft voor het rapport één functie gemaakt: `vraag_cijfers_en_print_gemiddelde()`. De functie vraagt de cijfers met `input`, rekent het gemiddelde uit en print het. Noem twee nadelen vergeleken met `gemiddelde(cijfers)` uit opdracht 2.
+**a.** Een klasgenoot heeft voor het rapport één functie gemaakt: `vraag_cijfers_en_print_gemiddelde()`. De functie vraagt de cijfers met `input`, rekent het gemiddelde uit en print het. Schrijf twee nadelen op, vergeleken met `gemiddelde(cijfers)` uit opdracht 2.
 
-**b.** De voorlopige versie van `is_over` geeft altijd `True` terug, dus het programma zegt bij iedereen "Over". Hoe voorkom je dat je zo'n voorlopige versie vergeet?
+............................................................................
 
-**c.** Een klasgenoot schrijft `is_over` met `or` in plaats van `and`, en test alleen met `is_over(6.2, 2)`. De test slaagt. Welke test uit opdracht 3b laat de fout wel zien?
+............................................................................
+
+**b.** De voorlopige versie van `is_over` geeft altijd `True` terug, dus het programma zegt bij iedereen "Over". Schrijf op hoe je voorkomt dat je zo'n voorlopige versie vergeet.
+
+............................................................................
+
+............................................................................
+
+**c.** Een klasgenoot schrijft `is_over` met `or` in plaats van `and`, en test alleen met `is_over(6.2, 2)`. De test slaagt. Schrijf op welke test uit opdracht 3b de fout wel laat zien: ........................
 
 ## Opdracht 6: de quiz bouwen (extra)
 
@@ -159,4 +197,25 @@ De functiekaarten:
 | `stel_vraag` | één vraag (een dictionary) | `True` als het antwoord goed is, anders `False` |
 | `geef_oordeel` | de score en het aantal vragen | "Alles goed!", "Voldoende" (de helft of meer goed) of "Nog even oefenen" |
 
-Begin met drie voorlopige versies, en maak dan één functie tegelijk af. Vervang daarna de vragen door je eigen vragen.
+**a.** Begin met drie voorlopige versies en maak dan één functie tegelijk af. Vervang daarna de vragen door je eigen vragen.
+
+**b.** Een vraag die je fout had, moet na de laatste vraag nog één keer komen. Verander alleen `speel_quiz`. Leg uit waarom de andere twee functies gelijk kunnen blijven.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar de drie punten boven a. Welk werkwoord past bij elk punt?
+- **Opdracht 1, hint 2.** Bij b: wat moet `gemiddelde` weten om te kunnen rekenen?
+- **Opdracht 1, hint 3.** Bij c: vang de uitkomst op, zoals in de regel met `gem`.
+- **Opdracht 2, hint 1.** Krijg je een fout of een vreemd getal? Kijk in het stuk dat je het laatst hebt veranderd.
+- **Opdracht 2, hint 2.** Bij b: zet vóór de lus `totaal = 0`. Wat doe je in de lus?
+- **Opdracht 2, hint 3.** Bij c: begin met `aantal = 0` en zet een `if` in de lus.
+- **Opdracht 3, hint 1.** Er zijn twee eisen. Moet Sam aan allebei voldoen, of is één genoeg?
+- **Opdracht 3, hint 2.** Begin met `if gem >= 6`. Voeg daarna de eis voor de onvoldoendes toe.
+- **Opdracht 4, hint 1.** Welke deeltaak bestaat uit twee controles?
+- **Opdracht 4, hint 2.** De bovenste laag is: vragen, de sterkte bepalen, de sterkte tonen.
+- **Opdracht 5, hint 1.** Bij a: hoe zou je deze functie testen? Wat moet je dan steeds doen?
+- **Opdracht 5, hint 2.** Bij c: zoek een test waarbij maar één van de twee eisen klopt.
+- **Opdracht 6, hint 1.** Begin met `stel_vraag`. `vraag["tekst"]` is de vraag die je met `input` stelt.
+- **Opdracht 6, hint 2.** Bij b: maak in `speel_quiz` een lege lijst `fout`. Wanneer zet je daar een vraag in?

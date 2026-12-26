@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "een-probleem-opdelen",
     "titel": "Een probleem opdelen in deeltaken",
-    "intro": "Hier wordt een quiz opgedeeld in deeltaken. Elke klik op **Volgende** laat de boom verder groeien. Vraag je bij elke deeltaak af: kan ik dit in een paar regels bouwen?",
+    "intro": "Welke klus van een quiz is nog te groot? Je ziet de quiz als een boom. Klik op **Start**, daarna op **Volgende**, en kijk hoe hij groeit.",
     "begrippen": [
       {
         "term": "Deeltaak",
@@ -41,7 +41,7 @@
     "dia": 9,
     "slug": "van-boven-naar-beneden-bouwen",
     "titel": "Van boven naar beneden bouwen",
-    "intro": "Links staat het hoofdprogramma van een quiz, rechts de drie functies. Klik op **Volgende** en kijk in welke volgorde alles af komt, en wat er op het scherm staat.",
+    "intro": "In welke volgorde bouw je een groot programma? Links staat het hoofdprogramma, rechts de functies. Klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Hoofdprogramma",

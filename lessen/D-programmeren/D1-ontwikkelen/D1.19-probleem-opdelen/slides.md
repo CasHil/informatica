@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Een groot probleem opdelen
+# Een groot programma opdelen in functies
 
-Eerst het plan, dan de functies
+Waar begin je als iets te groot is?
 
 <!--
 VOORAF. Les D1.19. Vorige les: bestanden lezen en schrijven (D1.18). Volgende les: leesbare code (D1.20).
@@ -44,7 +44,7 @@ layout: statement
 
 # Bouw een quiz. Waar begin je?
 
-Drie vragen stellen, de score tellen, een oordeel geven.
+Je quiz stelt drie vragen, telt de score en geeft een oordeel. Schrijf met je buur hoogstens vier klussen op, elk met een werkwoord.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Geen code, geen computer. Eén wisbordje per tweetal.
@@ -90,9 +90,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opdelen: deeltaken met een werkwoord opschrijven
-- Maken: naam, erin en eruit opschrijven
-- Uitleggen: waarom je een voorlopige versie maakt
+- Een probleem opdelen in deeltaken
+- Per functie naam, erin en eruit opschrijven
+- Uitleggen waarom je eerst voorlopige versies maakt
 
 </Stagger>
 
@@ -137,15 +137,15 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en lezen we 
 clicks: 2
 ---
 
-# Schrijf eerst het hoofdprogramma, alsof alles al bestaat
+# Schrijf eerst het hoofdprogramma
 
-Het hoofdprogramma: de regels buiten de functies.
+Dat zijn de regels buiten de functies. Doe alsof alle functies al bestaan.
 
 <Bouwplaats />
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:21). Eén nieuw idee: ik begin bovenaan. Ik schrijf het hoofdprogramma met aanroepen van functies die er nog niet zijn, en geef elke functie een voorlopige versie.
-Stand 0: "Ik lees mijn boom van links naar rechts. Stel alle vragen: daar komt een score uit, die vang ik op. Bepaal het oordeel: daar gaan score en aantal in. En dan twee keer print." Op regel 1 staat de lijst met drie vragen; die past niet op de slide.
+Stand 0: "Ik begin niet bij de moeilijkste functie, maar bovenaan. Ik doe alsof de functies al bestaan. Ik lees mijn boom van links naar rechts. Stel alle vragen: daar komt een score uit, die vang ik op. Bepaal het oordeel: daar gaan score en aantal in. En dan twee keer print." Op regel 1 staat de lijst met drie vragen; die past niet op de slide.
 Voor klik 1: "Wat gebeurt er als ik dit nu uitvoer?" De klas let op de melding die Python geeft. Klik: NameError. Een leerling verklaart waarom: Python kent speel_quiz niet.
 Klik 2: "Ik geef elke functie een voorlopige versie: de goede naam, de goede parameters, en één regel die iets teruggeeft van de goede soort. Een getal voor de score, een tekst voor het oordeel."
 "Het programma draait. Het doet nog niets nuttigs, maar het geraamte staat. Vanaf nu werkt mijn programma altijd."
@@ -178,9 +178,9 @@ clicks: 4
 
 <!--
 UITLEG stap 3 en VOORDOEN (0:23 tot 0:27). Eén nieuw idee: ik maak één functie tegelijk af, en test die los van de rest voordat ik verder ga.
-Klik 1: "Ik begin met geef_oordeel. Die kan ik testen zonder de rest: ik roep hem zelf aan met getallen waarvan ik de uitkomst al weet. Drie van de drie moet Alles goed zijn." Een test heeft een invoer en een verwachte uitkomst, net als in D1.9.
+Klik 1: "Ik begin met geef_oordeel. Die kan ik testen zonder de rest: ik roep hem zelf aan met getallen waarvan ik de uitkomst al weet. Drie van de drie moet Alles goed zijn, twee van de drie Voldoende en nul Nog even oefenen." Een test heeft een invoer en een verwachte uitkomst, net als in D1.9.
 Klik 2: "Nu het hele programma weer. De score is nog de voorlopige 0, maar het oordeel is echt."
-Klik 3: "Dan stel_vraag. Ik test hem met de eerste vraag en typ het goede antwoord. Er komt True uit."
+Klik 3: "Dan stel_vraag. Ik test hem met de eerste vraag en typ het goede antwoord. Er komt True uit, en bij een fout antwoord False."
 Ik loop de regels van het hoofdprogramma één voor één na en noem de waarden hardop. Voor klik 4: "Wat is er nog voorlopig?" De klas let op wat nog niet af is; een leerling verklaart het. Klik: "speel_quiz is de lus die stel_vraag gebruikt en de punten telt. Nu werkt alles."
 "Gaat er iets mis, dan weet ik waar: in de functie die ik het laatst heb veranderd."
 -->
@@ -208,11 +208,7 @@ clicks: 1
 
 Werkblad opdracht 1. Eerst de boom, dan de kaarten, dan het hoofdprogramma.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Schrijf op je wisbordje de regel die <code>gemiddelde</code> aanroept.
-
-</div>
+<p v-click>Schrijf op je wisbordje de regel die <code>gemiddelde</code> aanroept.</p>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:28 tot 0:34). Werkblad opdracht 1.
@@ -226,18 +222,14 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Het zelfstandig
 
 ---
 
-# Nu jij: bouw alleen het rapport stap voor stap
+# Nu jij: bouw het rapport stap voor stap
 
 - Havo: opdracht 2
-- Vwo: opdracht 2, dan opdracht 4
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vwo: opdracht 2, dan 4a tot 4d
+- Eerste twee minuten alleen, zonder hulp
+- Vast? Lees een hint, vraag je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Thuis havo: 3. Thuis vwo: 3 en 5. Klaar? Opdracht 6.
 
 <Timer :minuten="12" />
 
@@ -247,6 +239,7 @@ Opdracht 2 is op de computer: het geraamte overtypen, uitvoeren, dan één funct
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik let op wie alles tegelijk typt en pas aan het eind uitvoert: "Wanneer heb je voor het laatst uitgevoerd?"
 Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
 Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a. Ik vraag bij het rondlopen "Hoe controleer je dat?".
+De hints staan op het werkblad. Helpt een hint en je buur niet, dan kom ik.
 Opdracht 3 is huiswerk voor iedereen. Vwo maakt ook opdracht 5 thuis.
 -->
 
@@ -257,8 +250,8 @@ Opdracht 3 is huiswerk voor iedereen. Vwo maakt ook opdracht 5 thuis.
 Een programma telt een boodschappenlijst op en zegt of je genoeg geld hebt.
 
 1. Deel het op in drie deeltaken
-2. Kies één deeltaak: naam, erin, eruit?
-3. Waarom eerst een voorlopige versie?
+2. Kies één deeltaak. Schrijf naam, erin en eruit op
+3. Waarom maak je eerst een voorlopige versie?
 4. Wat snap je nog niet?
 
 <!--
