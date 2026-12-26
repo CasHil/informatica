@@ -66,8 +66,8 @@ Taal: Python.
 | --- | --- | --- | --- |
 | D1.1 | [Je eerste programma in Python](lessen/D-programmeren/D1-ontwikkelen/D1.1-eerste-programma/lesplan.md) | D1, A5 | hv |
 | D1.2 | [Variabelen: waarden onthouden](lessen/D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md) | D1 | hv |
-| D1.3 | [Invoer en datatypes](lessen/D-programmeren/D1-ontwikkelen/D1.3-invoer-en-datatypes/lesplan.md) | D1 | hv |
-| D1.4 | [Rekenen en expressies](lessen/D-programmeren/D1-ontwikkelen/D1.4-rekenen-en-expressies/lesplan.md) | D1 | hv |
+| D1.3 | [Invoer van de gebruiker en datatypes](lessen/D-programmeren/D1-ontwikkelen/D1.3-invoer-en-datatypes/lesplan.md) | D1 | hv |
+| D1.4 | [Rekenen in Python](lessen/D-programmeren/D1-ontwikkelen/D1.4-rekenen-en-expressies/lesplan.md) | D1 | hv |
 | D1.5 | [Keuzes maken met if en else](lessen/D-programmeren/D1-ontwikkelen/D1.5-if-en-else/lesplan.md) | D1 | hv |
 | D1.6 | [Meer keuzes met elif, and, or en not](lessen/D-programmeren/D1-ontwikkelen/D1.6-elif-en-logische-operatoren/lesplan.md) | D1 | hv |
 | D1.7 | [Herhalen met while](lessen/D-programmeren/D1-ontwikkelen/D1.7-while/lesplan.md) | D1 | hv |

@@ -1,4 +1,4 @@
-# Lesplan D1.4: Rekenen en expressies
+# Lesplan D1.4: Rekenen in Python
 
 Een filmmarathon duurt 200 minuten. Hoeveel uur is dat? Uit het hoofd zegt iedereen 3 uur en 20 minuten, maar Python zegt 3.33. Wat je in je hoofd deed, blijken twee aparte sommen te zijn, met de tekens `//` en `%`. Daarna rekenen de leerlingen expressies uit in de volgorde van Python en zetten ze haakjes waar het nodig is, bijvoorbeeld bij een gemiddelde.
 
@@ -10,7 +10,7 @@ Een filmmarathon duurt 200 minuten. Hoeveel uur is dat? Uit het hoofd zegt ieder
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.3 Invoer en datatypes |
+| **Vorige les** | D1.3 Invoer van de gebruiker en datatypes |
 | **Volgende les** | D1.5 Keuzes maken met if en else |
 | **Voorkennis** | variabelen als vakjes, `x = x + 1` met "eerst rechts uitrekenen" (D1.2); `input()` geeft tekst, de types `str`, `int` en `float`, omzetten met `int()` en `float()`, `+` telt getallen op (D1.3); de rekenvolgorde uit de wiskundeles (onderbouw) |
 
@@ -43,7 +43,7 @@ De doelen komen pas op slide 6, na de filmmarathon: de klas heeft "hoe vaak past
 
 Het langste stuk uitleg achter elkaar loopt van slide 9 tot 13: 10 minuten, met een wisbordvraag op slide 10 en een voorspelling bij elke klik.
 
-> **Loopt de les uit?** Laat op slide 15 alleen de eerste twee klikken zien en zeg: "Eerst uitrekenen, dan bewaren." Sla 1b over. Kort het zelfstandig werken en het exit-ticket niet in.
+> **Loopt de les uit?** Klik slide 15 zonder vragen door, zeg: "Eerst uitrekenen, dan bewaren", en sla moment 5 over. Sla ook 1b over, want 1c en 1d oefenen de volgorde nog. Kort het zelfstandig werken en het exit-ticket niet in.
 
 ## Voorkennis activeren
 
@@ -53,7 +53,7 @@ Het langste stuk uitleg achter elkaar loopt van slide 9 tot 13: 10 minuten, met 
 - A (`77`): de leerling slaat `int()` over. Vraag: "Welk type zit er in het vakje getal?"
 - D (foutmelding): verward met tekst plus getal.
 
-Vraag daarna mondeling: "Welke som kan dit programma nog meer, behalve optellen?" (nog geen). Tweede vraag, uit S.2: "Wat deed je na elke stap met de plek van de robot?" (de nieuwe plek opschrijven en daarmee verder). Zeg: "Python rekent ook stap voor stap."
+Vraag daarna mondeling, uit S.2 (de les met de robot): "Wat deed je na elke stap met de plek van de robot?" (de nieuwe plek opschrijven en daarmee verder). Zeg: "Python rekent ook stap voor stap."
 
 ## Uitleg in kleine stappen
 
@@ -82,37 +82,17 @@ Helpende vragen: "Hoe wist je dat het geen 4 uur was?" en "Wat doe je met die la
 
 **Slide 15, 3 minuten.** Laat voorspellen wat er in `uren` komt en klik door. Sluit af met moment 5 op het wisbordje: "Is de hele regel `uren = minuten // 60` een expressie, ja of nee?" (nee: alleen `minuten // 60` is de expressie; de regel bewaart de waarde in `uren`).
 
-**Verbinding:** koppel op slide 5 de balk aan `//` en `%`: dezelfde verdeling als plaatje en als code. Koppel op slide 15 de expressie aan `x = x + 1` uit D1.2: eerst rechts uitrekenen, dan bewaren.
+**Verbinding:** koppel op slide 5 de balk aan `//` en `%`: dezelfde verdeling als plaatje en als code. Koppel op slide 15 de expressie aan `x = x + 1` uit D1.2 (variabelen): eerst rechts uitrekenen, dan bewaren.
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 3 minuten.** `2 + 3 * 4`. De klas kiest eerst op het wisbordje: 20 of 14 (moment 3). Elke stap is twee klikken: eerst licht het stuk op dat aan de beurt is, dan komt de kortere som eronder.
+**Slide 10, 3 minuten.** `2 + 3 * 4`. De klas kiest eerst op het wisbordje: 20 of 14 (moment 3). Elke stap is twee klikken. De zinnen per klik staan in de notities.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik zoek het sterkste teken. Keer is sterker dan plus, dus 3 keer 4 is eerst." |
-| 2 | "3 keer 4 is 12. Ik schrijf de som opnieuw op, met 12 op die plek." |
-| 3 | "Nog één teken over, de plus." |
-| 4 | "2 plus 12 is 14. Wie 20 had, rekende van links naar rechts. Python doet dat niet." |
-
-**Slide 12, 2 minuten.** Je wilt het gemiddelde van 7, 8 en 6 en typt `7 + 8 + 6 / 3`. Zeg bij elke stap dezelfde twee zinnen: "Welk teken is het sterkst?" en "Wat komt ervoor in de plaats?"
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 en 2 | "Delen gaat voor plus: 6 gedeeld door 3 is 2.0. Met een punt, want delen geeft altijd een kommagetal." |
-| 3 en 4 | "Twee plussen, even sterk: van links naar rechts. 7 plus 8 is 15." |
-| 5 en 6 | "15 plus 2.0 is 17.0. Kan het gemiddelde van een 7, een 8 en een 6 een 17 zijn? Nee. Alleen de 6 is door 3 gedeeld." |
+**Slide 12, 2 minuten.** Je wilt het gemiddelde van 7, 8 en 6 en typt `7 + 8 + 6 / 3`. Vraag eerst iedereen de uitkomst op te schrijven. Wie klaar is, schrijft de som zo op dat er wel `7.0` uitkomt. Zeg bij elke stap dezelfde twee zinnen: "Welk teken is het sterkst?" en "Wat komt ervoor in de plaats?" De zinnen per klik staan in de notities.
 
 Vraag: "Wat moet er anders?" Een leerling zegt: eerst alles optellen, dan delen.
 
-**Slide 13, 2 minuten.** Dezelfde som met haakjes: `(7 + 8 + 6) / 3`. Vanaf klik 3 zegt de klas de twee zinnen mee.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 tot 4 | "Haakjes gaan voor alles. Binnen de haakjes van links naar rechts: 15, dan 21." |
-| 5 en 6 | "21 gedeeld door 3 is 7.0. Dezelfde getallen, een andere volgorde. Met haakjes bepaal ik de volgorde." |
-
-Zeg erbij: "Twijfel je, zet dan haakjes. Te veel haakjes is nooit fout."
+**Slide 13, 2 minuten.** Dezelfde som met haakjes: `(7 + 8 + 6) / 3`. Vanaf klik 3 zegt de klas de twee zinnen mee. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -145,19 +125,19 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 10 minuten.** Begin pas als moment 4 en 6 goed gingen. Anders doe je 1d klassikaal en maakt iedereen alleen opdracht 3.
 
-De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5a. Wie moment 4 of 6 lastig vond, begint met 3. Opdracht 2 en 4 zijn op papier, opdracht 3 op de computer. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7 of 5e. Huiswerk: havo maakt 4 af en doet 6 (ongeveer een kwartier), vwo doet 5b tot en met 5d en 6 (ongeveer twintig minuten).
+De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 4, 5a en 5b. Opdracht 2 en 4 zijn op papier, opdracht 3 en 5b op de computer. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt opdracht 7 of 5e. Huiswerk: havo maakt 4 af en doet 6, vwo doet 5c, 5d en 6 (allebei ongeveer een kwartier). Krijgt vwo 5b niet af, dan maken ze die thuis af. Wie thuis geen Python heeft, schrijft de programma's op papier en rekent de uitvoer met de hand na.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 2 | vastzetting | Negen sommen voorspellen, met het type | in de les | overslaan |
-| 3 | synthese | Minuten omrekenen naar uren en minuten | in de les | in de les |
+| 3 | synthese | Minuten omrekenen naar uren en minuten | in de les | overslaan |
 | 4 | verdieping | Haakjes zetten | beginnen, thuis afmaken | in de les |
-| 5a tot 5d | verdieping | Twee keer verdelen; even en oneven met `%` | extra | 5a in de les, de rest thuis |
+| 5a tot 5d | verdieping | Twee keer verdelen; even en oneven met `%` | extra | 5a en 5b in de les, de rest thuis |
 | 5e | synthese | Wisselgeld in munten | extra | extra |
 | 6 | synthese | Pizzapunten verdelen, een fout in een gemiddelde | huiswerk | huiswerk |
 | 7 | verdieping | De korte schrijfwijze `+=` | extra | extra |
 
-Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 4 of 6 fout had, begint met jou aan opdracht 3. Vraag over de aanpak: "Hoe controleer je dat?" of "Wat is je volgende stap?" Veel gezien: `/` waar `//` moet, en `int()` vergeten bij de invoer (een TypeError).
+Ga na de eerste twee minuten naar wie moment 4 of 6 fout had; samen doen jullie opdracht 3. Vraag over de aanpak: "Hoe controleer je dat?" of "Wat is je volgende stap?" Veel gezien: `/` waar `//` moet, en `int()` vergeten bij de invoer (een TypeError).
 
 ## Afsluiting (exit-ticket)
 
@@ -168,14 +148,14 @@ Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 4 of 6 fout had, be
 3. Een film duurt 135 minuten. Schrijf de expressie voor de hele uren en die voor de minuten die overblijven. (doel 3, `135 // 60` en `135 % 60`)
 4. Wat snap je nog niet helemaal?
 
-Na de les: vraag 1 goed … %, 14 en 14 … %. Vraag 2 goed … %, `3` … %. Vraag 3 goed … %, `//` en `%` omgewisseld … %. Heeft minder dan 80% vraag 3 goed, teken dan bij de ophaalvraag van D1.5 (`getal % 2`) de balk op het bord.
+Na de les: vraag 1 goed … %, 14 en 14 … %. Vraag 2 goed … %, `3` … %. Vraag 3 goed … %, `//` en `%` omgewisseld … %. Heeft minder dan 80% vraag 3 goed, teken dan bij de ophaalvraag van D1.5 (if en else) de balk op het bord.
 
-**Slide 19, 1 minuut.** Vooruitblik: je programma kan vragen en rekenen, maar doet altijd hetzelfde. Volgende les laat je het kiezen.
+**Slide 19, terwijl je de briefjes ophaalt.** Vooruitblik: je programma kan vragen en rekenen, maar doet altijd hetzelfde. Volgende les laat je het kiezen.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** uitkomsten voorspellen (opdracht 2) hoort bij de basis. Bij `//` en `%` blijft het bij één keer verdelen.
-- **Vwo:** slaat opdracht 2 over en verdeelt in opdracht 5 twee keer achter elkaar: de rest van de eerste deling is de invoer van de tweede.
+- **Vwo:** slaat opdracht 2 en 3 over en verdeelt in opdracht 5 twee keer achter elkaar: de rest van de eerste deling is de invoer van de tweede.
 - **Sneller klaar:** opdracht 7 (`+=`) of 5e (wisselgeld). Wie opdracht 7 niet maakt, mist niets voor D1.5.
 - **Meer steun nodig:** teken eerst de balk van slide 5 voor 135 minuten, en vul dan opdracht 3 aan.
 
@@ -198,5 +178,5 @@ Na de les: vraag 1 goed … %, 14 en 14 … %. Vraag 2 goed … %, `3` … %. Vr
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python voor opdracht 3, 5b, 5e, 6 en 7.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Een computer met Python per leerling, voor opdracht 3, 5b, 5e, 6 en 7.

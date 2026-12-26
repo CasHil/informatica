@@ -1,6 +1,8 @@
-# Werkblad D1.3: Invoer en datatypes
+# Werkblad D1.3: Invoer van de gebruiker en datatypes
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je laat een programma iets aan de gebruiker vragen en ermee rekenen.
 
 Deze tabel heb je bij alle opdrachten nodig.
 
@@ -12,9 +14,11 @@ Deze tabel heb je bij alle opdrachten nodig.
 
 `input()` geeft altijd tekst terug, ook als de gebruiker cijfers typt.
 
+Reken je met een `float`, dan is de uitkomst ook een `float`: `1.5 + 1` is `2.5`.
+
 ## Opdracht 1: wat zit er in de vakjes?
 
-Bij alle drie de programma's typt de gebruiker **8**. Vul in wat er na elke regel in de vakjes zit. Schrijf tekst met aanhalingstekens (`"8"`) en een getal zonder (`8`). Een vakje dat nog niet bestaat, laat je leeg.
+Bij alle drie de programma's typt de gebruiker **8**. Vul in wat er na elke regel in de vakjes zit. Schrijf tekst met aanhalingstekens (`"8"`) en een getal zonder (`8`). Een vakje dat nog niet bestaat, laat je leeg. Een variabele is een vakje met een naam. Bij `x = ...` rekent Python eerst de rechterkant uit. De uitkomst gaat in vakje `x`.
 
 **a.** Dit programma doen we samen.
 
@@ -95,7 +99,11 @@ print("Totaal:", totaal)
 
 **a.** Voorspel wat er gebeurt als je 25 typt. Typ het programma daarna over, test het met 25 punten en schrijf op bij welke regel het stopt.
 
+Mijn voorspelling: ........................  Het stopt bij regel: ........
+
 **b.** Schrijf de laatste regel van de foutmelding over.
+
+.....................................................................
 
 **c.** Leg in één zin uit wat er mis is. Gebruik de woorden *tekst* en *getal*.
 
@@ -176,3 +184,23 @@ print("Gebruikersnaam:", naam + leeftijd)
 **c.** Pas het programma aan: het vraagt de naam en het geboortejaar, en maakt een gebruikersnaam zoals `Noor2010`.
 
 **d.** Moest je het geboortejaar bij c omzetten? Leg uit waarom wel of niet.
+
+**e.** Kijk terug naar opdracht 1a en 1b. Bestaat er een heel getal waarbij die twee programma's hetzelfde op het scherm zetten? Leg uit.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat geeft `input()` terug: tekst of een getal?
+- **Opdracht 1, hint 2.** Denk aan 1515 uit de les. Wat deed `+` daar?
+- **Opdracht 2, hint 1.** Kijk eerst naar aanhalingstekens, daarna naar een punt.
+- **Opdracht 3, hint 1.** Welk type heeft `punten`? En welk type heeft `bonus`?
+- **Opdracht 3, hint 2.** Bij d verander je alleen regel 1. Welk stuk daar geeft tekst terug? Zet dat om.
+- **Opdracht 4, hint 1.** Met welk antwoord ga je rekenen?
+- **Opdracht 4, hint 2.** Begin met `naam = input("Hoe heet je? ")`.
+- **Opdracht 5, hint 1.** Test één regel tegelijk, met `print(...)` eromheen.
+- **Opdracht 5, hint 2.** Vergelijk bij b het soort waarde met de inhoud ervan.
+- **Opdracht 6, hint 1.** Een prijs heeft een punt. Welke functie past daarbij?
+- **Opdracht 6, hint 2.** Begin met `eerste = float(input("Eerste prijs? "))`.
+- **Opdracht 7, hint 1.** Van welk type zijn `naam` en `leeftijd`?
+- **Opdracht 7, hint 2.** Probeer bij e een paar getallen, klein en groot. Vergelijk steeds de twee uitkomsten.
