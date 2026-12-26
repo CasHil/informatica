@@ -1,0 +1,1665 @@
+{
+  "version": 3,
+  "sha": "6a1abd09c0095aa4764536aa34e7246aee57a13a",
+  "baseSha": "ebef0562bdb7f4c860c9cd71187a0e7594ef41fe",
+  "preview": "https://pr-221.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of L4.3 opens with what the student learns",
+      "path": "/les/L4.3/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je adviseert hoe een kleine organisatie haar netwerk beschermt, en wat dan nog misgaat.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je adviseert hoe een kleine organisatie haar netwerk beschermt, en wat dan nog misgaat.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        },
+        {
+          "before": "page-1-spot-3-before.png",
+          "after": "page-1-spot-3-after.png"
+        },
+        {
+          "before": "page-1-spot-4-before.png",
+          "after": "page-1-spot-4-after.png"
+        },
+        {
+          "before": "page-1-spot-5-before.png",
+          "after": "page-1-spot-5-after.png"
+        },
+        {
+          "before": "page-1-spot-6-before.png",
+          "after": "page-1-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden L4.3: Eindopdracht, een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden L4.3: Eindopdracht: een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Bij TLS zijn \"logisch\" en \"toepassing\" allebei goed, met een reden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Scenario A en C in steekwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "A, muziekschool: meelezen op de wifi (vertrouwelijkheid); volle server bij een concert (beschikbaarheid); vreemde logt in als docent (vertrouwelijkheid, integriteit); administratie kwijt zonder back-up (beschikbaarheid)."
+        },
+        {
+          "kind": "added",
+          "text": "C, sportclub: laptop van een vrijwilliger zonder updates (alle drie); kassa op dezelfde wifi als bezoekers (integriteit); uitslagen veranderd (integriteit); ledenlijst gelekt (vertrouwelijkheid)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "AI-hulp. Mag, mits vermeld in het logboek op het werkblad. Een advies dat door een AI-hulp is geschreven en dat de leerling niet kan uitleggen, krijgt geen punten voor die rij. Dat is de afspraak uit D1.22 tot en met D1.25 en geldt hier ook."
+        },
+        {
+          "kind": "added",
+          "text": "AI-hulp. Mag, mits vermeld bij \"Eigen werk\" bij stap 7. Een advies dat door een AI-hulp is geschreven en dat de leerling niet kan uitleggen, krijgt geen punten voor die rij. Dat is de afspraak uit D1.22 tot en met D1.25 en geldt hier ook."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verder denken (extra, na stap 7). (I) Ja, die bestaat altijd. Een goed antwoord noemt een aanval die de maatregelen niet raken, bijvoorbeeld iemand die een medewerker overhaalt zijn wachtwoord en code te geven, en zegt wat de organisatie dan doet: afspraken, meldplicht, back-up terugzetten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(I) Doel 3. Een restrisico dat bij die maatregel hoort (\"een beheerder kan zich vergissen of zijn wachtwoord kwijtraken\"), geen kostenpost. Veelgemaakte fout: een nadeel noemen (\"het kost veel\") in plaats van wat blijft."
+        },
+        {
+          "kind": "added",
+          "text": "(I) Doel 3. Een restrisico dat bij die maatregel hoort (\"via de overgenomen laptop van de beheerder kan iemand nog dossiers lezen\"), geen kostenpost. Veelgemaakte fout: een nadeel noemen (\"het kost veel\") in plaats van wat blijft."
+        }
+      ],
+      "path": "/les/L4.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        },
+        {
+          "before": "page-2-spot-4-before.png",
+          "after": "page-2-spot-4-after.png"
+        },
+        {
+          "before": "page-2-spot-5-before.png",
+          "after": "page-2-spot-5-after.png"
+        },
+        {
+          "before": "page-2-spot-6-before.png",
+          "after": "page-2-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden L4.3: Eindopdracht, een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden L4.3: Eindopdracht: een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Bij TLS zijn \"logisch\" en \"toepassing\" allebei goed, met een reden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Scenario A en C in steekwoorden"
+        },
+        {
+          "kind": "added",
+          "text": "A, muziekschool: meelezen op de wifi (vertrouwelijkheid); volle server bij een concert (beschikbaarheid); vreemde logt in als docent (vertrouwelijkheid, integriteit); administratie kwijt zonder back-up (beschikbaarheid)."
+        },
+        {
+          "kind": "added",
+          "text": "C, sportclub: laptop van een vrijwilliger zonder updates (alle drie); kassa op dezelfde wifi als bezoekers (integriteit); uitslagen veranderd (integriteit); ledenlijst gelekt (vertrouwelijkheid)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "AI-hulp. Mag, mits vermeld in het logboek op het werkblad. Een advies dat door een AI-hulp is geschreven en dat de leerling niet kan uitleggen, krijgt geen punten voor die rij. Dat is de afspraak uit D1.22 tot en met D1.25 en geldt hier ook."
+        },
+        {
+          "kind": "added",
+          "text": "AI-hulp. Mag, mits vermeld bij \"Eigen werk\" bij stap 7. Een advies dat door een AI-hulp is geschreven en dat de leerling niet kan uitleggen, krijgt geen punten voor die rij. Dat is de afspraak uit D1.22 tot en met D1.25 en geldt hier ook."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verder denken (extra, na stap 7). (I) Ja, die bestaat altijd. Een goed antwoord noemt een aanval die de maatregelen niet raken, bijvoorbeeld iemand die een medewerker overhaalt zijn wachtwoord en code te geven, en zegt wat de organisatie dan doet: afspraken, meldplicht, back-up terugzetten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(I) Doel 3. Een restrisico dat bij die maatregel hoort (\"een beheerder kan zich vergissen of zijn wachtwoord kwijtraken\"), geen kostenpost. Veelgemaakte fout: een nadeel noemen (\"het kost veel\") in plaats van wat blijft."
+        },
+        {
+          "kind": "added",
+          "text": "(I) Doel 3. Een restrisico dat bij die maatregel hoort (\"via de overgenomen laptop van de beheerder kan iemand nog dossiers lezen\"), geen kostenpost. Veelgemaakte fout: een nadeel noemen (\"het kost veel\") in plaats van wat blijft."
+        }
+      ],
+      "path": "/les/L4.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        },
+        {
+          "before": "page-3-spot-4-before.png",
+          "after": "page-3-spot-4-after.png"
+        },
+        {
+          "before": "page-3-spot-5-before.png",
+          "after": "page-3-spot-5-after.png"
+        },
+        {
+          "before": "page-3-spot-6-before.png",
+          "after": "page-3-spot-6-after.png"
+        },
+        {
+          "before": "page-3-spot-7-before.png",
+          "after": "page-3-spot-7-after.png"
+        },
+        {
+          "before": "page-3-spot-8-before.png",
+          "after": "page-3-spot-8-after.png"
+        },
+        {
+          "before": "page-3-spot-9-before.png",
+          "after": "page-3-spot-9-after.png"
+        },
+        {
+          "before": "page-3-spot-10-before.png",
+          "after": "page-3-spot-10-after.png"
+        },
+        {
+          "before": "page-3-spot-11-before.png",
+          "after": "page-3-spot-11-after.png"
+        },
+        {
+          "before": "page-3-spot-12-before.png",
+          "after": "page-3-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L4.2 Verdedigen: TLS, firewalls en VPN"
+        },
+        {
+          "kind": "added",
+          "text": "L4.2 Een netwerk beveiligen: TLS, firewall en VPN"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per tweetal. Slide 4 en 7 zijn animaties; terugklikken werkt."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per tweetal. Slide 4 is een animatie; terugklikken werkt. Deel het werkblad pas uit op slide 7: de voorbeeldrij verklapt anders plek 3."
+        },
+        {
+          "kind": "added",
+          "text": "Onderaan het werkblad staan hints."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla eerst slide 8 over en laat de leerlingen het blok \"Hierop word je beoordeeld\" op het werkblad zelf lezen. Is dat niet genoeg, sla dan controle 3 (slide 11) over en kort het afronden in tot 3 minuten. Sla het aftekenen om 0:28 en 0:40, de ontdekking en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Sla eerst slide 8 over en laat de leerlingen het blok \"Hierop word je beoordeeld\" op het werkblad zelf lezen. Is dat niet genoeg, sla dan controle 3 (slide 11) over en kort het afronden in tot 3 minuten. Sla het aftekenen, de ontdekking en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst de plek. De beheerpoort van de server is open voor elk adres, dus iemand van buiten kan het proberen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Welke eigenschap? Komt hij erin, dan ziet hij de dossiers en kan hij ze veranderen: vertrouwelijkheid en integriteit. Hij moet iets doen, dus actief.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Maatregel: de firewall uit L4.2. Poort 22 alleen toelaten voor het adres van de beheerder, de rest blokkeren.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Wat dekt het, wat niet? Vreemde adressen blijven buiten. Ook met een gelekt wachtwoord komen ze er niet in. Maar wie de laptop van de beheerder overneemt, komt er wel door: de firewall ziet dan het goede adres.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Wat kan er dan nog misgaan voor de praktijk? Wie via die laptop binnenkomt, kan dossiers lezen of veranderen. Een tweede stap (E2.3) en updates maken die kans kleiner. Dat kost een extra handeling per keer: dat is de afweging.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 11 Welk antwoord scoort het hoogst bij maatregelen? C (firewall op poort 22 voor vreemden, grens: overgenomen laptop van de beheerder) 2 Het beoordelingsmodel: niveau 1 tegenover niveau 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 11 Welk antwoord scoort het hoogst bij maatregelen? C (firewall op poort 22 voor vreemden, grens: overgenomen laptop van de beheerder) 2 Werkblad, tabel \"Hierop word je beoordeeld\", rij 3"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3: A noemt alleen de maatregel (niveau 1), B geeft een reden maar geen grens (niveau 2), D kiest niet."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3: A noemt alleen de maatregel (niveau 1), B geeft een reden maar geen grens (niveau 1), D kiest niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpalen. Alle vier staan op het planningsblad van het werkblad."
+        },
+        {
+          "kind": "added",
+          "text": "Mijlpalen. Alle vier staan op het planningsblad van het werkblad. Teken af terwijl je rondloopt: M1 vanaf 0:22, M2 vanaf 0:32. Stel één vraag per tweetal en wissel wie antwoordt. Kom je niet aan een tweetal toe, kijk M1 of M2 dan na op het ingeleverde werk. Dat kost het tweetal geen punten."
+        },
+        {
+          "kind": "added",
+          "text": "Reken voor M4 op 60 minuten voor 30 leerlingen. Plan de gesprekken in een les waarin de klas zelfstandig werkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M1 Ontwerp en eerste dreiging 0:28 Schema, keuze met reden, één dreiging compleet en de tweede begonnen \"Waarom deze indeling?\" of \"Welke eigenschap, passief of actief?\""
+        },
+        {
+          "kind": "added",
+          "text": "M1 Ontwerp en eerste dreiging 0:28 Schema, keuze met reden, één dreiging compleet \"Waarom deze indeling?\" of \"Welke eigenschap, passief of actief?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt een tweetal achter bij M1, zeg dan: \"Eerst een schema en twee dreigingen; maatregelen komen daarna.\" Loopt het achter bij M2, laat het dan eerst drie complete rijen maken en de vierde thuis."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt een tweetal achter bij M1, zeg dan: \"Eerst een schema en één dreiging; de rest komt daarna.\" Loopt het achter bij M2, laat het dan eerst drie complete rijen maken en de vierde thuis."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat: scenario, schema, keuze en minstens vier dreigingen; daarna maatregelen en restrisico."
+        },
+        {
+          "kind": "added",
+          "text": "Wat: deel 1 scenario, schema, keuze en de eerste dreiging; deel 2 de andere dreigingen, maatregelen en restrisico."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hulp: eerst een ander tweetal, dan de docent."
+        },
+        {
+          "kind": "removed",
+          "text": "Klaar: begin aan stap 4 (maatregelen) of stap 6 (de route)."
+        },
+        {
+          "kind": "added",
+          "text": "Hulp: eerst een hint achteraan op het werkblad, dan een ander tweetal, dan de docent."
+        },
+        {
+          "kind": "added",
+          "text": "Klaar: in deel 1 verder met stap 3, in deel 2 met stap 6 (de route)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Stap 3 Minstens vier dreigingen (vwo vijf) 4 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3 Minstens vier dreigingen (vwo vijf) 1 minuut in deel 1, 3 minuten in deel 2"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Punten per onderdeel = weging × niveau : 3. Cijfer = 1 + 9 × (totaal : 100), afgerond op één decimaal (de formule van het practicum D1.25). Alle onderdelen op niveau 2 geeft 66,7 punten (7,0), alle niveau 1 geeft 4,0, alle niveau 3 geeft 10,0. Onderdeel 1 tot en met 6 krijgt het tweetal samen, onderdeel 7 elke leerling apart."
+        },
+        {
+          "kind": "added",
+          "text": "Punten per onderdeel = weging × niveau : 3. Cijfer = 1 + 9 × (totaal : 100), afgerond op één decimaal (de formule van D1.25, de afsluiting van het programmeerpracticum). Alle onderdelen op niveau 2 geeft 66,7 punten (7,0), alle niveau 1 geeft 4,0, alle niveau 3 geeft 10,0. Onderdeel 1 tot en met 6 krijgt het tweetal samen, onderdeel 7 elke leerling apart."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Noem je zwaarste dreiging, met maatregel en grens, in één zin. (doel 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Noem je zwaarste dreiging, met maatregel en grens. (doel 2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel minuten heb je thuis nog nodig, en wat moet je nog doen?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel minuten werk heb je thuis nog, en wat?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: lees het advies voor aan een ander tweetal en vraag: \"Welke aanval komt er nog doorheen?\""
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: de extra vraag onderaan stap 7 (een aanval langs alle maatregelen)."
+        }
+      ],
+      "path": "/les/L4.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        },
+        {
+          "before": "page-4-spot-5-before.png",
+          "after": "page-4-spot-5-after.png"
+        },
+        {
+          "before": "page-4-spot-6-before.png",
+          "after": "page-4-spot-6-after.png"
+        },
+        {
+          "before": "page-4-spot-7-before.png",
+          "after": "page-4-spot-7-after.png"
+        },
+        {
+          "before": "page-4-spot-8-before.png",
+          "after": "page-4-spot-8-after.png"
+        },
+        {
+          "before": "page-4-spot-9-before.png",
+          "after": "page-4-spot-9-after.png"
+        },
+        {
+          "before": "page-4-spot-10-before.png",
+          "after": "page-4-spot-10-after.png"
+        },
+        {
+          "before": "page-4-spot-11-before.png",
+          "after": "page-4-spot-11-after.png"
+        },
+        {
+          "before": "page-4-spot-12-before.png",
+          "after": "page-4-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 8,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "L4.2 Verdedigen: TLS, firewalls en VPN"
+        },
+        {
+          "kind": "added",
+          "text": "L4.2 Een netwerk beveiligen: TLS, firewall en VPN"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per tweetal. Slide 4 en 7 zijn animaties; terugklikken werkt."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per tweetal. Slide 4 is een animatie; terugklikken werkt. Deel het werkblad pas uit op slide 7: de voorbeeldrij verklapt anders plek 3."
+        },
+        {
+          "kind": "added",
+          "text": "Onderaan het werkblad staan hints."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla eerst slide 8 over en laat de leerlingen het blok \"Hierop word je beoordeeld\" op het werkblad zelf lezen. Is dat niet genoeg, sla dan controle 3 (slide 11) over en kort het afronden in tot 3 minuten. Sla het aftekenen om 0:28 en 0:40, de ontdekking en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Sla eerst slide 8 over en laat de leerlingen het blok \"Hierop word je beoordeeld\" op het werkblad zelf lezen. Is dat niet genoeg, sla dan controle 3 (slide 11) over en kort het afronden in tot 3 minuten. Sla het aftekenen, de ontdekking en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst de plek. De beheerpoort van de server is open voor elk adres, dus iemand van buiten kan het proberen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Welke eigenschap? Komt hij erin, dan ziet hij de dossiers en kan hij ze veranderen: vertrouwelijkheid en integriteit. Hij moet iets doen, dus actief.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Maatregel: de firewall uit L4.2. Poort 22 alleen toelaten voor het adres van de beheerder, de rest blokkeren.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Wat dekt het, wat niet? Vreemde adressen blijven buiten. Ook met een gelekt wachtwoord komen ze er niet in. Maar wie de laptop van de beheerder overneemt, komt er wel door: de firewall ziet dan het goede adres.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Wat kan er dan nog misgaan voor de praktijk? Wie via die laptop binnenkomt, kan dossiers lezen of veranderen. Een tweede stap (E2.3) en updates maken die kans kleiner. Dat kost een extra handeling per keer: dat is de afweging.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 11 Welk antwoord scoort het hoogst bij maatregelen? C (firewall op poort 22 voor vreemden, grens: overgenomen laptop van de beheerder) 2 Het beoordelingsmodel: niveau 1 tegenover niveau 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 11 Welk antwoord scoort het hoogst bij maatregelen? C (firewall op poort 22 voor vreemden, grens: overgenomen laptop van de beheerder) 2 Werkblad, tabel \"Hierop word je beoordeeld\", rij 3"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3: A noemt alleen de maatregel (niveau 1), B geeft een reden maar geen grens (niveau 2), D kiest niet."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3: A noemt alleen de maatregel (niveau 1), B geeft een reden maar geen grens (niveau 1), D kiest niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpalen. Alle vier staan op het planningsblad van het werkblad."
+        },
+        {
+          "kind": "added",
+          "text": "Mijlpalen. Alle vier staan op het planningsblad van het werkblad. Teken af terwijl je rondloopt: M1 vanaf 0:22, M2 vanaf 0:32. Stel één vraag per tweetal en wissel wie antwoordt. Kom je niet aan een tweetal toe, kijk M1 of M2 dan na op het ingeleverde werk. Dat kost het tweetal geen punten."
+        },
+        {
+          "kind": "added",
+          "text": "Reken voor M4 op 60 minuten voor 30 leerlingen. Plan de gesprekken in een les waarin de klas zelfstandig werkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M1 Ontwerp en eerste dreiging 0:28 Schema, keuze met reden, één dreiging compleet en de tweede begonnen \"Waarom deze indeling?\" of \"Welke eigenschap, passief of actief?\""
+        },
+        {
+          "kind": "added",
+          "text": "M1 Ontwerp en eerste dreiging 0:28 Schema, keuze met reden, één dreiging compleet \"Waarom deze indeling?\" of \"Welke eigenschap, passief of actief?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt een tweetal achter bij M1, zeg dan: \"Eerst een schema en twee dreigingen; maatregelen komen daarna.\" Loopt het achter bij M2, laat het dan eerst drie complete rijen maken en de vierde thuis."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt een tweetal achter bij M1, zeg dan: \"Eerst een schema en één dreiging; de rest komt daarna.\" Loopt het achter bij M2, laat het dan eerst drie complete rijen maken en de vierde thuis."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat: scenario, schema, keuze en minstens vier dreigingen; daarna maatregelen en restrisico."
+        },
+        {
+          "kind": "added",
+          "text": "Wat: deel 1 scenario, schema, keuze en de eerste dreiging; deel 2 de andere dreigingen, maatregelen en restrisico."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hulp: eerst een ander tweetal, dan de docent."
+        },
+        {
+          "kind": "removed",
+          "text": "Klaar: begin aan stap 4 (maatregelen) of stap 6 (de route)."
+        },
+        {
+          "kind": "added",
+          "text": "Hulp: eerst een hint achteraan op het werkblad, dan een ander tweetal, dan de docent."
+        },
+        {
+          "kind": "added",
+          "text": "Klaar: in deel 1 verder met stap 3, in deel 2 met stap 6 (de route)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Stap 3 Minstens vier dreigingen (vwo vijf) 4 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3 Minstens vier dreigingen (vwo vijf) 1 minuut in deel 1, 3 minuten in deel 2"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Punten per onderdeel = weging × niveau : 3. Cijfer = 1 + 9 × (totaal : 100), afgerond op één decimaal (de formule van het practicum D1.25). Alle onderdelen op niveau 2 geeft 66,7 punten (7,0), alle niveau 1 geeft 4,0, alle niveau 3 geeft 10,0. Onderdeel 1 tot en met 6 krijgt het tweetal samen, onderdeel 7 elke leerling apart."
+        },
+        {
+          "kind": "added",
+          "text": "Punten per onderdeel = weging × niveau : 3. Cijfer = 1 + 9 × (totaal : 100), afgerond op één decimaal (de formule van D1.25, de afsluiting van het programmeerpracticum). Alle onderdelen op niveau 2 geeft 66,7 punten (7,0), alle niveau 1 geeft 4,0, alle niveau 3 geeft 10,0. Onderdeel 1 tot en met 6 krijgt het tweetal samen, onderdeel 7 elke leerling apart."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Noem je zwaarste dreiging, met maatregel en grens, in één zin. (doel 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Noem je zwaarste dreiging, met maatregel en grens. (doel 2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel minuten heb je thuis nog nodig, en wat moet je nog doen?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel minuten werk heb je thuis nog, en wat?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: lees het advies voor aan een ander tweetal en vraag: \"Welke aanval komt er nog doorheen?\""
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: de extra vraag onderaan stap 7 (een aanval langs alle maatregelen)."
+        }
+      ],
+      "path": "/les/L4.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        },
+        {
+          "before": "page-5-spot-6-before.png",
+          "after": "page-5-spot-6-after.png"
+        },
+        {
+          "before": "page-5-spot-7-before.png",
+          "after": "page-5-spot-7-after.png"
+        },
+        {
+          "before": "page-5-spot-8-before.png",
+          "after": "page-5-spot-8-after.png"
+        },
+        {
+          "before": "page-5-spot-9-before.png",
+          "after": "page-5-spot-9-after.png"
+        },
+        {
+          "before": "page-5-spot-10-before.png",
+          "after": "page-5-spot-10-after.png"
+        },
+        {
+          "before": "page-5-spot-11-before.png",
+          "after": "page-5-spot-11-after.png"
+        },
+        {
+          "before": "page-5-spot-12-before.png",
+          "after": "page-5-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werkblad L4.3: Eindopdracht, een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad L4.3: Eindopdracht: een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je adviseert hoe een kleine organisatie haar netwerk beschermt, en wat dan nog misgaat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Teken het netwerk hieronder of op een los blad."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies client-server, peer-to-peer of cloud. Leg je keuze uit met functies en gegevens:"
+        },
+        {
+          "kind": "added",
+          "text": "Kies: client-server met een eigen server, client-server in de cloud, of peer-to-peer. Schrijf je keuze op: ...................."
+        },
+        {
+          "kind": "added",
+          "text": "Leg je keuze uit. Beantwoord elke vraag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wie doet wat (vraagt, antwoordt)?"
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Wie vraagt en wie antwoordt?"
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies bij elke dreiging één maatregel. De kolom Laag gebruikt de lagen van E1: fysiek, logisch of toepassing, niet de vier netwerklagen (verbinding, internet, transport, toepassing). Een firewallregel mag een netwerk noemen, zoals 10.0.0.0/24. Gebruik minstens twee soorten: TLS of VPN, firewall, hash met zout, tweede stap, updates of back-up, versleuteling, of cloud (alleen als de gedachte klopt)."
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke dreiging één maatregel. Vul in de kolom Laag in: fysiek (wat je kunt aanraken), logisch (software die apparaten beheert) of toepassing (programma's waar je zelf mee werkt). Dit zijn niet de vier netwerklagen. Een firewallregel mag een netwerk noemen, zoals 10.0.0.0/24. Gebruik minstens twee soorten: TLS of VPN, firewall, hash met zout, tweede stap, updates of back-up, versleuteling, of cloud (alleen als de gedachte klopt)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Havo: schrijf het belangrijkste restrisico op: het risico dat overblijft als alle maatregelen genomen zijn? Schrijf erbij wat de organisatie daarmee kan."
+        },
+        {
+          "kind": "added",
+          "text": "Havo: schrijf het belangrijkste restrisico op. Dat is wat nog mis kan gaan nadat alle maatregelen er zijn. Schrijf erbij wat de organisatie daarmee kan."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij welke netwerklaag grijpt elk van jullie maatregelen aan (verbinding, internet, transport of toepassing)?"
+        },
+        {
+          "kind": "added",
+          "text": "Extra, voor niveau 3: op welke netwerklaag werkt elke maatregel (verbinding, internet, transport of toepassing)? Werkt hij op geen van die lagen, zoals een back-up? Schrijf dan: geen."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verder denken (extra). Bestaat er een aanval die langs al jullie maatregelen komt? Beschrijf hem in één rij met plek, handeling en eigenschap. Schrijf op wat de organisatie dan nog kan doen."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 1, hint 1. Schrijf eerst op wie er iets opvraagt en wat er bewaard wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 1, hint 2. Teken voor elk apparaat een blokje. Trek een lijn tussen blokjes die iets naar elkaar sturen."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 2, hint 1. Wat gebeurt er bij jullie organisatie als één computer uitvalt?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3, hint 1. Loop de lijnen in je schema langs. Waar kan iemand onderweg zitten?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3, hint 2. Kijk ook naar de server zelf. Wie doet daar iets mee, en wanneer gaat dat mis?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 4, hint 1. Vraag per dreiging: wie of wat moet je tegenhouden, en waar zit die?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 4, hint 2. Bij de grens: bedenk iemand die zich aan de maatregel houdt en toch schade doet."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 5, hint 1. Kijk in de kolom met grenzen. Welke zou voor de organisatie het ergst zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 6, hint 1. Begin bij de naam die de bezoeker typt. Wat is er nodig voordat er een pakketje weg kan?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 7, hint 1. Bij de extra vraag: wie mag bij jullie wél naar binnen?"
+        }
+      ],
+      "path": "/les/L4.3/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        },
+        {
+          "before": "page-6-spot-8-before.png",
+          "after": "page-6-spot-8-after.png"
+        },
+        {
+          "before": "page-6-spot-9-before.png",
+          "after": "page-6-spot-9-after.png"
+        },
+        {
+          "before": "page-6-spot-10-before.png",
+          "after": "page-6-spot-10-after.png"
+        },
+        {
+          "before": "page-6-spot-11-before.png",
+          "after": "page-6-spot-11-after.png"
+        },
+        {
+          "before": "page-6-spot-12-before.png",
+          "after": "page-6-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werkblad L4.3: Eindopdracht, een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad L4.3: Eindopdracht: een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je adviseert hoe een kleine organisatie haar netwerk beschermt, en wat dan nog misgaat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Teken het netwerk hieronder of op een los blad."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies client-server, peer-to-peer of cloud. Leg je keuze uit met functies en gegevens:"
+        },
+        {
+          "kind": "added",
+          "text": "Kies: client-server met een eigen server, client-server in de cloud, of peer-to-peer. Schrijf je keuze op: ...................."
+        },
+        {
+          "kind": "added",
+          "text": "Leg je keuze uit. Beantwoord elke vraag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wie doet wat (vraagt, antwoordt)?"
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Wie vraagt en wie antwoordt?"
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies bij elke dreiging één maatregel. De kolom Laag gebruikt de lagen van E1: fysiek, logisch of toepassing, niet de vier netwerklagen (verbinding, internet, transport, toepassing). Een firewallregel mag een netwerk noemen, zoals 10.0.0.0/24. Gebruik minstens twee soorten: TLS of VPN, firewall, hash met zout, tweede stap, updates of back-up, versleuteling, of cloud (alleen als de gedachte klopt)."
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke dreiging één maatregel. Vul in de kolom Laag in: fysiek (wat je kunt aanraken), logisch (software die apparaten beheert) of toepassing (programma's waar je zelf mee werkt). Dit zijn niet de vier netwerklagen. Een firewallregel mag een netwerk noemen, zoals 10.0.0.0/24. Gebruik minstens twee soorten: TLS of VPN, firewall, hash met zout, tweede stap, updates of back-up, versleuteling, of cloud (alleen als de gedachte klopt)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Havo: schrijf het belangrijkste restrisico op: het risico dat overblijft als alle maatregelen genomen zijn? Schrijf erbij wat de organisatie daarmee kan."
+        },
+        {
+          "kind": "added",
+          "text": "Havo: schrijf het belangrijkste restrisico op. Dat is wat nog mis kan gaan nadat alle maatregelen er zijn. Schrijf erbij wat de organisatie daarmee kan."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij welke netwerklaag grijpt elk van jullie maatregelen aan (verbinding, internet, transport of toepassing)?"
+        },
+        {
+          "kind": "added",
+          "text": "Extra, voor niveau 3: op welke netwerklaag werkt elke maatregel (verbinding, internet, transport of toepassing)? Werkt hij op geen van die lagen, zoals een back-up? Schrijf dan: geen."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verder denken (extra). Bestaat er een aanval die langs al jullie maatregelen komt? Beschrijf hem in één rij met plek, handeling en eigenschap. Schrijf op wat de organisatie dan nog kan doen."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 1, hint 1. Schrijf eerst op wie er iets opvraagt en wat er bewaard wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 1, hint 2. Teken voor elk apparaat een blokje. Trek een lijn tussen blokjes die iets naar elkaar sturen."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 2, hint 1. Wat gebeurt er bij jullie organisatie als één computer uitvalt?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3, hint 1. Loop de lijnen in je schema langs. Waar kan iemand onderweg zitten?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3, hint 2. Kijk ook naar de server zelf. Wie doet daar iets mee, en wanneer gaat dat mis?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 4, hint 1. Vraag per dreiging: wie of wat moet je tegenhouden, en waar zit die?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 4, hint 2. Bij de grens: bedenk iemand die zich aan de maatregel houdt en toch schade doet."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 5, hint 1. Kijk in de kolom met grenzen. Welke zou voor de organisatie het ergst zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 6, hint 1. Begin bij de naam die de bezoeker typt. Wat is er nodig voordat er een pakketje weg kan?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 7, hint 1. Bij de extra vraag: wie mag bij jullie wél naar binnen?"
+        }
+      ],
+      "path": "/les/L4.3/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hier zie je het netwerk van Beweegwijs, een voorbeeldpraktijk met vijf zwakke plekken. Klik op Volgende: bij elke klik komt er een genummerd merkteken bij. Rechts staat wat er mis kan gaan en welke eigenschap (vertrouwelijkheid, integriteit of beschikbaarheid) het raakt."
+        },
+        {
+          "kind": "added",
+          "text": "Waar kan het misgaan in het netwerk van een kleine praktijk? Je ziet het netwerk van Beweegwijs, een voorbeeld. Klik op Start en kijk welke plekken een nummer krijgen."
+        }
+      ],
+      "path": "/visualisaties/L4.3/zwakke-plekken-in-een-netwerk/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Hier zie je het netwerk van Beweegwijs, een voorbeeldpraktijk met vijf zwakke plekken. Klik op Volgende: bij elke klik komt er een genummerd merkteken bij. Rechts staat wat er mis kan gaan en welke eigenschap (vertrouwelijkheid, integriteit of beschikbaarheid) het raakt."
+        },
+        {
+          "kind": "added",
+          "text": "Waar kan het misgaan in het netwerk van een kleine praktijk? Je ziet het netwerk van Beweegwijs, een voorbeeld. Klik op Start en kijk welke plekken een nummer krijgen."
+        }
+      ],
+      "path": "/visualisaties/L4.3/zwakke-plekken-in-een-netwerk/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Jij adviseert"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindopdracht: een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "added",
+          "text": "Een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht: jij bent de adviseur."
+        }
+      ],
+      "path": "/dia/L4.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Jij adviseert"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindopdracht: een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "added",
+          "text": "Een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht: jij bent de adviseur."
+        }
+      ],
+      "path": "/dia/L4.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Jij adviseert"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindopdracht: een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "added",
+          "text": "Een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht: jij bent de adviseur."
+        }
+      ],
+      "path": "/dia/L4.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Jij adviseert"
+        },
+        {
+          "kind": "removed",
+          "text": "Eindopdracht: een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "added",
+          "text": "Een netwerk ontwerpen en beveiligen"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht: jij bent de adviseur."
+        }
+      ],
+      "path": "/dia/L4.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/visualisaties/B1.1/gulzige-algoritmen/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/visualisaties/B1.1/gulzige-algoritmen/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/visualisaties/B1.1/pseudocode-en-flowchart/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/visualisaties/B1.1/pseudocode-en-flowchart/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/visualisaties/B1.1/wisselgeld-als-algoritme/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/visualisaties/B1.1/wisselgeld-als-algoritme/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/visualisaties/B1.10/een-snellere-computer/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/visualisaties/B1.10/een-snellere-computer/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    }
+  ]
+}
