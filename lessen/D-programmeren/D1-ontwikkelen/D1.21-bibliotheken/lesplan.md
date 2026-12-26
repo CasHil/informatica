@@ -182,7 +182,7 @@ Na de les: vraag 1 goed … %, `import` of bibliotheek vergeten … %. Vraag 2: 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de kaart van `random` en `math`). Het kader over de bibliotheek staat op bladzijde 2. Laat de klas het blad pas omdraaien bij slide 13.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de kaart van `random` en `math`). Het kader over de bibliotheek staat op bladzijde 2. Deel het uit bij slide 3 en laat de klas het pas omdraaien bij slide 13.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3 tot en met 7. Opdracht 1 en 2 zijn op papier.
 - Uitvoer met toeval is op de slides een voorbeeld (een worp van 4, de volgorde Daan, Sam, Noor). Bij echt uitvoeren is het elke keer anders.

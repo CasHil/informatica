@@ -7,13 +7,14 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Bibliotheken gebruiken
+# Bibliotheken: code van anderen gebruiken
 
 Moet je echt alles zelf schrijven?
 
 <!--
 VOORAF. Les D1.21. Vorige les: leesbare code (D1.20). Hierna begint het practicum (D1.22 tot en met D1.25).
 Klaarleggen: wisbordjes en stiften, werkblad D1.21 (één per leerling, met de kaart van random en math), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
+Deel het werkblad bij slide 3 uit. Laat de klas het pas bij slide 13 omdraaien.
 -->
 
 ---
@@ -286,7 +287,7 @@ Thuis havo: 4c, 4d en 5. Thuis vwo: 5 en 6d tot en met 6f. Klaar? Opdracht 7.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 3 is op de computer: een loting bouwen met choice, randint en shuffle. Opdracht 4 (havo): vier kapotte programma's repareren, eerst de foutmelding lezen. Opdracht 6 (vwo): datetime, een tweede manier van importeren en een valkuil.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik kijk bij iedereen naar de naam van het bestand: wie zijn bestand random.py noemt, krijgt een rare fout.

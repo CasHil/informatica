@@ -291,4 +291,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 1.** Bij b: maak van je volgende verjaardag een datum met `datetime.date`.
 - **Opdracht 6, hint 2.** Bij d: kijk in de map van het programma. Welk bestand heet nu `random`?
 - **Opdracht 7, hint 1.** Waar in het programma moet de lijst al bestaan, en wanneer is schudden te laat?
-- **Opdracht 7, hint 2.** Bij c: wat weet je over de eerste twee vragen van een geschudde lijst?
+- **Opdracht 7, hint 2.** Bij c: welke functies op de kaart kiezen of mengen? Probeer met elk een manier.
