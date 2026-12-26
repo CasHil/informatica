@@ -136,14 +136,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 5 | 13 | `naam.upper()` op een eigen regel, dan `print(naam)` | B (Sam) | 3 | Terug naar slide 12, rij 3 |
 | 6 | 14 | Werkblad 1c: de uitvoer | `_pp__` | 2 | Doe 1c samen op het bord |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, A (10): de spatie niet meegeteld. C (2): woorden geteld. D (12): te ver geteld.
-- Moment 2, Ja: de leerling ziet een spatie niet als teken. `" "` heeft lengte 1; alleen `""` is een lege tekst.
-- Moment 3, B (hoi!): het uitroepteken maar één keer geplakt. C (i!): `nieuw` begint elke ronde opnieuw. D (!!!): het teken vergeten.
-- Moment 4, Ja: de leerling ziet het verschil niet tussen een functie en een methode met een punt achter een waarde.
-- Moment 5, A (SAM): de methode verandert de tekst zelf, zoals `append` een lijst. C (sam): dezelfde fout. D (TypeError): "veranderen mag niet" te ver doorgetrokken.
-- Moment 6, `_p___`: gestopt na de eerste treffer. `pp`: de `else` vergeten. `appel`: denkt dat het woord zelf geprint wordt.
+Wat een fout antwoord betekent, staat in de notities.
 
 **Slide 14, 5 minuten: werkblad opdracht 1.**
 
@@ -155,7 +148,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 9 minuten.** Begin pas als moment 6 goed ging. Anders doe je 1c samen op het bord, maakt iedereen opdracht 2 en wordt opdracht 3 huiswerk.
 
-De slide zegt het al: havo maakt opdracht 2 en 3a, vwo opdracht 3 en daarna 4a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
+De slide zegt het al: havo maakt opdracht 2 en 3a, vwo opdracht 3a en 3b en daarna 4a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -163,12 +156,14 @@ De slide zegt het al: havo maakt opdracht 2 en 3a, vwo opdracht 3 en daarna 4a. 
 | 2 | vastzetting | Index, `len`, de spatie, een `IndexError` (op papier) | in de les | overslaan |
 | 3a | vastzetting | Telprogramma uitvoeren en aanpassen voor een gekozen letter | in de les | in de les |
 | 3b | vastzetting | Het telprogramma aanpassen met `.lower()` | huiswerk | in de les |
-| 3c | verdieping | Spaties vervangen door `_` | huiswerk | in de les |
-| 4a en 4b | verdieping | De cijfers van een getal optellen | huiswerk | in de les of huiswerk |
+| 3c | verdieping | Spaties vervangen door `_` | huiswerk | overslaan, opdracht 6 oefent hetzelfde |
+| 4a en 4b | verdieping | De cijfers van een getal optellen | huiswerk | 4a in de les, 4b huiswerk |
 | 4c | verdieping | Palindroom | overslaan | huiswerk |
 | 5 | verdieping | Een stuk uit een tekst: `woord[0:3]` | overslaan | huiswerk |
 | 6 | verdieping | Geheimtaal | huiswerk | huiswerk |
 | 7 | synthese | Het hele spel galgje | extra | extra |
+
+Wat van de route niet af is, komt bij het huiswerk.
 
 Huiswerk havo: opdracht 3b, 3c, 4a, 4b en 6. Huiswerk vwo: opdracht 4b, 4c, 5 en 6. Elk ongeveer 30 minuten op de computer. Wie thuis geen computer heeft, schrijft de programma's op papier en test ze de volgende les. Wie bij moment 5 of 6 fout had, maakt eerst met jou opdracht 2.
 
@@ -195,7 +190,7 @@ Na de les: vraag 1 goed … %. Vraag 2: `ppeenn` … %, `pen` … %, `nn` … %,
 ## Differentiatie havo/vwo
 
 - **Havo:** tekens opvragen, tellen en een nieuwe tekst opbouwen naar het voorbeeld van slide 10. Opdracht 2 hoort bij de basis.
-- **Vwo:** slaat opdracht 2 over en doet het opbouwen en `.lower()` al in de les. Thuis komen het palindroom (4c) en een stuk uit een tekst (5) erbij; bij opdracht 5 leg je de link met `range`: de stop doet niet mee.
+- **Vwo:** slaat opdracht 2 over en doet `.lower()` en het optellen van cijfers al in de les. Thuis komen het palindroom (4c) en een stuk uit een tekst (5) erbij; bij opdracht 5 leg je de link met `range`: de stop doet niet mee.
 - **Sneller klaar:** opdracht 7, het hele spel galgje.
 - **Meer steun nodig:** schrijf bij opdracht 2 het woord eerst in vakjes met de indexen eronder. Leg bij opdracht 3 de code bovenaan het werkblad ernaast.
 
@@ -218,6 +213,7 @@ Na de les: vraag 1 goed … %. Vraag 2: `ppeenn` … %, `pen` … %, `nn` … %,
 ## Materiaal
 
 - De [dia's](slides.md), en per leerling één [werkblad](werkblad.md).
+- Deel het werkblad pas uit bij slide 14. Bovenaan staan de antwoorden van slide 3 en 6.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Voor de beurten: naamstokjes.
 - Per leerling een computer met Python (bijvoorbeeld Thonny) voor opdracht 3 tot en met 7. Opdracht 1 en 2 zijn op papier.
 - Slide 3 (het spel galgje) is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. De woorden zijn banaan, sleutel, programma en kikker; wie de slide verlaat, begint weer bij banaan.

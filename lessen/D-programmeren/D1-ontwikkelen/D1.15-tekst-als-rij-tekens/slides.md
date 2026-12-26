@@ -13,6 +13,7 @@ Wat ziet de computer als jij een woord typt?
 
 <!--
 VOORAF. Les D1.15. Vorige les: door een lijst lopen (D1.14). Volgende les: dictionaries (D1.16).
+Deel het werkblad pas uit bij slide 14. Bovenaan staan de antwoorden van slide 3 en 6.
 Klaarleggen: wisbordjes en stiften, werkblad D1.15 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 Slide 3 is interactief: bedien hem in het venster dat de klas ziet. Het eerste woord is banaan, daarna sleutel, programma en kikker.
 Veel fouten bij vraag 1 van het exit-ticket van D1.14? Dan speel ik de ophaalvraag regel voor regel na op het bord.
@@ -83,7 +84,7 @@ clicks: 3
 
 - Een teken opvragen met zijn index
 - Met een lus een nieuwe tekst bouwen
-- Uitleggen waarom een tekst niet verandert
+- Uitleggen hoe je toch een andere tekst krijgt
 
 </Stagger>
 
@@ -178,6 +179,7 @@ Voor klik 3: "Wat komt er in het vakje teken?" Een tekst van één teken lang, d
 Na klik 9: het antwoord op de vraag van het spel. De computer bekijkt alle zes de vakjes, ook als er maar drie a's zijn.
 Mondeling, een leerling met een beurt: "En bij de tekst kop of munt, hoeveel rondes maakt de lus dan?" Elf: de twee spaties zijn ook tekens.
 Let op de vergelijking: teken == "a", met aanhalingstekens. Zonder zoekt Python een variabele die a heet.
+Wie vooruitloopt, schrijft op: "Welke regel verander je om de letters te tellen die géén a zijn?" (if teken != "a":)
 -->
 
 ---
@@ -351,7 +353,7 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 2, 3a. Vwo: 3, daarna 4a
+- Havo: 2 en 3a. Vwo: 3a en 3b, dan 4a
 - Alleen, de eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 7. Ik kijk mee
@@ -366,7 +368,8 @@ Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat hui
 Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 en 4 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: de lege tekst in de lus zetten (dan blijft alleen het laatste teken over), teken == a zonder aanhalingstekens (NameError), bij 3b zin.lower() op een eigen regel zetten zonder de uitkomst te bewaren, en bij 3c proberen een teken te veranderen met naam[3] = "_".
-Huiswerk havo, ongeveer 30 minuten: opdracht 3b, 3c, 4a, 4b en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4b, 4c, 5 en 6, en 4a als die niet af is.
+Huiswerk havo, ongeveer 30 minuten: opdracht 3b, 3c, 4a, 4b en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4b, 4c, 5 en 6. Vwo slaat 3c over: opdracht 6 oefent hetzelfde.
+Wat van de route niet af is, komt bij het huiswerk.
 -->
 
 ---
@@ -410,5 +413,5 @@ layout: end
 Volgende les: dictionaries
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.16. In een lijst en in een tekst vind je iets met een nummer: de index. Maar het telefoonnummer van Sam zoek je niet op nummer, dat zoek je op naam. Volgende les.
+AFSLUITING (0:49), terwijl je de briefjes ophaalt. Vooruitblik op D1.16. In een lijst en in een tekst vind je iets met een nummer: de index. Maar het telefoonnummer van Sam zoek je niet op nummer, dat zoek je op naam. Volgende les.
 -->
