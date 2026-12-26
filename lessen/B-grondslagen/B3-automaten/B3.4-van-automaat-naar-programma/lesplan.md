@@ -133,7 +133,7 @@ Op de slide staat:
 
 - Havo: opdracht 2 en 3. Vwo: opdracht 2, 3 en 5.
 - Opdracht 3 maak je met z'n tweeën.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan je buur, dan ik.
 - Klaar? Begin aan opdracht 4, daarna 6. Thuis havo en vwo: opdracht 4.
 
 Zeg erbij: opdracht 2 en 5 maak je alleen, op papier. Bij opdracht 3 typt de een en denkt de ander mee; wissel na 3b. Stel de tweetallen zelf samen en zet de computers vooraf aan. Wie klaar is, begint aan opdracht 4 en doet daarna 6.

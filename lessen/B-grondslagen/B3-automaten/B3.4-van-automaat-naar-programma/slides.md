@@ -12,7 +12,7 @@ layout: cover
 Kan een computer een tekening lezen?
 
 <!--
-Les B3.4. Vorige les: automaten die invoer herkennen (B3.3). Volgende les: B3.5 (alleen vwo), havo gaat verder met B4.1.
+Les B3.4. Vorige les: automaten die invoer goedkeuren of afkeuren (B3.3). Volgende les: B3.5 (alleen vwo), havo gaat verder met B4.1.
 Klaarleggen: wisbordjes en stiften, werkblad B3.4 (één per leerling, pas uitdelen bij slide 13), exit-tickets, computers met Python (Thonny of een andere editor) voor het zelfstandig werken.
 -->
 
@@ -200,11 +200,12 @@ import { eindigtOpAbKlein, tabelEindigtOpAb } from './components/automaten'
 VOORDOEN, hardop denken (0:17 tot 0:23). Eén klik per stap; de vakjes rechts laten zien wat er in het geheugen zit. tabel, begin en eind staan al klaar (slide 7).
 Klik 0: "Aanroep: de functie krijgt het woord aab." Klik 1 (regel 2): "Ik begin in de begintoestand. Het vakje toestand wordt q0."
 Per symbool drie klikken, steeds dezelfde zinnen. Regel 3: "De lus pakt het volgende symbool." Regel 4: "Is er een pijl voor dit symbool in deze toestand?" Regel 6: "Zoek in de tabel de nieuwe toestand en bewaar die in hetzelfde vakje."
-Klik 2 tot 4 (eerste a): "q0 en a. Staat a in het laatje q0? Ja. De tabel zegt q1." Klik 5 tot 7 (tweede a): "q1 en a: de tabel zegt weer q1." Klik 8 tot 10 (b): "q1 en b: de tabel zegt q2."
+Klik 2 tot 4 (eerste a): "q0 en a. Staat a in het laatje q0? Ja. De tabel zegt q1."
+Vóór klik 5: "Stel, de laatste regel springt vier spaties verder in en staat in de lus. Wat geeft de functie dan voor aab?" False: hij stopt al na de eerste a.
+Klik 5 tot 7 (tweede a): "q1 en a: de tabel zegt weer q1." Klik 8 tot 10 (b): "q1 en b: de tabel zegt q2."
 Klik 11 (regel 7): "Het woord is op. Zit ik in een eindtoestand? q2 staat in eind: True." Ik benoem dat de lus niet zelf beslist: hij houdt alleen de toestand bij, de laatste regel beslist.
 Ik loop de code regel voor regel na en noem de waarden hardop. Haakt een leerling af, dan ga ik terug naar de tekening, noem ik bij de lichtende cirkel de waarde van toestand en begin ik de ronde met de a opnieuw.
 Vanaf klik 5 laat ik de klas de drie zinnen meezeggen (voorspellen). Ik zeg dat ze letten op de waarde van toestand en de cirkel die oplicht (waarnemen), en een leerling verklaart waarom toestand na elk symbool verandert. Verbinding: de cirkel die oplicht is de waarde van toestand (van code terug naar tekening). Daarna CONTROLE 2.
-Vóór klik 5: "Stel, de laatste regel springt vier spaties verder in en staat in de lus. Wat geeft de functie dan voor aab?" False: hij stopt al na de eerste a.
 -->
 
 ---
@@ -327,7 +328,7 @@ Minder dan 80% goed: opdracht 1c eerst klassikaal, dan pas zelfstandig werken.
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 2, 3 en 5
 - Opdracht 3 maak je met z'n tweeën
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 Klaar? Begin aan opdracht 4, daarna 6.
 
@@ -337,7 +338,7 @@ Thuis havo en vwo: opdracht 4.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst opdracht 1c klassikaal en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (opdracht 2 en 5 alleen op papier, opdracht 3 in een tweetal met bestuurder en navigator; de eerste twee minuten zonder hulp van mij), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 4 is huiswerk) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (opdracht 2 en 5 alleen op papier, opdracht 3 in een tweetal met bestuurder en navigator; de eerste twee minuten zonder hulp van mij), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; opdracht 4 is huiswerk) en klaar (begin aan opdracht 4, daarna 6).
 Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 1c. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 3 heeft een computer nodig: ik zet de computers aan voordat de klas eraan toe is.
 -->
 
