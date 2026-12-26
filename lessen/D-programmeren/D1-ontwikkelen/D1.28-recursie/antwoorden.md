@@ -1,4 +1,4 @@
-# Antwoorden D1.28: Recursie
+# Antwoorden D1.28: Recursie: een functie die zichzelf aanroept
 
 Alle code is uitgevoerd met Python 3.13 en opnieuw met 3.15. De foutmelding is die van Python 3.11 en nieuwer; wat op oudere versies anders kan zijn, staat in het lesplan bij Materiaal.
 
@@ -8,7 +8,7 @@ Alle code is uitgevoerd met Python 3.13 en opnieuw met 3.15. De foutmelding is d
 
 **b.** (T1) Hoogte 10: 55 (45 plus een kolom van 10). Hoogte 11: 66 (55 plus een kolom van 11).
 
-**c.** (I) Het aantal blokjes in een trap van hoogte n is **n** plus het aantal blokjes in een trap van hoogte **n - 1**.
+**c.** (I) Een trap van hoogte 10 heeft **10** blokjes meer dan een trap van hoogte **9**. Het aantal blokjes in een trap van hoogte n is **n** plus het aantal blokjes in een trap van hoogte **n - 1**.
 
 **d.** (T2) Bij hoogte 1: dat is één blokje.
 
@@ -177,7 +177,7 @@ print(som_alles([]))
 
 De functie wordt voor `doos` vier keer aangeroepen: één keer per lijst. Veelgemaakte fouten: de `return` in de lus zetten (dan komt alleen het eerste ding terug: 5), en `som_alles(ding)` aanroepen zonder de uitkomst bij `totaal` op te tellen.
 
-**d.** (I) Het basisgeval is een doos zonder dozen erin (ook de lege doos): dan komt de lus nooit op de regel met `som_alles(ding)` en roept de functie zichzelf niet aan. Er staat geen aparte `if` voor; het basisgeval zit in de `else`.
+**d.** (I) Het basisgeval is een doos zonder dozen erin (ook de lege doos): dan komt de lus nooit op de regel met `som_alles(ding)` en roept de functie zichzelf niet aan. Er staat geen aparte `if` voor.
 
 **e.** (I) Met lussen in lussen heb je voor elke laag een eigen lus nodig. Twee lagen: een lus in een lus. Drie lagen: drie lussen. Je moet vooraf weten hoeveel lagen er zijn, en dat weet je hier niet. De recursieve functie zegt bij elke binnenste doos: dit is hetzelfde probleem, kleiner. Elke laag krijgt zo zijn eigen kader met zijn eigen lus.
 

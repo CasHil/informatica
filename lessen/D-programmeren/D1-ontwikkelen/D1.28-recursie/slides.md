@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.28 Recursie"
+title: "D1.28 Recursie: een functie die zichzelf aanroept"
 info: Informatica vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
 # Recursie
 
-Een functie die zichzelf aanroept
+Kun je hoogte 100 weten door één buur te vragen?
 
 <!--
 VOORAF. Les D1.28, alleen vwo. Vorige les: objecten laten samenwerken (D1.27). Volgende les: code lezen (D2.1), weer met havo samen.
@@ -35,7 +35,7 @@ print(plus_kwadraat(1, 3))
 <Keuze :opties="['1', '2', '3', '0']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.12 (de vwo-instructie en opdracht 5 daar): een functie roept een functie aan, de kaders vormen een stapel.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.12 (de vwo-instructie en opdracht 6 daar): een functie roept een functie aan, de kaders vormen een stapel.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Daarna pas klikken.
 Goed is B: het kader van plus_kwadraat (met a en b, bladwijzer bij regel 7) en daarbovenop het kader van kwadraat (met x, bladwijzer bij regel 5).
 Wie A kiest, denkt dat het onderste kader verdwijnt zodra de functie een andere aanroept. Wie C kiest, telt het hoofdprogramma mee als kader. Wie D kiest, denkt dat een kader pas bij return ontstaat.
@@ -67,6 +67,7 @@ Tel de trap van hoogte 4. Los daarna hoogte 10 en 11 op zonder te tekenen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Werkblad, opdracht 1a tot en met 1d, in tweetallen, drie minuten.
+Wie klaar is: "Hoeveel blokjes heeft hoogte 100? Kan het zonder alle tussenstappen?" (5050: 100 × 101 : 2)
 a: de trap van hoogte 4 heeft 10 blokjes. b: hoogte 10 heeft 55 blokjes, hoogte 11 heeft 66. c: hoe vond je b zo snel? d: bij welke hoogte weet je het antwoord zonder iets uit te rekenen?
 Ik zeg niets over functies. Ik luister of leerlingen zeggen: "de vorige plus de nieuwe kolom".
 Bespreken: "Hoe wist je hoogte 10 zo snel?" Ik gebruikte het antwoord van hoogte 9. "En als je hoogte 9 niet had gekregen?" Dan vraag ik hoogte 8. "Waar houdt dat op?" Bij hoogte 1.
@@ -112,6 +113,8 @@ layout: statement
 
 # Los het op met een <Marker>kleinere versie</Marker> van hetzelfde probleem
 
+Dat heet recursie.
+
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking van de klas in één zin. Je lost hoogte 10 op door hoogte 9 te vragen, en die vraagt hoogte 8. Ergens moet iemand het antwoord gewoon weten.
 Nu krijgt het een naam: recursie. Een functie die voor zijn antwoord zichzelf aanroept, met een kleinere invoer.
@@ -125,16 +128,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Naspelen: een recursieve functie, met kaders
-- Aanwijzen: basisgeval en recursieve stap
-- Kiezen: lus of recursie, en waarom
+- Een recursieve functie naspelen met kaders
+- Basisgeval en recursieve stap aanwijzen
+- Kiezen tussen lus en recursie, met reden
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na het spel: de klas heeft het idee dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
-Waarom dit ertoe doet: veel dingen bevatten een kleinere versie van zichzelf. Een map met mappen erin, een reactie op een reactie, een doos in een doos. Met een lus alleen kom je daar niet doorheen. En wie recursie kan naspelen, snapt de stapel kaders echt.
+Waarom dit ertoe doet: veel dingen bevatten een kleinere versie van zichzelf. Een map met mappen erin, een reactie op een reactie, een doos in een doos. Met een vast aantal lussen in elkaar kom je daar niet doorheen. En wie recursie kan naspelen, snapt de stapel kaders echt.
 -->
 
 ---
@@ -176,10 +179,10 @@ const stappen = [
 
 <!--
 UITLEG stap 1 en VOORDOEN, hardop denken (0:12 tot 0:19). Eén nieuw idee: een functie mag zichzelf aanroepen. Elke aanroep krijgt een eigen kader met een eigen n, en wacht bij zijn bladwijzer.
-Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Vaste vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?" Waar de klas op let: welk kader ligt bovenop en wat is n daar? Bij elk kader zeg ik welke leerling uit het spel het is. Na klik 11 verklaart een leerling waarom de antwoorden van boven naar beneden terugkomen.
+Ik speel de computer, één klik per denkstap, en lees elke zin onder de code hardop voor. Vaste vragen: "In welk kader ben ik?" en "Weet dit kader het antwoord al?" Waar de klas op let: welk kader ligt bovenop en wat is n daar? Bij elk kader zeg ik welke leerling uit het spel het is. Na klik 11 verklaart een leerling waarom de antwoorden van boven naar beneden terugkomen.
 Klik 4 is de klik waar het om gaat: de functie is nog niet klaar en begint opnieuw, in een nieuw kader. De n van 3 is niet weg: hij ligt eronder.
-Na klik 6: drie kaders, drie vakjes n. Dat zijn de drie leerlingen die wachtten.
-Voor klik 9 en 10: "Naar welk kader ga ik terug? Wat is n daar?" De klas rekent mee.
+Na klik 6 zeg ik: drie kaders, drie vakjes n. Dat zijn de drie leerlingen die wachtten.
+Voor klik 9 en 10: "Naar welk kader ga ik terug? Wat is n daar?" De klas rekent mee. Na klik 11 zeg ik: "De vragen gingen omhoog op de stapel, de antwoorden kwamen van boven naar beneden terug."
 Het gele vakje naast de regel is wat het kader teruggeeft.
 -->
 
@@ -197,7 +200,7 @@ Goed is C: de kaders met n is 4, 3, 2 en 1. Pas bij n is 1 komt er een antwoord 
 Wie A kiest, denkt dat een functie die zichzelf aanroept zijn eigen kader opnieuw gebruikt. Wie B kiest, heeft het aantal van de vorige slide onthouden. Wie D kiest, geeft de uitkomst in plaats van het aantal kaders.
 Vervolgvraag, mondeling: "En wat geeft blokjes(4)?" 10.
 Minder dan 80% goed: terug naar de vorige slide, klik 4 tot en met 6, en de stapel voor blokjes(4) samen op het bord tekenen.
-CONTROLE 1b, wisbordje: "plus_kwadraat roept kwadraat aan. Is plus_kwadraat een recursieve functie, ja of nee?" (nee: hij roept een andere functie aan, niet zichzelf).
+CONTROLE 1b, wisbordje: "plus_kwadraat roept kwadraat aan. Is plus_kwadraat een recursieve functie, ja of nee?" (nee: hij roept een andere functie aan, niet zichzelf). Wie ja zegt, noemt elke functie die een functie aanroept recursief.
 -->
 
 ---
@@ -216,7 +219,7 @@ def blokjes(n):
 
 **Basisgeval**
 
-Het antwoord dat je zo weet.
+Hier roept de functie zichzelf niet meer aan.
 
 </div>
 <div v-click="2">
@@ -283,9 +286,9 @@ def tel(n):
 CONTROLE 2 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed is A: er is een basisgeval, maar de stap loopt ervan weg. tel(3) vraagt tel(4), die vraagt tel(5). De 0 komt nooit.
 Wie B kiest, leest wat de functie had moeten doen en ziet de plus niet. Wie C kiest, denkt dat een basisgeval altijd bereikt wordt. Wie D kiest, speelt één stap na en stopt.
-Vervolgvraag: "Welk teken moet anders?" De plus in n + 1 wordt een min. Dan geeft tel(3) 3.
+Vervolgvraag: "Welk teken moet anders?" De plus in n + 1 wordt een min. Dan geeft tel(3) 3. "En hoeveel kaders liggen er dan?" Vier: ook n is 0 krijgt een kader.
 Minder dan 80% goed: tel(3) op het bord naspelen, drie kaders ver, met de vraag "Kom ik dichter bij 0?"
-CONTROLE 2b, wisbordje: "Is de regel return n + blokjes(n - 1) het basisgeval, ja of nee?" (nee: dat is de recursieve stap; het basisgeval is de regel waar de functie het antwoord meteen geeft).
+CONTROLE 2b, wisbordje: "Is de regel return n + blokjes(n - 1) het basisgeval, ja of nee?" (nee: dat is de recursieve stap; het basisgeval is de invoer waarbij de functie zichzelf niet meer aanroept). Wie ja zegt, haalt basisgeval en stap door elkaar.
 -->
 
 ---
@@ -380,13 +383,13 @@ Minder dan 80% goed: de tabel van 2d samen afmaken op het bord, zelfstandig werk
 # Nu jij: werk verder op het werkblad
 
 - Basisroute: 3a tot en met 3c, dan 4a, 4b, 4d
-- Verdieping: 4b tot en met 4d, dan 6a tot en met 6c
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Verdieping: 3d, 4b en 4d, dan 6a tot en met 6c
+- Twee minuten alleen, dan je buur, dan ik
+- Klaar? Opdracht 7
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7.
+Thuis basis: 3d, 3e, 4c en 5a tot en met 5d. Thuis verdieping: 6c af, 5a, 5e tot en met 5g, 6d tot en met 6f.
 
 </div>
 
@@ -396,15 +399,16 @@ Klaar? Opdracht 7.
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 2 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 2 of 4 twijfelde, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 3, 4, 6a en 6b zijn op papier, 6c is op de computer. De verdiepingsroute slaat 4a over (dat is de vorige slide met het basisgeval weg) en maakt 6c thuis af. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 3, 4, 6a en 6b zijn op papier, 6c is op de computer. De verdiepingsroute doet van opdracht 3 alleen 3d, slaat 4a en 4c over en maakt 6c thuis af.
+Bij 3d: "Het kader is terug bij zijn bladwijzer. Staat er nog een regel onder?" Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: bij 3b de uitvoer 3 2 1 (de leerling vergeet dat print pas na de terugkeer komt), en bij 4 het basisgeval wel vinden maar niet nagaan of de stap er komt.
 Mijn vraag: "Teken de stapel. Welk kader is als eerste klaar?" Bij opdracht 3: "Welk kader print als eerste?"
-Huiswerk: basisroute 3d, 3e, 4c en 5a tot en met 5d (ongeveer 25 minuten), verdiepingsroute 6c afmaken, 5a, 5e tot en met 5g, 6d tot en met 6f en opdracht 7 (ongeveer 45 minuten).
+Huiswerk: basisroute 3d, 3e, 4c en 5a tot en met 5d (ongeveer 25 minuten), verdiepingsroute 6c afmaken, 5a, 5e tot en met 5g, 6d tot en met 6f (ongeveer 25 minuten). Opdracht 7 is extra.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
 <div class="cols-2">
 <div>
@@ -431,7 +435,7 @@ def keer(a, b):
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. keer(a, b) rekent a keer b uit door a steeds op te tellen.
 Antwoorden: 1: b - 1; regel 2 en 3. 2: 12 (4 + 4 + 4 + 0). 3: een lus, of gewoon a * b: het is een rij optellingen, er zit niets genests in.
 Ik sorteer de briefjes na de les op vraag 1. Wie b + 1 of b schrijft, ziet nog niet dat de stap naar het basisgeval toe moet.
-Na de les noteer ik per antwoord het percentage: vraag 1 b - 1, b + 1 of b, of anders; vraag 2 de 12 of anders; vraag 3 lus of recursie. Is bij vraag 1 minder dan 80% goed, dan geef ik de briefjes terug met de vraag keer(4, 2) na te spelen. D2.1 gebruik ik daar niet voor.
+Na de les noteer ik per antwoord het percentage: vraag 1 b - 1, b + 1 of b, of anders; vraag 2 de 12 of anders; vraag 3 lus of recursie. Is bij vraag 1 minder dan 80% goed, dan geef ik de briefjes terug met de vraag keer(4, 2) na te spelen. Ik doe dat aan het begin van D2.1, terwijl de klas zelfstandig werkt; we bespreken ze niet klassikaal.
 -->
 
 ---

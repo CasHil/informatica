@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je laat meerdere objecten samen een klus doen, zoals een team met spelers.
+
 ## Opdracht 1: hoeveel spelers leven nog?
 
 Vier klasgenoten spelen elk een object: drie spelers en team Rood. Elke speler heeft een kaart met naam en levens. Het team mag die kaarten niet lezen.
@@ -23,6 +25,8 @@ Vier klasgenoten spelen elk een object: drie spelers en team Rood. Elke speler h
 ............................................................
 
 ## De klassen Speler en Team
+
+> **Weet je nog (D1.26)?** Een klasse is de mal, een object is één ding uit die mal. Een attribuut is een eigenschap (`noor.levens`), een methode een functie in de klasse (`noor.raak()`). `self` is het object voor de punt. `__init__` vult een nieuw object.
 
 Bij de volgende opdrachten gebruik je de klasse `Speler` uit D1.26 en de klasse `Team`:
 
@@ -179,7 +183,7 @@ Op de computer. Typ de klassen van opdracht 3 over, of open het bestand dat je d
 
 **a.** Schrijf de methode `totale_duur` van `Afspeellijst`. Hij geeft het aantal seconden van alle nummers samen terug. Test met `print(feest.totale_duur())`; er moet `664` komen.
 
-**b.** Schrijf de methode `langste`. Hij geeft het nummer terug dat het langst duurt: het hele object, niet alleen de titel. Houd het langste nummer tot nu toe bij, zoals je in D1.14 het grootste getal bijhield. Test met:
+**b.** Schrijf de methode `langste`. Hij geeft het nummer terug dat het langst duurt: het hele object, niet alleen de titel. Houd het langste nummer tot nu toe bij, zoals je in D1.14 het grootste getal bijhield. Weet je het niet meer? Begin met het eerste nummer als langste. Is een volgend nummer langer, dan wordt dat het langste. Test met:
 
 ```python
 print(feest.langste().titel)
@@ -324,7 +328,7 @@ print(noor.levens, yara.levens)
 
 ............................................................
 
-## Opdracht 7: ontwerp een winkelwagen (verdiepingsroute)
+## Opdracht 7: ontwerp een winkelwagen (extra)
 
 Op de computer. Je ontwerpt zelf twee klassen die samenwerken.
 
@@ -350,3 +354,23 @@ Een webwinkel heeft producten (een naam en een prijs in hele euro's) en een wink
 **e.** Is dat wat een webwinkel wil? Wat zou je anders kunnen doen?
 
 ............................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wie weet of een speler nog leeft: het team of de speler zelf?
+- **Opdracht 1, hint 2.** Begin je stappen met: tel vanaf 0 en vraag de eerste speler of hij nog leeft.
+- **Opdracht 2, hint 1.** Kijk in `aantal_levend`. Welke regels blijven hetzelfde, en welke regel telt?
+- **Opdracht 2, hint 2.** Bij b: in de lus staat nog maar één regel. Vóór de punt staat de speler.
+- **Opdracht 2, hint 3.** Bij c: `blauw.spelers[2]` is de derde kaart in de lijst. Welk naamkaartje heeft die ook?
+- **Opdracht 3, hint 1.** Elke keer `Nummer(...)` of `Afspeellijst(...)` is een nieuwe kaart.
+- **Opdracht 3, hint 2.** Lees van links naar rechts. Schrijf bij elke punt op welke kaart je bent.
+- **Opdracht 4, hint 1.** Bij a: kijk hoe `aantal_levend` een lijst langsloopt. Wat tel je nu op?
+- **Opdracht 4, hint 2.** Bij b: begin met `langste = self.nummers[0]` en vergelijk de `seconden`.
+- **Opdracht 5, hint 1.** Teken eerst de kaarten. Hoe vaak staat er `Nummer(...)` in je programma?
+- **Opdracht 5, hint 2.** Bij c: wijs vanuit beide lijsten naar de kaart van "Open raam".
+- **Opdracht 6, hint 1.** Volg regel 25. Welke strijder staat voor de punt, en wie staat tussen de haakjes?
+- **Opdracht 6, hint 2.** Bij f: hoeveel kaarten `Wapen` met de naam zwaard zijn er?
+- **Opdracht 7, hint 1.** Welke dingen uit het verhaal worden een klasse? Denk aan `Nummer` en `Afspeellijst`.
+- **Opdracht 7, hint 2.** De wagen begint met `self.producten = []`.
