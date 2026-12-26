@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C1 Doelstellingen.
 layout: cover
 ---
 
-# Wat doe je met gegevens?
+# Gegevens en informatie
 
-Gegevens, informatie en doelen
+Wat doe je eigenlijk met gegevens?
 
 <!--
 Les C1.1. Vorige les: D2.6 Elkaars code beoordelen. Volgende les: C2.1 Gegevens herkennen in een situatie
@@ -60,7 +60,7 @@ Zeg: "Wat je met gegevens wilt, bepaalt de rest. Daarom beginnen we hier."
 clicks: 4
 ---
 
-# Dezelfde acht rijen, vier mensen
+# Wat doet ieder met deze rijen?
 
 <KantineDoelen />
 
@@ -94,9 +94,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen wat informatie is, met voorbeeld
-- Noemen welk doel bij een zin hoort
-- Herkennen: twee doelen met elk een gegeven
+- Uitleggen wat informatie is
+- Bij een zin het doel noemen
+- Twee doelen in één situatie vinden
 
 </Stagger>
 
@@ -165,9 +165,9 @@ clicks: 4
 <Stagger :at="1">
 
 - Bewaren: het blijft bestaan
-- Terugvinden: de juiste rijen pakken
+- Terugvinden: de juiste rij opzoeken
 - Samenvatten: tellen en vergelijken
-- Besturen: het gegeven zet iets in gang
+- Besturen: er gebeurt vanzelf iets
 
 </Stagger>
 
@@ -240,7 +240,7 @@ Zeg: "De gegevens zijn dezelfde: nummers, titels, tijden. Het doel verandert per
 clicks: 1
 ---
 
-# Drie zinnen over een fietsenstalling
+# Fietsenstalling: welk doel hoort bij elke zin?
 
 1. De app slaat elke rit op.
 2. De app toont je kilometers per maand.
@@ -265,7 +265,7 @@ Minder dan 80% goed: zin voor zin hardop met de drie vragen, voor ik de klas laa
 # Samen: opdracht 2 op het werkblad
 
 - a en b doe ik met jullie samen
-- c en d doe je alleen, daarna wisbordje
+- c en d doe je alleen, op je wisbordje
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:32). Werkblad opdracht 2: vier zinnen, bij elke zin het doel.
@@ -279,10 +279,12 @@ Goed: c samenvatten, d besturen. Verder als ongeveer 80% het goed heeft. Anders 
 
 # Nu jij: werk alleen verder
 
-- Havo: 3 en 4. Vwo: 3 en 5.
+- Havo: opdracht 3 en 4. Vwo: 3 en 5
 - Alleen, de eerste twee minuten zonder hulp
 - Hulp: eerst je buur, dan ik
-- Klaar? Opdracht 6. De rest is huiswerk
+- Klaar? Maak opdracht 6
+
+Thuis: wat niet af is. Vwo ook 4 en 5e.
 
 <Timer :minuten="12" />
 
@@ -298,8 +300,8 @@ Opdracht 3 kost ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5 on
 # Laat zien wat je meeneemt
 
 1. Wat is het verschil tussen gegevens en informatie?
-2. Welk doel: "De kantine telt de verkochte broodjes"?
-3. Noem bij een fietsenverhuur twee doelen met een gegeven.
+2. Welk doel hoort bij "De kantine telt de verkochte broodjes"?
+3. Noem bij een fietsenverhuur twee doelen, met elk een gegeven.
 
 <!--
 EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.

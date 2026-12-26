@@ -83,6 +83,8 @@ Het punt: dezelfde metingen beantwoorden verschillende vragen.
 
 (T2) Eigen antwoord. Controleer dat bij elk doel iets staat wat de app echt doet, met een passend gegeven. Veelgemaakte fout: één handeling bij twee doelen zetten ("de app bewaart en vindt terug"). Vraag dan: "Wat doet de app op dat ene moment?"
 
+**b.** (I) Bijvoorbeeld een bericht versturen of een foto bijsnijden. Versturen verplaatst gegevens en bijsnijden verandert ze; geen van de vier doelen zegt dat. "Alles past" is ook goed als de leerling uitlegt waar het voor dient, zoals bijsnijden om de foto zo te bewaren.
+
 ## Exit-ticket
 
 1. (R) Doel 1. Gegevens zijn losse feiten zonder vraag. Informatie beantwoordt een vraag van iemand. Veelgemaakte fouten: "gegevens zijn getallen en informatie is tekst" of "informatie is meer gegevens".
