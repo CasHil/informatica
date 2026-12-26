@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "haakjes-in-een-formule",
     "titel": "Haakjes in een formule",
-    "intro": "Neem de regel: \"De deur gaat open als de pas geldig is en het lesuur is of het alarm afgaat.\" Die zin kun je op twee manieren lezen, met p: de pas is geldig, q: het is lesuur en r: het alarm gaat af. De tabel vult voor elke combinatie van waar (W) en onwaar (O) eerst lezing A en dan lezing B in.",
+    "intro": "Gaat de deur nu open of niet? De regel: \"De deur gaat open als de pas geldig is en het lesuur is of het alarm afgaat.\" Klik op **Start** en vergelijk de twee manieren om hem te lezen.",
     "opdrachten": [
       {
         "vraag": "Lees lezing A: (p én q) of r. Wanneer is die waar? Klik tot de kolom A er staat en kijk naar de rijen.",
@@ -42,7 +42,7 @@
     "dia": 12,
     "slug": "als-dan-implicatie",
     "titel": "Als-dan (implicatie)",
-    "intro": "In de logica is \"als p, dan q\" een belofte, met het teken `→`. Hier is p: het regent, en q: ik heb een paraplu. De tabel vult eerst de kolom p → q in, dan ¬p ∨ q (niet p, of q), en maakt tot slot de rij geel waarin de belofte gebroken is.",
+    "intro": "Wanneer breek je een belofte? De belofte is: als het regent, neem ik een paraplu mee. Klik op **Start** en kijk welke rij geel wordt.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: in hoeveel van de vier rijen breek je je belofte? Klik daarna.",
@@ -76,7 +76,7 @@
     "dia": 15,
     "slug": "een-eis-als-formule",
     "titel": "Een eis als formule",
-    "intro": "Een geblokkeerde pas mag nooit geld opnemen: dat is een eis aan de functie `mag_opnemen`. Met g bedoelen we: de pas is geblokkeerd, en met m: de functie geeft True, dus de eis is g → ¬m. De tabel vult eerst ¬m in, dan de eis, en maakt dan de rij geel die de eis schendt.",
+    "intro": "Wanneer gaat de bankfunctie de fout in? De eis: een geblokkeerde pas mag nooit geld opnemen (g → ¬m). Klik op **Start** en zoek de gele rij.",
     "opdrachten": [
       {
         "vraag": "Klik tot de kolom g → ¬m verschijnt. In hoeveel rijen is de eis onwaar?",
@@ -102,7 +102,7 @@
       "Vier rijen: de pas is geblokkeerd of niet (g), de functie geeft True of niet (m). W is waar, O is onwaar. De kolommen zijn nog leeg.",
       "De kolom ¬m (niet m) is waar als de functie False geeft. Dat is zo in de rijen waar m onwaar is.",
       "De kolom g → ¬m is de eis. Hij is waar in 3 rijen en onwaar in 1.",
-      "De gele rij schendt de eis: g waar en m waar, dus een geblokkeerde pas waarbij de functie toch True geeft. Zo'n invoer is een fout in het programma."
+      "De gele rij breekt de eis: g waar en m waar, dus een geblokkeerde pas waarbij de functie toch True geeft. Zo'n invoer is een fout in het programma."
     ]
   }
 ]

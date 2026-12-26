@@ -221,7 +221,7 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | G2.4 | [Practicum: een moeilijk probleem aanpakken](lessen/G-algoritmiek/G2-berekenbaarheid/G2.4-practicum-moeilijk-probleem/lesplan.md) | hv |
 | G2.5 | [Eindopdracht: is dit probleem haalbaar?](lessen/G-algoritmiek/G2-berekenbaarheid/G2.5-eindopdracht-haalbaar/lesplan.md) | hv |
 | G1.6 | [P en NP: makkelijk te controleren, moeilijk te vinden](lessen/G-algoritmiek/G1-complexiteit/G1.6-p-en-np/lesplan.md) | v |
-| G3.1 | [Logica: eigenschappen van een programma in formules](lessen/G-algoritmiek/G3-logica/G3.1-logica-eigenschappen-in-formules/lesplan.md) | hv |
+| G3.1 | [Logica: precies opschrijven wat een programma doet](lessen/G-algoritmiek/G3-logica/G3.1-logica-eigenschappen-in-formules/lesplan.md) | hv |
 
 #### H: Databases
 
