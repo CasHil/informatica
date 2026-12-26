@@ -72,7 +72,7 @@ Daarna, mondeling:
 **Slides 3 tot 6, 9 minuten.**
 
 1. Slide 3, 4 minuten: "Maak een automaat voor ab en aabb. a, b, aab, abb en ba moeten niet." Tweetallen, kladpapier. Vraag bij het rondlopen per toestand: "Wat onthoudt deze toestand?" Een extra toestand fout is ook goed.
-2. Slide 4, 2 minuten: "Ik heb een woord dat jouw automaat niet kan: aaabbb." Laat voorspellen en klik het door de machine: bij de derde a ontbreekt de pijl.
+2. Slide 4, 2 minuten: zeg de regel: eerst a's, dan evenveel b's, dus ook aaabbb. Laat voorspellen en klik het door de machine: bij de derde a ontbreekt de pijl.
 3. Slide 5, 2 minuten: "Dan maak je hem groter." Met aaaabbbb zit ook die vast.
 4. Slide 6, 1 minuut: een leerling zegt de ontdekking in eigen woorden: er past altijd een woord met één a meer.
 
@@ -84,14 +84,7 @@ Daarna, mondeling:
 
 **Slide 10, 6 minuten.** Stel dat een automaat met drie toestanden alle woorden a<sup>n</sup>b<sup>n</sup> herkent. Laat de klas per klik voorspellen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik geef hem alleen a's: niets, a, aa, aaa. Vier voorvoegsels. Waar eindigt elk?" |
-| 1 | "Het lege woord: hij staat nog in q0." |
-| 2 | "Eén a: bijvoorbeeld q1." |
-| 3 | "Twee a's: q2. Tot nu toe allemaal verschillend." |
-| 4 | "Drie a's. Vier voorvoegsels, drie toestanden: één toestand is dubbel. Hier a en aaa, allebei q1." |
-| 5 | "Ik zet er een b achter. ab hoort erbij, aaab niet. Maar dezelfde toestand met dezelfde b geeft hetzelfde antwoord. Tegenspraak." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna de algemene vorm: met k toestanden neem je k + 1 voorvoegsels, dus twee delen er een, voor elke k. Bij een andere automaat is het misschien een ander paar, maar er is altijd een paar.
 
@@ -135,8 +128,10 @@ Op de slide staat:
 
 - Basis: opdracht 2 en 3. Verdieping: opdracht 2 en 4.
 - Vast? Eerst je buur, dan ik.
-- Thuis: opdracht 5.
+- Thuis basis: 5. Verdieping: 4d en 5.
 - Klaar? Maak opdracht 6.
+
+Thuis: basis opdracht 5, verdieping opdracht 4d en 5. Zonder computer: opdracht 5a tot en met 5d op papier. Wie klaar is, maakt opdracht 6.
 
 Laat de leerling zelf een route kiezen; stuur wie bij moment 3 of 4 twijfelde naar de basis. De eerste twee minuten werkt iedereen alleen.
 
@@ -183,7 +178,9 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, kladpapier voor slide 3, briefjes voor het exit-ticket.
+- De [dia's](slides.md).
+- Per leerling: het [werkblad](werkblad.md). Deel het pas uit bij slide 15: bovenaan staat het bewijs van slide 10.
+- Per leerling: een wisbordje met stift en een briefje voor het exit-ticket.
+- Per tweetal kladpapier voor slide 3.
 - Bedien slide 4, 5 en 10 in het venster dat de klas ziet, niet in de presentatorweergave.
 - Thuis: Python 3.11 of nieuwer voor opdracht 5 en 6, bijvoorbeeld met Thonny.

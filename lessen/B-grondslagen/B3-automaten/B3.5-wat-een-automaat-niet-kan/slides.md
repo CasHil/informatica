@@ -7,13 +7,13 @@ info: Informatica vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
 ---
 
-# Wat kan een automaat niet?
+# Wat een eindige automaat niet kan
 
-Tellen zonder grens
+Bouw jij een automaat die ik niet kan breken?
 
 <!--
 Les B3.5, alleen vwo. Vorige les: van automaat naar programma (B3.4). Volgende les: B4.1 (grammatica's); in B4.5 komen we op deze les terug.
-Klaarleggen: wisbordjes en stiften, kladpapier voor de ontdekking, werkblad B3.5 (één per leerling), exit-tickets.
+Klaarleggen: wisbordjes en stiften, kladpapier voor de ontdekking, werkblad B3.5 (één per leerling, pas uitdelen bij slide 15), exit-tickets.
 -->
 
 ---
@@ -73,12 +73,12 @@ Wie klaar is, schrijft op bij elke toestand wat die toestand onthoudt.
 clicks: 3
 ---
 
-# Herkent jouw automaat aaabbb?
+# Ook aaabbb hoort erbij. Lukt dat?
 
 <Telmachine :k="2" :n="3" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:09). Dit is de automaat die de meeste tweetallen tekenden: vijf toestanden, tot twee a's. Ik laat het woord aaabbb erdoorheen lopen. Afspraak uit B3.4: geen pijl betekent vastzitten, en dat is afgewezen.
+ONTDEKKEN (0:07 tot 0:09). Ik zeg eerst de hele regel: "Accepteer eerst a's en dan precies evenveel b's. Dus ook aaabbb." Dit is de automaat die de meeste tweetallen tekenden: vijf toestanden, tot twee a's. Ik laat het woord aaabbb erdoorheen lopen. Afspraak uit B3.4: geen pijl betekent vastzitten, en dat is afgewezen.
 De dubbele cirkel om q0 betekent dat deze automaat ook het lege woord accepteert (nul a's, nul b's); wie dat niet tekende, heeft het ook goed.
 De klas voorspelt of de automaat het woord aankan; ik zeg dat ze letten op de plek waar een pijl ontbreekt, en een leerling verklaart waarom hij vastzit.
 Klik 1 en 2: twee a's gaan goed. Klik 3: de derde a heeft geen pijl. Hij zit vast, het woord is afgewezen, maar aaabbb hoort erbij.
@@ -121,8 +121,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- In twee zinnen uitleggen wat hij onthoudt
-- De staart kiezen die het verschil laat zien
+- Uitleggen wat een automaat onthoudt
+- Bewijzen dat een automaat iets niet kan
 - Beslissen of het kan, met een reden
 
 </Stagger>
@@ -131,7 +131,7 @@ clicks: 3
 DOELEN (0:12 tot 0:13). De doelen komen na het spel: ze hebben zelf gezien dat elke grens wordt overtroffen.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria voor controle 1 tot en met 4 en het exit-ticket.
 Waarom dit ertoe doet: wie weet wat een eindig geheugen niet kan, weet ook wanneer je meer nodig hebt. Haakjes in een som, tags in een webpagina of blokken in Python: daar helpt een eindige automaat niet. Daarom bestaan er sterkere gereedschappen: de grammatica's van B4.
-"Dit" in het tweede doel is de taal van net: ab, aabb, aaabbb, enzovoort, voor elke lengte. Op het werkblad heet die taal a^n b^n.
+Het tweede doel gaat over de taal van net: ab, aabb, aaabbb, enzovoort, voor elke lengte. Op het werkblad heet die taal a^n b^n.
 -->
 
 ---
@@ -166,7 +166,7 @@ Daarna CONTROLE 1 op de volgende slide.
 clicks: 1
 ---
 
-# Dezelfde toestand na abb en bab. En na een a?
+# abb en bab: dezelfde toestand. En abba, baba?
 
 <Keuze :opties="['Allebei hetzelfde: beide geaccepteerd of beide afgewezen', 'abba hoort erbij, baba niet', 'Dat hangt van de lengte af', 'Dat weet je niet zonder de tekening']" :goed="0" />
 
@@ -186,7 +186,7 @@ clicks: 5
 
 <Duivenhok :k="3" :toewijzing="[0, 1, 2, 1]" />
 
-<p class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">Een voorvoegsel is het begin van een woord. Een staart komt erachter.</p>
+<p class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">Voorvoegsel: begin van een woord. Staart: wat erachter komt.</p>
 
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:23). Stel dat er een automaat met drie toestanden is die aabb, aaabbb en alle woorden a^n b^n kan. Ik laat zien dat dat niet kan. Eén klik per denkstap.
@@ -195,7 +195,7 @@ Klik 0: "Ik geef hem alleen de a's: eerst niets, dan a, aa, aaa. Vier voorvoegse
 Klik 1: "Het lege woord eindigt in het begin: q0." Klik 2: "Eén a: q1." Klik 3: "Twee a's: q2. Tot nu toe verschillend."
 Klik 4: "Drie a's. Hij heeft maar drie toestanden en we hebben vier voorvoegsels. Een van de toestanden is dubbel. Hier is dat q1: a en aaa eindigen allebei in q1." (Het kan elk paar zijn; dit is een voorbeeld.)
 Klik 5: "Nu zet ik b's erachter. ab hoort erbij: één a, één b. aaab hoort er niet bij: drie a's, één b. Maar a en aaa staan in dezelfde toestand. De automaat leest dezelfde b vanuit dezelfde toestand: hij kan niet ja zeggen voor ab en nee voor aaab. Dat kan niet kloppen."
-Ik zeg er nadrukkelijk bij dat de toestanden bij een andere automaat anders kunnen liggen. Het argument blijft hetzelfde. "Met k toestanden heb je k + 1 voorvoegsels; één te veel." De naam: het duivenhokargument (in de wiskunde ook het duivenhokprincipe). Doel 2 wordt in controle 2 en 4 gecontroleerd.
+Ik zeg er nadrukkelijk bij dat de toestanden bij een andere automaat anders kunnen liggen. Het argument blijft hetzelfde. "Met k toestanden heb je k + 1 voorvoegsels; één te veel." De naam: het duivenhokargument (in de wiskunde ook ladenprincipe). Doel 2 wordt in controle 2 en 4 gecontroleerd.
 -->
 
 ---
@@ -219,7 +219,7 @@ CONTROLE 2c (wisbordje): "Vijf voorvoegsels, zes toestanden. Moeten er twee in d
 clicks: 2
 ---
 
-# Begrensd onthouden kan, onbegrensd tellen niet
+# Wat kan een automaat wel, en wat niet?
 
 <div class="cols-2">
 <div>
@@ -242,7 +242,7 @@ clicks: 2
 </div>
 </div>
 
-<p v-click="2" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">Het verschil: heeft het getal een grens?</p>
+<p v-click="2">Het verschil: heeft het getal een grens?</p>
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: de grens tussen wat wel en niet kan. Eerst linkerkolom, vraag per regel: "hoeveel toestanden?" Even of oneven: twee. Tot 100 tellen: ongeveer honderd, veel maar eindig. De laatste twee symbolen: hoogstens zeven (nog niets gelezen, a, b, aa, ab, ba, bb).
@@ -316,13 +316,13 @@ Dit is geen nieuwe stof maar een koppeling met B3.4 en D1: een programma met een
 
 Stel: een automaat met drie toestanden herkent alle goede haakjeswoorden.
 
-Neem de voorvoegsels met alleen `(`.
+Neem de voorvoegsels met alleen `(`. Schrijf er vier op.
 
 </div>
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:31 tot 0:35), werkblad opdracht 1. Hetzelfde argument, nu voor een andere taal.
+BEGELEIDE INOEFENING (0:31 tot 0:35). Deel nu het werkblad uit, opdracht 1. Hetzelfde argument, nu voor een andere taal.
 Ik doe: de voorvoegsels opschrijven: het lege woord, (, ((, (((. Vier stuks, drie toestanden, dus twee eindigen samen. Welke twee, dat weten we niet.
 Wij doen (CONTROLE 4 op de volgende slide): stel dat het (( en ((( zijn. Welke staart maakt het verschil? Eerst op kladpapier.
 Jij doet: werkblad opdracht 1d en 1e, een ander paar met hetzelfde argument.
@@ -351,13 +351,9 @@ Minder dan 80% goed: opdracht 1b klassikaal, per staart de twee woorden schrijve
 - Basis: opdracht 2 en 3
 - Verdieping: opdracht 2 en 4
 - Vast? Eerst je buur, dan ik
-- Thuis: opdracht 5
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+- Thuis basis: 5. Verdieping: 4d en 5
 
 Klaar? Maak opdracht 6.
-
-</div>
 
 <Timer :minuten="11" />
 
@@ -386,7 +382,7 @@ Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraa
 layout: end
 ---
 
-# Wie kan dit dan wel?
+# Welke regels kunnen dit wel?
 
 Volgende les: regels die woorden maken
 
