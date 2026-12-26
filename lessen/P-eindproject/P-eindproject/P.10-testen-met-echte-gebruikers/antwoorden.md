@@ -127,8 +127,8 @@ Sorteren op ernst, dan op aantal testers: E (3, drie testers), D (3, één teste
 ## Exit-ticket
 
 1. (R, doel 1) Niets uitleggen of helpen; vragen "wat denk je nu?" en opschrijven wat hij doet. Veelgemaakte antwoorden: uitleggen wat de tester moet typen, en zeggen dat het product het fout doet.
-2. (T1, doel 2) Deed: typte 7 terwijl er twee klussen waren. Verwachtte: een melding dat die klus niet bestaat. Gebeurde: het programma stopte met een foutmelding en de lijst was weg. Regel 9 of 5. Ernst 3. Het gaat om de drie delen: een briefje met "Ria snapt het niet" is niet goed. Veelgemaakte antwoorden: een oordeel over Ria, en een ernst zonder reden.
-3. (T2, doel 3) Y: de ernst gaat voor. X komt daarna, als er tijd is. Veelgemaakt antwoord: X, omdat alle testers het zagen (het aantal testers telt mee als ernst).
+2. (T2, doel 2) Deed: typte "donderdag" bij Dag. Verwachtte: dat het programma de dag begrijpt. Gebeurde: het programma stopte met een foutmelding en de lijst was weg. Regel 2, 5 of 9. Ernst 3. Het gaat om de drie delen: een briefje met "Ria snapt het niet" is niet goed. Veelgemaakte antwoorden: een oordeel over Ria, en een ernst zonder reden.
+3. (T2, doel 3) Het probleem met ernst 3: de ernst gaat voor. Dat met ernst 2 komt daarna, als er tijd is. Veelgemaakt antwoord: ernst 2, omdat twee testers het zagen (het aantal testers telt mee als ernst).
 
 ## Veelgemaakte fouten en wat je dan doet
 

@@ -22,7 +22,7 @@
 - een volgorde die klopt met ernst en dan het aantal testers, en een keuze die past binnen 25 minuten;
 - een eerlijke zin over de testers: wie waren het, en wat mag je er wel en niet uit concluderen.
 
-De notulistbladen en het werkblad (opdracht 3 en 4) krijg je aan het eind van de les. Wat niet af is, zet de groep thuis als bestand `testrapport` in de repository; daar verwacht P.11 het ook.
+De bladen blijven bij de groep. Je krijgt het testrapport bij P.11, als bestand `testrapport` in de repository, met foto's van de notulistbladen.
 
 **Het product is bevroren** sinds P.9. De groep herstelt alleen wat de test laat zien en wat de hoofdtaak blokkeert. Wat een nieuwe functie vraagt, wordt een bekend gebrek.
 
@@ -61,7 +61,7 @@ De doelen komen op slide 6, nadat de klas op slide 3 tot 5 zelf heeft gezien dat
 | 0:38 | Uitleg: kiezen | 15 | Sorteren op ernst, wat past in 25 minuten | Voorspelt de volgorde |
 | 0:40 | Controle 4 | 16 | Wisbordvraag | Schrijft een letter op |
 | 0:41 | Ordenen en kiezen | 17 | Loopt rond | Opdracht 4 |
-| 0:46 | Afsluiting | 18 en 19 | Exit-ticket, haalt de rapporten op | Vult het briefje in |
+| 0:46 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 3 minuten, en de klas zegt elke vraag mee. Bij slide 4 noteert de klas zelf; dat is geen uitleg.
 
@@ -162,7 +162,7 @@ Let bij het rondlopen op drie dingen: zwijgt de gespreksleider, staan er waarnem
 
 | Opdracht | Inhoud | Tijd |
 | --- | --- | --- |
-| 4a | Elke waarneming als probleem, met regel, ernst en aantal testers | 2 minuten |
+| 4a | Ieder één waarneming als probleem, de ergste eerst; de rest thuis | 2 minuten |
 | 4b | Sorteren op ernst, dan op aantal testers | 2 minuten |
 | 4c | Kiezen binnen 25 minuten; de rest wordt bekend gebrek | 1 minuut |
 | 4d en 4e | Taken verdelen, één zin over de testers | thuis |
@@ -178,12 +178,12 @@ Vraag bij het ordenen: "Klopt de ernst met de drie vragen?"
 **Slide 18, 4 minuten.** Drie vragen op een briefje, alleen, met naam:
 
 1. Wat doe je als de tester vastloopt? (doel 1)
-2. Maak van "Ria typt 7 bij Nummer en het programma stopt" een probleem: drie delen, vuistregel en ernst. (doel 2)
-3. Welk probleem los je eerst op, en waarom: X (drie testers, ernst 1) of Y (één tester, ernst 3)? (doel 3)
+2. Maak van "Ria typt donderdag bij Dag en het programma stopt" een probleem: drie delen, vuistregel en ernst. (doel 2)
+3. Eén tester zag ernst 3, twee testers zagen ernst 2. Wat los je eerst op, en waarom? (doel 3)
 
-De groepen leveren ook het testrapport in, met de notulistbladen.
+De bladen blijven bij de groep. Je krijgt het testrapport bij P.11, als bestand in de repository, met foto's van de notulistbladen.
 
-Na de les: vraag 1 goed … % (helpen of uitleggen … %), vraag 2 drie delen goed … % (oordeel … %, geen ernst … %), vraag 3 Y … %. Is vraag 2 bij minder dan 80% goed, begin P.11 dan met één voorbeeld van een waarneming die een probleem wordt.
+Na de les: vraag 1 goed … % (helpen of uitleggen … %), vraag 2 drie delen goed … % (oordeel … %, geen ernst … %), vraag 3 ernst 3 … %. Is vraag 2 bij minder dan 80% goed, begin P.11 dan met één voorbeeld van een waarneming die een probleem wordt.
 
 **Slide 19.** "Volgende les laten jullie zien wat jullie maakten, en wat de test liet veranderen."
 
@@ -211,7 +211,7 @@ Na de les: vraag 1 goed … % (helpen of uitleggen … %), vraag 2 drie delen go
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print per groep drie keer extra de bladzijde met opdracht 3, als notulistblad.
 - De vuistregelkaart (F1.2) en de ernstschaal (F1.3) staan achteraan het werkblad.
-- Per groep een computer met het product klaar op de hoofdtaak, en twee testers.
+- Per groep een computer met het product klaar op de hoofdtaak, en twee testers. Reken per groep op één echte gebruiker, als die kan, en één klasgenoot uit een andere groep die het product niet kent. Meld bezoekers vooraf bij de school.
 - Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
 - Slide 4, 9 en 15 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Slide 4 toont een foutmelding. De laatste regel (`ValueError: invalid literal for int() with base 10: 'was ophangen'`) is in elke versie van Python 3 gelijk; de regels erboven verschillen vanaf 3.11, maar staan niet op de slide.

@@ -103,7 +103,7 @@ Na afloop gevraagd: Wat was het lastigste? ...................... Wat zou je mis
 
 ## Opdracht 4: maak het testrapport (groep)
 
-**a.** Maak van elke waarneming over het product een probleem. Havo: minstens 4 problemen, vwo: minstens 5.
+**a.** Maak van elke waarneming over het product een probleem. Havo: minstens 4 problemen, vwo: minstens 5. In de les werkt ieder één waarneming uit, de ergste eerst. De rest doe je thuis.
 
 | Nr | Wat deed de gebruiker? | Wat verwachtte hij of zij? | Wat gebeurde er? | Vuistregel (nr) | Ernst | Testers (x van 2) | Minuten om op te lossen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
