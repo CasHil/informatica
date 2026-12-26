@@ -77,7 +77,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 3. Slide 5: vraag voor elke "vast"-klik: "Van welke kruising weet je nu zeker hoe ver hij is?" Bij B (3): elke andere weg naar B begint met de kant naar C, en die is al 6.
 4. Slide 6: een leerling zegt de regel in eigen woorden. Zeg het verschil met slide 4: daar het dichtst bij waar je staat, hier het dichtst bij het begin. Noem dan de naam: Edsger Dijkstra, een Nederlandse informaticus.
 
-**Slides 13 en 14, 4 minuten.** "Waarom mag ik de dichtstbijzijnde vastzetten?" Een andere weg ernaartoe moet eerst langs een knoop die nog niet vastligt, en die is minstens zo ver. Zeg erbij dat dit alleen werkt als gewichten niet negatief zijn (vwo, opdracht 3). Daarna controle 4.
+**Slides 13 en 14, 4 minuten.** "Waarom mag ik de dichtstbijzijnde vastzetten?" Een andere weg ernaartoe moet eerst langs een knoop die nog niet vastligt, en die is minstens zo ver. Vraag: "Bij welk soort gewicht klopt deze redenering niet?" Geef geen antwoord: vwo zoekt het uit in opdracht 3. Daarna controle 4.
 
 **Verbinding:** op slide 4 en 13 komt de les over testen (B1.8) terug: het tegenvoorbeeld, en een zin die na elke ronde waar blijft, nu voor de knopen die vastliggen.
 
@@ -135,7 +135,7 @@ De slide noemt de route en toont kaart 4. De eerste twee minuten werkt iedereen 
 | 5 | Alle routes proberen tegenover Dijkstra | overslaan | thuis |
 | 6 | Python: `kortste_route.py` | extra | extra |
 
-Zeven rondes in zes minuten is krap: wie 2a niet af heeft, maakt hem thuis af. Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 20 minuten.
+2a kost ongeveer 6 minuten; 2b tot en met 2d (vwo: 2b en 3) begin je in de 2 minuten daarna. De rest is huiswerk. Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 20 minuten.
 
 Wie bij moment 2, 3 of 5 fout had, begint met jou aan de eerste rondes van opdracht 2. Loop eerst langs wie bij moment 5 geen 9 had. Vraag "Hoe controleer je dat?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3 en 4).
 

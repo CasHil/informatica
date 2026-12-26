@@ -180,6 +180,7 @@ Klik 1: "Buren van A zijn de knopen met een kant naar A. B is 0 + 3 = 3, C is 0 
 Klik 2: "Wie ligt nu vast? De kleinste afstand van de rest: B met 3." Klik 3: "Buren van B: E is 3 + 9 = 12. Nieuw, dus ik schrijf het op."
 Klik 4: "De kleinste van wat niet vastligt: C met 5." Klik 5: "Buren van C: D wordt 5 + 1 = 6, korter dan 7, dus ik verbeter D en via wordt C. E wordt 5 + 3 = 8, korter dan 12: verbeterd."
 Klik 6 en 7: D (6) ligt vast; F wordt 6 + 4 = 10. Klik 8 en 9: E (8) ligt vast; F via E is 13, niet korter. Klik 10: F (10) ligt vast. Klik 11: de route A, C, D, F, afgelezen via de kolom via, van achter naar voren.
+Zeg na klik 5: "Wie vooruit wil, maakt de tabel nu zelf af. Klik 6 tot en met 11 is dan de controle."
 Ik zeg bij klik 5 met zoveel woorden: een afstand die ik eerder opschreef, kan ik nog verbeteren zolang de knoop niet vastligt.
 -->
 
@@ -269,7 +270,7 @@ UITLEG stap 2 (0:27 tot 0:29). Eén nieuw idee: waarom je de kleinste afstand ma
 Stand: A en B liggen vast; C heeft 5 en D heeft 10. Eerst stel ik de vraag, dan pas klik ik: "Kan er nog een kortere weg naar C bestaan?" Twee leerlingen proberen het.
 Klik 2: de wegen die rechtstreeks uit een vaste knoop komen, zijn al meegeteld: vanuit A is het 6, vanuit B is het 3 + 2 = 5. Klik 3 en 4: elke andere weg naar C moet eerst het vaste gebied uit, naar een knoop die nog niet vastligt. Dat kan hier alleen D zijn, en D is al 10 ver.
 Hardop: "Een omweg naar C loopt eerst langs een andere knoop die nog niet vastligt. Die knoop is minstens zo ver als C, want C had de kleinste afstand. En daarna wordt de weg alleen maar langer. Dus niets is korter dan 5."
-Dit gaat er stilzwijgend van uit dat gewichten nooit negatief zijn (vwo, opdracht 3).
+Vraag: "Bij welk soort gewicht klopt deze redenering niet?" Geef geen antwoord: vwo zoekt het uit in opdracht 3.
 -->
 
 ---

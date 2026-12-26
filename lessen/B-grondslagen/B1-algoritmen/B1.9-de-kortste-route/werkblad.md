@@ -8,7 +8,7 @@ Naam: ............................................  Klas: ..............
 
 > **Zo werkt het algoritme van Dijkstra.** Je houdt per knoop de **afstand** bij (de kortste route vanaf het begin die je tot nu toe kent) en de knoop waar je vandaan komt (**via**).
 >
-> 1. Zet het begin vast met afstand 0.
+> 1. Zet het begin vast met afstand 0. Vast betekent: deze afstand is zeker de kortste. Je verandert hem niet meer.
 > 2. Werk de buren bij van de knoop die je net vastzette, behalve buren die al vastliggen. Is afstand + gewicht korter dan wat er staat, of staat er nog niets? Schrijf dan de nieuwe afstand en via op.
 > 3. Zet van alle knopen die nog niet vastliggen die met de kleinste afstand vast. Ga terug naar stap 2, tot alles vastligt.
 > 4. Lees de route van achter naar voren af met via.
@@ -108,7 +108,15 @@ Route en lengte: ............................................
 
 ## Opdracht 5: alle routes proberen (vwo)
 
-Een kaart bestaat uit n ruiten achter elkaar. In elke ruit kun je bovenlangs of onderlangs.
+Een kaart bestaat uit n ruiten achter elkaar. In elke ruit kun je bovenlangs of onderlangs. Dit zijn twee ruiten. Ze delen knoop D.
+
+```text
+    B       E
+  /   \   /   \
+ A      D      G
+  \   /   \   /
+    C       F
+```
 
 **a.** Vul in hoeveel routes er zijn. Bij n = 1 zijn het er 2.
 
@@ -160,7 +168,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 2.** Reken A, C, B uit. Een kant van −3 maakt de route korter.
 - **Opdracht 4, hint 1.** Denk aan iets met plekken en verbindingen.
 - **Opdracht 4, hint 2.** Bij b: teken eerst vijf rondjes en daarna de gangen.
-- **Opdracht 5, hint 1.** Teken twee ruiten en tel alle routes.
+- **Opdracht 5, hint 1.** Tel in de tekening alle routes van A naar G.
 - **Opdracht 5, hint 2.** Bij b: deel het aantal routes door 1 000 000.
 - **Opdracht 6, hint 1.** Een kant in beide richtingen staat twee keer in `graaf`.
 - **Opdracht 6, hint 2.** Bij d: tel hoeveel kanten elke route heeft.
