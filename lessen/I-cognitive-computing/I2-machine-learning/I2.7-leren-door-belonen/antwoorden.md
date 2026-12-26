@@ -66,7 +66,7 @@ Bij trekking 3 is de verandering min 0,136, afgerond min 0,14. Zonder afronden k
 
 ## Opdracht 5
 
-| na gang | waarde van vakje 0 | waarde van vakje 1 | waarde van vakje 2 |
+| na tocht | waarde van vakje 0 | waarde van vakje 1 | waarde van vakje 2 |
 | --- | --- | --- | --- |
 | begin | 0 | 0 | 0 |
 | 1 | 0 | 0 | 0,500 |
@@ -75,15 +75,15 @@ Bij trekking 3 is de verandering min 0,136, afgerond min 0,14. Zonder afronden k
 
 **a.** (T2) Zie de tabel.
 
-Uitwerking gang 2: vakje 0: doel = 0 + 0,9 maal 0 = 0, geen verandering. Vakje 1: doel = 0 + 0,9 maal 0,500 = 0,450, verrassing 0,450, plus 0,5 maal 0,450 = 0,225. Vakje 2: doel = 1 + 0 = 1, verrassing 0,500, plus 0,250 geeft 0,750.
+Uitwerking tocht 2: vakje 0: doel = 0 + 0,9 maal 0 = 0, geen verandering. Vakje 1: doel = 0 + 0,9 maal 0,500 = 0,450, verrassing 0,450, plus 0,5 maal 0,450 = 0,225. Vakje 2: doel = 1 + 0 = 1, verrassing 0,500, plus 0,250 geeft 0,750.
 
-Uitwerking gang 3: vakje 0: doel 0,9 maal 0,225 = 0,2025, plus 0,5 maal 0,2025 = 0,10125 (afgerond 0,101). Vakje 1: doel 0,9 maal 0,750 = 0,675, verrassing 0,675 min 0,225 = 0,450, plus 0,225 geeft 0,450. Vakje 2: doel 1, verrassing 0,250, plus 0,125 geeft 0,875.
+Uitwerking tocht 3: vakje 0: doel 0,9 maal 0,225 = 0,2025, plus 0,5 maal 0,2025 = 0,10125 (afgerond 0,101). Vakje 1: doel 0,9 maal 0,750 = 0,675, verrassing 0,675 min 0,225 = 0,450, plus 0,225 geeft 0,450. Vakje 2: doel 1, verrassing 0,250, plus 0,125 geeft 0,875.
 
-**b.** (I) Bij de stap van vakje 0 naar 1 is de waarde van vakje 1 in gang 2 nog 0 (de update van vakje 1 komt pas daarna). Het doel van vakje 0 is dus 0. De beloning is pas bij vakje 2 aangekomen en schuift per gang één vakje terug.
+**b.** (I) Bij de stap van vakje 0 naar 1 is de waarde van vakje 1 in tocht 2 nog 0 (de update van vakje 1 komt pas daarna). Het doel van vakje 0 is dus 0. De beloning is pas bij vakje 2 aangekomen en schuift per tocht één vakje terug.
 
-**c.** (I) Na drie gangen. Bij tien vakjes (0 tot en met 9) zijn het er negen: de beloning schuift één vakje per gang terug, en vakje 8 krijgt hem als eerste. Zo leert ook een schaakprogramma, dat pas aan het eind weet of het won.
+**c.** (I) Na drie tochten. Bij tien vakjes (0 tot en met 9) zijn het er negen: de beloning schuift één vakje per tocht terug, en vakje 8 krijgt hem als eerste. Zo leert ook een schaakprogramma, dat pas aan het eind weet of het won.
 
-Na heel veel gangen worden de waarden 0,81, 0,9 en 1,0 (vakje 0 tot en met 2).
+Na heel veel tochten worden de waarden 0,81, 0,9 en 1,0 (vakje 0 tot en met 2).
 
 ## Opdracht 6
 
@@ -98,6 +98,14 @@ Na heel veel gangen worden de waarden 0,81, 0,9 en 1,0 (vakje 0 tot en met 2).
 **e.** (T2) `stap=0.05`: 47,4. `stap=0.2`: 57,0. `stap=0.5`: 56,3. Stap 0,2 geeft het meest; 0,5 is bijna even goed.
 
 **f.** (I) Met een kleine stap leert het programma te langzaam. Na 100 trekkingen liggen de schattingen nog dicht bij 0 en dicht bij elkaar, dus kiest het vaker de verkeerde automaat.
+
+## Opdracht 7 (extra)
+
+**a.** (I) Maak A de beste, bijvoorbeeld A 70%, B 50%, C 30%. Het programma kiest bij een gelijke stand altijd A en blijft daar. Verkennen kost dan alleen munten.
+
+**b.** (T2) Met kans = [0.7, 0.5, 0.3] is het gemiddelde over 1000 keer spelen 70,2 zonder verkennen en 64,0 met 20% (met Python berekend).
+
+**c.** (I) Je weet vooraf niet welke automaat de beste is. Dat de eerste toevallig de beste is, is geluk.
 
 ## Exit-ticket
 

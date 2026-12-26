@@ -12,7 +12,7 @@ Drie automaten, en je weet niet welke het vaakst een munt geeft. De klas mag twa
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | I3.2 Eindopdracht: een AI-toepassing bouwen en beoordelen (het thema is dan voor het schoolexamen afgesloten; I2.7 en I3.3 zijn verdieping voor vwo) |
 | **Volgende les** | I3.3 Gradiënten: hoe een AI-model zichzelf verbetert |
-| **Voorkennis** | het model met knoppen, de fout en leren als stapjes bijstellen (I2.2, I2.4); trainen met een lus waarin een proef alleen blijft als hij beter is (I2.4); `for`, `if`, lijsten en functies met `return` (D1.8, D1.13, D1.11); `random.randint` en `random.uniform` uit de bibliotheek `random` (D1.21, I2.4); `random.random()` is nieuw en wordt op slide 15 in één zin uitgelegd |
+| **Voorkennis** | het model met knoppen, de fout en leren als stapjes bijstellen (I2.2 de lijn door acht punten, I2.4 trainen en testen); trainen met een lus waarin een proef alleen blijft als hij beter is (I2.4); `for`, `if`, lijsten en functies met `return` (D1.8, D1.13, D1.11); `random.randint` en `random.uniform` uit de bibliotheek `random` (D1.21, I2.4); `random.random()` is nieuw en wordt op slide 15 in één zin uitgelegd |
 
 Woorden in deze les: **beloning** (een getal dat het systeem na een keuze krijgt), **schatting** (wat het systeem denkt dat een keuze gemiddeld oplevert, tussen 0 en 1), **verrassing** (beloning min schatting), **verkennen** (een keuze proberen terwijl een andere er beter uitziet) en **benutten** (de keuze met de hoogste schatting nemen). Engelse vaktaal zoals omgeving, actie, Q-waarde, epsilon-greedy en discount komt niet voor. De 0,9 in opdracht 5 krijgt geen naam: "een beloning die later komt, telt iets minder."
 
@@ -93,24 +93,7 @@ Zeg: "Alleen proberen leert, maar gebruikt niets. Alleen kiezen gebruikt, maar l
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 5 minuten.** Eén klik per trekking. Vraag vóór de eerste klik: "Wat doet de balk van A als A een munt geeft?" Zeg bij elke trekking dezelfde vier zinnen:
-
-1. "Welke automaat, en wat gaf hij?"
-2. "Wat dacht ik van hem?"
-3. "Hoeveel verschilt dat? Dat is de verrassing."
-4. "De schatting schuift een vijfde van de verrassing op."
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik weet nog niets, dus elke schatting is 0,5." |
-| 1 | "A gaf een munt. Ik dacht 0,5 en kreeg 1: verrassing plus 0,5. Een vijfde is 0,1. A wordt 0,6." |
-| 2 | "B gaf niets. Verrassing min 0,5, een vijfde is min 0,1. B wordt 0,4." |
-| 3 | "C gaf ook niets: ook 0,4." |
-| 4 | "C weer niets. Ik dacht 0,4: verrassing min 0,4, een vijfde is min 0,08. C wordt 0,32." |
-| 5 | "C gaf een munt. Ik dacht 0,32: verrassing plus 0,68, een vijfde is ongeveer 0,14. C wordt 0,46." |
-| 6 | "B gaf een munt: 0,4 wordt 0,52." |
-| 7 | "C weer een munt: 0,46 wordt 0,57." |
-| 8 | "Nog een munt: 0,57 wordt 0,66. C begon slecht en staat nu bovenaan." |
+**Slide 9, 5 minuten.** Eén klik per trekking. Vraag vóór de eerste klik: "Wat doet de balk van A als A een munt geeft?" De zinnen per klik staan in de notities.
 
 Zeg bij klik 8: "Had je C na twee keer niets laten vallen, dan had je dit nooit gezien. Een grote verrassing geeft een grote stap."
 
@@ -146,7 +129,9 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 8 minuten.** Begin pas als moment 3 en 5 goed gingen; doe anders eerst opdracht 2 opnieuw klassikaal.
 
-De slide zegt het al: de basisroute maakt opdracht 3 en 4, de verdiepingsroute opdracht 5 en 4a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6. Wat niet af is, is huiswerk; opdracht 6 heeft een computer nodig.
+De basisroute maakt opdracht 3 en 4, de verdiepingsroute opdracht 5 en 4a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6.
+
+Huiswerk: basis 6a tot en met 6c (ongeveer 20 minuten), verdieping 4b tot en met 4d en 6 (ongeveer 40 minuten). Wat niet af is ook. Zonder computer thuis: alleen de voorspelling van 6a, de rest op school.
 
 | Opdracht | Soort | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- | --- |
@@ -156,6 +141,7 @@ De slide zegt het al: de basisroute maakt opdracht 3 en 4, de verdiepingsroute o
 | 4 | verdieping | Hoe vaak verkennen? | in de les | 4a in de les, de rest thuis |
 | 5 | verdieping | Een beloning die pas aan het eind komt | overslaan | in de les |
 | 6 | synthese | De automaten in Python (computer) | huiswerk, a tot en met c | huiswerk, alles |
+| 7 | synthese | Is nooit verkennen ooit beter? | extra | extra |
 
 Wie bij moment 3 of 5 fout had, maakt eerst met jou opdracht 2 opnieuw. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 3) of "Wat is je volgende stap?" (opdracht 4 en 5).
 
@@ -192,8 +178,8 @@ Na de les: vraag 1 goed … %. Vraag 2: 0,44 … %, 0,50 of 1,00 … % (stapje v
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3 en zeg: lees alleen opdracht 1. Verderop staat wat ze nog ontdekken.
+- Eén wisbordje en stift per leerling, één briefje per leerling voor het exit-ticket.
 - Computers met Python voor opdracht 6 (mag thuis), zonder extra bibliotheken. `random.seed(212)` geeft iedereen dezelfde getallen.
 - Slide 4 is interactief. Bedien hem in het venster dat de klas ziet. De uitkomsten van de automaten liggen vast (twee sets van 30 per automaat), zodat de les herhaalbaar is. Merkt een leerling dat, zeg dan: "Het zijn vaste toevalsgetallen, net als met `random.seed`."
 - De getallen op slide 9 en 13 zijn met Python berekend. De lijnen op slide 13 komen uit `speel(212, epsilon=...)` van opdracht 6, de gemiddelden (30, 57 en 50) uit 1000 keer spelen (opdracht 6d).

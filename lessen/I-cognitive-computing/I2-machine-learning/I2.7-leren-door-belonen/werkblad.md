@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert hoe een computer door te proberen een goede keuze leert maken.
+
 ## Opdracht 1: drie automaten
 
 **a.** Schrijf vóór het spel in één zin je plan voor twaalf trekkingen.
@@ -17,7 +19,7 @@ Naam: ............................................  Klas: ..............
 
 Aantal munten: ........
 
-**c.** Ronde 2 heeft nieuwe automaten. Wat doe je nu anders dan in ronde 1? Leg uit waarom.
+**c.** Ronde 2 heeft nieuwe automaten. Schrijf op wat je nu anders doet dan in ronde 1, en waarom.
 
 .............................................................................................
 
@@ -49,11 +51,13 @@ Automaat E en F beginnen allebei op 0,50. Elke automaat heeft zijn eigen schatti
 | 5 | F | 1 | | | | |
 | 6 | E | 1 | | | | |
 
-**a.** Wat zijn na zes trekkingen de schattingen van E en F?
+**a.** Schrijf de schattingen van E en F na zes trekkingen op.
 
 E: ........  F: ........
 
-**b.** Welke automaat vindt het systeem nu de beste?
+**b.** Schrijf op welke automaat het systeem nu de beste vindt.
+
+Antwoord: ........
 
 **c.** Zou jij E nog eens trekken? Leg uit met een getal uit je tabel.
 
@@ -73,9 +77,11 @@ Een programma speelde 1000 keer het spel met automaat A (30% kans op een munt), 
 | 0,5 | 55,9 | 171,5 |
 | 1 (altijd) | 50,3 | 150,7 |
 
-**a.** Welke kans op verkennen geeft bij 100 trekkingen de meeste munten?
+**a.** Schrijf op welke kans op verkennen bij 100 trekkingen de meeste munten geeft.
 
-**b.** Welke kans op verkennen is het best bij 300 trekkingen? Waarom ligt die lager dan bij 100 trekkingen?
+Antwoord: ........
+
+**b.** Schrijf op welke kans het best is bij 300 trekkingen. Leg uit waarom die lager ligt dan bij 100 trekkingen.
 
 .............................................................................................
 
@@ -89,29 +95,29 @@ Een programma speelde 1000 keer het spel met automaat A (30% kans op een munt), 
 
 ## Opdracht 5: een beloning die pas aan het eind komt (verdieping)
 
-Een robot loopt door een gang van vier vakjes, van vakje 0 naar vakje 3. Alleen als hij in vakje 3 aankomt, krijgt hij beloning 1. Anders is de beloning 0.
+Een robot loopt door een gang van vier vakjes, van vakje 0 naar vakje 3. Eén keer van 0 naar 3 lopen heet een **tocht**. Alleen als hij in vakje 3 aankomt, krijgt hij beloning 1. Anders is de beloning 0.
 
 > **Zo stel je de waarde van een vakje bij.** Bij elke stap van vakje v naar het volgende vakje w:
 > - doel = beloning + 0,9 maal waarde van w (de waarde van vakje 3 is altijd 0)
 > - verrassing = doel min waarde van v
 > - nieuwe waarde van v = waarde van v + 0,5 maal verrassing
 >
-> Werk in elke gang eerst vakje 0 af, dan 1, dan 2. Alle waarden beginnen op 0. Reken met drie decimalen.
+> Werk in elke tocht eerst vakje 0 af, dan 1, dan 2. Alle waarden beginnen op 0. Reken met drie decimalen.
 
-| na gang | waarde van vakje 0 | waarde van vakje 1 | waarde van vakje 2 |
+| na tocht | waarde van vakje 0 | waarde van vakje 1 | waarde van vakje 2 |
 | --- | --- | --- | --- |
 | begin | 0 | 0 | 0 |
 | 1 | 0 | 0 | 0,500 |
 | 2 | | | |
 | 3 | | | |
 
-**a.** Vul de tabel in voor gang 2 en 3.
+**a.** Vul de tabel in voor tocht 2 en 3.
 
-**b.** Waarom blijft vakje 0 na gang 2 nog op 0?
+**b.** Leg uit waarom vakje 0 na tocht 2 nog op 0 staat.
 
 .............................................................................................
 
-**c.** Na hoeveel gangen heeft vakje 0 een waarde boven 0? En als de gang tien vakjes lang was?
+**c.** Schrijf op na hoeveel tochten vakje 0 boven 0 komt. En als de gang tien vakjes lang is?
 
 .............................................................................................
 
@@ -181,4 +187,38 @@ Wat is het gemiddelde? Verander daarna `speel(seed)` in `speel(seed, epsilon=0)`
 
 **e.** (verdieping) Probeer nu `speel(seed, stap=0.05)`, `speel(seed, stap=0.2)` en `speel(seed, stap=0.5)`. Welke stap geeft gemiddeld de meeste munten?
 
-**f.** (verdieping) Waarom geeft de kleinste stap minder munten?
+**f.** (verdieping) Leg uit waarom de kleinste stap minder munten geeft.
+
+.............................................................................................
+
+## Opdracht 7: is nooit verkennen ooit beter? (extra)
+
+**a.** Bedenk kansen voor A, B en C waarbij nooit verkennen meer munten geeft dan 20% verkennen. Leg uit waarom.
+
+.............................................................................................
+
+**b.** Controleer je idee: verander `kans` en vergelijk de gemiddelden van opdracht 6d.
+
+.............................................................................................
+
+**c.** Leg uit waarom je in het echt niet op nooit verkennen kunt vertrouwen.
+
+.............................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat weet je na één trekking van een automaat? En na drie?
+- **Opdracht 2, hint 1.** Begin met de verrassing: beloning min schatting.
+- **Opdracht 2, hint 2.** Bij trekking 2 is dat 1 min 0,60. Neem daar 0,2 keer van.
+- **Opdracht 3, hint 1.** Zoek de vorige trekking van dezelfde automaat. Daar staat de schatting.
+- **Opdracht 3, hint 2.** Bij trekking 3 begint E op de waarde van trekking 1.
+- **Opdracht 4, hint 1.** Vergelijk eerst de cijfers in één kolom. Welk getal is het grootst?
+- **Opdracht 4, hint 2.** Bij c: elke automaat wordt even vaak getrokken. Wat is de gemiddelde kans?
+- **Opdracht 4, hint 3.** Bij d: kijk welke automaat het programma kiest bij een gelijke stand.
+- **Opdracht 5, hint 1.** Begin bij tocht 2 met vakje 0: hoe hoog is de waarde van vakje 1 dan?
+- **Opdracht 5, hint 2.** Vakje 1 in tocht 2: doel = 0 + 0,9 maal 0,500.
+- **Opdracht 6, hint 1.** Kijk naar `aantal`: dat is hoe vaak elke automaat is getrokken.
+- **Opdracht 6, hint 2.** Bij c: wat doet het programma met de schattingen als het altijd willekeurig kiest?
+- **Opdracht 7, hint 1.** Bij nooit verkennen blijft het programma bij de eerste automaat die het trekt. Welke is dat?

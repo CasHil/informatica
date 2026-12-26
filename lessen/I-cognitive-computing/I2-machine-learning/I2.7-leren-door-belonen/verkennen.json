@@ -3,7 +3,7 @@
     "component": "Automaten",
     "slug": "leren-van-beloningen",
     "titel": "Leren van beloningen",
-    "intro": "Drie automaten, A, B en C, geven bij elke trekking een munt of niets. Niemand vertelt je welke automaat goed is, en je wilt zoveel mogelijk munten. Druk op **trek** bij een automaat om te trekken.",
+    "intro": "Welke automaat geeft de meeste munten? Drie automaten geven bij elke trekking een munt of niets. Druk op **trek** en haal er zoveel mogelijk.",
     "begrippen": [
       {
         "term": "Kans",
@@ -47,7 +47,7 @@
     "component": "SchattingSpoor",
     "slug": "een-schatting-bijstellen",
     "titel": "Een schatting bijstellen",
-    "intro": "Het systeem houdt voor elke automaat een schatting bij: hoe groot is de kans op een munt? Na elke trekking schuift de schatting een vijfde op van de verrassing: beloning min schatting. Klik op **Volgende** en kijk naar de balken.",
+    "intro": "Wat gebeurt er met een schatting na elke trekking? Elke balk is de schatting voor één automaat. Klik op **Start** en kijk welke balk beweegt.",
     "begrippen": [
       {
         "term": "Schatting",
@@ -106,7 +106,7 @@
     "component": "VerkenCurve",
     "slug": "verkennen-en-benutten",
     "titel": "Verkennen en benutten",
-    "intro": "Benutten is altijd kiezen wat tot nu toe het beste lijkt, verkennen is soms iets anders proberen. Hier spelen drie systemen 100 trekkingen met automaten die 30%, 50% en 70% kans op een munt geven. Klik op **Volgende** om een systeem toe te voegen en vergelijk de munten.",
+    "intro": "Moet je altijd kiezen wat het beste lijkt? Drie systemen spelen 100 trekkingen. Klik op **Start** en vergelijk de munten.",
     "begrippen": [
       {
         "term": "Verkennen en benutten",
