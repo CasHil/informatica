@@ -226,14 +226,14 @@ Daarna formuleren we samen het plan van fase 1 in drie zinnen op het bord (voor 
 
 1. Fase 1, 2 en 3 van het werkblad
 2. De eerste twee minuten werk je alleen
-3. Vast? Eerst je buur, dan ik
+3. Vast? Lees een hint, dan je buur
 4. Klaar? Je buur tekent af, ga door
 
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM, deel 1 (0:20 tot 0:32). Werkblad. Per fase: eerst het plan in woorden, dan typen, dan testen, dan aftekenen.
-Ik zeg de zes punten: wat (fase 1 tot en met 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (aftekenen; wat niet af is, is huiswerk) en klaar (je buur tekent af, ga door).
+Ik zeg de zes punten: wat (fase 1 tot en met 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (aftekenen; wat niet af is, is huiswerk) en klaar (je buur tekent af, ga door).
 Fase 1 en 2 (vwo ook fase 3) tekent een buur af: plan ingevuld, alle tests van het werkblad gezien. Ik teken alleen de laatste fase af (havo 3, vwo 4), met één vraag:
 Fase 3: "Wat zegt je programma als pogingen = 0 bovenaan in de lus staat?" Altijd 1 poging.
 Fase 4: "Wat gebeurt er als je bij de zevende poging goed raadt?" Je wint; laat de test zien.
@@ -308,5 +308,5 @@ layout: end
 Volgende les: functies
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.10. Het spel is nu één lang stuk code van boven naar beneden. Bij fase 5 merk je dat het onoverzichtelijk wordt. Volgende les geef je een stuk code een naam, zodat je het kunt gebruiken zonder het opnieuw te lezen.
+AFSLUITING, terwijl ik de briefjes ophaal. Vooruitblik op D1.10. Het spel is nu één lang stuk code van boven naar beneden. Bij fase 5 merk je dat het onoverzichtelijk wordt. Volgende les geef je een stuk code een naam, zodat je het kunt gebruiken zonder het opnieuw te lezen.
 -->

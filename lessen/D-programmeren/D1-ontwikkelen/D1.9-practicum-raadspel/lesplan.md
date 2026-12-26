@@ -65,7 +65,7 @@ Ging vraag 4 van het exit-ticket van D1.8 slecht, of is slide 15 daar vervallen,
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 en 4 | Je kunt opschrijven wat een programma moet kunnen voordat er code is. Dat heet een eis | Soorten eisen (P.2) |
-| 1 | 6 | Een plan in een schema: wat doet de computer één keer, en wat steeds opnieuw? | Officiële symbolen van een stroomschema |
+| 1 | 6 | Een plan in een schema: wat doet de computer één keer, en wat steeds opnieuw? | Officiële symbolen van een stroomdiagram |
 | 2 | 7 en 8 | Klein beginnen: fase 1 heeft geen lus. Elke eis wordt een stukje code, en elk stukje test je meteen | Hoe `import` en `random` werken (D1.21) |
 | 3 | 11 tot 13 | Per fase: plan, bouwen, testen, aftekenen. Een test heeft een invoer en een verwachte uitkomst | Functies, `break`, controle van de invoer |
 
@@ -126,7 +126,7 @@ Formuleer na moment 5 samen met de klas het plan van fase 1 op het bord (drie zi
 
 **Slides 11 tot 13, 23 minuten**, met de wisbordvraag van slide 12 ertussen. Begin pas als moment 5 goed ging. Wie daarna nog twijfelt, bouwt fase 1 de eerste minuten met jou, met slide 8 erbij.
 
-Slide 11 geeft de route: fase 1, 2 en 3. De eerste twee minuten werkt iedereen alleen. Slide 13: havo tot en met fase 3, vwo tot en met fase 4. Wie in een tweetal werkt aan één computer: wie niet typt, leest het plan voor en bedenkt de test, en per fase wissel je. Bij het aftekenen kies jij wie antwoordt.
+Slide 11 geeft de route: fase 1, 2 en 3. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Slide 13: havo tot en met fase 3, vwo tot en met fase 4. Wie in een tweetal werkt aan één computer: wie niet typt, leest het plan voor en bedenkt de test, en per fase wissel je. Bij het aftekenen kies jij wie antwoordt.
 
 | Fase | Soort | Inhoud | Havo | Vwo | Richttijd |
 | --- | --- | --- | --- | --- | --- |
@@ -136,6 +136,7 @@ Slide 11 geeft de route: fase 1, 2 en 3. De eerste twee minuten werkt iedereen a
 | 4 | synthese | Hoogstens zeven pogingen, eigen eisen en tests | extra | in de les beginnen, thuis afmaken | 12 minuten |
 | 5 | synthese | Nog een keer spelen | extra | extra | 8 minuten |
 | Uitbreiden | synthese | Gok buiten de grenzen, enkelvoud, niveaus | extra | extra | |
+| De verstopte fout | synthese | Een fout maken die de tests van fase 1 niet vinden | extra | extra | |
 | Terugblik | verdieping | Twee vragen over testen in fasen | huiswerk | huiswerk | |
 
 Let op de tijd:
@@ -186,7 +187,7 @@ Na de les: vraag 1 eis en test goed … %, eis zonder test … %, eis niet te te
 
 - **Havo:** het doel is fase 3. De eisen staan op het werkblad, het plan maakt de leerling met gerichte vragen. Een eigen eis schrijft havo één keer, in het exit-ticket.
 - **Vwo:** het doel is fase 4. Vanaf fase 4 schrijft de leerling de eisen en de tests zelf, met een randgeval (winnen bij de zevende poging). De voorwaarde krijgt twee delen met `and`, en na de lus zoekt de leerling uit waarom de lus stopte.
-- **Sneller klaar:** fase 5 (een lus in een lus) of een uitbreiding.
+- **Sneller klaar:** fase 5 (een lus in een lus), een uitbreiding of "De verstopte fout".
 - **Meer steun nodig:** fase 1 mag worden nagebouwd met slide 8 erbij. Het schema op het werkblad is het plan voor fase 2. Wie vastloopt, speelt het programma na in een spoortabel met `gok` en `pogingen`.
 
 ## Misconcepties
