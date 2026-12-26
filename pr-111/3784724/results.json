@@ -1,0 +1,2513 @@
+{
+  "version": 3,
+  "sha": "3784724dd66e1ff258372551db819a373483a6ff",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-111.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of J1.8 opens with what the student learns",
+      "path": "/les/J1.8/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je leert een heel andere manier om een computer vragen te laten beantwoorden.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je leert een heel andere manier om een computer vragen te laten beantwoorden.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Feiten en regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Kan de computer weten wat je nooit opschreef?"
+        }
+      ],
+      "path": "/dia/J1.8/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Feiten en regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Kan de computer weten wat je nooit opschreef?"
+        }
+      ],
+      "path": "/dia/J1.8/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Feiten en regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Kan de computer weten wat je nooit opschreef?"
+        }
+      ],
+      "path": "/dia/J1.8/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Feiten en regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Kan de computer weten wat je nooit opschreef?"
+        }
+      ],
+      "path": "/dia/J1.8/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden J1.8: Feiten en regels"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden J1.8: Logisch programmeren: feiten en regels"
+        }
+      ],
+      "path": "/les/J1.8/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden J1.8: Feiten en regels"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden J1.8: Logisch programmeren: feiten en regels"
+        }
+      ],
+      "path": "/les/J1.8/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        },
+        {
+          "before": "page-7-spot-5-before.png",
+          "after": "page-7-spot-5-after.png"
+        },
+        {
+          "before": "page-7-spot-6-before.png",
+          "after": "page-7-spot-6-after.png"
+        },
+        {
+          "before": "page-7-spot-7-before.png",
+          "after": "page-7-spot-7-after.png"
+        },
+        {
+          "before": "page-7-spot-8-before.png",
+          "after": "page-7-spot-8-after.png"
+        },
+        {
+          "before": "page-7-spot-9-before.png",
+          "after": "page-7-spot-9-after.png"
+        },
+        {
+          "before": "page-7-spot-10-before.png",
+          "after": "page-7-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "J1.7 Eén probleem, drie paradigma's"
+        },
+        {
+          "kind": "added",
+          "text": "J1.7 Eén programma in drie paradigma's"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 3. Tot slide 5 doen ze alleen Ontdekken."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 133 min zoek is recursie zoals in D1.28: een basisgeval (alle doelen gedaan) en een stap (het volgende doel). Zeg bij klik 4: \"Dit is slide 8 in code.\" Draai daarna logica.py: de twee regels onderaan geven de antwoorden van slide 6 en 8. Voeg [\"ouder\", \"mees\", \"lars\"] toe en vraag opnieuw: de regel blijft gelijk."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 15, 1 minuut. \"Jij schrijft op wat waar is. De motor zoekt hoe.\" Vraag: \"Wie zijn de kleinkinderen van Sam? En wie is grootouder van Mees?\" Dezelfde regel werkt in twee richtingen; met lussen schrijf je twee functies."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 132 min zoek is recursie zoals in D1.28: een basisgeval (alle doelen gedaan) en een stap (het volgende doel). Zeg bij klik 4: \"Dit is slide 8 in code.\" Draai daarna logica.py: de twee regels onderaan geven de antwoorden van slide 6 en 8. Is er tijd over, voeg dan [\"ouder\", \"mees\", \"lars\"] toe en vraag opnieuw: de regel blijft gelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 15, 1 minuut. \"Jij schrijft op wat waar is. De motor zoekt hoe.\" Vraag: \"Wie zijn de kleinkinderen van Sam? En wie is grootouder van Mees?\" Stel de twee vragen alleen in woorden; de klas schrijft ze zelf op het werkblad. Dezelfde regel werkt in twee richtingen; met lussen schrijf je twee functies."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Twee doelen achter elkaar. Y staat in allebei. Dat is de schakel van net: Yara.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerste doel: ouder(X, Y). Alle vijf de ouder-feiten passen. De vrouw-feiten doen niet mee.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"X is sam, Y is noor. Het tweede doel wordt dus ouder(noor, Z). Daan en Fenna: twee antwoorden.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Y is yara. Tweede doel: ouder(yara, Z). Mees: één antwoord.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Y is daan. ouder(daan, Z): niemand. Geen antwoord.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Y is fenna: niemand.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Y is mees: niemand. Drie antwoorden. De regel is de twee vragen samen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Een patroon van drie woorden past niet op een feit van twee woorden. Dan meteen None.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik maak een kopie van het antwoord. Zo blijft het oude antwoord heel als dit feit niet past.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik loop woord voor woord door het patroon: ouder, dan sam, dan X.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Een variabele zonder waarde, zoals X? Dan krijgt hij het woord van het feit: X is noor.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Een variabele vervang ik door zijn waarde. Bij ouder en sam gebeurt niets.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Is het woord gelijk aan het woord in het feit? Zo niet, dan past het niet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Alle woorden gehad zonder fout: geef het nieuwe antwoord terug, X is noor.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 14 Hoeveel antwoorden geeft vraag([[\"vrouw\", \"X\"]])? C (3) 3 Slide 6, tel hoe vaak \"past\" staat"
+        },
+        {
+          "kind": "added",
+          "text": "4 14 Hoeveel antwoorden geeft vraag([[\"vrouw\", \"X\"]])? C (3) 3 Laat op slide 3 de feiten met vrouw aanwijzen en tellen: drie"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: basis ongeveer 25 minuten (3b, 3c, 5), verdieping ongeveer 45 minuten (3b, 3c, 4b, 4c, 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: basis ongeveer 25 minuten (3b, 3c, 5), verdieping ongeveer 45 minuten (3b, 3c, 4b, 4c, 5). Wie thuis geen computer heeft, schrijft de code op papier en test later op school."
+        }
+      ],
+      "path": "/les/J1.8/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        },
+        {
+          "before": "page-8-spot-5-before.png",
+          "after": "page-8-spot-5-after.png"
+        },
+        {
+          "before": "page-8-spot-6-before.png",
+          "after": "page-8-spot-6-after.png"
+        },
+        {
+          "before": "page-8-spot-7-before.png",
+          "after": "page-8-spot-7-after.png"
+        },
+        {
+          "before": "page-8-spot-8-before.png",
+          "after": "page-8-spot-8-after.png"
+        },
+        {
+          "before": "page-8-spot-9-before.png",
+          "after": "page-8-spot-9-after.png"
+        },
+        {
+          "before": "page-8-spot-10-before.png",
+          "after": "page-8-spot-10-after.png"
+        },
+        {
+          "before": "page-8-spot-11-before.png",
+          "after": "page-8-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "J1.7 Eén probleem, drie paradigma's"
+        },
+        {
+          "kind": "added",
+          "text": "J1.7 Eén programma in drie paradigma's"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 3. Tot slide 5 doen ze alleen Ontdekken."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 133 min zoek is recursie zoals in D1.28: een basisgeval (alle doelen gedaan) en een stap (het volgende doel). Zeg bij klik 4: \"Dit is slide 8 in code.\" Draai daarna logica.py: de twee regels onderaan geven de antwoorden van slide 6 en 8. Voeg [\"ouder\", \"mees\", \"lars\"] toe en vraag opnieuw: de regel blijft gelijk."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 15, 1 minuut. \"Jij schrijft op wat waar is. De motor zoekt hoe.\" Vraag: \"Wie zijn de kleinkinderen van Sam? En wie is grootouder van Mees?\" Dezelfde regel werkt in twee richtingen; met lussen schrijf je twee functies."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 132 min zoek is recursie zoals in D1.28: een basisgeval (alle doelen gedaan) en een stap (het volgende doel). Zeg bij klik 4: \"Dit is slide 8 in code.\" Draai daarna logica.py: de twee regels onderaan geven de antwoorden van slide 6 en 8. Is er tijd over, voeg dan [\"ouder\", \"mees\", \"lars\"] toe en vraag opnieuw: de regel blijft gelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 15, 1 minuut. \"Jij schrijft op wat waar is. De motor zoekt hoe.\" Vraag: \"Wie zijn de kleinkinderen van Sam? En wie is grootouder van Mees?\" Stel de twee vragen alleen in woorden; de klas schrijft ze zelf op het werkblad. Dezelfde regel werkt in twee richtingen; met lussen schrijf je twee functies."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Twee doelen achter elkaar. Y staat in allebei. Dat is de schakel van net: Yara.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerste doel: ouder(X, Y). Alle vijf de ouder-feiten passen. De vrouw-feiten doen niet mee.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"X is sam, Y is noor. Het tweede doel wordt dus ouder(noor, Z). Daan en Fenna: twee antwoorden.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Y is yara. Tweede doel: ouder(yara, Z). Mees: één antwoord.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Y is daan. ouder(daan, Z): niemand. Geen antwoord.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Y is fenna: niemand.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Y is mees: niemand. Drie antwoorden. De regel is de twee vragen samen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Een patroon van drie woorden past niet op een feit van twee woorden. Dan meteen None.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik maak een kopie van het antwoord. Zo blijft het oude antwoord heel als dit feit niet past.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik loop woord voor woord door het patroon: ouder, dan sam, dan X.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Een variabele zonder waarde, zoals X? Dan krijgt hij het woord van het feit: X is noor.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Een variabele vervang ik door zijn waarde. Bij ouder en sam gebeurt niets.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Is het woord gelijk aan het woord in het feit? Zo niet, dan past het niet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Alle woorden gehad zonder fout: geef het nieuwe antwoord terug, X is noor.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 14 Hoeveel antwoorden geeft vraag([[\"vrouw\", \"X\"]])? C (3) 3 Slide 6, tel hoe vaak \"past\" staat"
+        },
+        {
+          "kind": "added",
+          "text": "4 14 Hoeveel antwoorden geeft vraag([[\"vrouw\", \"X\"]])? C (3) 3 Laat op slide 3 de feiten met vrouw aanwijzen en tellen: drie"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: basis ongeveer 25 minuten (3b, 3c, 5), verdieping ongeveer 45 minuten (3b, 3c, 4b, 4c, 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: basis ongeveer 25 minuten (3b, 3c, 5), verdieping ongeveer 45 minuten (3b, 3c, 4b, 4c, 5). Wie thuis geen computer heeft, schrijft de code op papier en test later op school."
+        }
+      ],
+      "path": "/les/J1.8/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werkblad J1.8: Feiten en regels"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad J1.8: Logisch programmeren: feiten en regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij alle opdrachten gebruik je deze acht feiten. ouder(sam, noor) betekent: Sam is ouder van Noor. vrouw(noor) betekent: Noor is een vrouw."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je leert een heel andere manier om een computer vragen te laten beantwoorden."
+        },
+        {
+          "kind": "added",
+          "text": "Bij alle opdrachten gebruik je deze acht feiten. ouder(sam, noor) betekent: Sam is een ouder (vader of moeder) van Noor. vrouw(noor) betekent: Noor is een vrouw."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoofdletter of kleine letter. Een woord met een hoofdletter (X, Y, K) is een variabele: een gat dat de computer invult. Een woord met een kleine letter (sam, noor) is een vaste naam. In één antwoord heeft dezelfde variabele overal dezelfde waarde."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoofdletter of kleine letter. Een woord met een hoofdletter (X, Y, K) is een variabele: een gat dat de computer invult. Een woord met een kleine letter (sam, noor) is een vaste naam. In één antwoord heeft dezelfde variabele overal dezelfde waarde. Een vraag bestaat uit een of meer doelen. ouder(sam, Y), ouder(Y, Z) heeft er twee."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Leg je vinger op feit 1. Passen de vaste woorden uit de vraag daarop?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij b: zoek eerst alle K die een kind van Noor zijn. Kijk dan bij vrouw."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Bij a: welke letter in de vraag moet een vaste naam worden?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij b: je hebt twee patronen met dezelfde letter nodig."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Doe eerst met je vinger wat de motor doet: elk feit, van boven naar beneden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: elk doel gaat één stap omlaag, van Sam naar A, naar B, naar C."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij c: begin met namen = [] en loop met for door vraag(...). Eén antwoord is een dictionary: antwoord[\"Z\"] is de naam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Vergelijk woord voor woord. Heeft de letter al een waarde?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij c: begin met if doelen[n][0] == \"ongelijk\":."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Welke plek in feit wordt met naam vergeleken?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Vraag eerst de ouders van naam. Wat doe je daarna met elke ouder?"
+        }
+      ],
+      "path": "/les/J1.8/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werkblad J1.8: Feiten en regels"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad J1.8: Logisch programmeren: feiten en regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij alle opdrachten gebruik je deze acht feiten. ouder(sam, noor) betekent: Sam is ouder van Noor. vrouw(noor) betekent: Noor is een vrouw."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je leert een heel andere manier om een computer vragen te laten beantwoorden."
+        },
+        {
+          "kind": "added",
+          "text": "Bij alle opdrachten gebruik je deze acht feiten. ouder(sam, noor) betekent: Sam is een ouder (vader of moeder) van Noor. vrouw(noor) betekent: Noor is een vrouw."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoofdletter of kleine letter. Een woord met een hoofdletter (X, Y, K) is een variabele: een gat dat de computer invult. Een woord met een kleine letter (sam, noor) is een vaste naam. In één antwoord heeft dezelfde variabele overal dezelfde waarde."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoofdletter of kleine letter. Een woord met een hoofdletter (X, Y, K) is een variabele: een gat dat de computer invult. Een woord met een kleine letter (sam, noor) is een vaste naam. In één antwoord heeft dezelfde variabele overal dezelfde waarde. Een vraag bestaat uit een of meer doelen. ouder(sam, Y), ouder(Y, Z) heeft er twee."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Leg je vinger op feit 1. Passen de vaste woorden uit de vraag daarop?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij b: zoek eerst alle K die een kind van Noor zijn. Kijk dan bij vrouw."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Bij a: welke letter in de vraag moet een vaste naam worden?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij b: je hebt twee patronen met dezelfde letter nodig."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Doe eerst met je vinger wat de motor doet: elk feit, van boven naar beneden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: elk doel gaat één stap omlaag, van Sam naar A, naar B, naar C."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij c: begin met namen = [] en loop met for door vraag(...). Eén antwoord is een dictionary: antwoord[\"Z\"] is de naam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Vergelijk woord voor woord. Heeft de letter al een waarde?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij c: begin met if doelen[n][0] == \"ongelijk\":."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Welke plek in feit wordt met naam vergeleken?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Vraag eerst de ouders van naam. Wat doe je daarna met elke ouder?"
+        }
+      ],
+      "path": "/les/J1.8/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        },
+        {
+          "before": "page-11-spot-8-before.png",
+          "after": "page-11-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden J1.9: Lui rekenen en functies die functies maken"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden J1.9: Hogere-ordefuncties en luie evaluatie"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Ontdekken"
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1) Alleen klaar met map. map bouwt een recept en rekent niets uit, dus er staat nergens reken."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T1) 1, 4 en daarna [9]."
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T2) Elke next haalt één element uit het recept, en wat al is opgehaald, is weg. Daarom zit alleen het derde element nog in list(m)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Er staat zoiets als <map object at 0x7f...> (het getal achter 0x verschilt). Dat is geen lijst met uitkomsten: map geeft een recept terug dat nog niet gerekend heeft."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Nee. Er staat zoiets als <map object at 0x7f...> (het getal achter 0x verschilt). Dat is geen lijst met uitkomsten: map geeft een recept terug dat nog niet gerekend heeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1) Tien keer reken, voor 1 tot en met 10. Ook groter_dan_50 draait tien keer; de uitkomst is [64, 81, 100]. Dit is de keten van slide 7."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T1) De eerste vier regels zijn reken 1, toets 1, reken 2, toets 4: elk getal gaat eerst door de hele keten. Er staat tien keer reken, voor 1 tot en met 10. Ook groter_dan_50 draait tien keer; de uitkomst is [64, 81, 100]. Dit is de keten van slide 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Er komt een StopIteration: de reeks is op voordat neem twaalf getallen heeft, en next meldt dat zo. neem vraagt twaalf keer, er zijn er maar negen."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Er komt een StopIteration: de reeks is op voordat neem twaalf getallen heeft, en next meldt dat zo. neem wil twaalf getallen. Bij de tiende vraag is er niets meer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Ja, met filter en telwerk():"
+        },
+        {
+          "kind": "added",
+          "text": "def priemgetallen():"
+        },
+        {
+          "kind": "added",
+          "text": "return filter(is_priem, telwerk())"
+        },
+        {
+          "kind": "added",
+          "text": "filter is zelf lui. Het test pas een getal als erom gevraagd wordt, dus het einde van telwerk() is nooit nodig. is_priem(1) geeft False, dus 1 valt af."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "def kleiner_dan(grens):"
+        },
+        {
+          "kind": "removed",
+          "text": "def test(x):"
+        },
+        {
+          "kind": "removed",
+          "text": "return x < grens"
+        },
+        {
+          "kind": "removed",
+          "text": "return test"
+        },
+        {
+          "kind": "removed",
+          "text": "Veelgemaakte fout: return test(x) met haakjes: dan geef je geen functie terug. 4. Vrije vraag (geen label)."
+        },
+        {
+          "kind": "added",
+          "text": "def plus(k):"
+        },
+        {
+          "kind": "added",
+          "text": "def tel_op(x):"
+        },
+        {
+          "kind": "added",
+          "text": "return x + k"
+        },
+        {
+          "kind": "added",
+          "text": "return tel_op"
+        },
+        {
+          "kind": "added",
+          "text": "plus(3)(4) geeft 7. Veelgemaakte fout: return tel_op(x) met haakjes: dan geef je geen functie terug. 4. Vrije vraag (geen label)."
+        }
+      ],
+      "path": "/les/J1.9/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden J1.9: Lui rekenen en functies die functies maken"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden J1.9: Hogere-ordefuncties en luie evaluatie"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Ontdekken"
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1) Alleen klaar met map. map bouwt een recept en rekent niets uit, dus er staat nergens reken."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T1) 1, 4 en daarna [9]."
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T2) Elke next haalt één element uit het recept, en wat al is opgehaald, is weg. Daarom zit alleen het derde element nog in list(m)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Er staat zoiets als <map object at 0x7f...> (het getal achter 0x verschilt). Dat is geen lijst met uitkomsten: map geeft een recept terug dat nog niet gerekend heeft."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Nee. Er staat zoiets als <map object at 0x7f...> (het getal achter 0x verschilt). Dat is geen lijst met uitkomsten: map geeft een recept terug dat nog niet gerekend heeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1) Tien keer reken, voor 1 tot en met 10. Ook groter_dan_50 draait tien keer; de uitkomst is [64, 81, 100]. Dit is de keten van slide 7."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T1) De eerste vier regels zijn reken 1, toets 1, reken 2, toets 4: elk getal gaat eerst door de hele keten. Er staat tien keer reken, voor 1 tot en met 10. Ook groter_dan_50 draait tien keer; de uitkomst is [64, 81, 100]. Dit is de keten van slide 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Er komt een StopIteration: de reeks is op voordat neem twaalf getallen heeft, en next meldt dat zo. neem vraagt twaalf keer, er zijn er maar negen."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Er komt een StopIteration: de reeks is op voordat neem twaalf getallen heeft, en next meldt dat zo. neem wil twaalf getallen. Bij de tiende vraag is er niets meer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Ja, met filter en telwerk():"
+        },
+        {
+          "kind": "added",
+          "text": "def priemgetallen():"
+        },
+        {
+          "kind": "added",
+          "text": "return filter(is_priem, telwerk())"
+        },
+        {
+          "kind": "added",
+          "text": "filter is zelf lui. Het test pas een getal als erom gevraagd wordt, dus het einde van telwerk() is nooit nodig. is_priem(1) geeft False, dus 1 valt af."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "def kleiner_dan(grens):"
+        },
+        {
+          "kind": "removed",
+          "text": "def test(x):"
+        },
+        {
+          "kind": "removed",
+          "text": "return x < grens"
+        },
+        {
+          "kind": "removed",
+          "text": "return test"
+        },
+        {
+          "kind": "removed",
+          "text": "Veelgemaakte fout: return test(x) met haakjes: dan geef je geen functie terug. 4. Vrije vraag (geen label)."
+        },
+        {
+          "kind": "added",
+          "text": "def plus(k):"
+        },
+        {
+          "kind": "added",
+          "text": "def tel_op(x):"
+        },
+        {
+          "kind": "added",
+          "text": "return x + k"
+        },
+        {
+          "kind": "added",
+          "text": "return tel_op"
+        },
+        {
+          "kind": "added",
+          "text": "plus(3)(4) geeft 7. Veelgemaakte fout: return tel_op(x) met haakjes: dan geef je geen functie terug. 4. Vrije vraag (geen label)."
+        }
+      ],
+      "path": "/les/J1.9/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        },
+        {
+          "before": "page-13-spot-9-before.png",
+          "after": "page-13-spot-9-after.png"
+        },
+        {
+          "before": "page-13-spot-10-before.png",
+          "after": "page-13-spot-10-after.png"
+        },
+        {
+          "before": "page-13-spot-11-before.png",
+          "after": "page-13-spot-11-after.png"
+        },
+        {
+          "before": "page-13-spot-12-before.png",
+          "after": "page-13-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "geen: dit is de laatste vwo-les van thema J (J2.3 sluit het thema voor iedereen af)"
+        },
+        {
+          "kind": "added",
+          "text": "J2.1 Welk paradigma past bij welk probleem?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "een functie als waarde meegeven aan map en filter, en list(...) eromheen om het resultaat te zien (J1.3, zie Aanname)"
+        },
+        {
+          "kind": "added",
+          "text": "een functie als waarde meegeven aan map en filter, en list(...) eromheen om het resultaat te zien (J1.3, zie Aansluiting)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "een functie schrijven die een functie teruggeeft, zoals groter_dan(grens), en die gebruiken in map of filter (toepassen). Je laat het zien door kleiner_dan(grens) te schrijven."
+        },
+        {
+          "kind": "added",
+          "text": "een functie schrijven die een functie teruggeeft, zoals groter_dan(grens), en die gebruiken in map of filter (toepassen). Je laat het zien door plus(k) te schrijven."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 15: eerder verklapt het de ontdekking."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent 1a voor, 1b samen, 1c alleen"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Deelt werkblad uit: 1a voor, 1b samen, 1c alleen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3 (2 minuten): de klas voorspelt wat het scherm toont (werkblad Ontdekken a). De meeste leerlingen kiezen A of B; goed is C."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3 (2 minuten): de klas voorspelt op het wisbordje, nog zonder werkblad. De meeste leerlingen kiezen A of B; goed is C."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"neem vraagt om het eerste element. filter vraagt het aan map, map aan range: 1. Kwadraat 1. Groter dan 50? Nee. Dus vraagt filter opnieuw.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 tot 7 \"Hetzelfde met 2, 3, 4, tot 7: 49, nog steeds niet groter dan 50.\" De klas zegt \"nee\"."
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"8: kwadraat 64. Groter dan 50: ja. Nu pas komt er iets uit. Acht keer kwadraat voor één uitkomst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 en 10 \"9: 81. 10: 100. Drie uitkomsten, tien keer kwadraat.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"telwerk() draait nog niet. t is alleen een luie reeks.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 en 3 \"Ik vraag om het volgende. Nu pas gaat telwerk draaien. n wordt 1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"yield geeft 1 terug en pauzeert. Kijk: n blijft staan. Bij een gewone functie verdween het kader na return.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 tot 7 \"Het volgende next gaat verder ná de yield, niet bij regel 2. n wordt 2, en weer yield: 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 tot 10 \"Hetzelfde voor 3. while True duurt eindeloos, maar de functie loopt alleen zolang iemand om het volgende vraagt.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1612 min Begin pas als moment 4 goed ging; maak anders eerst 1c samen en houd negen minuten over. De slide noemt de routes. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst de buur, dan jij. Computer opstarten en lui.py openen kost twee minuten."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1612 min Begin pas als moment 4 goed ging; maak anders eerst 1c samen en houd negen minuten over. De slide noemt de routes en het huiswerk. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint achter op het werkblad, dan de buur, dan jij. Computer opstarten en lui.py openen kost twee minuten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: basis ongeveer 20 minuten (3b, 3c, 4a), verdieping ongeveer 40 minuten (4 en 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: basis ongeveer 20 minuten (3b, 3c, 4a), verdieping ongeveer 40 minuten (4 en 5). Zonder computer thuis schrijf je de code op papier en test je hem de volgende les."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf kleiner_dan(grens). (doel 3; een binnenste test(x) met x < grens, en return test zonder haakjes)"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf plus(k). plus(3)(4) geeft 7. (doel 3; een binnenste tel_op(x) met x + k, en return tel_op zonder haakjes)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 18 Geen vooruitblik maar een slotvraag: \"Waar rekent een programma dat jij kent te vroeg?\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 18 Slotvraag: \"Waar rekent een programma dat jij kent te vroeg?\" Volgende les: J2.1 Welk paradigma past bij welk probleem?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo basis: een keten lezen en tellen (opdracht 1 tot en met 3a), thuis even() en kleiner_dan."
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo verdieping: fibonacci() (3c), na_elkaar (4b tot en met 4d) en opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo basis: een keten lezen en tellen (opdracht 1 tot en met 3a), thuis even(), fibonacci() en kleiner_dan."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo verdieping: na_elkaar (4b tot en met 4d) en opdracht 5."
+        }
+      ],
+      "path": "/les/J1.9/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        },
+        {
+          "before": "page-14-spot-11-before.png",
+          "after": "page-14-spot-11-after.png"
+        },
+        {
+          "before": "page-14-spot-12-before.png",
+          "after": "page-14-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "geen: dit is de laatste vwo-les van thema J (J2.3 sluit het thema voor iedereen af)"
+        },
+        {
+          "kind": "added",
+          "text": "J2.1 Welk paradigma past bij welk probleem?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "een functie als waarde meegeven aan map en filter, en list(...) eromheen om het resultaat te zien (J1.3, zie Aanname)"
+        },
+        {
+          "kind": "added",
+          "text": "een functie als waarde meegeven aan map en filter, en list(...) eromheen om het resultaat te zien (J1.3, zie Aansluiting)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "een functie schrijven die een functie teruggeeft, zoals groter_dan(grens), en die gebruiken in map of filter (toepassen). Je laat het zien door kleiner_dan(grens) te schrijven."
+        },
+        {
+          "kind": "added",
+          "text": "een functie schrijven die een functie teruggeeft, zoals groter_dan(grens), en die gebruiken in map of filter (toepassen). Je laat het zien door plus(k) te schrijven."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 15: eerder verklapt het de ontdekking."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent 1a voor, 1b samen, 1c alleen"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Deelt werkblad uit: 1a voor, 1b samen, 1c alleen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 3 (2 minuten): de klas voorspelt wat het scherm toont (werkblad Ontdekken a). De meeste leerlingen kiezen A of B; goed is C."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 3 (2 minuten): de klas voorspelt op het wisbordje, nog zonder werkblad. De meeste leerlingen kiezen A of B; goed is C."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"neem vraagt om het eerste element. filter vraagt het aan map, map aan range: 1. Kwadraat 1. Groter dan 50? Nee. Dus vraagt filter opnieuw.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 tot 7 \"Hetzelfde met 2, 3, 4, tot 7: 49, nog steeds niet groter dan 50.\" De klas zegt \"nee\"."
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"8: kwadraat 64. Groter dan 50: ja. Nu pas komt er iets uit. Acht keer kwadraat voor één uitkomst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 en 10 \"9: 81. 10: 100. Drie uitkomsten, tien keer kwadraat.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"telwerk() draait nog niet. t is alleen een luie reeks.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 en 3 \"Ik vraag om het volgende. Nu pas gaat telwerk draaien. n wordt 1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"yield geeft 1 terug en pauzeert. Kijk: n blijft staan. Bij een gewone functie verdween het kader na return.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 tot 7 \"Het volgende next gaat verder ná de yield, niet bij regel 2. n wordt 2, en weer yield: 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 tot 10 \"Hetzelfde voor 3. while True duurt eindeloos, maar de functie loopt alleen zolang iemand om het volgende vraagt.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1612 min Begin pas als moment 4 goed ging; maak anders eerst 1c samen en houd negen minuten over. De slide noemt de routes. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst de buur, dan jij. Computer opstarten en lui.py openen kost twee minuten."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1612 min Begin pas als moment 4 goed ging; maak anders eerst 1c samen en houd negen minuten over. De slide noemt de routes en het huiswerk. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint achter op het werkblad, dan de buur, dan jij. Computer opstarten en lui.py openen kost twee minuten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: basis ongeveer 20 minuten (3b, 3c, 4a), verdieping ongeveer 40 minuten (4 en 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: basis ongeveer 20 minuten (3b, 3c, 4a), verdieping ongeveer 40 minuten (4 en 5). Zonder computer thuis schrijf je de code op papier en test je hem de volgende les."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf kleiner_dan(grens). (doel 3; een binnenste test(x) met x < grens, en return test zonder haakjes)"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf plus(k). plus(3)(4) geeft 7. (doel 3; een binnenste tel_op(x) met x + k, en return tel_op zonder haakjes)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 18 Geen vooruitblik maar een slotvraag: \"Waar rekent een programma dat jij kent te vroeg?\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 18 Slotvraag: \"Waar rekent een programma dat jij kent te vroeg?\" Volgende les: J2.1 Welk paradigma past bij welk probleem?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo basis: een keten lezen en tellen (opdracht 1 tot en met 3a), thuis even() en kleiner_dan."
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo verdieping: fibonacci() (3c), na_elkaar (4b tot en met 4d) en opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo basis: een keten lezen en tellen (opdracht 1 tot en met 3a), thuis even(), fibonacci() en kleiner_dan."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo verdieping: na_elkaar (4b tot en met 4d) en opdracht 5."
+        }
+      ],
+      "path": "/les/J1.9/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werkblad J1.9: Lui rekenen en functies die functies maken"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad J1.9: Hogere-ordefuncties en luie evaluatie"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je maakt reeksen zonder einde en functies die zelf weer functies maken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Ontdekken: wanneer rekent map?"
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat verschijnt er op het scherm? Schrijf je voorspelling op."
+        },
+        {
+          "kind": "removed",
+          "text": "def kwadraat(x):"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"reken\", x)"
+        },
+        {
+          "kind": "removed",
+          "text": "return x * x"
+        },
+        {
+          "kind": "removed",
+          "text": "m = map(kwadraat, [1, 2, 3])"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"klaar met map\")"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Daarna roep je twee keer next(m) aan, en dan list(m). Welke getallen komen eruit?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom staan 1 en 4 niet in de uitkomst van list(m)?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "lijst: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "lijst: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "lijst: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(1_000_000 is een miljoen; de streepjes maken het leesbaar.)"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat toont print(map(kwadraat, [1, 2, 3]))? Wat zegt dat over map?"
+        },
+        {
+          "kind": "added",
+          "text": "(1_000_000 is een miljoen. De streepjes maken het leesbaar.)"
+        },
+        {
+          "kind": "added",
+          "text": "aantal keer: .......... uitkomst: ...................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Zie je bij print(map(kwadraat, [1, 2, 3])) de lijst [1, 4, 9]? Schrijf op wat je denkt en wat dat over map zegt."
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "eerste regel: .................... tweede regel: ...................."
+        },
+        {
+          "kind": "added",
+          "text": "waarom: ........................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zet in kwadraat de regel print(\"reken\", x). Draai neem(filter(groter_dan_50, map(kwadraat, range(1, 1_000_000))), 3). Hoe vaak staat er reken op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Zet in kwadraat de regel print(\"reken\", x) en in groter_dan_50 de regel print(\"toets\", x). Schrijf op welke vier regels je als eerste verwacht. Draai daarna het bestand: de keten staat er onderaan al. Hoe vaak staat er reken?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit is telwerk uit lui.py. Pas hem aan tot een luie reeks even() die 2, 4, 6, 8, ... geeft. Controleer met neem(even(), 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Dit is telwerk uit lui.py. Pas hem aan tot een luie reeks even() die 2, 4, 6, 8, ... geeft. Controleer met print(neem(even(), 5))."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf een luie reeks fibonacci() die 1, 1, 2, 3, 5, 8, ... geeft: elk getal is de som van de twee getallen ervoor. Je hebt drie variabelen nodig, bijvoorbeeld a, b en volgende. Controleer met neem(fibonacci(), 8)."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een luie reeks fibonacci() die 1, 1, 2, 3, 5, 8, ... geeft: elk getal is de som van de twee getallen ervoor. Je hebt drie variabelen nodig, bijvoorbeeld a, b en volgende. Controleer met print(neem(fibonacci(), 8))."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf een luie reeks priemgetallen() die 2, 3, 5, 7, ... geeft. Je mag een hulpfunctie is_priem(n) schrijven. Controleer met neem(priemgetallen(), 10)."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een luie reeks priemgetallen() die 2, 3, 5, 7, ... geeft. Je mag een hulpfunctie is_priem(n) schrijven. Controleer met print(neem(priemgetallen(), 10))."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Kun je dezelfde reeks maken zonder eigen yield, met functies uit deze les? Probeer het en leg uit waarom het werkt."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Welke functie staat het diepst tussen de haakjes? Schrijf eerst haar getallen op."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij c begin je met 1, 2, 3, 4, ... Welke daarvan zijn deelbaar door 3?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Bij a: hoeveel kwadraten boven 50 wil neem hebben?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij a: reken de kwadraten van 1, 2, 3 uit. Ga door tot je er genoeg boven 50 hebt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij c en d: wie vraagt om het volgende getal, en hoe vaak?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Bij b: bij welk getal begin je, en hoeveel komt er elke keer bij?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: begin met a = 1 en b = 1. In de lus geef je eerst a terug met yield."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Bij a: welke regel doet de vergelijking?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: maak binnen na_elkaar een functie met x, net als test in groter_dan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Hoeveel regels moet je lezen als de eerste drie foutregels bovenaan staan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: tel hoeveel getallen er door het filter komen. Wat gebeurt er als neem er nog een vraagt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Neem telwerk als begin. Welke getallen wil je niet teruggeven?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij b: welke functies uit de les zijn zelf al lui?"
+        }
+      ],
+      "path": "/les/J1.9/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werkblad J1.9: Lui rekenen en functies die functies maken"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad J1.9: Hogere-ordefuncties en luie evaluatie"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je maakt reeksen zonder einde en functies die zelf weer functies maken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Ontdekken: wanneer rekent map?"
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat verschijnt er op het scherm? Schrijf je voorspelling op."
+        },
+        {
+          "kind": "removed",
+          "text": "def kwadraat(x):"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"reken\", x)"
+        },
+        {
+          "kind": "removed",
+          "text": "return x * x"
+        },
+        {
+          "kind": "removed",
+          "text": "m = map(kwadraat, [1, 2, 3])"
+        },
+        {
+          "kind": "removed",
+          "text": "print(\"klaar met map\")"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Daarna roep je twee keer next(m) aan, en dan list(m). Welke getallen komen eruit?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom staan 1 en 4 niet in de uitkomst van list(m)?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "lijst: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "lijst: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "lijst: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(1_000_000 is een miljoen; de streepjes maken het leesbaar.)"
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat toont print(map(kwadraat, [1, 2, 3]))? Wat zegt dat over map?"
+        },
+        {
+          "kind": "added",
+          "text": "(1_000_000 is een miljoen. De streepjes maken het leesbaar.)"
+        },
+        {
+          "kind": "added",
+          "text": "aantal keer: .......... uitkomst: ...................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Zie je bij print(map(kwadraat, [1, 2, 3])) de lijst [1, 4, 9]? Schrijf op wat je denkt en wat dat over map zegt."
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "eerste regel: .................... tweede regel: ...................."
+        },
+        {
+          "kind": "added",
+          "text": "waarom: ........................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zet in kwadraat de regel print(\"reken\", x). Draai neem(filter(groter_dan_50, map(kwadraat, range(1, 1_000_000))), 3). Hoe vaak staat er reken op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Zet in kwadraat de regel print(\"reken\", x) en in groter_dan_50 de regel print(\"toets\", x). Schrijf op welke vier regels je als eerste verwacht. Draai daarna het bestand: de keten staat er onderaan al. Hoe vaak staat er reken?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit is telwerk uit lui.py. Pas hem aan tot een luie reeks even() die 2, 4, 6, 8, ... geeft. Controleer met neem(even(), 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Dit is telwerk uit lui.py. Pas hem aan tot een luie reeks even() die 2, 4, 6, 8, ... geeft. Controleer met print(neem(even(), 5))."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf een luie reeks fibonacci() die 1, 1, 2, 3, 5, 8, ... geeft: elk getal is de som van de twee getallen ervoor. Je hebt drie variabelen nodig, bijvoorbeeld a, b en volgende. Controleer met neem(fibonacci(), 8)."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een luie reeks fibonacci() die 1, 1, 2, 3, 5, 8, ... geeft: elk getal is de som van de twee getallen ervoor. Je hebt drie variabelen nodig, bijvoorbeeld a, b en volgende. Controleer met print(neem(fibonacci(), 8))."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf een luie reeks priemgetallen() die 2, 3, 5, 7, ... geeft. Je mag een hulpfunctie is_priem(n) schrijven. Controleer met neem(priemgetallen(), 10)."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een luie reeks priemgetallen() die 2, 3, 5, 7, ... geeft. Je mag een hulpfunctie is_priem(n) schrijven. Controleer met print(neem(priemgetallen(), 10))."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Kun je dezelfde reeks maken zonder eigen yield, met functies uit deze les? Probeer het en leg uit waarom het werkt."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Welke functie staat het diepst tussen de haakjes? Schrijf eerst haar getallen op."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij c begin je met 1, 2, 3, 4, ... Welke daarvan zijn deelbaar door 3?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Bij a: hoeveel kwadraten boven 50 wil neem hebben?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij a: reken de kwadraten van 1, 2, 3 uit. Ga door tot je er genoeg boven 50 hebt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij c en d: wie vraagt om het volgende getal, en hoe vaak?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Bij b: bij welk getal begin je, en hoeveel komt er elke keer bij?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: begin met a = 1 en b = 1. In de lus geef je eerst a terug met yield."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Bij a: welke regel doet de vergelijking?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: maak binnen na_elkaar een functie met x, net als test in groter_dan."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Hoeveel regels moet je lezen als de eerste drie foutregels bovenaan staan?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: tel hoeveel getallen er door het filter komen. Wat gebeurt er als neem er nog een vraagt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Neem telwerk als begin. Welke getallen wil je niet teruggeven?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij b: welke functies uit de les zijn zelf al lui?"
+        }
+      ],
+      "path": "/les/J1.9/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Links staan acht feiten over een familie. De vraag ouder(sam, X) betekent: van wie is Sam ouder? Klik op Volgende om de vraag aan het volgende feit voor te leggen."
+        },
+        {
+          "kind": "added",
+          "text": "Van wie is Sam de ouder? Links staan acht feiten. Klik op Start en volg de vraag ouder(sam, X)."
+        }
+      ],
+      "path": "/visualisaties/J1.8/een-vraag-aan-de-feiten/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Links staan acht feiten over een familie. De vraag ouder(sam, X) betekent: van wie is Sam ouder? Klik op Volgende om de vraag aan het volgende feit voor te leggen."
+        },
+        {
+          "kind": "added",
+          "text": "Van wie is Sam de ouder? Links staan acht feiten. Klik op Start en volg de vraag ouder(sam, X)."
+        }
+      ],
+      "path": "/visualisaties/J1.8/een-vraag-aan-de-feiten/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je ziet acht feiten over een familie: wie ouder is van wie, en wie een vrouw is. Wie grootouder is, staat er niet bij. Klik op Volgende en kijk welke twee feiten laten zien wie grootouder van Mees is."
+        },
+        {
+          "kind": "added",
+          "text": "Wie is grootouder van Mees? Je ziet acht feiten over een familie. Klik op Start en kijk welke feiten oplichten."
+        }
+      ],
+      "path": "/visualisaties/J1.8/feiten-en-afleiden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Je ziet acht feiten over een familie: wie ouder is van wie, en wie een vrouw is. Wie grootouder is, staat er niet bij. Klik op Volgende en kijk welke twee feiten laten zien wie grootouder van Mees is."
+        },
+        {
+          "kind": "added",
+          "text": "Wie is grootouder van Mees? Je ziet acht feiten over een familie. Klik op Start en kijk welke feiten oplichten."
+        }
+      ],
+      "path": "/visualisaties/J1.8/feiten-en-afleiden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
