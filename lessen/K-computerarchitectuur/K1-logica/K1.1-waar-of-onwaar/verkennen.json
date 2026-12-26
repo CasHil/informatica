@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "en-regel-and",
     "titel": "AND (de en-regel)",
-    "intro": "Een doos met twee schakelaars, **A** en **B**, en een lamp: 1 is aan, 0 is uit. Klik op een schakelaar om hem om te zetten. Elke stand die je probeert, komt in de tabel onder de doos.",
+    "intro": "Wanneer brandt de lamp van deze doos? Je hebt twee schakelaars, **A** en **B**. Zet ze om: elke stand komt in de tabel.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -12,10 +12,10 @@
       },
       {
         "term": "Waarheidstabel",
-        "uitleg": "Een tabel met alle standen van de ingangen en de uitkomst bij elke stand. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
+        "uitleg": "Een tabel met alle standen van de invoer en de uitkomst bij elke stand. Met twee schakelaars zijn er vier rijen: 00, 01, 10 en 11."
       },
       {
-        "term": "Ingang",
+        "term": "Invoer",
         "uitleg": "Waar je een 1 of 0 in stopt, hier een schakelaar. De uitkomst zie je aan de lamp."
       }
     ],
@@ -33,14 +33,14 @@
         "antwoord": "De lamp is uit (0). Eén schakelaar is niet genoeg: ze moeten allebei aan staan."
       }
     ],
-    "kern": "AND geeft alleen 1 als beide ingangen 1 zijn. Een waarheidstabel zet alle standen met hun uitkomst op een rij."
+    "kern": "AND geeft alleen 1 als allebei de invoeren 1 zijn. Een waarheidstabel zet alle standen met hun uitkomst op een rij."
   },
   {
     "component": "Doos",
     "dia": 5,
     "slug": "of-regel-or",
     "titel": "OR (de of-regel)",
-    "intro": "Weer twee schakelaars, **A** en **B**, en een lamp: 1 is aan, 0 is uit. Zet de schakelaars om en kijk wat de lamp doet. De tabel onder de doos onthoudt elke stand.",
+    "intro": "Wanneer brandt de lamp van deze doos? Zet de schakelaars **A** en **B** om. De tabel onder de doos onthoudt elke stand.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -48,7 +48,7 @@
       },
       {
         "term": "Waarheidstabel",
-        "uitleg": "Een tabel met alle standen van de ingangen en de uitkomst bij elke stand. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
+        "uitleg": "Een tabel met alle standen van de invoer en de uitkomst bij elke stand. Met twee schakelaars zijn er vier rijen: 00, 01, 10 en 11."
       }
     ],
     "props": {
@@ -69,14 +69,14 @@
         "antwoord": "Bij AND is alleen de rij 11 een 1. Bij OR is alleen de rij 00 een 0."
       }
     ],
-    "kern": "OR geeft 1 als minstens één ingang 1 is, ook als ze allebei 1 zijn. Alleen bij 00 is de uitkomst 0."
+    "kern": "OR geeft 1 als minstens één invoer 1 is, ook als ze allebei 1 zijn. Alleen bij 00 is de uitkomst 0."
   },
   {
     "component": "Doos",
     "dia": 5,
     "slug": "omkeerregel-not",
     "titel": "NOT (de omkeerregel)",
-    "intro": "Deze doos heeft maar één schakelaar, **A**, en een lamp: 1 is aan, 0 is uit. Zet de schakelaar om en kijk wat de lamp doet.",
+    "intro": "Wat doet deze doos met één schakelaar? Zet schakelaar **A** om en kijk naar de lamp.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -97,14 +97,14 @@
         "antwoord": "Hetzelfde als wat erin ging: twee keer omdraaien brengt je terug."
       }
     ],
-    "kern": "NOT draait een bit om: 0 wordt 1 en 1 wordt 0. Het heeft maar één ingang."
+    "kern": "NOT draait een bit om: 0 wordt 1 en 1 wordt 0. Het heeft maar één invoer."
   },
   {
     "component": "LogicaRegels",
     "dia": 11,
     "slug": "voorrang-van-not-and-or",
     "titel": "Voorrang van NOT, AND en OR",
-    "intro": "Je rekent `A AND NOT B` uit voor A = 1 en B = 0. Elke regel is één stap, met rechts wat er gebeurt. Bedenk eerst zelf de volgende regel en klik dan op **Volgende**.",
+    "intro": "Wat reken je eerst uit in `A AND NOT B`? Hier is A = 1 en B = 0. Klik op **Start** en bedenk steeds de volgende regel.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -140,7 +140,7 @@
     "dia": 12,
     "slug": "haakjes-in-een-formule",
     "titel": "Haakjes in een formule",
-    "intro": "Je rekent `NOT (A OR B)` uit voor A = 0 en B = 1. Elke regel is één stap, met rechts wat er gebeurt. Klik op **Volgende** voor de volgende regel.",
+    "intro": "Wat verandert er door haakjes om `A OR B`? Hier is A = 0 en B = 1. Klik op **Start** en bedenk de volgende regel.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -176,7 +176,7 @@
     "dia": 14,
     "slug": "waarheidstabel-opbouwen",
     "titel": "Een waarheidstabel opbouwen",
-    "intro": "Je maakt de tabel van `A AND NOT B`, met eerst de tussenkolom `NOT B`. Voorspel elke kolom voordat je op **Volgende** klikt.",
+    "intro": "In welke rij is `A AND NOT B` gelijk aan 1? Klik op **Start** en voorspel steeds de volgende kolom.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -184,7 +184,7 @@
       },
       {
         "term": "Waarheidstabel",
-        "uitleg": "Een tabel met alle standen van de ingangen en de uitkomst bij elke stand. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
+        "uitleg": "Een tabel met alle standen van de invoer en de uitkomst bij elke stand. Met twee schakelaars zijn er vier rijen: 00, 01, 10 en 11."
       },
       {
         "term": "Tussenkolom",
