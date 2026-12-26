@@ -3,7 +3,7 @@
     "component": "Stempel",
     "slug": "stempel-met-geheim",
     "titel": "Een stempel met een geheim",
-    "intro": "Sam stuurt de bank een bericht met een stempel: een hash van het bericht en Sams geheim samen. De bank rekent het stempel zelf ook uit en vergelijkt. Klik op **Volgende** en lees onderaan wat er gebeurt.",
+    "intro": "Ziet de bank dat iemand het bericht heeft veranderd? Sam stuurt een stempel mee: een hash van zijn geheim en het bericht. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Stap 1: de bank rekent zelf het stempel uit. Wat betekent de uitkomst?",
@@ -38,7 +38,7 @@
     "component": "Ondertekenen",
     "slug": "digitale-handtekening",
     "titel": "Digitale handtekening",
-    "intro": "Sam heeft een sleutelpaar. Hij maakt de hash van het bericht en sluit die af met zijn private sleutel: dat is de handtekening. Klik op **Volgende** en kijk hoe Noor die controleert met Sams publieke sleutel.",
+    "intro": "Hoe kan iedereen controleren wat alleen Sam kan maken? Sam heeft een sleutelpaar en stuurt Noor een bericht. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Stap 1 en 2: wat doet Sam met het bericht en zijn private sleutel?",
@@ -73,7 +73,7 @@
     "component": "Keten",
     "slug": "certificaat",
     "titel": "Certificaat en keten van vertrouwen",
-    "intro": "Eve stuurt Noor een open slot (publieke sleutel) met Sams naam erbij. Hoe weet Noor of dat slot echt van Sam is? Klik op **Volgende** en kijk hoe een certificaat en een keten van vertrouwen dat laten zien.",
+    "intro": "Hoe weet Noor of een open slot echt van Sam is? Eve stuurt een slot met Sams naam erbij. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Stap 0: waarom kan Noor niet zien dat het slot niet van Sam is?",
@@ -108,7 +108,7 @@
     "component": "Uitdaging",
     "slug": "inloggen-met-uitdaging",
     "titel": "Inloggen zonder wachtwoord",
-    "intro": "Bij een passkey houdt Noors apparaat de private sleutel en kent de server alleen haar publieke sleutel. Zo log je in zonder dat er een geheim over de lijn gaat. Klik op **Volgende** en lees onderaan wat er gebeurt.",
+    "intro": "Kun je inloggen zonder je geheim te versturen? Je ziet het apparaat van Noor en de server. Klik op **Start** en lees onderaan.",
     "opdrachten": [
       {
         "vraag": "Stap 1: waarom stuurt de server elke keer een andere uitdaging?",
