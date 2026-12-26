@@ -71,6 +71,10 @@ Ruilt een leerling eerst het andere kruisende paar (E–I en F–B), dan is de t
 
 **e.** 3,1 × 10²³ ÷ 10⁹ = 3,1 × 10¹⁴ seconden. Gedeeld door 3 × 10⁷ is dat ongeveer 10⁷ jaar: ruim tien miljoen jaar.
 
+## Klaar? (slide 17)
+
+(I) Bijvoorbeeld: maximaal 10 kg, A weegt 1 kg en is 3 punten, B weegt 10 kg en is 20 punten. De regel punten per kilo pakt A, daarna past B niet meer. Dat is 3 van de 20 punten.
+
 ## Opdracht 7
 
 **a.** Verwacht uit de les: 28,3, 21,8 en 30 procent. Het programma print `gulzig: ACBFIHDGE 28.3`, `beste:  ACGEBFIHD 21.8` en `de gulzige route is 30 procent langer`. Dat klopt met de les.
@@ -93,6 +97,6 @@ Uitvoer: A 28.3, B 21.8, C 21.8, D 21.8, E 22.7, F 21.8, G 21.8, H 30.5, I 21.8.
 
 ## Exit-ticket
 
-1. Naar D, op 1,0 (doel 1). Wie B of F kiest, kijkt niet naar de kleinste afstand.
-2. 24 ÷ 30 = 0,80: 80% van het beste (doel 2). Veelgemaakte antwoorden: 6, 20% of 25% (rekent met het verschil) en 125% (deelt andersom).
+1. Naar I, op 3,2 (doel 1). Wie D kiest, vergeet dat D al bezocht is. Wie F of B kiest, kijkt niet naar de kleinste afstand.
+2. 34 ÷ 40 = 0,85: 85% van het beste (doel 2). Veelgemaakte antwoorden: 6 of 15% (rekent met het verschil) en 118% (deelt andersom).
 3. De route wordt korter. Je stopt als geen enkele ruil de route nog korter maakt (doel 3). Dat betekent niet dat de route de beste is.

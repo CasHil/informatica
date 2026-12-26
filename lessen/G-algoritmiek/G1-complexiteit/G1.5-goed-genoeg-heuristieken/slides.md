@@ -20,17 +20,17 @@ Klaarleggen: wisbordjes en stiften, werkblad G1.5 (één per leerling, met de ka
 clicks: 1
 ---
 
-# Een rugzak met 50 voorwerpen: hoe lang duurt alles proberen?
+# Een rugzak met 45 voorwerpen: hoe lang duurt alles proberen?
 
 Bij 40 voorwerpen duurde het 18 minuten.
 
-<Keuze :opties="['Ongeveer 3 uur', 'Ongeveer een dag', 'Ongeveer 13 dagen', 'Ongeveer 37 jaar']" :goed="2" />
+<Keuze :opties="['Ongeveer 20 minuten', 'Ongeveer 1,5 uur', 'Ongeveer 10 uur', 'Ongeveer 13 dagen']" :goed="2" />
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit G1.4: alles proberen groeit met 2ⁿ.
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Daarna klik ik.
-Goed: C. Tien voorwerpen erbij is 2¹⁰ = 1024 keer zoveel werk: 18 minuten × 1000 is ongeveer 13 dagen.
-Wie A kiest, rekent lineair (tien erbij, tien keer zoveel). Wie B kiest, schat 100 keer zoveel. Wie D kiest, heeft het antwoord voor 60 voorwerpen onthouden.
+Goed: C. Vijf voorwerpen erbij is 2⁵ = 32 keer zoveel werk: 18 minuten × 32 is ongeveer 10 uur.
+Wie A kiest, rekent lineair (45 is iets meer dan 40). Wie B kiest, rekent vijf keer 18 minuten. Wie D kiest, rekent met tien voorwerpen erbij.
 Daarna vraag ik mondeling: "Kunnen we dit probleem dan ooit oplossen?" De klas zoekt een paar seconden: dit wordt de vraag van de les.
 Tweede vraag mondeling, uit B1.2: "Je zoekt met lineair zoeken in 1000 getallen. Hoeveel vergelijkingen in het ergste geval?" (1000). Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
 -->
@@ -81,7 +81,7 @@ clicks: 3
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen na het zoeken: jullie vonden zelf al dat je met een regel een goede ronde krijgt.
-Waarom dit ertoe doet: bezorgdiensten, roosters en chips-ontwerp lossen dit soort problemen elke dag op, bijna altijd niet met "alles proberen" maar met een goede regel. Wie dat kan, weet ook hoe goed de uitkomst is.
+Waarom dit ertoe doet: bij zulke problemen duurt "alles proberen" vaak veel te lang, en dan neem je een goede regel. Wie dat kan, weet ook hoe goed de uitkomst is.
 Elk doel heeft een werkwoord en zegt hoe je het laat zien (het criterium): ik kom er bij de controles en het exit-ticket op terug.
 Doel 1 wordt gecontroleerd bij controle 1, 2 en 6 en in het exit-ticket (vraag 1). Doel 2 bij controle 4 en 6 en in het exit-ticket (vraag 2). Doel 3 bij controle 5 en in het exit-ticket (vraag 3).
 -->
@@ -168,7 +168,7 @@ De regel loopt negentien keer langs twintig steden.
 CONTROLE 3 (0:20 tot 0:21), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
 Goed: A. 19 × 20 = 380, ongeveer 400. Alle routes proberen was 19!/2, ongeveer 60 biljard (D).
 Wie B kiest, telt maar één keer langs de steden. Wie C kiest, denkt dat "veel" ook "exponentieel" is: n × n is niets vergeleken met 2ⁿ of (n−1)!. Wie D kiest, verwart deze regel met alles proberen.
-Ik zeg: "n keer n is polynomiaal (G1.1): haalbaar, ook bij een miljoen steden is het in uren klaar."
+Ik zeg: "n keer n is polynomiaal (G1.1): haalbaar, ook bij een miljoen steden is het in ongeveer een kwartier klaar."
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 8 en tellen we de lus samen.
 -->
 
@@ -194,14 +194,14 @@ Een heuristiek geeft geen garantie: andere beginsteden geven andere routes (vana
 clicks: 1
 ---
 
-# Gulzig: 28,3. Beste: 21,8. Hoeveel procent langer?
+# Route: 26,2. Beste: 21,8. Hoeveel procent langer?
 
-<Keuze :opties="['6,5 %', '77 %', '130 %', '30 %']" :goed="3" />
+<Keuze :opties="['4,4 %', '83 %', '120 %', '20 %']" :goed="3" />
 
 <!--
 CONTROLE 4 (0:24 tot 0:25), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
-Goed: D. 28,3 min 21,8 is 6,5; 6,5 gedeeld door 21,8 is 0,30.
-Wie A kiest, geeft het verschil en vergeet te delen. Wie B deelt andersom (21,8 gedeeld door 28,3). Wie C zegt hoeveel procent van de beste de gulzige route is (130%): dat klopt, maar de vraag was "langer".
+Goed: D. 26,2 min 21,8 is 4,4; 4,4 gedeeld door 21,8 is 0,20.
+Wie A kiest, geeft het verschil en vergeet te delen. Wie B deelt andersom (21,8 gedeeld door 26,2). Wie C zegt hoeveel procent van de beste deze route is (120%): dat klopt, maar de vraag was "langer".
 Heeft minder dan 80% het goed, dan doe ik de som nog één keer op het bord, met "verschil gedeeld door de beste".
 -->
 
@@ -209,7 +209,7 @@ Heeft minder dan 80% het goed, dan doe ik de som nog één keer op het bord, met
 clicks: 6
 ---
 
-# Haal de kruisingen weg
+# Haal kruisingen weg tot geen ruil meer helpt
 
 <Verbeteren />
 
@@ -285,18 +285,18 @@ Heeft minder dan 80% het goed, dan doen we opdracht 2d samen voor het zelfstandi
 # Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 3a–c, 4a en 5a–d
-- Vwo: opdracht 4, 5 en 6a–d
+- Vwo: opdracht 4b, 5a–d en 6a–c
 - Eerst twee minuten alleen, zonder hulp
 - Vast? Eerst je buur, dan ik
 
-Klaar? Maak opdracht 7b.
-Thuis havo: 3d, 3e, 4b, 5e, 5f en 7. Thuis vwo: 6e en 7.
+Klaar? Bedenk een rugzak waar punten per kilo minder dan de helft haalt.
+Thuis havo: 3d, 3e, 4b, 5e, 5f en 7. Thuis vwo: 5e, 5f, 6d, 6e en 7.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 2, 4 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (het volgende onderdeel, dan 7b).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (het volgende onderdeel, dan de rugzak op de slide). Een goed antwoord: maximaal 10 kg, A weegt 1 kg en is 3 punten, B weegt 10 kg en is 20 punten. De regel haalt 3 van de 20.
 Wie bij controle 2, 4 of 6 fout had, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 (Python met rondes.py) is huiswerk: daar is een computer voor nodig.
 -->
 
@@ -306,14 +306,14 @@ Wie bij controle 2, 4 of 6 fout had, werkt eerst met mij aan opdracht 3a. Daarna
 
 Schrijf je antwoorden met je naam op een briefje.
 
-1. Je staat in H. Nog niet bezocht: B 4,5, D 1,0, F 3,6. Waar gaat de gulzige regel heen?
-2. Gulzig geeft 24, het beste is 30. Hoeveel procent van het beste?
+1. Je staat in H en was al in D. D 1,0, I 3,2, F 3,6, B 4,5. Waar ga je heen?
+2. Gulzig geeft 34, het beste is 40. Hoeveel procent van het beste?
 3. Je haalt een kruising weg. Wat gebeurt er met de lengte? Wanneer stop je?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Op de achterkant schrijven ze wat ze nog niet snappen.
-Antwoorden: 1 naar D, op 1,0 (doel 1). 2 24 gedeeld door 30 is 0,80, dus 80% van het beste (doel 2). 3 hij wordt korter, en je stopt als geen ruil de route nog korter maakt (doel 3): twee kruisende kanten zijn altijd langer dan de twee die je ervoor terugzet.
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met één extra percentageopgave. Wie 6, 20% of 25% schrijft, rekent met het verschil in plaats van met het beste. Zij krijgen opdracht 4 nog een keer.
+Antwoorden: 1 naar I, op 3,2 (doel 1); D ligt dichterbij, maar daar was je al. 2 34 gedeeld door 40 is 0,85, dus 85% van het beste (doel 2). 3 hij wordt korter, en je stopt als geen ruil de route nog korter maakt (doel 3): twee kruisende kanten zijn altijd langer dan de twee die je ervoor terugzet.
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met één extra percentageopgave. Wie 6 of 15% schrijft, rekent met het verschil in plaats van met het beste. Zij krijgen opdracht 4 nog een keer.
 -->
 
 ---

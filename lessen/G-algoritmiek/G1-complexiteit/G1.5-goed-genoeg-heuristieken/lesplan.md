@@ -32,7 +32,7 @@ De doelen komen op slide 5, na het zoeken van een ronde: de klas heeft dan zelf 
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Wisbordvraag: 50 voorwerpen alles proberen | Schrijft een letter op |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag: 45 voorwerpen alles proberen | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 en 4 | Twee minuten zoeken, daarna rondes intikken | Zoekt een korte ronde, noemt zijn regel |
 | 0:10 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
 | 0:11 | Voordoen: gulzig | 6 | Eén klik per stad, geeft de namen, controle 1 | Voorspelt de volgende stad, wisbordje |
@@ -53,12 +53,12 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 6 of 12: 5 minute
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Bij 40 voorwerpen kost alles proberen 18 minuten. Hoe lang bij 50? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 3 minuten.** Bij 40 voorwerpen kost alles proberen 18 minuten. Hoe lang bij 45? Iedereen houdt het wisbordje tegelijk omhoog.
 
-- Goed: C (ongeveer 13 dagen). Tien erbij is 2¹⁰ = 1024 keer zoveel: 18 minuten × 1000.
-- A: de leerling rekent lineair (tien erbij, tien keer zoveel).
-- B: de leerling schat 100 keer zoveel.
-- D: de leerling noemt het getal voor 60 voorwerpen.
+- Goed: C (ongeveer 10 uur). Vijf erbij is 2⁵ = 32 keer zoveel: 18 minuten × 32.
+- A: de leerling rekent lineair (45 is iets meer dan 40).
+- B: de leerling rekent vijf keer 18 minuten.
+- D: de leerling rekent met tien voorwerpen erbij.
 
 Vraag daarna: "Kunnen we dit dan nooit oplossen?" Laat de vraag hangen. Vraag ook, mondeling: "Lineair zoeken in 1000 getallen: hoeveel vergelijkingen in het ergste geval?" (1000, één keer langs alles). Dat heb je op slide 8 nodig.
 
@@ -113,7 +113,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 6 | Is "alle 20 160 rondes proberen" een heuristiek, ja of nee? | Nee | 1 | Zeg beide kenmerken opnieuw: snel, maar zonder garantie op de beste |
 | 2 | 7 | In F, al bezocht A, C en B: waar gaat de regel heen? | B (I, op 3,0) | 1 | Terug naar slide 6, klik 4: "Mag ik hier nog heen?" |
 | 3 | 9 | 20 steden: hoeveel afstanden bekijkt de regel? | A (ongeveer 400) | 2 | Terug naar slide 8, tel de lus samen |
-| 4 | 11 | 28,3 tegenover 21,8: hoeveel procent langer? | D (30%) | 2 | De som op het bord: verschil gedeeld door de beste |
+| 4 | 11 | 26,2 tegenover 21,8: hoeveel procent langer? | D (20%) | 2 | De som op het bord: verschil gedeeld door de beste |
 | 5 | 13 | Je haalt een kruising weg: wat weet je zeker? | A (korter) | 3 | Terug naar slide 12, klik 1 en 2: lengte voor en na |
 | 6 | 16 | 28 van 30 punten: hoeveel procent van het beste? | C (93%) | 1 en 2 | Opdracht 2d samen |
 
@@ -122,7 +122,7 @@ Wat een fout antwoord betekent:
 - Moment 1, Ja: de leerling denkt dat elke aanpak voor een moeilijk probleem een heuristiek is.
 - Moment 2, A: de leerling kijkt niet of B al bezocht is. C: neemt de op één na dichtstbijzijnde.
 - Moment 3, B: telt maar één keer langs de steden. C of D: verwart n × n met exponentiële groei of met alles proberen.
-- Moment 4, A: geeft het verschil en deelt niet. B: deelt andersom. C: geeft hoeveel procent van de beste (130%), niet hoeveel langer.
+- Moment 4, A: geeft het verschil en deelt niet. B: deelt andersom. C: geeft hoeveel procent van de beste (120%), niet hoeveel langer.
 - Moment 5, B: denkt dat "geen kruising" "de beste" betekent. D: op slide 12 kwam er juist een nieuwe kruising bij.
 - Moment 6, A of B: rekent met het verschil van 2 punten. D: deelt andersom.
 
@@ -138,16 +138,16 @@ Zeg: "Dezelfde aanpak, een andere regel, een veel betere uitkomst. De keuze van 
 
 **Slide 17, 10 minuten.** Begin pas als moment 2, 4 en 6 goed gingen. Ging dat slecht, doe dan opdracht 3a klassikaal en laat iedereen alleen opdracht 3 maken.
 
-De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7b. Huiswerk is samen ongeveer 25 minuten; opdracht 7 vraagt een computer. Geen computer thuis? Dan maakt die leerling 7a tot en met 7c in een tussenuur op school.
+De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4b, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, bedenkt de rugzak van de slide. Huiswerk is samen ongeveer 25 minuten; opdracht 7 vraagt een computer. Geen computer thuis? Dan maakt die leerling 7a tot en met 7c in een tussenuur op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Zelf een korte ronde zoeken | samen | samen |
 | 2 | Rugzak op punten per kilo | samen | samen |
 | 3 | Gulzige route vanaf E en H, procent langer | a tot en met c in de les, d en e huiswerk | overslaan |
-| 4 | Van het beste of langer dan het beste | a in de les, b huiswerk | in de les |
-| 5 | Kruisingen weghalen | a tot en met d in de les, e en f huiswerk | in de les |
-| 6 | Wanneer gulzig misgaat; n × n tegenover alles proberen | niet | a tot en met d in de les, e huiswerk |
+| 4 | Van het beste of langer dan het beste | a in de les, b huiswerk | b in de les |
+| 5 | Kruisingen weghalen | a tot en met d in de les, e en f huiswerk | a tot en met d in de les, e en f huiswerk |
+| 6 | Wanneer gulzig misgaat; n × n tegenover alles proberen | niet | a tot en met c in de les, d en e huiswerk |
 | 7 | Python: de gulzige regel vanaf elke stad; e is (extra) | huiswerk | huiswerk |
 
 Wie bij moment 2, 4 of 6 fout had, begint met jou aan opdracht 3a en gaat daarna zelf verder. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 3 en 4) of "Wat is je volgende stap?" (opdracht 5 en 6).
@@ -156,11 +156,11 @@ Wie bij moment 2, 4 of 6 fout had, begint met jou aan opdracht 3a en gaat daarna
 
 **Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Je staat in H. Nog niet bezocht: B 4,5, D 1,0, F 3,6. Waar gaat de gulzige regel heen? (doel 1, antwoord D)
-2. Gulzig geeft 24, het beste is 30. Hoeveel procent van het beste? (doel 2, antwoord 80%)
+1. Je staat in H. Je bent al in D geweest. Afstanden: D 1,0, I 3,2, F 3,6, B 4,5. Waar ga je heen? (doel 1, antwoord I; wie D zegt, vergeet "nog niet bezocht")
+2. Gulzig geeft 34, het beste is 40. Hoeveel procent van het beste? (doel 2, antwoord 85%)
 3. Je haalt een kruising weg. Wat gebeurt er met de lengte? Wanneer stop je? (doel 3)
 
-Na de les: vraag 1 goed … %. Vraag 2: 80% … %, 6, 20% of 25% … %, anders … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één extra percentagesom. Wie met het verschil rekent, maakt opdracht 4a opnieuw.
+Na de les: vraag 1 goed … %. Vraag 2: 85% … %, 6 of 15% … %, anders … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één extra percentagesom. Wie met het verschil rekent, maakt opdracht 4a opnieuw.
 
 **Slide 19, 1 minuut.** Vooruitblik: "Sommige problemen zijn te zwaar, en dan neem je genoegen met goed genoeg. Maar is alles wat je kunt opschrijven ook uit te rekenen?" Beloof niets over het antwoord.
 
@@ -168,7 +168,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 80% … %, 6, 20% of 25% … %, anders �
 
 - **Havo:** de gulzige regel uitvoeren, de kwaliteit uitrekenen en kruisingen weghalen (opdracht 3, 4 en 5).
 - **Vwo:** daarnaast een voorbeeld waarin gulzig ver naast het beste zit (opdracht 6: 63%), en n × n tegenover alles proberen. Dat koppelt aan polynomiaal en exponentieel uit G1.1.
-- **Sneller klaar:** opdracht 7b, de gulzige regel vanaf elke stad.
+- **Sneller klaar:** bedenk een rugzak waarbij punten per kilo minder dan de helft van het beste haalt.
 - **Meer steun nodig:** begin met opdracht 3 en volg de regel met de vinger op de kaart, één stad per stap.
 
 ## Misconcepties
@@ -190,4 +190,3 @@ Na de les: vraag 1 goed … %. Vraag 2: 80% … %, 6, 20% of 25% … %, anders �
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - Slide 4 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - De getallen op een rij: de beste ronde is 21,8 uit alle 20 160, de gulzige route vanaf A is 28,3, het gemiddelde is 41,9, de ruilen op slide 12 geven 28,3, 24,3, 22,7 en 21,8 en de route van opdracht 5 geeft 30,5, 28,2 en 28,1. 10⁹ stappen per seconde is de afspraak van G1.1.
-- Dat bezorgdiensten en roosters heuristieken gebruiken, noem je alleen mondeling en als "bijvoorbeeld". Nakijken: hiervoor is geen bron opgezocht.

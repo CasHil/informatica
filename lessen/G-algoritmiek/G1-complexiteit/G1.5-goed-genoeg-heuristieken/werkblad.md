@@ -88,7 +88,7 @@ Een klasgenoot begint in H en komt uit op de route H, D, A, C, B, F, I, E, G, en
 
 Teken de route van je klasgenoot uit opdracht 3 (H, D, A, C, B, F, I, E, G) op de kaart.
 
-**a.** De kanten C–B en G–H kruisen. Haal ze weg en keer het stuk ertussen om. Voorbeeld: kruisen in A, B, C, D, E, F de kanten B–C en E–F, dan keer je C, D, E om en krijg je A, B, E, D, C, F. Schrijf de nieuwe route op: ........................................
+**a.** De kanten C–B en G–H kruisen. Haal ze weg en keer het stuk ertussen om. Voorbeeld: de route is A, B, C, D, E, F. De kanten B–C en E–F kruisen. Zet het stuk C, D, E andersom: E, D, C. De nieuwe route is A, B, E, D, C, F. Schrijf de nieuwe route op: ........................................
 
 **b.** Tel de lengte van de nieuwe route op: ........
 
@@ -137,10 +137,11 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Zet eerst een nummer bij elk voorwerp: 1 voor de meeste punten per kilo.
 - **Opdracht 2, hint 2.** De camera gaat als eerste. Hoeveel kilo is er dan nog over?
 - **Opdracht 3, hint 1.** Kijk in de rij van E. Welke stad heeft het kleinste getal?
-- **Opdracht 3, hint 2.** De eerste stap is E naar G. Streep E en G weg en kijk in de rij van G.
+- **Opdracht 3, hint 2.** Streep na elke stap de stad weg waar je vandaan komt. Zoek verder in de rij van de stad waar je nu bent.
 - **Opdracht 4, hint 1.** Lees het kader bij opdracht 2. Zijn bij dit probleem meer of minder beter?
+- **Opdracht 4, hint 2.** Je kent de beste niet. Met welke andere routes kun je wel vergelijken?
 - **Opdracht 5, hint 1.** Zoek in je route de twee kanten die kruisen. Welke steden liggen ertussen?
-- **Opdracht 5, hint 2.** Schrijf eerst H, D, A, C gewoon over. Welk stuk keer je daarna om?
+- **Opdracht 5, hint 2.** Kijk naar het voorbeeld bij a: welk stuk blijft daar gelijk, en welk stuk staat andersom?
 - **Opdracht 6, hint 1.** Reken eerst voor X, Y en Z de punten per kilo uit.
 - **Opdracht 6, hint 2.** Bij d en e deel je het aantal stappen door 10⁹. Dan heb je seconden.
 - **Opdracht 7, hint 1.** Kijk hoe regel 66 en 67 de route vanaf A maken en printen.
