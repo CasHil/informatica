@@ -150,7 +150,7 @@ class: cols-2-slide
 clicks: 2
 ---
 
-# Van een kaart naar "naam: cijfer" kan, terug niet
+# Kun je van "Sam": 7.5 terug naar de kaart?
 
 <div class="cols-2">
 <div>
