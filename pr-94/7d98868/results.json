@@ -1,0 +1,1299 @@
+{
+  "version": 3,
+  "sha": "7d98868e03a98cf312b4543a3e9cffc967635c24",
+  "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
+  "preview": "https://pr-94.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "only the text and drawings of the lessons change, not how the site works.",
+  "criteria": [],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Een database ontwerpen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Van verhaal naar model"
+        }
+      ],
+      "path": "/dia/H1.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Een database ontwerpen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Van verhaal naar model"
+        }
+      ],
+      "path": "/dia/H1.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Een database ontwerpen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Van verhaal naar model"
+        }
+      ],
+      "path": "/dia/H1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Een database ontwerpen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Van verhaal naar model"
+        }
+      ],
+      "path": "/dia/H1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "ER-diagram: je database tekenen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een ER-diagram tekenen"
+        }
+      ],
+      "path": "/dia/H1.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "ER-diagram: je database tekenen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een ER-diagram tekenen"
+        }
+      ],
+      "path": "/dia/H1.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "ER-diagram: je database tekenen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een ER-diagram tekenen"
+        }
+      ],
+      "path": "/dia/H1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "ER-diagram: je database tekenen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een ER-diagram tekenen"
+        }
+      ],
+      "path": "/dia/H1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van verhaal naar model: entiteiten en verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "Een database ontwerpen: entiteiten en verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een ER-diagram tekenen"
+        },
+        {
+          "kind": "added",
+          "text": "ER-diagram: je database tekenen"
+        }
+      ],
+      "path": "/domein/h/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van verhaal naar model: entiteiten en verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "Een database ontwerpen: entiteiten en verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een ER-diagram tekenen"
+        },
+        {
+          "kind": "added",
+          "text": "ER-diagram: je database tekenen"
+        }
+      ],
+      "path": "/domein/h/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.1 Van verhaal naar model: entiteiten en verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "H1.1 Een database ontwerpen: entiteiten en verbanden"
+        }
+      ],
+      "path": "/les/G3.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.1 Van verhaal naar model: entiteiten en verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "H1.1 Een database ontwerpen: entiteiten en verbanden"
+        }
+      ],
+      "path": "/les/G3.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.1 Van verhaal naar model: entiteiten en verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "H1.1 Een database ontwerpen: entiteiten en verbanden"
+        }
+      ],
+      "path": "/les/G3.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.1 Van verhaal naar model: entiteiten en verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "H1.1 Een database ontwerpen: entiteiten en verbanden"
+        }
+      ],
+      "path": "/les/G3.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.1 Van verhaal naar model: entiteiten en verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "H1.1 Een database ontwerpen: entiteiten en verbanden"
+        }
+      ],
+      "path": "/les/G3.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.1 Van verhaal naar model: entiteiten en verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "H1.1 Een database ontwerpen: entiteiten en verbanden"
+        }
+      ],
+      "path": "/les/G3.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.1 Van verhaal naar model: entiteiten en verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "H1.1 Een database ontwerpen: entiteiten en verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden H1.1: Van verhaal naar model"
+        },
+        {
+          "kind": "added",
+          "text": "Achter elke opdracht staat het niveau (RTTI): R reproductie, T1 toepassen zoals geoefend, T2 toepassen in een nieuwe situatie, I inzicht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden H1.1: Een database ontwerpen: entiteiten en verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Eén-op-veel. Een lid heeft één trainer (de trainer van zijn team). Een trainer heeft veel leden: Joris heeft er 5, Anouk 3."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Nee. Je vindt de trainer via het team. Bewaar je hem ook bij het lid, dan staat hetzelfde feit dubbel. Krijgt een team een nieuwe trainer, dan moet je elk lid aanpassen."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Bijvoorbeeld: elk lid mag zelf een persoonlijke trainer kiezen. Dan volgt de trainer niet meer uit het team, en moet je hem wel apart bewaren. Goed is elke regel waarbij lid en trainer los van het team gekoppeld zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.2 Een ER-diagram tekenen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.2 ER-diagram: je database tekenen"
+        }
+      ],
+      "path": "/les/H1.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.1 Van verhaal naar model: entiteiten en verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "H1.1 Een database ontwerpen: entiteiten en verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden H1.1: Van verhaal naar model"
+        },
+        {
+          "kind": "added",
+          "text": "Achter elke opdracht staat het niveau (RTTI): R reproductie, T1 toepassen zoals geoefend, T2 toepassen in een nieuwe situatie, I inzicht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden H1.1: Een database ontwerpen: entiteiten en verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Eén-op-veel. Een lid heeft één trainer (de trainer van zijn team). Een trainer heeft veel leden: Joris heeft er 5, Anouk 3."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Nee. Je vindt de trainer via het team. Bewaar je hem ook bij het lid, dan staat hetzelfde feit dubbel. Krijgt een team een nieuwe trainer, dan moet je elk lid aanpassen."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Bijvoorbeeld: elk lid mag zelf een persoonlijke trainer kiezen. Dan volgt de trainer niet meer uit het team, en moet je hem wel apart bewaren. Goed is elke regel waarbij lid en trainer los van het team gekoppeld zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.2 Een ER-diagram tekenen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.2 ER-diagram: je database tekenen"
+        }
+      ],
+      "path": "/les/H1.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.1 Van verhaal naar model: entiteiten en verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "H1.1 Een database ontwerpen: entiteiten en verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "geen vaste vorige les (keuzethema); de kern eindigt voor dit thema bij C5.4 Tabellen combineren met JOIN"
+        },
+        {
+          "kind": "added",
+          "text": "geen vaste vorige les (keuzethema); de kern eindigt voor dit thema bij C5.4 SQL: tabellen combineren met JOIN"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.2 Een ER-diagram tekenen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.2 ER-diagram: je database tekenen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling, met het verhaal van Smash."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, potloden, briefjes voor het exit-ticket. Er zijn geen computers nodig."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 6, 7, 9 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, dubbelzijdig, één per leerling. Deel het uit bij slide 4."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje met stift, een potlood en een briefje met de drie exit-vragen."
+        },
+        {
+          "kind": "added",
+          "text": "Naamstokjes om beurten te geven."
+        },
+        {
+          "kind": "added",
+          "text": "Er zijn geen computers nodig."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 6, 7, 10, 12 en 14 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Laat opdracht 1c (lid en toernooi) weg, doe controle 1 mondeling en kort het zelfstandig werken in tot 8 minuten: iedereen maakt opdracht 3, de rest gaat naar huis. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Laat opdracht 1c (lid en toernooi) weg, doe controle 1 mondeling en kort het zelfstandig werken in tot 8 minuten: iedereen maakt opdracht 3, de rest wordt huiswerk. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna, uit C2.1: \"Noem één gegeven van een leerling, en zeg bij welk ding het hoort.\" Wie het gegeven zelf een ding noemt, haalt ding en gegeven door elkaar; dat komt terug bij slide 9 en 10. Zeg dan: \"In C5 stonden de tabellen er al. Iemand heeft ze eerst bedacht; dat doen we vandaag.\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna, uit C2.1 (gegevens over dingen): \"Noem één gegeven van een leerling, en zeg bij welk ding het hoort.\" Wie het gegeven zelf een ding noemt, haalt ding en gegeven door elkaar; dat komt terug bij slide 9 en 10. Zeg dan: \"In de lessen over SQL stonden de tabellen er al. Iemand heeft ze eerst bedacht; dat doen we vandaag.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 43 min De klas leest het verhaal van Smash op het werkblad en schrijft op een wisbordje welke dingen de club bijhoudt. Laat een of twee lijsten voorlezen, klik dan: lid, team, trainer, toernooi. Noemt iemand \"inschrijving\", zeg dan dat die later terugkomt. Noemt iemand \"zaal\" of \"dag\", vraag dan: \"Bewaart de club gegevens van de dag?\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 43 min De klas leest het verhaal van Smash op het werkblad en schrijft op een wisbordje welke dingen de club bijhoudt. Laat een of twee lijsten voorlezen. Schrijf dan op het bord: lid, team, trainer, toernooi. Noemt iemand \"inschrijving\", zeg dan dat die later terugkomt. Noemt iemand \"zaal\" of \"dag\", vraag dan: \"Bewaart de club gegevens van de dag?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slides 9 en 103 min Een entiteit is een soort ding waar je gegevens van bewaart; een attribuut is één gegeven erover. De toets: heeft het zelf gegevens? Een gebeurtenis, zoals een toernooi of een vertoning, is ook een ding (C2.1). Pas het meteen toe: de klas noemt een attribuut van trainer dat niet in het verhaal staat (zoals telefoonnummer) en zegt of \"Joris\" een entiteit of een attribuut is (controle 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Slides 9 en 103 min Een entiteit is een soort ding waar je gegevens van bewaart; een attribuut is één gegeven erover. De toets: heeft het zelf gegevens? Een gebeurtenis, zoals een toernooi of een vertoning, is ook een ding (C2.1). Pas het meteen toe: de klas noemt een attribuut van trainer dat niet in het verhaal staat (zoals telefoonnummer) en zegt of \"Joris\" een entiteit of een attribuut is. Geen van beide: Joris is één trainer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Twee entiteiten: lid en team. Ze horen bij elkaar, maar hoeveel? Dat bekijk ik twee keer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Vanaf het lid: bij één lid, hoeveel teams? Elk lid speelt in precies één team. Dus één.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Vanaf het team: bij één team, hoeveel leden? Jeugd 16 heeft Sam, Noor en Ravi. Dus veel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Eén aan de ene kant, veel aan de andere: één-op-veel. In twee zinnen: een lid speelt in één team, en een team heeft veel leden.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 13 Een team heeft één trainer, een trainer kan meer teams hebben. Welk verband? B (één trainer, veel teams) 2 Slide 12 nog eens, met trainer en team"
+        },
+        {
+          "kind": "added",
+          "text": "2 13 Een team heeft één trainer, een trainer mag meerdere teams hebben. Welk verband? B (één trainer, veel teams) 2 Slide 12 nog eens, met trainer en team"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Foute antwoorden:"
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 1: A, B en D zijn gegevens van een lid of team."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 2: C draait de kanten om (laat opdracht 1b zien: Joris heeft twee lijnen). A vergeet dat een team maar één trainer heeft."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 3: A of B kijkt maar één kant op."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 4: B of C kijkt niet welke kant \"veel\" is. D ziet een vertoning niet als ding."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 5: ja bij Sam betekent dat de leerling een exemplaar voor een gegeven aanziet, of een attribuut voor een entiteit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klaar: opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Klaar: opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Wat leerlingen af hebben, kijk je tijdens het rondlopen na. Er komt geen cijfer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 Extra: lid en trainer (antwoord in antwoorden) als je klaar bent als je klaar bent 5"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een klant koopt meer producten, een product wordt door meer klanten gekocht. Welk verband is dat? Zeg het in twee zinnen. (doel 2 en 3: veel-op-veel)"
+        },
+        {
+          "kind": "added",
+          "text": "Een klant koopt meerdere producten, een product wordt door meerdere klanten gekocht. Welk verband is dat? Zeg het in twee zinnen. (doel 2 en 3: veel-op-veel)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.2 Een ER-diagram tekenen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.2 ER-diagram: je database tekenen"
+        }
+      ],
+      "path": "/les/H1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.1 Van verhaal naar model: entiteiten en verbanden"
+        },
+        {
+          "kind": "added",
+          "text": "H1.1 Een database ontwerpen: entiteiten en verbanden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "geen vaste vorige les (keuzethema); de kern eindigt voor dit thema bij C5.4 Tabellen combineren met JOIN"
+        },
+        {
+          "kind": "added",
+          "text": "geen vaste vorige les (keuzethema); de kern eindigt voor dit thema bij C5.4 SQL: tabellen combineren met JOIN"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.2 Een ER-diagram tekenen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.2 ER-diagram: je database tekenen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling, met het verhaal van Smash."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, potloden, briefjes voor het exit-ticket. Er zijn geen computers nodig."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 6, 7, 9 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, dubbelzijdig, één per leerling. Deel het uit bij slide 4."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje met stift, een potlood en een briefje met de drie exit-vragen."
+        },
+        {
+          "kind": "added",
+          "text": "Naamstokjes om beurten te geven."
+        },
+        {
+          "kind": "added",
+          "text": "Er zijn geen computers nodig."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 6, 7, 10, 12 en 14 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Laat opdracht 1c (lid en toernooi) weg, doe controle 1 mondeling en kort het zelfstandig werken in tot 8 minuten: iedereen maakt opdracht 3, de rest gaat naar huis. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Laat opdracht 1c (lid en toernooi) weg, doe controle 1 mondeling en kort het zelfstandig werken in tot 8 minuten: iedereen maakt opdracht 3, de rest wordt huiswerk. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna, uit C2.1: \"Noem één gegeven van een leerling, en zeg bij welk ding het hoort.\" Wie het gegeven zelf een ding noemt, haalt ding en gegeven door elkaar; dat komt terug bij slide 9 en 10. Zeg dan: \"In C5 stonden de tabellen er al. Iemand heeft ze eerst bedacht; dat doen we vandaag.\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna, uit C2.1 (gegevens over dingen): \"Noem één gegeven van een leerling, en zeg bij welk ding het hoort.\" Wie het gegeven zelf een ding noemt, haalt ding en gegeven door elkaar; dat komt terug bij slide 9 en 10. Zeg dan: \"In de lessen over SQL stonden de tabellen er al. Iemand heeft ze eerst bedacht; dat doen we vandaag.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 43 min De klas leest het verhaal van Smash op het werkblad en schrijft op een wisbordje welke dingen de club bijhoudt. Laat een of twee lijsten voorlezen, klik dan: lid, team, trainer, toernooi. Noemt iemand \"inschrijving\", zeg dan dat die later terugkomt. Noemt iemand \"zaal\" of \"dag\", vraag dan: \"Bewaart de club gegevens van de dag?\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 43 min De klas leest het verhaal van Smash op het werkblad en schrijft op een wisbordje welke dingen de club bijhoudt. Laat een of twee lijsten voorlezen. Schrijf dan op het bord: lid, team, trainer, toernooi. Noemt iemand \"inschrijving\", zeg dan dat die later terugkomt. Noemt iemand \"zaal\" of \"dag\", vraag dan: \"Bewaart de club gegevens van de dag?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slides 9 en 103 min Een entiteit is een soort ding waar je gegevens van bewaart; een attribuut is één gegeven erover. De toets: heeft het zelf gegevens? Een gebeurtenis, zoals een toernooi of een vertoning, is ook een ding (C2.1). Pas het meteen toe: de klas noemt een attribuut van trainer dat niet in het verhaal staat (zoals telefoonnummer) en zegt of \"Joris\" een entiteit of een attribuut is (controle 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Slides 9 en 103 min Een entiteit is een soort ding waar je gegevens van bewaart; een attribuut is één gegeven erover. De toets: heeft het zelf gegevens? Een gebeurtenis, zoals een toernooi of een vertoning, is ook een ding (C2.1). Pas het meteen toe: de klas noemt een attribuut van trainer dat niet in het verhaal staat (zoals telefoonnummer) en zegt of \"Joris\" een entiteit of een attribuut is. Geen van beide: Joris is één trainer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Twee entiteiten: lid en team. Ze horen bij elkaar, maar hoeveel? Dat bekijk ik twee keer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Vanaf het lid: bij één lid, hoeveel teams? Elk lid speelt in precies één team. Dus één.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Vanaf het team: bij één team, hoeveel leden? Jeugd 16 heeft Sam, Noor en Ravi. Dus veel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Eén aan de ene kant, veel aan de andere: één-op-veel. In twee zinnen: een lid speelt in één team, en een team heeft veel leden.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 13 Een team heeft één trainer, een trainer kan meer teams hebben. Welk verband? B (één trainer, veel teams) 2 Slide 12 nog eens, met trainer en team"
+        },
+        {
+          "kind": "added",
+          "text": "2 13 Een team heeft één trainer, een trainer mag meerdere teams hebben. Welk verband? B (één trainer, veel teams) 2 Slide 12 nog eens, met trainer en team"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Foute antwoorden:"
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 1: A, B en D zijn gegevens van een lid of team."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 2: C draait de kanten om (laat opdracht 1b zien: Joris heeft twee lijnen). A vergeet dat een team maar één trainer heeft."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 3: A of B kijkt maar één kant op."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 4: B of C kijkt niet welke kant \"veel\" is. D ziet een vertoning niet als ding."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 5: ja bij Sam betekent dat de leerling een exemplaar voor een gegeven aanziet, of een attribuut voor een entiteit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klaar: opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Klaar: opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Wat leerlingen af hebben, kijk je tijdens het rondlopen na. Er komt geen cijfer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 Extra: lid en trainer (antwoord in antwoorden) als je klaar bent als je klaar bent 5"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een klant koopt meer producten, een product wordt door meer klanten gekocht. Welk verband is dat? Zeg het in twee zinnen. (doel 2 en 3: veel-op-veel)"
+        },
+        {
+          "kind": "added",
+          "text": "Een klant koopt meerdere producten, een product wordt door meerdere klanten gekocht. Welk verband is dat? Zeg het in twee zinnen. (doel 2 en 3: veel-op-veel)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.2 Een ER-diagram tekenen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.2 ER-diagram: je database tekenen"
+        }
+      ],
+      "path": "/les/H1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
