@@ -14,7 +14,7 @@
         "uitleg": "De docent die een klas begeleidt. Elke klas heeft één mentor."
       }
     ],
-    "intro": "Je ziet de uitleenlijst van een schoolbieb: elke rij is één uitlening. Klik op **Volgende** en bekijk drie situaties waarin het misgaat.",
+    "intro": "Wat gaat er mis als iets dubbel staat? Je ziet de uitleenlijst van een schoolbieb. Klik op **Start** en bekijk drie situaties.",
     "onderschriften": [
       "De uitleenlijst van de schoolbieb. Let op wat steeds opnieuw terugkomt: de klas en de mentor van een lid, en de schrijver van een boek.",
       "Mevrouw Bakker wordt de nieuwe mentor van 4H. Zes rijen hebben klas 4H, dus je past de mentor op zes plekken aan. Vergeet je er één, dan heeft 4H in de lijst twee mentoren.",
@@ -56,7 +56,7 @@
         "uitleg": "Een kolom met de sleutel van een rij in een andere tabel. Zo hoeft een gegeven maar op één plek te staan."
       }
     ],
-    "intro": "Je ziet weer de uitleenlijst van de schoolbieb. Klik op **Volgende**: eerst zie je welke kolommen bij elkaar horen, dan de losse tabellen, en dan hoe de tabellen naar elkaar verwijzen.",
+    "intro": "Welke kolommen horen bij hetzelfde ding? Je ziet weer de uitleenlijst. Klik op **Start** en zie hoe de lijst wordt geknipt.",
     "onderschriften": [
       "De uitleenlijst van de schoolbieb. Welke kolommen gaan over hetzelfde ding?",
       "De kolommen zijn gekleurd per ding. Nr en datum gaan over de uitlening zelf, lid gaat over het lid, klas en mentor horen bij de klas, en boek en schrijver horen bij het boek.",
@@ -94,7 +94,7 @@
         "uitleg": "Eén soort gegeven in een tabel, zoals het adres. In de bovenste regel staan de namen van de kolommen."
       }
     ],
-    "intro": "Je ziet de bestellingen van een pizzeria: elke rij is één bestelling. Klik op **Volgende** en doe bij elke kolom de test: is dit de ... van de bestelling?",
+    "intro": "Welke kolom hoort niet bij een bestelling? Je ziet de bestellingen van een pizzeria. Klik op **Start** en doe bij elke kolom de test.",
     "opdrachten": [
       {
         "vraag": "Is het adres het adres van de bestelling? Voorspel eerst en klik dan naar de stap met het adres.",

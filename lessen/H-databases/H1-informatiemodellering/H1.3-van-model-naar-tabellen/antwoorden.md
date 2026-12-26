@@ -1,4 +1,4 @@
-# Antwoorden H1.3: Van model naar tabellen
+# Antwoorden H1.3: Van ER-diagram naar tabellen
 
 Tabelnamen staan in het meervoud, zoals in C5 en H1.4 tot en met H1.6 (leden, boeken); een kader (entiteit) staat in het enkelvoud.
 
@@ -89,6 +89,12 @@ Noor (lid 1) staat twee keer, de maandagles (les 1) staat twee keer.
 ## Opdracht 6
 
 Eigen antwoord. Controleer vier dingen: elke entiteit is een tabel met een primaire sleutel, elke één-op-veel lijn heeft de verwijzing in de tabel aan de N-kant, elke veel-op-veel lijn heeft een tussentabel met twee verwijzingen, en de voorbeeldrijen kloppen met de verwijzingen.
+
+## Opdracht 7 (extra)
+
+**a.** (T2) wedstrijden(**wedstrijd_id**, thuisteam_id, uitteam_id, datum, uitslag). `thuisteam_id` en `uitteam_id` verwijzen allebei naar `teams`. Andere namen zijn goed.
+
+**b.** (I) Een team speelt tegen meerdere teams, dus in één cel van `tegenstander_id` moeten meerdere nummers. Dat is veel-op-veel van teams met teams. De datum en de uitslag horen bovendien bij de wedstrijd, niet bij een team.
 
 ## Controlemomenten in de les
 
