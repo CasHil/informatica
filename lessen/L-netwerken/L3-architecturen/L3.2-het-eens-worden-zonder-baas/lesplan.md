@@ -39,7 +39,7 @@ De doelen komen op slide 6, na de kaartverkoop. De klas ontdekt eerst zelf dat "
 | 0:16 | Voordoen: de gedeelde knoop, controle 3 | 9, 10 | Denkt hardop bij twee groepen | Zegt mee |
 | 0:21 | Uitleg: uitval, controle 4 | 11, 12 | Laat knopen uitvallen | Voorspelt |
 | 0:25 | Begeleide inoefening, controle 5 | 13 tot 15 | Doet `meerderheid` voor, `kan_besluiten` samen | Opdracht 1 |
-| 0:32 | Zelfstandig werken | 16 | Loopt rond | Basis 2, 3, 4; verdieping 2, 3, 5 |
+| 0:32 | Zelfstandig werken | 16 | Loopt rond | Basis 2, 3, 4; verdieping 2, 3, 5a, 5b |
 | 0:45 | Afsluiting | 17, 18 | Exit-ticket | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 4 minuten, en de klas zegt mee.
@@ -78,14 +78,7 @@ Minder dan 80% goed? Laat slide 6 van L3.1 zien. Vraag daarna mondeling: "Welke 
 
 **Slide 9, 4 minuten, vier klikken; daarna controle 3 op slide 10.** Vraag vooraf: "Waar passen twee groepen van 2 in een rij van 5?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Drempel 2. Sam heeft ja's van knoop 1 en 2." |
-| 2 | "Noor heeft ja's van knoop 4 en 5. 2 en 2 is 4, en er zijn er 5: het past. Dubbel verkocht." |
-| 3 | "Nu drempel 3. Sam en Noor hebben samen zes knopen nodig, maar er zijn er vijf. Hoe ver ik ze ook uit elkaar zet, het past niet." |
-| 4 | "Knoop 3 zit in allebei de groepen en zegt maar één keer ja. Dus mist een van de twee een ja." |
-
-Vat samen: "Een groep van meer dan de helft raakt elke andere zo'n groep. Daarom kan er maar één meerderheid zijn."
+De zinnen per klik staan in de notities.
 
 **Slide 13 en 14.** Noem bij de code de waarden hardop (n is 5, levend is 3). Bij `meerderheid`: "De helft van 4 is 2, en 2 is niet meer dan de helft. Dus `4 // 2 + 1` is 3." Bij `kan_besluiten`: "De werkende knopen moeten een meerderheid zijn van álle n knopen, niet van de knopen die nog werken."
 
@@ -120,9 +113,9 @@ Wat foute antwoorden betekenen:
 
 **Slide 16, 13 minuten.** Begin pas als controle 4 en 5 goed gingen. Zo niet, doe opdracht 2 klassikaal en kort het zelfstandig werken in tot 8 minuten.
 
-- Wat: basis opdracht 2, 3 en 4; verdieping opdracht 2, 3, 5a en 5b.
+- Wat: basis opdracht 2, 3 en 4; verdieping opdracht 2, 3, 5a en 5b. De leerling kiest zelf.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
-- Hulp: eerst je buur, dan de docent.
+- Hulp: eerst een hint achteraan op het werkblad, dan je buur, dan de docent.
 - Klaar: opdracht 6.
 
 | Opdracht | Inhoud | Basis | Verdieping | Minuten |
@@ -133,15 +126,15 @@ Wat foute antwoorden betekenen:
 | 5 | `pat_kans`: twee knopen willen tegelijk leider zijn | thuis, extra | 5a en 5b in de les, de rest thuis | 5, thuis 8 |
 | 6 | Lees- en schrijfgroepen: R + W > n | extra | thuis | 10 |
 
-Opdracht 3 kost de meeste tijd: elke run duurt een paar seconden. Vraag bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?". Geef geen cijfer. **Huiswerk:** basis wat niet af is, eventueel opdracht 5 (8 minuten); verdieping opdracht 4, 5d, 5e en 6 (20 minuten).
+Opdracht 3 kost de meeste tijd: elke run duurt een paar seconden. Vraag bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 5 "Wat is je volgende stap?". Geef geen cijfer. **Huiswerk:** basis wat niet af is, eventueel opdracht 5 (8 minuten); verdieping opdracht 4, 5c tot en met 5e en 6 (20 minuten). Iedereen heeft thuis Python nodig; wie geen computer heeft, doet opdracht 4 en 6.
 
 ## Afsluiting (exit-ticket)
 
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam:
 
-1. Waarom telt een besluit pas bij een meerderheid van alle knopen, en niet bij de helft? (doel 1; goed: twee meerderheden delen een knoop die maar één keer ja zegt)
-2. Zeven knopen: hoeveel ja's is een meerderheid, en hoeveel knopen mogen uitvallen? (doel 2; goed: 4 en 3)
-3. Zes knopen, drie vallen uit. Kan de groep nog besluiten? Wat gebeurt er? (doel 3; goed: nee, 3 is minder dan 4, dus de kaart blijft vrij)
+1. Waarom moet het een meerderheid van álle knopen zijn, en niet de helft? (doel 1; goed: twee meerderheden delen een knoop die maar één keer ja zegt)
+2. Bij zeven knopen: wat is een meerderheid, en hoeveel knopen mogen uitvallen? (doel 2; goed: 4 en 3)
+3. Van zes knopen vallen er drie uit. Kan de groep nog besluiten? Wat gebeurt er? (doel 3; goed: nee, 3 is minder dan 4, dus de kaart blijft vrij)
 4. Wat snap je nog niet helemaal?
 
 Noteer na de les per vraag het percentage goed. Antwoorden als "een meerderheid is eerlijker" missen de gedeelde knoop; is minder dan 80% vraag 1 goed, begin de volgende les dan met slide 9.
@@ -168,7 +161,8 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit op slide 13: het noemt de knopen en de drempel al.
+- Onderaan het werkblad staan hints.
 - In `materiaal/`: [consensus.py](materiaal/consensus.py) (de simulaties `proef` en `pat_kans`, niet aanpassen) en [knopen.py](materiaal/knopen.py) (het beginbestand). Zet ze per leerling in dezelfde map; Python 3.11 of nieuwer.
 - Papier voor de puzzel op slide 5, wisbordjes en stiften, briefjes voor het exit-ticket.
 - De simulaties gebruiken een vast zaad (`zaad=1`) en 10000 runs, dus iedereen krijgt dezelfde getallen als het antwoordenblad.

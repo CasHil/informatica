@@ -7,9 +7,9 @@ info: Informatica vwo, keuzethema L Netwerken, subdomein L3 Distributie.
 layout: cover
 ---
 
-# Het eens worden zonder baas
+# Hoe computers het eens worden zonder baas
 
-Verdieping voor vwo
+Wie krijgt de laatste kaart? Verdieping voor vwo.
 
 <!--
 Les L3.2, alleen vwo. Vorige les: L3.1 Client-server, peer-to-peer en de cloud. Volgende les in het thema: L4.1 Aanvallen op een netwerk: afluisteren, vervalsen, platleggen.
@@ -23,7 +23,7 @@ clicks: 1
 
 # Eén server valt uit en alles staat stil
 
-Wat is die server? Schrijf de letter op je wisbordje.
+Wat is die server?
 
 <Keuze :opties="['Een peer', 'Een client', 'Een zwakke schakel', 'Een router']" :goed="2" />
 
@@ -40,6 +40,8 @@ layout: statement
 ---
 
 # Eén concertkaart, vijf kopieën van de lijst
+
+Vijf computers, de knopen, bewaren elk een kopie.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Het verhaal: "Er is nog één kaart voor het concert. Vijf computers, we noemen ze knopen, bewaren elk een kopie van de lijst, zodat er geen zwakke schakel is. Sam en Noor willen allebei de kaart."
@@ -68,6 +70,8 @@ layout: statement
 
 # Hoeveel ja's zijn genoeg bij vijf knopen?
 
+Teken vijf cirkels. Elke knoop zegt maar één keer ja. Zoek het kleinste aantal zonder dubbele verkoop.
+
 <!--
 ONTDEKKEN (0:09 tot 0:12). Puzzel in tweetallen op papier: vijf cirkels, Sam en Noor. "Vind het kleinste aantal ja's waarbij Sam en Noor nooit allebei genoeg hebben. Elke knoop zegt maar één keer ja."
 Verwacht: 3. Een snel tweetal probeert 4 en 6 knopen: 3 en 4. Een tweetal legt uit waarom 2 niet werkt (2 en 2 past naast elkaar).
@@ -82,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: waarom een meerderheid veilig is
-- Uitrekenen: meerderheid en uitval bij 7 knopen
-- Voorspellen: kan de groep nog besluiten?
+- Uitleggen waarom een meerderheid veilig is
+- Meerderheid en uitval uitrekenen bij 7 knopen
+- Voorspellen of de groep nog kan besluiten
 
 </Stagger>
 
@@ -103,6 +107,8 @@ clicks: 4
 
 # Een meerderheid is meer dan de helft van álle knopen
 
+Voorspel per rij: hoeveel ja's zijn een meerderheid?
+
 <Voorspel :rijen="[
   { code: 'n = 3', uit: '2', bij: 'meer dan 1,5' },
   { code: 'n = 4', uit: '3', bij: 'meer dan 2' },
@@ -120,7 +126,7 @@ Na de laatste klik zeg ik: "Met een formule: n // 2 + 1. Die schrijven we straks
 clicks: 1
 ---
 
-# 9 knopen: hoeveel ja's is een meerderheid?
+# Bij 9 knopen: wat is een meerderheid?
 
 <Keuze :opties="['4', '5', '6', '9']" :goed="1" />
 
@@ -135,7 +141,7 @@ Wisbordvraag (controle 2b): "Is 2 van 4 knopen een meerderheid, ja of nee?" Goed
 clicks: 4
 ---
 
-# Twee meerderheden delen altijd een knoop
+# Passen twee groepen naast elkaar?
 
 <Overlap />
 
@@ -183,7 +189,7 @@ Waarom álle knopen en niet de knopen die werken? Stel dat het netwerk in tweeë
 clicks: 1
 ---
 
-# 6 knopen: hoeveel mogen er uitvallen?
+# Bij 6 knopen: hoeveel mogen er uitvallen?
 
 <Keuze :opties="['2', '3', '4', '1']" :goed="0" />
 
@@ -237,11 +243,11 @@ clicks: 1
 
 Hoeveel procent dubbel verkocht? Schrijf twee getallen op je wisbordje.
 
-<div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-forest); font-weight: 700">
+<v-click>
 
-Drempel 2: ongeveer 63%. Drempel 3: 0%.
+**Drempel 2: ongeveer 63%. Drempel 3: 0%.**
 
-</div>
+</v-click>
 
 <!--
 CONTROLE 5 (0:30 tot 0:32). Iedereen draait knopen.py en past de laatste regel aan, eerst proef(5, 2), dan proef(5, 3). Op mijn teken tegelijk omhoog.
@@ -254,34 +260,30 @@ Heeft minder dan 80% het goed, dan doe ik slide 4, klik 4 en 5 nog eens.
 
 # Werk nu zelf verder
 
-- Basis: opdracht 2, 3, 4
-- Verdieping: opdracht 2, 3, 5
+- Basis: doe 2, 3 en 4
+- Verdieping: doe 2, 3, 5a, 5b
 - Eerst twee minuten alleen, zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Eerst een hint, dan je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? 6. Thuis basis: de rest. Thuis verdieping: 4, 5c-e en 6.
 
 <Timer :minuten="13" />
 
 <!--
 ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Anders doe ik opdracht 2 klassikaal en kort ik de tijd in tot 8 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achteraan op het blad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 5 (patstelling) is voor de verdieping; opdracht 6 (lees- en schrijfgroepen) is extra.
-Huiswerk: basis wat niet af is, plus eventueel opdracht 5 (ongeveer 8 minuten); verdieping opdracht 4, 5d, 5e en 6 (ongeveer 20 minuten).
+Huiswerk: basis wat niet af is, plus eventueel opdracht 5 (ongeveer 8 minuten); verdieping opdracht 4, 5c tot en met 5e en 6 (ongeveer 20 minuten).
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
-1. Waarom een meerderheid van álle knopen?
-2. 7 knopen: wat is de meerderheid, en hoeveel mogen er uitvallen?
-3. 6 knopen, 3 uitgevallen: kan de groep nog besluiten?
+1. Waarom moet het een meerderheid van álle knopen zijn?
+2. Bij 7 knopen: wat is een meerderheid, en hoeveel mogen uitvallen?
+3. Van 6 knopen vallen er 3 uit. Kan de groep nog besluiten?
 4. Wat snap je nog niet helemaal?
 
 <!--
