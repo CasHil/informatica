@@ -7,9 +7,9 @@ info: Informatica havo/vwo, eindproject kern.
 layout: cover
 ---
 
-# Afmaken en opruimen
+# Eindproject 9: afmaken en opruimen
 
-Eindproject, les 9: bouwronde 4
+Het werkt bij jou. Werkt het ook bij Dewi?
 
 <!--
 VOORAF. Les P.9. Vorige les: bouwronde 3 (P.8). Volgende les: testen met echte gebruikers (P.10).
@@ -82,9 +82,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Benoemen: wat na bevriezen nog mag
-- Opruimen: per stap alle tests noteren
-- Schrijven: een README die een ander test
+- Zeggen wat na het bevriezen nog mag
+- Code opruimen, met tests na elke stap
+- Een README schrijven en laten testen
 
 </Stagger>
 
@@ -101,7 +101,7 @@ Koppeling aan de beoordeling: de opgeruimde code, de README en de bevroren lijst
 - Bevriezen: geen nieuwe functies meer
 - Wel: fouten herstellen
 - Wel: opruimen en de README
-- Niet af? Bekend gebrek
+- Niet af? Noem het een bekend gebrek
 
 <!--
 UITLEG stap 1 (0:06 tot 0:07). Eén idee: bevriezen, dat is afspreken wat er niet meer bij komt. Wat er niet bij komt: geen nieuwe regels over versiebeheer.
@@ -129,7 +129,7 @@ Heeft minder dan 80% het goed, laat dan slide 7 nog eens zien, de eerste twee re
 clicks: 4
 ---
 
-# Eén stap, dan alle tests. Faalt er één? Draai terug
+# Eén stap, dan alle tests
 
 <script setup>
 const g = [{ t: 'bestel() == ["melk"]', s: 'goed' }, { t: 'verkoop("cola", 26) meldt cola', s: 'goed' }, { t: 'bestel() == ["melk", "cola"]', s: 'goed' }]
@@ -211,7 +211,7 @@ def bestel():
 ]
 </script>
 
-<Vangnet :standen="standenO" :maat="12" kolommen="minmax(0, 1.4fr) minmax(0, 1fr)" />
+<Vangnet :standen="standenO" :maat="14" kolommen="minmax(0, 1.4fr) minmax(0, 1fr)" />
 
 <!--
 VOORDOEN, hardop denken (0:08 tot 0:11). Eén idee: opruimen is herschrijven (D2.5) en dezelfde vijf vragen (D1.20). Wat er niet bij komt: geen nieuwe soorten opruimen.
@@ -247,6 +247,8 @@ Heeft minder dan 80% het goed, laat dan slide 9 nog eens zien, klik 2 en 3.
 - Hoe start je het?
 - Hoe doe je de hoofdtaak?
 - Wat kan het nog niet?
+
+README: een tekstbestand met uitleg voor de gebruiker.
 
 <!--
 UITLEG stap 3 (0:12 tot 0:13). Eén idee: een README schrijf je voor iemand die jouw product niet kent. Wat er niet bij komt: geen uitleg van de code (dat is voor vwo een apart stuk), geen mooie opmaak.
@@ -298,11 +300,11 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 11: ik zeg de vier vra
 
 ---
 
-# Staand overleg, dan bevriezen
+# Stand-up, dan bevriezen
 
 1. Wat is af? Wat staat nog open?
-2. Vergelijk schatting en werkelijke tijd
-3. Open en niet blokkerend: bekend gebrek
+2. Opdracht 1: schatting tegen werkelijke tijd
+3. Opdracht 2: de bevroren lijst
 4. Hand omhoog: aftekenen
 
 <Timer :minuten="7" />
@@ -321,8 +323,10 @@ Ik hoor vaak: "nog één kleine functie". Dan zeg ik: "Staat het op de lijst? Da
 
 1. Eerst alle tests groen
 2. Eén opruimstap, dan alle tests
-3. Vijf vragen over namen en commentaar
-4. Oude bestanden weg
+3. Loop de vijf vragen langs
+4. Oude bestanden in de map oud
+
+Opdracht 3. Vwo ook 3c.
 
 <Timer :minuten="12" />
 
@@ -344,6 +348,8 @@ Om 0:30 zeg ik: "Nog vier minuten opruimen. Wat niet lukt, is huiswerk."
 2. Controleer elke regel die je typt
 3. Een andere groep test hem
 4. Hand omhoog: aftekenen
+
+Opdracht 4 en 5. Thuis: verwerken en afmaken.
 
 <Timer :minuten="11" />
 

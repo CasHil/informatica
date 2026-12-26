@@ -74,9 +74,13 @@ Voer de tests uit met: python test_voorraadhulp.py
 Wijzig je iets? Eerst alle tests, daarna pas vastleggen.
 ```
 
-## Opdracht 5, 6 en 7
+## Opdracht 5 en 6
 
 Eigen antwoord. Bij opdracht 5 heeft elk punt een besluit; het product herstel je alleen als de fout de hoofdtaak blokkeert. Bij opdracht 6 staan er namen en een moment.
+
+## Opdracht 7 (extra)
+
+(I) Eigen antwoord. Voorbeeld bij de voorraadhulp: verander in `is_bijna_op` de `<` in `<=`. Alle drie de tests blijven groen, want geen enkel aantal is precies 5. De nieuwe test: verkoop 25 cola, zodat er 5 over zijn; `bestel()` moet dan `["melk"]` blijven. Goed is elke verandering die het gedrag echt verandert, met een test die daarna faalt.
 
 ## Controlemomenten
 
