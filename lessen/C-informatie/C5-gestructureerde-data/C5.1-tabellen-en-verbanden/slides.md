@@ -12,8 +12,8 @@ layout: cover
 Waar bewaar je alle cijfers?
 
 <!--
-Les C5.1. Vorige les in dit domein: C3.2 (representaties vergelijken). Volgende les: C5.2 (SELECT en WHERE).
-Klaarleggen: wisbordjes en stiften, werkblad C5.1 (één per leerling, met de drie tabellen en de platte lijst op papier), exit-tickets.
+Les C5.1. Vorige les in dit domein: C3.2 De beste vorm voor je gegevens kiezen. Volgende les: C5.2 (SELECT en WHERE).
+Klaarleggen: wisbordjes en stiften, werkblad C5.1 (één per leerling, opdracht 1 op een eigen blad), exit-tickets.
 -->
 
 ---
@@ -68,7 +68,7 @@ Hoeveel regels pas je aan in de lijst op je werkblad?
 
 <!--
 ONTDEKKEN (0:04 tot 0:08). Werkblad opdracht 1: de platte lijst van alle 24 cijfers, met naam, woonplaats, vak, docent en cijfer op elke regel.
-Deel het werkblad uit. In tweetallen, 3 minuten: turf de regels met Sam (opdracht 1a). Antwoord opschrijven, nog niets zeggen.
+Deel alleen het blad met opdracht 1 uit. In tweetallen, 3 minuten: turf de regels met Sam (opdracht 1a). Antwoord opschrijven, nog niets zeggen.
 Ik zeg nog niets over tabellen of sleutels. Loop rond: wie telt er 3? (cijfer 19 uit november staat onderaan.)
 -->
 
@@ -116,7 +116,7 @@ ONTDEKKEN (0:11 tot 0:12). Drie lijsten in plaats van één: leerlingen, vakken 
 Sam verhuizen: 1 plek. Smit vervangen: 1 plek. Samen 2 in plaats van 14.
 Voorspel eerst in tweetallen, 1 minuut: "Hoe weet je nu welk cijfer bij wie hoort? Er staat geen naam meer in de cijferlijst." Laat ze het nummer zelf vinden.
 De klas let op de plek waar Sam en Wiskunde nu staan en op de kolommen met nummers. Een leerling verklaart waarom twee aanpassingen genoeg zijn.
-In de cijferlijst staat maar een stukje (8 van de 24 cijfers); de hele tabel staat op het werkblad.
+In de cijferlijst staat maar een stukje (8 van de 24 cijfers); de hele tabel krijgen ze straks op het werkblad.
 -->
 
 ---
@@ -175,6 +175,7 @@ const stappen = [
 <TabelSpoor :tabel="klein" :code="true" :stappen="stappen" />
 
 <!--
+Deel nu de rest van het werkblad uit, met de drie tabellen.
 UITLEG stap 1 (0:14 tot 0:17). Eén nieuw idee: de woorden rij en kolom, op iets wat ze al kennen uit D1.17.
 Klik 1: "Welke dictionary is dit? Index 1. In de tabel: de rij van Noor." Klik 2: "Welke sleutel? voornaam. In de tabel: de kolom." Klik 3: de cel, het snijpunt: precies wat leerlingen[1]["voornaam"] in Python doet.
 Een tabel is dus geen nieuw ding: het is een lijst van dictionaries, op papier netjes onder elkaar gezet. Je ziet maar een stukje van de tabel (3 rijen, 3 kolommen).

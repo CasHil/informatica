@@ -45,6 +45,8 @@ Dit is dezelfde school, maar nu staat alles in één lijst. Elke regel is één 
 
 ..................................................................
 
+<div style="page-break-before: always"></div>
+
 ## De drie tabellen
 
 Bij de opdrachten hierna gebruik je deze drie tabellen.
@@ -209,14 +211,14 @@ print(cijfers[0])
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Kijk eerst alleen in de kolom voornaam. Lees tot en met de laatste regel.
-- **Opdracht 1, hint 2.** Bij b: elke regel met Wiskunde heeft docent Smit. Tel die regels.
+- **Opdracht 1, hint 2.** Bij b: in welke kolom zie je of een regel bij wiskunde hoort?
 - **Opdracht 2, hint 1.** Zoek eerst de rij van het cijfer in de tabel cijfers. Welke twee nummers staan daar?
 - **Opdracht 2, hint 2.** Bij cijfer 11 is leerling_id 4. Zoek 4 op in de tabel leerlingen.
 - **Opdracht 3, hint 1.** Doe dezelfde stappen als bij opdracht 2: nummer pakken, sleutel zoeken, rij lezen.
 - **Opdracht 3, hint 2.** Bij b: loop de kolom leerling_id van cijfers af en zoek elke 2.
 - **Opdracht 4, hint 1.** Over welke drie soorten dingen wil de bibliotheek iets bewaren?
-- **Opdracht 4, hint 2.** Maak eerst de tabel leden: lid_id, naam, woonplaats. Welke twee heb je nog nodig?
+- **Opdracht 4, hint 2.** Kijk bij c naar de uitlening. Met welke nummers wijs je het lid en het boek aan?
 - **Opdracht 5, hint 1.** In welke tabel staat de woonplaats van een lid? Hoe vaak staat het lid daarin?
 - **Opdracht 5, hint 2.** Bij b: probeer bij die uitlening het lid op te zoeken. Wat vind je?
 - **Opdracht 6, hint 1.** Elke regel van de lijst is een dictionary. Gebruik de sleutel `"leerling_id"`.
-- **Opdracht 6, hint 2.** Bij d: kijk of één leerling voor één vak meer dan één cijfer heeft.
+- **Opdracht 6, hint 2.** Bij d: zoek twee rijen met dezelfde leerling en hetzelfde vak. Waarin verschillen ze?

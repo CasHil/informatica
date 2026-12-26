@@ -70,14 +70,14 @@ Vraag daarna, mondeling: "Je zet in een dictionary twee keer dezelfde sleutel. W
 
 **Slides 4 tot 7, 9 minuten.** Zeg tot slide 9 niets over "primaire sleutel" of "verwijzing". Het woord tabel mag.
 
-1. Slide 4: deel het werkblad uit. Werkblad opdracht 1a in tweetallen: "Sam verhuist naar Bunnik. Bij welke regels pas je de woonplaats aan?"
+1. Slide 4: deel alleen het blad met opdracht 1 uit. Werkblad opdracht 1a in tweetallen: "Sam verhuist naar Bunnik. Bij welke regels pas je de woonplaats aan?"
 2. Slide 5: klik 1 toont de vier regels van Sam, klik 2 de tien regels van docent Smit. Samen 14. Vraag: "Wat gebeurt er als je er één vergeet?" Laat een leerling zeggen dat de lijst zichzelf dan tegenspreekt.
 3. Slide 6: dezelfde school in drie lijsten. Sam en Wiskunde staan er nog maar één keer in. Vraag in tweetallen: "Hoe weet je dan welk cijfer bij wie hoort?"
 4. Slide 7: een leerling zegt de ontdekking in eigen woorden: een nummer wijst naar de juiste rij.
 
 Helpende vragen: "Wat staat hier steeds opnieuw?" en "Wat zou je in plaats daarvan in de cijferlijst zetten?"
 
-Op slide 9 zet je de tabel naast de lijst van dictionaries uit D1.17: een rij is een dictionary, een kolom is een sleutel. Op slide 11 noem je de sleutel uit C3.2 die voor elk ding anders moet zijn.
+Op slide 9 deel je de rest van het werkblad uit. Daar zet je de tabel naast de lijst van dictionaries uit D1.17: een rij is een dictionary, een kolom is een sleutel. Op slide 11 noem je de sleutel uit C3.2 die voor elk ding anders moet zijn.
 
 ## Voordoen (hardop denken)
 
