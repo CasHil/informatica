@@ -124,9 +124,9 @@ Taal: Python.
 | B3.5 | [Wat een eindige automaat niet kan](lessen/B-grondslagen/B3-automaten/B3.5-wat-een-automaat-niet-kan/lesplan.md) | B3 | v |
 | B4.1 | [Wat is een grammatica?](lessen/B-grondslagen/B4-grammaticas/B4.1-een-taal-met-regels/lesplan.md) | B4 | hv |
 | B4.2 | [Woorden maken met een grammatica: afleiden en ontleedbomen](lessen/B-grondslagen/B4-grammaticas/B4.2-afleiden-en-ontleedbomen/lesplan.md) | B4 | hv |
-| B4.3 | [Syntaxdiagrammen en BNF](lessen/B-grondslagen/B4-grammaticas/B4.3-syntaxdiagrammen-en-bnf/lesplan.md) | B4 | hv |
-| B4.4 | [Reguliere expressies](lessen/B-grondslagen/B4-grammaticas/B4.4-reguliere-expressies/lesplan.md) | B4, B3 | hv |
-| B4.5 | [Grammatica en automaat: twee kanten van één taal](lessen/B-grondslagen/B4-grammaticas/B4.5-grammatica-en-automaat/lesplan.md) | B4, B3 | v |
+| B4.3 | [Een grammatica opschrijven: syntaxdiagram en BNF](lessen/B-grondslagen/B4-grammaticas/B4.3-syntaxdiagrammen-en-bnf/lesplan.md) | B4 | hv |
+| B4.4 | [Reguliere expressies: tekst zoeken met een patroon](lessen/B-grondslagen/B4-grammaticas/B4.4-reguliere-expressies/lesplan.md) | B4, B3 | hv |
+| B4.5 | [Grammatica en automaat vergelijken](lessen/B-grondslagen/B4-grammaticas/B4.5-grammatica-en-automaat/lesplan.md) | B4, B3 | v |
 
 ### C: Informatie (16 lessen)
 

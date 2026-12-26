@@ -1,4 +1,4 @@
-# Lesplan B4.3: Syntaxdiagrammen en BNF
+# Lesplan B4.3: Een grammatica opschrijven: syntaxdiagram en BNF
 
 Loop met je vinger door een diagram en schrijf op wat je onderweg tegenkomt: zo maken de leerlingen hun eerste woorden. Neem je de lus nog een keer, dan wordt het woord langer. Ze zien dat het diagram en de regels uit de vorige lessen hetzelfde zeggen, en schrijven die regels ook in BNF. Daarna lezen ze een stukje uit de echte documentatie van Python en beslissen ze welke getallen geldig zijn.
 
@@ -10,8 +10,8 @@ Loop met je vinger door een diagram en schrijf op wat je onderweg tegenkomt: zo 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B4.2 Afleiden en ontleedbomen |
-| **Volgende les** | B4.4 Reguliere expressies |
+| **Vorige les** | B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen |
+| **Volgende les** | B4.4 Reguliere expressies: tekst zoeken met een patroon |
 | **Voorkennis** | grammatica, regel, terminal, nonterminal, startsymbool, een regel die zichzelf noemt maakt oneindig veel woorden (B4.1); afleiding en ontleedboom, een woord zonder boom is geen woord (B4.2); Python geeft een SyntaxError bij `007` (B4.1, slide 17) |
 
 B4.4 gebruikt de regel `decinteger ::= nonzerodigit digit* | "0"+` letterlijk zoals hij op slide 12 staat; verander hem dus niet. Vwo-opdracht 6c is een voorproefje dat B4.5 ophaalt.
@@ -58,11 +58,13 @@ Daarna, mondeling:
 - "We schreven regels met een pijl. Hoe kun je ze nog meer laten zien?" Laat twee leerlingen gokken. Je zoekt: tekenen.
 - "Wat is het verschil tussen een SyntaxError en een NameError?" Een SyntaxError gaat over de vorm, een NameError komt pas bij het uitvoeren. Dat heb je op slide 13 nodig.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3 tot 5 | Een lus in een diagram is een regel die zichzelf noemt | BNF, de namen ovaal en rechthoek |
+| 0 | 3 tot 5 | Een lus in een diagram kun je schrijven als regel die zichzelf noemt | BNF, de namen ovaal en rechthoek |
 | 1 | 7 | Ovaal is een terminal, rechthoek een nonterminal | Lussen opschrijven |
 | 2 | 9 en 10 | BNF: `<...>`, `::=`, aanhalingstekens, `\|`, en de lus als regel die zichzelf noemt | `*` en `+` |
 | 3 | 12 en 13 | `*` is nul of meer keer, `+` één of meer keer; zo staat het getal van Python in de documentatie | Underscores, hex, binair |
@@ -71,7 +73,7 @@ Daarna, mondeling:
 
 1. Slide 3: het diagram van de Somtaal. Tweetallen, 3 minuten: kom links binnen, volg de pijlen en schrijf op wat je tegenkomt. Maak het kortste woord, een woord met twee plussen, en een woord dat erop lijkt maar niet kan. Vraag: "Wat doet die lus?"
 2. Slide 4: laat voorspellen welk woord je krijgt als je de lus twee keer neemt. Klik: het woord groeit tot 3+4+5. Geel is waar je nu bent.
-3. Slide 5: "Een lus is een regel die zichzelf noemt": SOM → CIJFER + SOM uit B4.1, nu als tekening. Noem de tekening een syntaxdiagram.
+3. Slide 5: "Een lus kun je schrijven als regel die zichzelf noemt": SOM → CIJFER + SOM uit B4.1, nu als tekening. Noem de tekening een syntaxdiagram.
 
 **Slides 12 en 13, 4 minuten.** Dit is de echte regel voor een geheel getal uit de documentatie van Python, zonder underscores. "Een decinteger is een nonzerodigit gevolgd door nul of meer digits, of een of meer nullen." Loop op slide 13 de weg voor 700, één klik per stap. Laat dan voorspellen: "Welke weg neem ik voor 007?" Er is geen weg, dus Python geeft een SyntaxError. Typ `007`, `700` en `000` eventueel in Python om het te laten zien.
 
@@ -79,16 +81,11 @@ Daarna, mondeling:
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 4 minuten: van diagram naar BNF.**
+**Slide 9, 4 minuten: van diagram naar BNF.** Eerst het bovenste diagram: één weg, dus alles in dezelfde volgorde. Na de klik het onderste: twee wegen, dus `|`.
 
-| Moment | Wat je zegt |
-| --- | --- |
-| Links, het diagram | "Eén weg: eerst een letter, dan een cijfer, dan nog een cijfer. Ik schrijf het in dezelfde volgorde op." |
-| Links, de BNF | "Nonterminals zet ik tussen punthaken. ::= betekent 'bestaat uit'. Het is dezelfde regel als PLEK → LETTER CIJFER CIJFER." |
-| Klik, rechts het diagram | "Hier zijn twee wegen. Een woord kiest er één: plus of min." |
-| Klik, rechts de BNF | "Een terminal zet ik tussen aanhalingstekens. Twee wegen schrijf ik met een streepje: dat lees je als 'of'." |
+**Slide 10, 2 minuten: de lus als BNF.** In deze regel teken je geen lus: de regel noemt zichzelf. Klik: `<som> ::= <cijfer> | <cijfer> "+" <som>`.
 
-**Slide 10, 2 minuten: de lus als BNF.** "In tekst bestaat geen lus. De regel noemt zichzelf: een som is een cijfer, of een cijfer, een plus en weer een som." Klik: `<som> ::= <cijfer> | <cijfer> "+" <som>`.
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -128,8 +125,9 @@ Op de slide staat:
 
 - Havo: opdracht 3, 4 en 5. Vwo: opdracht 3c, 4 en 6.
 - De eerste twee minuten werk je alleen.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan je buur, dan ik.
 - Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.
+- Thuis havo: 3b, 4b en 5b. Vwo: 4b en 6c.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -141,13 +139,13 @@ Op de slide staat:
 | 6 | Haakjes | extra | in de les, 6 min. (a en b); c thuis |
 | 7 | Python zelf testen (computer) | extra | extra |
 
-Wie bij moment 4 onder de 80% zat, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
+Huiswerk, ongeveer 10 minuten: havo 3b, 4b en 5b; vwo 4b en 6c. Wie bij moment 4 onder de 80% zat, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
 **Slide 17, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur. Het diagram met de komma van moment 1 staat op de slide.
 
-1. Laat in het diagram zien hoe je 4,2,9 maakt. (doel 1)
+1. Schrijf op waar je langskomt als je 4,2,9 maakt, in de goede volgorde. (doel 1)
 2. Schrijf dat diagram als BNF. (doel 2; `<lijst> ::= <cijfer> | <cijfer> "," <lijst>`, of met `*`)
 3. Is 0042 een decinteger? Leg uit. (doel 3; nee: het begint met een nul, maar daarna staat een cijfer dat geen nul is)
 
@@ -168,7 +166,7 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 2 op een regel zon
 | --- | --- | --- | --- | --- |
 | Syntaxdiagram | syntaxdiagram | Een tekening van de regels, waarin je een weg van links naar rechts loopt | Het diagram met de lus en de plus | Een stroomschema met ja-nee-vragen |
 | BNF | BNF | Een schrijfwijze voor regels met `<naam>`, `::=`, aanhalingstekens en `\|` | `<teken> ::= "+" \| "-"` | `TEKEN → + \| -` (de schrijfwijze van B4.1) |
-| Lus | lus | Een stuk dat je zo vaak kunt herhalen als je wilt; in BNF een regel die zichzelf noemt | `<som> ::= <cijfer> \| <cijfer> "+" <som>` | Eén keer een cijfer |
+| Lus | lus | Een stuk dat je zo vaak kunt herhalen als je wilt; in BNF schrijf je het met een regel die zichzelf noemt, of met `*` of `+` | `<som> ::= <cijfer> \| <cijfer> "+" <som>` | Eén keer een cijfer |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
@@ -177,8 +175,8 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 2 op een regel zon
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 15: bovenaan staat wat de klas eerst zelf ontdekt.
+- Een wisbordje en stift per leerling, en een briefje per leerling voor het exit-ticket.
 - Een computer met Python, op het scherm dat de klas ziet, om bij slide 13 `007`, `700` en `000` in te typen.
 - Bron: de regel voor `decinteger` is vereenvoudigd uit de Python Language Reference, "Lexical analysis", "Integer literals" (https://docs.python.org/3/reference/lexical_analysis.html#integer-literals, geraadpleegd 7 december 2026). De echte regel staat ook underscores toe en zet de nullen apart in `zerointeger`. De vereenvoudigde regel is met Python getoetst voor alle rijtjes cijfers tot lengte 4: geen verschillen.
 - De foutmelding bij `007` (`leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers`) is die van Python 3.11 en nieuwer; in oudere versies kan de tekst afwijken.

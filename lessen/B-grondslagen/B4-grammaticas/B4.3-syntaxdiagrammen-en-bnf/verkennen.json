@@ -26,7 +26,7 @@
       "Nog een keer de lus langs het plusteken: `3+4+`. Weer moet er een cijfer volgen.",
       "Weer door `cijfer`, nu met de `5`. Het woord is `3+4+5`. Je hebt twee keer de lus genomen. Nu ga je naar rechts, de uitgang uit."
     ],
-    "intro": "Dit syntaxdiagram beschrijft sommen zoals `3+4+5`: een cijfer, en daarna zo vaak je wilt een plusteken met een nieuw cijfer. Je loopt van links naar rechts langs de pijlen. Klik op **Volgende**: geel is waar je nu bent, en onder het diagram groeit het woord.",
+    "intro": "Welk woord krijg je als je twee keer rondgaat? Dit syntaxdiagram beschrijft sommen. Klik op **Start** en daarna op **Volgende**: geel is waar je bent.",
     "opdrachten": [
       {
         "vraag": "Welk woord staat er na alle stappen? Hoe vaak liep je door de lus?",
@@ -76,7 +76,7 @@
       "Nu door `digit`, hier met een `0`. Het woord is `70`. De lus eronder laat zien dat er nog meer cijfers mogen volgen.",
       "Weer door `digit`, nog een `0`: het woord is `700`. Je hebt de lus één keer gebruikt. Daarna mag je naar rechts, de uitgang uit."
     ],
-    "intro": "Een geheel getal in Python mag alleen met een nul beginnen als het helemaal uit nullen bestaat: `700` en `000` mogen, `007` niet. Het diagram heeft daarvoor twee wegen: boven voor getallen die met 1 tot en met 9 beginnen, onder voor alleen nullen. Klik op **Volgende** om `700` te maken.",
+    "intro": "Welke weg door het diagram maakt het getal `700`? Boven begin je met 1 tot en met 9, onder staan alleen nullen. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Welke weg neem je voor 700, de bovenste of de onderste?",
