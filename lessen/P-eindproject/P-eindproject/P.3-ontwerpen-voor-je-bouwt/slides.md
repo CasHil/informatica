@@ -109,7 +109,7 @@ clicks: 4
 <p v-click="4"><b>voorbeeld:</b> tel_komers(spelers) geeft 2</p>
 
 <!--
-UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de kaart uit D1.19 krijgt twee dingen erbij. "Eruit" zegt het soort (getal, tekst, lijst, niets). En er staat een voorbeeld met echte waarden bij.
+UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de kaart uit D1.19 krijgt twee dingen erbij. "Eruit" zegt het soort (getal, tekst, lijst, waar of niet waar (True of False), niets). En er staat een voorbeeld met echte waarden bij.
 "Met deze kaart kan Daan zijn functie schrijven zonder Yara's code te lezen. En Yara weet wat ze moet teruggeven."
 Bij een functie die alleen iets laat zien, staat: eruit: niets, laat zien (D1.11).
 Daarna meteen CONTROLE 1.
@@ -266,8 +266,8 @@ Thuis: bladen afmaken en inleveren. Vwo ook: de vwo-vragen.
 <Timer :minuten="13" />
 
 <!--
-ZELFSTANDIG WERKEN, in de groep (0:32 tot 0:45). Begin pas als controle 2 tot en met 4 goed gingen. Werkblad blad 5 tot en met 9 (blad 9 is de controle in de laatste vier minuten). Elk groepslid kiest een eigen onderdeel; in de laatste vier minuten wisselen ze en lezen ze elkaars werk: past mijn kaart bij jouw functie, past jouw schets bij mijn gegevens?
-Ik zeg de zes punten: wat (blad 5 tot en met 9, elk een eigen deel), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik lees het ontwerp na de les; wat niet af is, is huiswerk) en klaar (de extra opdracht onderaan het werkblad).
+ZELFSTANDIG WERKEN, in de groep (0:32 tot 0:45). Begin pas als controle 2 tot en met 4 goed gingen. Werkblad blad 5 tot en met 9 (blad 9 is de controle in de laatste vier minuten). Eén leerling doet blad 5 en 8, één blad 6, de rest verdeelt de kaarten van blad 7; eerst spreken ze samen het voorbeeld van blad 5 af. In de laatste vier minuten wisselen ze en lezen ze elkaars werk: past mijn kaart bij jouw functie, past jouw schets bij mijn gegevens?
+Ik zeg de zes punten: wat (blad 5 tot en met 9, verdeeld over de groep), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik lees het ontwerp na de les; wat niet af is, is huiswerk) en klaar (de extra opdracht onderaan het werkblad).
 Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan blad 5. Ik vraag "Hoe controleer je dat de buurgroep deze kaart kan gebruiken?" of "Waar staat het antwoord op de derde vraag?".
 Ik loop langs en kijk: heeft elke moet-eis een functie? Staat er bij elke kaart een voorbeeld? Klopt de eruit-kolom met wat de aanroeper nodig heeft?
 Wat niet af is, is huiswerk. De gegevens en de functiekaarten zijn het belangrijkst: zonder die twee gaat mijlpaal 3 niet door.

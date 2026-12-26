@@ -16,7 +16,7 @@ Yara en Daan schrijven allebei een functie die goed werkt. Ze voegen ze samen en
 
 **Aanname over de buren.** De groepen hebben een eisenlijst uit P.2 met vier tot zes moet-eisen. Een groep zonder eisenlijst ontwerpt vandaag met Noors vier moet-eisen uit P.2 (reacties invoeren, tonen wie komt, melden of er genoeg spelers zijn, bewaren in een bestand). E1.1 heeft de drie lagen behandeld. P.4 verdeelt de taken met dit ontwerp.
 
-**Het project.** Deze les levert mijlpaal 3 op, het ontwerp (onderdeel 3 van het eindproject, 10 procent, samen). Lees het buiten de les en geef schriftelijk terugkoppeling.
+**Het project.** Deze les levert mijlpaal 3 op, het ontwerp (onderdeel 3 van het eindproject, 10 procent, samen). Lees het buiten de les en geef schriftelijk terugkoppeling. Elke groep levert een foto van blad 5 tot en met 9 in; het papier blijft bij de groep. Je geeft je reactie terug aan het begin van de volgende les, of anders een les later.
 
 ## Leerdoelen
 
@@ -41,7 +41,7 @@ Dit is een projectles: er komt geen Python bij en niemand typt.
 | 0:16 | Voordoen en controle 2 | 9 en 10 | Een schets met de drie vragen | Zegt de vraag mee, schrijft een letter op |
 | 0:21 | Voordoen en controle 3 | 11 en 12 | Het product in drie lagen | Zegt de laag, schrijft een letter op |
 | 0:27 | Begeleide inoefening, controle 4 | 13 | Laat kaarten ruilen met de buurgroep | Schrijft een kaart en een aanroep |
-| 0:32 | Zelfstandig werken | 14 | Loopt langs, let op voorbeelden | Blad 5 tot en met 9, elk een eigen blad |
+| 0:32 | Zelfstandig werken | 14 | Loopt langs, let op voorbeelden | Blad 5 tot en met 9, verdeeld |
 | 0:45 | Afsluiting | 15 en 16 | Exit-ticket, huiswerk | Vult het briefje alleen in |
 
 Het langste stuk uitleg achter elkaar is het voordoen van de lagen op slide 11: 4 minuten, met een gok vooraf.
@@ -131,7 +131,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 14, 13 minuten, in de groep.** Begin pas als moment 2 tot en met 4 goed gingen; herhaal anders eerst moment 4 klassikaal. Elk groepslid neemt een eigen blad; de laatste 4 minuten lezen ze elkaars werk (blad 9).
+**Slide 14, 13 minuten, in de groep.** Begin pas als moment 2 tot en met 4 goed gingen; herhaal anders eerst moment 4 klassikaal. Eén leerling doet blad 5 en 8, één blad 6, de rest verdeelt de kaarten van blad 7; ze spreken eerst samen het voorbeeld van blad 5 af. De laatste 4 minuten lezen ze elkaars werk (blad 9).
 
 | Blad | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ Wat een fout antwoord betekent:
 | 8 | Het product in drie lagen | 3 | in de les | in de les; de drie situaties thuis |
 | 9 | Past alles? | 4 | samen | samen |
 
-De eerste twee minuten werkt iedereen zonder hulp. In een groep van drie neemt één leerling blad 5 en 8. Wat niet af is, is huiswerk; wie klaar is, doet de extra opdracht onderaan het werkblad.
+De eerste twee minuten werkt iedereen zonder hulp. Wat niet af is, is huiswerk; wie klaar is, doet de extra opdracht onderaan het werkblad.
 
 Wie bij moment 2, 3 of 4 fout zat, begint met jou aan blad 5. Vraag bij blad 7: "Kan de buurgroep deze kaart gebruiken?" en bij blad 6: "Waar staat het antwoord op de derde vraag?"
 

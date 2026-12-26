@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Groepsleden: ............................................................................
 
-Leg je eisenlijst van P.2 op tafel. Blad 5 tot en met 9 samen zijn mijlpaal 3: het ontwerp. Elk groepslid neemt een eigen blad.
+Leg je eisenlijst van P.2 op tafel. Blad 5 tot en met 9 samen zijn mijlpaal 3: het ontwerp. Eén leerling doet blad 5 en 8, één blad 6, de rest verdeelt de kaarten van blad 7. Spreek eerst samen het voorbeeld van blad 5 af.
 
 ## Oefenen: functiekaarten
 
@@ -63,7 +63,7 @@ Zet een V bij elke vraag die de schets beantwoordt. Staat er geen V? Verbeter da
 
 Schrijf minstens één kaart per moet-eis. Een groepsgenoot moet de functie kunnen gebruiken met alleen deze kaart.
 
-| naam | erin (met het soort) | eruit (met het soort: getal, tekst, lijst, niets) | voorbeeld met echte waarden | bij welke eis? |
+| naam | erin (met het soort) | eruit (met het soort: getal, tekst, lijst, waar of niet waar (True of False), niets) | voorbeeld met echte waarden | bij welke eis? |
 | --- | --- | --- | --- | --- |
 | | | | | |
 | | | | | |
@@ -129,7 +129,7 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 
 - Maak de bladen af die nog niet af zijn (ongeveer 25 minuten).
 - Vwo: een randgeval bij elke kaart, de tweede structuur met je keuze en de drie situaties bij de lagen (ongeveer 5 minuten extra).
-- Lever blad 5 tot en met 9 samen in. Je docent leest het en schrijft er commentaar bij.
+- Lever een foto van blad 5 tot en met 9 in. Het papier houd je zelf. Je docent leest de foto en geeft commentaar.
 
 ## Extra: kloppen de kaarten, maar het antwoord niet? (extra)
 
@@ -146,8 +146,8 @@ Welke afspraak zet je erbij op de kaart? .......................................
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Oefenen, hint 1.** Kijk naar de naam. Op welke vraag geeft de functie antwoord?
-- **Oefenen, hint 2.** Erin gaan twee getallen. Schrijf eerst op welk getal wat betekent.
-- **Blad 5, hint 1.** Waarover moet je product iets onthouden? Kijk naar de zelfstandige woorden in je eisen.
+- **Oefenen, hint 2.** Kijk naar `genoeg_spelers(8, 8)`. Wat betekent elk van die twee?
+- **Blad 5, hint 1.** Waarover moet je product iets onthouden? Kijk naar de dingen en mensen in je eisen.
 - **Blad 5, hint 2.** Kies één ding, bijvoorbeeld een bestelling. Schrijf op wat je ervan moet weten.
 - **Blad 6, hint 1.** Wat staat er als eerste op het scherm als je het programma start?
 - **Blad 6, hint 2.** Schrijf eerst de eerste vraag van het programma op. Schrijf eronder wat de gebruiker typt.
