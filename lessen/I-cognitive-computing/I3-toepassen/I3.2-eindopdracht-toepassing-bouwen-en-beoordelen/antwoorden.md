@@ -1,4 +1,4 @@
-# Antwoorden I3.2: Eindopdracht, een toepassing bouwen en beoordelen
+# Antwoorden I3.2: Eindopdracht: een AI-toepassing bouwen en beoordelen
 
 Inhoud:
 

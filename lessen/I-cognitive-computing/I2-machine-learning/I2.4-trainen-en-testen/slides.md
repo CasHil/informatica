@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I2.4 Trainen, testen en waarom het misgaat"
+title: "I2.4 Een AI-model trainen en testen"
 info: Informatica havo/vwo, thema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Waarom een model misgaat
 
 <!--
-Les I2.4. Vorige les: I2.3 Een neuraal netwerk van binnen. Volgende les: I2.5 Taalmodellen, het volgende woord voorspellen.
+Les I2.4. Vorige les: I2.3 Hoe een neuraal netwerk werkt. Volgende les: I2.5 Taalmodellen, het volgende woord voorspellen.
 Klaarleggen: wisbordjes en stiften, werkblad I2.4 (één per leerling), exit-tickets.
 -->
 

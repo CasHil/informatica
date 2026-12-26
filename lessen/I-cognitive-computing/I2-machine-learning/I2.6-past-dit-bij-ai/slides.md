@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I2.6 Past dit bij AI?"
+title: "I2.6 Wanneer gebruik je AI, en wanneer niet?"
 info: Informatica havo/vwo, domein I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
 ---

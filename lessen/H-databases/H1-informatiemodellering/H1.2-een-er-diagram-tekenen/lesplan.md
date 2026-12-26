@@ -1,4 +1,4 @@
-# Lesplan H1.2: Een ER-diagram tekenen
+# Lesplan H1.2: ER-diagram: je database tekenen
 
 Drie leden heten Sam. Twee daarvan zijn in hetzelfde jaar geboren en wonen ook nog in dezelfde plaats. Hoe houd je die uit elkaar? De klas probeert steeds meer gegevens te combineren, tot blijkt dat alleen een eigen nummer altijd werkt. Met zo'n sleutel tekenen de leerlingen daarna een ER-diagram: één tekening van de hele club die iedereen hetzelfde leest.
 
@@ -10,8 +10,8 @@ Drie leden heten Sam. Twee daarvan zijn in hetzelfde jaar geboren en wonen ook n
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H1.1 Van verhaal naar model: entiteiten en verbanden |
-| **Volgende les** | H1.3 Van model naar tabellen |
+| **Vorige les** | H1.1 Een database ontwerpen: entiteiten en verbanden |
+| **Volgende les** | H1.3 Van ER-diagram naar tabellen |
 | **Voorkennis** | entiteit, attribuut, verband, één-op-veel en veel-op-veel met de twee vragen (H1.1); primaire sleutel (C5.1). De les is op papier |
 
 **De kern van de les.** Het model uit H1.1 wordt een tekening die iedereen hetzelfde leest: een ER-diagram. De klas ontdekt eerst dat naam, geboortejaar en woonplaats samen twee leden niet altijd uit elkaar houden; daarom krijgt elke entiteit een sleutel. In C5.1 heette dat de primaire sleutel.

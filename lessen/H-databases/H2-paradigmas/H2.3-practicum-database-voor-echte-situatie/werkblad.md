@@ -1,4 +1,4 @@
-# Werkblad H2.3: Practicum, een database voor een echte situatie
+# Werkblad H2.3: Practicum: een database voor een echte situatie
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 

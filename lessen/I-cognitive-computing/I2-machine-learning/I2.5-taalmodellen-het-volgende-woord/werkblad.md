@@ -1,4 +1,4 @@
-# Werkblad I2.5: Taalmodellen, het volgende woord voorspellen
+# Werkblad I2.5: Hoe een chatbot tekst schrijft
 
 Naam: ............................................  Klas: ..............
 

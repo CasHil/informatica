@@ -1,4 +1,4 @@
-# Lesplan I2.1: Regels schrijven of laten leren
+# Lesplan I2.1: Zelf regels schrijven of een computer laten leren
 
 Schrijf één regel die spam herkent. "Gratis", roept de halve klas. Dan komen er zes nieuwe berichten, en de regel van bijna iedereen laat iets door of houdt een gewoon bericht tegen. Kan een programma het zelf leren? De leerlingen tellen in tien voorbeelden welke woorden bij spam horen en geven elk woord een score. Daarna beoordelen ze berichten zoals de computer dat doet.
 
@@ -10,8 +10,8 @@ Schrijf één regel die spam herkent. "Gratis", roept de halve klas. Dan komen e
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I1.2 Waarnemen, leren, redeneren, handelen |
-| **Volgende les** | I2.2 Leren van voorbeelden: een lijn door punten |
+| **Vorige les** | I1.2 Wat AI doet: waarnemen, leren, redeneren, handelen |
+| **Volgende les** | I2.2 Machine learning: leren van voorbeelden |
 | **Voorkennis** | de vier processen, vooral leren (I1.2); vaste regels tegenover AI (I1.1); dictionaries met `get` (D1.16); een lijst van dictionaries (D1.17); `for`-lussen (D1.14); functies met return (D1.10, D1.11) |
 
 ## Leerdoelen

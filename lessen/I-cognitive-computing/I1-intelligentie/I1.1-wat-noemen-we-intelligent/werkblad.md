@@ -1,4 +1,4 @@
-# Werkblad I1.1: Wat noemen we intelligent?
+# Werkblad I1.1: Wanneer noem je een computer intelligent?
 
 Naam: ............................................  Klas: ..............
 

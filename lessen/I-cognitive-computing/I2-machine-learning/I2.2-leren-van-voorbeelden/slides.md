@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I2.2 Leren van voorbeelden: een lijn door punten"
+title: "I2.2 Machine learning: leren van voorbeelden"
 info: Informatica havo/vwo, thema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Leren van voorbeelden
 
 <!--
-Les I2.2. Vorige les: I2.1 Regels schrijven of laten leren. Volgende les: I2.3 Een neuraal netwerk van binnen.
+Les I2.2. Vorige les: I2.1 Zelf regels schrijven of een computer laten leren. Volgende les: I2.3 Hoe een neuraal netwerk werkt.
 Klaarleggen: wisbordjes en stiften, werkblad I2.2 (één per leerling, mét het raster), linialen, exit-tickets.
 -->
 

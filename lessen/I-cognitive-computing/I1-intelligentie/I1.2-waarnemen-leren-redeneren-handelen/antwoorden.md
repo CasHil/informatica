@@ -1,4 +1,4 @@
-# Antwoorden I1.2: Waarnemen, leren, redeneren, handelen
+# Antwoorden I1.2: Wat AI doet: waarnemen, leren, redeneren, handelen
 
 ## Opdracht 1
 

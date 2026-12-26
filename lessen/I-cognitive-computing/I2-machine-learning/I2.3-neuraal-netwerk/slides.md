@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I2.3 Een neuraal netwerk van binnen"
+title: "I2.3 Hoe een neuraal netwerk werkt"
 info: Informatica havo/vwo, thema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Neuronen, gewichten en lagen
 
 <!--
-Les I2.3. Vorige les: I2.2 Leren van voorbeelden, een lijn door punten. Volgende les: I2.4 Trainen, testen en waarom het misgaat.
+Les I2.3. Vorige les: I2.2 Leren van voorbeelden, een lijn door punten. Volgende les: I2.4 Een AI-model trainen en testen.
 Klaarleggen: wisbordjes en stiften, werkblad I2.3 (één per leerling), exit-tickets.
 -->
 

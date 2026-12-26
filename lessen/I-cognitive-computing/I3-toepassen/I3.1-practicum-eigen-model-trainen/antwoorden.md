@@ -1,4 +1,4 @@
-# Antwoorden I3.1: Practicum, een eigen model trainen
+# Antwoorden I3.1: Practicum: je eigen AI-model trainen
 
 Alle uitvoer is gemeten met Python en de bestanden `voorbeelden.txt` (zes tekeningen) en `test_voorbeeld.txt` (twaalf tekeningen). De tekeningen van leerlingen verschillen, dus hun scores ook.
 

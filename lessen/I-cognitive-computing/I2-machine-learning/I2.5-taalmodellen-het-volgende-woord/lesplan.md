@@ -1,4 +1,4 @@
-# Lesplan I2.5: Taalmodellen, het volgende woord voorspellen
+# Lesplan I2.5: Hoe een chatbot tekst schrijft
 
 "Ik ga vanavond naar de …" Iedereen vult een woord in, en veel leerlingen schrijven hetzelfde. Een taalmodel doet dat ook: het telt wat er vaak volgt. De klas maakt zo'n telling van een kort verhaaltje over een kat en een hond, en bouwt er woord voor woord een nieuwe zin mee. Die klinkt goed en is toch niet waar. De leerlingen kunnen daarna uitleggen hoe dat komt.
 
@@ -10,8 +10,8 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I2.4 Trainen, testen en waarom het misgaat |
-| **Volgende les** | I2.6 Past dit probleem bij AI? Vooroordelen en grenzen |
+| **Vorige les** | I2.4 Een AI-model trainen en testen |
+| **Volgende les** | I2.6 Wanneer gebruik je AI, en wanneer niet? |
 | **Voorkennis** | trainingsdata en testdata, en dat een model dat overfit op nieuwe voorbeelden slecht scoort (I2.4); een model met knoppen (gewichten en biassen) dat uit voorbeelden leert in plaats van uit regels (I2.1 tot en met I2.3); dictionaries, lijsten, `for` en functies met `return` (D1.8, D1.13, D1.16, D1.10, D1.11) |
 
 Woorden in deze les: de vaste woorden van I2.2 tot en met I2.4 (**model**, **knoppen**, **trainen**, **trainingsdata**, **testdata**, **overfitten**), en nieuw: **taalmodel** en **kans** ("3 van 14"). Hier is de tabel met tellingen het model, zijn de negen zinnen de trainingsdata en is het tellen het trainen. Pas bij het grote taalmodel (slide 12) zijn er weer knoppen die getraind worden.

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H1.3 Van model naar tabellen"
+title: "H1.3 Van ER-diagram naar tabellen"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
 layout: cover
 ---

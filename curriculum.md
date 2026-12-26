@@ -227,35 +227,35 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| H1.1 | [Van verhaal naar model: entiteiten en verbanden](lessen/H-databases/H1-informatiemodellering/H1.1-van-verhaal-naar-model/lesplan.md) | hv |
-| H1.2 | [Een ER-diagram tekenen](lessen/H-databases/H1-informatiemodellering/H1.2-een-er-diagram-tekenen/lesplan.md) | hv |
-| H1.3 | [Van model naar tabellen](lessen/H-databases/H1-informatiemodellering/H1.3-van-model-naar-tabellen/lesplan.md) | hv |
-| H1.4 | [Dubbele gegevens voorkomen: normaliseren](lessen/H-databases/H1-informatiemodellering/H1.4-dubbele-gegevens-voorkomen/lesplan.md) | hv |
+| H1.1 | [Een database ontwerpen: entiteiten en verbanden](lessen/H-databases/H1-informatiemodellering/H1.1-van-verhaal-naar-model/lesplan.md) | hv |
+| H1.2 | [ER-diagram: je database tekenen](lessen/H-databases/H1-informatiemodellering/H1.2-een-er-diagram-tekenen/lesplan.md) | hv |
+| H1.3 | [Van ER-diagram naar tabellen](lessen/H-databases/H1-informatiemodellering/H1.3-van-model-naar-tabellen/lesplan.md) | hv |
+| H1.4 | [Normaliseren: dubbele gegevens voorkomen](lessen/H-databases/H1-informatiemodellering/H1.4-dubbele-gegevens-voorkomen/lesplan.md) | hv |
 | H1.5 | [Een database bouwen met SQL](lessen/H-databases/H1-informatiemodellering/H1.5-een-database-bouwen-met-sql/lesplan.md) | hv |
-| H1.6 | [Regels bewaken: sleutels en beperkingen](lessen/H-databases/H1-informatiemodellering/H1.6-regels-bewaken-sleutels-en-beperkingen/lesplan.md) | hv |
-| H2.1 | [Niet alles is een tabel: documenten en grafen](lessen/H-databases/H2-paradigmas/H2.1-niet-alles-is-een-tabel/lesplan.md) | hv |
-| H2.2 | [Welk paradigma past bij welke toepassing?](lessen/H-databases/H2-paradigmas/H2.2-welk-paradigma-past-waarbij/lesplan.md) | hv |
+| H1.6 | [Sleutels en regels: fouten in een database tegenhouden](lessen/H-databases/H1-informatiemodellering/H1.6-regels-bewaken-sleutels-en-beperkingen/lesplan.md) | hv |
+| H2.1 | [Databases zonder tabellen: documenten en grafen](lessen/H-databases/H2-paradigmas/H2.1-niet-alles-is-een-tabel/lesplan.md) | hv |
+| H2.2 | [Welke soort database past bij welke toepassing?](lessen/H-databases/H2-paradigmas/H2.2-welk-paradigma-past-waarbij/lesplan.md) | hv |
 | H2.3 | [Practicum: een database voor een echte situatie](lessen/H-databases/H2-paradigmas/H2.3-practicum-database-voor-echte-situatie/lesplan.md) | hv |
-| H2.4 | [Eindopdracht: model, database en verantwoording](lessen/H-databases/H2-paradigmas/H2.4-eindopdracht-model-database-verantwoording/lesplan.md) | hv |
-| H3.1 | [Linked data: gegevens die naar elkaar wijzen](lessen/H-databases/H3-linked-data/H3.1-gegevens-die-naar-elkaar-wijzen/lesplan.md) | hv |
-| H3.2 | [Bronnen combineren met SPARQL](lessen/H-databases/H3-linked-data/H3.2-bronnen-combineren-met-sparql/lesplan.md) | hv |
+| H2.4 | [Eindopdracht: je eigen database ontwerpen en bouwen](lessen/H-databases/H2-paradigmas/H2.4-eindopdracht-model-database-verantwoording/lesplan.md) | hv |
+| H3.1 | [Linked data: gegevens op het web die naar elkaar wijzen](lessen/H-databases/H3-linked-data/H3.1-gegevens-die-naar-elkaar-wijzen/lesplan.md) | hv |
+| H3.2 | [SPARQL: gegevens uit meer bronnen combineren](lessen/H-databases/H3-linked-data/H3.2-bronnen-combineren-met-sparql/lesplan.md) | hv |
 
 #### I: Cognitive computing
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| I1.1 | [Wat noemen we intelligent?](lessen/I-cognitive-computing/I1-intelligentie/I1.1-wat-noemen-we-intelligent/lesplan.md) | hv |
-| I1.2 | [Waarnemen, leren, redeneren, handelen](lessen/I-cognitive-computing/I1-intelligentie/I1.2-waarnemen-leren-redeneren-handelen/lesplan.md) | hv |
-| I2.1 | [Regels schrijven of laten leren](lessen/I-cognitive-computing/I2-machine-learning/I2.1-regels-schrijven-of-laten-leren/lesplan.md) | hv |
-| I2.2 | [Leren van voorbeelden: een lijn door punten](lessen/I-cognitive-computing/I2-machine-learning/I2.2-leren-van-voorbeelden/lesplan.md) | hv |
-| I2.3 | [Een neuraal netwerk van binnen](lessen/I-cognitive-computing/I2-machine-learning/I2.3-neuraal-netwerk/lesplan.md) | hv |
-| I2.4 | [Trainen, testen en waarom het misgaat](lessen/I-cognitive-computing/I2-machine-learning/I2.4-trainen-en-testen/lesplan.md) | hv |
-| I2.5 | [Taalmodellen: het volgende woord voorspellen](lessen/I-cognitive-computing/I2-machine-learning/I2.5-taalmodellen-het-volgende-woord/lesplan.md) | hv |
-| I2.6 | [Past dit probleem bij AI? Vooroordelen en grenzen](lessen/I-cognitive-computing/I2-machine-learning/I2.6-past-dit-bij-ai/lesplan.md) | hv |
-| I3.1 | [Practicum: een eigen model trainen](lessen/I-cognitive-computing/I3-toepassen/I3.1-practicum-eigen-model-trainen/lesplan.md) | hv |
-| I3.2 | [Eindopdracht: een toepassing bouwen en beoordelen](lessen/I-cognitive-computing/I3-toepassen/I3.2-eindopdracht-toepassing-bouwen-en-beoordelen/lesplan.md) | hv |
-| I2.7 | [Leren door belonen](lessen/I-cognitive-computing/I2-machine-learning/I2.7-leren-door-belonen/lesplan.md) | v |
-| I3.3 | [Onder de motorkap: gradiënten volgen](lessen/I-cognitive-computing/I3-toepassen/I3.3-gradienten-volgen/lesplan.md) | v |
+| I1.1 | [Wanneer noem je een computer intelligent?](lessen/I-cognitive-computing/I1-intelligentie/I1.1-wat-noemen-we-intelligent/lesplan.md) | hv |
+| I1.2 | [Wat AI doet: waarnemen, leren, redeneren, handelen](lessen/I-cognitive-computing/I1-intelligentie/I1.2-waarnemen-leren-redeneren-handelen/lesplan.md) | hv |
+| I2.1 | [Zelf regels schrijven of een computer laten leren](lessen/I-cognitive-computing/I2-machine-learning/I2.1-regels-schrijven-of-laten-leren/lesplan.md) | hv |
+| I2.2 | [Machine learning: leren van voorbeelden](lessen/I-cognitive-computing/I2-machine-learning/I2.2-leren-van-voorbeelden/lesplan.md) | hv |
+| I2.3 | [Hoe een neuraal netwerk werkt](lessen/I-cognitive-computing/I2-machine-learning/I2.3-neuraal-netwerk/lesplan.md) | hv |
+| I2.4 | [Een AI-model trainen en testen](lessen/I-cognitive-computing/I2-machine-learning/I2.4-trainen-en-testen/lesplan.md) | hv |
+| I2.5 | [Hoe een chatbot tekst schrijft](lessen/I-cognitive-computing/I2-machine-learning/I2.5-taalmodellen-het-volgende-woord/lesplan.md) | hv |
+| I2.6 | [Wanneer gebruik je AI, en wanneer niet?](lessen/I-cognitive-computing/I2-machine-learning/I2.6-past-dit-bij-ai/lesplan.md) | hv |
+| I3.1 | [Practicum: je eigen AI-model trainen](lessen/I-cognitive-computing/I3-toepassen/I3.1-practicum-eigen-model-trainen/lesplan.md) | hv |
+| I3.2 | [Eindopdracht: een AI-toepassing bouwen en beoordelen](lessen/I-cognitive-computing/I3-toepassen/I3.2-eindopdracht-toepassing-bouwen-en-beoordelen/lesplan.md) | hv |
+| I2.7 | [Reinforcement learning: leren door belonen](lessen/I-cognitive-computing/I2-machine-learning/I2.7-leren-door-belonen/lesplan.md) | v |
+| I3.3 | [Gradiënten: hoe een AI-model zichzelf verbetert](lessen/I-cognitive-computing/I3-toepassen/I3.3-gradienten-volgen/lesplan.md) | v |
 
 #### J: Programmeerparadigma's
 

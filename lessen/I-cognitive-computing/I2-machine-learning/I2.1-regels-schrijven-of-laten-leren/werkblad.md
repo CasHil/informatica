@@ -1,4 +1,4 @@
-# Werkblad I2.1: Regels schrijven of laten leren
+# Werkblad I2.1: Zelf regels schrijven of een computer laten leren
 
 Naam: ............................................  Klas: ..............
 

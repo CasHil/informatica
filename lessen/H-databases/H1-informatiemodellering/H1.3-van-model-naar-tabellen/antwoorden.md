@@ -1,4 +1,4 @@
-# Antwoorden H1.3: Van model naar tabellen
+# Antwoorden H1.3: Van ER-diagram naar tabellen
 
 Tabelnamen staan in het meervoud, zoals in C5 en H1.4 tot en met H1.6 (leden, boeken); een kader (entiteit) staat in het enkelvoud.
 

@@ -1,4 +1,4 @@
-# Werkblad H1.6: Regels bewaken
+# Werkblad H1.6: Sleutels en regels: fouten in een database tegenhouden
 
 Naam: ............................................  Klas: ..............
 

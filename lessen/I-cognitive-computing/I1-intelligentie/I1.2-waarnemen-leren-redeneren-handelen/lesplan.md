@@ -1,4 +1,4 @@
-# Lesplan I1.2: Waarnemen, leren, redeneren, handelen
+# Lesplan I1.2: Wat AI doet: waarnemen, leren, redeneren, handelen
 
 Een zelfrijdende auto ziet een fietser. Wat moet er dan allemaal gebeuren voordat hij remt? De leerlingen schrijven zo veel mogelijk stappen op en verdelen die samen over vier vakken: waarnemen, leren, redeneren en handelen. Eén vak blijft bijna leeg, want hoe weet die auto eigenlijk wat een fietser is? Daarna herkennen ze de vier processen in andere systemen.
 
@@ -10,8 +10,8 @@ Een zelfrijdende auto ziet een fietser. Wat moet er dan allemaal gebeuren voorda
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I1.1 Wat noemen we intelligent? |
-| **Volgende les** | I2.1 Regels schrijven of laten leren |
+| **Vorige les** | I1.1 Wanneer noem je een computer intelligent? |
+| **Volgende les** | I2.1 Zelf regels schrijven of een computer laten leren |
 | **Voorkennis** | de test voor intelligent gedrag, vaste regels tegenover AI (I1.1); functies met return (D1.10, D1.11); if en rekenen (D1.4, D1.5); lijsten met `sum` en `len` (D1.13, D1.14) |
 
 ## Leerdoelen

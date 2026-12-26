@@ -1,4 +1,4 @@
-# Antwoorden I2.4: Trainen, testen en waarom het misgaat
+# Antwoorden I2.4: Een AI-model trainen en testen
 
 Alle getallen zijn nagerekend met Python.
 

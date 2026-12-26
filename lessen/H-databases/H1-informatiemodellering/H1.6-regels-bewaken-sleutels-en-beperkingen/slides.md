@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H1.6 Regels bewaken: sleutels en beperkingen"
+title: "H1.6 Sleutels en regels: fouten in een database tegenhouden"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
 layout: cover
 ---

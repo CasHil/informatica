@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I1.2 Waarnemen, leren, redeneren, handelen"
+title: "I1.2 Wat AI doet: waarnemen, leren, redeneren, handelen"
 info: Informatica havo/vwo, keuzethema I Cognitive computing, subdomein I1 Intelligent gedrag.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Waarnemen, leren, redeneren, handelen
 
 <!--
-Les I1.2. Vorige les: I1.1 Wat noemen we intelligent? Volgende les: I2.1 Regels schrijven of laten leren.
+Les I1.2. Vorige les: I1.1 Wanneer noem je een computer intelligent? Volgende les: I2.1 Zelf regels schrijven of een computer laten leren.
 Klaarleggen: wisbordjes en stiften, kladpapier, werkblad I1.2 (één per leerling), exit-tickets.
 -->
 

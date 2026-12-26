@@ -1,4 +1,4 @@
-# Lesplan H2.1: Niet alles is een tabel: documenten en grafen
+# Lesplan H2.1: Databases zonder tabellen: documenten en grafen
 
 Schrijf drie boeken op, elk op een eigen kaartje. Zet ze daarna samen in één tabel. Op de kaartjes blijft niets leeg, in de tabel wel vijf vakjes: een tweede auteur die er niet is, een bestandsgrootte van een papieren boek. De leerlingen ontdekken zo dat een tabel niet altijd de beste vorm is. Ze schrijven gegevens op als document en als graaf en kiezen wat bij een vraag past.
 
@@ -10,8 +10,8 @@ Schrijf drie boeken op, elk op een eigen kaartje. Zet ze daarna samen in één t
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H1.6 Regels bewaken: sleutels en beperkingen |
-| **Volgende les** | H2.2 Welk paradigma past bij welke toepassing? |
+| **Vorige les** | H1.6 Sleutels en regels: fouten in een database tegenhouden |
+| **Volgende les** | H2.2 Welke soort database past bij welke toepassing? |
 | **Voorkennis** | een dictionary met een lijst of dictionary erin lezen (D1.16, D1.17, C5.6); het woord graaf met knoop en kant (B1.9); de graaf als dictionary van lijsten is nieuw en wordt op slide 13 uitgelegd; `in` bij een dictionary (D1.16); de tabellen en JOIN uit C5 en het lege vakje NULL (H1.6, bij `NOT NULL`). De les is op papier; alleen opdracht 5 (huiswerk) heeft een computer nodig |
 
 **De kern van de les.** Een tabel geeft elk ding dezelfde kolommen; een document brengt zijn eigen vakjes mee. De klas schrijft eerst drie boeken op kaartjes en in één tabel, en telt de lege vakjes. Daarna komen het document (een dictionary met lijsten erin) en de graaf (een dictionary van lijsten), en de vraag welke vorm bij welke vraag past.

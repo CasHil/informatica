@@ -1,4 +1,4 @@
-# Antwoorden I2.7: Leren door belonen
+# Antwoorden I2.7: Reinforcement learning: leren door belonen
 
 Alle getallen zijn met Python berekend (`automaten.py` uit opdracht 6) of met de hand nagerekend.
 

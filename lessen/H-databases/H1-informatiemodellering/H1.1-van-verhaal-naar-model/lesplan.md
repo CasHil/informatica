@@ -1,4 +1,4 @@
-# Lesplan H1.1: Van verhaal naar model: entiteiten en verbanden
+# Lesplan H1.1: Een database ontwerpen: entiteiten en verbanden
 
 Volleybalclub Smash wil een database. Maar wat moet daar eigenlijk in? De leerlingen halen uit een kort verhaal de dingen die de club bijhoudt en trekken lijnen van leden naar teams en van teams naar trainers. Dan tellen ze: hoeveel lijnen gaan er uit elk kaartje? Zo ontdekken ze het verschil tussen één-op-veel en veel-op-veel, en kunnen ze een verband in twee gewone zinnen opschrijven.
 
@@ -11,7 +11,7 @@ Volleybalclub Smash wil een database. Maar wat moet daar eigenlijk in? De leerli
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen vaste vorige les (keuzethema); de kern eindigt voor dit thema bij C5.4 SQL: tabellen combineren met JOIN |
-| **Volgende les** | H1.2 Een ER-diagram tekenen |
+| **Volgende les** | H1.2 ER-diagram: je database tekenen |
 | **Voorkennis** | een "ding" met gegevens en "een kaart per ding" (C2.1); tabel, primaire sleutel en verwijzing (C5.1); een vraag over meerdere tabellen beantwoorden met JOIN (C5.4, alleen als achtergrond). De les is op papier |
 
 **De kern van de les.** Voordat je tabellen bouwt, bepaal je wat erin hoort en hoe het samenhangt. De klas haalt uit het verhaal van volleybalclub Smash de entiteiten, attributen en verbanden, en ontdekt door lijnen te tellen dat "deze twee horen bij elkaar" niet genoeg is: je moet weten hoeveel, aan allebei de kanten. De Smash-casus komt terug in H1.2 en H1.3; H1.4 tot en met H1.6 werken met de schoolbieb.

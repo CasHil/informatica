@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I3.3 Onder de motorkap: gradiënten volgen"
+title: "I3.3 Gradiënten: hoe een AI-model zichzelf verbetert"
 info: Informatica vwo, thema I Cognitive computing, subdomein I3 Toepassen.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Gradiënten volgen
 
 <!--
-Les I3.3 (alleen vwo). Vorige les: I2.7 Leren door belonen (de laatste vwo-les van I2). Daarna sluit dit de verdieping van thema I af.
+Les I3.3 (alleen vwo). Vorige les: I2.7 Reinforcement learning: leren door belonen (de laatste vwo-les van I2). Daarna sluit dit de verdieping van thema I af.
 Klaarleggen: wisbordjes en stiften, werkblad I3.3 (één per leerling), exit-tickets, rekenmachines. Ik bedien de ontdekslide (3) in het venster dat de klas ziet.
 -->
 

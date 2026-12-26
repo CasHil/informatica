@@ -1,4 +1,4 @@
-# Antwoorden I3.3: Gradiënten volgen
+# Antwoorden I3.3: Gradiënten: hoe een AI-model zichzelf verbetert
 
 Alle getallen zijn met Python berekend en met de hand nagerekend. De foutfunctie is die van I2.2: de som van de kwadraten van (a maal uren plus b min cijfer), met uren 1 tot en met 8 en cijfers 3,5; 4,5; 4,0; 6,0; 6,5; 6,0; 8,0; 8,5. Bij opdracht 1 tot en met 3 staat *b* vast op 2,7.
 

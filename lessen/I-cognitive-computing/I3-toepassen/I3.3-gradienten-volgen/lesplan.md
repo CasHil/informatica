@@ -1,4 +1,4 @@
-# Lesplan I3.3: Onder de motorkap, gradiënten volgen
+# Lesplan I3.3: Gradiënten: hoe een AI-model zichzelf verbetert
 
 Je staat op een berg in de mist en voelt alleen de grond onder je voeten. Hoe vind je het laagste punt? De klas roept waar je moet meten en ontdekt dat de helling zegt welke kant je op moet. Precies zo zoekt een model de kleinste fout. Je vwo-leerlingen rekenen een paar stappen met de hand uit en wijzen daarna in de Python-code aan waar hetzelfde gebeurt.
 
@@ -10,7 +10,7 @@ Je staat op een berg in de mist en voelt alleen de grond onder je voeten. Hoe vi
 | **Niveau** | alleen vwo (verdiepingsles; havo slaat deze les over), met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I2.7 Leren door belonen |
+| **Vorige les** | I2.7 Reinforcement learning: leren door belonen |
 | **Volgende les** | geen: dit is de laatste vwo-verdiepingsles van het thema Cognitive computing |
 | **Voorkennis** | het model met knoppen, de fout als som van kwadraten en de functie `fout(a, b)` (I2.2); het getal 7 tot de macht 9 knopstanden bij negen knoppen (I2.3, I2.4); de trainingslus met kleine stapjes (I2.4); de schatting die met een stap van een vijfde van de verrassing opschuift (I2.7); `for`, functies met `return` (D1.8, D1.11); het recept "gewicht min leersnelheid maal fout maal invoer" (I3.1, alleen in de laatste opdracht) |
 

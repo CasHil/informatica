@@ -1,4 +1,4 @@
-# Werkblad H2.4: Eindopdracht, model, database en verantwoording
+# Werkblad H2.4: Eindopdracht: je eigen database ontwerpen en bouwen
 
 Naam: ............................................  Klas: ..............  Inleveren uiterlijk: ..............
 

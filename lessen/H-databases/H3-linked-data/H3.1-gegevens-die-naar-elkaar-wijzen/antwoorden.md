@@ -1,4 +1,4 @@
-# Antwoorden H3.1: Gegevens die naar elkaar wijzen
+# Antwoorden H3.1: Linked data: gegevens op het web die naar elkaar wijzen
 
 ## Opdracht 0
 

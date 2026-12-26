@@ -1,4 +1,4 @@
-# Werkblad H1.4: Dubbele gegevens voorkomen
+# Werkblad H1.4: Normaliseren: dubbele gegevens voorkomen
 
 Naam: ............................................  Klas: ..............
 

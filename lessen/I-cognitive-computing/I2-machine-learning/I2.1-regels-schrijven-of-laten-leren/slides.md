@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I2.1 Regels schrijven of laten leren"
+title: "I2.1 Zelf regels schrijven of een computer laten leren"
 info: Informatica havo/vwo, keuzethema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Een spamfilter op twee manieren
 
 <!--
-Les I2.1. Vorige les: I1.2 Waarnemen, leren, redeneren, handelen. Volgende les: I2.2 Leren van voorbeelden: een lijn door punten.
+Les I2.1. Vorige les: I1.2 Wat AI doet: waarnemen, leren, redeneren, handelen. Volgende les: I2.2 Machine learning: leren van voorbeelden.
 Klaarleggen: wisbordjes en stiften, kladpapier, werkblad I2.1 (één per leerling), exit-tickets.
 -->
 

@@ -1,4 +1,4 @@
-# Lesplan H1.4: Dubbele gegevens voorkomen: normaliseren
+# Lesplan H1.4: Normaliseren: dubbele gegevens voorkomen
 
 4H krijgt een nieuwe mentor, en in de lijst van de bieb moet je dat op zes plekken veranderen. Vergeet er één en de lijst spreekt zichzelf tegen. De leerlingen onderzoeken nog twee van zulke problemen en knippen de lijst daarna in stukken, tot elk feit op één plek staat. Ze gebruiken er een simpele test bij: hoort deze kolom echt bij dit ding?
 
@@ -10,7 +10,7 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H1.3 Van model naar tabellen |
+| **Vorige les** | H1.3 Van ER-diagram naar tabellen |
 | **Volgende les** | H1.5 Een database bouwen met SQL |
 | **Voorkennis** | tabel, rij, kolom, primaire sleutel en verwijzing (C5.1); gegevens ophalen uit meer tabellen met JOIN (C5.4); het idee van model en tabellen uit H1.1 tot en met H1.3. De les is op papier |
 

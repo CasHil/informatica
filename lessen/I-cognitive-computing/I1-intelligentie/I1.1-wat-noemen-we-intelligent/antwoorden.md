@@ -1,4 +1,4 @@
-# Antwoorden I1.1: Wat noemen we intelligent?
+# Antwoorden I1.1: Wanneer noem je een computer intelligent?
 
 ## Opdracht 1
 

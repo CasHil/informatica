@@ -1,4 +1,4 @@
-# Lesplan I2.3: Een neuraal netwerk van binnen
+# Lesplan I2.3: Hoe een neuraal netwerk werkt
 
 Een machine met drie knoppen kan leren wanneer hij ja of nee moet zeggen. Voor EN en OF vindt de klas de goede stand vrij snel. Voor XOR zoekt iedereen zich suf, en het lukt niemand. Dat ligt niet aan de klas: één neuron kan het niet. De leerlingen ontdekken waarom, en rekenen met de hand een netwerk van drie neuronen door dat het wel kan.
 
@@ -10,8 +10,8 @@ Een machine met drie knoppen kan leren wanneer hij ja of nee moet zeggen. Voor E
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I2.2 Leren van voorbeelden: een lijn door punten |
-| **Volgende les** | I2.4 Trainen, testen en waarom het misgaat |
+| **Vorige les** | I2.2 Machine learning: leren van voorbeelden |
+| **Volgende les** | I2.4 Een AI-model trainen en testen |
 | **Voorkennis** | het model uit I2.2: een lijn met twee knoppen, een fout, leren is knoppen zoeken; functies met parameters en `return`, `if` (D1.5, D1.11); `and` en `or` (D1.6) |
 
 Woorden in deze les: **neuron** (telt op en kiest aan of uit), **gewicht** (hoe zwaar een invoer meetelt), **bias** (de b uit I2.2), **verborgen laag** (de neuronen tussen invoer en uitvoer), **netwerk** en **knoppen** (alle gewichten en biassen samen). Woorden als activatiefunctie, sigmoïde en ReLU komen niet voor: "groter dan 0" is genoeg.

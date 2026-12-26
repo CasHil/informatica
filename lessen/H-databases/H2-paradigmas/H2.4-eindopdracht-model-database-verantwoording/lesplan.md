@@ -1,4 +1,4 @@
-# Lesplan H2.4: Eindopdracht: model, database en verantwoording
+# Lesplan H2.4: Eindopdracht: je eigen database ontwerpen en bouwen
 
 Twee leerlingen leggen uit waarom ze voor tabellen kozen. De klas vindt één uitleg veel beter, en zoekt uit waarom: hij noemt een eis, een voordeel, een nadeel en een keuze. Met die vier delen beginnen de leerlingen aan hun eindopdracht. Ze kiezen een eigen situatie, maken een model en een database en verantwoorden wat ze gekozen hebben.
 
@@ -11,7 +11,7 @@ Twee leerlingen leggen uit waarom ze voor tabellen kozen. De klas vindt één ui
 | **Duur** | 50 minuten in de les; de opdracht loopt thuis door (ongeveer 65 minuten havo, 90 vwo) tot de inleverdatum |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | H2.3 Practicum: een database voor een echte situatie |
-| **Volgende les** | H3.1 Linked data: gegevens die naar elkaar wijzen (een apart onderwerp) |
+| **Volgende les** | H3.1 Linked data: gegevens op het web die naar elkaar wijzen (een apart onderwerp) |
 | **Voorkennis** | het hele pad van H1: model, tabellen, normaliseren, `CREATE TABLE`, regels, de volgorde van vullen (H1.1 tot en met H1.6); de vragentest, de `SELECT` bouwen uit een pad, het repaircafé en `bouw.py` (H2.3); documenten en grafen en welk paradigma waarbij past (H2.1, H2.2); `COUNT`, `GROUP BY` en `JOIN` (C5.3, C5.4) |
 
 **De kern van de les.** Elke leerling maakt alleen een database voor een situatie naar keuze, met een verantwoording waarin de keuze voor tabellen wordt afgewogen tegen een ander paradigma. Alles komt uit H1, H2.1 tot en met H2.3 en C5; nieuw is alleen de afweging als schrijfvorm. In de les begint het werk, thuis maakt de leerling het af.

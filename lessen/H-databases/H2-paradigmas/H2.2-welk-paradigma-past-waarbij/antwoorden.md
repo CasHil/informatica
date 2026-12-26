@@ -1,4 +1,4 @@
-# Antwoorden H2.2: Welk paradigma past bij welke toepassing?
+# Antwoorden H2.2: Welke soort database past bij welke toepassing?
 
 Bij de keuzeopdrachten telt de reden. Er is niet één goed antwoord: een leerling die een andere vorm kiest en dat verdedigt met de drie vragen, heeft het goed. Een leerling die kiest "omdat het kan", heeft het niet goed.
 

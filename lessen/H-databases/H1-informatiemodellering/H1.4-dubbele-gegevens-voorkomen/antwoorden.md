@@ -1,4 +1,4 @@
-# Antwoorden H1.4: Dubbele gegevens voorkomen
+# Antwoorden H1.4: Normaliseren: dubbele gegevens voorkomen
 
 ## Opdracht 1
 

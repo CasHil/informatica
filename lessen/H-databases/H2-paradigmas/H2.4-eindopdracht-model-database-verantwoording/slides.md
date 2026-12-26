@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H2.4 Eindopdracht: model, database en verantwoording"
+title: "H2.4 Eindopdracht: je eigen database ontwerpen en bouwen"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H2 Databaseparadigma's.
 layout: cover
 ---

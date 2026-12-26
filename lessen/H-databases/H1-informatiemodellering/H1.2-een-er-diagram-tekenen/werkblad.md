@@ -1,4 +1,4 @@
-# Werkblad H1.2: Een ER-diagram tekenen
+# Werkblad H1.2: ER-diagram: je database tekenen
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Antwoorden I2.6: Past dit probleem bij AI?
+# Antwoorden I2.6: Wanneer gebruik je AI, en wanneer niet?
 
 Alle getallen zijn nagerekend met Python.
 

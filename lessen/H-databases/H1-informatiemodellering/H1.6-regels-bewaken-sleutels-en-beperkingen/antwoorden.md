@@ -1,4 +1,4 @@
-# Antwoorden H1.6: Regels bewaken
+# Antwoorden H1.6: Sleutels en regels: fouten in een database tegenhouden
 
 Alle meldingen zijn uitgevoerd met `bouw.py` en `sqlite3` (met `PRAGMA foreign_keys = ON`). Een andere SQLite-versie kan een melding iets anders formuleren; de oorzaak is dezelfde.
 

@@ -1,4 +1,4 @@
-# Werkblad I3.3: Gradiënten volgen
+# Werkblad I3.3: Gradiënten: hoe een AI-model zichzelf verbetert
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Lesplan H3.1: Linked data: gegevens die naar elkaar wijzen
+# Lesplan H3.1: Linked data: gegevens op het web die naar elkaar wijzen
 
 De school heeft een leerling Sam, de sportclub een trainer Sam. De klas tekent alle feiten als punten en pijlen, en bijna iedereen maakt er één Sam van. Mag dat? Een naam blijkt geen bewijs. De leerlingen geven daarom elk ding een eigen adres, zodat gegevens uit verschillende bronnen veilig naar elkaar kunnen wijzen. Aan het eind schrijven ze feiten op in de taal Turtle.
 
@@ -10,8 +10,8 @@ De school heeft een leerling Sam, de sportclub een trainer Sam. De klas tekent a
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H2.4 Eindopdracht: model, database en verantwoording |
-| **Volgende les** | H3.2 Bronnen combineren met SPARQL |
+| **Vorige les** | H2.4 Eindopdracht: je eigen database ontwerpen en bouwen |
+| **Volgende les** | H3.2 SPARQL: gegevens uit meer bronnen combineren |
 | **Voorkennis** | tabel, primaire sleutel en verwijzing (C5.1), een graaf met knopen en kanten (B1.9); de tabellen van H1 |
 
 **De kern van de les.** Twee bronnen weten iets over "Sam", maar is het dezelfde Sam? De klas tekent eerst zelf de feiten van een school en een sportclub en loopt tegen die vraag aan. Daarna leert de klas een feit te schrijven als triple, met een eigen adres per ding, in Turtle.

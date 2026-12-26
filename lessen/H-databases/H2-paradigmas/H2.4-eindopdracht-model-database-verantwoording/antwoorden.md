@@ -1,4 +1,4 @@
-# Antwoorden H2.4: Eindopdracht, model, database en verantwoording
+# Antwoorden H2.4: Eindopdracht: je eigen database ontwerpen en bouwen
 
 Alle SQL is uitgevoerd met SQLite 3.55 en verwijzingen aan, zoals in `bouw.py`. Elke situatie heeft hieronder een uitwerking als maatstaf; een ander model dat klopt, is ook goed.
 

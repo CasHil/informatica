@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H2.2 Welk paradigma past bij welke toepassing?"
+title: "H2.2 Welke soort database past bij welke toepassing?"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H2 Databaseparadigma's.
 layout: cover
 ---

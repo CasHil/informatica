@@ -1,4 +1,4 @@
-# Lesplan I2.7: Leren door belonen
+# Lesplan I2.7: Reinforcement learning: leren door belonen
 
 Drie automaten, en je weet niet welke het vaakst een munt geeft. De klas mag twaalf keer kiezen. Blijf je bij de automaat die net uitbetaalde, of probeer je een andere? Niemand vertelt je het goede antwoord, je krijgt alleen wel of geen munt. Zo leren je vwo-leerlingen wat leren door belonen is. Ze stellen met de hand een schatting bij en vinden dezelfde stap terug in de code.
 
@@ -10,8 +10,8 @@ Drie automaten, en je weet niet welke het vaakst een munt geeft. De klas mag twa
 | **Niveau** | alleen vwo (verdiepingsles; havo slaat deze les over), met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I3.2 Eindopdracht: een toepassing bouwen en beoordelen (het thema is dan voor het schoolexamen afgesloten; I2.7 en I3.3 zijn verdieping voor vwo) |
-| **Volgende les** | I3.3 Onder de motorkap: gradiënten volgen |
+| **Vorige les** | I3.2 Eindopdracht: een AI-toepassing bouwen en beoordelen (het thema is dan voor het schoolexamen afgesloten; I2.7 en I3.3 zijn verdieping voor vwo) |
+| **Volgende les** | I3.3 Gradiënten: hoe een AI-model zichzelf verbetert |
 | **Voorkennis** | het model met knoppen, de fout en leren als stapjes bijstellen (I2.2, I2.4); trainen met een lus waarin een proef alleen blijft als hij beter is (I2.4); `for`, `if`, lijsten en functies met `return` (D1.8, D1.13, D1.11); `random.randint` en `random.uniform` uit de bibliotheek `random` (D1.21, I2.4); `random.random()` is nieuw en wordt op slide 15 in één zin uitgelegd |
 
 Woorden in deze les: **beloning** (een getal dat het systeem na een keuze krijgt), **schatting** (wat het systeem denkt dat een keuze gemiddeld oplevert, tussen 0 en 1), **verrassing** (beloning min schatting), **verkennen** (een keuze proberen terwijl een andere er beter uitziet) en **benutten** (de keuze met de hoogste schatting nemen). Engelse vaktaal zoals omgeving, actie, Q-waarde, epsilon-greedy en discount komt niet voor. De 0,9 in opdracht 5 krijgt geen naam: "een beloning die later komt, telt iets minder."

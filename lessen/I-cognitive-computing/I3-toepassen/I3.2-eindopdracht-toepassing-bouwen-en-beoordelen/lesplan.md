@@ -1,4 +1,4 @@
-# Lesplan I3.2: Eindopdracht, een toepassing bouwen en beoordelen
+# Lesplan I3.2: Eindopdracht: een AI-toepassing bouwen en beoordelen
 
 "Ons model haalt 98 procent." Klinkt goed, tot je leest dat het alleen op de eigen tekeningen is getest. De klas vergelijkt twee verslagen en ontdekt wat een eerlijk verslag nodig heeft. Daarna kiezen de leerlingen een probleem voor hun eindopdracht en maken ze een planning. Ze bouwen een toepassing met een eigen model en vertellen ook wat het niet kan.
 
@@ -10,7 +10,7 @@
 | **Niveau** | havo en vwo, met eigen eisen voor havo en vwo |
 | **Duur** | 50 minuten in de les (startles), daarna ongeveer 3 uur (havo) of 4 uur (vwo) thuis; sluit het thema Cognitive computing af |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I3.1 Practicum: een eigen model trainen |
+| **Vorige les** | I3.1 Practicum: je eigen AI-model trainen |
 | **Volgende les** | geen: dit is de laatste les van het thema Cognitive computing |
 | **Voorkennis** | het eigen model uit I3.1 (`leer.py`, `voorbeelden.txt`, `test.txt`, logboek) en trainingsdata, testdata en overfitten (I2.4) en trainen en testen op andermans tekeningen (I3.1); de drie vragen en vooroordelen in data (I2.6); een taalmodel voorspelt wat past (I2.5); dictionaries, bestanden en functies (D1.10, D1.16, D1.18) |
 

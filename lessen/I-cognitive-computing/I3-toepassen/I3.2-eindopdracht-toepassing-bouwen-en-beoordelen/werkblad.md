@@ -1,4 +1,4 @@
-# Werkblad I3.2: Eindopdracht, een toepassing bouwen en beoordelen
+# Werkblad I3.2: Eindopdracht: een AI-toepassing bouwen en beoordelen
 
 Namen: ............................................  Klas: ..............
 

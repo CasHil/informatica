@@ -1,4 +1,4 @@
-# Antwoorden I2.3: Een netwerk van binnen
+# Antwoorden I2.3: Hoe een neuraal netwerk werkt
 
 ## Opdracht 1
 

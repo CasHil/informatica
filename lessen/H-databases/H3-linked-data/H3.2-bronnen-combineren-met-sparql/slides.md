@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H3.2 Bronnen combineren met SPARQL"
+title: "H3.2 SPARQL: gegevens uit meer bronnen combineren"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H3 Linked data.
 layout: cover
 ---

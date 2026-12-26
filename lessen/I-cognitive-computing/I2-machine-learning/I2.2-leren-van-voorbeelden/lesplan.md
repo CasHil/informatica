@@ -1,4 +1,4 @@
-# Lesplan I2.2: Leren van voorbeelden, een lijn door punten
+# Lesplan I2.2: Machine learning: leren van voorbeelden
 
 Acht leerlingen, hun uren oefenen en hun cijfer: teken de lijn die er het best bij past. Bijna elk tweetal heeft een andere. Wie heeft gelijk? Als de klas uitvindt hoe je dat in een getal vangt, begrijpt ze ook wat leren voor een computer is: aan twee knoppen draaien tot de fout zo klein mogelijk is. Met de beste lijn voorspellen de leerlingen daarna een cijfer.
 
@@ -10,8 +10,8 @@ Acht leerlingen, hun uren oefenen en hun cijfer: teken de lijn die er het best b
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I2.1 Regels schrijven of laten leren |
-| **Volgende les** | I2.3 Een neuraal netwerk van binnen |
+| **Vorige les** | I2.1 Zelf regels schrijven of een computer laten leren |
+| **Volgende les** | I2.3 Hoe een neuraal netwerk werkt |
 | **Voorkennis** | leren uit voorbeelden, een score per woord (I2.1); `for` met `range` en een totaal dat groeit (D1.8, D1.14); functies met `return` (D1.11); lijsten en `len()` (D1.13); machten met `**` (D1.4); een lijn y = a·x + b uit wiskunde |
 
 Woorden in deze les: **model** (de lijn die uit uren een cijfer voorspelt; nieuw, I2.1 gebruikte het woord niet), **knoppen** (*a* en *b*; het woord parameters komt pas in I2.3), **fout** (de som van de kwadraten van lijn min echt), **trainen** (de knoppen zoeken met de kleinste fout) en **voorspellen**.

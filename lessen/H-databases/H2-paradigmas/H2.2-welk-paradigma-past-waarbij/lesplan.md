@@ -1,4 +1,4 @@
-# Lesplan H2.2: Welk paradigma past bij welke toepassing?
+# Lesplan H2.2: Welke soort database past bij welke toepassing?
 
 Schrijfster Eva Lind trouwt en verandert haar naam. In een tabel pas je dat op één plek aan, in losse documenten bij elk boek opnieuw. Maar wil je de hele pagina van één boek laten zien, dan is het document juist handiger. Geen enkele vorm wint altijd. De leerlingen tellen, vergelijken en kiezen met drie vragen welke vorm bij een toepassing past, met redenen erbij.
 
@@ -10,7 +10,7 @@ Schrijfster Eva Lind trouwt en verandert haar naam. In een tabel pas je dat op �
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H2.1 Niet alles is een tabel: documenten en grafen |
+| **Vorige les** | H2.1 Databases zonder tabellen: documenten en grafen |
 | **Volgende les** | H2.3 Practicum: een database voor een echte situatie |
 | **Voorkennis** | het document (een dictionary met lijsten en dictionaries erin) en de graaf als dictionary van lijsten (H2.1); redundantie, "hetzelfde feit op meer dan één plek" (H1.4); regels die de database bewaakt (H1.6); tabellen koppelen met JOIN en tellen met COUNT (C5.3, C5.4). De les is op papier; alleen opdracht 6 (huiswerk) heeft een computer nodig |
 

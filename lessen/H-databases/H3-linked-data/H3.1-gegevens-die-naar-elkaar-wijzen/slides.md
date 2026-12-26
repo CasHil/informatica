@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H3.1 Linked data: gegevens die naar elkaar wijzen"
+title: "H3.1 Linked data: gegevens op het web die naar elkaar wijzen"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H3 Linked data.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Linked data
 
 <!--
-Les H3.1. Vorige les in het thema: H2.4 (Eindopdracht). Volgende les: H3.2 Bronnen combineren met SPARQL.
+Les H3.1. Vorige les in het thema: H2.4 (Eindopdracht). Volgende les: H3.2 SPARQL: gegevens uit meer bronnen combineren.
 Ik leg klaar: wisbordjes en stiften, werkblad H3.1 (één per leerling, met blanco ruimte voor opdracht 0) en exit-tickets.
 -->
 

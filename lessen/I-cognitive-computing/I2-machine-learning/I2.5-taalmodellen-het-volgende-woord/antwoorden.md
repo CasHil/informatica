@@ -1,4 +1,4 @@
-# Antwoorden I2.5: Taalmodellen, het volgende woord voorspellen
+# Antwoorden I2.5: Hoe een chatbot tekst schrijft
 
 Alle getallen zijn nagerekend met Python. De tabel met alle woorden en wat erop volgt:
 

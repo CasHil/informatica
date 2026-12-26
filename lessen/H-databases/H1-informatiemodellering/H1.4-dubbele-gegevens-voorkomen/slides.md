@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H1.4 Dubbele gegevens voorkomen: normaliseren"
+title: "H1.4 Normaliseren: dubbele gegevens voorkomen"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodellering.
 layout: cover
 ---

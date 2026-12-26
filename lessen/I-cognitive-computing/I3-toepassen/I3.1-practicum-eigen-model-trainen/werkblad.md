@@ -1,4 +1,4 @@
-# Werkblad I3.1: Practicum, een eigen model trainen
+# Werkblad I3.1: Practicum: je eigen AI-model trainen
 
 Namen: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Antwoorden H1.1: Van verhaal naar model
+# Antwoorden H1.1: Een database ontwerpen: entiteiten en verbanden
 
 ## De casus van Smash in vaste vorm
 

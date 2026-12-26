@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I1.1 Wat noemen we intelligent?"
+title: "I1.1 Wanneer noem je een computer intelligent?"
 info: Informatica havo/vwo, keuzethema I Cognitive computing, subdomein I1 Intelligent gedrag.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Cognitive computing, les 1
 
 <!--
-Les I1.1. Eerste les van keuzethema I. Volgende les: I1.2 Waarnemen, leren, redeneren, handelen.
+Les I1.1. Eerste les van keuzethema I. Volgende les: I1.2 Wat AI doet: waarnemen, leren, redeneren, handelen.
 Klaarleggen: wisbordjes en stiften, werkblad I1.1 (één per leerling), exit-tickets.
 -->
 

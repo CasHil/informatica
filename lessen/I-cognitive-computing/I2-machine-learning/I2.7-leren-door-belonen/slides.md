@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I2.7 Leren door belonen"
+title: "I2.7 Reinforcement learning: leren door belonen"
 info: Informatica vwo, thema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Zonder goed antwoord
 
 <!--
-Les I2.7 (alleen vwo). Vorige les in het thema: I3.2 Eindopdracht (I2.7 en I3.3 zijn verdieping voor vwo). Volgende les: I3.3 Onder de motorkap: gradiënten volgen.
+Les I2.7 (alleen vwo). Vorige les in het thema: I3.2 Eindopdracht (I2.7 en I3.3 zijn verdieping voor vwo). Volgende les: I3.3 Gradiënten: hoe een AI-model zichzelf verbetert.
 Klaarleggen: wisbordjes en stiften, werkblad I2.7 (één per leerling), exit-tickets. Ik bedien de ontdekslide (4) in het venster dat de klas ziet.
 -->
 

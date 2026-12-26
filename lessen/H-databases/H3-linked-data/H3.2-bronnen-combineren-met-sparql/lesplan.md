@@ -1,4 +1,4 @@
-# Lesplan H3.2: Bronnen combineren met SPARQL
+# Lesplan H3.2: SPARQL: gegevens uit meer bronnen combineren
 
 Welke leerlingen spelen bij een club in Utrecht, en hoe heten ze? Het antwoord staat verspreid over de gegevens van de clubs en die van de school. De klas zoekt het eerst met de hand en merkt dat elke stap het vorige antwoord gebruikt. Daarna schrijven de leerlingen dezelfde zoektocht op als feiten met een gat erin. Dat is SPARQL: één vraag aan alle bronnen tegelijk.
 
@@ -10,7 +10,7 @@ Welke leerlingen spelen bij een club in Utrecht, en hoe heten ze? Het antwoord s
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H3.1 Linked data: gegevens die naar elkaar wijzen |
+| **Vorige les** | H3.1 Linked data: gegevens op het web die naar elkaar wijzen |
 | **Volgende les** | geen: dit is de laatste les van keuzethema H |
 | **Voorkennis** | triple, URI, Turtle (H3.1); `SELECT` en `WHERE` (C5.2); `JOIN ... ON` (C5.4); tabel en primaire sleutel (C5.1) |
 

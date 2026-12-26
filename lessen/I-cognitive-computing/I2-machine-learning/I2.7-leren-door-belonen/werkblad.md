@@ -1,4 +1,4 @@
-# Werkblad I2.7: Leren door belonen
+# Werkblad I2.7: Reinforcement learning: leren door belonen
 
 Naam: ............................................  Klas: ..............
 

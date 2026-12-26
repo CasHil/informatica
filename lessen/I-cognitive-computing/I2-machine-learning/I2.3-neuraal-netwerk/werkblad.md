@@ -1,4 +1,4 @@
-# Werkblad I2.3: Een netwerk van binnen
+# Werkblad I2.3: Hoe een neuraal netwerk werkt
 
 Naam: ............................................  Klas: ..............
 

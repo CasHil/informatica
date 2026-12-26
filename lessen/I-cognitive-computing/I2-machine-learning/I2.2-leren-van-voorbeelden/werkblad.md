@@ -1,4 +1,4 @@
-# Werkblad I2.2: Een lijn die leert
+# Werkblad I2.2: Machine learning: leren van voorbeelden
 
 Naam: ............................................  Klas: ..............
 

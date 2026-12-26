@@ -1,4 +1,4 @@
-# Werkblad I2.4: Trainen, testen en waarom het misgaat
+# Werkblad I2.4: Een AI-model trainen en testen
 
 Naam: ............................................  Klas: ..............
 

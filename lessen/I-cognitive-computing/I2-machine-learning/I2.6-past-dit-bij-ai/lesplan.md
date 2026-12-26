@@ -1,4 +1,4 @@
-# Lesplan I2.6: Past dit probleem bij AI? Vooroordelen en grenzen
+# Lesplan I2.6: Wanneer gebruik je AI, en wanneer niet?
 
 Regels, een model of een mens: wie laat je dit doen? De klas kiest bij zes problemen, en bij een paar worden de leerlingen het niet eens. Uit dat gesprek komen drie vragen die je vooraf kunt stellen. Daarna onderzoeken ze een model dat oude besluiten nadoet, met het vooroordeel erbij. Ze ontdekken waarom een kolom weghalen dat niet altijd oplost.
 
@@ -10,8 +10,8 @@ Regels, een model of een mens: wie laat je dit doen? De klas kiest bij zes probl
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I2.5 Taalmodellen: het volgende woord voorspellen |
-| **Volgende les** | I3.1 Practicum: een eigen model trainen |
+| **Vorige les** | I2.5 Hoe een chatbot tekst schrijft |
+| **Volgende les** | I3.1 Practicum: je eigen AI-model trainen |
 | **Voorkennis** | een taalmodel voorspelt wat past, niet wat waar is (I2.5); een model leert uit voorbeelden, regels schrijf je zelf (I2.1); wat een model is en dat het leert uit trainingsdata en getest wordt op testdata (I2.2, I2.4); lijsten van dictionaries (D1.17, alleen vwo-opdracht 3) |
 
 Woorden in deze les: **model**, **trainen**, **trainingsdata** en **testdata** zoals in I2.2 tot en met I2.4, en nieuw: **vooroordeel** en **proxy**. Omdat "fout" in I2.4 een getal is, heet de derde vraag hier "Wat kost een verkeerde uitkomst?": het gaat om de gevolgen voor mensen.

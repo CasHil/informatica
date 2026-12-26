@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I3.1 Practicum: een eigen model trainen"
+title: "I3.1 Practicum: je eigen AI-model trainen"
 info: Informatica havo/vwo, domein I Cognitive computing, subdomein I3 Toepassen.
 layout: cover
 ---

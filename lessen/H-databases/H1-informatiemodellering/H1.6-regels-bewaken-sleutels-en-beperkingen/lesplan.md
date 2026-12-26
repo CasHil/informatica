@@ -1,4 +1,4 @@
-# Lesplan H1.6: Regels bewaken: sleutels en beperkingen
+# Lesplan H1.6: Sleutels en regels: fouten in een database tegenhouden
 
 Een lid zonder naam, een uitlening van iemand die niet bestaat: de database van vorige les vindt het allemaal prima. De klas voorspelt bij vijf rijen of ze worden toegelaten, en schrikt van wat erdoor komt. Daarna geven de leerlingen de database regels mee. Ze bouwen hem opnieuw op en bewijzen met foute rijen dat hij nu nee zegt.
 
@@ -11,7 +11,7 @@ Een lid zonder naam, een uitlening van iemand die niet bestaat: de database van 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | H1.5 Een database bouwen met SQL |
-| **Volgende les** | H2.1 Niet alles is een tabel: documenten en grafen |
+| **Volgende les** | H2.1 Databases zonder tabellen: documenten en grafen |
 | **Voorkennis** | verwijzing en primaire sleutel (C5.1); `CREATE TABLE`, `INSERT INTO`, de types en foutmeldingen lezen (H1.5); de bieb met vier tabellen (H1.4 en H1.5). De les is op de computer |
 
 **De kern van de les.** Een database houdt zich alleen aan regels die je erin zet. De klas voorspelt eerst of de bieb van H1.5 vijf rijen accepteert en ziet dat drie foute rijen gewoon lukken. Daarna leert ze `NOT NULL` en `REFERENCES`, en de volgorde: eerst de tabel waarnaar verwezen wordt.

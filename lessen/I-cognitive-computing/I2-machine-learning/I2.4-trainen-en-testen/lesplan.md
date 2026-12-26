@@ -1,4 +1,4 @@
-# Lesplan I2.4: Trainen, testen en waarom het misgaat
+# Lesplan I2.4: Een AI-model trainen en testen
 
 Noor trekt een lijn door de punten, Daan leert ze uit zijn hoofd. Daan maakt geen enkele fout, dus Daan wint. Of toch niet? Bij vier nieuwe leerlingen draait het om. De klas ontdekt zo waarom je een model test met voorbeelden die het nog niet kent. Aan het eind herkennen de leerlingen een model dat uit het hoofd heeft geleerd, en weten ze wat daartegen helpt.
 
@@ -10,8 +10,8 @@ Noor trekt een lijn door de punten, Daan leert ze uit zijn hoofd. Daan maakt gee
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I2.3 Een neuraal netwerk van binnen |
-| **Volgende les** | I2.5 Taalmodellen: het volgende woord voorspellen |
+| **Vorige les** | I2.3 Hoe een neuraal netwerk werkt |
+| **Volgende les** | I2.5 Hoe een chatbot tekst schrijft |
 | **Voorkennis** | het model met knoppen en de fout uit I2.2 (lijn, kwadraten optellen, de functie `fout(a, b)`); het netwerk met negen knoppen en de zin "alles proberen kan niet meer" uit I2.3; `for` met `range`, `if`, lijsten (D1.8, D1.13); `random.randint` als voorbeeld van een functie uit een bibliotheek (D1.21) |
 
 Woorden in deze les: **trainingsdata** en **testdata** (de voorbeelden waarvan het model leert, en die het nooit ziet tijdens het leren), **overfitten** (te precies op de trainingsdata gepast, dus slecht op nieuwe voorbeelden), **trainingsronde** (een nieuwe stand proberen en die alleen houden als de fout kleiner is) en **ruis** (toeval in de voorbeelden dat niemand kan voorspellen). "Te simpel" (slecht op training én test) zeg je alleen in gewone woorden. "Validatiedata" komt alleen voor in vwo-opdracht 5; gradiënt en learning rate komen niet voor.

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I3.2 Eindopdracht"
+title: "I3.2 Eindopdracht: een AI-toepassing bouwen en beoordelen"
 info: Informatica havo/vwo, domein I Cognitive computing, subdomein I3 Toepassen.
 layout: cover
 ---

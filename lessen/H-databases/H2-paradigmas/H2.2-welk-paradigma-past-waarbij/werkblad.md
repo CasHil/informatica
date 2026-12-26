@@ -1,4 +1,4 @@
-# Werkblad H2.2: Welk paradigma past bij welke toepassing?
+# Werkblad H2.2: Welke soort database past bij welke toepassing?
 
 Naam: ............................................  Klas: ..............
 

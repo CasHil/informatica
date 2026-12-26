@@ -1,4 +1,4 @@
-# Werkblad H2.1: Niet alles is een tabel
+# Werkblad H2.1: Databases zonder tabellen: documenten en grafen
 
 Naam: ............................................  Klas: ..............
 

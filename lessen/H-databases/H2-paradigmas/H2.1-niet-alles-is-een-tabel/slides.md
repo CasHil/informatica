@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H2.1 Niet alles is een tabel"
+title: "H2.1 Databases zonder tabellen: documenten en grafen"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H2 Databaseparadigma's.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Documenten en grafen
 
 <!--
-Les H2.1. Vorige les: H1.6 Regels bewaken (sleutels en beperkingen). Volgende les: H2.2 Welk paradigma past bij welke toepassing?
+Les H2.1. Vorige les: H1.6 Regels bewaken (sleutels en beperkingen). Volgende les: H2.2 Welke soort database past bij welke toepassing?
 Ik leg klaar: wisbordjes en stiften, kladpapier of kaartjes (drie per tweetal), werkblad H2.1 (één per leerling) en exit-tickets.
 Voor opdracht 5 (huiswerk) staan boeken.json en leesclub.py in deze map. Ik zet ze klaar in de leeromgeving.
 -->

@@ -1,4 +1,4 @@
-# Antwoorden H2.3: Practicum, een database voor een echte situatie
+# Antwoorden H2.3: Practicum: een database voor een echte situatie
 
 Alle SQL is uitgevoerd in `bouw.py` (SQLite 3.55, verwijzingen aan), met de rijen van `rijen.sql`.
 

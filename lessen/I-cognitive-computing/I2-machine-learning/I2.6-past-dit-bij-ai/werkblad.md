@@ -1,4 +1,4 @@
-# Werkblad I2.6: Past dit probleem bij AI?
+# Werkblad I2.6: Wanneer gebruik je AI, en wanneer niet?
 
 Naam: ............................................  Klas: ..............
 

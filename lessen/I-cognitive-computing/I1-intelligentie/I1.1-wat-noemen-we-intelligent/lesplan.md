@@ -1,4 +1,4 @@
-# Lesplan I1.1: Wat noemen we intelligent?
+# Lesplan I1.1: Wanneer noem je een computer intelligent?
 
 P en Q geven antwoord op dezelfde vragen, en een van de twee is een programma. Maar wie? De klas stemt en leest daarna verder. Bij een vraag die niemand heeft voorzien, valt P door de mand: het zijn vier vaste regels. Zo vinden de leerlingen een goede test voor intelligent gedrag. Aan het eind herkennen ze het verschil tussen vaste regels en kunstmatige intelligentie.
 
@@ -11,7 +11,7 @@ P en Q geven antwoord op dezelfde vragen, en een van de twee is een programma. M
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen: eerste les van thema I |
-| **Volgende les** | I1.2 Waarnemen, leren, redeneren, handelen |
+| **Volgende les** | I1.2 Wat AI doet: waarnemen, leren, redeneren, handelen |
 | **Voorkennis** | functies met return en if (D1.5, D1.10, D1.11), een algoritme als vaste stappen (B1.1) |
 
 ## Leerdoelen

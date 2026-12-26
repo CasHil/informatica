@@ -1,4 +1,4 @@
-# Antwoorden I2.1: Regels schrijven of laten leren
+# Antwoorden I2.1: Zelf regels schrijven of een computer laten leren
 
 ## Opdracht 1
 

@@ -10,8 +10,8 @@ Je hebt een lege computer en een paar tabellen op papier. Wat zeg je als eerste?
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H1.4 Dubbele gegevens voorkomen: normaliseren |
-| **Volgende les** | H1.6 Regels bewaken: sleutels en beperkingen |
+| **Vorige les** | H1.4 Normaliseren: dubbele gegevens voorkomen |
+| **Volgende les** | H1.6 Sleutels en regels: fouten in een database tegenhouden |
 | **Voorkennis** | `SELECT`, `FROM`, `WHERE` (C5.2) en `JOIN ... ON` (C5.4) met `vraag.py`; tabel, rij, kolom, primaire sleutel (C5.1); de vier tabellen `uitleningen`, `leden`, `klassen` en `boeken` uit H1.4. De les is op de computer |
 
 **De kern van de les.** Een model op papier is nog geen database. De klas bedenkt eerst zelf wat een lege computer moet horen: eerst de tabel met kolommen en hun soort waarde, dan de rijen. Daarna bouwt ze de bieb uit H1.4 met `CREATE TABLE` en `INSERT INTO`, en controleert met een `JOIN` dat de uitleenlijst terugkomt.

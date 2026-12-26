@@ -1,4 +1,4 @@
-# Antwoorden H1.2: Een ER-diagram tekenen
+# Antwoorden H1.2: ER-diagram: je database tekenen
 
 ## Opdracht 1
 

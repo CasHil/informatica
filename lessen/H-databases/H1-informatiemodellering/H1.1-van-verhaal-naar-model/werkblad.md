@@ -1,4 +1,4 @@
-# Werkblad H1.1: Van verhaal naar model
+# Werkblad H1.1: Een database ontwerpen: entiteiten en verbanden
 
 Naam: ............................................  Klas: ..............
 

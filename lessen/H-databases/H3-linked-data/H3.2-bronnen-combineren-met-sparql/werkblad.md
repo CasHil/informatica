@@ -1,4 +1,4 @@
-# Werkblad H3.2: Bronnen combineren met SPARQL
+# Werkblad H3.2: SPARQL: gegevens uit meer bronnen combineren
 
 Naam: ............................................  Klas: ..............
 

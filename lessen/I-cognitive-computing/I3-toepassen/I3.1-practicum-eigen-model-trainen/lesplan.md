@@ -1,4 +1,4 @@
-# Lesplan I3.1: Practicum, een eigen model trainen
+# Lesplan I3.1: Practicum: je eigen AI-model trainen
 
 Welke vakjes van een raster verraden dat iemand een T tekende, en geen L? De leerlingen kleuren hun voorspelling in en zien daarna wat een model zelf ontdekt. Dan bouwen ze het na, met hun eigen tekeningen als voorbeelden. Het werkt prachtig, tot het de tekeningen van een ander tweetal krijgt. Aan het eind verklaren ze een fout van hun model met de getallen in het raster.
 
@@ -10,8 +10,8 @@ Welke vakjes van een raster verraden dat iemand een T tekende, en geen L? De lee
 | **Niveau** | havo en vwo, met een eigen route in het practicum |
 | **Duur** | 50 minuten; practicumles die voorbereidt op de eindopdracht I3.2 |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I2.6 Past dit probleem bij AI? Vooroordelen en grenzen |
-| **Volgende les** | I3.2 Eindopdracht: een toepassing bouwen en beoordelen |
+| **Vorige les** | I2.6 Wanneer gebruik je AI, en wanneer niet? |
+| **Volgende les** | I3.2 Eindopdracht: een AI-toepassing bouwen en beoordelen |
 | **Voorkennis** | een model leert uit voorbeelden en heeft knoppen: gewichten en een bias (I2.2, I2.3); trainingsdata, testdata en overfitten (I2.4); een model neemt de data over (I2.6); bestanden lezen, lijsten, `for`-lussen en functies met `return` (D1.8, D1.13, D1.18, D1.10, D1.11) |
 
 **Aansluiting op de buurlessen.** Gebruik de woorden van I2.2 tot en met I2.4: *model*, *knoppen* (gewichten en bias), *fout*, *trainen*, *trainingsdata*, *testdata* en *overfitten*. Twee dingen zijn nieuw; zeg ze hardop op slide 6 en 9. Het neuron geeft geen 0 of 1 (I2.3) maar een getal tussen 0 en 1, en de fout van één voorbeeld (met teken, zonder kwadraat) wijst de kant op waarin elke knop moet, in plaats van proberen zoals in I2.2 en I2.4.

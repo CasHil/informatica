@@ -1,4 +1,4 @@
-# Antwoorden H2.1: Niet alles is een tabel
+# Antwoorden H2.1: Databases zonder tabellen: documenten en grafen
 
 Alle code is uitgevoerd met Python 3.11. De foutmelding in 2g is in alle versies van Python 3 hetzelfde.
 

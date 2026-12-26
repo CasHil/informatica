@@ -1,4 +1,4 @@
-# Werkblad H1.3: Van model naar tabellen
+# Werkblad H1.3: Van ER-diagram naar tabellen
 
 Naam: ............................................  Klas: ..............
 

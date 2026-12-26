@@ -1,4 +1,4 @@
-# Werkblad I1.2: Waarnemen, leren, redeneren, handelen
+# Werkblad I1.2: Wat AI doet: waarnemen, leren, redeneren, handelen
 
 Naam: ............................................  Klas: ..............
 

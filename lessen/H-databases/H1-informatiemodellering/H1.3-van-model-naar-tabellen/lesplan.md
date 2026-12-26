@@ -1,4 +1,4 @@
-# Lesplan H1.3: Van model naar tabellen
+# Lesplan H1.3: Van ER-diagram naar tabellen
 
 Sam speelt in één team, dat past in een kolom. Maar Yara doet mee aan drie toernooien. Zet je die samen in één cel? Maak je drie kolommen? De leerlingen proberen het en lopen vast op volle cellen en lege kolommen. Dan vinden ze de oplossing: een tabel ertussen. Na deze les zetten ze een ER-diagram stap voor stap om in tabellen.
 
@@ -10,8 +10,8 @@ Sam speelt in één team, dat past in een kolom. Maar Yara doet mee aan drie toe
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H1.2 Een ER-diagram tekenen |
-| **Volgende les** | H1.4 Dubbele gegevens voorkomen: normaliseren |
+| **Vorige les** | H1.2 ER-diagram: je database tekenen |
+| **Volgende les** | H1.4 Normaliseren: dubbele gegevens voorkomen |
 | **Voorkennis** | tabel, rij, kolom, primaire sleutel en verwijzing (C5.1); het ER-diagram met sleutels en de getallen 1 en N (H1.2); één-op-veel en veel-op-veel (H1.1). De les is op papier |
 
 **De kern van de les.** Een database kent geen kaders en lijnen, alleen tabellen. De klas probeert eerst zelf vast te leggen dat Yara aan drie toernooien meedoet, en loopt vast; daarna leert ze de regel. Een kader wordt een tabel, bij één-op-veel komt de verwijzing aan de N-kant, en veel-op-veel wordt een tussentabel. Zo krijgt "betaald" uit H1.1 een plek.

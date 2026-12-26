@@ -10,8 +10,8 @@ Repaircafé De Schroef wil weten wie wat heeft gerepareerd. Je leerlingen bouwen
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; practicumles, in tweetallen, op de computer |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H2.2 Welk paradigma past bij welke toepassing? |
-| **Volgende les** | H2.4 Eindopdracht: model, database en verantwoording |
+| **Vorige les** | H2.2 Welke soort database past bij welke toepassing? |
+| **Volgende les** | H2.4 Eindopdracht: je eigen database ontwerpen en bouwen |
 | **Voorkennis** | entiteit, attribuut, verband, veel-op-veel (H1.1); ER-diagram met 1 en N (H1.2); van model naar tabellen en de tussentabel (H1.3); een lijst normaliseren (H1.4); `CREATE TABLE`, `INSERT INTO`, foutmeldingen lezen (H1.5); `NOT NULL`, `REFERENCES`, de volgorde van vullen en de drie meldingen (H1.6); `SELECT`, `JOIN`, `COUNT` en `GROUP BY` (C5.2 tot en met C5.4 en C5.3) |
 
 **De kern van de les.** Elk tweetal bouwt de database van een repaircafé, van verhaal tot bewezen werkende vragen. Alle stof komt uit H1 en C5; nieuw is de volgorde: eerst de vragen, dan het model, dan pas de database. Het practicum telt niet voor een cijfer en is de oefening voor de eindopdracht H2.4.

@@ -1,4 +1,4 @@
-# Antwoorden H3.2: Bronnen combineren met SPARQL
+# Antwoorden H3.2: SPARQL: gegevens uit meer bronnen combineren
 
 Volgorde van de rijen in een uitkomst mag verschillen; kijk naar de inhoud. Alle uitkomsten zijn gedraaid met `sparql.py` (Python 3.11 tot en met 3.13) op `school.ttl`, `club.ttl` en `gemeente.ttl`.
 
