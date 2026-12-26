@@ -142,7 +142,7 @@ Taal: Python.
 | C4.4 | [Beeld: pixels en kleur](lessen/C-informatie/C4-standaardrepresentaties/C4.4-beeld-pixels-en-kleur/lesplan.md) | C4 | hv |
 | C4.5 | [Geluid: meten wat je hoort](lessen/C-informatie/C4-standaardrepresentaties/C4.5-geluid-meten-wat-je-hoort/lesplan.md) | C4 | hv |
 | C4.6 | [Compressie: bestanden kleiner maken](lessen/C-informatie/C4-standaardrepresentaties/C4.6-compressie/lesplan.md) | C4 | hv |
-| C5.1 | [Tabellen en hun verbanden](lessen/C-informatie/C5-gestructureerde-data/C5.1-tabellen-en-verbanden/lesplan.md) | C5, C3 | hv |
+| C5.1 | [Databases: tabellen en hun verbanden](lessen/C-informatie/C5-gestructureerde-data/C5.1-tabellen-en-verbanden/lesplan.md) | C5, C3 | hv |
 | C5.2 | [Vragen stellen met SELECT en WHERE](lessen/C-informatie/C5-gestructureerde-data/C5.2-select-en-where/lesplan.md) | C5 | hv |
 | C5.3 | [Sorteren, tellen en groeperen](lessen/C-informatie/C5-gestructureerde-data/C5.3-sorteren-tellen-groeperen/lesplan.md) | C5 | hv |
 | C5.4 | [Tabellen combineren met JOIN](lessen/C-informatie/C5-gestructureerde-data/C5.4-tabellen-combineren-met-join/lesplan.md) | C5 | hv |
