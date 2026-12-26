@@ -1,8 +1,7 @@
 """Draai een besturing op alle drie de scenario's en laat de toets zien.
 
-Gebruik (vanuit de map met sim_microbit.py, scenarios.py en jouw programma):
-
-    python3 draai_scenarios.py mijn_besturing.py
+Gebruik: zet dit bestand in de map met sim_microbit.py, scenarios.py en jouw programma.
+Start het en typ de naam van je programma, bijvoorbeeld kamer.py.
 
 Jouw programma moet een regel hebben die begint met `SCENARIO = ` en een getal
 (zoals in de sjablonen van M2.5). Dit script maakt tijdelijke kopieën met scenario 0, 1 en 2,
@@ -14,10 +13,8 @@ import sys
 import tempfile
 from pathlib import Path
 
-if len(sys.argv) != 2:
-    sys.exit("Gebruik: python3 draai_scenarios.py mijn_besturing.py")
-
-bron = Path(sys.argv[1]).resolve()
+naam = sys.argv[1] if len(sys.argv) == 2 else input("Naam van je programma: ").strip()
+bron = Path(__file__).parent / naam
 tekst = bron.read_text(encoding="utf-8")
 if not re.search(r"^SCENARIO = \d+", tekst, re.M):
     sys.exit("Er staat geen regel 'SCENARIO = 0' in je programma.")
