@@ -167,4 +167,4 @@ Het logboek (drie zinnen per les, uit P.1) voedt onderdeel 8. Een logboekregel v
 
 - `python3 punten.py` met de drie versies (stap 1 tot en met 4) is uitgevoerd; de uitvoer hierboven is die van die uitvoering.
 - De opdrachten voor git (`init`, `add`, `commit`, `log`, `show`, `diff`, `revert --no-edit`) zijn in een proefmap uitgevoerd (git 2.43; zonder `--no-edit` opent `revert` een editor), met de uitvoer van `git log --oneline` hierboven.
-- **Nakijken:** de knoppen en menu's van het gekozen programma (zie Materiaal in het lesplan) staan niet in deze antwoorden, omdat ze per versie verschillen.
+- De knoppen en menu's van het gekozen programma (zie Materiaal in het lesplan) staan niet in deze antwoorden, omdat ze per versie verschillen.

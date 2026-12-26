@@ -14,18 +14,20 @@ Sam, Lotte en Daan slaan na elkaar hetzelfde bestand op. Wat blijft er over? All
 | **Volgende les** | P.5 Eindproject 5: de kern bouwen |
 | **Voorkennis** | een kopie bewaren vóór je iets verandert, met de les in de naam (D1.22, D1.24, D2.4); het zoekgebied: een fout zit in wat nieuw is sinds het laatst werkte (D1.23); de functiekaart (D1.19); een melding van een fout in drie delen (D1.24); uit P.1 tot en met P.3: de eisenlijst van de groep met moet, zou moeten en kan en acceptatiecriteria, en de functiekaarten per onderdeel |
 
+**Een paar dagen vooraf:** maak de repositories (zie [Materiaal van P.5](../P.5-bouwronde-1-de-kern/lesplan.md#materiaal)), probeer git en het programma uit op een schoolcomputer, en zet de adressen klaar.
+
 **Aanname over de buren.** De groepen hebben een eisenlijst uit P.2 en functiekaarten uit P.3. De codes M1, M2 en M3 in het voorbeeld zijn een keuze; een groep mag eigen nummers gebruiken. Het delen van versies tussen computers komt in P.5.
 
 **Het voorbeeldproduct** in P.4 tot en met P.6 is een aanwezigheidslijst voor Noor, een tweede programma voor dezelfde trainer. Zeg dat in de les, anders vragen leerlingen waarom de functies anders heten dan in P.3. De eisen: M1 het percentage aanwezig per speler tonen, M2 de aanwezigheid van een training invoeren, M3 een speler toevoegen, S1 bewaren in een bestand, C1 spelers onder de 50 procent markeren. Het team: Sam, Yara, Daan en Lotte.
 
 **Het project.** Deze les levert mijlpaal 4 op, plan en afspraken:
 
-- versiebeheer opgezet: afteken-punt 1, plus een lege repository per groep die je vooraf maakt;
+- versiebeheer opgezet: afteken-punt 1, plus een repository per groep met een eerste commit (zie [Materiaal van P.5](../P.5-bouwronde-1-de-kern/lesplan.md#materiaal));
 - taken per leerling: het takenbord, afteken-punt 2;
 - afspraken over elkaars werk bekijken: afspraak 4 in deel B;
 - planning per les: deel D, af als huiswerk. Teken die af aan het begin van P.5.
 
-Het bord en de geschiedenis laten later zien wat elke leerling deed; dat telt voor het individuele deel. **Nakijken:** of de school de repository van de groep al klaar heeft.
+Het bord en de geschiedenis laten later zien wat elke leerling deed; dat telt voor het individuele deel.
 
 ## Leerdoelen
 
@@ -217,8 +219,8 @@ Slide 18: "In P.5 bouwen we de kern van het product en delen we de versies in de
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - Python op elke computer, en `punten_1.py` en `punten_2.py` in de gedeelde map.
 - Eén programma voor versiebeheer voor de hele klas: GitHub Desktop (knoppen), Visual Studio Code (paneel Source Control) of de terminal. Thonny heeft geen git.
-- **Nakijken:** de namen van knoppen verschillen per versie en taal. Probeer het vooraf op een schoolcomputer en vul de kolom met knoppen op het werkblad samen in. VS Code heeft geen knop om terug te draaien; gebruik dan `git revert --no-edit <id>` in de terminal. Kijk ook of git geïnstalleerd is en of GitHub Desktop zonder account werkt.
-- Laat leerlingen in git een voornaam en hun schooladres gebruiken, geen privéadres. **Nakijken:** het schoolbeleid over accounts bij externe diensten.
+- De namen van knoppen verschillen per versie en taal. Probeer het vooraf op een schoolcomputer en vul de kolom met knoppen op het werkblad samen in. VS Code heeft geen knop om terug te draaien; gebruik dan `git revert --no-edit <id>` in de terminal. Kijk ook of git geïnstalleerd is en of GitHub Desktop zonder account werkt.
+- Laat leerlingen in git een voornaam en hun schooladres gebruiken, geen privéadres. Vraag na welke dienst de school toestaat voor accounts van leerlingen.
 - In de terminal: zonder `--no-edit` opent `git revert` een editor (vaak vim); `git show` sluit je af met `q`.
 - Per groep een A3-vel voor het bord (of een digitaal bord dat de school toestaat) en kleine briefjes in vier kleuren.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

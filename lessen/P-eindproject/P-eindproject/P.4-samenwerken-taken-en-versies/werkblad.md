@@ -86,6 +86,8 @@ Wat print het programma nu? ........ Wat had het moeten zijn? ........
 
 ...............................................................................................
 
+> Je kunt ook een oudere commit terugdraaien. Alleen die ene wijziging gaat weg; wat je daarna vastlegde, blijft staan. Voer daarna het programma uit.
+
 **Afteken-punt 1.** Een groepsgenoot controleert op je scherm: de geschiedenis heeft vier regels (drie commits met een goede boodschap en één terugdraaiing), en `punten.py` print 10 en 3.3333333333333335.
 
 Afgetekend door: ............................................
@@ -120,6 +122,8 @@ Maak de vier afspraken af. Schrijf ze zo dat een ander kan zien of jullie ze heb
 4. Voordat iemand iets deelt, kijkt ........................ ernaar. Een opmerking noemt de regel, wat je zag en een voorstel. Ze gaat over de code, niet over de maker.
 
 ## Deel C: maak het takenbord (groep)
+
+Kies eerst: de moet-eis die je gebruiker het meest wil, is ronde 1. De andere moet-eisen zijn ronde 2.
 
 Leg de eisenlijst uit P.2 en de functiekaarten uit P.3 op tafel. Zet elke moet-eis van ronde 1 en 2 op het bord. Is een eis te groot voor één persoon in één les? Knip hem dan in taken. "Klaar als" is wat een ander kan zien of testen als de taak af is. Een ronde is een les waarin je bouwt: ronde 1 is P.5, ronde 2 is P.6.
 
@@ -204,7 +208,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Deel A, hint 1.** Print het programma niet wat je verwacht? Kijk eerst of je het bestand hebt opgeslagen.
 - **Deel A, hint 2.** Zie je geen commit? Controleer of je versiebeheer in de map `oefen` hebt gestart.
-- **Deel A, hint 3.** Bij stap 5: open de geschiedenis en klik op `Bonuspunt per cijfer`. Zoek de regel met een plus.
+- **Deel A, hint 3.** Bij stap 5: open de geschiedenis en klik op `Bonuspunt per cijfer`. Vergelijk elke regel met de versie ervoor.
 - **Deel B, hint 1.** Hoe zie je over een week of jullie de afspraak hielden?
 - **Deel B, hint 2.** Begin zin 1 met iets wat je kunt aanwijzen, zoals een test of een commit.
 - **Deel C, hint 1.** Kan één persoon deze eis in één les af krijgen?
@@ -213,5 +217,5 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Deel D, hint 2.** Zet eerst alle moet-eisen vóór P.7. Verdeel ze over P.5 en P.6.
 - **Deel E, hint 1.** Welke functie roept een andere functie aan?
 - **Deel E, hint 2.** Kies één taak. Vraag: kan de eigenaar beginnen als de rest nog niets heeft?
-- **Extra, hint 1.** Wat als de tweede commit iets gebruikt uit de eerste?
+- **Extra, hint 1.** Wanneer kan de ene wijziging niet zonder de andere?
 - **Extra, hint 2.** Stel: commit 1 maakt een functie. Bedenk nu wat commit 2 doet.

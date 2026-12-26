@@ -171,7 +171,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, klik 1 en 3, en laa
 <!--
 OEFENEN, deel A, stap 1 tot en met 4 (0:10 tot 0:18, alleen op de eigen computer). Werkblad deel A.
 Ik laat in de eerste minuut één keer zien hoe het gekozen gereedschap eruitziet: waar je de boodschap typt en waar de geschiedenis staat. De woorden zijn hetzelfde, maar de knoppen verschillen per programma. Bij het eerste vastleggen gebeurt "toevoegen" met knoppen vanzelf. In de terminal typ je eerst git add .
-Tijd: opstarten telt mee. Wie het gereedschap kent, helpt zijn buur. Wie na stap 4 klaar is, wacht en leest stap 5.
+Tijd: opstarten telt mee. Wie het gereedschap kent, helpt zijn buur. Wie na stap 4 klaar is, leest stap 5. Vwo die klaar is, doet nu de extra opdracht bij deel A (een oude versie bekijken).
 Om 0:15 help ik eerst wie nog geen eerste commit heeft. Afteken-punt 1 komt pas na stap 6.
 De drie commits van stap 2 tot en met 4 zijn de voorbereiding op slide 11: het programma geeft dan 13.
 Let op: de exacte knopnamen verschillen per versie en taal. Ik controleer ze vooraf op de computers van de klas.
@@ -205,6 +205,7 @@ clicks: 1
 CONTROLE 3 (0:20 tot 0:21). Wisbordjes, tegelijk omhoog.
 Goed is B. Wie A kiest, wil de geschiedenis weggooien terwijl alle eerdere versies goed waren. Wie C kiest, heeft het systeem niet nodig gehad. Wie D kiest, geeft de verantwoordelijkheid weg.
 Vervolgvraag: "Blijft commit drie in de lijst staan?" Ja, alles blijft staan. Dat is het idee.
+Vraag: "Er is ook al een vierde commit. Is die straks weg?" Nee: terugdraaien haalt alleen weg wat in commit drie veranderde.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 11, klik 3, en doet één leerling stap 5 voor op het scherm. Pas daarna ga ik verder.
 -->
 
@@ -241,7 +242,7 @@ Stand 0: "Dit zijn de eisen. Een lijst is nog geen plan: wie doet wat, en wannee
 Klik 1: "Eerst de moet-eisen, dan de zou-moeten-eisen. Kan-eisen alleen als er tijd over is. Ronde 1 is M1: dat is wat de gebruiker het meest wil."
 Klik 2: "M1 is te groot voor één persoon. Ik knip hem in taken, één per functiekaart uit P.3, plus één voor de test."
 Klik 3: "Elke taak heeft één eigenaar. Niet 'iedereen', want dan doet niemand het. En een 'klaar als' dat ik kan controleren zonder dat de eigenaar erbij is: 8 van 10 geeft 80."
-Klik 4: "Het bord klopt. Yara is klaar, Lotte bezig, Sam en Daan moeten nog beginnen. Op de ontdekking is dit nog geen antwoord: het bord laat zien wie waaraan werkt, maar het voorkomt overschrijven niet. Daarvoor heb je versiebeheer nodig."
+Klik 4: "Het bord klopt. Yara is klaar, Lotte bezig, Sam en Daan moeten nog beginnen. Hiermee is het probleem van het begin nog niet opgelost: het bord laat zien wie waaraan werkt, maar het voorkomt overschrijven niet. Daarvoor heb je versiebeheer nodig."
 -->
 
 ---
