@@ -12,7 +12,7 @@
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.18 Bestanden lezen en schrijven |
 | **Volgende les** | D1.20 Leesbare code schrijven |
-| **Voorkennis** | functies definiëren en aanroepen (D1.10); parameters, argumenten, `return`, `print` tegenover `return` en `None` (D1.11); een functie krijgt zijn gegevens via parameters en geeft zijn uitkomst terug, die je bij de aanroep opvangt (D1.12); eisen, bouwen in fasen, een test heeft een invoer en een verwachte uitkomst (D1.9); `NameError` (D1.2). een lijst maken en `len()` (D1.13); met `for cijfer in cijfers:` door een lijst lopen, een totaal uitrekenen en tellen met een `if` in de lus (D1.14). Alleen in het voorbeeld op de slides en in de extra opdrachten: een lijst van dictionaries (D1.16, D1.17) en een tekst als rij tekens (D1.15) |
+| **Voorkennis** | functies definiëren en aanroepen (D1.10); parameters, argumenten, `return`, `print` tegenover `return` en `None` (D1.11); een functie krijgt zijn gegevens via parameters en geeft zijn uitkomst terug, die je bij de aanroep opvangt (D1.12); eisen, bouwen in fasen, een test heeft een invoer en een verwachte uitkomst (D1.9); `NameError` (D1.2); een lijst maken en `len()` (D1.13); met `for cijfer in cijfers:` door een lijst lopen, een totaal uitrekenen en tellen met een `if` in de lus (D1.14). Alleen in het voorbeeld op de slides en in de extra opdrachten: een lijst van dictionaries (D1.16, D1.17) en een tekst als rij tekens (D1.15) |
 
 **Aansluiting op eerdere lessen.** Er komt geen nieuwe Python bij. De lussen in opdracht 2 kennen de leerlingen uit D1.14 (door een lijst lopen), de lijst met dictionaries op de slides uit D1.17. Voor opdracht 4f staat `in` bij een tekst als tip op het werkblad.
 
@@ -37,7 +37,7 @@ Aan het eind van de les kan de leerling:
 | 0:23 | Voordoen: één functie | 11 | Maakt één functie af en test hem los | Zegt wat nog voorlopig is |
 | 0:27 | Controle 4 | 12 | Wisbordvraag | Schrijft een letter op |
 | 0:28 | Begeleide inoefening | 13 | Doet de eerste deeltaak voor, laat dan los | Werkblad opdracht 1 |
-| 0:34 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Werkblad, op de computer |
+| 0:34 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 15 en 16 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is 5 minuten (slide 9), met een voorspelling erin.
@@ -133,7 +133,7 @@ Havo maakt opdracht 2, vwo opdracht 4. De eerste twee minuten werkt iedereen all
 
 Wat van de route niet af is, komt bij het huiswerk.
 
-Huiswerk havo is opdracht 3, ongeveer 20 minuten; vwo 2, 3 en 5, ongeveer 40 minuten. Wie thuis geen computer heeft, schrijft de code van 2 en 3 op papier. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad. Laat leerlingen hun programma's testen met de testwaarden van het werkblad. Wie bij moment 5 fout had, maakt eerst met jou opdracht 2a.
+Huiswerk havo is opdracht 3, ongeveer 20 minuten; vwo 2, 3 en 5, ongeveer 30 minuten. Wie thuis geen computer heeft, schrijft de code van 2 en 3 op papier. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad. Laat leerlingen hun programma's testen met de testwaarden van het werkblad. Wie bij moment 5 fout had, maakt eerst met jou opdracht 2a.
 
 Vraag tijdens het rondlopen "Wanneer heb je voor het laatst uitgevoerd?" en "Hoe controleer je dat?" (opdracht 2), of "Wat is je volgende stap?" (opdracht 4). Let op:
 

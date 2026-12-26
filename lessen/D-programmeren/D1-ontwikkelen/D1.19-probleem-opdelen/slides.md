@@ -228,7 +228,7 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Het zelfstandig
 
 ---
 
-# Nu jij: bouw het rapport stap voor stap
+# Nu jij: deel op en bouw stap voor stap
 
 - Havo: opdracht 2
 - Vwo: opdracht 4

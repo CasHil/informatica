@@ -4,7 +4,14 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je knipt een groot programma in kleine stukken die je één voor één bouwt.
 
-> **Zo bouw je een groot programma.** Deel het probleem op in deeltaken: elke deeltaak begint met een werkwoord en doet één ding. Leg je deeltaken naast de opdracht: hoort bij elke eis een deeltaak? Schrijf bij elke deeltaak een functiekaart: de naam, wat erin gaat en wat eruit komt. Schrijf dan eerst het hoofdprogramma (de regels buiten de functies, die ze aanroepen), geef elke functie een voorlopige versie. Dan kun je het programma meteen uitvoeren. Maak daarna één functie tegelijk af. Gaat er iets mis, dan zit de fout in de functie die je het laatst hebt veranderd. Een hoofdprogramma met voorlopige versies heet een geraamte.
+> **Zo bouw je een groot programma.**
+>
+> 1. Deel het probleem op in deeltaken. Elke deeltaak begint met een werkwoord en doet één ding.
+> 2. Leg je deeltaken naast de opdracht: hoort bij elke eis een deeltaak?
+> 3. Schrijf bij elke deeltaak een functiekaart: de naam, wat erin gaat en wat eruit komt.
+> 4. Schrijf eerst het hoofdprogramma: de regels buiten de functies, die ze aanroepen.
+> 5. Geef elke functie een voorlopige versie. Dan kun je het programma meteen uitvoeren. Dit heet een geraamte.
+> 6. Maak één functie tegelijk af. Gaat er iets mis, dan zit de fout in de functie die je het laatst hebt veranderd.
 
 | naam | erin (parameters) | eruit (return) |
 | --- | --- | --- |
@@ -94,6 +101,8 @@ print("Onvoldoendes:", onvoldoendes)
 3. Zet tijdelijk `print(gemiddelde([6, 8]))` onderaan en voer uit. Klopt het met stap 1?
 4. Voer het hele programma uit. Wat staat er achter `Gemiddelde:`? ..............
 
+Heb je `gemiddelde` al gemaakt in D1.14 (opdracht 5a)? Dan mag je die functie gebruiken. Test hem wel.
+
 **c.** Maak `tel_onvoldoendes` af, met dezelfde stappen:
 
 1. Wat moet `tel_onvoldoendes([5.5, 5.4, 3])` teruggeven? ..............
@@ -156,7 +165,17 @@ Een programma vraagt om een wachtwoord en zegt hoe sterk het is:
 
 ............................................................................
 
+............................................................................
+
 **d.** Schrijf van elke functie een voorlopige versie. Let op wat eruit moet komen: een tekst, een getal, of `True` of `False`.
+
+............................................................................
+
+............................................................................
+
+............................................................................
+
+............................................................................
 
 ............................................................................
 
@@ -229,8 +248,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Er zijn twee eisen. Moet Sam aan allebei voldoen, of is één genoeg?
 - **Opdracht 3, hint 2.** Begin met `if gem >= 6`. Voeg daarna de eis voor de onvoldoendes toe.
 - **Opdracht 4, hint 1.** Welke deeltaak bestaat uit twee controles?
-- **Opdracht 4, hint 2.** De bovenste laag is: vragen, de sterkte bepalen, de sterkte tonen.
+- **Opdracht 4, hint 2.** De eerste deeltaak is: het wachtwoord vragen. Wat moet het programma daarna nog doen?
 - **Opdracht 5, hint 1.** Bij a: hoe zou je deze functie testen? Wat moet je dan steeds doen?
-- **Opdracht 5, hint 2.** Bij c: zoek een test waarbij maar één van de twee eisen klopt.
+- **Opdracht 5, hint 2.** Bij c: wanneer geven `or` en `and` een ander antwoord?
 - **Opdracht 6, hint 1.** Begin met `stel_vraag`. `vraag["tekst"]` is de vraag die je met `input` stelt.
 - **Opdracht 6, hint 2.** Bij b: maak in `speel_quiz` een lege lijst `fout`. Wanneer zet je daar een vraag in?
