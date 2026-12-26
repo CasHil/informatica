@@ -84,21 +84,11 @@ Helpende vragen: "Zien ze er hetzelfde uit?" en "In welke rij weet je zeker dat 
 
 **Slide 8, 5 minuten.** `(A AND B) OR NOT C`. Laat eerst voorspellen hoeveel rijen er komen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De rijen tellen binair op, van 000 tot 111. Elke extra variabele verdubbelt het aantal: 2, 4, 8. Dus 2 tot de macht n." |
-| 2 | "A AND B: alleen in de laatste twee rijen zijn A en B allebei 1." |
-| 3 | "NOT C: waar C 0 is, wordt het 1." |
-| 4 | "Nu de OR van die twee kolommen: 1 0 1 0 1 0 1 1." |
+De zinnen per klik staan in de notities.
 
 **Slide 11, 3 minuten.** `NOT (A AND NOT B)` omschrijven.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Er staat een NOT voor een haakje, dus De Morgan." |
-| 1 | "Het NOT gaat naar binnen en de AND wordt een OR: NOT A OR NOT NOT B. Het NOT bij B komt erbij." |
-| 2 | "NOT NOT B is gewoon B. Er staat nu NOT A OR B." |
-| 3 | "Klopt het? NOT (A AND NOT B) is 1 1 0 1, en NOT A OR B ook." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Elke stap heeft een regel. Kun je een stap niet benoemen, schrijf hem dan niet op." Sluit af met moment 4 op het wisbordje (vereenvoudigen).
 
@@ -126,7 +116,7 @@ Wat een fout antwoord betekent:
 
 **Slides 14 en 15, 6 minuten: werkblad opdracht 3.**
 
-1. Jij doet de eerste stap op het bord: "NOT voor een haakje, dus De Morgan: NOT A AND NOT NOT B."
+1. Ik doe: zet de eerste stap op het bord: "NOT voor een haakje, dus De Morgan: NOT A AND NOT NOT B."
 2. Samen: vraag "Welke regel past op NOT NOT B?" De klas zegt de volgende stap: NOT NOT B is B, dus `NOT A AND B`.
 3. Iedereen vult alleen de tabel van 3b in. Daarna moment 6 op het wisbordje.
 
@@ -134,7 +124,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 10 minuten.** Begin pas als moment 6 goed ging.
 
-De route staat op de slide: havo maakt opdracht 2, 4 en 6a, vwo opdracht 5, 6a en 6c. De eerste twee minuten werkt iedereen alleen. De regelkaart op het werkblad mag iedereen gebruiken. Wie klaar is, maakt opdracht 7.
+De route staat op de slide: havo maakt opdracht 2, 4 en 6a, vwo opdracht 5, 6a en 6c. De eerste twee minuten werkt iedereen alleen. De regelkaart op het werkblad mag iedereen gebruiken. Wie klaar is, maakt opdracht 8.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -147,8 +137,9 @@ De route staat op de slide: havo maakt opdracht 2, 4 en 6a, vwo opdracht 5, 6a e
 | 6b | vastzetting | Gelijkheid bewijzen met een tabel | huiswerk | overslaan |
 | 6c | verdieping | Dezelfde gelijkheid met de regels | overslaan | in de les |
 | 7 | synthese | Gelijkheid controleren met Python | huiswerk | huiswerk |
+| 8 | synthese | Alle verschillende kolommen tellen en maken | extra | extra |
 
-Huiswerk: havo ongeveer 15 minuten (6b en 7), vwo ongeveer 12 minuten (7 en wat nog niet af is). Opdracht 7 vraagt een computer met Python.
+Huiswerk: havo ongeveer 15 minuten (6b en 7), vwo ongeveer 12 minuten (7 en wat nog niet af is). Opdracht 7 vraagt een computer met Python. Zonder computer: 7a en 7b op papier.
 
 Wie bij moment 6 onder de balk zat, doet eerst met jou opdracht 3 nog een keer. Vraag tijdens het rondlopen: "Hoe controleer je je tabel?" (opdracht 2, 4 en 5) of "Hoe weet je dat je korte formule klopt?" (opdracht 6).
 
@@ -168,7 +159,7 @@ Na de les: vraag 1: 32 … %, 10 … %, 25 … %, anders … %. Vraag 2: ja met 
 
 - **Havo:** twee en drie variabelen, De Morgan en de dubbele ontkenning, gelijkheid bewijzen met een tabel.
 - **Vwo:** ook de verdeelwet (opdracht 5) en omschrijven zonder tabel (opdracht 6c). Acht rijen zijn alle mogelijkheden, dus een tabel is een bewijs.
-- **Sneller klaar:** opdracht 7 in de les.
+- **Sneller klaar:** opdracht 8 in de les.
 - **Meer steun nodig:** vul eerst de tabel in en schrijf daarna pas om, met de regelkaart ernaast.
 
 ## Misconcepties
@@ -187,7 +178,7 @@ Na de les: vraag 1: 32 … %, 10 … %, 25 … %, anders … %. Vraag 2: ja met 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (met de regelkaart).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (met de regelkaart). Deel het uit bij slide 3, niet eerder: de regelkaart verklapt de paren.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 7 (mag thuis).
 - De regels heten naar Augustus De Morgan. Spreek met je sectie af of het schoolexamen de naam vraagt.

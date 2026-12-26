@@ -88,6 +88,14 @@ True True True
 
 **c.** (I) Zet `for c in [False, True]:` als derde lus binnen de andere twee, met `links = a and (b or c)` en `rechts = (a and b) or (a and c)`. Alle acht regels geven `True`.
 
+## Opdracht 8
+
+**a.** (I) 16. Elk van de vier vakjes is 0 of 1: 2 × 2 × 2 × 2.
+
+**b.** (I) 256. Er zijn acht vakjes, dus 2 tot de macht 8.
+
+**c.** (I) Ja. Maak voor elke rij met een 1 een stuk dat alleen in die rij 1 is, bijvoorbeeld `A AND NOT B` voor rij 10. Zet de stukken met OR aan elkaar. Is de kolom helemaal 0, neem dan `A AND NOT A`.
+
 ## Exit-ticket
 
 1. (R, doel 1) 2 tot de macht 5 = 32. Veelgemaakte fouten: 10 (2 × 5) of 25 (5 × 5).

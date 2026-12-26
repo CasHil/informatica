@@ -7,13 +7,13 @@ info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K1 Bool
 layout: cover
 ---
 
-# Dezelfde uitkomst, kortere formule
+# Waarheidstabellen en formules korter maken
 
-Waarheidstabellen en vereenvoudigen
+Zes formules. Doen ze allemaal iets anders?
 
 <!--
 Les K1.2. Vorige les: K1.1 (AND, OR, NOT en tabellen met twee variabelen). Volgende les: K2.1 (van formule naar poort).
-Klaarleggen: wisbordjes en stiften, werkblad K1.2 (één per leerling, met regelkaart), exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad K1.2 (één per leerling, met regelkaart), briefjes voor het exit-ticket. Het werkblad deel ik pas uit bij slide 3.
 -->
 
 ---
@@ -21,8 +21,6 @@ clicks: 1
 ---
 
 # Welke formule geeft 1 bij A = 0 en B = 1?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['A AND B', 'NOT A AND B', 'NOT B', 'A AND NOT B']" :goed="1" />
 
@@ -41,7 +39,7 @@ build: lines
 
 # Welke formules doen precies hetzelfde?
 
-Zes formules op het werkblad. Zoek de paren.
+Werkblad opdracht 1: vul in en zoek de paren.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Slide 4 toont de zes formules. Werkblad opdracht 1: in tweetallen maakt elk tweetal van alle zes formules de laatste kolom: de één drie, de ander drie. Ik zeg: "Vergelijk daarna met je buur: welke twee formules hebben dezelfde kolom?"
@@ -52,7 +50,7 @@ Ik zeg niets over De Morgan of "gelijk".
 clicks: 6
 ---
 
-# Wie heeft dezelfde laatste kolom?
+# Welke kolommen zijn precies hetzelfde?
 
 <Waarheidstabel :vars="['A', 'B']" :legenda="true" :kolommen="[
   { kop: 'a', expr: 'NOT (A AND B)', naam: 'NOT (A AND B)' },
@@ -90,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Maken: een tabel met drie variabelen
-- Bepalen: gelijk of niet, met tabellen
-- Vereenvoudigen: schrijf de kortere formule op
+- Een tabel met drie variabelen maken
+- Met een tabel formules vergelijken
+- Een formule korter schrijven, met regels
 
 </Stagger>
 
@@ -122,7 +120,7 @@ Heeft minder dan 80% het goed, dan leggen we samen de twee kolommen naast elkaar
 clicks: 4
 ---
 
-# Drie schakelaars, hoeveel rijen?
+# Drie variabelen: hoeveel rijen?
 
 <Waarheidstabel :vars="['A', 'B', 'C']" :start="1" :kolommen="[
   { kop: 'A AND B', expr: 'A AND B' },
@@ -132,7 +130,7 @@ clicks: 4
 
 <!--
 UITLEG stap 2 en VOORDOEN (0:14 tot 0:19). Eén nieuw idee: bij drie variabelen zijn er acht rijen.
-Eerst laat ik ze voorspellen: "Bij twee schakelaars waren er vier rijen. Hoeveel bij drie?" Ik laat ze het zeggen en klik dan: de acht rijen verschijnen. De klas let op de volgorde van de rijen; een leerling legt uit waarom het er acht zijn.
+Eerst laat ik ze voorspellen: "Bij twee variabelen waren er vier rijen. Hoeveel bij drie?" Ik laat ze het zeggen en klik dan: de acht rijen verschijnen. De klas let op de volgorde van de rijen; een leerling legt uit waarom het er acht zijn.
 Ik zeg hardop: "De rijen tellen binair op: 000, 001, 010, 011, 100, 101, 110, 111. Dat is tellen van 0 tot 7, zoals in C4.1. Elke extra variabele verdubbelt het aantal rijen: 2, 4, 8, dus 2 tot de macht n."
 Klik 2 (A AND B): "Ik begin met het deel binnen de haakjes. Alleen de laatste twee rijen hebben A en B allebei 1."
 Klik 3 (NOT C): "Elke rij waar C 0 is, wordt 1." Klik 4: "Nu de OR van die twee kolommen: 1 0 1 0 1 0 1 1."
@@ -243,7 +241,7 @@ clicks: 1
 
 Werkblad opdracht 3. Noem bij elke stap de regel.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Zet de korte formule op je wisbordje.
 
@@ -277,23 +275,19 @@ Het zelfstandig werken begint pas als ongeveer 80% het goed heeft. Is het minder
 
 - Havo: 2, 4 en 6a
 - Vwo: 5, 6a en 6c
-- De eerste twee minuten werk je alleen
-- Vast? Regelkaart, dan je buur, dan ik
+- Eerst twee minuten alleen
+- Vast? Regelkaart, buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 7. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 8. Thuis havo: 6b en 7. Thuis vwo: 7.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (regelkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7). Wie bij controle 6 onder de 80% zat, werkt eerst met mij aan opdracht 3. Onderweg vraag ik: "Hoe controleer je je tabel?"
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (regelkaart, buur, ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 8). Wie bij controle 6 onder de 80% zat, werkt eerst met mij aan opdracht 3. Onderweg vraag ik: "Hoe controleer je je tabel?"
 Havo: opdracht 2 (4 minuten, acht rijen met drie kolommen), 4 (3 minuten), 6a (3 minuten). Vwo: 5 (5 minuten, acht rijen met vier kolommen), 6a (2 minuten), 6c (3 minuten).
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 is huiswerk (computer).
-Huiswerk: havo ongeveer 15 minuten (6b en 7), vwo ongeveer 12 minuten (7 en wat nog niet af is).
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 is huiswerk (computer). Zonder computer maak je 7a en 7b op papier.
+Huiswerk: havo ongeveer 15 minuten (6b en 7), vwo ongeveer 12 minuten (7 en wat nog niet af is). Opdracht 8 is voor wie eerder klaar is.
 -->
 
 ---
