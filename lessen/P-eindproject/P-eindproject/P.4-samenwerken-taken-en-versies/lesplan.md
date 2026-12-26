@@ -89,7 +89,7 @@ Vraag daarna mondeling, met een naamstokje: "Je programma werkte vorige les en n
 
 Een leerling legt na klik 2 uit waarom Sams functie weg is; een tweede zegt het na in eigen woorden.
 
-**Verbinding:** het zoekgebied uit D1.23 is hier de versie met de fout (slide 11), en elke moet-eis uit P.2 en elke functiekaart uit P.3 wordt een taak (slide 14).
+**Verbinding:** het zoekgebied uit D1.23 (de kern bouwen en testen) is hier de versie met de fout (slide 11), en elke moet-eis uit P.2 en elke functiekaart uit P.3 wordt een taak (slide 14).
 
 ## Voordoen (hardop denken)
 
@@ -177,7 +177,7 @@ Tijdbewaking:
 - 0:24: wie stap 5 niet af heeft, doet de rest thuis.
 - 0:34: deel C begint. 0:41: afteken-punt 2.
 
-**Huiswerk** (havo ongeveer 15 minuten, vwo 25): de planning en het bord voor ronde 3 en 4 afmaken, wat van deel A niet af is, en het logboek. Vwo ook de extra opdracht en deel E.
+**Huiswerk** (havo ongeveer 15 minuten, vwo 25): de planning en het bord voor ronde 3 en 4 afmaken, wat van deel A niet af is, en het logboek. Vwo ook de extra opdracht bij deel A en deel E. Zonder computer: bord en planning op papier, deel A op school.
 
 ## Afsluiting (exit-ticket)
 
@@ -190,13 +190,13 @@ Tijdbewaking:
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft minder dan 80% vraag 1 goed, verbeter dan aan het begin van P.5 samen één boodschap op het bord. Ga in P.5 eerst naar groepen met kaarten zonder klaar-als of met "iedereen" als eigenaar. Wie bij vraag 2 "weggooien" schrijft, doet stap 5 thuis opnieuw.
 
-Slide 18: "In P.5 bouwen we de dunste lijn door het product en delen we de versies in de groep."
+Slide 18: "In P.5 bouwen we de kern van het product en delen we de versies in de groep."
 
 ## Differentiatie havo/vwo
 
 - **Havo:** deel A, B, C en het begin van D, met een programma met knoppen. De terminalopdrachten staan erbij maar zijn niet nodig.
 - **Vwo:** de extra opdracht bij deel A en deel E. Extra vraag bij afteken-punt 1: "Kun je ook een commit van twee lessen geleden terugdraaien?" Goed: ja, terugdraaien maakt een nieuwe commit met het omgekeerde van die ene wijziging.
-- **Sneller klaar:** het bord voor ronde 3 en 4, en het bord vergelijken met dat van een andere groep.
+- **Sneller klaar:** de extra opdracht onderaan: wanneer maakt terugdraaien iets kapot?
 - **Meer steun nodig:** een groepsgenoot die het programma kent, doet deel A naast de leerling.
 
 ## Misconcepties

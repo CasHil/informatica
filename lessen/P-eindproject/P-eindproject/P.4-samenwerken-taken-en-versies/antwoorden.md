@@ -138,6 +138,10 @@ b. (I) Sam en Daan kunnen hun taak niet afmaken, of alleen met een voorlopige ve
 
 c. (I) Een voorlopige versie van `percentage` (die altijd 0 teruggeeft, zoals in D1.19) laat Sam en Daan eerder beginnen. Of: Lotte begint met de functie waar anderen op wachten. Beide zijn goed.
 
+## Extra: kan terugdraaien iets kapotmaken?
+
+(I) Ja. Commit 1 zet `percentage` in `logica.py`. Commit 2 roept die functie aan in `scherm.py`. Draai je alleen commit 1 terug, dan meldt git geen probleem, maar het scherm stopt met een `AttributeError`. Terugdraaien haalt één wijziging weg, ook als latere code die nodig heeft. Daarom voer je na het terugdraaien het programma weer uit.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Een boodschap die zegt wat er nu werkt, bijvoorbeeld "Percentage per speler geeft 80 bij 8 van 10". Veelgemaakte foute antwoorden: `update`, `fix`, `klaar`, `def2`.

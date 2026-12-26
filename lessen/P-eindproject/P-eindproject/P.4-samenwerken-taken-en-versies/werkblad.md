@@ -2,6 +2,8 @@
 
 Naam: ............................................  Groep: ..............
 
+**Dit leer je.** Je bewaart elke versie van je code en verdeelt het werk met je groep.
+
 Deel A doe je alleen, op je eigen computer. Deel B, C en D doe je met je groep.
 
 ## Deel A: oefen met versiebeheer (alleen)
@@ -147,7 +149,7 @@ Vul in welke eisen jullie in elke les bouwen. P.7, P.10 en P.11 liggen vast.
 
 | Les | Ronde | Wat er klaar moet zijn | Eisen |
 | --- | --- | --- | --- |
-| P.5 | 1 | De kern: één eis werkt door alle onderdelen heen (de dunste lijn) | |
+| P.5 | 1 | De kern: jullie eerste moet-eis werkt | |
 | P.6 | 2 | De rest van de moet-eisen, met tests | |
 | P.7 | | Demo en feedback | |
 | P.8 | 3 | Feedback verwerkt, de zou-moeten-eisen | |
@@ -184,4 +186,32 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 - Vwo: de extra opdracht bij deel A en deel E (ongeveer 10 minuten).
 - Vul je logboek in.
 
+Geen computer thuis? Doe het bord en de planning op papier. Maak deel A af op school.
+
 Leg het bord en de planning aan het begin van P.5 op tafel.
+
+## Extra: kan terugdraaien iets kapotmaken? (extra)
+
+Bestaat er een geval waarin je een goede commit terugdraait en het programma daarna niet meer werkt? Beschrijf twee commits waarbij dat gebeurt.
+
+Commit 1: ............................................  Commit 2: ............................................
+
+Welke draai je terug, en wat gaat er dan mis? ............................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Deel A, hint 1.** Print het programma niet wat je verwacht? Kijk eerst of je het bestand hebt opgeslagen.
+- **Deel A, hint 2.** Zie je geen commit? Controleer of je versiebeheer in de map `oefen` hebt gestart.
+- **Deel A, hint 3.** Bij stap 5: open de geschiedenis en klik op `Bonuspunt per cijfer`. Zoek de regel met een plus.
+- **Deel B, hint 1.** Hoe zie je over een week of jullie de afspraak hielden?
+- **Deel B, hint 2.** Begin zin 1 met iets wat je kunt aanwijzen, zoals een test of een commit.
+- **Deel C, hint 1.** Kan één persoon deze eis in één les af krijgen?
+- **Deel C, hint 2.** Neem de eerste moet-eis. Kijk welke functiekaarten erbij horen: elke kaart is een taak.
+- **Deel D, hint 1.** Wat moet de gebruiker bij de demo al kunnen proberen?
+- **Deel D, hint 2.** Zet eerst alle moet-eisen vóór P.7. Verdeel ze over P.5 en P.6.
+- **Deel E, hint 1.** Welke functie roept een andere functie aan?
+- **Deel E, hint 2.** Kies één taak. Vraag: kan de eigenaar beginnen als de rest nog niets heeft?
+- **Extra, hint 1.** Wat als de tweede commit iets gebruikt uit de eerste?
+- **Extra, hint 2.** Stel: commit 1 maakt een functie. Bedenk nu wat commit 2 doet.

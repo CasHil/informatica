@@ -9,7 +9,7 @@
         "uitleg": "Een los stukje programma met een eigen naam, zoals `voeg_toe`. Een bestand met code kan meerdere functies bevatten."
       }
     ],
-    "intro": "Sam, Lotte en Daan passen elk één functie aan in hetzelfde bestand, op hun eigen computer. Daarna slaan ze na elkaar op in dezelfde map. Ga met **Volgende** door de drie keer opslaan en kijk steeds naar het bestand rechts.",
+    "intro": "Drie mensen slaan op. Wiens werk blijft over? Sam, Lotte en Daan passen elk één functie aan. Klik op **Start** en kijk naar het bestand rechts.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: wat staat er in het bestand nadat Sam heeft opgeslagen? Klik daarna op **Volgende**.",
@@ -45,7 +45,7 @@
         "uitleg": "Wat het programma op het scherm laat zien als je het uitvoert. Je ziet het in het donkere vak onder de code."
       }
     ],
-    "intro": "Met versiebeheer leg je elke werkende versie van je code vast, zodat je kunt terugkijken en terugdraaien. Links staan het bestand `punten.py` en de uitvoer, rechts de geschiedenis met alle commits. Ga met **Volgende** door de zes stappen.",
+    "intro": "Hoe krijg je een werkende versie van je code terug? Links zie je `punten.py`, rechts alle vastgelegde versies. Klik op **Start** en volg de zes stappen.",
     "opdrachten": [
       {
         "vraag": "Kijk naar stap 1 en stap 3. Waarom staat er bij elke commit een boodschap?",
@@ -71,7 +71,7 @@
     "dia": 14,
     "slug": "eisen-verdelen-in-taken",
     "titel": "Eisen verdelen in taken",
-    "intro": "Een lijst met eisen is nog geen plan: niemand weet wie wat doet. Hier maken Yara, Lotte, Sam en Daan van de eisen voor een aanwezigheidslijst een takenbord, met per taak één eigenaar en een afspraak wanneer hij klaar is. Klik op **Volgende** en volg hoe de lijst een bord wordt.",
+    "intro": "Wie doet wat, en wanneer is het klaar? Vier leerlingen maken van een eisenlijst een takenbord. Klik op **Start** en volg hoe de lijst een bord wordt.",
     "begrippen": [
       {
         "term": "Moet, zou moeten, kan",
