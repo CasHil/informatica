@@ -150,8 +150,8 @@ Geef feedback op de aanpak: bij opdracht 1 en 2 "Wat is je volgende stap?", bij 
 
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
-1. Hoe groot is de kans dat minstens één van 20 mensen klikt, elk met 5%? (doel 1, goed: 64%)
-2. Een medewerker mailt een bestand naar zijn privémail om thuis te werken. Welke soort, en welke maatregel? (doel 2 en 3, goed: omweg; veilig thuiswerken makkelijker maken)
+1. Hoe groot is de kans dat minstens één van 30 mensen klikt, elk met 2%? De rekenmachine mag. (doel 1, goed: 45%)
+2. Thuis inloggen lukt niet. Een medewerker mailt zijn werk naar zijn privéadres, al mag dat niet. Welke soort, en welke maatregel? (doel 2 en 3, goed: omweg; veilig thuiswerken makkelijker maken)
 3. Waarom helpt "let beter op" niet tegen vergissingen? (doel 3, goed: bij veel mensen of mails is er altijd een misser, dus het systeem moet de fout opvangen)
 4. Wat snap je nog niet helemaal?
 

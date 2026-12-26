@@ -13,7 +13,7 @@ Jij trapt er niet in. Geldt dat ook voor honderd mensen?
 
 <!--
 Les N1.4. Vorige les: N1.3 (kwetsbare software, hoe een aanvaller binnenkomt). Volgende les: N1.5 (een risicoanalyse maken).
-Ik leg klaar: wisbordjes en stiften, werkblad N1.4 (één per leerling), exit-tickets, rekenmachines of telefoons in de zak (alleen de rekenmachine mag, bij opdracht 1).
+Ik leg klaar: wisbordjes en stiften, werkblad N1.4 (één per leerling), exit-tickets, rekenmachines of telefoons in de zak (alleen de rekenmachine mag, bij opdracht 1 en het exit-ticket).
 -->
 
 ---
@@ -303,14 +303,14 @@ Opdracht 5 (Python) is huiswerk voor iedereen. Havo: 1 min opstarten, 4 min opdr
 
 # Vul het exit-ticket in
 
-1. Kans dat minstens één van 20 mensen klikt, elk 5%?
-2. Je mailt werk naar je privéadres. Welke soort en maatregel?
+1. Kans dat minstens één van 30 mensen klikt, elk 2%? Je rekenmachine mag.
+2. Thuis inloggen lukt niet. Je mailt je werk naar je privéadres, al mag dat niet. Welke soort en maatregel?
 3. Waarom helpt "let beter op" niet tegen vergissingen?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur.
-Antwoorden: 1. 1 min 0,95 tot de macht 20 is 64% (doel 1). 2. Omweg (inloggen thuis is te lastig); maatregel: veilig inloggen op afstand makkelijker maken (doel 2 en 3). 3. Elke persoon houdt kans op een fout, en bij veel mensen of veel mails is er altijd minstens één misser; het systeem moet de fout opvangen (doel 3).
+Antwoorden: 1. 1 min 0,98 tot de macht 30 is 45% (doel 1). 2. Omweg (inloggen thuis is te lastig); maatregel: veilig inloggen op afstand makkelijker maken (doel 2 en 3). 3. Elke persoon houdt kans op een fout, en bij veel mensen of veel mails is er altijd minstens één misser; het systeem moet de fout opvangen (doel 3).
 Ik sorteer de briefjes na de les op vraag 1 en 3. Bij veel fouten bij vraag 1 begin ik N1.5 met één kansvoorbeeld op het bord.
 -->
 
