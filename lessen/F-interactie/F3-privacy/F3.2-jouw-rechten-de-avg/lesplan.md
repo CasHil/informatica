@@ -12,7 +12,7 @@ Een sportclub heeft je mailadres verkeerd en een bedrijf weet meer over je dan j
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F3.1 Wat apps en websites over jou weten |
 | **Volgende les** | F3.3 Privacy of gemak: een dilemma |
-| **Voorkennis** | een profiel (wat je afleidt uit gegevens die je bij elkaar zet) en "een nummer zonder naam kan herleidbaar zijn" ([F3.1](../F3.1-wat-weten-ze-van-jou/lesplan.md)) |
+| **Voorkennis** | een profiel (wat je afleidt uit gegevens die je bij elkaar zet) en "een nummer zonder naam kan herleidbaar zijn", uit de les over profielen ([F3.1](../F3.1-wat-weten-ze-van-jou/lesplan.md)) |
 
 De les gaat over de AVG zoals die in Nederland geldt. De meeste leerlingen zijn 15 of 16, daarom krijgt de leeftijdsgrens voor toestemming aandacht. De les is op papier, zonder computer.
 
@@ -38,7 +38,7 @@ De doelen komen pas op slide 6: de klas bedenkt eerst zelf wat ze zouden willen 
 | 0:17 | Uitleg: grondslag | 10 en 11 | Drie grondslagen, wisbordvraag | Kiest |
 | 0:20 | Uitleg: toestemming | 12 en 13 | Vrij, duidelijk, terug te nemen; wisbordvraag | Kiest |
 | 0:23 | Uitleg: inzageverzoek | 14 en 15 | Vier stappen, de Autoriteit Persoonsgegevens | Zegt mee |
-| 0:26 | Voordoen | 16 | Schrijft hardop de brief voor Noor | Kijkt |
+| 0:26 | Voordoen | 16 | Schrijft hardop de brief voor Sam | Kijkt |
 | 0:30 | Controle 5 | 17 | Wisbordvraag over de termijn | Kiest |
 | 0:31 | Begeleide inoefening | 18 | Voordoen, samen, alleen | Opdracht 4a en 4b |
 | 0:36 | Zelfstandig werken | 19 | Loopt rond | Werkblad, eigen route |
@@ -85,15 +85,9 @@ Helpende vragen: "Wat wil je dat het bedrijf doet?" en "Welk woord past daarbij?
 
 ## Voordoen (hardop denken)
 
-**Slide 16, 4 minuten.** Schrijf de brief voor Noor, één klik per onderdeel. Stel steeds de vraag: "Wat moet de lezer weten om dit uit te voeren?"
+**Slide 16, 4 minuten.** Schrijf een voorbeeldbrief voor Sam, één klik per onderdeel. Noor bewaar je voor opdracht 4. Stel steeds de vraag: "Wat moet de lezer weten om dit uit te voeren?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst zeg ik wat dit is. Met 'inzage' en het artikel in het onderwerp weet de lezer meteen waar het heen moet." |
-| 2 | "Dan wie ik ben. Ze moeten mijn gegevens kunnen vinden, dus noem ik mijn account." |
-| 3 | "Nu de kern: een kopie en vier vragen. Ik schrijf ze uit, anders krijg ik alleen een bestand en geen uitleg." |
-| 4 | "Ze mogen controleren wie ik ben, maar niet standaard om mijn ID vragen. Ik mail vanaf mijn account. Blijft er twijfel, dan scherm ik BSN en pasfoto af." |
-| 5 | "Tot slot de termijn. Ik noem de maand, zodat ze weten dat ik het weet." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij dat de brief de vier stappen van slide 14 volgt.
 
@@ -128,7 +122,7 @@ Wat een fout antwoord betekent:
 
 **Slide 19, 8 minuten.** Begin pas als moment 5 en 6 goed gingen. Zo niet, doe dan eerst opdracht 4b klassikaal en kort de tijd in.
 
-De slide zegt het al: iedereen maakt eerst 4c tot en met 4e af, daarna havo opdracht 2 en 3, vwo opdracht 2 (alleen de sterretjes) en 5a en 5b. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
+Iedereen maakt eerst 4c tot en met 4e af, daarna havo opdracht 2 en 3, vwo opdracht 2 (alleen de sterretjes) en 5a en 5b. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -158,7 +152,7 @@ Na de les: per vraag goed … %. Let bij vraag 2 op wie toch "toestemming" noemt
 
 - **Havo:** rechten en grondslagen toepassen op herkenbare voorbeelden (opdracht 2 en 3). De brief (opdracht 4) is de kern.
 - **Vwo:** opdracht 5 laat zien dat een recht grenzen heeft: vergetelheid botst met een wettelijke bewaarplicht. Dat bereidt het afwegen in F3.3 voor.
-- **Sneller klaar:** begin alvast aan opdracht 6.
+- **Sneller klaar:** begin alvast aan opdracht 6. Echt snel: 6e (extra).
 - **Meer steun nodig:** doe opdracht 4b klassikaal; de vragen staan in het kader op het werkblad.
 
 ## Misconcepties
@@ -177,7 +171,8 @@ Na de les: per vraag goed … %. Let bij vraag 2 op wie toch "toestemming" noemt
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Er is geen computer nodig.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. In de les is geen computer nodig.
+- Huiswerk (opdracht 6) vraagt een telefoon of computer. Zonder: print een privacyverklaring mee, of laat het op school doen.
 - Slide 4 heeft een stap-voor-stap-animatie. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Gebruikte artikelen van de AVG (Verordening (EU) 2016/679, sinds 25 mei 2018): art. 4 (persoonsgegeven), 6 (grondslagen), 7 en 8 (toestemming, kinderen), 9 (bijzondere categorieën), 12 (termijn), 15 tot 17, 20 en 21 (de rechten), 77 (klacht bij de toezichthouder). Verder de Uitvoeringswet AVG (art. 5) en autoriteitpersoonsgegevens.nl.
 - **nakijken** voor je het zegt:

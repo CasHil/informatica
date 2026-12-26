@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein F Interactie, subdomein F3 Privacy.
 layout: cover
 ---
 
-# Jouw rechten
+# Jouw privacyrechten
 
-De AVG
+Een bedrijf weet iets over jou. Wat kun jij eisen?
 
 <!--
 Les F3.2. Vorige les: F3.1 (wat weten ze van jou?). Volgende les: F3.3 (gemak tegen vrijheid).
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Hoe heet wat je uit gegevens afleidt?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een profiel', 'Een gebeurtenis', 'Een kaart', 'Een wachtwoord']" :goed="0" />
 
@@ -40,6 +38,8 @@ layout: statement
 ---
 
 # Vijf situaties. Wat zou jij willen eisen?
+
+Schrijf bij elke situatie één zin bij opdracht 1.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Werkblad opdracht 1 heeft dezelfde vijf situaties.
@@ -71,7 +71,7 @@ layout: statement
 
 # Dit zijn rechten, vastgelegd in de AVG
 
-Sinds 25 mei 2018 in de hele EU.
+De AVG is de Europese privacywet. Ze geldt sinds 25 mei 2018.
 
 <!--
 ONTDEKKEN (0:11). De ontdekking in één zin: jullie wensen stonden al in de wet. De AVG is de Algemene verordening gegevensbescherming (Engels: GDPR). De Autoriteit Persoonsgegevens houdt in Nederland toezicht.
@@ -86,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: het recht bij een situatie
-- Uitleggen: persoonsgegeven en grondslag
-- Schrijven: kopie en minstens twee vragen
+- Het juiste recht bij een situatie noemen
+- Uitleggen wanneer een bedrijf gegevens mag gebruiken
+- Een brief schrijven die je gegevens opvraagt
 
 </Stagger>
 
@@ -103,8 +103,6 @@ clicks: 1
 ---
 
 # Je sportclub heeft je mailadres fout. Welk recht?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Inzage', 'Rectificatie', 'Vergetelheid', 'Bezwaar']" :goed="1" />
 
@@ -134,8 +132,6 @@ clicks: 1
 
 # Welke is een persoonsgegeven?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Aantal lege flesjes in de kantine', 'Gemiddelde reistijd van alle leerlingen', 'Telefoonnummer van Noor in de klassenapp', 'Aantal bezoekers van de bieb gisteren']" :goed="2" />
 
 <!--
@@ -150,6 +146,8 @@ clicks: 3
 ---
 
 # Een bedrijf heeft een grondslag nodig
+
+Een grondslag is een reden uit de wet.
 
 <Stagger :at="1">
 
@@ -171,8 +169,6 @@ clicks: 1
 
 # Een webshop gebruikt je adres om te bezorgen. Welke grondslag?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Toestemming', 'Een overeenkomst uitvoeren', 'Een wet', 'Geen reden nodig']" :goed="1" />
 
 <!--
@@ -193,7 +189,7 @@ Onder de 16 geeft een ouder toestemming.
 <!--
 UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: wat toestemming waard is. Vrij: je mag weigeren zonder dat je iets verliest wat er niet mee te maken heeft. Duidelijk: je weet waarvoor, en je zet zelf een vinkje. Terug te nemen: intrekken moet even makkelijk zijn als geven.
 Leeftijd: AVG artikel 8 stelt de grens op 16 jaar (door lidstaten te verlagen tot 13) voor online diensten die rechtstreeks aan kinderen worden aangeboden, als toestemming de grondslag is. Nederland houdt 16 aan, en in Nederland geldt die grens niet alleen online: UAVG artikel 5 lid 1 breidt de eis van toestemming door een ouder of wettelijk vertegenwoordiger onder de 16 uit naar alle andere situaties waarin toestemming de grondslag is. Sinds 1 september 2026 mogen jongeren vanaf 12 jaar toestemming wel zelf intrekken. Veel van jullie zijn 15 of 16: zeg erbij dat het gaat om wie toestemming mag geven voor het gebruik van gegevens, niet om of je een app mag gebruiken. Bron: Uitvoeringswet AVG (UAVG), art. 5; Verordening (EU) 2016/679 (AVG), art. 8 lid 1.
-Wat er niet bij komt: wanneer een kind zelf inzage mag vragen. nakijken.
+Wat er niet bij komt: wanneer een kind zelf inzage mag vragen.
 -->
 
 ---
@@ -201,8 +197,6 @@ clicks: 1
 ---
 
 # Welke is geldige toestemming?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een vakje dat al is aangevinkt', 'Doorscrollen op de site', 'Niets doen en niets zeggen', 'Zelf aanvinken, met uitleg waarvoor, en later intrekken']" :goed="3" />
 
@@ -232,7 +226,7 @@ UITLEG stap 4 (0:23 tot 0:25). Eén nieuw idee: de vorm van het verzoek.
 Klik 1: een privacyverklaring op de site vertelt waar je moet zijn (vaak een e-mail van de privacyfunctionaris of een formulier).
 Klik 2: wat je vraagt volgt uit artikel 15: een kopie, waarvoor ze het gebruiken, met wie ze het delen, hoe lang ze het bewaren, waar het vandaan komt.
 Klik 3: ze mogen controleren of jij echt bent wie je zegt, zodat niet iemand anders jouw gegevens opvraagt. Een organisatie mag niet standaard om een kopie van je identiteitsbewijs vragen, maar moet eerst op een minder ingrijpende manier controleren (bijvoorbeeld via je account of e-mailadres). Pas als er redelijke twijfel blijft en een kopie echt nodig is, adviseert de AP om BSN en pasfoto af te schermen en doel en datum erop te zetten (bijvoorbeeld via de KopieID-app). Bron: Autoriteit Persoonsgegevens, Kopie van uw ID-bewijs: wat kunt u doen?
-Klik 4: een maand na ontvangst, en bij een ingewikkeld verzoek of veel verzoeken mag het bedrijf verlengen met nog twee maanden, als het dat binnen die eerste maand meldt (artikel 12 lid 3). De eerste kopie is gratis (artikel 15 lid 3). nakijken.
+Klik 4: een maand na ontvangst, en bij een ingewikkeld verzoek of veel verzoeken mag het bedrijf verlengen met nog twee maanden, als het dat binnen die eerste maand meldt (artikel 12 lid 3). De eerste kopie is gratis (artikel 15 lid 3).
 -->
 
 ---
@@ -258,10 +252,10 @@ clicks: 5
 <div class="brief">
 
 <div v-click="1" class="brief-r"><b>Onderwerp:</b> Verzoek om inzage (artikel 15 AVG)</div>
-<div v-click="2" class="brief-r">Ik ben Noor. Mijn account is noor@example.org.</div>
+<div v-click="2" class="brief-r">Ik ben Sam. Mijn account is sam@example.org.</div>
 <div v-click="3" class="brief-r">Ik wil een kopie van mijn gegevens. Ik wil ook weten waarvoor u ze gebruikt, met wie u ze deelt, hoe lang u ze bewaart en waar ze vandaan komen.</div>
-<div v-click="4" class="brief-r">Ik mail vanaf mijn account. Twijfelt u, dan stuur ik een kopie van mijn ID, zonder BSN en pasfoto.</div>
-<div v-click="5" class="brief-r">Ik verwacht binnen een maand antwoord. Met vriendelijke groet, Noor</div>
+<div v-click="4" class="brief-r">Ik mail vanaf mijn account. Twijfelt u, dan stuur ik een kopie van mijn ID, zonder pasfoto en BSN (burgerservicenummer).</div>
+<div v-click="5" class="brief-r">Ik verwacht binnen een maand antwoord. Met vriendelijke groet, Sam</div>
 
 </div>
 
@@ -286,8 +280,6 @@ clicks: 1
 
 # Hoeveel tijd heeft het bedrijf om te antwoorden?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['24 uur', 'Een week', 'Een maand', 'Een jaar']" :goed="2" />
 
 <!--
@@ -305,7 +297,7 @@ clicks: 1
 
 Werkblad opdracht 4. Noor kreeg na een aankoop reclame die ze niet snapt.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Schrijf op je wisbordje de eerste zin van opdracht 4b: wat Noor vraagt.
 
@@ -322,10 +314,12 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 4b klassikaal.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Eerst opdracht 4c tot en met 4e
-- Havo 2 en 3, vwo 2 en 5
-- Alleen; twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Eerst 4c tot en met 4e
+- Dan havo 2 en 3, vwo 2b, 5a, 5b
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Lees een hint, dan je buur
+
+Klaar? Begin aan opdracht 6. Thuis havo: 6. Thuis vwo: 5c en 6.
 
 <Timer :minuten="8" />
 

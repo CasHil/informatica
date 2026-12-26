@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert wat je van een bedrijf kunt eisen als het gegevens over jou heeft.
+
 ## Opdracht 1: wat wil jij eisen?
 
 **a.** Schrijf bij elke situatie in één zin wat je van het bedrijf wilt eisen.
@@ -65,7 +67,7 @@ Noor (19) kocht bij Webwinkel Zonnebloem BV een kniebrace. Daarna kreeg ze recla
 
 ...........................................................................................
 
-**c.** Hoe laat Noor zien dat ze echt Noor is?
+**c.** Schrijf in één zin hoe Noor laat zien dat ze echt Noor is.
 
 ...........................................................................................
 
@@ -73,7 +75,7 @@ Noor (19) kocht bij Webwinkel Zonnebloem BV een kniebrace. Daarna kreeg ze recla
 
 ...........................................................................................
 
-**e.** Zonnebloem heeft na ruim een maand nog niet geantwoord en ook niets laten weten. Wat kan Noor nu doen?
+**e.** Zonnebloem heeft na ruim een maand niets laten horen. Schrijf op wat Noor nu kan doen.
 
 ...........................................................................................
 
@@ -81,7 +83,7 @@ Noor (19) kocht bij Webwinkel Zonnebloem BV een kniebrace. Daarna kreeg ze recla
 
 Noor vraagt Zonnebloem ook om haar gegevens te wissen (recht op vergetelheid). Zonnebloem antwoordt: "Wij wissen uw nieuwsbrief en uw klantprofiel, maar de factuur van uw kniebrace moeten wij zeven jaar bewaren."
 
-**a.** Is dit antwoord redelijk? Leg het uit met de woorden "recht" en "grondslag".
+**a.** Is dit antwoord redelijk? Leg het uit in twee of drie zinnen. Gebruik de woorden "recht" en "grondslag".
 
 ...........................................................................................
 
@@ -106,3 +108,17 @@ Kies een app of site die je gebruikt en zoek de privacyverklaring. Schrijf de an
 **c.** Hoe vraag je inzage?
 
 **d.** Vond je de verklaring duidelijk? Schrijf op waarom wel of niet.
+
+**e.** (extra) Een bedrijf wist niets, maar zegt: "Uw gegevens zijn nu anoniem." Mag dat? Wanneer is het echt anoniem?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat wil je dat het bedrijf doet: laten zien, veranderen, weghalen, meegeven of stoppen?
+- **Opdracht 2, hint 1.** Vraag bij elke regel: kan ik hiermee één persoon aanwijzen?
+- **Opdracht 3, hint 1.** Heb je iets besteld, moet het bedrijf iets, of heb je zelf ja gezegd?
+- **Opdracht 4, hint 1.** Wat moet het bedrijf weten om Noors gegevens te vinden?
+- **Opdracht 4, hint 2.** Bij b begin je zo: "Ik wil een kopie van ... en ik wil weten ..."
+- **Opdracht 5, hint 1.** Kijk bij elk gegeven: is er een wet die bewaren verplicht?
+- **Opdracht 6, hint 1.** Zoek onderaan de app of site naar het woord "privacy".

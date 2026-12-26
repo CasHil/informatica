@@ -61,11 +61,13 @@ Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar
 
 **b.** (T2) Wissen: de nieuwsbrief en het klantprofiel. Niet wissen: de factuur, zolang de wet bewaren eist.
 
-**c.** (I) Bijvoorbeeld: Bijvoorbeeld: een wet eist bewaren (zoals de bewaarplicht voor facturen voor de belasting), je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg., je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg.
+**c.** (I) Bijvoorbeeld: een wet eist bewaren (zoals de bewaarplicht voor facturen voor de belasting), je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg.
 
 ## Opdracht 6
 
 (T2) Eigen onderzoek, niet inleveren. Een goed antwoord noemt de verantwoordelijke (a), minstens één grondslag, bijvoorbeeld een overeenkomst of toestemming (b), en waar je inzage vraagt (c). Bij d is elk eerlijk antwoord goed: een onduidelijke verklaring is zelf een bevinding.
+
+**e.** (I) Alleen als niemand de gegevens nog aan een persoon kan koppelen. Dan geldt de AVG niet meer (overweging 26 AVG). Alleen de naam weghalen is niet genoeg: een nummer kan herleidbaar blijven.
 
 ## Exit-ticket
 
