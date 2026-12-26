@@ -11,7 +11,7 @@ Everything here is public, answers included. Questions for real tests never go i
 - Multiple choice: `- A. …` for each choice and `- (1) A` as the answer.
 - A figure stands on its own line: `![what it shows](figuren/graaf.svg)`. The text has to be enough to answer without seeing it.
 
-`oefentoetsen.json` lists the practice tests: 28 to 32 points, each RTTI level within 8 points of the guideline, every unit covered, no question in two tests for the same level. The site build and `test/toetsen.test.ts` check all of this.
+`oefentoetsen.json` lists the practice tests: 28 to 32 points, each RTTI level within 8 points of the guideline, every unit covered, no question in two tests for the same level. `test/toetsen.test.ts` checks all of this.
 
 ## A good question
 
