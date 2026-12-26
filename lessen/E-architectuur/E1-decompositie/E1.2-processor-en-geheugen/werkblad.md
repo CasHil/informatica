@@ -154,8 +154,6 @@ print(geheugen)
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Hoe weet het geheugen welk kluisje je bedoelt?
-- **Opdracht 1, hint 2.** Vraag eerst wat er in kluisje 0 zit. Vergeet niet dat je het totaal ook moet bewaren.
 - **Opdracht 2, hint 1.** Bij LEES verandert alleen A of B. Bij welke opdracht verandert het geheugen?
 - **Opdracht 2, hint 2.** Regel 2: kijk in de tabel bij adres 2. Dat getal komt in B, en A blijft gelijk.
 - **Opdracht 3, hint 1.** Vraag bij elke situatie: wordt hier gerekend, even bewaard of blijvend bewaard?

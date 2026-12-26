@@ -12,7 +12,7 @@ layout: cover
 Wie rekent, wie onthoudt?
 
 <!--
-Les E1.2. Vorige les: E1.1 Een computer in lagen: van app tot chip. Volgende les: E1.3 Ophalen en uitvoeren.
+Les E1.2. Vorige les: E1.1 Een computer in lagen: van app tot chip. Volgende les: E1.3 Hoe een processor je programma uitvoert.
 Klaarleggen: wisbordjes en stiften, kladpapier, werkblad E1.2 (één per leerling, pas uitdelen bij slide 12), exit-tickets.
 Woorden uit E1.1 die ik gebruik: fysieke laag, logische laag, toepassingslaag. Vandaag zitten we in de fysieke laag.
 -->
@@ -213,12 +213,12 @@ SCHRIJF A naar 6
 Begin: adres 0 tot en met 7 bevat 4, 9, 2, 0, 8, 1, 5, 3.
 
 <!--
+Nu deel ik het werkblad uit: het laat zien hoe je het geheugen iets vraagt.
 BEGELEIDE INOEFENING (0:29 tot 0:34). Werkblad opdracht 2: een tabel met de opdrachten en kolommen A, B en wat er in het geheugen verandert.
 Ik doe de eerste twee: "LEES 1: adres 1 bevat 9, dus A is 9. LEES 2: adres 2 bevat 2, dus B is 2."
 Wij doen de volgende twee: de klas zegt A na regel 3 (11) en wat er in vakje 3 komt (11). Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?"
 Jij doet de laatste drie alleen. Daarna controle 4 op de volgende slide.
 Antwoord: A = 7, B = 4, geheugen na afloop 4, 9, 2, 11, 8, 1, 7, 3.
-Nu deel ik het werkblad uit: het laat zien hoe je het geheugen iets vraagt.
 Wie klaar is: verander alleen regel 5, zodat er op adres 6 een 10 komt. (LEES 5 naar B)
 -->
 
@@ -244,7 +244,7 @@ Heeft minder dan 80% het goed, dan maken we de tabel samen af, regel voor regel,
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 Thuis: opdracht 6 en wat niet af is. Klaar? Begin alvast.
 
@@ -252,7 +252,7 @@ Thuis: opdracht 6 en wat niet af is. Klaar? Begin alvast.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
-Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 6 is voor iedereen huiswerk; a en c kunnen al op papier.
+Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 6 is voor iedereen huiswerk; a, c en d kunnen al op papier.
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 4. Ik vraag bij opdracht 3 "Wat is je volgende stap?" en bij opdracht 4 "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Havo: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten. Vwo: opdracht 4 ongeveer 4, opdracht 5 ongeveer 6 minuten.
 Opdracht 6 is huiswerk en heeft een computer met Python nodig.
@@ -281,7 +281,7 @@ layout: end
 
 # Wie zegt de processor wat hij moet doen?
 
-Volgende les: ophalen en uitvoeren
+Volgende les: hoe een processor je programma uitvoert
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op E1.3. Vandaag gaf ik de opdrachten: LEES, SCHRIJF, A = A + B. Een echte processor krijgt die opdrachten niet van mij, maar uit het geheugen. Volgende les spelen we zelf de processor die dat doet.
