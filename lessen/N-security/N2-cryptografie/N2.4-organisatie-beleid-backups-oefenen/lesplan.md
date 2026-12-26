@@ -92,9 +92,9 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Een back-up: wat doet hij? | B (herstelt na de schade) | voorkennis | Voorkomen, buiten houden, herstellen op het bord |
 | 2 | 8 | De cloudmap synchroniseert alles. Is dat een back-up? | D (nee, een gewiste of versleutelde map wordt ook bijgewerkt) | 1 | Slide 4, klik 3 en 4: wat gebeurde er met opzet 3? |
-| 3 | 10 | Back-up om 02:00, storing om 16:00: hoeveel uur kwijt? | B (14 uur) | 2 | Nog een voorbeeld: back-up 22:00, storing 03:00 (5 uur) |
+| 3 | 10 | Back-up om 01:00, storing om 12:00: hoeveel uur kwijt? | B (11 uur) | 2 | Nog een voorbeeld: back-up 22:00, storing 03:00 (5 uur) |
 | 3b | 10 | Het systeem ligt 4 uur stil. Is dat het dataverlies? (ja of nee) | Nee, dat is de hersteltijd | 2 | Zeg: dataverlies is het werk sinds de laatste back-up; hersteltijd is hoe lang het stil ligt |
-| 3c | 10 | Je bent 14 uur werk kwijt. Is dat de hersteltijd? (ja of nee) | Nee, dat is het dataverlies | 2 | Slide 9, klik 2 en 3 apart noemen |
+| 3c | 10 | Je bent 11 uur werk kwijt. Is dat de hersteltijd? (ja of nee) | Nee, dat is het dataverlies | 2 | Slide 9, klik 2 en 3 apart noemen |
 | 4 | 12 | Account van een stagiair gehackt: welke maatregel helpt? | C (alleen de rechten die hij nodig heeft) | 3 | Slide 11, klik 1 en 3 naast elkaar |
 | 5 | 15 | Een draaiboek dat nooit is geoefend: wat gaat er mis? (schrijf en toon) | een ding dat pas bij het oefenen blijkt | 3 | Een brandoefening op school: wat leer je daarvan? |
 
@@ -114,8 +114,8 @@ Wat de foute antwoorden betekenen:
 
 Op de slide staat:
 
-- Wat: havo 2a, 2b, 3a, 3b en 4a tot en met 4c; vwo 2a, 2b, 2d, 2e en 3. Thuis: 2c, 4d en 5; vwo ook 4a tot en met 4c.
-- Hoe: alleen. De eerste twee minuten loop je alleen rond.
+- Wat: havo 2a, 2b, 3a, 3b, 4a en 4b; vwo 2a, 2b, 2d, 2e en 3. Thuis: 2c, 4c, 4d en 5; vwo ook 4a en 4b.
+- Hoe: alleen. De eerste twee minuten werken zij zonder hulp en loop jij rond.
 - Hulp: de hints onderaan het werkblad, dan de buur, dan jij.
 - Klaar: opdracht 6.
 
@@ -126,21 +126,22 @@ Op de slide staat:
 | 2d en 2e | De vier regels op opzet Z: welke mist, wat voeg je toe | niet | in de les | 2 |
 | 3a en 3b | Dataverlies en omzet uitrekenen | in de les | in de les | 3 / 2 |
 | 3c tot en met 3e | Twee schema's vergelijken met verwachte schade (N1.5) | niet | begin in de les, rest thuis | 2 in de les, 3 thuis |
-| 4a tot en met 4c | Een rechtentabel maken, wat ziet de aanvaller | in de les | thuis | 3 |
+| 4a en 4b | Een rechtentabel maken, wat ziet de aanvaller | in de les | thuis | 3 |
+| 4c | Wat ziet de aanvaller als iedereen alles mag | thuis | thuis | 1 |
 | 4d | Een beleidsregel schrijven | thuis | thuis | 2 |
 | 5 | Python: dataverlies met `%` | thuis | thuis | 15 |
 | 6 | Kiezen binnen een budget | extra | extra | 8 |
 
 Wie controle 4 of 5 fout had, begint met jou aan opdracht 2a. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Hoe controleer je dat?" bij opdracht 2 en 3, "Wat is je volgende stap?" bij opdracht 4.
 
-**Huiswerk.** Havo: opdracht 2c, 4d en 5, ongeveer 18 minuten. Vwo: daarnaast 4a tot en met 4c, de rest van 3c tot en met 3e en 5f en 5g, ongeveer 29 minuten. Weinig tijd: laat 5f, 5g en 4d vallen.
+**Huiswerk.** Havo: opdracht 2c, 4c, 4d en 5, ongeveer 18 minuten. Vwo: daarnaast 4a tot en met 4c, de rest van 3c tot en met 3e en 5f en 5g, ongeveer 29 minuten. Weinig tijd: laat 5f, 5g en 4d vallen.
 
 ## Afsluiting (exit-ticket)
 
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Waarom is synchroniseren geen back-up? (doel 1)
-2. Back-up om 22:00, storing om 03:00: wat is het dataverlies? Het herstel duurt 3 uur en elk uur stil kost 100 euro: wat kost het stilliggen? (doel 2; 5 uur en 300 euro; 500 euro haalt dataverlies en hersteltijd door elkaar)
+2. Back-up om 21:00, storing om 04:00: wat is het dataverlies? Het herstel duurt 3 uur en elk uur stil kost 100 euro: wat kost het stilliggen? (doel 2; 7 uur en 300 euro; 700 euro haalt dataverlies en hersteltijd door elkaar)
 3. Noem een organisatorische maatregel en wat hij doet wat techniek niet doet. (doel 3)
 4. Wat snap je nog niet helemaal?
 

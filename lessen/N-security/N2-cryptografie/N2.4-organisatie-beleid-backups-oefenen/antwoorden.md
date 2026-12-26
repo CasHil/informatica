@@ -116,11 +116,11 @@ Een alternatief: A, C, D en E (10 + 0 + 36 + 50 = 96 euro). Het account is dan g
 
 ## Het exit-ticket en de controlemomenten
 
-**Controle 1 (slide 2).** B (hij herstelt na de schade). **Controle 2 (slide 8).** D (een gewiste of versleutelde map wordt ook bijgewerkt). **Controle 3 (slide 10).** B (14 uur). **Controle 4 (slide 12).** C (minste rechten). **Controle 5 (slide 15).** Een ding dat pas bij het oefenen blijkt.
+**Controle 1 (slide 2).** B (hij herstelt na de schade). **Controle 2 (slide 8).** D (een gewiste of versleutelde map wordt ook bijgewerkt). **Controle 3 (slide 10).** B (11 uur). **Controle 4 (slide 12).** C (minste rechten). **Controle 5 (slide 15).** Een ding dat pas bij het oefenen blijkt.
 
 **Het exit-ticket.** Goede antwoorden:
 
 1. (R, doel 1) Een wijziging, wissen of versleuteling wordt ook bijgewerkt; je hebt geen oude versie. Veelgemaakte antwoorden: "de cloud staat elders, dus het is een back-up" (de leerling ziet alleen de plek) en "de cloud is altijd veilig" (de leerling verwart veilig met terugdraaien kunnen).
-2. (T1, doel 2) Dataverlies: 5 uur (22:00 tot 03:00, over middernacht). Stilliggen: 3 uur maal 100 euro is 300 euro. Wie 5 uur maal 100 euro rekent (500) of 8 uur gebruikt, mengt dataverlies en hersteltijd: het dataverlies is wat je kwijt bent, de hersteltijd hoe lang het stil ligt. Andere veelgemaakte fout: 19 uur (de klok niet over middernacht).
+2. (T1, doel 2) Dataverlies: 7 uur (21:00 tot 04:00, over middernacht). Stilliggen: 3 uur maal 100 euro is 300 euro. Wie 7 uur maal 100 euro rekent (700) of 10 uur gebruikt, mengt dataverlies en hersteltijd: het dataverlies is wat je kwijt bent, de hersteltijd hoe lang het stil ligt. Andere veelgemaakte fout: 19 uur (de klok niet over middernacht).
 3. (T2, doel 3) Bijvoorbeeld minste rechten (verkleint het gevolg van een gehackt account), een draaiboek (iedereen weet wie wat doet) of een herstelproef (je weet dat de back-up werkt). Wat hij doet wat techniek niet doet: afspraken vastleggen, rollen verdelen, vooraf testen. Veelgemaakt: een technische maatregel noemen, zoals een langer wachtwoord.
 4. Eigen vraag, geen label. Als veel leerlingen schrijven dat een back-up genoeg is: terug naar opdracht 2 en 1b.
