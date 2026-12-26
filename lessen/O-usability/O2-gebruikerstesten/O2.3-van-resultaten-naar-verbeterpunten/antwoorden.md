@@ -29,6 +29,8 @@ Volgorde op score: A (12), B (9), F (5), E (4), C (4), D (1). C en E hebben deze
 | R | Het kluisnummer is klein en lichtgrijs | ● | ● | ● | ● | 4 |
 | S | Verwijderen zonder vraag vooraf | | ● | | | 1 |
 
+Er zijn vier problemen; de rijen T en U blijven leeg.
+
 Notities per rij: P is 1, 2, 3; R is 4, 5, 6, 7; Q is 8, 9; S is 10. De letters en de volgorde van de rijen mogen anders zijn; de aantallen niet. Kijk dus ook bij opdracht 3 naar het probleem en niet naar de letter.
 
 **b.** (T1) **3** van 4 (Fenna, Ravi en Joris).
@@ -83,6 +85,12 @@ Wat telt: een getal bij het bewijs, een verandering die je kunt tekenen (kleur, 
 
 **b.** (T2) Een voorbeeld: Bewijs: Mo zegde per ongeluk de verkeerde reservering af en kreeg die niet terug. Verandering: na tikken op Afzeggen toont een venster "Reservering van donderdag afzeggen?" met Annuleren als standaardknop, en daarna staat "Ongedaan maken" vijf seconden in beeld. Controle: bij een nieuwe test tikt een tester bewust verkeerd; 5 van 5 herstellen dit zonder hulp.
 
+## Opdracht 7
+
+**a.** (I) Een voorbeeld: X heeft ernst 1 en vijf testers, Y heeft ernst 3 en twee testers. Keer: X is 5, Y is 6, dus Y eerst. Plus: X is 6, Y is 5, dus X eerst.
+
+**b.** (I) Beide kanten zijn goed met een reden. Voor keer pleit dat een erger probleem sneller omhoog gaat, zoals Y hierboven. Voor plus pleit dat hij makkelijk uit te rekenen is. Een sterk antwoord noemt dat beide regels de ramp niet vanzelf bovenaan zetten.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Drie stippen: onder Sam, Noor en Yara; twee lege vakjes (Daan, Mo). "3 van 5." Veelgemaakte fouten: een stip bij alle vijf of bij Daan en Mo (de testers zonder probleem).
@@ -96,7 +104,7 @@ Wat telt: een getal bij het bewijs, een verandering die je kunt tekenen (kleur, 
 | Moment | Vraag | Antwoord |
 | --- | --- | --- |
 | Voorkennis | Drie vragen voor de ernst | A (hoe vaak, hoe erg, te omzeilen) |
-| 1 | Sam zoekt 40 s, Daan zoekt 90 s en geeft op | C (één probleem, twee testers) |
+| 1 | Sam en Daan kunnen de datum niet lezen, Daan geeft op | C (één probleem, twee testers) |
 | 2 | Ernst 3, twee testers | B (6) |
 | 3 | Ernst 4, één tester | D (meenemen) |
 | 4 | Welk verbeterpunt is bruikbaar | B (bewijs, verandering, meting) |

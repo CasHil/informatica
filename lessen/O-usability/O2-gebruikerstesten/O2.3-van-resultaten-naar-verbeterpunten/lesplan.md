@@ -70,7 +70,7 @@ Vraag daarna mondeling: "Wat is ernst 4?" (een ramp: je verliest iets en krijgt 
 **Slides 3 tot 5, 8 minuten.** Zeg niets over groeperen.
 
 1. Slide 3, 1 minuut: Leenbox is een app van de mediatheek, met drie taken en vijf testers. Het team heeft tijd voor drie verbeteringen.
-2. Slide 4, 5 minuten: werkblad opdracht 1 in tweetallen. Eerst twee minuten alleen kiezen, dan overleggen. Luister naar de redenen. Ziet iemand dat notities over hetzelfde gaan, zeg dan alleen: "Schrijf het erbij."
+2. Slide 4, 5 minuten: werkblad opdracht 1 in tweetallen (alleen dat blad). Eerst twee minuten alleen kiezen, dan overleggen. Luister naar de redenen. Ziet iemand dat notities over hetzelfde gaan, zeg dan alleen: "Schrijf het erbij."
 3. Slide 5, 2 minuten: vingerstem per notitie, schrijf de aantallen op het bord. Drie tweetallen zeggen waarom. Vraag tot slot: "Drie teams, drie lijsten. Hoe kom je tot één?"
 
 Helpende vragen: "Gaat deze notitie over iets nieuws, of zag je dit net ook al?" en "Wat als je alleen op het aantal testers let?"
@@ -115,7 +115,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Sam zoekt 40 s, Daan zoekt 90 s en geeft op: één probleem of twee? | C (één probleem, twee testers) | 1 | Slide 7, klik 1: noem per rij de oorzaak |
+| 1 | 8 | Sam en Daan kunnen de datum niet lezen, Daan geeft op: één of twee? | C (één probleem, twee testers) | 1 | Slide 7, klik 1: noem per rij de oorzaak |
 | 2 | 10 | Ernst 3 en twee testers: score? | B (6) | 2 | Reken rij B van slide 9 samen na |
 | 3 | 12 | Ernst 4, één tester, score 4: wat doe je? | D (meenemen) | 2 | Slide 11 opnieuw: "Wie overkomt dit?" |
 | 4 | 14 | Welk verbeterpunt kan een team gebruiken? | B (bewijs, verandering, meting) | 3 | Bouw A samen om tot drie delen |
@@ -148,6 +148,9 @@ Wat een fout antwoord betekent:
 | 4 | Een verbeterpunt in drie delen | in de les | in de les |
 | 5 | Wat mag je concluderen bij vier testers? | huiswerk | 5a in de les, 5b en 5c thuis |
 | 6 | Twee verbeterpunten voor Leenbox | huiswerk | huiswerk |
+| 7 | Plus of keer? (extra) | klaar? | klaar? |
+
+Huiswerk: havo opdracht 5 en 6 (ongeveer 18 minuten), vwo 5b, 5c en 6 (ongeveer 15 minuten). Achteraan op het werkblad staan hints.
 
 Wie bij moment 1 tot en met 5 fout had, begint opdracht 3 met jou. Vraag tijdens het rondlopen: "Hoe weet je zeker dat je geen ramp mist?" en "Kun je de controle echt meten?"
 
@@ -168,7 +171,7 @@ Onderaan: "Wat snap je nog niet?" Na de les: noteer per vraag hoeveel procent go
 
 - **Havo:** de ernst is gegeven. Ordenen, de score, de ramp en één verbeterpunt (opdracht 3 en 4).
 - **Vwo:** bepaalt de ernst zelf met een reden (3a), en onderzoekt in opdracht 5 wat je bij vier testers mag concluderen. Dat is de aanloop naar O2.4.
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** opdracht 7.
 - **Meer steun nodig:** vul bij opdracht 2 rij P samen in (stippen bij Fenna, Ravi en Joris, 3 van 4). Bij opdracht 4 staan de drie delen in een kader.
 
 ## Misconcepties
@@ -187,6 +190,7 @@ Onderaan: "Wat snap je nog niet?" Na de les: noteer per vraag hoeveel procent go
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Print opdracht 1 los en deel die uit bij slide 4. De rest deel je uit bij slide 15: daarop staat hoe je groepeert en rekent.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computers.
 - Slide 7, 9 en 11 bouwen stap voor stap dezelfde matrix verder op.
 - Er zijn geen echte merken of personen gebruikt (Leenbox, Kluis en de testers).

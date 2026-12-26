@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je kiest na een test van een app wat je als eerste verbetert.
+
 ## Opdracht 1: kies drie notities
 
 Leenbox is een app van de mediatheek. Je reserveert er een oplader of kabel mee (taak 1), verlengt je lening (taak 2) en zegt een reservering af (taak 3). Vijf testers deden de test: Sam, Noor, Daan, Yara en Mo. De notulist schreef op wat hij zag en hoorde.
@@ -25,7 +27,7 @@ Leenbox is een app van de mediatheek. Je reserveert er een oplader of kabel mee 
 
 Notities: ........  ........  ........
 
-**b.** Waarom kies je deze drie?
+**b.** Schrijf op waarom je deze drie kiest.
 
 ...............................................................................................
 
@@ -48,7 +50,7 @@ Met de app Kluis open je het slot van je schoolkluisje (taak 1) en meld je een d
 | 9 | Joris, taak 2: ook "Fout 4" en een leeg formulier, hij begint opnieuw |
 | 10 | Ravi, taak 2: tikt op Verwijder bij Mijn kluis; de kluis is meteen losgekoppeld, zonder vraag |
 
-**a.** Vul de matrix in: een tabel met een rij per probleem en een kolom per tester. Notities met dezelfde oorzaak zijn één probleem: één rij. Zet een stip (●) bij elke tester die het probleem kreeg. Notitie 1 tot en met 3 doe je samen met je docent.
+**a.** Vul de matrix in: een tabel met een rij per probleem en een kolom per tester. Notities met dezelfde oorzaak zijn één probleem: één rij. Zet een stip (●) bij elke tester die het probleem kreeg. Notitie 1 tot en met 3 doe je samen met je docent. Je hebt niet alle rijen nodig.
 
 | Letter | Probleem (korte naam) | Fenna | Ravi | Tess | Joris | Aantal van 4 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -56,6 +58,8 @@ Met de app Kluis open je het slot van je schoolkluisje (taak 1) en meld je een d
 | Q | | | | | | |
 | R | | | | | | |
 | S | | | | | | |
+| T | | | | | | |
+| U | | | | | | |
 
 **b.** Hoeveel testers kregen het probleem met de grijze knop Open? ........ van 4
 
@@ -63,30 +67,33 @@ Met de app Kluis open je het slot van je schoolkluisje (taak 1) en meld je een d
 
 > **Zo bepaal je de volgorde.** Score = ernst × aantal testers. De hoogste score pak je als eerste aan. Bij een gelijke score gaat de hoogste ernst voor. Een probleem met ernst 4 (een ramp) pak je altijd aan, ook als het maar één tester overkwam.
 
-**a. (vwo)** Bepaal zelf de ernst van P, Q, R en S, van 1 (kleine ergernis) tot 4 (ramp). Gebruik de drie vragen: hoe vaak, hoe erg, te omzeilen? Schrijf bij elk cijfer een korte reden.
+**a. (vwo)** Bepaal zelf de ernst van elk probleem uit je matrix, van 1 (kleine ergernis) tot 4 (ramp). Gebruik de drie vragen: hoe vaak, hoe erg, te omzeilen? Schrijf bij elk cijfer een korte reden.
 
-P: ...... ......................................................................................
+| Letter | Ernst | Reden |
+| --- | --- | --- |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 
-Q: ...... ......................................................................................
-
-R: ...... ......................................................................................
-
-S: ...... ......................................................................................
-
-**b.** Vul de tabel in. Havo gebruikt deze ernst: grijze knop Open = 3, "Fout 4" en leeg formulier = 3, klein kluisnummer = 2, verwijderen zonder vraag = 4. Vwo gebruikt de ernst van vraag a.
+**b.** Vul de tabel in. Havo gebruikt deze ernst: het probleem van notitie 1 = 3, van notitie 4 = 2, van notitie 8 = 3, van notitie 10 = 4. Vwo gebruikt de ernst van vraag a.
 
 | Letter | Probleem | Testers | Ernst | Score | Plek in de volgorde |
 | --- | --- | --- | --- | --- | --- |
-| P | | | | | |
-| Q | | | | | |
-| R | | | | | |
-| S | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
+| | | | | | |
 
-**c.** Het team heeft tijd voor twee verbeteringen. Welke twee staan bovenaan?
+**c.** Het team heeft tijd voor twee verbeteringen. Schrijf op welke twee bovenaan staan.
 
 ...............................................................................................
 
-**d.** Welke problemen pak je uiteindelijk aan? Kijk ook naar de ernst.
+**d.** Schrijf op welke problemen je uiteindelijk aanpakt. Kijk ook naar de ernst.
 
 ...............................................................................................
 
@@ -106,17 +113,17 @@ Controleer: staat er een getal bij het bewijs? En kun je na de volgende test zie
 
 ## Opdracht 5: wat mag je concluderen?
 
-**a.** Drie van de vier testers liepen tegen de grijze knop Open aan. Een collega schrijft: "75 procent van alle leerlingen heeft hier last van." Wat is er mis met die zin? Wat schrijf je wel?
+**a.** Drie van de vier testers liepen tegen de grijze knop Open aan. Een collega schrijft: "75 procent van alle leerlingen heeft hier last van." Schrijf op wat er mis is met die zin, en schrijf een betere zin.
 
 ...............................................................................................
 
 ...............................................................................................
 
-**b.** Probleem X heeft ernst 1 en vier van de vier testers. Probleem Y heeft ernst 3 en één van de vier testers. Reken de scores uit. Welk probleem staat bovenaan?
+**b.** Probleem X heeft ernst 1 en vier van de vier testers. Probleem Y heeft ernst 3 en één van de vier testers. Reken de scores uit en schrijf op welk probleem bovenaan staat.
 
 ...............................................................................................
 
-**c.** Vind je die volgorde terecht? Leg uit welke regel je zou toevoegen.
+**c.** Schrijf op of je die volgorde terecht vindt, en welke regel je zou toevoegen.
 
 ...............................................................................................
 
@@ -137,3 +144,31 @@ Gebruik de notities van opdracht 1. Schrijf een verbeterpunt in drie delen voor:
 ...............................................................................................
 
 ...............................................................................................
+
+## Opdracht 7: plus of keer? (extra)
+
+Een collega wil de score anders uitrekenen: ernst **plus** aantal testers.
+
+**a.** Bedenk twee problemen die met plus in een andere volgorde komen dan met keer.
+
+...............................................................................................
+
+**b.** Schrijf op welke rekenregel jij beter vindt, en waarom.
+
+...............................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Lees alle notities eerst. Gaan er een paar over hetzelfde?
+- **Opdracht 2, hint 1.** Vraag bij elke notitie: waardoor ging het mis?
+- **Opdracht 2, hint 2.** Vergelijk notitie 4 met een van de eerste drie. Ligt het aan dezelfde oorzaak?
+- **Opdracht 3, hint 1.** Neem bij elke rij twee getallen uit je tabel: de testers en de ernst.
+- **Opdracht 3, hint 2.** Lees het kader nog eens. Bij welke ernst geldt een extra regel?
+- **Opdracht 4, hint 1.** Begin met je matrix: hoeveel testers kregen dit probleem?
+- **Opdracht 4, hint 2.** Stel je het nieuwe scherm voor. Wat zou je daarop kunnen tekenen?
+- **Opdracht 5, hint 1.** Over wie weet je na deze test iets, en over wie niet?
+- **Opdracht 6, hint 1.** Zoek de notities van dat probleem terug en tel de testers.
+- **Opdracht 6, hint 2.** Voor de controle kies je een taak, een aantal testers en een grens.
+- **Opdracht 7, hint 1.** Probeer een probleem met veel testers en lage ernst naast een ander.
