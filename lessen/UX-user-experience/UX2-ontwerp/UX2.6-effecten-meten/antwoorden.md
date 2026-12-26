@@ -56,7 +56,7 @@ Controleer: staat "niet aangetoond" waar het hoort (niet "gelijk"), is de tegenm
 
 ## Opdracht 6
 
-**a en b.** (I) Geen vast antwoord. Controleer: past de maat bij het effect (denken: goed of fout; doen: tellen; voelen: cijfer), staat er wat de maat niet laat zien, en zijn hoofdmaat en tegenmaat verschillend. Voorbeeld: Kletsnet, voelen: cijfer voor "ik voel me niet gestoord door meldingen"; laat niet zien of iemand dat ook echt doet.
+**a tot en met c.** (I) Geen vast antwoord. Controleer: past de maat bij het effect (denken: goed of fout; doen: tellen; voelen: cijfer), staat er wat de maat niet laat zien, en zijn hoofdmaat en tegenmaat verschillend. Voorbeeld: Kletsnet, voelen: cijfer voor "ik voel me niet gestoord door meldingen"; laat niet zien of iemand dat ook echt doet. Voorbeeld bij c: hoofdmaat "minuten in de app" gaat omhoog door meer meldingen; een cijfer voor "ik voel me niet gestoord" als tegenmaat ziet dat.
 
 ## Exit-ticket (slide 17)
 
@@ -68,7 +68,7 @@ Controleer: staat "niet aangetoond" waar het hoort (niet "gelijk"), is de tegenm
 ## Antwoorden op de controlevragen in de les
 
 - Voorkennis (slide 2): B, niet aangetoond.
-- Controle 1 (slide 8): C, het cijfer voor "ik voelde me eerlijk behandeld".
-- Controle 2 (slide 10): A, schudden, twee groepen, sommen vergelijken.
+- Controle 1 (slide 8): D, de vraag "hoe zeg je op?", geteld als goed of fout.
+- Controle 2 (slide 10): A, nep-B is 10 punten hoger dan nep-A.
 - Controle 3 (slide 14): B, niet zomaar invoeren, eerst wegen.
 - Controle 4 (slide 15): een zin als in opdracht 2d.
