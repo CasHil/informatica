@@ -84,18 +84,13 @@ Zeg: "Volgt een mens in de praktijk altijd het systeem, dan telt hij niet." Voor
 
 **Slide 9, 2 minuten.** De vier briefvragen. Het zijn de vragen die de klas bij slide 5 zelf wilde stellen. De burger heeft recht op uitleg over de logica (AVG artikel 15) en een overheidsbesluit moet goed gemotiveerd zijn (Awb artikel 3:46). De burger krijgt redenen en zwaarte, niet de broncode.
 
-**Slide 12, 3 minuten.** Lees eerst de zin onder de kop: de organisatie is verantwoordelijk, niet het algoritme en niet de leverancier. Daarna één klik per stap: inzage (F3.2), bezwaar binnen zes weken (Awb artikel 6:7), de rechter, de Autoriteit Persoonsgegevens. Noem bij klik 2 ook de waarborgen van artikel 22 lid 3: een mens die kan ingrijpen, je standpunt geven, het besluit aanvechten.
+**Slide 12, 3 minuten.** Zeg eerst: de organisatie is verantwoordelijk, niet het algoritme en niet de leverancier. Daarna één klik per stap: inzage (F3.2), bezwaar binnen zes weken (Awb artikel 6:7), de rechter, de Autoriteit Persoonsgegevens. Noem bij klik 2 ook de waarborgen van artikel 22 lid 3: een mens die kan ingrijpen, je standpunt geven, het besluit aanvechten.
 
 ## Voordoen (hardop denken)
 
 **Slide 10, 4 minuten.** De brief aan Noor: "Uw aanvraag is geselecteerd voor extra controle. Reden: risicoscore." Zeg eerst: "Wat weet Noor nu? Dat ze gecontroleerd wordt, en dat een score de reden is. Meer niet." Vanaf klik 2 stelt de klas de vraag voordat je klikt.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wie besliste? Dat staat er niet. Ik voeg toe: een medewerker, met de score als hulp. Nu weet Noor wie ze kan bellen." |
-| 2 | "Welke feiten telden mee? 2 verhuizingen, wisselend inkomen, wijk Zuid. Nu ziet Noor dat de wijk meetelt. Mag dat eigenlijk?" |
-| 3 | "Hoe zwaar? 20, 20 en 25: samen 65 punten, grens 50. De wijk is 25 punten. Zonder de wijk had Noor 40 en geen controle." |
-| 4 | "Wat kan ik doen? Bezwaar binnen zes weken, en een medewerker kijkt opnieuw. Zonder dit is de brief een dichte deur." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Ik heb de brief niet vriendelijker gemaakt, maar controleerbaar."
 
@@ -105,7 +100,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Een mens leest het dossier en mag afwijken: uitsluitend geautomatiseerd? | B (nee) | 1 | Slide 7, lijn 2 en 3: wat kan de mens wel en niet? |
+| 1 | 8 | Lage score, maar de medewerker neemt haar toch aan: uitsluitend geautomatiseerd? | B (nee) | 1 | Slide 7, lijn 2 en 3: wat kan de mens wel en niet? |
 | 2 | 11 | Welke afwijzing is goed uitgelegd? | D (feiten, zwaarte, bezwaar) | 2 | Loop de vier briefvragen langs bij A en bij D |
 | 3 | 13 | Wie is verantwoordelijk als het systeem een fout maakt? | C (de gemeente) | 3 | Vraag: "Wie stuurt de brief?" |
 | 4 | 15 | Een mens, redenen, maar niets over bezwaar: wat ontbreekt? | A (hoe je de afwijzing aanvecht) | 2 en 3 | Maak opdracht 1a samen |
@@ -130,7 +125,7 @@ Sommige leerlingen of hun ouders kennen dit geval misschien. Blijf bij de feiten
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten.** Begin pas als moment 3 en 4 goed gingen; maak anders eerst opdracht 1a samen en kort in tot 7 minuten. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik."
+**Slide 16, 10 minuten.** Begin pas als moment 3 en 4 goed gingen; maak anders eerst opdracht 1a samen en kort in tot 7 minuten. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij."
 
 | Opdracht | Inhoud | Basis | Verdieping | Tijd |
 | --- | --- | --- | --- | --- |
@@ -144,7 +139,7 @@ Sommige leerlingen of hun ouders kennen dit geval misschien. Blijf bij de feiten
 
 In de les is alles op papier; opdracht 4 en 6 vragen een computer. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1a. Vraag bij het rondlopen: "Hoe weet je dat die mens echt meebeslist?"
 
-**Huiswerk:** basis ongeveer 10 minuten (opdracht 3), verdieping ongeveer 30 minuten (opdracht 2, 3 en 4).
+**Huiswerk:** basis ongeveer 10 minuten (opdracht 3), verdieping ongeveer 30 minuten (opdracht 2, 3 en 4). Opdracht 4 vraagt een computer met Python. Geen computer thuis? Dan op een computer op school.
 
 ## Afsluiting (exit-ticket)
 
@@ -182,15 +177,14 @@ Na de les: vraag 1 goed … %. Vraag 2 twee goed … %, één goed … %. Vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit na controle 4 (slide 15): de kaders verklappen de regel en de briefvragen.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 4 (de proefrit) is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Slide 7 (de drie besluitlijnen) en slide 10 (de brief) bedien je met klikken.
 - Thuis een computer met Python 3.11 of nieuwer voor opdracht 4 en 6. De uitvoer van opdracht 4c is 60.7, 63.2, 64.6, 65.5 en 66.2 (één regel per ronde). Met 50 en 50 (opdracht 4d) is dat 53.6, 52.6, 52.1, 51.7 en 51.5.
-- **Bronnen en jaartallen (feiten over regelgeving en voorbeelden veranderen).** Niet alles hieronder is gecontroleerd in de bron; kijk het na vóór je het gebruikt.
-  - Verordening (EU) 2016/679, de AVG: artikel 22 (geautomatiseerde individuele besluitvorming; lid 1 het recht, lid 2 de uitzonderingen, lid 3 de waarborgen) en artikel 15 lid 1 sub h (nuttige informatie over de onderliggende logica). Nakijken: de lidnummers op eur-lex.europa.eu.
-  - Algemene wet bestuursrecht (Awb): artikel 3:46 (deugdelijke motivering), artikel 6:7 (bezwaartermijn zes weken). Nakijken op wetten.overheid.nl, en dat de termijn voor het besluit in jullie voorbeeld ook zes weken is.
-  - Hof van Justitie van de EU, 7 december 2023, zaak C-634/21 (SCHUFA Holding, "Scoring"): het opstellen van een kredietscore kan zelf een geautomatiseerd besluit zijn als een derde een beslissende rol speelt bij het besluit (punt 50) of het besluit hoofdzakelijk afhangt van de score (punt 73). De Nederlandse tekst van het arrest gebruikt de woorden "in beslissende mate" niet letterlijk; de les gebruikt ze als korte samenvatting (bron: HvJ EU, 7 december 2023, C-634/21, ECLI:EU:C:2023:957, https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021CJ0634, geraadpleegd 2026-12-07). Gebruikt in opdracht 1d.
-  - Verordening (EU) 2024/1689, de AI-verordening: alleen als achtergrond bij slide 7 (hoog risico uit I2.6). Nakijken, alleen als een leerling ernaar vraagt: of artikel 86 (recht op uitleg bij hoog-risicosystemen) zo geldt en vanaf wanneer (I2.6 noemt 2 augustus 2026 voor de meeste regels; de stand in december 2026 is niet gecontroleerd). Niet in de slides of het werkblad.
-  - AVG artikel 22 lid 3 (waarborgen: menselijke tussenkomst, standpunt, aanvechten) geldt volgens de tekst voor de uitzonderingen van lid 2 onder a en c (overeenkomst, toestemming); voor onder b (bij wet toegestaan) moet de wet zelf passende waarborgen bevatten (bron: Verordening (EU) 2016/679, art. 22 lid 2 en 3, https://eur-lex.europa.eu/eli/reg/2016/679/oj, geraadpleegd 2026-12-07). De les noemt de waarborgen als hoofdregel.
-  - Kinderopvangtoeslag (slide 14): Autoriteit Persoonsgegevens, onderzoek naar de verwerking van nationaliteit door de Belastingdienst/Toeslagen, 2020 (onrechtmatig en discriminerend); Parlementaire ondervragingscommissie Kinderopvangtoeslag, "Ongekend onrecht", december 2020. Nakijken: de exacte formuleringen en of "geen duidelijke reden" nog zo in de bronnen staat. De les noemt geen personen en blijft bij de waarborgen.
-  - Algoritmeregister van de Nederlandse overheid (opdracht 6) staat op algoritmes.overheid.nl (bron: Algoritmeregister van de Nederlandse overheid, https://algoritmes.overheid.nl, geraadpleegd 2026-12-07).
+- **Bronnen, geraadpleegd 26 december 2026.** Dit is geen juridisch advies; de les geeft hoofdregels.
+  - AVG, Verordening (EU) 2016/679: artikel 15 lid 1 onder h en artikel 22 lid 1 tot en met 3 (https://eur-lex.europa.eu/eli/reg/2016/679/oj). Lid 3 geldt voor de uitzonderingen overeenkomst en toestemming; staat een wet het besluit toe, dan moet die wet zelf waarborgen bevatten.
+  - Algemene wet bestuursrecht: artikel 3:46 (deugdelijke motivering) en 6:7 (zes weken), https://wetten.overheid.nl/BWBR0005537.
+  - HvJ EU, 7 december 2023, zaak C-634/21 (SCHUFA Holding), punt 50 en 73, https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021CJ0634. De woorden "in beslissende mate" zijn de samenvatting van de les.
+  - Autoriteit Persoonsgegevens, 17 juli 2020: het gebruik van nationaliteit was onrechtmatig en discriminerend (https://nos.nl/artikel/2340965-toezichthouder-werkwijze-belastingdienst-discriminerend-en-onrechtmatig).
+  - Parlementaire ondervragingscommissie Kinderopvangtoeslag, "Ongekend onrecht", 17 december 2020, Kamerstuk 35 510, nr. 2 (https://www.officielebekendmakingen.nl/kst-35510-2.pdf): grote terugvorderingen en besluiten die niet duidelijk aan ouders werden uitgelegd.
+  - Algoritmeregister van de Nederlandse overheid (opdracht 6): https://algoritmes.overheid.nl.

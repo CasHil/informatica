@@ -7,9 +7,9 @@ info: Informatica vwo, keuzethema Q Maatschappelijke en individuele invloed van 
 layout: cover
 ---
 
-# Het systeem zegt nee
+# Algoritmen die over mensen beslissen
 
-Algoritmen die over mensen beslissen
+Het systeem zegt nee. En dan?
 
 <!--
 Les Q2.3, alleen vwo. Vorige les: Q2.2 (juridische aspecten). Volgende les: Q3.1 (hv-les).
@@ -22,9 +22,9 @@ Het echte geval op slide 14 is een gedocumenteerd feit met bron en jaartal (zie 
 clicks: 1
 ---
 
-# De wijk is weggehaald. Toch meer controles in Zuid. Waarom?
+# De kolom "wijk" is weg. Waarom toch Zuid?
 
-Een model koos wie gecontroleerd werd. Daarna haalden ze de kolom "wijk" weg. Schrijf de letter op je wisbordje.
+Een model kiest wie gecontroleerd wordt. Zonder de kolom "wijk" krijgt Zuid nog steeds meer controles.
 
 <Keuze :opties="['Een andere kolom verraadt de wijk', 'Het model is kapot', 'De data is te klein', 'Computers hebben voorkeuren']" :goed="0" />
 
@@ -43,7 +43,7 @@ layout: statement
 
 # Een systeem kiest wie wordt gecontroleerd
 
-Gemeente Dorpsveld, kamerhuursubsidie. Kom erachter hoe.
+Gemeente Dorpsveld geeft geld voor de huur van een kamer. Raad wat meetelt.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04).
@@ -89,9 +89,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bepalen: beslist een mens echt mee?
-- Beoordelen: beantwoordt de brief de vier vragen?
-- Noemen: vier stappen en de verantwoordelijke
+- Zeggen of een mens echt meebeslist
+- Een brief controleren met vier vragen
+- Stappen en de verantwoordelijke noemen
 
 </Stagger>
 
@@ -124,15 +124,15 @@ Komt er niet bij: wanneer een gevolg "aanmerkelijk" is (de rechter en de toezich
 clicks: 1
 ---
 
-# Een mens leest het dossier en mag afwijken. Uitsluitend geautomatiseerd?
+# Uitsluitend geautomatiseerd?
 
-Schrijf de letter op je wisbordje.
+Een systeem geeft een sollicitant een lage score. Een medewerker belt haar en neemt haar toch aan.
 
 <Keuze :opties="['Ja, de score bepaalt alles', 'Nee, de medewerker kan echt afwijken', 'Ja, want er is software bij', 'Alleen als de score hoog is']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:16 tot 0:17), doel 1. Alle bordjes gaan tegelijk omhoog.
-Goed: B. Het is lijn 3 in een nieuw jasje.
+Goed: B. Het is lijn 3 met een ander voorbeeld: de medewerker wijkt echt af.
 Wie A kiest, ziet de mens niet. Dan ga ik terug naar lijn 3: wat doet die mens? Wie C kiest, verwart "software erbij" met "software beslist". Wie D kiest, koppelt het aan de hoogte van de score in plaats van aan wie beslist.
 Heeft minder dan 80% het goed, dan vraag ik: "Wat moet de mens kunnen om mee te tellen?" (afwijken, dossier, tijd) en doe ik lijn 2 nog eens.
 -->
@@ -141,7 +141,7 @@ Heeft minder dan 80% het goed, dan vraag ik: "Wat moet de mens kunnen om mee te 
 clicks: 3
 ---
 
-# Vier dingen die een brief moet zeggen
+# De vier briefvragen voor een besluit
 
 <Stagger :at="0">
 
@@ -174,7 +174,7 @@ Ik lees de brief eerst zoals hij nu is en zeg: "Wat weet Noor nu? Dat ze gecontr
 Klik 1: "Eerste vraag: wie besliste? In de brief staat dat niet. Ik wil weten of een mens gekeken heeft. Ik voeg toe: een medewerker, met de score als hulp. Nu weet ik wie ik kan bellen."
 Klik 2: "Tweede vraag: welke feiten telden mee? Ik schrijf ze uit: 2 verhuizingen, wisselend inkomen, wijk Zuid. Nu kan Noor zien of er een feit klopt, en ze ziet dat de wijk meetelt. Dat is een vraag voor de gemeente: mag dat?"
 Klik 3: "Derde vraag: hoe zwaar? Per feit staan de punten erbij: 20, 20 en 25, samen 65, grens 50. Dan zie ik dat de wijk (25 punten) ruim een derde van de score is. Zonder de wijk had Noor 40 punten en was er geen controle. Een score zonder grens zegt niets."
-Klik 4: "Vierde vraag: wat kan ik doen? Nu uitleg en inzage vragen. Tegen de extra controle zelf kan Noor in de regel nog geen bezwaar maken; tegen het besluit op haar aanvraag wel, binnen zes weken. Zonder dit is de brief een dichte deur."
+Klik 4: "Vierde vraag: wat kan ik doen? Nu uitleg en inzage vragen. Tegen de extra controle zelf kan Noor in de regel nog geen bezwaar maken; tegen het besluit op haar aanvraag wel, binnen zes weken. Zonder dit weet Noor niet wat ze kan doen."
 Ik zeg erbij: ik heb de brief niet vriendelijker gemaakt, maar controleerbaar.
 -->
 
@@ -184,13 +184,11 @@ clicks: 1
 
 # Welke afwijzing is goed uitgelegd?
 
-Schrijf de letter op je wisbordje.
-
-<Keuze :opties="['Afgewezen: risicoscore te hoog.', 'Het systeem besliste. Wij kunnen er niets aan doen.', 'Afgewezen door een medewerker. Reden: score 65.', 'Afgewezen: verhuizingen 20, inkomen 20, wijk 25. Samen 65, grens 50. Bezwaar kan binnen zes weken.']" :goed="3" />
+<Keuze :opties="['Afgewezen: risicoscore te hoog.', 'Het systeem besliste. Wij kunnen er niets aan doen.', 'Afgewezen door een medewerker. Reden: score 65.', 'Afgewezen door een medewerker: verhuizingen 20, inkomen 20, wijk 25. Samen 65, grens 50. Bezwaar binnen zes weken.']" :goed="3" />
 
 <!--
 CONTROLE 2 (0:23 tot 0:24), doel 2. Alle bordjes gaan tegelijk omhoog.
-Goed: D. Die noemt de feiten, de zwaarte en de weg terug.
+Goed: D. Die noemt wie besliste, de feiten, de zwaarte en de weg terug.
 Wie A kiest, noemt een score maar geen feiten of zwaarte. Wie B kiest, verwart uitleg met verontschuldiging en schuift de verantwoordelijkheid af op het systeem. Wie C kiest, noemt wie besliste, maar niet welke feiten telden.
 Heeft minder dan 80% het goed, dan loop ik de vier vragen langs bij D en bij A: welke daarvan beantwoordt A?
 -->
@@ -201,7 +199,7 @@ clicks: 4
 
 # Klopt het niet? Vier stappen
 
-Verantwoordelijk is de organisatie, niet het algoritme.
+Dit kan de burger doen, stap voor stap.
 
 <Stagger :at="1">
 
@@ -214,7 +212,7 @@ Verantwoordelijk is de organisatie, niet het algoritme.
 
 <!--
 UITLEG stap 3 (0:24 tot 0:27). Eén nieuw idee: er is een weg terug, en de organisatie blijft verantwoordelijk.
-Eerst lees ik de zin onder de kop. Verbinding met Q2.2: daar ging het erom wie de schade betaalt (aansprakelijk); hier gaat het erom wie de burger kan aanspreken en wie uitleg en herstel geeft. "Het algoritme" kun je niet aanspreken of aansprakelijk stellen; de gemeente of het bedrijf dat het inzet wel (in de AVG: de verwerkingsverantwoordelijke). Dat een leverancier de software maakte, haalt de verantwoordelijkheid van de gemeente tegenover de burger niet weg.
+Eerst zeg ik: "Verantwoordelijk is de organisatie, niet het algoritme." Verbinding met Q2.2: daar ging het erom wie de schade betaalt (aansprakelijk); hier gaat het erom wie de burger kan aanspreken en wie uitleg en herstel geeft. "Het algoritme" kun je niet aanspreken of aansprakelijk stellen; de gemeente of het bedrijf dat het inzet wel (in de AVG: de verwerkingsverantwoordelijke). Dat een leverancier de software maakte, haalt de verantwoordelijkheid van de gemeente tegenover de burger niet weg.
 Klik 1: inzage ken je van F3.2 (artikel 15). Klik 2: ik wijs op het woord bezwaar. In F3.2 was dat het recht om bezwaar te maken tegen het gebruik van je gegevens (AVG artikel 21); hier is het bezwaar tegen een besluit van een overheid. Dat kan in de regel binnen zes weken (Algemene wet bestuursrecht, artikel 6:7). Klik 3: beroep bij de rechtbank. Klik 4: in Nederland is dat de Autoriteit Persoonsgegevens (F3.2).
 AVG artikel 22 lid 3: ook als een systeem wel mag beslissen, moeten er waarborgen zijn: een mens die kan ingrijpen, de kans om je standpunt te geven en de kans om het besluit aan te vechten. Dat zeg ik hardop, bij klik 2.
 Let op: lid 3 geldt volgens de wettekst voor de uitzonderingen onder lid 2 a (overeenkomst) en c (toestemming); bij b (bij wet toegestaan) moet die wet zelf passende maatregelen bevatten. Bron: Verordening (EU) 2016/679 (AVG), art. 15, 21 en 22; Algemene wet bestuursrecht, art. 6:7.
@@ -226,7 +224,7 @@ clicks: 1
 
 # Wie is verantwoordelijk als het systeem een fout maakt?
 
-De gemeente gebruikt software van een leverancier. Schrijf de letter.
+De gemeente gebruikt software van een leverancier.
 
 <Keuze :opties="['De leverancier van de software', 'Het algoritme zelf', 'De gemeente', 'De burger die niet oplette']" :goed="2" />
 
@@ -252,7 +250,7 @@ clicks: 4
 
 </Stagger>
 
-<div class="les-bijschrift">Bij feit 2 en 3: wat ontbrak? A een mens, B uitleg of C herstel.</div>
+Wat ontbrak bij feit 2 en 3? A: een mens die meekijkt. B: uitleg. C: herstel.
 
 <!--
 WIJ DOEN (0:28 tot 0:32). Een echt, gedocumenteerd geval; ik noem geen personen. In I2.6 kwam dit geval al kort voorbij (slide 12 daar: een kenmerk dat een groep verraadt); nu kijken we wat er na het besluit had moeten zijn. Bronnen (zie lesplan, Materiaal): Autoriteit Persoonsgegevens, onderzoek naar het gebruik van nationaliteit door de Belastingdienst/Toeslagen, 2020 (onrechtmatig en discriminerend); Parlementaire ondervragingscommissie Kinderopvangtoeslag, "Ongekend onrecht", december 2020. Bron: Autoriteit Persoonsgegevens (17 juli 2020), De verwerking van de nationaliteit van aanvragers van kinderopvangtoeslag; Parlementaire ondervragingscommissie (17 december 2020), Ongekend onrecht, Kamerstuk 35 510, nr. 2.
@@ -271,7 +269,7 @@ clicks: 1
 
 # Wat ontbreekt er in deze situatie?
 
-Een medewerker kijkt elke afwijzing na en mag afwijken. De brief noemt de redenen. Over bezwaar staat niets.
+Een medewerker kijkt elke afwijzing na en mag afwijken. De brief noemt alleen de redenen.
 
 <Keuze :opties="['Hoe je de afwijzing aanvecht', 'Een mens bij het besluit', 'Uitleg van de redenen', 'Er ontbreekt niets']" :goed="0" />
 
@@ -286,22 +284,18 @@ Heeft minder dan 80% het goed, dan doe ik werkblad opdracht 1a samen met de klas
 
 # Werk nu zelf verder op het werkblad
 
-- Basis: opdracht 1 en 2
-- Verdieping: opdracht 1 en 5
-- De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Basis: maak opdracht 1a tot c en 2.
+- Verdieping: maak opdracht 1b tot d en 5.
+- Werk eerst twee minuten zonder hulp.
+- Vast? Lees een hint, vraag je buur.
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Dan maak je opdracht 3. Ik kijk tijdens het rondlopen mee.
-
-</div>
+Thuis basis: 3. Thuis verdieping: 2, 3 en 4.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Ik begin pas als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 1a klassikaal en kort ik het zelfstandig werken in tot 7 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 3 is huiswerk) en klaar (opdracht 3).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan de buur, dan ik), het werk (ik kijk mee) en klaar (beginnen aan het huiswerk).
 Ik loop rond, begin bij wie bij controle 3 of 4 twijfelde en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Alles is op papier; geen computer nodig. Opdracht 4 (Python) is huiswerk voor de verdieping.
 -->

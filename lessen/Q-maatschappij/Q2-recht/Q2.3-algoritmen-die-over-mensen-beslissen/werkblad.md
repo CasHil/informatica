@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je gaat na of een mens echt meebeslist en wat een brief moet uitleggen.
+
 > **De regel van Gemeente Dorpsveld (kamerhuursubsidie).** 10 punten per verhuizing in twee jaar, 20 punten bij een wisselend inkomen, 25 punten als je in wijk Zuid woont, 15 punten als je eerder een fout hebt verbeterd. Vanaf 50 punten volgt een extra controle.
 
 > **De vier briefvragen.** Een brief over een besluit moet zeggen: **Wie besliste? Welke feiten telden mee? Hoe zwaar telde elk feit? Wat kan ik doen?**
@@ -84,3 +86,25 @@ Zoek op de computer in het Algoritmeregister van de Nederlandse overheid (algori
 **b.** Wat doet het algoritme?
 
 **c.** Welke van de vier briefvragen beantwoordt het register?
+
+**d.** Bestaat er een brief die alle vier de briefvragen beantwoordt en toch oneerlijk is? Geef een voorbeeld en leg het uit in twee zinnen.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk per situatie wat de mens kan zien en wat hij mag.
+- **Opdracht 1, hint 2.** Stel steeds de vraag: kan deze mens tot een ander besluit komen?
+- **Opdracht 1, hint 3.** Bij d: kijk wat de medewerker van de bank in de praktijk met de score doet.
+- **Opdracht 2, hint 1.** Leg de brief naast de vier briefvragen in het kader.
+- **Opdracht 2, hint 2.** Bij b: loop de regel in het bovenste kader zin voor zin langs.
+- **Opdracht 2, hint 3.** Bij c: begin elke zin met het antwoord op één briefvraag.
+- **Opdracht 3, hint 1.** Kijk wat de tekst zegt over wat ouders wel en niet te horen kregen.
+- **Opdracht 3, hint 2.** Bij c: aan wie zou een ouder een brief kunnen sturen?
+- **Opdracht 4, hint 1.** Bij a: tel de twee getallen in `gevonden` op. Welk deel is van Zuid?
+- **Opdracht 4, hint 2.** Bij b: kijk welke wijk in ronde 1 de meeste controles krijgt.
+- **Opdracht 4, hint 3.** Bij e: vergelijk `echt` met de getallen die in `gevonden` terechtkomen.
+- **Opdracht 5, hint 1.** Bij a: wat moet er gebeuren voordat je een fout kunt vinden?
+- **Opdracht 5, hint 2.** Bij b: schrijf per eis op wat de gemeente moet doen en voor wie.
+- **Opdracht 6, hint 1.** Zoek in het register op een woord als `controle` of `aanvraag`.
+- **Opdracht 6, hint 2.** Bij d: kijk nog eens naar de brief aan Yara en naar de regel van Dorpsveld.
