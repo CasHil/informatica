@@ -113,4 +113,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 2.** Schrijf eerst wat de app daar moet doen. Zet er dan "want" en de naam achter.
 - **Opdracht 6, hint 1.** Wie opent dezelfde app om een heel andere reden?
 - **Opdracht 7, hint 1.** Leg elk onderdeel van je persona naast de antwoorden van opdracht 2.
-- **Opdracht 7, hint 2.** Kijk bij c naar wie je gesproken hebt. Wie heb je niet gesproken?
+- **Opdracht 7, hint 2.** Bij c: bedenk wie de app allemaal openen. Waarom doen ze dat?
