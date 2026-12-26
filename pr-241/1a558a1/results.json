@@ -1,0 +1,3341 @@
+{
+  "version": 3,
+  "sha": "1a558a1b82e40459eeea6824dc6a1aa3516a8132",
+  "baseSha": "e4f4877f107bc2f8049bf6cd9b6f2eafd9c61f98",
+  "preview": "https://pr-241.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "There is a practice test for Algoritmiek",
+      "path": "/toetsen/g/havo-1/",
+      "options": {},
+      "steps": [
+        "Then see \"Oefentoets\"",
+        "When click \"Antwoord\"",
+        "Then see \"Herhaal les\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Oefentoets\", but it isn't on the page. /toetsen/g/havo-1/ answered 404."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        },
+        {
+          "before": "page-1-spot-3-before.png",
+          "after": "page-1-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/g/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/g/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        },
+        {
+          "before": "page-3-spot-4-before.png",
+          "after": "page-3-spot-4-after.png"
+        },
+        {
+          "before": "page-3-spot-5-before.png",
+          "after": "page-3-spot-5-after.png"
+        },
+        {
+          "before": "page-3-spot-6-before.png",
+          "after": "page-3-spot-6-after.png"
+        },
+        {
+          "before": "page-3-spot-7-before.png",
+          "after": "page-3-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Algoritmiek, berekenbaarheid en logica 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 14 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een algoritme doet 2ⁿ stappen en haalt n = 50 binnen een dag. De baas zegt: \"We kopen een computer die 1000 keer zo snel is, dan halen we n = 50 000.\" Beoordeel dat. Tot welke n kom je ongeveer?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Zet deze groeiklassen van langzaam naar snel groeiend: n³, n, 2ⁿ, log₂ n, n²."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat betekent log₂ n, en hoeveel is log₂ 64?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Het aantal rondreizen langs n steden is (n − 1)! / 2. Hoeveel rondreizen zijn er langs 6 steden? En langs 7 steden?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Acht vissen moeten over drie aquaria verdeeld worden. Sommige vissen vechten en mogen niet bij elkaar. Leg uit welk probleem dit is, met wat de knopen, de kanten en de kleuren zijn. Hoeveel verdelingen zijn er in totaal, ook de foute?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een tas mag 8 kg. Kies gulzig op de meeste punten per kilo uit: lamp (2 kg, 10 punten), jas (4 kg, 16 punten) en boeken (5 kg, 15 punten). Schrijf elke stap op. Hoeveel punten heb je?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een Turingmachine telt twee getallen op die als streepjes op de band staan. Iemand zegt: \"Dan weet de machine wat optellen is.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer is een regeltabel van een Turingmachine compleet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is de vraag makkelijk, te traag of onmogelijk voor een computer?"
+        },
+        {
+          "kind": "added",
+          "text": "Staat een naam in een lijst van 10 000 namen?"
+        },
+        {
+          "kind": "added",
+          "text": "Stopt een willekeurig programma ooit?"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is de allerkortste rondreis langs 100 steden, door alles te proberen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma probeert alle kleuringen met 3 kleuren. Bij 12 knopen duurt dat 0,5 seconde. Elke knoop erbij maakt het 3 keer zo lang. Hoe lang duurt het bij 15 knopen? Tot hoeveel knopen ben je binnen een minuut klaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is het haalbaar, te traag of onmogelijk? Geef bij elk een reden."
+        },
+        {
+          "kind": "added",
+          "text": "5000 kaartjes op stoelnummer zetten."
+        },
+        {
+          "kind": "added",
+          "text": "Van elk programma in een appwinkel zeggen of het ooit vastloopt in een oneindige lus."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot schrijft in een advies: \"De gulzige regel haalde op drie kaarten 95 procent van het beste. Dus de regel haalt altijd minstens 95 procent.\" Beoordeel dat en schrijf een betere zin."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een pretpark eist: \"Je mag alleen in de achtbaan als je minstens 1,40 meter bent.\" Een programmeur schrijft deze functie."
+        },
+        {
+          "kind": "added",
+          "text": "def mag_erin(lengte, met_ouder):"
+        },
+        {
+          "kind": "added",
+          "text": "return lengte >= 140 or met_ouder"
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik m voor \"je mag erin\" en g voor \"je bent minstens 1,40 meter\". Schrijf de eis als formule. Geef een invoer waarbij de functie de eis breekt. Schrijf er een test van met assert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 14"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Vul de waarheidstabel in van p → (q ∧ r) voor deze drie rijen: p, q en r alle drie waar, p en q waar en r onwaar, p onwaar en q en r waar."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/g/havo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        },
+        {
+          "before": "page-4-spot-5-before.png",
+          "after": "page-4-spot-5-after.png"
+        },
+        {
+          "before": "page-4-spot-6-before.png",
+          "after": "page-4-spot-6-after.png"
+        },
+        {
+          "before": "page-4-spot-7-before.png",
+          "after": "page-4-spot-7-after.png"
+        },
+        {
+          "before": "page-4-spot-8-before.png",
+          "after": "page-4-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Algoritmiek, berekenbaarheid en logica 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 14 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een algoritme doet 2ⁿ stappen en haalt n = 50 binnen een dag. De baas zegt: \"We kopen een computer die 1000 keer zo snel is, dan halen we n = 50 000.\" Beoordeel dat. Tot welke n kom je ongeveer?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Zet deze groeiklassen van langzaam naar snel groeiend: n³, n, 2ⁿ, log₂ n, n²."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat betekent log₂ n, en hoeveel is log₂ 64?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Het aantal rondreizen langs n steden is (n − 1)! / 2. Hoeveel rondreizen zijn er langs 6 steden? En langs 7 steden?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Acht vissen moeten over drie aquaria verdeeld worden. Sommige vissen vechten en mogen niet bij elkaar. Leg uit welk probleem dit is, met wat de knopen, de kanten en de kleuren zijn. Hoeveel verdelingen zijn er in totaal, ook de foute?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een tas mag 8 kg. Kies gulzig op de meeste punten per kilo uit: lamp (2 kg, 10 punten), jas (4 kg, 16 punten) en boeken (5 kg, 15 punten). Schrijf elke stap op. Hoeveel punten heb je?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een Turingmachine telt twee getallen op die als streepjes op de band staan. Iemand zegt: \"Dan weet de machine wat optellen is.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer is een regeltabel van een Turingmachine compleet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is de vraag makkelijk, te traag of onmogelijk voor een computer?"
+        },
+        {
+          "kind": "added",
+          "text": "Staat een naam in een lijst van 10 000 namen?"
+        },
+        {
+          "kind": "added",
+          "text": "Stopt een willekeurig programma ooit?"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is de allerkortste rondreis langs 100 steden, door alles te proberen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma probeert alle kleuringen met 3 kleuren. Bij 12 knopen duurt dat 0,5 seconde. Elke knoop erbij maakt het 3 keer zo lang. Hoe lang duurt het bij 15 knopen? Tot hoeveel knopen ben je binnen een minuut klaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is het haalbaar, te traag of onmogelijk? Geef bij elk een reden."
+        },
+        {
+          "kind": "added",
+          "text": "5000 kaartjes op stoelnummer zetten."
+        },
+        {
+          "kind": "added",
+          "text": "Van elk programma in een appwinkel zeggen of het ooit vastloopt in een oneindige lus."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot schrijft in een advies: \"De gulzige regel haalde op drie kaarten 95 procent van het beste. Dus de regel haalt altijd minstens 95 procent.\" Beoordeel dat en schrijf een betere zin."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een pretpark eist: \"Je mag alleen in de achtbaan als je minstens 1,40 meter bent.\" Een programmeur schrijft deze functie."
+        },
+        {
+          "kind": "added",
+          "text": "def mag_erin(lengte, met_ouder):"
+        },
+        {
+          "kind": "added",
+          "text": "return lengte >= 140 or met_ouder"
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik m voor \"je mag erin\" en g voor \"je bent minstens 1,40 meter\". Schrijf de eis als formule. Geef een invoer waarbij de functie de eis breekt. Schrijf er een test van met assert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 14"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Vul de waarheidstabel in van p → (q ∧ r) voor deze drie rijen: p, q en r alle drie waar, p en q waar en r onwaar, p onwaar en q en r waar."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/g/havo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        },
+        {
+          "before": "page-5-spot-6-before.png",
+          "after": "page-5-spot-6-after.png"
+        },
+        {
+          "before": "page-5-spot-7-before.png",
+          "after": "page-5-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Algoritmiek, berekenbaarheid en logica 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 14 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel geeft het aantal stappen van twee programma's."
+        },
+        {
+          "kind": "added",
+          "text": "n = 20 n = 21 n = 40"
+        },
+        {
+          "kind": "added",
+          "text": "Programma A 1200 1323 4800"
+        },
+        {
+          "kind": "added",
+          "text": "Programma B 1 048 576 2 097 152 1 099 511 627 776"
+        },
+        {
+          "kind": "added",
+          "text": "Groeit het werk van A polynomiaal of exponentieel? En dat van B? Laat zien hoe je dat uit de tabel haalt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je moet een algoritme kiezen voor een app die nu 30 gebruikers heeft. Algoritme A is sneller tot n = 200 en algoritme B daarna. Welke vraag moet je eerst beantwoorden? Leg uit waarom de snelheid bij 30 gebruikers niet genoeg zegt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een vuilniswagen vertrekt van de garage, haalt 11 containers leeg en rijdt terug naar de garage. Een computer rekent 1 miljoen rondreizen per seconde door. Het aantal rondreizen langs n plekken is (n − 1)! / 2. Is alles proberen binnen een dag klaar? Er komen 4 containers bij. En dan? Je mag gebruiken: 11! = 39 916 800 en 15! ≈ 1,3 × 10¹²."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is dit een rugzakprobleem, een kleurprobleem of geen van beide?"
+        },
+        {
+          "kind": "added",
+          "text": "Tien klassen krijgen een lokaal. Klassen die tegelijk les hebben, mogen niet in hetzelfde lokaal."
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt de naam van de oudste leerling in een lijst."
+        },
+        {
+          "kind": "added",
+          "text": "Je hebt 90 minuten en kiest uit twaalf filmpjes met een lengte en een score."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gulzige regel geeft een route van 63 km. De beste route is 50 km. Hoeveel procent langer is de gulzige route? Op een andere kaart geeft de regel precies de beste route. Mag je zeggen dat de regel goed is? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een heuristiek?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een methode die altijd de beste oplossing vindt."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een methode die snel een goede oplossing geeft, maar niet belooft dat het de beste is."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een methode die alle oplossingen probeert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een Turingmachine begint in q0 op het meest linkse teken. _ is een leeg vakje."
+        },
+        {
+          "kind": "added",
+          "text": "toestand leest schrijft beweegt nieuwe toestand"
+        },
+        {
+          "kind": "added",
+          "text": "q0 0 1 rechts q0"
+        },
+        {
+          "kind": "added",
+          "text": "q0 1 0 rechts q0"
+        },
+        {
+          "kind": "added",
+          "text": "q0 _ _ rechts stop"
+        },
+        {
+          "kind": "added",
+          "text": "Voer de machine uit op 0110. Wat staat er aan het eind op de band? Hoeveel stappen duurt het?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een Turingmachine kijkt bij elke stap naar twee dingen om de goede regel te vinden. Welke twee?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een machine moet in een woord van de letters a en b elke b vervangen door een a. Iemand schrijft deze regels en test met bbb. Dat gaat goed."
+        },
+        {
+          "kind": "added",
+          "text": "toestand leest schrijft beweegt nieuwe toestand"
+        },
+        {
+          "kind": "added",
+          "text": "q0 b a rechts q0"
+        },
+        {
+          "kind": "added",
+          "text": "q0 _ _ rechts stop"
+        },
+        {
+          "kind": "added",
+          "text": "Bij welk woord van één letter gaat het mis? Welke regel ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma draait al een uur. De beheerder zegt: \"Dan zit het in een oneindige lus.\" Beoordeel dat. Waarom helpt langer wachten niet om dat zeker te weten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gulzige regel gaf op drie kaarten routes van 44, 60 en 66 km. De beste routes waren 40, 60 en 55 km. Hoeveel procent langer is de gulzige route op elke kaart?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een reisbureau wil uit 50 uitstapjes de beste set kiezen voor een vast budget. Een computer kijkt 10⁹ sets per seconde na. Hoe lang duurt alles proberen? Wat raad je aan? Noem ook iets wat je niet zeker weet over je aanpak."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een kluis heeft deze eis: \"Als het alarm aan staat, dan is de deur op slot.\" Gebruik a voor \"het alarm staat aan\" en s voor \"de deur is op slot\". Schrijf de eis als formule. Voor welke waarden van a en s is de eis onwaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 14"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een eis is \"Als het regent, dan is het dak dicht.\" Een tester probeert drie dagen waarop het droog is, met het dak open. \"De eis klopt drie keer, dus het systeem werkt.\" Beoordeel dat. Welk geval moet de tester proberen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/g/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        },
+        {
+          "before": "page-6-spot-8-before.png",
+          "after": "page-6-spot-8-after.png"
+        },
+        {
+          "before": "page-6-spot-9-before.png",
+          "after": "page-6-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Algoritmiek, berekenbaarheid en logica 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 14 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel geeft het aantal stappen van twee programma's."
+        },
+        {
+          "kind": "added",
+          "text": "n = 20 n = 21 n = 40"
+        },
+        {
+          "kind": "added",
+          "text": "Programma A 1200 1323 4800"
+        },
+        {
+          "kind": "added",
+          "text": "Programma B 1 048 576 2 097 152 1 099 511 627 776"
+        },
+        {
+          "kind": "added",
+          "text": "Groeit het werk van A polynomiaal of exponentieel? En dat van B? Laat zien hoe je dat uit de tabel haalt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je moet een algoritme kiezen voor een app die nu 30 gebruikers heeft. Algoritme A is sneller tot n = 200 en algoritme B daarna. Welke vraag moet je eerst beantwoorden? Leg uit waarom de snelheid bij 30 gebruikers niet genoeg zegt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een vuilniswagen vertrekt van de garage, haalt 11 containers leeg en rijdt terug naar de garage. Een computer rekent 1 miljoen rondreizen per seconde door. Het aantal rondreizen langs n plekken is (n − 1)! / 2. Is alles proberen binnen een dag klaar? Er komen 4 containers bij. En dan? Je mag gebruiken: 11! = 39 916 800 en 15! ≈ 1,3 × 10¹²."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is dit een rugzakprobleem, een kleurprobleem of geen van beide?"
+        },
+        {
+          "kind": "added",
+          "text": "Tien klassen krijgen een lokaal. Klassen die tegelijk les hebben, mogen niet in hetzelfde lokaal."
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt de naam van de oudste leerling in een lijst."
+        },
+        {
+          "kind": "added",
+          "text": "Je hebt 90 minuten en kiest uit twaalf filmpjes met een lengte en een score."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gulzige regel geeft een route van 63 km. De beste route is 50 km. Hoeveel procent langer is de gulzige route? Op een andere kaart geeft de regel precies de beste route. Mag je zeggen dat de regel goed is? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een heuristiek?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een methode die altijd de beste oplossing vindt."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een methode die snel een goede oplossing geeft, maar niet belooft dat het de beste is."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een methode die alle oplossingen probeert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een Turingmachine begint in q0 op het meest linkse teken. _ is een leeg vakje."
+        },
+        {
+          "kind": "added",
+          "text": "toestand leest schrijft beweegt nieuwe toestand"
+        },
+        {
+          "kind": "added",
+          "text": "q0 0 1 rechts q0"
+        },
+        {
+          "kind": "added",
+          "text": "q0 1 0 rechts q0"
+        },
+        {
+          "kind": "added",
+          "text": "q0 _ _ rechts stop"
+        },
+        {
+          "kind": "added",
+          "text": "Voer de machine uit op 0110. Wat staat er aan het eind op de band? Hoeveel stappen duurt het?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een Turingmachine kijkt bij elke stap naar twee dingen om de goede regel te vinden. Welke twee?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een machine moet in een woord van de letters a en b elke b vervangen door een a. Iemand schrijft deze regels en test met bbb. Dat gaat goed."
+        },
+        {
+          "kind": "added",
+          "text": "toestand leest schrijft beweegt nieuwe toestand"
+        },
+        {
+          "kind": "added",
+          "text": "q0 b a rechts q0"
+        },
+        {
+          "kind": "added",
+          "text": "q0 _ _ rechts stop"
+        },
+        {
+          "kind": "added",
+          "text": "Bij welk woord van één letter gaat het mis? Welke regel ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma draait al een uur. De beheerder zegt: \"Dan zit het in een oneindige lus.\" Beoordeel dat. Waarom helpt langer wachten niet om dat zeker te weten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gulzige regel gaf op drie kaarten routes van 44, 60 en 66 km. De beste routes waren 40, 60 en 55 km. Hoeveel procent langer is de gulzige route op elke kaart?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een reisbureau wil uit 50 uitstapjes de beste set kiezen voor een vast budget. Een computer kijkt 10⁹ sets per seconde na. Hoe lang duurt alles proberen? Wat raad je aan? Noem ook iets wat je niet zeker weet over je aanpak."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een kluis heeft deze eis: \"Als het alarm aan staat, dan is de deur op slot.\" Gebruik a voor \"het alarm staat aan\" en s voor \"de deur is op slot\". Schrijf de eis als formule. Voor welke waarden van a en s is de eis onwaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 14"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een eis is \"Als het regent, dan is het dak dicht.\" Een tester probeert drie dagen waarop het droog is, met het dak open. \"De eis klopt drie keer, dus het systeem werkt.\" Beoordeel dat. Welk geval moet de tester proberen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/g/havo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        },
+        {
+          "before": "page-7-spot-5-before.png",
+          "after": "page-7-spot-5-after.png"
+        },
+        {
+          "before": "page-7-spot-6-before.png",
+          "after": "page-7-spot-6-after.png"
+        },
+        {
+          "before": "page-7-spot-7-before.png",
+          "after": "page-7-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Algoritmiek, berekenbaarheid en logica 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel geeft het aantal stappen van twee programma's."
+        },
+        {
+          "kind": "added",
+          "text": "n = 20 n = 21 n = 40"
+        },
+        {
+          "kind": "added",
+          "text": "Programma A 1200 1323 4800"
+        },
+        {
+          "kind": "added",
+          "text": "Programma B 1 048 576 2 097 152 1 099 511 627 776"
+        },
+        {
+          "kind": "added",
+          "text": "Groeit het werk van A polynomiaal of exponentieel? En dat van B? Laat zien hoe je dat uit de tabel haalt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat betekent log₂ n, en hoeveel is log₂ 64?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een vuilniswagen vertrekt van de garage, haalt 11 containers leeg en rijdt terug naar de garage. Een computer rekent 1 miljoen rondreizen per seconde door. Het aantal rondreizen langs n plekken is (n − 1)! / 2. Is alles proberen binnen een dag klaar? Er komen 4 containers bij. En dan? Je mag gebruiken: 11! = 39 916 800 en 15! ≈ 1,3 × 10¹²."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot zegt: \"Een lijst van een miljoen namen sorteren is moeilijker dan de beste rugzak zoeken uit 60 voorwerpen, want een miljoen is veel meer.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een bezorgdienst kan kiezen: een heuristiek die in 1 seconde een route geeft die ongeveer 5 procent te lang is, of alles proberen, wat drie weken duurt. De routes veranderen elke dag. Geef een advies met twee redenen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Gegeven zijn de getallen 7, 12, 20, 33 en 41. De vraag is of er een groepje is dat samen precies 60 is. Geef een voorstel dat klopt en laat zien hoe je het controleert. Hoeveel groepjes zijn er in totaal?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een Turingmachine begint in q0 op het meest linkse teken. _ is een leeg vakje."
+        },
+        {
+          "kind": "added",
+          "text": "toestand leest schrijft beweegt nieuwe toestand"
+        },
+        {
+          "kind": "added",
+          "text": "q0 a a rechts q1"
+        },
+        {
+          "kind": "added",
+          "text": "q1 b b rechts q0"
+        },
+        {
+          "kind": "added",
+          "text": "q0 _ _ rechts stop"
+        },
+        {
+          "kind": "added",
+          "text": "Wat gebeurt er bij abab? En bij abb? Voor welke woorden komt deze machine in stop?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Op de band staat een woord van de letters a en b. De kop begint op de eerste letter. Een machine moet na het woord één letter a erbij schrijven en dan stoppen. Schrijf de regeltabel, met per regel: toestand, leest, schrijft, beweegt en nieuwe toestand."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma draait al een uur. De beheerder zegt: \"Dan zit het in een oneindige lus.\" Beoordeel dat. Waarom helpt langer wachten niet om dat zeker te weten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat betekent het dat een probleem onberekenbaar is?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Er bestaat geen programma dat het voor elke invoer goed oplost."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een programma dat het oplost, duurt langer dan een dag."
+        },
+        {
+          "kind": "added",
+          "text": "C. Niemand heeft er nog een programma voor geschreven."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gulzige regel gaf op drie kaarten routes van 44, 60 en 66 km. De beste routes waren 40, 60 en 55 km. Hoeveel procent langer is de gulzige route op elke kaart?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot schrijft in een advies: \"De gulzige regel haalde op drie kaarten 95 procent van het beste. Dus de regel haalt altijd minstens 95 procent.\" Beoordeel dat en schrijf een betere zin."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een pretpark eist: \"Je mag alleen in de achtbaan als je minstens 1,40 meter bent.\" Een programmeur schrijft deze functie."
+        },
+        {
+          "kind": "added",
+          "text": "def mag_erin(lengte, met_ouder):"
+        },
+        {
+          "kind": "added",
+          "text": "return lengte >= 140 or met_ouder"
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik m voor \"je mag erin\" en g voor \"je bent minstens 1,40 meter\". Schrijf de eis als formule. Geef een invoer waarbij de functie de eis breekt. Schrijf er een test van met assert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "28%"
+        }
+      ],
+      "path": "/toetsen/g/vwo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        },
+        {
+          "before": "page-8-spot-5-before.png",
+          "after": "page-8-spot-5-after.png"
+        },
+        {
+          "before": "page-8-spot-6-before.png",
+          "after": "page-8-spot-6-after.png"
+        },
+        {
+          "before": "page-8-spot-7-before.png",
+          "after": "page-8-spot-7-after.png"
+        },
+        {
+          "before": "page-8-spot-8-before.png",
+          "after": "page-8-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Algoritmiek, berekenbaarheid en logica 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel geeft het aantal stappen van twee programma's."
+        },
+        {
+          "kind": "added",
+          "text": "n = 20 n = 21 n = 40"
+        },
+        {
+          "kind": "added",
+          "text": "Programma A 1200 1323 4800"
+        },
+        {
+          "kind": "added",
+          "text": "Programma B 1 048 576 2 097 152 1 099 511 627 776"
+        },
+        {
+          "kind": "added",
+          "text": "Groeit het werk van A polynomiaal of exponentieel? En dat van B? Laat zien hoe je dat uit de tabel haalt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat betekent log₂ n, en hoeveel is log₂ 64?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een vuilniswagen vertrekt van de garage, haalt 11 containers leeg en rijdt terug naar de garage. Een computer rekent 1 miljoen rondreizen per seconde door. Het aantal rondreizen langs n plekken is (n − 1)! / 2. Is alles proberen binnen een dag klaar? Er komen 4 containers bij. En dan? Je mag gebruiken: 11! = 39 916 800 en 15! ≈ 1,3 × 10¹²."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot zegt: \"Een lijst van een miljoen namen sorteren is moeilijker dan de beste rugzak zoeken uit 60 voorwerpen, want een miljoen is veel meer.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een bezorgdienst kan kiezen: een heuristiek die in 1 seconde een route geeft die ongeveer 5 procent te lang is, of alles proberen, wat drie weken duurt. De routes veranderen elke dag. Geef een advies met twee redenen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Gegeven zijn de getallen 7, 12, 20, 33 en 41. De vraag is of er een groepje is dat samen precies 60 is. Geef een voorstel dat klopt en laat zien hoe je het controleert. Hoeveel groepjes zijn er in totaal?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een Turingmachine begint in q0 op het meest linkse teken. _ is een leeg vakje."
+        },
+        {
+          "kind": "added",
+          "text": "toestand leest schrijft beweegt nieuwe toestand"
+        },
+        {
+          "kind": "added",
+          "text": "q0 a a rechts q1"
+        },
+        {
+          "kind": "added",
+          "text": "q1 b b rechts q0"
+        },
+        {
+          "kind": "added",
+          "text": "q0 _ _ rechts stop"
+        },
+        {
+          "kind": "added",
+          "text": "Wat gebeurt er bij abab? En bij abb? Voor welke woorden komt deze machine in stop?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Op de band staat een woord van de letters a en b. De kop begint op de eerste letter. Een machine moet na het woord één letter a erbij schrijven en dan stoppen. Schrijf de regeltabel, met per regel: toestand, leest, schrijft, beweegt en nieuwe toestand."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma draait al een uur. De beheerder zegt: \"Dan zit het in een oneindige lus.\" Beoordeel dat. Waarom helpt langer wachten niet om dat zeker te weten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat betekent het dat een probleem onberekenbaar is?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Er bestaat geen programma dat het voor elke invoer goed oplost."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een programma dat het oplost, duurt langer dan een dag."
+        },
+        {
+          "kind": "added",
+          "text": "C. Niemand heeft er nog een programma voor geschreven."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gulzige regel gaf op drie kaarten routes van 44, 60 en 66 km. De beste routes waren 40, 60 en 55 km. Hoeveel procent langer is de gulzige route op elke kaart?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot schrijft in een advies: \"De gulzige regel haalde op drie kaarten 95 procent van het beste. Dus de regel haalt altijd minstens 95 procent.\" Beoordeel dat en schrijf een betere zin."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een pretpark eist: \"Je mag alleen in de achtbaan als je minstens 1,40 meter bent.\" Een programmeur schrijft deze functie."
+        },
+        {
+          "kind": "added",
+          "text": "def mag_erin(lengte, met_ouder):"
+        },
+        {
+          "kind": "added",
+          "text": "return lengte >= 140 or met_ouder"
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik m voor \"je mag erin\" en g voor \"je bent minstens 1,40 meter\". Schrijf de eis als formule. Geef een invoer waarbij de functie de eis breekt. Schrijf er een test van met assert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "28%"
+        }
+      ],
+      "path": "/toetsen/g/vwo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Algoritmiek, berekenbaarheid en logica 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma controleert alle combinaties van n schakelaars: 2ⁿ stappen. De computer doet 10⁹ stappen per seconde. Is het binnen een dag klaar bij 40 schakelaars? En bij 60? Laat je berekening zien."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Zet deze groeiklassen van langzaam naar snel groeiend: n³, n, 2ⁿ, log₂ n, n²."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Het aantal rondreizen langs n steden is (n − 1)! / 2. Hoeveel rondreizen zijn er langs 6 steden? En langs 7 steden?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Acht vissen moeten over drie aquaria verdeeld worden. Sommige vissen vechten en mogen niet bij elkaar. Leg uit welk probleem dit is, met wat de knopen, de kanten en de kleuren zijn. Hoeveel verdelingen zijn er in totaal, ook de foute?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een heuristiek?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een methode die altijd de beste oplossing vindt."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een methode die snel een goede oplossing geeft, maar niet belooft dat het de beste is."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een methode die alle oplossingen probeert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"NP betekent: niet in polynomiale tijd op te lossen.\" Beoordeel dat. Leg ook uit waarom elk probleem in P ook in NP zit."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een Turingmachine kijkt bij elke stap naar twee dingen om de goede regel te vinden. Welke twee?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een machine moet in een woord van de letters a en b elke b vervangen door een a. Iemand schrijft deze regels en test met bbb. Dat gaat goed."
+        },
+        {
+          "kind": "added",
+          "text": "toestand leest schrijft beweegt nieuwe toestand"
+        },
+        {
+          "kind": "added",
+          "text": "q0 b a rechts q0"
+        },
+        {
+          "kind": "added",
+          "text": "q0 _ _ rechts stop"
+        },
+        {
+          "kind": "added",
+          "text": "Bij welk woord van één letter gaat het mis? Welke regel ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat er een functie stopt(programma, invoer) bestaat die altijd het goede antwoord geeft. Het programma dwars(p) vraagt stopt(p, p). Bij True gaat het eeuwig door, bij False stopt het. Leg uit wat er gebeurt bij dwars(dwars) en wat dat bewijst."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma probeert alle kleuringen met 3 kleuren. Bij 12 knopen duurt dat 0,5 seconde. Elke knoop erbij maakt het 3 keer zo lang. Hoe lang duurt het bij 15 knopen? Tot hoeveel knopen ben je binnen een minuut klaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een reisbureau wil uit 50 uitstapjes de beste set kiezen voor een vast budget. Een computer kijkt 10⁹ sets per seconde na. Hoe lang duurt alles proberen? Wat raad je aan? Noem ook iets wat je niet zeker weet over je aanpak."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een eis is \"Als het regent, dan is het dak dicht.\" Een tester probeert drie dagen waarop het droog is, met het dak open. \"De eis klopt drie keer, dus het systeem werkt.\" Beoordeel dat. Welk geval moet de tester proberen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "28%"
+        }
+      ],
+      "path": "/toetsen/g/vwo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Algoritmiek, berekenbaarheid en logica 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma controleert alle combinaties van n schakelaars: 2ⁿ stappen. De computer doet 10⁹ stappen per seconde. Is het binnen een dag klaar bij 40 schakelaars? En bij 60? Laat je berekening zien."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Zet deze groeiklassen van langzaam naar snel groeiend: n³, n, 2ⁿ, log₂ n, n²."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Het aantal rondreizen langs n steden is (n − 1)! / 2. Hoeveel rondreizen zijn er langs 6 steden? En langs 7 steden?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Acht vissen moeten over drie aquaria verdeeld worden. Sommige vissen vechten en mogen niet bij elkaar. Leg uit welk probleem dit is, met wat de knopen, de kanten en de kleuren zijn. Hoeveel verdelingen zijn er in totaal, ook de foute?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een heuristiek?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Een methode die altijd de beste oplossing vindt."
+        },
+        {
+          "kind": "added",
+          "text": "B. Een methode die snel een goede oplossing geeft, maar niet belooft dat het de beste is."
+        },
+        {
+          "kind": "added",
+          "text": "C. Een methode die alle oplossingen probeert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"NP betekent: niet in polynomiale tijd op te lossen.\" Beoordeel dat. Leg ook uit waarom elk probleem in P ook in NP zit."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een Turingmachine kijkt bij elke stap naar twee dingen om de goede regel te vinden. Welke twee?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een machine moet in een woord van de letters a en b elke b vervangen door een a. Iemand schrijft deze regels en test met bbb. Dat gaat goed."
+        },
+        {
+          "kind": "added",
+          "text": "toestand leest schrijft beweegt nieuwe toestand"
+        },
+        {
+          "kind": "added",
+          "text": "q0 b a rechts q0"
+        },
+        {
+          "kind": "added",
+          "text": "q0 _ _ rechts stop"
+        },
+        {
+          "kind": "added",
+          "text": "Bij welk woord van één letter gaat het mis? Welke regel ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Stel dat er een functie stopt(programma, invoer) bestaat die altijd het goede antwoord geeft. Het programma dwars(p) vraagt stopt(p, p). Bij True gaat het eeuwig door, bij False stopt het. Leg uit wat er gebeurt bij dwars(dwars) en wat dat bewijst."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma probeert alle kleuringen met 3 kleuren. Bij 12 knopen duurt dat 0,5 seconde. Elke knoop erbij maakt het 3 keer zo lang. Hoe lang duurt het bij 15 knopen? Tot hoeveel knopen ben je binnen een minuut klaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een reisbureau wil uit 50 uitstapjes de beste set kiezen voor een vast budget. Een computer kijkt 10⁹ sets per seconde na. Hoe lang duurt alles proberen? Wat raad je aan? Noem ook iets wat je niet zeker weet over je aanpak."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een eis is \"Als het regent, dan is het dak dicht.\" Een tester probeert drie dagen waarop het droog is, met het dak open. \"De eis klopt drie keer, dus het systeem werkt.\" Beoordeel dat. Welk geval moet de tester proberen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "28%"
+        }
+      ],
+      "path": "/toetsen/g/vwo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "G Algoritmiek, berekenbaarheid en logica"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "G Algoritmiek, berekenbaarheid en logica"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {},
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {
+        "phone": true
+      },
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    }
+  ]
+}
