@@ -151,7 +151,7 @@ Afgeronde ordes van grootte, voor opdracht 2.
 | telefoon | 6 tot 10 | 2 tot 4 GHz | een paar watt | meestal ARM, veel verschillende kernen |
 | laptop | 4 tot 16 | 3 tot 5 GHz | 15 tot 60 W | x86 of ARM |
 | server | tientallen tot ruim honderd | 2 tot 4 GHz | 150 tot 400 W per chip | veel gebruikers tegelijk, veel geheugen |
-| supercomputer | miljoenen (met grafische chips) | 2 tot 3 GHz | miljoenen watts voor de hele machine | taken die extreem goed te verdelen zijn |
+| supercomputer | miljoenen (met grafische chips) | rond 2 GHz | miljoenen watts voor de hele machine | taken die extreem goed te verdelen zijn |
 
 ARM en x86 zijn namen van instructiesets. 1 MHz is een miljoen slagen per seconde.
 
@@ -168,8 +168,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 1.** Vul in de formule steeds een ander aantal kernen in.
 - **Opdracht 4, hint 2.** Wat blijft er over van 0,9 : kernen als kernen heel groot is?
 - **Opdracht 5, hint 1.** Tel de instructies. Eentje kost niet 1 slag maar m slagen.
-- **Opdracht 5, hint 2.** Met `MAAL` is het 1 + m + 1 slagen. Vergelijk dat met 6.
+- **Opdracht 5, hint 2.** Schrijf achter elke instructie hoeveel slagen hij kost en tel op. Vergelijk dan de twee programma's.
 - **Opdracht 6, hint 1.** Hoe vaak past twee jaar in twintig jaar?
-- **Opdracht 6, hint 2.** Verdubbel 42 miljoen zo vaak. Tien keer verdubbelen is keer 1024.
+- **Opdracht 6, hint 2.** Verdubbel 42 miljoen zo vaak als je bij a vond. Op de rekenmachine kan dat met een macht van 2.
 - **Opdracht 7, hint 1.** Schrijf voor allebei de tijd op met p erin.
-- **Opdracht 7, hint 2.** Eén kern geeft altijd 100 : 4. Stel de andere tijd daaraan gelijk.
+- **Opdracht 7, hint 2.** Zet de twee tijden onder elkaar. Wat moet gelden als ze even snel zijn?

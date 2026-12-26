@@ -12,7 +12,7 @@ layout: cover
 Is de snelste chip ook de beste?
 
 <!--
-Les K4.1. Vorige les: K3.2 (programmeren in machinetaal). Volgende les: K4.2 (eindopdracht).
+Les K4.1. Vorige les: havo K3.2 (programmeren in machinetaal), vwo K3.3 (lussen en geheugen). Volgende les: havo K4.2 (eindopdracht), vwo K4.3 (snellere processors).
 Klaarleggen: wisbordjes en stiften, werkblad K4.1 (één per leerling, met de feitenkaart op de achterkant), exit-tickets.
 Woorden uit eerdere lessen: instructie, instructieset, machinetaal (K3); fysieke laag, processor, geheugen (E1); transistor en poort (K2).
 -->
@@ -41,12 +41,12 @@ Als brug zeg ik: "Een chipontwerper kan MAAL wel toevoegen. Wat kost dat? En waa
 # Zo hangen de lessen over chips samen
 
 - Vandaag: waarom chips verschillen
-- Volgende les: zelf iets bouwen en uitleggen
-- Vwo extra: sneller dan één instructie
+- Volgende les havo: zelf iets bouwen en uitleggen
+- Vwo eerst: sneller dan één instructie
 - Steeds dezelfde vraag: wat kost het?
 
 <!--
-OVERZICHT (0:02 tot 0:03). Binnen de drie minuten van de voorkennis. Ik laat in een minuut zien wat dit thema oplevert: vandaag K4.1, daarna de eindopdracht K4.2 voor iedereen, en K4.3 alleen voor vwo. Ik zeg niet wat de chipkiezer laat zien: dat ontdekken ze zo.
+OVERZICHT (0:02 tot 0:03). Binnen de drie minuten van de voorkennis. Ik laat in een minuut zien wat dit thema oplevert: vandaag K4.1, daarna voor havo de eindopdracht K4.2. Vwo doet eerst K4.3 en dan K4.2. Ik zeg niet wat de chipkiezer laat zien: dat ontdekken ze zo.
 De rode draad: elke keuze voor een chip kost iets anders. Daar beginnen we vandaag mee.
 -->
 
@@ -102,7 +102,7 @@ clicks: 3
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Waarom dit ertoe doet: bij elk apparaat dat je koopt of ontwerpt zit een keuze voor een chip. Wie de afwegingen kent, snapt waarom een telefoon dagen op een batterij werkt en een supercomputer een eigen energiecentrale nodig heeft.
+DOELEN (0:12 tot 0:13). Waarom dit ertoe doet: bij elk apparaat dat je koopt of ontwerpt zit een keuze voor een chip. Wie de afwegingen kent, snapt waarom een telefoon dagen op een batterij werkt en een supercomputer miljoenen watts verbruikt.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij het exit-ticket op terug.
 Doel 1 controleer ik bij CONTROLE 1, 2 en 4, doel 3 bij CONTROLE 3, doel 2 in het exit-ticket (vraag 1). Alle drie komen terug in het exit-ticket.
 -->
@@ -178,7 +178,7 @@ clicks: 8
 
 <!--
 UITLEG stap 2a (0:17 tot 0:20). Eén nieuw idee: de technologie levert steeds meer transistors. Vóór de eerste klik: "In 1971 had de eerste microprocessor 2300 transistors. Als het aantal elke twee jaar verdubbelt, hoeveel is het in 2022?" Ik laat twee leerlingen gokken.
-Klik 1 tot 8: een chip per klik. Het lichte blokje is wat je krijgt als je elke twee jaar verdubbelt: dat zit er steeds dichtbij. Eén streep is tien keer zoveel. Waarop de klas let: hoe dicht het lichte blokje bij de echte chip blijft. Na klik 8 vergelijkt een leerling zijn gok met dat blokje en legt het verschil uit.
+Klik 1 tot 8: een chip per klik. Het lichte blokje is wat je krijgt als je elke twee jaar verdubbelt: dat zit er steeds dichtbij. Verdubbelen geeft ongeveer 110 miljard (109 miljard uitgerekend); de echte chip heeft er 80 miljard. Eén streep is tien keer zoveel. Waarop de klas let: hoe dicht het lichte blokje bij de echte chip blijft. Na klik 8 vergelijkt een leerling zijn gok met dat blokje en legt het verschil uit.
 "Gordon Moore zag dit in 1965 en zei het in 1975 voor het eerst zo: elke twee jaar. We noemen dat de wet van Moore. Het is geen natuurwet; het is een afspraak die de industrie ruim vijftig jaar heeft waargemaakt." De getallen zijn afgerond (zie Materiaal).
 Nog niet: hoe transistors kleiner worden, en of de wet nu afloopt (dat is een mooi onderwerp voor het exit-gesprek, niet voor nu).
 -->
@@ -196,12 +196,14 @@ Hoeveel keer zoveel vermogen vraagt 2 GHz? Schrijf een getal.
 <div class="w-rij" :class="{ 'is-aan': $clicks >= 2 }"><span>2 GHz</span><div class="w-baan"><div class="w-vul" style="width: 12.5%"></div></div><b>8</b></div>
 <div class="w-rij" :class="{ 'is-aan': $clicks >= 3 }"><span>3 GHz</span><div class="w-baan"><div class="w-vul" style="width: 42%"></div></div><b>27</b></div>
 <div class="w-rij" :class="{ 'is-aan': $clicks >= 4 }"><span>4 GHz</span><div class="w-baan"><div class="w-vul" style="width: 100%"></div></div><b>64</b></div>
+<p class="w-zin" :class="{ 'is-aan': $clicks >= 4 }">Alle energie wordt warmte. Een chip raakt maar een beperkte hoeveelheid warmte kwijt.</p>
 </div>
 
 <style>
 .warmte { margin-top: 18px; width: 840px; }
 .w-rij { display: grid; grid-template-columns: 90px 1fr 60px; gap: 14px; align-items: center; height: 54px; opacity: 0; transition: opacity 0.4s ease; font-size: 26px; }
-.w-rij.is-aan { opacity: 1; }
+.w-rij.is-aan, .w-zin.is-aan { opacity: 1; }
+.w-zin { opacity: 0; transition: opacity 0.4s ease; font-size: 24px; margin-top: 14px; }
 .w-baan { height: 34px; background: var(--c-sage); border-radius: var(--r-sm); overflow: hidden; }
 .w-vul { height: 100%; background: var(--c-forest); border-radius: var(--r-sm); }
 </style>
@@ -220,7 +222,7 @@ build: words
 # Dus kwamen er <Marker>meer kernen</Marker> in plaats van meer GHz
 
 <!--
-UITLEG stap 2c (0:22 tot 0:23). Eén nieuw idee in één zin. Moore gaf transistors, de warmte stopte de klok, dus gebruikten de ontwerpers de extra transistors voor extra kernen. Rond 2005 kwamen de eerste pc-chips met twee kernen (nakijken). Nu zitten er in een telefoon zes tot tien, in een server tientallen.
+UITLEG stap 2c (0:22 tot 0:23). Eén nieuw idee in één zin. Moore gaf transistors, de warmte stopte de klok, dus gebruikten de ontwerpers de extra transistors voor extra kernen. In april 2005 kwamen de eerste pc's met een chip met twee kernen in de winkel. Nu zitten er in een telefoon zes tot tien, in een server tientallen.
 Maar zoals ronde 2 liet zien: een kern helpt alleen als er werk is om te verdelen. Daarom bestaat ook de volgende vraag.
 -->
 
@@ -285,7 +287,7 @@ Korter programma, maar een ingewikkelder chip en een langzamere MAAL
 UITLEG stap 3 (0:25 tot 0:30). Eén nieuw idee: twee soorten instructiesets. Hier 5 keer x (met de 5 al in cel 14, uit K3.1 opdracht 5), zonder STOP en TOON.
 Klik 1 zet de chip met MAAL ernaast: drie instructies in plaats van zes. "Dit is wat vorige les al in vwo-opdracht 5 stond: een extra instructie bespaart regels."
 Klik 2: "Maar het kost: de chip heeft een vermenigvuldiger nodig (een stapel optellers, zoals je ze in K2.2 en K2.4 bouwde), en MAAL duurt langer dan TEL. Stel dat MAAL 3 klokslagen kost en TEL één: dan is het programma links 6 slagen en rechts 1 + 3 + 1 = 5. Kost MAAL 5 slagen, dan wint het linkerprogramma. Het hangt af van het getal."
-Namen: een instructieset met veel, ingewikkelde instructies heet CISC; een met weinig, simpele instructies heet RISC. Voorbeelden (nakijken): veel pc's en servers draaien x86, bijna alle telefoons ARM; RISC-V is een open instructieset. Een programma voor de ene instructieset draait niet op de andere (machinecode, E1.5).
+Namen: een instructieset met veel, ingewikkelde instructies heet CISC; een met weinig, simpele instructies heet RISC. Voorbeelden: veel pc's en servers draaien x86, bijna alle telefoons ARM; RISC-V is een open instructieset. Een programma voor de ene instructieset draait niet op de andere (machinecode, E1.5).
 Nog niet: pijplijnen (K4.3) en hoe microcode werkt.
 -->
 
@@ -313,7 +315,7 @@ clicks: 1
 <Keuze :opties="['Eén snelle kern', 'Heel veel kernen en grafische chips', 'Een chip van een horloge', 'Een chip met alleen veel geheugen']" :goed="1" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:34). Werkblad opdracht 2 (de tabel met apparaten). Ik doe de eerste regel voor (deurbel, zie slide 9), wij doen de supercomputer samen, en ik help met een vraag, niet met het antwoord ("Wat weet je nu al?"): grens (stroom en koeling, miljoenen watts), werk (extreem goed te verdelen: veel cellen van de atmosfeer), keuze (heel veel kernen, vaak grafische chips). Jij doet de overige drie regels zelf.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:34). Eerst de vraag op het wisbordje. Vul daarna samen de rij van de supercomputer in. Werkblad opdracht 2 (de tabel met apparaten). Ik doe de eerste regel voor (deurbel, zie slide 9), wij doen de supercomputer samen, en ik help met een vraag, niet met het antwoord ("Wat weet je nu al?"): grens (stroom en koeling, miljoenen watts), werk (extreem goed te verdelen: veel cellen van de atmosfeer), keuze (heel veel kernen, vaak grafische chips). Jij doet de overige drie regels zelf.
 Goed (slide, wisbordje): B. Wie A kiest, kiest voor een taak die niet te verdelen is. Wie C kiest, neemt de grens van een horloge. Wie D vergeet dat rekenen ook kernen vraagt.
 Heeft minder dan 80% het goed, dan loop ik de drie vragen van slide 8 hardop door met de supercomputer, regel voor regel.
 -->
@@ -329,7 +331,7 @@ Heeft minder dan 80% het goed, dan loop ik de drie vragen van slide 8 hardop doo
 
 Klaar? 6, dan 7. Thuis havo: 3c en 6. Thuis vwo: 2, 3c en 6.
 
-<Timer :minuten="10" />
+<Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6, daarna 7).
@@ -349,8 +351,8 @@ Huiswerk: havo opdracht 3c en 6, vwo 2, 3c en 6, plus wat niet af is (samen 15 t
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1. Moore gaf steeds meer transistors, maar een hogere klok kost veel meer energie en dus warmte; dus kregen de transistors elk een eigen kern (doel 2). 2. Voor veel kernen: weerberekening, beeld bewerken, veel gebruikers tegelijk; voor één kern: een lange rij rekenstappen die op elkaar bouwen (doel 1). 3. Voordeel: kortere programma's. Nadeel: ingewikkelder chip, meer transistors, MAAL duurt langer (doel 3).
-Vraag 1 gaat over doel 2, vraag 2 over doel 1 (de taak bepaalt of kernen helpen), vraag 3 over doel 3. Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 of 2 goed, dan begin ik K4.2 met een wisbordvraag over de drie vragen bij één nieuw apparaat; heeft minder dan 80% vraag 3 goed, dan zet ik de klokslagen van MAAL nog eens op het bord.
+Antwoorden: 1. Moore gaf steeds meer transistors, maar een hogere klok kost veel meer energie en dus warmte; dus gebruikten de ontwerpers de extra transistors voor extra kernen (doel 2). 2. Voor veel kernen: weerberekening, beeld bewerken, veel gebruikers tegelijk; voor één kern: een lange rij rekenstappen die op elkaar bouwen (doel 1). 3. Voordeel: kortere programma's. Nadeel: ingewikkelder chip, meer transistors, MAAL duurt langer (doel 3).
+Vraag 1 gaat over doel 2, vraag 2 over doel 1 (de taak bepaalt of kernen helpen), vraag 3 over doel 3. Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 1 of 2 goed, dan begin ik de volgende les met een wisbordvraag over de drie vragen bij één nieuw apparaat; heeft minder dan 80% vraag 3 goed, dan zet ik de klokslagen van MAAL nog eens op het bord.
 -->
 
 ---
@@ -359,8 +361,8 @@ layout: end
 
 # Nu bouw je zelf iets
 
-Volgende les: de eindopdracht
+Havo: volgende les de eindopdracht. Vwo: eerst sneller dan één instructie.
 
 <!--
-AFSLUITING (0:49). Vooruitblik op K4.2: de eindopdracht van het thema. Kies een schakeling of een machinetaalprogramma, bouw het, test het, en leg uit welke afweging je maakte (zoals vandaag: grens, werk, instructies).
+AFSLUITING (0:49). Vooruitblik op K4.2: de eindopdracht van het thema (vwo doet eerst K4.3). Kies een schakeling of een machinetaalprogramma, bouw het, test het, en leg uit welke afweging je maakte (zoals vandaag: grens, werk, instructies).
 -->

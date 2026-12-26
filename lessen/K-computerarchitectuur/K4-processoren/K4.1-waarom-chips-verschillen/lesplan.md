@@ -10,8 +10,8 @@ Jij ontwerpt de chip: hoeveel kernen, hoe snel, en hij mag niet te heet worden. 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K3.2 Programmeren in machinetaal |
-| **Volgende les** | K4.2 Eindopdracht: een schakeling of machinetaalprogramma maken |
+| **Vorige les** | havo: K3.2 Programmeren in machinetaal; vwo: K3.3 Lussen en geheugen |
+| **Volgende les** | havo: K4.2 Eindopdracht; vwo: K4.3 Snellere processors, daarna K4.2 |
 | **Voorkennis** | de instructieset en de gedachte dat je wat niet op de kaart staat uit wat er wel op staat bouwt (3 × x met `TEL`; K3.1, [lesplan](../../K3-machinetaal/K3.1-de-instructieset/lesplan.md)); vwo-opdracht 5 van K3.1 (een instructie `MAAL` erbij); de fysieke laag, processor en geheugen (E1.1 tot en met E1.3); transistors en poorten als bouwstenen van een chip (K2); machinecode hoort bij één soort processor (E1.5) |
 
 **Het model.** De chipkiezer is een eenvoudig model, geen meting: tijd = 100 : klok × ((1 − p) + p : kernen) en vermogen = 0,25 × kernen × klok³ (in watt). Het eerste deel is de wet van Amdahl: een deel p van het werk kun je verdelen over kernen, de rest blijft na elkaar. Het tweede deel is een vereenvoudiging: een hogere klok vraagt een hogere spanning en kost daardoor veel meer energie. Zeg dit bij de ontdekking.
@@ -55,7 +55,7 @@ Het langste stuk uitleg achter elkaar is slide 11 tot en met 13: 6 minuten, met 
 
 Heeft minder dan 80% het goed, laat slide 15 van K3.1 nog eens zien. Vraag daarna mondeling: "Waarom draait een programma voor een telefoon niet zomaar op een pc?" Machinecode hoort bij één soort processor (E1.5, over machinecode).
 
-**Slide 3, 1 minuut.** Het overzicht: vandaag waarom chips verschillen, daarna de eindopdracht K4.2, en voor vwo K4.3. Zeg nog niet wat de chipkiezer laat zien.
+**Slide 3, 1 minuut.** Het overzicht: vandaag waarom chips verschillen, daarna voor havo de eindopdracht K4.2 en voor vwo eerst K4.3. Zeg nog niet wat de chipkiezer laat zien.
 
 ## Uitleg in kleine stappen
 
@@ -82,7 +82,7 @@ Helpende vragen: "Waarom wint hier de langzame chip?", "Wat doen de andere kerne
 
 **Slides 11 tot 13, 6 minuten.**
 
-1. Slide 11, Moore: laat vooraf gokken: "Als het aantal transistors elke twee jaar verdubbelt, hoeveel zijn het er dan in 2022?" Klik door; een leerling vergelijkt de gok met de echte chip.
+1. Slide 11, Moore: laat vooraf gokken: "Als het aantal transistors elke twee jaar verdubbelt, hoeveel zijn het er dan in 2022?" Klik door; een leerling vergelijkt de gok met de echte chip. Verdubbelen geeft ongeveer 110 miljard (109 miljard uitgerekend); de echte chip heeft er 80 miljard.
 2. Slide 12, warmte: vraag vóór de eerste klik: "Een kern op 2 GHz in plaats van 1 GHz: hoeveel keer zoveel vermogen, dus energie per seconde?" Iedereen schrijft een getal op; het goede antwoord is 8.
 3. Slide 13: de conclusie. Meer transistors, maar de klok kan niet verder omhoog, dus komen er meer kernen.
 
@@ -121,8 +121,8 @@ Wat een fout antwoord betekent:
 **Slide 17, 4 minuten: werkblad opdracht 2.**
 
 1. Jij hebt de deurbel al voorgedaan (slide 9).
-2. Samen de supercomputer: de grens is stroom en koeling, het werk is extreem goed te verdelen, dus heel veel kernen en vaak grafische chips. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
-3. Iedereen doet telefoon, server en thermostaat alleen. Daarna moment 4.
+2. Eerst de vraag op het wisbordje (moment 4). Vul daarna samen de rij van de supercomputer in: de grens is stroom en koeling, het werk is extreem goed te verdelen, dus heel veel kernen en vaak grafische chips. Help met een vraag, niet met het antwoord: "Wat weet je nu al?"
+3. Iedereen doet telefoon, server en thermostaat alleen.
 
 ## Zelfstandig werken
 
@@ -151,9 +151,9 @@ Huiswerk: havo opdracht 3c en 6, vwo 2, 3c en 6, plus wat niet af is (samen 15 t
 3. Noem een voordeel en een nadeel van een chip met `MAAL`. (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 1 of 2 goed, begin K4.2 dan met een wisbordvraag over de drie vragen bij een nieuw apparaat. Is vraag 3 zwak, zet de klokslagen van `MAAL` (6 tegen 5) nog eens op het bord.
+Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 1 of 2 goed, begin de volgende les dan met een wisbordvraag over de drie vragen bij een nieuw apparaat. Is vraag 3 zwak, zet de klokslagen van `MAAL` (6 tegen 5) nog eens op het bord.
 
-**Slide 20.** Vooruitblik: de eindopdracht. De leerling kiest een schakeling of een machinetaalprogramma en verantwoordt de keuze met de drie vragen van vandaag.
+**Slide 20.** Vooruitblik: de eindopdracht (vwo doet eerst K4.3). De leerling kiest een schakeling of een machinetaalprogramma en verantwoordt de keuze met de drie vragen van vandaag.
 
 ## Differentiatie havo/vwo
 
@@ -177,9 +177,9 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de feitenkaart op de achterkant. Deel het uit bij slide 4; dan doen ze alleen opdracht 1.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - Slide 5 (de chipkiezer) bedien je zelf, in het venster dat de klas ziet.
-- **Feiten en bronnen (nakijken).** Getallen en jaartallen zijn afgerond:
-  - Transistors per chip (slide 11): 1971 2300; 1978 29 duizend; 1985 275 duizend; 1993 3,1 miljoen; 2000 42 miljoen; 2006 291 miljoen; 2020 16 miljard; 2022 80 miljard. Nakijken bij Wikipedia "Transistor count" en fabrikanten.
+- **Feiten en bronnen.** Getallen en jaartallen zijn afgerond (geraadpleegd 26 december 2026):
+  - Transistors per chip (slide 11): 1971 2300; 1978 29 duizend; 1985 275 duizend; 1993 3,1 miljoen; 2000 42 miljoen; 2006 291 miljoen; 2020 16 miljard; 2022 80 miljard. Bron: Wikipedia, "Transistor count", https://en.wikipedia.org/wiki/Transistor_count.
   - De wet van Moore: G. Moore, "Cramming more components onto integrated circuits", Electronics, 1965 (elk jaar), en 1975 (elke twee jaar).
-  - Kloksnelheid: rond 2005 ongeveer 3,5 GHz, daarna nauwelijks hoger (turbo in 2024 tot 6,2 GHz). Bronnen: H. Sutter, "The Free Lunch Is Over", Dr. Dobb's Journal 30(3), maart 2005, https://www.cs.utexas.edu/~lin/cs380p/Free_Lunch.pdf; Intel, specificaties Core i9-14900KS, https://www.intel.com/content/www/us/en/products/sku/237504/specifications.html (geraadpleegd 8 december 2026). Wanneer de eerste pc-chips met twee kernen kwamen: nakijken.
-  - Feitenkaart en supercomputer: nakijken bij fabrikanten en https://www.top500.org.
-  - Welke instructieset (ARM, x86, RISC-V) op welk apparaat zit, is een regel met uitzonderingen (nakijken).
+  - Kloksnelheid: rond 2005 ongeveer 3,5 GHz, daarna nauwelijks hoger (turbo in 2024 tot 6,2 GHz). Bronnen: H. Sutter, "The Free Lunch Is Over", Dr. Dobb's Journal 30(3), maart 2005, https://www.cs.utexas.edu/~lin/cs380p/Free_Lunch.pdf; Intel, specificaties Core i9-14900KS, https://www.intel.com/content/www/us/en/products/sku/237504/specifications.html (geraadpleegd 8 december 2026). De eerste pc's met een chip met twee kernen: Intel, persbericht van 18 april 2005, https://intel.com/pressroom/archive/releases/2005/20050418comp.htm.
+  - De feitenkaart geeft ruwe ordes van grootte, geen specificaties van een bepaald apparaat. Supercomputer: nummer 1 van november 2025, El Capitan, heeft 11,3 miljoen kernen, processors op 1,8 GHz en gebruikt 29,7 miljoen watt, https://www.top500.org/lists/top500/2025/11/.
+  - Instructiesets: 99% van de smartphones gebruikt Arm (https://www.arm.com/markets/consumer-technologies/smartphones); x86 is de instructieset van de chips van Intel en AMD (https://www.tomshardware.com/tech-industry/semiconductors/how-arm-is-working-its-way-into-pcs-and-data-centers-inside-the-products-and-trends-behind-the-hype); RISC-V is een open standaard (https://en.wikipedia.org/wiki/RISC-V). Wat op welk apparaat zit, is een regel met uitzonderingen.
