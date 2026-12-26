@@ -27,6 +27,8 @@ Je hebt vier kaarten met 8, 4, 2 en 1 stippen. Elke kaart ligt open (o) of dicht
 
 ................................................................................
 
+<div style="page-break-before: always"></div>
+
 ## Opdracht 2: zet om naar binair
 
 Een open kaart schrijf je als **1**, een dichte kaart als **0**. Begin bij de grootste kaart die past en trek die af. Bij 13: 8 past (nog 5), 4 past (nog 1), 2 past niet, 1 past. Dat is 1101.
@@ -40,6 +42,8 @@ Een open kaart schrijf je als **1**, een dichte kaart als **0**. Begin bij de gr
 Controleer elk antwoord: tel de waarden van de enen op.
 
 ## Opdracht 3: omzetten
+
+De kaarten zijn 128, 64, 32, 16, 8, 4, 2 en 1: elke kaart is twee keer de kaart rechts ervan.
 
 **a.** Zet om naar een decimaal getal (een gewoon getal). Schrijf de optelling op, bijvoorbeeld 1011 = 8 + 2 + 1 = 11.
 

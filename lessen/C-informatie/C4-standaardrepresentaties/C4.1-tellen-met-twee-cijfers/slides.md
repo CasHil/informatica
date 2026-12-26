@@ -13,7 +13,8 @@ Hoe tel je met maar twee cijfers?
 
 <!--
 Les C4.1. Vorige les in het domein: C3.2 (representaties vergelijken). Volgende les: hexadecimaal (C4.2).
-Klaarleggen: wisbordjes en stiften, werkblad C4.1 (één per leerling), exit-tickets. Optioneel: vier A4-bladen met 1, 2, 4 en 8 grote stippen, dicht te vouwen of om te draaien.
+Klaarleggen: wisbordjes en stiften, werkblad C4.1 (één per leerling, dubbelzijdig), exit-tickets.
+Opdracht 1 ligt boven. De leerlingen draaien het blad pas om bij opdracht 2 (slide 16). Optioneel: vier A4-bladen met 1, 2, 4 en 8 grote stippen, dicht te vouwen of om te draaien.
 Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 5, dat is huiswerk.
 -->
 
@@ -55,7 +56,7 @@ Elke kaart ligt open of dicht. Je telt de stippen die je ziet.
 <Kaarten :aantal="4" />
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Ik bedien de kaarten in het venster dat de klas ziet. Open 8 en 1: "Hoeveel stippen zie je?" 9. Open 2 en 4: 6.
+ONTDEKKEN (0:03 tot 0:04). Ik bedien de kaarten in het venster dat de klas ziet. Open 8 en 1: "Hoeveel stippen zie je?" 9. Open 4 en 1: 5.
 Alleen de spelregel uitleggen: een kaart ligt open of dicht, je telt de stippen die je ziet. Ik zeg nog niets over binair, bits of nullen en enen.
 -->
 
@@ -217,6 +218,7 @@ clicks: 1
 
 <!--
 CONTROLE 4 (0:28 tot 0:29). Doel 3. Wisbordjes, tegelijk omhoog. Daarna klikken: 2 tot de macht 6 is 64.
+Weet je het meteen? "Schrijf erbij hoeveel bits je nodig hebt voor 1000 levels." (10)
 Wie 36 kiest, rekent 6 keer 6 (6 ** 2): de macht omgedraaid. Wie 12 kiest, rekent 6 keer 2. Wie 128 kiest, rekent 2 tot de macht 7: één bit te veel.
 Vervolgvraag: "En het grootste getal?" 63, niet 64. Dat komt terug in het exit-ticket (255 in plaats van 256).
 Minder dan 80% goed: terug naar slide 13, klik 6 en klik 7: de gele rij loopt van 2 tot 128.
@@ -260,7 +262,7 @@ BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:37). Werkblad opdracht 2.
 2a (6): ik doe het op het bord, de klas zegt het mee: 4 past, 2 past, 1 niet: 110. 2b (19): in tweetallen, vijf kaarten: 16 past, 8 niet, 4 niet, 2 en 1 wel: 10011. 2c (37): alleen, zes kaarten: 32, 16, 8, 4, 2, 1.
 Na 2c: wisbordje omhoog. Dan klikken: 100101. Wie 10101 schrijft, laat een 0 weg: dat zijn vijf cijfers voor zes kaarten (en het is 21). Wie 100100 schrijft, laat de laatste 1 vallen terwijl er nog 1 bij moest (dat is 36).
 Wie 37 niet haalt, loopt nu vast bij het zelfstandig werken: samen 2c nog eens uitschrijven, met de rest erbij.
-Minder dan 80% goed: korte extra som op het bord (21) en het zelfstandig werken beperken tot opdracht 3a en 3b.
+Minder dan 80% goed: schrijf 2c samen uit. Daarna alleen opdracht 3a en 3b.
 -->
 
 ---
@@ -272,10 +274,9 @@ clicks: 3
 <RomeinsGetal :getal="14" />
 
 <!--
-VERBREDING (0:37 tot 0:38). Eerst voorspellen: "Is XIV een binair getal? Wat is het verschil met 1110?" Dan klikken.
+VERBREDING (0:37 tot 0:38). Vraag: "Wat is de X in XIV waard, en wat de 1 in 14?" Klik daarna in één keer door naar klik 3.
 Klik 1: bij decimaal en binair bepaalt de plek wat een teken waard is. Dat is het idee van vandaag, ook bij 14. Klik 2: Romeins telt tekens op en trekt soms af (IV is 5 min 1). Daar maakt de plek bijna niets uit: X is altijd 10. Klik 3: waarom een computer binair kiest: twee standen per plek, een nul, en vaste regels om te rekenen.
-Een leerling verklaart: wat is de X in XIV waard, en wat is de 1 in 14 waard? Neem het getal 99 of 255 met de schuifbalk als er tijd is.
-CONTROLE 6 op het wisbordje: "Bepaalt bij Romeinse getallen de plek de waarde van elk teken, ja of nee?" (Nee: een X is altijd 10.) Wie ja schrijft, vraag ik: "Hoeveel is de X waard in IX en in XI?"
+Neem het getal 99 of 255 met de schuifbalk als er tijd is.
 Niet in deze les: rekenregels van Romeinse getallen en getallen boven 255.
 Loopt de les uit: sla deze slide over.
 -->
@@ -285,13 +286,13 @@ Loopt de les uit: sla deze slide over.
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: 3 en 4a–c. Thuis: 5
-- Vwo: 3ab, 4a–c, 6ab
-- Thuis vwo: 3c, 4d, 5, 6cd
+- Vwo: 3b, 6a, 6b
+- Thuis vwo: 3c, 4, 5, 6cd
 - Eerst 2 minuten alleen. Daarna: buur
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7 of de binaire escaperoom.
+Klaar? Opdracht 7, of de escaperoom (Zelf proberen).
 
 </div>
 
@@ -299,8 +300,8 @@ Klaar? Opdracht 7 of de binaire escaperoom.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 5 goed ging.
-Ik zeg de instructie hardop: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik) en klaar (opdracht 7, 5 op de computer, of op de telefoon de binaire escaperoom).
-Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Ik zeg de instructie hardop: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik) en klaar (opdracht 7, 5 op de computer, of op de telefoon de binaire escaperoom: op de site bij deze les, onder "Zelf proberen").
+Wie bij controle 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Wie een controlevraag fout had, doet eerst de havo-route. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 5 (Python) is huiswerk, en wat niet af is ook. Computer opstarten kost te veel van deze acht minuten.
 -->
 
