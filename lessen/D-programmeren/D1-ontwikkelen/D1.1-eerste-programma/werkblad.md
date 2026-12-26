@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: zet de opdrachten in de goede volgorde
 
-Werk met je buur, zonder computer. Deze vijf opdrachten horen bij één programma, maar ze staan door elkaar. `print` zet de tekst tussen de aanhalingstekens op het scherm.
+Werk met je buur, zonder computer. Deze vijf opdrachten horen bij één programma, maar ze staan door elkaar. `print` zet de tekst tussen de aanhalingstekens (`" "`) op het scherm.
 
 | | |
 | --- | --- |
@@ -57,7 +57,7 @@ Dit is mijn eerste programma.
 
 **c.** Schrijf de laatste regel van de foutmelding over. ............................................
 
-**d.** Staat `Hallo, ik ben er!` nog op het scherm? ........
+**d.** Kijk alleen naar wat er nu bij kwam. Hoort `Hallo, ik ben er!` daarbij? ........
 
 Zet het aanhalingsteken daarna terug en voer het programma opnieuw uit.
 

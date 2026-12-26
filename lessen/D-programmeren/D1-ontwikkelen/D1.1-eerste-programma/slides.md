@@ -14,7 +14,7 @@ Kun jij voorspellen wat de computer doet?
 <!--
 Les D1.1. Vorige les: van probleem naar stappenplan (S.2). Volgende les: variabelen (D1.2).
 Klaarleggen: wisbordjes en stiften, werkblad D1.1 (één per leerling), briefjes voor het exit-ticket.
-Computers blijven dicht tot slide 16. Controleer vooraf of de editor met Python op de leerlingcomputers start.
+Computers blijven dicht tot slide 16. Controleer vooraf of de editor start op de leerlingcomputers en of het Python 3.10 of nieuwer is.
 -->
 
 ---
@@ -78,6 +78,7 @@ Ronde 1: ik klik de volgorde aan die de meeste bordjes laten zien (B D E A C). V
 Vraag: "Wat staat er wel in de code en niet op het scherm?" (print, haakjes, aanhalingstekens) Een leerling verklaart het verschil.
 Ronde 2 (Opnieuw): ik klik een foute volgorde aan, bijvoorbeeld C A E D B. "Geeft de computer een foutmelding?" Uitvoeren: nee, hij zet de mop gewoon door elkaar neer.
 Vraag: "Waarom verbetert de computer de volgorde niet?" Een leerling zegt het in eigen woorden.
+Iedereen schrijft nu 1c op.
 -->
 
 ---
@@ -206,7 +207,7 @@ CONTROLE 3 (0:20 tot 0:22). Wisbordjes. Goed: A, met een spatie voor het uitroep
 B: de leerling vergeet dat de komma een spatie geeft.
 C: de leerling denkt dat de komma bij de tekst hoort. Vraag: "Staat de komma binnen of buiten de aanhalingstekens?"
 D: aanhalingstekens meegeprint, zie controle 2.
-Vervolgvraag mondeling: "Hoe krijg je Dag Yara! zonder die spatie?" (zet het uitroepteken in de tekst: "Yara!")
+Zeg erbij: "Klaar? Schrijf eronder hoe je Dag Yara! zonder die spatie krijgt." (zet het uitroepteken in de tekst: "Yara!")
 -->
 
 ---
@@ -225,7 +226,8 @@ print("Boe.")
 
 <!--
 UITLEG stap 3 (0:22 tot 0:24). Eerst voorspellen op het wisbordje, dan klikken. Dit is geen controle: de meesten kiezen A of C en dat is prima.
-Goed is D. Python leest eerst het hele programma door. Klopt er één teken niet, dan begint hij niet eens.
+Goed is D. Python leest eerst het hele programma door. Ontbreekt er een aanhalingsteken of een haakje, dan kan hij het niet lezen en begint hij niet eens.
+Vraagt iemand of dat bij elke fout zo is? Nee, bij sommige fouten begint Python wel. Vwo zoekt dat uit in opdracht 5d en 5e.
 "Een mens leest hier overheen. De computer niet: hij weet niet waar de tekst ophoudt."
 Wat krijg je dan wel? Een foutmelding. Die staat op de volgende slide.
 -->
@@ -336,7 +338,7 @@ Werkblad opdracht 2. Lukt het? Help dan je buur.
 
 <!--
 BEGELEIDE INOEFENING (0:30 tot 0:35). Nu gaan de computers open. De eerste drie minuten zijn de vaste startroutine.
-Ik doe (1 min): ik laat op het grote scherm de vier stappen zien in de editor van school (bijvoorbeeld Thonny: groene knop of F5). Ik wijs aan waar de code staat en waar de uitvoer komt.
+Ik doe (1 min): ik laat op het grote scherm de vier stappen zien in de editor van school (bijvoorbeeld Thonny: groene knop of F5). Ik wijs aan waar de code staat en waar de uitvoer komt. Ik laat ook zien in welke map we bewaren: één map Informatica, voor alle lessen.
 Wij doen (2 min): iedereen typt opdracht 2a over en voert uit. Wie uitvoer ziet, steekt een duim op. Ik wacht tot ik bijna alle duimen zie; wie klaar is, helpt de buur.
 Jij doet (2 min): opdracht 2b tot en met 2d. Haal zelf een aanhalingsteken weg, voer uit, lees de melding, herstel.
 CONTROLE 6, wisbordje: "Welk regelnummer stond in jouw foutmelding?" (2)
@@ -352,7 +354,7 @@ Heeft minder dan 80% een werkend programma, dan doe ik 2a nog één keer voor en
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-Klaar? Opdracht 7. Thuis havo: 6. Thuis vwo: 6 afmaken.
+Klaar? Opdracht 7. Thuis: afmaken, en opdracht 6.
 
 <Timer :minuten="10" />
 

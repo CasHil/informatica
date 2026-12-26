@@ -48,6 +48,8 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 4 minuten, en 
 
 ## Voorkennis activeren
 
+Laat iedereen bij binnenkomst inloggen. Daarna gaat het scherm dicht of uit, tot slide 16. Lukt inloggen niet, dan werkt die leerling met de buur achter één computer. Leg de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 **Slides 2 en 3, 3 minuten.** Een robot krijgt een stappenplan met een fout: wat doet hij? Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: B (hij doet precies wat er staat).
@@ -65,12 +67,12 @@ Lees op slide 3 de vier regels van het overzicht voor en zeg dat elke les op de 
 | 0 | 4 tot 6 | De computer doet precies wat er staat, in die volgorde | Vaktermen, de computer |
 | 1 | 8 | Een programma loopt van boven naar beneden; `print` zet tekst op een nieuwe regel | Het woord string, alleen terloops |
 | 2 | 10 | Een komma in `print` zet stukken tekst naast elkaar, met een spatie | Getallen, rekenen, `sep` en `end` |
-| 3 | 12 en 13 | Eén ontbrekend teken en het programma start niet; de melding zegt waar en wat | Fouten tijdens het uitvoeren (vwo: opdracht 5) |
+| 3 | 12 en 13 | Ontbreekt een aanhalingsteken of haakje, dan start het programma niet; de melding zegt waar en wat | Fouten tijdens het uitvoeren (vwo: opdracht 5) |
 | 4 | 15 | Alles na een `#` is commentaar | Wanneer commentaar goed is (latere les over leesbare code) |
 
 **Slides 4 tot 6, 8 minuten.** Leg niets uit over `print` of aanhalingstekens.
 
-1. Slide 4: werkblad opdracht 1 in tweetallen, computers dicht. Let bij 1b op wie `print` of de aanhalingstekens mee opschrijft.
+1. Slide 4: werkblad opdracht 1 in tweetallen, computers dicht. Maak de tweetallen met de briefjes van S.2: wie vraag 2 miste, zit naast iemand die hem goed had. Let bij 1b op wie `print` of de aanhalingstekens mee opschrijft.
 2. Wisbordjes omhoog met de volgorde. Goed is B D E A C.
 3. Slide 5: klik de stroken aan in de volgorde van de klas. Laat eerst de eerste regel van het scherm voorspellen, voer dan uit. Vraag: "Wat staat er wel in de code en niet op het scherm?"
 4. Tweede ronde met een foute volgorde (C A E D B). "Geeft de computer nu een foutmelding?" Nee. "Waarom verbetert hij de volgorde niet?"
@@ -80,7 +82,7 @@ Helpende vragen: "Wat denk je dat print betekent?" en "Wie bepaalt de volgorde: 
 
 **Slide 10, 2 minuten.** Laat eerst voorspellen: "Regel 1 heeft een komma. Wat komt er op het scherm?" Klik dan door. Een leerling legt uit waarom `Ik ben` en `Sam` daarna onder elkaar staan.
 
-**Slide 12, 2 minuten.** In regel 2 ontbreekt een aanhalingsteken: wat gebeurt er? Dit is een voorspelvraag, geen controle; de meesten kiezen A of C. Goed is D. Zeg: "Python leest eerst het hele programma door. Klopt er één teken niet, dan begint hij niet eens."
+**Slide 12, 2 minuten.** In regel 2 ontbreekt een aanhalingsteken: wat gebeurt er? Dit is een voorspelvraag, geen controle; de meesten kiezen A of C. Goed is D. Zeg: "Python leest eerst het hele programma door. Ontbreekt er een aanhalingsteken of een haakje, dan kan hij het niet lezen en begint hij niet eens."
 
 **Slide 15, 2 minuten.** Eerst op het wisbordje: "Hoeveel regels komen er op het scherm?" (2). Dit is moment 5. Klik dan door en leg uit dat alles na `#` commentaar is. Sluit af met een nieuw voorbeeld op het wisbordje: "Wat komt er op het scherm bij `print("A") # print("B")`?" (alleen `A`).
 
@@ -131,7 +133,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 10 minuten.** Begin pas als moment 4 en 6 goed gingen. Eerst voorspellen op papier, dan typen.
 
-De slide geeft de route: havo maakt 3a, 3b, 4 en 5a tot en met 5c, vwo 3c, 3d, 4, 5 en begint aan 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 6 is huiswerk (havo ongeveer 15 minuten, vwo 10 minuten afmaken), samen met wat niet af is. Wie thuis geen computer heeft, schrijft het programma op papier.
+De slide geeft de route: havo maakt 3a, 3b, 4 en 5a tot en met 5c, vwo 3c, 3d, 4, 5 en begint aan 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 6 is huiswerk (havo ongeveer 15 minuten, vwo 10 minuten afmaken), samen met wat niet af is. Wie thuis geen Python heeft, schrijft het programma op papier, met eronder precies wat er op het scherm komt.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -183,7 +185,7 @@ Na de les: vraag 1 goed … %, `Doei` erbij … %, `Totmorgen` … %, anders …
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Per leerling een wisbordje, stift en exit-briefje.
+- Per leerling een wisbordje, stift en exit-briefje. Naamstokjes.
 - Een computer met Python 3 per leerling of tweetal vanaf slide 16. Controleer vooraf of de editor start en of leerlingen een bestand kunnen bewaren.
 - Slide 5 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wie echte stroken wil: knip opdracht 1 in vijf stroken per tweetal.
