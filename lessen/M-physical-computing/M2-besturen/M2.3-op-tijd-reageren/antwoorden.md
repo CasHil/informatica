@@ -76,7 +76,7 @@ Veelgemaakte fouten: de motortijd als sleep nemen (150 of 100), de motortijd ver
 
 1. (T1) Doel 1. 800 + 1200 = **2000 ms**. Dat is minder dan 2500, dus de deadline wordt gehaald. Fout 1200: de sleep vergeten. Fout 800: de klep vergeten.
 2. (T1) Doel 2. 2500 − 1000 = **1500 ms**. Veelgemaakte fouten: 3500 ms (opgeteld) of 1000 ms (de klep als sleep).
-3. (T1) Doel 3. `if running_time() - laatste >= 2000:`, met daarna `laatste = running_time()`. Wie `sleep(2000)` schrijft, maakt de lus 2 s blind. Wie `==` schrijft: een ronde kan net over 2000 heen springen.
+3. (T1) Doel 3. `if running_time() - laatste >= 1500:`, met daarna `laatste = running_time()`. Wie `sleep(1500)` schrijft, maakt de lus 1,5 s blind. Wie `==` schrijft: een ronde kan net over 1500 heen springen.
 4. Eigen antwoord. Sorteer de briefjes op vraag 1 en 3.
 
 ## Controlemomenten in de les

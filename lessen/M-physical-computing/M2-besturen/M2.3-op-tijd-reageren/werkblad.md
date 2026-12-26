@@ -106,7 +106,7 @@ while True:
 
 ......................................................
 
-**d.** Doe dit op de computer. Haal in `slagboom_les.py` alles vanaf de regel met `RONDE` weg. Zet daar dit programma neer en start het. Tel hoe vaak `tik` in de uitvoer staat. Geen computer? Schrijf op hoe vaak je het verwacht.
+**d.** Doe dit op de computer. Laat in `slagboom_les.py` alles boven `RONDE = 3000` staan. Vervang die regel en alles eronder door dit programma en start het. Tel hoe vaak `tik` in de uitvoer staat. Geen computer? Schrijf op hoe vaak je het verwacht.
 
 ........
 

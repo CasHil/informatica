@@ -149,7 +149,7 @@ Huiswerk: havo ongeveer 15 minuten (2e, 3b, 3c, 4c en 4d; 4d op de computer). Vw
 
 1. Een lus met `sleep(800)` bestuurt een klep die 1200 ms nodig heeft. Wat is de slechtste reactietijd? Haalt dat een deadline van 2500 ms? (doel 1; 2000 ms, ja)
 2. De deadline is 2500 ms, de klep heeft 1000 ms nodig. Wat is de grootste sleep? (doel 2; 1500 ms)
-3. Schrijf de regel die iets elke 2000 ms laat gebeuren zonder `sleep(2000)`. (doel 3; `if running_time() - laatste >= 2000:`)
+3. Schrijf de regel die iets elke 1500 ms laat gebeuren zonder `sleep(1500)`. (doel 3; `if running_time() - laatste >= 1500:`)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 1 of 2 onder de 80%, loop dan in M2.4 bij het uitrekenen van de ronde eerst langs de tweetallen met die fout. Is vraag 3 onder de 80%, laat dan aan het begin van M2.4 de regel van slide 11 nog eens zien en laat een leerling hem opschrijven voor elke 3000 ms.
@@ -160,7 +160,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 - **Havo:** rekenen met het slechtste geval en de sleep kiezen (opdracht 2 en 3), `running_time()` invullen in een voorbeeld (opdracht 4a en 4b). Rekentijd per ronde (opdracht 2d) is de enige uitbreiding.
 - **Vwo:** de formule met rekentijd (opdracht 5a), twee manieren om de tijd bij te houden (5b en 5c), en het verschil tussen iets wat lang duurt en een korte gebeurtenis (opdracht 6).
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** havo opdracht 4c, vwo opdracht 6.
 - **Meer steun nodig:** opdracht 1c en 2a tot en met 2c: telkens één aftrekking.
 
 ## Misconcepties

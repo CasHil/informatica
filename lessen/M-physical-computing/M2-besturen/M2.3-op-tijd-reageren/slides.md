@@ -254,7 +254,7 @@ ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 en 5 goed gingen. G
 Ik zeg de route: havo 2a tot en met 2d, 3a, 4a en 4b; vwo 2a tot en met 2d, 3a en 5a. Vond je opdracht 1 lastig, dan begin je bij mij. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst je buur, dan ik. Wie vastloopt, kan ook een hint lezen achteraan het werkblad.
 Opdracht 3 heeft een computer nodig met sim_microbit.py, scenarios.py en slagboom_les.py in één map. De klas begint op papier met opdracht 2 en start de computer daarna. Zonder computer start ik het programma op het scherm.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" en "Wat is je volgende stap?".
-Wie klaar is, maakt opdracht 6. De rest is huiswerk (havo ongeveer 15 minuten, vwo ongeveer 30).
+Wie klaar is: havo opdracht 4c, vwo opdracht 6. De rest is huiswerk (havo ongeveer 15 minuten, vwo ongeveer 30).
 -->
 
 ---
@@ -263,12 +263,12 @@ Wie klaar is, maakt opdracht 6. De rest is huiswerk (havo ongeveer 15 minuten, v
 
 1. Lus met sleep(800), klep 1200 ms. Slechtste reactietijd? Haalt dat 2500 ms?
 2. De deadline is 2500 ms, de klep 1000 ms. Grootste sleep?
-3. Welke if-regel doet iets elke 2000 ms, zonder sleep?
+3. Welke if-regel doet iets elke 1500 ms, zonder sleep?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Volledige vragen: 1. Een lus met sleep(800) bestuurt een klep die 1200 ms nodig heeft. Wat is de slechtste reactietijd, en haalt dat een deadline van 2500 ms? (doel 1: 2000 ms, ja) 2. De deadline is 2500 ms en de klep heeft 1000 ms nodig. Grootste sleep? (doel 2: 1500 ms) 3. Schrijf de regel die iets elke 2000 ms laat gebeuren zonder sleep(2000). (doel 3: if running_time() - laatste >= 2000:)
+Volledige vragen: 1. Een lus met sleep(800) bestuurt een klep die 1200 ms nodig heeft. Wat is de slechtste reactietijd, en haalt dat een deadline van 2500 ms? (doel 1: 2000 ms, ja) 2. De deadline is 2500 ms en de klep heeft 1000 ms nodig. Grootste sleep? (doel 2: 1500 ms) 3. Schrijf de regel die iets elke 1500 ms laat gebeuren zonder sleep(1500). (doel 3: if running_time() - laatste >= 1500:)
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1 of 2, dan loop ik in M2.4 bij stap 2c eerst langs de tweetallen met die fout. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van de volgende les de regel van slide 11 nog eens zien.
 -->
 
