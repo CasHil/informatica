@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "F3.1 Wat weten ze van jou?"
+title: "F3.1 Wat apps en websites over jou weten"
 info: Informatica havo/vwo, domein F Interactie, subdomein F3 Privacy.
 layout: cover
 ---
 
-# Wat weten ze van jou?
+# Wat apps en websites over jou weten
 
-Losse gegevens, één profiel
+Wat weten ze van jou dat je nooit hebt verteld?
 
 <!--
-Les F3.1. Vorige les: F2.2 (aandacht, algoritmen en sociale media). Volgende les: F3.2 (de AVG).
+Les F3.1. Vorige les: F2.2 (hoe sociale media je aandacht vasthouden). Volgende les: F3.2 (de AVG).
 Klaarleggen: wisbordjes en stiften, werkblad F3.1 (één per leerling), exit-tickets.
 Geen computer nodig. Er komen geen echte personen in deze les.
 -->
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Daan logt in om 7:52. Wat is het inloggen?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een persoon', 'Een voorwerp', 'Een gebeurtenis', 'Een gegeven']" :goed="2" />
 
@@ -37,11 +35,11 @@ Tweede vraag mondeling, uit F2.2 (een eerdere unit): "Een app is gratis. Waar ve
 
 ---
 
-# Na deze unit weeg je je gegevens af
+# Drie lessen over jouw gegevens
 
-- F3.1: wat losse gegevens samen verraden
-- F3.2: jouw rechten onder de AVG
-- F3.3: gemak tegen vrijheid afwegen
+- Vandaag: wat losse gegevens samen verraden
+- Daarna: je rechten in de wet
+- Tot slot: kiezen tussen gemak en vrijheid
 
 <!--
 OVERZICHT (binnen de eerste drie minuten, een halve minuut). Ik klik niet. De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen.
@@ -54,7 +52,7 @@ layout: statement
 
 # Een rooster is geen geheim
 
-Dit is Daan, 16. Hij bestaat niet. Zijn gegevens ook niet.
+Dit is Daan, 16. Schrijf na elke soort gegevens één zin en een cijfer.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Ik zet de toon: niets hiervan is erg op zichzelf. Daans rooster staat gewoon in de schoolapp.
@@ -98,10 +96,10 @@ clicks: 4
 
 <Stagger :at="1">
 
-- Afleiden en zeggen hoe zeker je bent
-- Benoemen: wie het ziet en welk gevolg
-- Uitleggen: waarom een nummer herleidbaar is
-- Onderscheiden: tabel of tekst, en big data
+- Iets afleiden en zeggen hoe zeker
+- Benoemen wat een ander ermee kan
+- Uitleggen hoe een nummer jou verraadt
+- Tabel, tekst en big data onderscheiden
 
 </Stagger>
 
@@ -115,7 +113,7 @@ Waarom dit ertoe doet: veel bedrijven en apps verzamelen losse gegevens van jou.
 layout: statement
 ---
 
-# Een profiel: wat je afleidt uit gegevens samen
+# Een profiel is wat je uit gegevens samen afleidt
 
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw woord: profiel. "Koppelen" gebruik ik als gewoon werkwoord: gegevens van dezelfde persoon bij elkaar zetten.
@@ -129,15 +127,12 @@ clicks: 1
 
 # Welke uitspraak over Daan is een profiel?
 
-Geen los gegeven, maar iets afgeleids. Schrijf de letter op.
-
 <Keuze :opties="['Daan zit in 4 havo', 'Daan is vrijdagavond waarschijnlijk niet thuis', 'Daan koopt zalf', 'Daan heeft woensdag om 12:30 uit']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:15 tot 0:17), doel 1. De klas houdt de wisbordjes tegelijk omhoog.
-Goed: B. Het staat in geen enkel gegeven, het volgt uit "vrijdagavond ver weg" bij elkaar met de vorige weken.
+Goed: B. Het staat in geen enkel gegeven. Het volgt uit "vrijdagavond ver weg" en het concertkaartje samen.
 Wie A, C of D kiest, wijst een los gegeven aan: het staat letterlijk in een laag. Ik vraag: "Staat dit ergens letterlijk?"
-Wie D kiest, wijst een los gegeven aan: het staat letterlijk in het rooster.
 Woont-in-Oostwijk is wel afgeleid (uit de nachtkolom), maar dat staat hier niet bij de keuzes. Het verschil tussen zeker afleiden en gokken komt bij het voordoen.
 Heeft minder dan 80% het goed, dan ga ik terug naar de gele regels op slide 5 (klik 3).
 -->
@@ -146,7 +141,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de gele regels op slide 5 (k
 clicks: 4
 ---
 
-# Ik zie iets, ik leid af, ik twijfel
+# Zo leid je iets af over Daan
 
 <div class="vd">
 
@@ -200,8 +195,6 @@ clicks: 1
 
 # Wat kan een onbekende met "vrijdagavond ver weg"?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Daan een concertkaartje sturen', 'Daans cijfers inzien', 'Daans wachtwoord raden', 'Zien wanneer het huis mogelijk leeg is']" :goed="3" />
 
 <!--
@@ -221,7 +214,8 @@ layout: statement
 Herleidbaar: je kunt uitzoeken bij wie het hoort. Anoniem: niemand kan dat.
 
 <!--
-UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: herleidbaar. Een profiel zonder naam, met alleen een nummer, kan toch bij één persoon horen.
+UITLEG stap 3 (0:26 tot 0:28). Voor de uitleg, voor wie snel is: "Een lijst met anderhalf miljoen telefoons, zonder namen. Hoeveel plekken met een tijd heb je nodig om één persoon te vinden: 4, 40 of 400?" Goed: 4 (bron hieronder).
+Eén nieuw idee: herleidbaar. Een profiel zonder naam, met alleen een nummer, kan toch bij één persoon horen.
 Ik vraag: "Waar is Daan elke nacht? Hoeveel mensen wonen daar in dat huis?" Het nachtadres wijst meestal één huishouden aan.
 Achtergrond voor mijzelf, niet op de slide: een bekend onderzoek (De Montjoye e.a., 2013, Scientific Reports) vond dat vier plaatsen met tijdstip in een dataset van 1,5 miljoen telefoongebruikers bij ongeveer 95% één persoon aanwijzen. Bron: De Montjoye, Hidalgo, Verleysen & Blondel (2013), Unique in the Crowd: The privacy bounds of human mobility, Scientific Reports 3, 1376.
 Wat er nog niet bij komt: het woord "persoonsgegeven" en de wet (F3.2).
@@ -233,7 +227,7 @@ clicks: 1
 
 # Alleen nummer 4827 met plekken en tijden. Wie is het?
 
-Het bedrijf heeft geen naam opgeslagen. Schrijf de letter op.
+Het bedrijf heeft geen naam opgeslagen.
 
 <Keuze :opties="['Te vinden: de nachtplek is meestal het huisadres', 'Niet te vinden zonder naam', 'Alleen te vinden met een wachtwoord', 'Alleen de politie kan het weten']" :goed="0" />
 
@@ -266,7 +260,7 @@ Begrippen: gestructureerd (vaste kolommen), ongestructureerd (vrije tekst, beeld
 clicks: 4
 ---
 
-# Samen voorspellen ze meer dan apart
+# Gaat Mila binnenkort kamperen?
 
 <Voorspeller />
 
@@ -281,8 +275,6 @@ clicks: 1
 ---
 
 # Welk gegeven is ongestructureerd?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een kolom leeftijd in een tabel', 'Een foto die je deelt', 'Het aantal bezoekers per dag', 'Een postcode in een formulier']" :goed="1" />
 
@@ -299,11 +291,11 @@ clicks: 1
 
 Werkblad opdracht 2. Drie gegevens, drie conclusies.
 
-- Station Noord, elke werkdag 7:41
-- Bibliotheek, elke dinsdag 16:00
-- Supermarkt, zondag: glutenvrij brood
+1. Station Noord, elke werkdag 7:41
+2. Bibliotheek, elke dinsdag 16:00
+3. Supermarkt, zondag: glutenvrij brood
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Welke conclusie is het minst zeker? Schrijf op: 1, 2 of 3.
 
@@ -321,10 +313,12 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2 nog een keer klassikaal, me
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2 afmaken, dan 3a
-- Vwo: opdracht 2 afmaken, dan 4a tot en met 4c
-- Vast? Eerst je buur, dan ik
-- Klaar? Havo opdracht 4, vwo opdracht 6
+- Havo: 2 afmaken, dan 3a
+- Vwo: 2 afmaken, dan 4a-4c
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Lees een hint, dan je buur
+
+Klaar? Havo 4, vwo 6. Thuis havo: 3b, 3c, 5 en 6. Thuis vwo: 4d, 4e, 5 en 6.
 
 <Timer :minuten="6" />
 
@@ -332,7 +326,7 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2 nog een keer klassikaal, me
 ZELFSTANDIG WERKEN (0:39 tot 0:45). Begin pas als controle 6 goed ging. Anders eerst opdracht 2 klassikaal en korter zelfstandig werken.
 Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Niemand levert iets in.
 Wie bij controle 3 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Huiswerk: opdracht 5 en 6 voor iedereen; havo ook 3b en 3c, vwo ook 4d en 4e.
+Huiswerk: opdracht 5 en 6 voor iedereen (vwo ook 5c); havo ook 3b en 3c, vwo ook 4d en 4e.
 -->
 
 ---
@@ -356,7 +350,7 @@ layout: end
 
 # Mag dit allemaal zomaar?
 
-Volgende les: jouw rechten, de AVG
+Volgende les: jouw privacyrechten, de AVG
 
 <!--
 AFSLUITING (0:49). Vooruitblik op F3.2: voor een bedrijf al deze gegevens mag bewaren en koppelen, staan er regels in de wet. Jullie leren ze kennen en schrijven zelf een brief aan een bedrijf.

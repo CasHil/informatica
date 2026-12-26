@@ -3,7 +3,7 @@
     "component": "DataLagen",
     "slug": "profielen-uit-losse-gegevens",
     "titel": "Profielen uit losse gegevens",
-    "intro": "Links zie je de week van Daan en rechts wat je over hem weet, eerst alleen zijn rooster. Klik op **Volgende**: bij elke klik komt er een soort gegevens bij. Wat kun je nu over Daan zeggen?",
+    "intro": "Wat weet je over Daan als je meer gegevens ziet? Links staat zijn week, rechts wat je weet. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Kijk eerst alleen naar het rooster. Wat weet je over Daan, en wat niet?",
@@ -48,7 +48,7 @@
     "component": "DataSoorten",
     "slug": "tabel-of-tekst",
     "titel": "Gestructureerde data en tekst",
-    "intro": "Gegevens in een vaste vorm, zoals een tabel met kolommen, heten **gestructureerd**. Gewone tekst, foto's en spraak heten **ongestructureerd**. Je ziet dezelfde feiten over vier klanten, eerst als tabel en dan als berichten; klik op **Volgende** om te wisselen.",
+    "intro": "Vindt de computer alle kopers van een tent? Je ziet eerst een tabel over vier klanten. Klik op **Start** om dezelfde feiten als berichten te zien.",
     "stappen": 2,
     "opdrachten": [
       {
@@ -76,7 +76,7 @@
     "component": "Voorspeller",
     "slug": "gedrag-voorspellen",
     "titel": "Gedrag voorspellen met big data",
-    "intro": "Een webwinkel wil weten of Mila gaat kamperen. Klik op **Volgende**: er komt steeds een gegeven over Mila bij, en je ziet hoe de kans verandert. De getallen zijn een rekenvoorbeeld, de manier van rekenen is echt.",
+    "intro": "Wanneer denkt een webwinkel dat Mila gaat kamperen? Klik op **Start** en daarna op **Volgende**: elke keer komt er een gegeven bij. De getallen zijn een rekenvoorbeeld.",
     "stappen": 4,
     "opdrachten": [
       {

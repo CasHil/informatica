@@ -1,4 +1,4 @@
-# Lesplan F3.1: Wat weten ze van jou?
+# Lesplan F3.1: Wat apps en websites over jou weten
 
 Daans rooster is geen geheim. Zijn plekken, zijn aankopen en wat andere gegevens komen er één voor één bij, en elke keer geeft de klas een cijfer: hoe privé is dit? Dat cijfer stijgt, terwijl er nooit iets echt gevoeligs bij kwam. De leerlingen trekken zelf conclusies over iemand, zeggen hoe zeker die zijn en zien waarom een bestand zonder namen toch over een persoon kan gaan.
 
@@ -10,9 +10,9 @@ Daans rooster is geen geheim. Zijn plekken, zijn aankopen en wat andere gegevens
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | F2.2 Aandacht, algoritmen en sociale media |
-| **Volgende les** | F3.2 Jouw rechten: de AVG |
-| **Voorkennis** | ding, gebeurtenis, gegeven en "een kaart per ding" ([C2.1](../../../C-informatie/C2-identificeren/C2.1-welke-gegevens-zitten-erin/lesplan.md)) |
+| **Vorige les** | F2.2 Hoe sociale media je aandacht vasthouden |
+| **Volgende les** | F3.2 Jouw privacyrechten: de AVG |
+| **Voorkennis** | ding, gebeurtenis, gegeven en "een kaart per ding" uit de les over welke gegevens erin zitten ([C2.1](../../../C-informatie/C2-identificeren/C2.1-welke-gegevens-zitten-erin/lesplan.md)) |
 
 De enige echte voorkennis is C2.1: ding, gebeurtenis en gegeven. Wie C2.1 niet had, krijgt de woorden bij de ophaalvraag. De les is op papier, zonder computer.
 
@@ -45,7 +45,7 @@ De doelen komen pas op slide 7: de klas merkt eerst zelf dat de cijfers stijgen 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 5 minuten, waarin de klas vanaf klik 3 meezegt.
 
-> **Loopt de les uit?** Sla slide 15 tot 17 over en doe die in F3.2. Of sla slide 13 en 14 over en doe die in F3.2 bij het begrip persoonsgegeven; opdracht 4 wordt dan huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 15 en 16 over en zeg bij slide 17: "Een tabel met vaste kolommen heet gestructureerd. Tekst, foto en geluid heten ongestructureerd." Van opdracht 6 maken ze dan alleen a. Sla slide 13 en 14 niet over: vraag 3 van het exit-ticket gaat erover. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -87,12 +87,7 @@ Zeg tot slide 6 niets over profielen. Helpende vragen: "Welke gegevens samen ver
 
 **Slide 10, 5 minuten.** Eén klik per denkstap, steeds met dezelfde drie zinnen. Vanaf klik 3 zegt de klas "Dus …" en "Hoe zeker?" zelf.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik zie dat Daan elke nacht op dezelfde plek is, in Oostwijk. Dus hij woont daar." |
-| 2 | "Hoe zeker? Vrij zeker: zeven nachten dezelfde plek is geen toeval." |
-| 3 | "Donderdag zie ik een praktijk, en zalf bij de aankopen. Dus misschien een blessure." |
-| 4 | "Hoe zeker? Een gok: de zalf kan voor zijn moeder zijn. Een profiel kan fout zijn, en toch wordt Daan ernaar behandeld." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -126,7 +121,7 @@ Wat een fout antwoord betekent:
 
 **Slide 19, 6 minuten.** Begin pas als moment 3 en 6 goed gingen. Zo niet, doe dan eerst opdracht 2 klassikaal en kort de tijd in.
 
-De slide zegt het al: havo maakt opdracht 2 af en doet 3a, vwo maakt opdracht 2 af en doet 4a tot en met 4c. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
+Havo maakt opdracht 2 af en doet 3a, vwo maakt 2 af en doet 4a tot en met 4c. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -156,7 +151,7 @@ Doel 4 toets je bij moment 5 en in opdracht 6. Na de les: per vraag goed … %. 
 
 - **Havo:** profielen afleiden en per ontvanger het gevolg noemen (opdracht 3), met de nadruk op "hoe zeker?" en "wat gaat er mis bij een gok?".
 - **Vwo:** opdracht 4 laat zien dat een nummer zonder naam toch te herleiden is, en vraagt een afweging tussen herkenbaarheid en bruikbaarheid. Dat komt terug in F3.3.
-- **Sneller klaar:** havo opdracht 4, vwo opdracht 6.
+- **Sneller klaar:** havo opdracht 4, vwo opdracht 6. Echt snel: 6e (extra).
 - **Meer steun nodig:** gebruik de drie zinnen uit het kader boven opdracht 2, en doe eerst nog een regel samen.
 
 ## Misconcepties
@@ -177,7 +172,7 @@ Doel 4 toets je bij moment 5 en in opdracht 6. Na de les: per vraag goed … %. 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Er is geen computer nodig.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Er is geen computer nodig, ook niet thuis.
 - Slide 5, 15 en 16 tonen een stap-voor-stap-animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - De kansen op slide 16 zijn een rekenvoorbeeld: begin bij 5% (odds 0,05/0,95) en vermenigvuldig de odds per gegeven met 4, 6, 2 en 3. Dat geeft 17, 56, 72 en 88%.
 - De personen (Daan, Yara, Noor, Mila) en plaatsen (Oostwijk, het Lindehof) bestaan niet echt.

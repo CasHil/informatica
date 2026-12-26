@@ -1,6 +1,8 @@
-# Werkblad F2.2: Aandacht, algoritmen en sociale media
+# Werkblad F2.2: Hoe sociale media je aandacht vasthouden
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je ziet hoe een app kiest wat jij te zien krijgt, en zegt wat je daarvan vindt.
 
 De vraag van vandaag: **Mag een app standaard je kijktijd optimaliseren?** Optimaliseren is alles sturen op één doel, hier zo lang mogelijk kijken. Er is geen goed antwoord. Je standpunt is **J** (ja), **V** (ja, onder voorwaarden) of **N** (nee).
 
@@ -44,13 +46,15 @@ Elke kaart is een argument dat iemand zou kunnen geven. Geen kaart is het laatst
 
 ## Opdracht 3: hoe zou je dit onderzoeken?
 
-Neem de uitspraken op kaart **V3** en kaart **T2**.
+Neem de uitspraken op kaart **V3** en kaart **T2**. Vul per kaart de tabel in.
 
 **a.** Wat zou je moeten meten? Bij wie, hoe lang, en wat telt als uitkomst?
 
 **b.** Noem een andere verklaring voor wat je meet.
 
 **c.** Kan de techniek dit meten, of moet je het bij mensen onderzoeken?
+
+> Een andere verklaring is iets anders waardoor je hetzelfde zou meten. Voorbeeld: een winkel legt snoep bij de kassa en verkoopt meer snoep. Komt dat door de plek? Misschien was het snoep die week in de aanbieding.
 
 | | V3 | T2 |
 | --- | --- | --- |
@@ -66,7 +70,7 @@ Je werkt bij een app. Je baas wil dat de kijktijd 10% omhoog gaat. Jij mag kieze
 - De app start automatisch het volgende bericht.
 - Je zet een limiet aan die de gebruiker zelf kiest; de kijktijd zakt daardoor.
 
-**a.** Welke manier kies je?
+**a.** Omcirkel hierboven de manier die je kiest.
 
 **b.** Wie wint en wie verliest bij jouw keuze?
 
@@ -99,3 +103,15 @@ Bedenk een derde doel voor de feed, naast "zo lang mogelijk kijken" en "wat jij 
 **c.** Verdient de app hieraan? Waarom wel of niet?
 
 .......................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Lees eerst de vier kaarten voor en de vier kaarten tegen. Bij welke knik je?
+- **Opdracht 1, hint 2.** Bij c: maak de zin af: "Dit weegt voor mij het zwaarst, omdat ..."
+- **Opdracht 2, hint 1.** Staat jouw kaart bij V? Kijk dan bij T, en andersom.
+- **Opdracht 3, hint 1.** Wat zegt de kaart precies? Zoek iets wat je kunt tellen of vragen.
+- **Opdracht 3, hint 2.** Bij V3: welke twee dingen noemt de kaart? Meet je die op dezelfde manier?
+- **Opdracht 4, hint 1.** Schrijf achter elke manier wie er blij mee is en wie niet.
+- **Opdracht 5, hint 1.** Denk terug aan de balken in de les. Welke zouden groeien bij jouw doel?
