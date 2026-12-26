@@ -6,10 +6,10 @@
  *   <Verloop />
  */
 const fasen = [
-  { tijd: '0:18', naam: 'Deel 1', wat: 'Ontwerp en dreigingen', mijl: 'M1 afgetekend om 0:28' },
-  { tijd: '0:28', naam: 'Deel 2', wat: 'Maatregelen en restrisico', mijl: 'M2 afgetekend om 0:40' },
+  { tijd: '0:18', naam: 'Deel 1', wat: 'Ontwerp en dreigingen', mijl: 'M1: laat zien om 0:28' },
+  { tijd: '0:28', naam: 'Deel 2', wat: 'Maatregelen en restrisico', mijl: 'M2: laat zien om 0:40' },
   { tijd: '0:40', naam: 'Afronden', wat: 'Controle en uitleg voorbereiden', mijl: 'M3: thuis afmaken en inleveren' },
-  { tijd: 'volgende les of later', naam: 'Gesprek', wat: 'Twee minuten per leerling', mijl: 'M4: uitleg' },
+  { tijd: 'later', naam: 'Gesprek', wat: 'Twee minuten per leerling', mijl: 'M4: uitleg' },
 ]
 </script>
 

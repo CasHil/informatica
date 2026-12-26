@@ -108,6 +108,8 @@ Een goed gesprek: de leerling noemt de vier vragen uit de les, legt de grens uit
 
 ## Het exit-ticket en de controlemomenten
 
+**Verder denken (extra, na stap 7).** (I) Ja, die bestaat altijd. Een goed antwoord noemt een aanval die de maatregelen niet raken, bijvoorbeeld iemand die een medewerker overhaalt zijn wachtwoord en code te geven, en zegt wat de organisatie dan doet: afspraken, meldplicht, back-up terugzetten.
+
 **Controle 1 (slide 2).** A: de firewall dekt niet wat onderweg gebeurt. **Controle 2 (slide 10).** B: wie de laptop van de beheerder overneemt, komt er nog in. **Controle 3 (slide 11).** C: firewall op poort 22 voor vreemden, grens de overgenomen laptop van de beheerder. **Controle 4 (slide 12).** Schrijf-en-toon: plek, wat de aanvaller doet, eigenschap die bij de handeling past.
 
 **Het exit-ticket (slide 15).** Goede antwoorden:

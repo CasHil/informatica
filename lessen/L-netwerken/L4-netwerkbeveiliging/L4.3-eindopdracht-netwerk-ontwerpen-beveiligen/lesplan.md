@@ -75,13 +75,7 @@ Minder dan 80% goed? Herhaal in één minuut de keten met de café-wifi uit L4.2
 
 **Slide 9, 3 minuten.** Eén rij uit het advies voor Beweegwijs, plek 3. Schrijf bij elke klik de rij in de tabel van het werkblad, en noem uit welke les elk onderdeel komt.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de plek. De beheerpoort van de server is open voor elk adres, dus iemand van buiten kan het proberen." |
-| 2 | "Welke eigenschap? Komt hij erin, dan ziet hij de dossiers en kan hij ze veranderen: vertrouwelijkheid en integriteit. Hij moet iets doen, dus actief." |
-| 3 | "Maatregel: de firewall uit L4.2. Poort 22 alleen toelaten voor het adres van de beheerder, de rest blokkeren." |
-| 4 | "Wat dekt het, wat niet? Vreemde adressen blijven buiten. Ook met een gelekt wachtwoord komen ze er niet in. Maar wie de laptop van de beheerder overneemt, komt er wel door: de firewall ziet dan het goede adres." |
-| 5 | "Wat kan er dan nog misgaan voor de praktijk? Wie via die laptop binnenkomt, kan dossiers lezen of veranderen. Een tweede stap (E2.3) en updates maken die kans kleiner. Dat kost een extra handeling per keer: dat is de afweging." |
+De zinnen per klik staan in de notities.
 
 **Slide 10 en 11, 2 minuten.** Controle 2 (restrisico) en controle 3 (wat scoort het hoogst) volgen direct.
 
@@ -124,7 +118,7 @@ Loopt een tweetal achter bij M1, zeg dan: "Eerst een schema en twee dreigingen; 
 - Wat: scenario, schema, keuze en minstens vier dreigingen; daarna maatregelen en restrisico.
 - Hoe: in het tweetal. De eerste twee minuten werkt het tweetal zonder hulp.
 - Hoe lang: deel 1 tien minuten, deel 2 twaalf, afronden vijf.
-- Hulp: eerst een ander tweetal, dan de docent.
+- Hulp: eerst een hint achteraan op het werkblad, dan een ander tweetal, dan de docent.
 - Klaar: begin aan stap 4 (maatregelen) of stap 6 (de route).
 
 | Werkblad | Inhoud | Tijd in de les |
@@ -144,7 +138,7 @@ Vraag bij stap 3 "Wat is je volgende stap?" en bij stap 4 "Hoe controleer je dat
 
 ### Beoordeling
 
-Punten per onderdeel = weging × niveau : 3. Cijfer = 1 + 9 × (totaal : 100), afgerond op één decimaal (de formule van het practicum D1.25). Alle onderdelen op niveau 2 geeft 66,7 punten (7,0), alle niveau 1 geeft 4,0, alle niveau 3 geeft 10,0. Onderdeel 1 tot en met 6 krijgt het tweetal samen, onderdeel 7 elke leerling apart.
+Punten per onderdeel = weging × niveau : 3. Cijfer = 1 + 9 × (totaal : 100), afgerond op één decimaal (de formule van D1.25, de afsluiting van het programmeerpracticum). Alle onderdelen op niveau 2 geeft 66,7 punten (7,0), alle niveau 1 geeft 4,0, alle niveau 3 geeft 10,0. Onderdeel 1 tot en met 6 krijgt het tweetal samen, onderdeel 7 elke leerling apart.
 
 | Onderdeel | Weging | Niveau 1 | Niveau 2 | Niveau 3 |
 | --- | --- | --- | --- | --- |
@@ -175,9 +169,9 @@ Een goed gesprek: de leerling noemt de vier vragen uit de les, legt de grens uit
 **Slide 15, 4 minuten.** Vier vragen op een briefje met naam:
 
 1. Welke indeling koos je (client-server, peer-to-peer of cloud), en waarom? (doel 1)
-2. Noem je zwaarste dreiging, met maatregel en grens, in één zin. (doel 2)
+2. Noem je zwaarste dreiging, met maatregel en grens. (doel 2)
 3. Wat blijft er over na die maatregel? (doel 3)
-4. Hoeveel minuten heb je thuis nog nodig, en wat moet je nog doen?
+4. Hoeveel minuten werk heb je thuis nog, en wat?
 
 Noteer na de les per vraag het percentage goed, en bij vraag 4 welke tweetallen achterlopen. Er is geen volgende les in dit thema: is bij een vraag minder dan 80% goed, stel dan juist die regelvraag bij M3 en M4.
 
@@ -187,7 +181,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 4 welke tweetallen 
 
 - **Havo:** minstens vier dreigingen, vier maatregelen met een grens, één restrisico en een korte route van een bezoeker.
 - **Vwo:** minstens vijf dreigingen, waarvan één die bij de gekozen indeling hoort (bijvoorbeeld de zwakke schakel van client-server, of een kopie die niet klopt bij peer-to-peer, met de meerderheid uit L3.2 als mogelijke maatregel). Bij het restrisico weegt vwo per maatregel veiligheid af tegen gemak of kosten.
-- **Sneller klaar:** lees het advies voor aan een ander tweetal en vraag: "Welke aanval komt er nog doorheen?"
+- **Sneller klaar:** de extra vraag onderaan stap 7 (een aanval langs alle maatregelen).
 - **Meer steun nodig:** gebruik de voorbeeldrij in de tabellen, de vier vragen op een kaartje, of doe een rij samen met de docent.
 
 ## Misconcepties
@@ -205,7 +199,8 @@ Noteer na de les per vraag het percentage goed, en bij vraag 4 welke tweetallen 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per tweetal. Slide 4 en 7 zijn animaties; terugklikken werkt.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per tweetal. Slide 4 is een animatie; terugklikken werkt. Deel het werkblad pas uit op slide 7: de voorbeeldrij verklapt anders plek 3.
+- Onderaan het werkblad staan hints.
 - Wisbordjes en stiften, je lijst voor aftekenen en regelvragen, briefjes voor het exit-ticket, en papier voor het schema.
 - Een plek om in te leveren (de elektronische leeromgeving of een gedeelde map), met de datum voor M3.
 - De organisaties in de scenario's zijn voorbeelden en lijken niet op een echte organisatie. Er wordt geen echt netwerk gebruikt of getest.

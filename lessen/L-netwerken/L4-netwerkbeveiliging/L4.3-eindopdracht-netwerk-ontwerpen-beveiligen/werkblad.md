@@ -2,6 +2,8 @@
 
 Namen: ............................................  Klas: ..............
 
+**Dit leer je.** Je adviseert hoe een kleine organisatie haar netwerk beschermt, en wat dan nog misgaat.
+
 Jullie adviseren een kleine organisatie: je tekent het netwerk, zoekt de dreigingen, kiest maatregelen met hun grens en zegt wat er overblijft. Je probeert niets uit op een echt systeem: dat is strafbaar. De organisaties zijn voorbeelden, geen echte bedrijven.
 
 ## Planningsblad
@@ -41,14 +43,33 @@ Kies één scenario, of bedenk er een met toestemming van je docent. Teken het n
 
 Praktijk Beweegwijs is het voorbeeld uit de les en is geen scenario.
 
+Teken het netwerk hieronder of op een los blad.
+
+
+
+
+
 ## Stap 2: kies een indeling
 
-Kies client-server, peer-to-peer of cloud. Leg je keuze uit met functies en gegevens:
+Kies client-server, peer-to-peer of cloud. Schrijf je keuze op: ....................
+
+Leg je keuze uit. Beantwoord elke vraag.
 
 - Waar staan de gegevens, en wie bewaart wat?
-- Wie doet wat (vraagt, antwoordt)?
+
+  ..............................................................................
+
+- Wie vraagt en wie antwoordt?
+
+  ..............................................................................
+
 - Wat is de zwakke schakel van deze indeling?
+
+  ..............................................................................
+
 - Waarom niet een van de andere twee?
+
+  ..............................................................................
 
 ## Stap 3: zoek de dreigingen
 
@@ -65,7 +86,7 @@ Schrijf minstens vier dreigingen op voor jullie eigen scenario, één per rij. V
 
 ## Stap 4: kies maatregelen en hun grens
 
-Kies bij elke dreiging één maatregel. De kolom Laag gebruikt de lagen van E1: fysiek, logisch of toepassing, niet de vier netwerklagen (verbinding, internet, transport, toepassing). Een firewallregel mag een netwerk noemen, zoals 10.0.0.0/24. Gebruik minstens twee soorten: TLS of VPN, firewall, hash met zout, tweede stap, updates of back-up, versleuteling, of cloud (alleen als de gedachte klopt).
+Kies bij elke dreiging één maatregel. Vul in de kolom Laag in: fysiek (wat je kunt aanraken), logisch (software die apparaten beheert) of toepassing (programma's waar je zelf mee werkt). Dit zijn niet de vier netwerklagen. Een firewallregel mag een netwerk noemen, zoals 10.0.0.0/24. Gebruik minstens twee soorten: TLS of VPN, firewall, hash met zout, tweede stap, updates of back-up, versleuteling, of cloud (alleen als de gedachte klopt).
 
 | # | Maatregel | Laag | Wat dekt het | Wat niet (de grens) |
 | --- | --- | --- | --- | --- |
@@ -78,9 +99,17 @@ Kies bij elke dreiging één maatregel. De kolom Laag gebruikt de lagen van E1: 
 
 ## Stap 5: schrijf het restrisico op
 
-**Havo:** schrijf het belangrijkste **restrisico** op: het risico dat overblijft als alle maatregelen genomen zijn? Schrijf erbij wat de organisatie daarmee kan.
+**Havo:** schrijf het belangrijkste **restrisico** op. Dat is wat nog mis kan gaan nadat alle maatregelen er zijn. Schrijf erbij wat de organisatie daarmee kan.
+
+..............................................................................
+
+..............................................................................
 
 **Vwo:** schrijf bij elke maatregel op wat er overblijft. Weeg daarna één maatregel af tegen een alternatief (veiligheid tegenover gemak of kosten), en kies met een reden.
+
+..............................................................................
+
+..............................................................................
 
 ## Stap 6: beschrijf de route van een bezoeker
 
@@ -91,6 +120,16 @@ Een bezoeker typt de naam van jullie site. Beschrijf in vier of vijf zinnen hoe 
 - Wat leest een router, welke kop vervangt hij, en hoe kiest hij de volgende stap?
 - Welk protocol gebruikt de bezoeker met jullie server?
 - Bij welke netwerklaag grijpt elk van jullie maatregelen aan (verbinding, internet, transport of toepassing)?
+
+..............................................................................
+
+..............................................................................
+
+..............................................................................
+
+..............................................................................
+
+..............................................................................
 
 ## Stap 7: controleer en verklaar jullie werk
 
@@ -109,3 +148,24 @@ Een bezoeker typt de naam van jullie site. Beschrijf in vier of vijf zinnen hoe 
 Verklaring: "Dit advies hebben wij zelf gemaakt. Wat we van anderen of van een AI-hulp hebben gebruikt, staat hierboven. Ik kan elke keuze uitleggen."
 
 Handtekening: ............................................ ............................................
+
+**Verder denken (extra).** Bestaat er een aanval die langs al jullie maatregelen komt? Beschrijf hem in één rij met plek, handeling en eigenschap. Schrijf op wat de organisatie dan nog kan doen.
+
+..............................................................................
+
+..............................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Schrijf eerst op wie er iets opvraagt en wat er bewaard wordt.
+- **Stap 1, hint 2.** Teken voor elk apparaat een blokje. Trek een lijn tussen blokjes die iets naar elkaar sturen.
+- **Stap 2, hint 1.** Wat gebeurt er bij jullie organisatie als één computer uitvalt?
+- **Stap 3, hint 1.** Loop de lijnen in je schema langs. Waar kan iemand onderweg zitten?
+- **Stap 3, hint 2.** Kijk ook naar de server zelf: wie kan er inloggen, en wat als er heel veel bezoekers zijn?
+- **Stap 4, hint 1.** Vraag per dreiging: wie of wat moet je tegenhouden, en waar zit die?
+- **Stap 4, hint 2.** Bij de grens: bedenk iemand die zich aan de maatregel houdt en toch schade doet.
+- **Stap 5, hint 1.** Kijk in de kolom met grenzen. Welke zou voor de organisatie het ergst zijn?
+- **Stap 6, hint 1.** Begin bij de naam die de bezoeker typt. Wat is er nodig voordat er een pakketje weg kan?
+- **Stap 7, hint 1.** Bij de extra vraag: wie mag bij jullie wél naar binnen?
