@@ -72,7 +72,7 @@ Voorspel weer eerst. Vul opdracht 1c in.
 <!--
 ONTDEKKEN (0:07 tot 0:10). Dezelfde werkwijze. De stroom kan nu twee wegen nemen. Voorspellen op papier, dan testen. De klas let op de standen waarbij de lamp brandt; een leerling legt uit waarom het OR is.
 Ik vraag: "Welke operator is dit?" OR. Bij de laatste stand 1 1 brandt de lamp, want één weg is genoeg.
-Ik vraag door: "En NOT? Kun je dat met een gewone schakelaar maken?" Een schakelaar die dicht is als de ingang 0 is: dat is lastig te maken met een gewone schakelaar van metaal. Een transistor kan dat wel (zie volgende slides). Ik laat het daarbij.
+Ik zeg: "Met deze twee schakelaars maak je geen NOT. Op een chip doet een poort dat." Ik laat het daarbij.
 -->
 
 ---
@@ -101,13 +101,13 @@ layout: statement
 build: words
 ---
 
-# Een chip bouwt dit met <Marker>poorten</Marker>
+# Een chip doet dit met <Marker>poorten</Marker>
 
 <!--
 UITLEG stap 1 (0:11 tot 0:12). Eén nieuw idee: de naam poort. Een poort is een klein onderdeel op een chip met één of twee ingangen en één uitgang. Hij doet AND, OR of NOT.
-Kern, in één zin: "In plaats van een schakelaar die je met je hand omzet, wordt de stand bepaald door de stroom uit een andere poort. Een transistor is zo'n schakelaar die door stroom wordt bediend. Een poort is een paar transistoren bij elkaar."
+Kern, in één zin: "Een poort reageert op een elektrisch signaal op zijn ingang, niet op een hand." Een transistor is zo'n schakelaar die op een signaal reageert. Een poort is een paar transistoren bij elkaar.
 Hoe een transistor binnenin werkt, valt buiten deze les.
-CONTROLE 1 (wisbordje): "Is een schakelaar die je met je hand omzet een poort, ja of nee?" (Nee: een poort wordt bediend door stroom uit een andere poort.)
+CONTROLE 1 (wisbordje): "Is een schakelaar die je met je hand omzet een poort, ja of nee?" (Nee: een poort reageert op een elektrisch signaal, niet op een hand.)
 -->
 
 ---
@@ -200,25 +200,25 @@ clicks: 3
 
 # Van formule naar schakeling
 
-`(A AND B) OR NOT C`
+`NOT A OR (B AND C)`
 
 <Schakeling modus="bouw" :invoer="{ A: 0, B: 0, C: 0 }" :poorten="[
-  { id: 'g1', soort: 'AND', in: ['A', 'B'] },
-  { id: 'g2', soort: 'NOT', in: ['C'] },
-  { id: 'g3', soort: 'OR', in: ['g1', 'g2'] },
+  { id: 'g1', soort: 'AND', in: ['B', 'C'] },
+  { id: 'g2', soort: 'NOT', in: ['A'] },
+  { id: 'g3', soort: 'OR', in: ['g2', 'g1'] },
 ]" uit="g3" :stappen="[['A', 'B', 'C'], ['g1'], ['g2'], ['g3']]" :zeg="[
   'Elke letter wordt een schakelaar.',
-  'Eerst het haakje: A AND B wordt een AND-poort.',
-  'NOT C wordt een NOT-poort.',
+  'Eerst het haakje: B AND C wordt een AND-poort.',
+  'NOT A wordt een NOT-poort.',
   'De laatste operator, OR, voegt de twee samen. Daarna komt de lamp.',
 ]" />
 
 <!--
 VOORDOEN (0:21 tot 0:25). Doel 3. Voordat ik klik, voorspelt de klas: "Hoeveel poorten komen er? Hoeveel operatoren staan er?" (drie, drie). Eén operator, één poort.
 Klik 0: "Eerst de letters. Elke letter is een schakelaar: A, B, C."
-Klik 1: "Welk deel moet eerst? Het haakje. A AND B is één AND-poort met de schakelaars A en B als ingang."
-Klik 2: "NOT C: een NOT-poort met C als ingang."
-Klik 3: "Wat blijft over? De OR tussen de haakjes en NOT C. De OR-poort krijgt de uitgangen van de twee andere poorten als ingang. Als laatste komt de lamp."
+Klik 1: "Welk deel moet eerst? Het haakje. B AND C is één AND-poort met de schakelaars B en C als ingang."
+Klik 2: "NOT A: een NOT-poort met A als ingang."
+Klik 3: "Wat blijft over? De OR tussen NOT A en het haakje. De OR-poort krijgt de uitgangen van de twee andere poorten als ingang. Als laatste komt de lamp."
 Regel: je bouwt van binnen naar buiten, zoals je een formule uitrekent. De laatste operator in de formule is de laatste poort voor de lamp. De klas let op het aantal poorten; een leerling legt uit waarom de OR als laatste komt.
 CONTROLE 5 (wisbordje): "Is één losse poort zonder draden of schakelaars een schakeling, ja of nee?" (Nee: een schakeling verbindt schakelaars, poorten en lamp met draden.)
 -->
@@ -291,7 +291,7 @@ Het zelfstandig werken begint pas als ongeveer 80% het goed heeft. Is het minder
 # Werk nu zelf verder op het werkblad
 
 - Havo: 3, 4a, 4b, 4c, 5a, 5b en 5c
-- Vwo: 4, 5, 6a, 6b en 6c
+- Vwo: 4 (zonder b), 5, 6a, 6b en 6c
 - Eerst twee minuten alleen
 - Vast? Eerst je buur, dan ik
 
@@ -303,7 +303,7 @@ Klaar? Opdracht 8. Thuis havo: 4d, 4e, 4f en 7. Thuis vwo: 6d en 7.
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 7 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 8).
 Wie bij controle 7 onder de 80% zat, werkt eerst met mij aan opdracht 3 (havo) of 4a (vwo). Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Havo: opdracht 3 (4 minuten, draden doorrekenen), 4a tot en met 4c (3 minuten), 5a tot en met 5c (4 minuten). Vwo: 4 (5 minuten), 5 (4 minuten), 6a tot en met 6c (3 minuten).
+Havo: opdracht 3 (4 minuten, draden doorrekenen), 4a tot en met 4c (3 minuten), 5a tot en met 5c (4 minuten). Vwo: 4 zonder b (5 minuten; 4b deden ze als K1.2 opdracht 6a), 5 (4 minuten), 6a tot en met 6c (3 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 7 is huiswerk (computer). Zonder computer doe je 7a met de hand.
 Huiswerk: havo ongeveer 20 minuten (4d tot en met 4f en 7), vwo ongeveer 15 minuten (6d, 7 en wat nog niet af is). Opdracht 8 is voor wie eerder klaar is.
 -->

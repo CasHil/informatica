@@ -108,7 +108,7 @@
     "dia": 12,
     "slug": "formule-omzetten-in-schakeling",
     "titel": "Formule omzetten in een schakeling",
-    "intro": "Hoeveel poorten heb je nodig voor deze formule? Je maakt een schakeling van `(A AND B) OR NOT C`. Klik op **Start** en daarna op **Volgende**.",
+    "intro": "Hoeveel poorten heb je nodig voor deze formule? Je maakt een schakeling van `NOT A OR (B AND C)`. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Poort",
@@ -120,7 +120,7 @@
       },
       {
         "term": "Formule",
-        "uitleg": "Een som met bits, zoals `(A AND B) OR NOT C`. Wat tussen haakjes staat, reken je eerst uit."
+        "uitleg": "Een som met bits, zoals `NOT A OR (B AND C)`. Wat tussen haakjes staat, reken je eerst uit."
       }
     ],
     "opdrachten": [
@@ -130,7 +130,7 @@
       },
       {
         "vraag": "Waarom komt de OR-poort als laatste, vlak voor de lamp?",
-        "antwoord": "De OR gebruikt de uitkomst van het haakje en van `NOT C`. Je bouwt van binnen naar buiten, zoals je een formule uitrekent."
+        "antwoord": "De OR gebruikt de uitkomst van `NOT A` en van het haakje. Je bouwt van binnen naar buiten, zoals je een formule uitrekent."
       },
       {
         "vraag": "Hoeveel poorten heeft `NOT (A AND B)`?",

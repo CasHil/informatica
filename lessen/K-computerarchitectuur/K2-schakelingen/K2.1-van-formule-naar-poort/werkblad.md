@@ -82,7 +82,7 @@ De schakeling heeft drie schakelaars en drie poorten. De lamp zit aan de uitgang
 
 **a.** Schrijf de formule op: ........................
 
-**b.** Schrijf de formule korter. Schrijf elke stap op, met de regel erachter.
+**b.** (havo) Schrijf de formule korter. Schrijf elke stap op, met de regel erachter.
 
 > De Morgan: `NOT (X AND Y)` is `NOT X OR NOT Y`. Dubbele ontkenning: `NOT NOT X` is `X`.
 
@@ -90,7 +90,9 @@ De schakeling heeft drie schakelaars en drie poorten. De lamp zit aan de uitgang
 
 ....................................................
 
-**c.** Schrijf op hoeveel poorten je korte formule nodig heeft: ........
+**c.** Schrijf op hoeveel poorten de kortste formule nodig heeft: ........
+
+(vwo: je kortte deze formule al in bij K1.2 opdracht 6a.)
 
 **Schakeling 2.** De lamp zit aan poort 4.
 
@@ -228,7 +230,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Welk woord in de zin is OR, en welk deel hoort bij elkaar?
 - **Opdracht 5, hint 2.** "A en B allebei" is `A AND B`. Waar komt C bij?
 - **Opdracht 6, hint 1.** Bij c: wat moet je met de uitkomst van een NAND doen om AND te krijgen?
-- **Opdracht 6, hint 2.** Bij d: volgens De Morgan is `A OR B` gelijk aan `NOT (NOT A AND NOT B)`.
+- **Opdracht 6, hint 2.** Bij d: NAND heeft een AND in zich. Hoe schrijf je `A OR B` met De Morgan met een AND?
 - **Opdracht 7, hint 1.** `False` is 0. Reken de eerste rij van opdracht 3 na.
 - **Opdracht 8, hint 1.** Kijk bij drie schakelaars hoeveel er aan staan. Wanneer brandt de lamp?
-- **Opdracht 8, hint 2.** Schakeling 2 van opdracht 4 doet dit al voor twee schakelaars. Kun je hem nog een keer gebruiken?
+- **Opdracht 8, hint 2.** Welke schakeling op dit blad doet dit al voor twee schakelaars? Kun je die nog eens gebruiken?
+- **Opdracht 8, hint 3.** Bij c: stel dat er alleen AND en OR zijn. Je zet één schakelaar aan. Kan een poort dan van 1 naar 0 gaan?

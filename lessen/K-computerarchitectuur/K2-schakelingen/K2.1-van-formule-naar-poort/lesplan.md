@@ -73,9 +73,9 @@ Vraag daarna mondeling: "Hoeveel verschillende getallen kun je met drie bits mak
 3. Slide 5: dezelfde schakelaars parallel. Dezelfde werkwijze met opdracht 1c (OR).
 4. Een leerling legt uit waarom de lamp bij parallel ook brandt als beide schakelaars dicht zijn: één weg is genoeg.
 
-Zeg erbij: "Een NOT kun je niet maken met een gewone schakelaar. Daar is de poort voor."
+Zeg erbij: "Met deze twee schakelaars maak je geen NOT. Op een chip doet een poort dat."
 
-**Slides 7 en 8, 3 minuten.** Een poort is een schakelaar die door stroom wordt bediend. Sluit slide 7 af met moment 1 op het wisbordje (poort). Laat op slide 8 eerst voorspellen wat het rondje betekent (omdraaien).
+**Slides 7 en 8, 3 minuten.** Een poort reageert op een elektrisch signaal op zijn ingang, niet op een hand. Sluit slide 7 af met moment 1 op het wisbordje (poort). Laat op slide 8 eerst voorspellen wat het rondje betekent (omdraaien).
 
 **Verbinding:** op slide 4 en 5 koppel je serie en parallel aan AND en OR uit K1.1. Op slide 12 en 13 zet je formule en schakeling naast elkaar: twee manieren om hetzelfde op te schrijven.
 
@@ -87,7 +87,7 @@ De zinnen per klik staan in de notities.
 
 Zeg erbij: "Een poort reken je pas uit als al zijn ingangen bekend zijn. Dus van links naar rechts." Sluit af met moment 3 op het wisbordje (doorrekenen).
 
-**Slide 12, 4 minuten.** `(A AND B) OR NOT C` bouwen. Laat eerst voorspellen hoeveel poorten er komen.
+**Slide 12, 4 minuten.** `NOT A OR (B AND C)` bouwen. Laat eerst voorspellen hoeveel poorten er komen.
 
 De zinnen per klik staan in de notities.
 
@@ -99,7 +99,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Is een schakelaar die je met je hand omzet een poort? | Nee | 1 | Zeg: een poort wordt bediend door stroom uit een andere poort |
+| 1 | 7 | Is een schakelaar die je met je hand omzet een poort? | Nee | 1 | Zeg: een poort reageert op een elektrisch signaal, niet op een hand |
 | 2 | 9 | Hoe heet de poort met een gebogen rug? | C (OR) | 1 | Slide 8 nog eens, eerst laten raden |
 | 3 | 10 | Schrijf je bij het doorrekenen van een schakeling de formule korter? | Nee | 2 | Wijs de draden aan: doorrekenen bepaalt per draad of er 1 of 0 staat |
 | 4 | 11 | A = 1, B = 0, C = 0: wat staat op de draden? | A (OR 1, NOT 1, lamp aan) | 2 | Reken samen alles 0 door |
@@ -127,14 +127,14 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 12 minuten.** Begin pas als moment 7 goed ging.
 
-De route staat op de slide: havo maakt opdracht 3, 4a tot en met 4c en 5a tot en met 5c, vwo opdracht 4, 5 en 6a tot en met 6c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 8.
+De route staat op de slide: havo maakt opdracht 3, 4a tot en met 4c en 5a tot en met 5c, vwo opdracht 4 (zonder b), 5 en 6a tot en met 6c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 8.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | ontdekken | Serie en parallel | samen | samen |
 | 2 | vastzetting | Formule naar schakeling | samen | samen |
 | 3 | vastzetting | Een schakeling doorrekenen, acht standen | in de les | overslaan |
-| 4a tot en met 4c | verdieping | Schakeling naar formule, korter schrijven | in de les | in de les |
+| 4a tot en met 4c | verdieping | Schakeling naar formule, korter schrijven | in de les | zonder 4b (was K1.2 6a) |
 | 4d tot en met 4f | verdieping | Schakeling naar formule en tabel | huiswerk | in de les |
 | 5a tot en met 5c | synthese | Van woorden naar schakeling | in de les | in de les |
 | 5d tot en met 5f | synthese | De sirene, met acht rijen | overslaan | in de les |
@@ -170,7 +170,7 @@ Doel 2 controleer je bij moment 4 en in opdracht 3. Na de les: vraag 1 goed … 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Poort | poort | Een onderdeel met een of twee ingangen en één uitgang dat AND, OR of NOT doet | De driehoek met een rondje (NOT) | Een schakelaar die je met je hand omzet |
-| Schakeling | schakeling | Poorten die met draden verbonden zijn, tussen schakelaars en lamp | `(A AND B) OR NOT C` met drie poorten | Eén losse poort |
+| Schakeling | schakeling | Poorten die met draden verbonden zijn, tussen schakelaars en lamp | `NOT A OR (B AND C)` met drie poorten | Eén losse poort |
 | Doorrekenen | doorrekenen | De waarde van elke draad bepalen, van links naar rechts | Bij A = 0, B = 1 geeft de OR een 1 | De formule korter schrijven |
 
 Voor deze les is geen onderzoek naar misconcepties gevonden.
