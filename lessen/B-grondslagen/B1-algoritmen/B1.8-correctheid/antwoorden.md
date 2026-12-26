@@ -1,4 +1,4 @@
-# Antwoorden B1.8: Correctheid, klopt het altijd?
+# Antwoorden B1.8: Klopt een algoritme altijd?
 
 ## Opdracht 1
 
@@ -54,19 +54,21 @@ Na ronde 5 staan de 5 kleinste vooraan, dus het laatste getal (9) is het grootst
 
 | na ronde | rij |
 | --- | --- |
-| 0 | 5 3 4 1 2 |
-| 1 | 1 3 4 5 2 |
-| 2 | 3 1 4 5 2 |
-| 3 | 3 4 1 5 2 |
-| 4 | 3 4 5 1 2 |
+| 0 | 3 5 2 1 4 |
+| 1 | 1 5 2 3 4 |
+| 2 | 5 1 2 3 4 |
+| 3 | 5 2 1 3 4 |
+| 4 | 5 2 3 1 4 |
 
-Eindresultaat: 3 4 5 1 2, niet gesorteerd.
+Eindresultaat: 5 2 3 1 4, niet gesorteerd.
 
-**b.** (T2) In ronde 2. Ronde 2 zoekt de kleinste in de hele lijst: weer de 1 op index 0. Die wisselt met index 1. Vooraan staat nu 3 1; het hadden 1 2 moeten zijn.
+**b.** (T2) In ronde 2. Ronde 2 zoekt de kleinste in de hele lijst: weer de 1 op index 0. Die wisselt met index 1. Vooraan staat nu 5 1; het hadden 1 2 moeten zijn.
 
 **c.** (T1) `sorteer_fout([1, 2, 3])` geeft [2, 1, 3]: fout. `sorteer_fout([2, 1])` geeft [1, 2]: goed. De randlijst "al gesorteerd" vangt de fout.
 
 **d.** (T2) Een lijst van twee getallen heeft maar één ronde. Ronde 1 zoekt de kleinste vanaf index 0, en dat is ook goed. Pas in ronde 2 gaat het mis.
+
+**e.** (I) Ja, altijd in ronde 2. Na ronde 1 staat de kleinste vooraan. Ronde 2 vindt in de hele lijst weer die kleinste, op index 0, en wisselt hem met index 1. De kleinste schuift een plek naar rechts, dus vooraan staat niet meer het kleinste getal.
 
 ## Opdracht 5
 
@@ -162,6 +164,8 @@ Met de gegeven lijst en doel 27 slagen beide (de uitkomst is 4). Ook goed: de po
 **h.** (I) Bij de goede versie valt `midden` zelf af (`laag = midden + 1` of `hoog = midden - 1`), dus er blijft minstens één index minder over. Bij de foute versie doet `midden` nog mee: als `hoog` = `laag` + 1, is `midden` gelijk aan `laag` en verandert `laag = midden` niets.
 
 **i.** (T1) (1) Als het stopt, is het antwoord goed (de zin blijft waar). (2) Het stopt altijd (het aantal indexen wordt elke ronde kleiner). De versie van g voldoet niet aan (2).
+
+**j.** (I) Ja, met dubbele getallen: `[1, 2, 1]` is niet gesorteerd, maar 1 en 2 worden allebei gevonden. Met allemaal verschillende getallen kan het niet: elk getal vinden lukt dan alleen als de lijst gesorteerd is.
 
 ## Exit-ticket
 
