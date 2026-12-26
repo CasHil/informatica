@@ -88,15 +88,7 @@ Lijst B kost meestal enkele seconden meer en geeft meer fouten (het ruimtelijke 
 
 **Slide 14, 5 minuten.** Je koopt iets in een app en krijgt een code van zes cijfers, 483 917, die je op een ander scherm moet typen. Eén klik per denkstap. Vraag vóór klik 2: "Hoeveel vakjes houd ik over?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De code is 4 8 3 9 1 7. Houd ik elk cijfer los vast, dan zijn dat zes brokken. Er passen er ongeveer vier. Twee vallen eruit." |
-| 2 | "Ik maak er twee groepen van: 483 en 917. Dat zijn twee brokken. Er passen er nog twee bij." |
-| 3 | "Ik moet ook weten bij welke winkel en voor welk bedrag. Dat zijn er nog twee. Nu is het vol." |
-| 4 | "Er komt een melding binnen. Die neemt een vakje, dus de eerste groep valt eruit. Ik ben de code kwijt." |
-| 5 | "Het kan ook anders: de app vult de code zelf in. Niets onthouden, niets kwijt. Dat is regel 6." |
-
-Bij klik 4 legt een leerling uit waarom de code eruit valt.
+De zinnen per klik staan in de notities. Bij klik 4 legt een leerling uit waarom de code eruit valt.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -105,15 +97,15 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | Welk doel vind je zonder te zoeken? | B (één groot rondje) | voorkennis | Nog één voorbeeld uit O1.1 |
-| 2 | 7 | USBTVDVDGPS: hoeveel brokken? | C (4) | 1 | FIETSBOOMKAARTLAMP op het bord |
+| 2 | 7 | NOSVWOAVG: hoeveel brokken? | B (3) | 1 | FIETSBOOMKAARTLAMP op het bord |
 | 3 | 10 | Welk ontwerp vraagt om herkennen? | D (laatste zoekopdrachten) | 2 | Twee voorbeelden uit het menuspel |
 | 4 | 13 | Waarom lukt invullen slecht met meldingen? | A (aandacht is beperkt) | 3 | Terug naar slide 11, lijst B |
 | 5 | 15 | Wat moet de gebruiker onthouden, en hoe verbeter je dat? | De maat; scherm 2 toont de maat zelf | 1 tot 3 | Een tweede stroom op het bord (een bezorgtijd) |
 
 Wat een fout antwoord betekent:
 
-- Moment 2, A (11): de leerling telt letters in plaats van brokken.
-- Moment 2, B (3) of D (1): de leerling telt te grof. USB en TV zijn twee afkortingen.
+- Moment 2, A (9): de leerling telt letters in plaats van brokken.
+- Moment 2, C (4) of D (1): de leerling telt de afkortingen verkeerd. Het zijn NOS, VWO en AVG.
 - Moment 3, C: de code van het vorige scherm moet je onthouden, want het scherm is weg als je typt.
 - Moment 4, B of C: de leerling denkt aan het oog of het scherm (O1.1). Aandacht is iets anders.
 - Moment 5, "meer uitleg erbij": dat verandert niets aan wat de gebruiker moet onthouden.
@@ -124,7 +116,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 9 minuten.** Begin pas als moment 2 tot en met 5 goed gingen. Zo niet, doe opdracht 1 dan eerst klassikaal.
 
-De slide noemt de route: havo maakt opdracht 1, 2a en 3, vwo opdracht 1, 2a en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, en opdracht 4, maken ze thuis (ongeveer 15 minuten).
+De slide noemt de route: havo maakt opdracht 1, 2a en 3, vwo opdracht 1, 2a en 5. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 6. Thuis maakt havo 2b en 4, en vwo 2b, 3 en 4, plus wat niet af is (ongeveer 15 minuten).
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -153,7 +145,7 @@ Na de les: vraag 1: vier … %, zeven … %, elf … %, anders … %. Heeft mind
 ## Differentiatie havo/vwo
 
 - **Havo:** brokken tellen, herkennen en herinneren benoemen, een stroom over twee schermen verbeteren.
-- **Vwo:** opdracht 5: waarom Miller zeven vond en Cowan vier (herhalen in je hoofd, bij Baddeley en Hitch de fonologische lus; nakijken), en wat dat betekent voor een menu.
+- **Vwo:** opdracht 5: waarom Miller zeven vond en Cowan vier (herhalen in je hoofd, dat doet bij Baddeley en Hitch de fonologische lus), en wat dat betekent voor een menu.
 - **Sneller klaar:** opdracht 6, een eigen geheugentest bij een klasgenoot.
 - **Meer steun nodig:** opdracht 1 samen met de buur, met slide 14 nog op het scherm.
 
@@ -172,11 +164,12 @@ Na de les: vraag 1: vier … %, zeven … %, elf … %, anders … %. Heeft mind
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 16: het kader bovenaan verklapt de ontdekking.
 - Wisbordjes en stiften, papier per leerling (geheugenspel), briefjes voor het exit-ticket.
 - Slide 3, 8 en 11 zijn interactief of hebben een klok. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Bronnen (de getallen zijn afgerond; geraadpleegd 8 december 2026):
   - Miller (1956), "The magical number seven, plus or minus two", *Psychological Review*.
   - Cowan (2001), "The magical number 4 in short-term memory", *Behavioral and Brain Sciences*.
   - Stroop (1935), "Studies of interference in serial verbal reactions", *Journal of Experimental Psychology*. Deze les gebruikt de ruimtelijke variant zonder kleuren; zie Lu en Proctor (1995), *Psychonomic Bulletin & Review* 2(2), 174–207, https://doi.org/10.3758/BF03210959.
-  - Baddeley en Hitch (1974), werkgeheugenmodel (alleen vwo, opdracht 5).
+  - Baddeley en Hitch (1974), werkgeheugenmodel (alleen vwo, opdracht 5). Over de fonologische lus: [woordenlijst van Lancaster University](https://www.lancaster.ac.uk/fas/psych/glossary/phonological_loop/), geraadpleegd 26 december 2026.
+  - Herhalen voorkomen geeft een grens van 3 tot 5: Cowan (2010), https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034, geraadpleegd 26 december 2026.

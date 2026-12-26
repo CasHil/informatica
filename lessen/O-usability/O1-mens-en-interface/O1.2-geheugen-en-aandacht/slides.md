@@ -100,13 +100,13 @@ Nog niet in deze stap: hoe het geheugen werkt (opslag, vergeten), wat langetermi
 clicks: 1
 ---
 
-# USBTVDVDGPS: hoeveel brokken voor iemand die ze kent?
+# NOSVWOAVG: hoeveel brokken voor iemand die ze kent?
 
-<Keuze :opties="['11', '3', '4', '1']" :goed="2" />
+<Keuze :opties="['9', '3', '4', '1']" :goed="1" />
 
 <!--
 CONTROLE 2 (0:15 tot 0:17, doel 1). Wisbordjes omhoog, en dan pas klik ik.
-Goed: C (USB, TV, DVD, GPS). Wie A kiest, telt letters in plaats van brokken. Wie B of D kiest, telt te grof: USB en TV zijn twee aparte afkortingen.
+Goed: B (NOS, VWO, AVG). Wie A kiest, telt letters in plaats van brokken. Wie C of D kiest, telt de afkortingen verkeerd: het zijn er drie.
 Vraag door: "En iemand die ze niet kent?" Elf brokken, zoals Rij 1.
 Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (FIETSBOOMKAARTLAMP, 4 woorden) en stel ik weer een wisbordvraag.
 -->
@@ -227,11 +227,11 @@ clicks: 1
 
 Scherm 1: kies een maat (S, M of L). Scherm 2: typ de maat die je koos.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Je moet één brok onthouden. Beter: scherm 2 toont de gekozen maat zelf.
 
-</div>
+</v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:37, doelen 2 en 3). Wij doen: schrijf op het wisbordje wat de gebruiker moet onthouden en hoe je het ontwerp verbetert. Loopt een tweetal vast, dan help ik met een vraag ("Welke informatie is op scherm 2 verdwenen?"). Op mijn teken tegelijk omhoog.
@@ -244,24 +244,20 @@ Heeft minder dan 80% het goed, dan doe ik nog één stroom op het bord, bijvoorb
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 1, 2a en 3
-- Vwo: opdracht 1, 2a en 5
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo maakt nu opdracht 1, 2a en 3.
+- Vwo maakt nu opdracht 1, 2a en 5.
+- Werk eerst twee minuten alleen.
+- Vast? Lees een hint, vraag je buur.
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Wat niet af is, maak je thuis.
-
-</div>
+Thuis havo: 2b en 4. Thuis vwo: 2b, 3 en 4. Ook wat niet af is. Klaar? Opdracht 6.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 2 tot en met 5 goed gingen.
-Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik.
+Ik deel het werkblad uit, noem de route en zet de timer aan. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint onderaan het werkblad, dan de buur, dan ik.
 Havo: opdracht 1, 2a en 3. Vwo: opdracht 1, 2a en 5.
-Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Huiswerk: 2b, opdracht 4 en wat niet af is. Opdracht 6 is extra.
+Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Huiswerk: havo 2b en 4, vwo 2b, 3 en 4, en wat niet af is. Opdracht 6 is extra.
 -->
 
 ---

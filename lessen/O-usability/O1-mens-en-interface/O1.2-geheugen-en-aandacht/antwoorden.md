@@ -68,6 +68,8 @@ Veelgemaakte fout: 8 brokken bij ABCDEFGH. De leerling telt dan letters in plaat
 
 Eigen antwoord. Verwacht: de rij met bekende brokken gaat beter dan de willekeurige rij, al zijn ze even lang. Dat past bij het model: je telt brokken, geen tekens. Gaat het anders, dan is een goede uitleg bijvoorbeeld dat de brokken voor de klasgenoot niet bekend waren.
 
+**d.** (extra) Ja. Afkortingen uit je eigen sport of game zijn voor jou brokken en voor een ander losse letters. Een ontwerper moet dus woorden gebruiken die de gebruiker al kent, niet die hij zelf kent.
+
 ## Exit-ticket
 
 1. Doel 1. Ongeveer vier brokken. Veelgemaakte antwoorden: zeven (Miller, zonder de situatie) en elf (letters in plaats van brokken).
