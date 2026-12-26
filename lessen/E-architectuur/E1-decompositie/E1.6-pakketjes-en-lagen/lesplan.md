@@ -86,13 +86,7 @@ Zeg tot slide 6 niets over pakketjes, routers of lagen. Help met: "Hoe wist Yara
 
 **Slide 12, 3 minuten.** Yara heeft de pakketjes 4, 2 en 1. Vraag voor klik 1: "Wat zou jij eerst doen?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik heb 4, 2 en 1. Hoe ze aankwamen, zegt niets over de volgorde. Ik leg ze eerst op nummer." |
-| 2 | "Vakje 3 is leeg: stuk 3 mist. Ik ga nog niet lezen, want dan klopt de zin niet." |
-| 3 | "Ik stuur Sam: stuur stuk 3 opnieuw. Alleen dat ene stuk." |
-| 4 | "Stuk 3 is er. Alle vier de vakjes zijn vol." |
-| 5 | "Pas nu lees ik van 1 tot en met 4: Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta." |
+De zinnen per klik staan in de notities.
 
 Vraag na klik 5: "Ordenen, een gat zien en opnieuw vragen. Welke laag doet die klus?"
 

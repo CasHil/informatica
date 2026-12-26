@@ -306,7 +306,7 @@ Ik begin pas met het zelfstandig werken als ongeveer 80% het goed heeft. Anders 
 - Havo: opdracht 1 afmaken, 2 en 3
 - Vwo: opdracht 3 en 4
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 Klaar? Havo 4 of 7, vwo 7. Thuis havo: 5. Thuis vwo: 5 en 6.
 

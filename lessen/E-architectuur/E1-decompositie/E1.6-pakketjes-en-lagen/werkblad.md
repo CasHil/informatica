@@ -147,11 +147,11 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 2.** Vraag bij elke situatie: wordt er iets getoond, geknipt, geadresseerd of overgebracht?
 - **Opdracht 2, hint 1.** Kijk naar de nummers van de stukken die aankwamen. Welk nummer zie je niet?
 - **Opdracht 2, hint 2.** Bij c: lees stuk 1, 2, 3 en 5 achter elkaar. Wat lijkt de bus te doen?
-- **Opdracht 3, hint 1.** Teken eerst de plekken en de lijnen op een kladblaadje.
+- **Opdracht 3, hint 1.** Begin in de tekening bij Z. Naar welke plekken loopt een lijn?
 - **Opdracht 3, hint 2.** Bij c: streep om de beurt één lijn door. Kun je nog van Z naar O?
 - **Opdracht 4, hint 1.** Hoeveel stukken van 3 woorden passen in 60 woorden?
 - **Opdracht 4, hint 2.** Bij 3 woorden per stuk heb je 20 pakketjes. Elk pakketje krijgt er 5 woorden buitenkant bij.
 - **Opdracht 5, hint 1.** Kijk naar de drie dingen die op de buitenkant horen.
 - **Opdracht 6, hint 1.** Sam wacht op de bevestiging van stuk 2. Wat weet Sam als die niet komt?
-- **Opdracht 7, hint 1.** Bij b: welk stuk kun je niet missen zien aan de nummers die er wel zijn?
+- **Opdracht 7, hint 1.** Bij b: er mist één stuk. Bij welk stuk zie je geen gat in de nummers?
 - **Opdracht 7, hint 2.** Stel dat stuk 1, 2 en 3 er zijn. Hoeveel stukken waren het?
