@@ -1,0 +1,2485 @@
+{
+  "version": 3,
+  "sha": "a41d1900ff83b6681b3f1a3f48c9316dcf5f1e0e",
+  "baseSha": "b4b3362f6b0038bcbe70b8a9cdd60a914e003ed4",
+  "preview": "https://pr-231.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of Q1.1 opens with what the student learns",
+      "path": "/les/Q1.1/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je zoekt uit wie voordeel en wie last heeft van nieuwe techniek, en hoe dat komt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je zoekt uit wie voordeel en wie last heeft van nieuwe techniek, en hoe dat komt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Winnaars en verliezers"
+        },
+        {
+          "kind": "removed",
+          "text": "Elke techniek heeft ze"
+        },
+        {
+          "kind": "added",
+          "text": "Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "added",
+          "text": "Een slimme routeapp. Is iedereen daar blij mee?"
+        }
+      ],
+      "path": "/dia/Q1.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Winnaars en verliezers"
+        },
+        {
+          "kind": "removed",
+          "text": "Elke techniek heeft ze"
+        },
+        {
+          "kind": "added",
+          "text": "Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "added",
+          "text": "Een slimme routeapp. Is iedereen daar blij mee?"
+        }
+      ],
+      "path": "/dia/Q1.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Winnaars en verliezers"
+        },
+        {
+          "kind": "removed",
+          "text": "Elke techniek heeft ze"
+        },
+        {
+          "kind": "added",
+          "text": "Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "added",
+          "text": "Een slimme routeapp. Is iedereen daar blij mee?"
+        }
+      ],
+      "path": "/dia/Q1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Winnaars en verliezers"
+        },
+        {
+          "kind": "removed",
+          "text": "Elke techniek heeft ze"
+        },
+        {
+          "kind": "added",
+          "text": "Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "added",
+          "text": "Een slimme routeapp. Is iedereen daar blij mee?"
+        }
+      ],
+      "path": "/dia/Q1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werk en automatisering"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat neemt een machine over?"
+        },
+        {
+          "kind": "added",
+          "text": "Automatisering: wat gebeurt er met ons werk?"
+        },
+        {
+          "kind": "added",
+          "text": "Een machine doet jouw werk. Ben je dan je baan kwijt?"
+        }
+      ],
+      "path": "/dia/Q1.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werk en automatisering"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat neemt een machine over?"
+        },
+        {
+          "kind": "added",
+          "text": "Automatisering: wat gebeurt er met ons werk?"
+        },
+        {
+          "kind": "added",
+          "text": "Een machine doet jouw werk. Ben je dan je baan kwijt?"
+        }
+      ],
+      "path": "/dia/Q1.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werk en automatisering"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat neemt een machine over?"
+        },
+        {
+          "kind": "added",
+          "text": "Automatisering: wat gebeurt er met ons werk?"
+        },
+        {
+          "kind": "added",
+          "text": "Een machine doet jouw werk. Ben je dan je baan kwijt?"
+        }
+      ],
+      "path": "/dia/Q1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werk en automatisering"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat neemt een machine over?"
+        },
+        {
+          "kind": "added",
+          "text": "Automatisering: wat gebeurt er met ons werk?"
+        },
+        {
+          "kind": "added",
+          "text": "Een machine doet jouw werk. Ben je dan je baan kwijt?"
+        }
+      ],
+      "path": "/dia/Q1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Automatisering: wat gebeurt er met ons werk?"
+        }
+      ],
+      "path": "/domein/q/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Automatisering: wat gebeurt er met ons werk?"
+        }
+      ],
+      "path": "/domein/q/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.1 Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden Q1.1: Winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden Q1.1: Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T1) Bestuurders met de app winnen tijd (30 naar 18 minuten), maar het voordeel verdwijnt als meer mensen de app hebben. Bestuurders zonder de app winnen ook (28, dan 24, dan 18). Bewoners van de woonstraat verliezen rust en veiligheid (0 naar 6 auto's), en ze gebruiken de app niet."
+        },
+        {
+          "kind": "added",
+          "text": "c. (T1) Elke drie groepen met een goede reden tellen. Bestuurders met de app winnen tijd (30 naar 18 minuten), maar het voordeel verdwijnt als meer mensen de app hebben. Bestuurders zonder de app winnen ook (28, dan 24, dan 18). Bewoners van de woonstraat verliezen rust en veiligheid (0 naar 6 auto's), en ze gebruiken de app niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Bij 0 auto's: 10 × 30 = 300 minuten. Bij 3: 3 × 15 + 7 × 24 = 213 minuten. Bij 6: 10 × 18 = 180 minuten."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Elk aantal kan goed zijn. Een goed antwoord noemt wat de bestuurders aan tijd winnen of inleveren én wat de bewoners aan auto's krijgen. Voorbeeld: bij 3 rijden de bestuurders samen 33 minuten langer dan bij 6, maar de straat heeft half zoveel auto's."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.2 Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.2 Automatisering: wat gebeurt er met ons werk?"
+        }
+      ],
+      "path": "/les/Q1.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.1 Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden Q1.1: Winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden Q1.1: Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T1) Bestuurders met de app winnen tijd (30 naar 18 minuten), maar het voordeel verdwijnt als meer mensen de app hebben. Bestuurders zonder de app winnen ook (28, dan 24, dan 18). Bewoners van de woonstraat verliezen rust en veiligheid (0 naar 6 auto's), en ze gebruiken de app niet."
+        },
+        {
+          "kind": "added",
+          "text": "c. (T1) Elke drie groepen met een goede reden tellen. Bestuurders met de app winnen tijd (30 naar 18 minuten), maar het voordeel verdwijnt als meer mensen de app hebben. Bestuurders zonder de app winnen ook (28, dan 24, dan 18). Bewoners van de woonstraat verliezen rust en veiligheid (0 naar 6 auto's), en ze gebruiken de app niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Bij 0 auto's: 10 × 30 = 300 minuten. Bij 3: 3 × 15 + 7 × 24 = 213 minuten. Bij 6: 10 × 18 = 180 minuten."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Elk aantal kan goed zijn. Een goed antwoord noemt wat de bestuurders aan tijd winnen of inleveren én wat de bewoners aan auto's krijgen. Voorbeeld: bij 3 rijden de bestuurders samen 33 minuten langer dan bij 6, maar de straat heeft half zoveel auto's."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.2 Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.2 Automatisering: wat gebeurt er met ons werk?"
+        }
+      ],
+      "path": "/les/Q1.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        },
+        {
+          "before": "page-13-spot-9-before.png",
+          "after": "page-13-spot-9-after.png"
+        },
+        {
+          "before": "page-13-spot-10-before.png",
+          "after": "page-13-spot-10-after.png"
+        },
+        {
+          "before": "page-13-spot-11-before.png",
+          "after": "page-13-spot-11-after.png"
+        },
+        {
+          "before": "page-13-spot-12-before.png",
+          "after": "page-13-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.1 Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.2 Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.2 Automatisering: wat gebeurt er met ons werk?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voor de les. De les is op papier, zonder computer; alleen jij bedient slide 6. De leerlingen hebben F2 en F3 gehad en weten wat een belanghebbende is (F3.3, slide 7). Dit is de eerste les van thema Q. Hij voert de begrippen in die Q1.2 tot en met Q1.4 gebruiken: winnaar en verliezer (ook wie de techniek niet gebruikt), bedoeld effect, neveneffect en keten. Voorspellen komt pas in Q1.4."
+        },
+        {
+          "kind": "added",
+          "text": "Voor de les. De les is op papier, zonder computer; alleen jij bedient slide 6. De leerlingen hebben de lessen over contact (F2) en privacy (F3) gehad en weten wat een belanghebbende is (F3.3, slide 7). Dit is de eerste les van thema Q. Hij voert de begrippen in die de lessen over werk, nieuws en voorspellen (Q1.2 tot en met Q1.4) gebruiken: winnaar en verliezer (ook wie de techniek niet gebruikt), bedoeld effect, neveneffect en keten. Voorspellen komt pas in Q1.4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 5, gevouwen zodat alleen opdracht 1 te zien is. De rest gaat open bij slide 16. De hints staan achteraan. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Havo opdracht 3 en 4, vwo 4 en 5"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Havo opdracht 3 en 4, vwo 4 en 5a tot en met c"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 22 min \"Hoe heet iemand die iets wint of inlevert?\" Bordjes tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 22 min \"Hoe heet iemand die door iets wint of verliest?\" Bordjes tegelijk omhoog."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Wie gebruikt het? Mensen die geen zin hebben in de winkel. Ze winnen tijd. Daarvoor is FlitsMarkt gemaakt: het bedoelde effect.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Nu de vraag die ik niet mag vergeten: wie gebruikt het niet, maar merkt het wel? De kleine winkel verliest klanten. Voetgangers krijgen meer fietsen op de stoep. Zij hebben niet gekozen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wat was niet de bedoeling? Bezorgers krijgen tien minuten. Dat geeft haast. Niemand bij FlitsMarkt wil ongelukken, dus dit is een neveneffect.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De keten: tien minuten beloven, dus haast, dus racen over de stoep. Zo verklaar ik het effect: ik ga terug van het gevolg naar de oorzaak.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Slotzin: \"Of dit in het echt zo gaat, kun je onderzoeken. Het gaat nu om de vier vragen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "De ja-neevragen stel je alleen als minder dan 80% het goed had."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 10 Wie is verliezer van de routeapp? C (bewoners van de woonstraat) 1 Slide 9 opnieuw; vraag bij elke groep: \"Gebruikt hij het, en wat merkt hij ervan?\""
+        },
+        {
+          "kind": "added",
+          "text": "1 10 Drones brengen pakjes. Wie verliest zonder mee te doen? C (buren die het gezoem horen) 1 Slide 9 opnieuw; vraag bij elke groep: \"Gebruikt hij het, en wat merkt hij ervan?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 12 Welk effect was niet de bedoeling? A (drukke woonstraten) 2 Een nieuwe techniek: een zonnebril geeft minder licht (bedoeld), maar je ziet gezichten slechter (neveneffect)"
+        },
+        {
+          "kind": "added",
+          "text": "2 12 Oordoppen dempen lawaai. Wat was niet de bedoeling? A (je hoort de fietsbel niet) 2 Een nieuwe techniek: een zonnebril geeft minder licht (bedoeld), maar je ziet gezichten slechter (neveneffect)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 14 Meer auto's in de woonstraat. Wat volgt? B (bewoners vinden het onveiliger) 3 Slide 13 opnieuw; de klas zegt de volgende schakel voor de klik"
+        },
+        {
+          "kind": "removed",
+          "text": "3b 14 \"Meer auto's. Minder geld bij de gemeente. Meer fietsen.\" Is dat een keten? (ja of nee) Nee 3 Vraag: \"Volgt dit uit het vorige?\" Er staat geen \"dus\" tussen"
+        },
+        {
+          "kind": "removed",
+          "text": "4 16 Noem één verliezer die niet op de deelstep rijdt Voetgangers, mensen met een rolstoel, de gemeente 1 Maak opdracht 2a samen af met de vier vragen"
+        },
+        {
+          "kind": "added",
+          "text": "3 14 Welke zin is een keten? B (meer auto's, dus meer lawaai, dus bewoners slapen slechter) 3 Slide 13 opnieuw; de klas zegt de volgende schakel voor de klik"
+        },
+        {
+          "kind": "added",
+          "text": "4 16 Noem één verliezer die niet op de deelstep rijdt Voetgangers, mensen met een rolstoel, de gemeente 1 Nieuw voorbeeld: een zelfscankassa. Wie merkt het, maar scant niets?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1b, ja: de leerling denkt dat elke gebruiker verliest of dat winnen niet kan. Moment 2b, ja: hij ziet elk prettig effect als neveneffect. Moment 3b, ja: hij ziet een lijstje als een keten."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A: denkt dat winnaar en gebruiker hetzelfde zijn. B: kijkt alleen naar de reistijd. D: ziet geen kosten buiten de tijd. Vraag: \"Wie hoort de auto's?\""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, B, C of D: noemt een bedoeld effect. Vraag: \"Waarvoor is de app gemaakt?\""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, A: een gevolg uit een andere keten (geld). C: een oplossing in plaats van een gevolg. D: draait de richting om. Vraag: \"Volgt het uit de vorige schakel?\""
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1b, ja: de leerling denkt dat elke gebruiker verliest of dat winnen niet kan. Moment 2b, ja: hij ziet elk prettig effect als neveneffect."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1, A of B: noemt wie meedoet. D: ziet alleen de snelle bezorging. Vraag: \"Wie hoort de drones?\""
+        },
+        {
+          "kind": "added",
+          "text": "Moment 2, B, C of D: noemt een bedoeld effect. Vraag: \"Waarvoor zijn de oordoppen gemaakt?\""
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3, A: ziet een lijstje als een keten. C: ziet één reden met \"want\" als keten. D: let alleen op het woord \"dus\". Vraag: \"Volgt het uit de vorige schakel?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1712 min Begin pas als moment 3 en 4 goed gingen; doe anders eerst opdracht 2a klassikaal. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Opdracht 6.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1712 min Begin pas als moment 3 en 4 goed gingen; doe anders eerst klassikaal de zelfscankassa van moment 4 met de vier vragen. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 7.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 (extra) Een grens voor de woonstraat wie klaar is wie klaar is 8 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6 alvast beginnen."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 7, over een grens voor de woonstraat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.2 Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.2 Automatisering: wat gebeurt er met ons werk?"
+        }
+      ],
+      "path": "/les/Q1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        },
+        {
+          "before": "page-14-spot-11-before.png",
+          "after": "page-14-spot-11-after.png"
+        },
+        {
+          "before": "page-14-spot-12-before.png",
+          "after": "page-14-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 9,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.1 Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.2 Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.2 Automatisering: wat gebeurt er met ons werk?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voor de les. De les is op papier, zonder computer; alleen jij bedient slide 6. De leerlingen hebben F2 en F3 gehad en weten wat een belanghebbende is (F3.3, slide 7). Dit is de eerste les van thema Q. Hij voert de begrippen in die Q1.2 tot en met Q1.4 gebruiken: winnaar en verliezer (ook wie de techniek niet gebruikt), bedoeld effect, neveneffect en keten. Voorspellen komt pas in Q1.4."
+        },
+        {
+          "kind": "added",
+          "text": "Voor de les. De les is op papier, zonder computer; alleen jij bedient slide 6. De leerlingen hebben de lessen over contact (F2) en privacy (F3) gehad en weten wat een belanghebbende is (F3.3, slide 7). Dit is de eerste les van thema Q. Hij voert de begrippen in die de lessen over werk, nieuws en voorspellen (Q1.2 tot en met Q1.4) gebruiken: winnaar en verliezer (ook wie de techniek niet gebruikt), bedoeld effect, neveneffect en keten. Voorspellen komt pas in Q1.4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 5, gevouwen zodat alleen opdracht 1 te zien is. De rest gaat open bij slide 16. De hints staan achteraan. Slide 6 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Havo opdracht 3 en 4, vwo 4 en 5"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Havo opdracht 3 en 4, vwo 4 en 5a tot en met c"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 22 min \"Hoe heet iemand die iets wint of inlevert?\" Bordjes tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 22 min \"Hoe heet iemand die door iets wint of verliest?\" Bordjes tegelijk omhoog."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Wie gebruikt het? Mensen die geen zin hebben in de winkel. Ze winnen tijd. Daarvoor is FlitsMarkt gemaakt: het bedoelde effect.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Nu de vraag die ik niet mag vergeten: wie gebruikt het niet, maar merkt het wel? De kleine winkel verliest klanten. Voetgangers krijgen meer fietsen op de stoep. Zij hebben niet gekozen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wat was niet de bedoeling? Bezorgers krijgen tien minuten. Dat geeft haast. Niemand bij FlitsMarkt wil ongelukken, dus dit is een neveneffect.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De keten: tien minuten beloven, dus haast, dus racen over de stoep. Zo verklaar ik het effect: ik ga terug van het gevolg naar de oorzaak.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Slotzin: \"Of dit in het echt zo gaat, kun je onderzoeken. Het gaat nu om de vier vragen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "De ja-neevragen stel je alleen als minder dan 80% het goed had."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 10 Wie is verliezer van de routeapp? C (bewoners van de woonstraat) 1 Slide 9 opnieuw; vraag bij elke groep: \"Gebruikt hij het, en wat merkt hij ervan?\""
+        },
+        {
+          "kind": "added",
+          "text": "1 10 Drones brengen pakjes. Wie verliest zonder mee te doen? C (buren die het gezoem horen) 1 Slide 9 opnieuw; vraag bij elke groep: \"Gebruikt hij het, en wat merkt hij ervan?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 12 Welk effect was niet de bedoeling? A (drukke woonstraten) 2 Een nieuwe techniek: een zonnebril geeft minder licht (bedoeld), maar je ziet gezichten slechter (neveneffect)"
+        },
+        {
+          "kind": "added",
+          "text": "2 12 Oordoppen dempen lawaai. Wat was niet de bedoeling? A (je hoort de fietsbel niet) 2 Een nieuwe techniek: een zonnebril geeft minder licht (bedoeld), maar je ziet gezichten slechter (neveneffect)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 14 Meer auto's in de woonstraat. Wat volgt? B (bewoners vinden het onveiliger) 3 Slide 13 opnieuw; de klas zegt de volgende schakel voor de klik"
+        },
+        {
+          "kind": "removed",
+          "text": "3b 14 \"Meer auto's. Minder geld bij de gemeente. Meer fietsen.\" Is dat een keten? (ja of nee) Nee 3 Vraag: \"Volgt dit uit het vorige?\" Er staat geen \"dus\" tussen"
+        },
+        {
+          "kind": "removed",
+          "text": "4 16 Noem één verliezer die niet op de deelstep rijdt Voetgangers, mensen met een rolstoel, de gemeente 1 Maak opdracht 2a samen af met de vier vragen"
+        },
+        {
+          "kind": "added",
+          "text": "3 14 Welke zin is een keten? B (meer auto's, dus meer lawaai, dus bewoners slapen slechter) 3 Slide 13 opnieuw; de klas zegt de volgende schakel voor de klik"
+        },
+        {
+          "kind": "added",
+          "text": "4 16 Noem één verliezer die niet op de deelstep rijdt Voetgangers, mensen met een rolstoel, de gemeente 1 Nieuw voorbeeld: een zelfscankassa. Wie merkt het, maar scant niets?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1b, ja: de leerling denkt dat elke gebruiker verliest of dat winnen niet kan. Moment 2b, ja: hij ziet elk prettig effect als neveneffect. Moment 3b, ja: hij ziet een lijstje als een keten."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A: denkt dat winnaar en gebruiker hetzelfde zijn. B: kijkt alleen naar de reistijd. D: ziet geen kosten buiten de tijd. Vraag: \"Wie hoort de auto's?\""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, B, C of D: noemt een bedoeld effect. Vraag: \"Waarvoor is de app gemaakt?\""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, A: een gevolg uit een andere keten (geld). C: een oplossing in plaats van een gevolg. D: draait de richting om. Vraag: \"Volgt het uit de vorige schakel?\""
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1b, ja: de leerling denkt dat elke gebruiker verliest of dat winnen niet kan. Moment 2b, ja: hij ziet elk prettig effect als neveneffect."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1, A of B: noemt wie meedoet. D: ziet alleen de snelle bezorging. Vraag: \"Wie hoort de drones?\""
+        },
+        {
+          "kind": "added",
+          "text": "Moment 2, B, C of D: noemt een bedoeld effect. Vraag: \"Waarvoor zijn de oordoppen gemaakt?\""
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3, A: ziet een lijstje als een keten. C: ziet één reden met \"want\" als keten. D: let alleen op het woord \"dus\". Vraag: \"Volgt het uit de vorige schakel?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1712 min Begin pas als moment 3 en 4 goed gingen; doe anders eerst opdracht 2a klassikaal. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Opdracht 6.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1712 min Begin pas als moment 3 en 4 goed gingen; doe anders eerst klassikaal de zelfscankassa van moment 4 met de vier vragen. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 7.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 (extra) Een grens voor de woonstraat wie klaar is wie klaar is 8 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6 alvast beginnen."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 7, over een grens voor de woonstraat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.2 Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.2 Automatisering: wat gebeurt er met ons werk?"
+        }
+      ],
+      "path": "/les/Q1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.1 Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad Q1.1: Winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad Q1.1: Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je zoekt uit wie voordeel en wie last heeft van nieuwe techniek, en hoe dat komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf bij elke groep of die wint of verliest, en wat."
+        },
+        {
+          "kind": "removed",
+          "text": "Bestuurders met de app: .................................................................."
+        },
+        {
+          "kind": "removed",
+          "text": "Bestuurders zonder de app: ................................................................"
+        },
+        {
+          "kind": "removed",
+          "text": "Bewoners van de woonstraat: ................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf drie groepen op die iets van de app merken. Schrijf erbij of ze winnen of verliezen, en wat."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een bedrijf zet deelsteps (steps die je met een app huurt) bij het station. Je pakt er een met een app en zet hem neer waar je wilt."
+        },
+        {
+          "kind": "added",
+          "text": "Een bedrijf zet deelsteps (steps die je met een app huurt) bij het station. Je rijdt ermee en zet hem neer waar je wilt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. De eerste rij staat er al."
+        },
+        {
+          "kind": "added",
+          "text": "Woorden. Voor een bedoeld effect is de techniek gemaakt. Een neveneffect komt erbij, zonder dat iemand dat wilde. Een keten is een rij gevolgen met \"dus\" ertussen. Elk deel heet een schakel."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Zet in de lege rijen twee groepen die niet op de step rijden, en vul de rij in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "voetgangers"
+        },
+        {
+          "kind": "removed",
+          "text": "de gemeente"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 6: kies zelf een techniek (huiswerk)"
+        },
+        {
+          "kind": "removed",
+          "text": "Kies een app, apparaat of dienst uit je eigen dag. Schrijf in je schrift:"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: kies zelf een techniek"
+        },
+        {
+          "kind": "added",
+          "text": "Maak deze opdracht thuis. Kies een app, apparaat of dienst uit je eigen dag. Schrijf in je schrift:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7: hoeveel auto's mogen erdoor? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "De gemeente wil een grens: hoogstens zoveel auto's per ochtend door de woonstraat. Gebruik het model uit opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Reken uit hoeveel minuten de tien bestuurders samen rijden bij 0, bij 3 en bij 6 auto's in de woonstraat."
+        },
+        {
+          "kind": "added",
+          "text": "..........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Kies zelf een grens. Verdedig je keuze tegenover een bestuurder en tegenover een bewoner."
+        },
+        {
+          "kind": "added",
+          "text": "..........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "..........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk in de simulatie naar beide wegen. Voor wie verandert daar iets?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Vergelijk voor elke groep het begin met het eind. Wat is er veranderd?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Stel je de stoep bij het station voor. Wie komt daar op een dag langs?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Vraag bij elk effect: heeft het bedrijf de step hiervoor gemaakt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Stel je een straat met betaald parkeren voor. Wie komt daar allemaal?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Wat heb je nodig om de app te gebruiken? Wie heeft dat niet?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Begin je keten met: de automaten gaan weg, dus ..."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Wat doen klasgenoten in een groepschat, behalve huiswerk delen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Wie heeft met de klas te maken, maar zit niet in de chat?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Tel eerst hoeveel auto's op elke weg rijden. Samen zijn het er tien."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: reken uit hoe lang de zevende doet op elk van de twee wegen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 3. Bij c en d: wat staat er niet in de twee formules van het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kies iets wat je vandaag hebt gebruikt. Wie was er in de buurt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Reken per weg: aantal auto's keer de reistijd. Tel de twee op."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Begin met 3 auto's: 3 keer de tijd in de woonstraat, plus 7 keer die op de hoofdweg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.2 Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.2 Automatisering: wat gebeurt er met ons werk?"
+        }
+      ],
+      "path": "/les/Q1.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.1 Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad Q1.1: Winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad Q1.1: Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je zoekt uit wie voordeel en wie last heeft van nieuwe techniek, en hoe dat komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf bij elke groep of die wint of verliest, en wat."
+        },
+        {
+          "kind": "removed",
+          "text": "Bestuurders met de app: .................................................................."
+        },
+        {
+          "kind": "removed",
+          "text": "Bestuurders zonder de app: ................................................................"
+        },
+        {
+          "kind": "removed",
+          "text": "Bewoners van de woonstraat: ................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf drie groepen op die iets van de app merken. Schrijf erbij of ze winnen of verliezen, en wat."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een bedrijf zet deelsteps (steps die je met een app huurt) bij het station. Je pakt er een met een app en zet hem neer waar je wilt."
+        },
+        {
+          "kind": "added",
+          "text": "Een bedrijf zet deelsteps (steps die je met een app huurt) bij het station. Je rijdt ermee en zet hem neer waar je wilt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. De eerste rij staat er al."
+        },
+        {
+          "kind": "added",
+          "text": "Woorden. Voor een bedoeld effect is de techniek gemaakt. Een neveneffect komt erbij, zonder dat iemand dat wilde. Een keten is een rij gevolgen met \"dus\" ertussen. Elk deel heet een schakel."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Zet in de lege rijen twee groepen die niet op de step rijden, en vul de rij in."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "voetgangers"
+        },
+        {
+          "kind": "removed",
+          "text": "de gemeente"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 6: kies zelf een techniek (huiswerk)"
+        },
+        {
+          "kind": "removed",
+          "text": "Kies een app, apparaat of dienst uit je eigen dag. Schrijf in je schrift:"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: kies zelf een techniek"
+        },
+        {
+          "kind": "added",
+          "text": "Maak deze opdracht thuis. Kies een app, apparaat of dienst uit je eigen dag. Schrijf in je schrift:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7: hoeveel auto's mogen erdoor? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "De gemeente wil een grens: hoogstens zoveel auto's per ochtend door de woonstraat. Gebruik het model uit opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Reken uit hoeveel minuten de tien bestuurders samen rijden bij 0, bij 3 en bij 6 auto's in de woonstraat."
+        },
+        {
+          "kind": "added",
+          "text": "..........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Kies zelf een grens. Verdedig je keuze tegenover een bestuurder en tegenover een bewoner."
+        },
+        {
+          "kind": "added",
+          "text": "..........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "..........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk in de simulatie naar beide wegen. Voor wie verandert daar iets?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Vergelijk voor elke groep het begin met het eind. Wat is er veranderd?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Stel je de stoep bij het station voor. Wie komt daar op een dag langs?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Vraag bij elk effect: heeft het bedrijf de step hiervoor gemaakt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Stel je een straat met betaald parkeren voor. Wie komt daar allemaal?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Wat heb je nodig om de app te gebruiken? Wie heeft dat niet?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Begin je keten met: de automaten gaan weg, dus ..."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Wat doen klasgenoten in een groepschat, behalve huiswerk delen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Wie heeft met de klas te maken, maar zit niet in de chat?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Tel eerst hoeveel auto's op elke weg rijden. Samen zijn het er tien."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: reken uit hoe lang de zevende doet op elk van de twee wegen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 3. Bij c en d: wat staat er niet in de twee formules van het model?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kies iets wat je vandaag hebt gebruikt. Wie was er in de buurt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Reken per weg: aantal auto's keer de reistijd. Tel de twee op."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Begin met 3 auto's: 3 keer de tijd in de woonstraat, plus 7 keer die op de hoofdweg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.2 Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.2 Automatisering: wat gebeurt er met ons werk?"
+        }
+      ],
+      "path": "/les/Q1.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.2 Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.2 Automatisering: wat gebeurt er met ons werk?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden Q1.2: Werk en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden Q1.2: Automatisering: wat gebeurt er met ons werk?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Ja. Geef alle zes 50% en neem als drempel 50%: alle zes zijn in gevaar, en gemiddeld kan 50% van de uren."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) 35%. Drie beroepen moeten minstens 70% hebben. Zet de andere drie op 0%: (70 + 70 + 70 + 0 + 0 + 0) : 6 = 35."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Beide kunnen, met een reden. Het aantal beroepen zegt hoeveel soorten werk geraakt worden, het gemiddelde hoeveel uren. Een goed antwoord noemt wat het gekozen getal verzwijgt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.1 Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
+        }
+      ],
+      "path": "/les/Q1.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.2 Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.2 Automatisering: wat gebeurt er met ons werk?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden Q1.2: Werk en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden Q1.2: Automatisering: wat gebeurt er met ons werk?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Ja. Geef alle zes 50% en neem als drempel 50%: alle zes zijn in gevaar, en gemiddeld kan 50% van de uren."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) 35%. Drie beroepen moeten minstens 70% hebben. Zet de andere drie op 0%: (70 + 70 + 70 + 0 + 0 + 0) : 6 = 35."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Beide kunnen, met een reden. Het aantal beroepen zegt hoeveel soorten werk geraakt worden, het gemiddelde hoeveel uren. Een goed antwoord noemt wat het gekozen getal verzwijgt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.1 Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
+        }
+      ],
+      "path": "/les/Q1.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.2 Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.2 Automatisering: wat gebeurt er met ons werk?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.1 Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.3 Nieuws, bubbels en democratie"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.3 Nieuws, filterbubbels en democratie"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voor de les. De les is op papier, zonder computer; alleen jij bedient slide 6 en 14. Een rekenmachine mag. De les bouwt op winnaar, verliezer en neveneffect uit Q1.1 en op kan en vinden uit F2.1. Alle getallen zijn voorbeeldgetallen, behalve de twee onderzoeken op slide 13. De economie als geheel (inflatie, belasting) en voorspellen (Q1.4) komen niet aan bod."
+        },
+        {
+          "kind": "added",
+          "text": "Voor de les. De les is op papier, zonder computer; alleen jij bedient slide 6 en 14. Een rekenmachine mag. De les bouwt op winnaar, verliezer en neveneffect uit Q1.1 (de routeapp) en op kan en vinden uit F2.1 (de les over contact). Alle getallen zijn voorbeeldgetallen, behalve de twee onderzoeken op slide 13. De economie als geheel (inflatie, belasting) en voorspellen (Q1.4) komen niet aan bod."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling. Slide 6 en 14 zijn interactief: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 6 dient doel 1 en slide 14 doel 3."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 4, gevouwen zodat alleen opdracht 1 te zien is. De rest gaat open bij slide 16. De hints staan achteraan. Slide 6 en 14 zijn interactief: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 6 dient doel 1 en slide 14 doel 3."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Acht balken. Ik tel nog niet. Eerst beslis ik wanneer een beroep 'in gevaar' is.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Drempel 30%: in gevaar als minstens 30% van de uren kan. Gele balken: kassamedewerker, magazijnmedewerker, administratief medewerker, bezorger. Vier van acht, dus 50%.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Drempel 50%. De bezorger valt af: drie van acht, 37,5%.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Drempel 70%. Alleen de kassamedewerker: één van acht, 12,5%.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Of ik tel niet de beroepen maar de uren. Alle balken opgeteld is 270, gedeeld door 8 is 33,75: ongeveer 34%.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "De ja-neevragen stel je alleen als minder dan 80% het goed had."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 10 Hoeveel procent van Noors uren neemt de kassa over? C (28%) 1 Slide 9 opnieuw met andere getallen: 6 van 24 uur is 25%"
+        },
+        {
+          "kind": "added",
+          "text": "1 10 Kok, 30 uur, 10 uur snijden. Een machine neemt 6 uur over. Welk deel? C (20%) 1 Slide 9 opnieuw met andere getallen: 12 van 40 uur is 30%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 16 Welk deel van de uren neemt de uitleenpaal over? 22% 1 Opdracht 2 nog eens klassikaal; maak het zelfstandig werken korter"
+        },
+        {
+          "kind": "added",
+          "text": "4 16 Welk deel van de uren neemt de uitleenpaal over? 22% 1 Een tuinman werkt 40 uur, een robot neemt 10 uur maaien over (25%); maak het zelfstandig werken korter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A (10%): schrijft het aantal uren als procent. B (33%): rekent 12 van 36, de hele taak in plaats van wat de kassa overneemt. D (83%): deelt verkeerd (10 van 12). Vraag: \"Welk getal staat bovenaan, welk onderaan?\""
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1, A (6%): schrijft het aantal uren als procent. B (33%): rekent 10 van 30, de hele taak in plaats van wat de machine overneemt. D (80%): rekent het deel dat overblijft. Vraag: \"Welk getal staat bovenaan, welk onderaan?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16, 5 minuten: werkblad opdracht 2. Doe 2a voor met de drie stappen uit het kader: 10 min 2 is 8 uur. Laat 2b in tweetallen maken (1 minuut): welke uitkomst kies je als directeur, en wie verliest? Bij 2c schrijft iedereen het percentage op het wisbordje (controle 4)."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 16, 5 minuten: werkblad opdracht 2. Doe 2a voor: 10 min 2 is 8 uur. Reken het percentage niet voor, dat is 2c. Laat 2b in tweetallen maken (1 minuut): welke uitkomst kies je als directeur, en wie verliest? Bij 2c schrijft iedereen het percentage op het wisbordje (controle 4)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1712 min Begin pas als moment 3 en 4 goed gingen; doe anders eerst opdracht 2c klassikaal. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Opdracht 6.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1712 min Begin pas als moment 3 en 4 goed gingen; doe anders eerst klassikaal de tuinman van moment 4. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 7.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 (extra) Getallen bedenken bij drempel en gemiddelde wie klaar is wie klaar is 8 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6 alvast beginnen."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 7, spelen met drempel en gemiddelde."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.1 Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
+        }
+      ],
+      "path": "/les/Q1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.2 Werk, economie en automatisering"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.2 Automatisering: wat gebeurt er met ons werk?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.1 Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.3 Nieuws, bubbels en democratie"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.3 Nieuws, filterbubbels en democratie"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voor de les. De les is op papier, zonder computer; alleen jij bedient slide 6 en 14. Een rekenmachine mag. De les bouwt op winnaar, verliezer en neveneffect uit Q1.1 en op kan en vinden uit F2.1. Alle getallen zijn voorbeeldgetallen, behalve de twee onderzoeken op slide 13. De economie als geheel (inflatie, belasting) en voorspellen (Q1.4) komen niet aan bod."
+        },
+        {
+          "kind": "added",
+          "text": "Voor de les. De les is op papier, zonder computer; alleen jij bedient slide 6 en 14. Een rekenmachine mag. De les bouwt op winnaar, verliezer en neveneffect uit Q1.1 (de routeapp) en op kan en vinden uit F2.1 (de les over contact). Alle getallen zijn voorbeeldgetallen, behalve de twee onderzoeken op slide 13. De economie als geheel (inflatie, belasting) en voorspellen (Q1.4) komen niet aan bod."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling. Slide 6 en 14 zijn interactief: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 6 dient doel 1 en slide 14 doel 3."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 4, gevouwen zodat alleen opdracht 1 te zien is. De rest gaat open bij slide 16. De hints staan achteraan. Slide 6 en 14 zijn interactief: bedien ze in het venster dat de klas ziet, niet in de presentatorweergave. Slide 6 dient doel 1 en slide 14 doel 3."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Acht balken. Ik tel nog niet. Eerst beslis ik wanneer een beroep 'in gevaar' is.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Drempel 30%: in gevaar als minstens 30% van de uren kan. Gele balken: kassamedewerker, magazijnmedewerker, administratief medewerker, bezorger. Vier van acht, dus 50%.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Drempel 50%. De bezorger valt af: drie van acht, 37,5%.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Drempel 70%. Alleen de kassamedewerker: één van acht, 12,5%.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Of ik tel niet de beroepen maar de uren. Alle balken opgeteld is 270, gedeeld door 8 is 33,75: ongeveer 34%.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "De ja-neevragen stel je alleen als minder dan 80% het goed had."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 10 Hoeveel procent van Noors uren neemt de kassa over? C (28%) 1 Slide 9 opnieuw met andere getallen: 6 van 24 uur is 25%"
+        },
+        {
+          "kind": "added",
+          "text": "1 10 Kok, 30 uur, 10 uur snijden. Een machine neemt 6 uur over. Welk deel? C (20%) 1 Slide 9 opnieuw met andere getallen: 12 van 40 uur is 30%"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 16 Welk deel van de uren neemt de uitleenpaal over? 22% 1 Opdracht 2 nog eens klassikaal; maak het zelfstandig werken korter"
+        },
+        {
+          "kind": "added",
+          "text": "4 16 Welk deel van de uren neemt de uitleenpaal over? 22% 1 Een tuinman werkt 40 uur, een robot neemt 10 uur maaien over (25%); maak het zelfstandig werken korter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A (10%): schrijft het aantal uren als procent. B (33%): rekent 12 van 36, de hele taak in plaats van wat de kassa overneemt. D (83%): deelt verkeerd (10 van 12). Vraag: \"Welk getal staat bovenaan, welk onderaan?\""
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1, A (6%): schrijft het aantal uren als procent. B (33%): rekent 10 van 30, de hele taak in plaats van wat de machine overneemt. D (80%): rekent het deel dat overblijft. Vraag: \"Welk getal staat bovenaan, welk onderaan?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16, 5 minuten: werkblad opdracht 2. Doe 2a voor met de drie stappen uit het kader: 10 min 2 is 8 uur. Laat 2b in tweetallen maken (1 minuut): welke uitkomst kies je als directeur, en wie verliest? Bij 2c schrijft iedereen het percentage op het wisbordje (controle 4)."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 16, 5 minuten: werkblad opdracht 2. Doe 2a voor: 10 min 2 is 8 uur. Reken het percentage niet voor, dat is 2c. Laat 2b in tweetallen maken (1 minuut): welke uitkomst kies je als directeur, en wie verliest? Bij 2c schrijft iedereen het percentage op het wisbordje (controle 4)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1712 min Begin pas als moment 3 en 4 goed gingen; doe anders eerst opdracht 2c klassikaal. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Opdracht 6.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1712 min Begin pas als moment 3 en 4 goed gingen; doe anders eerst klassikaal de tuinman van moment 4. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 7.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 (extra) Getallen bedenken bij drempel en gemiddelde wie klaar is wie klaar is 8 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6 alvast beginnen."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 7, spelen met drempel en gemiddelde."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.1 Elke techniek heeft winnaars en verliezers"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.1 Wie wint en wie verliest bij nieuwe techniek?"
+        }
+      ],
+      "path": "/les/Q1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
