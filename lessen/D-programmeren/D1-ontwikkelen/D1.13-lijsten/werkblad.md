@@ -1,6 +1,8 @@
-# Werkblad D1.13: Lijsten, veel waarden onder één naam
+# Werkblad D1.13: Lijsten: veel waarden in één variabele
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je leert veel waarden onder één naam bewaren en er precies één opvragen.
 
 ## Opdracht 1: het cijfer met dat nummer
 
@@ -15,7 +17,7 @@ cijfer5 = 9
 nummer = int(input("Welk cijfer? "))
 ```
 
-**a.** Maak het programma af met wat je al kent. Bij nummer 1 print het `cijfer1`, bij nummer 2 `cijfer2`, enzovoort. Schrijf de eerste twee keuzes uit en zet daarna puntjes.
+**a.** Maak het programma af met wat je al kent. Bij nummer 1 print het `cijfer1`, bij nummer 2 `cijfer2`, enzovoort. Schrijf de regels voor nummer 1 en nummer 2 helemaal uit, met `if` en `elif`. Zet daarna puntjes.
 
 ```python
 ..............................................................................
@@ -186,7 +188,7 @@ print(cijfers[nummer])
 
 **c.** Verander één regel, zodat nummer 1 het eerste cijfer geeft en nummer 5 het laatste.
 
-**d.** Typ nu 6. Zet een `if` in het programma, zodat het bij een nummer dat niet bestaat `Dat nummer bestaat niet.` print en geen foutmelding geeft. Gebruik `len(cijfers)`, zodat het ook klopt als de lijst langer wordt.
+**d.** Zet een `if` in het programma, zodat het bij een nummer dat niet bestaat `Dat nummer bestaat niet.` print. Gebruik `len(cijfers)`, zodat het ook klopt als de lijst langer wordt. Test met 6 en met 0: bij allebei moet die zin komen.
 
 **e.** (vwo) Haal de `if` van d even weg en typ 0. Je krijgt geen foutmelding. Wat krijg je wel? ..........
 
@@ -232,7 +234,7 @@ print(p)
 
 **f.** Teken het geheugen opnieuw.
 
-In D1.12 zag je dat een functie een vakje van het hoofdprogramma niet kan veranderen.
+In D1.12 zag je: `punten = 10` in een functie verandert het vakje `punten` van het hoofdprogramma niet. Hier staat er een index bij.
 
 ```python
 def maak_nul(lijst):
@@ -251,7 +253,7 @@ print(punten)
 
 ## Opdracht 7: turven met een lijst
 
-Dit programma gooit zestig keer met een dobbelsteen en turft hoe vaak elk aantal ogen valt. De regel met `random.randint(1, 6)` ken je uit het raadspel: die levert een willekeurig geheel getal van 1 tot en met 6.
+Dit programma gooit zestig keer met een dobbelsteen en turft hoe vaak elk aantal ogen valt. De lijst heeft zes vakjes: één voor elke kant van de dobbelsteen. De regel met `random.randint(1, 6)` ken je uit het raadspel: die levert een willekeurig geheel getal van 1 tot en met 6.
 
 ```python
 import random
@@ -290,3 +292,27 @@ print(tellers)
 **i.** (vwo) Wat gebeurt er als je er maar één verandert?
 
 ..............................................................................
+
+**j.** (extra) Gooi 6000 keer met twee dobbelstenen en turf de som van de twee. Welke som valt het vaakst? Leg uit waarom.
+
+..............................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat doet je programma als `nummer` gelijk is aan 1? Dat kan met `if`.
+- **Opdracht 1, hint 2.** Begin met `if nummer == 1:` en daaronder `print(cijfer1)`. De volgende keuze begint met `elif`.
+- **Opdracht 2, hint 1.** Teken de vakjes en zet de index eronder. Begin bij 0.
+- **Opdracht 2, hint 2.** Staat er een som tussen haakjes? Reken die eerst uit met de lijst van dat moment.
+- **Opdracht 3, hint 1.** Schrijf boven elke dag zijn index. De eerste krijgt 0.
+- **Opdracht 3, hint 2.** Bij d: reken eerst `len(dagen)` uit en haal daar 1 van af.
+- **Opdracht 4, hint 1.** Bij c: welke index heeft het eerste element? En hoe vind je de laatste met `len`?
+- **Opdracht 4, hint 2.** Bij d: bewaar het antwoord van `int(input(...))` in `aantal`. Waar gebruik je dat?
+- **Opdracht 5, hint 1.** Vergelijk het nummer dat je typt met de index die je nodig hebt.
+- **Opdracht 5, hint 2.** Bij d: welke nummers zijn goed? Schrijf de kleinste en de grootste op.
+- **Opdracht 6, hint 1.** Bij a: schrijf je eerste idee op, ook als je twijfelt. Bij b zie je of het klopt.
+- **Opdracht 6, hint 2.** Bij c: lees het kader onder b. Teken een naam als een naamkaartje met een lijntje naar de vakjes.
+- **Opdracht 7, hint 1.** Bij a: reken eerst `worp - 1` uit. Welk vakje van de lijst hoort bij die uitkomst?
+- **Opdracht 7, hint 2.** Bij j: welke sommen kun je met twee dobbelstenen gooien? Zoveel vakjes heb je nodig.
+- **Opdracht 7, hint 3.** Bij j: in welk vakje tel je de kleinste som? Hoe kom je van de som bij die index?
