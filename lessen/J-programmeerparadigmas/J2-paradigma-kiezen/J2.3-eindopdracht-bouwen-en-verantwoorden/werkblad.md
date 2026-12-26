@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je bouwt zelf een programma en legt uit waarom je het zo hebt aangepakt.
+
 ## De opdracht
 
 Je kiest een probleem, bouwt een programma en legt uit waarom je dat paradigma koos. Je levert vier dingen in:
@@ -9,7 +11,7 @@ Je kiest een probleem, bouwt een programma en legt uit waarom je dat paradigma k
 1. **De kern**: het programma, in het paradigma dat bij je probleem past.
 2. **Een tweede versie** in een ander paradigma: havo van één functie of methode, vwo van de kern. Minstens één van de twee versies is functioneel of objectgeoriënteerd.
 3. **De verantwoording**: havo één pagina, vwo anderhalve pagina. Zie "De verantwoording" verderop.
-4. **De tests**: in een eigen bestand of onder aan je programma, met de uitkomsten erbij.
+4. **De tests**: in een eigen bestand of onder aan je programma, met de uitkomsten erbij. Een randgeval is een test op de grens, zoals een lege lijst.
 
 | | Havo | Vwo |
 | --- | --- | --- |
@@ -112,6 +114,8 @@ Eisen voor de kern:
 
 ## Het planblad (mijlpaal 1)
 
+Ja bij vraag 1 past bij objectgeoriënteerd, bij vraag 2 bij functioneel, bij vraag 3 bij imperatief.
+
 | | Jouw plan |
 | --- | --- |
 | **1 Probleem** (letter en één zin) | |
@@ -138,7 +142,7 @@ Schrijf in deze volgorde, in je eigen woorden.
 
 1. **Het probleem.** Wat moet het programma doen? Welke van de drie vragen was ja, en waarom?
 2. **Mijn keuze.** Ik kies ...  omdat ...
-3. **Twee criteria.** Kies er twee van begrijpelijk, wijzigbaar en testbaar. Zeg per criterium waarom je keuze goed past.
+3. **Twee criteria.** Kies er twee van begrijpelijk, wijzigbaar en testbaar. Zeg per criterium waarom je keuze goed past. Begrijpelijk: leest een ander het snel? Wijzigbaar: hoeveel moet je aanpassen? Testbaar: kun je een deel apart testen?
 4. **Het nadeel.** Wat kost je keuze? Wat gaat er lastiger?
 5. **Het alternatief.** Welk ander paradigma kon ook? Wat zou dat hebben gekost of opgeleverd?
 6. **Het bewijs.** Hoeveel tests, en wat laten ze zien? Bij de tweede versie: wat is er gelijk gebleven, wat veranderde, hoeveel regels?
@@ -180,6 +184,10 @@ Cijfer = 1 + 9 × (punten : 100). Hoe zwaar het cijfer meetelt, staat in het PTA
 2. Code en tekst van iemand anders of van een AI-hulp neem je niet over. Een kort stukje dat je hebt gevonden (hoogstens vijf regels) mag alleen met de bron in je logboek.
 3. In het gesprek leg je uit wat je hebt gebouwd. Wie dat kan, heeft het zelf gemaakt.
 
+## Klaar met alles? (extra)
+
+Bedenk een nieuwe eis waarbij je tweede versie het wint van je kern. Voer hem in allebei door en tel de aangepaste regels. Bestaat zo'n eis niet? Leg uit waarom.
+
 ## Logboek
 
 | Datum | Wat ik deed | Hoe lang | Wat ik thuis doe |
@@ -188,3 +196,14 @@ Cijfer = 1 + 9 × (punten : 100). Hoe zwaar het cijfer meetelt, staat in het PTA
 | | | | |
 | | | | |
 | | | | |
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Planblad, hint 1.** Kijk bij je probleem: wat moet het programma onthouden nadat er iets gebeurd is?
+- **Planblad, hint 2.** Onthoudt het programma niets? Kijk dan of de gegevens door een reeks bewerkingen gaan.
+- **Programma, hint 1.** Begin met de gegevens en eis 1. Test die voordat je aan eis 2 begint.
+- **Programma, hint 2.** Schrijf één functie of klasse, roep hem aan en print de uitkomst. Vergelijk met wat jij verwacht.
+- **Verantwoording, hint 1.** Weet je geen nadeel? Vraag je af wat iemand zegt die anders zou kiezen.
+- **Klaar met alles, hint 1.** Denk aan een eis met nieuwe soorten dingen, of met een nieuwe bewerking op alle gegevens.

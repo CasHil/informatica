@@ -12,7 +12,7 @@
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | J2.2 Practicum: een programma omzetten naar een ander paradigma |
 | **Volgende les** | geen: dit is de laatste les van het thema Programmeerparadigma's |
-| **Voorkennis** | de drie paradigma's en wat er verandert en waar de regel woont (J1.7); de drie vragen, de drie criteria begrijpelijk, wijzigbaar en testbaar, de keuzekaart en zwakke argumenten (J2.1); omzetten met het vangnet, mijlpalen, de vergelijking in vier zinnen en de wijzigingstest (J2.2); functioneel, objectgeoriënteerd en recursie (J1.2 tot en met J1.6); testen met gewone gevallen en randgevallen (D2.3, D1.9); lijst van dictionaries (D1.17) |
+| **Voorkennis** | de drie paradigma's en wat er verandert en waar de regel staat (J1.7); de drie vragen, de drie criteria begrijpelijk, wijzigbaar en testbaar, de keuzekaart en zwakke argumenten (J2.1); omzetten met het vangnet, mijlpalen, de vergelijking in vier zinnen en de wijzigingstest (J2.2); functioneel, objectgeoriënteerd en recursie (J1.2 tot en met J1.6); testen met gewone gevallen en randgevallen (D2.3, D1.9); lijst van dictionaries (D1.17) |
 
 **Dit is de startles van de eindopdracht.** In 50 minuten krijgt de klas de opdracht, de beoordeling en een plan dat je aftekent, en begint ze aan de code. Het meeste werk gebeurt thuis. Wie mijlpaal 3 van J2.2 niet haalde, bespreekt eerst met je wat er is omgezet, voordat je mijlpaal 1 aftekent. Hoe zwaar het cijfer meetelt, staat in het PTA van je school. Het beoordelingsmodel staat bij slide 9.
 
@@ -33,7 +33,7 @@ De doelen komen op slide 5, na de vergelijking van twee verantwoordingen: de kla
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over een zwakke keuze | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 en 4 | Twee verantwoordingen naast elkaar | Kiest in tweetallen de betere, zegt waarom |
 | 0:11 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
-| 0:12 | Uitleg: de opdracht | 6 en 7 | Drie onderdelen, één regel, vijf problemen | Leest het werkblad mee |
+| 0:12 | Uitleg: de opdracht | 6 en 7 | Deelt het werkblad uit: vier dingen, één regel, vijf problemen | Leest mee |
 | 0:15 | Controle 1 | 8 | Wisbordvraag over wat erin moet | Schrijft een letter op |
 | 0:17 | Uitleg: de beoordeling | 9 | Zeven onderdelen | Leest mee |
 | 0:20 | Controle 2 | 10 | Wisbordvraag over het niveau zonder nadeel | Schrijft een letter op |
@@ -61,7 +61,7 @@ Vraag daarna: "Wat is er nog meer zwak aan deze zin?" ("sneller" zonder meting).
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 en 4 | Een goede verantwoording heeft vijf dingen | Het beoordelingsmodel |
-| 1 | 6 en 7 | Drie onderdelen; minstens één versie is niet imperatief | Een "juist" paradigma per probleem |
+| 1 | 6 en 7 | Vier dingen inleveren; minstens één versie is niet imperatief | Een "juist" paradigma per probleem |
 | 2 | 9 | Zeven onderdelen; de afweging en de werking tellen het zwaarst | De niveaus per onderdeel (werkblad) |
 | 3 | 11 | Een plan: probleem, drie vragen, keuze, nadeel en alternatief, uren | Een planningstool |
 
@@ -74,7 +74,7 @@ Vraag daarna: "Wat is er nog meer zwak aan deze zin?" ("sneller" zonder meting).
 
 Zeg erbij: "Beide programma's werken even goed. Het verschil zit alleen in de verantwoording."
 
-**Slides 6 en 7, 3 minuten.** De drie onderdelen: de kern, een tweede versie, een verantwoording met tests. De regel: minstens één versie is functioneel of objectgeoriënteerd. Imperatief kan het best passen, als de tweede versie dat niet is. Bij de vijf problemen: het paradigma volgt uit de drie vragen; bij C en E zijn er twee verdedigbaar. Een eigen idee mag, na jouw goedkeuring.
+**Slides 6 en 7, 3 minuten.** Deel nu het werkblad uit. Vier dingen: de kern, een tweede versie, een verantwoording en tests. De regel: minstens één versie is functioneel of objectgeoriënteerd. Imperatief kan het best passen, als de tweede versie dat niet is. Bij de vijf problemen: het paradigma volgt uit de drie vragen; bij C en E zijn er twee verdedigbaar. Een eigen idee mag, na jouw goedkeuring.
 
 **Slide 9, 3 minuten.** Zeven onderdelen, samen 100 punten, elk op niveau 0 tot en met 3; niveau 2 is wat je van iedereen verwacht. Zeg: "Alles op niveau 2 is een 7,0." De afweging en de werking tellen het zwaarst. Noem ook het gesprek (onderdeel 7) en de regels over eigen werk; zeg of een AI-hulp mag.
 
@@ -98,13 +98,7 @@ Punten per onderdeel zijn het aantal punten maal het niveau, gedeeld door 3. Het
 
 **Slide 11, 6 minuten.** Het plan voor een sportclub (niet in het menu), één klik per regel van het planblad.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst het probleem in één zin: een sportclub houdt leden en hun aanwezigheid bij." |
-| 2 | "Blijft er iets bestaan dat verandert? Ja: elk lid heeft een aanwezigheid die groeit. Een reeks bewerkingen? Niet vooral. Een vaste volgorde? Nee." |
-| 3 | "Dus objectgeoriënteerd, omdat elk lid een toestand heeft." |
-| 4 | "Wat kost het? Meer regels vooraf. Alternatief: imperatief, met een lijst van dictionaries, maar dan staan de regels verspreid. Zonder nadeel haal ik hoogstens niveau 1." |
-| 5 | "Ik heb drie uur. Uur 1 de kern met tests, uur 2 de tweede versie, uur 3 de verantwoording en de controle. De kern laat ik zien bij mijlpaal 2." |
+De zinnen per klik staan in de notities.
 
 Werk het sportclubprobleem niet verder uit: de klas heeft een eigen probleem.
 
@@ -114,7 +108,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Wat moet er minstens in je werk zitten? | C (twee versies van één onderdeel) | 2 | Lees de drie onderdelen van slide 6 voor en wijs ze aan op het werkblad |
+| 1 | 8 | Wat moet er minstens in je werk zitten? | C (twee versies van één onderdeel) | 2 | Lees de vier onderdelen van slide 6 voor en wijs ze aan op het werkblad |
 | 2 | 10 | Geen nadeel: welk niveau? | B (hoogstens niveau 1) | 2 | Lees onderdeel 2 op het werkblad voor |
 | 3 | 12 | Welk plan past in drie uur? | D | 3 | Vul de uren van het planblad samen in |
 | 4 | 13 | Probleem, drie vragen en paradigma | Een paradigma dat uit de drie vragen volgt | 1 | Doe het planblad voor één probleem klassikaal |
@@ -135,7 +129,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 14, 9 minuten.** Begin pas als moment 3 en 4 goed gingen en mijlpaal 1 is afgetekend. Iedereen zet de gegevens in een programma, schrijft de eerste functie of klasse en één test. De eerste twee minuten werkt iedereen zonder hulp (dat is ook de tijd voor het opstarten); daarna eerst de buur, dan jij. Wie klaar is, schrijft een tweede test. Wat niet af is, is huiswerk.
+**Slide 14, 9 minuten.** Begin pas als moment 3 en 4 goed gingen en mijlpaal 1 is afgetekend. Iedereen zet de gegevens in een programma, schrijft de eerste functie of klasse en één test. De eerste twee minuten werkt iedereen zonder hulp (dat is ook de tijd voor het opstarten); daarna eerst een hint achter op het werkblad, dan de buur, dan jij. Wie klaar is, schrijft een tweede test. Wat niet af is, is huiswerk.
 
 Wie bij moment 3 of 4 fout had, maakt eerst met jou het planblad af. Vraag tijdens het rondlopen: "Hoe controleer je dat je eerste functie klopt?"
 
@@ -148,6 +142,8 @@ Wie bij moment 3 of 4 fout had, maakt eerst met jou het planblad af. Vraag tijde
 | De verantwoording | 40 minuten | 50 minuten |
 | Controle en inleveren | 10 minuten | 15 minuten |
 | **Totaal** | **3 uur** | **ongeveer 4 uur** |
+
+Wie thuis geen computer heeft, werkt op school; spreek bij mijlpaal 1 af wanneer.
 
 **Mijlpalen.** De school bepaalt de data; zet ze op het werkblad en noem ze bij het exit-ticket.
 
@@ -193,7 +189,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling; de leerling bewaart het en levert het met het werk in.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, uitdelen bij slide 6 (eerder verklapt het de ontdekking); de leerling bewaart het en levert het met het werk in.
 - Wisbordjes en stiften, de klassenlijst voor de parafen, briefjes voor het exit-ticket, de inleverdata.
 - Computers met Python 3.11 of nieuwer; thuis ook Python (bijvoorbeeld Thonny).
 - Slide 3 is interactief en werkt met klikken. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
