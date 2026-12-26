@@ -1,0 +1,1337 @@
+{
+  "version": 3,
+  "sha": "7b06bc2e872467942cf2aac1130b19747adc53e3",
+  "baseSha": "f4541887415b4c759d42302650de7d46184ce477",
+  "preview": "https://pr-217.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of M1.1 opens with what the student learns",
+      "path": "/les/M1.1/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je laat een kleine computer iets doen als jij op een knop drukt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je laat een kleine computer iets doen als jij op een knop drukt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Physical computing"
+        },
+        {
+          "kind": "added",
+          "text": "Wat heeft een schuifdeur met een rookmelder te maken?"
+        }
+      ],
+      "path": "/dia/M1.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Physical computing"
+        },
+        {
+          "kind": "added",
+          "text": "Wat heeft een schuifdeur met een rookmelder te maken?"
+        }
+      ],
+      "path": "/dia/M1.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Physical computing"
+        },
+        {
+          "kind": "added",
+          "text": "Wat heeft een schuifdeur met een rookmelder te maken?"
+        }
+      ],
+      "path": "/dia/M1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Physical computing"
+        },
+        {
+          "kind": "added",
+          "text": "Wat heeft een schuifdeur met een rookmelder te maken?"
+        }
+      ],
+      "path": "/dia/M1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van de wereld naar een getal"
+        },
+        {
+          "kind": "removed",
+          "text": "Sensoren"
+        },
+        {
+          "kind": "added",
+          "text": "Sensoren: meten met een computer"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe donker is donker genoeg voor een lamp?"
+        }
+      ],
+      "path": "/dia/M1.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van de wereld naar een getal"
+        },
+        {
+          "kind": "removed",
+          "text": "Sensoren"
+        },
+        {
+          "kind": "added",
+          "text": "Sensoren: meten met een computer"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe donker is donker genoeg voor een lamp?"
+        }
+      ],
+      "path": "/dia/M1.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van de wereld naar een getal"
+        },
+        {
+          "kind": "removed",
+          "text": "Sensoren"
+        },
+        {
+          "kind": "added",
+          "text": "Sensoren: meten met een computer"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe donker is donker genoeg voor een lamp?"
+        }
+      ],
+      "path": "/dia/M1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van de wereld naar een getal"
+        },
+        {
+          "kind": "removed",
+          "text": "Sensoren"
+        },
+        {
+          "kind": "added",
+          "text": "Sensoren: meten met een computer"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe donker is donker genoeg voor een lamp?"
+        }
+      ],
+      "path": "/dia/M1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "Physical computing: een computer die voelt en beweegt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sensoren: van de wereld naar een getal"
+        },
+        {
+          "kind": "added",
+          "text": "Sensoren: meten met een computer"
+        }
+      ],
+      "path": "/domein/m/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "Physical computing: een computer die voelt en beweegt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sensoren: van de wereld naar een getal"
+        },
+        {
+          "kind": "added",
+          "text": "Sensoren: meten met een computer"
+        }
+      ],
+      "path": "/domein/m/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M1.1 Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "M1.1 Physical computing: een computer die voelt en beweegt"
+        }
+      ],
+      "path": "/les/L3.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M1.1 Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "M1.1 Physical computing: een computer die voelt en beweegt"
+        }
+      ],
+      "path": "/les/L3.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M1.1 Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "M1.1 Physical computing: een computer die voelt en beweegt"
+        }
+      ],
+      "path": "/les/L3.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M1.1 Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "M1.1 Physical computing: een computer die voelt en beweegt"
+        }
+      ],
+      "path": "/les/L3.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M1.1 Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "M1.1 Physical computing: een computer die voelt en beweegt"
+        }
+      ],
+      "path": "/les/L3.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M1.1 Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "M1.1 Physical computing: een computer die voelt en beweegt"
+        }
+      ],
+      "path": "/les/L3.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M1.1 Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "M1.1 Physical computing: een computer die voelt en beweegt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden M1.1: Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden M1.1: Physical computing: een computer die voelt en beweegt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (T1) Bij knop A verschijnt het blije gezicht. In de simulatie staat er dan display: HAPPY."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Eigen antwoord. Controleer dat x en y van 0 tot en met 4 gaan en de helderheid van 0 tot en met 9. Anders volgt een foutmelding (in de simulatie ValueError; op de micro:bit kan de melding anders luiden: nakijken). Een blij gezicht staat bijvoorbeeld op (1,1), (3,1), (0,3), (1,4), (2,4), (3,4) en (4,3)."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Eigen antwoord. Controleer dat x en y van 0 tot en met 4 gaan en de helderheid van 0 tot en met 9. Anders volgt een foutmelding (ValueError, in de simulatie en op de micro:bit). Een blij gezicht staat bijvoorbeeld op (1,1), (3,1), (0,3), (1,4), (2,4), (3,4) en (4,3)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(R, doel 2) Sensor: bijvoorbeeld knop A, knop B, temperatuur, licht, versnelling of kompas. Actuator: de 25 lampjes of (v2) de luidspreker. Veelgemaakte fouten: twee sensoren noemen, de pinnen of \"de micro:bit zelf\" noemen, of de luidspreker op een v1."
+        },
+        {
+          "kind": "added",
+          "text": "(R, doel 2) Sensor: bijvoorbeeld knop A, knop B, temperatuur, licht, versnelling of kompas. Actuator: de 25 lampjes of (v2) de luidspreker. De lampjes van het display zijn als sensor ook goed: die meten het licht. Veelgemaakte fouten: twee sensoren noemen, de pinnen of \"de micro:bit zelf\" noemen, of de luidspreker op een v1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I)"
+        },
+        {
+          "kind": "added",
+          "text": "aan = False"
+        },
+        {
+          "kind": "added",
+          "text": "while True:"
+        },
+        {
+          "kind": "added",
+          "text": "if button_a.was_pressed():"
+        },
+        {
+          "kind": "added",
+          "text": "aan = not aan"
+        },
+        {
+          "kind": "added",
+          "text": "if aan:"
+        },
+        {
+          "kind": "added",
+          "text": "display.show(Image.HAPPY)"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "display.clear()"
+        },
+        {
+          "kind": "added",
+          "text": "sleep(100)"
+        },
+        {
+          "kind": "added",
+          "text": "Met de standaardregels van start.py gaat het gezicht aan bij 500 ms en uit bij 1500 ms."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) was_pressed() werkt: elke druk telt één keer. Met is_pressed() draait het programma aan om bij elke ronde waarin de knop nog ingedrukt is. Het gezicht gaat dan om de tiende seconde aan en uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M1.2 Sensoren: van de wereld naar een getal"
+        },
+        {
+          "kind": "added",
+          "text": "M1.2 Sensoren: meten met een computer"
+        }
+      ],
+      "path": "/les/M1.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M1.1 Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "M1.1 Physical computing: een computer die voelt en beweegt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden M1.1: Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden M1.1: Physical computing: een computer die voelt en beweegt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (T1) Bij knop A verschijnt het blije gezicht. In de simulatie staat er dan display: HAPPY."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Eigen antwoord. Controleer dat x en y van 0 tot en met 4 gaan en de helderheid van 0 tot en met 9. Anders volgt een foutmelding (in de simulatie ValueError; op de micro:bit kan de melding anders luiden: nakijken). Een blij gezicht staat bijvoorbeeld op (1,1), (3,1), (0,3), (1,4), (2,4), (3,4) en (4,3)."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Eigen antwoord. Controleer dat x en y van 0 tot en met 4 gaan en de helderheid van 0 tot en met 9. Anders volgt een foutmelding (ValueError, in de simulatie en op de micro:bit). Een blij gezicht staat bijvoorbeeld op (1,1), (3,1), (0,3), (1,4), (2,4), (3,4) en (4,3)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(R, doel 2) Sensor: bijvoorbeeld knop A, knop B, temperatuur, licht, versnelling of kompas. Actuator: de 25 lampjes of (v2) de luidspreker. Veelgemaakte fouten: twee sensoren noemen, de pinnen of \"de micro:bit zelf\" noemen, of de luidspreker op een v1."
+        },
+        {
+          "kind": "added",
+          "text": "(R, doel 2) Sensor: bijvoorbeeld knop A, knop B, temperatuur, licht, versnelling of kompas. Actuator: de 25 lampjes of (v2) de luidspreker. De lampjes van het display zijn als sensor ook goed: die meten het licht. Veelgemaakte fouten: twee sensoren noemen, de pinnen of \"de micro:bit zelf\" noemen, of de luidspreker op een v1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I)"
+        },
+        {
+          "kind": "added",
+          "text": "aan = False"
+        },
+        {
+          "kind": "added",
+          "text": "while True:"
+        },
+        {
+          "kind": "added",
+          "text": "if button_a.was_pressed():"
+        },
+        {
+          "kind": "added",
+          "text": "aan = not aan"
+        },
+        {
+          "kind": "added",
+          "text": "if aan:"
+        },
+        {
+          "kind": "added",
+          "text": "display.show(Image.HAPPY)"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "display.clear()"
+        },
+        {
+          "kind": "added",
+          "text": "sleep(100)"
+        },
+        {
+          "kind": "added",
+          "text": "Met de standaardregels van start.py gaat het gezicht aan bij 500 ms en uit bij 1500 ms."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) was_pressed() werkt: elke druk telt één keer. Met is_pressed() draait het programma aan om bij elke ronde waarin de knop nog ingedrukt is. Het gezicht gaat dan om de tiende seconde aan en uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M1.2 Sensoren: van de wereld naar een getal"
+        },
+        {
+          "kind": "added",
+          "text": "M1.2 Sensoren: meten met een computer"
+        }
+      ],
+      "path": "/les/M1.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M1.1 Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "M1.1 Physical computing: een computer die voelt en beweegt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M1.2 Sensoren: van de wereld naar een getal"
+        },
+        {
+          "kind": "added",
+          "text": "M1.2 Sensoren: meten met een computer"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit op slide 16."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dezelfde namen als op de micro:bit: sleep(ms), running_time(), button_a en button_b (is_pressed(), was_pressed(), get_presses()), display (show, scroll, clear, set_pixel, get_pixel, read_light_level), Image (HEART, HAPPY, SAD, YES, NO), temperature(), accelerometer (get_x, get_y, get_z), pin0, pin1, pin2 (read_analog, read_digital, write_analog, write_digital, set_analog_period) en music.pitch."
+        },
+        {
+          "kind": "added",
+          "text": "Dezelfde namen als op de micro:bit: sleep(ms), running_time(), button_a en button_b (is_pressed(), was_pressed(), get_presses()), display (show, scroll, clear, set_pixel, get_pixel, read_light_level), Image (HEART, HAPPY, SAD, YES, NO), temperature(), accelerometer (get_x, get_y, get_z), pin0, pin1, pin2 (read_analog, read_digital, write_analog, write_digital, set_analog_period) en music.pitch. Namen en bereiken staan zo in de documentatie (bron: BBC micro:bit MicroPython docs, https://microbit-micropython.readthedocs.io/en/v2-docs/, geraadpleegd 26 december 2026)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Dit is het hele programma. Ik zoek de sensor, het besluit en de actuator.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst zeg ik dat ik de micro:bit-dingen wil gebruiken: knoppen, lampjes en sleep.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"while True: de micro:bit moet blijven kijken. Net als de pijl terug bij de deur.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"button_a.is_pressed() is de sensor. Het antwoord is ja of nee. Met if maak ik er een besluit van.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Is hij ingedrukt, dan toon ik een blij gezicht. Dat is de actuator.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Anders maak ik het display leeg. Ook de actuator, met een andere uitvoer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"sleep(100): een tiende seconde rust. Sneller kijken is niet nodig.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Zeg bij klik 1 in één zin dat from microbit import * betekent: \"neem alle namen uit de micro:bit-bibliotheek mee\"."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Jij doet het voor: open de editor. Op de micro:bit: python.microbit.org, verbinden, \"Send to micro:bit\" (nakijken). In de simulatie: Thonny met start.py en sim_microbit.py in dezelfde map."
+        },
+        {
+          "kind": "added",
+          "text": "Jij doet het voor: open de editor. Op de micro:bit: ga naar python.microbit.org, klik op \"Send to micro:bit\" en volg de stappen op het scherm (bron hieronder bij de opstelling). In de simulatie: Thonny met start.py en sim_microbit.py in dezelfde map."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Alle tweetallen maken opdracht 1 af: eerst de rest voorspellen, dan uitvoeren en vergelijken. De een typt en zegt hardop wat er gebeurt, de ander let op fouten. Na vijf minuten wisselen ze."
+        },
+        {
+          "kind": "added",
+          "text": "Alle tweetallen maken opdracht 1 af: eerst de rest voorspellen, dan uitvoeren en vergelijken. De een typt en zegt hardop wat er gebeurt, de ander let op fouten. Na twee minuten wisselen ze."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1711 min Begin pas als moment 5 en 6 goed gingen. Anders maak je opdracht 1 eerst samen af en duurt het zelfstandig werken 8 minuten."
+        },
+        {
+          "kind": "removed",
+          "text": "Iedereen maakt opdracht 2 en 3; daarna havo opdracht 4 en vwo opdracht 5. Opdracht 2a is op papier, opdracht 2b en 3 in tweetallen. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, maakt opdracht 3b. Opdracht 6 is huiswerk, samen met wat niet af is."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1711 min Begin pas als moment 5 en 6 goed gingen. Anders maak je opdracht 1 eerst samen af en duurt het zelfstandig werken 8 minuten. Opdracht 4 (havo) en 5 (vwo) worden dan huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Iedereen maakt opdracht 2 en 3a; daarna havo opdracht 4 en vwo opdracht 5. Opdracht 2a is op papier, opdracht 2b en 3 in tweetallen. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints. Wie klaar is, maakt 3b en daarna opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk, ongeveer 15 minuten: havo opdracht 6, vwo opdracht 4 en 6, plus wat niet af is. Wie thuis geen computer heeft, schrijft het programma op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 synthese Eén knop als lichtschakelaar (extra) extra wie klaar is wie klaar is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 3b, een eigen gezicht met set_pixel."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 3b (eigen gezicht met set_pixel), dan opdracht 7 (onthouden of het licht aan is)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M1.2 Sensoren: van de wereld naar een getal"
+        },
+        {
+          "kind": "added",
+          "text": "M1.2 Sensoren: meten met een computer"
+        }
+      ],
+      "path": "/les/M1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 9,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M1.1 Een computer die voelt en beweegt"
+        },
+        {
+          "kind": "added",
+          "text": "M1.1 Physical computing: een computer die voelt en beweegt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M1.2 Sensoren: van de wereld naar een getal"
+        },
+        {
+          "kind": "added",
+          "text": "M1.2 Sensoren: meten met een computer"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit op slide 16."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dezelfde namen als op de micro:bit: sleep(ms), running_time(), button_a en button_b (is_pressed(), was_pressed(), get_presses()), display (show, scroll, clear, set_pixel, get_pixel, read_light_level), Image (HEART, HAPPY, SAD, YES, NO), temperature(), accelerometer (get_x, get_y, get_z), pin0, pin1, pin2 (read_analog, read_digital, write_analog, write_digital, set_analog_period) en music.pitch."
+        },
+        {
+          "kind": "added",
+          "text": "Dezelfde namen als op de micro:bit: sleep(ms), running_time(), button_a en button_b (is_pressed(), was_pressed(), get_presses()), display (show, scroll, clear, set_pixel, get_pixel, read_light_level), Image (HEART, HAPPY, SAD, YES, NO), temperature(), accelerometer (get_x, get_y, get_z), pin0, pin1, pin2 (read_analog, read_digital, write_analog, write_digital, set_analog_period) en music.pitch. Namen en bereiken staan zo in de documentatie (bron: BBC micro:bit MicroPython docs, https://microbit-micropython.readthedocs.io/en/v2-docs/, geraadpleegd 26 december 2026)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Dit is het hele programma. Ik zoek de sensor, het besluit en de actuator.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst zeg ik dat ik de micro:bit-dingen wil gebruiken: knoppen, lampjes en sleep.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"while True: de micro:bit moet blijven kijken. Net als de pijl terug bij de deur.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"button_a.is_pressed() is de sensor. Het antwoord is ja of nee. Met if maak ik er een besluit van.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Is hij ingedrukt, dan toon ik een blij gezicht. Dat is de actuator.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Anders maak ik het display leeg. Ook de actuator, met een andere uitvoer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"sleep(100): een tiende seconde rust. Sneller kijken is niet nodig.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Zeg bij klik 1 in één zin dat from microbit import * betekent: \"neem alle namen uit de micro:bit-bibliotheek mee\"."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Jij doet het voor: open de editor. Op de micro:bit: python.microbit.org, verbinden, \"Send to micro:bit\" (nakijken). In de simulatie: Thonny met start.py en sim_microbit.py in dezelfde map."
+        },
+        {
+          "kind": "added",
+          "text": "Jij doet het voor: open de editor. Op de micro:bit: ga naar python.microbit.org, klik op \"Send to micro:bit\" en volg de stappen op het scherm (bron hieronder bij de opstelling). In de simulatie: Thonny met start.py en sim_microbit.py in dezelfde map."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Alle tweetallen maken opdracht 1 af: eerst de rest voorspellen, dan uitvoeren en vergelijken. De een typt en zegt hardop wat er gebeurt, de ander let op fouten. Na vijf minuten wisselen ze."
+        },
+        {
+          "kind": "added",
+          "text": "Alle tweetallen maken opdracht 1 af: eerst de rest voorspellen, dan uitvoeren en vergelijken. De een typt en zegt hardop wat er gebeurt, de ander let op fouten. Na twee minuten wisselen ze."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1711 min Begin pas als moment 5 en 6 goed gingen. Anders maak je opdracht 1 eerst samen af en duurt het zelfstandig werken 8 minuten."
+        },
+        {
+          "kind": "removed",
+          "text": "Iedereen maakt opdracht 2 en 3; daarna havo opdracht 4 en vwo opdracht 5. Opdracht 2a is op papier, opdracht 2b en 3 in tweetallen. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, maakt opdracht 3b. Opdracht 6 is huiswerk, samen met wat niet af is."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1711 min Begin pas als moment 5 en 6 goed gingen. Anders maak je opdracht 1 eerst samen af en duurt het zelfstandig werken 8 minuten. Opdracht 4 (havo) en 5 (vwo) worden dan huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Iedereen maakt opdracht 2 en 3a; daarna havo opdracht 4 en vwo opdracht 5. Opdracht 2a is op papier, opdracht 2b en 3 in tweetallen. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints. Wie klaar is, maakt 3b en daarna opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk, ongeveer 15 minuten: havo opdracht 6, vwo opdracht 4 en 6, plus wat niet af is. Wie thuis geen computer heeft, schrijft het programma op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 synthese Eén knop als lichtschakelaar (extra) extra wie klaar is wie klaar is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 3b, een eigen gezicht met set_pixel."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 3b (eigen gezicht met set_pixel), dan opdracht 7 (onthouden of het licht aan is)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M1.2 Sensoren: van de wereld naar een getal"
+        },
+        {
+          "kind": "added",
+          "text": "M1.2 Sensoren: meten met een computer"
+        }
+      ],
+      "path": "/les/M1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
