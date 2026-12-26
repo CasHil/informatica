@@ -95,15 +95,15 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 8 | Noor sluit de pagina en zoekt verder. Welke rij? | B (Doet) | 1 | De vraag "Kan een camera het zien?" van slide 7 |
 | 1b | 8 | "Een lijst met functies van de app": is dat een reis? (ja of nee) | Nee (een reis is het scenario in stappen) | 1 | Zeg: "Wat doet de persona in stap 1?" en vul samen één stap in |
 | 2 | 10 | Waar is het dalpunt van Sam (gevoel 4, 3, 5, 2, 4)? | C (stap 4) | 2 | Teken de cijfers als lijn op het bord |
-| 3 | 12 | Welk idee heeft een effect dat je kunt meten? | D (regels naast het wachtwoordvak, fouten tellen) | 3 | Slide 11 nog eens doorklikken |
+| 3 | 12 | Noor weet niet hoe lang ze moet wachten. Welk idee kun je meten? | D (de wachttijd tonen en tellen wie hem kan noemen) | 3 | Slide 11, klik 1 tot en met 3: "Wat zie je in de test als dit werkt?" |
 | 3b | 12 | "Ze vindt het fijner": is dat een meetteken? (ja of nee) | Nee (je kunt het niet zien of tellen) | 3 | Vraag: "Wat zie je in de test?" |
-| 4 | 13 | Daan, stap 3: cijfer en één woord voor het gevoel | Cijfer 2, een woord als gefrustreerd | 1 | Stap 4 van Daan samen doen |
+| 4 | 13 | Daan, stap 3: cijfer en één woord voor het gevoel | Cijfer 1 of 2, een woord als gefrustreerd | 1 | Stap 4 van Daan samen doen |
 
 **Slide 13, 7 minuten.** Dit is opdracht 1: Daan stuurt hockeykleding terug.
 
 1. Ik doe: vul stap 1 hardop in op het bord. Doet: trekt de broek aan, pakt hem in. Denkt: "Nu moet ik hem terugsturen." Voelt: balen, cijfer 2.
 2. Wij doen: vul stap 2 samen in; vraag per rij wat erin moet, bijvoorbeeld "Wat weet je nu al over wat Daan zoekt?" Goed: doet: zoekt op de site; denkt: "Waar staat dat nou?"; voelt: neutraal, cijfer 3.
-3. Jij doet: iedereen vult stap 3 alleen in en zet cijfer en woord op het wisbordje. Goed: cijfer 2 en een woord als gefrustreerd. Dat is controle 4.
+3. Jij doet: iedereen vult stap 3 alleen in en zet cijfer en woord op het wisbordje. Goed: 1 of 2, met een woord als gefrustreerd. Twee keer het laagste cijfer? Dan mag allebei; de leerling kiest er een en zegt waarom. Dat is controle 4.
 4. Laat stap 4 en 5 invullen en zoek het dalpunt samen. Goed: stap 5, cijfer 1; Daan weet niet of het pakket is aangekomen.
 
 Wat foute antwoorden betekenen:
@@ -111,7 +111,7 @@ Wat foute antwoorden betekenen:
 - Moment 1, A of C: de leerling haalt zien, denken en voelen door elkaar. Sluiten kun je zien, ergernis niet.
 - Moment 1b, ja: de leerling denkt dat een reis een lijst functies is.
 - Moment 2, B: het middelste punt. A of D: de eerste of laatste stap. Het laagste cijfer is het dalpunt.
-- Moment 3, A: mooier, maar de oorzaak blijft. B werkt aan een stap die goed ging. C geeft Sam alleen meer te lezen.
+- Moment 3, A: mooier, maar de oorzaak blijft. B werkt aan een stap die goed ging. C geeft Noor alleen meer te lezen.
 - Moment 3b, ja: de leerling denkt dat een mening een meting is.
 - Moment 4, cijfer 4 of 5: de leerling kijkt naar wat Daan doet, niet naar wat hij denkt. "Formulier" is geen gevoel.
 

@@ -190,15 +190,15 @@ Ik bouw nog niets. Dat doen we vanaf UX2.3.
 clicks: 1
 ---
 
-# Welk idee heeft een effect dat je kunt meten?
+# Welk idee kun je meten?
 
-Dalpunt: Sam weet niet welk wachtwoord mag.
+Noor weet niet hoe lang ze moet wachten.
 
-<Keuze :opties="['Een mooiere kleur voor het invulvak', 'Een vrolijke melding na het inloggen', 'Een lange uitleg bovenaan de pagina', 'De regels naast het vak, en fouten tellen']" :goed="3" />
+<Keuze :opties="['Een mooiere kleur voor de app', 'Een vrolijke melding na het ophalen', 'Een lange uitleg over de werkplaats', 'De wachttijd tonen, en tellen wie hem kan noemen']" :goed="3" />
 
 <!--
 CONTROLE 3 (0:24 tot 0:25). Doel 3. Wisbordjes, tegelijk omhoog.
-Goed is D: het pakt de oorzaak aan en heeft een meetteken (het aantal foute pogingen). Wie A kiest, ontwerpt mooier maar lost de oorzaak niet op. Wie B kiest, werkt na het dalpunt, bij een stap die goed ging. Wie C kiest, zet meer tekst neer die Sam niet leest; het effect is moeilijk te meten.
+Goed is D: het pakt de oorzaak aan en heeft een meetteken (het aantal foute pogingen). Wie A kiest, ontwerpt mooier maar lost de oorzaak niet op. Wie B kiest, werkt na het dalpunt, bij een stap die goed ging. Wie C kiest, zet meer tekst neer die Noor niet leest; het effect is moeilijk te meten.
 Tweede vraag, op het wisbordje: "'Ze vindt het fijner': is dat een meetteken, ja of nee?" Goed: nee, want je kunt het niet zien of tellen. Zegt iemand ja, dan vraag ik: "Wat zie je in de test?"
 Valt het tegen, dan lopen we slide 11 klik 1 tot en met 3 samen na en vraag ik bij A, B en C: "Wat zie je in de test als dit werkt?"
 -->
@@ -217,7 +217,7 @@ Houd daarna je cijfer en gevoel omhoog.
 BEGELEIDE INOEFENING en CONTROLE 4 (0:25 tot 0:32). Werkblad opdracht 1: vijf stappen van Daan (de scenariozinnen staan op het werkblad). Mijn aandeel eerst, dan loslaten.
 Ik doe (2 minuten): stap 1 op het bord. Hardop: "Doet: trekt de broek aan, pakt hem in. Denkt: nu moet ik hem terugsturen. Voelt: balen. Cijfer 2."
 Wij doen (2 minuten): stap 2. Ik vraag de klas per rij wat erin moet en schrijf op wat ik hoor.
-Jij doet (2 minuten): stap 3 alleen. Dan CONTROLE 4. Iedereen schrijft op het wisbordje alleen het cijfer van stap 3 en één woord voor het gevoel, en houdt het bordje omhoog. Goed: cijfer 2 en een woord als gefrustreerd of geërgerd (hij moet zijn bestelnummer zoeken in een mail van drie weken terug).
+Jij doet (2 minuten): stap 3 alleen. Dan CONTROLE 4. Iedereen schrijft op het wisbordje alleen het cijfer van stap 3 en één woord voor het gevoel, en houdt het bordje omhoog. Goed: cijfer 1 of 2, met een woord als gefrustreerd of geërgerd (hij moet zijn bestelnummer zoeken in een mail van drie weken terug). Twee keer het laagste cijfer in de reis? Dan mag allebei; de leerling kiest er een en zegt waarom.
 Foute antwoorden: een cijfer van 4 of 5 betekent dat de leerling het gevoel haalt uit wat Daan doet (hij vult maar iets in) in plaats van uit wat hij denkt. Een woord als "formulier" is geen gevoel: dan vraag ik "en hoe voelt hij dat?"
 Daarna 1 minuut: de klas vult stap 4 en 5 zelf in; het dalpunt bespreek ik klassikaal (stap 5, cijfer 1: Daan wacht en weet niet of het pakket is aangekomen).
 Ik ga pas door als ongeveer 80% stap 3 goed heeft.
