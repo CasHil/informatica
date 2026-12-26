@@ -161,7 +161,7 @@ Een collega wil de score anders uitrekenen: ernst **plus** aantal testers.
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Lees alle notities eerst. Gaan er een paar over hetzelfde?
+- **Opdracht 1, hint 1.** Stel dat je een notitie oplost. Wat moet het team dan precies veranderen?
 - **Opdracht 2, hint 1.** Vraag bij elke notitie: waardoor ging het mis?
 - **Opdracht 2, hint 2.** Vergelijk notitie 4 met een van de eerste drie. Ligt het aan dezelfde oorzaak?
 - **Opdracht 3, hint 1.** Neem bij elke rij twee getallen uit je tabel: de testers en de ernst.

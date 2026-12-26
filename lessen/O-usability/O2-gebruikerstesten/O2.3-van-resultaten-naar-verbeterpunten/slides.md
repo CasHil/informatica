@@ -253,7 +253,7 @@ Jij doet: notities 4 tot en met 10 zelfstandig, vier minuten. Loopt iemand vast,
 
 - Havo: opdracht 3 en 4. Thuis 5, 6.
 - Vwo: 3, 4, 5a. Thuis 5b, 5c, 6.
-- Eerst twee minuten alleen. Dan buur, docent.
+- Eerst twee minuten alleen, dan samen.
 - Vast? Lees een hint. Klaar? Opdracht 7.
 
 <Timer :minuten="12" />
