@@ -24,7 +24,7 @@ def maal(a, b):
 
 ## Opdracht 1: voorspel en controleer de uitvoer
 
-Schrijf op wat elke regel print. Typ de regels daarna over in Python en controleer je antwoorden.
+Schrijf op wat elke regel print. Typ in de les alleen regel c en d over en controleer ze. De rest controleer je thuis.
 
 | | Regel | Uitvoer |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ def verhoog(cijfer):
     return cijfer + 1
 ```
 
-**a.** Pas de regel van opdracht 1b aan, zodat hij een lijst geeft met alleen de voldoendes uit `cijfers`. Voorspel de uitkomst en controleer die.
+**a.** Schrijf zelf een functie `onvoldoende(cijfer)`. Schrijf daarna één regel die alleen de onvoldoendes uit `cijfers` geeft. Voorspel de uitkomst en controleer die.
 
 .............................................................................................
 
@@ -67,7 +67,7 @@ def verhoog(cijfer):
 
 ## Opdracht 3: zoek map, filter en reduce in het dagelijks leven (havo)
 
-Je hebt een sinaasappelpers, een zeef en een weegschaal die alles optelt.
+Je hebt een sinaasappelpers, een zeef en een weegschaal die alles optelt. Een zeef is een bak met gaatjes: zand valt erdoor, stenen blijven liggen.
 
 **a.** Welke is `map`, welke `filter` en welke `reduce`? Leg per apparaat uit wat erin gaat en wat eruit komt.
 
@@ -88,7 +88,7 @@ lambda a, b: a + b     # hetzelfde als plus
 
 Je schrijft hem op de plek waar je hem nodig hebt: `list(map(lambda x: x * 2, [1, 2, 3]))`.
 
-**a.** Schrijf opdracht 2a, 2b en 2c opnieuw met `lambda`, zonder `voldoende`, `verhoog` en `plus`.
+**a.** Schrijf opdracht 2a, 2b en 2c opnieuw met `lambda`, zonder `onvoldoende`, `verhoog` en `plus`.
 
 .............................................................................................
 
@@ -137,10 +137,11 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Kijk eerst welk van de drie er staat: `map`, `filter` of `reduce`.
 - **Opdracht 1, hint 2.** Bij `reduce`: schrijf de stand na elk getal op. Begin bij de beginwaarde.
 - **Opdracht 2, hint 1.** Elke regel heeft dezelfde vorm: eerst de functie, zonder haakjes, dan de lijst.
-- **Opdracht 2, hint 2.** Bij c: `reduce` wil drie dingen: de functie, de lijst en een beginwaarde.
-- **Opdracht 2, hint 3.** Bij d: bewaar eerst de voldoendes in een nieuwe naam. Werk daarmee verder.
+- **Opdracht 2, hint 2.** Bij a: kijk naar `voldoende`. Welk teken moet anders?
+- **Opdracht 2, hint 3.** Bij c: `reduce` wil drie dingen: de functie, de lijst en een beginwaarde.
+- **Opdracht 2, hint 4.** Bij d: bewaar eerst de voldoendes in een nieuwe naam. Werk daarmee verder.
 - **Opdracht 3, hint 1.** Tel wat erin gaat en wat eruit komt. Evenveel, minder of één?
 - **Opdracht 4, hint 1.** Zet voor de dubbele punt de naam van de invoer. Erachter staat wat na `return` stond.
 - **Opdracht 5, hint 1.** Bij a: begin met `totaal = 0`. In de lus staat een `if`.
 - **Opdracht 6, hint 1.** Begin met een lege lijst. Wanneer doe je `append`?
-- **Opdracht 6, hint 2.** Bij c: de beginwaarde is `[]`. De functie krijgt de stand en een getal, en geeft de nieuwe stand terug.
+- **Opdracht 6, hint 2.** Bij c: wat is de stand voordat je iets hebt bekeken? De functie krijgt die stand en een getal.

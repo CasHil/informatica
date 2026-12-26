@@ -143,7 +143,7 @@ clicks: 3
 
 # Een functie in een vakje
 
-<Voorspel :breed="500" :rijen="[
+<Voorspel :breed="540" :rijen="[
   { code: 'f = dubbel; f(4)', uit: '8', bij: 'f is een tweede naam' },
   { code: 'pas_toe([1, 2], f)', uit: '[2, 4]', bij: 'f is de functie zelf' },
   { code: 'pas_toe([1, 2], dubbel(3))', uit: 'Fout', bij: 'TypeError: 6 is geen functie' },
@@ -307,7 +307,7 @@ Heeft minder dan 80% het goed, zet dan de drie bouwstenen op het bord: functie, 
 - Eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-Klaar? Opdracht 6. Thuis havo: 2c, 2d, 3. Vwo: 2d, 4, 5.
+Klaar? Opdracht 6. Thuis havo: rest van 1, 2c, 2d, 3. Vwo: rest van 1, 2d, 4, 5.
 
 <Timer :minuten="9" />
 
@@ -316,21 +316,26 @@ ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
 Nu deel ik het werkblad uit. Niet eerder: het kader erop verklapt de ontdekking.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
 Opdracht 2 heeft een computer nodig, opstarten telt mee. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe weet je dat je regel de goede lijst geeft?".
-Huiswerk: havo 2c, 2d en 3; vwo 2d, 4 en 5.
+In de les typt iedereen van opdracht 1 alleen regel c en d over. Huiswerk: havo de rest van 1, 2c, 2d en 3; vwo de rest van 1, 2d, 4 en 5.
 -->
 
 ---
 
 # Schrijf dit op een briefje, met naam
 
+```python
+def kort(naam):
+    return len(naam) <= 3
+```
+
 1. Wat is het verschil tussen <code>dubbel</code> en <code>dubbel(5)</code>?
 2. Wat geven <code>list(map(dubbel, [1, 2, 3]))</code> en <code>list(filter(even, [1, 2, 3, 4]))</code>?
-3. Schrijf één regel: de voldoendes uit <code>cijfers</code>.
+3. Schrijf één regel: alleen de korte namen uit <code>namen</code>.
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1 dubbel is de functie zelf, dubbel(5) is de uitkomst (10). 2 [2, 4, 6] en [2, 4]. 3 list(filter(voldoende, cijfers)).
+Antwoorden: 1 dubbel is de functie zelf, dubbel(5) is de uitkomst (10). 2 [2, 4, 6] en [2, 4]. 3 list(filter(kort, namen)).
 Na de les sorteer ik de briefjes op vraag 1 en noteer ik per antwoord het percentage.
 -->
 

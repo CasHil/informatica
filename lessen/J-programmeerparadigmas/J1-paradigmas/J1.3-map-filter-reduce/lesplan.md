@@ -125,8 +125,8 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
-| 1 | vastzetting | Zes regels: de uitvoer voorspellen, daarna controleren in Python | in de les | in de les |
-| 2a, 2b | vastzetting | Een regel aanpassen tot de voldoendes, en cijfers ophogen | in de les | in de les |
+| 1 | vastzetting | Zes regels: de uitvoer voorspellen; regel c en d in de les controleren in Python, de rest thuis | in de les, rest thuis | in de les, rest thuis |
+| 2a, 2b | vastzetting | Zelf `onvoldoende` schrijven en de onvoldoendes uitkiezen, en cijfers ophogen | in de les | in de les |
 | 2c | verdieping | Totaal met `reduce` | huiswerk | in de les |
 | 2d | synthese | Filter, map en reduce samen | huiswerk | huiswerk |
 | 3 | verdieping | Sinaasappelpers, zeef en weegschaal | huiswerk | niet |
@@ -134,7 +134,7 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 | 5 | verdieping | Een lus tegenover `map` en `filter` | niet | huiswerk |
 | 6 | synthese | Een eigen `mijn_filter` schrijven | extra | extra |
 
-Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 20 minuten (laat opdracht 5 weg als het te veel is). Begin bij wie fout zat bij moment 3 of 4 en werk samen aan opdracht 1. Vraag bij opdracht 2: "Hoe weet je dat je regel de goede lijst geeft?"
+Huiswerk: havo ongeveer 20 minuten, vwo ongeveer 25 minuten (laat opdracht 5 weg als het te veel is). Begin bij wie fout zat bij moment 3 of 4 en werk samen aan opdracht 1. Vraag bij opdracht 2: "Hoe weet je dat je regel de goede lijst geeft?"
 
 ## Afsluiting (exit-ticket)
 
@@ -142,7 +142,7 @@ Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 20 minuten (laat opdracht 5 weg
 
 1. Wat is het verschil tussen `dubbel` en `dubbel(5)`? (doel 1)
 2. Wat geven `list(map(dubbel, [1, 2, 3]))` en `list(filter(even, [1, 2, 3, 4]))`? (doel 2; goed: `[2, 4, 6]` en `[2, 4]`)
-3. Schrijf één regel die van `cijfers` alleen de voldoendes geeft. (doel 3; goed: `list(filter(voldoende, cijfers))`)
+3. Met `def kort(naam): return len(naam) <= 3` op de slide: schrijf één regel die alleen de korte namen uit `namen` geeft. (doel 3; goed: `list(filter(kort, namen))`)
 4. Wat snap je nog niet helemaal?
 
 Is minder dan 80% goed bij vraag 1, begin J1.4 dan met `dubbel` tegenover `dubbel(5)` op het bord. Is minder dan 80% goed bij vraag 2 of 3, begin dan met één extra regel `map` of `filter`.
@@ -154,7 +154,7 @@ Is minder dan 80% goed bij vraag 1, begin J1.4 dan met `dubbel` tegenover `dubbe
 - **Havo:** `map`, `filter` en `reduce` met eigen `def`-functies (opdracht 1 en 2). Geen `lambda`.
 - **Vwo:** ook `lambda` als korte schrijfwijze (opdracht 4) en de vergelijking van een lus met `map` en `filter` (opdracht 5).
 - **Extra (beide):** opdracht 6, een eigen `mijn_filter`.
-- **Meer steun:** neem bij opdracht 2 het voorbeeld van slide 5 over.
+- **Meer steun:** neem bij opdracht 2 het voorbeeld van slide 12 over.
 
 ## Misconcepties
 
