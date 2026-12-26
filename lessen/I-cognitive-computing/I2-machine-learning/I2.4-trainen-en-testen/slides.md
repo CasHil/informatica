@@ -12,7 +12,7 @@ layout: cover
 Waarom een model misgaat
 
 <!--
-Les I2.4. Vorige les: I2.3 Hoe een neuraal netwerk werkt. Volgende les: I2.5 Taalmodellen, het volgende woord voorspellen.
+Les I2.4. Vorige les: I2.3 Hoe een neuraal netwerk werkt. Volgende les: I2.5 Hoe een chatbot tekst schrijft.
 Klaarleggen: wisbordjes en stiften, werkblad I2.4 (één per leerling), exit-tickets.
 -->
 

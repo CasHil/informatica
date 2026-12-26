@@ -16,7 +16,7 @@ Noor trekt een lijn door de punten, Daan leert ze uit zijn hoofd. Daan maakt gee
 
 Woorden in deze les: **trainingsdata** en **testdata** (de voorbeelden waarvan het model leert, en die het nooit ziet tijdens het leren), **overfitten** (te precies op de trainingsdata gepast, dus slecht op nieuwe voorbeelden), **trainingsronde** (een nieuwe stand proberen en die alleen houden als de fout kleiner is) en **ruis** (toeval in de voorbeelden dat niemand kan voorspellen). "Te simpel" (slecht op training én test) zeg je alleen in gewone woorden. "Validatiedata" komt alleen voor in vwo-opdracht 5; gradiënt en learning rate komen niet voor.
 
-Opdracht 5 gaat over "een grens kiezen na het zien van de antwoorden" uit I2.1 (regels schrijven of laten leren).
+Opdracht 5 gaat over "een grens kiezen na het zien van de antwoorden" uit I2.1 (zelf regels schrijven of een computer laten leren).
 
 ## Leerdoelen
 
