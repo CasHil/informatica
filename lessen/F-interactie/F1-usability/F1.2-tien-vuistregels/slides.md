@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein F Interactie, subdomein F1 Usability.
 layout: cover
 ---
 
-# Tien vuistregels
+# Tien vuistregels voor een goede interface
 
-Voor een interface: het scherm of apparaat waarmee je iets bedient
+Wanneer is een scherm of apparaat makkelijk te bedienen?
 
 <!--
 Les F1.2. Vorige les: F1.1 Goed en slecht ontwerp herkennen. Volgende les: F1.3 Een interface beoordelen en verbeteren.
@@ -20,9 +20,9 @@ Klaarleggen: wisbordjes en stiften, werkblad F1.2 (één per leerling), de vuist
 clicks: 1
 ---
 
-# Een scherm heeft vier knoppen zonder tekst. Welke vraag?
+# Vier knoppen zonder tekst. Welke vraag stel je?
 
-Denk aan de drie vragen van vorige les. Schrijf de letter op je wisbordje.
+Denk aan de drie vragen van vorige les.
 
 <Keuze :opties="['Wat kan ik hier doen?', 'Wat gebeurt er nu?', 'Wat als ik iets fout doe?']" :goed="0" />
 
@@ -69,9 +69,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: bij elk probleem de vuistregel
-- Bedenken: een eigen voorbeeld en verbetering
-- Uitleggen: waarom het vuistregels heten
+- Bij elk probleem de vuistregel noemen
+- Zelf een fout en verbetering bedenken
+- Uitleggen waarom het vuistregels heten
 
 </Stagger>
 
@@ -91,7 +91,7 @@ Eerst zie je het probleem. Dan zoek je de regel.
 UITLEG stap 1 (0:12 tot 0:13). Eén nieuw idee: de regel is een etiket op een soort probleem, geen opdracht om uit het hoofd te leren.
 Verbinding: de tien problemen van slide 3 zijn die van F1.1; de drie vragen worden zo de tien regels.
 Ik zeg: "We lopen de tien in drie rondes langs, steeds met een voorbeeld dat jullie al kennen. Ronde 1 doe ik voor, ronde 2 doen we samen, ronde 3 doen jullie. Per regel eerst het probleem: noem de regel als je hem weet. Dan de naam."
-Op het werkblad staat de vuistregelkaart; de nummers zijn die van Nielsen.
+Na slide 4 krijgt de klas de vuistregelkaart; de nummers zijn die van Nielsen.
 CONTROLE 1 (doel 1): ik vraag op wisbordjes: "Is 'ik vind dit scherm lelijk' het overtreden van een vuistregel, ja of nee?" Goed: nee, dat is smaak; een formulier dat elke datum toelaat overtreedt wel een vuistregel. Onder de 80%: zet "lelijk" naast het formulier.
 -->
 
@@ -200,11 +200,11 @@ Ik zeg: "Je hoeft ze niet uit je hoofd te kennen. Op de vuistregelkaart staan ze
 
 # Een regel is geen wet: soms botsen er twee
 
-Een vraag bij elke actie voorkomt fouten. Maar experts worden er traag van.
+Een melding na elke tik laat zien wat er gebeurt. Maar het scherm wordt vol.
 
 <!--
 UITLEG stap 2 (0:30 tot 0:31). Eén nieuw idee: vuistregels zijn hulpmiddelen. Ze helpen problemen te vinden, ze beslissen niet.
-Ik zeg: "Een bevestigingsvraag bij elke actie volgt regel 5. Maar experts willen snel zijn, regel 7. Dan kies jij, met de gebruiker en de taak in je hoofd: bij verwijderen een vraag, bij openen niet."
+Ik zeg: "Een melding na elke tik volgt regel 1. Maar het scherm wordt vol, en dat gaat tegen regel 8. Dan kies jij, met de gebruiker en de taak in je hoofd: na betalen een melding, na scrollen niet."
 Een vuistregel is een regel die in de meeste gevallen klopt. Een wet klopt altijd. Daarom heet het vuistregel. Ik vraag op wisbordjes: "Mag je een vuistregel loslaten als een andere regel zwaarder weegt, ja of nee?" (goed: ja).
 -->
 
@@ -229,14 +229,15 @@ Ik vraag: "Wat kies je, en waarom?" Een goede keuze noemt de gebruiker: een nieu
 
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 3 en 5
-- Vast? Kijk op de kaart, dan je buur, dan ik
-- Klaar? Begin aan opdracht 6
+- Vast? Kaart, dan je buur, dan ik
+- Thuis havo: 5 en 6. Thuis vwo: 4 en 6.
 
 <Timer :minuten="13" />
 
 <!--
 ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 2 tot en met 4 goed gingen. Zo niet, doe dan eerst probleem a en b van opdracht 3 klassikaal.
 Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan.
+Wie klaar is, begint aan het huiswerk. Daarna mag opdracht 7.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 2, 3 of 4 onder de 80% bleef, werkt eerst met mij aan probleem a en b van opdracht 3. Ik vraag "Hoe weet je dat het deze regel is en niet de regel ernaast?".
 Havo: opdracht 3 met reden (6 minuten) en opdracht 4 (6 minuten). Vwo: opdracht 3, alleen het nummer (6 minuten), en opdracht 5 (6 minuten). Huiswerk: opdracht 6 voor iedereen, havo ook opdracht 5 en vwo ook opdracht 4.
 -->

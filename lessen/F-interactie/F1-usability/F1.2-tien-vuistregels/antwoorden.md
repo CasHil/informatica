@@ -52,7 +52,7 @@ Grensgevallen: D past ook onder 4 (alle staaf-handvatten gaan naar je toe); E pa
 
 **c.** (T2) Voorbeeld probleem a (wasmachine): een lampje en een piep na Start. Voorbeeld probleem e (routeplanner): "Ik vond geen route. Controleer of je start en bestemming bestaan, of kies een ander tijdstip."
 
-## Opdracht 5 (vwo)
+## Opdracht 5
 
 **a.** (T2) Een vraag bij elke actie volgt regel 5 (voorkom fouten). Regel 7 (wees snel voor experts) en regel 8 (houd het eenvoudig) komen in het gedrang.
 
@@ -60,11 +60,19 @@ Grensgevallen: D past ook onder 4 (alle staaf-handvatten gaan naar je toe); E pa
 
 **c.** (I) Geen vraag. Er kan niets misgaan, en een vraag kost elke keer tijd. Een goed antwoord bij b en c noemt de gebruiker en de gevolgen.
 
-**d.** (I) Bijvoorbeeld regel 8 (houd het eenvoudig) tegenover regel 10 (geef hulp): hulp bij elk veld maakt het scherm druk. Of regel 6 (laat herkennen) tegenover regel 8: alle opties tonen is rommelig. Elk paar met een goede uitleg is goed.
+**d.** (I) De dia's noemden al 1 met 8 en 8 met 10. Goed is bijvoorbeeld regel 6 (laat herkennen) tegenover regel 8: alle opties tonen is rommelig. Of regel 5 tegenover regel 3: iets blokkeren neemt de gebruiker een keuze af. Elk paar met een goede uitleg is goed.
 
 ## Opdracht 6 (T2)
 
 Eigen antwoorden. Controleer bij a dat de drie delen er staan (wat deed ik, wat verwachtte ik, wat gebeurde er), en bij b dat de regel past bij het probleem.
+
+## Opdracht 7 (extra)
+
+**a.** (I) Geen regel past precies. Regel 3 (laat de gebruiker de baas zijn) is te verdedigen: je koos de volgende video niet. Een goed antwoord zegt dat stoppen nog wel kan, maar moeite kost.
+
+**b.** (I) Bijvoorbeeld: "Houd de gebruiker niet langer vast dan hij wil." Ook goed: leesbaar voor iedereen (contrast, lettergrootte), met een voorbeeld.
+
+**c.** (I) De maker verdient soms aan langer kijken. Een goed antwoord noemt een belang dat botst met dat van de gebruiker.
 
 ## Exit-ticket
 
