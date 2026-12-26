@@ -9,8 +9,6 @@ Gebruik: zet dit bestand naast je programma en begin je programma zo.
 
 Dezelfde namen als de microbit-module: sleep, running_time, button_a, button_b,
 display, Image, temperature, accelerometer, pin0, pin1, pin2, music.
-(nakijken: of de namen en de bereiken kloppen met de MicroPython-documentatie
-van de micro:bit, microbit-micropython.readthedocs.io, voor jouw type micro:bit)
 
 Wat anders is dan de echte micro:bit
   * De tijd is nagebootst. sleep(100) wacht niet echt, de klok loopt 100 ms door.
