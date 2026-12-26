@@ -65,11 +65,13 @@ Werk met je buurman of buurvrouw. Lees de zes berichten en vul daarna de tabel i
 
 ...........................................................................................
 
+<div style="page-break-before: always"></div>
+
+## Opdracht 2: bericht 7
+
 > **Stop, controleer, meld.** **Stop:** klik niet en geef niets. **Controleer:** ga het na via een andere weg, niet via het bericht. **Meld:** vertel het meteen, ook als je al geklikt hebt.
 
 > **Hefboom.** Een gevoel waarmee een bericht druk zet: haast, autoriteit, angst, beloning of vertrouwdheid.
-
-## Opdracht 2: bericht 7
 
 **Bericht 7.** Chat aan Yara, van het account van Daan (staat in haar contacten).
 
@@ -162,7 +164,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Kijk van wie het komt en wat het van je vraagt.
 - **Opdracht 1, hint 2.** Bij bericht 1: vergelijk de naam van de afzender met het adres erachter.
 - **Opdracht 2, hint 1.** Lees het bericht zin voor zin. Welk gevoel krijg je bij elke zin?
-- **Opdracht 3, hint 1.** Onderstreep de woorden die over tijd of over schrik gaan.
+- **Opdracht 3, hint 1.** Onderstreep de woorden waar je iets bij voelt. Leg ze naast het kader "Hefboom" bij opdracht 2.
 - **Opdracht 4, hint 1.** Begin met: "Vandaag om ... kreeg ik een mail van ..."
 - **Opdracht 5, hint 1.** Bij c: wat staat er op een profiel dat alleen vrienden horen te weten?
 - **Opdracht 6, hint 1.** Geen volwassene in de buurt? Vraag het later, of gebruik een bericht dat je zelf kreeg.

@@ -13,7 +13,7 @@ Zou jij het doorhebben?
 
 <!--
 Les F4.1. Vorige les: F3.3 (gemak tegen vrijheid). Volgende les: F4.2 (afspraken en gewoontes).
-Klaarleggen: wisbordjes en stiften, werkblad F4.1 (één per leerling, met de zes berichten op de eerste pagina), exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad F4.1 (één per leerling, met de zes berichten op de eerste pagina), exit-tickets met het helpdeskbericht van slide 22 erop geprint.
 De adressen in de berichten eindigen op example.nl; de bedrijven bestaan niet.
 -->
 
@@ -155,6 +155,7 @@ Klik 1 tot en met 5: één kolom per klik. Ik zeg bij elke kolom de naam en laat
 De klas let op: de stippen per kolom. Een leerling legt uit waarom haast in alle vier de neppe berichten zit.
 Haast zit in alle vier de neppe berichten. De naam voor zo'n gevoel dat iemand bij jou oproept is een hefboom.
 Klik 6: de echte mail met de tijdslimiet (lege ring). Ook echte berichten zetten soms druk. Dus druk is een alarm, geen bewijs.
+Draai na klik 6 het werkblad om: daar staan de twee kaders voor opdracht 2.
 -->
 
 ---
@@ -205,6 +206,7 @@ clicks: 1
 CONTROLE 2 (0:17 tot 0:18). Doel 1. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: B (beloning). Wie A kiest, denkt aan het dreigement dat vaak volgt; dat is een andere zin.
 Wie C of D kiest, leest te veel in de afzender in plaats van in de zin zelf. Heeft minder dan 80% het goed, dan noem ik nog twee zinnen ("Dit is de directeur", "Ik ben het, je oma") en laat ik per zin de hefboom kiezen.
+Na de klik, voor wie snel is: "Bestaat er een nepbericht zonder hefboom? Hoe merk je het dan?" Wie het wil uitschrijven, doet dat bij opdracht 6d.
 -->
 
 ---
@@ -226,7 +228,7 @@ UITLEG stap 2 (0:18 tot 0:20). Eén nieuw idee: je reageert niet op het bericht 
 Stop: niet klikken, niet terugbellen op het nummer in het bericht, geen code, geen wachtwoord.
 Controleer: zelf de site of app openen, de persoon bellen op een nummer dat je al had, of het aan iemand vragen.
 Meld: aan je mentor of ICT-beheer op school, thuis aan een ouder. Wat er misgaat als je het niet meldt, zie je zo.
-Wat er niet bij komt: techniek zoals filters en een spamfilter. Die houden de aanvaller niet tegen; hier gaat het om jou.
+Wat er niet bij komt: techniek zoals filters en een spamfilter. Die houden veel tegen, maar niet alles. Hier gaat het om jou.
 CONTROLE 3 (doel 2): ik vraag op wisbordjes: "Je klikt op de link in de mail om te kijken of de site er echt uitziet. Is dat controleren via een andere weg, ja of nee?" Goed: nee, je gebruikt het bericht zelf; open zelf de app of bel een nummer dat je al had. Onder de 80%: zet "zelf de app openen" naast "op de link klikken".
 -->
 
@@ -270,6 +272,8 @@ build: words
 
 # Wie zich schaamt, <Marker>meldt niet</Marker>
 
+Zwijgen geeft de aanvaller tijd: hij kan meer schade doen en anderen hetzelfde bericht sturen.
+
 <!--
 UITLEG stap 3 (0:26 tot 0:28). Eén nieuw idee: melden telt ook als je al geklikt hebt.
 "Stel, je klikte. Wat doe je? Veel mensen doen niets, omdat ze zich schamen. En dan is de aanvaller de enige die het weet."
@@ -298,7 +302,7 @@ clicks: 1
 
 # Bericht 7: welke hefbomen zie je?
 
-<Berichtkaart :nr="7" />
+<Berichtkaart :nr="7" namen />
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 6 (0:29 tot 0:34). Werkblad opdracht 2.
@@ -336,7 +340,7 @@ Loopt de les uit, dan wordt opdracht 5 helemaal huiswerk.
 
 1. Welke hefbomen zitten in het bericht op je briefje?
 2. Wat doe je als eerste, en wat daarna?
-3. Waarom zeggen mensen niets na een misser?
+3. Waarom zeggen mensen vaak niets als ze op een nepbericht klikten? Waarom helpt dat de aanvaller?
 
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. Het bericht staat op het briefje:

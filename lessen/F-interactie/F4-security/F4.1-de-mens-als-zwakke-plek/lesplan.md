@@ -141,7 +141,7 @@ Het huiswerk kost havo ongeveer 10 minuten, vwo ongeveer 15. Opdracht 3b (een ec
 
 1. Welke hefbomen zie je? (doel 1: autoriteit, angst en haast)
 2. Wat doe je als eerste, en wat daarna? (doel 2: stop, controleer bij de helpdesk zelf, meld bij ICT-beheer)
-3. Waarom zeggen mensen niets na een misser? (doel 3: schaamte, angst voor straf; de aanvaller krijgt meer tijd)
+3. Waarom zeggen mensen vaak niets als ze op een nepbericht klikten? Waarom helpt dat de aanvaller? (doel 3: schaamte, angst voor straf; de aanvaller krijgt meer tijd)
 
 Na de les: per vraag goed … %. Let bij vraag 2 op antwoorden zonder "controleer" of "meld". Heeft minder dan 80% vraag 2 goed, herhaal dan aan het begin van F4.2 "stop, controleer, meld" met één voorbeeld.
 
@@ -168,7 +168,7 @@ Na de les: per vraag goed … %. Let bij vraag 2 op antwoorden zonder "controlee
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met alle berichten als tekst).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met alle berichten als tekst). Laat het na slide 11 omdraaien: op de tweede pagina staan de hefbomen.
 - Per leerling een wisbordje, een stift en een briefje met het helpdeskbericht van slide 22 erop geprint. Geen computer nodig.
 - Slides 5 tot 10 en 16 zijn tikbaar: een leerling mag een stukje aanwijzen. Bedien ze in het venster dat de klas ziet.
 - De adressen in de berichten eindigen op example.nl en er komt geen echte organisatie of persoon in voor.
