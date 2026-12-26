@@ -1,8 +1,10 @@
-# Werkblad B2.1: Rij of keten
+# Werkblad B2.1: Array of gekoppelde lijst
 
 Naam: ............................................  Klas: ..............
 
-> **Zo tel je stappen.** Een vakje of een knoop bekijken is 1 stap. Een element naar een ander vakje zetten (opschuiven of neerzetten) is 1 stap. Een nieuwe knoop maken of een wijzer aanpassen is 1 stap. De rij heeft altijd nog een leeg vakje achteraan; van de keten ken je alleen de kop.
+**Dit leer je.** Je bewaart namen op twee manieren en telt welke manier het minste werk kost.
+
+> **Zo tel je stappen.** Een vakje of een knoop bekijken is 1 stap. Een element naar een ander vakje zetten (opschuiven of neerzetten) is 1 stap. Een nieuwe knoop maken, met zijn wijzer erin, is 1 stap. De kop of de wijzer van een andere knoop aanpassen is ook 1 stap. De rij heeft altijd nog een leeg vakje achteraan; van de keten ken je alleen de kop.
 
 Bij opdracht 1 gebruik je deze twee manieren om dezelfde vijf namen te bewaren:
 
@@ -22,11 +24,15 @@ Rij: ........ Keten: ........
 
 Rij: ........ Keten: ........
 
+Tekening: ............................................................
+
 **c.** Mo moet achteraan, na Lars. Hoeveel stappen? Zet bij de keten een streepje voor elke knoop die je bekijkt.
 
 Rij: ........ Keten: ........
 
 **d.** Mo moet nu niet achteraan, maar na Eva komen, midden in de keten. Welke twee wijzers pas je aan, en in welke volgorde?
+
+Eerst: ........................ Daarna: ........................
 
 **e.** Hoeveel stappen kost Mo na Eva in de rij en in de keten?
 
@@ -52,13 +58,23 @@ Rij: ........ Keten: ........
 
 ## Opdracht 3: kies een rij of een keten
 
-Kies bij elke situatie een rij of een keten. Schrijf er het aantal stappen bij dat je keuze onderbouwt.
+Kies bij elke situatie een rij of een keten. Schrijf onder elke situatie: *Ik kies ..., want dat kost ... stappen.*
 
 **a.** Een muziekspeler bewaart 5000 nummers. De gebruiker springt vaak naar nummer 3000. Er komt zelden een nummer bij.
 
+................................................................
+
 **b.** Een logboek krijgt elke seconde een nieuwe regel, en die komt **voorin**. Het programma leest alleen de bovenste tien regels. Er zijn 100 000 regels.
 
-**c.** Acht spelers zitten in een kring en spelen om de beurt. Steeds komt er iemand tussen twee spelers in. Niemand vraagt ooit: "Wie is de vijfde?"
+................................................................
+
+**c.** Acht spelers zitten in een kring en spelen om de beurt. Soms komt er iemand tussen twee spelers in. Reken voor de rij en de keten uit hoeveel stappen dat hoogstens kost. Is er een duidelijke winnaar? Schrijf op wat je kiest en waarom.
+
+................................................................
+
+(vwo) Stel dat het programma de knoop van de speler die aan de beurt is al weet. Hoeveel stappen kost het dan om iemand achter die speler te zetten?
+
+................................................................
 
 ## Opdracht 4: een keten in Python
 
@@ -90,19 +106,30 @@ def pak(geheugen, kop, index):
 | 2 | | |
 | 3 | | |
 
-**b.** Teken de keten met pijlen. In welke volgorde staan de namen?
+**b.** Teken de keten met pijlen, hieronder. Zo zie je de volgorde van de namen.
 
-**c.** Met welke index geeft `pak(geheugen, kop, ...)` het woord `"Eva"`?
+................................................................
+
+**c.** Met welke index geeft `pak(geheugen, kop, ...)` het woord `"Eva"`? Index: ........
 
 **d.** `pak(geheugen, kop, 5)` geeft een foutmelding. Welke waarde heeft `plek` na de vijfde keer door de lus? Leg uit waarom het dan misgaat.
 
+`plek` is ........ Het gaat mis, want ........................................
+
 **e.** Mo moet voorin. Python doet dit: `geheugen.append({"naam": "Mo", "volgende": 0})` en daarna `kop = 5`. Welke dictionaries in de lijst zijn veranderd? Hoeveel stappen kost dit?
+
+Veranderd: ........................ Stappen: ........
 
 **f.** Mo moet niet voorin, maar na Daan. Pas de code van e aan en schrijf de twee regels op die dat doen.
 
+```python
+
+
+```
+
 ## Opdracht 5: zelf schrijven (vwo)
 
-Je gebruikt `geheugen`, `kop` en `pak` uit opdracht 4.
+Je gebruikt `geheugen`, `kop` en `pak` uit opdracht 4. Schrijf je code op papier of in de computer.
 
 **a.** Schrijf een functie `voorin(geheugen, kop, naam)` die een nieuwe knoop voorin zet en de **nieuwe kop** teruggeeft. Test hem zo:
 
@@ -160,3 +187,24 @@ for n in (25_000, 50_000, 100_000):
 **b.** Voer het programma uit. Hoeveel keer zo lang duurt n = 100 000 als n = 50 000? Klopt je voorspelling?
 
 **c.** Waarom is `insert(0, ...)` veel langzamer dan `append`, terwijl het dezelfde Python-lijst is?
+
+**d.** Dit kan zonder computer. Bedenk één extra wijzer waarmee achteraan toevoegen in een keten altijd snel gaat. Hoeveel stappen kost het dan? Gaat het *weghalen* van de laatste knoop nu ook snel? Leg uit.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Lees de telregels bovenaan. Wat moet je bij deze vraag bekijken, verplaatsen of aanpassen?
+- **Opdracht 1, hint 2.** In de keten begin je altijd bij de kop. Zet een streepje voor elke stap, ook voor de eerste knoop.
+- **Opdracht 2, hint 1.** Doe het eerst met vijf namen, zoals bij opdracht 1. Welk getal hangt van het aantal namen af?
+- **Opdracht 2, hint 2.** Voorbeeld bij 10 namen: het laatste element opvragen kost in de keten 10 stappen.
+- **Opdracht 3, hint 1.** Welke taak komt in deze situatie steeds terug?
+- **Opdracht 3, hint 2.** Tel die taak voor allebei: eerst de rij, dan de keten. Bij de keten tel je ook het zoeken mee.
+- **Opdracht 4, hint 1.** Begin bij `kop`. Kijk in `geheugen` in dat vakje: wat staat er bij `volgende`?
+- **Opdracht 4, hint 2.** Vakje 0 is de eerste dictionary. Daar staat Yara, en haar `volgende` is 4. Ga dus naar vakje 4.
+- **Opdracht 5, hint 1.** Wat moet de nieuwe knoop als `volgende` krijgen? En in welk vakje komt hij?
+- **Opdracht 5, hint 2.** Bij b: begin met `teller = 0` en `plek = kop`. Zolang `plek` geen `None` is, ga je door.
+- **Opdracht 6, hint 1.** Kijk per toevoeging eerst: is er nog een leeg vakje?
+- **Opdracht 6, hint 2.** Bij toevoeging 2 is de rij van 1 vakje vol. Maak 2 vakjes en kopieer 1 element.
+- **Opdracht 7, hint 1.** Wat moet er bij `insert(0, ...)` met de andere elementen gebeuren?
+- **Opdracht 7, hint 2.** Bij d: je hebt de kop al. Welke knoop moet je ook meteen kunnen vinden?

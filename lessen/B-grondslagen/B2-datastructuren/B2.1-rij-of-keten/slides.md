@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B2.1 Rij of keten"
+title: "B2.1 Array of gekoppelde lijst"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B2 Datastructuren.
 layout: cover
 ---
 
-# Rij of keten
+# Array of gekoppelde lijst
 
-Twee manieren om namen te bewaren
+Rij of keten: hoe bewaar je een lijst namen?
 
 <!--
 Les B2.1. Vorige les: efficiëntie, stappen tellen (B1.7) en de lijst uit D1.13. Volgende les: tupels en records (B2.2).
@@ -58,6 +58,8 @@ clicks: 2
 
 # Yara dringt voor. Hoeveel namen schuiven op?
 
+Schrijf één getal op.
+
 <RijKeten taak="voorin" toon="rij" />
 
 <!--
@@ -100,7 +102,7 @@ Klik 2: de kop wijst nu naar Yara. Twee stappen. Vraag: "Zes tegen twee. En als 
 clicks: 6
 ---
 
-# Zoek het vijfde element: hoeveel stappen?
+# Hoeveel stappen tot de vijfde naam? Rij en keten
 
 <RijKeten taak="opvragen" toon="beide" />
 
@@ -134,9 +136,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Tekenen: een nieuwe knoop met goede wijzers
-- Tellen: stappen bij 1000 en 2000
-- Kiezen: rij of keten, met stappen als reden
+- Een nieuwe naam in een keten tekenen
+- Stappen tellen bij 1000 en 2000 namen
+- Rij of keten kiezen en zeggen waarom
 
 </Stagger>
 
@@ -168,7 +170,7 @@ clicks: 1
 
 `kop → Sam → Noor → Daan → Eva → Lars`
 
-Je hebt alleen de kop. Schrijf de letter op je wisbordje.
+Je hebt alleen de kop.
 
 <Keuze :opties="['1', '3', '4', '5']" :goed="2" />
 
@@ -258,7 +260,7 @@ clicks: 6
 ]" />
 
 <!--
-UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: dezelfde taken, nu bij n = 1000. Telregels: een vakje of knoop bekijken is een stap, een element verplaatsen is een stap, een nieuwe knoop maken of een wijzer aanpassen is een stap.
+UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: dezelfde taken, nu bij n = 1000. Telregels: een vakje of knoop bekijken is een stap, een element verplaatsen is een stap, een nieuwe knoop maken, met zijn wijzer erin, is een stap, en de kop of de wijzer van een andere knoop aanpassen is een stap.
 Voor elke klik schrijft de klas het getal op het wisbordje. Pas daarna klik ik. Dat is het vooruitkijken uit B1.7. Ik zeg waarop de klas let: welke taak de structuur in één of twee stappen doet en welke in bijna n stappen. Een leerling verklaart na elke rij waarom.
 Rij: index 500 opvragen is één stap. Keten: de 501 knopen van de eerste tot en met die met index 500.
 Rij voorin: 1000 verplaatsen en één neerzetten: 1001. Keten voorin: twee stappen, hoe lang de keten ook is.
@@ -285,9 +287,9 @@ Heeft minder dan 80% het goed, dan teken ik een rij van 4 en een rij van 8 op he
 clicks: 1
 ---
 
-# Het nieuwste bericht komt voorin; je leest de eerste tien
+# Welke kies je voor een lijst berichten?
 
-1000 berichten. Welke structuur kies je? Schrijf de letter.
+Er zijn 1000 berichten. Het nieuwste komt voorin. Je leest de eerste tien.
 
 <Keuze :opties="['Rij: opvragen is één stap', 'Keten: voorin invoegen is twee stappen', 'Allebei even duur', 'Keten: opvragen is één stap']" :goed="1" />
 
@@ -313,6 +315,8 @@ Keten: `kop → Sam → Noor → Daan → Eva → Lars`
 - 1b Yara voorin: rij en keten?
 - 1c Mo achteraan: rij en keten?
 
+Vwo: maak 1c, 1d en 1e.
+
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
 Opdracht 1c: rij 1, keten 7.
@@ -321,6 +325,7 @@ Opdracht 1c: rij 1, keten 7.
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:36). Telregels staan bovenaan het werkblad.
+Vwo slaat 1a en 1b over en maakt 1c, 1d en 1e. Iedereen doet mee met controle 5.
 Opdracht 1a, ik doe: bij de rij is het één stap, bij de keten vier (Sam, Noor, Daan, Eva). Ik zeg het hardop en teken de pijlen.
 Opdracht 1b, wij doen: in tweetallen, twee minuten. Rij 6 (vijf verplaatsingen en Yara neerzetten), keten 2.
 Opdracht 1c, jij doet: alleen. Na twee minuten schrijft de klas rij en keten op het wisbordje (controle 5). Pas daarna klik ik. Rij 1 (er is nog een leeg vakje), keten 7 (vijf knopen bekijken, een nieuwe knoop, de wijzer van Lars).
@@ -335,11 +340,11 @@ Heeft minder dan 80% het goed, dan schrijven we opdracht 1c samen op het bord ui
 - Havo: opdracht 2, 3, 4a en 4b
 - Vwo: opdracht 2, 3, 5a, 5b en 5c
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 7.
+Klaar? Havo: opdracht 4c. Vwo: opdracht 6a. Thuis havo: 1d, 1e en 4c tot en met 4f. Thuis vwo: 4 en 6.
 
 </div>
 
@@ -347,10 +352,10 @@ Klaar? Maak opdracht 7.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 3, 4 en 5 goed gingen. Ging controle 5 slecht, dan doe ik eerst opdracht 1c klassikaal en wordt opdracht 3 voor havo huiswerk.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7, met computer).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 4c, vwo opdracht 6a).
 Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a, de makkelijkste. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Tijdsindeling: opdracht 2 duurt 4 minuten, opdracht 3 duurt 3 minuten en opdracht 4a en 4b 3 minuten (havo). Vwo: opdracht 2 duurt 3 minuten, opdracht 3 duurt 2 minuten en 5a tot en met 5c samen 5 minuten.
-Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 1d, 1e en 4c tot en met 4f zijn huiswerk, voor vwo ook 4a, 4b en 6. Opdracht 5d is extra. Opdracht 7 heeft een computer nodig.
+Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Voor havo zijn 1d, 1e en 4c tot en met 4f huiswerk, voor vwo opdracht 4 en 6. Krijgt vwo 5b en 5c niet af, dan zijn ze huiswerk. Opdracht 5d is extra. Opdracht 7 heeft een computer nodig.
 -->
 
 ---
@@ -358,7 +363,7 @@ Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Opdracht 1
 # Laat zien wat je meeneemt
 
 1. Teken Yara voorin: `kop → Sam → Noor`
-2. Voorin invoegen bij 500 namen: rij en keten?
+2. Voorin invoegen bij 500 namen: hoeveel stappen? Rij en keten.
 3. Index 300 opvragen: rij of keten, waarom?
 
 Schrijf onderaan wat je nog niet snapt.
