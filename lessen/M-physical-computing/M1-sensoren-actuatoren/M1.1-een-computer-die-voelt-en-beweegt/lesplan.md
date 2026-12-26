@@ -206,7 +206,7 @@ De simulatie heeft dezelfde namen als de echte micro:bit, zodat elke les ook zon
        # Alleen in de simulatie: hier stel je de wereld in.
    ```
 
-   Dezelfde namen als op de micro:bit: `sleep(ms)`, `running_time()`, `button_a` en `button_b` (`is_pressed()`, `was_pressed()`, `get_presses()`), `display` (`show`, `scroll`, `clear`, `set_pixel`, `get_pixel`, `read_light_level`), `Image` (`HEART`, `HAPPY`, `SAD`, `YES`, `NO`), `temperature()`, `accelerometer` (`get_x`, `get_y`, `get_z`), `pin0`, `pin1`, `pin2` (`read_analog`, `read_digital`, `write_analog`, `write_digital`, `set_analog_period`) en `music.pitch`.
+   Dezelfde namen als op de micro:bit: `sleep(ms)`, `running_time()`, `button_a` en `button_b` (`is_pressed()`, `was_pressed()`, `get_presses()`), `display` (`show`, `scroll`, `clear`, `set_pixel`, `get_pixel`, `read_light_level`), `Image` (`HEART`, `HAPPY`, `SAD`, `YES`, `NO`), `temperature()`, `accelerometer` (`get_x`, `get_y`, `get_z`), `pin0`, `pin1`, `pin2` (`read_analog`, `read_digital`, `write_analog`, `write_digital`, `set_analog_period`) en `music.pitch`. Namen en bereiken staan zo in de documentatie (bron: BBC micro:bit MicroPython docs, https://microbit-micropython.readthedocs.io/en/v2-docs/, geraadpleegd 26 december 2026).
 
    Anders dan op de echte micro:bit:
    - De tijd is nagebootst: `sleep(100)` wacht niet echt, de klok loopt 100 ms door. Elke run is daardoor gelijk.
