@@ -12,7 +12,7 @@ layout: cover
 Wie beheert de computer?
 
 <!--
-Les E1.4. Vorige les: E1.3 Ophalen en uitvoeren. Volgende les: E1.5 Van Python-code naar machinecode.
+Les E1.4. Vorige les: E1.3 Hoe een processor je programma uitvoert. Volgende les: E1.5 Van Python-code naar machinecode.
 Klaarleggen: wisbordjes en stiften, werkblad E1.4 (één per leerling), exit-tickets.
 Voor het rollenspel: een bord met een raster van 12 vakjes (3 rijen van 4, genummerd 1 tot en met 12), vier spelkaartjes ronde 1, vier spelkaartjes ronde 2 en een beheerderskaart (zie lesplan, Materiaal).
 -->
@@ -285,13 +285,13 @@ Werkblad opdracht 1: Processor, Geheugen, Bestanden of Apparaten?
 - Je steekt een usb-stick in → <v-click>Apparaten</v-click>
 
 <!--
+Nu deel ik het werkblad uit: de vier taken staan erop.
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:37). Werkblad opdracht 1.
 Ik doe situatie 1 en denk hardop: "Twee programma's, één processor: dat gaat over beurten. Dus processor."
 Wij doen situatie 2 en 3: de klas zegt het antwoord en ik schrijf het op het bord. Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?"
 Jij doet situatie 4 op het wisbordje. Daarna klik ik: het antwoord (Apparaten).
 Daarna doen de leerlingen alleen situatie 5 en 6. Ik ga verder als ongeveer 80% situatie 4 goed heeft.
 Valt het tegen, dan doe ik situatie 4 met de klas nog eens hardop en bedenken we één extra situatie.
-Nu deel ik het werkblad uit: de vier taken staan erop.
 Vwo die situatie 4 goed heeft, slaat 5 en 6 over en begint aan opdracht 2.
 -->
 
@@ -302,7 +302,7 @@ Vwo die situatie 4 goed heeft, slaat 5 en 6 over en begint aan opdracht 2.
 - Havo: opdracht 1 afmaken, 2 en 3
 - Vwo: opdracht 2 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 Klaar? Havo: 5 of 7. Vwo: 7. Thuis: opdracht 4, vwo ook 5 afmaken en 6.
 
@@ -339,7 +339,7 @@ layout: end
 
 # Hoe wordt print(a) machinecode?
 
-Volgende les: van broncode naar machinecode
+Volgende les: van Python-code naar machinecode
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op E1.5. De processor begrijpt alleen machinecode. Jouw Python-programma is geen machinecode. Wie vertaalt?
