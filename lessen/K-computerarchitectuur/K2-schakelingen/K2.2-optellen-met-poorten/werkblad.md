@@ -33,7 +33,7 @@ Vul de tabel in. De kolommen `x`, `e` en `f` zijn de poorten uit het kader.
 
 ## Opdracht 2: twee getallen van twee bits optellen
 
-Je telt twee getallen van twee bits op. Bit 0 (rechts) gaat door een halve opteller, die geen `Oin` heeft. Bit 1 (links) gaat door een volledige opteller. De overdracht van bit 0 is de `Oin` van bit 1. De uitkomst lees je als `Ouit som1 som0`.
+Je telt twee getallen van twee bits op. Bit 0 (rechts) gaat door een halve opteller, die geen `Oin` heeft. Bit 1 (links) gaat door een volledige opteller. De overdracht van bit 0 is de `Oin` van bit 1. De uitkomst lees je zo: eerst de overdracht van bit 1, dan de som van bit 1, dan de som van bit 0.
 
 **a.** Tel 01 en 11 op. Vul de tabel in.
 

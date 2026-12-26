@@ -96,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 8 | Heeft een halve opteller een ingang `Oin` voor de overdracht van rechts? | Nee | 1 | Wijs slide 8 aan: een halve opteller heeft alleen A en B |
 | 3 | 9 | A = 1 en B = 1: wat komt eruit? | B (som 0, overdracht 1) | 1 | Slide 3: 1 + 1 is twee, binair 10 |
 | 4 | 12 | Waarom drie ingangen? | A (overdracht van de kolom ernaast) | 2 | Slide 10: de middelste kolom |
-| 5 | 14 | A = 1, B = 0, Oin = 1: wat komt eruit? | D (som 0, overdracht 1) | 3 | Reken 1 + 0 + 1 samen door, draad voor draad |
+| 5 | 14 | A = 1, B = 0, Oin = 1: wat komt eruit? | D (som 0, overdracht 1) | 3 | Doe rij 6 en 8 opnieuw samen, draad voor draad, en houd 8 minuten over. |
 
 Wat een fout antwoord betekent:
 
@@ -115,7 +115,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 15, 12 minuten.** Begin pas als moment 5 goed ging. Ging het niet goed, doe dan rij 5 tot en met 8 samen en houd 8 minuten over.
+**Slide 15, 12 minuten.** Begin pas als moment 5 goed ging. Ging het niet goed: doe rij 6 en 8 opnieuw samen, draad voor draad, en houd 8 minuten over.
 
 De route staat op de slide: havo maakt opdracht 1, 2a, 2b en 3, vwo opdracht 1, 2b, 4a en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
 
@@ -133,7 +133,7 @@ De route staat op de slide: havo maakt opdracht 1, 2a, 2b en 3, vwo opdracht 1, 
 
 Huiswerk: havo ongeveer 5 minuten (2c), vwo ongeveer 17 minuten (2c, 4b en 4c). Opdracht 4b vraagt een computer met Python. Zonder computer: alleen de puntjes invullen.
 
-Wie bij moment 5 onder de balk zat, doet eerst met jou rij 1, 3, 5 en 7 van opdracht 1. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 5; tel de enen).
+Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 1 en 2) of "Hoe controleer je dat?" (opdracht 3 en 5; tel de enen).
 
 ## Afsluiting (exit-ticket)
 

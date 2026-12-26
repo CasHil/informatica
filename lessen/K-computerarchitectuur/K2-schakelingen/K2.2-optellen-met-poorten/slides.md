@@ -67,7 +67,7 @@ clicks: 2
 
 <div v-click="1">Welke poort maakt de linker kolom? En de rechter?</div>
 
-<div v-click="2">Links is AND. Rechts lijkt op OR, behalve bij 1 en 1.</div>
+<div v-click="2">Links is AND. Rechts lijkt op OR. In welke rij niet?</div>
 
 <!--
 ONTDEKKEN (0:06 tot 0:09). De waarheidstabellen uit K1.1 en K1.2 komen terug.
@@ -286,7 +286,7 @@ clicks: 1
 <!--
 CONTROLE 5 (0:33 tot 0:34). Doel 3. Wisbordjes, tegelijk omhoog. Ik ga pas verder naar het zelfstandig werken als ongeveer 80% het goed heeft.
 1 + 0 + 1 = 10: som 0, overdracht 1. Wie B kiest, telt 1 + 1 niet als 10. Wie A kiest, negeert de derde ingang.
-Heeft minder dan 80% het goed, dan doen we nog twee rijen van opdracht 1 samen en kort ik het zelfstandig werken in.
+Heeft minder dan 80% het goed: doe rij 6 en 8 opnieuw samen, draad voor draad, en houd 8 minuten over.
 -->
 
 ---
@@ -305,7 +305,7 @@ Klaar? Opdracht 6. Thuis havo: 2c. Thuis vwo: 2c, 4b en 4c.
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 5 onder de 80% zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Zat de klas bij controle 5 onder de 80%: doe rij 6 en 8 opnieuw samen, draad voor draad, en houd 8 minuten over. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Huiswerk: 2c voor iedereen, 4b (Python) en 4c ook voor vwo. Zonder computer vul je bij 4b alleen de puntjes in. Opdracht 6 is vrijwillig.
 -->
