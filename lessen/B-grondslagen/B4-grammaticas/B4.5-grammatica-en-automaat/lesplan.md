@@ -134,7 +134,7 @@ Op de slide staat:
 
 - Basis: opdracht 2, 3 en 5. Verdieping: opdracht 2, 4 en 5.
 - De eerste twee minuten werk je alleen.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan je buur, dan ik.
 - Klaar? Maak opdracht 6.
 - Thuis basis: 2c, 2d, 4, 5e t/m 5g. Verdieping: 2c, 2d, 4d, 5a t/m 5d en 6.
 

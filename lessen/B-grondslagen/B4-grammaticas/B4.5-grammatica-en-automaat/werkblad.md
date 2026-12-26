@@ -2,7 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-**Dit leer je.** Je ziet hoe regels en een tekening bij elkaar horen, en wanneer alleen regels genoeg zijn.
+**Dit leer je.** Je ziet hoe regels en een tekening bij elkaar horen, en wanneer een automaat niet genoeg is.
 
 > **Woorden.** Een **hoofdletter** is een nonterminal, een **kleine letter** is een terminal: die komt in het woord. **S** is het startsymbool. **ε** is het lege woord: met de regel `A → ε` verdwijnt A en komt er niets voor in de plaats. Staan er nog andere hoofdletters, dan ga je daarmee verder.
 
@@ -161,4 +161,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Vraag bij elke taal: hoeveel moet je hoogstens onthouden?
 - **Opdracht 5, hint 2.** Een vaste vorm, zoals vier cijfers, heeft een grens. Haakjes in haakjes kunnen altijd dieper.
 - **Opdracht 6, hint 1.** Haal van `abba` de eerste en de laatste letter weg. Wat houd je over?
-- **Opdracht 6, hint 2.** Eén regel is `S → aSa`. Welke regel doet hetzelfde met b, en wanneer stop je?
+- **Opdracht 6, hint 2.** Welke regel zet aan beide kanten dezelfde letter? En wanneer stop je?

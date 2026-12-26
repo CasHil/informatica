@@ -13,7 +13,7 @@ Een rijtje regels en een tekening. Wat hebben ze samen?
 
 <!--
 Les B4.5, alleen vwo. Vorige les: reguliere expressies (B4.4). Hier komen B3 (automaten), B4 (grammatica's) en vooral B3.5 (wat een automaat niet kan) samen.
-Klaarleggen: wisbordjes en stiften, werkblad B4.5 (één per leerling), exit-tickets, kladpapier voor de ontdekking.
+Klaarleggen: wisbordjes en stiften, werkblad B4.5 (één per leerling, pas uitdelen bij slide 12), exit-tickets, kladpapier voor de ontdekking.
 -->
 
 ---
@@ -253,7 +253,7 @@ import { evenA, regelsEvenA } from './components/automaten'
 <GrammaticaAutomaat :regels="regelsEvenA" :automaat="evenA" :onthul="true" />
 
 <!--
-BEGELEIDE INOEFENING (0:31 tot 0:36), werkblad opdracht 1. Dezelfde automaat als in B3.3, B3.4 en B3.5 (even aantal a's), nu met de toestanden S en T. De tekening is zichtbaar; de regels komen pas bij de klik.
+BEGELEIDE INOEFENING (0:31 tot 0:36). Deel nu het werkblad uit, opdracht 1. Dezelfde automaat als in B3.3, B3.4 en B3.5 (even aantal a's), nu met de toestanden S en T. De tekening is zichtbaar; de regels komen pas bij de klik.
 Eerst doen de leerlingen 1a en 1b alleen, in een minuut: voorspellen welke woorden (ab en aab) bij de grammatica van de ontdekking horen en een regel toevoegen zodat ook a een woord is (A → ε).
 Ik doe 1c: de pijl van S naar T met a. "Links van de pijl komt waar ik vandaan kom, rechts wat ik lees en waar ik heen ga: S → aT." Klik 1.
 Wij doen 1d, CONTROLE 4 (schrijf-en-laat-zien): de regels voor de pijlen uit T. Help wie twijfelt met een vraag: "Wat weet je nu al?" Iedereen schrijft ze op het wisbordje en laat ze zien. Goed: T → aS en T → bT. Dan klik ik 2 en 3 (de pijlen verschijnen mee).
@@ -268,7 +268,7 @@ Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S �
 - Basis: opdracht 2, 3 en 5
 - Verdieping: opdracht 2, 4 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -282,10 +282,9 @@ Verdieping: 2c, 2d, 4d, 5a t/m 5d en 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik start alleen als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 1e tot en met 1g klassikaal en kort ik de tijd in tot 7 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1e tot en met 1g. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Alles kan op papier; er is geen computer nodig.
-Huiswerk basis: opdracht 2c, 2d, 4 en 5e tot en met 5g. Huiswerk verdieping: opdracht 5a tot en met 5d en 6.
-Huiswerk verdieping: opdracht 2c, 2d, 4d, 6 en de rest van 5. Geef de antwoorden van het huiswerk mee.
+Huiswerk basis: opdracht 2c, 2d, 4 en 5e tot en met 5g. Huiswerk verdieping: opdracht 2c, 2d, 4d, 5a tot en met 5d en 6. Geef de antwoorden van het huiswerk mee.
 -->
 
 ---
