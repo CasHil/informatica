@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "recursie-met-een-trap-van-blokjes",
     "titel": "Recursie met een trap van blokjes",
-    "intro": "Links zie je een trap van blokjes, rechts per hoogte één regel. Geel is een vraag die wacht op antwoord. Bedenk eerst hoeveel blokjes de trap heeft en klik dan op **Volgende**.",
+    "intro": "Hoeveel blokjes zitten er in een trap? Geel is een vraag die wacht op antwoord. Schat eerst het aantal en klik dan op **Start**.",
     "begrippen": [
       {
         "term": "Recursie",
@@ -62,7 +62,7 @@
     "dia": 8,
     "slug": "recursie-in-het-geheugen",
     "titel": "Recursie in het geheugen",
-    "intro": "Hier telt `blokjes(n)` de blokjes van een trap van hoogte `n`. Links staat de code, rechts de kaders in het geheugen. Klik op **Volgende** en kijk hoeveel kaders er tegelijk zijn.",
+    "intro": "Hoe onthoudt Python elke vraag die nog wacht? Links staat de code, rechts de kaders. Klik op **Start** en tel de kaders.",
     "begrippen": [
       {
         "term": "Recursie",
@@ -105,7 +105,7 @@
     "props": {
       "basisgeval": "nee"
     },
-    "intro": "Links staat de code, rechts de stapel kaders. Klik op **Volgende** en kijk wat er gebeurt als de stapel steeds hoger wordt. Zet daarna bij **Probeer zelf** een basisgeval in de functie.",
+    "intro": "Wat gebeurt er als een functie nooit stopt? Klik op **Start** en kijk naar de stapel. Zet daarna bij **Probeer zelf** een basisgeval erin.",
     "begrippen": [
       {
         "term": "Kader",
