@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed
 layout: cover
 ---
 
-# Wat doet dit over tien jaar?
+# De gevolgen van techniek voorspellen
 
-Voorspellen met een keten van gevolgen
+Wat doet een uitvinding over tien jaar?
 
 <!--
 Les Q1.4. Vorige les: Q1.3 (Nieuws, bubbels en democratie). Volgende les: Q2.1 (Van wie is het?). Bouwt op Q1.1 (keten met dus, neveneffect). Q1.3 eindigde met: wat betekent dit voor over tien jaar?
@@ -105,9 +105,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opschrijven: een keten van gevolgen
-- Beoordelen: zekerheid en aanname per gevolg
-- Bedenken: een signaal om te toetsen
+- Een keten van gevolgen opschrijven
+- Zeggen hoe zeker elk gevolg is
+- Bedenken hoe je later controleert
 
 </Stagger>
 
@@ -124,15 +124,16 @@ Waarom: bedrijven, scholen en de overheid kiezen nu al voor wat over tien jaar g
 clicks: 1
 ---
 
-# Wat is het laatste gevolg in deze keten?
+# Wat voor gevolg is het laatste in deze keten?
 
-Een drone brengt een pakje binnen tien minuten. Mensen bestellen vaker online. Winkelstraten krijgen minder klanten.
+Drones gaan pakjes brengen. Pakjes komen sneller. Dus bestellen mensen vaker online. Dus krijgen winkelstraten minder klanten.
 
 <Keuze :opties="['Een vervolggevolg', 'Een eerste gevolg', 'Een winnaar', 'Een verliezer']" :goed="0" />
 
 <!--
 CONTROLE 1 (0:12 tot 0:15). Doel 1. Alle bordjes gaan tegelijk omhoog.
-Goed: A. Het eerste gevolg is "mensen bestellen vaker online". Het laatste volgt daaruit.
+Goed: A. Het eerste gevolg is "pakjes komen sneller". Het laatste volgt uit wat mensen daarna doen.
+Daarna mondeling: ""Pakjes komen sneller." Is dat een vervolggevolg?" (nee, een eerste gevolg)
 Wie B kiest, legt de pijl verkeerd. Dan vraag ik: "Komt het direct van de drone, of via wat mensen gaan doen?"
 Wie C of D kiest, haalt een andere vraag erbij: een winnaar of verliezer is een persoon, geen gevolg. Ik wijs terug naar de auto.
 Heeft minder dan 80% het goed, dan maak ik nog één keten samen met de klas op het bord (bijvoorbeeld de smartphone: foto's maken, delen, ...).
@@ -160,7 +161,7 @@ Ik zeg: "Merk je dat ik steeds 'alleen als' zei? Dat is de aanname. Daar gaat de
 clicks: 4
 ---
 
-# Elk gevolg heeft een zekerheid en een aanname
+# Hoe zeker is elk gevolg?
 
 <GevolgenKeten set="bus" modus="label" />
 
@@ -187,6 +188,7 @@ CONTROLE 2 (0:23 tot 0:25). Doel 2. Alle bordjes gaan tegelijk omhoog.
 Goed: B. Het past bij een trend die al loopt, maar het is niet het directe gevolg van de techniek zelf: hangt af van geld en regels.
 Wie A kiest, verwart "het gebeurt al" met "het blijft gebeuren". Ik vraag: "Wat kan het stoppen?"
 Wie C kiest, redeneert niet per se fout. Zegt iemand dat de trend kan stoppen, dan bevestig ik dat en noem ik de aanname erbij. Maar bij een trend die al loopt, zeg ik waarschijnlijk.
+Daarna mondeling: ""De gemeente geeft het geld aan meer ritten uit." Is dat een aanname?" (ja) En: ""Dorpen krijgen vaker een bus." Is dat de aanname?" (nee, dat is het gevolg)
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en leg ik het label per knoop opnieuw uit.
 -->
 
@@ -217,6 +219,7 @@ clicks: 1
 CONTROLE 3 (0:27 tot 0:29). Doel 3. Alle bordjes gaan tegelijk omhoog.
 Goed: D. Het is een getal, voor een heel jaar, en je kunt het jaar erna vergelijken.
 Wie A kiest, geeft een mening, en die is geen signaal. Wie B kiest, noemt een gebeurtenis die niets zegt over meer bestellen. Wie C kiest, is te vaag: drukker waar en hoeveel?
+Daarna mondeling: ""Mensen vinden bezorgen fijn." Is dat een signaal?" (nee, je kunt het niet tellen)
 Heeft minder dan 80% het goed, dan zet ik nog twee voorbeelden op het bord voordat ze zelf aan de slag gaan.
 -->
 
@@ -226,22 +229,23 @@ clicks: 2
 
 # Samen: een oortje dat live vertaalt
 
-Opdracht 1. Zet de keten in je schrift.
+Werkblad opdracht 1.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
-Eerst bedenk je met je buur één eerste gevolg en één vervolggevolg. Daarna kies je een label en een signaal.
+Vul met je buur de keten in. Geef elk gevolg een label. Bedenk daarna een signaal.
 
-</div>
+</v-click>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Wie heeft een signaal met een getal erin? Lees het voor.
 
-</div>
+</v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:29 tot 0:35). Ik doe (de bus, net), wij doen (dit oortje), jij doet (zo meteen).
+Ik deel het werkblad uit. Het eerste gevolg doen we samen op het bord.
 Klik 1 (twee minuten): tweetallen vullen de keten in op werkblad opdracht 1. Ik loop rond. Voorbeeldantwoord: eerste gevolg "mensen kunnen overal praten zonder een taal te leren"; vervolggevolg "minder mensen leren een vreemde taal" (mogelijk).
 Klik 2: ik laat twee signalen voorlezen en vraag de klas: getal, plek, moment? Zo niet, dan maken we het scherper.
 Ik zeg: "Wie kan nu zonder mij een keten met drie delen maken? Steek je hand op." Pas als ongeveer 80% dat kan, begin ik met zelfstandig werken.
@@ -254,19 +258,15 @@ Ik zeg: "Wie kan nu zonder mij een keten met drie delen maken? Steek je hand op.
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 3 en 4
 - De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Eerst een hint, je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Havo: opdracht 4. Vwo: opdracht 2. Ik kijk mee.
-
-</div>
+Klaar? Havo: 4, vwo: 2, daarna 6. Thuis havo: 5. Thuis vwo: 2 en 5.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Ik begin pas als bij het wij-doen-moment de handen omhoog gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 4, vwo opdracht 2). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 2.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 4, vwo opdracht 2, daarna allebei opdracht 6). Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de leerlingen die bij de controles twijfelden. Havo kiest een techniek uit opdracht 3 en maakt één keten; vwo maakt twee takken en doet opdracht 4.
 Opdracht 2 is voor vwo huiswerk. Opdracht 5 is huiswerk. Ik vraag naar de aanpak: "Hoe controleer je dat?"
 -->
@@ -275,7 +275,9 @@ Opdracht 2 is voor vwo huiswerk. Opdracht 5 is huiswerk. Ik vraag naar de aanpak
 
 # Wat neem je mee uit deze les?
 
-1. Maak een keten van drie gevolgen voor een slimme bril.
+Een slimme bril filmt en vertelt wat je ziet. Schrijf op je briefje, met je naam.
+
+1. Maak een keten van drie gevolgen.
 2. Geef elk gevolg een label.
 3. Bedenk één signaal.
 
@@ -292,8 +294,8 @@ layout: end
 
 # En wie mag dat maken?
 
-Volgende les: Van wie is het?
+Volgende les havo: Van wie is het? Vwo: eerst een toekomstscenario.
 
 <!--
-AFSLUITING (0:50). Vooruitblik op Q2.1: techniek wordt gemaakt en gedeeld. Wie is de eigenaar van wat je maakt, en wat mag een ander ermee?
+AFSLUITING (0:50). Vwo gaat verder met Q1.5, een toekomstscenario onderbouwen. Vooruitblik op Q2.1: techniek wordt gemaakt en gedeeld. Wie is de eigenaar van wat je maakt, en wat mag een ander ermee?
 -->

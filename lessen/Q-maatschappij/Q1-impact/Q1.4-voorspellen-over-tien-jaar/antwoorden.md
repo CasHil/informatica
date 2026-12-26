@@ -73,6 +73,14 @@ Vwo: de tweede tak heeft een ander eerste gevolg, geen kopie.
 
 (T2) Open. Kijk of de leerling een eerste gevolg, een vervolggevolg en een oordeel geeft (was het te voorspellen?). Vaak is het antwoord: het eerste gevolg wel, het vervolggevolg meestal niet. Dat is de kern van de les.
 
+## Opdracht 6 (extra)
+
+**a.** (I) Ja. Bijvoorbeeld: "Volgend jaar loopt het netwerk van de school vast door alle filmpjes." De school koopt daarom op tijd een sneller netwerk, en het loopt niet vast. Elk voorbeeld waarin iemand door de voorspelling iets anders doet, is goed.
+
+**b.** (I) Ja. Bijvoorbeeld: "Iedereen gaat deze app gebruiken." Mensen downloaden hem om niets te missen.
+
+**c.** (I) Niet altijd. Een waarschuwing kan juist werken doordat ze niet uitkomt. Kijk of de aanname klopte: die kan zijn veranderd door de voorspelling zelf. Een goed antwoord noemt dat je dit moet nagaan voordat je oordeelt.
+
 ## Exit-ticket
 
 Over een slimme bril die filmt en je alles om je heen toont. Voorbeeld:

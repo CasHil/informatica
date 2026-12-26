@@ -104,7 +104,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Drone, online bestellen, winkelstraten: wat is het laatste gevolg? | A (vervolggevolg) | 1 | Nog één keten samen op het bord, bijvoorbeeld de smartphone |
+| 1 | 8 | Drone, online bestellen, winkelstraten: wat voor gevolg is het laatste? | A (vervolggevolg) | 1 | Nog één keten samen op het bord, bijvoorbeeld de smartphone |
 | 1b | 8 | "Pakjes komen sneller." Is dat een vervolggevolg van de drone? (ja of nee) | Nee | 1 | Vraag: "Komt het direct van de drone?" Dan is het een eerste gevolg |
 | 2 | 11 | Elk jaar meer proefroutes. Welk label past bij "over tien jaar meer"? | B (waarschijnlijk) | 2 | Terug naar slide 10; leg de labels opnieuw uit |
 | 2b | 11 | "De gemeente geeft het geld aan meer ritten uit." Is dat een aanname? (ja of nee) | Ja | 2 | Vraag: "Moet dit waar zijn, zodat het gevolg uitkomt?" |
@@ -129,7 +129,7 @@ Bij opdracht 2 (de bussen) staan de labels op slide 10. De laatste regel, "over 
 
 ## Zelfstandig werken
 
-**Slide 15, 10 minuten.** Begin pas als moment 4 goed ging; maak anders eerst opdracht 1 samen af. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Havo opdracht 4, vwo opdracht 2."
+**Slide 15, 10 minuten.** Begin pas als moment 4 goed ging; maak anders eerst opdracht 1 samen af. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Havo opdracht 4, vwo opdracht 2, daarna 6."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -137,6 +137,7 @@ Bij opdracht 2 (de bussen) staan de labels op slide 10. De laatste regel, "over 
 | 3 | Een eigen keten met labels en een signaal | in de les (één keten) | in de les (twee takken) | 7 minuten |
 | 4 | Het onzekerste gevolg; wie wint en wie verliest | extra | in de les | 3 minuten |
 | 5 | Interview over een techniek uit iemands leven | huiswerk | huiswerk | 15 minuten |
+| 6 (extra) | Kan een voorspelling zichzelf veranderen? | wie klaar is | wie klaar is | 8 minuten |
 
 Wie bij moment 4 twijfelde, begint met jou aan opdracht 2. Vraag bij het rondlopen: "Hoe controleer je dat?"
 
@@ -154,13 +155,13 @@ Voorbeeld: "Mensen filmen elkaar zonder dat het opvalt" (zeker), "Winkels vragen
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (signaal zonder getal, plek of moment … %). Is vraag 3 bij minder dan 80% goed, begin de volgende les dan met één minuut over goede en slechte signalen. Bij vraag 2: neem de labels nog één keer door met de bussenketen van slide 10.
 
-**Slide 17.** Vooruitblik op Q2.1: "Van wie is wat je maakt?" Vwo komt in Q1.5 terug op labels, aannames en signalen.
+**Slide 17.** Vooruitblik op Q2.1: "Van wie is wat je maakt?" Vwo gaat eerst naar Q1.5 en komt daar terug op labels, aannames en signalen.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** één keten met een eerste gevolg en twee vervolggevolgen, labels en één signaal.
 - **Vwo:** twee takken, een aanname bij elk gevolg, en in opdracht 4 het onzekerste gevolg met een winnaar en een verliezer. Q1.5 bouwt hierop een onderbouwd scenario.
-- **Sneller klaar:** havo opdracht 4, vwo opdracht 2. Opdracht 5, het interview, is huiswerk.
+- **Sneller klaar:** havo opdracht 4, vwo opdracht 2, daarna opdracht 6. Opdracht 5, het interview, is huiswerk.
 - **Meer steun nodig:** de bussenketen van slide 9 als voorbeeld naast opdracht 3.
 
 ## Misconcepties
@@ -176,7 +177,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 14: eerder verklapt het de ontdekking. De hints staan achteraan.
 - Wisbordjes en stiften, losse blaadjes voor slide 3, briefjes voor het exit-ticket.
 - Slide 5, 9 en 10 zijn interactief (doel 1 en 2). Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Bronnen en feiten: de les gebruikt geen cijfers. De autoketen (buitenwijken, files, winkels langs de snelweg) is algemeen bekende geschiedenis; wie dat in de klas wil onderbouwen, vindt achtergrond bij het Kennisinstituut voor Mobiliteitsbeleid (kimnet.nl). Over zelfrijdende proefbussen in Nederland: de RDW keurde in 2025 de eerste zelfrijdende bus op de openbare weg goed (bron: RDW, Eerste zelfrijdende bus op de openbare weg in Nederland, https://www.rdw.nl/over-rdw/nieuws/2025/rdw-verleent-goedkeuring-aan-eerste-zelfrijdende-bus-op-de-openbare-weg-in-nederland, geraadpleegd 2026-12-07); de bus in de les is een voorbeeld.
