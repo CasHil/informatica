@@ -47,7 +47,7 @@ Vaste woorden: **persona** (een bedachte persoon, gebouwd op wat je weet over ec
 | 0:19 | Uitleg en voordoen, controle 2 | 11, 12, 13 | Het scenario van Lars | Zegt wat elke zin doet |
 | 0:26 | Uitleg, controle 3 | 14, 15 | Besluiten met "want" | Schrijft een letter |
 | 0:30 | Uitleg, controle 4 | 16, 17 | Legt uit waar een persona vandaan komt | Schrijft een letter |
-| 0:33 | Zelfstandig werken | 18 | Loopt rond | Werkblad per tweetal |
+| 0:33 | Zelfstandig werken | 18 | Loopt rond | Werkblad, in tweetallen |
 | 0:45 | Exit-ticket en vooruitblik | 19, 20 | Deelt briefjes uit | Vult het briefje alleen in |
 
 > **Loopt de les uit?** Laat slide 16 en controle 4 vallen en vertel de twee vragen bij het zelfstandig werken. Kort het werken in tot 10 minuten; het scenario wordt dan huiswerk voor UX2.2. Sla controle 3 en het exit-ticket niet over: die toetsen doel 3.
@@ -97,18 +97,18 @@ Iedereen antwoordt tegelijk op een wisbordje. Bij controle 1 en 2 overleggen twe
 | 1 | 10 | Welke persona kun je gebruiken om te ontwerpen? | B (Lieke, 16, voor vrijdag een boek) | 1 | Op het bord: "Mila, 17, zoekt een rooster en heeft haast" tegenover "tieners" |
 | 2 | 13 | Welke tekst is een scenario? | C (Lieke staat bij de bushalte, zoekt een boek en geeft het op) | 2 | Slide 12 nog eens: "Wat gebeurt er, in welke volgorde?" |
 | 3 | 15 | Welk ontwerpbesluit komt uit een persona? | A (grote letters, want Bep legt haar bril vaak weg) | 3 | Twee besluiten op het bord: "persona of smaak?" |
-| 4 | 17 | Welke frustratie komt van echte mensen? | D (twee reizigers zeiden het zelf) | 1 | Slide 16 nog eens |
+| 4 | 17 | Twee reizigers met een ander doel: wat doe je? | D (één persona met één van die doelen) | 1 | Slide 16 nog eens |
 
 Wat foute antwoorden betekenen:
 
 - Moment 1, A: een groep in plaats van een persoon. C: een wens zonder persoon. D: de leerling ontwerpt voor zichzelf.
 - Moment 2, A: een lijst functies. B: een eis. D: een regel van de persona.
-- Moment 3, B: smaak als reden. C en D: een groep of "gebruikers" in het algemeen.
-- Moment 4, A: een gok over een hele groep. B: ontwerpt voor zichzelf. C: een gemiddelde dat van niemand is.
+- Moment 3, B: smaak als reden. C: de leerling kijkt naar andere apps. D: "gebruikers" in het algemeen.
+- Moment 4, A: twee doelen in één persoon. B: de leerling ontwerpt voor zichzelf. C: een gemiddelde dat niemand is.
 
 ## Zelfstandig werken
 
-**Slide 18, 12 minuten.** Begin pas als controle 3 en 4 goed gingen. Anders doe je opdracht 1 en 2 eerst klassikaal. Elk tweetal krijgt één werkblad.
+**Slide 18, 12 minuten.** Begin pas als controle 3 en 4 goed gingen. Anders doe je opdracht 1 en 2 eerst klassikaal. Elke leerling krijgt een werkblad; in het tweetal schrijven ze allebei op wat ze samen bedenken.
 
 **Wij doen, 2 minuten.** Neem Bep van slide 5 (74, verlengt een boek op de tablet, haar bril ligt in een andere kamer). Iedereen schrijft op een wisbordje haar doel in de app en haar frustratie; bordjes tegelijk omhoog. Help met een vraag, niet met het antwoord: "Wat weet je nu al van Bep?" Goed: het doel is een boek verlengen voor de datum; de frustratie is te kleine letters en knoppen zonder bril.
 
@@ -136,7 +136,7 @@ Wie bij controle 3 of 4 fout zat, begint met jou aan opdracht 3, met de zinsbegi
 **Slide 19, 4 minuten.** Iedereen schrijft een eigen briefje met naam en levert het in bij de deur.
 
 1. Maak een persona voor een bushalte-app: naam en leeftijd, doel en frustratie. (Doel 1)
-2. Schrijf in drie zinnen een scenario voor die persona. (Doel 2)
+2. Scenario voor die persona: schrijf de eerste zin (waarom nu) en wat er misgaat. (Doel 2)
 3. Noem een ontwerpbesluit dat volgt uit je persona, met "want". (Doel 3)
 
 Noteer na de les per vraag het percentage goed. Is vraag 3 bij minder dan 80% goed, zet de besluiten van slide 14 en 15 dan aan het begin van UX2.2 nog eens op het bord: "persona of smaak?"
@@ -165,6 +165,6 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 bij minder dan 80% go
 ## Materiaal
 
 - De [dia's](slides.md). Slide 5, 9 en 12 zijn animaties: elke klik is één stap.
-- Het [werkblad](werkblad.md), één per tweetal. Deel het pas uit bij slide 18.
+- Het [werkblad](werkblad.md), één per leerling. Deel het pas uit bij slide 18.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Er zijn geen echte merken of personen gebruikt. Persona's en scenario's zijn gangbare ontwerpmethoden; de lesversie is klein.

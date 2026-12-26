@@ -68,5 +68,5 @@ Goed is: een besluit met een "want" dat naar de persona wijst. Fout is: "want ik
 ## Exit-ticket
 
 1. (T2) Voorbeeld: Lieke, 17, wil weten of haar bus van 8:05 op tijd is; ze ergert zich eraan dat de app elke keer vraagt in te loggen. (doel 1) Veelgemaakte antwoorden: een groep ("scholieren"), een doel dat geen taak is ("naar school gaan") of geen frustratie.
-2. (T2) Voorbeeld: Lieke staat bij de halte en heeft haast. Ze opent de app en moet eerst inloggen. Hierdoor mist ze haar bus. (doel 2) Veelgemaakte antwoorden: een lijst functies, of een verhaal zonder hindernis.
+2. (T2) Voorbeeld: "Lieke staat bij de halte en haar bus komt zo." Wat misgaat: de app vraagt eerst om in te loggen. (doel 2) Veelgemaakte antwoorden: een lijst functies, of geen hindernis.
 3. (T1) Voorbeeld: Houd de ingelogde sessie vast, want Lieke heeft haast. (doel 3) Veelgemaakte antwoorden: "Maak de app mooi, want gebruikers houden daarvan" (een groep, geen persoon) of "want ik vind het mooi" (smaak).

@@ -1,10 +1,10 @@
 # Werkblad UX2.1: Persona's en scenario's: voor wie ontwerp je?
 
-Namen van het tweetal: ............................................  Klas: ..............
+Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je bedenkt een gebruiker voor een app en schrijft op wat die meemaakt.
 
-Je maakt samen een persona en een scenario voor een app. Bewaar dit werkblad, want je hebt het volgende les nodig.
+Je maakt in een tweetal een persona en een scenario voor een app. Schrijf allebei op wat jullie samen bedenken. Bewaar dit werkblad, want je hebt het volgende les nodig.
 
 ## Opdracht 1: Kies een app
 

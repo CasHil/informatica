@@ -13,7 +13,7 @@ Voor wie ontwerp je?
 
 <!--
 Les UX2.1. Vorige les: een bestaande app ontleden (UX1.5). Dit is de eerste les van UX2: zelf ontwerpen.
-Klaarleggen: wisbordjes en stiften, werkblad UX2.1 (één per tweetal, plus één per leerling voor het exit-ticket), exit-tickets.
+Klaarleggen: wisbordjes en stiften, werkblad UX2.1 (één per leerling), exit-tickets.
 -->
 
 ---
@@ -255,11 +255,11 @@ clicks: 1
 
 Schrijf de letter op je wisbordje.
 
-<Keuze :opties="['Grote letters, want Bep legt haar bril vaak weg', 'Blauw, want ik vind blauw mooi', 'Een chat, want jongeren houden daarvan', 'Alles in één scherm, want gebruikers willen alles']" :goed="0" />
+<Keuze :opties="['Grote letters, want Bep legt haar bril vaak weg', 'Blauw, want ik vind blauw mooi', 'Een chat, want andere apps hebben dat ook', 'Alles in één scherm, want gebruikers willen alles']" :goed="0" />
 
 <!--
 CONTROLE 3 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Goed: A (Bep uit slide 5).
-Wie B kiest, geeft smaak als reden. Wie C kiest, gebruikt een groep, geen persoon. Wie D kiest, gebruikt "gebruikers" in het algemeen.
+Wie B kiest, geeft smaak als reden. Wie C kiest, kijkt naar andere apps en niet naar de persona. Wie D kiest, gebruikt "gebruikers" in het algemeen.
 Heeft minder dan 80% het goed, dan zet ik twee besluiten op het bord en zegt de klas bij elk: "persona of smaak?"
 -->
 
@@ -279,16 +279,16 @@ Een persona is geen gemiddelde van alle gebruikers; het is één duidelijke pers
 clicks: 1
 ---
 
-# Welke frustratie komt van echte mensen?
+# Je sprak twee reizigers. Wat doe je?
 
-Schrijf de letter op je wisbordje.
+De een zoekt zijn halte, de ander wil weten of de bus te laat is.
 
-<Keuze :opties="['Alle ouderen zien slecht, dat weet iedereen', 'Ik zou zelf een donker scherm willen', 'Gemiddeld geven gebruikers de app een 6,8', 'Twee reizigers zeiden: ik zoek elke ochtend mijn lijn']" :goed="3" />
+<Keuze :opties="['Een naam en foto kiezen die bij allebei past', 'Kiezen wat jij het handigst vindt', 'Een persona maken die het gemiddelde is', 'Eén persona maken met één van die doelen']" :goed="3" />
 
 <!--
 CONTROLE 4 (0:31 tot 0:33). Wisbordjes, tegelijk omhoog. Goed: D.
-Wie A kiest, gokt over een hele groep. Wie B kiest, ontwerpt voor zichzelf. Wie C kiest, neemt een gemiddelde dat van niemand is.
-Heeft minder dan 80% het goed, dan doe ik slide 16 nog eens en leg ik het verschil met slide 5 uit (D past bij niemand).
+Wie A kiest, houdt twee doelen in één persoon. Wie B kiest, ontwerpt voor zichzelf. Wie C kiest, maakt een persoon die niemand is.
+Heeft minder dan 80% het goed, dan doe ik slide 16 nog eens en leg ik het verschil met slide 5 uit (scherm D paste bij niemand).
 -->
 
 ---
@@ -306,7 +306,7 @@ Thuis havo: 5. Thuis vwo: 5, 6 en 7. Bewaar je werkblad.
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doen we eerst opdracht 1 en 2 klassikaal en kort ik de tijd in.
-Per tweetal één werkblad (opdracht 1 tot en met 4; opdracht 5 tot en met 7 zijn huiswerk); iedereen maakt het exit-ticket zelf.
+Elke leerling krijgt een werkblad; in het tweetal schrijven ze allebei op wat ze samen bedenken. Opdracht 1 tot en met 4 in de les, 5 tot en met 7 thuis. Iedereen maakt het exit-ticket zelf.
 Onder elk blad staan hints. Ik zeg: "Lees er één tegelijk."
 Eerst wij doen, 2 minuten: Bep van slide 5. Iedereen schrijft op een wisbordje haar doel in de app en haar frustratie. Ik help met een vraag: "Wat weet je nu al van Bep?" Goed: een boek verlengen voor de datum; te kleine letters en knoppen zonder bril.
 Ik zeg de zes punten: wat (opdracht 1 tot en met 4), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; het werkblad bewaren voor UX2.2; opdracht 5 is huiswerk) en klaar (opdracht 5).
@@ -319,14 +319,14 @@ Ik zeg: bewaar het werkblad, want je persona en scenario kun je later gebruiken.
 # Wat neem je mee uit deze les?
 
 1. Maak een persona voor een bushalte-app
-2. Schrijf een scenario van drie zinnen
+2. Scenario: de eerste zin, en wat misgaat
 3. Schrijf een ontwerpbesluit met "want"
 
 Werk alleen. Zet je naam op je briefje.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, individueel, inleveren bij de deur.
-Goed bij 1 (doel 1): een naam en leeftijd, een doel en een frustratie. Bij 2 (doel 2): drie zinnen over één taak met een obstakel. Bij 3 (doel 3): een besluit met "want" dat naar de persona verwijst.
+Goed bij 1 (doel 1): een naam en leeftijd, een doel en een frustratie. Vraag 2 voluit: "Schrijf de eerste zin (waarom nu) en wat er misgaat." Bij 2 (doel 2): een aanleiding en een hindernis bij één taak. Bij 3 (doel 3): een besluit met "want" dat naar de persona verwijst.
 Ik sorteer de briefjes op vraag 3. Veel foute antwoorden betekent dat ik aan het begin van UX2.2 de besluiten van slide 14 en 15 nog eens op het bord zet: "persona of smaak?".
 -->
 
