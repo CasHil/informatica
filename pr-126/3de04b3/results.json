@@ -1,0 +1,1973 @@
+{
+  "version": 3,
+  "sha": "3de04b3ac2636b1d49e99777df8e0754c8f18bc0",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-126.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of B1.7 opens with what the student learns",
+      "path": "/les/B1.7/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je voorspelt hoeveel werk een algoritme doet als de lijst veel langer wordt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je voorspelt hoeveel werk een algoritme doet als de lijst veel langer wordt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Efficiëntie: stappen tellen"
+        }
+      ],
+      "path": "/dia/B1.7/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Efficiëntie: stappen tellen"
+        }
+      ],
+      "path": "/dia/B1.7/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Efficiëntie: stappen tellen"
+        }
+      ],
+      "path": "/dia/B1.7/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Efficiëntie: stappen tellen"
+        }
+      ],
+      "path": "/dia/B1.7/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "Efficiëntie: hoeveel stappen kost een algoritme?"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "Efficiëntie: hoeveel stappen kost een algoritme?"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        }
+      ],
+      "path": "/les/B1.6/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        }
+      ],
+      "path": "/les/B1.6/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        }
+      ],
+      "path": "/les/B1.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        }
+      ],
+      "path": "/les/B1.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        }
+      ],
+      "path": "/les/B1.6/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        }
+      ],
+      "path": "/les/B1.6/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B1.7: Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B1.7: Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (T2) Er zijn twee keer zoveel rondes, en elke ronde is twee keer zo lang: 2 × 2 = 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1) 1 000 000 / 1 000 000 000 = 0,001 seconde (een duizendste seconde)."
+        },
+        {
+          "kind": "added",
+          "text": "a. Voorbeeld op het werkblad: 0,001 seconde (een duizendste seconde)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Selection sort niet: het doet bij elke lijst van n getallen n(n − 1)/2 vergelijkingen, ook als de lijst al gesorteerd is. Insertion sort wel: bij een gesorteerde lijst doet het er maar n − 1."
+        }
+      ],
+      "path": "/les/B1.7/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B1.7: Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B1.7: Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (T2) Er zijn twee keer zoveel rondes, en elke ronde is twee keer zo lang: 2 × 2 = 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1) 1 000 000 / 1 000 000 000 = 0,001 seconde (een duizendste seconde)."
+        },
+        {
+          "kind": "added",
+          "text": "a. Voorbeeld op het werkblad: 0,001 seconde (een duizendste seconde)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Selection sort niet: het doet bij elke lijst van n getallen n(n − 1)/2 vergelijkingen, ook als de lijst al gesorteerd is. Insertion sort wel: bij een gesorteerde lijst doet het er maar n − 1."
+        }
+      ],
+      "path": "/les/B1.7/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.8 Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "B1.8 Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Woorden in deze les: n (het aantal getallen), stap (één vergelijking), verdubbelproef (maak n twee keer zo groot en kijk wat het aantal stappen doet), lineair (× 2) en kwadratisch (× 4). De groei van binair zoeken heet voor havo \"zoals binair zoeken\"; vwo hoort ook logaritmisch. Geen O-notatie voor havo en geen exponentiële groei (B1.10)."
+        },
+        {
+          "kind": "added",
+          "text": "Woorden in deze les: n (het aantal getallen), stap (één vergelijking), verdubbelproef (maak n twee keer zo groot en kijk wat het aantal stappen doet), lineair (× 2) en kwadratisch (× 4). De groei van binair zoeken heet voor havo \"zoals binair zoeken\"; vwo hoort ook logaritmisch. Geen O-notatie voor havo en geen exponentiële groei: die komt in B1.10, over hoe snel het werk kan exploderen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "voor lineair zoeken, binair zoeken en selection sort het aantal stappen bij n, 2n, 4n en 8n invullen door te verdubbelen (toepassen). Je laat het zien door de verdubbeltabel van opdracht 1 af te maken."
+        },
+        {
+          "kind": "added",
+          "text": "voor lineair zoeken, binair zoeken en insertion sort (ergste geval) het aantal stappen bij n, 2n, 4n en 8n invullen door te verdubbelen (toepassen). Je laat het zien door de verdubbeltabel van opdracht 1 af te maken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift, een rekenmachine en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een paar laptops met Python voor wie eerder klaar is (opdracht 7)."
+        },
+        {
+          "kind": "added",
+          "text": "Twee of drie laptops met Python en verdubbelproef.py voor wie eerder klaar is (opdracht 7)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Binair zoeken: bij 1000 getallen 10 vergelijkingen. Zo plat dat je hem bijna niet ziet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Lineair zoeken: een rechte lijn, bij 1000 getallen 1000.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Eerst voorspellen. \"Selection sort: bij 45 getallen 990, bij 46 al 1035. Uit beeld.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Bij n = 1000 moet de grafiek 500 keer zo hoog zijn om selection sort te laten zien.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Elke stip is één vergelijking, elke rij één ronde. Bij 8 getallen: 7, 6, 5 … samen 28.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Nu 16 getallen. Twee keer zo breed, en twee keer zoveel rondes, dus twee keer zo hoog. Samen 120.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Onderin zit precies de driehoek van 8: 28 stippen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Rechtsboven zit er nog een. Weer 28.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"In het midden een vierkant van 8 bij 8: 64, ruim twee driehoeken. Samen ongeveer vier.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, B: kijkt alleen naar het begin. Schrijf uit: K 100, 200, 400, 800; L 30, 120, 480, 1920. C of D: denkt dat het van de computer afhangt; terug naar slide 6."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, B: kijkt alleen naar het begin. Schrijf uit: K 100, 200, 400, 800; L 30, 120, 480, 1920. C: heeft de rijen niet uitgerekend. D: denkt dat het van de computer afhangt; terug naar slide 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 Drie rijen: welke groei? in de les in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "3 Een miljoen getallen: hoe lang duurt het? a tot en met d in de les, e en f thuis thuis"
+        },
+        {
+          "kind": "added",
+          "text": "2 Drie rijen: welke groei, en waarom × 4? a en b in de les, c thuis thuis"
+        },
+        {
+          "kind": "added",
+          "text": "3 Een miljoen getallen: hoe lang duurt het? b tot en met d in de les, e en f thuis c tot en met f in de les"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 Formules en de O-notatie overslaan in de les"
+        },
+        {
+          "kind": "added",
+          "text": "5 Formules en de O-notatie overslaan thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 6a begint met een voorspelling: de leerling schrijft op hoeveel keer zo groot het aantal bij selection sort wordt en vergelijkt dat daarna met de uitvoer. Huiswerk: havo ongeveer 20 minuten, vwo ongeveer 30 minuten. Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 2. Loop eerst langs wie bij moment 4 B koos, en vraag \"Hoe controleer je dat?\" (opdracht 2 en 3) of \"Wat is je volgende stap?\" (opdracht 4)."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6a begint met een voorspelling: de leerling schrijft op hoeveel keer zo groot het aantal bij selection sort wordt en vergelijkt dat daarna met de uitvoer. Huiswerk: havo opdracht 2c, 3e, 3f en 6a (ongeveer 25 minuten), vwo opdracht 2, 5 en 6 (ongeveer 33 minuten), en wat niet af is. 3a is een voorbeeld. Wie thuis geen computer heeft, maakt opdracht 6 op school. Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 2a. Loop eerst langs wie bij moment 4 B koos, en vraag \"Hoe controleer je dat?\" (opdracht 2 en 3) of \"Wat is je volgende stap?\" (opdracht 4)."
+        }
+      ],
+      "path": "/les/B1.7/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.8 Correctheid: klopt het altijd?"
+        },
+        {
+          "kind": "added",
+          "text": "B1.8 Klopt een algoritme altijd?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Woorden in deze les: n (het aantal getallen), stap (één vergelijking), verdubbelproef (maak n twee keer zo groot en kijk wat het aantal stappen doet), lineair (× 2) en kwadratisch (× 4). De groei van binair zoeken heet voor havo \"zoals binair zoeken\"; vwo hoort ook logaritmisch. Geen O-notatie voor havo en geen exponentiële groei (B1.10)."
+        },
+        {
+          "kind": "added",
+          "text": "Woorden in deze les: n (het aantal getallen), stap (één vergelijking), verdubbelproef (maak n twee keer zo groot en kijk wat het aantal stappen doet), lineair (× 2) en kwadratisch (× 4). De groei van binair zoeken heet voor havo \"zoals binair zoeken\"; vwo hoort ook logaritmisch. Geen O-notatie voor havo en geen exponentiële groei: die komt in B1.10, over hoe snel het werk kan exploderen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "voor lineair zoeken, binair zoeken en selection sort het aantal stappen bij n, 2n, 4n en 8n invullen door te verdubbelen (toepassen). Je laat het zien door de verdubbeltabel van opdracht 1 af te maken."
+        },
+        {
+          "kind": "added",
+          "text": "voor lineair zoeken, binair zoeken en insertion sort (ergste geval) het aantal stappen bij n, 2n, 4n en 8n invullen door te verdubbelen (toepassen). Je laat het zien door de verdubbeltabel van opdracht 1 af te maken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift, een rekenmachine en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een paar laptops met Python voor wie eerder klaar is (opdracht 7)."
+        },
+        {
+          "kind": "added",
+          "text": "Twee of drie laptops met Python en verdubbelproef.py voor wie eerder klaar is (opdracht 7)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Binair zoeken: bij 1000 getallen 10 vergelijkingen. Zo plat dat je hem bijna niet ziet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Lineair zoeken: een rechte lijn, bij 1000 getallen 1000.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Eerst voorspellen. \"Selection sort: bij 45 getallen 990, bij 46 al 1035. Uit beeld.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Bij n = 1000 moet de grafiek 500 keer zo hoog zijn om selection sort te laten zien.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Elke stip is één vergelijking, elke rij één ronde. Bij 8 getallen: 7, 6, 5 … samen 28.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Nu 16 getallen. Twee keer zo breed, en twee keer zoveel rondes, dus twee keer zo hoog. Samen 120.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Onderin zit precies de driehoek van 8: 28 stippen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Rechtsboven zit er nog een. Weer 28.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"In het midden een vierkant van 8 bij 8: 64, ruim twee driehoeken. Samen ongeveer vier.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, B: kijkt alleen naar het begin. Schrijf uit: K 100, 200, 400, 800; L 30, 120, 480, 1920. C of D: denkt dat het van de computer afhangt; terug naar slide 6."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, B: kijkt alleen naar het begin. Schrijf uit: K 100, 200, 400, 800; L 30, 120, 480, 1920. C: heeft de rijen niet uitgerekend. D: denkt dat het van de computer afhangt; terug naar slide 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 Drie rijen: welke groei? in de les in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "3 Een miljoen getallen: hoe lang duurt het? a tot en met d in de les, e en f thuis thuis"
+        },
+        {
+          "kind": "added",
+          "text": "2 Drie rijen: welke groei, en waarom × 4? a en b in de les, c thuis thuis"
+        },
+        {
+          "kind": "added",
+          "text": "3 Een miljoen getallen: hoe lang duurt het? b tot en met d in de les, e en f thuis c tot en met f in de les"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 Formules en de O-notatie overslaan in de les"
+        },
+        {
+          "kind": "added",
+          "text": "5 Formules en de O-notatie overslaan thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 6a begint met een voorspelling: de leerling schrijft op hoeveel keer zo groot het aantal bij selection sort wordt en vergelijkt dat daarna met de uitvoer. Huiswerk: havo ongeveer 20 minuten, vwo ongeveer 30 minuten. Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 2. Loop eerst langs wie bij moment 4 B koos, en vraag \"Hoe controleer je dat?\" (opdracht 2 en 3) of \"Wat is je volgende stap?\" (opdracht 4)."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6a begint met een voorspelling: de leerling schrijft op hoeveel keer zo groot het aantal bij selection sort wordt en vergelijkt dat daarna met de uitvoer. Huiswerk: havo opdracht 2c, 3e, 3f en 6a (ongeveer 25 minuten), vwo opdracht 2, 5 en 6 (ongeveer 33 minuten), en wat niet af is. 3a is een voorbeeld. Wie thuis geen computer heeft, maakt opdracht 6 op school. Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 2a. Loop eerst langs wie bij moment 4 B koos, en vraag \"Hoe controleer je dat?\" (opdracht 2 en 3) of \"Wat is je volgende stap?\" (opdracht 4)."
+        }
+      ],
+      "path": "/les/B1.7/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 14,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad B1.7: Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad B1.7: Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo doe je een verdubbelproef. Eén vergelijking is één stap, en je kijkt steeds naar het ergste geval. Maak n (het aantal getallen) twee keer zo groot en kijk wat er met het aantal stappen gebeurt."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je voorspelt hoeveel werk een algoritme doet als de lijst veel langer wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Zo doe je een verdubbelproef. Eén vergelijking is één stap, en je kijkt steeds naar het ergste geval: de keer dat het algoritme de meeste stappen nodig heeft. Maak n (het aantal getallen) twee keer zo groot en kijk wat er met het aantal stappen gebeurt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. Verdubbel steeds vanuit de eerste kolom."
+        },
+        {
+          "kind": "added",
+          "text": "Vul de tabel in. n wordt steeds twee keer zo groot. Wat gebeurt er met de stappen: + 1, × 2 of × 4? Bij insertion sort is ongeveer × 4 goed genoeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe groeit elk algoritme?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op hoe elk algoritme groeit. Gebruik de namen uit de tabel bovenaan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Verdubbelt n, dan doet selection sort vier keer zoveel stappen. Leg uit waarom. Gebruik het aantal rondes en de lengte van een ronde."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe lang duurt lineair zoeken in het ergste geval?"
+        },
+        {
+          "kind": "added",
+          "text": "Van vergelijkingen naar tijd. Tijd in seconden = aantal vergelijkingen ÷ 1 000 000 000."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "(voorbeeld) Lineair zoeken kost in het ergste geval 1 000 000 vergelijkingen. 1 000 000 ÷ 1 000 000 000 = 0,001 seconde."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De lijst wordt daarna 1000 keer zo lang: 1 miljard getallen. Hoe lang doet de snelle computer er dan over? 1000 keer zo lang is ongeveer tien keer verdubbelen."
+        },
+        {
+          "kind": "added",
+          "text": "De lijst wordt daarna 1000 keer zo lang: 1 miljard getallen. Hoe lang doet de snelle computer van e dan over selection sort? Tip: 1000 keer zo lang is ongeveer tien keer verdubbelen. Wat doet elke verdubbeling met de stappen van selection sort?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welke naam hoort bij P, Q en R uit opdracht 2?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke naam bij P, Q en R uit opdracht 2 hoort."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Meet hoe lang selection sort doet over 1000, 2000, 4000 en 8000 getallen."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel keer zo lang duurt het steeds als n verdubbelt?"
+        },
+        {
+          "kind": "added",
+          "text": "Meet hoe lang selectie_sorteer uit verdubbelproef.py doet over 1000, 2000, 4000 en 8000 geschudde getallen."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op hoeveel keer zo lang het steeds duurt als n verdubbelt."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een lijst waarbij selection sort minder vergelijkingen doet dan anders? En bij insertion sort? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Zoek in de tabel bovenaan wat verdubbelen bij elk algoritme doet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij lineair zoeken wordt het × 2: van 100 naar 200."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Kijk naar twee getallen naast elkaar. Komt er iets bij, of gaat het keer iets?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij Q: deel 80 door 20."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Welk getal deel je door 1 000 000 000?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: deel eerst door 1 000 000 000. Reken de seconden daarna om naar minuten."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij f: elke verdubbeling is × 4, en dat tien keer achter elkaar."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Welke groei heeft P, en wat is dus het volgende getal?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. P gaat van 500 naar 1000. Q groeit kwadratisch, dus 5 × 4."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: denk aan 7 + 6 + … + 1 bij 8 getallen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij c: vul in de formule eerst 2n in op de plek van n."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kijk bij a naar de tabel bovenaan: welke groei heeft selection sort?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: kijk hoe het hoofdprogramma selectie_sorteer aanroept."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Zet de regel met begin vlak voor het sorteren."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij d: wat doet elk algoritme met een lijst die al gesorteerd is?"
+        }
+      ],
+      "path": "/les/B1.7/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 15,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad B1.7: Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad B1.7: Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo doe je een verdubbelproef. Eén vergelijking is één stap, en je kijkt steeds naar het ergste geval. Maak n (het aantal getallen) twee keer zo groot en kijk wat er met het aantal stappen gebeurt."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je voorspelt hoeveel werk een algoritme doet als de lijst veel langer wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Zo doe je een verdubbelproef. Eén vergelijking is één stap, en je kijkt steeds naar het ergste geval: de keer dat het algoritme de meeste stappen nodig heeft. Maak n (het aantal getallen) twee keer zo groot en kijk wat er met het aantal stappen gebeurt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de tabel in. Verdubbel steeds vanuit de eerste kolom."
+        },
+        {
+          "kind": "added",
+          "text": "Vul de tabel in. n wordt steeds twee keer zo groot. Wat gebeurt er met de stappen: + 1, × 2 of × 4? Bij insertion sort is ongeveer × 4 goed genoeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe groeit elk algoritme?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op hoe elk algoritme groeit. Gebruik de namen uit de tabel bovenaan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Verdubbelt n, dan doet selection sort vier keer zoveel stappen. Leg uit waarom. Gebruik het aantal rondes en de lengte van een ronde."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe lang duurt lineair zoeken in het ergste geval?"
+        },
+        {
+          "kind": "added",
+          "text": "Van vergelijkingen naar tijd. Tijd in seconden = aantal vergelijkingen ÷ 1 000 000 000."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "(voorbeeld) Lineair zoeken kost in het ergste geval 1 000 000 vergelijkingen. 1 000 000 ÷ 1 000 000 000 = 0,001 seconde."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De lijst wordt daarna 1000 keer zo lang: 1 miljard getallen. Hoe lang doet de snelle computer er dan over? 1000 keer zo lang is ongeveer tien keer verdubbelen."
+        },
+        {
+          "kind": "added",
+          "text": "De lijst wordt daarna 1000 keer zo lang: 1 miljard getallen. Hoe lang doet de snelle computer van e dan over selection sort? Tip: 1000 keer zo lang is ongeveer tien keer verdubbelen. Wat doet elke verdubbeling met de stappen van selection sort?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welke naam hoort bij P, Q en R uit opdracht 2?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke naam bij P, Q en R uit opdracht 2 hoort."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Meet hoe lang selection sort doet over 1000, 2000, 4000 en 8000 getallen."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel keer zo lang duurt het steeds als n verdubbelt?"
+        },
+        {
+          "kind": "added",
+          "text": "Meet hoe lang selectie_sorteer uit verdubbelproef.py doet over 1000, 2000, 4000 en 8000 geschudde getallen."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op hoeveel keer zo lang het steeds duurt als n verdubbelt."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een lijst waarbij selection sort minder vergelijkingen doet dan anders? En bij insertion sort? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Zoek in de tabel bovenaan wat verdubbelen bij elk algoritme doet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij lineair zoeken wordt het × 2: van 100 naar 200."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Kijk naar twee getallen naast elkaar. Komt er iets bij, of gaat het keer iets?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij Q: deel 80 door 20."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Welk getal deel je door 1 000 000 000?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: deel eerst door 1 000 000 000. Reken de seconden daarna om naar minuten."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij f: elke verdubbeling is × 4, en dat tien keer achter elkaar."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Welke groei heeft P, en wat is dus het volgende getal?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. P gaat van 500 naar 1000. Q groeit kwadratisch, dus 5 × 4."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: denk aan 7 + 6 + … + 1 bij 8 getallen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij c: vul in de formule eerst 2n in op de plek van n."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kijk bij a naar de tabel bovenaan: welke groei heeft selection sort?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: kijk hoe het hoofdprogramma selectie_sorteer aanroept."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Zet de regel met begin vlak voor het sorteren."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij d: wat doet elk algoritme met een lijst die al gesorteerd is?"
+        }
+      ],
+      "path": "/les/B1.7/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        }
+      ],
+      "path": "/les/B1.8/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        }
+      ],
+      "path": "/les/B1.8/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
