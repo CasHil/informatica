@@ -85,12 +85,7 @@ Helpende vragen: "Wat verandert er als de lamp langer aan is?" en "Waarom zie je
 
 **Slide 12, 4 minuten.** De dimmer, één klik per stap. Noem de waarden hardop. Haakt een leerling af, ga dan een klik terug en laat iemand de regel in eigen woorden zeggen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De sensor geeft 51, van maximaal 255. Dat is vrij donker." |
-| 2 | "De lamp moet feller worden als het donkerder wordt. Dus ik draai het om: 255 min 51 is 204." |
-| 3 | "Nu van de schaal van de sensor naar die van de pin: 204 keer 1023, gedeeld door 255, is 818,4. Afgerond 818." |
-| 4 | "818 van 1023 is 80 procent. Een donkere kamer geeft een felle lamp." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Eerst omdraaien als het omgekeerd moet. Dan keer het nieuwe maximum, gedeeld door het oude maximum."
 
@@ -127,7 +122,9 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 10 minuten.** Begin pas als moment 4 en 6 goed gingen. Anders doe je opdracht 1 eerst samen.
 
-Iedereen maakt opdracht 1 tot en met 4. Thuis maakt havo opdracht 5 en vwo opdracht 6; wie klaar is, begint daar al aan. Opdracht 2 en 4c test je met je buur op de micro:bit of in de simulatie. De eerste twee minuten werkt iedereen zonder hulp.
+Iedereen maakt opdracht 1 tot en met 4. Thuis maakt havo opdracht 5 en vwo opdracht 6; wie klaar is, begint daar al aan. Opdracht 2 en 4c test je met je buur op de micro:bit of in de simulatie. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints.
+
+Huiswerk, ongeveer 10 minuten (havo) of 13 (vwo), plus wat niet af is. Zonder computer schrijft de leerling de functie op papier.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
@@ -173,9 +170,9 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit op slide 14.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Micro:bits met USB-kabels, of computers met `start.py` en `sim_microbit.py` uit M1.1. Een ledje met voorschakelweerstand en krokodillenklemmen op pin1 en GND is een mooi extra, maar niet nodig.
 - Slide 4 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
-- `write_digital` en `write_analog` (0 tot en met 1023), en de standaardperiode van 20 ms; `pin1.set_analog_period(1)` geeft een rustiger ledje. Welke weerstand bij het ledje van de school past, staat hier niet; een motor of grote lamp gaat altijd via een driverbordje of transistor (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, en tech.microbit.org, Edge connector, geraadpleegd 2026-12-07).
+- `write_digital` en `write_analog` (0 tot en met 1023). Flikkert een ledje, probeer dan `pin1.set_analog_period(1)`. Gebruik bij een ledje altijd een weerstand; een motor of grote lamp gaat altijd via een driverbordje of transistor (bron: BBC micro:bit MicroPython docs, Input/Output Pins, https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html, en tech.microbit.org, Edge connector, geraadpleegd 2026-12-26).
 - Computers met Python (of python.microbit.org).

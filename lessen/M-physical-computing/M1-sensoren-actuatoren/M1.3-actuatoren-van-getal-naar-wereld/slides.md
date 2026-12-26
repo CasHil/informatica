@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M1 Sensor
 layout: cover
 ---
 
-# Van een getal naar de wereld
+# Actuatoren
 
-Actuatoren
+Hoe zet een getal in de wereld iets aan?
 
 <!--
 Les M1.3. Vorige les: M1.2 Sensoren, van de wereld naar een getal. Volgende les: M1.4 Meten is niet weten.
@@ -45,7 +45,7 @@ layout: statement
 
 # Hoe maak je een lamp half zo fel?
 
-De schakelaar kent alleen aan en uit.
+De schakelaar kent alleen aan en uit. Bedenk samen een idee.
 
 <!--
 ONTDEKKEN (0:04 tot 0:06). Ik zeg nog niets over snelheid of PWM.
@@ -86,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bepalen: volgorde aan, wacht, uit
-- Omzetten: percentage naar waarde voor de pin
-- Omrekenen: licht naar pinwaarde
+- De volgorde aan, wachten, uit bepalen
+- Een percentage omzetten in een pinwaarde
+- Een lichtwaarde omrekenen naar een pinwaarde
 
 </Stagger>
 
@@ -144,7 +144,7 @@ Heeft minder dan 80% het goed, dan laat ik slide 7 nog eens zien, klik voor klik
 clicks: 4
 ---
 
-# Tussen aan en uit: een getal van 0 tot 1023
+# Tussen aan en uit: 0 t/m 1023
 
 <div style="display: grid; grid-template-columns: 430px 200px 1fr; row-gap: 18px; align-items: center; margin-top: 24px">
 <code style="font-size: 26px; font-weight: 700; background: none; padding: 0">pin1.write_analog(0)</code>
@@ -166,7 +166,7 @@ UITLEG stap 2 (0:16 tot 0:20). Eén nieuw idee: write_analog(waarde) schakelt sn
 Eerst voorspelt de klas: ze schrijft op wat bij 256 en bij 512 hoort. Dan klik ik, rij voor rij.
 Klik 1: 0 is nooit aan. Klik 2: 256 is een kwart van 1023, dus een kwart van de tijd aan. Klik 3: 512 is de helft. Klik 4: 1023 is altijd aan.
 Ik zeg: "Het is dezelfde schaal als de sensor, maar nu de andere kant op: van procent naar waarde. Waarde is procent keer 1023 gedeeld door 100."
-Wat er niet bij komt: de snelheid van het schakelen (standaard 20 milliseconden per periode; nakijken, zie lesplan Materiaal) en de eigenschap van servo's.
+Wat er niet bij komt: de snelheid van het schakelen en de eigenschap van servo's.
 -->
 
 ---
@@ -262,8 +262,8 @@ class: cols-2-slide
 
 **Bouw de dimmer**
 
-1. Open `start.py` (van je docent) en het programma van slide 12
-2. Zet `sleep(200)` in een `while True`
+1. Open `start.py` (van je docent)
+2. Zet eronder de vier regels in `while True`, met `sleep(200)`
 3. Start het programma
 4. Verander het licht (hand erop, of de simulatie)
 
@@ -274,7 +274,7 @@ class: cols-2-slide
 
 Werkblad, opdracht 1: wat schrijft jouw programma naar de pin als het licht 128 is?
 
-Schrijf het getal op je wisbordje.
+Schrijf het getal op je wisbordje. Vast? Lees een hint onderaan.
 
 </div>
 </div>
@@ -290,23 +290,19 @@ Ik ga pas verder als ongeveer 80% het goed heeft.
 
 # Werk nu zelf verder
 
-- Iedereen: opdracht 1 tot en met 4
-- Thuis: havo opdracht 5, vwo opdracht 6
+- Maak opdracht 1 tot en met 4
 - De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
+- Thuis havo: 5. Thuis vwo: 6
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Maak opdracht 5 of 6. Ik kijk mee.
-
-</div>
+Klaar? Begin vast aan je huiswerk.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 goed ging.
 Tijdsindeling: opdracht 1 (waarde berekenen, op papier) 2 minuten; opdracht 2 (aan, wacht, uit; programmeren) 3 minuten; opdracht 3 (percentages naar waarden, rekenen) 2 minuten; opdracht 4 (de dimmer als functie, Python) 3 minuten; opdracht 5 en 6 zijn huiswerk of extra.
-Ik zeg de zes punten: wat (opdracht 1 tot en met 4, thuis 5 of 6), hoe (alleen; 2 en 4c met je buur; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5 of 6).
+Ik zeg de zes punten: wat (opdracht 1 tot en met 4, thuis 5 of 6), hoe (alleen; 2 en 4c met je buur; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; thuis havo opdracht 5, vwo opdracht 6, en wat niet af is) en klaar (begin vast aan je huiswerk).
 Wie bij controle 4 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 1.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 -->
