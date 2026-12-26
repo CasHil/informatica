@@ -1,4 +1,4 @@
-# Lesplan D1.2: Variabelen: een naam voor een waarde
+# Lesplan D1.2: Variabelen: waarden onthouden
 
 Python bewaart a in b, en daarna verandert a. Verandert b dan mee? De klas stemt, overtuigt elkaar en stemt opnieuw. De meesten denken eerst van wel, en juist daardoor blijft het antwoord hangen: b kreeg alleen de waarde. De leerlingen houden met vakjes op papier bij wat elke variabele bevat en kiezen namen die zeggen wat erin zit.
 
@@ -10,8 +10,8 @@ Python bewaart a in b, en daarna verandert a. Verandert b dan mee? De klas stemt
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.1 Je eerste programma: opdrachten in volgorde |
-| **Volgende les** | D1.3 Invoer en datatypes |
+| **Vorige les** | D1.1 Je eerste programma in Python |
+| **Volgende les** | D1.3 Invoer van de gebruiker en datatypes |
 | **Voorkennis** | een programma loopt van boven naar beneden, `print` met tekst tussen aanhalingstekens en met een komma tussen stukken tekst, commentaar met `#`, een foutmelding lezen (regelnummer, laatste regel) en de startroutine in de editor (alles D1.1) |
 
 ## Leerdoelen
@@ -48,7 +48,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 8 en 9: 6 minuten
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Wat zet `print("Hoi", "Sam")` met daaronder `# print("Doei")` op het scherm? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 3 minuten.** Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na. Wat zet `print("Hoi", "Sam")` met daaronder `# print("Doei")` op het scherm? Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: A (`Hoi Sam`).
 - B (`HoiSam`): de spatie van de komma vergeten. C (met `Doei`): het hekje vergeten. D: de aanhalingstekens meegeprint.
@@ -61,9 +61,9 @@ Vraag daarna mondeling: "Wat moet ik veranderen als het programma Noor moet groe
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 tot 6 | Een naam staat voor een waarde; `b = a` geeft `b` de waarde, niet `a` zelf | Vakjes, vaktermen |
-| 1 | 8 | Een variabele is een vakje met een naam; er past één waarde in | Datatypes (D1.3) |
-| 2 | 9 | Eerst de waarde rechts bepalen, dan links bewaren; `b = a` kopieert | Lijsten, waar kopiëren anders werkt (D1.13) |
-| 3 | 11 | `=` betekent "wordt": `punten = punten + 1` | Ander rekenwerk, `+=` (D1.4) |
+| 1 | 8 | Een variabele is een vakje met een naam; er past één waarde in | Datatypes (volgende les) |
+| 2 | 9 | Eerst de waarde rechts bepalen, dan links bewaren; `b = a` kopieert | Lijsten, waar kopiëren anders werkt (veel later) |
+| 3 | 11 | `=` betekent "wordt": `punten = punten + 1` | Ander rekenwerk, `+=` (les over rekenen) |
 | 4 | 13 | De regels van Python voor namen, en onze afspraak | Woorden die Python zelf gebruikt |
 
 **Slides 3 tot 6, 8 minuten: werkblad opdracht 1.** Leg niets uit. Per ronde schrijft iedereen eerst de voorspelling op het werkblad, dan de letter op het wisbordje; daarna klik je.
@@ -86,33 +86,19 @@ Je speelt drie keer de computer: links de code, rechts de vakjes, onder het sche
 
 **Slide 8, 3 minuten.** Vraag voor elke klik: "Wat verandert er: het geheugen of het scherm?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik maak een vakje, plak de naam score erop en stop er 10 in. Op het scherm gebeurt niets." |
-| 2 | "Geen aanhalingstekens, dus score is een naam. Ik kijk in het vakje en zet de 10 op het scherm." |
-| 3 | "Het vakje bestaat al. Ik stop er 25 in. De 10 is weg, voorgoed." |
-| 4 | "Dezelfde regel als regel 2, andere uitvoer. Het hangt af van wat er nu in het vakje zit." |
+De zinnen per klik staan in de notities.
 
 Geef daarna de woorden: variabele, waarde, toekennen. Sluit af met moment 1 op het wisbordje: "Is `"score"` met aanhalingstekens een variabele, ja of nee?" (nee).
 
 **Slide 9, 3 minuten.** Vraag voor klik 2: "Wat komt er in het vakje b: de letter a of een getal?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Vakje a, daar gaat 5 in." |
-| 2 | "Ik begin rechts. Daar staat a, en in a zit 5. Dan links: die 5 gaat in een nieuw vakje b. Er loopt geen draadje tussen de vakjes." |
-| 3 | "In a gaat 7. Over b staat niets in deze regel, dus b blijft 5." |
-| 4 | "Ik kijk in a: 7. In b: 5. Op het scherm komt 7 5." |
+De zinnen per klik staan in de notities.
 
 Stel daarna moment 2 op het wisbordje: "In `a = 5`: wat is de waarde, `a` of `5`?" (`5`).
 
 **Slide 11, 3 minuten.** Vraag voor klik 2: "Bij wiskunde is punten = punten + 1 onzin. Is dit dan een fout?" Laat stemmen met de hand.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Vakje punten, daar gaat 10 in." |
-| 2 | "Ik lees = als wordt: punten wordt punten plus 1. Eerst rechts: 10 plus 1 is 11. Dan links: 11 gaat in punten." |
-| 3 | "print laat zien wat er nu in het vakje zit: 11." |
+De zinnen per klik staan in de notities.
 
 Zeg vanaf nu bij elke `=` hardop "wordt". Stel moment 4 op het wisbordje: "Is `print(punten)` een toekenning, ja of nee?" (nee).
 
@@ -150,7 +136,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 9 minuten.** Begin pas als moment 7 goed ging. Anders doe je eerst opdracht 3a klassikaal en vervalt de wisselpuzzel.
 
-De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 4d en 5a tot en met 5d. Wie moment 7 lastig vond, begint met 3a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6. Huiswerk: havo 4b en 6 (ongeveer 20 minuten), vwo 4a, 4b en 6 (ongeveer 25 minuten). Opdracht 6 heeft een computer nodig.
+De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 4d en 5a tot en met 5d. Wie moment 7 lastig vond, begint met 3a. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, begint aan opdracht 6; vwo maakt eerst 5e. Huiswerk: havo 4b en 6 (ongeveer 20 minuten), vwo 4a, 4b en 6 (ongeveer 25 minuten). Opdracht 6 heeft een computer nodig; wie thuis geen Python heeft, doet 6b tot en met 6e op papier, met precies wat er op het scherm komt. Opdracht 7 is extra.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -159,10 +145,11 @@ De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 
 | 3c, 3d | vastzetting | `print("stad")` tegenover `print(stad)` | in de les | in de les |
 | 4a | vastzetting | Welke namen mogen? | in de les | huiswerk |
 | 4b | verdieping | Betere namen kiezen | huiswerk | huiswerk |
-| 4c, 4d | verdieping | Een tikfout in een naam | extra | in de les |
-| 5a tot 5d | verdieping | `5 = aantal` en de wisselpuzzel | extra | in de les |
-| 5e | verdieping | Drie waarden doorschuiven | extra | extra |
+| 4c, 4d | verdieping | Een tikfout in een naam | mag, na opdracht 6 | in de les |
+| 5a tot 5d | verdieping | `5 = aantal` en de wisselpuzzel | mag, na opdracht 6 | in de les |
+| 5e | verdieping | Drie waarden doorschuiven | mag, na opdracht 6 | extra |
 | 6 | synthese | Een eigen programma op de computer | huiswerk | huiswerk |
+| 7 | verdieping | Wisselen zonder extra variabele, met `+` en `-` | extra | extra |
 
 Loop eerst langs wie bij moment 3 of 7 fout had: laat vakjes tekenen en hardop "wordt" zeggen. Vraag over de aanpak: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 
@@ -189,7 +176,7 @@ Na de les: vraag 1 `9 2` … %, `9 9` … %, `2 2` … %, anders … %. Vraag 2 
 
 - **Havo:** vakjes bijhouden met de tabel (3a, 3b), het verschil tussen een naam en tekst (3c, 3d) en de regels voor namen (4a). De wisselpuzzel zien ze klassikaal op slide 17.
 - **Vwo:** slaat 3a over, leest een foutmelding bij een tikfout in een naam (4c, 4d) en redeneert in opdracht 5 waarom `5 = aantal` niet kan en hoe je twee waarden omwisselt. 5e is voor wie tijd over heeft.
-- **Sneller klaar:** opdracht 6 op de computer.
+- **Sneller klaar:** opdracht 6 op de computer; vwo maakt eerst 5e.
 - **Meer steun nodig:** bij elke regel vakjes tekenen in plaats van de tabel, en opdracht 3a samen met jou.
 
 ## Misconcepties
@@ -212,7 +199,7 @@ Na de les: vraag 1 `9 2` … %, `9 9` … %, `2 2` … %, anders … %. Vraag 2 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, stift en exit-briefje. Naamstokjes.
 - Computers met Python 3 alleen voor opdracht 6 (huiswerk, of in de les voor wie klaar is). In Thonny laat het venster "Variables" de vakjes zien.
 - Slide 17 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - De foutmeldingen zijn die van Python 3.11 en nieuwer. Bij opdracht 4 staan `^^^^^^^` er vanaf 3.11 en `Did you mean` vanaf 3.10; regelnummer en `name 'leeftjd' is not defined` zijn overal gelijk. Bij `5 = aantal` zegt Python 3.9 en ouder alleen `cannot assign to literal`.
