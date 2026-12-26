@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B2 Datastructuren.
 layout: cover
 ---
 
-# Tupel of record
+# Tupels en records
 
-Gegevens die bij elkaar horen
+Wat betekent het getal 214?
 
 <!--
 Les B2.2. Vorige les: rij of keten (B2.1). Volgende les: bomen (B2.3).
@@ -46,6 +46,8 @@ layout: statement
 # Welk getal is de breedtegraad?
 
 `(52.37, 4.89)`
+
+Schrijf op: het eerste, het tweede of weet ik niet.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). De klas voorspelt eerst. Iedereen schrijft op het wisbordje: het eerste getal, het tweede getal, of weet ik niet. Op mijn teken tegelijk omhoog.
@@ -96,9 +98,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Onderscheiden: tupel, record of rij
-- Schrijven: een record met veldnamen
-- Kiezen: de structuur die past, met een reden
+- Zeggen of iets een tupel, record of rij is
+- Een record met veldnamen schrijven
+- De structuur kiezen die past, en zeggen waarom
 
 </Stagger>
 
@@ -254,7 +256,7 @@ clicks: 1
 
 # 1000 berichten: elk met afzender, tekst en tijd
 
-Welke structuur bewaart ze?
+Hoe bewaar je ze?
 
 <Keuze :opties="['Een rij van records', 'Eén record met 1000 velden', 'Eén tupel met afzender, tekst en tijd', 'Een rij zonder veldnamen']" :goed="0" />
 
@@ -290,11 +292,11 @@ De andere drie situaties staan op de visualisatiepagina en kunnen thuis.
 - Havo: opdracht 1, 2, 3 en 4
 - Vwo: opdracht 2, 3, 4, 5a en 5b
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 5c, op papier.
+Klaar? Maak opdracht 5c, op papier. Thuis havo: 5a en 5b. Thuis vwo: 5c, 5d en 6.
 
 </div>
 
@@ -302,7 +304,7 @@ Klaar? Maak opdracht 5c, op papier.
 
 <!--
 ZELFSTANDIG WERKEN (0:32 tot 0:45). Ik begin pas als controle 3 en 4 goed gingen. Ging controle 4 slecht, dan doe ik opdracht 1 eerst klassikaal op het bord en wordt opdracht 4 voor havo huiswerk.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5c, op papier).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5c, op papier).
 Tijdsindeling: havo opdracht 1 (3 minuten), 2 (4), 3 (3) en 4 (3). Vwo opdracht 2 (3 minuten), 3 (2), 4 (3) en 5a en 5b (5).
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij controle 1 of 2 twijfelden. Feedbackvragen: bij opdracht 2 en 3 "Hoe controleer je dat?", bij opdracht 4 en 5 "Wat is je volgende stap?".
 -->

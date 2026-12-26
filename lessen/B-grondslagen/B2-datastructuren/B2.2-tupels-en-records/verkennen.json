@@ -18,7 +18,7 @@
         "uitleg": "Twee getallen die samen een plek op aarde aanwijzen: hoe ver je noordelijk of zuidelijk van de evenaar zit, en hoe ver oostelijk of westelijk. Eerst de breedtegraad, dan de lengtegraad."
       }
     ],
-    "intro": "Een **tupel** is een vaste groep waarden die bij elkaar horen, zoals de twee getallen van een plek op aarde. Een **rij** bewaart veel waarden van hetzelfde soort, zoals de temperaturen van een week. Ga met **Volgende** door de stappen; onder het beeld staat wat er gebeurt.",
+    "intro": "Wat mag je wel met een rij en niet met een tupel? Je ziet een plek op aarde en de temperaturen van een week. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst wat er gebeurt als je de twee getallen van de plek omdraait. Klik daarna naar stap 1.",
@@ -58,7 +58,7 @@
         "uitleg": "De Python-manier om een record op te schrijven: accolades, met per veld een veldnaam, een dubbele punt en de waarde. In Python heet een veldnaam een sleutel."
       }
     ],
-    "intro": "Hier staan zes gegevens van één leerling, eerst zonder namen. Een **record** geeft elke waarde een **veldnaam** en elk veld een **datatype**. Ga met **Volgende** door de stappen; onder het beeld staat wat er gebeurt.",
+    "intro": "Hoe weet je wat 214 betekent? Je ziet zes gegevens van één leerling, eerst zonder namen. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Kijk bij stap 0 naar de zes waarden. Wat denk je dat 214 is? Klik daarna naar stap 1.",
@@ -101,7 +101,7 @@
         "uitleg": "Veel waarden van hetzelfde soort achter elkaar, met een nummer (index) per plek. In Python is een rij een lijst."
       }
     ],
-    "intro": "Kies bij elk van de acht situaties: tupel, record of rij. Stel jezelf drie vragen: zijn de waarden van hetzelfde soort, is het aantal vast, en heeft elke waarde een eigen betekenis? Daarna zie je of je het goed had, en waarom.",
+    "intro": "Tupel, record of rij: wat past hier? Je krijgt acht situaties, één voor één. Kies, en lees daarna waarom het goed of fout is.",
     "opdrachten": [
       {
         "vraag": "Doe alle acht de situaties. Welke zijn een tupel, welke een record en welke een rij?",

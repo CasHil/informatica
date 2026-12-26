@@ -124,7 +124,7 @@ De uitvoer is `4a`.
 
 **d.** (T1) `KeyError: 'kals'`. Ook dan stopt het programma.
 
-**e.** (I) De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan, De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan, en in de klasse zie je op één plek welke velden elke leerling bij het aanmaken krijgt (Python laat je daarna nog wel nieuwe attributen toevoegen). Voor een klein programma is de dictionary eenvoudiger (geen klasse schrijven). Allebei goed als de reden klopt.. Voor een klein programma is de dictionary eenvoudiger (geen klasse schrijven). Allebei goed als de reden klopt.
+**e.** (I) De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan. In de klasse zie je op één plek welke velden elke leerling krijgt. Voor een klein programma is de dictionary eenvoudiger, want je schrijft geen klasse. Allebei goed als de reden klopt.
 
 ## Opdracht 7
 
@@ -135,6 +135,8 @@ De uitvoer is `4a`.
 **c.** (T1) Een `AttributeError`: het blijft een tupel, en dat kun je niet veranderen. De tekst van de melding verschilt per Python-versie.
 
 **d.** (I) Allebei: een record met veldnamen dat je niet kunt veranderen, een tupel met namen. Het laat zien dat tupel en record geen gescheiden werelden zijn: het verschil zit in de namen en in de vraag of je het moet kunnen veranderen.
+
+**e.** (I) `print(t)` geeft `([1, 2, 4], 3)`. Het tupel bevat nog steeds dezelfde lijst, maar die lijst zelf is veranderd. `t[0] = [9]` geeft een `TypeError`: je mag geen andere waarde in het tupel zetten. Een goed antwoord zegt dat het tupel vast is, maar een lijst erin niet.
 
 ## Exit-ticket
 

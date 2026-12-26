@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je bewaart gegevens die bij elkaar horen zo, dat niemand hoeft te raden wat ze zijn.
+
 > **Drie manieren om gegevens bij elkaar te bewaren.**
 >
 > - Een **tupel** is een vaste groep waarden in een vaste volgorde: `(52.37, 4.89)`. Je verandert er niets in.
@@ -39,9 +41,15 @@ Een boek in de bibliotheek heeft een titel ("Het geheim van de oude klok"), een 
 
 **b.** Schrijf het record als dictionary in Python. Begin zo: `boek = {"titel": ...`
 
+................................................................
+
 **c.** Schrijf de regel die het jaar van het boek opvraagt.
 
+................................................................
+
 **d.** Schrijf de regel die `uitgeleend` op `True` zet.
+
+................................................................
 
 ## Opdracht 3: lees de code
 
@@ -59,15 +67,21 @@ plek[0] = 53.0
 
 `breedte, lengte = plek` pakt het tupel uit: de eerste waarde gaat in `breedte`, de tweede in `lengte`.
 
-**a.** Schrijf op wat elke `print` geeft.
+**a.** Schrijf op wat elke `print` geeft. Er zijn vier `print`-regels.
 
-**b.** De laatste regel geeft een foutmelding. Welke?
+1. ........ 2. ........ 3. ........ 4. ........................
+
+**b.** De laatste regel geeft een foutmelding. Welke? ................................
 
 **c.** Leg uit waarom je de klas van `leerling` wel mag veranderen en een waarde in `plek` niet.
 
-**d.** Wat gebeurt er bij `leerling[1]`?
+................................................................
+
+**d.** Wat gebeurt er bij `leerling[1]`? ................................
 
 **e.** Waarom is `leerling["klas"]` beter dan een index?
+
+................................................................
 
 ## Opdracht 4: kies en verdedig
 
@@ -75,11 +89,19 @@ Kies een tupel, een record of een rij. Schrijf in één zin waarom, met de drie 
 
 **a.** Een schaakprogramma bewaart de plaats van een stuk op het bord: een letter (de kolom) en een cijfer (de rij), bijvoorbeeld `("e", 4)`.
 
+................................................................
+
 **b.** Een sportclub bewaart per lid de naam, de geboortedatum, of het lid de contributie heeft betaald en hoeveel wedstrijden het lid heeft gespeeld.
+
+................................................................
 
 **c.** Een pixel op het scherm heeft een rode, een groene en een blauwe waarde, bijvoorbeeld 200, 80 en 0. Geef een argument voor een tupel en een argument voor een record.
 
+Tupel: ........................ Record: ........................
+
 **d.** Kies bij c een tupel of een record, en schrijf waarom.
+
+................................................................
 
 ## Opdracht 5: een rij van records
 
@@ -93,7 +115,7 @@ leerlingen = [
 
 **a.** Wat geven `leerlingen[2]["naam"]`, `len(leerlingen)` en `leerlingen[0]["kluisnummer"] + leerlingen[1]["kluisnummer"]`?
 
-**b.** Schrijf een `for`-lus die de naam print van elke leerling uit klas `"4a"`.
+**b.** Schrijf (op papier of in de computer) een `for`-lus die de naam print van elke leerling uit klas `"4a"`.
 
 **c.** Schrijf de functie `namen_in_klas(leerlingen, klas)`. Die geeft een lijst terug met de namen van alle leerlingen uit die klas. Test hem met `"4a"`.
 
@@ -135,3 +157,24 @@ Met `namedtuple` maak je een tupel waarvan je de plekken ook bij hun naam kunt n
 **c.** Voeg de regel `amsterdam.breedte = 53` toe. Wat gebeurt er?
 
 **d.** Is `amsterdam` een tupel of een record? Leg uit.
+
+**e.** Bestaat er een tupel waarin je toch iets kunt veranderen? Voer uit: `t = ([1, 2], 3)`, dan `t[0].append(4)` en `print(t)`. Probeer ook `t[0] = [9]`. Leg uit wat je ziet.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Stel bij elk gegeven de drie vragen uit het kader, één voor één.
+- **Opdracht 1, hint 2.** Voorbeeld: de prijzen op een bon zijn allemaal getallen en het aantal verschilt. Dat is een rij.
+- **Opdracht 2, hint 1.** Voor b: kijk in het kader bovenaan hoe een record in Python eruitziet.
+- **Opdracht 2, hint 2.** Voor c en d: je noemt het record en daarna de veldnaam tussen vierkante haken.
+- **Opdracht 3, hint 1.** Kijk per regel of er een index of een veldnaam tussen de haken staat.
+- **Opdracht 3, hint 2.** Een index begint bij 0. Dus `plek[0]` is de eerste waarde van `plek`.
+- **Opdracht 4, hint 1.** Welke van de drie vragen geeft hier de doorslag?
+- **Opdracht 4, hint 2.** Schrijf je antwoord zo: *Een ..., want de waarden zijn ... en het aantal is ...*
+- **Opdracht 5, hint 1.** Eerst de index, dan de veldnaam. Welk record pak je met index 2?
+- **Opdracht 5, hint 2.** Bij b: begin met `for leerling in leerlingen:` en zet daarin een `if`.
+- **Opdracht 5, hint 3.** Bij c: maak vóór de lus een lege lijst `resultaat = []`. Geef die pas na de lus terug.
+- **Opdracht 6, hint 1.** In `__init__` zet je elk gegeven in `self`, zoals `self.naam = naam`.
+- **Opdracht 7, hint 1.** Een `namedtuple` kun je op twee manieren opvragen. Met een naam en met een index.
+- **Opdracht 7, hint 2.** Bij e: verandert het tupel zelf, of iets wat erin zit?

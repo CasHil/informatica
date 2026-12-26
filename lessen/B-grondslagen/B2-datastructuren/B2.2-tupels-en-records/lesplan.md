@@ -12,7 +12,7 @@ Twee getallen op het bord: welk van de twee is de breedtegraad? Draai ze om en j
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
 | **Vorige les** | B2.1 Array of gekoppelde lijst |
 | **Volgende les** | B2.3 Bomen: gegevens met vertakkingen |
-| **Voorkennis** | een lijst maken en een element opvragen met een index (D1.13); een dictionary met tekst als sleutels, `d[sleutel]` lezen en veranderen (D1.16); een lijst van dictionaries en `lijst[i]["sleutel"]` (D1.17); de datatypes `str`, `int` en `float` (D1.3); een rij en opvragen op index in één stap (B2.1). Vwo, opdracht 6: een klasse met `__init__` en attributen (D1.26) |
+| **Voorkennis** | een lijst maken en een element opvragen met een index (D1.13, de les over lijsten); een dictionary met tekst als sleutels, `d[sleutel]` lezen en veranderen (D1.16); een lijst van dictionaries en `lijst[i]["sleutel"]` (D1.17); de datatypes `str`, `int` en `float` (D1.3); een rij en opvragen op index in één stap (B2.1). Vwo, opdracht 6: een klasse met `__init__` en attributen (D1.26) |
 
 B2.1 vergeleek twee manieren om veel gelijke dingen te bewaren. Deze les gaat over een kleine groep gegevens die bij elkaar horen, zoals een plek of een leerling, vaak van verschillende soorten. De rij komt terug als verpakking: een klas is een rij van records. De SLO-handreiking noemt bij B2 tupels, records, rijen, lijsten en bomen, met de begrippen datatype, elementaire datatypen, veldnamen en index (<https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/>, gelezen op 12 december 2026). Bomen volgen in B2.3.
 
@@ -83,16 +83,11 @@ Brug: "Twee manieren om dezelfde gegevens op te schrijven. Het verschil merk je 
 
 **Slide 12, 4 minuten: een boek bewaren.** Eén klik per vraag; de klas denkt mee.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Zijn de waarden van hetzelfde soort? Titel is tekst, het jaar een getal, uitgeleend ja of nee. Nee, dus een rij past minder goed." |
-| 2 | "Is het aantal vast? Ja, vier. Dus een vaste groep: een tupel of een record." |
-| 3 | "Heeft elke waarde een eigen betekenis die ik wil zien? Ja. Bij `boek[2]` weet over een jaar niemand meer dat dat het jaar is. Ik wil namen." |
-| 4 | "Dus een record. In Python een dictionary: titel, auteur, jaar en uitgeleend, met de datatypen tekst, tekst, geheel getal en waar of onwaar." |
+De zinnen per klik staan in de notities.
 
 Slotvraag: "Hoe bewaar ik álle boeken?" Een rij van records. Een leerling zegt het in eigen woorden.
 
-**Slide 9, 4 minuten: de code.** Klik 1: "Een tupel schrijf je met ronde haken. `plek[0]` is 52.37. `breedte, lengte = plek` pakt ze allebei uit." Klik 2: "Een record is een dictionary; de veldnamen zijn de sleutels. `leerling["klas"]` geeft `"4a"`. Een record kun je veranderen, een tupel niet." Klik 3: "Een rij van records. `leerlingen[1]["naam"]`: eerst de index, dan de veldnaam." Haakt iemand af, schrijf dan op het bord: "plek is een tupel, leerling is een record, leerlingen is een rij van records."
+**Slide 9, 4 minuten: de code.** De zinnen per klik staan in de notities. Haakt iemand af, schrijf dan op het bord: "plek is een tupel, leerling is een record, leerlingen is een rij van records."
 
 ## Begeleide inoefening en controle van begrip
 
@@ -186,9 +181,9 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Geen computers in de les. Opdracht 5c, 5d en 6 (vwo) en opdracht 7 kunnen thuis op de computer.
+- De [dia's](slides.md) op het grote scherm.
+- Per leerling: een [werkblad](werkblad.md), een wisbordje met stift en een briefje voor het exit-ticket.
+- Geen computers in de les. Opdracht 5c, 5d en 6 (vwo) kunnen thuis op de computer of op papier. Alleen opdracht 7 heeft een computer nodig.
 - Slide 4 (de tupeldoos) en slide 7 (de recordkaart) zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld. Slide 14 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Ga je van de slide af, dan begint de oefening opnieuw.
 - `amsterdam.breedte = 53` (opdracht 7) geeft een `AttributeError` waarvan de tekst per Python-versie verschilt; de antwoorden noemen daarom alleen de soort fout.
 - Bron: `(52.37, 4.89)` is Amsterdam. Omgekeerd ligt de plek in de Indische Oceaan, voor de kust van Somalië.
