@@ -16,7 +16,7 @@ Bij de keuzeopdrachten telt de reden. Er is niet één goed antwoord: een leerli
 | onderdeel | vorm | reden 1 | reden 2 |
 | --- | --- | --- | --- |
 | Foto's met tags | document | elke foto heeft eigen vakjes (plaats, link, lijst tags) | je leest één foto met al zijn tags in één keer |
-| Wie wie volgt, en via via | graaf | de verbindingen zijn het gegeven | het aantal stappen ligt niet vooraf vast |
+| Wie wie volgt, en via vrienden van vrienden | graaf | de verbindingen zijn het gegeven | het aantal stappen ligt niet vooraf vast |
 | Abonnementen en betalingen | tabel | veel gelijke rijen die je telt en optelt | een betaling mag niet tegenspreken, regels als in H1.6 |
 
 Veelgemaakte fouten:
@@ -41,7 +41,7 @@ Veelgemaakte fouten:
 
 **a.** **Tabel.** Veel gelijke rijen (lokaal, uur, les) die je telt en optelt, en een dubbele boeking mag niet voorkomen: dat bewaak je met regels, zoals in H1.6.
 
-**b.** **Graaf.** De reis is een weg langs lijnen (stations en verbindingen), en je weet niet vooraf hoeveel stappen het zijn.
+**b.** **Graaf.** De vraag gaat over lijnen: van schilder naar leraar en van leraar weer naar een andere schilder.
 
 **c.** **Document.** Elk recept heeft eigen vakjes en je leest steeds één recept helemaal.
 
@@ -81,7 +81,7 @@ Uitgevoerd met Python 3.11.
 
 Joris Kok staat in *Nachtvlucht* en *De Stille Stad*.
 
-**d.** De tabellen geven elke combinatie van auteur en review: 2 auteurs keer 2 reviews is 4 rijen. Zo werkt koppelen met JOIN (C5.4): wat bij elkaar hoort, komt over meer rijen verspreid terug, en het programma moet het weer samenvoegen. In het document ligt het al bij elkaar: één opzoeking.
+**d.** De vier rijen: (Tim Aarts, Noor, 5), (Tim Aarts, Yara, 3), (Lisa Mol, Noor, 5) en (Lisa Mol, Yara, 3). Bij twee auteurs en drie reviews zijn het er 6. De tabellen geven elke combinatie van auteur en review: 2 auteurs keer 2 reviews is 4 rijen, 2 keer 3 is 6. Zo werkt koppelen met JOIN (C5.4): wat bij elkaar hoort, komt over meer rijen verspreid terug, en het programma moet het weer samenvoegen. In het document ligt het al bij elkaar: één opzoeking.
 
 **e.**
 
@@ -111,5 +111,5 @@ auteurs[1] = "Eva Dekker"
 
 1. Doel 1. Sterk (één): alles over één ding ligt bij elkaar; elk ding mag eigen vakjes hebben. Zwak (één): een kopie moet je overal bijhouden (Eva Lind); tellen over alle documenten vraagt een lus. Een leerling die een sterk punt van de tabel opschrijft, heeft de vraag niet gelezen: vraag opnieuw. Veelgemaakte fouten: twee sterke punten opschrijven zonder zwak punt, of "het is flexibel" zonder uitleg.
 2. Doel 3. Een app met één ding tegelijk lezen en eigen vakjes, met een reden: een productpagina, een bericht, een recept, een profiel. Veelgemaakte fout: een document kiezen "omdat het modern is" of "omdat het kan", zonder de drie vragen.
-3. Doel 2. Documenten: **12 plekken**. Tabel: **1 plek**. Veelgemaakte fouten: 12 en 12 (de leerling denkt dat de naam in de tabel ook bij elk boek staat), of 2 en 1 (het getal uit de les zonder te schalen naar 12 boeken).
+3. Doel 2. Documenten: **8 plekken**. Tabel: **1 plek**. Veelgemaakte fouten: 8 en 8 (de leerling denkt dat de naam in de tabel ook bij elk optreden staat), of 2 en 1 (het getal uit de les).
 4. Eigen antwoord. Gebruik de antwoorden voor de start van H2.4.

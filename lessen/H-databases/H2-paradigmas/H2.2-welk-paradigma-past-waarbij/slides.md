@@ -15,19 +15,19 @@ Eva Lind trouwt. Welke database heeft nu een probleem?
 Les H2.2. Vorige les: H2.1 Niet alles is een tabel (documenten en grafen). Volgende les: H2.3 Practicum: een database voor een echte situatie.
 Ik leg klaar: wisbordjes en stiften, kladpapier, werkblad H2.2 (één per leerling) en exit-tickets.
 Voor opdracht 6 (huiswerk) staat afweging.py in deze map. Ik zet het klaar in de leeromgeving.
-Ik kijk eerst de briefjes van het exit-ticket van H2.1 door. Heeft minder dan 80% vraag 3 goed (welke vorm bij via via), dan doe ik na slide 2 nog één voorbeeld van een lijnenvraag.
+Ik kijk eerst de briefjes van het exit-ticket van H2.1 door. Heeft minder dan 80% vraag 2 goed (welke vorm bij vrienden van vrienden), dan doe ik na slide 2 nog één voorbeeld van een lijnenvraag.
 -->
 
 ---
 clicks: 1
 ---
 
-# Welke vorm past bij "wie kent wie via via"?
+# Welke vorm past bij "wie kent wie via vrienden van vrienden"?
 
 <Keuze :opties="['Alle drie even goed', 'Graaf', 'Tabel', 'Document']" :goed="1" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit H2.1, vraag 3 van het exit-ticket. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit H2.1, vraag 2 van het exit-ticket. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is B: bij de graaf zijn de verbindingen het gegeven en volg je lijnen.
 Wie A kiest, denkt dat het niet uitmaakt welke vorm je kiest: dat is precies wat we vandaag onderzoeken. Wie C kiest, redeneert "je kunt ook koppelen met JOIN". Dat klopt, maar het kost per stap een koppeling. Wie D kiest, ziet de lijnen niet.
 Tweede vraag mondeling, uit H1.4: "Wat is redundantie, en welk probleem geeft het?" (hetzelfde feit op meer dan één plek; tegenspraak als je een plek vergeet). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit straks nodig bij de kopie.
@@ -215,7 +215,7 @@ Een nuance voor wie het nakijkt: de zoekopdracht links telt wandelingen van prec
 clicks: 1
 ---
 
-# Waarom is "via via via" lastig in een tabel?
+# Waarom is een vraag met veel stappen lastig in een tabel?
 
 <Keuze :opties="['Een tabel kan geen namen bewaren', 'Een tabel mag maar één kolom hebben', 'SQL kan niet koppelen', 'Elke stap is een extra koppeling']" :goed="3" />
 
@@ -339,13 +339,13 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2 samen met de klas voordat h
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 3, dan 4
-- Vwo: opdracht 3a tot en met 3c, dan 5
+- Vwo: opdracht 3c tot en met 3e, dan 5
 - Eerste twee minuten zonder hulp
 - Vast? Lees een hint, dan je buur
 
 Klaar? Opdracht 7.
 
-Thuis havo: 6a tot en met 6d. Thuis vwo: 3d, 3e en 6.
+Thuis havo: 6a tot en met 6d. Thuis vwo: 6.
 
 <Timer :minuten="10" />
 
@@ -353,7 +353,7 @@ Thuis havo: 6a tot en met 6d. Thuis vwo: 3d, 3e en 6.
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3, 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je je reden?". Alles gaat op papier, dus een computer is niet nodig.
-Huiswerk: havo opdracht 6a tot en met 6d, vwo 3d, 3e en 6, met de computer (afweging.py).
+Huiswerk: havo opdracht 6a tot en met 6d, vwo 6, met de computer (afweging.py).
 Het lesplan zegt per opdracht hoeveel minuten ik reken.
 -->
 
@@ -363,7 +363,7 @@ Het lesplan zegt per opdracht hoeveel minuten ik reken.
 
 1. Noem één sterk en één zwak punt van een document
 2. Bij welke app past een document? Waarom?
-3. Een naam staat in 12 boeken. Hoeveel plekken aanpassen?
+3. Een band staat bij 8 optredens en krijgt een nieuwe naam. Hoeveel plekken pas je aan?
 4. Wat snap je nog niet helemaal?
 
 Bij vraag 3: geef het getal voor documenten en voor tabellen.
@@ -372,7 +372,7 @@ Bij vraag 3: geef het getal voor documenten en voor tabellen.
 EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Vraag 1 (doel 1): sterk: alles over één ding bij elkaar, of elk ding eigen vakjes. Zwak: kopieën bij wijzigen, of tellen over alle documenten. Ik kijk streng na op één sterk en één zwak punt, in eigen woorden. De andere twee vormen komen in het werkblad (opdracht 3 en 4).
 Vraag 2 (doel 3): elke app met één ding lezen en eigen vakjes, zoals een productpagina of een bericht. Een reden is verplicht.
-Vraag 3 (doel 2): documenten: 12. Tabel: 1 (alleen de rij van Eva in de tabel auteurs).
+Vraag 3 (doel 2): documenten: 8. Tabel: 1 (alleen de rij van de band in de tabel bands).
 Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 goed, dan doe ik aan het begin van H2.4, na de ophaalvraag over de vorm, eerst één casus samen.
 -->
 
