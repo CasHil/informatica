@@ -12,7 +12,7 @@ layout: cover
 Een machine doet jouw werk. Ben je dan je baan kwijt?
 
 <!--
-Les Q1.2. Vorige les: Q1.1 (winnaars en verliezers, bedoeld effect en neveneffect, keten). Volgende les: Q1.3 (nieuws, bubbels en democratie).
+Les Q1.2. Vorige les: Q1.1 (winnaars en verliezers, bedoeld effect en neveneffect, keten). Volgende les: Q1.3 (nieuws, filterbubbels en democratie).
 Klaarleggen: wisbordjes en stiften, werkblad Q1.2 (één per leerling), exit-tickets.
 Geen computer nodig. Alle getallen zijn voorbeeldgetallen, behalve de twee onderzoeken op slide 13.
 -->
@@ -356,7 +356,7 @@ layout: end
 
 # Wie bepaalt wat nieuws is?
 
-Volgende les: nieuws, bubbels en democratie
+Volgende les: nieuws, filterbubbels en democratie
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op Q1.3: tot nu toe ging het om werk. De volgende les gaat over wat techniek doet met de informatie waarop we onze keuzes baseren. Ik beloof geen vast slot terug.
