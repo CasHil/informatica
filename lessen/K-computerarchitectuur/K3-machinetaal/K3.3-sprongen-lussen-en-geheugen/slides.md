@@ -12,7 +12,7 @@ layout: cover
 Kan een programma zichzelf slopen?
 
 <!--
-Les K3.3 (alleen vwo). Vorige les: K3.2 programmeren in machinetaal. Volgende les: K4.3 sneller dan één instructie tegelijk.
+Les K3.3 (alleen vwo). Vorige les: K3.2 programmeren in machinetaal. Volgende les: K4.3 snellere processors, pijplijn en meer kernen.
 Klaarleggen: wisbordjes en stiften, per tweetal een kladblaadje, werkblad K3.3 (één per leerling, uitdelen op slide 6), exit-tickets. Voor het huiswerk: machine.py in de leeromgeving.
 Dezelfde machine als in K3.1 en K3.2: 20 cellen, elke instructie is een getal.
 -->
@@ -292,7 +292,7 @@ layout: end
 
 # Hoe lang duurt dit alles?
 
-Volgende les: sneller dan één instructie tegelijk
+Volgende les: snellere processors
 
 <!--
 AFSLUITING (0:49 tot 0:50). Een programma van negen instructies voerde er 19 uit. Elke instructie kost drie stappen. Hoeveel stappen zijn dat? Daar begint K4.3 mee.
