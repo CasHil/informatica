@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein F Interactie, subdomein F4 Security.
 layout: cover
 ---
 
-# Afspraken die werken
+# Veilig werken met afspraken en gewoontes
 
-Mensen en techniek samen
+Acht leden, één wachtwoord. Wat gaat er mis?
 
 <!--
 Les F4.2. Vorige les: F4.1 (social engineering). Daarna volgt het eindproject (P.1); deze les bouwt daar niet op voort.
@@ -34,6 +34,8 @@ Naamstokje, minstens drie seconden wachten, een tweede leerling herhaalt het ant
 ---
 
 # Fotoclub: één account, acht leden
+
+De voorzitter maakt drie regels voor het wachtwoord:
 
 - 16 tekens met een symbool
 - Elke maand een nieuw wachtwoord
@@ -83,9 +85,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noemen: de techniek bij een afspraak
-- Uitleggen: waarom een zware regel mislukt
-- Schrijven: een afspraak die drie vragen haalt
+- De techniek bij een afspraak noemen
+- Uitleggen waarom een zware regel mislukt
+- Een goede afspraak schrijven en testen
 
 </Stagger>
 
@@ -100,7 +102,7 @@ We behandelen zes afspraken, in drie stappen van twee. Bij elk paar: wat doet de
 clicks: 2
 ---
 
-# Elke afspraak heeft een techniek als partner
+# Bij elke afspraak hoort een techniek
 
 <Koppel :stap="1" />
 
@@ -161,7 +163,7 @@ Heeft minder dan 80% het goed, dan zeg ik: "Wie heeft welk recht?" Dat helpt bij
 clicks: 2
 ---
 
-# Als het misgaat, helpen afspraken en logboeken
+# Als het misgaat, helpen afspraken en logbestanden
 
 <Koppel :stap="3" />
 
@@ -196,7 +198,7 @@ clicks: 4
 - Concreet: wie, wat en wanneer
 - Makkelijker dan de omweg
 - Een techniek steunt hem
-- Meldingen worden niet gestraft
+- Melden mag, zonder straf
 
 </Stagger>
 
@@ -266,10 +268,12 @@ Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon. Heef
 
 # Nu jij: vijf afspraken voor de club
 
-- Havo 2a en 2b, vwo 2a tot en met 2d
-- Alleen; twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Havo 2a en 2b, vwo 2a-2d
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Lees een hint, dan je buur
 - Klaar? Opdracht 5
+
+Thuis havo: 3 en 4a. Thuis vwo: 3 en 4.
 
 <Timer :minuten="11" />
 
@@ -285,9 +289,9 @@ Wie bij controle 6 of 7 onder de 80% bleef, werkt eerst met mij aan één afspra
 
 # Laat zien wat je meeneemt
 
-1. Noem een afspraak, techniek en risico
+1. Afspraak, techniek en wat misgaat zonder afspraak
 2. Waarom mislukt "elke week nieuw wachtwoord"?
-3. Schrijf één afspraak die drie vragen haalt
+3. Schrijf een afspraak die drie vragen haalt
 
 <!--
 EXIT-TICKET (0:45 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.

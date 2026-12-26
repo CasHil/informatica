@@ -76,6 +76,8 @@ De verbetering werkt als de veilige weg minder stappen heeft dan de omweg.
 4. Daan haalt de foto's terug uit de back-up (waar staat de back-up: bijvoorbeeld op een schijf bij Daan) en verwijdert de vreemde foto's.
 5. Noor vertelt het de club en schrijft op wat er gebeurde, zonder iemand de schuld te geven.
 
+Extra vraag (I): bijvoorbeeld: Noor is op vakantie en niemand anders kan bij het account. Goed is een geval met een aangepaste regel, zoals een vervanger aanwijzen.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Een afspraak met techniek en gevolg. Voorbeeld: updatebeleid; updates dichten kwetsbaarheden; zonder de afspraak blijven de gaten open. Of: vierogenprincipe; goedkeuringsstap; zonder de afspraak is één vergissing genoeg. Fout: alleen een afspraak of alleen een techniek noemen, of "dan wordt het gehackt" zonder uitleg.

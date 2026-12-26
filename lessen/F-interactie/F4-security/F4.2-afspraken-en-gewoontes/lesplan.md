@@ -14,7 +14,7 @@ De fotoclub deelt één account met acht leden en krijgt drie strenge regels. Ho
 | **Volgende les** | P.1 Eindproject 1: een probleem en een gebruiker kiezen (eindproject; deze les bouwt daar niet op voor) |
 | **Voorkennis** | uit F4.1: de vijf hefbomen, "stop, controleer, meld" en schaamte als reden om niets te melden; uit E2.2 en E2.3: versleuteling, de tweede stap bij het inloggen, updates, back-up (en firewall, hash met zout) |
 
-Uit E2 komen tweestapsverificatie (in E2.3 "de tweede stap"), updates, back-up en versleuteling. Nieuw in deze les zijn de wachtwoordmanager, de goedkeuringsstap (vierogenprincipe), accounts met rollen (minste rechten) en logbestanden (meldcultuur). Zeg bij die nieuwe technieken in één zin wat het systeem doet: de les gaat over de afspraak, niet over de techniek.
+Uit E2 (de lessen over beveiliging) komen tweestapsverificatie (in E2.3 "de tweede stap"), updates, back-up en versleuteling. Nieuw in deze les zijn de wachtwoordmanager, de goedkeuringsstap (vierogenprincipe), accounts met rollen (minste rechten) en logbestanden (meldcultuur). Zeg bij die nieuwe technieken in één zin wat het systeem doet: de les gaat over de afspraak, niet over de techniek.
 
 ## Leerdoelen
 
@@ -80,13 +80,7 @@ Helpende vragen: "Wat zou jij doen als je haast hebt?" en "Hoeveel stappen kost 
 
 **Slide 14, 2 minuten.** Pas de vier vragen toe op één wens: "Gebruik sterke wachtwoorden." Eén klik per vraag.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Gebruik sterke wachtwoorden. Is dat concreet? Nee. Wie doet wat, wanneer? Dat weet ik niet." |
-| 1 | "Concreet: het wachtwoord van de club staat in de wachtwoordmanager, en elk lid kan erbij." |
-| 2 | "Is het makkelijker dan de omweg? Een geeltje is makkelijk. Dus de club betaalt de manager, en nieuwe leden regelen het op hun eerste avond." |
-| 3 | "Welke techniek steunt het? Tweestapsverificatie. Die zet de club dus ook aan." |
-| 4 | "En als iemand het kwijtraakt of op een nepmail klikt? Dan meldt hij het bij de penningmeester, zonder straf." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna de hele afspraak in één keer, en ga door naar moment 6.
 
@@ -127,7 +121,7 @@ Goed voorbeeld: "Wie iets raars ziet, meldt het dezelfde dag bij de voorzitter. 
 
 **Slide 17, 11 minuten.** Begin pas als moment 6 en 7 goed gingen. Zo niet, doe dan eerst één afspraak van opdracht 2 klassikaal en kort de tijd in.
 
-De slide zegt het al: havo maakt 2a en 2b met de zinsbouw, vwo 2a tot en met 2d in eigen woorden. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
+Havo maakt 2a en 2b met de zinsbouw, vwo 2a tot en met 2d in eigen woorden. De eerste twee minuten werkt iedereen alleen. Niemand levert iets in.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -155,7 +149,7 @@ Na de les: per vraag goed … %. Let bij vraag 3 op afspraken die meer dan één
 
 - **Havo:** vijf afspraken met de zinsbouw en de vier vragen als checklist (opdracht 2a en 2b). De nadruk ligt op het paar afspraak en techniek.
 - **Vwo:** dezelfde afspraken zonder zinsbouw, en daarna de omweg voorspellen en de veilige weg makkelijker maken (2c en 2d). In opdracht 4 ook een afweging: wie keurt goed als de tweede persoon er niet is?
-- **Sneller klaar:** opdracht 5, het incidentplan.
+- **Sneller klaar:** opdracht 5, het incidentplan, met de extra vraag eronder.
 - **Meer steun nodig:** de zes afspraken met hun technieken staan bovenaan het werkblad; hang de vier vragen op het bord.
 
 ## Misconcepties
@@ -174,7 +168,8 @@ Na de les: per vraag goed … %. Let bij vraag 3 op afspraken die meer dan één
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Er is geen computer nodig.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Geen computer nodig.
+- Deel het werkblad pas uit bij slide 16: de tabel bovenaan verklapt de ontdekking van slide 4.
 - Slide 4, 7, 9 en 11 hebben een stap-voor-stap-animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - De Fotoclub en de leden bestaan niet echt. Er komen geen echte organisaties of wachtwoorden in voor.
 - Over wachtwoorden verplicht wisselen (slide 3, 4 en exit-ticket vraag 2): NIST en het NCSC raden af om wisselen zonder reden te verplichten, omdat het omwegen oplevert. Bronnen: NIST SP 800-63B-4, Digital Identity Guidelines (2025), https://pages.nist.gov/800-63-4/sp800-63b.html; NCSC, Authenticatie, een eerste kennismaking (ncsc.nl); geraadpleegd 8 december 2026.
