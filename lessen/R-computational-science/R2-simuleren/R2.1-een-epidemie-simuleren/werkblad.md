@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je speelt een ziekte na en onderzoekt met de computer hoe die zich verspreidt.
+
 > **Het model.** Elke persoon is **V** (vatbaar, gezond), **B** (besmet) of **H** (hersteld). Een besmette persoon ontmoet per dag `CONTACTEN` willekeurige mensen. Is zo iemand gezond, dan wordt hij besmet met kans `KANS`. Elke besmette persoon herstelt per dag met kans `HERSTEL`, en hersteld blijft hersteld. Bij elke kans gooit de computer een getal tussen 0 en 1: is die worp kleiner dan de kans, dan gebeurt het.
 
 Dit is de code voor één dag:
@@ -43,9 +45,13 @@ Eerst is persoon 1 aan de beurt, dan persoon 4. Persoon 1 ontmoet persoon 3. Per
 | --- | --- | --- | --- | --- |
 | **gebruikt voor** | | | | |
 
-**c.** Eén worp blijft over. Leg uit waarom.
+**c.** Is er een worp die de computer niet gebruikt? Leg uit.
 
-**d.** Persoon 3 is vandaag besmet geraakt. Besmet hij vandaag al iemand? Welke regel in de code zorgt daarvoor?
+..................................................................
+
+**d.** Kan iemand die vandaag besmet raakt, vandaag al een ander besmetten? Welke regel in de code bepaalt dat?
+
+..................................................................
 
 ## Opdracht 2: tien runs
 
@@ -74,11 +80,15 @@ Aantal runs dat niet op gang kwam: ........
 
 **c.** Vergelijk de runs die wel op gang kwamen met de runs die niet op gang kwamen. Wat valt je op?
 
+..................................................................
+
 ## Opdracht 3: minder contacten (havo)
 
 Je verandert `CONTACTEN = 4` in `CONTACTEN = 2`.
 
 **a.** Voorspel: komt de epidemie vaker of minder vaak op gang? En wordt de piek hoger of lager?
+
+Op gang: vaker / minder vaak. Piek: hoger / lager.
 
 **b.** Verander de regel, draai het programma en vul de tabel in.
 
@@ -97,9 +107,15 @@ Je verandert `CONTACTEN = 4` in `CONTACTEN = 2`.
 
 **c.** Bij hoeveel runs kwam de epidemie niet op gang? Klopte je voorspelling?
 
+Aantal runs: ........ Voorspelling klopte: ja / nee
+
 **d.** Kijk naar de runs die wel op gang kwamen. Wat gebeurt er met de piek en met het aantal mensen dat ziek is geweest, vergeleken met 4 contacten?
 
+..................................................................
+
 **e.** Bij 1 contact per dag komt de epidemie bijna nooit op gang. Leg uit hoe het toch een keer kan gebeuren.
+
+..................................................................
 
 ## Opdracht 4: een getal dat voorspelt (vwo)
 
@@ -120,9 +136,15 @@ Je verandert `CONTACTEN = 4` in `CONTACTEN = 2`.
 
 **c.** Past dat bij je R₀ uit a? Leg uit.
 
+..................................................................
+
 **d.** Bij 1 contact kwam de epidemie in één run toch op gang, terwijl R₀ kleiner is dan 1. Hoe kan dat? En hoe kan het dat bij 8 contacten één run niet op gang kwam?
 
+..................................................................
+
 **e.** Eén run is niet genoeg om een getal als R₀ te meten. Wat doe je om uit simulaties een betrouwbaar getal te halen?
+
+..................................................................
 
 ## Opdracht 5: langer besmet (extra)
 
@@ -130,4 +152,26 @@ Je verandert `HERSTEL = 0.2` in `HERSTEL = 0.1`: mensen blijven dan gemiddeld la
 
 **a.** Voorspel: wat gebeurt er met de piek?
 
+De piek wordt: hoger / lager / gelijk.
+
 **b.** Draai het programma. Wat gebeurt er met de piek en met het aantal mensen dat ziek is geweest? Klopte je voorspelling?
+
+..................................................................
+
+**c.** Houd `HERSTEL` op 0.1. Zoek een `KANS` waarbij de piek weer ongeveer zo hoog is als bij opdracht 2. Leg uit wat je daaraan ziet.
+
+..................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Uit welke rij leest de code: gisteren of nieuw?
+- **Opdracht 1, hint 2.** Persoon 1 ontmoet 3. Kijk eerst of 3 gisteren gezond was.
+- **Opdracht 2, hint 1.** Elke regel uitvoer heeft drie getallen. Welk getal zegt of de run op gang kwam?
+- **Opdracht 3, hint 1.** Verander alleen de regel met `CONTACTEN =`.
+- **Opdracht 3, hint 2.** Vergelijk met opdracht 2: hoeveel mensen kan een zieke nu per dag besmetten?
+- **Opdracht 4, hint 1.** Bereken eerst hoeveel dagen iemand gemiddeld besmet is.
+- **Opdracht 4, hint 2.** Bij c: vergelijk R₀ met 1.
+- **Opdracht 5, hint 1.** Hoeveel dagen is iemand nu gemiddeld besmet?
+- **Opdracht 5, hint 2.** Bij c: probeer eerst een lagere `KANS` en kijk welke kant de piek op gaat.
