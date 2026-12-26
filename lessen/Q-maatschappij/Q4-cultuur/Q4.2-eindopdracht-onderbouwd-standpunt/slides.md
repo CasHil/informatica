@@ -31,7 +31,7 @@ Uitkomst, wat het wel bewijst, en ... Schrijf de letter op je wisbordje.
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit Q3.2 (conclusie in drie delen). Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C. Wie A kiest, haalt een nieuwe vraag erbij: die komt na de conclusie. Wie B of D kiest, denkt aan de vorm; de drie delen gaan over de inhoud.
-Tijdens het schrijven loop ik langs en controleer mijlpaal 2 (het huiswerk: per invalshoek een feit met bron en jaar).
+Tijdens het schrijven loop ik langs en kijk of het huiswerk (mijlpaal 2) er is.
 Daarna een mondelinge vraag uit een eerdere unit (Q1.1), met naamstokje en minstens drie seconden wachttijd: "Wat is het verschil tussen een bedoeld effect en een neveneffect?" Goed: een bedoeld effect was het doel van de techniek, een neveneffect niet. Een tweede leerling herhaalt het in eigen woorden. Dit hoort bij de invalshoek maatschappij.
 Brug: "Vandaag schrijf je een conclusie, maar dan van een heel standpunt: ook daar hoort wat het niet bewijst."
 -->
@@ -42,7 +42,7 @@ layout: statement
 
 # Welk standpunt overtuigt jou meer?
 
-De stelling: "In de pauze mag je op school niet gamen." Straks zie je twee standpunten. Kies er één.
+De stelling: "In de pauze mag je op school niet gamen." Straks zie je twee standpunten. Kies er één. De school en de enquête in het voorbeeld zijn verzonnen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik zeg alleen: "Dit is de stelling: in de pauze mag je op school niet gamen. Twee standpunten, A en B. Welke overtuigt jou meer, en waarom?" Op de volgende slide staan ze. Ik zeg nog niets over onderdelen.
@@ -123,6 +123,8 @@ clicks: 3
 <div v-click="3" class="ar-rij ar-nu"><b>Feit</b><span>Op het Berkenlaan College is dat 1 op 5 spelers (enquête 2025).</span></div>
 </div>
 
+<div class="les-bijschrift">De school en de enquête in het voorbeeld zijn verzonnen.</div>
+
 <style>
 .ar { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
 .ar-rij { display: grid; grid-template-columns: 190px 1fr; gap: 20px; background: #F3EDDD; border-radius: var(--r-sm); padding: 16px 22px; align-items: baseline; }
@@ -135,7 +137,8 @@ clicks: 3
 VOORDOEN (0:12 tot 0:15). Eén klik per denkstap. Vaste zinnen: "Wat beweer ik?" "Waarom? Dat is mijn reden." "Welk feit kan een ander nakijken?"
 Klik 1: "Wat beweer ik? Een verbod treft leerlingen die thuis geen computer hebben. Dat is een bewering over wie het raakt (invalshoek maatschappij: wie verliest)."
 Klik 2: "Waarom? Dat is mijn reden: zij spelen alleen in de pauze met vrienden. Zonder 'want' is het een mening. Met 'dus' maak ik er een keten van, zoals in Q1.1: geen computer thuis, dus alleen in de pauze spelen, dus een verbod haalt hun enige speeltijd weg."
-Klik 3: "Welk feit kan een ander nakijken? Op het Berkenlaan College is dat 1 op 5 spelers, volgens een enquête uit 2025. Zo schrijf jij het op, met jouw eigen bron: wat, waar, welk jaar." Als ik het niet zeker weet: ik zet "nakijken:" erachter en ga het zoeken.
+Klik 3: "Welk feit kan een ander nakijken? Op het Berkenlaan College is dat 1 op 5 spelers, volgens een enquête uit 2025. Zo schrijf jij het op, met jouw eigen bron: wat, waar, welk jaar." Als ik het niet zeker weet: ik zet "nakijken:" erachter en ga het zoeken. Ik zeg erbij: "Zo ziet een feit eruit. Dit voorbeeld is verzonnen; dat van jou moet echt te vinden zijn."
+Zegt iemand "ze hebben toch een telefoon"? Goed: dat is een tegenargument. Ik vraag om het weerwoord.
 Vanaf klik 2 zegt de klas de volgende zin zelf.
 -->
 
@@ -143,15 +146,15 @@ Vanaf klik 2 zegt de klas de volgende zin zelf.
 clicks: 1
 ---
 
-# Een standpunt heeft drie argumenten maar geen tegenargument. Wat ontbreekt?
+# Wat ontbreekt hier?
 
-Schrijf de letter op je wisbordje.
+"Ik ben tegen een verbod, want gamen verbindt ons. Sommigen zeggen: het is verslavend. Dus geen verbod."
 
-<Keuze :opties="['Een grappige inleiding', 'Het tegenargument en het weerwoord', 'Nog meer meningen', 'Een langere titel']" :goed="1" />
+<Keuze :opties="['Een standpunt', 'Een weerwoord', 'Een tegenargument', 'Een conclusie']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:15 tot 0:16), doel 1. Alle bordjes gaan tegelijk omhoog.
-Goed is B. Wie A of D kiest, denkt aan vorm. Wie C kiest, denkt dat meer overtuigt; maar drie meningen zijn nog steeds meningen.
+Goed is B: het tegenargument staat er, maar er komt geen antwoord op. Wie A kiest, mist "ik ben tegen een verbod". Wie C kiest, herkent "sommigen zeggen" niet als tegenargument. Wie D kiest, mist "dus geen verbod".
 Mondeling erachteraan: "'Gamen is slecht.' Is dat een argument? Ja of nee?" Goed: nee, er staat geen reden en geen feit bij. Wie ja zegt, denkt dat een stellige zin een argument is.
 Heeft minder dan 80% het goed, dan laat ik slide 6 opnieuw zien: wat is de vraag van elk deel? Ik neem een tegenargument van een medeleerling en laat de klas het weerwoord opschrijven.
 -->
@@ -217,15 +220,15 @@ Klik 1: eigen werk. Klik 2: logboek. Klik 3: gesprek. Daarna vraag ik: "Wat note
 - Werk eerst twee minuten zonder hulp.
 - Vast? Lees een hint, vraag je buur.
 
-Klaar? Loop de rubric door.
+Klaar? Loop de rubric door. Het laatste argument mag thuis.
 
 <Timer :minuten="11" />
 
 <!--
-SCHRIJVEN 1 (0:20 tot 0:31). De instructie, de zes punten (ik zeg het erbij): wat: opdracht 1a tot en met c (havo drie argumenten, vwo vier). Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: elf minuten, met de timer. Hulp: eerst een hint onderaan het blad, dan je buur, dan ik. Het werk: ik teken mijlpaal 2 af terwijl jullie schrijven, en het werkblad lever je aan het eind in. Klaar: loop de rubric door. Dezelfde regels gelden bij schrijven 2.
-De leerlingen werken alleen. Ik controleer mijlpaal 2 (het huiswerk uit Q4.1: per invalshoek een feit met bron en jaar) en teken af. Wie het huiswerk niet heeft, schrijft eerst één feit met bron in de tabel van Q4.1, opdracht 4, en gebruikt dat feit later.
+SCHRIJVEN 1 (0:20 tot 0:31). De instructie, de zes punten (ik zeg het erbij): wat: opdracht 1a tot en met c (havo drie argumenten, vwo vier). Hoe: alleen, de eerste twee minuten zonder hulp. Hoe lang: elf minuten, met de timer. Hulp: eerst een hint onderaan het blad, dan je buur, dan ik. Het werk: ik lees bij een paar leerlingen mee, en je levert het werkblad op de inleverdag in. Klaar: loop de rubric door. Dezelfde regels gelden bij schrijven 2.
+De leerlingen werken alleen. Ik kijk bij het rondlopen of mijlpaal 2 er is (het huiswerk uit Q4.1: per invalshoek een feit met bron en jaar); de buur tekent die af bij opdracht 2. Wie het huiswerk niet heeft, schrijft eerst één feit met bron in de tabel van Q4.1, opdracht 4, en gebruikt dat feit later.
 Havo: standpunt, drie argumenten (elk bewering, reden, feit), tegenargument met weerwoord. Vwo: vier argumenten en een uitgewerkt tegenargument met weerwoord.
-Eerst twee minuten samen (wij doen): bij de stelling over gamen schrijft de klas op het wisbordje een tweede argument bij invalshoek recht: de bewering met een "want", dan een feit dat een ander kan nakijken. Wie twijfelt, krijgt een vraag: "Wat weet je nu al?" Daarna werkt iedereen alleen.
+Eerst twee minuten samen (wij doen): bij de stelling over gamen schrijft de klas op het wisbordje alleen de bewering van een tweede argument bij invalshoek recht, met een "want". Vraag dan: "Welk feit zou je hierbij zoeken, en waar?" Daarna werkt iedereen alleen. Het laatste argument (havo 3, vwo 4) mag thuis.
 Ik loop eerst langs de leerlingen die mijlpaal 1 niet of laat hadden. Ik stel per leerling één vraag: "Welk feit hoort bij dit argument, en uit welk jaar is het?"
 Bij 0:29 zeg ik: nog 2 minuten, schrijf je laatste zin af.
 -->
@@ -251,12 +254,12 @@ Daarna de collegiale check.
 
 # Lees een ander standpunt
 
-Opdracht 2. Zoek bij je buur een feit met bron, een tegenargument en een weerwoord. Schrijf dan twee tips: wat is sterk, wat mist nog?
+Opdracht 2. Zoek bij je buur een feit met bron, een tegenargument en een weerwoord. Geef twee tips. Teken daarna mijlpaal 2 af.
 
 <Timer :minuten="4" />
 
 <!--
-COLLEGIALE CHECK (0:32 tot 0:36). Werkblad opdracht 2. Tweetallen wisselen de werkbladen. Elke lezer zoekt: een feit met bron en jaar, een tegenargument, een weerwoord. Dan geeft hij twee tips: één wat al sterk is, één wat nog mist (geen bron, geen jaar, een tegenargument zonder weerwoord). Dit geeft geen punten; de lezer tekent niets af.
+COLLEGIALE CHECK (0:32 tot 0:36). Werkblad opdracht 2. Tweetallen wisselen de werkbladen. Elke lezer zoekt: een feit met bron en jaar, een tegenargument, een weerwoord. Dan geeft hij twee tips: één wat al sterk is, één wat nog mist (geen bron, geen jaar, een tegenargument zonder weerwoord). Dit geeft geen punten. Daarna tekent de buur mijlpaal 2 af: bij elk feit in de tabel van Q4.1, opdracht 4, staan een bron en een jaar. Ik lees tijdens het rondlopen bij een paar leerlingen mee, en kijk de rest na op het ingeleverde werk.
 Ik loop rond en kijk of ze de rubric gebruiken. Een tip als "mooi" is geen tip.
 -->
 
@@ -279,8 +282,10 @@ Ik tel af: bij 0:42 zeg ik dat de laatste twee minuten voor het logboek zijn. Wa
 
 <PlanningQ4 :nu="3" />
 
+<div class="les-bijschrift">Vijf delen bij je buur? Zet je paraaf bij mijlpaal 3.</div>
+
 <!--
-INLEVEREN (0:45 tot 0:47). De leerlingen nemen werkblad, logboek en extra bladen weer mee: ze maken het thuis af. Mijlpaal 3: eerste versie klaar. Ieder wijst bij zijn buur de vijf delen aan. Ik teken af waar ik bij kom; de rest teken ik af bij de definitieve versie. De definitieve versie (mijlpaal 4) leveren ze in op de dag die de school bepaalt (ik zeg die dag vóór de les). Ik controleer in de rij of mijlpaal 1 en 2 getekend zijn; wat niet getekend is, tekent de leerling bij mij: "nog te doen" met de afgesproken dag.
+INLEVEREN (0:45 tot 0:47). De leerlingen nemen werkblad, logboek en extra bladen weer mee: ze maken het thuis af. Mijlpaal 3: eerste versie klaar. Ieder wijst bij zijn buur de vijf delen aan. Staat elk van de vijf er met minstens een zin, dan zet de buur zijn paraaf bij mijlpaal 3. Ik kijk mee bij wie twijfelt. De definitieve versie (mijlpaal 4) leveren ze in op de dag die de school bepaalt (ik zeg die dag vóór de les). Ontbreekt een paraaf bij mijlpaal 1 of 2, dan schrijft de leerling er "nog te doen" bij, met de afgesproken dag.
 Wie wil, kan thuis de rubric nogmaals doorlopen.
 -->
 
@@ -290,11 +295,11 @@ Wie wil, kan thuis de rubric nogmaals doorlopen.
 
 1. Noem de vijf delen van een standpunt
 2. Herschrijf zo dat je het kunt nakijken: "Veel jongeren gamen te veel"
-3. Wat doe je met een tegenargument?
+3. Welk onderdeel van de rubric verbeter je thuis, en hoe?
 4. Wat neem je mee uit thema Q?
 
 <!--
-AFSLUITING (0:47 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 (doel 1): standpunt, argumenten (met feit), tegenargument (met weerwoord), voorwaarde, conclusie met zekerheid. Vraag 2 (doel 2): een zin die een lezer kan nakijken, met een bron en een jaar (bijvoorbeeld "Volgens ... (2024) speelt ... % van de jongeren meer dan ... uur per dag"); het gaat om de vorm, niet om het echte getal; de leerling schrijft erbij "nakijken:" als hij het niet weet. Vraag 3 (doel 3): ik noem het, ik antwoord erop met een reden of ik geef toe wat klopt (het weerwoord); ik negeer het niet. Vraag 4: reflectie op het hele thema.
+AFSLUITING (0:47 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 (doel 1): standpunt, argumenten (met feit), tegenargument (met weerwoord), voorwaarde, conclusie met zekerheid. Vraag 2 (doel 2): een zin die een lezer kan nakijken, met een bron en een jaar (bijvoorbeeld "In ... (jaar) gamede ... procent van de jongeren elke week (bron: ..., nakijken:)"); het gaat om de vorm, niet om het echte getal; de leerling schrijft erbij "nakijken:" als hij het niet weet. Vraag 3 (doel 3): een onderdeel van de rubric met één concrete verandering, bijvoorbeeld "Feiten en bronnen: bij argument 2 zet ik het jaar erbij". Vraag 4: reflectie op het hele thema.
 Na de les lees ik de briefjes. Dit is de laatste les van thema Q; wat leerlingen bij vraag 4 meenemen, noteer ik voor mijn eigen lesplan. Het cijfer volgt uit de rubric na het inleveren van de definitieve versie.
 -->
 

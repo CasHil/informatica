@@ -48,11 +48,11 @@ De niveaus per onderdeel staan achterop het werkblad; niveau 0 betekent dat het 
 | Moment | Wat | Mijlpaal |
 | --- | --- | --- |
 | Q4.1, laatste 10 minuten | Stelling, voor of tegen, invalshoeken, kernvraag, één bewering | 1 |
-| Thuis na Q4.1 (havo 20, vwo 25 minuten) | Per invalshoek een feit met bron en jaar | 2, afgetekend tijdens schrijven 1 |
-| Q4.2, 0:20 tot 0:45 | Alle vijf de delen met minstens een zin, en het logboek | 3, buur controleert op slide 16 |
+| Thuis na Q4.1 (havo 20, vwo 25 minuten) | Per invalshoek een feit met bron en jaar | 2, buur tekent af op slide 14 |
+| Q4.2, 0:20 tot 0:45 | Alle vijf de delen met minstens een zin, en het logboek | 3, buur tekent af op slide 16 |
 | Thuis na Q4.2 (havo 20, vwo 30 minuten) | Afmaken, nakijken met de rubric, inleveren | 4, het cijfer |
 
-Met dertig leerlingen haal je in 11 minuten niet iedereen. Teken af wat lukt, de rest bij de definitieve versie, vóór het cijfer.
+Met dertig leerlingen tekent de buur af. Jij leest tijdens het rondlopen bij een paar leerlingen mee, en kijkt de rest na op het ingeleverde werk.
 
 ## Leerdoelen
 
@@ -68,22 +68,22 @@ De doelen komen op slide 5, nadat de klas zelf heeft gevonden waarom standpunt B
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Wisbordvraag uit Q3.2, controleert het huiswerk | Schrijft een letter op |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag uit Q3.2, kijkt of het huiswerk er is | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 en 4 | Standpunt A en B, labels per klik | Kiest A of B, zegt waarom |
 | 0:08 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
 | 0:09 | Uitleg en voordoen | 6 en 7 | Vijf delen; één argument hardop | Zegt de volgende zin mee |
 | 0:15 | Controle 1 en 2 | 8 en 9 | Wat ontbreekt, wat is een feit | Schrijft een letter op |
 | 0:17 | Uitleg: beoordeling | 10 en 11 | Rubric en eigen werk, noemt de AI-keuze | Luistert, stelt vragen |
-| 0:20 | Zelfstandig werken 1 | 12 | Doet één argument samen, tekent mijlpaal 2 af | Schrijft mee op het wisbordje, dan opdracht 1 |
+| 0:20 | Zelfstandig werken 1 | 12 | Doet één bewering samen, leest mee | Schrijft mee op het wisbordje, dan opdracht 1 |
 | 0:31 | Controle 3 | 13 | Welk niveau? | Schrijft een letter op |
-| 0:32 | Collegiale check | 14 | Loopt rond | Opdracht 2 |
-| 0:36 | Zelfstandig werken 2 | 15 | Tekent af, stelt vragen | Opdracht 3 en 4 |
-| 0:45 | Stand van zaken | 16 | Kijkt steekproefsgewijs mee voor mijlpaal 3 | Wijst bij zijn buur de vijf delen aan |
+| 0:32 | Collegiale check | 14 | Leest bij een paar leerlingen mee | Opdracht 2, buur tekent mijlpaal 2 af |
+| 0:36 | Zelfstandig werken 2 | 15 | Loopt rond, stelt vragen | Opdracht 3 en 4 |
+| 0:45 | Stand van zaken | 16 | Kijkt mee bij wie twijfelt | Buur tekent mijlpaal 3 af |
 | 0:47 | Afsluiting | 17 en 18 | Exit-ticket | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is slide 6 en 7: 6 minuten, en vanaf klik 2 op slide 7 zegt de klas mee.
 
-> **Loopt de les uit?** Laat eerst de collegiale check (slide 14) vallen, dan slide 11: de regels over eigen werk staan op het werkblad. Wordt het nog krapper, dan is opdracht 3 en 4 huiswerk. Sla controle 1, 2 en 3 en het exit-ticket nooit over. Begin je laat, laat dan op slide 4 niet stemmen maar bespreek het klassikaal.
+> **Loopt de les uit?** Laat eerst de collegiale check (slide 14) vallen en teken mijlpaal 2 na de les op het ingeleverde werk, dan slide 11: de regels over eigen werk staan op het werkblad. Wordt het nog krapper, dan is opdracht 3 en 4 huiswerk. Sla controle 1, 2 en 3 en het exit-ticket nooit over. Begin je laat, laat dan op slide 4 niet stemmen maar bespreek het klassikaal.
 
 ## Voorkennis activeren
 
@@ -126,7 +126,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Drie argumenten, geen tegenargument: wat ontbreekt? | B (tegenargument en weerwoord) | 1 | Slide 6 opnieuw; laat de klas een weerwoord schrijven op een tegenargument van een leerling |
+| 1 | 8 | Standpunt, reden, tegenargument, conclusie: wat ontbreekt? | B (een weerwoord) | 1 | Slide 6 opnieuw; laat de klas een weerwoord schrijven op een tegenargument van een leerling |
 | 1b | 8 | "Gamen is slecht." Is dat een argument? (ja of nee) | Nee | 1 | Zeg: een argument heeft een reden ("want") en een feit; slide 7 |
 | 2 | 9 | Welke zin is een feit dat een lezer kan nakijken? | D (de AVG, met datum en bron) | 2 | Vraag bij elke zin: "Waar kan ik dit nakijken, en uit welk jaar is het?" |
 | 3 | 13 | "Ik ben er zeker van, want iedereen vindt dat." Welk niveau? | B (niveau 1) | 3 | Lees samen niveau 1 en 2 van onderdeel 6 |
@@ -134,7 +134,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1b, ja: de leerling denkt dat een stellige zin een argument is.
-- Moment 1, A of D: denkt aan de vorm. C: denkt dat meer meningen overtuigen.
+- Moment 1, A of D: ziet het standpunt of de conclusie niet. C: herkent "sommigen zeggen" niet als tegenargument.
 - Moment 2, A: "iedereen" is geen bron. B: "onderzoek" zonder welk of wanneer. C: een mening.
 - Moment 3, A: denkt dat zekerheid zonder reden niets waard is. C of D: vindt "zeker" genoeg.
 
@@ -142,18 +142,18 @@ Wat een fout antwoord betekent:
 
 **Slide 12, 11 minuten: opdracht 1.** Begin pas als controle 1 en 2 goed gingen; laat anders eerst de vijf delen zien met een eigen voorbeeld op het bord.
 
-1. Doe twee minuten samen, bij de stelling over gamen in de pauze (slide 3): de klas schrijft op een wisbordje een tweede argument bij invalshoek recht, eerst de bewering met een reden ("…, want …"), dan een feit dat een ander kan nakijken. Help met een vraag: "Wat weet je nu al?"
-2. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint, vraag je buur, dan mij." Loop intussen rond, teken mijlpaal 2 af en stel één vraag per leerling: "Welk feit hoort bij dit argument, en uit welk jaar is het?" Begin bij wie mijlpaal 1 laat had. Wie het huiswerk niet heeft, schrijft eerst één feit met bron in de tabel van Q4.1, opdracht 4.
+1. Doe twee minuten samen, bij de stelling over gamen in de pauze (slide 3): de klas schrijft op een wisbordje alleen de bewering van een tweede argument bij invalshoek recht, met een reden ("…, want …"). Vraag dan: "Welk feit zou je hierbij zoeken, en waar?" Het laatste argument (havo 3, vwo 4) mag thuis.
+2. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint, vraag je buur, dan mij." Loop intussen rond, lees bij een paar leerlingen mee en vraag: "Welk feit hoort bij dit argument, en uit welk jaar is het?" Begin bij wie mijlpaal 1 laat had. Wie het huiswerk niet heeft, schrijft eerst één feit met bron in de tabel van Q4.1, opdracht 4.
 
-**Slide 14, 4 minuten: opdracht 2.** Tweetallen wisselen hun werkblad. Een tip als "mooi" is geen tip: vraag "Wat mist er precies?"
+**Slide 14, 4 minuten: opdracht 2.** Tweetallen wisselen hun werkblad. Een tip als "mooi" is geen tip: vraag "Wat mist er precies?" Daarna tekent de buur mijlpaal 2 af (opdracht 2d).
 
 **Slide 15, 9 minuten: opdracht 3 en 4.** Zeg bij 0:42: "De laatste twee minuten zijn voor het logboek."
 
-**Slide 16, 2 minuten.** Ieder wijst bij zijn buur de vijf delen aan. Kijk zelf bij wie twijfelt. De leerlingen nemen het werkblad mee en leveren het op de inleverdag in. Noem die dag.
+**Slide 16, 2 minuten.** Ieder wijst bij zijn buur de vijf delen aan en zet zijn paraaf bij mijlpaal 3. Kijk zelf bij wie twijfelt. De leerlingen nemen het werkblad mee en leveren het op de inleverdag in. Noem die dag.
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
-| 1 | Standpunt, argumenten, tegenargument | drie argumenten | vier argumenten, feit bij het weerwoord | 11 minuten |
+| 1 | Standpunt, argumenten, tegenargument (laatste argument mag thuis) | drie argumenten | vier argumenten, feit bij het weerwoord | 11 minuten |
 | 2 | Het standpunt van je buur lezen | ja | ja | 4 minuten |
 | 3 | Voorwaarde en conclusie | 3a en 3c | ook 3b en "wat wil ik nog weten" | 7 minuten |
 | 4 | Logboek | ja | ja | 2 minuten |
@@ -163,8 +163,10 @@ Wat niet af is, maakt de leerling thuis af: ongeveer 20 minuten (havo) of 30 min
 
 ### Mijlpalen aftekenen
 
-- **Mijlpaal 2** (ongeveer 30 seconden per leerling, tijdens het schrijven): staat er per invalshoek een feit met bron en jaar? Staat wat onzeker is als "nakijken:" erbij? Bestaat elke bron echt? Vraag: "Waar vond je dit, en kan een ander het ook vinden?"
-- **Mijlpaal 3** (buur op slide 16, jij later): staan alle vijf de delen erin met minstens een zin? Is het aantal argumenten gehaald (havo drie, vwo vier)? Is het logboek begonnen? Wie niet af is, schrijft thuis door. Teken mijlpaal 3 bij de definitieve versie af.
+Je buur tekent mijlpaal 2 en 3 af: bij elk feit staat een bron en een jaar, en elk van de vijf delen heeft minstens een zin.
+
+- **Mijlpaal 2** (slide 14): kijk bij twijfel of de bron echt bestaat. Vraag: "Waar vond je dit, en kan een ander het ook vinden?"
+- **Mijlpaal 3** (slide 16): het aantal argumenten telt hier niet, dat doet de rubric. Wie niet af is, schrijft thuis door.
 
 ### Eigen werk en AI-hulp
 
@@ -190,10 +192,10 @@ Kan de leerling vraag 1 en 2 goed uitleggen, dan is het eigen werk. Lukt dat nie
 
 1. Noem de vijf delen van een standpunt. (doel 1; fout: "inleiding, kern, slot", of het tegenargument vergeten)
 2. Herschrijf zo dat je het kunt nakijken: "Veel jongeren gamen te veel." (doel 2; een zin die een lezer kan nakijken, met een bron en een jaar; "nakijken:" mag)
-3. Wat doe je met een tegenargument? (doel 3; noemen en erop antwoorden met een reden, of toegeven wat klopt)
+3. Welk onderdeel van de rubric verbeter je thuis, en hoe? (doel 3; een onderdeel met één concrete verandering)
 4. Wat neem je mee uit thema Q?
 
-Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft minder dan 80% vraag 2 of 3 goed, schrijf die leerlingen dan in de feedback op hun eerste versie: "Waar kan een lezer dit nakijken?" of "Wat antwoord je op het tegenargument?"
+Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft minder dan 80% vraag 2 of 3 goed, schrijf die leerlingen dan in de feedback op hun eerste versie: "Waar kan een lezer dit nakijken?" of "Wat verander je precies om een niveau hoger te komen?"
 
 **Slide 18.** Het einde van thema Q. Er is geen vaste volgende les.
 
@@ -214,7 +216,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een tegenargument hoef je niet te noemen: het maakt je zwakker | Moment 1, A of D, of het ontbreekt | Zeg op slide 6 dat het weerwoord sterk maakt | Zonder tegenargument lijkt je standpunt onaf | [Fan (2019)](https://udspace.udel.edu/server/api/core/bitstreams/d3a41025-e0b2-4db4-bbce-00ac51e1c82a/content), pp. 3 en 40 |
+| Een tegenargument hoef je niet te noemen: het maakt je zwakker | Het tegenargument of het weerwoord ontbreekt | Zeg op slide 6 dat het weerwoord sterk maakt | Zonder tegenargument lijkt je standpunt onaf | [Fan (2019)](https://udspace.udel.edu/server/api/core/bitstreams/d3a41025-e0b2-4db4-bbce-00ac51e1c82a/content), pp. 3 en 40 |
 
 ## Materiaal
 

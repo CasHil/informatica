@@ -68,6 +68,8 @@ Wissel je werkblad met je buur. Lees alleen opdracht 1.
 
 **c.** Wat mist nog? Denk aan een bron, een jaar of een weerwoord. ........................................................
 
+**d.** Pak ook het werkblad van de vorige les van je buur. Staan bij alle feiten van opdracht 4 een bron en een jaar? Zet dan je paraaf bij mijlpaal 2, onderaan zijn werkblad van vandaag.
+
 Je geeft de tips. Je buur beslist wat hij ermee doet.
 
 ## Opdracht 3: schrijf je voorwaarde en je conclusie
@@ -88,15 +90,17 @@ Doel: ........................................................ Meting: .........
 
 Mijn conclusie is ........................................................
 
-Dat bewijst wel ........................................................
+Mijn feiten laten wel zien dat ........................................................
 
-Dat bewijst niet ........................................................
+Mijn feiten laten niet zien dat ........................................................
 
 Ik ben ............ zeker (heel / redelijk / niet erg), omdat ........................................................
 
 Vwo: dit zou ik nog willen weten: ........................................................
 
 ## Opdracht 4: vul je logboek in
+
+AI mag bij deze opdracht: ........................................................ (je docent zegt het).
 
 | Wat deed ik? | Wie of wat hielp me (een klasgenoot, een bron, een AI-programma)? | Wat heb ik daarvan overgenomen? |
 | --- | --- | --- |
@@ -116,7 +120,7 @@ Bestaat er een feit dat klopt, met bron en jaar, en je bewering toch niet steunt
 
 ## Mijlpalen
 
-| Mijlpaal | Wat | Af (handtekening docent) |
+| Mijlpaal | Wat | Af (paraaf buur of docent) |
 | --- | --- | --- |
 | 1 | Stelling, voor of tegen, invalshoeken, kernvraag, één bewering met reden (vorige les) | |
 | 2 | Per invalshoek een feit met bron en jaar (huiswerk van de vorige les) | |
@@ -132,8 +136,8 @@ Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 0 betekent dat het on
 | Onderdeel | Weging | 1 begin | 2 voldoende | 3 sterk |
 | --- | --- | --- | --- | --- |
 | Standpunt en kernvraag | 10 | Je zegt voor of tegen | Voor of tegen, met een kernvraag | De kernvraag is scherp en het standpunt volgt eruit |
-| Argumenten per invalshoek | 25 | Beweringen zonder reden, of een invalshoek is alleen een naam | Elk argument heeft een reden en beantwoordt de vraag van zijn invalshoek; het aantal klopt | Bewering, reden en feit; de vraag van de invalshoek is helemaal beantwoord (bijvoorbeeld de keten tot het vervolgeffect); de invalshoeken verschillen echt |
-| Feiten en bronnen | 20 | Feiten zonder bron | Bron en jaar bij de meeste feiten | Elk feit is na te kijken; wat onzeker is, staat als "nakijken:" |
+| Argumenten per invalshoek | 25 | Beweringen zonder reden, te weinig argumenten, of een invalshoek is alleen een naam | Elk argument heeft een reden en beantwoordt de vraag van zijn invalshoek; het aantal klopt | Bewering, reden en feit; de vraag van de invalshoek is helemaal beantwoord (bijvoorbeeld de keten tot het vervolgeffect); de invalshoeken verschillen echt |
+| Feiten en bronnen | 20 | Feiten zonder bron | Bron en jaar bij de meeste feiten; elke bron bestaat echt | Elk feit is na te kijken; wat onzeker is, staat als "nakijken:" |
 | Tegenargument en weerwoord | 15 | Een tegenargument zonder antwoord | Een eerlijk tegenargument met een weerwoord met reden | Het sterkste tegenargument, je geeft toe wat klopt, en een weerwoord met reden of feit (vwo: met feit) |
 | Voorwaarde of maatregel | 10 | "Er moet iets gebeuren" | Een maatregel met soort en wat hij tegenhoudt | Ook het gat; vwo: een onderzoeksplan |
 | Conclusie met zekerheid | 10 | Alleen een conclusie | Conclusie met wat het wel bewijst en waarom je wel of niet zeker bent | Ook wat het niet bewijst; vwo: wat je nog wilt weten |

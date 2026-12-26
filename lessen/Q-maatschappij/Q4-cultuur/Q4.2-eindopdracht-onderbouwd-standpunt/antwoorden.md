@@ -7,7 +7,7 @@ Bronnen: de AVG is Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018 (
 | Moment | Goed | Waarom |
 | --- | --- | --- |
 | Voorkennis (slide 2) | C | Een conclusie heeft drie delen: de uitkomst, wat het wel bewijst en wat het niet bewijst (Q3.2) |
-| Controle 1 (slide 8) | B | Zonder tegenargument en weerwoord is het standpunt onaf |
+| Controle 1 (slide 8) | B | Het tegenargument staat er, maar zonder weerwoord |
 | Controle 2 (slide 9) | D | De AVG geldt sinds 25 mei 2018 in de hele EU, met bron: dat kan een lezer nakijken |
 | Controle 3 (slide 13) | B | Stellig zonder reden: niveau 1 |
 
@@ -69,7 +69,7 @@ Stelling: "In de pauze mag je op school niet gamen." In een eigen standpunt staa
 
 **2 Argumenten.**
 
-- Maatschappij (wie verliest, keten met "dus"): een verbod treft leerlingen die thuis geen computer hebben, want zij spelen alleen in de pauze met vrienden; dus verdwijnt hun enige speeltijd, dus missen zij ook het contact met vrienden dat daaruit komt (vervolgeffect, niveau 3). Feit: op het Berkenlaan College is dat 1 op 5 spelers (enquête onder de leerlingen, 2025).
+- Maatschappij (wie verliest, keten met "dus"): een verbod treft leerlingen die thuis geen computer hebben, want zij spelen alleen in de pauze met vrienden; dus verdwijnt hun enige speeltijd, dus missen zij ook het contact met vrienden dat daaruit komt (vervolgeffect, niveau 3). Feit (verzonnen voorbeeld): op het Berkenlaan College is dat 1 op 5 spelers (enquête onder de leerlingen, 2025).
 - Recht (wat mag): een school mag regels voor de pauze stellen, maar leerlingen spelen op hun eigen telefoon; de regel moet in het reglement staan en iedereen moet hem kunnen kennen. Wie een telefoon afpakt zonder dat de regel dat zegt, riskeert schade aan het toestel te moeten vergoeden (aansprakelijkheid, Q2.2). Feit (verzonnen voorbeeld): volgens het schoolreglement van het Berkenlaan College (2025) mag alleen de schoolleiding de pauzeregels wijzigen.
 - Cultuur (wat komt erbij, wat verdwijnt, voor wie): gamen is voor veel jongeren een gedeelde bezigheid, net als muziek delen; een verbod laat een gezamenlijke bezigheid verdwijnen voor de leerlingen die samen spelen. Wat erbij komt: leerlingen uit verschillende klassen leren elkaar kennen. Feit (verzonnen voorbeeld): de helft van de spelers speelt in de pauze met leerlingen uit een andere klas (enquête Berkenlaan College, 2025).
 
@@ -83,9 +83,13 @@ Wat een vwo-versie meer heeft: een vierde argument (privacy: welk gegeven de sch
 
 ## Checklist voor aftekenen
 
-**Mijlpaal 2** (ongeveer 30 seconden per leerling, tijdens schrijven 1): staat er per invalshoek een feit met een bron (wat, waar) en een jaar? Is wat onzeker is gemarkeerd als "nakijken:"? Bestaat elke bron echt? Een vraag: "Waar vond je dit en kan een ander het ook vinden?"
+Je buur tekent mijlpaal 2 en 3 af: bij elk feit staat een bron en een jaar, en elk van de vijf delen heeft minstens een zin.
 
-**Mijlpaal 3** (aan het eind van de les, door de buur of door jou): staan alle vijf delen erin met minstens één zin? Is het aantal argumenten gehaald (havo drie, vwo vier)? Is het logboek begonnen? Een leerling die niet af is, schrijft thuis door; zijn mijlpaal 3 teken je dan bij de definitieve versie af.
+**Mijlpaal 2** (slide 14, door de buur): wat onzeker is, staat als "nakijken:". Twijfel je of een bron bestaat, vraag dan: "Waar vond je dit en kan een ander het ook vinden?"
+
+**Mijlpaal 3** (slide 16, door de buur): staan alle vijf delen erin met minstens één zin? Wie niet af is, schrijft thuis door.
+
+Jij leest tijdens het rondlopen bij een paar leerlingen mee, en kijkt de rest na op het ingeleverde werk.
 
 ## Eigen werk en AI-hulp
 
@@ -114,10 +118,10 @@ Beslissing: kan de leerling 1 en 2 goed uitleggen, dan is het zijn werk. Lukt da
 ## Antwoorden bij het exit-ticket
 
 1. (R) Doel 1. De vijf delen: standpunt (met kernvraag), argumenten (per invalshoek), tegenargument met weerwoord, voorwaarde of maatregel, conclusie met zekerheid. Veelgemaakte fouten: vorm in plaats van delen ("inleiding, kern, slot"), of een deel vergeten, meestal het tegenargument.
-2. (T2) Doel 2. Een feit kan een lezer nakijken: wat, met een bron en een jaar (vaak met een getal, maar dat hoeft niet), bijvoorbeeld: "In 2024 speelde … procent van de jongeren elke week een game (bron: nakijken: een onderzoek uit 2024)." De leerling mag "nakijken:" gebruiken als hij het echte getal niet weet; het gaat om de vorm, niet om het getal. Veelgemaakte fouten: een zin zonder bron of jaar, "iedereen weet dat", of "uit onderzoek blijkt" zonder welk onderzoek.
-3. (T1) Doel 3. Een tegenargument noem je eerlijk, je antwoordt met een reden of een feit, of je geeft toe wat klopt en zegt wat je daarom aanpast. Veelgemaakte fout: het tegenargument weglaten of niet beantwoorden.
+2. (T2) Doel 2. Een feit kan een lezer nakijken: wat, met een bron en een jaar (vaak met een getal, maar dat hoeft niet), bijvoorbeeld: "In ... (jaar) gamede ... procent van de jongeren elke week (bron: ..., nakijken:)." De leerling mag "nakijken:" gebruiken als hij het echte getal niet weet; het gaat om de vorm, niet om het getal. Veelgemaakte fouten: een zin zonder bron of jaar, "iedereen weet dat", of "uit onderzoek blijkt" zonder welk onderzoek.
+3. (T1) Doel 3. Een onderdeel van de rubric met één concrete verandering die een niveau hoger oplevert, bijvoorbeeld: "Feiten en bronnen: bij argument 2 zet ik het jaar erbij." Veelgemaakte fouten: "alles beter maken", of een onderdeel zonder wat er verandert.
 4. Open: geen goed of fout. Noteer voor je eigen lesplan wat vaak terugkomt.
 
 ## Tijd, route en huiswerk
 
-Havo: voor deel 1 tot en met 3 ongeveer 11 minuten (standpunt 1, drie argumenten 6, tegenargument 3, zoeken 1); vwo: vier argumenten (anderhalve minuut per argument) en een feit bij het weerwoord. Schrijven 2: havo 9 minuten (voorwaarde 3, conclusie 3, logboek 2, overgang 1), vwo 9 minuten (voorwaarde met plan 4, conclusie 2, logboek 2, overgang 1). Huiswerk: ongeveer 20 minuten (havo) of 30 minuten (vwo).
+Deel 1 tot en met 3 duurt 11 minuten: 2 minuten samen en 9 minuten alleen. Het laatste argument (havo 3, vwo 4) mag thuis. Schrijven 2: havo 9 minuten (voorwaarde 3, conclusie 3, logboek 2, overgang 1), vwo 9 minuten (voorwaarde met plan 4, conclusie 2, logboek 2, overgang 1). Huiswerk: ongeveer 20 minuten (havo) of 30 minuten (vwo).
