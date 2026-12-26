@@ -12,7 +12,7 @@ layout: cover
 Hoe weet een processor wat hij moet doen?
 
 <!--
-Les E1.3. Vorige les: E1.2 Processor en geheugen. Volgende les: E1.4 Wat doet het besturingssysteem?.
+Les E1.3. Vorige les: E1.2 Processor en geheugen. Volgende les: E1.4 Wat doet het besturingssysteem?
 Klaarleggen: wisbordjes en stiften, werkblad E1.3 (één per leerling, met de twee geheugenbladen achteraan), kladpapier, exit-tickets.
 Woorden uit eerdere lessen: fysieke laag (E1.1); adres, inhoud, werkgeheugen, LEES, SCHRIJF (E1.2). Vandaag zitten we nog steeds in de fysieke laag.
 -->
@@ -175,11 +175,12 @@ clicks: 15
 <MiniMachine />
 
 <!--
-VOORDOEN (0:20 tot 0:25). Elke klik is één stap, dus drie klikken per opdracht. Voor klik 1, 4, 7, 10 en 13 vraag ik: "Welke opdracht haal ik nu op, en waar staat de teller daarna?" Twee leerlingen gokken.
+VOORDOEN (0:20 tot 0:25). Elke klik is één stap, dus drie klikken per opdracht. Voor klik 1 vraag ik: "Welke opdracht haal ik nu op, en waar staat de teller daarna?" Twee leerlingen gokken.
 Beginstand: "Het programma staat in cel 0 tot en met 4. De getallen 7, 5 en 3 staan in cel 8 tot en met 10. De teller staat op 0."
 Klik 1: "Ophalen: ik lees cel 0. Daar staat LAAD 8. Ik zet de teller op 1, want dan weet ik waar de volgende opdracht staat."
 Klik 2: "Decoderen: LAAD 8 betekent: de inhoud van cel 8 naar A."
 Klik 3: "Uitvoeren: cel 8 bevat 7, dus A wordt 7."
+Vanaf klik 4 schrijft iedereen eerst op wat de teller en A na deze opdracht zijn. Daarna klik ik de drie stappen achter elkaar door.
 Klik 4: "Ophalen: ik kijk waar de teller staat. Op 1. Cel 1 bevat TEL 9. Teller wordt 2."
 Klik 5: "Decoderen: TEL 9: tel de inhoud van cel 9 bij A op."
 Klik 6: "Uitvoeren: 7 plus 5 is 12. A is 12."
@@ -188,7 +189,6 @@ Klik 10 tot 12 (BEWAAR 11): "Teller 3, cel 3: BEWAAR 11. Teller wordt 4. Nu schr
 Klik 13 tot 15 (STOP): "Teller 4, cel 4: STOP. Teller wordt 5. De machine houdt op."
 Ik zeg zelf twee keer hardop: "Ophalen: de teller zegt waar. Decoderen: wat moet ik doen? Uitvoeren: doen." Opdrachten en getallen staan allebei in het geheugen. De processor weet het verschil omdat de teller naar de opdrachten wijst.
 De klas let op de teller en op A. Na klik 15 verklaart een leerling (naamstokje) waarom de teller al bij het ophalen één verder gaat; een tweede leerling zegt het in eigen woorden na. Ik loop elke opdracht regel voor regel na en noem de waarden hardop; haakt iemand af, dan doe ik die opdracht nog eens in drie stappen met de klas.
-Vanaf klik 4 schrijft iedereen eerst op wat de teller en A na deze opdracht zijn. Daarna klik ik de drie stappen achter elkaar door.
 -->
 
 ---
@@ -290,7 +290,7 @@ clicks: 0
 - Havo: opdracht 3 en 4
 - Vwo: opdracht 4 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 Thuis: opdracht 6 en wat niet af is. Klaar? Opdracht 6 of 7.
 

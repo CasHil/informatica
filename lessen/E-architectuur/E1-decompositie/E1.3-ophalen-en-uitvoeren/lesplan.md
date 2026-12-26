@@ -84,7 +84,7 @@ Had minder dan 80% vraag 2 van het exit-ticket van E1.2 goed, doe dan eerst op h
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 5 minuten.** Het programma van het spel, drie klikken per opdracht. Vraag voor klik 1, 4, 7, 10 en 13: "Welke opdracht haal ik op, en waar staat de teller daarna?"
+**Slide 10, 5 minuten.** Het programma van het spel, drie klikken per opdracht. Vraag voor klik 1: "Welke opdracht haal ik op, en waar staat de teller daarna?" Vanaf klik 4 schrijft iedereen eerst de teller en A na die opdracht op.
 
 De zinnen per klik staan in de notities.
 

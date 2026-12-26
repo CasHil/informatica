@@ -167,19 +167,19 @@ Schrijf de antwoorden op je eigen papier.
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Schrijf op wat je met je getal doet en bij welke cel je bent.
+- **Opdracht 1, hint 1.** Raak je de draad kwijt? Bedenk wat je had moeten opschrijven om verder te kunnen.
 - **Opdracht 1, hint 2.** Vraag eerst wat er in cel 0 staat. Doe precies wat daar staat.
 - **Opdracht 2, hint 1.** Welke cel moet je ophalen? Kijk naar de teller.
 - **Opdracht 2, hint 2.** Stap 2: de teller staat op 1. In cel 1 staat TEL 7, en cel 7 bevat 6.
 - **Opdracht 3, hint 1.** Kijk bij TEL 8 wat er in cel 8 staat, niet naar het getal 8.
-- **Opdracht 3, hint 2.** Bij d: je telt drie keer hetzelfde getal op.
+- **Opdracht 3, hint 2.** Bij d: kijk in je tabel hoe A groeit, stap voor stap.
 - **Opdracht 4, hint 1.** Wat staat er in A op het moment dat BEWAAR 10 wordt uitgevoerd?
 - **Opdracht 4, hint 2.** Bij b: begin met LAAD 8. Daarna komt de opdracht die iets van A aftrekt.
 - **Opdracht 5, hint 1.** Schrijf A en cel 8 op na elke ronde.
 - **Opdracht 5, hint 2.** Na de eerste ronde staat er 2 in cel 8. Waar gaat SPRING 0 dan heen?
 - **Opdracht 6, hint 1.** Vergelijk het programma in de lijst met geheugenblad 1.
 - **Opdracht 7, hint 1.** Denk aan de vier onderdelen op de dia met de bus.
-- **Opdracht 7, hint 2.** Bij d: hoe komt een nieuw programma nu in het geheugen? Als gewone gegevens.
+- **Opdracht 7, hint 2.** Bij d: hoe komt een nieuw programma nu in het geheugen? Over welke weg gaat dat?
 
 ## Geheugenbladen (alleen voor het geheugen)
 
