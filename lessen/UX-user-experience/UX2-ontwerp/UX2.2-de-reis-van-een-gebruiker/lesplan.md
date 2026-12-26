@@ -80,27 +80,11 @@ Vraag zonder voor te zeggen: "Waarom zakken bijna alle lijnen op dezelfde plek? 
 
 **Slide 7, 4 minuten.** Vraag eerst: "Wat doet Noor bij stap 3?" De rijen zijn de drie soorten effect uit UX1.2.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik schrijf op wat je kunt zien, zoals een camera: ze vult het formulier in. Niet wat ze ervan vindt." |
-| 2 | "Nu wat ze in haar hoofd zegt: Waarom een account? Wat is een framenummer? Daar kijk ik straks weer naar." |
-| 3 | "Wat voelt ze? Dat haal ik uit wat ik net las: gefrustreerd. Eén woord." |
+De zinnen per klik staan in de notities.
 
-**Slide 9, 3 minuten.**
+**Slide 9, 3 minuten.** De zinnen per klik staan in de notities.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Per stap een cijfer van 1 tot 5 voor het gevoel. Gefrustreerd is 1, opgelucht is 5. Dan trek ik de lijn." |
-| 2 | "Het laagste punt is stap 3. Daar zakten ook bijna alle lijnen van de klas." |
-| 3 | "Waarom? In de rij Denkt staat: waarom een account, wat is een framenummer. Ze snapt niet waarom het formulier dit vraagt. Dat is de oorzaak, niet het formulier zelf." |
-
-**Slide 11, 3 minuten.** Laat eerst iedereen tegen de buur zeggen wat hij zou veranderen.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Mijn idee: een afspraak zonder account, en het framenummer is niet verplicht. Eén ding, concreet genoeg om te tekenen." |
-| 2 | "Welk effect verwacht ik? Op doen: minder stappen. Op voelen: minder ergernis." |
-| 3 | "Hoe zie ik in een test dat het werkt? Ik tel de tikken tot de bevestiging en kijk of de tester afhaakt. Zonder meetteken is het alleen een wens." |
+**Slide 11, 3 minuten.** Laat eerst iedereen tegen de buur zeggen wat hij zou veranderen. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -111,7 +95,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 8 | Noor sluit de pagina en zoekt verder. Welke rij? | B (Doet) | 1 | De vraag "Kan een camera het zien?" van slide 7 |
 | 1b | 8 | "Een lijst met functies van de app": is dat een reis? (ja of nee) | Nee (een reis is het scenario in stappen) | 1 | Zeg: "Wat doet de persona in stap 1?" en vul samen één stap in |
 | 2 | 10 | Waar is het dalpunt van Sam (gevoel 4, 3, 5, 2, 4)? | C (stap 4) | 2 | Teken de cijfers als lijn op het bord |
-| 3 | 12 | Welk idee heeft een effect dat je kunt meten? | D (framenummer niet verplicht, tikken tellen) | 3 | Slide 11 nog eens doorklikken |
+| 3 | 12 | Welk idee heeft een effect dat je kunt meten? | D (regels naast het wachtwoordvak, fouten tellen) | 3 | Slide 11 nog eens doorklikken |
 | 3b | 12 | "Ze vindt het fijner": is dat een meetteken? (ja of nee) | Nee (je kunt het niet zien of tellen) | 3 | Vraag: "Wat zie je in de test?" |
 | 4 | 13 | Daan, stap 3: cijfer en één woord voor het gevoel | Cijfer 2, een woord als gefrustreerd | 1 | Stap 4 van Daan samen doen |
 
@@ -127,7 +111,7 @@ Wat foute antwoorden betekenen:
 - Moment 1, A of C: de leerling haalt zien, denken en voelen door elkaar. Sluiten kun je zien, ergernis niet.
 - Moment 1b, ja: de leerling denkt dat een reis een lijst functies is.
 - Moment 2, B: het middelste punt. A of D: de eerste of laatste stap. Het laagste cijfer is het dalpunt.
-- Moment 3, A: mooier, maar de oorzaak blijft. B werkt aan een stap die goed ging. C laat Noor nog meer lezen.
+- Moment 3, A: mooier, maar de oorzaak blijft. B werkt aan een stap die goed ging. C geeft Sam alleen meer te lezen.
 - Moment 3b, ja: de leerling denkt dat een mening een meting is.
 - Moment 4, cijfer 4 of 5: de leerling kijkt naar wat Daan doet, niet naar wat hij denkt. "Formulier" is geen gevoel.
 
@@ -148,7 +132,7 @@ Zeg:
 | 4a | Dalpunt, oorzaak, ontwerpidee | in de les | in de les | 3 (vwo 2) |
 | 4b | Effect en meetteken | thuis | in de les | 3 |
 | 5 | Een tweede persona of een tweede dalpunt | thuis | thuis | 10 |
-| 6 | Twee ideeën vergelijken | extra | thuis | 8 |
+| 6 | Twee ideeën vergelijken (extra) | extra | thuis | 8 |
 
 **Mijlpaal 1** is een reis van vijf stappen met doet, denkt, voelt en cijfer, een dalpunt met oorzaak en een ontwerpidee. Bij vwo horen ook het effect en het meetteken. Teken af bij wie klaar is; de rest laat het zien aan het begin van UX2.3.
 
@@ -189,7 +173,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 3 hoe vaak er allee
 ## Materiaal
 
 - De [dia's](slides.md).
-- Het [werkblad](werkblad.md), één per leerling, met de reservekaart.
+- Het [werkblad](werkblad.md), één per leerling, met de reservekaart. Deel het uit bij slide 3. Achteraan staan hints.
 - De persona en het scenario van elk tweetal uit UX2.1, wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 3, 4, 7, 9 en 11 tonen de reis van Noor: elke klik is één stap. Slide 16 toont de route van UX2.2 tot en met UX2.5.
 - Er zijn geen echte merken of personen gebruikt. De vier lijnen op slide 4 zijn voorbeelden, geen onderzoek.

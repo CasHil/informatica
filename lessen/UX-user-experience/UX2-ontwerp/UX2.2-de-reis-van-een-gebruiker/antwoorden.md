@@ -57,7 +57,9 @@ Een scenario uit UX2.1 met drie of vier zinnen levert vijf stappen op door een z
 
 (I)
 
-Een goede keuze noemt twee van drie: diepte van het dal (een cijfer 1 weegt zwaarder dan een 2), bereik (hoeveel van de persona's of van het scenario erdoor geraakt worden) en of een prototype het kan laten zien. Een leerling die kiest omdat het "leuker" is, krijgt de vraag: "Wat zie je in de test?"
+**a.** (I) Een goede keuze noemt twee van drie: diepte van het dal (een cijfer 1 weegt zwaarder dan een 2), bereik (hoeveel van de persona's of van het scenario erdoor geraakt worden) en of een prototype het kan laten zien. Een leerling die kiest omdat het "leuker" is, krijgt de vraag: "Wat zie je in de test?"
+
+**b.** (I) Ja. Voorbeeld: bijna iedereen komt langs het ondiepe dal en bijna niemand langs het diepe. Ook goed: het diepe dal kun je niet in een prototype tonen.
 
 ## Reservekaart: Yara
 
@@ -77,7 +79,7 @@ Dalpunt: stap 5, cijfer 1. De oorzaak zit een stap eerder: bij stap 4 kreeg ze g
 | Voorkennis | Wat is een scenario? | A (een kort verhaal over wat de persona wil doen) |
 | 1 | Noor sluit de pagina en zoekt verder: welke rij? | B (Doet) |
 | 2 | Gevoel van Sam: 4, 3, 5, 2, 4. Dalpunt? | C (stap 4, cijfer 2) |
-| 3 | Welk idee heeft een meetbaar effect? | D (framenummer niet verplicht, tikken tellen) |
+| 3 | Welk idee heeft een meetbaar effect? | D (regels naast het vak, fouten tellen) |
 | 4 | Daan stap 3: cijfer en woord | cijfer 2, gefrustreerd of geërgerd |
 
 De goede letters zijn A, B, C, D en bij moment 4 een eigen antwoord: ze volgen elkaar niet op dezelfde letter.
