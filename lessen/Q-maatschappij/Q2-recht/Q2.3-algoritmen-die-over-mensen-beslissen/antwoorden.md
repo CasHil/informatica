@@ -10,6 +10,7 @@ De regel: score = 10 per verhuizing + 20 bij wisselend inkomen + 25 in wijk Zuid
 | 2 verhuizingen, wisselend, Zuid, geen fout | 65 | controle |
 | 0 verhuizingen, vast, Zuid, geen fout | 25 | geen controle |
 | 1 verhuizing, vast, Noord, geen fout | 10 | geen controle |
+| 2 verhuizingen, wisselend, Noord, fout | 55 | controle |
 | 3 verhuizingen, wisselend, Noord, fout | 65 | controle |
 
 ## Opdracht 1

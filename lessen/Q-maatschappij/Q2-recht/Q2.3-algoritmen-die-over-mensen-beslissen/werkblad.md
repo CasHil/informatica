@@ -7,6 +7,8 @@ Naam: ............................................  Klas: ..............
 > **De regel van Gemeente Dorpsveld (kamerhuursubsidie).** 10 punten per verhuizing in twee jaar, 20 punten bij een wisselend inkomen, 25 punten als je in wijk Zuid woont, 15 punten als je eerder een fout hebt verbeterd. Vanaf 50 punten volgt een extra controle.
 
 > **De vier briefvragen.** Een brief over een besluit moet zeggen: **Wie besliste? Welke feiten telden mee? Hoe zwaar telde elk feit? Wat kan ik doen?**
+>
+> Let op: een extra controle is nog geen besluit. Bezwaar maken kan meestal pas tegen het besluit op de aanvraag.
 
 ## Opdracht 1: beslist een mens echt mee?
 
@@ -83,7 +85,10 @@ for ronde in range(1, 6):
     else:
         meeste = "Noord"
     for wijk in gevonden:
-        controles = 70 if wijk == meeste else 30
+        if wijk == meeste:
+            controles = 70
+        else:
+            controles = 30
         gevonden[wijk] += controles * echt
     aandeel = gevonden["Zuid"] / (gevonden["Noord"] + gevonden["Zuid"])
     print(ronde, round(aandeel * 100, 1))
@@ -120,6 +125,8 @@ for ronde in range(1, 6):
 ## Opdracht 5: stel eisen aan het systeem
 
 Dorpsveld wil de wijk laten meetellen, omdat in Zuid vroeger meer fouten zijn gevonden.
+
+Denk eerst na: waar vind je meer fouten, als je ergens vaker kijkt?
 
 **a.** Waarom is dat een slecht argument? Gebruik de woorden "gecontroleerd" en "gevonden".
 

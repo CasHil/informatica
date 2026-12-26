@@ -29,7 +29,8 @@ Een model kiest wie gecontroleerd wordt. Zonder de kolom "wijk" krijgt Zuid nog 
 <Keuze :opties="['Een andere kolom verraadt de wijk', 'Het model is kapot', 'De data is te klein', 'Computers hebben voorkeuren']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit I2.6: een kolom weghalen haalt het vooroordeel niet weg, want een andere kolom (postcode, club, school) verraadt de wijk.
+Had de klas I2.6 niet, zeg dan eerst: "Een systeem leerde van oude controles en koos vooral mensen uit Zuid. De kolom wijk ging eruit, maar de postcode bleef staan." Stel daarna de vraag.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit I2.6 (alleen als de klas thema I heeft gehad): een kolom weghalen haalt het vooroordeel niet weg, want een andere kolom (postcode, club, school) verraadt de wijk.
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: A. Wie B kiest, denkt dat bias een storing is. Wie C kiest, verwart bias met te weinig gegevens. Wie D kiest, geeft de computer een eigen wil.
 Mondelinge ophaalvraag uit F3.2 (andere unit): "Welk recht uit de AVG geeft je de kans om te zien welke gegevens een organisatie van je heeft?" Goed: inzage. Ik wacht minstens drie seconden, kies een leerling met een naamstokje en laat een tweede leerling het in eigen woorden herhalen. Inzage komt terug op slide 12.
@@ -62,10 +63,10 @@ ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. He
 Stap 1, modus Burger (2 minuten): stel ik 2 verhuizingen, wisselend inkomen, wijk Zuid en geen fout in en klik ik op "Beoordeel". Uitkomst: extra controle. Meer zien ze niet.
 De klas let op welk kenmerk de uitkomst verandert. Een leerling verklaart waarom dezelfde aanvraag in Zuid anders uitvalt dan in Noord.
 Ik noem de aanvrager Noor en vraag in tweetallen: "Waarom wordt Noor gecontroleerd? Schrijf je gok op." Ik laat twee gokken horen.
-Stap 2, modus Onderzoeker (5 minuten): de klas dicteert aanvragen. Ik vraag steeds: "Wat verander je, en wat verwacht je?" Ik verander één ding tegelijk. Goede reeks: 2 verhuizingen, wisselend, Noord (score 40, geen controle); dezelfde aanvraag in Zuid (65, controle); 0 verhuizingen, vast, Zuid (25).
+Stap 2, modus Onderzoeker (5 minuten): de klas dicteert aanvragen. Ik vraag steeds: "Wat verander je, en wat verwacht je?" Ik verander één ding tegelijk. Goede reeks: 2 verhuizingen, wisselend, Noord (score 40, geen controle); dezelfde aanvraag in Zuid (65, controle); 0 verhuizingen, vast, Zuid (25); daarna de eerste aanvraag in Noord met een fout (55, controle).
 De klas ontdekt: wijk Zuid telt zwaar, en dezelfde persoon in een andere wijk krijgt een andere uitkomst. Dat zie je alleen als je onbeperkt mag proberen.
 Pas als de klas de regel zelf heeft geformuleerd, klik ik op "Toon de regel" (10 per verhuizing, 20 wisselend inkomen, 25 wijk Zuid, 15 eerdere fout, grens 50).
-Ik zeg nog niets over artikelen of rechten. Ik vraag door: "Welk van de vier kan een proxy zijn, zoals in I2.6?" (wijk: die kan bijvoorbeeld afkomst verraden, ook als afkomst zelf niet in de regel staat).
+Ik zeg nog niets over artikelen of rechten. Ik vraag door: "Welk van de vier kan iets anders verraden, bijvoorbeeld afkomst?" (wijk, ook als afkomst zelf niet in de regel staat). Kent de klas uit I2.6 het woord proxy, dan noem ik het.
 -->
 
 ---
@@ -126,14 +127,14 @@ clicks: 1
 
 # Uitsluitend geautomatiseerd?
 
-Een systeem geeft een sollicitant een lage score. Een medewerker belt haar en neemt haar toch aan.
+Een medewerker mag afwijken, maar krijgt 5 seconden per dossier.
 
-<Keuze :opties="['Ja, de score bepaalt alles', 'Nee, de medewerker kan echt afwijken', 'Ja, want er is software bij', 'Alleen als de score hoog is']" :goed="1" />
+<Keuze :opties="['Nee, er kijkt een mens mee', 'Ja, hij heeft geen tijd om echt mee te beslissen', 'Ja, want er is software bij', 'Nee, want hij mag afwijken']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:16 tot 0:17), doel 1. Alle bordjes gaan tegelijk omhoog.
-Goed: B. Het is lijn 3 met een ander voorbeeld: de medewerker wijkt echt af.
-Wie A kiest, ziet de mens niet. Dan ga ik terug naar lijn 3: wat doet die mens? Wie C kiest, verwart "software erbij" met "software beslist". Wie D kiest, koppelt het aan de hoogte van de score in plaats van aan wie beslist.
+Goed: B. In 5 seconden kan niemand een dossier lezen, dus de medewerker beslist niet echt mee.
+Wie A kiest, telt elke mens mee. Dan ga ik terug naar lijn 2: wat kan die mens in de praktijk? Wie C kiest, verwart "software erbij" met "software beslist". Wie D kiest, kijkt alleen naar wat mag, niet naar wat er in de praktijk kan.
 Heeft minder dan 80% het goed, dan vraag ik: "Wat moet de mens kunnen om mee te tellen?" (afwijken, dossier, tijd) en doe ik lijn 2 nog eens.
 -->
 
@@ -244,7 +245,7 @@ clicks: 4
 <Stagger :at="1">
 
 - Nationaliteit telde mee in een risicomodel
-- Ouders moesten grote bedragen terugbetalen
+- Ouders moesten veel terugbetalen en konden dat niet snel herstellen
 - Een duidelijke reden kregen ze vaak niet
 - Een commissie sprak van ongekend onrecht
 
@@ -253,10 +254,10 @@ clicks: 4
 Wat ontbrak bij feit 2 en 3? A: een mens die meekijkt. B: uitleg. C: herstel.
 
 <!--
-WIJ DOEN (0:28 tot 0:32). Een echt, gedocumenteerd geval; ik noem geen personen. In I2.6 kwam dit geval al kort voorbij (slide 12 daar: een kenmerk dat een groep verraadt); nu kijken we wat er na het besluit had moeten zijn. Bronnen (zie lesplan, Materiaal): Autoriteit Persoonsgegevens, onderzoek naar het gebruik van nationaliteit door de Belastingdienst/Toeslagen, 2020 (onrechtmatig en discriminerend); Parlementaire ondervragingscommissie Kinderopvangtoeslag, "Ongekend onrecht", december 2020. Bron: Autoriteit Persoonsgegevens (17 juli 2020), De verwerking van de nationaliteit van aanvragers van kinderopvangtoeslag; Parlementaire ondervragingscommissie (17 december 2020), Ongekend onrecht, Kamerstuk 35 510, nr. 2.
+WIJ DOEN (0:28 tot 0:32). Een echt, gedocumenteerd geval; ik noem geen personen. Had de klas I2.6, dan kwam dit geval daar al kort voorbij (slide 12 daar: een kenmerk dat een groep verraadt). Nu kijken we wat er na het besluit had moeten zijn. Bronnen (zie lesplan, Materiaal): Autoriteit Persoonsgegevens, onderzoek naar het gebruik van nationaliteit door de Belastingdienst/Toeslagen, 2020 (onrechtmatig en discriminerend); Parlementaire ondervragingscommissie Kinderopvangtoeslag, "Ongekend onrecht", december 2020. Bron: Autoriteit Persoonsgegevens (17 juli 2020), De verwerking van de nationaliteit van aanvragers van kinderopvangtoeslag; Parlementaire ondervragingscommissie (17 december 2020), Ongekend onrecht, Kamerstuk 35 510, nr. 2.
 Eén klik per feit. Na feit 2 en feit 3 vraag ik de klas, op het wisbordje: "Welke waarborg ontbrak: A een mens die echt meekijkt, B uitleg, C herstel?"
-Feit 1: nationaliteit als kenmerk: dat is geen waarborg maar de oorsprong van het probleem; de AP oordeelde dat dit niet mocht. Koppel aan I2.6: een kenmerk dat een groep verraadt.
-Feit 2: grote bedragen terugbetalen: C, herstel. Wie ten onrechte getroffen wordt, moet het snel kunnen herstellen.
+Feit 1: nationaliteit als kenmerk: dat is geen waarborg maar de oorsprong van het probleem; de AP oordeelde dat dit niet mocht. Had de klas I2.6, koppel dan aan het kenmerk dat een groep verraadt.
+Feit 2: veel terugbetalen en niet snel kunnen herstellen: C, herstel. Wie ten onrechte getroffen wordt, moet het snel kunnen herstellen.
 Feit 3: geen duidelijke reden: B, uitleg.
 Feit 4: de commissie in 2020; de uitkomst was dat het besluit niet te verdedigen was. Ik noem niet meer dan op de slide staat; bij vragen verwijs ik naar de bron.
 Wie twijfelt, krijgt een vraag: "Wat weet je nu al over deze drie waarborgen?"
@@ -285,11 +286,11 @@ Heeft minder dan 80% het goed, dan doe ik werkblad opdracht 1a samen met de klas
 # Werk nu zelf verder op het werkblad
 
 - Basis: maak opdracht 1a, b, c en 2.
-- Verdieping: maak opdracht 1b, c, d en 5.
+- Verdieping: maak opdracht 1b, c, d en 5a.
 - Werk eerst twee minuten zonder hulp.
 - Vast? Lees een hint, vraag je buur.
 
-Klaar? Begin aan je huiswerk. Thuis basis: 3. Thuis verdieping: 2, 3 en 4.
+Klaar? Begin aan je huiswerk. Thuis basis: 3. Thuis verdieping: 2, 3, 4 en 5b.
 
 <Timer :minuten="10" />
 

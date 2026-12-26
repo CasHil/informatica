@@ -12,9 +12,9 @@ Het systeem zegt: extra controle. Meer krijgt een burger niet te horen. Je vwo-l
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | Q2.2 Computercriminaliteit en aansprakelijkheid |
 | **Volgende les** | Q3.1 Privacy beschermen met techniek, wet en gedrag (hv-les; havo en vwo volgen die samen) |
-| **Voorkennis** | een model neemt vooroordelen uit de data over, een kolom weghalen lost dat niet op (proxy), bij grote gevolgen moet een mens kunnen nakijken en herstellen, de risicoklassen van de AI-verordening ([I2.6](../../../I-cognitive-computing/I2-machine-learning/I2.6-past-dit-bij-ai/lesplan.md)); de rechten uit de AVG, vooral inzage, bezwaar en de Autoriteit Persoonsgegevens ([F3.2](../../../F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md)) |
+| **Voorkennis** | alleen als de klas thema I heeft gehad: een model neemt vooroordelen uit de data over, een kolom weghalen lost dat niet op (proxy), bij grote gevolgen moet een mens kunnen nakijken en herstellen, de risicoklassen van de AI-verordening ([I2.6](../../../I-cognitive-computing/I2-machine-learning/I2.6-past-dit-bij-ai/lesplan.md)); de rechten uit de AVG, vooral inzage, bezwaar en de Autoriteit Persoonsgegevens ([F3.2](../../../F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md)) |
 
-**Voor de les.** Alleen vwo. Uit I2.6 kent de klas de proxy, de risicoklassen en het geval van de kinderopvangtoeslag; deze les gaat over wat de burger daarna kan eisen. Zeg bij slide 12 hardop dat bezwaar hier iets anders is dan in F3.2: daar was het bezwaar tegen het gebruik van je gegevens, hier bezwaar tegen een besluit. De vier vragen over aansprakelijkheid uit Q2.2 zijn iets anders; noem de vragen van vandaag steeds "de vier briefvragen". Dit is uitleg van hoofdregels voor Nederland en de EU, geen juridisch advies.
+**Voor de les.** Alleen vwo. Uit I2.6 (alleen als de klas thema I heeft gehad) kent de klas de proxy, de risicoklassen en het geval van de kinderopvangtoeslag; deze les gaat over wat de burger daarna kan eisen. Zeg bij slide 12 hardop dat bezwaar hier iets anders is dan in F3.2: daar was het bezwaar tegen het gebruik van je gegevens, hier bezwaar tegen een besluit. De vier vragen over aansprakelijkheid uit Q2.2 zijn iets anders; noem de vragen van vandaag steeds "de vier briefvragen". Dit is uitleg van hoofdregels voor Nederland en de EU, geen juridisch advies.
 
 ## Leerdoelen
 
@@ -38,7 +38,7 @@ De doelen komen op slide 6, nadat de klas heeft gemerkt dat een burger de regel 
 | 0:24 | Uitleg en controle 3 | 12 en 13 | Vier stappen en de verantwoordelijke | Schrijft een letter op |
 | 0:28 | Begeleide inoefening | 14 | Het echte geval, feit voor feit | Kiest A, B of C |
 | 0:32 | Controle 4 | 15 | Een nieuwe situatie | Schrijft alleen |
-| 0:35 | Zelfstandig werken | 16 | Loopt rond | Basis 1 en 2, verdieping 1 en 5 |
+| 0:35 | Zelfstandig werken | 16 | Loopt rond | Basis 1 en 2, verdieping 1 en 5a |
 | 0:45 | Afsluiting | 17 en 18 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is slide 9 en 10 samen: 6 minuten, met bij elke klik een vraag aan de klas.
@@ -54,7 +54,7 @@ Het langste stuk uitleg achter elkaar is slide 9 en 10 samen: 6 minuten, met bij
 - C: verwart bias met te weinig gegevens.
 - D: geeft de computer een eigen wil.
 
-Vraag daarna, met een naamstokje: "Met welk recht uit de AVG zie je welke gegevens een organisatie van je heeft?" (F3.2; inzage, komt terug op slide 12). Zeg dan: "In I2.6 zagen we dat het misgaat. Vandaag gaat het om wat jij daarna kunt eisen."
+Vraag daarna, met een naamstokje: "Met welk recht uit de AVG zie je welke gegevens een organisatie van je heeft?" (F3.2; inzage, komt terug op slide 12). Zeg dan: "Vandaag gaat het om wat jij kunt eisen als zo'n systeem over je beslist." Had de klas I2.6 niet, zeg dan vóór de vraag op slide 2: "Een systeem leerde van oude controles en koos vooral mensen uit Zuid. De kolom wijk ging eruit, maar de postcode bleef staan."
 
 ## Uitleg in kleine stappen
 
@@ -69,8 +69,8 @@ Vraag daarna, met een naamstokje: "Met welk recht uit de AVG zie je welke gegeve
 
 1. Slide 3: Gemeente Dorpsveld laat een systeem kiezen wie bij de kamerhuursubsidie extra gecontroleerd wordt.
 2. Slide 4, modus **Burger** (2 minuten): vul in 2 verhuizingen, wisselend inkomen, wijk Zuid, geen fout, en klik op **Beoordeel deze aanvraag**. Uitkomst: extra controle, zonder score. Noem de aanvrager Noor. Tweetallen schrijven op waarom Noor gecontroleerd wordt.
-3. Modus **Onderzoeker** (5 minuten): de klas dicteert aanvragen, één verandering tegelijk. Vraag steeds: "Wat verander je, en wat verwacht je?" Goede reeks: Noord (40, geen controle), dezelfde aanvraag in Zuid (65, controle), 0 verhuizingen, vast, Zuid (25).
-4. Klik op **Toon de regel** pas als de klas hem zelf heeft gezegd. Vraag: "Welk kenmerk kan een proxy zijn, zoals in I2.6, en waarvoor?" (wijk, bijvoorbeeld voor afkomst)
+3. Modus **Onderzoeker** (5 minuten): de klas dicteert aanvragen, één verandering tegelijk. Vraag steeds: "Wat verander je, en wat verwacht je?" Goede reeks: Noord (40, geen controle), dezelfde aanvraag in Zuid (65, controle), 0 verhuizingen, vast, Zuid (25), daarna de eerste aanvraag in Noord met een fout (55, controle).
+4. Klik op **Toon de regel** pas als de klas hem zelf heeft gezegd. Vraag: "Welk van de vier kan iets anders verraden, bijvoorbeeld afkomst?" (wijk)
 5. Slide 5: vraag één leerling: "Wat zou je als burger willen weten?" Laat het antwoord op het bord staan.
 
 **Slide 7, 3 minuten.** Drie besluitlijnen. Iedereen schrijft vóór elke klik ja of nee op: uitsluitend geautomatiseerd?
@@ -100,22 +100,22 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Lage score, maar de medewerker neemt haar toch aan: uitsluitend geautomatiseerd? | B (nee) | 1 | Slide 7, lijn 2 en 3: wat kan de mens wel en niet? |
+| 1 | 8 | Mag afwijken, maar 5 seconden per dossier: uitsluitend geautomatiseerd? | B (ja, geen tijd om mee te beslissen) | 1 | Slide 7, lijn 2 en 3: wat kan de mens wel en niet? |
 | 2 | 11 | Welke afwijzing is goed uitgelegd? | D (feiten, zwaarte, bezwaar) | 2 | Loop de vier briefvragen langs bij A en bij D |
 | 3 | 13 | Wie is verantwoordelijk als het systeem een fout maakt? | C (de gemeente) | 3 | Vraag: "Wie stuurt de brief?" |
 | 4 | 15 | Een mens, redenen, maar niets over bezwaar: wat ontbreekt? | A (hoe je de afwijzing aanvecht) | 2 en 3 | Maak opdracht 1a samen |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A: ziet de mens niet. C: software erbij is nog niet software die beslist. D: kijkt naar de score in plaats van naar wie beslist.
+- Moment 1, A: telt elke mens mee. C: software erbij is nog niet software die beslist. D: kijkt naar wat mag, niet naar wat er in de praktijk kan.
 - Moment 2, A: een score zonder feiten of zwaarte. B: schuift het af op het systeem. C: zegt wie besliste, maar niet welke feiten telden.
 - Moment 3, A: de leverancier kan de gemeente aanspreken, maar de burger klopt aan bij de gemeente. B: geeft het algoritme een eigen wil. D: legt het bij de burger.
 - Moment 4, B of C: heeft de briefvragen niet langs de situatie gelegd. D: ziet bezwaar niet als aparte waarborg.
 
 **Slide 14, 4 minuten: het echte geval.** Na feit 2 en feit 3 schrijft iedereen welke waarborg ontbrak: A een mens die echt meekijkt, B uitleg of C herstel. Help wie twijfelt met een vraag: "Wat weet je nu al over deze drie?"
 
-1. Nationaliteit telde mee: geen vraag. Dit is hoe het misging; de waarborgen gaan over wat daarna had moeten gebeuren. Verwijs naar de proxy uit I2.6.
-2. Grote bedragen terugbetalen: C, herstel.
+1. Nationaliteit telde mee: geen vraag. Dit is hoe het misging; de waarborgen gaan over wat daarna had moeten gebeuren. Had de klas I2.6, verwijs dan naar de proxy.
+2. Veel terugbetalen en niet snel kunnen herstellen: C, herstel.
 3. Geen duidelijke reden: B, uitleg.
 4. "Ongekend onrecht": geen vraag. Noem niet meer dan op de slide staat.
 
@@ -134,12 +134,13 @@ Sommige leerlingen of hun ouders kennen dit geval misschien. Blijf bij de feiten
 | 2 | Een brief herschrijven | in de les | huiswerk | 6 minuten |
 | 3 | Het echte geval | huiswerk | huiswerk | 8 minuten |
 | 4 | Python: een controle die zichzelf bevestigt | extra | huiswerk | 15 minuten |
-| 5 | Eisen aan het systeem | extra | in de les | 5 minuten |
+| 5a | Waarom het argument slecht is | extra | in de les | 2 minuten |
+| 5b | Eisen aan het systeem | extra | huiswerk | 4 minuten |
 | 6 | Het Algoritmeregister (computer) | extra | extra | 10 minuten |
 
 In de les is alles op papier; opdracht 4 en 6 vragen een computer. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1a. Leerlingen kiezen zelf basis of verdieping. Vraag bij het rondlopen: "Hoe weet je dat die mens echt meebeslist?"
 
-**Huiswerk:** basis ongeveer 10 minuten (opdracht 3), verdieping ongeveer 30 minuten (opdracht 2, 3 en 4). Opdracht 4 vraagt een computer met Python. Geen computer thuis? Dan op een computer op school.
+**Huiswerk:** basis ongeveer 10 minuten (opdracht 3), verdieping ongeveer 35 minuten (opdracht 2, 3, 4 en 5b). Opdracht 4 vraagt een computer met Python. Geen computer thuis? Dan op een computer op school.
 
 ## Afsluiting (exit-ticket)
 
@@ -158,7 +159,7 @@ Na de les: vraag 1 goed … %. Vraag 2 twee goed … %, één goed … %. Vraag 
 
 - **Havo:** slaat deze les over.
 - **Vwo basis:** een stempelende mens herkennen (opdracht 1), een brief herschrijven met de vier briefvragen (opdracht 2).
-- **Vwo verdieping:** de kredietscore (1d), eisen stellen (opdracht 5) en als huiswerk de Python-simulatie (opdracht 4).
+- **Vwo verdieping:** de kredietscore (1d), een slecht argument doorzien (opdracht 5a) en als huiswerk eisen stellen (5b) en de Python-simulatie (opdracht 4).
 - **Sneller klaar:** opdracht 6, het Algoritmeregister.
 - **Meer steun nodig:** opdracht 1a samen, en bij opdracht 2 de vier briefvragen als begin van elke zin.
 
@@ -183,7 +184,7 @@ Na de les: vraag 1 goed … %. Vraag 2 twee goed … %, één goed … %. Vraag 
 - Thuis een computer met Python 3.11 of nieuwer voor opdracht 4 en 6. De uitvoer van opdracht 4c is 60.7, 63.2, 64.6, 65.5 en 66.2 (één regel per ronde). Met 50 en 50 (opdracht 4d) is dat 53.6, 52.6, 52.1, 51.7 en 51.5.
 - **Bronnen, geraadpleegd 26 december 2026.** Dit is geen juridisch advies; de les geeft hoofdregels.
   - AVG, Verordening (EU) 2016/679: artikel 15 lid 1 onder h en artikel 22 lid 1 tot en met 3 (https://eur-lex.europa.eu/eli/reg/2016/679/oj). Lid 3 geldt voor de uitzonderingen overeenkomst en toestemming; staat een wet het besluit toe, dan moet die wet zelf waarborgen bevatten.
-  - Algemene wet bestuursrecht: artikel 3:46 (deugdelijke motivering) en 6:7 (zes weken), https://wetten.overheid.nl/BWBR0005537.
+  - Algemene wet bestuursrecht: artikel 3:46 (deugdelijke motivering) en 6:7 (zes weken), https://wetten.overheid.nl/BWBR0005537. Artikel 6:3: tegen een stap ter voorbereiding van een besluit, zoals een extra controle, kun je in de regel geen bezwaar maken, tenzij die je los van het besluit rechtstreeks raakt (aangehaald in Raad van State, zaak 201503329/1/A3, https://www.raadvanstate.nl/uitspraken/@104064/201503329-1-a3/).
   - HvJ EU, 7 december 2023, zaak C-634/21 (SCHUFA Holding), punt 50 en 73, https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021CJ0634. De woorden "in beslissende mate" zijn de samenvatting van de les.
   - Autoriteit Persoonsgegevens, 17 juli 2020: het gebruik van nationaliteit was onrechtmatig en discriminerend (https://nos.nl/artikel/2340965-toezichthouder-werkwijze-belastingdienst-discriminerend-en-onrechtmatig).
   - Parlementaire ondervragingscommissie Kinderopvangtoeslag, "Ongekend onrecht", 17 december 2020, Kamerstuk 35 510, nr. 2 (https://www.officielebekendmakingen.nl/kst-35510-2.pdf): grote terugvorderingen en besluiten die niet duidelijk aan ouders werden uitgelegd.
