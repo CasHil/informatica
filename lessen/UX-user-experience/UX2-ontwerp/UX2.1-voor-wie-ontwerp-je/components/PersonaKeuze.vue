@@ -50,6 +50,7 @@ function status(i: number) {
         <p class="pk-pers-tekst">{{ persoon.doel }}</p>
         <p class="pk-pers-kop">Situatie</p>
         <p class="pk-pers-tekst">{{ persoon.context }}</p>
+        <p v-if="past < 0" class="pk-pers-kop">Schrijf één letter op.</p>
       </template>
       <template v-else-if="klik >= 7">
         <p class="pk-pers-naam">D past bij niemand</p>

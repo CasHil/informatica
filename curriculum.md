@@ -372,7 +372,7 @@ De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 | UX1.3 | [Hoe apps gewoontes bouwen](lessen/UX-user-experience/UX1-effecten/UX1.3-gewoontes-bouwen/lesplan.md) | hv |
 | UX1.4 | [Misleidend ontwerp herkennen](lessen/UX-user-experience/UX1-effecten/UX1.4-misleidend-ontwerp-herkennen/lesplan.md) | hv |
 | UX1.5 | [Een bestaande app ontleden](lessen/UX-user-experience/UX1-effecten/UX1.5-een-bestaande-app-ontleden/lesplan.md) | hv |
-| UX2.1 | [Voor wie ontwerp je? Persona's en scenario's](lessen/UX-user-experience/UX2-ontwerp/UX2.1-voor-wie-ontwerp-je/lesplan.md) | hv |
+| UX2.1 | [Persona's en scenario's: voor wie ontwerp je?](lessen/UX-user-experience/UX2-ontwerp/UX2.1-voor-wie-ontwerp-je/lesplan.md) | hv |
 | UX2.2 | [De reis van een gebruiker in kaart brengen](lessen/UX-user-experience/UX2-ontwerp/UX2.2-de-reis-van-een-gebruiker/lesplan.md) | hv |
 | UX2.3 | [Van schets naar klikbaar prototype](lessen/UX-user-experience/UX2-ontwerp/UX2.3-van-schets-naar-klikbaar-prototype/lesplan.md) | hv |
 | UX2.4 | [Practicum: je app bouwen en bijsturen](lessen/UX-user-experience/UX2-ontwerp/UX2.4-practicum-bouwen-en-bijsturen/lesplan.md) | hv |

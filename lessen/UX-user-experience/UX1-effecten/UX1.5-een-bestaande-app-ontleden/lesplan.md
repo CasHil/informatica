@@ -11,7 +11,7 @@ Hoeveel keuzes heeft de ontwerper van dit scherm gemaakt? De leerlingen tellen e
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | UX1.4 Misleidend ontwerp herkennen |
-| **Volgende les** | UX2.1 Voor wie ontwerp je? Persona's en scenario's (alleen vwo daarna ook UX1.6, na UX2.5) |
+| **Volgende les** | UX2.1 Persona's en scenario's: voor wie ontwerp je? (alleen vwo: direct na UX1.5 ook UX1.6; gemengde klas: na UX2.5) |
 | **Voorkennis** | de drie soorten misleidend ontwerp moeite, druk en verstopt (UX1.4); ontwerpkeuze, effect en "ik verwacht dat" (UX1.1); denken, doen en voelen als drie soorten effect (UX1.2); de reeks als investering van een haak (UX1.3); het verdienmodel van aandacht (F2.2) |
 
 Je gaat ervan uit dat UX1.1 tot en met UX1.4 zijn gegeven. Deze les sluit UX1 af voor havo en is de brug naar zelf ontwerpen in UX2. Er is geen computer nodig.
@@ -42,7 +42,7 @@ De doelen komen pas op slide 8. Eerst ontdekken de leerlingen zelf dat alles op 
 | 0:15 | Voordoen | 9 | Denkt hardop bij autoplay | Zegt de delen mee |
 | 0:18 | Controle 2 en 3 | 10, 11 | Twee wisbordvragen | Schrijft een letter |
 | 0:22 | Uitleg: verwacht, controle 4 | 12, 13 | De teller met meetteken | Zegt "ik verwacht" |
-| 0:27 | Begeleide inoefening, controle 5 | 14 | Tweetallen ontleden het rode bolletje | Schrijft de drie delen (opdracht 1a) |
+| 0:27 | Begeleide inoefening, controle 5 | 14 | Tweetallen ontleden het rode bolletje | Schrijft de drie delen op het wisbordje |
 | 0:31 | Zelfstandig werken | 15 | Loopt rond | Werkblad |
 | 0:45 | Exit-ticket en vooruitblik | 16, 17 | Deelt briefjes uit | Vult het briefje in |
 
@@ -80,11 +80,7 @@ De doelen komen pas op slide 8. Eerst ontdekken de leerlingen zelf dat alles op 
 
 **Slide 9, 3 minuten.** De keuze "de volgende video start vanzelf", met een klik per deel.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de keuze in mijn eigen woorden, zonder vakwoord: de volgende video start vanzelf." |
-| 2 | "Dan het effect. Om te blijven kijken hoef ik niets te doen, om te stoppen wel. Dat gaat over doen. Omdat het vanzelf gaat, kost doorkijken niets en stoppen een handeling." |
-| 3 | "Wie wint? De app: langer kijken betekent meer advertenties. Ik heb gemak, en dat is geen misleiding. Dus allebei, maar vooral de app." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij dat je "verwacht" zegt, want je hebt niets gemeten. De klas zegt de delen mee vanaf klik 2.
 
@@ -94,14 +90,14 @@ Iedereen antwoordt tegelijk op een wisbordje. Bij controle 2, 3 en 5 overleggen 
 
 | Moment | Slide | Vraag | Goed | Doel | Valt het tegen? |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 6 | "Er staat geen klok." Is dat een ontwerpkeuze? | B (ja, ook weglaten is een keuze) | 1 | Terug naar slide 4, klik 7 en 8 |
-| 2 | 10 | "De video start vanzelf": welk effect? | C (doen) | 2 | Terug naar slide 9, klik 2 |
-| 3 | 11 | "Er staat nergens een klok": welk effect? | A (denken) | 2 | Deel 6 van opdracht 1b samen invullen |
-| 4 | 13 | "De teller maakt dat mensen langer kijken": wat is beter? | B ("Ik verwacht dat ..." met wat je zou tellen) | 3 | Slide 12 nog eens, "ik verwacht" laten zeggen |
-| 4b | 13 | Je verwacht dat mensen langer kijken. Is "wat mensen ervan vinden" dan een goed meetteken? (ja of nee) | Nee (bij een verwachting over doen tel je wat ze doen) | 3 | Terug naar slide 12, klik 4: wat zie of tel je? |
+| 1 | 6 | Je kunt niet zien wie je profiel bekeek. Ontwerpkeuze? | B (ja, ook weglaten is een keuze) | 1 | Terug naar slide 4, klik 7 en 8 |
+| 2 | 10 | "Meldingen uitzetten kost vijf tikken": welk effect? | C (doen) | 2 | Terug naar slide 9, klik 2 |
+| 3 | 11 | "Er staat nergens een klok": welk effect? | A (denken) | 2 | Deel 7 van opdracht 1b samen invullen |
+| 4 | 13 | "De grote deelknop maakt dat mensen meer delen": wat is beter? | B ("Ik verwacht dat ..." met wat je zou tellen) | 3 | Slide 12 nog eens, "ik verwacht" laten zeggen |
+| 4b | 13 | Je verwacht dat mensen meer delen. Is "wat mensen ervan vinden" dan een goed meetteken? (ja of nee) | Nee (bij een verwachting over doen tel je wat ze doen) | 3 | Terug naar slide 12, klik 4: wat zie of tel je? |
 | 5 | 14 | Het rode bolletje: welk effect, en voor wie? | Doen of voelen met "omdat, daardoor"; de app wint, jij alleen als de melding nuttig is | 2 | De drie delen onder elkaar op het bord |
 
-**Slide 14, 4 minuten.** Dit is opdracht 1a. Tweetallen schrijven 2 minuten de drie delen op. Klik daarna per deel. Doen (je tikt erop) en voelen (nieuwsgierig of onrustig) zijn allebei goed.
+**Slide 14, 4 minuten.** Tweetallen schrijven 2 minuten de drie delen op. Klik daarna per deel. Doen (je tikt erop) en voelen (nieuwsgierig of onrustig) zijn allebei goed.
 
 Wat foute antwoorden betekenen:
 
@@ -117,16 +113,16 @@ Wat foute antwoorden betekenen:
 
 Zeg:
 
-1. "Havo maakt opdracht 1 en 2, vwo opdracht 1 tot en met 3. Gebruik steeds keuze, effect en voor wie."
-2. "De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik."
+1. "Havo maakt opdracht 1 en 2, vwo opdracht 1 tot en met 3. Begin met 1a, samen met je buur."
+2. "Bij 1b werk je eerst twee minuten alleen. Vast? Lees een hint, dan je buur, dan ik."
 3. "Klaar? Doe opdracht 4."
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
-| 1b | De delen van Stapjes ontleden | deel 1, 2, 3 en 5; de rest thuis | ook deel 6; de rest thuis | 8 (vwo 9) |
+| 1a, 1b | De delen van Stapjes ontleden | deel 1, 2, 3 en 5; de rest thuis | ook deel 6; de rest thuis | 8 (vwo 9) |
 | 2 | Een deel veranderen | in de les | in de les | 4 |
 | 3 | Een verwacht effect met meetteken | overslaan | in de les of thuis | 3 |
-| 4 | Een scherm op je eigen telefoon | extra | thuis | zelf |
+| 4 | Een scherm op je telefoon, en een scherm zonder keuzes | extra | extra | zelf |
 
 Huiswerk: havo maakt opdracht 1 af (6 minuten), vwo opdracht 1 en 3 (8 minuten).
 
@@ -136,9 +132,9 @@ Geef tijdens het rondlopen geen cijfer. Zeg "Gebruik de vorm omdat, daardoor" en
 
 **Slide 16, 4 minuten.** Briefje met naam, inleveren bij de deur.
 
-1. Stapjes toont een reeks van 12 dagen. Ontleed dit in keuze, effect en voor wie. (Doel 2)
-2. Noem een keuze die op het scherm van Stapjes ontbreekt. (Doel 1)
-3. Hoe controleer je je verwachting? (Doel 3)
+1. Een filmapp toont: "87% past bij jou". Ontleed dit in keuze, effect en voor wie. (Doel 2)
+2. Noem iets wat bij Stapjes ontbreekt en niet op je werkblad staat. (Doel 1)
+3. Je verwacht meer wandelen door de reeks. Hoe controleer je dat? (Doel 3)
 
 Noteer na de les per vraag het percentage goed. Kijk bij vraag 3 hoe vaak er "vragen wat ze vinden" staat in plaats van iets tellen. Is vraag 3 bij minder dan 80% goed, begin UX2.1 dan met een minuut waarin de klas een verwachting omzet in "ik verwacht dat … en ik tel …".
 
@@ -164,6 +160,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 ## Materiaal
 
 - De [dia's](slides.md). Slide 4, 9, 12 en 14 zijn animaties: elke klik is één stap.
-- Het [werkblad](werkblad.md), één per leerling.
+- Het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 15: eerder verklapt het dat weglaten ook een keuze is.
+- Huiswerk kan zonder telefoon. Alleen opdracht 4 gebruikt er een.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Er zijn geen echte merken of personen gebruikt. De effecten zijn steeds "verwacht"; het verdienmodel van aandacht komt uit F2.2.
