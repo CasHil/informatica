@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresent
 layout: cover
 ---
 
-# Korter dan nullen en enen
+# Hexadecimale getallen en omrekenen
 
-Hexadecimaal en omrekenen
+Kan het korter dan nullen en enen?
 
 <!--
 Les C4.2. Vorige les: tellen met twee cijfers (C4.1). Volgende les: negatieve getallen en kommagetallen (C4.3).
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Hoeveel is 1111 waard?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['4', '8', '15', '16']" :goed="2" />
 
@@ -41,7 +39,7 @@ Was bij vraag 2 van het exit-ticket van C4.1 minder dan 80% goed, dan zet ik vó
 
 <p style="font-family: var(--f-mono); font-size: 52px; font-weight: 700; letter-spacing: 0.02em; margin: 24px 0">000111110001110101010010</p>
 
-Op je wisbordje. Je hebt 30 seconden.
+Schrijf ze op je wisbordje. Je hebt 30 seconden.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Ik zet de timer op 30 seconden. Daarna wisselen de leerlingen met hun tafelgenoot en controleren elkaar: "Hoeveel fouten? Waar ging het mis?"
@@ -53,7 +51,7 @@ Dit zijn drie bytes. Ik verklap niet wat ze betekenen: dat komt aan het eind van
 
 # Verzin een korter schrift
 
-- Schrijf dezelfde bits korter op
+- Opdracht 1a: schrijf de bits korter
 - Verzin zo nodig eigen tekens
 - Je tafelgenoot zet het terug in bits
 - Wie heeft het kortste schrift?
@@ -71,7 +69,7 @@ Na drie minuten, ook als niet iedereen klaar is, naar de volgende slide.
 clicks: 4
 ---
 
-# Vier bits passen in één teken
+# Welk kort schrift hebben jullie bedacht?
 
 <Nibbles modus="ontdek" bits="000111110001110101010010" />
 
@@ -91,7 +89,7 @@ build: words
 
 # Dit schrift heet <Marker>hexadecimaal</Marker>
 
-Zestien tekens: 0 tot en met 9, A tot en met F
+Kort zeg je hex. De tekens: 0–9 en A–F.
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking krijgt een naam. Hexa is zes en decimaal is tien: zestien. Vaak kort: hex.
@@ -107,9 +105,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten tussen bits en hex, per groepje
-- Omzetten tussen hex en decimaal, met berekening
-- Lezen: de drie waarden van een kleurcode
+- Bits omzetten naar hex en terug
+- Hex omzetten naar decimaal en terug
+- Rood, groen en blauw uit kleurcodes lezen
 
 </Stagger>
 
@@ -123,7 +121,7 @@ Doel 1 controleren we met wisbordjes op slide 9 en 11, doel 2 op slide 14 en 16,
 clicks: 2
 ---
 
-# Eén teken voor elke waarde van 0 tot 15
+# Een teken voor 0 tot en met 15
 
 <Hextabel />
 
@@ -244,7 +242,7 @@ clicks: 2
 
 # Samen: zet 10110011, 90 en #3C7A00 om
 
-Opdracht 2. Bij 2b en 2c schrijf je op je wisbordje.
+Maak opdracht 2. Schrijf 2b en 2c ook op je wisbordje.
 
 <div v-click>
 
@@ -270,14 +268,14 @@ Minder dan 80% goed bij controle 6 of 7: samen nog één voorbeeld op het bord (
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 3c, 3d, 4 en 6
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: 3, 4a. Thuis: 4b–d, 5ab
+- Vwo: 3cd, 4a, 4c, 6a
+- Thuis vwo: 4b, 4d, 5, 6b–e
+- Eerst 2 minuten alleen. Daarna: buur
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7 of 5 op de computer. Ik kijk mee.
+Klaar? Opdracht 7, of 5 op de computer.
 
 </div>
 
@@ -287,17 +285,17 @@ Klaar? Opdracht 7 of 5 op de computer. Ik kijk mee.
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 6 en 7 goed gingen.
 Ik zeg de instructie hardop: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik) en klaar (opdracht 7, of 5 op de computer).
 Wie bij controle 6 of 7 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze acht minuten.
+Opdracht 5 (Python) is huiswerk, en wat niet af is ook. Computer opstarten kost te veel van deze acht minuten.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
-1. Zet 11010100 om naar hex
-2. Zet 2F om naar decimaal
+1. Zet 11010100 om naar hex.
+2. Zet 2F om naar decimaal.
 3. Hoeveel rood zit er in #FF8000?
-4. Wat snap je nog niet?
+4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.

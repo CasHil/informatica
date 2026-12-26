@@ -33,7 +33,7 @@ const toonTekens = computed(() => props.modus === 'naarDecimaal' || stap.value >
 const regels = computed<string[]>(() => {
   if (props.modus === 'naarDecimaal') {
     return [
-      'Het linkercijfer telt zestien keer, het rechtercijfer één keer.',
+      'Het linkerteken telt zestien keer, het rechterteken één keer.',
       `${props.hex[0]} is ${links.value} en ${props.hex[1]} is ${rechts.value}.`,
       `${links.value} × 16 = ${links.value * 16} en ${rechts.value} × 1 = ${rechts.value}.`,
       `${links.value * 16} + ${rechts.value} = ${totaal.value}.`,

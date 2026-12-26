@@ -24,7 +24,7 @@ Aan het eind van de les kan de leerling:
 
 De doelen komen pas op slide 7: de klas vindt eerst zelf dat vier bits in één teken passen.
 
-Kleuren zijn hier alleen een context om hex te oefenen. Hoe een scherm kleuren mengt, komt in C4.4.
+Kleuren zijn hier alleen een context om hex te oefenen. Hoe een scherm kleuren mengt, komt in C4.4 (beeld).
 
 ## Lesverloop in één oogopslag
 
@@ -43,7 +43,7 @@ Kleuren zijn hier alleen een context om hex te oefenen. Hoe een scherm kleuren m
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 4 minuten, en de klas zegt de drie vragen mee.
 
-> **Loopt de les uit?** Typ op slide 15 alleen #FF8000. Laat bij het zelfstandig werken alleen opdracht 3a en 3c maken; opdracht 4 wordt huiswerk. Sla moment 6 en 7 en het exit-ticket nooit over.
+> **Loopt de les uit?** Typ op slide 15 alleen #FF8000. Laat bij het zelfstandig werken alleen opdracht 3a en 3c maken; opdracht 4 wordt huiswerk. Dat kan, want moment 5 en 7 hebben doel 3 al getoetst. Sla moment 6 en 7 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -81,31 +81,15 @@ Helpende vragen: "Waarom vier bits?" en "Wat gaat er mis bij 11511352?"
 
 **Slide 10, 4 minuten.** 10111100 omzetten. Stel bij elk groepje dezelfde drie vragen: "Welke kaarten zijn open? Hoeveel is dat? Welk teken is dat?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik zet een streep in het midden: twee groepjes van vier." |
-| 2 | "1011: open zijn 8, 2 en 1. Dat is 11. Het teken is B." |
-| 3 | "1100: open zijn 8 en 4. Dat is 12, het teken C. Dus BC." |
-
-Vanaf klik 3 zegt de klas de drie vragen mee. Sluit af met moment 2 op het wisbordje: "Is `BC` een ander getal dan `10111100`, ja of nee?" (Nee: hetzelfde getal, korter geschreven.)
+De zinnen per klik staan in de notities. Vanaf klik 3 zegt de klas de drie vragen mee. Sluit af met moment 2 op het wisbordje: "Is `BC` een ander getal dan `10111100`, ja of nee?" (Nee: hetzelfde getal, korter geschreven.)
 
 **Slide 12, 3 minuten.** 3F naar decimaal. Vraag eerst: "Is 3F groter of kleiner dan 3 plus F?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Links telt zestien keer, want één plek heeft zestien mogelijkheden." |
-| 2 | "De 3 is 3 en de F is 15." |
-| 3 | "Drie keer zestien is 48, plus 15." |
-| 4 | "Samen 63. Met bits: 0011 1111, ook 63." |
+De zinnen per klik staan in de notities.
 
 **Slide 13, 2 minuten.** 200 naar hex. Noem bij elke klik de waarde hardop.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Hoe vaak past 16 in 200? `200 // 16` is 12: het linkse teken." |
-| 2 | "Wat blijft er over? `200 % 16` is 8: het rechtse teken." |
-| 3 | "12 is C, en 8 blijft 8." |
-| 4 | "C8. Controle: 12 keer 16 is 192, plus 8 is 200." |
+De zinnen per klik staan in de notities.
 
 Haakt iemand af, zet 200 dan om via bits: 1100 1000, ook C8.
 
@@ -151,7 +135,7 @@ Wat een fout antwoord betekent:
 | 6 | Waarom zestien? | | a in de les, de rest thuis |
 | 7 | Hex in het wild | extra | extra |
 
-Wat niet af is, is huiswerk. Vraag tijdens het rondlopen "Hoe controleer je dat?" Let vooral op omgedraaide tekens en weggelaten nullen vooraan.
+Huiswerk havo: 4b tot en met d, 5a en 5b, ongeveer 12 minuten. Huiswerk vwo: 4b, 4d, 5 en 6b tot en met e, ongeveer 25 minuten. Wat niet af is, hoort erbij. Zonder computer: schrijf bij 5 de voorspelling en de functie op papier. Vraag tijdens het rondlopen "Hoe controleer je dat?" Let vooral op omgedraaide tekens en weggelaten nullen vooraan.
 
 ## Afsluiting (exit-ticket)
 
@@ -162,7 +146,7 @@ Wat niet af is, is huiswerk. Vraag tijdens het rondlopen "Hoe controleer je dat?
 3. Hoeveel rood zit er in #FF8000? (doel 3, antwoord: 255)
 4. Wat snap je nog niet helemaal?
 
-Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% vraag 2 goed, zet dan aan het begin van C4.3 eerst samen één hexgetal om naar decimaal.
+Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% vraag 2 goed, zet dan aan het begin van C4.3 (negatieve getallen) eerst samen één hexgetal om naar decimaal.
 
 **Slide 19, 1 minuut.** Vooruitblik: "Tot nu toe waren alle getallen 0 of groter. Hoe schrijf je met nullen en enen een getal onder nul?"
 
@@ -188,6 +172,6 @@ Na de les: noteer per vraag hoeveel procent het goed had. Heeft minder dan 80% v
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Slide 15 is interactief: je typt een kleurcode. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Python (bijvoorbeeld Thonny) voor opdracht 5, thuis.

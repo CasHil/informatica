@@ -126,6 +126,8 @@ Uitvoer: `#1F1D52`. `CIJFERS[...]` zoekt het teken bij een waarde: de index is g
 
 **b.** (I) Een byte heeft acht bits. Het grootste is 11111111, dat is 255 en in hex FF. Groter past niet in twee hextekens.
 
+**c.** (I) Ja. Alle plekken links van het laatste teken tellen 16 keer of vaker, en dat is altijd even. Een hexgetal is dus even als het laatste teken 0, 2, 4, 6, 8, A, C of E is. Het is deelbaar door 16 als het op 0 eindigt.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. 1101 is 13 (D) en 0100 is 4: **D4**. Veelgemaakte fouten: 4D (omgedraaid) en 13 4 (13 niet omgezet naar één teken).
