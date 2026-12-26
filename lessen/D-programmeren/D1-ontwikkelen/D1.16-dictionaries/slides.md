@@ -9,10 +9,10 @@ layout: cover
 
 # Dictionaries: opzoeken op naam
 
-Hoe krijgt Daan opeens het cijfer van een ander?
+Hoe vind je snel het cijfer van één leerling?
 
 <!--
-VOORAF. Les D1.16. Vorige les: tekst als rij tekens (D1.15). Volgende les: een lijst van dictionaries (D1.17).
+VOORAF. Les D1.16. Vorige les: tekst doorlopen, teken voor teken (D1.15). Volgende les: een lijst van dictionaries (D1.17).
 Deel het werkblad pas uit bij slide 13. Bovenaan staat al een dictionary.
 Klaarleggen: wisbordjes en stiften, werkblad D1.16 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 -->
@@ -326,7 +326,7 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 - Havo: opdracht 2, dan 3a en 3b
 - Vwo: opdracht 3a en 3b, dan 5a en 5b
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, vraag je buur
 
 Klaar? Opdracht 7. Thuis havo: 3c tot en met 3e en 4. Thuis vwo: 3c tot en met 3e, 4, 5c en 6.
 

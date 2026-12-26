@@ -238,17 +238,17 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Vraag bij elke regel met `=`: bestaat deze sleutel al?
 - **Opdracht 1, hint 2.** Bij b: reken eerst `voorraad["appel"] - 1` uit. Bewaar dat bij `appel`.
 - **Opdracht 2, hint 1.** Kijk wat er precies tussen de haken staat. Is dat een sleutel, teken voor teken?
-- **Opdracht 2, hint 2.** `in` zoekt alleen bij de sleutels. Welke zijn dat hier?
+- **Opdracht 2, hint 2.** Bij d: waar zoekt `in`, bij de sleutels of bij de waarden? Kijk naar het voorbeeld bovenaan.
 - **Opdracht 3, hint 1.** Bij a: vraag eerst of `keuze` in `prijzen` zit, en zoek pas daarna op.
 - **Opdracht 3, hint 2.** Bij b: een toekenning verandert een prijs of voegt een product toe.
 - **Opdracht 3, hint 3.** Bij c: wat `input` geeft, is tekst. Maak er met `int()` een getal van.
 - **Opdracht 4, hint 1.** Vraag bij elke situatie: zoek je op een naam, of gaat het om de volgorde?
-- **Opdracht 4, hint 2.** Bij c: de sleutels zijn de namen van de spelers.
+- **Opdracht 4, hint 2.** Bij c: waarop zoek je in situatie 4? Dat wordt de sleutel.
 - **Opdracht 5, hint 1.** Vraag bij elke ronde: staat deze stem al als sleutel in `telling`?
 - **Opdracht 5, hint 2.** In ronde 1 is `telling` leeg. De sleutel `pizza` krijgt de waarde 1.
 - **Opdracht 6, hint 1.** Wat zit er in `naam`: de sleutel of de waarde?
 - **Opdracht 6, hint 2.** Bij b: zet vóór de lus `totaal = 0` en tel elke ronde `cijfers[naam]` erbij.
-- **Opdracht 6, hint 3.** Bij c: is `cijfers[naam]` hoger dan `hoogste`, dan veranderen beide vakjes.
+- **Opdracht 6, hint 3.** Bij c: wanneer heb je een nieuwe beste? Bedenk welke vakjes dan moeten veranderen.
 - **Opdracht 7, hint 1.** Welke drie dingen kan iemand typen? Denk aan `stop`, `vergeet` en een woord.
 - **Opdracht 7, hint 2.** Begin met een `while`-lus die doorgaat zolang het woord niet `stop` is.
-- **Opdracht 7, hint 3.** Vraag vóór `del` met `in` of het woord er is.
+- **Opdracht 7, hint 3.** Wat gebeurt er als je een woord weghaalt dat er niet in staat? Probeer het.
