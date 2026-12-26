@@ -7,7 +7,7 @@ info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L3 Distributie.
 layout: cover
 ---
 
-# Client-server, peer-to-peer en de cloud
+# Client-server,<br>peer-to-peer en de cloud
 
 Wie doet wat?
 
@@ -71,7 +71,7 @@ Ik loop rond en zeg nog niets over client, server of peer. Ik zoek twee tekening
 <FotoNet />
 
 <!--
-ONTDEKKEN (0:06 tot 0:11). Bedien deze slide in het venster dat de klas ziet. De klas voorspelt eerst, dan klik ik. Ik zeg waarop de klas let: hoeveel computers foto's missen, en het getal onder het plaatje (de verzoeken bij de drukste computer). Na ronde 2 verklaart een leerling waarom er niets mis is als één computer uitvalt.
+ONTDEKKEN (0:06 tot 0:10). Bedien deze slide in het venster dat de klas ziet. De klas voorspelt eerst, dan klik ik. Ik zeg waarop de klas let: hoeveel computers foto's missen, en het getal onder het plaatje (de verzoeken bij de drukste computer). Na ronde 2 verklaart een leerling waarom er niets mis is als één computer uitvalt.
 Ronde 1, "Alles op één computer": ik vraag eerst "Als ik de server uitzet, hoeveel computers missen dan foto's? Schrijf het getal." Dan klik ik op de server: 5 van 5. Ik laat het getal onder het plaatje zien: de server krijgt 20 verzoeken, de rest geen enkele. Ik zeg erbij: "Dit is de volle rij van L1.4, nu bij een server in plaats van een router."
 Ronde 2, "Elk een stuk": "Ik zet één computer uit. Kan iedereen nog alles krijgen?" De klas schrijft ja of nee. Ik klik op computer 1: nee, niemand mist iets (0 van 5). Ik probeer er nog één: ook goed. Het drukste getal is dan 4 of 5 in plaats van 20 (3 als niemand uit staat).
 Dan de uitdaging: "Welke twee computers mag ik uitzetten zodat er een foto verdwijnt?" Antwoord: 1 en 4 (foto A), 1 en 6 (foto D), 2 en 5 (B), 3 en 6 (C). Ik laat zien dat twee genoeg is, omdat elke foto maar twee keer bestaat.
@@ -86,7 +86,7 @@ build: words
 # Eén computer met alles is een <Marker>zwakke schakel</Marker>
 
 <!--
-ONTDEKKEN (0:11). De ontdekking in één zin: valt die ene computer uit, dan valt alles uit, en hij krijgt ook al het werk. Nu krijgt het een naam: zwakke schakel (in boeken en op internet vaak "single point of failure").
+ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin: valt die ene computer uit, dan valt alles uit, en hij krijgt ook al het werk. Nu krijgt het een naam: zwakke schakel (in boeken en op internet vaak "single point of failure").
 Een leerling zegt in eigen woorden wat het voordeel van de andere indeling was en wat het nadeel zou kunnen zijn ("je moet eerst zoeken wie foto B heeft").
 Wisbordvraag (controle 1a): "Een van de vijf computers die foto's vraagt, valt uit. Is die de zwakke schakel, ja of nee?" Goed is nee: de zwakke schakel is de computer waar alles van afhangt, de server. Wie ja zegt, noemt elke uitval een zwakke schakel.
 -->
@@ -329,14 +329,14 @@ Huiswerk: havo opdracht 4a tot en met 4c (ongeveer 8 minuten); vwo opdracht 3b e
 
 1. Noem één voordeel en één nadeel van de cloud.
 2. Elke foto staat op twee computers. Eén valt uit. Kan iedereen nog alles krijgen?
-3. Is de schoolmail client-server of peer-to-peer?
+3. Vrienden bewaren kopieën van elkaars bestanden op hun laptops. Welke vorm?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
 1. Doel 3: voordeel bijvoorbeeld "extra servers bij drukte" of "geen eigen servers beheren"; nadeel "gegevens staan bij een ander" of "afhankelijk van de aanbieder".
 2. Doel 2: kan iedereen nog bij alle foto's? Ja, de andere kopie is er nog; pas als de twee computers met dezelfde foto beide uitvallen, is de foto weg.
-3. Doel 1: client-server; de gegevens staan op de server, de leerling is client.
+3. Doel 1: peer-to-peer; iedereen bewaart en iedereen geeft. Vraag erbij: waarom?
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met één minuut van de demo met de zes computers: ik laat één computer uitvallen en de klas voorspelt wat er gebeurt.
 -->
 

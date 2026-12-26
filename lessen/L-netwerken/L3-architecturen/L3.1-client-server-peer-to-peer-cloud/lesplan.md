@@ -69,7 +69,7 @@ Minder dan 80% goed? Herhaal verzoek en antwoord uit E1.8 in één minuut. Vraag
 **Slide 4 tot en met 6, 8 minuten.** Zeg tot slide 7 niets over client, server of peer.
 
 1. **Slide 4, 3 minuten.** Teken zes blokjes op het bord met de foto's A tot en met D. Tweetallen tekenen waar ze de foto's bewaren en wie aan wie vraagt. Laat één tekening zien met alles bij één computer en één met een stuk bij iedereen.
-2. **Slide 5, 5 minuten.** De demo met de zes computers, in het venster dat de klas ziet. Bij "Alles op één computer" voorspelt de klas hoeveel computers foto's missen als de server uitvalt (5 van 5); de server krijgt 20 verzoeken, de volle rij van L1.4. Bij "Elk een stuk" zet je één computer uit: iedereen kan nog alles krijgen. Vraag dan welke twee computers samen een foto laten verdwijnen (1 en 4, 1 en 6, 2 en 5, 3 en 6).
+2. **Slide 5, 4 minuten.** De demo met de zes computers, in het venster dat de klas ziet. Bij "Alles op één computer" voorspelt de klas hoeveel computers foto's missen als de server uitvalt (5 van 5); de server krijgt 20 verzoeken, de volle rij van L1.4. Bij "Elk een stuk" zet je één computer uit: iedereen kan nog alles krijgen. Vraag dan welke twee computers samen een foto laten verdwijnen (1 en 4, 1 en 6, 2 en 5, 3 en 6).
 3. **Slide 6.** "Eén computer met alles is een zwakke schakel." Laat een leerling het voordeel van de andere indeling noemen, en een nadeel: je moet zoeken wie foto B heeft. Vraag op het wisbordje: "Een van de vijf computers die foto's vraagt, valt uit. Is die de zwakke schakel, ja of nee?" Goed: nee, de server is het (controle 1a).
 
 **Slide 13.** De demo met de servers: de klas let op de gele balk (te druk) en het aantal servers. Laat iemand uitleggen wat een huurder kan dat een koper niet kan.
@@ -134,7 +134,7 @@ Vraag bij opdracht 2 "Hoe controleer je dat?" en bij 3a en 4 "Wat is je volgende
 
 1. Noem één voordeel en één nadeel van de cloud. (doel 3)
 2. Elke foto staat op twee computers en één valt uit. Kan iedereen nog bij alle foto's? (doel 2; goed: ja)
-3. Is de mail van school client-server of peer-to-peer? Waarom? (doel 1; goed: client-server, de mail staat op de server)
+3. Vrienden bewaren kopieën van elkaars bestanden op hun eigen laptops. Is dat client-server of peer-to-peer? Waarom? (doel 1; goed: peer-to-peer, iedereen bewaart en geeft)
 4. Wat snap je nog niet?
 
 Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één minuut van de demo op slide 5: zet één computer uit en laat de klas voorspellen.
