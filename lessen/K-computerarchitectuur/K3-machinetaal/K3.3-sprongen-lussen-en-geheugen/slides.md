@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K3.3 Sprongen, lussen en het geheugen"
+title: "K3.3 Lussen en geheugen in machinetaal"
 info: Informatica vwo, keuzethema K Computerarchitectuur, subdomein K3 Machinetaal.
 layout: cover
 ---
 
-# Een lus in machinetaal
+# Lussen en geheugen in machinetaal
 
-Sprongen, lussen en het geheugen
+Kan een programma zichzelf slopen?
 
 <!--
-Les K3.3 (alleen vwo). Vorige les: K3.2 programmeren in machinetaal. Volgende les: K4.3 sneller dan één instructie tegelijk.
-Klaarleggen: wisbordjes en stiften, werkblad K3.3 (één per leerling, met de instructiekaart van K3.1 op de achterkant), exit-tickets. Voor het huiswerk: machine.py in de leeromgeving.
+Les K3.3 (alleen vwo). Vorige les: K3.2 programmeren in machinetaal. Volgende les: K4.1 (waarom chips verschillen). Daarna komt K4.3 (snellere processors).
+Klaarleggen: wisbordjes en stiften, per tweetal een kladblaadje, werkblad K3.3 (één per leerling, uitdelen op slide 6), exit-tickets. Voor het huiswerk: machine.py in de leeromgeving.
 Dezelfde machine als in K3.1 en K3.2: 20 cellen, elke instructie is een getal.
 -->
 
@@ -53,10 +53,12 @@ Een leerling noemt SPRING terug naar een eerdere cel. Goed, dat kennen ze uit E1
 
 <Machine programma="gat" modus="kaal" />
 
+Neem aantal en uitkomst over. Voer vier rondes uit.
+
 <!--
 ONTDEKKEN (0:05 tot 0:09). Ik leg uit: cel 1 bevat 700, dat is TEL #0: A plus 0. Die instructie doet niets, ik heb hem als plaatshouder neergezet. De machine loopt gewoon door.
 Cel 12 is de uitkomst (begint op 0), 13 het aantal keer (2), 14 het getal 1, 15 het getal dat erbij komt (4). Lees de getallen met de instructiekaart: 113 is LAAD 13, 314 is AFTREK 14.
-Tweetallen voeren vier rondes uit op het werkblad, opdracht 1a, en schrijven na elke ronde op wat er in aantal en uitkomst staat.
+Tweetallen voeren vier rondes uit op een kladblaadje (werkblad opdracht 1a, nog niet uitdelen) en schrijven na elke ronde aantal en uitkomst op.
 Ik zeg niets over wat in cel 1 moet. Ik loop rond en kijk wie ziet dat het niet stopt.
 -->
 
@@ -83,14 +85,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: welke cel SPRING0 kiest
-- Aanvullen: een lus in machinetaal
-- Uitleggen: welke cellen je mag gebruiken
+- Voorspellen waar SPRING0 heen springt
+- Een lus in machinetaal afmaken
+- Uitleggen welke cellen je mag gebruiken
 
 </Stagger>
 
 <!--
-DOELEN (0:11 tot 0:12). Ze hebben zelf bedacht dat de machine een "soms springen" nodig heeft; nu krijgt het een naam.
+DOELEN (0:11 tot 0:12). Nu deel ik het werkblad uit. Wie opdracht 1 op het blaadje heeft, gaat later door met opdracht 2. Ze hebben zelf bedacht dat de machine een "soms springen" nodig heeft; nu krijgt het een naam.
 Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria. Doel 1 controleer ik bij CONTROLE 1, 2 en 6, doel 2 bij CONTROLE 3, 4 en 6, doel 3 bij CONTROLE 5. Alle drie komen terug in het exit-ticket.
 Waarom dit ertoe doet: while en for bestaan niet in de processor. Er is alleen een sprong die soms springt. En een programma en zijn gegevens staan in hetzelfde geheugen.
 -->
@@ -139,7 +141,7 @@ Klik 1: 113, opcode 1 (LAAD), operand 13. A wordt 2, het aantal keer dat ik nog 
 Klik 2: 1008, opcode 10 (SPRING0), operand 8. A is 2, niet nul, dus gewoon naar cel 2. Dit is de test: kan ik eruit?
 Klik 3 en 4: 314 en 413. Een keer minder, en terugzetten in cel 13.
 Klik 5 tot 7: uitkomst laden, 4 erbij, terugzetten. Klik 8: 500, SPRING 0, altijd springen.
-Klik 9 tot 16: dezelfde cellen, nieuwe getallen. De klas voorspelt de teller bij klik 10 en 16. Na ronde twee: aantal 0, uitkomst 8.
+Klik 9 tot 16: dezelfde cellen, nieuwe getallen. De klas voorspelt de teller bij klik 10 en 16. Bij klik 10 is A 1, dus 1008 springt niet. Na ronde twee: aantal 0, uitkomst 8.
 Klik 17 en 18: A is 0, nu springt SPRING0 wel. Klik 19: STOP (0), cel 12 is 8. Het programma heeft negen instructies, maar de machine voert er negentien uit.
 De klas let op A en de teller; bij klik 18 legt een leerling uit waarom SPRING0 nu wel springt.
 Ik zeg twee keer: SPRING0 kijkt alleen naar A, het verandert A niet.
@@ -165,7 +167,7 @@ CONTROLE 3 (wisbordje): "Is een programma van negen instructies zonder SPRING te
 clicks: 1
 ---
 
-# aantal begint op 5. Hoe vaak voert de machine 215 uit?
+# Het aantal is 5. Hoe vaak wordt 215 uitgevoerd?
 
 <Keuze :opties="['5', '6', '1', '4']" :goed="0" />
 
@@ -193,6 +195,8 @@ clicks: 8
 
 # Wat gaat er mis met BEWAAR 7?
 
+Voorspel: loopt hij door, stopt hij of loopt hij vast?
+
 <Machine programma="bug" />
 
 <!--
@@ -206,7 +210,7 @@ Opdracht 4b gaat hierover.
 clicks: 1
 ---
 
-# Je wilt een nieuwe variabele bewaren. Welke cel?
+# Je wilt een nieuw getal bewaren. Welke cel?
 
 <Keuze :opties="['Cel 13', 'Cel 7', 'Cel 10', 'Cel 15']" :goed="2" />
 
@@ -223,6 +227,8 @@ clicks: 3
 # Samen: tel 3 + 2 + 1 op met een lus
 
 <Machine programma="som" modus="kaal" :verberg="[0,1,2,3,4,5,6,7]" :groepen="[[0,1],[2,3],[4,5,6,7]]" />
+
+Vul opdracht 2 in op je werkblad.
 
 <!--
 BEGELEIDE INOEFENING (0:28 tot 0:34), werkblad opdracht 2. Cel 12 is de som (0), cel 13 is n (3), cel 14 is een (1). Cel 8 is STOP. De klas schrijft bij elke cel de instructie én het getal (kaart erbij).
@@ -254,11 +260,7 @@ Heeft minder dan 80% het goed, dan lopen we opdracht 2 samen na, ronde voor rond
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6a. Huiswerk: 6. Ik kijk mee.
-
-</div>
+Klaar? 6a op papier, dan 7. Thuis basis: 5 en 6. Thuis verdieping: 6.
 
 <Timer :minuten="10" />
 
@@ -274,24 +276,24 @@ De instructie telt mee in de tien minuten. De eerste twee minuten werkt iedereen
 # Wat neem je mee uit deze les?
 
 1. A is 0, cel 4 bevat 1009. Welke cel volgt?
-2. Wat doet de SPRING terug, wat doet SPRING0?
-3. Wat kan er misgaan bij BEWAAR 3 in een programma in cel 0 tot 8?
+2. Wat doet SPRING in een lus? En SPRING0?
+3. Een programma staat in cel 0 tot en met 8. Wat kan BEWAAR 3 stukmaken?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 cel 9 (bij A is 3: cel 5). 2 terug herhaalt, SPRING0 stopt als A nul is. 3 cel 3 is een instructie en wordt overschreven door een getal.
-Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 goed, dan besteed ik aan het begin van K4.3 één minuut aan slide 10 van deze les.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 goed, dan begin ik de volgende les met één minuut over slide 10 van deze les.
 -->
 
 ---
 layout: end
 ---
 
-# Hoe lang duurt dit alles?
+# Waarom zijn er zoveel soorten chips?
 
-Volgende les: sneller dan één instructie tegelijk
+Volgende les: van telefoon tot supercomputer
 
 <!--
-AFSLUITING (0:49 tot 0:50). Een programma van negen instructies voerde er 19 uit. Elke instructie kost drie stappen. Hoeveel stappen zijn dat? Daar begint K4.3 mee.
+AFSLUITING (0:49 tot 0:50). Een programma van negen instructies voerde er 19 uit. Elke instructie kost drie stappen. Hoeveel stappen zijn dat? Daar komt K4.3 op terug.
 -->
