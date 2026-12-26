@@ -118,9 +118,9 @@ Teken de automaten op de achterkant. Geef eindtoestanden een dubbele cirkel. Een
 
 **a.** Teken de automaat bij `ab*`.
 
-**b.** Teken de automaat bij `(ab)+`.
+**b.** Teken de automaat bij `(ab)+`. Tip: na ab mag er weer een a komen. Naar welke toestand gaat die pijl?
 
-**c.** Welk patroon hoort bij deze automaat? Begin bij de pijl van q0 naar q1.
+**c.** Welk patroon hoort bij deze automaat? Begin bij de pijl van q0 naar q1. Tip: schrijf eerst drie woorden op die hij accepteert. Hoe beginnen ze, hoe eindigen ze en wat mag ertussen?
 
 ![Automaat met q0, q1 en q2: een a, dan a of b, eindigend op b](afb/begint-a-eindigt-b.svg)
 

@@ -367,6 +367,7 @@ Ik doe 1c: het eerste deel. "Eerste cijfer: niet nul, dus [1-9]. Eén teken uit 
 Wij doen, CONTROLE 5 (schrijf-en-laat-zien): de rest. Help wie twijfelt met een vraag: "Wat weet je nu al?" Iedereen schrijft het volledige patroon op het wisbordje en laat het zien. Dan klik ik 2 en 3 en we kijken hoe iedereen het heeft aangepakt. Goed: [1-9][0-9][0-9][0-9] ?[A-Z][A-Z]. Let op de spatie met het vraagteken erachter: de spatie mag er zijn of niet.
 Fouten: [A-z] in plaats van [A-Z]; spatie vergeten (dan past 1234 AB niet); [0-9]+ in plaats van drie keer [0-9] (dan past 12345 AB wel). Minder dan 80% goed: zet het patroon deel voor deel op het bord; daarna schrijft iedereen het opnieuw.
 Jij doet, straks bij het zelfstandig werken: opdracht 3b op het werkblad, het patroon testen in Python met alle woorden uit de lijst.
+Wie het patroon meteen heeft: "In het echt bestaan SA, SD en SS niet. Pas je patroon aan."
 -->
 
 ---
@@ -380,7 +381,7 @@ Jij doet, straks bij het zelfstandig werken: opdracht 3b op het werkblad, het pa
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Ga verder in opdracht 4.<br>
+Klaar? Maak 4d en 4e. Vwo: daarna 6.<br>
 Thuis havo: 4a t/m 4c, 5a en 5b. Vwo: 2, 4d en 5.
 
 </div>

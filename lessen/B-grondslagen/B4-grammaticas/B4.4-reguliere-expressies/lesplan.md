@@ -57,6 +57,8 @@ Daarna, mondeling: "Wat geeft een functie zonder return terug?" Goed: `None`. Da
 
 Was op het exit-ticket van B4.3 de BNF van een lus onder de 80%? Schrijf dan eerst `<lijst> ::= <cijfer> | <cijfer> "," <lijst>` op het bord en loop het in één minuut na. Die minuut haal je uit ronde 2 van het raadspel.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
@@ -124,7 +126,7 @@ Op de slide staat:
 - Havo: opdracht 2 en 3. Vwo: opdracht 3 en 4a tot en met 4c.
 - De eerste twee minuten werk je alleen.
 - Vast? Eerst je buur, dan ik.
-- Klaar? Ga verder in opdracht 4.
+- Klaar? Maak 4d en 4e. Vwo: daarna 6.
 - Thuis havo: 4a t/m 4c, 5a en 5b. Vwo: 2, 4d en 5.
 
 | Opdracht | Inhoud | Havo | Vwo |
