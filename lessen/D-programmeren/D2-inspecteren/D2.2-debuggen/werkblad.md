@@ -2,6 +2,10 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je zoekt stap voor stap waar een programma fout gaat.
+
+Schrijf je antwoorden in de tabellen, en de rest in je schrift.
+
 > **Zo zoek je een denkfout.**
 >
 > 1. **Naspelen.** Laat de fout opnieuw gebeuren met een kleine invoer die je zelf kiest. Schrijf op wat je verwacht en wat je krijgt.
@@ -231,3 +235,23 @@ print("Warmste:", warmste(temperaturen))
 Neem het werkende programma van Ontdekken. Verander één teken of één getal, zo dat er een denkfout in zit maar geen foutmelding komt. Geef het aan je buur.
 
 Je buur zoekt de fout met de vijf stappen en houdt een logboek bij. Hoeveel prints had je buur nodig?
+
+Kun je ook een fout verstoppen die je bij `[7, 5, 9]` niet ziet? Met welke lijst zie je hem wel?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Ontdekken, hint 1.** Vergelijk elke nieuwe regel teken voor teken met het werkende programma.
+- **Ontdekken, hint 2.** Vraag je per versie af: snapt Python de regel wel? En bestaat elke naam?
+- **Opdracht 1, hint 1.** Reken bij a alleen met de eis: tel alles op en haal de helft van het duurste eraf.
+- **Opdracht 1, hint 2.** Kloppen alle drie de prints? Kijk dan naar de regel die nog niet is nagekeken.
+- **Opdracht 2, hint 1.** Kijk eerst of er een regel heeft gedraaid. Kijk daarna of er een melding is.
+- **Opdracht 3, hint 1.** Begin bij de onderste regel van de melding en lees naar boven.
+- **Opdracht 3, hint 2.** Bij e: welke producten staan in `prijzen`, en welke in het mandje?
+- **Opdracht 4, hint 1.** Hoe vaak draait de lus? Zet een `print` als eerste regel in de lus.
+- **Opdracht 4, hint 2.** Kijk hoe ver `return aantal` is ingesprongen.
+- **Opdracht 4, hint 3.** Bij e en f: is 5,5 voldoende volgens de eis? En volgens `>`?
+- **Opdracht 5, hint 1.** Voer het programma uit. Herstel alleen wat de melding noemt en voer het opnieuw uit.
+- **Opdracht 5, hint 2.** Bij de derde fout: reken `warmste` na. Met welk getal begint `hoogste`?
+- **Opdracht 6, hint 1.** Kies een regel die rekent. Welke kleine verandering geeft toch een getal?

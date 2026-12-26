@@ -9,7 +9,7 @@ layout: cover
 
 # Fouten zoeken
 
-Debuggen: soorten fouten en een aanpak
+Je programma doet raar. Waar begin je?
 
 <!--
 VOORAF. Les D2.2. Vorige les: code lezen (D2.1). Volgende les: testen (D2.3).
@@ -45,7 +45,7 @@ Tweede vraag mondeling, uit D1.13 (een eerdere unit): "Een lijst heeft vier elem
 
 ---
 
-# Drie keer hetzelfde programma, drie keer kapot
+# Dit programma werkt. Drie versies niet.
 
 ```python
 cijfers = [7, 5, 9]
@@ -56,7 +56,7 @@ print("Som:", totaal)
 print("Gemiddelde:", totaal / len(cijfers))
 ```
 
-Zo hoort het: `Som: 21` en `Gemiddelde: 7.0`. Werkblad, opdracht Ontdekken.
+Zo hoort het: `Som: 21` en `Gemiddelde: 7.0`. Werkblad, Ontdekken: doe vraag a met je buur.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Dit programma werkt. Op het werkblad staan drie versies waarin telkens één regel is veranderd.
@@ -108,9 +108,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Benoemen: syntaxfout, uitvoeringsfout of denkfout
-- Aanwijzen: de foutregel in een melding
-- Opsporen: denkfout met prints in vijf stappen
+- Drie soorten fouten uit elkaar houden
+- In een melding de foutregel aanwijzen
+- Een denkfout zoeken met prints
 
 </Stagger>
 
@@ -204,7 +204,7 @@ const stappenR = [
 <!--
 UITLEG stap 2 en VOORDOEN (0:15 tot 0:20). Eén nieuw idee: een melding met meerdere blokken is het spoor van aanroepen. Onderaan staat wat en waar, daarboven wie er aanriep.
 Vóór de eerste klik: "Welke soort fout?" Er staat Sam 7.0 boven de melding: het programma is gestart. Een uitvoeringsfout.
-Eén klik per denkstap, de zinnen staan onder het beeld en in het lesplan.
+Eén klik per denkstap. Ik lees elke zin onder het beeld hardop voor.
 Bij klik 1 zeg ik erbij: "In D1.1 zocht je eerst het regelnummer. Hier staan er drie. Daarom begin ik bij de laatste regel."
 Na klik 2 vraag ik: "Is regel 5 fout?" Laat de klas twijfelen. Regel 5 is een prima regel; hij kreeg een lege lijst.
 Na klik 4: "De plek waar het stukgaat is niet altijd de plek waar de fout zit. De melding geeft je het spoor terug." Dit zijn de bladwijzers uit D1.10, nu door Python zelf opgeschreven.
@@ -278,7 +278,7 @@ const stappenE = [
 <!--
 UITLEG stap 3 en VOORDOEN, hardop denken (0:22 tot 0:29). Eén nieuw idee: een denkfout zoek je niet door te staren. Je perkt in: een print halverwege vertelt je in welke helft de fout zit.
 De eis: het eindcijfer is het gemiddelde van je cijfers, waarbij het laagste cijfer niet meetelt.
-Eén klik per denkstap; de zinnen staan onder het beeld en in het lesplan.
+Eén klik per denkstap. Ik lees elke zin onder het beeld hardop voor.
 Klik 1, naspelen: de fout opnieuw laten gebeuren met een kleine invoer die ik uit mijn hoofd kan narekenen. (In D1 was naspelen een programma op het bord uitvoeren; hier is het de naam van stap 1.) Zonder verwachte uitkomst weet ik niet eens dat het fout is.
 Ik loop de code regel voor regel na en zeg de waarden hardop. Haakt de klas af, dan ga ik terug naar de vorige klik en laat ik een leerling de verwachte waarde narekenen.
 Vóór klik 3: "Wat komt er uit de print?" De klas zegt het, dan klik ik. Eerst voorspellen, dan kijken. De klas let op welke regels in één keer wegvallen.
@@ -315,7 +315,7 @@ Werkblad, opdracht 1. Noor heeft de prints al gezet.
 
 - Schrijf bij elke print wat je verwacht
 - Streep weg wat bewezen goed is
-- Schrijf je vermoeden op met want
+- Schrijf je vermoeden op met "want"
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -337,13 +337,13 @@ Heeft minder dan 80% het goed, dan lopen we de drie prints samen na op het bord 
 # Nu jij: zoek zelf de fout
 
 - Eerst 1d tot en met 1f
-- Havo: 2, dan 3a t/m 3d
-- Vwo: 3a t/m 3d, dan 4
-- Eerste twee minuten: geen hulp
+- Havo: 2, dan 3a tot en met 3d
+- Vwo: 3a tot en met 3d, dan 4
+- Twee minuten alleen, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Vast? Eerst je buur, dan ik. Klaar? Opdracht 6.
+Klaar? Opdracht 6. Thuis havo: 3e, 3f en 4a tot en met 4d. Thuis vwo: 3e, 3f, 5 en de rest van 4.
 
 </div>
 
@@ -360,7 +360,7 @@ Huiswerk: havo opdracht 3e en 3f en opdracht 4a tot en met 4d (computer). Vwo op
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
 ```text
 Traceback (most recent call last):

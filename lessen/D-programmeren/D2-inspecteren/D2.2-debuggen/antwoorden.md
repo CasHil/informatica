@@ -177,6 +177,8 @@ De melding bij fout 2 heeft twee blokken: regel 15 (de aanroep) en regel 5 (waar
 
 (I) Eigen werk. Goede verstopplekken: de startwaarde van `totaal`, het teken in `totaal + cijfer`, of het teken in `totaal / len(cijfers)`. Let bij het nabespreken op het logboek: is er bij elke print vooraf een verwachting opgeschreven?
 
+Ja, een fout kan bij `[7, 5, 9]` onzichtbaar zijn. Verander `len(cijfers)` in `3`: het gemiddelde blijft `7.0`. Bij `[6, 8]` komt er `4.666666666666667` in plaats van `7.0`.
+
 ## Controlevragen op de slides
 
 | Slide | Vraag | Antwoord |

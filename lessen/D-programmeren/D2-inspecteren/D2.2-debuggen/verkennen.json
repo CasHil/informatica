@@ -4,7 +4,7 @@
     "dia": 9,
     "slug": "een-foutmelding-lezen",
     "titel": "Een foutmelding lezen",
-    "intro": "Links staat een programma, rechts de foutmelding die het geeft. Onderaan de melding staat wat er misging, erboven welke aanroepen eraan voorafgingen. Klik op **Volgende** en lees de melding van onder naar boven.",
+    "intro": "Waar zit de fout als een melding drie regelnummers noemt? Links staat het programma, rechts de melding. Klik op **Start** en volg de regels.",
     "begrippen": [
       {
         "term": "Traceback",
@@ -40,7 +40,7 @@
     "dia": 11,
     "slug": "een-denkfout-opsporen",
     "titel": "Een denkfout opsporen",
-    "intro": "Deze functie moet het eindcijfer berekenen zonder het laagste cijfer, maar geeft een verkeerd antwoord zonder foutmelding. Zo'n denkfout zoek je in vijf vaste stappen. Klik op **Volgende** en volg de stappen bovenin.",
+    "intro": "Hoe vind je een fout zonder foutmelding? Dit eindcijfer telt het laagste cijfer niet mee, maar klopt niet. Klik op **Start** en volg de vijf stappen.",
     "begrippen": [
       {
         "term": "Denkfout",
@@ -76,7 +76,7 @@
     "slug": "drie-soorten-fouten",
     "titel": "Drie soorten fouten",
     "stappen": 4,
-    "intro": "Een programma kan op drie momenten misgaan: voordat het start, onderweg of pas bij het resultaat. Bovenaan staat de weg van code naar resultaat, daaronder drie voorbeelden. Klik op **Volgende** en kijk waar elke fout opvalt.",
+    "intro": "Wanneer merk je dat een programma fout is? Bovenaan zie je de weg naar het resultaat. Klik op **Start** en kijk waar elke fout opvalt.",
     "begrippen": [
       {
         "term": "Syntaxfout",
