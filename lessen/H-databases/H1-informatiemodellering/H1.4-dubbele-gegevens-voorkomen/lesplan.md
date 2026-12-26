@@ -58,7 +58,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 14: 5 minuten, en
 - B (14): de leerling denkt aan de grote lijst uit C5.1.
 - D (24): de leerling telt alle cijfers.
 
-Vraag daarna mondeling, uit C5.4: "Hoe zet je twee tabellen weer samen in een zoekopdracht?" (met `JOIN ... ON`). Dat heb je straks nodig bij het teruglezen. Zeg dan: "Vorige les eindigde met de vraag hoe je voorkomt dat een feit op twee plekken staat. Vandaag zien jullie zelf wat er misgaat."
+Vraag daarna mondeling, uit C5.4 (tabellen combineren met JOIN): "Hoe zet je twee tabellen weer samen in een zoekopdracht?" (met `JOIN ... ON`). Dat heb je straks nodig bij het teruglezen. Zeg dan: "Vorige les eindigde met de vraag hoe je voorkomt dat een feit op twee plekken staat. Vandaag zien jullie zelf wat er misgaat."
 
 ## Uitleg in kleine stappen
 
@@ -93,15 +93,7 @@ Vraag: "Alle drie komen door hetzelfde. Waardoor?" Een leerling zegt dat verschi
 
 **Slide 14, 5 minuten.** De pizzeria: `bestellingen(bestel_id, klant, adres, pizza, prijs)`. Zeg vooraf: "Hier komt elke naam maar één keer voor. In het echt kies je een nummer." Eén klik per denkstap, steeds met de zin "de ... van de bestelling".
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Waar gaat één rij over? Over één bestelling. `bestel_id` is voor elke rij anders: dat is de sleutel." |
-| 2 | "De klant van de bestelling. Klinkt goed, dus klant blijft." |
-| 3 | "Het adres van de bestelling? Nee, het adres van de klant. Noor staat er drie keer met Kerkstraat 4." |
-| 4 | "De pizza van de bestelling. Klinkt goed, blijft." |
-| 5 | "De prijs van de bestelling? Nee, de prijs van de pizza. Margherita staat er drie keer met 9." |
-| 6 | "Drie dingen: bestelling, klant, pizza. Elk een eigen tabel." |
-| 7 | "Kan ik bestelling 3 nog teruglezen? Noor, Salami. Adres Kerkstraat 4, prijs 11. Niets kwijt, niets dubbel." |
+De zinnen per klik staan in de notities.
 
 Vraagt een leerling naar twee klanten met dezelfde naam: "Goed gezien. Dat los je op met een nummer, zoals in H1.5."
 
@@ -136,7 +128,7 @@ Wat een fout antwoord betekent:
 
 - Havo: opdracht 3 en 4. Vwo: opdracht 3 en 6a tot en met 6c.
 - De eerste twee minuten werkt iedereen alleen. Hulp: eerst je buur, dan de docent.
-- Klaar: opdracht 5.
+- Klaar: opdracht 5, dan 8. Wat af is, kijk je rondlopend na; er komt geen cijfer.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -146,6 +138,7 @@ Wat een fout antwoord betekent:
 | 6a tot en met 6c | Wat bepaalt wat? | niet | in de les | 6 |
 | 6d en 6e | Normaalvormen | niet | thuis | |
 | 7 | Soms mag het dubbel | thuis | thuis | |
+| 8 | Extra: goed geknipt? | als je klaar bent | als je klaar bent | 5 |
 
 **Huiswerk.** Havo: opdracht 5 en 7, ongeveer 15 minuten. Vwo: opdracht 4, 6d, 6e en 7, ongeveer 25 minuten. Wie opdracht 3 niet af heeft, maakt 3e en 3f thuis.
 
@@ -167,7 +160,7 @@ Na de les: vraag 2 goed … %, `patiënt` weggehaald … %, `kamer` laten staan 
 
 - **Havo:** de test en het splitsen (opdracht 3 en 4).
 - **Vwo:** opdracht 6: pijlen tussen kolommen en de namen eerste, tweede en derde normaalvorm. Een kolom die van een deel van een sleutel van twee kolommen afhangt (6d) is nieuw.
-- **Sneller klaar:** opdracht 5, met 5e: de tabellen van H1.3 controleren.
+- **Sneller klaar:** opdracht 5 (5e controleert de tabellen van H1.3), dan opdracht 8.
 - **Meer steun nodig:** opdracht 3a tot en met 3c samen, kolom voor kolom met de test.
 
 ## Misconcepties
@@ -184,6 +177,7 @@ Na de les: vraag 2 goed … %, `patiënt` weggehaald … %, `kamer` laten staan 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, potloden, briefjes voor het exit-ticket. Er zijn geen computers nodig.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3.
+- Per leerling een wisbordje met stift, een potlood en een briefje voor het exit-ticket.
+- Er zijn geen computers nodig.
 - De namen eerste, tweede en derde normaalvorm (Codd, jaren 70) komen uit de databasetheorie; het examenprogramma zegt alleen "een informatiemodel opstellen". Kijk na welke woorden jouw schoolboek gebruikt.

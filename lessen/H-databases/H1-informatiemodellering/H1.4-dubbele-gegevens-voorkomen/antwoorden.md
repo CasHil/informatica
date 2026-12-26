@@ -145,6 +145,12 @@ Wie `deelnemer` en `activiteit` samen als sleutel kiest, heeft het ook goed: dat
 
 **c.** `SELECT lid_id, COUNT(*) FROM uitleningen GROUP BY lid_id;` Met de tien uitleningen uit opdracht 1 (Sam = 1, Noor = 2, Daan = 3, Yara = 4, Ravi = 5) geeft dat (1, 3), (2, 2), (3, 2), (4, 2) en (5, 1).
 
+## Opdracht 8 (extra)
+
+**a.** (I) Nee. Bezoek 4 is van Sam op 2026-10-01. Sam heeft twee dieren, Bobbel en Pip, dus je weet niet welke kwam. In de lijst stond het wel: Pip. Bij het knippen is de koppeling tussen bezoek en dier verloren gegaan.
+
+**b.** (I) Lees na het knippen elke rij van de oude lijst terug uit de nieuwe tabellen. Elke verwijzing moet precies één rij aanwijzen: `bezoeken` moet dus naar `dier` verwijzen, niet naar `eigenaar`.
+
 ## Exit-ticket
 
 1. Doel 1. Twee van: wijzigen (je vergeet een plek en de gegevens spreken elkaar tegen), toevoegen (je moet iets verzinnen om een rij te maken) en verwijderen (je raakt een gegeven kwijt dat je wilde houden). Fout: alleen het woord "dubbel" zonder fout, of "het kost ruimte".

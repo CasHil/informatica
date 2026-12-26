@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema H Databases, subdomein H1 Informatiemodel
 layout: cover
 ---
 
-# Eén feit, één plek
+# Normaliseren: dubbele gegevens voorkomen
 
-Dubbele gegevens voorkomen
+Eén feit, één plek
 
 <!--
 Les H1.4. Vorige les: H1.3 (van model naar tabellen). Volgende les: H1.5 (een database bouwen met SQL).
@@ -22,7 +22,7 @@ clicks: 1
 
 # Sam verhuist. Hoeveel rijen pas je aan?
 
-In de schooldatabase die je kent. Sam staat in leerlingen en heeft vier cijfers.
+Denk aan de schooldatabase. Sam staat in leerlingen en heeft vier cijfers.
 
 <Keuze :opties="['4', '14', '1', '24']" :goed="2" />
 
@@ -44,6 +44,8 @@ import { lijst } from './bieb'
 </script>
 
 <SplitsSpoor :tabel="lijst" />
+
+Maak opdracht 1a tot en met 1c.
 
 <!--
 ONTDEKKEN (0:03 tot 0:08). Werkblad opdracht 1, in tweetallen, vier minuten. De bieb van school houdt de uitleningen bij in één lijst.
@@ -127,9 +129,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: de fout bij wijzigen, toevoegen, verwijderen
-- Bepalen: bij elke kolom het ding noemen
-- Splitsen: tabellen opschrijven, een rij teruglezen
+- Voorspellen wat er misgaat bij dubbele gegevens
+- Zeggen bij welk ding elke kolom hoort
+- Een lijst knippen in tabellen en teruglezen
 
 </Stagger>
 
@@ -225,7 +227,7 @@ Heeft minder dan 80% het goed, dan laat ik de tabel van slide 10 opnieuw zien en
 layout: default
 ---
 
-# Een kolom hoort bij het ding dat ze beschrijft
+# Bij welk ding hoort een kolom?
 
 1. Waar gaat één rij over?
 2. Test elke kolom: de ... van de ...
@@ -264,7 +266,7 @@ Heeft minder dan 80% het goed, dan testen we samen nog één kolom: "de mentor v
 clicks: 7
 ---
 
-# Ik doe voor: pizzabestellingen
+# Voorbeeld: pizzabestellingen
 
 <script setup lang="ts">
 import { pizza, pizzaTabellen } from './bieb'
@@ -292,14 +294,14 @@ Klik 4: "De pizza van de bestelling. Klinkt goed. Blijft."
 Klik 5: "De prijs van de bestelling? Nee, de prijs van de pizza. Margherita staat drie keer met 9. Hoort ook ergens anders."
 Klik 6: "Dus drie dingen: bestelling, klant, pizza. Elk een eigen tabel. De klant krijgt zijn adres, de pizza zijn prijs, en de bestelling houdt klant en pizza als verwijzing."
 Klik 7: "Nu controleer ik: kan ik bestelling 3 nog helemaal teruglezen? Noor, pizza Salami. Adres uit klanten: Kerkstraat 4. Prijs uit pizzas: 11. Niets verloren, niets dubbel."
-Bij klik 7 laat ik de klas de controle meezeggen. Ik gebruik hier geen nummers als sleutel voor klant en pizza en geen klanten met dezelfde naam. Vooraf zeg ik: "Hier is elke naam maar één keer te vinden. In het echt kies je een nummer, zoals in H1.2." De bieb krijgt het nummer op slide 5.
+Bij klik 7 laat ik de klas de controle meezeggen. Ik gebruik hier geen nummers als sleutel voor klant en pizza en geen klanten met dezelfde naam. Vooraf zeg ik: "Hier is elke naam maar één keer te vinden. In het echt kies je een nummer, zoals in H1.2." De bieb kreeg op slide 5 al nummers.
 -->
 
 ---
 clicks: 2
 ---
 
-# Wij doen: de sportclub
+# Samen: de sportclub
 
 <script setup lang="ts">
 import { sportclub, sportTabellen } from './bieb'
@@ -324,9 +326,9 @@ Ter controle lopen we inschrijving 5 samen na: welke inschrijving hoort bij welk
 clicks: 1
 ---
 
-# Jij doet: concertkaartjes
+# Concertkaartjes: welke tabellen?
 
-Een kaartje heeft: kaart, bezoeker, adres, concert, datum. Welke tabellen?
+Een kaartje heeft: kaart, bezoeker, adres, concert, datum.
 
 <Keuze :opties="['<span style=&quot;font-size:0.72em;line-height:1.2;display:inline-block&quot;>kaartjes(kaart, bezoeker, adres, concert)<br>concerten(concert, datum)</span>', '<span style=&quot;font-size:0.72em;line-height:1.2;display:inline-block&quot;>bezoekers(bezoeker, adres, concert, datum)<br>kaartjes(kaart, bezoeker)</span>', '<span style=&quot;font-size:0.72em;line-height:1.2;display:inline-block&quot;>kaartjes(kaart, bezoeker, concert)<br>bezoekers(bezoeker, adres)<br>concerten(concert, datum)</span>', '<span style=&quot;font-size:0.72em;line-height:1.2;display:inline-block&quot;>kaartjes(kaart)<br>bezoekers(bezoeker, adres)<br>concerten(concert, datum)</span>']" :goed="2" />
 
@@ -341,24 +343,20 @@ Controle 4b, mondeling: "Ik haal de kolom mentor uit de uitleenlijst, zodat hij 
 
 ---
 
-# Nu jij: werk alleen verder op het werkblad
+# Nu jij: werk alleen verder
 
-- Havo: 3 en 4
-- Vwo: 3 en 6a tot en met 6c
-- Eerste twee minuten zonder hulp
+- Havo: 3 en 4. Vwo: 3 en 6a-c
+- Eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
+- Klaar? Opdracht 5, dan 8
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Lastig? Begin met 3a tot en met 3c. Klaar? Opdracht 5. Ik kijk mee.
-
-</div>
+Thuis havo: 5 en 7. Thuis vwo: 4, 6d, 6e en 7.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 3 met de klas.
-Ik zeg wat op de slide staat: de route, de eerste twee minuten zonder hulp, de timer, hulp (eerst de buur, dan ik) en klaar (opdracht 5). Wat niet af is, is huiswerk.
+Ik zeg wat op de slide staat: de route, de eerste twee minuten zonder hulp, de timer, hulp (eerst de buur, dan ik) en klaar (opdracht 5, dan 8). Wat niet af is, is huiswerk.
 Wie bij controle 3 of 4 een fout antwoord had, werkt eerst met mij aan opdracht 3a tot en met 3c.
 Tijd: havo opdracht 3 in 7 minuten en opdracht 4 in 4. Vwo opdracht 3 in 5 en opdracht 6a tot en met 6c in 6. Ze werken op papier, zonder computer.
 Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter hadden en vraag "Hoe controleer je dat je niets kwijt bent?" of "Wat is je volgende stap?".
@@ -370,7 +368,7 @@ Huiswerk: havo opdracht 5 en 7, vwo opdracht 4, 6d, 6e en 7.
 # Wat neem je mee uit deze les?
 
 1. Noem twee fouten van dubbele gegevens
-2. Welke kolom hoort niet thuis? Waar zet je hem?
+2. Welke kolom hoort niet in `afspraken`? Waar dan wel?
 3. Wat snap je nog niet helemaal?
 
 `afspraken(afspraak, patiënt, tandarts, kamer)`
