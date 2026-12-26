@@ -263,7 +263,7 @@ Voor de docent: dit is in het klein wat een csv-bestand is. De `csv`-module en d
 
 ## Opdracht 7
 
-(I) Eén mogelijke oplossing:
+**a.** (I) Eén mogelijke oplossing:
 
 ```python
 def lees_lijst():
@@ -300,6 +300,17 @@ print("Bewaard:", len(producten), "producten.")
 De twee regels met `"a"` in `lees_lijst` zorgen dat het bestand bestaat, zoals in opdracht 3d.
 
 Dit is het hele patroon van de les in één programma: teruglezen bij de start, werken in het geheugen, opschrijven voor het stopt.
+
+**b.** (I) Nee, het product is weg. Ctrl + C stopt het programma vóór de regel met `schrijf_lijst`. Oplossing: bewaar meteen na elke verandering.
+
+```python
+    elif keuze == "n":
+        producten.append(input("Wat moet erbij? "))
+        schrijf_lijst(producten)
+    elif keuze == "w":
+        producten = []
+        schrijf_lijst(producten)
+```
 
 ## Exit-ticket
 

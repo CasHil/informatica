@@ -10,9 +10,9 @@ Sam schrijft in het gastenboek, het programma stopt en Noor start het opnieuw. S
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.17 Structuren in elkaar: een lijst van dictionaries |
-| **Volgende les** | D1.19 Een groot probleem opdelen |
-| **Voorkennis** | een lijst maken, `append`, `len`, een element opvragen met zijn index (D1.13); met `for` door een lijst lopen (D1.14); een tekst is een rij tekens met een lengte, een tekst kun je niet veranderen, en een methode van tekst (`lower()`, `upper()`) geeft een nieuwe tekst terug (D1.15); `in` als vraag met True of False als antwoord (D1.16, alleen in opdracht 3c); teksten aan elkaar plakken met `+`, `int()` en `str()` (D1.3); een blok is ingesprongen en begint na een dubbele punt (D1.5); variabelen als vakjes in het geheugen (D1.2); het kader van een functie verdwijnt als de functie klaar is (D1.12); een lijst van dictionaries (D1.17, alleen in opdracht 6) |
+| **Vorige les** | D1.17 Een lijst van dictionaries |
+| **Volgende les** | D1.19 Een groot programma opdelen in functies |
+| **Voorkennis** | een lijst maken, `append`, `len`, een element opvragen met zijn index (D1.13); met `for` door een lijst lopen (D1.14); een tekst is een rij tekens met een lengte, een tekst kun je niet veranderen, en een methode van tekst (`lower()`, `upper()`) geeft een nieuwe tekst terug (D1.15); `in` als vraag met True of False als antwoord (D1.16, alleen in opdracht 3d); teksten aan elkaar plakken met `+`, `int()` en `str()` (D1.3); een blok is ingesprongen en begint na een dubbele punt (D1.5); variabelen als vakjes in het geheugen (D1.2); het kader van een functie verdwijnt als de functie klaar is (D1.12); een lijst van dictionaries (D1.17, alleen in opdracht 6) |
 
 ## Leerdoelen
 
@@ -21,8 +21,6 @@ Aan het eind van de les kan de leerling:
 1. **uitleggen** waarom gegevens in variabelen verdwijnen als het programma stopt, en gegevens in een bestand niet (begrijpen). Je laat het zien in twee zinnen.
 2. een tekstbestand regel voor regel **lezen** met `with open(...)` en een `for`-lus, en de regels zonder regeleinde in een lijst zetten met `strip()` (toepassen). Je laat het zien door op te schrijven wat er in de lijst zit.
 3. tekst naar een bestand **schrijven** met de modus `"w"` of `"a"` en `write`, met `\n` aan het eind van elke regel (toepassen). Je laat het zien door op te schrijven wat er daarna in het bestand staat.
-
-De doelen komen op slide 6, na de ontdekking: de klas ziet eerst dat het gastenboek alles vergeet en bedenkt zelf dat een programma moet opschrijven en teruglezen.
 
 Vaste woorden: het **geheugen** (tijdelijk) tegenover de **schijf** (blijvend), een **tekstbestand** met **regels**, het **regeleinde** (`\n`) en de **modus** (`"w"` of `"a"`; zonder modus is het lezen). Zeg "het bestand openen" en "het bestand sluiten".
 
@@ -45,7 +43,7 @@ Vaste woorden: het **geheugen** (tijdelijk) tegenover de **schijf** (blijvend), 
 
 Het langste stuk uitleg achter elkaar is 8 minuten (slide 7 en 8), met een voorspelling op het wisbordje erin.
 
-> **Loopt de les uit?** Klik op slide 8 de derde regel (klik 8 tot en met 10) vlot door en doe 1b klassikaal. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt 2a tot en met 2c, vwo 3a. Sla slide 11 en het exit-ticket nooit over: wie `"w"` en `"a"` niet kent, wist thuis zijn eigen bestand.
+> **Loopt de les uit?** Klik op slide 8 de derde naam (klik 8 tot en met 10) vlot door en doe 1b klassikaal. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt 2a tot en met 2c, vwo 5a en 5b. Sla slide 11 en het exit-ticket nooit over: wie `"w"` en `"a"` niet kent, wist thuis zijn eigen bestand.
 
 ## Voorkennis activeren
 
@@ -54,9 +52,11 @@ Het langste stuk uitleg achter elkaar is 8 minuten (slide 7 en 8), met een voors
 - Goed: A (Sam, Noor, Daan).
 - B (Sam, Noor): denkt dat `append` de lijst niet verandert.
 - C (alleen Daan): denkt dat `append` de lijst vervangt.
-- D (fout): twijfelt aan `for` over een lijst.
+- D (een foutmelding): twijfelt aan `for` over een lijst.
 
 Vraag daarna: "Waar staan Sam, Noor en Daan terwijl het programma loopt?" In het geheugen, in het vakje `namen`. Die vraag heb je op slide 3 nodig.
+
+Daarna mondeling, uit S.2: "Waarom moest het stappenplan voor de robot zo precies zijn?" Een computer doet wat er staat, niet wat je bedoelt.
 
 ## Uitleg in kleine stappen
 
@@ -79,7 +79,7 @@ Zeg bij stap 1 één zin over `encoding="utf-8"`: "Dit zet je er altijd bij, dan
 5. Slide 4: "Een spel onthoudt je highscore, ook als je telefoon uit is geweest. Hoe?" Tweetallen, één minuut: wat doet het spel vóór het stopt, en wat bij de start? Vraag wie "opslaan" schrijft: "Waar dan?" Klik.
 6. Slide 5: het geheugen is tijdelijk, een bestand blijft.
 
-**Verbinding:** op slide 4 leg je het bestand naast een agenda: wat je opschrijft, staat er morgen nog. Op slide 8 leg je `strip()` naast `lower()` uit D1.15: een methode die een nieuwe tekst teruggeeft.
+**Verbinding:** op slide 4 leg je het bestand naast een agenda: wat je opschrijft, staat er morgen nog. Op slide 8 leg je `strip()` naast `lower()` uit D1.15 (tekst doorlopen, teken voor teken): een methode die een nieuwe tekst teruggeeft.
 
 ## Voordoen (hardop denken)
 
@@ -87,48 +87,25 @@ Op slide 7, 8, 10 en 11 staat het programma, met daaronder het bestand op de sch
 
 **Slide 7, 4 minuten: lezen.** In het bestand staan Sam, Noor en Daan. Lees regel 1 voor als een zin: "Met het bestand gasten.txt open, onder de naam bestand." Laat dan de uitvoer voorspellen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Er staat geen modus bij, dus ik ga lezen. Binnen dit blok heet het bestand: bestand." |
-| 2 | "`for` loopt door het bestand zoals door een lijst. Elke ronde krijgt `regel` de volgende regel." |
-| 3 | "Ik print de regel: Sam. Wat is er anders dan je voorspelde?" |
-| 4 tot 7 | "De volgende regel: Noor, weer met een lege regel eronder." De klas zegt Daan voor. |
-| 8 | "De regels zijn op. Na het blok sluit `with` het bestand vanzelf." |
+De zinnen per klik staan in de notities.
 
 Zeg over de lege regels: "Onthoud ze. Daar is de volgende slide voor."
 
 **Slide 8, 4 minuten: het regeleinde.** Vraag eerst: "Waar kwamen de lege regels vandaan?" Laat een paar leerlingen gokken.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Nu zie je wat er echt in het bestand staat: achter elke regel `\n`. In een teksteditor zie je dat teken niet." |
-| 2 | "In `regel` zit Sam met `\n` erachter: vier tekens. Net als de spatie in D1.15: je ziet hem niet, maar hij telt mee. En `print` zet zelf ook een Enter: samen een lege regel." |
-| 3 | "`strip()` is een methode, net als `lower()`. Hij geeft de tekst zonder regeleinde terug. Daarom staat er `naam =` voor." |
-| 4 | "Ik print `naam`: geen lege regel meer." |
-| 5 tot 10 | De klas zegt bij elke klik wat er in het vakje komt. |
+De zinnen per klik staan in de notities.
 
 Zeg na klik 10: "Bij lezen schrijf je bijna altijd `regel.strip()`."
 
 **Slide 10, 4 minuten: schrijven.** Het bestand bestaat nog niet.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Twee gasten in een lijst, in het geheugen. Het bestand bestaat nog niet." |
-| 2 | "`"w"` is van write. Het bestand bestaat niet, dus Python maakt het. Het is nog leeg." |
-| 3 en 4 | "`naam` is Sam. Wat schrijf ik? Sam plus `\n`. Anders dan `print` zet `write` zelf geen Enter." |
-| 5 en 6 | "Noor komt op een nieuwe regel, omdat er achter Sam een `\n` staat." |
-| 7 | "Na het blok sluit `with` het bestand. Nu staat alles op de schijf." |
+De zinnen per klik staan in de notities.
 
 Vraag na klik 4: "Wat gebeurt er als ik `+ "\n"` vergeet?" SamNoor op één regel. Zeg na klik 7: "Er kwam niets op het scherm. `write` schrijft naar het bestand, `print` naar het scherm."
 
 **Slide 11, 3 minuten: `"w"` of `"a"`.** In het bestand staan twee namen. Het programma schrijft Daan erbij met `"w"`. Laat eerst voorspellen wat er daarna in het bestand staat.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "`"w"` betekent: begin met een leeg bestand. Wat erin stond, is weg, meteen bij het openen." |
-| 2 | "Daan staat erin. Sam en Noor zijn we kwijt, zonder waarschuwing." |
-| 3 | "Opnieuw, met het oude bestand. Nu `"a"`, van append. Dat woord ken je van de lijst." |
-| 4 en 5 | "`"a"` laat staan wat er staat. Daan komt onder Noor." |
+De zinnen per klik staan in de notities.
 
 Vuistregel: "`"w"` als je de hele lijst opnieuw opschrijft. `"a"` als je er alleen iets bij zet."
 
@@ -142,17 +119,10 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 8 | Hoeveel tekens telt `"Sam\n"`? | 4 | 2 | Schrijf S, a, m en `\n` in vier vakjes op het bord |
 | 3 | 9 | `kleuren.txt` in een lijst lezen: wat print `len(kleuren), kleuren[1]`? | A (3 groen) | 2 | Speel het na op het bord, met een lijst die elke ronde groeit |
 | 4 | 11 | In `open("gasten.txt", "a")`: is `"gasten.txt"` de modus, ja of nee? | Nee | 3 | Wijs bestandsnaam en modus apart aan op slide 11 |
-| 5 | 12 | Met `"a"` achter rood: `write("groen")` en `write("blauw\n")`. Wat staat er in het bestand? | A (rood, groenblauw) | 3 | Slide 10, klik 3 tot en met 6; schrijf de tekens op het bord |
+| 5 | 12 | Met `"a"` achter `"rood\n"`: `write("groen")` en `write("blauw\n")`. Wat staat er in het bestand? | A (rood, groenblauw) | 3 | Slide 10, klik 3 tot en met 6; schrijf de tekens op het bord |
 | 6 | 13 | Werkblad 1c: wat staat er in het bestand? | brood, thee | 2 en 3 | Doe 1c samen op het bord |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, Ja: de leerling ziet het verschil niet tussen tijdelijk geheugen en een blijvend bestand op de schijf.
-- Moment 2, 3: de leerling telt `\n` niet mee als teken. 5: de leerling telt `\` en `n` als twee tekens.
-- Moment 3, B (3 rood): telt vanaf 1. C (1 groen): denkt dat het hele bestand één element wordt. D (fout): denkt dat de lijst na het blok van `with` weg is; alleen het bestand gaat dicht.
-- Moment 4, Ja: de leerling verwart de bestandsnaam met de modus (`"w"` of `"a"`).
-- Moment 5, B (drie regels): denkt dat `write` zelf een regeleinde zet. C (alleen groenblauw): verwart `"a"` met `"w"`. D (alles op één regel): vergeet dat er achter rood al `\n` stond.
-- Moment 6, zeven regels: denkt dat `"w"` erachter schrijft. Brood en melk: telt vanaf 1. `broodthee`: ziet de `+ "\n"` niet.
+Wat een fout antwoord betekent, staat in de notities.
 
 **Slide 13, 6 minuten: werkblad opdracht 1.** Op papier.
 
@@ -166,21 +136,25 @@ Wat een fout antwoord betekent:
 
 Zeg vooraf: "Bewaar je programma eerst in je eigen map. Het tekstbestand komt in dezelfde map."
 
-De slide zegt het al: havo maakt opdracht 2, dan 3a; vwo opdracht 3a, dan 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
+Havo maakt opdracht 2a tot en met 2c en 3a; vwo 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | De boodschappenlijst (op papier) | samen | samen |
-| 2 | vastzetting | Een bestand maken, bekijken, `"w"` en `"a"` uitproberen | in de les | overslaan |
-| 3a en 3b | vastzetting | Het gastenboek testen en aanpassen zodat het onthoudt | in de les | in de les |
-| 3c en 3d | verdieping | Nummers erbij, geen dubbele namen | huiswerk | overslaan |
+| 2a tot 2c | vastzetting | Een bestand maken, `"w"` en `"a"` uitproberen | in de les | overslaan |
+| 2d en 2e | vastzetting | Het regeleinde weghalen en het bestand lezen | huiswerk | overslaan |
+| 3a | vastzetting | Het gastenboek aanpassen zodat het onthoudt | in de les | overslaan |
+| 3b en 3c | verdieping | De modus uitleggen, nummers erbij | huiswerk | overslaan |
+| 3d | verdieping | Geen dubbele namen | extra | overslaan |
 | 4 | vastzetting | Vijf vragen over een bestand (op papier) | huiswerk | huiswerk |
 | 5a tot 5c | verdieping | Een highscore lezen en schrijven | overslaan | in de les |
 | 5d en 5e | verdieping | Waarom `str()`, en waarom `"w"` | overslaan | huiswerk |
 | 6 | verdieping | Een tabel inlezen als lijst van dictionaries | overslaan | huiswerk |
 | 7 | synthese | Een boodschappenlijst met een menu | extra | extra |
 
-Huiswerk havo is ongeveer 25 minuten, vwo ongeveer 30 minuten. Wie bij moment 5 of 6 fout had, maakt eerst met jou havo 2a of vwo 3a. Loop ook eerst langs wie bij het exit-ticket van D1.17 de lus fout had.
+Wat van de route niet af is, komt bij het huiswerk.
+
+Huiswerk havo is 2d, 2e, 3b, 3c en 4, ongeveer 25 minuten; vwo 4, 5d, 5e en 6, ongeveer 30 minuten. Wie thuis geen computer heeft, maakt opdracht 4 en schrijft de andere programma's op papier. Wie bij moment 5 of 6 fout had, maakt eerst met jou havo 2a of vwo 3a. Loop ook eerst langs wie bij het exit-ticket van D1.17 (een lijst van dictionaries) de lus fout had. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad.
 
 Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 5). Wat je vaak ziet:
 
@@ -226,7 +200,8 @@ Na de les: vraag 1 goed … %. Vraag 2: `["kat", "hond"]` … %, met regeleinde 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
+- Deel het werkblad pas uit bij slide 13.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes.
 - Een computer met Python (bijvoorbeeld Thonny) per leerling voor opdracht 2, 3, 5, 6 en 7. Opdracht 1 en 4 zijn op papier.
 - Een teksteditor om een `.txt`-bestand te openen en te maken (Kladblok, Teksteditor of Thonny), geen Word.
 - Test vooraf op een leerlingcomputer waar het bestand terechtkomt: bewaar een programma in een map en laat het een bestand schrijven. In Thonny komt het in de map van het programma. Een programma dat niet bewaard is, schrijft naar een map die leerlingen niet terugvinden. In een Python-omgeving in de browser werken bestanden soms niet; gebruik dan een geïnstalleerde Python.
