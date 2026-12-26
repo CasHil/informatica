@@ -12,7 +12,7 @@ layout: cover
 Is B echt beter?
 
 <!--
-Les O2.4 (alleen vwo). Vorige les in het thema: O2.3 Van testresultaten naar verbeterpunten.
+Les O2.4 (alleen vwo). Vorige les: O3.3. Deze les bouwt voort op O2.3 Van testresultaten naar verbeterpunten.
 Klaarleggen: per tweetal een dobbelsteen (of een dobbelsteen-app op de telefoon, als de school dat toestaat), wisbordjes en stiften, werkblad O2.4, exit-tickets.
 Zet schudtest.py en valsalarm.py klaar in de digitale leeromgeving; de code van allebei staat ook op het werkblad.
 Het bord is leeg: ik teken er straks een tabel met twee kolommen op.

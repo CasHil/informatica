@@ -32,7 +32,7 @@ Veelgemaakte fouten bij opdracht 2:
 
 **a.** (T1) Meestal 1 tot 10 van 200, gemiddeld ongeveer 5. Drie keer draaien geeft bijvoorbeeld 5, 2 en 6. Eén keer draaien duurt minder dan een seconde.
 
-**b.** (I) Ongeveer 1 op 40 tests (exact 2,7%) noemt B aangetoond beter, terwijl er niets verschilt. Bij 20 knoppen is de kans op minstens één vals alarm ongeveer 1 − 0,973²⁰ ≈ 42%. Een leerling hoeft de macht niet uit te rekenen: "bijna 1 op 2" of "20 × 2,5% = ongeveer een halve knop" is goed.
+**b.** (I) Ongeveer 1 op 40 tests (exact 2,7%) noemt B aangetoond beter, terwijl er niets verschilt. Bij 20 knoppen is de kans op minstens één vals alarm ongeveer 1 − 0,973²⁰ ≈ 42%. Met een eigen uitkomst bij a, bijvoorbeeld 5 van 200, komt er met de tip ongeveer 1 − 0,975²⁰ ≈ 40% uit. Dat is ook goed.
 
 **c.** (I) De zin zegt te veel. Wie 20 keer probeert, heeft een grote kans op een toevalstreffer (ongeveer 4 op 10): dan lijkt de beste van 20 aangetoond, ook als alle 20 gelijk zijn. Goed: "meerdere keren proberen vergroot de kans op een toevalstreffer; test de gekozen knop daarna opnieuw met nieuwe gebruikers".
 

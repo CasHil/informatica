@@ -96,6 +96,8 @@ print("vals alarm:", alarm, "van", TESTS)
 
 **b.** Een team test 20 nieuwe knoppen, elk tegen de oude knop. Geen enkele nieuwe knop is echt beter. Hoe groot is de kans dat toch minstens één knop aangetoond beter lijkt? Schrijf een schatting op. Gebruik je uitkomsten bij a: dat is de kans per knop, en het team probeert het 20 keer.
 
+Tip: reken eerst uit hoe groot de kans is dat het 20 keer goed gaat: (1 − kans per knop)^20.
+
 ...............................................................................................
 
 **c.** Het team kiest de beste van die 20 en zegt: "Deze knop is aangetoond beter." Schrijf op wat er mis is met die zin.

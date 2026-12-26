@@ -10,7 +10,7 @@ Twee knoppen die precies gelijk zijn, en toch wint de ene met 8 tegen 6. Tweetal
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | O2.3 Van testresultaten naar verbeterpunten |
+| **Vorige les** | O3.3 Eindopdracht: een interface met onderbouwing (deze les bouwt voort op O2.3) |
 | **Volgende les** | O1.5 Mentale modellen: wat verwacht de gebruiker? (ander onderwerp; deze les wordt daar niet hervat) |
 | **Voorkennis** | een meting (een getal dat een tweede waarnemer ook vindt) en "taak gelukt" als ja of nee per tester, geteld als "x van n" (O2.2); een controle bij de volgende test, de nieuwe versie tegenover de oude (O2.3); `for` met `range()` (D1.8); lijsten en `append` (D1.13); `import random` en `random.shuffle`, dat de lijst zelf verandert en niets teruggeeft (D1.21); de variabele `vaker = vaker + 1` als teller (D1.2, D1.14) |
 
@@ -84,14 +84,7 @@ Helpende vragen: "Wat had je geroepen als je alleen deze ronde had gezien?" en "
 
 **Slide 11, 4 minuten.** Eén klik per regel. Noem de waarden hardop. Haakt iemand af, ga dan terug naar slide 9 en doe één schudronde met de klas.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "28 enen en 12 nullen. Een één is een gebruiker bij wie het lukte. `[1] * 28` is een lijst met 28 enen; dat neem je gewoon aan." |
-| 2 | "`vaker` is mijn teller: hoe vaak geeft toeval minstens zo'n groot verschil als wij vonden?" |
-| 3 | "Duizend keer: schud de pot. De lijst verandert zelf, dus geen `pot =` ervoor." |
-| 4 | "De eerste 20 zijn versie A, de rest versie B. `sum` telt de enen." |
-| 5 | "Is B min A minstens 4? Dat was ons echte verschil, 16 min 12. Dan telt deze ronde mee." |
-| 6 | "Aan het eind deel ik door 1000. Dat is het deel van de rondes waarin toeval +4 of meer gaf." |
+De zinnen per klik staan in de notities.
 
 **Slide 12, 1 minuut.** Klik 0: tien rondes. "Is dit genoeg?" Klik 1: duizend rondes, 142 van de 1000. "Dit is de toevalskans: het deel van de schudrondes waarin toeval een even groot verschil geeft." Exact is het 15,0%; zelf draaien geeft ongeveer 0,12 tot 0,18.
 
