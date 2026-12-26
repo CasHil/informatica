@@ -129,12 +129,12 @@ Wat een fout antwoord betekent:
 - Moment 2b, ja: de leerling verwart capaciteit met wat er te doen is.
 - Moment 3, A: legt iets vast wat nog kan breken. B: de vorige taak is niet af. C: Dewi komt in P.10, niet midden in het bouwen.
 
-**Wij doen, slide 14.** Voor de groepen beginnen, maakt de klas samen een taak van een opmerking uit het voorbeeld: "Dewi typte '3 pakken' en het programma stopte." De klas schrijft op een wisbordje het werkwoord en het klaar-als. Help met een vraag: "Wat zie Tim op het scherm als dit af is?" Goed: bijvoorbeeld "Laat '3 pakken' toe als invoer. Klaar als '3 pakken' hetzelfde geeft als '3'."
+**Wij doen, slide 9, direct na controle 1.** De klas maakt samen een taak van een opmerking uit het voorbeeld: "Dewi typte '3 pakken' en het programma stopte." De klas schrijft op een wisbordje het werkwoord en het klaar-als. Help met een vraag: "Wat ziet Tim op het scherm als dit af is?" Goed: bijvoorbeeld "Laat '3 pakken' toe als invoer. Klaar als '3 pakken' hetzelfde geeft als '3'."
 
 **Mijlpaal 8a, het plan (slide 14).** Teken af als:
 
 1. elke taak een werkwoord, een eigenaar en een klaar-als heeft, en hoogstens 12 minuten is;
-2. de taken keer 1,5 zijn opgeteld, niet boven de capaciteit komen en minstens 5 minuten reserve overlaten;
+2. de taken keer 1,5 zijn opgeteld, niet boven de capaciteit komen, minstens 5 minuten reserve overlaten en niemand meer dan 20 minuten geven;
 3. wat afvalt op de lijst staat, met een reden over de gebruiker.
 
 **Mijlpaal 8b, een taak klaar (slide 16).**

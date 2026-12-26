@@ -10,7 +10,7 @@ Leg de feedbacklijst van de vorige les (de demo) ernaast. Opdracht 1, 2 en 4 doe
 
 > **Zo ziet een taak eruit.** Een taak begint met een werkwoord, heeft één eigenaar, een schatting van hoogstens 12 minuten en een **klaar-als** dat een ander kan zien. Niet: "Het menu verbeteren." Wel: "Zet 'gekocht' in het menu. Klaar als het menu 'levering (gekocht)' toont."
 
-Maak van elke opmerking die jullie in de vorige les kozen een taak. Is een taak meer dan 12 minuten, knip hem dan in twee.
+Verdeel de opmerkingen: ieder schrijft één taak. Maak van elke opmerking die jullie in de vorige les kozen een taak. Is een taak meer dan 12 minuten, knip hem dan in twee.
 
 | Nr op de feedbacklijst | Taak (begin met een werkwoord) | Klaar als | Eigenaar | Schatting (minuten) | Keer 1,5 (zie opdracht 2) |
 | --- | --- | --- | --- | --- | --- |
@@ -41,6 +41,8 @@ Aantal leden: ........  Capaciteit: ........ keer 20 = ........ bouwminuten
 | | | | |
 
 **c.** Hoeveel reserve houden jullie over? ........ minuten (minstens 5)
+
+Tel ook per persoon: niemand krijgt meer dan 20 minuten. Lukt dat niet? Knip een taak of laat er één liggen.
 
 **d.** (vwo) Welke taak moet af zijn voordat een andere kan beginnen? Schrijf de volgorde op.
 
@@ -109,6 +111,7 @@ Begin niet aan nieuwe functies: het plan is vol.
    - wat je liet liggen, komt bij "nu niet", met een reden;
    - een functiekaart die door een taak veranderde, pas je aan.
 3. Vul je logboek in: wat deed ik, wat deden de anderen, welke hulp of bron heb ik gebruikt?
+4. Vraag nu al twee testers voor P.10, liefst je echte gebruiker.
 
 ## Hints
 

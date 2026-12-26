@@ -54,7 +54,7 @@ Eigen antwoord. Goed: "De zoekfunctie bouwen we niet: er staan nu 80 producten, 
 Af als alle drie kloppen:
 
 1. Elke taak heeft een werkwoord, een eigenaar en een klaar-als dat je kunt zien, en de schatting is hoogstens 12 minuten.
-2. De opgetelde taken (keer 1,5) komen niet boven de capaciteit, en er is minstens 5 minuten reserve.
+2. De opgetelde taken (keer 1,5) komen niet boven de capaciteit, er is minstens 5 minuten reserve en niemand krijgt meer dan 20 minuten.
 3. Wat afvalt staat op de lijst, met een reden over de gebruiker. "Dat is te moeilijk" is geen reden; "De zoekfunctie helpt Dewi, maar het is een uur werk, en ze zoekt maar in 80 producten" wel.
 
 ## Mijlpaal 8b: een taak klaar

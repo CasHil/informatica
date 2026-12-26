@@ -146,6 +146,7 @@ CONTROLE 1 (0:09 tot 0:10). Wisbordjes, tegelijk omhoog.
 Goed is B: werkwoord, klein, en een klaar-als dat je ziet.
 Wie A kiest, is te vaag: er is geen klaar-als. Wie C kiest, schrijft een wens, geen taak: hoe zie je dat Dewi tevreden is? Wie D kiest, maakt het veel te groot: dat past niet in 20 minuten.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 8 en vraag ik bij elke optie: "Wanneer is dit klaar?"
+WIJ DOEN, meteen hierna: "Dewi typte '3 pakken' en het programma stopte." De klas schrijft op het wisbordje een werkwoord en een klaar-als.
 -->
 
 ---
@@ -216,7 +217,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 12 en zeg ik de vier s
 
 1. Maak van elke opmerking een taak
 2. Schat, en reken keer 1,5
-3. Tel op: hoogstens personen keer 20
+3. Tel op en houd minstens 5 minuten over
 4. Schrijf op wat afvalt, en waarom
 
 Havo: 3 of 4 taken. Vwo: alle. Vast? Eerst je buur.
@@ -228,7 +229,7 @@ ZELFSTANDIG WERKEN, plan (0:15 tot 0:21). Werkblad opdracht 1 en 2.
 Ik zeg de zes punten: wat (opdracht 1 en 2, daarna bouwen met opdracht 3), hoe (het plan samen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken het plan af) en klaar (opdracht 5).
 Wie bij controle 2 of 3 fout had, werkt eerst met mij aan opdracht 1. Ik vraag "Hoe controleer je dat een ander dit klaar-als kan zien?" en "Hoe weet je dat deze schatting past?".
 Per taak: werkwoord, klaar-als, eigenaar, schatting, keer 1,5. Elk lid kiest eigen taken; samen tellen ze op.
-Capaciteit: aantal personen keer 20. Past het niet? Wat het laagste belang heeft, valt af.
+Capaciteit: aantal personen keer 20, en niemand meer dan 20 minuten. Past het niet? Wat het laagste belang heeft, valt af.
 Ik teken het plan af (mijlpaal P.8a): zie het lesplan. Eerst bij groepen die bij de controles twijfelden.
 Ik zie vaak een taak van veertig minuten. Dan zeg ik: "Knip hem in twee." Of er is geen reserve. Dan vraag ik: "Tel op: waar is jouw reserve?"
 -->
@@ -278,7 +279,7 @@ Om 0:40 zeg ik: "Nog drie minuten. Maak de taak af waar je mee bezig bent; begin
 3. Wat afvalt: schrijf op waarom
 4. Leg vast en deel
 
-Thuis: taken afmaken, eisenlijst bijwerken, logboek.
+Thuis: taken, eisenlijst, logboek, twee testers vragen.
 
 <!--
 BORD BIJWERKEN (0:43 tot 0:45). Werkblad opdracht 4. Elke groep: wat klaar is, afvinken. Wat niet af is: terug op de lijst, met wat er nog moet. Wat afvalt (laten liggen): één zin met reden voor de README van P.9, en één zin die je tegen Dewi kunt zeggen.
@@ -300,7 +301,7 @@ EXIT-TICKET (0:45 tot 0:49). Eerst bewaren en delen de leerlingen hun werk. Dan 
 2) Ik lees voor: "Drie leden van 20 bouwminuten. Taken geschat op 12, 10, 12 en 12 minuten." Goed: 60 bouwminuten; keer 1,5 geeft 18, 15, 18, 18; opgeteld 18, 33, 51, 69; de eerste drie passen (51, 9 reserve), de vierde valt af. Doel 2.
 3) Klaar-als, alle tests, vastleggen, afvinken. Doel 3.
 Na de les noteer ik per antwoord het percentage.
-Huiswerk: taken afmaken die niet af zijn, en de eisenlijst en functiekaarten bijwerken (vijf minuten). Voor havo ongeveer twintig minuten, voor vwo ongeveer dertig minuten, met de tijden per taak (werkelijk tegen geschat) voor P.9.
+Huiswerk: taken afmaken die niet af zijn, en de eisenlijst en functiekaarten bijwerken (vijf minuten). En nu al twee testers vragen voor P.10, liefst de echte gebruiker. Voor havo ongeveer twintig minuten, voor vwo ongeveer dertig minuten, met de tijden per taak (werkelijk tegen geschat) voor P.9.
 -->
 
 ---
