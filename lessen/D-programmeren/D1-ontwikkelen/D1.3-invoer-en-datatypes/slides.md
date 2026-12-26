@@ -12,7 +12,8 @@ layout: cover
 Wat doet je programma met wat jij typt?
 
 <!--
-VOORAF. Les D1.3. Vorige les: variabelen (D1.2). Volgende les: rekenen en expressies (D1.4).
+VOORAF. Les D1.3. Vorige les: variabelen (D1.2). Volgende les: rekenen in Python (D1.4).
+Iedereen logt bij binnenkomst in. Daarna gaat het scherm dicht of uit, tot slide 18.
 Klaarleggen: wisbordjes en stiften, werkblad D1.3 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 -->
 
@@ -378,7 +379,7 @@ Heeft minder dan 80% het goed, doe dan 1c samen met vakjes op het bord en laat d
 - Havo: 2, 3 en 4
 - Vwo: 3, 4 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, dan je buur
 
 Klaar? Opdracht 7. Thuis havo: 4 en 6. Thuis vwo: 5 en 6.
 
@@ -386,7 +387,7 @@ Klaar? Opdracht 7. Thuis havo: 4 en 6. Thuis vwo: 5 en 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; de laatste opdracht van je route en opdracht 6 doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; de laatste opdracht van je route en opdracht 6 doe je thuis) en klaar (opdracht 7).
 Wie bij controle 5 of 6 fout had, schrijft opdracht 4 eerst met mij in twee regels. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 3 en 4 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de tweede haak vergeten bij int(input("...")), en een komma typen in plaats van een punt.
@@ -416,5 +417,5 @@ layout: end
 Volgende les: rekenen met Python
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.4. Je programma kan nu getallen vragen. Tot nu toe kunnen we alleen optellen. Volgende les: de rest van de rekenmachine.
+AFSLUITING, terwijl ik de briefjes ophaal. Vooruitblik op D1.4. Je programma kan nu getallen vragen. Tot nu toe kunnen we alleen optellen. Volgende les: de rest van de rekenmachine.
 -->

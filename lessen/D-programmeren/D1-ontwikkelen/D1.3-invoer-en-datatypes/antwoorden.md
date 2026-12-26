@@ -171,7 +171,7 @@ print("Gebruikersnaam:", naam + jaar)
 
 **d.** (T2) Nee. `input()` geeft al tekst terug, en je wilt hier plakken, niet rekenen. Wie eerst `int()` gebruikt en daarna `str()`, krijgt hetzelfde resultaat met twee stappen te veel.
 
-**e.** (I) Nee. Zonder `int()` plakt Python: het resultaat is twee keer zo lang als de invoer. Het dubbele getal is hoogstens één cijfer langer. Bij één cijfer klopt het ook niet: bij 0 komt er `00` tegenover `0`.
+**e.** (I) Nee. Bij twee of meer cijfers is het geplakte antwoord twee keer zo lang als de invoer, en het dubbele hoogstens één cijfer langer. Bij één cijfer: 0 geeft `00` en `0`, 1 tot en met 4 geven 11 tot en met 44 en 2 tot en met 8, en 5 tot en met 9 geven 55 tot en met 99 en 10 tot en met 18. Bij een negatief getal staat er na het plakken een tweede min in het midden.
 
 ## Exit-ticket
 
