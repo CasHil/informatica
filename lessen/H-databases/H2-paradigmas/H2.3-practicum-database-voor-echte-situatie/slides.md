@@ -12,7 +12,7 @@ layout: cover
 Kan jouw database elke vraag beantwoorden?
 
 <!--
-Les H2.3, practicum. Vorige les: H2.2 (welk paradigma past bij welke toepassing). Volgende les: H2.4 (de eindopdracht, individueel).
+Les H2.3, practicum. Vorige les: H2.2 (welke soort database past bij welke toepassing?). Volgende les: H2.4 (de eindopdracht, individueel).
 Ik leg klaar: computers met Python (bijvoorbeeld Thonny), één per tweetal, en per tweetal de map met bouw.py, rijen.sql en tabellen_sjabloon.sql (havo). Verder het werkblad H2.3 (één per leerling), wisbordjes, kladpapier of A3 voor het model, briefjes voor het exit-ticket en een pen om af te tekenen.
 Ik test `python3 bouw.py` op één computer. De tweetallen staan vooraf op een lijst bij de deur: typer en meelezer, die per mijlpaal wisselen.
 Dit is een practicumles: de instructie duurt 18 minuten en de rest van de tijd werken de tweetallen.
