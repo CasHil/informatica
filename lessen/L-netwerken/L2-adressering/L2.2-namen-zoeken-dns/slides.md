@@ -7,7 +7,7 @@ info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L2 Internet.
 layout: cover
 ---
 
-# Namen zoeken
+# DNS: van een naam naar een IP-adres
 
 Wie weet het adres bij een naam?
 
@@ -24,7 +24,7 @@ clicks: 1
 
 # Een naam staat niet in het DNS-boek. Wat gebeurt er?
 
-Dit ken je uit de kernles over DNS. Schrijf de letter op je wisbordje.
+Dit ken je uit de kernles over DNS.
 
 <Keuze :opties="['De router kiest een ander adres', 'Het pakketje wordt toch verstuurd', 'De computer maakt zelf een adres', 'Je krijgt geen adres: server niet gevonden']" :goed="3" />
 
@@ -57,7 +57,7 @@ Ik zeg nog niets over servers of hiërarchie.
 clicks: 3
 ---
 
-# Zoek het adres van www.fietsclub.example
+# Welk loket geeft het adres?
 
 <Loketten />
 
@@ -79,7 +79,7 @@ build: words
 
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking in één zin, met de tweede helft erbij: elk loket wijst het volgende aan. Nu geef ik de namen en koppel ik ze aan E1.7: loket P is de wortelserver (kent alleen de uiteinden, zoals .nl en .com). Loket R is de server van het topniveaudomein, hier .example, in het echt .nl. Loket T is de server van het domein zelf. Samen heet dit DNS: het is de hiërarchie, een boom van servers.
-In het echt zijn er 13 adressen voor wortelservers (letters a tot en met m), achter elk staan honderden machines verspreid over de wereld (nakijken op root-servers.org: de aantallen wisselen).
+In het echt zijn er 13 adressen voor wortelservers (letters a tot en met m), met samen meer dan duizend machines verspreid over de wereld (bron: root-servers.org).
 Wisbordvraag (controle 1a): "Welk loket is de domeinserver van bakkerij.example?" Goed is U. Wie T of R zegt, kijkt naar de naam die net aan bod kwam.
 -->
 
@@ -91,9 +91,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Volgen: de servers in volgorde noemen
-- Uitleggen: waarom opnieuw opzoeken sneller gaat
-- Voorspellen: welk adres de resolver geeft
+- De servers in de juiste volgorde noemen
+- Uitleggen waarom de tweede keer sneller gaat
+- Het adres na een verhuizing voorspellen
 
 </Stagger>
 
@@ -116,6 +116,7 @@ UITLEG stap 1 en VOORDOEN (0:12 tot 0:18). Eén nieuw idee: jouw telefoon vraagt
 Drie zinnen bij elk bericht, steeds dezelfde: "Wie vraag ik? Wat weet die? Verwijst hij door of geeft hij een adres?" De klas voorspelt eerst: vóór klik 2 vraag ik "welke server vraagt de resolver als eerste?" (de wortelserver, de enige die hij altijd kent).
 Klik 1: "Jij weet alleen de naam. Jij vraagt de resolver." Klik 2: "De resolver begint bij de wortelserver, net als jullie bij loket P." Klik 3: "De wortelserver kent geen adres, wel wie .example kent: een verwijzing." Klik 4 en 5: "Dezelfde vraag aan de .example-server, weer een verwijzing, nu naar fietsclub.example." Klik 6 en 7: "De server van het domein kent het adres. Dit is het eerste bericht dat een adres bevat, in het geel." Klik 8: "De resolver geeft het adres aan jou." Dat adres is het Aan dat de routers uit L2.1 gebruiken.
 De klas let op de gele berichten, want alleen daarin staat een adres. Na klik 3 verklaart een leerling waarom de wortelserver geen adres geeft. Vanaf klik 4 laat ik de klas de drie zinnen meezeggen. Acht berichten: vier heen, vier terug.
+Bij klik 8 zeg ik erbij dat de volgorde uit de naam komt, van rechts naar links: .example, dan fietsclub, dan www.
 Het geheugen van de resolver komt hier nog niet aan bod.
 -->
 
@@ -140,7 +141,7 @@ Twee wisbordvragen erachteraan. Controle 1b: "Is jouw telefoon de resolver, ja o
 clicks: 2
 ---
 
-# De resolver onthoudt alles wat hij leert
+# Noor vraagt dezelfde naam een minuut later
 
 <DnsKetting scenario="antwoord" />
 
@@ -156,7 +157,7 @@ clicks: 1
 
 # Noor vraagt mail.fietsclub.example. Hoeveel berichten?
 
-De resolver heeft www.fietsclub.example net opgezocht. Tel vraag en antwoord apart.
+De resolver zocht net www.fietsclub.example op en onthield alles. Tel vraag en antwoord apart.
 
 <Keuze :opties="['2', '4', '6', '8']" :goed="1" />
 
@@ -184,7 +185,7 @@ Ik zeg hardop: "Hoe vaker de resolver iets al weet, hoe minder hij rondvraagt." 
 clicks: 5
 ---
 
-# Een onthouden adres kan verouderd zijn
+# Hoe lang onthoudt de resolver een adres?
 
 TTL is de tijd dat de resolver een adres onthoudt.
 
@@ -219,55 +220,52 @@ clicks: 1
 
 # Samen: zoek het adres op je werkblad
 
-Opdracht 1. Dit zijn dezelfde loketten als net, met loket U erbij.
+Opdracht 1. Op je blad staan de loketten van net, plus loket U.
 
-Zoek shop.bakkerij.example. Welk loket geeft het adres? Schrijf de letter op je wisbordje.
+Bij welk loket stopt het zoeken van www.bakkerij.test? Schrijf de letter op je wisbordje.
 
-<div v-click class="les-bijschrift" style="font-size: 28px; color: var(--c-forest); font-weight: 700">
+<v-click>
 
-Loket U, via P en R.
+**Bij loket S.** Daar staat niets over bakkerij.
 
-</div>
+</v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35). Ik doe 1a voor (1 minuut): "shop.bakkerij.example. Eindigt op .example, dus P zegt: naar R. R: bakkerij, dus naar U. U: shop, dat is 198.51.100.21."
 Wij doen 1b in tweetallen (2 minuten): mail.fietsclub.example. Jij doet 1c alleen (2 minuten): www.bakkerij.test, met een verrassing: het loket S heeft alleen klas en geen bakkerij.
-Dan komt het wisbordje, met de vraag op de slide: welk loket geeft het adres van shop.bakkerij.example? Goed: U. De klik toont het antwoord: klik pas als alle bordjes omhoog zijn.
-Wie R schrijft, stopt bij de verwijzing en haalt een verwijzing en een adres door elkaar. Wie P schrijft, denkt dat het hoofdloket alles weet. Wie T schrijft, denkt dat het domein van de fietsclub ook de bakkerij kent.
-Heeft minder dan 80% het goed, dan doe ik opdracht 1b klassikaal.
+Dan komt het wisbordje, met de vraag op de slide: bij welk loket stopt het zoeken van www.bakkerij.test? Goed: S. De klik toont het antwoord: klik pas als alle bordjes omhoog zijn.
+Wie V schrijft, volgt de regel van klas voor een andere naam. Wie U schrijft, kijkt niet naar .test. Wie P schrijft, denkt dat het eerste loket alles moet weten.
+Heeft minder dan 80% het goed, dan doe ik opdracht 1c klassikaal.
 -->
 
 ---
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 2a-c, 3, 4
-- Vwo: 2c, 2d, 3, 5
+- Havo: doe 2a-c, 3a-c en 4
+- Vwo: doe 2c, 2d, 3a-c, 5
 - Eerst twee minuten alleen, zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Eerst een hint, dan je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Lastig? Begin met 1d. Klaar? 3d en 3e.
-
-</div>
+Lastig? Doe eerst 1d. Klaar? 3d en 3e. Thuis: 6 en de rest.
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:35 tot 0:47). Begin pas als controle 3 en 4 goed gingen. Anders doe ik opdracht 1b klassikaal, daarna 1d als steun, en kort ik de tijd in tot 9 minuten.
+ZELFSTANDIG WERKEN (0:35 tot 0:47). Begin pas als controle 3 en 4 goed gingen. Anders doe ik opdracht 1c klassikaal, daarna 1d als steun, en kort ik de tijd in tot 9 minuten.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3d en 3e, daarna 6).
+De hints staan achteraan op het werkblad. Helpt een hint niet, dan vraagt de leerling de buur en daarna mij.
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig.
+Huiswerk is opdracht 6 (Python) en wat niet af is. Wie thuis geen computer heeft, doet 6a op papier.
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
-1. Zet in volgorde voor www.bakkerij.example: domeinserver, wortelserver, .example-server.
+1. Zet in de juiste volgorde voor www.bakkerij.example: domeinserver, wortelserver, .example-server.
 2. Waarom gaat de tweede opzoeking van dezelfde naam sneller?
-3. TTL is 1 uur. Het adres wijzigt 20 minuten nadat de resolver het onthield. Wat krijgt iemand die 40 minuten na het onthouden vraagt?
+3. De TTL is 1 uur. Na 20 minuten verandert het adres. Welk adres krijg je na 40 minuten?
 
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.

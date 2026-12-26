@@ -12,7 +12,7 @@ Vier loketten, en geen enkel loket heeft het hele telefoonboek. Zoek het adres v
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | L2.1 IP-adressen en routes |
 | **Volgende les** | L3.1 Client-server, peer-to-peer en de cloud |
-| **Voorkennis** | het adres waarop routers kiezen en dat een naam daar eerst in moet worden omgezet (L2.1), DNS als telefoonboek dat een naam omzet in een adres, en de uitkomst "server niet gevonden" als de naam ontbreekt (E1.7), een dictionary met tekst als sleutels (D1.16, alleen voor de huiswerkopdracht), een rij die vol raakt (L1.4, één verwijzing) |
+| **Voorkennis** | het adres waarop routers kiezen en dat een naam daar eerst in moet worden omgezet (L2.1), DNS als telefoonboek dat een naam omzet in een adres, en de uitkomst "server niet gevonden" als de naam ontbreekt (E1.7, de kernles over DNS), een dictionary met tekst als sleutels (D1.16, alleen voor de huiswerkopdracht), een rij die vol raakt (L1.4, één verwijzing) |
 
 **Waar deze les op voortbouwt.** E1.7 bracht DNS als telefoonboek en liet weg hoe dat boek verdeeld is en hoe antwoorden onthouden worden. Het woord wortelserver komt uit E1.7; nieuw zijn resolver, geheugen (cache), verwijzing en TTL. Het adres dat DNS teruggeeft, is het Aan waarmee de routers uit L2.1 hun regel kiezen.
 
@@ -37,7 +37,7 @@ De doelen komen op slide 6, na de ontdekking. De klas vindt eerst zelf dat niema
 | 0:19 | Uitleg: het geheugen, controle 2 | 9 tot 11 | Eerst het antwoord, dan de verwijzing | Telt de berichten |
 | 0:24 | Uitleg: de TTL, controle 3 | 12, 13 | De TTL op een tijdlijn | Voorspelt welk adres iemand krijgt |
 | 0:30 | Begeleide inoefening, controle 4 | 14 | Doet 1a voor, 1b samen, 1c alleen | Opdracht 1a tot en met 1c |
-| 0:35 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Havo 2a tot en met 2c, 3, 4; vwo 2c, 2d, 3, 5 |
+| 0:35 | Zelfstandig werken | 15 | Loopt rond, begint bij de twijfelaars | Havo 2a tot en met 2c, 3a tot en met 3c, 4; vwo 2c, 2d, 3a tot en met 3c, 5 |
 | 0:47 | Afsluiting | 16, 17 | Exit-ticket, vooruitblik op L3.1 | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 6 minuten, en vanaf klik 4 zegt de klas de drie vragen mee.
@@ -76,18 +76,7 @@ Vraag daarna mondeling (L1.4): "Wat gebeurt er met een pakketje als de rij van e
 
 **Slide 7, 6 minuten.** De resolver zoekt `www.fietsclub.example` met een leeg geheugen. Stel bij elk bericht dezelfde drie vragen: "Wie vraag ik? Wat weet die? Verwijst hij door of geeft hij een adres?" Laat de klas vóór klik 2 voorspellen welke server de resolver als eerste vraagt.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Jij weet alleen de naam. Jij vraagt de resolver om het adres." |
-| 2 | "De resolver begint altijd bij de wortelserver." |
-| 3 | "De wortelserver kent geen adres, wel wie .example kent. Dat is een verwijzing." |
-| 4 | "Dezelfde vraag aan de .example-server." |
-| 5 | "Ook die verwijst door, naar de server van fietsclub.example." |
-| 6 | "Nu de domeinserver zelf." |
-| 7 | "Dit is het eerste bericht met een adres, in het geel." |
-| 8 | "De resolver geeft jou het adres. Acht berichten: vier vragen, vier antwoorden. Met dit adres kiest je router de langste passende regel (L2.1)." |
-
-Benadruk dat de volgorde uit de naam komt, van rechts naar links: .example, dan fietsclub, dan www.
+De zinnen per klik staan in de notities.
 
 **Slide 12, 4 minuten.** De tijdlijn van de TTL. Laat de klas vóór elke klik voorspellen welk adres Noor of Daan krijgt, en laat iemand uitleggen waarom Noor nog het oude adres krijgt.
 
@@ -103,7 +92,7 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | 1 | 8 | In welke volgorde zoekt de resolver voor www.bakkerij.example? | C (wortelserver, .example-server, domeinserver) | 1 | Naam op het bord, met een pijl van rechts naar links |
 | 2 | 10 | De resolver weet www.fietsclub.example. Hoeveel berichten kost mail.fietsclub.example? | B (4) | 2 | Slide 11 klikken en laten tellen |
 | 3 | 13 | TTL 1 uur, adres verandert om 10:20, Noor vraagt om 10:50: welk adres? | A (het oude) | 3 | Slide 12 opnieuw, met een vraag bij elke klik |
-| 4 | 14 | Welk loket geeft het adres van shop.bakkerij.example? | U | 1 | Opdracht 1b klassikaal, dan 1d als steun |
+| 4 | 14 | Bij welk loket stopt het zoeken van www.bakkerij.test? | S | 1 | Opdracht 1c klassikaal, dan 1d als steun |
 
 Wat foute antwoorden betekenen:
 
@@ -113,17 +102,17 @@ Wat foute antwoorden betekenen:
 - Moment 1: A leest de naam van links naar rechts. B of D kent de wortel, maar zet de rest verkeerd.
 - Moment 2: A (2) denkt dat het dezelfde naam is. C (6) vraagt ook de .example-server nog. D (8) onthoudt niets.
 - Moment 3: B denkt dat de resolver een verandering meteen ziet. C denkt dat er na een verandering geen adres meer is. D denkt in twee stappen.
-- Moment 4: R stopt bij een verwijzing. P denkt dat het eerste loket alles weet. T denkt dat de fietsclub ook de bakkerij kent.
+- Moment 4: V volgt de regel van klas voor een andere naam. U kijkt niet naar .test. P denkt dat het eerste loket alles moet weten.
 
-**Slide 14, 5 minuten, opdracht 1.** De loketten van slide 4, met loket U erbij. Doe 1a hardop voor: "Eindigt op .example, dus P zegt naar R. R: bakkerij, dus naar U. U: shop, dat is 198.51.100.21." De klas doet 1b in tweetallen en 1c alleen; bij 1c heeft loket S alleen `klas`, dus komt er geen adres. Vraag dan controle 4.
+**Slide 14, 5 minuten, opdracht 1.** De loketten van slide 4, met loket U erbij. Doe 1a hardop voor: "Eindigt op .example, dus P zegt naar R. R: bakkerij, dus naar U. U: shop, dat is 198.51.100.21." De klas doet 1b in tweetallen en 1c alleen. Vraag dan controle 4: bij 1c stopt het bij loket S, want daar staat alleen `klas`.
 
 ## Zelfstandig werken
 
-**Slide 15, 12 minuten.** Begin pas als controle 3 en 4 goed gingen. Zo niet, doe opdracht 1b klassikaal, dan 1d als steun, en kort het zelfstandig werken in tot 9 minuten.
+**Slide 15, 12 minuten.** Begin pas als controle 3 en 4 goed gingen. Zo niet, doe opdracht 1c klassikaal, dan 1d als steun, en kort het zelfstandig werken in tot 9 minuten.
 
-- Wat: havo opdracht 2a tot en met 2c, 3 en 4; vwo opdracht 2c, 2d, 3 en 5. Vond je opdracht 1 lastig, begin dan met 1d.
+- Wat: havo opdracht 2a tot en met 2c, 3a tot en met 3c en 4; vwo opdracht 2c, 2d, 3a tot en met 3c en 5. Vond je opdracht 1 lastig, begin dan met 1d.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
-- Hulp: eerst je buur, dan de docent.
+- Hulp: eerst een hint achteraan op het werkblad, dan je buur, dan de docent.
 - Klaar: opdracht 3d en 3e, daarna opdracht 6.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
@@ -136,15 +125,15 @@ Wat foute antwoorden betekenen:
 | 5 | Soorten antwoorden (A, AAAA, NS, MX, CNAME) | extra | in de les | 6 |
 | 6 | De resolver in Python | thuis | thuis | 20, met computer |
 
-Opdracht 1 tot en met 5 kunnen op papier. Vraag bij 1 en 3 "Wat is je volgende stap?" en bij 2 en 4 "Hoe controleer je dat?". Geef geen cijfer. **Huiswerk:** opdracht 6, en wat in de les niet af kwam.
+Opdracht 1 tot en met 5 kunnen op papier. Vraag bij 1 en 3 "Wat is je volgende stap?" en bij 2 en 4 "Hoe controleer je dat?". Geef geen cijfer. **Huiswerk:** havo en vwo opdracht 6 (ongeveer 20 minuten), en wat in de les niet af kwam. Wie thuis geen computer heeft, doet 6a op papier.
 
 ## Afsluiting (exit-ticket)
 
 **Slide 16, 3 minuten.** Drie vragen op een briefje met naam:
 
-1. Zet in volgorde voor `www.bakkerij.example`: domeinserver, wortelserver, .example-server. (doel 1; goed: wortelserver, .example-server, domeinserver)
+1. Zet in de juiste volgorde voor `www.bakkerij.example`: domeinserver, wortelserver, .example-server. (doel 1; goed: wortelserver, .example-server, domeinserver)
 2. Waarom gaat de tweede opzoeking van dezelfde naam sneller? (doel 2; goed: de resolver onthoudt het antwoord)
-3. De TTL is 1 uur. Het adres verandert 20 minuten nadat de resolver het onthield. Wat krijgt iemand die 40 minuten na het onthouden vraagt? (doel 3; goed: het oude adres)
+3. De TTL is 1 uur. Na 20 minuten verandert het adres. Welk adres krijg je na 40 minuten? (doel 3; goed: het oude adres)
 
 Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 3 goed, begin L3.1 dan met één minuut over het geheugen en de TTL.
 
@@ -169,10 +158,11 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit op slide 14: het kader en de loketten verklappen de ontdekking.
+- Onderaan het werkblad staan hints.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 6. `naam.endswith(x)` is nieuw: het is waar als de naam op x eindigt.
 - Slide 4, 7, 9, 11 en 12 zijn klikbaar; terugklikken werkt.
 - Alle namen en adressen zijn voorbeelden: `.example` is gereserveerd voor voorbeelden (RFC 2606), en 203.0.113.x en 198.51.100.x zijn voorbeeldadressen (RFC 5737). DNS staat in RFC 1034 en RFC 1035 (bron: https://www.rfc-editor.org/info/rfc2606, geraadpleegd 2026-12-08).
-- Er zijn 13 adressen van wortelservers (a tot en met m), met achter elk veel machines over de hele wereld (bron: https://www.root-servers.org, geraadpleegd 2026-12-08). Eind Q3 2026 waren er 411,6 miljoen domeinnamen (bron: Verisign, The Domain Name Industry Brief Q3 2026, https://www.dnib.com, geraadpleegd 2026-12-08).
+- Er zijn 13 adressen van wortelservers (a tot en met m), met achter elk veel machines over de hele wereld (bron: https://www.root-servers.org, geraadpleegd 2026-12-26). Eind Q3 2026 waren er 411,6 miljoen domeinnamen (bron: Verisign, The Domain Name Industry Brief Q3 2026, https://www.dnib.com, geraadpleegd 2026-12-08).
 - Het model is vereenvoudigd: een echte resolver controleert ook handtekeningen (DNSSEC), probeert meerdere servers, onthoudt ook dat een naam niet bestaat en gebruikt UDP (L1.3). Dat komt in deze les niet voor.
