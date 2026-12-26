@@ -1,6 +1,6 @@
 # Lesplan J1.6: Overerving en polymorfie: klassen uitbreiden
 
-Een betaalrekening mag 100 euro rood staan. Verder is hij gelijk aan een gewone rekening. De leerlingen kopiëren de code en veranderen één regel. Handig, tot de bank iets wijzigt en je dat op drie plekken moet bijwerken. Daarna schrijven ze alleen nog op wat anders is en erven ze de rest. Aan het eind voorspellen ze welke methode Python kiest bij elke soort rekening.
+Een betaalrekening mag tot 100 euro onder nul staan. Verder is hij gelijk aan een gewone rekening. De leerlingen kopiëren de code en veranderen één regel. Handig, tot de bank iets wijzigt en je dat op drie plekken moet bijwerken. Daarna schrijven ze alleen nog op wat anders is en erven ze de rest. Aan het eind voorspellen ze welke methode Python kiest bij elke soort rekening.
 
 | | |
 | --- | --- |
@@ -16,7 +16,7 @@ Een betaalrekening mag 100 euro rood staan. Verder is hij gelijk aan een gewone 
 
 **Aansluiting op de buurlessen.** J1.5 leerde de klasse `Rekening(eigenaar, saldo)` met `storten` (geen `return`) en `opnemen` (`False` als het bedrag groter is dan het saldo, anders `True`), en de woorden klasse, object, attribuut, methode en `self`. Havo en vwo beginnen hier gelijk. J1.7 gebruikt een eigen klasse `Product` met een subklasse `Fles`, dus herhaalt niets van deze les.
 
-Woorden in deze les: **overerving**, **bovenklasse** (de klasse waar je van erft), **subklasse** (de klasse die erft; zeg niet "kindklasse"), **overschrijven** (een methode met dezelfde naam in de subklasse vervangt die van de bovenklasse, alleen voor objecten van de subklasse), **polymorfie** (dezelfde aanroep, ander gedrag per soort object) en de **zoekweg** (Python zoekt een methode eerst in de klasse van het object, daarna omhoog). `super()` komt alleen in de verdiepingsroute voor.
+Woorden in deze les: **overerving**, **bovenklasse** (de klasse waar je van erft), **subklasse** (de klasse die erft; zeg niet "kindklasse"), **overschrijven** (een methode met dezelfde naam in de subklasse vervangt die van de bovenklasse, alleen voor objecten van de subklasse), **polymorfie** (dezelfde aanroep, ander gedrag per soort object) en de **zoekweg** (Python zoekt een methode eerst in de klasse van het object, daarna omhoog). `super()` komt alleen op het werkblad voor, vanaf opdracht 3c.
 
 ## Leerdoelen
 
@@ -132,7 +132,7 @@ Zeg erbij: eerst je buur, dan mij. Ik kijk mee, zonder cijfer. Huiswerk is 3c en
 | 2 | vastzetting | Per regel de klasse noemen waar de methode staat | in de les | overslaan |
 | 3a, 3b | verdieping | `(Rekening)` vergeten; een typfout in de methodenaam | in de les | overslaan |
 | 3c | verdieping | Een eigen `__init__` zonder `super()` | huiswerk | in de les |
-| 4 | synthese | Een Jeugdrekening typen en de lus testen (computer) | huiswerk | huiswerk |
+| 4 | synthese | Een Jeugdrekening typen en de lus testen, plus `leeghalen` (computer) | huiswerk | huiswerk |
 | 5 | synthese | Spaarrekening met `rente` en `super()` | extra | in de les, op papier |
 | 6 | verdieping | Overerving of een `if` per soort | extra | huiswerk |
 | 7 | synthese | Dieren met `geluid()` | extra | extra |
@@ -141,10 +141,10 @@ Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 40 minuten. 
 
 ## Afsluiting (exit-ticket)
 
-**Slide 15, 3 minuten.** Op de slide staat `class Kluisrekening(Rekening)` waarvan `opnemen` altijd `False` geeft. Vier vragen op een briefje, met naam, inleveren bij de deur:
+**Slide 15, 3 minuten.** Op de slide staat: een Kluisrekening is een Rekening, storten kan en opnemen kan nooit. Vier vragen op een briefje, met naam, inleveren bij de deur:
 
-1. Je maakt `k = Kluisrekening("Sam", 100)`. Wat geeft `k.storten(20)`, en wat staat daarna in `k.saldo`? (doel 2; goed: niets, want `storten` heeft geen `return`, en 120)
-2. Wat geeft `k.opnemen(5)`, en welke methode voert Python uit? (doel 2; goed: `False`, de `opnemen` van Kluisrekening)
+1. Schrijf de klasse `Kluisrekening`. (doel 1; goed: `class Kluisrekening(Rekening):` met alleen een `opnemen` die `return False` doet)
+2. `k = Kluisrekening("Sam", 100)`. Wat is `k.saldo` na `k.storten(20)` en `k.opnemen(5)`? In welke klasse staat elke methode? (doel 2; goed: 120, `storten` in Rekening en `opnemen` in Kluisrekening)
 3. Wat is polymorfie, in één zin? (doel 3)
 4. Wat snap je nog niet?
 

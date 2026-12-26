@@ -80,6 +80,8 @@ class Jeugdrekening(Rekening):
 
 **c.** (I) Nee. Dezelfde aanroep `r.opnemen(bedrag)` werkt voor elke soort: elk object voert zijn eigen `opnemen` uit. Dat is polymorfie.
 
+**d.** (T2) `True` en `False`. Python vindt `leeghalen` in `Rekening`. Bij Sam voert `self.opnemen` de methode van `Rekening` uit. Bij Daan is `self` een Spaarrekening, dus Python voert haar eigen `opnemen` uit: 80 is meer dan 50. Veelgemaakte fout: twee keer `True`, omdat `leeghalen` in `Rekening` staat.
+
 ## Opdracht 5
 
 **a.** (T2)
@@ -141,7 +143,15 @@ Nu zegt de puppy `Woef Woef`. Zegt `Hond` voortaan `"Waf"`, dan zegt de puppy va
 
 ## Exit-ticket (slide 15)
 
-1. (T1, doel 2) `k.storten(20)` geeft niets terug (er staat geen `return` in `storten`), en `k.saldo` is daarna 120. De methode komt uit `Rekening`. Veelgemaakte fouten: een foutmelding (de leerling zoekt `storten` alleen in `Kluisrekening`), 20 of 100 in `k.saldo`, of `True` als terugkeerwaarde.
-2. (T1, doel 2) `k.opnemen(5)` geeft `False`. Python voert de `opnemen` van Kluisrekening uit, want die zoekt hij eerst: in de klasse van het object. Veelgemaakte fout: `True`, met de `opnemen` van `Rekening` als methode (de bovenklasse wint volgens de leerling).
+1. (T2, doel 1)
+
+   ```python
+   class Kluisrekening(Rekening):
+       def opnemen(self, bedrag):
+           return False
+   ```
+
+   Veelgemaakte fouten: `(Rekening)` vergeten, `self` vergeten, of `__init__` en `storten` overtypen.
+2. (T1, doel 2) `k.saldo` is 120. `storten` staat in `Rekening`, `opnemen` in `Kluisrekening`. Veelgemaakte fouten: 115 (de `opnemen` van `Rekening` gebruikt) en 100 (de storting niet gezien).
 3. (R, doel 3) Polymorfie: dezelfde aanroep op objecten van verschillende soorten, en elk object doet wat bij zijn eigen soort hoort.
 4. Vrije vraag (geen label).

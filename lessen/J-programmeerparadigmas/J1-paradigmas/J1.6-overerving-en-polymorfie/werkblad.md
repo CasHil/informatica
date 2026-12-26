@@ -24,7 +24,7 @@ class Rekening:
 
 ## Ontdekken: wat verander je in een kopie?
 
-**a.** Een Betaalrekening mag tot 100 euro rood staan. Je maakt een kopie van `Rekening` met de naam `Betaalrekening`. Welke regel verander je, en hoe wordt hij?
+**a.** Een Betaalrekening mag tot 100 euro onder nul staan. Je maakt een kopie van `Rekening` met de naam `Betaalrekening`. Welke regel verander je, en hoe wordt hij?
 
 **b.** Bij een Spaarrekening mag je per keer hoogstens 50 euro opnemen. Welke regel verander je nu, en hoe wordt hij?
 
@@ -34,7 +34,7 @@ class Rekening:
 
 ## Opdracht 1: voorspel, pas aan en schrijf de Bonusrekening
 
-**a.** Een Betaalrekening mag tot 100 euro rood staan. Voorspel wat dit programma print.
+**a.** Een Betaalrekening mag tot 100 euro onder nul staan. Voorspel wat dit programma print.
 
 ```python
 class Betaalrekening(Rekening):
@@ -185,6 +185,8 @@ for bedrag in [60, 150]:
 
 **c.** Moest je de lus aanpassen toen je de `Jeugdrekening` toevoegde? Leg uit waarom.
 
+**d.** Zet in `Rekening` de methode `leeghalen(self)`, met één regel: `return self.opnemen(self.saldo)`. Wat geeft `Rekening("Sam", 80).leeghalen()`, en wat geeft `Spaarrekening("Daan", 80).leeghalen()`? Welke `opnemen` voert Python uit?
+
 ## Opdracht 5: geef de spaarrekening rente (verdieping)
 
 De `Spaarrekening` uit opdracht 2 houdt zijn eigen `opnemen` en krijgt er een `rente` in procenten bij. De methode `rente_bijschrijven` telt `saldo * rente // 100` bij het saldo op.
@@ -247,14 +249,15 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Reken eerst 20 min 150 uit. Is dat onder -100?
 - **Opdracht 1, hint 2.** Bij c: kijk hoe de eerste regel van `class Betaalrekening(Rekening):` is opgebouwd.
-- **Opdracht 1, hint 3.** Bij d: het oude saldo plus `bedrag`, en dan komt de bonus er nog bij.
+- **Opdracht 1, hint 3.** Bij d: kijk naar `storten` in `Rekening`. Wat krijgt deze rekening extra?
 - **Opdracht 2, hint 1.** Kijk eerst in de klasse van het object. Staat de methode daar niet?
 - **Opdracht 2, hint 2.** `Bonusrekening` heeft geen `__init__`. Dus die komt uit `Rekening`.
 - **Opdracht 3, hint 1.** Vergelijk de eerste regel van de klasse met die uit opdracht 1.
 - **Opdracht 3, hint 2.** Bij b: lees de naam van de methode letter voor letter.
 - **Opdracht 3, hint 3.** Bij c: welke regel zet `self.saldo`? Wordt die nog uitgevoerd?
 - **Opdracht 4, hint 1.** Kijk naar `Spaarrekening`. Welk getal moet anders?
+- **Opdracht 4, hint 2.** Bij d: wie is `self`? Begin bij die klasse te zoeken.
 - **Opdracht 5, hint 1.** Begin je `__init__` met `super().__init__(eigenaar, saldo)`.
 - **Opdracht 6, hint 1.** Tel in beide versies welke bestaande regels je moet openen.
 - **Opdracht 7, hint 1.** `Hond` begint met `class Hond(Dier):` en heeft een eigen `geluid`.
-- **Opdracht 7, hint 2.** Bij c: `Puppy` erft van `Hond`. Plak twee keer hetzelfde geluid aan elkaar.
+- **Opdracht 7, hint 2.** Bij c: hoe kom je in `Puppy` aan het geluid van `Hond` zonder het te typen?

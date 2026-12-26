@@ -31,7 +31,7 @@ print(sam.opnemen(200), sam.saldo)
 <Keuze :opties="['True 130', 'False 100', 'False 130', 'False 230']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:04). Ophalen uit J1.5: de klasse Rekening met storten en opnemen. Hij staat op het bord en bovenaan het werkblad.
+VOORKENNIS (0:00 tot 0:04). Ophalen uit J1.5: de klasse Rekening met storten en opnemen. Hij staat op het bord.
 Iedereen schrijft een letter, op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Goed is C: na storten is het saldo 130; opnemen(200) is meer dan 130, dus False en het saldo blijft 130. Wie A kiest, vergeet de controle. Wie B kiest, vergeet de storting. Wie D telt de 200 erbij.
 Vervolgvraag, mondeling: "Wie is self bij sam.opnemen(200)?" De kaart van sam.
@@ -42,7 +42,7 @@ Tweede vraag, mondeling, uit D1.14: "Wat print for x in [2, 5, 7]: print(x + 1)?
 layout: statement
 ---
 
-# Een betaalrekening mag 100 rood staan
+# Een betaalrekening mag tot 100 euro onder nul staan
 
 Welke regels van Rekening verander je?
 
@@ -348,20 +348,16 @@ Vaste vraag aan wie vastloopt: "Welke klasse zoekt Python eerst?" Over de aanpak
 
 # Laat zien wat je meeneemt
 
-```python
-class Kluisrekening(Rekening):
-    def opnemen(self, bedrag):
-        return False
-```
+Een `Kluisrekening` is een `Rekening`. Storten kan, opnemen kan nooit.
 
-1. Je maakt `k = Kluisrekening("Sam", 100)`. Wat geeft `k.storten(20)` en wat staat daarna in `k.saldo`?
-2. Wat geeft `k.opnemen(5)`, en welke methode voert Python uit?
+1. Schrijf de klasse `Kluisrekening`.
+2. `k = Kluisrekening("Sam", 100)`. Wat is `k.saldo` na `k.storten(20)` en `k.opnemen(5)`? In welke klasse staat elke methode?
 3. Wat is polymorfie, in één zin?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1. Niets (storten geeft None, er staat geen return): storten komt uit Rekening, het saldo is 120 (doel 2). 2. False; de opnemen van Kluisrekening, want Python zoekt eerst in de klasse van het object (doel 2). 3. Een lus of functie roept dezelfde methode aan op objecten van verschillende soorten, en elk object doet wat bij zijn soort hoort (doel 3).
+Antwoorden: 1. De klasse met opnemen, die alleen return False heeft (doel 1). 2. 120; storten in Rekening, opnemen in Kluisrekening (doel 2). 3. Een lus of functie roept dezelfde methode aan op objecten van verschillende soorten, en elk object doet wat bij zijn soort hoort (doel 3).
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met de zoekweg en de vraag "Welke klasse zoekt Python eerst?" Wie Rekening noemt, ziet de zoekweg nog niet; die leerlingen krijgen hun briefje terug met de vraag "Welke klasse zoekt Python eerst?"
 -->
 
