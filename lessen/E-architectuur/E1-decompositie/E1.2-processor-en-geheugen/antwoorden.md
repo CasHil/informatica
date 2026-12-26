@@ -105,6 +105,16 @@ geheugen[5] = a
 
 Veelgemaakte fout: `geheugen[3] = a` voor LEES. Lezen gaat van het geheugen naar `a`, schrijven van `a` naar het geheugen.
 
+**e.** (I)
+
+```python
+geheugen[0] = geheugen[0] + geheugen[1]
+geheugen[1] = geheugen[0] - geheugen[1]
+geheugen[0] = geheugen[0] - geheugen[1]
+```
+
+De processor kan dit niet met alleen A. Elke regel telt twee getallen op of trekt ze af, en die moeten allebei in de processor staan. Daar zijn A en B voor nodig.
+
 ## Exit-ticket
 
 1. (R) Doel 1. De processor rekent en voert opdrachten uit. Het werkgeheugen bewaart tijdelijk wat nu gebruikt wordt. De opslag bewaart blijvend, ook zonder stroom.

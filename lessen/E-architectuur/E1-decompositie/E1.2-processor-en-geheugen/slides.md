@@ -23,8 +23,6 @@ clicks: 1
 
 # In welke laag zit het werkgeheugen?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['In de fysieke laag', 'In de logische laag', 'In de toepassingslaag', 'In alle drie']" :goed="0" />
 
 <!--
@@ -42,7 +40,7 @@ layout: statement
 
 # Jij bent de processor
 
-Ik ben het geheugen
+Ik ben het geheugen. Je mag mij alleen iets vragen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik zeg de regels hardop, ze staan niet op de slide:
@@ -54,7 +52,7 @@ Nog geen woorden als adres, inhoud, lezen of schrijven. De leerlingen verzinnen 
 
 # Tel kluisje 0 tot en met 3 op
 
-Bewaar het totaal in kluisje 9.
+Bewaar het totaal in kluisje 9. Schrijf op wat je mij vraagt.
 
 <Kluisjes />
 
@@ -87,9 +85,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beschrijven: wat elk onderdeel doet
-- Uitvoeren: opdrachten met adres en inhoud
-- Voorspellen: wat verdwijnt bij stroomuitval
+- Zeggen wat elk onderdeel doet
+- Opdrachten met adres en inhoud uitvoeren
+- Voorspellen wat je kwijt bent zonder stroom
 
 </Stagger>
 
@@ -113,7 +111,7 @@ CONTROLE 1 (0:15 tot 0:17). De bordjes gaan tegelijk omhoog. Doel 2.
 Goed: B. De 3 zeg je tegen het geheugen: dat is het adres. De 7 krijg je terug: dat is de inhoud.
 Wie A kiest, draait adres en inhoud om. Dan ga ik terug naar slide 5: "het nummer eronder is het adres".
 Wie C kiest, denkt dat 3 het resultaat is van een berekening. Er wordt niets uitgerekend: het geheugen zoekt het vakje.
-Wie D kiest, vindt een woord dat hij niet kent (register komt op de volgende slide): geen probleem, maar de vraag was wat de 3 is.
+Wie D kiest, bedoelt de hele regel LEES 3: dat is de opdracht, de 3 is het adres.
 Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: "LEES 5 geeft 1. Wat is 5, wat is 1?"
 -->
 
@@ -160,7 +158,7 @@ Heeft minder dan 80% het goed, dan speel ik klik 1 en 2 van slide 8 nog eens af.
 clicks: 4
 ---
 
-# Het werkgeheugen vergeet, de opslag onthoudt
+# De stroom valt uit: wat blijft er over?
 
 <StroomUit />
 
@@ -197,6 +195,8 @@ layout: default
 ---
 
 # Samen: voer de opdrachten uit
+
+Werkblad opdracht 2. Houd A, B en het geheugen bij.
 
 ```text {lines:true}
 LEES 1 naar A
@@ -242,11 +242,7 @@ Heeft minder dan 80% het goed, dan maken we de tabel samen af, regel voor regel,
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Begin aan opdracht 6. Die maak je thuis af.
-
-</div>
+Thuis: opdracht 6 en wat niet af is. Klaar? Begin alvast.
 
 <Timer :minuten="10" />
 
@@ -261,6 +257,8 @@ Opdracht 6 is huiswerk en heeft een computer met Python nodig.
 ---
 
 # Wat neem je mee uit deze les?
+
+Schrijf op een briefje, met je naam erop.
 
 1. Wat doet de processor? Wat doet het werkgeheugen? Wat doet de opslag?
 2. Voer uit: LEES 2 naar A (adres 2 bevat 8), A = A + A, SCHRIJF A naar 5. Wat staat op 5?

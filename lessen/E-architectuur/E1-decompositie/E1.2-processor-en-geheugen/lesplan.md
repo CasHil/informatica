@@ -12,9 +12,9 @@ Jij bewaart vier getallen in dichte kluisjes, je klas moet ze optellen. De leerl
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.1 Een computer in lagen: van app tot chip |
 | **Volgende les** | E1.3 Hoe een processor je programma uitvoert |
-| **Voorkennis** | de drie lagen: fysieke laag, logische laag, toepassingslaag (E1.1); een variabele is een vakje in het geheugen (D1.2, [lesplan](../../../D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md)); een byte is acht bits en bewaart een getal van 0 tot en met 255 (C4.1, [lesplan](../../../C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md)); een lijst en zijn index (D1.13) |
+| **Voorkennis** | de drie lagen: fysieke laag, logische laag, toepassingslaag (E1.1); een variabele is een vakje in het geheugen (D1.2, [lesplan](../../../D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md)); een byte is acht bits en bewaart een getal van 0 tot en met 255 (C4.1, [lesplan](../../../C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md)); een lijst en zijn index (D1.13, lijsten) |
 
-Vandaag blijft de klas in de fysieke laag. In D1.2 had een vakje in het geheugen een naam; deze les laat zien dat het geheugen zelf alleen nummers kent. E1.3 bouwt verder op LEES, SCHRIJF en rekenen in de processor.
+Vandaag blijft de klas in de fysieke laag. In D1.2 had een vakje in het geheugen een naam; deze les laat zien dat het geheugen zelf alleen nummers kent. E1.3 (ophalen en uitvoeren) bouwt verder op LEES, SCHRIJF en rekenen in de processor.
 
 ## Leerdoelen
 
@@ -83,16 +83,7 @@ Gebruik tot slide 5 de woorden adres, inhoud en register niet.
 
 **Slide 8, 5 minuten.** Reken 7 + 5 uit en bewaar de uitkomst op adres 6. Vraag voor klik 2: "Wat komt er terug uit vakje 3?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "De processor heeft zelf twee vakjes, A en B. Dat zijn registers: razendsnel, maar er passen er maar een paar." |
-| 1 | "LEES 3. Ik stuur het adres 3 naar het geheugen." |
-| 2 | "Het geheugen stuurt de inhoud terug: 7. Die staat nu in A. In vakje 3 staat nog steeds 7: lezen maakt niets kapot." |
-| 3 | "LEES 4. Weer een adres naar het geheugen." |
-| 4 | "5 komt terug in B. Het geheugen heeft niets gerekend." |
-| 5 | "A = A + B. Dit doet de processor zelf; er gaat niets naar het geheugen. In A staat 12." |
-| 6 | "SCHRIJF A naar 6. Nu stuur ik twee dingen: het adres en de inhoud." |
-| 7 | "Vakje 6 is overschreven: de oude 9 is weg. Schrijven wist wat er stond, lezen niet." |
+De zinnen per klik staan in de notities.
 
 Zeg steeds dezelfde zin: bij lezen "Ik zeg een adres, ik krijg een inhoud", bij schrijven "Ik zeg een adres en een inhoud". Laat na klik 7 een leerling uitleggen waarom lezen niets verandert en schrijven wel.
 
@@ -131,7 +122,7 @@ Vraag na moment 3 mondeling: "Welk onderdeel rekende, welk bewaarde tijdelijk, w
 
 **Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6 (a en c kunnen op papier); die is voor iedereen huiswerk, want er is een computer met Python voor nodig.
+De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6 (a, c en d kunnen op papier); die is voor iedereen huiswerk, samen met wat niet af is. Reken op ongeveer 15 minuten. Deel b vraagt een computer met Python; wie die thuis niet heeft, doet dat op school. Deel e is extra.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -179,7 +170,7 @@ Na de les: vraag 2: 16 … %, 8 … %, 4 … %, anders … %. Wie 8 schrijft, mi
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en één [werkblad](werkblad.md) per leerling.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - De kluisjes op slide 4 bedien je zelf; **Opnieuw** zet alles terug. Op slide 8 en 10 klik je per stap; terugklikken werkt ook.
 - Geen computer nodig in de les. Opdracht 6 (huiswerk) vraagt Python, bijvoorbeeld Thonny.
