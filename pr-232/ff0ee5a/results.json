@@ -1,0 +1,1493 @@
+{
+  "version": 3,
+  "sha": "ff0ee5a2349ceb9059e06c7e6195053e85bbbd44",
+  "baseSha": "b4b3362f6b0038bcbe70b8a9cdd60a914e003ed4",
+  "preview": "https://pr-232.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of Q1.4 opens with what the student learns",
+      "path": "/les/Q1.4/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je bedenkt wat een nieuwe techniek later kan veranderen, en hoe zeker dat is.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je bedenkt wat een nieuwe techniek later kan veranderen, en hoe zeker dat is.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat doet dit over tien jaar?"
+        },
+        {
+          "kind": "removed",
+          "text": "Voorspellen met een keten van gevolgen"
+        },
+        {
+          "kind": "added",
+          "text": "De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doet een uitvinding over tien jaar?"
+        }
+      ],
+      "path": "/dia/Q1.4/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat doet dit over tien jaar?"
+        },
+        {
+          "kind": "removed",
+          "text": "Voorspellen met een keten van gevolgen"
+        },
+        {
+          "kind": "added",
+          "text": "De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doet een uitvinding over tien jaar?"
+        }
+      ],
+      "path": "/dia/Q1.4/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat doet dit over tien jaar?"
+        },
+        {
+          "kind": "removed",
+          "text": "Voorspellen met een keten van gevolgen"
+        },
+        {
+          "kind": "added",
+          "text": "De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doet een uitvinding over tien jaar?"
+        }
+      ],
+      "path": "/dia/Q1.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat doet dit over tien jaar?"
+        },
+        {
+          "kind": "removed",
+          "text": "Voorspellen met een keten van gevolgen"
+        },
+        {
+          "kind": "added",
+          "text": "De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doet een uitvinding over tien jaar?"
+        }
+      ],
+      "path": "/dia/Q1.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van wie is het?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Van wie is het?"
+        }
+      ],
+      "path": "/dia/Q2.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van wie is het?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Van wie is het?"
+        }
+      ],
+      "path": "/dia/Q2.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van wie is het?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Van wie is het?"
+        }
+      ],
+      "path": "/dia/Q2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van wie is het?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Van wie is het?"
+        }
+      ],
+      "path": "/dia/Q2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Van wie is het? Auteursrecht en licenties"
+        },
+        {
+          "kind": "added",
+          "text": "Auteursrecht en licenties: van wie is het?"
+        }
+      ],
+      "path": "/domein/q/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Van wie is het? Auteursrecht en licenties"
+        },
+        {
+          "kind": "added",
+          "text": "Auteursrecht en licenties: van wie is het?"
+        }
+      ],
+      "path": "/domein/q/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.4 De gevolgen van techniek voorspellen"
+        }
+      ],
+      "path": "/les/Q1.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.4 De gevolgen van techniek voorspellen"
+        }
+      ],
+      "path": "/les/Q1.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.4 De gevolgen van techniek voorspellen"
+        }
+      ],
+      "path": "/les/Q1.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.4 De gevolgen van techniek voorspellen"
+        }
+      ],
+      "path": "/les/Q1.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.4 De gevolgen van techniek voorspellen"
+        }
+      ],
+      "path": "/les/Q1.3/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.4 De gevolgen van techniek voorspellen"
+        }
+      ],
+      "path": "/les/Q1.3/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.4 De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden Q1.4: Voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden Q1.4: De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 8 (controle 1): A, vervolggevolg. Het eerste gevolg is \"pakjes komen veel sneller\"; \"mensen bestellen vaker online\" en \"winkelstraten krijgen minder klanten\" zijn vervolggevolgen."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 8 (controle 1): A, vervolggevolg. Het eerste gevolg is \"een pakje komt binnen tien minuten\"; \"mensen bestellen vaker online\" en \"winkelstraten krijgen minder klanten\" zijn vervolggevolgen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 13 (controle 3): D, het aantal bezorgde pakjes per jaar."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 13 (controle 3): D, het aantal bezorgde pakjes per jaar in onze gemeente."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. Signaal: het aantal leerlingen dat in een jaar Duits of Frans kiest op scholen in de regio, vergeleken met nu. Goed: getal, plek, moment. Slecht: \"mensen leren minder talen\" (geen getal, plek of moment)."
+        },
+        {
+          "kind": "added",
+          "text": "b. Signaal: het aantal leerlingen dat in een jaar Duits of Frans kiest op scholen in de regio, vergeleken met nu. Goed: getal, plek, moment. Slecht: \"mensen leren minder talen\" (geen getal, geen plek en geen moment)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Ja. Bijvoorbeeld: \"Volgend jaar loopt het netwerk van de school vast door alle filmpjes.\" De school koopt daarom op tijd een sneller netwerk, en het loopt niet vast. Elk voorbeeld waarin iemand door de voorspelling iets anders doet, is goed."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Ja. Bijvoorbeeld: \"Iedereen gaat deze app gebruiken.\" Mensen downloaden hem om niets te missen."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Niet altijd. Een waarschuwing kan juist werken doordat ze niet uitkomt. Kijk of de aanname klopte: die kan zijn veranderd door de voorspelling zelf. Een goed antwoord noemt dat je dit moet nagaan voordat je oordeelt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1) Doel 2. Labels, bijvoorbeeld: filmen zeker, anders gedragen mogelijk, regels mogelijk. Een ander label is ook goed als het bij de aanname past. Veelgemaakte fout: alles \"zeker\" noemen, of een label zonder aanname."
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Doel 3. Signaal: het aantal winkels met een bordje \"bril af\" in de binnenstad, over een jaar. Veelgemaakte fout: een mening (\"mensen vinden het eng\") of iets zonder getal, plek of moment."
+        },
+        {
+          "kind": "added",
+          "text": "(T1) Doel 2. Labels met een aanname, bijvoorbeeld: filmen zeker (als veel mensen de bril dragen), anders gedragen mogelijk (als mensen de bril herkennen), regels mogelijk (als er klachten komen). Een ander label is ook goed als het bij de aanname past. Veelgemaakte fout: alles \"zeker\" noemen, of een label zonder aanname."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Doel 3. Signaal: het aantal winkels met een bordje \"bril af\" in de binnenstad, over een jaar. Veelgemaakte fout: een mening (\"mensen vinden het eng\") of iets zonder getal of gebeurtenis, plek en moment."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q2.1 Van wie is het? Auteursrecht en licenties"
+        },
+        {
+          "kind": "added",
+          "text": "Q2.1 Auteursrecht en licenties: van wie is het?"
+        }
+      ],
+      "path": "/les/Q1.4/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.4 De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden Q1.4: Voorspellen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden Q1.4: De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 8 (controle 1): A, vervolggevolg. Het eerste gevolg is \"pakjes komen veel sneller\"; \"mensen bestellen vaker online\" en \"winkelstraten krijgen minder klanten\" zijn vervolggevolgen."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 8 (controle 1): A, vervolggevolg. Het eerste gevolg is \"een pakje komt binnen tien minuten\"; \"mensen bestellen vaker online\" en \"winkelstraten krijgen minder klanten\" zijn vervolggevolgen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 13 (controle 3): D, het aantal bezorgde pakjes per jaar."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 13 (controle 3): D, het aantal bezorgde pakjes per jaar in onze gemeente."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. Signaal: het aantal leerlingen dat in een jaar Duits of Frans kiest op scholen in de regio, vergeleken met nu. Goed: getal, plek, moment. Slecht: \"mensen leren minder talen\" (geen getal, plek of moment)."
+        },
+        {
+          "kind": "added",
+          "text": "b. Signaal: het aantal leerlingen dat in een jaar Duits of Frans kiest op scholen in de regio, vergeleken met nu. Goed: getal, plek, moment. Slecht: \"mensen leren minder talen\" (geen getal, geen plek en geen moment)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Ja. Bijvoorbeeld: \"Volgend jaar loopt het netwerk van de school vast door alle filmpjes.\" De school koopt daarom op tijd een sneller netwerk, en het loopt niet vast. Elk voorbeeld waarin iemand door de voorspelling iets anders doet, is goed."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Ja. Bijvoorbeeld: \"Iedereen gaat deze app gebruiken.\" Mensen downloaden hem om niets te missen."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Niet altijd. Een waarschuwing kan juist werken doordat ze niet uitkomt. Kijk of de aanname klopte: die kan zijn veranderd door de voorspelling zelf. Een goed antwoord noemt dat je dit moet nagaan voordat je oordeelt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1) Doel 2. Labels, bijvoorbeeld: filmen zeker, anders gedragen mogelijk, regels mogelijk. Een ander label is ook goed als het bij de aanname past. Veelgemaakte fout: alles \"zeker\" noemen, of een label zonder aanname."
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Doel 3. Signaal: het aantal winkels met een bordje \"bril af\" in de binnenstad, over een jaar. Veelgemaakte fout: een mening (\"mensen vinden het eng\") of iets zonder getal, plek of moment."
+        },
+        {
+          "kind": "added",
+          "text": "(T1) Doel 2. Labels met een aanname, bijvoorbeeld: filmen zeker (als veel mensen de bril dragen), anders gedragen mogelijk (als mensen de bril herkennen), regels mogelijk (als er klachten komen). Een ander label is ook goed als het bij de aanname past. Veelgemaakte fout: alles \"zeker\" noemen, of een label zonder aanname."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Doel 3. Signaal: het aantal winkels met een bordje \"bril af\" in de binnenstad, over een jaar. Veelgemaakte fout: een mening (\"mensen vinden het eng\") of iets zonder getal of gebeurtenis, plek en moment."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q2.1 Van wie is het? Auteursrecht en licenties"
+        },
+        {
+          "kind": "added",
+          "text": "Q2.1 Auteursrecht en licenties: van wie is het?"
+        }
+      ],
+      "path": "/les/Q1.4/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.4 De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.3 Nieuws, bubbels en democratie"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.3 Nieuws, filterbubbels en democratie"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.5 Een toekomstscenario onderbouwen (alleen vwo); havo gaat door met Q2.1 Van wie is het? Auteursrecht en licenties"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.5 Een toekomstscenario onderbouwen (alleen vwo); havo gaat door met Q2.1 Auteursrecht en licenties: van wie is het?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 14: eerder verklapt het de ontdekking. De hints staan achteraan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Havo opdracht 2 en 3, vwo 3 en 4"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Havo opdracht 2 en 3, vwo 3 en 4a"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla op slide 3 de tweede schrijfvraag over en doe slide 4 mondeling; dat scheelt twee minuten. Laat bij het zelfstandig werken alleen opdracht 3 maken. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Sla de tweede vraag op slide 3 niet over. Doe slide 8 mondeling en laat op slide 14 één signaal voorlezen. Laat bij het zelfstandig werken alleen opdracht 3 maken. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Een tweede eerste gevolg: er zijn minder chauffeurs nodig, als het bedrijf kiest om te besparen.\""
+        },
+        {
+          "kind": "added",
+          "text": "2 \"Een tweede eerste gevolg: er zijn minder chauffeurs nodig. Dat volgt direct: in zo'n bus zit er geen. Hoeveel minder, hangt af van hoe gewoon die bussen worden.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "De ja-neevragen stel je alleen als minder dan 80% het goed had."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Drone, online bestellen, winkelstraten: wat is het laatste gevolg? A (vervolggevolg) 1 Nog één keten samen op het bord, bijvoorbeeld de smartphone"
+        },
+        {
+          "kind": "removed",
+          "text": "1b 8 \"Pakjes komen sneller.\" Is dat een vervolggevolg van de drone? (ja of nee) Nee 1 Vraag: \"Komt het direct van de drone?\" Dan is het een eerste gevolg"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Winkelstraten krijgen minder klanten. Wat voor gevolg is dat? A (vervolggevolg) 1 Nog één keten samen op het bord, bijvoorbeeld de smartphone"
+        },
+        {
+          "kind": "added",
+          "text": "1b 8 \"Een pakje komt binnen tien minuten.\" Is dat een vervolggevolg van de drone? (ja of nee) Nee 1 Vraag: \"Komt het direct van de drone?\" Dan is het een eerste gevolg"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 13 Welk signaal toont dat mensen vaker online bestellen? D (bezorgde pakjes per jaar) 3 Twee goede en twee slechte signalen op het bord"
+        },
+        {
+          "kind": "added",
+          "text": "3 13 Welk signaal toont dat mensen vaker online bestellen? D (bezorgde pakjes per jaar in onze gemeente) 3 Twee goede en twee slechte signalen op het bord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voorbeeld voor opdracht 1: eerste gevolg \"mensen kunnen overal praten zonder de taal te kennen\" (zeker, als het oortje goed vertaalt); vervolggevolg 1 \"minder mensen leren een vreemde taal\" (mogelijk, het hangt af van wat mensen kiezen); vervolggevolg 2 \"meer mensen werken en reizen in landen waar ze de taal niet spreken\" (waarschijnlijk, het past bij wat mensen al doen). Signaal: het aantal leerlingen dat in een jaar Duits of Frans kiest op scholen in de regio, vergeleken met nu. Slecht: \"mensen leren minder talen\" (geen getal, plek of moment)."
+        },
+        {
+          "kind": "added",
+          "text": "Voorbeeld voor opdracht 1: eerste gevolg \"mensen kunnen overal praten zonder de taal te kennen\" (zeker, als het oortje goed vertaalt); vervolggevolg 1 \"minder mensen leren een vreemde taal\" (mogelijk, het hangt af van wat mensen kiezen); vervolggevolg 2 \"meer mensen werken en reizen in landen waar ze de taal niet spreken\" (waarschijnlijk, het past bij wat mensen al doen). Signaal: het aantal leerlingen dat in een jaar Duits of Frans kiest op scholen in de regio, vergeleken met nu. Slecht: \"mensen leren minder talen\" (geen getal, geen plek en geen moment)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1510 min Begin pas als moment 4 goed ging; maak anders eerst opdracht 1 samen af. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Havo opdracht 4, vwo opdracht 2.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1510 min Begin pas als moment 4 goed ging; maak anders eerst opdracht 1 samen af. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Havo opdracht 4, vwo opdracht 2, daarna 6.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Het onzekerste gevolg; wie wint en wie verliest extra in de les 3 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "4 Het onzekerste gevolg; wie wint en wie verliest extra 4a in de les, 4b en 4c huiswerk 3 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "6 (extra) Kan een voorspelling zichzelf veranderen? wie klaar is wie klaar is 8 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: opdracht 5 (ongeveer 15 minuten). Vwo ook opdracht 2 (3 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: opdracht 5 (ongeveer 15 minuten). Vwo ook opdracht 2, 4b en 4c (samen ongeveer 6 minuten)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Geef elk gevolg een label. (doel 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Geef elk gevolg een label en een aanname. (doel 2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voorbeeld: \"Mensen filmen elkaar zonder dat het opvalt\" (zeker), \"Winkels vragen om de bril af te doen\" (mogelijk); signaal: het aantal winkels met een bordje \"bril af\", in een stad, na een jaar."
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (signaal zonder getal, plek of moment … %). Is vraag 3 bij minder dan 80% goed, begin de volgende les dan met één minuut over goede en slechte signalen. Bij vraag 2: neem de labels nog één keer door met de bussenketen van slide 10."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 17 Vooruitblik op Q2.1: \"Van wie is wat je maakt?\" Vwo komt in Q1.5 terug op labels, aannames en signalen."
+        },
+        {
+          "kind": "added",
+          "text": "Voorbeeld: \"Mensen filmen elkaar zonder dat het opvalt\" (zeker, als veel mensen zo'n bril dragen), \"Winkels vragen om de bril af te doen\" (mogelijk, als klanten erover klagen); signaal: het aantal winkels met een bordje \"bril af\", in een stad, na een jaar."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (signaal zonder getal of gebeurtenis, plek en moment … %). Is vraag 3 bij minder dan 80% goed, begin de volgende les dan met één minuut over goede en slechte signalen. Bij vraag 2: neem de labels nog één keer door met de bussenketen van slide 10."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 17 Vooruitblik op Q2.1: \"Van wie is wat je maakt?\" Vwo gaat eerst naar Q1.5 en komt daar terug op labels, aannames en signalen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: twee takken, een aanname bij elk gevolg, en in opdracht 4 het onzekerste gevolg met een winnaar en een verliezer. Q1.5 bouwt hierop een onderbouwd scenario."
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: havo opdracht 4, vwo opdracht 2. Opdracht 5, het interview, is huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: twee takken, een aanname bij elk gevolg, en in opdracht 4a het onzekerste gevolg met een winnaar en een verliezer. Q1.5 bouwt hierop een onderbouwd scenario."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: havo opdracht 4, vwo opdracht 2, daarna opdracht 6. Opdracht 5, het interview, is huiswerk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q2.1 Van wie is het? Auteursrecht en licenties"
+        },
+        {
+          "kind": "added",
+          "text": "Q2.1 Auteursrecht en licenties: van wie is het?"
+        }
+      ],
+      "path": "/les/Q1.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 15,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.4 De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.3 Nieuws, bubbels en democratie"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.3 Nieuws, filterbubbels en democratie"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q1.5 Een toekomstscenario onderbouwen (alleen vwo); havo gaat door met Q2.1 Van wie is het? Auteursrecht en licenties"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.5 Een toekomstscenario onderbouwen (alleen vwo); havo gaat door met Q2.1 Auteursrecht en licenties: van wie is het?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 14: eerder verklapt het de ontdekking. De hints staan achteraan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Havo opdracht 2 en 3, vwo 3 en 4"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Havo opdracht 2 en 3, vwo 3 en 4a"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla op slide 3 de tweede schrijfvraag over en doe slide 4 mondeling; dat scheelt twee minuten. Laat bij het zelfstandig werken alleen opdracht 3 maken. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Sla de tweede vraag op slide 3 niet over. Doe slide 8 mondeling en laat op slide 14 één signaal voorlezen. Laat bij het zelfstandig werken alleen opdracht 3 maken. Sla het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Een tweede eerste gevolg: er zijn minder chauffeurs nodig, als het bedrijf kiest om te besparen.\""
+        },
+        {
+          "kind": "added",
+          "text": "2 \"Een tweede eerste gevolg: er zijn minder chauffeurs nodig. Dat volgt direct: in zo'n bus zit er geen. Hoeveel minder, hangt af van hoe gewoon die bussen worden.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "De ja-neevragen stel je alleen als minder dan 80% het goed had."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Drone, online bestellen, winkelstraten: wat is het laatste gevolg? A (vervolggevolg) 1 Nog één keten samen op het bord, bijvoorbeeld de smartphone"
+        },
+        {
+          "kind": "removed",
+          "text": "1b 8 \"Pakjes komen sneller.\" Is dat een vervolggevolg van de drone? (ja of nee) Nee 1 Vraag: \"Komt het direct van de drone?\" Dan is het een eerste gevolg"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Winkelstraten krijgen minder klanten. Wat voor gevolg is dat? A (vervolggevolg) 1 Nog één keten samen op het bord, bijvoorbeeld de smartphone"
+        },
+        {
+          "kind": "added",
+          "text": "1b 8 \"Een pakje komt binnen tien minuten.\" Is dat een vervolggevolg van de drone? (ja of nee) Nee 1 Vraag: \"Komt het direct van de drone?\" Dan is het een eerste gevolg"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 13 Welk signaal toont dat mensen vaker online bestellen? D (bezorgde pakjes per jaar) 3 Twee goede en twee slechte signalen op het bord"
+        },
+        {
+          "kind": "added",
+          "text": "3 13 Welk signaal toont dat mensen vaker online bestellen? D (bezorgde pakjes per jaar in onze gemeente) 3 Twee goede en twee slechte signalen op het bord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voorbeeld voor opdracht 1: eerste gevolg \"mensen kunnen overal praten zonder de taal te kennen\" (zeker, als het oortje goed vertaalt); vervolggevolg 1 \"minder mensen leren een vreemde taal\" (mogelijk, het hangt af van wat mensen kiezen); vervolggevolg 2 \"meer mensen werken en reizen in landen waar ze de taal niet spreken\" (waarschijnlijk, het past bij wat mensen al doen). Signaal: het aantal leerlingen dat in een jaar Duits of Frans kiest op scholen in de regio, vergeleken met nu. Slecht: \"mensen leren minder talen\" (geen getal, plek of moment)."
+        },
+        {
+          "kind": "added",
+          "text": "Voorbeeld voor opdracht 1: eerste gevolg \"mensen kunnen overal praten zonder de taal te kennen\" (zeker, als het oortje goed vertaalt); vervolggevolg 1 \"minder mensen leren een vreemde taal\" (mogelijk, het hangt af van wat mensen kiezen); vervolggevolg 2 \"meer mensen werken en reizen in landen waar ze de taal niet spreken\" (waarschijnlijk, het past bij wat mensen al doen). Signaal: het aantal leerlingen dat in een jaar Duits of Frans kiest op scholen in de regio, vergeleken met nu. Slecht: \"mensen leren minder talen\" (geen getal, geen plek en geen moment)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1510 min Begin pas als moment 4 goed ging; maak anders eerst opdracht 1 samen af. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Havo opdracht 4, vwo opdracht 2.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1510 min Begin pas als moment 4 goed ging; maak anders eerst opdracht 1 samen af. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Havo opdracht 4, vwo opdracht 2, daarna 6.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Het onzekerste gevolg; wie wint en wie verliest extra in de les 3 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "4 Het onzekerste gevolg; wie wint en wie verliest extra 4a in de les, 4b en 4c huiswerk 3 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "6 (extra) Kan een voorspelling zichzelf veranderen? wie klaar is wie klaar is 8 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: opdracht 5 (ongeveer 15 minuten). Vwo ook opdracht 2 (3 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: opdracht 5 (ongeveer 15 minuten). Vwo ook opdracht 2, 4b en 4c (samen ongeveer 6 minuten)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Geef elk gevolg een label. (doel 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Geef elk gevolg een label en een aanname. (doel 2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voorbeeld: \"Mensen filmen elkaar zonder dat het opvalt\" (zeker), \"Winkels vragen om de bril af te doen\" (mogelijk); signaal: het aantal winkels met een bordje \"bril af\", in een stad, na een jaar."
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (signaal zonder getal, plek of moment … %). Is vraag 3 bij minder dan 80% goed, begin de volgende les dan met één minuut over goede en slechte signalen. Bij vraag 2: neem de labels nog één keer door met de bussenketen van slide 10."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 17 Vooruitblik op Q2.1: \"Van wie is wat je maakt?\" Vwo komt in Q1.5 terug op labels, aannames en signalen."
+        },
+        {
+          "kind": "added",
+          "text": "Voorbeeld: \"Mensen filmen elkaar zonder dat het opvalt\" (zeker, als veel mensen zo'n bril dragen), \"Winkels vragen om de bril af te doen\" (mogelijk, als klanten erover klagen); signaal: het aantal winkels met een bordje \"bril af\", in een stad, na een jaar."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (signaal zonder getal of gebeurtenis, plek en moment … %). Is vraag 3 bij minder dan 80% goed, begin de volgende les dan met één minuut over goede en slechte signalen. Bij vraag 2: neem de labels nog één keer door met de bussenketen van slide 10."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 17 Vooruitblik op Q2.1: \"Van wie is wat je maakt?\" Vwo gaat eerst naar Q1.5 en komt daar terug op labels, aannames en signalen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: twee takken, een aanname bij elk gevolg, en in opdracht 4 het onzekerste gevolg met een winnaar en een verliezer. Q1.5 bouwt hierop een onderbouwd scenario."
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: havo opdracht 4, vwo opdracht 2. Opdracht 5, het interview, is huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: twee takken, een aanname bij elk gevolg, en in opdracht 4a het onzekerste gevolg met een winnaar en een verliezer. Q1.5 bouwt hierop een onderbouwd scenario."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: havo opdracht 4, vwo opdracht 2, daarna opdracht 6. Opdracht 5, het interview, is huiswerk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q2.1 Van wie is het? Auteursrecht en licenties"
+        },
+        {
+          "kind": "added",
+          "text": "Q2.1 Auteursrecht en licenties: van wie is het?"
+        }
+      ],
+      "path": "/les/Q1.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
