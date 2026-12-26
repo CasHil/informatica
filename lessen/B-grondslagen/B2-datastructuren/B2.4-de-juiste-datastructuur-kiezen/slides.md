@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B2 Datastructuren.
 layout: cover
 ---
 
-# Welke structuur kies je?
+# De juiste datastructuur kiezen
 
-Datastructuren vergelijken
+Welke structuur kies je?
 
 <!--
 Les B2.4. Vorige les: B2.3 Bomen: gegevens met vertakkingen. Volgende les: B3.1 Toestanden: wat een machine onthoudt.
@@ -21,9 +21,9 @@ Bedien de interactieve slides in het venster dat de klas ziet.
 clicks: 1
 ---
 
-# Wat kosten zoeken en namen[500] in een rij van 10 000?
+# Hoeveel stappen kosten zoeken en namen[500]?
 
-Tel de stappen, in het ergste geval.
+Een rij met 10 000 namen, in het ergste geval.
 
 <Keuze :opties="['1 en 10&nbsp;000', '10&nbsp;000 en 1', '10&nbsp;000 en 500', '5000 en 1']" :goed="1" />
 
@@ -62,6 +62,8 @@ clicks: 1
 
 # Duel 1: welke structuur wint?
 
+Steek je hand op: rij, keten of boom.
+
 <Duel :scenario="0" />
 
 <!--
@@ -77,6 +79,8 @@ clicks: 1
 
 # Duel 2: nu een andere klus
 
+Steek je hand op: rij, keten of boom.
+
 <Duel :scenario="1" />
 
 <!--
@@ -91,6 +95,8 @@ clicks: 1
 ---
 
 # Duel 3: en nu?
+
+Steek je hand op: rij, keten of boom.
 
 <Duel :scenario="2" />
 
@@ -120,9 +126,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Het totaal aantal stappen uitrekenen
-- Eerst de vorm bekijken, dan kiezen
-- Je keuze onderbouwen met tellen of elegantie
+- Uitrekenen hoeveel stappen een klus kost
+- Een structuur kiezen die bij de gegevens past
+- Uitleggen waarom je die keuze maakt
 
 </Stagger>
 
@@ -204,7 +210,7 @@ Minder dan 80% goed: reken beide kolommen samen op het bord uit, klik terug naar
 
 ---
 
-# Bij een kleine n wint de elegante keuze
+# Bij weinig gegevens wint de elegante keuze
 
 <div style="display: grid; grid-template-columns: 1fr 1.3fr; gap: 20px; margin-top: 6px">
 <div>
@@ -225,7 +231,7 @@ print(leerling["cijfer"])
 </div>
 </div>
 
-Allebei printen ze 9 in één stap. Elegant is wat bij je gegevens past: rechts staat wat de 9 is. Een tupel, ("Noor", 9), werkt als links, maar verander je niet per ongeluk.
+Allebei kost één stap. Rechts zie je wat de 9 is. Dat is elegant: het past bij je gegevens.
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: efficiëntie is niet het enige. Een keuze is elegant als hij past bij de vorm, korte code geeft en weinig fouten toelaat.
@@ -284,14 +290,14 @@ Minder dan 80% goed: nog één geval samen doen voor het zelfstandig werken.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Opdracht 2a, 2b en 3; vwo ook 5a en 5b
+- Havo: opdracht 2a, 2b en 3
+- Vwo: ook 5a en 5b
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
-- Klaar? Maak opdracht 6
+- Vast? Hint, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-De rest is huiswerk.
+Klaar? Maak opdracht 6. Thuis havo: 1b, 2c en 4. Thuis vwo: 1b, 2c, 4 en 5c tot en met 5f.
 
 </div>
 
@@ -299,7 +305,7 @@ De rest is huiswerk.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 2, 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de opdrachten per route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 2, 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 2a.
 Alles op papier, een rekenmachine mag. Havo: 2a en 2b 4 minuten, opdracht 3 (zes situaties) 6 minuten. Vwo: 2a en 2b 3 minuten, opdracht 3 4 minuten, 5a en 5b 3 minuten.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
@@ -327,7 +333,7 @@ Ik sorteer de briefjes na de les op vraag 1 en noteer per antwoord het percentag
 layout: end
 ---
 
-# Hoe werkt een eindige automaat?
+# Wat moet een snoepautomaat onthouden?
 
 Volgende les: toestanden en overgangen
 

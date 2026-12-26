@@ -12,7 +12,7 @@ Een duel tussen de rij, de keten en de boom, in drie rondes. De klas stemt voora
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B2.3 Bomen: gegevens met vertakkingen |
 | **Volgende les** | B3.1 Toestanden: wat een machine onthoudt |
-| **Voorkennis** | lineair zoeken kost in het ergste geval n vergelijkingen (B1.2); de rij (Python-lijst) en de keten met hun stappen: index opvragen 1 tegen hoogstens n, voorin invoegen n + 1 tegen 2 (B2.1); tupel en record (B2.2); de zoekboom (B2.3). Vwo, opdracht 5: binair zoeken met ⌊log₂ n⌋ + 1 (B1.3) en de scheve zoekboom (B2.3) |
+| **Voorkennis** | lineair zoeken kost in het ergste geval n vergelijkingen (B1.2, de les over lineair zoeken); de rij (Python-lijst) en de keten met hun stappen: index opvragen 1 tegen hoogstens n, voorin invoegen n + 1 tegen 2 (B2.1); tupel en record (B2.2); de zoekboom (B2.3). Vwo, opdracht 5: binair zoeken met ⌊log₂ n⌋ + 1 (B1.3) en de scheve zoekboom (B2.3) |
 
 Deze les vergelijkt de structuren van B2.1 tot en met B2.3. De kostentabel (slide 3 en bovenaan het werkblad) telt met de telregels van B2.1, bij **n = 10 000**: het ergste geval voor de rij en de keten, en een zoekboom in balans met 14 niveaus.
 
@@ -94,12 +94,7 @@ Vraag na duel 3: "Welke structuur is nu de beste?" De klas zegt zelf dat het afh
 
 **Slide 11, 4 minuten: een nieuwsfeed.** 1000 keer voorin invoegen en 200 keer opvragen op index. Zeg bij elke bewerking dezelfde drie zinnen: "Welke bewerking, en hoe vaak? Wat kost één keer, per structuur? Keer het aantal, dan optellen."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Voorin invoegen, 1000 keer. De rij schuift alles op en zet de nieuwe neer: 10 001, keer 1000 is 10 001 000. De keten maakt een knoop en past de kop aan: 2, keer 1000 is 2000. Een boom heeft geen voorkant: die valt af." |
-| 2 | "Opvragen op index, 200 keer. De rij springt erheen: 200. De keten loopt hoogstens 10 000 knopen langs: 2 000 000." |
-| 3 | "Optellen. Rij 10 001 200, keten 2 002 000." |
-| 4 | "De keten wint, met ongeveer een factor vijf. Vraag ik 2000 keer op in plaats van 200, dan kost de keten 20 002 000 en wint de rij." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: tellen wint van gokken, want de uitkomst kantelt als de mix verandert.
 
@@ -155,7 +150,7 @@ Alles op papier; een rekenmachine mag.
 | 2c | Derde mix, met "kan niet" | huiswerk | huiswerk |
 | 3 | Zes situaties: vorm en structuur | in de les, 6 min. | in de les, 4 min. |
 | 4a tot en met 4e | Sam op drie manieren, elegantie vergelijken | huiswerk | huiswerk |
-| 4f | Drie situaties in Python, met computer | huiswerk | huiswerk |
+| 4f | Drie situaties in Python, op computer of papier | huiswerk | huiswerk |
 | 5a, 5b | Gesorteerde rij en scheve zoekboom erbij | overslaan | in de les, 3 min. |
 | 5c tot en met 5f | Wanneer wint de gesorteerde rij; de zwakke plek van de zoekboom | overslaan | huiswerk |
 | 6 | Zelf drie klussen bedenken | extra | extra |
@@ -198,8 +193,8 @@ Noteer na de les per vraag het percentage goed. Wie vraag 1 fout heeft, maakt op
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
-- Computers met Python voor opdracht 4f, thuis.
+- De [dia's](slides.md) op het grote scherm.
+- Per leerling: een [werkblad](werkblad.md), een wisbordje met stift en een briefje voor het exit-ticket. Een bakje naamstokjes.
+- Thuis een computer met Python voor opdracht 4f. Zonder computer: op papier.
 - Slide 3 tot en met 6, 9 en 11 zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld. Bedien ze in het venster dat de klas ziet.
 - De kostentabel telt stappen, geen seconden. Echte tijd hangt af van de computer en de Python-versie.

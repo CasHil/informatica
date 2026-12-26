@@ -109,6 +109,8 @@ Boom, want een map bevat mappen. Elke knoop is een record met een naam en een ri
 
 Voorbeelden (n = 10 000). Rij wint: een afspeellijst, 5000 × opvragen op index en 10 × toevoegen: rij 5010, keten 50 000 020, boom kan niet. Keten wint: laatst geopend, 10 000 × voorin invoegen: keten 20 000, rij 100 010 000, boom kan niet. Boom wint: een telefoonboek, 1000 × zoeken en 10 × toevoegen: boom 14 150, rij 10 000 010, keten 10 000 020. Ook andere mixen zijn goed als de rekensom klopt en de winnaar het laagste totaal heeft.
 
+De keten wint van de boom als je heel veel vaker toevoegt dan zoekt (meer dan ongeveer 770 keer). Voorbeeld: 1 keer zoeken en 1000 keer toevoegen: keten 12 000, boom 15 014. De rij wint dan ook van de keten: 11 000 stappen. Een goed antwoord noemt een voorbeeld met de rekensom.
+
 ## Exit-ticket
 
 1. (T1, doel 1) Rij: 5000 × 10 001 + 5 × 1 = 50 005 005. Keten: 5000 × 2 + 5 × 10 000 = 60 000. De keten. Veelgemaakte fouten: de rij kiezen omdat opvragen op index 1 stap kost, zonder te rekenen; het aantal keer niet met de stappen vermenigvuldigen.
