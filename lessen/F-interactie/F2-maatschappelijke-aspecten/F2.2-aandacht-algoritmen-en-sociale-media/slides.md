@@ -12,7 +12,7 @@ layout: cover
 Wie kiest eigenlijk wat jij in je feed ziet?
 
 <!--
-Les F2.2. Vorige les: F2.1 (hoe techniek ons contact veranderde). Volgende les: F3.1 (wat weten ze van jou?). Deze les belooft daar niets van.
+Les F2.2. Vorige les: F2.1 (hoe techniek ons contact veranderde). Volgende les: F3.1 (wat apps en websites over jou weten). Deze les belooft daar niets van.
 Klaarleggen: wisbordjes en stiften, werkblad F2.2 (één per leerling, met de argumentkaarten), exit-tickets.
 Er komen geen echte apps, bedragen of gebruikers in deze les; Sam en Noor zijn voorbeeldgebruikers.
 -->
