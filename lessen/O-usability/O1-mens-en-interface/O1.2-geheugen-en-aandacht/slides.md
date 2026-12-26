@@ -12,7 +12,7 @@ layout: cover
 Wat kan een gebruiker tegelijk vasthouden?
 
 <!--
-Les O1.2. Vorige les: O1.1 Hoe je ogen een scherm lezen. Volgende les: O1.3 Mikken en kiezen.
+Les O1.2. Vorige les: O1.1 Hoe je ogen een scherm lezen. Volgende les: O1.3 Snel de juiste knop raken.
 Klaarleggen: wisbordjes en stiften, papier of schrift per leerling, werkblad O1.2, exit-tickets, een stopwatch of de klok van de klas.
 Brug: vorige les ging het over het oog (biologisch model) en over opvallen en groeperen (cognitief model). Vandaag gaat het over wat het brein met het gezien heeft.
 -->
@@ -289,7 +289,7 @@ layout: end
 
 # Het scherm onthoudt, de gebruiker kiest
 
-Volgende les: mikken en kiezen
+Volgende les: snel de juiste knop raken
 
 <!--
 AFSLUITING (0:49). Het kernidee van vandaag: laat het ontwerp onthouden, niet de gebruiker.

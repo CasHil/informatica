@@ -140,7 +140,7 @@ Wie bij moment 2 tot en met 5 fout had, doet opdracht 1 eerst met jou. Vraag tij
 
 Na de les: vraag 1: vier … %, zeven … %, elf … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin O1.3 dan met één brokkenopgave op het bord.
 
-**Slide 18.** Vat samen: "Het scherm onthoudt, de gebruiker kiest." Volgende les: mikken en kiezen.
+**Slide 18.** Vat samen: "Het scherm onthoudt, de gebruiker kiest." Volgende les: snel de juiste knop raken.
 
 ## Differentiatie havo/vwo
 
