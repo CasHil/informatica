@@ -1,4 +1,4 @@
-# Werkblad K1.2: Waarheidstabellen en formules vereenvoudigen
+# Werkblad K1.2: Waarheidstabellen en formules korter maken
 
 Naam: ............................................  Klas: ..............
 

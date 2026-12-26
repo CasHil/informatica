@@ -10,7 +10,7 @@ Wie is de grootouder van Mees? Niemand heeft het opgeschreven, en toch weet de k
 | **Niveau** | alleen vwo; havo slaat deze les over. In het zelfstandig werken is er een basisroute en een verdiepingsroute |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | J1.7 Eén probleem, drie paradigma's |
+| **Vorige les** | J1.7 Eén programma in drie paradigma's |
 | **Volgende les** | J1.9 Hogere-ordefuncties en luie evaluatie |
 | **Voorkennis** | een lijst met lijstjes erin lezen: `ouders[1][0]` van links naar rechts (D1.13, D1.17); een dictionary met sleutels en waarden, `in` en een waarde veranderen (D1.16); `for` met `range` en door een lijst lopen (D1.8, D1.14); functies met parameters en `return`, en `None` als er niets terugkomt (D1.10, D1.11); `.upper()` op een tekst (D1.15); recursie met een basisgeval en een recursieve stap (D1.28) |
 

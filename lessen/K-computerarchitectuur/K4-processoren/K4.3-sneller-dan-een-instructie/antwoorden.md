@@ -1,4 +1,4 @@
-# Antwoorden K4.3: Sneller dan één instructie tegelijk
+# Antwoorden K4.3: Snellere processors: pijplijn en meer kernen
 
 De Python-uitkomsten komen uit de functie van opdracht 6. Het aantal instructies en sprongen van de lussen komt uit `machine.py` van K3.3.
 

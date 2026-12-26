@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J1.1 Meer dan één manier van denken"
+title: "J1.1 Programmeerparadigma's: verschillende manieren van programmeren"
 info: Informatica havo/vwo, thema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
 ---

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K2.1 Van formule naar poort"
+title: "K2.1 Logische poorten: een formule als schakeling"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K2 Digitale schakelingen.
 layout: cover
 ---

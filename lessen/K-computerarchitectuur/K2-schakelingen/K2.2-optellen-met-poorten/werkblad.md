@@ -1,4 +1,4 @@
-# Werkblad K2.2: Optellen met poorten
+# Werkblad K2.2: Optellen met logische poorten
 
 Naam: ............................................  Klas: ..............
 

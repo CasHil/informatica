@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K4.2 Eindopdracht computerarchitectuur"
+title: "K4.2 Eindopdracht: een schakeling of machinetaalprogramma maken"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K4 Variatie in computerarchitectuur.
 layout: cover
 ---

@@ -1,4 +1,4 @@
-# Antwoorden K1.1: Waar of onwaar
+# Antwoorden K1.1: AND, OR en NOT: rekenen met waar en onwaar
 
 Alle tabellen zijn nagerekend met Python (`and`, `or`, `not` over alle standen).
 

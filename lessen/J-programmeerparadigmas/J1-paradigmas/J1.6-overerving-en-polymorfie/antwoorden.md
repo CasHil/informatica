@@ -1,4 +1,4 @@
-# Antwoorden J1.6: Overerving en polymorfie
+# Antwoorden J1.6: Overerving en polymorfie: klassen uitbreiden
 
 Alle code is uitgevoerd met Python 3.15; de foutmeldingen zijn die van 3.11 en nieuwer.
 

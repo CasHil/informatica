@@ -1,4 +1,4 @@
-# Werkblad K4.1: Van telefoon tot supercomputer
+# Werkblad K4.1: Waarom chips van telefoon tot supercomputer verschillen
 
 Naam: ............................................  Klas: ..............
 

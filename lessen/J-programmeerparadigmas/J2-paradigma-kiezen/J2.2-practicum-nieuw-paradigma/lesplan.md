@@ -1,4 +1,4 @@
-# Lesplan J2.2: Practicum, een programma in een nieuw paradigma
+# Lesplan J2.2: Practicum: een programma omzetten naar een ander paradigma
 
 Yara stond op de lijst met voldoendes en na het ombouwen van het programma is ze verdwenen. Welke regel deed dat? De klas vindt de fout, en ziet waarom je de oude uitvoer bewaart voordat je iets verandert. Daarna gaan de leerlingen zelf aan de slag. Ze zetten een programma stap voor stap om naar een andere stijl en controleren elke keer of alles nog klopt.
 
@@ -11,7 +11,7 @@ Yara stond op de lijst met voldoendes en na het ombouwen van het programma is ze
 | **Duur** | 50 minuten; practicumles, de voorbereiding op de eindopdracht J2.3 |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | J2.1 Welk paradigma past bij welk probleem? |
-| **Volgende les** | J2.3 Eindopdracht: bouwen en de keuze verantwoorden |
+| **Volgende les** | J2.3 Eindopdracht: een programma bouwen en je paradigma verantwoorden |
 | **Voorkennis** | functioneel programmeren: functies zonder bijwerkingen, `map`, `filter` en `reduce` (J1.2, J1.3); klasse, object, methode en `self` (J1.5); het herschrijven van D2.5 (de code verandert, het gedrag niet, de tests blijven gelijk), het zoekgebied van D2.2, lijst van dictionaries (D1.17); drie criteria en een keuzekaart (J2.1) |
 
 **Aansluiting.** Uit J1.3 kent de klas `reduce` met een beginwaarde; de functionele route gebruikt het alleen in `beste`. Uit J1.5 kent ze `__init__`, `self`, attributen en methoden. Nieuw zijn een methode die een andere methode van hetzelfde object aanroept (`self.gemiddelde()`) en een klasse `Klas` met een lijst objecten; die staan als bouwsteen op het werkblad. `lambda`, `__str__`, `@property` en overerving komen niet voor.

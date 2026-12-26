@@ -1,4 +1,4 @@
-# Lesplan K2.1: Van formule naar poort
+# Lesplan K2.1: Logische poorten: een formule als schakeling
 
 Twee schakelaars achter elkaar en een lamp: wanneer brandt hij? En als je ze naast elkaar zet? De klas voorspelt eerst en jij klikt daarna de stroom aan. Zo zien de leerlingen dat je een formule kunt bouwen. Ze leren de symbolen van drie poorten, volgen de enen en nullen door een schakeling en tekenen er zelf een bij een formule.
 
@@ -10,8 +10,8 @@ Twee schakelaars achter elkaar en een lamp: wanneer brandt hij? En als je ze naa
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K1.2 Waarheidstabellen en formules vereenvoudigen |
-| **Volgende les** | K2.2 Optellen met poorten |
+| **Vorige les** | K1.2 Waarheidstabellen en formules korter maken |
+| **Volgende les** | K2.2 Optellen met logische poorten |
 | **Voorkennis** | AND, OR, NOT, waarheidstabel, 1 en 0, voorrang en haakjes (K1.1); drie variabelen, acht rijen, De Morgan en dubbele ontkenning (K1.2); een bit is 1 of 0 (C4.1); de processor in de fysieke laag (E1.1, E1.2); `and`, `or`, `not`, functies met `return` en `for` (D1.6, D1.8, D1.11) voor opdracht 7 |
 
 ## Leerdoelen

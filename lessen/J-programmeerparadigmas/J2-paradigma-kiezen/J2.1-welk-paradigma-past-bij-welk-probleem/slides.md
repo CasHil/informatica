@@ -12,7 +12,7 @@ layout: cover
 Kiezen en dat verantwoorden
 
 <!--
-Les J2.1. Vorige les: J1.7 Eén probleem, drie paradigma's. Volgende les: J2.2 Practicum, een programma in een nieuw paradigma.
+Les J2.1. Vorige les: J1.7 Eén programma in drie paradigma's. Volgende les: J2.2 Practicum, een programma in een nieuw paradigma.
 Klaarleggen: wisbordjes en stiften, werkblad J2.1 (één per leerling), exit-tickets, de exit-tickets van J1.7 (vraag 1 en 2 gesorteerd).
 -->
 

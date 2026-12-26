@@ -1,4 +1,4 @@
-# Werkblad J1.9: Lui rekenen en functies die functies maken
+# Werkblad J1.9: Hogere-ordefuncties en luie evaluatie
 
 Naam: ............................................  Klas: ..............
 

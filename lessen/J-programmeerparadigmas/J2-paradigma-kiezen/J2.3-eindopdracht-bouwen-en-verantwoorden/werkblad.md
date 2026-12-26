@@ -1,4 +1,4 @@
-# Werkblad J2.3: Eindopdracht, bouwen en de keuze verantwoorden
+# Werkblad J2.3: Eindopdracht: een programma bouwen en je paradigma verantwoorden
 
 Naam: ............................................  Klas: ..............
 

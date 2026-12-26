@@ -1,4 +1,4 @@
-# Werkblad K3.3: Sprongen, lussen en het geheugen
+# Werkblad K3.3: Lussen en geheugen in machinetaal
 
 Naam: ............................................  Klas: ..............
 

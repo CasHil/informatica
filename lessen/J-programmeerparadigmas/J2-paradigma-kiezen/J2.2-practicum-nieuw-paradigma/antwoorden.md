@@ -1,4 +1,4 @@
-# Antwoorden J2.2: Practicum, een programma in een nieuw paradigma
+# Antwoorden J2.2: Practicum: een programma omzetten naar een ander paradigma
 
 Alle code is uitgevoerd met Python 3.13 en geeft de zes regels van het vangnet:
 

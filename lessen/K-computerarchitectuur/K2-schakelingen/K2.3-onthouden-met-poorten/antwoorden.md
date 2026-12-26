@@ -1,4 +1,4 @@
-# Antwoorden K2.3: Onthouden met poorten
+# Antwoorden K2.3: De flipflop: hoe een chip één bit onthoudt
 
 Alle reeksen en tikken zijn nagerekend met een kleine simulatie van twee NOR-poorten in Python.
 

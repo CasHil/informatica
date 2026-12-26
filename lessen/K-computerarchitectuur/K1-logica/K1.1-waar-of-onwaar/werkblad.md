@@ -1,4 +1,4 @@
-# Werkblad K1.1: Waar of onwaar
+# Werkblad K1.1: AND, OR en NOT: rekenen met waar en onwaar
 
 Naam: ............................................  Klas: ..............
 

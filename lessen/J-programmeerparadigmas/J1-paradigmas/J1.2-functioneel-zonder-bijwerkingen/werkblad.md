@@ -1,4 +1,4 @@
-# Werkblad J1.2: Functioneel, functies zonder bijwerkingen
+# Werkblad J1.2: Functioneel programmeren: functies zonder bijwerkingen
 
 Naam: ............................................  Klas: ..............
 

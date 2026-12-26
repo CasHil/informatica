@@ -1,4 +1,4 @@
-# Lesplan J1.1: Meer dan één manier van denken
+# Lesplan J1.1: Programmeerparadigma's: verschillende manieren van programmeren
 
 Leg een domme robot uit hoe hij de laagste prijs vindt. Dat kost een hele lijst stappen, en een ander tweetal loopt er vast op. Vraag het nu aan een slimme assistent. Eén zin is genoeg. De leerlingen ontdekken zo dat je een computer kunt vertellen hóé hij iets moet doen, of alleen wát je wilt hebben. Daarna schrijven ze hetzelfde programma op die twee manieren.
 
@@ -11,7 +11,7 @@ Leg een domme robot uit hoe hij de laagste prijs vindt. Dat kost een hele lijst 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen (eerste les van thema J); kern: D1.14 Door een lijst lopen |
-| **Volgende les** | J1.2 Functioneel: functies zonder bijwerkingen |
+| **Volgende les** | J1.2 Functioneel programmeren: functies zonder bijwerkingen |
 | **Voorkennis** | `for` over een lijst, een totaal dat groeit, het grootste of kleinste zoeken met een onthouden waarde (D1.14); variabelen als vakjes (D1.2); functies met `return` (D1.11); het woord toestand uit B3.1 (wordt hier opnieuw uitgelegd, dus niet nodig) |
 
 **Aansluiting op de buurlessen.** Dit is de eerste les van thema J. Latere lessen gebruiken de vier namen van slide 13 (imperatief, functioneel, objectgeoriënteerd, logisch) en de woorden toestand, hoe en wat uit deze les.

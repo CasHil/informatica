@@ -1,4 +1,4 @@
-# Antwoorden K4.1: Van telefoon tot supercomputer
+# Antwoorden K4.1: Waarom chips van telefoon tot supercomputer verschillen
 
 Alle getallen met het model zijn nagerekend in Python (tijd = 100 / klok × ((1 − p) + p / kernen), vermogen = 0,25 × kernen × klok³). De feitenkaart en de transistortellingen zijn afgerond. Controleer ze vóór de les met de bronnen onder Materiaal in het lesplan.
 

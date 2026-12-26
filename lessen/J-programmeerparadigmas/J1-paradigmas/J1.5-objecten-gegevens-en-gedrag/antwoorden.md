@@ -1,4 +1,4 @@
-# Antwoorden J1.5: Objectgeoriënteerd: gegevens en gedrag samen
+# Antwoorden J1.5: Objectgeoriënteerd programmeren: gegevens en gedrag samen
 
 Alle code is uitgevoerd met Python 3.13; de foutmeldingen zijn die van 3.11 en nieuwer.
 

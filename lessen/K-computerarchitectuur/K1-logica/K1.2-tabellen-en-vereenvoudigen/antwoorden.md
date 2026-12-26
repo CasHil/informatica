@@ -1,4 +1,4 @@
-# Antwoorden K1.2: Waarheidstabellen en formules vereenvoudigen
+# Antwoorden K1.2: Waarheidstabellen en formules korter maken
 
 Alle tabellen en alle regels zijn nagerekend met Python over alle standen.
 

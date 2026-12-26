@@ -1,4 +1,4 @@
-# Antwoorden K3.1: De instructieset
+# Antwoorden K3.1: De instructieset: wat een processor kan
 
 Alle getallen en programma's zijn nagerekend met een Python-versie van de machine uit de dia's, die dezelfde regels volgt.
 

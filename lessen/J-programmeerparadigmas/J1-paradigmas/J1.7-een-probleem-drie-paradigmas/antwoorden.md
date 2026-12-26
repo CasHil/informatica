@@ -1,4 +1,4 @@
-# Antwoorden J1.7: Eén probleem, drie paradigma's
+# Antwoorden J1.7: Eén programma in drie paradigma's
 
 Alle code is uitgevoerd met Python 3.15. Alle uitkomsten zijn nagerekend: de mand geeft 18 (3 + 6 + 1 + 8), met een fles cola van 2 erbij 21 (18 + 3).
 

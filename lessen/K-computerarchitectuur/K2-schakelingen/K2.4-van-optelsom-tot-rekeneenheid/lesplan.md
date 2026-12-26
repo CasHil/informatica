@@ -1,4 +1,4 @@
-# Lesplan K2.4: Van optelsom tot rekeneenheid
+# Lesplan K2.4: De rekeneenheid: hoe een processor rekent
 
 Je hebt alleen een opteller. Hoe trek je daarmee 3 van 5 af? Tweetallen zoeken drie minuten en komen uit bij een oud idee: tel -3 erbij op. Meer dan een paar bits omdraaien en er één bij doen is het niet. De leerlingen zetten vier optellers naast elkaar en zien hoe één schakeling twee opdrachten uitvoert. Daarmee hebben ze het hart van een processor.
 
@@ -10,7 +10,7 @@ Je hebt alleen een opteller. Hoe trek je daarmee 3 van 5 af? Tweetallen zoeken d
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K2.3 Onthouden met poorten: de flipflop |
+| **Vorige les** | K2.3 De flipflop: hoe een chip één bit onthoudt |
 | **Volgende les** | K3.1 De instructieset: wat een processor kan |
 | **Voorkennis** | de volledige opteller met som en overdracht (K2.2, [lesplan](../K2.2-optellen-met-poorten/lesplan.md)); XOR (K2.2); negatieve getallen in vier of acht bits: alle bits omdraaien en er 1 bijtellen (C4.3, [lesplan](../../../C-informatie/C4-standaardrepresentaties/C4.3-negatieve-getallen-en-kommagetallen/lesplan.md)); de accumulator A en de opdrachten TEL en AFTREK van de oefenmachine (E1.3, [lesplan](../../../E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md)); AND en OR op losse bits (K1.1, K1.2) |
 

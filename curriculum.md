@@ -261,16 +261,16 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| J1.1 | [Meer dan één manier van denken](lessen/J-programmeerparadigmas/J1-paradigmas/J1.1-meer-dan-een-manier-van-denken/lesplan.md) | hv |
-| J1.2 | [Functioneel: functies zonder bijwerkingen](lessen/J-programmeerparadigmas/J1-paradigmas/J1.2-functioneel-zonder-bijwerkingen/lesplan.md) | hv |
-| J1.3 | [Functies als waarde: map, filter, reduce](lessen/J-programmeerparadigmas/J1-paradigmas/J1.3-map-filter-reduce/lesplan.md) | hv |
+| J1.1 | [Programmeerparadigma's: verschillende manieren van programmeren](lessen/J-programmeerparadigmas/J1-paradigmas/J1.1-meer-dan-een-manier-van-denken/lesplan.md) | hv |
+| J1.2 | [Functioneel programmeren: functies zonder bijwerkingen](lessen/J-programmeerparadigmas/J1-paradigmas/J1.2-functioneel-zonder-bijwerkingen/lesplan.md) | hv |
+| J1.3 | [Functies doorgeven: map, filter en reduce](lessen/J-programmeerparadigmas/J1-paradigmas/J1.3-map-filter-reduce/lesplan.md) | hv |
 | J1.4 | [Recursie in plaats van lussen](lessen/J-programmeerparadigmas/J1-paradigmas/J1.4-recursie-in-plaats-van-lussen/lesplan.md) | hv |
-| J1.5 | [Objectgeoriënteerd: gegevens en gedrag samen](lessen/J-programmeerparadigmas/J1-paradigmas/J1.5-objecten-gegevens-en-gedrag/lesplan.md) | hv |
-| J1.6 | [Overerving en polymorfie](lessen/J-programmeerparadigmas/J1-paradigmas/J1.6-overerving-en-polymorfie/lesplan.md) | hv |
-| J1.7 | [Eén probleem, drie paradigma's](lessen/J-programmeerparadigmas/J1-paradigmas/J1.7-een-probleem-drie-paradigmas/lesplan.md) | hv |
+| J1.5 | [Objectgeoriënteerd programmeren: gegevens en gedrag samen](lessen/J-programmeerparadigmas/J1-paradigmas/J1.5-objecten-gegevens-en-gedrag/lesplan.md) | hv |
+| J1.6 | [Overerving en polymorfie: klassen uitbreiden](lessen/J-programmeerparadigmas/J1-paradigmas/J1.6-overerving-en-polymorfie/lesplan.md) | hv |
+| J1.7 | [Eén programma in drie paradigma's](lessen/J-programmeerparadigmas/J1-paradigmas/J1.7-een-probleem-drie-paradigmas/lesplan.md) | hv |
 | J2.1 | [Welk paradigma past bij welk probleem?](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.1-welk-paradigma-past-bij-welk-probleem/lesplan.md) | hv |
-| J2.2 | [Practicum: een programma in een nieuw paradigma](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.2-practicum-nieuw-paradigma/lesplan.md) | hv |
-| J2.3 | [Eindopdracht: bouwen en de keuze verantwoorden](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.3-eindopdracht-bouwen-en-verantwoorden/lesplan.md) | hv |
+| J2.2 | [Practicum: een programma omzetten naar een ander paradigma](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.2-practicum-nieuw-paradigma/lesplan.md) | hv |
+| J2.3 | [Eindopdracht: een programma bouwen en je paradigma verantwoorden](lessen/J-programmeerparadigmas/J2-paradigma-kiezen/J2.3-eindopdracht-bouwen-en-verantwoorden/lesplan.md) | hv |
 | J1.8 | [Logisch programmeren: feiten en regels](lessen/J-programmeerparadigmas/J1-paradigmas/J1.8-logisch-programmeren/lesplan.md) | v |
 | J1.9 | [Hogere-ordefuncties en luie evaluatie](lessen/J-programmeerparadigmas/J1-paradigmas/J1.9-hogere-ordefuncties-en-luie-evaluatie/lesplan.md) | v |
 
@@ -278,18 +278,18 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| K1.1 | [Waar of onwaar: rekenen met AND, OR en NOT](lessen/K-computerarchitectuur/K1-logica/K1.1-waar-of-onwaar/lesplan.md) | hv |
-| K1.2 | [Waarheidstabellen en formules vereenvoudigen](lessen/K-computerarchitectuur/K1-logica/K1.2-tabellen-en-vereenvoudigen/lesplan.md) | hv |
-| K2.1 | [Van formule naar poort](lessen/K-computerarchitectuur/K2-schakelingen/K2.1-van-formule-naar-poort/lesplan.md) | hv |
-| K2.2 | [Optellen met poorten](lessen/K-computerarchitectuur/K2-schakelingen/K2.2-optellen-met-poorten/lesplan.md) | hv |
-| K2.3 | [Onthouden met poorten: de flipflop](lessen/K-computerarchitectuur/K2-schakelingen/K2.3-onthouden-met-poorten/lesplan.md) | hv |
-| K2.4 | [Van optelsom tot rekeneenheid](lessen/K-computerarchitectuur/K2-schakelingen/K2.4-van-optelsom-tot-rekeneenheid/lesplan.md) | hv |
+| K1.1 | [AND, OR en NOT: rekenen met waar en onwaar](lessen/K-computerarchitectuur/K1-logica/K1.1-waar-of-onwaar/lesplan.md) | hv |
+| K1.2 | [Waarheidstabellen en formules korter maken](lessen/K-computerarchitectuur/K1-logica/K1.2-tabellen-en-vereenvoudigen/lesplan.md) | hv |
+| K2.1 | [Logische poorten: een formule als schakeling](lessen/K-computerarchitectuur/K2-schakelingen/K2.1-van-formule-naar-poort/lesplan.md) | hv |
+| K2.2 | [Optellen met logische poorten](lessen/K-computerarchitectuur/K2-schakelingen/K2.2-optellen-met-poorten/lesplan.md) | hv |
+| K2.3 | [De flipflop: hoe een chip één bit onthoudt](lessen/K-computerarchitectuur/K2-schakelingen/K2.3-onthouden-met-poorten/lesplan.md) | hv |
+| K2.4 | [De rekeneenheid: hoe een processor rekent](lessen/K-computerarchitectuur/K2-schakelingen/K2.4-van-optelsom-tot-rekeneenheid/lesplan.md) | hv |
 | K3.1 | [De instructieset: wat een processor kan](lessen/K-computerarchitectuur/K3-machinetaal/K3.1-de-instructieset/lesplan.md) | hv |
 | K3.2 | [Programmeren in machinetaal](lessen/K-computerarchitectuur/K3-machinetaal/K3.2-programmeren-in-machinetaal/lesplan.md) | hv |
-| K4.1 | [Van telefoon tot supercomputer: waarom chips verschillen](lessen/K-computerarchitectuur/K4-processoren/K4.1-waarom-chips-verschillen/lesplan.md) | hv |
-| K4.2 | [Eindopdracht: een schakeling of een machinetaalprogramma](lessen/K-computerarchitectuur/K4-processoren/K4.2-eindopdracht-schakeling-of-machinetaal/lesplan.md) | hv |
-| K3.3 | [Sprongen, lussen en het geheugen in machinetaal](lessen/K-computerarchitectuur/K3-machinetaal/K3.3-sprongen-lussen-en-geheugen/lesplan.md) | v |
-| K4.3 | [Sneller dan één instructie tegelijk](lessen/K-computerarchitectuur/K4-processoren/K4.3-sneller-dan-een-instructie/lesplan.md) | v |
+| K4.1 | [Waarom chips van telefoon tot supercomputer verschillen](lessen/K-computerarchitectuur/K4-processoren/K4.1-waarom-chips-verschillen/lesplan.md) | hv |
+| K4.2 | [Eindopdracht: een schakeling of machinetaalprogramma maken](lessen/K-computerarchitectuur/K4-processoren/K4.2-eindopdracht-schakeling-of-machinetaal/lesplan.md) | hv |
+| K3.3 | [Lussen en geheugen in machinetaal](lessen/K-computerarchitectuur/K3-machinetaal/K3.3-sprongen-lussen-en-geheugen/lesplan.md) | v |
+| K4.3 | [Snellere processors: pijplijn en meer kernen](lessen/K-computerarchitectuur/K4-processoren/K4.3-sneller-dan-een-instructie/lesplan.md) | v |
 
 #### L: Netwerken
 

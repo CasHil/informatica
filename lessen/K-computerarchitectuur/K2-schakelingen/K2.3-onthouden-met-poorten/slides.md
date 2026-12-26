@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K2.3 Onthouden met poorten"
+title: "K2.3 De flipflop: hoe een chip één bit onthoudt"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K2 Digitale schakelingen.
 layout: cover
 ---

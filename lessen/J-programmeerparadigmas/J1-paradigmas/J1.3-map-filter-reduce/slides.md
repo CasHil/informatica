@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J1.3 Functies als waarde: map, filter, reduce"
+title: "J1.3 Functies doorgeven: map, filter en reduce"
 info: Informatica havo/vwo, thema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
 ---

@@ -1,4 +1,4 @@
-# Lesplan J2.3: Eindopdracht, bouwen en de keuze verantwoorden
+# Lesplan J2.3: Eindopdracht: een programma bouwen en je paradigma verantwoorden
 
 "Ik koos functioneel, want het is sneller." Wat ontbreekt er aan die uitleg? De klas vergelijkt twee verantwoordingen van hetzelfde programma en vindt vijf dingen die een goede verantwoording heeft. Daarmee beginnen de leerlingen aan de eindopdracht. Ze kiezen een probleem, zoeken de aanpak die erbij past, maken een planning en bouwen een programma dat ze ook kunnen verdedigen.
 
@@ -10,7 +10,7 @@
 | **Niveau** | havo en vwo, met eigen eisen voor havo en vwo |
 | **Duur** | 50 minuten in de les (startles), daarna ongeveer 3 uur (havo) of 4 uur (vwo) thuis; sluit het thema Programmeerparadigma's af |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | J2.2 Practicum: een programma in een nieuw paradigma |
+| **Vorige les** | J2.2 Practicum: een programma omzetten naar een ander paradigma |
 | **Volgende les** | geen: dit is de laatste les van het thema Programmeerparadigma's |
 | **Voorkennis** | de drie paradigma's en wat er verandert en waar de regel woont (J1.7); de drie vragen, de drie criteria begrijpelijk, wijzigbaar en testbaar, de keuzekaart en zwakke argumenten (J2.1); omzetten met het vangnet, mijlpalen, de vergelijking in vier zinnen en de wijzigingstest (J2.2); functioneel, objectgeoriënteerd en recursie (J1.2 tot en met J1.6); testen met gewone gevallen en randgevallen (D2.3, D1.9); lijst van dictionaries (D1.17) |
 

@@ -1,4 +1,4 @@
-# Lesplan K2.3: Onthouden met poorten: de flipflop
+# Lesplan K2.3: De flipflop: hoe een chip één bit onthoudt
 
 Geeft dezelfde invoer altijd dezelfde uitvoer? Bijna iedereen schrijft ja op het bordje. Dan komt er een schakeling waarvan de uitgang teruggaat naar de ingang, en die blijkt te weten wat er eerder gebeurde. Zo onthoudt een computer één bit. De leerlingen volgen wat er bij elke stap gebeurt en rekenen uit hoeveel van die schakelingen je nodig hebt voor een getal.
 
@@ -10,8 +10,8 @@ Geeft dezelfde invoer altijd dezelfde uitvoer? Bijna iedereen schrijft ja op het
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K2.2 Optellen met poorten |
-| **Volgende les** | K2.4 Van optelsom tot rekeneenheid |
+| **Vorige les** | K2.2 Optellen met logische poorten |
+| **Volgende les** | K2.4 De rekeneenheid: hoe een processor rekent |
 | **Voorkennis** | een schakeling van poorten doorrekenen, de volledige opteller (K2.2); AND, OR, NOT en waarheidstabellen (K1.1, K1.2, K2.1); een byte als acht bits en het omrekenen met de gewichten 128 tot 1 (C4.1, [lesplan](../../../C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md)); de accumulator A en het werkgeheugen (E1.2, E1.3) |
 
 ## Leerdoelen

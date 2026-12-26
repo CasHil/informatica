@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K3.3 Sprongen, lussen en het geheugen"
+title: "K3.3 Lussen en geheugen in machinetaal"
 info: Informatica vwo, keuzethema K Computerarchitectuur, subdomein K3 Machinetaal.
 layout: cover
 ---

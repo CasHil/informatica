@@ -1,4 +1,4 @@
-# Antwoorden J2.3: Eindopdracht, bouwen en de keuze verantwoorden
+# Antwoorden J2.3: Eindopdracht: een programma bouwen en je paradigma verantwoorden
 
 Alle code in deze antwoorden is uitgevoerd met Python 3.13. Er is geen "juist" paradigma bij een probleem: ik beoordeel of de keuze volgt uit het probleem en of de leerling haar verdedigt. Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school; dat heb ik niet kunnen nakijken. De regels van de school over AI-hulp gaan vóór wat hier staat.
 

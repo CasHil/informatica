@@ -1,4 +1,4 @@
-# Lesplan J1.6: Overerving en polymorfie
+# Lesplan J1.6: Overerving en polymorfie: klassen uitbreiden
 
 Een betaalrekening mag 100 euro rood staan. Verder is hij gelijk aan een gewone rekening. De leerlingen kopiëren de code en veranderen één regel. Handig, tot de bank iets wijzigt en je dat op drie plekken moet bijwerken. Daarna schrijven ze alleen nog op wat anders is en erven ze de rest. Aan het eind voorspellen ze welke methode Python kiest bij elke soort rekening.
 
@@ -10,8 +10,8 @@ Een betaalrekening mag 100 euro rood staan. Verder is hij gelijk aan een gewone 
 | **Niveau** | havo en vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | J1.5 Objectgeoriënteerd: gegevens en gedrag samen |
-| **Volgende les** | J1.7 Eén probleem, drie paradigma's |
+| **Vorige les** | J1.5 Objectgeoriënteerd programmeren: gegevens en gedrag samen |
+| **Volgende les** | J1.7 Eén programma in drie paradigma's |
 | **Voorkennis** | de klasse `Rekening` met `__init__`, `storten` en `opnemen`, `self`, methode en attribuut (J1.5); `if` met `or` (D1.5, D1.6); een lijst en een `for`-lus daarover (D1.13, D1.14); het woord objectgeoriënteerd (J1.1, J1.5); toestand en bijwerking (J1.1, J1.2) |
 
 **Aansluiting op de buurlessen.** J1.5 leerde de klasse `Rekening(eigenaar, saldo)` met `storten` (geen `return`) en `opnemen` (`False` als het bedrag groter is dan het saldo, anders `True`), en de woorden klasse, object, attribuut, methode en `self`. Havo en vwo beginnen hier gelijk. J1.7 gebruikt een eigen klasse `Product` met een subklasse `Fles`, dus herhaalt niets van deze les.

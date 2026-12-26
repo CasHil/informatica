@@ -1,4 +1,4 @@
-# Lesplan J1.5: Objectgeoriënteerd: gegevens en gedrag samen
+# Lesplan J1.5: Objectgeoriënteerd programmeren: gegevens en gedrag samen
 
 Noor heeft 20 euro, en jij schrijft zomaar -30 op haar kaart. Kan dat bij een echte bank? In de tweede ronde beslist elke kaart zelf: genoeg saldo, anders gaat het niet door. Zo ontdekken de leerlingen wat een object is, een ding met gegevens en gedrag bij elkaar. Ze schrijven zelf een methode die eerst nadenkt en dan pas het saldo verandert.
 
@@ -11,7 +11,7 @@ Noor heeft 20 euro, en jij schrijft zomaar -30 op haar kaart. Kan dat bij een ec
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | J1.4 Recursie in plaats van lussen |
-| **Volgende les** | J1.6 Overerving en polymorfie |
+| **Volgende les** | J1.6 Overerving en polymorfie: klassen uitbreiden |
 | **Voorkennis** | een methode aanroepen met een punt (`scores.append(12)`, `naam.upper()`; D1.13, D1.15); functies met parameters en `return` (D1.10, D1.11); `if` (D1.5); het kader met tijdelijke vakjes dat bij een aanroep ontstaat en verdwijnt (D1.12); een dictionary per ding met sleutels als eigenschappen (D1.16, D1.17); het woord paradigma, de naam objectgeoriënteerd en toestand (J1.1); zuivere functie en bijwerking (J1.2) |
 
 **Aansluiting op de buurlessen.** Gebruik paradigma, de vier namen en toestand uit J1.1, en zuivere functie en bijwerking uit J1.2. Havo heeft D1.26 en D1.27 (klassen en objecten) niet gehad, dus je begint bij nul; voor vwo is het een snelle herhaling met een nieuw perspectief: het object beheert zijn eigen gegevens. Het woord methode kennen ze uit D1.13 en D1.15 (`append`, `upper`). J1.6 en J1.7 gebruiken de klasse `Rekening` en de woorden uit deze les.

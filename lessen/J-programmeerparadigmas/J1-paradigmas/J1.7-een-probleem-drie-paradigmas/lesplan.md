@@ -1,4 +1,4 @@
-# Lesplan J1.7: Eén probleem, drie paradigma's
+# Lesplan J1.7: Eén programma in drie paradigma's
 
 Sam, Noor en Daan schrijven een programma voor dezelfde kassa. Alle drie rekenen ze 18 euro, maar hun code lijkt nergens op elkaar. Sam laat een vakje steeds veranderen, Noor gebruikt functies en bij Daan kent elk product zijn eigen regel. De leerlingen zoeken waaraan je elke stijl herkent. Daarna bouwen ze een lus om en bedenken ze waar je een nieuwe eis inpast.
 
@@ -10,7 +10,7 @@ Sam, Noor en Daan schrijven een programma voor dezelfde kassa. Alle drie rekenen
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | J1.6 Overerving en polymorfie |
+| **Vorige les** | J1.6 Overerving en polymorfie: klassen uitbreiden |
 | **Volgende les** | J2.1 Welk paradigma past bij welk probleem? |
 | **Voorkennis** | functies zonder bijwerkingen (J1.2), `map` en `filter` (J1.3), klasse, object, methode, overerving en polymorfie (J1.5, J1.6), lijst van dictionaries (D1.17), herschrijven met tests als vangnet (D2.5), `for`-lus met teller of lijst die opbouwt (D1.14) |
 

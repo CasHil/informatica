@@ -1,4 +1,4 @@
-# Werkblad J1.3: Functies als waarde, map, filter en reduce
+# Werkblad J1.3: Functies doorgeven: map, filter en reduce
 
 Naam: ............................................  Klas: ..............
 

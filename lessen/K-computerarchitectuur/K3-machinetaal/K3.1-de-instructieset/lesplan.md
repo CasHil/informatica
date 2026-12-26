@@ -10,7 +10,7 @@ Een processor leest geen woorden. Hij ziet 108, 209, en moet daar iets mee. De k
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K2.4 Van optelsom tot rekeneenheid |
+| **Vorige les** | K2.4 De rekeneenheid: hoe een processor rekent |
 | **Volgende les** | K3.2 Programmeren in machinetaal |
 | **Voorkennis** | de kleine machine uit E1.3 (accumulator A, teller, cellen, ophalen, decoderen, uitvoeren, LAAD, TEL, AFTREK, BEWAAR, SPRING, STOP; [lesplan](../../../E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md)); `LAAD #w` en `TOON` uit E1.5 ([lesplan](../../../E-architectuur/E1-decompositie/E1.5-van-broncode-naar-machinecode/lesplan.md)); getallen met meer dan één cijfer lezen (C4.1) |
 

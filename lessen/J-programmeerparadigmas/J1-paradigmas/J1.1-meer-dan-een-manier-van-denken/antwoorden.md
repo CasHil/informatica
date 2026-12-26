@@ -1,4 +1,4 @@
-# Antwoorden J1.1: Meer dan één manier van denken
+# Antwoorden J1.1: Programmeerparadigma's: verschillende manieren van programmeren
 
 Alle code is uitgevoerd met Python 3.13; de uitkomsten kloppen ook met 3.11.
 

@@ -1,4 +1,4 @@
-# Werkblad J1.7: Eén probleem, drie paradigma's
+# Werkblad J1.7: Eén programma in drie paradigma's
 
 Naam: ............................................  Klas: ..............
 

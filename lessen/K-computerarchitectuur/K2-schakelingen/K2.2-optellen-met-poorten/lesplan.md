@@ -1,4 +1,4 @@
-# Lesplan K2.2: Optellen met poorten
+# Lesplan K2.2: Optellen met logische poorten
 
 In een computer komt er bij 1 + 1 een 0 uit, met een 1 die je moet onthouden. De leerlingen schrijven de vier kleinste sommen onder elkaar en kijken per kolom. De linker kennen ze al: dat is AND. De rechter lijkt op OR, op één rij na. Met die twee poorten bouwen ze een schakeling die kan optellen, en daarna een die ook de onthouden 1 meeneemt.
 
@@ -10,8 +10,8 @@ In een computer komt er bij 1 + 1 een 0 uit, met een 1 die je moet onthouden. De
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K2.1 Van formule naar poort |
-| **Volgende les** | K2.3 Onthouden met poorten: de flipflop |
+| **Vorige les** | K2.1 Logische poorten: een formule als schakeling |
+| **Volgende les** | K2.3 De flipflop: hoe een chip één bit onthoudt |
 | **Voorkennis** | binair tellen en optellen met overdracht (C4.1, [lesplan](../../../C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md)); waarheidstabellen voor AND, OR en NOT (K1.1, K1.2); een formule tekenen als schakeling van poorten (K2.1); de processor rekent met bits (E1.2, E1.3) |
 
 ## Leerdoelen

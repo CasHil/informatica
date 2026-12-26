@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K4.1 Waarom chips verschillen"
+title: "K4.1 Waarom chips van telefoon tot supercomputer verschillen"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K4 Variatie in computerarchitectuur.
 layout: cover
 ---

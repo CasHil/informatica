@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J2.2 Practicum: een programma in een nieuw paradigma"
+title: "J2.2 Practicum: een programma omzetten naar een ander paradigma"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J2 Keuze van een paradigma.
 layout: cover
 ---

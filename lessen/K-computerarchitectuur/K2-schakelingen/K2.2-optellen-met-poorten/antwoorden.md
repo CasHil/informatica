@@ -1,4 +1,4 @@
-# Antwoorden K2.2: Optellen met poorten
+# Antwoorden K2.2: Optellen met logische poorten
 
 Alle tabellen en de code zijn nagerekend met Python.
 

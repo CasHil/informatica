@@ -1,4 +1,4 @@
-# Werkblad J1.1: Meer dan één manier van denken
+# Werkblad J1.1: Programmeerparadigma's: verschillende manieren van programmeren
 
 Naam: ............................................  Klas: ..............
 

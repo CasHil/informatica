@@ -1,4 +1,4 @@
-# Werkblad J2.2: Practicum, een programma in een nieuw paradigma
+# Werkblad J2.2: Practicum: een programma omzetten naar een ander paradigma
 
 Naam: ............................................  Klas: ..............
 

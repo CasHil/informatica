@@ -1,4 +1,4 @@
-# Werkblad J1.5: Objectgeoriënteerd: gegevens en gedrag samen
+# Werkblad J1.5: Objectgeoriënteerd programmeren: gegevens en gedrag samen
 
 Naam: ............................................  Klas: ..............
 

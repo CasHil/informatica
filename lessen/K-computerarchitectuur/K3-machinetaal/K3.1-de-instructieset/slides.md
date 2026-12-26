@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K3.1 De instructieset"
+title: "K3.1 De instructieset: wat een processor kan"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K3 Machinetaal.
 layout: cover
 ---

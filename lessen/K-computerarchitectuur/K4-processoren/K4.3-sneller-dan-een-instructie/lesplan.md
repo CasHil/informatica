@@ -1,4 +1,4 @@
-# Lesplan K4.3: Sneller dan één instructie tegelijk
+# Lesplan K4.3: Snellere processors: pijplijn en meer kernen
 
 Vier ladingen was, elk een uur in de machine, een uur drogen en een uur vouwen. Doe je dat na elkaar, dan ben je twaalf uur bezig. Het kan ook in zes. De klas vindt uit hoe, en ziet dat een processor hetzelfde doet met opdrachten. Je vwo-leerlingen rekenen uit wat dat oplevert, waarom een sprong tijd kost en waarom meer kernen niet altijd helpen.
 
@@ -10,7 +10,7 @@ Vier ladingen was, elk een uur in de machine, een uur drogen en een uur vouwen. 
 | **Niveau** | alleen vwo (havo slaat deze les over) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K3.3 Sprongen, lussen en het geheugen in machinetaal (vwo) |
+| **Vorige les** | K3.3 Lussen en geheugen in machinetaal (vwo) |
 | **Volgende les** | geen (laatste vwo-les van thema K) |
 | **Voorkennis** | ophalen, decoderen, uitvoeren en de programmateller (E1.3, [lesplan](../../../E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md)); SPRING (500) en SPRING0 (1008) en de lus met 19 instructies voor 4 keer 2 (K3.3, [lesplan](../../K3-machinetaal/K3.3-sprongen-lussen-en-geheugen/lesplan.md)), op de machine van K3.1 (twintig cellen, instructies als getallen); het woord kern en dat een chip meer kernen kan hebben (K4.1, [lesplan](../K4.1-waarom-chips-verschillen/lesplan.md)); een `for`-lus met indexen voor het huiswerk (D1.8 en D1.13) |
 

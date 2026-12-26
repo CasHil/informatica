@@ -1,4 +1,4 @@
-# Werkblad K2.4: Van optelsom tot rekeneenheid
+# Werkblad K2.4: De rekeneenheid: hoe een processor rekent
 
 Naam: ............................................  Klas: ..............
 

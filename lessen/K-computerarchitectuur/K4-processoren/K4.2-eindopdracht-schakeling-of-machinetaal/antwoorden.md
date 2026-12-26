@@ -1,4 +1,4 @@
-# Antwoorden K4.2: Eindopdracht computerarchitectuur
+# Antwoorden K4.2: Eindopdracht: een schakeling of machinetaalprogramma maken
 
 Alle schakelingen en programma's in deze antwoorden zijn uitgevoerd: de schakelingen met een Python-controle over alle rijen, de programma's met `machine.py`, dat je bij deze les downloadt. Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school; dat heb ik niet kunnen nakijken.
 

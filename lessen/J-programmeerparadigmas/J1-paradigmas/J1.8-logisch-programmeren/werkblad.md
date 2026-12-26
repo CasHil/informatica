@@ -1,4 +1,4 @@
-# Werkblad J1.8: Feiten en regels
+# Werkblad J1.8: Logisch programmeren: feiten en regels
 
 Naam: ............................................  Klas: ..............
 

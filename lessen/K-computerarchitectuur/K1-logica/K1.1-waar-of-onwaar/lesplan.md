@@ -1,4 +1,4 @@
-# Lesplan K1.1: Waar of onwaar: rekenen met AND, OR en NOT
+# Lesplan K1.1: AND, OR en NOT: rekenen met waar en onwaar
 
 Drie dozen met schakelaars en een lamp, en in elke doos zit een geheime regel. De klas roept welke stand je moet proberen en vult alle mogelijkheden in. Bij doos twee brandt de lamp ook als allebei de schakelaars aan staan. Gek? Zo ontdekken de leerlingen AND, OR en NOT. Daarna rekenen ze formules uit met enen en nullen en maken ze zelf een waarheidstabel.
 
@@ -10,8 +10,8 @@ Drie dozen met schakelaars en een lamp, en in elke doos zit een geheime regel. D
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.3 Ophalen en uitvoeren (laatste kernles over de processor); dit is de eerste les van thema K |
-| **Volgende les** | K1.2 Waarheidstabellen en formules vereenvoudigen |
+| **Vorige les** | E1.3 Hoe een processor je programma uitvoert (laatste kernles over de processor); dit is de eerste les van thema K |
+| **Volgende les** | K1.2 Waarheidstabellen en formules korter maken |
 | **Voorkennis** | `and`, `or` en `True`/`False` in Python (D1.6); een bit is 1 of 0 en een tabel telt binair op (C4.1); de processor rekent met bits (E1.2) |
 
 ## Leerdoelen

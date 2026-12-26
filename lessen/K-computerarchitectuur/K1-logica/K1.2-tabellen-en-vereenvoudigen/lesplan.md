@@ -1,4 +1,4 @@
-# Lesplan K1.2: Waarheidstabellen en formules vereenvoudigen
+# Lesplan K1.2: Waarheidstabellen en formules korter maken
 
 Zes formules die er allemaal anders uitzien. Tweetallen werken ze uit, en dan blijken er steeds twee dezelfde kolom te hebben: ze doen precies hetzelfde. Dan kun je dus de kortste kiezen. De leerlingen leren met de regels van De Morgan een formule korter te schrijven, en controleren met een tabel of de uitkomst echt gelijk is gebleven.
 
@@ -10,8 +10,8 @@ Zes formules die er allemaal anders uitzien. Tweetallen werken ze uit, en dan bl
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K1.1 Waar of onwaar: rekenen met AND, OR en NOT |
-| **Volgende les** | K2.1 Van formule naar poort |
+| **Vorige les** | K1.1 AND, OR en NOT: rekenen met waar en onwaar |
+| **Volgende les** | K2.1 Logische poorten: een formule als schakeling |
 | **Voorkennis** | AND, OR, NOT, waarheidstabel, 1 en 0, tussenkolommen, voorrang NOT, AND, OR en haakjes (K1.1); binair tellen (C4.1); `and`, `or`, `not` en `for`-lussen in Python (D1.6, D1.8) |
 
 ## Leerdoelen

@@ -10,8 +10,8 @@ Vijftig vissen die groeien en eten, een recept met vaste stappen, een berg metin
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | J1.7 Eén probleem, drie paradigma's |
-| **Volgende les** | J2.2 Practicum: een programma in een nieuw paradigma |
+| **Vorige les** | J1.7 Eén programma in drie paradigma's |
+| **Volgende les** | J2.2 Practicum: een programma omzetten naar een ander paradigma |
 | **Voorkennis** | de drie paradigma's imperatief, functioneel en objectgeoriënteerd, en waarin ze verschillen: wat er verandert en waar de regel staat (J1.7); een nieuwe eis die in elk programma ergens anders ingrijpt (J1.7, de fles); functies zonder bijwerkingen, `map` en `filter` (J1.2, J1.3); klasse, object, polymorfie (J1.5, J1.6); een lijst van dictionaries (D1.17) |
 
 **Aansluiting.** De termen komen uit J1.1 tot en met J1.7: paradigma, toestand, bijwerking, `map` en `filter`, klasse, subklasse, polymorfie en "overheerst". Het logische paradigma (J1.8, alleen vwo) komt niet voor. De keuzekaart is nieuw; J2.2 en J2.3 gebruiken hem.

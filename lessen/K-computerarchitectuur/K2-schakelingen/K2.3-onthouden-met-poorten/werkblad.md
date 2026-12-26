@@ -1,4 +1,4 @@
-# Werkblad K2.3: Onthouden met poorten
+# Werkblad K2.3: De flipflop: hoe een chip één bit onthoudt
 
 Naam: ............................................  Klas: ..............
 

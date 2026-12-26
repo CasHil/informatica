@@ -1,4 +1,4 @@
-# Lesplan K4.2: Eindopdracht: een schakeling of een machinetaalprogramma
+# Lesplan K4.2: Eindopdracht: een schakeling of machinetaalprogramma maken
 
 Twee leerlingen maakten dezelfde schakeling. De een schrijft dat het goed werkt, de ander noemt getallen, een keuze en een reden. Wie krijgt het hoogste cijfer? Na die vergelijking weet de klas wat er in een goede verantwoording hoort. Dan kiezen de leerlingen hun eindopdracht, een schakeling of een programma in machinetaal, en schrijven ze vooraf op hoe ze die gaan testen.
 
@@ -10,7 +10,7 @@ Twee leerlingen maakten dezelfde schakeling. De een schrijft dat het goed werkt,
 | **Niveau** | havo en vwo, met eigen eisen voor havo en vwo |
 | **Duur** | 50 minuten in de les (startles), daarna ongeveer 2 uur (havo) of 3 uur (vwo) thuis; sluit het thema Computerarchitectuur af |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K4.1 Van telefoon tot supercomputer: waarom chips verschillen |
+| **Vorige les** | K4.1 Waarom chips van telefoon tot supercomputer verschillen |
 | **Volgende les** | geen: dit is de laatste les van het thema Computerarchitectuur |
 | **Voorkennis** | de oefenmachine, de instructiekaart, een programma schrijven met geheugenplan, tijdelijke cel en spoortabel (K3.1, K3.2: [lesplan K3.2](../../K3-machinetaal/K3.2-programmeren-in-machinetaal/lesplan.md)); de drie vragen grens, werk en instructies, en de afweging tussen instructies, cellen en chip (K4.1: [lesplan](../K4.1-waarom-chips-verschillen/lesplan.md)); waarheidstabellen, formules en de poorten AND, OR, NOT en XOR (K1.1, K1.2, K2.1, K2.2), de volledige opteller (K2.2) en de rekeneenheid (K2.4); gewone gevallen, randgevallen en een test vooraf opschrijven (D2.3); een functie met `if` schrijven en een `for`-lus gebruiken (D1.5, D1.8, D1.10) |
 

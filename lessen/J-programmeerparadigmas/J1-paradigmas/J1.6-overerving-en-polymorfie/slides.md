@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J1.6 Overerving en polymorfie"
+title: "J1.6 Overerving en polymorfie: klassen uitbreiden"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Overerving en polymorfie
 
 <!--
-Les J1.6. Vorige les: J1.5 Objectgeoriënteerd. Volgende les: J1.7 Eén probleem, drie paradigma's.
+Les J1.6. Vorige les: J1.5 Objectgeoriënteerd. Volgende les: J1.7 Eén programma in drie paradigma's.
 Klaarleggen: wisbordjes en stiften, werkblad J1.6 (één per leerling), exit-tickets, de klasse Rekening van J1.5 op papier of op het bord.
 -->
 

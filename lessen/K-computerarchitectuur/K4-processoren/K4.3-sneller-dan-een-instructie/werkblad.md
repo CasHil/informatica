@@ -1,4 +1,4 @@
-# Werkblad K4.3: Sneller dan één instructie tegelijk
+# Werkblad K4.3: Snellere processors: pijplijn en meer kernen
 
 Naam: ............................................  Klas: ..............
 

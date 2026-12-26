@@ -1,4 +1,4 @@
-# Lesplan J1.3: Functies als waarde, map, filter en reduce
+# Lesplan J1.3: Functies doorgeven: map, filter en reduce
 
 Drie functies die bijna hetzelfde zijn: alleen de rekenstap verschilt. Kun je daar één functie van maken? Tweetallen puzzelen tot ze zien dat je de rekenstap zelf kunt meegeven. Een functie is dus ook gewoon een waarde. Met dat idee lossen de leerlingen opdrachten over lijsten op met `map` en `filter`, vaak in één regel, en voorspellen ze wat `reduce` doet.
 
@@ -10,7 +10,7 @@ Drie functies die bijna hetzelfde zijn: alleen de rekenstap verschilt. Kun je da
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | J1.2 Functioneel: functies zonder bijwerkingen |
+| **Vorige les** | J1.2 Functioneel programmeren: functies zonder bijwerkingen |
 | **Volgende les** | J1.4 Recursie in plaats van lussen |
 | **Voorkennis** | functies met parameters en `return` (D1.11); een nieuwe lijst opbouwen met een lus en `append`, `for` over een lijst (D1.13, D1.14); zuivere functies en bijwerkingen (J1.2); hoe en wat, imperatief en declaratief (J1.1) |
 

@@ -1,4 +1,4 @@
-# Werkblad J1.6: Overerving en polymorfie
+# Werkblad J1.6: Overerving en polymorfie: klassen uitbreiden
 
 Naam: ............................................  Klas: ..............
 

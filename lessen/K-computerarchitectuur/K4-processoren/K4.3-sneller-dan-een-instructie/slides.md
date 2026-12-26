@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K4.3 Sneller dan één instructie tegelijk"
+title: "K4.3 Snellere processors: pijplijn en meer kernen"
 info: Informatica vwo, keuzethema K Computerarchitectuur, subdomein K4 Variatie in computerarchitectuur.
 layout: cover
 ---

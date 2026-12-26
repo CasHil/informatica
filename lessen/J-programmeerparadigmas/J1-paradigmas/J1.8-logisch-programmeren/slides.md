@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J1.8 Logisch programmeren"
+title: "J1.8 Logisch programmeren: feiten en regels"
 info: Informatica vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Logisch programmeren
 
 <!--
-VOORAF. Les J1.8, alleen vwo. Vorige les: J1.7 Eén probleem, drie paradigma's. Volgende les: J1.9 Hogere-ordefuncties en luie evaluatie.
+VOORAF. Les J1.8, alleen vwo. Vorige les: J1.7 Eén programma in drie paradigma's. Volgende les: J1.9 Hogere-ordefuncties en luie evaluatie.
 Klaarleggen: wisbordjes en stiften, werkblad J1.8 (één per leerling), briefjes voor het exit-ticket, het bestand logica.py uit de lesmap op de computers (of op de leeromgeving). Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 Ik open logica.py alvast in mijn eigen editor: ik laat het live zien op slide 13.
 -->

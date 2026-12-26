@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J1.5 Objectgeoriënteerd: gegevens en gedrag samen"
+title: "J1.5 Objectgeoriënteerd programmeren: gegevens en gedrag samen"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Objectgeoriënteerd programmeren
 
 <!--
-Les J1.5. Vorige les: J1.4 Recursie in plaats van lussen. Volgende les: J1.6 Overerving en polymorfie.
+Les J1.5. Vorige les: J1.4 Recursie in plaats van lussen. Volgende les: J1.6 Overerving en polymorfie: klassen uitbreiden.
 Klaarleggen: wisbordjes en stiften, werkblad J1.5 (één per leerling), exit-tickets, drie kaarten (A5 of systeemkaarten) met een naam en een saldo voor het spel: Sam 100, Noor 20, Daan 0.
 -->
 

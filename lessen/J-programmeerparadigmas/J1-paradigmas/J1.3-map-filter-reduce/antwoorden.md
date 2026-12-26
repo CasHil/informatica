@@ -1,4 +1,4 @@
-# Antwoorden J1.3: Functies als waarde, map, filter en reduce
+# Antwoorden J1.3: Functies doorgeven: map, filter en reduce
 
 Alle code is uitgevoerd met Python 3.13; de uitkomsten kloppen ook met 3.11.
 

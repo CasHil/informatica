@@ -1,4 +1,4 @@
-# Lesplan K3.3: Sprongen, lussen en het geheugen in machinetaal
+# Lesplan K3.3: Lussen en geheugen in machinetaal
 
 Duizend keer hetzelfde getal optellen, met een geheugen van twintig vakjes. Dan heb je een lus nodig. De klas voert er een uit, ronde na ronde, en merkt dat hij niet meer ophoudt: niets zegt hem wanneer het genoeg is. Met één nieuwe opdracht lossen je vwo-leerlingen dat op. Ze maken daarna zelf een lus af en zien wat er gebeurt als een programma over zichzelf heen schrijft.
 
@@ -11,7 +11,7 @@ Duizend keer hetzelfde getal optellen, met een geheugen van twintig vakjes. Dan 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | K3.2 Programmeren in machinetaal (havo en vwo) |
-| **Volgende les** | K4.3 Sneller dan één instructie tegelijk (vwo) |
+| **Volgende les** | K4.3 Snellere processors: pijplijn en meer kernen (vwo) |
 | **Voorkennis** | de oefenmachine van K3.1 en K3.2: twintig cellen, elke instructie een getal (opcode en operand), de instructiekaart, een geheugenplan en een tijdelijke cel ([K3.1](../K3.1-de-instructieset/lesplan.md), [K3.2](../K3.2-programmeren-in-machinetaal/lesplan.md)); ophalen, decoderen, uitvoeren, A en de teller (E1.3, [lesplan](../../../E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md)); `while` en een tellende lus (D1.7, [lesplan](../../../D-programmeren/D1-ontwikkelen/D1.7-while/lesplan.md)) |
 
 **Aansluiting.** Deze les gebruikt de machine, de getallen en `machine.py` van K3.1 en K3.2, en voegt één instructie toe: `SPRING0 n` (opcode 10, dus 1008 is `SPRING0 8`). In K3.1 kreeg `MAAL` op een andere chip ook opcode 10; zeg op slide 7 dat elke chip zijn eigen getallen kiest. Havo slaat deze les over.

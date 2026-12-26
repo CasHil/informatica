@@ -1,4 +1,4 @@
-# Werkblad K4.2: Eindopdracht computerarchitectuur
+# Werkblad K4.2: Eindopdracht: een schakeling of machinetaalprogramma maken
 
 Naam: ............................................  Klas: ..............
 

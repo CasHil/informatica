@@ -1,4 +1,4 @@
-# Lesplan J1.2: Functioneel, functies zonder bijwerkingen
+# Lesplan J1.2: Functioneel programmeren: functies zonder bijwerkingen
 
 Je geeft een lijst met punten aan een functie en krijgt een nieuwe lijst terug. Maar je oude lijst is ook veranderd! Bijna niemand voorspelt dat. Stap voor stap ziet de klas waarom: twee namen, één lijst. De leerlingen leren zo wat een bijwerking is. Ze herkennen functies die er geen hebben, en herschrijven een functie zodat jouw lijst blijft zoals hij was.
 
@@ -10,8 +10,8 @@ Je geeft een lijst met punten aan een functie en krijgt een nieuwe lijst terug. 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | J1.1 Meer dan één manier van denken |
-| **Volgende les** | J1.3 Functies als waarde: map, filter, reduce |
+| **Vorige les** | J1.1 Programmeerparadigma's: verschillende manieren van programmeren |
+| **Volgende les** | J1.3 Functies doorgeven: map, filter en reduce |
 | **Voorkennis** | functies met parameters en `return`, een parameter krijgt de waarde (D1.11, D1.12); lijsten, `append` (D1.13); `for` over een lijst (D1.14); `random.randint` (D1.9; `random()` zonder argumenten wordt op slide 10 en 11 in één zin uitgelegd); toestand, imperatief en declaratief, het woord paradigma (J1.1) |
 
 **Aansluiting op de buurlessen.** Gebruik de woorden paradigma, imperatief, declaratief en toestand uit J1.1. Dat een functie een meegegeven lijst kan veranderen, kennen alleen vwo-leerlingen uit D1.13 (opdracht 5); voor havo is het nieuw, en daarmee begint de les. J1.3 gebruikt de woorden zuiver en bijwerking uit deze les.

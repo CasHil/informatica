@@ -1,4 +1,4 @@
-# Werkblad K2.1: Van formule naar poort
+# Werkblad K2.1: Logische poorten: een formule als schakeling
 
 Naam: ............................................  Klas: ..............
 

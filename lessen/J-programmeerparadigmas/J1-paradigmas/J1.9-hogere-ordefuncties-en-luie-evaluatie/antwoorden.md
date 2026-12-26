@@ -1,4 +1,4 @@
-# Antwoorden J1.9: Lui rekenen en functies die functies maken
+# Antwoorden J1.9: Hogere-ordefuncties en luie evaluatie
 
 Alle code is gedraaid met Python 3.11 of nieuwer.
 

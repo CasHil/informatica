@@ -1,4 +1,4 @@
-# Antwoorden J1.8: Feiten en regels
+# Antwoorden J1.8: Logisch programmeren: feiten en regels
 
 De acht feiten: `ouder(sam, noor)`, `ouder(sam, yara)`, `ouder(noor, daan)`, `ouder(noor, fenna)`, `ouder(yara, mees)`, `vrouw(noor)`, `vrouw(yara)`, `vrouw(fenna)`. Alle uitvoer is gedraaid met `logica.py`.
 

@@ -1,4 +1,4 @@
-# Lesplan K4.1: Van telefoon tot supercomputer: waarom chips verschillen
+# Lesplan K4.1: Waarom chips van telefoon tot supercomputer verschillen
 
 Jij ontwerpt de chip: hoeveel kernen, hoe snel, en hij mag niet te heet worden. In drie rondes kiest de klas voor steeds een ander apparaat en andere taak. De winnaar van de eerste ronde valt later tegen. De leerlingen ontdekken dat er geen beste chip bestaat. Daarna kunnen ze uitleggen waarom chips al jaren meer kernen krijgen in plaats van een hogere snelheid.
 
@@ -11,7 +11,7 @@ Jij ontwerpt de chip: hoeveel kernen, hoe snel, en hij mag niet te heet worden. 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | K3.2 Programmeren in machinetaal |
-| **Volgende les** | K4.2 Eindopdracht: een schakeling of een machinetaalprogramma |
+| **Volgende les** | K4.2 Eindopdracht: een schakeling of machinetaalprogramma maken |
 | **Voorkennis** | de instructieset en de gedachte dat je wat niet op de kaart staat uit wat er wel op staat bouwt (3 × x met `TEL`; K3.1, [lesplan](../../K3-machinetaal/K3.1-de-instructieset/lesplan.md)); vwo-opdracht 5 van K3.1 (een instructie `MAAL` erbij); de fysieke laag, processor en geheugen (E1.1 tot en met E1.3); transistors en poorten als bouwstenen van een chip (K2); machinecode hoort bij één soort processor (E1.5) |
 
 **Het model.** De chipkiezer is een eenvoudig model, geen meting: tijd = 100 : klok × ((1 − p) + p : kernen) en vermogen = 0,25 × kernen × klok³ (in watt). Het eerste deel is de wet van Amdahl: een deel p van het werk kun je verdelen over kernen, de rest blijft na elkaar. Het tweede deel is een vereenvoudiging: een hogere klok vraagt een hogere spanning en kost daardoor veel meer energie. Zeg dit bij de ontdekking.

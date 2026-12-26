@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K1.1 Waar of onwaar: rekenen met AND, OR en NOT"
+title: "K1.1 AND, OR en NOT: rekenen met waar en onwaar"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K1 Booleaanse algebra.
 layout: cover
 ---

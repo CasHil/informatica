@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K1.2 Waarheidstabellen en formules vereenvoudigen"
+title: "K1.2 Waarheidstabellen en formules korter maken"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K1 Booleaanse algebra.
 layout: cover
 ---

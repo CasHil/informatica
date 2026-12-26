@@ -1,4 +1,4 @@
-# Antwoorden K2.4: Van optelsom tot rekeneenheid
+# Antwoorden K2.4: De rekeneenheid: hoe een processor rekent
 
 ## Opdracht 1
 

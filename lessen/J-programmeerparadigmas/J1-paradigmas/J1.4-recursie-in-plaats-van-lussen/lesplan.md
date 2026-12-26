@@ -10,8 +10,8 @@ Vier leerlingen op een rij, elk met een getal, en niemand mag iets doorkrassen. 
 | **Niveau** | havo en vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | J1.3 Functies als waarde: map, filter, reduce |
-| **Volgende les** | J1.5 Objectgeoriënteerd: gegevens en gedrag samen |
+| **Vorige les** | J1.3 Functies doorgeven: map, filter en reduce |
+| **Volgende les** | J1.5 Objectgeoriënteerd programmeren: gegevens en gedrag samen |
 | **Voorkennis** | `for` over een lijst met een totaal dat steeds groeit (D1.8, D1.14); lijsten, index en `len` (D1.13); functies met parameter en `return`, en het kader met tijdelijke vakjes dat bij een aanroep ontstaat en verdwijnt (D1.10, D1.11, D1.12); een functie zonder bijwerkingen verandert niets buiten zichzelf (J1.2); toestand, het woord paradigma (J1.1); `reduce` met een stand (J1.3) |
 
 **Aansluiting op de buurlessen.** Gebruik paradigma, imperatief, declaratief en toestand (J1.1), zuivere functie en bijwerking (J1.2) en uit J1.3 dat `reduce` met een stand van een rij één waarde maakt. `map`, `filter`, `reduce` en `lambda` komen hier niet voor.

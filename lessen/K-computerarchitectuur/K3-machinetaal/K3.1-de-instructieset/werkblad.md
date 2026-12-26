@@ -1,4 +1,4 @@
-# Werkblad K3.1: De instructieset
+# Werkblad K3.1: De instructieset: wat een processor kan
 
 Naam: ............................................  Klas: ..............
 

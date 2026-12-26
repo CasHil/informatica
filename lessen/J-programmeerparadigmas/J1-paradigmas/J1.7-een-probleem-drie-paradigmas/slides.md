@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J1.7 Eén probleem, drie paradigma's"
+title: "J1.7 Eén programma in drie paradigma's"
 info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Dezelfde kassa, drie manieren van denken
 
 <!--
-Les J1.7. Vorige les: J1.6 Overerving en polymorfie. Volgende les: J2.1 Welk paradigma past bij welk probleem?
+Les J1.7. Vorige les: J1.6 Overerving en polymorfie: klassen uitbreiden. Volgende les: J2.1 Welk paradigma past bij welk probleem?
 Klaarleggen: wisbordjes en stiften, werkblad J1.7 (één per leerling, met de drie programma's erop), exit-tickets.
 -->
 

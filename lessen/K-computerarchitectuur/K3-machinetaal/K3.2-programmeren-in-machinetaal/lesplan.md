@@ -11,7 +11,7 @@ Verwissel de getallen in twee vakjes. Klinkt makkelijk, maar bij bijna elk tweet
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | K3.1 De instructieset: wat een processor kan |
-| **Volgende les** | K4.1 Van telefoon tot supercomputer: waarom chips verschillen |
+| **Volgende les** | K4.1 Waarom chips van telefoon tot supercomputer verschillen |
 | **Voorkennis** | de oefenmachine met twintig cellen, de instructiekaart, opcode en operand, `#` (K3.1, [lesplan](../K3.1-de-instructieset/lesplan.md)); ophalen, decoderen en uitvoeren, A en de teller (E1.3); een rekenopgave met de hand uitvoeren en een spoortabel bijhouden (D1.2, D1.4) |
 
 ## Leerdoelen

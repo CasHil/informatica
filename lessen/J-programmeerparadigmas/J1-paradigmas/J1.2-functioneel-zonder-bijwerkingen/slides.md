@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J1.2 Functioneel: functies zonder bijwerkingen"
+title: "J1.2 Functioneel programmeren: functies zonder bijwerkingen"
 info: Informatica havo/vwo, thema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Functioneel
 
 <!--
-Les J1.2. Vorige les: J1.1 Meer dan één manier van denken. Volgende les: J1.3 map, filter, reduce.
+Les J1.2. Vorige les: J1.1 Programmeerparadigma's: verschillende manieren van programmeren. Volgende les: J1.3 map, filter, reduce.
 Klaarleggen: wisbordjes en stiften, werkblad J1.2 (één per leerling), briefjes voor het exit-ticket, computers voor het zelfstandig werken.
 -->
 

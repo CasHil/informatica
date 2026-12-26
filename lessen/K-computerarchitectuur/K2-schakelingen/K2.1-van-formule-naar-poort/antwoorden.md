@@ -1,4 +1,4 @@
-# Antwoorden K2.1: Van formule naar poort
+# Antwoorden K2.1: Logische poorten: een formule als schakeling
 
 Alle tabellen zijn nagerekend met Python over alle standen.
 
