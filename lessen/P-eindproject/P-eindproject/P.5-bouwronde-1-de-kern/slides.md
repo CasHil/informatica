@@ -12,7 +12,7 @@ layout: cover
 Negen vakjes, drie rondes. Waar begin je?
 
 <!--
-Les P.5. Vorige les: samenwerken, taken en versiebeheer (P.4). Volgende les: bouwronde 2, verder bouwen en testen (P.6).
+Les P.5. Vorige les: taken, planning en versiebeheer (P.4). Volgende les: verder bouwen en testen (P.6).
 Klaarleggen: werkblad P.5 (één per leerling, plus één groepsblad per groep), wisbordjes en stiften, briefjes voor het exit-ticket. Het takenbord van elke groep uit P.4 ligt op tafel.
 De groepen zitten bij elkaar met minstens één computer per leerling. Het delen van versies binnen de groep (ophalen en doorsturen) is vooraf klaargezet door de docent: zie lesplan, Materiaal.
 -->
