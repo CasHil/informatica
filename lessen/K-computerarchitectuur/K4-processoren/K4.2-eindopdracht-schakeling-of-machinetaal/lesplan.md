@@ -8,9 +8,9 @@ Twee leerlingen maakten dezelfde schakeling. De een schrijft dat het goed werkt,
 | **Domein** | K Computerarchitectuur (keuzethema), subdomein K4 Variatie in computerarchitectuur |
 | **Eindtermen** | K2 (eenvoudige schakelingen op bitniveau construeren), K3 (een eenvoudig programma in machinetaal schrijven aan de hand van een instructieset), K4 (variatie in computerarchitectuur verklaren uit technologische ontwikkelingen en toepassingsdomeinen), K1 (rekenen met formules, bij de schakeling), A1 (ontwerpen en ontwikkelen: plannen, bouwen, testen en terugkijken) |
 | **Niveau** | havo en vwo, met eigen eisen voor havo en vwo |
-| **Duur** | 50 minuten in de les (startles), daarna ongeveer 2 uur (havo) of 3 uur (vwo) thuis; sluit het thema Computerarchitectuur af |
+| **Duur** | 50 minuten in de les (startles), daarna ongeveer 2 uur (havo) of ruim 3 uur (vwo) thuis; sluit het thema Computerarchitectuur af |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K4.1 Waarom chips van telefoon tot supercomputer verschillen |
+| **Vorige les** | havo: K4.1 Waarom chips verschillen; vwo: K4.3 Snellere processors |
 | **Volgende les** | geen: dit is de laatste les van het thema Computerarchitectuur |
 | **Voorkennis** | de oefenmachine, de instructiekaart, een programma schrijven met geheugenplan, tijdelijke cel en spoortabel (K3.1, K3.2: [lesplan K3.2](../../K3-machinetaal/K3.2-programmeren-in-machinetaal/lesplan.md)); de drie vragen grens, werk en instructies, en de afweging tussen instructies, cellen en chip (K4.1: [lesplan](../K4.1-waarom-chips-verschillen/lesplan.md)); waarheidstabellen, formules en de poorten AND, OR, NOT en XOR (K1.1, K1.2, K2.1, K2.2), de volledige opteller (K2.2) en de rekeneenheid (K2.4); gewone gevallen, randgevallen en een test vooraf opschrijven (D2.3); een functie met `if` schrijven en een `for`-lus gebruiken (D1.5, D1.8, D1.10) |
 
@@ -145,7 +145,7 @@ Wat een fout antwoord betekent:
 2. Help met een vraag, niet met het antwoord: "Wat weet je nu al?" Bijvoorbeeld bij een testwaarde zonder uitkomst: "Hoe weet je dat de uitkomst klopt, voordat je het uitvoert?"
 3. Slide 14: de mijlpalen. Laat de klas de data invullen die de school heeft vastgesteld.
 
-**Mijlpaal 1 aftekenen.** Een plan krijgt je paraaf als de vier regels er staan: opdracht, test vooraf, twee versies en uren. Zonder test vooraf geen paraaf: vraag eerst de eerste twee rijen of testwaarden.
+**Mijlpaal 1 aftekenen.** Een plan krijgt je paraaf als de vier regels er staan: opdracht, test vooraf, twee versies en uren. Zonder test vooraf geen paraaf. Je buur loopt eerst de vier regels na. Wie om 0:45 geen paraaf heeft, levert het planblad in en krijgt het de volgende les terug. Bij A2 en A3 geef je de paraaf bij 8 goede rijen, bij kant B bij 3 testwaarden. De rest staat er vóór mijlpaal 2.
 
 ## Zelfstandig werken
 
@@ -163,7 +163,7 @@ Wie A2, A3 of B3 kiest, schrijft in de les de eerste 8 rijen of 3 testwaarden en
 
 Wie klaar is, bouwt verder of maakt opdracht 2 (extra).
 
-**Thuis:** ongeveer 2 uur (havo) of 3 uur (vwo). Thuis heeft elke leerling Python nodig. Wie thuis geen computer heeft, werkt op een schoolcomputer; spreek af wanneer.
+**Thuis:** ongeveer 2 uur (havo) of ruim 3 uur (vwo). Thuis heeft elke leerling Python nodig. Wie thuis geen computer heeft, werkt op een schoolcomputer; spreek af wanneer.
 
 | Onderdeel | Havo | Vwo |
 | --- | --- | --- |

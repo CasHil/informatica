@@ -103,8 +103,8 @@ Wat je inlevert bij kant B:
 
 1. het geheugenplan (wat staat in welke cel);
 2. versie 1 en versie 2 in woorden en in getallen;
-3. de tests (minstens vier testwaarden, met een randgeval, met vooraf uitgerekende uitkomsten; **vwo:** vijf testwaarden met twee randgevallen) en de uitkomsten van `machine.py`;
-4. een spoortabel van één test, met de hand gemaakt en vergeleken met `draai(..., spoor=True)`;
+3. de tests (minstens vier testwaarden, met een randgeval (een waarde aan de rand, zoals 0), met vooraf uitgerekende uitkomsten; **vwo:** vijf testwaarden met twee randgevallen) en de uitkomsten van `machine.py`;
+4. een spoortabel van één test, met de hand gemaakt en vergeleken met `draai(..., spoor=True)` (per stap: instructie, A, en wat er in het geheugen verandert);
 5. een tabel met het aantal instructies en het aantal cellen van elke versie;
 6. de verantwoording.
 
@@ -158,7 +158,7 @@ Paraaf mijlpaal 1: ......................
 | 3 | Alles ingeleverd | ............ (datum) | |
 | 4 | Gesprek over je werk (5 minuten) | ............ (datum en plek) | |
 
-**Tijd.** Havo ongeveer 2 uur thuis, vwo ongeveer 3 uur. Plan terug vanaf de inleverdatum. Mijlpaal 2 is het halve werk.
+**Tijd.** Havo ongeveer 2 uur thuis, vwo ruim 3 uur. Plan terug vanaf de inleverdatum. Mijlpaal 2 is het halve werk.
 
 ## De verantwoording
 
@@ -168,7 +168,7 @@ Schrijf in deze volgorde. Een tot twee zinnen per regel is genoeg; gebruik je ei
 2. **Mijn twee versies.** Wat is anders tussen versie 1 en versie 2?
 3. **De getallen.** Schakeling: poorten en diepte van elke versie. Programma: instructies en cellen van elke versie. (Vwo: ook de derde versie.)
 4. **Mijn keuze.** Ik kies versie ... omdat ...
-5. **Het apparaat en de grens.** Kies een apparaat van de feitenkaart van vorige les (microcontroller, slim horloge, telefoon, laptop, server, supercomputer). Een microcontroller is een heel kleine chip, zoals in een thermostaat. Welke grens telt daar het zwaarst (energie, warmte, prijs)? Past jouw gekozen versie daarbij, en waarom?
+5. **Het apparaat en de grens.** Kies een apparaat van de feitenkaart van K4.1 (microcontroller, slim horloge, telefoon, laptop, server, supercomputer). Een microcontroller is een heel kleine chip, zoals in een thermostaat. Welke grens telt daar het zwaarst (energie, warmte, prijs)? Past jouw gekozen versie daarbij, en waarom?
 6. **Het bewijs.** Noem de tests en wat ze lieten zien. Eén zin over wat niet (helemaal) werkt, als dat zo is.
 7. **(vwo) Waar zou ik anders kiezen?** Noem een ander apparaat waar de andere versie beter is.
 
@@ -189,15 +189,15 @@ Zwakke argumenten ("het is mooier", "het was makkelijker") noem je niet als rede
 
 Zeven onderdelen, samen 100 punten. Elk onderdeel krijgt een niveau van 0 tot en met 3; niveau 2 is wat van iedereen verwacht wordt.
 
-| # | Onderdeel | Punten |
-| --- | --- | --- |
-| 1 | Plan en test vooraf | 15 |
-| 2 | Het ontwerp werkt | 25 |
-| 3 | Tests | 15 |
-| 4 | Uitleg van de werking | 10 |
-| 5 | Twee versies vergeleken | 15 |
-| 6 | Apparaat en grens | 10 |
-| 7 | Uitleg in het gesprek | 10 |
+| # | Onderdeel | Punten | Dit verwacht ik (niveau 2) |
+| --- | --- | --- | --- |
+| 1 | Plan en test vooraf | 15 | opdracht, test vooraf met zelf uitgerekende uitkomsten, twee versies, uren |
+| 2 | Het ontwerp werkt | 25 | versie 1 klopt bij alle tests, versie 2 werkt ook |
+| 3 | Tests | 15 | alle rijen, of vier testwaarden met een randgeval (vwo: vijf met twee), met de uitkomsten erbij |
+| 4 | Uitleg van de werking | 10 | één test gevolgd: de waarde op elke draad, of een spoortabel |
+| 5 | Twee versies vergeleken | 15 | een tabel met getallen en een conclusie die daarbij past (vwo: ook de derde versie) |
+| 6 | Apparaat en grens | 10 | een apparaat, de grens en waarom jouw versie past (vwo: ook regel 7) |
+| 7 | Uitleg in het gesprek | 10 | je legt uit wat een poort of instructie doet en waarom hij er staat |
 
 Cijfer = 1 + 9 × (punten : 100). Alles op niveau 2 is een 7,0. Hoe zwaar het cijfer meetelt, staat in het PTA van je school.
 
@@ -236,5 +236,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Zoek in beide teksten iets wat je kunt natellen.
 - **Opdracht 1, hint 2.** Kijk ook of de schrijver iets kiest en zegt waarom.
-- **Opdracht 2, hint 1.** Kijk naar de drie AND-poorten van versie 1. Wat als er één ontbreekt?
+- **Opdracht 2, hint 1.** Kijk naar versie 1. Welke verandering merk je maar bij een van de combinaties van ingangen?
 - **Opdracht 2, hint 2.** Bij c: welke prijzen geven samen nog steeds 9?
+- **A1, je eigen versie 2.** Kijk nog eens naar Ouit van de volledige opteller.

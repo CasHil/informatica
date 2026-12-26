@@ -12,9 +12,9 @@ layout: cover
 Het werkt. Maar hoe bewijs je dat?
 
 <!--
-Les K4.2. Vorige les: K4.1 (waarom chips verschillen). Dit is de laatste les van het thema Computerarchitectuur.
+Les K4.2. Vorige les: havo K4.1 (waarom chips verschillen), vwo K4.3 (snellere processors). Dit is de laatste les van het thema Computerarchitectuur.
 Klaarleggen: wisbordjes en stiften, per tweetal een kladblaadje, werkblad K4.2 (één per leerling, met planblad en beoordeling, uitdelen op slide 5), machine.py (voor de machinetaalopdrachten, op de plek waar leerlingen het kunnen ophalen), exit-tickets.
-De les is een startles van 50 minuten. Het meeste werk gebeurt thuis: ongeveer 2 uur (havo) of 3 uur (vwo). Hoe zwaar het cijfer meetelt voor het schoolexamen staat in het PTA van de school; dat heb ik niet kunnen nakijken.
+De les is een startles van 50 minuten. Het meeste werk gebeurt thuis: ongeveer 2 uur (havo) of ruim 3 uur (vwo). Hoe zwaar het cijfer meetelt voor het schoolexamen staat in het PTA van de school.
 -->
 
 ---
@@ -80,7 +80,7 @@ build: words
 
 <!--
 ONTDEKKEN (0:08 tot 0:10). Een leerling zegt wat hij ontdekte; dan komt de zin. Drie dingen die 2 had en 1 niet: getallen (5 en 4 poorten), een keuze (versie 2) en een reden (minder energie). Dit zijn de dingen waarop je beoordeeld wordt, dus nu krijg je het model.
-Het sluit aan bij K4.1: drie vragen (grens, werk, instructies). Vandaag pas je ze toe op je eigen ontwerp. Ik zeg erbij: dezelfde drie vragen van vorige les komen terug in je verantwoording.
+Het sluit aan bij K4.1: drie vragen (grens, werk, instructies). Vandaag pas je ze toe op je eigen ontwerp. Ik zeg erbij: dezelfde drie vragen van K4.1 komen terug in je verantwoording.
 -->
 
 ---
@@ -275,7 +275,7 @@ Wie nog geen keuze heeft, kiest de eerste van zijn kolom: A1 of B1. Overstappen 
 
 ---
 
-# Vier mijlpalen, twee uur of drie uur
+# Vier mijlpalen, twee of ruim drie uur
 
 | Mijlpaal | Wat | Wanneer |
 | --- | --- | --- |
@@ -287,8 +287,8 @@ Wie nog geen keuze heeft, kiest de eerste van zijn kolom: A1 of B1. Overstappen 
 Schrijf de drie data op je werkblad.
 
 <!--
-BEGELEIDE INOEFENING (0:30 tot 0:33). De planning. Havo ongeveer 2 uur thuis, vwo ongeveer 3 uur. Ik vul met de klas de data in voor mijlpaal 2, 3 en 4, in de agenda van de klas (de school bepaalt de data, dus ze staan er nog niet).
-"Plan terug vanaf de inleverdatum. Mijlpaal 2 is het halve werk: wie dan nog niets heeft, haalt mijlpaal 3 niet." Havo-advies: ontwerp 50 minuten, tests 20, vergelijking 20, verantwoording 25, controle 5 (samen 120). Vwo: ontwerp 70, tests 30, vergelijking 35, uitbreiding 25, verantwoording 30, controle 5 (samen 195, afgerond drie uur).
+BEGELEIDE INOEFENING (0:30 tot 0:33). De planning. Havo ongeveer 2 uur thuis, vwo ruim 3 uur. Kies vooraf drie data, bijvoorbeeld één, twee en drie weken na deze les. Ik vul met de klas de data in voor mijlpaal 2, 3 en 4, in de agenda van de klas (de school bepaalt de data, dus ze staan er nog niet).
+"Plan terug vanaf de inleverdatum. Mijlpaal 2 is het halve werk: wie dan nog niets heeft, haalt mijlpaal 3 niet." Havo-advies: ontwerp 50 minuten, tests 20, vergelijking 20, verantwoording 25, controle 5 (samen 120). Vwo: ontwerp 70, tests 30, vergelijking 35, uitbreiding 25, verantwoording 30, controle 5 (samen 195, ruim drie uur).
 Mijlpaal 4: een gesprek van 5 minuten: ik wijs twee dingen in je werk aan en vraag je uit te leggen wat het doet en wat er gebeurt als het verandert.
 -->
 
@@ -299,14 +299,15 @@ Mijlpaal 4: een gesprek van 5 minuten: ik wijs twee dingen in je werk aan en vra
 - Planblad, test vooraf, begin van versie 1
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
+- Plan af? Je buur loopt de vier regels na
 - Klaar? Doe opdracht 2
 
-Thuis: bouwen, testen, vergelijken, uitleggen. Havo 2 uur, vwo 3.
+Thuis: bouwen, testen, vergelijken, uitleggen. Havo 2 uur, vwo ruim 3.
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (planblad, test vooraf, begin), hoe (alleen of in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken mijlpaal 1 af; wat niet af is, maak je thuis) en klaar (opdracht 2 op het werkblad). Ik zeg: begin bij de test, niet bij de bouw. Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan A1 of B1 en de eerste test. Ik loop de klas rond en teken mijlpaal 1 af bij elk plan met de vier regels: opdracht, test vooraf met verwachte uitkomsten, twee versies, uren.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (planblad, test vooraf, begin), hoe (alleen of in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken mijlpaal 1 af; wat niet af is, maak je thuis) en klaar (opdracht 2 op het werkblad). Ik zeg: begin bij de test, niet bij de bouw. Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan A1 of B1 en de eerste test. Ik loop de klas rond en teken mijlpaal 1 af bij elk plan met de vier regels: opdracht, test vooraf met verwachte uitkomsten, twee versies, uren. De buur loopt die regels eerst na. Bij A2 en A3 zijn 8 goede rijen genoeg voor de paraaf, bij kant B 3 testwaarden; de rest staat er vóór mijlpaal 2. Wie om 0:45 geen paraaf heeft, levert het planblad in en krijgt het de volgende les terug.
 Richttijd: planblad 4 minuten; test vooraf (waarheidstabel of testwaarden met uitkomsten) 4 minuten; eerste ontwerp beginnen 4 minuten. Wie klaar is, bouwt verder of doet opdracht 2 (extra).
 Vragen die ik stel: "Hoe weet je dat de uitkomst klopt?" "Wat is je tweede versie, en wat verandert daarin?" "Past dit in je uren?"
 Thuis: zie het werkblad. Geen computer nodig in de les; thuis is Python nodig voor de controle (schakeling) of machine.py (machinetaal).
