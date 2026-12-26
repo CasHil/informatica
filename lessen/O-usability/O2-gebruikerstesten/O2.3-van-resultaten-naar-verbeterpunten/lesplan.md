@@ -11,7 +11,7 @@ Vijf testers, twaalf notities, en je mag er maar drie als eerste aanpakken. Elk 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | O2.2 Een gebruikerstest afnemen: waarnemen en meten |
-| **Volgende les** | O3.1 Schetsen en prototypes maken (vwo: O2.4 Twee versies vergelijken komt later in het thema) |
+| **Volgende les** | O3.1 Schetsen en prototypes maken (vwo: O2.4 Twee ontwerpen vergelijken komt later in het thema) |
 | **Voorkennis** | de ernstschaal 1 tot 4 met de drie vragen hoe vaak, hoe erg, te omzeilen (F1.3), een probleem in drie delen met een vuistregel (F1.1, F1.2), tester, taak, hardop denken, waarneming, bekend gebrek en "eerst op ernst, dan op het aantal testers" (P.10) |
 
 De twaalf notities van Leenbox zijn de opmerkingen van het telblad uit O2.2. O3.1 gaat verder met de verbeterpunten voor Leenbox uit opdracht 6 (de klok krijgt het woord "Verleng"; controle 5 van 5 binnen 20 seconden): verander die antwoorden niet zonder O3.1 mee te nemen. Opdracht 5 is de aanloop naar O2.4 (vwo). De leerlingen hebben geen computer nodig.
