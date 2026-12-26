@@ -318,7 +318,7 @@ Bij klik 2: met factor = 0,039 past het weer (0,3). De formule blijft gelden, ma
 clicks: 1
 ---
 
-# Samen: welk model past beter, 0,025 of 0,030?
+# Samen: past 0,025 of 0,030 beter?
 
 Pak je werkblad, opdracht 1.
 
