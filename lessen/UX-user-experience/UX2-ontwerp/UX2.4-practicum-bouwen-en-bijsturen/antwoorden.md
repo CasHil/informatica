@@ -1,4 +1,4 @@
-# Antwoorden UX2.4: Practicum, bouwen en bijsturen
+# Antwoorden UX2.4: Practicum: je app bouwen en bijsturen
 
 Voor de docent: een uitgewerkt voorbeeld van het dossier, de checklists voor mijlpaal 3, 4 en 5 met veelgemaakte fouten, de antwoorden op de controlevragen en het exit-ticket.
 
@@ -73,11 +73,13 @@ In de les haal je ongeveer twaalf tweetallen. Wie niet aan de beurt komt, laat h
 
 **a.** (T1) Het aantal hangt van de tweede tester af; de leerling schrijft zijn echte getal. Een kloppend antwoord noemt tikken én nodige tikken.
 **b.** (T2) Een goed antwoord noemt ten minste één verschil (een andere plek waar hij zocht, een ander aantal tikken) en één overeenkomst (bijvoorbeeld dezelfde knop). Een tweede tester die op dezelfde plek zoekt, is sterker bewijs voor het probleem; een tweede tester die ergens anders zoekt, laat zien dat het niet maar één probleem is.
-**c.** (I) Eén tester kan toeval zijn: twee testers geven geen percentage en geen zekerheid, wel een eerste signaal waar je moet kijken. Een leerling die zegt "een tweede tester bewijst het" krijgt de vraag: "Wat zou je zeggen bij twee verschillende uitkomsten?"
+**c.** (I) Voorbeeld: "Ik weet niet hoe vaak gebruikers hier vastlopen. Ik zou meer testers laten proberen die de app niet kennen, en tellen hoeveel er bij de titel tikken." Twee testers geven geen percentage en geen zekerheid, wel een eerste signaal waar je moet kijken. Een leerling die zegt "een tweede tester bewijst het" krijgt de vraag: "Wat zou je zeggen bij twee verschillende uitkomsten?"
 
 ## Opdracht 7 (extra)
 
 **a en b.** (I) De hertest levert een getal. Klopt het met de verwachting, dan is het gekozen probleem op te lossen gebleken (bij één tester). Klopt het niet, dan staat er in het logboek wat het zegt: het probleem was niet de enige oorzaak, of de wijziging werkte anders dan gedacht. Beide zijn bruikbaar voor de verantwoording van UX2.5.
+
+**c.** (I) Ja. Voorbeeld: zonder controlescherm heb je een tik minder, maar de tester verstuurt de verkeerde tijd of voelt zich onzeker. Goed is: een voorbeeld waarin het gevoel, een fout of het doel van de persona slechter wordt.
 
 ## Controlevragen
 
@@ -87,7 +89,7 @@ In de les haal je ongeveer twaalf tweetallen. Wie niet aan de beurt komt, laat h
 | Ontdekken | Hoeveel tikken heeft een nieuwe tester nodig | 6 tikken, 3 nodig |
 | 1 | De tester vraagt waar hij moet tikken | B (zwijgen en opschrijven waar hij zoekt) |
 | 2 | Twee wijzigingen, 4 tikken tegenover 6 | D (je weet niet welke wijziging hielp) |
-| 3 | Welke taak geef je | C (Maak een afspraak voor woensdag) |
+| 3 | Bibliotheek-app: welke taak geef je | C (Je boek moet morgen terug en is nog niet uit. Regel dat) |
 
 De goede letters zijn C, B, D en C: de laatste twee volgen elkaar niet op, de eerste twee ook niet.
 

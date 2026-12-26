@@ -1,7 +1,9 @@
-# Werkblad UX2.5: Eindopdracht, een toepassing met verantwoording
+# Werkblad UX2.5: Eindopdracht: je app en je keuzes verantwoorden
 
 Naam: ............................................  Klas: ..............
 Naam van je partner: ............................................
+
+**Dit leer je.** Je legt uit waarom jouw ontwerp werkt, en waar je twijfelt.
 
 Dit is de eindopdracht van thema UX. Je levert in: je dossier van de vorige lessen (reis, schermenlijst, testnotitie), de bestanden `v1` en `v2`, en dit werkblad. Het prototype en de test zijn van jullie samen. De verantwoording, de terugblik en het logboek schrijf je alleen.
 
@@ -13,7 +15,7 @@ Dit is de eindopdracht van thema UX. Je levert in: je dossier van de vorige less
 
 ## Opdracht 1: verantwoord je keuzes
 
-Havo verantwoordt drie keuzes, vwo vier. Raakte je test een keuze niet? Schrijf dan dat je verwachting nog niet is getoetst en hoe je die zou toetsen.
+Havo verantwoordt drie keuzes, vwo vier. Heeft de tester een keuze niet gebruikt of gezien? Schrijf dan: nog niet getest, en hoe je het zou testen.
 
 **Verantwoording 1**
 
@@ -109,6 +111,14 @@ Dit doe je alleen.
 
 Het ontwerp, de notities en de zinnen zijn van jou en van jullie. Gebruik je hulp, noteer dat dan in het logboek. Kun je een keuze niet uitleggen, dan krijg je eerst een gesprek en nog geen cijfer voor dat onderdeel.
 
+## Opdracht 5: zoek een zwakke verantwoording (extra)
+
+Kan een verantwoording alle vier delen hebben en toch niet overtuigen? Schrijf er een en leg uit wat er mis is.
+
+........................................................
+
+........................................................
+
 ## Mijlpalen
 
 | Mijlpaal | Wat | Afgetekend (docent) |
@@ -130,11 +140,23 @@ Elk onderdeel krijgt een niveau: 0 (nog niet), 1 (begin), 2 (op niveau), 3 (ster
 | 2 Reis en dalpunt (samen) | 10 | Vijf stappen met doet, denkt, voelt en cijfer, een dalpunt met oorzaak, een ontwerpidee met effect en meetteken |
 | 3 Prototype (samen) | 20 | Havo minstens vijf schermen, vwo zes, met een scherm voor mislukt; elke knop leidt ergens heen; v1 en v2 bewaard |
 | 4 Test en bijsturen (samen) | 15 | Testnotitie met taak zonder aanwijzing, tikken, plek, uitspraak, gevoel; v2 met één wijziging en een verwachting als getal (vwo: ook een tweede tester) |
-| 5 Verantwoording van keuzes (alleen) | 20 | Havo drie, vwo vier keuzes met de vier delen: keuze, voor wie en waar, effect met getal, bewijs uit je eigen test |
+| 5 Verantwoording van keuzes (alleen) | 20 | Havo drie, vwo vier keuzes met de vier delen: keuze, voor wie en waar, effect met getal, bewijs. Bij minstens één keuze staat bewijs uit de eigen test. Bij de andere mag "nog niet getoetst" staan, met hoe je het zou toetsen. |
 | 6 Effecten verklaren (alleen) | 15 | Bij elke keuze het soort effect (denken, doen of voelen) en hoe de keuze dat veroorzaakt; minstens twee soorten in je dossier. Vwo: ook bij minstens één keuze een neveneffect of een gebruiker voor wie het anders uitpakt |
 | 7 Terugblik en logboek (alleen) | 5 | Havo twee, vwo drie dingen die één tester niet kan zeggen, en één ding dat je anders doet; logboek ingevuld met hulp. Vwo: ook een volgende test (taak, aantal testers, wat meten) |
-| 8 Uitleg in gesprek (alleen) | 10 | Je legt een eigen keuze uit met effect, gebruiker en bewijs, ook een keuze die je partner bedacht |
+| 8 Uitleg in gesprek (alleen) | 10 | Je legt een keuze die je partner opschreef uit met effect, gebruiker en bewijs |
 
 Niveau 3 vraagt per onderdeel iets extra's, zoals een nieuwe test van v2 (onderdeel 4), een uitleg van wat een verwachting die niet klopte zegt (onderdeel 5), of een neveneffect (onderdeel 6). De volledige tabel mag je bij de docent inzien.
 
-**Onderdeel 5, Verantwoording van keuzes.** Niveau 0: geen verantwoording, of alleen meningen ("mooi", "fijn"). Niveau 1: een keuze met een algemene reden, zonder persona, getal of eigen test. Niveau 2: zie de tabel; een eerlijk "nog niet getoetst", met hoe je het zou toetsen, telt ook als bewijs. Niveau 3: als 2, en bij een verwachting die niet klopte staat wat dat zegt en wat je daarom veranderde.
+**Onderdeel 5, Verantwoording van keuzes.** Niveau 0: geen verantwoording, of alleen meningen ("mooi", "fijn"). Niveau 1: een keuze met een algemene reden, zonder persona, getal of eigen test. Niveau 2: Bij minstens één keuze staat bewijs uit de eigen test. Bij de andere mag "nog niet getoetst" staan, met hoe je het zou toetsen. Niveau 3: als 2, en bij een verwachting die niet klopte staat wat dat zegt en wat je daarom veranderde.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Begin met een keuze die je kunt aanwijzen op een scherm van `v2`.
+- **Opdracht 1, hint 2.** Voor wie en waar: pak je reis erbij. Welke stap en welk cijfer?
+- **Opdracht 1, hint 3.** Het effect: maak de zin af "Doordat ik dit koos, gaat mijn persona ...".
+- **Opdracht 2, hint 1.** Kijk per keuze of je het getal en de uitslag kunt aanwijzen.
+- **Opdracht 3, hint 1.** Denk aan de mensen die jullie app niet hebben getest.
+- **Opdracht 4, hint 1.** Leg je testnotitie en `v2` ernaast. Wie deed wat?
+- **Opdracht 5, hint 1.** Controleer bij elk deel: kan een lezer nakijken of het klopt?

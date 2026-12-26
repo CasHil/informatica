@@ -3,7 +3,7 @@
     "component": "Waarom",
     "slug": "de-waarom-ladder",
     "titel": "De waarom-ladder",
-    "intro": "Een goede reden voor een ontwerpkeuze houdt stand als je drie keer vraagt: waarom? De keuze: Andere tijd kiezen is een klein tekstlinkje, links met een zwak en rechts met een sterk antwoord. Voorspel waar de keten bij A stopt en klik dan op **Volgende**.",
+    "intro": "Welk antwoord kun je drie keer volhouden? Je ziet één ontwerpkeuze met twee antwoorden. Klik op **Start** en daarna op **Volgende**, en vraag steeds: waarom?",
     "begrippen": [
       {
         "term": "Verantwoorden",
@@ -42,7 +42,7 @@
     "dia": 6,
     "slug": "een-ontwerpkeuze-verantwoorden",
     "titel": "Een ontwerpkeuze verantwoorden",
-    "intro": "Een verantwoording heeft vier delen: de keuze, voor wie en waar, het effect en het bewijs uit een test. Het voorbeeld gaat over Noor en één scherm van een app om een afspraak te maken. Klik op **Volgende** en lees steeds één deel erbij.",
+    "intro": "Hoe leg je uit waarom je iets zo ontwierp? Het voorbeeld is één scherm van Noors afspraak-app. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Persona",
