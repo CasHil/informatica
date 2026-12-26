@@ -84,6 +84,8 @@ verwarming aan of uit gezet: 7 keer
 
 **c.** (I) Eigen antwoord. Goede ideeën: de verwarming niet vol aan of uit zetten, maar het vermogen laten afhangen van hoe ver je van het doel zit (hoe dichterbij, hoe zachter). Of al eerder uitzetten, bijvoorbeeld bij 19 graden, zodat de kamer naar het doel doorloopt. Het eerste idee heet proportionele regeling (M2.7).
 
+**d.** (I) Nee. Bij 20 graden gaat de verwarming uit, maar ze is dan nog warm. De kamer warmt nog even door en komt boven de 20. Vaker meten verandert die traagheid niet.
+
 ## Controlevragen en exit-ticket
 
 - Slide 2: A (25 graden).

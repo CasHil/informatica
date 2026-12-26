@@ -87,13 +87,7 @@ Helpende vragen: "Wat doet plan 2 anders?" en "Wat moet plan 1 weten om te werke
 
 **Slide 8, 4 minuten.** De aan/uit-regelaar, één klik per denkstap. Haakt een leerling af, laat die dan op het bord de waarde van `temperatuur` en de uitkomst van `regel` in een tabelletje zetten.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 (regel 1) | "Het doel staat bovenaan, één keer. Wil je 22 graden, dan verander je alleen dit." |
-| 2 (regel 3 tot en met 6) | "De regelaar is een functie. Hij krijgt de temperatuur en geeft 1 of 0 terug: aan of uit. Kouder dan het doel? Dan aan. Anders uit." |
-| 3 (regel 8 tot en met 10) | "In de lus eerst meten. De sensor geeft een ruwe waarde, en met de ijking van M1.4 maak ik er graden van." |
-| 4 (regel 11) | "Bijsturen. Eerst beslist `regel(temperatuur)`, daarna schrijft `pin1` de uitkomst naar de verwarming." |
-| 5 (regel 12) | "Een kamer verandert langzaam. In de nabootsing is één seconde slapen één minuut in de kamer." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Er is geen variabele `toestand`. De meting zegt alles. Het voetgangerslicht in M2.1 moest wel iets onthouden."
 
@@ -121,15 +115,17 @@ Wat een fout antwoord betekent:
 
 **Slide 13, 5 minuten: werkblad opdracht 1.**
 
+Deel het werkblad uit terwijl slide 12 nog staat: slide 13 toont de code van opdracht 1a.
+
 1. Jij doet: "Een koelkast moet koud blijven, dus het teken draait om. Bij de verwarming stond kleiner dan, hier groter dan."
 2. Wij doen: de klas zegt welke getallen er op de lege plekken komen (1 voor koelen aan, 0 voor uit). Vraag bij aarzeling: "Wanneer moet de koeling aan: als het warmer of kouder is dan 5?"
-3. Jij doet: moment 6 op het wisbordje, daarna de tabel van opdracht 1b.
+3. Jij doet: toon slide 13, moment 6 op het wisbordje, daarna de tabel van opdracht 1b.
 
 ## Zelfstandig werken
 
 **Slide 14, 11 minuten.** Begin pas als moment 4 tot en met 6 goed gingen. Anders doe je opdracht 1b eerst samen.
 
-Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2c en 3a. Wie opdracht 1b lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten.
+Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2c en 3a. Wie opdracht 1b lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
@@ -176,7 +172,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit vlak vóór slide 13.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1), `kamer_wereld.py` (de nagebootste kamer) en `regelkring.py` (opdracht 4 en 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. De uitkomsten zijn bij elke run gelijk. Op een echte micro:bit zet je `from microbit import *` bovenaan en kopieer je daaronder het programma vanaf `DOEL = 20`.
 - De kamer is een eenvoudig model, geen natuurkunde: traagheid 0,1 per minuut, afkoeling 0,03 per graad verschil per minuut, de verwarming geeft 0,01 graad per procent per minuut. Dezelfde regels staan in `regelaar.py` van M2.7.

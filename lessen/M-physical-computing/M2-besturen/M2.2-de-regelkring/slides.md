@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Ontwik
 layout: cover
 ---
 
-# Meten, beslissen, bijsturen
+# De regelkring
 
-De regelkring
+Hoe blijft een kamer vanzelf op 20 graden?
 
 <!--
 Les M2.2. Vorige les: een proces als toestandsdiagram (M2.1). Volgende les: Op tijd reageren (M2.3).
@@ -74,9 +74,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: de onderdelen van een regelkring
-- Voorspellen: wat de regelaar teruggeeft
-- Verklaren: waarom de temperatuur schommelt
+- De onderdelen van een regelkring aanwijzen
+- Voorspellen wat de regelaar teruggeeft
+- Verklaren waarom de temperatuur schommelt
 
 </Stagger>
 
@@ -246,7 +246,7 @@ def regel(temperatuur):
 <Keuze :opties="['0, koelen uit', '1, koelen aan', '5', '7,2']" :goed="1" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:35). Werkblad opdracht 1. De code staat er al; de leerlingen vullen op papier eerst de lege plekken in voordat ik klik.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:35). Werkblad opdracht 1. Ik deel het blad uit terwijl slide 12 nog staat en laat opdracht 1a invullen. Deze slide toont de code, dus die komt pas daarna.
 Ik doe: "Een koelkast moet koud blijven, dus de regeling draait om. Bij een verwarming stond hier kleiner dan, bij een koelkast groter dan: koelen als het warmer is dan het doel." Ik schrijf DOEL en het teken op het bord.
 Wij doen: de klas zegt welke getallen er moeten staan (1 voor koelen aan, 0 voor uit) en waarom; bij aarzeling vraag ik: "Wanneer moet de koeling aan: als het warmer of kouder is dan 5?"
 Jij doet: bij CONTROLE 6 schrijft iedereen het antwoord op het wisbordje: meting 7,2. Goed: B (1, koelen aan): 7,2 is warmer dan 5. Daarna werkblad opdracht 1b: de tabel met vier metingen.
@@ -258,19 +258,21 @@ Heeft minder dan 80% controle 6 goed, dan doe ik opdracht 1b samen met de klas v
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2a, 2b en 3a
-- Vwo: opdracht 2a tot en met 2c en 3a
-- De eerste twee minuten zonder hulp
-- Klaar? Opdracht 4 op de computer
+- Havo maakt 2a, 2b en 3a
+- Vwo maakt 2a, 2b, 2c, 3a
+- Werk eerst twee minuten zonder hulp
+- Vast? Lees een hint onderaan
+
+Thuis havo: 4. Vwo: 3b, 3c, 4, 5.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als moment 4 tot en met 6 goed gingen.
 Ik zeg de route: havo 2a, 2b en 3a; vwo 2a tot en met 2c en 3a. Vond je opdracht 1b lastig, dan begin je bij mij.
-De eerste twee minuten werkt iedereen zonder hulp. Daarna: eerst je buur, dan ik.
+De eerste twee minuten werkt iedereen zonder hulp. Daarna: eerst een hint onderaan het blad, dan je buur, dan ik.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" en "Wat is je volgende stap?".
-Opdracht 4 en 5 zijn huiswerk; vwo maakt thuis ook 3b en 3c. Wie klaar is en een computer heeft, begint in de les aan opdracht 4. De computer gaat pas aan als opdracht 2 en 3 af zijn.
+Thuis maakt havo opdracht 4, en vwo 3b, 3c, 4 en 5. Wie klaar is en een computer heeft, begint in de les aan opdracht 4. De computer gaat pas aan als opdracht 2 en 3 af zijn.
 -->
 
 ---
