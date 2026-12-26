@@ -14,6 +14,8 @@
 | **Volgende les** | P.2 Eindproject 2: eisen opstellen |
 | **Voorkennis** | een klacht in drie delen: wat deed ik, wat verwachtte ik, wat gebeurde er (F1.1); een ontwerpfout is meestal niet de fout van de gebruiker (F1.1); gegevens bij een situatie vinden, een kaart per ding (C2.1); doelen van gegevensverwerking (C1.1); eisen opschrijven, kern en uitbreidingen, een eis is te testen (D1.9, D1.22) |
 
+**Vooraf:** lees het beoordelingsmodel in de [antwoorden](antwoorden.md).
+
 **Het eindproject in het kort.** Leerlingen werken twaalf lessen in een groep van drie of vier aan een Python-programma voor een echte gebruiker buiten de groep. P.1 tot en met P.3 zijn onderzoek en ontwerp, P.4 tot en met P.9 plannen en bouwen (demo in P.7), P.10 tot en met P.12 testen, presenteren en terugkijken. Het cijfer is 70% samen (zeven productonderdelen) en 30% alleen (samenwerken, eigen bijdrage uitleggen met twee regelvragen, terugblik); de korte versie staat op het werkblad.
 
 **Groepen.** Deel de groepen vooraf in (drie of vier leerlingen, ongeveer gelijk tempo, havo en vwo apart) en hang de lijst bij de deur. Met groepen van drie of vier is er werk voor iedereen (bouwen, onderzoeken, testen, uitleggen) en kun je tien groepen aftekenen in plaats van dertig leerlingen. De rollen verdeel je pas in P.4.
@@ -80,7 +82,7 @@ Niemand bedenkt vandaag een product en niemand typt code. Begint een groep over 
 **Slides 4 tot 7, 10 minuten.** Zeg tot slide 7 niets over wensen of verhalen.
 
 1. Slide 4, 2 minuten: "Noor is trainer van een jeugdteam. Ze zegt: maak een app voor mijn team. Teken in één minuut wat jij zou maken." Bordjes omhoog: bijna iedereen tekent iets anders, en niemand heeft Noor iets gevraagd.
-2. Slide 5, 4 minuten: elke groep schrijft één vraag aan Noor. Kies er vier, liefst twee over wensen en twee over een gebeurtenis, en antwoord volgens het Noor-script onder Materiaal. Zet ze in twee kolommen op het bord, zonder kopjes. Vraag: "Met welk antwoord kun je aan de slag?"
+2. Slide 5, 4 minuten: elke groep schrijft één vraag aan Noor. Kies er vier, liefst twee over wensen en twee over een gebeurtenis, en antwoord volgens het Noor-script in de antwoorden. Zet ze in twee kolommen op het bord, zonder kopjes. Vraag: "Met welk antwoord kun je aan de slag?"
 3. Slide 6, 3 minuten: laat voor elke klik voorspellen wat Noor zegt, en laat de getallen in haar verhaal aanwijzen. Een leerling legt uit waarom het tweede antwoord meer oplevert; een tweede zegt het na in eigen woorden.
 4. Slide 7, 1 minuut: "Vraag niet wat iemand wil. Vraag wat er gebeurde." Nu pas noem je de woorden gebruiker, context en probleem.
 
@@ -105,7 +107,7 @@ Helpende vragen: "Wat weet je na het eerste antwoord dat je nog niet wist?" (nie
 
 Slotzin: "Ik heb nog geen probleemstelling, maar wel wat ik nodig heb: te weinig voorraad op drukke momenten."
 
-**Slides 15 tot 17, 4 minuten.** Laat de klas op slide 15 één woord uit Noors wereld noemen dat een buitenstaander misschien niet kent (bijvoorbeeld "afgelast" of "minimaal 8"). Laat op slide 16 Noors zin in delen verschijnen en wijs aan: wie (Noor, trainer van een jeugdteam), situatie (bij regen), wat misgaat (ze weet te laat wie er komt), gevolg (kinderen gaan voor niets naar het veld). "Er staat geen app in. Staat er een oplossing in, dan is het geen probleemstelling." Daarna de drie toetsen op slide 17 met Noor als voorbeeld; een bekende influencer zakt al voor de eerste toets. Sluit slide 17 af met een wisbordvraag (moment 4): "Een groep kiest een groepslid als gebruiker. Mag dat, ja of nee?" (nee: de gebruiker is een echt iemand buiten de groep die je drie keer kunt spreken).
+**Slides 15 tot 17, 5 minuten.** Laat de klas op slide 15 één woord uit Noors wereld noemen dat een buitenstaander misschien niet kent (bijvoorbeeld "afgelast" of "minimaal 8"). Laat op slide 16 Noors zin in delen verschijnen en wijs aan: wie (Noor, trainer van een jeugdteam), situatie (bij regen), wat misgaat (ze weet te laat wie er komt), gevolg (kinderen gaan voor niets naar het veld). "Er staat geen app in. Staat er een oplossing in, dan is het geen probleemstelling." Daarna de drie toetsen op slide 17 met Noor als voorbeeld; een bekende influencer zakt al voor de eerste toets. Sluit slide 17 af met een wisbordvraag (moment 4): "Een groep kiest een groepslid als gebruiker. Mag dat, ja of nee?" (nee: de gebruiker is een echt iemand buiten de groep die je drie keer kunt spreken).
 
 ## Begeleide inoefening en controle van begrip
 
@@ -113,7 +115,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | Welke zin is een probleem, geen oplossing? | B (kinderen staan voor niets op het veld) | 3 | Sorteer samen nog twee zinnen: "Kun je zien of het gelukt is?" |
+| 1 | 10 | Welke zin is een probleem, geen oplossing? | B (kinderen staan voor niets op het veld) | 3 | Sorteer nog twee zinnen: "Noor wil een chat." (oplossing), "Drie ouders lazen het bericht te laat." (probleem). Vraag: "Kun je zien of het gelukt is?" |
 | 2 | 13 | Welke vraag levert een verhaal op? | C (vertel over de laatste keer dat de kassa uitviel) | 1 | Herschrijf A, B en D samen naar "de laatste keer dat …" |
 | 3 | 14 | Schrijf het ene feit op dat het probleem laat zien | Een getal, tijd of naam, zoals "12 minuten in de rij" | 1 | Eén groep leest het verhaal voor, de klas zoekt het feit |
 | 4 | 17 | Een groep kiest een groepslid als gebruiker. Mag dat, ja of nee? | Nee (echt iemand buiten de groep) | 3 | Lees afspraak 1 en 2 op het werkblad samen voor |
@@ -130,7 +132,7 @@ Wat een fout antwoord betekent:
 **Slide 14, 6 minuten: het groepsinterview.**
 
 1. Wij doen: de klas bedenkt in één minuut samen de eerste vraag ("Vertel over de laatste keer dat …").
-2. Geef elke groep een van de drie gebruikerskaarten (zie Materiaal). Rollen: interviewer, gebruiker (leest alleen de kaart en zegt pas iets als hij gevraagd wordt), schrijver. Een vierde leerling telt de verhaalvragen. Stelt een groep een wensvraag, zeg de vraag niet voor maar vraag: "Naar welk concreet moment kun je vragen?"
+2. Geef elke groep een van de drie gebruikerskaarten (zie de antwoorden). Rollen: interviewer, gebruiker (leest alleen de kaart en zegt pas iets als hij gevraagd wordt), schrijver. Een vierde leerling telt de verhaalvragen. Stelt een groep een wensvraag, zeg de vraag niet voor maar vraag: "Naar welk concreet moment kun je vragen?"
 3. Na drie minuten klik je: moment 3 op het wisbordje.
 4. Bespreek twee minuten na: "Welke vraag gaf het beste verhaal? Welke gaf niets?"
 
@@ -177,7 +179,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 
 1. Schrijf jullie probleemstelling in één zin, en zeg hoe je de gebruiker bereikt. (doel 3)
 2. Schrijf een vraag die om een verhaal vraagt. (doel 1)
-3. Schrijf uit zijn wereld één persoon die meedoet, twee woorden met uitleg en één gegeven. (doel 2)
+3. De wereld van je gebruiker: schrijf één persoon die meedoet, twee woorden met uitleg en één gegeven. (doel 2)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, oefen dan aan het begin van P.2 één minuut met het omzetten van een wensvraag naar "de laatste keer dat …". Noemen twee groepsleden een andere gebruiker, begin bij die groep in P.2 met de vraag welke gebruiker het wordt.
 
@@ -186,7 +188,7 @@ Slide 21: "Eerst het interview, daarna maken we er eisen van."
 ## Differentiatie havo/vwo
 
 - **Havo:** een gebruiker uit een herkenbare omgeving (school, club, bijbaan, thuis). De contextkaart heeft vier vragen. Eén interview.
-- **Vwo:** de vijfde regel van de contextkaart (A6): welk vak of onderzoeksgebied speelt een rol, en welke vraag zou een onderzoeker stellen? Bij een biologiepracticum bijvoorbeeld: wat meet je, en hoe betrouwbaar is dat? Vwo-groepen spreken ook een tweede betrokkene, of leggen uit waarom dat niet nodig is. **Nakijken:** of A6 in het examenprogramma (examenblad.nl) hiermee goed is ingevuld.
+- **Vwo:** de vijfde regel van de contextkaart (A6): welk vak of onderzoeksgebied speelt een rol, en welke vraag zou een onderzoeker stellen? Bij een biologiepracticum bijvoorbeeld: wat meet je, en hoe betrouwbaar is dat? Vwo-groepen spreken ook een tweede betrokkene, of leggen uit waarom dat niet nodig is. A6 vraagt van vwo ook wetenschappelijke contexten ([SLO, domein A](https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/examenprogramma/domein-vaardigheden/subdomein-a4-a5-a6/)).
 - **Sneller klaar:** de extra opdracht: een oplossing zonder programma bedenken en vergelijken.
 - **Meer steun nodig:** kies uit de voorbeelden op blad 1 en gebruik de uitgeschreven interviewvragen.
 
@@ -207,8 +209,4 @@ Slide 21: "Eerst het interview, daarna maken we er eisen van."
 - De [dia's](slides.md) en het [werkblad](werkblad.md): één per leerling, plus blad 1 tot en met 3 één keer per groep.
 - De groepsindeling, bij de deur.
 - Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computers.
-- **Noor-script (slide 5):** op een wensvraag zegt Noor "Een rooster en een chat" of "Ja, vast". Op een vraag naar de laatste keer: "Vorige week donderdag regende het. Om 16:30 appte ik de groep, om 18:00 hadden 9 van de 14 ouders gereageerd. Ik zei de training af, maar 3 kinderen stonden toch op het veld. Ik belde 5 ouders (20 minuten). Minimaal 8 spelers is de clubregel."
-- **Drie gebruikerskaarten (slide 14, uitprinten en knippen):**
-  - **Sam (fietsenstalling):** wensvraag -> "Een scherm bij de ingang." Laatste keer -> "Afgelopen maandag na de vakantie om 8:10 was de stalling (310 plekken, ruim 330 fietsen) vol. 23 fietsen stonden buiten de rekken, 4 in de brandgang. Ik verplaatste ze in een kwartier en kwam te laat bij de eerste les."
-  - **Yara (bakkerij op zaterdag):** wensvraag -> "Een website waar klanten zelf bestellen." Laatste keer -> "Afgelopen zaterdag om 11:00 kwam een klant een verjaardagstaart halen die ik niet had gebakken. Van 17 telefonische bestellingen op losse briefjes waren er 2 weg. De baas maakte er snel een."
-  - **Daan (docent biologie, vwo):** wensvraag -> "Een app die metingen meteen opneemt." Laatste keer -> "Vorige week bij een practicum ademhaling van 28 leerlingen waren 3 blaadjes onleesbaar en schreef iemand 600 in plaats van 60. Ik werkte 40 minuten om alles in te voeren en vond de fout pas bij het gemiddelde."
+- Het Noor-script (slide 5) en de drie gebruikerskaarten (slide 14) staan in de antwoorden. Print ze daar; knip de kaarten uit.

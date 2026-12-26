@@ -58,7 +58,7 @@ Feit: 23 fietsen buiten de rekken, 4 in de brandgang, een kwartier.
 
 Feit: 17 bestellingen, 2 briefjes weg, taart om elf uur.
 
-**Kaart C: Daan, docent biologie** (past bij de wetenschappelijke context van vwo)
+**Kaart C: Karim, docent biologie** (past bij de wetenschappelijke context van vwo)
 
 - Op een wens-vraag: "Een app die de metingen meteen opneemt."
 - Op "zou een app helpen": "Ja, zeker."
@@ -72,13 +72,13 @@ Feit: 28 leerlingen, 3 onleesbare blaadjes, 600 in plaats van 60, 40 minuten.
 
 1. (T2) **Probleemstelling in één zin en hoe bereik je de gebruiker?** Doel 3. Goed: wie, situatie, wat en gevolg, zonder oplossing, met een echt iemand buiten de groep en een manier om hem te spreken ("Yara, die op zaterdag in de bakkerij werkt, vergeet telefonische bestellingen, waardoor klanten soms niets krijgen. Ik ga zaterdag langs."). Veelgemaakte foute antwoorden: "wij", "de klas", "mensen die ...", een zin met "app" erin, of iemand die niet bereikbaar is.
 2. (T1) **Schrijf een vraag die om een verhaal vraagt.** Doel 1. Goed: "Vertel over de laatste keer dat de bestellingen misgingen." Ook goed: "Wat gebeurde er de laatste keer dat je een briefje kwijt was?" Veelgemaakte foute antwoorden: "Wat wil je dat de app kan?" of "Zou een app helpen?".
-3. (T2) **Uit zijn wereld: één persoon die meedoet, twee woorden met uitleg, één gegeven.** Doel 2. Goed: "de baas; afgelast: de training gaat niet door; minimaal 8: zo veel spelers moeten er zijn; gegeven: naam en komt / komt niet". Veelgemaakte foute antwoorden: woorden uit informatica ("database") of algemene woorden ("druk").
+3. (T2) **De wereld van je gebruiker: één persoon die meedoet, twee woorden met uitleg, één gegeven.** Doel 2. Goed: "de baas; afgelast: de training gaat niet door; minimaal 8: zo veel spelers moeten er zijn; gegeven: naam en komt / komt niet". Veelgemaakte foute antwoorden: woorden uit informatica ("database") of algemene woorden ("druk").
 
 ## Een ingevuld voorbeeld: het kansblad van Noor
 
 Dit is wat een goede groep na de les en het huiswerk heeft. Gebruik het als maat, niet als sjabloon.
 
-**Blad 1: gebruiker.** Kandidaten: Noor (trainer van het jeugdteam, de zus van een groepslid), Yara (bakkerij), Daan (docent). Toetsen: Noor is bereikbaar (drie keer in drie weken), het probleem past bij een Python-programma (aantallen en namen, geen plaatjes), klein (een lijst met aanmeldingen en een tekst "gaat door / gaat niet door"). Gekozen: Noor.
+**Blad 1: gebruiker.** Kandidaten: Noor (trainer van het jeugdteam, de zus van een groepslid), Yara (bakkerij), Karim (docent). Toetsen: Noor is bereikbaar (drie keer in drie weken), het probleem past bij een Python-programma (aantallen en namen, geen plaatjes), klein (een lijst met aanmeldingen en een tekst "gaat door / gaat niet door"). Gekozen: Noor.
 
 **Blad 2: contextkaart.**
 
@@ -126,7 +126,7 @@ Elke les heeft één mijlpaal: wat er aan het eind van de les (of vlak daarna) l
 | P.5 | 5: de kern draait | Het geraamte draait; minstens de eerste moet-eis werkt (acceptatiecriterium geslaagd, gecontroleerd door iemand die de code niet schreef); elke leerling heeft een eigen onderdeel dat hij typte | groep, steekproef door docent; de eerste regelvragen beginnen |
 | P.6 | 6: moet-eisen werken en zijn getest | Alle moet-eisen werken, de testtabel is ingevuld; eerste regelvraag. Dat past niet helemaal in de les: wat ontbreekt, maakt de groep thuis af | docent, op een moment dat de docent kiest, met een regelvraag aan elke leerling |
 | P.7 | 7: demo en feedback | Demo bij een andere groep (de echte gebruiker als die er is); feedbacklijst met opmerkingen, last en werk, 3 tot 5 gekozen punten, en wat de groep laat liggen | docent, met een vraag aan één lid |
-| P.8 | 8a: het plan; 8b: een taak klaar | 8a: taken van hoogstens 20 minuten met eigenaar en klaar-als, schattingen keer 1,5, wat afvalt met een reden. 8b: per lid een taak klaar met een oude test opnieuw en een regelvraag | docent |
+| P.8 | 8a: het plan; 8b: een taak klaar | 8a: taken van hoogstens 12 minuten (keer 1,5 is 18) met eigenaar en klaar-als, schattingen keer 1,5, wat afvalt met een reden. 8b: per lid een taak klaar met een oude test opnieuw en een regelvraag | docent |
 | P.9 | 9a: de bevroren lijst; 9b: het product af | 9a: alle taken af of open, bekende gebreken met reden, nieuwe ideeën op de lijst voor later. 9b: alle tests groen, map opgeruimd, README door een andere groep getest, elk lid heeft een regelvraag gehad | docent |
 | P.10 | 10: testrapport | Testers deden echte taken met het product (liefst de echte gebruiker); meldingen in drie delen met ernst; gekozen verbeteringen gedaan, de rest als bekend gebrek | docent |
 | P.11 | 11: opgeleverd en gepresenteerd | Opleverdossier (product, handleiding uit P.9, bekende gebreken); pitch van twee minuten waarin elk lid spreekt | docent |
@@ -189,7 +189,7 @@ Er zijn tien onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niv
 
 **Havo en vwo.** Het model is hetzelfde; het verschil zit in de basiseisen (hierboven), in de contextkaart van P.1 (vwo met de wetenschappelijke vraag, A6) en in de terugblik van P.12 (vwo met een ethisch dilemma, A4, en een wetenschappelijke context, A6).
 
-**Onderdeel 9** bepaal ik zo: het gemiddelde van de twee regelvragen (de eerste in P.5 of P.6, de tweede in P.8 of P.9), **Onderdeel 9** bepaal ik zo: het gemiddelde van de twee regelvragen (de eerste in P.5 of P.6, de tweede in P.8 of P.9). Komt het gemiddelde op een half uit, dan geeft de uitleg in de terugblik de doorslag: laat die zien dat de leerling het hogere niveau haalt, dan rond ik naar boven af, anders naar beneden.
+**Onderdeel 9** bepaal ik zo: het gemiddelde van de twee regelvragen (de eerste in P.5 of P.6, de tweede in P.8 of P.9). Komt het gemiddelde op een half uit, dan geeft de uitleg in de terugblik de doorslag: laat die zien dat de leerling het hogere niveau haalt, dan rond ik naar boven af, anders naar beneden.
 
 ### Het cijfer berekenen
 
@@ -218,12 +218,12 @@ Het risico van een groep van drie of vier is groter dan van een tweetal: één l
 
 1. **Dertig procent is individueel** (onderdeel 8, 9 en 10). Zeventig procent is het product en is voor de groep gelijk. Dat is bewust: samenwerken (A3) is een eindterm en een groep die elkaar niet nodig heeft, is geen groep.
 2. **Elke leerling heeft een eigen onderdeel** van het product (afgesproken in P.4, met minstens twee eigen functies) dat hij typt, test en uitlegt.
-3. **De regelvragen**: elke leerling krijgt er twee: de eerste over een functie uit het eigen onderdeel, de tweede over een functie die een ander groepslid typte. De eerste valt in P.5 of P.6 (mijlpaal 6), de tweede in P.8 of P.9 (mijlpaal 8b en 9b). Een vraag duurt ongeveer anderhalve minuut. Bij dertig leerlingen zijn dat zestig vragen, ongeveer anderhalf uur verdeeld over vier bouwlessen: ruim twintig minuten per les, tijdens het zelfstandig werken. Lukt dat niet, dan stel ik de tweede vraag alleen aan leerlingen bij wie de eerste onder niveau 2 bleef of bij wie ik twijfel; de uitkomst is dan het niveau van de enige vraag. Ik noteer op de lijst hieronder.
+3. **De regelvragen**: elke leerling krijgt er twee: de eerste over een functie die een ander groepslid typte (P.5 of P.6), de tweede over een functie uit het eigen onderdeel (P.8 of P.9). Een vraag duurt ongeveer anderhalve minuut. Bij dertig leerlingen zijn dat zestig vragen, ongeveer anderhalf uur verdeeld over vier bouwlessen: ruim twintig minuten per les, tijdens het zelfstandig werken. Red je geen zestig vragen, stel dan elke leerling één vraag, over het eigen onderdeel. Verdeel die over P.5, P.6, P.8 en P.9: acht per les, ongeveer twaalf minuten. Bij niveau 2 vervalt dan "ook in een functie die een groepsgenoot typte". Ik noteer op de lijst hieronder.
 4. **Het logboek**: elke les schrijft elke leerling wat hij deed en wat de anderen deden. Logboeken die elkaar tegenspreken zijn een reden voor een vraag.
 5. **Het versiebeheer** (P.4): wie schreef welke functie, wie heeft wat gewijzigd. Eén leerling met bijna alle wijzigingen of met bijna geen is een reden voor een gesprek.
-6. **De beoordeling door de groepsgenoten**, twee keer: na P.7 (de demo) en na P.11. Het is een blaadje dat ik uitdeel; het kost geen lestijd en leerlingen vullen het thuis in (in P.12 nog eens als het ontbreekt). Elke leerling geeft elke groepsgenoot een niveau van 0 tot en met 3 voor drie vragen (deed wat is afgesproken, hielp anderen, was bereikbaar) en schrijft één zin. Dit is een signaal en geen cijfer: ik gebruik de uitkomst om vragen te stellen. Na P.7 is er nog tijd om bij te sturen.
+6. **De beoordeling door de groepsgenoten**, twee keer: na P.7 (de demo) en na P.11. De tabel staat op het werkblad van P.7 (opdracht 6) en van P.12 (bij het huiswerk); het kost geen lestijd. Elke leerling geeft elke groepsgenoot een niveau van 0 tot en met 3 voor drie vragen (deed wat is afgesproken, hielp anderen, was bereikbaar) en schrijft één zin. Dit is een signaal en geen cijfer: ik gebruik de uitkomst om vragen te stellen. Na P.7 is er nog tijd om bij te sturen.
 
-**Wat er gebeurt als het niet klopt.** Wie de eigen code niet kan uitleggen (onderdeel 9, niveau 0 na twee regelvragen), krijgt eerst een gesprek en nog geen cijfer. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 4 en 5. Het product van de groep verandert daardoor niet; de andere leerlingen worden er niet voor gestraft. Zeggen de groepsgenoten allebei dat iemand niets deed, en bevestigen logboek en versiebeheer dat, dan blijft het onderdeel 8 laag en krijgt de groep van mij in P.8 hulp bij het herverdelen van het werk.
+**Wat er gebeurt als het niet klopt.** Wie de eigen code niet kan uitleggen (onderdeel 9, niveau 0 na de regelvragen), krijgt eerst een gesprek en nog geen cijfer. Wat de leerling daarna nog niet kan uitleggen, telt voor die leerling niet mee bij onderdeel 4 en 5. Het product van de groep verandert daardoor niet; de andere leerlingen worden er niet voor gestraft. Zeggen de groepsgenoten allebei dat iemand niets deed, en bevestigen logboek en versiebeheer dat, dan blijft het onderdeel 8 laag en krijgt de groep van mij in P.8 hulp bij het herverdelen van het werk.
 
 **De lijst voor de regelvragen en de signalen.** Eén regel per leerling. Ik vul hem in tijdens het aftekenen.
 
