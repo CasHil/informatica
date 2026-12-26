@@ -289,7 +289,7 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | K4.1 | [Van telefoon tot supercomputer: waarom chips verschillen](lessen/K-computerarchitectuur/K4-processoren/K4.1-waarom-chips-verschillen/lesplan.md) | hv |
 | K4.2 | [Eindopdracht: een schakeling of machinetaalprogramma maken](lessen/K-computerarchitectuur/K4-processoren/K4.2-eindopdracht-schakeling-of-machinetaal/lesplan.md) | hv |
 | K3.3 | [Lussen en geheugen in machinetaal](lessen/K-computerarchitectuur/K3-machinetaal/K3.3-sprongen-lussen-en-geheugen/lesplan.md) | v |
-| K4.3 | [Sneller dan één instructie tegelijk](lessen/K-computerarchitectuur/K4-processoren/K4.3-sneller-dan-een-instructie/lesplan.md) | v |
+| K4.3 | [Snellere processors: pijplijn en meer kernen](lessen/K-computerarchitectuur/K4-processoren/K4.3-sneller-dan-een-instructie/lesplan.md) | v |
 
 #### L: Netwerken
 
