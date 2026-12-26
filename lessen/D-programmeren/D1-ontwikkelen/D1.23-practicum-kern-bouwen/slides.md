@@ -98,11 +98,11 @@ spullen = [
 ```
 
 <!--
-VOORDOEN, hardop denken (0:08 tot 0:10). Uitleg stap 1. Eerst in de editor: mijn geraamte, het hoofdprogramma met het menu en drie voorlopige versies. Uitvoeren en l kiezen. "Het draait. Het doet nog niets nuttigs." Daarna de vraag van CONTROLE 2.
+VOORDOEN, hardop denken (0:08 tot 0:10). Uitleg stap 1. Eerst in de editor: mijn geraamte, het hoofdprogramma met het menu en drie voorlopige versies. Uitvoeren en l kiezen. "Het draait. Het doet nog niets nuttigs."
 Dan de slide. "Voor toon_lijst heb ik spullen in de lijst nodig. Moet ik die bij elke test opnieuw intypen? Daar heb ik geen zin in. Ik zet een vaste lijst in mijn programma: proefgegevens."
 "Ik kies ze slim. Noor heeft twee spullen, Daan één, en Sam staat er niet in. Dan kan ik drie dingen testen zonder iets te typen."
 De proefgegevens staan in het hoofdprogramma, boven het menu.
-CONTROLE 2 (wisbordje), voordat ik p en Noor typ: "In mijn proefgegevens heeft Noor twee spullen. Wat zegt mijn geraamte: 2, 0 of een foutmelding?" Goed is 0: het geraamte draait, maar tel_spullen is nog een voorlopige versie. Wie 2 schrijft, denkt dat de functie al af is.
+CONTROLE 2 (wisbordje), voordat ik p en Noor typ: "In mijn proefgegevens heeft Noor twee spullen. Wat zegt mijn geraamte: 2, 0 of een foutmelding?" Goed is 0: het geraamte draait, maar tel_spullen is nog een voorlopige versie. Wie 2 schrijft, denkt dat de functie al af is. Wie een foutmelding schrijft, denkt dat een geraamte nog niet kan draaien.
 -->
 
 ---

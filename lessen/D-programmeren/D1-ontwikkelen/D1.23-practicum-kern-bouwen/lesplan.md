@@ -105,12 +105,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2 tot en met 5 pas v
 | 4 | 9 | Na functie vier klopt de uitvoer niet. Waar zoek je? | A (in de vierde functie) | 3 | Slide 3, klik 2 |
 | 5 | 11 | Welke functie maak je als eerste af? | B (een die je los kunt testen) | 2 | D1.19: `geef_oordeel` kon los getest worden |
 
-Wat een fout antwoord betekent:
-
-- Moment 2, 2: de leerling denkt dat de functie al af is. Een foutmelding: denkt dat een geraamte nog niet kan draaien.
-- Moment 3, A, B of D: ziet een randgeval als "een andere invoer"; het zijn allemaal gewone lijsten. Vraag: "Wat gebeurt er bij `gemiddelde([])`?" Delen door 0: een `ZeroDivisionError`.
-- Moment 4, B (hoofdprogramma) of C (eerste functie): zoekt waar de fout zichtbaar is of waar het programma begint, niet waar iets veranderd is. D (van boven naar beneden): dat is Finn.
-- Moment 5, A (de moeilijkste): zit dan lang zonder iets wat werkt. C of D: de volgorde maakt wel uit.
+Wat een fout antwoord betekent, staat in de notities.
 
 **Mijlpaal 2: het geraamte draait.** Een buurtweetal met een draaiend geraamte tekent af met de drie punten op het werkblad. Is er nog geen ander tweetal klaar, dan teken jij af. Jij gebruikt die minuten voor:
 
@@ -171,7 +166,7 @@ Na de les: vraag 1 goed … %, `print` of de verkeerde soort … %. Vraag 2 met 
 
 - **Havo:** bij elke functie minstens één gewoon geval, bij minstens één functie ook een randgeval. De kern heeft drie functies.
 - **Vwo:** bij minstens twee functies een randgeval, en bij mijlpaal 3 uitleggen waarom dat geval op de rand zit. De kern heeft drie of vier functies.
-- **Sneller klaar:** na mijlpaal 3 de eis en de test van de eerste uitbreiding opschrijven, en bedenken welke functie daarvoor verandert. Typen begint in D1.24.
+- **Sneller klaar:** na mijlpaal 3 de eis en de test van de eerste uitbreiding opschrijven, en bedenken welke functie daarvoor verandert. Typen begint in D1.24. Daarna: de extra opdracht op het werkblad.
 - **Meer steun nodig:** leg het werkblad van D1.19 (opdracht 2, een uitgeschreven geraamte) ernaast. Wie vastloopt op het menu, kijkt naar het menu op het werkblad.
 
 ## Misconcepties

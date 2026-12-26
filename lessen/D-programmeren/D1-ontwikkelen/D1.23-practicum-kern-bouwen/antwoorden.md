@@ -426,7 +426,7 @@ Randgevallen: een keuze die niet bestaat (de vraag komt terug), een lege rugzak.
 - **Slide 2:** B (T1). **Slide 8:** C (T1). **Slide 9:** A (T2). **Slide 11:** B (T1). De betekenis van de foute antwoorden staat in het lesplan.
 - **Slide 3 (T1):** Finn 31 regels, Yara 6. Goed is ook: "alles" en "alleen `tel_spullen`".
 
-## Extra
+## Een fout die je tests missen (extra)
 
 (I) Ja, dat kan bijna altijd. Voorbeeld: zet in `tel_spullen` `aantal = 2` in plaats van `aantal = aantal + 1`. De drie tests van slide 7 geven nog 2, 0 en 0. De test die het vindt: `tel_spullen(spullen, "Daan")`, verwacht 1, gekregen 2.
 

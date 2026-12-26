@@ -100,7 +100,7 @@ Neem de kern-eisen en de tests over van stap 2 van je werkblad van D1.22. Voer z
 
 Afgetekend door: ............................................
 
-## Extra (extra): een fout die je tests missen
+## Een fout die je tests missen (extra)
 
 Maak in een kopie één regel van een functie fout, zo dat al je tests toch goed blijven. Kan dat? Welke test miste je?
 
@@ -133,5 +133,5 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Stap 2, hint 1.** Kijk op je functiekaart bij "eruit". Welke rij van de tabel is dat?
 - **Stap 3, hint 1.** Zie je een NameError? Welke naam noemt de melding, en staat die functie boven je hoofdprogramma?
 - **Stap 4, hint 1.** Wat geef je deze functie in een gewoon geval? Welke uitkomst verwacht je?
-- **Stap 4, hint 2.** Neem voor het randgeval een lege lijst. Schrijf eerst op wat eruit moet komen.
+- **Stap 4, hint 2.** Wat zit bij deze functie op de rand? Denk aan een lege lijst, 0 of een naam die niet voorkomt.
 - **Stap 5, hint 1.** Kijk op werkblad D1.22, stap 2. Wat typte je daar bij de test van K1?
