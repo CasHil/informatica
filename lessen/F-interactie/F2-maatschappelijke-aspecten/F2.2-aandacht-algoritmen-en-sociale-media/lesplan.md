@@ -75,11 +75,9 @@ Had bij het exit-ticket van F2.1 minder dan 80% vraag 3 goed, laat de klas dan e
 
 Voor wie verder is: kies ook Ophef als interesse. Dan past bij beide doelen 98 tot 99%, met 44 tegen 28 seconden kijktijd. Vraag: "Wanneer vallen de twee doelen samen?" (als wat je kiest ook is wat je vasthoudt).
 
-Zeg bij slide 4 letterlijk: "Dit model neemt aan dat ophef iedereen langer vasthoudt. Of dat echt zo is, is onderzocht en niet overal gevonden. Het laat zien wat een doel kan doen, niet wat een echte app doet." Dat is kan tegenover vinden uit F2.1.
-
 **Slides 13 en 14, 5 minuten.** Een filterbubbel is een claim: je kunt hem toetsen. Laat op slide 13 de klas een meting noemen. Slide 14 geeft onderzoek dat ervoor en ertegen pleit, even zwaar; zeg niet wie gelijk heeft.
 
-**Slide 10, 1 minuut.** De app is gratis, maar adverteerders betalen voor je aandacht. Sluit af met een wisbordvraag (moment 2): "Een app is gratis te downloaden. Heeft die app een verdienmodel, ja of nee?" (ja: de app verdient aan advertenties).
+**Slide 10, 1 minuut.** De app is gratis, maar adverteerders betalen voor je aandacht. Sluit af met een wisbordvraag (moment 2): "Een gratis spelletje zit vol reclame. Wie betaalt de maker: jij, de adverteerder of niemand?" (de adverteerder).
 
 ## Voordoen (hardop denken)
 
@@ -100,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Je kijkt kort naar een bericht. Wat doet de feed? | B (laat er minder van zien) | 1 | Loop de lus van slide 8 door met een getal erbij |
-| 2 | 10 | Een app is gratis. Heeft die een verdienmodel, ja of nee? | Ja (verdient aan advertenties) | 1 | Vergelijk met een gratis krant vol advertenties |
+| 2 | 10 | Gratis spelletje vol reclame: wie betaalt de maker? | De adverteerder | 1 | Vergelijk met een gratis krant vol advertenties |
 | 3 | 12 | Vijf minuten langer: wat verdient de app extra? | C (2 cent) | 1 | Nog een som: 3 minuten (6 advertenties, 1,2 cent) |
 | 4 | 15 | Welke zin kun je met onderzoek toetsen? | B (minder verschillende onderwerpen) | 2 | Sorteer twee zinnen: één te meten, één mening |
 | 5 | 17 | Standpunt: J, V of N | geen goed antwoord; tel | 3 | Kiest iedereen hetzelfde, verdedig dan de andere kant |
@@ -109,7 +107,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 1, C: draait de lus om. D: denkt aan het andere doel van slide 5. A: denkt dat het bericht wordt gewist.
-- Moment 2, nee: denkt dat "gratis voor de gebruiker" betekent dat niemand betaalt. Vraag: "Wie betaalt dan voor de app?"
+- Moment 2, niemand: denkt dat gratis betekent dat niemand betaalt. Jij: denkt aan geld uit je eigen zak. Vraag: "Waar komt de reclame vandaan?"
 - Moment 3, A (1 cent): rekent 5 advertenties. B (10 cent): rekent 1 cent per advertentie. D (20 cent): rekent 100 advertenties.
 - Moment 4, C ("gevaarlijk"): zegt niet voor wie en hoe je dat meet. A of D: een mening of een norm.
 - Moment 6, A, B of C: argumenten ervoor. Vraag: "Wat zou de andere kant antwoorden?"
@@ -174,10 +172,9 @@ Bij vraag 3 beoordeel je alleen de redenering; hetzelfde of een ander standpunt 
 - Slide 4 en 5 tonen de interactieve feedsimulatie. Bedien die in het venster dat de klas ziet, niet in de presentatorweergave. Spring je direct naar slide 4 of 5, kies dan bovenaan eerst het juiste doel.
 - De simulatie gebruikt een eenvoudig model: acht rondes, zes onderwerpen, vaste getallen. Het is geen model van een echt platform. Ook de bedragen in de som zijn rekenvoorbeelden. Er komen geen echte personen of platformnamen in de les.
 - Echte platforms gebruiken meer signalen dan kijktijd (likes, delen, wie je volgt), en niet elke app verdient aan advertenties. Zeg dat als een leerling het inbrengt.
-- Bronnen (geraadpleegd 6 december 2026, nog niet in een primaire bron nagelopen; kijk ze na voordat je ze noemt):
-  - Het woord filterbubbel komt van Eli Pariser (2011).
-  - Flaxman, Goel en Rao (2016, Public Opinion Quarterly): wie nieuws via sociale media leest, ziet verder uit elkaar liggend nieuws, maar ook meer andere standpunten.
-  - Dubois en Blank (2018, Information, Communication & Society): de meeste mensen gebruiken veel bronnen; de echokamer wordt overdreven.
-  - Onderzoek uit 2023 rond de Amerikaanse verkiezingen van 2020 (Science en Nature, met Meta): een andere volgorde van de feed veranderde na enkele maanden geen meetbare standpunten. Critici wijzen op de korte duur en op aanpassingen die Meta zelf deed.
-  - Of ophef iedereen langer vasthoudt, is gemengd onderzocht; het model gebruikt het als aanname.
+- Het model neemt aan dat ophef iedereen langer vasthoudt. Dat is niet vast bewezen.
+- Bronnen (nagekeken op 26 december 2026):
+  - Het woord filterbubbel komt van Eli Pariser, [The Filter Bubble](https://search.worldcat.org/title/682892628) (2011).
+  - Flaxman, Goel en Rao (2016) en Dubois en Blank (2018): zie de tabel bij Misconcepties.
+  - [Guess e.a. (2023, Science)](https://doi.org/10.1126/science.abp9364): rond de Amerikaanse verkiezingen van 2020 kregen gebruikers drie maanden een andere volgorde in hun feed. Hun standpunten veranderden niet meetbaar. [Critici](https://www.umass.edu/news/article/team-led-umass-amherst-debunks-research-showing-facebooks-news-feed-algorithm-curbs) wijzen op aanpassingen die Meta zelf tijdens de proef deed.
 - Digital Services Act: Verordening (EU) 2022/2065, art. 38, https://eur-lex.europa.eu/eli/reg/2022/2065/oj, geraadpleegd 8 december 2026.

@@ -62,7 +62,7 @@ clicks: 8
 ONTDEKKEN (0:05 tot 0:08). Bedien deze slide in het venster dat de klas ziet. Eén klik is één ronde van tien berichten.
 Ik klik langzaam en vraag bij elke klik "Welke balk groeit? Welke krimpt?" en "Wat doet het getal rechtsonder?"
 Wat zij zien: Ophef groeit van 17% naar 63%. De twee gekozen onderwerpen krimpen van 17% naar 13%. Kijktijd per bericht stijgt van 18 naar 25 seconden. Het deel dat bij hun keuze past zakt van 33% naar 26%.
-De klas let op: de balk Ophef en het deel dat past bij de keuze. Ik zeg: dit is een speelgoedmodel, geen echte app. De aanname erin: berichten met veel ophef houden iedereen langer vast. Of dat in het echt zo is, is onderzocht en niet overal gevonden (zie Materiaal).
+De klas let op: de balk Ophef en het deel dat past bij de keuze. Ik zeg letterlijk: "Dit model neemt aan dat ophef iedereen langer vasthoudt. Of dat echt zo is, is onderzocht en niet overal gevonden. Het laat zien wat een doel kan doen, niet wat een echte app doet." Dat is kan tegenover vinden uit F2.1.
 Ik vraag: "Wie had dit verwacht?"
 -->
 
@@ -167,7 +167,7 @@ build: words
 UITLEG stap 2 (0:17 tot 0:18). Eén nieuw idee: waarom kijktijd het doel is.
 De app is gratis voor jou. Adverteerders betalen voor elke advertentie die jij ziet. Meer tijd in de app is meer advertenties. Dit heet een verdienmodel.
 Ik zeg erbij: dit is geen geheim en niet "slecht" op zichzelf: kranten en televisie werkten ook zo. Het nieuwe is hoeveel en hoe precies de app kan sturen.
-CONTROLE 2 (doel 1): ik vraag op wisbordjes: "Een app is gratis te downloaden. Heeft die app een verdienmodel, ja of nee?" Goed: ja, de app verdient aan advertenties. Wie nee kiest, denkt dat gratis betekent dat niemand betaalt. Onder de 80%: vergelijk met een gratis krant vol advertenties.
+CONTROLE 2 (doel 1): ik vraag op wisbordjes: "Een gratis spelletje zit vol reclame. Wie betaalt de maker: jij, de adverteerder of niemand?" Goed: de adverteerder. Wie niemand kiest, denkt dat gratis betekent dat niemand betaalt. Wie jij kiest, denkt aan geld uit je eigen zak. Onder de 80%: vergelijk met een gratis krant vol advertenties.
 -->
 
 ---
@@ -210,6 +210,7 @@ Goed: C. 5 minuten is 10 advertenties, 10 keer 0,2 is 2 cent.
 Wie A kiest, rekent 5 advertenties (één per minuut) in plaats van 10. Wie B kiest, rekent 1 cent per advertentie in plaats van 0,2.
 Wie D kiest, rekent 100 advertenties. Terug naar klik 3 en de rij nog eens hardop rekenen.
 Heeft minder dan 80% het goed, dan maak ik nog één som op het bord: 3 minuten langer.
+Na de klik, voor wie klaar is: "Een miljoen gebruikers kijken elke dag vijf minuten korter. Hoeveel verliest de app per dag?" Goed: 2 cent keer een miljoen is 20 000 euro.
 -->
 
 ---
@@ -258,7 +259,7 @@ clicks: 1
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Links eerst, dan klikken voor rechts. Ik geef beide kanten evenveel ruimte en zeg niet welke kant ik kies.
-Voor: de bewering komt uit een boek uit 2011. Ons model laat alleen zien dat opschuiven kan, niet dat het gebeurt: dat is het verschil tussen kan en vinden uit F2.1. Een studie uit 2016 vond dat gebruikers van sociale media en zoekmachines in hun nieuws verder uit elkaar liggen, maar zag ook meer contact met andere standpunten. Zie lesplan, Materiaal, met "nakijken".
+Voor: de bewering komt uit een boek uit 2011. Ons model laat alleen zien dat opschuiven kan, niet dat het gebeurt: dat is het verschil tussen kan en vinden uit F2.1. Een studie uit 2016 vond dat gebruikers van sociale media en zoekmachines in hun nieuws verder uit elkaar liggen, maar zag ook meer contact met andere standpunten. De bronnen staan in het lesplan bij Materiaal.
 Tegen: een onderzoek onder volwassenen vond dat de meeste mensen uit veel bronnen putten (2018); in een grote proef rond de Amerikaanse verkiezingen van 2020 werd bij een deel van de gebruikers de volgorde van de feed veranderd, en na enkele maanden vond men geen meetbare verandering in standpunten (2023). Dat is één context, één land, één periode.
 Ik zeg: "Geen van deze studies is het laatste woord." Welke vraag blijft? Wie wat ziet is moeilijk te meten, omdat de apps zelf de gegevens hebben.
 -->

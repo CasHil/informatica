@@ -54,6 +54,8 @@ Neem de uitspraken op kaart **V3** en kaart **T2**. Vul per kaart de tabel in.
 
 **c.** Kan de techniek dit meten, of moet je het bij mensen onderzoeken?
 
+> Een andere verklaring is iets anders waardoor je hetzelfde zou meten. Voorbeeld: een winkel legt snoep bij de kassa en verkoopt meer snoep. Komt dat door de plek? Misschien was het snoep die week in de aanbieding.
+
 | | V3 | T2 |
 | --- | --- | --- |
 | a. meten | | |
@@ -110,6 +112,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 2.** Bij c: maak de zin af: "Dit weegt voor mij het zwaarst, omdat ..."
 - **Opdracht 2, hint 1.** Staat jouw kaart bij V? Kijk dan bij T, en andersom.
 - **Opdracht 3, hint 1.** Wat zegt de kaart precies? Zoek iets wat je kunt tellen of vragen.
-- **Opdracht 3, hint 2.** Bij V3: "langer kijken" meet je met een klok. Hoe meet je "leuk vinden" apart?
+- **Opdracht 3, hint 2.** Bij V3: welke twee dingen noemt de kaart? Meet je die op dezelfde manier?
 - **Opdracht 4, hint 1.** Schrijf achter elke manier wie er blij mee is en wie niet.
 - **Opdracht 5, hint 1.** Denk terug aan de balken in de les. Welke zouden groeien bij jouw doel?
