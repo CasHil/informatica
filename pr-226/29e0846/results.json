@@ -1,0 +1,1937 @@
+{
+  "version": 3,
+  "sha": "29e0846832387fc34d4dabc7cb486f8f1f72ea10",
+  "baseSha": "7fd80187def55013b015bb124debf01d3576b768",
+  "preview": "https://pr-226.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of O3.2 opens with what the student learns",
+      "path": "/les/O3.2/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je bedenkt een scherm voor een app en kijkt of anderen ermee overweg kunnen.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je bedenkt een scherm voor een app en kijkt of anderen ermee overweg kunnen.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Ontwerp, test, verbeter"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in tweetallen"
+        },
+        {
+          "kind": "added",
+          "text": "Ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "Snapt iemand anders jouw ontwerp?"
+        }
+      ],
+      "path": "/dia/O3.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Ontwerp, test, verbeter"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in tweetallen"
+        },
+        {
+          "kind": "added",
+          "text": "Ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "Snapt iemand anders jouw ontwerp?"
+        }
+      ],
+      "path": "/dia/O3.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Ontwerp, test, verbeter"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in tweetallen"
+        },
+        {
+          "kind": "added",
+          "text": "Ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "Snapt iemand anders jouw ontwerp?"
+        }
+      ],
+      "path": "/dia/O3.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Ontwerp, test, verbeter"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in tweetallen"
+        },
+        {
+          "kind": "added",
+          "text": "Ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "Snapt iemand anders jouw ontwerp?"
+        }
+      ],
+      "path": "/dia/O3.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "Practicum: een interface ontwerpen, testen en verbeteren"
+        }
+      ],
+      "path": "/domein/o/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "Practicum: een interface ontwerpen, testen en verbeteren"
+        }
+      ],
+      "path": "/domein/o/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        }
+      ],
+      "path": "/les/O3.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        }
+      ],
+      "path": "/les/O3.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        }
+      ],
+      "path": "/les/O3.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        }
+      ],
+      "path": "/les/O3.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        }
+      ],
+      "path": "/les/O3.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        }
+      ],
+      "path": "/les/O3.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden O3.2: Practicum ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden O3.2: Practicum: een interface ontwerpen, testen en verbeteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpaal 1 teken ik af tijdens de eerste ronde, zonder de testers te storen. Mijlpaal 2 tekenen de testers zelf. Mijlpaal 3 teken ik af met één vraag per leerling. Wat ik niet haal voor het einde van de les, doe ik tijdens het schrijven in O3.3. Mijlpaal 4 is versie 2 in het dossier, afgetekend in O3.3."
+        },
+        {
+          "kind": "added",
+          "text": "Mijlpaal 1 teken ik af tijdens de eerste ronde, zonder de testers te storen. Mijlpaal 2 tekenen de testers zelf. Mijlpaal 3 teken ik af met één vraag per leerling. Wie ik niet haal voor het einde van de les, krijgt de vraag later, zoals in het lesplan van O3.3. Mijlpaal 4 is versie 2 in het dossier, afgetekend na de les van O3.3."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 (T1) Matrix: één rij per probleem, stip per tester, aantal als \"x van 2\". Ernst 1 tot 4 met reden. Score en volgorde kloppen. Ramp gaat mee. Twee (vwo drie) verbeterpunten in drie delen, met een controle die je kunt uitvoeren Een rij per notitie. Percentage bij twee testers. Score opgeteld. Een verbeterpunt zonder bewijs of controle"
+        },
+        {
+          "kind": "added",
+          "text": "3 (T1) Matrix: één rij per probleem, stip per tester, aantal als \"x van 2\". Ernst 1 tot 4 met reden. Score en volgorde kloppen. Ramp gaat mee. Havo één, vwo twee verbeterpunten in drie delen (thuis nog één erbij), met een controle die je kunt uitvoeren. Vond het tweetal minder problemen, dan mag het er minder hebben Een rij per notitie. Percentage bij twee testers. Score opgeteld. Een verbeterpunt zonder bewijs of controle"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Heb je nu gelijk? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Bijvoorbeeld: een derde tester zoekt wel, omdat hij de app niet kent, linkshandig is of buiten in de zon staat. \"Iedereen\" gaat over meer mensen dan er getest zijn."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) De ene tester die hem niet vindt. Die laat zien dat \"iedereen\" niet klopt. Twee testers die hem wel vinden, passen bij de verwachting, maar bewijzen haar niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 Welke verwachting kan een test weerleggen C (2 van 2 testers vinden Boek zonder hulp)"
+        },
+        {
+          "kind": "removed",
+          "text": "2 Welke taak geef je de tester B (Boek een plek voor morgen om tien uur)"
+        },
+        {
+          "kind": "removed",
+          "text": "3 Twee testers ernst 3, of één tester ernst 1 D (het eerste: score 6 tegen 1)"
+        },
+        {
+          "kind": "added",
+          "text": "1 Welke verwachting kan een test weerleggen C (2 van 2 testers bestellen binnen 30 seconden)"
+        },
+        {
+          "kind": "added",
+          "text": "2 Welke taak geef je de tester B (Zoek een vrije plek voor je fiets)"
+        },
+        {
+          "kind": "added",
+          "text": "3 P (ernst 3, twee testers) of Q (ernst 1, één tester) eerst D (P: score 6 tegen 1)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Doel 1. Hick: hoe meer keuzes, hoe langer het kiezen duurt; met drie links kiest de gebruiker sneller. Verwachting, bijvoorbeeld: \"Beide testers vinden Boek zonder te zoeken.\" Een model zonder verwachting, of een verwachting zonder getal, is half goed. Fout: \"Gebruikers vinden het sneller\" zonder getal (een mening)."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Doel 1. Herkennen (of werkgeheugen): de gebruiker ziet wat hij koos en hoeft het niet te onthouden. Verwachting, bijvoorbeeld: \"2 van 2 testers betalen zonder terug te gaan.\" Een model zonder verwachting, of een verwachting zonder getal, is half goed. Fout: \"Gebruikers vinden het handig\" zonder getal (een mening)."
+        }
+      ],
+      "path": "/les/O3.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        },
+        {
+          "before": "page-14-spot-11-before.png",
+          "after": "page-14-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden O3.2: Practicum ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden O3.2: Practicum: een interface ontwerpen, testen en verbeteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpaal 1 teken ik af tijdens de eerste ronde, zonder de testers te storen. Mijlpaal 2 tekenen de testers zelf. Mijlpaal 3 teken ik af met één vraag per leerling. Wat ik niet haal voor het einde van de les, doe ik tijdens het schrijven in O3.3. Mijlpaal 4 is versie 2 in het dossier, afgetekend in O3.3."
+        },
+        {
+          "kind": "added",
+          "text": "Mijlpaal 1 teken ik af tijdens de eerste ronde, zonder de testers te storen. Mijlpaal 2 tekenen de testers zelf. Mijlpaal 3 teken ik af met één vraag per leerling. Wie ik niet haal voor het einde van de les, krijgt de vraag later, zoals in het lesplan van O3.3. Mijlpaal 4 is versie 2 in het dossier, afgetekend na de les van O3.3."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 (T1) Matrix: één rij per probleem, stip per tester, aantal als \"x van 2\". Ernst 1 tot 4 met reden. Score en volgorde kloppen. Ramp gaat mee. Twee (vwo drie) verbeterpunten in drie delen, met een controle die je kunt uitvoeren Een rij per notitie. Percentage bij twee testers. Score opgeteld. Een verbeterpunt zonder bewijs of controle"
+        },
+        {
+          "kind": "added",
+          "text": "3 (T1) Matrix: één rij per probleem, stip per tester, aantal als \"x van 2\". Ernst 1 tot 4 met reden. Score en volgorde kloppen. Ramp gaat mee. Havo één, vwo twee verbeterpunten in drie delen (thuis nog één erbij), met een controle die je kunt uitvoeren. Vond het tweetal minder problemen, dan mag het er minder hebben Een rij per notitie. Percentage bij twee testers. Score opgeteld. Een verbeterpunt zonder bewijs of controle"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Heb je nu gelijk? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Bijvoorbeeld: een derde tester zoekt wel, omdat hij de app niet kent, linkshandig is of buiten in de zon staat. \"Iedereen\" gaat over meer mensen dan er getest zijn."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) De ene tester die hem niet vindt. Die laat zien dat \"iedereen\" niet klopt. Twee testers die hem wel vinden, passen bij de verwachting, maar bewijzen haar niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 Welke verwachting kan een test weerleggen C (2 van 2 testers vinden Boek zonder hulp)"
+        },
+        {
+          "kind": "removed",
+          "text": "2 Welke taak geef je de tester B (Boek een plek voor morgen om tien uur)"
+        },
+        {
+          "kind": "removed",
+          "text": "3 Twee testers ernst 3, of één tester ernst 1 D (het eerste: score 6 tegen 1)"
+        },
+        {
+          "kind": "added",
+          "text": "1 Welke verwachting kan een test weerleggen C (2 van 2 testers bestellen binnen 30 seconden)"
+        },
+        {
+          "kind": "added",
+          "text": "2 Welke taak geef je de tester B (Zoek een vrije plek voor je fiets)"
+        },
+        {
+          "kind": "added",
+          "text": "3 P (ernst 3, twee testers) of Q (ernst 1, één tester) eerst D (P: score 6 tegen 1)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Doel 1. Hick: hoe meer keuzes, hoe langer het kiezen duurt; met drie links kiest de gebruiker sneller. Verwachting, bijvoorbeeld: \"Beide testers vinden Boek zonder te zoeken.\" Een model zonder verwachting, of een verwachting zonder getal, is half goed. Fout: \"Gebruikers vinden het sneller\" zonder getal (een mening)."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Doel 1. Herkennen (of werkgeheugen): de gebruiker ziet wat hij koos en hoeft het niet te onthouden. Verwachting, bijvoorbeeld: \"2 van 2 testers betalen zonder terug te gaan.\" Een model zonder verwachting, of een verwachting zonder getal, is half goed. Fout: \"Gebruikers vinden het handig\" zonder getal (een mening)."
+        }
+      ],
+      "path": "/les/O3.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "O3.1 Schetsen en prototypes"
+        },
+        {
+          "kind": "added",
+          "text": "O3.1 Schetsen en prototypes maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het dossier is het bewijs voor de eindopdracht in O3.3. Ontwerp, test en verbeterlijst maakt het tweetal samen; de onderbouwing in O3.3 schrijft elke leerling alleen. Het beoordelingsmodel staat in O3.3. Beslis vóór deze les of leerlingen AI-hulp mogen gebruiken (twee keuzes, zie het lesplan van O3.3) en zeg het bij slide 9."
+        },
+        {
+          "kind": "added",
+          "text": "Het dossier is het bewijs voor de eindopdracht in O3.3. Ontwerp, test en verbeterlijst maakt het tweetal samen; de onderbouwing in O3.3 schrijft elke leerling alleen. Het beoordelingsmodel staat in O3.3. Beslis vóór deze les of leerlingen AI-hulp mogen gebruiken (twee keuzes, zie het lesplan van O3.3) en zeg het bij slide 9 (wat telt voor het cijfer)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad (het dossier, één per leerling), met een voorbeeldregel Studieplek in de tabellen."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad (het dossier): één werkblad per tweetal, en een extra blad 4 per leerling, met een voorbeeldregel Studieplek in de tabellen."
+        },
+        {
+          "kind": "added",
+          "text": "Deel het werkblad uit bij slide 7. Eerder verklapt het dat je vooraf een verwachting opschrijft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Schrijft een verwachting"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Zegt mee, schrijft een letter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Jij doet. Daarna moment 1 en 1b (slide 6). Laat iedereen ook een verwachting schrijven bij \"het menu heeft drie links in plaats van negen\" (bijvoorbeeld: \"Beide testers vinden Boek zonder te zoeken\"). Dat is het nieuwe geval waarmee de uitleg eindigt."
+        },
+        {
+          "kind": "added",
+          "text": "Jij doet. Daarna moment 1 (slide 6)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 6 Welke verwachting kan een test weerleggen? C (2 van 2 vinden Boek zonder hulp) 1 Bouw de drie meningen samen om tot een verwachting"
+        },
+        {
+          "kind": "removed",
+          "text": "1b 6 Je kiest een lichtgrijze datum omdat je dat mooi vindt. Is dat een ontwerpkeuze in deze les? (wisbord ja/nee) Nee: er is geen model en geen verwachting 1 Bouw de keuze samen om: welk model, welke verwachting?"
+        },
+        {
+          "kind": "added",
+          "text": "1 6 Welke verwachting kan een test weerleggen? C (2 van 2 bestellen binnen 30 seconden) 1 Bouw de drie meningen samen om tot een verwachting"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 11 Welke taak geef je de tester? B (Boek een plek voor morgen om tien uur) 2 Herschrijf samen de taak van twee tweetallen"
+        },
+        {
+          "kind": "removed",
+          "text": "3 13 Twee testers ernst 3, of één tester ernst 1? D (het eerste: score 6 tegen 1) 3 O2.3, slide 9 tot 12 opnieuw"
+        },
+        {
+          "kind": "added",
+          "text": "2 11 Welke taak geef je de tester? B (Zoek een vrije plek voor je fiets) 2 Herschrijf samen de taak van twee tweetallen"
+        },
+        {
+          "kind": "added",
+          "text": "3 13 P (ernst 3, twee testers) of Q (ernst 1, één tester) eerst? D (P: score 6 tegen 1) 3 Slide 9 tot en met 12 van O2.3 (score en ramp)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1b: wie ja zegt, vindt een mooie kleur al een reden. Een ontwerpkeuze heeft een model en een verwachting."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbeteren 15 7 min Verbeterpunten en versie 2 (blad 3) 2 verbeterpunten 3 verbeterpunten"
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 10 De eerste twee minuten werkt elk tweetal zonder hulp. Vraag tijdens het rondlopen: \"Welk model hoort hierbij?\" en \"Wat verwacht je dat je tester doet?\""
+        },
+        {
+          "kind": "added",
+          "text": "Verbeteren 15 7 min Verbeterpunten en versie 2 (blad 3) 1 verbeterpunt, thuis nog 1 2 verbeterpunten, thuis nog 1"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 10 Eén tekent, één schrijft de keuzes. Halverwege wisselen ze, zodat allebei elke keuze kunnen uitleggen. De eerste twee minuten werkt elk tweetal zonder hulp. Achteraan op het werkblad staan hints per blad. Vraag tijdens het rondlopen: \"Welk model hoort hierbij?\" en \"Wat verwacht je dat je tester doet?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij een oneven aantal tweetallen speel je zelf tester, of maak je één groep van zes met rondes van 4 minuten. Zwijg zelf ook en grijp alleen in als iemand uitlegt of helpt. Teken intussen mijlpaal 1 af."
+        },
+        {
+          "kind": "added",
+          "text": "Bij een oneven aantal tweetallen speel je zelf tester, of maak je één groep van zes met rondes van 4 minuten. Zwijg zelf ook en grijp alleen in als iemand uitlegt of helpt. Teken intussen mijlpaal 1 af, ongeveer 40 seconden per tweetal. Haal je dat niet, laat dan het andere tweetal het controleren en tekenen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Matrix: één rij per probleem, stip per tester, aantal als \"x van 2\". Ernst 1 tot 4 met reden. Score en volgorde kloppen; bij gelijke score gaat de ernst voor. Een ramp gaat altijd mee. Twee (vwo drie) verbeterpunten in drie delen, met een controle die je kunt uitvoeren Een rij per notitie. Percentage bij twee testers. Score opgeteld. Een verbeterpunt zonder bewijs of controle"
+        },
+        {
+          "kind": "added",
+          "text": "3 Matrix: één rij per probleem, stip per tester, aantal als \"x van 2\". Ernst 1 tot 4 met reden. Score en volgorde kloppen; bij gelijke score gaat de ernst voor. Een ramp gaat altijd mee. Havo één, vwo twee verbeterpunten in drie delen (thuis nog één erbij), met een controle die je kunt uitvoeren Een rij per notitie. Percentage bij twee testers. Score opgeteld. Een verbeterpunt zonder bewijs of controle"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 15 Teken mijlpaal 3 af met één vraag per leerling: \"Waarom staat dit probleem bovenaan?\" of \"Hoe weet je dat je verbetering werkt?\" Wat je niet haalt, doe je tijdens het schrijven in O3.3. Mijlpaal 4 (versie 2) teken je af aan het begin van O3.3."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 15 Teken mijlpaal 3 af met één vraag per leerling: \"Waarom staat dit probleem bovenaan?\" of \"Hoe weet je dat je verbetering werkt?\" Reken op een minuut per tweetal: met vijftien tweetallen haal je er ongeveer zeven. De rest krijgt de vraag later, zoals het lesplan van O3.3 (de eindopdracht) zegt. Mijlpaal 4 (versie 2) kijk je na de les van O3.3 na, op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Negen links worden er drie. Welk model, welke verwachting? (doel 1; Hick, \"beide testers vinden Boek zonder te zoeken\")"
+        },
+        {
+          "kind": "added",
+          "text": "Op het betaalscherm zie je nog eens wat je koos. Welk model past hierbij? Schrijf een verwachting met een aantal. (doel 1; herkennen of werkgeheugen, \"2 van 2 testers betalen zonder terug te gaan\")"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: vijf schermen (met bezig), vier ontwerpkeuzes, drie verbeterpunten, en thuis bij elke keuze wat twee testers wel en niet kunnen zeggen."
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: een extra test met een tester uit een andere groep, of een klikbaar prototype van versie 2 met klikbaar.html of prototype.py."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: vijf schermen (met bezig), vier ontwerpkeuzes, drie verbeterpunten, en thuis bij elke keuze waarom de test de verwachting wel of niet bevestigt."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: de extra vraag onderaan het werkblad, een extra test met een tester uit een andere groep, of een klikbaar prototype van versie 2 met klikbaar.html of prototype.py."
+        }
+      ],
+      "path": "/les/O3.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 11,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "O3.1 Schetsen en prototypes"
+        },
+        {
+          "kind": "added",
+          "text": "O3.1 Schetsen en prototypes maken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het dossier is het bewijs voor de eindopdracht in O3.3. Ontwerp, test en verbeterlijst maakt het tweetal samen; de onderbouwing in O3.3 schrijft elke leerling alleen. Het beoordelingsmodel staat in O3.3. Beslis vóór deze les of leerlingen AI-hulp mogen gebruiken (twee keuzes, zie het lesplan van O3.3) en zeg het bij slide 9."
+        },
+        {
+          "kind": "added",
+          "text": "Het dossier is het bewijs voor de eindopdracht in O3.3. Ontwerp, test en verbeterlijst maakt het tweetal samen; de onderbouwing in O3.3 schrijft elke leerling alleen. Het beoordelingsmodel staat in O3.3. Beslis vóór deze les of leerlingen AI-hulp mogen gebruiken (twee keuzes, zie het lesplan van O3.3) en zeg het bij slide 9 (wat telt voor het cijfer)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad (het dossier, één per leerling), met een voorbeeldregel Studieplek in de tabellen."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad (het dossier): één werkblad per tweetal, en een extra blad 4 per leerling, met een voorbeeldregel Studieplek in de tabellen."
+        },
+        {
+          "kind": "added",
+          "text": "Deel het werkblad uit bij slide 7. Eerder verklapt het dat je vooraf een verwachting opschrijft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Schrijft een verwachting"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Zegt mee, schrijft een letter"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Jij doet. Daarna moment 1 en 1b (slide 6). Laat iedereen ook een verwachting schrijven bij \"het menu heeft drie links in plaats van negen\" (bijvoorbeeld: \"Beide testers vinden Boek zonder te zoeken\"). Dat is het nieuwe geval waarmee de uitleg eindigt."
+        },
+        {
+          "kind": "added",
+          "text": "Jij doet. Daarna moment 1 (slide 6)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 6 Welke verwachting kan een test weerleggen? C (2 van 2 vinden Boek zonder hulp) 1 Bouw de drie meningen samen om tot een verwachting"
+        },
+        {
+          "kind": "removed",
+          "text": "1b 6 Je kiest een lichtgrijze datum omdat je dat mooi vindt. Is dat een ontwerpkeuze in deze les? (wisbord ja/nee) Nee: er is geen model en geen verwachting 1 Bouw de keuze samen om: welk model, welke verwachting?"
+        },
+        {
+          "kind": "added",
+          "text": "1 6 Welke verwachting kan een test weerleggen? C (2 van 2 bestellen binnen 30 seconden) 1 Bouw de drie meningen samen om tot een verwachting"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 11 Welke taak geef je de tester? B (Boek een plek voor morgen om tien uur) 2 Herschrijf samen de taak van twee tweetallen"
+        },
+        {
+          "kind": "removed",
+          "text": "3 13 Twee testers ernst 3, of één tester ernst 1? D (het eerste: score 6 tegen 1) 3 O2.3, slide 9 tot 12 opnieuw"
+        },
+        {
+          "kind": "added",
+          "text": "2 11 Welke taak geef je de tester? B (Zoek een vrije plek voor je fiets) 2 Herschrijf samen de taak van twee tweetallen"
+        },
+        {
+          "kind": "added",
+          "text": "3 13 P (ernst 3, twee testers) of Q (ernst 1, één tester) eerst? D (P: score 6 tegen 1) 3 Slide 9 tot en met 12 van O2.3 (score en ramp)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1b: wie ja zegt, vindt een mooie kleur al een reden. Een ontwerpkeuze heeft een model en een verwachting."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbeteren 15 7 min Verbeterpunten en versie 2 (blad 3) 2 verbeterpunten 3 verbeterpunten"
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 10 De eerste twee minuten werkt elk tweetal zonder hulp. Vraag tijdens het rondlopen: \"Welk model hoort hierbij?\" en \"Wat verwacht je dat je tester doet?\""
+        },
+        {
+          "kind": "added",
+          "text": "Verbeteren 15 7 min Verbeterpunten en versie 2 (blad 3) 1 verbeterpunt, thuis nog 1 2 verbeterpunten, thuis nog 1"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 10 Eén tekent, één schrijft de keuzes. Halverwege wisselen ze, zodat allebei elke keuze kunnen uitleggen. De eerste twee minuten werkt elk tweetal zonder hulp. Achteraan op het werkblad staan hints per blad. Vraag tijdens het rondlopen: \"Welk model hoort hierbij?\" en \"Wat verwacht je dat je tester doet?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij een oneven aantal tweetallen speel je zelf tester, of maak je één groep van zes met rondes van 4 minuten. Zwijg zelf ook en grijp alleen in als iemand uitlegt of helpt. Teken intussen mijlpaal 1 af."
+        },
+        {
+          "kind": "added",
+          "text": "Bij een oneven aantal tweetallen speel je zelf tester, of maak je één groep van zes met rondes van 4 minuten. Zwijg zelf ook en grijp alleen in als iemand uitlegt of helpt. Teken intussen mijlpaal 1 af, ongeveer 40 seconden per tweetal. Haal je dat niet, laat dan het andere tweetal het controleren en tekenen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Matrix: één rij per probleem, stip per tester, aantal als \"x van 2\". Ernst 1 tot 4 met reden. Score en volgorde kloppen; bij gelijke score gaat de ernst voor. Een ramp gaat altijd mee. Twee (vwo drie) verbeterpunten in drie delen, met een controle die je kunt uitvoeren Een rij per notitie. Percentage bij twee testers. Score opgeteld. Een verbeterpunt zonder bewijs of controle"
+        },
+        {
+          "kind": "added",
+          "text": "3 Matrix: één rij per probleem, stip per tester, aantal als \"x van 2\". Ernst 1 tot 4 met reden. Score en volgorde kloppen; bij gelijke score gaat de ernst voor. Een ramp gaat altijd mee. Havo één, vwo twee verbeterpunten in drie delen (thuis nog één erbij), met een controle die je kunt uitvoeren Een rij per notitie. Percentage bij twee testers. Score opgeteld. Een verbeterpunt zonder bewijs of controle"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 15 Teken mijlpaal 3 af met één vraag per leerling: \"Waarom staat dit probleem bovenaan?\" of \"Hoe weet je dat je verbetering werkt?\" Wat je niet haalt, doe je tijdens het schrijven in O3.3. Mijlpaal 4 (versie 2) teken je af aan het begin van O3.3."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 15 Teken mijlpaal 3 af met één vraag per leerling: \"Waarom staat dit probleem bovenaan?\" of \"Hoe weet je dat je verbetering werkt?\" Reken op een minuut per tweetal: met vijftien tweetallen haal je er ongeveer zeven. De rest krijgt de vraag later, zoals het lesplan van O3.3 (de eindopdracht) zegt. Mijlpaal 4 (versie 2) kijk je na de les van O3.3 na, op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Negen links worden er drie. Welk model, welke verwachting? (doel 1; Hick, \"beide testers vinden Boek zonder te zoeken\")"
+        },
+        {
+          "kind": "added",
+          "text": "Op het betaalscherm zie je nog eens wat je koos. Welk model past hierbij? Schrijf een verwachting met een aantal. (doel 1; herkennen of werkgeheugen, \"2 van 2 testers betalen zonder terug te gaan\")"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: vijf schermen (met bezig), vier ontwerpkeuzes, drie verbeterpunten, en thuis bij elke keuze wat twee testers wel en niet kunnen zeggen."
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: een extra test met een tester uit een andere groep, of een klikbaar prototype van versie 2 met klikbaar.html of prototype.py."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: vijf schermen (met bezig), vier ontwerpkeuzes, drie verbeterpunten, en thuis bij elke keuze waarom de test de verwachting wel of niet bevestigt."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: de extra vraag onderaan het werkblad, een extra test met een tester uit een andere groep, of een klikbaar prototype van versie 2 met klikbaar.html of prototype.py."
+        }
+      ],
+      "path": "/les/O3.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad O3.2: Practicum ontwerpen, testen, verbeteren (het dossier)"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad O3.2: Practicum: een interface ontwerpen, testen en verbeteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit werkblad is je dossier. Je vult het in deze les in, maakt het thuis af en neemt het mee naar de volgende les, de eindopdracht (O3.3)."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je bedenkt een scherm voor een app en kijkt of anderen ermee overweg kunnen."
+        },
+        {
+          "kind": "added",
+          "text": "Jullie maken samen één dossier: blad 1 tot en met 3. Blad 4 vult ieder apart in. Maak aan het eind van de les een foto van blad 1 tot en met 3 en spreek af wie thuis wat afmaakt. Neem het dossier mee naar de volgende les, de eindopdracht."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Verbeterlijst 0:44 Matrix met ernst en score, twee (havo) of drie (vwo) verbeterpunten in drie delen docent, met een vraag aan jullie allebei"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Versie 2 0:46 of thuis Minstens één verbetering getekend in versie 2, de kolom \"Klopt het?\" ingevuld docent, begin van O3.3"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat niet af is, maak je thuis af voor O3.3."
+        },
+        {
+          "kind": "added",
+          "text": "3 Verbeterlijst 0:44 Matrix met ernst en score, havo één, vwo twee verbeterpunten in drie delen; thuis nog één erbij docent, met een vraag aan jullie allebei"
+        },
+        {
+          "kind": "added",
+          "text": "4 Versie 2 0:46 of thuis Minstens één verbetering getekend in versie 2, de kolom \"Klopt het?\" ingevuld docent, na de volgende les"
+        },
+        {
+          "kind": "added",
+          "text": "Wat niet af is, maak je thuis af voor de volgende les."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zeg eerst tegen de tester: \"Ik test het ontwerp, niet jou. Denk hardop. Je mag stoppen wanneer je wilt.\" Zeg daarna de taak en zwijg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Ernst. 1 = het hindert niet. 2 = het hindert, maar de taak lukt. 3 = de taak mislukt of kost veel moeite. 4 = ramp: iets is weg en komt niet terug. Vraag je af: hoe vaak, hoe erg, kun je eromheen?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vond je minder problemen? Schrijf er dan zoveel als je vond, en noteer wat jullie test niet liet zien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Maak blad 1 tot en met 3 af, ook de laatste kolom van de ontwerpkeuzes. Vwo schrijft bij elke keuze ook waarom de test de verwachting wel of niet bevestigt, en wat twee testers daarover niet kunnen zeggen."
+        },
+        {
+          "kind": "added",
+          "text": "Maak blad 1 tot en met 3 af, ook de laatste kolom van de ontwerpkeuzes. Vwo schrijft bij elke keuze ook waarom de test de verwachting wel of niet bevestigt."
+        },
+        {
+          "kind": "added",
+          "text": "Heb je nu gelijk? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Een tweetal verwachtte: \"Iedereen vindt de knop Bestel meteen.\" Twee testers vonden hem meteen."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Bedenk een geval waarin de verwachting toch niet klopt. .........................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Wat vertelt je meer: twee testers die de knop vinden, of één tester die hem niet vindt? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Blad 1, hint 1. Lees je taak voor aan je partner. Hoor je de naam van een knop?"
+        },
+        {
+          "kind": "added",
+          "text": "Blad 1, hint 2. Loop de taak na met je vinger. Wat ziet de tester na elke tik?"
+        },
+        {
+          "kind": "added",
+          "text": "Blad 1, hint 3. Kies een knop of tekst die je bewust zo maakte. Kijk dan in de tabel met modellen."
+        },
+        {
+          "kind": "added",
+          "text": "Blad 1, hint 4. Kun je na de test ja of nee zeggen tegen je verwachting? Wat tel je dan?"
+        },
+        {
+          "kind": "added",
+          "text": "Blad 2, hint 1. Vraag je bij elke zin af: heb ik dit gezien en gehoord, of vind ik dit?"
+        },
+        {
+          "kind": "added",
+          "text": "Blad 3, hint 1. Leg twee notities naast elkaar. Ging het door hetzelfde mis?"
+        },
+        {
+          "kind": "added",
+          "text": "Blad 3, hint 2. Stel je het nieuwe scherm voor. Wat zou je daarop kunnen tekenen?"
+        }
+      ],
+      "path": "/les/O3.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad O3.2: Practicum ontwerpen, testen, verbeteren (het dossier)"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad O3.2: Practicum: een interface ontwerpen, testen en verbeteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit werkblad is je dossier. Je vult het in deze les in, maakt het thuis af en neemt het mee naar de volgende les, de eindopdracht (O3.3)."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je bedenkt een scherm voor een app en kijkt of anderen ermee overweg kunnen."
+        },
+        {
+          "kind": "added",
+          "text": "Jullie maken samen één dossier: blad 1 tot en met 3. Blad 4 vult ieder apart in. Maak aan het eind van de les een foto van blad 1 tot en met 3 en spreek af wie thuis wat afmaakt. Neem het dossier mee naar de volgende les, de eindopdracht."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Verbeterlijst 0:44 Matrix met ernst en score, twee (havo) of drie (vwo) verbeterpunten in drie delen docent, met een vraag aan jullie allebei"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Versie 2 0:46 of thuis Minstens één verbetering getekend in versie 2, de kolom \"Klopt het?\" ingevuld docent, begin van O3.3"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat niet af is, maak je thuis af voor O3.3."
+        },
+        {
+          "kind": "added",
+          "text": "3 Verbeterlijst 0:44 Matrix met ernst en score, havo één, vwo twee verbeterpunten in drie delen; thuis nog één erbij docent, met een vraag aan jullie allebei"
+        },
+        {
+          "kind": "added",
+          "text": "4 Versie 2 0:46 of thuis Minstens één verbetering getekend in versie 2, de kolom \"Klopt het?\" ingevuld docent, na de volgende les"
+        },
+        {
+          "kind": "added",
+          "text": "Wat niet af is, maak je thuis af voor de volgende les."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zeg eerst tegen de tester: \"Ik test het ontwerp, niet jou. Denk hardop. Je mag stoppen wanneer je wilt.\" Zeg daarna de taak en zwijg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Ernst. 1 = het hindert niet. 2 = het hindert, maar de taak lukt. 3 = de taak mislukt of kost veel moeite. 4 = ramp: iets is weg en komt niet terug. Vraag je af: hoe vaak, hoe erg, kun je eromheen?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vond je minder problemen? Schrijf er dan zoveel als je vond, en noteer wat jullie test niet liet zien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Maak blad 1 tot en met 3 af, ook de laatste kolom van de ontwerpkeuzes. Vwo schrijft bij elke keuze ook waarom de test de verwachting wel of niet bevestigt, en wat twee testers daarover niet kunnen zeggen."
+        },
+        {
+          "kind": "added",
+          "text": "Maak blad 1 tot en met 3 af, ook de laatste kolom van de ontwerpkeuzes. Vwo schrijft bij elke keuze ook waarom de test de verwachting wel of niet bevestigt."
+        },
+        {
+          "kind": "added",
+          "text": "Heb je nu gelijk? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Een tweetal verwachtte: \"Iedereen vindt de knop Bestel meteen.\" Twee testers vonden hem meteen."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Bedenk een geval waarin de verwachting toch niet klopt. .........................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Wat vertelt je meer: twee testers die de knop vinden, of één tester die hem niet vindt? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Blad 1, hint 1. Lees je taak voor aan je partner. Hoor je de naam van een knop?"
+        },
+        {
+          "kind": "added",
+          "text": "Blad 1, hint 2. Loop de taak na met je vinger. Wat ziet de tester na elke tik?"
+        },
+        {
+          "kind": "added",
+          "text": "Blad 1, hint 3. Kies een knop of tekst die je bewust zo maakte. Kijk dan in de tabel met modellen."
+        },
+        {
+          "kind": "added",
+          "text": "Blad 1, hint 4. Kun je na de test ja of nee zeggen tegen je verwachting? Wat tel je dan?"
+        },
+        {
+          "kind": "added",
+          "text": "Blad 2, hint 1. Vraag je bij elke zin af: heb ik dit gezien en gehoord, of vind ik dit?"
+        },
+        {
+          "kind": "added",
+          "text": "Blad 3, hint 1. Leg twee notities naast elkaar. Ging het door hetzelfde mis?"
+        },
+        {
+          "kind": "added",
+          "text": "Blad 3, hint 2. Stel je het nieuwe scherm voor. Wat zou je daarop kunnen tekenen?"
+        }
+      ],
+      "path": "/les/O3.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden O3.3: Eindopdracht, een interface met onderbouwing"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden O3.3: Eindopdracht: een interface met onderbouwing"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Verbeterlijst (15, samen) Geen lijst Een lijst van problemen zonder matrix, ernst of score. Verbeterpunten zonder bewijs of controle De matrix klopt (een rij per oorzaak). Ernst met reden, score en volgorde kloppen, de ramp gaat mee. Havo twee, vwo drie verbeterpunten in drie delen, met een controle die je kunt uitvoeren Als 2, en de keuze wat wel en niet wordt aangepakt is verdedigd, met een reden voor wat blijft liggen. De controles zijn getallen die de volgende test kan halen"
+        },
+        {
+          "kind": "removed",
+          "text": "5 Onderbouwing van keuzes (25, alleen) Geen onderbouwing, of alleen meningen (\"mooi\", \"fijn\") Een model wordt genoemd zonder uitleg, of er is geen koppeling aan de test Havo drie, vwo vier keuzes. Bij elke keuze: het model in eigen woorden, een verwachting met een getal, wat de test liet zien (klopt of klopt niet, met een reden uit de notities) en wat het betekent Als 2, en bij een verwachting die niet klopte staat wat dat zegt over het model of het ontwerp en wat daarom veranderde (klopten alle verwachtingen: wat de test nog niet uitsluit). Elk model past bij zijn keuze"
+        },
+        {
+          "kind": "removed",
+          "text": "6 Terugblik (10, alleen) Geen terugblik Algemene zinnen (\"het ging goed\") Havo twee, vwo drie dingen die twee testers niet kunnen zeggen (zoals geen percentage, geen andere gebruikers), en één concreet ding dat je nu anders zou doen Als 2, en een volgende test is beschreven (taak, aantal testers, wat meten) met de reden waarom hij het antwoord geeft"
+        },
+        {
+          "kind": "added",
+          "text": "4 Verbeterlijst (15, samen) Geen lijst Een lijst van problemen zonder matrix, ernst of score. Verbeterpunten zonder bewijs of controle De matrix klopt (een rij per oorzaak). Ernst met reden, score en volgorde kloppen, de ramp gaat mee. Havo twee, vwo drie verbeterpunten in drie delen (minder mag als er minder problemen waren), met een controle die je kunt uitvoeren Als 2, en de keuze wat wel en niet wordt aangepakt is verdedigd, met een reden voor wat blijft liggen. De controles zijn getallen die de volgende test kan halen"
+        },
+        {
+          "kind": "added",
+          "text": "5 Onderbouwing van keuzes (25, alleen) Geen onderbouwing, of alleen meningen (\"mooi\", \"fijn\") Een model wordt genoemd zonder uitleg, of er is geen koppeling aan de test Havo drie, vwo vier keuzes. Bij elke keuze: het model in eigen woorden, een verwachting met een getal, wat de test liet zien (klopt of klopt niet, met een reden uit de notities) en wat het betekent Als 2, en bij een verwachting die niet klopte staat wat dat zegt over het model of het ontwerp en wat daarom veranderde (klopten alle verwachtingen: wat er nog mis kan zijn). Elk model past bij zijn keuze"
+        },
+        {
+          "kind": "added",
+          "text": "6 Terugblik (10, alleen) Geen terugblik Algemene zinnen (\"het ging goed\") Havo twee, vwo drie dingen die twee testers niet kunnen zeggen (zoals geen percentage, geen andere gebruikers), en één concreet ding dat je nu anders zou doen. Vwo ook een volgende test Als 2, en er staat waarom die volgende test (taak, aantal testers, wat meten) het antwoord geeft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Onderdeel 8 bepaal ik zo: het gemiddelde van de twee vragen (bij mijlpaal 3 in O3.2 en tijdens het schrijven in O3.3), naar beneden afgerond. Klopt de uitleg bij de tweede vraag met het werkblad en niet met de eerste, dan geeft de tweede de doorslag. Wat ik in de les niet haal, doe ik in een pauze of de eerstvolgende les, vóór het cijfer."
+        },
+        {
+          "kind": "added",
+          "text": "Onderdeel 8 bepaal ik zo: het gemiddelde van de twee vragen (bij mijlpaal 3 in O3.2 en tijdens het schrijven in O3.3), naar beneden afgerond. Klopt de uitleg bij de tweede vraag met het werkblad en niet met de eerste, dan geeft de tweede de doorslag. Reken op één minuut per vraag. Wat ik in de les niet haal, doe ik in twintig minuten van een les uit het volgende thema, terwijl de klas zelfstandig werkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5 (extra). a. (I) Bijvoorbeeld: er stond maar één knop op het scherm, of de tester had de app al gezien. Dan tikt hij goed, ook als de knop klein is. b. (I) Een goed antwoord verandert alleen de keuze (dezelfde knop, maar klein) en houdt de rest gelijk. Het noemt wat je telt, zoals misklikken of seconden, en nieuwe testers."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpalen aftekenen (begin O3.3, tijdens het schrijven). Mijlpaal 3: de matrix klopt, de score en de volgorde kloppen, de ramp gaat mee, de verbeterpunten hebben een controle die je kunt uitvoeren. Mijlpaal 4: versie 2 bevat minstens één verandering bij een verbeterpunt, en bij elke keuze in blad 1 staat \"klopt\" of \"klopt niet\" met een reden. Dat is mijlpaal 3 en 4 uit het lesplan van O3.2 (de checklist met veelgemaakte fouten staat daar)."
+        },
+        {
+          "kind": "added",
+          "text": "Mijlpalen aftekenen (na de les van O3.3, op papier). Mijlpaal 3: de matrix klopt, de score en de volgorde kloppen, de ramp gaat mee, de verbeterpunten hebben een controle die je kunt uitvoeren. Mijlpaal 4: versie 2 bevat minstens één verandering bij een verbeterpunt, en bij elke keuze in blad 1 staat \"klopt\" of \"klopt niet\" met een reden. Dat is mijlpaal 3 en 4 uit het lesplan van O3.2 (de checklist met veelgemaakte fouten staat daar)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Doel 1. Hick zegt dat kiezen langer duurt als er meer keuzes zijn; met drie links kiest de gebruiker sneller. Verwachting: \"Beide testers vinden Boek zonder te zoeken.\" Uitslag: dat klopte (2 van 2). Het model is hier bevestigd; bij twee testers is het geen bewijs. Drie zinnen volstaan: de keuze, het model in eigen woorden, de uitslag. Fout: \"Hick\" noemen zonder uitleg (niveau 1) of schrijven dat de leerling het mooi vindt."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Doel 1. Hick zegt dat kiezen langer duurt als er meer keuzes zijn; met drie links kiest de gebruiker sneller. Verwachting: \"Beide testers vinden Boek zonder te zoeken.\" Uitslag: dat klopte (2 van 2). De uitslag past bij het model; bij twee testers is dat geen bewijs. Drie zinnen volstaan: de keuze, het model in eigen woorden, de uitslag. Fout: \"Hick\" noemen zonder uitleg (niveau 1) of schrijven dat de leerling het mooi vindt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        }
+      ],
+      "path": "/les/O3.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden O3.3: Eindopdracht, een interface met onderbouwing"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden O3.3: Eindopdracht: een interface met onderbouwing"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Verbeterlijst (15, samen) Geen lijst Een lijst van problemen zonder matrix, ernst of score. Verbeterpunten zonder bewijs of controle De matrix klopt (een rij per oorzaak). Ernst met reden, score en volgorde kloppen, de ramp gaat mee. Havo twee, vwo drie verbeterpunten in drie delen, met een controle die je kunt uitvoeren Als 2, en de keuze wat wel en niet wordt aangepakt is verdedigd, met een reden voor wat blijft liggen. De controles zijn getallen die de volgende test kan halen"
+        },
+        {
+          "kind": "removed",
+          "text": "5 Onderbouwing van keuzes (25, alleen) Geen onderbouwing, of alleen meningen (\"mooi\", \"fijn\") Een model wordt genoemd zonder uitleg, of er is geen koppeling aan de test Havo drie, vwo vier keuzes. Bij elke keuze: het model in eigen woorden, een verwachting met een getal, wat de test liet zien (klopt of klopt niet, met een reden uit de notities) en wat het betekent Als 2, en bij een verwachting die niet klopte staat wat dat zegt over het model of het ontwerp en wat daarom veranderde (klopten alle verwachtingen: wat de test nog niet uitsluit). Elk model past bij zijn keuze"
+        },
+        {
+          "kind": "removed",
+          "text": "6 Terugblik (10, alleen) Geen terugblik Algemene zinnen (\"het ging goed\") Havo twee, vwo drie dingen die twee testers niet kunnen zeggen (zoals geen percentage, geen andere gebruikers), en één concreet ding dat je nu anders zou doen Als 2, en een volgende test is beschreven (taak, aantal testers, wat meten) met de reden waarom hij het antwoord geeft"
+        },
+        {
+          "kind": "added",
+          "text": "4 Verbeterlijst (15, samen) Geen lijst Een lijst van problemen zonder matrix, ernst of score. Verbeterpunten zonder bewijs of controle De matrix klopt (een rij per oorzaak). Ernst met reden, score en volgorde kloppen, de ramp gaat mee. Havo twee, vwo drie verbeterpunten in drie delen (minder mag als er minder problemen waren), met een controle die je kunt uitvoeren Als 2, en de keuze wat wel en niet wordt aangepakt is verdedigd, met een reden voor wat blijft liggen. De controles zijn getallen die de volgende test kan halen"
+        },
+        {
+          "kind": "added",
+          "text": "5 Onderbouwing van keuzes (25, alleen) Geen onderbouwing, of alleen meningen (\"mooi\", \"fijn\") Een model wordt genoemd zonder uitleg, of er is geen koppeling aan de test Havo drie, vwo vier keuzes. Bij elke keuze: het model in eigen woorden, een verwachting met een getal, wat de test liet zien (klopt of klopt niet, met een reden uit de notities) en wat het betekent Als 2, en bij een verwachting die niet klopte staat wat dat zegt over het model of het ontwerp en wat daarom veranderde (klopten alle verwachtingen: wat er nog mis kan zijn). Elk model past bij zijn keuze"
+        },
+        {
+          "kind": "added",
+          "text": "6 Terugblik (10, alleen) Geen terugblik Algemene zinnen (\"het ging goed\") Havo twee, vwo drie dingen die twee testers niet kunnen zeggen (zoals geen percentage, geen andere gebruikers), en één concreet ding dat je nu anders zou doen. Vwo ook een volgende test Als 2, en er staat waarom die volgende test (taak, aantal testers, wat meten) het antwoord geeft"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Onderdeel 8 bepaal ik zo: het gemiddelde van de twee vragen (bij mijlpaal 3 in O3.2 en tijdens het schrijven in O3.3), naar beneden afgerond. Klopt de uitleg bij de tweede vraag met het werkblad en niet met de eerste, dan geeft de tweede de doorslag. Wat ik in de les niet haal, doe ik in een pauze of de eerstvolgende les, vóór het cijfer."
+        },
+        {
+          "kind": "added",
+          "text": "Onderdeel 8 bepaal ik zo: het gemiddelde van de twee vragen (bij mijlpaal 3 in O3.2 en tijdens het schrijven in O3.3), naar beneden afgerond. Klopt de uitleg bij de tweede vraag met het werkblad en niet met de eerste, dan geeft de tweede de doorslag. Reken op één minuut per vraag. Wat ik in de les niet haal, doe ik in twintig minuten van een les uit het volgende thema, terwijl de klas zelfstandig werkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5 (extra). a. (I) Bijvoorbeeld: er stond maar één knop op het scherm, of de tester had de app al gezien. Dan tikt hij goed, ook als de knop klein is. b. (I) Een goed antwoord verandert alleen de keuze (dezelfde knop, maar klein) en houdt de rest gelijk. Het noemt wat je telt, zoals misklikken of seconden, en nieuwe testers."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpalen aftekenen (begin O3.3, tijdens het schrijven). Mijlpaal 3: de matrix klopt, de score en de volgorde kloppen, de ramp gaat mee, de verbeterpunten hebben een controle die je kunt uitvoeren. Mijlpaal 4: versie 2 bevat minstens één verandering bij een verbeterpunt, en bij elke keuze in blad 1 staat \"klopt\" of \"klopt niet\" met een reden. Dat is mijlpaal 3 en 4 uit het lesplan van O3.2 (de checklist met veelgemaakte fouten staat daar)."
+        },
+        {
+          "kind": "added",
+          "text": "Mijlpalen aftekenen (na de les van O3.3, op papier). Mijlpaal 3: de matrix klopt, de score en de volgorde kloppen, de ramp gaat mee, de verbeterpunten hebben een controle die je kunt uitvoeren. Mijlpaal 4: versie 2 bevat minstens één verandering bij een verbeterpunt, en bij elke keuze in blad 1 staat \"klopt\" of \"klopt niet\" met een reden. Dat is mijlpaal 3 en 4 uit het lesplan van O3.2 (de checklist met veelgemaakte fouten staat daar)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Doel 1. Hick zegt dat kiezen langer duurt als er meer keuzes zijn; met drie links kiest de gebruiker sneller. Verwachting: \"Beide testers vinden Boek zonder te zoeken.\" Uitslag: dat klopte (2 van 2). Het model is hier bevestigd; bij twee testers is het geen bewijs. Drie zinnen volstaan: de keuze, het model in eigen woorden, de uitslag. Fout: \"Hick\" noemen zonder uitleg (niveau 1) of schrijven dat de leerling het mooi vindt."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Doel 1. Hick zegt dat kiezen langer duurt als er meer keuzes zijn; met drie links kiest de gebruiker sneller. Verwachting: \"Beide testers vinden Boek zonder te zoeken.\" Uitslag: dat klopte (2 van 2). De uitslag past bij het model; bij twee testers is dat geen bewijs. Drie zinnen volstaan: de keuze, het model in eigen woorden, de uitslag. Fout: \"Hick\" noemen zonder uitleg (niveau 1) of schrijven dat de leerling het mooi vindt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "O3.2 Practicum: ontwerpen, testen, verbeteren"
+        },
+        {
+          "kind": "added",
+          "text": "O3.2 Practicum: een interface ontwerpen, testen en verbeteren"
+        }
+      ],
+      "path": "/les/O3.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
