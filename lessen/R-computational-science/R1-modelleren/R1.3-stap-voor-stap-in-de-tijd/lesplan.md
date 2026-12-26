@@ -98,9 +98,9 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 5 | Een simulatie van 1 minuut draait in 60 rondes. Is 60 de tijdstap, ja of nee? | Nee | 1 | Zeg: 60 is het aantal stappen, de tijdstap is 1 seconde |
 | 2 | 7 | Een weermodel voorspelt 18 graden, de meting is 20 graden. Is 20 graden de fout, ja of nee? | Nee | 1 | Reken het verschil uit: 20 min 18 is 2 graden, dát is de fout |
-| 3 | 8 | Tijdstap 100 keer kleiner: hoeveel stappen? | A (100 keer zoveel) | 1 | Slide 7: leg 10 en 100 stappen naast elkaar |
+| 3 | 8 | Tijdstap 100 keer kleiner: wat doet het aantal stappen? | A (100 keer zoveel) | 1 | Slide 7: leg 10 en 100 stappen naast elkaar |
 | 4 | 9 | Is `g = 9.8` een toestand van dit model, ja of nee? | Nee | 2 | Wijs op slide 9 aan welke twee getallen elke ronde veranderen |
-| 5 | 10 | 4 stappen: plaats en snelheid na ronde 2? | B (0,6125 en 4,9) | 2 | Slide 9, klik 6 tot 11, met twee vakjes hardop |
+| 5 | 10 | `g = 10`, 2 stappen: plaats en snelheid na ronde 2? | B (2,5 en 10) | 2 | Slide 9, klik 6 tot 11, met twee vakjes hardop |
 | 6 | 12 | Regels omgedraaid, `stappen = 1`: wat print het? | C (9.8) | 2 | Samen doorrekenen met de vakjes plaats en snelheid |
 | 7 | 13 | Welke regel verander je voor stappen van 0,001 s? | D (`stappen = 1000`) | 3 | Slide 9, klik 2 en 3: waar komt de tijdstap vandaan? |
 | 8 | 14 | Maan, 4 stappen: plaats na stap 3? | 0,3 | 2 | Stap 3 samen in een tabel: stap, plaats, snelheid |
@@ -111,7 +111,7 @@ Wat een fout antwoord betekent:
 - Moment 2, ja: de leerling noemt de echte meting de fout, niet het verschil tussen model en meting.
 - Moment 3, B (10 keer): de leerling denkt aan de fout, niet aan het aantal stappen. C (2 keer): verdubbelen in plaats van vermenigvuldigen. D (100 erbij): optellen in plaats van vermenigvuldigen.
 - Moment 4, ja: de leerling haalt een vaste instelling (`g`) en een toestand die elke ronde verandert door elkaar.
-- Moment 5, A (0 en 2,45): de waarden na ronde 1. C (1,225 en 4,9): de plaats met de nieuwe snelheid gerekend. D (0,6125 en 2,45): de snelheid van ronde 1.
+- Moment 5, A (0 en 5): de waarden na ronde 1. C (7,5 en 10): de plaats met de nieuwe snelheid gerekend. D (2,5 en 5): de snelheid van ronde 1.
 - Moment 6, A (0): de leerling rekent met het gewone programma. B (4.9): het gemiddelde, maar de computer middelt niet. D (19.6): de snelheid twee keer geteld.
 - Moment 7, A (`dt = 0.001`): de lus draait dan nog steeds 10 keer. B: de zwaartekracht verandert. C: `range` wil een geheel getal en geeft een `TypeError`.
 - Moment 8, 0,4 of 0,6: de nieuwe snelheid voor de plaats gebruikt. 1,2: de snelheid in plaats van de plaats.
@@ -126,14 +126,14 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 11 minuten.** Begin pas als moment 8 goed ging; doe anders eerst stap 4 van opdracht 1c klassikaal. Alles in de les gaat op papier met een rekenmachine.
 
-De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 2, 4a, 4c en 4d. Iedereen maakt eerst opdracht 1 af. Vastgelopen? Achter op het werkblad staan hints. Klaar? Havo opdracht 4, vwo opdracht 3 en 4b. Opdracht 6 (met een computer) is extra voor thuis.
+De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 2, 4a, 4c en 4d. Iedereen maakt eerst opdracht 1 af. Vastgelopen? Achter op het werkblad staan hints. Klaar? Havo 4c en 4d, vwo opdracht 3 en 4b. Opdracht 6 (met een computer) is extra voor thuis.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Aarde (in de ontdekking) en maan (samen) | in de les | in de les |
 | 2 | Hoe lang duurt 20 meter vallen? | in de les | in de les |
 | 3 | Hoe groot is de fout? | in de les | huiswerk |
-| 4 | Waar komt de fout vandaan? | extra | a, c, d in de les, b thuis |
+| 4 | Waar komt de fout vandaan? | c en d extra | a, c, d in de les, b thuis |
 | 5 | De val in Python | huiswerk (15 min) | huiswerk (15 min) |
 | 6 | 20 meter vallen op de maan | extra | extra |
 
@@ -158,7 +158,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 0,4 … %, 0,8 … % (de snelheid), 1,2 
 
 - **Havo:** het effect van een kleinere tijdstap voorspellen, twee toestanden narekenen, één regel in de code aanpassen.
 - **Vwo:** ook uitleggen waarom de fout 4,9 gedeeld door het aantal stappen is (opdracht 4b, thuis: de som 0 + 1 + … + (n − 1) uit B1.5 en B1.7), en zien dat het gemiddelde van de twee volgordes hier precies klopt (opdracht 4c en 4d).
-- **Sneller klaar:** havo opdracht 4, vwo opdracht 3 en 4b. Thuis: opdracht 6, met een computer.
+- **Sneller klaar:** havo 4c en 4d, vwo opdracht 3 en 4b. Thuis: opdracht 6, met een computer.
 - **Meer steun nodig:** teken bij opdracht 1c de tabel met drie kolommen (stap, plaats, snelheid) voor op het bord en doe stap 2 samen.
 
 ## Misconcepties

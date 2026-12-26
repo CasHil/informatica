@@ -63,7 +63,7 @@ Veelgemaakte fout: de plaats met de nieuwe snelheid uitrekenen (9,8 meter bij ti
 
 Twee keer zoveel stappen geeft de helft van de fout. De fout is 4,9 gedeeld door het aantal stappen.
 
-**b.** (T2) Meer dan 4900 stappen (4,9 : 4900 = 0,001).
+**b.** (T2) Er komt steeds 4,9 uit. 4,9 : 0,001 = 4900 stappen.
 
 **c.** (T2) Ongeveer 0,005 seconde. Een fout van 0,001 meter is voor een vallende bal ruim goed genoeg.
 

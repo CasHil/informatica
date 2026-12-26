@@ -133,7 +133,7 @@ Dat doe ik nog niet: waarom de fout precies zo groeit (vwo doet dat in opdracht 
 clicks: 1
 ---
 
-# De tijdstap wordt 100 keer kleiner. Hoeveel stappen?
+# Tijdstap 100 keer kleiner: wat doet het aantal stappen?
 
 <Keuze :opties="['100 keer zoveel', '10 keer zoveel', '2 keer zoveel', 'Er komen 100 stappen bij']" :goed="0" />
 
@@ -201,16 +201,16 @@ In Python staat in het geheugen 2.45 en print(round(plaats, 2)) toont 2.45. Bij 
 clicks: 1
 ---
 
-# Nu 4 stappen: wat geldt na ronde 2?
+# Nu g = 10: wat geldt na ronde 2?
 
-`stappen = 4`, dus `dt = 0.25`. Geef plaats en snelheid.
+`stappen = 2`, dus `dt = 0.5`. Geef plaats en snelheid.
 
-<Keuze :opties="['0 en 2,45', '0,6125 en 4,9', '1,225 en 4,9', '0,6125 en 2,45']" :goed="1" />
+<Keuze :opties="['0 en 5', '2,5 en 10', '7,5 en 10', '2,5 en 5']" :goed="1" />
 
 <!--
 CONTROLE 5 (0:23 tot 0:24). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
-Hetzelfde programma, nu met 4 stappen. Goed is B: plaats 0,6125 en snelheid 4,9.
-Wie A kiest, geeft de waarden na ronde 1 (plaats 0, snelheid 2,45). Wie C kiest, rekent de plaats met de nieuwe snelheid (4,9 keer 0,25 is 1,225): de volgorde is verkeerd. Wie D kiest, heeft de snelheid van ronde 1 genomen.
+Hetzelfde programma, nu met g = 10 en 2 stappen. Goed is B: plaats 2,5 en snelheid 10.
+Wie A kiest, geeft de waarden na ronde 1 (plaats 0, snelheid 5). Wie C kiest, rekent de plaats met de nieuwe snelheid (2,5 en daarna 2,5 plus 5 is 7,5): de volgorde is verkeerd. Wie D kiest, heeft de snelheid van ronde 1 genomen.
 Heeft minder dan 80% het goed, dan laat ik slide 9 nog eens zien, klik 6 tot en met 11, en zeg ik de twee vakjes hardop.
 -->
 
@@ -344,7 +344,7 @@ Eindresultaat na stap 4: 0,6 meter. Echt: 0,8. Dezelfde fout als op de aarde.
 - Havo: 1 afmaken, 2 en 3
 - Vwo: 1 afmaken, 2, 4a, 4c, 4d
 - Twee minuten alleen. Vast? Hint, buur, docent
-- Klaar? Havo 4, vwo 3 en 4b
+- Klaar? Havo 4c en 4d, vwo 3 en 4b
 
 Thuis havo: 5. Thuis vwo: 3, 4b en 5.
 
@@ -352,7 +352,7 @@ Thuis havo: 5. Thuis vwo: 3, 4b en 5.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 8 voor ongeveer 80% goed ging; anders doe ik eerst opdracht 1 klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint achter op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (havo opdracht 4, vwo opdracht 3 en 4b).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint achter op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; opdracht 5 doe je thuis) en klaar (havo 4c en 4d, vwo opdracht 3 en 4b).
 Wie bij controle 8 onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?". De les kan helemaal op papier met een rekenmachine; opdracht 5 (Python) is huiswerk, omdat het opstarten van de computer anders de tijd opeet.
 Opdracht 6 vraagt een computer en is extra voor thuis.
 -->

@@ -93,15 +93,15 @@ Na 1 seconde vallen ligt de computer er steeds een stukje naast. Dat stukje heet
 | --- | --- | --- | --- | --- | --- |
 | **fout in meter** | 0,49 | | | 0,049 | |
 
-**b.** Hoeveel stappen heb je minstens nodig voor een fout kleiner dan 0,001 meter?
+**b.** Reken bij 10, 20 en 100 stappen uit: stappen × fout. Wat valt je op? Hoeveel stappen heb je dus nodig voor een fout van 0,001 meter?
 
-Aantal stappen: ................
+Dit valt op: ............................ Aantal stappen: ................
 
 **c.** Een computer doet een miljoen stappen per seconde. Hoe lang rekent hij over de stappen van vraag b?
 
 Tijd: ................ seconde
 
-## Opdracht 4: waar komt de fout vandaan? (vwo)
+## Opdracht 4: waar komt de fout vandaan? (4a en 4b: vwo)
 
 Neem `n` stappen in 1 seconde, dus `dt = 1/n`. Na `k` stappen is de snelheid `9,8 · k/n`.
 
