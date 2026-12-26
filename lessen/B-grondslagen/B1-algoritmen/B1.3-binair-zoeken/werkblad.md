@@ -174,13 +174,13 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 2.** Ronde 1: 45 is kleiner dan 60, dus `laag` wordt 8.
 - **Opdracht 2, hint 3.** Kijk bij c naar `laag` en `hoog`: welke is groter?
 - **Opdracht 3, hint 1.** Halveer het aantal en rond naar beneden af. Schrijf elk getal op.
-- **Opdracht 3, hint 2.** Bij 8 is het rijtje 8, 4, 2, 1. Tel de getallen.
+- **Opdracht 3, hint 2.** Bij 8 begint het rijtje met 8, 4. Ga zo door tot 1 en tel de getallen.
 - **Opdracht 4, hint 1.** Volg de functie met `laag` en `hoog`, net als in opdracht 1.
 - **Opdracht 4, hint 2.** Bij b: `laag` wordt nu `midden`, zonder + 1.
 - **Opdracht 4, hint 3.** Kijk bij c wat er na ronde 4 nog verandert.
 - **Opdracht 5, hint 1.** Maak vóór de lus een variabele die bij 0 begint.
 - **Opdracht 5, hint 2.** Tel in de lus, na het berekenen van `midden`, 1 bij die variabele op.
-- **Opdracht 6, hint 1.** Zoek bij a eerst uit hoe vaak je 2 met zichzelf moet vermenigvuldigen.
+- **Opdracht 6, hint 1.** Bij a: reken eerst log(n) ÷ log(2) uit op je rekenmachine. Rond af naar beneden en tel er 1 bij op.
 - **Opdracht 6, hint 2.** Bij b: de lijst is gesorteerd. Wat weet je over alles links van `midden`?
 - **Opdracht 7, hint 1.** Gebruik `laag`, `hoog` en `gok`, zoals in de functie van opdracht 4.
 - **Opdracht 7, hint 2.** Begin met `laag = 1` en `hoog = 1000`.

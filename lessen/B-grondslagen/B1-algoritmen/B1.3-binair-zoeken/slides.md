@@ -85,7 +85,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Binair zoeken met de hand uitvoeren
-- Uitleggen waarom de lijst gesorteerd moet zijn
+- Uitleggen wanneer je binair mag zoeken
 - Voorspellen hoeveel vergelijkingen je nodig hebt
 
 </Stagger>
@@ -278,7 +278,7 @@ CONTROLE 5b (wisbordje): "Je vindt het getal in ronde 1. Is 1 vergelijking het e
 - Havo: opdracht 2, 3 en 4a
 - Vwo: opdracht 3, 4b, 4c, 6b, 6c
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 Klaar? Maak opdracht 7.
 
