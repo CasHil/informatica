@@ -12,7 +12,7 @@ layout: cover
 Wat als niet iedereen ziet wat jij ziet?
 
 <!--
-Les O1.4. Vorige les: O1.3 Mikken en kiezen (Fitts en Hick). Volgende les: O2.1 Een gebruikerstest opzetten.
+Les O1.4. Vorige les: O1.3 Snel de juiste knop raken (Fitts en Hick). Volgende les: O2.1 Een gebruikerstest opzetten.
 Klaarleggen: wisbordjes en stiften, werkblad O1.4 (één per leerling), exit-tickets.
 Open de dia's in het venster dat de klas ziet: slide 3 gebruikt kleurfilters en heeft een goede projector nodig.
 -->
