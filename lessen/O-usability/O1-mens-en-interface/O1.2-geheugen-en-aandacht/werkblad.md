@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je ontdekt wat een gebruiker kan onthouden en hoe een scherm daarbij helpt.
 
-> **Brokken.** Een brok is een stukje dat je als één geheel onthoudt, omdat je het al kent. USB is één brok, ook al heeft het drie letters. Je werkgeheugen houdt ongeveer vier brokken tegelijk vast.
+> **Brokken.** Een brok is een stukje dat je als één geheel onthoudt, omdat je het al kent. USB is één brok, ook al heeft het drie letters. Ook een rij met een vaste volgorde die je kent, is één brok. Je werkgeheugen houdt ongeveer vier brokken tegelijk vast.
 
 ## Opdracht 1: brokken tellen
 
@@ -72,7 +72,7 @@ Je bent een formulier aan het invullen. Dat is je taak.
 | Een pop-up "Meld je aan voor de nieuwsbrief" midden over het formulier | | |
 | Het veld waarin je nu typt, krijgt een andere kleur | | |
 
-**b.** Kies uit de tabel iets wat je taak nooit mag storen. Leg uit waarom.
+**b.** Kies iets uit de tabel dat jou nooit mag storen bij het invullen. Leg uit waarom.
 
 ...............................................................................................
 
@@ -128,9 +128,9 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 2.** Kijk naar het voorbeeld USBTV. Zet op dezelfde manier streepjes tussen de stukjes.
 - **Opdracht 2, hint 1.** Vraag je bij elk ontwerp af: staat het antwoord ergens op het scherm?
 - **Opdracht 3, hint 1.** Teken vier vakjes. Zet in elk vakje één ding dat je moet onthouden.
-- **Opdracht 3, hint 2.** Bij c: wie of wat kan de code ook bewaren?
+- **Opdracht 3, hint 2.** Bij c: kijk wat jij moet onthouden tussen scherm 1 en 2. Moet dat echt in jouw hoofd?
 - **Opdracht 4, hint 1.** Stel je voor dat je aan het typen bent. Waar zou je van opkijken?
 - **Opdracht 5, hint 1.** Lees de laatste zin van het verhaaltje. Kon dat bij Miller wel?
 - **Opdracht 5, hint 2.** Bij b: reken uit wat er met zes opties gebeurt bij elk van de twee getallen.
 - **Opdracht 6, hint 1.** Kies voor de tweede rij stukjes die jullie allebei kennen.
-- **Opdracht 6, hint 2.** Bij d: denk aan woorden uit een hobby of sport die niet iedereen kent.
+- **Opdracht 6, hint 2.** Bij d: waarom is USB voor jou één brok? Voor wie zou dat niet zo zijn?

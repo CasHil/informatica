@@ -72,6 +72,6 @@ Eigen antwoord. Verwacht: de rij met bekende brokken gaat beter dan de willekeur
 
 ## Exit-ticket
 
-1. Doel 1. Ongeveer vier brokken. Veelgemaakte antwoorden: zeven (Miller, zonder de situatie) en elf (letters in plaats van brokken).
+1. Doel 1. Vijf brokken (PDF, SMS, WIFI, NL, FAQ). Dat past niet: er passen er ongeveer vier. Veelgemaakte fout: 15 (letters in plaats van brokken).
 2. Doel 2. Bijvoorbeeld een menu met woorden (herkennen) en een opdrachtregel of een code die je moet onthouden (herinneren). Veelgemaakte fout: twee voorbeelden van hetzelfde soort.
 3. Doel 3. Je aandacht is beperkt, en een melding trekt die weg van je taak. Veelgemaakte antwoorden: "je ogen kunnen niet scherpstellen" of "het scherm is te klein" (het oog in plaats van aandacht).

@@ -170,6 +170,7 @@ UITLEG stap 3 (0:23 tot 0:26). Ik bedien deze slide in het venster dat de klas z
 Opdracht: "Zeg hardop waar het woord staat, niet wat er staat. Allemaal tegelijk." Eerst Lijst A (klik 1), stop de tijd. Daarna Lijst B (klik 2), stop de tijd.
 Verwacht: Lijst B kost meer tijd en meer fouten. Vraag: "Waarom? Je ogen zien het woord, je brein leest het vanzelf."
 Dit is een variant op het Stroop-effect (Stroop, 1935); het origineel gebruikt kleuren. Hier geen kleuren, zodat iedereen mee kan doen.
+Stop de tijd als de laatste leerling klaar is. Tel de fouten niet; vraag wie zich versprak.
 Vergelijk de tijden op het bord. Het verschil is meestal enkele seconden. Is het klein, dan zeg ik dat eerlijk.
 -->
 
@@ -255,7 +256,7 @@ Heeft minder dan 80% het goed, dan doe ik nog één stroom op het bord, bijvoorb
 - Werk eerst twee minuten alleen.
 - Vast? Lees een hint, vraag je buur.
 
-Thuis havo: 2b en 4. Thuis vwo: 2b, 3 en 4. Ook wat niet af is. Klaar? Opdracht 6.
+Thuis havo en vwo: 2b, 4 en wat niet af is. Klaar? Opdracht 6.
 
 <Timer :minuten="9" />
 
@@ -263,14 +264,14 @@ Thuis havo: 2b en 4. Thuis vwo: 2b, 3 en 4. Ook wat niet af is. Klaar? Opdracht 
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 2 tot en met 5 goed gingen.
 Ik deel het werkblad uit, noem de route en zet de timer aan. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint onderaan het werkblad, dan de buur, dan ik.
 Havo: opdracht 1, 2a en 3. Vwo: opdracht 1, 2a en 5.
-Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Huiswerk: havo 2b en 4, vwo 2b, 3 en 4, en wat niet af is. Opdracht 6 is extra.
+Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 1. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Huiswerk voor havo en vwo: 2b, 4 en wat niet af is. Vwo slaat opdracht 3 over: die lijkt op de demonstratie van slide 14. Opdracht 6 is extra.
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
-1. Hoeveel brokken houdt je werkgeheugen vast?
+1. Hoeveel brokken is PDFSMSWIFINLFAQ voor wie de afkortingen kent? Past dat in je werkgeheugen?
 2. Noem een ontwerp dat herkennen vraagt en een dat herinneren vraagt
 3. Waarom storen meldingen bij een taak?
 4. Wat snap je nog niet helemaal?
@@ -279,7 +280,7 @@ Schrijf op een briefje met je naam.
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 (doel 1): ongeveer vier. 2 (doel 2): bijvoorbeeld een menu met woorden (herkennen) en een opdrachtregel of een code onthouden (herinneren). 3 (doel 3): aandacht is beperkt en een melding trekt die weg van de taak.
+Antwoorden: 1 (doel 1): vijf (PDF, SMS, WIFI, NL, FAQ); nee, er passen er ongeveer vier. Wie 15 schrijft, telt letters. 2 (doel 2): bijvoorbeeld een menu met woorden (herkennen) en een opdrachtregel of een code onthouden (herinneren). 3 (doel 3): aandacht is beperkt en een melding trekt die weg van de taak.
 Na de les noteer ik per antwoord het percentage goed en fout. Is minder dan 80% goed bij vraag 1, dan begin ik de volgende les met één extra opgave over brokken tellen op het bord.
 -->
 

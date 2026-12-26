@@ -116,13 +116,13 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 9 minuten.** Begin pas als moment 2 tot en met 5 goed gingen. Zo niet, doe opdracht 1 dan eerst klassikaal.
 
-De slide noemt de route: havo maakt opdracht 1, 2a en 3, vwo opdracht 1, 2a en 5. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 6. Thuis maakt havo 2b en 4, en vwo 2b, 3 en 4, plus wat niet af is (ongeveer 15 minuten).
+De slide noemt de route: havo maakt opdracht 1, 2a en 3, vwo opdracht 1, 2a en 5. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 6. Thuis maken havo en vwo 2b en 4, plus wat niet af is (ongeveer 15 minuten).
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Brokken tellen | in de les | in de les |
 | 2 | Herkennen of herinneren | a in de les, b thuis | a in de les, b thuis |
-| 3 | Een code over twee schermen | in de les | thuis |
+| 3 | Een code over twee schermen | in de les | overslaan |
 | 4 | Wat trekt je aandacht? | thuis | thuis |
 | 5 | Zeven of vier? | overslaan | in de les |
 | 6 | Een eigen geheugentest | extra | extra |
@@ -133,12 +133,12 @@ Wie bij moment 2 tot en met 5 fout had, doet opdracht 1 eerst met jou. Vraag tij
 
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
-1. Hoeveel brokken houdt je werkgeheugen ongeveer vast? (doel 1)
+1. Hoeveel brokken is PDFSMSWIFINLFAQ voor wie de afkortingen kent? Past dat in je werkgeheugen? (doel 1)
 2. Noem een ontwerp dat herkennen vraagt en een dat herinneren vraagt. (doel 2)
 3. Waarom storen meldingen bij een taak? (doel 3)
 4. Wat snap je nog niet helemaal?
 
-Na de les: vraag 1: vier … %, zeven … %, elf … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin O1.3 dan met één brokkenopgave op het bord.
+Na de les: vraag 1: vijf … %, vijftien … %, anders … %. Heeft minder dan 80% vraag 1 goed, begin O1.3 dan met één brokkenopgave op het bord.
 
 **Slide 18.** Vat samen: "Het scherm onthoudt, de gebruiker kiest." Volgende les: snel de juiste knop raken.
 
