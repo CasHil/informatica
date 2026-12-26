@@ -45,7 +45,7 @@ const fmt2 = (x: number) => x.toFixed(2).replace('.', ',')
     <svg :viewBox="`0 0 ${B} ${H}`" class="afk-grafiek" role="img" aria-label="Temperatuur van de thee per stap">
       <g v-for="t in [20, 40, 60, 80]" :key="t">
         <line :x1="L" :x2="B - 14" :y1="Y(t)" :y2="Y(t)" class="afk-raster" :class="{ 'is-kamer': t === kamer }" />
-        <text :x="L - 8" :y="Y(t) + 6" class="afk-as" text-anchor="end">{{ t }}</text>
+        <text :x="L - 14" :y="Y(t) + 6" class="afk-as" text-anchor="end">{{ t }}</text>
       </g>
       <text :x="L + 6" :y="Y(kamer) - 6" class="afk-as">kamer</text>
       <g v-for="(t, i) in gemeten" :key="i">
