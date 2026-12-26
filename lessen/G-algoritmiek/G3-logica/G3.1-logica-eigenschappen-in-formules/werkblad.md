@@ -12,7 +12,7 @@ Opdracht 1 doe je samen met de klas. Daarna werk je zelf. Havo: opdracht 2 en 3.
 
 ## Opdracht 1: zinnen vertalen
 
-Dit zijn stellingen over een lift. **d**: de deur is dicht. **o**: de lift is overbelast. **k**: een knop is ingedrukt. **r**: de lift rijdt.
+Dit zijn stellingen: zinnen die waar of onwaar zijn. Ze gaan over een lift. **d**: de deur is dicht. **o**: de lift is overbelast. **k**: een knop is ingedrukt. **r**: de lift rijdt.
 
 Schrijf bij elke zin de formule.
 
@@ -63,7 +63,7 @@ De eis is r → d. Met r bedoelen we: `lift_rijdt` geeft `True`. Met d bedoelen 
 
 ............................................................................................
 
-**d.** Verander regel 2 zodat de functie aan de eis voldoet. Controleer met de invoer van b.
+**d.** Verander regel 2 zodat de functie aan de eis voldoet en de lift nog wel rijdt als dat mag. Controleer met de invoer van b.
 
 `return` ..............................................................
 
@@ -134,11 +134,11 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 2.** Zoek het woord tussen de stellingen: en, of, of als-dan.
 - **Opdracht 1, hint 3.** Bij c: wat moet zeker waar zijn als de lift rijdt?
 - **Opdracht 2, hint 1.** Begin met ¬q of ¬p. Reken daarna pas ∧ of ∨ uit.
-- **Opdracht 2, hint 2.** Rij W, W: ¬q is O. Dus p ∧ ¬q is W ∧ O.
+- **Opdracht 2, hint 2.** Rij W, W: bepaal eerst wat ¬q is, en neem dan ∧ met p.
 - **Opdracht 3, hint 1.** De eis r → d is een als-dan. Kijk in het kader wanneer die onwaar is.
-- **Opdracht 3, hint 2.** Bij b: de lift moet rijden en de deur is niet dicht. Wat zijn dan de andere twee?
+- **Opdracht 3, hint 2.** Bij b: kies de eerste waarde van de invoer met je antwoord van a. Welke andere twee waarden laten de lift rijden?
 - **Opdracht 3, hint 3.** Bij d: welke invoer kijkt de functie nu nog niet na?
 - **Opdracht 4, hint 1.** Reken eerst p ∧ q uit en draai die waarde daarna om.
-- **Opdracht 5, hint 1.** Eis 1 is alleen onwaar als o waar is en r ook.
+- **Opdracht 5, hint 1.** Kijk in het kader wanneer een als-dan onwaar is. Welk deel van eis 1 staat voor de pijl?
 - **Opdracht 5, hint 2.** Bij b: zoek twee rijen met dezelfde o en k. Is "beide" daar steeds O?
-- **Opdracht 5, hint 3.** Bij e: wat gebeurt er als de uitkomst na de pijl altijd waar is als p waar is?
+- **Opdracht 5, hint 3.** Bij e: zoek een formule die in geen enkele rij van de tabel O is.

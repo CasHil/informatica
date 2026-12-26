@@ -39,14 +39,14 @@ De doelen komen op slide 7, nadat de klas zelf heeft gezien dat een zin twee bet
 | 0:10 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
 | 0:11 | Uitleg: de tekens | 8 tot en met 10 | ¬, ∧ en ∨ naast Python, zin naar formule, controle 1 | Zegt de lezing |
 | 0:18 | Uitleg: als-dan | 11 tot en met 13 | De belofte, de tabel van p → q, controle 2 | Voorspelt per rij |
-| 0:24 | Uitleg: eis en test | 14 tot en met 18 | Eis als formule, de rij die breekt, de test; controle 3 en 4 | Zoekt het tegenvoorbeeld |
-| 0:32 | Begeleide inoefening | 19 | Opdracht 1: ik doe, wij doen, jij doet (controle 5) | Vertaalt drie zinnen |
+| 0:24 | Uitleg: eis en test | 14 tot en met 18 | Eis als formule, de rij die breekt, de test; controle 4 en 5 | Zoekt het tegenvoorbeeld |
+| 0:32 | Begeleide inoefening | 19 | Opdracht 1: ik doe, wij doen, jij doet (controle 6) | Vertaalt drie zinnen |
 | 0:35 | Zelfstandig werken | 20 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 21 en 22 | Exit-ticket, afsluiting | Vult het briefje in |
 
 Het langste stuk uitleg is stap 3 op slide 14 tot en met 16: 6 minuten, met een voorspelling bij de rij en bij de test.
 
-> **Loopt de les uit?** Sla slide 15 over en ga van slide 14 direct naar slide 16. Kort het zelfstandig werken met drie minuten in: iedereen maakt opdracht 3a tot en met 3d, en opdracht 2 en 4 gaan naar huis. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Vul slide 15 zelf in, zonder de klas te laten voorspellen. Kort het zelfstandig werken met drie minuten in: iedereen maakt opdracht 3a tot en met 3d, en opdracht 2 en 4 gaan naar huis. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -71,7 +71,7 @@ Elke stap eindigt met een nieuw geval, dat de klas nog niet gezien heeft:
 
 - Stap 1 (slide 8): "Wat is ¬p ∧ q als p onwaar is en q waar?" (waar: ¬p is waar).
 - Stap 2 (slide 12): "Een lift is overbelast, en je belooft: als de lift overbelast is, rijdt hij niet. Nu is hij leeg en rijdt hij. Is de belofte gebroken?" (nee: p is onwaar).
-- Stap 3 (slide 16): "Eén andere functie, `return not geblokkeerd`: welke invoer breekt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?" (dat is controle 4 op slide 18).
+- Stap 3 (slide 16): "Eén andere functie, `return not geblokkeerd`: welke invoer breekt de eis b → ¬m (bedrag groter dan saldo, dan niet opnemen)?" (dat is controle 5 op slide 18).
 
 **Slide 4, 3 minuten.** De regel "De deur gaat open als de pas geldig is en het lesuur is of het alarm afgaat", met vier situaties. In tweetallen beslissen ze per situatie open of dicht. Zeg niets over haakjes; bij situatie 3 (pas ongeldig, geen lesuur, alarm aan) verschillen de antwoorden.
 
@@ -94,7 +94,7 @@ Elke stap eindigt met een nieuw geval, dat de klas nog niet gezien heeft:
 
 **Slide 9, 3 minuten.** De zin "De deur gaat open als het alarm afgaat, of als de pas geldig is en het lesuur is." Eén klik per denkstap; de zinnen staan in de notities. Vraag daarna: "Is dit lezing A of B?" (A: het alarm staat los van de pas.)
 
-**Slide 16, de code.** Loop `mag_opnemen` regel voor regel na en noem de waarden hardop: "Saldo 50, bedrag 20, geblokkeerd. 20 is kleiner dan 50, dus `bedrag <= saldo` is `True`. Dan is de hele `or` al `True`." Haakt iemand af, ga dan terug naar de tabel op slide 15 en vul in die rij b en m in.
+**Slide 14, de code.** Loop `mag_opnemen` regel voor regel na en noem de waarden hardop: "Saldo 50, bedrag 20, geblokkeerd. 20 is kleiner dan 50, dus `bedrag <= saldo` is `True`. Dan is de hele `or` al `True`." Haakt iemand af, ga dan terug naar de tabel op slide 15 en vul in die rij g en m in.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -102,7 +102,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Controle | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 10 | Alarm als de deur open is buiten lesuur: welke formule? | C (d ∧ ¬l) | 1 | Nog een zin samen vertalen, eerst zonder ontkenning |
+| 1 | 10 | Deur open en geen lesuur: welke formule? | C (d ∧ ¬l) | 1 | Nog een zin samen vertalen, eerst zonder ontkenning |
 | 2 | 13 | p onwaar en q onwaar: wat is p → q? | A (waar) | 2 | De rijen van de belofte nalopen: gebroken of niet? |
 | 3 | 17 | "Bedrag groter dan saldo, dan niet opnemen": welke formule? | D (b → ¬m) | 1 | Vraag: wanneer is de eis gebroken? (b en m) |
 | 4 | 18 | `return not geblokkeerd`: welke invoer breekt de eis? | B ((50, 80, False)) | 3 | Per optie b en m invullen op het bord |
@@ -113,16 +113,16 @@ Foute antwoorden:
 
 - Controle 1: A leest "en" als "of", B vergeet de ontkenning, D draait d en l om.
 - Controle 2: B denkt dat → onwaar is als p onwaar is. C en D zoeken een uitzondering; elke rij heeft een uitkomst.
-- Controle 3: A schrijft een situatie op die juist mag (b en niet m), niet de eis; B draait de belofte om (¬b → m), C draait p en q om.
-- Controle 4: bij A en D is b onwaar, bij C is m onwaar: dan is de eis niet gebroken.
-- Controle 5: d → r draait "alleen als" om.
-- Controle 6: ja bij het testgeval betekent dat de leerling een eis en één voorbeeld door elkaar haalt (zie "Een eis beschrijft wat het programma nu doet").
+- Controle 3: ja bij het testgeval betekent dat de leerling een eis en één voorbeeld door elkaar haalt (zie "Een eis beschrijft wat het programma nu doet").
+- Controle 4: A schrijft een situatie op die juist mag (b en niet m), niet de eis; B draait de belofte om (¬b → m), C draait p en q om.
+- Controle 5: bij A en D is b onwaar, bij C is m onwaar: dan is de eis niet gebroken.
+- Controle 6: d → r draait "alleen als" om.
 
-**Slide 19, 3 minuten: werkblad opdracht 1.** Zin a doe je voor ("knop is k, niet overbelast is ¬o"), zin b doe je samen (o → ¬r), zin c doet iedereen alleen (controle 5). Help wie twijfelt bij zin b met een vraag: "Wat weet je nu al?" (welke stellingen staan er, en welk woord staat ertussen?).
+**Slide 19, 3 minuten: werkblad opdracht 1.** Zin a doe je voor ("knop is k, niet overbelast is ¬o"), zin b doe je samen (o → ¬r), zin c doet iedereen alleen (controle 6). Help wie twijfelt bij zin b met een vraag: "Wat weet je nu al?" (welke stellingen staan er, en welk woord staat ertussen?).
 
 ## Zelfstandig werken
 
-**Slide 20, 11 minuten.** Begin pas als controle 2, 4 en 5 goed gingen; anders maak je opdracht 1 eerst klassikaal af. Vertel:
+**Slide 20, 11 minuten.** Begin pas als controle 2, 5 en 6 goed gingen; anders maak je opdracht 1 eerst klassikaal af. Vertel:
 
 - Wat: havo opdracht 2 en 3a tot en met 3d, vwo opdracht 3a tot en met 3d en 4. De routes staan bovenaan het werkblad.
 - Hoe: alleen. De eerste twee minuten loop je alleen rond.
@@ -138,7 +138,7 @@ Foute antwoorden:
 | 4 | De Morgan en de omgekeerde implicatie | als je klaar bent | in de les | 5 |
 | 5 | Twee eisen die elkaar tegenspreken (e is extra) | extra | thuis | 15 |
 
-Begin bij wie bij controle 2, 4 of 5 twijfelde: werk de eerste minuten samen aan opdracht 1. Vraag bij opdracht 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?"
+Begin bij wie bij controle 2, 5 of 6 twijfelde: werk de eerste minuten samen aan opdracht 1. Vraag bij opdracht 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?"
 
 **Huiswerk.** Havo: opdracht 3e tot en met 3g, ongeveer 10 minuten. Vwo: 3e tot en met 3g en opdracht 5, ongeveer 25 minuten.
 
@@ -152,11 +152,11 @@ Begin bij wie bij controle 2, 4 of 5 twijfelde: werk de eerste minuten samen aan
 
 ## Afsluiting (exit-ticket)
 
-**Slide 21, 4 minuten.** Drie vragen op een briefje met naam:
+**Slide 21, 3 minuten.** Laat eerst de werkbladen omdraaien. Drie vragen op een briefje met naam:
 
 1. Zet om: "Als het alarm afgaat, is de deur open." (a: alarm, d: deur open) (doel 1: a → d)
 2. Wanneer is p → q onwaar? (doel 2: alleen als p waar is en q onwaar)
-3. Eis: g → ¬m. Welke invoer is een tegenvoorbeeld? (doel 3: g waar en m waar, dus een geblokkeerde pas en toch `True`)
+3. `return bedrag < 100`. Eis: is het bedrag groter dan het saldo, dan geen `True`. Bij welk saldo en bedrag gaat het mis? (doel 3: bedrag groter dan het saldo en kleiner dan 100, bijvoorbeeld saldo 50 en bedrag 80)
 
 Is minder dan 80% goed bij vraag 2, begin de volgende les dan met de tabel van slide 12 en een wisbordvraag. Wie bij vraag 1 d → a schrijft, draait de zin om.
 
@@ -181,7 +181,7 @@ Eindterm G3 is voor havo en vwo gelijk, dus de leerdoelen ook. Alleen het zelfst
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
 | p → q is onwaar als p onwaar is (het geval "p onwaar" telt niet mee) | B bij controle 2 | Slide 11 tot en met 13: de belofte, en de klas voorspelt per rij | De belofte: droog weer breekt niets (slide 12) | [Hoyles en Küchemann (2002)](https://doi.org/10.1023/A:1023629608614), inleiding: leerlingen en volwassenen vinden het moeilijk dat een implicatie het geval met onware aanleiding meetelt |
-| "p alleen als q" is q → p (een implicatie en haar omgekeerde zeggen hetzelfde) | d → r bij controle 5 | Opdracht 1 (slide 19): zin a voordoen, zin b samen, zin c alleen | "Moet de lift rijden als de deur dicht is? Dat zegt de zin niet." | [Hoyles en Küchemann (2002)](https://doi.org/10.1023/A:1023629608614), inleiding en samenvatting: leerlingen behandelen een implicatie en haar omgekeerde als gelijkwaardig |
+| "p alleen als q" is q → p (een implicatie en haar omgekeerde zeggen hetzelfde) | d → r bij controle 6 | Opdracht 1 (slide 19): zin a voordoen, zin b samen, zin c alleen | "Moet de lift rijden als de deur dicht is? Dat zegt de zin niet." | [Hoyles en Küchemann (2002)](https://doi.org/10.1023/A:1023629608614), inleiding en samenvatting: leerlingen behandelen een implicatie en haar omgekeerde als gelijkwaardig |
 | Een paar voorbeelden nalopen bewijst dat het klopt | "Ik heb drie tests gedaan, dus het is goed" | Slide 16: de klas voorspelt eerst wat `mag_opnemen` geeft | Slide 16: alleen de test uit de gele rij vond de fout | [Herman e.a. (2008)](https://doi.org/10.1145/1404520.1404527), §4.7 (bewijs door onvolledig opsommen) |
 
 ## Materiaal
