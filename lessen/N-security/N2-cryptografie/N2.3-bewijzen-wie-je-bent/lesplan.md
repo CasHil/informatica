@@ -121,7 +121,7 @@ Wat de foute antwoorden betekenen:
 Op de slide staat:
 
 - Wat: havo 3, 4a, 4b en 4e; vwo 3 en heel 4. Thuis: 2 en 5 (havo zonder 2g, 2h, 5c en 5d).
-- Hoe: alleen. De eerste twee minuten loop je alleen rond.
+- Hoe: alleen. De eerste twee minuten werken zij zonder hulp en loop jij rond.
 - Hulp: de hints onderaan het werkblad, dan de buur, dan jij.
 - Klaar: opdracht 6.
 

@@ -28,7 +28,7 @@ clicks: 1
 <!--
 VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit E2.3: de hash als vingerafdruk. Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed: C. Een kleine verandering geeft een totaal andere hash (E2.3, de machine).
-Wie A of B kiest, denkt dat een kleine verandering een klein gevolg heeft. Ik laat de hashes van "Pizza" en "pizza" uit E2.3 zien als ik die nog heb, of schrijf er twee op het bord. Wie D kiest, verwart de hash met een label.
+Wie A of B kiest, denkt dat een kleine verandering een klein gevolg heeft. Ik laat de hashes van "Pizza" en "pizza" uit E2.3 zien als ik die nog heb, of schrijf er twee op het bord: "Pizza" geeft f1295881 en "pizza" geeft 9ed15158 (de eerste 8 tekens). Wie D kiest, verwart de hash met een label.
 Tweede ophaalvraag, mondeling, uit E2.3: "Waarom bewaart een site een hash en niet je wachtwoord?" (bij een lek vindt een aanvaller geen wachtwoorden). Ik kies de leerling met een naamstokje, wacht minstens drie seconden en laat een tweede leerling het in eigen woorden herhalen. Dat heb ik straks nodig bij controle 4.
 Heeft minder dan 80% het goed, dan laat ik een minuut de hash opnieuw zien voordat ik verderga. Vandaag is dit het gereedschap voor de handtekening.
 -->

@@ -10,8 +10,9 @@ Je probeert niets uit op een echt systeem.
 >
 > | Woord | Wat het betekent |
 > | --- | --- |
+> | open slot en eigen sleutel | open slot = publieke sleutel; eigen sleutel = private sleutel |
 > | handtekening | de hash van een bericht, afgesloten met de private sleutel van de maker; iedereen controleert hem met de publieke sleutel |
-> | certificaat | een handtekening van een partij die je vertrouwt onder een naam en een open slot; het zegt: dit slot hoort bij die naam |
+> | certificaat | een handtekening van een partij die je vertrouwt onder een naam en een open slot; het zegt: dit slot hoort bij die naam. Het slotje in je browser betekent: dit certificaat klopt |
 > | keten | certificaat onder certificaat, tot een partij die al in je apparaat staat |
 > | uitdaging en antwoord | de server stuurt een willekeurig getal, het apparaat ondertekent het met de private sleutel; er gaat geen geheim over de lijn (zo werkt een passkey, inloggen zonder wachtwoord) |
 
@@ -154,7 +155,7 @@ print(controleer("8d3f21", oud))
 
 ## Opdracht 6: Vergelijk drie manieren van inloggen (extra)
 
-**a.** Vul de tabel in: wat kan er misgaan, en is dat een technisch of een menselijk probleem, zoals bij de risicoanalyse?
+**a.** Vul de tabel in: wat kan er misgaan, en is dat technisch, menselijk of organisatorisch, zoals bij de risicoanalyse?
 
 | manier | lek bij de site | neppe site (phishing) | apparaat kwijt |
 | --- | --- | --- | --- |
@@ -183,8 +184,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Vergelijk in elke rij de twee hashes teken voor teken.
 - **Opdracht 3, hint 2.** Bij b: wat rekent Noor uit als het bericht anders is?
 - **Opdracht 3, hint 3.** Bij c: wie heeft welke sleutel van Sam?
-- **Opdracht 4, hint 1.** Volg elke rij naar rechts. Waar houdt de rij op?
-- **Opdracht 4, hint 2.** Staat die laatste partij in het apparaat van Noor?
+- **Opdracht 4, hint 1.** Bij a: volg elke rij naar rechts. Staat de laatste partij in het apparaat van Noor?
+- **Opdracht 4, hint 2.** Bij b: wat moet er gebeuren als de sleutel van Root A lekt? En als alleen die van één tussenpartij lekt?
 - **Opdracht 4, hint 3.** Bij e: wat controleert een certificaat wel: de naam of de bedoeling?
 - **Opdracht 5, hint 1.** Kijk welke uitdaging in `oud` zit.
 - **Opdracht 5, hint 2.** Bij b: is de uitdaging de volgende keer dezelfde?
