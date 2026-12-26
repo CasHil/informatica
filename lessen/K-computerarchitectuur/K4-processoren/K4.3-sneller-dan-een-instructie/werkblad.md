@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je rekent uit hoe een processor sneller klaar is door slim te plannen.
+
 ## Opdracht 1: Plan de wasserette
 
 Werk samen met je buur. Er zijn vier ladingen was. Elke lading wordt eerst **gewassen** (W), dan **gedroogd** (D), dan **opgevouwen** (O). Elke stap duurt een uur. Er is één wasmachine, één droger en één persoon die opvouwt. Elk van de drie doet één lading tegelijk.
@@ -27,7 +29,7 @@ Werk samen met je buur. Er zijn vier ladingen was. Elke lading wordt eerst **gew
 
 ## Opdracht 2: Tel de klokslagen van een lus
 
-> **De pijplijn.** De processor haalt een instructie op, decodeert hem en voert hem uit. Elke stap kost een klokslag. De stappen van instructies na elkaar overlappen, zoals in de wasserette. Een sprong die de machine neemt, kost 2 klokslagen extra. Dan geldt:
+> **De pijplijn.** Elke stap van een instructie (ophalen, decoderen, uitvoeren) kost een klokslag. Een sprong die de machine neemt, kost 2 klokslagen extra. Dan geldt:
 >
 > **klokslagen = instructies + 2 + 2 × genomen sprongen**
 >
@@ -158,3 +160,38 @@ def klokslagen(spoor):
 **e.** Hoeveel klokslagen kost dezelfde lus zonder pijplijn (3 per instructie)? ........
 
 **f.** Hoeveel keer sneller is de pijplijn? ........
+
+## Opdracht 7: hoeveel keer sneller kan de lus worden? (extra)
+
+De lus van opdracht 2 gaat n keer rond. De machine voert dan 8n + 3 instructies uit.
+
+**a.** Schrijf de klokslagen met pijplijn op als formule met n, zonder gokken.
+
+.................................................................................................
+
+**b.** Bestaat er een n waarbij de pijplijn 2,5 keer sneller is dan geen pijplijn? Leg uit.
+
+.................................................................................................
+
+**c.** Beantwoord vraag b nog een keer voor de gokkende processor van opdracht 5.
+
+.................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Moet de wasmachine wachten tot lading 1 is opgevouwen?
+- **Opdracht 1, hint 2.** Start lading 2 in uur 2. Wat doet de droger dan?
+- **Opdracht 2, hint 1.** Een sprong telt alleen als de machine echt naar een andere cel gaat.
+- **Opdracht 2, hint 2.** Loop de lus na. Kijk bij `SPRING0 8` of A nul is.
+- **Opdracht 3, hint 1.** Elke klokslag haalt de machine de volgende cel op. Ook na de sprong?
+- **Opdracht 3, hint 2.** `SPRING 4` wordt in klokslag 4 uitgevoerd. Welke cellen zitten er dan al achter?
+- **Opdracht 4, hint 1.** Kijk bij elke taak of er een letter van een andere taak in staat.
+- **Opdracht 4, hint 2.** Doe in tijdvak 1 de taken waar S op wacht.
+- **Opdracht 5, hint 1.** Loop de sprongen van opdracht 2 na. Wat gokt de machine, wat gebeurt er echt?
+- **Opdracht 5, hint 2.** Alleen een foute gok telt mee als sprong in de formule.
+- **Opdracht 6, hint 1.** Vergelijk de volgende cel met `spoor[i] + 1`.
+- **Opdracht 6, hint 2.** Elke keer dat ze verschillen, tel je 1 bij `sprongen`.
+- **Opdracht 7, hint 1.** Hoe vaak springt de machine bij 2 rondes, en bij 3 rondes?
+- **Opdracht 7, hint 2.** Reken de factor uit bij n = 2, n = 10 en n = 100.

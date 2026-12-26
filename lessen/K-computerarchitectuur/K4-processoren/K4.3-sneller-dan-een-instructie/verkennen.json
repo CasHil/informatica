@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "lopende-band",
     "titel": "Een lopende band",
-    "intro": "Vier ladingen was moeten gewassen, gedroogd en opgevouwen worden; elke stap duurt een uur en elk apparaat doet één lading tegelijk. Terwijl de ene lading in de droger zit, kan de volgende al in de wasmachine: dat is een lopende band. Elke rij is een lading en elke kolom een uur; klik op **Volgende** om een uur verder te gaan.",
+    "intro": "Hoe snel zijn vier ladingen was klaar? Elke rij is een lading, elke kolom een uur. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Hoe lang duurt het als je elke lading helemaal afwerkt voordat je met de volgende begint?",
@@ -40,7 +40,7 @@
     "dia": 7,
     "slug": "pijplijn-van-instructies",
     "titel": "De pijplijn van instructies",
-    "intro": "Een processor voert een instructie uit in drie stappen van één klokslag: ophalen, decoderen (uitzoeken wat de instructie betekent) en uitvoeren. Laat hij de stappen van instructies na elkaar overlappen, zoals een lopende band, dan heet dat een pijplijn. Elke rij is een instructie en elke kolom een klokslag; klik op **Volgende** om een klokslag verder te gaan.",
+    "intro": "Hoeveel klokslagen kosten vier instructies? Elke rij is een instructie, elke kolom een klokslag. Klik op **Start**.",
     "stappen": 6,
     "opdrachten": [
       {
@@ -81,7 +81,7 @@
     "dia": 9,
     "slug": "sprong-in-de-pijplijn",
     "titel": "Een sprong in de pijplijn",
-    "intro": "Een pijplijn haalt de volgende instructie al op voordat de vorige klaar is, en bij een sprong gaat dat mis. Het schema laat een programma zien met `SPRING 4` in cel 1; elke rij is een cel van het geheugen. Klik op **Volgende** om een klokslag verder te gaan; een gele rand betekent dat een instructie weg moet.",
+    "intro": "Wat doet een sprong met de pijplijn? Cel 1 bevat `SPRING 4`. Klik op **Start**; een gele rand betekent: weg ermee.",
     "opdrachten": [
       {
         "vraag": "Voorspel: welke cellen worden door de sprong overgeslagen? Klik tot klokslag 4.",
@@ -117,7 +117,7 @@
     "dia": 11,
     "slug": "meerdere-kernen",
     "titel": "Meerdere kernen",
-    "intro": "Een kern is een complete processor, en een chip kan er meer hebben die tegelijk werken. Hier zijn vijf rekentaken, A tot en met E, en sommige wachten op de uitkomst van een andere, zoals C = A + B. Klik op **Volgende**: eerst doet één kern alles, dan twee kernen, en tot slot zie je welke taken niet tegelijk kunnen.",
+    "intro": "Welke taken kunnen tegelijk? Sommige van de vijf taken wachten op een andere. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Voorspel: hoeveel tijdvakken kosten de vijf taken op twee kernen? Klik daarna door.",

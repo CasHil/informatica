@@ -114,6 +114,16 @@ def klokslagen(spoor):
 
 Veelgemaakte fout: `range(len(spoor))` in plaats van `range(len(spoor) - 1)`. Dan geeft `spoor[i + 1]` de fout `IndexError: list index out of range`.
 
+## Opdracht 7
+
+De lus gaat n keer rond: 8n + 3 instructies. Zonder pijplijn kost dat 24n + 9 klokslagen.
+
+**a.** (T2) Zonder gokken neemt de machine n + 1 sprongen: 8n + 3 + 2 + 2 × (n + 1) = **10n + 7**.
+
+**b.** (I) Nee. 24n + 9 is altijd minder dan 2,5 × (10n + 7) = 25n + 17,5. De factor komt steeds dichter bij 2,4.
+
+**c.** (I) Ja, vanaf 3 rondes. Met gokken kost het 8n + 7. Bij n = 2 is het 57 : 23 = 2,48, bij n = 3 is het 81 : 31 = 2,6.
+
 ## Controlemomenten en exit-ticket
 
 - Voorkennis: 4 instructies van 3 stappen, achter elkaar: 12.
