@@ -126,6 +126,7 @@ B wordt F, A wordt E, L wordt P. Goed: A (FEP).
 B (XWH) schuift 4 terug in plaats van vooruit: de leerling ontsleutelt in plaats van versleutelt.
 C (CBM) is sleutel 1; D (EDO) is sleutel 3 (de sleutel van net).
 Heeft minder dan 80% het goed, dan doe ik nog één woord op het bord, letter voor letter met de alfabetstrook, voordat ik verderga.
+Controlevraag, duim omhoog of omlaag (moment 2b): "Is 'schuif elke letter op' de sleutel?" (nee)
 -->
 
 ---
@@ -201,6 +202,7 @@ Klik 2: "Noor stopt haar bericht in een kistje en klikt het slot dicht. Nu kan z
 Klik 3: "Het kistje reist. De meeluisteraar ziet het kistje, maar hij heeft Sams sleutel niet."
 Klik 4: "Sam gebruikt zijn sleutel. Alleen Sam kan het open maken."
 De klas let bij elke klik op wat de meeluisteraar ziet. Een leerling verklaart waarom het open slot de meeluisteraar niets oplevert.
+Vraagt iemand na klik 4: "En als hij het slot onderweg omruilt voor zijn eigen slot?" Goed gezien. Daarom controleert de browser eerst van wie het slot is.
 Nog niet: hoe zo'n slot in een computer werkt (twee getallen die bij elkaar horen). Slide 19 laat vwo iets anders zien: een andere manier om zonder geheim kanaal een sleutel af te spreken.
 -->
 
@@ -234,6 +236,7 @@ Wie A kiest, wisselt de twee sleutels om: de private sleutel verlaat Sam nooit.
 Wie C kiest, bedoelt dat versleutelen pas nuttig is als het bericht echt in het kistje zit. Dat klopt, maar het bericht vóór het kistje is niet veilig om te laten zien.
 Wie D kiest, denkt dat een systeem alleen werkt als alles geheim is. Het idee is juist dat het slot openbaar mag zijn.
 Heeft minder dan 80% het goed, dan speel ik slide 12 nog een keer af vanaf klik 0. Nu zegt de klas bij elke klik wat de meeluisteraar ziet.
+Controlevraag, duim omhoog of omlaag (moment 4b): "Is het slot dat Noor krijgt de private sleutel van Sam?" (nee)
 -->
 
 ---
@@ -246,11 +249,11 @@ clicks: 4
 
 <!--
 UITLEG stap 5 (0:29 tot 0:32). Eén nieuw idee: HTTPS is HTTP met dit slot erbij. De pakketjes reizen door de logische laag; de meeluisteraar zit daar. Het versleutelen en ontsleutelen gebeurt bij de browser en de server, in de toepassingslaag.
-Klik 0 (voorspellen): "Wat ziet de meeluisteraar bij gewoon HTTP?" Alles, ook het wachtwoord.
+Ik stel de vraag over HTTP voordat ik deze slide open: "Wat ziet de meeluisteraar bij gewoon HTTP?" (alles, ook het wachtwoord). Klik 0 toont het antwoord.
 Klik 1: de server geeft zijn open slot. Klik 2: de browser maakt een sessiesleutel, stopt hem in een kistje en stuurt het. Klik 3: de server opent het; beide hebben dezelfde sleutel. Klik 4: alles gaat nu met die ene sleutel versleuteld; de meeluisteraar ziet onleesbare tekens.
 Waarom dan niet het slot voor alles? Een sessiesleutel is veel sneller en dezelfde sleutel voor beide kanten werkt dan prima.
 Vereenvoudiging: bij het sturen van de sleutel in een kistje laat ik weg hoe de browser weet dat het slot echt van de winkel is (een certificaat). Moderne HTTPS (TLS 1.3) spreekt de sleutel af zoals op slide 19, met wiskunde in plaats van een kistje. Dat noem ik alleen bij vwo.
-Het slotje in de adresbalk betekent: HTTPS.
+Het slotje in de adresbalk betekent: HTTPS. Het gaat alleen over de verbinding. Ook een nepwinkel kan een slotje hebben.
 De klas let per klik op wat er op de lijn staat. Een leerling verklaart waarom na klik 4 niets leesbaar is.
 -->
 
@@ -260,15 +263,16 @@ clicks: 1
 
 # Open wifi, HTTPS. Wat ziet de meeluisteraar?
 
-<Keuze :opties="['Je wachtwoord', 'De pagina die je opent', 'De inhoud van de pagina', 'Alleen dat je met een server praat']" :goed="3" />
+<Keuze :opties="['Je wachtwoord', 'De pagina die je opent', 'De inhoud van de pagina', 'Met welke server je praat, niet wat je stuurt']" :goed="3" />
 
 <!--
 CONTROLE 5 (0:32 tot 0:33). Doel 3. Iedereen houdt het bordje tegelijk omhoog.
-Goed: D. Dat er pakketjes naar een server gaan, kan niet verborgen worden; de inhoud wel (dus niet het wachtwoord en niet de pagina).
+Goed: D. Naar welke server de pakketjes gaan, is niet te verbergen. Wat je stuurt wel: niet het wachtwoord en niet de pagina.
 Wie A kiest, denkt dat het wachtwoord nog zichtbaar is. Wie C kiest, denkt dat de inhoud nog zichtbaar is.
-Wie B kiest, denkt dat de pagina zichtbaar is. Welke pagina je opent, is versleuteld. De naam van de site kan hij vaak wel zien.
+Wie B kiest: de pagina die je opent, is versleuteld. Met welke site je praat, ziet hij vaak wel.
 Daarna vraag ik: "Welke eigenschap beschermt versleuteling?" (vertrouwelijkheid). "In welke laag zit het gevaar dat het tegenhoudt?" (logische laag, afluisteren).
 Heeft minder dan 80% het goed, dan ga ik op slide 15 terug naar klik 4 en zet ik klik 0 naast klik 4.
+Controlevraag, duim omhoog of omlaag (moment 5b): "Betekent het slotje dat de site te vertrouwen is?" (nee)
 -->
 
 ---
@@ -309,16 +313,17 @@ Wie het eerste woord fout heeft, schuift de verkeerde kant op of telt een letter
 - Havo: 2 en 3abc. Vwo: 4ab
 - Twee minuten alleen. Vast? Buur, dan ik
 - Klaar? Opdracht 2d of 6
-- Thuis havo: 3d, 5. Vwo: 3, 4cd, 5
+- Thuis havo: 3de, 5. Vwo: 3, 4cd, 5
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Begin pas als controle 6 goed ging.
 Ik zeg wat er op de slide staat: de eerste twee minuten werkt iedereen alleen, een rekenmachine mag. Ik wijs de timer aan.
-Wie bij controle 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 2a. Daarna vraag ik bij opdracht 2 en 4 "Wat is je volgende stap?" en bij 3 "Hoe controleer je dat?".
-Eerste minuut: opstarten, opdracht opzoeken. Havo: opdracht 2a tot en met 2c (4 minuten) en opdracht 3a tot en met 3c (3 minuten). Vwo: de eerste twee minuten sta ik bij slide 19 voor de uitleg, daarna 4a en 4b (4 minuten); 3a tot en met 3c is voor vwo huiswerk.
-Huiswerk: opdracht 5 (computer, ongeveer 15 minuten) en 3d (ongeveer 3 minuten); vwo ook 3a tot en met 3c (3 minuten) en 4c en 4d (ongeveer 10 minuten). Opdracht 6 (rekenen met sleutelruimte, 10 minuten) is extra; alleen als slide 9 is vervallen is opdracht 6 voor iedereen huiswerk.
+Moment 5 fout: samen opdracht 3a. Moment 6 fout: samen de rest van opdracht 1c. Daarna vraag ik bij opdracht 2 en 4 "Wat is je volgende stap?" en bij 3 "Hoe controleer je dat?".
+Eerste minuut: opstarten, opdracht opzoeken. Havo: opdracht 2a tot en met 2c (4 minuten) en opdracht 3a tot en met 3c (3 minuten). Havo schrijft eerst op: 2 en 3abc. Na twee minuten uitleg aan vwo zet ik slide 18 terug.
+Vwo: de eerste twee minuten sta ik bij slide 19 voor de uitleg, daarna 4a en 4b (4 minuten); 3a tot en met 3c is voor vwo huiswerk.
+Huiswerk: opdracht 5 (computer, ongeveer 15 minuten) en 3d en 3e (ongeveer 5 minuten); vwo ook 3a tot en met 3c (3 minuten) en 4c en 4d (ongeveer 10 minuten). Opdracht 6 (rekenen met sleutelruimte, 10 minuten) is extra; alleen als slide 9 is vervallen is opdracht 6 voor iedereen huiswerk.
 -->
 
 ---
@@ -334,7 +339,7 @@ VWO (hulpslide bij het zelfstandig werken, 0:37 tot 0:40). Alleen voor de vwo-gr
 Dit is het stuk waarmee echte browsers een sleutel afspreken (Diffie-Hellman), met getallen zo klein dat je het met een rekenmachine kunt narekenen. mod is de rest bij delen (D1.4).
 Klik 0: p en g zijn openbaar. Klik 1: elk kiest een geheim getal. Klik 2: ze rekenen elk een getal uit. Klik 3: die getallen gaan open over de lijn. Klik 4: elk rekent met het getal van de ander en zijn eigen geheim: dezelfde uitkomst 14. Klik 5: de meeluisteraar kent de geheimen niet.
 Verifieer: 5^3 = 125 en 125 mod 23 = 10. 5^7 = 78 125 en 78 125 mod 23 = 17. 17^3 = 4913 en 4913 mod 23 = 14. 10^7 = 10 000 000 en 10 000 000 mod 23 = 14.
-Klopt, want (5^7)^3 = (5^3)^7 = 5^21.
+Waarom ze op hetzelfde uitkomen, zeg ik niet. Dat zoeken ze zelf uit in 4b.
 Waarom veilig: bij echte getallen heeft p ruim 600 cijfers; de meeluisteraar kan het geheim niet vinden zonder alle mogelijkheden te proberen. Bij p = 23 kan dat wel: opdracht 4c.
 -->
 
@@ -344,12 +349,12 @@ Waarom veilig: bij echte getallen heeft p ruim 600 cijfers; de meeluisteraar kan
 
 1. Waarom is een Caesar-code met 25 sleutels niet veilig?
 2. Welke sleutel stuurt Sam wel en welke nooit?
-3. Wat ziet een meeluisteraar op open wifi bij HTTPS? Welke eigenschap en laag?
+3. Wat ziet een meeluisteraar op open wifi bij HTTPS? In welke laag zit hij, en welke eigenschap is beschermd?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1 een computer probeert alle 25 in een fractie van een seconde (doel 1). 2 het open slot, de publieke sleutel, wel; de private sleutel nooit (doel 2). 3 onleesbare tekens en dat je met een server praat; versleuteling beschermt de vertrouwelijkheid in de logische laag, waar de pakketjes reizen (doel 3).
+Antwoorden: 1 een computer probeert alle 25 in een fractie van een seconde (doel 1). 2 het open slot, de publieke sleutel, wel; de private sleutel nooit (doel 2). 3 onleesbare tekens, en met welke server je praat, niet wat je stuurt. Hij zit in de logische laag, waar de pakketjes reizen; beschermd is de vertrouwelijkheid (doel 3).
 Na de les noteer ik per antwoord het percentage. Is bij vraag 3 minder dan 80% goed, dan begin ik E2.3 met één minuut HTTPS en de laag.
 -->
 

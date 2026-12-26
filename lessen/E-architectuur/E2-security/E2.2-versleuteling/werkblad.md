@@ -85,6 +85,10 @@ Je logt op open wifi in op een site, met het wachtwoord `zomer`. Iemand luistert
 
 .................................................................................................
 
+**e.** Bo zegt: "Er staat een slotje, dus deze winkel is te vertrouwen." Wat klopt daar niet aan?
+
+.................................................................................................
+
 ## Opdracht 4: een sleutel afspreken met getallen (vwo)
 
 Daan en Yara spreken openlijk af: p = 23 en g = 5. Daan kiest het geheime getal 8, Yara het geheime getal 5. "x mod 23" is de rest bij deling door 23 (in Python: `x % 23`). 5^8 betekent 5 tot de macht 8, dus 8 keer 5 met elkaar vermenigvuldigd. Je mag een rekenmachine gebruiken.
@@ -95,7 +99,7 @@ Daan en Yara spreken openlijk af: p = 23 en g = 5. Daan kiest het geheime getal 
 
 A = ............  B = ............
 
-**b.** Daan rekent B^8 mod 23, Yara rekent A^5 mod 23. Bereken allebei. Wat valt je op?
+**b.** Daan rekent B^8 mod 23, Yara rekent A^5 mod 23. Bereken allebei. Waarom komen ze op hetzelfde uit?
 
 **c.** Een meeluisteraar ziet p, g, A en B, maar niet 8 of 5. Reken 5^1, 5^2, … mod 23 uit tot je A tegenkomt. Hoeveel pogingen heb je nodig om het geheim van Daan te vinden?
 
@@ -153,16 +157,19 @@ Schrijf één vraag op voor het begin van de volgende les.
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 0, hint 1.** Welke letter komt in het briefje vaak voor?
-- **Opdracht 0, hint 2.** In het Nederlands komt de E het vaakst voor. Probeer of de L een E is.
+- **Opdracht 0, hint 2.** In het Nederlands komt de E het vaakst voor. Welke letter in het briefje zou dat kunnen zijn?
 - **Opdracht 1, hint 1.** Ga je versleutelen of ontsleutelen? Kies of je vooruit of terug schuift.
 - **Opdracht 1, hint 2.** Neem de plek van de letter uit de tabel en tel de sleutel erbij of eraf.
 - **Opdracht 2, hint 1.** Tel eerst hoe vaak elke letter in het briefje staat.
 - **Opdracht 2, hint 2.** Tel in het alfabet van E tot de letter die je het vaakst zag.
-- **Opdracht 3, hint 1.** Bij HTTP gaat alles zoals je het typt. Wat doet de S erbij?
-- **Opdracht 3, hint 2.** Waar zit iemand die meekijkt: in je app of bij de pakketjes onderweg?
+- **Opdracht 3, hint 1.** Kijk per rij wat iemand kan lezen die een pakketje onderschept. Wat doet de S erbij?
+- **Opdracht 3, hint 2.** Bij b: wie zet het bericht om in onleesbare tekens? En waar zit de meeluisteraar?
+- **Opdracht 3, hint 3.** Bij e: tussen wie beschermt HTTPS je bericht? Wat zegt dat over de winkel zelf?
 - **Opdracht 4, hint 1.** Reken niet alles in één keer. Gebruik de tip in het kader.
 - **Opdracht 4, hint 2.** Bij a: 5^4 is rest 4. Kwadrateer dat voor 5^8.
+- **Opdracht 4, hint 3.** Bij b: A is zelf een macht van 5. Schrijf A^5 eens zo op.
 - **Opdracht 5, hint 1.** Bij b: welke kant schuif je op als je ontsleutelt?
 - **Opdracht 5, hint 2.** Bij c: `range(1, 26)` geeft de getallen 1 tot en met 25.
+- **Opdracht 5, hint 3.** Bij c: begin met `for sleutel in range(1, 26):` en roep in de lus `ontsleutel` aan.
 - **Opdracht 6, hint 1.** Bij b: vergelijk 2^3 met 2^4.
 - **Opdracht 6, hint 2.** Bij c: versleuteld staat er `QXT`. Welke woorden van drie letters kunnen dat zijn geweest?

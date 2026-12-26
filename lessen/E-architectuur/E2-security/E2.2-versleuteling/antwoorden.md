@@ -35,13 +35,15 @@ Veelgemaakte fouten: vooruit schuiven bij ontsleutelen; bij Z of A over de rand 
 | | Wat ziet de meeluisteraar? |
 | --- | --- |
 | de site gebruikt HTTP | alles in gewone tekst, ook het wachtwoord `zomer` |
-| de site gebruikt HTTPS | onleesbare tekens; hij ziet wel dat je met een server praat, maar niet wat erin staat |
+| de site gebruikt HTTPS | onleesbare tekens; hij ziet met welke server je praat, niet wat je stuurt |
 
 **b.** (I) Versleutelen en ontsleutelen gebeurt bij de browser en de server: toepassingslaag. De meeluisteraar zit in de logische laag, waar de pakketjes reizen. Keur ook "logische laag" voor het versleutelen goed als de leerling uitlegt dat het gebeurt voordat de pakketjes het netwerk in gaan.
 
 **c.** (T2) Afluisteren (logische laag). Het beschermt de vertrouwelijkheid.
 
 **d.** (I) De vertrouwelijkheid blijft in stand: de dief ziet alleen onleesbare tekens. De beschikbaarheid is wel geraakt: de eigenaar heeft zijn laptop kwijt (zonder reservekopie ook zijn bestanden, zie E2.3). Dit is bedreiging "diefstal of verlies", fysieke laag.
+
+**e.** (I) Het slotje zegt dat niemand onderweg meeleest. Het zegt niet dat de winkel eerlijk is of goed op je gegevens past.
 
 ## Opdracht 4
 
@@ -88,7 +90,7 @@ Bij sleutel 9 staat WE ZETTEN DE PRESENTATIE EEN DAG EERDER. De leerling ziet 25
 
 1. (R, doel 1) Een computer probeert alle 25 sleutels in een fractie van een seconde. Veelgemaakte antwoorden: "de methode is bekend" (de methode mag bekend zijn, het gaat om het aantal sleutels) en "je kunt de letters tellen" (dat is een andere manier om te kraken, geen reden dat 25 te weinig is).
 2. (T1, doel 2) De publieke sleutel (het open slot) stuurt Sam wel, de private sleutel nooit. Veelgemaakt: de twee verwisseld, of "de sleutel" zonder te zeggen welke.
-3. (T2, doel 3) Onleesbare tekens en dat je met een server praat; de eigenschap is vertrouwelijkheid, de laag is de logische laag (waar de pakketjes reizen). Veelgemaakt: "je wachtwoord" of "de pagina" (dat is HTTP, niet HTTPS), of "toepassingslaag" omdat het versleutelen daar gebeurt.
+3. (T2, doel 3) Onleesbare tekens, en met welke server je praat, niet wat je stuurt. Hij zit in de logische laag (waar de pakketjes reizen); beschermd is de vertrouwelijkheid. Veelgemaakt: "je wachtwoord" of "de pagina" (dat is HTTP, niet HTTPS), of "toepassingslaag" omdat het versleutelen daar gebeurt.
 4. Eigen antwoord, zonder label. Gebruik de antwoorden voor het begin van E2.3.
 
 ## Controle van de moment-antwoorden in de dia's
@@ -99,5 +101,5 @@ Bij sleutel 9 staat WE ZETTEN DE PRESENTATIE EEN DAG EERDER. De leerling ziet 25
 | 2 | 8 | A, FEP |
 | 3 | 11 | C, jij en een webshop |
 | 4 | 14 | B, het open slot |
-| 5 | 16 | D, dat je met een server praat |
+| 5 | 16 | D, met welke server je praat, niet wat je stuurt |
 | 6 | 17 | KOM NAAR (DE KANTINE) |
