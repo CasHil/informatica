@@ -47,7 +47,7 @@ De doelen komen pas op slide 6: de klas ziet eerst zelf dat merge sort in dezelf
 
 Het langste stuk uitleg achter elkaar is 5 minuten: het voordoen op slide 10, en slide 12 en 13 samen. De klas voorspelt bij elke klik.
 
-> **Loopt de les uit?** Laat op slide 12 alleen n² en 2ⁿ zien en noem de rest. Sla op slide 4 de proeven met 44 000 en 30 miljoen over en zeg de uitkomst. Het zelfstandig werken wordt dan 10 minuten: opdracht 2 en 4. Sla controle 1 tot en met 6 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat op slide 12 alleen n² en 2ⁿ zien en noem de rest. Klik op slide 4 snel door de proeven met 44 000 en 30 miljoen en zeg de uitkomst. Het zelfstandig werken wordt dan 10 minuten: opdracht 2 en 4. Sla controle 1 tot en met 6 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -83,14 +83,7 @@ Onder de 80%: doe de twee proefjes van G1.1 op het bord met n² en 2ⁿ. Vraag d
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 5 minuten.** Het grootste n bij 10⁹ stappen. Eén klik per rij; de klas voorspelt eerst.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "n² mag hoogstens een miljard zijn. Welk getal keer zichzelf is een miljard? De wortel: 31 622,8. Dus n = 31 622." |
-| 2 | "n³: een miljard is duizend keer duizend keer duizend. Dus n = 1000." |
-| 3 | "Voor 2ⁿ is er geen wortel, dus ik verdubbel. 2³⁰ is net meer dan een miljard. Dus n = 29." |
-| 4 | "n keer log₂ n kan ik niet omkeren. Dus ik probeer: 30 miljoen past, 40 miljoen niet. De rekenmachine geeft 39 620 077." |
+**Slide 10, 5 minuten.** Het grootste n bij 10⁹ stappen. Eén klik per rij; de klas voorspelt eerst. De zinnen per klik staan in de notities.
 
 Sluit af met: "Ik vraag eerst wat het omgekeerde is. Daarna controleer ik met het getal erboven."
 
@@ -136,8 +129,9 @@ Wat een fout antwoord betekent:
 | 5a tot en met 5c | Vaste factor tegen groeiklasse | niet | in de les |
 | 5d tot en met 5f | Wat levert een snellere computer op? | niet | klaar of huiswerk |
 | 6 | Python: selection sort en merge sort tellen | huiswerk | huiswerk |
+| 7 | Wanneer verliest merge sort? (synthese) | extra | extra |
 
-Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie bij moment 5 of 6 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie thuis geen computer heeft, maakt het op een schoolcomputer. Wie bij moment 5 of 6 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Hoe controleer je dat?" of "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
@@ -172,7 +166,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 Q … %, P … %. Kie
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 15: het blad noemt de volgorde van de groeiklassen.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - [`sorteren.py`](sorteren.py) voor opdracht 6, klaargezet in de digitale leeromgeving. Het draait zonder foutmelding in elke Python 3-versie.
 - n · log₂ n is een bovengrens voor merge sort: bij 8 getallen 24, de echte telling in B1.6 is 17. Het aantal atomen in het heelal is een grove schatting van ongeveer 10⁸⁰ (schattingen van 10⁷⁸ tot 10⁸²): Universe Today, "How Many Atoms Are There in the Universe?", https://www.universetoday.com/36302/atoms-in-the-universe/, geraadpleegd 8 december 2026.

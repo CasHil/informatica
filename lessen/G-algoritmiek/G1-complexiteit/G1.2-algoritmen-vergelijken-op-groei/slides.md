@@ -38,7 +38,7 @@ layout: statement
 
 # Wie sorteert de meeste getallen in één seconde?
 
-Een computer doet 10⁹ stappen per seconde. A is selection sort. B is merge sort.
+Een computer doet 10⁹ stappen per seconde. A is selection sort. B is merge sort. Schrijf voor beide een schatting op.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Tweetallen, ongeveer 2 minuten. Vraag: "Jullie kennen beide algoritmen uit B1.5 en B1.6. Hoeveel getallen sorteert elk in één seconde? Schrijf een schatting op voor A en voor B. Kies bij A uit 100, 1000, 10 000, 100 000 of een miljoen: past dat in 10⁹ stappen?"
@@ -83,9 +83,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Ordenen: de zes groeiklassen op volgorde
-- Berekenen: het grootste n bij gegeven stappen
-- Vergelijken: twee algoritmen, ook het kruispunt
+- Zes groeiklassen van langzaam naar snel ordenen
+- Het grootste n berekenen dat nog past
+- Twee algoritmen vergelijken en het kruispunt vinden
 
 </Stagger>
 
@@ -99,6 +99,8 @@ clicks: 4
 ---
 
 # Hoe vaak kun je een getal halveren?
+
+log₂ n is hoe vaak je n kunt halveren tot 1.
 
 <Voorspel :rijen="[
   { code: '8', uit: '3', bij: '8, 4, 2, 1' },
@@ -259,7 +261,7 @@ layout: default
 
 # Nu jij: eerst samen, dan alleen
 
-Opdracht 1: het grootste n. Schrijf je antwoord op en laat het zien.
+Opdracht 1. Zoek steeds het grootste n en schrijf het op.
 
 - **a.** n² stappen, hoogstens 10⁶
 - **b.** n² stappen, hoogstens 10¹⁰
@@ -286,7 +288,7 @@ layout: default
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Havo 3c, vwo 5d. De rest maak je thuis.
+Klaar? Havo 3c, vwo 5d.<br>Thuis havo: 3c, 3d, 4c en 6.<br>Thuis vwo: 4c, 5d tot en met 5f en 6.
 
 </div>
 

@@ -92,6 +92,10 @@ Eén uitvoer (merge sort verschilt per lijst een beetje, selection sort is altij
 
 **d.** (T2) Selection sort: ongeveer 5 · 10¹¹. Merge sort: ongeveer 2 · 10⁷. Dat is ongeveer **25 000 keer** zoveel. Bij n = 4000 was het nog 187 keer: de kloof wordt steeds groter.
 
+## Opdracht 7 (extra)
+
+(I) Ja: n = 2, 3, 4, 5 en 6. Bij n = 6 doet E 15 stappen en F ongeveer 15,5. Bij n = 7 doet E 21 stappen en F ongeveer 19,7. Sneller maken: knip niet door tot stukjes van 1, maar sorteer stukjes van een paar getallen met een eenvoudige methode. Echte sorteerprogramma's doen dat ook. Let op: n · log₂ n is een bovengrens voor merge sort, dus de echte grens kan iets anders liggen.
+
 ## Controlemomenten (slides)
 
 | Moment | Goed | Toelichting |
