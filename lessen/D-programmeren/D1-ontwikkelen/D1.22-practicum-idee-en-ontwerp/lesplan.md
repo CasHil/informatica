@@ -1,4 +1,4 @@
-# Lesplan D1.22: Practicum eigen programma, idee, eisen en ontwerp
+# Lesplan D1.22: Eigen programma 1: idee, eisen en ontwerp
 
 Een uitleenlijst met een lange rij wensen, en je hebt maar één les om te bouwen. Welke drie kies je eerst? Zo leert de klas wat de kern van een programma is. Daarna bedenken tweetallen hun eigen programma. Ze schrijven eisen op die je kunt testen, maken een ontwerp met functiekaarten en verdelen het werk. De computer blijft nog dicht: volgende les gaan ze bouwen.
 
@@ -10,8 +10,8 @@ Een uitleenlijst met een lange rij wensen, en je hebt maar één les om te bouwe
 | **Niveau** | havo en vwo, met eigen basiseisen voor het programma |
 | **Duur** | 50 minuten; les 1 van een practicum van vier lessen (D1.22 tot en met D1.25) |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.21 Bibliotheken gebruiken |
-| **Volgende les** | D1.23 Practicum eigen programma: de kern bouwen en testen |
+| **Vorige les** | D1.21 Bibliotheken: code van anderen gebruiken |
+| **Volgende les** | D1.23 Eigen programma 2: de kern bouwen en testen |
 | **Voorkennis** | eisen opschrijven voordat er code is, bouwen in fasen, een test heeft een invoer en een verwachte uitkomst (D1.9); functies, parameters en `return` (D1.10 tot en met D1.12); lijsten en lussen over een lijst (D1.13, D1.14); dictionaries en een lijst van dictionaries (D1.16, D1.17); tekstbestanden (D1.18); opdelen in deeltaken, de functiekaart, eerst het hoofdprogramma met voorlopige versies (D1.19); de vijf vragen voor leesbare code (D1.20); `random` en `math` met de kaart (D1.21) |
 
 **Het practicum.** De leerlingen bouwen in vier lessen in tweetallen een eigen programma en leveren het in voor een cijfer. Ze kiezen uit een menu van zes ideeën of komen met een eigen idee dat jij goedkeurt.
@@ -20,16 +20,16 @@ Een uitleenlijst met een lange rij wensen, en je hebt maar één les om te bouwe
 | --- | --- | --- | --- |
 | D1.22 | Idee, eisen en ontwerp | 1: het ontwerp is goedgekeurd | jij |
 | D1.23 | De kern bouwen en testen | 2: het geraamte draait | een buurtweetal |
-| | | 3: de kern werkt en is getest | jij, met een regelvraag aan elke leerling |
-| D1.24 | Uitbreiden en opknappen | 4: één uitbreiding werkt, alle tests zijn opnieuw gedaan | jij, met een regelvraag aan elke leerling |
+| | | 3: de kern werkt en is getest | een buurtweetal |
+| D1.24 | Uitbreiden en opknappen | 4: één uitbreiding werkt, alle tests zijn opnieuw gedaan | een buurtweetal |
 | D1.25 | Afronden, presenteren en terugkijken | 5: ingeleverd en gedemonstreerd | jij |
 
 **Voor de les.**
 
 1. Deel de tweetallen in, op ongeveer gelijk tempo, en hang de lijst bij de deur. Bij een oneven aantal werkt één leerling alleen, met dezelfde eisen. Geen drietallen: de derde kijkt dan toe.
-2. Beslis of de leerlingen een AI-hulp mogen gebruiken (helemaal niet, of alleen voor uitleg zonder code over te nemen). De weging staat op het werkblad; meer over de beoordeling en het gesprek staat in het lesplan van D1.25.
+2. Beslis of de leerlingen een AI-hulp mogen gebruiken (helemaal niet, of alleen voor uitleg zonder code over te nemen). Mijn advies voor een eerste programma: niet gebruiken. Meer hierover staat in de [antwoorden van D1.25](../D1.25-practicum-afronden/antwoorden.md), onder "Eigen werk, plagiaat en AI-hulp".
 
-Zeventig procent van het cijfer is voor het tweetal samen. Dertig procent is individueel: twee regelvragen bij mijlpaal 3 en 4 (één over code die de ander typte), het logboek en de demo. Wie zijn code niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer.
+Zeventig procent van het cijfer is voor het tweetal samen. Dertig procent is individueel: één regelvraag, de uitleg van een functie van je partner, het logboek en de demo. De regelvraag stel je ergens in D1.23 tot en met D1.25. Wie zijn code niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer.
 
 ## Leerdoelen
 
@@ -65,7 +65,7 @@ Het langste stuk uitleg achter elkaar is 5 minuten (slide 7), met een voorspelli
 
 **Slide 2, 3 minuten.** "Je hebt een idee voor een programma. Wat doe je eerst?" Iedereen houdt het wisbordje tegelijk omhoog.
 
-- Goed: B (opschrijven wat het moet kunnen), zoals de eisen in D1.9.
+- Goed: B (opschrijven wat het moet kunnen), zoals de eisen bij het raadspel (D1.9).
 - C (het hoofdprogramma typen): de eerste stap van het bouwen, maar dat is les 2. Vraag: "Hoe weet je welke functies je aanroept?" Uit het ontwerp.
 - A (de moeilijkste functie): begint midden in het programma. Bezoek deze leerling straks het eerst.
 - D (een bibliotheek importeren): die kies je pas als je weet wat je nodig hebt.
@@ -91,7 +91,7 @@ Niemand typt vandaag. Alle programma's werken met tekst (`input` en `print`), zo
 
 1. Slide 3: "Ik leen vaak spullen uit en weet dan niet meer aan wie. Dit zijn mijn zeven wensen voor een uitleenlijst. Ik heb één les om te bouwen. Welke drie bouw ik eerst, zodat ik na die les al iets heb?" Eén wisbordje per tweetal, één minuut.
 2. Bordjes omhoog. Tel hardop welke letters je veel ziet en vraag één tweetal: "Waarom deze drie?"
-3. Klik 1, jouw drie (A, B en D): "Zonder toevoegen en tonen heb ik niets. Met tellen doet het al iets wat een papiertje niet kan. Een andere derde wens mag, zolang hij klein is." Klik 2: "Bewaren voelt belangrijk, maar ik kan zonder bestand alles testen." Klik 3: "Een bericht sturen kan ik niet met wat we geleerd hebben. Die streep ik weg. Dat is kiezen, geen falen."
+3. Klik 1 tot en met 3. De zinnen per klik staan in de notities.
 4. Een leerling zegt wat we net deden. Dan klik 4 en slide 4: de kern en de uitbreidingen.
 
 Helpende vragen: "Wat kun je met alleen wens C?" en "Welke wens kun je testen zonder de andere?"
@@ -105,18 +105,13 @@ Helpende vragen: "Wat kun je met alleen wens C?" en "Welke wens kun je testen zo
 
 Vragen over de beoordeling beantwoord je straks aan tafel.
 
-**Verbinding:** op slide 7 komen de boom en de functiekaart van D1.19 terug, en de lijst van dictionaries als de kaarten van D1.17.
+**Verbinding:** op slide 7 komen de boom en de functiekaart van D1.19 (een probleem opdelen) terug, en de lijst van dictionaries als de kaarten van D1.17.
 
 ## Voordoen (hardop denken)
 
 **Slide 7, 5 minuten: van kern naar ontwerp.** Het ontwerpblad van de uitleenlijst vult zich in vier klikken; het is hetzelfde blad als op het werkblad. Noem de voorbeeldwaarden hardop. Haakt een tweetal af, geef dan eerst een voorbeeldwaarde en vraag daarna naar de functie.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Een eis begint met 'Het programma', en ik moet hem kunnen testen. Het programma zegt hoeveel spullen één persoon heeft. Test: Noor heeft er twee, dan moet er 2 staan." |
-| 2 | "Wat moet het programma onthouden? Per spul: wat het is en wie het heeft. Dat is een dictionary, en ik heb er veel: een lijst van dictionaries, zoals de kaarten van D1.17. Ik schrijf één voorbeeld uit." |
-| 3 | "Elke eis is hier één deeltaak: vraag een spul, toon de lijst, tel per persoon. Het menu dat steeds terugkomt, laat ik in het hoofdprogramma." |
-| 4 | Vraag eerst: "`tel_spullen`: wat gaat erin?" Klik. "De lijst en een naam; eruit komt een getal. Uit `toon_lijst` komt niets: die laat alleen iets zien. Dat schrijf ik op, dan haal ik `print` en `return` straks niet door elkaar." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Dit blad is mijn bouwtekening. Volgende les typ ik alleen nog wat hier staat."
 
@@ -131,11 +126,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2 tot en met 4 pas v
 | 3 | 9 | Dobbelspel: welke wens hoort in de kern? | A (gooien tot je stopt of 1 gooit) | 1 | Slide 3: "Wat kun je met alleen deze wens?" |
 | 4 | 11 | Cijferoverzicht: elk cijfer heeft een vak en een getal. Welke structuur? | B (een dictionary per cijfer, in een lijst) | 2 | De kaarten van D1.17: één kaart, een stapel |
 
-Wat een fout antwoord betekent:
-
-- Moment 2, A (gebruiksvriendelijk) of B (werkt goed): een wens, geen eis; je kunt er geen invoer en uitkomst bij bedenken. D (gebruikt een for-lus): zegt hoe de code eruitziet, niet wat de gebruiker merkt.
-- Moment 3, B (highscore in een bestand): zonder spel is er geen score. C en D: mooi, maar het spel werkt ook zonder. Dat maakt ze uitbreidingen.
-- Moment 4, A (twee losse lijsten): verschuift er één, dan klopt niets meer (D1.16). C: in een tekst kun je niet rekenen. D: dan kun je er niet met een lus langs.
+Wat een fout antwoord betekent, staat in de notities.
 
 **Mijlpaal 1 aftekenen** gaat in twee rondes:
 
@@ -190,7 +181,7 @@ Na de les: vraag 1 goed … %, eis zonder test … %. Vraag 2: eruit is een waar
 
 - **Havo:** minstens drie eigen functies, een lijst of dictionary, een bestand of een bibliotheek, en één gebouwde uitbreiding. De kern heeft drie eisen. Het ingevulde blad van de uitleenlijst mag ernaast liggen.
 - **Vwo:** minstens vier eigen functies, een lijst van dictionaries, een tekstbestand lezen of schrijven, en twee gebouwde uitbreidingen. Bij de kern ook een randgeval als test (een lege lijst, een naam die niet voorkomt).
-- **Sneller klaar:** bij elke uitbreiding een eis, een test en de functiekaart die erbij hoort.
+- **Sneller klaar:** bij elke uitbreiding een eis, een test en de functiekaart die erbij hoort. Daarna: stap 7 op het werkblad.
 - **Meer steun nodig:** kies uit de eerste drie ideeën van het menu; die lijken op de quiz en het cijferrapport van D1.19 en de prijskaart van D1.16.
 
 ## Misconcepties
@@ -208,8 +199,8 @@ Na de les: vraag 1 goed … %, eis zonder test … %. Vraag 2: eruit is een waar
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; ze bewaren het vier lessen en leveren het in met het programma).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; ze bewaren het vier lessen en leveren het in met het programma). Stap 1 tot en met 6 vult een tweetal samen in op één werkblad met twee namen; de ander maakt er een foto van. Zo gaat het alle vier de lessen. Logboek, meldingen, tops en tips en het terugkijken schrijft ieder op zijn eigen blad.
 - De lijst met tweetallen bij de deur.
-- Wisbordjes en stiften (bij slide 3 één per tweetal), naamstokjes, briefjes voor het exit-ticket, een pen om af te tekenen.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes en een pen om af te tekenen.
 - Geen computers. De kaart van `random` en `math` uit D1.21 mag erbij.
 - Slide 6 toont de route; die komt in D1.23 tot en met D1.25 terug.

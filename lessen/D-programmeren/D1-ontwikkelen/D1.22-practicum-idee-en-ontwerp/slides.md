@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.22 Practicum eigen programma: idee, eisen en ontwerp"
+title: "D1.22 Eigen programma 1: idee, eisen en ontwerp"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Je eigen programma
+# Eigen programma 1: idee, eisen en ontwerp
 
-Practicum in vier lessen. Les 1: idee, eisen en ontwerp
+Jij mag kiezen wat je maakt. Wat moet het kunnen?
 
 <!--
 VOORAF. Les D1.22, de eerste van vier practicumlessen (D1.22 tot en met D1.25). Vorige les: bibliotheken (D1.21). Volgende les: de kern bouwen en testen (D1.23).
@@ -76,14 +76,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opstellen: schrijf een kern-eis met test
-- Ontwerpen: beschrijf een functie met erin en eruit
-- Plannen: wat is af na les 2?
+- Een eis opschrijven die je kunt testen
+- Zeggen wat er in een functie gaat en wat eruit komt
+- Plannen wat na les 2 af is
 
 </Stagger>
 
 <!--
-DOELEN (0:07 tot 0:08). Per doel zie je het werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
+DOELEN (0:07 tot 0:08). Per doel zeg ik hoe je het laat zien: een kern-eis met een test, een functie met erin en eruit, en wat na les 2 af is. Bij het exit-ticket kom ik erop terug.
 Waarom dit ertoe doet: je hebt vier lessen. Wie begint met alles wat hij wil, heeft straks een half programma dat niets doet. Wie begint met een kleine kern, heeft na les 2 iets wat werkt.
 -->
 
@@ -113,8 +113,8 @@ clicks: 4
 <!--
 VOORDOEN, hardop denken (0:10 tot 0:15). Uitleg stap 2. Het blad is hetzelfde als het werkblad.
 Klik 1: "Mijn wensen zijn vaag. Ik maak er eisen van: 'Het programma …', en ik moet het kunnen testen. Hoeveel heeft één persoon? Noor heeft er twee, dan moet er 2 staan."
-Klik 2: "Wat moet het programma onthouden? Spullen. Van één spul weet ik wat het is en wie het heeft: een dictionary. Ik heb er veel: een lijst. Ik schrijf één voorbeeld helemaal uit."
-Klik 3: "De deeltaken, zoals in D1.19. Het menu is een lus met keuzes: dat blijft in het hoofdprogramma."
+Klik 2: "Wat moet het programma onthouden? Spullen. Van één spul weet ik wat het is en wie het heeft: een dictionary. Ik heb er veel: een lijst van dictionaries, zoals de kaarten van D1.17. Ik schrijf één voorbeeld helemaal uit."
+Klik 3: "De deeltaken, zoals in D1.19. Elke eis is hier één deeltaak: vraag een spul, toon de lijst, tel per persoon. Het menu is een lus met keuzes: dat blijft in het hoofdprogramma."
 Voor klik 4: "tel_spullen: wat gaat erin?" De klas voorspelt en let op het verschil tussen print en return; een leerling verklaart daarna waarom toon_lijst niets teruggeeft. Klik 4: "De lijst en een naam, eruit een getal. Bij toon_lijst komt er niets uit: die laat alleen zien. Dat schrijf ik op, dan vergis ik me straks niet tussen print en return."
 "Dit blad is mijn bouwtekening. Volgende les typ ik alleen nog wat hier staat."
 -->
@@ -132,6 +132,7 @@ CONTROLE 2 (0:15 tot 0:16.30). Wisbordjes, tegelijk omhoog.
 Goed is C: ik zet drie spullen in de lijst en verwacht drie regels met 1, 2 en 3.
 Wie A of B kiest, schrijft een wens. Daar bedenk je geen invoer met een verwachte uitkomst bij.
 Wie D kiest, zegt hoe de code eruitziet. Een eis zegt wat de gebruiker merkt.
+Wie klaar is, maakt van A een eis die je wel kunt testen.
 Minder dan 80% goed: bij elke optie samen de vraag "Welke invoer geef ik, en wat moet ik dan zien?"
 -->
 
@@ -157,13 +158,13 @@ Minder dan 80% goed: terug naar slide 3, bij elke wens de vraag "Wat kun je met 
 - Werkblad stap 1 en 2, in je tweetal
 - Eerste twee minuten: geen hulp
 - Vast? Eerst een ander tweetal, dan ik
-- Klaar? Schrijf bij elke eis een test
+- Klaar? Per eis een test. Vwo: ook een randgeval
 
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM, deel 1 (0:18 tot 0:30). Werkblad stap 1 en 2. Nog niemand typt.
-Ik zeg de zes punten: wat (stap 1 en 2: idee, drie kern-eisen, minstens twee uitbreidingen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken af) en klaar (bij elke eis een test).
+Ik zeg de zes punten: wat (stap 1 en 2: idee, drie kern-eisen, minstens twee uitbreidingen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (ik teken af) en klaar (bij elke eis een test; vwo ook een randgeval).
 Ik loop langs elk tweetal, een halve minuut per tafel. Mijn vraag: "Kunnen jullie deze kern in één les bouwen?" Bij twijfel schuif ik een eis door naar de uitbreidingen. Paraaf bij "idee en kern".
 Om 0:22 heeft elk tweetal een idee. Wie twijfelt, krijgt van mij het idee dat het dichtst bij hun gesprek ligt.
 Eigen idee: alleen tekst (input en print), een kern van drie eisen, gegevens in een lijst of dictionary. Anders kiezen uit het menu.
@@ -194,6 +195,8 @@ Minder dan 80% goed: de kaarten van D1.17 op het bord. Eén kaart, een stapel ka
 - Vast? Eerst een ander tweetal, dan ik
 - Klaar? Hand omhoog: ik teken af
 
+Thuis: ontwerp en tests afmaken. Vwo: ook een randgeval.
+
 <Timer :minuten="14" />
 
 <!--
@@ -208,7 +211,7 @@ Om 0:44: "Pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf in je eentje op een briefje
 
 1. Eén kern-eis van jullie, met een test
 2. Eén functie: naam, erin, eruit
