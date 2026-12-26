@@ -147,7 +147,7 @@ print("fout:", round(beste_fout, 2))
 
 **e.** (vwo) Zet eerst de acht uren en cijfers van opdracht 1 terug. Maak dan de stapjes tien keer zo klein: gebruik `range(0, 201)` en `range(0, 601)`, en deel door 100. Wat worden *a*, *b* en de fout? Hoeveel lijnen probeert de computer nu?
 
-**f.** (vwo) Zet `import statistics` bovenaan en print `statistics.linear_regression(uren, cijfers)`. Vergelijk de uitkomst met je antwoord bij **e**.
+**f.** (vwo) Zet `import statistics` bovenaan en print `statistics.linear_regression(uren, cijfers)`. `slope` is *a*, `intercept` is *b*. Vergelijk de uitkomst met je antwoord bij **e**.
 
 ## Hints
 

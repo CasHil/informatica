@@ -114,7 +114,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Zijn de acht stippen in de grafiek het model, ja of nee? | Nee | 2 | Wijs op slide 7 aan: stippen zijn voorbeelden, de lijn is het model |
+| 1 | 7 | Zijn de acht stippen in de grafiek het model, ja of nee? | Nee | 2 | Wijs op slide 4 aan: de stippen zijn voorbeelden, de lijn is het model |
 | 2 | 7 | Is het aantal uren een knop van het model, ja of nee? | Nee | 2 | Wijs *a* en *b* aan als knoppen, uren als invoer |
 | 3 | 8 | a = 0,5 en b = 2: cijfer bij 6 uur? | C (5) | 3 | Nog een voorbeeld: a = 2, b = 1, 3 uur geeft 7 |
 | 4 | 10 | Vlakke lijn, verschillen samen 0. Goede lijn? | B (nee, plus en min heffen elkaar op) | 1 | Slide 9, klik 3: het verschil is negatief |
@@ -157,9 +157,9 @@ Wie bij een moment fout had, maakt eerst met jou opdracht 3a. Vraag tijdens het 
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
+**Slide 18, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Bereken de fout van voorspeld = 2 · uren bij de punten (1, 3) en (2, 3). (doel 1, antwoord: 2)
+1. Lijn: voorspeld = 2 · uren. Leerlingen: 1 uur geoefend, cijfer 3, en 2 uur geoefend, cijfer 3. Wat is de totale fout? (doel 1, antwoord: 2)
 2. Wat betekent leren hier? (doel 2: de knoppen zo zetten dat de fout zo klein mogelijk is, door te proberen)
 3. Het model is *a* = 0,7 en *b* = 2,7. Welk cijfer bij 4 uur? (doel 3, antwoord: 5,5)
 

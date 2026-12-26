@@ -118,7 +118,7 @@ UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: de lijn als model met twee knopp
 "Dit is ons model: een regeltje dat uit uren een cijfer maakt. De computer kent a en b niet vooraf. Dat zijn de knoppen waaraan we draaien." Dit kennen ze uit wiskunde: y = ax + b.
 Hier nog niets over fout of leren. Het gaat alleen om dit: met a en b kun je voor elke waarde van uren een voorspelling maken.
 Voorbeeld hardop: a = 0,5 en b = 2. Voor 4 uur: 0,5 maal 4 is 2, plus 2 is 4.
-CONTROLE 1 (wisbordje): "Zijn de acht stippen in de grafiek het model, ja of nee?" (Nee: de stippen zijn voorbeelden, de lijn is het model.)
+CONTROLE 1 (wisbordje): "Zijn de acht stippen in de grafiek het model, ja of nee?" (Nee: de stippen zijn voorbeelden, de lijn is het model.) Onder de 80%: ik ga terug naar slide 4 en wijs daar de stippen en de lijn aan.
 CONTROLE 2 (wisbordje): "Is het aantal uren een knop van het model, ja of nee?" (Nee: a en b zijn de knoppen, uren is de invoer.)
 -->
 
@@ -304,7 +304,6 @@ De computer zocht zelf de beste knoppen bij de acht leerlingen: `a = 0,7` en `b 
 <!--
 CONTROLE 7 (0:35 tot 0:37). Het getrainde model gebruiken (doel 3). Goed: A. 0,7 maal 6 is 4,2, plus 2,7 is 6,9.
 Wie B kiest, vergeet b. Wie C kiest, vergeet a (6 plus 2,7). Wie D kiest, vermenigvuldigt 0,7 met 2,7.
-Ik waarschuw mondeling: bij 14 uur geeft het model 12,5. Dat is geen cijfer meer: het model kent alleen uren tussen 1 en 8.
 -->
 
 ---
@@ -331,12 +330,12 @@ Opdracht 6 (Python) is extra en heeft een computer nodig.
 
 # Wat neem je mee uit deze les?
 
-1. Fout van voorspeld = 2 · uren bij (1, 3) en (2, 3)?
+1. Lijn: voorspeld = 2 · uren. Leerlingen: 1 uur geoefend, cijfer 3, en 2 uur geoefend, cijfer 3. Wat is de totale fout?
 2. Wat betekent leren voor de computer?
 3. Model: a = 0,7 en b = 2,7. Cijfer bij 4 uur?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1. Voorspeld 2 en 4; verschillen −1 en 1; kwadraten 1 en 1; fout 2 (doel 1). 2. De knoppen a en b zo zetten dat de fout zo klein mogelijk is, door veel te proberen (doel 2). 3. 0,7 maal 4 is 2,8, plus 2,7 is 5,5 (doel 3).
 Na de les noteer ik per antwoord het percentage. Ik sorteer de briefjes op vraag 1. Is minder dan 80% goed, dan begin ik I2.3 met één rekenvoorbeeld van de fout.
 -->
