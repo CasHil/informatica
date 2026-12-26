@@ -82,9 +82,17 @@ Wie 4 of 5 cellen krijgt, mist de nieuwe cellen in rij 0, kolom 2 en in rij 2, k
 
 **b.** (T2) Veel sneller. Generatie 0 tot en met 20: 5, 7, 7, 9, 9, 14, 17, 21, 24, 27, 24, 26, 22, 27, 31, 39, 47, 49, 67, 62, 76. Na 10 generaties zijn het er 24 in plaats van 11. Eén kleine verandering in een regel geeft heel ander gedrag (voor vwo: een voorproefje van gevoeligheid uit R1.5).
 
+**c.** (I) Ja. Bijvoorbeeld een ruit: vier cellen boven, onder, links en rechts van een lege cel. Elke levende cel heeft 2 levende buren en blijft dus leven. Geen dode cel heeft precies 3 levende buren; de lege cel in het midden heeft er 4. Een goed antwoord tekent zo'n patroon en controleert beide: de levende cellen en de dode cellen ernaast.
+
+| | 0 | 1 | 2 |
+| --- | --- | --- | --- |
+| **0** | | # | |
+| **1** | # | | # |
+| **2** | | # | |
+
 ## Exit-ticket
 
 1. (T1) Dood: 1 levende buur is te weinig (doel 1). Veelgemaakt antwoord: "blijft levend", omdat een levende cel altijd zou blijven leven.
 2. (R) Rij 2, kolom 4: de derde rij en de vijfde kolom, want je telt vanaf 0 (doel 2). Veelgemaakte antwoorden: rij 4, kolom 2 (verwisseld) en rij 3, kolom 5 (vanaf 1 geteld).
-3. (T2) Nergens in de regels: het komt uit het samenspel van veel cellen. Dat heet emergent gedrag (doel 3). Veelgemaakte antwoorden: "in regel 1", "in een regel voor bewegen" en "het is toeval".
+3. (T2) Uit het samenspel van veel cellen. Geen regel gaat over bewegen. Dat heet emergent gedrag (doel 3). Veelgemaakte antwoorden: "in regel 1", "in een regel voor bewegen" en "het is toeval".
 4. Eigen antwoord, zonder label.

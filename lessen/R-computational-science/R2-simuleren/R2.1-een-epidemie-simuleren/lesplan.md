@@ -69,7 +69,7 @@ Daarna mondeling: "`totaal = 0`, dan `for i in range(4): totaal = totaal + i`. W
 **Slides 5 tot 8, 8 minuten.**
 
 1. Lees de vier regels voor (slide 5). Zeg erbij dat de getallen bij geen echte ziekte horen.
-2. Iedereen voorspelt de vorm van de curve op het wisbordje (slide 6). Laat het antwoord pas na de runs zien.
+2. Iedereen voorspelt de vorm van de curve op het wisbordje (slide 6). Klik niet: ga met de pijl omlaag naar slide 7. Kom na de runs terug en klik dan.
 3. Slide 7, klik 1: één run. "Waarom daalt het weer?" Minder gezonde mensen over, en mensen herstellen.
 4. Klik 2 en 3: drie en acht runs. Bij de vijfde run zwijg je even en vraag je: "Wat is daar gebeurd?" Een leerling legt het uit: de eerste besmette herstelde voordat hij iemand besmette.
 5. Klik 4: twintig runs, vier komen niet op gang (geel). Pas daarna slide 8.
@@ -86,16 +86,7 @@ Zeg op slide 8: "Dit is het idee uit R1.4: één run zegt weinig."
 2. "Is die persoon gezond? Dan gooi ik."
 3. "Is de worp kleiner dan de kans?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Gisteren: 2 en 5 zijn besmet, 7 is hersteld. Ik lees uit de bovenste rij en schrijf in de onderste." |
-| 1 | "2 ontmoet 3. Gezond? Ja, ik gooi: 0,08. Kleiner dan 0,5, dus 3 wordt besmet, in de onderste rij." |
-| 2 | "2 ontmoet 7. Gezond? Nee, hersteld. Ik gooi niet en er gebeurt niets." |
-| 3 | "2 gooit voor herstel: 0,02. Kleiner dan 0,2, dus 2 is hersteld." |
-| 4 | "5 ontmoet 4. Gezond, ik gooi: 0,71. Niet kleiner dan 0,5, dus niets." |
-| 5 | "5 ontmoet 0. Gezond, ik gooi 0,93. Niets." |
-| 6 | "5 gooit voor herstel: 0,48. Niet kleiner dan 0,2, dus 5 blijft besmet." |
-| 7 | "3 was gisteren nog gezond. Hij besmet vandaag niemand, want ik las uit de bovenste rij." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 4 zegt de klas de drie zinnen mee.
 
@@ -131,7 +122,7 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 9 minuten.** Begin pas als controle 5 en 6 goed gingen; doe anders eerst heel opdracht 1 klassikaal. Opdracht 1 is op papier, dus leerlingen beginnen terwijl de computer opstart.
 
-Iedereen maakt opdracht 1 en 2. Wie klaar is: havo opdracht 3, vwo opdracht 4, daarna opdracht 5. De eerste twee minuten werkt iedereen alleen.
+Iedereen maakt opdracht 1 en 2. Vastgelopen? Achter op het werkblad staan hints. Thuis maakt havo opdracht 3 en vwo opdracht 4, als die niet af is. Wie geen computer heeft, doet dat op school. Wie klaar is: havo opdracht 3, vwo opdracht 4, daarna opdracht 5. De eerste twee minuten werkt iedereen alleen.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -177,7 +168,7 @@ Na de les: vraag 2: niets … %, besmet … %, anders … %. Vraag 3: toeval en 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit op slide 18, na de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Het bestand [epidemie.py](epidemie.py) op de leeromgeving; overtypen kost te veel tijd. Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny).
 - `random.random()` geeft bij dezelfde seed altijd dezelfde reeks, maar `random.randrange` kan per Python-versie iets afwijken (Python-documentatie, module random, "Notes on Reproducibility", geraadpleegd 8 december 2026); de conclusie blijft.
