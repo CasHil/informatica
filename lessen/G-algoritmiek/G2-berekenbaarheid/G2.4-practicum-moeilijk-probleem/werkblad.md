@@ -2,6 +2,8 @@
 
 Naam: ______________________  Klas: __________  Partner: ______________________
 
+**Dit leer je.** Je meet hoe lang een computer zoekt en voorspelt hoe lang grotere gevallen duren.
+
 Wij kiezen spoor: **A de rondreis** (`rondreis.py`)  of  **B de rugzak** (`rugzak.py`). Omcirkel.
 
 Je meet samen met je partner (je docent geeft je het bestand), maar je vult je eigen meetkaart in (laatste bladzijde). Vandaag zijn er drie mijlpalen. Een handtekening zet je pas als het echt klopt.
@@ -140,6 +142,13 @@ De gulzige regel doet ongeveer n × n stappen. Alles proberen kijkt (n − 1)! r
 
 **a.** Vul je meetkaart in op de laatste bladzijde. Wat je niet hebt kunnen meten, schrijf je op als "niet gemeten". Dat is beter dan raden.
 
+**b. (extra)** Bestaat er een geval waarin de gulzige regel het veel slechter doet dan bij jou? Bedenk het zelf en reken het na.
+
+- Spoor A: zet thuis op plek 0 en vier steden op één rechte weg. Lukt het dat de gulzige ronde meer dan 30% langer is?
+- Spoor B: bedenk twee voorwerpen voor een rugzak van 20 kilo. Haalt de gulzige regel minder dan de helft van het beste?
+
+............................................................................................
+
 Mijlpaal 3: laat je buurtweetal de kaart lezen. Kunnen ze daarna zeggen wat het probleem kost? Dan tekenen ze.
 
 ## Logboek en eigen werk
@@ -170,3 +179,16 @@ Naam: ______________________  Spoor: A rondreis / B rugzak  Mijn computer: _____
 | 8 | Wat heb ik niet gemeten of niet gecontroleerd? | |
 
 Handtekening mijlpaal 3: ......................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Bij a: welke tijd staat in de rij erboven? Deel door die tijd.
+- **Stap 1, hint 2.** Voorbeeld met andere getallen: 0,2 s na 0,05 s geeft 0,2 : 0,05 = 4.
+- **Stap 2, hint 1.** Met welk getal vermenigvuldig je voor één stad of voorwerp erbij? Kijk in het kader.
+- **Stap 2, hint 2.** Bij c: reken elke stap apart, of doe 2 keer 2 keer 2 net zo vaak als er voorwerpen bijkomen.
+- **Stap 3, hint 1.** Staat de beste of de gulzige onder de deelstreep?
+- **Stap 3, hint 2.** Voorbeeld spoor A: beste 20, gulzig 25. Het verschil is 5, en 5 : 20 × 100 = 25%.
+- **Stap 4, hint 1.** Bij b, spoor A: zet steden links en rechts van thuis. Ga steeds naar de dichtstbijzijnde.
+- **Stap 4, hint 2.** Bij b, spoor B: maak één licht voorwerp met veel punten per kilo en één zwaar voorwerp.

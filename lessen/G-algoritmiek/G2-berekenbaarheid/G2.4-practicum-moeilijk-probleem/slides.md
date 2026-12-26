@@ -9,7 +9,7 @@ layout: cover
 
 # Een moeilijk probleem aanpakken
 
-Practicum: meten, voorspellen, vergelijken
+Hoe weet je hoe lang iets duurt zonder te wachten?
 
 <!--
 Les G2.4. Vorige les: het stopprobleem (G2.3). Volgende les: de eindopdracht (G2.5), waarin de meetkaart van vandaag het bewijs is.
@@ -74,9 +74,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Doorrekenen: de grens van een minuut
-- Uitrekenen: de kwaliteit op drie kaarten
-- Samenvatten: je uitkomsten op een meetkaart
+- De grens van een minuut doorrekenen
+- De kwaliteit op drie kaarten uitrekenen
+- Je uitkomsten op een meetkaart samenvatten
 
 </Stagger>
 
@@ -101,6 +101,7 @@ Klik 0: "Ik heb rugzak.py laten draaien met 14, 16 en 18 voorwerpen. Dat is alle
 Klik 1: "Wat is de factor? 0,14 gedeeld door 0,036 is 3,9. 0,61 gedeeld door 0,14 is 4,4. Twee voorwerpen erbij: elke keer verdubbelen, dus 2 maal 2, vier keer zoveel. Mijn meting zegt iets meer dan vier. Ik neem mijn laatste factor, 4,4: dan ga ik niet te optimistisch rekenen."
 Klik 2: "20 voorwerpen: 0,61 maal 4,4 is 2,7 seconden. 22: nog een keer 4,4: 12 seconden. 24: 52 seconden. 26: bijna vier minuten."
 Ik zeg waarop de klas let: de factor per rij en wat daarna met de tijd gebeurt. Een leerling verklaart waarom ik de laatste factor neem.
+Ik zeg erbij: "De voorspelling valt meestal iets te laag uit, want de factor loopt een beetje op. Voor de grens maakt dat weinig uit."
 De controle (20 voorwerpen duurt echt 2,9 seconden) laat ik op de slide met de grens zien, na controle 1.
 -->
 
@@ -153,7 +154,7 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord met de
 
 ---
 
-# Hoe goed is de gulzige regel? Reken het uit
+# Zo meet je hoe goed gulzig is
 
 | kaart | beste | gulzig | procent langer |
 | --- | --- | --- | --- |
@@ -161,7 +162,8 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord met de
 | B | 50 | 60 | 20% |
 | C | 30 | 33 | 10% |
 
-Rondreis: (gulzig min beste) : beste × 100. Rugzak: gulzig : beste × 100.
+Rondreis, procent langer: (gulzig min beste) : beste × 100.
+Rugzak, procent van het beste: gulzig : beste × 100.
 
 <!--
 UITLEG stap 3 (0:18 tot 0:20). Eén nieuw idee: de kwaliteit meet je op meer dan één kaart. De formule kennen ze uit G1.5; ik haal hem alleen op.
@@ -210,17 +212,15 @@ Heeft minder dan 80% het goed, dan leg ik kaart A en B van slide 10 naast elkaar
 3. Meet de gulzige regel op drie kaarten
 4. Vul je meetkaart in
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
 Eerste twee minuten: geen hulp. Vast? Eerst je buur, dan ik.
 
-</div>
+Thuis havo: 2c. Thuis vwo: 2d tot en met 2f, 3e en 3f.
 
 <!--
-OPZET (0:23 tot 0:25). Ik zeg ook dat dit practicum meetelt voor het cijfer van thema G, samen met de eindopdracht (G2.5). Ik begin pas als controle 1 tot en met 4 goed gingen. Zo niet, dan herhaal ik stap 1 klassikaal op slide 3 of 6 en kort ik het practicum met twee minuten in.
+OPZET (0:23 tot 0:25). Nu pas deel ik het werkblad uit. Ik zeg ook dat dit practicum meetelt voor het cijfer van thema G, samen met de eindopdracht (G2.5). Ik begin pas als controle 1 tot en met 4 goed gingen. Zo niet, dan herhaal ik stap 1 klassikaal op slide 3 of 6 en kort ik het practicum met twee minuten in.
 Tweetallen. Elk tweetal kiest een spoor: A is de rondreis (rondreis.py), B is de rugzak (rugzak.py). Ik zeg: "Spoor A als je graag met afstanden werkt, B als je graag met punten rekent. Het maakt niet uit."
 Het werkblad heeft per stap een tabel. Eén meetkaart per leerling: jullie meten samen, ieder vult zijn eigen kaart in.
-Ik zeg de zes punten van de instructie: wat (de vier stappen en je spoor), hoe (in een tweetal, de eerste twee minuten zonder hulp van mij), hoe lang (de timer, 20 minuten), hulp (eerst de buur, dan ik), het werk (ik teken mijlpaal 2 af en geef opmerkingen, geen cijfer; de meetkaart neem je mee naar G2.5) en klaar (een vierde kaart of set meten).
+Ik zeg de zes punten van de instructie: wat (de vier stappen en je spoor), hoe (in een tweetal, de eerste twee minuten zonder hulp van mij), hoe lang (de timer, 20 minuten), hulp (eerst de buur, dan ik), het werk (ik teken mijlpaal 2 af en geef opmerkingen, geen cijfer; de meetkaart neem je mee naar G2.5) en klaar (opdracht 4b).
 Stap 1 kost zes minuten, stap 2 vier, stap 3 zes, stap 4 vier. Wie op 0:35 nog bij stap 1 zit, slaat stap 2 en 3 niet over maar doet alleen de eerste regel.
 -->
 
@@ -245,8 +245,8 @@ Ik loop eerst langs de leerlingen die bij controle 1 of 2 twijfelden. Wie bij ee
 
 # Exit-ticket
 
-1. Rondreis: 12 steden 3 minuten. 13 steden?
-2. Beste 40, gulzig 46: procent langer?
+1. Rondreis: 12 steden duren 3 minuten. En 13 steden?
+2. Beste 40, gulzig 46. Hoeveel procent langer?
 3. Schrijf je grens van een minuut op
 
 <!--

@@ -99,6 +99,10 @@ Goede regelvragen en wat ik verwacht:
 | "Wat verandert er aan de grens als je computer twee keer zo snel is?" | "Spoor B: één voorwerp meer, spoor A: soms niets, want de factor is groter dan 2." Vwo: legt uit waarom |
 | "Waar komt dit getal vandaan?" (wijs er een aan op de kaart) | Wijst de meting, de som of de regel aan; niet "dat stond er al" |
 
+**4b (extra).** Spoor A, bijvoorbeeld thuis op 0 en steden op -3, 2, 6 en 16: gulzig gaat 0, 2, 6, -3, 16, 0, samen 50. De beste ronde is 38: 32% langer. Elke weg met meer dan 30% en een juiste som is goed.
+
+Spoor B, bijvoorbeeld een voorwerp van 1 kilo met 2 punten en een van 20 kilo met 20 punten. Gulzig neemt eerst het lichte (2 punten per kilo), daarna past het zware niet meer: 2 punten. Het beste is 20 punten. Gulzig haalt 10%.
+
 ## Eigen werk en hulp
 
 Dezelfde afspraak als bij het eigen programma (D1.22 tot en met D1.25): hulp vragen om iets te begrijpen mag altijd, en de leerling moet elke regel van de meetkaart kunnen uitleggen. Of een AI-hulp mag, beslis ik vooraf en zeg ik bij de opzet; in het logboek op het werkblad schrijft de leerling op welke hulp er was. Dit practicum levert getallen op die verschillen per computer en per kaart: een meetkaart met precies mijn getallen is dus verdacht, en een gesprek over "waar komt dit getal vandaan" is de controle. In G2.5 volgt dezelfde regel, met een mondelinge vraag per leerling.

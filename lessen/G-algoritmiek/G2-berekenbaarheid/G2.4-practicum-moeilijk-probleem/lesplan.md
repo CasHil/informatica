@@ -68,7 +68,7 @@ Het zelfstandig werken duurt 20 minuten, langer dan in een gewone les: de uitleg
 - Goed: C (30%). Het verschil is 6, en 6 gedeeld door de beste (20) is 0,3.
 - A (6%): geeft het verschil. B (23%): deelt door de lange route. D (77%): rekent 20 : 26.
 
-Vraag daarna mondeling: "Welke getallen krijgt i in `for i in range(5, 9)`?" (5, 6, 7 en 8, uit D1.8). Dat hebben ze nodig bij het aanpassen van de lus in stap 1. De brug naar G2.3: vorige les was het onmogelijk, vandaag is er wel een programma, maar het is te traag.
+Vraag daarna mondeling: "Welke getallen krijgt i in `for i in range(5, 9)`?" (5, 6, 7 en 8, uit D1.8 over de `for`-lus). Dat hebben ze nodig bij het aanpassen van de lus in stap 1. De brug naar G2.3: vorige les was het onmogelijk, vandaag is er wel een programma, maar het is te traag.
 
 ## Uitleg in kleine stappen
 
@@ -94,15 +94,7 @@ Vraag daarna mondeling: "Welke getallen krijgt i in `for i in range(5, 9)`?" (5,
 
 ## Voordoen (hardop denken)
 
-**Slide 6, 4 minuten.** De rugzak, gemeten op 14, 16 en 18 voorwerpen. Stel bij elke klik dezelfde drie vragen: "Wat heb ik gemeten? Hoeveel keer zoveel wordt het? Wat volgt daaruit?"
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Alle 2 tot de n rugzakken proberen. 18 voorwerpen duurde 0,61 seconden." |
-| 1 | "0,14 gedeeld door 0,036 is 3,9. 0,61 gedeeld door 0,14 is 4,4. Twee voorwerpen erbij is twee keer verdubbelen, dus ongeveer vier. Ik neem de laatste factor, 4,4." |
-| 2 | "20 voorwerpen: 0,61 keer 4,4 is 2,7 seconden. 22: 12 seconden. 24: 52 seconden. 26: bijna vier minuten." |
-
-Zeg erbij dat de voorspelling meestal iets te laag uitvalt, omdat de factor licht oploopt. Voor de grens maakt dat weinig uit.
+**Slide 6, 4 minuten.** De rugzak, gemeten op 14, 16 en 18 voorwerpen. Stel bij elke klik dezelfde drie vragen: "Wat heb ik gemeten? Hoeveel keer zoveel wordt het? Wat volgt daaruit?" De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -129,7 +121,9 @@ Foute antwoorden:
 - Wat: de vier stappen van het werkblad, in het gekozen spoor. Het practicum telt mee voor het cijfer van thema G.
 - Hoe: in een tweetal, elk met een eigen meetkaart. De eerste twee minuten loop je alleen rond.
 - Hulp: eerst de buur, dan de docent.
-- Klaar: een vierde kaart of set meten.
+- Klaar: opdracht 4b.
+
+Deel nu pas het werkblad uit: de tabellen verklappen wat de klas op slide 3 ontdekt.
 
 **Slide 14, 20 minuten.** Zet de klok op 20 minuten. Loop eerst langs wie bij controle 1 of 2 twijfelde. Vraag onderweg op aanpakniveau: "Hoe controleer je dat?"
 
@@ -139,7 +133,8 @@ Foute antwoorden:
 | 2a en 2b | vastzetting | De grens van een minuut | in de les | in de les | 3 |
 | 2c | verdieping | Hoe lang duren 15 steden of 40 voorwerpen? | in de les of thuis | in de les | 1 |
 | 3a tot en met 3d | vastzetting | De gulzige regel op drie kaarten, een oordeel | in de les | in de les | 6 |
-| 4 | synthese | De meetkaart invullen | in de les | in de les | 4 |
+| 4a | synthese | De meetkaart invullen | in de les | in de les | 4 |
+| 4b (extra) | verdieping | Zelf een geval bedenken waarop de gulzige regel slecht is | als je klaar bent | als je klaar bent | 10 |
 | 2d tot en met 2f (vwo) | verdieping | De grens van een dag met een `while`-lus | niet | thuis | 8 |
 | 3e en 3f (vwo) | verdieping | Stappen van de gulzige regel tegenover alles proberen | niet | thuis | 5 |
 
@@ -149,7 +144,7 @@ Tijdbewaking: 0:30 "Heb je voorspeld voordat je mat?" 0:36 "Wie is bij stap 3?" 
 
 **Mijlpaal 2.** Teken af tijdens het rondlopen, met één vraag per leerling over de eigen kaart: "Wat betekent het percentage bij deze kaart of set?", "Waarom meet je op drie kaarten?" of "Wat verandert er als je computer twee keer zo snel is?" (de grens schuift hoogstens één op). Noteer het antwoord per leerling op je aftekenlijst.
 
-**Huiswerk.** Havo: stap 2c als die niet af is en de meetkaart, ongeveer 10 minuten. Vwo: 2d tot en met 2f, 3e en 3f en de meetkaart, ongeveer 20 minuten.
+**Huiswerk.** Havo: stap 2c als die niet af is en de meetkaart, ongeveer 10 minuten. Vwo: 2d tot en met 2f, 3e en 3f en de meetkaart, ongeveer 20 minuten. Geen computer thuis? Dan doet de leerling 2d tot en met 2f op school in een tussenuur.
 
 ## Afsluiting (exit-ticket)
 
@@ -167,7 +162,7 @@ Wie bij vraag 1 "4 minuten" of "15 minuten" schrijft, telt op in plaats van te v
 
 - **Havo:** stap 1 tot en met 4. Een rekenmachine mag.
 - **Vwo:** daarnaast de grens van een dag met Python (2d tot en met 2f) en het aantal stappen van de gulzige regel tegenover alles proberen (3e en 3f): n × n tegenover (n − 1)! of 2ⁿ, het verband met G1.1.
-- **Sneller klaar:** een vierde kaart of set met een eigen zaad, of het andere spoor.
+- **Sneller klaar:** opdracht 4b, daarna het andere spoor.
 - **Meer steun nodig:** leg de tabel van slide 6 ernaast en doe de stappen één voor één mee. Een meetkaart met "niet gemeten" bij de rest is in G2.5 nog bruikbaar.
 
 ## Misconcepties
@@ -179,7 +174,7 @@ Wie bij vraag 1 "4 minuten" of "15 minuten" schrijft, telt op in plaats van te v
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de meetkaart op de laatste bladzijde.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de meetkaart erbij. Deel het uit bij slide 13.
 - [`rondreis.py`](rondreis.py) (spoor A) en [`rugzak.py`](rugzak.py) (spoor B), vooraf op de computers of in de leeromgeving. Python 3.8 of nieuwer.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines. Computers aan voor de les begint.
 - De tijden op slide 3 en 6 zijn gemeten op een laptop. Een schoolcomputer is vaak twee tot drie keer trager; de factoren blijven gelijk.
