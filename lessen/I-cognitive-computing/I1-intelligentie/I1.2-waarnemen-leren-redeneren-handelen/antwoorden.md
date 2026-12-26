@@ -56,6 +56,15 @@ Veelgemaakte fout bij c en f: handelen. Handelen is pas het uitvoeren; kiezen is
 
 **c.** (T2) De grens wordt 42 − 45 = −3. De ketel gaat aan als `nu >= -3`, dus vanaf 16:57. Bij elke tijd vanaf 17:00 gaat hij aan, zolang het kouder is dan 20 graden.
 
+**d.** (I) Hij zet de ketel toch aan: vanaf 17:12 blijft het antwoord "aan" zolang het kouder is dan 20 graden. Hij moet ook waarnemen of jij komt, bijvoorbeeld via je telefoon of je agenda. Bijvoorbeeld:
+
+```python
+def redeneren(temp, verwacht, nu, komt_thuis):
+    if komt_thuis and temp < 20 and nu >= verwacht - 30:
+        return "aan"
+    return "uit"
+```
+
 ## Exit-ticket
 
 1. (R) Doel 1. Waarnemen (signalen bruikbaar maken), leren (beter worden met ervaring), redeneren (een besluit afleiden), handelen (iets doen in de wereld). Veelgemaakte fouten: "denken" of "beslissen" als een van de vier noemen, of leren en redeneren omdraaien.

@@ -58,7 +58,7 @@ Vraag daarna mondeling: "Wat geeft `sum([30, 45]) / len([30, 45])` terug?" (37.5
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 en 4 | Gedrag valt uiteen in vier soorten werk | Namen vooraf |
-| 1 | 6 | Waarnemen: een signaal wordt bruikbaar | Hoe herkennen werkt (I2.3) |
+| 1 | 6 | Waarnemen: een signaal wordt bruikbaar | Hoe herkennen werkt (I2.3, neuraal netwerk) |
 | 2 | 7 | Leren: kennis uit ervaring, het gedrag verandert | Hoe leren precies gaat (I2.1) |
 | 3 | 9 | Redeneren: een besluit uit wat het systeem ziet en weet | Rekenen met kansen |
 | 4 | 10 | Handelen, en de lus terug naar waarnemen | Robots en besturing |
@@ -101,7 +101,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 6 | Microfoon zet geluid om in woorden: waarnemen, ja of nee? | Ja | 2 | Vergelijk op slide 6 het sensorgetal met het geluidssignaal |
 | 2 | 8 | Spamfilter wordt beter als jij berichten aanwijst: welk proces? | B (leren) | 2 | Slide 7: leren verandert wat het systeem weet |
-| 3 | 11 | Navigatie-app vindt een kortere route: welk proces? | C (redeneren) | 2 | Nog een voorbeeld op het bord |
+| 3 | 11 | Navigatie-app berekent dat route 2 sneller is: welk proces? | C (redeneren) | 2 | Nog een voorbeeld op het bord |
 | 4 | 14 | Sensor meet 10 graden te hoog: wat gaat mis? | D (alles erna) | 3 | Slide 13, klik 1 en 3 opnieuw met 28,5 graden |
 | 5 | 15 | "Het bericht gaat naar de spammap": welk proces? | handelen | 1 en 2 | Vul handelen van opdracht 1 klassikaal in |
 
@@ -123,7 +123,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 7 minuten.** Begin pas als moment 1 tot 5 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk.
+Havo maakt opdracht 2 (4 minuten) en 3 (3 minuten), vwo opdracht 2 (4 minuten) en 4a tot en met 4c (3 minuten). De eerste twee minuten werkt iedereen zonder hulp. Huiswerk is wat niet af is, en voor vwo 4d (ongeveer 10 minuten).
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -169,8 +169,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, kladpapier, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het blad pas uit bij slide 15, want bovenaan staan de vier processen.
+- Per leerling een wisbordje, stift, vel kladpapier en briefje voor het exit-ticket.
 - Een computer met Python alleen voor opdracht 5 (mag thuis).
 - De thermostaatcode is getest met Python 3: gemiddelde 42.0, "uit" bij 10 minuten en "aan" bij 15; met een extra dag van 90 minuten gemiddelde 50.0 en "uit" bij 15.
 - De zelfrijdende auto is een eenvoudige schets van de vier processen, geen beschrijving van een echt systeem.
