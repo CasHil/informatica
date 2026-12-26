@@ -12,7 +12,7 @@ layout: cover
 Werkt het echt?
 
 <!--
-Les Q3.2. Vorige les: Q3.1 (privacy beschermen: techniek, wet en gedrag). Volgende les in het thema: Q4.1 (kunst, muziek en games).
+Les Q3.2. Vorige les: Q3.1 (privacy beschermen met techniek, wet en gedrag). Volgende les in het thema: Q4.1 (kunst, muziek en games).
 Klaarleggen: de kaartjes A en B (uit het werkblad, voor de les geknipt, half A en half B, in een bakje; één per leerling), wisbordjes en stiften, werkblad Q3.2, exit-tickets. Geen computer nodig.
 De getallen op slide 4 en 8 zijn voorbeeldgetallen tot ik de getallen van de klas heb ingetypt.
 -->
