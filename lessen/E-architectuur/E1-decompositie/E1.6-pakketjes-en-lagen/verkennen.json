@@ -3,7 +3,7 @@
     "component": "Pakketje",
     "slug": "het-pakketje-en-zijn-buitenkant",
     "titel": "Het pakketje en zijn buitenkant",
-    "intro": "Sam stuurt een zin naar Yara, in stukjes: **pakketjes**. Je ziet één pakketje als kaart. Klik op **Volgende**: elke klik voegt één regel toe, eerst de inhoud en dan de buitenkant.",
+    "intro": "Wat moet er op de buitenkant van een pakketje? Sam stuurt Yara een zin in stukjes. Klik op **Start**: elke klik voegt één regel toe.",
     "opdrachten": [
       {
         "vraag": "Welke gegevens staan er op de buitenkant, behalve de inhoud? Voorspel het eerst en klik dan door tot het einde.",
@@ -34,7 +34,7 @@
     "component": "Verzending",
     "slug": "pakketjes-door-een-netwerk",
     "titel": "Pakketjes door een netwerk",
-    "intro": "Sam stuurt vier genummerde **pakketjes** naar Yara. Elk pakketje zoekt een eigen weg langs **routers**: apparaten die pakketjes doorsturen. Klik op **Volgende**: elk pakketje schuift één verbinding op, en onderaan zie je wat Yara ontvangt.",
+    "intro": "Komen de pakketjes in de juiste volgorde aan? Vier pakketjes gaan langs **routers** van Sam naar Yara. Klik op **Start** en kijk onderaan wat Yara ontvangt.",
     "opdrachten": [
       {
         "vraag": "Komen de pakketjes in de volgorde 1, 2, 3, 4 aan? Voorspel het eerst en klik dan door tot stap 5.",
@@ -81,10 +81,10 @@
     "component": "Ontvangst",
     "slug": "een-bericht-weer-in-elkaar-zetten",
     "titel": "Een bericht weer in elkaar zetten",
-    "intro": "Yara heeft drie van de vier pakketjes binnen, in de volgorde 4, 2, 1. Boven staat wat er is aangekomen, daaronder vier plekken op nummer. Klik op **Volgende** en kijk wat Yara doet.",
+    "intro": "Hoe maakt Yara van losse stukken weer een zin? Ze heeft de stukken 4, 2 en 1 binnen. Klik op **Start** en kijk wat ze doet.",
     "opdrachten": [
       {
-        "vraag": "Wat doet Yara als eerste met de stukken? Voorspel het eerst en klik dan op **Volgende**.",
+        "vraag": "Wat doet Yara als eerste met de stukken? Voorspel het eerst en klik dan op **Start**.",
         "antwoord": "Ze legt de stukken op nummer. Daarmee zie je meteen wat er ontbreekt."
       },
       {
@@ -143,7 +143,7 @@
         "uitleg": "Een computer die op vragen wacht en antwoorden terugstuurt, bijvoorbeeld de computer met de website van school."
       }
     ],
-    "intro": "Een pakketje gaat van de laptop van Sam via een router naar de server van school. Bij Sam zet elke laag een eigen **kop** voor het bericht, bij de server haalt elke laag die kop er weer af. Klik op **Volgende**; het rode kader laat zien welke laag aan het werk is.",
+    "intro": "Wat doet elke laag met jouw bericht? Elke laag zet een eigen **kop** voor het bericht, en de ontvanger haalt die eraf. Klik op **Start** en volg het rode kader.",
     "opdrachten": [
       {
         "vraag": "Kijk bij stap 1 tot 4. Welke kop zit aan de buitenkant?",
@@ -173,7 +173,7 @@
     "slug": "vier-vijf-en-zeven-lagen",
     "stappen": 2,
     "titel": "Vier, vijf en zeven lagen",
-    "intro": "Een netwerk kun je op meer manieren in **lagen** verdelen: in vier lagen, in vijf (het **TCP/IP-model**) of in zeven (het **OSI-model**). Klik op **Volgende**: de modellen komen naast elkaar te staan.",
+    "intro": "Hoeveel lagen heeft een netwerk eigenlijk? Je vergelijkt vier lagen met **TCP/IP** (vijf) en **OSI** (zeven). Klik op **Start**: de modellen komen naast elkaar.",
     "begrippen": [
       {
         "term": "Datalink",
