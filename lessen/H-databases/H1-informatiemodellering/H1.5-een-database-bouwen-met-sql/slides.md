@@ -12,7 +12,7 @@ layout: cover
 Je model staat op papier. Wat zeg je tegen de computer?
 
 <!--
-Les H1.5. Vorige les: H1.4 (dubbele gegevens voorkomen). Volgende les: H1.6 (regels bewaken: sleutels en beperkingen).
+Les H1.5. Vorige les: H1.4 (dubbele gegevens voorkomen). Volgende les: H1.6 (sleutels en regels, fouten in een database tegenhouden).
 Ik leg klaar: computers met Python (bijvoorbeeld Thonny) en per leerling de bestanden bouw.py, leden_rest.sql, boeken_rest.sql, uitleningen_rijen.sql en zoekopdracht.txt in één map. Werkblad H1.5, wisbordjes, exit-tickets.
 Ik test bouw.py van tevoren op één computer: `python3 bouw.py` moet "Typ SQL" tonen. Staat er al een bieb.db in de map, dan kunnen leerlingen `nieuw` typen.
 -->
