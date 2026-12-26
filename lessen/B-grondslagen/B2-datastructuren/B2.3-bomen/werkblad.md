@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je bewaart getallen in een vorm met vertakkingen en zoekt ze daarin terug.
+
 > **Zo werkt een zoekboom.** Bij elke knoop ga je naar **links** als je getal kleiner is en naar **rechts** als het groter is. Is er geen knoop meer, dan zit het getal er niet in (zoeken) of komt hier de nieuwe knoop (invoegen).
 
 > **Zo tel je stappen.** Een knoop bekijken is **1 stap**, een nieuwe knoop maken is **1 stap**. Zoeken kost dus het aantal knopen dat je bekijkt. Invoegen kost het aantal knopen dat je bekijkt plus 1.
@@ -44,7 +46,7 @@ Dit is de boom van opdracht 1:
 | 35 | | |
 | 70 | | |
 
-**b.** Hoeveel knopen bekijk je in deze boom hoogstens?
+**b.** Hoeveel knopen bekijk je in deze boom hoogstens? ........
 
 **c.** Elk niveau heeft hoogstens twee keer zoveel knopen als het niveau erboven (1, 2, 4, 8, …). Een boom in balans heeft alle niveaus vol. Vul de tabel in voor een boom in balans.
 
@@ -57,6 +59,8 @@ Dit is de boom van opdracht 1:
 
 **d.** Bij 15 getallen hoort 4. Waar zag je die twee getallen eerder in deze les?
 
+................................................................
+
 ## Opdracht 3: voeg getallen in
 
 **a.** Voeg in de boom van opdracht 2 achter elkaar **45, 5 en 65** in. Vul per getal de tabel in.
@@ -67,13 +71,17 @@ Dit is de boom van opdracht 1:
 | 5 | | | |
 | 65 | | | |
 
-**b.** Hoeveel knopen bekijk je nu hoogstens als je zoekt?
+**b.** Hoeveel knopen bekijk je nu hoogstens als je zoekt? ........
 
 ## Opdracht 4: verander de volgorde
 
-**a.** Voeg dezelfde zeven getallen nu in van klein naar groot: **10, 20, 30, 40, 50, 60, 70**. Teken de boom.
+**a.** Voeg dezelfde zeven getallen nu in van klein naar groot: **10, 20, 30, 40, 50, 60, 70**. Teken de boom hieronder.
+
+
 
 **b.** Hoeveel knopen bekijk je om 70 te vinden, in deze boom en in de boom van opdracht 1?
+
+Deze boom: ........ Opdracht 1: ........
 
 **c.** Tel per getal hoeveel stappen het invoegen kost: in de volgorde van opdracht 1 en van klein naar groot.
 
@@ -88,11 +96,15 @@ Dit is de boom van opdracht 1:
 | 7e getal | | |
 | samen | | |
 
-**d.** Aan welke structuur uit de les over rij en keten doet de boom van a je denken?
+**d.** Aan welke structuur uit de les over rij en keten doet de boom van a je denken? ................................
 
 **e.** In welke volgorde moet je de zeven getallen invoegen zodat de boom in balans is?
 
+................................................................
+
 **f.** Welke regel van binair zoeken herken je in die volgorde?
+
+................................................................
 
 ## Opdracht 5: kies een lijst of een boom
 
@@ -105,12 +117,18 @@ Dit is de boom van opdracht 1:
 
 Tip: invoegen in een gesorteerde lijst is eerst de plek zoeken (binair zoeken) en dan opschuiven zoals bij de rij in de les over rij en keten: in het ergste geval n opschuiven en één neerzetten.
 
-**b.** Kies per situatie een gesorteerde lijst of een boom in balans. Leg je keuze uit met stappen.
+**b.** Kies per situatie een gesorteerde lijst of een boom in balans. Schrijf eronder: *Ik kies ..., want dat kost ... stappen.*
 
 1. Een woordenlijst van een miljoen woorden wordt één keer ingelezen en daarna heel vaak doorzocht. Er komt nooit iets bij.
+
+   ............................................................
 2. Een telefoonboek met ongeveer 1000 namen, waarin dagelijks 100 nieuwe namen komen (in willekeurige volgorde) en waarin veel gezocht wordt.
 
+   ............................................................
+
 **c.** (extra) Er komen telkens nieuwe getallen binnen, altijd groter dan alle getallen die er al zijn. Welke bouw kies je, een zoekboom of een gesorteerde lijst met `append`? Waarom?
+
+................................................................
 
 ## Opdracht 6: zoek in een boom in Python
 
@@ -144,7 +162,7 @@ def zoek(boom, doel):
 | 2 | | | |
 | 3 | | | |
 
-**b.** Schrijf op wat Python bij elke regel teruggeeft.
+**b.** Schrijf achter elke regel wat Python teruggeeft.
 
 1. `zoek(boom, 35)`
 2. `boom["links"]["waarde"]`
@@ -176,7 +194,7 @@ def invoegen(boom, getal):
 
 ## Opdracht 7: bereken de diepte (vwo, extra)
 
-Je hebt een computer nodig en je kent recursie uit de les over recursie.
+Voor a tot en met c heb je een computer nodig. Je kent recursie uit de les over recursie.
 
 ```python
 def diepte(knoop):
@@ -190,3 +208,23 @@ def diepte(knoop):
 **b.** Bouw met `invoegen` de scheve boom van opdracht 4a (10, 20, 30, 40, 50, 60, 70). Wat geeft `diepte` nu?
 
 **c.** Wat zegt die uitkomst over het aantal stappen bij zoeken?
+
+**d.** Bestaat er een volgorde van 1 tot en met 7 die *niet* met 4 begint en toch diepte 3 geeft? Bedenk het op papier en leg uit.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Begin voor elk getal bovenaan, bij 40. Kleiner of groter?
+- **Opdracht 1, hint 2.** Voor 10: kleiner dan 40, dus links, bij 20. Vergelijk nu met 20.
+- **Opdracht 2, hint 1.** Loop de boom af vanaf 40 en schrijf elke knoop op die je bekijkt.
+- **Opdracht 2, hint 2.** Bij c: tel de knopen per niveau. 1, dan 2, dan 4. Wanneer kom je aan 15?
+- **Opdracht 3, hint 1.** Volg bij elk getal de regel van de zoekboom, tot er geen knoop meer is.
+- **Opdracht 3, hint 2.** 45 is groter dan 40, dus rechts. Daar staat 60. Vergelijk verder.
+- **Opdracht 4, hint 1.** Waar komt een getal dat groter is dan alle getallen in de boom?
+- **Opdracht 4, hint 2.** Bij e: welk getal moet bovenaan staan om links en rechts even veel te krijgen?
+- **Opdracht 5, hint 1.** Kijk terug naar de tabel bij de dia over 1023 getallen. Welk werk komt in de situatie vaak voor?
+- **Opdracht 5, hint 2.** Bij c: waar komt elk nieuw getal terecht, in de boom en in de lijst?
+- **Opdracht 6, hint 1.** Begin bij ronde 1 met `knoop = boom`. Welke waarde staat daar?
+- **Opdracht 6, hint 2.** Bij c: op de lege plek maak je `maak(getal, None, None)` en zet je die in de knoop.
+- **Opdracht 7, hint 1.** Bij d: hoeveel knopen passen links van de wortel, als de diepte 3 is?

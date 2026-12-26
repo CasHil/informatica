@@ -176,6 +176,8 @@ Veelgemaakte fouten: `knoop = maak(getal, None, None)` (dan verandert alleen de 
 
 **c.** (I) De diepte is het aantal niveaus, en dat is ook het grootste aantal knopen dat je bij zoeken bekijkt: 7, net zo veel als er knopen zijn. Bij de boom in balans met zeven knopen is het 3.
 
+**d.** (I) Nee. Bij diepte 3 en zeven knopen moeten alle niveaus vol zijn. Dan staan er precies drie getallen links en drie rechts van de wortel. Alleen 4 heeft drie kleinere en drie grotere getallen.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. 5 is de wortel, 3 het linkerkind, 8 het rechterkind (3 en 8 zijn bladeren). De leerling schrijft de woorden wortel en blad erbij. Invoegvolgorde: 5; 3 < 5: links; 8 > 5: rechts. Veelgemaakte fouten: 3 als wortel (de leerling begint bij het kleinste getal), of 8 links van 5.

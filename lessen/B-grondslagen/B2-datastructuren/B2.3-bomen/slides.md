@@ -9,7 +9,7 @@ layout: cover
 
 # Bomen
 
-Binair zoeken, getekend als een kaart
+Hoe vind je een getal in drie keer kijken?
 
 <!--
 Les B2.3. Vorige les: tupels en records (B2.2). Volgende les: de juiste datastructuur kiezen (B2.4).
@@ -21,8 +21,6 @@ clicks: 1
 ---
 
 # Binair zoeken in 15 getallen: hoogstens hoeveel vergelijkingen?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['4', '7', '8', '15']" :goed="0" />
 
@@ -40,7 +38,7 @@ Brug: "Vier. Onthoud dat getal; het komt zo terug in een plaatje." Daar komen we
 
 `3  7  11  14  19  23  28`
 
-Je kijkt eerst naar 14. Waar kijk je daarna? Teken het.
+Je kijkt eerst naar 14. Teken elke plek waar je daarna kunt kijken. Trek er lijnen tussen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Tweetallen, drie minuten, kladpapier. Nog geen woorden als boom of wortel.
@@ -90,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Tekenen: boom met wortel en bladeren
-- Zoeken en invoegen: route en stappen
-- Voorspellen: stappen bij elke volgorde
+- Een boom tekenen met wortel en bladeren
+- Een getal zoeken en invoegen, en stappen tellen
+- Voorspellen hoeveel knopen je bekijkt
 
 </Stagger>
 
@@ -243,7 +241,7 @@ Heeft minder dan 80% het goed, dan doe ik slide 12, klik 5 en 6, opnieuw en laat
 clicks: 8
 ---
 
-# Op volgorde invoegen: welke boom?
+# Van klein naar groot invoegen: teken de boom
 
 <ZoekBoom modus="invoegen" :waarden="[3, 7, 11, 14, 19, 23, 28]" :zoek="[28]" />
 
@@ -260,8 +258,6 @@ clicks: 1
 ---
 
 # 1 tot 5 op volgorde: hoeveel knopen bekijk je voor 5?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['2', '3', '4', '5']" :goed="3" />
 
@@ -301,11 +297,10 @@ clicks: 1
 
 Voeg in deze volgorde in: 40, 20, 60, 10, 30, 50, 70
 
-- 1a Teken 40, 20 en 60
-- 1b Voeg 10 en 30 toe
-- 1c Voeg 50 en 70 toe
-- 1d Wortel en bladeren
-- 1e Voeg 45 toe
+- 1a en 1b: eerst 40, 20, 60, 10, 30
+- 1c: voeg 50 en 70 toe
+- 1d: noem wortel en bladeren
+- 1e: voeg 45 toe
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -329,11 +324,11 @@ Heeft minder dan 80% het goed, dan doen we 1e samen op het bord en zegt de klas 
 - Havo: opdracht 2, 3, 4a, 4b en 4d
 - Vwo: opdracht 3, 4a, 4b, 4d en 6c
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 5c.
+Klaar? Maak opdracht 5c. Thuis havo: 4c, 4e, 4f, 5a, 5b, 6a en 6b. Thuis vwo: dat ook, plus 2 en 6d.
 
 </div>
 
@@ -341,7 +336,7 @@ Klaar? Maak opdracht 5c.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Ik begin pas als controle 3, 4 en 5 goed gingen. Anders doe ik eerst opdracht 1e klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5c).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5c).
 Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 3, het getal 45, waarvan de route in opdracht 1e al is voorgedaan. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Tijdsindeling: havo opdracht 2 duurt 3 minuten, opdracht 3 duurt 3 en opdracht 4 duurt 3. Vwo: opdracht 3 duurt 2 minuten, opdracht 4 duurt 3 en opdracht 6c duurt 4.
 Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Vwo maakt 6c op papier af; testen (6d) is huiswerk. Opdracht 4c, 4e, 4f, 5, 6a en 6b zijn huiswerk, opdracht 7 is extra voor vwo (thuis, computer).
@@ -351,9 +346,9 @@ Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Vwo maakt 
 
 # Laat zien wat je meeneemt
 
-1. Voeg 5, 3 en 8 in. Teken en benoem de boom
+1. Voeg 5, 3 en 8 in. Teken de boom. Noem wortel en bladeren
 2. Voeg 4 in. Waar komt hij en hoeveel stappen?
-3. 1 tot 6 op volgorde: hoeveel knopen bekijk je?
+3. 1 tot 6 op volgorde: hoeveel knopen bekijk je voor 6?
 
 Schrijf onderaan wat je nog niet snapt.
 
