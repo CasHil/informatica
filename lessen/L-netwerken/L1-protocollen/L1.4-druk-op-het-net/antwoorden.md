@@ -148,6 +148,22 @@ tik 6 verstuurd 2 rij 0 verloren 4
 8 4 6 5 15
 ```
 
+## Opdracht 7
+
+**a.** (T2)
+
+| ronde | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sam | 2 | 1 | 1 | 2 | 1 | 2 | 3 |
+| Noor | 8 | 4 | 2 | 3 | 1 | 2 | 3 |
+| Yara | 8 | 8 | 8 | 8 | 8 | 8 | 8 |
+
+Sam en Noor komen nooit hoger dan een paar pakketjes. Yara houdt er 8.
+
+**b.** (I) Dan stuurt niemand minder. Er komen elke ronde veel meer dan 12 pakketjes aan, dus er valt steeds veel weg. Zonder afspraak die iedereen volgt, is iedereen slechter af.
+
+**c.** (I) Bijvoorbeeld: elke zender een eigen rij geven en om de beurt uit elke rij sturen, of het eerst pakketjes weggooien van wie het meest stuurt. Goed is elk idee waarbij de router per zender kijkt.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. De rij is na tik 1 gelijk aan **2** (4 binnen, 2 verstuurd). Het laatste pakketje heeft 3 pakketjes voor zich: 3 gedeeld door 2 is 1, dus **1 tik** wachttijd. Veelgemaakte antwoorden: rij 4 (de verstuurde pakketjes niet afgetrokken) en wachttijd 2 of 4 (pakketjes geteld in plaats van tikken).

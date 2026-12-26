@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je rekent uit wat een router doet als er meer binnenkomt dan eruit kan.
+
 > **Zo werkt de router.** Een tik is een klein tijdstapje. `snelheid` is het getal bij "per tik", `plekken` het aantal plekken in de rij. Per tik doe je drie dingen, in deze volgorde:
 >
 > 1. **Erbij:** de pakketjes die binnenkomen.
@@ -185,3 +187,42 @@ for ronde in range(1, 9):
 **g.** (vwo) Wat gebeurt er met de rondes waarin het misgaat?
 
 ..............................................................
+
+## Opdracht 7: Eén die niet afremt (extra)
+
+Yara doet niet mee aan de regel: ze stuurt elke ronde **8** pakketjes. Sam en Noor volgen de regel wel. De verbinding kan **12** per ronde aan.
+
+**a.** Sam begint met 2 en Noor met 8. Vul de tabel in.
+
+| ronde | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sam | 2 | | | | | | |
+| Noor | 8 | | | | | | |
+| Yara | 8 | 8 | 8 | 8 | 8 | 8 | 8 |
+
+**b.** Sam zegt: "Dan doe ik net als Yara." Wat gebeurt er als ze dat alle drie doen?
+
+..............................................................
+
+**c.** Bedenk wat een router zou kunnen doen om Sam en Noor te beschermen.
+
+..............................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Werk één kolom helemaal af. Stel drie vragen: erbij, past het, eruit.
+- **Opdracht 1, hint 2.** Neem voor tik 2 eerst de rij van tik 1. Hoeveel plekken zijn er dan nog vrij?
+- **Opdracht 2, hint 1.** Vergelijk hoeveel er per tik binnenkomt met hoeveel eruit gaat.
+- **Opdracht 2, hint 2.** Bij e: schrijf per tik alleen de rij op. Wanneer passen er geen 3 meer bij?
+- **Opdracht 3, hint 1.** Kijk bij a naar wat er in de volgende tik allemaal binnenkomt.
+- **Opdracht 3, hint 2.** Bij b: vertraging is wachten. Verlies is wegvallen. Wat gebeurt er eerst?
+- **Opdracht 4, hint 1.** Kijk eerst bij "verlies?". Daarna weet je welke regel je gebruikt.
+- **Opdracht 4, hint 2.** Ronde 4 komt na verlies. Neem de helft van 3 en van 9 en rond naar beneden af.
+- **Opdracht 5, hint 1.** Reken per regel eerst Sam en Noor uit, en daarna pas het verschil.
+- **Opdracht 5, hint 2.** Bij b: probeer het met twee getallen die je zelf kiest.
+- **Opdracht 6, hint 1.** Speel het programma na met de tabel van opdracht 1.
+- **Opdracht 6, hint 2.** Bij f: zoek elke regel met `noor`. Yara heeft zo'n regel ook nodig.
+- **Opdracht 7, hint 1.** Tel elke ronde alle drie bij elkaar op. Is het meer dan 12?
+- **Opdracht 7, hint 2.** Bij c: de router ziet van wie elk pakketje komt.
