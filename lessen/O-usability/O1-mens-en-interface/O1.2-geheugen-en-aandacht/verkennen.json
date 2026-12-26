@@ -3,7 +3,7 @@
     "component": "Onthouden",
     "slug": "onthouden-in-brokken",
     "titel": "Onthouden in brokken",
-    "intro": "Je ziet een rij van 11 letters, 7 seconden lang. Daarna schrijf je op wat je nog weet. Kies **Rij 1** of **Rij 2** en klik op **Toon**; met **Antwoord** zie je de brokken.",
+    "intro": "Waarom onthoud je de ene rij wel en de andere niet? Je ziet 11 letters, 7 seconden lang. Kies **Rij 1** of **Rij 2** en klik op **Toon**.",
     "begrippen": [
       {
         "term": "Werkgeheugen",
@@ -34,7 +34,7 @@
     "component": "Herkennen",
     "slug": "herinneren-en-herkennen",
     "titel": "Herinneren en herkennen",
-    "intro": "Klik op **Start**: je ziet negen woorden uit het menu van een app. Schrijf daarna op wat je nog weet. Dan kruis je in een lijst van 18 woorden aan wat erbij stond.",
+    "intro": "Is iets herkennen makkelijker dan het zelf bedenken? Je ziet negen woorden uit een menu. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Menu",
@@ -47,7 +47,7 @@
         "antwoord": "Meestal niet alle 9. Je moet de woorden zelf uit je geheugen halen: dat is herinneren."
       },
       {
-        "vraag": "Kijk dan naar de lijst van 18 en kruis aan wat erbij stond. Haal je er meer uit?",
+        "vraag": "Kijk dan naar de lijst van 18 en schrijf op welke erbij stonden. Haal je er meer uit?",
         "antwoord": "Ja, dat gaat bijna altijd beter. Je hoeft de woorden niet te bedenken, je ziet ze en denkt: die ken ik. Dat is herkennen."
       },
       {
@@ -61,7 +61,7 @@
     "component": "Werkgeheugen",
     "slug": "het-werkgeheugen",
     "titel": "Het werkgeheugen",
-    "intro": "Je werkgeheugen is hier getekend als vier vakjes, met een scherm erboven. Klik op **Volgende** en kijk wat erin past en wat eruit valt.",
+    "intro": "Wat past er tegelijk in je hoofd? Je werkgeheugen staat hier als vier vakjes. Klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Brok",
@@ -70,7 +70,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Ga naar stap 1: een code van zes losse cijfers. Wat gebeurt er?",
+        "vraag": "Klik op **Start**: een code van zes losse cijfers. Wat gebeurt er?",
         "antwoord": "Er passen maar 4 cijfers in de vakjes. Twee cijfers, 1 en 7, vallen eruit."
       },
       {
@@ -92,7 +92,7 @@
     "component": "Rijen",
     "slug": "aandacht-en-automatisch-lezen",
     "titel": "Aandacht en automatisch lezen",
-    "intro": "Het woord LINKS of RECHTS staat links of rechts op het scherm. Zeg steeds hardop waar het woord **staat**, niet wat er staat. Klik op **Volgende** voor lijst A en B, en meet je tijd met **Start** en **Stop**.",
+    "intro": "Kun je stoppen met lezen als dat moet? Zeg hardop waar elk woord **staat**, niet wat er staat. Klik op **Start** en meet je tijd.",
     "onderschriften": [
       "Je moet zeggen waar elk woord staat, niet wat het woord zegt. Er is nog geen lijst. Klik op Volgende.",
       "Lijst A: elk woord staat aan de kant die het noemt. Wat je leest en wat je ziet, is hetzelfde.",

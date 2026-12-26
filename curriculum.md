@@ -349,7 +349,7 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | Code | Les | Niveau |
 | --- | --- | --- |
 | O1.1 | [Hoe je ogen een scherm lezen](lessen/O-usability/O1-mens-en-interface/O1.1-hoe-je-ogen-een-scherm-lezen/lesplan.md) | hv |
-| O1.2 | [Geheugen en aandacht](lessen/O-usability/O1-mens-en-interface/O1.2-geheugen-en-aandacht/lesplan.md) | hv |
+| O1.2 | [Geheugen en aandacht van de gebruiker](lessen/O-usability/O1-mens-en-interface/O1.2-geheugen-en-aandacht/lesplan.md) | hv |
 | O1.3 | [Mikken en kiezen: de wetten van Fitts en Hick](lessen/O-usability/O1-mens-en-interface/O1.3-mikken-en-kiezen/lesplan.md) | hv |
 | O1.4 | [Ontwerpen voor iedereen](lessen/O-usability/O1-mens-en-interface/O1.4-ontwerpen-voor-iedereen/lesplan.md) | hv |
 | O2.1 | [Een gebruikerstest opzetten](lessen/O-usability/O2-gebruikerstesten/O2.1-een-gebruikerstest-opzetten/lesplan.md) | hv |
