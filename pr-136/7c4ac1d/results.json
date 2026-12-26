@@ -1,0 +1,1167 @@
+{
+  "version": 3,
+  "sha": "7c4ac1d856d7283d718601c027f400d98ad35deb",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-136.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of F1.3 opens with what the student learns",
+      "path": "/les/F1.3/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je zoekt problemen in een app, bepaalt hoe erg ze zijn en bedenkt een betere versie.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je zoekt problemen in een app, bepaalt hoe erg ze zijn en bedenkt een betere versie.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "removed",
+          "text": "Mijn automaat zegt ja of nee. Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Ja of nee?"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/dia/B3.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "removed",
+          "text": "Mijn automaat zegt ja of nee. Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Ja of nee?"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/dia/B3.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "removed",
+          "text": "Mijn automaat zegt ja of nee. Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Ja of nee?"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/dia/B3.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "removed",
+          "text": "Mijn automaat zegt ja of nee. Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Ja of nee?"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/dia/B3.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een automaat programmeren in Python"
+        },
+        {
+          "kind": "removed",
+          "text": "Kan een computer een tekening lezen?"
+        },
+        {
+          "kind": "added",
+          "text": "Van tekening naar programma"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat in Python"
+        }
+      ],
+      "path": "/dia/B3.4/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een automaat programmeren in Python"
+        },
+        {
+          "kind": "removed",
+          "text": "Kan een computer een tekening lezen?"
+        },
+        {
+          "kind": "added",
+          "text": "Van tekening naar programma"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat in Python"
+        }
+      ],
+      "path": "/dia/B3.4/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een automaat programmeren in Python"
+        },
+        {
+          "kind": "removed",
+          "text": "Kan een computer een tekening lezen?"
+        },
+        {
+          "kind": "added",
+          "text": "Van tekening naar programma"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat in Python"
+        }
+      ],
+      "path": "/dia/B3.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een automaat programmeren in Python"
+        },
+        {
+          "kind": "removed",
+          "text": "Kan een computer een tekening lezen?"
+        },
+        {
+          "kind": "added",
+          "text": "Van tekening naar programma"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat in Python"
+        }
+      ],
+      "path": "/dia/B3.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten die invoer herkennen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een automaat programmeren in Python"
+        },
+        {
+          "kind": "added",
+          "text": "Van automaat naar programma"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten die invoer herkennen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een automaat programmeren in Python"
+        },
+        {
+          "kind": "added",
+          "text": "Van automaat naar programma"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/les/B3.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/les/B3.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/les/B3.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/les/B3.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/les/B3.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/les/B3.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B3.3: Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B3.3: Automaten die invoer herkennen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (I) Eigen antwoord. Voorbeeld bij \"een even aantal symbolen\": twee toestanden, even (begintoestand, ring) en oneven. Zowel a als b brengt je naar de andere toestand. Controleer: een begintoestand, minstens één ring, per toestand per symbool precies één pijl, en de testwoorden kloppen. Bij \"een even aantal a's én een even aantal b's\" heb je vier toestanden nodig: even of oneven a's, en even of oneven b's. a wisselt het eerste, b het tweede. De toestand even-even is de begintoestand en heeft de ring."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (I) Hij accepteert nu precies de woorden die hij eerst afwees. Het lezen verandert niet: elk woord eindigt in dezelfde toestand, alleen het antwoord draait om. Dit werkt bij elke automaat met per toestand per symbool precies één pijl. Ontbreekt er een pijl, dan loopt de automaat vast en zegt hij beide keren nee."
+        },
+        {
+          "kind": "added",
+          "text": "(I) Eigen antwoord. Voorbeeld bij \"een even aantal symbolen\": twee toestanden, even (begintoestand, ring) en oneven. Zowel a als b brengt je naar de andere toestand. Controleer: een begintoestand, minstens één ring, per toestand per symbool precies één pijl, en de testwoorden kloppen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.4 Een automaat programmeren in Python"
+        },
+        {
+          "kind": "added",
+          "text": "B3.4 Van automaat naar programma"
+        }
+      ],
+      "path": "/les/B3.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/les/B3.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.2 Een automaat tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.2 Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.4 Een automaat programmeren in Python"
+        },
+        {
+          "kind": "added",
+          "text": "B3.4 Van automaat naar programma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's."
+        },
+        {
+          "kind": "removed",
+          "text": "Per leerling: het werkblad met de figuren. Deel het pas uit bij slide 12: bovenaan staat wat een eindtoestand is."
+        },
+        {
+          "kind": "removed",
+          "text": "Per leerling: een wisbordje met stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad met de figuren, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Wat is 7 % 2?\" (uit D1.4, rekenen met de rest) Eén, de rest. \"Even of oneven\" is straks het geheugen van de automaat."
+        },
+        {
+          "kind": "removed",
+          "text": "Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "added",
+          "text": "\"Wat is 7 % 2?\" (D1.4) Eén, de rest. \"Even of oneven\" is straks het geheugen van de automaat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Op slide 8 (baaba) zegt de klas vanaf klik 2 de toestand voordat je klikt. Zeg erbij dat je tussendoor in even was, en dat dat niet telt. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Klik Wat je zegt (baab)"
+        },
+        {
+          "kind": "added",
+          "text": "1 \"Vinger op even. B. De lus met b: ik blijf op even.\""
+        },
+        {
+          "kind": "added",
+          "text": "2 \"A. Naar oneven.\""
+        },
+        {
+          "kind": "added",
+          "text": "3 \"A. Terug naar even.\""
+        },
+        {
+          "kind": "added",
+          "text": "4 \"B. Lus, even. Het woord is op. Ik sta in even, en dat is een eindtoestand: de automaat accepteert het woord.\""
+        },
+        {
+          "kind": "added",
+          "text": "Op slide 8 (baaba) zegt de klas vanaf klik 2 de toestand voordat je klikt. Aan het eind: \"Het woord is op. Ik sta in oneven. Dat is geen eindtoestand: de automaat wijst het woord af.\" Zeg erbij dat je tussendoor in even was, en dat dat niet telt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 13 Precies één a: welke toestand krijgt de ring? B (een) 3 Doe samen de eerste twee rijen van opdracht 4a, met de vinger op de tekening"
+        },
+        {
+          "kind": "added",
+          "text": "3 13 Precies één a: welke toestand krijgt de ring? B (een) 3 Opdracht 1e klassikaal, dan opnieuw"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1411 min Begin pas als moment 2 en 3 goed gingen; doe anders eerst samen de eerste twee rijen van opdracht 4a. Geen computer nodig."
+        },
+        {
+          "kind": "removed",
+          "text": "Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1411 min Begin pas als moment 2 en 3 goed gingen; doe anders eerst opdracht 1e klassikaal. Geen computer nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vast? Hint, dan je buur, dan ik."
+        },
+        {
+          "kind": "removed",
+          "text": "Lastig? Maak opdracht 1 af. Klaar? Opdracht 6. Thuis vwo: 2 en 4."
+        },
+        {
+          "kind": "added",
+          "text": "Vast? Eerst je buur, dan ik."
+        },
+        {
+          "kind": "added",
+          "text": "Lastig? Maak opdracht 1 af. Klaar? Maak opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: vwo ongeveer 8 minuten (opdracht 2 en 4), havo geen. Wie bij moment 2 of 3 onder de 80% zat, maakt eerst met jou opdracht 1 af. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 1 en 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: vwo ongeveer 8 minuten (opdracht 2 en 4). Wie bij moment 2 of 3 onder de 80% zat, maakt eerst met jou opdracht 1 af. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 1 en 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een andere automaat heeft de toestanden uit, zacht en fel. Hij zegt ja als de lamp brandt. Welke toestanden krijgen een ring? (doel 3; zacht en fel)"
+        },
+        {
+          "kind": "added",
+          "text": "Een lamp (uit, zacht, fel) moet ja zeggen als hij brandt. Welke toestanden krijgen een ring? (doel 3; zacht en fel)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.4 Een automaat programmeren in Python"
+        },
+        {
+          "kind": "added",
+          "text": "B3.4 Van automaat naar programma"
+        }
+      ],
+      "path": "/les/B3.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.2 Een automaat tekenen en lezen"
+        },
+        {
+          "kind": "added",
+          "text": "B3.2 Eindige automaten tekenen en lezen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.4 Een automaat programmeren in Python"
+        },
+        {
+          "kind": "added",
+          "text": "B3.4 Van automaat naar programma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's."
+        },
+        {
+          "kind": "removed",
+          "text": "Per leerling: het werkblad met de figuren. Deel het pas uit bij slide 12: bovenaan staat wat een eindtoestand is."
+        },
+        {
+          "kind": "removed",
+          "text": "Per leerling: een wisbordje met stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad met de figuren, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Wat is 7 % 2?\" (uit D1.4, rekenen met de rest) Eén, de rest. \"Even of oneven\" is straks het geheugen van de automaat."
+        },
+        {
+          "kind": "removed",
+          "text": "Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na."
+        },
+        {
+          "kind": "added",
+          "text": "\"Wat is 7 % 2?\" (D1.4) Eén, de rest. \"Even of oneven\" is straks het geheugen van de automaat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Op slide 8 (baaba) zegt de klas vanaf klik 2 de toestand voordat je klikt. Zeg erbij dat je tussendoor in even was, en dat dat niet telt. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Klik Wat je zegt (baab)"
+        },
+        {
+          "kind": "added",
+          "text": "1 \"Vinger op even. B. De lus met b: ik blijf op even.\""
+        },
+        {
+          "kind": "added",
+          "text": "2 \"A. Naar oneven.\""
+        },
+        {
+          "kind": "added",
+          "text": "3 \"A. Terug naar even.\""
+        },
+        {
+          "kind": "added",
+          "text": "4 \"B. Lus, even. Het woord is op. Ik sta in even, en dat is een eindtoestand: de automaat accepteert het woord.\""
+        },
+        {
+          "kind": "added",
+          "text": "Op slide 8 (baaba) zegt de klas vanaf klik 2 de toestand voordat je klikt. Aan het eind: \"Het woord is op. Ik sta in oneven. Dat is geen eindtoestand: de automaat wijst het woord af.\" Zeg erbij dat je tussendoor in even was, en dat dat niet telt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 13 Precies één a: welke toestand krijgt de ring? B (een) 3 Doe samen de eerste twee rijen van opdracht 4a, met de vinger op de tekening"
+        },
+        {
+          "kind": "added",
+          "text": "3 13 Precies één a: welke toestand krijgt de ring? B (een) 3 Opdracht 1e klassikaal, dan opnieuw"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1411 min Begin pas als moment 2 en 3 goed gingen; doe anders eerst samen de eerste twee rijen van opdracht 4a. Geen computer nodig."
+        },
+        {
+          "kind": "removed",
+          "text": "Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1411 min Begin pas als moment 2 en 3 goed gingen; doe anders eerst opdracht 1e klassikaal. Geen computer nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vast? Hint, dan je buur, dan ik."
+        },
+        {
+          "kind": "removed",
+          "text": "Lastig? Maak opdracht 1 af. Klaar? Opdracht 6. Thuis vwo: 2 en 4."
+        },
+        {
+          "kind": "added",
+          "text": "Vast? Eerst je buur, dan ik."
+        },
+        {
+          "kind": "added",
+          "text": "Lastig? Maak opdracht 1 af. Klaar? Maak opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: vwo ongeveer 8 minuten (opdracht 2 en 4), havo geen. Wie bij moment 2 of 3 onder de 80% zat, maakt eerst met jou opdracht 1 af. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 1 en 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: vwo ongeveer 8 minuten (opdracht 2 en 4). Wie bij moment 2 of 3 onder de 80% zat, maakt eerst met jou opdracht 1 af. Vraag tijdens het rondlopen \"Wat is je volgende stap?\" (opdracht 1 en 2) of \"Hoe controleer je dat?\" (opdracht 3 en 4)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een andere automaat heeft de toestanden uit, zacht en fel. Hij zegt ja als de lamp brandt. Welke toestanden krijgen een ring? (doel 3; zacht en fel)"
+        },
+        {
+          "kind": "added",
+          "text": "Een lamp (uit, zacht, fel) moet ja zeggen als hij brandt. Welke toestanden krijgen een ring? (doel 3; zacht en fel)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B3.4 Een automaat programmeren in Python"
+        },
+        {
+          "kind": "added",
+          "text": "B3.4 Van automaat naar programma"
+        }
+      ],
+      "path": "/les/B3.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
