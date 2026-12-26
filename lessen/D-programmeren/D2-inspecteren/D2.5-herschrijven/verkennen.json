@@ -161,7 +161,7 @@
               "s": "goed"
             }
           ],
-          "zeg": "Is tk getest bij 12? Nee. Eerst een randtest erbij: Ben van 12 is geen kind."
+          "zeg": "Stap 1: een randtest erbij. Is tk getest bij 12? Nee. Ben van 12 is geen kind."
         },
         {
           "code": "3|«def is_kind(leeftijd):»\n4|«    return leeftijd < 12»\n5|\n6|def prijs(leeftijd, heeft_pas):\n7|    bedrag = 6\n8|    if leeftijd < 12:\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if p[\"leeftijd\"] < 12:\n~|    ...\n37|    for persoon in groep:\n38|        if persoon[\"leeftijd\"] < 12:",
@@ -183,7 +183,7 @@
               "s": "goed"
             }
           ],
-          "zeg": "Stap 1: de functie is_kind, met twee tests. Nog niemand roept hem aan."
+          "zeg": "Stap 2: de functie is_kind, met twee tests. Nog niemand roept hem aan."
         },
         {
           "code": "3|def is_kind(leeftijd):\n4|    return leeftijd < 12\n5|\n6|def prijs(leeftijd, heeft_pas):\n7|    bedrag = 6\n8|    if «is_kind(leeftijd)»:\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if p[\"leeftijd\"] < 12:\n~|    ...\n37|    for persoon in groep:\n38|        if persoon[\"leeftijd\"] < 12:",
@@ -205,7 +205,7 @@
               "s": "goed"
             }
           ],
-          "zeg": "Stap 2: alleen prijs. Alle tests: groen."
+          "zeg": "Stap 3: alleen prijs. Alle tests: groen."
         },
         {
           "code": "3|def is_kind(leeftijd):\n4|    return leeftijd < 12\n5|\n6|def prijs(leeftijd, heeft_pas):\n7|    bedrag = 6\n8|    if is_kind(leeftijd):\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if «is_kind(p[\"leeftijd\"])»:\n~|    ...\n37|    for persoon in groep:\n38|        if persoon[\"leeftijd\"] < 12:",
@@ -227,7 +227,7 @@
               "s": "goed"
             }
           ],
-          "zeg": "Stap 3: alleen tk. Alle tests: groen."
+          "zeg": "Stap 4: alleen tk. Alle tests: groen."
         },
         {
           "code": "3|def is_kind(leeftijd):\n4|    return leeftijd < 12\n5|\n6|def prijs(leeftijd, heeft_pas):\n7|    bedrag = 6\n8|    if is_kind(leeftijd):\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if is_kind(p[\"leeftijd\"]):\n~|    ...\n37|    for persoon in groep:\n38|        if «is_kind(persoon[\"leeftijd\"])»:",
@@ -249,7 +249,7 @@
               "s": "goed"
             }
           ],
-          "zeg": "Stap 4: de bon. Groen. De vraag staat nu op één plek."
+          "zeg": "Stap 5: de bon. Groen. De vraag staat nu op één plek."
         },
         {
           "code": "3|def is_kind(leeftijd):\n4|    return leeftijd < «13»\n5|\n6|def prijs(leeftijd, heeft_pas):\n7|    bedrag = 6\n8|    if is_kind(leeftijd):\n~|    ...\n26|def tk(groep):\n27|    n = 0\n28|    for p in groep:\n29|        if is_kind(p[\"leeftijd\"]):\n~|    ...\n37|    for persoon in groep:\n38|        if is_kind(persoon[\"leeftijd\"]):",

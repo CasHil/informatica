@@ -161,7 +161,7 @@ twaalf = [{"naam": "Ben", "leeftijd": 12, "pas": False}]
 assert tk(twaalf) == 0
 ```
 
-**b.** Stap 2 tot en met 5: maak de functie `is_kind(leeftijd)` met twee tests. Laat daarna regel 5, 26 en 35 de functie aanroepen, één regel per stap. De nummers zijn die van het werkblad.
+**b.** Stap 2 tot en met 5: zet de functie `is_kind(leeftijd)` boven `prijs` en schrijf er twee tests bij. Laat daarna `is_kind` aanroepen in `prijs` (regel 5), in `tk` (regel 26) en in `bon` (regel 35), één plek per stap. In je editor zijn de nummers opgeschoven: zoek op `< 12`.
 
 **c.** Stap 6 tot en met 8: doe hetzelfde met `is_senior`, zoals in opdracht 1.
 
@@ -197,6 +197,8 @@ Je werkt verder in je kopie. Na elke stap: alle tests.
 
 Op regel 18 en regel 41 staat precies hetzelfde stuk: `prijs(persoon["leeftijd"], persoon["pas"])`.
 
+Bewaar eerst een kopie van `zwembad2.py` en voer alle tests uit.
+
 **a.** Schrijf een functie `prijs_van(persoon)` die de prijs van één persoon teruggeeft.
 
 ............................................................................................
@@ -229,7 +231,7 @@ Neem je herschreven programma. Bouw nu de wens van het begin: kinderen tot 13 ja
 
 ## Opdracht 6: herschrijf je eigen programma (extra)
 
-Open je programma van het practicum. Zoek een stuk code dat op twee of meer plekken staat, en herschrijf het in stappen, met tests ervoor en erna. Houd een logboek bij zoals bij opdracht 2. Volgende les beoordeelt een ander tweetal je programma.
+Open je programma van het practicum. Zoek een stuk code dat op twee of meer plekken staat, en herschrijf het in stappen, met tests ervoor en erna. Houd een logboek bij zoals bij opdracht 2. Volgende les beoordeelt een ander tweetal je programma. Zet je nieuwe versie daarom op de computer op school.
 
 ## Hints
 

@@ -24,7 +24,7 @@ Aan het eind van de les kan de leerling:
 
 De doelen komen op slide 6, na de puzzel met de vier twaalven: de klas merkt eerst zelf dat dubbele code een wens gevaarlijk maakt.
 
-Vaste woorden: **herschrijven** is de code veranderen zonder het gedrag te veranderen (noem één keer "refactoren"). **Gedrag** is wat het programma doet bij elke invoer. **Dubbele code** is hetzelfde stuk code op meer plekken. Een **stap** is één kleine verandering waarna je alle tests uitvoert. **Terugdraaien** is de laatste stap ongedaan maken met Ctrl+Z. In D1.20 heette herschrijven "opknappen" en vergeleek de klas de uitvoer met het oog; nu zijn de tests het bewijs. Op de slides is een test die slaagt groen en een test die mislukt rood.
+Vaste woorden: **herschrijven** is de code veranderen zonder het gedrag te veranderen (noem één keer "refactoren"). **Gedrag** is wat het programma doet bij elke invoer. **Dubbele code** is hetzelfde stuk code op meer plekken. Een **stap** is één kleine verandering waarna je alle tests uitvoert. **Terugdraaien** is de laatste stap ongedaan maken met Ctrl+Z. In D1.20 heette herschrijven "opknappen" en vergeleek de klas de uitvoer met het oog; nu zijn de tests de controle. Op de slides is een test die slaagt groen en een test die mislukt rood.
 
 ## Lesverloop in één oogopslag
 
@@ -45,7 +45,7 @@ Vaste woorden: **herschrijven** is de code veranderen zonder het gedrag te veran
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 7 minuten, en de klas zegt bij klik 3, 4 en 5 "groen" of "rood".
 
-> **Loopt de les uit?** Laat op slide 4 de poging van Daan (klik 3) weg; die vraag komt terug in opdracht 3c. Is dat niet genoeg, vertel slide 11 in twee zinnen en kort het zelfstandig werken in tot 7 minuten; stap 6 tot en met 8 van opdracht 2 worden dan huiswerk. Sla controle 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat op slide 4 de poging van Daan (klik 3) weg; die vraag komt terug in opdracht 3c. Is dat niet genoeg, vertel slide 11 in twee zinnen en kort het zelfstandig werken in tot 7 minuten; havo maakt stap 6 tot en met 8 van opdracht 2 dan thuis, vwo maakt 4d thuis. Sla controle 4 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -81,7 +81,7 @@ Vraag daarna: "Hoe controleerde je dat bij leesbare code (D1.20)? En sinds de le
 - Klik: "Nu verander ik de code, maar het programma doet precies hetzelfde. Dat heet herschrijven. De tests verander ik niet; ze moeten na elke stap allemaal slagen."
 - "In D1.20 vergeleek je de uitvoer met je oog. Nu doet de computer dat, met alle tests tegelijk."
 
-**Verbinding:** herschrijven is het opknappen uit D1.20, met de tests uit D2.3 als bewijs. De wens uit D2.4 is het tegenovergestelde: daar verandert het gedrag wel.
+**Verbinding:** herschrijven is het opknappen uit D1.20, met de tests uit D2.3 als controle. De wens uit D2.4 is het tegenovergestelde: daar verandert het gedrag wel.
 
 ## Voordoen (hardop denken)
 
@@ -101,8 +101,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 8 | Welke verandering is herschrijven? | C (`tk` heet voortaan `tel_kinderen`) | 1 | Slide 7: bij elke optie "verandert er een test?" |
-| 1b | 8 | De kindergrens gaat van 12 naar 13. Is dat herschrijven, ja of nee? | Nee | 1 | Slide 7: de wens verandert het gedrag, dus een test verandert mee |
+| 1 | 8 | Welke verandering is herschrijven? | C (`tk` heet voortaan `tel_kinderen`) | 1 | Slide 7: bij elke optie "doet het programma daarna iets anders?" |
+| 1b | 8 | Iemand maakt van `< 12` in `tk`: `<= 12`. Alle tests slagen. Is dat herschrijven, ja of nee? | Nee | 1 | Slide 4, klik 2: ook daar was alles groen |
 | 2 | 10 | `prijs` gebruikt nu `is_kind`. Wat doe je nu? | B (alle tests uitvoeren) | 3 | Slide 9, klik 3 en 4 |
 | 2b | 10 | Je laat drie plekken tegelijk `is_kind` aanroepen en voert daarna de tests uit. Is dat één stap, ja of nee? | Nee | 3 | Slide 9: één plek per stap, daarna alle tests |
 | 3 | 12 | Na je vierde stap mislukt een test. Wat eerst? | C (de laatste stap terugdraaien) | 3 | Slide 11, klik 1 |
@@ -110,8 +110,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A of D: ziet elke verandering als herschrijven. Vraag: "Moet er een test veranderen?" B: het programma doet iets nieuws, dus het gedrag verandert.
-- Moment 1b, ja: de leerling denkt dat elke verandering van de code herschrijven is. Moment 2b, ja: de leerling denkt dat een stap alles tegelijk mag aanraken.
+- Moment 1, A of D: ziet elke verandering als herschrijven. Vraag: "Doet het programma daarna iets anders?" B: het programma doet iets nieuws, dus het gedrag verandert.
+- Moment 1b, ja: de leerling denkt dat groene tests bewijzen dat het gedrag gelijk is. Moment 2b, ja: de leerling denkt dat een stap alles tegelijk mag aanraken.
 - Moment 2, A: wil drie plekken tegelijk. C: dan staat de vraag er weer twee keer. D: ziet tests als iets wat in de weg zit.
 - Moment 3, A: vergeet dat het vóór de laatste stap groen was. B: de test heeft gelijk. D: dan stapelen de fouten op.
 - Moment 4, `is_senior(persoon)`: dezelfde fout als op slide 11. `is_senior >= 65`: ziet de functie als een getal.
@@ -127,11 +127,13 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 9 minuten.** Begin pas als moment 4 goed ging; schrijf anders regel 7 en 37 samen op het bord. De eerste twee minuten werkt iedereen alleen. Wie bij moment 4 fout zat, doet opdracht 2 met jou, eerst alleen `is_kind`.
 
+Dit moet in de les af. Havo: opdracht 2, stap 0 tot en met 5. Vwo: 4a tot en met 4c.
+
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
-| 2 | `is_kind` en `is_senior` invoeren, stap voor stap, met logboek | in de les | in de les |
-| 3 | Namen, constanten, en een getal met twee betekenissen | 3a tot en met 3c huiswerk | huiswerk |
-| 4 | Een dubbele aanroep, en wanneer je stopt | extra | 4a en 4b in de les, rest huiswerk |
+| 2 | `is_kind` en `is_senior` invoeren, stap voor stap, met logboek | in de les | huiswerk |
+| 3 | Namen, constanten, en een getal met twee betekenissen | 3a tot en met 3c huiswerk | 3c en 3d huiswerk |
+| 4 | Een dubbele aanroep, en wanneer je stopt | extra | in de les |
 | 5 | De wens in de herschreven versie | huiswerk | huiswerk |
 | 6 | Je eigen practicumprogramma herschrijven | extra | extra |
 
@@ -144,7 +146,7 @@ Loop eerst langs wie bij moment 4 `is_senior(persoon)` schreef. Vraag: "Was het 
 **Slide 15, 4 minuten.** Twee functies van een fietsverhuur met bijna dezelfde regels. Drie vragen op een briefje met naam, inleveren bij de deur.
 
 1. Welke verandering is herschrijven, en waarom? (a) De korting vanaf 7 dagen wordt 6 euro. (b) De bijna dubbele regels gaan naar één functie `huur(dagen, dagprijs)`. (doel 1: b, het gedrag en de tests blijven gelijk)
-2. Schrijf `huur(dagen, dagprijs)` en de nieuwe regel in `huur_fiets`. (doel 2: `huur` met `if dagen >= 7: return dagen * dagprijs - 5` en anders `return dagen * dagprijs`; in `huur_fiets` wordt het `return huur(dagen, 8)`)
+2. Bouw alleen (b): schrijf `huur`. Wat staat er daarna nog in `huur_fiets`? (doel 2: `huur` met `if dagen >= 7: return dagen * dagprijs - 5` en anders `return dagen * dagprijs`; in `huur_fiets` wordt het `return huur(dagen, 8)`)
 3. Drie stappen: `huur` maken, `huur_fiets` laten aanroepen, `huur_step` laten aanroepen. Wanneer voer je de tests uit? (doel 3: vóór de eerste stap en na elke stap)
 
 Is minder dan 80% goed bij vraag 3, begin de volgende les (D2.6) dan met de wisbordvraag: "Wanneer voer je de tests uit als je iets verandert?"
@@ -154,7 +156,7 @@ Is minder dan 80% goed bij vraag 3, begin de volgende les (D2.6) dan met de wisb
 ## Differentiatie havo/vwo
 
 - **Havo:** één stuk dubbele code naar een functie, met een logboek (opdracht 2). Namen en het getal met twee betekenissen (3a tot en met 3c) zijn huiswerk.
-- **Vwo:** daarna een dubbele aanroep met een dictionary (opdracht 4), en thuis de vraag wanneer herschrijven niets meer oplevert (4d).
+- **Vwo:** in de les een dubbele aanroep met een dictionary (opdracht 4), met de vraag wanneer herschrijven niets meer oplevert (4d). Thuis opdracht 2.
 - **Sneller klaar:** opdracht 6. Dat programma wordt volgende les door klasgenoten beoordeeld.
 - **Meer steun nodig:** bij opdracht 2 alleen `is_kind`, met de regels van slide 9 als voorbeeld.
 
