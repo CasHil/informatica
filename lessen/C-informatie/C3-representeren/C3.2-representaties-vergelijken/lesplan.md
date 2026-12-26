@@ -76,7 +76,7 @@ Goed: 12. Loop de rondes hardop na: 0, 3, 7, 12. Wie 5 noemt, kijkt alleen naar 
 
 1. Slide 3, 2 minuten: wat is `len(cijfers)`? Veel leerlingen schrijven 3. Zeg niet waarom.
 2. Slide 4, 2 minuten: één klik per regel. Bij klik 4 zegt de klas het zelf: "Het laatje Sam bestaat al." Vraag: "Hoe zorg je dat beide Sams blijven?" Laat twee of drie ideeën horen, zonder oordeel.
-3. Slide 5, 4 minuten: "Je zoekt de laatste leerling. Hoeveel kaarten bekijkt een lus, en hoeveel een dictionary?" De slide toont al een groepje van 4. Tweetallen voorspellen voor een school. Klik daarna door tot het land. Vraag: "Wat valt je op?"
+3. Slide 5, 4 minuten: "Je zoekt de laatste leerling. Hoeveel kaarten bekijkt een lus, en hoeveel een dictionary?" Vraag het eerst voor een groepje van 4, terwijl slide 4 nog staat. Open dan slide 5. Tweetallen voorspellen voor een school. Klik daarna door tot het land. Vraag: "Wat valt je op?"
 4. Slide 6, 1 minuut: een leerling zegt in eigen woorden wat er gebeurde.
 
 **Slide 8, 4 minuten.** Begin met de vraag van slide 4: "Hoe houd je twee Sams?" Met iets wat voor elke leerling anders is: een nummer. Vraag "Wat print dit?" en klik dan. Zeg: "Bij elke sleutel vraag ik me af: is hij voor elk ding anders?"
@@ -123,19 +123,19 @@ Wat een fout antwoord betekent:
 | Opdracht | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | Twee keer dezelfde sleutel | 2 | huiswerk | overslaan |
-| 3 | Kaarten tellen | 4 | a tot en met c in de les, d huiswerk | a en b in de les, c en d huiswerk |
+| 3 | Kaarten tellen | 4 | a tot en met c in de les, d huiswerk | c in de les, d huiswerk, a en b overslaan |
 | 4 | Kies en leg uit | 5 | a tot en met c in de les, d en e huiswerk | huiswerk |
 | 5 | Eén gegeven op vijftien kaarten | 7 | extra | a tot en met c in de les, d huiswerk |
 | 6 | Ontwerp een app | 10 | extra | extra |
 
-Huiswerk havo: 1, 3d, 4d en 4e, ongeveer 6 minuten. Huiswerk vwo: 3c, 3d, 4 en 5d, ongeveer 10 minuten. Wat niet af is, hoort er ook bij. Een computer is niet nodig. Vraag tijdens het rondlopen: "Welke van de drie vragen beslist hier?"
+Huiswerk havo: 1, 3d, 4d en 4e, ongeveer 6 minuten. Huiswerk vwo: 3d, 4 en 5d, ongeveer 10 minuten. Wie een controlevraag fout had, doet eerst de havo-route. Wat niet af is, hoort er ook bij. Een computer is niet nodig. Vraag tijdens het rondlopen: "Welke van de drie vragen beslist hier?"
 
 ## Afsluiting (exit-ticket)
 
 **Slide 16, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Waarom kies je het leerlingnummer als sleutel en niet de voornaam? (doel 1)
-2. Een lijst heeft 5000 kaarten. Hoeveel bekijkt de lus voor de laatste? (doel 2, antwoord: 5000)
+2. Je zoekt de laatste van 5000 kaarten. Hoeveel kaarten bekijkt de lus? (doel 2, antwoord: 5000)
 3. Kies een vorm voor een agenda met titel, datum en plaats, en geef één reden. (doel 3, antwoord: lijst van dictionaries)
 
 Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%, begin de volgende les dan met één extra opgave bij dat doel.
@@ -145,7 +145,7 @@ Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%,
 ## Differentiatie havo/vwo
 
 - **Havo:** opdracht 3 en 4: kaarten tellen, een sleutel kiezen en een vorm kiezen met de drie vragen.
-- **Vwo:** opdracht 3a en 3b, en opdracht 5. Dezelfde mentor op vijftien kaarten is vijftien keer aanpassen. Een tweede dictionary lost dat op, maar kost een opzoeking extra: elegantie tegenover efficiëntie, en een opstap naar C5 (tabellen).
+- **Vwo:** opdracht 3c en opdracht 5. Dezelfde mentor op vijftien kaarten is vijftien keer aanpassen. Een tweede dictionary lost dat op, maar kost een opzoeking extra: elegantie tegenover efficiëntie, en een opstap naar C5 (tabellen).
 - **Sneller klaar:** opdracht 6.
 - **Meer steun nodig:** doe opdracht 4a met de leerling samen.
 

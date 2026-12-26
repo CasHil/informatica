@@ -85,6 +85,7 @@ ONTDEKKEN (0:06 tot 0:08). Eén klik per regel. Bij klik 4 laat ik de klas het h
 De 7.5 is weg. Een sleutel kan maar één keer voorkomen. Dat kende de klas uit D1.16 als "een naam, een laatje", maar niet de gevolgen.
 Vraag: "Wat zou je kunnen doen zodat beide Sams blijven?" Laat twee of drie ideeën horen, niet beoordelen. Het antwoord komt bij stap 1.
 De klas let op wat er met de eerste Sam gebeurt. Een leerling verklaart: het laatje Sam bestond al.
+Voor ik naar slide 5 ga: "Je zoekt de laatste van 4 leerlingen. Hoeveel kaarten bekijkt een lus, en hoeveel een dictionary?"
 -->
 
 ---
@@ -216,7 +217,8 @@ Hoeveel kaarten bekijkt de lus?
 <!--
 CONTROLE 3 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed: C. De lus loopt langs alle kaarten tot en met de laatste.
-Wie A kiest, denkt aan de dictionary. Wie B kiest, neemt het gemiddelde (de helft). Het ergste geval is de laatste kaart. Wie D kiest, telt dubbel.
+Wie A kiest, denkt aan de dictionary. Wie B kiest, neemt het gemiddelde (de helft). We zoeken de laatste kaart, dus geen gemiddelde. Wie D kiest, telt dubbel.
+Vervolgvraag: "En als de naam er niet in staat?" Ook 2000: pas na de laatste kaart weet de lus dat.
 Minder dan 80% goed: slide 5, de klik op "een school", en de vraag: "Hoeveel kaarten bekijkt de lus daar?"
 -->
 
@@ -227,7 +229,7 @@ clicks: 3
 # Drie vragen kiezen de vorm
 
 <table>
-<thead><tr><th>De vraag</th><th>Lijst van dictionaries</th><th>Dictionary</th></tr></thead>
+<thead><tr><th>De vraag</th><th>Lijst van dictionaries</th><th>Eén dictionary voor allemaal</th></tr></thead>
 <tbody>
 <tr v-click><td>Meerdere gegevens per ding?</td><td>zoveel je wilt</td><td>één waarde per sleutel</td></tr>
 <tr v-click><td>Zoeken op een sleutel?</td><td>lus langs alle kaarten</td><td>direct</td></tr>
@@ -237,6 +239,7 @@ clicks: 3
 
 <!--
 UITLEG stap 3 en voordoen (0:27 tot 0:30). Eén klik per vraag. Eén nieuw idee: drie vragen stellen voordat je een vorm kiest.
+Zeg: "Een kaart is ook een dictionary. Hier bedoel ik één dictionary voor alle leerlingen samen, zoals van naam naar cijfer."
 Hardop met een voorbeeld, een webshop die de prijs bij een productcode opzoekt, duizenden keren per seconde: "Vraag 1: heb ik meer gegevens per ding nodig? Alleen de prijs. Een dictionary kan dat. Vraag 2: zoek ik op een sleutel? Ja, steeds, en snel. Dictionary. Vraag 3: is de productcode voor elk ding anders? Ja. Dan gaat het goed. Mijn keuze: dictionary."
 Dan het tegenvoorbeeld: "Een cijferlijst met naam, klas en cijfer, waarvan ik alle kaarten doorloop. Vraag 1: drie gegevens per ding. Een lijst van dictionaries."
 Niet in de tabel: een gewone lijst (die komt in opdracht 2a), tekstbestanden en twee lijsten (die komen in deze les niet terug).
@@ -281,6 +284,7 @@ a lijst, b dictionary, c lijst van dictionaries
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:37). Werkblad opdracht 2: bij elke situatie de vorm en een reden uit de drie vragen.
 Ik doe a voor: "Vraag 1: één gegeven per ding, een titel. Een volgorde: een lijst. Dubbele nummers? Mogen. Een dictionary kan dat niet, want twee dezelfde titels overschrijven elkaar."
+Zeg: "De volgorde telt, en dat mag je ook als reden opschrijven."
 Wij doen b: de klas zegt de drie vragen mee. Dictionary, want opzoeken op naam.
 Jij doet c alleen. Wisbordje: één vorm, tegelijk omhoog. Klik. Goed: lijst van dictionaries (drie gegevens per ding, en alle kaarten doorlopen).
 Wie dictionary schrijft, ziet de drie gegevens niet: er is maar één waarde per sleutel. Minder dan 80% goed: opdracht 2c samen, dan pas zelfstandig.
@@ -291,7 +295,7 @@ Wie dictionary schrijft, ziet de drie gegevens niet: er is maar één waarde per
 # Nu jij: werk alleen verder
 
 - Havo: 3a–c, 4a–c. Thuis: 1, 3d, 4de
-- Vwo: 3ab, 5a–c. Thuis: 3cd, 4, 5d
+- Vwo: 3c, 5a–c. Thuis: 3d, 4, 5d
 - Eerst 2 minuten alleen
 - Klaar? Opdracht 6
 
@@ -300,8 +304,8 @@ Wie dictionary schrijft, ziet de drie gegevens niet: er is maar één waarde per
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de instructie hardop: wat, hoe, hoe lang (de timer), hulp, en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
-Tijdsindeling: havo doet 3a tot en met c (4 minuten) en 4a tot en met c (5 minuten). Vwo doet 3a en 3b (2 minuten) en 5a tot en met c (7 minuten). Alles op papier. Wat niet af is, is ook huiswerk.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Tijdsindeling: havo doet 3a tot en met c (4 minuten) en 4a tot en met c (5 minuten). Vwo doet 3c (2 minuten) en 5a tot en met c (7 minuten). Alles op papier. Wat niet af is, is ook huiswerk.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie een controlevraag fout had, doet eerst de havo-route.
 -->
 
 ---
@@ -309,7 +313,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 # Schrijf je antwoorden op een briefje
 
 1. Waarom kies je het leerlingnummer en niet de voornaam als sleutel?
-2. Een lijst heeft 5000 kaarten. Hoeveel bekijkt de lus voor de laatste?
+2. Je zoekt de laatste van 5000 kaarten. Hoeveel kaarten bekijkt de lus?
 3. Kies een vorm voor een agenda met titel, datum en plaats, en geef één reden.
 
 <!--

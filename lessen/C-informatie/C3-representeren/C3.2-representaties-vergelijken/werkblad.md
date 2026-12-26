@@ -28,13 +28,15 @@ print(len(punten))
 
 > **Drie vragen om een vorm te kiezen.**
 >
-> 1. Heeft elk ding meer gegevens? Een lijst van dictionaries kan er zoveel bewaren als je wilt. Een dictionary heeft één waarde per sleutel.
+> 1. Heeft elk ding meer gegevens? Kies een lijst van dictionaries: elk ding krijgt een eigen kaart. Een dictionary van naam naar cijfer bewaart per naam één waarde.
 > 2. Zoek je op een sleutel? Een dictionary pakt direct het goede laatje. Een lus loopt alle kaarten langs.
 > 3. Kunnen twee dingen dezelfde sleutel hebben? In een lijst van dictionaries is dat geen probleem. In een dictionary overschrijft de laatste de eerste.
+>
+> Heeft elk ding maar één gegeven en telt de volgorde? Dan is een gewone lijst genoeg.
 
 ## Opdracht 2: welke vorm past?
 
-Kies bij elke situatie een vorm: lijst, dictionary of lijst van dictionaries. Schrijf bij de reden het nummer van een van de drie vragen, met een paar woorden erbij.
+Kies bij elke situatie een vorm: lijst, dictionary of lijst van dictionaries. Schrijf bij de reden het nummer van een van de drie vragen, met een paar woorden erbij. Of schrijf: "de volgorde telt".
 
 | situatie | vorm | reden |
 | --- | --- | --- |
@@ -68,7 +70,7 @@ Je zoekt de laatste leerling. De lus loopt langs alle kaarten, de dictionary ope
 
 ## Opdracht 4: kies en leg uit
 
-Kies bij elke situatie een vorm. Schrijf bij de reden het nummer van een van de drie vragen, met een paar woorden erbij.
+Kies bij elke situatie een vorm. Schrijf bij de reden het nummer van een van de drie vragen, met een paar woorden erbij. Of schrijf: "de volgorde telt".
 
 | situatie | vorm | reden |
 | --- | --- | --- |
@@ -99,7 +101,7 @@ Een school bewaart de leerlingen als lijst van dictionaries. Elke kaart heeft `"
 
 ................................................................................
 
-**d.** Een lus langs een miljoen kaarten duurt ongeveer 50 milliseconden. Een docent zoekt 2 000 leerlingen op, elke keer met de lus. Hoe lang is de computer daarmee bezig? Eén keer opzoeken in een dictionary duurt minder dan 1 microseconde (een miljoenste seconde). Hoelang duurt het dan hoogstens met een dictionary?
+**d.** Een lus langs een miljoen kaarten duurt ongeveer 50 milliseconden. Een programma zoekt 2 000 keer in die lijst, elke keer met de lus. Hoe lang is de computer daarmee bezig? Eén keer opzoeken in een dictionary duurt minder dan 1 microseconde (een miljoenste seconde). Hoelang duurt het dan hoogstens met een dictionary?
 
 ................................................................................
 
