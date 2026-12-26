@@ -1,4 +1,4 @@
-# Lesplan B1.7: Efficiëntie: stappen tellen
+# Lesplan B1.7: Efficiëntie: hoeveel stappen kost een algoritme?
 
 Van drie onbekende algoritmen zie je alleen hoeveel stappen ze doen bij steeds langere lijsten. Wat staat er in de volgende kolom? De leerlingen merken dat je alleen hoeft te kijken wat er bij een verdubbeling gebeurt: één stap erbij, twee keer zoveel of vier keer zoveel. Daarmee voorspellen ze welk algoritme het bij een grote lijst wint, op welke computer het ook draait.
 
@@ -10,17 +10,17 @@ Van drie onbekende algoritmen zie je alleen hoeveel stappen ze doen bij steeds l
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | B1.6 Verdeel en heers: merge sort |
-| **Volgende les** | B1.8 Correctheid: klopt het altijd? |
+| **Vorige les** | B1.6 Merge sort: een snelle manier om te sorteren |
+| **Volgende les** | B1.8 Klopt een algoritme altijd? |
 | **Voorkennis** | lineair zoeken kost in het ergste geval n vergelijkingen (B1.2); binair zoeken kost ⌊log₂ n⌋ + 1 vergelijkingen, één erbij als de lijst twee keer zo lang wordt (B1.3; de formule alleen vwo); selection sort doet 7 + 6 + … + 1 = 28 vergelijkingen bij 8 getallen, en insertion sort in het ergste geval ook (B1.5); beste en ergste geval (B1.2, B1.5); merge sort doet er bij 8 getallen hoogstens 17 (B1.6). Voor het huiswerk: een programma uitvoeren en `random.shuffle` (D1.21), `return` met een waarde (D1.11). Vwo, opdracht 6b: recursie (D1.28) en de recursieve merge sort (B1.6, opdracht 4) |
 
-Woorden in deze les: **n** (het aantal getallen), **stap** (één vergelijking), **verdubbelproef** (maak n twee keer zo groot en kijk wat het aantal stappen doet), **lineair** (× 2) en **kwadratisch** (× 4). De groei van binair zoeken heet voor havo "zoals binair zoeken"; vwo hoort ook logaritmisch. Geen O-notatie voor havo en geen exponentiële groei (B1.10).
+Woorden in deze les: **n** (het aantal getallen), **stap** (één vergelijking), **verdubbelproef** (maak n twee keer zo groot en kijk wat het aantal stappen doet), **lineair** (× 2) en **kwadratisch** (× 4). De groei van binair zoeken heet voor havo "zoals binair zoeken"; vwo hoort ook logaritmisch. Geen O-notatie voor havo en geen exponentiële groei: die komt in B1.10, over hoe snel het werk kan exploderen.
 
 ## Leerdoelen
 
 Aan het eind van de les kan de leerling:
 
-1. voor lineair zoeken, binair zoeken en selection sort het aantal stappen bij n, 2n, 4n en 8n **invullen** door te verdubbelen (toepassen). Je laat het zien door de verdubbeltabel van opdracht 1 af te maken.
+1. voor lineair zoeken, binair zoeken en insertion sort (ergste geval) het aantal stappen bij n, 2n, 4n en 8n **invullen** door te verdubbelen (toepassen). Je laat het zien door de verdubbeltabel van opdracht 1 af te maken.
 2. met een verdubbelproef **uitleggen** hoe een aantal stappen groeit (+ 1, × 2 of × 4) en waarom selection sort vier keer zoveel werk doet (begrijpen). Je laat het zien door de groei te noemen met een reden in één zin.
 3. met een tabel of groeigrafiek **voorspellen** welk van twee algoritmen bij grote n het minste werk doet (toepassen). Je laat het zien door beide rijen te verdubbelen tot de ene de andere inhaalt.
 
@@ -82,12 +82,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slide 9, 5 minuten.** Beide assen lopen tot 1000. Vraag voor elke klik: "Waar gaat deze lijn heen? Wijs maar aan."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Binair zoeken: bij 1000 getallen 10 vergelijkingen. Zo plat dat je hem bijna niet ziet." |
-| 2 | "Lineair zoeken: een rechte lijn, bij 1000 getallen 1000." |
-| 3 | Eerst voorspellen. "Selection sort: bij 45 getallen 990, bij 46 al 1035. Uit beeld." |
-| 4 | "Bij n = 1000 moet de grafiek 500 keer zo hoog zijn om selection sort te laten zien." |
+De zinnen per klik staan in de notities.
 
 Een leerling legt na klik 3 uit waarom selection sort uit beeld verdwijnt. Slotzin: "Een snellere computer schuift de lijn een beetje, maar verandert de vorm niet."
 
@@ -97,13 +92,7 @@ Een leerling legt na klik 3 uit waarom selection sort uit beeld verdwijnt. Slotz
 
 **Slide 7, 6 minuten.** Vraag eerst: "B is twee keer zoveel, dat snap je wel. Maar waarom is A vier keer zoveel?" De klas let op de breedte en de hoogte van de driehoek.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Elke stip is één vergelijking, elke rij één ronde. Bij 8 getallen: 7, 6, 5 … samen 28." |
-| 1 | "Nu 16 getallen. Twee keer zo breed, en twee keer zoveel rondes, dus twee keer zo hoog. Samen 120." |
-| 2 | "Onderin zit precies de driehoek van 8: 28 stippen." |
-| 3 | "Rechtsboven zit er nog een. Weer 28." |
-| 4 | "In het midden een vierkant van 8 bij 8: 64, ruim twee driehoeken. Samen ongeveer vier." |
+De zinnen per klik staan in de notities.
 
 Een leerling legt uit waarom het vier keer zoveel is. Geef daarna de namen: "Wordt het vier keer zoveel als n twee keer zo groot wordt, dan groeit het **kwadratisch**, zoals de oppervlakte van een vierkant. Twee keer zoveel heet **lineair**." Tegen vwo: "28 is 8 × 7 / 2. In het algemeen is het n(n − 1)/2: ongeveer de helft van n²."
 
@@ -129,7 +118,7 @@ Wat een fout antwoord betekent:
 - Moment 3b, ja: de leerling denkt dat elke groei die sneller is dan één erbij kwadratisch is.
 - Moment 2, C: kijkt naar de verschillen (+ 50, + 100) in plaats van te delen. A: ziet alleen dat er iets bij komt. D: denkt dat je een formule nodig hebt.
 - Moment 3, rond 39 600: × 2 in plaats van × 4. Rond 4953: + 1, zoals binair zoeken.
-- Moment 4, B: kijkt alleen naar het begin. Schrijf uit: K 100, 200, 400, 800; L 30, 120, 480, 1920. C of D: denkt dat het van de computer afhangt; terug naar slide 6.
+- Moment 4, B: kijkt alleen naar het begin. Schrijf uit: K 100, 200, 400, 800; L 30, 120, 480, 1920. C: heeft de rijen niet uitgerekend. D: denkt dat het van de computer afhangt; terug naar slide 6.
 
 **Slide 11, 6 minuten: werkblad opdracht 1.** Een verdubbeltabel voor n = 100 tot en met 800.
 
@@ -145,14 +134,14 @@ De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op 
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
-| 2 | Drie rijen: welke groei? | in de les | in de les |
-| 3 | Een miljoen getallen: hoe lang duurt het? | a tot en met d in de les, e en f thuis | thuis |
+| 2 | Drie rijen: welke groei, en waarom × 4? | a en b in de les, c thuis | thuis |
+| 3 | Een miljoen getallen: hoe lang duurt het? | b tot en met d in de les, e en f thuis | c tot en met f in de les |
 | 4 | P en Q: wie haalt wie in? | a en b in de les | in de les |
-| 5 | Formules en de O-notatie | overslaan | in de les |
+| 5 | Formules en de O-notatie | overslaan | thuis |
 | 6 | `verdubbelproef.py` uitvoeren, merge sort toevoegen | a thuis | thuis |
 | 7 | Seconden meten | extra | extra |
 
-Opdracht 6a begint met een voorspelling: de leerling schrijft op hoeveel keer zo groot het aantal bij selection sort wordt en vergelijkt dat daarna met de uitvoer. Huiswerk: havo ongeveer 20 minuten, vwo ongeveer 30 minuten. Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 2. Loop eerst langs wie bij moment 4 B koos, en vraag "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4).
+Opdracht 6a begint met een voorspelling: de leerling schrijft op hoeveel keer zo groot het aantal bij selection sort wordt en vergelijkt dat daarna met de uitvoer. Huiswerk: havo opdracht 2c, 3e, 3f en 6a (ongeveer 25 minuten), vwo opdracht 2, 5 en 6 (ongeveer 33 minuten), en wat niet af is. 3a is een voorbeeld. Wie thuis geen computer heeft, maakt opdracht 6 op school. Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 2a. Loop eerst langs wie bij moment 4 B koos, en vraag "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -188,7 +177,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 K … %, L … %. Wie
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
+- Per leerling een wisbordje, een stift, een rekenmachine en een briefje voor het exit-ticket.
 - [`verdubbelproef.py`](verdubbelproef.py) voor opdracht 6, vooraf klaargezet in de digitale leeromgeving. Het draait in elke Python 3-omgeving, bijvoorbeeld Thonny, binnen een paar seconden.
-- Een paar laptops met Python voor wie eerder klaar is (opdracht 7).
+- Twee of drie laptops met Python en `verdubbelproef.py` voor wie eerder klaar is (opdracht 7).
 - Slide 3, 7 en 9 zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld.

@@ -1,4 +1,4 @@
-# Antwoorden B1.7: Efficiëntie: stappen tellen
+# Antwoorden B1.7: Efficiëntie: hoeveel stappen kost een algoritme?
 
 Alle getallen zijn nagerekend met Python 3.13 (`verdubbelproef.py`, dat je bij deze les downloadt, en een telversie van merge sort).
 
@@ -28,9 +28,11 @@ Veelgemaakte fouten: × 2 gebruiken bij insertion sort (39 600 bij n = 800), en 
 
 **b.** (T1) P groeit zoals binair zoeken (+ 1), Q groeit kwadratisch (× 4), R groeit lineair (× 2).
 
+**c.** (T2) Er zijn twee keer zoveel rondes, en elke ronde is twee keer zo lang: 2 × 2 = 4.
+
 ## Opdracht 3
 
-**a.** (T1) 1 000 000 / 1 000 000 000 = 0,001 seconde (een duizendste seconde).
+**a.** Voorbeeld op het werkblad: 0,001 seconde (een duizendste seconde).
 
 **b.** (T1) 20 / 1 000 000 000 = 0,000 000 02 seconde. Onmerkbaar.
 
@@ -106,6 +108,8 @@ Uitvoer van merge sort in een proef (de getallen verschillen per keer een beetje
 **b.** (T2) Steeds ongeveer × 4. Bij kleine n schommelt het meer, bijvoorbeeld tussen 3,5 en 8.
 
 **c.** (T2) De seconden van een klasgenoot zijn anders, maar de verhouding is ook ongeveer 4. Daarom tellen we stappen: die schommelen niet.
+
+**d.** (I) Selection sort niet: het doet bij elke lijst van n getallen n(n − 1)/2 vergelijkingen, ook als de lijst al gesorteerd is. Insertion sort wel: bij een gesorteerde lijst doet het er maar n − 1.
 
 ## Exit-ticket
 

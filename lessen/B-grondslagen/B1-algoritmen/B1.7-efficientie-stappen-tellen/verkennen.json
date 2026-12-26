@@ -3,7 +3,7 @@
     "component": "Verdubbeltabel",
     "slug": "verdubbelen-en-het-aantal-stappen",
     "titel": "Verdubbelen en het aantal stappen",
-    "intro": "Drie onbekende algoritmen A, B en C. De tabel toont hun stappen in het ergste geval bij n = 10, 20, 40 en 80. Voorspel de kolom n = 160 en ga dan met **Volgende** door de stappen.",
+    "intro": "Wat gebeurt er met de stappen als n verdubbelt? Je ziet drie algoritmen A, B en C. Voorspel de kolom n = 160 en klik op **Start**.",
     "begrippen": [
       {
         "term": "n",
@@ -34,7 +34,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel wat er bij n = 160 staat, voor A, B en C. Klik daarna op **Volgende**.",
+        "vraag": "Voorspel wat er bij n = 160 staat, voor A, B en C. Klik daarna op **Start**.",
         "antwoord": "A: 12 720. B: 160. C: 8."
       },
       {
@@ -56,7 +56,7 @@
     "component": "Driehoek",
     "slug": "vergelijkingen-als-driehoek",
     "titel": "Vergelijkingen als driehoek",
-    "intro": "Elke stip is één vergelijking van selection sort, elke rij één ronde. Links staat de driehoek voor n = 8, rechts voor n = 16. Ga met **Volgende** door de stappen en kijk hoe de grote driehoek in stukken valt.",
+    "intro": "Hoeveel meer werk geven twee keer zoveel kaarten? Elke stip is één vergelijking van selection sort. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Selection sort",
@@ -91,7 +91,7 @@
     "component": "Groeigrafiek",
     "slug": "groei-van-het-aantal-stappen",
     "titel": "Groei van het aantal stappen",
-    "intro": "Horizontaal staat n, het aantal getallen. Verticaal staat het aantal vergelijkingen in het ergste geval. Ga met **Volgende** door de stappen: er komt steeds één algoritme bij.",
+    "intro": "Welk algoritme wint bij heel veel getallen? Opzij staat n, omhoog het aantal vergelijkingen. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "n",
