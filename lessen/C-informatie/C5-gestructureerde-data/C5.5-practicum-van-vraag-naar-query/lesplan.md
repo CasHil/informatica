@@ -7,7 +7,7 @@ Welke film is het populairst? Meet je kaartjes, omzet of sterren, dan wint er el
 | **Code** | C5.5 |
 | **Domein** | C Informatie, subdomein C5 Gestructureerde data (met C1 Doelstellingen) |
 | **Eindtermen** | C5 (een informatiebehoefte vertalen in een zoekopdracht), C1 (doelen van gegevensverwerking onderscheiden: terugvinden en samenvatten) |
-| **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (havo: niveau 1 tot 3; vwo: ook één vraag uit niveau 4) |
+| **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (havo: niveau 1 tot 3; vwo: begint met niveau 3 en 4) |
 | **Duur** | 50 minuten (practicumles: korte uitleg, dan 16 minuten werken; zie Lesverloop) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C5.4 SQL: tabellen combineren met JOIN |
@@ -26,7 +26,7 @@ De doelen komen pas op slide 6, na de ontdekking: de klas merkt eerst zelf dat �
 
 Aanname: de klas kent `SELECT`, `FROM`, `WHERE` (C5.2), `ORDER BY`, `COUNT(*)` en `GROUP BY` (C5.3) en `JOIN ... ON` (C5.4), en uit C1.1 de doelen terugvinden en samenvatten. `SUM`, `AVG` en `ROUND` staan in een kader op het werkblad; `LEFT JOIN`, `IS NULL` en `COUNT(DISTINCT ...)` staan als tip bij niveau 4 (vwo).
 
-**Inleveren.** De beoordeling staat achterop het werkblad. C5.6 neemt de werkbladen in de eerste minuut in. Nakijken met het rubric kost ongeveer 3 minuten per leerling.
+**Inleveren.** De beoordeling staat achterop het werkblad. C5.6 neemt de werkbladen in de eerste minuut in. Nakijken met het rubric kost ongeveer 3 minuten per leerling. Wil je een cijfer geven: 1 + 9 × punten / 24. Extra punten van vwo tellen mee, tot een 10.
 
 Woorden: **precieze vraag**, **controle** (een tweede manier om te zien dat het antwoord klopt), **doel** (terugvinden of samenvatten, uit C1).
 
@@ -123,20 +123,20 @@ Wat de foute antwoorden betekenen:
 
 Op slide 13 leg je het rubric uit: per vraag 0, 1 of 2 punten voor vraag, query, controle en doel. Het staat achterop het werkblad.
 
-De slide noemt de route: 1.2 of 1.3, dan 2.3, dan 3.1 of 3.2; vwo daarnaast een vraag uit niveau 4. Iedereen werkt alleen, de eerste twee minuten zonder hulp. Wie klaar is, maakt 5.1. Wie vastzit, leest een hint achter op het werkblad. Geef geen query, maar geef de vier vragen terug: "Welk woord staat na per?", "Waar staat dat gegeven?", "Hoe weet je dat het klopt?"
+De slide noemt de route: havo 1.2 of 1.3, dan 2.3, dan 3.1 of 3.2. Vwo begint met niveau 3 en 4, en doet niveau 1 en 2 thuis. Iedereen werkt alleen, de eerste twee minuten zonder hulp. Wie klaar is, maakt 5.1. Wie vastzit, leest een hint achter op het werkblad. Geef geen query, maar geef de vier vragen terug: "Welk woord staat na per?", "Waar staat dat gegeven?", "Hoe weet je dat het klopt?"
 
 | Vraag | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1.1, 2.1, 2.2 | vastzetting | Van vraag naar query, samen | samen | samen |
-| 1.2 of 1.3 | vastzetting | Eén tabel | in de les | in de les |
-| 2.3 | vastzetting | Drie tabellen tellen (Zaal Groen) | in de les | in de les |
-| 3.1 of 3.2 | verdieping | Drie of meer tabellen, of twee soorten tellingen | beginnen, thuis afmaken | beginnen, thuis afmaken |
-| 4.1, 4.2 of 4.3 | verdieping | Rijen zonder partner, of een gemiddelde | niet | thuis |
+| 1.2 of 1.3 | vastzetting | Eén tabel | in de les | thuis |
+| 2.3 | vastzetting | Drie tabellen tellen (Zaal Groen) | in de les | thuis |
+| 3.1 of 3.2 | verdieping | Drie of meer tabellen, of twee soorten tellingen | beginnen, thuis afmaken | in de les |
+| 4.1, 4.2 of 4.3 | verdieping | Rijen zonder partner, of een gemiddelde | niet | in de les |
 | 5.1 | synthese | De populairste film: kies wat je meet | extra | extra |
 
 Wie bij controle 2 of 3 fout zat, begint met jou aan 1.2. Vraag bij het rondlopen: "Wat is je volgende stap?" en "Hoe controleer je dat?". In 16 minuten halen de meesten twee vragen en het begin van de derde.
 
-**Huiswerk:** havo ongeveer 25 minuten (niveau 3 afmaken, alle vier de onderdelen invullen, alles controleren op de computer), vwo ongeveer 40 minuten (daarbij een vraag uit niveau 4). Zonder computer schrijft de leerling de query's op papier en controleert ze op school. Opdracht 3b is extra.
+**Huiswerk:** havo ongeveer 25 minuten (niveau 3 afmaken, alle vier de onderdelen invullen, alles controleren op de computer), vwo ongeveer 40 minuten (niveau 1 en 2, en afmaken van niveau 3 en 4). Zonder computer schrijft de leerling de query's op papier en controleert ze op school. Opdracht 3b is extra.
 
 ## Afsluiting (exit-ticket)
 
@@ -155,7 +155,7 @@ Na de les: vraag 1 goed … %. Vraag 2: vier tabellen … %, minder … %. Vraag
 ## Differentiatie havo/vwo
 
 - **Havo:** niveau 1 tot en met 3: één, twee en meer tabellen, `GROUP BY`, `ORDER BY`, `COUNT`. De controle en het doel tellen even zwaar als de query.
-- **Vwo:** daarnaast één vraag uit niveau 4: rijen die door een JOIN ontbreken (`LEFT JOIN` met `IS NULL`), of een gemiddelde met `COUNT(DISTINCT ...)`.
+- **Vwo:** begint met niveau 3 en 4. Niveau 4: rijen die door een JOIN ontbreken (`LEFT JOIN` met `IS NULL`), of een gemiddelde met `COUNT(DISTINCT ...)`.
 - **Sneller klaar:** 5.1.
 - **Meer steun nodig:** eerst 1.2 en 1.3 met de vier vragen; voor 2.3 de route op het bord.
 
@@ -178,5 +178,6 @@ Na de les: vraag 1 goed … %. Vraag 2: vier tabellen … %, minder … %. Vraag
 - `filmhuis.sql`: de database (SQLite, 5 tabellen, 1946 rijen).
 - `vraag.py` uit deze lesmap (het laadt `filmhuis.sql`). Zet beide in één map op de computers.
 - Per leerling een computer met Python 3.8 of nieuwer (of sqliteonline.com); start ze tijdens de begeleide inoefening.
+- Per leerling drie losse inleverbladen (vwo vier).
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Slide 4 en 9 zijn klikanimaties: je kunt terugklikken en naar de slide springen.

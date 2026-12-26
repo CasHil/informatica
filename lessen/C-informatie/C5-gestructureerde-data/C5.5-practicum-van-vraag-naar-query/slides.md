@@ -216,6 +216,7 @@ BEGELEIDE INOEFENING en CONTROLE 3 (0:22 tot 0:28). Werkblad vraag 1.1, 2.1 en 2
 1.1 ik doe (1 minuut): films langer dan twee uur. Ik stel de vier vragen hardop en schrijf de query op het bord.
 2.1 wij doen (2 minuten): hoeveel voorstellingen heeft elke zaal? Help wie twijfelt met een vraag: "Wat weet je nu al?" De klas zegt de regels voor; het resultaat is Blauw 30, Groen 6, Rood 20.
 2.2 jij doet (2 minuten): alleen, op papier of op de computer. Dan wisbordjes: hoeveel rijen? Dan klikken.
+Zie je ORDER BY datum AND tijd? Dat geeft geen foutmelding, maar het sorteert niet op datum en tijd. Het moet een komma zijn.
 Goed: B (9). Pixelpret heeft negen voorstellingen. Wie 3 zegt, telt de zalen; wie 12 zegt, de films; wie 56, alle voorstellingen: de WHERE ontbreekt.
 Minder dan 80% goed: 2.2 samen op het bord opbouwen met de vier vragen voor de klas losgaat.
 -->
@@ -243,14 +244,14 @@ Het doel is terugvinden (rijen laten zien) of samenvatten (tellen, optellen). Da
 
 # Nu jij: kies drie vragen en werk
 
-- Kies 1.2 of 1.3, dan 2.3
-- Daarna 3.1 of 3.2. Vwo: ook niveau 4
+- Havo: 1.2 of 1.3, 2.3, dan 3.1 of 3.2
+- Vwo: begin met niveau 3 en 4, de rest thuis
 - Alleen, eerste twee minuten zonder hulp
 - Vast? Lees een hint, dan je buur
 
 Klaar? Dan 5.1.
 
-Thuis: maak je vragen af. Vwo: ook je vraag uit niveau 4.
+Thuis: maak je vragen af. Vwo: niveau 1 en 2.
 
 <Timer :minuten="16" />
 
@@ -260,7 +261,7 @@ Ik zeg de zes punten: wat (de vragen per niveau), hoe (alleen, de eerste twee mi
 Wie bij controle 2 of 3 onder de balk zat, werkt eerst met mij aan 1.2. Daarna vraag ik "Wat is je volgende stap?" en "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Vragen die ik stel: "Welk woord staat na per?" "Waar staat dat gegeven?" "Hoe weet je dat het klopt?"
 Geef geen query. Geef de vier vragen terug. Een leerling die vastloopt op een foutmelding: lees hem samen voor; meestal is het een tabelnaam of ON-regel.
-In 16 minuten haalt de klas niveau 1, niveau 2 en het begin van niveau 3. Wat niet af is, is huiswerk: havo ongeveer 25 minuten, vwo ongeveer 40. Inleveren aan het begin van C5.6 (daar staat de eerste minuut voor).
+In 16 minuten haalt havo niveau 1, niveau 2 en het begin van niveau 3. Vwo werkt aan niveau 3 en 4. Wat niet af is, is huiswerk: havo ongeveer 25 minuten, vwo ongeveer 40. Inleveren aan het begin van C5.6 (daar staat de eerste minuut voor).
 -->
 
 ---

@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 Je werkt voor het filmhuis. De bedrijfsleider stelt vragen in gewone woorden. Jij maakt er een precieze vraag en een query van, en je laat zien dat het antwoord klopt.
 
-Je docent geeft je `filmhuis.sql` en `vraag.py`. Zet ze in één map en start `python3 vraag.py`. Of plak `filmhuis.sql` in het programma in de browser. Sluit een query af met een puntkomma. Cijfers schrijf je in SQL met een punt (7.5).
+Je docent geeft je `filmhuis.sql` en `vraag.py`. Zet ze in één map. Open `vraag.py` en start het programma. Typ je zoekopdracht achter `sql>` en eindig met een puntkomma. Druk op Enter. Of plak `filmhuis.sql` in het programma in de browser. Cijfers schrijf je in SQL met een punt (7.5).
 
 ## De tabellen
 
@@ -32,6 +32,8 @@ Van een kaartje naar een film loop je via de voorstelling: `kaartjes`, `voorstel
 > Daarna altijd: klopt het?
 
 > **Optellen en gemiddelde.** `SUM(kolom)` telt de waarden van een kolom op, per groep als je `GROUP BY` gebruikt. `AVG(kolom)` geeft het gemiddelde; `ROUND(AVG(kolom), 2)` rondt af op twee cijfers achter de komma. Voorbeeld: `SELECT SUM(prijs) FROM voorstellingen;` geeft de som van alle prijzen.
+>
+> `COUNT(*)` telt hoeveel rijen er zijn. `SUM(prijs)` telt de prijzen bij elkaar op. Hoeveel kaartjes: `COUNT`. Hoeveel euro: `SUM`.
 
 ## Opdracht 1: van vraag naar query
 
@@ -53,7 +55,7 @@ Welk woord staat na "per" of "elke"? ........ Dat komt bij `GROUP BY`.
 
 .......................................................................................................
 
-**2.2** Welke datum, tijd en zaal hebben de voorstellingen van Pixelpret? Schrijf de query, op volgorde van datum en tijd.
+**2.2** Welke datum, tijd en zaal hebben de voorstellingen van Pixelpret? Schrijf de query, op volgorde van datum en tijd. Sorteren op twee kolommen doe je met een komma: `ORDER BY kolom1, kolom2`.
 
 Welke tabellen heb je nodig? ........................ Hoeveel rijen verwacht je? ........
 
@@ -81,7 +83,7 @@ Wat "de meeste" of "het beste" betekent, mag je zelf kiezen. Schrijf wel op wat 
 
 **3.1** Welk genre trekt de meeste kaartjes? Toon per genre het aantal kaartjes, de meeste bovenaan.
 
-**3.2** De bedrijfsleider denkt: "In Utrecht wonen de meeste klanten, dus daar komen de meeste kaartjes vandaan." Zoek uit hoeveel klanten en hoeveel kaartjes elke woonplaats heeft. Klopt wat de bedrijfsleider denkt?
+**3.2** De bedrijfsleider denkt: "In Utrecht wonen de meeste klanten, dus daar komen de meeste kaartjes vandaan." Zoek uit hoeveel klanten en hoeveel kaartjes elke woonplaats heeft. Maak twee query's: één voor de klanten en één voor de kaartjes. Klopt wat de bedrijfsleider denkt?
 
 ### Niveau 4 (vwo): rijen die ontbreken
 
