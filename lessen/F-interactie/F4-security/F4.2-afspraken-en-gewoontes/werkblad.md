@@ -13,8 +13,8 @@ Dit zijn de zes afspraken uit de les, met de techniek die erbij hoort.
 | Wachtwoordmanager en tweestapsverificatie | Iedereen gebruikt ze, voor elk account | Tweestapsverificatie: iets wat je weet en iets wat je hebt |
 | Updatebeleid | Elke eerste maandag werken we alles bij | Updates dichten bekende zwakke plekken |
 | Vierogenprincipe | Een betaling gaat pas door als een tweede persoon meekijkt | Nieuw: een goedkeuringsstap, twee personen nodig |
-| Minste rechten | Iedereen krijgt alleen de rechten die hij nodig heeft | Nieuw: accounts met rollen |
-| Meldcultuur | Wie iets raars ziet, meldt het meteen, zonder straf | Nieuw: logbestanden, wie deed wat en wanneer |
+| Minste rechten | Iedereen krijgt alleen de rechten die hij nodig heeft | Nieuw: een eigen login per lid, met een rol |
+| Meldcultuur | Wie iets raars ziet, meldt het meteen, zonder straf | Nieuw: logbestanden, wie deed wat en wanneer (bij een eigen login per lid) |
 | Incidentplan | Eén A4 met wie wat doet bij een inbraak | Back-ups en versleuteling (uit eerdere lessen) |
 
 > **Vier vragen voor een goede afspraak.** 1. Is hij **concreet**: wie doet wat, en wanneer? 2. Is hij **makkelijker dan de omweg** (de makkelijke, maar onveilige weg)? 3. Steunt een **techniek** hem? 4. Mag je **melden zonder straf**?
@@ -29,19 +29,19 @@ Werk met je buurman of buurvrouw.
 
 ...........................................................................................
 
-**b.** Welke van de vier vragen haalt jullie afspraak nog niet?
+**b.** Op welke van de vier vragen is het antwoord voor jullie afspraak nog nee?
 
 ...........................................................................................
 
-## Opdracht 2: vijf afspraken voor het clubaccount
+## Opdracht 2: afspraken voor het clubaccount
 
 > **Zinsbouw (havo).** [Wie] doet [wat] [wanneer]. De techniek die dit steunt is [techniek]. Wie het vergeet of een fout maakt, meldt dat bij [wie], zonder straf.
 
-**a.** Schrijf vijf afspraken voor de Fotoclub. Kies ze uit de tabel bovenaan, of bedenk er zelf een. Havo gebruikt de zinsbouw, vwo schrijft in eigen woorden.
+**a.** Schrijf afspraken voor de Fotoclub: op havo vijf, op vwo drie. Kies ze uit de tabel bovenaan, of bedenk er zelf een. Havo gebruikt de zinsbouw, vwo schrijft in eigen woorden.
 
-**b.** Toets elke afspraak met de vier vragen. Schrijf in de laatste kolom de nummers van de vragen die hij haalt.
+**b.** Toets elke afspraak met de vier vragen. Schrijf in de laatste kolom bij welke vragen het antwoord ja is.
 
-| Nr | Afspraak (wie, wat, wanneer) | Techniek die hem steunt | Haalt vraag |
+| Nr | Afspraak (wie, wat, wanneer) | Techniek die hem steunt | Ja bij vraag |
 | --- | --- | --- | --- |
 | 1 | | | |
 | 2 | | | |
@@ -72,7 +72,7 @@ Vul bij elke afspraak de techniek in en wat er misgaat.
 
 **a.** Vul de tabel in. Gebruik de vier vragen.
 
-| Slechte afspraak | Welke vraag haalt hij niet? | Een betere afspraak |
+| Slechte afspraak | Bij welke vraag is het antwoord nee? | Een betere afspraak |
 | --- | --- | --- |
 | 1. "Iedereen moet voorzichtig zijn met het account." | | |
 | 2. "Wie een fout maakt, moet dat zelf aan de hele club uitleggen en krijgt een week geen toegang." | | |
@@ -106,7 +106,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Stel je voor dat jij iets raars ziet. Naar wie ga je dan, en wanneer?
 - **Opdracht 2, hint 1.** Kies eerst een rij uit de tabel. Welke persoon van de club doet het?
-- **Opdracht 2, hint 2.** Begin zo: "Daan ... elke eerste maandag ..."
+- **Opdracht 2, hint 2.** Begin met een naam en zet er een tijd bij, zoals: "Yara ... na elke clubavond ..."
 - **Opdracht 3, hint 1.** Stel je voor dat niemand de afspraak kent. Wat doen de leden dan?
 - **Opdracht 4, hint 1.** Leg elke slechte afspraak langs de vier vragen, één voor één.
-- **Opdracht 5, hint 1.** Wat moet als eerste stoppen: dat de ander er nog in kan.
+- **Opdracht 5, hint 1.** Stel je voor dat de vreemde er nu nog in kan. Wat doe je dan als eerste?

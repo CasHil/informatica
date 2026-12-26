@@ -29,11 +29,11 @@ Veelgemaakte fouten: "meld alles" (niet concreet), geen tijd, geen persoon, of "
 | Wachtwoordmanager en tweestapsverificatie | Tweestapsverificatie | Het clubwachtwoord staat alleen in de wachtwoordmanager van de club. Nieuwe leden regelen die op hun eerste avond. Tweestapsverificatie staat aan |
 | Updatebeleid | Updates dichten kwetsbaarheden | Daan werkt elke eerste maandag de apparaten en apps van de club bij |
 | Vierogenprincipe | Goedkeuringsstap | Een betaling van de club gaat pas door als Noor en Daan allebei akkoord geven |
-| Minste rechten | Rollen | Nieuwe leden kunnen foto's plaatsen, niet het account verwijderen. Alleen Noor voegt leden toe |
+| Minste rechten | Rollen | Elk lid krijgt een eigen login. Nieuwe leden kunnen foto's plaatsen, niet het account verwijderen. Alleen Noor voegt leden toe |
 | Meldcultuur | Logbestand | Wie iets raars ziet, meldt het dezelfde dag bij Noor, zonder straf |
 | Incidentplan | Back-up | Er hangt een A4 met wie wat doet bij een inbraak. Daan maakt elke maand een back-up |
 
-**b.** (T2) Elke voorbeeldafspraak hierboven haalt alle vier de vragen, als er een melding zonder straf bij staat. "Iedereen is voorzichtig" haalt vraag 1 niet. Een afspraak die nieuwe leden veel tijd kost, haalt vraag 2 niet.
+**b.** (T2) De voorbeelden halen vraag 1, 2 en 3. Vraag 4 halen ze pas als er "meldt dat bij ..., zonder straf" bij staat. "Iedereen is voorzichtig" haalt vraag 1 niet. Een afspraak die nieuwe leden veel tijd kost, haalt vraag 2 niet.
 
 **c.** en **d.** (I) (vwo) Voorbeelden:
 
