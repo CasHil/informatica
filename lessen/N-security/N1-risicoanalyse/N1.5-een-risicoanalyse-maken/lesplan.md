@@ -10,8 +10,8 @@ Zwemclub De Dolfijn heeft zes zorgen en geld voor twee oplossingen. Welke kies j
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N1.4 Kwetsbaarheden in mensen |
-| **Volgende les** | N2.1 Geheimschrift met één sleutel |
+| **Vorige les** | N1.4 Kwetsbare mensen: phishing en andere trucs |
+| **Volgende les** | N2.1 Versleutelen met één sleutel |
 | **Voorkennis** | uit N1.4: de kans op minstens één misser in een groep (1 − (1 − p)^n) en dat de kans bij mensen nooit nul is; uit N1.1: kwetsbaarheid en bedreiging; uit N1.2: het belang als schade bij uitval met hoog, midden of laag en een reden, en dat dit een schatting is; uit N1.3 en N1.4: technische en menselijke kwetsbaarheden en de drie soorten fouten (alleen als bron van de zorgen); uit E2.3 en F4: de maatregelen (back-up, tweede stap, versleuteling, stop-controleer-meld); een lijst van dictionaries en een functie met `return` (D1.11, D1.17, alleen opdracht 6) |
 
 **Aansluiting.** N1.1 gaf bedreiging en kwetsbaarheid, N1.2 het belang als schade bij uitval: dat wordt hier het gevolg, nu met een cijfer van 1 tot 3. De zorgen van de zwemclub mengen techniek (D, de website) uit N1.3 en mensen (A, E, F) uit N1.4. Let op het woord kans: in N1.4 was het een percentage per persoon, hier een cijfer voor hoe vaak iets per jaar in de club gebeurt.
@@ -87,7 +87,7 @@ Het langste stuk uitleg achter elkaar is 5 minuten: het voordoen op slide 11, wa
 
 Laat een leerling na klik 4 uitleggen waarom een grote kans met een klein gevolg iets anders is dan een kleine kans met een groot gevolg. Helpt het niet, vraag dan: "Wat is het verschil tussen C en F?" Zeg tot slide 6 niet "risico" of "kans maal gevolg".
 
-**Slide 9, 2 minuten.** De klas voorspelt elke rij. Laat iemand uitleggen waarom rij 3 en 4 hetzelfde getal geven en toch verschillen.
+**Slide 9, 2 minuten.** De klas voorspelt elke rij. Laat iemand uitleggen waarom rij 3 en 4 hetzelfde getal geven en toch verschillen. Daarna vullen de tweetallen in opdracht 1a Risico en Klasse in.
 
 ## Voordoen (hardop denken)
 
@@ -110,17 +110,17 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | Moment | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 20 mensen, elk 5%: kans op minstens één misser? | C (64%) | voorkennis | De balken van N1.4 herhalen en 1 − 0,95^20 op het bord |
-| 2 | 10 | Kans 2, gevolg 3: hoeveel risico? | B (6) | 1 | Slide 5 klik 3 tonen en het getal in het vakje aanwijzen |
+| 2 | 10 | Kans 1, gevolg 2: hoeveel risico? | B (2) | 1 | Slide 5 klik 3 tonen en het getal in het vakje aanwijzen |
 | 2b | 10 | Is het risico kans plus gevolg, ja of nee? | Nee, kans maal gevolg | 1 | Slide 5 klik 3: kans 2 en gevolg 3 geven 6, niet 5 |
 | 3 | 12 | Welke reden past bij kans 3? | D (het gebeurt vaker dan eens per jaar) | 2 | De twee vragen op het bord: hoe vaak voor kans, hoe erg voor gevolg |
 | 3b | 12 | Een nepbericht kost veel geld als het lukt, maar komt één keer in tien jaar voor. Is dat kans 3? (ja of nee) | Nee, kans 1 | 2 | Vraag: "Gaat dit over hoe vaak of over hoe erg?" |
 | 3c | 12 | De maatregel kost 500 euro. Is dat het gevolg? (ja of nee) | Nee | 2 | Zeg: gevolg is hoe erg het is als het gebeurt; kosten horen bij de keuze |
-| 4 | 14 | Iemand wijzigt het wedstrijdschema (risico 2): wat past? | B (accepteren en bijhouden) | 3 | Slide 13 klik 4 en slide 5 naast elkaar |
-| 5 | 15 | Oud account van een vertrokken trainer: kans en gevolg? | C (kans 2, gevolg 3) | 1 en 2 | Opdracht 2b samen doen en nog één zorg op het bord |
+| 4 | 14 | De clubsite laadt soms een uur niet (risico 2): wat past? | B (accepteren en bijhouden) | 3 | Slide 13 klik 4 en slide 5 naast elkaar |
+| 5 | 15 | Oud account van een vertrokken trainer: kans en gevolg? | C (kans 2, gevolg 3) | 1 en 2 | Nieuw geval: "De sleutel van het clubhuis ligt onder de mat. Binnen staat de kassa." (kans 2, gevolg 2: 4, midden) |
 
 Wat de foute antwoorden betekenen:
 
-- Moment 2: A (5) telt op, C (8) rekent 2 tot de macht 3, D (9) neemt het hoogste cijfer in het kwadraat.
+- Moment 2: A (1) kijkt alleen naar de kans, C (3) telt op, D (12) zet de twee cijfers achter elkaar.
 - Moment 2b, ja: de leerling telt kans en gevolg op.
 - Moment 3b, ja: de leerling verwart kans met gevolg. Moment 3c, ja: de leerling noemt wat de maatregel kost het gevolg.
 - Moment 3: A hoort bij gevolg 3, B bij kans 1, C gaat over kosten; die komen pas bij de keuze van de maatregel.
@@ -136,9 +136,9 @@ Wat de foute antwoorden betekenen:
 Op de slide staat:
 
 - Wat: havo opdracht 3a, 3b, 4a (A tot en met C) en 4b; vwo opdracht 3a, 3b, 5a en 5b. Lastig? Begin met 3a.
-- Hoe: alleen. De eerste twee minuten loop je alleen rond.
-- Hulp: eerst je buur, dan de docent.
-- Klaar: opdracht 6 of 3c.
+- Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
+- Hulp: eerst een hint onder aan het werkblad, dan de buur, dan de docent.
+- Klaar: opdracht 3c. Zonder computer thuis maakt de leerling 6a en 6b met de hand.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -153,14 +153,14 @@ Op de slide staat:
 
 Wie bij controle 4 of 5 onder de 80% zat, begint met jou aan opdracht 2b. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Welke vraag stel je jezelf eerst: hoe vaak of hoe erg?" of "Hoe controleer je dat?".
 
-**Huiswerk.** Havo: 3c, 4a (D tot en met F), 4c en 6, samen ongeveer 26 minuten. Vwo: 3c, 4a, 4b, 5c, 5d en 6, samen ongeveer 35 minuten. Weinig tijd: opdracht 6 alleen a tot en met c, en 5d mag weg.
+**Huiswerk.** Havo: 1b en 1c (3 minuten), 3c, 4a (D tot en met F), 4c en 6, samen ongeveer 29 minuten. Vwo: 1b en 1c, 3c, 4a, 4b, 5c, 5d en 6, samen ongeveer 38 minuten. Weinig tijd: opdracht 6 alleen a tot en met c, en 5d mag weg.
 
 ## Afsluiting (exit-ticket)
 
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Kans 2, gevolg 3: welk risico, welke klasse? (doel 1; 6, hoog)
-2. A: kans 1, gevolg 3. B: kans 3, gevolg 2. C: kans 2, gevolg 1. Zet ze in de volgorde van aanpakken. (doel 2; B, A, C)
+2. X: kans 1, gevolg 3. Y: kans 3, gevolg 2. Z: kans 2, gevolg 1. Zet ze in de volgorde van aanpakken. (doel 2; Y, X, Z)
 3. Waarom accepteer je soms een risico? (doel 3; het risico is laag of de maatregel kost meer dan de schade)
 4. Wat snap je nog niet helemaal?
 
@@ -172,7 +172,7 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 1 of 2: rek
 
 - **Havo:** scoren met de schaal van 1 tot 3 (opdracht 1 tot en met 3), de vier keuzes (opdracht 4) en alles op volgorde (3c). Geen percentages of euro's.
 - **Vwo:** ook kans per jaar en schade in euro's (opdracht 5). In 5c en 5d zien ze de grens van het model: kans maal gevolg ziet niet of de club de schade kan dragen.
-- **Sneller klaar:** opdracht 6 of 3c.
+- **Sneller klaar:** opdracht 3c; thuis opdracht 6g.
 - **Meer steun nodig:** opdracht 2a en 2b nog een keer, met "hoe vaak?" en "hoe erg?" op het bord; eerst de kans, dan het gevolg.
 
 ## Misconcepties
@@ -190,8 +190,8 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 1 of 2: rek
 ## Materiaal
 
 - De [dia's](slides.md).
-- Het [werkblad](werkblad.md), één per leerling.
+- Het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4, na het stemmen. De hints staan achteraan.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
 - De matrix op slide 5 dient doel 2, de schaal op slide 8 en de voorspelrijen op slide 9 doel 1, de vier keuzes op slide 13 doel 3. Slide 5, 8, 11 en 13 kun je terugklikken.
 - Python 3 voor opdracht 6 (thuis).
-- De ankers van de schaal (minder dan, ongeveer, vaker dan eens per jaar) zijn een afspraak voor een kleine club. Echte normen voor risicoanalyse komen niet aan bod; zoek ze na als je ze wilt noemen.
+- De ankers van de schaal (minder dan, ongeveer, vaker dan eens per jaar) zijn een afspraak voor een kleine club. Echte normen voor risicoanalyse komen niet aan bod.

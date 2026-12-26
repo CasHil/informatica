@@ -1,14 +1,16 @@
-# Werkblad N1.4: Kwetsbaarheden in mensen
+# Werkblad N1.4: Kwetsbare mensen: phishing en andere trucs
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je rekent uit hoe snel een groep een fout maakt en wat dan helpt.
+
 De bedrijven, namen en berichten op dit werkblad bestaan niet echt. Er komt geen echt bedrijf in voor.
 
-> **De regel voor de kans.** Elke persoon heeft kans *p* om misleid te worden of een fout te maken. Bij *n* mensen is de kans dat minstens één misleid wordt:
+> **De regel voor de kans.** Elke persoon heeft kans *p* om misleid te worden of een fout te maken. Er zijn *n* mensen. De kans dat minstens één een fout maakt:
 >
-> kans = 1 − (1 − *p*)^*n*
+> kans = 1 − (1 − p) tot de macht n
 >
-> Voorbeeld: p = 5% (0,05) en n = 10 geeft 1 − 0,95^10 = 0,401, dus 40,1%. Op een rekenmachine tik je `0,95 ^ 10` met de machtstoets.
+> Voorbeeld: p = 3% (0,03) en n = 10. Reken 0,97 tot de macht 10 uit: 0,737. Dan is de kans 1 − 0,737 = 0,263, dus 26,3%. Op een rekenmachine tik je `0,97 ^ 10` met de machtstoets.
 
 ## Opdracht 1: de kans op minstens één misser berekenen
 
@@ -73,7 +75,7 @@ De som gaat ervan uit dat elke persoon dezelfde kans heeft en dat iedereen onafh
 
 ## Opdracht 5: de kans uitrekenen met Python
 
-Deze opdracht maak je thuis, op de computer. Schrijf nooit een echt wachtwoord of echte gegevens in je programma.
+Deze opdracht maak je thuis, op de computer. Heb je er geen, reken **a**, **b** en **c** dan met je rekenmachine uit. Schrijf nooit een echt wachtwoord of echte gegevens in je programma.
 
 ```python
 def kans_minstens_een(kans, aantal):
@@ -93,6 +95,27 @@ def kans_minstens_een(kans, aantal):
 
 **f.** (extra) Pas je lus aan voor 1% kans per persoon en een grens van 90%. Wat komt eruit? ........
 
+**g.** (extra) Is de kans op minstens één misser ooit precies 100%? Print de kans bij 10 000 mensen en verklaar wat je ziet. ........
+
 ## Wat snap je nog niet?
 
 Schrijf één vraag op voor het begin van de volgende les.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat is de kans dat één persoon niet klikt?
+- **Opdracht 1, hint 2.** Reken eerst uit dat niemand klikt: die kans keer zichzelf, n keer.
+- **Opdracht 1, hint 3.** Bij d: vergelijk de kans van één persoon met die van de hele groep.
+- **Opdracht 2, hint 1.** Vraag per geval: wist de persoon dat het niet mocht?
+- **Opdracht 2, hint 2.** Vraag daarna: duwt iemand anders haar of hem een kant op?
+- **Opdracht 2, hint 3.** Kies een maatregel die iets doet aan de oorzaak die je invulde.
+- **Opdracht 3, hint 1.** Loop het verhaal per tijdstip na. Wie doet daar iets?
+- **Opdracht 3, hint 2.** Gebruik per persoon dezelfde twee vragen als bij opdracht 2.
+- **Opdracht 3, hint 3.** Bij e: wat heeft Sam nodig om het toch te durven zeggen?
+- **Opdracht 4, hint 1.** Reken de formule uit voor 10 en voor 20 mensen. Waar ligt 50%?
+- **Opdracht 4, hint 2.** Bij c: lees de twee aannames boven c. Wanneer klopt elk niet?
+- **Opdracht 5, hint 1.** Reken eerst de regel met `niemand` uit, met de hand.
+- **Opdracht 5, hint 2.** Bij e: zolang de kans nog te klein is, moet de lus doorgaan. Welke voorwaarde is dat?
+- **Opdracht 5, hint 3.** Bij g: wat blijft er over van `niemand` bij heel veel mensen?

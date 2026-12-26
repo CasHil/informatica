@@ -1,4 +1,4 @@
-# Lesplan N1.3: Kwetsbaarheden in software
+# Lesplan N1.3: Kwetsbare software: hoe een aanvaller binnenkomt
 
 Bestel min drie broodjes in de kantine-app en je saldo gaat omhoog. Het programma doet precies wat er staat, alleen had de maker hier nooit aan gedacht. De leerlingen voorspellen wat vreemde invoer doet en schrikken van de uitkomst. Daarna schrijven ze zelf een controle die zulke invoer weigert, en leren ze waarom een programma tekst van een ander nooit als opdracht mag lezen.
 
@@ -10,8 +10,8 @@ Bestel min drie broodjes in de kantine-app en je saldo gaat omhoog. Het programm
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N1.2 Vertrouwelijk, kloppend, beschikbaar |
-| **Volgende les** | N1.4 Kwetsbaarheden in mensen |
+| **Vorige les** | N1.2 Wat beveilig je? Vertrouwelijk, kloppend, beschikbaar |
+| **Volgende les** | N1.4 Kwetsbare mensen: phishing en andere trucs |
 | **Voorkennis** | kwetsbaarheid, bedreiging en aanvaller (N1.1); de drie eigenschappen en wat uitval kost (N1.2, E2.1); `type()` en `int()` (D1.3); `in` bij een dictionary, `KeyError` en `if naam in ...` (D1.16); een bibliotheek importeren (D1.21); een tekst als rij tekens met `for` en `lower()` (D1.15), `or` (D1.6), een `for`-lus over een lijst (D1.14), een lijst en een dictionary samen gebruiken (D1.13, D1.16); gewoon, rand en ongeldig testgeval en `assert` (D2.3); niet nodig: de lus over een dictionary (voor havo geen leerstof, D1.16) en updates als maatregel (E2.3) |
 
 N1.1 gaf het woord kwetsbaarheid; deze les laat zien waar die in code zit: op de plek waar een programma iets van buiten aanneemt zonder te kijken wat het is. De lijn door de les: **invoer is alles wat van buiten komt, en van buiten is nooit te vertrouwen.** De ongeldige testgevallen van D2.3 zijn de ingang: wie zijn code test met ongeldige invoer, doet wat een aanvaller zou doen, maar dan als maker.
@@ -122,7 +122,7 @@ Wat de foute antwoorden zeggen:
 
 - Ik doe: `korting(40, 25)` geeft 30.0, dat werkt. Dan de drie vragen: invoer komt binnen bij prijs en percentage; de code neemt aan dat het percentage tussen 0 en 100 ligt; anders wordt de prijs negatief (`korting(40, 150)` is -20.0) of hoger (`korting(40, -50)` is 60.0).
 - Wij doen: de controle erbij; de klas zegt voor: `if percentage < 0 or percentage > 100: return "ongeldig"`.
-- Jij doet: moment 5, op het wisbordje. Goed is bijvoorbeeld een negatieve prijs (`korting(-40, 25)` is -30.0) of een tekst als prijs (TypeError), met de controle ervoor.
+- Jij doet: moment 5, op het wisbordje. Laat het werkblad omgedraaid liggen tot na klik 1. Goed is bijvoorbeeld een negatieve prijs (`korting(-40, 25)` is -30.0) of een tekst als prijs (TypeError), met de controle ervoor.
 
 ## Zelfstandig werken
 
@@ -131,8 +131,8 @@ Wat de foute antwoorden zeggen:
 - Wat: havo opdracht 2 en 3, vwo opdracht 2, 3 en 5. Vond je opdracht 1 lastig, begin dan met 1b.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
 - Hoe lang: 10 minuten, met de timer op de slide.
-- Hulp: eerst de buur, dan jij.
-- Klaar: opdracht 6. Opdracht 4 is huiswerk.
+- Hulp: eerst een hint onder aan het werkblad, dan de buur, dan jij.
+- Klaar: opdracht 6. Opdracht 4 is huiswerk, ongeveer 15 minuten. Zonder computer schrijft de leerling bij 4a tot en met 4c op wat hij verwacht.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -182,7 +182,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, begin N1.4
 ## Materiaal
 
 - De [dia's](slides.md). Slide 4, 8, 11 en 16 gaan per klik, ook terug.
-- Het [werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan.
+- Het [werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan. Deel het uit bij slide 3. Het kader onder opdracht 0 lezen de leerlingen pas na slide 12. De hints staan achteraan.
 - Wisbordjes en stiften.
 - Een computer met Python 3.11 of nieuwer, thuis, voor opdracht 4 en 6. De foutmeldingen in deze les zijn die van 3.11 en nieuwer.
 - Voor jou als achtergrond: binnendringen zonder toestemming is computervredebreuk (artikel 138ab Wetboek van Strafrecht). Een zwakke plek meld je bij het NCSC of volgens het meldbeleid van de organisatie. De lijst met bekende kwetsbaarheden waar slide 14 naar verwijst, heet CVE; de les noemt geen echte nummers of bibliotheken.
