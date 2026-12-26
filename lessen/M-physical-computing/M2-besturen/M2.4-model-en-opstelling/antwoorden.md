@@ -122,8 +122,8 @@ Bij twijfel stel je één vraag: "Wat ziet de sensor op het moment dat je van de
 | Moment | Slide | Goed | Fout betekent |
 | --- | --- | --- | --- |
 | Ophaalvraag | 2 | B (de regelaar) | A of C: wat het programma aanraakt; D: het proces is wat bestuurd wordt |
-| 1 | 7 | C (na 60 s hoogstens 2 s buiten 19 tot 21 graden) | A, B, D: een wens |
-| 2 | 9 | A (de deur staat 60 s open) | B, C: een actie, hoort bij de toestand; D: een ding, geen voorwaarde |
+| 1 | 7 | C (na een druk op de knop is de deur binnen 2 s open) | A, B, D: een wens |
+| 2 | 9 | A (de sensor meet weinig licht) | B, C: een actie, hoort bij de toestand; D: een ding, geen voorwaarde |
 | 3 | 9 | Nee | Ja: de actuatortijd genomen als ronde |
 | 4 | 11 | C (40) | A: 400 gedeeld door 100; B: gedeeld door 5; D: een meting als factor |
 

@@ -105,11 +105,11 @@ clicks: 1
 
 # Welke eis is meetbaar?
 
-<Keuze :opties="['De kamer is lekker warm', 'De pomp werkt goed', 'Na 60 s hoogstens 2 s buiten 19 tot 21 graden', 'De slagboom is snel']" :goed="2" />
+<Keuze :opties="['De kamer is lekker warm', 'De pomp werkt goed', 'Na een druk op de knop is de deur binnen 2 s open', 'De slagboom is snel']" :goed="2" />
 
 <!--
 UITLEG stap 1 (0:11 tot 0:13). Eén idee: een eis heeft een getal, een grens en een moment. CONTROLE 1: De klas houdt de wisbordjes tegelijk omhoog.
-Goed is C: een getal (2 s), een grens (hoogstens) en een moment (na 60 s).
+Goed is C: een getal (2 s), een grens (binnen) en een moment (na de druk op de knop).
 Wie A, B of D kiest, noemt een wens. Ik vraag dan: "Welke test ga je doen, en wat is dan het getal?" Daar hebben ze geen antwoord op.
 Ik vraag door: "Hoe maak je van D een eis?" Bijvoorbeeld: "een auto wacht hoogstens 3500 ms". Dat is de deadline van M2.3.
 Eén eis in elk werkblad is een reactie-eis met een deadline: aan het eind van stap 2 reken je uit hoe groot de ronde mag zijn (M2.3).
@@ -139,18 +139,18 @@ Er is vandaag geen code om na te lopen. Ik noem bij elke klik de waarden hardop,
 clicks: 1
 ---
 
-# Op een pijl staat wat de sensor kan zien
+# Wat hoort er op de pijl?
 
-Welke tekst hoort op de pijl van open naar alarm?
+Een buitenlamp gaat aan als het donker wordt. Welke tekst hoort op de pijl van uit naar aan?
 
-<Keuze :opties="['de deur staat 60 s open', 'het alarm', 'de zoemer gaat aan', 'de deur']" :goed="0" />
+<Keuze :opties="['de sensor meet weinig licht', 'de lamp brandt', 'zet de lamp aan', 'de lamp']" :goed="0" />
 
 <!--
 CONTROLE 2 (0:18 tot 0:20). De klas houdt de wisbordjes tegelijk omhoog. Goed is A: een voorwaarde die je met de sensor en de klok kunt controleren.
-Wie B of C kiest, schrijft op wat er gebeurt in de toestand alarm (de actie, de zoemer). Dat hoort bij de toestand, niet bij de overgang.
+Wie B of C kiest, schrijft op wat er gebeurt in de toestand aan (de actie, de lamp). Dat hoort bij de toestand, niet bij de overgang.
 Wie D kiest, noemt een ding en geen voorwaarde.
-Heeft minder dan 80% het goed, dan doen we samen een tweede pijl, bijvoorbeeld alarm naar dicht, en vraag ik: "Wat ziet de sensor?"
-Wij doen: we bepalen samen de pijl van alarm terug naar dicht op het bord; bij aarzeling vraag ik: "Wat ziet de sensor op het moment dat de deur weer dichtgaat?"
+Heeft minder dan 80% het goed, dan doen we samen de pijl van aan naar uit en vraag ik: "Wat ziet de sensor?"
+Wij doen: we bepalen samen de pijl van aan terug naar uit op het bord; bij aarzeling vraag ik: "Wat ziet de sensor als het weer licht wordt?"
 CONTROLE 3 (mondeling op wisbordjes, doel 2): "Een slagboom opent in 2000 ms en de deadline is 3500 ms. Mag de ronde 2000 ms zijn, ja of nee?" Goed: nee. 2000 + 2000 = 4000 ms, te laat; de ronde is hoogstens deadline min actuator (1500 ms).
 -->
 
@@ -188,10 +188,10 @@ Slagboom-tweetallen ijken geen getal: zij meten hoe lang de boom nodig heeft om 
 
 # Kies, modelleer en bouw nu zelf
 
-- Maak nu samen stap 1, 2 en 3.
-- Thuis maak je af. Vwo beschrijft ook tests.
-- Twee minuten zelf, dan hint, tweetal, docent.
-- Klaar? Vul je logboek in.
+- Maak in je tweetal stap 1, 2 en 3.
+- Thuis maak je af. Vwo ook de tests.
+- Eerst twee minuten zelf. Daarna een hint.
+- Klaar? Maak 3e en je logboek.
 
 <Timer :minuten="24" />
 

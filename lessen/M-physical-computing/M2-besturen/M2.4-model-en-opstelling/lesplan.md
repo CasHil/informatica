@@ -105,8 +105,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Welke eis is meetbaar? | C (na 60 s hoogstens 2 s buiten 19 tot 21) | 1 | Een wens en een eis op het bord: wat is het getal? |
-| 2 | 9 | Wat hoort op de pijl van open naar alarm? | A (de deur staat 60 s open) | 2 | Samen de pijl van alarm naar dicht |
+| 1 | 7 | Welke eis is meetbaar? | C (na een druk op de knop is de deur binnen 2 s open) | 1 | Een wens en een eis op het bord: wat is het getal? |
+| 2 | 9 | Buitenlamp: wat hoort op de pijl van uit naar aan? | A (de sensor meet weinig licht) | 2 | Samen de pijl van aan naar uit |
 | 3 | 9 | Mondeling: een slagboom opent in 2000 ms, de deadline is 3500 ms. Mag de ronde 2000 ms zijn, ja of nee? | Nee | 2 | "2000 + 2000 = 4000 ms, te laat; de ronde is hoogstens deadline min actuator (1500 ms)" |
 | 4 | 11 | 15 graden geeft 300, 25 graden 700. Per graad? | C (40) | 3 | Twee kolommen op het bord, met het verschil |
 
@@ -117,7 +117,7 @@ Wat een fout antwoord betekent:
 - Moment 3, Ja: de leerling neemt de tijd van de actuator als ronde.
 - Moment 4, A: 400 gedeeld door 100. B: gedeeld door 5. D: één meting als factor.
 
-**Wij doen (slide 9, 1 minuut).** Na moment 2 bepaal je samen met de klas de pijl van `alarm` terug naar `dicht` op het bord. Vraag bij aarzeling: "Wat ziet de sensor op het moment dat de deur weer dichtgaat?"
+**Wij doen (slide 9, 1 minuut).** Na moment 2 bepaal je samen met de klas de pijl van `aan` terug naar `uit` op het bord. Vraag bij aarzeling: "Wat ziet de sensor als het weer licht wordt?"
 
 Mijlpaal 1 en 2 teken je af tijdens het practicum, een halve minuut per tafel. Wat je vandaag niet haalt, teken je af in M2.5.
 
@@ -152,7 +152,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 - "Temperatuur" als sensor of "verwarming" als proces: "De sensor is het onderdeel dat meet, het proces is wat verandert."
 - Eén leerling doet alles: geef de ander de pen.
 
-Huiswerk: wat niet af is van stap 1 tot en met 3, ongeveer 15 minuten. Vwo schrijft bij elke eis ook welke test het tweetal in M2.5 doet en wat het verwacht (ongeveer 20 minuten). Met een echte micro:bit kost bouwen 10 minuten extra; die tweetallen doen stap 3b in M2.5.
+Huiswerk: wat niet af is van stap 1 tot en met 3, ongeveer 15 minuten. Vwo schrijft bij elke eis ook welke test het tweetal in M2.5 doet en wat het verwacht (ongeveer 20 minuten). Wie thuis geen computer heeft, doet stap 3b in M2.5. Met een echte micro:bit kost bouwen 10 minuten extra; die tweetallen doen stap 3b in M2.5.
 
 ## Afsluiting (exit-ticket)
 
