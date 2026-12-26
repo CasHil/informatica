@@ -76,7 +76,7 @@ Wie een lijn trekt, kiest een aanname.
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Ik vraag: "Welke aanname maak je als je alleen één lijn tekent?" De meeste leerlingen hebben er onbewust één gekozen.
-Daarna mondeling: ""Elk jaar komen er 70 scholen bij." Is dat een aanname of een gegeven?" (een aanname, het staat niet in de cijfers)
+Controle 0, mondeling: ""Elk jaar komen er 70 scholen bij." Is dat een aanname of een gegeven?" (een aanname, het staat niet in de cijfers)
 Brug: "Als je de toekomst niet weet, teken je geen lijn maar een paar werelden. Dat noemen we scenario's."
 -->
 
@@ -128,13 +128,13 @@ clicks: 1
 
 Schrijf de letter op je wisbordje.
 
-<Keuze :opties="['Of leerlingen een laptop hebben', 'De kleur van het logo', 'Of de app betrouwbaar blijft', 'Of het regent op schooldagen']" :goed="2" />
+<Keuze :opties="['Of leerlingen een laptop hebben', 'Of er meer leerlingen een telefoon krijgen', 'Of de app betrouwbaar blijft', 'Of het regent op schooldagen']" :goed="2" />
 
 <!--
 CONTROLE 1 (0:19 tot 0:20), doel 2. Alle bordjes gaan tegelijk omhoog.
 Goed: C. Een goede onzekerheid is onzeker én van grote invloed.
-Wie A kiest, noemt iets wat vrijwel zeker is (bijna iedereen heeft er een), dus niet onzeker. Wie B kiest, noemt iets onzekers zonder invloed. Wie D kiest, noemt iets onzekers dat geen invloed heeft op de techniek.
-Daarna mondeling, ja of nee: ""Het gebruik groeit." Is dat een goede onzekerheid?" (nee) En: ""Tutor voor wie betaalt." Is dat een voorspelling?" (nee, een scenario)
+Wie A of B kiest, noemt iets wat vrijwel zeker is (bijna iedereen heeft zo'n apparaat), dus niet onzeker. Wie D kiest, noemt iets onzekers dat geen invloed heeft op de techniek.
+Alleen als minder dan 80% het goed had, mondeling, ja of nee: ""Het gebruik groeit." Is dat een goede onzekerheid?" (nee) En: ""Tutor voor wie betaalt." Is dat een voorspelling?" (nee, een scenario)
 Heeft minder dan 80% het goed, dan zet ik vier kandidaten in een tabel op het bord (onzeker ja of nee, invloed groot of klein) en vult de klas de vakjes in.
 -->
 
@@ -204,7 +204,7 @@ Schrijf de letter op je wisbordje.
 CONTROLE 3 (0:28 tot 0:29), doel 3. Alle bordjes gaan tegelijk omhoog.
 Goed: D. Het verschil tussen de twee scenario's is wie betaalt; het signaal moet dat meten, met moment (2030).
 Wie A kiest, kiest iets wat in beide scenario's gebeurt. Wie B kiest, kiest een mening zonder getal of moment. Wie C kiest, kiest iets wat voor beide hetzelfde is.
-Daarna mondeling: "Het aantal downloads in 2030. Is dat een scheidend signaal?" (nee, het komt in beide voor)
+Alleen als minder dan 80% het goed had, mondeling: "Het aantal downloads in 2030. Is dat een scheidend signaal?" (nee, het komt in beide voor)
 Heeft minder dan 80% het goed, dan vraag ik: "Wat is het verschil tussen de twee scenario's?" Het signaal volgt daar dan uit.
 -->
 
@@ -254,8 +254,8 @@ Heeft minder dan 80% het goed, dan doe ik werkblad opdracht 3a samen met de klas
 
 # Werk nu zelf verder op het werkblad
 
-- Opdracht 2a of 2b, dan opdracht 3
-- Uitdaging: kies 2b
+- Opdracht 2a, dan 3a en 3b
+- Uitdaging: 2b, dan 3a en 3b
 - De eerste twee minuten zonder hulp
 - Vast? Eerst een hint, je buur, dan ik
 

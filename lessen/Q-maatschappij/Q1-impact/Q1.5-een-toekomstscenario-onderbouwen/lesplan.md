@@ -93,6 +93,8 @@ Slotzin: "Een scenario is geen voorspelling, maar een verhaal dat kan kloppen. I
 
 Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
+De ja-neevragen stel je alleen als minder dan 80% het goed had.
+
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 0 | 5 | "Elk jaar komen er 70 scholen bij." Is dat een aanname of een gegeven? | Aanname | 1 | Vraag: "Staat dat in de tabel?" Nee, het moet in de wereld waar zijn |
@@ -107,7 +109,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 Wat een fout antwoord betekent:
 
 - Moment 0, gegeven: de leerling neemt de lijn voor de werkelijkheid. Moment 1b, ja: hij kiest een lopende trend. Moment 1c, ja: hij ziet een scenario als een uitspraak over wat gebeurt.
-- Moment 1, A (of leerlingen een laptop hebben): bijna zeker, dus niet onzeker. B (de kleur van het logo) en D (of het regent): onzeker, maar zonder invloed.
+- Moment 1, A (of leerlingen een laptop hebben): bijna zeker, dus niet onzeker. B (een telefoon): ook bijna zeker. D (of het regent): onzeker, maar zonder invloed.
 - Moment 2, B (90%): denkt dat het verhaal even waarschijnlijk is als één schakel. C of D: schat zonder te vermenigvuldigen.
 - Moment 3b, ja: de leerling kiest een getal dat in beide scenario's voorkomt.
 - Moment 3, A (downloads): gebeurt in alle scenario's. B (leuk vinden): een mening, zonder getal of moment. C (wifi): is in beide scenario's hetzelfde.
