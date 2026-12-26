@@ -1,4 +1,4 @@
-# Lesplan P.3: Ontwerpen voor je bouwt
+# Lesplan P.3: Eindproject 3: een ontwerp maken
 
 Yara en Daan schrijven allebei een functie die goed werkt. Ze voegen ze samen en krijgen een foutmelding. Wie deed het fout? Niemand: ze hadden niets afgesproken. Een ontwerp is dus een belofte aan elkaar. De groepen maken functiekaarten, schetsen hun schermen en verdelen het product in lagen. De proef op de som: kan een andere groep jullie functie gebruiken zonder de code te zien?
 
@@ -10,13 +10,13 @@ Yara en Daan schrijven allebei een functie die goed werkt. Ze voegen ze samen en
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 3 van het eindproject (P.1 tot en met P.12) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.2 Eisen opstellen |
-| **Volgende les** | P.4 Samenwerken: taken, planning en versiebeheer |
+| **Vorige les** | P.2 Eindproject 2: eisen opstellen |
+| **Volgende les** | P.4 Eindproject 4: taken, planning en versiebeheer |
 | **Voorkennis** | de eisenlijst uit P.2 (moet-eisen met criteria); een kaart per ding en een lijst van dictionaries (C2.1, D1.16, D1.17); de functiekaart: naam, erin, eruit (D1.19); `print` tegenover `return` (D1.11); bestanden lezen en schrijven met `open` (D1.18); de drie vragen van een interface: wat kan ik hier doen, wat gebeurt er nu, wat als ik iets fout doe (F1.1); de drie lagen fysiek, logisch en toepassing (E1.1) |
 
 **Aanname over de buren.** De groepen hebben een eisenlijst uit P.2 met vier tot zes moet-eisen. Een groep zonder eisenlijst ontwerpt vandaag met Noors vier moet-eisen uit P.2 (reacties invoeren, tonen wie komt, melden of er genoeg spelers zijn, bewaren in een bestand). E1.1 heeft de drie lagen behandeld. P.4 verdeelt de taken met dit ontwerp.
 
-**Het project.** Deze les levert mijlpaal 3 op, het ontwerp (onderdeel 3 van het eindproject, 10 procent, samen). Lees het buiten de les en geef schriftelijk terugkoppeling.
+**Het project.** Deze les levert mijlpaal 3 op, het ontwerp (onderdeel 3 van het eindproject, 10 procent, samen). Lees het buiten de les en geef schriftelijk terugkoppeling. Elke groep levert een foto van blad 5 tot en met 9 in; het papier blijft bij de groep. Je geeft je reactie terug aan het begin van de volgende les, of anders een les later.
 
 ## Leerdoelen
 
@@ -41,7 +41,7 @@ Dit is een projectles: er komt geen Python bij en niemand typt.
 | 0:16 | Voordoen en controle 2 | 9 en 10 | Een schets met de drie vragen | Zegt de vraag mee, schrijft een letter op |
 | 0:21 | Voordoen en controle 3 | 11 en 12 | Het product in drie lagen | Zegt de laag, schrijft een letter op |
 | 0:27 | Begeleide inoefening, controle 4 | 13 | Laat kaarten ruilen met de buurgroep | Schrijft een kaart en een aanroep |
-| 0:32 | Zelfstandig werken | 14 | Loopt langs, let op voorbeelden | Blad 5 tot en met 9, elk een eigen blad |
+| 0:32 | Zelfstandig werken | 14 | Loopt langs, let op voorbeelden | Blad 5 tot en met 9, verdeeld |
 | 0:45 | Afsluiting | 15 en 16 | Exit-ticket, huiswerk | Vult het briefje alleen in |
 
 Het langste stuk uitleg achter elkaar is het voordoen van de lagen op slide 11: 4 minuten, met een gok vooraf.
@@ -82,7 +82,7 @@ Taken verdelen komt in P.4. Het product werkt met tekst en bestanden, zonder dat
 
 Helpende vragen: "Wat had Yara aan Daan moeten laten weten?" en "Op welk woord zat het misverstand?" (getal en tekst).
 
-**Verbinding:** de functiekaart uit D1.19 wordt hier een afspraak tussen bouwers (slide 7), en elke moet-eis uit P.2 krijgt een functie (slide 14).
+**Verbinding:** de functiekaart uit D1.19 (een programma opdelen in functies) wordt hier een afspraak tussen bouwers (slide 7), en elke moet-eis uit P.2 krijgt een functie (slide 14).
 
 ## Voordoen (hardop denken)
 
@@ -131,7 +131,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 14, 13 minuten, in de groep.** Begin pas als moment 2 tot en met 4 goed gingen; herhaal anders eerst moment 4 klassikaal. Elk groepslid neemt een eigen blad; de laatste 4 minuten lezen ze elkaars werk (blad 9).
+**Slide 14, 13 minuten, in de groep.** Begin pas als moment 2 tot en met 4 goed gingen; herhaal anders eerst moment 4 klassikaal. Eén leerling doet blad 5 en 8, één blad 6, de rest verdeelt de kaarten van blad 7; ze spreken eerst samen het voorbeeld van blad 5 af. De laatste 4 minuten lezen ze elkaars werk (blad 9).
 
 | Blad | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ Wat een fout antwoord betekent:
 | 8 | Het product in drie lagen | 3 | in de les | in de les; de drie situaties thuis |
 | 9 | Past alles? | 4 | samen | samen |
 
-De eerste twee minuten werkt iedereen zonder hulp. In een groep van drie neemt één leerling blad 5 en 8. Wat niet af is, is huiswerk; wie klaar is, schrijft kaarten bij de zou-moeten-eisen.
+De eerste twee minuten werkt iedereen zonder hulp. Wat niet af is, is huiswerk; wie klaar is, doet de extra opdracht onderaan het werkblad.
 
 Wie bij moment 2, 3 of 4 fout zat, begint met jou aan blad 5. Vraag bij blad 7: "Kan de buurgroep deze kaart gebruiken?" en bij blad 6: "Waar staat het antwoord op de derde vraag?"
 
@@ -178,7 +178,7 @@ Slide 16: "Hoe verdelen jullie het werk dat in dit ontwerp staat?"
 
 - **Havo:** gegevens, twee schetsen, kaarten met voorbeeld voor alle moet-eisen en het lagenplaatje.
 - **Vwo:** daarnaast twee structuren voor de gegevens met een keuze, een randgeval per kaart en drie situaties bij de lagen (een andere laptop, een nieuwe functie, een bestand op een USB-stick).
-- **Sneller klaar:** kaarten bij de zou-moeten-eisen en het hoofdprogramma in woorden.
+- **Sneller klaar:** de extra opdracht: zoek kaarten die kloppen maar samen fout gaan.
 - **Meer steun nodig:** zet de voorbeeldkaart van `tel_komers` (slide 7) en het schetsvoorbeeld (slide 9) op het bord naast het eigen blad.
 
 ## Misconcepties

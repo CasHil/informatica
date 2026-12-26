@@ -1,4 +1,4 @@
-# Lesplan P.2: Eisen opstellen
+# Lesplan P.2: Eindproject 2: eisen opstellen
 
 Noor heeft negen wensen, en jij streept ze één voor één door. Is haar probleem dan nog opgelost? De klas antwoordt met een vuist of een vlakke hand, en is het niet altijd eens. Zo ontdekken de leerlingen het verschil tussen wat moet en wat leuk is. Daarna schrijft elke groep vier tot zes eisen op voor de eigen gebruiker, met erbij hoe je test of het gelukt is.
 
@@ -10,13 +10,13 @@ Noor heeft negen wensen, en jij streept ze één voor één door. Is haar proble
 | **Niveau** | havo en vwo, met eigen basiseisen voor het product |
 | **Duur** | 50 minuten; les 2 van het eindproject (P.1 tot en met P.12) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.1 Een kans zien: voor wie maak je wat? |
-| **Volgende les** | P.3 Ontwerpen voor je bouwt |
+| **Vorige les** | P.1 Eindproject 1: een probleem en een gebruiker kiezen |
+| **Volgende les** | P.3 Eindproject 3: een ontwerp maken |
 | **Voorkennis** | het kansblad uit P.1: een gebruiker, een interviewblad met verhalen met feiten, een contextkaart, een probleemstelling; een eis begint met "Het programma" en je kunt hem testen (D1.9); een test heeft een invoer en een verwachte uitkomst, een gewoon geval en een randgeval (D1.9, D2); kern en uitbreidingen (D1.22) |
 
 **Aanname over de buren.** De groepen hebben het interview uit P.1 gedaan en brengen het interviewblad mee. Een groep zonder interview werkt vandaag met het reserveblad over Noor en doet het interview thuis. P.3 begint bij de eisenlijst.
 
-**Het project.** Deze les levert mijlpaal 2 op, de eisenlijst (onderdeel 2 van het eindproject, 10 procent, samen). Lees de lijst buiten de les.
+**Het project.** Deze les levert mijlpaal 2 op, de eisenlijst (onderdeel 2 van het eindproject, 10 procent, samen). Lees de lijst buiten de les. Elke groep levert een foto van blad 4 in; het papier blijft bij de groep. Je geeft je reactie terug aan het begin van de volgende les, of anders een les later.
 
 ## Leerdoelen
 
@@ -72,8 +72,8 @@ De volgorde van bouwen komt in P.3 en P.4. Een eis zegt wat de gebruiker merkt, 
 
 **Slides 3 tot 5, 8 minuten.**
 
-1. Slide 3: herhaal Noors probleem: ze weet te laat wie er komt. "Ik schrap één wens tegelijk. Vuist: haar probleem is dan niet meer opgelost. Platte hand: nog wel."
-2. Slide 4: laat voor elke klik voorspellen en tel de vuisten hardop. Bij klik 2 (bewaren) steken veel leerlingen een platte hand op. Klik en leg uit: de reacties komen de hele middag binnen, dus zonder bewaren is alles weg. Vraag: "In D1.22 was bewaren een uitbreiding. Waarom hier niet?"
+1. Slide 3: herhaal Noors probleem: ze weet te laat wie er komt. "Ik schrap één wens tegelijk. Vuist: zonder deze wens blijft haar probleem. Platte hand: ook zonder deze wens is het opgelost."
+2. Slide 4: laat voor elke klik voorspellen en tel de vuisten hardop. Bij klik 2 (bewaren) steken veel leerlingen een platte hand op. Klik en leg uit: de reacties komen de hele middag binnen, dus zonder bewaren is alles weg. Vraag: "In D1.22 (het eigen programma) was bewaren een uitbreiding. Waarom hier niet?"
 3. Klik 10: de vier namen. Een leerling legt het verschil uit, een tweede zegt het na in eigen woorden.
 4. Slide 5: "Zonder een moet-eis is het probleem niet opgelost." Noem de term MoSCoW één keer.
 
@@ -81,7 +81,7 @@ Helpende vragen: "Wat gebeurt er met Noors probleem?" en "Merkt Noor het?"
 
 **Slide 7, 2 minuten.** "Moet is niet: belangrijk. Moet is niet: wat de gebruiker wil. Moet is: zonder dit blijft het probleem staan." Houd de moet-lijst op vier tot zes eisen; meer past niet in vier bouwronden. "Nu niet" is niet weggooien: de reden staat erbij.
 
-**Verbinding:** bewaren was in D1.22 een uitbreiding en hier een moet (slide 4), en het criterium is de Als-dan-vorm van de tests uit D1.9 (slide 9).
+**Verbinding:** bewaren was in D1.22 een uitbreiding en hier een moet (slide 4), en het criterium is de Als-dan-vorm van de tests uit D1.9 (het raadspel, slide 9).
 
 ## Voordoen (hardop denken)
 
@@ -131,7 +131,7 @@ Wat een fout antwoord betekent:
 | 3 | Bij elke moet-eis een criterium met grenstest | 7 minuten | in de les | in de les; ongeldige invoer thuis |
 | 4 | Elkaars criteria lezen | 2 minuten | in de les | in de les |
 
-De eerste twee minuten werkt iedereen zonder hulp. Wat niet af is, is huiswerk. Wie klaar is, schrijft ook bij de zou-moeten-eisen een criterium. Groepen zonder interview doen het reserveblad.
+De eerste twee minuten werkt iedereen zonder hulp. Wat niet af is, is huiswerk. Wie klaar is, doet de extra opdracht onderaan het werkblad. Groepen zonder interview doen het reserveblad.
 
 Wie bij moment 2, 3 of 4 fout zat, begint met jou aan stap 1. Vraag bij stap 2: "Is het probleem nog opgelost zonder dit briefje?" en bij stap 3: "Zien twee mensen hier hetzelfde?"
 
@@ -169,7 +169,7 @@ Slide 15: "Volgende les ontwerpen we wat jullie hebben besloten te maken."
 
 - **Havo:** vier tot zes moet-eisen, elk met een criterium en een grenstest of randgeval. Bij "nu niet" een reden.
 - **Vwo:** daarnaast bij elke moet-eis een test met een ongeldige invoer, en de lijst voorleggen aan de gebruiker. De vwo-vraag van de contextkaart (A6) kan een eis opleveren: "de meting is herhaalbaar" wordt "dezelfde invoer geeft dezelfde uitkomst".
-- **Sneller klaar:** criteria bij de zou-moeten-eisen, en een volgorde om te bouwen.
+- **Sneller klaar:** de extra opdracht: een programma bedenken dat slaagt maar niet helpt.
 - **Meer steun nodig:** zet één uitgewerkte moet-eis van Noor op het bord (bijvoorbeeld "Het programma meldt of er genoeg spelers zijn: bij 8 spelers Genoeg, bij 7 spelers Te weinig") en begin met de eisen die beginnen met "Het programma toont …".
 
 ## Misconcepties

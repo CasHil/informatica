@@ -1,6 +1,8 @@
-# Werkblad P.1: Een kans zien, voor wie maak je wat?
+# Werkblad P.1: Eindproject 1: een probleem en een gebruiker kiezen
 
 Naam: ............................................  Klas: ..............  Groep: ..............
+
+**Dit leer je.** Je ontdekt waar iemand echt last van heeft, voordat je iets gaat maken.
 
 Groepsleden: ............................................................................
 
@@ -17,7 +19,7 @@ In twaalf lessen maak je met je groep van drie of vier een echt product voor een
 | P.3 | Ontwerpen | 3: het ontwerp |
 | P.4 | Taken verdelen, plannen, versiebeheer | 4: plan en afspraken |
 | P.5 en P.6 | Bouwen en testen | 5: de kern werkt; 6: alle moet-eisen (wat echt nodig is) werken en zijn getest |
-| P.7 | Tussentijdse demo en feedback | 7: de feedbacklijst |
+| P.7 | Demo en feedback | 7: de feedbacklijst |
 | P.8 en P.9 | Feedback verwerken, afmaken en opruimen | 8: plan en een taak klaar; 9: het product is af en opgeruimd |
 | P.10 | Testen met echte gebruikers | 10: het testrapport |
 | P.11 | Presenteren en opleveren | 11: opgeleverd en gepresenteerd |
@@ -155,3 +157,32 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 - **Vwo:** ongeveer 10 minuten extra voor een tweede persoon uit de wereld van de gebruiker of de vraag van de onderzoeker.
 
 Neem blad 1 tot en met 3 mee naar de volgende les.
+
+## Extra: kan het ook zonder programma? (extra)
+
+Bedenk de beste oplossing voor jullie probleem **zonder** programma, bijvoorbeeld met papier of een afspraak.
+
+Oplossing zonder programma: ............................................................................
+
+Wat doet een programma dan nog beter? Of wordt er niets beter? Leg uit.
+
+............................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Met wie heb je deze week gepraat over iets wat vaak misgaat?
+- **Stap 1, hint 2.** Begin met je eigen week. Wie regelt iets voor jouw club, werk of huis?
+- **Stap 2, hint 1.** Kijk per toets naar één gebruiker. Wanneer zou je hem de tweede keer spreken?
+- **Stap 2, hint 2.** Begin met Bereikbaar. Noem drie momenten in de komende weken. Lukt dat niet, zet dan nee.
+- **Stap 3a, hint 1.** Stel je voor dat je een dag met hem meeloopt. Wie zie je allemaal?
+- **Stap 3a, hint 2.** Begin met de eerste rij. Schrijf de gebruiker op en één ander die erbij hoort.
+- **Stap 3b, hint 1.** Wat gaat er mis, en bij wie?
+- **Stap 3b, hint 2.** Vul eerst alleen **wie** en **welke situatie** in. Bedenk daarna wat er dan misgaat.
+- **Stap 4, hint 1.** Welke vraag begint met iets wat echt een keer gebeurd is?
+- **Stap 4, hint 2.** Begin je vraag met "Wat gebeurde er de vorige keer dat".
+- **Blad 3, hint 1.** Krijg je een kort antwoord? Vraag naar één bepaalde dag.
+- **Blad 3, hint 2.** Zegt hij "vaak" of "altijd"? Vraag dan: "Wanneer was dat voor het laatst?"
+- **Extra, hint 1.** Hoe deden mensen dit toen er nog geen computers waren?
+- **Extra, hint 2.** Neem jullie probleemstelling. Bedenk één afspraak die het gevolg voorkomt.

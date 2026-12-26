@@ -1,4 +1,4 @@
-# Antwoorden P.2: Eisen opstellen
+# Antwoorden P.2: Eindproject 2: eisen opstellen
 
 Het beoordelingsmodel van het hele eindproject staat in de [antwoorden van P.1](../P.1-een-kans-zien/antwoorden.md#beoordeling-eindproject). Deze les is mijlpaal 2 en onderdeel 2 (eisen, 10 procent, samen).
 
@@ -61,6 +61,10 @@ Eis: het programma geeft 10% korting als de bestelling 20 euro of meer is.
 | 20,00 | 18,00 |
 
 De grens ligt bij 20,00: net eronder geen korting, op de grens wel. Een groep die 19,99 en 20,01 kiest, test niet op de grens zelf; een groep die 20,00 en 20,01 kiest, test niet net eronder. Voor vwo erbij: 0 euro (geen bestelling) en een negatief bedrag ("-5") als ongeldige invoer: het programma zegt dat dat niet kan.
+
+## Extra: geslaagd, maar niet geholpen?
+
+(I) Ja, dat kan bijna altijd. Voorbeeld bij Noor: een programma dat bij precies 8 en 7 spelers de goede tekst toont, maar bij 12 spelers niets. Ook goed: alle criteria slagen, maar Noor moet elke naam drie keer typen. Een goed antwoord noemt een invoer of een last die in geen criterium staat, en een nieuw criterium daarvoor.
 
 ## Het exit-ticket
 
