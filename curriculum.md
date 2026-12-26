@@ -69,7 +69,7 @@ Taal: Python.
 | D1.3 | [Invoer en datatypes](lessen/D-programmeren/D1-ontwikkelen/D1.3-invoer-en-datatypes/lesplan.md) | D1 | hv |
 | D1.4 | [Rekenen en expressies](lessen/D-programmeren/D1-ontwikkelen/D1.4-rekenen-en-expressies/lesplan.md) | D1 | hv |
 | D1.5 | [Keuzes maken met if en else](lessen/D-programmeren/D1-ontwikkelen/D1.5-if-en-else/lesplan.md) | D1 | hv |
-| D1.6 | [Meer keuzes: elif, and, or, not](lessen/D-programmeren/D1-ontwikkelen/D1.6-elif-en-logische-operatoren/lesplan.md) | D1 | hv |
+| D1.6 | [Meer keuzes met elif, and, or en not](lessen/D-programmeren/D1-ontwikkelen/D1.6-elif-en-logische-operatoren/lesplan.md) | D1 | hv |
 | D1.7 | [Herhalen met while](lessen/D-programmeren/D1-ontwikkelen/D1.7-while/lesplan.md) | D1 | hv |
 | D1.8 | [Herhalen met for en range](lessen/D-programmeren/D1-ontwikkelen/D1.8-for-en-range/lesplan.md) | D1 | hv |
 | D1.9 | [Practicum: lussen en keuzes in één spel](lessen/D-programmeren/D1-ontwikkelen/D1.9-practicum-raadspel/lesplan.md) | D1, A1 | hv |
