@@ -7,12 +7,12 @@ info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica,
 layout: cover
 ---
 
-# Een machine programmeren
+# Een Turingmachine programmeren
 
-De Turingmachine aan het werk
+Kun jij rekenen zonder te kijken?
 
 <!--
-Les G2.2. Vorige les: G2.1 Wat is rekenen? De Turingmachine. Volgende les: G2.3 Het stopprobleem.
+Les G2.2. Vorige les: G2.1 De Turingmachine: wat is rekenen?. Volgende les: G2.3 Het stopprobleem.
 Klaarleggen: werkblad G2.2 (één per leerling, met de bandstroken van opdracht 1), wisbordjes en stiften, briefjes voor het exit-ticket.
 Voor de klas: de slides 9, 11 en 13 zijn de simulator; bedien hem in het venster dat de klas ziet.
 -->
@@ -26,7 +26,7 @@ clicks: 1
 <Keuze :opties="['1010', '1111', '1100', '10110']" :goed="2" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.1 (tellen met twee cijfers).
+VOORKENNIS (0:00 tot 0:03). Ophalen uit C4.1 (tellen met alleen 0 en 1).
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is C: 1011 is elf, plus één is twaalf, en dat is 1100.
 Wie B kiest, zet er gewoon een 1 bij: dat is "plus één" als tekst. Wie A kiest, trekt één af. Wie D kiest, voegt een 0 toe: dat is keer twee.
@@ -40,12 +40,16 @@ clicks: 1
 
 # Maak van 1011 het getal 1100
 
-- Jij bent de kop en ziet de strook niet
-- Je partner is de band
+- Opdracht 1: jij bent de kop
+- Je buur is de band; jij kijkt niet
 - Jij zegt "lees", de band antwoordt
 - Daarna: schrijf dit, ga die kant op
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">Ronde 2: wissel. Maak van 111 het getal 1000.</div>
+<v-click>
+
+Ronde 2: wissel. Maak van 111 het getal 1000.
+
+</v-click>
 
 <!--
 ONTDEKKEN (0:03 tot 0:09). De band legt een strook papier neer met de cijfers 1011 en lege vakjes links en rechts (opdracht 1 op het werkblad). De kop zit achter een boek of draait zich om en ziet de strook niet.
@@ -62,7 +66,13 @@ clicks: 1
 
 # Wat moest jij als kop onthouden?
 
-<div v-click style="font-size: 32px; margin-top: 28px">In welke <Marker>fase</Marker> je zat: naar rechts lopen, of optellen.</div>
+Schrijf het op in één zin.
+
+<v-click>
+
+In welke <Marker>fase</Marker> je zat: naar rechts lopen, of optellen.
+
+</v-click>
 
 <!--
 ONTDEKKEN (0:09 tot 0:11). Eerst schrijft iedereen in één zin op een wisbordje wat ze moesten onthouden. Bordjes omhoog, ik lees er drie voor.
@@ -93,9 +103,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten: een plan in een regeltabel
-- Uitvoeren: een spoortabel invullen
-- Testen: gewoon geval en randgeval kiezen
+- Een plan omzetten in een regeltabel
+- De machine stap voor stap volgen
+- Testen met gewoon geval en randgeval
 
 </Stagger>
 
@@ -129,7 +139,13 @@ const uitleg = [
 <!--
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: per toestand en per symbool dat je kunt tegenkomen, één regel. Eén klik per regel.
 Eerst twintig seconden notatie, uit G2.1: een regel zegt "in deze toestand, bij dit symbool: schrijf dit, ga die kant op, ga naar die toestand". `_` is een leeg vakje. `stop` is de eindtoestand.
-Ik denk hardop per klik, zie het lesplan. Eerst vraag ik steeds: "Welke fase is dit? Welk symbool kan hier staan?" Dan klik ik.
+Ik denk hardop per klik. Eerst vraag ik steeds: "Welke fase is dit? Welk symbool kan hier staan?" Dan klik ik.
+Klik 1: "Fase 1: naar rechts lopen. Ik ben in q0. Bij een 0 laat ik alles staan en loop ik door."
+Klik 2: "Een 1 laat ik ook staan. Ik blijf in q0, want ik loop nog."
+Klik 3: "Een leeg vakje: het getal is op. Ik ga één vakje naar links en wissel naar q1."
+Klik 4: "Fase 2: optellen. 1 plus 1 is 0, en er gaat één naar links. Ik schrijf 0 en blijf in q1: zo onthoud ik die ene."
+Klik 5: "Een 0 plus de overdracht is 1. Er gaat niets meer door. Ik schrijf 1 en stop."
+Klik 6: "Waren alle cijfers 1, dan leest q1 een leeg vakje. Ik schrijf daar een 1 en stop."
 Ik wijs erop dat toestand q0 drie symbolen kan tegenkomen (0, 1, leeg), dus drie regels. Toestand q1 ook. Zes regels in totaal: dat is "de tabel is compleet".
 Wat ik nog niet laat zien: meerdere symbolen buiten 0, 1 en leeg, en een machine met meer dan twee toestanden.
 CONTROLE 2 (wisbordje, doel 1): "Een tabel voor 0, 1 en leeg heeft in q0 alleen regels voor 0 en 1. Is die tabel compleet, ja of nee?" Goed: nee, de regel voor een leeg vakje ontbreekt.
@@ -218,7 +234,7 @@ Ook 8 stappen, net als 1011. Dat is toeval: 1111 kost er tien.
 clicks: 1
 ---
 
-# Welke invoer vindt de ontbrekende regel?
+# Bij welke invoer loopt deze machine vast?
 
 <script setup>
 const regels = ['q0 0 0 → q0', 'q0 1 1 → q0', 'q0 _ _ ← q1', 'q1 1 0 ← q1', 'q1 0 1 ← stop']
@@ -226,22 +242,22 @@ const regels = ['q0 0 0 → q0', 'q0 1 1 → q0', 'q0 _ _ ← q1', 'q1 1 0 ← q
 
 <Turingmachine tabel :regels="regels" />
 
-<Keuze :opties="['1011', '100', '10', '111']" :goed="3" />
+<Keuze :opties="['1011', '100', '10', '11']" :goed="3" />
 
 <!--
 CONTROLE 5 (0:22 tot 0:24). Doel 3. De regel voor (q1, leeg) ontbreekt in deze tabel. Welke invoer laat de machine vastlopen?
-Goed is D (111): alleen als álle cijfers 1 zijn komt q1 bij een leeg vakje. Bij 1011, 100 en 10 stopt de overdracht eerder.
+Goed is D (11): alleen als álle cijfers 1 zijn komt q1 bij een leeg vakje. Bij 1011, 100 en 10 stopt de overdracht eerder.
 Wie een andere keuze maakt, test een gewoon geval. Ik zeg: "Drie goede tests zeggen niets over de rand. Eén test op de rand wel."
 Ik noem ook welke soorten tests dit zijn: gewoon geval (1011), randgeval (111, een lege band). Dezelfde woorden als bij D2.3.
 Daarna zeg ik: "Een machine zonder regel voor wat hij tegenkomt, loopt vast. Dat is een fout in het ontwerp, geen stoppen."
-Heeft minder dan 80% het goed, dan voer ik deze tabel met de hand uit op 111 tot hij vastloopt.
+Heeft minder dan 80% het goed, dan voer ik deze tabel met de hand uit op 11 tot hij vastloopt.
 -->
 
 ---
 layout: default
 ---
 
-# Wij doen: even of oneven aantal enen?
+# Opdracht 2: even of oneven aantal enen?
 
 <script setup>
 const start = ['even 0 0 → even', 'even 1 1 → oneven']
@@ -250,17 +266,17 @@ const start = ['even 0 0 → even', 'even 1 1 → oneven']
 <Turingmachine modus="zelf" bewerkbaar band="1101" begin="even" :regels="start" :venster="11" :invoer-regels="4" />
 
 <!--
-BEGELEIDE INOEFENING (0:24 tot 0:30). Werkblad opdracht 2. Ik doe de eerste twee regels, de klas doet de rest: ik typ wat ze zeggen.
+BEGELEIDE INOEFENING (0:24 tot 0:30). Deel nu de rest van het werkblad uit. Werkblad opdracht 2. De eerste twee regels staan er al, de klas doet de rest: ik typ wat ze zeggen.
 Taak: de machine telt de enen op de band. Is het aantal even, schrijf E achter de rij; is het oneven, schrijf N (van niet even). Beginnen in toestand even, kop op het eerste symbool.
 Toestanden hebben namen die zeggen wat ze onthouden: even en oneven. Ik zeg: "Net als bij de automaten in B3: de toestand onthoudt het enige wat nodig is."
-Ik heb twee regels getypt. Ik druk op Stap: op 1101 leest even een 1 (naar oneven), dan leest oneven de volgende 1 en daar is geen regel voor: de machine loopt vast na één stap. Dan vraag ik: "Waar loopt hij vast? Welke regel mist?"
+De eerste twee regels staan er al. Ik druk op Stap: op 1101 leest even een 1 (naar oneven), dan leest oneven de volgende 1 en daar is geen regel voor: de machine loopt vast na één stap. Dan vraag ik: "Waar loopt hij vast? Welke regel mist?"
 De klas dicteert, in deze volgorde:
   oneven 0 0 → oneven
   oneven 1 1 → even
   even _ E ← stop
   oneven _ N ← stop
 Daarna Speel af op 1101 (drie enen: N). Ik gebruik hier niet 1001: dat is de vraag van controle 6. Ik begin opnieuw met de knop Opnieuw.
-Jij doet (2 minuten): iedereen vult op het werkblad opdracht 2a aan en schrijft voor 1001 op het wisbordje wat de machine schrijft; dat is controle 6 op de volgende slide. Ik doe de eerste twee regels (2 minuten), de klas dicteert de rest (2 minuten).
+Jij doet (2 minuten): iedereen vult op het werkblad opdracht 2a aan en schrijft voor 1001 op het wisbordje wat de machine schrijft; dat is controle 6 op de volgende slide. Ik laat de eerste twee regels zien (2 minuten), de klas dicteert de rest (2 minuten).
 Ik controleer: elke toestand heeft nu drie regels (0, 1, leeg). Zes regels: de tabel is compleet.
 -->
 
@@ -290,16 +306,13 @@ Ik ga pas door als ongeveer 80% het goed heeft. Anders doe ik het nog een keer m
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 3, 4 en 5
-- Vwo: opdracht 4, 6 en 7
-- Eerste twee minuten: geen hulp
+- Havo: opdracht 3, 4a–e en 5a
+- Vwo: opdracht 4a–e, 6a–c en 7a
+- Eerst twee minuten alleen, zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Verzin zelf een machine en laat je buur hem testen.
-
-</div>
+Klaar? Verzin een machine; je buur test hem.
+Thuis havo: 4f en 5b–d. Thuis vwo: 3, 4f, 6d–e en 7b–c.
 
 <Timer :minuten="13" />
 
@@ -317,6 +330,8 @@ Ik loop eerst langs wie bij controle 5 en 6 twijfelde.
 ---
 
 # Wat neem je mee uit deze les?
+
+Schrijf je antwoorden met je naam op een briefje.
 
 1. Een machine haalt de laatste 1 weg (1111 wordt 111). Noem twee fasen. Schrijf de regels van de eerste.
 2. Een tabel heeft alleen regels voor 1 en leeg. Welke invoer loopt vast?

@@ -10,7 +10,7 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | G2.1 Wat is rekenen? De Turingmachine |
+| **Vorige les** | G2.1 De Turingmachine: wat is rekenen? |
 | **Volgende les** | G2.3 Het stopprobleem: wat geen computer kan |
 | **Voorkennis** | de Turingmachine, de notatie `q0 1 1 → q0`, `_`, `stop`, stoppen en vastlopen, de spoortabel van een machine (G2.1); een binair getal omzetten naar decimaal en terug (C4.1); toestand en overgang van een automaat (B3.1 tot en met B3.4); gewoon geval en randgeval bij testen (D1.23, D2.3) |
 
@@ -39,7 +39,7 @@ De doelen komen op slide 6, na het spel: de klas heeft het idee van fasen dan ze
 | 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:12 | Uitleg: de tabel | 7 en 8 | Bouwt de tabel regel voor regel op, controle 2 en 3 | Zegt welke fase en welk symbool, wisbordje |
 | 0:16 | Voordoen | 9 tot 12 | Voert 1011 en 111 uit, controle 4 en 5 | Wijst de regel aan |
-| 0:24 | Begeleide inoefening | 13 en 14 | Typt regels in: even of oneven, controle 6 | Dicteert regels, werkblad opdracht 2 |
+| 0:24 | Begeleide inoefening | 13 en 14 | Laat de machine stappen, typt de regels, controle 6 | Dicteert regels, werkblad opdracht 2 |
 | 0:31 | Zelfstandig werken | 15 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:44 | Afsluiting | 16 en 17 | Exit-ticket, vooruitblik | Vult het briefje in |
 
@@ -77,35 +77,19 @@ Vraag daarna: "Welke cijfers veranderden, en waarom?" De rechtse 1 werd 0 en gaf
 
 **Slide 7, 3 minuten.** Per klik komt er één regel bij. Vraag eerst: "Welke fase is dit? Welk symbool kan hier staan?" Klik dan.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Fase 1: naar rechts lopen. Ik ben in q0. Bij een 0 laat ik alles staan en loop ik door." |
-| 2 | "Een 1 laat ik ook staan. Ik blijf in q0, want ik loop nog." |
-| 3 | "Een leeg vakje: het getal is op. Ik ga één vakje naar links en wissel naar q1." |
-| 4 | "Fase 2: optellen. 1 plus 1 is 0, en er gaat één naar links. Ik schrijf 0 en blijf in q1: zo onthoud ik die ene." |
-| 5 | "Een 0 plus de overdracht is 1. Er gaat niets meer door. Ik schrijf 1 en stop." |
-| 6 | "Waren alle cijfers 1, dan leest q1 een leeg vakje. Ik schrijf daar een 1 en stop. Nu heeft elke toestand een regel voor 0, 1 en leeg: de tabel is compleet." |
+De zinnen per klik staan in de notities.
 
 Stel op slide 7 meteen moment 2 op het wisbordje: "Een tabel met symbolen 0, 1 en leeg heeft in q0 alleen regels voor 0 en 1. Is die tabel compleet, ja of nee?" (Nee: de regel voor leeg ontbreekt.)
 
 **Slide 9, 3 minuten.** Voer 1011 uit. Zeg voor elke klik: "Toestand …, de kop leest …, welke regel?" Een leerling wijst de rij aan, daarna klik je.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 tot 4 | "q0 leest 1, 0, 1 en 1. Ik laat alles staan en loop door." |
-| 5 | "Een leeg vakje. Ik draai om en ga naar q1." |
-| 6 en 7 | "q1 leest een 1: ik schrijf 0 en ga naar links. Ik blijf in q1." |
-| 8 | "q1 leest een 0: ik schrijf 1 en stop. Er staat 1100, na acht stappen." |
+De zinnen per klik staan in de notities.
 
 Zet 8 stappen op het bord; vwo gebruikt het in opdracht 6. Haakt iemand af, ga dan één stap terug en laat de rij aanwijzen.
 
 **Slide 11, 2 minuten.** Dezelfde machine op 111. De klas wijst de regel aan.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 tot 4 | "Drie keer q0 en een 1, dan een leeg vakje: ik draai om." |
-| 5 tot 7 | "Elke 1 wordt 0, en de overdracht blijft." |
-| 8 | "Nu leest q1 een leeg vakje links van het getal. Regel zes: schrijf 1. Er staat 1000. Bij 1011 gebruikte de machine regel zes nooit. Daarom test je ook de rand." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -117,7 +101,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 7 | Een tabel voor 0, 1 en leeg heeft in q0 alleen regels voor 0 en 1. Is hij compleet, ja of nee? | Nee | 1 | Wijs alle zes regels op slide 7 aan: per toestand moet elk symbool erin |
 | 3 | 8 | In q1 leest de kop een 0. Wat gebeurt er? | B (schrijf 1, links, stop) | 2 | Dezelfde vraag voor "q0 leest 1"; een leerling wijst de rij aan |
 | 4 | 10 | 111 plus 1: wat staat er na afloop? | A (1000) | 2 | Voer 111 samen uit op het bord |
-| 5 | 12 | Welke invoer vindt de ontbrekende regel? | D (111) | 3 | Voer deze tabel met de hand uit op 111 tot hij vastloopt |
+| 5 | 12 | Bij welke invoer loopt deze machine vast? | D (11) | 3 | Voer deze tabel met de hand uit op 11 tot hij vastloopt |
 | 6 | 14 | Band 1001 in de even-oneven-machine: wat schrijft hij? | A (E) | 1 en 2 | Nog een keer met 111 (drie enen: N) |
 
 Wat een fout antwoord betekent:
@@ -131,8 +115,8 @@ Wat een fout antwoord betekent:
 
 **Slide 13, 6 minuten: werkblad opdracht 2.** De machine telt de enen en schrijft E (even) of N (niet even) achter de rij.
 
-1. Jij doet (2 minuten): typ `even 0 0 → even` en `even 1 1 → oneven` in de simulator. Geen → op je toetsenbord? Typ `>` voor → en `<` voor ←. Zeg: "Net als bij een automaat uit B3 onthoudt de toestand het enige wat nodig is: even of oneven." Laat de machine op 1101 één stap doen. Hij loopt vast: "Welke regel mist er?"
-2. Samen (2 minuten): de klas dicteert de andere vier regels, jij typt. Laat alleen 1101 draaien (drie enen: N). 1001 bewaar je voor controle 6.
+1. Jij doet (2 minuten): de eerste twee regels staan er al. Druk op **Stap**. Zeg: "Net als bij een automaat uit B3 onthoudt de toestand het enige wat nodig is: even of oneven." Laat de machine op 1101 één stap doen. Hij loopt vast: "Welke regel mist er?"
+2. Samen (2 minuten): de klas dicteert de andere vier regels, jij typt. Geen → op je toetsenbord? Typ `>` voor → en `<` voor ←. Laat alleen 1101 draaien (drie enen: N). 1001 bewaar je voor controle 6.
 3. Alleen (2 minuten): iedereen vult opdracht 2a in en schrijft voor 1001 op het wisbordje wat de machine schrijft (moment 6).
 
 ## Zelfstandig werken
@@ -148,8 +132,10 @@ De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4, 6 en 7. De 
 | 3 | Spoortabel van plus één op 1101 | in de les | huiswerk |
 | 4 | Testen; een machine die nooit stopt | a tot en met e in de les, f huiswerk | a tot en met e in de les, f huiswerk |
 | 5 | Zelf een machine ontwerpen | a in de les, b tot en met d huiswerk | niet |
-| 6 | Hoeveel stappen: n + k + 2 | niet | a tot en met c in de les, d en e huiswerk |
-| 7 | Min één ontwerpen | niet | a in de les, b en c huiswerk |
+| 6 | Zelf de formule voor het aantal stappen vinden | niet | a tot en met c in de les, d en e huiswerk |
+| 7 | Min één ontwerpen; d is (extra): plus twee | niet | a in de les, b en c huiswerk, d extra |
+
+Huiswerk is ongeveer 20 minuten en kan zonder computer.
 
 Wie bij moment 5 of 6 fout had, begint met jou aan opdracht 3 en gaat daarna zelf verder. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 4) of "In welke fase zit je nu?" (opdracht 5 en 7).
 
@@ -187,8 +173,8 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %, een invoer zonder 0 … %. He
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) met de bandstroken van opdracht 1 (één per leerling).
+- De [dia's](slides.md) en het [werkblad](werkblad.md) met de bandstroken van opdracht 1 (één per leerling). Print opdracht 1 apart en deel die uit bij slide 3. Deel de rest uit bij slide 13: daar staat de tabel van plus één op.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 13 is interactief: bedien de simulator daar in het venster dat de klas ziet, niet in de presentatorweergave.
 - Voor wie thuis verder wil: `turing.py` uit [G2.1](../G2.1-wat-is-rekenen-turingmachine/turing.py).
-- De Turingmachine komt uit het artikel van Alan Turing (1936, in 1937 verbeterd). Nakijken: jaartal en bron zijn niet opnieuw geraadpleegd.
+- De Turingmachine komt uit A.M. Turing, On computable numbers (Proc. London Math. Soc., series 2, 42, 230-265, 1936; correctie in deel 43, 544-546, 1937; bron: https://www.turing.org.uk/sources/biblio4.html, geraadpleegd 2026-12-26).
