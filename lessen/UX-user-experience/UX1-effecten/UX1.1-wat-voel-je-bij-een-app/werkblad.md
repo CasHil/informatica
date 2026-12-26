@@ -2,11 +2,13 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je zegt wat een app met je doet en kiest zelf wat daarbij past.
+
 ## Opdracht 1: Vergelijk Zadel en Rit
 
 Op de slides zag je twee apps om een fiets te reserveren: Zadel (A) en Rit (B). Allebei hebben ze 3 schermen en 2 tikken. Werk samen met je buur.
 
-Schrijf vier verschillen op, en bij elk verschil wat je voelt bij A en bij B.
+Schrijf vier verschillen op. Schrijf bij elk verschil wat je voelt bij A en bij B.
 
 | Wat is er anders? | Wat voel je bij A (Zadel)? | Wat voel je bij B (Rit)? |
 | --- | --- | --- |
@@ -79,3 +81,32 @@ a. Vul drie rijen in.
 b. Schrijf een van de drie op als verwacht effect, in de vorm van opdracht 3b.
 
 ...............................................................................................................
+
+## Opdracht 6: een keuze die bij iedereen werkt? (extra)
+
+Bestaat er een ontwerpkeuze die bij iedereen hetzelfde gevoel geeft?
+
+a. Schrijf je beste kandidaat op. ..............................................................................
+
+b. Probeer je eigen kandidaat onderuit te halen. Bedenk een persoon of een moment waarbij het effect anders is.
+
+...............................................................................................................
+
+c. Stel dat je geen tegenvoorbeeld vindt. Is je kandidaat dan bewezen? Leg uit.
+
+...............................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar de woorden boven in het scherm. Praten beide apps op dezelfde manier?
+- **Opdracht 1, hint 2.** Loop ook de andere schermen langs. Let niet alleen op de woorden.
+- **Opdracht 2, hint 1.** Vraag je bij elke klacht af: kan de persoon zijn doel bereiken?
+- **Opdracht 2, hint 2.** Doe klacht 1 eerst. Welke van de twee vragen uit het kader past daarbij?
+- **Opdracht 3, hint 1.** Wat maakt jou zelf rustig op een scherm? Denk aan tempo en drukte.
+- **Opdracht 3, hint 2.** Begin met één onderdeel, bijvoorbeeld kleur. Welke kleur past bij rust?
+- **Opdracht 4, hint 1.** Stel je voor dat je al jaren spaart. Wat doet confetti dan met je?
+- **Opdracht 4, hint 2.** Bij d: met wie vergelijk je Sara, en wat vraag je hun?
+- **Opdracht 5, hint 1.** Open de app en kijk naar het eerste scherm. Wat heeft iemand daar gekozen?
+- **Opdracht 6, hint 1.** Denk aan iemand die de taal niet leest, haast heeft of slecht ziet.

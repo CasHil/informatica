@@ -36,7 +36,7 @@ Let op: een leerling die "A is beter" schrijft, noemt een oordeel. Vraag: "Wat v
 
 Niet goed bij a en b: "Ik maak een mooie app" (geen keuze), "Ouderen zijn dan blij" (geen keuze, andere gevoel dan gevraagd), "Felle kleuren" (past niet bij rust).
 
-**c.** (I) de gebruiker is niet te voorspellen; een gevoel hangt af van wie het ziet en van wat hij eerder meemaakte. Je kunt het wel toetsen: vraag gebruikers erna hoe zij zich voelden.
+**c.** (I) De gebruiker is niet te voorspellen; een gevoel hangt af van wie het ziet en van wat hij eerder meemaakte. Je kunt het wel toetsen: vraag gebruikers erna hoe zij zich voelden.
 
 ## Opdracht 4
 
@@ -56,6 +56,14 @@ Niet goed bij a en b: "Ik maak een mooie app" (geen keuze), "Ouderen zijn dan bl
 - Is het effect een gevoel of reactie en geen oordeel?
 - Heeft de leerling nagedacht over wie het anders zou voelen?
 - Klopt de vorm van het verwacht effect (keuze, bij wie, gevoel)?
+
+## Opdracht 6
+
+**a.** (I) Eigen antwoord, bijvoorbeeld een hard alarmgeluid dat schrik geeft.
+
+**b.** (I) Goed is een persoon of moment met een ander effect. Bij het alarm: een dove merkt niets, of iemand die eraan gewend is schrikt niet meer.
+
+**c.** (I) Nee. Je hebt niet iedereen op elk moment getest. Eén tegenvoorbeeld is genoeg om de uitspraak te weerleggen, veel voorbeelden bewijzen haar niet.
 
 ## Exit-ticket
 
@@ -77,7 +85,7 @@ Veelgemaakte foute antwoorden: een keuze die "leuk" is maar niet rustig (een gra
 
 | Moment | Goed | Opmerking |
 | --- | --- | --- |
-| 1 | B | Een foutmelding hoort te zeggen wat er mis is en wat je kunt doen |
+| 1 | B | Alles is weg en je kunt niet terug: "Wat als ik iets fout doe?" |
 | 2 | A | B, C en D zijn bruikbaarheid: vinden, stappen, feedback |
 | 3 | D | Eerst het gevoel (rust), dan de keuze |
 | 4 | gevoel dat past bij de melding | schuldig, verantwoordelijk, geamuseerd, geïrriteerd zijn allemaal goed |

@@ -1,6 +1,6 @@
 # Lesplan UX1.1: User experience: wat voel je bij een app?
 
-Twee apps om een fiets te huren. Ze werken even goed, en toch heeft bijna iedereen een voorkeur. Waar ligt dat aan? De leerlingen leggen de schermen naast elkaar en vinden kleine verschillen in woorden, kleur en plaatjes. Zo ontdekken ze dat elke keuze van een ontwerper iets met je doet, en voorspellen ze welk gevoel hun eigen ontwerpkeuze zal geven.
+Twee apps om een fiets te reserveren. Ze werken even goed, en toch heeft bijna iedereen een voorkeur. Waar ligt dat aan? De leerlingen leggen de schermen naast elkaar en vinden kleine verschillen in woorden, kleur en plaatjes. Zo ontdekken ze dat elke keuze van een ontwerper iets met je doet, en voorspellen ze welk gevoel hun eigen ontwerpkeuze zal geven.
 
 | | |
 | --- | --- |
@@ -34,7 +34,7 @@ De doelen komen pas op slide 8. Eerst ontdekken de leerlingen zelf dat even goed
 
 | Tijd | Fase | Slide | Wat jij doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis, controle 1, overzicht | 2, 3 | Ophaalvraag over F1.1, overzicht van het thema | Schrijft een letter op het wisbordje |
+| 0:00 | Voorkennis, controle 1, overzicht | 2, 3 | Vraagt F1.1 op, toont het thema | Schrijft een letter op het wisbordje |
 | 0:04 | Ontdekken: kiezen | 4 | Toont twee apps, telt de keuzes | Schrijft A of B |
 | 0:06 | Ontdekken: even goed | 5 | Laat zien dat ze even bruikbaar zijn | Kijkt |
 | 0:07 | Ontdekken: verschillen | 6 | Klikt door de schermen | Zoekt verschillen met de buur (opdracht 1) |
@@ -48,11 +48,11 @@ De doelen komen pas op slide 8. Eerst ontdekken de leerlingen zelf dat even goed
 | 0:45 | Exit-ticket | 17 | Deelt briefjes uit | Vult het briefje in |
 | 0:49 | Vooruitblik | 18 | Eén zin over UX1.2 | Luistert |
 
-> **Loopt de les uit?** Vat slide 5 in één zin samen. Kort het zelfstandig werken in tot 8 minuten: opdracht 2 en 4 vallen af, opdracht 3 blijft. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Vat slide 5 in één zin samen. Kort het zelfstandig werken in tot 8 minuten: havo doet 2 en 3, vwo alleen 3. Opdracht 3 toetst doel 3, dus die blijft. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Vraag uit F1.1: een app zegt alleen "Fout 409". Welke van de drie vragen van een gebruiker blijft onbeantwoord? Iedereen steekt het wisbordje tegelijk op.
+**Slide 2, 3 minuten.** Vraag uit F1.1, de les over de drie vragen van een gebruiker: je tikt op Wissen en alles is weg. Welke vraag hoort erbij? Iedereen steekt het wisbordje tegelijk op.
 
 1. Goed is B: "Wat als ik iets fout doe?" Wie D kiest, ziet een ontwerpfout nog als fout van de gebruiker. Wie A of C kiest, kent de drie vragen niet meer; pak dan de kaart van F1.1 erbij.
 2. Vraag mondeling, uit F2.2: "Wat is het verschil tussen een toetsbare uitspraak en een mening?" Kies met een naamstokje. Een voorbeeld: "Jongeren zitten meer dan twee uur per dag in de app" kun je toetsen, "de app is leuk" niet.
@@ -73,7 +73,7 @@ De doelen komen pas op slide 8. Eerst ontdekken de leerlingen zelf dat even goed
 
 1. Slide 4: toon de beginschermen van Zadel (A) en Rit (B), twee apps om een fiets te reserveren. Iedereen kiest welke prettiger voelt. Tel de keuzes op het bord en zeg niets over het waarom.
 2. Slide 5: beide apps hebben 3 schermen, 2 tikken en een foutmelding die zegt wat je moet doen. Vraag: "Ze werken even goed. Waarom koos de klas dan verschillend?"
-3. Slide 6: klik naar het foutscherm en het klaarscherm. Laat tweetallen twee minuten verschillen zoeken (opdracht 1). Klik daarna de vier verschillen aan en vraag bij elk: "Wat voel je hierbij?"
+3. Slide 6: deel het werkblad uit. Klik naar het foutscherm en het klaarscherm. Laat tweetallen twee minuten verschillen zoeken (opdracht 1). Klik daarna de vier verschillen aan en vraag bij elk: "Wat voel je hierbij?"
 4. Slide 7: geef de namen ontwerpkeuze en effect.
 
 De vier verschillen zijn de aanhef, kleur en vorm, de woorden van de foutmelding en de bevestiging. De boodschap van de foutmelding is in beide apps gelijk; alleen de woorden verschillen.
@@ -82,14 +82,7 @@ De vier verschillen zijn de aanhef, kleur en vorm, de woorden van de foutmelding
 
 ## Voordoen (hardop denken)
 
-**Slide 13, 4 minuten.** Pot is een spaarapp. Je klikt per denkstap en zegt elke stap in dezelfde vorm.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst wat de ontwerper koos, als feit en zonder oordeel: na elke storting komt confetti en staat er Goed bezig, Daan." |
-| 2 | "Nu het effect: wat doet dit met mij? Ik voel me even beloond. 'Leuk' of 'stom' zegt niets over wat er gebeurt." |
-| 3 | "Bij wie? Bij Daan, die net begint, werkt het. Iemand die al jaren elke week spaart, vindt het misschien kinderachtig." |
-| 4 | "Ik schrijf het op als verwacht effect: ik verwacht dat beginners zich beloond voelen. Ik heb het niet getoetst, maar het kan wel: ik kan het vragen." |
+**Slide 13, 4 minuten.** Pot is een spaarapp. Je klikt per denkstap. De zinnen per klik staan in de notities.
 
 Zeg erbij dat een ontwerper ook andersom kan werken, zoals op slide 11: eerst het gevoel, dan de keuze.
 
@@ -99,7 +92,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Valt het tegen? |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | "Fout 409": welke vraag blijft onbeantwoord? | B | voorkennis | De kaart van F1.1 erbij |
+| 1 | 2 | Wissen en alles is weg: welke vraag? | B | voorkennis | De kaart van F1.1 erbij |
 | 2 | 10 | Welke klacht gaat over gebruikerservaring? | A (alles werkt, maar het voelt koud en streng) | 1 | Twee klachten op het bord laten sorteren |
 | 3 | 12 | Een bank-app wil rust en veiligheid uitstralen: welke keuze past? | D (rustige kleuren en kalme woorden) | 3 | Terug naar de boete: eerst het gevoel |
 | 4 | 14 | Plantje: schrijf het effect van de melding in één zin | Een passend gevoel (schuldig, verantwoordelijk, geamuseerd) | 2 | Nog een melding: "Je plant is vandaag blij" |
@@ -127,8 +120,8 @@ Wat foute antwoorden betekenen:
 Zeg:
 
 1. "Havo maakt opdracht 2 en 3, vwo opdracht 3 en 4."
-2. "De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik."
-3. "Klaar? Begin aan opdracht 5, die je thuis afmaakt. Havo mag ook opdracht 4 doen."
+2. "De eerste twee minuten werk je alleen. Vast? Lees een hint onderaan het blad, dan je buur, dan ik."
+3. "Klaar? Havo begint aan opdracht 4, vwo aan opdracht 6. Opdracht 5 doe je thuis."
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -137,6 +130,7 @@ Zeg:
 | 3 | Een gewenst gevoel, drie ontwerpkeuzes, een verwacht effect | in de les | in de les | 5 |
 | 4 | Dezelfde keuze bij twee gebruikers, en hoe je dat toetst | extra | in de les | 5 |
 | 5 | Je eigen app ontleden | huiswerk | huiswerk | 10 |
+| 6 | Een keuze die bij iedereen werkt? | extra | extra | 5 |
 
 Geef tijdens het rondlopen geen cijfer. Vraag bij opdracht 2 "Hoe weet je dat het over het gevoel gaat?" en bij opdracht 3 en 4 "Hoe controleer je dat?".
 
@@ -157,7 +151,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 2 ook hoe vaak er e
 
 - **Havo:** opdracht 2 en 3 in de les, opdracht 5 thuis.
 - **Vwo:** opdracht 3 en 4. In opdracht 4 heeft dezelfde keuze bij twee gebruikers een ander effect, en bedenkt de leerling hoe je dat toetst (F2.2). Zo bereid je het meten van effecten voor.
-- **Snel klaar:** havo doet opdracht 4. Of bedenk een app die niet leuk wil zijn, zoals een bank of een alarm.
+- **Snel klaar:** havo doet opdracht 4, vwo opdracht 6.
 - **Meer steun:** begin samen aan opdracht 2 en gebruik bij opdracht 3 de zinsvorm op het werkblad.
 
 ## Misconcepties
@@ -175,7 +169,8 @@ Noteer na de les per vraag het percentage goed, en bij vraag 2 ook hoe vaak er e
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 6, niet eerder.
+- Geen app bij de hand voor opdracht 5? Dan ontleedt de leerling een kaartautomaat of ander scherm.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Op slide 6, 13 en 14 klik je door de stappen heen; vooruit en terug klikken werkt.
 - Er zijn geen echte merken of personen gebruikt. De testgegevens op slide 5 horen bij de les.
