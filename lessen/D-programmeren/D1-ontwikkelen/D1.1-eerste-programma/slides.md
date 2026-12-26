@@ -14,7 +14,7 @@ Kun jij voorspellen wat de computer doet?
 <!--
 Les D1.1. Vorige les: van probleem naar stappenplan (S.2). Volgende les: variabelen (D1.2).
 Klaarleggen: wisbordjes en stiften, werkblad D1.1 (één per leerling), briefjes voor het exit-ticket.
-Computers blijven dicht tot slide 16. Controleer vooraf of de editor start op de leerlingcomputers en of het Python 3.10 of nieuwer is.
+Iedereen logt bij binnenkomst in. Daarna gaat het scherm dicht of uit, tot slide 16. Controleer vooraf of de editor start op de leerlingcomputers en of het Python 3.10 of nieuwer is.
 -->
 
 ---
@@ -207,7 +207,7 @@ CONTROLE 3 (0:20 tot 0:22). Wisbordjes. Goed: A, met een spatie voor het uitroep
 B: de leerling vergeet dat de komma een spatie geeft.
 C: de leerling denkt dat de komma bij de tekst hoort. Vraag: "Staat de komma binnen of buiten de aanhalingstekens?"
 D: aanhalingstekens meegeprint, zie controle 2.
-Zeg erbij: "Klaar? Schrijf eronder hoe je Dag Yara! zonder die spatie krijgt." (zet het uitroepteken in de tekst: "Yara!")
+Pas na de klik, voor wie het goed had: "Schrijf eronder hoe je Dag Yara! zonder die spatie krijgt." (zet het uitroepteken in de tekst: "Yara!")
 -->
 
 ---
@@ -352,7 +352,7 @@ Heeft minder dan 80% een werkend programma, dan doe ik 2a nog één keer voor en
 - Havo: 3a, 3b, 4 en 5a tot 5c
 - Vwo: 3c, 3d, 4, 5 en 6
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, dan je buur
 
 Klaar? Opdracht 7. Thuis: afmaken, en opdracht 6.
 
@@ -360,7 +360,7 @@ Klaar? Opdracht 7. Thuis: afmaken, en opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
 Eerst voorspellen op papier, dan pas typen en uitvoeren.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden of nog geen werkend programma hadden. Wie bij controle 4 of 6 fout had, doet eerst met mij een voorbeeld op het bord: het laatste haakje van regel 1 weg, de melding lezen, herstellen.
 Bij een foutmelding help ik niet meteen. Ik vraag: "Welk regelnummer staat er? Wat zegt de laatste regel?" Over de aanpak vraag ik: "Hoe weet je dat je voorspelling klopt, voordat je typt?"

@@ -197,7 +197,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 2.** Eerst B, dan D. Welk antwoord hoort daarna?
 - **Opdracht 2, hint 1.** Lukt uitvoeren niet? Vergelijk elk haakje en aanhalingsteken met het voorbeeld.
 - **Opdracht 3, hint 1.** Kijk per regel: staat er een hekje voor? Waar staan komma's?
-- **Opdracht 3, hint 2.** Een komma buiten de aanhalingstekens wordt een spatie.
+- **Opdracht 3, hint 2.** Kijk naar elke komma. Staat die binnen of buiten de aanhalingstekens?
 - **Opdracht 4, hint 1.** Zoek in de melding het woord `line`.
 - **Opdracht 4, hint 2.** Tel in die regel de aanhalingstekens. Het zijn er altijd twee per tekst.
 - **Opdracht 5, hint 1.** Lees het regelnummer en de laatste regel van de melding.

@@ -133,7 +133,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 10 minuten.** Begin pas als moment 4 en 6 goed gingen. Eerst voorspellen op papier, dan typen.
 
-De slide geeft de route: havo maakt 3a, 3b, 4 en 5a tot en met 5c, vwo 3c, 3d, 4, 5 en begint aan 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 6 is huiswerk (havo ongeveer 15 minuten, vwo 10 minuten afmaken), samen met wat niet af is. Wie thuis geen Python heeft, schrijft het programma op papier, met eronder precies wat er op het scherm komt.
+De slide geeft de route: havo maakt 3a, 3b, 4 en 5a tot en met 5c, vwo 3c, 3d, 4, 5 en begint aan 6. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt opdracht 7. Opdracht 6 is huiswerk (havo ongeveer 15 minuten, vwo 10 minuten afmaken), samen met wat niet af is. Wie thuis geen Python heeft, schrijft het programma op papier, met eronder precies wat er op het scherm komt.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
