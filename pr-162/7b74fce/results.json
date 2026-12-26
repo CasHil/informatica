@@ -1,0 +1,712 @@
+{
+  "version": 3,
+  "sha": "7b74fcead941ade38cf4d3c28f2d407b875b28d5",
+  "baseSha": "f86437311ce2e0ae34ecef32e975efb916b7437a",
+  "preview": "https://pr-162.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "A part of the lesson plan opens when you ask for it",
+      "path": "/les/D1.18/",
+      "options": {},
+      "steps": [
+        "When click \"Voordoen (hardop denken)\"",
+        "Then see \"Eén klik per denkstap\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": true,
+        "error": null
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "fail",
+      "reason": "Already holds on the base branch, so it doesn't show this change. Write the criterion from what should be new. If it guards behaviour that must keep working, add \"kept\" to its page options."
+    },
+    {
+      "n": 2,
+      "title": "A hint opens under its own exercise",
+      "path": "/les/S.2/werkblad/",
+      "options": {},
+      "steps": [
+        "When click \"Hint 3\"",
+        "Then see \"probeer met je gum\""
+      ],
+      "before": {
+        "clip": "2-before.webp",
+        "held": true,
+        "error": null
+      },
+      "after": {
+        "clip": "2-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "fail",
+      "reason": "Already holds on the base branch, so it doesn't show this change. Write the criterion from what should be new. If it guards behaviour that must keep working, add \"kept\" to its page options."
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Gegevens en informatie"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat doe je eigenlijk met gegevens?"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doe je met gegevens?"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens, informatie en doelen"
+        }
+      ],
+      "path": "/dia/C1.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Gegevens en informatie"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat doe je eigenlijk met gegevens?"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doe je met gegevens?"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens, informatie en doelen"
+        }
+      ],
+      "path": "/dia/C1.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Gegevens en informatie"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat doe je eigenlijk met gegevens?"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doe je met gegevens?"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens, informatie en doelen"
+        }
+      ],
+      "path": "/dia/C1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Gegevens en informatie"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat doe je eigenlijk met gegevens?"
+        },
+        {
+          "kind": "added",
+          "text": "Wat doe je met gegevens?"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens, informatie en doelen"
+        }
+      ],
+      "path": "/dia/C1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Gegevens herkennen in een situatie"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke gegevens zitten er in een verhaal?"
+        },
+        {
+          "kind": "added",
+          "text": "Welke gegevens zitten erin?"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens vinden in een situatie"
+        }
+      ],
+      "path": "/dia/C2.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Gegevens herkennen in een situatie"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke gegevens zitten er in een verhaal?"
+        },
+        {
+          "kind": "added",
+          "text": "Welke gegevens zitten erin?"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens vinden in een situatie"
+        }
+      ],
+      "path": "/dia/C2.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Gegevens herkennen in een situatie"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke gegevens zitten er in een verhaal?"
+        },
+        {
+          "kind": "added",
+          "text": "Welke gegevens zitten erin?"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens vinden in een situatie"
+        }
+      ],
+      "path": "/dia/C2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Gegevens herkennen in een situatie"
+        },
+        {
+          "kind": "removed",
+          "text": "Welke gegevens zitten er in een verhaal?"
+        },
+        {
+          "kind": "added",
+          "text": "Welke gegevens zitten erin?"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens vinden in een situatie"
+        }
+      ],
+      "path": "/dia/C2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Binaire getallen"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe tel je met maar twee cijfers?"
+        },
+        {
+          "kind": "added",
+          "text": "Tellen met twee cijfers"
+        },
+        {
+          "kind": "added",
+          "text": "Binair, bit en byte"
+        }
+      ],
+      "path": "/dia/C4.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Binaire getallen"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe tel je met maar twee cijfers?"
+        },
+        {
+          "kind": "added",
+          "text": "Tellen met twee cijfers"
+        },
+        {
+          "kind": "added",
+          "text": "Binair, bit en byte"
+        }
+      ],
+      "path": "/dia/C4.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Binaire getallen"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe tel je met maar twee cijfers?"
+        },
+        {
+          "kind": "added",
+          "text": "Tellen met twee cijfers"
+        },
+        {
+          "kind": "added",
+          "text": "Binair, bit en byte"
+        }
+      ],
+      "path": "/dia/C4.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Binaire getallen"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe tel je met maar twee cijfers?"
+        },
+        {
+          "kind": "added",
+          "text": "Tellen met twee cijfers"
+        },
+        {
+          "kind": "added",
+          "text": "Binair, bit en byte"
+        }
+      ],
+      "path": "/dia/C4.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Negatieve getallen en kommagetallen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Negatieve getallen en kommagetallen"
+        }
+      ],
+      "path": "/dia/C4.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Negatieve getallen en kommagetallen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Negatieve getallen en kommagetallen"
+        }
+      ],
+      "path": "/dia/C4.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Negatieve getallen en kommagetallen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Negatieve getallen en kommagetallen"
+        }
+      ],
+      "path": "/dia/C4.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Negatieve getallen en kommagetallen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Negatieve getallen en kommagetallen"
+        }
+      ],
+      "path": "/dia/C4.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "SQL: sorteren, tellen en groeperen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Sorteren, tellen en groeperen"
+        }
+      ],
+      "path": "/dia/C5.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "SQL: sorteren, tellen en groeperen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Sorteren, tellen en groeperen"
+        }
+      ],
+      "path": "/dia/C5.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "SQL: sorteren, tellen en groeperen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Sorteren, tellen en groeperen"
+        }
+      ],
+      "path": "/dia/C5.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "SQL: sorteren, tellen en groeperen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Sorteren, tellen en groeperen"
+        }
+      ],
+      "path": "/dia/C5.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
