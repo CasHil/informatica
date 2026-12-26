@@ -99,7 +99,7 @@ Onderstreep de **reactie-eis**: de eis met een deadline. In de wens staat dan "s
 
 Heb je een echte micro:bit? Bouw dit dan ook: een potentiometer of sensor op pin0 en een LED (of een relais of motor met een transistor) op pin1. Potentiometer: de buitenste pootjes aan 3V en GND, het middelste aan pin0. LED: het lange pootje via een weerstand van 220 ohm aan pin1, het korte aan GND. Laat het nakijken voordat je het aanzet.
 
-**b.** Deze stap doe je altijd in de simulatie, ook met een echte micro:bit. Je docent geeft je het bestand `opstelling_test.py` (met `sim_microbit.py` en `scenarios.py` in dezelfde map). Open het, zet bij `PROCES` je proces en start het.
+**b.** Deze stap doe je altijd op de computer, ook met een echte micro:bit. Je docent geeft je het bestand `opstelling_test.py` (met `sim_microbit.py` en `scenarios.py` in dezelfde map). Open het, zet bij `PROCES` je proces en start het.
 
 Kamer en plantenbak: neem de eerste en de laatste regel van de uitvoer over. Reken per regel het gemiddelde van de drie sensorwaarden uit. Slagboom: ga naar **c. Slagboom**.
 
