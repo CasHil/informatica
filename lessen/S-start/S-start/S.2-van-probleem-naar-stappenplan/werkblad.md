@@ -225,11 +225,12 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 2.** Begin met drie keer `vooruit`. Dan staat hij op A4.
 - **Opdracht 2, hint 1.** Leg na elke regel je gum neer. Welke kant wijst hij op?
 - **Opdracht 2, hint 2.** Bij a: na `vooruit` en `draai links` staat hij op C2 en kijkt naar links.
-- **Opdracht 3, hint 1.** Tel de stappen van kolom B naar kolom E.
-- **Opdracht 3, hint 2.** Na regel 3 staat Noor op B3. Voer nu de rest uit.
+- **Opdracht 3, hint 1.** Bij a: na regel 3 staat Noor op B3. Voer nu de rest uit.
+- **Opdracht 3, hint 2.** Bij b: tel de stappen van kolom B naar kolom E.
 - **Opdracht 4, hint 1.** Welk groepje regels zie je steeds terugkomen?
-- **Opdracht 4, hint 2.** Bij a bestaat het groepje uit vier regels. Het begint met `vooruit`, `draai rechts`.
+- **Opdracht 4, hint 2.** Bij a: zoek waar regel 1 en 2 samen terugkomen. Vergelijk dan de regels erna.
 - **Opdracht 5, hint 1.** Bij een rechthoek: welk stuk komt twee keer terug?
 - **Opdracht 5, hint 2.** Bij b: welke kant kijkt de robot na elke ronde op?
+- **Opdracht 5, hint 3.** Bij c: probeer met je gum uit welke kanten hij nog op kan kijken.
 - **Opdracht 6, hint 1.** Kijk na één ronde. Kijkt de robot nog dezelfde kant op?
-- **Opdracht 6, hint 2.** Probeer eens een stuk zonder draai.
+- **Opdracht 6, hint 2.** Bij b: verander het aantal draaien in het stuk. Kijk welke kant hij na een ronde op kijkt.

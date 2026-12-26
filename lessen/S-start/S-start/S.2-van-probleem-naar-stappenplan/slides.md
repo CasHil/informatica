@@ -247,7 +247,7 @@ herhaal 3 keer:
 CONTROLE 7 en 7b (0:35 tot 0:37). Wisbordjes, tegelijk omhoog, dan klikken.
 D: 3 rondes van 2 opdrachten is 6.
 Wie A kiest, leest de herhaling niet mee. Wie B kiest, telt de rondes in plaats van de opdrachten. Wie C kiest, telt op in plaats van te vermenigvuldigen.
-CONTROLE 7b (wisbordje): "Sam maakt er twee herhalingen van: herhaal 3 keer vooruit, en daaronder herhaal 3 keer draai links. Doet de robot nog hetzelfde? Ja of nee." Goed: nee. Nu loopt hij eerst drie vakjes rechtdoor en draait dan drie keer op zijn plek. Wat samen terugkomt, hoort onder één herhaal.
+CONTROLE 7b (wisbordje): "Sam maakt er twee herhalingen van: herhaal 3 keer vooruit, en daaronder herhaal 3 keer draai links. Doet de robot nog hetzelfde? Ja of nee." Goed: nee. Ik schrijf beide stappenplannen op het bord. Nu loopt hij eerst drie vakjes rechtdoor en draait dan drie keer op zijn plek. Wat samen terugkomt, hoort onder één herhaal.
 Minder dan 80% goed: ik schrijf de zes opdrachten uit op het bord en zet er haken om per ronde.
 -->
 
@@ -258,14 +258,14 @@ Minder dan 80% goed: ik schrijf de zes opdrachten uit op het bord en zet er hake
 - Havo: opdracht 2, 3 en 4a
 - Vwo: opdracht 4a, 5a, 5c en 5d
 - Hoe: alleen, eerste twee minuten zonder hulp
-- Hulp: eerst je buur, dan ik
+- Vast? Lees een hint, dan je buur
 
 Klaar? Opdracht 6. Thuis havo: 4b en 4c. Thuis vwo: 4b, 4c, 5b en 5e.
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 7 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 6).
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 7 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tip voor wie vastloopt: schuif met een gum als robot over het raster en zet een pijltje voor de kijkrichting.
 Wat niet af is, is huiswerk: havo 4b en 4c, vwo 4b, 4c, 5b en 5e.
 -->

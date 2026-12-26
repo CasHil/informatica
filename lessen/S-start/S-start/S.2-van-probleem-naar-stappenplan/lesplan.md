@@ -135,7 +135,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 9 minuten.** Begin pas als moment 5 en 7 goed gingen. Zo niet, doe dan eerst opdracht 2a en 4a klassikaal en kort de tijd in.
 
-De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 4a, 5a, 5c en 5d. De eerste twee minuten werkt iedereen alleen. Wat niet af is, is huiswerk.
+De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 4a, 5a, 5c en 5d. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wat niet af is, is huiswerk.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
