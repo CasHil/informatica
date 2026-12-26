@@ -66,12 +66,12 @@ Op het wisbordje: ja of nee. Is de functie goed? Tegelijk omhoog. Ik turf en zeg
 <!--
 ONTDEKKEN (0:05 tot 0:10). Bedien deze slide in het venster dat de klas ziet. Versie A.
 "Er zit één fout in deze functie. Jullie mogen cijfers testen. Wie vindt hem in zo weinig mogelijk tests?" Werkblad, opdracht Ontdekken: de leerlingen schrijven elke test mee.
+Iedereen schrijft eerst stil één test op. Noemt iemand meteen 5,5: "Bewaar hem." Laat eerst drie gewone tests slagen.
 De klas roept een cijfer, ik vraag eerst "Wat verwacht je?" en klik dan. De eerste voorstellen zijn meestal 8, 2, 6: allemaal goed.
 Als het stokt: "Jullie testen steeds cijfers waar je zeker van bent. Waar zou de schrijver zich vergist kunnen hebben?"
 Iemand noemt 5,5. Klik: verwacht voldoende, gekregen onvoldoende. De fout zit precies op de grens (de schrijver typte > waar >= moest).
 Dan "Toon de grenzen": de lijn bestaat uit vier stukken. "Waar zou jij nog meer testen?" Laat 1, 10 en 0 noemen, maar test ze nog niet: dat komt op slide 13.
 De klas let op welke cijfers de fout vinden: midden in een stuk of op de grens.
-Iedereen schrijft eerst stil één test op. Noemt iemand meteen 5,5: "Bewaar hem." Laat eerst drie gewone tests slagen.
 Voor ik doorga verklaart een leerling in eigen woorden waar je fouten vindt.
 -->
 
@@ -302,7 +302,7 @@ Heeft minder dan 80% het goed bij het wisbordje, dan zet ik "Toon de grenzen" aa
 
 Eerst verwacht invullen. Klaar? Opdracht 6.
 
-Thuis havo: 3b, 3c en 3d. Thuis vwo: 2a tot en met 2e, 3b, 3c, 5 en de rest van 4.
+Thuis havo: 3b, 3c en 3d. Thuis vwo: 2a tot en met 2e, 3a tot en met 3c, 5 en de rest van 4.
 
 <Timer :minuten="9" />
 
@@ -311,7 +311,7 @@ ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders d
 Ik zeg de zes punten: wat (de route; wie bij controle 4 een fout antwoord had, werkt eerst met mij aan opdracht 2a en 2b), hoe (alleen, de eerste twee minuten zonder hulp, eerst verwacht invullen en dan uitvoeren), hoe lang (de timer), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (ik kijk mee en geef geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij controle 4 aan één kant van de grens bleven.
 Mijn vaste vragen over de taak: "Waar slaat de uitkomst om?" "Welke waarde ligt er net naast?" "Heb je verwacht ingevuld voor je de code las?" Over de aanpak: "Hoe weet je dat je de grens goed hebt gekozen?"
-Huiswerk: havo opdracht 3b, 3c en 3d; vwo opdracht 2a tot en met 2e, 3b, 3c, 5 en de rest van 4. Klaar? Opdracht 6.
+Huiswerk: havo opdracht 3b, 3c en 3d; vwo opdracht 2a tot en met 2e, 3a tot en met 3c, 5 en de rest van 4. Klaar? Opdracht 6.
 -->
 
 ---

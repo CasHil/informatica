@@ -84,7 +84,7 @@ Kan de klas een rij niet voorzeggen, ga dan een klik terug en laat een leerling 
 
 **Slide 9, 7 minuten.** De eis van `tarief(leeftijd)` in vier regels; de code staat er niet bij. Stel jezelf steeds dezelfde drie vragen: "Welke stukken zijn er?", "Waar liggen de grenzen?" en "Wat mag niet?"
 
-De zinnen per klik staan in de notities.
+De zinnen staan op de slide, de vragen vóór een klik in de notities.
 
 **Slide 11, 4 minuten.** Drie rijen van de tabel als code, onder de functie. De functie staat op regel 1 tot en met 9, dus de asserts beginnen bij regel 11.
 
@@ -129,7 +129,7 @@ Dit moet in de les af. Havo: 2a tot en met 2e. Vwo: 4a tot en met 4c.
 | --- | --- | --- | --- |
 | 2 | Verzendkosten: testtabel, de fout vinden en herstellen | in de les | 2a tot en met 2e huiswerk |
 | 3a | Voorspellen wat vier asserts doen | in de les | huiswerk |
-| 3b tot en met 3d | De asserts uitvoeren en aanvullen | huiswerk | huiswerk |
+| 3b tot en met 3d | De asserts uitvoeren en aanvullen | huiswerk | 3b en 3c huiswerk |
 | 4 | Randen bij een lijst, en een gat in de eis | extra | 4a tot en met 4d in de les, rest thuis |
 | 5 | Tekst die geen getal is | extra | huiswerk |
 | 6 | Een test die liegt, en tests voor je eigen functie | extra | extra |
