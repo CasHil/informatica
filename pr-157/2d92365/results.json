@@ -1,0 +1,1101 @@
+{
+  "version": 3,
+  "sha": "2d923651ca38a2c0ec1345b7dd25cc19c5ec15d7",
+  "baseSha": "f86437311ce2e0ae34ecef32e975efb916b7437a",
+  "preview": "https://pr-157.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D1.15 opens with what the student learns",
+      "path": "/les/D1.15/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je laat de computer een woord letter voor letter bekijken en er een nieuwe tekst van maken.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je laat de computer een woord letter voor letter bekijken en er een nieuwe tekst van maken.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat betekent het getal 214?"
+        },
+        {
+          "kind": "added",
+          "text": "Tupel of record"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens die bij elkaar horen"
+        }
+      ],
+      "path": "/dia/B2.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat betekent het getal 214?"
+        },
+        {
+          "kind": "added",
+          "text": "Tupel of record"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens die bij elkaar horen"
+        }
+      ],
+      "path": "/dia/B2.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat betekent het getal 214?"
+        },
+        {
+          "kind": "added",
+          "text": "Tupel of record"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens die bij elkaar horen"
+        }
+      ],
+      "path": "/dia/B2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat betekent het getal 214?"
+        },
+        {
+          "kind": "added",
+          "text": "Tupel of record"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens die bij elkaar horen"
+        }
+      ],
+      "path": "/dia/B2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een woord, vakje voor vakje"
+        },
+        {
+          "kind": "removed",
+          "text": "Tekst als rij tekens"
+        },
+        {
+          "kind": "added",
+          "text": "Tekst doorlopen, teken voor teken"
+        },
+        {
+          "kind": "added",
+          "text": "Wat ziet de computer als jij een woord typt?"
+        }
+      ],
+      "path": "/dia/D1.15/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een woord, vakje voor vakje"
+        },
+        {
+          "kind": "removed",
+          "text": "Tekst als rij tekens"
+        },
+        {
+          "kind": "added",
+          "text": "Tekst doorlopen, teken voor teken"
+        },
+        {
+          "kind": "added",
+          "text": "Wat ziet de computer als jij een woord typt?"
+        }
+      ],
+      "path": "/dia/D1.15/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een woord, vakje voor vakje"
+        },
+        {
+          "kind": "removed",
+          "text": "Tekst als rij tekens"
+        },
+        {
+          "kind": "added",
+          "text": "Tekst doorlopen, teken voor teken"
+        },
+        {
+          "kind": "added",
+          "text": "Wat ziet de computer als jij een woord typt?"
+        }
+      ],
+      "path": "/dia/D1.15/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een woord, vakje voor vakje"
+        },
+        {
+          "kind": "removed",
+          "text": "Tekst als rij tekens"
+        },
+        {
+          "kind": "added",
+          "text": "Tekst doorlopen, teken voor teken"
+        },
+        {
+          "kind": "added",
+          "text": "Wat ziet de computer als jij een woord typt?"
+        }
+      ],
+      "path": "/dia/D1.15/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "Tupels en records"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "Tupels en records"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tekst als rij tekens"
+        },
+        {
+          "kind": "added",
+          "text": "Tekst doorlopen, teken voor teken"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tekst als rij tekens"
+        },
+        {
+          "kind": "added",
+          "text": "Tekst doorlopen, teken voor teken"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B2.2 Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "B2.2 Tupels en records"
+        }
+      ],
+      "path": "/les/B2.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B2.2 Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "B2.2 Tupels en records"
+        }
+      ],
+      "path": "/les/B2.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B2.2 Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "B2.2 Tupels en records"
+        }
+      ],
+      "path": "/les/B2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B2.2 Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "B2.2 Tupels en records"
+        }
+      ],
+      "path": "/les/B2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B2.2 Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "B2.2 Tupels en records"
+        }
+      ],
+      "path": "/les/B2.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B2.2 Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "B2.2 Tupels en records"
+        }
+      ],
+      "path": "/les/B2.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B2.2 Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "B2.2 Tupels en records"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B2.2: Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "removed",
+          "text": "Drie vragen om te kiezen: Zijn het veel waarden van hetzelfde soort? Is het aantal vast (nee: rij)? Is er een vaste afspraak over de volgorde (ja: tupel, nee: record)? Datatypen: tekst (str), geheel getal (int), kommagetal (float), waar of onwaar (bool)."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B2.2: Tupels en records"
+        },
+        {
+          "kind": "added",
+          "text": "Drie vragen om te kiezen: Zijn de waarden van hetzelfde soort? Is het aantal vast? Heeft elke waarde een eigen betekenis die je wilt kunnen zien? Datatypen: tekst (str), geheel getal (int), kommagetal (float), waar of onwaar (bool)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "de afmetingen van een foto in pixels: 1920 breed en 1080 hoog tupel twee waarden in een vaste volgorde (breedte, hoogte) met een vaste lengte"
+        },
+        {
+          "kind": "removed",
+          "text": "een film met titel, regisseur, jaar en of je hem gezien hebt record verschillende soorten waarden (tekst, tekst, geheel getal, waar of onwaar); vast aantal (vier), en geen vaste afspraak over de volgorde: je hebt namen nodig"
+        },
+        {
+          "kind": "added",
+          "text": "de afmetingen van een foto in pixels: (1920, 1080) tupel twee waarden in een vaste volgorde (breedte, hoogte) met een vaste lengte"
+        },
+        {
+          "kind": "added",
+          "text": "een film met titel, regisseur, jaar en of je hem gezien hebt record verschillende soorten waarden (tekst, tekst, geheel getal, waar of onwaar), elk met een eigen betekenis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "de plek van een speler op een spelbord: x is 4 en y is 7 tupel twee waarden in een vaste volgorde (x, y) met een vaste lengte"
+        },
+        {
+          "kind": "added",
+          "text": "de coördinaten van een speler op een spelbord: (4, 7) tupel twee waarden in een vaste volgorde (x, y) met een vaste lengte"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "titel \"Sterrenrace\" tekst (str)"
+        },
+        {
+          "kind": "removed",
+          "text": "maker \"Studio Noord\" tekst (str)"
+        },
+        {
+          "kind": "removed",
+          "text": "jaar 2021 geheel getal (int)"
+        },
+        {
+          "kind": "removed",
+          "text": "uitgespeeld False waar of onwaar (bool)"
+        },
+        {
+          "kind": "removed",
+          "text": "De veldnamen mogen anders heten (bijvoorbeeld uitgespeeld of is_uitgespeeld), als ze maar duidelijk zijn. Een jaar als tekst (\"2021\") is geen goed datatype als je ermee wilt rekenen of vergelijken; als een leerling dat toch kiest, vraag ik: \"Kun je 2021 + 1 doen?\""
+        },
+        {
+          "kind": "added",
+          "text": "titel \"Het geheim van de oude klok\" tekst (str)"
+        },
+        {
+          "kind": "added",
+          "text": "auteur \"A. de Vries\" tekst (str)"
+        },
+        {
+          "kind": "added",
+          "text": "jaar 1998 geheel getal (int)"
+        },
+        {
+          "kind": "added",
+          "text": "uitgeleend False waar of onwaar (bool)"
+        },
+        {
+          "kind": "added",
+          "text": "De veldnamen mogen anders heten (bijvoorbeeld uitgeleend of is_uitgeleend), als ze maar duidelijk zijn. Een jaar als tekst (\"1998\") is geen goed datatype als je ermee wilt rekenen of vergelijken; als een leerling dat toch kiest, vraag ik: \"Kun je 1998 + 1 doen?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "game = {\"titel\": \"Sterrenrace\", \"maker\": \"Studio Noord\", \"jaar\": 2021, \"uitgespeeld\": False}"
+        },
+        {
+          "kind": "added",
+          "text": "boek = {\"titel\": \"Het geheim van de oude klok\", \"auteur\": \"A. de Vries\", \"jaar\": 1998, \"uitgeleend\": False}"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T1) game[\"jaar\"], bijvoorbeeld in print(game[\"jaar\"]). Veelgemaakte fout: game[2] (een index bij een dictionary geeft een KeyError)."
+        },
+        {
+          "kind": "removed",
+          "text": "d. (T1) game[\"uitgespeeld\"] = True."
+        },
+        {
+          "kind": "added",
+          "text": "c. (T1) boek[\"jaar\"], bijvoorbeeld in print(boek[\"jaar\"]). Veelgemaakte fout: boek[2] (een index bij een dictionary geeft een KeyError)."
+        },
+        {
+          "kind": "added",
+          "text": "d. (T1) boek[\"uitgeleend\"] = True."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T1) De regel probeert de eerste waarde van het tupel plek te veranderen. Dat kan niet: Python geeft TypeError: 'tuple' object does not support item assignment."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T1) TypeError: 'tuple' object does not support item assignment."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T2) Een tupel: twee waarden (kolom en hoogte) in een vaste volgorde, met een vaste lengte; een schaakbord verandert niet van maat. Een record met de veldnamen kolom en hoogte mag ook, als de leerling zegt dat de namen helpen. Geen goed antwoord: \"een rij\", want de waarden zijn niet van hetzelfde soort (een letter en een cijfer) en de plek van elke waarde heeft een eigen betekenis."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Een record: een vast aantal waarden (vier), en geen vaste afspraak over de volgorde. Je hebt dus namen nodig. Veldnamen zoals naam, geboortedatum, contributie_betaald en wedstrijden. Veel leden samen zijn een rij van records."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Een tupel: twee waarden (kolom en rij) in een vaste volgorde, met een vaste lengte; een schaakbord verandert niet van maat. Een record met de veldnamen kolom en rij mag ook, als de leerling zegt dat de namen helpen. Geen goed antwoord: \"een rij\", want de waarden zijn niet van hetzelfde soort (een letter en een cijfer) en de plek van elke waarde heeft een eigen betekenis."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Een record: vier waarden van verschillende soorten (tekst, datum, waar of onwaar, geheel getal), een vast aantal en elk een eigen betekenis. Veldnamen zoals naam, geboortedatum, contributie_betaald en wedstrijden. Veel leden samen zijn een rij van records."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "e. (I) De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan. In de klasse zie je op één plek welke velden elke leerling krijgt. Voor een klein programma is de dictionary eenvoudiger, want je schrijft geen klasse. Allebei goed als de reden klopt."
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan, De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan, en in de klasse zie je op één plek welke velden elke leerling bij het aanmaken krijgt (Python laat je daarna nog wel nieuwe attributen toevoegen). Voor een klein programma is de dictionary eenvoudiger (geen klasse schrijven). Allebei goed als de reden klopt.. Voor een klein programma is de dictionary eenvoudiger (geen klasse schrijven). Allebei goed als de reden klopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "e. (I) print(t) geeft ([1, 2, 4], 3). Het tupel bevat nog steeds dezelfde lijst, maar die lijst zelf is veranderd. t[0] = [9] geeft een TypeError: je mag geen andere waarde in het tupel zetten. Een goed antwoord zegt dat het tupel vast is, maar een lijst erin niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1, doel 1) Een plek op een raster (x is 3, y is 5) is een tupel (twee waarden in een vaste volgorde, een vaste lengte). De prijzen op een kassabon zijn een rij (veel waarden van hetzelfde soort, het aantal verschilt per bon). Een speler met naam en score is een record (vast aantal, geen vaste afspraak over de volgorde, dus namen nodig). Veelgemaakte fouten: \"rij\" voor de plek (twee getallen van hetzelfde soort, maar met een eigen betekenis per plek) en \"tupel\" voor de speler."
+        },
+        {
+          "kind": "added",
+          "text": "(T1, doel 1) Een plek (3, 5) is een tupel (twee waarden in een vaste volgorde, een vaste lengte). De prijzen op een kassabon zijn een rij (veel waarden van hetzelfde soort, het aantal verschilt per bon). Een speler met naam en score is een record (verschillende soorten, elk met een eigen betekenis). Veelgemaakte fouten: \"rij\" voor de plek (twee getallen van hetzelfde soort, maar met een eigen betekenis per plek) en \"tupel\" voor de speler."
+        }
+      ],
+      "path": "/les/B2.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B2.2 Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "B2.2 Tupels en records"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B2.2: Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "removed",
+          "text": "Drie vragen om te kiezen: Zijn het veel waarden van hetzelfde soort? Is het aantal vast (nee: rij)? Is er een vaste afspraak over de volgorde (ja: tupel, nee: record)? Datatypen: tekst (str), geheel getal (int), kommagetal (float), waar of onwaar (bool)."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B2.2: Tupels en records"
+        },
+        {
+          "kind": "added",
+          "text": "Drie vragen om te kiezen: Zijn de waarden van hetzelfde soort? Is het aantal vast? Heeft elke waarde een eigen betekenis die je wilt kunnen zien? Datatypen: tekst (str), geheel getal (int), kommagetal (float), waar of onwaar (bool)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "de afmetingen van een foto in pixels: 1920 breed en 1080 hoog tupel twee waarden in een vaste volgorde (breedte, hoogte) met een vaste lengte"
+        },
+        {
+          "kind": "removed",
+          "text": "een film met titel, regisseur, jaar en of je hem gezien hebt record verschillende soorten waarden (tekst, tekst, geheel getal, waar of onwaar); vast aantal (vier), en geen vaste afspraak over de volgorde: je hebt namen nodig"
+        },
+        {
+          "kind": "added",
+          "text": "de afmetingen van een foto in pixels: (1920, 1080) tupel twee waarden in een vaste volgorde (breedte, hoogte) met een vaste lengte"
+        },
+        {
+          "kind": "added",
+          "text": "een film met titel, regisseur, jaar en of je hem gezien hebt record verschillende soorten waarden (tekst, tekst, geheel getal, waar of onwaar), elk met een eigen betekenis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "de plek van een speler op een spelbord: x is 4 en y is 7 tupel twee waarden in een vaste volgorde (x, y) met een vaste lengte"
+        },
+        {
+          "kind": "added",
+          "text": "de coördinaten van een speler op een spelbord: (4, 7) tupel twee waarden in een vaste volgorde (x, y) met een vaste lengte"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "titel \"Sterrenrace\" tekst (str)"
+        },
+        {
+          "kind": "removed",
+          "text": "maker \"Studio Noord\" tekst (str)"
+        },
+        {
+          "kind": "removed",
+          "text": "jaar 2021 geheel getal (int)"
+        },
+        {
+          "kind": "removed",
+          "text": "uitgespeeld False waar of onwaar (bool)"
+        },
+        {
+          "kind": "removed",
+          "text": "De veldnamen mogen anders heten (bijvoorbeeld uitgespeeld of is_uitgespeeld), als ze maar duidelijk zijn. Een jaar als tekst (\"2021\") is geen goed datatype als je ermee wilt rekenen of vergelijken; als een leerling dat toch kiest, vraag ik: \"Kun je 2021 + 1 doen?\""
+        },
+        {
+          "kind": "added",
+          "text": "titel \"Het geheim van de oude klok\" tekst (str)"
+        },
+        {
+          "kind": "added",
+          "text": "auteur \"A. de Vries\" tekst (str)"
+        },
+        {
+          "kind": "added",
+          "text": "jaar 1998 geheel getal (int)"
+        },
+        {
+          "kind": "added",
+          "text": "uitgeleend False waar of onwaar (bool)"
+        },
+        {
+          "kind": "added",
+          "text": "De veldnamen mogen anders heten (bijvoorbeeld uitgeleend of is_uitgeleend), als ze maar duidelijk zijn. Een jaar als tekst (\"1998\") is geen goed datatype als je ermee wilt rekenen of vergelijken; als een leerling dat toch kiest, vraag ik: \"Kun je 1998 + 1 doen?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "game = {\"titel\": \"Sterrenrace\", \"maker\": \"Studio Noord\", \"jaar\": 2021, \"uitgespeeld\": False}"
+        },
+        {
+          "kind": "added",
+          "text": "boek = {\"titel\": \"Het geheim van de oude klok\", \"auteur\": \"A. de Vries\", \"jaar\": 1998, \"uitgeleend\": False}"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T1) game[\"jaar\"], bijvoorbeeld in print(game[\"jaar\"]). Veelgemaakte fout: game[2] (een index bij een dictionary geeft een KeyError)."
+        },
+        {
+          "kind": "removed",
+          "text": "d. (T1) game[\"uitgespeeld\"] = True."
+        },
+        {
+          "kind": "added",
+          "text": "c. (T1) boek[\"jaar\"], bijvoorbeeld in print(boek[\"jaar\"]). Veelgemaakte fout: boek[2] (een index bij een dictionary geeft een KeyError)."
+        },
+        {
+          "kind": "added",
+          "text": "d. (T1) boek[\"uitgeleend\"] = True."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T1) De regel probeert de eerste waarde van het tupel plek te veranderen. Dat kan niet: Python geeft TypeError: 'tuple' object does not support item assignment."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T1) TypeError: 'tuple' object does not support item assignment."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T2) Een tupel: twee waarden (kolom en hoogte) in een vaste volgorde, met een vaste lengte; een schaakbord verandert niet van maat. Een record met de veldnamen kolom en hoogte mag ook, als de leerling zegt dat de namen helpen. Geen goed antwoord: \"een rij\", want de waarden zijn niet van hetzelfde soort (een letter en een cijfer) en de plek van elke waarde heeft een eigen betekenis."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Een record: een vast aantal waarden (vier), en geen vaste afspraak over de volgorde. Je hebt dus namen nodig. Veldnamen zoals naam, geboortedatum, contributie_betaald en wedstrijden. Veel leden samen zijn een rij van records."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Een tupel: twee waarden (kolom en rij) in een vaste volgorde, met een vaste lengte; een schaakbord verandert niet van maat. Een record met de veldnamen kolom en rij mag ook, als de leerling zegt dat de namen helpen. Geen goed antwoord: \"een rij\", want de waarden zijn niet van hetzelfde soort (een letter en een cijfer) en de plek van elke waarde heeft een eigen betekenis."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Een record: vier waarden van verschillende soorten (tekst, datum, waar of onwaar, geheel getal), een vast aantal en elk een eigen betekenis. Veldnamen zoals naam, geboortedatum, contributie_betaald en wedstrijden. Veel leden samen zijn een rij van records."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "e. (I) De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan. In de klasse zie je op één plek welke velden elke leerling krijgt. Voor een klein programma is de dictionary eenvoudiger, want je schrijft geen klasse. Allebei goed als de reden klopt."
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan, De klasse is fijner in een groter programma: de editor kent de attributen en vult ze aan, en in de klasse zie je op één plek welke velden elke leerling bij het aanmaken krijgt (Python laat je daarna nog wel nieuwe attributen toevoegen). Voor een klein programma is de dictionary eenvoudiger (geen klasse schrijven). Allebei goed als de reden klopt.. Voor een klein programma is de dictionary eenvoudiger (geen klasse schrijven). Allebei goed als de reden klopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "e. (I) print(t) geeft ([1, 2, 4], 3). Het tupel bevat nog steeds dezelfde lijst, maar die lijst zelf is veranderd. t[0] = [9] geeft een TypeError: je mag geen andere waarde in het tupel zetten. Een goed antwoord zegt dat het tupel vast is, maar een lijst erin niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1, doel 1) Een plek op een raster (x is 3, y is 5) is een tupel (twee waarden in een vaste volgorde, een vaste lengte). De prijzen op een kassabon zijn een rij (veel waarden van hetzelfde soort, het aantal verschilt per bon). Een speler met naam en score is een record (vast aantal, geen vaste afspraak over de volgorde, dus namen nodig). Veelgemaakte fouten: \"rij\" voor de plek (twee getallen van hetzelfde soort, maar met een eigen betekenis per plek) en \"tupel\" voor de speler."
+        },
+        {
+          "kind": "added",
+          "text": "(T1, doel 1) Een plek (3, 5) is een tupel (twee waarden in een vaste volgorde, een vaste lengte). De prijzen op een kassabon zijn een rij (veel waarden van hetzelfde soort, het aantal verschilt per bon). Een speler met naam en score is een record (verschillende soorten, elk met een eigen betekenis). Veelgemaakte fouten: \"rij\" voor de plek (twee getallen van hetzelfde soort, maar met een eigen betekenis per plek) en \"tupel\" voor de speler."
+        }
+      ],
+      "path": "/les/B2.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
