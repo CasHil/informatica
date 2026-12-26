@@ -57,7 +57,7 @@ Het langste stuk uitleg achter elkaar is de code op slide 10 en 11: 7 minuten, e
 
 Daarna mondeling: "Wat doet `sleep(2000)`?" Twee seconden wachten. Wie "twee milliseconden" zegt, kent de eenheid nog niet; dat speelt bij de tijden in de code.
 
-**Slide 3, 1 minuut.** Lees de lessen van de unit voor: toestanden, de regelkring, op tijd reageren, het practicum en de eindopdracht. Vwo heeft daarna nog soepel regelen en meer dingen tegelijk.
+**Slide 3, 1 minuut.** Lees de lessen van de unit voor: toestanden, de regelkring, hoe snel een besturing moet reageren, het practicum en de eindopdracht. Vwo heeft daarna nog soepel regelen en meer taken tegelijk.
 
 ## Uitleg in kleine stappen
 

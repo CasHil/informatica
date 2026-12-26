@@ -12,7 +12,7 @@ layout: cover
 Waarom doet een knop soms niets?
 
 <!--
-Les M2.1. Vorige les: meten is niet weten (M1.4). Volgende les: meten, beslissen, bijsturen (M2.2).
+Les M2.1. Vorige les: meetfouten, ruis en ijken (M1.4). Volgende les: meten, beslissen, bijsturen (M2.2).
 Klaarleggen: wisbordjes en stiften, werkblad M2.1 (één per leerling), exit-tickets.
 Hardware is niet nodig: de code draait ook op de computer met de nagebootste micro:bit (zie lesplan, Materiaal).
 -->
@@ -41,14 +41,14 @@ Brugzin: "Een draaihek is een machine met een toestand. Vandaag bouwen we er zel
 # Dit komt er in M2: van proces tot systeem
 
 - Eerst toestanden, dan meten en bijsturen
-- Daarna op tijd reageren
+- Daarna snel genoeg reageren
 - Dan een model, opstelling en besturing
 - Tot slot de eindopdracht
 
 <!--
 OVERZICHT (0:03 tot 0:04). Eerste les van de unit, dus eerst de lijn van het geheel.
 Ik zeg: "Aan het eind van M2 bouw je een systeem dat een proces bestuurt, zoals een verwarming of een voetgangerslicht. Vandaag begin je met het model: een toestandsdiagram."
-Daarna: de regelkring (meten, beslissen, bijsturen), op tijd reageren, dan in het practicum zelf een model en een opstelling maken en de besturing programmeren en testen. De eindopdracht sluit de unit af. Het vwo heeft daarna nog twee lessen: soepel regelen en meer dingen tegelijk doen.
+Daarna: de regelkring (meten, beslissen, bijsturen), hoe snel een besturing moet reageren, dan in het practicum zelf een model en een opstelling maken en de besturing programmeren en testen. De eindopdracht sluit de unit af. Het vwo heeft daarna nog twee lessen: soepel regelen en meer taken tegelijk doen.
 Ik kondig niets aan dat niet in de lessen van deze unit staat.
 -->
 
