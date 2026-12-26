@@ -67,6 +67,7 @@ Tel de trap van hoogte 4. Los daarna hoogte 10 en 11 op zonder te tekenen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Werkblad, opdracht 1a tot en met 1d, in tweetallen, drie minuten.
+Wie klaar is: "Hoeveel blokjes heeft hoogte 100? Kan het zonder alle tussenstappen?"
 a: de trap van hoogte 4 heeft 10 blokjes. b: hoogte 10 heeft 55 blokjes, hoogte 11 heeft 66. c: hoe vond je b zo snel? d: bij welke hoogte weet je het antwoord zonder iets uit te rekenen?
 Ik zeg niets over functies. Ik luister of leerlingen zeggen: "de vorige plus de nieuwe kolom".
 Bespreken: "Hoe wist je hoogte 10 zo snel?" Ik gebruikte het antwoord van hoogte 9. "En als je hoogte 9 niet had gekregen?" Dan vraag ik hoogte 8. "Waar houdt dat op?" Bij hoogte 1.
@@ -136,7 +137,7 @@ clicks: 3
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na het spel: de klas heeft het idee dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
-Waarom dit ertoe doet: veel dingen bevatten een kleinere versie van zichzelf. Een map met mappen erin, een reactie op een reactie, een doos in een doos. Met een lus alleen kom je daar niet doorheen. En wie recursie kan naspelen, snapt de stapel kaders echt.
+Waarom dit ertoe doet: veel dingen bevatten een kleinere versie van zichzelf. Een map met mappen erin, een reactie op een reactie, een doos in een doos. Met een vast aantal lussen in elkaar kom je daar niet doorheen. En wie recursie kan naspelen, snapt de stapel kaders echt.
 -->
 
 ---
@@ -285,7 +286,7 @@ def tel(n):
 CONTROLE 2 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed is A: er is een basisgeval, maar de stap loopt ervan weg. tel(3) vraagt tel(4), die vraagt tel(5). De 0 komt nooit.
 Wie B kiest, leest wat de functie had moeten doen en ziet de plus niet. Wie C kiest, denkt dat een basisgeval altijd bereikt wordt. Wie D kiest, speelt één stap na en stopt.
-Vervolgvraag: "Welk teken moet anders?" De plus in n + 1 wordt een min. Dan geeft tel(3) 3.
+Vervolgvraag: "Welk teken moet anders?" De plus in n + 1 wordt een min. Dan geeft tel(3) 3. "En hoeveel kaders liggen er dan?" Vier: ook n is 0 krijgt een kader.
 Minder dan 80% goed: tel(3) op het bord naspelen, drie kaders ver, met de vraag "Kom ik dichter bij 0?"
 CONTROLE 2b, wisbordje: "Is de regel return n + blokjes(n - 1) het basisgeval, ja of nee?" (nee: dat is de recursieve stap; het basisgeval is de regel waar de functie het antwoord meteen geeft).
 -->
@@ -382,7 +383,7 @@ Minder dan 80% goed: de tabel van 2d samen afmaken op het bord, zelfstandig werk
 # Nu jij: werk verder op het werkblad
 
 - Basisroute: 3a tot en met 3c, dan 4a, 4b, 4d
-- Verdieping: 4b tot en met 4d, dan 6a tot en met 6c
+- Verdieping: 3d, 4b en 4d, dan 6a tot en met 6c
 - Twee minuten alleen, dan je buur, dan ik
 - Klaar? Opdracht 7
 
@@ -398,7 +399,8 @@ Thuis basis: 3d, 3e, 4c en 5a tot en met 5d. Thuis verdieping: 6c af, 5a, 5e tot
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 2 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 2 of 4 twijfelde, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 3, 4, 6a en 6b zijn op papier, 6c is op de computer. De verdiepingsroute slaat 4a over (dat is de vorige slide met het basisgeval weg) en maakt 6c thuis af. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 3, 4, 6a en 6b zijn op papier, 6c is op de computer. De verdiepingsroute doet van opdracht 3 alleen 3d, slaat 4a en 4c over en maakt 6c thuis af.
+Bij 3d: "Het kader is terug bij zijn bladwijzer. Staat er nog een regel onder?" Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: bij 3b de uitvoer 3 2 1 (de leerling vergeet dat print pas na de terugkeer komt), en bij 4 het basisgeval wel vinden maar niet nagaan of de stap er komt.
 Mijn vraag: "Teken de stapel. Welk kader is als eerste klaar?" Bij opdracht 3: "Welk kader print als eerste?"
 Huiswerk: basisroute 3d, 3e, 4c en 5a tot en met 5d (ongeveer 25 minuten), verdiepingsroute 6c afmaken, 5a, 5e tot en met 5g, 6d tot en met 6f (ongeveer 25 minuten). Opdracht 7 is extra.
@@ -433,7 +435,7 @@ def keer(a, b):
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur. keer(a, b) rekent a keer b uit door a steeds op te tellen.
 Antwoorden: 1: b - 1; regel 2 en 3. 2: 12 (4 + 4 + 4 + 0). 3: een lus, of gewoon a * b: het is een rij optellingen, er zit niets genests in.
 Ik sorteer de briefjes na de les op vraag 1. Wie b + 1 of b schrijft, ziet nog niet dat de stap naar het basisgeval toe moet.
-Na de les noteer ik per antwoord het percentage: vraag 1 b - 1, b + 1 of b, of anders; vraag 2 de 12 of anders; vraag 3 lus of recursie. Is bij vraag 1 minder dan 80% goed, dan geef ik de briefjes terug met de vraag keer(4, 2) na te spelen. D2.1 gebruik ik daar niet voor.
+Na de les noteer ik per antwoord het percentage: vraag 1 b - 1, b + 1 of b, of anders; vraag 2 de 12 of anders; vraag 3 lus of recursie. Is bij vraag 1 minder dan 80% goed, dan geef ik de briefjes terug met de vraag keer(4, 2) na te spelen. Ik doe dat aan het begin van D2.1, terwijl de klas zelfstandig werkt; we bespreken ze niet klassikaal.
 -->
 
 ---

@@ -24,7 +24,7 @@ Aan het eind van de les kan de leerling:
 
 De doelen komen op slide 7, na het spel: de leerlingen vinden eerst zelf dat je een trap oplost met de trap eronder, en dat iemand het antwoord moet weten zonder te vragen.
 
-Vaste woorden: **recursie** en een **recursieve functie** (een functie die zichzelf aanroept), het **basisgeval** (de waarde van n waarbij de functie het antwoord meteen geeft) en de **recursieve stap** (de aanroep van zichzelf met een waarde die dichter bij het basisgeval ligt). **Kader**, **bladwijzer** en **stapel** gebruik je zoals in D1.12. Het voorbeeld heet overal `blokjes(n)`: het aantal blokjes in een trap van hoogte n.
+Vaste woorden: **recursie** en een **recursieve functie** (een functie die zichzelf aanroept), het **basisgeval** (de waarde waarbij de functie zichzelf niet meer aanroept) en de **recursieve stap** (de aanroep van zichzelf met een waarde die dichter bij het basisgeval ligt). **Kader**, **bladwijzer** en **stapel** gebruik je zoals in D1.12. Het voorbeeld heet overal `blokjes(n)`: het aantal blokjes in een trap van hoogte n.
 
 ## Lesverloop in één oogopslag
 
@@ -112,7 +112,7 @@ De zinnen per klik staan in de notities.
 
 **Slide 11, 2 minuten.** Vraag eerst: "Ik haal regel 2 en 3 weg. Wat gebeurt er bij blokjes(3)?" Dan klikken: "3 vraagt 2, 2 vraagt 1, dan 0, -1, -2. Niemand weet het antwoord, de stapel groeit. Na ongeveer duizend kaders stopt Python: RecursionError." Benoem het verschil met een eeuwige `while`-lus: die blijft draaien, deze stopt met een melding omdat elk wachtend kader geheugen kost.
 
-**Slide 13, 3 minuten.** Links de recursieve `blokjes`, rechts dezelfde functie met een lus. "Allebei geven ze voor 4 het getal 10. De lus heeft één kader; de recursieve versie heeft er voor n is 1000 duizend. Een rij loop je af met een lus." Klik: "Recursie past als het ding een kleinere versie van zichzelf bevat, zoals lijsten in lijsten waarvan je niet weet hoe diep ze gaan."
+**Slide 13, 3 minuten.** Links de recursieve `blokjes`, rechts dezelfde functie met een lus. "Allebei geven ze voor 4 het getal 10. De lus heeft één kader; de recursieve versie zou er voor n is 1000 duizend nodig hebben, en dat haalt Python niet. Een rij loop je af met een lus." Klik: "Recursie past als het ding een kleinere versie van zichzelf bevat, zoals lijsten in lijsten waarvan je niet weet hoe diep ze gaan."
 
 ## Begeleide inoefening en controle van begrip
 
@@ -143,15 +143,16 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 16, 9 minuten.** Begin pas als moment 2 en 4 goed gingen. De eerste twee minuten werkt iedereen alleen en zonder hulp; daarna eerst de buur, dan jij. Wijs de basisroute aan wie bij moment 1 of 4 twijfelde; de rest kiest zelf.
+**Slide 16, 9 minuten.** Begin pas als moment 2 en 4 goed gingen. De eerste twee minuten werkt iedereen alleen en zonder hulp; daarna eerst de buur, dan jij. Wijs de basisroute aan wie bij moment 2 of 4 twijfelde; de rest kiest zelf.
 
 | Opdracht | Inhoud | Basisroute | Verdiepingsroute |
 | --- | --- | --- | --- |
 | 3a tot en met 3c | Printen voor of na de aanroep | in de les (4 min) | overslaan |
-| 3d en 3e | Printen voor en na; basisgeval zonder `return` | huiswerk | overslaan |
+| 3d | Printen voor en na | huiswerk | in de les |
+| 3e | Basisgeval zonder `return` | huiswerk | overslaan |
 | 4a | Geen basisgeval | in de les | overslaan (dat is slide 11) |
 | 4b en 4d | Over het basisgeval heen springen; de regel in één zin | in de les (samen met 4a 5 min) | in de les |
-| 4c | Een stap de verkeerde kant op | huiswerk | in de les (4b tot en met 4d: 4 min) |
+| 4c | Een stap de verkeerde kant op | huiswerk | overslaan (3d, 4b en 4d: 4 min) |
 | 5a | `macht` recursief | huiswerk | huiswerk |
 | 5b tot en met 5d | `macht` met een lus, en vergelijken | huiswerk | overslaan |
 | 5e tot en met 5g | De grens van de stapel opzoeken | overslaan | huiswerk |
@@ -178,7 +179,7 @@ Wat je vaak ziet:
 3. Lus of recursie: wat is hier eenvoudiger, en waarom? (doel 3: een lus, of gewoon `a * b`; het is een rij optellingen)
 4. Wat snap je nog niet?
 
-Sorteer de briefjes na de les op vraag 1. Wie `b + 1` of `b` schrijft, ziet nog niet dat de stap naar het basisgeval toe moet. Geef die leerlingen hun briefje terug met de vraag `keer(4, 2)` na te spelen, drie kaders ver; D2.1 is voor havo en vwo samen en gaat over iets anders.
+Sorteer de briefjes na de les op vraag 1. Wie `b + 1` of `b` schrijft, ziet nog niet dat de stap naar het basisgeval toe moet. Geef die leerlingen hun briefje terug met de vraag `keer(4, 2)` na te spelen, drie kaders ver. Doe dat aan het begin van D2.1, terwijl de klas zelfstandig werkt; bespreek ze niet klassikaal.
 
 **Slide 18.** De vooruitblik: "Vandaag speelde je een functie na die zichzelf aanroept. Vanaf volgende les lees je code van iemand anders en voorspel je wat hij doet."
 
@@ -187,7 +188,7 @@ Sorteer de briefjes na de les op vraag 1. Wie `b + 1` of `b` schrijft, ziet nog 
 Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na het practicum verder met D2.1. Recursie hoort voor havo niet bij de stof. De vooruitblik in D1.12 (opdracht 5d) was ook alleen voor vwo.
 
 - **Basisroute:** recursieve functies naspelen met aandacht voor de volgorde (opdracht 3), kapotte functies herstellen (opdracht 4) en thuis één recursieve functie schrijven en vergelijken met een lus (5a tot en met 5d). Dat is wat doel 1 tot en met 3 vragen.
-- **Verdiepingsroute:** slaat opdracht 3 en 4a over en werkt het geval uit waar recursie echt nodig is: lijsten in lijsten (opdracht 6). Thuis zoeken ze de grens van de stapel op (5e tot en met 5g). Als extra tellen ze de aanroepen van Fibonacci (opdracht 7), de aanloop naar efficiëntie in B1.7.
+- **Verdiepingsroute:** doet van opdracht 3 en 4 alleen 3d, 4b en 4d en werkt het geval uit waar recursie echt nodig is: lijsten in lijsten (opdracht 6). Thuis zoeken ze de grens van de stapel op (5e tot en met 5g). Als extra tellen ze de aanroepen van Fibonacci (opdracht 7), de aanloop naar efficiëntie in B1.7.
 - **Sneller klaar:** opdracht 7.
 - **Meer steun nodig:** de leerling gebruikt bij elke functie de tabel van opdracht 2d: per aanroep een rij, eerst de vragen naar beneden, dan de antwoorden naar boven. Of hij speelt het spel na met briefjes op tafel.
 
@@ -196,7 +197,7 @@ Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na he
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Recursieve functie | recursieve functie | Een functie die zichzelf aanroept | `blokjes(n)` | `plus_kwadraat`, die een andere functie aanroept |
-| Basisgeval | basisgeval | De waarde van n waarbij de functie het antwoord meteen geeft | Regel 2 en 3 van `blokjes` | De regel met `blokjes(n - 1)` |
+| Basisgeval | basisgeval | De waarde waarbij de functie zichzelf niet meer aanroept | Regel 2 en 3 van `blokjes` | De regel met `blokjes(n - 1)` |
 | Recursieve stap | recursieve stap | De aanroep van zichzelf, dichter bij het basisgeval | `n + blokjes(n - 1)` | `tel(n + 1)` |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
