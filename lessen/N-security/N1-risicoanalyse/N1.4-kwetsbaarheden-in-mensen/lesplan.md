@@ -155,7 +155,7 @@ Geef feedback op de aanpak: bij opdracht 1 en 2 "Wat is je volgende stap?", bij 
 3. Waarom helpt "let beter op" niet tegen vergissingen? (doel 3, goed: bij veel mensen of mails is er altijd een misser, dus het systeem moet de fout opvangen)
 4. Wat snap je nog niet helemaal?
 
-Noteer na de les per vraag het percentage goed. Typische fouten bij vraag 1 zijn 5%, 100% en 36%, bij vraag 2 misleiding of vergissing. Is vraag 1 onder 80%, open N1.5 dan met één kansvoorbeeld; is vraag 2 of 3 onder 80%, begin dan met een wisbordvraag over de drie soorten.
+Noteer na de les per vraag het percentage goed. Typische fouten bij vraag 1 zijn 2%, 60% en 55%, bij vraag 2 misleiding of vergissing. Is vraag 1 onder 80%, open N1.5 dan met één kansvoorbeeld; is vraag 2 of 3 onder 80%, begin dan met een wisbordvraag over de drie soorten.
 
 **Slide 18, 1 minuut.** Vooruitblik: dit was één deel van een risico, de kans. In N1.5 komt het gevolg erbij en leer je risico's rangschikken.
 
