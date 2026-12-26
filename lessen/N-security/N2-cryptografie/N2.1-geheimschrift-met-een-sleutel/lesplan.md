@@ -58,7 +58,7 @@ Totaal: 3 + 3 + 4 + 3 + 1 + 1 + 2 + 1 + 5 + 2 + 1 + 3 + 1 + 4 + 11 + 4 + 1 = 50 
 
 Het langste stuk uitleg achter elkaar is 7 minuten: slide 11 en 12, waarbij de klas voorspelt en de schuif meezegt.
 
-> **Loopt de les uit?** Sla slide 12 over en noem de zwakte van het sleutelwoord mondeling; de piek zag de klas al op slide 9. Maak het zelfstandig werken 8 minuten: havo doet opdracht 2d en 3, vwo opdracht 3 en 5b. Het exit-ticket blijft altijd.
+> **Loopt de les uit?** Sla slide 12 over en noem de zwakte van het sleutelwoord mondeling; de piek zag de klas al op slide 9. Maak het zelfstandig werken 8 minuten: havo doet opdracht 2d en 3, vwo opdracht 3 en 5c. Het exit-ticket blijft altijd.
 
 ## Voorkennis activeren
 
@@ -108,7 +108,7 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | 3b | 13 | Is Caesar met sleutel 3 een sleutelwoord? (ja of nee) | Nee, het is één schuif voor alles | 2 | Zeg: een sleutelwoord geeft per letter een andere schuif, en herhaalt zich |
 | 4 | 15 | Elke kleur wordt steeds dezelfde andere kleur. Veilig? | A (nee, de vorm is nog te zien) | 3 | Terug naar slide 14, klik 1: "Wat zie je nog?" |
 | 4b | 15 | De sleutel is HERFST. Wat is het patroon: A het woord HERFST zelf, of B wat de versleutelde tekst nog verraadt over hoe vaak een letter voorkomt? | B | 1 en 3 | Zeg: patroon is hoe vaak een letter voorkomt, niet de sleutel; terug naar slide 9 |
-| 5 | 16 | Versleutel WAT met sleutelwoord BED | XEW | 2 | Nog één woord op het bord (KOM) |
+| 5 | 16 | Versleutel WAT met sleutelwoord BED | XEW | 2 | Nog één woord op het bord (BOOT, dat wordt CSRU) |
 
 Wat de foute antwoorden betekenen:
 
@@ -123,21 +123,22 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Begin pas als controle 5 goed ging; zo niet, doe eerst KOM op het bord en houd 8 minuten over. Geen computer in de les.
+**Slide 17, 11 minuten.** Begin pas als controle 5 goed ging; zo niet, doe eerst BOOT op het bord (CSRU) en houd 8 minuten over. Geen computer in de les.
 
 Op de slide staat:
 
-- Wat: havo opdracht 2d, 3 en 4; vwo opdracht 2d, 3 en 5b tot en met 5d. Thuis: havo 6, vwo 4, 5a en 6.
-- Hoe: alleen. De eerste twee minuten loop je alleen rond.
+- Wat: havo 2d (eerste 6 letters), 3 en 4a tot en met 4c; vwo 2d (eerste 6 letters), 3, 5c en 5d. Thuis: havo de rest van 2d, 4d tot en met 4f en 6; vwo de rest van 2d, 4, 5a, 5b en 6.
+- Hoe: alleen. De eerste twee minuten werken zij zonder hulp en loop jij rond.
 - Hulp: de hints onderaan het werkblad, dan de buur, dan jij.
 - Klaar: opdracht 2e of 7.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
-| 2d | Een briefje van 22 letters ontsleutelen met BED | in de les | in de les (tot de eerste regel) | 3 (vwo 2) |
+| 2d | Een briefje van 22 letters ontsleutelen met BED | eerste 6 letters in de les | eerste 6 letters in de les | 3 (vwo 2) |
 | 3 | Een versleuteld plaatje: tellen en kleuren, vaste vervanging of per plek | in de les | in de les | 4 |
 | 4 | Vier voorstellen voor de club vergelijken en onderbouwen | in de les | thuis | 3 |
-| 5b tot en met 5d | Sleutel hergebruikt; waarom een kort sleutelwoord kraakbaar is | niet | in de les | 4 |
+| 5c en 5d | Waarom een kort sleutelwoord kraakbaar is | niet | in de les | 4 |
+| 5b | Sleutel hergebruikt | niet | thuis | 4 |
 | 5a | Eenmalig sleutelblok: elke uitkomst kan alles betekenen | niet | thuis | 3 |
 | 6 | Python: letters tellen en een sleutelwoord-functie | thuis | thuis | 15 |
 | 2e | Zelf een briefje maken en laten ontsleutelen | extra | extra | |

@@ -215,13 +215,13 @@ Ontsleutelen is dezelfde schuif terug: min in plaats van plus (komt op slide 16)
 clicks: 1
 ---
 
-# Met een sleutelwoord blijft er geen piek over
+# Met een sleutelwoord worden de balken veel vlakker
 
 <Balken :fases="['hussel', 'sleutelwoord']" />
 
 <!--
-UITLEG stap 2 (0:23 tot 0:25). Eerst laat ik de klas voorspellen bij klik 0: "Wat gebeurt er met de hoogste balk als elke E een andere letter wordt?" Dan klik ik. De klas let op de hoogste balk; een leerling verklaart waarom die weg is.
-Dezelfde 417 letters, nu met het sleutelwoord HERFST (6 letters). De hoogste balk is verdwenen; de balken zijn bijna gelijk (hoogstens 32 van 417).
+UITLEG stap 2 (0:23 tot 0:25). Eerst laat ik de klas voorspellen bij klik 0: "Wat gebeurt er met de hoogste balk als elke E een andere letter wordt?" Dan klik ik. De klas let op de hoogste balk; een leerling verklaart waarom die zo veel lager is.
+Dezelfde 417 letters, nu met het sleutelwoord HERFST (6 letters). De hoogste balk is nu 32 in plaats van 90.
 Ik zeg eerlijk dat een sleutelwoord van 6 letters niet veilig is tegen een kraker die weet dat het zo werkt. Elke 6e letter gebruikt dezelfde schuif; dat is dus zes Caesar-codes door elkaar. Dat kraken kost meer werk, maar het kan. Dit hoort bij vwo (opdracht 5c en 5d). Hier gaat het om het idee: laat de uitkomst van de plek afhangen.
 -->
 
@@ -301,7 +301,7 @@ Ik doe (1 min), voordat ik klik: "OIHN, sleutelwoord BED. Ontsleutelen is terug 
 Wij doen (1 min): TEP. De klas zegt de letters hardop mee: T min 1 is S, E min 4 is A, P min 3 is M: SAM.
 Klik 1, jij doet (2 min, CONTROLE 5): iedereen versleutelt WAT op het wisbordje met sleutelwoord BED. De bordjes gaan op mijn teken omhoog. Klik 2: XEW (W+1 is X, A+4 is E, T+3 is W).
 Wie XBU schrijft, schuift alles met 1 en gebruikt dus maar één letter van het sleutelwoord. Wie VWQ schrijft, schuift terug in plaats van vooruit. Wie ZEU schrijft, zet het sleutelwoord in de verkeerde volgorde.
-Heeft minder dan 80% het goed, dan doe ik nog één woord op het bord (KOM), met de drie rijen tekst, sleutel en uitkomst.
+Heeft minder dan 80% het goed, dan doe ik nog één woord op het bord (BOOT, dat wordt CSRU), met de drie rijen tekst, sleutel en uitkomst.
 Begin pas met zelfstandig werken als controle 5 goed ging.
 -->
 
@@ -309,14 +309,14 @@ Begin pas met zelfstandig werken als controle 5 goed ging.
 
 # Nu jij, op het werkblad
 
-- Havo doet opdracht 2d, 3 en 4.
-- Vwo doet opdracht 2d, 3, 5b-5d.
+- Havo doet 2d (eerste 6 letters), 3 en 4a-4c.
+- Vwo doet 2d (eerste 6 letters), 3, 5c en 5d.
 - De eerste twee minuten werk je alleen.
 - Vast? Hint, dan buur, dan ik.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Thuis havo: 6. Thuis vwo: 4, 5a en 6. Klaar? 2e of 7.
+Thuis havo: rest van 2d, 4d-4f en 6.<br>Thuis vwo: rest van 2d, 4, 5a, 5b en 6. Klaar? 2e of 7.
 
 </div>
 
@@ -327,7 +327,7 @@ ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (de hints onderaan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2e of 7).
 Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a en 2b. Daarna loop ik rond, begin ik bij de leerlingen die bij de wisbordjes twijfelden en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 6 (Python) is huiswerk voor iedereen: computer nodig.
-Havo: 1 min opstarten, 3 min opdracht 2, 4 min opdracht 3, 3 min opdracht 4. Vwo: 1 min opstarten, 2 min opdracht 2d, 4 min opdracht 3, 4 min opdracht 5b tot en met 5d (5a en opdracht 4 zijn huiswerk).
+Havo: 1 min opstarten, 3 min opdracht 2, 4 min opdracht 3, 3 min opdracht 4. Vwo: 1 min opstarten, 2 min opdracht 2d, 4 min opdracht 3, 4 min opdracht 5c en 5d (5a, 5b en opdracht 4 zijn huiswerk).
 -->
 
 ---

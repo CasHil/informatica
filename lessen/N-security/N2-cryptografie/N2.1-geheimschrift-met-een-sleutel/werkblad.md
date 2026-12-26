@@ -91,12 +91,12 @@ Een plaatje van 8 bij 8 blokjes. Elk blokje is een cijfer van 0 tot en met 3 (ee
 | 0 | 0 | 1 | 3 | 2 | 3 | 3 | 3 |
 | 2 | 3 | 0 | 1 | 1 | 3 | 1 | 1 |
 
-**a.** Tel in elk plaatje hoe vaak elk cijfer voorkomt.
+**a.** Tel in plaatje X hoe vaak elk cijfer voorkomt. Plaatje Y is al geteld.
 
 | Cijfer | 0 | 1 | 2 | 3 |
 | --- | --- | --- | --- | --- |
 | Plaatje X | | | | |
-| Plaatje Y | | | | |
+| Plaatje Y | 14 | 16 | 17 | 17 |
 
 **b.** Welk plaatje is gemaakt met een vaste vervanging? Leg uit hoe je dat aan de tellingen ziet.
 
@@ -125,7 +125,7 @@ Een schoolclub wil de chat van het bestuur versleutelen. Vier voorstellen:
 
 **e.** Welke eigenschap beschermt versleuteling: vertrouwelijkheid, integriteit of beschikbaarheid?
 
-**f.** Noem één ding dat de club daarnaast nog moet regelen.
+**f.** De chat is versleuteld. Wat kan er nog misgaan, bijvoorbeeld met een telefoon of een bestuurslid dat vertrekt? Noem één afspraak.
 
 ## Opdracht 5: Ontdek waarom je een sleutel niet hergebruikt (vwo)
 
@@ -183,7 +183,7 @@ def versleutel(tekst, sleutelwoord):
 
 **e.** Welke letter komt volgens je programma het vaakst voor? ........
 
-**f.** Versleutel `EENEENEEN` met je functie en het sleutelwoord `BED`. Klopt het met opdracht 5c?
+**f.** Versleutel `EENEENEEN` met je functie en het sleutelwoord `BED`. Wat valt je op? (vwo: klopt het met opdracht 5c?)
 
 Schrijf nooit een echt wachtwoord in je programma.
 

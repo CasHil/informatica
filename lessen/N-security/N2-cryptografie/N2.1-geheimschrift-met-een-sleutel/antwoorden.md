@@ -63,7 +63,7 @@ De plaatjes komen van een boom met 4 kleuren: lucht (0), bladeren (1), stam (2) 
 
 **b.** (T2) Plaatje X is gemaakt met een vaste vervanging (elk cijfer plus 1, na 3 weer 0). De tellingen zijn precies die van het origineel (32, 18, 6 en 8), alleen met andere cijfers: 32 keer een 1 is de lucht, 18 keer een 2 zijn de bladeren. Plaatje Y is met een verschuiving per plek gemaakt: de tellingen liggen dicht bij elkaar (14 tot 17), dus er valt niets uit af te leiden.
 
-**c.** (T2) De 2'en vormen een boomkruin: een driehoek van bladeren boven een stam. Je ziet de boom.
+**c.** (T2) De 2'en geven alleen de kruin van een boom, een driehoek van bladeren. De stam is van 3'en.
 
 **d.** (T2) Alleen ruis: de 2'en staan verspreid.
 
@@ -81,7 +81,7 @@ De plaatjes komen van een boom met 4 kleuren: lucht (0), bladeren (1), stam (2) 
 
 **e.** (T1) De vertrouwelijkheid.
 
-**f.** (I) Hoe iedereen aan de sleutel komt zonder dat een buitenstaander hem ziet; dat is het onderwerp van N2.2. Een sterke leerling noemt ook het apparaat (de telefoon kan kwijtraken of gestolen worden) of de mens (iemand die een bericht doorstuurt).
+**f.** (I) Een afspraak, bijvoorbeeld: gaat een bestuurslid weg, dan komt er een nieuwe sleutel en gaat diens toegang eraf; op elke telefoon staat een schermvergrendeling. Ook goed: hoe iedereen aan de sleutel komt zonder dat een buitenstaander hem ziet; dat is het onderwerp van N2.2. Een sterke leerling noemt ook het apparaat (de telefoon kan kwijtraken of gestolen worden) of de mens (iemand die een bericht doorstuurt).
 
 ## Opdracht 5: Ontdek waarom je een sleutel niet hergebruikt (vwo)
 
