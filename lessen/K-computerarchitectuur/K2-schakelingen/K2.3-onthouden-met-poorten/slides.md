@@ -12,7 +12,7 @@ layout: cover
 Hoe onthoudt een chip één bit?
 
 <!--
-Les K2.3. Vorige les: optellen met poorten (K2.2). Volgende les: van optelsom tot rekeneenheid (K2.4).
+Les K2.3. Vorige les: optellen met logische poorten (K2.2). Volgende les: de rekeneenheid, hoe een processor rekent (K2.4).
 Klaarleggen: wisbordjes en stiften, werkblad K2.3 (één per leerling), briefjes voor het exit-ticket. Het werkblad deel ik pas uit bij slide 15.
 -->
 
