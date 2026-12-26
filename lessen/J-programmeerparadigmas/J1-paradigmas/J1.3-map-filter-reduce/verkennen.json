@@ -14,7 +14,7 @@
         "uitleg": "Een rij van waarden onder één naam, bijvoorbeeld 3, 5, 2, 7."
       }
     ],
-    "intro": "Met map pas je dezelfde functie toe op elk element van een lijst. Elk element bovenaan gaat één voor één door de functie `dubbel`, en onderaan komt de uitkomst. Klik op **Volgende** om het volgende element door de functie te sturen; je kunt ook een eigen lijst invullen.",
+    "intro": "Wat komt eruit als elk getal door `dubbel` gaat? Boven staat de lijst, onder de uitkomst. Klik op **Volgende** om één getal te versturen.",
     "onderschriften": [
       "Bovenaan de lijst 3, 5, 2, 7. In het midden de functie dubbel, die een getal maal 2 doet. Onderaan komt de uitkomst. Elk element gaat één voor één door de functie.",
       "Het eerste element, 3, gaat door de functie: dubbel(3) = 6. Het getal 6 komt in de uitvoer.",
@@ -64,7 +64,7 @@
         "uitleg": "Een getal dat je zonder rest door 2 kunt delen, zoals 4, 10 en 6."
       }
     ],
-    "intro": "Met filter houd je alleen de elementen over die aan een voorwaarde voldoen. De functie `even` geeft **True** bij een even getal en anders **False**; alleen elementen met True gaan door. Klik op **Volgende** en kijk welke elementen afvallen.",
+    "intro": "Welke getallen komen door de functie `even` heen? Bij **True** gaat een getal door, bij **False** valt het af. Klik op **Volgende** en kijk mee.",
     "onderschriften": [
       "Bovenaan de lijst 4, 7, 10, 3, 6. De functie even geeft True voor een even getal en False voor een oneven getal. Alleen True komt in de uitvoer.",
       "even(4) = True. Het getal 4 is even en gaat door naar de uitvoer.",
@@ -111,7 +111,7 @@
         "uitleg": "De waarde die tot nu toe is opgebouwd. Bij het begin is dat de startwaarde."
       }
     ],
-    "intro": "Met reduce maak je van een hele lijst één waarde, bijvoorbeeld de som. Elk element gaat samen met de **stand** door de functie `plus`, en de uitkomst is de nieuwe stand. Klik op **Volgende** en kijk hoe de stand groeit vanaf de startwaarde.",
+    "intro": "Hoe wordt een hele lijst één getal? Elk getal gaat met de **stand** door de functie `plus`. Klik op **Volgende** en volg de stand.",
     "onderschriften": [
       "Bovenaan de lijst 3, 5, 2, 4. Onderaan staat de stand, die begint bij 0. Elk element gaat samen met de stand door de functie plus. De uitkomst is de nieuwe stand.",
       "plus(0, 3) = 3. De stand was 0, er komt 3 bij, dus de nieuwe stand is 3.",

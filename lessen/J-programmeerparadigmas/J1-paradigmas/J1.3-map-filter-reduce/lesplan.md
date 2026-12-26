@@ -78,39 +78,23 @@ Vraag daarna: "Verandert deze functie de lijst van de aanroeper?" Nee, hij is zu
 
 **Slide 10, 4 minuten.** Map: de band met `[3, 5, 2, 7]` en de functie `dubbel`, één klik per element.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "3 gaat door `dubbel`: `dubbel(3)` is 6. Die 6 komt onderaan." |
-| 2 | "5 gaat door `dubbel`: 10." |
-| 3 | "2 wordt 4." |
-| 4 | "7 wordt 14. Elk element gaat door dezelfde functie. Er komen er evenveel uit als erin gingen, in dezelfde volgorde." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna: "Dit is jullie `pas_toe`. Python heeft het al: `map`." Laat `list(map(dubbel, punten))` zien en zeg: "`list` maakt er een gewone lijst van; dat schrijven we er steeds omheen."
 
 **Slide 11, 3 minuten.** Filter: de band met `[4, 7, 10, 3, 6]` en de functie `even`. Laat bij elk element voorspellen of het erdoor komt.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "4: `even(4)` is True. Mag erdoor." |
-| 2 | "7: False. Valt af." |
-| 3 | "10: True, door." |
-| 4 | "3: False, af." |
-| 5 | "6: True. Er komen er drie uit: 4, 10 en 6. Minder dan erin gingen, in dezelfde volgorde." |
+De zinnen per klik staan in de notities.
 
 **Slide 13, 4 minuten.** Reduce: de band met `[3, 5, 2, 4]`, de functie `plus` en beginwaarde 0.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De stand begint op 0. `plus(0, 3)` is 3: de nieuwe stand." |
-| 2 | "`plus(3, 5)` is 8." |
-| 3 | "`plus(8, 2)` is 10." |
-| 4 | "`plus(10, 4)` is 14. Er blijft één waarde over: de stand." |
+De zinnen per klik staan in de notities.
 
 Laat de klas daarna zeggen wat er gebeurt met `maal` en beginwaarde 1. Kan de klas niet zeggen wat er onderaan komt, zet de klik dan terug en laat een leerling het element zelf door de functie halen.
 
 ## Begeleide inoefening en controle van begrip
 
-**Slide 15, 4 minuten.** Ik doe: `list(map(len, namen))` met `namen = ["Sam", "Noor", "Yara"]` geeft `[3, 4, 4]`; ook `len` kun je doorgeven. Wij doen: moment 4, de regel samen opbouwen. Help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet: werkblad opdracht 1.
+**Slide 15, 4 minuten.** Ik doe: `list(map(len, namen))` met `namen = ["Sam", "Noor", "Yara"]` geeft `[3, 4, 4]`; ook `len` kun je doorgeven. Wij doen: moment 4, de regel samen opbouwen. Help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet: iedereen schrijft die regel op papier.
 
 Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamstokje.
 
@@ -186,9 +170,9 @@ Is minder dan 80% goed bij vraag 1, begin J1.4 dan met `dubbel` tegenover `dubbe
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit bij slide 16: het kader verklapt de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python 3.11 of nieuwer, bijvoorbeeld met Thonny, voor opdracht 1 en 2.
+- Computers met Python 3.11 of nieuwer, bijvoorbeeld met Thonny, voor opdracht 1 en 2. Wie thuis geen computer heeft, schrijft de regels op papier.
 - `reduce` staat in `functools`: `from functools import reduce`.
 - Foutmeldingen voor het gesprek (niet op de slides): `TypeError: 'int' object is not callable` als je `dubbel(2)` doorgeeft, en `TypeError: dubbel() missing 1 required positional argument: 'x'` bij `dubbel()`.
 - Slide 10, 11 en 13 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

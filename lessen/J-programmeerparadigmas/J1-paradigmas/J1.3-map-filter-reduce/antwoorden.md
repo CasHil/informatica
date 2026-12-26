@@ -10,14 +10,14 @@ Alle code is uitgevoerd met Python 3.13; de uitkomsten kloppen ook met 3.11.
 | b (T1) | `[2, 4, 6]` |
 | c (T2) | `[False, True, False]` |
 | d (T1) | `10` |
-| e (T1) | `24` |
+| e (T1) | `30` |
 | f (T2) | `[3, 4, 4]` |
 
 Veelgemaakte fouten:
 
 - c als `[2]`: de leerling denkt dat `map` met een ja-nee-functie filtert. `map` zet elk element om, ook naar `True` of `False`.
 - d als `[1, 2, 3, 4]` of een lijst: `reduce` geeft één waarde.
-- e als 10: `plus` en `maal` verwisseld.
+- e als 10: opgeteld in plaats van vermenigvuldigd.
 - Zonder `list(...)` print `map` en `filter` een tekst als `<map object at ...>`; het adres verschilt per keer. Zet `list()` eromheen; leg niet uit waarom (J1.9, vwo).
 
 ## Opdracht 2
@@ -107,6 +107,17 @@ print(mijn_filter(cijfers, voldoende))    # [8, 9, 6]
 ```
 
 **b.** (T2) Het skelet is altijd hetzelfde: een lege lijst, een lus, een `if` met `append` en een `return`. De test die bepaalt wat erin komt, geef je mee. Hij lijkt dus op `pas_toe` uit de les, met een `if` erbij.
+
+**c.** (I) De beginwaarde is een lege lijst. De stand is de lijst tot nu toe.
+
+```python
+def stap(stand, getal):
+    if even(getal):
+        return stand + [getal]
+    return stand
+
+print(reduce(stap, [1, 2, 3, 4], []))     # [2, 4]
+```
 
 ## Exit-ticket
 
