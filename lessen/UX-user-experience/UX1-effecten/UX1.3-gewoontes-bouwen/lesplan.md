@@ -38,8 +38,8 @@ De doelen komen pas op slide 6. Eerst ontdekken de leerlingen zelf dat onzekerhe
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis, controle 1 | 2 | Ophaalvraag over de soorten effect | Schrijft een letter op het wisbordje |
 | 0:04 | Ontdekken: voorspellen | 3 | Twee apps met evenveel sterren | Schrijft A of B |
-| 0:06 | Ontdekken: de tikken | 4 | Klikt de tikken, stopt bij tik 12 | Schrijft twee getallen (opdracht 1) |
-| 0:12 | Naam geven | 5 | Variabele beloning | Zegt het in eigen woorden |
+| 0:06 | Ontdekken: de tikken | 4 | Klikt de tikken, stopt bij tik 12 | Schrijft twee getallen op het wisbordje |
+| 0:12 | Naam geven | 5 | Geeft de naam, deelt werkblad uit | Vult opdracht 1 in |
 | 0:13 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:14 | Uitleg, controle 2 | 7, 8 | De haak met Drinkie | Zegt bij elk deel de vraag |
 | 0:19 | Uitleg, controle 3 | 9, 10 | Waarom variabel vasthoudt | Schrijft een letter |
@@ -56,7 +56,7 @@ De doelen komen pas op slide 6. Eerst ontdekken de leerlingen zelf dat onzekerhe
 **Slide 2, 4 minuten.** Vraag uit UX1.2: "Ik open de app meteen." Welke soort effect is dat? Iedereen steekt het wisbordje tegelijk op.
 
 1. Goed is D, gedragsmatig: een camera kan het filmen. A verwart denken met doen, B een gevoel met het gedrag dat erop volgt.
-2. Vraag mondeling, uit F2.2: "Een feed werkt als een lus. Wat zijn de drie stappen?" (Tonen, meten, meer van wat scoort.) Kies met een naamstokje. Die lus heb je nodig op slide 7.
+2. Vraag mondeling, uit F2.2, de les over aanbevelingen: "Een feed werkt als een lus. Wat zijn de drie stappen?" (Tonen, meten, meer van wat scoort.) Kies met een naamstokje. Die lus heb je nodig op slide 7.
 3. Zeg: "Vandaag gaat het om gedrag dat steeds terugkomt. Hoe vaak open jij een app zonder erbij na te denken?"
 
 Was vraag 2 van het exit-ticket van UX1.2 bij minder dan 80% goed? Klik dan eerst slide 10 van UX1.2 nog een keer door en kort de ontdekking in.
@@ -74,9 +74,9 @@ Was vraag 2 van het exit-ticket van UX1.2 bij minder dan 80% goed? Klik dan eers
 **Slide 3 tot en met 5, 9 minuten.**
 
 1. Slide 3: Dagster (A) geeft na elke derde tik een ster. Verras (B) geeft soms een ster. Allebei geven ze 4 sterren in de eerste 12 tikken. Laat iedereen op het wisbordje zetten welke lastiger los te laten is en tel zonder iets te zeggen.
-2. Slide 4: een klik is een tik in beide apps. A geeft sterren bij tik 3, 6, 9 en 12, B bij tik 2, 3, 9 en 11. Stop na tik 12 en zeg: "Vanaf nu komt er geen ster meer, maar dat weet je niet. Hoeveel tikken wacht je in A? En in B?"
+2. Slide 4: een klik is een tik in beide apps. A geeft sterren bij tik 3, 6, 9 en 12, B bij tik 2, 3, 9 en 11. Stop na tik 12 en zeg: "Vanaf nu komt er geen ster meer, maar dat weet je niet. Hoeveel tikken wacht je in A? En in B?" De getallen blijven op het wisbordje.
 3. Klik daarna tik 13 tot en met 20. In A weet je het na tik 15: de stilte is 3, en de langste stilte was 2. In B weet je het pas na tik 17: de stilte is 6, en de langste was 5.
-4. Slide 5: geef de naam variabele beloning.
+4. Slide 5: geef de naam variabele beloning. Deel het werkblad uit; iedereen vult opdracht 1 in.
 
 Zeg eerlijk dat dit een rekenmodel is en geen meting: mensen verschillen. Vraag: "Waarom duurt het in B langer voor je weet dat het voorbij is?" (De stilte hoort erbij.)
 
@@ -86,13 +86,7 @@ Zeg eerlijk dat dit een rekenmodel is en geen meting: mensen verschillen. Vraag:
 
 **Slide 11, 4 minuten.** Fotoplek is een app om foto's te delen. Stel bij elke klik eerst de vraag en geef dan het antwoord.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wat zet me aan? Een melding: Sam heeft je foto geliked. Dat is de prikkel." |
-| 2 | "Wat doe ik? Ik open de app. Kleiner kan niet. Dat is de actie." |
-| 3 | "Wat krijg ik? Soms veel likes, soms drie, soms een reactie. Ik weet vooraf niet wat. Een variabele beloning." |
-| 4 | "Wat stop ik erin? Mijn foto's, vrienden en volgers. Dat laat ik niet zomaar achter. De investering." |
-| 5 | "Omdat ik er veel in stopte, wordt de volgende melding belangrijker. Zo wordt het een lus." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna: "Wil Sam dit zelf? Dat weet ik niet. Vandaag kijk ik alleen hoe het werkt." Beantwoord die vraag niet.
 
@@ -103,11 +97,11 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Valt het tegen? |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | "Ik open de app meteen": welke soort effect? | D (gedragsmatig) | voorkennis | De camera-toets van UX1.2 herhalen |
-| 2 | 8 | Drinkie: "Een druppel vult het glas": welk deel? | C (beloning) | 1 | Slide 7 doorklikken met de vraag per deel |
+| 2 | 8 | Kookmaatje: "Na het koken krijg je een chefsmuts": welk deel? | C (beloning) | 1 | Slide 7 doorklikken met de vraag per deel |
 | 2b | 8 | Mondeling, ja of nee op het wisbordje: één losse melding van een app, is dat een haak? | Nee: een haak heeft alle vier de delen in een lus | 1 | Slide 7: tel de vier delen van Drinkie |
 | 3 | 10 | Welke beloning is variabel? | A (soms een verrassing, soms niet) | 2 | Terug naar slide 4, tik 12 |
 | 4 | 12 | Looptijd: bedenk een beloning of investering en zeg welk deel | Deel en idee passen | 1 en 3 | Nog een voorbeeld met een leer-app |
-| 5 | 13 | Looptijd: welke investering past? | B (je routes en records bewaren) | 3 | Vraag: "Blijft het als jij stopt?" |
+| 5 | 13 | Tekenapp: welke investering past? | B (je tekeningen in een map bewaren) | 3 | Vraag: "Blijft het als jij stopt?" |
 
 **Slide 12, 4 minuten.** Looptijd is een hardloop-app voor een gewoonte die de gebruiker zelf wil. Prikkel en actie staan al op de slide.
 
@@ -117,7 +111,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 Wat foute antwoorden betekenen:
 
-- Moment 2, A: de leerling kijkt naar wat eerst kwam. B: tikken deed je al. D: de druppel kost niets en blijft niet.
+- Moment 2, A: de leerling kijkt naar wat eerst kwam. B: koken deed je al. D: de muts stop je er niet in, je krijgt hem.
 - Moment 2b, ja: de leerling ziet de prikkel als de hele haak. Vraag: "Wat stop je erin dat blijft?"
 - Moment 3, B, C of D: voorspelbare beloningen. Vraag: "Weet je vooraf of je het krijgt?"
 - Moment 4 en 5, een beloning als investering: vraag "Blijft het als jij stopt?"
@@ -129,8 +123,8 @@ Wat foute antwoorden betekenen:
 Zeg:
 
 1. "Havo maakt opdracht 2 en 3, vwo opdracht 3 en 4."
-2. "De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik."
-3. "Klaar? Begin aan opdracht 5, die je thuis afmaakt. Havo mag ook opdracht 4 doen."
+2. "De eerste twee minuten werk je alleen. Vast? Lees een hint onderaan het blad, dan je buur, dan ik."
+3. "Klaar? Havo begint aan opdracht 4, vwo aan opdracht 6. Opdracht 5 doe je thuis."
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -139,6 +133,7 @@ Zeg:
 | 3 | Een haak ontwerpen | in de les | in de les | 7 |
 | 4 | Twee kanten van een haak, en een meting | extra | in de les | 5 |
 | 5 | De haak in je eigen app | huiswerk | huiswerk | 10 |
+| 6 | Een gewoonte zonder beloning | extra | extra | 5 |
 
 Geef tijdens het rondlopen geen cijfer. Vraag bij opdracht 2 "Hoe weet je dat dit dat deel is?" en bij opdracht 3 en 4 "Hoe controleer je dat?".
 
@@ -159,7 +154,7 @@ Noteer na de les per vraag het percentage goed. Kijk bij vraag 2 of onzekerheid 
 
 - **Havo:** opdracht 2 en 3 in de les, opdracht 5 thuis.
 - **Vwo:** opdracht 3 en 4. In opdracht 4 zien leerlingen dat "vaker openen" meetbaar is, maar niet hetzelfde als "dit zelf willen" (F2.2).
-- **Snel klaar:** havo doet opdracht 4. Of ontwerp een haak voor een gewoonte die je wilt afleren.
+- **Snel klaar:** havo doet opdracht 4, vwo opdracht 6.
 - **Meer steun:** begin samen aan opdracht 2 en gebruik bij opdracht 3 de vragen uit het kader.
 
 ## Misconcepties
@@ -176,7 +171,8 @@ Noteer na de les per vraag het percentage goed. Kijk bij vraag 2 of onzekerheid 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 5: eerder verklapt het de ontdekking.
+- Wie thuis geen app heeft voor opdracht 5, neemt een spaarkaart of stempelkaart.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Op slide 4, 7, 11 en 12 klik je door de stappen heen; vooruit en terug klikken werkt.
 - Er zijn geen echte merken of personen gebruikt. De stilteregel op slide 4 is een eenvoudig rekenmodel, geen onderzoeksuitkomst.

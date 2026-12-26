@@ -49,6 +49,14 @@ Voorbeeld (woorden oefenen, app Woordvuur): prikkel: melding om 19:00; actie: é
 
 (T2) Eigen antwoorden. Controleer bij a of elk deel bij de app past. Bij b geeft de leerling een eigen oordeel; daar is geen vast antwoord op.
 
+## Opdracht 6
+
+**a.** (I) Eigen voorbeeld, zoals tandenpoetsen of je tas klaarzetten.
+
+**b.** (I) Controleer of elk deel klopt. Een leerling mag ook een verborgen beloning vinden, zoals een fris gevoel.
+
+**c.** (I) Goed is een redenering in beide richtingen. Of er zit toch een kleine beloning in, of het model beschrijft niet elke gewoonte. Eyal bedoelt het model voor het ontwerpen van producten, niet voor alle gewoontes.
+
 ## Exit-ticket
 
 **1.** (R) Doel 1. Prikkel (iets zet je aan, bijvoorbeeld een melding), actie (wat je doet, zo klein mogelijk, bijvoorbeeld tikken), beloning (wat je ervoor krijgt, bijvoorbeeld een ster) en investering (wat je erin stopt en wat blijft, bijvoorbeeld je reeks). Telt goed: alle vier met een passend voorbeeld.
@@ -70,7 +78,7 @@ Veelgemaakte foute antwoorden: investering als beloning ("een confetti-animatie"
 | Moment | Goed | Opmerking |
 | --- | --- | --- |
 | 1 | D | De camera kan het filmen: gedragsmatig |
-| 2 | C | Een druppel is wat je krijgt: beloning |
+| 2 | C | Een chefsmuts is wat je krijgt: beloning |
 | 3 | A | Alleen A is onzeker |
 | 4 | deel en idee passen | Investering: wat blijft als jij stopt |
-| 5 | B | Routes en records blijven |
+| 5 | B | Je tekeningen blijven |

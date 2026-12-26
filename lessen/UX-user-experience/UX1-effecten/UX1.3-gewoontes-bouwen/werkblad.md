@@ -2,9 +2,11 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je ontdekt waarom je een app steeds weer opent en ontwerpt zelf zoiets.
+
 ## Opdracht 1: Vergelijk Dagster en Verras
 
-Op de slides zag je twee apps die sterren geven: Dagster (A) en Verras (B).
+Op de slides zag je twee apps die sterren geven: Dagster (A) en Verras (B). Neem je antwoorden van je wisbordje over.
 
 **a.** Kies welke app lastiger los te laten is. Mijn keuze: ........
 
@@ -15,18 +17,18 @@ Op de slides zag je twee apps die sterren geven: Dagster (A) en Verras (B).
 | A: Dagster | |
 | B: Verras | |
 
-**c.** Kijk de tikken terug. Leg uit waarom je in A sneller weet dat het voorbij is dan in B.
+**c.** In welke app weet je eerder dat de sterren gestopt zijn? Leg uit waarom.
 
 ..................................................................................
 
 > **De haak.** Een haak is een lus van vier delen die een gewoonte bouwt. Een beloning is **vast** (je weet wat en wanneer) of **variabel** (je weet het niet).
 
-| Deel | Vraag | Voorbeeld (Drinkie) |
+| Deel | Vraag | Voorbeeld (pianoapp) |
 | --- | --- | --- |
-| Prikkel | Wat zet je aan? | Een melding: tijd voor een glas water |
-| Actie | Wat doe je, zo klein mogelijk? | Je tikt op Gedronken |
-| Beloning | Wat krijg je ervoor? | Een druppel vult het glas |
-| Investering | Wat stop je erin dat blijft? | Je reeks en je dagdoel |
+| Prikkel | Wat zet je aan? | Een melding: tijd om te spelen |
+| Actie | Wat doe je, zo klein mogelijk? | Je speelt één toonladder |
+| Beloning | Wat krijg je ervoor? | Je hoort applaus |
+| Investering | Wat stop je erin dat blijft? | Je lijst met geleerde liedjes |
 
 ## Opdracht 2: Vind de haak in Leesvuur (havo)
 
@@ -92,3 +94,31 @@ Kies een app die je vaak gebruikt.
 **b.** Leg in twee zinnen uit of je deze gewoonte zelf wilt.
 
 ..................................................................................
+
+## Opdracht 6: een gewoonte zonder beloning? (extra)
+
+Bestaat er een gewoonte die je volhoudt zonder beloning?
+
+**a.** Schrijf een voorbeeld op. ..............................................................................
+
+**b.** Vul de vier delen in voor je voorbeeld. Schrijf een streepje bij een deel dat ontbreekt.
+
+...............................................................................................................
+
+**c.** Is het model van vier delen nu fout? Leg uit.
+
+...............................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar de langste rij tikken zonder ster vóór tik 12.
+- **Opdracht 2, hint 1.** Stel bij elke zin de vier vragen uit het kader.
+- **Opdracht 2, hint 2.** Neem zin a. Komt dit vóór je iets doet, of erna?
+- **Opdracht 3, hint 1.** Begin bij de actie. Wat is het kleinste dat je kunt doen?
+- **Opdracht 3, hint 2.** Stel bij de investering de vraag: blijft dit als ik stop?
+- **Opdracht 4, hint 1.** Denk aan een avond met veel likes en een avond zonder.
+- **Opdracht 4, hint 2.** Bij c: waarmee zou je het getal vergelijken?
+- **Opdracht 5, hint 1.** Begin met de laatste keer dat je de app opende. Waarom toen?
+- **Opdracht 6, hint 1.** Loop je dag na. Wat doe je steeds, zonder dat het iets oplevert?
