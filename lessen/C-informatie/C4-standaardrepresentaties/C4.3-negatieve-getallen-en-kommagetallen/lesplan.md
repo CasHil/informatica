@@ -12,7 +12,7 @@ Een teller van acht lampjes staat op nul en telt er één af. Wat zie je dan? Al
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C4.2 Hexadecimale getallen en omrekenen |
 | **Volgende les** | C4.4 Hoe een computer beeld opslaat: pixels en kleur |
-| **Voorkennis** | binair, bit, byte en `2 ** n` getallen in n bits (C4.1), `float` (D1.3), het afrondverschil in `3.3333333333333335` (D1.4), de test van `gemiddelde(0.1, 0.2)` (D2.3), `//` en `%` (D1.4) |
+| **Voorkennis** | binair, bit, byte en `2 ** n` getallen in n bits (C4.1), `float` (D1.3, datatypes), het afrondverschil in `3.3333333333333335` (D1.4, rekenen in Python), de test van `gemiddelde(0.1, 0.2)` (D2.3, testen), `//` en `%` (D1.4) |
 
 Deze les doet gehele getallen met min-teken in 8 bits, en kommagetallen als idee. De indeling van een echte `float` (IEEE 754) valt erbuiten. De les maakt de belofte uit D1.4 en D2.3 waar: waarom `0.1 + 0.2` niet precies `0.3` is.
 
@@ -61,7 +61,7 @@ Daarna twee vragen, mondeling:
 - "Wat is het grootste getal in één byte?" 255. Zeg: "Vandaag gaat de helft van die 256 getallen iets anders betekenen."
 - "Welk datatype heeft `0.1` in Python?" `float`. Dat heb je nodig op slide 12.
 
-Ging vraag 2 van het exit-ticket van C4.2 slecht, zet dan eerst samen één hexgetal om naar decimaal.
+Ging vraag 2 van het exit-ticket van C4.2 (hexadecimaal) slecht, zet dan eerst samen één hexgetal om naar decimaal.
 
 ## Uitleg in kleine stappen
 
@@ -153,7 +153,9 @@ Wat een fout antwoord betekent:
 
 **Slide 19, 11 minuten.** Begin pas als moment 4, 5 en 6 goed gingen. Ging het niet goed, doe dan eerst 1c klassikaal en laat iedereen alleen opdracht 2 maken.
 
-De slide zegt het al: havo maakt opdracht 2, 4 en 5a, vwo opdracht 2b, 5a tot en met 5c, 6a en 6b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt de rest van opdracht 5 (vwo ook 6c en 6d). Wat niet af is, en opdracht 7, is huiswerk (computer nodig).
+De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, begint aan het huiswerk.
+
+Huiswerk, ongeveer 20 minuten (vwo 25): havo 5b, 5d, 5e en 7; vwo 5d, 5e, 6c, 6d en 7. Ook wat in de les niet af kwam, hoort erbij. Opdracht 7 heeft een computer nodig. Wie die thuis niet heeft, voorspelt 7b, schrijft 7c op papier en doet 7a en 7d later op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -205,7 +207,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 11110111 … %, 11110110 … %, anders �
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor de voorspelling op slide 12 en het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 11: eerder verklapt het de ontdekking.
+- Per leerling een wisbordje met stift en twee briefjes (slide 12 en exit-ticket).
 - Computers met Python voor opdracht 7 (mag thuis). De uitvoer `0.30000000000000004` en `0.10000000000000000555` is hetzelfde in elke Python 3 op een gewone computer.
 - Slide 13 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.

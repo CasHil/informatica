@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresent
 layout: cover
 ---
 
-# Onder nul en achter de komma
+# Negatieve getallen en kommagetallen
 
-Negatieve getallen en kommagetallen
+Onder nul en achter de komma
 
 <!--
 Les C4.3. Vorige les: hexadecimaal (C4.2). Volgende les: beeld, pixels en kleur (C4.4).
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Hoeveel getallen passen in 8 bits?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['8', '64', '256', '255']" :goed="2" />
 
@@ -58,7 +56,7 @@ build: words
 
 # Een byte met een 1 vooraan is <Marker>negatief</Marker>
 
-Negatief: 10000000 (-128) tot en met 11111111 (-1). Alle bytes samen: -128 tot en met 127.
+Dit heet twee-complement. Zo is 11111111 het getal -1.
 
 <!--
 ONTDEKKEN deel 1 (0:07 tot 0:08). De ontdekking krijgt een naam: twee-complement. De helft van de bytes (de 128 die met een 1 beginnen) is negatief, de andere helft is 0 of positief. Zo kan een computer met dezelfde optelschakeling optellen en aftrekken.
@@ -74,9 +72,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten tussen bytes en negatieve getallen
-- Uitleggen: waarom kommagetallen afwijken
-- Vergelijken: kommagetallen op een veilige manier
+- Bytes en negatieve getallen omzetten
+- Uitleggen waarom kommagetallen soms afwijken
+- Kommagetallen veilig vergelijken
 
 </Stagger>
 
@@ -167,13 +165,13 @@ Niet in deze les: waarom de formule zo is, en andere manieren om negatieve getal
 clicks: 1
 ---
 
-# Samen: lees 11111110, 10110000 en schrijf -20
+# Samen: twee bytes lezen en -20 schrijven
 
 Opdracht 1. Bij 1c schrijf je op je wisbordje.
 
 <div v-click>
 
-**-20 = 00010100, omgedraaid 11101011, plus 1 is 11101100**
+**20 is 00010100. Omgedraaid 11101011, plus 1: -20 is 11101100**
 
 </div>
 
@@ -227,7 +225,9 @@ Opdracht 3 op het werkblad gaat hierover, met de kaarten van de volgende slide.
 
 ---
 
-# Kun je 0,3 maken met halve kaarten?
+# Kun je 0,3 maken met deze kaarten?
+
+Elke kaart is de helft van de vorige: 1/2, 1/4, 1/8 …
 
 <Breuken :waarden="[0.5, 0.25, 0.125, 0.0625, 0.03125, 0.015625, 0.0078125, 0.00390625]" :doelen="[0.75, 0.625, 0.3]" />
 
@@ -242,7 +242,7 @@ Ik zeg waarop de klas let: welke getallen precies lukken. Een leerling verklaart
 clicks: 6
 ---
 
-# 1/3 en 1/10 houden nooit op
+# Houden deze cijfers ooit op?
 
 <Herhaling />
 
@@ -274,7 +274,7 @@ print(format(0.1, ".20f"))
 
 <div v-click>
 
-Het begint goed en wijkt dan af.
+`".20f"` toont 20 cijfers achter de komma. Ver achteraan klopt het niet.
 
 </div>
 
@@ -290,7 +290,7 @@ clicks: 1
 
 # Waarom is 0.1 + 0.2 niet precies 0.3?
 
-<Keuze :opties="['Python heeft een rekenfout', 'De computer rekent alleen met hele getallen', '0,1 is in bits eindeloos en wordt afgekapt', '0.1 en 0.2 zijn te klein om op te tellen']" :goed="2" />
+<Keuze :opties="['Python heeft een rekenfout', 'De computer rekent alleen met hele getallen', '0,1 is in bits eindeloos en wordt afgekapt', '0,1 en 0,2 zijn te klein om op te tellen']" :goed="2" />
 
 <!--
 CONTROLE 5 (0:31 tot 0:32). Doel 2. Wisbordjes, tegelijk omhoog. Daarna klikken: C.
@@ -304,6 +304,8 @@ clicks: 3
 ---
 
 # Rond af voordat je vergelijkt
+
+`round(x, 2)` rondt `x` af op twee cijfers achter de komma.
 
 ```python
 print(round(0.1 + 0.2, 2))
@@ -358,22 +360,18 @@ Minder dan 80% goed: nog één keer slide 17, en samen een som kiezen (0.1 * 3 =
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 4 en 5a
-- Vwo: opdracht 2b, 5a tot en met 5c, 6a en 6b
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: 2, 4 en 5a
+- Vwo: 2b, 5a tot en met 5c, 6a, 6b
+- Eerst twee minuten zonder hulp
+- Vast? Hint, dan buur, dan docent
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Maak opdracht 5 af. Vwo ook 6c en 6d.
-
-</div>
+Thuis havo: 5b, 5d, 5e en 7. Thuis vwo: 5d, 5e, 6c, 6d en 7.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4, 5 en 6 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (wat niet af is, en opdracht 7, is huiswerk) en klaar (de rest van opdracht 5, vwo ook 6c en 6d).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (huiswerk staat op de dia) en klaar (begin aan het huiswerk).
 Wie bij controle 4, 5 of 6 onder de 80% bleef, werkt eerst met mij aan opdracht 2a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze elf minuten.
 -->
@@ -384,7 +382,7 @@ Opdracht 7 (Python) is huiswerk. Computer opstarten kost te veel van deze elf mi
 
 1. Zet 11110110 om naar een getal
 2. Schrijf -9 als byte
-3. Waarom is 0.1 + 0.2 niet 0.3?
+3. Waarom is 0.1 + 0.2 niet precies 0.3?
 4. Hoe vergelijk je kommagetallen veilig?
 
 Schrijf onderaan wat je nog niet snapt.

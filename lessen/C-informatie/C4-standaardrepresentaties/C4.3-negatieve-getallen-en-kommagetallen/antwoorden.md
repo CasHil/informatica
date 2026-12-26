@@ -132,6 +132,8 @@ print(0.1 + 0.2 == 0.3)
 
 De eerste regel print True, de tweede False.
 
+**d.** (I) De regel print `False`. Links komt er `0.6000000000000001` uit, rechts `0.6`. Elke tussenstap wordt afgekapt, dus de volgorde doet ertoe.
+
 ## Exit-ticket
 
 **1.** (T1) Doel 1. 11110110 = -128 + 64 + 32 + 16 + 4 + 2 = **-10**. Veelgemaakte fouten: 246 (als gewoon getal gelezen), -118 (de eerste bit als min-teken en de rest gewoon gelezen) en -9 (één te weinig).

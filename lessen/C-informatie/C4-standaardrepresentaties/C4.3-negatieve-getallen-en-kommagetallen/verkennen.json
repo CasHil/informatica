@@ -26,10 +26,10 @@
       "`11111100`: gewoon gelezen 252.",
       "`11111011`: gewoon gelezen 251. Nu komt er een derde kolom bij: met min-teken gelezen zijn dit de getallen 0, -1, -2, -3, -4 en -5. Alle negatieve getallen beginnen met een 1."
     ],
-    "intro": "Acht lampjes (bits) tellen af vanaf `00000000`. De kolom **gewoon** toont elke stand als gewoon binair getal. Klik op **Volgende**: bij de laatste stap komt de kolom **met min-teken** erbij.",
+    "intro": "Welke bits krijg je als je onder nul telt? Een teller van acht lampjes telt af vanaf `00000000`. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
-        "vraag": "Voorspel eerst: welke bits komen er na `00000000` als je 1 aftelt? Klik daarna op **Volgende**.",
+        "vraag": "Voorspel eerst: welke bits komen er na `00000000` als je 1 aftelt? Klik daarna op **Start**.",
         "antwoord": "`11111111`. De teller kan niet lager dan 0 en springt rond naar het hoogste getal van acht bits: 255."
       },
       {
@@ -73,7 +73,7 @@
         ]
       }
     },
-    "intro": "De eerste plek van een byte telt hier niet +128, maar -128. Staat er een 1 onder een plek, dan telt die plek mee. Klik op **Volgende**: bij elke stap komt er één plek bij de som.",
+    "intro": "Welk getal is een byte die met een 1 begint? De eerste plek telt hier -128, niet +128. Klik op **Start**: bij elke stap komt er één plek bij de som.",
     "opdrachten": [
       {
         "vraag": "Reken `11111101` door. Welke plekken tellen mee, en wat is de som?",
@@ -118,7 +118,7 @@
         "stap": 1
       }
     },
-    "intro": "Een negatief getal schrijf je in drie stappen: het getal zonder min-teken als byte, alle bits omdraaien, er 1 bij tellen. Klik op **Volgende**: elke stap voegt een regel toe. Onderaan lees je het resultaat terug.",
+    "intro": "Hoe schrijf je een getal onder nul als byte? Je ziet drie regels met bits. Klik op **Start**: elke stap voegt een regel toe.",
     "opdrachten": [
       {
         "vraag": "Schrijf -5 op. Wat zijn de drie regels bits, en wat lees je terug?",
@@ -190,7 +190,7 @@
         "stap": 1
       }
     },
-    "intro": "Een teller van acht lampjes telt op vanaf 125. Elke rij toont de bits, het gewone getal en het getal met min-teken. Klik op **Volgende** en let op wat er na 127 gebeurt.",
+    "intro": "Wat komt er na het grootste getal in een byte? Een teller telt op vanaf 125. Klik op **Start** en kijk wat er na 127 gebeurt.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: wat komt er na 127 als je met min-teken leest? Klik daarna door tot het einde.",
@@ -225,7 +225,7 @@
         "uitleg": "Precies betekent dat de som exact het doel is. Benaderen betekent dat je er heel dichtbij komt, maar er net onder of boven zit."
       }
     ],
-    "intro": "Achter de komma zijn de kaarten een half, een kwart, een achtste enzovoort. Klik op een kaart om hem open te leggen; onder de kaarten staat de som. Kies een doel, zoals **doel 0,75**, en kom er zo dicht mogelijk bij.",
+    "intro": "Kun je elk kommagetal maken met halve kaarten? Elke kaart is de helft van de vorige. Kies een doel en klik kaarten open om er zo dicht mogelijk bij te komen.",
     "opdrachten": [
       {
         "vraag": "Kies doel **0,75**. Welke kaarten leg je open?",
@@ -260,7 +260,7 @@
         "uitleg": "In een computer staan achter de komma ook bits: een half, een kwart, een achtste en zo verder. Een breuk is 'op' als je hem met een eindig aantal van die bits precies kunt maken."
       }
     ],
-    "intro": "Links staat 1/3 in decimalen, rechts 1/10 in bits. Klik op **Volgende**: bij elke stap komen er cijfers bij.",
+    "intro": "Houden de cijfers van deze twee breuken ooit op? Links staat 1/3 in decimalen, rechts 1/10 in bits. Klik op **Start**: bij elke stap komen er cijfers bij.",
     "opdrachten": [
       {
         "vraag": "Klik tot het einde. Houdt een van de twee ooit op?",
