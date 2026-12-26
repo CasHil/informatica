@@ -22,7 +22,7 @@ Aan het eind van de les kan de leerling:
 
 1. met de wet van Fitts **voorspellen** welk van twee doelen sneller te raken is (toepassen). Havo rekent met D : W, vwo ook met ID = log2(D/W + 1). Je laat het zien door van twee doelen D : W uit te rekenen en het snelste aan te wijzen.
 2. een ontwerp **verbeteren** door afstand en grootte van een doel aan te passen en de rand van het scherm te gebruiken (toepassen). Je laat het zien door op te schrijven wat je verandert en waarom een doel aan de rand makkelijk te raken is.
-3. met de wet van Hick **voorspellen** hoe de keuzetijd verandert als het aantal opties verdubbelt (toepassen). Je laat het zien voor 8 naar 16 opties.
+3. met de wet van Hick **voorspellen** hoe de keuzetijd verandert als het aantal opties verdubbelt (toepassen). Je laat het zien door de tijd na een verdubbeling te voorspellen.
 
 De doelen komen pas op slide 6, na de tikproef: de klas meet eerst zelf dat ver en klein tijd kost. Fitts is een model van bewegen (biologisch), Hick een model van kiezen (cognitief).
 
@@ -97,7 +97,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 8 | X (20 mm ver, 10 mm breed) of Y (200 mm ver, 40 mm breed)? | A (X is sneller) | 1 | Zet de schuifjes op deze waarden |
 | 3 | 10 | Waarom is een knop in de hoek makkelijk te raken? | B (de cursor stopt) | 2 | Terug naar **Doel aan de rand** |
 | 4 | 13 | Twee keer zoveel opties: wat gebeurt er met de keuzetijd? | D (vast stukje erbij) | 3 | Terug naar de balken: 2 naar 4 en 32 naar 64 |
-| 5 | 15 | Welke "Opslaan" is sneller, en waarom? | 2, met D : W (1,3 tegen 12,5) | 1 en 2 | Nog een paar op het bord |
+| 5 | 15 | Welke "Opslaan" is sneller, en waarom? | 2, met D : W (2 tegen 12) | 1 en 2 | Nog een paar op het bord |
 
 Wat een fout antwoord betekent:
 
@@ -106,7 +106,7 @@ Wat een fout antwoord betekent:
 - Moment 4, A: de leerling denkt dat twee keer zoveel opties twee keer zoveel tijd kosten.
 - Moment 5, 1: de leerling kijkt naar de volgorde of de naam, niet naar D : W.
 
-**Slide 15, 4 minuten.** Ontwerp 1: 12 mm breed, 150 mm van de muis. Ontwerp 2: 30 mm breed, 40 mm van de muis. Tweetallen schrijven "1" of "2" en één zin met D : W. Loopt een tweetal vast, help dan met een vraag ("Wat is hier D en wat is W?"). Goed: 2 (vwo: ID 1,22 tegen 3,75). Vraag daarna: "Hoe verbeter je ontwerp 1?"
+**Slide 15, 4 minuten.** Ontwerp 1: 10 mm breed, 120 mm van de muis. Ontwerp 2: 25 mm breed, 50 mm van de muis. Tweetallen schrijven "1" of "2" en één zin met D : W. Loopt een tweetal vast, help dan met een vraag ("Wat is hier D en wat is W?"). Goed: 2, want D : W is 2 tegen 12 (vwo: ID 1,58 tegen 3,70). Vraag daarna: "Hoe verbeter je ontwerp 1?"
 
 ## Zelfstandig werken
 
@@ -130,8 +130,8 @@ Wie bij moment 2 tot en met 5 fout had, doet opdracht 2a eerst met jou. Vraag ti
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat zegt de wet van Fitts? (doel 1)
-2. Waarom is een knop tegen de rand makkelijk te raken? (doel 2)
-3. Een menu gaat van 8 naar 16 opties. Wat gebeurt er met de keuzetijd? (doel 3)
+2. Een knop zit 4 pixels onder de bovenrand. Raak je hem met de muis net zo makkelijk als een knop tegen de rand? Waarom? (doel 2)
+3. Kiezen uit 4 opties duurt 0,6 s, uit 8 opties 0,8 s. Hoe lang duurt kiezen uit 16? (doel 3)
 4. Wat snap je nog niet helemaal?
 
 Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 3 goed, begin O1.4 dan met één voorbeeld van Hick op het bord.

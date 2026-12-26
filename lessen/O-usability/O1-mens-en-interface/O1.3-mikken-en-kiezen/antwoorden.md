@@ -77,5 +77,5 @@ Eigen antwoord. Goed is een schatting van D en W in mm, de verhouding D : W, een
 ## Exit-ticket
 
 1. Doel 1. Hoe verder weg en kleiner een doel, hoe langer het duurt om het te raken: het gaat om D : W. Veelgemaakt antwoord: alleen "een grote knop is snel".
-2. Doel 2. De cursor stopt aan de rand, dus je kunt niet te ver schieten. Veelgemaakt antwoord: "de knop in de hoek is groter".
-3. Doel 3. Er komt een vast stukje bij (0,15 s met de voorbeeldwaarden), het wordt niet het dubbele. Veelgemaakt antwoord: de keuzetijd verdubbelt.
+2. Doel 2. Nee. De cursor stopt pas aan de rand, dus je kunt bij deze knop nog te ver schieten. Veelgemaakt antwoord: "ja, hij zit bijna tegen de rand".
+3. Doel 3. 1,0 s: elke verdubbeling kost hier 0,2 s erbij. Veelgemaakte fout: 1,6 s (de tijd verdubbelen).

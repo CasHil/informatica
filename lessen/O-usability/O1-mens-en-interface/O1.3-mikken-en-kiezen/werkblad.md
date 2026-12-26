@@ -10,7 +10,7 @@ Je hebt een rekenmachine en een liniaal nodig.
 
 Op het tikblad staan vier borden. Je tikte tien seconden om en om in de twee vlakken van een bord, met je pen. Een ander telde de stippen. Brede vlakken zijn 30 mm, smalle 5 mm. Dichtbij is 60 mm tussen de middens, ver is 180 mm.
 
-| bord | breedte W | afstand D | D : W | mijn voorspelling (1 = snelst, 4 = traagst) | stippen in tien seconden | werkelijke plaats |
+| bord | breedte W | afstand D | D : W | mijn voorspelling (1 = snelst, 4 = traagst) | stippen in tien seconden | werkelijke plaats (klas) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 breed, dichtbij | 30 | 60 | | | | |
 | 2 smal, dichtbij | 5 | 60 | | | | |
@@ -19,7 +19,7 @@ Op het tikblad staan vier borden. Je tikte tien seconden om en om in de twee vla
 
 **a.** Neem je voorspelling en je stippen over van het tikblad. Deel D door W en vul de kolom D : W in.
 
-**b.** Past D : W bij de volgorde van je stippen? Schrijf in één zin wat je ziet.
+**b.** Vergelijk van één persoon steeds twee borden: 1 met 4, en 2 met 3. Voor de hele volgorde kijk je naar het gemiddelde van de klas. Past D : W daarbij? Schrijf in één zin wat je ziet.
 
 ...............................................................................................
 
@@ -88,7 +88,7 @@ De keuzetijd bij n opties is T = 0,2 + 0,15 × log2(n) seconden. Die getallen zi
 
 ...............................................................................................
 
-**c.** Een menu heeft 16 opties. Ontwerp A is één lijst van 16. Bij ontwerp B kies je eerst uit 4 groepen en daarna uit 4 opties. Bereken voor allebei de keuzetijd.
+**c.** Een menu heeft 16 opties. Ontwerp A is één lijst van 16. Bij ontwerp B kies je eerst uit 4 groepen en daarna uit 4 opties. Bereken voor allebei de keuzetijd. Bij B tel je de twee keuzetijden bij elkaar op.
 
 A: ............ s    B: ............ s
 
@@ -147,7 +147,7 @@ Een klas tikte tien seconden op elk bord. Dit zijn de gemiddelde aantallen tikke
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Vergelijk steeds twee borden waarbij maar één ding anders is.
+- **Opdracht 1, hint 1.** Kijk eerst naar jouw twee borden. Welk heeft de meeste stippen, en wat is daar D : W?
 - **Opdracht 2, hint 1.** Schrijf bij elke knop eerst de deling op, dan pas de uitkomst.
 - **Opdracht 2, hint 2.** Bij c: welke twee getallen zitten in de deling? Verander er één tegelijk.
 - **Opdracht 3, hint 1.** Gebruik bij a dezelfde deling als bij opdracht 2.
