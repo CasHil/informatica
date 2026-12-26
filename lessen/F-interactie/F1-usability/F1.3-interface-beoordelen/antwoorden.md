@@ -80,6 +80,10 @@ Zelfcontrole met de rubric; zie hierboven.
 
 Regel 4 en regel 7 (zie hierboven). Daarnaast mag een leerling bijvoorbeeld de duidelijke knop Verder noemen (regel 4) of dat het scherm Mand het overzicht toont (regel 6).
 
+**b.** (I) Bijvoorbeeld: eerst vragen "Weet je zeker dat je wilt betalen?" voorkomt dubbel betalen, maar maakt elke bestelling trager (regel 7). Of: alle tijden in een keuzelijst voorkomt Fout E-12, maar de lijst kan heel lang worden.
+
+**c.** (I) Beide keuzes zijn goed, als de leerling vergelijkt hoe vaak, hoe erg en te omzeilen het oude en het nieuwe probleem zijn.
+
 ## Exit-ticket
 
 1. (doel 1, T1) Voorbeeld: "Ik tikte twee keer op Betaal, ik verwachtte één keer te betalen, ik betaalde twee keer. Regel 5 (Voorkom fouten)."

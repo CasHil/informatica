@@ -54,7 +54,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 3 minuten, me
 - Goed: C (Laat de gebruiker de baas zijn, regel 3).
 - A: denkt aan "wat gebeurt er" (regel 1). B: kijkt naar het scherm in plaats van naar de actie. D: verwart terug kunnen met snel zijn.
 
-Vraag daarna: "Welke regel past bij Fout 17?" (regel 9). Tweede vraag, uit D2.6: "Wat staat er in een opmerking waar de maker iets mee kan?" (waar, wat ik merkte en een voorstel). Vandaag schrijven ze zo'n opmerking over een app.
+Vraag daarna: "Welke regel past bij Fout 17?" (regel 9). Tweede vraag, uit D2.6 (elkaars code beoordelen): "Wat staat er in een opmerking waar de maker iets mee kan?" (waar, wat ik merkte en een voorstel). Vandaag schrijven ze zo'n opmerking over een app.
 
 Vroegen de exit-tickets van F1.2 om extra aandacht voor regel 5 en 9, gebruik dan bij moment 5 vooral Mand legen en Fout E-12.
 
@@ -85,27 +85,11 @@ De acht problemen, met de regel: 1 Voeg toe geeft geen teken (1), 2 namen als M-
 
 **Slide 12, 3 minuten.** Twee problemen, elk met vier klikken. Het punt: vaak is niet hetzelfde als erg.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Een app verwijdert je account bij één tik, zonder vraag en zonder terug." |
-| 1 | "Hoe vaak? Zelden, alleen als je verkeerd tikt." |
-| 2 | "Hoe erg? Al je gegevens zijn weg." |
-| 3 | "Te omzeilen? Nee, er is niets te herstellen." |
-| 4 | "Zelden, maar groot en niet te herstellen. Een 4: het is een ramp." |
-| 5 | "Nu: op elk scherm staat de datum in een iets ander lettertype." |
-| 6 | "Hoe vaak? Altijd, bij iedereen. Dat lijkt ernstig." |
-| 7 | "Hoe erg? Niemand raakt in de war." |
-| 8 | "Te omzeilen? Dat hoeft niet, alles werkt." |
-| 9 | "Een 1. Het komt vaak voor, maar het stoort niemand." |
+De zinnen per klik staan in de notities.
 
 **Slide 14, 3 minuten.** Een verbetering voor het ergste probleem: dubbel betalen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| voor klik 1 | "Wat zou jij veranderen? Zeg het tegen je buur." |
-| 1 | "Eerst laat ik zien wat je betaalt: overzicht, totaal, bedrag op de knop. Dat lost ook probleem 7 op." |
-| 2 | "Na de eerste tik gaat de knop uit en staat er Betaald. Dat lost het eigenlijke probleem op." |
-| 3 | "Bij elke schets schrijf ik drie delen: het probleem, wat er verandert, wat de gebruiker ziet. Een grotere knop lost niets op." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -140,7 +124,7 @@ De slide zegt het al: havo beoordeelt drie problemen, vwo vier, en iedereen maak
 | 3 | Verbeter het ergste probleem | in de les | in de les |
 | 4 | Controleer je werk met de rubric | in de les | in de les |
 | 5 | Kies met een beperkt budget (vwo) | overslaan | huiswerk |
-| 6 | Wat doet Pauzehap goed? (extra) | extra | extra |
+| 6 | Wat doet Pauzehap goed? (extra, met b en c) | extra | extra |
 
 Het huiswerk kost ongeveer 8 minuten. Wie bij een moment fout had, maakt eerst met jou het eerste probleem van opdracht 2. Vraag tijdens het rondlopen "Welke van de drie vragen bepaalt jouw cijfer?" (opdracht 2) of "Lost je verbetering het probleem zelf op?" (opdracht 3).
 
@@ -181,7 +165,8 @@ Na de les: vraag 1 goed … %. Vraag 2 cijfer 1 … %, hoog "omdat iedereen het 
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) met de plaat [pauzehap.svg](pauzehap.svg) en de rubric (één per leerling, op A4 in zwart-wit leesbaar).
 - Opdracht 5 en 6 staan op een apart blad. Deel het pas uit na slide 5, want de tabel verklapt opdracht 1.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Leerlingen hebben geen computer nodig.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Leerlingen hebben geen computer nodig.
+- Voor jou: een computer met beamer voor de dia's.
 - Slide 3 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Pauzehap is geen echte app; er staan geen echte merken of schermafbeeldingen van echte producten in.
 - De rubric en het cijfer zijn een voorstel. Het examenprogramma (examenblad.nl) noemt bij F1 "evalueren met heuristieken"; hoe je dat beoordeelt, kiest de school.

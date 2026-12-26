@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein F Interactie, subdomein F1 Usability.
 layout: cover
 ---
 
-# Beoordeel een interface
+# Een interface beoordelen en verbeteren
 
-Vind de problemen, geef ze een cijfer
+Vind jij alle problemen in deze app?
 
 <!--
 Les F1.3. Vorige les: F1.2 Tien vuistregels voor een goede interface. Volgende les: F2.1 Hoe techniek ons contact veranderde; die gaat over iets anders en leunt hier niet op.
@@ -22,7 +22,7 @@ clicks: 1
 
 # Alles wissen, zonder terug. Welke vuistregel?
 
-Schrijf het nummer of de letter op je wisbordje. De vuistregelkaart mag erbij.
+De vuistregelkaart mag erbij.
 
 <Keuze :opties="['Laat zien wat er gebeurt', 'Houd het eenvoudig', 'Laat de gebruiker de baas zijn', 'Wees snel voor experts']" :goed="2" />
 
@@ -50,7 +50,7 @@ Doet de leerling alles goed (typt 10:25 meteen), dan vraag ik hem het nog een ke
 
 # Zoek alleen: hoeveel problemen vind je?
 
-Gebruik de vier schermen op je werkblad. Schrijf elk probleem in een korte regel.
+Gebruik de vier schermen op je werkblad. Schrijf elk probleem kort op bij opdracht 1.
 
 <Timer :minuten="3" />
 
@@ -80,7 +80,7 @@ layout: statement
 
 # Welke twee los je eerst op?
 
-Kies met je buurman of buurvrouw
+Kies met je buur twee nummers
 
 <!--
 ONTDEKKEN afsluiten (0:12 tot 0:13). Tweetallen kiezen in 30 seconden twee van de acht. Dan een stemronde: ik noem de acht nummers, handen omhoog bij elk. Er komt geen eenduidig antwoord uit; dat is de bedoeling.
@@ -96,9 +96,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noteren: problemen in drie delen met regel
-- Bepalen: de ernst van een probleem
-- Schetsen: een verbetering die het oplost
+- Problemen in drie delen opschrijven, met regel
+- Bepalen hoe erg een probleem is
+- Een verbetering schetsen die het oplost
 
 </Stagger>
 
@@ -252,13 +252,13 @@ Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld voor het alleen w
 - Havo: opdracht 2 (drie problemen), 3 en 4
 - Vwo: opdracht 2 (vier problemen), 3 en 4
 - Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 6. Niet af? Huiswerk.
+- Thuis havo: 2 afmaken. Thuis vwo: 5.
 
 <Timer :minuten="15" />
 
 <!--
 ZELFSTANDIG WERKEN (0:29 tot 0:44). Begin pas als controle 1 en 5 en minstens twee van de controles 2 tot 4 goed gingen. Zo niet, doe dan eerst het eerste probleem van opdracht 2 samen met de klas en kort de tijd in tot 12 minuten.
-Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Ik zeg erbij dat ik het werkblad beoordeel met de rubric van opdracht 4.
+Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Ik zeg erbij dat ik het werkblad beoordeel met de rubric van opdracht 4. Wie klaar is, maakt opdracht 6.
 Geen computer nodig. Ik loop rond en kijk eerst bij de leerlingen die twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan het eerste probleem van opdracht 2. Ik vraag "Welke van de drie vragen bepaalt jouw cijfer?". Havo: opdracht 2 (7 minuten), opdracht 3 (6 minuten), opdracht 4 (1 minuut), overgang (1). Vwo: opdracht 2 met alle drie de vragen bij de ernst (8 minuten), opdracht 3 (6), opdracht 4 (1).
 Wat niet af is, is huiswerk: havo maakt opdracht 2 af tot vijf problemen (ongeveer 8 minuten), vwo doet opdracht 5 (ongeveer 8 minuten). Het werkblad wordt ingeleverd en beoordeeld met de rubric.
 -->
