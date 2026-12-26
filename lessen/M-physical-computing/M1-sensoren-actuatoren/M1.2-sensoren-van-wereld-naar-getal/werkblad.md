@@ -29,7 +29,7 @@ Werk je in de simulatie? Zet dan deze drie regels in `start.py`, onder `except I
     sim.stop_na = 24000
 ```
 
-**a.** Start het programma. De getallen die `print` schrijft, staan in de uitvoer. Op de micro:bit klik je daarvoor op "Show serial" onder in de editor. Op de micro:bit: leg je hand op het display en haal hem weer weg. Schrijf het laagste en het hoogste getal op dat je ziet.
+**a.** Start het programma. De getallen die `print` schrijft, staan in de uitvoer. Op de micro:bit klik je daarvoor op "Show serial" onder in de editor. Leg dan je hand op het display en haal hem weer weg. In de simulatie hoef je niets te doen. Schrijf het laagste en het hoogste getal op dat je ziet.
 
 laagste getal: ........  hoogste getal: ........
 
@@ -37,7 +37,7 @@ laagste getal: ........  hoogste getal: ........
 
 drempel: ........
 
-**c.** Zet jouw drempel bij `DREMPEL` en start opnieuw. Gaat het hartje aan als het donker is? Omcirkel: ja / nee
+**c.** Zet jouw drempel bij `DREMPEL` en start opnieuw. Gaat het hartje aan als het donker is? In de simulatie zie je dan `display: HEART`. Omcirkel: ja / nee
 
 ## Opdracht 2: de dag en de drempel
 

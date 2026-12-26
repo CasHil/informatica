@@ -304,11 +304,11 @@ Ik ga pas verder als ongeveer 80% een bruikbaar getal heeft.
 # Werk nu zelf verder
 
 - Maak opdracht 2 tot en met 5
-- De eerste twee minuten zonder hulp
-- Vast? Hint, dan buur, dan ik
-- Thuis havo: 6. Thuis vwo: 7
+- Werk eerst twee minuten zonder hulp
+- Vast? Lees een hint onderaan
+- Nog vast? Vraag je buur, dan mij
 
-Klaar? Begin vast aan je huiswerk.
+Thuis havo: 6. Thuis vwo: 7. Klaar? Begin daaraan.
 
 <Timer :minuten="10" />
 

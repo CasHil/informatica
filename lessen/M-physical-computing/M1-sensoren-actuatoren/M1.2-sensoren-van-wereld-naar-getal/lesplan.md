@@ -160,7 +160,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 ## Differentiatie havo/vwo
 
 - **Havo:** opdracht 1 tot en met 5 in de les, opdracht 6 (graden met een gegeven formule) thuis. Het besluit mag in gewone woorden.
-- **Vwo:** opdracht 7 thuis: meer bits geven fijnere stappen, en een stap is het bereik gedeeld door het aantal stappen. De inleiding legt uit waarom 1023 het maximum is (10 bits, 1024 getallen).
+- **Vwo:** opdracht 7 thuis: meer bits geven fijnere stappen, en een stap is het bereik gedeeld door het aantal stappen. De tekst boven opdracht 7a legt uit waarom 1023 het maximum is (10 bits, 1024 getallen).
 - **Sneller klaar:** opdracht 6 of 7, of in de simulatie de drempel zoeken die het minst vaak schakelt.
 - **Meer steun nodig:** opdracht 2a en 4a met slide 11 erbij; reken de eerste omrekening samen.
 
