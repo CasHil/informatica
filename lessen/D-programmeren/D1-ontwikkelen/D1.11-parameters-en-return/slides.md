@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.11 Parameters en return"
+title: "D1.11 Functies met parameters en return"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Iets erin, iets eruit
+# Functies met parameters en return
 
-Parameters en return
+Kan één functie Sam én Noor groeten?
 
 <!--
 VOORAF. Les D1.11. Vorige les: functies, een stuk code een naam geven (D1.10). Volgende les: wat een functie wel en niet kan zien (D1.12).
@@ -93,9 +93,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: een functie met parameters en return
-- Voorspellen: wat een som met aanroep geeft
-- Uitleggen: het verschil tussen print en return
+- Een functie met parameters en return schrijven
+- Voorspellen wat een som met aanroep geeft
+- Het verschil tussen print en return uitleggen
 
 </Stagger>
 
@@ -132,7 +132,15 @@ const stappenA = [
 
 <!--
 UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: een parameter is een vakje van de functie dat bij elke aanroep wordt gevuld.
-Ik speel de computer, één klik per denkstap. Voor klik 3: "Waar blijft die Sam?" Voor klik 7: "Wat komt er nu op het scherm?"
+Ik speel de computer, één klik per denkstap:
+Klik 1: "`def`: ik onthoud de naam `groet`. Tussen de haakjes staat `naam`: een vakje van de functie. Het is nog leeg."
+Klik 2: "Een aanroep. Tussen de haakjes staat `"Sam"`. Die waarde neem ik mee naar de functie."
+Klik 3: "Ik spring naar de functie en stop Sam in het vakje `naam`."
+Klik 4: "`print("Hoi", naam)`. In het vakje zit Sam: Hoi Sam."
+Klik 5: "De functie is klaar en het vakje is weer weg. Volgende regel: weer een aanroep, nu met `"Noor"`."
+Klik 6: "Een nieuw vakje `naam`, nu met Noor erin."
+Klik 7: "Dezelfde regel als net, maar met iets anders in het vakje: Hoi Noor."
+Voor klik 3: "Waar blijft die Sam?" Voor klik 7: "Wat komt er nu op het scherm?"
 Twee woorden, na klik 4: de naam tussen de haakjes van de def heet een parameter (naam). De waarde tussen de haakjes van de aanroep heet een argument ("Sam"). Ezelsbrug: de parameter is het vakje, het argument is wat erin gaat.
 Dit is het antwoord op de vraag van het begin: één functie, en toch Sam en Noor.
 Nog niet: iets teruggeven, en meer dan één parameter.
@@ -179,8 +187,13 @@ clicks: 6
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:20). Eén nieuw idee: return stuurt een waarde terug, en die waarde komt op de plek van de aanroep.
 Eerst voorspellen: "Wat print dit programma?" Laat een paar leerlingen antwoorden, reageer nog niet.
-Eén klik per denkstap, de zinnen staan in het lesplan.
-Klik 1: de aanroep licht op. Klik 2: de 4 gaat het vakje x in. Klik 3 en 4: de functie rekent. Klik 5: de 8 komt terug, op de plek waar dubbel(4) stond. Klik 6: nu is het een gewone som uit D1.4.
+Eén klik per denkstap:
+Klik 1: "Ik kan `dubbel(4) + 1` nog niet uitrekenen: er staat een aanroep in. Eerst doet de functie haar werk."
+Klik 2: "Wat gaat erin? De 4, in het vakje `x`."
+Klik 3: "Wat rekent de functie uit? `return x * 2`, en `x` is 4. Dus 4 keer 2."
+Klik 4: "Dat is 8. Achter `return` staat nu één waarde."
+Klik 5: "Wat komt er terug? De 8, precies op de plek van de aanroep. Er stond `dubbel(4)`, nu staat er 8."
+Klik 6: "Nu is het een gewone som: 8 plus 1 is 9. De functie zelf heeft niets geprint; de 9 komt van de `print` in het programma."
 De kern zeg ik twee keer: "De aanroep wordt vervangen door de waarde die terugkomt."
 Wijs op het scherm: de functie zelf heeft niets geprint. De 9 komt van de print in het programma.
 De klas let op waar de 8 terechtkomt. Een leerling verklaart waarom er 9 op het scherm komt. Verbinding met D1.4: daar werd een stuk som vervangen door zijn uitkomst, hier wordt de aanroep vervangen door de waarde.
@@ -248,6 +261,7 @@ CONTROLE 3 (0:24 tot 0:25). Wisbordjes, tegelijk omhoog.
 Goed is B: nu gaat 3 in a en 10 in b, en 3 - 10 is -7.
 Wie A kiest, denkt dat de functie zelf weet welke de grootste is, of let niet op de volgorde.
 Wie D kiest, denkt dat de argumenten in een vaste volgorde moeten staan.
+Wie klaar is: "Wat geeft verschil(verschil(10, 3), verschil(3, 10))?" 14: het wordt verschil(7, -7).
 -->
 
 ---
@@ -271,7 +285,7 @@ UITLEG stap 4 en CONTROLE 4 (0:25 tot 0:27). Eerst voorspellen op het wisbordje,
 Goed is C. Bijna niemand kiest dit, en dat is de bedoeling: dit is de verrassing van stap 4.
 Wie B kiest, denkt dat wat geprint is ook in het vakje resultaat terechtkomt. Dat is de misconceptie waar deze stap om draait.
 Wie A kiest, denkt dat het vakje leeg blijft en dat print dan niets laat zien.
-None is het woord van Python voor "niets". Ik ga niet in discussie, de volgende slide laat het zien.
+None is het woord van Python voor "er is geen waarde". Ik ga niet in discussie, de volgende slide laat het zien.
 -->
 
 ---
@@ -290,9 +304,12 @@ clicks: 5
 
 <!--
 UITLEG stap 4 (0:27 tot 0:30). Eén nieuw idee: print en return zijn twee verschillende uitgangen. print gaat naar het scherm, voor de mens. return gaat terug naar het programma.
-Klik 1 en 2: de aanroep, "Sam" gaat het vakje in. Klik 3: de functie print. Kijk waar het heen gaat: naar het scherm, niet terug naar het programma.
-Klik 4: de pijl terug is leeg. Er staat geen return, dus er komt niets terug. Python zet dan None op de plek van de aanroep.
-Klik 5: in resultaat zit None, en dat print de laatste regel.
+Klik 1: "Rechts van de `=` staat `groet("Sam")`. Eerst de functie."
+Klik 2: "Wat gaat erin? Sam, in het vakje `naam`."
+Klik 3: "De functie print. Kijk waar dat heen gaat: naar het scherm, niet terug naar het programma."
+Klik 4: "Wat komt er terug? Kijk naar de pijl: niets. Er staat geen `return`, dus zet Python `None` op de plek van de aanroep. `None` betekent: er is geen waarde."
+Klik 5: "In `resultaat` zit dus `None`, en dat laat de laatste regel zien."
+Vraag: "En als er print(resultaat + 1) stond?" Een foutmelding: met None kun je niet rekenen.
 De klas let op waar de uitvoer heen gaat en wat er op de pijl terug staat. Een leerling verklaart waarom resultaat None is.
 Vuistregel: wil je met de uitkomst verder rekenen, gebruik dan return. De aanroeper beslist of er iets geprint wordt.
 -->
@@ -333,20 +350,22 @@ Heeft minder dan 80% het goed, dan laat ik de vorige slide opnieuw zien vanaf kl
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 2 en 3. Vwo: 3 en 4
+- Havo: 2, 3a-c. Vwo: 4 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, vraag je buur
 - Klaar? Begin aan opdracht 7
+
+Thuis havo: 3d, 3e en 6. Thuis vwo: 3, 6 en de rest van 5.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint, dan je buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 2 is op papier, opdracht 3 en 4 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 2 en 5 zijn op papier, opdracht 3 en 4 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: print in de functie waar return moet, de functie aanroepen zonder iets met de uitkomst te doen (er komt dan niets op het scherm), en de argumenten in de verkeerde volgorde.
-Huiswerk: opdracht 3d, 3e en 6 (havo, ongeveer 20 minuten), opdracht 3d, 3e, 5 en 6 (vwo, ongeveer 30 minuten).
+Huiswerk: opdracht 3d, 3e en 6 (havo, ongeveer 20 minuten), opdracht 3, 6 en de rest van 5 (vwo, ongeveer 30 minuten).
 -->
 
 ---

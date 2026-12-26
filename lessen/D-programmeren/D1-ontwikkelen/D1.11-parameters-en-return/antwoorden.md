@@ -1,4 +1,4 @@
-# Antwoorden D1.11: Parameters en return
+# Antwoorden D1.11: Functies met parameters en return
 
 Alle code is uitgevoerd met Python 3.15 en alle uitkomsten zijn daarmee nagekeken. De foutmeldingen zijn in oudere versies van Python 3 gelijk.
 
@@ -67,7 +67,7 @@ De functie print 10. Er staat geen `return`, dus op de plek van de aanroep komt 
 
 **e.** (T1) Eerst `10` en daarna een foutmelding: `TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'`.
 
-**f.** (T2) In `antwoord` zit `None`, en bij niets kun je geen 1 optellen. Met de uitkomst van een functie die print kun je dus niet verder rekenen.
+**f.** (T2) In `antwoord` zit `None`, en bij `None` kun je geen 1 optellen. Met de uitkomst van een functie die print kun je dus niet verder rekenen.
 
 Veelgemaakte fouten: bij a `10` (de leerling denkt dat `return` ook iets laat zien), bij c twee keer `10` (de leerling denkt dat wat geprint is, ook teruggegeven wordt).
 
@@ -235,6 +235,8 @@ while antwoord != "goed":
 `vergelijk(50, 73)` geeft `hoger`: de gok is te laag, dus het geheime getal is hoger.
 
 **c.** (I) De functie beslist alleen. Wat er op het scherm komt, bepaalt het programma dat de functie aanroept. Voor een Engelse versie hoef je alleen de regel met `print` aan te passen, de functie blijft gelijk. Zo kun je de functie ook gebruiken in een programma dat helemaal niets print, bijvoorbeeld een dat zelf raadt.
+
+**d.** (I) Steeds het middelste getal van wat nog kan. Elke poging valt ongeveer de helft af, dus na hoogstens 7 pogingen is het geraden.
 
 ## Exit-ticket
 
