@@ -3,7 +3,7 @@
     "component": "ZoekKaarten",
     "slug": "zoeken-in-een-rij-kaarten",
     "titel": "Zoeken in een rij kaarten",
-    "intro": "Hier liggen 16 kaarten door elkaar, met het getal naar beneden. Onder elke kaart staat zijn plek, te beginnen bij 0. Klik op kaarten om het getal bovenaan te vinden, met zo weinig mogelijk kaarten.",
+    "intro": "Hoeveel kaarten moet je omdraaien om een getal te vinden? Zestien kaarten liggen door elkaar, met hun plek eronder. Klik op de kaarten tot je het getal vindt.",
     "begrippen": [
       {
         "term": "Plek",
@@ -38,7 +38,7 @@
     "component": "LineairSpoor",
     "slug": "lineair-zoeken",
     "titel": "Lineair zoeken",
-    "intro": "De wijzer **i** loopt van voor naar achter door de rij en wijst de plek aan die nu wordt bekeken. Onder de rij staat wat er gebeurt en hoeveel vergelijkingen het tot nu toe kost. Ga met **Volgende** door de stappen.",
+    "intro": "Hoe vind je een getal als de rij door elkaar staat? De wijzer **i** wijst de plek aan die nu aan de beurt is. Klik op **Start** en daarna steeds op **Volgende**.",
     "begrippen": [
       {
         "term": "Vergelijking",

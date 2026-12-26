@@ -12,7 +12,7 @@ Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om mo
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | B1.1 Wat is een algoritme? |
 | **Volgende les** | B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst |
-| **Voorkennis** | de drie eisen van een algoritme, invoer en uitvoer (B1.1); lijsten, index en `len()` (D1.13); `for i in range(len(lijst))` als je de index nodig hebt (D1.14); functies met parameters en `return` (D1.10, D1.11), en dat `return` de functie beëindigt (vwo in D1.11, opdracht 4; een `return` midden in een lus zag alleen wie D1.17 opdracht 7 maakte, dus voor de meeste havo-leerlingen is dat nieuw in deze les); spoortabel en sporen (D1.7, D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
+| **Voorkennis** | de drie eisen van een algoritme, invoer en uitvoer (B1.1); lijsten, index en `len()` (D1.13); `for i in range(len(lijst))` als je de index nodig hebt (D1.14); functies met parameters en `return` (D1.10, D1.11), en dat `return` de functie beëindigt (vwo in D1.11, opdracht 4; een `return` midden in een lus zag alleen wie bij de lijst van dictionaries (D1.17) opdracht 7 maakte, dus voor de meeste havo-leerlingen is dat nieuw in deze les); spoortabel en sporen (D1.7, D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
 
 ## Leerdoelen
 
@@ -83,12 +83,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slides 8 en 9, 5 minuten.** Vraag op slide 8 bij elke regel: "Welke zin van net is dit?"
 
-| Regel | Wat je zegt |
-| --- | --- |
-| 2 | "Welke plek is aan de beurt? Alle plekken, van 0 tot en met `len - 1`." |
-| 3 | "Is het mijn doel? Eén vergelijking." |
-| 4 | "Gevonden. `return` stopt de functie meteen, ook midden in de lus." |
-| 5 | "Deze regel staat ná de lus. Hier kom je alleen zonder vondst. -1 is nooit een echte plek." |
+De zinnen per klik staan in de notities.
 
 Op slide 9 voorspelt de klas eerst wat `lineair_zoeken([12, 7, 30], 9)` print. Zie het voordoen hieronder.
 
@@ -106,23 +101,13 @@ Op slide 9 voorspelt de klas eerst wat `lineair_zoeken([12, 7, 30], 9)` print. Z
 2. "Wat staat daar?"
 3. "Is het mijn doel?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Plek 0. Daar staat 27. Is het 36? Nee. Eén vergelijking." |
-| 2 | "Plek 1: 8. Nee. Ik ga niet springen: de rij staat door elkaar, dus 8 zegt niets over de rest." |
-| 3 tot 6 | "Plek 2: 41, nee. Plek 3: 15, nee. Plek 4: 63, nee. Plek 5: 4, nee." |
-| 7 | "Plek 6: 36. Gevonden, ik stop. Zeven vergelijkingen: de plek plus één." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 3 zegt de klas mee en roept het antwoord. Vraag na klik 7: "En als ik 45 had gezocht?" Alle tien, en pas dan weet je dat het er niet in zit.
 
 **Slide 9, 3 minuten.** Spoor `lineair_zoeken([12, 7, 30], 9)`. Noem bij elke klik de waarden van `i` en `lijst[i]` hardop.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 2 | "`lijst` krijgt de rij, `doel` krijgt 9." |
-| 4 | "Is `lijst[0]` gelijk aan 9? 12 is niet 9. Geen `return`." |
-| 9 | "Nog een plek? `range(3)` is op. De lus is klaar." |
-| 10 | "Nu pas regel 5: `return -1`. Drie vergelijkingen, en 9 zit er niet in." |
+De zinnen per klik staan in de notities.
 
 Een leerling legt uit waarom regel 5 pas na de lus komt. Vraag: "Stond hij in de lus, wat dan?" Dan gaf de functie al na plek 0 -1 terug.
 
@@ -169,9 +154,11 @@ De slide noemt de route: havo maakt opdracht 2 en dan 3a en 3b, vwo opdracht 2d,
 | 3 | vastzetting | Uitvoer voorspellen; 3c testen op de computer | 3a en 3b; 3c huiswerk | 3a en 3b; 3c huiswerk |
 | 4 | synthese | Alle plekken van het doel teruggeven | extra | in de les |
 | 5 | verdieping | Het gemiddelde geval; waarom het niet sneller kan | niet | huiswerk |
-| 6 | verdieping | Een leerling zoeken op naam | extra | extra |
+| 6 | verdieping | De beste volgorde als je vaak zoekt | extra | extra |
 
-Huiswerk: havo opdracht 3c (ongeveer 15 minuten), vwo opdracht 3c en 5 (ongeveer 25 minuten). Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1b. Let op twee fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 `return` in de lus. Vraag dan: "Wanneer stopt de functie?"
+Huiswerk: havo opdracht 3c (ongeveer 15 minuten), vwo opdracht 3c en 5 (ongeveer 25 minuten). Zonder computer thuis: vul bij 3c alleen de kolom "verwacht" in.
+
+Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1b. Let op twee fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 `return` in de lus. Vraag dan: "Wanneer stopt de functie?"
 
 ## Afsluiting (exit-ticket)
 
@@ -189,7 +176,7 @@ Na de les: vraag 1 goed … %, vraag 2: 1000 … %, 500 … %, anders … %. B1.
 
 - **Havo:** lineair zoeken in een spoortabel, vergelijkingen tellen, het beste en ergste geval noemen en het ergste geval voorspellen. Zelf typen en testen is huiswerk (opdracht 3c).
 - **Vwo:** slaat het tellen in een kleine lijst over en schrijft op papier een functie die alle plekken teruggeeft (opdracht 4). Thuis: het gemiddelde geval, (n + 1) / 2, en waarom geen algoritme in een rij door elkaar minder dan n kan garanderen (opdracht 5).
-- **Sneller klaar:** opdracht 6, zoeken in een lijst van dictionaries (D1.17).
+- **Sneller klaar:** opdracht 6, de beste volgorde als sommige getallen vaker gezocht worden.
 - **Meer steun nodig:** leg bij opdracht 2 een vinger onder de plekken en tel hardop mee.
 
 ## Misconcepties
@@ -208,6 +195,6 @@ Na de les: vraag 1 goed … %, vraag 2: 1000 … %, 500 … %, anders … %. B1.
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Geen computers in de les. Opdracht 3c is huiswerk op de computer, met Python (bijvoorbeeld Thonny).
 - Slide 3 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Ronde 1 zoekt 58 (plek 11), ronde 2 zoekt 44 (zit er niet in), ronde 3 zoekt 8 (plek 3).

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Eén voor één
+# Lineair zoeken
 
-Lineair zoeken
+Hoe vind je iets als alles door elkaar staat?
 
 <!--
 VOORAF. Les B1.2. Vorige les: wat is een algoritme (B1.1). Volgende les: binair zoeken (B1.3).
@@ -23,7 +23,7 @@ clicks: 1
 
 # Draai de kaarten één voor één om tot je de 7 ziet
 
-Is dit een algoritme? Schrijf de letter op je wisbordje.
+Is dit een algoritme?
 
 <Keuze :opties="['Ja, het is een algoritme', 'Nee, omdraaien is niet precies', 'Nee, zonder 7 gaat het mis', 'Nee, het werkt alleen voor de 7']" :goed="2" />
 
@@ -70,9 +70,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: geef plek of -1
-- Tellen: noem het aantal vergelijkingen
-- Voorspellen: het ergste geval bij meer elementen
+- Lineair zoeken met de hand uitvoeren
+- Tellen hoeveel vergelijkingen dat kost
+- Voorspellen wat een langere lijst kost
 
 </Stagger>
 
@@ -94,6 +94,9 @@ UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:18).
 Eerst één keer: "De nummers onder de vakjes zijn de plekken. Plek en index betekenen hetzelfde: in D1 zeiden we index, hier zeggen we meestal plek."
 Bij elke klik dezelfde drie vragen: "Welke plek is aan de beurt?" "Wat staat daar?" "Is het mijn doel?" Elke keer dat je kijkt, is dat één vergelijking.
 Klik 2: "Ik ga niet springen. De rij staat door elkaar en 8 zegt niets over de rest."
+Klik 1: "Plek 0. Daar staat 27. Is het 36? Nee. Eén vergelijking."
+Klik 3 tot en met 6: "Plek 2: 41, nee. Plek 3: 15, nee. Plek 4: 63, nee. Plek 5: 4, nee."
+Klik 7: "Plek 6: 36. Gevonden, ik stop. Zeven vergelijkingen: de plek plus één."
 Vanaf klik 3 zegt de klas mee en roept het antwoord voor ik klik. Waarop de klas let: de wijzer en de teller. Klik 7: gevonden op plek 6, zeven vergelijkingen: de plek plus één.
 Na klik 7: "En als ik 45 had gezocht?" Alle tien, en dan pas weet ik dat hij er niet in zit.
 -->
@@ -210,7 +213,7 @@ Opdracht 1. Vul per plek de tabel in en tel de vergelijkingen.
 
 `23  8  41  15  8  62  37  4  50  19`
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 1c: wat geeft de functie terug, en na hoeveel vergelijkingen?
 
@@ -232,7 +235,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Doel op plek 0: 1, het beste geval
-- Doel op plek p: p + 1
+- Doel op plek p: p + 1 vergelijkingen
 - Doel achteraan of afwezig: n, het ergste geval
 
 </Stagger>
@@ -292,11 +295,9 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en vraag ik:
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
 Klaar? Maak opdracht 6.
 
-</div>
+Thuis havo: 3c. Thuis vwo: 3c en 5.
 
 <Timer :minuten="8" />
 
@@ -310,7 +311,7 @@ Ik loop eerst langs wie twijfelde. Veelgemaakte fouten: de plek tellen in plaats
 
 ---
 
-# Laat zien wat je meeneemt
+# Laat zien wat je nu kunt
 
 `[14, 3, 22, 9, 3, 17]`
 
