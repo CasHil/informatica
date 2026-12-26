@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je lost dezelfde opdracht in Python op twee heel verschillende manieren op.
 
-> **Hoe of wat.** Bij **hoe** (imperatief) bedenk jij de stappen, en verandert de toestand van het programma stap voor stap. Bij **wat** (declaratief) zeg jij wat je wilt, en bedenkt de taal de stappen.
+> **Hoe of wat.** Bij **hoe** (imperatief) bedenk jij de stappen, en verandert de toestand van het programma stap voor stap. Bij **wat** (declaratief) zeg jij wat je wilt, en bedenkt de taal de stappen. `sum(lijst)` telt alle getallen op; `len(lijst)` telt hoeveel er zijn.
 
 ## Opdracht 1: kies hoe of wat
 
@@ -101,9 +101,9 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Stel bij elke regel deze vraag: wie bedenkt de stappen?
 - **Opdracht 1, hint 2.** Het teken `=` zegt niets. Kijk wat er rechts van staat, of wat de lus doet.
 - **Opdracht 2, hint 1.** Bij b: wat moet de `if` vergelijken? Kijk naar de lus met `laagste` van de les.
-- **Opdracht 2, hint 2.** Begin met `kleinste = cijfers[0]`. In de lus: `if cijfer < kleinste:`.
-- **Opdracht 2, hint 3.** Bij c: het gemiddelde is het totaal gedeeld door het aantal.
+- **Opdracht 2, hint 2.** Begin met `kleinste = cijfers[0]`. Wanneer moet `kleinste` een nieuwe waarde krijgen?
+- **Opdracht 2, hint 3.** Bij c: hoe reken je met de hand het gemiddelde van drie cijfers uit?
 - **Opdracht 3, hint 1.** Bij welke van de twee moet jij zelf elke stap weten?
-- **Opdracht 4, hint 1.** Denk aan een programma waarin je bij elke ronde iets wilt laten zien.
+- **Opdracht 4, hint 1.** Bij b: denk aan iets wat je tijdens de stappen zelf zou willen doen.
 - **Opdracht 5, hint 1.** Typ `def zoek_kleinste(cijfers):` en zet je lus eronder, met vier spaties ervoor.
 - **Opdracht 5, hint 2.** Bij c: denk aan de maker van `min` en aan jou.

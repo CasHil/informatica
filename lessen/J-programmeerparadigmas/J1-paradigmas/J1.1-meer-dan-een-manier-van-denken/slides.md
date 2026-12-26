@@ -49,7 +49,7 @@ Tweede ophaalvraag mondeling, uit B1.2: "Je zoekt een getal dat er niet in zit, 
 - Ten slotte logisch, en alles vergelijken
 
 <!--
-OVERZICHT (0:03 tot 0:04). Dit is de voorstructurering voor het hele thema: ik noem in één minuut wat de negen lessen opleveren.
+OVERZICHT (0:03 tot 0:04). Dit is de voorstructurering voor het hele thema: ik noem in één minuut wat de lessen van dit thema opleveren.
 Elke les gaat over een andere manier van denken over hetzelfde soort probleem. Vandaag is de eerste stap: het verschil tussen zelf de stappen bedenken en zeggen wat je wilt.
 Ik leg nu nog niets uit. De namen komen in de les zelf.
 -->
@@ -135,7 +135,7 @@ Waarom dit ertoe doet: wie meer manieren van denken kent, kiest gericht, en lees
 clicks: 9
 ---
 
-# Elke regel verandert een vakje
+# Stap voor stap verandert een vakje
 
 <script setup>
 const codeI = `prijzen = [14, 9, 21, 6, 17, 11]
@@ -267,8 +267,8 @@ clicks: 5
 ]" />
 
 <!--
-CONTROLE 4 en BEGELEIDE INOEFENING (0:27 tot 0:31). Eerst alle vijf op het wisbordje: vijf letters achter elkaar (H W W H W). Daarna per klik één antwoord.
-Ik doe regel 1 voor: "Ik bepaal de stappen zelf, lus en print. Dus hoe." Regel 2 en 3 doen we samen op wisbordjes; ik help met een vraag ("Wie bedenkt de stappen?"), niet met het antwoord. Regel 4 en 5 doet iedereen alleen.
+CONTROLE 4 en BEGELEIDE INOEFENING (0:27 tot 0:31). Regel 1 doe ik voor, 2 en 3 doen we samen, 4 en 5 doet iedereen alleen. Daarna per klik één antwoord (H W W H W).
+Bij regel 1 zeg ik: "Ik bepaal de stappen zelf, lus en print. Dus hoe." Bij het samen doen help ik met een vraag ("Wie bedenkt de stappen?"), niet met het antwoord.
 Wie bij regel 3 "H" schrijft, ziet de toekenning. Ik vraag: "Wie bedenkt hoe je het grootste vindt?" Dat zegt het antwoord.
 Heeft minder dan 80% het goed, vraag dan per regel hardop: "Bepaal ik de stappen?"
 -->
@@ -330,7 +330,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe
 # Schrijf dit op een briefje, met naam
 
 1. Wat is een paradigma? Eén zin.
-2. Zegt <code>min(getallen)</code> hoe of wat? Leg uit.
+2. Zegt <code>kleinste = min(getallen)</code> hoe of wat? Leg uit.
 3. Tel met code hoeveel getallen er in de lijst <code>getallen</code> staan: één keer met een lus en één keer zonder.
 4. Wat snap je nog niet?
 
