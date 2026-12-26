@@ -1,4 +1,4 @@
-# Antwoorden P.10: Testen met echte gebruikers
+# Antwoorden P.10: Eindproject 10: testen met echte gebruikers
 
 Het testrapport beoordeel je met "Beoordeling eindproject" in [P.1](../P.1-een-kans-zien/antwoorden.md). Hieronder staat waar je bij dit onderdeel op let.
 
@@ -120,13 +120,15 @@ Sorteren op ernst, dan op aantal testers: E (3, drie testers), D (3, één teste
 
 ## Opdracht 6 (I)
 
-Eigen antwoord. Een goed antwoord noemt ten minste één probleem dat verdween en kijkt of er een nieuw probleem is bijgekomen door de verandering (zoals in D1.24: alle tests opnieuw).
+**a en b.** Eigen antwoord. Een goed antwoord noemt ten minste één probleem dat verdween en kijkt of er een nieuw probleem is bijgekomen door de verandering (zoals in D1.24: alle tests opnieuw).
+
+**c.** Ja. Een test vindt alleen wat tijdens de taken gebeurt. Voorbeelden: een fout die pas na een week of bij honderd klussen optreedt, of een functie die in geen taak voorkomt. Zulke problemen vind je met een eigen test met die invoer, of door de code te lezen. Goed is een voorbeeld uit het eigen product met een manier om het te vinden.
 
 ## Exit-ticket
 
 1. (R, doel 1) Niets uitleggen of helpen; vragen "wat denk je nu?" en opschrijven wat hij doet. Veelgemaakte antwoorden: uitleggen wat de tester moet typen, en zeggen dat het product het fout doet.
-2. (T1, doel 2) Deed: typte 7 terwijl er twee klussen waren. Verwachtte: een melding dat die klus niet bestaat. Gebeurde: het programma stopte met een foutmelding en de lijst was weg. Regel 9 of 5. Ernst 3. Het gaat om de drie delen: een briefje met "Ria snapt het niet" is niet goed. Veelgemaakte antwoorden: een oordeel over Ria, en een ernst zonder reden.
-3. (T2, doel 3) Y: de ernst gaat voor. X komt daarna, als er tijd is. Veelgemaakt antwoord: X, omdat alle testers het zagen (het aantal testers telt mee als ernst).
+2. (T2, doel 2) Deed: typte "donderdag" bij Dag. Verwachtte: dat het programma de dag begrijpt. Gebeurde: het programma stopte met een foutmelding en de lijst was weg. Regel 2, 5 of 9. Ernst 3. Het gaat om de drie delen: een briefje met "Ria snapt het niet" is niet goed. Veelgemaakte antwoorden: een oordeel over Ria, en een ernst zonder reden.
+3. (T2, doel 3) Het probleem met ernst 3: de ernst gaat voor. Dat met ernst 2 komt daarna, als er tijd is. Veelgemaakt antwoord: ernst 2, omdat twee testers het zagen (het aantal testers telt mee als ernst).
 
 ## Veelgemaakte fouten en wat je dan doet
 

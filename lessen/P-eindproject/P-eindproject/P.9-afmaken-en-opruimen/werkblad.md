@@ -1,6 +1,8 @@
-# Werkblad P.9: Bouwronde 4, afmaken en opruimen
+# Werkblad P.9: Eindproject 9: afmaken en opruimen
 
 Naam: ............................................  Klas: ..............  Groep: ............................................
+
+**Dit leer je.** Je zorgt dat een ander jouw programma kan starten, gebruiken en verder lezen.
 
 Leg je plan en je bouwlogboek van de vorige les ernaast.
 
@@ -50,8 +52,8 @@ Steek je hand op: je docent tekent de bevroren lijst af (mijlpaal 9a).
 > **Opruimen** verandert de code, niet wat het programma doet. Doe één stap en voer dan alle tests uit. Faalt er een test? Maak de laatste stap ongedaan. Bij elke stap helpen de vijf vragen over leesbare code:
 >
 > 1. Zegt elke naam wat het is, zonder dat je de rest leest?
-> 2. Staat elk getal met een betekenis bovenaan als constante?
-> 3. Staat boven elke functie één zin die zegt wat hij doet?
+> 2. Staat elk getal met een betekenis bovenaan als constante (een naam in hoofdletters, zoals `MINIMUM = 5`)?
+> 3. Staat boven elke functie één zin die zegt wat hij doet (een regel met `#` boven de functie)?
 > 4. Is de volgorde `import`, constanten, functies, hoofdprogramma, met witregels?
 > 5. Geeft het programma nog dezelfde uitvoer?
 
@@ -71,7 +73,7 @@ Steek je hand op: je docent tekent de bevroren lijst af (mijlpaal 9a).
 
 ............................................................................................................
 
-**d.** Ruim de map op. Aan het eind staan er één programma, één bestand met tests en de README. Oude bestanden die je wilt bewaren, gaan in een map `oud`.
+**d.** Ruim de map op. Aan het eind staan er: alle bestanden die je programma nodig heeft (`hoofd.py` en elk bestand dat wordt geïmporteerd), het bestand met tests en de README. Oude bestanden die je wilt bewaren, gaan in een map `oud`. Heb je bestanden verplaatst? Start het programma dan nog een keer.
 
 Mijn map bevat: ............................................................................................................
 
@@ -108,9 +110,13 @@ In de volgende les testen echte gebruikers jullie product. Schrijf op wie er kom
 | | | |
 | | | |
 
-## Opdracht 7: start het product van een andere groep (extra)
+## Opdracht 7: bestaat er een fout die alle tests missen? (extra)
 
-Lees de README van een andere groep. Start hun product met alleen die README. Schrijf op wat ontbrak. Werk niet aan je eigen product: dat is bevroren.
+**a.** Zoek in jullie programma één kleine verandering waardoor het iets anders doet, terwijl alle tests groen blijven. Probeer het uit en draai de verandering daarna terug.
+
+Verandering: ............................................................................................
+
+**b.** Schrijf een test die deze fout wel vindt. Voer hem uit op het goede programma: hij moet groen zijn.
 
 ............................................................................................................
 
@@ -119,3 +125,18 @@ Lees de README van een andere groep. Start hun product met alleen die README. Sc
 1. Verwerk wat de andere groep in opdracht 5 vond: pas de README aan, of herstel een fout die de hoofdtaak blokkeert (havo ongeveer 5 minuten, vwo ongeveer 10 minuten).
 2. Maak het opruimen en de README af en werk de bevroren lijst bij (havo ongeveer 15 minuten, vwo ongeveer 20 minuten).
 3. Deel de laatste versie met je groep. Het product verandert hierna niet meer.
+
+Geen computer thuis? Doe dit op school, vóór de volgende les.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Zoek in je bouwlogboek de kolom Duur (minuten). Dat is de werkelijke tijd.
+- **Opdracht 2, hint 1.** Kan de gebruiker de hoofdtaak doen zonder deze taak? Dan mag hij een bekend gebrek worden.
+- **Opdracht 2, hint 2.** Begin de zin voor de gebruiker met ‘Dit kan nog niet: … Doe dan …’.
+- **Opdracht 3, hint 1.** Zoek een getal dat midden in de code staat. Weet een ander wat het betekent?
+- **Opdracht 3, hint 2.** Eerste kleine stap: geef één variabele een duidelijke naam. Voer dan alle tests uit.
+- **Opdracht 4, hint 1.** Schrijf eerst de vier vragen als kopjes. Vul ze daarna in.
+- **Opdracht 7, hint 1.** Kijk naar een vergelijking in je code. Welke waarde komt in geen enkele test voor?
+- **Opdracht 7, hint 2.** Verander in die vergelijking alleen het teken. Voer daarna alle tests uit. Wat zie je?

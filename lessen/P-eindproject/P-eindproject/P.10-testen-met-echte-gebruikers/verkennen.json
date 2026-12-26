@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "hardop-denken-bij-een-gebruikerstest",
     "titel": "Hardop denken bij een gebruikerstest",
-    "intro": "Daan maakte met Yara het programma Kluslijst en vindt het duidelijk. Nu probeert Ria, een moeder uit de doelgroep, het uit; Daan zwijgt. Klik op **Start** en **Volgende**, en tel hoe vaak Ria vastloopt.",
+    "intro": "Hoe vaak loopt Ria vast? Daan vindt zijn programma Kluslijst duidelijk. Klik op **Start** en daarna **Volgende**, en tel mee terwijl Ria het probeert.",
     "begrippen": [
       {
         "term": "Hardop denken",
@@ -53,7 +53,7 @@
     "dia": 9,
     "slug": "van-notitie-naar-probleem",
     "titel": "Van notitie naar probleem",
-    "intro": "De notulist schreef op wat hij zag en hoorde tijdens een test van Kluslijst. Dat is een waarneming, nog geen probleem. Klik op **Start** en **Volgende** en zie hoe elke vraag een stuk van het probleem opbouwt.",
+    "intro": "Hoe maak je van een notitie een probleem? Je ziet wat de notulist opschreef bij een test. Klik op **Start** en daarna **Volgende**: elke vraag voegt een deel toe.",
     "begrippen": [
       {
         "term": "Waarneming",
@@ -93,7 +93,7 @@
     "dia": 15,
     "slug": "problemen-kiezen-binnen-de-tijd",
     "titel": "Problemen kiezen binnen de tijd",
-    "intro": "Vijf problemen uit een test met drie testers, elk met een ernst en het aantal minuten om het te herstellen. De groep heeft 25 minuten. Klik op **Start** en **Volgende** en kijk welke problemen de groep oplost.",
+    "intro": "Welke problemen los je op in 25 minuten? Je ziet vijf problemen uit een test met drie testers. Klik op **Start** en daarna **Volgende**, en voorspel steeds de volgorde.",
     "begrippen": [
       {
         "term": "Ernst",

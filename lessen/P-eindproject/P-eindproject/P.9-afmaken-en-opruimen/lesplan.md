@@ -1,4 +1,4 @@
-# Lesplan P.9: Bouwronde 4, afmaken en opruimen
+# Lesplan P.9: Eindproject 9: afmaken en opruimen
 
 Dewi krijgt een map met acht bestanden. Welk moet ze starten? Je klas gokt, en alleen de maker weet het. Vandaag komen er geen nieuwe functies meer bij: de groepen ruimen hun code op, stap voor stap en met de tests als vangnet. Ze schrijven ook een uitleg bij hun programma en laten een andere groep proberen of het daarmee lukt.
 
@@ -10,8 +10,8 @@ Dewi krijgt een map met acht bestanden. Welk moet ze starten? Je klas gokt, en a
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 9 van een eindproject van twaalf lessen |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.8 Bouwronde 3: verwerken wat de demo opleverde |
-| **Volgende les** | P.10 Testen met echte gebruikers |
+| **Vorige les** | P.8 Eindproject 8: feedback verwerken |
+| **Volgende les** | P.10 Eindproject 10: testen met echte gebruikers |
 | **Voorkennis** | de vijf vragen voor leesbare code en opknappen zonder dat de uitvoer verandert (D1.20); herschrijven in kleine stappen met de tests als vangnet, en een rode test: de laatste stap terugdraaien (D2.5); een bekend gebrek opschrijven (D1.25); de taken, het plan, de laten-liggen-lijst en het bouwlogboek met schatting en werkelijke tijd (P.8); de opdrachtkaart en een demo waarin de gebruiker bedient (P.7) |
 
 **Mijlpaal 9** teken je in twee delen af: 9a de bevroren lijst en 9b het product af. De bevroren lijst, de opgeruimde code en de README zijn bewijs voor de onderdelen over het product en de samenwerking.
@@ -49,12 +49,12 @@ Dit is een projectles: 15 minuten instructie (6 minuten opening, dan drie stukke
 | 0:14 | Controle 3 | 13 | Wisbordvraag | Schrijft een letter op |
 | 0:15 | Bevriezen | 14 | Stand-up, tekent 9a af | Opdracht 1 en 2 |
 | 0:22 | Opruimen | 15 | Loopt rond, stelt regelvragen | Opdracht 3 |
-| 0:34 | README | 16 | Wisselt de groepen om 0:42, tekent 9b af | Opdracht 4 en 5 |
+| 0:34 | README | 16 | Wisselt de groepen om 0:40, tekent 9b af | Opdracht 4 en 5 |
 | 0:45 | Afsluiting | 17 en 18 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 3 minuten, met een voorspelling halverwege.
 
-> **Loopt de les uit?** Sla controle 3 (slide 13) over en zeg de vier vragen zelf nog eens. Is dat niet genoeg, laat bij het opruimen dan alleen namen, constanten en oude bestanden doen; dubbele code naar een functie wordt huiswerk. Kort de README-test (0:42) en het exit-ticket nooit in, ook vraag 4 niet.
+> **Loopt de les uit?** Sla controle 3 (slide 13) over en zeg de vier vragen zelf nog eens. Is dat niet genoeg, laat bij het opruimen dan alleen namen, constanten en oude bestanden doen; dubbele code naar een functie wordt huiswerk. Kort de README-test (0:40) en het exit-ticket nooit in, ook vraag 4 niet.
 
 ## Voorkennis activeren
 
@@ -90,13 +90,7 @@ Helpende vragen: "Wat weet de maker dat Dewi niet weet?" en "Wat is er veranderd
 
 **Slide 9, 3 minuten.** Loop de code regel voor regel na en noem de waarden hardop. Vraag bij elke klik: "Wat is de kleinste stap?" en "Zijn de tests nog groen?" Vóór klik 2 voorspelt de klas groen of rood.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "De waarschuwing staat op twee plekken, met een 5 zonder naam. Alle drie de tests slagen: dat is mijn vangnet. Zonder tests ruim ik niet op." |
-| 1 | "Stap 1: de 5 wordt MINIMUM, bovenaan. Alle tests groen." |
-| 2 | "Stap 2: 'is het bijna op?' wordt een functie. Wie denkt dat het goed gaat? … Rood, alle drie. Ik typte `>` in plaats van `<`. Ik repareer niet verder op iets wat rood is: ik draai de laatste stap terug." |
-| 3 | "Dezelfde stap opnieuw, nu met `<`. Groen. De vraag staat nu op één plek." |
-| 4 | "Stap 3: `n`, `a` en `l` worden `naam`, `aantal` en `lijst`. De tests noemen alleen `verkoop` en `bestel`, dus die blijven gelijk. Alles groen." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Kleine stappen zijn niet traag. Grote stappen zijn traag: dan zoek je een fout in alles." Haakt iemand af, draai dan de laatste stap terug en laat de rode test voorlezen.
 
@@ -137,7 +131,7 @@ Doe tegelijk de steekproef op mijlpaal 8: open bij een paar groepen de eisenlijs
 **Mijlpaal 9b, het product af (slide 16).** Teken af als:
 
 1. alle tests slagen; laat er één uitvoeren die jij aanwijst;
-2. de map is opgeruimd: één programma, één testbestand, een README, eventueel een map `oud`;
+2. de map is opgeruimd: alle bestanden die het programma nodig heeft, één testbestand, een README, eventueel een map `oud`;
 3. een andere groep de README heeft getest, en de groep per punt een besluit heeft;
 4. elk lid een regelvraag heeft gehad (in P.8 of nu), met niveau 0 tot en met 3.
 
@@ -154,7 +148,7 @@ Doe tegelijk de steekproef op mijlpaal 8: open bij een paar groepen de eisenlijs
 | 4 | De README | 8 minuten | de vier vragen | ook "Voor ontwikkelaars" |
 | 5 | Een andere groep test de README | 3 minuten | in de les | in de les |
 | 6 | Testers voor P.10 | | thuis of na de les | thuis of na de les |
-| 7 | Het product van een andere groep starten | | extra | extra |
+| 7 | Een fout zoeken die alle tests missen | | extra | extra |
 
 Wie bij controle 1 of 2 fout zat, begint met jou aan opdracht 3a (alle tests groen). Vraag bij opdracht 3 "Wat was je laatste stap, en wat zeiden de tests?" en bij opdracht 4 "Hoe weet je dat een ander dit kan starten?".
 
@@ -167,7 +161,7 @@ Tijdbewaking:
 - 0:22: "Opruimen. Eerst alle tests groen. Eén stap, dan alle tests."
 - 0:30: "Nog vier minuten opruimen. Wat niet lukt, is huiswerk."
 - 0:34: "README. Vier vragen, in deze volgorde."
-- 0:42: "Wissel. Een ander leest alleen de README. Makers zwijgen."
+- 0:40: "Wissel. Eén lid gaat naar de koppelgroep en leest alleen de README. Makers zwijgen."
 - 0:45: "Leg vast en deel."
 
 | Wat je ziet | Wat je vraagt |
@@ -178,7 +172,7 @@ Tijdbewaking:
 | Een README die de code uitlegt | "Wie leest dit? Dewi?" |
 | Een README die alleen op de laptop van de maker werkt | "Werkt het ook uit de gedeelde versie?" |
 
-**Huiswerk:** verwerken wat de testende groep vond, opruimen en README afmaken, de bevroren lijst bijwerken. Havo ongeveer 20 minuten, vwo ongeveer 30 minuten.
+**Huiswerk:** verwerken wat de testende groep vond, opruimen en README afmaken, de bevroren lijst bijwerken. Havo ongeveer 20 minuten, vwo ongeveer 30 minuten. Zonder computer thuis doet de leerling dit op school, vóór P.10.
 
 ## Afsluiting (exit-ticket)
 
@@ -191,7 +185,7 @@ Tijdbewaking:
 
 Na de les: vraag 1 goed … %, vraag 2 terugdraaien … % (test aanpassen of weghalen … %), vraag 3 alle vier … %. Is vraag 2 bij minder dan 80% goed, begin P.10 dan met een voorbeeld op het bord: een opruimstap maakt een test rood; wat is je eerste stap? Is vraag 3 bij minder dan 80% goed, lees aan het begin van P.10 een README voor en laat zeggen welke vraag ontbreekt.
 
-Sorteer de briefjes op vraag 4. Spreek een groep zonder testers vóór P.10 aan: testers regelen kost een of twee dagen (zie het lesplan van P.10).
+Sorteer de briefjes op vraag 4. Spreek een groep zonder testers vóór P.10 aan: testers regelen kost een of twee dagen.
 
 **Slide 18.** "Volgende les testen echte gebruikers jullie product. Zorg dat ze er zijn."
 
@@ -199,7 +193,7 @@ Sorteer de briefjes op vraag 4. Spreek een groep zonder testers vóór P.10 aan:
 
 - **Havo:** de vijf vragen van D1.20 op het hele product, de README met vier vragen, de bevroren lijst met minstens één bekend gebrek, schatting tegen werkelijk voor drie taken.
 - **Vwo:** ook dubbele code naar een functie met een test erbij (opdracht 3c), het kopje "Voor ontwikkelaars", en opdracht 1c.
-- **Sneller klaar:** opdracht 7. Niet aan het eigen product werken.
+- **Sneller klaar:** opdracht 7. De groep voegt alleen een test toe; het product zelf verandert niet.
 - **Meer steun nodig:** de beginzinnen bij opdracht 4. Begin met de tests: eerst alles groen. Een groep met een blokkerende fout herstelt die eerst; het opruimen wordt dan huiswerk.
 
 ## Misconcepties

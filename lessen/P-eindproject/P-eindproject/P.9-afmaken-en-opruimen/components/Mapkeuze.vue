@@ -33,7 +33,7 @@ const rommel = [
         :class="{ 'is-start': stap >= 1 && r.start, 'is-test': stap >= 1 && r.test }"
       >
         <span class="mk-l">{{ r.l }}</span><span class="mk-f">{{ r.f }}</span>
-        <span v-if="stap >= 1 && r.start" class="mk-uitleg">start het programma</span>
+        <span v-if="stap >= 1 && r.start" class="mk-uitleg">start</span>
         <span v-if="stap >= 1 && r.test" class="mk-uitleg">de tests</span>
       </div>
       <p class="mk-zeg" :class="{ 'is-zicht': stap >= 1 }">Alleen de maker weet het. Dewi raadt.</p>
@@ -51,11 +51,11 @@ python voorraadhulp.py</pre>
 </template>
 
 <style>
-.mk { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; margin-top: 16px; }
+.mk { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; margin-top: 4px; }
 .mk-kop { font-size: 24px; font-weight: 700; color: var(--c-forest); margin-bottom: 8px; }
 .mk-bestand {
   display: flex; align-items: center; gap: 12px; font-family: var(--f-mono); font-size: 20px;
-  padding: 4px 10px; margin-bottom: 5px; background: #F3EDDD; border-radius: var(--r-sm);
+  padding: 2px 10px; margin-bottom: 4px; background: #F3EDDD; border-radius: var(--r-sm);
   transition: background-color 0.3s ease;
 }
 .mk-l { width: 1.6em; font-weight: 900; color: var(--c-moss); font-family: var(--f-sans); }
