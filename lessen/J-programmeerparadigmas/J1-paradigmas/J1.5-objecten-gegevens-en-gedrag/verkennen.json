@@ -17,7 +17,7 @@
         "uitleg": "Het bedrag dat op een rekening staat."
       }
     ],
-    "intro": "Hier zie je drie rekeningkaarten, elk met een eigen saldo. Steeds gaat er één bericht naar één kaart, zoals storten of opnemen, en de kaart beslist zelf of dat mag. Klik op **Volgende** en voorspel eerst wat de kaart doet.",
+    "intro": "Wie beslist of het geld eraf mag? Je ziet drie rekeningkaarten met elk een saldo. Klik op **Start** en voorspel bij elk bericht wat de kaart doet.",
     "onderschriften": [
       "Drie rekeningkaarten: sam met saldo 100, noor met 20 en daan met 0. Elk bericht gaat naar één kaart, en die kaart beslist zelf wat er met zijn saldo gebeurt.",
       "sam.storten(30): het bericht storten gaat naar de kaart van sam. Zijn saldo wordt 100 + 30 = 130.",
@@ -72,7 +72,7 @@
         "uitleg": "De naam in de klasse voor het object waar je op dat moment mee werkt. Python vult het zelf in."
       }
     ],
-    "intro": "Een klasse is een mal, en een object is een kaart die met die mal is gemaakt, met eigen gegevens: de attributen. Links staat de code, rechts staan de objecten als kaarten. Klik op **Volgende** om te zien hoe `Rekening(\"Sam\", 100)` een lege kaart maakt en door `__init__` laat vullen.",
+    "intro": "Hoe krijgt een lege kaart haar gegevens? Links staat de code, rechts de kaarten. Klik op **Start** en volg wat `Rekening(\"Sam\", 100)` doet.",
     "opdrachten": [
       {
         "vraag": "Klik tot de eerste kaart er is. Welke attributen komen er door `__init__` op?",
@@ -194,7 +194,7 @@
         "uitleg": "De naam in de methode voor het object waar je hem op aanroept. Wat voor de punt staat, wordt self. Python vult het zelf in."
       }
     ],
-    "intro": "Een methode werkt altijd op één object: het object voor de punt, dat in de methode `self` heet. Links staat de code, rechts staan de kaarten van twee rekeningen. Klik op **Volgende** en let op aan welke kaart het gele kaartje **self** hangt.",
+    "intro": "Hoe weet Python welk saldo het moet veranderen? Links staat de code, rechts twee rekeningen. Klik op **Start** en volg het gele kaartje **self**.",
     "opdrachten": [
       {
         "vraag": "Bij `sam.storten(30)` staat er één getal tussen de haakjes, terwijl `storten` twee parameters heeft. Welke kaart krijgt self?",
@@ -354,7 +354,7 @@
         "uitleg": "Het woord waarmee een functie een uitkomst teruggeeft aan de plek waar hij werd aangeroepen."
       }
     ],
-    "intro": "De methode `opnemen` kijkt naar het saldo van het object en beslist zelf of een opname mag. Ze geeft **True** terug als het lukt en **False** als het niet mag. Klik op **Volgende** en let op de kaart en op wat de methode teruggeeft.",
+    "intro": "Wat gebeurt er als je te veel opneemt? Links staat de methode `opnemen`, rechts de kaart. Klik op **Start** en kijk wat de methode teruggeeft.",
     "opdrachten": [
       {
         "vraag": "Noor heeft saldo 20. Wat geeft `noor.opnemen(50)` terug?",
