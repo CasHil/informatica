@@ -46,7 +46,7 @@ Waarom dit ertoe doet: een verband dat je verkeerd bepaalt, zit straks verkeerd 
 
 Het langste stuk uitleg is het voordoen op slide 12: 4 minuten, en de klas zegt de twee vragen mee.
 
-> **Loopt de les uit?** Laat opdracht 1c (lid en toernooi) weg, doe controle 1 mondeling en kort het zelfstandig werken in tot 8 minuten: iedereen maakt opdracht 3, de rest gaat naar huis. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Laat opdracht 1c (lid en toernooi) weg, doe controle 1 mondeling en kort het zelfstandig werken in tot 8 minuten: iedereen maakt opdracht 3, de rest wordt huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -55,7 +55,7 @@ Het langste stuk uitleg is het voordoen op slide 12: 4 minuten, en de klas zegt 
 - Goed: B (een verwijzing naar `leerlingen`).
 - A verwart de eigen sleutel van de tabel met een verwijzing. C leest de kolomnaam niet. D ziet geen verband met een andere tabel.
 
-Vraag daarna, uit C2.1: "Noem één gegeven van een leerling, en zeg bij welk ding het hoort." Wie het gegeven zelf een ding noemt, haalt ding en gegeven door elkaar; dat komt terug bij slide 9 en 10. Zeg dan: "In C5 stonden de tabellen er al. Iemand heeft ze eerst bedacht; dat doen we vandaag."
+Vraag daarna, uit C2.1 (gegevens over dingen): "Noem één gegeven van een leerling, en zeg bij welk ding het hoort." Wie het gegeven zelf een ding noemt, haalt ding en gegeven door elkaar; dat komt terug bij slide 9 en 10. Zeg dan: "In de lessen over SQL stonden de tabellen er al. Iemand heeft ze eerst bedacht; dat doen we vandaag."
 
 **Slide 3, 1 minuut.** De unit in zes lessen: een model bedenken, tekenen, tabellen maken, dubbele gegevens voorkomen, bouwen met SQL en regels bewaken.
 
@@ -83,12 +83,7 @@ Vraag daarna, uit C2.1: "Noem één gegeven van een leerling, en zeg bij welk di
 
 **Slide 12, 4 minuten.** Lid en team, één klik per denkstap. Stel steeds dezelfde twee vragen, zodat de klas het patroon hoort.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Twee entiteiten: lid en team. Ze horen bij elkaar, maar hoeveel? Dat bekijk ik twee keer." |
-| 1 | "Vanaf het lid: bij één lid, hoeveel teams? Elk lid speelt in precies één team. Dus één." |
-| 2 | "Vanaf het team: bij één team, hoeveel leden? Jeugd 16 heeft Sam, Noor en Ravi. Dus veel." |
-| 3 | "Eén aan de ene kant, veel aan de andere: één-op-veel. In twee zinnen: een lid speelt in één team, en een team heeft veel leden." |
+De zinnen per klik staan in de notities.
 
 **Slide 14, 2 minuten.** Lid en toernooi: Yara doet aan drie toernooien mee, de Voorjaarscup heeft vier leden. Beide kanten veel: veel-op-veel. Fenna doet nergens aan mee, maar ze kan zich nog inschrijven: veel betekent dat het er meer dan één kunnen zijn.
 
@@ -99,7 +94,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Controle | Slide | Vraag | Goed | Doel | Als het tegenvalt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 11 | Welke is een entiteit van de club? | C (toernooi) | 1 | Slide 10: "Heeft het zelf gegevens?" |
-| 2 | 13 | Een team heeft één trainer, een trainer kan meer teams hebben. Welk verband? | B (één trainer, veel teams) | 2 | Slide 12 nog eens, met trainer en team |
+| 2 | 13 | Een team heeft één trainer, een trainer mag meerdere teams hebben. Welk verband? | B (één trainer, veel teams) | 2 | Slide 12 nog eens, met trainer en team |
 | 3 | 15 | Een docent heeft meer klassen, een klas heeft meer docenten | D (veel-op-veel) | 2 | Slide 7: Yara en de Voorjaarscup hebben allebei meer lijnen |
 | 4 | 16 | Een film draait meer keren, een vertoning is van één film | A (één film, veel vertoningen) | 2 | Rij c van opdracht 2 samen op het bord |
 | 5 | 11 | Mondeling: is geboortejaar een attribuut van lid, ja of nee? En Sam? | Ja, en nee (Sam is één lid) | 1 | Slide 10: "Is dit één gegeven over het lid?" |
@@ -121,7 +116,9 @@ Foute antwoorden:
 - Wat: havo opdracht 3 en 4, vwo opdracht 3 en 5.
 - Hoe: alleen. De eerste twee minuten loop je alleen rond.
 - Hulp: eerst de buur, dan de docent.
-- Klaar: opdracht 6.
+- Klaar: opdracht 7.
+
+Wat leerlingen af hebben, kijk je tijdens het rondlopen na. Er komt geen cijfer.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -129,6 +126,7 @@ Foute antwoorden:
 | 4 | Vier korte situaties | in de les | thuis | 4 |
 | 5 | Attribuut of entiteit? | niet | in de les | 4 |
 | 6 | Een model van een eigen situatie | thuis | thuis | 15 |
+| 7 | Extra: lid en trainer (antwoord in antwoorden) | als je klaar bent | als je klaar bent | 5 |
 
 Begin bij wie bij controle 3 of 4 twijfelde: werk de eerste minuten samen aan rij c van opdracht 2. Vraag bij opdracht 3 "Heb je beide kanten bekeken?"
 
@@ -139,7 +137,7 @@ Begin bij wie bij controle 3 of 4 twijfelde: werk de eerste minuten samen aan ri
 **Slide 18, 4 minuten.** Drie vragen op een briefje met naam:
 
 1. Een webwinkel verkoopt producten aan klanten. Noem twee entiteiten en twee attributen van één ervan. (doel 1)
-2. Een klant koopt meer producten, een product wordt door meer klanten gekocht. Welk verband is dat? Zeg het in twee zinnen. (doel 2 en 3: veel-op-veel)
+2. Een klant koopt meerdere producten, een product wordt door meerdere klanten gekocht. Welk verband is dat? Zeg het in twee zinnen. (doel 2 en 3: veel-op-veel)
 3. Wat snap je nog niet helemaal?
 
 Is minder dan 80% goed bij vraag 2, doe dan aan het begin van H1.2 één verband hardop met de klas.
@@ -150,7 +148,7 @@ Is minder dan 80% goed bij vraag 2, doe dan aan het begin van H1.2 één verband
 
 - **Havo:** het verband bepalen met de twee vragen (opdracht 3 en 4) en een entiteit herkennen aan eigen gegevens.
 - **Vwo:** opdracht 5 vraagt om een regel: wil je van iets zelf gegevens bewaren, dan wordt het een entiteit. Dat is de aanloop naar H1.4; verklap dat nog niet.
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** opdracht 7.
 - **Meer steun nodig:** bij opdracht 3 eerst alleen de entiteiten zoeken; de twee vragen staan in de tabelkop.
 
 ## Misconcepties
@@ -168,6 +166,7 @@ Is minder dan 80% goed bij vraag 2, doe dan aan het begin van H1.2 één verband
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met het verhaal van Smash.
-- Wisbordjes en stiften, potloden, briefjes voor het exit-ticket. Er zijn geen computers nodig.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), dubbelzijdig, één per leerling. Deel het uit bij slide 4.
+- Per leerling een wisbordje met stift, een potlood en een briefje met de drie exit-vragen.
+- Er zijn geen computers nodig.
 - Slide 6, 7, 9 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

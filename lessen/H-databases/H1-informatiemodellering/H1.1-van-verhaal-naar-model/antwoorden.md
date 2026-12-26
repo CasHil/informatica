@@ -114,6 +114,14 @@ Veelgemaakte fouten: "plaats is altijd een attribuut" (het hangt af van wat je w
 
  Eigen antwoord. Controleer drie dingen: een entiteit is een soort ding en geen exemplaar (Klant, niet Sam), een attribuut is een gegeven en geen ding met eigen gegevens, en bij elk verband zijn beide kanten bekeken en twee zinnen geschreven.
 
+## Opdracht 7 (extra)
+
+**a.** (T2) Eén-op-veel. Een lid heeft één trainer (de trainer van zijn team). Een trainer heeft veel leden: Joris heeft er 5, Anouk 3.
+
+**b.** (I) Nee. Je vindt de trainer via het team. Bewaar je hem ook bij het lid, dan staat hetzelfde feit dubbel. Krijgt een team een nieuwe trainer, dan moet je elk lid aanpassen.
+
+**c.** (I) Bijvoorbeeld: elk lid mag zelf een persoonlijke trainer kiezen. Dan volgt de trainer niet meer uit het team, en moet je hem wel apart bewaren. Goed is elke regel waarbij lid en trainer los van het team gekoppeld zijn.
+
 ## Controlemomenten in de les
 
 | Moment | Slide | Goed |
