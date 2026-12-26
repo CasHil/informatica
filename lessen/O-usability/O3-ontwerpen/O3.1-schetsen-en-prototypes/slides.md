@@ -293,7 +293,7 @@ Heeft minder dan 80% het goed, dan tekenen we scherm 4 samen en pas daarna werkt
 
 - Havo: opdracht 3. Thuis 4, 5.
 - Vwo: opdracht 3, 4. Thuis 5, 6.
-- Eerst twee minuten alleen. Dan buur, docent.
+- Eerst twee minuten alleen, dan samen.
 - Vast? Lees een hint. Klaar? 7.
 
 <Timer :minuten="10" />

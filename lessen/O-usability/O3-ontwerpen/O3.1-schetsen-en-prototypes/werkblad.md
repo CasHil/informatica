@@ -247,12 +247,12 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Teken wat iemand ziet voordat hij iets tikt. Waar staat zijn lening?
 - **Opdracht 2, hint 1.** Loop de taak van begin tot eind na. Wat ziet de tester na elke tik?
-- **Opdracht 2, hint 2.** Bedenk wat er mis kan gaan nadat de tester op Bevestig tikt.
+- **Opdracht 2, hint 2.** Denk aan de vier toestanden. Welke heb je nog niet bekeken?
 - **Opdracht 3, hint 1.** Begin met het scherm waarop je je reserveringen ziet.
 - **Opdracht 3, hint 2.** Stel dat je per ongeluk tikt. Welk scherm houdt je dan tegen, en welk scherm helpt je terug?
 - **Opdracht 3, hint 3.** Teken bij elke knop op elk scherm een pijl. Mist er ergens een scherm?
 - **Opdracht 4, hint 1.** Kies een knop uit je prototype. Waarom is hij zo groot, en waarom staat hij daar?
 - **Opdracht 5, hint 1.** Vraag bij elke regel: wat moet de tester kunnen doen om dit te weten te komen?
 - **Opdracht 6, hint 1.** Typ zelf iets in een zoekveld. Kijk wat er verandert, van leeg tot klaar.
-- **Opdracht 7, hint 1.** Denk aan knoppen die niets naar een andere computer sturen.
+- **Opdracht 7, hint 1.** Vraag je per knop af: wie of wat zou nee kunnen zeggen?
 
