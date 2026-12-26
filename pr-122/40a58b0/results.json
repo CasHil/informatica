@@ -1,0 +1,1881 @@
+{
+  "version": 3,
+  "sha": "40a58b0752eb13d3df13c294d096c658250ba7a7",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-122.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D1.9 opens with what the student learns",
+      "path": "/les/D1.9/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je bouwt zelf een raadspel, stap voor stap, en controleert steeds of het werkt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je bouwt zelf een raadspel, stap voor stap, en controleert steeds of het werkt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Raad het getal"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "Practicum: een raadspel programmeren"
+        },
+        {
+          "kind": "added",
+          "text": "Durf jij tegen je eigen programma te spelen?"
+        }
+      ],
+      "path": "/dia/D1.9/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Raad het getal"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "Practicum: een raadspel programmeren"
+        },
+        {
+          "kind": "added",
+          "text": "Durf jij tegen je eigen programma te spelen?"
+        }
+      ],
+      "path": "/dia/D1.9/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Raad het getal"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "Practicum: een raadspel programmeren"
+        },
+        {
+          "kind": "added",
+          "text": "Durf jij tegen je eigen programma te spelen?"
+        }
+      ],
+      "path": "/dia/D1.9/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Raad het getal"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "Practicum: een raadspel programmeren"
+        },
+        {
+          "kind": "added",
+          "text": "Durf jij tegen je eigen programma te spelen?"
+        }
+      ],
+      "path": "/dia/D1.9/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        },
+        {
+          "before": "page-7-spot-5-before.png",
+          "after": "page-7-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.10: Functies"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.10: Functies: een stuk code een naam geven"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T2) IndentationError: expected an indented block after function definition on line 1. Het programma start niet. Het blok van de functie moet ingesprongen staan. Verbetering: vier spaties voor print(\"Hoi\")."
+        },
+        {
+          "kind": "added",
+          "text": "c. (T2) IndentationError: expected an indented block after function definition on line 1. Het programma start niet. Het blok van de functie moet ingesprongen staan. Verbetering: vier spaties voor print(\"Hoi\"). \"Een foutmelding, want het blok is niet ingesprongen\" is genoeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Het kan met acht aanroepregels, door steeds te verdubbelen:"
+        },
+        {
+          "kind": "added",
+          "text": "def een():"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Hoi\")"
+        },
+        {
+          "kind": "added",
+          "text": "def twee():"
+        },
+        {
+          "kind": "added",
+          "text": "een()"
+        },
+        {
+          "kind": "added",
+          "text": "een()"
+        },
+        {
+          "kind": "added",
+          "text": "def vier():"
+        },
+        {
+          "kind": "added",
+          "text": "twee()"
+        },
+        {
+          "kind": "added",
+          "text": "twee()"
+        },
+        {
+          "kind": "added",
+          "text": "def acht():"
+        },
+        {
+          "kind": "added",
+          "text": "vier()"
+        },
+        {
+          "kind": "added",
+          "text": "vier()"
+        },
+        {
+          "kind": "added",
+          "text": "acht()"
+        },
+        {
+          "kind": "added",
+          "text": "acht()"
+        },
+        {
+          "kind": "added",
+          "text": "Minder lukt niet: met zeven aanroepregels kom je hoogstens tot 12 keer. Eén functie met vier keer een() erin, die je vier keer aanroept (4 keer 4), kost ook acht regels."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/les/D1.10/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.10: Functies"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.10: Functies: een stuk code een naam geven"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T2) IndentationError: expected an indented block after function definition on line 1. Het programma start niet. Het blok van de functie moet ingesprongen staan. Verbetering: vier spaties voor print(\"Hoi\")."
+        },
+        {
+          "kind": "added",
+          "text": "c. (T2) IndentationError: expected an indented block after function definition on line 1. Het programma start niet. Het blok van de functie moet ingesprongen staan. Verbetering: vier spaties voor print(\"Hoi\"). \"Een foutmelding, want het blok is niet ingesprongen\" is genoeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Het kan met acht aanroepregels, door steeds te verdubbelen:"
+        },
+        {
+          "kind": "added",
+          "text": "def een():"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Hoi\")"
+        },
+        {
+          "kind": "added",
+          "text": "def twee():"
+        },
+        {
+          "kind": "added",
+          "text": "een()"
+        },
+        {
+          "kind": "added",
+          "text": "een()"
+        },
+        {
+          "kind": "added",
+          "text": "def vier():"
+        },
+        {
+          "kind": "added",
+          "text": "twee()"
+        },
+        {
+          "kind": "added",
+          "text": "twee()"
+        },
+        {
+          "kind": "added",
+          "text": "def acht():"
+        },
+        {
+          "kind": "added",
+          "text": "vier()"
+        },
+        {
+          "kind": "added",
+          "text": "vier()"
+        },
+        {
+          "kind": "added",
+          "text": "acht()"
+        },
+        {
+          "kind": "added",
+          "text": "acht()"
+        },
+        {
+          "kind": "added",
+          "text": "Minder lukt niet: met zeven aanroepregels kom je hoogstens tot 12 keer. Eén functie met vier keer een() erin, die je vier keer aanroept (4 keer 4), kost ook acht regels."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/les/D1.10/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        },
+        {
+          "before": "page-9-spot-7-before.png",
+          "after": "page-9-spot-7-after.png"
+        },
+        {
+          "before": "page-9-spot-8-before.png",
+          "after": "page-9-spot-8-after.png"
+        },
+        {
+          "before": "page-9-spot-9-before.png",
+          "after": "page-9-spot-9-after.png"
+        },
+        {
+          "before": "page-9-spot-10-before.png",
+          "after": "page-9-spot-10-after.png"
+        },
+        {
+          "before": "page-9-spot-11-before.png",
+          "after": "page-9-spot-11-after.png"
+        },
+        {
+          "before": "page-9-spot-12-before.png",
+          "after": "page-9-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.11 Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "D1.11 Functies met parameters en return"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's. Per leerling een werkblad, een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Naamstokjes, één per leerling."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla slide 11 over (opdracht 3b gaat over dezelfde fout). Havo maakt dan alleen opdracht 3 en 4a tot 4c, vwo alleen opdracht 3 en 4; havo 5 en vwo 6 worden huiswerk. Sla slide 12 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "removed",
+          "text": "Uit D1.9 liggen nog programma's die je niet hebt afgetekend, en leerlingen die fase 2 niet haalden. Doe beide tijdens het zelfstandig werken: eerst aftekenen, daarna vijf minuten met de leerlingen van fase 2 aan één tafel."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Sla slide 11 over (opdracht 3b gaat over dezelfde fout). Havo maakt dan alleen opdracht 3 en 4a tot 4c, vwo alleen opdracht 4; havo 5 en vwo 6 worden huiswerk. Sla slide 12 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Uit D1.9 (het practicum raad het getal) liggen nog programma's die je niet hebt afgetekend, en leerlingen die fase 2 niet haalden. Doe het bij het zelfstandig werken in deze volgorde:"
+        },
+        {
+          "kind": "added",
+          "text": "0:34 tot 0:36: iedereen werkt alleen, jij kijkt rond."
+        },
+        {
+          "kind": "added",
+          "text": "0:36 tot 0:41: aan één tafel zitten wie moment 6 fout had (opdracht 2b) en wie in D1.9 fase 2 niet haalde (de spoortabel van thuis)."
+        },
+        {
+          "kind": "added",
+          "text": "0:41 tot 0:46: aftekenen wie nog op het bord staat, met één vraag per leerling. Wie niet aan de beurt komt, levert wel in; die vraag stel je in D1.11."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna mondeling, uit S.2: \"Je schreef herhaal 4 keer: in plaats van een rij losse regels. Wat won je daarmee?\" Korter, en je past het op één plek aan. Zeg: \"Een lus herhaalt iets direct achter elkaar. Wat als de herhaling verspreid door het programma zit?\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna mondeling, uit S.2 (het stappenplan voor de robot): \"Je schreef herhaal 4 keer: in plaats van een rij losse regels. Wat won je daarmee?\" Korter, en je past het op één plek aan. Zeg: \"Een lus herhaalt iets direct achter elkaar. Wat als de herhaling verspreid door het programma zit?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4, 3 minuten: een leerling zegt het aantal, dan klik je: drie plekken. Vraag: \"Kan een for-lus dit oplossen?\" Nee, want tussen de refreinen staat steeds een ander couplet. Tweede klik: drie keer hetzelfde blok. Een leerling zegt hoe het liedboekje het doet."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4, 3 minuten: een leerling zegt het aantal, dan klik je: drie plekken. Vraag: \"Kan een for-lus dit oplossen?\" Een gewone lus niet: tussen de refreinen staat steeds een ander couplet. Zegt iemand: met een if per couplet? Klopt, dat werkt. Vraag dan: \"Is het lied nu makkelijker te lezen? En als het refrein ook een keer vooraf moet?\" Tweede klik: drie keer hetzelfde blok. Een leerling zegt hoe het liedboekje het doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik lees def: definieer. Ik onthoud dat de naam refrein bij dit blok hoort. Ik voer het blok niet uit. Op het scherm komt niets.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Regel 2 en 3 horen bij de functie, die sla ik over. Ik ga verder bij regel 5: Start.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Regel Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 \"def: ik onthoud de naam refrein en het blok. Ik voer niets uit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 5 \"De eerste regel tegen de kantlijn: Couplet 1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 6 \"Een naam met haakjes: een aanroep. Ken ik refrein? Ja. Ik leg een bladwijzer bij regel 6 en spring naar de functie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 2 \"Ik ben in de functie: La la la. Bij regel 6 ligt de bladwijzer nog.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 3 \"De tweede regel van het blok. Daarna is het blok op.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 6 \"Terug naar de bladwijzer. Regel 6 is af, de bladwijzer mag weg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 7 \"Verder met de regel na de aanroep: Couplet 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 8 \"Een aanroep. Bladwijzer bij regel 8, en springen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 2 \"Dezelfde regels als net, voor de tweede keer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 3 \"Het blok is weer klaar.\""
+        },
+        {
+          "kind": "removed",
+          "text": "11 8 \"Terug naar de bladwijzer, die nu bij regel 8 ligt. Het programma is klaar.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A (alles wordt geprint): Python voert volgens de leerling het blok uit bij het lezen. Dit kiezen de meeste leerlingen; ga niet in discussie, slide 8 laat het zien. C: de naam wordt geprint. D: regel 5 gemist."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, ja: de leerling haalt definiëren (def) en aanroepen (refrein()) door elkaar."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, ja: de leerling vergeet dat de haakjes bij de aanroep horen."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2b, ja: de leerling denkt dat elk blok code een functie is."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3b, ja: de leerling denkt dat de bladwijzer in het blok ligt en niet bij de aanroep."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A (ping pong): de blokken gelezen als uitvoer. C: de blokken uitgevoerd bij het lezen én bij de aanroepen. D: de volgorde van de definities gevolgd."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, A (Hoi): Python leest volgens de leerling eerst het hele programma. B (niets): verwacht geen fout."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 6, tik tak tik tik tak: blokken uitgevoerd bij het lezen. tak tik tak: de lus doet de aanroep twee keer."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 13, 6 minuten: werkblad opdracht 2. De leerlingen schrijven de regelnummers op in de volgorde waarin ze draaien, en de uitvoer."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 13, 6 minuten: werkblad opdracht 2. De leerlingen schrijven de regelnummers op in de volgorde waarin Python ze uitvoert, en de uitvoer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1412 min Begin pas als moment 6 goed ging. Anders doe je 2c samen op het bord en maakt iedereen alleen opdracht 3 en 4a (havo) of 4 (vwo)."
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 3, 4 en 6. De eerste twee minuten werkt iedereen alleen; daarna teken je de programma's van D1.9 af. Wie klaar is, begint aan opdracht 7. Opdracht 4, 5 en 7 zijn op de computer, de rest op papier."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1412 min Begin pas als moment 6 goed ging. Anders doe je 2c samen op het bord en maakt havo alleen opdracht 3 en 4a, en vwo alleen opdracht 4."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 4 en 6. De volgorde in deze tijd staat onder de tabel bij het lesverloop. Wie klaar is, begint aan opdracht 7. Opdracht 4, 5 en 7 zijn op de computer, de rest op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 verdieping Vier programma's met een fout herstellen in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "3 verdieping Vier programma's met een fout herstellen in de les huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 verdieping Een functie die een functie aanroept: twee bladwijzers extra in de les, d en e thuis"
+        },
+        {
+          "kind": "added",
+          "text": "6 verdieping Een functie die een functie aanroept: twee bladwijzers extra in de les, d en e thuis als het niet af is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo maakt opdracht 5 en 7 (ongeveer 20 minuten), vwo maakt opdracht 6d, 6e en 7 (ongeveer 20 minuten), en wat van de eigen route niet af is."
+        },
+        {
+          "kind": "removed",
+          "text": "Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 6 fout had, begint met jou aan 2b. Vraag \"Wat is je volgende stap?\" (opdracht 3) of \"Is de uitvoer gelijk gebleven?\" (opdracht 4 en 6). Veel gezien:"
+        },
+        {
+          "kind": "added",
+          "text": "Dit moet in de les af. Havo: opdracht 3 en 4a tot en met 4c. Vwo: opdracht 4 en 6a tot en met 6c."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo maakt opdracht 5 en 7 (ongeveer 20 minuten), vwo maakt opdracht 3, 7 en de rest van 6 (ongeveer 25 minuten). Wat van de eigen route niet af is, komt erbij. Opdracht 7c is extra. Zonder computer thuis schrijft de leerling de programma's op papier en test ze de volgende les."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag \"Wat is je volgende stap?\" (opdracht 3) of \"Is de uitvoer gelijk gebleven?\" (opdracht 4 en 6). Veel gezien:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16, 1 minuut. Vooruitblik: de functie van vandaag doet elke keer precies hetzelfde. Wat als het refrein elke keer iets anders moet zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 16, terwijl je de briefjes ophaalt. Vooruitblik: de functie van vandaag doet elke keer precies hetzelfde. Wat als het refrein elke keer iets anders moet zijn?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/les/D1.10/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        },
+        {
+          "before": "page-10-spot-9-before.png",
+          "after": "page-10-spot-9-after.png"
+        },
+        {
+          "before": "page-10-spot-10-before.png",
+          "after": "page-10-spot-10-after.png"
+        },
+        {
+          "before": "page-10-spot-11-before.png",
+          "after": "page-10-spot-11-after.png"
+        },
+        {
+          "before": "page-10-spot-12-before.png",
+          "after": "page-10-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 7,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.11 Parameters en return"
+        },
+        {
+          "kind": "added",
+          "text": "D1.11 Functies met parameters en return"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's. Per leerling een werkblad, een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Naamstokjes, één per leerling."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla slide 11 over (opdracht 3b gaat over dezelfde fout). Havo maakt dan alleen opdracht 3 en 4a tot 4c, vwo alleen opdracht 3 en 4; havo 5 en vwo 6 worden huiswerk. Sla slide 12 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "removed",
+          "text": "Uit D1.9 liggen nog programma's die je niet hebt afgetekend, en leerlingen die fase 2 niet haalden. Doe beide tijdens het zelfstandig werken: eerst aftekenen, daarna vijf minuten met de leerlingen van fase 2 aan één tafel."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Sla slide 11 over (opdracht 3b gaat over dezelfde fout). Havo maakt dan alleen opdracht 3 en 4a tot 4c, vwo alleen opdracht 4; havo 5 en vwo 6 worden huiswerk. Sla slide 12 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Uit D1.9 (het practicum raad het getal) liggen nog programma's die je niet hebt afgetekend, en leerlingen die fase 2 niet haalden. Doe het bij het zelfstandig werken in deze volgorde:"
+        },
+        {
+          "kind": "added",
+          "text": "0:34 tot 0:36: iedereen werkt alleen, jij kijkt rond."
+        },
+        {
+          "kind": "added",
+          "text": "0:36 tot 0:41: aan één tafel zitten wie moment 6 fout had (opdracht 2b) en wie in D1.9 fase 2 niet haalde (de spoortabel van thuis)."
+        },
+        {
+          "kind": "added",
+          "text": "0:41 tot 0:46: aftekenen wie nog op het bord staat, met één vraag per leerling. Wie niet aan de beurt komt, levert wel in; die vraag stel je in D1.11."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna mondeling, uit S.2: \"Je schreef herhaal 4 keer: in plaats van een rij losse regels. Wat won je daarmee?\" Korter, en je past het op één plek aan. Zeg: \"Een lus herhaalt iets direct achter elkaar. Wat als de herhaling verspreid door het programma zit?\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna mondeling, uit S.2 (het stappenplan voor de robot): \"Je schreef herhaal 4 keer: in plaats van een rij losse regels. Wat won je daarmee?\" Korter, en je past het op één plek aan. Zeg: \"Een lus herhaalt iets direct achter elkaar. Wat als de herhaling verspreid door het programma zit?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4, 3 minuten: een leerling zegt het aantal, dan klik je: drie plekken. Vraag: \"Kan een for-lus dit oplossen?\" Nee, want tussen de refreinen staat steeds een ander couplet. Tweede klik: drie keer hetzelfde blok. Een leerling zegt hoe het liedboekje het doet."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4, 3 minuten: een leerling zegt het aantal, dan klik je: drie plekken. Vraag: \"Kan een for-lus dit oplossen?\" Een gewone lus niet: tussen de refreinen staat steeds een ander couplet. Zegt iemand: met een if per couplet? Klopt, dat werkt. Vraag dan: \"Is het lied nu makkelijker te lezen? En als het refrein ook een keer vooraf moet?\" Tweede klik: drie keer hetzelfde blok. Een leerling zegt hoe het liedboekje het doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik lees def: definieer. Ik onthoud dat de naam refrein bij dit blok hoort. Ik voer het blok niet uit. Op het scherm komt niets.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Regel 2 en 3 horen bij de functie, die sla ik over. Ik ga verder bij regel 5: Start.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Regel Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 \"def: ik onthoud de naam refrein en het blok. Ik voer niets uit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 5 \"De eerste regel tegen de kantlijn: Couplet 1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 6 \"Een naam met haakjes: een aanroep. Ken ik refrein? Ja. Ik leg een bladwijzer bij regel 6 en spring naar de functie.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 2 \"Ik ben in de functie: La la la. Bij regel 6 ligt de bladwijzer nog.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 3 \"De tweede regel van het blok. Daarna is het blok op.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 6 \"Terug naar de bladwijzer. Regel 6 is af, de bladwijzer mag weg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 7 \"Verder met de regel na de aanroep: Couplet 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 8 \"Een aanroep. Bladwijzer bij regel 8, en springen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 2 \"Dezelfde regels als net, voor de tweede keer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 3 \"Het blok is weer klaar.\""
+        },
+        {
+          "kind": "removed",
+          "text": "11 8 \"Terug naar de bladwijzer, die nu bij regel 8 ligt. Het programma is klaar.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A (alles wordt geprint): Python voert volgens de leerling het blok uit bij het lezen. Dit kiezen de meeste leerlingen; ga niet in discussie, slide 8 laat het zien. C: de naam wordt geprint. D: regel 5 gemist."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, ja: de leerling haalt definiëren (def) en aanroepen (refrein()) door elkaar."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, ja: de leerling vergeet dat de haakjes bij de aanroep horen."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2b, ja: de leerling denkt dat elk blok code een functie is."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3b, ja: de leerling denkt dat de bladwijzer in het blok ligt en niet bij de aanroep."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A (ping pong): de blokken gelezen als uitvoer. C: de blokken uitgevoerd bij het lezen én bij de aanroepen. D: de volgorde van de definities gevolgd."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, A (Hoi): Python leest volgens de leerling eerst het hele programma. B (niets): verwacht geen fout."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 6, tik tak tik tik tak: blokken uitgevoerd bij het lezen. tak tik tak: de lus doet de aanroep twee keer."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 13, 6 minuten: werkblad opdracht 2. De leerlingen schrijven de regelnummers op in de volgorde waarin ze draaien, en de uitvoer."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 13, 6 minuten: werkblad opdracht 2. De leerlingen schrijven de regelnummers op in de volgorde waarin Python ze uitvoert, en de uitvoer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1412 min Begin pas als moment 6 goed ging. Anders doe je 2c samen op het bord en maakt iedereen alleen opdracht 3 en 4a (havo) of 4 (vwo)."
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 3, 4 en 6. De eerste twee minuten werkt iedereen alleen; daarna teken je de programma's van D1.9 af. Wie klaar is, begint aan opdracht 7. Opdracht 4, 5 en 7 zijn op de computer, de rest op papier."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1412 min Begin pas als moment 6 goed ging. Anders doe je 2c samen op het bord en maakt havo alleen opdracht 3 en 4a, en vwo alleen opdracht 4."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 4 en 6. De volgorde in deze tijd staat onder de tabel bij het lesverloop. Wie klaar is, begint aan opdracht 7. Opdracht 4, 5 en 7 zijn op de computer, de rest op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 verdieping Vier programma's met een fout herstellen in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "3 verdieping Vier programma's met een fout herstellen in de les huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 verdieping Een functie die een functie aanroept: twee bladwijzers extra in de les, d en e thuis"
+        },
+        {
+          "kind": "added",
+          "text": "6 verdieping Een functie die een functie aanroept: twee bladwijzers extra in de les, d en e thuis als het niet af is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo maakt opdracht 5 en 7 (ongeveer 20 minuten), vwo maakt opdracht 6d, 6e en 7 (ongeveer 20 minuten), en wat van de eigen route niet af is."
+        },
+        {
+          "kind": "removed",
+          "text": "Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 6 fout had, begint met jou aan 2b. Vraag \"Wat is je volgende stap?\" (opdracht 3) of \"Is de uitvoer gelijk gebleven?\" (opdracht 4 en 6). Veel gezien:"
+        },
+        {
+          "kind": "added",
+          "text": "Dit moet in de les af. Havo: opdracht 3 en 4a tot en met 4c. Vwo: opdracht 4 en 6a tot en met 6c."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo maakt opdracht 5 en 7 (ongeveer 20 minuten), vwo maakt opdracht 3, 7 en de rest van 6 (ongeveer 25 minuten). Wat van de eigen route niet af is, komt erbij. Opdracht 7c is extra. Zonder computer thuis schrijft de leerling de programma's op papier en test ze de volgende les."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag \"Wat is je volgende stap?\" (opdracht 3) of \"Is de uitvoer gelijk gebleven?\" (opdracht 4 en 6). Veel gezien:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16, 1 minuut. Vooruitblik: de functie van vandaag doet elke keer precies hetzelfde. Wat als het refrein elke keer iets anders moet zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 16, terwijl je de briefjes ophaalt. Vooruitblik: de functie van vandaag doet elke keer precies hetzelfde. Wat als het refrein elke keer iets anders moet zijn?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/les/D1.10/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        },
+        {
+          "before": "page-11-spot-8-before.png",
+          "after": "page-11-spot-8-after.png"
+        },
+        {
+          "before": "page-11-spot-9-before.png",
+          "after": "page-11-spot-9-after.png"
+        },
+        {
+          "before": "page-11-spot-10-before.png",
+          "after": "page-11-spot-10-after.png"
+        },
+        {
+          "before": "page-11-spot-11-before.png",
+          "after": "page-11-spot-11-after.png"
+        },
+        {
+          "before": "page-11-spot-12-before.png",
+          "after": "page-11-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werkblad D1.10: Functies"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D1.10: Functies: een stuk code een naam geven"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je leert wat je doet met regels die steeds terugkomen in je programma."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert. Schrijf daarna de uitvoer op. De regel met def telt mee, want daar onthoudt Python de naam. Lege regels sla je over. Gaat Python na de functie terug naar de aanroep, dan schrijf je dat regelnummer niet nog een keer op. Programma a doen we samen, b doe je met je buur en c alleen."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert. Schrijf daarna de uitvoer op. De regel met def telt mee, want daar onthoudt Python de naam. Lege regels sla je over. Na de functie gaat Python terug naar de aanroep. Schrijf dat regelnummer niet opnieuw op. Programma a doen we samen, b doe je met je buur en c alleen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(extra) Print Hoi precies 16 keer. Gebruik geen lus, en zet print maar één keer in je programma. Met hoe weinig aanroepregels lukt dat?"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Zoek eerst het woord werkt. Op welke regels staat het?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Tel bij b per couplet hoe vaak de regel met werkt voorkomt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Kijk eerst welke regels tegen de kantlijn staan. Daar loopt Python van boven naar beneden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij a begint de volgorde met 1, 4, 5. Waar gaat Python na regel 5 heen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Kijk naar drie dingen: de haakjes, het inspringen en de volgorde."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Zoek bij elk programma de aanroep. Staat die er, en staat die op de goede plek?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Welke regels horen samen bij het aftellen? Die komen onder def aftellen():."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Begin met def aftellen(): en zet daaronder ingesprongen print(\"3\")."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Welke regel komt drie keer op het scherm? Denk aan wat je met het refrein deed."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Begin met def lijn():. Zet daaronder ingesprongen één print."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Volg het programma vanaf regel 9. Leg bij elke aanroep een vinger bij die regel."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Op regel 10 spring je naar regel 4. Het blok van kop begint met weer een aanroep."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Schrijf eerst je refrein. Zet daar def refrein(): boven en laat de regels inspringen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij c: een functie mag een andere functie aanroepen. Wat levert dat op?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/les/D1.10/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        },
+        {
+          "before": "page-12-spot-8-before.png",
+          "after": "page-12-spot-8-after.png"
+        },
+        {
+          "before": "page-12-spot-9-before.png",
+          "after": "page-12-spot-9-after.png"
+        },
+        {
+          "before": "page-12-spot-10-before.png",
+          "after": "page-12-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Werkblad D1.10: Functies"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D1.10: Functies: een stuk code een naam geven"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je leert wat je doet met regels die steeds terugkomen in je programma."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert. Schrijf daarna de uitvoer op. De regel met def telt mee, want daar onthoudt Python de naam. Lege regels sla je over. Gaat Python na de functie terug naar de aanroep, dan schrijf je dat regelnummer niet nog een keer op. Programma a doen we samen, b doe je met je buur en c alleen."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de regelnummers op in de volgorde waarin Python ze uitvoert. Schrijf daarna de uitvoer op. De regel met def telt mee, want daar onthoudt Python de naam. Lege regels sla je over. Na de functie gaat Python terug naar de aanroep. Schrijf dat regelnummer niet opnieuw op. Programma a doen we samen, b doe je met je buur en c alleen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(extra) Print Hoi precies 16 keer. Gebruik geen lus, en zet print maar één keer in je programma. Met hoe weinig aanroepregels lukt dat?"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Zoek eerst het woord werkt. Op welke regels staat het?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Tel bij b per couplet hoe vaak de regel met werkt voorkomt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Kijk eerst welke regels tegen de kantlijn staan. Daar loopt Python van boven naar beneden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij a begint de volgorde met 1, 4, 5. Waar gaat Python na regel 5 heen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Kijk naar drie dingen: de haakjes, het inspringen en de volgorde."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Zoek bij elk programma de aanroep. Staat die er, en staat die op de goede plek?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Welke regels horen samen bij het aftellen? Die komen onder def aftellen():."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Begin met def aftellen(): en zet daaronder ingesprongen print(\"3\")."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Welke regel komt drie keer op het scherm? Denk aan wat je met het refrein deed."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Begin met def lijn():. Zet daaronder ingesprongen één print."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Volg het programma vanaf regel 9. Leg bij elke aanroep een vinger bij die regel."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Op regel 10 spring je naar regel 4. Het blok van kop begint met weer een aanroep."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Schrijf eerst je refrein. Zet daar def refrein(): boven en laat de regels inspringen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij c: een functie mag een andere functie aanroepen. Wat levert dat op?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/les/D1.10/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/les/D1.8/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/les/D1.8/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/les/D1.8/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/les/D1.8/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/les/D1.8/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        }
+      ],
+      "path": "/les/D1.8/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.9: Practicum raad het getal"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.9: Practicum: een raadspel programmeren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "De verstopte fout"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Bijvoorbeeld geheim = random.randint(1, 10). De drie tests van fase 1 slagen dan nog steeds, maar eis 1 vraagt een getal van 1 tot en met 100. Ook goed: elke andere verandering die de drie tests doorstaat en een eis breekt."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Bij dit voorbeeld: start het programma tien keer en schrijf de spiekgetallen op. Zijn ze allemaal 10 of kleiner, dan klopt er iets niet. Goed is elke test waarbij de eigen fout een andere uitkomst geeft dan verwacht."
+        }
+      ],
+      "path": "/les/D1.9/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.9 Practicum: lussen en keuzes in één spel"
+        },
+        {
+          "kind": "added",
+          "text": "D1.9 Practicum: een raadspel programmeren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.9: Practicum raad het getal"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.9: Practicum: een raadspel programmeren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "De verstopte fout"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Bijvoorbeeld geheim = random.randint(1, 10). De drie tests van fase 1 slagen dan nog steeds, maar eis 1 vraagt een getal van 1 tot en met 100. Ook goed: elke andere verandering die de drie tests doorstaat en een eis breekt."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Bij dit voorbeeld: start het programma tien keer en schrijf de spiekgetallen op. Zijn ze allemaal 10 of kleiner, dan klopt er iets niet. Goed is elke test waarbij de eigen fout een andere uitkomst geeft dan verwacht."
+        }
+      ],
+      "path": "/les/D1.9/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
