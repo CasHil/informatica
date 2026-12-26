@@ -1,14 +1,6 @@
-# Antwoorden J1.9: Lui rekenen en functies die functies maken
+# Antwoorden J1.9: Hogere-ordefuncties en luie evaluatie
 
 Alle code is gedraaid met Python 3.11 of nieuwer.
-
-## Ontdekken
-
-**a.** (T1) Alleen `klaar met map`. `map` bouwt een recept en rekent niets uit, dus er staat nergens `reken`.
-
-**b.** (T1) `1`, `4` en daarna `[9]`.
-
-**c.** (T2) Elke `next` haalt één element uit het recept, en wat al is opgehaald, is weg. Daarom zit alleen het derde element nog in `list(m)`.
 
 ## Opdracht 1
 
@@ -24,7 +16,7 @@ Veelgemaakte fouten: `[3, 6, 9]` (kwadraat vergeten), `[1, 4, 9]` (filter verget
 
 **a.** (T1) Negen keer. Het eerste kwadraat boven 50 is 64 (8 in het kwadraat), het tweede is 81 (9 in het kwadraat); `kwadraat` draait dus voor 1 tot en met 9. Uitkomst: `[64, 81]`.
 
-**b.** (T2) Er staat zoiets als `<map object at 0x7f...>` (het getal achter `0x` verschilt). Dat is geen lijst met uitkomsten: `map` geeft een recept terug dat nog niet gerekend heeft.
+**b.** (T2) Nee. Er staat zoiets als `<map object at 0x7f...>` (het getal achter `0x` verschilt). Dat is geen lijst met uitkomsten: `map` geeft een recept terug dat nog niet gerekend heeft.
 
 **c.** (T2) Eerst `[1, 4, 9]`, daarna `[]`. De eerste `list` haalt alle elementen uit het recept. Het recept is dan op. Wie het twee keer wil gebruiken, maakt een nieuwe `map`.
 
@@ -32,7 +24,7 @@ Veelgemaakte fouten: `[3, 6, 9]` (kwadraat vergeten), `[1, 4, 9]` (filter verget
 
 ## Opdracht 3
 
-**a.** (T1) Tien keer `reken`, voor 1 tot en met 10. Ook `groter_dan_50` draait tien keer; de uitkomst is `[64, 81, 100]`. Dit is de keten van slide 7.
+**a.** (T1) De eerste vier regels zijn `reken 1`, `toets 1`, `reken 2`, `toets 4`: elk getal gaat eerst door de hele keten. Er staat tien keer `reken`, voor 1 tot en met 10. Ook `groter_dan_50` draait tien keer; de uitkomst is `[64, 81, 100]`. Dit is de keten van slide 7.
 
 **b.** (T2) Aanpassing van `telwerk`: `n = 1` wordt `n = 2` en `n = n + 1` wordt `n = n + 2`.
 
@@ -98,7 +90,7 @@ def plus_een(x):
 
 **a.** (I) Je maakt een keten: de regels van het bestand, een filter dat `fout` zoekt, en `neem(..., 3)`. Het bestand wordt maar gelezen tot er drie regels gevonden zijn. Vaak is dat veel eerder dan het einde van het bestand. In het ergste geval staat de derde foutregel helemaal aan het eind of staat hij er niet: dan is toch het hele bestand doorgelezen, maar nog steeds één regel tegelijk, dus zonder tien miljoen regels tegelijk in het geheugen.
 
-**b.** (T2) Er komt een `StopIteration`: de reeks is op voordat `neem` twaalf getallen heeft, en `next` meldt dat zo. `neem` vraagt twaalf keer, er zijn er maar negen.
+**b.** (T2) Er komt een `StopIteration`: de reeks is op voordat `neem` twaalf getallen heeft, en `next` meldt dat zo. `neem` wil twaalf getallen. Bij de tiende vraag is er niets meer.
 
 **c.** (I) Nee. Het helpt niet als je alle elementen nodig hebt, bijvoorbeeld een som van de hele reeks: dan moet toch alles worden uitgerekend. Bij een oneindige reeks gaat dat zelfs nooit stoppen. Lui rekenen scheelt alleen als je maar een deel nodig hebt of als de reeks te groot is om in één keer te bewaren.
 
@@ -126,6 +118,15 @@ def priemgetallen():
 
 `neem(priemgetallen(), 10)` geeft `[2, 3, 5, 7, 11, 13, 17, 19, 23, 29]`. Veelgemaakte fout: `n = n + 1` binnen de `if` zetten. Dan blijft de lus hangen op het eerste getal dat geen priemgetal is (4).
 
+**b.** (I) Ja, met `filter` en `telwerk()`:
+
+```python
+def priemgetallen():
+    return filter(is_priem, telwerk())
+```
+
+`filter` is zelf lui. Het test pas een getal als erom gevraagd wordt, dus het einde van `telwerk()` is nooit nodig. `is_priem(1)` geeft `False`, dus 1 valt af.
+
 ## Exit-ticket (slide 17)
 
 1. (T1, doel 1) Twee keer: één per uitkomst (1 en 4). Veelgemaakte fouten: 1 000 000 of "oneindig" (de leerling denkt dat alles toch wordt uitgerekend), en 1 (één aanroep voor twee uitkomsten).
@@ -140,10 +141,10 @@ def oneven():
 Veelgemaakte fouten: `return` in plaats van `yield`, en `n = 1` binnen de lus (dan komt steeds 1 uit).
 3. (T2, doel 3)
 ```python
-def kleiner_dan(grens):
-    def test(x):
-        return x < grens
-    return test
+def plus(k):
+    def tel_op(x):
+        return x + k
+    return tel_op
 ```
-Veelgemaakte fout: `return test(x)` met haakjes: dan geef je geen functie terug.
+`plus(3)(4)` geeft 7. Veelgemaakte fout: `return tel_op(x)` met haakjes: dan geef je geen functie terug.
 4. Vrije vraag (geen label).

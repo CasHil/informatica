@@ -7,7 +7,7 @@
     "begrippen": [
       {
         "term": "map",
-        "uitleg": "Een functie die een andere functie op elk element van een lijst wil toepassen. In Python maakt map eerst alleen een recept."
+        "uitleg": "Een functie die een andere functie op elk element van een lijst toepast. In Python maakt map eerst alleen een recept."
       },
       {
         "term": "Recept",
@@ -18,7 +18,7 @@
         "uitleg": "Vraagt het recept om het volgende element. Pas dan wordt dat ene element uitgerekend."
       }
     ],
-    "intro": "Links staat de code, rechts zie je de vakjes en wat het programma afdrukt. `kwadraat` drukt \"reken\" af, zodat je ziet wanneer hij echt draait. Klik op **Volgende** en let op het moment waarop \"reken\" op het scherm komt.",
+    "intro": "Rekent `map` meteen of pas later? `kwadraat` print \"reken\" als hij echt draait. Klik op **Start** en let op wanneer dat woord verschijnt.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: staat \"reken\" al op het scherm nadat `map(...)` is uitgevoerd? Klik daarna tot regel 6.",
@@ -57,7 +57,7 @@
         "uitleg": "Een functie die uit de keten het gevraagde aantal uitkomsten haalt en dan stopt."
       }
     ],
-    "intro": "Je zoekt de eerste drie kwadraten groter dan 50, uit alle getallen van 1 tot een miljoen. Bovenaan tellen twee tellers hoe vaak er is gerekend. Klik op **Volgende** om het volgende getal door de keten te sturen.",
+    "intro": "Hoe vaak moet de computer rekenen voor drie uitkomsten? Je zoekt kwadraten boven 50, uit bijna een miljoen getallen. Klik op **Start** en kijk naar de tellers.",
     "onderschriften": [
       "De keten: een getal uit range(1, 1000000), dan kwadraat, dan groter_dan_50. neem(…, 3) stopt na drie uitkomsten. Er is nog niets gerekend: beide tellers staan op 0.",
       "Het getal 1 gaat door kwadraat en geeft 1. Dat is niet groter dan 50, dus 1 valt af en de keten vraagt om het volgende getal. Beide tellers staan op 1.",
@@ -119,7 +119,7 @@
         "uitleg": "Een reeks die haar elementen één voor één maakt, pas als erom wordt gevraagd. Ze kan zelfs oneindig lang zijn."
       }
     ],
-    "intro": "Met `yield` kan een functie halverwege pauzeren en later verdergaan. Links staat `telwerk`, een functie die eindeloos doortelt. Klik op **Volgende** en let op wat er met het vakje **n** gebeurt als de functie pauzeert.",
+    "intro": "Wat onthoudt een functie als hij halverwege pauzeert? `telwerk` telt eindeloos door en pauzeert met `yield`. Klik op **Start** en let op het vakje **n**.",
     "opdrachten": [
       {
         "vraag": "Draait `telwerk` al bij `t = telwerk()`?",
@@ -154,7 +154,7 @@
         "uitleg": "Twee waarden die ja en nee betekenen. True is waar, False is niet waar."
       }
     ],
-    "intro": "De functie `groter_dan(grens)` is een fabriek: hij maakt een machine die test of een getal groter is dan de grens. Klik op **Volgende** om twee machines te maken en te gebruiken. Let op de grens in elke machine.",
+    "intro": "Hoe weet een functie nog met welke grens hij gemaakt is? `groter_dan(grens)` is een fabriek die testmachines maakt. Klik op **Start** en let op de grens.",
     "onderschriften": [
       "Links de fabriek groter_dan(grens): een functie die machines maakt. Rechts komen de machines. Er zijn er nog geen.",
       "boven_50 = groter_dan(50): de fabriek maakt een machine met de grens 50 erin. De machine test of een getal groter is dan 50.",
@@ -174,7 +174,7 @@
       },
       {
         "vraag": "Waarom geeft `boven_10(30)` iets anders dan `boven_50(30)`?",
-        "antwoord": "True: 30 is groter dan 10. Elke machine onthoudt zijn eigen grens, ook als de fabriek al klaar is."
+        "antwoord": "`boven_10(30)` is True, want 30 is groter dan 10. Elke machine onthoudt zijn eigen grens, ook als de fabriek al klaar is."
       }
     ],
     "kern": "Een functie kan een nieuwe functie maken en teruggeven. Die nieuwe functie onthoudt de waarden waarmee hij gemaakt is."
