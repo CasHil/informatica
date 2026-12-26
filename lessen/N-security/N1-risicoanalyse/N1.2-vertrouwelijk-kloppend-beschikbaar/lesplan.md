@@ -1,4 +1,4 @@
-# Lesplan N1.2: Vertrouwelijk, kloppend, beschikbaar
+# Lesplan N1.2: Wat beveilig je? Vertrouwelijk, kloppend, beschikbaar
 
 Geheim, kloppend en bereikbaar: verdeel tien punten voor een ziekenhuisdossier, een weer-app en je banksaldo. Alles even belangrijk vinden mag niet. De klas ontdekt dat het antwoord afhangt van wat er misgaat als het stukgaat. Daarna zien de leerlingen dat elke maatregel ook iets kost, en rekenen ze uit hoeveel uur storing er schuilgaat achter een mooi percentage.
 
@@ -10,11 +10,11 @@ Geheim, kloppend en bereikbaar: verdeel tien punten voor een ziekenhuisdossier, 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N1.1 Denken als een aanvaller |
-| **Volgende les** | N1.3 Kwetsbaarheden in software |
+| **Vorige les** | N1.1 Beveiliging: denken als een aanvaller |
+| **Volgende les** | N1.3 Kwetsbare software: hoe een aanvaller binnenkomt |
 | **Voorkennis** | de drie eigenschappen vertrouwelijkheid, integriteit en beschikbaarheid (E2.1); activum, aanvaller, bedreiging en kwetsbaarheid (N1.1); een functie met een parameter en `return` (D1.11), rekenen met haakjes en `/` (D1.4); alleen vwo-opdracht 5: `hashlib` en een hash (E2.3) |
 
-E2.1 liet de leerlingen gevallen indelen naar de eigenschap die geraakt wordt; dat herhaal je alleen in de ophaalvraag. Nieuw is dat de eigenschappen niet even zwaar wegen, dat een maatregel een andere eigenschap kan schaden en dat je beschikbaarheid kunt meten. Naast de vaktermen gebruik je de korte namen geheim, kloppend en bereikbaar; ze staan al bij de antwoorden van slide 2.
+E2.1 (de les over de drie eigenschappen) liet de leerlingen gevallen indelen naar de eigenschap die geraakt wordt; dat herhaal je alleen in de ophaalvraag. Nieuw is dat de eigenschappen niet even zwaar wegen, dat een maatregel een andere eigenschap kan schaden en dat je beschikbaarheid kunt meten. Naast de vaktermen gebruik je de korte namen geheim, kloppend en bereikbaar; ze staan al bij de antwoorden van slide 2.
 
 Het belang (hoog, midden, laag) is een oordeel met een reden, geen meting: twee goede antwoorden kunnen verschillen. Kans en schade als getal komen in N1.5, maatregelen in N2.
 
@@ -35,7 +35,7 @@ De doelen komen pas op slide 5: de klas heeft dan zelf gezien dat de verdeling p
 | 0:00 | Voorkennis activeren | 2 | Moment 1, een mondelinge rekenvraag | Schrijft een letter op, antwoordt |
 | 0:03 | Ontdekken | 3 en 4 | Tien punten per systeem, voert de klasverdeling in | Verdeelt in tweetallen, noemt redenen |
 | 0:11 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
-| 0:12 | Uitleg: belang | 6 en 7 | Belang als schade bij uitval, moment 2 | Schrijft een letter op |
+| 0:12 | Uitleg: belang | 6 en 7 | Belang als schade als het misgaat, moment 2 | Schrijft een letter op |
 | 0:15 | Uitleg: afweging | 8 en 9 | De afweging met de balken, moment 3 | Voorspelt wat omhoog en omlaag gaat |
 | 0:20 | Uitleg: uitvaltijd | 10 tot 13 | Van percentage naar uitvaltijd, de code, moment 4 | Schat, voorspelt, rekent |
 | 0:26 | Voordoen | 14 | Denkt hardop bij een digitale toets | Zegt het niveau voor |
@@ -62,7 +62,7 @@ Daarna mondeling, met een naamstokje en drie seconden wachttijd: "Wat geeft `(10
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 en 4 | Wat het zwaarst weegt, hangt van het systeem af | Namen |
-| 1 | 6 en 7 | Het belang is de schade bij uitval: hoog, midden of laag, met een reden | Kans, getallen (N1.5) |
+| 1 | 6 en 7 | Het belang is de schade als het misgaat: hoog, midden of laag, met een reden | Kans, getallen (N1.5) |
 | 2 | 8 en 9 | Een maatregel verhoogt de ene eigenschap en kan een andere verlagen | Welke maatregelen er zijn (N2) |
 | 3 | 10 tot 13 | Beschikbaarheid meet je als percentage, en dat geeft een uitvaltijd | Geheim of kloppend meten |
 
@@ -86,7 +86,7 @@ Daarna mondeling, met een naamstokje en drie seconden wachttijd: "Wat geeft `(10
 | 2 | "Dan kloppend. Wat als een antwoord verloren gaat of verandert? Het systeem bewaart na elke vraag, dus dat is zeldzaam. Midden." |
 | 3 | "Bereikbaar. Alleen tijdens het uur van de toets, maar dan is uitval een ramp: iedereen moet opnieuw. Hoog, maar alleen in dat uur." |
 
-Daarna de afweging, zonder klik: "De toets mag alleen vanaf het schoolnetwerk. Dat verhoogt geheim, want niemand kijkt thuis mee. Het verlaagt bereikbaar: valt het schoolnetwerk uit, dan kan niemand toetsen; daarom bewaar ik de antwoorden lokaal."
+Daarna de afweging, zonder klik: "De toets mag alleen vanaf het schoolnetwerk. Dat verhoogt geheim, want niemand kijkt thuis mee. Het verlaagt bereikbaar: valt het schoolnetwerk uit, dan kan niemand toetsen; daarom bewaar ik de antwoorden op het apparaat zelf: wie al begonnen is, kan doorwerken als het netwerk uitvalt."
 
 ## Begeleide inoefening en controle van begrip
 
@@ -98,16 +98,16 @@ Bij elk moment antwoordt iedereen tegelijk op het wisbordje, en je gaat pas verd
 | 2 | 7 | Brandmelder op school: welke eigenschap weegt het zwaarst? | C, beschikbaarheid | 1 | Nog een geval (de weer-app), met de reden erbij |
 | 2b | 7 | "Geheim is hoog, want ik vind het belangrijk." Is dat een goede reden? (ja of nee) | Nee | 1 | Vraag: "Wat gaat er mis als het uitvalt, en voor wie?" |
 | 3 | 9 | Bewaker bij het archief: wat gaat omhoog en omlaag? | A, geheim omhoog en bereikbaar omlaag | 2 | Nog een maatregel op het bord: een kopie op een andere plek |
-| 4 | 13 | Dienst belooft 99,9%: hoeveel uur per jaar uit de lucht? | B, 8,8 uur | 3 | Samen: 100 min 99,9 is 0,1, en 0,1% van 8760 |
-| 4b | 13 | Is 99,9% het deel van het jaar dat de dienst uitvalt? (ja of nee) | Nee, het is het deel dat hij werkt | 3 | Zeg: 99,9% werkt, 0,1% valt uit; schrijf beide op het bord |
+| 4 | 13 | Dienst belooft 99,8%: hoeveel uur per jaar uit de lucht? | B, 17,5 uur | 3 | Samen: 100 min 99,8 is 0,2, en 0,2% van 8760 |
+| 4b | 13 | Is 99,8% het deel van het jaar dat de dienst uitvalt? (ja of nee) | Nee, het is het deel dat hij werkt | 3 | Zeg: 99,8% werkt, 0,2% valt uit; schrijf beide op het bord |
 | 5 | 15 | Eigen maatregel voor het huisartsdossier | zie hieronder | 2 | Opdracht 1b samen doen |
 
 Wat de foute antwoorden zeggen:
 
 - Moment 2, B (integriteit): de leerling denkt aan een vals alarm; vraag "Wat is erger: één keer te veel of één keer te weinig?" A: vraag "Wie wil iets weten van een alarm?"
-- Moment 2b, ja: de leerling noemt een voorkeur in plaats van de schade bij uitval.
+- Moment 2b, ja: de leerling noemt een voorkeur in plaats van de schade als het misgaat.
 - Moment 3, C (alles omhoog): de leerling denkt dat een maatregel gratis is; terug naar slide 8. B of D draait de eigenschappen om; vraag per eigenschap "Wie kan er nu wel of niet bij?"
-- Moment 4, A (0,9 uur): 0,01% van 8760 in plaats van 0,1%, een factor tien te klein. C: 1% in plaats van 0,1%. D: 10% van het jaar.
+- Moment 4, A (1,8 uur): 0,02% van 8760 in plaats van 0,2%, een factor tien te klein. C: 1% in plaats van 0,2%. D: 2%, tien keer te groot.
 - Moment 4b, ja: de leerling verwart het beschikbaarheidspercentage met de uitvaltijd.
 - Moment 5: een maatregel zonder prijs ("een goed wachtwoord"); vraag "Wat kost het?"
 
@@ -124,8 +124,8 @@ Wat de foute antwoorden zeggen:
 - Wat: havo opdracht 2 en 3a tot en met 3c, vwo opdracht 2 en 3a tot en met 3g. Vond je opdracht 1 lastig, begin dan met 1b.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
 - Hoe lang: 11 minuten, met de timer op de slide.
-- Hulp: eerst de buur, dan jij.
-- Klaar: opdracht 6. Opdracht 4 en 5 zijn huiswerk.
+- Hulp: eerst een hint onder aan het werkblad, dan de buur, dan jij.
+- Klaar: opdracht 6. Opdracht 4 (vwo ook 5) is huiswerk, ongeveer 10 minuten per opdracht. Zonder computer maakt de leerling 4a en 4b op papier.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -145,7 +145,7 @@ Loop eerst langs wie bij de wisbordjes twijfelde; wie bij moment 3 of 5 fout zat
 
 1. De webagenda van de huisarts: per eigenschap hoog, midden of laag, met één zin reden. (doel 1)
 2. Je versleutelt alle bestanden met één sleutel. Wat gaat omhoog en wat kan omlaag? (doel 2, goed: geheim omhoog, bereikbaar omlaag)
-3. Een dienst belooft 99,99%. Hoeveel minuten per jaar is hij uit de lucht? (doel 3, goed: ongeveer 53, precies 52,6)
+3. Een dienst belooft 99,95%. Hoeveel uur per jaar is hij uit de lucht? (doel 3, goed: ongeveer 4,4, precies 4,38)
 
 Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, geef dan aan het begin van N1.3 één voorbeeld van een maatregel met wat omhoog en omlaag gaat.
 
@@ -162,7 +162,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, geef dan a
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Hoe zwaar een eigenschap weegt | belang | De schade bij uitval, hoog, midden of laag, met een reden | Het dossier: bereikbaar hoog, want zonder dossier geen zorg | "Ik vind geheim belangrijk" |
+| Hoe zwaar een eigenschap weegt | belang | De schade als het misgaat, hoog, midden of laag, met een reden | Het dossier: bereikbaar hoog, want zonder dossier geen zorg | "Ik vind geheim belangrijk" |
 | Wat een maatregel kost | afweging | Een maatregel verhoogt de ene eigenschap en kan een andere verlagen | Versleutelen: geheim omhoog, bereikbaar omlaag | Een maatregel waar alles omhoog gaat |
 | Het deel van de tijd dat het werkt | beschikbaarheidspercentage | Het deel van de tijd dat het systeem werkt | 99,9% is 8,76 uur uitval per jaar | De uitvaltijd zelf |
 
@@ -171,7 +171,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 ## Materiaal
 
 - De [dia's](slides.md). Slide 4 bedien je zelf in het venster dat de klas ziet; slide 8, 11 en 14 gaan per klik, ook terug.
-- Het [werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan.
+- Het [werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan. Deel het uit bij slide 3. Het kader onder opdracht 0 lezen de leerlingen pas vanaf slide 6. De hints staan achteraan.
 - Wisbordjes en stiften.
 - Een computer met Python, thuis, voor opdracht 4 en 5.
 - Een jaar telt in deze les 365 × 24 = 8760 uur; schrikkeljaren tellen niet mee.

@@ -1,4 +1,4 @@
-# Antwoorden N1.1: Denken als een aanvaller
+# Antwoorden N1.1: Beveiliging: denken als een aanvaller
 
 ## Opdracht 0
 
@@ -75,12 +75,14 @@ Bij `kantine` geeft hij `"app"` (3 ingangen).
 
 ## Opdracht 6
 
-(I) Open vraag. Kijk of de drie vragen in de goede volgorde staan (buit, zwakste plek, wat kan hij daar doen), of er een zwakke plek staat en geen bedreiging als zwakke plek, en of er niets is uitgeprobeerd op het echte systeem.
+**a.** (I) Open vraag. Kijk of de drie vragen in de goede volgorde staan (buit, zwakste plek, wat kan hij daar doen), of er een zwakke plek staat en geen bedreiging als zwakke plek, en of er niets is uitgeprobeerd op het echte systeem.
+
+**b.** (I) Meestal niet. Een nuttig systeem neemt iets aan of geeft iets door, en dat is een plek. Een rekenmachine zonder internet heeft wel weinig plekken: de knoppen, de batterij en wie hem vasthoudt. Een goed antwoord noemt dat je het oppervlak kleiner kunt maken, maar bijna nooit nul.
 
 ## Exit-ticket
 
 1. (T1, doel 1) **6** ingangen (3 + 1 + 2). Veelgemaakt: 3 (het aantal onderdelen in plaats van het aantal ingangen).
-2. (T2, doel 2) Kwetsbaarheid: het slot controleert te weinig (alleen het begin van de code). Bedreiging: iemand maakt een code die met ST begint en kan de stalling zonder te betalen gebruiken, of een fiets meenemen. Veelgemaakt: de bedreiging als kwetsbaarheid noemen ("iemand maakt een nepcode"), of het slot zelf de kwetsbaarheid noemen (te grof).
+2. (T2, doel 2) Kwetsbaarheid: de automaat controleert alleen de vorm. Bedreiging: iemand betaalt met een namaakmunt en krijgt gratis drinken. Veelgemaakt: de bedreiging als kwetsbaarheid noemen ("iemand gebruikt een namaakmunt"), of de automaat zelf de kwetsbaarheid noemen (te grof).
 3. (R, doel 3) Nee, niet zonder toestemming: dat is strafbaar (computervredebreuk). Wel melden bij de school (of via het NCSC), en eventueel samen met de school oefenen op een testversie. Fout: "ja, even kijken kan geen kwaad".
 4. Open, geen label. Noteer per vraag het percentage. Is minder dan 80% goed bij vraag 2, dan geef ik aan het begin van N1.2 één extra voorbeeld op het bord.
 
