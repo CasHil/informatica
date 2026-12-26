@@ -1,0 +1,3409 @@
+{
+  "version": 3,
+  "sha": "48aa38ae614c427b873bd30dcae7f51784623bf8",
+  "baseSha": "1a558a1b82e40459eeea6824dc6a1aa3516a8132",
+  "preview": "https://pr-242.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "There is a practice test for Databases",
+      "path": "/toetsen/h/havo-1/",
+      "options": {},
+      "steps": [
+        "Then see \"Oefentoets\"",
+        "When click \"Antwoord\"",
+        "Then see \"Herhaal les\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Oefentoets\", but it isn't on the page. /toetsen/h/havo-1/ answered 404."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/h/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        },
+        {
+          "before": "page-2-spot-4-before.png",
+          "after": "page-2-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/h/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        },
+        {
+          "before": "page-3-spot-4-before.png",
+          "after": "page-3-spot-4-after.png"
+        },
+        {
+          "before": "page-3-spot-5-before.png",
+          "after": "page-3-spot-5-after.png"
+        },
+        {
+          "before": "page-3-spot-6-before.png",
+          "after": "page-3-spot-6-after.png"
+        },
+        {
+          "before": "page-3-spot-7-before.png",
+          "after": "page-3-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Databases 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 14 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"Een kok maakt veel gerechten, en aan één gerecht werken soms twee koks. Elk gerecht staat op één menukaart. Op een menukaart staan veel gerechten.\" Bepaal voor allebei de verbanden of het één-op-veel of veel-op-veel is. Leg uit hoe je dat ziet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een camping kiest de achternaam als sleutel voor gasten. Leg met een voorbeeld uit waarom dat misgaat. Bedenk een betere sleutel."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een model heeft een BUS (busnummer, aantal stoelen) veel ritten. Elke RIT (ritnummer, tijd) wordt gereden met één bus. Schrijf de twee tabellen op met hun kolommen. Geef de primaire sleutels en de verwijzing aan."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "verkoop"
+        },
+        {
+          "kind": "added",
+          "text": "product leverancier plaats leverancier aantal"
+        },
+        {
+          "kind": "added",
+          "text": "appels Boom Tiel 40"
+        },
+        {
+          "kind": "added",
+          "text": "peren Boom Tiel 25"
+        },
+        {
+          "kind": "added",
+          "text": "kaas Jansen Gouda 10"
+        },
+        {
+          "kind": "added",
+          "text": "Welk feit staat op meer dan één plek? Wat gaat er mis als leverancier Boom verhuist en je één rij vergeet? Wat raak je kwijt als je de rij met kaas verwijdert?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel films heeft de kolommen film_id, titel en cijfer. Iemand typt:"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO films VALUES (4, Storm, 7.5);"
+        },
+        {
+          "kind": "added",
+          "text": "SQLite geeft een foutmelding. Wat gaat er mis? Schrijf de goede regel. Hoe controleer je daarna dat de rij er echt in staat?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwikkelaar zegt: \"Onze app controleert al of een naam is ingevuld. NOT NULL in de database is dus overbodig.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "band = {"
+        },
+        {
+          "kind": "added",
+          "text": "\"naam\": \"Noordwind\","
+        },
+        {
+          "kind": "added",
+          "text": "\"leden\": ["
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"Ali\", \"instrument\": \"bas\"},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"Mies\", \"instrument\": \"drums\"},"
+        },
+        {
+          "kind": "added",
+          "text": "],"
+        },
+        {
+          "kind": "added",
+          "text": "}"
+        },
+        {
+          "kind": "added",
+          "text": "Wat levert band[\"leden\"][1][\"instrument\"] op? En len(band[\"leden\"])? Wat gebeurt er bij band[\"genre\"]?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waaruit bestaat een document in een documentdatabase?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een webwinkel bewaart elke bestelling als één document, met daarin het adres van de klant. Een klant heeft 25 bestellingen en verhuist. Op hoeveel plekken pas je het adres aan? Op hoeveel plekken is dat bij tabellen met een aparte tabel klanten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een nieuwe database heeft de tabel bestellingen, die verwijst naar de tabellen klanten en producten. In welke volgorde zet je de eerste rijen erin? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee sites hebben gegevens over \"Parijs\". De ene bedoelt de hoofdstad van Frankrijk, de andere een plaats in Texas. Leg uit wat er misgaat als je op naam koppelt en hoe een eigen adres dat oplost."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Noem de drie delen van een triple in de goede volgorde."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een bron staan triples zoals ex:boek7 ex:schrijver ex:vos . en in een andere bron triples zoals ex:vos ex:geborenIn ex:urk . Schrijf een query die alle boeken geeft van schrijvers die in Urk geboren zijn. Hoe weet de query welke gegevens bij elkaar horen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 14"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een SPARQL-query zoekt in drie bronnen tegelijk, maar noemt geen van de drie. Een klasgenoot zegt: \"Dan weet de computer zelf waar het antwoord staat.\" Beoordeel dat. Wanneer mislukt het koppelen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/h/havo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        },
+        {
+          "before": "page-4-spot-5-before.png",
+          "after": "page-4-spot-5-after.png"
+        },
+        {
+          "before": "page-4-spot-6-before.png",
+          "after": "page-4-spot-6-after.png"
+        },
+        {
+          "before": "page-4-spot-7-before.png",
+          "after": "page-4-spot-7-after.png"
+        },
+        {
+          "before": "page-4-spot-8-before.png",
+          "after": "page-4-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Databases 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 14 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"Een kok maakt veel gerechten, en aan één gerecht werken soms twee koks. Elk gerecht staat op één menukaart. Op een menukaart staan veel gerechten.\" Bepaal voor allebei de verbanden of het één-op-veel of veel-op-veel is. Leg uit hoe je dat ziet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een camping kiest de achternaam als sleutel voor gasten. Leg met een voorbeeld uit waarom dat misgaat. Bedenk een betere sleutel."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een model heeft een BUS (busnummer, aantal stoelen) veel ritten. Elke RIT (ritnummer, tijd) wordt gereden met één bus. Schrijf de twee tabellen op met hun kolommen. Geef de primaire sleutels en de verwijzing aan."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "verkoop"
+        },
+        {
+          "kind": "added",
+          "text": "product leverancier plaats leverancier aantal"
+        },
+        {
+          "kind": "added",
+          "text": "appels Boom Tiel 40"
+        },
+        {
+          "kind": "added",
+          "text": "peren Boom Tiel 25"
+        },
+        {
+          "kind": "added",
+          "text": "kaas Jansen Gouda 10"
+        },
+        {
+          "kind": "added",
+          "text": "Welk feit staat op meer dan één plek? Wat gaat er mis als leverancier Boom verhuist en je één rij vergeet? Wat raak je kwijt als je de rij met kaas verwijdert?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel films heeft de kolommen film_id, titel en cijfer. Iemand typt:"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO films VALUES (4, Storm, 7.5);"
+        },
+        {
+          "kind": "added",
+          "text": "SQLite geeft een foutmelding. Wat gaat er mis? Schrijf de goede regel. Hoe controleer je daarna dat de rij er echt in staat?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwikkelaar zegt: \"Onze app controleert al of een naam is ingevuld. NOT NULL in de database is dus overbodig.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "band = {"
+        },
+        {
+          "kind": "added",
+          "text": "\"naam\": \"Noordwind\","
+        },
+        {
+          "kind": "added",
+          "text": "\"leden\": ["
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"Ali\", \"instrument\": \"bas\"},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"Mies\", \"instrument\": \"drums\"},"
+        },
+        {
+          "kind": "added",
+          "text": "],"
+        },
+        {
+          "kind": "added",
+          "text": "}"
+        },
+        {
+          "kind": "added",
+          "text": "Wat levert band[\"leden\"][1][\"instrument\"] op? En len(band[\"leden\"])? Wat gebeurt er bij band[\"genre\"]?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waaruit bestaat een document in een documentdatabase?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een webwinkel bewaart elke bestelling als één document, met daarin het adres van de klant. Een klant heeft 25 bestellingen en verhuist. Op hoeveel plekken pas je het adres aan? Op hoeveel plekken is dat bij tabellen met een aparte tabel klanten?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een nieuwe database heeft de tabel bestellingen, die verwijst naar de tabellen klanten en producten. In welke volgorde zet je de eerste rijen erin? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee sites hebben gegevens over \"Parijs\". De ene bedoelt de hoofdstad van Frankrijk, de andere een plaats in Texas. Leg uit wat er misgaat als je op naam koppelt en hoe een eigen adres dat oplost."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Noem de drie delen van een triple in de goede volgorde."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een bron staan triples zoals ex:boek7 ex:schrijver ex:vos . en in een andere bron triples zoals ex:vos ex:geborenIn ex:urk . Schrijf een query die alle boeken geeft van schrijvers die in Urk geboren zijn. Hoe weet de query welke gegevens bij elkaar horen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 14"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een SPARQL-query zoekt in drie bronnen tegelijk, maar noemt geen van de drie. Een klasgenoot zegt: \"Dan weet de computer zelf waar het antwoord staat.\" Beoordeel dat. Wanneer mislukt het koppelen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/h/havo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Databases 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 12 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"Een museum heeft veel zalen. In elke zaal hangen schilderijen. Van een schilderij willen we de titel en het jaar weten, en van een zaal de verdieping.\" Welke twee entiteiten zitten er in dit verhaal, naast het museum? Noem bij elke entiteit de attributen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een ER-diagram staat een lijn \"schrijft\" tussen Auteur en Boek. Bij Auteur staat een 1 en bij Boek een N. Schrijf de twee zinnen op die bij deze lijn horen. Een boek kan ook door twee auteurs samen geschreven zijn. Wat moet er dan veranderen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer heb je een tussentabel nodig?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Bij een één-op-veel-verband."
+        },
+        {
+          "kind": "added",
+          "text": "B. Bij een veel-op-veel-verband."
+        },
+        {
+          "kind": "added",
+          "text": "C. Bij elke entiteit met meer dan twee attributen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot zegt: \"Normaliseren is zonde van de tijd. Alles in één lijst is overzichtelijker.\" Geef een argument waarom die klasgenoot voor een deel gelijk heeft, en leg uit waarom je bij een groeiende lijst toch normaliseert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een opdracht die de tabel films maakt, met een filmnummer als primaire sleutel, een titel en een cijfer met een decimaal."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De controle van verwijzingen staat aan."
+        },
+        {
+          "kind": "added",
+          "text": "CREATE TABLE klassen (klas TEXT PRIMARY KEY);"
+        },
+        {
+          "kind": "added",
+          "text": "CREATE TABLE leerlingen ("
+        },
+        {
+          "kind": "added",
+          "text": "nummer INTEGER PRIMARY KEY,"
+        },
+        {
+          "kind": "added",
+          "text": "naam TEXT NOT NULL,"
+        },
+        {
+          "kind": "added",
+          "text": "klas TEXT REFERENCES klassen(klas)"
+        },
+        {
+          "kind": "added",
+          "text": ");"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO klassen VALUES ('4A');"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (1, 'Sam', '4A');"
+        },
+        {
+          "kind": "added",
+          "text": "Welke van deze opdrachten wordt geweigerd? Welke regel houdt de opdracht tegen?"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (2, 'Sam', '4A');"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (3, 'Noor', '5X');"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (1, 'Lina', '4A');"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Op een eiland zijn er veerboten van haven A naar B en C, van B naar C en van C naar A. Schrijf dit op als graaf, met een dictionary van lijsten. Welke vraag beantwoord je hier makkelijker mee dan met één lange tekst per haven?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Noem van documenten en van een graaf elk een sterk punt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een theater heeft deze tabellen: stukken(stuk_id, titel), avonden(avond_id, datum, stuk_id) en kaarten(kaart_id, stoel, avond_id). De vraag is: \"Welke stoelen zijn verkocht voor het stuk Momo?\" Schrijf de zoekopdracht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling schrijft over een app voor een fietsenwinkel: \"Ik kies tabellen, want tabellen zijn overzichtelijk.\" Welke delen van een afweging ontbreken? Schrijf een betere versie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"De Martinitoren staat in Groningen. De toren is 97 meter hoog.\" Schrijf beide feiten als triple: onderwerp, predicaat, object. Welk object is een waarde en geen ding?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Dit zijn alle triples:"
+        },
+        {
+          "kind": "added",
+          "text": "ex:anna ex:speelt ex:viool ."
+        },
+        {
+          "kind": "added",
+          "text": "ex:bram ex:speelt ex:piano ."
+        },
+        {
+          "kind": "added",
+          "text": "ex:cato ex:speelt ex:viool ."
+        },
+        {
+          "kind": "added",
+          "text": "ex:anna ex:woontIn ex:zwolle ."
+        },
+        {
+          "kind": "added",
+          "text": "ex:cato ex:woontIn ex:assen ."
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel rijen geeft elke query?"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT ?wie WHERE { ?wie ex:speelt ex:viool . }"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT ?wie WHERE { ?wie ex:speelt ex:viool . ?wie ex:woontIn ex:assen . }"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "38%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        }
+      ],
+      "path": "/toetsen/h/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        },
+        {
+          "before": "page-6-spot-8-before.png",
+          "after": "page-6-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Databases 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 12 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"Een museum heeft veel zalen. In elke zaal hangen schilderijen. Van een schilderij willen we de titel en het jaar weten, en van een zaal de verdieping.\" Welke twee entiteiten zitten er in dit verhaal, naast het museum? Noem bij elke entiteit de attributen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een ER-diagram staat een lijn \"schrijft\" tussen Auteur en Boek. Bij Auteur staat een 1 en bij Boek een N. Schrijf de twee zinnen op die bij deze lijn horen. Een boek kan ook door twee auteurs samen geschreven zijn. Wat moet er dan veranderen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer heb je een tussentabel nodig?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Bij een één-op-veel-verband."
+        },
+        {
+          "kind": "added",
+          "text": "B. Bij een veel-op-veel-verband."
+        },
+        {
+          "kind": "added",
+          "text": "C. Bij elke entiteit met meer dan twee attributen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot zegt: \"Normaliseren is zonde van de tijd. Alles in één lijst is overzichtelijker.\" Geef een argument waarom die klasgenoot voor een deel gelijk heeft, en leg uit waarom je bij een groeiende lijst toch normaliseert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een opdracht die de tabel films maakt, met een filmnummer als primaire sleutel, een titel en een cijfer met een decimaal."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De controle van verwijzingen staat aan."
+        },
+        {
+          "kind": "added",
+          "text": "CREATE TABLE klassen (klas TEXT PRIMARY KEY);"
+        },
+        {
+          "kind": "added",
+          "text": "CREATE TABLE leerlingen ("
+        },
+        {
+          "kind": "added",
+          "text": "nummer INTEGER PRIMARY KEY,"
+        },
+        {
+          "kind": "added",
+          "text": "naam TEXT NOT NULL,"
+        },
+        {
+          "kind": "added",
+          "text": "klas TEXT REFERENCES klassen(klas)"
+        },
+        {
+          "kind": "added",
+          "text": ");"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO klassen VALUES ('4A');"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (1, 'Sam', '4A');"
+        },
+        {
+          "kind": "added",
+          "text": "Welke van deze opdrachten wordt geweigerd? Welke regel houdt de opdracht tegen?"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (2, 'Sam', '4A');"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (3, 'Noor', '5X');"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (1, 'Lina', '4A');"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Op een eiland zijn er veerboten van haven A naar B en C, van B naar C en van C naar A. Schrijf dit op als graaf, met een dictionary van lijsten. Welke vraag beantwoord je hier makkelijker mee dan met één lange tekst per haven?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Noem van documenten en van een graaf elk een sterk punt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een theater heeft deze tabellen: stukken(stuk_id, titel), avonden(avond_id, datum, stuk_id) en kaarten(kaart_id, stoel, avond_id). De vraag is: \"Welke stoelen zijn verkocht voor het stuk Momo?\" Schrijf de zoekopdracht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling schrijft over een app voor een fietsenwinkel: \"Ik kies tabellen, want tabellen zijn overzichtelijk.\" Welke delen van een afweging ontbreken? Schrijf een betere versie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"De Martinitoren staat in Groningen. De toren is 97 meter hoog.\" Schrijf beide feiten als triple: onderwerp, predicaat, object. Welk object is een waarde en geen ding?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Dit zijn alle triples:"
+        },
+        {
+          "kind": "added",
+          "text": "ex:anna ex:speelt ex:viool ."
+        },
+        {
+          "kind": "added",
+          "text": "ex:bram ex:speelt ex:piano ."
+        },
+        {
+          "kind": "added",
+          "text": "ex:cato ex:speelt ex:viool ."
+        },
+        {
+          "kind": "added",
+          "text": "ex:anna ex:woontIn ex:zwolle ."
+        },
+        {
+          "kind": "added",
+          "text": "ex:cato ex:woontIn ex:assen ."
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel rijen geeft elke query?"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT ?wie WHERE { ?wie ex:speelt ex:viool . }"
+        },
+        {
+          "kind": "added",
+          "text": "SELECT ?wie WHERE { ?wie ex:speelt ex:viool . ?wie ex:woontIn ex:assen . }"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "38%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        }
+      ],
+      "path": "/toetsen/h/havo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        },
+        {
+          "before": "page-7-spot-5-before.png",
+          "after": "page-7-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Databases 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"Een kok maakt veel gerechten, en aan één gerecht werken soms twee koks. Elk gerecht staat op één menukaart. Op een menukaart staan veel gerechten.\" Bepaal voor allebei de verbanden of het één-op-veel of veel-op-veel is. Leg uit hoe je dat ziet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een camping kiest de achternaam als sleutel voor gasten. Leg met een voorbeeld uit waarom dat misgaat. Bedenk een betere sleutel."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Leerlingen kunnen op veel toernooien spelen, en op een toernooi spelen veel leerlingen. Van elke deelname wil je de plaats in de eindstand bewaren. Welke tabellen heb je nodig, met welke kolommen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "uitjes"
+        },
+        {
+          "kind": "added",
+          "text": "klas mentor uitje prijs uitje"
+        },
+        {
+          "kind": "added",
+          "text": "4A Bakker kanoën 15"
+        },
+        {
+          "kind": "added",
+          "text": "4B Smit kanoën 15"
+        },
+        {
+          "kind": "added",
+          "text": "4A Bakker museum 8"
+        },
+        {
+          "kind": "added",
+          "text": "Normaliseer deze lijst. Schrijf de tabellen met hun kolommen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een opdracht die de tabel films maakt, met een filmnummer als primaire sleutel, een titel en een cijfer met een decimaal."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwikkelaar zegt: \"Onze app controleert al of een naam is ingevuld. NOT NULL in de database is dus overbodig.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waaruit bestaat een document in een documentdatabase?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een school bewaart alle cijfers van alle leerlingen. Elk cijfer heeft een vak, een datum en een leerling. De school rekent veel gemiddelden uit en een fout cijfer is ernstig. Kies tabellen, documenten of een graaf. Geef twee redenen en noem een nadeel."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een model van een sportdag heeft de tabellen leerlingen(leerling_id, naam), teams(team_id, teamnaam) en wedstrijden(wedstrijd_id, veld, tijd). De database moet zeggen in welk team een leerling zit. Elke leerling zit in één team. Leg uit waarom deze vraag niet lukt en verbeter het model."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling schrijft over een app voor een fietsenwinkel: \"Ik kies tabellen, want tabellen zijn overzichtelijk.\" Welke delen van een afweging ontbreken? Schrijf een betere versie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"De Martinitoren staat in Groningen. De toren is 97 meter hoog.\" Schrijf beide feiten als triple: onderwerp, predicaat, object. Welk object is een waarde en geen ding?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Noem de drie delen van een triple in de goede volgorde."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een SPARQL-query zoekt in drie bronnen tegelijk, maar noemt geen van de drie. Een klasgenoot zegt: \"Dan weet de computer zelf waar het antwoord staat.\" Beoordeel dat. Wanneer mislukt het koppelen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        }
+      ],
+      "path": "/toetsen/h/vwo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        },
+        {
+          "before": "page-8-spot-5-before.png",
+          "after": "page-8-spot-5-after.png"
+        },
+        {
+          "before": "page-8-spot-6-before.png",
+          "after": "page-8-spot-6-after.png"
+        },
+        {
+          "before": "page-8-spot-7-before.png",
+          "after": "page-8-spot-7-after.png"
+        },
+        {
+          "before": "page-8-spot-8-before.png",
+          "after": "page-8-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Databases 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"Een kok maakt veel gerechten, en aan één gerecht werken soms twee koks. Elk gerecht staat op één menukaart. Op een menukaart staan veel gerechten.\" Bepaal voor allebei de verbanden of het één-op-veel of veel-op-veel is. Leg uit hoe je dat ziet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een camping kiest de achternaam als sleutel voor gasten. Leg met een voorbeeld uit waarom dat misgaat. Bedenk een betere sleutel."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Leerlingen kunnen op veel toernooien spelen, en op een toernooi spelen veel leerlingen. Van elke deelname wil je de plaats in de eindstand bewaren. Welke tabellen heb je nodig, met welke kolommen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "uitjes"
+        },
+        {
+          "kind": "added",
+          "text": "klas mentor uitje prijs uitje"
+        },
+        {
+          "kind": "added",
+          "text": "4A Bakker kanoën 15"
+        },
+        {
+          "kind": "added",
+          "text": "4B Smit kanoën 15"
+        },
+        {
+          "kind": "added",
+          "text": "4A Bakker museum 8"
+        },
+        {
+          "kind": "added",
+          "text": "Normaliseer deze lijst. Schrijf de tabellen met hun kolommen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een opdracht die de tabel films maakt, met een filmnummer als primaire sleutel, een titel en een cijfer met een decimaal."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwikkelaar zegt: \"Onze app controleert al of een naam is ingevuld. NOT NULL in de database is dus overbodig.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waaruit bestaat een document in een documentdatabase?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een school bewaart alle cijfers van alle leerlingen. Elk cijfer heeft een vak, een datum en een leerling. De school rekent veel gemiddelden uit en een fout cijfer is ernstig. Kies tabellen, documenten of een graaf. Geef twee redenen en noem een nadeel."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een model van een sportdag heeft de tabellen leerlingen(leerling_id, naam), teams(team_id, teamnaam) en wedstrijden(wedstrijd_id, veld, tijd). De database moet zeggen in welk team een leerling zit. Elke leerling zit in één team. Leg uit waarom deze vraag niet lukt en verbeter het model."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een leerling schrijft over een app voor een fietsenwinkel: \"Ik kies tabellen, want tabellen zijn overzichtelijk.\" Welke delen van een afweging ontbreken? Schrijf een betere versie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"De Martinitoren staat in Groningen. De toren is 97 meter hoog.\" Schrijf beide feiten als triple: onderwerp, predicaat, object. Welk object is een waarde en geen ding?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Noem de drie delen van een triple in de goede volgorde."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een SPARQL-query zoekt in drie bronnen tegelijk, maar noemt geen van de drie. Een klasgenoot zegt: \"Dan weet de computer zelf waar het antwoord staat.\" Beoordeel dat. Wanneer mislukt het koppelen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        }
+      ],
+      "path": "/toetsen/h/vwo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Databases 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"Bij een sportclub betaalt elk lid per activiteit.\" Een leerling maakt \"betaald\" een attribuut van Lid. Beoordeel dat. Waar hoort het gegeven wel bij?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een ER-diagram staat een lijn \"schrijft\" tussen Auteur en Boek. Bij Auteur staat een 1 en bij Boek een N. Schrijf de twee zinnen op die bij deze lijn horen. Een boek kan ook door twee auteurs samen geschreven zijn. Wat moet er dan veranderen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer heb je een tussentabel nodig?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Bij een één-op-veel-verband."
+        },
+        {
+          "kind": "added",
+          "text": "B. Bij een veel-op-veel-verband."
+        },
+        {
+          "kind": "added",
+          "text": "C. Bij elke entiteit met meer dan twee attributen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot zegt: \"Normaliseren is zonde van de tijd. Alles in één lijst is overzichtelijker.\" Geef een argument waarom die klasgenoot voor een deel gelijk heeft, en leg uit waarom je bij een groeiende lijst toch normaliseert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel films heeft de kolommen film_id, titel en cijfer. Iemand typt:"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO films VALUES (4, Storm, 7.5);"
+        },
+        {
+          "kind": "added",
+          "text": "SQLite geeft een foutmelding. Wat gaat er mis? Schrijf de goede regel. Hoe controleer je daarna dat de rij er echt in staat?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De controle van verwijzingen staat aan."
+        },
+        {
+          "kind": "added",
+          "text": "CREATE TABLE klassen (klas TEXT PRIMARY KEY);"
+        },
+        {
+          "kind": "added",
+          "text": "CREATE TABLE leerlingen ("
+        },
+        {
+          "kind": "added",
+          "text": "nummer INTEGER PRIMARY KEY,"
+        },
+        {
+          "kind": "added",
+          "text": "naam TEXT NOT NULL,"
+        },
+        {
+          "kind": "added",
+          "text": "klas TEXT REFERENCES klassen(klas)"
+        },
+        {
+          "kind": "added",
+          "text": ");"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO klassen VALUES ('4A');"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (1, 'Sam', '4A');"
+        },
+        {
+          "kind": "added",
+          "text": "Welke van deze opdrachten wordt geweigerd? Welke regel houdt de opdracht tegen?"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (2, 'Sam', '4A');"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (3, 'Noor', '5X');"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (1, 'Lina', '4A');"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "band = {"
+        },
+        {
+          "kind": "added",
+          "text": "\"naam\": \"Noordwind\","
+        },
+        {
+          "kind": "added",
+          "text": "\"leden\": ["
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"Ali\", \"instrument\": \"bas\"},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"Mies\", \"instrument\": \"drums\"},"
+        },
+        {
+          "kind": "added",
+          "text": "],"
+        },
+        {
+          "kind": "added",
+          "text": "}"
+        },
+        {
+          "kind": "added",
+          "text": "Wat levert band[\"leden\"][1][\"instrument\"] op? En len(band[\"leden\"])? Wat gebeurt er bij band[\"genre\"]?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwikkelaar zegt: \"In documenten staan nu eenmaal kopieën. Dat is niet erg, want lezen gaat dan sneller.\" Wanneer klopt dat, en wanneer niet? Geef bij allebei een voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Noem van documenten en van een graaf elk een sterk punt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een theater heeft deze tabellen: stukken(stuk_id, titel), avonden(avond_id, datum, stuk_id) en kaarten(kaart_id, stoel, avond_id). De vraag is: \"Welke stoelen zijn verkocht voor het stuk Momo?\" Schrijf de zoekopdracht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee sites hebben gegevens over \"Parijs\". De ene bedoelt de hoofdstad van Frankrijk, de andere een plaats in Texas. Leg uit wat er misgaat als je op naam koppelt en hoe een eigen adres dat oplost."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een bron staan triples zoals ex:boek7 ex:schrijver ex:vos . en in een andere bron triples zoals ex:vos ex:geborenIn ex:urk . Schrijf een query die alle boeken geeft van schrijvers die in Urk geboren zijn. Hoe weet de query welke gegevens bij elkaar horen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        }
+      ],
+      "path": "/toetsen/h/vwo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Databases 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "\"Bij een sportclub betaalt elk lid per activiteit.\" Een leerling maakt \"betaald\" een attribuut van Lid. Beoordeel dat. Waar hoort het gegeven wel bij?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een ER-diagram staat een lijn \"schrijft\" tussen Auteur en Boek. Bij Auteur staat een 1 en bij Boek een N. Schrijf de twee zinnen op die bij deze lijn horen. Een boek kan ook door twee auteurs samen geschreven zijn. Wat moet er dan veranderen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer heb je een tussentabel nodig?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Bij een één-op-veel-verband."
+        },
+        {
+          "kind": "added",
+          "text": "B. Bij een veel-op-veel-verband."
+        },
+        {
+          "kind": "added",
+          "text": "C. Bij elke entiteit met meer dan twee attributen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot zegt: \"Normaliseren is zonde van de tijd. Alles in één lijst is overzichtelijker.\" Geef een argument waarom die klasgenoot voor een deel gelijk heeft, en leg uit waarom je bij een groeiende lijst toch normaliseert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De tabel films heeft de kolommen film_id, titel en cijfer. Iemand typt:"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO films VALUES (4, Storm, 7.5);"
+        },
+        {
+          "kind": "added",
+          "text": "SQLite geeft een foutmelding. Wat gaat er mis? Schrijf de goede regel. Hoe controleer je daarna dat de rij er echt in staat?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De controle van verwijzingen staat aan."
+        },
+        {
+          "kind": "added",
+          "text": "CREATE TABLE klassen (klas TEXT PRIMARY KEY);"
+        },
+        {
+          "kind": "added",
+          "text": "CREATE TABLE leerlingen ("
+        },
+        {
+          "kind": "added",
+          "text": "nummer INTEGER PRIMARY KEY,"
+        },
+        {
+          "kind": "added",
+          "text": "naam TEXT NOT NULL,"
+        },
+        {
+          "kind": "added",
+          "text": "klas TEXT REFERENCES klassen(klas)"
+        },
+        {
+          "kind": "added",
+          "text": ");"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO klassen VALUES ('4A');"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (1, 'Sam', '4A');"
+        },
+        {
+          "kind": "added",
+          "text": "Welke van deze opdrachten wordt geweigerd? Welke regel houdt de opdracht tegen?"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (2, 'Sam', '4A');"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (3, 'Noor', '5X');"
+        },
+        {
+          "kind": "added",
+          "text": "INSERT INTO leerlingen VALUES (1, 'Lina', '4A');"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "band = {"
+        },
+        {
+          "kind": "added",
+          "text": "\"naam\": \"Noordwind\","
+        },
+        {
+          "kind": "added",
+          "text": "\"leden\": ["
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"Ali\", \"instrument\": \"bas\"},"
+        },
+        {
+          "kind": "added",
+          "text": "{\"naam\": \"Mies\", \"instrument\": \"drums\"},"
+        },
+        {
+          "kind": "added",
+          "text": "],"
+        },
+        {
+          "kind": "added",
+          "text": "}"
+        },
+        {
+          "kind": "added",
+          "text": "Wat levert band[\"leden\"][1][\"instrument\"] op? En len(band[\"leden\"])? Wat gebeurt er bij band[\"genre\"]?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwikkelaar zegt: \"In documenten staan nu eenmaal kopieën. Dat is niet erg, want lezen gaat dan sneller.\" Wanneer klopt dat, en wanneer niet? Geef bij allebei een voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Noem van documenten en van een graaf elk een sterk punt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een theater heeft deze tabellen: stukken(stuk_id, titel), avonden(avond_id, datum, stuk_id) en kaarten(kaart_id, stoel, avond_id). De vraag is: \"Welke stoelen zijn verkocht voor het stuk Momo?\" Schrijf de zoekopdracht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee sites hebben gegevens over \"Parijs\". De ene bedoelt de hoofdstad van Frankrijk, de andere een plaats in Texas. Leg uit wat er misgaat als je op naam koppelt en hoe een eigen adres dat oplost."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een bron staan triples zoals ex:boek7 ex:schrijver ex:vos . en in een andere bron triples zoals ex:vos ex:geborenIn ex:urk . Schrijf een query die alle boeken geeft van schrijvers die in Urk geboren zijn. Hoe weet de query welke gegevens bij elkaar horen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        }
+      ],
+      "path": "/toetsen/h/vwo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "H Databases"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "H Databases"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {},
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {
+        "phone": true
+      },
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    }
+  ]
+}
