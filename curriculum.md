@@ -111,7 +111,7 @@ Taal: Python.
 | B1.6 | [Verdeel en heers: merge sort](lessen/B-grondslagen/B1-algoritmen/B1.6-merge-sort/lesplan.md) | B1 | hv |
 | B1.7 | [Efficiëntie: stappen tellen](lessen/B-grondslagen/B1-algoritmen/B1.7-efficientie-stappen-tellen/lesplan.md) | B1 | hv |
 | B1.8 | [Correctheid: klopt het altijd?](lessen/B-grondslagen/B1-algoritmen/B1.8-correctheid/lesplan.md) | B1 | hv |
-| B1.9 | [De kortste route: een algoritme op een graaf](lessen/B-grondslagen/B1-algoritmen/B1.9-de-kortste-route/lesplan.md) | B1, B2 | hv |
+| B1.9 | [De kortste route vinden](lessen/B-grondslagen/B1-algoritmen/B1.9-de-kortste-route/lesplan.md) | B1, B2 | hv |
 | B1.10 | [Groei vergelijken: van lineair tot exponentieel](lessen/B-grondslagen/B1-algoritmen/B1.10-groei-vergelijken/lesplan.md) | B1 | v |
 | B2.1 | [Rij of keten: array en gekoppelde lijst](lessen/B-grondslagen/B2-datastructuren/B2.1-rij-of-keten/lesplan.md) | B2 | hv |
 | B2.2 | [Tupels en records](lessen/B-grondslagen/B2-datastructuren/B2.2-tupels-en-records/lesplan.md) | B2 | hv |

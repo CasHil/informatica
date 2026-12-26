@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.9 De kortste route: een algoritme op een graaf"
+title: "B1.9 De kortste route vinden"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# De kortste route
+# De kortste route vinden
 
-Een algoritme op een graaf
+Hoe vindt een routeplanner de snelste weg?
 
 <!--
-Les B1.9, de laatste les van B1 voor havo. Vorige les: correctheid (B1.8). Volgende les: B2.1 voor havo, B1.10 (groei vergelijken) voor vwo; volgens de voorgestelde volgorde allebei in leerjaar 5.
+Les B1.9, de laatste les van B1 voor havo. Vorige les: klopt een algoritme altijd? (B1.8). Volgende les: B2.1 voor havo, B1.10 (hoe snel groeit het aantal stappen?) voor vwo; volgens de voorgestelde volgorde allebei in leerjaar 5.
 Klaarleggen: wisbordjes en stiften, werkblad B1.9 (één per leerling), exit-tickets, potlood en gum.
 -->
 
@@ -22,7 +22,7 @@ clicks: 1
 
 # Bij één invoer is de uitkomst fout. Wat weet je?
 
-Een algoritme slaagde voor honderd tests. Schrijf de letter op je wisbordje.
+Het algoritme slaagde eerst voor honderd tests.
 
 <Keuze :opties="['Het klopt voor alle andere invoer', 'Het is waarschijnlijk fout', 'Het is zeker fout', 'Je weet nog niets zeker']" :goed="2" />
 
@@ -37,6 +37,8 @@ Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 ---
 
 # Wat is de kortste route van A naar F?
+
+De getallen zijn minuten. Schrijf je route en de tijd op.
 
 <Kaart :kaart="1" />
 
@@ -84,7 +86,7 @@ build: words
 clicks: 1
 ---
 
-# Van de rest ligt de dichtstbijzijnde kruising <Marker>vast</Marker>
+# De dichtstbijzijnde nieuwe kruising ligt <Marker>vast</Marker>
 
 <!--
 ONTDEKKEN (0:12 tot 0:13). De ontdekking in één zin, zojuist door een leerling gezegd. Ik wijs op het verschil met slide 4: daar koos je de kruising het dichtst bij waar je staat, hier de kruising het dichtst bij het begin. Ik zeg dat hardop; "dichtstbijzijnde" betekent vanaf nu altijd: de kleinste afstand vanaf A. Nu krijgt het een naam: het algoritme van Dijkstra, genoemd naar de Nederlandse informaticus Edsger Dijkstra (bedacht in 1956, gepubliceerd in 1959).
@@ -99,9 +101,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Vinden: de kortste route met de tabel
-- Uitleggen: waarom de kortste kant faalt
-- Beschrijven: een kaart als graaf, met gewichten
+- De kortste route vinden met een tabel
+- Uitleggen waarom de kortste kant kan mislukken
+- Een kaart als graaf beschrijven
 
 </Stagger>
 
@@ -178,6 +180,7 @@ Klik 1: "Buren van A zijn de knopen met een kant naar A. B is 0 + 3 = 3, C is 0 
 Klik 2: "Wie ligt nu vast? De kleinste afstand van de rest: B met 3." Klik 3: "Buren van B: E is 3 + 9 = 12. Nieuw, dus ik schrijf het op."
 Klik 4: "De kleinste van wat niet vastligt: C met 5." Klik 5: "Buren van C: D wordt 5 + 1 = 6, korter dan 7, dus ik verbeter D en via wordt C. E wordt 5 + 3 = 8, korter dan 12: verbeterd."
 Klik 6 en 7: D (6) ligt vast; F wordt 6 + 4 = 10. Klik 8 en 9: E (8) ligt vast; F via E is 13, niet korter. Klik 10: F (10) ligt vast. Klik 11: de route A, C, D, F, afgelezen via de kolom via, van achter naar voren.
+Zeg na klik 5: "Wie vooruit wil, maakt de tabel nu zelf af. Klik 6 tot en met 11 is dan de controle."
 Ik zeg bij klik 5 met zoveel woorden: een afstand die ik eerder opschreef, kan ik nog verbeteren zolang de knoop niet vastligt.
 -->
 
@@ -187,7 +190,7 @@ clicks: 1
 
 # Welke knoop zet je nu vast?
 
-Schrijf de knoop op je wisbordje.
+Schrijf de naam van één knoop op.
 
 | knoop | afstand | via | vast |
 | --- | --- | --- | --- |
@@ -221,7 +224,7 @@ Heeft minder dan 80% het goed, ga dan op slide 10 terug naar klik 4 en zeg de re
 clicks: 1
 ---
 
-# X ligt vast met afstand 5. Wat wordt Y?
+# X ligt vast op 5. Welke afstand krijgt Y?
 
 De kant tussen X en Y heeft gewicht 4. Y heeft nu afstand 11.
 
@@ -267,7 +270,7 @@ UITLEG stap 2 (0:27 tot 0:29). Eén nieuw idee: waarom je de kleinste afstand ma
 Stand: A en B liggen vast; C heeft 5 en D heeft 10. Eerst stel ik de vraag, dan pas klik ik: "Kan er nog een kortere weg naar C bestaan?" Twee leerlingen proberen het.
 Klik 2: de wegen die rechtstreeks uit een vaste knoop komen, zijn al meegeteld: vanuit A is het 6, vanuit B is het 3 + 2 = 5. Klik 3 en 4: elke andere weg naar C moet eerst het vaste gebied uit, naar een knoop die nog niet vastligt. Dat kan hier alleen D zijn, en D is al 10 ver.
 Hardop: "Een omweg naar C loopt eerst langs een andere knoop die nog niet vastligt. Die knoop is minstens zo ver als C, want C had de kleinste afstand. En daarna wordt de weg alleen maar langer. Dus niets is korter dan 5."
-Dit gaat er stilzwijgend van uit dat gewichten nooit negatief zijn (vwo, opdracht 3).
+Vraag: "Bij welk soort gewicht klopt deze redenering niet?" Geef geen antwoord: vwo zoekt het uit in opdracht 3.
 -->
 
 ---
@@ -323,11 +326,11 @@ class: cols-2-slide
 - Havo: opdracht 2
 - Vwo: opdracht 2a, 2b en 3
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 4a.
+Klaar? Maak opdracht 4a. Thuis havo: de rest van 2, en 4. Thuis vwo: de rest van 3, 4a en 5.
 
 </div>
 
@@ -343,7 +346,7 @@ Klaar? Maak opdracht 4a.
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Kaart 4 staat op de slide, voor opdracht 2. Ik begin pas als controle 2, 3 en 5 goed gingen. De klas werkt op papier.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4a).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4a).
 Wie bij controle 2, 3 of 5 onder de 80% zat, werkt eerst met mij aan de eerste rondes van opdracht 2. Ik loop eerst langs de leerlingen die bij controle 5 niet het goede getal hadden en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk havo: de rest van opdracht 2 en opdracht 4 (ongeveer 15 minuten). Vwo: de rest van opdracht 3, opdracht 4a en 5 (ongeveer 20 minuten). Opdracht 6 is extra en heeft een computer nodig.
 -->
@@ -358,8 +361,8 @@ class: cols-2-slide
 <div class="cols-2">
 <div>
 
-1. Metrokaart: wat zijn de knopen, kanten en gewichten?
-2. Van A naar D: waarom is steeds de kortste kant fout?
+1. Wat zijn op een metrokaart de knopen, kanten en gewichten?
+2. Waarom is van A naar D steeds de kortste kant fout?
 3. Welke afstand geeft Dijkstra aan D, en via welke knoop?
 
 </div>
