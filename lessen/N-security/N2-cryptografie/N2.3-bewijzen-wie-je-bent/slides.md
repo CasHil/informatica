@@ -12,7 +12,7 @@ layout: cover
 Een bericht zegt: ik ben Sam. Geloof je dat?
 
 <!--
-Les N2.3. Vorige les: N2.2 (twee sleutels). Volgende les: N2.4 (organisatie).
+Les N2.3. Vorige les: N2.2 (twee sleutels). Volgende les: N2.4 (beveiliging organiseren).
 Ik leg klaar: per leerling een wisbordje, een stift, een strookje papier (slide 4), het werkblad N2.3 en een briefje voor het exit-ticket.
 Het werkblad deel ik pas uit op slide 14. Eerder verklapt het de ontdekking.
 -->
@@ -316,7 +316,7 @@ layout: end
 
 # Wie regelt de maatregelen?
 
-Volgende les: organisatie, back-ups en oefenen
+Volgende les: beleid, back-ups en oefenen
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op N2.4. Je hebt techniek om te bewijzen wie je bent, te versleutelen en te ondertekenen. Maar een organisatie heeft ook afspraken nodig: wie mag wat, wat als het misgaat, en wie oefent dat? Dat is N2.4.
