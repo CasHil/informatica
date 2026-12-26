@@ -33,7 +33,7 @@ Dit is uitleg van hoofdregels, geen juridisch advies. Beoordeel op de redenering
 | b (T1) | allebei | Binnendringen zonder toestemming en gegevens veranderen (artikel 350a) is strafbaar; de school heeft kosten om alles te herstellen, dus Sam moet die schade betalen |
 | c (T1) | betalen | Geen opzet, dus niet strafbaar. Er is een fout, schade en verband: Yara kan aansprakelijk zijn. Bovendien moet een datalek in de regel gemeld worden bij de Autoriteit Persoonsgegevens (AVG artikel 33, binnen 72 uur; bron: Verordening (EU) 2016/679, art. 33, en autoriteitpersoonsgegevens.nl). Dit staat niet in F3.2: de docent noemt het in één zin, en Q3.1 komt erop terug |
 | d (T2) | geen van beide | Er is toestemming, dus niet wederrechtelijk en niet strafbaar. Er is geen schade beschreven, dus ook niets te betalen |
-| e (T2) | allebei | Noor dringt met opzet en zonder toestemming binnen in het account (computervredebreuk) en de klasgenoot heeft schade. Het nepbericht zelf kan ook strafbaar zijn als oplichting (artikel 326; nakijken) |
+| e (T2) | allebei | Noor dringt met opzet en zonder toestemming binnen in het account (computervredebreuk) en de klasgenoot heeft schade. Het nepbericht zelf kan ook strafbaar zijn als oplichting (artikel 326 Sr) |
 | f (T2) | geen van beide | Gemeld, niets gekopieerd of veranderd. Het blijft grijs als ze meer deed dan nodig |
 
 Veelgemaakte fouten:
@@ -76,6 +76,12 @@ Veelgemaakte fouten:
 ## Opdracht 6
 
 (T1) Open. Let op: is het een echte meldpagina? Bij b horen regels als niets kopiëren, alleen melden en niets openbaar maken. Er is geen echt gat gemeld.
+
+## Opdracht 7
+
+**a.** (I) Daan gaat verder dan de toestemming. Hij dringt bijvoorbeeld ook het cijfersysteem van de school binnen. Voor dat systeem heeft hij geen toestemming, dus dat is computervredebreuk.
+
+**b.** (I) Bijvoorbeeld: een fout die niemand had kunnen weten (tweede vraag: niet te verwijten). Of de bestellingen waren door een stroomstoring ook weg (vierde vraag: de schade komt niet door de fout). Elk verhaal met schade en één duidelijke "nee" is goed.
 
 ## Exit-ticket
 

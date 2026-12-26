@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema Q Maatschappelijke en individuele invloed
 layout: cover
 ---
 
-# Wat mag wel en niet?
+# Computercriminaliteit en aansprakelijkheid
 
-Computercriminaliteit en aansprakelijkheid
+Wat mag wel en niet?
 
 <!--
 Les Q2.2. Vorige les: Q2.1 (Van wie is het?). Volgende les: Q3.1 (Privacy beschermen: techniek, wet en gedrag); de laatste slide kondigt die aan.
@@ -24,9 +24,9 @@ clicks: 1
 
 # Foto met CC BY-ND. Mag je hem aanpassen?
 
-Uit de vorige les. Schrijf de letter op je wisbordje.
+Uit de vorige les.
 
-<Keuze :opties="['Ja, met naam van de maker', 'Nee, ND verbiedt aanpassen', 'Ja, als niet voor geld', 'Alleen als je betaalt']" :goed="1" />
+<Keuze :opties="['Ja, met naam van de maker', 'Nee, ND verbiedt aanpassen', 'Ja, als het niet voor geld is', 'Alleen als je betaalt']" :goed="1" />
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit Q2.1: een licentie is toestemming met voorwaarden; ND betekent geen aanpassingen.
@@ -42,7 +42,7 @@ layout: statement
 
 # Daan loopt weg. Zijn laptop staat aan.
 
-Sam zit er naast. Wat doet Sam?
+Sam zit ernaast. Schrijf straks per versie: strafbaar, ja of nee?
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ik zet de scène neer: Sam en Daan zijn klasgenoten. Daan loopt even weg, zijn laptop staat aan.
@@ -88,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bepalen: is het computervredebreuk, ja of nee?
-- Uitleggen: moet iemand schade betalen?
-- Kiezen: de goede stappen bij een gat
+- Zeggen of iets computervredebreuk is
+- Uitleggen of iemand schade moet betalen
+- Een gevonden gat goed melden
 
 </Stagger>
 
@@ -127,7 +127,7 @@ layout: statement
 
 # Wie schade veroorzaakt, moet soms betalen
 
-Ook zonder opzet.
+Dat heet aansprakelijkheid. Het kan ook zonder opzet.
 
 <!--
 UITLEG stap 2 (0:16 tot 0:17). Eén nieuw idee: aansprakelijkheid. Strafrecht gaat over straf door de staat en vraagt opzet voor computervredebreuk. Aansprakelijkheid gaat over schade vergoeden aan de ander, en kan ook zonder opzet.
@@ -148,7 +148,7 @@ clicks: 4
 
 <table class="aansprakelijk">
 <tbody>
-<tr v-click><td>Wat ging er mis?</td><td>Zijn webshop verloor bestellingen</td></tr>
+<tr v-click><td>Wat ging er mis?</td><td>Zijn webwinkel verloor bestellingen</td></tr>
 <tr v-click><td>Is het hem te verwijten?</td><td>Hij testte niet en meldde niets</td></tr>
 <tr v-click><td>Is er schade?</td><td>De bakker liep een weekend omzet mis</td></tr>
 <tr v-click><td>Komt de schade hierdoor?</td><td>Ja, door de fout in de code</td></tr>
@@ -162,14 +162,14 @@ Klik 2: "Is het hem te verwijten? Als niemand het had kunnen weten, niet. Maar h
 Klik 3: "Is er schade? Ja: de bakker miste bestellingen. Zonder schade is er niets te betalen."
 Klik 4: "Komt de schade door de fout? Ja. Als de bestellingen ook door een stroomstoring waren weggebleven, was het anders."
 Conclusie hardop: "Alle vier ja, dus Daan kan moeten betalen. Strafbaar is het niet, want er was geen opzet. Wat Daan en de bakker hadden afgesproken (de voorwaarden) kan het bedrag beperken."
-Koppeling met D2: tests (vangnet) hadden dit kunnen voorkomen. Het BW-artikel 6:162 noemt vijf voorwaarden; ik gebruik vier, in gewone woorden (nakijken).
+Koppeling met D2: tests (vangnet) hadden dit kunnen voorkomen. De wet stelt vijf voorwaarden (BW 6:162 en 6:163). Ik gebruik er vier, in gewone woorden.
 -->
 
 ---
 clicks: 1
 ---
 
-# Daans webshop verliest bestellingen door een fout. Wat is waar?
+# Daans webwinkel verliest bestellingen door een fout. Wat klopt?
 
 <Keuze :opties="['Dat is altijd strafbaar', 'Daan kan moeten betalen, ook zonder opzet', 'Alleen strafbare zaken kosten geld', 'Niemand betaalt, het was een foutje']" :goed="1" />
 
@@ -185,10 +185,11 @@ Heeft minder dan 80% het goed, dan doe ik de vier vragen op de vorige slide opni
 
 ---
 layout: statement
-build: lines
 ---
 
-# Goede bedoelingen halen de toestemming niet weg
+# Ook met goede bedoelingen heb je toestemming nodig
+
+Zie je per toeval een gat? Dan meld je het.
 
 <!--
 UITLEG stap 3 (0:24 tot 0:25). Eén nieuw idee: wie per toeval een gat in andermans systeem vindt, heeft een goede manier om het te melden. Dat heet in de beveiligingswereld coordinated vulnerability disclosure (CVD), in gewoon Nederlands: een zwakke plek verantwoord melden.
@@ -241,16 +242,16 @@ clicks: 1
 
 # Samen: strafbaar, betalen, of allebei?
 
-Opdracht 1. Drie situaties op het werkblad.
+Opdracht 1 op het werkblad: drie situaties.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Eerst met je buur. Schrijf per situatie: strafbaar, betalen, allebei of geen van beide. Zeg waarom in één zin.
+Eerst met je buur. Schrijf per situatie: strafbaar, betalen, allebei of geen van beide. Schrijf in één zin waarom.
 
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Ik doe (Sam en Daan, de webshop), wij doen (opdracht 1), jij doet (zo meteen).
+BEGELEIDE INOEFENING en CONTROLE 4 (0:28 tot 0:34). Ik doe (Sam en Daan, de webwinkel), wij doen (opdracht 1), jij doet (zo meteen).
 Situatie a: Noor ziet dat de site van de sportclub een gat heeft, meldt het en kopieert niets. Antwoord: geen van beide, mits ze niets deed wat ze niet had mogen.
 Situatie b: Yara wist met Noors wachtwoord haar bestanden. Antwoord: allebei.
 Situatie c: Daans app heeft een fout, zonder opzet, en een klant mist geld. Antwoord: betalen, niet strafbaar.
@@ -263,14 +264,14 @@ Ik zeg: "Wie kan nu zelf zeggen of iets strafbaar is, betalen, of allebei? Hand 
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2, 4 en 5
-- De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Havo: maak opdracht 2 en 3.
+- Vwo: maak opdracht 2, 4 en 5.
+- Werk eerst twee minuten zonder hulp.
+- Vast? Lees een hint, vraag je buur.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Havo klaar? Maak opdracht 4 en 5. Opdracht 6 maak je thuis.
+Klaar? Havo: 4, 5 en 7. Vwo: 7. Thuis: 6.
 
 </div>
 
@@ -278,7 +279,7 @@ Havo klaar? Maak opdracht 4 en 5. Opdracht 6 maak je thuis.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als bij controle 4 ongeveer 80% het goed deed.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (havo opdracht 4 en 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan de buur, dan ik), het werk (ik kijk mee; opdracht 6 is huiswerk) en klaar (havo opdracht 4, 5 en 7, vwo opdracht 7).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Havo: opdracht 2 (zes situaties) in 6 minuten, opdracht 3 in 5 minuten. Vwo: opdracht 2 in 5 minuten, 4 in 3 minuten, 5 in 3 minuten. Opdracht 6 is huiswerk.
 Valt het tegen, dan doen we alleen opdracht 2.
@@ -287,6 +288,8 @@ Valt het tegen, dan doen we alleen opdracht 2.
 ---
 
 # Wat neem je mee uit deze les?
+
+Schrijf op een briefje met je naam.
 
 1. Wanneer is iets computervredebreuk?
 2. Noem de vier vragen over aansprakelijkheid

@@ -84,23 +84,13 @@ Geef bij binnenkomst de exit-tickets van Q2.1 terug. Wie de maker of de licentie
 
 **Slide 9, 5 minuten.** Daan bouwt een webwinkel voor een bakkerij. Door een fout in de code verdwijnen een heel weekend bestellingen. Eén klik per vraag.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wat ging er mis? De bestellingen kwamen niet aan." |
-| 2 | "Is het hem te verwijten? Als niemand het had kunnen weten, niet. Maar hij testte niet en zei niets." |
-| 3 | "Is er schade? Ja: de bakker miste bestellingen. Zonder schade is er niets te betalen." |
-| 4 | "Komt de schade door de fout? Ja. Bij een stroomstoring was het anders geweest." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Alle vier ja, dus Daan kan moeten betalen. Strafbaar is het niet, want er was geen opzet." Tests als vangnet (D2.3) hadden dit kunnen voorkomen.
 
 **Slide 12, 3 minuten.** Vier stappen bij een gevonden gat. De klas zegt eerst waarom, dan klik je.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Kijk niet verder. Hoe verder je kijkt, hoe meer je zonder toestemming doet." |
-| 2 | "Kopieer of verander niets. Dan blijft het een toevallige vondst." |
-| 3 | "Meld het bij de organisatie, via een meldpagina of het NCSC. Dan kunnen zij het oplossen." |
-| 4 | "Zet niets online voordat het opgelost is. Anders help je anderen het gat te misbruiken." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Ik leer jullie niet om zelf naar gaten te zoeken. Zonder toestemming is dat versie 3. Het gaat om wat je doet als je per toeval iets ziet."
 
@@ -129,7 +119,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 15, 11 minuten.** Begin pas als moment 4 goed ging; maak anders eerst opdracht 1 samen af en laat alleen opdracht 2 maken. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik."
+**Slide 15, 11 minuten.** Begin pas als moment 4 goed ging; maak anders eerst opdracht 1 samen af en laat alleen opdracht 2 maken. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij." Wie thuis geen computer heeft, maakt opdracht 6 op een computer op school.
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -138,6 +128,7 @@ Wat een fout antwoord betekent:
 | 4 | Maakt je leeftijd uit? | extra | in de les | 3 minuten |
 | 5 | Is het eerlijk? Argumenten voor en tegen | extra | in de les | 3 minuten |
 | 6 | Regels van een meldpagina lezen (computer) | huiswerk | huiswerk | 15 minuten |
+| 7 | Waar ligt de grens? (synthese) | extra | extra | wie tijd over heeft |
 
 Wie bij moment 4 fout had, maakt eerst met jou opdracht 1 af. Vraag bij het rondlopen: "Hoe weet je dat het strafbaar is?" Noem bij opdracht 2c in één zin dat een datalek binnen 72 uur gemeld moet worden bij de Autoriteit Persoonsgegevens.
 
@@ -157,7 +148,7 @@ Na de les: vraag 1 goed … %. Vraag 2 alle vier … %, drie … %, minder … %
 
 - **Havo:** de begrippen toepassen op situaties (opdracht 2) en de vier vragen bij een eigen voorbeeld (opdracht 3).
 - **Vwo:** opdracht 2, plus de leeftijdsgrenzen (opdracht 4) en de vraag of de regel eerlijk is (opdracht 5).
-- **Sneller klaar:** havo opdracht 4 en 5.
+- **Sneller klaar:** havo opdracht 4, 5 en 7, vwo opdracht 7.
 - **Meer steun nodig:** opdracht 1 en de vier stappen van slide 12.
 
 ## Misconcepties
@@ -171,13 +162,13 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 14: het kader bovenaan verklapt de ontdekking.
 - Wisbordjes en stiften, losse blaadjes voor slide 4, briefjes voor het exit-ticket.
 - Slide 4 is een animatie met vier versies van dezelfde handeling (dient doel 1). Bedien hem in het venster dat de klas ziet.
 - Geen computer in de les; opdracht 6 is huiswerk op de computer.
 - Bronnen, stand 7 december 2026. Dit is geen juridisch advies; de les geeft hoofdregels.
   - Wetboek van Strafrecht, wetten.overheid.nl (BWBR0001854): artikel 138ab (computervredebreuk: wie opzettelijk en wederrechtelijk binnendringt in een geautomatiseerd werk). De tekst van lid 1 is bevestigd via de pagina van het Openbaar Ministerie (om.nl, wetsartikel computervredebreuk). Artikel 138b (belemmeren van gegevensverkeer) komt uit L4.1. Artikel 350a gaat over gegevens vernielen of onbruikbaar maken en artikel 326 over oplichting (bij een nepbericht om wachtwoorden te verzamelen) (bron: Wetboek van Strafrecht, art. 350a en 326, https://wetten.overheid.nl/BWBR0001854, geraadpleegd 2026-12-07). De les noemt ze alleen in de sprekersnotities, nooit op een slide.
-  - Burgerlijk Wetboek boek 6, wetten.overheid.nl (BWBR0005289): artikel 162 (onrechtmatige daad), artikel 74 (een afspraak niet nakomen), artikel 164 en 169 (jonger dan 14, ouders). De les vat dit samen in vier vragen in gewone woorden; het wetsartikel noemt vijf voorwaarden (onder andere dat de regel die je overtreedt, juist bedoeld moet zijn om dat soort schade te voorkomen).
+  - Burgerlijk Wetboek boek 6, wetten.overheid.nl (BWBR0005289): artikel 162 (onrechtmatige daad), artikel 74 (een afspraak niet nakomen), artikel 164 en 169 (jonger dan 14, ouders). De les vat dit samen in vier vragen in gewone woorden; de wet stelt vijf voorwaarden (artikel 162 en 163). De vijfde: de overtreden regel moet bedoeld zijn om dat soort schade te voorkomen.
   - Melden van een gevonden gat: Nationaal Cyber Security Centrum (ncsc.nl), leidraad Coordinated Vulnerability Disclosure; Openbaar Ministerie (om.nl, OM-beleidsbrief ethisch hacken, 14 december 2020).
   - Leeftijd: jeugdstrafrecht vanaf 12 jaar, rijksoverheid.nl.
   - Artikel 138ab lid 1 noemt als manieren van binnendringen onder meer het doorbreken van een beveiliging, een technische ingreep, valse signalen of een valse sleutel, of een valse hoedanigheid (bron: Wetboek van Strafrecht, art. 138ab lid 1, https://wetten.overheid.nl/BWBR0001854, geraadpleegd 2026-12-07). De les vereenvoudigt dit tot "binnendringen zonder toestemming"; een leerling die vraagt of een open laptop of een afgekeken wachtwoord telt, krijgt het antwoord "dat hangt van de omstandigheden af" en geen stellig juridisch oordeel.
@@ -187,4 +178,3 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
   - Of een melder altijd vrijuit gaat, hangt van de omstandigheden af; zeg dat ook zo (bron: Openbaar Ministerie, OM-beleidsbrief ethisch hacken, 14 december 2020, https://www.om.nl/onderwerpen/cybercrime/documenten/publicaties/2020/12/14/om-beleidsbrief-ethisch-hacken; NCSC, Leidraad Coordinated Vulnerability Disclosure, 2018; geraadpleegd 2026-12-07).
   - Artikel 6:169 BW: onder 14 jaar is de ouder of voogd aansprakelijk voor de gedraging van het kind (het kind zelf niet, artikel 6:164 BW); bij 14 en 15 jaar zijn het kind en de ouder of voogd allebei aansprakelijk, tenzij de ouder of voogd niet te verwijten valt dat hij de gedraging niet heeft belet; vanaf 16 alleen het kind zelf. Halt (artikel 77e Sr) geldt voor jongeren van 12 tot 18 jaar (bron: Burgerlijk Wetboek Boek 6, art. 164 en 169, https://wetten.overheid.nl/BWBR0005289; Wetboek van Strafrecht, art. 77e; Besluit aanwijzing Halt-feiten 2024, Stb. 2024, 173; geraadpleegd 2026-12-07).
   - Datalek melden bij de Autoriteit Persoonsgegevens binnen 72 uur (AVG artikel 33; bron: Verordening (EU) 2016/679, https://eur-lex.europa.eu/eli/reg/2016/679/oj, geraadpleegd 2026-12-07). Dit staat niet in F3.2; opdracht 2c noemt het als losse zin van de docent.
-- Geen foutmeldingen in deze les; geen Python.

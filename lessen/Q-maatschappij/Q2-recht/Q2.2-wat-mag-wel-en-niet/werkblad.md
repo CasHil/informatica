@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je beslist wat je met andermans computer niet mag en wanneer je schade moet betalen.
+
 > **Strafbaar of betalen?** **Strafbaar** (computervredebreuk) ben je als je met opzet (je bedoelt het) en zonder toestemming binnendringt in een computer of account van een ander. **Betalen** (aansprakelijkheid) kan ook zonder opzet. Stel dan vier vragen: wat ging er mis, is het te verwijten, is er schade, komt de schade hierdoor?
 
 > **Zie je per toeval een gat (een zwakke plek in de beveiliging)?** Kijk niet verder. Kopieer of verander niets. Meld het bij de organisatie. Zet niets online voordat het opgelost is.
@@ -80,3 +82,26 @@ Deze opdracht maak je thuis, op de computer. Zoek een Nederlandse organisatie, z
 **c.** Krijg je een reactie? Binnen hoeveel tijd?
 
 Meld zelf geen gat. Je leest alleen de regels.
+
+## Opdracht 7: waar ligt de grens? (extra)
+
+**a.** Daan mag zijn testserver aanvallen (opdracht 2d). Bedenk hoe hij met die toestemming toch strafbaar kan worden. Schrijf twee zinnen.
+
+**b.** Bedenk een situatie met schade waarin niemand hoeft te betalen. Schrijf op bij welke van de vier vragen het antwoord "nee" is.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Vraag bij elke situatie eerst: mocht deze persoon dit doen?
+- **Opdracht 1, hint 2.** Kijk daarna apart naar opzet en naar schade.
+- **Opdracht 2, hint 1.** Onderstreep in elke situatie wat de persoon doet op een computer of account.
+- **Opdracht 2, hint 2.** Beantwoord eerst alleen: strafbaar of niet? Kijk dan pas of er iets te betalen is.
+- **Opdracht 3, hint 1.** De vier vragen staan in het kader bovenaan. Loop ze één voor één langs.
+- **Opdracht 3, hint 2.** Bij de tweede vraag: kijk wat Noor wel of niet had kunnen doen vóór de fout.
+- **Opdracht 4, hint 1.** Kies eerst de regels die over straf gaan. Kies dan de regels over betalen.
+- **Opdracht 4, hint 2.** Schrijf Sams leeftijd op en zet er elke regel naast die dan geldt.
+- **Opdracht 5, hint 1.** Bekijk de regel eerst als Daan. Bekijk hem daarna als Sam.
+- **Opdracht 6, hint 1.** Zoek op de site van de organisatie onderaan bij contact of beveiliging.
+- **Opdracht 7, hint 1.** Bij a: lees precies waarvoor Daan toestemming heeft.
+- **Opdracht 7, hint 2.** Bij b: neem de webwinkel van Daan en verander één ding in het verhaal.
