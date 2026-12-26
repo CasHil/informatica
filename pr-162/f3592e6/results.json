@@ -1,0 +1,5827 @@
+{
+  "version": 3,
+  "sha": "f3592e6fb03f2985c34624ce8faae48e5ba5854c",
+  "baseSha": "9fa736a215cf0d572f989977f134d4da88b7f9cf",
+  "preview": "https://pr-162.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "What a teacher needs less often is folded",
+      "path": "/les/D1.18/",
+      "options": {},
+      "steps": [
+        "When click \"Eindtermen en voorkennis\"",
+        "Then see \"Voorkennis\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Nothing on the page says \"Eindtermen en voorkennis\"."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    },
+    {
+      "n": 2,
+      "title": "A lesson list says what each lesson teaches",
+      "path": "/domein/d/",
+      "options": {},
+      "steps": [
+        "Then see \"Je laat de computer iets herhalen zolang dat nodig is\""
+      ],
+      "before": {
+        "clip": "2-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je laat de computer iets herhalen zolang dat nodig is\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "2-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        },
+        {
+          "before": "page-1-spot-3-before.png",
+          "after": "page-1-spot-3-after.png"
+        },
+        {
+          "before": "page-1-spot-4-before.png",
+          "after": "page-1-spot-4-after.png"
+        },
+        {
+          "before": "page-1-spot-5-before.png",
+          "after": "page-1-spot-5-after.png"
+        },
+        {
+          "before": "page-1-spot-6-before.png",
+          "after": "page-1-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "B1"
+        },
+        {
+          "kind": "removed",
+          "text": "Algoritmen"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan een oplossingsrichting voor een probleem uitwerken tot een algoritme, daarbij standaardalgoritmen herkennen en gebruiken, en de correctheid en efficiëntie van digitale artefacten onderzoeken via de achterliggende algoritmen."
+        },
+        {
+          "kind": "removed",
+          "text": "B1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "B2"
+        },
+        {
+          "kind": "removed",
+          "text": "Datastructuren"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan verschillende abstracte datastructuren met elkaar vergelijken op elegantie en efficiëntie."
+        },
+        {
+          "kind": "removed",
+          "text": "B2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "B3"
+        },
+        {
+          "kind": "removed",
+          "text": "Automaten"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan eindige automaten gebruiken voor de karakterisering van bepaalde algoritmen."
+        },
+        {
+          "kind": "removed",
+          "text": "B3 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "B4"
+        },
+        {
+          "kind": "removed",
+          "text": "Grammatica's"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan grammatica's hanteren als hulpmiddel bij de beschrijving van talen."
+        },
+        {
+          "kind": "removed",
+          "text": "B4 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft stappen zo op dat een computer ze kan uitvoeren, en controleert ze."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt een getal in een rij die door elkaar staat, en telt het werk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt een getal in een lijst op volgorde, met weinig stappen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet een rij getallen op volgorde, op de manier van een computer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je sorteert op twee manieren en telt welke het minste werk doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert een snelle manier om een lange rij getallen op volgorde te zetten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je voorspelt hoeveel werk een algoritme doet als de lijst veel langer wordt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt fouten in programma's en legt uit wanneer je zeker weet dat ze kloppen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt op een kaart met veel wegen de kortste route."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je rekent uit of een algoritme bij heel veel gegevens nog op tijd klaar is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart namen op twee manieren en telt welke manier het minste werk kost."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart gegevens die bij elkaar horen zo, dat niemand hoeft te raden wat ze zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart getallen in een vorm met vertakkingen en zoekt ze daarin terug."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je kiest hoe je gegevens bewaart, en rekent uit welke keuze het minste werk kost."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je beschrijft met een tabel hoe een apparaat reageert op knoppen en munten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je tekent hoe een machine werkt, zo dat iemand anders het meteen snapt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je voorspelt of een machine ja of nee zegt tegen een rij letters."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer controleren of een automaat een rij letters goedkeurt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bepaalt of een automaat een regel aankan, en legt uit waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt met een paar vaste regels codes, en je past die regels aan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt een som op volgens vaste regels en tekent wat bij elkaar hoort."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leest regels die als route zijn getekend en schrijft ze ook in tekst op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je beschrijft met een korte regel welke woorden mogen, en Python controleert het."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ziet hoe regels en een tekening bij elkaar horen, en wanneer een automaat niet genoeg is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "B1"
+        },
+        {
+          "kind": "added",
+          "text": "Algoritmen"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan een oplossingsrichting voor een probleem uitwerken tot een algoritme, daarbij standaardalgoritmen herkennen en gebruiken, en de correctheid en efficiëntie van digitale artefacten onderzoeken via de achterliggende algoritmen."
+        },
+        {
+          "kind": "added",
+          "text": "B1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "B2"
+        },
+        {
+          "kind": "added",
+          "text": "Datastructuren"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan verschillende abstracte datastructuren met elkaar vergelijken op elegantie en efficiëntie."
+        },
+        {
+          "kind": "added",
+          "text": "B2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "B3"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan eindige automaten gebruiken voor de karakterisering van bepaalde algoritmen."
+        },
+        {
+          "kind": "added",
+          "text": "B3 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "B4"
+        },
+        {
+          "kind": "added",
+          "text": "Grammatica's"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan grammatica's hanteren als hulpmiddel bij de beschrijving van talen."
+        },
+        {
+          "kind": "added",
+          "text": "B4 bij SLO"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        },
+        {
+          "before": "page-2-spot-4-before.png",
+          "after": "page-2-spot-4-after.png"
+        },
+        {
+          "before": "page-2-spot-5-before.png",
+          "after": "page-2-spot-5-after.png"
+        },
+        {
+          "before": "page-2-spot-6-before.png",
+          "after": "page-2-spot-6-after.png"
+        },
+        {
+          "before": "page-2-spot-7-before.png",
+          "after": "page-2-spot-7-after.png"
+        },
+        {
+          "before": "page-2-spot-8-before.png",
+          "after": "page-2-spot-8-after.png"
+        },
+        {
+          "before": "page-2-spot-9-before.png",
+          "after": "page-2-spot-9-after.png"
+        },
+        {
+          "before": "page-2-spot-10-before.png",
+          "after": "page-2-spot-10-after.png"
+        },
+        {
+          "before": "page-2-spot-11-before.png",
+          "after": "page-2-spot-11-after.png"
+        },
+        {
+          "before": "page-2-spot-12-before.png",
+          "after": "page-2-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "B1"
+        },
+        {
+          "kind": "removed",
+          "text": "Algoritmen"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan een oplossingsrichting voor een probleem uitwerken tot een algoritme, daarbij standaardalgoritmen herkennen en gebruiken, en de correctheid en efficiëntie van digitale artefacten onderzoeken via de achterliggende algoritmen."
+        },
+        {
+          "kind": "removed",
+          "text": "B1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "B2"
+        },
+        {
+          "kind": "removed",
+          "text": "Datastructuren"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan verschillende abstracte datastructuren met elkaar vergelijken op elegantie en efficiëntie."
+        },
+        {
+          "kind": "removed",
+          "text": "B2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "B3"
+        },
+        {
+          "kind": "removed",
+          "text": "Automaten"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan eindige automaten gebruiken voor de karakterisering van bepaalde algoritmen."
+        },
+        {
+          "kind": "removed",
+          "text": "B3 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "B4"
+        },
+        {
+          "kind": "removed",
+          "text": "Grammatica's"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan grammatica's hanteren als hulpmiddel bij de beschrijving van talen."
+        },
+        {
+          "kind": "removed",
+          "text": "B4 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft stappen zo op dat een computer ze kan uitvoeren, en controleert ze."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt een getal in een rij die door elkaar staat, en telt het werk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt een getal in een lijst op volgorde, met weinig stappen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet een rij getallen op volgorde, op de manier van een computer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je sorteert op twee manieren en telt welke het minste werk doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert een snelle manier om een lange rij getallen op volgorde te zetten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je voorspelt hoeveel werk een algoritme doet als de lijst veel langer wordt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt fouten in programma's en legt uit wanneer je zeker weet dat ze kloppen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt op een kaart met veel wegen de kortste route."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je rekent uit of een algoritme bij heel veel gegevens nog op tijd klaar is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart namen op twee manieren en telt welke manier het minste werk kost."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart gegevens die bij elkaar horen zo, dat niemand hoeft te raden wat ze zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart getallen in een vorm met vertakkingen en zoekt ze daarin terug."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je kiest hoe je gegevens bewaart, en rekent uit welke keuze het minste werk kost."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je beschrijft met een tabel hoe een apparaat reageert op knoppen en munten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je tekent hoe een machine werkt, zo dat iemand anders het meteen snapt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je voorspelt of een machine ja of nee zegt tegen een rij letters."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer controleren of een automaat een rij letters goedkeurt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bepaalt of een automaat een regel aankan, en legt uit waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt met een paar vaste regels codes, en je past die regels aan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt een som op volgens vaste regels en tekent wat bij elkaar hoort."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leest regels die als route zijn getekend en schrijft ze ook in tekst op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je beschrijft met een korte regel welke woorden mogen, en Python controleert het."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ziet hoe regels en een tekening bij elkaar horen, en wanneer een automaat niet genoeg is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "B1"
+        },
+        {
+          "kind": "added",
+          "text": "Algoritmen"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan een oplossingsrichting voor een probleem uitwerken tot een algoritme, daarbij standaardalgoritmen herkennen en gebruiken, en de correctheid en efficiëntie van digitale artefacten onderzoeken via de achterliggende algoritmen."
+        },
+        {
+          "kind": "added",
+          "text": "B1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "B2"
+        },
+        {
+          "kind": "added",
+          "text": "Datastructuren"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan verschillende abstracte datastructuren met elkaar vergelijken op elegantie en efficiëntie."
+        },
+        {
+          "kind": "added",
+          "text": "B2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "B3"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan eindige automaten gebruiken voor de karakterisering van bepaalde algoritmen."
+        },
+        {
+          "kind": "added",
+          "text": "B3 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "B4"
+        },
+        {
+          "kind": "added",
+          "text": "Grammatica's"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan grammatica's hanteren als hulpmiddel bij de beschrijving van talen."
+        },
+        {
+          "kind": "added",
+          "text": "B4 bij SLO"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        },
+        {
+          "before": "page-3-spot-4-before.png",
+          "after": "page-3-spot-4-after.png"
+        },
+        {
+          "before": "page-3-spot-5-before.png",
+          "after": "page-3-spot-5-after.png"
+        },
+        {
+          "before": "page-3-spot-6-before.png",
+          "after": "page-3-spot-6-after.png"
+        },
+        {
+          "before": "page-3-spot-7-before.png",
+          "after": "page-3-spot-7-after.png"
+        },
+        {
+          "before": "page-3-spot-8-before.png",
+          "after": "page-3-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "C1"
+        },
+        {
+          "kind": "removed",
+          "text": "Doelstellingen"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan doelstellingen voor informatie- en gegevensverwerking onderscheiden, waaronder zoeken en bewerken."
+        },
+        {
+          "kind": "removed",
+          "text": "C1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "C2"
+        },
+        {
+          "kind": "removed",
+          "text": "Identificeren"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan informatie en gegevens identificeren in contexten, daarbij rekening houdend met de doelstelling."
+        },
+        {
+          "kind": "removed",
+          "text": "C2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "C3"
+        },
+        {
+          "kind": "removed",
+          "text": "Representeren"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan gegevens representeren in een geschikte datastructuur, daarbij rekening houdend met de doelstelling en kan daarbij verschillende representaties met elkaar vergelijken op elegantie, efficiëntie en implementeerbaarheid."
+        },
+        {
+          "kind": "removed",
+          "text": "C3 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "C4"
+        },
+        {
+          "kind": "removed",
+          "text": "Standaardrepresentaties"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan standaardrepresentaties van numerieke gegevens en media gebruiken en aan elkaar relateren."
+        },
+        {
+          "kind": "removed",
+          "text": "C4 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "C5"
+        },
+        {
+          "kind": "removed",
+          "text": "Gestructureerde data"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan een informatiebehoefte vertalen in een zoekopdracht op een verzameling gestructureerde data."
+        },
+        {
+          "kind": "removed",
+          "text": "C5 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ziet waarvoor mensen gegevens gebruiken en wanneer die een vraag beantwoorden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je haalt uit een verhaal welke gegevens erin zitten, waar ze bij horen en welke je nodig hebt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft dezelfde gegevens op verschillende manieren op en merkt wat dat uitmaakt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert kiezen welke vorm bij je gegevens past, en uitleggen waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert hoe een computer getallen opschrijft, en rekent ze zelf om."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft getallen die de computer bewaart veel korter op, en rekent ze om."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet getallen onder nul in bits en vergelijkt kommagetallen in Python op een veilige manier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt een plaatje van nullen en enen en rekent uit hoe groot een plaatje is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet geluid om in getallen en rekent uit hoe groot een opname is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt plaatjes en berichten kleiner en kiest wanneer je iets mag weggooien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart gegevens in tabellen en zoekt er zelf in op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je haalt met een paar regels precies de gegevens die je wilt uit een tabel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer gegevens op volgorde zetten en tellen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je stelt één vraag over gegevens die in verschillende tabellen staan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt van een vage vraag een zoekopdracht en controleert het antwoord."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leest gegevens uit drie soorten bestanden en kiest wat past."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "C1"
+        },
+        {
+          "kind": "added",
+          "text": "Doelstellingen"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan doelstellingen voor informatie- en gegevensverwerking onderscheiden, waaronder zoeken en bewerken."
+        },
+        {
+          "kind": "added",
+          "text": "C1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "C2"
+        },
+        {
+          "kind": "added",
+          "text": "Identificeren"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan informatie en gegevens identificeren in contexten, daarbij rekening houdend met de doelstelling."
+        },
+        {
+          "kind": "added",
+          "text": "C2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "C3"
+        },
+        {
+          "kind": "added",
+          "text": "Representeren"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan gegevens representeren in een geschikte datastructuur, daarbij rekening houdend met de doelstelling en kan daarbij verschillende representaties met elkaar vergelijken op elegantie, efficiëntie en implementeerbaarheid."
+        },
+        {
+          "kind": "added",
+          "text": "C3 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "C4"
+        },
+        {
+          "kind": "added",
+          "text": "Standaardrepresentaties"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan standaardrepresentaties van numerieke gegevens en media gebruiken en aan elkaar relateren."
+        },
+        {
+          "kind": "added",
+          "text": "C4 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "C5"
+        },
+        {
+          "kind": "added",
+          "text": "Gestructureerde data"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan een informatiebehoefte vertalen in een zoekopdracht op een verzameling gestructureerde data."
+        },
+        {
+          "kind": "added",
+          "text": "C5 bij SLO"
+        }
+      ],
+      "path": "/domein/c/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        },
+        {
+          "before": "page-4-spot-5-before.png",
+          "after": "page-4-spot-5-after.png"
+        },
+        {
+          "before": "page-4-spot-6-before.png",
+          "after": "page-4-spot-6-after.png"
+        },
+        {
+          "before": "page-4-spot-7-before.png",
+          "after": "page-4-spot-7-after.png"
+        },
+        {
+          "before": "page-4-spot-8-before.png",
+          "after": "page-4-spot-8-after.png"
+        },
+        {
+          "before": "page-4-spot-9-before.png",
+          "after": "page-4-spot-9-after.png"
+        },
+        {
+          "before": "page-4-spot-10-before.png",
+          "after": "page-4-spot-10-after.png"
+        },
+        {
+          "before": "page-4-spot-11-before.png",
+          "after": "page-4-spot-11-after.png"
+        },
+        {
+          "before": "page-4-spot-12-before.png",
+          "after": "page-4-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "C1"
+        },
+        {
+          "kind": "removed",
+          "text": "Doelstellingen"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan doelstellingen voor informatie- en gegevensverwerking onderscheiden, waaronder zoeken en bewerken."
+        },
+        {
+          "kind": "removed",
+          "text": "C1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "C2"
+        },
+        {
+          "kind": "removed",
+          "text": "Identificeren"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan informatie en gegevens identificeren in contexten, daarbij rekening houdend met de doelstelling."
+        },
+        {
+          "kind": "removed",
+          "text": "C2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "C3"
+        },
+        {
+          "kind": "removed",
+          "text": "Representeren"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan gegevens representeren in een geschikte datastructuur, daarbij rekening houdend met de doelstelling en kan daarbij verschillende representaties met elkaar vergelijken op elegantie, efficiëntie en implementeerbaarheid."
+        },
+        {
+          "kind": "removed",
+          "text": "C3 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "C4"
+        },
+        {
+          "kind": "removed",
+          "text": "Standaardrepresentaties"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan standaardrepresentaties van numerieke gegevens en media gebruiken en aan elkaar relateren."
+        },
+        {
+          "kind": "removed",
+          "text": "C4 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "C5"
+        },
+        {
+          "kind": "removed",
+          "text": "Gestructureerde data"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan een informatiebehoefte vertalen in een zoekopdracht op een verzameling gestructureerde data."
+        },
+        {
+          "kind": "removed",
+          "text": "C5 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ziet waarvoor mensen gegevens gebruiken en wanneer die een vraag beantwoorden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je haalt uit een verhaal welke gegevens erin zitten, waar ze bij horen en welke je nodig hebt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft dezelfde gegevens op verschillende manieren op en merkt wat dat uitmaakt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert kiezen welke vorm bij je gegevens past, en uitleggen waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert hoe een computer getallen opschrijft, en rekent ze zelf om."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft getallen die de computer bewaart veel korter op, en rekent ze om."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet getallen onder nul in bits en vergelijkt kommagetallen in Python op een veilige manier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt een plaatje van nullen en enen en rekent uit hoe groot een plaatje is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet geluid om in getallen en rekent uit hoe groot een opname is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt plaatjes en berichten kleiner en kiest wanneer je iets mag weggooien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart gegevens in tabellen en zoekt er zelf in op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je haalt met een paar regels precies de gegevens die je wilt uit een tabel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer gegevens op volgorde zetten en tellen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je stelt één vraag over gegevens die in verschillende tabellen staan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt van een vage vraag een zoekopdracht en controleert het antwoord."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leest gegevens uit drie soorten bestanden en kiest wat past."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "C1"
+        },
+        {
+          "kind": "added",
+          "text": "Doelstellingen"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan doelstellingen voor informatie- en gegevensverwerking onderscheiden, waaronder zoeken en bewerken."
+        },
+        {
+          "kind": "added",
+          "text": "C1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "C2"
+        },
+        {
+          "kind": "added",
+          "text": "Identificeren"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan informatie en gegevens identificeren in contexten, daarbij rekening houdend met de doelstelling."
+        },
+        {
+          "kind": "added",
+          "text": "C2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "C3"
+        },
+        {
+          "kind": "added",
+          "text": "Representeren"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan gegevens representeren in een geschikte datastructuur, daarbij rekening houdend met de doelstelling en kan daarbij verschillende representaties met elkaar vergelijken op elegantie, efficiëntie en implementeerbaarheid."
+        },
+        {
+          "kind": "added",
+          "text": "C3 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "C4"
+        },
+        {
+          "kind": "added",
+          "text": "Standaardrepresentaties"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan standaardrepresentaties van numerieke gegevens en media gebruiken en aan elkaar relateren."
+        },
+        {
+          "kind": "added",
+          "text": "C4 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "C5"
+        },
+        {
+          "kind": "added",
+          "text": "Gestructureerde data"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan een informatiebehoefte vertalen in een zoekopdracht op een verzameling gestructureerde data."
+        },
+        {
+          "kind": "added",
+          "text": "C5 bij SLO"
+        }
+      ],
+      "path": "/domein/c/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        },
+        {
+          "before": "page-5-spot-6-before.png",
+          "after": "page-5-spot-6-after.png"
+        },
+        {
+          "before": "page-5-spot-7-before.png",
+          "after": "page-5-spot-7-after.png"
+        },
+        {
+          "before": "page-5-spot-8-before.png",
+          "after": "page-5-spot-8-after.png"
+        },
+        {
+          "before": "page-5-spot-9-before.png",
+          "after": "page-5-spot-9-after.png"
+        },
+        {
+          "before": "page-5-spot-10-before.png",
+          "after": "page-5-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "D1"
+        },
+        {
+          "kind": "removed",
+          "text": "Ontwikkelen"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan, voor een gegeven doelstelling, programmacomponenten ontwikkelen in een imperatieve programmeertaal, daarbij programmeertaalconstructies gebruiken die abstractie ondersteunen, en programmacomponenten zodanig structureren dat ze door anderen gemakkelijk te begrijpen en te evalueren zijn."
+        },
+        {
+          "kind": "removed",
+          "text": "D1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "D2"
+        },
+        {
+          "kind": "removed",
+          "text": "Inspecteren en aanpassen"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan structuur en werking van gegeven programmacomponenten uitleggen, en zulke programmacomponenten aanpassen op basis van evaluatie of veranderde eisen."
+        },
+        {
+          "kind": "removed",
+          "text": "D2 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft je eerste programma, voorspelt wat het doet en herstelt fouten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat een programma iets onthouden en volgt wat er bewaard blijft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat een programma iets aan de gebruiker vragen en ermee rekenen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat Python rekenen en voorspelt zelf wat eruit komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat een programma zelf kiezen wat het doet, bijvoorbeeld wie erin mag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat een programma kiezen uit meer dan twee mogelijkheden, ook met twee eisen tegelijk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer iets herhalen zolang dat nodig is, zonder het steeds over te typen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer iets een vast aantal keer doen, met minder regels dan eerst."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt zelf een raadspel, stap voor stap, en controleert steeds of het werkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert wat je doet met regels die steeds terugkomen in je programma."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert een stukje code maken dat met steeds andere getallen werkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert waarom een programma soms niet kan vinden wat je net hebt uitgerekend."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert veel waarden onder één naam bewaren en er precies één opvragen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer een hele lijst langsgaan, om te tellen, op te tellen of te zoeken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer een woord letter voor letter bekijken en er een nieuwe tekst van maken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart gegevens zo dat je ze op naam terugvindt, zoals prijzen of cijfers."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart van veel leerlingen meerdere gegevens tegelijk en haalt eruit wat je zoekt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat een programma gegevens bewaren, zodat ze er de volgende keer nog zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je knipt een groot programma in kleine stukken die je één voor één bouwt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft een programma zo op dat een ander het snel snapt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je gebruikt kant-en-klare code van anderen en zoekt op wat die doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bedenkt zelf een programma en maakt er een plan voor."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt de basis van je eigen programma en controleert of alles klopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet iets nieuws in je programma en laat een ander tweetal het uitproberen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je controleert of je programma af is, levert het in en laat het zien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet gegevens en de functies die erbij horen samen op één plek in je programma."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat meerdere objecten samen een klus doen, zoals een team met spelers."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je speelt een functie na die zichzelf aanroept, en je weet wanneer zo'n functie handig is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je voorspelt regel voor regel wat het programma van een ander doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt stap voor stap waar een programma fout gaat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je kiest slimme voorbeelden om te controleren of je programma doet wat het moet doen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je voegt iets nieuws toe aan een programma van een ander, zonder iets stuk te maken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt je code beter zonder dat het programma iets anders gaat doen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bekijkt code van een ander en zegt wat goed is en wat beter kan."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "D1"
+        },
+        {
+          "kind": "added",
+          "text": "Ontwikkelen"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan, voor een gegeven doelstelling, programmacomponenten ontwikkelen in een imperatieve programmeertaal, daarbij programmeertaalconstructies gebruiken die abstractie ondersteunen, en programmacomponenten zodanig structureren dat ze door anderen gemakkelijk te begrijpen en te evalueren zijn."
+        },
+        {
+          "kind": "added",
+          "text": "D1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "D2"
+        },
+        {
+          "kind": "added",
+          "text": "Inspecteren en aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan structuur en werking van gegeven programmacomponenten uitleggen, en zulke programmacomponenten aanpassen op basis van evaluatie of veranderde eisen."
+        },
+        {
+          "kind": "added",
+          "text": "D2 bij SLO"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        },
+        {
+          "before": "page-6-spot-8-before.png",
+          "after": "page-6-spot-8-after.png"
+        },
+        {
+          "before": "page-6-spot-9-before.png",
+          "after": "page-6-spot-9-after.png"
+        },
+        {
+          "before": "page-6-spot-10-before.png",
+          "after": "page-6-spot-10-after.png"
+        },
+        {
+          "before": "page-6-spot-11-before.png",
+          "after": "page-6-spot-11-after.png"
+        },
+        {
+          "before": "page-6-spot-12-before.png",
+          "after": "page-6-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "D1"
+        },
+        {
+          "kind": "removed",
+          "text": "Ontwikkelen"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan, voor een gegeven doelstelling, programmacomponenten ontwikkelen in een imperatieve programmeertaal, daarbij programmeertaalconstructies gebruiken die abstractie ondersteunen, en programmacomponenten zodanig structureren dat ze door anderen gemakkelijk te begrijpen en te evalueren zijn."
+        },
+        {
+          "kind": "removed",
+          "text": "D1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "D2"
+        },
+        {
+          "kind": "removed",
+          "text": "Inspecteren en aanpassen"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan structuur en werking van gegeven programmacomponenten uitleggen, en zulke programmacomponenten aanpassen op basis van evaluatie of veranderde eisen."
+        },
+        {
+          "kind": "removed",
+          "text": "D2 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft je eerste programma, voorspelt wat het doet en herstelt fouten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat een programma iets onthouden en volgt wat er bewaard blijft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat een programma iets aan de gebruiker vragen en ermee rekenen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat Python rekenen en voorspelt zelf wat eruit komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat een programma zelf kiezen wat het doet, bijvoorbeeld wie erin mag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat een programma kiezen uit meer dan twee mogelijkheden, ook met twee eisen tegelijk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer iets herhalen zolang dat nodig is, zonder het steeds over te typen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer iets een vast aantal keer doen, met minder regels dan eerst."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt zelf een raadspel, stap voor stap, en controleert steeds of het werkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert wat je doet met regels die steeds terugkomen in je programma."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert een stukje code maken dat met steeds andere getallen werkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert waarom een programma soms niet kan vinden wat je net hebt uitgerekend."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert veel waarden onder één naam bewaren en er precies één opvragen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer een hele lijst langsgaan, om te tellen, op te tellen of te zoeken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer een woord letter voor letter bekijken en er een nieuwe tekst van maken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart gegevens zo dat je ze op naam terugvindt, zoals prijzen of cijfers."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart van veel leerlingen meerdere gegevens tegelijk en haalt eruit wat je zoekt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat een programma gegevens bewaren, zodat ze er de volgende keer nog zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je knipt een groot programma in kleine stukken die je één voor één bouwt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft een programma zo op dat een ander het snel snapt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je gebruikt kant-en-klare code van anderen en zoekt op wat die doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bedenkt zelf een programma en maakt er een plan voor."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt de basis van je eigen programma en controleert of alles klopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet iets nieuws in je programma en laat een ander tweetal het uitproberen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je controleert of je programma af is, levert het in en laat het zien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet gegevens en de functies die erbij horen samen op één plek in je programma."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat meerdere objecten samen een klus doen, zoals een team met spelers."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je speelt een functie na die zichzelf aanroept, en je weet wanneer zo'n functie handig is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je voorspelt regel voor regel wat het programma van een ander doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt stap voor stap waar een programma fout gaat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je kiest slimme voorbeelden om te controleren of je programma doet wat het moet doen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je voegt iets nieuws toe aan een programma van een ander, zonder iets stuk te maken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt je code beter zonder dat het programma iets anders gaat doen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bekijkt code van een ander en zegt wat goed is en wat beter kan."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "D1"
+        },
+        {
+          "kind": "added",
+          "text": "Ontwikkelen"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan, voor een gegeven doelstelling, programmacomponenten ontwikkelen in een imperatieve programmeertaal, daarbij programmeertaalconstructies gebruiken die abstractie ondersteunen, en programmacomponenten zodanig structureren dat ze door anderen gemakkelijk te begrijpen en te evalueren zijn."
+        },
+        {
+          "kind": "added",
+          "text": "D1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "D2"
+        },
+        {
+          "kind": "added",
+          "text": "Inspecteren en aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan structuur en werking van gegeven programmacomponenten uitleggen, en zulke programmacomponenten aanpassen op basis van evaluatie of veranderde eisen."
+        },
+        {
+          "kind": "added",
+          "text": "D2 bij SLO"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "E1"
+        },
+        {
+          "kind": "removed",
+          "text": "Decompositie"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan de structuur en werking van digitale artefacten uitleggen aan de hand van architectuurelementen, dat wil zeggen in termen van de niveaulagen fysiek, logisch en toepassingen, en in termen van de componenten in deze lagen en hun onderlinge interactie."
+        },
+        {
+          "kind": "removed",
+          "text": "E1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "E2"
+        },
+        {
+          "kind": "removed",
+          "text": "Security"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan enkele security-bedreigingen en veelgebruikte technische maatregelen benoemen en relateren aan architectuurelementen."
+        },
+        {
+          "kind": "removed",
+          "text": "E2 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt wat er onder je apps zit en wat er verandert bij een update."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een computer rekent en waar hij getallen bewaart."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een computer zelf een programma uitvoert, stap voor stap."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een computer veel programma's tegelijk aankan en wie dat regelt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe jouw Python-code verandert in opdrachten die de processor kan uitvoeren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een bericht van jouw telefoon bij een andere telefoon komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een pakketje op internet de juiste computer vindt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt wat je browser en een website tegen elkaar zeggen als je een pagina opent."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet de onderdelen van een app in lagen en zoekt waar een storing zit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt wat er mis kan gaan met gegevens en waar de zwakke plek zit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt berichten onleesbaar voor anderen en ontdekt wat het slotje in je browser doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een site je wachtwoord controleert en wat je tegen gevaren doet."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "E1"
+        },
+        {
+          "kind": "added",
+          "text": "Decompositie"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan de structuur en werking van digitale artefacten uitleggen aan de hand van architectuurelementen, dat wil zeggen in termen van de niveaulagen fysiek, logisch en toepassingen, en in termen van de componenten in deze lagen en hun onderlinge interactie."
+        },
+        {
+          "kind": "added",
+          "text": "E1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "E2"
+        },
+        {
+          "kind": "added",
+          "text": "Security"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan enkele security-bedreigingen en veelgebruikte technische maatregelen benoemen en relateren aan architectuurelementen."
+        },
+        {
+          "kind": "added",
+          "text": "E2 bij SLO"
+        }
+      ],
+      "path": "/domein/e/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        },
+        {
+          "before": "page-8-spot-5-before.png",
+          "after": "page-8-spot-5-after.png"
+        },
+        {
+          "before": "page-8-spot-6-before.png",
+          "after": "page-8-spot-6-after.png"
+        },
+        {
+          "before": "page-8-spot-7-before.png",
+          "after": "page-8-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "E1"
+        },
+        {
+          "kind": "removed",
+          "text": "Decompositie"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan de structuur en werking van digitale artefacten uitleggen aan de hand van architectuurelementen, dat wil zeggen in termen van de niveaulagen fysiek, logisch en toepassingen, en in termen van de componenten in deze lagen en hun onderlinge interactie."
+        },
+        {
+          "kind": "removed",
+          "text": "E1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "E2"
+        },
+        {
+          "kind": "removed",
+          "text": "Security"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan enkele security-bedreigingen en veelgebruikte technische maatregelen benoemen en relateren aan architectuurelementen."
+        },
+        {
+          "kind": "removed",
+          "text": "E2 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt wat er onder je apps zit en wat er verandert bij een update."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een computer rekent en waar hij getallen bewaart."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een computer zelf een programma uitvoert, stap voor stap."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een computer veel programma's tegelijk aankan en wie dat regelt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe jouw Python-code verandert in opdrachten die de processor kan uitvoeren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een bericht van jouw telefoon bij een andere telefoon komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een pakketje op internet de juiste computer vindt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt wat je browser en een website tegen elkaar zeggen als je een pagina opent."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet de onderdelen van een app in lagen en zoekt waar een storing zit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt wat er mis kan gaan met gegevens en waar de zwakke plek zit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt berichten onleesbaar voor anderen en ontdekt wat het slotje in je browser doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een site je wachtwoord controleert en wat je tegen gevaren doet."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "E1"
+        },
+        {
+          "kind": "added",
+          "text": "Decompositie"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan de structuur en werking van digitale artefacten uitleggen aan de hand van architectuurelementen, dat wil zeggen in termen van de niveaulagen fysiek, logisch en toepassingen, en in termen van de componenten in deze lagen en hun onderlinge interactie."
+        },
+        {
+          "kind": "added",
+          "text": "E1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "E2"
+        },
+        {
+          "kind": "added",
+          "text": "Security"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan enkele security-bedreigingen en veelgebruikte technische maatregelen benoemen en relateren aan architectuurelementen."
+        },
+        {
+          "kind": "added",
+          "text": "E2 bij SLO"
+        }
+      ],
+      "path": "/domein/e/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "F1"
+        },
+        {
+          "kind": "removed",
+          "text": "Usability"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan gebruikersinterfaces van digitale artefacten evalueren aan de hand van heuristieken, en vuistregels van goed ontwerp met betrekking tot interfaces toepassen bij ontwerp en ontwikkeling van digitale artefacten."
+        },
+        {
+          "kind": "removed",
+          "text": "F1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "F2"
+        },
+        {
+          "kind": "removed",
+          "text": "Maatschappelijke aspecten"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan de invloed van digitale artefacten op sociale interactie en persoonlijke levenssfeer herkennen en in historisch perspectief plaatsen."
+        },
+        {
+          "kind": "removed",
+          "text": "F2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "F3"
+        },
+        {
+          "kind": "removed",
+          "text": "Privacy"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan redeneren over de gevolgen van de veranderende mogelijkheden van digitale artefacten op de persoonlijke vrijheid."
+        },
+        {
+          "kind": "removed",
+          "text": "F3 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "F4"
+        },
+        {
+          "kind": "removed",
+          "text": "Security"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan enkele security-bedreigingen en veelgebruikte socio-technische maatregelen benoemen en deze relateren aan sociale en menselijke factoren."
+        },
+        {
+          "kind": "removed",
+          "text": "F4 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ziet waarom een app of ding lastig is, en zegt precies wat er misgaat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt bij een probleem in een app de regel voor goed ontwerp die niet gevolgd is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt problemen in een app, bepaalt hoe erg ze zijn en bedenkt een betere versie."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je vergelijkt brief, telefoon, chat en andere middelen, en ziet wat ze met ons contact doen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ziet hoe een app kiest wat jij te zien krijgt, en zegt wat je daarvan vindt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert wat iemand uit jouw gegevens kan halen, en hoe zeker dat is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert wat je van een bedrijf kunt eisen als het gegevens over jou heeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert uitleggen wat jij kiest bij een lastige keuze, en waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert nepberichten herkennen en weet wat je dan veilig doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert afspraken maken waarmee een club haar account veilig houdt."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "F1"
+        },
+        {
+          "kind": "added",
+          "text": "Usability"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan gebruikersinterfaces van digitale artefacten evalueren aan de hand van heuristieken, en vuistregels van goed ontwerp met betrekking tot interfaces toepassen bij ontwerp en ontwikkeling van digitale artefacten."
+        },
+        {
+          "kind": "added",
+          "text": "F1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "F2"
+        },
+        {
+          "kind": "added",
+          "text": "Maatschappelijke aspecten"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan de invloed van digitale artefacten op sociale interactie en persoonlijke levenssfeer herkennen en in historisch perspectief plaatsen."
+        },
+        {
+          "kind": "added",
+          "text": "F2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "F3"
+        },
+        {
+          "kind": "added",
+          "text": "Privacy"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan redeneren over de gevolgen van de veranderende mogelijkheden van digitale artefacten op de persoonlijke vrijheid."
+        },
+        {
+          "kind": "added",
+          "text": "F3 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "F4"
+        },
+        {
+          "kind": "added",
+          "text": "Security"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan enkele security-bedreigingen en veelgebruikte socio-technische maatregelen benoemen en deze relateren aan sociale en menselijke factoren."
+        },
+        {
+          "kind": "added",
+          "text": "F4 bij SLO"
+        }
+      ],
+      "path": "/domein/f/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        },
+        {
+          "before": "page-10-spot-9-before.png",
+          "after": "page-10-spot-9-after.png"
+        },
+        {
+          "before": "page-10-spot-10-before.png",
+          "after": "page-10-spot-10-after.png"
+        },
+        {
+          "before": "page-10-spot-11-before.png",
+          "after": "page-10-spot-11-after.png"
+        },
+        {
+          "before": "page-10-spot-12-before.png",
+          "after": "page-10-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "F1"
+        },
+        {
+          "kind": "removed",
+          "text": "Usability"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan gebruikersinterfaces van digitale artefacten evalueren aan de hand van heuristieken, en vuistregels van goed ontwerp met betrekking tot interfaces toepassen bij ontwerp en ontwikkeling van digitale artefacten."
+        },
+        {
+          "kind": "removed",
+          "text": "F1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "F2"
+        },
+        {
+          "kind": "removed",
+          "text": "Maatschappelijke aspecten"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan de invloed van digitale artefacten op sociale interactie en persoonlijke levenssfeer herkennen en in historisch perspectief plaatsen."
+        },
+        {
+          "kind": "removed",
+          "text": "F2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "F3"
+        },
+        {
+          "kind": "removed",
+          "text": "Privacy"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan redeneren over de gevolgen van de veranderende mogelijkheden van digitale artefacten op de persoonlijke vrijheid."
+        },
+        {
+          "kind": "removed",
+          "text": "F3 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "F4"
+        },
+        {
+          "kind": "removed",
+          "text": "Security"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan enkele security-bedreigingen en veelgebruikte socio-technische maatregelen benoemen en deze relateren aan sociale en menselijke factoren."
+        },
+        {
+          "kind": "removed",
+          "text": "F4 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ziet waarom een app of ding lastig is, en zegt precies wat er misgaat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt bij een probleem in een app de regel voor goed ontwerp die niet gevolgd is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt problemen in een app, bepaalt hoe erg ze zijn en bedenkt een betere versie."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je vergelijkt brief, telefoon, chat en andere middelen, en ziet wat ze met ons contact doen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ziet hoe een app kiest wat jij te zien krijgt, en zegt wat je daarvan vindt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert wat iemand uit jouw gegevens kan halen, en hoe zeker dat is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert wat je van een bedrijf kunt eisen als het gegevens over jou heeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert uitleggen wat jij kiest bij een lastige keuze, en waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert nepberichten herkennen en weet wat je dan veilig doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert afspraken maken waarmee een club haar account veilig houdt."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "F1"
+        },
+        {
+          "kind": "added",
+          "text": "Usability"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan gebruikersinterfaces van digitale artefacten evalueren aan de hand van heuristieken, en vuistregels van goed ontwerp met betrekking tot interfaces toepassen bij ontwerp en ontwikkeling van digitale artefacten."
+        },
+        {
+          "kind": "added",
+          "text": "F1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "F2"
+        },
+        {
+          "kind": "added",
+          "text": "Maatschappelijke aspecten"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan de invloed van digitale artefacten op sociale interactie en persoonlijke levenssfeer herkennen en in historisch perspectief plaatsen."
+        },
+        {
+          "kind": "added",
+          "text": "F2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "F3"
+        },
+        {
+          "kind": "added",
+          "text": "Privacy"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan redeneren over de gevolgen van de veranderende mogelijkheden van digitale artefacten op de persoonlijke vrijheid."
+        },
+        {
+          "kind": "added",
+          "text": "F3 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "F4"
+        },
+        {
+          "kind": "added",
+          "text": "Security"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan enkele security-bedreigingen en veelgebruikte socio-technische maatregelen benoemen en deze relateren aan sociale en menselijke factoren."
+        },
+        {
+          "kind": "added",
+          "text": "F4 bij SLO"
+        }
+      ],
+      "path": "/domein/f/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        },
+        {
+          "before": "page-11-spot-8-before.png",
+          "after": "page-11-spot-8-after.png"
+        },
+        {
+          "before": "page-11-spot-9-before.png",
+          "after": "page-11-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "G1"
+        },
+        {
+          "kind": "removed",
+          "text": "Complexiteit van algoritmen"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan (havo:) van gegeven algoritmen de complexiteit vergelijken, en kan klassieke 'moeilijke' problemen herkennen en benoemen."
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan (vwo:) het verschil tussen exponentiële en polynomiale complexiteit uitleggen, kan algoritmen op basis hiervan onderscheiden, en kan klassieke 'moeilijke' problemen herkennen en benoemen."
+        },
+        {
+          "kind": "removed",
+          "text": "G1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "G2"
+        },
+        {
+          "kind": "removed",
+          "text": "Berekenbaarheid"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan berekeningen op verschillende abstractieniveaus karakteriseren en relateren, en kan klassieke onberekenbare problemen herkennen en benoemen."
+        },
+        {
+          "kind": "removed",
+          "text": "G2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "G3"
+        },
+        {
+          "kind": "removed",
+          "text": "Logica"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan eigenschappen van digitale artefacten uitdrukken in logische formules."
+        },
+        {
+          "kind": "removed",
+          "text": "G3 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je rekent uit hoeveel werk een computer doet als de invoer groter wordt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je rekent van tevoren uit welk algoritme het snelst is bij veel gegevens."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je telt alle mogelijke rondreizen en rekent uit of een computer ze kan proberen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je kijkt na of een oplossing mag en telt hoeveel oplossingen er kunnen zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je vindt snel een goede oplossing, ook als alles proberen te lang duurt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je speelt zelf een heel simpele computer en volgt zijn regels stap voor stap."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bedenkt zelf regels voor een simpele computer en test of ze kloppen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je onderzoekt of een programma van elk ander programma kan zeggen of het ooit stopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je meet hoe lang een computer zoekt en voorspelt hoe lang grotere gevallen duren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je geeft advies: kan een computer dit, hoe lang duurt het, en wat weet je niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert waarom sommige puzzels voor een computer veel lastiger zijn dan andere."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft regels zo precies op dat je de fout in een programma vindt."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "G1"
+        },
+        {
+          "kind": "added",
+          "text": "Complexiteit van algoritmen"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan (havo:) van gegeven algoritmen de complexiteit vergelijken, en kan klassieke 'moeilijke' problemen herkennen en benoemen."
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan (vwo:) het verschil tussen exponentiële en polynomiale complexiteit uitleggen, kan algoritmen op basis hiervan onderscheiden, en kan klassieke 'moeilijke' problemen herkennen en benoemen."
+        },
+        {
+          "kind": "added",
+          "text": "G1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "G2"
+        },
+        {
+          "kind": "added",
+          "text": "Berekenbaarheid"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan berekeningen op verschillende abstractieniveaus karakteriseren en relateren, en kan klassieke onberekenbare problemen herkennen en benoemen."
+        },
+        {
+          "kind": "added",
+          "text": "G2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "G3"
+        },
+        {
+          "kind": "added",
+          "text": "Logica"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan eigenschappen van digitale artefacten uitdrukken in logische formules."
+        },
+        {
+          "kind": "added",
+          "text": "G3 bij SLO"
+        }
+      ],
+      "path": "/domein/g/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "G1"
+        },
+        {
+          "kind": "removed",
+          "text": "Complexiteit van algoritmen"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan (havo:) van gegeven algoritmen de complexiteit vergelijken, en kan klassieke 'moeilijke' problemen herkennen en benoemen."
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan (vwo:) het verschil tussen exponentiële en polynomiale complexiteit uitleggen, kan algoritmen op basis hiervan onderscheiden, en kan klassieke 'moeilijke' problemen herkennen en benoemen."
+        },
+        {
+          "kind": "removed",
+          "text": "G1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "G2"
+        },
+        {
+          "kind": "removed",
+          "text": "Berekenbaarheid"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan berekeningen op verschillende abstractieniveaus karakteriseren en relateren, en kan klassieke onberekenbare problemen herkennen en benoemen."
+        },
+        {
+          "kind": "removed",
+          "text": "G2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "G3"
+        },
+        {
+          "kind": "removed",
+          "text": "Logica"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan eigenschappen van digitale artefacten uitdrukken in logische formules."
+        },
+        {
+          "kind": "removed",
+          "text": "G3 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je rekent uit hoeveel werk een computer doet als de invoer groter wordt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je rekent van tevoren uit welk algoritme het snelst is bij veel gegevens."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je telt alle mogelijke rondreizen en rekent uit of een computer ze kan proberen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je kijkt na of een oplossing mag en telt hoeveel oplossingen er kunnen zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je vindt snel een goede oplossing, ook als alles proberen te lang duurt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je speelt zelf een heel simpele computer en volgt zijn regels stap voor stap."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bedenkt zelf regels voor een simpele computer en test of ze kloppen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je onderzoekt of een programma van elk ander programma kan zeggen of het ooit stopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je meet hoe lang een computer zoekt en voorspelt hoe lang grotere gevallen duren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je geeft advies: kan een computer dit, hoe lang duurt het, en wat weet je niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert waarom sommige puzzels voor een computer veel lastiger zijn dan andere."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft regels zo precies op dat je de fout in een programma vindt."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "G1"
+        },
+        {
+          "kind": "added",
+          "text": "Complexiteit van algoritmen"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan (havo:) van gegeven algoritmen de complexiteit vergelijken, en kan klassieke 'moeilijke' problemen herkennen en benoemen."
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan (vwo:) het verschil tussen exponentiële en polynomiale complexiteit uitleggen, kan algoritmen op basis hiervan onderscheiden, en kan klassieke 'moeilijke' problemen herkennen en benoemen."
+        },
+        {
+          "kind": "added",
+          "text": "G1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "G2"
+        },
+        {
+          "kind": "added",
+          "text": "Berekenbaarheid"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan berekeningen op verschillende abstractieniveaus karakteriseren en relateren, en kan klassieke onberekenbare problemen herkennen en benoemen."
+        },
+        {
+          "kind": "added",
+          "text": "G2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "G3"
+        },
+        {
+          "kind": "added",
+          "text": "Logica"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan eigenschappen van digitale artefacten uitdrukken in logische formules."
+        },
+        {
+          "kind": "added",
+          "text": "G3 bij SLO"
+        }
+      ],
+      "path": "/domein/g/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "H1"
+        },
+        {
+          "kind": "removed",
+          "text": "Informatiemodellering"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan een informatiemodel opstellen voor een eenvoudige praktische situatie en aan de hand hiervan een database definiëren."
+        },
+        {
+          "kind": "removed",
+          "text": "H1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "H2"
+        },
+        {
+          "kind": "removed",
+          "text": "Databaseparadigma's"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan naast het relationele paradigma ten minste één ander databaseparadigma beschrijven en kan voor een concrete toepassing de geschiktheid van de betreffende paradigma's afwegen."
+        },
+        {
+          "kind": "removed",
+          "text": "H2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "H3"
+        },
+        {
+          "kind": "removed",
+          "text": "Linked data"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan in een toepassing data uit verschillende databases (databronnen) met elkaar in verband brengen."
+        },
+        {
+          "kind": "removed",
+          "text": "H3 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt in een verhaal wat je moet bewaren en hoe dat bij elkaar hoort."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je tekent wat een database moet bewaren, zo dat iedereen het hetzelfde leest."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt van een tekening de tabellen waar een database mee werkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt wat er misgaat met een lange lijst en hoe je hem beter opzet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet tabellen van papier in een database op de computer en controleert of alles klopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zorgt dat er geen onzin in je database kan komen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart gegevens op twee nieuwe manieren, naast de tabel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert kiezen hoe je gegevens het best bewaart, en uitleggen waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontwerpt en bouwt een database die de vragen van zijn gebruikers kan beantwoorden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontwerpt en bouwt zelf een database en legt uit waarom je hem zo maakt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft feiten zo op dat een computer gegevens van verschillende plekken kan samenvoegen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je stelt één vraag aan gegevens die op verschillende plekken staan."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "H1"
+        },
+        {
+          "kind": "added",
+          "text": "Informatiemodellering"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan een informatiemodel opstellen voor een eenvoudige praktische situatie en aan de hand hiervan een database definiëren."
+        },
+        {
+          "kind": "added",
+          "text": "H1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "H2"
+        },
+        {
+          "kind": "added",
+          "text": "Databaseparadigma's"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan naast het relationele paradigma ten minste één ander databaseparadigma beschrijven en kan voor een concrete toepassing de geschiktheid van de betreffende paradigma's afwegen."
+        },
+        {
+          "kind": "added",
+          "text": "H2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "H3"
+        },
+        {
+          "kind": "added",
+          "text": "Linked data"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan in een toepassing data uit verschillende databases (databronnen) met elkaar in verband brengen."
+        },
+        {
+          "kind": "added",
+          "text": "H3 bij SLO"
+        }
+      ],
+      "path": "/domein/h/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "H1"
+        },
+        {
+          "kind": "removed",
+          "text": "Informatiemodellering"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan een informatiemodel opstellen voor een eenvoudige praktische situatie en aan de hand hiervan een database definiëren."
+        },
+        {
+          "kind": "removed",
+          "text": "H1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "H2"
+        },
+        {
+          "kind": "removed",
+          "text": "Databaseparadigma's"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan naast het relationele paradigma ten minste één ander databaseparadigma beschrijven en kan voor een concrete toepassing de geschiktheid van de betreffende paradigma's afwegen."
+        },
+        {
+          "kind": "removed",
+          "text": "H2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "H3"
+        },
+        {
+          "kind": "removed",
+          "text": "Linked data"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan in een toepassing data uit verschillende databases (databronnen) met elkaar in verband brengen."
+        },
+        {
+          "kind": "removed",
+          "text": "H3 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt in een verhaal wat je moet bewaren en hoe dat bij elkaar hoort."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je tekent wat een database moet bewaren, zo dat iedereen het hetzelfde leest."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt van een tekening de tabellen waar een database mee werkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt wat er misgaat met een lange lijst en hoe je hem beter opzet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zet tabellen van papier in een database op de computer en controleert of alles klopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zorgt dat er geen onzin in je database kan komen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bewaart gegevens op twee nieuwe manieren, naast de tabel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert kiezen hoe je gegevens het best bewaart, en uitleggen waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontwerpt en bouwt een database die de vragen van zijn gebruikers kan beantwoorden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontwerpt en bouwt zelf een database en legt uit waarom je hem zo maakt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je schrijft feiten zo op dat een computer gegevens van verschillende plekken kan samenvoegen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je stelt één vraag aan gegevens die op verschillende plekken staan."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "H1"
+        },
+        {
+          "kind": "added",
+          "text": "Informatiemodellering"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan een informatiemodel opstellen voor een eenvoudige praktische situatie en aan de hand hiervan een database definiëren."
+        },
+        {
+          "kind": "added",
+          "text": "H1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "H2"
+        },
+        {
+          "kind": "added",
+          "text": "Databaseparadigma's"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan naast het relationele paradigma ten minste één ander databaseparadigma beschrijven en kan voor een concrete toepassing de geschiktheid van de betreffende paradigma's afwegen."
+        },
+        {
+          "kind": "added",
+          "text": "H2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "H3"
+        },
+        {
+          "kind": "added",
+          "text": "Linked data"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan in een toepassing data uit verschillende databases (databronnen) met elkaar in verband brengen."
+        },
+        {
+          "kind": "added",
+          "text": "H3 bij SLO"
+        }
+      ],
+      "path": "/domein/h/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "I1"
+        },
+        {
+          "kind": "removed",
+          "text": "Intelligent gedrag"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan de processen die nodig zijn voor intelligent gedrag beschrijven en kan analyseren hoe deze processen in de informatica ingezet kunnen worden bij het ontwikkelen van digitale artefacten."
+        },
+        {
+          "kind": "removed",
+          "text": "I1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "I2"
+        },
+        {
+          "kind": "removed",
+          "text": "Kenmerken cognitive computing"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan de belangrijkste kenmerken van cognitive computing-systemen uitleggen, het verschil met traditionele digitale artefacten aangeven en kan van een probleem aangeven of de oplossing ervan zich leent voor een cognitive computing-aanpak."
+        },
+        {
+          "kind": "removed",
+          "text": "I2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "I3"
+        },
+        {
+          "kind": "removed",
+          "text": "Toepassen van cognitive computing"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan een eenvoudige toepassing realiseren met één of meer van de methodes en technologieën uit de cognitive computing."
+        },
+        {
+          "kind": "removed",
+          "text": "I3 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt wanneer je een computer intelligent noemt, en wanneer niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt welke stappen een slim systeem zet voordat het iets doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een computer zelf spam kan leren herkennen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt een lijn waarmee je een cijfer kunt voorspellen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je rekent zelf met een klein netwerk dat aan of uit kiest."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ziet hoe een computer van voorbeelden leert en hoe je controleert of dat goed ging."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een chatbot aan zijn zinnen komt en waarom hij soms onzin schrijft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert kiezen wanneer een computer iets mag doen en wanneer een mens moet beslissen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer twee letters herkennen aan je eigen tekeningen en controleert of dat lukt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt zelf een programma dat van voorbeelden leert, en onderzoekt hoe goed het is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert hoe een computer door te proberen een goede keuze leert maken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer stap voor stap een betere lijn zoeken, zoals een model dat leert."
+        },
+        {
+          "kind": "added",
+          "text": "vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "I1"
+        },
+        {
+          "kind": "added",
+          "text": "Intelligent gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan de processen die nodig zijn voor intelligent gedrag beschrijven en kan analyseren hoe deze processen in de informatica ingezet kunnen worden bij het ontwikkelen van digitale artefacten."
+        },
+        {
+          "kind": "added",
+          "text": "I1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "I2"
+        },
+        {
+          "kind": "added",
+          "text": "Kenmerken cognitive computing"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan de belangrijkste kenmerken van cognitive computing-systemen uitleggen, het verschil met traditionele digitale artefacten aangeven en kan van een probleem aangeven of de oplossing ervan zich leent voor een cognitive computing-aanpak."
+        },
+        {
+          "kind": "added",
+          "text": "I2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "I3"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen van cognitive computing"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan een eenvoudige toepassing realiseren met één of meer van de methodes en technologieën uit de cognitive computing."
+        },
+        {
+          "kind": "added",
+          "text": "I3 bij SLO"
+        }
+      ],
+      "path": "/domein/i/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "I1"
+        },
+        {
+          "kind": "removed",
+          "text": "Intelligent gedrag"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan de processen die nodig zijn voor intelligent gedrag beschrijven en kan analyseren hoe deze processen in de informatica ingezet kunnen worden bij het ontwikkelen van digitale artefacten."
+        },
+        {
+          "kind": "removed",
+          "text": "I1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "I2"
+        },
+        {
+          "kind": "removed",
+          "text": "Kenmerken cognitive computing"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan de belangrijkste kenmerken van cognitive computing-systemen uitleggen, het verschil met traditionele digitale artefacten aangeven en kan van een probleem aangeven of de oplossing ervan zich leent voor een cognitive computing-aanpak."
+        },
+        {
+          "kind": "removed",
+          "text": "I2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "I3"
+        },
+        {
+          "kind": "removed",
+          "text": "Toepassen van cognitive computing"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan een eenvoudige toepassing realiseren met één of meer van de methodes en technologieën uit de cognitive computing."
+        },
+        {
+          "kind": "removed",
+          "text": "I3 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt wanneer je een computer intelligent noemt, en wanneer niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt welke stappen een slim systeem zet voordat het iets doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een computer zelf spam kan leren herkennen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt een lijn waarmee je een cijfer kunt voorspellen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je rekent zelf met een klein netwerk dat aan of uit kiest."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ziet hoe een computer van voorbeelden leert en hoe je controleert of dat goed ging."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontdekt hoe een chatbot aan zijn zinnen komt en waarom hij soms onzin schrijft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert kiezen wanneer een computer iets mag doen en wanneer een mens moet beslissen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer twee letters herkennen aan je eigen tekeningen en controleert of dat lukt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt zelf een programma dat van voorbeelden leert, en onderzoekt hoe goed het is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert hoe een computer door te proberen een goede keuze leert maken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de computer stap voor stap een betere lijn zoeken, zoals een model dat leert."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "I1"
+        },
+        {
+          "kind": "added",
+          "text": "Intelligent gedrag"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan de processen die nodig zijn voor intelligent gedrag beschrijven en kan analyseren hoe deze processen in de informatica ingezet kunnen worden bij het ontwikkelen van digitale artefacten."
+        },
+        {
+          "kind": "added",
+          "text": "I1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "I2"
+        },
+        {
+          "kind": "added",
+          "text": "Kenmerken cognitive computing"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan de belangrijkste kenmerken van cognitive computing-systemen uitleggen, het verschil met traditionele digitale artefacten aangeven en kan van een probleem aangeven of de oplossing ervan zich leent voor een cognitive computing-aanpak."
+        },
+        {
+          "kind": "added",
+          "text": "I2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "I3"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen van cognitive computing"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan een eenvoudige toepassing realiseren met één of meer van de methodes en technologieën uit de cognitive computing."
+        },
+        {
+          "kind": "added",
+          "text": "I3 bij SLO"
+        }
+      ],
+      "path": "/domein/i/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "J1"
+        },
+        {
+          "kind": "removed",
+          "text": "Alternatief programmeerparadigma"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan van minimaal één extra programmeerparadigma de kenmerken beschrijven en kan programma's volgens dat paradigma ontwikkelen en evalueren."
+        },
+        {
+          "kind": "removed",
+          "text": "J1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "J2"
+        },
+        {
+          "kind": "removed",
+          "text": "Keuze van een programmeerparadigma"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan voor een gegeven probleem een afweging maken tussen paradigma's voor het oplossen ervan."
+        },
+        {
+          "kind": "removed",
+          "text": "J2 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je lost dezelfde opdracht in Python op twee heel verschillende manieren op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert functies schrijven waarvan je precies weet wat ze doen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je werkt met een hele lijst in één regel, zonder zelf een lus te schrijven."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert een nieuwe manier om iets te herhalen, zonder lus."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert een nieuwe manier om gegevens in een programma te bewaren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert slim omgaan met code die bijna hetzelfde is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je vergelijkt drie programma's die hetzelfde doen, maar anders zijn opgebouwd."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je kiest welke manier van programmeren bij een probleem past, en legt uit waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt een programma om naar een andere stijl en controleert of het nog klopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt zelf een programma en legt uit waarom je het zo hebt aangepakt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert een heel andere manier om een computer vragen te laten beantwoorden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt reeksen zonder einde en functies die zelf weer functies maken."
+        },
+        {
+          "kind": "added",
+          "text": "vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "J1"
+        },
+        {
+          "kind": "added",
+          "text": "Alternatief programmeerparadigma"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan van minimaal één extra programmeerparadigma de kenmerken beschrijven en kan programma's volgens dat paradigma ontwikkelen en evalueren."
+        },
+        {
+          "kind": "added",
+          "text": "J1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "J2"
+        },
+        {
+          "kind": "added",
+          "text": "Keuze van een programmeerparadigma"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan voor een gegeven probleem een afweging maken tussen paradigma's voor het oplossen ervan."
+        },
+        {
+          "kind": "added",
+          "text": "J2 bij SLO"
+        }
+      ],
+      "path": "/domein/j/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "J1"
+        },
+        {
+          "kind": "removed",
+          "text": "Alternatief programmeerparadigma"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan van minimaal één extra programmeerparadigma de kenmerken beschrijven en kan programma's volgens dat paradigma ontwikkelen en evalueren."
+        },
+        {
+          "kind": "removed",
+          "text": "J1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "J2"
+        },
+        {
+          "kind": "removed",
+          "text": "Keuze van een programmeerparadigma"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan voor een gegeven probleem een afweging maken tussen paradigma's voor het oplossen ervan."
+        },
+        {
+          "kind": "removed",
+          "text": "J2 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je lost dezelfde opdracht in Python op twee heel verschillende manieren op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert functies schrijven waarvan je precies weet wat ze doen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je werkt met een hele lijst in één regel, zonder zelf een lus te schrijven."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert een nieuwe manier om iets te herhalen, zonder lus."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert een nieuwe manier om gegevens in een programma te bewaren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert slim omgaan met code die bijna hetzelfde is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je vergelijkt drie programma's die hetzelfde doen, maar anders zijn opgebouwd."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je kiest welke manier van programmeren bij een probleem past, en legt uit waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt een programma om naar een andere stijl en controleert of het nog klopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je bouwt zelf een programma en legt uit waarom je het zo hebt aangepakt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert een heel andere manier om een computer vragen te laten beantwoorden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je maakt reeksen zonder einde en functies die zelf weer functies maken."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "J1"
+        },
+        {
+          "kind": "added",
+          "text": "Alternatief programmeerparadigma"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan van minimaal één extra programmeerparadigma de kenmerken beschrijven en kan programma's volgens dat paradigma ontwikkelen en evalueren."
+        },
+        {
+          "kind": "added",
+          "text": "J1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "J2"
+        },
+        {
+          "kind": "added",
+          "text": "Keuze van een programmeerparadigma"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan voor een gegeven probleem een afweging maken tussen paradigma's voor het oplossen ervan."
+        },
+        {
+          "kind": "added",
+          "text": "J2 bij SLO"
+        }
+      ],
+      "path": "/domein/j/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "K1"
+        },
+        {
+          "kind": "removed",
+          "text": "Booleaanse algebra"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan rekenen met formules in Booleaanse algebra."
+        },
+        {
+          "kind": "removed",
+          "text": "K1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "K2"
+        },
+        {
+          "kind": "removed",
+          "text": "Digitale schakelingen"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan eenvoudige digitale schakelingen op bit-niveau construeren."
+        },
+        {
+          "kind": "removed",
+          "text": "K2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "K3"
+        },
+        {
+          "kind": "removed",
+          "text": "Machinetaal"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan een eenvoudig programma in machinetaal schrijven aan de hand van de beschrijving van een instructieset-architectuur."
+        },
+        {
+          "kind": "removed",
+          "text": "K3 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "K4"
+        },
+        {
+          "kind": "removed",
+          "text": "Variatie in computerarchitectuur"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan variatie in computerarchitectuur verklaren in termen van technologische ontwikkelingen en toepassingsdomeinen."
+        },
+        {
+          "kind": "removed",
+          "text": "K4 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je rekent met 1 en 0 en zet alle mogelijkheden in een tabel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je vindt formules die hetzelfde doen, en je schrijft een formule korter."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert hoe een chip AND, OR en NOT doet, en je tekent dat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ziet hoe een processor met poorten optelt en aftrekt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leest en schrijft programma's zoals een processor ze ziet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontwerpt zelf iets, test het en legt met getallen uit wat je kiest."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de machine iets herhalen en zorgt dat hij op tijd stopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Je rekent uit hoe een processor sneller klaar is door slim te plannen."
+        },
+        {
+          "kind": "added",
+          "text": "vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "K1"
+        },
+        {
+          "kind": "added",
+          "text": "Booleaanse algebra"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan rekenen met formules in Booleaanse algebra."
+        },
+        {
+          "kind": "added",
+          "text": "K1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "K2"
+        },
+        {
+          "kind": "added",
+          "text": "Digitale schakelingen"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan eenvoudige digitale schakelingen op bit-niveau construeren."
+        },
+        {
+          "kind": "added",
+          "text": "K2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "K3"
+        },
+        {
+          "kind": "added",
+          "text": "Machinetaal"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan een eenvoudig programma in machinetaal schrijven aan de hand van de beschrijving van een instructieset-architectuur."
+        },
+        {
+          "kind": "added",
+          "text": "K3 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "K4"
+        },
+        {
+          "kind": "added",
+          "text": "Variatie in computerarchitectuur"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan variatie in computerarchitectuur verklaren in termen van technologische ontwikkelingen en toepassingsdomeinen."
+        },
+        {
+          "kind": "added",
+          "text": "K4 bij SLO"
+        }
+      ],
+      "path": "/domein/k/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "removed",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "removed",
+          "text": "K1"
+        },
+        {
+          "kind": "removed",
+          "text": "Booleaanse algebra"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan rekenen met formules in Booleaanse algebra."
+        },
+        {
+          "kind": "removed",
+          "text": "K1 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "K2"
+        },
+        {
+          "kind": "removed",
+          "text": "Digitale schakelingen"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan eenvoudige digitale schakelingen op bit-niveau construeren."
+        },
+        {
+          "kind": "removed",
+          "text": "K2 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "K3"
+        },
+        {
+          "kind": "removed",
+          "text": "Machinetaal"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan een eenvoudig programma in machinetaal schrijven aan de hand van de beschrijving van een instructieset-architectuur."
+        },
+        {
+          "kind": "removed",
+          "text": "K3 bij SLO"
+        },
+        {
+          "kind": "removed",
+          "text": "K4"
+        },
+        {
+          "kind": "removed",
+          "text": "Variatie in computerarchitectuur"
+        },
+        {
+          "kind": "removed",
+          "text": "De kandidaat kan variatie in computerarchitectuur verklaren in termen van technologische ontwikkelingen en toepassingsdomeinen."
+        },
+        {
+          "kind": "removed",
+          "text": "K4 bij SLO"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je rekent met 1 en 0 en zet alle mogelijkheden in een tabel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je vindt formules die hetzelfde doen, en je schrijft een formule korter."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leert hoe een chip AND, OR en NOT doet, en je tekent dat."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ziet hoe een processor met poorten optelt en aftrekt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je leest en schrijft programma's zoals een processor ze ziet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je ontwerpt zelf iets, test het en legt met getallen uit wat je kiest."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je laat de machine iets herhalen en zorgt dat hij op tijd stopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Je rekent uit hoe een processor sneller klaar is door slim te plannen."
+        },
+        {
+          "kind": "added",
+          "text": "Eindtermen"
+        },
+        {
+          "kind": "added",
+          "text": "Letterlijk uit de handreiking schoolexamen van SLO, geraadpleegd op 23 december 2026."
+        },
+        {
+          "kind": "added",
+          "text": "K1"
+        },
+        {
+          "kind": "added",
+          "text": "Booleaanse algebra"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan rekenen met formules in Booleaanse algebra."
+        },
+        {
+          "kind": "added",
+          "text": "K1 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "K2"
+        },
+        {
+          "kind": "added",
+          "text": "Digitale schakelingen"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan eenvoudige digitale schakelingen op bit-niveau construeren."
+        },
+        {
+          "kind": "added",
+          "text": "K2 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "K3"
+        },
+        {
+          "kind": "added",
+          "text": "Machinetaal"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan een eenvoudig programma in machinetaal schrijven aan de hand van de beschrijving van een instructieset-architectuur."
+        },
+        {
+          "kind": "added",
+          "text": "K3 bij SLO"
+        },
+        {
+          "kind": "added",
+          "text": "K4"
+        },
+        {
+          "kind": "added",
+          "text": "Variatie in computerarchitectuur"
+        },
+        {
+          "kind": "added",
+          "text": "De kandidaat kan variatie in computerarchitectuur verklaren in termen van technologische ontwikkelingen en toepassingsdomeinen."
+        },
+        {
+          "kind": "added",
+          "text": "K4 bij SLO"
+        }
+      ],
+      "path": "/domein/k/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
