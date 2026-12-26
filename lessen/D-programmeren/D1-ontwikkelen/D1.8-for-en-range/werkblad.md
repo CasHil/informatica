@@ -2,7 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo werkt een for-lus.** In `for i in range(...)` krijgt `i` elke ronde het volgende getal van `range`. `range` levert de getallen vanaf de start, steeds de stap erbij, tot vóór de stop. De stop doet niet mee: wil je tot en met 10, dan is de stop 11.
+**Dit leer je.** Je laat de computer iets een vast aantal keer doen, met minder regels dan eerst.
+
+> **Zo werkt een for-lus.** In `for i in range(...)` krijgt `i` elke ronde het volgende getal van `range`. `range` levert de getallen vanaf de start, steeds de stap erbij, tot vóór de stop. De stop doet niet mee. Tel je steeds 1 verder en wil je tot en met 10, dan is de stop 11.
 
 ```python
 for i in range(1, 10, 3):   # i wordt 1, dan 4, dan 7
@@ -17,7 +19,7 @@ for i in range(1, 10, 3):   # i wordt 1, dan 4, dan 7
 
 Weet je vooraf hoe vaak? Dan `for`. Moet het doorgaan tot er iets gebeurt? Dan `while`.
 
-## Opdracht 1: schrijf de tellus als for-lus
+## Opdracht 1: schrijf de while-lus als for-lus
 
 Schrijf eerst de start, de stop en de stap op. Schrijf daarna de lus met `for`. Lus a doen we samen, lus b doe je met je buur en lus c alleen.
 
@@ -89,9 +91,9 @@ for i in range(......):
     print(i, "x 7 =", i * 7)
 ```
 
-**b.** Laat het programma eerst vragen welke tafel je wilt zien. Test met 7 en met 12.
+**b.** Laat het programma eerst vragen welke tafel je wilt zien. Let op: de 7 staat er twee keer, ook in de tekst. Test met 7 en met 12.
 
-**c.** Hoeveel regels had je met `while` nodig gehad? Welke regels spaar je uit?
+**c.** Stel dat je a met `while` maakt. Schrijf op hoeveel regels je dan nodig hebt. Schrijf ook op welke je nu uitspaart.
 
 ## Opdracht 4: bouw een totaal op
 
@@ -113,11 +115,11 @@ print(totaal)
 | 4 | | |
 | 5 | | |
 
-**b.** Laat het programma alle getallen van 1 tot en met 100 optellen. Voorspel eerst: is de uitkomst meer of minder dan 1000?
+**b.** Laat het programma alle getallen van 1 tot en met 100 optellen. Schrijf eerst op of je meer of minder dan 1000 verwacht. Voer het daarna uit en schrijf de uitkomst op.
 
-**c.** Tel nu alleen de even getallen van 2 tot en met 100 op.
+**c.** Tel nu alleen de even getallen van 2 tot en met 100 op. Schrijf de uitkomst op.
 
-**d.** Yara zet de regel `totaal = 0` in het blok, als eerste regel onder `for`. Wat print het programma van a dan? Leg uit waarom.
+**d.** Yara zet de regel `totaal = 0` in het blok, als eerste regel onder `for`. Schrijf op wat het programma van a dan print. Leg in één zin uit waarom.
 
 **e.** (extra) Schrijf een programma dat vraagt hoeveel cijfers je hebt, daarna elk cijfer vraagt en aan het eind het gemiddelde print.
 
@@ -136,7 +138,7 @@ Kies bij elke situatie `for` of `while`. Schrijf in een paar woorden op waarom.
 
 ## Opdracht 6: tel af met een negatieve stap (vwo)
 
-De stap mag ook negatief zijn. Dan loopt de range naar beneden, en stopt hij vóór de stop.
+De stap mag ook negatief zijn. Dan loopt de range naar beneden. Ook nu stopt hij vóór de stop.
 
 **a.** Voorspel wat deze ranges opleveren. Controleer daarna op de computer met `for i in range(...): print(i)`.
 
@@ -148,7 +150,7 @@ De stap mag ook negatief zijn. Dan loopt de range naar beneden, en stopt hij vó
 
 **b.** Schrijf het aftelprogramma van vorige les (5, 4, 3, 2, 1, Start!) met een for-lus.
 
-**c.** Leg uit waarom `range(1, 10, -1)` niets oplevert. Gebruik de woorden start, stop en stap.
+**c.** Leg uit waarom `range(1, 10, -1)` niets oplevert. Gebruik de woorden start, stop en stap. Schrijf een of twee zinnen.
 
 ## Opdracht 7: een lus in een lus (vwo)
 
@@ -168,3 +170,34 @@ for rij in range(1, 4):
 **c.** Pas het programma aan zodat het alle tafels van 1 tot en met 10 laat zien, in tien rijen van tien.
 
 **d.** Hoe vaak wordt de binnenste `print` nu uitgevoerd?
+
+## Opdracht 8 (extra): andere getallen uit dezelfde range
+
+Gebruik bij deze opdracht alleen ranges met één getal, zoals `range(5)`. In het blok mag je rekenen.
+
+**a.** Print 5, 4, 3, 2, 1.
+
+**b.** Print 10, 8, 6, 4, 2.
+
+**c.** Print 1, 2, 4, 8, 16, 32. Lukt dat ook?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Met welk getal begint `i`? Dat is de start. Welk getal staat in de voorwaarde?
+- **Opdracht 1, hint 2.** Bij a begint `i` bij 0 en stopt vóór 4. Dus is de stop 4.
+- **Opdracht 2, hint 1.** Begin bij de start. Stop vóór het getal dat de stop is.
+- **Opdracht 2, hint 2.** Bij b: het eerste getal is de start. Welk getal moet nét niet meer meedoen?
+- **Opdracht 3, hint 1.** Met welke `i` moet de tafel beginnen? En met welke moet hij eindigen?
+- **Opdracht 3, hint 2.** Bij b: zet de vraag in een vakje `tafel` met `int(input(...))`. Gebruik dat vakje in plaats van 7.
+- **Opdracht 4, hint 1.** Tel elke ronde de `i` op bij wat er al in `totaal` zat.
+- **Opdracht 4, hint 2.** Bij b en c verander je alleen de `range`. Bij c gebruik je ook een stap.
+- **Opdracht 4, hint 3.** Bij e: begin met `aantal = int(input("Hoeveel cijfers? "))` en `totaal = 0`.
+- **Opdracht 5, hint 1.** Stel per regel de vraag: weet je vooraf hoe vaak?
+- **Opdracht 6, hint 1.** Begin bij de start en tel de stap erbij. Bij -1 wordt het getal steeds 1 kleiner.
+- **Opdracht 6, hint 2.** Bij b: je begint bij 5. Vóór welk getal moet de range stoppen?
+- **Opdracht 7, hint 1.** Volg eerst alleen `rij = 1`. Welke waarden krijgt `kolom`?
+- **Opdracht 7, hint 2.** Bij c verander je allebei de ranges.
+- **Opdracht 8, hint 1.** Schrijf onder elkaar wat `i` is en welk getal je wilt zien. Zie je een rekenregel?
+- **Opdracht 8, hint 2.** Bij c: hoe kom je van het ene getal naar het volgende? Of zoek een teken uit D1.4 dat past.
