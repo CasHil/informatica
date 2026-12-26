@@ -14,7 +14,7 @@
         "uitleg": "Alle gegevens van één ding bij elkaar, als een lijstje van naam en waarde. De naam van de auteur staat dan in elk document zelf."
       }
     ],
-    "intro": "Hier verandert de auteur Eva Lind van naam. Links staat de tabel met auteurs, rechts staan dezelfde boeken als documenten. Klik op **Volgende** en tel op hoeveel plekken je de naam aanpast.",
+    "intro": "Op hoeveel plekken pas je de naam aan? Links een tabel, rechts documenten. Klik op **Start**, tel en klik op **Volgende**.",
     "onderschriften": [
       "Links de tabel auteurs, waarin elke auteur één keer staat. Rechts dezelfde boeken als drie documenten, met de namen van de auteurs erin. De auteur Eva Lind gaat van naam veranderen.",
       "Gemarkeerd is waar de naam van Eva Lind staat. In de tabel is dat één rij. In de documenten staat haar naam bij Het stille meer en bij Sterrenkijken.",
@@ -63,7 +63,7 @@
         "uitleg": "Een SQL-opdracht die rijen uit twee tabellen aan elkaar koppelt waar een nummer gelijk is."
       }
     ],
-    "intro": "Je wilt de hele pagina van Code en koffie tonen, met titel, auteurs en reviews. Links staan de gegevens in vier tabellen, rechts in drie documenten. Klik op **Volgende** en tel uit hoeveel stukken je de pagina haalt.",
+    "intro": "Uit hoeveel stukken haal je één boekpagina? Links vier tabellen, rechts drie documenten. Klik op **Start**, tel en klik op **Volgende**.",
     "onderschriften": [
       "Links dezelfde gegevens in vier tabellen: auteurs, boeken, boek_auteur (welke auteur welk boek schreef) en reviews. Rechts als drie documenten. Je wilt de pagina van Code en koffie tonen.",
       "Gemarkeerd is wat je nodig hebt. In de tabellen is dat de rij van het boek, twee rijen in boek_auteur, de twee auteurs en twee reviews, verspreid over vier tabellen. In de documenten is het één document.",
@@ -107,7 +107,7 @@
         "uitleg": "Een stuk code dat steeds opnieuw wordt uitgevoerd, hier één keer per stap."
       }
     ],
-    "intro": "Wie bereikt Sam via vrienden in 1, 2, 3 of 4 stappen? Links staat de zoekopdracht op de tabel vriendschap, rechts de lus op de graaf. Klik op **Volgende** en kijk wat er bij elke stap erbij verandert.",
+    "intro": "Wat verandert er bij elke stap erbij? Links de zoekopdracht op vriendschap, rechts de lus op de graaf. Klik op **Start**.",
     "onderschriften": [
       "Eén stap, de vrienden van Sam. Links een korte zoekopdracht op de tabel vriendschap. Rechts een lus die door de graaf loopt, met één aanroep: binnen(vrienden, \"Sam\", 1).",
       "Twee stappen. Links komt er een regel JOIN bij: de tabel vriendschap wordt nog een keer gekoppeld. Rechts blijft de lus gelijk en verandert alleen het getal in de aanroep, nu 2.",

@@ -13,7 +13,7 @@ const k = computed(() => Math.min(Math.max($clicks.value ?? 0, 0), 3) + 1)
 
 const regels = computed(() => {
   const r = [`SELECT v${k.value}.naar`, 'FROM vriendschap v1']
-  for (let i = 2; i <= k.value; i++) r.push(`JOIN vriendschap v${i} ON v${i}.van = v${i - 1}.naar`)
+  for (let i = 2; i <= k.value; i++) r.push(`JOIN vriendschap v${i}\n  ON v${i}.van = v${i - 1}.naar`)
   r.push("WHERE v1.van = 'Sam'")
   return r
 })
