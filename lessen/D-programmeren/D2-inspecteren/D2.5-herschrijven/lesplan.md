@@ -102,7 +102,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welke verandering is herschrijven? | C (`tk` heet voortaan `tel_kinderen`) | 1 | Slide 7: bij elke optie "doet het programma daarna iets anders?" |
-| 1b | 8 | Iemand maakt van `< 12` in `tk`: `<= 12`. Alle tests slagen. Is dat herschrijven, ja of nee? | Nee | 1 | Slide 4, klik 2: ook daar was alles groen |
+| 1b | 8 | Iemand maakt van `< 12` in `tk`: `<= 12`. Alle tests slagen. Is dat herschrijven, ja of nee? | Nee | 1 | Slide 4, klik 1 en 2: bij klik 1 was alles groen, en toch was regel 26 vergeten |
 | 2 | 10 | `prijs` gebruikt nu `is_kind`. Wat doe je nu? | B (alle tests uitvoeren) | 3 | Slide 9, klik 3 en 4 |
 | 2b | 10 | Je laat drie plekken tegelijk `is_kind` aanroepen en voert daarna de tests uit. Is dat één stap, ja of nee? | Nee | 3 | Slide 9: één plek per stap, daarna alle tests |
 | 3 | 12 | Na je vierde stap mislukt een test. Wat eerst? | C (de laatste stap terugdraaien) | 3 | Slide 11, klik 1 |

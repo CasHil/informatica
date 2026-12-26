@@ -169,7 +169,7 @@ Wie A of D kiest, ziet elke verandering als herschrijven. Vraag bij elke optie: 
 Wie B kiest: het programma doet iets nieuws. Dat is een wens, ook al blijven de oude tests groen.
 Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, en bij elke optie samen "doet het programma daarna iets anders?"
 CONTROLE 1b, wisbordje: "Iemand maakt van < 12 in tk: <= 12. Alle tests slagen. Is dat herschrijven, ja of nee?" (nee: Ben van 12 telt nu mee. Groen zegt alleen iets over wat getest is.)
-Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, klik 2: ook daar was alles groen. Wie ja zegt, denkt dat groene tests bewijzen dat het gedrag gelijk is.
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, klik 1 en 2: bij klik 1 was alles groen, en toch was regel 26 vergeten. Wie ja zegt, denkt dat groene tests bewijzen dat het gedrag gelijk is.
 -->
 
 ---

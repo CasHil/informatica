@@ -136,7 +136,7 @@
         "antwoord": "Eerst drie (regel 5, 26 en 35), erna één: de grens in `is_kind`."
       }
     ],
-    "kern": "Herschrijven verandert de code, niet het gedrag. Je doet het in kleine stappen en voert na elke stap alle tests uit: ze zijn je bewijs.",
+    "kern": "Herschrijven verandert de code, niet het gedrag. Je doet het in kleine stappen en voert na elke stap alle tests uit. Die waarschuwen je als je iets stukmaakt wat getest is.",
     "props": {
       "standen": [
         {

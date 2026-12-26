@@ -197,7 +197,7 @@ Je werkt verder in je kopie. Na elke stap: alle tests.
 
 Op regel 18 en regel 41 staat precies hetzelfde stuk: `prijs(persoon["leeftijd"], persoon["pas"])`.
 
-Bewaar eerst een kopie van `zwembad2.py` en voer alle tests uit.
+Sla een kopie op als `zwembad2_prijs_van.py`, werk in die kopie en voer eerst alle tests uit.
 
 **a.** Schrijf een functie `prijs_van(persoon)` die de prijs van één persoon teruggeeft.
 
@@ -240,7 +240,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Kijk naar regel 7. Welke vergelijking staat daar?
 - **Opdracht 1, hint 2.** Bij a: de regel in je functie begint met `return leeftijd`.
 - **Opdracht 1, hint 3.** Bij c: op regel 37 zit de leeftijd in `persoon`. Geef alleen de leeftijd mee.
-- **Opdracht 2, hint 1.** Begin met één regel: regel 5. Voer daarna alle tests uit.
+- **Opdracht 2, hint 1.** Volg de rijen van het logboek. Regel 5 komt pas bij stap 3, als `is_kind` bestaat.
 - **Opdracht 2, hint 2.** Krijg je een `TypeError`? Kijk wat je aan `is_kind` meegeeft.
 - **Opdracht 3, hint 1.** Zoek met Ctrl+F naar `tk(`.
 - **Opdracht 3, hint 2.** Bij c: wat telt de 12 op regel 32, jaren of mensen?
