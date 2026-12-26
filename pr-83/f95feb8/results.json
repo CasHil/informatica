@@ -1,0 +1,3467 @@
+{
+  "version": 3,
+  "sha": "f95feb8aeb6eb930cfd75fc5fcaf97fd5e3249b9",
+  "baseSha": "faa940d00e5e686ebdeb98390a4229135948246e",
+  "preview": "https://pr-83.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "A practice test shows the answer when you ask for it",
+      "path": "/toetsen/b/havo-1/",
+      "options": {},
+      "steps": [
+        "When click \"Antwoord\"",
+        "Then see \"Herhaal les\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Nothing on the page says \"Antwoord\". /toetsen/b/havo-1/ answered 404."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    },
+    {
+      "n": 2,
+      "title": "The test maker shows the RTTI guideline for the chosen level",
+      "path": "/toetsen/maken/",
+      "options": {},
+      "steps": [
+        "Then see \"richtlijn 40%\""
+      ],
+      "before": {
+        "clip": "2-before.webp",
+        "held": false,
+        "error": "Expected to see \"richtlijn 40%\", but it isn't on the page. /toetsen/maken/ answered 404."
+      },
+      "after": {
+        "clip": "2-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoetsen, of stel er zelf een samen"
+        }
+      ],
+      "path": "/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoetsen, of stel er zelf een samen"
+        }
+      ],
+      "path": "/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        },
+        {
+          "before": "page-5-spot-6-before.png",
+          "after": "page-5-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Grondslagen 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Op een plank staan dozen met deze nummers. De plekken tellen vanaf 0."
+        },
+        {
+          "kind": "added",
+          "text": "plek 0 1 2 3 4 5"
+        },
+        {
+          "kind": "added",
+          "text": "nummer 44 8 31 17 60 25"
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt met lineair zoeken eerst nummer 17 en daarna nummer 50. Schrijf voor allebei de uitkomst en het aantal vergelijkingen op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kim zegt: \"In een gesorteerde lijst is binair zoeken altijd sneller dan lineair zoeken.\" Beoordeel de uitspraak van Kim. Gebruik een lijst van 40 getallen en noem aantallen vergelijkingen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Naomi laat twee programma's dezelfde rij van 10 getallen sorteren. Het ene gebruikt insertion sort, het andere selection sort. Ze meet dit:"
+        },
+        {
+          "kind": "added",
+          "text": "programma vergelijkingen wissels"
+        },
+        {
+          "kind": "added",
+          "text": "X 45 0"
+        },
+        {
+          "kind": "added",
+          "text": "Y 9 0"
+        },
+        {
+          "kind": "added",
+          "text": "Beredeneer welk programma selection sort gebruikt en wat je weet over de rij van Naomi."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Een gesorteerde lijst wordt twee keer zo lang. Wat gebeurt er met het grootste aantal vergelijkingen bij binair zoeken?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Er komt er één bij."
+        },
+        {
+          "kind": "added",
+          "text": "B. Het wordt twee keer zo groot."
+        },
+        {
+          "kind": "added",
+          "text": "C. Het wordt vier keer zo groot."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een tekenprogramma onthoudt elke actie, zodat je die ongedaan kunt maken. Een nieuwe actie komt altijd vooraan. Bij \"ongedaan maken\" pakt het programma de voorste actie weg. Er zijn soms 50 000 acties. Kies een rij of een keten en leg je keuze uit met stappen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een fietsenwinkel bewaart van een fiets het merk (Gazelle), de framemaat (54), de prijs (649,50) en of de fiets elektrisch is (nee)."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf dit record als dictionary in Python. Noem bij elk veld het datatype. Schrijf daarna de regel die de prijs op het scherm zet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Zet deze getallen in deze volgorde in een lege zoekboom: 25, 40, 12, 18, 33, 50. Teken de boom en schrijf de bladeren op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een bureaulamp heeft één knop. Met elke druk gaat hij van uit naar zwak, van zwak naar fel en van fel naar uit. Schrijf de toestanden en de invoer van de lamp op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf voor elk woord op of de automaat het accepteert: ab, abb, bab, aaba."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "tabel = {\"dicht\": {\"code\": \"open\"}, \"open\": {\"duw\": \"dicht\"}}"
+        },
+        {
+          "kind": "added",
+          "text": "def volgende(toestand, invoer):"
+        },
+        {
+          "kind": "added",
+          "text": "return tabel[toestand][invoer]"
+        },
+        {
+          "kind": "added",
+          "text": "print(volgende(\"open\", \"code\"))"
+        },
+        {
+          "kind": "added",
+          "text": "Het programma stopt met een foutmelding. Leg uit waardoor dat komt en schrijf op wat je aan de tabel toevoegt, zodat een open deur bij code open blijft."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een thermometer schrijft hele graden op, zoals 7, -12 en 105. Vooraan mag één minteken staan en daarna komen één of meer cijfers. Schrijf de BNF voor <graden>. Je mag <cijfer> gebruiken zonder die regel op te schrijven."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lokaal heeft een hoofdletter, een streepje en drie cijfers. Het eerste cijfer is nooit 0. Voorbeelden: C-204 en A-110. Schrijf het patroon."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "37%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "33%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/b/havo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        },
+        {
+          "before": "page-6-spot-8-before.png",
+          "after": "page-6-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Grondslagen 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Op een plank staan dozen met deze nummers. De plekken tellen vanaf 0."
+        },
+        {
+          "kind": "added",
+          "text": "plek 0 1 2 3 4 5"
+        },
+        {
+          "kind": "added",
+          "text": "nummer 44 8 31 17 60 25"
+        },
+        {
+          "kind": "added",
+          "text": "Je zoekt met lineair zoeken eerst nummer 17 en daarna nummer 50. Schrijf voor allebei de uitkomst en het aantal vergelijkingen op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kim zegt: \"In een gesorteerde lijst is binair zoeken altijd sneller dan lineair zoeken.\" Beoordeel de uitspraak van Kim. Gebruik een lijst van 40 getallen en noem aantallen vergelijkingen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Naomi laat twee programma's dezelfde rij van 10 getallen sorteren. Het ene gebruikt insertion sort, het andere selection sort. Ze meet dit:"
+        },
+        {
+          "kind": "added",
+          "text": "programma vergelijkingen wissels"
+        },
+        {
+          "kind": "added",
+          "text": "X 45 0"
+        },
+        {
+          "kind": "added",
+          "text": "Y 9 0"
+        },
+        {
+          "kind": "added",
+          "text": "Beredeneer welk programma selection sort gebruikt en wat je weet over de rij van Naomi."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Een gesorteerde lijst wordt twee keer zo lang. Wat gebeurt er met het grootste aantal vergelijkingen bij binair zoeken?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Er komt er één bij."
+        },
+        {
+          "kind": "added",
+          "text": "B. Het wordt twee keer zo groot."
+        },
+        {
+          "kind": "added",
+          "text": "C. Het wordt vier keer zo groot."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een tekenprogramma onthoudt elke actie, zodat je die ongedaan kunt maken. Een nieuwe actie komt altijd vooraan. Bij \"ongedaan maken\" pakt het programma de voorste actie weg. Er zijn soms 50 000 acties. Kies een rij of een keten en leg je keuze uit met stappen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een fietsenwinkel bewaart van een fiets het merk (Gazelle), de framemaat (54), de prijs (649,50) en of de fiets elektrisch is (nee)."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf dit record als dictionary in Python. Noem bij elk veld het datatype. Schrijf daarna de regel die de prijs op het scherm zet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Zet deze getallen in deze volgorde in een lege zoekboom: 25, 40, 12, 18, 33, 50. Teken de boom en schrijf de bladeren op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een bureaulamp heeft één knop. Met elke druk gaat hij van uit naar zwak, van zwak naar fel en van fel naar uit. Schrijf de toestanden en de invoer van de lamp op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf voor elk woord op of de automaat het accepteert: ab, abb, bab, aaba."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "tabel = {\"dicht\": {\"code\": \"open\"}, \"open\": {\"duw\": \"dicht\"}}"
+        },
+        {
+          "kind": "added",
+          "text": "def volgende(toestand, invoer):"
+        },
+        {
+          "kind": "added",
+          "text": "return tabel[toestand][invoer]"
+        },
+        {
+          "kind": "added",
+          "text": "print(volgende(\"open\", \"code\"))"
+        },
+        {
+          "kind": "added",
+          "text": "Het programma stopt met een foutmelding. Leg uit waardoor dat komt en schrijf op wat je aan de tabel toevoegt, zodat een open deur bij code open blijft."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een thermometer schrijft hele graden op, zoals 7, -12 en 105. Vooraan mag één minteken staan en daarna komen één of meer cijfers. Schrijf de BNF voor <graden>. Je mag <cijfer> gebruiken zonder die regel op te schrijven."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lokaal heeft een hoofdletter, een streepje en drie cijfers. Het eerste cijfer is nooit 0. Voorbeelden: C-204 en A-110. Schrijf het patroon."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "37%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "33%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/b/havo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        },
+        {
+          "before": "page-7-spot-5-before.png",
+          "after": "page-7-spot-5-after.png"
+        },
+        {
+          "before": "page-7-spot-6-before.png",
+          "after": "page-7-spot-6-after.png"
+        },
+        {
+          "before": "page-7-spot-7-before.png",
+          "after": "page-7-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Grondslagen 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een robot geeft een plant water met dit stappenplan:"
+        },
+        {
+          "kind": "added",
+          "text": "Meet de vochtigheid."
+        },
+        {
+          "kind": "added",
+          "text": "Zolang de vochtigheid niet precies 60 is: geef een scheut water. De vochtigheid gaat dan 4 omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Meld \"klaar\"."
+        },
+        {
+          "kind": "added",
+          "text": "Bij een vochtigheid van 48 werkt het. Bo zegt: \"Dus het is een algoritme.\" Leg met een andere beginwaarde uit dat Bo ongelijk heeft, en verbeter stap 2."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Sorteer 6, 2, 9, 4 met insertion sort. Schrijf de rij op na elke ronde en geef het totale aantal vergelijkingen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Bij selection sort geldt: na ronde k staan de k kleinste getallen vooraan, op volgorde. Een lijst heeft 5 getallen. Leg uit waarom de hele lijst na ronde 4 al goed staat, terwijl de zin maar over 4 getallen gaat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je beschrijft een spoorkaart met reistijden als een graaf. Schrijf op wat de knopen, de kanten en de gewichten zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Dit is een keten: kop → Ali → Sem → Bo → ×. Je voegt Iris in na Sem. Schrijf de twee wijzers op die je instelt, in de goede volgorde, en teken de keten daarna."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vraag je een waarde op uit een rij? En hoe uit een record?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke situatie de structuur die het best past: tupel, record, rij, keten of boom."
+        },
+        {
+          "kind": "added",
+          "text": "De mappen op een laptop, met mappen in mappen."
+        },
+        {
+          "kind": "added",
+          "text": "Een kleur als drie getallen: rood, groen en blauw."
+        },
+        {
+          "kind": "added",
+          "text": "100 000 kentekens waarin de politie de hele dag zoekt. Er komen elke dag kentekens bij."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Dit is de overgangstabel van een koffieautomaat:"
+        },
+        {
+          "kind": "added",
+          "text": "toestand munt knop klaar"
+        },
+        {
+          "kind": "added",
+          "text": "wacht betaald wacht wacht"
+        },
+        {
+          "kind": "added",
+          "text": "betaald betaald bezig betaald"
+        },
+        {
+          "kind": "added",
+          "text": "bezig bezig bezig wacht"
+        },
+        {
+          "kind": "added",
+          "text": "De automaat staat op wacht. Schrijf de toestand op na elke invoer: munt, knop, munt, klaar, knop, munt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een draaihek heeft twee toestanden: dicht en open. De eigenaar wil dat het hek na 500 bezoekers voor de rest van de dag dicht blijft. Leg uit waarom dat met deze twee toestanden niet kan, en hoe het met meer toestanden wel zou kunnen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Beschrijf in één zin welke woorden deze automaat accepteert. Geef daarna aan welke toestand de dubbele cirkel moet krijgen als hij alle woorden moet accepteren die op een a eindigen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Deze grammatica maakt groeten voor één of twee namen. Het startsymbool is GROET."
+        },
+        {
+          "kind": "added",
+          "text": "GROET → hoi NAAM"
+        },
+        {
+          "kind": "added",
+          "text": "GROET → hoi NAAM en NAAM"
+        },
+        {
+          "kind": "added",
+          "text": "NAAM → Ali"
+        },
+        {
+          "kind": "added",
+          "text": "NAAM → Bo"
+        },
+        {
+          "kind": "added",
+          "text": "Pas de regels aan, zodat een groet zoveel namen mag hebben als je wilt, steeds met en ertussen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Het startsymbool is SOM. CIJFER wordt een cijfer van 0 tot en met 9."
+        },
+        {
+          "kind": "added",
+          "text": "SOM → TERM"
+        },
+        {
+          "kind": "added",
+          "text": "SOM → TERM + SOM"
+        },
+        {
+          "kind": "added",
+          "text": "TERM → CIJFER"
+        },
+        {
+          "kind": "added",
+          "text": "TERM → CIJFER * TERM"
+        },
+        {
+          "kind": "added",
+          "text": "Hoort 8*+3 bij deze taal? Leg uit met de regels."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "7%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "43%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "33%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        }
+      ],
+      "path": "/toetsen/b/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        },
+        {
+          "before": "page-8-spot-5-before.png",
+          "after": "page-8-spot-5-after.png"
+        },
+        {
+          "before": "page-8-spot-6-before.png",
+          "after": "page-8-spot-6-after.png"
+        },
+        {
+          "before": "page-8-spot-7-before.png",
+          "after": "page-8-spot-7-after.png"
+        },
+        {
+          "before": "page-8-spot-8-before.png",
+          "after": "page-8-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Grondslagen 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een robot geeft een plant water met dit stappenplan:"
+        },
+        {
+          "kind": "added",
+          "text": "Meet de vochtigheid."
+        },
+        {
+          "kind": "added",
+          "text": "Zolang de vochtigheid niet precies 60 is: geef een scheut water. De vochtigheid gaat dan 4 omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Meld \"klaar\"."
+        },
+        {
+          "kind": "added",
+          "text": "Bij een vochtigheid van 48 werkt het. Bo zegt: \"Dus het is een algoritme.\" Leg met een andere beginwaarde uit dat Bo ongelijk heeft, en verbeter stap 2."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Sorteer 6, 2, 9, 4 met insertion sort. Schrijf de rij op na elke ronde en geef het totale aantal vergelijkingen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Bij selection sort geldt: na ronde k staan de k kleinste getallen vooraan, op volgorde. Een lijst heeft 5 getallen. Leg uit waarom de hele lijst na ronde 4 al goed staat, terwijl de zin maar over 4 getallen gaat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je beschrijft een spoorkaart met reistijden als een graaf. Schrijf op wat de knopen, de kanten en de gewichten zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Dit is een keten: kop → Ali → Sem → Bo → ×. Je voegt Iris in na Sem. Schrijf de twee wijzers op die je instelt, in de goede volgorde, en teken de keten daarna."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vraag je een waarde op uit een rij? En hoe uit een record?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke situatie de structuur die het best past: tupel, record, rij, keten of boom."
+        },
+        {
+          "kind": "added",
+          "text": "De mappen op een laptop, met mappen in mappen."
+        },
+        {
+          "kind": "added",
+          "text": "Een kleur als drie getallen: rood, groen en blauw."
+        },
+        {
+          "kind": "added",
+          "text": "100 000 kentekens waarin de politie de hele dag zoekt. Er komen elke dag kentekens bij."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Dit is de overgangstabel van een koffieautomaat:"
+        },
+        {
+          "kind": "added",
+          "text": "toestand munt knop klaar"
+        },
+        {
+          "kind": "added",
+          "text": "wacht betaald wacht wacht"
+        },
+        {
+          "kind": "added",
+          "text": "betaald betaald bezig betaald"
+        },
+        {
+          "kind": "added",
+          "text": "bezig bezig bezig wacht"
+        },
+        {
+          "kind": "added",
+          "text": "De automaat staat op wacht. Schrijf de toestand op na elke invoer: munt, knop, munt, klaar, knop, munt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een draaihek heeft twee toestanden: dicht en open. De eigenaar wil dat het hek na 500 bezoekers voor de rest van de dag dicht blijft. Leg uit waarom dat met deze twee toestanden niet kan, en hoe het met meer toestanden wel zou kunnen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Beschrijf in één zin welke woorden deze automaat accepteert. Geef daarna aan welke toestand de dubbele cirkel moet krijgen als hij alle woorden moet accepteren die op een a eindigen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Deze grammatica maakt groeten voor één of twee namen. Het startsymbool is GROET."
+        },
+        {
+          "kind": "added",
+          "text": "GROET → hoi NAAM"
+        },
+        {
+          "kind": "added",
+          "text": "GROET → hoi NAAM en NAAM"
+        },
+        {
+          "kind": "added",
+          "text": "NAAM → Ali"
+        },
+        {
+          "kind": "added",
+          "text": "NAAM → Bo"
+        },
+        {
+          "kind": "added",
+          "text": "Pas de regels aan, zodat een groet zoveel namen mag hebben als je wilt, steeds met en ertussen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Het startsymbool is SOM. CIJFER wordt een cijfer van 0 tot en met 9."
+        },
+        {
+          "kind": "added",
+          "text": "SOM → TERM"
+        },
+        {
+          "kind": "added",
+          "text": "SOM → TERM + SOM"
+        },
+        {
+          "kind": "added",
+          "text": "TERM → CIJFER"
+        },
+        {
+          "kind": "added",
+          "text": "TERM → CIJFER * TERM"
+        },
+        {
+          "kind": "added",
+          "text": "Hoort 8*+3 bij deze taal? Leg uit met de regels."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "7%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "43%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "33%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        }
+      ],
+      "path": "/toetsen/b/havo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Grondslagen 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 11 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een magazijn zoekt een pakket met lineair zoeken. De pakketten liggen door elkaar. Bij 240 pakketten duurt het zoeken in het ergste geval 12 seconden. Volgend jaar liggen er 720 pakketten. Bereken hoe lang het dan in het ergste geval duurt en leg je berekening uit."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Naomi laat twee programma's dezelfde rij van 10 getallen sorteren. Het ene gebruikt insertion sort, het andere selection sort. Ze meet dit:"
+        },
+        {
+          "kind": "added",
+          "text": "programma vergelijkingen wissels"
+        },
+        {
+          "kind": "added",
+          "text": "X 45 0"
+        },
+        {
+          "kind": "added",
+          "text": "Y 9 0"
+        },
+        {
+          "kind": "added",
+          "text": "Beredeneer welk programma selection sort gebruikt en wat je weet over de rij van Naomi."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Deze functie moet True geven als een lijst op volgorde staat, van klein naar groot:"
+        },
+        {
+          "kind": "added",
+          "text": "def op_volgorde(lijst):"
+        },
+        {
+          "kind": "added",
+          "text": "return lijst[0] <= lijst[-1]"
+        },
+        {
+          "kind": "added",
+          "text": "Geef een lijst waarmee je bewijst dat de functie niet klopt. Schrijf erbij wat de functie geeft en wat het goede antwoord is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vraag je een waarde op uit een rij? En hoe uit een record?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke situatie de structuur die het best past: tupel, record, rij, keten of boom."
+        },
+        {
+          "kind": "added",
+          "text": "De mappen op een laptop, met mappen in mappen."
+        },
+        {
+          "kind": "added",
+          "text": "Een kleur als drie getallen: rood, groen en blauw."
+        },
+        {
+          "kind": "added",
+          "text": "100 000 kentekens waarin de politie de hele dag zoekt. Er komen elke dag kentekens bij."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een draaihek heeft twee toestanden: dicht en open. De eigenaar wil dat het hek na 500 bezoekers voor de rest van de dag dicht blijft. Leg uit waarom dat met deze twee toestanden niet kan, en hoe het met meer toestanden wel zou kunnen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De invoer is 0 of 1. In deze tekening zitten twee fouten. Schrijf op welke dat zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een taal heeft alle woorden van x's en y's met evenveel x'en als y's. Bewijs met het duivenhokargument dat geen eindige automaat deze taal herkent."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Het startsymbool is SOM. CIJFER wordt een cijfer van 0 tot en met 9."
+        },
+        {
+          "kind": "added",
+          "text": "SOM → TERM"
+        },
+        {
+          "kind": "added",
+          "text": "SOM → TERM + SOM"
+        },
+        {
+          "kind": "added",
+          "text": "TERM → CIJFER"
+        },
+        {
+          "kind": "added",
+          "text": "TERM → CIJFER * TERM"
+        },
+        {
+          "kind": "added",
+          "text": "Hoort 8*+3 bij deze taal? Leg uit met de regels."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "<code> ::= <letter> <cijfers>"
+        },
+        {
+          "kind": "added",
+          "text": "<cijfers> ::= <cijfer> | <cijfer> <cijfers>"
+        },
+        {
+          "kind": "added",
+          "text": "<letter> ::= \"A\" | \"B\""
+        },
+        {
+          "kind": "added",
+          "text": "<cijfer> ::= \"0\" | \"1\" | \"2\" | \"3\""
+        },
+        {
+          "kind": "added",
+          "text": "Welke van deze codes zijn geldig? Geef bij een foute code de reden: A3, B, BA1, A021."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Emre controleert tijden zoals 08:15 en 23:40 met het patroon [0-9]*:[0-9][0-9]."
+        },
+        {
+          "kind": "added",
+          "text": "Geef twee woorden die bij het patroon passen, maar geen geldige tijd zijn, met elk een andere fout. Schrijf daarna een patroon dat alleen 00:00 tot en met 23:59 goedkeurt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "7%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "43%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "33%"
+        }
+      ],
+      "path": "/toetsen/b/vwo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Grondslagen 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 11 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een magazijn zoekt een pakket met lineair zoeken. De pakketten liggen door elkaar. Bij 240 pakketten duurt het zoeken in het ergste geval 12 seconden. Volgend jaar liggen er 720 pakketten. Bereken hoe lang het dan in het ergste geval duurt en leg je berekening uit."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Naomi laat twee programma's dezelfde rij van 10 getallen sorteren. Het ene gebruikt insertion sort, het andere selection sort. Ze meet dit:"
+        },
+        {
+          "kind": "added",
+          "text": "programma vergelijkingen wissels"
+        },
+        {
+          "kind": "added",
+          "text": "X 45 0"
+        },
+        {
+          "kind": "added",
+          "text": "Y 9 0"
+        },
+        {
+          "kind": "added",
+          "text": "Beredeneer welk programma selection sort gebruikt en wat je weet over de rij van Naomi."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Deze functie moet True geven als een lijst op volgorde staat, van klein naar groot:"
+        },
+        {
+          "kind": "added",
+          "text": "def op_volgorde(lijst):"
+        },
+        {
+          "kind": "added",
+          "text": "return lijst[0] <= lijst[-1]"
+        },
+        {
+          "kind": "added",
+          "text": "Geef een lijst waarmee je bewijst dat de functie niet klopt. Schrijf erbij wat de functie geeft en wat het goede antwoord is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe vraag je een waarde op uit een rij? En hoe uit een record?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke situatie de structuur die het best past: tupel, record, rij, keten of boom."
+        },
+        {
+          "kind": "added",
+          "text": "De mappen op een laptop, met mappen in mappen."
+        },
+        {
+          "kind": "added",
+          "text": "Een kleur als drie getallen: rood, groen en blauw."
+        },
+        {
+          "kind": "added",
+          "text": "100 000 kentekens waarin de politie de hele dag zoekt. Er komen elke dag kentekens bij."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een draaihek heeft twee toestanden: dicht en open. De eigenaar wil dat het hek na 500 bezoekers voor de rest van de dag dicht blijft. Leg uit waarom dat met deze twee toestanden niet kan, en hoe het met meer toestanden wel zou kunnen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De invoer is 0 of 1. In deze tekening zitten twee fouten. Schrijf op welke dat zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een taal heeft alle woorden van x's en y's met evenveel x'en als y's. Bewijs met het duivenhokargument dat geen eindige automaat deze taal herkent."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Het startsymbool is SOM. CIJFER wordt een cijfer van 0 tot en met 9."
+        },
+        {
+          "kind": "added",
+          "text": "SOM → TERM"
+        },
+        {
+          "kind": "added",
+          "text": "SOM → TERM + SOM"
+        },
+        {
+          "kind": "added",
+          "text": "TERM → CIJFER"
+        },
+        {
+          "kind": "added",
+          "text": "TERM → CIJFER * TERM"
+        },
+        {
+          "kind": "added",
+          "text": "Hoort 8*+3 bij deze taal? Leg uit met de regels."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "<code> ::= <letter> <cijfers>"
+        },
+        {
+          "kind": "added",
+          "text": "<cijfers> ::= <cijfer> | <cijfer> <cijfers>"
+        },
+        {
+          "kind": "added",
+          "text": "<letter> ::= \"A\" | \"B\""
+        },
+        {
+          "kind": "added",
+          "text": "<cijfer> ::= \"0\" | \"1\" | \"2\" | \"3\""
+        },
+        {
+          "kind": "added",
+          "text": "Welke van deze codes zijn geldig? Geef bij een foute code de reden: A3, B, BA1, A021."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Emre controleert tijden zoals 08:15 en 23:40 met het patroon [0-9]*:[0-9][0-9]."
+        },
+        {
+          "kind": "added",
+          "text": "Geef twee woorden die bij het patroon passen, maar geen geldige tijd zijn, met elk een andere fout. Schrijf daarna een patroon dat alleen 00:00 tot en met 23:59 goedkeurt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "7%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "43%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "33%"
+        }
+      ],
+      "path": "/toetsen/b/vwo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Grondslagen 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gesorteerde lijst heeft 2000 namen. Bepaal hoeveel vergelijkingen binair zoeken hoogstens doet. Laat zien hoe je eraan komt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe splitst merge sort een rij?"
+        },
+        {
+          "kind": "added",
+          "text": "A. In het midden, zonder naar de getallen te kijken."
+        },
+        {
+          "kind": "added",
+          "text": "B. De kleine getallen links en de grote getallen rechts."
+        },
+        {
+          "kind": "added",
+          "text": "C. Op de plek waar de volgorde voor het eerst niet klopt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee programma's bewerken foto's. Dit zijn de gemeten tijden in seconden:"
+        },
+        {
+          "kind": "added",
+          "text": "foto's programma P programma Q"
+        },
+        {
+          "kind": "added",
+          "text": "1000 3 1"
+        },
+        {
+          "kind": "added",
+          "text": "2000 6 4"
+        },
+        {
+          "kind": "added",
+          "text": "4000 12 16"
+        },
+        {
+          "kind": "added",
+          "text": "Je hebt 16 000 foto's. Welk programma kies je? Leg uit met de groei van allebei en een berekening."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit wat een preconditie is en wat een postconditie is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een graaf met positieve gewichten is A, B, C de kortste route van A naar C. Er loopt ook een kant direct van A naar C."
+        },
+        {
+          "kind": "added",
+          "text": "Iemand past de gewichten aan. Beredeneer voor allebei de gevallen of A, B, C zeker de kortste route blijft."
+        },
+        {
+          "kind": "added",
+          "text": "Geval 1: elk gewicht wordt twee keer zo groot."
+        },
+        {
+          "kind": "added",
+          "text": "Geval 2: bij elk gewicht komt 5 op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een tekenprogramma onthoudt elke actie, zodat je die ongedaan kunt maken. Een nieuwe actie komt altijd vooraan. Bij \"ongedaan maken\" pakt het programma de voorste actie weg. Er zijn soms 50 000 acties. Kies een rij of een keten en leg je keuze uit met stappen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een docent bewaart de namen van een klas van 28 leerlingen. Lotte zegt: \"Neem een zoekboom, want daarin zoek je het snelst.\" Beoordeel het advies van Lotte. Bedenk ook een verandering waardoor haar advies wel goed zou zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Teken de automaat die bij deze overgangstabel hoort. De begintoestand is slot."
+        },
+        {
+          "kind": "added",
+          "text": "toestand pas tik"
+        },
+        {
+          "kind": "added",
+          "text": "slot klaar slot"
+        },
+        {
+          "kind": "added",
+          "text": "klaar slot open"
+        },
+        {
+          "kind": "added",
+          "text": "open open slot"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf voor elk woord op of de automaat het accepteert: ab, abb, bab, aaba."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "tabel = {\"dicht\": {\"code\": \"open\"}, \"open\": {\"duw\": \"dicht\"}}"
+        },
+        {
+          "kind": "added",
+          "text": "def volgende(toestand, invoer):"
+        },
+        {
+          "kind": "added",
+          "text": "return tabel[toestand][invoer]"
+        },
+        {
+          "kind": "added",
+          "text": "print(volgende(\"open\", \"code\"))"
+        },
+        {
+          "kind": "added",
+          "text": "Het programma stopt met een foutmelding. Leg uit waardoor dat komt en schrijf op wat je aan de tabel toevoegt, zodat een open deur bij code open blijft."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lokaal heeft een hoofdletter, een streepje en drie cijfers. Het eerste cijfer is nooit 0. Voorbeelden: C-204 en A-110. Schrijf het patroon."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een editor controleert of elke <b> een </b> heeft, ook als ze in elkaar staan. Nina wil dat met een reguliere expressie doen."
+        },
+        {
+          "kind": "added",
+          "text": "Beredeneer of dat kan als tags zo diep in elkaar mogen staan als je wilt. Doe dat ook voor het geval dat ze hoogstens twee diep staan."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "23%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "33%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "33%"
+        }
+      ],
+      "path": "/toetsen/b/vwo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        },
+        {
+          "before": "page-12-spot-8-before.png",
+          "after": "page-12-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Grondslagen 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een gesorteerde lijst heeft 2000 namen. Bepaal hoeveel vergelijkingen binair zoeken hoogstens doet. Laat zien hoe je eraan komt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe splitst merge sort een rij?"
+        },
+        {
+          "kind": "added",
+          "text": "A. In het midden, zonder naar de getallen te kijken."
+        },
+        {
+          "kind": "added",
+          "text": "B. De kleine getallen links en de grote getallen rechts."
+        },
+        {
+          "kind": "added",
+          "text": "C. Op de plek waar de volgorde voor het eerst niet klopt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee programma's bewerken foto's. Dit zijn de gemeten tijden in seconden:"
+        },
+        {
+          "kind": "added",
+          "text": "foto's programma P programma Q"
+        },
+        {
+          "kind": "added",
+          "text": "1000 3 1"
+        },
+        {
+          "kind": "added",
+          "text": "2000 6 4"
+        },
+        {
+          "kind": "added",
+          "text": "4000 12 16"
+        },
+        {
+          "kind": "added",
+          "text": "Je hebt 16 000 foto's. Welk programma kies je? Leg uit met de groei van allebei en een berekening."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit wat een preconditie is en wat een postconditie is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een graaf met positieve gewichten is A, B, C de kortste route van A naar C. Er loopt ook een kant direct van A naar C."
+        },
+        {
+          "kind": "added",
+          "text": "Iemand past de gewichten aan. Beredeneer voor allebei de gevallen of A, B, C zeker de kortste route blijft."
+        },
+        {
+          "kind": "added",
+          "text": "Geval 1: elk gewicht wordt twee keer zo groot."
+        },
+        {
+          "kind": "added",
+          "text": "Geval 2: bij elk gewicht komt 5 op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een tekenprogramma onthoudt elke actie, zodat je die ongedaan kunt maken. Een nieuwe actie komt altijd vooraan. Bij \"ongedaan maken\" pakt het programma de voorste actie weg. Er zijn soms 50 000 acties. Kies een rij of een keten en leg je keuze uit met stappen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een docent bewaart de namen van een klas van 28 leerlingen. Lotte zegt: \"Neem een zoekboom, want daarin zoek je het snelst.\" Beoordeel het advies van Lotte. Bedenk ook een verandering waardoor haar advies wel goed zou zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Teken de automaat die bij deze overgangstabel hoort. De begintoestand is slot."
+        },
+        {
+          "kind": "added",
+          "text": "toestand pas tik"
+        },
+        {
+          "kind": "added",
+          "text": "slot klaar slot"
+        },
+        {
+          "kind": "added",
+          "text": "klaar slot open"
+        },
+        {
+          "kind": "added",
+          "text": "open open slot"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf voor elk woord op of de automaat het accepteert: ab, abb, bab, aaba."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "tabel = {\"dicht\": {\"code\": \"open\"}, \"open\": {\"duw\": \"dicht\"}}"
+        },
+        {
+          "kind": "added",
+          "text": "def volgende(toestand, invoer):"
+        },
+        {
+          "kind": "added",
+          "text": "return tabel[toestand][invoer]"
+        },
+        {
+          "kind": "added",
+          "text": "print(volgende(\"open\", \"code\"))"
+        },
+        {
+          "kind": "added",
+          "text": "Het programma stopt met een foutmelding. Leg uit waardoor dat komt en schrijf op wat je aan de tabel toevoegt, zodat een open deur bij code open blijft."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lokaal heeft een hoofdletter, een streepje en drie cijfers. Het eerste cijfer is nooit 0. Voorbeelden: C-204 en A-110. Schrijf het patroon."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een editor controleert of elke <b> een </b> heeft, ook als ze in elkaar staan. Nina wil dat met een reguliere expressie doen."
+        },
+        {
+          "kind": "added",
+          "text": "Beredeneer of dat kan als tags zo diep in elkaar mogen staan als je wilt. Doe dat ook voor het geval dat ze hoogstens twee diep staan."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "23%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "33%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "33%"
+        }
+      ],
+      "path": "/toetsen/b/vwo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefen met een hele toets of stel er zelf een samen."
+        },
+        {
+          "kind": "added",
+          "text": "Toets samenstellen"
+        },
+        {
+          "kind": "added",
+          "text": "B Grondslagen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefen met een hele toets of stel er zelf een samen."
+        },
+        {
+          "kind": "added",
+          "text": "Toets samenstellen"
+        },
+        {
+          "kind": "added",
+          "text": "B Grondslagen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {},
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {
+        "phone": true
+      },
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/404",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/404",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/bronnen/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/bronnen/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    }
+  ]
+}
