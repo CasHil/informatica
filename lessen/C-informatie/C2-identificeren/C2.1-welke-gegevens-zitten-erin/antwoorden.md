@@ -14,7 +14,9 @@
 | 16:40 | de uitlening |
 | lek | de fiets |
 
-Veelgemaakte fout: 8:15 en 16:40 bij Noor zetten. Vraag dan: "Als Noor morgen weer leent, is het dan nog 8:15?" Nee, dus het hoort bij het lenen.
+Veelgemaakte fout: 8:15 en 16:40 bij Noor zetten. Vraag dan: "Als de uitlening voorbij is, hoort 8:15 dan nog bij Noor?" Nee, dus het hoort bij het lenen.
+
+Zet een leerling "lek" bij de uitlening omdat de band toen lek ging, dan is dat met die uitleg ook goed.
 
 ## Opdracht 2
 
@@ -28,7 +30,7 @@ Veelgemaakte fout: 8:15 en 16:40 bij Noor zetten. Vraag dan: "Als Noor morgen we
 | Zaal | nummer: 2 |
 | Reservering | voor: vrijdag 14:00, prijs: 15 euro, door: Yara, zaal: 2 |
 
-De prijs en de tijd horen bij de reservering: een andere keer betaalt Yara misschien iets anders.
+De prijs en de tijd horen bij de reservering: 15 euro is wat Yara deze keer betaalt.
 
 **c.** (T2) Het nummer van de zaal en "vrijdag 14:00". De naam Yara en de prijs zijn voor dit doel niet nodig.
 
@@ -45,6 +47,8 @@ De prijs en de tijd horen bij de reservering: een andere keer betaalt Yara missc
 | Deelname | wie: Daan, training: die van dinsdag, afstand: 400 meter, tijd: 7 minuten |
 
 De contributie hoort bij het lid: die blijft gelijk, ook als Daan niet zwemt. De afstand en de tijd horen bij de deelname: de volgende keer zwemt hij misschien een andere afstand.
+
+Eén kaart Zwemmen met dag, bad, trainer, afstand en tijd is ook goed. Vraag dan: "Die dinsdag zwemmen er twintig leden. Hoe vaak schrijf je de trainer op?" Daarom zijn het twee kaarten.
 
 **c.** (T2) Wie het is, de afstand en de tijd van elke deelname. De contributie, het bad, de trainer en de dag zijn niet nodig.
 
@@ -74,7 +78,7 @@ De contributie hoort bij het lid: die blijft gelijk, ook als Daan niet zwemt. De
 | Meting 2 | plant: R1, datum: 3 maart, hoogte: 3,9 cm, met: liniaal, door: Noor |
 | Proefopstelling | temperatuur: 21 graden |
 
-De eenheid (cm) en het meetmiddel (liniaal) horen bij de meting. Zonder eenheid kun je de getallen later niet lezen. Andere indelingen zijn goed als ze de test doorstaan: blijft het gegeven hetzelfde bij een volgende meting?
+De eenheid (cm) en het meetmiddel (liniaal) horen bij de meting. Zonder eenheid kun je de getallen later niet lezen. Noor en de liniaal zijn ook goed als ding. Hier staan ze als gegeven op de kaart Meting, omdat we verder niets van ze bijhouden. Andere indelingen zijn goed als ze de test doorstaan: klopt het gegeven nog als de meting voorbij is?
 
 **c.** (I) Twee van deze vier:
 
@@ -95,4 +99,4 @@ De eenheid (cm) en het meetmiddel (liniaal) horen bij de meting. Zonder eenheid 
 
 1. (R) Doel 1. De uitlening, met bijvoorbeeld de uitleendatum of de inleverdatum. Veelgemaakte fout: de lener of het boek als gebeurtenis noemen.
 2. (T1) Doel 2. Het boek. Veelgemaakte fout: de uitlening (maar het boek was ook gescheurd bij de vorige lener).
-3. (T2) Doel 3. De datum waarop het boek terugkwam. Veelgemaakte fout: een gegeven dat al in de tekst staat, zoals de inleverdatum of de naam. Vraag dan: "Staat het in de tekst?"
+3. (T2) Doel 3. De tijd waarop de step terugkwam. Veelgemaakte fout: een gegeven dat al in de tekst staat, zoals 15:00 of de naam. Vraag dan: "Staat het in de tekst?"

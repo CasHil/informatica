@@ -72,7 +72,7 @@ Daarna mondeling, uit D1.17: "Hoe pak je de prijs van de tweede bon in de lijst 
 4. Slide 5: vraag eerst wat de tweetallen hebben. Klik 1: Noor en de fiets krijgen een kaart, 8:15 en 16:40 houden hun stippellijn. Vraag: "Bij wie hoort 8:15?" Klik 2: de kaart Uitlening. Klik 3: het doel streept door wat niet nodig is.
 5. Een leerling zegt in eigen woorden wat er gebeurde. Dan slide 6.
 
-Helpende vraag: "Als Sam morgen dezelfde fiets leent, blijft 8:15 dan hetzelfde?"
+Helpende vraag: "Als de fiets weer terug is, hoort 8:15 dan nog bij de fiets?"
 
 ## Voordoen (hardop denken)
 
@@ -80,7 +80,7 @@ Helpende vraag: "Als Sam morgen dezelfde fiets leent, blijft 8:15 dan hetzelfde?
 
 De zinnen per klik staan in de notities.
 
-Gebruik bij stap 2 steeds dezelfde test: "Als dit later nog een keer gebeurt, hoort dit gegeven dan nog steeds bij die persoon of dat voorwerp?" Ja: het hoort daarbij. Nee: bij de gebeurtenis.
+Gebruik bij stap 2 steeds dezelfde test: "Als de gebeurtenis voorbij is, klopt dit gegeven dan nog steeds voor die persoon of dat voorwerp?" Ja: het hoort daarbij. Nee: bij de gebeurtenis.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -90,8 +90,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Sam reserveert om 18:30 een tafel. Waar hoort 18:30 bij? | C (de reservering) | 1 | Nog een situatie: "Yara leent een bal voor de gymles van donderdag" |
 | 2 | 10 | Horen "kaft gescheurd" en "uitgeleend op maandag" op dezelfde kaart, ja of nee? | Nee | 2 | Wijs op slide 10 aan dat elk ding een eigen kaart heeft |
-| 3 | 11 | Welk gegeven hoort bij het boek? | B (titel) | 2 | De test "blijft het hetzelfde?" op twee gegevens |
-| 4 | 13 | Nieuwe banden voor lekke fietsen: welke twee gegevens? | A (fietsnummer en soort schade) | 3 | Vraag bij elk gegeven: "Welke vraag beantwoordt dit?" |
+| 3 | 11 | Welk gegeven hoort bij het boek? | B (titel) | 2 | De test "klopt het nog als de uitlening voorbij is?" op twee gegevens |
+| 4 | 13 | Nieuwe banden voor lekke fietsen: welke twee gegevens? | A (fietsnummer en schade) | 3 | Vraag bij elk gegeven: "Welke vraag beantwoordt dit?" |
 | 5 | 14 | Opdracht 2c | zaalnummer en vrijdag 14:00 | 3 | Doe 2c samen |
 
 Wat een fout antwoord betekent:
@@ -105,7 +105,7 @@ Wat een fout antwoord betekent:
 **Slide 14, 5 minuten: werkblad opdracht 2.**
 
 - Doe a voor: Yara, zaal 2 en de reservering.
-- Doe b samen: de klas zegt bij elk gegeven het ding. Twijfelt iemand over de prijs, vraag dan: "Als iemand anders de zaal morgen huurt, is de prijs dan altijd hetzelfde?" (Bij de reservering.)
+- Doe b samen: de klas zegt bij elk gegeven het ding. Twijfelt iemand over de prijs, vraag dan: "Als de reservering voorbij is, hoort die 15 euro dan nog bij de zaal?" (Nee, het is wat Yara deze keer betaalt.)
 - De klas doet c alleen. Daarna moment 5, en dan klik je.
 
 ## Zelfstandig werken
@@ -127,7 +127,7 @@ Huiswerk havo: wat niet af is van 3 en 4. Huiswerk vwo: 3c, 3d, 4 en 5d, ongevee
 
 1. Wat is bij het lenen van een boek de gebeurtenis, en welk gegeven hoort erbij? (doel 1)
 2. Waar hoort "kaft gescheurd" bij: leerling, boek of uitlening? (doel 2, antwoord: boek)
-3. Daan leent boek 207 op maandag. Hij moet het vrijdag inleveren. Je wilt weten wie te laat is. Welk gegeven heb je nodig dat niet in de tekst staat? (doel 3, antwoord: de datum waarop het boek terugkwam)
+3. Yara huurt om 14:00 een step. Ze moet hem om 15:00 terugbrengen. Je wilt weten wie te laat is. Welk gegeven mist nog? (doel 3, antwoord: de tijd waarop de step terugkwam)
 
 Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%, begin de volgende les dan met één extra situatie bij dat doel.
 
@@ -152,9 +152,9 @@ Zeg "gegeven", niet "eigenschap".
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een gegeven hoort bij de persoon in de tekst | Moment 1, A of B; 8:15 bij Noor | Laat de klas twijfelen op slide 4 en 5 | "Als Noor morgen weer leent, is het dan nog 8:15?" | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 3 en 4 (§3.1) |
+| Een gegeven hoort bij de persoon in de tekst | Moment 1, A of B; 8:15 bij Noor | Laat de klas twijfelen op slide 4 en 5 | "Als de uitlening voorbij is, hoort 8:15 dan nog bij Noor?" | [Abdelaziz e.a. (2025)](https://doi.org/10.3389/feduc.2025.1554089), misconceptie 3 en 4 (§3.1) |
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print dubbelzijdig. Opdracht 1 ligt boven; de leerlingen draaien het blad pas om bij opdracht 2 (slide 14).
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Geen computer nodig.

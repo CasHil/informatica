@@ -21,6 +21,8 @@ Naam: ............................................  Klas: ..............
 | | |
 | | |
 
+<div style="page-break-before: always"></div>
+
 ## Opdracht 2: Yara reserveert een zaal
 
 > Yara reserveert zaal 2 voor vrijdag 14:00. Ze betaalt 15 euro.
@@ -41,7 +43,7 @@ Naam: ............................................  Klas: ..............
 
 > **Zo vind je de gegevens.** 1. Zoek de dingen: personen, voorwerpen en gebeurtenissen (iets wat gebeurt, zoals een uitlening). 2. Zet elk gegeven op de kaart van zijn ding. Een kaart is het lijstje met alle gegevens van één ding. 3. Kies welke gegevens het doel nodig heeft.
 >
-> Twijfel je bij stap 2? Stel je voor dat het later nog een keer gebeurt. Blijft het gegeven gelijk, dan hoort het bij de persoon of het voorwerp. Kan het dan anders zijn, zoals een tijd of een prijs, dan hoort het bij de gebeurtenis.
+> Twijfel je bij stap 2? Stel je voor dat de gebeurtenis voorbij is. Klopt het gegeven dan nog steeds voor die persoon of dat voorwerp, zoals een gescheurde kaft? Zet het dan op die kaart. Hoort het alleen bij die ene keer, zoals een dag, een tijd of een betaald bedrag? Dan hoort het bij de gebeurtenis.
 
 ## Opdracht 3: de zwemclub
 
@@ -133,7 +135,7 @@ Kies een hobby, een club of een app die je goed kent.
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Een gegeven is één feit, zoals een naam, een tijd of een nummer. Lees elke zin nog een keer.
-- **Opdracht 1, hint 2.** Neem 8:15. Stel dat Noor morgen weer leent. Is het dan weer 8:15?
+- **Opdracht 1, hint 2.** Neem 8:15. Zegt die tijd iets over Noor zelf, of alleen over deze ene keer lenen?
 - **Opdracht 2, hint 1.** Zoek eerst wie er iets doet, welk voorwerp er is en wat er gebeurt.
 - **Opdracht 2, hint 2.** Voor welk doel kijk je? Je wilt alleen weten welke zaal wanneer vol is.
 - **Opdracht 3, hint 1.** Er is meer dan één gebeurtenis of persoon. Wie doet er iets, en wat gebeurt er op dinsdag?
