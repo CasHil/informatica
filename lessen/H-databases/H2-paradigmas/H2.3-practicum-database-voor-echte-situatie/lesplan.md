@@ -208,4 +208,4 @@ Na de les: vraag 1 goed … %, verwijzing in `klanten` … %. Vraag 2 goed … %
 - Geef de drie bestanden ook digitaal, voor het huiswerk.
 - Per tweetal een computer met Python 3.11 of nieuwer en een map met `bouw.py`, `rijen.sql` (3 tafels, 5 vrijwilligers, 6 bezoekers, 14 reparaties) en `tabellen_sjabloon.sql`. Test vooraf op één computer: `python3 bouw.py`, dan `nieuw`, `@tabellen.sql` (je eigen ingevulde `tabellen_sjabloon.sql`) en `@rijen.sql`.
 - De meldingen komen uit SQLite 3.55; oudere versies kunnen andere woorden gebruiken, de oorzaak is dezelfde. Gebruik je DB Browser for SQLite of een online tool, controleer dan dat verwijzingen aanstaan; anders werkt controle 4 en mijlpaal 3 niet.
-- Wisbordjes en stiften, A3 of kladpapier voor het model, briefjes voor het exit-ticket, een pen om af te tekenen, en de lijst met tweetallen bij de deur.
+- Wisbordjes en stiften, A3 of kladpapier voor het model, briefjes voor het exit-ticket, een pen om af te tekenen, naamstokjes, en de lijst met tweetallen bij de deur.
