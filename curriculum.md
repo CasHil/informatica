@@ -197,8 +197,8 @@ Hier komen de vaardigheden van domein A samen, in een product voor een echte geb
 | P.8 | [Bouwronde 3: verwerken wat de demo opleverde](lessen/P-eindproject/P-eindproject/P.8-bouwronde-3-verwerken/lesplan.md) | A1, A3, D1, D2 | hv |
 | P.9 | [Eindproject 9: afmaken en opruimen](lessen/P-eindproject/P-eindproject/P.9-afmaken-en-opruimen/lesplan.md) | A1, A3, D1, D2 | hv |
 | P.10 | [Eindproject 10: testen met echte gebruikers](lessen/P-eindproject/P-eindproject/P.10-testen-met-echte-gebruikers/lesplan.md) | A1, F1 | hv |
-| P.11 | [Presenteren en opleveren](lessen/P-eindproject/P-eindproject/P.11-presenteren-en-opleveren/lesplan.md) | A1, A3 | hv |
-| P.12 | [Terugkijken: wat heb je gemaakt en wat doet het met mensen?](lessen/P-eindproject/P-eindproject/P.12-terugkijken/lesplan.md) | A4, A2 | hv (vwo: ethisch dilemma en wetenschappelijke context) |
+| P.11 | [Eindproject 11: presenteren en opleveren](lessen/P-eindproject/P-eindproject/P.11-presenteren-en-opleveren/lesplan.md) | A1, A3 | hv |
+| P.12 | [Eindproject 12: terugkijken op je project](lessen/P-eindproject/P-eindproject/P.12-terugkijken/lesplan.md) | A4, A2 | hv (vwo: ethisch dilemma en wetenschappelijke context) |
 
 ## Keuzethema's
 

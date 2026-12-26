@@ -1,4 +1,4 @@
-# Lesplan P.11: Presenteren en opleveren
+# Lesplan P.11: Eindproject 11: presenteren en opleveren
 
 Twee verkooppraatjes over hetzelfde programma. Na het eerste weet Ria dat het in Python gemaakt is, na het tweede of ze er iets aan heeft. De leerlingen bereiden hun eigen verhaal van twee minuten voor, met een proef en eerlijk erbij wat nog niet werkt. Daarna is er markt: de helft vertelt, de andere helft loopt rond en geeft feedback. Aan het eind levert elke groep alles in.
 
@@ -10,16 +10,16 @@ Twee verkooppraatjes over hetzelfde programma. Na het eerste weet Ria dat het in
 | **Niveau** | havo en vwo, met een eigen route bij het voorbereiden en bij de opleveropdracht |
 | **Duur** | 50 minuten; les 11 van de 12 lessen van het eindproject |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.10 Testen met echte gebruikers |
-| **Volgende les** | P.12 Terugkijken: wat heb je gemaakt en wat doet het met mensen? |
-| **Voorkennis** | het testrapport met bekende gebreken (P.10), een demo met een voorbereide proef, de vier onderdelen en de eindbalans (D1.25), een product met eisenlijst en tests (P.2, P.5 tot en met P.9), de README met vier vragen (P.9), de repository van de groep (P.4, P.5) |
+| **Vorige les** | P.10 Eindproject 10: testen met echte gebruikers |
+| **Volgende les** | P.12 Eindproject 12: terugkijken op je project |
+| **Voorkennis** | het testrapport met bekende gebreken (P.10), een demo met een voorbereide proef, de vier onderdelen en de eindbalans (D1.25, het eigen programma afronden), een product met eisenlijst en tests (P.2, P.5 tot en met P.9), de README met vier vragen (P.9), de repository van de groep (P.4, P.5) |
 
 **Mijlpaal 11: opgeleverd en gepresenteerd.** Vandaag is bewijs voor onderdeel 7, oplevering en presentatie, en voor het samenwerken per leerling (onderdeel 8). Niveau 2 vraagt een compleet opleverdossier en een pitch met probleem, gebruiker, proef en terugblik, waarin iedereen spreekt. Niveau 3 vraagt ook een reactie van de gebruiker en vragen beantwoorden zonder af te lezen. De vier criteria van de feedbackkaart (elk 0 tot 3):
 
 1. Gebruiker en probleem: na twee minuten kan een bezoeker in één zin zeggen voor wie het is en welk probleem het oplost.
 2. De proef: de voorbereide proef werkt en laat de taak van de gebruiker zien.
 3. Bewijs en eerlijkheid: een aantal testers en wat ze deden, plus de bekende gebreken.
-4. Iedereen spreekt en beantwoordt een vraag over zijn deel.
+4. Beide vertellers spreken en beantwoorden een vraag.
 
 **Het opleverdossier is geen nieuw werk.** Het is de repository van de groep (P.4, P.5): de README van P.9, bijgewerkt met de bekende gebreken uit het testrapport van P.10, plus een kop voor de volgende maker. Het product is bevroren sinds P.9.
 
@@ -56,11 +56,11 @@ De doelen komen op slide 6, nadat de klas op slide 3 tot 5 zelf heeft gemerkt da
 | 0:22 | Voorbereiden | 15 | Loopt langs de groepen | Opdracht 2 en 3 |
 | 0:29 | Demomarkt, ronde 1 | 16 | Kijkt bij zo veel mogelijk groepen | Opdracht 4 |
 | 0:37 | Demomarkt, ronde 2 | 17 | Idem; let op wie nog niet sprak | Rollen omgedraaid |
-| 0:46 | Afsluiting | 18 en 19 | Exit-ticket, haalt de opleverdossiers op | Vult het briefje in |
+| 0:46 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 3 minuten, met bij elk feit een vraag aan de klas.
 
-> **Loopt de les uit?** Doe slide 13 en 14 samen in één minuut; de criteria staan ook op de feedbackkaart. Maak het voorbereiden 5 minuten en sla het oefenen van de proef over. Sla de markt, het exit-ticket en het ophalen van de opleverdossiers nooit over.
+> **Loopt de les uit?** Doe slide 13 en 14 samen in één minuut; de criteria staan ook op de feedbackkaart. Maak het voorbereiden 5 minuten en sla het oefenen van de proef over. Sla de markt en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -98,16 +98,7 @@ Helpende vragen: "Wat wil Ria als eerste weten?", "Waar zag je dat het werkt?" e
 
 **Slide 9, 3 minuten.** Zes feiten over Kluslijst, één klik per feit. Vraag bij elk feit: "Helpt dit Ria beslissen of ze het wil gebruiken?" De klas voorspelt eerst: zeggen of weglaten.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het programma is 84 regels Python. Dat vraagt Ria niet. Weglaten; vraagt iemand ernaar, dan zeg ik het." |
-| 2 | "Drie testers kozen de dag zonder hulp. Dat is het bewijs dat de verbetering werkt. Zeggen." |
-| 3 | "Een lijst met dictionaries. Handig voor mij, niets voor Ria. Weglaten." |
-| 4 | "Ria vergat steeds wie de was ophing. Dat is het probleem, in haar woorden. Dat zeg ik als eerste." |
-| 5 | "Je moet de letter typen, niet het woord toevoegen. Dat zeg ik liever niet. Maar typt ze het woord, dan krijgt ze Onbekende keuze en weet ze niet waarom. Eerlijk kost tien seconden." |
-| 6 | "Vijf functies en een testbestand. Dat staat in de README; ik vertel het als iemand erom vraagt." |
-
-Slotzin: "Wat blijft er over? Het probleem, een proef, het bewijs en een gebrek: de vier delen. Mijn proef staat op papier: `t`, `was ophangen`, `do`, `l`. Zo gaat er niets mis."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -151,20 +142,21 @@ Doe na moment 2 de vier delen voor Kluslijst samen op het bord, één zin per de
 | 2b | De proef kiezen en opschrijven; één keer oefenen | 1 minuut |
 | 2c | Verdelen: wie zegt welke delen in welke ronde | 1 minuut |
 | 3 | Het opleverdossier afvinken; noteren wat nog ontbreekt | 2 minuten |
+| 6 | Een ware zin die misleidt, en hoe je die herstelt | extra |
 
 De groepen hebben het bewijs en de bekende gebreken al in het testrapport van P.10; de pitch is overnemen en kort maken. De README bijwerken kost 5 tot 10 minuten en is huiswerk. Vraag bij het rondlopen: "Hoe weet je dat dit Ria helpt beslissen?" en "Hoe weet je dat een ander dit kan starten?"
 
 **Slide 16 en 17, 17 minuten: de demomarkt.** Twee rondes van 8 minuten, met 1 minuut wisselen.
 
-- In elke ronde blijven twee leerlingen aan de tafel en zeggen samen de vier delen. In een groep van drie blijft in beide rondes de leerling die het minst sprak. Bij het laatste bezoek van ronde 2 gaat die leerling zelf één tafel langs en vult één kaart in.
+- In elke ronde blijven twee leerlingen aan de tafel en zeggen samen de vier delen. Groep van drie: in ronde 1 blijven A en C, B bezoekt. In ronde 2 blijven B en C, A bezoekt. C is de leerling die het minst sprak; bij het laatste bezoek gaat C zelf naar één tafel.
 - De anderen bezoeken in tweetallen twee tafels van een groep die ze niet kennen. Per bezoek 4 minuten: pitch 2 minuten, een vraag 1 minuut, de feedbackkaart 1 minuut. Elke leerling vult dus twee kaarten in (opdracht 4).
 - Is de echte gebruiker er, dan zit die bij de tafel van de eigen groep en krijgt de kaart voor de gebruiker.
 
 Kijk bij zo veel mogelijk groepen, ongeveer een minuut per groep, en noteer wat je ziet bij de vier criteria. Zeg zelf niets en help niet bij vragen. Wie niet sprak, krijgt van jou een vraag aan de tafel. Zeg om 0:45: "Laat de laatste feedbackkaart bij de groep achter."
 
-**Aftekenen.** Teken mijlpaal 11 af als het opleverdossier compleet is en je de groep hebt zien pitchen. Let voor het samenwerken op: spreekt iedereen, en kan iedereen een vraag over zijn deel beantwoorden?
+**Aftekenen.** Vandaag zie je de pitch. Het dossier bekijk je na de inleverdatum in de repository. Teken mijlpaal 11 af als het compleet is en je de groep hebt zien pitchen. Let voor het samenwerken op: spreekt iedereen, en kan iedereen een vraag over zijn deel beantwoorden?
 
-**Huiswerk** (ongeveer 15 minuten per leerling): de README bijwerken, het opleverdossier aanvullen en de oplevering aan de echte gebruiker geven met de kaart voor de gebruiker. Het antwoord gaat mee naar P.12; komt er geen antwoord, dan de reacties van de testers uit P.10. Vwo ook opdracht 5 (5 minuten).
+**Huiswerk** (ongeveer 15 minuten per leerling): de README bijwerken, het opleverdossier aanvullen en de oplevering aan de echte gebruiker geven met de kaart voor de gebruiker. Het antwoord gaat mee naar P.12; komt er geen antwoord, dan de reacties van de testers uit P.10. Vwo ook opdracht 5 (5 minuten). Zonder computer thuis werkt de leerling de README op school bij, vóór P.12.
 
 ## Afsluiting (exit-ticket)
 
@@ -174,7 +166,7 @@ Kijk bij zo veel mogelijk groepen, ongeveer een minuut per groep, en noteer wat 
 2. Noem twee dingen die in je README moeten staan voor iemand die jou niet kent. (doel 2; bijvoorbeeld hoe je het start, wat het kan en niet kan)
 3. Schrijf een top en een tip voor een groep die je zag, over één criterium. (doel 3)
 
-De groepen leveren ook het opleverdossier in op de afgesproken plek.
+Het opleverdossier bekijk je na de inleverdatum in de repository.
 
 Na de les: vraag 1 begint bij de gebruiker … % ("wij hebben … gemaakt" … %), vraag 2 twee dingen goed … %, vraag 3 top en tip met criterium … % ("leuk gedaan" … %). Is vraag 1 bij minder dan 80% goed, begin P.12 dan met één eerste zin die bij de gebruiker begint.
 
@@ -185,7 +177,7 @@ Na de les: vraag 1 begint bij de gebruiker … % ("wij hebben … gemaakt" … %
 - **Havo:** de vier delen met één bewijs uit de test, een proef met een gewoon geval, en een README met starten, wat het kan en wat het niet kan.
 - **Vwo:** de pitch noemt ook wat de test niet liet zien (hoe weinig testers, wie het waren), de proef bevat een randgeval, en in opdracht 5 krijgt elk bekend gebrek een voorstel voor een oplossing.
 - **Dubbele les:** een klassikale slotronde, elke groep twee minuten met een vraag uit de klas. Tien groepen kosten ongeveer 25 minuten.
-- **Sneller klaar:** de pitch oefenen met de klok, of de README aanvullen met een voorbeeld van de uitvoer.
+- **Sneller klaar:** de pitch oefenen met de klok, daarna opdracht 6.
 - **Meer steun nodig:** gebruik de beginzinnen in opdracht 2a; de proef mag de taak uit de test van P.10 zijn.
 
 ## Misconcepties
