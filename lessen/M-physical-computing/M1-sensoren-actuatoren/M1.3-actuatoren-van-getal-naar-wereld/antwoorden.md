@@ -121,5 +121,5 @@ Bij 60 is `60 < 60` onwaar, dus de lamp is uit. Dat is het randgeval uit M1.2.
 ## Exit-ticket
 
 1. (R, doel 1) pin1 gaat uit. Veelgemaakte fouten: "pin1 gaat aan" (0 en 1 omgedraaid) of "er gebeurt niets".
-2. (T1, doel 2) 256 (25 * 1023 / 100 = 255,75), en de pin staat een kwart van de tijd aan. 255 is ook goed als de leerling zegt dat het om een kwart van 1023 gaat. Veelgemaakte fouten: 25 (het percentage als waarde), 250 (maximum 1000) en "een kwart van de spanning".
-3. (T2, doel 3) 622: donker = 255 - 100 = 155, en 155 * 1023 / 255 = 621,8. Veelgemaakte fouten: 100 (het licht doorgeschreven), 401 (zonder omdraaien) of 623 (afrondfout).
+2. (T1, doel 2) 307 (30 * 1023 / 100 = 306,9), en de pin staat 30% van de tijd aan. Veelgemaakte fouten: 30 (het percentage als waarde), 300 (maximum 1000) en "30% van de spanning".
+3. (T2, doel 3) 341: donker = 255 - 170 = 85, en 85 * 1023 / 255 = 341. Veelgemaakte fouten: 170 (het licht doorgeschreven) of 682 (vergeten om te draaien).

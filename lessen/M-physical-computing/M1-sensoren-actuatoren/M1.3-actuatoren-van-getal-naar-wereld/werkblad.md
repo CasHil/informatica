@@ -40,7 +40,7 @@ sleep(2000)
 pin1.write_digital(0)
 ```
 
-**a.** Voorspel eerst: hoeveel regels met `pin1` staan er in de uitvoer van de simulatie, en op welke tijd? Voer het programma uit in de simulatie en vergelijk.
+**a.** Voorspel eerst: hoeveel regels met `pin1` staan er in de uitvoer van de simulatie, en op welke tijd? Voer het programma uit in de simulatie en vergelijk. Op een echte micro:bit zonder ledje op pin1 zie je niets.
 
 ......................................................
 
@@ -48,7 +48,7 @@ pin1.write_digital(0)
 
 ......................................................
 
-**c.** Pas het programma aan zodat pin1 drie keer knippert: een halve seconde aan, een halve seconde uit. Gebruik een `for`-lus. Hoeveel regels met `pin1` staan er nu in de uitvoer?
+**c.** Pas het programma aan zodat pin1 drie keer knippert: een halve seconde aan, een halve seconde uit. Gebruik een `for`-lus: `for i in range(3):` herhaalt de ingesprongen regels 3 keer. Hoeveel regels met `pin1` staan er nu in de uitvoer?
 
 ......................................................
 
@@ -82,7 +82,7 @@ pin1.write_digital(0)
 | --- | --- | --- | --- | --- |
 | **dimmer(licht)** | | | | |
 
-**c.** Zet de functie in een programma met `while True`, `pin1.write_analog(dimmer(licht))` en `sleep(200)`. Test het. Op de micro:bit zet je er `print(dimmer(licht))` bij en leg je je hand op het display. In de simulatie zet je `sim.wereld.licht = 51` in `start.py`, onder `except ImportError:`.
+**c.** Zet de functie in een programma met `while True`, `pin1.write_analog(dimmer(licht))` en `sleep(200)`. Test het. Op de micro:bit zet je er `print(dimmer(licht))` bij en leg je je hand op het display. In de simulatie verander je het licht: zet `sim.wereld.licht = 51` in `start.py`, direct onder de regel die begint met `sim.stop_na`.
 
 Dit zie ik: ......................................................
 

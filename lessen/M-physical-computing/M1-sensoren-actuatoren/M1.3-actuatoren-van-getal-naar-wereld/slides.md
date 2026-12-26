@@ -265,7 +265,7 @@ class: cols-2-slide
 1. Open `start.py` (van je docent)
 2. Typ eronder de regels van opdracht 1
 3. Zet ze in `while True`, met `sleep(200)`, en start
-4. Verander het licht (hand erop, of de simulatie)
+4. Verander het licht (hand erop, of de simulatie). Geen ledje op pin1? Zet `print(waarde)` in de lus.
 
 </div>
 <div>
@@ -312,12 +312,12 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat
 # Wat neem je mee uit deze les?
 
 1. Wat doet `pin1.write_digital(0)`?
-2. Welke waarde geeft 25% met `write_analog`? Hoe lang staat de pin dan aan?
-3. Het licht is 100. Wat schrijft de dimmer naar de pin?
+2. Welke waarde geeft 30% met `write_analog`? Hoe lang staat de pin dan aan?
+3. Het licht is 170. Wat schrijft de dimmer naar de pin?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Antwoorden: 1 (doel 1) pin1 gaat uit (of: zet de spanning uit). 2 (doel 2) 256 (25 * 1023 / 100 = 255,75, dus 256), en een kwart van de tijd aan. 3 (doel 3) donker = 155, 155 * 1023 / 255 = 621,8, dus 622.
+Antwoorden: 1 (doel 1) pin1 gaat uit (of: zet de spanning uit). 2 (doel 2) 307 (30 * 1023 / 100 = 306,9, dus 307), en 30% van de tijd aan. 3 (doel 3) donker = 85, 85 * 1023 / 255 = 341.
 Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan begint M1.4 met één omrekenvoorbeeld. Is het bij vraag 2 minder dan 80%, dan begint M1.4 met één opgave: 50% van 1023 is welk getal?
 -->
 

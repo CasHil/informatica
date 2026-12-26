@@ -21,7 +21,7 @@ M1.4 gaat ervan uit dat de leerling `write_digital` en `write_analog` kent; beid
 Aan het eind van de les kan de leerling:
 
 1. een actuator aan en uit zetten met `write_digital`, en de volgorde aan, wachten, uit **bepalen** (toepassen). Je laat het zien door de goede volgorde te kiezen en op te schrijven wat `write_digital(0)` doet.
-2. een percentage **omzetten** in een getal voor `write_analog` (0 tot en met 1023), en zeggen hoe lang de pin dan aan staat (toepassen). Je laat het zien door 25% om te zetten en de inschakelduur erbij te schrijven.
+2. een percentage **omzetten** in een getal voor `write_analog` (0 tot en met 1023), en zeggen hoe lang de pin dan aan staat (toepassen). Je laat het zien door 30% om te zetten en de inschakelduur erbij te schrijven.
 3. een sensorwaarde **omrekenen** naar een actuatorwaarde, zodat een sensor een actuator stuurt (toepassen). Je laat het zien door bij een lichtwaarde de waarde voor de pin uit te rekenen.
 
 De doelen komen pas op slide 6: de klas ontdekt eerst dat heel snel aan en uit een tussenstand geeft.
@@ -77,7 +77,7 @@ Helpende vragen: "Wat verandert er als de lamp langer aan is?" en "Waarom zie je
 
 **Slide 9, 4 minuten.** Zet 0, 256, 512 en 1023 naast 0, 25, 50 en 100 procent. Zeg: "Dezelfde schaal als `read_analog` uit M1.2, nu de andere kant op."
 
-**Slide 11, 2 minuten.** Bedien de simulatie in het venster dat de klas ziet. Vraag eerst: "Het wordt donker. Welke kant moet de balk op?" Zet het licht dan op 0 en op 255. Een leerling legt uit waarom het omgekeerd gaat.
+**Slide 11, 3 minuten.** Bedien de simulatie in het venster dat de klas ziet. Vraag eerst: "Het wordt donker. Welke kant moet de balk op?" Zet het licht dan op 0 en op 255. Een leerling legt uit waarom het omgekeerd gaat.
 
 **Verbinding:** op slide 12 koppel je de vier regels aan de schuif en de balk van slide 11.
 
@@ -142,8 +142,8 @@ Ga eerst naar wie bij de wisbordjes twijfelde; wie bij moment 4 of 6 fout zat, b
 **Slide 16, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat doet `pin1.write_digital(0)`? (doel 1; pin1 gaat uit)
-2. Welke waarde geeft 25% bij `write_analog`, en hoe lang staat de pin dan aan? (doel 2; 256, een kwart van de tijd)
-3. Het licht is 100. Wat schrijft de dimmer naar de pin? (doel 3; 622)
+2. Welke waarde geeft 30% bij `write_analog`, en hoe lang staat de pin dan aan? (doel 2; 307, 30% van de tijd)
+3. Het licht is 170. Wat schrijft de dimmer naar de pin? (doel 3; 341)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 2 onder de 80%, begin M1.4 dan met "50% van 1023 is welk getal?". Is vraag 3 onder de 80%, begin dan met één omrekenvoorbeeld.
 
