@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je maakt met een paar vaste regels codes, en je past die regels aan.
 
-> **Zo lees je de regels.** Een symbool dat links van een pijl staat, zoals SOM, LETTER of CIJFER, is een **nonterminal**: dat moet je nog vervangen. Al het andere is een **terminal**: dat blijft staan, ook de A, B en C in de Stallingtaal. Je vervangt steeds de meest linkse nonterminal. Een pijl `→` betekent: vervang de linkerkant door de rechterkant. Een streepje `|` betekent "of". Het **startsymbool** is het symbool waar je mee begint.
+> **Zo lees je de regels.** Een symbool dat links van een pijl staat, zoals SOM, LETTER of CIJFER, is een **nonterminal**: dat moet je nog vervangen. Al het andere is een **terminal**: dat blijft staan, ook de A, B en C in de Stallingtaal. Je vervangt steeds de meest linkse nonterminal. Een pijl `→` betekent: vervang de linkerkant door de rechterkant. Een streepje `|` betekent "of". Het **startsymbool** is de nonterminal waar je mee begint, zoals SOM of PLEK.
 
 ## Opdracht 1: maak woorden met de Stallingtaal
 
@@ -128,7 +128,7 @@ CIJFER → 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
 
 ..................................................................................
 
-**c.** Pas de regels aan, zodat ook de uren 20 tot en met 23 kunnen, maar `24:00` niet. Je mag een regel toevoegen.
+**c.** Pas de regels aan, zodat ook de uren 20 tot en met 23 kunnen, maar `24:00` niet. Tip: na de 2 mogen maar vier cijfers komen. Verzin daar een nieuwe nonterminal voor, met een eigen regel.
 
 ..................................................................................
 

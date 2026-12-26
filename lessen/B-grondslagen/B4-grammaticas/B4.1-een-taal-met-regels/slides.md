@@ -170,7 +170,7 @@ Doel 1 controleer ik met controle 2 en 4, doel 2 met controle 1, doel 3 met cont
 
 </div>
 
-SOM en CIJFER heten **nonterminals**. Die moet je nog vervangen.
+Een naam die links van een pijl staat, zoals SOM, heet een **nonterminal**. Die moet je nog vervangen.
 
 <style>
 .rg p { font-size: 52px; margin: 0.5em 0 0.6em; }
@@ -266,6 +266,7 @@ CONTROLE 2 (0:21 tot 0:23), doel 1. Wisbordjes. De klas doet het nu zelf, ik doe
 Goed: D. Dan staat er 7 + CIJFER en volgt CIJFER → 2.
 Wie A kiest, wil nog een plus erbij: laat zien dat het woord dan 7+2+... wordt. Wie B kiest, probeert 2 neer te zetten terwijl er nog geen CIJFER staat: er is geen CIJFER om te vervangen. Wie C kiest, heeft de 7 al.
 Minder dan 80% goed: nog één keer samen bouwen op het bord: 5+1.
+Wie klaar is: "Hoeveel stappen kost een woord met 10 cijfers? En met n?" (20 en 2n)
 -->
 
 ---
@@ -340,6 +341,7 @@ Ik doe, wij doen, jij doet: ik bouw A07 hardop op het bord (1a). Dan bouwen de t
 Controle: ik loop langs de bordjes. Goede woorden hebben een letter A, B of C en daarna twee cijfers. Veelgemaakte fouten: A7 (te kort), D12 (D is geen LETTER), 12A (volgorde omgedraaid).
 Klik: het startsymbool en twee voorbeelden, na de controle.
 Minder dan 80% goed: opdracht 1 samen doen, ronde voor ronde met de regels op het bord.
+Zeg erbij: "A, B en C zijn hier terminals. Ze staan nergens links van een pijl, dus ze blijven staan."
 -->
 
 ---
@@ -368,7 +370,7 @@ clicks: 4
   :breed="190"
   :rijen="[
     { code: '42', uit: 'ja', bij: 'Gewoon een getal' },
-    { code: '007', uit: 'nee', bij: 'SyntaxError: nullen vooraan mogen niet' },
+    { code: '007', uit: 'nee', bij: 'SyntaxError: na een 0 vooraan mogen alleen nullen komen' },
     { code: '0', uit: 'ja', bij: 'Eén nul is een getal' },
     { code: '4 2', uit: 'nee', bij: 'SyntaxError: een spatie mag niet in een getal' },
   ]"

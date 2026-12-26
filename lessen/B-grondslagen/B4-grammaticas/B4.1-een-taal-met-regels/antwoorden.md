@@ -26,7 +26,7 @@ Na stap 4 staan er alleen terminals: A07 is een woord.
 | 3 | CIJFER → 9 | C 9 CIJFER |
 | 4 | CIJFER → 9 | C 9 9 |
 
-Let op de volgorde: steeds het meest linkse hoofdletterwoord.
+Let op de volgorde: steeds de meest linkse nonterminal. A, B en C zijn terminals.
 
 **c.** (T1) Een letter A, B of C gevolgd door twee cijfers, bijvoorbeeld B42.
 
