@@ -1,0 +1,1905 @@
+{
+  "version": 3,
+  "sha": "f26053b248d2a0b5ad5475ebde33262979fb5060",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-123.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D1.17 opens with what the student learns",
+      "path": "/les/D1.17/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je bewaart van veel leerlingen meerdere gegevens tegelijk en haalt eruit wat je zoekt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je bewaart van veel leerlingen meerdere gegevens tegelijk en haalt eruit wat je zoekt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "Een lijst van dictionaries"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "Een lijst van dictionaries"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        }
+      ],
+      "path": "/les/D1.16/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        }
+      ],
+      "path": "/les/D1.16/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        }
+      ],
+      "path": "/les/D1.16/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        }
+      ],
+      "path": "/les/D1.16/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        }
+      ],
+      "path": "/les/D1.16/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        }
+      ],
+      "path": "/les/D1.16/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        },
+        {
+          "before": "page-9-spot-7-before.png",
+          "after": "page-9-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Met de vier nummers van opdracht 2: 770 seconden en 12 minuten en 50 seconden. Wie bij c een nummer heeft toegevoegd, krijgt een hoger totaal."
+        },
+        {
+          "kind": "added",
+          "text": "Met de vier nummers van opdracht 3: 770 seconden en 12 minuten en 50 seconden. Wie bij c een nummer heeft toegevoegd, krijgt een hoger totaal."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) Bij a staat links van de = een sleutel op de kaart: leerling[\"cijfer\"]. De lusvariabele leerling is op dat moment een naamkaartje aan de kaart zelf, dezelfde die in de lijst zit. Je verandert dus iets óp de kaart, en die kaart zit in de lijst. Dit is q[0] = 99 uit opdracht 5 van D1.13: via een tweede naamkaartje verander je de inhoud."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Bij a staat links van de = een sleutel op de kaart: leerling[\"cijfer\"]. De lusvariabele leerling is op dat moment een naamkaartje aan de kaart zelf, dezelfde die in de lijst zit. Je verandert dus iets óp de kaart, en die kaart zit in de lijst. Dit is q[0] = 99 uit opdracht 6 van D1.13: via een tweede naamkaartje verander je de inhoud."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voor de docent: vwo heeft dit eerder gezien bij lijsten (D1.13, opdracht 5: twee namen, één lijst; D1.14, opdracht 5c: een functie die een lijst verandert). Nieuw is dat het ook voor de lusvariabele en voor een dictionary geldt. D1.14 noemt de lusvariabele \"een los vakje met een kopie van de waarde\". Bij getallen en tekst merk je het verschil met een naamkaartje nooit, omdat je die niet van binnen kunt veranderen. Een dictionary en een lijst wel. Havo heeft opdracht 5 van D1.13 niet gemaakt; daarom is deze opdracht alleen voor vwo."
+        },
+        {
+          "kind": "added",
+          "text": "Voor de docent: vwo heeft dit eerder gezien bij lijsten (D1.13, opdracht 6: twee namen, één lijst; D1.14, opdracht 5c: een functie die een lijst verandert). Nieuw is dat het ook voor de lusvariabele en voor een dictionary geldt. D1.14 noemt de lusvariabele \"een los vakje met een kopie van de waarde\". Bij getallen en tekst merk je het verschil met een naamkaartje nooit, omdat je die niet van binnen kunt veranderen. Een dictionary en een lijst wel. Havo heeft opdracht 6 van D1.13 niet gemaakt; daarom is deze opdracht alleen voor vwo."
+        }
+      ],
+      "path": "/les/D1.17/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Met de vier nummers van opdracht 2: 770 seconden en 12 minuten en 50 seconden. Wie bij c een nummer heeft toegevoegd, krijgt een hoger totaal."
+        },
+        {
+          "kind": "added",
+          "text": "Met de vier nummers van opdracht 3: 770 seconden en 12 minuten en 50 seconden. Wie bij c een nummer heeft toegevoegd, krijgt een hoger totaal."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) Bij a staat links van de = een sleutel op de kaart: leerling[\"cijfer\"]. De lusvariabele leerling is op dat moment een naamkaartje aan de kaart zelf, dezelfde die in de lijst zit. Je verandert dus iets óp de kaart, en die kaart zit in de lijst. Dit is q[0] = 99 uit opdracht 5 van D1.13: via een tweede naamkaartje verander je de inhoud."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Bij a staat links van de = een sleutel op de kaart: leerling[\"cijfer\"]. De lusvariabele leerling is op dat moment een naamkaartje aan de kaart zelf, dezelfde die in de lijst zit. Je verandert dus iets óp de kaart, en die kaart zit in de lijst. Dit is q[0] = 99 uit opdracht 6 van D1.13: via een tweede naamkaartje verander je de inhoud."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voor de docent: vwo heeft dit eerder gezien bij lijsten (D1.13, opdracht 5: twee namen, één lijst; D1.14, opdracht 5c: een functie die een lijst verandert). Nieuw is dat het ook voor de lusvariabele en voor een dictionary geldt. D1.14 noemt de lusvariabele \"een los vakje met een kopie van de waarde\". Bij getallen en tekst merk je het verschil met een naamkaartje nooit, omdat je die niet van binnen kunt veranderen. Een dictionary en een lijst wel. Havo heeft opdracht 5 van D1.13 niet gemaakt; daarom is deze opdracht alleen voor vwo."
+        },
+        {
+          "kind": "added",
+          "text": "Voor de docent: vwo heeft dit eerder gezien bij lijsten (D1.13, opdracht 6: twee namen, één lijst; D1.14, opdracht 5c: een functie die een lijst verandert). Nieuw is dat het ook voor de lusvariabele en voor een dictionary geldt. D1.14 noemt de lusvariabele \"een los vakje met een kopie van de waarde\". Bij getallen en tekst merk je het verschil met een naamkaartje nooit, omdat je die niet van binnen kunt veranderen. Een dictionary en een lijst wel. Havo heeft opdracht 6 van D1.13 niet gemaakt; daarom is deze opdracht alleen voor vwo."
+        }
+      ],
+      "path": "/les/D1.17/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        },
+        {
+          "before": "page-11-spot-8-before.png",
+          "after": "page-11-spot-8-after.png"
+        },
+        {
+          "before": "page-11-spot-9-before.png",
+          "after": "page-11-spot-9-after.png"
+        },
+        {
+          "before": "page-11-spot-10-before.png",
+          "after": "page-11-spot-10-after.png"
+        },
+        {
+          "before": "page-11-spot-11-before.png",
+          "after": "page-11-spot-11-after.png"
+        },
+        {
+          "before": "page-11-spot-12-before.png",
+          "after": "page-11-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "removed",
+          "text": "Computers met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1, 2, 3 en 5a zijn op papier."
+        },
+        {
+          "kind": "removed",
+          "text": "Het bestand nummers.py met de lijst van opdracht 3 op het werkblad, klaargezet waar leerlingen hun werk ophalen."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's, en per leerling één werkblad."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Voor de beurten: naamstokjes."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een computer met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1, 2, 3 en 5a zijn op papier."
+        },
+        {
+          "kind": "added",
+          "text": "De bestanden nummers.py (lijst van opdracht 3) en leerlingen.py (lijst van opdracht 2), klaargezet waar leerlingen hun werk ophalen."
+        },
+        {
+          "kind": "added",
+          "text": "Deel het werkblad bij slide 3 uit. Het kader met code staat op bladzijde 2. Laat de klas het blad pas na slide 5 omdraaien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Klik op slide 9 de laatste twee kaarten vlot door en doe op slide 11 alleen het veranderen (klik 0 tot en met 2). Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten; opdracht 4 wordt dan huiswerk. Sla slide 9 en 10 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Klik op slide 9 de laatste twee kaarten vlot door en laat opdracht 2b vallen: opdracht 3c en 4b oefenen hetzelfde. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt opdracht 3, vwo opdracht 6. Opdracht 4 wordt dan huiswerk. Sla slide 9 en 10 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Daarna mondeling, uit S.2: \"De robot voert herhaal 3 keer: vooruit, draai links uit. Hoeveel opdrachten zijn dat?\" Zes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbinding: de drie vragen van opdracht 1 komen terug: vraag a op slide 7, vraag b op slide 9 en vraag c bij opdracht 2c. Op slide 7 zet je de index van D1.13 en de sleutel van D1.16 achter elkaar."
+        },
+        {
+          "kind": "added",
+          "text": "Verbinding: de drie vragen van opdracht 1 komen terug: vraag a op slide 7, vraag b op slide 9 en vraag c bij opdracht 2c. Op slide 7 zet je de index van D1.13 (lijsten) en de sleutel van D1.16 (dictionaries) achter elkaar."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"leerlingen[1][\"cijfer\"]: twee paar haken. Wat komt er op het scherm? Schrijf het op.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik lees van links naar rechts. leerlingen[1] is de kaart op index 1: de hele kaart van Noor.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Op die kaart zoek ik de sleutel cijfer, precies zoals vorige les.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Daar staat 8.0. Eerst de kaart, dan de sleutel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"leerlingen[3][\"naam\"]. Welke kaart? Welke sleutel?\" De klas zegt het."
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Index 3, de sleutel naam: Yara.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Wie zitten er in 4B? Dat zocht je net met de hand. Wat print de lus?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"De lus pakt het eerste element: een hele kaart. leerling is nu de kaart van Sam. Ik heb geen index nodig.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat staat er bij klas? 4A. Dat is geen 4B, dus ik sla het blok over.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 tot 5 \"De volgende kaart: Noor. Klas 4B. Ja, dus ik print van deze kaart de naam: Noor.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 tot 10 De kaarten van Daan en Yara. De klas zegt de zinnen, jij klikt."
+        },
+        {
+          "kind": "removed",
+          "text": "11 \"De kaarten zijn op. Twee namen, zoals jullie met de hand vonden.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"leerlingen[2][\"cijfer\"] = 6.0. Daan heeft een herkansing gemaakt. Wat verandert er?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 en 2 \"Welke kaart? Index 2, Daan. Welke sleutel? cijfer. Die waarde wordt 6.0, alleen op deze kaart.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Tess komt erbij. Ik maak een losse kaart met dezelfde drie sleutels, precies zo gespeld.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"append zet de kaart achteraan de lijst, op index 4. append is van de lijst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"len telt de kaarten: vijf. Niet vijftien gegevens.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, Ja: de leerling denkt dat elke lijst met gegevens een lijst van dictionaries is."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, losse waarde: de leerling ziet niet dat je zonder sleutel de hele dictionary krijgt."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, B (Zeewind): telt vanaf 1. C (2022): de goede kaart, de verkeerde sleutel. D (fout): denkt dat twee paar haken niet kan."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, index: de leerling denkt dat de lus een nummer geeft in plaats van een kaart."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, B (4): ziet de if niet. C (12.0): telt de cijfers op in plaats van 1. D (Sam Daan): denkt dat de lus namen print, maar de print staat buiten de lus."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 6, B: haken omgedraaid; de lijst heeft geen sleutels. C: telt vanaf 1. D: vervangt de hele kaart door het getal 9."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 6, tweede deel: nieuw.append(leerlingen) draait het om. leerlingen[4] = nieuw geeft een IndexError."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 7, 27.0: de deling vergeten. 9.0: gedeeld door het aantal sleutels. Vier getallen: denkt dat de print in de lus staat."
+        },
+        {
+          "kind": "added",
+          "text": "Wat een fout antwoord betekent, staat in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 3, dan 4a en 4b; vwo maakt opdracht 4a en 4b, dan 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "De slide zegt het al: havo maakt opdracht 3, dan 4a en 4b; vwo maakt opdracht 4b en 6, dan 5a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4a en 4b vastzetting De afspeellijst op de computer: lus aanpassen en selecteren in de les in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "4c verdieping Een nummer toevoegen met input en append huiswerk in de les of huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "4a vastzetting De afspeellijst op de computer: een lus aanpassen in de les overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "4b vastzetting Selecteren met een if in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "4c verdieping Een nummer toevoegen met input en append huiswerk huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5a en 5b verdieping Een dictionary met een lijst erin, een functie gemiddelde overslaan in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "5c tot 5e verdieping Het hoogste gemiddelde, een cijfer toevoegen overslaan huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "6 verdieping Is de lusvariabele een kopie? overslaan huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "5a verdieping Een dictionary met een lijst erin overslaan in de les"
+        },
+        {
+          "kind": "added",
+          "text": "5b tot 5e verdieping Gemiddelden, een cijfer toevoegen overslaan huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "6 verdieping Is de lusvariabele een kopie? overslaan in de les"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk havo is ongeveer 20 minuten, vwo ongeveer 30 minuten, allebei op de computer. Zet de lijst nummers vooraf klaar als bestand nummers.py; anders kost overtypen drie minuten. Wie bij moment 5 of 7 fout had, maakt eerst met jou havo 3a of vwo 4a."
+        },
+        {
+          "kind": "added",
+          "text": "Wat van de route niet af is, komt bij het huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo: opdracht 4c tot en met 4f, ongeveer 20 minuten. Huiswerk vwo: opdracht 4c tot en met 4f en 5b tot en met 5e, ongeveer 30 minuten. Wie thuis geen computer heeft, schrijft de code op papier en test die de volgende les. Zet de lijsten vooraf klaar als nummers.py en leerlingen.py; anders kost overtypen drie minuten. Wie bij moment 5 of 7 fout had, maakt eerst met jou havo 3a of vwo 4a."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1 goed … %. Vraag 2: goede lus … %, dieren[\"naam\"] … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, loop dan in D1.18 bij het zelfstandig werken eerst langs die leerlingen."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1 goed … %. Vraag 2: goede lus … %, dieren[\"naam\"] … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, loop dan in D1.18 (bestanden) bij het zelfstandig werken eerst langs die leerlingen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: slaat opdracht 3 over en zet de structuren een laag dieper in elkaar: een dictionary met een lijst erin en een functie die het gemiddelde teruggeeft (opdracht 5). In opdracht 6 ontdekken ze dat de lusvariabele de kaart zelf is en geen kopie; dat bouwt voort op het naamkaartje uit D1.13, dat havo niet heeft gehad."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: slaat opdracht 3 over en zet de structuren een laag dieper in elkaar: een dictionary met een lijst erin en een functie die het gemiddelde teruggeeft (opdracht 5). In opdracht 6, die ze in de les maken, ontdekken ze dat de lusvariabele de kaart zelf is en geen kopie; dat bouwt voort op het naamkaartje uit D1.13, dat havo niet heeft gehad."
+        }
+      ],
+      "path": "/les/D1.17/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        },
+        {
+          "before": "page-12-spot-8-before.png",
+          "after": "page-12-spot-8-after.png"
+        },
+        {
+          "before": "page-12-spot-9-before.png",
+          "after": "page-12-spot-9-after.png"
+        },
+        {
+          "before": "page-12-spot-10-before.png",
+          "after": "page-12-spot-10-after.png"
+        },
+        {
+          "before": "page-12-spot-11-before.png",
+          "after": "page-12-spot-11-after.png"
+        },
+        {
+          "before": "page-12-spot-12-before.png",
+          "after": "page-12-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 13,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "removed",
+          "text": "Computers met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1, 2, 3 en 5a zijn op papier."
+        },
+        {
+          "kind": "removed",
+          "text": "Het bestand nummers.py met de lijst van opdracht 3 op het werkblad, klaargezet waar leerlingen hun werk ophalen."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's, en per leerling één werkblad."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Voor de beurten: naamstokjes."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een computer met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1, 2, 3 en 5a zijn op papier."
+        },
+        {
+          "kind": "added",
+          "text": "De bestanden nummers.py (lijst van opdracht 3) en leerlingen.py (lijst van opdracht 2), klaargezet waar leerlingen hun werk ophalen."
+        },
+        {
+          "kind": "added",
+          "text": "Deel het werkblad bij slide 3 uit. Het kader met code staat op bladzijde 2. Laat de klas het blad pas na slide 5 omdraaien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Klik op slide 9 de laatste twee kaarten vlot door en doe op slide 11 alleen het veranderen (klik 0 tot en met 2). Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten; opdracht 4 wordt dan huiswerk. Sla slide 9 en 10 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Klik op slide 9 de laatste twee kaarten vlot door en laat opdracht 2b vallen: opdracht 3c en 4b oefenen hetzelfde. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt opdracht 3, vwo opdracht 6. Opdracht 4 wordt dan huiswerk. Sla slide 9 en 10 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Daarna mondeling, uit S.2: \"De robot voert herhaal 3 keer: vooruit, draai links uit. Hoeveel opdrachten zijn dat?\" Zes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbinding: de drie vragen van opdracht 1 komen terug: vraag a op slide 7, vraag b op slide 9 en vraag c bij opdracht 2c. Op slide 7 zet je de index van D1.13 en de sleutel van D1.16 achter elkaar."
+        },
+        {
+          "kind": "added",
+          "text": "Verbinding: de drie vragen van opdracht 1 komen terug: vraag a op slide 7, vraag b op slide 9 en vraag c bij opdracht 2c. Op slide 7 zet je de index van D1.13 (lijsten) en de sleutel van D1.16 (dictionaries) achter elkaar."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"leerlingen[1][\"cijfer\"]: twee paar haken. Wat komt er op het scherm? Schrijf het op.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik lees van links naar rechts. leerlingen[1] is de kaart op index 1: de hele kaart van Noor.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Op die kaart zoek ik de sleutel cijfer, precies zoals vorige les.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Daar staat 8.0. Eerst de kaart, dan de sleutel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"leerlingen[3][\"naam\"]. Welke kaart? Welke sleutel?\" De klas zegt het."
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Index 3, de sleutel naam: Yara.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Wie zitten er in 4B? Dat zocht je net met de hand. Wat print de lus?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"De lus pakt het eerste element: een hele kaart. leerling is nu de kaart van Sam. Ik heb geen index nodig.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat staat er bij klas? 4A. Dat is geen 4B, dus ik sla het blok over.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 tot 5 \"De volgende kaart: Noor. Klas 4B. Ja, dus ik print van deze kaart de naam: Noor.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 tot 10 De kaarten van Daan en Yara. De klas zegt de zinnen, jij klikt."
+        },
+        {
+          "kind": "removed",
+          "text": "11 \"De kaarten zijn op. Twee namen, zoals jullie met de hand vonden.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"leerlingen[2][\"cijfer\"] = 6.0. Daan heeft een herkansing gemaakt. Wat verandert er?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 en 2 \"Welke kaart? Index 2, Daan. Welke sleutel? cijfer. Die waarde wordt 6.0, alleen op deze kaart.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Tess komt erbij. Ik maak een losse kaart met dezelfde drie sleutels, precies zo gespeld.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"append zet de kaart achteraan de lijst, op index 4. append is van de lijst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"len telt de kaarten: vijf. Niet vijftien gegevens.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, Ja: de leerling denkt dat elke lijst met gegevens een lijst van dictionaries is."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, losse waarde: de leerling ziet niet dat je zonder sleutel de hele dictionary krijgt."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, B (Zeewind): telt vanaf 1. C (2022): de goede kaart, de verkeerde sleutel. D (fout): denkt dat twee paar haken niet kan."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, index: de leerling denkt dat de lus een nummer geeft in plaats van een kaart."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, B (4): ziet de if niet. C (12.0): telt de cijfers op in plaats van 1. D (Sam Daan): denkt dat de lus namen print, maar de print staat buiten de lus."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 6, B: haken omgedraaid; de lijst heeft geen sleutels. C: telt vanaf 1. D: vervangt de hele kaart door het getal 9."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 6, tweede deel: nieuw.append(leerlingen) draait het om. leerlingen[4] = nieuw geeft een IndexError."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 7, 27.0: de deling vergeten. 9.0: gedeeld door het aantal sleutels. Vier getallen: denkt dat de print in de lus staat."
+        },
+        {
+          "kind": "added",
+          "text": "Wat een fout antwoord betekent, staat in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 3, dan 4a en 4b; vwo maakt opdracht 4a en 4b, dan 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "De slide zegt het al: havo maakt opdracht 3, dan 4a en 4b; vwo maakt opdracht 4b en 6, dan 5a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4a en 4b vastzetting De afspeellijst op de computer: lus aanpassen en selecteren in de les in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "4c verdieping Een nummer toevoegen met input en append huiswerk in de les of huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "4a vastzetting De afspeellijst op de computer: een lus aanpassen in de les overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "4b vastzetting Selecteren met een if in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "4c verdieping Een nummer toevoegen met input en append huiswerk huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5a en 5b verdieping Een dictionary met een lijst erin, een functie gemiddelde overslaan in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "5c tot 5e verdieping Het hoogste gemiddelde, een cijfer toevoegen overslaan huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "6 verdieping Is de lusvariabele een kopie? overslaan huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "5a verdieping Een dictionary met een lijst erin overslaan in de les"
+        },
+        {
+          "kind": "added",
+          "text": "5b tot 5e verdieping Gemiddelden, een cijfer toevoegen overslaan huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "6 verdieping Is de lusvariabele een kopie? overslaan in de les"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk havo is ongeveer 20 minuten, vwo ongeveer 30 minuten, allebei op de computer. Zet de lijst nummers vooraf klaar als bestand nummers.py; anders kost overtypen drie minuten. Wie bij moment 5 of 7 fout had, maakt eerst met jou havo 3a of vwo 4a."
+        },
+        {
+          "kind": "added",
+          "text": "Wat van de route niet af is, komt bij het huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo: opdracht 4c tot en met 4f, ongeveer 20 minuten. Huiswerk vwo: opdracht 4c tot en met 4f en 5b tot en met 5e, ongeveer 30 minuten. Wie thuis geen computer heeft, schrijft de code op papier en test die de volgende les. Zet de lijsten vooraf klaar als nummers.py en leerlingen.py; anders kost overtypen drie minuten. Wie bij moment 5 of 7 fout had, maakt eerst met jou havo 3a of vwo 4a."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1 goed … %. Vraag 2: goede lus … %, dieren[\"naam\"] … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, loop dan in D1.18 bij het zelfstandig werken eerst langs die leerlingen."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1 goed … %. Vraag 2: goede lus … %, dieren[\"naam\"] … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, loop dan in D1.18 (bestanden) bij het zelfstandig werken eerst langs die leerlingen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: slaat opdracht 3 over en zet de structuren een laag dieper in elkaar: een dictionary met een lijst erin en een functie die het gemiddelde teruggeeft (opdracht 5). In opdracht 6 ontdekken ze dat de lusvariabele de kaart zelf is en geen kopie; dat bouwt voort op het naamkaartje uit D1.13, dat havo niet heeft gehad."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: slaat opdracht 3 over en zet de structuren een laag dieper in elkaar: een dictionary met een lijst erin en een functie die het gemiddelde teruggeeft (opdracht 5). In opdracht 6, die ze in de les maken, ontdekken ze dat de lusvariabele de kaart zelf is en geen kopie; dat bouwt voort op het naamkaartje uit D1.13, dat havo niet heeft gehad."
+        }
+      ],
+      "path": "/les/D1.17/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        },
+        {
+          "before": "page-13-spot-9-before.png",
+          "after": "page-13-spot-9-after.png"
+        },
+        {
+          "before": "page-13-spot-10-before.png",
+          "after": "page-13-spot-10-after.png"
+        },
+        {
+          "before": "page-13-spot-11-before.png",
+          "after": "page-13-spot-11-after.png"
+        },
+        {
+          "before": "page-13-spot-12-before.png",
+          "after": "page-13-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je bewaart van veel leerlingen meerdere gegevens tegelijk en haalt eruit wat je zoekt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2: lezen, lopen en rekenen"
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik de lijst leerlingen hieronder, met de vier kaarten van het begin (Daan heeft 5.5)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 2: lezen, lopen en rekenen"
+        },
+        {
+          "kind": "removed",
+          "text": "Gebruik de lijst leerlingen hierboven, met de vier kaarten van het begin (Daan heeft 5.5)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Uitvoer: .............................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Uitvoer: .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Uitvoer: .............................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Stil water\" blijkt 210 seconden te duren. Schrijf de regel die dat verandert. Welke uitkomst van d verandert daardoor?"
+        },
+        {
+          "kind": "added",
+          "text": "\"Stil water\" blijkt 210 seconden te duren. Schrijf de regel die dat verandert. Zet hem boven je lus van d en voer opnieuw uit. Wat staat er nu op het scherm?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Zoek eerst de goede kaart. Kijk daarna pas naar de regel die je nodig hebt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij c: tel de vier cijfers op. Door hoeveel kaarten deel je?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Stel bij elke expressie twee vragen: welke kaart, en welke sleutel?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. De eerste kaart heeft index 0."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij b en c: ga de kaarten één voor één langs en schrijf per ronde op wat er gebeurt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. De nummering begint bij 0. Welk nummer is dan nummers[1]?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij d: een lijst wil eerst een index, pas daarna een sleutel."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Bij a en b: wat is nummer in elke ronde?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij c: maak eerst een dictionary met dezelfde drie sleutels. Gebruik int() voor de seconden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 3. Bij d: zet vóór de lus totaal = 0. Bij e: vergelijk nummer[\"seconden\"] met langste[\"seconden\"]."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Lees van links naar rechts. Wat krijg je na de eerste haken: een getal, een tekst of een lijst?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: de functie krijgt alleen de lijst leerling[\"cijfers\"]."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 3. Bij d: zoek eerst de kaart van Daan, dan zijn lijst. Gebruik daarna append."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Bij a en b: schrijf je eerste idee op, ook als je twijfelt. Daarna zie je of het klopt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: teken de lusvariabele als een naamkaartje met een lijntje, zoals in D1.13. Waar wijst het lijntje naartoe na de regel met de =?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Welke lus kijkt op elke kaart naar de naam?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Begin met for leerling in leerlingen: en vergelijk leerling[\"naam\"] met naam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 3. return None staat na de lus, niet erin."
+        }
+      ],
+      "path": "/les/D1.17/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        },
+        {
+          "before": "page-14-spot-11-before.png",
+          "after": "page-14-spot-11-after.png"
+        },
+        {
+          "before": "page-14-spot-12-before.png",
+          "after": "page-14-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je bewaart van veel leerlingen meerdere gegevens tegelijk en haalt eruit wat je zoekt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2: lezen, lopen en rekenen"
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik de lijst leerlingen hieronder, met de vier kaarten van het begin (Daan heeft 5.5)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 2: lezen, lopen en rekenen"
+        },
+        {
+          "kind": "removed",
+          "text": "Gebruik de lijst leerlingen hierboven, met de vier kaarten van het begin (Daan heeft 5.5)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Uitvoer: .............................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Uitvoer: .............."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Uitvoer: .............................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Stil water\" blijkt 210 seconden te duren. Schrijf de regel die dat verandert. Welke uitkomst van d verandert daardoor?"
+        },
+        {
+          "kind": "added",
+          "text": "\"Stil water\" blijkt 210 seconden te duren. Schrijf de regel die dat verandert. Zet hem boven je lus van d en voer opnieuw uit. Wat staat er nu op het scherm?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Zoek eerst de goede kaart. Kijk daarna pas naar de regel die je nodig hebt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij c: tel de vier cijfers op. Door hoeveel kaarten deel je?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Stel bij elke expressie twee vragen: welke kaart, en welke sleutel?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. De eerste kaart heeft index 0."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij b en c: ga de kaarten één voor één langs en schrijf per ronde op wat er gebeurt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. De nummering begint bij 0. Welk nummer is dan nummers[1]?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij d: een lijst wil eerst een index, pas daarna een sleutel."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Bij a en b: wat is nummer in elke ronde?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij c: maak eerst een dictionary met dezelfde drie sleutels. Gebruik int() voor de seconden."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 3. Bij d: zet vóór de lus totaal = 0. Bij e: vergelijk nummer[\"seconden\"] met langste[\"seconden\"]."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Lees van links naar rechts. Wat krijg je na de eerste haken: een getal, een tekst of een lijst?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: de functie krijgt alleen de lijst leerling[\"cijfers\"]."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 3. Bij d: zoek eerst de kaart van Daan, dan zijn lijst. Gebruik daarna append."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Bij a en b: schrijf je eerste idee op, ook als je twijfelt. Daarna zie je of het klopt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: teken de lusvariabele als een naamkaartje met een lijntje, zoals in D1.13. Waar wijst het lijntje naartoe na de regel met de =?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Welke lus kijkt op elke kaart naar de naam?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Begin met for leerling in leerlingen: en vergelijk leerling[\"naam\"] met naam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 3. return None staat na de lus, niet erin."
+        }
+      ],
+      "path": "/les/D1.17/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        }
+      ],
+      "path": "/les/D1.18/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        }
+      ],
+      "path": "/les/D1.18/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        }
+      ],
+      "path": "/les/D1.18/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        }
+      ],
+      "path": "/les/D1.18/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        }
+      ],
+      "path": "/les/D1.18/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        }
+      ],
+      "path": "/les/D1.18/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
