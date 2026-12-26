@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.3 Op tijd reageren"
+title: "M2.3 Hoe snel moet een besturing reageren?"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---
 
-# Op tijd reageren
+# Hoe snel moet een besturing reageren?
 
-Hoe snel moet een besturing zijn?
+Een auto staat voor de slagboom. Hoe lang mag dat duren?
 
 <!--
 Les M2.3. Vorige les: de regelkring (M2.2). Volgende les: M2.4, practicum modelleren en de opstelling bouwen.
@@ -98,9 +98,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitrekenen: de slechtste reactietijd
-- Berekenen: de grootste sleep bij een deadline
-- Schrijven: iets op vaste tijden zonder blokkeren
+- De slechtste reactietijd uitrekenen
+- De grootste sleep bij een deadline berekenen
+- Iets op vaste tijden doen zonder te wachten
 
 </Stagger>
 
@@ -154,9 +154,9 @@ Ik spreek de formule uit: de slechtste reactietijd is de ronde plus de tijd van 
 clicks: 1
 ---
 
-# De boom opent in 2000 ms, de deadline is 4500 ms
+# Hoe groot mag de sleep nu zijn?
 
-Wat is de grootste sleep die de deadline zeker haalt?
+De boom opent in 2000 ms. De deadline is 4500 ms. Wat is de grootste sleep die de deadline zeker haalt?
 
 <Keuze :opties="['2500 ms', '2000 ms', '1500 ms', '4500 ms']" :goed="0" />
 
@@ -242,33 +242,33 @@ Heeft minder dan 80% 1c goed, dan geef ik nog één voorbeeld op het bord voor h
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3a, 4a en 4b
-- Vwo: opdracht 2, 3a en 5a
-- De eerste twee minuten zonder hulp
-- De rest is huiswerk
+- Havo nu: 2a–2d, 3a, 4a, 4b. Thuis: 2e, 3b, 3c, 4c, 4d.
+- Vwo nu: 2a–2d, 3a, 5a. Thuis: 2e, 3b, 3c, 4, 5b–5d, 6.
+- Eerst twee minuten zonder hulp.
+- Vast? Lees een hint onderaan.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 1c en 1d klassikaal.
-Ik zeg de route: havo 2, 3a, 4a en 4b; vwo 2, 3a en 5a. Vond je opdracht 1 lastig, dan begin je bij mij. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst je buur, dan ik.
+Ik zeg de route: havo 2a tot en met 2d, 3a, 4a en 4b; vwo 2a tot en met 2d, 3a en 5a. Vond je opdracht 1 lastig, dan begin je bij mij. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst je buur, dan ik. Wie vastloopt, kan ook een hint lezen achteraan het werkblad.
 Opdracht 3 heeft een computer nodig met sim_microbit.py, scenarios.py en slagboom_les.py in één map. De klas begint op papier met opdracht 2 en start de computer daarna. Zonder computer start ik het programma op het scherm.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" en "Wat is je volgende stap?".
-Wie klaar is, maakt opdracht 6. De rest is huiswerk (havo ongeveer 15 minuten, vwo ongeveer 30).
+Wie klaar is: havo opdracht 4c, vwo opdracht 6. De rest is huiswerk (havo ongeveer 15 minuten, vwo ongeveer 30).
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
-1. Een lus met sleep(800), klep 1200 ms. Slechtste reactietijd?
-2. Deadline 2500 ms, klep 1000 ms. Grootste sleep?
-3. Schrijf een regel voor elke 2000 ms, zonder sleep
+1. Lus met sleep(800), klep 1200 ms. Slechtste reactietijd? Haalt dat 2500 ms?
+2. De deadline is 2500 ms, de klep 1000 ms. Grootste sleep?
+3. Welke if-regel doet iets elke 1500 ms, zonder sleep?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Volledige vragen: 1. Een lus met sleep(800) bestuurt een klep die 1200 ms nodig heeft. Wat is de slechtste reactietijd, en haalt dat een deadline van 2500 ms? (doel 1: 2000 ms, ja) 2. De deadline is 2500 ms en de klep heeft 1000 ms nodig. Grootste sleep? (doel 2: 1500 ms) 3. Schrijf de regel die iets elke 2000 ms laat gebeuren zonder sleep(2000). (doel 3: if running_time() - laatste >= 2000:)
+Volledige vragen: 1. Een lus met sleep(800) bestuurt een klep die 1200 ms nodig heeft. Wat is de slechtste reactietijd, en haalt dat een deadline van 2500 ms? (doel 1: 2000 ms, ja) 2. De deadline is 2500 ms en de klep heeft 1000 ms nodig. Grootste sleep? (doel 2: 1500 ms) 3. Schrijf de regel die iets elke 1500 ms laat gebeuren zonder sleep(1500). (doel 3: if running_time() - laatste >= 1500:)
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1 of 2, dan loop ik in M2.4 bij stap 2c eerst langs de tweetallen met die fout. Is minder dan 80% goed bij vraag 3, dan laat ik aan het begin van de volgende les de regel van slide 11 nog eens zien.
 -->
 

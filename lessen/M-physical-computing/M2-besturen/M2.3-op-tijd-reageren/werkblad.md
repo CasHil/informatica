@@ -1,6 +1,8 @@
-# Werkblad M2.3: Op tijd reageren
+# Werkblad M2.3: Hoe snel moet een besturing reageren?
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je rekent uit hoe snel een programma moet zijn om op tijd te reageren.
 
 > **Zo reken je met reactietijd.**
 >
@@ -29,13 +31,13 @@ Een robotarm moet binnen **300 ms** stoppen als iemand de sensor raakt. De motor
 
 ........ ms
 
-**d.** Reken na met de slechtste reactietijd. Is die hoogstens 300 ms?
+**d.** Reken met jouw sleep uit c de slechtste reactietijd uit. Omcirkel of die hoogstens 300 ms is.
 
-........ + ........ = ........ ms
+........ + ........ = ........ ms     ja / nee
 
 ## Opdracht 2: rekenen met het slechtste geval
 
-Vul de laatste kolom in. Schrijf bij elke regel de som op.
+Schrijf in de laatste kolom de som en de uitkomst. Bij d telt de rekentijd mee: de ronde is de sleep plus 300 ms.
 
 | situatie | deadline | actuator | grootste sleep |
 | --- | --- | --- | --- |
@@ -44,19 +46,21 @@ Vul de laatste kolom in. Schrijf bij elke regel de som op.
 | **c.** Een remlicht: het lampje gaat meteen aan | 100 ms | 0 ms | |
 | **d.** De slagboom uit de les, maar je programma rekent elke ronde 300 ms | 3500 ms | 2000 ms | |
 
-Bij d telt de rekentijd mee: de ronde is de sleep plus 300 ms.
-
 **e.** De sproeier van a krijgt `sleep(4000)`. Haalt hij de deadline? Leg het uit met de slechtste reactietijd.
 
 ......................................................
 
 ## Opdracht 3: de slagboom op de computer
 
-Je docent geeft je `sim_microbit.py`, `scenarios.py` en `slagboom_les.py`. Zet ze in één map. Open `slagboom_les.py`, bijvoorbeeld in Thonny. De nagebootste micro:bit draait 40 seconden en print daarna een samenvatting. De deadline is **3500 ms**.
+Zet `sim_microbit.py`, `scenarios.py` en `slagboom_les.py` van je docent in één map. Open `slagboom_les.py`, bijvoorbeeld in Thonny. `RONDE` is het getal in `sleep(...)`. De nagebootste micro:bit draait 40 seconden en print dan een samenvatting. De deadline is **3500 ms**.
 
 Geen computer? Dan start je docent het programma op het scherm.
 
-**a.** Reken voor elke `RONDE` eerst de slechtste reactietijd uit. Verander dan het getal bij `RONDE`, start het programma en vul de langste wachttijd uit de samenvatting in.
+**a.** Vul de tabel regel voor regel in:
+
+1. Reken de slechtste reactietijd uit.
+2. Zet het getal bij `RONDE` en start het programma.
+3. Neem de langste wachttijd over uit de samenvatting.
 
 | `RONDE` | slechtste reactietijd (jouw som) | langste wachttijd | binnen 3500 ms? |
 | --- | --- | --- | --- |
@@ -65,13 +69,15 @@ Geen computer? Dan start je docent het programma op het scherm.
 | 500 | | | |
 | 2000 (vwo) | | | |
 
-**b.** Bij `RONDE = 1500` is de langste wachttijd lager dan je som. Hoe kan dat?
+**b.** Bij `RONDE = 1500` is de langste wachttijd lager dan je som. Leg uit hoe dat kan.
 
 ......................................................
 
-**c.** Een klasgenoot zegt: "Ik zet `RONDE` op 10, dan is het altijd goed." Heeft ze gelijk voor de slagboom? Wat kan er op een echte micro:bit misgaan?
+**c.** Een klasgenoot zegt: "Ik zet `RONDE` op 10, dan is het altijd goed." Schrijf op of ze gelijk heeft voor de slagboom, en wat er op een echte micro:bit kan misgaan.
 
-......................................................
+Gelijk? ......................................................
+
+Misgaan: ......................................................
 
 ## Opdracht 4: tijd bijhouden zonder te wachten
 
@@ -100,7 +106,7 @@ while True:
 
 ......................................................
 
-**d.** Je hebt hiervoor de computer nodig. Vervang in `slagboom_les.py` alles na de `try`-regels door dit programma. Laat de regel met `RONDE` weg. Start het programma. Hoe vaak staat "tik" in de uitvoer?
+**d.** Doe dit op de computer. Laat in `slagboom_les.py` alles boven `RONDE = 3000` staan. Vervang die regel en alles eronder door dit programma en start het. Tel hoe vaak `tik` in de uitvoer staat. Geen computer? Schrijf op hoe vaak je het verwacht.
 
 ........
 
@@ -110,9 +116,11 @@ while True:
 
 ......................................................
 
-**b.** In opdracht 4 staat `laatste = running_time()`. Een leerling schrijft liever `laatste = laatste + 2000`. Eén ronde duurt een keer 700 ms. Wat gebeurt er dan bij elke aanpak met de volgende meldingen?
+**b.** In opdracht 4 staat `laatste = running_time()`. Een leerling schrijft liever `laatste = laatste + 2000`. Eén ronde duurt een keer 700 ms. Schrijf op wat er dan met de volgende meldingen gebeurt.
 
-......................................................
+Met `running_time()`: ......................................................
+
+Met `+ 2000`: ......................................................
 
 **c.** Wanneer kies je welke aanpak uit b?
 
@@ -152,3 +160,29 @@ print("het programma zag de knop", gezien, "keer")
 **d.** Wanneer gebruik je in een besturing `is_pressed`, en wanneer `was_pressed`?
 
 ......................................................
+
+**e.** (extra) Bestaat er een geval waarin je met `was_pressed` toch een druk niet telt? Geef een voorbeeld met tijden.
+
+......................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Lees de zin over de motor nog eens. Gaat die tijd van de 600 ms af, of komt hij erbij?
+- **Opdracht 1, hint 2.** Neem bij b één sleep. Reken met de laatste regel van het kader uit hoe lang het dan duurt. Vergelijk met 600.
+- **Opdracht 2, hint 1.** Kijk in elke regel eerst naar de deadline en de actuator. Welke tijd kun je niet kiezen?
+- **Opdracht 2, hint 2.** Bij d: reken eerst uit hoe lang de hele ronde mag zijn. Kijk dan in het kader waaruit een ronde bestaat.
+- **Opdracht 2, hint 3.** Bij e: stel dat het vuur begint net nadat de lus heeft gekeken. Hoe lang duurt het dan?
+- **Opdracht 3, hint 1.** Bij a: gebruik voor je som de laatste regel van het kader.
+- **Opdracht 3, hint 2.** Bij b: de eerste auto komt op 6100 ms. Schrijf op wanneer de lus vlak daarvoor keek.
+- **Opdracht 3, hint 3.** Bij c: tel hoe vaak de lus dan per seconde kijkt. Is dat allemaal nodig?
+- **Opdracht 4, hint 1.** Kijk eerst naar de `sleep` in de lus. Hoe lang duurt één ronde?
+- **Opdracht 4, hint 2.** Bij b: `laatste` onthoudt wanneer `tik` voor het laatst kwam. Wanneer moet dat getal veranderen?
+- **Opdracht 4, hint 3.** Bij c: tel de ronde van deze lus en de tijd van de boom op.
+- **Opdracht 5, hint 1.** Bij a: kijk naar je som van opdracht 2d. Zet D, A en R op de plek van de getallen.
+- **Opdracht 5, hint 2.** Bij b: teken een tijdlijn met meldingen op 2000, 4000 en 6000. Laat de ronde rond 4000 lang duren.
+- **Opdracht 5, hint 3.** Bij c en d: kijk terug naar je antwoord bij b en bij opdracht 3c.
+- **Opdracht 6, hint 1.** Schrijf op wanneer de lus kijkt. Zet daaronder wanneer de knop is ingedrukt.
+- **Opdracht 6, hint 2.** Bij b: stel dat de druk ergens tussen twee blikken begint. Bij welke begintijden valt er een blik in de druk?
+- **Opdracht 6, hint 3.** Bij c en e: loop de blikken na. Is de knop sinds de vorige blik ingedrukt geweest?

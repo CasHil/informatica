@@ -7,8 +7,10 @@
  *
  *   <Modelblad />        zet `clicks: 4` op de slide
  */
-import { computed, inject, ref, type Ref } from 'vue'
+import { computed, inject, ref, type Ref, useId } from 'vue'
 import { useStap } from '../../../../../addon/gedeeld/stap'
+
+const puntId = `pk-${useId()}`
 
 const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960)) // 960 in the deck
 const smal = computed(() => stageB.value < 700)
@@ -36,10 +38,10 @@ const zeg = computed(() => [
         <text x="200" y="214" class="mb-t" text-anchor="middle">alarm</text>
       </g>
       <g v-if="stap >= 2">
-        <path d="M118 74 L280 74" class="mb-pijl" marker-end="url(#pk)" />
-        <path d="M282 106 L120 106" class="mb-pijl" marker-end="url(#pk)" />
-        <path d="M304 128 L228 176" class="mb-pijl" marker-end="url(#pk)" />
-        <path d="M170 178 L96 130" class="mb-pijl" marker-end="url(#pk)" />
+        <path d="M118 74 L280 74" class="mb-pijl" :marker-end="`url(#${puntId})`" />
+        <path d="M282 106 L120 106" class="mb-pijl" :marker-end="`url(#${puntId})`" />
+        <path d="M304 128 L228 176" class="mb-pijl" :marker-end="`url(#${puntId})`" />
+        <path d="M170 178 L96 130" class="mb-pijl" :marker-end="`url(#${puntId})`" />
         <text x="200" y="64" class="mb-v" text-anchor="middle">deur gaat open</text>
         <text x="200" y="130" class="mb-v" text-anchor="middle">deur gaat dicht</text>
         <text x="304" y="180" class="mb-v">60 s open</text>
@@ -57,20 +59,20 @@ const zeg = computed(() => [
         <text x="780" y="181" class="mb-t" text-anchor="middle">actuator: zoemer</text>
         <rect x="490" y="150" width="130" height="50" class="mb-doos" />
         <text x="555" y="181" class="mb-t" text-anchor="middle">proces: deur</text>
-        <path d="M622 55 L688 55" class="mb-pijl" marker-end="url(#pk)" />
-        <path d="M780 82 L780 148" class="mb-pijl" marker-end="url(#pk)" />
-        <path d="M690 175 L622 175" class="mb-pijl" marker-end="url(#pk)" />
-        <path d="M555 148 L555 82" class="mb-pijl" marker-end="url(#pk)" />
+        <path d="M622 55 L688 55" class="mb-pijl" :marker-end="`url(#${puntId})`" />
+        <path d="M780 82 L780 148" class="mb-pijl" :marker-end="`url(#${puntId})`" />
+        <path d="M690 175 L622 175" class="mb-pijl" :marker-end="`url(#${puntId})`" />
+        <path d="M555 148 L555 82" class="mb-pijl" :marker-end="`url(#${puntId})`" />
       </g>
       <g v-if="stap >= 4">
         <text x="440" :y="smal ? 272 : 246" class="mb-v">verstoring: de deur blijft open</text>
-        <path :d="smal ? 'M530 252 L545 204' : 'M530 226 L545 204'" class="mb-pijl is-geel" marker-end="url(#pk)" />
+        <path :d="smal ? 'M530 252 L545 204' : 'M530 226 L545 204'" class="mb-pijl is-geel" :marker-end="`url(#${puntId})`" />
         <rect x="690" y="216" width="180" height="30" class="mb-deadline" />
         <text x="780" y="237" class="mb-v" text-anchor="middle" style="fill: var(--c-ink)">alarm binnen 1 s</text>
       </g>
       </g>
       <defs>
-        <marker id="pk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <marker :id="puntId" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
           <path d="M0 0 L10 5 L0 10 z" class="mb-kop" />
         </marker>
       </defs>
