@@ -81,7 +81,7 @@ Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken z
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 4 minuten: van diagram naar BNF.** Eerst links: één weg, dus alles in dezelfde volgorde. Na de klik rechts: twee wegen, dus `|`.
+**Slide 9, 4 minuten: van diagram naar BNF.** Eerst het bovenste diagram: één weg, dus alles in dezelfde volgorde. Na de klik het onderste: twee wegen, dus `|`.
 
 **Slide 10, 2 minuten: de lus als BNF.** In deze regel teken je geen lus: de regel noemt zichzelf. Klik: `<som> ::= <cijfer> | <cijfer> "+" <som>`.
 
@@ -125,7 +125,7 @@ Op de slide staat:
 
 - Havo: opdracht 3, 4 en 5. Vwo: opdracht 3c, 4 en 6.
 - De eerste twee minuten werk je alleen.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan je buur, dan ik.
 - Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.
 - Thuis havo: 3b, 4b en 5b. Vwo: 4b en 6c.
 

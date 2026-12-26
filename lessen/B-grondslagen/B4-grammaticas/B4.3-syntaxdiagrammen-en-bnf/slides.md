@@ -9,11 +9,11 @@ layout: cover
 
 # Een grammatica opschrijven
 
-Kun je regels ook tekenen als een route?
+Op hoeveel manieren kun je één regel laten zien?
 
 <!--
 Les B4.3. Vorige les: B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen. Volgende les: B4.4 Reguliere expressies: tekst zoeken met een patroon.
-Klaarleggen: wisbordjes en stiften, werkblad B4.3 (één per leerling), exit-tickets, een computer met Python voor opdracht 7 (en eventueel slide 13).
+Klaarleggen: wisbordjes en stiften, werkblad B4.3 (één per leerling, pas uitdelen bij slide 15), exit-tickets, een computer met Python voor opdracht 7 (en eventueel slide 13).
 -->
 
 ---
@@ -177,9 +177,9 @@ CONTROLE 1b, doel 1, mondeling op een wisbordje: "Is een tekening met ja-nee-vra
 </style>
 
 <!--
-VOORDOEN, hardop denken (0:16 tot 0:20). Nieuw idee: BNF. Eerst links, dan klik voor rechts. Ik zeg:
-Links: "Dit diagram heeft maar één weg. Eerst een letter, dan een cijfer, dan nog een cijfer. In tekst schrijf ik dat op in dezelfde volgorde: <letter> <cijfer> <cijfer>. De nonterminals zet ik tussen punthaken, het teken ::= betekent 'bestaat uit'."
-Rechts (klik): "Hier zijn twee wegen. Een woord kiest er één: plus of min. Dat schrijf ik op met een streepje: 'plus' of 'min'. Een terminal zet ik tussen aanhalingstekens. Twee wegen schrijf ik dus met een streepje: |."
+VOORDOEN, hardop denken (0:16 tot 0:20). Nieuw idee: BNF. Eerst boven, dan klik voor onder. Ik zeg:
+Boven: "Dit diagram heeft maar één weg. Eerst een letter, dan een cijfer, dan nog een cijfer. In tekst schrijf ik dat op in dezelfde volgorde: <letter> <cijfer> <cijfer>. De nonterminals zet ik tussen punthaken, het teken ::= betekent 'bestaat uit'."
+Onder (klik): "Hier zijn twee wegen. Een woord kiest er één: plus of min. Dat schrijf ik op met een streepje: 'plus' of 'min'. Een terminal zet ik tussen aanhalingstekens. Twee wegen schrijf ik dus met een streepje: |."
 Dit is dezelfde regel als in B4.1: PLEK → LETTER CIJFER CIJFER, en TEKEN → + | -. Alleen de schrijfwijze is anders: <...> in plaats van hoofdletters, ::= in plaats van een pijl, aanhalingstekens om terminals.
 -->
 
@@ -313,7 +313,7 @@ clicks: 4
 />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1, 2 en 3. Werkblad opdracht 1.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1, 2 en 3. Deel nu het werkblad uit, opdracht 1.
 Ik doe, wij doen, jij doet: ik doe `ab=42` hardop op het bord (naam: a, b; dan =; dan getal: niet_nul 4, cijfer 2). Daarna doen de tweetallen `x=007` (wij doen). Dan schrijft iedereen bij elk woord alleen ja of nee op het wisbordje (jij doet), en ik klik per woord. Daarna 1b, een minuut, samen: welke regel moet anders, zodat x=007 wel een woord is? De regel voor getal wordt: een of meer cijfers.
 De letters en cijfers zelf: letter is a tot en met z, cijfer is 0 tot en met 9, niet_nul is 1 tot en met 9.
 Wie bij a1=5 ja zegt, vergeet dat deze minitaal alleen letters in de naam heeft. In Python is a1 wel een naam: dat is werkblad opdracht 5. Python staat ook spaties toe (x = 5). Onze minitaal niet, om hem klein te houden.
@@ -327,7 +327,7 @@ Minder dan 80% goed: opdracht 1 samen doen, per woord met de vinger op de regels
 - Havo: opdracht 3, 4 en 5
 - Vwo: opdracht 3c, 4 en 6
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -340,7 +340,7 @@ Thuis havo: 3b, 4b en 5b. Vwo: 4b en 6c.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Ik begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 2 klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 heeft een computer nodig en is extra.
 -->
 
