@@ -62,7 +62,7 @@ Een school wil nepnieuws tegengaan. Ze bedenkt: **(1)** elke leerling krijgt een
 | 2 telefoons in een kluis | | |
 | 3 berichten verwijderen | | |
 
-**b.** Welke maatregel kies jij? Wat is het sterkste tegenargument van iemand anders die er belang bij heeft?
+**b.** Welke maatregel kies jij? Wie heeft nadeel van jouw maatregel? Wat zegt die persoon tegen jouw keuze?
 
 ...........................................................................................
 
@@ -74,8 +74,8 @@ Schrijf bij elk effect de schakel (**M**aken, **V**erspreiden of **C**ontroleren
 
 | Effect | Schakel | + of − |
 | --- | --- | --- |
-| Een leerling maakt gratis een filmpje en bereikt de hele klas | | |
-| Een bericht met veel ophef wordt vaker getoond dan een rustig bericht | | |
+| Een leerling maakt met een gratis app een filmpje als een echte tv-maker | | |
+| Een bericht met veel boze reacties wordt vaker getoond dan een rustig bericht | | |
 | Lezers melden een fout bij een nieuwssite en die past het artikel aan | | |
 | Een programma schrijft in een paar seconden honderd versies van hetzelfde nepbericht | | |
 
@@ -126,7 +126,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Vraag eerst: wordt hier iets nieuws gemaakt, doorgegeven of nagekeken?
 - **Opdracht 2, hint 2.** Bij b: wat deed de krant met het nieuws voordat jij het las?
 - **Opdracht 3, hint 1.** Stel je per maatregel drie mensen voor: een leerling, een docent en een ouder.
-- **Opdracht 3, hint 2.** Bij b: kies iemand die bij jouw maatregel iets inlevert. Wat zegt die?
+- **Opdracht 3, hint 2.** Bij b: kijk in je tabel wie er bij jouw maatregel verliest.
 - **Opdracht 4, hint 1.** Kijk naar het werkwoord in de zin. Wat gebeurt er met het bericht?
 - **Opdracht 5, hint 1.** Bij a: welk van de twee verschillen verandert door het label?
 - **Opdracht 5, hint 2.** Bij b: hoe kent in het model iedereen elkaar?

@@ -44,7 +44,7 @@ Tweede vraag, mondeling, uit F3.3: "Wat is een belanghebbende?" Iemand die iets 
 Schrijf je letter op je wisbordje.
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Iedereen schrijft een letter op en houdt het bordje op mijn teken omhoog. Ik turf op het bord en laat de klas het zien. Dit zijn de cijfers van jullie klas, niet van het land.
+ONTDEKKEN (0:03 tot 0:04). Iedereen schrijft een letter op en houdt het bordje op mijn teken omhoog. Ik turf op het bord en laat de klas het zien. Dit zijn de cijfers van jullie klas, niet van het land.
 Ik vraag: "Wie bepaalt wat jij te zien krijgt, in elk van de vier?" Antwoorden: een redactie (B, C), een feed (A), een persoon (D). Ik zeg nog niets over de gevolgen.
 -->
 
@@ -57,7 +57,7 @@ layout: statement
 36 mensen, elk met vier contacten. Eén plaatst een nepbericht. Drie rondes later begint een correctie.
 
 <!--
-ONTDEKKEN (0:05 tot 0:06). "Zesendertig mensen. Elk punt kent vier anderen. Eén persoon plaatst een nepbericht. Wie het ziet, stuurt het soms door. Drie rondes later komt een correctie bij een andere persoon, en die wordt ook soms doorgestuurd."
+ONTDEKKEN (0:04 tot 0:05). "Zesendertig mensen. Elk punt kent vier anderen. Eén persoon plaatst een nepbericht. Wie het ziet, stuurt het soms door. Drie rondes later komt een correctie bij een andere persoon, en die wordt ook soms doorgestuurd."
 In het model delen 8 van de 10 mensen het bericht door en 4 van de 10 de correctie. Ik zeg nu nog niet wie van de twee verder komt.
 -->
 
@@ -73,7 +73,7 @@ In het model delen 8 van de 10 mensen het bericht door en 4 van de 10 de correct
 Schrijf je letter op je wisbordje en bij opdracht 1a.
 
 <!--
-ONTDEKKEN (0:06 tot 0:07). Voorspellen vóór kijken. Werkblad opdracht 1a. Iedereen schrijft een letter op het wisbordje en houdt het bordje omhoog. Ik tel op het bord, ik zeg niets.
+ONTDEKKEN (0:05 tot 0:06). Voorspellen vóór kijken. Werkblad opdracht 1a. Iedereen schrijft een letter op het wisbordje en houdt het bordje omhoog. Ik tel op het bord, ik zeg niets.
 De meeste leerlingen kiezen A, sommigen C. In het model is A goed, maar het verschil zit in hoeveel mensen en wanneer. Ik zeg dat nog niet.
 -->
 
@@ -86,7 +86,7 @@ clicks: 8
 <Deelketen />
 
 <!--
-ONTDEKKEN (0:07 tot 0:13). Bedien deze slide in het venster dat de klas ziet. Eén klik is één ronde. Werkblad opdracht 1b: de tabel invullen.
+ONTDEKKEN (0:06 tot 0:12). Bedien deze slide in het venster dat de klas ziet. Eén klik is één ronde. Werkblad opdracht 1b: de tabel invullen.
 Klik 0: één geel punt, het bericht. Klik 1 en 2: het bericht groeit (5 en 13 mensen). Klik 3: 25 mensen zien het bericht; nu komt de correctie (1 persoon). Klik 4: 32 en 5. Klik 5: 36 en 11. Het bericht heeft iedereen bereikt. Klik 6 en 7: de correctie groeit (17, 25). Klik 8: 36 en 28.
 Ik zeg waarop de klas let: welk getal het snelst groeit en wie beide berichten ziet. Na klik 8 verklaart een leerling waarom de correctie achterblijft, en een tweede leerling zegt dat in eigen woorden na.
 Vragen per klik: "Welk getal groeit snelst?" "Wie ziet nu beide? Wie zag het bericht eerst?" Een donker punt met gele rand zag beide.
@@ -102,7 +102,7 @@ build: words
 # De correctie komt <Marker>later</Marker> en minder ver
 
 <!--
-ONTDEKKEN (0:13 tot 0:14). De ontdekking in één zin, die de klas net heeft gezien: het bericht was sneller dan de correctie, en de correctie bereikte minder mensen. Dit is de kern van vandaag: wat een groep weet, hangt af van wat er wordt gemaakt, verspreid en gecontroleerd, en hoe snel.
+ONTDEKKEN (0:12 tot 0:14). Iedereen schrijft nu opdracht 1c. Daarna zeg ik de ontdekking in één zin, die de klas net heeft gezien: het bericht was sneller dan de correctie, en de correctie bereikte minder mensen. Dit is de kern van vandaag: wat een groep weet, hangt af van wat er wordt gemaakt, verspreid en gecontroleerd, en hoe snel.
 -->
 
 ---
@@ -164,7 +164,7 @@ CONTROLE 1 (0:17 tot 0:18), doel 1. Alle bordjes gaan tegelijk omhoog.
 Goed: A. Het model heeft twee verschillen: later beginnen en minder doorgevers. Het eerste is hier weg.
 Wie B kiest, leest niet dat ze tegelijk starten. Wie C kiest, bedenkt zelf een reden: in het model las iedereen die het zag. Wie D kiest, kijkt naar de inhoud; het model zegt niets over lengte.
 Bij elk fout antwoord vraag ik: "Staat dat in het model?" en ik wijs slide 9 aan.
-Daarna mondeling: "Het nepbericht zelf, is dat een correctie?" (nee)
+Alleen als minder dan 80% het goed had, mondeling: "Het nepbericht zelf, is dat een correctie?" (nee)
 Heeft minder dan 80% het goed, dan doe ik slide 6 klik 3 tot en met 5 nog eens, met de vraag "Wat verschilt tussen de twee?"
 -->
 
@@ -181,7 +181,7 @@ Een schakel is een stap in de reis van nieuws.
 <div class="sk-kop"><span>Schakel</span><span>Plus</span><span>Min</span></div>
 <div v-click="1" class="sk-rij"><b>Maken</b><span>Iedereen kan publiceren</span><span>Nepfoto's en nepgeluid zijn goedkoop</span></div>
 <div v-click="2" class="sk-rij"><b>Verspreiden</b><span>Nieuws is direct bij je</span><span>Sensatie gaat sneller dan correctie</span></div>
-<div v-click="3" class="sk-rij"><b>Controleren</b><span>Veel ogen vinden fouten</span><span>Delen kost één tik, controleren tijd</span></div>
+<div v-click="3" class="sk-rij"><b>Controleren</b><span>Veel ogen vinden fouten</span><span>Een bericht nakijken kost tijd</span></div>
 
 </div>
 
@@ -195,7 +195,7 @@ Een schakel is een stap in de reis van nieuws.
 
 <!--
 UITLEG stap 2 (0:18 tot 0:20). Eén nieuw idee: je kunt elk effect van techniek op nieuws bij één schakel zetten: maken, verspreiden of controleren. Elke schakel heeft positieve en negatieve effecten. Eerst vraag ik: "Welke schakel hebben we net in het model gezien?" (verspreiden en controleren).
-Klik 1: maken. Plus: iedereen kan publiceren, dus meer stemmen. Min: met een programma maak je goedkoop een nepfoto of nepgeluid. Klik 2: verspreiden. Plus: nieuws is direct bij je. Min: sensatie gaat sneller dan correctie (in het model). Hier hoort ook de filterbubbel: een betwiste claim (F2.2), dus geen feit. Klik 3: controleren. Plus: veel ogen vinden fouten. Min: delen kost één tik, controleren kost tijd.
+Klik 1: maken. Plus: iedereen kan publiceren, dus meer stemmen. Min: met een programma maak je goedkoop een nepfoto of nepgeluid. Klik 2: verspreiden. Plus: nieuws is direct bij je. Min: sensatie gaat sneller dan correctie (in het model). Hier hoort ook de filterbubbel: een betwiste claim (F2.2), dus geen feit. Klik 3: controleren. Plus: veel ogen vinden fouten. Min: een bericht nakijken kost tijd, delen kost maar één tik.
 Positief en negatief zijn hier niet het eindoordeel: het zijn effecten. Wat een democratie ermee doet, hangt af van wie wint en verliest (Q1.1).
 Wat er niet bij komt: de naam van de wet (die hoort bij stap 3), en wat een platform met je gegevens mag (F3).
 -->
@@ -213,7 +213,8 @@ CONTROLE 2 (0:20 tot 0:21), doel 2. Alle bordjes gaan tegelijk omhoog.
 Goed: C (verspreiden). De melding brengt iets wat al gemaakt is bij jou.
 Wie A kiest, kijkt naar het begin: het bericht bestaat al. Wie B kiest, denkt dat een melding een soort nakijken is. Wie D kiest, ziet de schakels niet.
 Bij een fout antwoord vraag ik: "Is het bericht al gemaakt? Is het al nagekeken?"
-Daarna mondeling: ""Nieuws is tegenwoordig onbetrouwbaar." Is dat een schakel?" (nee, het is een mening)
+Zeg erbij: "Wie iets onjuists per ongeluk deelt, verspreidt misinformatie. Met opzet heet het desinformatie."
+Alleen als minder dan 80% het goed had, mondeling: ""Nieuws is tegenwoordig onbetrouwbaar." Is dat een schakel?" (nee, het is een mening)
 Heeft minder dan 80% het goed, dan doe ik slide 11 opnieuw met een eigen voorbeeld bij elke schakel.
 -->
 
@@ -258,7 +259,7 @@ clicks: 3
 <div class="mt-kop"><span>Maatregel</span><span>Wint</span><span>Verliest</span></div>
 <div v-click="1" class="mt-rij"><b>Label "niet gecontroleerd"</b><span>lezers</span><span>wie ten onrechte een label krijgt</span></div>
 <div v-click="2" class="mt-rij"><b>Berichten verwijderen</b><span>wie niet wordt misleid</span><span>wie echt iets zegt en wordt verwijderd</span></div>
-<div v-click="3" class="mt-rij"><b>Les over bronnen controleren</b><span>leerlingen</span><span>lestijd voor andere vakken</span></div>
+<div v-click="3" class="mt-rij"><b>Les over bronnen controleren</b><span>leerlingen</span><span>docenten van andere vakken (minder lestijd)</span></div>
 
 </div>
 
@@ -272,7 +273,7 @@ clicks: 3
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: tegen nepnieuws kun je maatregelen nemen, en elke maatregel heeft zelf winnaars en verliezers, net als de techniek (Q1.1). Eerst vraag ik: "Wat zou een platform kunnen doen?" Ik neem twee of drie antwoorden aan voordat ik klik.
-Klik 1: een label. De lezer wint en wie ten onrechte een label krijgt, verliest. Klik 2: verwijderen. Wie niet misleid wordt, wint. Wie een echt bericht kwijtraakt, verliest: dit raakt de vrijheid van meningsuiting. Klik 3: mediawijsheid. De leerling wint en de lestijd voor andere vakken gaat eraf. Dit is een dilemma zoals in F3.3: veiligheid en vrijheid botsen.
+Klik 1: een label. De lezer wint en wie ten onrechte een label krijgt, verliest. Klik 2: verwijderen. Wie niet misleid wordt, wint. Wie een echt bericht kwijtraakt, verliest: dit raakt de vrijheid van meningsuiting. Klik 3: mediawijsheid. De leerling wint. Docenten van andere vakken verliezen, want zij krijgen minder lestijd. Dit is een dilemma zoals in F3.3: veiligheid en vrijheid botsen.
 Voor mezelf: de Europese verordening digitale diensten (DSA) vraagt van zeer grote platforms dat ze risico's voor onder meer democratische processen beoordelen en beperken. De Autoriteit Consument en Markt is de toezichthouder. Bron: Verordening (EU) 2022/2065 (DSA), artikel 34 en 35. Ik zeg niet uit mijn hoofd wat wel of niet mag.
 Wat er niet bij komt: een volledige juridische toets en wat de rechter ervan vindt (dat is Q2).
 -->
@@ -290,7 +291,7 @@ CONTROLE 3 (0:28 tot 0:29), doel 3. Alle bordjes gaan tegelijk omhoog.
 Goed: B. Een brede maatregel raakt ook wat niet fout is.
 Wie A kiest, draait het om: blokkeren vermindert juist nepberichten, maar kost iets anders. Wie C kiest, noemt een gevolg zonder verband met blokkeren. Wie D kiest, denkt dat blokkeren een correctie is.
 Bij een fout antwoord vraag ik: "Wie verliest hier?" en ik wijs slide 14, rij 2 aan.
-Daarna mondeling: "Een app maakt met één knop een nepfoto. Is dat een maatregel tegen nepnieuws?" (nee, het is een effect van techniek)
+Alleen als minder dan 80% het goed had, mondeling: "Een app maakt met één knop een nepfoto. Is dat een maatregel tegen nepnieuws?" (nee, het is een effect van techniek)
 Heeft minder dan 80% het goed, dan doe ik slide 14 opnieuw met één eigen voorbeeld: een leerling die terecht kritiek schrijft.
 -->
 

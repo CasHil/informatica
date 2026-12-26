@@ -67,11 +67,11 @@ Vraag daarna, met een naamstokje: "Wat is een belanghebbende?" Iemand die iets w
 
 **Slides 3 tot en met 7, 11 minuten.**
 
-1. Slide 3, 2 minuten: "Waar zag je voor het laatst nieuws?" Bordjes omhoog; turf de letters. Dit zijn de cijfers van de klas, niet van het land. Vraag: "Wie bepaalt wat jij te zien krijgt?"
+1. Slide 3, 1 minuut: "Waar zag je voor het laatst nieuws?" Bordjes omhoog; turf de letters. Dit zijn de cijfers van de klas, niet van het land. Vraag: "Wie bepaalt wat jij te zien krijgt?"
 2. Slide 4, 1 minuut: "Zesendertig mensen; elk kent vier anderen. Eén persoon plaatst een nepbericht. Drie rondes later komt een correctie, bij een andere persoon."
 3. Slide 5, 1 minuut: "Wie bereikt na acht rondes meer mensen?" Bordjes omhoog (opdracht 1a); turf en zeg niets. De meeste leerlingen kiezen A.
 4. Slide 6, 6 minuten: bedien de simulatie, één klik per ronde. De klas vult opdracht 1b in: ronde 3 is 25 en 1, ronde 5 is 36 en 11, ronde 8 is 36 en 28. Vraag: "Welk getal groeit het snelst?" en "Wie ziet beide?" (een donker punt met een gele rand). Laat na klik 8 een leerling uitleggen waarom de correctie achterblijft.
-5. Slide 7, 1 minuut: "De correctie komt later en minder ver."
+5. Slide 7, 2 minuten: iedereen schrijft nu opdracht 1c. Zeg daarna: "De correctie komt later en minder ver."
 
 Zeg erbij: "Dit is een eenvoudig model. Het laat zien wat er kan gebeuren, niet wat er in een echte groep gebeurt. Dat 8 van de 10 mensen het bericht doorsturen en 4 van de 10 de correctie, is een keuze, geen meting."
 
@@ -88,6 +88,8 @@ Slotzin: "Dit is een voorbeeld. Of het in het echt zo gaat, kun je onderzoeken."
 ## Begeleide inoefening en controle van begrip
 
 Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
+
+De ja-neevragen stel je alleen als minder dan 80% het goed had.
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
