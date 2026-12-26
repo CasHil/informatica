@@ -373,7 +373,7 @@ Opdracht 2c: schrijf de uitvoer op je wisbordje.
 </div>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 7 (0:31 tot 0:37). Op papier, met de lijst leerlingen zoals die bovenaan het werkblad staat (vier kaarten, Daan heeft 5.5).
+BEGELEIDE INOEFENING en CONTROLE 7 (0:31 tot 0:37). Op papier, met de lijst leerlingen zoals die op bladzijde 2 van het werkblad staat (vier kaarten, Daan heeft 5.5).
 2a: drie expressies. Ik doe de eerste op het bord met de twee vragen, en de klas doet de andere twee hardop mee (ik doe, jullie helpen). Bij leerlingen[2] zonder tweede haken: dat is de hele kaart.
 2b: de lus met cijfer >= 7, in tweetallen (wij doen). Uitvoer: Noor 4B en Yara 4B.
 2c is het programma op deze slide: alleen (jij doet). Dit is vraag 1c van het ontdekken. Dan klikken en op het wisbordje: de uitvoer.
@@ -389,7 +389,7 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord met een spoortab
 - Havo: opdracht 3, dan 4a en 4b
 - Vwo: opdracht 4b en 6, dan 5a
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, vraag je buur
 
 Klaar? Opdracht 7. Thuis havo: 4c tot en met 4f. Thuis vwo: 4c tot en met 4f en 5b tot en met 5e.
 

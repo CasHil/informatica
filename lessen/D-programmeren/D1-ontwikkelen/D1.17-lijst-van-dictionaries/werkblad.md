@@ -240,8 +240,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Lees van links naar rechts. Wat krijg je na de eerste haken: een getal, een tekst of een lijst?
 - **Opdracht 5, hint 2.** Bij b: de functie krijgt alleen de lijst `leerling["cijfers"]`.
 - **Opdracht 5, hint 3.** Bij d: zoek eerst de kaart van Daan, dan zijn lijst. Gebruik daarna `append`.
-- **Opdracht 6, hint 1.** Kijk naar wat er links van de `=` staat.
-- **Opdracht 6, hint 2.** Bij a: een dictionary kun je van binnen veranderen. Wie ziet die verandering nog meer?
+- **Opdracht 6, hint 1.** Bij a en b: schrijf je eerste idee op, ook als je twijfelt. Daarna zie je of het klopt.
+- **Opdracht 6, hint 2.** Bij c: teken de lusvariabele als een naamkaartje met een lijntje, zoals in D1.13. Waar wijst het lijntje naartoe na de regel met de `=`?
 - **Opdracht 7, hint 1.** Welke lus kijkt op elke kaart naar de naam?
 - **Opdracht 7, hint 2.** Begin met `for leerling in leerlingen:` en vergelijk `leerling["naam"]` met `naam`.
 - **Opdracht 7, hint 3.** `return None` staat na de lus, niet erin.

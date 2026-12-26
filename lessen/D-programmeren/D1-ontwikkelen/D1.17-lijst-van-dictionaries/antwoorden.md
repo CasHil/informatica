@@ -233,13 +233,13 @@ Uitvoer: `Noor`. Het recept van D1.14: begin met de eerste kaart en onthoud de b
 
 **b.** (T2) `[1, 2, 3]`. De lijst is niet veranderd.
 
-**c.** (I) Bij a staat links van de `=` een sleutel op de kaart: `leerling["cijfer"]`. De lusvariabele `leerling` is op dat moment een naamkaartje aan de kaart zelf, dezelfde die in de lijst zit. Je verandert dus iets óp de kaart, en die kaart zit in de lijst. Dit is `q[0] = 99` uit opdracht 5 van D1.13: via een tweede naamkaartje verander je de inhoud.
+**c.** (I) Bij a staat links van de `=` een sleutel op de kaart: `leerling["cijfer"]`. De lusvariabele `leerling` is op dat moment een naamkaartje aan de kaart zelf, dezelfde die in de lijst zit. Je verandert dus iets óp de kaart, en die kaart zit in de lijst. Dit is `q[0] = 99` uit opdracht 6 van D1.13: via een tweede naamkaartje verander je de inhoud.
 
 Bij b staat links van de `=` de lusvariabele zelf. `getal = getal + 10` hangt het naamkaartje `getal` aan een nieuwe waarde. Aan de lijst wordt niets veranderd; in de volgende ronde krijgt `getal` gewoon het volgende element. Dat liet slide 13 van D1.14 zien.
 
 **d.** (I) "... de kaart zelf. `leerling` is in die ronde een tweede naamkaartje aan dezelfde dictionary die in de lijst zit."
 
-Voor de docent: vwo heeft dit eerder gezien bij lijsten (D1.13, opdracht 5: twee namen, één lijst; D1.14, opdracht 5c: een functie die een lijst verandert). Nieuw is dat het ook voor de lusvariabele en voor een dictionary geldt. D1.14 noemt de lusvariabele "een los vakje met een kopie van de waarde". Bij getallen en tekst merk je het verschil met een naamkaartje nooit, omdat je die niet van binnen kunt veranderen. Een dictionary en een lijst wel. Havo heeft opdracht 5 van D1.13 niet gemaakt; daarom is deze opdracht alleen voor vwo.
+Voor de docent: vwo heeft dit eerder gezien bij lijsten (D1.13, opdracht 6: twee namen, één lijst; D1.14, opdracht 5c: een functie die een lijst verandert). Nieuw is dat het ook voor de lusvariabele en voor een dictionary geldt. D1.14 noemt de lusvariabele "een los vakje met een kopie van de waarde". Bij getallen en tekst merk je het verschil met een naamkaartje nooit, omdat je die niet van binnen kunt veranderen. Een dictionary en een lijst wel. Havo heeft opdracht 6 van D1.13 niet gemaakt; daarom is deze opdracht alleen voor vwo.
 
 ## Opdracht 7
 
