@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je laat de computer een woord letter voor letter bekijken en er een nieuwe tekst van maken.
+
 Een tekst is een rij tekens. Een teken is een letter, een cijfer, een leesteken of een spatie. Elk teken heeft een index, vanaf 0.
 
 ```python
@@ -123,11 +125,14 @@ zin = "Hoi Sam!"
 
 **b.** Hoeveel rondes maakt de lus `for teken in zin:`? Leg uit hoe je dat weet.
 
+..............................................................................
+
 ## Opdracht 3: tekens tellen en vervangen
 
 Doe dit op de computer.
 
-**a.** Dit programma telt hoe vaak de letter `e` in een zin voorkomt. Voorspel eerst wat het print bij `een kleine kikker` en bij `Een kleine kikker`. Voer het programma daarna uit. Wat valt je op?
+**a.** Dit programma telt hoe vaak de letter `e` in een zin voorkomt. Voorspel eerst wat het print bij `een kleine kikker` en bij `Een kleine kikker`: .......... en ..........
+Voer het programma daarna uit. Wat valt je op? ........................
 
 ```python
 zin = input("Typ een zin: ")
@@ -169,9 +174,11 @@ print(woord[3:7])
 print(woord[5:9])
 ```
 
-**a.** Wat printen de drie regels? Schrijf eerst je voorspelling op. Voer het programma daarna uit.
+**a.** Wat printen de drie regels? Schrijf eerst je voorspelling op: .............................. Voer het programma daarna uit.
 
 **b.** Wat betekent het eerste getal, en wat het tweede?
+
+..............................................................................
 
 **c.** Wat geeft `woord[2:3]`? En `woord[4:4]`?
 
@@ -206,3 +213,24 @@ Schrijf het spel:
 - Elke ronde bouwt het programma het beeld op en print het. Een teken dat in `geraden` zit, komt in het beeld; voor elk ander teken komt er een streepje.
 - De speler typt een letter, en die komt in de lijst `geraden`. Zit de letter niet in het woord, dan komt er een fout bij.
 - Het spel stopt als het beeld gelijk is aan het woord, of bij zes fouten.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk eerst naar de regel rechts van de `=`. Wat zit er nu in `nieuw`, en wat komt erbij?
+- **Opdracht 1, hint 2.** Bij a is `teken` in ronde 1 de `l`. In `nieuw` komt dan `l-`.
+- **Opdracht 2, hint 1.** Schrijf het woord in vakjes en zet de index eronder. Begin bij 0.
+- **Opdracht 2, hint 2.** Bij `zin` zijn de spatie en het uitroepteken ook tekens. Geef ze een eigen vakje.
+- **Opdracht 3, hint 1.** Bij b: is `E` hetzelfde teken als `e`? Waar kun je dat gelijk maken?
+- **Opdracht 3, hint 2.** Bij b staat vóór de lus: `zin = zin.lower()`.
+- **Opdracht 3, hint 3.** Bij c: begin met `nieuw = ""`. Welke vraag stel je over elk teken?
+- **Opdracht 4, hint 1.** Bij a: welk type heeft `teken`? Kun je dat bij een getal optellen?
+- **Opdracht 4, hint 2.** Bij a staat vóór de lus `totaal = 0`. In de lus gebruik je `int(teken)`.
+- **Opdracht 4, hint 3.** Bij c: vergelijk na de lus het omgekeerde woord met het woord.
+- **Opdracht 5, hint 1.** Zet de index onder elk teken van `programma`. Welke tekens zie je in de uitvoer terug?
+- **Opdracht 5, hint 2.** Kijk bij `woord[0:3]`: doet het teken met index 3 mee?
+- **Opdracht 6, hint 1.** Welk programma uit opdracht 3 vervangt al een teken door een ander teken?
+- **Opdracht 6, hint 2.** Begin met `if teken == "e":` en plak dan `"3"` achter de nieuwe tekst.
+- **Opdracht 7, hint 1.** Maak eerst alleen het beeld, met `geraden = ["a"]`. Klopt dat? Voeg dan de lus met `input` toe.
+- **Opdracht 7, hint 2.** Het beeld begint elke ronde weer leeg. Waar zet je dan `beeld = ""`?
