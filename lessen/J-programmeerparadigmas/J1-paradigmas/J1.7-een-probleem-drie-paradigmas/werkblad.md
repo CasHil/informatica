@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je vergelijkt drie programma's die hetzelfde doen, maar anders zijn opgebouwd.
+
 Een kassa rekent een winkelmand af. Producten van 5 euro of meer krijgen 1 euro korting. Dit is de mand:
 
 ```python
@@ -202,3 +204,23 @@ def aantal_voldoende(cijfers):
 **b.** Wat is er veranderd ten opzichte van de versie met `filter`, en wat niet?
 
 ........................................................................
+
+**c.** Schrijf `aantal_voldoende` ook met alleen `map` en `sum`, zonder lus, `filter` en `len`. In de les gaf `sum` op de overgebleven cijfers het verkeerde antwoord. Waarom gaat het hier wel goed?
+
+........................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Welke prijzen zijn 5 of hoger? Haal daar 1 af.
+- **Opdracht 1, hint 2.** Zoek links van een `=` naar een naam die meer dan één keer een waarde krijgt.
+- **Opdracht 2, hint 1.** Welke regel in de lus verandert de naam?
+- **Opdracht 2, hint 2.** Eerst `filter(is_lang, namen)`. Zet daar `map` omheen en dan `list`.
+- **Opdracht 3, hint 1.** Zoek in de lus de voorwaarde en de bewerking. Elk wordt een functie.
+- **Opdracht 3, hint 2.** `is_even` is één regel: `return getal % 2 == 0`.
+- **Opdracht 4, hint 1.** Waar in het programma staat nu de regel voor de korting?
+- **Opdracht 4, hint 2.** Bij Daan hoef je `Product` niet te openen. Denk aan een subklasse.
+- **Opdracht 5, hint 1.** Een fles krijgt geen korting. Wat tel je dan bij `self.prijs` op?
+- **Opdracht 6, hint 1.** Begin met `class Cijfer:` en een `__init__` die de waarde bewaart.
+- **Opdracht 6, hint 2.** Bij c: typ `print(True + True)` en kijk wat eruit komt.

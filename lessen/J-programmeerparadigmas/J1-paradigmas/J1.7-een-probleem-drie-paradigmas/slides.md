@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J1 Al
 layout: cover
 ---
 
-# Eén probleem, drie paradigma's
+# Eén programma in drie paradigma's
 
-Dezelfde kassa, drie manieren van denken
+Drie programma's voor één kassa: wat is anders?
 
 <!--
 Les J1.7. Vorige les: J1.6 Overerving en polymorfie: klassen uitbreiden. Volgende les: J2.1 Welk paradigma past bij welk probleem?
@@ -140,6 +140,8 @@ Dat staat op het werkblad. Eén minuut lezen.
 1. Welke variabele verandert van waarde?
 2. Waar staat de regel voor de korting?
 
+Schrijf het op je werkblad, bij opdracht 1b.
+
 <!--
 ONTDEKKEN (0:08 tot 0:10). In tweetallen, 2 minuten, met het werkblad opdracht 1 voor zich. De klas schrijft per programma twee antwoorden op.
 Ik loop rond. Ik verwacht: Sam: som en prijs veranderen, regel in de lus. Noor: niets verandert, regel in een eigen functie. Daan: som verandert, de regel zit in het product.
@@ -172,9 +174,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: het kenmerk van een paradigma
-- Omzetten: een lus naar filter en len
-- Benoemen: waar een nieuwe eis ingrijpt
+- Aan de code zien welk paradigma overheerst
+- Een lus omzetten naar filter en len
+- Zeggen waar je een nieuwe eis inbouwt
 
 </Stagger>
 
@@ -292,7 +294,7 @@ clicks: 1
 
 # Nieuwe eis: een fles kost 1 euro extra, nooit korting
 
-Cola kost 2. Wat past elk programma aan?
+Cola kost 2 euro. Wat pas je aan?
 
 <!--
 UITLEG stap 2 (0:26 tot 0:28). Eén nieuw idee: een paradigma verschilt ook in waar een nieuwe eis ingrijpt.
@@ -320,7 +322,7 @@ Maar dit maakt Daan niet "beter". Daan heeft meer regels om te beginnen (de klas
 class: code-compact
 ---
 
-# Jij doet: lus naar filter en map
+# Samen: van lus naar filter en map
 
 ```python
 def lange_namen(namen):
@@ -330,6 +332,8 @@ def lange_namen(namen):
             uit.append(naam.upper())
     return uit
 ```
+
+Straks op je wisbordje: de nieuwe `return`-regel.
 
 <!--
 BEGELEIDE INOEFENING (0:30 tot 0:35). Werkblad opdracht 2. Ik doe de eerste stap: "Welke regel is de voorwaarde? len(naam) > 3. Die krijgt een eigen functie."
@@ -349,11 +353,7 @@ Op de computer testen kan thuis.
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6.
-
-</div>
+Thuis havo: 3b en de rest van 4. Vwo: 5 testen en de rest van 4. Klaar? Opdracht 6.
 
 <Timer :minuten="11" />
 
@@ -370,7 +370,7 @@ Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2b. Over de a
 # Exit-ticket
 
 1. Welk paradigma overheerst in Daans programma, en waarom?
-2. Schrijf `aantal_even(lijst)` functioneel.
+2. Schrijf `aantal_even(lijst)` met `filter` en `len`.
 3. Bij welk programma blijft de lus gelijk als er een soort product bij komt?
 
 <!--

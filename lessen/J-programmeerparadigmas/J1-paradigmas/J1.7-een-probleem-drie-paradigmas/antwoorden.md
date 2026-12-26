@@ -144,6 +144,15 @@ def aantal_voldoende(cijfers):
 
 **b.** (I) Veranderd: de regel `>= 5.5` staat nu bij het cijfer, in een klasse. Niet veranderd: tellen hoeveel er voldoende zijn. In deze versie doet een lus met een teller dat weer, dus hij is deels imperatief. Wie `filter` met `Cijfer.is_voldoende` gebruikt in plaats van de lus, mengt twee paradigma's; dat mag in Python.
 
+**c.** (I)
+
+```python
+def aantal_voldoende(cijfers):
+    return sum(map(is_voldoende, cijfers))
+```
+
+Voor `[4, 5.5, 8]` geeft dit 2. `map` maakt er `False`, `True`, `True` van. Python telt `True` als 1 en `False` als 0, dus `sum` telt de voldoendes. In de les telde `sum` de cijfers zelf op: 13,5.
+
 ## Exit-ticket
 
 1. (T1, doel 1) Objectgeoriënteerd: gegevens (`prijs`) en gedrag (`te_betalen`) zitten samen in een klasse. Ook goed: de kortingsregel zit bij het product. Niet goed: "er is een lus". Veelgemaakte fout: imperatief, omdat Daans `totaal` een lus en een veranderende `som` heeft.

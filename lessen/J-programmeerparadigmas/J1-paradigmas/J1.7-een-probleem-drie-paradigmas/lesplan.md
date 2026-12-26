@@ -79,14 +79,9 @@ Noemt iemand bij Noor `som`, vraag dan: "Wordt er in dit programma iets verander
 
 **Slide 12, 7 minuten.** Je zet `aantal_voldoende` om van een lus naar `filter`. Rechts staan drie tests die gelijk blijven. Eén klik per stap; zeg de waarde van `aantal` hardop.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Dit is imperatief. De lus loopt langs de cijfers, de `if` kiest, `aantal` telt op. De drie tests zijn groen." |
-| 1 | "De voorwaarde krijgt een eigen functie, `is_voldoende`, want `filter` heeft een functie nodig die ja of nee zegt. Het gedrag verandert niet: groen." |
-| 2 | Vraag eerst: "Wat als ik `>` typ in plaats van `>=`? Welke test wordt rood?" Klik dan. "De eerste: ik krijg 1 en verwachtte 2. De test van de grens ving het." |
-| 3 | "Terug naar `>=`. Groen. Geen `aantal = 0` en geen lus meer: `filter` houdt de voldoendes over, `len` telt ze." |
+De zinnen per klik staan in de notities. Vraag vóór klik 2: "Wat als ik `>` typ in plaats van `>=`? Welke test wordt rood?"
 
-Benoem de volgorde: eerst een stap die het gedrag niet verandert, dan de omzetting, steeds met de tests erbij. Dat is het herschrijven uit D2.5, nu naar een ander paradigma.
+Benoem de volgorde: eerst een stap die het gedrag niet verandert, dan de omzetting, steeds met de tests erbij. Dat is het herschrijven met tests uit D2.5, nu naar een ander paradigma.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -124,7 +119,7 @@ Wat een fout antwoord betekent:
 | 5 | synthese | De klasse `Fles` schrijven | extra | in de les |
 | 6 | synthese | `aantal_voldoende` met objecten (computer) | extra | extra |
 
-Huiswerk: havo ongeveer 15 minuten (3b, 4 afmaken), vwo ongeveer 20 minuten (5 testen, 4c). Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2b. Wat je vaak ziet, en wat je dan vraagt:
+Huiswerk: havo ongeveer 15 minuten (3b, 4 afmaken), vwo ongeveer 20 minuten (5 testen, 4 afmaken). Wie thuis geen computer heeft, doet het op papier en test later op school. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2b. Wat je vaak ziet, en wat je dan vraagt:
 
 - `filter` of `map` zonder `list(...)`: "Wat krijg je als je dit print?"
 - Een functie die door `map` wordt aangeroepen en toch `uit.append` doet: "Welke regel verandert iets buiten de functie?"
@@ -161,7 +156,7 @@ Is minder dan 80% goed bij vraag 1, laat de klas aan het begin van J2.1 dan eers
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Computers met Python voor het huiswerk (opdracht 3b, 5 en 6); in de les is alles op papier.
 - Slide 8 en 12 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
