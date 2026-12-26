@@ -62,6 +62,10 @@ Eis: het programma geeft 10% korting als de bestelling 20 euro of meer is.
 
 De grens ligt bij 20,00: net eronder geen korting, op de grens wel. Een groep die 19,99 en 20,01 kiest, test niet op de grens zelf; een groep die 20,00 en 20,01 kiest, test niet net eronder. Voor vwo erbij: 0 euro (geen bestelling) en een negatief bedrag ("-5") als ongeldige invoer: het programma zegt dat dat niet kan.
 
+## Extra: geslaagd, maar niet geholpen?
+
+(I) Ja, dat kan bijna altijd. Voorbeeld bij Noor: een programma dat bij precies 8 en 7 spelers de goede tekst toont, maar bij 12 spelers niets. Ook goed: alle criteria slagen, maar Noor moet elke naam drie keer typen. Een goed antwoord noemt een invoer of een last die in geen criterium staat, en een nieuw criterium daarvoor.
+
 ## Het exit-ticket
 
 1. (T1) **Eén moet-eis en waarom.** Doel 1. Goed: een eis uit hun lijst, en "zonder dit is het probleem niet opgelost" met de naam van het probleem ("zonder dit weet Noor niet wie er komt"). Veelgemaakte foute antwoorden: "omdat het belangrijk is", "omdat de gebruiker het wil".

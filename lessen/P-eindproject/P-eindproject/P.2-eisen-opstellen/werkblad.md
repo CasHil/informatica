@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Groep: ..............
 
+**Dit leer je.** Je kiest wat jullie product echt moet kunnen, en hoe je controleert of dat lukt.
+
 Groepsleden: ............................................................................
 
 Leg je kansblad van P.1 (blad 1 tot en met 3) op tafel. Blad 4 is mijlpaal 2: de eisenlijst.
@@ -36,7 +38,7 @@ Pak één briefje tegelijk en vraag: **wat gebeurt er met het probleem van de ge
 
 Liggen er meer dan zes briefjes op stapel 1? Schrap er dan één en kijk of het probleem nog is opgelost. Vier tot zes is goed.
 
-Schrijf de lijst over:
+Schrijf de lijst over. Je hoeft niet elke rij te vullen.
 
 | nr | Het programma ... | Soort | Reden (alleen bij "nu niet": waarom niet?) |
 | --- | --- | --- | --- |
@@ -90,7 +92,7 @@ Heeft je groep nog geen interview gedaan? Werk dan vandaag met Noor, en doe het 
 
 **Noors wensen:** het rooster tonen; de lijst bewaren in een bestand; doelpunten bijhouden; tonen wie komt en hoeveel; tonen wie nog niet reageerde; een herinnering naar ouders sturen; aanmeldingen invoeren; melden of er genoeg spelers zijn; kleuren en een logo.
 
-Sorteer Noors wensen zoals in stap 2. Schrijf daarna bij twee moet-eisen een criterium met een test op de grens.
+Sorteer Noors wensen zoals in stap 2. Schrijf daarna een criterium met een test op de grens bij twee moet-eisen. Neem niet de eis uit het kader bij stap 3.
 
 ## Logboek P.2 (ieder voor zich)
 
@@ -107,3 +109,27 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 - Vwo: schrijf bij elke moet-eis ook een test met een ongeldige invoer (ongeveer 10 minuten).
 
 Neem de eisenlijst mee naar de volgende les.
+
+## Extra: geslaagd, maar niet geholpen? (extra)
+
+Bestaat er een programma dat voor al jullie criteria slaagt, maar de gebruiker toch niet helpt? Beschrijf zo'n programma.
+
+............................................................................................................
+
+Schrijf het criterium dat dit programma wel tegenhoudt: **Als** ........................................ **dan** ........................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Welke dag uit het verhaal ging mis? Wat had toen geholpen?
+- **Stap 1, hint 2.** Neem de eerste zin van het verhaal. Maak er één wens van die begint met "Het programma".
+- **Stap 2, hint 1.** Stel je voor dat dit briefje weg is. Kan je gebruiker dan nog verder?
+- **Stap 2, hint 2.** Lees de probleemstelling hardop. Leg daarna één briefje ernaast en vraag of het probleem blijft.
+- **Stap 3, hint 1.** Wat typt de gebruiker? En wat ziet hij daarna?
+- **Stap 3, hint 2.** Kies eerst een echte invoer, met namen of getallen. Schrijf die achter **Als**.
+- **Stap 3, hint 3.** Zoek de waarde waarbij de uitkomst verandert. Test die, en de waarde er net onder.
+- **Stap 4, hint 1.** Kun jij de eis uitproberen met alleen wat er staat?
+- **Stap 4, hint 2.** Lees de eerste rij. Wijs de invoer aan en de uitkomst. Ontbreekt er een, zet een kruisje.
+- **Extra, hint 1.** Kijk welke invoer in jullie criteria staat. Welke invoer komt er nooit in voor?
+- **Extra, hint 2.** Stel je een programma voor dat alleen die voorbeelden goed doet. Wat gaat mis bij andere invoer?
