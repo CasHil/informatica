@@ -79,9 +79,9 @@ Vraag daarna mondeling: "Wat geeft `sum([30, 45]) / len([30, 45])` terug?" (37.5
 
 ## Voordoen (hardop denken)
 
-**Slide 12, 2 minuten.** Per klik één functie van de thermostaat. De klas zegt welk proces het is voordat je klikt. Noem de waarden hardop: "`ruw` is 1850, gedeeld door 100 is 18,5."
+**Slide 12, 3 minuten.** Per klik één functie van de thermostaat. De klas zegt welk proces het is voordat je klikt. Noem de waarden hardop: "`ruw` is 1850, gedeeld door 100 is 18,5."
 
-**Slide 13, 5 minuten.** Eén ronde van de thermostaat, één klik per denkstap:
+**Slide 13, 4 minuten.** Eén ronde van de thermostaat, één klik per denkstap:
 
 | Klik | Wat je zegt |
 | --- | --- |
@@ -123,14 +123,14 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 7 minuten.** Begin pas als moment 1 tot 5 goed gingen.
 
-Havo maakt opdracht 2 (4 minuten) en 3 (3 minuten), vwo opdracht 2 (4 minuten) en 4a tot en met 4c (3 minuten). De eerste twee minuten werkt iedereen zonder hulp. Huiswerk is wat niet af is, en voor vwo 4d (ongeveer 10 minuten).
+Havo maakt opdracht 2 (4 minuten) en 3 (3 minuten), vwo opdracht 2 (4 minuten) en 4a en 4b (3 minuten). De eerste twee minuten werkt iedereen zonder hulp. Huiswerk is wat niet af is, en voor vwo 4c en 4d (ongeveer 10 minuten).
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Het spamfilter in vier processen | samen | samen |
 | 2 | vastzetting | Welk proces is dit? Zes situaties | in de les | in de les |
 | 3 | vastzetting | De thermostaat met de hand | in de les | overslaan |
-| 4 | verdieping | Een kapotte sensor, een zwak gemiddelde, leren tijdens gebruik | extra | a tot en met c in de les, d thuis |
+| 4 | verdieping | Een kapotte sensor, een zwak gemiddelde, leren tijdens gebruik | extra | a en b in de les, c en d thuis |
 | 5 | synthese | De thermostaat in Python (computer) | extra | extra |
 
 Wie bij een moment fout had, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4).
@@ -172,5 +172,5 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het blad pas uit bij slide 15, want bovenaan staan de vier processen.
 - Per leerling een wisbordje, stift, vel kladpapier en briefje voor het exit-ticket.
 - Een computer met Python alleen voor opdracht 5 (mag thuis).
-- De thermostaatcode is getest met Python 3: gemiddelde 42.0, "uit" bij 10 minuten en "aan" bij 15; met een extra dag van 90 minuten gemiddelde 50.0 en "uit" bij 15.
+- De thermostaatcode is getest met Python 3: op de dia gemiddelde 42.0 en "aan" bij 15, met een extra dag van 90 minuten 50.0 en "uit". Op het werkblad 40.0, "uit" bij 5 en "aan" bij 15; met een extra dag van 100 minuten 50.0 en "uit" bij 15.
 - De zelfrijdende auto is een eenvoudige schets van de vier processen, geen beschrijving van een echt systeem.

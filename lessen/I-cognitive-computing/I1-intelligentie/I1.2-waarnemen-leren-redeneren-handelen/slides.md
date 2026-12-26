@@ -155,6 +155,7 @@ Thermostaat: het is koud en jij komt over 27 minuten. De ketel gaat aan.
 
 <!--
 UITLEG stap 3 (0:18 tot 0:20). Eén nieuw idee: redeneren combineert wat je ziet en wat je weet tot een besluit.
+De thermostaat van vorige les had één vaste regel. Deze leert hoe laat jij thuiskomt.
 Ik vraag vooraf: "Wat moet de thermostaat weten voordat hij de ketel aanzet?" Het is te koud én hij weet dat jij om 17:42 komt. Twee dingen samen.
 Opwarmen duurt 30 minuten, dus aan vanaf 17:12.
 Ik zeg: "In het echt is het vaak onzeker: een kans dat het een fietser is." Ik noem het alleen. Rekenen met kansen komt in I2.5.
@@ -201,7 +202,7 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (de li
 
 ---
 
-# Vier stukjes code, vier processen
+# Drie processen in code
 
 ```python {all|1-2|4-5|7-10}{lines:true}
 def waarnemen(ruw):
@@ -217,7 +218,7 @@ def redeneren(temp, verwacht, nu):
 ```
 
 <!--
-VOORDOEN deel 1 (0:23 tot 0:26). De thermostaat in Python. Handelen is de printregel die straks volgt.
+VOORDOEN deel 1 (0:23 tot 0:26). De thermostaat in Python. Handelen staat er niet bij: dat is de ketel die echt aangaat.
 Bij elke klik komt één functie. Ik vraag: "Welk proces is dit?" De klas zegt het voordat ik het zeg.
 Regel 2: sensor 1850 wordt 18.5. Regel 5: het gemiddelde van de aankomsttijden, in minuten na 17:00. Regel 8: koud én het is bijna tijd? Dan "aan".
 De klas leest alleen en schrijft niet zelf: ze kennen functies uit D1.10 en D1.11.
@@ -285,11 +286,11 @@ Heeft minder dan 80% het goed, dan doe ik handelen van opdracht 1 klassikaal en 
 # Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 2 en 3
-- Vwo: opdracht 2, 4a tot en met 4c
+- Vwo: opdracht 2, 4a en 4b
 - Alleen, eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-Klaar? Opdracht 5. Thuis havo: wat niet af is. Thuis vwo: 4d.
+Klaar? Opdracht 5. Thuis havo: wat niet af is. Thuis vwo: 4c en 4d.
 
 <Timer :minuten="7" />
 
@@ -297,7 +298,7 @@ Klaar? Opdracht 5. Thuis havo: wat niet af is. Thuis vwo: 4d.
 ZELFSTANDIG WERKEN (0:38 tot 0:45). Begin pas als controle 1 tot 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5).
 Wie bij controle 1 tot 5 onder de 80% zat, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Havo: opdracht 2 (4 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a tot en met 4c (3 min); 4d is huiswerk. Alles op papier. Opdracht 5 is extra en vraagt een computer.
+Havo: opdracht 2 (4 min) en 3 (3 min). Vwo: opdracht 2 (4 min) en 4a en 4b (3 min); 4c en 4d zijn huiswerk. Alles op papier. Opdracht 5 is extra en vraagt een computer.
 -->
 
 ---
