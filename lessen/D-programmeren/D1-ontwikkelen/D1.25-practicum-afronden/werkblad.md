@@ -105,7 +105,7 @@ Schrijf bij elke vraag twee of drie zinnen.
 
 .......................................................................................
 
-## Extra (extra): kun je alles testen?
+## Kun je alles testen? (extra)
 
 Tel hoeveel verschillende rijtjes van drie menukeuzes jouw programma heeft. Kun je ze allemaal testen? Kies de drie rijtjes waarin je de meeste kans op een fout ziet, en zeg waarom.
 

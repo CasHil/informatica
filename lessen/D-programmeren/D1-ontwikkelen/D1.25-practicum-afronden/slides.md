@@ -47,7 +47,7 @@ clicks: 3
 <!--
 ONTDEKKEN en VOORDOEN, hardop denken (0:03 tot 0:06). CONTROLE 1, zonder norm. De klas voorspelt wat er moet staan en wat er volgens haar staat, en let op de volgorde afvinken, dan tellen; een leerling verklaart waarom alle tests goed waren. Mijn uitleenlijst na les 3: vijf eisen, bij elke eis de test, alles goed.
 "Voordat ik inlever, gebruik ik hem één keer echt. Noor brengt de rekenmachine terug: a, 1. Dan vraag ik hoeveel Noor nog heeft: p, Noor. Schrijf op: wat moet er staan, en wat denk jij dat er staat?" Alleen, één minuut. Bordjes omhoog. Dan pas klikken.
-Klik 1: er staat 2. Het moet 1 zijn.
+Klik 1: er staat 2. Het moet 1 zijn. Wie "staat 1" voorspelde, vertrouwt erop dat goede tests een goed programma betekenen. Wie 2 voorspelde, zag dat tel_spullen niets weet van afvinken.
 Voor klik 2: "Alle tests waren goed. Hoe kan dit?" Klik 2: geen test deed afvinken en daarna tellen. Eis K3 is niet gehaald.
 Klik 3, hardop: "Ik heb nog tien minuten. Herstellen is één regel. Maar dan ben ik niet klaar: test 7 erbij, afvinken en dan tellen, en alle zeven opnieuw. Had ik twee minuten, dan schreef ik: bekend gebrek, een afgevinkt spul telt nog mee. Dat kost minder dan een fout die ik verzwijg. Laten staan en hopen dat niemand afvinkt, doe ik niet."
 -->
@@ -94,7 +94,7 @@ Waarom dit ertoe doet: een programma is pas af als een ander kan zien wat het do
 <!--
 DE ROUTE (0:07.30 tot 0:08). Les 4. Mijlpaal 5: ingeleverd en gedemonstreerd.
 De volgorde vandaag: twaalf minuten afronden en inleveren, dan de demo's in groepen, dan kijk je alleen terug op papier.
-Wie mijlpaal 4 nog niet heeft: ik kom tijdens het afronden langs.
+Wie mijlpaal 4 nog niet heeft: laat een buurtweetal aftekenen tijdens het afronden.
 -->
 
 ---
@@ -149,7 +149,7 @@ Om 0:22: handen van het toetsenbord. Wat je in de demo laat zien, is wat je hebt
 VOORDOEN (0:22 tot 0:25). Uitleg stap 1. Ik geef eerst zelf een demo van anderhalve minuut, met de uitleenlijst op het grote scherm. Dan pas wijs ik naar de lijst.
 1: "Ik leen vaak spullen uit en weet dan niet meer aan wie. Het programma houdt bij wie wat heeft, telt per persoon en vinkt af wat terug is."
 2: Ik typ wat ik heb voorbereid: l, dan a, 1, weer l, dan p, noor. "De rekenmachine is terug, en Noor, met een kleine letter, heeft er nog één."
-3: tel_spullen. "Erin de lijst en een naam, eruit een getal. Hij telt alleen wat bij die naam hoort en nog niet terug is." Ik loop hem regel voor regel na en noem de waarden hardop.
+3: tel_spullen. "Erin de lijst en een naam, eruit een getal. Hij telt alleen wat bij die naam hoort en nog niet terug is."
 4: "Een letter waar een nummer moet: dan stopt het programma. En de lijst wordt nog niet bewaard."
 "Wat deed ik achter elkaar?" De klas noemt de vier onderdelen. "Wat deed ik niet?" De code voorlezen, en ter plekke bedenken wat ik typ.
 Jullie zijn met zijn tweeën: de een laat zien, de ander legt de functie uit.

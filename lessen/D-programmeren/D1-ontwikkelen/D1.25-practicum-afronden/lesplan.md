@@ -19,7 +19,7 @@ De opzet van het practicum en de weging van de acht onderdelen (70% samen, 30% a
 **Voor de les.**
 
 1. Zet de inleverplek klaar (de elektronische leeromgeving of een gedeelde map) en spreek af welke bestanden erin moeten: het eindprogramma, de kopieën per les en eventueel het tekstbestand.
-2. Maak groepen van drie tweetallen voor de demoronde, liefst met drie verschillende programma's. Houd je er een of twee over, maak dan ook een of twee groepen van twee.
+2. Maak groepen van drie tweetallen voor de demoronde, liefst met drie verschillende programma's. Houd je één tweetal over, maak dan twee groepen van twee. Houd je er twee over, dan vormen die samen een groep.
 3. Zet het eindprogramma van de uitleenlijst klaar in de editor, voor slide 9.
 
 ## Leerdoelen
@@ -115,12 +115,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2 en 3 pas verder al
 | 3 | 10 | Waarmee begin je je demo? | D (voor wie het is en wat het kan) | 2 | De vier onderdelen van slide 9 nog eens |
 | 4 | 11 | Bij elke demo: één top en één tip op je werkblad | Over het programma of de uitleg | 2 | Lees na ronde 1 een goede tip voor |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, "staat 1": vertrouwt erop dat goede tests een goed programma betekenen. Wie 2 voorspelt, zag dat `tel_spullen` niets weet van afvinken.
-- Moment 2, A (snel herstellen): in twee minuten herstel je niet én doe je niet alle tests opnieuw. C (de eis schrappen): dan klopt de balans niet meer met de afspraak. D (niets zeggen): telt zwaarder als je het bij het nakijken vindt.
-- Moment 3, A (de code voorlezen): de kijker weet nog niet wat het programma doet. B en C horen later in de demo.
-- Moment 4: "leuk gedaan" is geen top, "kan beter" geen tip. Een goede tip is een melding zoals in D1.24.
+Wat een fout antwoord betekent, staat in de notities.
 
 **De laatste regelvragen.** Stel ze aan wie op je lijst nog leeg is of op 0 staat, vóór 0:22. Lukt dat niet, dan telt reflectievraag 2 als regelvraag. Wie mijlpaal 4 nog mist, laat een buurtweetal aftekenen.
 
@@ -189,7 +184,7 @@ Noteer per vraag hoeveel formulieren op niveau zijn. Gebruik dat bij het nakijke
 
 - **Havo:** de eindbalans voor de kern en één uitbreiding; in de demo een proef met een gewoon geval; de functie uitleggen met de functiekaart erbij.
 - **Vwo:** de eindbalans voor de kern en twee uitbreidingen, bij elk bekend gebrek hoe je het zou oplossen; in de demo een proef met een randgeval; bij de functie ook waarom hij zo is opgedeeld. Bij reflectievraag 4 verwacht je een verband met de werkwijze ("omdat ik de tests niet had opgeschreven, wist ik niet wat er stuk was").
-- **Sneller klaar:** de demo oefenen met een klok. Niet meer aan het programma werken.
+- **Sneller klaar:** de demo oefenen met een klok. Niet meer aan het programma werken. Daarna: de extra opdracht op het werkblad.
 - **Meer steun nodig:** wie de uitbreiding niet af heeft, levert de kopie van les 2 of 3 in die werkt en demonstreert die.
 
 ## Misconcepties
