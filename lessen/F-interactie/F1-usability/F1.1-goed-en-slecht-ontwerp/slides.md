@@ -30,7 +30,7 @@ Je programma leest je leeftijd met `int(input())`.
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.3. Iedereen schrijft een letter op en houdt het bordje op mijn teken tegelijk omhoog. Pas daarna klik ik.
 Goed is B: int("dertien") geeft een ValueError. Wie A kiest, denkt dat Python woorden voor getallen kent. Wie C kiest, beschrijft wat een goed programma zou doen, niet wat dit programma doet. Wie D kiest, verwart int met een standaardwaarde.
 Vervolgvraag mondeling, nog geen antwoord geven: "Wie heeft hier de fout gemaakt: de gebruiker of de maker van het programma?" Laat een paar mensen kiezen. Brug: "Dat gaan we vandaag uitzoeken, met drie ontwerpen die niet werken."
-Tweede vraag mondeling, uit E2.1: "Welke drie eigenschappen kan een bedreiging aantasten?" (vertrouwelijkheid, integriteit, beschikbaarheid). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden.
+Tweede vraag mondeling, uit E2.1 (sla hem over als de klas domein E nog niet had): "Welke drie eigenschappen kan een bedreiging aantasten?" (vertrouwelijkheid, integriteit, beschikbaarheid). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Een tweede leerling herhaalt het antwoord in eigen woorden.
 -->
 
 ---
@@ -186,7 +186,7 @@ VOORDOEN, hardop denken (0:21 tot 0:24). Per klacht twee kliks: eerst verschijnt
 Klik 1: "Het handvat zegt: trekken. Het moet duwen. Wat kon de bezoeker hier niet zien? Wat hij met de deur kon doen. Dus: wat kan ik hier doen?"
 Klik 2: de klacht gaat naar de eerste kolom. "Ik controleer: gaat het om wat er al staat, of om wat er daarna gebeurt? Het gaat om wat ik zie voor ik iets doe."
 Klik 3: "Na Verzenden gebeurt drie seconden niets. Ik heb iets gedaan. Het probleem begint ná mijn actie. Dus: wat gebeurt er nu?"
-Klik 4: de klacht gaat naar de tweede kolom. "Mijn trucje: komt het probleem voor of na mijn actie? Voor: kolom 1. Na, en ik zie niets: kolom 2. Na, en ik kan niet terug: kolom 3."
+Klik 4: de klacht gaat naar de tweede kolom. "Vóór mijn actie: kolom 1. Erna, en ik zie niet wat ik verwacht: kolom 2. Kan ik iets fouts kiezen of niet terug: kolom 3."
 -->
 
 ---
@@ -204,6 +204,7 @@ Klacht 4 (welk pictogram wat doet): kolom 1. Wie 3 kiest, denkt aan de prullenba
 Klacht 5 (prullenbak archiveert): kolom 2. Je verwacht dat de notitie verdwijnt, maar er gebeurt iets anders. Dit is een grensgeval: bespreek 30 seconden. Een tweede goede lezing is kolom 1, omdat het pictogram niet zegt wat het doet. Ik sta dat toe als een leerling het uitlegt.
 Klacht 6 (een datum typen die niet kan): kolom 3. Het formulier had de fout kunnen voorkomen.
 Heeft minder dan 80% klacht 3 en 6 goed, dan sorteren we nog twee klachten uit het formulier samen, voordat ik doorga.
+Reserve: "Er staat Geboortedatum, maar niet hoe je hem typt" (1). "Er staat Fout 17 en je weet niet wat er misging" (2).
 -->
 
 ---
@@ -252,7 +253,7 @@ Heeft minder dan 80% het goed, dan maken we samen van klacht C een melding in dr
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2 en 3
-- Vwo: opdracht 2 en 4
+- Vwo: opdracht 2b, 2e, 2f en 4
 - Vast? Eerst je buur, dan ik
 - Thuis havo: 5. Thuis vwo: 3 en 5.
 
@@ -263,7 +264,7 @@ ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 3, 4 en 5 goed gingen
 Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan.
 Geen computer nodig. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 3, 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 2. Ik vraag "Hoe controleer je dat?".
 Wie klaar is, begint aan het huiswerk. Daarna mag opdracht 6.
-Havo: opdracht 2 (4 minuten) en 3 (8 minuten). Vwo: opdracht 2 (3 minuten) en 4 (9 minuten). Huiswerk: opdracht 5 voor iedereen, vwo ook opdracht 3.
+Havo: opdracht 2 (4 minuten) en 3 (8 minuten). Vwo: opdracht 2b, 2e en 2f (2 minuten) en 4 (10 minuten). Huiswerk: opdracht 5 voor iedereen, vwo ook opdracht 3.
 -->
 
 ---

@@ -54,7 +54,7 @@ Het langste stuk uitleg achter elkaar is slide 9: 3 minuten, met een vraag aan d
 - Goed: B (het programma stopt met een ValueError).
 - A: denkt dat Python woorden voor getallen kent. C: beschrijft wat een goed programma zou doen. D: verwart `int` met een standaardwaarde.
 
-Vraag daarna, nog zonder antwoord: "Wie heeft hier de fout gemaakt: de gebruiker of de maker van het programma?" Laat drie leerlingen kiezen; op slide 9 kom je erop terug. Tweede vraag, uit E2.1 (wat kan er misgaan met gegevens): "Welke drie eigenschappen kan een bedreiging aantasten?" (vertrouwelijkheid, integriteit en beschikbaarheid).
+Vraag daarna, nog zonder antwoord: "Wie heeft hier de fout gemaakt: de gebruiker of de maker van het programma?" Laat drie leerlingen kiezen; op slide 9 kom je erop terug. Tweede vraag, uit E2.1 (wat kan er misgaan met gegevens; sla hem over als de klas domein E nog niet had): "Welke drie eigenschappen kan een bedreiging aantasten?" (vertrouwelijkheid, integriteit en beschikbaarheid).
 
 **Slide 3, een halve minuut.** Vandaag kijken we wat er misgaat, in F1.2 krijgt het een naam, in F1.3 beoordeel je zelf een interface.
 
@@ -96,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Is een bordje met "duwen" een uitnodiging van de vorm, ja of nee? | Nee (uitleg, geen vorm) | 2 | Zet de duwplaat (slide 6) naast het bordje |
 | 2 | 10 | Iedereen trekt aan een duwdeur. Wat zegt dat? | C (verkeerd signaal) | 2 | Terug naar slide 6, "Betere deur" |
-| 3 | 13 | Vier klachten sorteren | 3, 1, 2 (of 1 met uitleg), 3 | 3 | Twee klachten uit het formulier samen |
+| 3 | 13 | Vier klachten sorteren | 3, 1, 2 (of 1 met uitleg), 3 | 3 | De twee reserveklachten (notities slide 13) |
 | 4 | 14 | Geen bevestiging na betalen: welke vraag? | B (Wat gebeurt er nu?) | 3 | Een liftknop die niet oplicht |
 | 5 | 16 | Welke klacht kan een ontwerper gebruiken? | D (drie delen) | 1 | Maak samen van klacht C drie delen |
 
@@ -115,12 +115,12 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 14 minuten.** Begin pas als moment 3, 4 en 5 goed gingen. Zo niet, doe dan opdracht 2 eerst klassikaal en kort de tijd in. Er is geen computer nodig.
 
-De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste twee minuten werkt iedereen alleen.
+De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2b, 2e, 2f en 4. De eerste twee minuten werkt iedereen alleen.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | De drie voorbeelden in eigen woorden | samen (slide 4 tot 6) | samen (slide 4 tot 6) |
-| 2 | Zes klachten sorteren | in de les | in de les |
+| 2 | Zes klachten sorteren | in de les | alleen b, e en f |
 | 3 | Drie ontwerpen verbeteren | in de les | huiswerk |
 | 4 | Waarom een goed ontwerp werkt (vwo) | extra | in de les |
 | 5 | Zelf een slecht ontwerp zoeken | huiswerk | huiswerk |
