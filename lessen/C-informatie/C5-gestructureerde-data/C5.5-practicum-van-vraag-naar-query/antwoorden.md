@@ -1,4 +1,4 @@
-# Antwoorden C5.5: Practicum van vraag naar query
+# Antwoorden C5.5: Practicum SQL: van vraag naar query
 
 Alle uitkomsten zijn uitgevoerd op `filmhuis.sql` (SQLite 3, via Python `sqlite3`). Zonder `ORDER BY` ligt de volgorde van de rijen niet vast. Bij een vraag zijn meer goede queries mogelijk (bijvoorbeeld `JOIN ... USING` of een andere volgorde van de JOIN's); kijk naar het resultaat en de controle, niet naar de letters van de query.
 
@@ -192,6 +192,28 @@ ORDER BY opbrengst DESC;
 ```
 
 Controle: de opbrengst per film telt op tot 17662 euro, en `SELECT SUM(prijs)` over alle kaartjes (via de voorstelling) geeft hetzelfde. Een goed doel noemt wie het antwoord wil: een film vaker draaien (kaartjes), de prijs verhogen (opbrengst), een tevredenheidsrapport (sterren).
+
+## Opdracht 3
+
+**a.** (T1) Zie de antwoorden hierboven.
+
+**b.** (I) Twee query's, en daarna per film delen.
+
+```sql
+SELECT films.titel, COUNT(*) AS kaartjes
+FROM kaartjes
+JOIN voorstellingen ON kaartjes.voorstelling_id = voorstellingen.voorstelling_id
+JOIN films ON voorstellingen.film_id = films.film_id
+GROUP BY films.titel;
+
+SELECT films.titel, SUM(zalen.stoelen) AS stoelen
+FROM voorstellingen
+JOIN zalen ON voorstellingen.zaal_id = zalen.zaal_id
+JOIN films ON voorstellingen.film_id = films.film_id
+GROUP BY films.titel;
+```
+
+Bij Stofjes is het grootste deel verkocht: 67 van de 72 stoelen (93%). Daarna komen Pixelpret (447 van 540, 83%) en Zilveren Maan (286 van 360, 79%). Wie `zalen` in de eerste query erbij zet en de stoelen optelt, telt de stoelen één keer per kaartje: bij Stofjes 1608 in plaats van 72.
 
 ## Hulp (SUM en AVG)
 

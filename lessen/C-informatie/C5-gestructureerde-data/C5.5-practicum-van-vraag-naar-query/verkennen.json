@@ -13,7 +13,7 @@
         "uitleg": "Alle waarden bij elkaar opgeteld en gedeeld door het aantal waarden. Hier: het gemiddelde aantal sterren (1 tot en met 5) dat bezoekers gaven."
       }
     ],
-    "intro": "Een filmhuis wil weten welke film het populairst is, maar wat telt als populair? Je ziet drie manieren om dat te meten, elk met een top drie. Voorspel eerst de winnaar en klik dan op **Volgende**.",
+    "intro": "Welke film is het populairst in dit filmhuis? Je ziet drie manieren om dat te meten. Voorspel de winnaar en klik op **Start**.",
     "stappen": 3,
     "onderschriften": [
       "Er is nog niets te zien. De vraag is: welke film is het populairst? Er zijn drie manieren om dat te meten, en je ziet ze zo naast elkaar.",
@@ -23,7 +23,7 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel: is de film met de meeste verkochte kaartjes ook de film met de meeste opbrengst? Klik door en kijk.",
+        "vraag": "Voorspel: is de film met de meeste verkochte kaartjes ook de film met de meeste opbrengst? Klik op **Start** en kijk.",
         "antwoord": "Nee. Pixelpret verkoopt de meeste kaartjes (447), maar Zilveren Maan levert het meeste geld op (4004 euro, tegen 3352,50 euro)."
       },
       {
@@ -63,7 +63,7 @@
         "uitleg": "Rijen met dezelfde waarde in één groep zetten, zodat je per groep kunt tellen of optellen."
       }
     ],
-    "intro": "Je ziet de vraag: hoeveel kaartjes zijn er per film verkocht, de meeste bovenaan? Daaronder bouwt de query zich in stukjes op. Klik op **Volgende**: bij elke stap licht een stuk van de vraag op en komen de regels erbij die daarbij horen.",
+    "intro": "Hoe bouw je een query uit een vraag? De vraag: hoeveel kaartjes per film, de meeste bovenaan? Klik op **Start** en kijk welke regels erbij komen.",
     "opdrachten": [
       {
         "vraag": "Klik één keer. Welk stuk van de vraag licht op, en welke regels komen er?",
