@@ -79,7 +79,7 @@ Vraag daarna, met een naamstokje: "Een lek van een ledenlijst raakt welke eigens
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 7 minuten, met controle 2 en 3.** De ledenlijst wordt in drie stappen grover. Vóór klik 1 schrijft de klas op hoeveel leden straks nog een eigen rij hebben (4); vóór klik 2 en 3 de k (2, daarna 3). Zeg bij klik 1: "De kleinste groep rijen die precies hetzelfde zijn, heet k." Vanaf klik 2 zegt de klas mee.
+**Slide 10, 7 minuten.** Daarna volgen controle 2 en 3 (slide 11 en 12). De ledenlijst wordt in drie stappen grover. Vóór klik 1 schrijft de klas op hoeveel leden straks nog een eigen rij hebben (4); vóór klik 2 en 3 de k (2, daarna 3). Zeg bij klik 1: "De kleinste groep rijen die precies hetzelfde zijn, heet k." Vanaf klik 2 zegt de klas mee.
 
 De zinnen per klik staan in de notities.
 
@@ -111,7 +111,7 @@ Wat een fout antwoord betekent:
 
 1. Doe 1a voor op het bord, met de drie vragen: technisch; houdt tegen dat oude ritten jaren blijven liggen; gat: in die 30 dagen kan er nog iets lekken.
 2. Tweetallen maken 1b; bespreek het klassikaal.
-3. Iedereen maakt 1c alleen. Daarna controle 5.
+3. Iedereen maakt 1c alleen. Klik daarna pas, want de keuzes geven het antwoord (controle 5).
 
 ## Zelfstandig werken
 
@@ -147,7 +147,7 @@ Na de les: vraag 1 sociaal … %, technisch … %, juridisch … %. Vraag 2 k go
 
 - **Havo:** de drie soorten herkennen, k tellen in een tabel van acht, per maatregel het gat noemen (opdracht 1 tot en met 3).
 - **Vwo:** opdracht 4: een groep van drie waarin iedereen hetzelfde heeft, lekt toch. Bij opdracht 5 noemt vwo ook het gat.
-- **Sneller klaar:** havo 2d of opdracht 4; daarna opdracht 6.
+- **Sneller klaar:** havo 2d, opdracht 4 en 6; vwo opdracht 6.
 - **Meer steun nodig:** opdracht 1c met zinsbeginnen: "Dit is … want …", "Het houdt … tegen", "Het gat is …".
 
 ## Misconcepties

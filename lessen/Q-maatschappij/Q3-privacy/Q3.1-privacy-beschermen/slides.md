@@ -160,7 +160,7 @@ Let op de term: in de eindterm staat "technische, juridische en sociale maatrege
 clicks: 1
 ---
 
-# Een club bewaart te veel en krijgt boete. Welke soort?
+# Een club bewaart te veel en krijgt een boete. Welke soort?
 
 <Keuze :opties="['Technisch', 'Juridisch', 'Sociaal', 'Geen van de drie']" :goed="1" />
 
@@ -302,22 +302,22 @@ clicks: 2
 
 # Samen: de fietsapp Trapper
 
-Werkblad opdracht 1. Trapper bewaart je fietsritten.
+Trapper bewaart je fietsritten. Opdracht 1: a samen, b met je buur, c alleen.
 
-<v-click>
+<v-click at="1">
 
 De fietsclub spreekt af: deel geen route naar een huis. Wat is het gat?
 
-</v-click>
-
 <Keuze :opties="['Het werkt alleen als iedereen meedoet', 'De ritten worden nooit gewist', 'Niemand mag meer fietsen', 'Het is een wet']" :goed="0" :at="2" />
+
+</v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:33 tot 0:39), doel 3. Ik doe, wij doen, jij doet met de maatregelen van Trapper (werkblad opdracht 1).
 Ik doe 1a voor met de drie vragen: "Welke soort? Wie voert het uit? Wat houdt het tegen en wat is het gat?" Maatregel 1: automatisch wissen na 30 dagen. Soort: technisch (het systeem wist). Houdt tegen: dat een oude rit nog jaren ergens ligt. Gat: in die 30 dagen kan er nog steeds iets lekken.
 Wij doen 1b in tweetallen en bespreken het klassikaal na: "Een regel verplicht Trapper een lek binnen 72 uur te melden." Soort: juridisch. Gat: melden voorkomt het lek niet, en het werkt alleen als Trapper het lek merkt en zich aan de regel houdt.
 Jij doet 1c alleen: "De leden van de fietsclub spreken af geen routes naar iemands huis te delen." Soort: sociaal. Gat: werkt alleen als iedereen zich eraan houdt.
-Controle 5 komt na 1c: de Keuze met het gat van maatregel c. Klik 1: de vraag; klik 2: het antwoord.
+Controle 5 komt na 1c: de Keuze met het gat van maatregel c. Ik klik pas als iedereen 1c heeft ingevuld. Klik 1: de vraag met de keuzes; klik 2: het antwoord.
 Goed is A. Wie B of C kiest, leest de maatregel verkeerd. Wie D kiest, denkt dat een afspraak een wet is.
 Heeft minder dan 80% het goed, dan doe ik opdracht 1c eerst klassikaal en wordt het zelfstandig werken korter.
 -->
@@ -331,14 +331,14 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1c eerst klassikaal en wordt 
 - Werk eerst twee minuten zonder hulp.
 - Vast? Lees een hint, vraag je buur.
 
-Thuis: wat niet af is en opdracht 5. Havo ook 2d.
+Klaar? Havo maakt 2d, 4 en 6, vwo maakt 6. Thuis: wat niet af is en opdracht 5. Havo ook 2d.
 
 <Timer :minuten="7" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Ik begin pas als controle 2 en 5 goed gingen. Anders doe ik eerst opdracht 1c klassikaal en werken ze korter zelfstandig.
 Havo: opdracht 2 (de kleinste groep in een tabel van acht, 5 minuten) en een begin met opdracht 3 (2 minuten; de rest thuis). Vwo: opdracht 2a (1 minuut), 3 (3 minuten) en 4 (3 minuten; de rest thuis). Opdracht 5 is huiswerk voor iedereen, ongeveer 10 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan de buur, dan ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (opdracht 6, of begin aan opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan de buur, dan ik), het werk (ik kijk mee; opdracht 5 is huiswerk) en klaar (havo 2d, 4 en 6, vwo 6).
 Ik loop eerst langs wie bij controle 2 of 4 twijfelde en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Ze hebben alleen een werkblad en een pen nodig.
 -->
 
