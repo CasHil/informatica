@@ -18,6 +18,7 @@ Everything here is public, answers included. Questions for real tests never go i
 - Tests one goal of the lesson plan, at one RTTI level. Split a question that needs two levels, or the distribution is wrong.
 - R repeats the lesson. T1 is the practised routine with new numbers. T2 is a new situation. I asks to reason or judge without a routine.
 - Uses the fixed terms of the lesson and a context that the lesson doesn't use.
+- Stands alone: a table or list of rules that the student needs is in the question itself.
 - Says what to write down, so a student who knows it can earn every point.
 - T2 and I can expose a misconception from the lesson plan. Name the common mistake in the answer.
 - Has three choices when it is multiple choice, each a mistake that students make, about equally long.
