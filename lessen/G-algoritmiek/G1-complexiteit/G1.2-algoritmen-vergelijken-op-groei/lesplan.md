@@ -98,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 9 | Welke rij groeit van langzaam naar snel? | C (log₂ n, n, n², 2ⁿ) | 1 | Terug naar slide 8: hoeveel cijfers bij n = 1000? |
 | 4 | 11 | n³ stappen, hoogstens 10¹²: grootste n? | B (10 000) | 2 | n³ = 10⁹ geeft 1000; 1000 keer zoveel stappen geeft 10 keer zo'n grote n |
 | 5 | 14 | Wanneer zijn 50 · n² en 2000 · n gelijk? | D (n = 40) | 3 | Vul samen n = 10, 40 en 100 in |
-| 6 | 15 | Opdracht 1c: 2ⁿ, hoogstens 10¹² | 39 | 2 | Doe 1c samen met 2¹⁰, 2²⁰, 2³⁰, 2⁴⁰ |
+| 6 | 15 | Opdracht 1c: 2ⁿ, hoogstens 10⁶ | 19 | 2 | Doe 1c samen met 2¹⁰ = 1024, 2¹⁹ en 2²⁰ |
 
 Wat een fout antwoord betekent:
 
@@ -107,7 +107,7 @@ Wat een fout antwoord betekent:
 - Moment 3, A: n² vóór log₂ n. B: log₂ n achteraan, omdat "log" onbekend voelt. D: 2ⁿ vóór n²; bij kleine n liggen ze dicht bij elkaar.
 - Moment 4, C: de leerling neemt de wortel. D: het antwoord bij 10⁹, niet aangepast.
 - Moment 5, A, B of C: een rekenfout bij het delen.
-- Moment 6, 40: afgerond. 12 of 100: kijkt naar de exponent van 10. 10⁶: neemt de wortel.
+- Moment 6, 20: afgerond. 6: kijkt naar de exponent van 10. 1000: neemt de wortel.
 
 **Slide 15, 5 minuten: werkblad opdracht 1.**
 
@@ -135,11 +135,11 @@ Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie thuis geen compute
 
 ## Afsluiting (exit-ticket)
 
-**Slide 17, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
+**Slide 17, 3 minuten.** Zeg eerst: "Draai je werkblad om." Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Zet op volgorde van langzaam naar snel: n², 2ⁿ, n · log₂ n, n, log₂ n. (doel 1)
 2. n² stappen, 10⁹ stappen per seconde. Grootste n in 10 seconden? (doel 2; n = 100 000)
-3. P doet 50 · n² stappen, Q doet 2000 · n. Wie wint bij n = 1000, en met hoeveel? (doel 3; Q, 2 miljoen tegen 50 miljoen)
+3. P doet 3 · n² stappen, Q doet 600 · n. Wie wint bij n = 1000, en met hoeveel? (doel 3; Q, 600 000 tegen 3 miljoen)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 Q … %, P … %. Kiest meer dan 20% P, dan kijken ze niet naar n: begin G1.3 dan met extra tijd voor de ophaalvraag over het kruispunt.
 

@@ -8,11 +8,11 @@ Rekenafspraak: 10⁹ stappen per seconde.
 
 **b.** (T1) n = 100 000, want 100 000² = 10¹⁰.
 
-**c.** (T2) n = 39. 2³⁹ = 549 755 813 888 past, 2⁴⁰ = 1 099 511 627 776 is net meer dan 10¹². Veelgemaakte fouten:
+**c.** (T2) n = 19. 2¹⁹ = 524 288 past, 2²⁰ = 1 048 576 is net meer dan 10⁶. Veelgemaakte fouten:
 
-- 40: de leerling ziet 2⁴⁰ ≈ 10¹² en rondt af.
-- 12 of 100: de leerling kijkt naar de exponent van 10.
-- 10⁶: de leerling neemt de wortel, zoals bij n².
+- 20: de leerling ziet 2²⁰ ≈ 10⁶ en rondt af.
+- 6: de leerling kijkt naar de exponent van 10.
+- 1000: de leerling neemt de wortel, zoals bij n².
 
 ## Opdracht 2
 
@@ -106,10 +106,10 @@ Eén uitvoer (merge sort verschilt per lijst een beetje, selection sort is altij
 | 3 (slide 9) | C, log₂ n, n, n², 2ⁿ | langzaam naar snel groeiend |
 | 4 (slide 11) | B, 10 000 | n³ = 10¹² |
 | 5 (slide 14) | D, n = 40 | 50 · n² = 2000 · n |
-| 6 (slide 15) | 1000; 100 000; 39 | werkblad opdracht 1 |
+| 6 (slide 15) | 1000; 100 000; 19 | werkblad opdracht 1 |
 
 ## Exit-ticket
 
 1. (R) Doel 1. log₂ n, n, n · log₂ n, n², 2ⁿ. Veelgemaakte fouten: 2ⁿ vóór n² (bij kleine n liggen ze dicht bij elkaar); n² vóór n · log₂ n (de leerling ziet n · log₂ n als bijna n²); log₂ n achteraan (de leerling kent log niet en zet het op het eind).
 2. (T1) Doel 2. 10 seconden is 10¹⁰ stappen. n² = 10¹⁰ geeft n = **100 000**. Veelgemaakte fouten: 10¹⁰ of 10⁵ zonder n op te schrijven; 31 622 (de leerling rekent met één seconde en vergeet de 10); 10⁹ gedeeld door 2.
-3. (T2) Doel 3. Bij n = 1000: P doet 50 · 1 000 000 = 50 000 000 stappen, Q doet 2000 · 1000 = 2 000 000 stappen. **Q wint**, met 25 keer zo weinig stappen. Veelgemaakte fout: P kiezen omdat 50 kleiner is dan 2000, zonder naar n te kijken.
+3. (T2) Doel 3. Bij n = 1000: P doet 3 · 1 000 000 = 3 000 000 stappen, Q doet 600 · 1000 = 600 000 stappen. **Q wint**, met 5 keer zo weinig stappen (al vanaf n = 200). Veelgemaakte fout: P kiezen omdat 3 kleiner is dan 600, zonder naar n te kijken.

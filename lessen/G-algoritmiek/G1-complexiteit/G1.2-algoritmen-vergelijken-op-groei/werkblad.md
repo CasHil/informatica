@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 Je mag bij alle opdrachten een rekenmachine gebruiken.
 
-> **Wat je nodig hebt.** Een computer doet 10⁹ stappen per seconde. De zes groeiklassen, van langzaam naar snel groeiend: log₂ n, n, n · log₂ n, n², n³, 2ⁿ. log₂ n is hoe vaak je n kunt halveren tot er 1 over is. Op je rekenmachine: log(n) / log(2).
+> **Wat je nodig hebt.** Een computer doet 10⁹ stappen per seconde. De zes groeiklassen, van langzaam naar snel groeiend: log₂ n, n, n · log₂ n, n², n³, 2ⁿ. log₂ n is hoe vaak je n kunt halveren tot er 1 over is. Op je rekenmachine: log(n) / log(2). Selection sort zoekt steeds de kleinste in de hele rest. Merge sort halveert de lijst en voegt samen.
 
 ## Opdracht 1: het grootste n
 
@@ -18,7 +18,7 @@ Zoek het grootste n waarbij het algoritme niet meer stappen doet dan gegeven.
 
 **b.** n² stappen, hoogstens 10¹⁰: n = ........
 
-**c.** 2ⁿ stappen, hoogstens 10¹². Reken na of 2⁴⁰ nog past: n = ........
+**c.** 2ⁿ stappen, hoogstens 10⁶. Welke n kan nog net? n = ........
 
 ## Opdracht 2: groeiklassen herkennen
 

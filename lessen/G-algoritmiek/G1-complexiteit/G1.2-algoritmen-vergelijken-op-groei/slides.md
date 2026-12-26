@@ -265,14 +265,14 @@ Opdracht 1. Zoek steeds het grootste n en schrijf het op.
 
 - **a.** n² stappen, hoogstens 10⁶
 - **b.** n² stappen, hoogstens 10¹⁰
-- **c.** 2ⁿ stappen, hoogstens 10¹²
+- **c.** 2ⁿ stappen, hoogstens 10⁶. Welke n kan nog net?
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 6 (0:29 tot 0:34). Werkblad opdracht 1. 1a doe ik voor, 1b doen we samen, 1c doet iedereen alleen. Antwoorden: 1000; 100 000; 39.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:29 tot 0:34). Werkblad opdracht 1. 1a doe ik voor, 1b doen we samen, 1c doet iedereen alleen. Antwoorden: 1000; 100 000; 19.
 Ik doe 1a: "n² is een miljoen, dus n is de wortel: 1000."
-Wij doen 1b op het wisbordje; ik help met een vraag ("Welk getal keer zichzelf is 10¹⁰?") en zeg pas daarna: "100 000." Daarna schrijft iedereen het antwoord op 1c op het wisbordje en houdt het op mijn teken omhoog: 2ⁿ met 10¹² stappen. 2⁴⁰ = 1 099 511 627 776 is net te veel, dus 39. Goed: 39.
-Wie 40 zegt, neemt 2⁴⁰ als "ongeveer 10¹²", maar dat ligt net erboven. Wie 12 of 100 zegt, deelt of neemt de macht van 10. Wie 10⁶ zegt, gebruikt n² in plaats van 2ⁿ.
-Heeft minder dan 80% het goed, dan doen we opdracht 1c nog een keer, nu met de verdubbelrij 2¹⁰, 2²⁰, 2³⁰, 2⁴⁰. Het zelfstandig werken wordt dan korter (alleen opdracht 2).
+Wij doen 1b op het wisbordje; ik help met een vraag ("Welk getal keer zichzelf is 10¹⁰?") en zeg pas daarna: "100 000." Daarna schrijft iedereen het antwoord op 1c op het wisbordje en houdt het op mijn teken omhoog: 2ⁿ met hoogstens 10⁶ stappen. 2²⁰ = 1 048 576 is net te veel, dus 19. Goed: 19.
+Wie 20 zegt, neemt 2²⁰ als "ongeveer 10⁶", maar dat ligt net erboven. Wie 6 zegt, neemt de macht van 10. Wie 1000 zegt, gebruikt n² in plaats van 2ⁿ.
+Heeft minder dan 80% het goed, dan doen we opdracht 1c nog een keer, nu met de verdubbelrij 2¹⁰ = 1024, 2¹⁹, 2²⁰. Het zelfstandig werken wordt dan korter (alleen opdracht 2).
 -->
 
 ---
@@ -307,11 +307,11 @@ layout: default
 
 1. Zet van langzaam naar snel groeiend: n², 2ⁿ, n · log₂ n, n, log₂ n
 2. Een n²-algoritme, 10 seconden, 10⁹ stappen per seconde. Grootste n?
-3. P: 50 · n², Q: 2000 · n. Wie wint bij n = 1000?
+3. P: 3 · n² stappen, Q: 600 · n. Wie wint bij n = 1000?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 is doel 1: log₂ n, n, n · log₂ n, n², 2ⁿ. Vraag 2 is doel 2: 10¹⁰ stappen, wortel is 100 000. Vraag 3 is doel 3: P doet 50 000 000 stappen en Q 2 000 000, dus Q wint, 25 keer zo weinig stappen.
-Na de les sorteer ik op vraag 3. Wie P kiest omdat "50 kleiner is dan 2000", heeft nog niet gekeken naar n. Die leerlingen krijgen aan het begin van G1.3 de ophaalvraag over het kruispunt (G1.3, slide 2).
+EXIT-TICKET (0:46 tot 0:49). Eerst zeg ik: "Draai je werkblad om." Daar staat de volgorde van vraag 1 op. Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Vraag 1 is doel 1: log₂ n, n, n · log₂ n, n², 2ⁿ. Vraag 2 is doel 2: 10¹⁰ stappen, wortel is 100 000. Vraag 3 is doel 3: P doet 3 000 000 stappen en Q 600 000, dus Q wint, 5 keer zo weinig stappen (al vanaf n = 200).
+Na de les sorteer ik op vraag 3. Wie P kiest omdat "3 kleiner is dan 600", heeft nog niet gekeken naar n. Die leerlingen krijgen aan het begin van G1.3 de ophaalvraag over het kruispunt (G1.3, slide 2).
 -->
 
 ---
