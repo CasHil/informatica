@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je laat de computer controleren of een automaat een rij letters goedkeurt.
+
 Dit is de functie uit de les. Hij werkt voor elke automaat: alleen `tabel`, `begin` en `eind` verschillen.
 
 ```python
@@ -78,7 +80,7 @@ q0, ..................................................  ........
 
 ## Opdracht 3: draai de functie
 
-**a.** Typ de functie hierboven over, met deze tabel. Deze automaat accepteert de woorden die op ab eindigen.
+**a.** Typ de functie hierboven over in je editor, met deze tabel. Deze automaat accepteert de woorden die op ab eindigen.
 
 ```python
 tabel = {
@@ -104,6 +106,8 @@ eind = ["q2"]
 **c.** Vervang `tabel`, `begin` en `eind` door die van opdracht 2. Verander de functie niet. Draai `accepteert` met aabba, abab, aab en ba. Klopt het met je antwoorden bij 2b en 2c?
 
 ## Opdracht 4: als een pijl ontbreekt
+
+Geen computer thuis? Maak dan a, d en e op papier.
 
 Deze automaat accepteert alleen het woord `ab`. Veel pijlen ontbreken, en q2 heeft een leeg laatje. Ontbreekt de pijl, dan zit de automaat vast en is het woord afgewezen.
 
@@ -169,3 +173,22 @@ abab ........ bb ........ b ........ bbb ........
 **a.** Schrijf een functie `accepteert(tabel, begin, eind, woord)` die alles als parameter krijgt. Test hem met de tabellen van opdracht 1, 2 en 5.
 
 **b.** Laat de gebruiker met `input()` een woord intypen. Print `geaccepteerd` of `afgewezen`.
+
+**c.** Bedenk een tabel met een eindtoestand, maar zo dat geen enkel woord wordt geaccepteerd. Test hem met je functie.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Leg je vinger op q1. Waar gaat de pijl met a heen, en waar de pijl met b?
+- **Opdracht 1, hint 2.** Het laatje van q1 begint zo: `{"a": "q0",`.
+- **Opdracht 2, hint 1.** Kijk per toestand welke pijlen er vertrekken.
+- **Opdracht 2, hint 2.** Het laatje van q1 begint zo: `"q1": {"a": "q2",`.
+- **Opdracht 3, hint 1.** Krijg je een foutmelding? Kijk naar de dubbele punten, de komma's en het inspringen.
+- **Opdracht 3, hint 2.** Zet `tabel`, `begin` en `eind` boven de regel met `print`.
+- **Opdracht 4, hint 1.** Kijk in het laatje van de toestand waar je bent. Staat de letter erin?
+- **Opdracht 4, hint 2.** Bij abb: na a ben je in q1, na b in q2. Wat zit er in laatje q2?
+- **Opdracht 5, hint 1.** Begin met drie cirkels en de beginpijl. Teken dan per laatje de pijlen.
+- **Opdracht 5, hint 2.** Bij c: tel hoeveel b's je nodig hebt om in q2 te komen.
+- **Opdracht 6, hint 1.** Zet `tabel`, `begin` en `eind` tussen de haakjes, vóór `woord`.
+- **Opdracht 6, hint 2.** Bij c: moet er een pijl naar de eindtoestand gaan?

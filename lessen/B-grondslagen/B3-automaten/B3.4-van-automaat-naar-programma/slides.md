@@ -7,13 +7,13 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
 ---
 
-# Van tekening naar programma
+# Een automaat programmeren in Python
 
-Een automaat in Python
+Kan een computer een tekening lezen?
 
 <!--
 Les B3.4. Vorige les: automaten die invoer herkennen (B3.3). Volgende les: B3.5 (alleen vwo), havo gaat verder met B4.1.
-Klaarleggen: wisbordjes en stiften, werkblad B3.4 (één per leerling), exit-tickets, computers met Python (Thonny of een andere editor) voor het zelfstandig werken.
+Klaarleggen: wisbordjes en stiften, werkblad B3.4 (één per leerling, pas uitdelen bij slide 13), exit-tickets, computers met Python (Thonny of een andere editor) voor het zelfstandig werken.
 -->
 
 ---
@@ -61,9 +61,9 @@ q2 + b → q0
 </div>
 <div>
 
-Is het woord **abaab** geaccepteerd?
+`q0 + a → q1` betekent: van q0 ga je met a naar q1.
 
-Werk het uit op papier, samen met je buur.
+Is het woord **abaab** geaccepteerd? Werk het uit op papier, met je buur.
 
 </div>
 </div>
@@ -120,8 +120,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Tabel, begin en eind opschrijven
-- Met een spoortabel True of False bepalen
+- Een automaat als Python-tabel opschrijven
+- Bepalen: geeft de functie True of False?
 - Voorspellen wat er zonder pijl gebeurt
 
 </Stagger>
@@ -144,13 +144,16 @@ import { eindigtOpAbKlein, tabelEindigtOpAb } from './components/automaten'
 
 <TabelCode :automaat="eindigtOpAbKlein" :tabel="tabelEindigtOpAb" :rest="true" :eind="['q2']" />
 
-<p v-click="5" class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">tabel["q1"]["b"] geeft "q2": eerst het laatje q1, dan de pijl met b.</p>
+<p v-click="5">tabel["q1"]["b"] geeft "q2": eerst het laatje q1, dan de pijl met b.</p>
 
 <!--
 UITLEG stap 1 (0:12 tot 0:16). Eén nieuw idee: de overgangstabel als dictionary in een dictionary. Je kent het uit D1.16 en D1.17.
-Hardop denken bij elke klik (de zinnen staan in het lesplan); de klas voorspelt de regel voordat ik klik, ik zeg dat ze letten op de pijlen die uit één cirkel vertrekken, en een leerling verklaart waarom q0 twee paren heeft.
+Hardop denken bij elke klik; de klas voorspelt de regel voordat ik klik, ik zeg dat ze letten op de pijlen die uit één cirkel vertrekken, en een leerling verklaart waarom q0 twee paren heeft.
 Verbinding: bij elke klik zeg ik welke pijl bij welk paar in het laatje hoort (van tekening naar code). Klik 1: "q0 heeft twee pijlen, a naar q1 en b terug naar q0. Dat zijn twee paren in het laatje q0."
-Klik 2 en 3 hetzelfde. Klik 4: begin en eind zijn losse gegevens. Klik 5: lees tabel["q1"]["b"] van links naar rechts, zoals bij een lijst van dictionaries.
+Klik 2: "Uit q1: met a blijf ik in q1, met b naar q2. Wie zegt de regel voor?"
+Klik 3: "Uit q2: met a naar q1, met b naar q0. Drie laatjes met elk twee paren: de zes regels van slide 3."
+Klik 4: "Nog niet in de tabel: waar ik begin, en welke toestanden een ring hebben. eind is een lijst, want er kunnen meer eindtoestanden zijn."
+Klik 5: "Ik lees van links naar rechts: eerst het laatje q1, daarin de sleutel b. Daar zit q2."
 Daarna CONTROLE 1 op de volgende slide.
 -->
 
@@ -207,7 +210,7 @@ Vanaf klik 5 laat ik de klas de drie zinnen meezeggen (voorspellen). Ik zeg dat 
 clicks: 1
 ---
 
-# accepteert("abb") geeft …
+# Wat geeft accepteert("abb")?
 
 ```python
 tabel = {
@@ -238,7 +241,7 @@ clicks: 4
 import { preciesAbKlein, tabelPreciesAb } from './components/automaten'
 </script>
 
-# Geen pijl? Dan is het woord afgewezen
+# Wat gebeurt er zonder pijl voor b?
 
 <ProgrammaSpoor :automaat="preciesAbKlein" :tabel="tabelPreciesAb" :eind="['q2']" woord="ba" />
 
@@ -280,12 +283,12 @@ clicks: 3
 import { evenAKlein, tabelEvenA } from './components/automaten'
 </script>
 
-# Samen: de dictionary van deze automaat
+# Samen: de tabel voor een even aantal a's
 
 <TabelCode :automaat="evenAKlein" :tabel="tabelEvenA" :rest="true" :eind="['q0']" />
 
 <!--
-BEGELEIDE INOEFENING (0:29 tot 0:33), werkblad opdracht 1a en 1b. De automaat accepteert woorden met een even aantal a's. Het is de automaat uit B3.3: q0 heette daar even, q1 oneven.
+BEGELEIDE INOEFENING (0:29 tot 0:33). Deel nu het werkblad uit: opdracht 1a en 1b. De automaat accepteert woorden met een even aantal a's. Het is de automaat uit B3.3: q0 heette daar even, q1 oneven.
 Ik doe: de regel van q0, hardop. "q0: bij a ga ik naar q1, bij b blijf ik in q0." Ik schrijf het op het bord en klik dan 1.
 Wij doen, CONTROLE 4 (schrijf-en-laat-zien): de regel van q1. Iedereen schrijft hem op het wisbordje en laat hem zien, dan klik ik 2. Goed: "q1": {"a": "q0", "b": "q1"}. Let op: de eindtoestand is nu q0, niet q2.
 Fout: a en b omgedraaid, of een toestand zonder aanhalingstekens. Ik laat dan zien dat de sleutels teksten zijn. Minder dan 80% goed: nog een laatje samen, voor de pijlen van q0.
@@ -325,11 +328,7 @@ Minder dan 80% goed: opdracht 1c eerst klassikaal, dan pas zelfstandig werken.
 - Opdracht 3 maak je met z'n tweeën
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Maak opdracht 6. Opdracht 4 is huiswerk.
-
-</div>
+Klaar? Maak opdracht 6. Thuis havo en vwo: opdracht 4.
 
 <Timer :minuten="12" />
 
@@ -343,7 +342,7 @@ Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan opdracht 1c. 
 
 # Laat zien wat je meeneemt
 
-1. Schrijf het laatje voor q1 + a → q1 en q1 + b → q2
+1. Schrijf in Python het laatje van q1: met a naar q1, met b naar q2
 2. Wat doet de functie bij een ontbrekende pijl?
 3. Wat snap je nog niet helemaal?
 

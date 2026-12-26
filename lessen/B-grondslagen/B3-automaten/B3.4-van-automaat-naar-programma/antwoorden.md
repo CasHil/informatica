@@ -108,6 +108,8 @@ else:
     print("afgewezen")
 ```
 
+**c.** (I) De eindtoestand is dan niet bereikbaar: er loopt geen pijl naartoe vanaf de begintoestand. Voorbeeld: `tabel = {"q0": {"a": "q0", "b": "q0"}, "q1": {}}` met `begin = "q0"` en `eind = ["q1"]`. Elk woord blijft in q0 en wordt afgewezen.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. `"q1": {"a": "q1", "b": "q2"}`. Veelgemaakte fouten: sleutels en waarden omgedraaid, de toestand als sleutel vergeten, aanhalingstekens vergeten.
