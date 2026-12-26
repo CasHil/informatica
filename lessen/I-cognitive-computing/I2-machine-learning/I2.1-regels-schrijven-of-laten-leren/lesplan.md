@@ -59,7 +59,7 @@ Vraag daarna mondeling: "Welke vraag stelden we om te beoordelen of gedrag intel
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 5 en 6 | Een zelfgeschreven regel breekt; tellen helpt | Scores, code |
-| 1 | 8 | Gedrag uit een regel of uit voorbeelden | Hoe goed het leert (I2.4) |
+| 1 | 8 | Gedrag uit een regel of uit voorbeelden | Hoe goed het leert (I2.4, trainen en testen) |
 | 2 | 9 | Een score per woord, uit tien voorbeelden | Kansen en formules |
 | 3 | 11 | `leer` en `beoordeel` als twee functies | Zelf schrijven (opdracht 5) |
 | 4 | 12 en 13 | Een bericht beoordelen; een fout herstellen met meer voorbeelden | Waarom het misgaat in het algemeen (I2.4) |
@@ -125,7 +125,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 8 minuten.** Begin pas als moment 1 tot 4 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk.
+Havo maakt opdracht 2a en 2b (6 minuten) en 3 (2 minuten), vwo opdracht 2 (5 minuten) en 4a en 4b (3 minuten). De eerste twee minuten werkt iedereen zonder hulp. Huiswerk is de rest van de route en wat niet af is (ongeveer 10 minuten).
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -143,7 +143,7 @@ Wie bij een moment fout had, maakt eerst met jou opdracht 1 af. Vraag tijdens he
 
 1. Wat is het verschil tussen een regel en leren? (doel 1)
 2. Wat is de score van een woord dat in drie spamberichten en in één gewoon bericht staat? (doel 2, antwoord: 2)
-3. Waarom geeft een ander lijstje voorbeelden ander gedrag? (doel 1 en 3)
+3. Waarom doet het programma anders bij andere voorbeelden? (doel 1 en 3)
 
 Na de les: vraag 1 goed … %. Vraag 2: 2 … %, 4 … %, 3 … %, anders … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 3 goed, begin I2.2 dan met de vraag "Wat verandert er als de voorbeelden veranderen?"
 
@@ -170,8 +170,8 @@ Na de les: vraag 1 goed … %. Vraag 2: 2 … %, 4 … %, 3 … %, anders … %.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, kladpapier, briefjes voor het exit-ticket.
-- Een computer met Python alleen voor opdracht 5 (mag thuis).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het blad pas uit bij slide 16, want bovenaan staat hoe het leren werkt.
+- Per leerling een wisbordje, stift, vel kladpapier en briefje voor het exit-ticket.
+- Een computer met Python alleen voor opdracht 5 (extra, mag thuis). Zonder computer: a en e op papier.
 - De code `leer` en `beoordeel` is getest met Python 3 en geeft de getallen uit de dia's: nu 3, klik 3, hier 3; de zes nieuwe berichten 6, −5, −1, 8, 2 en 3; "ik ben nu thuis" 2, en met twee gewone voorbeelden erbij −1.
 - Dit is de eenvoudigste vorm van leren uit voorbeelden: tellen. Echte spamfilters rekenen met kansen (naïeve Bayes). Zeg dat als iemand ernaar vraagt.

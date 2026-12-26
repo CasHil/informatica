@@ -7,13 +7,13 @@ info: Informatica havo/vwo, keuzethema I Cognitive computing, subdomein I2 Kenme
 layout: cover
 ---
 
-# Regels of leren?
+# Zelf regels schrijven of een computer laten leren
 
-Een spamfilter op twee manieren
+Vang jij alle spam met één regel?
 
 <!--
 Les I2.1. Vorige les: I1.2 Wat AI doet: waarnemen, leren, redeneren, handelen. Volgende les: I2.2 Machine learning: leren van voorbeelden.
-Klaarleggen: wisbordjes en stiften, kladpapier, werkblad I2.1 (één per leerling), exit-tickets.
+Klaarleggen: wisbordjes en stiften, kladpapier, werkblad I2.1 (één per leerling, pas uitdelen bij slide 16), exit-tickets.
 -->
 
 ---
@@ -58,10 +58,10 @@ Wie B of C kiest, kan een dictionary-update nog niet naspelen. Dan loop ik de dr
 
 # Hoe leert een computer? Dat zoeken we uit
 
-- Vandaag: regel of leren uit voorbeelden
-- Daarna: een lijn en een netwerk
-- Dan: testen of het leren werkt
-- Later: taal, grenzen, belonen
+- Vandaag: een regel of leren van voorbeelden
+- Daarna leren met een lijn en netwerk
+- Dan testen of het leren werkt
+- Later taalmodellen, grenzen en belonen
 
 <!--
 OVERZICHT (binnen de vier minuten van de opener, een halve minuut). Ik klik niet. De voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen.
@@ -72,9 +72,9 @@ Ik zeg: "Deze unit gaat over één vraag: hoe leert een computer? Vandaag begin 
 
 # Schrijf één regel die spam herkent
 
-Eén minuut, op papier: "als het bericht … bevat, dan spam".
+Schrijf in één minuut: "als het bericht … bevat, dan spam".
 
-<div class="cols-2" style="font-size: 22px; margin-top: 18px; line-height: 1.5">
+<div class="cols-2">
 <div>
 
 **Spam**
@@ -102,7 +102,7 @@ het huiswerk staat op de site
 <!--
 ONTDEKKEN (0:04 tot 0:08). Ik zeg: "Jullie zijn spamfilterontwikkelaars." Iedereen krijgt één minuut, stil, alleen of in tweetallen, om één regel op papier te schrijven, in de vorm "als het bericht … bevat, dan spam". Eén regel, niet meer.
 Ik loop rond. Ik verwacht: "gratis", "klik", "nu", "prijs". Heeft iemand een slimme regel met twee woorden, dan is dat prima: het telt als één regel.
-Daarna lees ik twee regels voor. Ik vraag: "Klopt je regel bij alle tien de berichten?" Ik wijs op het woord gratis: het staat in spam én in de koffieregel.
+Daarna lees ik twee regels voor. Ik vraag: "Klopt je regel bij alle tien de berichten?" Ik wijs op het woord gratis: het staat in spam én in het koffiebericht.
 Ik verklap nog niet wat er volgt: de volgende slide laat zien hoe jouw regel bij nieuwe berichten werkt.
 -->
 
@@ -131,9 +131,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: het verschil in twee zinnen
-- Uitrekenen: de score van een woord
-- Beoordelen: som en besluit opschrijven
+- Uitleggen hoe leren anders is dan regels
+- De score van een woord uitrekenen
+- Met scores beslissen of iets spam is
 
 </Stagger>
 
@@ -149,7 +149,7 @@ clicks: 1
 class: cols-2-slide
 ---
 
-# Een regel schrijf je, scores laat je leren
+# Zelf een regel schrijven, of laten leren
 
 <div class="cols-2">
 <div>
@@ -163,7 +163,7 @@ Een mens bedenkt de regel en past hem aan.
 
 **Leren**
 
-Het programma haalt de scores uit voorbeelden met het goede antwoord.
+Het programma telt woorden in voorbeelden. Daarbij staat het goede antwoord.
 
 </div>
 </div>
@@ -181,15 +181,15 @@ Nieuw voorbeeld voor de klas: "Een muziek-app beveelt nummers aan op basis van w
 clicks: 10
 ---
 
-# Elk voorbeeld verandert de scores
+# Spam: elk woord +1. Geen spam: −1
 
 <WoordScores />
 
 <!--
 UITLEG stap 2 (0:16 tot 0:21). Eén nieuw idee: een score per woord. Spam telt +1 voor elk woord erin, gewoon telt -1.
 Eerst laat ik voorspellen: bij klik 1 vraag ik "welke woorden gaan omhoog?" Dan klik ik. De klas let op de score van gratis: bij klik 7 zakt die. Een leerling legt uit waarom. Bij elke klik leg ik uit wat er gebeurt.
-Klik 1 en 2: gratis en nu stijgen. Klik 3 en 4: klik en hier komen erbij, nu stijgt naar vier. Klik 5: gewonnen, hebt, hier. Dan zijn de spamberichten klaar.
-Klik 6: het eerste gewone bericht: je, morgen gaan omlaag. Klik 7: gratis gaat terug van 2 naar 1, want het staat ook in een gewoon bericht. Dit is het mooie moment: de koffieregel.
+Klik 1 en 2: gratis en nu stijgen. Klik 3 en 4: klik en hier komen erbij, nu stijgt naar vier. Klik 5: klik, hier en je stijgen. Dan zijn de spamberichten klaar.
+Klik 6: het eerste gewone bericht: je, morgen gaan omlaag. Klik 7: gratis gaat terug van 2 naar 1, want het staat ook in een gewoon bericht. Dit is het mooie moment: het koffiebericht.
 Klik 8: nu zakt van 4 naar 3. Klik 9 en 10: morgen en is en de zakken.
 Eindstand: nu 3, klik 3, hier 3, claim 2, prijs 2, gratis 1, je 0, morgen -2, is -2, de -3. Ik vraag: "Welk woord is nu het verdachtst?" Drie woorden hebben dezelfde score.
 Het programma kreeg nergens de regel "klik is verdacht". Het kwam uit de tien voorbeelden.
@@ -253,7 +253,7 @@ VOORDOEN, hardop denken (0:24 tot 0:27). Eén klik per denkstap. Dit zeg ik:
 Klik 1: "Eerste woord: klik. Dat kent het programma: score 3."
 Klik 2: "Hier: ook 3."
 Klik 3: "Voor: dit stond in een gewoon bericht, score min 1."
-Klik 4: "Gratis: 1. Het staat in spam én in de koffieregel, dus netjes in het midden."
+Klik 4: "Gratis: 1. Het staat in spam én in het koffiebericht."
 Klik 5: "Muziek: dat woord stond nergens in de voorbeelden. Score 0. Het programma weet er niets van."
 Klik 6: "Nu optellen: 3 plus 3 min 1 plus 1 plus 0 is 6."
 Klik 7: "Groter dan 0, dus: spam."
@@ -282,7 +282,7 @@ Ik zeg: "Hetzelfde programma, andere voorbeelden, ander gedrag. Niemand heeft ee
 clicks: 1
 ---
 
-# Wat is de score van "kun je morgen even bellen"?
+# Wat is de som van "kun je morgen even bellen"?
 
 Scores: kun −1, je 0, morgen −2, even −1, bellen −1
 
@@ -298,7 +298,7 @@ Heeft minder dan 80% het goed, dan schrijf ik op het bord per woord de score op 
 clicks: 1
 ---
 
-# Spammers gaan het woord "bitcoin" gebruiken. Wat nu?
+# Spammers schrijven "bitcoin". Wat doet het lerende programma?
 
 <Keuze :opties="['Een mens schrijft een regel, anders blijft het onbekend', 'Het programma leert het zodra er voorbeelden met dat woord zijn', 'Het programma loopt vast', 'Het programma raadt het zelf']" :goed="1" />
 
@@ -316,19 +316,19 @@ clicks: 1
 
 # Samen: opdracht 1 op het werkblad
 
-Reken de scores uit voor vier voorbeelden.
+Reken de scores uit bij vier berichten.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
-Alleen: wat is de score van "gratis koffie"? Schrijf het getal op je wisbordje.
+Alleen: wat is de som van "gratis koffie"? Schrijf het getal op je wisbordje.
 
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:32 tot 0:37). Opdracht 1 heeft vier korte voorbeelden (twee spam, twee gewoon). Bij elk woord hoort een score.
+BEGELEIDE INOEFENING (0:32 tot 0:37). Ik deel nu het werkblad uit, niet eerder: bovenaan staat hoe het leren werkt. Opdracht 1 heeft vier korte voorbeelden (twee spam, twee gewoon). Bij elk woord hoort een score.
 Ik doe "win" en "gratis" voor op het bord (gratis: +1, +1, -1 is 1). "Kom" en "morgen" doen we samen op wisbordjes; ik help met een vraag ("In welke berichten staat 'kom', en met welk punt?"), niet met het antwoord. "Koffie" doet iedereen alleen.
-Daarna doen we het bericht "klik hier voor prijs" samen (3). Dan klik ik en schrijft iedereen de score van "gratis koffie" op het wisbordje. Antwoord: 0 (gratis +1, koffie -1).
-CONTROLE 4 (0:36): wie dit kan, mag door naar zelfstandig werken. Bij score 0 vraag ik: "Spam of niet?" De grens is "groter dan 0", dus niet spam. Een andere grens geeft ander gedrag.
+Daarna doen we het bericht "klik hier voor prijs" samen (3). Dan klik ik en schrijft iedereen de som van "gratis koffie" op het wisbordje. Antwoord: 0 (gratis +1, koffie -1).
+CONTROLE 4 (0:36): wie dit kan, mag door naar zelfstandig werken. Bij som 0 vraag ik: "Spam of niet?" De grens is "groter dan 0", dus niet spam. Een andere grens geeft ander gedrag.
 Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af. Pas daarna laat ik de klas los.
 -->
 
@@ -336,24 +336,20 @@ Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af. Pas daarna laat
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2 en 3
-- Vwo: opdracht 2 en 4
-- Alleen, de eerste twee minuten zonder hulp
+- Havo: opdracht 2a, 2b en 3
+- Vwo: opdracht 2, 4a en 4b
+- Alleen, eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 5. Thuis havo: 2c en 2d. Thuis vwo: 4c tot en met 4e.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Begin pas als controle 1 tot 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is doe je thuis) en klaar (opdracht 5).
 Wie bij een controle een fout had, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Hoe controleer je dat?".
-Havo: opdracht 2 (6 min) en 3 (2 min). Vwo: opdracht 2 (5 min) en 4a en 4b (3 min); 4c tot en met 4e zijn huiswerk. Alles op papier. Opdracht 5 is huiswerk met computer.
+Havo: opdracht 2a en 2b (6 min) en 3 (2 min); 2c en 2d zijn huiswerk. Vwo: opdracht 2 (5 min) en 4a en 4b (3 min); 4c tot en met 4e zijn huiswerk. Alles op papier. Opdracht 5 is extra en vraagt een computer.
 -->
 
 ---
@@ -362,7 +358,7 @@ Havo: opdracht 2 (6 min) en 3 (2 min). Vwo: opdracht 2 (5 min) en 4a en 4b (3 mi
 
 1. Wat is het verschil tussen een regel en leren?
 2. Wat is de score van een woord dat in drie spamberichten en in één gewoon bericht staat?
-3. Waarom geeft een ander voorbeeldenlijstje ander gedrag?
+3. Waarom doet het programma anders bij andere voorbeelden?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
