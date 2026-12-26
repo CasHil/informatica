@@ -82,28 +82,17 @@ Zeg bij elke aanroep de waarden van `saldo` en `bedrag` hardop, en vraag steeds:
 
 **Slide 7, 5 minuten.** `class Betaalrekening(Rekening): pass`. Bovenaan het schema staat `Rekening` met drie methoden, eronder `Betaalrekening` zonder methoden.
 
-| Klik | Aanroep | Wat je zegt |
-| --- | --- | --- |
-| 1 | `noor = Betaalrekening("Noor", 20)` | "Python zoekt `__init__`. Eerst in Betaalrekening: leeg. Dan omhoog naar Rekening: daar staat hij." |
-| 2 | `noor.storten(10)` | "Dezelfde zoekweg. Het saldo wordt 30. Betaalrekening heeft geen enkele methode, en toch werkt het." |
+De zinnen per klik staan in de notities.
 
 **Slide 9, 4 minuten.** Betaalrekening krijgt een eigen `opnemen`; regel 3 is het enige verschil. Sam heeft een gewone Rekening met saldo 20, Noor een Betaalrekening met saldo 20. Laat de klas eerst voorspellen.
 
-| Klik | Aanroep | Wat je zegt |
-| --- | --- | --- |
-| 1 | `noor.opnemen(100)` | "Python vindt `opnemen` meteen in Betaalrekening. 20 min 100 is -80, niet onder -100: True." |
-| 2 | `sam.opnemen(100)` | "Sam is een gewone Rekening. 100 is meer dan 20: False. De methode van Rekening is niet weg." |
-| 3 | `noor.storten(5)` | "Geen eigen `storten`, dus omhoog naar Rekening. -80 plus 5 is -75." |
+De zinnen per klik staan in de notities.
 
 Geef daarna het woord: de methode in de subklasse overschrijft die van de bovenklasse, alleen voor objecten van de subklasse.
 
 **Slide 11, 4 minuten.** Sam (Rekening), Noor (Betaalrekening) en Daan (Spaarrekening) hebben alle drie saldo 80. De lus roept bij elk `r.opnemen(120)` aan. Laat de uitvoer eerst op het wisbordje voorspellen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "`r` is sam, een gewone Rekening. 120 is meer dan 80: False, het saldo blijft 80." |
-| 2 | "`r` is noor, een Betaalrekening. 80 min 120 is -40, niet onder -100: True." |
-| 3 | "`r` is daan, een Spaarrekening. 120 is meer dan 50: False, het saldo blijft 80." |
+De zinnen per klik staan in de notities.
 
 Zeg na klik 3: "De regel in de lus is bij alle drie dezelfde. De lus weet niet welke soort rekening het is. Dat heet polymorfie." Zet er het alternatief naast: met een `if` per soort moet je elke lus aanpassen als er een soort bijkomt.
 
@@ -136,6 +125,8 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 8 minuten.** Begin pas als moment 3 en 4 goed gingen. De slide noemt de routes; de eerste twee minuten werkt iedereen zonder hulp. Wijs de basisroute aan wie twijfelde bij moment 1 of 4; de rest kiest zelf.
 
+Zeg erbij: eerst je buur, dan mij. Ik kijk mee, zonder cijfer. Huiswerk is 3c en 4 (basisroute) of 4 en 6 (verdiepingsroute). Klaar? Opdracht 7.
+
 | Opdracht | Soort | Inhoud | Basisroute | Verdiepingsroute |
 | --- | --- | --- | --- | --- |
 | 2 | vastzetting | Per regel de klasse noemen waar de methode staat | in de les | overslaan |
@@ -146,7 +137,7 @@ Wat een fout antwoord betekent:
 | 6 | verdieping | Overerving of een `if` per soort | extra | huiswerk |
 | 7 | synthese | Dieren met `geluid()` | extra | extra |
 
-Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 40 minuten. Wat je vaak ziet: bij opdracht 2 de bovenklasse laten winnen, bij 3b denken dat het goed gaat omdat er geen foutmelding komt, en bij 3c niet zien dat `saldo` nooit wordt gezet. Vraag dan: "Welke klasse zoekt Python eerst?" of "Hoe controleer je dat?"
+Huiswerk: basisroute ongeveer 25 minuten, verdiepingsroute ongeveer 40 minuten. Wie thuis geen computer heeft, schrijft opdracht 4 op papier en test later op school. Wat je vaak ziet: bij opdracht 2 de bovenklasse laten winnen, bij 3b denken dat het goed gaat omdat er geen foutmelding komt, en bij 3c niet zien dat `saldo` nooit wordt gezet. Vraag dan: "Welke klasse zoekt Python eerst?" of "Hoe controleer je dat?"
 
 ## Afsluiting (exit-ticket)
 
@@ -183,9 +174,9 @@ Is minder dan 80% goed bij vraag 2, begin J1.7 dan met de tekening van een boven
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- De klasse `Rekening` van J1.5 op het bord, met regelnummers.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3. Tot slide 5 vouwen ze alles onder Ontdekken weg.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- De klasse `Rekening` van J1.5 (objecten) op het bord, met regelnummers.
 - Computers met Python, bijvoorbeeld met Thonny, voor opdracht 4, 5 en 7. De rest is op papier.
 - De foutmeldingen in opdracht 3 (`TypeError: Betaalrekening() takes no arguments` en `AttributeError: 'SpaarKapot' object has no attribute 'saldo'`) zijn in elke versie van Python 3 vrijwel gelijk.
 - Slide 4, 7, 9 en 11 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

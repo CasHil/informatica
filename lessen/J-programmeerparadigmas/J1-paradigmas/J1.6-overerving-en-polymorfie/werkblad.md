@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert slim omgaan met code die bijna hetzelfde is.
+
 Je werkt met de klasse `Rekening` uit de vorige les.
 
 ```python
@@ -236,3 +238,23 @@ class Rekening:
 for d in [Dier(), Hond(), Kat()]:
     print(d.geluid())
 ```
+
+**c.** Een `Puppy` is een `Hond` die alles twee keer zegt. Schrijf de klasse zonder het woord `"Woef"` te typen. Met `super().geluid()` vraag je het geluid van de bovenklasse op. Wat hoor je van de puppy als `Hond` voortaan `"Waf"` zegt?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Reken eerst 20 min 150 uit. Is dat onder -100?
+- **Opdracht 1, hint 2.** Bij c: kijk hoe de eerste regel van `class Betaalrekening(Rekening):` is opgebouwd.
+- **Opdracht 1, hint 3.** Bij d: het oude saldo plus `bedrag`, en dan komt de bonus er nog bij.
+- **Opdracht 2, hint 1.** Kijk eerst in de klasse van het object. Staat de methode daar niet?
+- **Opdracht 2, hint 2.** `Bonusrekening` heeft geen `__init__`. Dus die komt uit `Rekening`.
+- **Opdracht 3, hint 1.** Vergelijk de eerste regel van de klasse met die uit opdracht 1.
+- **Opdracht 3, hint 2.** Bij b: lees de naam van de methode letter voor letter.
+- **Opdracht 3, hint 3.** Bij c: welke regel zet `self.saldo`? Wordt die nog uitgevoerd?
+- **Opdracht 4, hint 1.** Kijk naar `Spaarrekening`. Welk getal moet anders?
+- **Opdracht 5, hint 1.** Begin je `__init__` met `super().__init__(eigenaar, saldo)`.
+- **Opdracht 6, hint 1.** Tel in beide versies welke bestaande regels je moet openen.
+- **Opdracht 7, hint 1.** `Hond` begint met `class Hond(Dier):` en heeft een eigen `geluid`.
+- **Opdracht 7, hint 2.** Bij c: `Puppy` erft van `Hond`. Plak twee keer hetzelfde geluid aan elkaar.

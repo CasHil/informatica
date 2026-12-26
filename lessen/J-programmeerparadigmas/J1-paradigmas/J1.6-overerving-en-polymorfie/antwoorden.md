@@ -129,6 +129,16 @@ class Kat(Dier):
 
 **b.** (T1) Drie regels: `...`, `Woef` en `Miauw`.
 
+**c.** (I)
+
+```python
+class Puppy(Hond):
+    def geluid(self):
+        return super().geluid() + " " + super().geluid()
+```
+
+Nu zegt de puppy `Woef Woef`. Zegt `Hond` voortaan `"Waf"`, dan zegt de puppy vanzelf `Waf Waf`. Zij erft ook die wijziging.
+
 ## Exit-ticket (slide 15)
 
 1. (T1, doel 2) `k.storten(20)` geeft niets terug (er staat geen `return` in `storten`), en `k.saldo` is daarna 120. De methode komt uit `Rekening`. Veelgemaakte fouten: een foutmelding (de leerling zoekt `storten` alleen in `Kluisrekening`), 20 of 100 in `k.saldo`, of `True` als terugkeerwaarde.

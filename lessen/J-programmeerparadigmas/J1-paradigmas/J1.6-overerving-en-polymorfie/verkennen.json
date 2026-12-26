@@ -17,7 +17,7 @@
         "uitleg": "Een klasse die de methoden van een andere klasse overneemt, zodat je ze niet opnieuw hoeft te schrijven. Je schrijft alleen op wat anders is."
       }
     ],
-    "intro": "Een bank heeft drie soorten rekening, elk met een eigen klasse. Bijna dezelfde code staat dus drie keer in het programma. Klik op **Volgende** en kijk wat gelijk is en wat anders.",
+    "intro": "Hoeveel van deze code staat er drie keer? Een bank heeft drie soorten rekening. Klik op **Start** en kijk wat gelijk is en wat niet.",
     "opdrachten": [
       {
         "vraag": "Welke methode verschilt tussen de drie klassen, en welke zijn gelijk?",
@@ -53,7 +53,7 @@
         "uitleg": "Een functie die bij een klasse hoort, zoals storten of opnemen."
       }
     ],
-    "intro": "Hier is `Betaalrekening` een subklasse van `Rekening`, zonder eigen methoden. Boven zie je de aanroep, eronder de twee klassen. Klik op **Volgende** en kijk in welke klasse Python de methode vindt.",
+    "intro": "Waar vindt Python een methode die er niet staat? Je ziet een aanroep en twee klassen. Klik op **Start** en volg waar Python zoekt.",
     "opdrachten": [
       {
         "vraag": "Je maakt `Betaalrekening(\"Noor\", 20)`. In welke klasse vindt Python `__init__`?",
@@ -85,7 +85,7 @@
         "uitleg": "Een methode in de subklasse met dezelfde naam als in de bovenklasse. Voor objecten van de subklasse wint de eigen methode."
       }
     ],
-    "intro": "De `Betaalrekening` heeft een eigen `opnemen` en mag tot 100 onder nul. Sam heeft een gewone rekening, Noor een betaalrekening. Klik op **Volgende** en kijk welke klasse de methode uitvoert.",
+    "intro": "Twee klassen hebben `opnemen`: welke doet het werk? Sam heeft een gewone rekening, Noor een betaalrekening. Klik op **Start** en vergelijk.",
     "opdrachten": [
       {
         "vraag": "Bij `noor.opnemen(100)` staat `opnemen` in twee klassen. Welke wint?",
@@ -117,7 +117,7 @@
         "uitleg": "Een methode in de subklasse met dezelfde naam als in de bovenklasse. Voor objecten van de subklasse wint de eigen methode."
       }
     ],
-    "intro": "Sam heeft een gewone rekening, Noor een betaalrekening en Daan een spaarrekening, alle drie met saldo 80. Eén lus roept bij alle drie `r.opnemen(120)` aan. Klik op **Volgende** en kijk welke methode elk object uitvoert.",
+    "intro": "Kan één regel code drie verschillende dingen doen? Sam, Noor en Daan hebben elk een andere rekening met saldo 80. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: wat geeft `opnemen(120)` bij elk van de drie? Klik dan door.",

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema J Programmeerparadigma's, subdomein J1 Al
 layout: cover
 ---
 
-# Eén klasse, meer soorten
+# Overerving en polymorfie
 
-Overerving en polymorfie
+Moet je code kopiëren voor een nieuwe rekening?
 
 <!--
 Les J1.6. Vorige les: J1.5 Objectgeoriënteerd. Volgende les: J1.7 Eén programma in drie paradigma's.
@@ -40,7 +40,6 @@ Tweede vraag, mondeling, uit D1.14: "Wat print for x in [2, 5, 7]: print(x + 1)?
 
 ---
 layout: statement
-build: lines
 ---
 
 # Een betaalrekening mag 100 rood staan
@@ -87,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: kop en regel van Bonusrekening
-- Voorspellen: de klasse waar Python zoekt
-- Uitleggen: polymorfie, in één zin
+- Een klasse maken die van een andere erft
+- Voorspellen welke methode Python uitvoert
+- In één zin uitleggen wat polymorfie is
 
 </Stagger>
 
@@ -133,6 +132,7 @@ class Betaalrekening(Rekening):
 UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:18). Eén nieuw idee: tussen haakjes achter de naam staat de bovenklasse, en een subklasse kan alles wat de bovenklasse kan. Python zoekt een methode eerst in de klasse van het object en gaat daarna omhoog.
 Klik 1: "noor = Betaalrekening(...). Python zoekt __init__. Staat die in Betaalrekening? Nee, die klasse is leeg. Dan omhoog naar Rekening: daar staat hij. Die wordt uitgevoerd, en noor krijgt eigenaar en saldo."
 Klik 2: "noor.storten(10). Dezelfde zoekweg: eerst Betaalrekening, daar niet, dan Rekening. Het saldo wordt 30."
+Het woord pass betekent hier: deze klasse heeft zelf niets.
 Ik wijs op wat er niet staat: geen enkele methode in Betaalrekening, en toch werkt het. De haakjes zeggen: erft van Rekening.
 -->
 
@@ -187,7 +187,7 @@ class Betaalrekening(Rekening):
 <!--
 UITLEG stap 2 (0:20 tot 0:24). Eén nieuw idee: overschrijven. Staat een methode met dezelfde naam in de subklasse, dan wint die, want Python zoekt daar eerst. De methode van de bovenklasse blijft bestaan voor de andere soorten.
 Aan de code: regel 3 is het enige verschil met Rekening: het saldo mag tot 100 onder nul. Dat is de regel waar de klas in de ontdekking naar wees.
-Eerst laat ik de klas voorspellen: "Sam heeft een gewone Rekening met saldo 20, Noor een Betaalrekening met saldo 20." Klik 1: noor.opnemen(100). Python zoekt in Betaalrekening, vindt het direct. 20 min 100 is -80, niet onder -100, dus True. Klik 2: sam.opnemen(100): Sam is een gewone Rekening, de eigen opnemen van Rekening beslist: 100 is meer dan 20, False. Klik 3: noor.storten(5): Betaalrekening heeft geen storten, dus Rekening: -80 plus 5 is -75.
+Eerst laat ik de klas voorspellen: "Sam heeft een gewone Rekening met saldo 20, Noor een Betaalrekening met saldo 20." Klik 1: noor.opnemen(100). Python zoekt in Betaalrekening, vindt het direct. 20 min 100 is -80, niet onder -100, dus True. Klik 2: sam.opnemen(100): Sam is een gewone Rekening, de eigen opnemen van Rekening beslist: 100 is meer dan 20, False. De methode van Rekening is dus niet weg. Klik 3: noor.storten(5): Betaalrekening heeft geen storten, dus Rekening: -80 plus 5 is -75.
 De klas let op de klasse waar de pijl van de zoekweg eindigt. Een leerling verklaart waarom sam.opnemen niet verandert. Ik loop de code regel voor regel na en zeg de waarden hardop.
 Het woord overschrijven: de methode in de subklasse overschrijft die van de bovenklasse, alleen voor objecten van de subklasse.
 -->
@@ -237,9 +237,9 @@ const klassen4 = [
   { naam: 'Spaarrekening', van: 'Rekening', methoden: ['opnemen'] },
 ]
 const aanroepen4 = [
-  { tekst: 'r = sam    r.opnemen(120)', klasse: 'Rekening', methode: 'opnemen', uit: 'False, saldo 80' },
-  { tekst: 'r = noor    r.opnemen(120)', klasse: 'Betaalrekening', methode: 'opnemen', uit: 'True, saldo -40' },
-  { tekst: 'r = daan    r.opnemen(120)', klasse: 'Spaarrekening', methode: 'opnemen', uit: 'False, saldo 80' },
+  { tekst: 'r is sam: r.opnemen(120)', klasse: 'Rekening', methode: 'opnemen', uit: 'False, saldo 80' },
+  { tekst: 'r is noor: r.opnemen(120)', klasse: 'Betaalrekening', methode: 'opnemen', uit: 'True, saldo -40' },
+  { tekst: 'r is daan: r.opnemen(120)', klasse: 'Spaarrekening', methode: 'opnemen', uit: 'False, saldo 80' },
 ]
 </script>
 
@@ -332,11 +332,7 @@ Heeft minder dan 80% het goed, dan maken we 1d samen af op het bord en kort ik h
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Huiswerk: opdracht 4, basisroute ook 3c, verdiepingsroute ook 6. Klaar? Opdracht 7.
-
-</div>
+Thuis basisroute: 3c en 4. Verdiepingsroute: 4 en 6. Klaar? Opdracht 7.
 
 <Timer :minuten="8" />
 
