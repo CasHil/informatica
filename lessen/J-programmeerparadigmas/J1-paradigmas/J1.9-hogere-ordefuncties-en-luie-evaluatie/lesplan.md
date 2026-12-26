@@ -11,7 +11,7 @@ Je zet `map` aan het werk op een lijst, en er gebeurt niets. Pas als iemand om e
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | J1.8 Logisch programmeren: feiten en regels |
-| **Volgende les** | geen: dit is de laatste vwo-les van thema J (J2.3 sluit het thema voor iedereen af) |
+| **Volgende les** | J2.1 Welk paradigma past bij welk probleem? |
 | **Voorkennis** | een functie als waarde meegeven aan `map` en `filter`, en `list(...)` eromheen om het resultaat te zien (J1.3, zie Aansluiting); een functie zonder bijwerkingen, en `print` als bijwerking (J1.2); functies met parameters en `return`, kaders die verdwijnen na `return` (D1.10, D1.11, D1.12); `while` (D1.7); `range` en `for` (D1.8, D1.14); een functie die zichzelf of andere functies aanroept (D1.28) |
 
 **Aansluiting.** De klas kent uit J1.3 `list(map(f, lijst))` en `list(filter(f, lijst))` met benoemde functies, maar heeft nog niet gezien dat `map` lui rekent: dat is de ontdekking van deze les. `lambda` komt niet voor. Uit J1.2 kent de klas het woord bijwerking; de `print` in `kwadraat` is er een.
@@ -22,7 +22,7 @@ Aan het eind van de les kan de leerling:
 
 1. **voorspellen** hoe vaak en in welke volgorde de functies van een luie keten van `map`, `filter` en `neem` worden aangeroepen (toepassen). Je laat het zien door het aantal aanroepen op te schrijven.
 2. een eigen luie reeks **schrijven** met `yield` en er een aantal elementen uit halen (toepassen). Je laat het zien door `oneven()` te schrijven.
-3. een functie **schrijven** die een functie teruggeeft, zoals `groter_dan(grens)`, en die gebruiken in `map` of `filter` (toepassen). Je laat het zien door `kleiner_dan(grens)` te schrijven.
+3. een functie **schrijven** die een functie teruggeeft, zoals `groter_dan(grens)`, en die gebruiken in `map` of `filter` (toepassen). Je laat het zien door `plus(k)` te schrijven.
 
 De doelen komen op slide 6, na de ontdekking: de klas ziet eerst zelf dat `map` niet meteen rekent.
 
@@ -147,18 +147,18 @@ Wie bij moment 3 of 4 fout had, maakt eerst met jou 1b. Vaste vragen tijdens het
 
 1. Hoe vaak rekent `kwadraat` bij `neem(map(kwadraat, telwerk()), 2)`? (doel 1; twee keer)
 2. Schrijf `oneven()`: 1, 3, 5, ... (doel 2; `n = 1`, `while True:`, `yield n`, `n = n + 2`)
-3. Schrijf `kleiner_dan(grens)`. (doel 3; een binnenste `test(x)` met `x < grens`, en `return test` zonder haakjes)
+3. Schrijf `plus(k)`. `plus(3)(4)` geeft 7. (doel 3; een binnenste `tel_op(x)` met `x + k`, en `return tel_op` zonder haakjes)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 2 goed … %, `return` in plaats van `yield` … %, anders … %. Is minder dan 80% goed, geef die leerlingen hun briefje terug met de vraag "Waar staat de functie na een `yield`?" en loop slide 9 met ze na.
 
-**Slide 18.** Geen vooruitblik maar een slotvraag: "Waar rekent een programma dat jij kent te vroeg?"
+**Slide 18.** Slotvraag: "Waar rekent een programma dat jij kent te vroeg?" Volgende les: J2.1 Welk paradigma past bij welk probleem?
 
 ## Differentiatie havo/vwo
 
 - **Havo:** slaat deze les over.
-- **Vwo basis:** een keten lezen en tellen (opdracht 1 tot en met 3a), thuis `even()` en `kleiner_dan`.
-- **Vwo verdieping:** `fibonacci()` (3c), `na_elkaar` (4b tot en met 4d) en opdracht 5.
+- **Vwo basis:** een keten lezen en tellen (opdracht 1 tot en met 3a), thuis `even()`, `fibonacci()` en `kleiner_dan`.
+- **Vwo verdieping:** `na_elkaar` (4b tot en met 4d) en opdracht 5.
 - **Sneller klaar:** opdracht 6, de priemgetallen.
 - **Meer steun nodig:** maak 1b en 1c samen met een klasgenoot en bekijk slide 7 en 9 nog eens.
 

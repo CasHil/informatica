@@ -68,7 +68,7 @@ waarom: .........................................................
 
 Open `lui.py` van je docent.
 
-**a.** Zet in `kwadraat` de regel `print("reken", x)`. Draai `neem(filter(groter_dan_50, map(kwadraat, range(1, 1_000_000))), 3)`. Hoe vaak staat er `reken` op het scherm?
+**a.** Zet in `kwadraat` de regel `print("reken", x)` en in `groter_dan_50` de regel `print("toets", x)`. Schrijf op welke vier regels je als eerste verwacht. Draai daarna het bestand: de keten staat er onderaan al. Hoe vaak staat er `reken`?
 
 **b.** Dit is `telwerk` uit `lui.py`. Pas hem aan tot een luie reeks `even()` die 2, 4, 6, 8, ... geeft. Controleer met `print(neem(even(), 5))`.
 
@@ -134,5 +134,5 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 2.** Bij b: maak binnen `na_elkaar` een functie met `x`, net als `test` in `groter_dan`.
 - **Opdracht 5, hint 1.** Hoeveel regels moet je lezen als de eerste drie foutregels bovenaan staan?
 - **Opdracht 5, hint 2.** Bij b: tel hoeveel getallen er door het filter komen. Wat gebeurt er als `neem` er nog een vraagt?
-- **Opdracht 6, hint 1.** Neem `telwerk` als begin. Geef `n` alleen terug als `is_priem(n)` waar is.
-- **Opdracht 6, hint 2.** Bij b: welke functie uit deze les houdt alleen de getallen over die door een test komen?
+- **Opdracht 6, hint 1.** Neem `telwerk` als begin. Welke getallen wil je niet teruggeven?
+- **Opdracht 6, hint 2.** Bij b: welke functies uit de les zijn zelf al lui?

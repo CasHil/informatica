@@ -12,7 +12,7 @@ layout: cover
 Kan een reeks zonder einde in je programma?
 
 <!--
-VOORAF. Les J1.9, alleen vwo. Vorige les: J1.8 Logisch programmeren. Dit is de laatste vwo-les van thema J.
+VOORAF. Les J1.9, alleen vwo. Vorige les: J1.8 Logisch programmeren. Volgende les: J2.1 Welk paradigma past bij welk probleem?
 Klaarleggen: wisbordjes en stiften, werkblad J1.9 (één per leerling, uitdelen bij slide 15), briefjes voor het exit-ticket, het bestand lui.py uit de lesmap op de computers (met kwadraat, groter_dan_50, neem en telwerk al erin). Computers met Python 3.11 of nieuwer (bijvoorbeeld Thonny) voor het zelfstandig werken.
 -->
 
@@ -154,6 +154,7 @@ Klik 1: "neem vraagt om het eerste element. filter vraagt aan map, map vraagt aa
 Klik 2 tot en met 7: "Hetzelfde met 2, 3, 4, ... tot 7: 49, nog steeds niet groter dan 50." (de klas zegt "nee")
 Klik 8: "8: kwadraat is 64. Groter dan 50: ja. Nu pas komt er iets uit: next 1 is klaar." Ik zeg: "Acht keer kwadraat voor één uitkomst."
 Klik 9 en 10: "9: 81, klaar. 10: 100, klaar. Drie uitkomsten, tien keer kwadraat, tien keer groter_dan_50."
+Vraag daarna: "Wat draait er na kwadraat(1): kwadraat(2) of groter_dan_50(1)?" Groter_dan_50(1): elk getal gaat eerst door de hele keten.
 Ik wijs naar de onderste regel: "Hadden we eerst alles uitgerekend, dan was dat bijna een miljoen keer." Daarom is lui rekenen zinvol.
 De klas let op hoe vaak er "nee" komt voordat er iets uitkomt. Een leerling verklaart waarom het geen miljoen aanroepen zijn. Ik loop de code regel voor regel na en zeg de waarden hardop.
 De woorden iterator en generator komen pas op de volgende slide.
@@ -375,12 +376,12 @@ Voor de computer: reken twee minuten om lui.py te openen en op te starten. Wie t
 
 1. Hoe vaak rekent `kwadraat` bij `neem(map(kwadraat, telwerk()), 2)`?
 2. Schrijf `oneven()`. Die geeft 1, 3, 5, ...
-3. Schrijf `kleiner_dan(grens)`
+3. Schrijf `plus(k)`. `plus(3)(4)` geeft 7.
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1. Twee keer (één per uitkomst: 1 en 4); wie 1 000 000 of oneindig schrijft, snapt het lui rekenen nog niet. 2. def oneven(): n = 1, while True: yield n, n = n + 2. Veelgemaakte fout: return in plaats van yield, of n = 1 binnen de lus. 3. def kleiner_dan(grens): def test(x): return x < grens; return test. Veelgemaakte fout: test(x) teruggeven met haakjes.
+Antwoorden: 1. Twee keer (één per uitkomst: 1 en 4); wie 1 000 000 of oneindig schrijft, snapt het lui rekenen nog niet. 2. def oneven(): n = 1, while True: yield n, n = n + 2. Veelgemaakte fout: return in plaats van yield, of n = 1 binnen de lus. 3. def plus(k): def tel_op(x): return x + k; return tel_op. Veelgemaakte fout: tel_op(x) teruggeven met haakjes.
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan krijgen die leerlingen hun briefje terug met de vraag "Waar staat de functie na een yield?" Zo zie ik of yield (doel 2) is overgekomen.
 -->
 
@@ -393,5 +394,5 @@ layout: end
 Lui rekenen en functies die functies maken
 
 <!--
-AFSLUITING (0:49). Geen vooruitblik: dit is de laatste vwo-les van thema J. Eindvraag voor het gesprek of als denkvraag: "Waar rekent een programma dat jij kent nu te vroeg, of rekent het dingen uit die niemand nodig heeft?"
+AFSLUITING (0:49). Volgende les: J2.1 Welk paradigma past bij welk probleem? Eindvraag voor het gesprek of als denkvraag: "Waar rekent een programma dat jij kent nu te vroeg, of rekent het dingen uit die niemand nodig heeft?"
 -->

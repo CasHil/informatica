@@ -24,7 +24,7 @@ Veelgemaakte fouten: `[3, 6, 9]` (kwadraat vergeten), `[1, 4, 9]` (filter verget
 
 ## Opdracht 3
 
-**a.** (T1) Tien keer `reken`, voor 1 tot en met 10. Ook `groter_dan_50` draait tien keer; de uitkomst is `[64, 81, 100]`. Dit is de keten van slide 7.
+**a.** (T1) De eerste vier regels zijn `reken 1`, `toets 1`, `reken 2`, `toets 4`: elk getal gaat eerst door de hele keten. Er staat tien keer `reken`, voor 1 tot en met 10. Ook `groter_dan_50` draait tien keer; de uitkomst is `[64, 81, 100]`. Dit is de keten van slide 7.
 
 **b.** (T2) Aanpassing van `telwerk`: `n = 1` wordt `n = 2` en `n = n + 1` wordt `n = n + 2`.
 
@@ -141,10 +141,10 @@ def oneven():
 Veelgemaakte fouten: `return` in plaats van `yield`, en `n = 1` binnen de lus (dan komt steeds 1 uit).
 3. (T2, doel 3)
 ```python
-def kleiner_dan(grens):
-    def test(x):
-        return x < grens
-    return test
+def plus(k):
+    def tel_op(x):
+        return x + k
+    return tel_op
 ```
-Veelgemaakte fout: `return test(x)` met haakjes: dan geef je geen functie terug.
+`plus(3)(4)` geeft 7. Veelgemaakte fout: `return tel_op(x)` met haakjes: dan geef je geen functie terug.
 4. Vrije vraag (geen label).
