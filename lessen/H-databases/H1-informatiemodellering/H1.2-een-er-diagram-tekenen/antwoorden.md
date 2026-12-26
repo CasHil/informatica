@@ -2,7 +2,7 @@
 
 ## Opdracht 1
 
-**a.** Nee. Sam komt drie keer voor (rij 1, 3 en 4).
+**a.** Sam komt drie keer voor (rij 1, 3 en 4).
 
 **b.** Rij 1 en 4 (Sam, 2009).
 

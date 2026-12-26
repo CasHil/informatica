@@ -249,6 +249,8 @@ CONTROLE 3 (0:30 tot 0:32), doel 3. De klas gebruikt de wisbordjes. De tekening 
 Goed: C. Het verhaal zegt het omgekeerde: elk lid speelt in één team.
 Wie A of B kiest, kijkt naar de lijn en niet naar de getallen. Wie D kiest, heeft de tekening niet gelezen.
 Heeft minder dan 80% het goed, dan lees ik de tekening hardop voor in twee zinnen: "Een lid speelt in veel teams. Dat staat niet in het verhaal."
+Controle 5, mondeling: "Is een kader Leden goed, ja of nee? En een kader Lid?" Goed: nee, en ja. Het kader is het soort, in enkelvoud.
+Wie klaar is: verzin een situatie waarin deze tekening wél klopt.
 -->
 
 ---
@@ -282,7 +284,7 @@ layout: default
 <!--
 UITLEG (0:34 tot 0:35). De klas leert dit alleen herkennen, niet tekenen. In boeken en programma's zie je vaak deze kraaienpoot. De poot staat op dezelfde plek als de N, het streepje op dezelfde plek als de 1.
 Ik vraag de klas: "Wat staat hier?" Ze lezen de twee zinnen: een lid speelt in één team, een team heeft veel leden.
-Een boek van school kan een andere notatie gebruiken. Ik kijk dat na. Het idee blijft: kaders, sleutel, lijn met naam en twee getallen.
+Gebruikt het schoolboek een andere notatie, dan noem ik die hier. Het idee blijft: kaders, sleutel, lijn met naam en twee getallen.
 Vwo maakt opdracht 5 met de kraaienpoot. Verbinding: de kraaienpoot is dezelfde lijn, getekend op een andere manier.
 -->
 
@@ -290,19 +292,19 @@ Vwo maakt opdracht 5 met de kraaienpoot. Verbinding: de kraaienpoot is dezelfde 
 
 # Nu jij: werk alleen verder
 
-- Havo: opdracht 3, 4. Vwo: 3, 5
+- Havo: opdracht 3, 4b en 4c. Vwo: 3, 5
 - Eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 - Klaar? Opdracht 7
 
-Thuis havo: 6. Thuis vwo: 4 en 6.
+Thuis havo: 4a en 6. Thuis vwo: 4 en 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
-Opdracht 3 (Leeshoek tekenen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig: potlood en liniaal. Huiswerk: havo opdracht 6, vwo opdracht 4 en 6.
+Opdracht 3 (Leeshoek tekenen) telt 7 minuten, opdracht 4 of 5 daarna 3 minuten. Geen computer nodig: potlood en liniaal. Huiswerk: havo opdracht 4a en 6, vwo opdracht 4 en 6.
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 2c en 2d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Bij opdracht 3 let ik op twee dingen: staat er een sleutel in elk kader, en staan de getallen bij het goede kader?
 -->
 

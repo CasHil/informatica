@@ -10,14 +10,14 @@ Teken met potlood en liniaal.
 
 Smash heeft er nieuwe leden bij. Dit zijn zes leden:
 
-| naam | geboortejaar | woonplaats |
-| --- | --- | --- |
-| Sam | 2009 | Zeist |
-| Noor | 2009 | Zeist |
-| Sam | 2010 | Utrecht |
-| Sam | 2009 | Zeist |
-| Yara | 2005 | Zeist |
-| Daan | 1998 | Utrecht |
+| rij | naam | geboortejaar | woonplaats |
+| --- | --- | --- | --- |
+| 1 | Sam | 2009 | Zeist |
+| 2 | Noor | 2009 | Zeist |
+| 3 | Sam | 2010 | Utrecht |
+| 4 | Sam | 2009 | Zeist |
+| 5 | Yara | 2005 | Zeist |
+| 6 | Daan | 1998 | Utrecht |
 
 **a.** Je zoekt een lid op met alleen de naam. Welke rijen kun je dan niet uit elkaar houden?
 
@@ -63,7 +63,7 @@ Ruimte voor tekening:
 |   |   |
 |   |   |
 
-**c.** Een film draait meerdere keren. Een vertoning is van één film. Teken dit zelf: twee kaders met sleutel en attributen, een lijn met een werkwoord en de getallen.
+**c.** Een film draait meerdere keren. Een vertoning is van één film. Van een film bewaar je de titel, van een vertoning de tijd. Teken dit zelf: twee kaders met sleutel en attributen, een lijn met een werkwoord en de getallen.
 
 |   |   |
 | --- | --- |
@@ -141,7 +141,7 @@ Nieuwe leden van Smash krijgen een maatje. Dat is ook een lid. Elk nieuw lid hee
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Zoek eerst de rijen met Sam. Waarin verschillen ze?
-- **Opdracht 1, hint 2.** Twee rijen zijn helemaal gelijk. Zou je er zelf een gegeven bij mogen zetten?
+- **Opdracht 1, hint 2.** Twee rijen zijn helemaal gelijk. Hoe zou een vereniging die twee toch uit elkaar houden?
 - **Opdracht 2, hint 1.** Stel bij c twee vragen: over één film en over één vertoning.
 - **Opdracht 2, hint 2.** Bij één vertoning hoort één film. Waar zet je die 1?
 - **Opdracht 3, hint 1.** Van welke drie dingen bewaart de bieb gegevens? Teken eerst die kaders.
@@ -149,7 +149,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 1.** Lees a zo: bij één mentor hoort het getal dat bij Leerling staat.
 - **Opdracht 4, hint 2.** Bij b: hoeveel geboorteplaatsen heeft één persoon volgens diagram d?
 - **Opdracht 5, hint 1.** Kijk bij a naar de getallen van diagram b. Welk teken hoort bij N?
-- **Opdracht 5, hint 2.** Bij d: kan iemands e-mailadres veranderen? Kunnen twee mensen er een delen?
+- **Opdracht 5, hint 2.** Bij d: een sleutel is altijd uniek en verandert nooit. Geldt dat ook voor een e-mailadres?
 - **Opdracht 6, hint 1.** Denk aan een app die je vaak gebruikt. Over welke soorten dingen bewaart die iets?
 - **Opdracht 6, hint 2.** Begin met twee kaders en één lijn. Voeg daarna het derde kader toe.
 - **Opdracht 7, hint 1.** Een lijn mag beginnen en eindigen bij hetzelfde kader.

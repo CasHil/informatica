@@ -18,7 +18,7 @@ Drie leden heten Sam. Twee daarvan zijn in hetzelfde jaar geboren en wonen ook n
 
 **Nieuwe woorden.** **Sleutel**: een gegeven dat elk exemplaar uniek maakt en nooit verandert. **ER-diagram**: de tekening van het model. **Kader**: de tekening van één entiteit. **Lijn**: de tekening van één verband, met een werkwoord en bij elk kader een 1 of N (veel). Het getal zegt hoeveel van dat kader horen bij één van het andere kader.
 
-Niet in deze les: het veel-op-veel-verband in tabellen (H1.3). De kraaienpoot leren de leerlingen alleen herkennen; vwo tekent hem in opdracht 5. Welke notatie het schoolboek gebruikt, kun je het best even nakijken.
+Niet in deze les: het veel-op-veel-verband in tabellen (H1.3). De kraaienpoot leren de leerlingen alleen herkennen; vwo tekent hem in opdracht 5.
 
 ## Leerdoelen
 
@@ -46,7 +46,7 @@ Waarom dit ertoe doet: het diagram is de afspraak tussen wie de database bouwt e
 
 Het langste stuk uitleg is het voordoen op slide 9: 5 minuten, en de klas tekent mee.
 
-> **Loopt de les uit?** Sla slide 14 (de kraaienpoot) over, doe controle 3 mondeling en kort het zelfstandig werken in tot 8 minuten: iedereen maakt opdracht 3, opdracht 4 en 5 worden huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 14 (de kraaienpoot) over, doe controle 3 mondeling en kort het zelfstandig werken in tot 8 minuten: iedereen maakt opdracht 3, de rest wordt huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -94,13 +94,6 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 4 | 13 | Een film draait meer keren, een vertoning is van één film. Welke getallen? | B (Film 1, Vertoning N) | 2 | Slide 9, klik 2 en 3, met film en vertoning |
 | 5 | 12 | Mondeling: is een kader "Leden" goed, ja of nee? En een kader "Lid"? | Nee, en ja | 2 | Vraag: "Is dit het soort of één exemplaar?" Het kader is het soort, in enkelvoud |
 
-Foute antwoorden:
-
-- Controle 1: A, B en C testen maar één rit. Vraag: "Kunnen twee ritten dit gegeven delen?"
-- Controle 2 en 4: B (controle 2) en A (controle 4) zetten het getal bij het kader waar ze vandaan komen. De andere fouten kijken maar naar één kant.
-- Controle 3: A en B kijken naar de lijn in plaats van naar de getallen.
-- Controle 5: ja bij "Leden" of "Sam" betekent dat de leerling het kader voor een groep of één exemplaar houdt.
-
 **Slide 11, 4 minuten: werkblad opdracht 2b.** Team en Trainer samen. De klas noemt de attributen, kiest de sleutels en het werkwoord, en voorspelt waar de N komt voordat je klikt. Zegt iemand "de naam van het team" als sleutel, vraag dan: "Krijgen twee teams nooit dezelfde naam?"
 
 **Slide 13, 2 minuten: werkblad opdracht 2c en 2d.** Film en vertoning: eerst alleen op het wisbordje (controle 4), dan tekenen en de twee zinnen opschrijven. Kijk bij het rondlopen of elk kader een sleutel heeft en of de getallen goed staan.
@@ -111,7 +104,7 @@ Foute antwoorden:
 
 **Slide 15, 10 minuten.** Begin pas als controle 3 en 4 goed gingen; anders teken je de film en vertoning eerst klassikaal. Vertel:
 
-- Wat: havo opdracht 3 en 4, vwo opdracht 3 en 5.
+- Wat: havo opdracht 3, 4b en 4c, vwo opdracht 3 en 5.
 - Hoe: alleen, met potlood en liniaal. De eerste twee minuten loop je alleen rond.
 - Hulp: eerst de buur, dan de docent.
 - Klaar: opdracht 7.
@@ -121,14 +114,14 @@ Wat leerlingen af hebben, kijk je tijdens het rondlopen na. Er komt geen cijfer.
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
 | 3 | De Leeshoek tekenen: drie kaders, twee lijnen | in de les | in de les | 7 |
-| 4 | Diagrammen lezen, een fout verbeteren | in de les | thuis | 3 |
+| 4 | Diagrammen lezen, een fout verbeteren | b en c in de les, a thuis | thuis | 3 |
 | 5 | Kraaienpoot tekenen, een sleutel beoordelen | niet | in de les | 3 |
 | 6 | Een eigen situatie tekenen | thuis | thuis | 20 |
 | 7 | Extra: een lijn naar hetzelfde kader | als je klaar bent | als je klaar bent | 5 |
 
 Begin bij wie bij controle 3 of 4 twijfelde: werk de eerste minuten samen aan opdracht 2c en 2d. Kijk bij opdracht 3 naar de vier punten uit het controlekader op het werkblad.
 
-**Huiswerk.** Havo: opdracht 6, ongeveer 20 minuten. Vwo: opdracht 4 en 6, ongeveer 25 minuten.
+**Huiswerk.** Havo: opdracht 4a en 6, ongeveer 25 minuten. Vwo: opdracht 4 en 6, ongeveer 25 minuten.
 
 ## Afsluiting (exit-ticket)
 
@@ -168,5 +161,6 @@ Zet minder dan 80% de getallen goed, doe dan aan het begin van H1.3 één diagra
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3.
 - Per leerling een wisbordje met stift, potlood en liniaal, en een leeg vel.
 - Per leerling een briefje met de exit-vragen en de gegevens van de kinderopvang.
+- Naamstokjes om beurten te geven.
 - Er zijn geen computers nodig.
 - Slide 4, 8 tot en met 12 en 14 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
