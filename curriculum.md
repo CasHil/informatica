@@ -78,7 +78,7 @@ Taal: Python.
 | D1.12 | [Wat een functie wel en niet kan zien (scope)](lessen/D-programmeren/D1-ontwikkelen/D1.12-scope/lesplan.md) | D1 | hv |
 | D1.13 | [Lijsten: veel waarden in één variabele](lessen/D-programmeren/D1-ontwikkelen/D1.13-lijsten/lesplan.md) | D1, B2, C3 | hv |
 | D1.14 | [Door een lijst lopen](lessen/D-programmeren/D1-ontwikkelen/D1.14-door-een-lijst-lopen/lesplan.md) | D1 | hv |
-| D1.15 | [Tekst als rij tekens](lessen/D-programmeren/D1-ontwikkelen/D1.15-tekst-als-rij-tekens/lesplan.md) | D1, C3 | hv |
+| D1.15 | [Tekst doorlopen, teken voor teken](lessen/D-programmeren/D1-ontwikkelen/D1.15-tekst-als-rij-tekens/lesplan.md) | D1, C3 | hv |
 | D1.16 | [Dictionaries: opzoeken op naam](lessen/D-programmeren/D1-ontwikkelen/D1.16-dictionaries/lesplan.md) | D1, B2, C3 | hv |
 | D1.17 | [Een lijst van dictionaries](lessen/D-programmeren/D1-ontwikkelen/D1.17-lijst-van-dictionaries/lesplan.md) | D1, C3 | hv |
 | D1.18 | [Bestanden lezen en schrijven](lessen/D-programmeren/D1-ontwikkelen/D1.18-bestanden/lesplan.md) | D1 | hv |

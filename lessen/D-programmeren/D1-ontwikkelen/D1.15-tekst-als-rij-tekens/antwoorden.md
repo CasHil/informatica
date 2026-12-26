@@ -1,4 +1,4 @@
-# Antwoorden D1.15: Tekst als rij tekens
+# Antwoorden D1.15: Tekst doorlopen, teken voor teken
 
 Alle programma's zijn uitgevoerd met Python 3.11 of nieuwer.
 
