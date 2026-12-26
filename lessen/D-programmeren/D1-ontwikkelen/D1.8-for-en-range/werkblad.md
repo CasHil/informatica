@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je laat de computer iets een vast aantal keer doen, met minder regels dan eerst.
 
-> **Zo werkt een for-lus.** In `for i in range(...)` krijgt `i` elke ronde het volgende getal van `range`. `range` levert de getallen vanaf de start, steeds de stap erbij, tot vóór de stop. De stop doet niet mee: wil je bij stap 1 tot en met 10, dan is de stop 11.
+> **Zo werkt een for-lus.** In `for i in range(...)` krijgt `i` elke ronde het volgende getal van `range`. `range` levert de getallen vanaf de start, steeds de stap erbij, tot vóór de stop. De stop doet niet mee: Tel je steeds 1 verder en wil je tot en met 10, dan is de stop 11.
 
 ```python
 for i in range(1, 10, 3):   # i wordt 1, dan 4, dan 7
@@ -84,14 +84,14 @@ met `for`: ....................................................
 
 ## Opdracht 3: print de tafel van 7
 
-**a.** Dit programma moet de tafel van 7 printen, van `1 x 7 = 7` tot en met `10 x 7 = 70`. Vul de range in. Typ het programma daarna over en test het. Let op: de 7 staat er twee keer, ook in de tekst.
+**a.** Dit programma moet de tafel van 7 printen, van `1 x 7 = 7` tot en met `10 x 7 = 70`. Vul de range in. Typ het programma daarna over en test het.
 
 ```python
 for i in range(......):
     print(i, "x 7 =", i * 7)
 ```
 
-**b.** Laat het programma eerst vragen welke tafel je wilt zien. Test met 7 en met 12.
+**b.** Laat het programma eerst vragen welke tafel je wilt zien. Let op: de 7 staat er twee keer, ook in de tekst. Test met 7 en met 12.
 
 **c.** Stel dat je a met `while` maakt. Schrijf op hoeveel regels je dan nodig hebt. Schrijf ook op welke je nu uitspaart.
 
@@ -185,8 +185,8 @@ Gebruik bij deze opdracht alleen ranges met één getal, zoals `range(5)`. In he
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Waar staat in de tellus de start? En welk getal staat in de voorwaarde?
-- **Opdracht 1, hint 2.** Bij a begint `i` bij 0 en stopt voor 4. Dus is de stop 4.
+- **Opdracht 1, hint 1.** Met welk getal begint `i`? Dat is de start. Welk getal staat in de voorwaarde?
+- **Opdracht 1, hint 2.** Bij a begint `i` bij 0 en stopt vóór 4. Dus is de stop 4.
 - **Opdracht 2, hint 1.** Begin bij de start. Stop vóór het getal dat de stop is.
 - **Opdracht 2, hint 2.** Bij b: het eerste getal is de start. Welk getal moet nét niet meer meedoen?
 - **Opdracht 3, hint 1.** Met welke `i` moet de tafel beginnen? En met welke moet hij eindigen?
@@ -200,4 +200,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 7, hint 1.** Volg eerst alleen `rij = 1`. Welke waarden krijgt `kolom`?
 - **Opdracht 7, hint 2.** Bij c verander je allebei de ranges.
 - **Opdracht 8, hint 1.** Schrijf onder elkaar wat `i` is en welk getal je wilt zien. Zie je een rekenregel?
-- **Opdracht 8, hint 2.** Bij c hangt het getal niet makkelijk van `i` af. Maak vóór de lus een vakje `x = 1`.
+- **Opdracht 8, hint 2.** Bij c: hoe kom je van het ene getal naar het volgende? Of zoek een teken uit D1.4 dat past.

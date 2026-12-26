@@ -192,7 +192,14 @@ for i in range(5):
     print(10 - 2 * i)
 ```
 
-**c.** (I) Ja. Onthoud het vorige getal in een vakje en verdubbel dat elke ronde.
+**c.** (I) Ja. Het kortst met `**` uit D1.4:
+
+```python
+for i in range(6):
+    print(2 ** i)
+```
+
+Goed is ook: onthoud het vorige getal in een vakje en verdubbel dat elke ronde.
 
 ```python
 x = 1
@@ -200,8 +207,6 @@ for i in range(6):
     print(x)
     x = x * 2
 ```
-
-Wie `2 ** i` kent, mag dat ook gebruiken.
 
 ## Slides
 

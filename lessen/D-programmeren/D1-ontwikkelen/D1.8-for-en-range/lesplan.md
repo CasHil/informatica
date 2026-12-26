@@ -103,7 +103,7 @@ De zinnen per klik staan in de notities.
 1. "Wat zat er in totaal?"
 2. "Wat komt erbij?"
 
-De zinnen per klik staan in de notities.
+De zinnen staan op de slide.
 
 Vanaf klik 7 zegt de klas de twee zinnen mee. Haakt iemand af, ga dan terug naar klik 1 en laat een leerling het totaal van de vorige ronde noemen. Vraag na klik 11: "Waarom staat `totaal = 0` boven de lus en niet erin?" Dan begint het totaal elke ronde opnieuw. Zeg erbij dat `totaal = totaal + i` werkt zoals `x = x + 1` uit D1.2.
 
@@ -142,7 +142,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 9 minuten.** Begin pas als moment 4 en 6 goed gingen. Anders doe je 1c op het bord en maakt iedereen alleen opdracht 2a (havo) of 3a (vwo).
 
-De slide geeft de route: havo maakt opdracht 2, 3 en 4a, vwo opdracht 3, 4 en 6a. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt 4e, opdracht 7 of 8. Opdracht 3, 4b tot en met 4e, 6 en 7 zijn op de computer.
+De slide geeft de route: havo maakt opdracht 2, 3 en 4a, vwo opdracht 3, 4 en 6a. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt 4e, opdracht 7 of 8. Opdracht 3, 4b tot en met 4e, 6, 7 en 8 zijn op de computer.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |

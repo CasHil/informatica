@@ -12,7 +12,7 @@ layout: cover
 Tellen met een lus: kan dat korter?
 
 <!--
-VOORAF. Les D1.8. Vorige les: herhalen met while (D1.7). Volgende les: practicum, lussen en keuzes in één spel (D1.9).
+VOORAF. Les D1.8. Vorige les: herhalen met while (D1.7). Volgende les: practicum: een raadspel programmeren (D1.9).
 Klaarleggen: wisbordjes en stiften, werkblad D1.8 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 -->
 
@@ -189,7 +189,7 @@ clicks: 6
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: range(start, stop). Hetzelfde plaatje, de dichte stip schuift op.
 Eerst voorspellen op het wisbordje: "Welke getallen levert range(2, 7)?" Dan klikken.
 Klik 1 tot en met 5: 2, 3, 4, 5, 6. Klik 6: 7 is de stop en doet niet mee. De klas let op de dichte stip en het open rondje. Een leerling verklaart waarom 7 niet meedoet.
-Op het wisbordje: "Hoe schrijf je 1 tot en met 10 met range?" (range(1, 11)). Bij stap 1 is de stop één verder dan het laatste getal dat je wilt. "Wil ik de 7 erbij, dan is de stop 8."
+Op het wisbordje: "Hoe schrijf je 1 tot en met 10 met range?" (range(1, 11)). Tel je steeds 1 verder, dan is de stop één meer dan het laatste getal dat je wilt. "Wil ik de 7 erbij, dan is de stop 8."
 "Hoeveel getallen levert range(2, 7)?" 5: stop min start.
 -->
 
@@ -370,7 +370,7 @@ Thuis havo: 4b, 4c, 4d en 5. Thuis vwo: 5, 6b, 6c en 7.
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 6 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4e, 7 of 8).
 Na de eerste twee minuten ga ik naar wie bij controle 4 of 6 fout zat. Samen doen we opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 2 en 4a zijn op papier. Opdracht 3 en 4b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 2 en 4a zijn op papier. Opdracht 3, 4b tot en met 4e, 6, 7 en 8 zijn op de computer.
 Veel gezien: range(1, 10) voor 1 tot en met 10, de dubbele punt vergeten, en totaal = 0 in het blok zetten.
 Huiswerk havo, ongeveer 15 minuten: 4b, 4c, 4d en 5. Huiswerk vwo, ongeveer 20 minuten: 5, 6b, 6c en 7.
 -->
@@ -415,5 +415,5 @@ layout: end
 Volgende les: je bouwt een raadspel
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.9. Je kunt nu kiezen (if), herhalen tot er iets gebeurt (while) en een vast aantal keer herhalen (for). Volgende les zet je dat bij elkaar in één programma: de computer neemt een getal in gedachten en jij raadt.
+AFSLUITING, terwijl ik de briefjes ophaal. Vooruitblik op D1.9. Je kunt nu kiezen (if), herhalen tot er iets gebeurt (while) en een vast aantal keer herhalen (for). Volgende les zet je dat bij elkaar in één programma: de computer neemt een getal in gedachten en jij raadt.
 -->
