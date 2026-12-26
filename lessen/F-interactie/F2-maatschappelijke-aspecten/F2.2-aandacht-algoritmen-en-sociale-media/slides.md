@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein F Interactie, subdomein F2 Maatschappelijke a
 layout: cover
 ---
 
-# Wat kiest je feed voor jou?
+# Hoe sociale media je aandacht vasthouden
 
-Aandacht, algoritmen en sociale media
+Wie kiest eigenlijk wat jij in je feed ziet?
 
 <!--
 Les F2.2. Vorige les: F2.1 (hoe techniek ons contact veranderde). Volgende les: F3.1 (wat weten ze van jou?). Deze les belooft daar niets van.
@@ -103,9 +103,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: waarom een app op kijktijd stuurt
-- Aangeven: of een uitspraak te toetsen is
-- Verdedigen: een standpunt met argumenten
+- Uitleggen waarom een app op kijktijd stuurt
+- Zeggen of je iets kunt toetsen
+- Je standpunt verdedigen met argumenten
 
 </Stagger>
 
@@ -141,7 +141,9 @@ Verbinding: de lus beschrijft wat de klas op slide 4 en 5 al zag, van het beeld 
 clicks: 1
 ---
 
-# De app meet kijktijd. Je kijkt kort naar een bericht.
+# Je kijkt maar kort. Wat doet de feed?
+
+De app stuurt op kijktijd.
 
 <Keuze :opties="['Het verdwijnt van je telefoon', 'De feed laat er minder van zien', 'De feed laat er meer van zien', 'De app vraagt of je het leuk vond']" :goed="1" />
 
@@ -176,7 +178,7 @@ clicks: 4
 
 Voorbeeldgetallen: elke 30 seconden een advertentie, 0,2 cent per advertentie.
 
-<Voorspel :breed="280" :rijen="[
+<Voorspel :breed="360" :rijen="[
   { code: '60 : 0,5', uit: '120', bij: 'advertenties per uur' },
   { code: '120 × 0,2', uit: '24', bij: 'cent per dag' },
   { code: '20 × 0,2', uit: '4', bij: 'cent extra bij 10 min' },
@@ -196,7 +198,9 @@ Ik zeg: dit zijn rekenvoorbeelden. Echte bedragen verschillen per app en per lan
 clicks: 1
 ---
 
-# Gebruikers kijken vijf minuten langer. Wat verdient de app extra?
+# Vijf minuten langer kijken. Wat levert dat extra op?
+
+Per gebruiker: elke 30 seconden een advertentie van 0,2 cent.
 
 <Keuze :opties="['1 cent', '10 cent', '2 cent', '20 cent']" :goed="2" />
 
@@ -215,7 +219,7 @@ build: words
 
 # Een filterbubbel is een <Marker>claim</Marker>, geen feit
 
-Je ziet vooral wat bij je past en bijna niets anders. Een claim is een bewering die je met onderzoek kunt toetsen.
+Filterbubbel: je ziet bijna alleen wat bij je past. Een claim is een bewering die je kunt onderzoeken.
 
 <!--
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee: filterbubbel is een bewering waar mensen over strijden, geen vaststaand feit.
@@ -236,9 +240,9 @@ clicks: 1
 
 **Wat ervoor pleit**
 
-- Feeds sorteren op voorspelde reactie
+- Feeds kiezen wat jij waarschijnlijk aanklikt
 - Ons model laat zien dat het kan
-- Sommige studies vinden grotere verschillen
+- Soms komen mensen verder uit elkaar
 
 </div>
 <div v-click>
@@ -281,6 +285,8 @@ clicks: 4
 
 # Eerst vragen stellen, dan een standpunt
 
+Voorbeeld: mag een winkel snoep bij de kassa zetten?
+
 <Stagger :at="1">
 
 - Wie raakt het, en hoe?
@@ -303,7 +309,7 @@ Ik zeg erbij: ik heb geen goed antwoord. Een goed standpunt noemt het beste argu
 
 # Mag een app standaard je kijktijd optimaliseren?
 
-Er is geen goed antwoord. Zet je standpunt op je wisbordje: ja, ja onder voorwaarden, of nee.
+Er is geen goed antwoord. Schrijf J (ja), V (ja, onder voorwaarden) of N (nee).
 
 <!--
 CONTROLE 5, A4 standpunt vooraf (0:33 tot 0:35). Iedereen schrijft J, V (ja onder voorwaarden) of N, op mijn teken tegelijk omhoog. Ik tel zonder te oordelen. Ik zeg niet welk standpunt ik heb.
@@ -334,7 +340,7 @@ Heeft minder dan 80% het goed, dan sorteren we de werkbladkaarten V1 en T1 samen
 - Havo: opdracht 1, 2 en 3
 - Vwo: opdracht 1, 2 en 4
 - Vast? Eerst je buur, dan ik
-- Klaar? Begin aan opdracht 5
+- Klaar? Opdracht 5. Thuis vwo: 3.
 
 <Timer :minuten="9" />
 
@@ -349,9 +355,9 @@ Ik loop rond en vraag bij elk standpunt: "Wat is het sterkste argument van de an
 
 # Laat zien wat je meeneemt
 
-1. Sturen op kijktijd: wat verandert, en waarom?
+1. Een app stuurt op kijktijd. Wat zie je dan, waarom?
 2. Is een filterbubbel een feit? Hoe toets je dat?
-3. Je standpunt, met argumenten voor en tegen
+3. Wat is je standpunt? Geef argumenten voor en tegen.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
@@ -367,7 +373,7 @@ layout: end
 
 # Wie bepaalt het doel?
 
-Volgende les: privacy
+Volgende les: wat apps over jou weten
 
 <!--
 AFSLUITING (0:49 tot 0:50). De app weet wat jij kijkt omdat hij het meet. Daar gaat de volgende lessenreeks over: wat weten bedrijven van jou. Dat is een ander onderdeel; ik beloof daar niets van.

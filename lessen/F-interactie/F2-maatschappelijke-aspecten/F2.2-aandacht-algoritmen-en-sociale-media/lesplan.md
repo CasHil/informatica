@@ -12,7 +12,7 @@ Je kiest twee onderwerpen en de feed doet de rest. Na acht rondes gaat nog maar 
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F2.1 Hoe techniek ons contact veranderde |
 | **Volgende les** | F3.1 Wat apps en websites over jou weten |
-| **Voorkennis** | F2.1: de drie vragen snelheid, bereik en blijvendheid, en het onderscheid tussen wat de techniek kan en wat mensen ervan vinden of maken. Verder alleen ervaring met een feed |
+| **Voorkennis** | F2.1 (contact vroeger en nu): de drie vragen snelheid, bereik en blijvendheid, en het onderscheid tussen wat de techniek kan en wat mensen ervan vinden of maken. Verder alleen ervaring met een feed |
 
 Kranten en televisie verdienden ook al aan de aandacht van hun publiek. Nieuw is hoe precies en hoe snel een feed per persoon stuurt; zeg dat bij slide 10.
 
@@ -52,7 +52,7 @@ Het langste stuk uitleg achter elkaar is slide 13 en 14: 5 minuten, met op slide
 - Goed: C (chat); in F2.1 was dat blijvendheid 3.
 - B (sms): de sms staat bij jullie, niet bij een bedrijf. Herhaal de drie niveaus van blijvendheid. A of D: pak de kaarten van F2.1 erbij.
 
-Brug: "Bij chat ziet een bedrijf wat er gebeurt. Vandaag: wat doet een bedrijf met wat het ziet?" Tweede vraag, uit C1.1: "Wat is het verschil tussen gegevens en informatie?" (gegevens zijn losse feiten, informatie beantwoordt een vraag). Kijktijd is een gegeven.
+Brug: "Bij chat ziet een bedrijf wat er gebeurt. Vandaag: wat doet een bedrijf met wat het ziet?" Tweede vraag, uit C1.1 (wat zijn gegevens): "Wat is het verschil tussen gegevens en informatie?" (gegevens zijn losse feiten, informatie beantwoordt een vraag). Kijktijd is een gegeven.
 
 Had bij het exit-ticket van F2.1 minder dan 80% vraag 3 goed, laat de klas dan eerst twee zinnen sorteren in kan en vinden.
 
@@ -85,23 +85,13 @@ Zeg bij slide 4 letterlijk: "Dit model neemt aan dat ophef iedereen langer vasth
 
 **Slide 11, 3 minuten.** Wat levert tien minuten langer kijken op? Rekenvoorbeeld: elke halve minuut een advertentie, 0,2 cent per advertentie. De klas zegt vóór elke klik het getal.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Een uur is zestig minuten. Elke halve minuut een advertentie: 120 advertenties." |
-| 2 | "120 keer 0,2 cent is 24 cent per dag, bij een uur kijken." |
-| 3 | "Tien minuten langer is twintig advertenties: 4 cent. Dat lijkt niets." |
-| 4 | "Maar het zijn een miljoen gebruikers: 40 000 euro, elke dag. Daarom wil een app dat jij blijft." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij dat echte bedragen verschillen per app en per land.
 
 **Slide 16, 3 minuten.** Een ander voorbeeld, zodat je je eigen mening over feeds niet geeft: "Mag een snoepwinkel snoep bij de kassa zetten?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wie raakt het? De klant, vooral kinderen. De winkel. De ouder die nee moet zeggen." |
-| 2 | "Sterkste argument ervoor: niemand dwingt je iets te kopen." |
-| 3 | "Sterkste argument ertegen: een kind kan zich slecht verweren tegen snoep op ooghoogte, en de winkel weet dat." |
-| 4 | "Wat weet ik niet? Of kinderen er echt meer door kopen. Dat kan ik meten, en mijn standpunt hangt er deels van af." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -148,13 +138,13 @@ Het huiswerk kost ongeveer 4 minuten. Vraag bij elk standpunt: "Wat is het sterk
 
 **Slide 20, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Een app stuurt op kijktijd. Wat verandert er in je feed, en waarom? (doel 1)
+1. Een app stuurt op kijktijd. Wat zie je dan, en waarom? (doel 1)
 2. Is een filterbubbel een feit? Hoe toets je dat? (doel 2)
 3. Wat is je standpunt nu, met een argument ervoor en ertegen? (doel 3)
 
 Bij vraag 3 beoordeel je alleen de redenering; hetzelfde of een ander standpunt dan bij moment 5 mag allebei. Na de les: vraag 1 lus en verdienmodel … %. Vraag 2 claim met meting … %, "een feit" … %. Vraag 3 met tegenargument … %. Heeft minder dan 80% vraag 2 goed, begin F3.1 dan met twee zinnen die de klas sorteert: één te meten, één mening.
 
-**Slide 21.** Vooruitblik: de app weet wat je kijkt, omdat hij het meet. Wat bedrijven nog meer van je weten, komt in F3.
+**Slide 21.** Vooruitblik: de app weet wat je kijkt, omdat hij het meet. Wat bedrijven nog meer van je weten, komt in F3 (privacy).
 
 ## Differentiatie havo/vwo
 
@@ -179,7 +169,8 @@ Bij vraag 3 beoordeel je alleen de redenering; hetzelfde of een ander standpunt 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) met de argumentkaarten (één per leerling).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Voor jou: een computer met beamer.
 - Slide 4 en 5 tonen de interactieve feedsimulatie. Bedien die in het venster dat de klas ziet, niet in de presentatorweergave. Spring je direct naar slide 4 of 5, kies dan bovenaan eerst het juiste doel.
 - De simulatie gebruikt een eenvoudig model: acht rondes, zes onderwerpen, vaste getallen. Het is geen model van een echt platform. Ook de bedragen in de som zijn rekenvoorbeelden. Er komen geen echte personen of platformnamen in de les.
 - Echte platforms gebruiken meer signalen dan kijktijd (likes, delen, wie je volgt), en niet elke app verdient aan advertenties. Zeg dat als een leerling het inbrengt.
