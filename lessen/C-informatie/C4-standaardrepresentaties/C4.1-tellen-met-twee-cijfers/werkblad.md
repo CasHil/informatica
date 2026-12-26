@@ -160,8 +160,6 @@ De Romeinen schreven 14 als XIV. Binair is het 1110.
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Begin bij de grootste kaart. Past die in het getal?
-- **Opdracht 1, hint 2.** Bij 11: leg eerst de kaart met 8 open. Hoeveel moet er dan nog bij?
 - **Opdracht 2, hint 1.** Welke kaart is de grootste die in het getal past?
 - **Opdracht 2, hint 2.** Bij 19: 16 past. Dan moet er nog 3 bij. Past 8 in 3?
 - **Opdracht 3, hint 1.** Schrijf boven elke 0 en 1 de waarde van de kaart. Begin rechts met 1.
@@ -171,4 +169,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Zet de tekst binnen `int("...", 2)` tussen aanhalingstekens.
 - **Opdracht 6, hint 1.** Neem de uitkomst van `n // 2` als de nieuwe `n` in de volgende rij.
 - **Opdracht 6, hint 2.** Bij d: herhaal zolang `getal > 0`. Zet elke rest vóór de tekst die je al hebt.
-- **Opdracht 7, hint 1.** Bij d: je mag een kaart nul, één of twee keer gebruiken.
+- **Opdracht 7, hint 1.** Bij d: wat zou de stand 2 bij een kaart betekenen?

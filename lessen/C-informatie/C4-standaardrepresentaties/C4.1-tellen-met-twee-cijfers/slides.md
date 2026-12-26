@@ -12,7 +12,7 @@ layout: cover
 Hoe tel je met maar twee cijfers?
 
 <!--
-Les C4.1. Vorige les in het domein: C3.2 (representaties vergelijken). Volgende les: hexadecimaal (C4.2).
+Les C4.1. Vorige les in het domein: C3.2 De beste vorm voor je gegevens kiezen. Volgende les: hexadecimaal (C4.2).
 Klaarleggen: wisbordjes en stiften, werkblad C4.1 (één per leerling, dubbelzijdig), exit-tickets.
 Opdracht 1 ligt boven. De leerlingen draaien het blad pas om bij opdracht 2 (slide 16). Optioneel: vier A4-bladen met 1, 2, 4 en 8 grote stippen, dicht te vouwen of om te draaien.
 Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 5, dat is huiswerk.
@@ -285,14 +285,15 @@ Loopt de les uit: sla deze slide over.
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 3 en 4a–c. Thuis: 5
-- Vwo: 3b, 6a, 6b
-- Thuis vwo: 3c, 4, 5, 6cd
-- Eerst 2 minuten alleen. Daarna: buur
+- Havo: 3 en 4a tot en met 4c
+- Vwo: 3b, 6a en 6b
+- Eerst 2 minuten alleen, daarna met je buur
+
+Thuis havo: 5. Thuis vwo: 3c, 4, 5, 6c en 6d.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7, of de escaperoom (Zelf proberen).
+Klaar? Opdracht 7, of de escaperoom: op de site, bij deze les.
 
 </div>
 
