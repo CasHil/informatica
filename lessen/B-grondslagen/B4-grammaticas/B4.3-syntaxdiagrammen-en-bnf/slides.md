@@ -76,6 +76,7 @@ ONTDEKKEN (0:06 tot 0:09). Eerst voorspellen: "Welk woord krijg je als je de lus
 Ik zeg erbij dat de gele plek is waar je nu bent. De cijfers kies ik zelf: "cijfer" staat voor een van tien mogelijkheden.
 De klas let op de gele plek en een leerling verklaart waarom het woord langer wordt.
 Vraag aan de klas: "Hoe vaak mag ik door de lus?" Zo vaak als ik wil. "Waar kennen jullie dat van?" Een regel die zichzelf noemt, uit B4.1.
+Wie klaar is: "Teken het diagram zo dat tussen twee cijfers ook een min mag staan." Twee wegen in de lus, zoals op slide 9.
 -->
 
 ---
@@ -83,7 +84,7 @@ layout: statement
 build: words
 ---
 
-# Een lus is een regel die <Marker>zichzelf</Marker> noemt
+# Een lus kun je schrijven als regel die <Marker>zichzelf</Marker> noemt
 
 <!--
 ONTDEKKEN, de naam (0:09 tot 0:11). De leerlingen hebben net zelf ontdekt dat de lus het woord langer maakt. Nu leggen ze het verband met B4.1: de regel SOM → CIJFER + SOM, nu getekend.
@@ -112,7 +113,7 @@ Doel 1 controleer ik met controle 1, doel 2 met controle 2, doel 3 met controle 
 
 ---
 
-# Een ovaal blijft staan, een rechthoek werk je nog uit
+# Een ovaal blijft staan, een rechthoek vul je in
 
 <Syntaxdiagram
   :banen="[{ items: [{ t: 'naam', k: 'nt' }, { t: '=', k: 't' }, { t: 'getal', k: 'nt' }] }]"
@@ -205,7 +206,7 @@ clicks: 1
 </style>
 
 <!--
-VOORDOEN (0:20 tot 0:22). Het diagram van de ontdekking, nu als BNF. Ik zeg: "Hier is een lus. In tekst bestaat een lus niet: de regel verwijst naar zichzelf. Een som is een cijfer, of een cijfer, een plus en dan weer een som."
+VOORDOEN (0:20 tot 0:22). Het diagram van de ontdekking, nu als BNF. Ik zeg: "Hier is een lus. In deze regel teken je geen lus: de regel verwijst naar zichzelf. Een som is een cijfer, of een cijfer, een plus en dan weer een som."
 Klik: de BNF. Ik wijs: de <som> rechts is de lus, en die mag zo vaak als ik wil. "Als je tussen de twee schrijfwijzen kunt wisselen, snap je beide."
 Ik vergelijk met de pijl: SOM → CIJFER | CIJFER + SOM. Drie schrijfwijzen voor één taal.
 Verbinding: dit is dezelfde regel als in B4.1 en op slide 5 getekend (van weergave naar weergave).
@@ -347,7 +348,7 @@ Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik 
 
 # Laat zien wat je meeneemt
 
-1. Laat in dit diagram zien hoe je 4,2,9 maakt.
+1. Schrijf op waar je langskomt als je 4,2,9 maakt, in de goede volgorde.
 2. Schrijf het diagram als BNF.
 3. Is 0042 een decinteger? Leg uit.
 
