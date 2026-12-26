@@ -4,9 +4,9 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je test of een scherm eerlijk tegen je is, ook op je eigen telefoon.
 
-> **De test.** Stel drie vragen: 1. Wat wil de app dat ik doe? 2. Wat zou ik kiezen als ik alles zag? 3. Werkt het ontwerp mij tegen?
+> **De test.** Stel drie vragen: 1. Wat wil de app dat ik doe? 2. Wat zou ik kiezen als ik alles zag? 3. Werkt het ontwerp mij tegen? Is het antwoord op 3 ja? Stel dan de grensvragen hieronder. Pas dan weet je of het misleidt.
 
-> **Soorten en grens.** Er zijn drie soorten misleidend ontwerp: **moeite** (effect: doen), **druk** (effect: voelen) en **verstopt** (effect: denken). Eerlijk overtuigen is het als het klopt, je alles op tijd ziet en je even makkelijk nee kunt zeggen als ja, zonder dat je je hoeft te schamen.
+> **Soorten en grens.** Er zijn drie soorten misleidend ontwerp: **moeite** (effect: doen), **druk** (effect: voelen) en **verstopt** (effect: denken). De **grensvragen**: klopt het, zie je alles op tijd, en kun je even makkelijk nee zeggen als ja, zonder je te schamen? Drie keer ja is eerlijk overtuigen.
 
 ## Opdracht 1: Test vier schermen
 
@@ -24,7 +24,7 @@ Vul bij elk scherm de tabel in: wat wil de app, wat zou jij kiezen, werkt het on
 | --- | --- | --- | --- |
 | dat je bestelt | | | |
 
-**C. Plaatje.** Een fotoapp. Aanmelden kost één tik. Je account verwijderen kan alleen met een brief aan het bedrijf.
+**C. Speelhoek.** Een game-app. Een proefweek start je met één tik. Stoppen kan alleen via een chat die op werkdagen open is.
 
 | wat wil de app | wat zou ik kiezen | duwt het ontwerp mij? | soort |
 | --- | --- | --- | --- |
@@ -35,6 +35,8 @@ Vul bij elk scherm de tabel in: wat wil de app, wat zou jij kiezen, werkt het on
 | wat wil de app | wat zou ik kiezen | duwt het ontwerp mij? | soort |
 | --- | --- | --- | --- |
 | | | | |
+
+Passen er bij D twee soorten? Kies er een en zeg waarom.
 
 **D (vwo).** Schrijf ook de tweede soort die in scherm D zit: ........................
 
