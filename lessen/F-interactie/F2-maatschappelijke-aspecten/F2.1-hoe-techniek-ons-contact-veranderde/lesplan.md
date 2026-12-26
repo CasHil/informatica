@@ -36,7 +36,7 @@ De doelen komen pas op slide 7: de leerlingen hebben de drie vragen dan zelf al 
 | 0:13 | Leerdoelen | 7 | Noemt de vier doelen | Luistert |
 | 0:14 | Uitleg: drie vragen | 8 tot 13 | Snelheid, bereik, blijvendheid; drie wisbordvragen | Vergelijkt de eigen rij, schrijft een letter op |
 | 0:23 | Uitleg: kan of vinden | 14 en 15 | Techniek tegenover gewoonte, wisbordvraag | Schrijft een letter op |
-| 0:26 | Uitleg: pull en push | 16 en 17 | Uitvindingen laten sorteren | Kiest per uitvinding pull of push |
+| 0:26 | Uitleg: pull en push | 16 en 17 | Uitvindingen laten sorteren | Schrijft per uitvinding PU of PS op |
 | 0:29 | Uitleg: drie ontwikkelingen | 18 en 19 | Cyberpesten, deeleconomie, internet of things | Noemt wat er verandert |
 | 0:32 | Voordoen | 20 | Spraakbericht hardop | Zegt de cijfers mee |
 | 0:35 | Begeleide inoefening | 21 | E-mail: tweetal, dan wisbordje | Schrijft drie cijfers op |
@@ -97,7 +97,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Welke stap maakte contact als laatste veel sneller? | B (telegram naar telefoon) | 1 | Lees de rij snelheid samen |
 | 2 | 11 | Welk middel had eerst een groep als ontvanger? | C (chat) | 1 | Noem bij elk niveau van bereik een voorbeeld |
-| 3 | 13 | Welke twee middelen laten niets achter? | A (telefoon en videobellen) | 1 | Lees de laatste regel van kaart 3 en 4 |
+| 3 | 13 | Welke twee middelen laten niets achter? | A (telefoon en videobellen) | 1 | Lees de laatste regel van kaart Telefoon en kaart Sms |
 | 4 | 15 | Welke zin zegt alleen wat de techniek kan? | D (groepschat, dertig lezers) | 3 | Sorteer twee zinnen op het bord |
 | 6 | 17 | Pull of push, per uitvinding | Pull: digitale fotografie, internetwinkelen, deeleconomie. Push: sms, tablet, slimme speaker | 4 | Videobellen in 2020 (pull): "Was er eerst een vraag?" |
 | 5 | 21 | E-mail: drie cijfers | 3, 3, 3 | 2 | Voicemail voordoen met de drie vragen |
@@ -168,7 +168,10 @@ Doel 4 toets je met moment 6 en opdracht 7. Na de les: vraag 1 goed … %. Vraag
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Eén geknipte set kaarten per tweetal (de kaarten van het werkblad), per leerling een wisbordje, stift en briefje, en voor jou een computer met beamer.
-- Slide 5, 8, 10, 12 en 19 hebben een stap-voor-stap-animatie; op slide 17 kiezen leerlingen per uitvinding pull of push. Bedien slide 17 in het venster dat de klas ziet, niet in de presentatorweergave.
-- Jaartallen (geraadpleegd 6 december 2026, niet allemaal in een primaire bron nagelopen): telegraaf vanaf ongeveer 1840, telefoon 1876, eerste sms 3 december 1992, e-mail 1971, chat voor gewone gebruikers rond 1996, videobellen rond 2003 en grootschalig sinds 2020. Ze staan op de slides als volgorde en orde van grootte; zeg dat ook tegen de klas. Nog na te kijken: de start van het telegraaf- en telefoonnet in Nederland.
-- Pull en push, deeleconomie, internet of things en cyberpesten: SLO, Handreiking schoolexamen informatica havo/vwo, geraadpleegd 12 december 2026. Pull of push per uitvinding is een keuze van deze les; de grens is niet scherp. Jaartallen: digitale camera 1975 (niet in een primaire bron nagelopen), Amazon 1995, bol.com 1999, Airbnb 2008, iPad 2010, slimme speaker 2014.
-- Opdracht 6: wetenschappers zijn het niet eens over wat smartphones met jongeren doen. Een overzichtsonderzoek uit 2019 vond een klein verband tussen schermgebruik en welzijn; andere auteurs (2024) zien een grote invloed. Kijk de titels en conclusies na voordat je ze noemt, en breng het als een open vraag, niet als feit.
+- Slide 5, 8, 10, 12 en 19 hebben een stap-voor-stap-animatie; op slide 17 schrijven leerlingen per uitvinding PU of PS op, en jij klikt. Bedien slide 17 in het venster dat de klas ziet, niet in de presentatorweergave.
+- Jaartallen (nagekeken op 26 december 2026). Ze staan op de slides als volgorde en orde van grootte; zeg dat ook tegen de klas.
+  - Telegraaf rond 1840 en telefoon 1876 ([telcomhistory](https://www.telcomhistory.org/timeline.html)), e-mail 1971 ([Brown University](https://cs.brown.edu/~mlittman/etc/firsts.html)), eerste sms 3 december 1992 ([Smithsonian](https://www.smithsonianmag.com/innovation/text-messaging-took-over-way-we-talk-180985964/)).
+  - Chat: ICQ, 1996 ([TechCrunch](https://techcrunch.com/2016/11/15/happy-20th-birthday-icq/)). Videobellen thuis: iChat AV, 2003 ([Apple](https://www.apple.com/newsroom/2003/06/23Apple-Introduces-iChat-AV-and-iSight/)).
+  - Digitale camera 1975 ([IEEE Spectrum](https://spectrum.ieee.org/how-the-digital-camera-transformed-our-concept-of-history)), Amazon 1995 en slimme speaker 2014 ([TheStreet](https://www.thestreet.com/investing/stocks/here-s-are-15-of-the-most-important-dates-in-amazon-s-history-14135911)), bol.com 1999 ([bol](https://over.bol.com/en/about-bol/)), Airbnb 2008 ([Wikipedia](https://en.wikipedia.org/wiki/Airbnb)), iPad 2010 ([Wikipedia](https://en.wikipedia.org/wiki/IPad_(1st_generation))).
+- Pull en push, deeleconomie, internet of things en cyberpesten: SLO, Handreiking schoolexamen informatica havo/vwo, geraadpleegd 12 december 2026. Pull of push per uitvinding is een keuze van deze les; de grens is niet scherp.
+- Opdracht 6: wetenschappers zijn het niet eens over wat smartphones met jongeren doen. [Orben en Przybylski (2019)](https://ideas.repec.org/a/nat/nathum/v3y2019i2d10.1038_s41562-018-0506-1.html) vonden een klein verband tussen schermgebruik en welzijn. Jonathan Haidt (2024) ziet een grote invloed; [Odgers](https://internet.psych.wisc.edu/wp-content/uploads/532-Master/532-UnitPages/Unit-11/Odgers_Nature_2024.pdf) zegt dat het bewijs daarvoor ontbreekt. Breng het als een open vraag.

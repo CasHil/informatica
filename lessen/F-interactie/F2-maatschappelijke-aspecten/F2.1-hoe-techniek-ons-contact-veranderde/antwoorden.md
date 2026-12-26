@@ -10,14 +10,14 @@ Goed: brief, telegram, telefoon, sms, chat, videobellen. Alle volgordes zijn een
 
 | Kaart | Snelheid | Bereik | Blijvendheid |
 | --- | --- | --- | --- |
-| 1 Brief | 1 (dagen) | 1 (één huis) | 2 (bij jullie) |
-| 2 Telegram | 2 (minuten tot uren) | 1 (het huis van Sam) | 2 (het papier blijft in huis) |
-| 3 Telefoon | 3 (seconden) | 1 (het huis, niet de persoon) | 1 (niets bewaard) |
-| 4 Sms | 3 | 2 (de persoon, waar hij ook is) | 2 (op beide telefoons) |
-| 5 Chat | 3 | 3 (een groep) | 3 (ook bij het bedrijf, doorsturen kan) |
-| 6 Videobellen | 3 | 3 (meer mensen in één gesprek) | 1 (tenzij iemand opneemt) |
+| Chat | 3 | 3 (een groep) | 3 (ook bij het bedrijf, doorsturen kan) |
+| Telefoon | 3 (seconden) | 1 (het huis, niet de persoon) | 1 (niets bewaard) |
+| Brief | 1 (dagen) | 1 (één huis) | 2 (bij jullie) |
+| Videobellen | 3 | 3 (meer mensen in één gesprek) | 1 (tenzij iemand opneemt) |
+| Sms | 3 | 2 (de persoon, waar hij ook is) | 2 (op beide telefoons) |
+| Telegram | 2 (minuten tot uren) | 1 (het huis van Sam) | 2 (het papier blijft in huis) |
 
-De drie rijen hebben een eigen vorm:
+De drie rijen hebben een eigen vorm (van oud naar nieuw):
 
 - Snelheid: 1, 2, 3, 3, 3, 3. Na de telefoon stijgt hij niet meer.
 - Bereik: 1, 1, 1, 2, 3, 3. Hij groeit pas laat.

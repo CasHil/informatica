@@ -47,7 +47,7 @@ Ik zeg erbij dat ze vandaag eerst zelf kaarten gaan leggen, voordat de vragen ee
 
 # Welk middel kwam als eerste?
 
-Zes middelen: brief, telegram, telefoon, sms, chat en videobellen.
+Zes middelen: chat, telefoon, brief, videobellen, sms en telegram.
 
 Leg de kaarten met je buur van oud naar nieuw. Schrijf de volgorde bij opdracht 1.
 
@@ -122,8 +122,8 @@ clicks: 1
 
 <!--
 UITLEG stap 1, snelheid (0:14 tot 0:16). Eén nieuw idee: snelheid is hoe lang het duurt voor de ander het heeft.
-Vóór de klik vraag ik: "Hoe zag jullie rij snelheid eruit?" Klik: de rij verschijnt. Brief dagen, telegram uren, daarna alles seconden.
-Ik zeg hardop: "De balk groeit twee keer en dan blijft hij staan. Sneller dan seconden kan contact niet worden."
+Vóór de klik vraag ik alleen: "Welke kaart gaf bij jullie ruzie?" Ik bespreek die ene kaart. Klik: de rij verschijnt. Brief dagen, telegram uren, daarna alles seconden.
+Ik zeg hardop: "De balk groeit twee keer en dan blijft hij staan. Hoger dan 3 kan op onze schaal niet."
 Wisbordvraag: "Je stuurt een chatbericht en de ander antwoordt pas na drie uur. Is de snelheid niveau 2 of 3?" (goed: 3; het gaat om wanneer de ander het heeft, niet om het antwoord).
 Wat er niet bij komt: waarom de telefoon live is en sms niet. Dat zit in blijvendheid.
 -->
@@ -154,6 +154,7 @@ clicks: 1
 
 <!--
 UITLEG stap 2, bereik (0:17 tot 0:19). Eén nieuw idee: bereik is wie je kunt bereiken, en met hoeveel mensen tegelijk.
+Vóór de klik vraag ik alleen: "Welke kaart gaf bij jullie ruzie?" Ik bespreek die ene kaart.
 Drie niveaus: een huis (brief, telegram, telefoon: je belde de gang, niet de persoon), een persoon (sms: waar hij ook is), een groep (chat, videobellen).
 Ik zeg hardop: "Bij de telefoon pakt een ouder op. Bij sms ben jij het zelf. Dat is een groot verschil, ook al is de snelheid gelijk."
 Wat er niet bij komt: wat een groep met de omgang doet. Dat komt bij stap 4.
@@ -184,6 +185,7 @@ clicks: 1
 
 <!--
 UITLEG stap 3, blijvendheid (0:20 tot 0:22). Eén nieuw idee: blijvendheid is wat er na afloop over is, en bij wie.
+Vóór de klik vraag ik alleen: "Welke kaart gaf bij jullie ruzie?" Ik bespreek die ene kaart.
 Niveau 1: niets (telefoon, videobellen: live, tenzij iemand opneemt). Niveau 2: bij jullie tweeën (brief, telegram, sms). Niveau 3: ook bij een bedrijf, en doorsturen kan.
 Ik zeg hardop: "Kijk naar de derde rij. Hij gaat omlaag bij de telefoon, omhoog bij chat, weer omlaag bij videobellen. Vragen: waarom?"
 Ik haal het antwoord uit de klas op: bellen gebeurt live, schrijven laat altijd iets achter.
@@ -273,7 +275,7 @@ clicks: 6
 <PullPush />
 
 <!--
-CONTROLE 6 (0:27 tot 0:29), doel 4. Per uitvinding klikken de leerlingen zelf op Market pull of Technology push (bij tweetallen: eerst overleggen, dan klikken); ik klik voor de klas op Volgende. De uitslag met de reden verschijnt direct.
+CONTROLE 6 (0:27 tot 0:29), doel 4. Per uitvinding schrijft iedereen PU of PS op het wisbordje (bij tweetallen eerst overleggen). Ik klik wat de meesten kiezen, en daarna op Volgende. De uitslag met de reden verschijnt direct.
 Verwacht: digitale fotografie (pull), sms (push), internetwinkelen (pull), deeleconomie (pull), tablet (push), slimme speaker (push). De reden telt: zoek in de uitslag naar "was er al een vraag?"
 Wie bij sms "pull" kiest, denkt aan het succes achteraf. Vraag: "Vroeg iemand er vooraf om?" Digitale fotografie is pull, zoals de SLO-handreiking het noemt: mensen wilden al meer foto's maken en ze meteen zien.
 Heeft minder dan 80% het goed, dan zet ik één voorbeeld op het bord (de videobel-boom in 2020: pull, thuisblijven).
@@ -337,7 +339,7 @@ Klik 2: "Bereik. Dit gaat naar Sam, één persoon, waar hij ook is. Niveau 2. St
 Klik 3: "Blijvendheid. Het staat in de app, bij Sam en bij Noor, en bij het bedrijf. Sam kan het morgen nog eens horen. Niveau 3, en anders dan bij de telefoon."
 Klik 4: "Wat is nu nieuw? Het is de stem van de telefoon die bewaard blijft zoals een chat. Sam hoeft er niet bij te zijn."
 Ik zeg erbij: ik stel steeds dezelfde drie vragen, in dezelfde volgorde. Dat doen jullie zo ook.
-Verbinding: het spraakbericht is de stem van kaart 3 (telefoon) met de blijvendheid van kaart 5 (chat). De klas let op: welk cijfer anders is dan bij de telefoon. Na klik 3 legt een leerling uit waarom blijvendheid hier 3 is.
+Verbinding: het spraakbericht is de stem van kaart Telefoon met de blijvendheid van kaart Chat. De klas let op: welk cijfer anders is dan bij de telefoon. Na klik 3 legt een leerling uit waarom blijvendheid hier 3 is.
 -->
 
 ---
