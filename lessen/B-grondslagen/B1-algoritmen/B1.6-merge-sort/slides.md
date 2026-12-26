@@ -90,7 +90,7 @@ clicks: 3
 
 - Twee rijen samenvoegen en vergelijkingen tellen
 - Een rij sorteren met merge sort
-- Voorspellen wat één ronde doet
+- Voorspellen wat één ronde van de lus doet
 
 </Stagger>
 
@@ -219,7 +219,7 @@ Schrijf de twee rijtjes van vier op je wisbordje.
 BEGELEIDE INOEFENING en CONTROLE 3 (0:28 tot 0:34), doel 1 en 2. Het splitsen en het eerste paar doe ik voor op het bord: "14 of 3? 3. Eén vergelijking: 3 14."
 De andere paren en het eerste rijtje van vier in tweetallen. Het tweede rijtje van vier en het samenvoegen tot acht alleen.
 Na de rijtjes van vier klik ik: wisbordjes omhoog. Goed: 3 9 14 21 en 2 7 11 18. Totaal na de laatste ronde: 17 vergelijkingen.
-Klaar? "Zet 1 tot en met 8 zo neer dat merge sort zo weinig mogelijk vergelijkingen doet." Antwoord: 12, bijvoorbeeld met een gesorteerde rij.
+Klaar? "Kan merge sort 1 tot en met 8 ook met minder dan 17 vergelijkingen sorteren? Zoek zo'n volgorde." Verklap het minimum niet: dat is opdracht 5d.
 Wie 3 14 9 21 schrijft, plakt de paren achter elkaar in plaats van samen te voegen.
 Heeft minder dan 80% het goed, dan doen we laag 2 samen op het bord.
 -->
@@ -284,7 +284,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 13 en doen we één ro
 - Havo: opdracht 2a tot en met 2d
 - Vwo: opdracht 2c, 2d, 4a en 4b
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 Klaar? Maak opdracht 5.
 
@@ -294,7 +294,7 @@ Thuis havo: 3. Thuis vwo: 3 en 4c–4e.
 
 <!--
 ZELFSTANDIG WERKEN (0:40 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. Alles op papier.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 5).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan de makkelijkste opdracht van de route.
 Ik loop eerst langs wie bij controle 2 antwoord C koos.
 Huiswerk havo: opdracht 3 (ongeveer 15 minuten). Vwo: opdracht 3 en 4c tot en met 4e (ongeveer 25 minuten).
