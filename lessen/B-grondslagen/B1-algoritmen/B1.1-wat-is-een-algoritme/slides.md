@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Een plan voor elk geval
+# Wat is een algoritme?
 
-Wat is een algoritme?
+Kun jij een kassa leren wisselgeld te geven?
 
 <!--
 VOORAF. Les B1.1, de eerste les van B1. Volgende les: lineair zoeken (B1.2).
@@ -21,8 +21,6 @@ clicks: 1
 ---
 
 # Welke opdracht kan de robot op het raster uitvoeren?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['loop naar de vlag', 'vooruit', 'ga een stukje naar rechts', 'teken een dak']" :goed="1" />
 
@@ -110,9 +108,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beoordelen: noem de eis en een invoer
-- Uitvoeren: vul de spoortabel in
-- Aanwijzen: noem de regel bij elke stap
+- Zeggen of iets een algoritme is
+- Een algoritme uitvoeren met een spoortabel
+- Bij elke stap de regel aanwijzen
 
 </Stagger>
 
@@ -179,6 +177,16 @@ UITLEG stap 2 en VOORDOEN, hardop denken (0:17 tot 0:22). Eén nieuw idee: een a
 Vanaf klik 4 zegt de klas de vragen mee en voorspelt het antwoord voor ik klik. Waarop de klas let: de munt in mijn hand en of hij past. Na klik 8 verklaart een leerling waarom 20 twee keer wordt gegeven.
 Klik 7: na een munt die paste, probeer ik dezelfde munt nog een keer. Daarom kan 20 twee keer.
 Klik 8: stap 2 zorgt dat het algoritme stopt. Zonder die stap stopt het nooit.
+Goed antwoord op "waarom twee keer 20?": na de eerste 20 moet er nog 20 terug, dus 20 past weer.
+Mijn zinnen per klik:
+1: "De invoer is 140 cent. Ik neem de grootste munt, 2 euro."
+2: "Nog 140. 2 euro is 200 cent: past niet. Ik neem de volgende munt, 1 euro."
+3: "Nog 140. 1 euro past. Ik geef hem en trek hem af. Nog 40."
+4: "Nog 40. Ik heb nog steeds 1 euro. Past niet. Volgende: 50 cent."
+5: "Nog 40. 50 cent past niet. Volgende: 20 cent."
+6: "Nog 40. 20 past. Geven. Nog 20."
+7: "Nog 20. Ik houd 20 vast en pak niet meteen de volgende. Past. Nog 0."
+8: "Moet er nog iets terug? Nee, dus ik stop. De uitvoer is 100, 20, 20."
 Daarna: zo komt het in een spoortabel, één regel per klik. Dat is werkblad opdracht 1.
 -->
 
@@ -207,7 +215,7 @@ Werkblad opdracht 1. Eén regel per keer dat je een munt bekijkt.
 
 <Wisselgeld :bedrag="190" stil />
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Schrijf de uitvoer op je wisbordje.
 
@@ -338,11 +346,9 @@ Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien en 
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
 Klaar? Maak opdracht 7.
 
-</div>
+Thuis havo: 4d en 5. Thuis vwo: 4d, 5 en 6.
 
 <Timer :minuten="10" />
 
@@ -356,7 +362,7 @@ Ik loop eerst langs wie bij de wisbordjes twijfelde. Bij opdracht 2: "Kun je dez
 
 ---
 
-# Laat zien wat je meeneemt
+# Laat zien wat je nu kunt
 
 1. Begin bij 50, trek steeds 3 af, stop bij 0. Is dit een algoritme?
 2. Welke munten geeft de kassa bij 160 cent?

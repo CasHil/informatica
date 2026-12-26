@@ -12,7 +12,7 @@ Geef 85 cent terug met zo weinig mogelijk munten. Dat lukt je klas zo, maar daar
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | geen directe voorganger: B1 begint in de tweede helft van leerjaar 4, na D2. De leerlingen hebben heel domein D gehad |
 | **Volgende les** | B1.2 Lineair zoeken: van voor naar achter |
-| **Voorkennis** | het stappenplan van de robot: alleen opdrachten die hij kent, op één manier uit te voeren, van boven naar beneden, `herhaal ... keer` (S.2); `while` en een spoortabel (D1.7); lijsten met een index en `append()` (D1.13); functies met parameters en `return` (D1.10, D1.11); sporen (D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
+| **Voorkennis** | het stappenplan van de robot: alleen opdrachten die hij kent, op één manier uit te voeren, van boven naar beneden, `herhaal ... keer` (S.2); `while` en een spoortabel (D1.7, herhalen met `while`); lijsten met een index en `append()` (D1.13); functies met parameters en `return` (D1.10, D1.11); sporen (D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
 
 ## Leerdoelen
 
@@ -47,7 +47,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 5 minuten, en
 
 ## Voorkennis activeren
 
-**Slide 2, 2 minuten.** Welke opdracht kan de robot van S.2 uitvoeren? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 2 minuten.** Welke opdracht kan de robot van S.2 (de startles over stappenplannen) uitvoeren? Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: B (`vooruit`), een opdracht die hij kent en maar op één manier kan uitvoeren.
 - A (loop naar de vlag): de leerling denkt dat de robot weet waar hij heen moet.
@@ -102,7 +102,7 @@ Zeg erbij: "Wat eruit komt, heet de uitvoer." Vraagt iemand naar 3 cent: "Bij ee
 - "Pseudocode is bijna Python, maar zonder de regels van een taal. Een mens leest het, een computer niet. De pijl betekent 'wordt'."
 - "Een flowchart is een tekening met vaste vormen. Afgerond is begin of einde, scheef is invoer of uitvoer, een rechthoek is een opdracht, een ruit is een vraag."
 
-Klik acht keer: voor 60 cent licht elke stap in alle drie de vormen tegelijk op. Laat de klas vóór elke klik de regel en de vorm aanwijzen. Een leerling legt uit waarom de ruit "munten[i] ≤ bedrag?" bij stap 3 en bij stap 4 oplicht.
+Klik acht keer: voor 60 cent licht elke stap in alle drie de vormen tegelijk op. Laat de klas vóór elke klik de regel en de vorm aanwijzen. Een leerling legt uit waarom de ruit "munten[i] ≤ bedrag?" bij stap 3 en bij stap 4 oplicht. Goed: het is de vraag; ja is stap 3, nee is stap 4.
 
 **Slide 15, 3 minuten.** Vraag bij elke klik: "Welke stap in woorden is dit?" De klas zegt het nummer. Zeg de waarden van `bedrag`, `i` en `munten[i]` hardop, en benoem drie dingen:
 
@@ -122,16 +122,7 @@ Haakt iemand af, ga dan terug naar slide 10.
 2. "Welke munt heb ik in mijn hand?"
 3. "Past hij?"
 
-| Klik | Stap | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "De invoer is 140 cent. Ik neem de grootste munt, 2 euro." |
-| 2 | 4 | "Nog 140. 2 euro is 200 cent: past niet. Ik neem de volgende munt, 1 euro." |
-| 3 | 3 | "Nog 140. 1 euro past. Ik geef hem en trek hem af. Nog 40." |
-| 4 | 4 | "Nog 40. Ik heb nog steeds 1 euro. Past niet. Volgende: 50 cent." |
-| 5 | 4 | "Nog 40. 50 cent past niet. Volgende: 20 cent." |
-| 6 | 3 | "Nog 40. 20 past. Geven. Nog 20." |
-| 7 | 3 | "Nog 20. Ik houd 20 vast en pak niet meteen de volgende. Past. Nog 0." |
-| 8 | 2 | "Moet er nog iets terug? Nee, dus ik stop. De uitvoer is 100, 20, 20." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 4 zegt de klas de drie vragen mee en voorspelt het antwoord. Benoem twee dingen: na een munt die paste, probeer je dezelfde munt opnieuw (klik 7), en stap 2 zorgt dat het algoritme stopt (klik 8). Laat daarna zien hoe dit een spoortabel wordt: één regel per klik, zoals in werkblad opdracht 1.
 
@@ -186,7 +177,9 @@ De slide noemt de route: havo maakt opdracht 2, 3a, 3b, 4a en 4b, vwo opdracht 2
 | 6 | synthese | Munten van 4, 3 en 1 cent; aftrekken in Python | niet | huiswerk |
 | 7 | verdieping | Invoer en uitvoer van een video-app | extra | extra |
 
-Huiswerk: havo opdracht 4d en 5 (ongeveer 20 minuten), vwo opdracht 4d, 5 en 6 (ongeveer 35 minuten). Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 2a. Vraag bij opdracht 2: "Kun je deze stap op twee manieren uitvoeren?"
+Huiswerk: havo opdracht 4d en 5 (ongeveer 20 minuten), vwo opdracht 4d, 5 en 6 (ongeveer 35 minuten). Zonder computer thuis: loop 4d met de hand na en schrijf 6d op papier.
+
+Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 2a. Vraag bij opdracht 2: "Kun je deze stap op twee manieren uitvoeren?"
 
 ## Afsluiting (exit-ticket)
 
@@ -224,7 +217,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %. Heeft minder dan 80% vraag 1 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, kladpapier voor de stappenplannen (slide 5), briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Per tweetal een vel kladpapier (slide 5).
 - Geen computers in de les. Opdracht 4d en 6 zijn huiswerk op de computer, met Python (bijvoorbeeld Thonny).
 - De flowchart op slide 14 gebruikt vier vormen van ISO 5807. Pseudocode heeft geen vaste norm; zeg dat ook tegen de klas.
 - De foutmelding in opdracht 4c, `IndexError: list index out of range`, is in elke versie van Python 3 gelijk. Vanaf 3.11 staan er soms dakjes (`^^^^`) onder de regel.

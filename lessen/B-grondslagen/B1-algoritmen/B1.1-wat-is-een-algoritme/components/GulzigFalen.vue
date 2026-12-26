@@ -102,7 +102,7 @@ const tekst = computed(() => {
       </section>
     </div>
     <p class="gf-oordeel" :class="{ 'is-aan': oordeel }">
-      {{ oordeel ? (g > beste.length ? `Gulzig: ${g} munten. Beste: ${beste.length}. Gulzig verliest.` : 'Gulzig en beste zijn gelijk.') : ' ' }}
+      {{ oordeel ? (g > beste.length ? `Gulzig: ${g} munten. Beste: ${beste.length}. Gulzig geeft er meer.` : 'Gulzig en beste zijn gelijk.') : ' ' }}
     </p>
     <p class="gf-tekst">{{ tekst }}</p>
   </div>
