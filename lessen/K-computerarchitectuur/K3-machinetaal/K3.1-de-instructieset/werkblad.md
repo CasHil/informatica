@@ -1,8 +1,10 @@
-# Werkblad K3.1: De instructieset
+# Werkblad K3.1: De instructieset: wat een processor kan
 
 Naam: ............................................  Klas: ..............
 
-Je werkt met de machine van de vorige lessen: een accumulator A, een teller en nu twintig cellen (0 tot en met 19). De instructiekaart staat achteraan dit werkblad. De **instructieset** is de lijst van alle instructies die de machine kent.
+**Dit leer je.** Je leest en schrijft programma's zoals een processor ze ziet.
+
+Je werkt met de machine van de vorige lessen: een accumulator A, een teller en nu twintig cellen (0 tot en met 19). `LAAD 8` zet de inhoud van cel 8 in A, `TEL 9` telt cel 9 erbij en `BEWAAR 11` zet A in cel 11.
 
 ## Opdracht 1: wat betekent elk getal?
 
@@ -17,7 +19,7 @@ Werk samen met je buur. In het geheugen staan geen woorden, alleen getallen. Hie
 | 4 | `TOON 11` | 911 |
 | 5 | `STOP` | 0 |
 
-**a.** Welk deel van een getal zegt welke instructie het is? En welk deel zegt welke cel?
+**a.** Schrijf op welk deel van een getal zegt welke instructie het is, en welk deel welke cel.
 
 .................................................................................................
 
@@ -35,9 +37,7 @@ Werk samen met je buur. In het geheugen staan geen woorden, alleen getallen. Hie
 
 ## Opdracht 2: zet om met de instructiekaart
 
-Een instructie heeft twee delen: de **opcode** (het eerste cijfer: welke instructie) en de **operand** (de laatste twee cijfers: een celnummer, of bij `#` het getal zelf).
-
-Vul de lege vakjes in.
+Gebruik de instructiekaart achteraan. Vul de lege vakjes in.
 
 | | woorden | getal |
 | --- | --- | --- |
@@ -114,11 +114,13 @@ Een andere chip heeft een extra instructie `MAAL n`: A wordt A × de inhoud van 
 
 ## Opdracht 6: 10 × x in minder stappen (extra)
 
-Schrijf een programma van hoogstens 10 instructies voor 10 × x. x staat in cel 12, het antwoord komt in cel 13, en het programma laat het zien en stopt. Bewaar tussenresultaten (2x, 4x, 8x) in cel 14 en 15.
+Schrijf een programma van hoogstens 10 instructies voor 10 × x. x staat in cel 12, het antwoord komt in cel 13, en het programma laat het zien en stopt. Cel 14 en 15 mag je gebruiken.
 
 .................................................................................................
 
 ## De instructiekaart
+
+De **instructieset** is de lijst van alle instructies die de machine kent. Een instructie heeft twee delen: de **opcode** (het eerste cijfer: welke instructie) en de **operand** (de laatste twee cijfers: een celnummer, of bij `#` het getal zelf).
 
 | getal | instructie | wat gebeurt er |
 | --- | --- | --- |
@@ -134,3 +136,19 @@ Schrijf een programma van hoogstens 10 instructies voor 10 × x. x staat in cel 
 | 9nn | `TOON n` | de inhoud van cel n komt op het scherm |
 
 nn is een celnummer en ww een getal, allebei met twee cijfers (03, 12). Een lege cel bevat 0, en dat is `STOP`.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Vergelijk `LAAD 8` met 108. Welke cijfers herken je?
+- **Opdracht 1, hint 2.** `TEL 9` is 209. De 09 hoort bij cel 9. Wat blijft er over?
+- **Opdracht 2, hint 1.** Staat er een `#`? Kijk dan bij de regels met `#` op de kaart.
+- **Opdracht 2, hint 2.** Bij a: `LAAD #` is 6. Schrijf daarna 12 erachter.
+- **Opdracht 3, hint 1.** Neem eerst het eerste cijfer. Welke instructie hoort daarbij?
+- **Opdracht 3, hint 2.** Stap 1: 110 is `LAAD 10`. Wat zit er in cel 10?
+- **Opdracht 4, hint 1.** Hoe vaak heb je x nodig? Wat doet `LAAD` al?
+- **Opdracht 4, hint 2.** De eerste instructie is `LAAD 12`.
+- **Opdracht 5, hint 1.** Met `MAAL` heb je geen rij `TEL` meer nodig. Wat moet eerst in A?
+- **Opdracht 6, hint 1.** Met `BEWAAR` en `TEL` maak je iets twee keer zo groot.
+- **Opdracht 6, hint 2.** Begin met `LAAD 12`, `TEL 12`, `BEWAAR 14`. Nu staat 2x in cel 14.

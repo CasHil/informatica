@@ -1,4 +1,4 @@
-# Antwoorden K2.4: Van optelsom tot rekeneenheid
+# Antwoorden K2.4: De rekeneenheid: hoe een processor rekent
 
 ## Opdracht 1
 
@@ -133,6 +133,10 @@ Er is geen vijfde bit: de overdracht uit kolom 4 is 0.
 18 is 10010, de laatste vier bits zijn 0010. 4 min 6 is -2, de laatste vier bits zijn 1110 (14). 6 min 6 is 0, dus de vlag is 1.
 
 **b.** (I) `& 0b1111` houdt van -2 de laatste vier bits over: 1110. Lees je die als gewoon getal, dan is het 14. Lees je ze als getal met min-teken (C4.3), dan is het -2. De bits zijn hetzelfde; het hangt ervan af hoe je ze leest.
+
+**c.** (I) Code 01 (AFTREK) met A = 1111 en B = 0101: 1111 min 0101 = 1010. Elk bit is omgedraaid, want van een 1 haal je 0 of 1 af en leen je nooit.
+
+**d.** (I) Reken eerst A OR B (code 11) en A AND B (code 10). Trek daarna de tweede van de eerste af (code 01). Voor 0110 en 0011: 0111 min 0010 = 0101, en dat is 0110 XOR 0011. Nagerekend voor alle 256 paren.
 
 ## Exit-ticket
 
