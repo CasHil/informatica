@@ -3,7 +3,7 @@
     "component": "Gevoeligheid",
     "slug": "gevoeligheid-van-een-model",
     "titel": "Gevoeligheid van een model",
-    "intro": "Algen groeien in een vijver tot die vol zit. De dikke lijn is het model: 10 algen aan het begin, groei 0,5 per dag, plaats voor 1000 algen. Klik op **Volgende**: steeds wordt één instelling 10% hoger, en je ziet hoeveel de uitkomst na 12 dagen verandert.",
+    "intro": "Welke instelling verandert de uitkomst het meest? Het model telt algen in een vijver. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Gevoeligheid",
@@ -76,7 +76,7 @@
     "component": "Band",
     "slug": "onzekerheid-als-band",
     "titel": "Onzekerheid als band",
-    "intro": "Algen groeien in een vijver (begin 10, plaats voor 1000). De groei is ongeveer 0,5 per dag, maar kan ook 0,45 of 0,55 zijn. Klik op **Volgende**: je ziet de lijn bij de laagste groei, bij de hoogste groei en de band ertussen.",
+    "intro": "Hoe zeker is het aantal algen eigenlijk? De groei ligt tussen 0,45 en 0,55. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Bereik",

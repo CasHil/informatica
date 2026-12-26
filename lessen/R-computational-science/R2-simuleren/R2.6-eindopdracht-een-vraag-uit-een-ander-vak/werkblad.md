@@ -1,7 +1,9 @@
-# Werkblad R2.6: Eindopdracht: een vraag uit een ander vak
+# Werkblad R2.6: Eindopdracht: een vraag beantwoorden met je model
 
 Naam: ............................................  Klas: ..............
 Mijn model (A tot F): ........   Partner: ............................
+
+**Dit leer je.** Je stelt een vraag aan je eigen model en beantwoordt die met een eerlijke proef.
 
 Houd je werkblad van R2.5 erbij (modelkaart, handrekening, logboek). Het model heb je samen met je partner gebouwd. De vraag, de proeven, de conclusie en het verslag maak je alleen.
 
@@ -22,6 +24,8 @@ Afgetekend door: ........................  Datum: ..........
 
 a. Schrijf je vraag op.
 
+Neem niet de vraag uit de les (konijnen en de plaats, sparen en de inleg).
+
 Vraag: ..................................................................................
 
 b. Vul het proefplan in.
@@ -33,13 +37,29 @@ b. Vul het proefplan in.
 | Ik meet (één getal dat het model uitrekent) | |
 | Herhaling (zonder toeval: één run; met toeval: minstens 20 runs, vwo 50) | |
 
-c. Kan je model deze vraag beantwoorden zonder dat je er iets aan toevoegt? Zo niet, maak je vraag kleiner.
+c. Controleer of je model de vraag kan beantwoorden zonder iets nieuws. Zo niet, maak je vraag kleiner.
 
-d. Laat mijlpaal 3 aftekenen. Afgetekend: ........ (paraaf docent)
+d. Laat je buur mijlpaal 3 controleren: één getal om te meten, één instelling die verandert, wat gelijk blijft en hoe vaak je draait. Paraaf buur: ........
 
 ## Opdracht 3: doe de proef
 
 Draai het model voor elke waarde die je verandert en zet de uitkomsten in de tabel. Heb je meer waarden, maak de tabel dan breder.
+
+> **Model met toeval? Zo draai je het 20 keer.**
+>
+> ```python
+> uitkomsten = []
+> totaal = 0
+> for seed in range(1, 21):
+>     random.seed(seed)
+>     # zet hier je hele model, vier spaties ingesprongen
+>     uitkomsten.append(gemeten)   # het getal dat je meet
+>     totaal = totaal + gemeten
+> print(uitkomsten)
+> print(totaal / 20)
+> ```
+>
+> Haal een eigen regel `random.seed(1)` uit je model weg, anders krijg je 20 keer hetzelfde. Lees de kleinste en de grootste af uit de lijst.
 
 | waarde van ........................ | | | | |
 | --- | --- | --- | --- | --- |
@@ -60,7 +80,7 @@ a. Schrijf je conclusie in één of twee zinnen. Vwo: noem ook één aanname van
 
 ...............................................................................................
 
-b. Laat mijlpaal 4 aftekenen. Afgetekend: ........ (paraaf docent)
+b. Laat je buur mijlpaal 4 controleren: staat er "in dit model", staan er getallen, staan de voorwaarden erbij? Paraaf buur: ........
 
 ## Opdracht 6: schrijf het verslag (mijlpaal 5)
 
@@ -110,3 +130,23 @@ Je krijgt alleen een cijfer als je het verslag hebt ingeleverd en het gesprek he
 | Verslag schrijven (havo ongeveer 45 minuten, vwo ongeveer 60) | thuis | |
 | Verslag inleveren | ................ | |
 | Gesprek | ................ | |
+
+## Opdracht 7: waar houdt je conclusie op? (extra)
+
+Bestaat er een waarde waarbij je conclusie niet meer klopt? Voorspel eerst, probeer het dan en leg uit wat je ziet.
+
+..........................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 2, hint 1.** Kies eerst wat je wilt meten: een tijd, een aantal of een hoogste waarde?
+- **Opdracht 2, hint 2.** Kijk op je modelkaart. Over welke instelling ben je nieuwsgierig?
+- **Opdracht 2, hint 3.** Vul in: "Na hoeveel ... is ... bij ...?"
+- **Opdracht 3, hint 1.** Verander in je programma alleen die ene waarde. Draai en schrijf de uitkomst op.
+- **Opdracht 3, hint 2.** Zoek je het eerste moment? Zet een `if` in de lus die print als het zover is.
+- **Opdracht 5, hint 1.** Lees het kader. Welk van de drie delen mist je zin nog?
+- **Opdracht 5, hint 2.** Zet na je getallen tussen haakjes wat gelijk bleef.
+- **Opdracht 6, hint 1.** Leg je twee werkbladen en je logboek naast de zes delen. Wat heb je al?
+- **Opdracht 7, hint 1.** Probeer een veel grotere of veel kleinere waarde dan in je tabel.
