@@ -12,7 +12,7 @@ layout: cover
 Zes formules. Doen ze allemaal iets anders?
 
 <!--
-Les K1.2. Vorige les: K1.1 (AND, OR, NOT en tabellen met twee variabelen). Volgende les: K2.1 (van formule naar poort).
+Les K1.2. Vorige les: K1.1 (AND, OR, NOT en tabellen met twee variabelen). Volgende les: K2.1 (logische poorten, een formule als schakeling).
 Klaarleggen: wisbordjes en stiften, werkblad K1.2 (één per leerling, met regelkaart), briefjes voor het exit-ticket. Het werkblad deel ik pas uit bij slide 3.
 -->
 
