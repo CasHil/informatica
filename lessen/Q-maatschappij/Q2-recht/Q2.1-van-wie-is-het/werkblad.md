@@ -28,15 +28,17 @@ Licentie: ............................................
 
 ## Opdracht 2: beslis of het mag
 
-Beantwoord bij elke situatie de drie vragen. Schrijf als uitkomst: mag, mag niet of mag met voorwaarde. Rij e en f: vwo in de les, havo als huiswerk. Tip bij e: lees de MIT-licentie (opensource.org/license/mit, of op papier van je docent). Tip bij f: maak je iets als onderdeel van je baan, dan is je werkgever meestal de maker.
+Beantwoord bij elke situatie de drie vragen. Schrijf als uitkomst: mag, mag niet of mag met voorwaarde. Rij e en f: vwo in de les, havo als huiswerk. Tip bij f: maak je iets in loondienst, dan heeft meestal je werkgever het auteursrecht, niet jij.
+
+> **Uit de MIT-licentie, vertaald (voor rij e en opdracht 4).** Iedereen mag de software gratis gebruiken, kopiëren, aanpassen, verspreiden en verkopen. Voorwaarde: de copyrightregel en deze tekst staan in elke kopie.
 
 | | Situatie | Van wie? | Toestemming? | Uitzondering? | Uitkomst |
 | --- | --- | --- | --- | --- | --- |
-| a | Noor zet een afbeelding uit een zoekmachine op haar Instagram, zonder te vragen | | | | |
+| a | Noor zet een afbeelding uit een zoekmachine op haar Instagram, zonder te vragen. Ze heeft 40 volgers en verdient er niets aan. | | | | |
 | b | Daan gebruikt een foto met CC BY-SA 4.0 in zijn schoolpresentatie, met vermelding | | | | |
 | c | Yara citeert in haar verslag een hoofdstuk van tien pagina's uit een boek, met bron | | | | |
 | d | Daan scant drie pagina's uit een schoolboek om te oefenen en mailt de scan naar zijn hele klas | | | | |
-| e | Yara gebruikt in haar app een bibliotheek met de MIT-licentie en verkoopt de app | | | | |
+| e | Yara gebruikt in haar app een bibliotheek (een pakket code van iemand anders) met de MIT-licentie en verkoopt de app | | | | |
 | f | Sam werkt bij een ontwerpbureau en maakt daar in zijn werktijd een logo | | | | |
 
 ## Opdracht 3: kies een licentie
@@ -61,7 +63,7 @@ Havo: maak deze opdracht als je klaar bent.
 
 Je vindt een kleine bibliotheek met een LICENSE-bestand (een tekstbestand bij de code met wat je mag): de MIT-licentie. Je wilt hem in je eigen programma gebruiken.
 
-**a.** Wat mag je met de code doen?
+**a.** Je wilt de code aanpassen en je programma verkopen. Mag dat?
 
 ................................................................
 
@@ -69,7 +71,7 @@ Je vindt een kleine bibliotheek met een LICENSE-bestand (een tekstbestand bij de
 
 ................................................................
 
-**c.** Wat moet je bij de MIT-licentie meeleveren? Lees daarvoor de tekst van de licentie.
+**c.** Je vriend krijgt een kopie van je programma. Wat moet erbij zitten?
 
 ................................................................
 

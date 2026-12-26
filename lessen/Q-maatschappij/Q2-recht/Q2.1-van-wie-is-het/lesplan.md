@@ -89,7 +89,7 @@ Vraag daarna, met een naamstokje: "Wat is het verschil tussen een bedoeld effect
 | 4 | "CC BY-NC-ND. ND betekent no derivatives: niet aanpassen. Delen mag, zoals het is en niet voor geld." |
 | 5 | "CC0. De maker geeft alle rechten op. Je hoeft de maker niet eens te noemen." |
 
-Slotzin: "Ik lees elke letter als een voorwaarde." Laat na klik 3 een leerling uitleggen waarom reclame bij NC niet mag.
+Slotzin: "Ik lees elke letter als een voorwaarde." Laat na klik 3 een leerling uitleggen waarom reclame bij NC niet mag. Vraag dan ook: "Mag je er T-shirts mee verkopen?" (nee)
 
 **Slide 15, 2 minuten.** De vermelding bij een foto met CC BY, één klik per regel: "Eerst de titel, tussen aanhalingstekens. Dan de maker: zonder naam kan niemand die vinden. Dan de bron: waar heb ik het gevonden? Tot slot de licentie: zo ziet de lezer dat het mag." Dit is de manier die Creative Commons aanraadt (TASL in het Engels).
 
@@ -169,7 +169,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … % (niet aanpassen … %), vraag 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 16: eerder verklapt het de ontdekking. De hints staan achteraan.
-- Een paar prints van de MIT-licentie (opensource.org/license/mit) voor opdracht 2e en 4.
+- De voorwaarde van de MIT-licentie staat vertaald op het werkblad (bron: Open Source Initiative, https://opensource.org/license/mit).
 - Wie thuis geen computer heeft, maakt opdracht 5 op school.
 - Wisbordjes en stiften, losse blaadjes voor slide 4 (doel 1: eerst zelf voorspellen wat mag), briefjes voor het exit-ticket.
 - Slide 5 (dient doel 1) en slide 11 (dient doel 2) zijn animaties. Bedien ze in het venster dat de klas ziet.

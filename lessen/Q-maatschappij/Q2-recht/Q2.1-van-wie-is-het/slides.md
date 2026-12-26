@@ -14,6 +14,7 @@ Van wie is het?
 <!--
 Les Q2.1. Vorige les: Q1.4 (voorspellen). Volgende les: Q2.2 (computercriminaliteit en aansprakelijkheid). Q2.2 pakt "toestemming" van deze les weer op.
 Klaarleggen: wisbordjes en stiften, losse blaadjes, werkblad Q2.1 (één per leerling), exit-tickets.
+Deel het werkblad pas uit bij slide 16: het kader bovenaan verklapt de drie vragen die de klas eerst zelf vindt.
 Dit is geen juridisch advies. Het is uitleg van de hoofdregels in de Auteurswet en de Creative Commons-licenties. Bronnen staan in het lesplan onder Materiaal.
 -->
 
@@ -60,7 +61,7 @@ layout: default
 
 - A: Noors tekening op andermans site
 - B: Twee zinnen uit de krant, met bron
-- C: Programma van internet in je app
+- C: Programma zonder licentie in je app
 - D: Een foto met CC BY, naam erbij
 
 Schrijf per letter: mag, mag niet of hangt ervan af.
@@ -175,7 +176,7 @@ clicks: 5
 
 <!--
 VOORDOEN, hardop denken (0:16 tot 0:21). Ik klik één keer per rij. Voordat ik klik, voorspelt de klas de rij.
-De klas let op welke letter de rij verandert. Een leerling verklaart na klik 3 waarom reclame bij NC niet mag. Bij klik 0 zeg ik: "Geen licentie. Ik mag niets zonder te vragen. Alles nee."
+De klas let op welke letter de rij verandert. Een leerling verklaart na klik 3 waarom reclame bij NC niet mag. Ook na klik 3 vraag ik: "Mag je er T-shirts mee verkopen?" (nee, dat is voor geld) Bij klik 0 zeg ik: "Geen licentie. Ik mag niets zonder te vragen. Alles nee."
 Klik 1, CC BY: "BY staat voor by, door: noem de maker. Dat is de enige voorwaarde. Delen mag, aanpassen mag, verkopen mag."
 Klik 2, CC BY-SA: "Hetzelfde, maar SA is share alike. Als ik de foto aanpas, moet mijn versie weer onder dezelfde licentie."
 Klik 3, CC BY-NC: "NC is non commercial: niet voor geld. Verkopen mag niet. Aanpassen en delen mag wel."

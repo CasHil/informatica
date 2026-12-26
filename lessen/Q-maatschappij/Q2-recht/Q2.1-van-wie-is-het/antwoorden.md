@@ -35,6 +35,7 @@ Dit is uitleg van hoofdregels, geen juridisch advies.
 Veelgemaakte fouten:
 
 - Bij a: "mag omdat het online staat" of "mag met vermelding". Een vermelding is een voorwaarde, geen toestemming.
+- Bij a: "mag, want ze verdient er niets aan" of "bijna niemand ziet het". Weinig kijkers of geen winst is geen toestemming en geen uitzondering.
 - Bij c: "mag met bron". Een citaat moet kort zijn en in verband met je eigen betoog staan.
 - Bij d: de hele situatie als "mag" of als "mag niet" beoordelen; er zijn twee handelingen.
 
@@ -50,11 +51,11 @@ Bij c eist artikel 15a Auteurswet dat het citaat naar de regels van het maatscha
 
 ## Opdracht 4
 
-**a.** (T1) Met de MIT-licentie mag je de code gebruiken, aanpassen, delen en zelfs verkopen.
+**a.** (T1) Ja. Met de MIT-licentie mag je de code aanpassen en verkopen, als de copyrightregel en de licentietekst in elke kopie staan.
 
 **b.** (T1) Zonder licentie zijn alle rechten voorbehouden: je mag de code niet kopiëren of gebruiken zonder toestemming. Vraag de maker om toestemming of om een licentie, of schrijf de code zelf zonder te kopiëren.
 
-**c.** (T1) De tekst van de licentie en de melding van de maker (copyrightregel) in alle kopieën van het programma.
+**c.** (T1) De tekst van de licentie en de melding van de maker (copyrightregel).
 
 De MIT-voorwaarde: de copyrightmelding en de toestemmingstekst moeten in alle kopieën of grote delen staan. Bron: Open Source Initiative, The MIT License (opensource.org/license/mit).
 
