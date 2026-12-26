@@ -156,7 +156,7 @@ print(totaal, "seconden")
 print(totaal // 60, "minuten en", totaal % 60, "seconden")
 ```
 
-Met de vier nummers van opdracht 2: `770 seconden` en `12 minuten en 50 seconden`. Wie bij c een nummer heeft toegevoegd, krijgt een hoger totaal.
+Met de vier nummers van opdracht 3: `770 seconden` en `12 minuten en 50 seconden`. Wie bij c een nummer heeft toegevoegd, krijgt een hoger totaal.
 
 **e.** (T2)
 

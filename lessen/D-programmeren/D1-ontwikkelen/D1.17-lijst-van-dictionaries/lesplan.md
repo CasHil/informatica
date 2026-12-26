@@ -74,7 +74,7 @@ Vraag daarna: "Wat beschrijft deze dictionary?" Eén speler; de sleutels zijn zi
 3. Slide 4: "Eén kaart heeft drie gegevens met elk een naam. Welke structuur ken je daarvoor?" Een dictionary. Klik. "Nu heb je er vier, of dertig?" Een lijst. Klik. Wijs de rechte haken, de accolades en de komma's tussen de kaarten aan. Zeg: "Tussen de haken mag je op een nieuwe regel verdergaan."
 4. Slide 5: een lijst van kaarten, elke kaart een dictionary. Er is geen nieuwe structuur; nieuw is dat je ze in elkaar zet.
 
-**Verbinding:** de drie vragen van opdracht 1 komen terug: vraag a op slide 7, vraag b op slide 9 en vraag c bij opdracht 2c. Op slide 7 zet je de index van D1.13 en de sleutel van D1.16 achter elkaar.
+**Verbinding:** de drie vragen van opdracht 1 komen terug: vraag a op slide 7, vraag b op slide 9 en vraag c bij opdracht 2c. Op slide 7 zet je de index van D1.13 (lijsten) en de sleutel van D1.16 (dictionaries) achter elkaar.
 
 ## Voordoen (hardop denken)
 
@@ -82,39 +82,19 @@ Op slide 7, 9 en 11 staat de lijst als rij kaarten, met de index boven elke kaar
 
 **Slide 7, 5 minuten: eerst de kaart, dan de sleutel.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "`leerlingen[1]["cijfer"]`: twee paar haken. Wat komt er op het scherm? Schrijf het op." |
-| 1 | "Ik lees van links naar rechts. `leerlingen[1]` is de kaart op index 1: de hele kaart van Noor." |
-| 2 | "Op die kaart zoek ik de sleutel cijfer, precies zoals vorige les." |
-| 3 | "Daar staat 8.0. Eerst de kaart, dan de sleutel." |
-| 4 | "`leerlingen[3]["naam"]`. Welke kaart? Welke sleutel?" De klas zegt het. |
-| 5 | "Index 3, de sleutel naam: Yara." |
+De zinnen per klik staan in de notities.
 
 Vraag daarna: "Hoe vraag je het cijfer op de derde kaart op?" `leerlingen[2]["cijfer"]`.
 
 **Slide 9, 5 minuten: de lus.** De lus print de namen van iedereen in 4B. Je vaste zinnen per ronde: "Welke kaart heb ik nu?" en "Wat staat er bij klas?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Wie zitten er in 4B? Dat zocht je net met de hand. Wat print de lus?" |
-| 1 | "De lus pakt het eerste element: een hele kaart. `leerling` is nu de kaart van Sam. Ik heb geen index nodig." |
-| 2 | "Wat staat er bij klas? 4A. Dat is geen 4B, dus ik sla het blok over." |
-| 3 tot 5 | "De volgende kaart: Noor. Klas 4B. Ja, dus ik print van deze kaart de naam: Noor." |
-| 6 tot 10 | De kaarten van Daan en Yara. De klas zegt de zinnen, jij klikt. |
-| 11 | "De kaarten zijn op. Twee namen, zoals jullie met de hand vonden." |
+De zinnen per klik staan in de notities.
 
 Wijs daarna de namen aan: "`leerlingen` met een n is de lijst, `leerling` is één kaart. `leerlingen["klas"]` vraagt de lijst om een sleutel, en een lijst heeft alleen indexen."
 
 **Slide 11, 3 minuten: veranderen en toevoegen.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "`leerlingen[2]["cijfer"] = 6.0`. Daan heeft een herkansing gemaakt. Wat verandert er?" |
-| 1 en 2 | "Welke kaart? Index 2, Daan. Welke sleutel? cijfer. Die waarde wordt 6.0, alleen op deze kaart." |
-| 3 | "Tess komt erbij. Ik maak een losse kaart met dezelfde drie sleutels, precies zo gespeld." |
-| 4 | "`append` zet de kaart achteraan de lijst, op index 4. `append` is van de lijst." |
-| 5 | "`len` telt de kaarten: vijf. Niet vijftien gegevens." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -166,7 +146,7 @@ De slide zegt het al: havo maakt opdracht 3, dan 4a en 4b; vwo maakt opdracht 4a
 | 6 | verdieping | Is de lusvariabele een kopie? | overslaan | huiswerk |
 | 7 | synthese | Een zoekfunctie die een kaart teruggeeft | extra | extra |
 
-Huiswerk havo is ongeveer 20 minuten, vwo ongeveer 30 minuten, allebei op de computer. Zet de lijst `nummers` vooraf klaar als bestand `nummers.py`; anders kost overtypen drie minuten. Wie bij moment 5 of 7 fout had, maakt eerst met jou havo 3a of vwo 4a.
+Huiswerk havo: opdracht 4c tot en met 4f, ongeveer 20 minuten. Huiswerk vwo: opdracht 4d tot en met 4f, 5c tot en met 5e en 6, ongeveer 30 minuten. Wie thuis geen computer heeft, schrijft de code op papier en test die de volgende les. Zet de lijst `nummers` vooraf klaar als bestand `nummers.py`; anders kost overtypen drie minuten. Wie bij moment 5 of 7 fout had, maakt eerst met jou havo 3a of vwo 4a.
 
 Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 3 en 4a) of "Hoe controleer je dat?" (4b en 5). Wat je vaak ziet:
 
@@ -183,7 +163,7 @@ Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 3 en 4a) of "Ho
 3. Geef het eerste dier de leeftijd 5. (doel 3, antwoord `dieren[0]["leeftijd"] = 5`)
 4. Wat snap je nog niet?
 
-Na de les: vraag 1 goed … %. Vraag 2: goede lus … %, `dieren["naam"]` … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, loop dan in D1.18 bij het zelfstandig werken eerst langs die leerlingen.
+Na de les: vraag 1 goed … %. Vraag 2: goede lus … %, `dieren["naam"]` … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, loop dan in D1.18 (bestanden) bij het zelfstandig werken eerst langs die leerlingen.
 
 **Slide 16.** Vooruitblik: de kaart van Tess is weg zodra het programma stopt. Waar blijven je gegevens?
 
@@ -211,8 +191,8 @@ Na de les: vraag 1 goed … %. Vraag 2: goede lus … %, `dieren["naam"]` … %.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1, 2, 3 en 5a zijn op papier.
+- De [dia's](slides.md), en per leerling één [werkblad](werkblad.md).
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Voor de beurten: naamstokjes.
+- Per leerling een computer met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1, 2, 3 en 5a zijn op papier.
 - Het bestand `nummers.py` met de lijst van opdracht 3 op het werkblad, klaargezet waar leerlingen hun werk ophalen.
 - De foutmeldingen in deze les zijn die van Python 3.11 en nieuwer. De laatste regel is in oudere versies gelijk; vanaf 3.11 staat er een extra regel met `~` en `^` onder het stuk code waar het misging.
