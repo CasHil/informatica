@@ -7,9 +7,9 @@ info: Informatica havo/vwo, eindproject kern (P).
 layout: cover
 ---
 
-# Kijk terug op wat je maakte
+# Eindproject 12: terugkijken op je project
 
-Wat deed het met mensen?
+Wat doet jouw product eigenlijk met mensen?
 
 <!--
 Les P.12, de laatste les van het eindproject. Vorige les: P.11 Eindproject 11: presenteren en opleveren. Hierna gaat het eindproject naar het nakijken.
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Wie is een belanghebbende?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Wie het product maakt', 'Wie iets wint of verliest door een keuze', 'Wie het product koopt', 'Wie de wet maakt']" :goed="1" />
 
@@ -83,9 +81,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opschrijven: wie wint, wie verliest
-- Terugkijken: drie echte momenten beschrijven
-- Afwegen: twee kanten en een keuze
+- Opschrijven wie wint en wie verliest
+- Terugkijken met dingen die echt gebeurden
+- Een keuze van twee kanten bekijken
 
 </Stagger>
 
@@ -100,7 +98,7 @@ Waarom dit ertoe doet: wie later iets bouwt dat andere mensen gebruiken, moet ku
 clicks: 4
 ---
 
-# Vier vragen om te zien wie wint
+# Vier vragen over je eigen product
 
 <Stagger :at="1">
 
@@ -211,6 +209,8 @@ clicks: 3
 
 </Stagger>
 
+Een lens is een manier van kijken.
+
 <!--
 UITLEG stap 3 (0:23 tot 0:25). Eén nieuw idee, bekend uit F3.3: dezelfde keuze kun je met drie vragen bekijken. Voorbeeld: Pauzehap wil alleen nog bestellen via de app toestaan.
 Klik 1, gevolgen: de rij is korter, maar wie geen telefoon heeft, wacht langer.
@@ -249,6 +249,8 @@ clicks: 4
 
 </Stagger>
 
+Vooral voor vwo: opdracht 6.
+
 <!--
 UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee voor vwo (havo luistert mee): je product en je test passen in een vakgebied. Jullie test hoort bij mens-computerinteractie, het vak dat onderzoekt hoe mensen computers gebruiken.
 1: de vierde regel van de contextkaart uit P.1: welk vak speelt hier een rol, en welke vraag zou een onderzoeker stellen? Bij Kluslijst: verdelen gezinnen klussen eerlijker met een gedeelde lijst?
@@ -259,16 +261,17 @@ Havo: bij je terugblik schrijf je alleen op wat het product voor de gebruiker do
 
 ---
 
-# Groep: wie wint, wie verliest, wat zei de gebruiker?
+# Kijk met je groep naar je product
 
 - Opdracht 2: lees wat de gebruiker zei
 - Opdracht 3: vul de tabel in
 - Kies één maatregel tegen het grootste verlies
+- Vast? Eerst je groep, dan ik
 
 <Timer :minuten="6" />
 
 <!--
-PRACTICUM, GROEP (0:28 tot 0:34). Begin pas als controle 1 en 2 goed gingen. Werkblad opdracht 2 en 3. Ik zeg de zes punten, ze gelden ook voor de terugblik: wat (opdracht 2 en 3, daarna 4; vwo ook 5 en 6), hoe (het groepsdeel samen, de terugblik alleen, de eerste twee minuten van de terugblik zonder hulp), hoe lang (de timer), hulp (eerst een groepsgenoot, dan ik), het werk (de terugblik lever je in, ik kijk hem na met het raamwerk van P.1) en klaar (vwo met opdracht 5 en 6, havo de bekende gebreken in de README nalopen).
+PRACTICUM, GROEP (0:28 tot 0:34). Begin pas als controle 1 en 2 goed gingen. Werkblad opdracht 2 en 3. Ik zeg de zes punten, ze gelden ook voor de terugblik: wat (opdracht 2 en 3, daarna 4; vwo ook 5 en 6), hoe (het groepsdeel samen, de terugblik alleen, de eerste twee minuten van de terugblik zonder hulp), hoe lang (de timer), hulp (eerst een groepsgenoot, dan ik), het werk (de terugblik lever je in, ik kijk hem na met het raamwerk van P.1) en klaar (vwo met opdracht 5, 6 en 7, havo met opdracht 7).
 Richttijd: twee minuten de reactie van de gebruiker (of de testers uit P.10) lezen, drie minuten de tabel met de vier vragen, één minuut één maatregel kiezen.
 Ik loop langs de groepen: staat er iemand in de tabel die het product niet gebruikt? Staat er wat het product bewaart? Is de maatregel iets wat de groep echt kan doen (en past in een paar minuten)?
 Heeft een groep geen reactie van de gebruiker, dan volstaan de uitspraken van de testers uit P.10, en dat zeggen ze in de terugblik.
@@ -278,10 +281,12 @@ Heeft een groep geen reactie van de gebruiker, dan volstaan de uitspraken van de
 
 # Schrijf nu je eigen terugblik
 
-- Opdracht 4: product, proces, samenwerking
-- Bij elk onderdeel een moment
-- De ethische vraag van twee kanten
-- Klaar? Vwo: opdracht 5 en 6
+- Opdracht 4a tot en met c: momenten
+- Opdracht 4d: voor en tegen
+- Eerste twee minuten: geen hulp
+- Klaar? Havo: 7. Vwo: 5, 6, 7
+
+Thuis: afmaken en je groepsgenoten beoordelen.
 
 <Timer :minuten="13" />
 
@@ -298,7 +303,7 @@ Wie niet klaar is, maakt af als huiswerk.
 
 1. Wie verliest zonder het te gebruiken, en welke maatregel?
 2. Maak van "beter plannen" een moment
-3. Vwo: wat mag je niet zeggen over je test? Havo: welke kant van de ethische vraag zag je eerst niet?
+3. Vwo: wat bewijst je test niet? Havo: welke kant zag je eerst niet?
 
 <!--
 EXIT-TICKET (0:47 tot 0:50). Na de les noteer ik per antwoord het percentage. Er is geen volgende les. Hebben minder dan 80% vraag 2 goed, dan schrijf ik bij het nakijken bij elke algemene zin "Wanneer was dat, en wat deed je toen?". Iedereen werkt alleen, op een briefje met naam, en levert het in bij de deur, samen met de terugblik als die af is.

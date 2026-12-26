@@ -4,6 +4,8 @@ Naam: ............................................  Klas: ..............  Groep:
 
 Product van de groep: ......................................................
 
+**Dit leer je.** Je kijkt wie beter of slechter wordt van jullie product en wat je anders gaat doen.
+
 ## Opdracht 1: wie wint en wie verliest door Pauzehap?
 
 Pauzehap is de bestel-app van de kantine: je bestelt vooraf en haalt om 10:25 af.
@@ -73,7 +75,7 @@ Wat ik voortaan doe: ...........................................................
 
 ..................................................................................................
 
-**d. De ethische vraag.** Kies één persoon uit je tabel in opdracht 3 die iets verliest. Schrijf een kant voor (wat het product goed doet), een kant tegen (wat het die persoon kost) en wat jullie eraan deden.
+**d. De ethische vraag.** Kies één persoon uit je tabel in opdracht 3 die iets verliest. Schrijf één reden voor het product (wat het goed doet), één reden tegen (wat het die persoon kost) en wat jullie eraan deden.
 
 Voor: ..................................................................................................
 
@@ -111,8 +113,32 @@ Wat deden we eraan: ............................................................
 
 **e.** Wat mag je er niet uit concluderen? Wat zou een onderzoeker extra doen? ..................................................
 
+## Opdracht 7: bestaat er een product waarbij niemand verliest? (extra)
+
+**a.** Bedenk een product waarbij volgens jou niemand iets verliest.
+
+..................................................................................................
+
+**b.** Laat een groepsgenoot toch iemand zoeken die iets verliest. Is dat gelukt? Wat zegt dat over de vraag die je bij elk product moet stellen?
+
+..................................................................................................
+
 ## Huiswerk
 
 1. Maak je terugblik af (opdracht 4, ongeveer 10 minuten).
 2. Vul op het blaadje van je docent de tweede beoordeling van je groepsgenoten in (de eerste was eerder in het eindproject): per groepsgenoot drie vragen (deed wat is afgesproken, hielp anderen, was bereikbaar), een niveau van 0 tot en met 3 en één zin (5 minuten).
 3. Vwo: maak opdracht 5 en 6 (ongeveer 20 minuten).
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Denk ook aan wie in de kantine werkt, en aan wie geen telefoon heeft.
+- **Opdracht 2, hint 1.** Schrijf de zin precies op zoals de gebruiker hem zei of schreef.
+- **Opdracht 3, hint 1.** Wie ziet het resultaat van het product zonder het zelf te bedienen?
+- **Opdracht 3, hint 2.** Kijk bij b in je code of bestanden: welke namen of tijden staan daar?
+- **Opdracht 4, hint 1.** Blader door je logboek. In welke les ging iets anders dan je dacht?
+- **Opdracht 4, hint 2.** Begin met ‘In les … gebeurde er …’. Schrijf daarna pas wat je voortaan doet.
+- **Opdracht 5, hint 1.** Een dilemma begint vaak met: het is goed om …, maar ook om … .
+- **Opdracht 6, hint 1.** Wie testte, en lijkt die op iedereen die het product gaat gebruiken?
+- **Opdracht 7, hint 1.** Denk aan wie het niet kan of niet wil gebruiken. En aan wie het eerst het werk deed.

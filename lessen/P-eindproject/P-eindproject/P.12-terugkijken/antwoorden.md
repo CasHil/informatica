@@ -96,6 +96,10 @@ De formule uit P.10: 1 − 0,69ⁿ, bij n = 3 is dat 0,67. Het getal 0,31 is een
 
 Een leerling die zegt "mijn test bewijst dat het werkt", krijgt de vraag: "Voor wie, hoe lang, en hoe weet je dat?" Het is goed als de leerling het verschil ziet tussen "de taken lukten" (wat de test liet zien) en "gezinnen verdelen eerlijker" (wat het product zou moeten doen).
 
+## Opdracht 7 (extra)
+
+(I) Eigen antwoord. Bijna elk product heeft wel iemand die iets verliest, al is het klein: tijd, een taak, privacy of iets wat eerst gewoon kon. Voorbeeld: een rekenmachine-app lijkt zonder verliezers, maar wie geen telefoon heeft, mist het voordeel. Goed is dat de leerling ziet dat "niemand verliest" niet te bewijzen is met zelf even nadenken, en dat je het vraagt aan mensen buiten de gebruikers.
+
 ## Exit-ticket
 
 1. (T2, doel 1) Een persoon uit de tabel die het product niet gebruikt, met wat hij verliest, en één kleine maatregel. Bijvoorbeeld: opa kan de lijst niet zien; de groep hangt een afdruk op de koelkast. Veelgemaakt: alleen een gebruiker noemen, of een maatregel die alles oplost.
