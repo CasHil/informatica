@@ -12,7 +12,7 @@ layout: cover
 Zou jij het doorhebben?
 
 <!--
-Les F4.1. Vorige les: F3.3 (gemak tegen vrijheid). Volgende les: F4.2 (afspraken en gewoontes).
+Les F4.1. Vorige les: F3.3 (privacy of gemak, een dilemma). Volgende les: F4.2 (afspraken en gewoontes).
 Klaarleggen: wisbordjes en stiften, werkblad F4.1 (één per leerling, met de zes berichten op de eerste pagina), exit-tickets met het helpdeskbericht van slide 22 erop geprint.
 De adressen in de berichten eindigen op example.nl; de bedrijven bestaan niet.
 -->
