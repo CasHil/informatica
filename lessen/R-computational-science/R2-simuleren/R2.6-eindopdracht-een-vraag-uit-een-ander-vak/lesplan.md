@@ -61,7 +61,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 5 minuten, en 
 
 Daarna mondeling: "Wat doet `random.seed` in een model met toeval?" Goed: dezelfde seed geeft dezelfde run. Je hebt dat straks nodig bij de herhaling in het proefplan.
 
-**Slide 3, 4 minuten.** Tweetallen laten aan een buurtweetal zien dat hun model draait; de punten staan op de dia. Aftekenen (opdracht 1) doen ze bij slide 9, als ze het werkblad krijgen. Doe steekproeven: "Leg regel 4 uit." Wie nog geen werkend model heeft, repareert het nu en begint later aan deel 1.
+**Slide 3, 4 minuten.** Tweetallen laten aan een buurtweetal zien dat hun model draait; de punten staan op de dia. Aftekenen (opdracht 1) doen ze bij slide 9, als ze het werkblad krijgen. Doe steekproeven: "Leg regel 4 uit." Wie zonder werkend model komt, krijgt de uitwerking van model D, vult daarmee de vraag en het proefplan in en repareert het eigen model thuis.
 
 ## Uitleg in kleine stappen
 
@@ -71,7 +71,7 @@ Daarna mondeling: "Wat doet `random.seed` in een model met toeval?" Goed: dezelf
 | 1 | 7 en 8 | Een proefplan van vijf regels, voordat je het programma draait | Formules voor het aantal runs |
 | 2 | 9 | De niveaus van de conclusie (één onderdeel van de beoordeling) | De rest van de rubric; die staat op het werkblad |
 
-**Slide 4, 3 minuten.** "Plaats 500, 1000 of 2000: na hoeveel jaar is het eiland voor 90% vol?" Laat eerst voorspellen. Goed: B, een paar jaar langer; het model geeft 12, 13 en 15 jaar. De meesten denken aan dubbel zo lang. Vraag "Waarom niet?" en laat een leerling het uitleggen: in het begin remt het model nog bijna niet, dus de plaats telt pas aan het eind.
+**Slide 4, 3 minuten.** "Plaats 500, 1000 of 2000: na hoeveel jaar is het eiland voor 90% vol?" Laat eerst voorspellen. Goed: B, een paar jaar langer; het model geeft 12, 13 en 15 jaar. De meesten denken aan twee keer zo lang. Vraag "Waarom niet?" en laat een leerling het uitleggen: in het begin remt het model nog bijna niet, dus de plaats telt pas aan het eind.
 
 **Slide 5, 3 minuten.** Een vage vraag wordt in drie klikken scherp. Laat voor elke klik opschrijven wat er ontbreekt en vraag steeds: "Kun je dit getal meten?" Zeg tot slot: "Een goede vraag zegt wat je verandert, wat je meet en waarmee je vergelijkt."
 
@@ -89,7 +89,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Welke proef is eerlijk bij de vraag over de plaats? | C: alleen de plaats veranderen | 2 | Een kolom per instelling op het bord; kruis aan wat verandert |
+| 1 | 7 | Welke proef is eerlijk bij een vraag over de groei? | C: groei 0,25, 0,5 en 1,0, steeds plaats 1000 en begin 20 | 2 | Een kolom per instelling op het bord; kruis aan wat verandert |
 | 1b | 7 | Een tweetal draait eerst het programma en bedenkt dan wat het meet. Is dat een proefplan? (ja of nee) | Nee | 2 | Zeg: het plan staat er vóór de run, met de vijf regels van slide 8 |
 | 2 | 10 | Welke conclusie scoort het hoogst? | A: in dit model, 12, 13 en 15 jaar, met voorwaarden | 3 | Leg elke optie langs de drie delen |
 | 3 | 12 | Je laat een AI-chatbot je code schrijven. Wat doe je? | D: opschrijven wat het deed en de code kunnen uitleggen | 3 | Lees "Eigen werk" op het werkblad samen |
@@ -126,8 +126,8 @@ De eerste twee minuten van elk deel werkt iedereen alleen. Begin bij wie bij con
 ### Mijlpalen aftekenen
 
 - **Mijlpaal 2** (het model draait en klopt): het programma draait zonder fouten, de eerste twee stappen zijn gelijk aan de handrekening, en in het logboek staat of de uitvoer klopt met het controlefeit.
-- **Mijlpaal 3** (vraag en proefplan): een vraag met iets om te meten, één instelling die verandert (met waarden), wat gelijk blijft en de herhaling.
-- **Mijlpaal 4** (proeven en conclusie): een tabel met minstens drie waarden en een conclusie in drie delen.
+- **Mijlpaal 3** (vraag en proefplan, de buur controleert, jij doet steekproeven): een vraag met iets om te meten, één instelling die verandert (met waarden), wat gelijk blijft en de herhaling.
+- **Mijlpaal 4** (proeven en conclusie, de buur controleert, jij doet steekproeven): een tabel met minstens drie waarden en een conclusie in drie delen.
 - **Mijlpaal 5**: verslag ingeleverd en gesprek gehad.
 
 ### Voorbeeldvragen per model
@@ -207,13 +207,13 @@ Sluit het thema af (laatste minuut): "Jullie hebben een model gebouwd, getest en
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Dubbel zo groot is dubbel zo lang (lineair denken) | A bij slide 4 | Eerst laten voorspellen | Slide 4: 12, 13, 15 jaar | [De Bock e.a. (2013)](https://doi.org/10.1007/s10763-013-9475-z), inleiding |
+| Twee keer zo groot is twee keer zo lang (lineair denken) | A bij slide 4 | Eerst laten voorspellen | Slide 4: 12, 13, 15 jaar | [De Bock e.a. (2013)](https://doi.org/10.1007/s10763-013-9475-z), inleiding |
 | Twee instellingen tegelijk veranderen levert een bruikbare vergelijking op | A bij controle 1 | Slide 8: "ik verander één ding" | Een kolom per instelling op het bord | [Peteranderl en Edelsbrunner (2020)](https://doi.org/10.3389/fpsyg.2020.531565), inleiding, over 'understanding' van confounded vergelijkingen |
 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met het werkblad van R2.5 erbij. Deel het nieuwe blad pas uit bij slide 9: het verklapt wat een goede vraag is.
-- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Een computer per leerling, vanaf het begin.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Een computer per leerling, vanaf het begin. Een paar prints van model D uit de [antwoorden van R2.5](../R2.5-practicum-een-eigen-model/antwoorden.md), voor wie zonder werkend model komt.
 - Bepaal vóór de les de inleverdatum van het verslag en de dagen van de gesprekken (slide 11). Reken op ongeveer 5 minuten per leerling.
 - Te laat inleveren, herkansing en de weging van het cijfer volgen de regels van de school (PTA); de rubric bepaalt alleen de punten.
 - De getallen op de slides (12, 13 en 15 jaar; 23, 15 en 11 jaar) komen uit de programma's van model B en D uit R2.5 en zijn nagerekend met Python 3.15.

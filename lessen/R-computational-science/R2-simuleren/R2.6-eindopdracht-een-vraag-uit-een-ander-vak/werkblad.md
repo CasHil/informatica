@@ -24,6 +24,8 @@ Afgetekend door: ........................  Datum: ..........
 
 a. Schrijf je vraag op.
 
+Neem niet de vraag uit de les (konijnen en de plaats, sparen en de inleg).
+
 Vraag: ..................................................................................
 
 b. Vul het proefplan in.
@@ -37,18 +39,27 @@ b. Vul het proefplan in.
 
 c. Controleer of je model de vraag kan beantwoorden zonder iets nieuws. Zo niet, maak je vraag kleiner.
 
-d. Laat je buur controleren en aftekenen.
-
-- [ ] De vraag heeft iets om te meten.
-- [ ] Eén instelling verandert, met waarden.
-- [ ] Er staat wat gelijk blijft.
-- [ ] Het aantal runs staat erbij.
-
-Afgetekend: ........ (paraaf buur of docent)
+d. Laat je buur mijlpaal 3 controleren: één getal om te meten, één instelling die verandert, wat gelijk blijft en hoe vaak je draait. Paraaf buur: ........
 
 ## Opdracht 3: doe de proef
 
 Draai het model voor elke waarde die je verandert en zet de uitkomsten in de tabel. Heb je meer waarden, maak de tabel dan breder.
+
+> **Model met toeval? Zo draai je het 20 keer.**
+>
+> ```python
+> uitkomsten = []
+> totaal = 0
+> for seed in range(1, 21):
+>     random.seed(seed)
+>     # zet hier je hele model, vier spaties ingesprongen
+>     uitkomsten.append(gemeten)   # het getal dat je meet
+>     totaal = totaal + gemeten
+> print(uitkomsten)
+> print(totaal / 20)
+> ```
+>
+> Haal een eigen regel `random.seed(1)` uit je model weg, anders krijg je 20 keer hetzelfde. Lees de kleinste en de grootste af uit de lijst.
 
 | waarde van ........................ | | | | |
 | --- | --- | --- | --- | --- |
@@ -69,7 +80,7 @@ a. Schrijf je conclusie in één of twee zinnen. Vwo: noem ook één aanname van
 
 ...............................................................................................
 
-b. Laat je buur controleren: een tabel met minstens drie waarden en een conclusie in drie delen. Afgetekend: ........ (paraaf buur of docent)
+b. Laat je buur mijlpaal 4 controleren: staat er "in dit model", staan er getallen, staan de voorwaarden erbij? Paraaf buur: ........
 
 ## Opdracht 6: schrijf het verslag (mijlpaal 5)
 

@@ -45,7 +45,7 @@ Tweede vraag mondeling, uit R1.4: "Wat doet random.seed in een model met toeval?
 
 <!--
 VOORKENNIS (0:01 tot 0:05). Mijlpaal 2, opdracht 1 op het werkblad. Tweetallen zoeken een buurtweetal en laten elkaar in vier minuten zien: het programma draait, de eerste twee stappen kloppen met de handrekening, de uitvoer ligt naast het controlefeit, het logboek is bijgewerkt. Het buurtweetal tekent straks af, als ik op slide 9 het werkblad van R2.6 uitdeel. Eerder doe ik dat niet: het blad verklapt wat een goede vraag is. Ik doe steekproeven: "Leg regel 4 uit."
-Wie niet af is, repareert nu eerst het model, volgens het logboek, en schrijft de oorzaak van een verschil op. Wie zonder werkend model komt, werkt de eerste 10 minuten van deel 1 eraan; vraag en proefplan komen daarna.
+Wie zonder werkend model komt, krijgt de uitwerking van model D, vult daarmee de vraag en het proefplan in en repareert het eigen model thuis.
 Dit haalt tegelijk de vaardigheden van vorige les op: handrekening, controlefeit, instelling.
 -->
 
@@ -57,12 +57,12 @@ clicks: 1
 
 Konijnenmodel: groei 0,5, begin 20. Past er 500, 1000 of 2000 op het eiland? Wat gebeurt er met de tijd tot 90% vol?
 
-<Keuze :opties="['Dubbel zo lang', 'Een paar jaar langer', 'Even lang', 'Korter']" :goed="1" />
+<Keuze :opties="['Twee keer zo lang', 'Een paar jaar langer', 'Even lang', 'Korter']" :goed="1" />
 
 <!--
 ONTDEKKEN (0:05 tot 0:08). Voordat we het model draaien, voorspelt de klas. Iedereen schrijft een letter op het wisbordje. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik. De klas let erop hoeveel jaar erbij komt per verdubbeling van de plaats.
 Goed is B: het model geeft 12, 13 en 15 jaar. Elke verdubbeling van de plaats kost een tot twee jaar. Een eiland van 2000 is dus 4 keer zo groot als een van 500, en het kost maar 3 jaar meer.
-De meeste leerlingen denken A: dubbel zo groot is dubbel zo lang. Dat is de verrassing. Ik vraag: "Waarom niet? Wat doet het model in het begin?" In het begin groeit het aantal bijna zonder remming (20 konijnen op 2000 plaatsen zijn nog niets); de rem werkt pas laat. Dus de plaats telt pas aan het eind.
+De meeste leerlingen denken A: twee keer zo groot is twee keer zo lang. Dat is de verrassing. Ik vraag: "Waarom niet? Wat doet het model in het begin?" In het begin groeit het aantal bijna zonder remming (20 konijnen op 2000 plaatsen zijn nog niets); de rem werkt pas laat. Dus de plaats telt pas aan het eind.
 Een leerling verklaart waarom de tijd weinig meegroeit. Ik zeg: "Dit had ik niet geweten zonder het model. Dat is waar een model goed voor is. En zo'n vraag moet je goed stellen. Hoe? Dat is vandaag."
 -->
 
@@ -107,12 +107,12 @@ Elk doel heeft een werkwoord en zegt hoe je het laat zien. Doel 1 controleer ik 
 clicks: 1
 ---
 
-# Welke proef is eerlijk bij de vraag over de plaats?
+# De vraag gaat over de groei. Welke proef is eerlijk?
 
-<Keuze :opties="['Plaats én groei veranderen', 'Eén keer draaien, plaats 500', 'Alleen de plaats veranderen: 500, 1000, 2000', 'Elke keer een ander begin']" :goed="2" />
+<Keuze :opties="['Groei 0,25 bij plaats 500, groei 0,5 bij plaats 1000', 'Eén keer draaien met groei 0,5', 'Groei 0,25, 0,5 en 1,0, steeds plaats 1000 en begin 20', 'Groei 0,5, elke keer een ander begin']" :goed="2" />
 
 <!--
-CONTROLE 1 (0:12 tot 0:14). Alle wisbordjes gaan tegelijk omhoog. Goed is C: alleen de plaats verandert, de rest blijft gelijk.
+CONTROLE 1 (0:12 tot 0:14). Alle wisbordjes gaan tegelijk omhoog. Goed is C: alleen de groei verandert, de rest blijft gelijk.
 Wie A kiest, verandert twee dingen en weet niet waardoor het komt (zie R2.4). Wie B kiest, heeft niets om mee te vergelijken. Wie D kiest, verandert het begin: dat is ook een instelling, en dan zijn er weer twee.
 Mondeling erachteraan: "Een tweetal draait eerst het programma en bedenkt dan wat het meet. Is dat een proefplan? Ja of nee?" Goed: nee, het plan staat er vóór de run. Wie ja zegt, ziet een plan als iets wat je achteraf opschrijft.
 Heeft minder dan 80% het goed, dan zet ik het konijnenvoorbeeld op het bord, met een kolom per instelling, en kruis ik aan wat verandert.
@@ -196,7 +196,7 @@ Heeft minder dan 80% het goed, dan leg ik de drie delen van een conclusie langs 
 <!--
 PLANNING (0:24 tot 0:25). Mijlpaal 1 en 2 zijn af. Vandaag in deze les: mijlpaal 3 (vraag en proefplan) en mijlpaal 4 (proeven en conclusie). Mijlpaal 5: verslag inleveren en gesprek.
 Verslag: inleveren uiterlijk [invullen vóór de les]. Gesprek: [invullen vóór de les], ongeveer 5 minuten per leerling, tijdens werktijd.
-Mijlpaal 3 keurt de buur goed in deel 1, ik doe steekproeven. Zonder goedgekeurd plan begin je niet aan de proeven: wie dat toch doet, begint straks opnieuw.
+Je buur controleert je plan. Ik loop rond en kijk bij zoveel mogelijk plannen mee, eerst bij wie twijfelt. Het cijfer volgt uit het verslag.
 -->
 
 ---
@@ -221,7 +221,7 @@ Dit staat ook op het werkblad, onder "Eigen werk".
 - Wat: opdracht 2, vraag en proefplan
 - De eerste twee minuten werk je alleen
 - Vast? Hint, buur, dan ik
-- Klaar? Je buur tekent mijlpaal 3
+- Klaar? Je buur controleert. Ga door
 
 <Timer :minuten="6" />
 
@@ -237,7 +237,7 @@ Haalt een leerling dat niet, dan geef ik één opmerking en gaat die verder. De 
 
 - Wat: opdracht 3 en 5
 - Twee minuten alleen. Vast? Hint, buur
-- Klaar? Je buur tekent mijlpaal 4
+- Klaar? Je buur controleert je conclusie
 - Thuis: verslag, vwo ook opdracht 4
 
 <Timer :minuten="13" />
