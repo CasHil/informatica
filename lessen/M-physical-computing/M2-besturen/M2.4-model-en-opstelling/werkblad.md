@@ -53,22 +53,18 @@ Wij kiezen: ☐ Kamer   ☐ Plantenbak   ☐ Slagboom
 
 ## Stap 1: eisen
 
-Maak van de wens drie eisen die je kunt meten. Een eis heeft een **getal**, een **grens** en een **moment**. Bijvoorbeeld voor een koelkast: "staat de deur 60 s open, dan klinkt binnen 1 s het alarm". Kijk pas naar de laatste bladzijde als je eigen eisen klaar zijn.
+Maak van de wens drie eisen die je kunt meten. Een eis heeft een **getal**, een **grens** en een **moment**. Bijvoorbeeld voor een koelkast: "staat de deur 60 s open, dan klinkt het alarm binnen 1 s". Kijk pas naar de laatste bladzijde als je eigen eisen klaar zijn.
 
-| nr | eis in één zin | getal | grens (hoogstens of minstens) | moment | hoe meet je het? |
-| --- | --- | --- | --- | --- | --- |
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 (vwo) | | | | | |
+| nr | eis in één zin | getal | grens (hoogstens of minstens) | moment | hoe meet je het? | test en verwachting (vwo) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+| 4 (vwo) | | | | | | |
+
+Vwo: schrijf vier eisen, en bij elke eis welke test je doet en wat je verwacht.
 
 Onderstreep de **reactie-eis**: de eis met een deadline. In de wens staat dan "snel" of "als de sensor kapot is".
-
-**(vwo)** Schrijf bij elke eis welke test jullie doen en wat je verwacht.
-
-......................................................
-
-......................................................
 
 ## Stap 2: het model
 
@@ -101,9 +97,9 @@ Onderstreep de **reactie-eis**: de eis met een deadline. In de wens staat dan "s
 | pin0 | | |
 | pin1 | | |
 
-Heb je een echte micro:bit? Bouw dit dan ook: een potentiometer of sensor op pin0 en een LED (of een relais of motor met een transistor) op pin1. Vraag je docent om het schema en laat het nakijken voordat je het aanzet.
+Heb je een echte micro:bit? Bouw dit dan ook: een potentiometer of sensor op pin0 en een LED (of een relais of motor met een transistor) op pin1. Potentiometer: de buitenste pootjes aan 3V en GND, het middelste aan pin0. LED: het lange pootje via een weerstand van 220 ohm aan pin1, het korte aan GND. Laat het nakijken voordat je het aanzet.
 
-**b.** Je docent geeft je het bestand `opstelling_test.py` (met `sim_microbit.py` en `scenarios.py` in dezelfde map). Open het, zet bij `PROCES` je proces en start het.
+**b.** Deze stap doe je altijd in de simulatie, ook met een echte micro:bit. Je docent geeft je het bestand `opstelling_test.py` (met `sim_microbit.py` en `scenarios.py` in dezelfde map). Open het, zet bij `PROCES` je proces en start het.
 
 Kamer en plantenbak: neem de eerste en de laatste regel van de uitvoer over. Reken per regel het gemiddelde van de drie sensorwaarden uit. Slagboom: ga naar **c. Slagboom**.
 

@@ -92,7 +92,7 @@ Elk doel heeft een werkwoord en zegt hoe je het laat zien: opstellen (stap 1 en 
 
 <!--
 DE ROUTE (0:10 tot 0:11). Vandaag mijlpaal 1 en 2. Ik zeg vier dingen, in deze volgorde, en wijs ze aan op het werkblad:
-(1) Jullie kiezen een proces: een kamer met een verwarming, een plantenbak met een pomp, of een slagboom. Een eigen idee mag als ik het goedkeur en de simulatie het aankan.
+(1) Jullie kiezen een proces: een kamer met een verwarming, een plantenbak met een pomp, of een slagboom. Een eigen idee mag alleen met een echte micro:bit en als ik het goedkeur.
 (2) Tweetallen: de typer typt, de meelezer leest het model voor en bedenkt de test. Per stap wisselen.
 (3) Het cijfer: het systeem telt voor jullie samen. Het uitleggen van je eigen besturing, het logboek en de demo tellen voor jou alleen. De volledige rubric staat in M2.6; de korte versie staat op het werkblad.
 (4) Eigen werk: elke regel moet je kunnen uitleggen. Of een AI-hulp als uitleg mag, beslis ik vooraf en zeg ik hier.

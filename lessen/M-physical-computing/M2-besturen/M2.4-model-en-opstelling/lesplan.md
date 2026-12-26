@@ -121,7 +121,7 @@ Wat een fout antwoord betekent:
 
 Mijlpaal 1 en 2 teken je af tijdens het practicum, een halve minuut per tafel. Wat je vandaag niet haalt, teken je af in M2.5.
 
-- **Mijlpaal 1 (model goedgekeurd):** minstens drie eisen met getal, grens en moment (waarvan één reactie-eis); een toestandsdiagram met voorwaarden op elke pijl (minstens drie toestanden en `fout` bij kamer en plantenbak, twee toestanden bij de slagboom); een volledige regelkring; de grootste ronde uitgerekend met deadline min actuator.
+- **Mijlpaal 1 (model goedgekeurd):** minstens drie eisen met getal, grens en moment (waarvan één reactie-eis); een toestandsdiagram met voorwaarden op elke pijl (bij kamer en plantenbak minstens drie toestanden, waaronder `fout`, twee toestanden bij de slagboom); een volledige regelkring; de grootste ronde uitgerekend met deadline min actuator.
 - **Mijlpaal 2 (opstelling meet goed):** aansluiting ingevuld; tabel van `opstelling_test.py` overgenomen; ijkfactor 18 tot 22 per graad (kamer) of 9 tot 11 per procent (plantenbak), of 2000 ms (slagboom); antwoord bij stap 3d over ruis.
 
 ## Zelfstandig werken
