@@ -43,7 +43,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 5 minuten, met
 
 > **Loopt de les uit?** Sla slide 11 over (opdracht 3b gaat over dezelfde fout). Havo maakt dan alleen opdracht 3 en 4a tot 4c, vwo alleen opdracht 3 en 4; havo 5 en vwo 6 worden huiswerk. Sla slide 12 en het exit-ticket nooit over.
 
-Uit D1.9 liggen nog programma's die je niet hebt afgetekend, en leerlingen die fase 2 niet haalden. Doe beide tijdens het zelfstandig werken: eerst aftekenen, daarna vijf minuten met de leerlingen van fase 2 aan één tafel.
+Uit D1.9 (het practicum raad het getal) liggen nog programma's die je niet hebt afgetekend, en leerlingen die fase 2 niet haalden. Doe beide tijdens het zelfstandig werken: eerst aftekenen, daarna vijf minuten met de leerlingen van fase 2 aan één tafel.
 
 ## Voorkennis activeren
 
@@ -53,7 +53,7 @@ Uit D1.9 liggen nog programma's die je niet hebt afgetekend, en leerlingen die f
 - C (6): `print("Doei")` hoort volgens de leerling bij de lus. Wijs het inspringen aan.
 - A (3): de laatste regel vergeten.
 
-Vraag daarna mondeling, uit S.2: "Je schreef `herhaal 4 keer:` in plaats van een rij losse regels. Wat won je daarmee?" Korter, en je past het op één plek aan. Zeg: "Een lus herhaalt iets direct achter elkaar. Wat als de herhaling verspreid door het programma zit?"
+Vraag daarna mondeling, uit S.2 (het stappenplan voor de robot): "Je schreef `herhaal 4 keer:` in plaats van een rij losse regels. Wat won je daarmee?" Korter, en je past het op één plek aan. Zeg: "Een lus herhaalt iets direct achter elkaar. Wat als de herhaling verspreid door het programma zit?"
 
 ## Uitleg in kleine stappen
 
@@ -74,10 +74,7 @@ Niet in deze les: parameters en `return` (D1.11) en variabelen in een functie (D
 
 **Slides 7 en 8, 4 minuten.** Op slide 7 voorspelt de klas wat een programma met alleen een definitie en `print("Start")` laat zien (moment 1). Op slide 8:
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik lees def: definieer. Ik onthoud dat de naam refrein bij dit blok hoort. Ik voer het blok niet uit. Op het scherm komt niets." |
-| 2 | "Regel 2 en 3 horen bij de functie, die sla ik over. Ik ga verder bij regel 5: Start." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna: "Een functie definiëren is een recept opschrijven. Daar wordt niemand van gevoed: koken doe je pas als je het recept gebruikt." Stel moment 2 op het wisbordje: "Is `refrein()` een definitie, ja of nee?" (nee: een definitie begint met `def`, `refrein()` is een aanroep). Vraag daarna: "Het refrein is nooit geprint. Wat moet ik doen om het wel te krijgen?"
 
@@ -93,19 +90,7 @@ Zeg daarna: "Een functie definiëren is een recept opschrijven. Daar wordt niema
 2. "Bladwijzer leggen en springen."
 3. "Blok klaar, terug naar de bladwijzer."
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "def: ik onthoud de naam refrein en het blok. Ik voer niets uit." |
-| 2 | 5 | "De eerste regel tegen de kantlijn: Couplet 1." |
-| 3 | 6 | "Een naam met haakjes: een aanroep. Ken ik refrein? Ja. Ik leg een bladwijzer bij regel 6 en spring naar de functie." |
-| 4 | 2 | "Ik ben in de functie: La la la. Bij regel 6 ligt de bladwijzer nog." |
-| 5 | 3 | "De tweede regel van het blok. Daarna is het blok op." |
-| 6 | 6 | "Terug naar de bladwijzer. Regel 6 is af, de bladwijzer mag weg." |
-| 7 | 7 | "Verder met de regel na de aanroep: Couplet 2." |
-| 8 | 8 | "Een aanroep. Bladwijzer bij regel 8, en springen." |
-| 9 | 2 | "Dezelfde regels als net, voor de tweede keer." |
-| 10 | 3 | "Het blok is weer klaar." |
-| 11 | 8 | "Terug naar de bladwijzer, die nu bij regel 8 ligt. Het programma is klaar." |
+De zinnen per klik staan in de notities.
 
 Vraag voor klik 3: "Welke regel komt hierna?" en voor klik 6: "Waar ga ik nu heen?" Vanaf klik 8 zegt de klas de regelnummers voor. Zeg bij klik 11: "De functie weet niet waar hij vandaan kwam; de bladwijzer onthoudt dat." Zeg ook: "refrein() met haakjes is een aanroep. refrein zonder haakjes is alleen de naam en doet niets." Stel moment 3 op het wisbordje: "Roept `refrein` zonder haakjes de functie aan, ja of nee?" (nee). Haakt iemand af, ga dan terug naar klik 1 en laat een leerling de bladwijzer aanwijzen.
 
@@ -157,7 +142,7 @@ De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 3, 4 en 6. De 
 | 6 | verdieping | Een functie die een functie aanroept: twee bladwijzers | extra | in de les, d en e thuis |
 | 7 | synthese | Een eigen lied met een refrein als functie | huiswerk | huiswerk |
 
-Huiswerk: havo maakt opdracht 5 en 7 (ongeveer 20 minuten), vwo maakt opdracht 6d, 6e en 7 (ongeveer 20 minuten), en wat van de eigen route niet af is.
+Huiswerk: havo maakt opdracht 5 en 7 (ongeveer 20 minuten), vwo maakt opdracht 6d, 6e en 7 (ongeveer 20 minuten), en wat van de eigen route niet af is. Opdracht 7c is extra. Zonder computer thuis schrijft de leerling de programma's op papier en test ze de volgende les.
 
 Loop eerst langs wie bij de wisbordjes twijfelde; wie moment 6 fout had, begint met jou aan 2b. Vraag "Wat is je volgende stap?" (opdracht 3) of "Is de uitvoer gelijk gebleven?" (opdracht 4 en 6). Veel gezien:
 
@@ -203,8 +188,8 @@ Na de les: vraag 1 goed … %, haakjes vergeten … %, geen dubbele punt of niet
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md). Per leerling een [werkblad](werkblad.md), een wisbordje, een stift en een briefje voor het exit-ticket.
+- Naamstokjes, één per leerling.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 4, 5 en 7.
 - De foutmeldingen zijn die van Python 3.11 en nieuwer. De `IndentationError` van opdracht 3c luidt in Python 3.9 en ouder alleen `expected an indented block`, zonder `after function definition on line 1`. De `NameError` is in alle versies gelijk.
 - Unplugged, als alternatief: [Liedjes schrijven](https://www.informaticaunplugged.nl/de-werkvormen/liedjes-schrijven/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten). Herhaling in een liedtekst vervangen door functies; dient doel 3. Haal de bestanden van hun site.

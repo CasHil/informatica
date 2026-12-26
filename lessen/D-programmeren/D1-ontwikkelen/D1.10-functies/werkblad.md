@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert wat je doet met regels die steeds terugkomen in je programma.
+
 ## Opdracht 1: verander het refrein
 
 Dit programma print een lied met drie coupletten. Na elk couplet komt het refrein. Je werkt met je buur.
@@ -206,3 +208,24 @@ Menu
 **a.** Schrijf een programma dat een lied, een gedicht of een yell print met minstens drie coupletten en een refrein van minstens twee regels. Zet het refrein in een functie.
 
 **b.** Verander één regel van het refrein. Controleer dat hij overal verandert.
+
+**c.** (extra) Print `Hoi` precies 16 keer. Gebruik geen lus, en zet `print` maar één keer in je programma. Met hoe weinig aanroepregels lukt dat?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Zoek eerst het woord `werkt`. Op welke regels staat het?
+- **Opdracht 1, hint 2.** Tel bij b per couplet hoe vaak de regel met `werkt` voorkomt.
+- **Opdracht 2, hint 1.** Kijk eerst welke regels tegen de kantlijn staan. Daar loopt Python van boven naar beneden.
+- **Opdracht 2, hint 2.** Bij a begint de volgorde met 1, 4, 5. Waar gaat Python na regel 5 heen?
+- **Opdracht 3, hint 1.** Kijk naar drie dingen: de haakjes, het inspringen en de volgorde.
+- **Opdracht 3, hint 2.** Zoek bij elk programma de aanroep. Staat die er, en staat die op de goede plek?
+- **Opdracht 4, hint 1.** Welke regels horen samen bij het aftellen? Die komen onder `def aftellen():`.
+- **Opdracht 4, hint 2.** Begin met `def aftellen():` en zet daaronder ingesprongen `print("3")`.
+- **Opdracht 5, hint 1.** Welke regel komt drie keer op het scherm? Die hoort in de functie.
+- **Opdracht 5, hint 2.** Begin met `def lijn():`. Zet daaronder ingesprongen één `print`.
+- **Opdracht 6, hint 1.** Volg het programma vanaf regel 9. Leg bij elke aanroep een vinger bij die regel.
+- **Opdracht 6, hint 2.** Op regel 10 spring je naar regel 4. Het blok van `kop` begint met weer een aanroep.
+- **Opdracht 7, hint 1.** Schrijf eerst je refrein. Zet daar `def refrein():` boven en laat de regels inspringen.
+- **Opdracht 7, hint 2.** Bij c: maak eerst een functie met de `print`. Maak dan een functie die die twee keer aanroept.

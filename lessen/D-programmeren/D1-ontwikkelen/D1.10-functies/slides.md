@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Een stuk code een naam geven
+# Functies
 
-Functies
+Drie keer hetzelfde refrein typen. Moet dat echt?
 
 <!--
 VOORAF. Les D1.10. Vorige les: practicum raad het getal (D1.9). Volgende les: parameters en return (D1.11).
@@ -90,8 +90,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: een functie definiëren en aanroepen
-- Voorspellen: volgorde en uitvoer van de regels
+- Zelf een functie schrijven en aanroepen
+- De volgorde en de uitvoer voorspellen
 - Uitleggen waarom een functie beter is
 
 </Stagger>
@@ -189,7 +189,19 @@ const stappenB = [
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:21). Eén nieuw idee: de naam met haakjes is een aanroep. Python springt naar het blok, voert het uit en komt terug op de plek waar hij was.
-Ik speel de computer. Eén klik per denkstap, de zinnen staan in het lesplan. Voor klik 3 vraag ik: "Welke regel komt hierna?" Voor klik 6: "Het blok is klaar. Waar ga ik nu heen?"
+Ik speel de computer, één klik per denkstap:
+Klik 1: "def: ik onthoud de naam refrein en het blok. Ik voer niets uit."
+Klik 2: "De eerste regel tegen de kantlijn: Couplet 1."
+Klik 3: "Een naam met haakjes: een aanroep. Ken ik refrein? Ja. Ik leg een bladwijzer bij regel 6 en spring naar de functie."
+Klik 4: "Ik ben in de functie: La la la. Bij regel 6 ligt de bladwijzer nog."
+Klik 5: "De tweede regel van het blok. Daarna is het blok op."
+Klik 6: "Terug naar de bladwijzer. Regel 6 is af, de bladwijzer mag weg."
+Klik 7: "Verder met de regel na de aanroep: Couplet 2."
+Klik 8: "Een aanroep. Bladwijzer bij regel 8, en springen."
+Klik 9: "Dezelfde regels als net, voor de tweede keer."
+Klik 10: "Het blok is weer klaar."
+Klik 11: "Terug naar de bladwijzer, die nu bij regel 8 ligt. Het programma is klaar."
+Voor klik 3 vraag ik: "Welke regel komt hierna?" Voor klik 6: "Het blok is klaar. Waar ga ik nu heen?"
 De gele regel met de pijl is de bladwijzer: daar ga ik verder als de functie klaar is. De klas let op de bladwijzer. Een leerling verklaart waarom ik na het blok weer bij die regel uitkom.
 Vanaf klik 8 noemt de klas de regelnummers voordat ik klik. Ik zeg steeds dezelfde drie zinnen: "Is dit een aanroep?" "Bladwijzer leggen en springen." "Blok klaar, terug naar de bladwijzer."
 Benoem: de haakjes horen erbij. Zonder haakjes gebeurt er niets.
@@ -291,10 +303,10 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord. Pas daarna gaat
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 3 en 4. Vwo: 3, 4 en 6
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo: 3, 4a-c. Vwo: 3, 4, 6a-c
+- Twee minuten alleen. Vast? Buur, ik
 - Klaar? Begin aan opdracht 7
+- Thuis havo: 5, 7. Vwo: 6d, 6e, 7
 
 <Timer :minuten="12" />
 

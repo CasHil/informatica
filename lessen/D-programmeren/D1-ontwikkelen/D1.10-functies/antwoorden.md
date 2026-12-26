@@ -155,6 +155,30 @@ Einde
 
 **b.** (T1) Eén regel in de functie aanpassen is genoeg: alle refreinen veranderen mee.
 
+**c.** (I) Het kan met acht aanroepregels, door steeds te verdubbelen:
+
+```python
+def een():
+    print("Hoi")
+
+def twee():
+    een()
+    een()
+
+def vier():
+    twee()
+    twee()
+
+def acht():
+    vier()
+    vier()
+
+acht()
+acht()
+```
+
+Minder lukt niet: met zeven aanroepregels kom je hoogstens tot 12 keer. Twee functies met elk vier aanroepen (4 keer 4) kost ook acht regels.
+
 ## Exit-ticket
 
 1. (T1) Een goed antwoord:
