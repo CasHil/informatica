@@ -45,7 +45,7 @@ De kamer is 20 graden. Schrijf een getal op.
 ONTDEKKEN (0:03 tot 0:06). Een kopje thee, elke 5 minuten gemeten met een thermometer.
 Iedereen schrijft een getal op het wisbordje voor 30 minuten en zegt in tweetallen hoe hij eraan komt. Ik tel niet wie gelijk heeft.
 Waarschijnlijke antwoorden: 50 (elke stap 5 graden) of 51 of 52 (de daling wordt kleiner). Ik vraag: "Waarom niet gewoon steeds 5 eraf?" De dalingen zijn 6, 5, 5, 5, 4: niet gelijk.
-Ik zeg nog niets over modellen of regels. Het antwoord op 30 minuten bewaar ik voor slide 12.
+Ik zeg nog niets over modellen of regels. Het antwoord op 30 minuten bewaar ik voor slide 11.
 -->
 
 ---
@@ -176,6 +176,7 @@ De punten zijn dertien metingen tot 60 minuten, de gele lijn is het model. Ik be
 De klas let hierop: of de gele lijn door de punten gaat. Een leerling verklaart waarom de lijn bij 0,2 te snel zakt.
 Ik klik op 0,2: de dunne mok. De lijn zakt veel te snel (24 graden na een uur). Dan klik ik op 0,05: de lijn zakt te langzaam (52 graden).
 Ik vraag: "Welke factor past?" 0,1. Bij 35 minuten is de meting 48 en het model 49: of dat goed genoeg is, onderzoeken we later in dit thema, niet vandaag.
+Dan ga ik terug naar slide 3 en vraag ik: "Wie had 52 voorspeld?" De meting bij 30 minuten is 52. Het model komt bij elke meting tot en met 30 minuten op dezelfde hele graden uit.
 Ik zeg: "De factor kun je dus aflezen uit metingen. Dat deden we net met de kolom daling gedeeld door verschil."
 -->
 
@@ -221,7 +222,6 @@ UITLEG stap 4 (0:22 tot 0:26). Doel 3. Eén klik per denkstap; ik zeg de zin op 
 Bij klik 1 tot 3: de toestand en de twee instellingen, drie vakjes. Bij klik 4: de lus, stap 1. Bij klik 5: de modelregel, dezelfde zin als net. Bij klik 6: de uitvoer, 5 minuten en 74 graden.
 Per klik zeg ik: "De toestand begint op 80 graden." "De kamer is 20 graden, een instelling." "De factor is 0,1, uit de tabel." "Stap 1 van 6, elke stap is 5 minuten." "80 min 0,1 keer 60 is 74." "Laat zien: 5 minuten, 74 graden." "Dezelfde regel, nu vanaf 74: 68,6." "Zo door tot stap 6: 52 graden."
 Bij klik 7: tweede stap, 68,6 in het geheugen. Bij klik 8: de rest in één keer. Het geheugen toont 51.89: Python bewaart meer cijfers.
-Dan ga ik terug naar slide 3 en vraag ik: "Wie had 52 voorspeld?" De meting is 52. Het model komt bij elke meting tot en met 30 minuten op dezelfde hele graden uit.
 Dat doe ik nog niet: de stapgrootte veranderen (R1.3), het afrondverschil van kommagetallen uitleggen (C4.3: 0.1 is niet precies in bits; round() ruimt de uitvoer op).
 -->
 

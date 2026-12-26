@@ -82,7 +82,7 @@ Toestand: ........................ Instelling: ........................
 
 ..................................................................
 
-## Opdracht 4: een stap van 10 minuten (vwo)
+## Opdracht 4: een stap van 10 minuten (vwo, havo: extra)
 
 De thee uit de les begint op 80 graden. De kamer is 20 graden en de factor is 0,1 per stap van 5 minuten.
 
