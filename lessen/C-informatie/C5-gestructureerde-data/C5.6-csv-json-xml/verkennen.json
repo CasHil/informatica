@@ -17,7 +17,7 @@
         "uitleg": "Tekst met tags: een begintag `<naam>`, de waarde, en een eindtag `</naam>`. Tags kunnen in elkaar zitten."
       }
     ],
-    "intro": "Je ziet dezelfde twee leerlingen in drie bestandsvormen naast elkaar: CSV, JSON en XML. Klik op **Volgende**: er licht steeds iets op in alle drie.",
+    "intro": "Waar staat dezelfde waarde in drie bestanden? Je ziet twee leerlingen als CSV, JSON en XML. Klik op **Start** en kijk wat er oplicht.",
     "stappen": 3,
     "onderschriften": [
       "Dezelfde twee leerlingen, Sam en Noor, in drie bestandsvormen: CSV links, JSON in het midden en XML rechts.",
@@ -64,7 +64,7 @@
         "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0, dus `leerlingen[1]` is de tweede leerling."
       }
     ],
-    "intro": "Je ziet een programma dat leerlingen.csv inleest als lijst van dictionaries, één per regel. Links staat de code, rechts het geheugen en de uitvoer. Klik op **Volgende** en kijk wat elke regel doet.",
+    "intro": "Wat maakt Python van een regel uit CSV? Links staat de code, rechts het geheugen en de uitvoer. Klik op **Start** en volg elke regel.",
     "props": {
       "code": "import csv\nleerlingen = []\nwith open(\"leerlingen.csv\", encoding=\"utf-8\") as bestand:\n    for rij in csv.DictReader(bestand):\n        leerlingen.append(rij)\nprint(leerlingen[1][\"woonplaats\"])",
       "stappen": [
@@ -144,7 +144,7 @@
         "uitleg": "Het nummer van een plek in een lijst. Python begint bij 0, dus `leerlingen[1]` is de tweede leerling."
       }
     ],
-    "intro": "Je ziet een programma dat cijfers.json in één keer inleest met `json.load`. Links staat de code, rechts het geheugen en de uitvoer. Klik op **Volgende** en kijk wat elke regel doet.",
+    "intro": "Hoe haal je een cijfer uit een JSON-bestand? Links staat de code, rechts het geheugen en de uitvoer. Klik op **Start** en volg elke regel.",
     "props": {
       "code": "import json\nwith open(\"cijfers.json\", encoding=\"utf-8\") as bestand:\n    leerlingen = json.load(bestand)\nprint(leerlingen[1][\"cijfers\"][0][\"cijfer\"])",
       "stappen": [

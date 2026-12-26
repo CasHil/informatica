@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C5.6 Gestructureerde data buiten de database: CSV, JSON, XML"
+title: "C5.6 Gegevens in bestanden: CSV, JSON en XML"
 info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde data.
 layout: cover
 ---
 
-# Gegevens als bestand
+# Gegevens in bestanden
 
-CSV, JSON en XML
+Drie bestanden, dezelfde gegevens. Welke kies jij?
 
 <!--
-Les C5.6. Vorige les: C5.5 Practicum: van vraag naar query. Volgende les: E1.1 Een computer in lagen (nieuw domein).
-Klaarleggen: wisbordjes en stiften, werkblad C5.6 (één per leerling; opdracht 1 bevat de drie bestanden op papier), exit-tickets. De map met leerlingen.csv, leerlingen.json, leerlingen.xml, cijfers.csv, cijfers.json en cijfers.xml op de computers (voor de begeleide inoefening en thuis).
+Les C5.6. Vorige les: C5.5 Practicum SQL: van vraag naar query. Volgende les: E1.1 Een computer in lagen: van app tot chip (nieuw domein).
+Klaarleggen: wisbordjes en stiften, werkblad C5.6 (één per leerling; opdracht 1 bevat de drie bestanden op papier), exit-tickets. De map met leerlingen.csv, leerlingen.json, leerlingen.xml, cijfers.csv, cijfers.json en cijfers.xml op de computers (voor opdracht 6 en voor thuis).
 In de eerste minuut: de werkbladen van het practicum C5.5 innemen (zie slide 2).
 -->
 
@@ -21,7 +21,7 @@ In de eerste minuut: de werkbladen van het practicum C5.5 innemen (zie slide 2).
 clicks: 1
 ---
 
-# Wat is regel.strip() voor de regel van Noor?
+# Wat print dit programma voor de regel van Noor?
 
 ```python
 # leerlingen.csv, regel 3:  2,Noor,4V,Utrecht
@@ -47,12 +47,12 @@ layout: statement
 
 # Dezelfde gegevens, drie bestanden
 
-Werkblad, opdracht 1. Tweetallen, vijf minuten.
+Maak in tweetallen opdracht 1. Jullie hebben vijf minuten.
 
 <!--
 ONTDEKKEN (0:04 tot 0:09). Deel het werkblad uit. Op het papier staan twee leerlingen (Sam en Noor) in drie bestandsvormen: CSV, JSON en XML. De namen zeg ik nog niet als vaknaam; ik zeg "bestand 1, 2 en 3".
-Vijf vragen: a) streep Noors woonplaats aan in alle drie. b) hoe vaak staat het woord woonplaats erin? c) welk bestand lees je het makkelijkst, en welke is het kortst? d) Sam heeft twee cijfers (Wiskunde 6,5 en Engels 7,0). Schrijf ze erbij, in elk van de drie vormen. e) welke vorm vond je bij d het lastigst?
-Loop rond. Verwacht bij d: in bestand 1 (CSV) weten leerlingen niet waar de cijfers heen moeten: ze maken extra kolommen of herhalen Sam. In bestand 2 en 3 (JSON, XML) zetten ze een lijst of tags in Sam.
+Opdracht 1a tot en met 1f. Laat a tot en met d snel maken (2 minuten). De meeste tijd is voor e: Sam krijgt twee cijfers, in elk van de drie bestanden.
+Loop rond. Verwacht bij e: in bestand 1 (CSV) weten leerlingen niet waar de cijfers heen moeten: ze maken extra kolommen of herhalen Sam. In bestand 2 en 3 (JSON, XML) zetten ze een lijst of tags in Sam.
 Zeg niets over "plat" of "genest". Vragen die helpen: "Waar zet je het tweede cijfer?" "Wat gebeurt er als Sam tien cijfers heeft?"
 -->
 
@@ -65,7 +65,7 @@ clicks: 3
 <VormenDrie />
 
 <!--
-ONTDEKKEN (0:09 tot 0:11). Eerst een leerling zijn antwoord op opdracht 1e laten zien, dan klikken. Eén klik per vraag. De klas voorspelt eerst wat er oplicht.
+ONTDEKKEN (0:09 tot 0:11). Eerst een leerling zijn antwoord op opdracht 1e en 1f laten zien, dan klikken. Eén klik per vraag. De klas voorspelt eerst wat er oplicht.
 Zeg waarop de klas let: waar de waarde staat en hoe vaak het woord woonplaats terugkomt. Na klik 3 verklaart een leerling waarom Sam in CSV twee keer staat.
 Klik 1: Noors woonplaats staat in elk bestand op een andere manier: na een komma, tussen aanhalingstekens achter een naam, tussen tags.
 Klik 2: het woord woonplaats staat in CSV 1 keer (de kopregel), in JSON 2 keer (bij elke leerling) en in XML 4 keer (begin en eind, bij elke leerling). Dat is de prijs van een bestand dat zichzelf uitlegt. De bestandsgrootte van acht leerlingen zie je later: 175, 805 en 1235 bytes.
@@ -96,9 +96,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: je noemt de waarde
-- Voorspellen: je zegt wat het programma print
-- Kiezen: je geeft een reden
+- Een waarde aanwijzen in elk bestand
+- Voorspellen wat een programma print
+- Een vorm kiezen met een reden
 
 </Stagger>
 
@@ -124,8 +124,8 @@ with open("leerlingen.csv", encoding="utf-8") as bestand:
 print(leerlingen[1]["woonplaats"])`
 const sam = '{"leerling_id": "1", ...}'
 const stappen = [
-  { regel: 1, zeg: 'csv is een bibliotheek, zoals random. Ik haal hem binnen met import.' },
-  { regel: 2, vars: { leerlingen: '[]' }, zeg: 'Eerst een lege lijst, zoals bij elk bestand uit D1.18.' },
+  { regel: 1, zeg: 'csv is een bibliotheek, zoals random. import haalt hem binnen.' },
+  { regel: 2, vars: { leerlingen: '[]' }, zeg: 'Eerst een lege lijst. Daar komen de leerlingen in.' },
   { regel: 3, zeg: 'Ik open het bestand, net als altijd.' },
   { regel: 4, vars: { rij: sam }, zeg: 'De kopregel geeft de sleutels. Elke regel wordt een dictionary: leerling_id, voornaam, klas, woonplaats.' },
   { regel: 5, vars: { leerlingen: '[Sam]' }, zeg: 'Die dictionary stop ik achteraan de lijst.' },
@@ -138,6 +138,7 @@ const stappen = [
 
 <!--
 UITLEG stap 1 en VOORDOEN (0:12 tot 0:16). Eén nieuw idee: csv.DictReader maakt van elke regel een dictionary, met de kopregel als sleutels. Eén klik per denkstap.
+Klik 1 tot en met 3 vlot achter elkaar: dit kennen ze.
 Klik 1: "csv is een bibliotheek, zoals random in D1.21. Ik haal hem binnen."
 Klik 2: "Eerst een lege lijst, zoals altijd."
 Klik 3: "Ik open het bestand, dat is D1.18."
@@ -185,9 +186,9 @@ with open("cijfers.json", encoding="utf-8") as bestand:
     leerlingen = json.load(bestand)
 print(leerlingen[1]["cijfers"][0]["cijfer"])`
 const stappen = [
-  { regel: 1, zeg: 'json is ook een bibliotheek. Ik haal hem binnen.' },
+  { regel: 1, zeg: 'json is ook een bibliotheek.' },
   { regel: 2, zeg: 'Het bestand openen, hetzelfde als altijd.' },
-  { regel: 3, vars: { leerlingen: '[Sam, Noor, ...]' }, zeg: 'load leest het hele bestand in één keer. Er komen meteen lijsten, dictionaries en gewone getallen uit. Geen lus.' },
+  { regel: 3, vars: { leerlingen: '[Sam, Noor, ...]' }, zeg: 'json.load leest het hele bestand in één keer. Er komen meteen lijsten, dictionaries en gewone getallen uit. Geen lus.' },
   { regel: 4, uit: '8.5', zeg: 'Index 1 is Noor. Sleutel cijfers geeft de lijst. Index 0 is het eerste cijfer. Sleutel cijfer geeft het getal: een echt getal, geen tekst.' },
 ]
 </script>
@@ -208,7 +209,9 @@ Verschil met CSV: er hoeft niets met int() te gebeuren, want 8.5 is hier al een 
 clicks: 1
 ---
 
-# Welk vak is leerlingen[2]["cijfers"][1]["vak"]?
+# Welk vak geeft dit pad?
+
+`leerlingen[2]["cijfers"][1]["vak"]`
 
 Daan is de derde leerling in cijfers.json. Zijn cijfers: 4.5 Wiskunde, 6.0 Engels, 7.0 Informatica, 6.0 Wiskunde.
 
@@ -240,6 +243,8 @@ clicks: 3
   </cijfers>
 </leerling>
 ```
+
+`<klas>` is de begintag, `</klas>` de eindtag. De waarde staat ertussen.
 
 <!--
 UITLEG stap 3 (0:21 tot 0:23). Eén nieuw idee: XML schrijft elk ding tussen een begintag en een eindtag; ertussen staat de inhoud, en dat mag weer andere dingen zijn.
@@ -316,7 +321,7 @@ Minder dan 80% goed: slide 4, klik 3 nog eens, en de tabel van de vorige slide.
 clicks: 1
 ---
 
-# Samen: wat print dit programma?
+# Wat print dit programma? Reken eerst zelf.
 
 ```python
 import csv
@@ -331,7 +336,7 @@ print(totaal)
 <Keuze :opties="['6', '7.0', '39.5', 'TypeError']" :goed="2" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:33). Werkblad opdracht 2. Computers aan, map met de bestanden.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:33). Werkblad opdracht 2. Alleen mijn computer staat aan. De leerlingen schrijven mee op het werkblad.
 2a ik doe (2 minuten): leerlingen.csv lezen en alle voornamen printen. Ik schrijf het programma van slide 7 op, met print(rij["voornaam"]) in de lus. Uitvoer: acht namen, Sam tot Fenna.
 2b wij doen (2 minuten): cijfers.json: alle cijfers van Noor printen. Help wie twijfelt met een vraag: "Wat weet je nu al?" De klas zegt de regels voor: leerlingen[1]["cijfers"], dan een lus. Uitvoer: 8.5, 9.0, 7.5, 8.5.
 2c jij doet (2 minuten): dit programma op papier, 2 minuten. Dan op het wisbordje, dan klikken.
@@ -344,23 +349,21 @@ Minder dan 80% goed: de stappen van de lus op het bord: wat is rij, wat doet if,
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: 3, 4a tot en met 4c
-- Vwo: 3, 5a tot en met 5d
-- Eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Havo: 3 en 4a tot en met 4c
+- Vwo: 3 en 5a tot en met 5d
+- Alleen, op papier, eerst zonder hulp
+- Vast? Lees een hint, dan je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Opdracht 6.
 
-Alleen, op papier. Klaar? Opdracht 6. Thuis: 4d of 5e en 5f.
-
-</div>
+Thuis havo: 4d. Thuis vwo: 5e en 5f.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Anders doe ik eerst 2c klassikaal op het bord en kort ik de tijd in.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Wie bij controle 4 of 5 onder de balk zat, werkt eerst met mij aan 4a (vwo: 3). Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Controle 4 fout: werk eerst met mij aan 3. Controle 5 fout: 4a (vwo 5a). Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Papier is de norm: opdracht 3, 4a tot en met 4c en 5a tot en met 5d zijn op papier. De computer is voor opdracht 6 en voor thuis.
 Havo: opdracht 3 (4 minuten), 4a (3 minuten), 4b en 4c (3 minuten). Vwo: opdracht 3 (3 minuten), 5a en 5b (4 minuten), 5c en 5d (4 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
@@ -372,15 +375,15 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 
 1. `<klas>4H</klas>`: welke vorm, en wat is de waarde?
 2. Welk type is `rij["leerling_id"]` uit een CSV?
-3. Leerling met lijst cijfers: CSV of JSON?
+3. Een leerling heeft een lijst cijfers. CSV of JSON? Waarom?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
 1 is doel 1: XML; de waarde is 4H (de tekst tussen de tags). Een leerling die "HTML" zegt, ziet een verwant idee: vertel dat HTML ook tags heeft, maar andere (voor een webpagina).
 2 is doel 2: tekst (str), ook al zijn het cijfers; int() maakt er een getal van.
-Vraag 3 lees ik voor als: "Een app leest leerlingen, elk met een lijst cijfers: CSV of JSON?"
-3 is doel 3: JSON, want de lijst zit in de leerling. CSV kan het met Sam herhaald, maar dan is het geen lijst meer. Ik zeg erbij dat ze moeten uitleggen waarom.
+Bij vraag 3 zeg ik erbij: "Een app leest dit bestand."
+3 is doel 3: JSON, want de lijst zit in de leerling. CSV kan het met Sam herhaald, maar dan is het geen lijst meer.
 Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 3 goed, dan laat ik aan het begin van de volgende les de tabel van slide 13 nog eens zien.
 -->
 
@@ -390,7 +393,7 @@ layout: end
 
 # Nu naar de computer zelf
 
-Volgende les: E1.1, een computer in lagen
+Volgende les: een computer in lagen
 
 <!--
 AFSLUITING (0:49). Domein C is klaar. Je hebt gegevens bekeken, vertaald naar vragen en leren lezen uit bestanden. Het volgende domein gaat over wat eronder zit: hoe een computer in lagen is opgebouwd.
