@@ -130,12 +130,12 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 10 minuten.** Begin pas als moment 3 en 4 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 2, 3 en 4. De eerste twee minuten werkt iedereen alleen. Er is geen computer nodig. Huiswerk is ongeveer 8 minuten (havo, opdracht 5) of 14 minuten (vwo, opdracht 5 en 6).
+De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 3 en 4 (wie een controlevraag miste: ook opdracht 2). De eerste twee minuten werkt iedereen alleen. Er is geen computer nodig. Huiswerk is ongeveer 8 minuten (havo, opdracht 5) of 14 minuten (vwo, opdracht 5 en 6).
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Welke laag is dit? | samen, 5 en 6 in de les | samen |
-| 2 | Zet de zin weer in elkaar | in de les | in de les |
+| 2 | Zet de zin weer in elkaar | in de les | overslaan |
 | 3 | De kabel valt uit | in de les | in de les |
 | 4 | Kleine of grote pakketjes? | extra | in de les |
 | 5 | Knip zelf een zin in stukken | huiswerk | huiswerk |
@@ -179,9 +179,9 @@ Na de les: vraag 2 alleen stuk 2 opnieuw … %, alles opnieuw … %, raden of do
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 16: het verklapt de uitkomst van het spel.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Per groepje van zeven: een netwerkkaart op A3 met de plekken Z, A tot en met E en O en deze lijnen: Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O. Bij minder dan zeven leerlingen doen tussenstations er twee. Blijven er leerlingen over, laat ze meekijken en tellen welke strookjes zoekraken.
+- Per groepje van zeven: een netwerkkaart op A3 met de plekken Z, A tot en met E en O en deze lijnen: Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O. De tekening staat in [figuren/netwerk.svg](figuren/netwerk.svg); print hem op A3. Bij minder dan zeven leerlingen doen tussenstations er twee. Blijven er leerlingen over, laat ze meekijken en tellen welke strookjes zoekraken.
 - Twee sets van vier strookjes ("Yara, kom vanavond", "om zeven uur", "eten bij mij", "ik kook pasta") en losse strookjes om op te schrijven.
 - Op slide 8, 10, 12 en 13 klik je per stap; terugklikken werkt ook.
 - Bron: R. Braden (1989), RFC 1122, sectie 1.1.3, https://www.rfc-editor.org/rfc/rfc1122 (geraadpleegd 8 december 2026). In sommige Nederlandse leermiddelen heet de laag verbinding "netwerktoegang". De vijf lagen van TCP/IP en de zeven van OSI komen uit de SLO-handreiking, subdomein E1.

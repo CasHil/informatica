@@ -31,7 +31,7 @@ Veelgemaakte fouten: bij 2 "toepassing" (de gebruiker merkt het, maar de laag er
 
 **b.** (T2) Bijvoorbeeld Z-B-E-O, Z-A-C-E-O of Z-A-C-D-O. Controleer dat elke stap een bestaande verbinding is en dat A-D er niet in zit.
 
-**c.** (I) Nee. Haal elke verbinding om de beurt weg en kijk of Z nog bij O kan: dat lukt steeds. Yara heeft twee verbindingen (D-O en E-O), Sam ook (Z-A en Z-B). Pas als D-O en E-O allebei uitvallen, is Yara onbereikbaar.
+**c.** (I) Nee. Haal elke verbinding om de beurt weg en kijk of Z nog bij O kan: dat lukt steeds. Yara heeft twee verbindingen (D-O en E-O), Sam ook (Z-A en Z-B). Er moeten er minstens twee uitvallen: D-O en E-O, of Z-A en Z-B.
 
 **d.** (I) Valt een verbinding of router uit, dan nemen de pakketjes een andere weg en blijft het netwerk werken.
 

@@ -14,7 +14,7 @@ Hoe komt jouw foto bij de ander?
 <!--
 Les E1.6. Vorige les: E1.5 Van Python-code naar machinecode. Volgende les: E1.7 Adressen, namen en routes op internet.
 Klaarleggen: wisbordjes en stiften, werkblad E1.6 (één per leerling), exit-tickets.
-Voor het spel: per groepje van zeven een netwerkkaart op A3 (zie lesplan, Materiaal), een zin in vier strookjes van drie woorden, losse strookjes om op te schrijven, en voor mij een stapeltje stormkaartjes.
+Voor het spel: per groepje van zeven een netwerkkaart op A3 (zie lesplan, Materiaal), een zin in vier strookjes van drie woorden, losse strookjes om op te schrijven. Werkblad pas uitdelen bij slide 16.
 -->
 
 ---
@@ -153,6 +153,7 @@ Wie B kiest, leest "Van" niet: Van staat er juist wel op. Ik laat de klas de bui
 Wie C kiest, denkt aan geheimhouding in plaats van aan wat er op de buitenkant moet staan. Dan ga ik terug naar slide 8.
 Wie D kiest, verwart aankomen met compleet zijn: aankomen kan altijd, maar Yara weet niet of alles er is.
 Heeft minder dan 80% het goed, dan speel ik slide 8 nog een keer af en doe ik klik 4 apart: "Wat gaat er mis zonder dit regeltje?"
+Meteen daarna, duim omhoog of omlaag: "Is het hele bericht in één keer een pakketje?" (nee)
 -->
 
 ---
@@ -181,7 +182,7 @@ clicks: 1
 
 Stuk 3 mist.
 
-<Keuze :opties="['Ze raadt wat stuk 3 was', 'Ze leest de zin zonder stuk 3', 'Ze begint opnieuw bij stuk 1', 'Ze vraagt stuk 3 opnieuw']" :goed="3" />
+<Keuze :opties="['Ze raadt wat stuk 3 was', 'Ze leest de zin zonder stuk 3', 'Ze begint opnieuw bij stuk 1', 'Ze vraagt stuk 3 opnieuw']" :goed="3" />
 
 <!--
 CONTROLE 2 (0:22 tot 0:23), doel 2. De bordjes gaan tegelijk omhoog.
@@ -190,6 +191,7 @@ Wie A kiest, vertrouwt op gokken: "Zou je raden bij 'ik kook ...'?" Een gok kan 
 Wie B kiest, leest door ondanks het gat: de zin klopt dan niet meer.
 Wie C kiest, stuurt te veel opnieuw: dat kost tijd. Alleen wat mist.
 Heeft minder dan 80% het goed, dan speel ik slide 10, klik 5 tot 9, nog een keer af en vraag ik daarna: "Wat stuurde Sam de tweede keer?"
+Meteen daarna, duim omhoog of omlaag: "Is Sam, die het bericht verstuurt, een router?" (nee)
 -->
 
 ---
@@ -201,7 +203,7 @@ clicks: 5
 <Ontvangst />
 
 <!--
-VOORDOEN, hardop denken (0:23 tot 0:26). Bij elke klik hoort één denkstap. Ik denk hardop en de klas zegt na elke klik wat de volgende stap is.
+VOORDOEN, hardop denken (0:23 tot 0:26). Vóór klik 1 schrijft iedereen op wat Yara achtereenvolgens doet. Daarna klik ik door en kijken ze na. Bij elke klik hoort één denkstap. Ik denk hardop en de klas zegt na elke klik wat de volgende stap is.
 Voor klik 1: "Dit heb ik: 4, 2 en 1. Waar begin ik?"
 Klik 1: "Ik leg ze eerst op nummer. De volgorde van aankomst zegt niets, het nummer zegt alles."
 Klik 2: "Nu kijk ik welk vakje leeg is. Vakje 3. Dus stuk 3 mist. Ik ga nog niet lezen, want de zin zou niet kloppen."
@@ -244,6 +246,7 @@ Wie A kiest, denkt dat de app dat doet. De app maakt het bericht, meer niet.
 Wie C kiest, verwart nummers met adressen: internet zet Aan en Van erop, transport het stuknummer.
 Wie D kiest, denkt aan de kabel of wifi: verbinding brengt het naar de volgende buur, meer niet.
 Heeft minder dan 80% het goed, dan speel ik slide 13, klik 2, nog een keer af en vraag ik: "Wat staat er op de buitenkant van deze laag?"
+Meteen daarna, duim omhoog of omlaag: "Is de fysieke laag van E1.1 een van de vier netwerklagen?" (nee)
 -->
 
 ---
@@ -271,7 +274,7 @@ clicks: 3
 - Het pakketje krijgt Aan en Van → <v-click>Internet</v-click>
 
 <!--
-BEGELEIDE INOEFENING (0:29 tot 0:32). Werkblad opdracht 1.
+BEGELEIDE INOEFENING (0:31 tot 0:34). Werkblad opdracht 1; nu deel ik het uit.
 Ik doe situatie 1, hardop: "Een browser is een programma dat ik zelf gebruik. Dus toepassing."
 Wij doen situatie 2 en 3: de klas zegt het antwoord en ik klik en schrijf. Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?" Bij situatie 3: "Wat staat er op de buitenkant? Aan en Van. Dat zet de laag internet erop."
 Jij doet situatie 4 op de volgende slide met een wisbordje (controle 4). Daarna situatie 5 en 6 alleen.
@@ -288,7 +291,7 @@ Je telefoon stuurt het naar de router thuis.
 <Keuze :opties="['Toepassing', 'Transport', 'Internet', 'Verbinding']" :goed="3" />
 
 <!--
-CONTROLE 4 (0:32 tot 0:34), doel 3. De bordjes gaan tegelijk omhoog. Jij doet.
+CONTROLE 4 (0:34 tot 0:36), doel 3. De bordjes gaan tegelijk omhoog. Jij doet.
 Goed is D: het gaat om de stap over één wifi- of kabelverbinding.
 Wie A kiest, denkt aan wat er op het scherm komt, niet aan wat het pakketje doet.
 Wie B kiest, denkt aan het knippen en tellen. Dat was de vorige stap.
@@ -301,7 +304,7 @@ Ik begin pas met het zelfstandig werken als ongeveer 80% het goed heeft. Anders 
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 1 afmaken, 2 en 3
-- Vwo: opdracht 2, 3 en 4
+- Vwo: opdracht 3 en 4
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
@@ -310,9 +313,9 @@ Klaar? Havo 4 of 7, vwo 7. Thuis havo: 5. Thuis vwo: 5 en 6.
 <Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 goed ging.
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 goed ging.
 Ik zeg wat er op de slide staat en wijs de timer aan.
-Wie bij de wisbordjes twijfelde, werkt eerst met mij aan situatie 5 en 6 van opdracht 1. Daarna loop ik rond en vraag ik bij opdracht 2 "Hoe controleer je dat?" en bij opdracht 3 "Wat is je volgende stap?".
+Wie een controlevraag miste, maakt ook opdracht 2. Wie bij de wisbordjes twijfelde, werkt eerst met mij aan situatie 5 en 6 van opdracht 1. Daarna loop ik rond en vraag ik bij opdracht 2 "Hoe controleer je dat?" en bij opdracht 3 "Wat is je volgende stap?".
 Opdracht 5 is huiswerk (havo 8 minuten, vwo 8 plus opdracht 6, samen ongeveer 14).
 -->
 

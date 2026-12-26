@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je ontdekt hoe een bericht van jouw telefoon bij een andere telefoon komt.
 
-Een bericht gaat in **pakketjes** door het netwerk. Elk pakketje heeft een buitenkant met **Aan**, **Van** en het **stuknummer** ("stuk 2 van 4"). Onderweg geeft een **router** het pakketje door aan een buur: een apparaat dat pakketjes doorstuurt. Het netwerk heeft vier lagen:
+Een bericht gaat in **pakketjes** door het netwerk. Elk pakketje heeft een buitenkant met **Aan**, **Van** en het **stuknummer** ("stuk 2 van 4"). Een **router** is een apparaat dat pakketjes doorstuurt. Onderweg geeft elke router het pakketje door aan een buur. Het netwerk heeft vier lagen:
 
 | laag | wat de laag doet |
 | --- | --- |
@@ -60,13 +60,15 @@ Bij Noor komen aan, in deze volgorde: stuk 3, stuk 1, stuk 5, stuk 2. Stuk 4 is 
 
 Sam zit bij Z, Yara bij O. A tot en met E zijn routers. Dit zijn de verbindingen:
 
+![Het netwerk](figuren/netwerk.svg)
+
 Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O
 
 **a.** Noem één weg van Z naar O. ....................................
 
 **b.** De verbinding A-D valt uit. Noem een weg van Z naar O zonder A-D. ....................................
 
-**c.** Is er één verbinding die Yara onbereikbaar maakt als hij uitvalt? Schrijf ja of nee, en hoe je dat hebt gecontroleerd.
+**c.** Is er één verbinding die Yara onbereikbaar maakt als hij uitvalt? Schrijf ja of nee, en hoe je dat hebt gecontroleerd. Hoeveel verbindingen moeten er minstens uitvallen, en welke?
 
 ..................................................................................................
 
