@@ -408,8 +408,8 @@ De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 | R2.1 | [Een epidemie simuleren](lessen/R-computational-science/R2-simuleren/R2.1-een-epidemie-simuleren/lesplan.md) | hv |
 | R2.2 | [Eenvoudige regels, ingewikkeld gedrag](lessen/R-computational-science/R2-simuleren/R2.2-eenvoudige-regels/lesplan.md) | hv |
 | R2.3 | [Klopt het model? Vergelijken met metingen](lessen/R-computational-science/R2-simuleren/R2.3-klopt-het-model/lesplan.md) | hv |
-| R2.4 | [Proeven doen met een simulatie](lessen/R-computational-science/R2-simuleren/R2.4-proeven-doen-met-een-simulatie/lesplan.md) | hv |
-| R2.5 | [Practicum: een eigen model](lessen/R-computational-science/R2-simuleren/R2.5-practicum-een-eigen-model/lesplan.md) | hv |
+| R2.4 | [Experimenteren met een simulatie](lessen/R-computational-science/R2-simuleren/R2.4-proeven-doen-met-een-simulatie/lesplan.md) | hv |
+| R2.5 | [Practicum: je eigen model bouwen](lessen/R-computational-science/R2-simuleren/R2.5-practicum-een-eigen-model/lesplan.md) | hv |
 | R2.6 | [Eindopdracht: een vraag uit een ander vak beantwoorden](lessen/R-computational-science/R2-simuleren/R2.6-eindopdracht-een-vraag-uit-een-ander-vak/lesplan.md) | hv |
 | R1.5 | [Hoe gevoelig is het model?](lessen/R-computational-science/R1-modelleren/R1.5-hoe-gevoelig-is-het-model/lesplan.md) | v |
 | R2.7 | [Afrondingsfouten die oplopen](lessen/R-computational-science/R2-simuleren/R2.7-rekenfouten-die-oplopen/lesplan.md) | v |
