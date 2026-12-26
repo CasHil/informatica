@@ -34,7 +34,7 @@ Brug: "Vorige les zochten we ontwerp dat tegen je werkt. Vandaag gaan we alle on
 
 ---
 
-# Hoeveel ontwerpkeuzes tel je? Schrijf een getal
+# Hoeveel ontwerpkeuzes tel je?
 
 <Ontleedscherm :zonder="true" />
 
@@ -256,7 +256,7 @@ De rest van opdracht 1 is huiswerk, opdracht 4 is extra. Geen computer nodig.
 # Wat neem je mee uit deze les?
 
 1. Een filmapp toont: "87% past bij jou". Ontleed.
-2. Noem iets ontbrekends bij Stapjes, niet van je blad.
+2. Noem iets dat bij Stapjes ontbreekt, maar niet op je blad staat.
 3. Je verwacht meer wandelen door de reeks. Hoe controleer je dat?
 
 <!--
