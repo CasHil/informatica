@@ -6,7 +6,7 @@ Naam: ............................................  Klas: ..............
 
 ## Sorteer de kaartjes
 
-Knip de acht kaartjes onderaan dit blad uit. Leg ze in deze volgorde op de plekken: 61, 18, 4, 37, 12, 29, 85, 50. Sorteer ze van klein naar groot. Je mag alleen twee kaartjes met elkaar wisselen. Je buur turft elke wissel.
+Je krijgt per tweetal acht kaartjes. Leg ze in deze volgorde op de plekken: 61, 18, 4, 37, 12, 29, 85, 50. Sorteer ze van klein naar groot. Je mag alleen twee kaartjes met elkaar wisselen. Je buur turft elke wissel.
 
 | plek | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ Aantal wissels, eerste keer: ........ Begin opnieuw en probeer het met minder. T
 
 ## Opdracht 1: sorteer zes getallen
 
-> **Zo werkt sorteren door selectie (selection sort).** Zoek elke ronde de kleinste in het ongesorteerde deel (rechts) en wissel hem met de eerste plek van dat deel. Het gesorteerde deel (links) groeit elke ronde met één. Bij n getallen ben je na n − 1 rondes klaar.
+> **Zo werkt sorteren door selectie (selection sort).** Zoek elke ronde de kleinste in het ongesorteerde deel (rechts) en wissel hem met de eerste plek van dat deel. Ligt de kleinste daar al, dan wissel je niet. Het gesorteerde deel (links) groeit elke ronde met één. Bij n getallen ben je na n − 1 rondes klaar.
 
 Sorteer `41 16 33 8 27 12` door selectie. Ronde 1 vul je samen met de klas in, ronde 2 met je buur en de rest alleen.
 
@@ -83,7 +83,7 @@ De functie geeft: ........
 
 ............................................................
 
-**c.** De lus in `sorteer` loopt tot `len(lijst) - 1`, niet tot `len(lijst)`. Leg uit waarom dat genoeg is. Gaat het mis als je `len(lijst)` schrijft?
+**c.** De lus in `sorteer` loopt tot `len(lijst) - 1`, niet tot `len(lijst)`. Leg uit waarom dat genoeg is. Gaat het mis als je `len(lijst)` schrijft? Tip: hoeveel kaarten liggen er in die extra ronde nog in het ongesorteerde deel?
 
 ............................................................
 
@@ -106,9 +106,9 @@ print(getallen)
 | rand: één element | `[5]` | | |
 | rand: lege lijst | `[]` | | |
 
-## Opdracht 5: loont sorteren?
+## Opdracht 5: is sorteren de moeite waard?
 
-Loont het om de lijst eerst te sorteren? Schrijf bij elke situatie ja of nee, met de reden in één zin.
+Is het de moeite waard (loont het) om de lijst eerst te sorteren? Schrijf bij elke situatie ja of nee, met de reden in één zin.
 
 **a.** Je zoekt één keer of Daan in de klassenlijst van 28 leerlingen staat.
 
@@ -150,18 +150,9 @@ Ja / nee, want: ........................................
 
 ............................................................
 
-**b.** Sorteer `2 3 1 2` door selectie en tel de wissels. Het kan ook met minder wissels. Schrijf op welke wissels jij doet.
+**b.** Nu mogen getallen dubbel voorkomen. Zoek een rij van drie getallen die je met één wissel kunt sorteren, terwijl sorteren door selectie er twee doet.
 
 ............................................................
-
----
-
-## Kaartjes om uit te knippen
-
-| | | | |
-| :---: | :---: | :---: | :---: |
-| **61** | **18** | **4** | **37** |
-| **12** | **29** | **85** | **50** |
 
 ## Hints
 
@@ -184,5 +175,14 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 2.** Hoeveel wissels doet één ronde hoogstens?
 - **Opdracht 6, hint 3.** Bij c: begin met een rij die al goed ligt.
 - **Opdracht 7, hint 1.** Bij a: hoe zet jij namen op volgorde?
-- **Opdracht 7, hint 2.** Bij b: kijk welke 2 sorteren door selectie in ronde 2 kiest.
-- **Opdracht 7, hint 3.** Probeer eerst de 3 met de laatste 2 te wisselen.
+- **Opdracht 7, hint 2.** Bij b: neem twee gelijke getallen en één getal dat anders is.
+- **Opdracht 7, hint 3.** Zet het grootste getal vooraan. Tel dan de wissels van het algoritme.
+
+<div style="page-break-before: always"></div>
+
+## Kaartjes (voor de docent: print deze bladzijde één keer per tweetal)
+
+| | | | |
+| :---: | :---: | :---: | :---: |
+| **61** | **18** | **4** | **37** |
+| **12** | **29** | **85** | **50** |
