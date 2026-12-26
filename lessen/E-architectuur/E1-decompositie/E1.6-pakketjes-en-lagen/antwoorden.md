@@ -62,11 +62,15 @@ Veelgemaakte fouten: bij 2 "toepassing" (de gebruiker merkt het, maar de laag er
 
 ## Opdracht 7
 
-(T2) In ons model is dat verbinding, in het TCP/IP-model fysiek.
+**a.** (T2) In ons model is dat verbinding, in het TCP/IP-model fysiek.
+
+**b.** (I) Ja: als het laatste stuk verloren gaat. Yara heeft 1, 2 en 3 en ziet geen gat. Ze weet niet dat er een stuk 4 was.
+
+**c.** (I) Zet op het laatste pakketje "laatste". Gaat juist dat pakketje verloren, dan ziet Yara nergens "laatste". Ze weet dan dat ze nog niet klaar is en vraagt na een tijdje opnieuw. Met "van 4" op elk pakketje weet ze het aan elk stuk.
 
 ## Exit-ticket
 
 1. (R) Doel 1. Aan, zodat routers weten waarheen; Van, zodat de ontvanger kan antwoorden; het stuknummer, zodat de volgorde en een ontbrekend stuk te zien zijn. Veelgemaakte antwoorden: "voor de veiligheid" of alleen Aan.
 2. (T1) Doel 2. Alleen stuk 2 opnieuw vragen en pas lezen als alles er is. Veelgemaakte antwoorden: alles opnieuw laten sturen, raden, of doorlezen zonder stuk 2.
-3. (R) Doel 3. Toepassing, transport, internet, verbinding, met één klus, bijvoorbeeld: transport knipt en telt. Veelgemaakte fout: de drie lagen van E1.1 noemen.
+3. (R) Doel 3. Toepassing, transport, internet, verbinding, met bij elke laag de klus, bijvoorbeeld: transport knipt en telt. Veelgemaakte fout: de drie lagen van E1.1 noemen.
 4. Eigen antwoord. Gebruik de antwoorden bij de start van E1.7.

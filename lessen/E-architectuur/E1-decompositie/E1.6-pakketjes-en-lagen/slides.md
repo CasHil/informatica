@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
 
-# Hoe komt een bericht aan?
+# Hoe een bericht over internet reist
 
-Pakketjes en lagen
+Hoe komt jouw foto bij de ander?
 
 <!--
 Les E1.6. Vorige les: E1.5 Van Python-code naar machinecode. Volgende les: E1.7 Adressen, namen en routes op internet.
@@ -23,7 +23,7 @@ clicks: 1
 
 # In welke laag zit je chat-app?
 
-Je stuurt een foto. Schrijf de letter op je wisbordje.
+Je stuurt een foto.
 
 <Keuze :opties="['Fysieke laag', 'Logische laag', 'Toepassingslaag', 'In geen enkele laag']" :goed="2" />
 
@@ -40,10 +40,10 @@ Na de klik zeg ik: "Die app zit in de toepassingslaag. Maar de foto moet naar ee
 
 # Ronde 1: stuur de zin door het netwerk
 
-- Zender knipt de zin in vier strookjes
+- Sam knipt de zin in vier strookjes
 - Op een strookje staan alleen woorden
-- Geef een strookje aan een buur
-- Ontvanger probeert de zin te lezen
+- Geef een strookje alleen aan een buur
+- Yara probeert de zin te lezen
 
 <!--
 ONTDEKKEN, ronde 1 (0:04 tot 0:07). Groepjes van zeven: zender (Sam), ontvanger (Yara) en vijf tussenstations, elk op een plek van de netwerkkaart.
@@ -58,9 +58,9 @@ Ik grijp niet in. Na twee of drie minuten stop ik het spel en vraag ik: "Wat gin
 # Ronde 2: schrijf op de buitenkant
 
 - Je mag nu op de buitenkant schrijven
-- Een tussenstation kiest nooit de vorige buur
-- Storm: ik haal één pakketje weg
-- Yara mist iets? Yara vraagt het opnieuw
+- Geef een strookje nooit meteen terug
+- Storm: ik haal één strookje weg
+- Mist Yara iets? Yara vraagt het opnieuw
 
 <!--
 ONTDEKKEN, ronde 2 (0:07 tot 0:12). Nieuwe strookjes, dezelfde zin. Ik geef niets cadeau: de groepjes bedenken zelf wat er op de buitenkant moet.
@@ -76,6 +76,8 @@ layout: statement
 ---
 
 # Wat moest er op de buitenkant staan?
+
+Noem één ding en zeg het hardop.
 
 <!--
 ONTDEKKEN, nabespreking (0:12 tot 0:13). Ik vraag het aan de klas en schrijf op het bord wat de groepjes noemen.
@@ -105,9 +107,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: wat Aan, Van en nummer doen
-- Beschrijven: wat de ontvanger bij verlies doet
-- Noemen: de vier lagen met elk één klus
+- Uitleggen wat Aan, Van en nummer doen
+- Beschrijven wat de ontvanger bij verlies doet
+- De vier lagen en hun klus noemen
 
 </Stagger>
 
@@ -122,7 +124,7 @@ Doel 1 controleer ik met controle 1, doel 2 met controle 2 en het exit-ticket, d
 clicks: 4
 ---
 
-# Wat zet de buitenkant erop?
+# Wat staat er op de buitenkant?
 
 <Pakketje />
 
@@ -281,7 +283,7 @@ clicks: 1
 
 # Een pakketje gaat over wifi. Welke laag?
 
-Je telefoon zendt het naar de router thuis.
+Je telefoon stuurt het naar de router thuis.
 
 <Keuze :opties="['Toepassing', 'Transport', 'Internet', 'Verbinding']" :goed="3" />
 
@@ -303,11 +305,7 @@ Ik begin pas met het zelfstandig werken als ongeveer 80% het goed heeft. Anders 
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 4 of 7. Thuis: opdracht 5, vwo ook 6.
-
-</div>
+Klaar? Havo 4 of 7, vwo 7. Thuis havo: 5. Thuis vwo: 5 en 6.
 
 <Timer :minuten="10" />
 
@@ -324,12 +322,12 @@ Opdracht 5 is huiswerk (havo 8 minuten, vwo 8 plus opdracht 6, samen ongeveer 14
 
 1. Waarom heeft een pakketje een buitenkant?
 2. Pakketje 2 van 5 mist. Wat doet de ontvanger?
-3. Noem de vier netwerklagen en één klus.
+3. Noem de vier netwerklagen en hun klus.
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1. Aan zodat tussenstations weten waarheen, Van zodat de ontvanger kan antwoorden, stuknummer zodat de volgorde en het ontbrekende stuk te zien zijn (doel 1). 2. Alleen stuk 2 opnieuw vragen en pas lezen als alles er is (doel 2). 3. Toepassing, transport, internet, verbinding, met bijvoorbeeld transport knipt en telt (doel 3).
+Antwoorden: 1. Aan zodat tussenstations weten waarheen, Van zodat de ontvanger kan antwoorden, stuknummer zodat de volgorde en het ontbrekende stuk te zien zijn (doel 1). 2. Alleen stuk 2 opnieuw vragen en pas lezen als alles er is (doel 2). 3. Toepassing, transport, internet, verbinding, met bij elke laag de klus, zoals transport knipt en telt (doel 3).
 Na de les noteer ik per antwoord het percentage. Is bij vraag 2 minder dan 80% goed, dan stel ik aan het begin van E1.7 één extra mondelinge vraag over het opnieuw vragen.
 -->
 

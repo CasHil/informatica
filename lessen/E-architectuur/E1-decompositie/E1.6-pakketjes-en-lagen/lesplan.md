@@ -130,7 +130,7 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 10 minuten.** Begin pas als moment 3 en 4 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 2, 3 en 4. De eerste twee minuten werkt iedereen alleen. Er is geen computer nodig.
+De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 2, 3 en 4. De eerste twee minuten werkt iedereen alleen. Er is geen computer nodig. Huiswerk is ongeveer 8 minuten (havo, opdracht 5) of 14 minuten (vwo, opdracht 5 en 6).
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -140,7 +140,7 @@ De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo op
 | 4 | Kleine of grote pakketjes? | extra | in de les |
 | 5 | Knip zelf een zin in stukken | huiswerk | huiswerk |
 | 6 | Bevestigingen | overslaan | huiswerk |
-| 7 | Vijf en zeven lagen | extra | extra |
+| 7 | Lagen en een lastig stuk | extra | extra |
 
 Wie bij moment 3 of 4 fout had, maakt eerst met jou situatie 5 en 6. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3).
 
@@ -150,7 +150,7 @@ Wie bij moment 3 of 4 fout had, maakt eerst met jou situatie 5 en 6. Vraag tijde
 
 1. Waarom heeft een pakketje een buitenkant? (doel 1)
 2. Stuk 2 van 5 mist. Wat doet de ontvanger? (doel 2)
-3. Noem de vier netwerklagen en één klus. (doel 3)
+3. Noem de vier netwerklagen en hun klus. (doel 3)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 2 alleen stuk 2 opnieuw … %, alles opnieuw … %, raden of doorlezen … %. Heeft minder dan 80% vraag 2 goed, vraag dan bij de start van E1.7: "Een stuk mist. Wat vraagt de ontvanger opnieuw?"
@@ -161,7 +161,7 @@ Na de les: vraag 2 alleen stuk 2 opnieuw … %, alles opnieuw … %, raden of do
 
 - **Havo:** de buitenkant, het opnieuw vragen en de vier lagen herkennen (opdracht 1 tot en met 3).
 - **Vwo:** in opdracht 4 rekenen aan kleine tegen grote pakketjes; in opdracht 6 zien dat het stuknummer ook een dubbel pakketje herkent.
-- **Sneller klaar:** opdracht 4 (havo) of 7.
+- **Sneller klaar:** opdracht 4 (havo) of 7. Bij 7b en 7c zoekt de klas uit waarom "van 4" nodig is.
 - **Meer steun nodig:** leg bij opdracht 2 eerst alleen de stukken op nummer.
 
 ## Misconcepties
@@ -181,7 +181,7 @@ Na de les: vraag 2 alleen stuk 2 opnieuw … %, alles opnieuw … %, raden of do
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Per groepje van zeven: een netwerkkaart op A3 met de plekken Z, A tot en met E en O en deze lijnen: Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O. Bij minder dan zeven leerlingen doen tussenstations er twee.
+- Per groepje van zeven: een netwerkkaart op A3 met de plekken Z, A tot en met E en O en deze lijnen: Z-A, Z-B, A-C, B-C, A-D, B-E, C-D, C-E, D-O, E-O. Bij minder dan zeven leerlingen doen tussenstations er twee. Blijven er leerlingen over, laat ze meekijken en tellen welke strookjes zoekraken.
 - Twee sets van vier strookjes ("Yara, kom vanavond", "om zeven uur", "eten bij mij", "ik kook pasta") en losse strookjes om op te schrijven.
 - Op slide 8, 10, 12 en 13 klik je per stap; terugklikken werkt ook.
 - Bron: R. Braden (1989), RFC 1122, sectie 1.1.3, https://www.rfc-editor.org/rfc/rfc1122 (geraadpleegd 8 december 2026). In sommige Nederlandse leermiddelen heet de laag verbinding "netwerktoegang". De vijf lagen van TCP/IP en de zeven van OSI komen uit de SLO-handreiking, subdomein E1.

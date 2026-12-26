@@ -55,9 +55,9 @@ const MODELLEN: Model[] = [
 ]
 
 const TEKSTEN = [
-  'Dit model heeft vier lagen: toepassing, transport, internet en verbinding. Het TCP/IP-model wordt vaak zo beschreven.',
-  'TCP/IP wordt ook in vijf lagen beschreven. De laag verbinding is dan in tweeën gesplitst: datalink (de afspraken tussen twee buren, zoals wifi of ethernet) en fysiek (de kabel of het radiosignaal zelf).',
-  'Het OSI-model heeft zeven lagen. De toepassing is in drieën gesplitst: toepassing, presentatie (hoe gegevens worden voorgesteld) en sessie (een gesprek openen en sluiten). Internet heet hier netwerk.',
+  'Ons model heeft vier lagen. Zo wordt TCP/IP vaak beschreven.',
+  'In vijf lagen is verbinding gesplitst: datalink (afspraken tussen twee buren) en fysiek (kabel of radiosignaal).',
+  'OSI heeft zeven lagen. De toepassing is in drieën gesplitst. Internet heet hier netwerk.',
 ]
 const tekst = computed(() => TEKSTEN[stap.value])
 
