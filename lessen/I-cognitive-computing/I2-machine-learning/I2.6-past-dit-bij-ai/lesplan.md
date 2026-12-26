@@ -16,7 +16,7 @@ Regels, een model of een mens: wie laat je dit doen? De klas kiest bij zes probl
 
 Woorden in deze les: **model**, **trainen**, **trainingsdata** en **testdata** zoals in I2.2 tot en met I2.4, en nieuw: **vooroordeel** en **proxy**. Omdat "fout" in I2.4 een getal is, heet de derde vraag hier "Wat kost een verkeerde uitkomst?": het gaat om de gevolgen voor mensen.
 
-I3.1 begint met vraag 2 van het exit-ticket en gebruikt de map `materiaal` die je op slide 16 uitdeelt.
+I3.1 (zelf een model trainen) gebruikt de map `materiaal` die je op slide 16 uitdeelt.
 
 ## Leerdoelen
 
@@ -58,7 +58,7 @@ Het langste stuk uitleg achter elkaar is slide 9: 5 minuten, met een voorspellin
 - B: de leerling geeft het model een bedoeling.
 - D: de leerling ziet niet dat het model werkt zoals het gemaakt is.
 
-Vraag daarna mondeling: "In welk van de vier processen, waarnemen, leren, redeneren of handelen, komt een vooroordeel uit voorbeelden terecht?" (I1.2). Leren. Noemt iemand waarnemen, vraag dan: "Waar kwamen de voorbeelden vandaan?"
+Vraag daarna mondeling: "In welk van de vier processen, waarnemen, leren, redeneren of handelen, komt een vooroordeel uit voorbeelden terecht?" (de vier processen uit I1.2). Leren. Noemt iemand waarnemen, vraag dan: "Waar kwamen de voorbeelden vandaan?"
 
 ## Uitleg in kleine stappen
 
@@ -88,18 +88,11 @@ Zeg: "Het model is niet slecht. Het telt wat in de trainingsdata staat, en dat z
 
 **Slide 11, 3 minuten.** De Europese AI-verordening deelt AI-systemen in vier klassen in. Hoe groter de gevolgen, hoe meer eisen, zoals toezicht van een mens. Vraag: "Waar valt de extra begeleiding van slide 7?" Hoog risico (onderwijs).
 
-**Verbinding:** op slide 9 zeg je dat Daan in I2.4 het toeval uit zijn voorbeelden overnam, en dit model de oneerlijkheid. Op slide 11 koppel je de risicoklassen aan de derde vraag van slide 5.
+**Verbinding:** op slide 9 zeg je dat Daan in I2.4 (trainen en testen) het toeval uit zijn voorbeelden overnam, en dit model de oneerlijkheid. Op slide 11 koppel je de risicoklassen aan de derde vraag van slide 5.
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 4 minuten.** Casus: een school wil met een model kiezen wie extra begeleiding krijgt. Vraag bij elke klik eerst de klas om het antwoord.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Kun je de regel opschrijven? Een cijfer onder de 5,5? Dan mis je de leerling die thuis iets heeft meegemaakt. Er is geen duidelijke regel." |
-| 2 | "Zijn er goede voorbeelden? We hebben oude lijsten. Maar waren dat goede keuzes, of gewoon de keuzes van toen? Dat is niet hetzelfde." |
-| 3 | "Wat kost een verkeerde uitkomst? Wie wordt overgeslagen, krijgt geen hulp. Dat is groot." |
-| 4 | "Een model kan helpen een lijst te maken, maar een mens beslist. Ik zeg dus ook wie het laatste woord heeft." |
+**Slide 7, 4 minuten.** Casus: een school wil met een model kiezen wie extra begeleiding krijgt. Vraag bij elke klik eerst de klas om het antwoord. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -133,7 +126,9 @@ Zeg bij moment 4 dat ook 95% op de testdata niets zegt over eerlijkheid: testdat
 
 **Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen. Doe anders eerst klassikaal: bij moment 3 opdracht 2c, bij moment 4 casus 1c en 1d.
 
-De slide zegt het al: iedereen maakt opdracht 1c tot en met 1e en opdracht 2; vwo ook 2f. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Opdracht 3 (vwo, computer), 4 en 5 zijn huiswerk.
+Iedereen maakt opdracht 1c tot en met 1e en opdracht 2; vwo ook 2f. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
+
+Huiswerk, ongeveer 20 minuten: havo 4 en 5, vwo 3, 4 en 5. Wie thuis geen computer heeft, schrijft bij 3 alleen de voorspellingen op en draait het programma op school.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -180,8 +175,8 @@ Na de les: vraag 1, alle drie … %. Vraag 2: "een andere kolom verraadt de groe
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 13: eerder verklapt het de drie vragen.
+- Eén wisbordje en stift per leerling, één briefje per leerling voor het exit-ticket.
 - Een computer met Python voor opdracht 3 (vwo, huiswerk), en de code van het werkblad als bestand `besluiten.py`. Deel het op slide 16 uit.
 - De map `materiaal` van I3.1, om op slide 16 uit te delen.
 - Bronnen (regels en voorbeelden veranderen):

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leert kiezen wanneer een computer iets mag doen en wanneer een mens moet beslissen.
+
 > **Drie vragen.** Hiermee beoordeel je of AI past.
 > 1. Kun je de regel opschrijven?
 > 2. Zijn er veel goede voorbeelden?
@@ -38,9 +40,13 @@ Beantwoord bij elk probleem de drie vragen. Kies daarna: **A** regels, **B** een
 | 3 Wat kost een verkeerde uitkomst? | |
 | Keuze (A, B of C) en reden | |
 
-**d.** Wat mag het model bij c wel doen, en wat niet?
+**d.** Schrijf op wat het model bij c wel mag doen, en wat niet.
 
-**e.** Het model leert van aanvragen die **vroeger** zijn gecontroleerd. Wat is daar het risico van?
+.....................................................................................................
+
+**e.** Het model leert van aanvragen die **vroeger** zijn gecontroleerd. Schrijf op wat daar het risico van is.
+
+.....................................................................................................
 
 ## Opdracht 2: wat leert het model?
 
@@ -94,11 +100,17 @@ Dit zijn 24 besluiten van vroeger over wie mocht meedoen aan een talentprogramma
 | club ja | | |
 | club nee | | |
 
-**d.** Bij welke twee kolommen is het verschil in toelating het grootst?
+**d.** Schrijf op bij welke twee kolommen het verschil in toelating het grootst is.
 
-**e.** Een leerling uit wijk B heeft een 9 en zit niet in een club. Een leerling uit wijk A heeft een 5 en zit in een club. Wie werd vroeger vaker toegelaten: een leerling zoals de eerste of zoals de tweede? Is dat eerlijk? Leg uit.
+.....................................................................................................
 
-**f.** (vwo) Je haalt de kolom "wijk" weg en traint het model op de andere kolommen. Waarom verandert er dan bijna niets?
+**e.** Leerling 1 zit in wijk B, heeft een 9 en zit niet in een club. Leerling 2 zit in wijk A, heeft een 5 en zit in een club. Wie van deze twee soorten leerlingen werd vroeger vaker toegelaten? Is dat eerlijk? Leg uit.
+
+.....................................................................................................
+
+**f.** (vwo) Je haalt de kolom "wijk" weg en traint het model op de andere kolommen. Leg uit waarom er dan bijna niets verandert.
+
+.....................................................................................................
 
 ## Opdracht 3: tellen met Python (vwo)
 
@@ -145,9 +157,13 @@ def kans(besluiten, kolom, waarde):
 print(kans(besluiten, "wijk", "A"))
 ```
 
-**a.** Wat geeft `kans(besluiten, "wijk", "B")`? Schrijf eerst je voorspelling op. Controleer het daarna met de computer.
+**a.** Voorspel wat `kans(besluiten, "wijk", "B")` geeft. Controleer het daarna met de computer.
 
-**b.** Print ook `kans(besluiten, "club", "ja")` en `kans(besluiten, "club", "nee")`. Wat valt je op?
+Voorspelling: ........................
+
+**b.** Print ook `kans(besluiten, "club", "ja")` en `kans(besluiten, "club", "nee")`. Schrijf op wat je opvalt.
+
+.....................................................................................................
 
 **c.** Pas de `for`-lus uit `kans` aan zodat het programma telt hoeveel leerlingen uit wijk B met een cijfer van 7 of hoger zijn toegelaten, en hoeveel het er in totaal zijn.
 
@@ -186,3 +202,22 @@ Bedenk een probleem waarvoor je een model zou willen gebruiken, bijvoorbeeld voo
 **b.** Welke gegevens heb je nodig, en hoe kom je eraan?
 
 **c.** Welke groep zou het model kunnen benadelen? Wat kun je daaraan doen?
+
+**d.** Stel dat een model bij opdracht 2 uit wijk A en B precies even veel leerlingen toelaat. Is het dan eerlijk? Leg uit met een voorbeeld.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kun je in een paar stappen opschrijven hoe je het doet?
+- **Opdracht 1, hint 2.** Denk bij vraag 3 aan de persoon die last heeft als het misgaat.
+- **Opdracht 1, hint 3.** Bij e: wie koos vroeger welke aanvragen werden gecontroleerd?
+- **Opdracht 2, hint 1.** Tel eerst alleen de rijen van wijk A.
+- **Opdracht 2, hint 2.** Bij e: zoek alle leerlingen uit wijk B met een 7 of hoger. Hoeveel werden toegelaten?
+- **Opdracht 2, hint 3.** Bij f: vergelijk de kolommen wijk en club rij voor rij.
+- **Opdracht 3, hint 1.** Bij c moet de `if` twee dingen controleren.
+- **Opdracht 3, hint 2.** Bij d: begin met `toegelaten, totaal = kans(besluiten, kolom, waarde)`.
+- **Opdracht 4, hint 1.** Denk bij elke stelling aan de 24 besluiten van opdracht 2.
+- **Opdracht 5, hint 1.** Hoe erg is het voor iemand als dit systeem het fout heeft?
+- **Opdracht 6, hint 1.** Neem een probleem van school, je sport of je bijbaan.
+- **Opdracht 6, hint 2.** Bij d: kijk binnen één wijk naar de cijfers van wie wel en niet mag.

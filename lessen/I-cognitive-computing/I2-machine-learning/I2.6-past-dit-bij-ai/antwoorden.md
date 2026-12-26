@@ -106,6 +106,8 @@ Dit is een vereenvoudigde indeling van de Europese AI-verordening (Verordening (
 
 Eigen antwoord. Let erop dat de leerling alle drie de vragen beantwoordt en bij c een echte groep noemt.
 
+**d.** (I) Niet per se. Een model kan uit beide wijken er evenveel toelaten en binnen wijk B toch een 5 kiezen en een 9 afwijzen. Gelijke aantallen per groep zeggen nog niet dat elke leerling eerlijk is beoordeeld.
+
 ## Wisbordvragen en exit-ticket
 
 - Voorkennis: C. Controle 1: A. Controle 2: nee (een rekenfout is een programmeerfout, geen vooroordeel in de data). Controle 3: B. Controle 4: D. Controle 5: opdracht 1b is A, regels (of de reden die de leerling geeft op de drie vragen).
