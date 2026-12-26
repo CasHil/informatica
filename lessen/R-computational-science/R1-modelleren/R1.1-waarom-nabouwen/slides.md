@@ -435,7 +435,7 @@ layout: end
 
 # Waar komen de regels vandaan?
 
-Volgende les: van verschijnsel naar regels
+Volgende les: een model maken, van metingen naar regels
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op R1.2. "Jullie kregen 20% groei en 40 vangst gewoon van mij. Maar hoe weet je dat een kopje thee elke stap 10% van het verschil met de kamer verliest? Volgende les halen we de regel zelf uit metingen."
