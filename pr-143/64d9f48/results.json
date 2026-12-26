@@ -1,0 +1,1445 @@
+{
+  "version": 3,
+  "sha": "64d9f483a35fb262c5e21b5d677e1fa47037ff45",
+  "baseSha": "75ded3062e33839152034b1c90e54c4585992a48",
+  "preview": "https://pr-143.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D2.1 opens with what the student learns",
+      "path": "/les/D2.1/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je voorspelt regel voor regel wat het programma van een ander doet.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je voorspelt regel voor regel wat het programma van een ander doet.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "Kun jij voorspellen wat de computer doet?"
+        }
+      ],
+      "path": "/dia/D2.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "Kun jij voorspellen wat de computer doet?"
+        }
+      ],
+      "path": "/dia/D2.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "Kun jij voorspellen wat de computer doet?"
+        }
+      ],
+      "path": "/dia/D2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "Kun jij voorspellen wat de computer doet?"
+        }
+      ],
+      "path": "/dia/D2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma doet raar. Waar begin je?"
+        }
+      ],
+      "path": "/dia/D2.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma doet raar. Waar begin je?"
+        }
+      ],
+      "path": "/dia/D2.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma doet raar. Waar begin je?"
+        }
+      ],
+      "path": "/dia/D2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "Je programma doet raar. Waar begin je?"
+        }
+      ],
+      "path": "/dia/D2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "Code lezen en de uitvoer voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "Debuggen: fouten in code vinden"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "Code lezen en de uitvoer voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "Debuggen: fouten in code vinden"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.1 Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "D2.1 Code lezen en de uitvoer voorspellen"
+        }
+      ],
+      "path": "/les/D1.28/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.1 Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "D2.1 Code lezen en de uitvoer voorspellen"
+        }
+      ],
+      "path": "/les/D1.28/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.1 Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "D2.1 Code lezen en de uitvoer voorspellen"
+        }
+      ],
+      "path": "/les/D1.28/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.1 Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "D2.1 Code lezen en de uitvoer voorspellen"
+        }
+      ],
+      "path": "/les/D1.28/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.1 Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "D2.1 Code lezen en de uitvoer voorspellen"
+        }
+      ],
+      "path": "/les/D1.28/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.1 Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "D2.1 Code lezen en de uitvoer voorspellen"
+        }
+      ],
+      "path": "/les/D1.28/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.1 Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "D2.1 Code lezen en de uitvoer voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D2.1: Code lezen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D2.1: Code lezen en de uitvoer voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T1) 3 100."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T1) 3 100. Wie 2 100 schrijft, is midden in ronde 3 gestopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d. (I) Bijvoorbeeld m(\"aabba\") geeft \"aba\": de letter a staat er nog twee keer in. Of m(\"aba\") geeft \"aba\". De functie kijkt alleen naar het teken direct ervoor."
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Klopt wel: m(\"boom\") geeft \"bom\". Klopt niet: m(\"aba\") geeft \"aba\", de letter a staat er nog twee keer in. De zin klopt alleen als gelijke letters in het woord naast elkaar staan, want de functie kijkt alleen naar het teken direct ervoor."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Een functie zet de buur op het verkeerde been als hij op iets bekends lijkt, maar één regel anders doet. Voorbeelden: een else die ook iets verandert, een regel die net buiten de if staat, of >= waar je > verwacht."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.2 Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "D2.2 Debuggen: fouten in code vinden"
+        }
+      ],
+      "path": "/les/D2.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.1 Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "D2.1 Code lezen en de uitvoer voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D2.1: Code lezen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D2.1: Code lezen en de uitvoer voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T1) 3 100."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T1) 3 100. Wie 2 100 schrijft, is midden in ronde 3 gestopt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d. (I) Bijvoorbeeld m(\"aabba\") geeft \"aba\": de letter a staat er nog twee keer in. Of m(\"aba\") geeft \"aba\". De functie kijkt alleen naar het teken direct ervoor."
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Klopt wel: m(\"boom\") geeft \"bom\". Klopt niet: m(\"aba\") geeft \"aba\", de letter a staat er nog twee keer in. De zin klopt alleen als gelijke letters in het woord naast elkaar staan, want de functie kijkt alleen naar het teken direct ervoor."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Een functie zet de buur op het verkeerde been als hij op iets bekends lijkt, maar één regel anders doet. Voorbeelden: een else die ook iets verandert, een regel die net buiten de if staat, of >= waar je > verwacht."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.2 Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "D2.2 Debuggen: fouten in code vinden"
+        }
+      ],
+      "path": "/les/D2.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.1 Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "D2.1 Code lezen en de uitvoer voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken (vwo heeft daarna D1.26 tot en met D1.28 gehad)"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren (vwo heeft daarna D1.26 tot en met D1.28 gehad)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.2 Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "D2.2 Debuggen: fouten in code vinden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één werkblad per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje met stift en een briefje voor het exit-ticket. Verder naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Klik slide 5 snel door (de klas heeft de tabel al op papier) en vraag alleen bij klik 4 door. Is dat niet genoeg, kort dan het zelfstandig werken in tot 7 minuten; havo maakt opdracht 4 thuis af, vwo opdracht 5. Sla controle 3 en 4 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Klik slide 5 snel door (de klas heeft de tabel al op papier) en vraag alleen bij klik 4 door. Is dat niet genoeg, kort dan het zelfstandig werken in tot 7 minuten; havo maakt opdracht 4 thuis af, vwo opdracht 6. Sla controle 3 en 4 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 22 min Een ophaalvraag uit D1.8 en D1.14: wat print een programma van vier regels dat in een lus een totaal opbouwt? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 22 min Een ophaalvraag uit D1.8 en D1.14 (lussen met een totaal): wat print een programma van vier regels dat in een lus een totaal opbouwt? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Uit D1.11: \"Een functie print 5 en heeft geen return. Wat zit er in x na x = f()?\" None; de 5 komt wel op het scherm. Dat heb je nodig bij \"wat komt eruit\" op slide 8."
+        },
+        {
+          "kind": "added",
+          "text": "Uit D1.11 (functies met return): \"Een functie print 5 en heeft geen return. Wat zit er in x na x = f()?\" None; de 5 komt wel op het scherm. Dat heb je nodig bij \"wat komt eruit\" op slide 8."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Eerst kijken: waar begint het, welke functies zijn er, in welke volgorde draaien ze Rekenen; kaders tekenen (D1.12)"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Eerst kijken: waar begint het, welke functies zijn er, in welke volgorde draaien ze Een lus sporen; kaders tekenen (D1.12)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 8, 3 minuten: eerst kijken. Elke klik licht de regels op waar je over praat."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Tien regels. Ik begin niet bij regel 1 te rekenen; ik kijk eerst naar het geheel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Waar begint het? De def-regels slaat de computer op. De eerste regel die echt draait, is regel 9.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Welke functies zijn er? korting: er gaat een prijs in, er komt een getal uit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"toon: er gaat een bedrag in, er komt niets uit. Hij zet iets op het scherm.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"In welke volgorde? Regel 9, dan 10. Op regel 10 eerst de binnenste aanroep: korting, dan toon. Uitvoer: Te betalen: 50.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 10, 6 minuten: dan sporen. Een functie met nietszeggende namen, aangeroepen met [4, 7, 2, 9, 5]. Zeg elke ronde dezelfde drie zinnen: \"Wat is x?\", \"Wat is het antwoord op de vraag?\", \"Wat verandert er?\""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Het programma begint op regel 10: f met een lijst van vijf getallen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "vóór 2 \"Welke kolommen? Elke variabele die verandert: x, n en v. En de vraag van de if: x > v.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Vóór de lus: v is 4, n is 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ronde 1: is 4 groter dan 4? Nee. n en v blijven.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ronde 2: 7 is groter dan 4. n wordt 1, v wordt 7.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Ronde 3: 2 groter dan 7? Nee. Ik vergelijk met de 7 van nu, niet met de 4 van het begin.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Ronde 4: 9 is groter dan 7. n wordt 2, v wordt 9.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Ronde 5: 5 groter dan 9? Nee.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"De lijst is op. return n: er gaat 2 terug, en regel 10 print 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Vanaf klik 4 zegt de klas de regel voor en klik je daarna. Na klik 8 legt een leerling uit waarom er 2 wordt geprint."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 11, 3 minuten: dan benoemen. Lees de tabel van slide 10 per kolom."
+        },
+        {
+          "kind": "removed",
+          "text": "\"De kolom v: 4, 4, 7, 7, 9, 9. Hij gaat alleen omhoog: v onthoudt het grootste getal tot nu toe.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"De kolom n gaat omhoog precies als v verandert: n telt hoe vaak er een nieuw grootste getal komt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"In één zin: de functie telt hoe vaak het record wordt verbeterd. Wat, niet hoe.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik: \"Met die zin kan ik namen geven. Bij verspringen: 4, 7, 2, 9 en 5 meter. Twee keer een nieuw record.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 8, 3 minuten: eerst kijken. Elke klik licht de regels op waar je over praat. De vaste vragen: waar begint het, welke functies zijn er, en in welke volgorde draaien ze?"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 10, 6 minuten: dan sporen. Een functie met nietszeggende namen, aangeroepen met [4, 7, 2, 9, 5]. Zeg elke ronde dezelfde drie zinnen: \"Wat is x?\", \"Wat is het antwoord op de vraag?\", \"Wat verandert er?\" Na klik 8 legt een leerling uit waarom er 2 wordt geprint. De zinnen staan op de slide, de vragen vóór een klik in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 11, 3 minuten: dan benoemen. Lees de tabel van slide 10 per kolom en zeg dan in één zin wat de functie doet. Wat, niet hoe."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2b 12 Is de uitvoer van f raden op het oog sporen, ja of nee? Nee 2 Zeg: sporen is elke ronde een regel in de tabel invullen"
+        },
+        {
+          "kind": "removed",
+          "text": "3 13 Opdracht 2c: wat print het programma met g? 2 2 Ronde 4 tot en met 6 samen; opdracht 3 wordt voor iedereen de eerste"
+        },
+        {
+          "kind": "added",
+          "text": "2b 12 Je raadt de uitvoer van f, zonder tabel. Is dat sporen, ja of nee? Nee 2 Zeg: sporen is elke ronde een regel in de tabel invullen"
+        },
+        {
+          "kind": "added",
+          "text": "3 13 Opdracht 2c: wat print het programma met g? 2 2 De hele klas, ook vwo, doet 3a op het bord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1510 min Begin pas als moment 3 en 4 goed gingen; begin anders opdracht 3 klassikaal. Alles op papier. De eerste twee minuten werkt iedereen alleen en zonder hulp; daarna eerst de buur, dan jij. Wie bij moment 3 of 4 onder de balk bleef, begint met jou aan opdracht 3."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1510 min Onder de 80%: de hele klas, ook vwo, doet eerst opdracht 3a samen op het bord. Boven de 80%: alleen wie het fout had, maakt 3a met jou. Alles op papier. De eerste twee minuten werkt iedereen alleen en zonder hulp; daarna eerst de buur, dan jij. Wie bij moment 3 of 4 een fout antwoord had, begint met jou aan opdracht 3a."
+        },
+        {
+          "kind": "added",
+          "text": "Dit moet in de les af. Havo: 3 en 4a tot en met 4c. Vwo: 5a tot en met 5c."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Een programma met twee functies en een lijst van dictionaries in de les (6 min) in de les (5 min)"
+        },
+        {
+          "kind": "added",
+          "text": "4 Een programma met twee functies en een lijst van dictionaries in de les (6 min) huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 Doen twee functies hetzelfde? extra huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "6 Doen twee functies hetzelfde? extra in de les, rest thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 17, 1 minuut. De vooruitblik: \"Vandaag deed de code wat er stond. In D2.2 staat er iets anders dan de schrijver bedoelde, en zoek jij uit waar.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 17, 1 minuut. De vooruitblik: \"Vandaag deed de code wat er stond. In D2.2 (debuggen) staat er iets anders dan de schrijver bedoelde, en zoek jij uit waar.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: slaat opdracht 3 over en doet in de les opdracht 5: sporen, benoemen en met een tegenvoorbeeld laten zien dat een bijna goede zin niet klopt. Thuis beredeneert vwo of twee functies die er anders uitzien altijd hetzelfde geven (opdracht 6), de aanloop naar D2.5 en B1.8."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: slaat opdracht 3 over en doet in de les opdracht 5: sporen, benoemen en met een tegenvoorbeeld laten zien dat een bijna goede zin niet klopt. Daarna beredeneert vwo of twee functies die er anders uitzien altijd hetzelfde geven (opdracht 6), de aanloop naar code herschrijven (D2.5) en bewijzen dat code klopt (B1.8)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.2 Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "D2.2 Debuggen: fouten in code vinden"
+        }
+      ],
+      "path": "/les/D2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 12,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.1 Code lezen: voorspel de uitvoer"
+        },
+        {
+          "kind": "added",
+          "text": "D2.1 Code lezen en de uitvoer voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken (vwo heeft daarna D1.26 tot en met D1.28 gehad)"
+        },
+        {
+          "kind": "added",
+          "text": "D1.25 Eigen programma 4: afronden en presenteren (vwo heeft daarna D1.26 tot en met D1.28 gehad)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.2 Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "D2.2 Debuggen: fouten in code vinden"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één werkblad per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje met stift en een briefje voor het exit-ticket. Verder naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Klik slide 5 snel door (de klas heeft de tabel al op papier) en vraag alleen bij klik 4 door. Is dat niet genoeg, kort dan het zelfstandig werken in tot 7 minuten; havo maakt opdracht 4 thuis af, vwo opdracht 5. Sla controle 3 en 4 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Klik slide 5 snel door (de klas heeft de tabel al op papier) en vraag alleen bij klik 4 door. Is dat niet genoeg, kort dan het zelfstandig werken in tot 7 minuten; havo maakt opdracht 4 thuis af, vwo opdracht 6. Sla controle 3 en 4 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 22 min Een ophaalvraag uit D1.8 en D1.14: wat print een programma van vier regels dat in een lus een totaal opbouwt? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 22 min Een ophaalvraag uit D1.8 en D1.14 (lussen met een totaal): wat print een programma van vier regels dat in een lus een totaal opbouwt? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Uit D1.11: \"Een functie print 5 en heeft geen return. Wat zit er in x na x = f()?\" None; de 5 komt wel op het scherm. Dat heb je nodig bij \"wat komt eruit\" op slide 8."
+        },
+        {
+          "kind": "added",
+          "text": "Uit D1.11 (functies met return): \"Een functie print 5 en heeft geen return. Wat zit er in x na x = f()?\" None; de 5 komt wel op het scherm. Dat heb je nodig bij \"wat komt eruit\" op slide 8."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Eerst kijken: waar begint het, welke functies zijn er, in welke volgorde draaien ze Rekenen; kaders tekenen (D1.12)"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Eerst kijken: waar begint het, welke functies zijn er, in welke volgorde draaien ze Een lus sporen; kaders tekenen (D1.12)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 8, 3 minuten: eerst kijken. Elke klik licht de regels op waar je over praat."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Tien regels. Ik begin niet bij regel 1 te rekenen; ik kijk eerst naar het geheel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Waar begint het? De def-regels slaat de computer op. De eerste regel die echt draait, is regel 9.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Welke functies zijn er? korting: er gaat een prijs in, er komt een getal uit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"toon: er gaat een bedrag in, er komt niets uit. Hij zet iets op het scherm.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"In welke volgorde? Regel 9, dan 10. Op regel 10 eerst de binnenste aanroep: korting, dan toon. Uitvoer: Te betalen: 50.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 10, 6 minuten: dan sporen. Een functie met nietszeggende namen, aangeroepen met [4, 7, 2, 9, 5]. Zeg elke ronde dezelfde drie zinnen: \"Wat is x?\", \"Wat is het antwoord op de vraag?\", \"Wat verandert er?\""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Het programma begint op regel 10: f met een lijst van vijf getallen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "vóór 2 \"Welke kolommen? Elke variabele die verandert: x, n en v. En de vraag van de if: x > v.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Vóór de lus: v is 4, n is 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ronde 1: is 4 groter dan 4? Nee. n en v blijven.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ronde 2: 7 is groter dan 4. n wordt 1, v wordt 7.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Ronde 3: 2 groter dan 7? Nee. Ik vergelijk met de 7 van nu, niet met de 4 van het begin.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Ronde 4: 9 is groter dan 7. n wordt 2, v wordt 9.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Ronde 5: 5 groter dan 9? Nee.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"De lijst is op. return n: er gaat 2 terug, en regel 10 print 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Vanaf klik 4 zegt de klas de regel voor en klik je daarna. Na klik 8 legt een leerling uit waarom er 2 wordt geprint."
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 11, 3 minuten: dan benoemen. Lees de tabel van slide 10 per kolom."
+        },
+        {
+          "kind": "removed",
+          "text": "\"De kolom v: 4, 4, 7, 7, 9, 9. Hij gaat alleen omhoog: v onthoudt het grootste getal tot nu toe.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"De kolom n gaat omhoog precies als v verandert: n telt hoe vaak er een nieuw grootste getal komt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "\"In één zin: de functie telt hoe vaak het record wordt verbeterd. Wat, niet hoe.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik: \"Met die zin kan ik namen geven. Bij verspringen: 4, 7, 2, 9 en 5 meter. Twee keer een nieuw record.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 8, 3 minuten: eerst kijken. Elke klik licht de regels op waar je over praat. De vaste vragen: waar begint het, welke functies zijn er, en in welke volgorde draaien ze?"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 10, 6 minuten: dan sporen. Een functie met nietszeggende namen, aangeroepen met [4, 7, 2, 9, 5]. Zeg elke ronde dezelfde drie zinnen: \"Wat is x?\", \"Wat is het antwoord op de vraag?\", \"Wat verandert er?\" Na klik 8 legt een leerling uit waarom er 2 wordt geprint. De zinnen staan op de slide, de vragen vóór een klik in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 11, 3 minuten: dan benoemen. Lees de tabel van slide 10 per kolom en zeg dan in één zin wat de functie doet. Wat, niet hoe."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2b 12 Is de uitvoer van f raden op het oog sporen, ja of nee? Nee 2 Zeg: sporen is elke ronde een regel in de tabel invullen"
+        },
+        {
+          "kind": "removed",
+          "text": "3 13 Opdracht 2c: wat print het programma met g? 2 2 Ronde 4 tot en met 6 samen; opdracht 3 wordt voor iedereen de eerste"
+        },
+        {
+          "kind": "added",
+          "text": "2b 12 Je raadt de uitvoer van f, zonder tabel. Is dat sporen, ja of nee? Nee 2 Zeg: sporen is elke ronde een regel in de tabel invullen"
+        },
+        {
+          "kind": "added",
+          "text": "3 13 Opdracht 2c: wat print het programma met g? 2 2 De hele klas, ook vwo, doet 3a op het bord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1510 min Begin pas als moment 3 en 4 goed gingen; begin anders opdracht 3 klassikaal. Alles op papier. De eerste twee minuten werkt iedereen alleen en zonder hulp; daarna eerst de buur, dan jij. Wie bij moment 3 of 4 onder de balk bleef, begint met jou aan opdracht 3."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1510 min Onder de 80%: de hele klas, ook vwo, doet eerst opdracht 3a samen op het bord. Boven de 80%: alleen wie het fout had, maakt 3a met jou. Alles op papier. De eerste twee minuten werkt iedereen alleen en zonder hulp; daarna eerst de buur, dan jij. Wie bij moment 3 of 4 een fout antwoord had, begint met jou aan opdracht 3a."
+        },
+        {
+          "kind": "added",
+          "text": "Dit moet in de les af. Havo: 3 en 4a tot en met 4c. Vwo: 5a tot en met 5c."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Een programma met twee functies en een lijst van dictionaries in de les (6 min) in de les (5 min)"
+        },
+        {
+          "kind": "added",
+          "text": "4 Een programma met twee functies en een lijst van dictionaries in de les (6 min) huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 Doen twee functies hetzelfde? extra huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "6 Doen twee functies hetzelfde? extra in de les, rest thuis"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 17, 1 minuut. De vooruitblik: \"Vandaag deed de code wat er stond. In D2.2 staat er iets anders dan de schrijver bedoelde, en zoek jij uit waar.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 17, 1 minuut. De vooruitblik: \"Vandaag deed de code wat er stond. In D2.2 (debuggen) staat er iets anders dan de schrijver bedoelde, en zoek jij uit waar.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: slaat opdracht 3 over en doet in de les opdracht 5: sporen, benoemen en met een tegenvoorbeeld laten zien dat een bijna goede zin niet klopt. Thuis beredeneert vwo of twee functies die er anders uitzien altijd hetzelfde geven (opdracht 6), de aanloop naar D2.5 en B1.8."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: slaat opdracht 3 over en doet in de les opdracht 5: sporen, benoemen en met een tegenvoorbeeld laten zien dat een bijna goede zin niet klopt. Daarna beredeneert vwo of twee functies die er anders uitzien altijd hetzelfde geven (opdracht 6), de aanloop naar code herschrijven (D2.5) en bewijzen dat code klopt (B1.8)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.2 Debuggen: soorten fouten en een aanpak"
+        },
+        {
+          "kind": "added",
+          "text": "D2.2 Debuggen: fouten in code vinden"
+        }
+      ],
+      "path": "/les/D2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
