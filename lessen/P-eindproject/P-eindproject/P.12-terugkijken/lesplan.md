@@ -1,4 +1,4 @@
-# Lesplan P.12: Terugkijken, wat heb je gemaakt en wat doet het met mensen?
+# Lesplan P.12: Eindproject 12: terugkijken op je project
 
 Wie wint er bij een bestel-app voor de kantine, en wie verliest? Aan de leerling zonder telefoon denkt bijna niemand, en juist die staat langer te wachten. Met die blik kijken de groepen naar hun eigen product: wie heeft er last van en wat bewaart het over mensen? Daarna schrijft iedereen een eigen terugblik, met een echt moment in plaats van "de volgende keer beter plannen".
 
@@ -10,9 +10,9 @@ Wie wint er bij een bestel-app voor de kantine, en wie verliest? Aan de leerling
 | **Niveau** | havo en vwo; vwo voegt een ethisch dilemma met drie lenzen en een wetenschappelijke context toe |
 | **Duur** | 50 minuten; les 12 en laatste les van het eindproject |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.11 Presenteren en opleveren |
+| **Vorige les** | P.11 Eindproject 11: presenteren en opleveren |
 | **Volgende les** | geen; het eindproject is hiermee klaar en gaat naar het nakijken |
-| **Voorkennis** | belanghebbenden en waarden (F3.3), de drie ethische lenzen gevolgen, plichten en rechten, deugden (F3.3), een fout van het ontwerp is meestal niet de fout van de gebruiker (F1.1), de testers, de reactie van de gebruiker en het testrapport (P.10, P.11), terugkijken op een practicum met een concreet moment (D1.25) |
+| **Voorkennis** | belanghebbenden en waarden (F3.3, het afwegen van een ethische keuze), de drie ethische lenzen gevolgen, plichten en rechten, deugden (F3.3), een fout van het ontwerp is meestal niet de fout van de gebruiker (F1.1), de testers, de reactie van de gebruiker en het testrapport (P.10, P.11), terugkijken op een practicum met een concreet moment (D1.25) |
 
 **Mijlpaal 12: de terugblik.** Vandaag is bewijs voor onderdeel 10, terugblik (10%, alleen), en onderdeel 8, samenwerken en proces (10%, alleen). Niveau 2 vraagt wat werkte met een voorbeeld, wat het product voor de gebruiker doet, en een ethische vraag met wat de groep eraan deed. Niveau 3 vraagt ook een concreet moment en de ethische vraag van twee kanten; vwo voegt een dilemma en een vakgebied toe.
 
@@ -92,15 +92,7 @@ Begonnen in de exit-tickets van P.11 veel eerste zinnen met "wij hebben … gema
 
 **Slide 9, 3 minuten.** Kluslijst: vier personen en een maatregel, een klik per stap. De klas let op wie in de groep ontbrak.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ria wint. Eén overzicht van wie wat doet. Dat was het doel." |
-| 2 | "De kinderen zien wat er van hen verwacht wordt. Maar de lijst is van Ria: ze kiezen niet mee. Dat is allebei." |
-| 3 | "Opa heeft geen computer. Hij gebruikt het product niet, en toch verliest hij: hij kan de lijst niet zien. Niemand in de groep had hem bedacht." |
-| 4 | "Daan en Yara leren en hebben een echte gebruiker. Zij winnen het meest; daarom kijk ik extra naar wie niet in de groep zit." |
-| 5 | "Wat doe ik eraan? De kinderen laten meekiezen, en een afdruk van de lijst op de koelkast. Dat kost bijna niets. Doe ik niets, dan schrijf ik het op bij wat het product niet kan." |
-
-Sluit af met vraag 4: "Wat bewaart het? De namen van het gezin en de klussen, op één laptop. Weinig, maar het zijn persoonsgegevens: bewaar ze niet langer dan nodig."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -150,6 +142,7 @@ Vraag bij het rondlopen: staat er iemand in de tabel die het product niet gebrui
 | 4c | De samenwerking: een moment en een tip | 3 minuten |
 | 4d | De ethische vraag van twee kanten | 4 minuten |
 | 5 en 6 | Vwo: het dilemma met drie lenzen en het vakgebied | thuis |
+| 7 | Bestaat er een product waarbij niemand verliest? | extra |
 
 Vraag bij 4b en 4c: "Is dit een moment of een algemene zin?" Zeg niet wat ze moeten vinden; het cijfer komt achteraf, met het raamwerk van P.1.
 
@@ -180,7 +173,7 @@ Na de les: vraag 1 persoon en maatregel … % (alleen een gebruiker … %), vraa
 
 - **Havo:** de tabel en één maatregel, een terugblik met een moment bij product, proces en samenwerking, en de ethische vraag van twee kanten. De lenzen herkennen ze bij controle 4; toepassen hoeft niet.
 - **Vwo:** hetzelfde, plus opdracht 5 (een dilemma met de drie lenzen, een keuze en het eigen handelen) en opdracht 6 (een vakgebied en wat de test wel en niet bewijst).
-- **Sneller klaar:** de terugblik van een groepsgenoot lezen en één tip geven, met toestemming; of de bekende gebreken in de README aanvullen met een voorstel.
+- **Sneller klaar:** opdracht 7. Voor 7b mag de leerling een groepsgenoot vragen die ook klaar is.
 - **Meer steun nodig:** begin het moment in het logboek: zoek de les waarin iets misging.
 
 ## Misconcepties
@@ -202,7 +195,7 @@ Na de les: vraag 1 persoon en maatregel … % (alleen een gebruiker … %), vraa
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De terugblik wordt ingeleverd.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket en de blaadjes voor de tweede beoordeling door groepsgenoten (P.1).
+- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket. De tweede beoordeling door groepsgenoten staat op het werkblad.
 - Per leerling het logboek; per groep de reactie van de gebruiker of het testrapport.
 - Slide 4, 9 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Bron voor "drie testers vinden ongeveer twee van de drie problemen": Nielsen en Landauer, "A mathematical model of the finding of usability problems", INTERCHI'93 (1993); zie P.10. Controleer titel en jaar voordat je de bron noemt.
