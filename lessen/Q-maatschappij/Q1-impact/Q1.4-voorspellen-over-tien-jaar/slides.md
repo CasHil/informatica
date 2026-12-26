@@ -12,7 +12,7 @@ layout: cover
 Wat doet een uitvinding over tien jaar?
 
 <!--
-Les Q1.4. Vorige les: Q1.3 (Nieuws, bubbels en democratie). Volgende les: Q2.1 (Van wie is het?). Bouwt op Q1.1 (keten met dus, neveneffect). Q1.3 eindigde met: wat betekent dit voor over tien jaar?
+Les Q1.4. Vorige les: Q1.3 (Nieuws, filterbubbels en democratie). Volgende les: Q2.1 (Van wie is het?). Bouwt op Q1.1 (keten met dus, neveneffect). Q1.3 eindigde met: wat betekent dit voor over tien jaar?
 Klaarleggen: wisbordjes en stiften, losse blaadjes (één per leerling) voor het ontdekken, werkblad Q1.4, exit-tickets.
 De auto is een bekend voorbeeld uit de geschiedenis, zonder cijfers. De andere technieken zijn voorbeelden.
 -->
