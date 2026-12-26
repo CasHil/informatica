@@ -65,7 +65,7 @@ Het langste stuk uitleg achter elkaar is 5 minuten (slide 7), met een voorspelli
 
 **Slide 2, 3 minuten.** "Je hebt een idee voor een programma. Wat doe je eerst?" Iedereen houdt het wisbordje tegelijk omhoog.
 
-- Goed: B (opschrijven wat het moet kunnen), zoals de eisen in D1.9.
+- Goed: B (opschrijven wat het moet kunnen), zoals de eisen bij het raadspel (D1.9).
 - C (het hoofdprogramma typen): de eerste stap van het bouwen, maar dat is les 2. Vraag: "Hoe weet je welke functies je aanroept?" Uit het ontwerp.
 - A (de moeilijkste functie): begint midden in het programma. Bezoek deze leerling straks het eerst.
 - D (een bibliotheek importeren): die kies je pas als je weet wat je nodig hebt.
@@ -91,7 +91,7 @@ Niemand typt vandaag. Alle programma's werken met tekst (`input` en `print`), zo
 
 1. Slide 3: "Ik leen vaak spullen uit en weet dan niet meer aan wie. Dit zijn mijn zeven wensen voor een uitleenlijst. Ik heb één les om te bouwen. Welke drie bouw ik eerst, zodat ik na die les al iets heb?" Eén wisbordje per tweetal, één minuut.
 2. Bordjes omhoog. Tel hardop welke letters je veel ziet en vraag één tweetal: "Waarom deze drie?"
-3. Klik 1, jouw drie (A, B en D): "Zonder toevoegen en tonen heb ik niets. Met tellen doet het al iets wat een papiertje niet kan. Een andere derde wens mag, zolang hij klein is." Klik 2: "Bewaren voelt belangrijk, maar ik kan zonder bestand alles testen." Klik 3: "Een bericht sturen kan ik niet met wat we geleerd hebben. Die streep ik weg. Dat is kiezen, geen falen."
+3. Klik 1 tot en met 3. De zinnen per klik staan in de notities.
 4. Een leerling zegt wat we net deden. Dan klik 4 en slide 4: de kern en de uitbreidingen.
 
 Helpende vragen: "Wat kun je met alleen wens C?" en "Welke wens kun je testen zonder de andere?"
@@ -105,18 +105,13 @@ Helpende vragen: "Wat kun je met alleen wens C?" en "Welke wens kun je testen zo
 
 Vragen over de beoordeling beantwoord je straks aan tafel.
 
-**Verbinding:** op slide 7 komen de boom en de functiekaart van D1.19 terug, en de lijst van dictionaries als de kaarten van D1.17.
+**Verbinding:** op slide 7 komen de boom en de functiekaart van D1.19 (een probleem opdelen) terug, en de lijst van dictionaries als de kaarten van D1.17.
 
 ## Voordoen (hardop denken)
 
 **Slide 7, 5 minuten: van kern naar ontwerp.** Het ontwerpblad van de uitleenlijst vult zich in vier klikken; het is hetzelfde blad als op het werkblad. Noem de voorbeeldwaarden hardop. Haakt een tweetal af, geef dan eerst een voorbeeldwaarde en vraag daarna naar de functie.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Een eis begint met 'Het programma', en ik moet hem kunnen testen. Het programma zegt hoeveel spullen één persoon heeft. Test: Noor heeft er twee, dan moet er 2 staan." |
-| 2 | "Wat moet het programma onthouden? Per spul: wat het is en wie het heeft. Dat is een dictionary, en ik heb er veel: een lijst van dictionaries, zoals de kaarten van D1.17. Ik schrijf één voorbeeld uit." |
-| 3 | "Elke eis is hier één deeltaak: vraag een spul, toon de lijst, tel per persoon. Het menu dat steeds terugkomt, laat ik in het hoofdprogramma." |
-| 4 | Vraag eerst: "`tel_spullen`: wat gaat erin?" Klik. "De lijst en een naam; eruit komt een getal. Uit `toon_lijst` komt niets: die laat alleen iets zien. Dat schrijf ik op, dan haal ik `print` en `return` straks niet door elkaar." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Dit blad is mijn bouwtekening. Volgende les typ ik alleen nog wat hier staat."
 
@@ -210,6 +205,6 @@ Na de les: vraag 1 goed … %, eis zonder test … %. Vraag 2: eruit is een waar
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; ze bewaren het vier lessen en leveren het in met het programma).
 - De lijst met tweetallen bij de deur.
-- Wisbordjes en stiften (bij slide 3 één per tweetal), naamstokjes, briefjes voor het exit-ticket, een pen om af te tekenen.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes en een pen om af te tekenen.
 - Geen computers. De kaart van `random` en `math` uit D1.21 mag erbij.
 - Slide 6 toont de route; die komt in D1.23 tot en met D1.25 terug.

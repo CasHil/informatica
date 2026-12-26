@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Dit leer je.** Je bedenkt zelf een programma en maakt er een plan voor.
+
 **Bewaar dit werkblad.** Je gebruikt het vier lessen en levert het in les 4 in, samen met je programma.
 
 ## De opdracht
@@ -159,6 +161,12 @@ Vul vandaag de kolom "ons plan" in. De andere twee kolommen vul je aan het eind 
 
 Mijlpaal 1, ontwerp goedgekeurd: ............
 
+## Stap 7 (extra): maak je ontwerp stuk
+
+Bedenk iets wat een gebruiker kan typen waardoor je programma fout gaat. Welke functie moet dat opvangen?
+
+Wat typt de gebruiker: ............................................ Functie: ............................................
+
 ## Logboek les 1 (ieder voor zich)
 
 Wat heb ik vandaag gedaan? ............................................................................
@@ -172,3 +180,17 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 Maak het ontwerp af (stap 3 tot en met 6) en schrijf bij elke kern-eis een test in de tabel van stap 2. Typen mag nog niet.
 
 Vwo: schrijf bij één kern-eis ook een randgeval op, bijvoorbeeld een lege lijst of een naam die niet voorkomt. Zo'n test op de rand van wat kan heet een randgeval.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 1, hint 1.** Waar houd jij zelf een lijstje van bij? Of kijk in het menu.
+- **Stap 1, hint 2.** Lees in het menu de kolom met de kern. Kies een idee waarvan je alle drie de dingen snapt.
+- **Stap 2, hint 1.** Wat moet de gebruiker minstens kunnen om er iets aan te hebben?
+- **Stap 2, hint 2.** Begin met "Het programma toont". Schrijf daarnaast wat je typt en wat je dan op het scherm ziet.
+- **Stap 3, hint 1.** Kijk in je eisen. Van welk ding bewaar je er meer dan één?
+- **Stap 3, hint 2.** Schrijf eerst op wat je van één zo'n ding weet. Zet dat daarna tussen accolades.
+- **Stap 4, hint 1.** Kijk naar elke eis. Welk werkwoord zit erin?
+- **Stap 5, hint 1.** Wat moet de functie weten om zijn werk te doen? Dat gaat erin.
+- **Stap 5, hint 2.** Heeft het hoofdprogramma daarna iets nodig, zoals een getal? Dan komt dat eruit.

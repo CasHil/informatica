@@ -107,6 +107,10 @@ Voor havo is alleen schrijven naar een bestand genoeg; dat is D1.18. Een lijst v
 - **Slide 2:** B (R). **Slide 8:** C (T1). **Slide 9:** A (T2). **Slide 11:** B (T2). De betekenis van de foute antwoorden staat in het lesplan.
 - **Slide 3:** A, B en D. Een ander derde element is goed als het klein is en al iets doet (bijvoorbeeld E). C als eerste keuze is niet goed: zonder toevoegen valt er niets te bewaren.
 
+## Stap 7 (extra)
+
+(I) Goed is een invoer met de functie die hem moet opvangen, bijvoorbeeld: een cijfer `zeven` in woorden, bij `vraag_cijfer`. Of: het gemiddelde van een lege lijst, bij `gemiddelde`. Niet alles kan de klas al opvangen; dat opschrijven is ook goed.
+
 ## Exit-ticket
 
 1. (T2, doel 1) Bijvoorbeeld (cijferoverzicht): "Het programma geeft het gemiddelde van alle cijfers." Test: de cijfers 6 en 8 staan in de lijst, ik kies `g` en zie 7.0. Veelgemaakte fouten: een eis zonder getal of invoer ("het programma rekent goed"), een wens ("het moet leuk zijn") en een test zonder verwachte uitkomst.
