@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Je eerste programma
+# Je eerste programma in Python
 
-Opdrachten in volgorde
+Kun jij voorspellen wat de computer doet?
 
 <!--
 Les D1.1. Vorige les: van probleem naar stappenplan (S.2). Volgende les: variabelen (D1.2).
@@ -42,11 +42,7 @@ Tweede vraag mondeling, uit S.1: "Hoe loste de computer de puzzel met de wolf, d
 - Dan: kiezen en herhalen
 - Daarna: functies, lijsten en een eigen programma
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
 Elke les bouwt voort op de vorige.
-
-</div>
 
 <!--
 OVERZICHT (0:02 tot 0:03). De voorstructurering: wat deze reeks lessen oplevert en hoe ze samenhangen.
@@ -104,9 +100,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: de uitvoer letterlijk opschrijven
-- Schrijven: typen, bewaren en uitvoeren
-- Aanwijzen: regel en fout, dan herstellen
+- Precies voorspellen wat op het scherm komt
+- Zelf een programma typen en uitvoeren
+- Een fout vinden en herstellen
 
 </Stagger>
 
@@ -356,11 +352,7 @@ Heeft minder dan 80% een werkend programma, dan doe ik 2a nog één keer voor en
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Maak opdracht 7.
-
-</div>
+Klaar? Opdracht 7. Thuis havo: 6. Thuis vwo: 6 afmaken.
 
 <Timer :minuten="10" />
 

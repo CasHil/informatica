@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je schrijft je eerste programma, voorspelt wat het doet en herstelt fouten.
+
 ## Opdracht 1: zet de opdrachten in de goede volgorde
 
 Werk met je buur, zonder computer. Deze vijf opdrachten horen bij één programma, maar ze staan door elkaar. `print` zet de tekst tussen de aanhalingstekens op het scherm.
@@ -28,7 +30,10 @@ Volgorde: ....  ....  ....  ....  ....
 .....................................
 ```
 
-**c.** Kijk hoe je docent jouw programma uitvoert. Schrijf twee dingen op die je nu weet over hoe de computer een programma uitvoert.
+**c.** Kijk hoe je docent het programma uitvoert. Schrijf twee dingen op die je nu over de computer weet.
+
+1. ....................................................................
+2. ....................................................................
 
 ## Opdracht 2: voer je eerste programma uit
 
@@ -50,7 +55,7 @@ Dit is mijn eerste programma.
 
 **b.** Haal het laatste aanhalingsteken van regel 2 weg en voer het programma uit. Welk regelnummer staat in de foutmelding? ........
 
-**c.** Wat staat er op de laatste regel van de foutmelding?
+**c.** Schrijf de laatste regel van de foutmelding over. ............................................
 
 **d.** Staat `Hallo, ik ben er!` nog op het scherm? ........
 
@@ -105,11 +110,11 @@ Python antwoordt:
 SyntaxError: unterminated string literal (detected at line 2)
 ```
 
-**a.** In welke regel zit de fout?
+**a.** In welke regel zit de fout? ........
 
 **b.** Schrijf die regel op zoals hij moet zijn.
 
-**c.** Wat stond er op het scherm vóór de foutmelding?
+**c.** Wat stond er op het scherm vóór de foutmelding? ........
 
 ## Opdracht 5: herstel de fouten
 
@@ -126,7 +131,7 @@ print("Groetjes, Daan")
 
 **b.** Welke twee tekens ontbraken, en in welke regels?
 
-**c.** Hoeveel fouten meldt Python per keer?
+**c.** Hoeveel fouten meldt Python per keer? ........
 
 Bij d, e en f gebruik je dit programma. Let op de hoofdletter in regel 2.
 
@@ -183,3 +188,20 @@ Waarom lukt dat niet met `print("Zij zei: "Hoi!"")`?
 **c.** Python kent ook het enkele aanhalingsteken `'`. Schrijf daarmee een regel die `Zij zei: "Hoi!"` wel goed op het scherm zet.
 
 **d.** Wat doet `print()` zonder iets tussen de haakjes?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Een klop-klopmop begint met kloppen. Wat zegt de ander dan?
+- **Opdracht 1, hint 2.** Eerst B, dan D. Welk antwoord hoort daarna?
+- **Opdracht 2, hint 1.** Lukt uitvoeren niet? Vergelijk elk haakje en aanhalingsteken met het voorbeeld.
+- **Opdracht 3, hint 1.** Kijk per regel: staat er een hekje voor? Waar staan komma's?
+- **Opdracht 3, hint 2.** Een komma buiten de aanhalingstekens wordt een spatie.
+- **Opdracht 4, hint 1.** Zoek in de melding het woord `line`.
+- **Opdracht 4, hint 2.** Tel in die regel de aanhalingstekens. Het zijn er altijd twee per tekst.
+- **Opdracht 5, hint 1.** Lees het regelnummer en de laatste regel van de melding.
+- **Opdracht 5, hint 2.** Controleer in die regel elk `(` en elk `"`. Heeft het een partner?
+- **Opdracht 6, hint 1.** Begin met de commentaarregel. Die begint met `#`.
+- **Opdracht 6, hint 2.** Typ eerst één `print` en voer uit. Werkt dat? Voeg dan de volgende toe.
+- **Opdracht 7, hint 1.** Probeer elke regel los uit en kijk goed naar de uitvoer.

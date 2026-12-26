@@ -66,7 +66,7 @@ Lees op slide 3 de vier regels van het overzicht voor en zeg dat elke les op de 
 | 1 | 8 | Een programma loopt van boven naar beneden; `print` zet tekst op een nieuwe regel | Het woord string, alleen terloops |
 | 2 | 10 | Een komma in `print` zet stukken tekst naast elkaar, met een spatie | Getallen, rekenen, `sep` en `end` |
 | 3 | 12 en 13 | Eén ontbrekend teken en het programma start niet; de melding zegt waar en wat | Fouten tijdens het uitvoeren (vwo: opdracht 5) |
-| 4 | 15 | Alles na een `#` is commentaar | Wanneer commentaar goed is (D1.20) |
+| 4 | 15 | Alles na een `#` is commentaar | Wanneer commentaar goed is (latere les over leesbare code) |
 
 **Slides 4 tot 6, 8 minuten.** Leg niets uit over `print` of aanhalingstekens.
 
@@ -90,21 +90,13 @@ Helpende vragen: "Wat denk je dat print betekent?" en "Wie bepaalt de volgorde: 
 
 **Slide 8, 4 minuten.** Je speelt de computer. Vraag voor elke klik: "Wat komt er nu bij op het scherm?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik begin bovenaan. Er staat print: zet iets op het scherm. Alles tussen de aanhalingstekens; die zelf laat ik weg." |
-| 2 | "Regel 1 is klaar. Ik ga één regel omlaag. Weer print, dus een nieuwe regel op het scherm." |
-| 3 | "Eén omlaag, hetzelfde werk. Daarna is er geen regel meer, dus ik stop." |
+De zinnen per klik staan in de notities.
 
 Geef daarna de woorden: programma, opdracht, uitvoeren, uitvoer. Tekst tussen aanhalingstekens heet in Python een string; zeg zelf gewoon "tekst". Stel daarna moment 1 op het wisbordje: "Is het plan 'zet Hoi op het scherm' in je hoofd al een programma, ja of nee?" (nee).
 
 **Slide 13, 2 minuten.** Lees de foutmelding in drie stappen, één klik per stap:
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik zoek eerst een getal: line 2. De fout zit in regel 2, of vlak daarvoor." |
-| 2 | "Het pijltje wijst naar de plek waar Python vastliep: hier begint een tekst." |
-| 3 | "De laatste regel zegt wat er mis is: een tekst die niet is afgesloten." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Een foutmelding is hulp, geen straf. Elke programmeur krijgt ze elke dag."
 
@@ -139,7 +131,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 10 minuten.** Begin pas als moment 4 en 6 goed gingen. Eerst voorspellen op papier, dan typen.
 
-De slide geeft de route: havo maakt 3a, 3b, 4 en 5a tot en met 5c, vwo 3c, 3d, 4, 5 en begint aan 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 6 is huiswerk (havo ongeveer 15 minuten, vwo 10 minuten afmaken), samen met wat niet af is.
+De slide geeft de route: havo maakt 3a, 3b, 4 en 5a tot en met 5c, vwo 3c, 3d, 4, 5 en begint aan 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 6 is huiswerk (havo ongeveer 15 minuten, vwo 10 minuten afmaken), samen met wat niet af is. Wie thuis geen computer heeft, schrijft het programma op papier.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -191,7 +183,7 @@ Na de les: vraag 1 goed … %, `Doei` erbij … %, `Totmorgen` … %, anders …
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, stift en exit-briefje.
 - Een computer met Python 3 per leerling of tweetal vanaf slide 16. Controleer vooraf of de editor start en of leerlingen een bestand kunnen bewaren.
 - Slide 5 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wie echte stroken wil: knip opdracht 1 in vijf stroken per tweetal.
