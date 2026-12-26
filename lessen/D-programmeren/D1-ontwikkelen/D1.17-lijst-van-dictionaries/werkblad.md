@@ -32,6 +32,8 @@ Gebruik de kaarten hierboven. Let op hoe je zoekt: wat doe je eerst, wat daarna?
 
 ..............................................................................
 
+<div style="page-break-before: always"></div>
+
 ## Opdracht 2: lezen, lopen en rekenen
 
 Gebruik de lijst `leerlingen` hieronder, met de vier kaarten van het begin (Daan heeft 5.5).
@@ -154,7 +156,7 @@ Pas de lus nu aan, zodat hij van elk nummer de titel én de artiest print, bijvo
 
 **e.** Print de titel van het langste nummer. Begin met `langste = nummers[0]` en onthoud in `langste` steeds de hele kaart van het langste nummer tot nu toe.
 
-**f.** "Stil water" blijkt 210 seconden te duren. Schrijf de regel die dat verandert. Welke uitkomst van d verandert daardoor?
+**f.** "Stil water" blijkt 210 seconden te duren. Schrijf de regel die dat verandert. Zet hem boven je lus van d en voer opnieuw uit. Wat staat er nu op het scherm?
 
 ## Opdracht 5: een lijst in een dictionary (vwo)
 

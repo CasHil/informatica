@@ -45,7 +45,7 @@ Vaste woorden: een **kaart** is één dictionary in de lijst. Een kaart heeft ee
 
 Het langste stuk uitleg achter elkaar is 5 minuten (slide 7 of 9). Na elk stuk volgt een wisbordvraag.
 
-> **Loopt de les uit?** Klik op slide 9 de laatste twee kaarten vlot door en doe op slide 11 alleen het veranderen (klik 0 tot en met 2). Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten; opdracht 4 wordt dan huiswerk. Sla slide 9 en 10 en het exit-ticket nooit over.
+> **Loopt de les uit?** Klik op slide 9 de laatste twee kaarten vlot door en laat opdracht 2b vallen: opdracht 3c en 4b oefenen hetzelfde. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt opdracht 3, vwo opdracht 6. Opdracht 4 wordt dan huiswerk. Sla slide 9 en 10 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -57,6 +57,8 @@ Het langste stuk uitleg achter elkaar is 5 minuten (slide 7 of 9). Na elk stuk v
 - D (fout): denkt dat een sleutel niet links en rechts van de `=` mag staan.
 
 Vraag daarna: "Wat beschrijft deze dictionary?" Eén speler; de sleutels zijn zijn eigenschappen. Viel vraag 1 van het exit-ticket van D1.16 tegen, teken dan de laatjes op het bord en vraag bij regel 2: "Bestaat de sleutel al?"
+
+Daarna mondeling, uit S.2: "De robot voert `herhaal 3 keer: vooruit, draai links` uit. Hoeveel opdrachten zijn dat?" Zes.
 
 ## Uitleg in kleine stappen
 
@@ -110,16 +112,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 6 | 12 | Welke regel geeft de tweede leerling een 9? Schrijf daarna de regel met `append` op | A, en `leerlingen.append(nieuw)` | 3 | Slide 11, klik 1 tot en met 4 opnieuw |
 | 7 | 13 | Werkblad 2c: de uitvoer | `6.75` | 2 | Doe 2c samen op het bord met een spoortabel |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, Ja: de leerling denkt dat elke lijst met gegevens een lijst van dictionaries is.
-- Moment 2, losse waarde: de leerling ziet niet dat je zonder sleutel de hele dictionary krijgt.
-- Moment 3, B (Zeewind): telt vanaf 1. C (2022): de goede kaart, de verkeerde sleutel. D (fout): denkt dat twee paar haken niet kan.
-- Moment 4, index: de leerling denkt dat de lus een nummer geeft in plaats van een kaart.
-- Moment 5, B (4): ziet de `if` niet. C (12.0): telt de cijfers op in plaats van 1. D (Sam Daan): denkt dat de lus namen print, maar de `print` staat buiten de lus.
-- Moment 6, B: haken omgedraaid; de lijst heeft geen sleutels. C: telt vanaf 1. D: vervangt de hele kaart door het getal 9.
-- Moment 6, tweede deel: `nieuw.append(leerlingen)` draait het om. `leerlingen[4] = nieuw` geeft een `IndexError`.
-- Moment 7, `27.0`: de deling vergeten. `9.0`: gedeeld door het aantal sleutels. Vier getallen: denkt dat de `print` in de lus staat.
+Wat een fout antwoord betekent, staat in de notities.
 
 **Slide 13, 6 minuten: werkblad opdracht 2.** Gebruik de lijst `leerlingen` van het werkblad, met vier kaarten (Daan heeft 5.5).
 
@@ -131,22 +124,25 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 9 minuten.** Begin pas als moment 5 en 7 goed gingen. Anders doe je 2c samen op het bord en kort je het zelfstandig werken in.
 
-De slide zegt het al: havo maakt opdracht 3, dan 4a en 4b; vwo maakt opdracht 4a en 4b, dan 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
+De slide zegt het al: havo maakt opdracht 3, dan 4a en 4b; vwo maakt opdracht 4b en 6, dan 5a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | demo | Zoeken in de kaarten (ontdekken) | samen | samen |
 | 2 | vastzetting | Lezen, lopen en rekenen | samen | samen |
 | 3 | vastzetting | Een afspeellijst lezen op papier | in de les | overslaan |
-| 4a en 4b | vastzetting | De afspeellijst op de computer: lus aanpassen en selecteren | in de les | in de les |
-| 4c | verdieping | Een nummer toevoegen met `input` en `append` | huiswerk | in de les of huiswerk |
+| 4a | vastzetting | De afspeellijst op de computer: een lus aanpassen | in de les | overslaan |
+| 4b | vastzetting | Selecteren met een `if` | in de les | in de les |
+| 4c | verdieping | Een nummer toevoegen met `input` en `append` | huiswerk | huiswerk |
 | 4d tot 4f | verdieping | Totale duur, langste nummer, een waarde veranderen | huiswerk | huiswerk |
-| 5a en 5b | verdieping | Een dictionary met een lijst erin, een functie `gemiddelde` | overslaan | in de les |
-| 5c tot 5e | verdieping | Het hoogste gemiddelde, een cijfer toevoegen | overslaan | huiswerk |
-| 6 | verdieping | Is de lusvariabele een kopie? | overslaan | huiswerk |
+| 5a | verdieping | Een dictionary met een lijst erin | overslaan | in de les |
+| 5b tot 5e | verdieping | Gemiddelden, een cijfer toevoegen | overslaan | huiswerk |
+| 6 | verdieping | Is de lusvariabele een kopie? | overslaan | in de les |
 | 7 | synthese | Een zoekfunctie die een kaart teruggeeft | extra | extra |
 
-Huiswerk havo: opdracht 4c tot en met 4f, ongeveer 20 minuten. Huiswerk vwo: opdracht 4d tot en met 4f, 5c tot en met 5e en 6, ongeveer 30 minuten. Wie thuis geen computer heeft, schrijft de code op papier en test die de volgende les. Zet de lijst `nummers` vooraf klaar als bestand `nummers.py`; anders kost overtypen drie minuten. Wie bij moment 5 of 7 fout had, maakt eerst met jou havo 3a of vwo 4a.
+Wat van de route niet af is, komt bij het huiswerk.
+
+Huiswerk havo: opdracht 4c tot en met 4f, ongeveer 20 minuten. Huiswerk vwo: opdracht 4c tot en met 4f en 5b tot en met 5e, ongeveer 30 minuten. Wie thuis geen computer heeft, schrijft de code op papier en test die de volgende les. Zet de lijsten vooraf klaar als `nummers.py` en `leerlingen.py`; anders kost overtypen drie minuten. Wie bij moment 5 of 7 fout had, maakt eerst met jou havo 3a of vwo 4a.
 
 Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 3 en 4a) of "Hoe controleer je dat?" (4b en 5). Wat je vaak ziet:
 
@@ -170,7 +166,7 @@ Na de les: vraag 1 goed … %. Vraag 2: goede lus … %, `dieren["naam"]` … %.
 ## Differentiatie havo/vwo
 
 - **Havo:** een lijst van dictionaries lezen met index en sleutel, en doorlopen met een lus en een `if`. Opdracht 3 (op papier) hoort bij de basis.
-- **Vwo:** slaat opdracht 3 over en zet de structuren een laag dieper in elkaar: een dictionary met een lijst erin en een functie die het gemiddelde teruggeeft (opdracht 5). In opdracht 6 ontdekken ze dat de lusvariabele de kaart zelf is en geen kopie; dat bouwt voort op het naamkaartje uit D1.13, dat havo niet heeft gehad.
+- **Vwo:** slaat opdracht 3 over en zet de structuren een laag dieper in elkaar: een dictionary met een lijst erin en een functie die het gemiddelde teruggeeft (opdracht 5). In opdracht 6, die ze in de les maken, ontdekken ze dat de lusvariabele de kaart zelf is en geen kopie; dat bouwt voort op het naamkaartje uit D1.13, dat havo niet heeft gehad.
 - **Sneller klaar:** opdracht 7, een zoekfunctie.
 - **Meer steun nodig:** laat bij elke expressie de twee vragen opschrijven ("Welke kaart? Welke sleutel?"), en bij een lus de kaarten op het werkblad met de vinger langsgaan.
 
@@ -194,5 +190,6 @@ Na de les: vraag 1 goed … %. Vraag 2: goede lus … %, `dieren["naam"]` … %.
 - De [dia's](slides.md), en per leerling één [werkblad](werkblad.md).
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Voor de beurten: naamstokjes.
 - Per leerling een computer met Python (bijvoorbeeld Thonny) voor opdracht 4 tot en met 7. Opdracht 1, 2, 3 en 5a zijn op papier.
-- Het bestand `nummers.py` met de lijst van opdracht 3 op het werkblad, klaargezet waar leerlingen hun werk ophalen.
+- De bestanden `nummers.py` (lijst van opdracht 3) en `leerlingen.py` (lijst van opdracht 2), klaargezet waar leerlingen hun werk ophalen.
+- Deel het werkblad bij slide 3 uit. Het kader met code staat op bladzijde 2. Laat de klas het blad pas na slide 5 omdraaien.
 - De foutmeldingen in deze les zijn die van Python 3.11 en nieuwer. De laatste regel is in oudere versies gelijk; vanaf 3.11 staat er een extra regel met `~` en `^` onder het stuk code waar het misging.

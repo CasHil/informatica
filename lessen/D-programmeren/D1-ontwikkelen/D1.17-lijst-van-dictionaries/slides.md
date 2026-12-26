@@ -13,6 +13,8 @@ Hoe past een bak vol kaarten in een programma?
 
 <!--
 VOORAF. Les D1.17. Vorige les: dictionaries (D1.16). Volgende les: bestanden lezen en schrijven (D1.18).
+Zet nummers.py en leerlingen.py klaar waar leerlingen hun werk ophalen.
+Deel het werkblad bij slide 3 uit. Laat de klas het pas na slide 5 omdraaien: op bladzijde 2 staat het antwoord op 1d.
 Klaarleggen: wisbordjes en stiften, werkblad D1.17 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 Bij veel fouten op vraag 1 van het exit-ticket van D1.16: bij de ophaalvraag de laatjes van vorige les op het bord tekenen.
 -->
@@ -59,6 +61,7 @@ a) Het cijfer op de derde kaart. b) De namen van iedereen in 4B. c) Het gemiddel
 Ik zeg niets over Python. Ik loop rond en luister hoe ze zoeken.
 Na drie minuten bespreek ik alleen het hoe: "Wat deed je bij a, in welke volgorde?" Eerst de derde kaart pakken, dan op die kaart het cijfer lezen. "En bij b?" Elke kaart langs, kijken naar de klas, de naam opschrijven als het klopt.
 Antwoorden: a) 5.5. b) Noor en Yara. c) 6.75 (27 gedeeld door 4).
+Wie klaar is: "Je hebt 1000 kaarten en ziet er steeds maar één. Hoe vind je het hoogste cijfer van 4A? Wat moet je onthouden?"
 Vraag d laat ik twee tweetallen voorlezen: hoe bewaar je één kaart in Python, en hoe de hele stapel? Ik reageer nog niet.
 -->
 
@@ -384,21 +387,22 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord met een spoortab
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 3, dan 4a en 4b
-- Vwo: opdracht 4a en 4b, dan 5a en 5b
+- Vwo: opdracht 4b en 6, dan 5a
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-Klaar? Opdracht 7. Thuis havo: 4c tot en met 4f. Thuis vwo: 4d tot en met 4f, 5c tot en met 5e en 6.
+Klaar? Opdracht 7. Thuis havo: 4c tot en met 4f. Thuis vwo: 4c tot en met 4f en 5b tot en met 5e.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Ik begin pas als controle 5 en 7 goed gingen.
-Opdracht 3 en 5a zijn op papier. Opdracht 4 en 5b zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 3 en 5a zijn op papier. Opdracht 4 en 6 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: een komma vergeten tussen twee kaarten, een sleutel anders gespeld dan in de lijst (KeyError), en leerlingen["naam"] in de lus in plaats van leerling["naam"] (TypeError).
 Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
 Wie bij controle 5 of 7 fout had, werkt eerst met mij aan opdracht 3a of 4a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Huiswerk havo, ongeveer 20 minuten: 4c tot en met 4f. Huiswerk vwo, ongeveer 30 minuten: 4d tot en met 4f, 5c tot en met 5e, en 6.
+Huiswerk havo, ongeveer 20 minuten: 4c tot en met 4f. Huiswerk vwo, ongeveer 30 minuten: 4c tot en met 4f en 5b tot en met 5e.
+Wat van de route niet af is, komt bij het huiswerk.
 -->
 
 ---
@@ -427,10 +431,10 @@ Na de les noteer ik per antwoord het percentage. Wie dieren["naam"] in de lus sc
 layout: end
 ---
 
-# Je sluit het programma af. Waar blijven je gegevens?
+# Waar blijven je gegevens na het stoppen?
 
 Volgende les: bestanden
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.18. De kaart van Tess die je net toevoegde, is weg zodra het programma stopt. Volgende les: gegevens bewaren in een bestand.
+AFSLUITING (0:49), terwijl je de briefjes ophaalt. Vooruitblik op D1.18. De kaart van Tess die je net toevoegde, is weg zodra het programma stopt. Volgende les: gegevens bewaren in een bestand.
 -->
