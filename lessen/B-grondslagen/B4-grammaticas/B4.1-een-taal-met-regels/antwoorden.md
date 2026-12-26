@@ -109,6 +109,16 @@ Foutmeldingen vanaf Python 3.11: bij `07` "leading zeros in decimal integer lite
 
 **c.** (T2) Eigen antwoord. Voorbeelden: `5 = x` (links van = moet een naam staan), `print("a"` (haakje niet gesloten), `x = = 5`.
 
+**d.** (I) Bijvoorbeeld, met startsymbool GETAL:
+
+```text
+GETAL   → NULLEN | NIETNUL | NIETNUL CIJFERS
+NULLEN  → 0 | 0 NULLEN
+CIJFERS → CIJFER | CIJFER CIJFERS
+NIETNUL → 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
+CIJFER  → 0 | NIETNUL
+```
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Elke afleiding met alleen goede regels, bijvoorbeeld `SOM ⇒ CIJFER + SOM ⇒ 2 + SOM ⇒ 2 + CIJFER ⇒ 2 + 5`. Fout: de leerling stopt terwijl er nog een hoofdletterwoord staat, of past twee regels in één stap toe.

@@ -17,7 +17,7 @@
         "uitleg": "Een symbool dat blijft staan, zoals `7` of `+`. Een woord van de taal bestaat alleen uit terminals."
       }
     ],
-    "intro": "Twee regels maken sommen zoals `3 + 4`. Je begint met **SOM**. Klik op een regel om hem toe te passen op het meest linkse hoofdletterwoord. Staat er geen hoofdletterwoord meer, dan heb je een woord van de taal.",
+    "intro": "Kun jij met twee regels een som maken? Je begint met **SOM**. Klik op een regel om het meest linkse hoofdletterwoord te vervangen.",
     "opdrachten": [
       {
         "vraag": "Maak het woord **7**. Welke regels gebruik je?",
@@ -63,7 +63,7 @@
       "De regel `SOM → CIJFER` vervangt de SOM door een CIJFER. Zo stopt de som: er komt geen plusteken meer bij. Er staat nog één nonterminal.",
       "De regel `CIJFER → 4` maakt van het laatste CIJFER een 4. Nu staan er alleen terminals: `3 + 4` is een woord van de taal."
     ],
-    "intro": "Hier wordt de som `3 + 4` gebouwd. Elke rij is een tussenstand, met rechts de regel die je gebruikte. **Nonterminals** moeten nog vervangen worden en staan vet; **terminals** blijven staan. Klik op **Volgende**.",
+    "intro": "Hoe wordt **SOM** de som `3 + 4`? Elke rij is een tussenstand met rechts de regel. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Welk woord komt er na vier stappen uit?",

@@ -93,13 +93,7 @@ Daarna, mondeling:
 
 **Slide 11, 5 minuten.** Je maakt het woord `3+4`. Zeg elke ronde dezelfde drie zinnen: "Welk hoofdletterwoord staat het meest links? Welke regel past daarbij? Staat er nog een hoofdletterwoord?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik begin bij SOM, het startsymbool: daar begint elk woord. Is dit al een woord? Nee, er staat een nonterminal." |
-| 1 | "Ik wil een plus, dus ik kies SOM → CIJFER + SOM. SOM gaat weg, de rechterkant komt ervoor in de plaats." |
-| 2 | "Het meest linkse hoofdletterwoord is CIJFER. Ik wil 3: CIJFER → 3." |
-| 3 | "Er staat nog een SOM. Ik wil geen plus meer, dus SOM → CIJFER." |
-| 4 | "Nog één CIJFER: ik kies 4. Alleen terminals: 3+4 is een woord van de Somtaal." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 3 zegt de klas de volgende regel voordat je klikt. Zeg dat je steeds het meest linkse hoofdletterwoord pakt; een andere volgorde mag ook, dat komt in B4.2.
 
@@ -142,7 +136,8 @@ Op de slide staat:
 - Havo: opdracht 3, 4 en 5. Vwo: opdracht 3, 4 en 6.
 - De eerste twee minuten werk je alleen.
 - Vast? Eerst je buur, dan ik.
-- Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.
+- Lastig? Begin met opdracht 2. Klaar? Opdracht 7.
+- Thuis havo: 4c, 5b en 5c. Vwo: 4c, 5 en 6c.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -154,7 +149,7 @@ Op de slide staat:
 | 6 | Een grammatica bedenken | extra | in de les, 4 min. |
 | 7 | Python zelf testen (computer) | extra | extra |
 
-Huiswerk: havo de rest van opdracht 4 en 5, ongeveer 10 minuten; vwo de rest van opdracht 6 en opdracht 5, ongeveer 15 minuten. Wie bij moment 4 of 5 onder de 80% zat, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
+Huiswerk: havo opdracht 4c, 5b en 5c, ongeveer 10 minuten; vwo opdracht 4c, 5 en 6c, ongeveer 15 minuten. Wie klaar is, maakt opdracht 7. Wie bij moment 4 of 5 onder de 80% zat, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
@@ -190,8 +185,9 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op afleidingen d
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md).
+- Per leerling: het [werkblad](werkblad.md). Deel het pas uit bij slide 15: bovenaan staat wat de regels betekenen.
+- Per leerling: een wisbordje met stift en een briefje voor het exit-ticket.
 - Een computer met Python, op het scherm dat de klas ziet, voor slide 17.
 - Slide 5 is interactief: bedien de regelmachine in het venster dat de klas ziet, niet in de presentatorweergave.
 - De foutmeldingen op slide 2 en 17 zijn van Python 3.11 en nieuwer. Slide 2: `cannot assign to literal here. Maybe you meant '==' instead of '='?`; oudere versies zeggen alleen `cannot assign to literal`. Bij `007` kan de tekst in oudere versies afwijken, maar de boodschap is dezelfde: voorloopnullen mogen niet.

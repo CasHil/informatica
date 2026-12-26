@@ -2,7 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo lees je de regels.** Een symbool dat links van een pijl staat, zoals SOM, LETTER of CIJFER, is een **nonterminal**: dat moet je nog vervangen. Al het andere is een **terminal**: dat blijft staan, ook de A, B en C in de Stallingtaal. Je vervangt steeds de meest linkse nonterminal. Een pijl `→` betekent: vervang de linkerkant door de rechterkant. Een streepje `|` betekent "of". Het **startsymbool** is het woord waar je mee begint.
+**Dit leer je.** Je maakt met een paar vaste regels codes, en je past die regels aan.
+
+> **Zo lees je de regels.** Een symbool dat links van een pijl staat, zoals SOM, LETTER of CIJFER, is een **nonterminal**: dat moet je nog vervangen. Al het andere is een **terminal**: dat blijft staan, ook de A, B en C in de Stallingtaal. Je vervangt steeds de meest linkse nonterminal. Een pijl `→` betekent: vervang de linkerkant door de rechterkant. Een streepje `|` betekent "of". Het **startsymbool** is het symbool waar je mee begint.
 
 ## Opdracht 1: maak woorden met de Stallingtaal
 
@@ -166,3 +168,26 @@ Hiervoor heb je een computer met Python nodig, bijvoorbeeld Thonny.
 **c.** Bedenk een regel code die een SyntaxError geeft. Welke regel van Python overtreed je?
 
 ..................................................................................
+
+**d.** Schrijf een grammatica voor de getallen die Python toestaat. `0`, `00` en `70` horen erbij, `07` niet.
+
+..................................................................................
+
+..................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Zoek de meest linkse nonterminal. Welke regel begint daarmee?
+- **Opdracht 1, hint 2.** Stap 2 van A07: vervang LETTER door A.
+- **Opdracht 2, hint 1.** Een plek heeft eerst een letter. Daarna komen twee cijfers.
+- **Opdracht 3, hint 1.** Welke regel maakt de letters? En welke zegt hoeveel cijfers er komen?
+- **Opdracht 4, hint 1.** Kijk naar `CIJFER + SOM`. Wat is er anders bij keer?
+- **Opdracht 4, hint 2.** Bij b: begin met `SOM → CIJFER + SOM` en kies daarna 3.
+- **Opdracht 5, hint 1.** Vervang eerst TIJD. Werk dan van links naar rechts.
+- **Opdracht 5, hint 2.** Bij c: na een 2 mag niet elk cijfer. Geef die cijfers een eigen naam.
+- **Opdracht 6, hint 1.** Eén regel stopt. Eén regel noemt zichzelf.
+- **Opdracht 6, hint 2.** Bij b: zet de a links van S en de b rechts.
+- **Opdracht 7, hint 1.** Welke invoer begint met een 0 en mag toch?
+- **Opdracht 7, hint 2.** Bij d: maak aparte regels voor alleen nullen en voor de rest.
