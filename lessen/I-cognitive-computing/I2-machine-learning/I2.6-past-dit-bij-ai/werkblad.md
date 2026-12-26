@@ -79,21 +79,21 @@ Dit zijn 24 besluiten van vroeger over wie mocht meedoen aan een talentprogramma
 | 23 | B | 4 | nee | nee |
 | 24 | B | 6 | ja | nee |
 
-**a.** Tel per wijk hoeveel leerlingen zijn toegelaten.
+**a.** Zo vaak werd je per wijk toegelaten. Deze tellingen zag je op het bord.
 
 | groep | toegelaten | totaal |
 | --- | --- | --- |
-| wijk A | | |
-| wijk B | | |
+| wijk A | 9 | 12 |
+| wijk B | 3 | 12 |
 
-**b.** Tel hetzelfde per cijfer.
+**b.** En zo vaak per cijfer. Ook deze zag je op het bord.
 
 | groep | toegelaten | totaal |
 | --- | --- | --- |
-| cijfer 7 of hoger | | |
-| cijfer lager dan 7 | | |
+| cijfer 7 of hoger | 7 | 12 |
+| cijfer lager dan 7 | 5 | 12 |
 
-**c.** Tel hetzelfde per club.
+**c.** Tel nu zelf hetzelfde per club.
 
 | groep | toegelaten | totaal |
 | --- | --- | --- |
@@ -104,7 +104,7 @@ Dit zijn 24 besluiten van vroeger over wie mocht meedoen aan een talentprogramma
 
 .....................................................................................................
 
-**e.** Leerling 1 zit in wijk B, heeft een 9 en zit niet in een club. Leerling 2 zit in wijk A, heeft een 5 en zit in een club. Wie van deze twee soorten leerlingen werd vroeger vaker toegelaten? Is dat eerlijk? Leg uit.
+**e.** Vergelijk twee groepen: wijk B met een 7 of hoger, en wijk A met een cijfer lager dan 7. Hoeveel van elke groep zijn toegelaten? Is dat eerlijk? Leg uit.
 
 .....................................................................................................
 
@@ -212,7 +212,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Kun je in een paar stappen opschrijven hoe je het doet?
 - **Opdracht 1, hint 2.** Denk bij vraag 3 aan de persoon die last heeft als het misgaat.
 - **Opdracht 1, hint 3.** Bij e: wie koos vroeger welke aanvragen werden gecontroleerd?
-- **Opdracht 2, hint 1.** Tel eerst alleen de rijen van wijk A.
+- **Opdracht 2, hint 1.** Bij c: tel eerst alleen de rijen met club ja.
 - **Opdracht 2, hint 2.** Bij e: zoek alle leerlingen uit wijk B met een 7 of hoger. Hoeveel werden toegelaten?
 - **Opdracht 2, hint 3.** Bij f: vergelijk de kolommen wijk en club rij voor rij.
 - **Opdracht 3, hint 1.** Bij c moet de `if` twee dingen controleren.

@@ -47,7 +47,7 @@ Veelgemaakte fouten: alleen "AI" of "geen AI" zonder de drie vragen; bij b een m
 
 **d.** (T2) Wijk en club: allebei 9 van 12 tegen 3 van 12. Het cijfer maakt weinig uit: 7 tegen 5.
 
-**e.** (I) De tweede. In wijk A met een cijfer lager dan 7 werden 4 van de 6 toegelaten, in wijk B met 7 of hoger maar 2 van de 6. Dat is niet eerlijk: het cijfer zegt iets over wat een leerling kan, de wijk niet. Een model neemt dit over uit de besluiten van vroeger.
+**e.** (I) Wijk A met een cijfer lager dan 7: 4 van de 6. Wijk B met een 7 of hoger: 2 van de 6. Dat is niet eerlijk: het cijfer zegt iets over wat een leerling kan, de wijk niet. Een model neemt dit over uit de besluiten van vroeger.
 
 **f.** (I) De kolom "club" verraadt de wijk: bij 20 van de 24 leerlingen past de club bij de wijk (A bijna altijd ja, B bijna altijd nee). Zo leert het model dezelfde regel zonder de wijk te zien. Zo'n kolom heet een proxy.
 
@@ -95,7 +95,7 @@ def percentage(besluiten, kolom, waarde):
 
 ## Opdracht 5
 
-Dit is een vereenvoudigde indeling van de Europese AI-verordening (Verordening (EU) 2024/1689). De verordening gaat in stappen in: controleer de voorbeelden en de datums vóór de les met de bronnen in het lesplan.
+Dit is een vereenvoudigde indeling van de Europese AI-verordening (Verordening (EU) 2024/1689). De verordening gaat in stappen in; de datums en de bron staan in het lesplan.
 
 1. (T1) Spamfilter: **minimaal risico**.
 2. (T1) Chatbot van een webwinkel: **beperkt risico**; de klant moet weten dat hij met een machine praat.

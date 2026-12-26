@@ -145,7 +145,7 @@ Elk blokje is een leerling: wijk en cijfer. Geel mocht meedoen.
 
 <!--
 UITLEG stap 2 (0:18 tot 0:23). 24 besluiten van vroeger over wie meedoet aan een talentprogramma. Elk blokje is een leerling met een wijk en een gemiddeld cijfer, en geel betekent toegelaten.
-Eerst laat ik voorspellen, dan klik ik. Ik zeg waarop de klas let: de gele blokjes (toegelaten) per wijk en per cijfer. Een leerling legt daarna uit waarom een 9 in wijk B minder kans heeft dan een 5 in wijk A. Voor klik 1: "Als een model hiervan leert, waar kijkt het dan naar?" Klik 1: per wijk, A 9 van 12, B 3 van 12. Klik 2: per cijfer, 7 van 12 tegen 5 van 12. Klik 3: beide samen. Een leerling met een 9 in wijk B (2 van 6) wordt minder vaak toegelaten dan een 5 in wijk A (4 van 6).
+Eerst laat ik voorspellen, dan klik ik. Ik zeg waarop de klas let: de gele blokjes (toegelaten) per wijk en per cijfer. Een leerling legt daarna uit wat er misgaat tussen wijk A en wijk B. Voor klik 1: "Als een model hiervan leert, waar kijkt het dan naar?" Klik 1: per wijk, A 9 van 12, B 3 van 12. Klik 2: per cijfer, 7 van 12 tegen 5 van 12. Klik 3: beide samen. Met een 7 of hoger in wijk B (2 van 6) kwam je minder vaak binnen dan met een cijfer lager dan 7 in wijk A (4 van 6).
 Ik zeg: "Het model is niet slecht. Het telt wat in de trainingsdata staat. Die trainingsdata zijn de besluiten van mensen." Dat is het nieuwe idee: een model neemt het verleden over. Verwijzing naar I2.4: Daan uit I2.4 nam het toeval in zijn voorbeelden over; hier neemt het model de oneerlijkheid in zijn voorbeelden over.
 CONTROLE 2 (wisbordje): "Een rekenfout in de code maakt prijzen te hoog. Is dat een vooroordeel in de data, ja of nee?" (Antwoord: nee, dat is een programmeerfout; een vooroordeel komt uit een scheef patroon in eerdere besluiten.)
 Er is ook een kolom "club" (sportclub). Die komt in de volgende vraag terug.
@@ -157,7 +157,7 @@ clicks: 1
 
 # Je haalt de kolom "wijk" weg. Is het probleem weg?
 
-<Keuze :opties="['Ja, dan ziet het model de wijk niet', 'Nee, een andere kolom verraadt de wijk', 'Nee, het model werkt dan niet meer', 'Alleen bij hoge cijfers']" :goed="1" />
+<Keuze :opties="['Ja, dan ziet het model de wijk niet', 'Nee, aan de kolom club zie je bijna altijd de wijk', 'Nee, het model werkt dan niet meer', 'Alleen bij hoge cijfers']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:23 tot 0:25). Iedereen antwoordt op het wisbordje. Goed: B. In de tabel hebben 20 van de 24 leerlingen een club die past bij hun wijk (A: bijna allemaal ja, B: bijna allemaal nee). Wie in een club zit, is vaker toegelaten: 9 van 12 tegen 3 van 12, precies als bij de wijk.
@@ -170,13 +170,13 @@ Wie A kiest, denkt dat een kolom weghalen de oorzaak wegneemt. Wie C kiest, denk
 # Hoe groter het risico, hoe strenger de regels
 
 - Onaanvaardbaar: verboden, zoals een sociale score
-- Hoog risico: school, werk, lening
+- Hoog risico: school, werk, lening. Een mens houdt toezicht
 - Beperkt risico: melden dat het AI is
 - Minimaal risico: spamfilter, spelletjes
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). De Europese AI-verordening (Verordening (EU) 2024/1689) deelt AI-systemen in vier klassen in. Hoe groter de gevolgen voor mensen, hoe meer eisen: bij hoog risico onder andere toezicht van een mens, goede data en uitleg achteraf.
-Ik controleer de datums en voorbeelden (zie Materiaal in het lesplan). Dit is dezelfde vraag als vraag 3 van de drie vragen, nu in wetgeving.
+Dit is dezelfde vraag als vraag 3 van de drie vragen, nu in wetgeving.
 Ik vraag: "Waar zou de extra begeleiding van slide 7 vallen?" Hoog risico (onderwijs).
 -->
 
@@ -194,7 +194,7 @@ Het helpt bij besluiten over toeslagen.
 CONTROLE 4 (0:28 tot 0:30). Iedereen antwoordt op het wisbordje. Goed: D. Ik vraag erbij: "Wie zijn de overige 5%?"
 Wie A kiest, vergeet wie er geraakt wordt. Wie B kiest, wil iets wat niet bestaat. Wie C kiest, laat niemand verantwoordelijk.
 Ik wijs erop dat ook 95% op de testdata (I2.4) niets bewijst over eerlijkheid. Testdata uit dezelfde oude besluiten meet alleen of het model die besluiten goed nabootst, ook de oneerlijke.
-Een voorbeeld voor de klas, kort en zonder namen: de Autoriteit Persoonsgegevens oordeelde in 2020 dat een risicomodel bij kinderopvangtoeslag nationaliteit onrechtmatig gebruikte. Ik controleer de formulering van tevoren. Het punt voor de les: de gevolgen waren groot, en de uitkomst was moeilijk na te kijken en te herstellen.
+Een voorbeeld voor de klas, kort en zonder namen: de Autoriteit Persoonsgegevens oordeelde in 2020 dat een risicomodel bij kinderopvangtoeslag nationaliteit onrechtmatig gebruikte. Het punt voor de les: de gevolgen waren groot, en de uitkomst was moeilijk na te kijken en te herstellen.
 Een mens die meebeslist helpt alleen als die mens echt kan nakijken, herstellen en tijd heeft.
 -->
 
@@ -214,8 +214,8 @@ Regel: nee. Voorbeelden: veel. Gevolgen: klein. Dus een model, een mens kijkt me
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Ik doe: casus van slide 7. Wij doen: casus 1a hierboven samen op wisbordjes; ik help met een vraag ("Kun je de regel precies opschrijven?"), niet met het antwoord.
-Jij doet: casus 1b alleen (werkblad). Daarna op het wisbordje A, B of C: "regels, model of mens".
-Dan klik ik voor het antwoord op 1a. Heeft minder dan 80% het goed op het wisbordje, dan doen we casus 1b samen.
+Dan klik ik voor het antwoord op 1a.
+Jij doet: casus 1b alleen (werkblad). Daarna op het wisbordje A, B of C: "regels, model of mens". Heeft minder dan 80% het goed op het wisbordje, dan doen we casus 1b samen.
 -->
 
 ---
@@ -249,7 +249,7 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 1 e
 Schrijf je antwoorden met je naam op een briefje.
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 regel opschrijven, voorbeelden, wat een verkeerde uitkomst kost. 2 De besluiten van vroeger waren al oneerlijk en een andere kolom verraadt de groep. 3 Bij grote gevolgen moet je een fout kunnen zien en herstellen.
 Na de les noteer ik per antwoord het percentage. Is bij vraag 2 minder dan 80% goed, dan begin ik I3.1 met een mondelinge vraag over de kolom die je weghaalt.
 -->
@@ -263,5 +263,5 @@ layout: end
 Volgende les: neem je laptop met Python mee
 
 <!--
-AFSLUITING (0:49). Vooruitblik op I3.1: een practicum waarin je een model van binnen ziet leren op je eigen voorbeelden. De leerlingen nemen hun laptop mee, met Python. Ik deel de map materiaal van I3.1 (leer.py, voorbeelden.txt, test_voorbeeld.txt) nu uit of zet die online, zodat de leerlingen de map voor de les op hun laptop hebben.
+AFSLUITING (0:49). Vooruitblik op I3.1: een practicum waarin je een model van binnen ziet leren op je eigen voorbeelden. De leerlingen nemen hun laptop mee, met Python. Ik deel twee bestanden uit de map materiaal van I3.1 uit: leer.py en voorbeelden.txt. Niet test_voorbeeld.txt (de reserve). Vwo krijgt ook materiaal/besluiten.py van deze les, voor opdracht 3.
 -->
