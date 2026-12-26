@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "UX2.2 De reis van een gebruiker"
+title: "UX2.2 De reis van een gebruiker in kaart brengen"
 info: Informatica havo/vwo, keuzethema UX User experience, subdomein UX2 Ontwerp.
 layout: cover
 ---
 
 # De reis van een gebruiker
 
-Van scenario naar ontwerpidee
+Waar haakt een gebruiker bijna af?
 
 <!--
 Les UX2.2. Vorige les: UX2.1 Persona's en scenario's. Volgende les: UX2.3 Van schets naar klikbaar prototype.
@@ -36,15 +36,15 @@ Brug: "Een scenario is een verhaal. Vandaag knippen we dat verhaal in stappen en
 
 ---
 
-# Hoe voelt Noor zich bij elke stap?
+# Hoe voelt Noor zich bij elke zin?
 
-Noor is 16. Haar band is lek. Ze maakt online een afspraak bij een fietsenmaker. Teken haar gevoelslijn.
+Noor is 16 en haar band is lek. Teken op je werkblad haar gevoelslijn.
 
 <Reis fase="lijnen" />
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Ik lees het scenario van Noor voor (werkblad opdracht 0, vijf zinnen: de lekke band, de werkplaats zoeken, het formulier met account en framenummer, de fiets brengen, de fiets ophalen). Ik zeg niets over stappen, dalpunten of reizen.
-Opdracht: "Zet bij elke zin een punt op de strook van je werkblad: hoe voelt Noor zich? Boven is blij, onderin is boos. Verbind de punten." Individueel, drie minuten, geen overleg. Wie klaar is, schrijft bij het laagste punt één woord waarom.
+Ik deel nu het werkblad uit. Opdracht: "Zet bij elke zin een punt op de strook van je werkblad: hoe voelt Noor zich? Boven is blij, onderin is boos. Verbind de punten." Individueel, drie minuten, geen overleg. Wie klaar is, schrijft bij het laagste punt één woord waarom.
 Daarna vergelijkt de buur: waar liggen jullie lijnen anders, waar lijken ze op elkaar? Ik loop rond en luister naar het woord "account".
 Ik voorspel nog niets hardop. De volgende slide laat vier voorbeeldlijnen zien.
 -->
@@ -55,10 +55,12 @@ clicks: 2
 
 # Waar zakken de lijnen?
 
+Bij welke stap het diepst? Steek zoveel vingers op.
+
 <Reis fase="lijnen" />
 
 <!--
-ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Bij welke stap zakken de meeste lijnen van de klas het diepst?" De klas stemt met een opgestoken vinger op stap 1 tot en met 5.
+ONTDEKKEN (0:07 tot 0:10). Eerst voorspellen: "Bij welke stap zakken de meeste lijnen van de klas het diepst?" De klas steekt een tot vijf vingers op: het nummer van de stap.
 Klik 1: vier voorbeeldlijnen van leerlingen. Ze verschillen, ook in hoe diep ze zakken. Klik 2: de gele band om stap 3 en de zin: drie van de vier zakken het diepst bij stap 3.
 De klas let op de stap waar de lijnen zakken; een leerling verklaart waarom ze op dezelfde plek zakken.
 Vragen die helpen zonder te verklappen: "Waarom zakken bijna alle lijnen op dezelfde plek?", "Wat staat in dat stukje van het scenario?", "Wat zou Noor liever hebben?"
@@ -188,15 +190,15 @@ Ik bouw nog niets. Dat doen we vanaf UX2.3.
 clicks: 1
 ---
 
-# Welk idee heeft een effect dat je kunt meten?
+# Welk idee kun je meten?
 
-Dalpunt: Noor weet niet wat een framenummer is.
+Noor weet niet hoe lang ze moet wachten.
 
-<Keuze :opties="['Een mooiere kleur voor het formulier', 'Een vrolijke melding na de afspraak', 'Een lange uitleg bovenaan', 'Framenummer niet verplicht, en tikken tellen']" :goed="3" />
+<Keuze :opties="['Een mooiere kleur voor de app', 'Een vrolijke melding na het ophalen', 'Een lange uitleg over de werkplaats', 'De wachttijd tonen, en tellen wie hem kan noemen']" :goed="3" />
 
 <!--
 CONTROLE 3 (0:24 tot 0:25). Doel 3. Wisbordjes, tegelijk omhoog.
-Goed is D: het pakt de oorzaak aan en heeft een meetteken (aantal tikken). Wie A kiest, ontwerpt mooier maar lost de oorzaak niet op. Wie B kiest, werkt na het dalpunt, bij een stap die goed ging. Wie C kiest, zet meer tekst neer terwijl Noor al niet wilde lezen; dat is moeilijk te meten.
+Goed is D: het pakt de oorzaak aan en heeft een meetteken (hoeveel testers de wachttijd kunnen noemen). Wie A kiest, ontwerpt mooier maar lost de oorzaak niet op. Wie B kiest, werkt na het dalpunt, bij een stap die goed ging. Wie C kiest, zet meer tekst neer die Noor niet leest; het effect is moeilijk te meten.
 Tweede vraag, op het wisbordje: "'Ze vindt het fijner': is dat een meetteken, ja of nee?" Goed: nee, want je kunt het niet zien of tellen. Zegt iemand ja, dan vraag ik: "Wat zie je in de test?"
 Valt het tegen, dan lopen we slide 11 klik 1 tot en met 3 samen na en vraag ik bij A, B en C: "Wat zie je in de test als dit werkt?"
 -->
@@ -205,15 +207,17 @@ Valt het tegen, dan lopen we slide 11 klik 1 tot en met 3 samen na en vraag ik b
 
 # Samen: de reis van Daan
 
-Daan stuurt hockeykleding terug. Werkblad opdracht 1a: ik doe stap 1, wij doen stap 2, jij doet stap 3.
+Daan stuurt hockeykleding terug. Werkblad opdracht 1a: ik doe stap 1, wij stap 2, jij stap 3.
+
+Houd daarna je cijfer en gevoel omhoog.
 
 <Timer :minuten="7" />
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:25 tot 0:32). Werkblad opdracht 1: vijf stappen van Daan (de scenariozinnen staan op het werkblad). Mijn aandeel eerst, dan loslaten.
-Ik doe (2 minuten): stap 1 op het bord. Hardop: "Doet: bekijkt de broek, hij past niet. Denkt: dit gaat te veel gedoe worden. Voelt: balen. Cijfer 2."
+Ik doe (2 minuten): stap 1 op het bord. Hardop: "Doet: trekt de broek aan, pakt hem in. Denkt: nu moet ik hem terugsturen. Voelt: balen. Cijfer 2."
 Wij doen (2 minuten): stap 2. Ik vraag de klas per rij wat erin moet en schrijf op wat ik hoor.
-Jij doet (2 minuten): stap 3 alleen. Dan CONTROLE 4. Iedereen schrijft op het wisbordje alleen het cijfer van stap 3 en één woord voor het gevoel, en houdt het bordje omhoog. Goed: cijfer 2 en een woord als gefrustreerd of geërgerd (hij moet zijn bestelnummer zoeken in een mail van drie weken terug).
+Jij doet (2 minuten): stap 3 alleen. Dan CONTROLE 4. Iedereen schrijft op het wisbordje alleen het cijfer van stap 3 en één woord voor het gevoel, en houdt het bordje omhoog. Goed: cijfer 1 of 2, met een woord als gefrustreerd of geërgerd (hij moet zijn bestelnummer zoeken in een mail van drie weken terug). Twee keer het laagste cijfer in de reis? Dan mag allebei; de leerling kiest er een en zegt waarom.
 Foute antwoorden: een cijfer van 4 of 5 betekent dat de leerling het gevoel haalt uit wat Daan doet (hij vult maar iets in) in plaats van uit wat hij denkt. Een woord als "formulier" is geen gevoel: dan vraag ik "en hoe voelt hij dat?"
 Daarna 1 minuut: de klas vult stap 4 en 5 zelf in; het dalpunt bespreek ik klassikaal (stap 5, cijfer 1: Daan wacht en weet niet of het pakket is aangekomen).
 Ik ga pas door als ongeveer 80% stap 3 goed heeft.
@@ -225,14 +229,10 @@ Ik ga pas door als ongeveer 80% stap 3 goed heeft.
 
 - Havo: opdracht 2, 3, 4a. Vwo: ook 4b
 - Tweetal, de eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint achteraan, je buur, dan ik
 - Klaar? Opdracht 5
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Ik teken mijlpaal 1 af. Wat niet af is, is huiswerk.
-
-</div>
+Thuis havo: 4b en 5. Thuis vwo: 5 en 6. Ook wat niet af is.
 
 <Timer :minuten="13" />
 
@@ -240,7 +240,7 @@ Ik teken mijlpaal 1 af. Wat niet af is, is huiswerk.
 ZELFSTANDIG WERKEN (0:32 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan doen we eerst opdracht 1 stap 4 samen en kort ik de tijd in tot 10 minuten.
 In tweetallen, met de persona en het scenario uit UX2.1 (drie tot vijf zinnen; bij minder dan vijf splitst het tweetal een zin of voegt de afloop toe). Wie ze niet heeft, gebruikt de reservekaart achterop het werkblad (Yara, een proefles bij een klimhal).
 Havo: opdracht 2, 3 en 4a in de les (stappen en tabel 6 minuten, lijn en dalpunt 3, idee 3, met 1 minuut overgang). Vwo: ook 4b, het effect en het meetteken.
-Ik zeg de zes punten: wat (de opdrachten per route), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik teken mijlpaal 1 af, de rest is huiswerk) en klaar (opdracht 5). Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik langs de leerlingen die twijfelden en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Mijlpaal 1 (reis met dalpunt en ontwerpidee) teken ik af bij wie klaar is; de rest tekent af aan het begin van UX2.3.
+Ik zeg de zes punten: wat (de opdrachten per route), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik teken mijlpaal 1 af, de rest is huiswerk) en klaar (opdracht 5). Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik langs de leerlingen die twijfelden en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Onder het werkblad staan hints. Ik zeg: "Lees er één tegelijk." Mijlpaal 1 (reis met dalpunt en ontwerpidee) teken ik af bij wie klaar is; de rest tekent af aan het begin van UX2.3.
 Huiswerk: wat niet af is, plus opdracht 5. Ongeveer 15 minuten.
 -->
 
@@ -248,12 +248,10 @@ Huiswerk: wat niet af is, plus opdracht 5. Ongeveer 15 minuten.
 
 # Exit-ticket
 
-1. Bij welke rij hoort: ze klikt Terug?
-2. Waar is het dalpunt?
-3. Bij stap 2 denkt de gebruiker: "Wat is mijn klantnummer?" Bedenk een idee, met meetteken
+1. In welke rij hoort: ze klikt op Terug?
+2. Gevoel per stap: 3, 1, 4, 2, 5. Waar is het dalpunt?
+3. Iemand denkt: "Wat is mijn klantnummer?" Bedenk een idee met meetteken.
 4. Wat snap je nog niet?
-
-Gevoel per stap bij vraag 2: 3, 1, 4, 2, 5.
 
 <!--
 AFSLUITING (0:45 tot 0:49). Briefje met naam, inleveren bij de deur. Vraag 1 toetst doel 1 (Doet; ze klikt Terug is zichtbaar gedrag). Vraag 2 toetst doel 2 (de cijfers zijn 3, 1, 4, 2, 5: het laagste is 1, dus stap 2). Vraag 3 toetst doel 3: een idee dat de oorzaak aanpakt, met een getal of gedrag dat je kunt zien in een test. Vraag 4 is vrij.
