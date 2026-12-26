@@ -232,7 +232,7 @@ print(leerling["cijfer"])
 </div>
 </div>
 
-Allebei kost één stap. Rechts zie je wat de 9 is. Dat is elegant: het past bij je gegevens.
+Allebei kosten ze één stap. Rechts zie je wat de 9 is. Dat is elegant: het past bij je gegevens.
 
 <!--
 UITLEG stap 3 (0:25 tot 0:28). Eén nieuw idee: efficiëntie is niet het enige. Een keuze is elegant als hij past bij de vorm, korte code geeft en weinig fouten toelaat.
@@ -338,7 +338,7 @@ layout: end
 
 # Wat moet een snoepautomaat onthouden?
 
-Volgende les: toestanden en overgangen
+Volgende les: toestanden, wat een machine onthoudt
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik. We hebben gegevens leren bewaren. De volgende unit gaat over iets anders: een machine die een toestand onthoudt en bij elke invoer overgaat naar een volgende toestand (B3.1). Een verkeerslicht en een snoepautomaat zijn de voorbeelden.
