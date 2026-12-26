@@ -51,7 +51,7 @@ Teken het netwerk hieronder of op een los blad.
 
 ## Stap 2: kies een indeling
 
-Kies client-server, peer-to-peer of cloud. Schrijf je keuze op: ....................
+Kies: client-server met een eigen server, client-server in de cloud, of peer-to-peer. Schrijf je keuze op: ....................
 
 Leg je keuze uit. Beantwoord elke vraag.
 
@@ -119,7 +119,7 @@ Een bezoeker typt de naam van jullie site. Beschrijf in vier of vijf zinnen hoe 
 - Welke koppen staan op een pakketje: wat staat in de kop internet en wat in de kop transport (poort)?
 - Wat leest een router, welke kop vervangt hij, en hoe kiest hij de volgende stap?
 - Welk protocol gebruikt de bezoeker met jullie server?
-- Bij welke netwerklaag grijpt elk van jullie maatregelen aan (verbinding, internet, transport of toepassing)?
+- Extra, voor niveau 3: op welke netwerklaag werkt elke maatregel (verbinding, internet, transport of toepassing)? Werkt hij op geen van die lagen, zoals een back-up? Schrijf dan: geen.
 
 ..............................................................................
 
@@ -163,7 +163,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Stap 1, hint 2.** Teken voor elk apparaat een blokje. Trek een lijn tussen blokjes die iets naar elkaar sturen.
 - **Stap 2, hint 1.** Wat gebeurt er bij jullie organisatie als één computer uitvalt?
 - **Stap 3, hint 1.** Loop de lijnen in je schema langs. Waar kan iemand onderweg zitten?
-- **Stap 3, hint 2.** Kijk ook naar de server zelf: wie kan er inloggen, en wat als er heel veel bezoekers zijn?
+- **Stap 3, hint 2.** Kijk ook naar de server zelf. Wie doet daar iets mee, en wanneer gaat dat mis?
 - **Stap 4, hint 1.** Vraag per dreiging: wie of wat moet je tegenhouden, en waar zit die?
 - **Stap 4, hint 2.** Bij de grens: bedenk iemand die zich aan de maatregel houdt en toch schade doet.
 - **Stap 5, hint 1.** Kijk in de kolom met grenzen. Welke zou voor de organisatie het ergst zijn?

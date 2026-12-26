@@ -73,11 +73,11 @@ const zichtbaar = (nr: number) => n.value >= nr
 }
 .bn-merk.is-zicht { opacity: 1; transform: scale(1); }
 .slidev-layout ol.bn-lijst { list-style: none; padding: 0; margin: 0; }
-.slidev-layout ol.bn-lijst > li { font-size: 20px; margin: 0 0 8px; padding: 4px 10px; border-radius: 6px; opacity: 0; line-height: 1.2; }
+.slidev-layout ol.bn-lijst > li { font-size: 20px; margin: 0 0 8px; padding: 4px 10px 4px 36px; border-radius: 6px; opacity: 0; line-height: 1.2; }
 .slidev-layout ol.bn-lijst > li.is-zicht { opacity: 1; }
 .slidev-layout ol.bn-lijst > li.is-nu { background: var(--c-sage); }
-.slidev-layout ol.bn-lijst > li strong { display: inline-block; width: 26px; color: var(--c-forest); }
-.slidev-layout ol.bn-lijst > li span { display: block; font-size: 16px; color: var(--c-forest); margin-left: 26px; }
+.slidev-layout ol.bn-lijst > li strong { display: inline-block; width: 26px; margin-left: -26px; color: var(--c-forest); }
+.slidev-layout ol.bn-lijst > li span { display: block; font-size: 16px; color: var(--c-forest); }
 @media (prefers-reduced-motion: reduce) { .bn-merk { transition: none; } }
 @container dia (max-width: 700px) {
   .bn { grid-template-columns: 1fr; gap: 12px; }

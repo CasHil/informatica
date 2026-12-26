@@ -46,7 +46,7 @@ De doelen komen op slide 6, na de ontdekking: de klas ziet eerst zelf dat bij el
 
 Het langste stuk uitleg achter elkaar is de route en de beoordeling op slide 7 en 8: ongeveer 3 minuten.
 
-> **Loopt de les uit?** Sla eerst slide 8 over en laat de leerlingen het blok "Hierop word je beoordeeld" op het werkblad zelf lezen. Is dat niet genoeg, sla dan controle 3 (slide 11) over en kort het afronden in tot 3 minuten. Sla het aftekenen om 0:28 en 0:40, de ontdekking en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla eerst slide 8 over en laat de leerlingen het blok "Hierop word je beoordeeld" op het werkblad zelf lezen. Is dat niet genoeg, sla dan controle 3 (slide 11) over en kort het afronden in tot 3 minuten. Sla het aftekenen, de ontdekking en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -88,45 +88,47 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | 1 | 2 | Een firewall tegen meelezen op wifi: wat klopt niet? | A (hij dekt niet wat onderweg gebeurt) | voorkennis | De vier vragen opzeggen |
 | 2 | 10 | Welke zin is een goed restrisico? | B (via een overgenomen laptop kan iemand nog dossiers lezen) | 3 | Slide 9, klik 4 en 5: verschil tussen grens en restrisico |
 | 2b | 10 | Is "de maatregel kost veel" een grens? (ja of nee) | Nee | 2 | Zeg: een grens is wat de maatregel niet tegenhoudt |
-| 3 | 11 | Welk antwoord scoort het hoogst bij maatregelen? | C (firewall op poort 22 voor vreemden, grens: overgenomen laptop van de beheerder) | 2 | Het beoordelingsmodel: niveau 1 tegenover niveau 3 |
+| 3 | 11 | Welk antwoord scoort het hoogst bij maatregelen? | C (firewall op poort 22 voor vreemden, grens: overgenomen laptop van de beheerder) | 2 | Werkblad, tabel "Hierop word je beoordeeld", rij 3 |
 | 4 | 12 | Schrijf je eerste dreiging op in drie delen | Plek, wat de aanvaller doet, eigenschap die daarbij past | 1, 2 | Twee voorbeelden op het bord (plek 2 en 4 van Beweegwijs) |
 
 Wat foute antwoorden betekenen:
 
 - Moment 2b, ja: haalt grens en kosten door elkaar.
 - Moment 2: A vergeet de grens; vraag "Welke aanval komt er nog doorheen?" C noemt een nadeel (kosten) in plaats van wat overblijft. D kent poort 22 niet meer.
-- Moment 3: A noemt alleen de maatregel (niveau 1), B geeft een reden maar geen grens (niveau 2), D kiest niet.
+- Moment 3: A noemt alleen de maatregel (niveau 1), B geeft een reden maar geen grens (niveau 1), D kiest niet.
 - Moment 4: de eigenschap past niet bij de handeling. Herhaal de tabel van L4.1: lezen is vertrouwelijkheid, veranderen en vervalsen zijn integriteit, tegenhouden is beschikbaarheid.
 
 Je doet de rij voor Beweegwijs voor (slide 9). Samen doet de klas de eerste dreiging van het eigen scenario op het wisbordje (controle 4). Daarna maakt het tweetal de rest van het advies.
 
-**Mijlpalen.** Alle vier staan op het planningsblad van het werkblad.
+**Mijlpalen.** Alle vier staan op het planningsblad van het werkblad. Teken af terwijl je rondloopt: M1 vanaf 0:22, M2 vanaf 0:32. Stel één vraag per tweetal en wissel wie antwoordt. Kom je niet aan een tweetal toe, kijk M1 of M2 dan na op het ingeleverde werk. Dat kost het tweetal geen punten.
+
+Reken voor M4 op 60 minuten voor 30 leerlingen. Plan de gesprekken in een les waarin de klas zelfstandig werkt.
 
 | Mijlpaal | Wanneer | Wat je ziet | Wat je vraagt |
 | --- | --- | --- | --- |
-| M1 Ontwerp en eerste dreiging | 0:28 | Schema, keuze met reden, één dreiging compleet en de tweede begonnen | "Waarom deze indeling?" of "Welke eigenschap, passief of actief?" |
+| M1 Ontwerp en eerste dreiging | 0:28 | Schema, keuze met reden, één dreiging compleet | "Waarom deze indeling?" of "Welke eigenschap, passief of actief?" |
 | M2 Maatregelen met grens | 0:40 | Minstens drie dreigingen met maatregel en grens, restrisico begonnen | "Wat blijft er over?" of "Waarom deze en niet een andere?" |
 | M3 Ingeleverd | de datum die je aan het begin van de les noemt | Het complete advies op de afgesproken plek | Controle op je lijst |
 | M4 Uitleg | een moment dat je zelf kiest, twee minuten per leerling | Een rij uit het eigen advies, uitgelegd met de vier vragen | De vragen onder "Het gesprek" bij Beoordeling |
 
-Loopt een tweetal achter bij M1, zeg dan: "Eerst een schema en twee dreigingen; maatregelen komen daarna." Loopt het achter bij M2, laat het dan eerst drie complete rijen maken en de vierde thuis.
+Loopt een tweetal achter bij M1, zeg dan: "Eerst een schema en één dreiging; de rest komt daarna." Loopt het achter bij M2, laat het dan eerst drie complete rijen maken en de vierde thuis.
 
 ## Zelfstandig werken
 
 **Slide 12 tot en met 14, 27 minuten in tweetallen.** Begin pas als controle 3 en 4 goed gingen; doe anders eerst een rij samen. De instructie op slide 12 geldt voor deel 1, deel 2 en het afronden.
 
-- Wat: scenario, schema, keuze en minstens vier dreigingen; daarna maatregelen en restrisico.
+- Wat: deel 1 scenario, schema, keuze en de eerste dreiging; deel 2 de andere dreigingen, maatregelen en restrisico.
 - Hoe: in het tweetal. De eerste twee minuten werkt het tweetal zonder hulp.
 - Hoe lang: deel 1 tien minuten, deel 2 twaalf, afronden vijf.
 - Hulp: eerst een hint achteraan op het werkblad, dan een ander tweetal, dan de docent.
-- Klaar: begin aan stap 4 (maatregelen) of stap 6 (de route).
+- Klaar: in deel 1 verder met stap 3, in deel 2 met stap 6 (de route).
 
 | Werkblad | Inhoud | Tijd in de les |
 | --- | --- | --- |
 | Planningsblad | Invullen | 1 minuut |
 | Stap 1 | Scenario kiezen en het netwerk tekenen | 3 minuten |
 | Stap 2 | Indeling kiezen, met reden | 2 minuten |
-| Stap 3 | Minstens vier dreigingen (vwo vijf) | 4 minuten |
+| Stap 3 | Minstens vier dreigingen (vwo vijf) | 1 minuut in deel 1, 3 minuten in deel 2 |
 | Stap 4 | Maatregelen met grens, ongeveer twee minuten per rij | 8 minuten |
 | Stap 5 | Restrisico | 1 minuut, de rest thuis |
 | Stap 6 | De route van een bezoeker | thuis, 5 minuten |
