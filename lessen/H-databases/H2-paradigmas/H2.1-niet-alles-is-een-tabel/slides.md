@@ -325,7 +325,7 @@ Schrijf bij elke vraag T (tabel), D (document) of G (graaf).
 <Voorspel :breed="430" :rijen="[
   { code: 'Boeken boven 300 pagina\'s', uit: 'tabel', bij: 'veel gelijke rijen' },
   { code: 'Alles over één boek', uit: 'document', bij: 'alles bij elkaar' },
-  { code: 'Wie kent wie via vrienden van vrienden?', uit: 'graaf', bij: 'lijnen volgen' },
+  { code: 'Vrienden van vrienden?', uit: 'graaf', bij: 'lijnen volgen' },
 ]" />
 
 </div>
