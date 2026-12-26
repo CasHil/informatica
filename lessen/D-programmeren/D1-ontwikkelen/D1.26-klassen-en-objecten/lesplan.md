@@ -18,9 +18,9 @@ Drie spelers in een spel, elk in een eigen dictionary, en bij Yara zit een tikfo
 
 Aan het eind van de les kan de leerling:
 
-1. van een gegeven klasse objecten **maken** (`noor = Speler("Noor")`) en een attribuut lezen met een punt (`noor.levens`) (toepassen). Je laat het zien door de regel te schrijven die een speler met een gegeven naam maakt (controlemoment 1 en exit-ticket vraag 1).
-2. een methode **schrijven** en bij een aanroep zeggen welk object `self` is (toepassen; bij `noor.raak()` is dat het object van `noor`). Je laat het zien door een methode te schrijven en bij een aanroep `self` aan te wijzen (controlemoment 2, opdracht 2a en 2b en exit-ticket vraag 2).
-3. **voorspellen** wat een programma met twee of meer objecten van dezelfde klasse print: elk object heeft zijn eigen attributen (toepassen). Je laat het zien door de uitvoer op te schrijven (controlemoment 3 en 4 en exit-ticket vraag 3).
+1. van een gegeven klasse objecten **maken** (`noor = Speler("Noor")`) en een attribuut lezen met een punt (`noor.levens`) (toepassen). Je laat het zien door de regel te schrijven die een speler met een gegeven naam maakt (controlemoment 1 en 2 en exit-ticket vraag 1).
+2. een methode **schrijven** en bij een aanroep zeggen welk object `self` is (toepassen; bij `noor.raak()` is dat het object van `noor`). Je laat het zien door een methode te schrijven en bij een aanroep `self` aan te wijzen (controlemoment 3, opdracht 2a en 2b en exit-ticket vraag 2).
+3. **voorspellen** wat een programma met twee of meer objecten van dezelfde klasse print: elk object heeft zijn eigen attributen (toepassen). Je laat het zien door de uitvoer op te schrijven (controlemoment 4 en 5 en exit-ticket vraag 3).
 
 De doelen komen op slide 6, nadat de leerlingen zelf een maker hebben geschreven en hebben gezien dat alle functies dezelfde eerste parameter hebben.
 
@@ -45,7 +45,7 @@ Vaste woorden: een **klasse** is de mal ("mal" is het beeld, "klasse" de vakterm
 
 Het langste stuk uitleg achter elkaar is 7 minuten: slide 7 en 8 samen, met bij elke klik een vraag aan de klas.
 
-> **Loopt de les uit?** Klik op slide 7 klik 3 en 4 door met "dit komt zo". Is dat niet genoeg, geef dan `genees` (2b) kant-en-klaar op het bord. Daarna kort je het zelfstandig werken in tot zeven minuten; 4b en 6a tot en met 6d worden dan huiswerk. Sla slide 10 en 11, controle 4 en het exit-ticket nooit over: D1.27 rekent erop dat de leerlingen weten wat `self` is.
+> **Loopt de les uit?** Klik op slide 7 klik 3 en 4 door met "dit komt zo". Is dat niet genoeg, geef dan `genees` (2b) kant-en-klaar op het bord. Daarna kort je het zelfstandig werken in tot zeven minuten; wat niet af is, wordt huiswerk. Sla slide 10 en 11, controle 4 en het exit-ticket nooit over: D1.27 rekent erop dat de leerlingen weten wat `self` is.
 
 ## Voorkennis activeren
 
@@ -143,17 +143,17 @@ Wat een fout antwoord betekent:
 | Opdracht | Soort | Inhoud | Basisroute | Verdiepingsroute |
 | --- | --- | --- | --- | --- |
 | 3 | vastzetting | De klasse `Huisdier` lezen, op papier | in de les (5 min) | overslaan |
-| 4a | vastzetting | `Rekening` uitvoeren en de fout in `stort` herstellen | in de les (5 min) | in de les |
-| 4b | verdieping | `neem_op`: opnemen met een regel | huiswerk | in de les (samen met 4a 7 min) |
+| 4a | vastzetting | `Rekening` uitvoeren en de fout in `stort` herstellen | in de les (5 min) | huiswerk |
+| 4b | verdieping | `neem_op`: opnemen met een regel | huiswerk | huiswerk |
 | 4c en 4d | verdieping | Een tweede rekening en `overzicht` | huiswerk | huiswerk |
 | 5 | synthese | Een klasse `Nummer` en een lijst met objecten | huiswerk | huiswerk |
-| 6a tot en met 6d | verdieping | Een methode bewaakt een regel | overslaan | in de les (3 min) |
-| 6e tot en met 6i | verdieping | Een tikfout in een attribuut, en `__str__` | overslaan | huiswerk |
+| 6a tot en met 6g | verdieping | Een methode bewaakt een regel; een tikfout in een attribuut | overslaan | in de les (10 min) |
+| 6h en 6i | verdieping | `__str__` | overslaan | huiswerk |
 | 7 | synthese | Een speler met een rugzak, en een gedeelde rugzak | extra | extra |
 
 Huiswerk: basisroute ongeveer 30 minuten, verdiepingsroute ongeveer 35 minuten, op de computer. Wat van de eigen route in de les niet af is, komt erbij. Opdracht 5 heeft iedereen nodig: D1.27 begint bij een lijst met objecten. Wie thuis geen computer heeft, schrijft de code op papier en test hem vóór D1.27 op school.
 
-Wie bij moment 3 of 5 twijfelde, werkt de eerste minuten met jou aan opdracht 3. Vraag bij opdracht 3 en 4a "Wat is je volgende stap?", bij 4b en 6 "Hoe controleer je dat?".
+Wie bij moment 3 of 5 twijfelde, werkt de eerste minuten met jou aan opdracht 3. Vraag bij opdracht 3 en 4a "Wat is je volgende stap?", bij opdracht 6 "Hoe controleer je dat?".
 
 Wat je vaak ziet:
 
@@ -180,7 +180,7 @@ Sorteer de briefjes na de les op vraag 2. Wie `trucs = trucs + 1` schrijft, of "
 Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na het practicum verder met D2.1. Een havoleerling die het wil, volgt de basisroute.
 
 - **Basisroute:** een klasse lezen (opdracht 3), een kleine klasse schrijven (opdracht 4) en thuis een dictionary uit D1.17 ombouwen tot een klasse (opdracht 5). Dat is wat doel 1 tot en met 3 vragen.
-- **Verdiepingsroute:** slaat opdracht 3 over en onderzoekt waar een klasse wel en niet tegen beschermt (opdracht 6). Een methode kan een regel bewaken, maar een tikfout in een attribuut maakt stil een nieuw attribuut, net als bij een dictionary.
+- **Verdiepingsroute:** slaat opdracht 3 over, begint bij opdracht 6 en onderzoekt waar een klasse wel en niet tegen beschermt (opdracht 6). Een methode kan een regel bewaken, maar een tikfout in een attribuut maakt stil een nieuw attribuut, net als bij een dictionary.
 - **Sneller klaar:** opdracht 7, een speler met een lijst als attribuut. Bij 7b delen twee spelers één lijst; dat is de aanloop naar D1.27.
 - **Meer steun nodig:** de leerling legt bij elke aanroep een geel plakbriefje "self" op de goede kaart, en tekent de kaarten zelf zoals op het werkblad.
 

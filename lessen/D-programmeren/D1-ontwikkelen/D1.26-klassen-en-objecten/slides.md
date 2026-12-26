@@ -105,6 +105,8 @@ layout: statement
 
 # Eén <Marker>mal</Marker> voor alle spelers, met hun functies erbij
 
+Een mal is een vorm waarmee je steeds hetzelfde maakt, zoals een koekjesvorm.
+
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking van de klas in één zin: een maker die elke speler gelijk maakt, en de functies die bij een speler horen.
 Python heeft daar een vorm voor. Nu krijgt het een naam: de mal heet een klasse, een ding dat je ermee maakt heet een object.
@@ -127,7 +129,7 @@ clicks: 3
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na het ontdekken: de klas heeft de maker en de gedeelde parameter dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
-Waarom dit ertoe doet: in het practicum had bijna iedereen dingen met eigenschappen en losse functies. In een groter programma raakt dat uit elkaar. Een klasse zet gegevens en functies op één plek. En alles met een punt (append, lower, write) blijkt zo te werken.
+Waarom dit ertoe doet: in het practicum had bijna iedereen dingen met eigenschappen en losse functies. In een groter programma raakt dat uit elkaar. Een klasse zet gegevens en functies op één plek. En append, lower en write blijken methoden te zijn.
 -->
 
 ---
@@ -275,6 +277,7 @@ const stappenB = [
 
 <!--
 UITLEG stap 3 en VOORDOEN, hardop denken (0:21 tot 0:25). Eén nieuw idee: bij een aanroep van een methode wordt het object voor de punt self.
+Voor klik 1: "Schrijf op wat de laatste regel print." Bij klik 7 kijken we na.
 Ik lees elke zin onder de code hardop voor. Vaste vraag bij elke aanroep: "Wie staat er voor de punt?" De klas zegt het voordat ik klik. Waar de klas op let: aan welke kaart hangt self, en welke kaart verandert?
 Klik 4: de haakjes zijn leeg, en toch heeft raak een parameter. Die krijgt het object voor de punt.
 Na klik 7 verklaart een leerling waarom de kaart van daan niet is veranderd.
@@ -341,6 +344,7 @@ Schrijf de eerste regel van de uitvoer van 2c op je wisbordje.
 BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Ik doe, wij doen, jij doet.
 2a schrijf ik op het bord, hardop: "Een methode staat ingesprongen onder class. De eerste parameter is altijd self. Wat moet eruit komen? True of False. return self.levens > 0."
 2b in tweetallen: genees(self, aantal). Eén tweetal leest voor. self vooraan, de eigen parameter erachter. Bij noor.genees(5) geef je alleen de 5 mee.
+Na 2b: "En als ik levens = levens + aantal schrijf, zonder self.?" Een foutmelding: levens is dan een gewoon vakje van de methode, en dat is nog leeg.
 2c alleen. Dan klikken: de eerste regel van de uitvoer op het wisbordje. Goed: 6 2.
 Wie 6 3 schrijft, vergeet dat daan.raak() een andere kaart raakt. Wie 5 2 schrijft, leest genees als een toekenning.
 Minder dan 80% goed: 2c samen op het bord met twee kaarten, zelfstandig werken inkorten.
@@ -351,13 +355,13 @@ Minder dan 80% goed: 2c samen op het bord met twee kaarten, zelfstandig werken i
 # Nu jij: werk verder op het werkblad
 
 - Basisroute: opdracht 3, dan 4a
-- Verdiepingsroute: 4a, 4b, 6a tot en met 6d
+- Verdiepingsroute: opdracht 6a tot en met 6g
 - Twee minuten alleen, dan je buur, dan ik
 - Klaar? Opdracht 7
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Thuis basis: 4b tot en met 4d en 5. Thuis verdieping: 4c, 4d, 5 en 6e tot en met 6i.
+Thuis basis: 4b tot en met 5. Thuis verdieping: 4, 5, 6h en 6i.
 
 </div>
 
@@ -368,7 +372,7 @@ ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Opdracht 3 is op papier, opdracht 4 en 6 op de computer. Wie bij controle 3 of 5 twijfelde, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Veel gezien: self vergeten als eerste parameter, saldo zonder self. ervoor, __init__ met één streepje, een methode die niet is ingesprongen onder class. Mijn vraag: "Van welke rekening is dit saldo?"
-Huiswerk: basisroute 4b tot en met 4d en opdracht 5 (ongeveer 30 minuten), verdiepingsroute 4c, 4d, opdracht 5 en 6e tot en met 6i (ongeveer 35 minuten). Opdracht 5 heeft iedereen nodig voor D1.27.
+Huiswerk: basisroute 4b tot en met 4d en opdracht 5 (ongeveer 30 minuten), verdiepingsroute opdracht 4, opdracht 5, 6h en 6i (ongeveer 35 minuten). Opdracht 5 heeft iedereen nodig voor D1.27.
 -->
 
 ---

@@ -75,11 +75,13 @@ print(noor.levens)
 
 | Woord | Betekenis | Voorbeeld |
 | --- | --- | --- |
-| klasse | de mal waarmee je objecten maakt | `class Speler:` |
+| klasse | de mal (vorm) waarmee je objecten maakt | `class Speler:` |
 | object | één ding dat met de mal is gemaakt | `noor = Speler("Noor")` |
 | attribuut | een eigenschap van een object | `noor.levens` |
 | methode | een functie in een klasse | `noor.raak()` |
 | `self` | het object voor de punt | bij `noor.raak()` is dat het object van `noor` |
+
+In een methode zet je altijd `self.` voor een attribuut. Zonder `self.` zoekt Python een gewone variabele.
 
 Een object teken je als een kaart met een naamkaartje eraan:
 
@@ -127,7 +129,7 @@ print(daan.leeft())
 
 ## Opdracht 3: lees de klasse Huisdier (basisroute)
 
-Op papier. Na opdracht 2 kies je een route: basis (opdracht 3, dan 4a) of verdieping (4a, 4b, dan 6a tot en met 6d). Klaar? Opdracht 7.
+Op papier. Na opdracht 2 kies je een route: basis (opdracht 3, dan 4a) of verdieping (6a tot en met 6g). Klaar? Opdracht 7.
 
 ```python
  1  class Huisdier:
@@ -243,7 +245,7 @@ Bewaar dit programma. Je hebt de klasse `Nummer` volgende les weer nodig.
 
 ## Opdracht 6: wat regelt een klasse wel en niet? (verdiepingsroute)
 
-Op de computer, met de klasse `Speler` uit het kader bij opdracht 1. Schrijf je antwoorden in je schrift.
+Op de computer, met de klasse `Speler` uit het voorbeeld na opdracht 1. Schrijf je antwoorden in je schrift.
 
 ```python
 noor = Speler("Noor")
