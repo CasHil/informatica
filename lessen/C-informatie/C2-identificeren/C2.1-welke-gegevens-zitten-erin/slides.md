@@ -311,7 +311,7 @@ layout: end
 
 # Eén kaart per ding
 
-Volgende les: dezelfde gegevens, andere vorm
+Volgende les: dezelfde gegevens op verschillende manieren opschrijven
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op C3.1: elke kaart van vandaag is een dictionary, zoals in D1.17. Maar er zijn meer manieren om dezelfde gegevens in Python op te schrijven.
