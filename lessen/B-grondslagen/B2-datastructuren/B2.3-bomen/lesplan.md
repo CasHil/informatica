@@ -12,7 +12,7 @@ Teken alle plekken waar binair zoeken kan kijken, en er verschijnt een boom. Dat
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B2.2 Tupels en records: gegevens die bij elkaar horen |
 | **Volgende les** | B2.4 De juiste datastructuur kiezen |
-| **Voorkennis** | binair zoeken met laag, hoog en midden, en dat het hoogstens ⌊log₂ n⌋ + 1 vergelijkingen kost (havo: door te halveren en te tellen; B1.3, de les over binair zoeken); de keten met knopen, wijzers en kop, `None` als einde, en de telregels van B2.1 (rij of keten): een knoop bekijken is 1 stap, een nieuwe knoop maken is 1 stap, een element opschuiven is 1 stap; een dictionary met drie sleutels en opzoeken met `["sleutel"]` (D1.16, D1.17); een `while`-lus met een voorwaarde (D1.7); `None` als "niets" (D1.11). Nieuw en in één zin uitgelegd op slide 11: de schrijfwijze `is not None`. Vwo, opdracht 6c: `not` (D1.6) en twee namen voor dezelfde dictionary (D1.13, vwo-opdracht 5). Vwo, opdracht 7: recursie (D1.28) |
+| **Voorkennis** | binair zoeken met laag, hoog en midden, en dat het hoogstens ⌊log₂ n⌋ + 1 vergelijkingen kost (havo: door te halveren en te tellen; B1.3, de les over binair zoeken); de keten met knopen, wijzers en kop, `None` als einde, en de telregels van B2.1 (array of gekoppelde lijst): een knoop bekijken is 1 stap, een nieuwe knoop maken is 1 stap, een element opschuiven is 1 stap; een dictionary met drie sleutels en opzoeken met `["sleutel"]` (D1.16, D1.17); een `while`-lus met een voorwaarde (D1.7); `None` als "niets" (D1.11). Nieuw en in één zin uitgelegd op slide 11: de schrijfwijze `is not None`. Vwo, opdracht 6c: `not` (D1.6) en twee namen voor dezelfde dictionary (D1.13, vwo-opdracht 6). Vwo, opdracht 7: recursie (D1.28) |
 
 B2.1 gaf de woorden knoop, wijzer en kop, en liet zien dat een rij bij invoegen moet opschuiven. Deze les begint bij binair zoeken (B1.3): wat als een knoop twee wijzers had? B2.2 is niet nodig. Niet in deze les: verwijderen, een boom in balans houden, een boom doorlopen, bomen met meer dan twee kinderen, O-notatie en klassen. Een knoop is een dictionary, zodat havo de code kan lezen. Invoegen in code is alleen voor vwo (opdracht 6c), recursie alleen als extra (opdracht 7).
 
@@ -129,7 +129,7 @@ Op de slide staat:
 
 - Havo: opdracht 2, 3, 4a, 4b en 4d. Vwo: opdracht 3, 4a, 4b, 4d en 6c.
 - Alleen, op papier. De eerste twee minuten zonder hulp.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan buur, dan ik.
 - Klaar? Opdracht 5c.
 
 | Opdracht | Inhoud | Havo | Vwo |

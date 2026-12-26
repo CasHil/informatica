@@ -227,8 +227,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 2.** 45 is groter dan 40, dus rechts. Daar staat 60. Vergelijk verder.
 - **Opdracht 4, hint 1.** Waar komt een getal dat groter is dan alle getallen in de boom?
 - **Opdracht 4, hint 2.** Bij e: welk getal moet bovenaan staan om links en rechts even veel te krijgen?
-- **Opdracht 5, hint 1.** Kijk terug naar de tabel bij de dia over 1023 getallen. Welk werk komt in de situatie vaak voor?
+- **Opdracht 5, hint 1.** Bij a: hoeveel niveaus heeft een boom in balans met 1023 knopen? Kijk bij opdracht 2c. Bij b: welk werk komt in de situatie vaak voor?
 - **Opdracht 5, hint 2.** Bij c: waar komt elk nieuw getal terecht, in de boom en in de lijst?
 - **Opdracht 6, hint 1.** Begin bij ronde 1 met `knoop = boom`. Welke waarde staat daar?
-- **Opdracht 6, hint 2.** Bij c: op de lege plek maak je `maak(getal, None, None)` en zet je die in de knoop.
+- **Opdracht 6, hint 2.** Bij c: de lege plek zit aan de knoop waar je nu bent. Welke kant moet je daar vullen?
 - **Opdracht 7, hint 1.** Bij d: hoeveel knopen passen links van de wortel, als de diepte 3 is?
