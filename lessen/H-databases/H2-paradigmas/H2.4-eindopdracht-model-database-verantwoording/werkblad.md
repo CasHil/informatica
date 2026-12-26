@@ -14,18 +14,18 @@ Je maakt in je eentje een database voor een situatie naar keuze. Daarbij schrijf
 
 ## De planning
 
-Schrijf bij elke mijlpaal op welke dag je hem af wilt hebben. Alleen mijlpaal 1 tekent de docent in de les af; bij de andere plak je het bewijs in je werkblad.
+Schrijf bij elke mijlpaal op welke dag je hem af wilt hebben. Mijlpaal 1 loopt je buur in de les met je na. Bij de andere plak je het bewijs in je werkblad.
 
 | Mijlpaal | Wat | Bewijs | Af op | Afgetekend door |
 | --- | --- | --- | --- | --- |
-| 1 | Het model (stap 1 en 2) | tekening, paden van de vragen | | docent |
+| 1 | Het model (stap 1 en 2) | tekening, paden van de vragen | | je buur |
 | 2 | De database draait (stap 3 en 4) | uitvoer van `nieuw`, `@tabellen.sql`, `tabellen` | | jezelf |
 | 3 | Vragen en foute rijen (stap 5) | uitvoer van drie vragen, twee foute rijen met melding | | jezelf |
 | 4 | De verantwoording (stap 6) | stap 6 ingevuld | | jezelf |
 
 ## Opdracht 1: vergelijk twee uitleggen
 
-Doe opdracht 1 en 2 vlak voor stap 6. Ze helpen je bij je eigen afweging.
+Doe opdracht 1 en 2 vlak voor stap 6. Ze helpen je bij je eigen afweging. Vwo mag opdracht 1 overslaan.
 
 **A.** "Ik kies een relationele database, want dat is het makkelijkst. Een documentdatabase is slechter."
 
@@ -75,7 +75,11 @@ Mijn situatie: ...............................................
 
 .........................................................................................................
 
-Afgetekend door de docent: ............
+> **Mijlpaal 1 is af als** elke entiteit een sleutel heeft, elke lijn een 1 en een N op de goede plek, de tussentabel eigen gegevens heeft (zoals een datum) en alle drie de paden doorlopen. Je buur loopt deze punten met je na en zet een paraaf.
+
+Paraaf van je buur: ............
+
+Lever een foto van je model in bij het exit-ticket. Je hoort vóór je thuis gaat bouwen of je verder kunt.
 
 ## Stap 3: zet het model om in tabellen
 
@@ -99,9 +103,11 @@ Afgetekend door de docent: ............
 | | Havo | Vwo |
 | --- | --- | --- |
 | Tabellen | drie, met `PRIMARY KEY` en `NOT NULL` waar nodig, en `REFERENCES` bij elke verwijzing | vier (een extra entiteit met een één-op-veel verband, zelf bedacht, bijvoorbeeld een locatie of een begeleider; overleg met de docent) |
-| Rijen | 3 in de twee basistabellen, 8 in de tussentabel | idem, en 3 in de vierde tabel |
-| Extra regel | niet verplicht | een `CHECK` op een kolom met vaste waarden (zie de bijlage) |
+| Rijen | 3 rijen in elk van de twee andere tabellen, 8 in de tussentabel | idem, en 3 in de vierde tabel |
+| Extra regel | niet verplicht | een `CHECK` op een kolom met vaste waarden (zoals bij het repaircafé, opdracht 6; welke kolom staat in de bijlage) |
 | Het bestand | draait vanaf nul: `nieuw` en dan `@tabellen.sql` geeft nergens een fout | idem |
+
+SQL op papier telt niet mee voor onderdeel 3 en 4. Heb je thuis geen computer? Werk dan op school.
 
 **b.** Typ in `bouw.py` `nieuw`, `@tabellen.sql` en `tabellen`. Plak de uitvoer hier of in een apart bestand, of schrijf het aantal tabellen en rijen op.
 
@@ -206,7 +212,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Stap 1, hint 1.** Weet je niet wat je moet kiezen? Kijk welke situatie op het repaircafé lijkt.
 - **Stap 2, hint 1.** Onderstreep in je situatie de dingen waarvan iets wordt bewaard.
 - **Stap 2, hint 2.** Bij elke lijn: hoeveel van het ene horen bij één van het andere? Kijk daarna andersom.
-- **Stap 2, hint 3.** Zoek twee dingen die allebei vaak bij elkaar horen. Daartussen komt een tabel.
+- **Stap 2, hint 3.** Lees in je situatie de zin met het woord "vaak". Over welke twee dingen gaat die?
 - **Stap 3, hint 1.** Elk kader wordt een tabel. Aan welke kant van de lijn staat de N?
 - **Stap 4, hint 1.** Krijg je een foutmelding? Lees hem hardop. Welke tabel of kolom noemt hij?
 - **Stap 4, hint 2.** Maak eerst één tabel die werkt. Voeg daarna pas de volgende toe.

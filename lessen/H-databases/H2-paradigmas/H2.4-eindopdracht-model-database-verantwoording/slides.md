@@ -13,9 +13,9 @@ Bouwen is stap één. Kun je ook uitleggen waarom zo?
 
 <!--
 Les H2.4, de eindopdracht van H1 en H2. Vorige les: H2.3 (practicum, repaircafé). Volgende les: H3.1 (linked data).
-Ik leg klaar: werkblad H2.4 (één per leerling, ze bewaren het tot het inleveren), de bijlage met de vier situatiekaarten, computers (één per leerling) met bouw.py van H2.3 (het bestand heet daar cafe.db; dat maakt niet uit), wisbordjes, briefjes voor het exit-ticket en een pen om af te tekenen.
-Ik beslis vooraf over de inleverdatum en over of een AI-hulp mag (dezelfde keuze als bij D1.25, Practicum afronden). Ik zeg beide bij slide 7.
-Dit is een individuele opdracht. De les is het begin: het model wordt afgetekend en de eerste tabellen staan. De rest doen de leerlingen thuis.
+Ik leg klaar: werkblad H2.4 (één per leerling, ze bewaren het tot het inleveren), de bijlage met de vier situatiekaarten, computers (één per leerling) met bouw.py van H2.3 (het bestand heet daar cafe.db; dat maakt niet uit), wisbordjes, briefjes voor het exit-ticket en naamstokjes.
+Ik beslis vooraf over de inleverdatum en over of een AI-hulp mag. De twee keuzes staan in de antwoorden van D1.25 (Practicum afronden), bij "Een keuze die ik vooraf maak". Voorstel voor deze opdracht: alleen als uitleg, met een regel in het logboek. Ik zeg datum en keuze bij slide 7.
+Dit is een individuele opdracht. De les is het begin: de buur loopt het model na en de eerste tabellen staan. De rest doen de leerlingen thuis.
 -->
 
 ---
@@ -127,11 +127,11 @@ Inleveren doen ze op de afgesproken dag. Ze leveren in: model, tabellen.sql met 
 
 ---
 
-# Vier mijlpalen, de eerste wordt nu afgetekend
+# Vier mijlpalen, de eerste doe je nu
 
 <script setup lang="ts">
 const stappen = [
-  { titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' },
+  { titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'je buur' },
   { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' },
   { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' },
   { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' },
@@ -141,7 +141,7 @@ const stappen = [
 <MijlpalenRij :nu="0" :stappen="stappen" />
 
 <!--
-DE PLANNING (0:12 tot 0:13). Er zijn vier mijlpalen. Alleen mijlpaal 1 teken ik in de les af, want zonder model geen database. De andere drie doen de leerlingen thuis: ze plakken het bewijs (de uitvoer van bouw.py) in hun werkblad en ik controleer het bij het inleveren.
+DE PLANNING (0:12 tot 0:13). Er zijn vier mijlpalen. Mijlpaal 1 loopt de buur in de les na, want zonder model geen database. De andere drie doen de leerlingen thuis: ze plakken het bewijs (de uitvoer van bouw.py) in hun werkblad en ik controleer het bij het inleveren.
 Thuis kost mijlpaal 2 en 3 samen ongeveer 35 minuten (havo) of 50 (vwo), en mijlpaal 4 ongeveer 25 (havo) of 35 minuten (vwo). De leerlingen verdelen dat over de dagen tot de inleverdatum en zetten die dagen op de planning van het werkblad.
 Bij elke mijlpaal komt dit plaatje terug.
 -->
@@ -254,27 +254,27 @@ Daarna zeg ik: "Pak de situatiekaarten. De computers blijven nog dicht."
 
 # Stap 1 en 2: kies en teken
 
-<MijlpalenRij :nu="1" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
+<MijlpalenRij :nu="1" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'je buur' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
 
 - Kies een situatie, teken het model
 - Eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Eerst je buur. Klaar? Buur kijkt na
 
 <Timer :minuten="12" />
 
 <!--
 WERKTIJD, deel 1 (0:22 tot 0:34). Werkblad stap 1 en 2, alleen. Geen computer. Kiezen duurt drie minuten (wie twijfelt, neemt de kaart die het dichtst bij het repaircafé ligt: Padelclub) en het model negen.
-Ik zeg de zes punten: wat (kiezen, model en vragentest), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (buur, ik), het werk (ik teken mijlpaal 1 af; de rest is bewijs in je werkblad en inleveren op de afgesproken dag) en klaar (een vierde vraag van jezelf).
+Ik zeg de zes punten: wat (kiezen, model en vragentest), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (buur, ik), het werk (je buur loopt mijlpaal 1 na; de rest is bewijs in je werkblad en inleveren op de afgesproken dag) en klaar (een vierde vraag van jezelf).
 Wie bij controle 3 of 4 een fout antwoord had, werkt eerst met mij aan het model van de Padelclub. Ik vraag "Wat is je volgende stap?" en bij de tabellen "Hoe controleer je dat?".
-Ik loop langs en teken mijlpaal 1 af als er drie entiteiten met sleutel zijn, 1 en N op de goede plek staan, de tussentabel herkend is en eigen gegevens heeft (datum), en elk van de drie vragen een pad heeft dat doorloopt. Wat ik zie en vraag staat in het lesplan.
-Wie afgetekend is, begint met stap 3 (het model omzetten in tabellen op papier, met de regels). Een eigen situatie keur ik nu goed of af.
+Je buur loopt de punten van mijlpaal 1 met je na en zet een paraaf. De punten staan op het werkblad. Ik kijk naar de eigen situaties en naar wie bij controle 3 of 4 een fout had. Wat ik zie en vraag staat in het lesplan.
+Wie een paraaf heeft, begint met stap 3 (het model omzetten in tabellen op papier, met de regels). Een eigen situatie keur ik nu goed of af.
 -->
 
 ---
 
 # Stap 3 en 4: begin met de database
 
-<MijlpalenRij :nu="2" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
+<MijlpalenRij :nu="2" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'je buur' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
 
 - Schrijf tabellen.sql met regels
 - Typ in bouw.py: nieuw, @tabellen.sql
@@ -287,7 +287,7 @@ WERKTIJD, deel 2 (0:34 tot 0:46). Werkblad stap 3 en 4. Computers aan. Het doel 
 Ik loop `tabellen.sql` regel voor regel na en laat de leerling elke regel voorlezen. Haakt iemand af, dan doe ik de eerste tabel samen met die leerling.
 De route is dezelfde als in H2.3: tabellen.sql opslaan naast bouw.py, in bouw.py `nieuw` en `@tabellen.sql` typen, en daarna `tabellen`. De leerlingen lezen de pijlen: elke verwijzing moet een pijl hebben.
 Wie mijlpaal 1 niet heeft, maakt die eerst af. Ik werk dan met die leerling en de rest bouwt door.
-Wie alles draaiend heeft, begint aan de rijen: minstens drie per basistabel en acht in de tussentabel.
+Wie alles draaiend heeft, begint aan de rijen: 3 rijen in elk van de twee andere tabellen, 8 in de tussentabel.
 -->
 
 ---
@@ -298,8 +298,10 @@ Wie alles draaiend heeft, begint aan de rijen: minstens drie per basistabel en a
 2. Schrijf de eis van je afweging.
 3. Welk onderdeel is je zwakste, en wat doe je?
 
+Lever ook een foto van je model in.
+
 <!--
-AFSLUITING (0:46 tot 0:49). Op een briefje, alleen, naam erop, inleveren bij de deur.
+AFSLUITING (0:46 tot 0:49). Op een briefje, alleen, naam erop, inleveren bij de deur, met een foto van het model. Ik bekijk de foto's en laat ieder vóór het bouwen thuis weten of hij verder kan.
 1 (doel 1): de leerling noemt de tabel met twee verwijzingen en zegt dat een veel-op-veel verband erachter zit (bijvoorbeeld reserveringen tussen spelers en banen). Fout: een tabel met alleen eigen gegevens.
 2 (doel 2): één zin die uit de situatie komt ("De club telt reserveringen per baan") en geen paradigmakenmerk ("tabellen zijn handig").
 3 (doel 3): een onderdeel uit de beoordeling van het werkblad, met één actie voor thuis.

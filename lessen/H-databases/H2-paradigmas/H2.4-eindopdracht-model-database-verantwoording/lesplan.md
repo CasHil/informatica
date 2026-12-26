@@ -18,12 +18,12 @@ Twee leerlingen leggen uit waarom ze voor tabellen kozen. De klas vindt één ui
 
 | Mijlpaal | Wat | Waar | Wie tekent af |
 | --- | --- | --- | --- |
-| 1 | Het model, met de vragentest | in de les, 12 min | docent |
+| 1 | Het model, met de vragentest | in de les, 12 min | je buur |
 | 2 | De database draait | start in de les, thuis af | de leerling, met bewijs in het werkblad |
 | 3 | Vragen en foute rijen | thuis | de leerling, met bewijs |
 | 4 | De verantwoording | thuis | de leerling, met bewijs |
 
-**Vooraf beslissen.** Kies de inleverdatum (bijvoorbeeld zeven dagen na de les) en zet hem op het werkblad. Beslis ook of een AI-hulp mag en waarvoor; dezelfde keuze maakte je bij D1.25 (Practicum afronden). Je zegt beide bij slide 7.
+**Vooraf beslissen.** Kies de inleverdatum (bijvoorbeeld zeven dagen na de les) en zet hem op het werkblad. Beslis ook of een AI-hulp mag en waarvoor; De twee keuzes staan in de antwoorden van D1.25 (Practicum afronden), bij "Een keuze die ik vooraf maak". Voorstel voor deze opdracht: alleen als uitleg, met een regel in het logboek. Je zegt datum en keuze bij slide 7.
 
 **Nieuwe woorden.** **Afweging**: een tekst met vier delen. De **eis** komt uit de situatie, het **voordeel** en de **prijs** zeggen wat een paradigma voor die eis makkelijk en moeilijk maakt, en de **keuze** volgt daaruit.
 
@@ -31,7 +31,7 @@ Twee leerlingen leggen uit waarom ze voor tabellen kozen. De klas vindt één ui
 
 Aan het eind van deze les kan de leerling:
 
-1. een eigen situatie **uitwerken** tot een model en de eerste tabellen, met de vragentest op drie vragen (creëren). Je laat het zien door het model met drie paden te laten aftekenen (mijlpaal 1) en op het exit-ticket je tussentabel aan te wijzen;
+1. een eigen situatie **uitwerken** tot een model en de eerste tabellen, met de vragentest op drie vragen (creëren). Je laat het zien door je buur het model met drie paden te laten nalopen (mijlpaal 1) en op het exit-ticket je tussentabel aan te wijzen;
 2. de vier delen van een afweging **aanwijzen** (analyseren). Je laat het zien door bij controle 2 de prijs te kiezen en op het exit-ticket de eis voor je eigen situatie te schrijven;
 3. het niveau van een tekst **bepalen** met de beoordeling (beoordelen). Je laat het zien door bij controle 3 het niveau te kiezen en op het exit-ticket je zwakste onderdeel met een actie te noemen.
 
@@ -47,7 +47,7 @@ Waarom dit ertoe doet: een opdrachtgever wil niet alleen een database, maar ook 
 | 0:10 | Opdracht, planning en beoordeling | 7 tot en met 9 | Legt uit wat er wordt gevraagd en hoe het wordt beoordeeld | Leest mee op het werkblad |
 | 0:14 | Voordoen | 10 | Schrijft hardop een afweging voor een graaf | Zegt mee |
 | 0:18 | Controle 2, 3 en 4 | 11 tot en met 13 | Wij doen, de prijs, het niveau, de vragentest | Schrijft een letter op |
-| 0:22 | Mijlpaal 1 | 14 | Keurt situaties goed, tekent af | Kiest een situatie, tekent het model |
+| 0:22 | Mijlpaal 1 | 14 | Keurt situaties goed, helpt wie vastzit | Kiest een situatie, tekent het model |
 | 0:34 | Mijlpaal 2 | 15 | Loopt `tabellen.sql` na | Schrijft de eerste tabellen |
 | 0:46 | Afsluiting | 16 en 17 | Exit-ticket, inleverdatum | Vult het briefje in |
 
@@ -84,6 +84,8 @@ Vraagt iemand naar andere databasesoorten, zeg dan: "Die mag je noemen als je ze
 
 **Slide 5, 1 minuut.** Noem nu pas het woord afweging. Zeg: "Dit vraagt de eindterm: een paradigma beschrijven én afwegen. Zonder prijs is het geen afweging."
 
+**Slide 16, foto's.** Iedereen levert een foto van het model in bij het exit-ticket. Laat vóór het bouwen thuis weten of iemand verder kan.
+
 **Slide 7 tot en met 9, 4 minuten.** De opdracht, de vier mijlpalen en de beoordeling. Zeg de inleverdatum en of een AI-hulp mag. Lees de niveaus niet voor, maar noem één ding: de afweging telt even zwaar als de database.
 
 ## Voordoen (hardop denken)
@@ -112,7 +114,7 @@ Wat een fout antwoord betekent:
 - Moment 3, A: ziet niet dat er wel iets staat. C of D: rekent een eis of prijs mee die er niet is.
 - Moment 4, A, B of D: doet de vragentest niet.
 
-**Mijlpaal 1, slide 14, 12 minuten, werkblad stap 1 en 2.** Geen computers. Drie minuten om te kiezen (wie twijfelt, neemt de Padelclub), negen voor het model en de vragentest. Keur een eigen situatie nu goed of af. Teken af als:
+**Mijlpaal 1, slide 14, 12 minuten, werkblad stap 1 en 2.** Geen computers. Drie minuten om te kiezen (wie twijfelt, neemt de Padelclub), negen voor het model en de vragentest. Keur een eigen situatie nu goed of af. Kijk zelf naar die eigen situaties en naar wie bij controle 3 of 4 een fout had. De buur loopt de punten van mijlpaal 1 na en zet een paraaf:
 
 1. er drie entiteiten zijn, elk met een sleutel (vwo bedenkt de vierde later);
 2. elke lijn een 1 en een N op de goede plek heeft;
@@ -191,5 +193,5 @@ Na de les: vraag 1 goed … %, een tabel met alleen eigen gegevens … %. Vraag 
 - Slide 4 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Per leerling een computer met Python 3.11 of nieuwer en `bouw.py` van H2.3. Het databasebestand heet daarin `cafe.db`; dat maakt voor het werk niet uit.
 - De meldingen komen uit SQLite 3.55; oudere versies kunnen andere woorden gebruiken.
-- Wisbordjes, briefjes voor het exit-ticket en een pen om af te tekenen.
+- Wisbordjes, briefjes voor het exit-ticket en naamstokjes.
 - Zoek vooraf op of het PTA van de school iets zegt over de weging van deze opdracht.
