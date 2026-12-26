@@ -34,7 +34,7 @@ const wandLinks = computed(() => doelLinks.value + doelBreedte.value)
       <span v-if="rand" class="fit-wand" :style="{ left: wandLinks / 8 + '%' }">rand van het scherm</span>
     </div>
     <div class="fit-regels">
-      <label>Afstand D <b>{{ d }} mm</b>
+      <label><span>Afstand D <b>{{ d }} mm</b></span>
         <input v-model.number="d" type="range" min="20" max="220" step="10" @click.stop @keydown.stop />
       </label>
       <label><span>Breedte W <b>{{ rand ? wEff : w }} mm</b><template v-if="rand"> (zo telt de rand)</template></span>
@@ -64,6 +64,7 @@ const wandLinks = computed(() => doelLinks.value + doelBreedte.value)
 .fit-uit { display: flex; gap: 40px; }
 .slidev-layout .fit-uit p { margin: 0; display: flex; flex-direction: column; font-size: 20px; }
 .fit-uit b { font-size: 40px; color: var(--c-forest); font-variant-numeric: tabular-nums; }
+.fit .les-knop { align-self: flex-start; }
 @media (prefers-reduced-motion: reduce) { .fit-doel { transition: none; } }
 @container dia (max-width: 700px) {
   .fit { width: 100%; }

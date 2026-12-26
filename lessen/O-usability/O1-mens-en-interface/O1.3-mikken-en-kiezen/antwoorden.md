@@ -72,6 +72,8 @@
 
 Eigen antwoord. Goed is een schatting van D en W in mm, de verhouding D : W, een verandering (breder, dichterbij of tegen de rand) en een eerlijk nadeel, zoals minder ruimte, een drukker scherm of meer kans om mis te klikken.
 
+**d.** Ja, een knop tegen de rand van het scherm. De muis stopt daar, dus in die richting telt de knop als veel breder dan hij eruitziet.
+
 ## Exit-ticket
 
 1. Doel 1. Hoe verder weg en kleiner een doel, hoe langer het duurt om het te raken: het gaat om D : W. Veelgemaakt antwoord: alleen "een grote knop is snel".

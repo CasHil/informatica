@@ -85,16 +85,7 @@ Vraag: "Klopt je voorspelling? Wat kost meer: smaller of verder?" Een leerling l
 
 **Slide 14, 5 minuten.** Twee ontwerpen van de knop "Opslaan". A: D = 60 mm, W = 40 mm. B: D = 150 mm, W = 15 mm. Eén klik per denkstap.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "De muis staat links. Welke knop raak je sneller? Handen omhoog." |
-| 1 | "Ik schrijf de afstand D en de breedte W op: A is 60 en 40, B is 150 en 15." |
-| 2 | "D gedeeld door W. A is 1,5, B is 10. B is veel moeilijker." |
-| 3 | "Voor de moeilijkheid tel ik er 1 bij op en neem ik log2. A is log2(2,5), dat is 1,32. B is log2(11), dat is 3,46." |
-| 4 | "De voorbeeldtijd is 0,1 plus 0,12 keer de moeilijkheid. A is 0,26 seconde, B is 0,52." |
-| 5 | "B kost twee keer zoveel tijd. Bij elke klik, voor elke gebruiker." |
-
-Havo stopt bij klik 2, vwo rekent mee. Zeg erbij: "Fitts zegt hoe lang iets kost, niet wat goed is. Bij Verwijderen wil je het soms juist moeilijk maken."
+Vraag vóór klik 1: "Welke knop raak je sneller? Handen omhoog." De zinnen per klik staan in de notities. Havo stopt bij klik 2, vwo rekent mee. Zeg erbij: "Fitts zegt hoe lang iets kost, niet wat goed is. Bij Verwijderen wil je het soms juist moeilijk maken."
 
 ## Begeleide inoefening en controle van begrip
 
@@ -121,7 +112,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 11 minuten.** Begin pas als moment 2 tot en met 5 goed gingen. Zo niet, doe opdracht 2a dan eerst klassikaal.
 
-De slide noemt de route: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, maken ze thuis; vwo maakt ook opdracht 3 thuis (ongeveer 15 minuten).
+De slide noemt de route: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 5. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 6. Thuis maakt havo wat niet af is, en vwo opdracht 3 en wat niet af is (ongeveer 15 minuten).
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -168,7 +159,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 3, voor de tikproef.
 - [Tikbladen](tikbladen.svg): vier borden op A4 liggend, één per tweetal. Print op 100%, niet "passend maken". Zonder printer tekenen tweetallen de borden met een liniaal (reken dan een minuut extra).
 - Wisbordjes en stiften, pennen, een klok of stopwatch, rekenmachines en briefjes voor het exit-ticket.
 - Slide 4, 7 en 9 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

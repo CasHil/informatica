@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema O Usability, subdomein O1 Gebruikersinter
 layout: cover
 ---
 
-# Mikken en kiezen
+# Snel de juiste knop raken
 
-De wetten van Fitts en Hick
+Waarom raak je de ene knop sneller dan de andere?
 
 <!--
 Les O1.3. Vorige les: O1.2 Geheugen en aandacht van de gebruiker. Volgende les: O1.4 Toegankelijk ontwerpen voor iedereen.
@@ -81,9 +81,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Het snelste doel voorspellen met afstand en breedte
-- Een ontwerp verbeteren en de rand uitleggen
-- Voorspellen hoe keuzetijd groeit per verdubbeling
+- Voorspellen welke knop je sneller raakt
+- Een knop beter plaatsen en dat uitleggen
+- Voorspellen hoe lang kiezen uit meer opties duurt
 
 </Stagger>
 
@@ -167,7 +167,7 @@ clicks: 6
 UITLEG stap 3 (0:21 tot 0:24). Ik bedien de slide met klikken. Eerst voorspellen: "Bij twee opties is de balk zo hoog. Hoe hoog wordt hij bij vier?" Handen: dubbel, evenveel erbij, gelijk.
 De klas let op de hoogte van elke nieuwe balk ten opzichte van de vorige; een leerling (naamstokje) verklaart waarom 2 naar 4 en 32 naar 64 evenveel verschillen.
 Klik 1: twee opties, 0,35 s. Klik 2: vier opties, 0,50 s: dat is 0,15 erbij, niet het dubbele. Klik 3: acht, 0,65. Klik 4: zestien, 0,80. Klik 5: tweeëndertig, 0,95. Klik 6: vierenzestig, 1,10.
-Elke verdubbeling kost 0,15 s erbij. Dat past bij de formule a + b maal log2 van n, met a = 0,2 s en b = 0,15 s: voorbeeldwaarden, geen meting (nakijken, bron hieronder).
+Elke verdubbeling kost 0,15 s erbij. Dat past bij de formule a + b maal log2 van n, met a = 0,2 s en b = 0,15 s: voorbeeldwaarden, geen meting.
 Verbinding met B1.3: bij binair zoeken kostte elke verdubbeling van de lijst één vergelijking erbij. Log2(n) is het aantal ja-nee-vragen om uit n opties te kiezen.
 Let op: de wet geldt voor opties die je kent en die even waarschijnlijk zijn. Een lange onbekende lijst moet je afzoeken; dat kost meer.
 -->
@@ -228,11 +228,11 @@ clicks: 1
 
 Ontwerp 1: 12 mm breed, 150 mm van de muis. Ontwerp 2: 30 mm breed, 40 mm van de muis.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
-Ontwerp 2: D : W is 1,3 tegenover 12,5.
+Ontwerp 2 is sneller. D : W is daar 1,3, bij ontwerp 1 is het 12,5.
 
-</div>
+</v-click>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:35, doelen 1 en 2). Wij doen: op het wisbordje schrijven leerlingen "1" of "2" en één zin met D : W. Loopt een tweetal vast, dan help ik met een vraag ("Wat is hier D en wat is W?"). Op mijn teken tegelijk omhoog.
@@ -246,22 +246,18 @@ Heeft minder dan 80% het goed, dan doe ik nog één paar op het bord en gaan we 
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2, 3 en 4
-- Vwo: opdracht 2, 4 en 5
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo maakt nu opdracht 2, 3 en 4.
+- Vwo maakt nu opdracht 2, 4 en 5.
+- Werk eerst twee minuten alleen.
+- Vast? Lees een hint, vraag je buur.
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Wat niet af is, maak je thuis.
-
-</div>
+Thuis havo: wat niet af is. Thuis vwo: 3 en wat niet af is. Klaar? Opdracht 6.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 2 tot en met 5 goed gingen.
-Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik.
+Ik noem de route en zet de timer aan. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint onderaan het werkblad, dan de buur, dan ik.
 Havo: opdracht 2, 3 en 4. Vwo: opdracht 2 met ID, 4 en 5.
 Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en met 5 fout had, werkt eerst met mij aan opdracht 2a. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Rekenmachine bij de hand. Huiswerk: wat niet af is, en voor vwo opdracht 3. Opdracht 6 is extra.
 -->
