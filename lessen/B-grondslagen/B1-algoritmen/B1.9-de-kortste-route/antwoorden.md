@@ -79,6 +79,8 @@ Elke ruit erbij maakt het aantal twee keer zo groot: 2ⁿ.
 
 **c.** (T2) Zet de kanten in de dictionary: `"A": {"B": 9, "C": 3}`, `"B": {"A": 9, "C": 1, "D": 9}`, `"C": {"A": 3, "B": 1, "E": 2}`, `"D": {"B": 9, "E": 3, "F": 4}`, `"E": {"C": 2, "D": 3, "G": 4}`, `"F": {"D": 4, "G": 7}`, `"G": {"E": 4, "F": 7}`. Uitvoer voor F: route `['A', 'C', 'E', 'D', 'F']` en 12.
 
+**d.** (I) Nee. De route wordt A, C, E, F: 16 + 14 + 12 = 42. De oude route A, B, C, E, F heeft vier kanten en wordt 11 + 40 = 51. Elke kant telt er 10 bij, dus een route met minder kanten wint.
+
 ## Exit-ticket
 
 1. (T1, doel 3) Knopen zijn de stations, kanten de verbindingen tussen twee stations, gewichten de reistijden (of afstanden). Veelgemaakte fouten: knopen en kanten omdraaien, of de gewichten "de stations" noemen.

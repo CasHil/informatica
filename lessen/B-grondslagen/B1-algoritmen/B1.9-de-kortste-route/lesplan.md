@@ -11,7 +11,7 @@ Wat is de snelste fietsroute van A naar F? Wie bij elke kruising de kortste weg 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B1.8 Klopt een algoritme altijd? |
-| **Volgende les** | havo: B2.1 Rij of keten (B1.10 is alleen vwo); vwo: B1.10 Groei vergelijken. Deze les sluit leerjaar 4 af en B1.10 en B2 vallen in leerjaar 5 |
+| **Volgende les** | havo: B2.1 Array of gekoppelde lijst (B1.10 is alleen vwo); vwo: B1.10 Hoe snel groeit het aantal stappen? Deze les sluit leerjaar 4 af en B1.10 en B2 vallen in leerjaar 5 |
 | **Voorkennis** | een tegenvoorbeeld bewijst dat een algoritme fout is, en de zin die na elke ronde waar blijft (B1.8); een tabel stap voor stap bijhouden, spoortabel (D1.7, D2.1); vergelijken van twee getallen en optellen. Niets uit B2: de leerlingen hebben nog nooit een graaf gezien. Voor opdracht 6 (extra): dictionaries (D1.16) |
 
 Dit is de eerste keer dat de leerlingen een graaf zien. Leg de woorden uit op slide 8, in gewone taal: **knoop** (kruising of plaats), **kant** (weg tussen twee knopen), **buren**, **gewicht** (het getal bij een kant) en **afstand** (de kortste route vanaf het begin die je tot nu toe kent). Verder: **via** (de knoop waar je vandaan komt) en **vast** (de afstand is definitief). Noem de naam Dijkstra pas na de ontdekking.
@@ -79,23 +79,13 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slides 13 en 14, 4 minuten.** "Waarom mag ik de dichtstbijzijnde vastzetten?" Een andere weg ernaartoe moet eerst langs een knoop die nog niet vastligt, en die is minstens zo ver. Zeg erbij dat dit alleen werkt als gewichten niet negatief zijn (vwo, opdracht 3). Daarna controle 4.
 
-**Verbinding:** op slide 4 en 13 komt B1.8 terug: het tegenvoorbeeld, en een zin die na elke ronde waar blijft, nu voor de knopen die vastliggen.
+**Verbinding:** op slide 4 en 13 komt de les over testen (B1.8) terug: het tegenvoorbeeld, en een zin die na elke ronde waar blijft, nu voor de knopen die vastliggen.
 
 ## Voordoen (hardop denken)
 
 **Slide 10, 7 minuten.** Een nieuwe kaart met de afstandstabel. Stel jezelf steeds drie vragen: "Wie ligt vast?", "Wat zijn de buren?" en "Is het via mij korter?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "A is het begin: afstand 0, vast. De rest is nog onbekend." |
-| 1 | "Buren van A: B is 0 + 3 = 3, C is 5, D is 7. Via A." |
-| 2 | "Wie ligt nu vast? De kleinste afstand van wat niet vastligt: B met 3." |
-| 3 | "Buren van B: E is 3 + 9 = 12." |
-| 4 | "De kleinste van de rest: C met 5. Vast." |
-| 5 | "Buren van C: D wordt 5 + 1 = 6, korter dan 7. Verbeterd, via C. E wordt 8, korter dan 12." |
-| 6 en 7 | "D met 6 ligt vast. F is 6 + 4 = 10." |
-| 8 en 9 | "E met 8 ligt vast. F via E is 13: niet korter, dus F blijft 10 via D." |
-| 10 en 11 | "F ligt vast. Van achter naar voren: F via D, D via C, C via A. Route A, C, D, F: 10." |
+De zinnen per klik staan in de notities.
 
 Een leerling legt uit waarom D bij klik 5 verbetert. Zeg: "Een afstand kan nog verbeteren zolang de knoop niet vastligt." Ter vergelijking: steeds de kortste kant geeft hier 20.
 
@@ -185,7 +175,7 @@ Na de les: vraag 1 goed … %, vraag 2 met getallen … %, vraag 3 goed … %. W
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, potlood en gum (de tabel wordt doorgestreept).
+- Per leerling een wisbordje, een stift, een potlood, een gum (de tabel wordt doorgestreept) en een briefje voor het exit-ticket.
 - [`kortste_route.py`](kortste_route.py) voor opdracht 6 (extra), klaargezet in de digitale leeromgeving. Het draait in elke Python 3-omgeving, bijvoorbeeld Thonny.
 - Kaart 3 staat op slide 15, kaart 4 op slide 16, de kaart van het exit-ticket op slide 17. Het werkblad geeft kaart 3 en 4 ook als lijst van kanten.
 - Bron voor de naam Dijkstra: Edsger W. Dijkstra, "A note on two problems in connexion with graphs", Numerische Mathematik 1 (1959), bladzijde 269 tot 271, <https://link.springer.com/doi/10.1007/BF01386390>. Bedacht in 1956, gepubliceerd in 1959 (nagekeken op 6 december 2026).

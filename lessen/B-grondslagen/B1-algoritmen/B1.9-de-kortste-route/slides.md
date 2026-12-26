@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# De kortste route
+# De kortste route vinden
 
-Een algoritme op een graaf
+Hoe vindt een routeplanner de snelste weg?
 
 <!--
 Les B1.9, de laatste les van B1 voor havo. Vorige les: correctheid (B1.8). Volgende les: B2.1 voor havo, B1.10 (groei vergelijken) voor vwo; volgens de voorgestelde volgorde allebei in leerjaar 5.
@@ -22,7 +22,7 @@ clicks: 1
 
 # Bij één invoer is de uitkomst fout. Wat weet je?
 
-Een algoritme slaagde voor honderd tests. Schrijf de letter op je wisbordje.
+Het algoritme slaagde eerst voor honderd tests.
 
 <Keuze :opties="['Het klopt voor alle andere invoer', 'Het is waarschijnlijk fout', 'Het is zeker fout', 'Je weet nog niets zeker']" :goed="2" />
 
@@ -37,6 +37,8 @@ Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 ---
 
 # Wat is de kortste route van A naar F?
+
+De getallen zijn minuten. Schrijf je route en de tijd op.
 
 <Kaart :kaart="1" />
 
@@ -84,7 +86,7 @@ build: words
 clicks: 1
 ---
 
-# Van de rest ligt de dichtstbijzijnde kruising <Marker>vast</Marker>
+# De dichtstbijzijnde nieuwe kruising ligt <Marker>vast</Marker>
 
 <!--
 ONTDEKKEN (0:12 tot 0:13). De ontdekking in één zin, zojuist door een leerling gezegd. Ik wijs op het verschil met slide 4: daar koos je de kruising het dichtst bij waar je staat, hier de kruising het dichtst bij het begin. Ik zeg dat hardop; "dichtstbijzijnde" betekent vanaf nu altijd: de kleinste afstand vanaf A. Nu krijgt het een naam: het algoritme van Dijkstra, genoemd naar de Nederlandse informaticus Edsger Dijkstra (bedacht in 1956, gepubliceerd in 1959).
@@ -99,9 +101,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Vinden: de kortste route met de tabel
-- Uitleggen: waarom de kortste kant faalt
-- Beschrijven: een kaart als graaf, met gewichten
+- De kortste route vinden met een tabel
+- Uitleggen waarom de kortste kant kan mislukken
+- Een kaart als graaf beschrijven
 
 </Stagger>
 
@@ -187,7 +189,7 @@ clicks: 1
 
 # Welke knoop zet je nu vast?
 
-Schrijf de knoop op je wisbordje.
+Schrijf de naam van één knoop op.
 
 | knoop | afstand | via | vast |
 | --- | --- | --- | --- |
@@ -221,7 +223,7 @@ Heeft minder dan 80% het goed, ga dan op slide 10 terug naar klik 4 en zeg de re
 clicks: 1
 ---
 
-# X ligt vast met afstand 5. Wat wordt Y?
+# X ligt vast op 5. Welke afstand krijgt Y?
 
 De kant tussen X en Y heeft gewicht 4. Y heeft nu afstand 11.
 
@@ -327,7 +329,7 @@ class: cols-2-slide
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 4a.
+Klaar? Maak opdracht 4a. Thuis havo: de rest van 2, en 4. Thuis vwo: de rest van 3, 4a en 5.
 
 </div>
 
@@ -358,8 +360,8 @@ class: cols-2-slide
 <div class="cols-2">
 <div>
 
-1. Metrokaart: wat zijn de knopen, kanten en gewichten?
-2. Van A naar D: waarom is steeds de kortste kant fout?
+1. Wat zijn op een metrokaart de knopen, kanten en gewichten?
+2. Waarom is van A naar D steeds de kortste kant fout?
 3. Welke afstand geeft Dijkstra aan D, en via welke knoop?
 
 </div>

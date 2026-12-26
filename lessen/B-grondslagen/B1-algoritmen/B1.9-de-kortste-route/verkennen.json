@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "steeds-de-kortste-weg-nemen",
     "titel": "Steeds de kortste weg nemen",
-    "intro": "Je staat op kruising A en wilt zo snel mogelijk naar F; het getal bij een weg is de tijd. Een simpele regel: kies steeds de kortste weg naar een kruising waar je nog niet was. Klik op **Volgende** om die route te lopen; aan het eind zie je de echt kortste route ernaast.",
+    "intro": "Is steeds de kortste weg nemen ook het snelst? Je gaat van A naar F, en de getallen zijn tijden. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Graaf",
@@ -54,7 +54,7 @@
     "dia": 5,
     "slug": "het-algoritme-van-dijkstra",
     "titel": "Het algoritme van Dijkstra",
-    "intro": "Bij elke kruising staat de kortste afstand vanaf A die we tot nu toe kennen. Elke ronde zet het algoritme de dichtstbijzijnde kruising vast en werkt de afstanden van zijn buren bij. Ga met **Volgende** door de stappen.",
+    "intro": "Van welke kruising weet je de kortste afstand zeker? Bij elke kruising staat de afstand vanaf A tot nu toe. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Graaf en gewicht",
@@ -104,7 +104,7 @@
     "dia": 10,
     "slug": "dijkstra-met-een-afstandstabel",
     "titel": "Dijkstra met een afstandstabel",
-    "intro": "Dijkstra houdt per kruising in een tabel bij: de afstand vanaf A tot nu toe, via welke kruising je er komt, en of de kruising vastligt. Voorspel bij elke stap wat er in de tabel verandert en klik dan op **Volgende**.",
+    "intro": "Hoe houd je alle afstanden bij in een tabel? Voorspel bij elke stap wat er verandert. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Via",
