@@ -45,7 +45,9 @@ Eigen antwoord. Goed: "De zoekfunctie bouwen we niet: er staan nu 80 producten, 
 
 ## Opdracht 5 (extra)
 
-Eigen antwoord, in dezelfde vorm als de zin bij opdracht 4.
+**a.** (T2) Eigen antwoord, in dezelfde vorm als de zin bij opdracht 4.
+
+**b.** (I) Het lukt niet. Vier taken en drie makers: iemand krijgt er twee. De twee kleinste zijn 9 en 12, samen 21 minuten, en dat is meer dan 20. Een goed antwoord noemt dat de som over de hele groep niet zegt of het per persoon past. Het noemt ook een oplossing: een taak knippen, met z'n tweeën aan een taak helpen, of een taak laten liggen.
 
 ## Mijlpaal 8a: het plan
 

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, eindproject kern.
 layout: cover
 ---
 
-# Van opmerking naar plan
+# Eindproject 8: feedback verwerken
 
-Eindproject, les 8: bouwronde 3
+Zoveel opmerkingen, zo weinig tijd. Wat nu?
 
 <!--
 VOORAF. Les P.8. Vorige les: demo en feedback (P.7). Volgende les: afmaken en opruimen (P.9).
@@ -22,7 +22,7 @@ Vooraf kijk ik de exit-tickets van P.7 na. Wie bij vraag 3 een keuze zonder rede
 clicks: 1
 ---
 
-# Dewi kan haar hoofdtaak niet doen. Herstellen duurt 5 minuten.
+# De hoofdtaak lukt niet. Herstellen duurt 5 minuten.
 
 Wat doe je?
 
@@ -43,7 +43,7 @@ layout: statement
 
 # Zeven taken. Eén les. Wat past?
 
-De taken duren 10, 10, 6, 8, 40, 4 en 60 minuten. Drie leden hebben elk 20 bouwminuten. Schrijf op hoeveel taken passen.
+De taken duren 10, 10, 6, 8, 40, 4 en 60 minuten. Drie makers hebben elk 20 minuten om te bouwen. Schrijf op hoeveel taken passen.
 
 <!--
 ONTDEKKEN (0:02 tot 0:03). De groep van Eva, Tim en Mo heeft zeven taken van de feedbacklijst gemaakt, op volgorde van belang. Bij elke taak staat hoeveel minuten ze denken nodig te hebben.
@@ -84,9 +84,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten: een opmerking in een taak
-- Uitrekenen: wat in je tijd past
-- Afsluiten: een taak in vier stappen
+- Van een opmerking een taak maken
+- Uitrekenen wat in je tijd past
+- Een taak in vier stappen afsluiten
 
 </Stagger>
 
@@ -99,9 +99,9 @@ Koppeling aan de beoordeling: wat je vandaag opschrijft (plan, schattingen, late
 
 # Een taak is klein en controleerbaar
 
-- Eén persoon, hoogstens 12 minuten
+- Duurt hoogstens 12 minuten
 - Begint met een werkwoord
-- Heeft een klaar-als dat je ziet
+- Klaar-als: wat je ziet als hij af is
 - Heeft één eigenaar
 
 <!--
@@ -120,7 +120,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Taak: toon pakken achter het aantal
-- Klaar als: melk 15 pakken staat er
+- Klaar als: het scherm toont ‘melk 15 pakken’
 - Eigenaar: Mo, schatting 8 minuten
 
 </Stagger>
@@ -152,7 +152,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 8 en vraag ik bij elke
 clicks: 2
 ---
 
-# Reken je tijd uit en tel er de helft bij
+# Tel bij elke schatting de helft op
 
 <Planbalk :basis="7" />
 
@@ -216,14 +216,10 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 12 en zeg ik de vier s
 
 1. Maak van elke opmerking een taak
 2. Schat, en reken keer 1,5
-3. Tel op tot je capaciteit
+3. Tel op: hoogstens personen keer 20
 4. Schrijf op wat afvalt, en waarom
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Vast? Eerst je buur, dan ik.
-
-</div>
+Havo: 3 of 4 taken. Vwo: alle. Vast? Eerst je buur.
 
 <Timer :minuten="6" />
 
@@ -259,13 +255,9 @@ Wie al weet dat hij iets van een ander nodig heeft (bijvoorbeeld een functie van
 1. Opdracht 3: bouwen en afsluiten
 2. Eerste twee minuten: geen hulp
 3. Vast? Eerst je buur, dan ik
-4. Klaar? Hand omhoog
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+4. Klaar? Hand omhoog, dan opdracht 5
 
 Eén taak per keer. Schrijf op hoe lang.
-
-</div>
 
 <Timer :minuten="20" />
 
@@ -283,8 +275,10 @@ Om 0:40 zeg ik: "Nog drie minuten. Maak de taak af waar je mee bezig bent; begin
 
 1. Vink af wat klaar is
 2. Niet af? Terug naar de lijst
-3. Wat afvalt: reden en zin aan Dewi
+3. Wat afvalt: schrijf op waarom
 4. Leg vast en deel
+
+Thuis: taken afmaken, eisenlijst bijwerken, logboek.
 
 <!--
 BORD BIJWERKEN (0:43 tot 0:45). Werkblad opdracht 4. Elke groep: wat klaar is, afvinken. Wat niet af is: terug op de lijst, met wat er nog moet. Wat afvalt (laten liggen): één zin met reden voor de README van P.9, en één zin die je tegen Dewi kunt zeggen.
@@ -296,7 +290,7 @@ Voorbeeld: "De zoekfunctie bouwen we niet: er staan nu 80 producten, en bladeren
 # Wat neem je mee uit deze les?
 
 1. Wanneer is een taak goed?
-2. Past 12, 10, 12, 12 in 60?
+2. Passen 12, 10, 12 en 12 minuten?
 3. In welke vier stappen sluit je af?
 4. Wat snap je nog niet?
 
