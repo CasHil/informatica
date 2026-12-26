@@ -345,7 +345,7 @@ Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien en 
 - Havo: opdracht 2, 3a, 4a, 4b
 - Vwo: opdracht 2, 3a, 3c, 4b, 4c
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 Klaar? Maak 3d, daarna opdracht 7.
 
@@ -355,9 +355,9 @@ Thuis havo: 3b, 4d en 5. Thuis vwo: 4d, 5 en 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 4 en 5 goed gingen. Anders doe ik opdracht 2a klassikaal en werkt de klas korter zelfstandig.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 3d, daarna 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 3d, daarna 7).
 Alles op papier. Huiswerk: havo opdracht 3b, 4d (computer) en 5; vwo 4d, 5 en 6.
-Schrijft iemand bij 2d "nee, er wordt niets herhaald"? Vraag: "Welke van de drie eisen ontbreekt?" Geen: herhalen is geen eis. Bespreek 2d daarom altijd even klassikaal.
+Schrijft iemand bij 2d "nee, er wordt niets herhaald"? Vraag: "Welke van de drie eisen ontbreekt?" Geen: herhalen is geen eis. Bespreek 2d daarom altijd even klassikaal. Doe dat in de laatste minuut van het zelfstandig werken.
 Wie bij controle 4 of 5 een fout had, werkt eerst met mij aan opdracht 2a.
 Ik loop eerst langs wie bij de wisbordjes twijfelde. Bij opdracht 2: "Kun je deze stap op twee manieren uitvoeren?"
 -->

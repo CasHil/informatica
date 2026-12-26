@@ -181,7 +181,7 @@ Huiswerk: havo opdracht 3b, 4d en 5 (ongeveer 20 minuten), vwo opdracht 4d, 5 en
 
 Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 2a. Vraag bij opdracht 2: "Kun je deze stap op twee manieren uitvoeren?"
 
-Schrijft iemand bij 2d "nee, er wordt niets herhaald"? Vraag: "Welke van de drie eisen ontbreekt?" Geen: herhalen is geen eis. Bespreek 2d daarom altijd even klassikaal.
+Schrijft iemand bij 2d "nee, er wordt niets herhaald"? Vraag: "Welke van de drie eisen ontbreekt?" Geen: herhalen is geen eis. Bespreek 2d daarom altijd even klassikaal. Doe dat in de laatste minuut van het zelfstandig werken.
 
 ## Afsluiting (exit-ticket)
 

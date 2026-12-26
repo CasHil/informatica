@@ -217,7 +217,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Kijk naar de eerste twee kolommen: hoeveel moet er nog terug, en is de munt groter?
 - **Opdracht 1, hint 2.** Regel 1: 200 is groter dan 190, dus hij past niet. Op regel 2 pak je de volgende munt.
 - **Opdracht 2, hint 1.** Loop de drie eisen langs: precies, elke invoer, stopt altijd.
-- **Opdracht 2, hint 2.** Bedenk bij a een lijst waarin het grootste getal niet vooraan staat.
+- **Opdracht 2, hint 2.** Probeer bij a een paar lijsten uit. Klopt de uitvoer elke keer?
 - **Opdracht 2, hint 3.** Schrijf bij b de getallen op die je telt.
 - **Opdracht 3, hint 1.** Welk getal is nu het grootst? Alleen dat getal verandert.
 - **Opdracht 3, hint 2.** Ronde 1 bij a: 18 is groter, dus `b` wordt 18 - 12.
@@ -229,7 +229,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 2.** Het eerste gat is de vraag van stap 2: wanneer ga je door?
 - **Opdracht 5, hint 3.** Bij c begin je met `invoer: a, b`. Daarna komt `ZOLANG`.
 - **Opdracht 6, hint 1.** Volg bij a gewoon de regels: past 4 in 6?
-- **Opdracht 6, hint 2.** Probeer bij b eens niet met de munt van 4 te beginnen.
+- **Opdracht 6, hint 2.** Bij b: schrijf op welke andere manieren je met deze munten 6 cent maakt.
 - **Opdracht 6, hint 3.** Lees bij c het doel: wat moet er zo klein mogelijk zijn?
 - **Opdracht 7, hint 1.** Wat weet de app van wat jij eerder deed?
 - **Opdracht 7, hint 2.** Zoek bij c: wat kun jij niet zien van de app?
