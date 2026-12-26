@@ -73,6 +73,7 @@ function plekSmal(d: Doos) {
 function plekStijl(d: Doos) {
   if (smal.value) return plekSmal(d)
   const basis: Record<string, string | number> = { gridRow: d.rij + 2, gridColumn: KOLOM[d.kol] }
+  if (d.kol === 'm') basis.margin = '0 8px'
   if (tweeInRij.has(d.id)) {
     basis.width = 'calc(50% - 4px)'
     basis.justifySelf = d.plek === 0 ? 'start' : 'end'
@@ -126,13 +127,13 @@ const rijLabels = computed(() => (smal.value
 }
 .ar-doos.is-gehad { background: var(--c-sage); }
 .ar-doos.is-nu { background: var(--c-sunflower); border-color: var(--c-sunflower); }
-.ar-zin { margin: 14px 0 0; font-size: 22px; line-height: 1.3; min-height: 2.6em; max-width: 840px; }
+.slidev-layout p.ar-zin { margin: 14px 0 0; font-size: 22px; line-height: 1.3; min-height: 2.6em; max-width: 840px; }
 @container dia (max-width: 700px) {
   .ar-grid { grid-template-columns: 1fr 1fr; grid-template-rows: none; column-gap: 8px; row-gap: 4px; }
   .ar-kop { text-align: left; font-size: 20px; margin-top: 10px; }
   .ar-rij { align-self: end; }
   .ar-doos { min-height: 56px; font-size: 18px; padding: 2px 4px; }
   .ar-doos { width: auto !important; }
-  .ar-zin { margin-top: 22px; }
+  p.ar-zin { margin-top: 22px; }
 }
 </style>

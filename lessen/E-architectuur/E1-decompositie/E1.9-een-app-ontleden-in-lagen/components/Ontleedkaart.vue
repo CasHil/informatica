@@ -53,7 +53,6 @@ const labels = computed(() => (smal.value
 const legeVakken = computed(() => (smal.value
   ? [0, 1, 2].flatMap((i) => [{ k: 't', st: heel(3 + i * 3) }, { k: 's', st: heel(16 + i * 3) }])
   : [1, 2, 3].flatMap((i) => [{ k: 't', st: { gridRow: i * 2, gridColumn: 2 } }, { k: 's', st: { gridRow: i * 2, gridColumn: 4 } }])))
-/** Pijlen (vraag omlaag, antwoord omhoog): kolom 2 is de telefoon, kolom 4 de server. */
 const pijlen = computed(() => [
   { kol: 2, rij: 3, vanaf: 3 }, { kol: 2, rij: 5, vanaf: 3 }, { kol: 4, rij: 3, vanaf: 4 }, { kol: 4, rij: 5, vanaf: 4 },
 ].map((p) => ({ ...p, st: smal.value ? heel((p.kol === 2 ? 4 : 17) + (p.rij - 3) * 1.5) : { gridColumn: p.kol, gridRow: p.rij } })))
@@ -64,8 +63,8 @@ const zinnen = [
   'Drie lagen op de telefoon, drie lagen op de server, en het netwerk ertussen.',
   'De telefoon: elk onderdeel heeft één taak in één laag.',
   'De server heeft ook drie lagen, met andere onderdelen.',
-  'Binnen de telefoon vraagt elke laag alleen aan de laag eronder. Het antwoord gaat omhoog.',
-  'Op de server werkt het net zo: vragen omlaag, antwoorden omhoog.',
+  'Binnen de telefoon praat elke laag alleen met de laag er direct onder of boven.',
+  'Op de server werkt het net zo.',
   'Tussen de twee computers reizen de pakketjes als signalen via kabels, radio en routers.',
   'Toch praat elke laag in gedachten met dezelfde laag aan de overkant.',
 ]

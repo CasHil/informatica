@@ -1,4 +1,4 @@
-# Antwoorden E2.1: Wat kan er misgaan?
+# Antwoorden E2.1: Digitale bedreigingen: wat kan er misgaan?
 
 ## Opdracht 0
 
@@ -22,9 +22,7 @@ Eigen groepsnamen als "meelezen", "vervalst" en "stuk" zijn goed. Groepen op een
 | --- | --- | --- |
 | Stroomstoring, schoolnetwerk plat | beschikbaarheid | fysieke laag (de stroom is een fysiek ding) |
 | Hacker verandert openingstijden | integriteit | toepassingslaag (de site zelf) |
-| Programma versleutelt alle bestanden | beschikbaarheid | logische laag (het programma draait op het besturingssysteem en pakt de bestanden af) |
-
-Bij het derde geval is toepassingslaag ook te verdedigen: het is zelf een programma. De les kiest de logische laag, omdat het programma het besturingssysteem en de bestanden aanpakt. Keur toepassingslaag goed als de leerling het goed uitlegt.
+| Virus zet alle bestanden op slot | beschikbaarheid | logische laag (de fout zit in het besturingssysteem) |
 
 ## Opdracht 2
 
@@ -33,7 +31,7 @@ Bij het derde geval is toepassingslaag ook te verdedigen: het is zelf een progra
 | | Eigenschap | Laag | Toelichting |
 | --- | --- | --- | --- |
 | G | vertrouwelijkheid (belangrijkste) en beschikbaarheid (de eigenaar kan er niet meer bij) | fysieke laag | de dief pakt hardware; de gegevens zijn dan voor hem leesbaar |
-| H | beschikbaarheid | logische laag | het schadelijke programma draait op het besturingssysteem; de foto's zijn er nog maar Yara komt er niet bij |
+| H | beschikbaarheid | logische laag | de fout zit in het besturingssysteem; de foto's zijn er nog, maar Yara komt er niet bij |
 | I | beschikbaarheid | logische laag | het netwerk is verstopt, niet kapot; geen aanvaller nodig |
 | J | integriteit | toepassingslaag | een getal in de app is veranderd door een fout in de app |
 | K | vertrouwelijkheid | logische laag | pakketjes lopen via het nepwifi-punt en zijn daar leesbaar; het signaal zelf is niet de zwakke plek |
@@ -70,7 +68,7 @@ Veelgemaakte fouten:
 
 ## Opdracht 5
 
-(I) Open antwoord. Mogelijke ideeën, die in E2.2 en E2.3 terugkomen met een vakwoord: usb-stick met een wachtwoord of versleuteling (E2.2); meekijken: geen open wifi gebruiken of versleutelen (E2.2); cijfer veranderen: alleen de docent mag cijfers aanpassen, en een extra bewijs van wie je bent (E2.3); webshop valt om: meer servers, nepverkeer filteren (E2.3, firewall); virus: updates en een reservekopie (E2.3); water of brand: een reservekopie op een andere plek (E2.3).
+(I) Open antwoord. Mogelijke ideeën, die in E2.2 en E2.3 terugkomen met een vakwoord: usb-stick met een wachtwoord of versleuteling (E2.2); meekijken: geen open wifi gebruiken of versleutelen (E2.2); cijfer veranderen: alleen de docent mag cijfers aanpassen, en een extra bewijs van wie je bent (E2.3); webshop onbereikbaar: meer servers, nepverkeer filteren (E2.3, firewall); virus: updates en een reservekopie (E2.3); water of brand: een reservekopie op een andere plek (E2.3).
 
 ## Opdracht 6
 
@@ -80,10 +78,12 @@ Veelgemaakte fouten:
 
 **c.** (T1) Niet op de link klikken. Controleer de afzender, en open de site van de bezorger of je bank zelf.
 
+**d.** (I) Ja: iemand gebruikt iets zonder toestemming. Meerdere antwoorden zijn goed met een reden. Integriteit: er is een programma bijgezet, dus het systeem is veranderd. Beschikbaarheid: de computers zijn voor anderen trager of kosten meer stroom. Of: er ontbreekt een eigenschap, want de drie gaan vooral over gegevens en niet over wie een computer mag gebruiken.
+
 ## Exit-ticket
 
 1. (T1, doel 1) Vertrouwelijkheid. (Wie het niet mag, ziet de adressen. Er is niets veranderd en de beheerder kan er nog bij.)
-2. (T2, doel 2 en 3) Fysieke laag, beschikbaarheid. In één zin: "De server is hardware en is weg, dus fysieke laag; niemand komt er meer bij, dus beschikbaarheid."
+2. (T2, doel 2 en 3) Fysieke laag, beschikbaarheid. In één zin: "De server is hardware en is kapot, dus fysieke laag; niemand komt er meer bij, dus beschikbaarheid."
 3. Eigen antwoord, zonder label. Gebruik de antwoorden voor het begin van E2.2.
 
 Veelgemaakte fouten: bij 1 "integriteit" omdat de lezer "bij iets komt waar hij niet bij hoort": er is niets veranderd. Bij 2 "logische laag" omdat het om een server gaat: een server is hardware met software erop, en het water raakt de hardware.
