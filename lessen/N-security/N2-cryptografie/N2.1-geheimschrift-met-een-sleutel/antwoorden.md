@@ -1,4 +1,4 @@
-# Antwoorden N2.1: Geheimschrift met één sleutel
+# Antwoorden N2.1: Versleutelen met één sleutel
 
 Alle antwoorden zijn met Python nagerekend.
 
@@ -63,7 +63,7 @@ De plaatjes komen van een boom met 4 kleuren: lucht (0), bladeren (1), stam (2) 
 
 **b.** (T2) Plaatje X is gemaakt met een vaste vervanging (elk cijfer plus 1, na 3 weer 0). De tellingen zijn precies die van het origineel (32, 18, 6 en 8), alleen met andere cijfers: 32 keer een 1 is de lucht, 18 keer een 2 zijn de bladeren. Plaatje Y is met een verschuiving per plek gemaakt: de tellingen liggen dicht bij elkaar (14 tot 17), dus er valt niets uit af te leiden.
 
-**c.** (T2) De 2'en vormen een boomkruin: een driehoek van bladeren boven een stam. Je ziet de boom.
+**c.** (T2) De 2'en geven alleen de kruin van een boom, een driehoek van bladeren. De stam is van 3'en.
 
 **d.** (T2) Alleen ruis: de 2'en staan verspreid.
 
@@ -81,7 +81,7 @@ De plaatjes komen van een boom met 4 kleuren: lucht (0), bladeren (1), stam (2) 
 
 **e.** (T1) De vertrouwelijkheid.
 
-**f.** (I) Hoe iedereen aan de sleutel komt zonder dat een buitenstaander hem ziet; dat is het onderwerp van N2.2. Een sterke leerling noemt ook het apparaat (de telefoon kan kwijtraken of gestolen worden) of de mens (iemand die een bericht doorstuurt).
+**f.** (I) Een afspraak, bijvoorbeeld: gaat een bestuurslid weg, dan komt er een nieuwe sleutel en gaat diens toegang eraf; op elke telefoon staat een schermvergrendeling. Ook goed: hoe iedereen aan de sleutel komt zonder dat een buitenstaander hem ziet; dat is het onderwerp van N2.2. Een sterke leerling noemt ook het apparaat (de telefoon kan kwijtraken of gestolen worden) of de mens (iemand die een bericht doorstuurt).
 
 ## Opdracht 5: Ontdek waarom je een sleutel niet hergebruikt (vwo)
 
@@ -131,9 +131,19 @@ def ontsleutel(tekst, sleutelwoord):
 
 **f.** (T1) `FIQFIQFIQ`, hetzelfde als opdracht 5c.
 
+## Opdracht 7: Versleutel twee keer (extra)
+
+**a.** (T1) Eerst `HIHO`, daarna `JIIQ`.
+
+**b.** (I) Ja: `DEE`. Elke plek schuift twee keer, en de schuiven mag je optellen: BED is 1, 4, 3 en CAB is 2, 0, 1. Samen is dat 3, 4, 4, dus D, E, E.
+
+**c.** (I) Ja: `BFDCEE`, zes letters lang (schuiven 1, 5, 3, 2, 4, 4). `EENEEN` wordt in beide gevallen `FJQGIR`.
+
+**d.** (I) Met twee woorden die even lang zijn niet: het is hetzelfde als één ander woord van die lengte. Met lengtes 3 en 2 werkt het als een woord van 6 letters. Dat herhaalt minder snel, maar het herhaalt nog steeds.
+
 ## Exit-ticket
 
-1. (R) De letters houden hun frequentie: een vaste vervanging laat het patroon zien, dus tellen verraadt de letters. Het aantal sleutels (ook 10^30) helpt dan niet. (Doel 1 en 3.) Veelgemaakte foute antwoorden: "Omdat een computer alle sleutels probeert" (er is geen sleutel geprobeerd, alleen geteld) en "Omdat het alfabet te kort is".
+1. (R) De letters komen even vaak voor als eerst: een vaste vervanging laat het patroon zien, dus tellen verraadt de letters. Het aantal sleutels (ook 10^30) helpt dan niet. (Doel 1 en 3.) Veelgemaakte foute antwoorden: "Omdat een computer alle sleutels probeert" (er is geen sleutel geprobeerd, alleen geteld) en "Omdat het alfabet te kort is".
 2. (T1) `DAN`: E min 1 is D, E min 4 is A, Q min 3 is N. (Doel 2.) Veelgemaakte foute antwoorden: `FIT` (vooruit geschoven in plaats van terug), `DDP` (alles met 1 teruggeschoven, dus één letter van het sleutelwoord) en `BAP` (sleutelwoord in de verkeerde volgorde, DEB).
 3. (I) Het aantal sleutels is niet genoeg; kijk of het patroon verraden wordt. En gebruik een geteste versleuteling zoals AES in plaats van een zelfbedachte methode. (Doel 3.) Veelgemaakte foute antwoorden: "Ja, want niemand kent jouw methode" en "Ja, want er zijn veel sleutels".
 4. Geen label. Ik lees de vragen na de les en neem de meestgestelde vraag mee naar het begin van de volgende les.
