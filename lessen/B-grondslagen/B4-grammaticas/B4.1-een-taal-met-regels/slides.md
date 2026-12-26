@@ -391,7 +391,7 @@ De klas zegt eerst ja of nee en let op wat bij 007 en 4 2 misgaat. Een leerling 
 - Havo: opdracht 3, 4 en 5
 - Vwo: opdracht 3, 4 en 6
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 Lastig? Begin met opdracht 2. Klaar? Opdracht 7.
 
@@ -401,7 +401,7 @@ Thuis havo: 4c, 5b en 5c. Vwo: 4c, 5 en 6c.
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 heeft een computer nodig en is extra of huiswerk.
 -->
 

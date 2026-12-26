@@ -188,6 +188,6 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 1.** Vervang eerst TIJD. Werk dan van links naar rechts.
 - **Opdracht 5, hint 2.** Bij c: na een 2 mag niet elk cijfer. Geef die cijfers een eigen naam.
 - **Opdracht 6, hint 1.** Eén regel stopt. Eén regel noemt zichzelf.
-- **Opdracht 6, hint 2.** Bij b: zet de a links van S en de b rechts.
+- **Opdracht 6, hint 2.** Bij c: hoeveel a's en hoeveel b's komen er bij elke regel bij?
 - **Opdracht 7, hint 1.** Welke invoer begint met een 0 en mag toch?
 - **Opdracht 7, hint 2.** Bij d: maak aparte regels voor alleen nullen en voor de rest.
