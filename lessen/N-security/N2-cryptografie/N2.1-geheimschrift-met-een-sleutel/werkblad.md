@@ -2,15 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-Gebruik in je eigen briefjes nooit een echt wachtwoord.
-
-> **Alfabetstrook**
->
-> Een letter schuift zoveel plekken als het getal van de sleutelletter. A is 0, B is 1, enzovoort. Na Z begin je weer bij A.
->
-> | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
-> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-> | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 |
+**Dit leer je.** Je maakt geheimschrift en zoekt uit wanneer iemand het toch kan lezen.
 
 ## Opdracht 1: Kraak het briefje
 
@@ -31,23 +23,33 @@ AXXM ZWO QPUWPQ AWWQ NW VXUNW QWW WA DWMOWR ZWO ATWO XXA KW XAKWMWA
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | | | | | | | | | | | | | |
 
-**b.** Welke letter komt het vaakst voor?
+**b.** Schrijf op welke letter het vaakst voorkomt: ........
 
-**c.** Welke letter is dat echt, denk je? Leg uit waarom. Tip: welke letter zit in veel korte woorden zoals "de", "het" en "een"?
+**c.** Welke letter is dat echt, denk je? Leg uit waarom.
 
-**d.** Schrijf de eerste twee woorden van het briefje op.
+letter: ........ omdat: ........................................................
 
-**e.** Hoeveel sleutels heb je geprobeerd om het briefje te kraken?
+**d.** Schrijf de eerste twee woorden van het briefje op: ........................
+
+**e.** Hoeveel sleutels heb je geprobeerd om het briefje te kraken? ........
 
 ## Opdracht 2: Versleutel met een sleutelwoord
 
-Sleutelwoord **BED**: de eerste letter schuift 1 plek, de tweede 4, de derde 3, de vierde weer 1, enzovoort. Schrijf per opdracht de drie rijen onder elkaar: tekst, sleutelwoord, uitkomst.
+Sleutelwoord **BED**: de eerste letter schuift 1 plek, de tweede 4, de derde 3, de vierde weer 1, enzovoort. Schrijf bij elke vraag drie rijen onder elkaar: tekst, sleutelwoord, uitkomst.
 
-**a.** Ontsleutel `OIHN`. Ontsleutelen is terug schuiven.
+> **Alfabetstrook**
+>
+> Een letter schuift zoveel plekken als het getal van de sleutelletter. Na Z begin je weer bij A.
+>
+> | A | B | C | D | E | F | G | H | I | J | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 |
 
-**b.** Ontsleutel `TEP`.
+**a.** Ontsleutel `OIHN`. Ontsleutelen is terug schuiven. Uitkomst: ........
 
-**c.** Versleutel `WAT`.
+**b.** Ontsleutel `TEP`. Uitkomst: ........
+
+**c.** Versleutel `WAT`. Uitkomst: ........
 
 **d.** Ontsleutel dit briefje. Het is in groepjes van vijf letters gezet.
 
@@ -55,7 +57,9 @@ Sleutelwoord **BED**: de eerste letter schuift 1 plek, de tweede 4, de derde 3, 
 WIUUI OIIWO MHUED OMHNE QE
 ```
 
-**e.** Klaar? Bedenk een woord van vier tot zes letters (geen echt wachtwoord). Versleutel het met BED en geef het aan je buur om te ontsleutelen.
+uitkomst: ........................................................
+
+**e.** Klaar? Bedenk een woord van vier tot zes letters (gebruik nooit een echt wachtwoord). Versleutel het met BED en laat je buur het ontsleutelen: ........................
 
 ## Opdracht 3: Vergelijk twee versleutelde plaatjes
 
@@ -96,11 +100,11 @@ Een plaatje van 8 bij 8 blokjes. Elk blokje is een cijfer van 0 tot en met 3 (ee
 
 **b.** Welk plaatje is gemaakt met een vaste vervanging? Leg uit hoe je dat aan de tellingen ziet.
 
-**c.** Kleur in plaatje X alle blokjes met cijfer 2 in. Wat zie je?
+**c.** Kleur in plaatje X alle blokjes met cijfer 2 in. Schrijf op wat je ziet: ........................
 
-**d.** Kleur in plaatje Y alle blokjes met cijfer 2 in. Wat zie je?
+**d.** Kleur in plaatje Y alle blokjes met cijfer 2 in. Schrijf op wat je ziet: ........................
 
-**e.** Wat verraadt plaatje X, ook al ken je de sleutel niet?
+**e.** Wat verraadt plaatje X, ook al ken je de sleutel niet? ........................
 
 ## Opdracht 4: Kies een versleuteling
 
@@ -111,7 +115,7 @@ Een schoolclub wil de chat van het bestuur versleutelen. Vier voorstellen:
 3. Een sleutelwoord van 12 willekeurige letters.
 4. AES (een moderne, geteste manier van versleutelen) met een sleutel van 128 bit, in een bekende chat-app die dat standaard doet.
 
-**a.** Zet de voorstellen van minst naar meest veilig.
+**a.** Zet de nummers van de voorstellen van minst naar meest veilig: ........
 
 **b.** Leg bij voorstel 2 uit waarom het niet veilig is, ook al zijn er heel veel sleutels. Gebruik het woord patroon.
 
@@ -121,7 +125,7 @@ Een schoolclub wil de chat van het bestuur versleutelen. Vier voorstellen:
 
 **e.** Welke eigenschap beschermt versleuteling: vertrouwelijkheid, integriteit of beschikbaarheid?
 
-**f.** Wat moet de club daarnaast nog regelen?
+**f.** Noem één ding dat de club daarnaast nog moet regelen.
 
 ## Opdracht 5: Ontdek waarom je een sleutel niet hergebruikt (vwo)
 
@@ -182,3 +186,37 @@ def versleutel(tekst, sleutelwoord):
 **f.** Versleutel `EENEENEEN` met je functie en het sleutelwoord `BED`. Klopt het met opdracht 5c?
 
 Schrijf nooit een echt wachtwoord in je programma.
+
+## Opdracht 7: Versleutel twee keer (extra)
+
+**a.** Versleutel `GEEN` met `BED`. Versleutel die uitkomst daarna met `CAB`. Schrijf beide uitkomsten op: ........ en ........
+
+**b.** Bestaat er één sleutelwoord dat hetzelfde in één keer doet? Zoek het en leg uit hoe je het vond.
+
+**c.** Nu eerst met `BED` en daarna met `AB`. Bestaat er weer één sleutelwoord? Hoe lang is dat? Controleer met `EENEEN`.
+
+**d.** Is twee keer versleutelen veiliger dan één keer? Leg uit wanneer wel en wanneer niet.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Werk van voor naar achter en zet voor elke letter een streepje in de tabel.
+- **Opdracht 1, hint 2.** Schrijf een gewone Nederlandse zin op. Welke letter gebruik je daarin het meest?
+- **Opdracht 1, hint 3.** Zet je letter uit c boven het briefje. Kijk daarna naar de korte woorden.
+- **Opdracht 2, hint 1.** Welk getal hoort bij B, bij E en bij D? Kijk in de strook.
+- **Opdracht 2, hint 2.** Schrijf het sleutelwoord steeds opnieuw onder de tekst. Moet je vooruit of terug?
+- **Opdracht 2, hint 3.** Bij a: zoek de O in de strook en ga één plek terug.
+- **Opdracht 3, hint 1.** Tel rij voor rij. Alle tellingen van één plaatje zijn samen 64.
+- **Opdracht 3, hint 2.** Denk aan de balken: wat doet een vaste vervanging met de aantallen?
+- **Opdracht 4, hint 1.** Vraag bij elk voorstel: kan een computer alles proberen? Helpt tellen?
+- **Opdracht 4, hint 2.** Bij b: kijk terug naar opdracht 1.
+- **Opdracht 4, hint 3.** Bij c: wie heeft deze manier van versleutelen getest?
+- **Opdracht 5, hint 1.** Zoek beide letters in de strook. Hoeveel plekken is het van B naar R?
+- **Opdracht 5, hint 2.** Komt er een getal onder 0 uit? Tel er dan 26 bij.
+- **Opdracht 5, hint 3.** Schrijf elke versleutelde letter als letter plus schuif. Trek de twee van elkaar af.
+- **Opdracht 6, hint 1.** Bij b: welke letter staat op `plek` 0 in `GEEN`, en welke in `BED`?
+- **Opdracht 6, hint 2.** Bij c: zoek de regel die de nieuwe letter uitrekent.
+- **Opdracht 6, hint 3.** Bij d: zet het hele briefje in één tekst en geef die aan `tel_letters`.
+- **Opdracht 7, hint 1.** Volg alleen de eerste letter door beide versleutelingen. Hoeveel is hij samen geschoven?
+- **Opdracht 7, hint 2.** Bij c: schrijf `BEDBED` en `ABABAB` onder elkaar.

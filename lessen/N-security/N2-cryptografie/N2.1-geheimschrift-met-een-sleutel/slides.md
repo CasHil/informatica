@@ -7,14 +7,14 @@ info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen.
 layout: cover
 ---
 
-# Eén sleutel
+# Versleutelen met één sleutel
 
-Geheimschrift dat patronen verbergt
+Miljoenen jaren proberen. Dan is het toch veilig?
 
 <!--
 Les N2.1. Vorige les: N1.5 (een risicoanalyse maken). Volgende les: N2.2 (geheimschrift met twee sleutels).
-Ik leg klaar: wisbordjes en stiften, werkblad N2.1 (één per leerling, met alfabetstrook en de briefjes van opdracht 1), exit-tickets.
-Slide 5 heeft een briefje nodig: ik laat opdracht 1 van het werkblad zien of projecteer slide 5.
+Ik leg klaar: wisbordjes en stiften, werkblad N2.1 (één per leerling), een briefje per leerling voor het exit-ticket.
+Het werkblad deel ik uit op slide 5, na de eerste minuut.
 -->
 
 ---
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Waarom is Caesar met 25 sleutels niet veilig?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Iedereen kent de methode', 'Een computer probeert alle 25 sleutels meteen', 'De sleutel is te moeilijk te onthouden', 'Je kunt de letters niet terugvinden']" :goed="1" />
 
@@ -40,11 +38,11 @@ Overgang: "Dan moeten we meer sleutels hebben. Hoeveel kunnen we er krijgen?"
 clicks: 4
 ---
 
-# Dit leer je in de hele unit
+# Dit doen we de komende lessen
 
 <Stagger :at="1">
 
-- Vandaag: waarom veel sleutels niet genoeg zijn
+- Vandaag: hoe veilig is een geheimschrift?
 - Dan: twee sleutels en bewijzen wie je bent
 - Daarna: beleid en back-ups
 - Aan het eind: je eigen advies
@@ -53,7 +51,7 @@ clicks: 4
 
 <!--
 OVERZICHT (binnen de drie minuten van de opener, een halve minuut). Voorstructurering: wat de unit oplevert en hoe de lessen samenhangen.
-"Dit hele thema gaat over één vraag: hoe houd je gegevens veilig? Vandaag: waarom een geheimschrift met heel veel sleutels toch te kraken is. Dan: hoe twee mensen een geheim delen zonder elkaar te kennen, en hoe je bewijst wie je bent. Daarna: wat een organisatie erbij regelt. Aan het eind schrijf je zelf een advies."
+"Dit hele thema gaat over één vraag: hoe houd je gegevens veilig? Vandaag: hoe veilig een geheimschrift echt is. Dan: hoe twee mensen een geheim delen zonder elkaar te kennen, en hoe je bewijst wie je bent. Daarna: wat een organisatie erbij regelt. Aan het eind schrijf je zelf een advies."
 Eén klik per punt. Daarna meteen door naar het gehusselde alfabet.
 -->
 
@@ -67,6 +65,8 @@ clicks: 2
 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
 X Y L K W B F Z T N J R Q A H V G M U O P D I C S E
 ```
+
+Schrijf een gok op: hoeveel sleutels zijn dat?
 
 <div class="vs-ruim"><Voorspel :breed="330" :rijen="[
   { code: 'Aantal sleutels', uit: '4 · 10^26', bij: '26 × 25 × 24 × … × 1' },
@@ -94,7 +94,7 @@ Ik vraag aan de klas: "Is dit veilig?" Ik laat ze ja zeggen. Ik zeg nog niet dat
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Hint: tel eerst hoe vaak elke letter voorkomt.
+Hint: tel hoe vaak elke letter voorkomt, met opdracht 1.
 
 </div>
 
@@ -102,7 +102,7 @@ Hint: tel eerst hoe vaak elke letter voorkomt.
 
 <!--
 ONTDEKKEN (0:06 tot 0:10). In tweetallen, werkblad opdracht 1 (daar staat het hele briefje, met een tabel om de letters te tellen).
-Eerst één minuut zonder hint. Dan klik ik voor de hint. Wie een letter vindt, zegt hem niet hardop maar schrijft hem op het briefje.
+Werk met je buur. Eerst één minuut zonder hint en zonder werkblad. Dan deel ik het werkblad uit en klik ik voor de hint. Wie een letter vindt, zegt hem niet hardop maar schrijft hem op het briefje.
 Ik loop rond. De meesten komen bij W = E (de letter die 25 keer voorkomt). Ik vraag: "Waarom denk je dat?"
 Ik verklap niet dat het een Nederlandse tekst over een afspraak is. Na 4 minuten stop ik, ook als ze niet klaar zijn.
 -->
@@ -145,9 +145,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: veel sleutels zijn niet genoeg
-- Versleutelen en ontsleutelen met sleutelwoord BED
-- Beoordelen of patronen zichtbaar zijn, met reden
+- Uitleggen waarom veel sleutels niet genoeg zijn
+- Versleutelen en ontsleutelen met een sleutelwoord
+- Beoordelen of je nog een patroon ziet
 
 </Stagger>
 
@@ -177,7 +177,7 @@ Dit is een kopie van de telling op slide 6, maar nu met 417 letters.
 clicks: 1
 ---
 
-# Veel sleutels, vaste vervanging: waarom toch te kraken?
+# Waarom kraak je een vaste vervanging toch?
 
 <Keuze :opties="['Een computer probeert alle sleutels toch', 'Het alfabet is te kort', 'De balken blijven even hoog, dus tellen verraadt de letters', 'Niemand kent het alfabet']" :goed="2" />
 
@@ -193,7 +193,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 9, klik 0 en 1. Ik vra
 clicks: 6
 ---
 
-# De sleutel BED schuift elke letter anders
+# Met sleutelwoord BED schuift niet elke letter gelijk
 
 <SleutelwoordSpoor />
 
@@ -307,16 +307,16 @@ Begin pas met zelfstandig werken als controle 5 goed ging.
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij, op het werkblad
 
-- Havo: opdracht 2, 3, 4
-- Vwo: opdracht 2, 3, 5b tot en met 5d
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo doet opdracht 2d, 3 en 4.
+- Vwo doet opdracht 2d, 3, 5b-5d.
+- De eerste twee minuten werk je alleen.
+- Vast? Hint, dan buur, dan ik.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Eerst 2a, 2b. Klaar? Opdracht 2e. Ik kijk mee.
+Thuis havo: 6. Thuis vwo: 4, 5a en 6. Klaar? 2e of 7.
 
 </div>
 
@@ -324,7 +324,7 @@ Lastig? Eerst 2a, 2b. Klaar? Opdracht 2e. Ik kijk mee.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2e).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (de hints onderaan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2e of 7).
 Wie bij controle 5 fout had, werkt eerst met mij aan opdracht 2a en 2b. Daarna loop ik rond, begin ik bij de leerlingen die bij de wisbordjes twijfelden en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 6 (Python) is huiswerk voor iedereen: computer nodig.
 Havo: 1 min opstarten, 3 min opdracht 2, 4 min opdracht 3, 3 min opdracht 4. Vwo: 1 min opstarten, 2 min opdracht 2d, 4 min opdracht 3, 4 min opdracht 5b tot en met 5d (5a en opdracht 4 zijn huiswerk).
@@ -334,7 +334,7 @@ Havo: 1 min opstarten, 3 min opdracht 2, 4 min opdracht 3, 3 min opdracht 4. Vwo
 
 # Wat neem je mee uit deze les?
 
-1. Waarom is een vaste vervanging kraakbaar, ook met 10^30 sleutels?
+1. Waarom kraak je een vaste vervanging, zelfs met 10^30 sleutels?
 2. Ontsleutel EEQ met sleutelwoord BED
 3. Een klasgenoot zegt: "Mijn zelfbedachte geheimschrift is veilig." Wat antwoord je?
 4. Wat snap je nog niet helemaal?

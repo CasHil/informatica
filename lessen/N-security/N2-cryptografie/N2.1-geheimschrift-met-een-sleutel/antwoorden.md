@@ -131,9 +131,19 @@ def ontsleutel(tekst, sleutelwoord):
 
 **f.** (T1) `FIQFIQFIQ`, hetzelfde als opdracht 5c.
 
+## Opdracht 7: Versleutel twee keer (extra)
+
+**a.** (T1) Eerst `HIHO`, daarna `JIIQ`.
+
+**b.** (I) Ja: `DEE`. Elke plek schuift twee keer, en de schuiven mag je optellen: BED is 1, 4, 3 en CAB is 2, 0, 1. Samen is dat 3, 4, 4, dus D, E, E.
+
+**c.** (I) Ja: `BFDCEE`, zes letters lang (schuiven 1, 5, 3, 2, 4, 4). `EENEEN` wordt in beide gevallen `FJQGIR`.
+
+**d.** (I) Met twee woorden die even lang zijn niet: het is hetzelfde als één ander woord van die lengte. Met lengtes 3 en 2 werkt het als een woord van 6 letters. Dat herhaalt minder snel, maar het herhaalt nog steeds.
+
 ## Exit-ticket
 
-1. (R) De letters houden hun frequentie: een vaste vervanging laat het patroon zien, dus tellen verraadt de letters. Het aantal sleutels (ook 10^30) helpt dan niet. (Doel 1 en 3.) Veelgemaakte foute antwoorden: "Omdat een computer alle sleutels probeert" (er is geen sleutel geprobeerd, alleen geteld) en "Omdat het alfabet te kort is".
+1. (R) De letters komen even vaak voor als eerst: een vaste vervanging laat het patroon zien, dus tellen verraadt de letters. Het aantal sleutels (ook 10^30) helpt dan niet. (Doel 1 en 3.) Veelgemaakte foute antwoorden: "Omdat een computer alle sleutels probeert" (er is geen sleutel geprobeerd, alleen geteld) en "Omdat het alfabet te kort is".
 2. (T1) `DAN`: E min 1 is D, E min 4 is A, Q min 3 is N. (Doel 2.) Veelgemaakte foute antwoorden: `FIT` (vooruit geschoven in plaats van terug), `DDP` (alles met 1 teruggeschoven, dus één letter van het sleutelwoord) en `BAP` (sleutelwoord in de verkeerde volgorde, DEB).
 3. (I) Het aantal sleutels is niet genoeg; kijk of het patroon verraden wordt. En gebruik een geteste versleuteling zoals AES in plaats van een zelfbedachte methode. (Doel 3.) Veelgemaakte foute antwoorden: "Ja, want niemand kent jouw methode" en "Ja, want er zijn veel sleutels".
 4. Geen label. Ik lees de vragen na de les en neem de meestgestelde vraag mee naar het begin van de volgende les.
