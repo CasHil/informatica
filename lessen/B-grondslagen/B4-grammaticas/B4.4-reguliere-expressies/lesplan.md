@@ -12,7 +12,7 @@ Raad mijn regel. De klas noemt woorden en ziet steeds of ze passen: ba wel, baaa
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B4.3 Een grammatica opschrijven: syntaxdiagram en BNF |
 
-B4.3 gebruikte al `*` (nul of meer keer), `+` (één of meer keer) en `|` (of) in de regel `decinteger ::= nonzerodigit digit* | "0"+`. In een patroon betekenen ze hetzelfde: haal ze op slide 7 en 9 op in plaats van ze opnieuw uit te leggen. Nieuw zijn `?`, de haakjes en de rechte haken. Zeg één verschil erbij: in BNF staat een letterlijk teken tussen aanhalingstekens (`"0"+`), in een patroon niet (`0+`).
+B4.3 (syntaxdiagrammen en BNF) gebruikte al `*` (nul of meer keer), `+` (één of meer keer) en `|` (of) in de regel `decinteger ::= nonzerodigit digit* | "0"+`. In een patroon betekenen ze hetzelfde: haal ze op slide 7 en 9 op in plaats van ze opnieuw uit te leggen. Nieuw zijn `?`, de haakjes en de rechte haken. Zeg één verschil erbij: in BNF staat een letterlijk teken tussen aanhalingstekens (`"0"+`), in een patroon niet (`0+`).
 
 ## Leerdoelen
 
@@ -80,21 +80,9 @@ Was op het exit-ticket van B4.3 de BNF van een lus onder de 80%? Schrijf dan eer
 
 **Slide 7, 4 minuten.** Eén klik per rij. Laat bij elke rij eerst voorspellen. Vraag vóór klik 2: "Waar zagen jullie de ster en de plus in B4.3?" (In `digit*` en `"0"+`.)
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "a met een vraagteken: de a mag er zijn of niet. Past bij het lege woord en bij a." |
-| 2 | "a met een ster: nul of meer keer, net als in B4.3. Past bij het lege woord, a, aa, aaa." |
-| 3 | "a met een plus: één of meer keer. Past niet bij het lege woord. Plus en ster verschillen alleen in het minimum." |
-| 4 | "Haakjes maken een groep. (ha)+ is ha, haha, hahaha. Zonder haakjes is ha+ een h met een of meer a's: ha, haa. Daarom paste haa niet." |
+**Slide 11, 3 minuten.** Laat eerst voorspellen, klik dan. Lukt het niet, doe dan één voorbeeld nog eens met de waarden van `patroon` en `tekst` onder elkaar.
 
-**Slide 11, 3 minuten.** Laat eerst voorspellen, klik dan.
-
-1. "`import re` haalt de bibliotheek erbij, zoals `import random`. `re.fullmatch` kijkt of de hele tekst past. Zo niet, dan geeft hij `None`. Mijn functie `past` maakt er True of False van."
-2. Klik 1: "baa! past: een b, een a, een uitroepteken. True."
-3. Klik 2: "janee past niet: het is ja of nee, niet allebei. Het hele woord moet passen. False."
-4. Klik 3: "2025 is één of meer cijfers. True."
-
-Lukt het niet, doe dan één voorbeeld nog eens met de waarden van `patroon` en `tekst` onder elkaar.
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -136,7 +124,8 @@ Op de slide staat:
 - Havo: opdracht 2 en 3. Vwo: opdracht 3 en 4a tot en met 4c.
 - De eerste twee minuten werk je alleen.
 - Vast? Eerst je buur, dan ik.
-- Klaar? Maak opdracht 4d en 4e.
+- Klaar? Ga verder in opdracht 4.
+- Thuis havo: 4a t/m 4c, 5a en 5b. Vwo: 2, 4d en 5.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -166,7 +155,7 @@ Noteer na de les per vraag het percentage goed. Let op `ab+` of `a*b*` bij vraag
 ## Differentiatie havo/vwo
 
 - **Havo:** patronen lezen en in Python testen (opdracht 2 en 3); thuis patronen schrijven (4a tot en met 4c) en automaten tekenen (5a en 5b).
-- **Vwo:** patronen schrijven en testen (opdracht 3 en 4); thuis in 5c bij een automaat zelf het patroon `a(a|b)*b` vinden. Opdracht 6 sluit aan op B3.5: er is geen patroon voor a<sup>n</sup>b<sup>n</sup>.
+- **Vwo:** patronen schrijven en testen (opdracht 3 en 4); thuis in 5c bij een automaat zelf het patroon `a(a|b)*b` vinden. Opdracht 6 sluit aan op B3.5 (tellen met een automaat): er is geen patroon voor a<sup>n</sup>b<sup>n</sup>.
 - **Sneller klaar:** opdracht 4d (geldbedrag) en 4e (het getal van Python uit B4.3).
 - **Meer steun nodig:** laat bij opdracht 2 per rij het patroon in woorden zeggen, bijvoorbeeld "een a, dan nul of meer b's".
 
@@ -182,8 +171,8 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De tekening bij opdracht 5c staat op het werkblad.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python 3.11 of nieuwer voor opdracht 3 en 4. `re.fullmatch` werkt in alle Python 3-versies hetzelfde.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De tekening bij opdracht 5c staat op het werkblad. Deel het pas uit op slide 16: de tabel bovenaan verklapt het raadspel.
+- Een wisbordje en stift per leerling, en een briefje per leerling voor het exit-ticket.
+- Een computer met Python 3.11 of nieuwer per leerling, voor opdracht 3 en 4. `re.fullmatch` werkt in alle Python 3-versies hetzelfde.
 - Het raadspel op slide 4 bedien je in het venster dat de klas ziet, niet in de presentatorweergave. Het hangt niet aan het kliknummer. Het spel test in de browser (JavaScript); voor de tekens van deze les geeft dat dezelfde uitkomst als Python.
 - Postcode: in het echt worden de lettercombinaties SA, SD en SS niet gebruikt; het werkblad laat elke combinatie toe en zegt dat. Een patroon dat ze uitsluit is `[1-9][0-9][0-9][0-9] ?([A-RT-Z][A-Z]|S[BCE-RT-Z])`. Controleer de uitgesloten combinaties zelf bij PostNL.
