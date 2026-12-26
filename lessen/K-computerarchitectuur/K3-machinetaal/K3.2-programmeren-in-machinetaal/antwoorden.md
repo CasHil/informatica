@@ -142,7 +142,7 @@ Eén cel minder kost twee instructies meer. Wat zwaarder weegt, hangt van de sit
 | Controle 4 (slide 9) | Nee |
 | Controle 5 (slide 11) | B: 20 |
 | Controle 6 (slide 12) | D: 910 |
-| Controle 7 (slide 14) | 10 instructies |
+| Controle 7 (slide 14) | 6 keer `TEL` |
 
 **Exit-ticket**
 

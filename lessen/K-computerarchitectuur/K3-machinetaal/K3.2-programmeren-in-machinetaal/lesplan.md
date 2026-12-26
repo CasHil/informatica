@@ -11,7 +11,7 @@ Verwissel de getallen in twee vakjes. Klinkt makkelijk, maar bij bijna elk tweet
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | K3.1 De instructieset: wat een processor kan |
-| **Volgende les** | K4.1 Waarom chips van telefoon tot supercomputer verschillen |
+| **Volgende les** | havo: K4.1 Waarom chips van telefoon tot supercomputer verschillen; vwo: K3.3 Lussen en geheugen |
 | **Voorkennis** | de oefenmachine met twintig cellen, de instructiekaart, opcode en operand, `#` (K3.1, [lesplan](../K3.1-de-instructieset/lesplan.md)); ophalen, decoderen en uitvoeren, A en de teller (E1.3); een rekenopgave met de hand uitvoeren en een spoortabel bijhouden (D1.2, D1.4) |
 
 ## Leerdoelen
@@ -85,23 +85,23 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Is cel 11 (de cel met de uitkomst) een tijdelijke cel? | Nee | 2 | Wijs cel 12 aan: een tijdelijke cel bewaart alleen een getal tussendoor |
+| 1 | 7 | Is cel 11, een van de twee cellen die je wisselt, een tijdelijke cel? | Nee | 2 | Wijs cel 12 aan: een tijdelijke cel bewaart alleen een getal tussendoor |
 | 2 | 7 | Overschrijft `LAAD 10` de inhoud van cel 10? | Nee | 2 | Wijs op slide 7 aan: `LAAD` leest alleen; alleen `BEWAAR` overschrijft een cel |
 | 3 | 8 | Waarom mislukte het eerste programma? | C (de 7 werd overschreven) | 2 | Slide 7, klik 1 tot 4; de klas zegt waar de 7 staat |
 | 4 | 9 | Is een lijst instructies al een geheugenplan? | Nee | 1 | Wijs de tabel op slide 9 aan: eerst leg je vast welk getal in welke cel staat |
 | 5 | 11 | Cel 10 bevat 6. Wat komt er op het scherm? | B (20) | 1 | Voer het programma met x = 6 uit op het bord |
 | 6 | 12 | `LAAD 5`, `TEL 3`, `BEWAAR 10`, `TOON 10`, `STOP`: wat komt er op het scherm? | D (910) | 3 | Leg het nog niet uit; slide 13 laat het zien |
-| 7 | 14 | Hoeveel instructies heeft het programma van opdracht 2? | 10 | 1 | Tel samen: laden, drie keer `TEL 10`, drie keer `TEL 11`, bewaren, tonen, stoppen |
+| 7 | 14 | Hoe vaak voert de machine `TEL` uit in opdracht 2? | 6 | 1 | Tel samen: drie keer `TEL 10` en drie keer `TEL 11` |
 
 Wat een fout antwoord betekent:
 
-- Moment 1, Ja: ziet nog geen verschil tussen een tijdelijke cel en de uitkomstcel.
+- Moment 1, Ja: ziet nog geen verschil tussen een tijdelijke cel en een cel die je wisselt.
 - Moment 2, Ja: denkt dat `LAAD` de cel leegmaakt of verandert.
 - Moment 3, A: geeft de machine de schuld. B: denkt dat A geen 7 kan vasthouden. D: zoekt de fout bij het laden in plaats van bij het bewaren.
 - Moment 4, Ja: haalt het voorbereidende plan en de instructies door elkaar.
 - Moment 5, A (18): de 2 vergeten. C (14): maar één keer x erbij. D (8): 6 + 2.
 - Moment 6, A (8): leest wat de schrijver bedoelde. B (5) of C (3): kijkt naar één instructie.
-- Moment 7, 8 of 9: te weinig `TEL`. 11: telt een instructie dubbel.
+- Moment 7, 5: een `TEL` vergeten. 7: telt `LAAD` mee, of `TEL 10` vier keer.
 
 **Slides 14 en 15, 6 minuten: werkblad opdracht 2.**
 
@@ -128,7 +128,7 @@ Havo maakt opdracht 3a, 3b, 4 en 5, vwo opdracht 3, 4 en 7. De eerste twee minut
 
 Huiswerk: havo opdracht 6, vwo opdracht 5 en 6, plus wat niet af is. Opdracht 6 vraagt een computer (ongeveer 15 minuten). Zonder computer thuis: 6a en 6b met de hand op papier, 6c en 6d op een schoolcomputer. De leerling hoeft `machine.py` niet te lezen.
 
-Wie bij controle 6 of 7 onder de 80% zat, doet eerst met jou opdracht 4, met het plan al ingevuld (cel 13 is de tijdelijke cel). Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 4 en 5) of "Hoe controleer je dat?" (opdracht 3: voer uit en schrijf per instructie A op).
+Wie bij controle 6 of 7 onder de 80% zat, doet eerst met jou opdracht 4, met het plan al ingevuld. Plan: a naar cel 13. b naar cel 10. c naar cel 11. a (uit cel 13) naar cel 12. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 4 en 5) of "Hoe controleer je dat?" (opdracht 3: voer uit en schrijf per instructie A op).
 
 ## Afsluiting (exit-ticket)
 
@@ -139,22 +139,22 @@ Wie bij controle 6 of 7 onder de 80% zat, doet eerst met jou opdracht 4, met het
 3. `LAAD 5`, `TEL 4`, `BEWAAR 10`, `TOON 10`, `STOP`. Het moest 5 + 4 worden. Wat is er mis? (doel 3, antwoord: de hekjes ontbreken)
 4. Wat snap je nog niet helemaal?
 
-Na de les: vraag 1: tijdelijke cel … %, geen derde cel … %. Vraag 2 goed … %. Vraag 3: hekjes genoemd … %. Heeft minder dan 80% vraag 1 goed, zet dan aan het begin van K4.1 het wisselprogramma op het bord en laat de klas bij elke instructie zeggen waar de 7 staat.
+Na de les: vraag 1: tijdelijke cel … %, geen derde cel … %. Vraag 2 goed … %. Vraag 3: hekjes genoemd … %. Heeft minder dan 80% vraag 1 goed, zet dan aan het begin van de volgende les het wisselprogramma op het bord en laat de klas bij elke instructie zeggen waar de 7 staat.
 
-**Slide 18.** Vooruitblik op K4.1: voor 3 × x had je drie regels nodig. Een ontwerper kan een instructie `MAAL` toevoegen. Wat kost dat?
+**Slide 18.** Vooruitblik op K4.1 (vwo doet eerst K3.3): voor 3 × x had je drie regels nodig. Een ontwerper kan een instructie `MAAL` toevoegen. Wat kost dat?
 
 ## Differentiatie havo/vwo
 
 - **Havo:** fouten opsporen (3a en 3b), een plan maken en programma's van acht tot tien instructies schrijven (opdracht 2, 4 en 5).
 - **Vwo:** dezelfde kern, sneller. In 3c: wanneer werkt een programma zonder `STOP` toevallig? In opdracht 7: wisselen zonder tijdelijke cel, met één cel minder maar meer instructies. In 7d: wanneer gaat dat mis? Die afweging komt terug in K4.1 (verschillen tussen chips).
-- **Sneller klaar:** opdracht 6c.
+- **Sneller klaar:** havo opdracht 7, vwo opdracht 5.
 - **Meer steun nodig:** opdracht 4 met het plan al ingevuld; de leerling schrijft alleen de instructies.
 
 ## Misconcepties
 
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
-| Tijdelijke cel | tijdelijke cel | Een extra cel waarin je een getal veilig zet | Cel 12 in het wisselprogramma | De cel met de uitkomst |
+| Tijdelijke cel | tijdelijke cel | Een extra cel waarin je een getal veilig zet | Cel 12 in het wisselprogramma | Cel 11, een van de twee cellen die je wisselt |
 | Plan | geheugenplan | Wat in welke cel staat, vóór je instructies schrijft | Cel 10 is x, cel 11 de prijs | De lijst instructies |
 | Overschrijven | overschrijven | Een cel een nieuwe inhoud geven; de oude is weg | `BEWAAR 10` terwijl de 7 nergens anders staat | `LAAD 10`, dat alleen leest |
 

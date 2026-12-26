@@ -204,7 +204,7 @@ Je kunt twee getallen ook omwisselen met alleen optellen en aftrekken. Cel 10 be
 | 8ww | `AFTREK #w` | A wordt A min het getal w |
 | 9nn | `TOON n` | de inhoud van cel n komt op het scherm |
 
-nn is een celnummer en ww een getal, allebei met twee cijfers. Een lege cel bevat 0, en dat is `STOP`.
+nn is een celnummer en ww een getal, allebei met twee cijfers. Een lege cel bevat 0, en dat is `STOP`. In A en in een cel past hoogstens 9999.
 
 ## Hints
 
@@ -215,7 +215,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Er is geen instructie voor keer. Hoe maak je 4 keer k met optellen?
 - **Opdracht 2, hint 2.** Begin met `LAAD 10`. Dan zit k één keer in A.
 - **Opdracht 3, hint 1.** Schrijf na elke instructie op wat er in A staat. Een lege cel bevat 0.
-- **Opdracht 3, hint 2.** Kijk bij a naar het hekje, bij b naar de celnummers.
+- **Opdracht 3, hint 2.** Bij a en b: na welke regel is A voor het eerst anders dan de bedoeling?
+- **Opdracht 3, hint 3.** Bij c: zoek 7 op de kaart. Wat kan de machine met een getal dat geen instructie is?
 - **Opdracht 4, hint 1.** Welk getal ben je als eerste kwijt als je cel 10 overschrijft?
 - **Opdracht 4, hint 2.** Begin met `LAAD 10` en `BEWAAR 13`.
 - **Opdracht 5, hint 1.** Hoe maak je 2 keer iets? En is 30 een celnummer of een getal?
@@ -223,5 +224,5 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 1.** Lees de tabel van boven naar beneden. Kijk in de laatste kolom.
 - **Opdracht 6, hint 2.** Kijk bij d waar de teller heen gaat na de laatste instructie.
 - **Opdracht 7, hint 1.** Cel 10 bevat nu de som. Wat krijg je als je daar b van aftrekt?
-- **Opdracht 7, hint 2.** Ga verder met `AFTREK 11` en `BEWAAR 11`. Welk getal staat nu in cel 11?
-- **Opdracht 7, hint 3.** Kijk bij d hoe groot een getal in A hoogstens mag zijn. Probeer grote getallen.
+- **Opdracht 7, hint 2.** Na die aftrekking staat a weer in A. In welke cel wil je a hebben?
+- **Opdracht 7, hint 3.** Bij d: lees de regel onder de instructiekaart. Welke stap van je programma kan daar last van krijgen?
