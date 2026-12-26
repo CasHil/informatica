@@ -10,8 +10,8 @@ Vier ladingen was, elk een uur in de machine, een uur drogen en een uur vouwen. 
 | **Niveau** | alleen vwo (havo slaat deze les over) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K3.3 Lussen en geheugen in machinetaal (vwo) |
-| **Volgende les** | geen (laatste vwo-les van thema K) |
+| **Vorige les** | K4.1 Waarom chips van telefoon tot supercomputer verschillen |
+| **Volgende les** | K4.2 Eindopdracht |
 | **Voorkennis** | ophalen, decoderen, uitvoeren en de programmateller (E1.3, [lesplan](../../../E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md)); SPRING (500) en SPRING0 (1008) en de lus met 19 instructies voor 4 keer 2 (K3.3, [lesplan](../../K3-machinetaal/K3.3-sprongen-lussen-en-geheugen/lesplan.md)), op de machine van K3.1 (twintig cellen, instructies als getallen); het woord kern en dat een chip meer kernen kan hebben (K4.1, [lesplan](../K4.1-waarom-chips-verschillen/lesplan.md)); een `for`-lus met indexen voor het huiswerk (D1.8 en D1.13) |
 
 **Aansluiting.** Deze les gebruikt de machine van K3.1 tot en met K3.3 en het programma voor 4 keer 2 uit K3.3 (19 instructies). Het woord kern komt uit K4.1; slide 11 herhaalt het in één zin. K4.1 rekent bij `MAAL` met "TEL kost één klokslag": dat is het tempo van een volle pijplijn. Zeg dat bij slide 7. Het tijdmodel is eenvoudig: drie stappen van één klokslag, geen cache, geen klokfrequentie. Havo slaat deze les over.
@@ -154,7 +154,7 @@ Wie bij controle 3 of 4 fout had, maakt de eerste minuten met jou opdracht 3. Vr
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Wie bij vraag 2 "de sprong is langzaam" schrijft, heeft de pijplijn niet gezien. Heeft minder dan 80% vraag 2 goed, begin de volgende les met controle 2 en klik slide 9 nog eens door. Is vraag 1 of 3 onder de 80%, doe dan de som van controle 1 of 3 nog eens op het bord.
 
-**Slide 17, 1 minuut.** Slotvraag: "Waarom gebruiken een telefoon en een supercomputer dezelfde trucs, maar met andere aantallen kernen?" Dit is geen controle; het sluit thema K af met een verwijzing naar K4.1.
+**Slide 17, 1 minuut.** Slotvraag: "Waarom gebruiken een telefoon en een supercomputer dezelfde trucs, maar met andere aantallen kernen?" Dit is geen controle; het blikt terug op K4.1. Daarna volgt de eindopdracht K4.2.
 
 ## Differentiatie havo/vwo
 
@@ -176,7 +176,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4, dubbelgevouwen: dan is alleen opdracht 1 te zien.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 6 (thuis).
 - Slide 4, 5, 7, 9 en 11 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

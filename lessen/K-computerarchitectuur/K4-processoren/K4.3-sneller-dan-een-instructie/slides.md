@@ -12,7 +12,7 @@ layout: cover
 Waarom wachten als je al kunt beginnen?
 
 <!--
-Les K4.3 (alleen vwo). Vorige les: K3.3 sprongen en lussen. Er is geen volgende les in thema K.
+Les K4.3 (alleen vwo). Vorige les: K4.1 (waarom chips verschillen). Volgende les: K4.2 (eindopdracht).
 Klaarleggen: wisbordjes en stiften, werkblad K4.3 (één per leerling), exit-tickets.
 -->
 
@@ -53,7 +53,7 @@ Eén wasmachine, één droger, één persoon die opvouwt. Elk doet één lading 
 <Band scenario="was" />
 
 <!--
-ONTDEKKEN (0:04 tot 0:08). Tweetallen vullen op het werkblad (opdracht 1a) een tabel met uren in en schrijven op hoe lang het duurt.
+ONTDEKKEN (0:04 tot 0:08). Vouw het blad dubbel: alleen opdracht 1 is nu nodig. Tweetallen vullen op het werkblad (opdracht 1a) een tabel met uren in en schrijven op hoe lang het duurt.
 Regels: een lading mag pas drogen als hij gewassen is, en pas opvouwen als hij droog is.
 Ik loop rond en kijk wie achter elkaar plant (12 uur) en wie overlapt (6 uur). Ik zeg niet welke goed is.
 Ik vraag aan wie 12 heeft: "Wat doet de wasmachine in uur 2?" (niets)
@@ -225,7 +225,7 @@ Jij doet (2 min): je maakt 2d en 2e af. Daarna controle 4.
 clicks: 1
 ---
 
-# Dezelfde lus voor 7 keer 3. Hoeveel klokslagen?
+# De lus voor 7 keer 3: hoeveel klokslagen?
 
 27 instructies, 4 genomen sprongen.
 
@@ -280,5 +280,5 @@ layout: end
 Waarom hebben een telefoon en een supercomputer andere chips?
 
 <!--
-AFRONDING (0:49 tot 0:50). Slotvraag, geen controle: dezelfde trucs, maar een telefoon heeft zuinige kernen en een supercomputer duizenden. Dit is de variatie van K4. Ik beloof niets voor een volgende les.
+AFRONDING (0:49 tot 0:50). Slotvraag, geen controle: dezelfde trucs, maar een telefoon heeft zuinige kernen en een supercomputer duizenden. Dit is de variatie van K4. Volgende les: de eindopdracht K4.2.
 -->
