@@ -98,7 +98,7 @@ Klik 1 tot 3: 2, 4, 8. Elk voorwerp verdubbelt het aantal. Ik vraag: "Waarom ver
 Klik 4: 8 voorwerpen, 256 rugzakken: dat was onze rij. Klik 5: 20 voorwerpen, ruim een miljoen.
 Klik 6 en 7: bij 40 voorwerpen duurt het 18 minuten en bij 60 voorwerpen 37 jaar, bij een miljard rugzakken per seconde.
 Ik zeg waar de klas op let: wat het getal doet bij elk voorwerp erbij. Een leerling verklaart waarom het verdubbelt.
-Ik zeg: "Een echte verhuizer heeft honderden spullen." De ontdekking: om zeker de beste te weten moet je alles proberen, en dat groeit met 2ⁿ.
+Ik zeg: "Een echte verhuizer heeft honderden spullen." De ontdekking: wie geen slimmere manier kent, moet alles proberen, en dat groeit met 2ⁿ.
 -->
 
 ---
@@ -168,14 +168,14 @@ Daarna vraag ik: "Hoeveel stappen kostte dit nakijken?" (vijf voorwerpen aangevi
 clicks: 1
 ---
 
-# Twintig voorwerpen. Hoeveel rugzakken zijn er?
+# Dertig voorwerpen. Hoeveel rugzakken zijn er?
 
-<Keuze :opties="['40', '400', 'Ongeveer een miljard', 'Ongeveer een miljoen']" :goed="3" />
+<Keuze :opties="['60', '900', 'Ongeveer een miljoen', 'Ongeveer een miljard']" :goed="3" />
 
 <!--
 CONTROLE 3 (0:17 tot 0:18), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
-Goed: D. 2²⁰ = 1 048 576, ruim een miljoen. Het stond op slide 5.
-Wie A kiest, telt 2 × 20 (verdubbelen en optellen verward). Wie B kiest, rekent 20 × 20. Wie C kiest, heeft 2³⁰ onthouden: bij 30 voorwerpen is het ruim een miljard.
+Goed: D. 2³⁰ = 1 073 741 824, ruim een miljard. Bij 20 voorwerpen was het ruim een miljoen; tien erbij is 1024 keer zoveel.
+Wie A kiest, telt 2 × 30 (verdubbelen en optellen verward). Wie B kiest, rekent 30 × 30. Wie C kiest, noemt het getal van 20 voorwerpen op slide 5.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 5 en doe ik drie klikken: elk voorwerp verdubbelt.
 -->
 
@@ -210,6 +210,7 @@ CONTROLE 4 (0:23 tot 0:24), doel 1. De klas gebruikt de wisbordjes, daarna klik 
 Goed: C. A en H zijn buren en hebben allebei kleur 2. De andere elf kanten zijn goed.
 Wie D kiest, denkt dat nakijken even moeilijk is als zoeken: dat is precies de misvatting. Nakijken is één keer langs alle kanten (12 stappen).
 Wie A kiest, kijkt niet bij elke kant. Wie B kiest, telt een kant dubbel.
+Na de klik maakt iedereen werkblad opdracht 1c (figuur 2), een minuut. Daar is het knoop H, kleur 3.
 -->
 
 ---
@@ -295,7 +296,7 @@ Heeft minder dan 80% het goed, dan doen we werkblad opdracht 2a samen voor het z
 # Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 2, 3 en 4a tot en met 4d
-- Vwo: opdracht 3a tot en met 3d, 4a tot en met 4d en 5
+- Vwo: opdracht 3e, 4b, 4c, 5 en 7
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
@@ -319,13 +320,13 @@ Huiswerk: opdracht 4e als die niet af is, en opdracht 6 (Python, daar is een com
 # Wat neem je mee uit deze les?
 
 1. Rugzak, maximaal 10 kg: slaapzak, kookset, eten, boek. Past hij? Hoeveel punten?
-2. Je kleurt 10 knopen met 3 kleuren. Hoeveel kleuringen zijn er?
+2. Je kleurt 9 knopen met 3 kleuren. Hoeveel kleuringen zijn er?
 3. Zes kinderen, drie teams. Wie ruzie heeft, zit niet samen. Welk probleem?
 
 <!--
-EXIT-TICKET (0:45 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Op de achterkant schrijven ze wat ze nog niet snappen.
-Antwoorden: 1 past (3 + 2 + 3 + 2 = 10 kg), 23 punten (doel 1). 2 3¹⁰ = 59 049 (doel 2). 3 kleuren: kinderen zijn knopen, ruzie is een kant, teams zijn kleuren (doel 3).
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik G1.5 met één extra opgave over 3ⁿ. Wie 30 of 100 schrijft, heeft keer drie met plus drie verward.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Op de achterkant schrijven ze wat ze nog niet snappen.
+Antwoorden: 1 past (3 + 2 + 3 + 2 = 10 kg), 23 punten (doel 1). 2 3⁹ = 19 683 (doel 2). 3 kleuren: kinderen zijn knopen, ruzie is een kant, teams zijn kleuren (doel 3).
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik G1.5 met één extra opgave over 3ⁿ. Wie 27 of 81 schrijft, heeft keer drie verward met een vermenigvuldiging of een andere macht.
 -->
 
 ---

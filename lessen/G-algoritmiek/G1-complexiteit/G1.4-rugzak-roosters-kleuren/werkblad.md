@@ -20,7 +20,7 @@ Werk samen met je buur. Twee knopen met een lijn (kant) ertussen krijgen een and
 
 ![Figuur 2: A2 betekent dat knoop A kleur 2 heeft](figuur-2.svg)
 
-**c.** In figuur 2 botsen twee knopen. Verander de kleur van één knoop, zodat er geen botsing meer is. Schrijf op: knoop ........ krijgt kleur ........
+**c.** Kijk figuur 2 na. Botst er iets? Verander dan de kleur van één knoop. Schrijf op: knoop ........ krijgt kleur ........
 
 ## Opdracht 2: rugzak, kleuren of geen van beide?
 

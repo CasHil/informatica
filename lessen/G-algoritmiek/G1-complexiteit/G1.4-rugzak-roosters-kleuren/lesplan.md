@@ -35,18 +35,18 @@ De doelen komen pas op slide 6: de klas merkt eerst zelf dat je alle rugzakken m
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over 2ⁿ | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 tot 5 | Rugzakpuzzel, de demo, erin of eruit | Kiest voorwerpen, voorspelt |
 | 0:12 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
-| 0:13 | Voordoen: nakijken | 7 | De functie `controleer` | Zegt mee |
-| 0:16 | Controle 1 en 2 | 8 en 9 | Twee wisbordvragen | Schrijft op |
+| 0:13 | Voordoen: nakijken | 7 | De functie `controleer`, controle 1 | Zegt mee |
+| 0:16 | Controle 2 en 3 | 8 en 9 | Twee wisbordvragen | Schrijft op |
 | 0:18 | Voordoen: kleuren | 10 | Figuur 1 kleuren, één klik per knoop | Probeert eerst op papier, zegt mee |
-| 0:23 | Controle 3 | 11 | Klopt deze kleuring? | Schrijft op |
-| 0:24 | Uitleg: kleuringen en roosters | 12 tot 15 | 3ⁿ, het rooster als kleurprobleem, wisbordvraag | Voorspelt, schrijft op |
-| 0:31 | Begeleide inoefening | 16 | Drie situaties: R, K of G | Schrijft een letter op |
+| 0:23 | Controle 4 | 11 | Klopt deze kleuring? Daarna opdracht 1c | Schrijft op |
+| 0:24 | Uitleg: kleuringen en roosters | 12 tot 15 | 3ⁿ, het rooster als kleurprobleem, controle 5 | Voorspelt, schrijft op |
+| 0:31 | Begeleide inoefening | 16 | Controle 6: drie situaties, R, K of G | Schrijft een letter op |
 | 0:34 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:45 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen van het kleuren op slide 10: 5 minuten, en de klas zegt bij elke knoop mee.
 
-> **Loopt de les uit?** Sla slide 12 over en zeg: "Bij drie kleuren is het keer drie per knoop." Opdracht 4b doet dan het werk. Het zelfstandig werken wordt 8 minuten: havo opdracht 2, 3 en 4b, vwo opdracht 3a tot en met 3d en 4b. Sla controle 1 tot en met 6 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 12 over en zeg: "Bij drie kleuren is het keer drie per knoop." Opdracht 4b doet dan het werk. Het zelfstandig werken wordt 8 minuten: havo opdracht 2, 3 en 4b, vwo opdracht 3e, 4b en 5. Sla controle 1 tot en met 6 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -63,7 +63,7 @@ Ging het mis, reken dan 2, 4, 8, 16 op het bord. Vraag daarna: "Welk probleem ui
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
-| 0 | 3 tot 5 | De beste rugzak vind je alleen door er 2ⁿ te proberen | Namen voor het probleem |
+| 0 | 3 tot 5 | Wie geen slimmere manier kent, moet alles proberen, en dat groeit met 2ⁿ | Namen voor het probleem |
 | 1 | 7 | Eén kandidaat nakijken kost n stappen | Een slimmere aanpak |
 | 2 | 10 en 12 | Kleuren: ook veel kandidaten (3ⁿ), ook snel na te kijken | Het minste aantal kleuren bewijzen |
 | 3 | 13 | Een rooster is een kleurprobleem | Planningsalgoritmen |
@@ -94,7 +94,7 @@ Stel na de klikken moment 1 op het wisbordje: "Is '30 punten' een kandidaat van 
 
 De zinnen per klik staan in de notities.
 
-Vraag daarna opdracht 1b: "Kan het met twee kleuren?" Nee: A, B en D zijn elkaars buur. Opdracht 1c (figuur 2) hoort bij controle 4 op slide 11.
+Vraag daarna opdracht 1b: "Kan het met twee kleuren?" Nee: A, B en D zijn elkaars buur. Opdracht 1c (figuur 2) komt na controle 4 op slide 11.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -104,7 +104,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Is "30 punten" een kandidaat van het rugzakprobleem, ja of nee? | Nee | 1 | Wijs op `keuze`: de lijst voorwerpen is de kandidaat, 30 is de waarde |
 | 2 | 8 | Past tent, eten, waterfles, regenjas, boek in 10 kg? | B (nee, 12 kg) | 1 | Tel samen voorwerp voor voorwerp |
-| 3 | 9 | Twintig voorwerpen: hoeveel rugzakken? | D (ongeveer een miljoen) | 2 | Slide 5: elk voorwerp verdubbelt |
+| 3 | 9 | Dertig voorwerpen: hoeveel rugzakken? | D (ongeveer een miljard) | 2 | Slide 5: elk voorwerp verdubbelt |
 | 4 | 11 | Klopt deze kleuring? | C (één botsing, A en H) | 1 | Kijk elke kant na: 12 kanten, 12 stappen |
 | 5 | 14 | 15 klussen in 4 tijdvakken: welk probleem? | B (kleuren) | 3 | Slide 13: wat zijn de knopen en de kanten? |
 | 6 | 16 | R, K of G bij drie situaties | R, G, K | 3 | Doe werkblad opdracht 2a samen |
@@ -113,7 +113,7 @@ Wat een fout antwoord betekent:
 
 - Moment 1, Ja: de leerling verwart een kandidaat (de gekozen voorwerpen) met de uitkomst of waarde ervan.
 - Moment 2, A, C of D: een rekenfout of een vergeten voorwerp.
-- Moment 3, A: 2 · 20. B: 20 · 20. C: 2³⁰ onthouden.
+- Moment 3, A: 2 · 30. B: 30 · 30. C: het getal bij 20 voorwerpen.
 - Moment 4, D ("eerst alles proberen"): de leerling denkt dat nakijken even moeilijk is als vinden. Dat is de kern van de les.
 - Moment 5, A: ziet "verdelen" en denkt aan een rugzak. Vraag: "Is er een gewicht of een waarde?"
 - Moment 6, situatie 2 niet G: verwart "veel gegevens" met moeilijk. Vraag: "Hoe zoek je in een gesorteerde lijst?"
@@ -128,13 +128,15 @@ Wat een fout antwoord betekent:
 | --- | --- | --- | --- |
 | 1 | Knopen kleuren | samen in de les | samen in de les |
 | 2 | Rugzak, kleuren of geen van beide | in de les | alleen als moment 6 tegenviel |
-| 3a tot en met 3d | Een rugzak nakijken | in de les | in de les |
-| 3e en 3f | Een rooster nakijken | in de les | niet |
-| 4a tot en met 4d | Aantal kandidaten en tijd | in de les | in de les |
+| 3a tot en met 3d | Een rugzak nakijken | in de les | niet |
+| 3e | Een rooster nakijken | in de les | in de les |
+| 3f | Opzoekingen in het rooster tellen | in de les | niet |
+| 4a en 4d | Aantal rugzakken en de tijd | in de les | niet |
+| 4b en 4c | Aantal kleuringen | in de les | in de les |
 | 4e | 25 knopen in minuten | klaar of huiswerk | klaar of huiswerk |
 | 5 | Waarom 2ⁿ, en helpt een vaste factor? | extra | in de les |
 | 6 | Python: de tijd meten | huiswerk | huiswerk |
-| 7 | Kleuren met twee kleuren (synthese) | extra | extra |
+| 7 | Kleuren met twee kleuren (synthese) | extra | in de les |
 
 Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie thuis geen computer heeft, maakt het op een schoolcomputer. Wie bij moment 4, 5 of 6 twijfelde, maakt eerst opdracht 2a met jou. Vraag tijdens het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 
@@ -143,17 +145,17 @@ Opdracht 6 heeft een computer nodig, ongeveer 15 minuten. Wie thuis geen compute
 **Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Rugzak van hoogstens 10 kg: slaapzak, kookset, eten, boek. Past hij? Hoeveel punten? (doel 1; past, 23 punten)
-2. Je kleurt 10 knopen met 3 kleuren. Hoeveel kleuringen zijn er? (doel 2; 59 049)
+2. Je kleurt 9 knopen met 3 kleuren. Hoeveel kleuringen zijn er? (doel 2; 19 683)
 3. Zes kinderen, drie teams, kinderen die ruzie hebben niet samen. Welk probleem is dit? (doel 3; kleuren)
 
-Na de les: vraag 1 goed … %, vraag 2: 59 049 … %, 30 … %, 100 … %, vraag 3 goed … %. Is minder dan 80% goed bij vraag 2, begin G1.5 dan met een extra opgave over 3ⁿ.
+Na de les: vraag 1 goed … %, vraag 2: 19 683 … %, 27 … %, 81 … %, vraag 3 goed … %. Is minder dan 80% goed bij vraag 2, begin G1.5 dan met een extra opgave over 3ⁿ.
 
 **Slide 19, 1 minuut.** Vooruitblik: "Alles proberen kan niet. Toch maken programma's roosters en routes. Hoe?" Dat is G1.5.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** kandidaten nakijken en tellen, 2ⁿ en 3ⁿ, het type herkennen (opdracht 2 tot en met 4).
-- **Vwo:** daarnaast waarom het 2ⁿ is, en dat een vaste factor niet helpt tegen exponentiële groei (opdracht 5). Vraagt iemand of "moeilijk" ooit bewezen is: dat is P tegenover NP, in G1.6.
+- **Vwo:** waarom het 2ⁿ is, dat een vaste factor niet helpt tegen exponentiële groei (opdracht 5) en een snelle methode voor twee kleuren (opdracht 7). Vraagt iemand of "moeilijk" ooit bewezen is: dat is P tegenover NP, in G1.6.
 - **Sneller klaar:** opdracht 4e, havo daarna opdracht 5.
 - **Meer steun nodig:** eerst opdracht 2, dan 3a en 3b. Bij kleuren: de knopen met de meeste buren eerst.
 
