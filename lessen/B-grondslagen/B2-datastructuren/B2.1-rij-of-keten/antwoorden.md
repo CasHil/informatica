@@ -48,7 +48,7 @@ Opmerking voor de docent: de rij en de keten zijn elkaars spiegelbeeld. Wat de e
 
 Een goed antwoord mag ook zijn: "een rij met de nieuwste regel achteraan". Dan kost invoegen 1 stap en lees je de laatste tien. Dat is geen keten, maar een slimme manier om de rij te gebruiken. Complimenteer de leerling hiermee. Een antwoord "rij" zonder die slimmigheid is fout: dan kost elke regel 100 001 stappen.
 
-**c.** (I) Geen duidelijke winnaar. Ook "geen groot verschil" is dus een goed antwoord. Hier is de rij de keuze. Tussen twee spelers invoegen kost in een rij van 8 hoogstens 8 stappen. In een keten moet je eerst zoeken (maximaal 8 knopen), dan een knoop maken en een wijzer aanpassen: hoogstens 10. Omdat niemand ooit op nummer opvraagt, heeft de keten ook geen voordeel. De rij is eenvoudiger (elegant): minder om fout te doen, geen volgorde van wijzers om te onthouden.
+**c.** (I) Er is geen duidelijke winnaar. Ook "geen groot verschil" is dus een goed antwoord. In een rij van 8 kost het hoogstens 8 stappen: 7 spelers opschuiven en 1 neerzetten. In een keten kost het hoogstens 10: 8 knopen bekijken, een knoop maken en een wijzer aanpassen. Kies dan de eenvoudigste: de rij. Daar kun je minder fout doen, want je hoeft niet op de volgorde van wijzers te letten.
 
 Een leerling die de keten kiest, mag dat ook, als de reden klopt: "wie aan de beurt is, heb je al gevonden, dus een speler erachter zetten kost alleen een nieuwe knoop en één wijzer: 2 stappen, zonder opschuiven". Fout is: "de keten, want invoegen kost altijd 2 stappen" (het zoeken is vergeten).
 

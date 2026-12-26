@@ -131,7 +131,7 @@ Op de slide staat:
 
 - Havo: opdracht 2, 3, 4a en 4b. Vwo: opdracht 2, 3, 5a, 5b en 5c.
 - Alleen, op papier. De eerste twee minuten zonder hulp.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan buur, dan ik.
 - Klaar? Havo: opdracht 4c. Vwo: opdracht 6a.
 
 Thuis maken havo en vwo de huiswerkopdrachten uit de tabel. Die kunnen op papier, dus zonder computer.

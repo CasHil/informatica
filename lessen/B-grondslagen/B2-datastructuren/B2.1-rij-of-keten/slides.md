@@ -289,7 +289,7 @@ clicks: 1
 
 # Welke kies je voor een lijst berichten?
 
-Er zijn 1000 berichten. De nieuwste komt voorin. Je leest de eerste tien.
+Er zijn 1000 berichten. Het nieuwste komt voorin. Je leest de eerste tien.
 
 <Keuze :opties="['Rij: opvragen is één stap', 'Keten: voorin invoegen is twee stappen', 'Allebei even duur', 'Keten: opvragen is één stap']" :goed="1" />
 
@@ -314,6 +314,8 @@ Keten: `kop → Sam → Noor → Daan → Eva → Lars`
 - 1a Index 3 opvragen: rij en keten?
 - 1b Yara voorin: rij en keten?
 - 1c Mo achteraan: rij en keten?
+
+Vwo: maak 1c, 1d en 1e.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
