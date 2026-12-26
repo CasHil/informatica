@@ -1,4 +1,4 @@
-# Lesplan B1.4: Sorteren, waarom en hoe
+# Lesplan B1.4: Sorteren: een lijst op volgorde zetten
 
 Hoe weinig wissels heb je nodig om acht kaartjes op volgorde te leggen? Tweetallen proberen het en vinden zelf een aanpak: zoek steeds de kleinste en wissel hem naar voren. Dat heet selection sort. Daarna rekenen de leerlingen uit wat sorteren kost en wat het oplevert. Aan het eind weten ze wanneer je beter eerst kunt sorteren en wanneer je gewoon meteen gaat zoeken.
 
@@ -10,7 +10,7 @@ Hoe weinig wissels heb je nodig om acht kaartjes op volgorde te leggen? Tweetall
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | B1.3 Binair zoeken |
+| **Vorige les** | B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst |
 | **Volgende les** | B1.5 Twee sorteeralgoritmen vergelijken |
 | **Voorkennis** | binair zoeken werkt alleen op een gesorteerde lijst, en het grootste aantal vergelijkingen vind je door te halveren (B1.3); lineair zoeken kost in het ergste geval n vergelijkingen (B1.2); de drie eisen van een algoritme (B1.1); het kleinste of grootste tot nu toe onthouden (D1.14, het kaartspel); de wisselpuzzel met een hulpvakje (D1.2); `range(start, stop)` (D1.8); `for i in range(len(lijst))` om de index te weten (D1.14); een functie die de lijst zelf verandert en niets teruggeeft, zoals `shuffle` (D1.21) |
 
@@ -18,7 +18,7 @@ Hoe weinig wissels heb je nodig om acht kaartjes op volgorde te leggen? Tweetall
 
 Aan het eind van de les kan de leerling:
 
-1. **beoordelen** wanneer eerst sorteren loont (evalueren): als je vaak in dezelfde lijst zoekt, niet als je één keer zoekt. Je laat het zien door bij een situatie ja of nee te zeggen, met één reden.
+1. **beoordelen** wanneer eerst sorteren de moeite waard is (evalueren): als je vaak in dezelfde lijst zoekt, niet als je één keer zoekt. Je laat het zien door bij een situatie ja of nee te zeggen, met één reden.
 2. sorteren door selectie **uitvoeren** op een rij van hoogstens acht getallen (toepassen). Je laat het zien door na elke ronde de rij op te schrijven.
 3. in de code van `sorteer` **aanwijzen** welke regels twee kaarten wisselen (begrijpen). Je laat het zien door die regels te noemen en te zeggen waarom je een hulpvakje nodig hebt.
 
@@ -36,7 +36,7 @@ De doelen komen pas op slide 5, na het kaartjesspel. Woorden in deze les: plek, 
 | 0:23 | Begeleide inoefening | 9 | Doet ronde 1 voor, laat dan los | Werkblad opdracht 1 |
 | 0:28 | Uitleg: de code | 10 en 11 | De twee functies, regel voor regel | Zegt wat elke regel doet |
 | 0:32 | Controle van begrip | 12 | Wisbordvraag: welke regels wisselen? | Kiest een letter |
-| 0:34 | Uitleg: loont het? | 13 | Vier voorspellingen | Voorspelt per regel |
+| 0:34 | Uitleg: de moeite waard? | 13 | Vier voorspellingen | Voorspelt per regel |
 | 0:37 | Controle van begrip | 14 | Wisbordvraag: welke situatie? | Kiest een letter |
 | 0:39 | Zelfstandig werken | 15 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:46 | Afsluiting | 16 en 17 | Exit-ticket, vooruitblik | Vult het briefje in |
@@ -74,7 +74,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 1. Elk tweetal legt de acht kaartjes in de volgorde van de slide op plek 0 tot en met 7. Regels: alleen twee kaartjes wisselen, de buur turft. Doel: van klein naar groot, met zo weinig mogelijk wissels.
 2. Vier minuten spelen. Wie klaar is, begint opnieuw en probeert het met minder. Helpende vragen: "Welk kaartje hoort op plek 0? Hoe weet je dat zeker?"
-3. Nabespreken: "Wie had er minder dan 10? Minder dan 8?" Het minimum is 7: elke wissel zet hier één kaartje goed, en het laatste ligt vanzelf goed.
+3. Nabespreken: "Wie had er minder dan 10? Minder dan 8?" Het minimum is 7. Vraagt iemand waarom het niet met 6 kan? Volg de kaartjes: 61 hoort op plek 6, daar ligt 85. Die hoort op plek 7, daar ligt 50. Ga zo door en je komt langs alle acht kaartjes terug bij 61: één kring van acht. Een wissel knipt hoogstens één kring in tweeën. Aan het eind is elk kaartje een eigen kring, dus zijn er minstens 7 wissels nodig.
 4. Twee tweetallen vertellen hun aanpak. Vraag door: "Hoe vond je de kleinste?" "Ik zag het." "Een computer ziet het niet in één keer. Hoe moet hij het doen?" Het kaartspel van D1.14: de kleinste tot nu toe.
 5. Slide 4: de zin van de klas. Geef dan de naam: sorteren door selectie, of selection sort.
 
@@ -82,25 +82,13 @@ Heeft een tweetal een andere aanpak (opschuiven, buren ruilen), zeg dan: "Mooi, 
 
 **Slides 10 en 11, 4 minuten.** Loop de code regel voor regel na met de rij van slide 6 en `start` 0, en noem de waarden hardop: "`plek_kleinste` is 0. `lijst[1]` is 29, kleiner dan 35, dus `plek_kleinste` wordt 1." Het antwoord komt uit op 4, net als op slide 6.
 
-| Slide | Regels | Wat je zegt |
-| --- | --- | --- |
-| 10 | 2 | "De kleinste tot nu toe is de eerste van het deel. We onthouden de plek, want we moeten weten waar hij ligt." |
-| 10 | 3 | "De rest van het deel, met `range` uit D1.8." |
-| 10 | 4 en 5 | "Kleiner dan wat ik heb? Dan onthoud ik deze plek. Het kaartspel van D1.14." |
-| 11 | 2 | "Eén ronde per plek, behalve de laatste." |
-| 11 | 3 | "Zoek de kleinste in het ongesorteerde deel." |
-| 11 | 4 tot en met 6 | "De wisselpuzzel uit D1.2, met een hulpvakje." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "`sorteer` geeft niets terug. Hij verandert de lijst zelf, net als `shuffle`." Vraagt iemand wat er gebeurt als de kleinste al vooraan ligt: dan wisselt de code de kaart met zichzelf, en er verandert niets.
 
 **Slide 13, 3 minuten.** Een lijst van 1000 getallen. Laat per regel eerst voorspellen.
 
-| Klik | Regel | Uitkomst | Wat je zegt |
-| --- | --- | --- | --- |
-| 1 | 1 keer lineair zoeken | 1000 | "Met pech: alle 1000." |
-| 2 | sorteren, alleen ronde 1 | 999 | "Dat is al evenveel als één keer zoeken, en er komen nog 998 rondes. Zoek je één keer, dan sorteer je niet." |
-| 3 | 1000 keer lineair zoeken | 1 000 000 | "Duizend keer 1000." |
-| 4 | 1000 keer binair zoeken | 10 000 | "Plus één keer sorteren, ongeveer een half miljoen. Samen ruim een half miljoen tegen een miljoen." |
+De zinnen per klik staan in de notities.
 
 Een leerling legt na klik 2 uit waarom ronde 1 al evenveel kost als één keer lineair zoeken. Hoe je alle vergelijkingen van sorteren telt, komt in B1.5.
 
@@ -114,15 +102,7 @@ Een leerling legt na klik 2 uit waarom ronde 1 al evenveel kost als één keer l
 2. "Wat is daar de kleinste?"
 3. "Met welke plek wissel ik?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ronde 1. Het ongesorteerde deel is alles. De kleinste zie ik niet in één keer, dus ik doe wat de computer doet. De kleinste tot nu toe is 35, op plek 0." |
-| 2 tot 6 | "29 is kleiner: 29, plek 1. 42 niet. 18 wel: plek 3. 7 wel: plek 4. 13 niet. De kleinste is 7, op plek 4." |
-| 7 | "Ik wissel met plek 0. 7 gaat naar voren, 35 naar plek 4. Plek 0 is klaar en verandert nooit meer." |
-| 8 en 9 | "Ronde 2 begint op plek 1. De kleinste is 13, op plek 5. Wissel met plek 1." |
-| 10 tot 13 | "Ronde 3: 18 naar plek 2. Ronde 4: 29 naar plek 3." |
-| 14 en 15 | "Ronde 5: de kleinste van 35 en 42 is 35. Die ligt al goed, dus geen wissel." |
-| 16 | "De laatste kaart is vanzelf de grootste. Zes kaarten, vijf rondes." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 8 zegt de klas de kleinste voordat je klikt. Na klik 16 legt een leerling uit waarom de laatste kaart vanzelf goed ligt: daarom zijn het n − 1 rondes.
 
@@ -158,26 +138,28 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 7 minuten.** Begin pas als moment 3 en 5 goed gingen. Alles gaat op papier.
 
-De slide noemt de route: havo maakt opdracht 2a en 5, vwo opdracht 3 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
+De slide noemt de route: havo maakt opdracht 2a en 5, vwo opdracht 3a, 3b en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Zes getallen sorteren | samen | samen |
 | 2 | vastzetting | Nog een rij; een rij die al gesorteerd is | 2a in de les; 2b en 2c huiswerk | 2b en 2c huiswerk |
-| 3 | verdieping | De code sporen en aanpassen | huiswerk | in de les |
+| 3 | verdieping | De code sporen en aanpassen | huiswerk | 3a en 3b in de les; 3c huiswerk |
 | 4 | synthese | De functies typen en testen | extra | huiswerk (computer) |
-| 5 | verdieping | Loont sorteren? Vier situaties | in de les | huiswerk |
+| 5 | verdieping | Is sorteren de moeite waard? Vier situaties | in de les | huiswerk |
 | 6 | verdieping | Wat na elke ronde waar blijft; hoogstens n − 1 wissels | niet | in de les |
-| 7 | synthese | Namen sorteren, van groot naar klein | extra | extra |
+| 7 | synthese | Namen sorteren; kan het met minder wissels? | extra | extra |
 
-Huiswerk: havo opdracht 2b, 2c en 3 (ongeveer 12 minuten), vwo opdracht 2b, 2c, 4 en 5 (ongeveer 20 minuten). Wie bij moment 3 of 5 fout had, maakt eerst met jou opdracht 1 af. Let op twee fouten: wisselen met plek 0 in plaats van met het begin van het ongesorteerde deel, en kaarten die verdwijnen. Vraag dan: "Tel je kaarten: zijn het er nog zes?"
+Huiswerk: havo opdracht 2b, 2c en 3 (ongeveer 12 minuten), vwo opdracht 2b, 2c, 3c, 4 en 5 (ongeveer 20 minuten). Zonder computer thuis: vul bij 4 alleen de kolom "verwacht" in.
+
+Wie bij moment 3 of 5 fout had, maakt eerst met jou opdracht 1 af. Let op twee fouten: wisselen met plek 0 in plaats van met het begin van het ongesorteerde deel, en kaarten die verdwijnen. Vraag dan: "Tel je kaarten: zijn het er nog zes?"
 
 ## Afsluiting (exit-ticket)
 
 **Slide 16, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Sorteer `6 4 1 7 3` door selectie. Wat is de rij na ronde 1 en na ronde 2? (doel 2, antwoord: `1 4 6 7 3` en `1 3 6 7 4`)
-2. Een app zoekt elke seconde in dezelfde lijst van een miljoen namen. Waarom loont het om die lijst één keer te sorteren? (doel 1, antwoord: daarna kan de app binair zoeken, zo'n 20 vergelijkingen in plaats van een miljoen)
+2. Een app zoekt elke seconde in dezelfde lijst van een miljoen namen. Waarom is het de moeite waard om die lijst één keer te sorteren? (doel 1, antwoord: daarna kan de app binair zoeken, zo'n 20 vergelijkingen in plaats van een miljoen)
 3. Wat snap je nog niet helemaal?
 
 Doel 3 zag je bij moment 4. Na de les: vraag 1 goed … %, `1 6 4 7 3` … %, `1 3 4 6 7` … %. Vraag 2 noemt binair zoeken … %. Heeft minder dan 80% vraag 1 goed, neem dan aan het begin van B1.5 extra tijd voor de vraag over ronde 1.
@@ -207,7 +189,7 @@ Doel 3 zag je bij moment 4. Na de les: vraag 1 goed … %, `1 6 4 7 3` … %, `1
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Per tweetal acht kaartjes: 61, 18, 4, 37, 12, 29, 85 en 50. Ze staan onderaan het werkblad; knip ze vooraf uit, want knippen in de les kost te veel tijd.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per tweetal acht kaartjes: 61, 18, 4, 37, 12, 29, 85 en 50. Ze staan op de laatste bladzijde van het werkblad: print die één keer per tweetal en knip hem vooraf.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Geen computers in de les. Opdracht 4 (vwo) is huiswerk op de computer, met Python (bijvoorbeeld Thonny).
 - Unplugged, als alternatief voor het kaartjesspel: [Sorteren met kaarten](https://www.informaticaunplugged.nl/de-werkvormen/sorteren-met-kaarten/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-SA 4.0, ongeveer 25 minuten). Haal de bestanden van hun site.

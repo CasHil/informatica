@@ -1,4 +1,4 @@
-# Antwoorden B1.4: Sorteren, waarom en hoe
+# Antwoorden B1.4: Sorteren: een lijst op volgorde zetten
 
 ## Sorteer de kaartjes
 
@@ -14,7 +14,7 @@ Beginvolgorde 61, 18, 4, 37, 12, 29, 85, 50. Het kan met **7 wissels**, en niet 
 | 6 | 50 (plek 7) | 5 en 7 | 4 12 18 29 37 50 85 61 |
 | 7 | 61 (plek 7) | 6 en 7 | 4 12 18 29 37 50 61 85 |
 
-Voor de docent: in deze beginvolgorde zet elke wissel precies één kaartje goed (de kaartjes vormen één cyclus van acht). Daarom is 7 het minimum.
+Vraagt iemand waarom het niet met 6 kan? Volg de kaartjes: 61 hoort op plek 6, daar ligt 85. Die hoort op plek 7, daar ligt 50. Ga zo door en je komt langs alle acht kaartjes terug bij 61: één kring van acht. Een wissel knipt hoogstens één kring in tweeën. Aan het eind is elk kaartje een eigen kring, dus zijn er minstens 7 wissels nodig.
 
 ## Opdracht 1
 
@@ -92,7 +92,7 @@ Veelgemaakte fout: `print(sorteer(getallen))`. Dat print `None`, want `sorteer` 
 
 **d.** (T2) Nee. Voor optellen maakt de volgorde niets uit.
 
-Bij b: 200 000 halveren tot 1 gaat 18 keer (2¹⁷ = 131 072 is kleiner dan 200 000, 2¹⁸ = 262 144 groter). Een antwoord als "een stuk of twintig" is goed.
+Bij b: het rijtje 200 000, 100 000, …, 3, 1 telt 18 getallen, dus hoogstens 18 vergelijkingen. Een antwoord als "een stuk of twintig" is goed.
 
 ## Opdracht 6
 
@@ -108,7 +108,7 @@ Bij b: 200 000 halveren tot 1 gaat 18 keer (2¹⁷ = 131 072 is kleiner dan 200 
 
 **a.** (T2) `["Daan", "Noor", "Sam", "Yara"]`. Python kan teksten vergelijken met `<`: in alfabetische volgorde, teken voor teken. Let op: hoofdletters komen voor kleine letters, dus `"yara"` zou achter `"Yara"` en ook achter `"Sam"` komen.
 
-**b.** (T2) In `plek_van_kleinste`, regel 4: `<` wordt `>` (zie opdracht 3b). Netter is het om ook de naam aan te passen (`plek_van_grootste`).
+**b.** (I) Bijvoorbeeld `2 1 1`. Sorteren door selectie doet twee wissels: eerst `1 2 1`, dan `1 1 2`. Met één wissel kan het ook: wissel plek 0 met plek 2.
 
 ## Exit-ticket
 
