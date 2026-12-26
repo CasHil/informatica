@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je leest gegevens uit drie soorten bestanden en kiest wat past.
+
 De bestanden `leerlingen.csv`, `leerlingen.json`, `leerlingen.xml`, `cijfers.csv`, `cijfers.json` en `cijfers.xml` krijg je van je docent. Ze komen uit de schooldatabase van de vorige lessen. Op papier gebruik je de fragmenten hieronder.
 
 ## Opdracht 1: dezelfde gegevens, drie bestanden
@@ -92,6 +94,8 @@ Bestand 3:
 .......................................................................................................
 
 ## Opdracht 2: lezen met Python
+
+> `csv.DictReader` maakt van elke regel een dictionary. De eerste regel van het bestand geeft de sleutels. `json.load` leest het hele bestand in één keer.
 
 **a.** Lees `leerlingen.csv` met `csv.DictReader`. Maak het programma af zodat het de voornaam van elke leerling print.
 
@@ -192,7 +196,7 @@ for leerling in boom.getroot():
 
 ........................................................................................................
 
-**b.** Fenna heeft geen cijfers. Wat print het programma bij haar? ........
+**b.** Fenna heeft geen cijfers. Schrijf op wat het programma bij haar print: ........
 
 Een spreadsheet met Nederlandse instellingen maakt van de komma een puntkomma, omdat de komma al het decimaalteken is:
 
@@ -211,13 +215,19 @@ leerling_id;voornaam;klas;woonplaats
 
 **e.** Schrijf op de computer een programma dat `leerlingen.csv` leest en het resultaat met `json.dump(lijst, bestand, indent=2, ensure_ascii=False)` naar `leerlingen_uit.json` schrijft. Open het bestand met `"w"`.
 
-**f.** Wat is er in `leerlingen_uit.json` veranderd aan `leerling_id`, vergeleken met `leerlingen.json`? Waarom?
+**f.** Vergelijk `leerling_id` in `leerlingen_uit.json` en `leerlingen.json`. Schrijf op wat anders is en waarom.
+
+........................................................................................................
+
+Heb je thuis geen computer? Schrijf 4d of 5e dan op papier.
 
 ## Opdracht 6: van CSV naar JSON (extra)
 
 Je maakt van `cijfers.csv` een JSON-bestand zoals `cijfers.json`: per leerling een lijst cijfers. Daarvoor heb je een dictionary nodig die per `leerling_id` een lijst bijhoudt.
 
-**a.** Schrijf op papier op hoe de dictionary eruitziet na de eerste drie cijfers uit `cijfers.csv`.
+**a.** Schrijf op papier hoe de dictionary eruitziet na de eerste drie cijfers. Het zijn drie cijfers van leerling 1: Wiskunde 6.5, Engels 7.0 en Informatica 8.0.
+
+........................................................................................................
 
 **b.** Schrijf het programma.
 
@@ -233,3 +243,20 @@ Je maakt van `cijfers.csv` een JSON-bestand zoals `cijfers.json`: per leerling e
 | Lotte | 4V | 3 |
 | Ravi | 4H | 3 |
 | Fenna | 4V | 0 |
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Bij e: kijk in bestand 2 en 3 hoe de stukken in elkaar staan.
+- **Opdracht 1, hint 2.** Bij bestand 1 staan de namen van de kolommen boven. Waar kan het vak staan?
+- **Opdracht 2, hint 1.** `rij` is een dictionary. Welke sleutel heb je nodig?
+- **Opdracht 2, hint 2.** Bij b begin je met `leerlingen[1]`. Welke sleutel geeft de lijst?
+- **Opdracht 3, hint 1.** Heeft elke rij dezelfde kolommen, of zit er een lijst in?
+- **Opdracht 3, hint 2.** Vraag daarna: wie leest het bestand, en moet het klein zijn?
+- **Opdracht 4, hint 1.** Bij a: welke leerlingen komen door de `if`? Kijk in de tabel onderaan.
+- **Opdracht 4, hint 2.** Bij b en c: is `rij["leerling_id"]` tekst of een getal?
+- **Opdracht 5, hint 1.** Bij a: de lus begint bij de eerste leerling in het bestand. Wat telt `len`?
+- **Opdracht 5, hint 2.** Bij c: waar knipt `DictReader` een regel, als je niets zegt?
+- **Opdracht 6, hint 1.** De sleutel is `leerling_id`. De waarde is een lijst.
+- **Opdracht 6, hint 2.** Bestaat de sleutel nog niet, maak dan eerst een lege lijst. Gebruik daarna `append`.
