@@ -12,7 +12,7 @@ Drie spelers in een spel, elk in een eigen dictionary, en bij Yara zit een tikfo
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.25 Eigen programma 4: afronden en presenteren |
 | **Volgende les** | D1.27 Objecten laten samenwerken |
-| **Voorkennis** | een dictionary per ding, met sleutels als eigenschappen, en een waarde veranderen met een toekenning (D1.16, D1.17); `KeyError` (D1.16); functies met parameters en `return` (D1.11); het kader met tijdelijke vakjes van een functie en de bladwijzer bij de aanroep (D1.12); het naamkaartje: twee namen kunnen aan hetzelfde ding hangen, en een functie kan via zijn parameter de inhoud van een lijst of dictionary veranderen (vwo-opdracht 5 van D1.13 en D1.14, opdracht 6 van D1.17); het woord methode en de punt (`scores.append(12)`, `naam.lower()`; D1.13, D1.15) |
+| **Voorkennis** | een dictionary per ding, met sleutels als eigenschappen, en een waarde veranderen met een toekenning (D1.16, D1.17); `KeyError` (D1.16); functies met parameters en `return` (D1.11); het kader met tijdelijke vakjes van een functie en de bladwijzer bij de aanroep (D1.12); het naamkaartje: twee namen kunnen aan hetzelfde ding hangen, en een functie kan via zijn parameter de inhoud van een lijst of dictionary veranderen (vwo-opdracht 6 van D1.13, vwo-opdracht 5 van D1.14, opdracht 6 van D1.17); het woord methode en de punt (`scores.append(12)`, `naam.lower()`; D1.13, D1.15) |
 
 ## Leerdoelen
 
@@ -61,7 +61,7 @@ print(noor["levens"])
 ```
 
 - Goed: B (2). De parameter `speler` is een tweede naamkaartje aan de dictionary van `noor`.
-- A (3): denkt dat de functie een kopie krijgt. Een toekenning aan een sleutel op de kaart verandert buiten wel iets (opdracht 5 van D1.13, opdracht 6 van D1.17).
+- A (3): denkt dat de functie een kopie krijgt. Een toekenning aan een sleutel op de kaart verandert buiten wel iets (opdracht 6 van D1.13, opdracht 6 van D1.17).
 - C (1): telt twee keer af.
 - D (een foutmelding): denkt dat een functie de dictionary van het hoofdprogramma niet kan gebruiken.
 
@@ -128,13 +128,7 @@ Na moment 4 zeg je de regel: "Elke keer dat je de klasse aanroept, komt er een n
 2. 2b in tweetallen: `genees(self, aantal)`. Help met een vraag ("Welke parameter staat altijd vooraan? Van welke speler zijn de levens?"), niet met het antwoord. Eén tweetal leest voor. Wijs aan: self vooraan, de eigen parameter erachter, en bij `noor.genees(5)` geef je alleen de 5 mee.
 3. 2c alleen, daarna de eerste regel van de uitvoer op het wisbordje (moment 5).
 
-Wat een fout antwoord betekent:
-
-- Moment 1: haalt mal (`class Speler`) en kaart (`noor`) door elkaar.
-- Moment 2: B telt de parameters van `__init__` (self vult Python zelf in); C roept de maker zelf aan (je roept de klasse aan); D ziet een object nog als dictionary.
-- Moment 3: A haalt mal en kaart door elkaar; B leest de aanroep niet ("Wie staat er voor de punt?"); D denkt dat lege haakjes betekenen dat er niets meegaat.
-- Moment 4: A denkt dat dezelfde waarde hetzelfde object betekent; B denkt dat een naam maar één keer mag; C haalt een attribuut lezen en een methode zonder `return` door elkaar.
-- Moment 5: `6 3` vergeet dat `daan.raak()` een andere kaart raakt; `5 2` leest `genees` als toekenning; `4 2` is de 5 kwijt.
+Wat een fout antwoord betekent, staat in de notities.
 
 ## Zelfstandig werken
 

@@ -219,7 +219,7 @@ De regel "nooit onder 0" staat nu op één plek. Iedereen die `raak` aanroept, h
 
 ## Opdracht 7
 
-(T2)
+**a.** (T2)
 
 ```python
 class Speler:

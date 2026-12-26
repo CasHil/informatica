@@ -9,7 +9,7 @@ layout: cover
 
 # Klassen en objecten
 
-Eén tikfout bij drie spelers. Wie merkt hem?
+Wat hebben alle spelers in een spel gemeen?
 
 <!--
 VOORAF. Les D1.26, alleen vwo. Vorige les: het practicum (D1.25). Volgende les: objecten laten samenwerken (D1.27).
@@ -215,7 +215,7 @@ Klik 3: ik geef één waarde mee en er zijn twee parameters. self vult Python ze
 Voor klik 7: "Wat komt er nu bij?" Eerst voorspellen, dan klikken. Waar de klas op let: aan welke kaart hangt self? Na klik 8 verklaart een leerling waarom daan een eigen kaart krijgt.
 Na klik 6: __init__ geeft niets terug. Python maakt de kaart en geeft hem zelf af.
 Woorden: de kaart is een object, een regel op de kaart een attribuut.
-CONTROLE 1 (wisbordje): "Is Speler een klasse of een object? En noor?" Goed: Speler is een klasse (de mal), noor is een object (een kaart).
+CONTROLE 1 (wisbordje): "Is Speler een klasse of een object? En noor?" Goed: Speler is een klasse (de mal), noor is een object (een kaart). Wie ze omdraait, haalt mal en kaart door elkaar.
 -->
 
 ---
@@ -346,7 +346,7 @@ BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Ik doe, wij doen, jij doet.
 2b in tweetallen: genees(self, aantal). Eén tweetal leest voor. self vooraan, de eigen parameter erachter. Bij noor.genees(5) geef je alleen de 5 mee.
 Na 2b: "En als ik levens = levens + aantal schrijf, zonder self.?" Een foutmelding: levens is dan een gewoon vakje van de methode, en dat is nog leeg.
 2c alleen. Dan klikken: de eerste regel van de uitvoer op het wisbordje. Goed: 6 2.
-Wie 6 3 schrijft, vergeet dat daan.raak() een andere kaart raakt. Wie 5 2 schrijft, leest genees als een toekenning.
+Wie 6 3 schrijft, vergeet dat daan.raak() een andere kaart raakt. Wie 5 2 schrijft, leest genees als een toekenning. Wie 4 2 schrijft, is de 5 kwijt.
 Minder dan 80% goed: 2c samen op het bord met twee kaarten, zelfstandig werken inkorten.
 -->
 

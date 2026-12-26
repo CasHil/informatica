@@ -284,7 +284,7 @@ print(noor.levens)
 
 ## Opdracht 7: geef een speler een rugzak (extra)
 
-Schrijf een klasse `Speler` waarin elk object een attribuut `rugzak` heeft dat begint als lege lijst. De methode `pak(voorwerp)` zet een voorwerp (een tekst) in de rugzak. De methode `toon` print de naam, het aantal voorwerpen en daaronder elk voorwerp op een eigen regel.
+**a.** Schrijf een klasse `Speler` waarin elk object een attribuut `rugzak` heeft dat begint als lege lijst. De methode `pak(voorwerp)` zet een voorwerp (een tekst) in de rugzak. De methode `toon` print de naam, het aantal voorwerpen en daaronder elk voorwerp op een eigen regel.
 
 Maak twee spelers. Geef de ene een touw en een lamp. Laat zien dat de rugzak van de andere leeg blijft.
 
@@ -296,7 +296,7 @@ Maak twee spelers. Geef de ene een touw en een lamp. Laat zien dat de rugzak van
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Vergelijk regel 7, 8 en 9 letter voor letter.
+- **Opdracht 1, hint 1.** Bij b: bij welke speler stopt Python? Zoek op waar die speler is gemaakt.
 - **Opdracht 1, hint 2.** Bij c: in de functie staan de sleutels maar één keer. Alleen de naam krijg je mee.
 - **Opdracht 2, hint 1.** Kijk naar `raak`. Wat staat vooraan tussen de haakjes, en wat staat voor `levens`?
 - **Opdracht 2, hint 2.** Bij c: teken twee kaarten met `levens 3`. Pas na elke regel alleen de juiste kaart aan.
