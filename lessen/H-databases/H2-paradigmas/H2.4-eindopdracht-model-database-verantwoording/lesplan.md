@@ -53,7 +53,7 @@ Waarom dit ertoe doet: een opdrachtgever wil niet alleen een database, maar ook 
 
 Een eindopdrachtles wijkt af van de gewone lesopbouw: 22 minuten instructie met drie controles, 24 minuten werken en 4 minuten exit-ticket. Het langste stuk uitleg achter elkaar is slide 7 tot en met 10: 8 minuten, onderbroken doordat de klas bij slide 9 en 10 meedoet.
 
-> **Loopt de les uit?** Sla controle 4 (slide 13) over en doe bij het voordoen alleen de eis en de prijs. Je wint zo 2 minuten: het werken wordt dan twee keer 13 minuten. Sla mijlpaal 1, de beoordeling en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla controle 4 (slide 13) over en doe bij het voordoen alleen de eis en de prijs. Je wint zo 2 minuten, en het werken blijft twee keer 12 minuten. Sla mijlpaal 1, de beoordeling en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -78,28 +78,19 @@ Er komt geen nieuwe SQL bij, wel één nieuw idee: de afweging in vier delen.
 
 Vraagt iemand naar andere databasesoorten, zeg dan: "Die mag je noemen als je ze kunt beschrijven, maar ze tellen niet mee voor het minimum." Wie `ALTER TABLE`, views of triggers wil gebruiken, mag dat als hij elke regel kan uitleggen.
 
-**Slide 3, 2 minuten, werkblad opdracht 1a.** Lees beide uitleggen voor. Iedereen schrijft A of B op het wisbordje. Vraag twee leerlingen: "Wat doet B wat A niet doet?" Schrijf hun woorden op het bord, zonder een naam te geven.
+**Slide 3, 2 minuten.** Lees beide uitleggen voor. Iedereen schrijft A of B op het wisbordje. Vraag twee leerlingen: "Wat doet B wat A niet doet?" Schrijf hun woorden op het bord, zonder een naam te geven.
 
-**Slide 4, 3 minuten, werkblad opdracht 1b.** Vraag voor elke klik: "Welke zin zegt wat het café nodig heeft?" Een leerling wijst aan, dan klik je: eis, voordeel, prijs, keuze. Helpende vragen: "Staat dit in de situatie of in het paradigma?" en "Kan B ook kiezen voor documenten?" (ja, met een andere eis).
+**Slide 4, 3 minuten.** Vraag voor elke klik: "Welke zin zegt wat het café nodig heeft?" Een leerling wijst aan, dan klik je: eis, voordeel, prijs, keuze. Helpende vragen: "Staat dit in de situatie of in het paradigma?" en "Kan B ook kiezen voor documenten?" (ja, met een andere eis).
 
-**Slide 5, 1 minuut.** Noem nu pas het woord afweging. Zeg: "Dit vraagt de eindterm: een paradigma beschrijven én afwegen. Zonder prijs is het reclame."
+**Slide 5, 1 minuut.** Noem nu pas het woord afweging. Zeg: "Dit vraagt de eindterm: een paradigma beschrijven én afwegen. Zonder prijs is het geen afweging."
 
 **Slide 7 tot en met 9, 4 minuten.** De opdracht, de vier mijlpalen en de beoordeling. Zeg de inleverdatum en of een AI-hulp mag. Lees de niveaus niet voor, maar noem één ding: de afweging telt even zwaar als de database.
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 4 minuten.** Een afweging voor een graaf in het repaircafé. Eén klik per gedachte:
+**Slide 10, 4 minuten.** Een afweging voor een graaf in het repaircafé. De zinnen per klik staan in de notities. Leg de link met H2.2 (welke database past): de eis komt uit vraag 1 en 2, de prijs uit vraag 2 en 3.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik begin niet bij het paradigma, maar bij wat het café wil. Stel dat het wil weten welke bezoekers elkaar kennen via dezelfde vrijwilliger. Dat is mijn eis." |
-| 2 | "Het voordeel van een graaf voor deze eis: bezoeker, vrijwilliger, bezoeker is twee lijnen volgen. In tabellen waren het twee `JOIN`s en een vergelijking." |
-| 3 | "Nu de prijs, het deel dat je moet durven schrijven. Tellen per vrijwilliger en per ruimte wordt lastiger, en de regels van vorige les ook. Ik schrijf 'meestal', want het hangt van het systeem af." |
-| 4 | "De keuze volgt uit de rest. Ik zeg erbij wanneer ik anders zou kiezen: als 'wie kent wie' de hoofdvraag wordt." |
-
-Leg de link met H2.2: de eis komt uit vraag 1 en 2, de prijs uit vraag 2 en 3. Sluit af met: "Wie met de keuze begint, schrijft naar het antwoord toe."
-
-**Slide 11, wij doen en controle 2 (2 minuten van de 4 voor controle 2 tot en met 4).** Slide 12 en 13 krijgen elk 1 minuut. Voordat de klas de prijs kiest, schrijft ze samen op het wisbordje de eis van een afweging voor tabellen in het repaircafé. Hulp is een vraag: "Staat dit in de situatie of in het paradigma?" Goed: een zin uit de situatie, zoals "Het café telt per vrijwilliger".
+**Slides 11 tot en met 13, 4 minuten.** Slide 11 krijgt 2 minuten, slide 12 en 13 elk 1. Voordat de klas de prijs kiest, schrijft ze samen op het wisbordje de eis van een afweging voor tabellen in het repaircafé. Hulp is een vraag: "Staat dit in de situatie of in het paradigma?" Goed: een zin uit de situatie, zoals "Het café telt per vrijwilliger".
 
 ## Begeleide inoefening en controle van begrip
 
@@ -151,7 +142,7 @@ De eindopdracht is het zelfstandig werken: 24 minuten in de les, de rest thuis. 
 | 3 | Het model omzetten in tabellen | als er tijd over is | | |
 | 4 | `tabellen.sql` met rijen | de eerste twee tabellen | 20 minuten | 30 minuten, met `CHECK` en een vierde tabel |
 | 5 | Vragen en foute rijen | | 15 minuten | 20 minuten |
-| 6 | Verantwoording | | 25 minuten, één paradigma | 35 minuten, twee |
+| 6 | Verantwoording, met vooraf opdracht 1 en 2 | | 25 minuten, één paradigma | 35 minuten, twee |
 | 7 | Inleverlijst en logboek | | 5 minuten | 5 minuten |
 
 Veel leerlingen halen in de les één tabel, niet twee. Dat is goed: twee tabellen is het doel, geen eis.
@@ -196,6 +187,7 @@ Na de les: vraag 1 goed … %, een tabel met alleen eigen gegevens … %. Vraag 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de regels, de planning, de zeven stappen, de beoordeling en de bijlage met vier situaties.
+- Deel het werkblad uit bij slide 7, niet eerder: het noemt de vier delen al.
 - Slide 4 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Per leerling een computer met Python 3.11 of nieuwer en `bouw.py` van H2.3. Het databasebestand heet daarin `cafe.db`; dat maakt voor het werk niet uit.
 - De meldingen komen uit SQLite 3.55; oudere versies kunnen andere woorden gebruiken.

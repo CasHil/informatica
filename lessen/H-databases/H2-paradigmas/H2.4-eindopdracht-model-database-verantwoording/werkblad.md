@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Inleveren uiterlijk: ..............
 
+**Dit leer je.** Je ontwerpt en bouwt zelf een database en legt uit waarom je hem zo maakt.
+
 Je maakt in je eentje een database voor een situatie naar keuze. Daarbij schrijf je een verantwoording waarin je tabellen afweegt tegen een ander paradigma. Je werkt met `bouw.py` van het practicum met het repaircafé, en je zet de tabellen en de rijen samen in `tabellen.sql`.
 
 ## De regels over eigen werk
@@ -16,12 +18,14 @@ Schrijf bij elke mijlpaal op welke dag je hem af wilt hebben. Alleen mijlpaal 1 
 
 | Mijlpaal | Wat | Bewijs | Af op | Afgetekend door |
 | --- | --- | --- | --- | --- |
-| 1 | Het model | tekening, paden van de vragen | | docent |
-| 2 | De database draait | uitvoer van `nieuw`, `@tabellen.sql`, `tabellen` | | jezelf |
-| 3 | Vragen en foute rijen | uitvoer van drie vragen, twee foute rijen met melding | | jezelf |
-| 4 | De verantwoording | stap 6 ingevuld | | jezelf |
+| 1 | Het model (stap 1 en 2) | tekening, paden van de vragen | | docent |
+| 2 | De database draait (stap 3 en 4) | uitvoer van `nieuw`, `@tabellen.sql`, `tabellen` | | jezelf |
+| 3 | Vragen en foute rijen (stap 5) | uitvoer van drie vragen, twee foute rijen met melding | | jezelf |
+| 4 | De verantwoording (stap 6) | stap 6 ingevuld | | jezelf |
 
 ## Opdracht 1: vergelijk twee uitleggen
+
+Doe opdracht 1 en 2 vlak voor stap 6. Ze helpen je bij je eigen afweging.
 
 **A.** "Ik kies een relationele database, want dat is het makkelijkst. Een documentdatabase is slechter."
 
@@ -90,7 +94,7 @@ Afgetekend door de docent: ............
 
 ## Stap 4: bouw de database (mijlpaal 2)
 
-**a.** Schrijf `tabellen.sql`, met de tabellen en de rijen. Dit moet erin staan:
+**a.** Schrijf `tabellen.sql`, met de tabellen en de rijen, en sla het op in de map van `bouw.py`. Dit moet erin staan:
 
 | | Havo | Vwo |
 | --- | --- | --- |
@@ -151,6 +155,10 @@ Schrijf één rij van je database als document, of als een paar knopen met lijne
 
 .........................................................................................................
 
+**6. (extra)** Bestaat er een vraag over je situatie die geen enkele `SELECT` op je database kan beantwoorden? Schrijf er een op. Zeg wat je aan het model moet toevoegen.
+
+.........................................................................................................
+
 ## Stap 7: controleer wat je inlevert
 
 | | Klopt |
@@ -187,6 +195,24 @@ Cijfer: punten per onderdeel is weging maal niveau gedeeld door 3. Cijfer is 1 p
 1. Welke tabel is jouw tussentabel, en waarom?
 2. Schrijf de eis van je afweging.
 3. Welk onderdeel van de beoordeling is nu je zwakste, en wat doe je thuis?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Lees uitleg B zin voor zin. Wat vertelt elke zin je?
+- **Opdracht 2, hint 1.** Begin niet bij documenten, maar bij iets wat het café vaak wil weten.
+- **Opdracht 2, hint 2.** Bij de prijs: de naam van een vrijwilliger verandert. Op hoeveel plekken staat die?
+- **Stap 1, hint 1.** Weet je niet wat je moet kiezen? Kijk welke situatie op het repaircafé lijkt.
+- **Stap 2, hint 1.** Onderstreep in je situatie de dingen waarvan iets wordt bewaard.
+- **Stap 2, hint 2.** Bij elke lijn: hoeveel van het ene horen bij één van het andere? Kijk daarna andersom.
+- **Stap 2, hint 3.** Zoek twee dingen die allebei vaak bij elkaar horen. Daartussen komt een tabel.
+- **Stap 3, hint 1.** Elk kader wordt een tabel. Aan welke kant van de lijn staat de N?
+- **Stap 4, hint 1.** Krijg je een foutmelding? Lees hem hardop. Welke tabel of kolom noemt hij?
+- **Stap 4, hint 2.** Maak eerst één tabel die werkt. Voeg daarna pas de volgende toe.
+- **Stap 5, hint 1.** Schrijf eerst het pad op. De tabel met de verwijzingen komt achter `FROM`.
+- **Stap 5, hint 2.** Bij een foute rij: maak iets leeg, of verwijs naar iets wat niet bestaat.
+- **Stap 6, hint 1.** Gebruik de vier delen uit opdracht 1: eerst wat jouw situatie nodig heeft.
 
 &nbsp;
 

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema H Databases, subdomein H2 Databaseparadig
 layout: cover
 ---
 
-# Eindopdracht databases
+# Eindopdracht: je eigen database
 
-Model, database en verantwoording
+Bouwen is stap één. Kun je ook uitleggen waarom zo?
 
 <!--
 Les H2.4, de eindopdracht van H1 en H2. Vorige les: H2.3 (practicum, repaircafé). Volgende les: H3.1 (linked data).
@@ -42,8 +42,10 @@ Ik zeg: "Vorige les bouwde je het café. Vandaag moet je ook kunnen uitleggen wa
 
 **B.** "Het café legt van elke reparatie dezelfde zes gegevens vast en telt per vrijwilliger. Dat past op vaste kolommen. Wil het later foto's per reparatie, dan past dat slecht. Daarom tabellen, en foto's naast de tabellen."
 
+Schrijf A of B op.
+
 <!--
-ONTDEKKEN (0:03 tot 0:05). CONTROLE 1: A of B, zonder norm. Werkblad opdracht 1.
+ONTDEKKEN (0:03 tot 0:05). CONTROLE 1: A of B, zonder norm. Alleen wisbordjes: het werkblad deel ik pas uit bij slide 7.
 Ik lees beide voor. Iedereen schrijft A of B op het wisbordje en steekt dat omhoog. Ik verwacht dat bijna iedereen B kiest. Ik vraag twee leerlingen: "Wat doet B wat A niet doet?" Ze zeggen het eerst in eigen woorden en ik schrijf hun woorden op het bord. Ik noem nog geen naam voor wat B doet.
 Dan zeg ik: "Zoek in B de zinnen. Welke zin zegt wat het café nodig heeft? Welke zegt wat goed gaat? Welke zegt wat het kost?" Dat zien we op de volgende slide.
 -->
@@ -79,7 +81,7 @@ layout: statement
 
 # Een afweging heeft vier delen
 
-Eis, voordeel, prijs en keuze. Zonder prijs is het reclame.
+Eis, voordeel, prijs en keuze. Zonder prijs is het geen afweging.
 
 <!--
 ONTDEKKEN, de naam (0:08 tot 0:09). De afweging: een eis uit de situatie, het voordeel van een paradigma, de prijs ervan, en de keuze die daaruit volgt.
@@ -95,9 +97,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitwerken: situatie, model en tabellen
-- Aanwijzen: de vier delen van een afweging
-- Bepalen: het niveau van een tekst
+- Een situatie uitwerken tot model en tabellen
+- De vier delen van een afweging aanwijzen
+- Het niveau van een tekst bepalen
 
 </Stagger>
 
@@ -115,17 +117,17 @@ Doel 1 controleren we bij controle 4 en mijlpaal 1. Doel 2 bij controle 2. Doel 
 - Kies een situatie uit de bijlage
 - Teken het model en bouw de database
 - Beantwoord drie vragen met SELECT
-- Schrijf je verantwoording met afweging
+- Leg uit waarom: je verantwoording
 
 <!--
-DE OPDRACHT (0:10 tot 0:12). Werkblad: de opdracht en de vier situatiekaarten (Padelclub, Dierenopvang, Schoolradio, Boekenruilkast). Een eigen situatie mag, als ik die vóór het einde van de les goedkeur: minstens drie entiteiten, één veel-op-veel verband met een tussentabel, drie vragen.
+DE OPDRACHT (0:10 tot 0:12). Nu deel ik het werkblad uit. Opdracht 1 en 2 doen ze thuis, vlak voor stap 6. Werkblad: de opdracht en de vier situatiekaarten (Padelclub, Dierenopvang, Schoolradio, Boekenruilkast). Een eigen situatie mag, als ik die vóór het einde van de les goedkeur: minstens drie entiteiten, één veel-op-veel verband met een tussentabel, drie vragen.
 De leerlingen werken alleen. Hulp vragen om iets te begrijpen mag altijd. Code van een ander nemen ze niet over en ze moeten elke regel kunnen uitleggen (regel 3 van het werkblad). Hier zeg ik ook of een AI-hulp mag en waarvoor (zie het werkblad, regel 1).
 Inleveren doen ze op de afgesproken dag. Ze leveren in: model, tabellen.sql met rijen, de uitvoer van je vragen en foute rijen, en je verantwoording.
 -->
 
 ---
 
-# Vier stappen, één afgetekend in de les
+# Vier mijlpalen, de eerste wordt nu afgetekend
 
 <script setup lang="ts">
 const stappen = [
@@ -187,6 +189,7 @@ Klik 2: "Nu het voordeel van een graaf, voor deze eis: bezoeker, vrijwilliger, b
 Klik 3: "Nu de prijs. Dit is het deel dat ik moet durven schrijven. Wat wordt moeilijker? Tellen per vrijwilliger en per ruimte, de vragen die het café echt had. En de regels van vorige les: dat zijn de regels van de tabellen. Ik schrijf 'meestal', want het hangt van het systeem af." In H2.2 hoorde dit bij vraag 2 (wat gebeurt het vaakst) en vraag 3 (hoe erg is een tegenspraak).
 Verbinding: ik zet elk deel naast een van de drie vragen van H2.2: de eis bij vraag 1 en 2, de prijs bij vraag 2 en 3.
 Klik 4: "De keuze volgt uit eis, voordeel en prijs. Ik laat zien wanneer ik van mening zou veranderen: als 'wie kent wie' de hoofdvraag wordt."
+Ik sluit af met: "Wie met de keuze begint, schrijft naar het antwoord toe."
 -->
 
 ---
@@ -274,7 +277,7 @@ Wie afgetekend is, begint met stap 3 (het model omzetten in tabellen op papier, 
 <MijlpalenRij :nu="2" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
 
 - Schrijf tabellen.sql met regels
-- Typ nieuw, dan @tabellen.sql
+- Typ in bouw.py: nieuw, @tabellen.sql
 - Typ tabellen en lees de pijlen
 
 <Timer :minuten="12" />
@@ -293,7 +296,7 @@ Wie alles draaiend heeft, begint aan de rijen: minstens drie per basistabel en a
 
 1. Welke tabel is jouw tussentabel, en waarom?
 2. Schrijf de eis van je afweging.
-3. Welk onderdeel is nu je zwakste?
+3. Welk onderdeel is je zwakste, en wat doe je?
 
 <!--
 AFSLUITING (0:46 tot 0:49). Op een briefje, alleen, naam erop, inleveren bij de deur.
@@ -311,6 +314,8 @@ layout: end
 # De eindopdracht is begonnen
 
 Maak mijlpaal 2 tot en met 4 thuis af
+
+Afweging: havo één paradigma, vwo twee.
 
 <!--
 VOORUITBLIK (0:49 tot 0:50). Dit sluit H1 en H2 af: model, database en afweging. Hierna volgt linked data (H3.1), een apart onderwerp. De inleverdatum en de wijze van inleveren staan op het werkblad (door mij ingevuld).

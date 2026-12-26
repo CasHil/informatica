@@ -434,6 +434,8 @@ Foute rij (verwijzing naar een boek of ruiler die er niet is): `INSERT INTO ruil
 
 **De vierde tabel (vwo).** De leerling bedenkt zelf een één-op-veel verband en overlegt het met jou. Voorbeelden: A `locaties`(locatie_id, naam) met `banen.locatie_id`; B `hokken`(hok_id, naam) met `dieren.hok_id`; C `studios`(studio_id, naam) met `uitzendingen.studio_id`; D `kasten`(kast_id, plek) met `ruilen.kast_id`. De verwijzing staat aan de N-kant; het verhaal blijft kloppen en de drie vragen veranderen niet.
 
+**Verantwoording 6 (extra).** (I) Een goed antwoord noemt een vraag over gegevens die nergens staan, en de kolom of tabel die erbij moet. Voorbeeld bij de Padelclub: "Wie speelde er met Sam mee?" Er moet een tussentabel `deelnemers`(reservering_id, speler_id) bij.
+
 ## De afweging: een voorbeeld per situatie
 
 Alleen als maatstaf: de leerling schrijft hem in eigen woorden en met de eigen situatie.
