@@ -178,7 +178,7 @@ Sam doet aan voetbal
 
 **a.** (T2) Na regel 3: `a` 11, `b` 8. Na regel 4: `a` 11, `b` 3. Na regel 5: `a` 8, `b` 3. Op het scherm komt `8 3`.
 
-**b.** (I) Ja, met hele getallen. In `a` staat eerst de som. Som min de oude `b` is de oude `a`. Som min de nieuwe `b` is de oude `b`.
+**b.** (I) Ja, met hele getallen. In `a` staat eerst de som. Som min de oude `b` is de oude `a`. Som min de nieuwe `b` is de oude `b`. Met kommagetallen kan er een klein afrondverschil komen: probeer 0.1 en 0.2.
 
 **c.** (I) `a = a + b` plakt tot `"SamNoor"`. Bij `b = a - b` stopt Python met een `TypeError`: van tekst kun je niets aftrekken.
 

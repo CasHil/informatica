@@ -264,14 +264,13 @@ print(a, b)
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Teken voor elke naam een vakje. Wat zit er na elke regel in?
 - **Opdracht 2, hint 1.** Kijk bij elke regel eerst rechts van de `=`.
 - **Opdracht 2, hint 2.** Na regel 3 zit er 5 in `munten`. Wat krijgt `bonus` dan?
 - **Opdracht 3, hint 1.** Alleen de naam links van `=` verandert.
 - **Opdracht 3, hint 2.** Staan er aanhalingstekens om een woord? Dan is het gewoon tekst.
 - **Opdracht 4, hint 1.** Kijk naar het eerste teken, naar spaties en naar streepjes.
 - **Opdracht 4, hint 2.** Vergelijk bij c de twee namen letter voor letter.
-- **Opdracht 5, hint 1.** Teken de vakjes. Wanneer is de 3 nergens meer te vinden?
+- **Opdracht 5, hint 1.** Teken de vakjes. Streep na elke regel de oude waarde door. Wat houd je over?
 - **Opdracht 5, hint 2.** Begin bij c met `hulp = a`.
 - **Opdracht 6, hint 1.** Werkt het niet? Lees het regelnummer in de melding.
 - **Opdracht 6, hint 2.** Bij c: kies een naam, zet er `=` achter en dan een waarde.

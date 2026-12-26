@@ -136,7 +136,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 9 minuten.** Begin pas als moment 7 goed ging. Anders doe je eerst opdracht 3a klassikaal en vervalt de wisselpuzzel.
 
-De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 4d en 5a tot en met 5d. Wie moment 7 lastig vond, begint met 3a. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6; vwo maakt eerst 5e. Huiswerk: havo 4b en 6 (ongeveer 20 minuten), vwo 4a, 4b en 6 (ongeveer 25 minuten). Opdracht 6 heeft een computer nodig; wie thuis geen Python heeft, doet 6b tot en met 6e op papier, met precies wat er op het scherm komt. Opdracht 7 is extra.
+De slide geeft de route: havo maakt opdracht 3 en 4a, vwo 3b tot en met 3d, 4c, 4d en 5a tot en met 5d. Wie moment 7 lastig vond, begint met 3a. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, begint aan opdracht 6; vwo maakt eerst 5e. Huiswerk: havo 4b en 6 (ongeveer 20 minuten), vwo 4a, 4b en 6 (ongeveer 25 minuten). Opdracht 6 heeft een computer nodig; wie thuis geen Python heeft, doet 6b tot en met 6e op papier, met precies wat er op het scherm komt. Opdracht 7 is extra.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |

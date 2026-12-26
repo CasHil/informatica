@@ -221,7 +221,7 @@ B: de leerling denkt nog dat tweede meeverandert met eerste. Terug naar slide 9,
 C: de leerling denkt dat de eerste waarde blijft. Terug naar slide 8, klik 3.
 D: de volgorde in print omgedraaid, of gegokt.
 Heeft minder dan 80% het goed, dan teken ik twee vakjes op het bord en een leerling vult ze regel voor regel in.
-Zeg erbij: "Klaar? Zet één regel vlak voor de print, zodat er Noor Noor komt. En welke regel geeft Sam Sam?" (tweede = eerste, en eerste = tweede)
+Pas na de klik, voor wie het goed had: "Zet één regel vlak voor de print, zodat er Noor Noor komt. En welke regel geeft Sam Sam?" (tweede = eerste, en eerste = tweede) Intussen help ik wie fout zat.
 -->
 
 ---
@@ -365,7 +365,7 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 3a klassikaal op het bord voo
 - Havo: 3 en 4a
 - Vwo: 3b tot 3d, 4c, 4d en 5a tot 5d
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, dan je buur
 
 Lastig? Begin met 3a. Klaar? Vwo eerst 5e, dan 6.
 Thuis havo: 4b en 6. Thuis vwo: 4a, 4b en 6.
@@ -374,7 +374,7 @@ Thuis havo: 4b en 6. Thuis vwo: 4a, 4b en 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:43). Begin pas als controle 7 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Opdracht 3 en 4 zijn op papier. Wie wil controleren, typt het programma daarna over en voert het uit (startroutine uit D1.1).
 Ik loop eerst langs de leerlingen die bij controle 3 of 7 fout zaten. Ik laat ze vakjes tekenen en hardop "wordt" zeggen. Wie onder de balk zat, werkt eerst met mij aan opdracht 3a. Over de aanpak vraag ik: "Hoe controleer je dat?" of "Wat is je volgende stap?"
 Opdracht 6 (eigen programma op de computer) is huiswerk voor wie er in de les niet aan toekomt.
