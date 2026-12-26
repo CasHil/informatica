@@ -1,4 +1,4 @@
-# Lesplan D2.4: Andermans code aanpassen
+# Lesplan D2.4: De code van iemand anders aanpassen
 
 Zwembad De Plons wil dat kinderen onder de 4 gratis naar binnen mogen. De twee nieuwe regels heb je al, maar waar zet je ze? Op twee van de drie plekken gaat het fout, en alleen de tests laten dat zien. Daarna krijgen de leerlingen het hele kassaprogramma. Ze zoeken uit wat elke functie doet, voeren een nieuwe wens in en controleren of al het oude nog werkt.
 
@@ -10,8 +10,8 @@ Zwembad De Plons wil dat kinderen onder de 4 gratis naar binnen mogen. De twee n
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D2.3 Testen: testgevallen en randen |
-| **Volgende les** | D2.5 Herschrijven: zelfde gedrag, betere code |
+| **Vorige les** | D2.3 Je programma testen |
+| **Volgende les** | D2.5 Code herschrijven zonder dat het gedrag verandert |
 | **Voorkennis** | eerst kijken, dan sporen, dan benoemen (D2.1); de functiekaart (D1.19); `print` tegenover `return` (D1.11); een uitbreiding in vier stappen: kopie, eis en test, bouwen, alle tests (D1.24); testgevallen en `assert` (D2.3); verwacht en gekregen (D2.2); `if` zonder `else` (D1.5); een lijst van dictionaries doorlopen (D1.17) |
 
 ## Leerdoelen
@@ -79,7 +79,7 @@ Schrijf op het bord een lijst `groep` met Sam (30) en Lot (8), en de lus `som = 
 
 Wie C koos "omdat het onderaan hoort", vraag je: "Is onderaan altijd goed?" Bij opdracht 1 is onderaan fout.
 
-**Verbinding:** de vier stappen uit D1.24 komen op slide 11 terug, met verkennen en de plek zoeken ervoor. Op slide 9 hoort bij elke functiekaart van slide 7 een plek in de code.
+**Verbinding:** de vier stappen uit het practicum (D1.24) komen op slide 11 terug, met verkennen en de plek zoeken ervoor. Op slide 9 hoort bij elke functiekaart van slide 7 een plek in de code.
 
 ## Voordoen (hardop denken)
 
@@ -87,40 +87,15 @@ Het hele programma staat met regelnummers op het werkblad; op de slides staat st
 
 **Slide 7, 4 minuten: verkennen.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Dit programma heb ik niet geschreven. Ik verander niets voor ik weet wat elk deel doet." |
-| 1 | "Eerst uitvoeren. Een bon met drie namen en een totaal. Bovenaan: Alle tests geslaagd." |
-| 2 | "Waar begint het? Regel 29: de lijst familie. Dan de tests van Sam. Regel 46 roept bon aan." |
-| vóór 3 | "Vul op je werkblad de kaart van totaal en prijs in. Eén minuut." |
-| 3 | "bon: een lijst erin, niets eruit, hij print. Hij roept prijs en totaal aan." |
-| 4 | "totaal: dezelfde lijst erin, één getal eruit. Hij roept prijs aan, voor elke persoon." |
-| 5 | "prijs: een leeftijd en een pas erin, een bedrag eruit. Hij roept niemand aan." |
-| na 5 | "Ik heb nog geen regel gespoord. Ik weet wát elk deel doet, nog niet hóé. Dat is genoeg." |
+De zinnen per klik staan in de notities.
 
 **Slide 9, 4 minuten: de plek zoeken.** De wens: een groep van 5 of meer krijgt 3 euro korting op het totaal. Vóór klik 1 en 2 zegt de klas welke functie het is.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik begin niet bij regel 1, maar bij wat ik op het scherm zie veranderen." |
-| 1 | "Op de bon staat Totaal: regel 27, in bon. Maar bon rekent niet, hij print wat totaal teruggeeft." |
-| 2 | "Dus ik volg de aanroep. De functie totaal maakt het getal." |
-| 3 | "Nu pas spoor ik, alleen deze vijf regels. som wordt 5, dan 9, dan 9. Klopt met de bon." |
-| 4 | "De korting gaat over de hele groep, dus niet in de lus. Na de lus, vóór de return." |
-
-Noem bij klik 1 de zoekfunctie van de editor (Ctrl+F): handig om `Totaal` te vinden, maar hij zegt niet of je op de goede plek bent.
+De zinnen per klik staan in de notities.
 
 **Slide 11, 4 minuten: veranderen met een vangnet.**
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Eerst de tests die er al zijn: allebei goed. Het werkte dus. En ik bewaar een kopie." |
-| vóór 1 | "De wens zegt: vanaf 5 personen. Welke twee groepen test ik?" (4 en 5) |
-| 1 | "Vier volwassenen: 24. Vijf: 30 min 3 is 27. De laatste klopt nog niet; de korting is er nog niet." |
-| 2 | "Twee regels na de lus. Verder raak ik niets aan, ook de naam som niet." |
-| 3 | "Alle tests opnieuw, ook de oude. Vier keer goed." |
-
-Sluit af met: "Zes stappen: verkennen, de plek zoeken, en dan de vier uit het practicum."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -154,12 +129,14 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 10 minuten.** Begin pas als moment 4 goed ging; bouw anders opdracht 2 klassikaal op je scherm. De eerste twee minuten werkt iedereen alleen. Wie bij moment 4 fout zat, maakt opdracht 2 met jou, eerst zonder computer.
 
+Dit moet in de les af: opdracht 2.
+
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 2 | De seniorenprijs bouwen: kopie, tests, twee regels, alle tests | in de les | in de les |
 | 3 | `senior` op de bon | 3a en 3b in de les, de rest huiswerk | huiswerk |
 | 4 | Een nieuwe functie `tel_kinderen` met tests | extra | 4a en 4b in de les, de rest huiswerk |
-| 5 | De kindergrens naar 13: alle plekken, en een test die terecht verandert | extra | huiswerk |
+| 5 | De kinderprijs naar 3 euro: één regel, en drie tests die terecht veranderen | extra | huiswerk |
 | 6 | Maandagkorting: een parameter erbij | extra | extra |
 
 Huiswerk: havo ongeveer 10 minuten, vwo ongeveer 30 minuten, met een computer. Wie thuis geen Python heeft, schrijft de regels op papier en spoort de tests.
@@ -174,14 +151,14 @@ Loop eerst langs wie bij moment 4 "na regel 10" schreef. Vraag: "Heb je de tests
 2. Na welke regel zet je de nieuwe regels, en waarom? (doel 2: na regel 4 of 2, vóór de spoed)
 3. Schrijf één test als assert. Welke tests voer je daarna uit? (doel 3: bijvoorbeeld `assert bezorgkosten(0.5, True) == 2`; alle tests)
 
-Wie "na regel 6" schrijft, doet de zwembadles na. Heeft minder dan 80% vraag 2 goed, begin D2.5 dan met één korte functie waarbij iedereen op het wisbordje zet na welke regel de nieuwe regels komen.
+Wie "na regel 6" schrijft, doet de zwembadles na. Heeft minder dan 80% vraag 2 goed, begin de volgende les (D2.5) dan met één korte functie waarbij iedereen op het wisbordje zet na welke regel de nieuwe regels komen.
 
 **Slide 16, 1 minuut.** "Het programma van Sam werkt, maar mooier is het niet geworden: de 12 en de 65 staan er twee keer in. In D2.5 knap je het op zonder dat het iets anders gaat doen."
 
 ## Differentiatie havo/vwo
 
 - **Havo:** een wens bouwen in één functie, op een plek die samen gezocht is (opdracht 2), en daarna een wens in een functie die print: de test is de bon die je vooraf opschrijft (opdracht 3).
-- **Vwo:** bouwt daarna een nieuwe functie met eigen tests (opdracht 4), en zoekt thuis alle plekken waar één getal terugkomt (opdracht 5).
+- **Vwo:** bouwt daarna een nieuwe functie met eigen tests (opdracht 4), en past thuis tests aan die door een wens veranderen (opdracht 5).
 - **Sneller klaar:** opdracht 6, een parameter die door het hele programma doorwerkt.
 - **Meer steun nodig:** opdracht 2 zonder computer (de functie overschrijven en `prijs(70, True)` sporen), daarna alleen 3a en 3b.
 
@@ -203,7 +180,7 @@ Wie "na regel 6" schrijft, doet de zwembadles na. Heeft minder dan 80% vraag 2 g
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
 - [`zwembad.py`](zwembad.py): zet het klaar waar de leerlingen bestanden ophalen. Laat de leerlingen bij binnenkomst de computer starten en `zwembad.py` openen; daarna gaat het scherm omlaag tot het zelfstandig werken.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
-- Computers met Python 3. Zonder computers kan opdracht 2 op papier, en opdracht 3 tot en met 5 ook.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes.
+- Computers met Python 3, één per leerling. Zonder computers kan opdracht 2 op papier, en opdracht 3 tot en met 5 ook.
 - Slide 4, 7, 9, 11 en 13 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De enige foutmelding is een `AssertionError` (opdracht 2e), van Python 3.11 en nieuwer (nagelopen met 3.13 op 6 december 2026). Op 3.10 en ouder ontbreekt de regel met dakjes.

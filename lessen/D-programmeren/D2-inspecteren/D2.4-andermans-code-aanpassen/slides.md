@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D2.4 Andermans code aanpassen"
+title: "D2.4 De code van iemand anders aanpassen"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D2 Inspecteren en aanpassen.
 layout: cover
 ---
 
-# Andermans code aanpassen
+# De code van iemand anders aanpassen
 
-Eerst begrijpen, dan veranderen
+Twee nieuwe regels. Waar zet je ze?
 
 <!--
 VOORAF. Les D2.4. Vorige les: testen (D2.3). Volgende les: opknappen zonder het gedrag te veranderen (D2.5).
@@ -53,7 +53,7 @@ def prijs(leeftijd, heeft_pas):
     return bedrag
 ```
 
-Nieuw: `if leeftijd < 4:` en daaronder `bedrag = 0`
+Nieuw: `if leeftijd < 4:` en `bedrag = 0`. Kies A, B of C.
 
 <style>
 .slidev-layout pre.shiki { font-size: 18px !important; }
@@ -167,9 +167,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Verkennen: per functie de kaart invullen
-- Aanwijzen: functie en regel noemen, met uitleg
-- Doorvoeren: tests vóór en na uitvoeren
+- Van elke functie de functiekaart invullen
+- De plek voor een wens aanwijzen
+- Iets veranderen, met tests vooraf en achteraf
 
 </Stagger>
 
@@ -209,6 +209,7 @@ UITLEG stap 1 (0:11 tot 0:15). Eén nieuw idee: verkennen. Eerst uitvoeren, dan 
 Het hele programma staat op het werkblad, met regelnummers. Hardop: "Dit programma heb ik niet geschreven. Ik verander niets voor ik weet wat elk deel doet."
 Klik 1: uitvoeren. Klik 2: waar begint het (D2.1, eerst kijken). De def-regels worden alleen opgeslagen. Regel 29 (de lijst familie) draait als eerste, dan de tests van Sam (36 tot 43): daarom staat Alle tests geslaagd bovenaan. Regel 46 is het hoofdprogramma.
 Vóór klik 3: "Vul op je werkblad de kaart van totaal en van prijs in. Erin, eruit. Eén minuut." Werkblad, onderdeel Verkennen.
+Wie klaar is: "Bedenk een groep van vier personen die samen precies 13 euro betaalt." Bijvoorbeeld leeftijd 30, 8, 8 met pas en 2: 6 + 4 + 3 + 0.
 Klik 3, 4 en 5: de kaarten. De klas zegt voor wat erin gaat en eruit komt, daarna klik ik.
 Na klik 5: "Ik heb nog geen enkele regel gespoord. Ik weet nu wat elk deel doet, nog niet hoe. Dat is genoeg om de weg te vinden."
 Niet in deze les: het hele programma regel voor regel sporen.
@@ -246,7 +247,7 @@ const stappenP = [
   { licht: 1, paneel: { kop: 'In bon', regels: ['27|    print("Totaal:", totaal(groep))'], wijs: 27 }, zeg: 'De wens gaat over het totaal. De tekst Totaal staat op regel 27, in bon. Maar bon rekent daar niet.' },
   { licht: 2, paneel: { kop: 'De functie totaal', regels: fTotaal }, zeg: 'Ik volg de aanroep. De functie totaal maakt het getal. Daar moet ik zijn.' },
   { licht: 2, paneel: { kop: 'De functie totaal', regels: fTotaal, wijs: 16 }, zeg: 'Nu pas spoor ik, en alleen deze functie. De familie: som wordt 5, dan 9, dan 9.' },
-  { licht: 2, paneel: { kop: 'De functie totaal', regels: [...fTotaal.slice(0, 4), '>hier: na de lus, voor de return', fTotaal[4]] }, zeg: 'De korting gaat over de hele groep. Dus niet in de lus, maar erna, als de som klaar is.' },
+  { licht: 2, paneel: { kop: 'De functie totaal', regels: [...fTotaal.slice(0, 4), '>hier: na de lus, vóór de return', fTotaal[4]] }, zeg: 'De korting gaat over de hele groep. Dus niet in de lus, maar erna, als de som klaar is.' },
 ]
 </script>
 
@@ -259,7 +260,7 @@ VOORDOEN, hardop denken (0:17 tot 0:21). Uitleg stap 2. Eén nieuw idee: de plek
 De wens: een groep van 5 of meer personen krijgt 3 euro korting op het totaal.
 Klik 0: "Waar zou jij beginnen te zoeken? Niet bij regel 1. Ik begin bij wat ik op het scherm zie veranderen."
 Vóór klik 1 en vóór klik 2 zegt de klas welke functie het is; daarna klik ik. Een leerling verklaart waarom het die functie is.
-Klik 1: de tekst Totaal staat op regel 27. De zoekfunctie van de editor vindt die tekst, maar zegt niet of je op de goede plek bent: bon print alleen wat totaal teruggeeft.
+Klik 1: de tekst Totaal staat op regel 27. De zoekfunctie van de editor (Ctrl+F) vindt die tekst, maar zegt niet of je op de goede plek bent: bon print alleen wat totaal teruggeeft.
 Klik 2: volg de aanroep naar totaal.
 Klik 3: sporen, alleen deze vijf regels. Noor 5, Daan 4, Yara 0. Regel 17 geeft 9 terug. Dat klopt met de bon.
 Klik 4: de plek. Niet in de lus (dan gaat de korting er per persoon af), maar na de lus en vóór de return.
@@ -303,7 +304,7 @@ const standenT = [
   { start: 13, code: oud, tests: [{ t: 'totaal([]) == 0', s: 'goed' }, { t: 'totaal(familie) == 9', s: 'goed' }], zeg: 'Eerst uitvoeren wat er al is. Twee tests voor totaal, allebei goed. Het werkte voordat ik begon.' },
   { start: 13, code: oud, tests: [{ t: 'totaal([]) == 0', s: 'goed' }, { t: 'totaal(familie) == 9', s: 'goed' }, { t: 'totaal(vier) == 24', s: 'goed' }, { t: 'totaal(vijf) == 27', s: 'fout', kreeg: '30' }], zeg: 'De nieuwe tests komen uit de wens. Vijf volwassenen: 30 min 3 is 27. Klopt nog niet: de korting is nog niet gebouwd.' },
   { start: 13, code: nieuw, tests: [{ t: 'totaal([]) == 0' }, { t: 'totaal(familie) == 9' }, { t: 'totaal(vier) == 24' }, { t: 'totaal(vijf) == 27' }], zeg: 'Nu de verandering: twee regels, na de lus. Verder raak ik niets aan.' },
-  { start: 13, code: nieuw, tests: [{ t: 'totaal([]) == 0', s: 'goed' }, { t: 'totaal(familie) == 9', s: 'goed' }, { t: 'totaal(vier) == 24', s: 'goed' }, { t: 'totaal(vijf) == 27', s: 'goed' }], zeg: 'Alle tests opnieuw, ook de oude. Vier keer goed. De wens werkt en ik heb niets stukgemaakt.' },
+  { start: 13, code: nieuw, tests: [{ t: 'totaal([]) == 0', s: 'goed' }, { t: 'totaal(familie) == 9', s: 'goed' }, { t: 'totaal(vier) == 24', s: 'goed' }, { t: 'totaal(vijf) == 27', s: 'goed' }], zeg: 'Alle tests opnieuw, ook de oude. Vier keer goed. Wat getest is, werkt.' },
 ]
 </script>
 
@@ -318,6 +319,7 @@ Vóór klik 1: "De wens zegt: vanaf 5 personen. Welke twee groepen test ik?" De 
 Klik 1: vier en vijf zijn lijsten met vier en vijf volwassenen zonder pas. Vier keer 6 is 24. Vijf keer 6 is 30, min 3 is 27. Dat haal ik uit de wens, niet uit de code. De laatste klopt nog niet: ik weet nu dat mijn test een fout kan vinden.
 Klik 2: de verandering, op regel 17 en 18. "De naam som zou ik zelf anders kiezen. Maar dat is een andere klus: opknappen doe ik niet tegelijk."
 Klik 3: alle tests opnieuw.
+Vraag: "Alles groen. Wie vindt een groep waarbij de bon toch onzin is?" Vijf peuters: 0 min 3 is -3. De wens zegt daar niets over. Dat vraag je aan het zwembad, en dan komt er een test bij.
 Slotzin: "Zes stappen: verkennen, de plek zoeken, en dan de vier uit het practicum. Kopie, eis en test, bouwen, alle tests."
 Niet in deze les: versiebeheer. De kopie is een bestand met een nieuwe naam.
 -->
@@ -352,7 +354,7 @@ const basis = `def prijs(leeftijd, heeft_pas):
     if leeftijd < 4:
         bedrag = 0
     return bedrag`
-const lijstS = ['de vijf tests van Sam', 'prijs(70, False) == 5', 'prijs(64, False) == 6', 'prijs(65, False) == 5', 'prijs(70, True) == 4']
+const lijstS = ['de tests van regel 36 tot en met 40', 'prijs(70, False) == 5', 'prijs(64, False) == 6', 'prijs(65, False) == 5', 'prijs(70, True) == 4']
 const standenS = [
   { start: 3, code: basis, tests: [{ t: lijstS[0], s: 'goed' }], zeg: 'Wie 65 jaar of ouder is, betaalt 5 euro. Een pas geeft ook dan 1 euro korting.' },
   {
@@ -411,18 +413,22 @@ Heeft minder dan 80% het goed bij het wisbordje, dan sporen we eerst samen prijs
 
 # Nu jij: bouw de wens, met tests erbij
 
-- Eerst opdracht 2; daarna havo 3, vwo 4
-- Alleen; eerste twee minuten geen hulp
-- Vast? Eerst je buur, dan ik
-- Ik kijk mee. Klaar? Opdracht 6
+- Havo: opdracht 2, dan 3a en 3b
+- Vwo: opdracht 2, dan 4a en 4b
+- Eerste twee minuten: alleen, zonder hulp
+- Vast? Lees een hint, dan je buur
+
+Klaar? Opdracht 6.
+
+Thuis havo: 3c tot en met 3f. Thuis vwo: 3, 5 en de rest van 4.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 goed ging. Anders bouw ik opdracht 2 klassikaal op mijn scherm.
-Ik zeg de zes punten: wat (opdracht 2, daarna havo 3a en 3b, vwo 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk is, zeg ik erbij) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (opdracht 2, daarna havo 3a en 3b, vwo 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk staat op de slide) en klaar (opdracht 6).
 Schermen omhoog: zwembad.py staat open. Eerst een kopie bewaren onder een nieuwe naam.
-Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2.
+Wie bij controle 4 een fout antwoord had, werkt eerst met mij aan opdracht 2.
 Ik loop eerst langs de leerlingen die bij controle 4 "na regel 10" schreven.
 Mijn vaste vragen: "Heb je de tests uitgevoerd vóór je iets veranderde?" "Welke functie maakt dit getal?" "Wat doen de regels vóór en na jouw plek met bedrag?" "Welke tests voer je nu uit?"
 Huiswerk: havo opdracht 3c tot en met 3f. Vwo opdracht 3, de rest van opdracht 4 en opdracht 5. Klaar? Opdracht 6.
