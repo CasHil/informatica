@@ -12,7 +12,7 @@ Twee verkooppraatjes over hetzelfde programma. Na het eerste weet Ria dat het in
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | P.10 Eindproject 10: testen met echte gebruikers |
 | **Volgende les** | P.12 Eindproject 12: terugkijken op je project |
-| **Voorkennis** | het testrapport met bekende gebreken (P.10), een demo met een voorbereide proef, de vier onderdelen en de eindbalans (D1.25), een product met eisenlijst en tests (P.2, P.5 tot en met P.9), de README met vier vragen (P.9), de repository van de groep (P.4, P.5) |
+| **Voorkennis** | het testrapport met bekende gebreken (P.10), een demo met een voorbereide proef, de vier onderdelen en de eindbalans (D1.25, het eigen programma afronden), een product met eisenlijst en tests (P.2, P.5 tot en met P.9), de README met vier vragen (P.9), de repository van de groep (P.4, P.5) |
 
 **Mijlpaal 11: opgeleverd en gepresenteerd.** Vandaag is bewijs voor onderdeel 7, oplevering en presentatie, en voor het samenwerken per leerling (onderdeel 8). Niveau 2 vraagt een compleet opleverdossier en een pitch met probleem, gebruiker, proef en terugblik, waarin iedereen spreekt. Niveau 3 vraagt ook een reactie van de gebruiker en vragen beantwoorden zonder af te lezen. De vier criteria van de feedbackkaart (elk 0 tot 3):
 
@@ -98,16 +98,7 @@ Helpende vragen: "Wat wil Ria als eerste weten?", "Waar zag je dat het werkt?" e
 
 **Slide 9, 3 minuten.** Zes feiten over Kluslijst, één klik per feit. Vraag bij elk feit: "Helpt dit Ria beslissen of ze het wil gebruiken?" De klas voorspelt eerst: zeggen of weglaten.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het programma is 84 regels Python. Dat vraagt Ria niet. Weglaten; vraagt iemand ernaar, dan zeg ik het." |
-| 2 | "Drie testers kozen de dag zonder hulp. Dat is het bewijs dat de verbetering werkt. Zeggen." |
-| 3 | "Een lijst met dictionaries. Handig voor mij, niets voor Ria. Weglaten." |
-| 4 | "Ria vergat steeds wie de was ophing. Dat is het probleem, in haar woorden. Dat zeg ik als eerste." |
-| 5 | "Je moet de letter typen, niet het woord toevoegen. Dat zeg ik liever niet. Maar typt ze het woord, dan krijgt ze Onbekende keuze en weet ze niet waarom. Eerlijk kost tien seconden." |
-| 6 | "Vijf functies en een testbestand. Dat staat in de README; ik vertel het als iemand erom vraagt." |
-
-Slotzin: "Wat blijft er over? Het probleem, een proef, het bewijs en een gebrek: de vier delen. Mijn proef staat op papier: `t`, `was ophangen`, `do`, `l`. Zo gaat er niets mis."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -151,6 +142,7 @@ Doe na moment 2 de vier delen voor Kluslijst samen op het bord, één zin per de
 | 2b | De proef kiezen en opschrijven; één keer oefenen | 1 minuut |
 | 2c | Verdelen: wie zegt welke delen in welke ronde | 1 minuut |
 | 3 | Het opleverdossier afvinken; noteren wat nog ontbreekt | 2 minuten |
+| 6 | Een ware zin die misleidt, en hoe je die herstelt | extra |
 
 De groepen hebben het bewijs en de bekende gebreken al in het testrapport van P.10; de pitch is overnemen en kort maken. De README bijwerken kost 5 tot 10 minuten en is huiswerk. Vraag bij het rondlopen: "Hoe weet je dat dit Ria helpt beslissen?" en "Hoe weet je dat een ander dit kan starten?"
 
@@ -164,7 +156,7 @@ Kijk bij zo veel mogelijk groepen, ongeveer een minuut per groep, en noteer wat 
 
 **Aftekenen.** Teken mijlpaal 11 af als het opleverdossier compleet is en je de groep hebt zien pitchen. Let voor het samenwerken op: spreekt iedereen, en kan iedereen een vraag over zijn deel beantwoorden?
 
-**Huiswerk** (ongeveer 15 minuten per leerling): de README bijwerken, het opleverdossier aanvullen en de oplevering aan de echte gebruiker geven met de kaart voor de gebruiker. Het antwoord gaat mee naar P.12; komt er geen antwoord, dan de reacties van de testers uit P.10. Vwo ook opdracht 5 (5 minuten).
+**Huiswerk** (ongeveer 15 minuten per leerling): de README bijwerken, het opleverdossier aanvullen en de oplevering aan de echte gebruiker geven met de kaart voor de gebruiker. Het antwoord gaat mee naar P.12; komt er geen antwoord, dan de reacties van de testers uit P.10. Vwo ook opdracht 5 (5 minuten). Zonder computer thuis werkt de leerling de README op school bij, vóór P.12.
 
 ## Afsluiting (exit-ticket)
 
@@ -185,7 +177,7 @@ Na de les: vraag 1 begint bij de gebruiker … % ("wij hebben … gemaakt" … %
 - **Havo:** de vier delen met één bewijs uit de test, een proef met een gewoon geval, en een README met starten, wat het kan en wat het niet kan.
 - **Vwo:** de pitch noemt ook wat de test niet liet zien (hoe weinig testers, wie het waren), de proef bevat een randgeval, en in opdracht 5 krijgt elk bekend gebrek een voorstel voor een oplossing.
 - **Dubbele les:** een klassikale slotronde, elke groep twee minuten met een vraag uit de klas. Tien groepen kosten ongeveer 25 minuten.
-- **Sneller klaar:** de pitch oefenen met de klok, of de README aanvullen met een voorbeeld van de uitvoer.
+- **Sneller klaar:** de pitch oefenen met de klok, daarna opdracht 6.
 - **Meer steun nodig:** gebruik de beginzinnen in opdracht 2a; de proef mag de taak uit de test van P.10 zijn.
 
 ## Misconcepties

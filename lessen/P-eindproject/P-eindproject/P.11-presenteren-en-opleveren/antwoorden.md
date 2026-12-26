@@ -94,6 +94,10 @@ Voorbeeld voor Kluslijst. Een goed antwoord noemt een concrete verandering en ee
 | Het hele woord typen geeft Onbekende keuze | Ook `toevoegen`, `afvinken` en `lijst` accepteren (de eerste letter van het antwoord nemen, of beide vergelijken) | 5 |
 | Het menu staat in één lange regel | Het menu over vier regels tonen | 5 |
 
+## Opdracht 6 (extra)
+
+(I) Eigen antwoord. Voorbeeld: "Drie testers deden de taak zonder hulp." Dat kan waar zijn, terwijl het drie klasgenoten waren en alleen de makkelijkste taak. Beter: "Drie klasgenoten zetten zonder hulp een klus op de lijst. Met ouders hebben we niet getest." Goed is een zin die klopt, met erbij wat de gebruiker nodig heeft: wie, welke taak, of wat niet is geprobeerd.
+
 ## Exit-ticket
 
 1. (T2, doel 1) Een eerste zin die de gebruiker noemt en het probleem: "Ria vergat steeds wie de was ophing." Niet: "Wij hebben een programma gemaakt." Veelgemaakt: beginnen bij de techniek ("Wij maakten ... in Python").

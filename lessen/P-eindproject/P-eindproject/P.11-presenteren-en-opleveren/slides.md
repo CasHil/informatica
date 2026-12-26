@@ -7,9 +7,9 @@ info: Informatica havo/vwo, eindproject kern (P).
 layout: cover
 ---
 
-# Laat zien wat je gemaakt hebt
+# Eindproject 11: presenteren en opleveren
 
-Presenteren en opleveren
+Je hebt twee minuten. Wat vertel je wel?
 
 <!--
 Les P.11. Vorige les: P.10 Eindproject 10: testen met echte gebruikers. Volgende les: P.12 Terugkijken.
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Wat is een bekend gebrek in je oplevering?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Een fout die je verzwijgt', 'Een fout die je kent en opschrijft', 'Een fout die de tester vond', 'Een fout die al is opgelost']" :goed="1" />
 
@@ -41,7 +39,9 @@ Stonden er in de exit-tickets van P.10 veel oordelen? Dan zet ik er nu één om 
 
 # Twee pitches over Kluslijst
 
-Jij bent Ria. Je hoort twee korte verhalen over hetzelfde programma. Schrijf bij elk op wat je nog niet weet.
+Een pitch is een kort verhaal over wat je maakte.
+
+Jij bent Ria. Schrijf na elke pitch op wat je nog niet weet.
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Ria is de gebruiker uit P.10: een moeder die een kluslijst voor het gezin zoekt.
@@ -84,9 +84,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Geven: een pitch in vier delen
-- Opleveren: een dossier voor twee lezers
-- Beoordelen: een kaart met top en tip
+- Een pitch geven in vier delen
+- Alles overdragen, zodat een ander verder kan
+- Een pitch beoordelen met top en tip
 
 </Stagger>
 
@@ -111,6 +111,8 @@ clicks: 4
 4. Wat kan het nog niet?
 
 </Stagger>
+
+Deel 2 doe je met een proef: een voorbereide taak, live.
 
 <!--
 UITLEG stap 1 (0:10 tot 0:11). Eén nieuw idee: de vier delen, in deze volgorde, twee minuten samen.
@@ -150,7 +152,7 @@ Klik 3: "Een lijst met dictionaries. Voor mij handig, voor Ria niets. Weglaten."
 Klik 4: "Ria vergat steeds wie de was ophing. Het probleem in haar woorden. Dat zeg ik als eerste."
 Klik 5: "Je moet de letter typen, niet het woord toevoegen. Dat wil ik niet zeggen. Maar typt ze het woord, dan krijgt ze Onbekende keuze en weet ze niet waarom. Eerlijk is beter, en het kost me tien seconden."
 Klik 6: "Vijf functies en een testbestand. Dat zet ik in de README en vertel ik als iemand erom vraagt."
-Daarna: "Wat blijft er over? Het probleem, een proef, het bewijs en een gebrek. Dat zijn de vier delen."
+Daarna: "Wat blijft er over? Het probleem, een proef, het bewijs en een gebrek. Dat zijn de vier delen. Mijn proef staat op papier: t, was ophangen, do, l. Zo gaat er niets mis."
 -->
 
 ---
@@ -190,10 +192,12 @@ clicks: 6
 
 <div v-click="4">De README, bijgewerkt</div>
 <div v-click="5">De code met tests en testrapport</div>
-<div v-click="6">Eigen werk en hulp van anderen</div>
+<div v-click="6">Wat je zelf deed en wie hielp</div>
 
 </div>
 </div>
+
+Samen heet dit het opleverdossier.
 
 <style>
 .ov { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; font-size: 26px; line-height: 1.4; margin-top: 10px; }
@@ -237,6 +241,8 @@ clicks: 4
 
 </Stagger>
 
+Per punt geef je 0 tot 3.
+
 <!--
 UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: de vier criteria op de feedbackkaart. Per criterium geeft de bezoeker 0 tot 3 (zie werkblad), plus een top en een tip.
 1: na twee minuten kan een bezoeker in één zin zeggen voor wie het is. 2: de proef is voorbereid en het product doet wat de taak vraagt. 3: er is bewijs van een tester en de bekende gebreken zijn genoemd. 4: elk groepslid spreekt en kan op een vraag over zijn deel antwoorden (A3).
@@ -262,17 +268,19 @@ Heeft minder dan 80% het goed, dan zet ik nog twee voorbeelden op het bord: top 
 
 ---
 
-# Bereid je pitch voor en controleer het dossier
+# Bereid je pitch en je dossier voor
 
-- Schrijf de vier delen, twee zinnen elk
-- Kies de proef en oefen hem één keer
-- Verdeel wie welke delen zegt
-- Controleer het opleverdossier
+- Opdracht 2a: vier delen, twee zinnen elk
+- Opdracht 2b en c: proef en rollen
+- Opdracht 3: controleer het opleverdossier
+- Vast? Eerst je groep, dan ik
+
+Klaar? Opdracht 6. Thuis: opleveren. Vwo ook 5.
 
 <Timer :minuten="7" />
 
 <!--
-PRACTICUM, VOORBEREIDEN (0:22 tot 0:29). Begin pas als controle 2 en 3 goed gingen. Werkblad opdracht 2 en 3. Ik zeg de zes punten: wat (opdracht 2 en 3), hoe (in de groep, de eerste twee minuten schrijft iedereen zonder hulp), hoe lang (de timer, daarna twee rondes markt), hulp (eerst een groepslid, dan ik), het werk (oplevering naar de afgesproken plek, ik kijk naar de pitch) en klaar (de pitch oefenen met de klok). Ik vraag "Hoe weet je dat dit Ria helpt beslissen?".
+PRACTICUM, VOORBEREIDEN (0:22 tot 0:29). Begin pas als controle 2 en 3 goed gingen. Werkblad opdracht 2 en 3. Ik zeg de zes punten: wat (opdracht 2 en 3), hoe (in de groep, de eerste twee minuten schrijft iedereen zonder hulp), hoe lang (de timer, daarna twee rondes markt), hulp (eerst een groepslid, dan ik), het werk (oplevering naar de afgesproken plek, ik kijk naar de pitch) en klaar (de pitch oefenen met de klok, daarna opdracht 6). Ik vraag "Hoe weet je dat dit Ria helpt beslissen?".
 Richttijd: drie minuten de vier delen schrijven, één minuut de proef kiezen en oefenen, één minuut verdelen, twee minuten het opleverdossier. Wie klaar is oefent de pitch met de klok.
 Ik loop langs de groepen: begint de pitch bij Ria en niet bij de code? Is de proef opgeschreven? Staat er een bekend gebrek?
 Is het opleverdossier van een groep leeg, dan is de oplevering de eerste prioriteit en mag de pitch korter.
@@ -281,7 +289,9 @@ De groepsindeling voor de markt hangt: in elke ronde blijven twee leerlingen (bi
 
 ---
 
-# Ronde 1: twee blijven en vertellen, de rest bezoekt
+# Ronde 1: twee vertellen, de rest bezoekt
+
+Bezoek twee tafels. Per pitch één kaart van opdracht 4.
 
 <Timer :minuten="8" />
 
@@ -295,6 +305,8 @@ Ik kijk per groep ongeveer een minuut naar een pitch en schrijf op: gebruiker en
 ---
 
 # Ronde 2: wissel, nu andersom
+
+Weer twee tafels en twee kaarten van opdracht 4.
 
 <Timer :minuten="8" />
 
@@ -310,7 +322,7 @@ Om 0:45 zeg ik: "Laat de laatste feedbackkaart bij de groep achter."
 # Wat neem je mee uit deze les?
 
 1. Schrijf de eerste zin van je pitch
-2. Noem twee dingen in je README
+2. Noem twee dingen die in je README horen
 3. Schrijf een top en een tip
 
 <!--
