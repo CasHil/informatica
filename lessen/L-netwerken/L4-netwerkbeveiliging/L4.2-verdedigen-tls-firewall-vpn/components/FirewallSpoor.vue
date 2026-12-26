@@ -48,7 +48,7 @@ const klaar = computed(() => pakketten.slice(0, n.value).map(p => ({ ...p, actie
     <div class="fw-rechts">
       <p class="fw-nu">
         <template v-if="nu">Pakketje {{ n }}: Van <strong>{{ nu.van }}</strong>, poort <strong>{{ nu.poort }}</strong></template>
-        <template v-else>Eerst voorspellen, dan klikken.</template>
+        <template v-else>Toelaten of blokkeren? En door welke regel?</template>
       </p>
       <p v-if="nu" class="fw-uit" :class="{ 'is-nee': regels[nuRegel].actie === 'blokkeren' }">
         Regel {{ nuRegel + 1 }} past: {{ regels[nuRegel].actie }}

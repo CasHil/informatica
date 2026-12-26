@@ -302,8 +302,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | L2.1 | [Adressen en routes](lessen/L-netwerken/L2-adressering/L2.1-adressen-en-routes/lesplan.md) | hv |
 | L2.2 | [Namen zoeken: DNS](lessen/L-netwerken/L2-adressering/L2.2-namen-zoeken-dns/lesplan.md) | hv |
 | L3.1 | [Client-server, peer-to-peer en de cloud](lessen/L-netwerken/L3-architecturen/L3.1-client-server-peer-to-peer-cloud/lesplan.md) | hv |
-| L4.1 | [Afluisteren, vervalsen en platleggen](lessen/L-netwerken/L4-netwerkbeveiliging/L4.1-afluisteren-vervalsen-platleggen/lesplan.md) | hv |
-| L4.2 | [Verdedigen: TLS, firewalls en VPN](lessen/L-netwerken/L4-netwerkbeveiliging/L4.2-verdedigen-tls-firewall-vpn/lesplan.md) | hv |
+| L4.1 | [Aanvallen op een netwerk: afluisteren, vervalsen, platleggen](lessen/L-netwerken/L4-netwerkbeveiliging/L4.1-afluisteren-vervalsen-platleggen/lesplan.md) | hv |
+| L4.2 | [Een netwerk beveiligen: TLS, firewall en VPN](lessen/L-netwerken/L4-netwerkbeveiliging/L4.2-verdedigen-tls-firewall-vpn/lesplan.md) | hv |
 | L4.3 | [Eindopdracht: een netwerk ontwerpen en beveiligen](lessen/L-netwerken/L4-netwerkbeveiliging/L4.3-eindopdracht-netwerk-ontwerpen-beveiligen/lesplan.md) | hv |
 | L1.5 | [Practicum: je eigen protocol](lessen/L-netwerken/L1-protocollen/L1.5-practicum-je-eigen-protocol/lesplan.md) | v |
 | L3.2 | [Het eens worden zonder baas](lessen/L-netwerken/L3-architecturen/L3.2-het-eens-worden-zonder-baas/lesplan.md) | v |
