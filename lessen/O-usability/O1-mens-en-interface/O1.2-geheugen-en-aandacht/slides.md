@@ -21,7 +21,7 @@ Brug: vorige les ging het over het oog (biologisch model) en over opvallen en gr
 clicks: 1
 ---
 
-# Welk doel vind je zonder te zoeken?
+# Wat vind je zonder te zoeken?
 
 <Keuze :opties="['Rood vierkant tussen rode rondjes en grijze vierkanten', 'Eén groot rondje tussen kleine rondjes', 'De letter b tussen veel letters d', 'Een rood rondje tussen rode vierkanten en grijze rondjes']" :goed="1" />
 
@@ -56,6 +56,8 @@ build: words
 
 # Je onthoudt <Marker>brokken</Marker> en geen letters
 
+Een brok is een stukje dat je al kent.
+
 <!--
 ONTDEKKEN (0:11 tot 0:12). Naam voor wat de leerling zelf ontdekte: een brok (in het vak: chunk). Rij 1 was elf brokken. Rij 2 was vier brokken: USB, TV, DVD, GPS.
 Een brok is een eenheid die je al kent. Wat je kent, past in één vakje.
@@ -70,7 +72,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Brokken tellen in een rij tekens
-- Kiezen tussen herkennen en herinneren
+- Herkennen en herinneren uit elkaar houden
 - Uitleggen waarom een melding je taak stoort
 
 </Stagger>
@@ -78,7 +80,7 @@ clicks: 3
 <!--
 DOELEN (0:12 tot 0:13). De doelen komen pas na het geheugenspel: de klas heeft zelf gemerkt dat brokken ertoe doen.
 Waarom dit ertoe doet: een gebruiker heeft maar weinig ruimte in het hoofd. Een ontwerper die dat weet, laat het scherm het onthouden, niet de gebruiker.
-Per doel staan het werkwoord en het criterium op de slide. Het zijn de modellen van vandaag: het werkgeheugen en de aandacht, twee cognitieve modellen.
+Het zijn de modellen van vandaag: het werkgeheugen en de aandacht, twee cognitieve modellen.
 -->
 
 ---
@@ -87,7 +89,7 @@ layout: statement
 
 # Je werkgeheugen houdt ongeveer vier brokken vast
 
-Meer past er niet, en wat erbij komt, duwt iets eruit.
+Je werkgeheugen is wat je nu even vasthoudt. Komt er iets bij, dan valt er iets af.
 
 <!--
 UITLEG stap 1 (0:13 tot 0:15). Eén nieuw idee: het werkgeheugen, het deel van je geheugen dat je nu gebruikt, houdt maar een paar brokken vast.
@@ -100,7 +102,7 @@ Nog niet in deze stap: hoe het geheugen werkt (opslag, vergeten), wat langetermi
 clicks: 1
 ---
 
-# NOSVWOAVG: hoeveel brokken voor iemand die ze kent?
+# NOSVWOAVG: hoeveel brokken, als je de afkortingen kent?
 
 <Keuze :opties="['9', '3', '4', '1']" :goed="1" />
 
@@ -120,8 +122,8 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (FIETS
 <!--
 UITLEG stap 2 (0:17 tot 0:21). Ik bedien deze slide in het venster dat de klas ziet. Eén opdracht per stap.
 Stap 1: "Start": negen woorden, acht seconden. Dan "Schrijf op wat je nog weet" (herinneren). Tel in tweetallen: hoeveel had jij?
-Stap 2: "Toon de lijst": achttien woorden, negen erbij gestopt. Kruis aan wat erbij stond (herkennen). Tel opnieuw.
-Stap 3: "Toon antwoord". Hand omhoog: "Wie had er meer bij het aankruisen dan bij het opschrijven?" Verwacht: bijna iedereen.
+Stap 2: "Toon de lijst": achttien woorden, negen erbij gestopt. Schrijf op welke erbij stonden (herkennen). Tel opnieuw.
+Stap 3: "Toon antwoord". Hand omhoog: "Wie had er meer met de lijst erbij dan uit het hoofd?" Verwacht: bijna iedereen.
 Ik zeg nog niets over de naam; die komt op de volgende slide.
 -->
 
@@ -131,6 +133,8 @@ build: words
 ---
 
 # <Marker>Herkennen</Marker> is makkelijker dan herinneren
+
+Herinneren is uit je hoofd halen. Herkennen is zien dat je iets kent.
 
 <!--
 UITLEG stap 2 (0:21 tot 0:22). Naam voor het verschil: herinneren (je haalt het uit je hoofd) en herkennen (je ziet het en weet dat je het kent).
@@ -177,12 +181,12 @@ clicks: 1
 
 # Lezen gaat vanzelf, ook als je het niet wilt
 
-Je aandacht kan maar één ding tegelijk sturen.
+Je kunt je maar op één ding tegelijk richten.
 
 <!--
 UITLEG stap 3 (0:26 tot 0:27). Naam: aandacht. Je aandacht is beperkt en gaat naar wat opvalt of wat je automatisch doet (lezen).
 Verbinding: koppel aan vorige les (O1.1): beweging en kleur trekken je blik. Vandaag: ze trekken ook je aandacht weg van je taak.
-Voorbeeld uit een interface: een melding die verschijnt terwijl je een formulier invult.
+Het voorbeeld van een melding bewaar ik voor de vraag op de volgende slide.
 Nog niet in deze stap: soorten aandacht (verdeeld, selectief).
 -->
 
@@ -192,7 +196,7 @@ clicks: 1
 
 # Waarom lukt invullen slecht als er meldingen komen?
 
-<Keuze :opties="['Aandacht is beperkt: een melding trekt hem van de taak', 'Je ogen kunnen niet scherpstellen', 'Het scherm is te klein', 'Je leest alleen wat je eerder las']" :goed="0" />
+<Keuze :opties="['Aandacht is beperkt: een melding trekt die weg', 'Je ogen kunnen niet scherpstellen', 'Het scherm is te klein', 'Je leest alleen wat je eerder las']" :goed="0" />
 
 <!--
 CONTROLE 4 (0:27 tot 0:29, doel 3). Wisbordjes omhoog, en dan pas klik ik.
@@ -227,9 +231,11 @@ clicks: 1
 
 Scherm 1: kies een maat (S, M of L). Scherm 2: typ de maat die je koos.
 
+Schrijf op: wat onthoud je, en hoe kan het beter?
+
 <v-click>
 
-Je moet één brok onthouden. Beter: scherm 2 toont de gekozen maat zelf.
+Je onthoudt de maat: één brok. Beter: scherm 2 toont die zelf.
 
 </v-click>
 
@@ -268,6 +274,8 @@ Ik loop eerst langs wie bij de wisbordjes twijfelde. Wie bij controle 2 tot en m
 2. Noem een ontwerp dat herkennen vraagt en een dat herinneren vraagt
 3. Waarom storen meldingen bij een taak?
 4. Wat snap je nog niet helemaal?
+
+Schrijf op een briefje met je naam.
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.

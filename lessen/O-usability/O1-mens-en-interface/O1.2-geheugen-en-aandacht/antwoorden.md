@@ -39,7 +39,7 @@ Veelgemaakte fout: 8 brokken bij ABCDEFGH. De leerling telt dan letters in plaat
 
 **a.**
 
-| gedraging | trekt aandacht? | kenmerk |
+| wat het scherm doet | trekt aandacht? | kenmerk |
 | --- | --- | --- |
 | Melding met geluid | ja | geluid |
 | Knipperende rode stip | ja | beweging en kleur |
@@ -56,7 +56,7 @@ Veelgemaakte fout: 8 brokken bij ABCDEFGH. De leerling telt dan letters in plaat
 
 ## Opdracht 5 (vwo)
 
-**a.** Bij Miller mochten de deelnemers herhalen in hun hoofd, en daarmee houd je meer vast. Bij Cowan werd herhalen voorkomen, dus bleef alleen de echte ruimte van het werkgeheugen over: ongeveer vier.
+**a.** Bij Miller konden mensen herhalen in hun hoofd en dingen groeperen, en daarmee houd je meer vast. Cowan keek naar proeven waarin dat niet lukte. Dan blijft alleen de ruimte van het werkgeheugen over: ongeveer vier.
 
 **b.** Bij een app onthoud je de opties meestal zonder ze te herhalen, terwijl je al naar iets anders kijkt. Dan geldt vier. Wie van zeven uitgaat, denkt dat zes opties passen, maar de gebruiker houdt ze niet allemaal vast.
 

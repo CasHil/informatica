@@ -36,7 +36,7 @@ Vaste woorden: **werkgeheugen**, **brok** (chunk, één keer genoemd), **herinne
 | 0:04 | Ontdekken | 3 en 4 | Toont twee rijen van elf letters, zeven seconden elk | Schrijft op wat hij weet, telt |
 | 0:12 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
 | 0:13 | Uitleg: werkgeheugen | 6 en 7 | Geeft naam en getal, wisbordvraag | Schrijft een letter op |
-| 0:17 | Uitleg: herkennen | 8 tot 10 | Bedient het menuspel, wisbordvraag | Schrijft op, kruist aan |
+| 0:17 | Uitleg: herkennen | 8 tot 10 | Bedient het menuspel, wisbordvraag | Schrijft twee keer op wat hij weet |
 | 0:23 | Uitleg: aandacht | 11 tot 13 | Laat de rijen hardop doen, stopt de tijd | Zegt hardop waar het woord staat |
 | 0:29 | Voordoen | 14 | Denkt hardop bij het werkgeheugen | Kijkt, voorspelt bij klik 2 |
 | 0:34 | Begeleide inoefening | 15 | Laat een stroom verbeteren | Schrijft op het wisbordje |
@@ -45,11 +45,11 @@ Vaste woorden: **werkgeheugen**, **brok** (chunk, één keer genoemd), **herinne
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 14: 5 minuten, met een vraag aan de klas vóór klik 2.
 
-> **Loopt de les uit?** Laat op slide 8 alleen aankruisen (sla het opschrijven over), doe op slide 11 alleen lijst B, en kort het zelfstandig werken in tot opdracht 1 en 2a. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Laat op slide 8 alleen de lijst van achttien zien (sla het opschrijven over), doe op slide 11 alleen lijst B, en kort het zelfstandig werken in tot opdracht 1 en 2a. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Welk doel vind je zonder te zoeken? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 4 minuten.** Wat vind je zonder te zoeken? Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: B, één groot rondje tussen kleine (één kenmerk: grootte).
 - A of D: de leerling ziet een combinatie van kleur en vorm niet als zoeken.
@@ -75,7 +75,7 @@ Vraag daarna mondeling: "Regel 6 zegt: laat herkennen, niet onthouden. Wat betek
 
 **Slides 6 en 7, 4 minuten.** Het werkgeheugen houdt ongeveer vier brokken vast (Cowan, 2001). Zeg erbij dat oudere bronnen zeven noemen (Miller, 1956); vwo zoekt in opdracht 5 uit waarom. Slide 7 is moment 2.
 
-**Slides 8 tot 10, 6 minuten.** Het menuspel: negen woorden, acht seconden. De klas schrijft eerst op wat ze nog weet (herinneren) en kruist dan aan in een lijst van achttien (herkennen). Geef daarna de naam. Koppel het aan regel 6: "Daarom zegt de regel: laat herkennen. Herkennen kost geen plek in je werkgeheugen." Slide 10 is moment 3.
+**Slides 8 tot 10, 6 minuten.** Het menuspel: negen woorden, acht seconden. De klas schrijft eerst op wat ze nog weet (herinneren) en schrijft dan op welke uit een lijst van achttien erbij stonden (herkennen). Geef daarna de naam. Koppel het aan regel 6: "Daarom zegt de regel: laat herkennen. Herkennen kost geen plek in je werkgeheugen." Slide 10 is moment 3.
 
 **Slides 11 tot 13, 6 minuten.** Het woord LINKS of RECHTS staat links of rechts op het scherm. Zeg: "Zeg hardop waar het woord staat, niet wat er staat. Allemaal tegelijk."
 
@@ -96,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 2 | Welk doel vind je zonder te zoeken? | B (één groot rondje) | voorkennis | Nog één voorbeeld uit O1.1 |
+| 1 | 2 | Wat vind je zonder te zoeken? | B (één groot rondje) | voorkennis | Nog één voorbeeld uit O1.1 |
 | 2 | 7 | NOSVWOAVG: hoeveel brokken? | B (3) | 1 | FIETSBOOMKAARTLAMP op het bord |
 | 3 | 10 | Welk ontwerp vraagt om herkennen? | D (laatste zoekopdrachten) | 2 | Twee voorbeelden uit het menuspel |
 | 4 | 13 | Waarom lukt invullen slecht met meldingen? | A (aandacht is beperkt) | 3 | Terug naar slide 11, lijst B |
@@ -147,7 +147,7 @@ Na de les: vraag 1: vier … %, zeven … %, elf … %, anders … %. Heeft mind
 - **Havo:** brokken tellen, herkennen en herinneren benoemen, een stroom over twee schermen verbeteren.
 - **Vwo:** opdracht 5: waarom Miller zeven vond en Cowan vier (herhalen in je hoofd, dat doet bij Baddeley en Hitch de fonologische lus), en wat dat betekent voor een menu.
 - **Sneller klaar:** opdracht 6, een eigen geheugentest bij een klasgenoot.
-- **Meer steun nodig:** opdracht 1 samen met de buur, met slide 14 nog op het scherm.
+- **Meer steun nodig:** opdracht 1 samen met de buur, met streepjes tussen de brokken.
 
 ## Misconcepties
 

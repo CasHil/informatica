@@ -8,7 +8,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 1: brokken tellen
 
-Vul de tabel in. Ga uit van iemand die bekende woorden en afkortingen kent. Voorbeeld: USBTV heeft 5 losse tekens en 2 brokken (USB en TV).
+Vul de tabel in. Ga uit van iemand die bekende woorden en afkortingen kent. Tel bij losse tekens elke letter en elk cijfer apart. Voorbeeld: USBTV heeft 5 losse tekens en 2 brokken (USB en TV).
 
 | tekens | losse tekens | brokken | wat maakt er een brok van? |
 | --- | --- | --- | --- |
@@ -41,11 +41,13 @@ Bij **herkennen** zie je iets en weet je dat je het kent. Bij **herinneren** moe
 
 Scherm 1 toont de code **7 4 1 5 2 8** en de knop "Verder". Scherm 2 vraagt: "Typ de code die je net zag." De code staat niet meer op scherm 2.
 
-**a.** Hoeveel brokken moet je onthouden als je elk cijfer los onthoudt? En als je er twee groepen van drie van maakt?
+**a.** Schrijf op hoeveel brokken je moet onthouden.
 
-...............................................................................................
+Elk cijfer los: ............ brokken
 
-**b.** Je onthoudt de code als twee groepen. Je moet ook onthouden bij welke winkel je koopt en voor welk bedrag. Dan verschijnt er een melding. Wat gebeurt er volgens het model in je werkgeheugen?
+Twee groepen van drie: ............ brokken
+
+**b.** Je onthoudt de code als twee groepen. Je moet ook onthouden bij welke winkel je koopt en voor welk bedrag. Dan verschijnt er een melding. Wat gebeurt er in je werkgeheugen?
 
 ...............................................................................................
 
@@ -70,7 +72,7 @@ Je bent een formulier aan het invullen. Dat is je taak.
 | Een pop-up "Meld je aan voor de nieuwsbrief" midden over het formulier | | |
 | Het veld waarin je nu typt, krijgt een andere kleur | | |
 
-**b.** Kies een regel uit de tabel die je taak nooit mag storen. Leg uit waarom.
+**b.** Kies uit de tabel iets wat je taak nooit mag storen. Leg uit waarom.
 
 ...............................................................................................
 
@@ -80,9 +82,9 @@ Je bent een formulier aan het invullen. Dat is je taak.
 
 ## Opdracht 5: zeven of vier? (vwo)
 
-Miller (1956) vond dat mensen ongeveer zeven brokken onthouden. Cowan (2001) vond er ongeveer vier. Bij Miller mochten de deelnemers de brokken in hun hoofd herhalen. Bij Cowan werd dat zo veel mogelijk voorkomen.
+Miller (1956) schreef dat mensen ongeveer zeven dingen kunnen nazeggen. Cowan (2001) kwam op ongeveer vier brokken. Hij keek naar proeven waarin mensen niet konden herhalen of groeperen.
 
-**a.** Leg uit waarom Miller op meer brokken uitkwam dan Cowan.
+**a.** Leg uit waarom Miller op een groter getal uitkwam dan Cowan.
 
 ...............................................................................................
 
@@ -90,7 +92,7 @@ Miller (1956) vond dat mensen ongeveer zeven brokken onthouden. Cowan (2001) von
 
 ...............................................................................................
 
-**c.** Welk getal neemt een ontwerper het veiligst als bovengrens?
+**c.** Van welk getal kan een ontwerper het veiligst uitgaan? Leg uit.
 
 ...............................................................................................
 
@@ -128,7 +130,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Teken vier vakjes. Zet in elk vakje één ding dat je moet onthouden.
 - **Opdracht 3, hint 2.** Bij c: wie of wat kan de code ook bewaren?
 - **Opdracht 4, hint 1.** Stel je voor dat je aan het typen bent. Waar zou je van opkijken?
-- **Opdracht 5, hint 1.** Kijk in de tekst bij de vraag wat de deelnemers van Miller wel mochten.
+- **Opdracht 5, hint 1.** Lees de laatste zin van het verhaaltje. Kon dat bij Miller wel?
 - **Opdracht 5, hint 2.** Bij b: reken uit wat er met zes opties gebeurt bij elk van de twee getallen.
 - **Opdracht 6, hint 1.** Kies voor de tweede rij stukjes die jullie allebei kennen.
 - **Opdracht 6, hint 2.** Bij d: denk aan woorden uit een hobby of sport die niet iedereen kent.

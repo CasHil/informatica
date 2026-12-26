@@ -34,7 +34,7 @@
     "component": "Herkennen",
     "slug": "herinneren-en-herkennen",
     "titel": "Herinneren en herkennen",
-    "intro": "Is aankruisen makkelijker dan zelf opschrijven? Je ziet negen woorden uit een menu. Klik op **Start**.",
+    "intro": "Is iets herkennen makkelijker dan het zelf bedenken? Je ziet negen woorden uit een menu. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Menu",
@@ -47,7 +47,7 @@
         "antwoord": "Meestal niet alle 9. Je moet de woorden zelf uit je geheugen halen: dat is herinneren."
       },
       {
-        "vraag": "Kijk dan naar de lijst van 18 en kruis aan wat erbij stond. Haal je er meer uit?",
+        "vraag": "Kijk dan naar de lijst van 18 en schrijf op welke erbij stonden. Haal je er meer uit?",
         "antwoord": "Ja, dat gaat bijna altijd beter. Je hoeft de woorden niet te bedenken, je ziet ze en denkt: die ken ik. Dat is herkennen."
       },
       {
