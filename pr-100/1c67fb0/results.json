@@ -1,0 +1,1627 @@
+{
+  "version": 3,
+  "sha": "1c67fb01caeee35f5333e8fb8ee28bdd5528a0ca",
+  "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
+  "preview": "https://pr-100.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "only the text and drawings of the lessons change, not how the site works.",
+  "criteria": [],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van scenario naar ontwerpidee"
+        },
+        {
+          "kind": "added",
+          "text": "Waar haakt een gebruiker bijna af?"
+        }
+      ],
+      "path": "/dia/UX2.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van scenario naar ontwerpidee"
+        },
+        {
+          "kind": "added",
+          "text": "Waar haakt een gebruiker bijna af?"
+        }
+      ],
+      "path": "/dia/UX2.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van scenario naar ontwerpidee"
+        },
+        {
+          "kind": "added",
+          "text": "Waar haakt een gebruiker bijna af?"
+        }
+      ],
+      "path": "/dia/UX2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van scenario naar ontwerpidee"
+        },
+        {
+          "kind": "added",
+          "text": "Waar haakt een gebruiker bijna af?"
+        }
+      ],
+      "path": "/dia/UX2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "De reis van een gebruiker in kaart brengen"
+        }
+      ],
+      "path": "/domein/ux/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "De reis van een gebruiker in kaart brengen"
+        }
+      ],
+      "path": "/domein/ux/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        }
+      ],
+      "path": "/les/UX2.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        }
+      ],
+      "path": "/les/UX2.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        }
+      ],
+      "path": "/les/UX2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        }
+      ],
+      "path": "/les/UX2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        }
+      ],
+      "path": "/les/UX2.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        }
+      ],
+      "path": "/les/UX2.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        },
+        {
+          "before": "page-13-spot-9-before.png",
+          "after": "page-13-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden UX2.2: De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden UX2.2: De reis van een gebruiker in kaart brengen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. Het dalpunt is stap 5 (cijfer 1). De oorzaak in de rij Denkt: hij weet niet of het pakket is aangekomen. Stap 3 (cijfer 2) is het tweede dal; wie dat kiest, heeft een goede tweede keuze maar geen dalpunt: het laagste cijfer wint."
+        },
+        {
+          "kind": "added",
+          "text": "b. Het dalpunt is stap 5 (cijfer 1). De oorzaak in de rij Denkt: hij weet niet of het pakket is aangekomen. Stap 3 (cijfer 2) is het tweede dal; wie dat kiest, heeft een goede tweede keuze maar geen dalpunt: het laagste cijfer wint. Wie zelf ook stap 3 een 1 gaf, kiest stap 3 of stap 5 met een reden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 4 (stap 3). Goed: cijfer 2 en een woord als gefrustreerd, geërgerd, gedoe. Fout: cijfer 4 of 5 (de leerling kijkt naar wat Daan doet, niet naar wat hij denkt); een woord als \"formulier\" (dat is een voorwerp, geen gevoel). Bij cijfer 3: vraag welke zin uit het scenario dat gevoel rechtvaardigt."
+        },
+        {
+          "kind": "added",
+          "text": "Controle 4 (stap 3). Goed: cijfer 1 of 2 en een woord als gefrustreerd, geërgerd, gedoe. Fout: cijfer 4 of 5 (de leerling kijkt naar wat Daan doet, niet naar wat hij denkt); een woord als \"formulier\" (dat is een voorwerp, geen gevoel). Bij cijfer 3: vraag welke zin uit het scenario dat gevoel rechtvaardigt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een goede keuze noemt twee van drie: diepte van het dal (een cijfer 1 weegt zwaarder dan een 2), bereik (hoeveel van de persona's of van het scenario erdoor geraakt worden) en of een prototype het kan laten zien. Een leerling die kiest omdat het \"leuker\" is, krijgt de vraag: \"Wat zie je in de test?\""
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Een goede keuze noemt twee van drie: diepte van het dal (een cijfer 1 weegt zwaarder dan een 2), bereik (hoeveel van de persona's of van het scenario erdoor geraakt worden) en of een prototype het kan laten zien. Een leerling die kiest omdat het \"leuker\" is, krijgt de vraag: \"Wat zie je in de test?\""
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Ja. Voorbeeld: bijna iedereen komt langs het ondiepe dal en bijna niemand langs het diepe. Ook goed: het diepe dal kun je niet in een prototype tonen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Welk idee heeft een meetbaar effect? D (framenummer niet verplicht, tikken tellen)"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Daan stap 3: cijfer en woord cijfer 2, gefrustreerd of geërgerd"
+        },
+        {
+          "kind": "added",
+          "text": "3 Welk idee heeft een meetbaar effect? D (de wachttijd tonen en tellen wie hem kan noemen)"
+        },
+        {
+          "kind": "added",
+          "text": "4 Daan stap 3: cijfer en woord cijfer 1 of 2, gefrustreerd of geërgerd"
+        }
+      ],
+      "path": "/les/UX2.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden UX2.2: De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden UX2.2: De reis van een gebruiker in kaart brengen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. Het dalpunt is stap 5 (cijfer 1). De oorzaak in de rij Denkt: hij weet niet of het pakket is aangekomen. Stap 3 (cijfer 2) is het tweede dal; wie dat kiest, heeft een goede tweede keuze maar geen dalpunt: het laagste cijfer wint."
+        },
+        {
+          "kind": "added",
+          "text": "b. Het dalpunt is stap 5 (cijfer 1). De oorzaak in de rij Denkt: hij weet niet of het pakket is aangekomen. Stap 3 (cijfer 2) is het tweede dal; wie dat kiest, heeft een goede tweede keuze maar geen dalpunt: het laagste cijfer wint. Wie zelf ook stap 3 een 1 gaf, kiest stap 3 of stap 5 met een reden."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 4 (stap 3). Goed: cijfer 2 en een woord als gefrustreerd, geërgerd, gedoe. Fout: cijfer 4 of 5 (de leerling kijkt naar wat Daan doet, niet naar wat hij denkt); een woord als \"formulier\" (dat is een voorwerp, geen gevoel). Bij cijfer 3: vraag welke zin uit het scenario dat gevoel rechtvaardigt."
+        },
+        {
+          "kind": "added",
+          "text": "Controle 4 (stap 3). Goed: cijfer 1 of 2 en een woord als gefrustreerd, geërgerd, gedoe. Fout: cijfer 4 of 5 (de leerling kijkt naar wat Daan doet, niet naar wat hij denkt); een woord als \"formulier\" (dat is een voorwerp, geen gevoel). Bij cijfer 3: vraag welke zin uit het scenario dat gevoel rechtvaardigt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een goede keuze noemt twee van drie: diepte van het dal (een cijfer 1 weegt zwaarder dan een 2), bereik (hoeveel van de persona's of van het scenario erdoor geraakt worden) en of een prototype het kan laten zien. Een leerling die kiest omdat het \"leuker\" is, krijgt de vraag: \"Wat zie je in de test?\""
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Een goede keuze noemt twee van drie: diepte van het dal (een cijfer 1 weegt zwaarder dan een 2), bereik (hoeveel van de persona's of van het scenario erdoor geraakt worden) en of een prototype het kan laten zien. Een leerling die kiest omdat het \"leuker\" is, krijgt de vraag: \"Wat zie je in de test?\""
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Ja. Voorbeeld: bijna iedereen komt langs het ondiepe dal en bijna niemand langs het diepe. Ook goed: het diepe dal kun je niet in een prototype tonen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 Welk idee heeft een meetbaar effect? D (framenummer niet verplicht, tikken tellen)"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Daan stap 3: cijfer en woord cijfer 2, gefrustreerd of geërgerd"
+        },
+        {
+          "kind": "added",
+          "text": "3 Welk idee heeft een meetbaar effect? D (de wachttijd tonen en tellen wie hem kan noemen)"
+        },
+        {
+          "kind": "added",
+          "text": "4 Daan stap 3: cijfer en woord cijfer 1 of 2, gefrustreerd of geërgerd"
+        }
+      ],
+      "path": "/les/UX2.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het werkblad, één per leerling, met de reservekaart."
+        },
+        {
+          "kind": "added",
+          "text": "Het werkblad, één per leerling, met de reservekaart. Deel het uit bij slide 3. Achteraan staan hints."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik schrijf op wat je kunt zien, zoals een camera: ze vult het formulier in. Niet wat ze ervan vindt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Nu wat ze in haar hoofd zegt: Waarom een account? Wat is een framenummer? Daar kijk ik straks weer naar.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wat voelt ze? Dat haal ik uit wat ik net las: gefrustreerd. Eén woord.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 93 min"
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Per stap een cijfer van 1 tot 5 voor het gevoel. Gefrustreerd is 1, opgelucht is 5. Dan trek ik de lijn.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Het laagste punt is stap 3. Daar zakten ook bijna alle lijnen van de klas.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Waarom? In de rij Denkt staat: waarom een account, wat is een framenummer. Ze snapt niet waarom het formulier dit vraagt. Dat is de oorzaak, niet het formulier zelf.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 113 min Laat eerst iedereen tegen de buur zeggen wat hij zou veranderen."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Mijn idee: een afspraak zonder account, en het framenummer is niet verplicht. Eén ding, concreet genoeg om te tekenen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Welk effect verwacht ik? Op doen: minder stappen. Op voelen: minder ergernis.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Hoe zie ik in een test dat het werkt? Ik tel de tikken tot de bevestiging en kijk of de tester afhaakt. Zonder meetteken is het alleen een wens.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 93 min De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 113 min Laat eerst iedereen tegen de buur zeggen wat hij zou veranderen. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 12 Welk idee heeft een effect dat je kunt meten? D (framenummer niet verplicht, tikken tellen) 3 Slide 11 nog eens doorklikken"
+        },
+        {
+          "kind": "added",
+          "text": "3 12 Noor weet niet hoe lang ze moet wachten. Welk idee kun je meten? D (de wachttijd tonen en tellen wie hem kan noemen) 3 Slide 11, klik 1 tot en met 3: \"Wat zie je in de test als dit werkt?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 13 Daan, stap 3: cijfer en één woord voor het gevoel Cijfer 2, een woord als gefrustreerd 1 Stap 4 van Daan samen doen"
+        },
+        {
+          "kind": "added",
+          "text": "4 13 Daan, stap 3: cijfer en één woord voor het gevoel Cijfer 1 of 2, een woord als gefrustreerd 1 Stap 4 van Daan samen doen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Jij doet: iedereen vult stap 3 alleen in en zet cijfer en woord op het wisbordje. Goed: cijfer 2 en een woord als gefrustreerd. Dat is controle 4."
+        },
+        {
+          "kind": "added",
+          "text": "Jij doet: iedereen vult stap 3 alleen in en zet cijfer en woord op het wisbordje. Goed: 1 of 2, met een woord als gefrustreerd. Twee keer het laagste cijfer? Dan mag allebei; de leerling kiest er een en zegt waarom. Dat is controle 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, A: mooier, maar de oorzaak blijft. B werkt aan een stap die goed ging. C laat Noor nog meer lezen."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3, A: mooier, maar de oorzaak blijft. B werkt aan een stap die goed ging. C geeft Noor alleen meer te lezen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 Twee ideeën vergelijken extra thuis 8"
+        },
+        {
+          "kind": "added",
+          "text": "6 Twee ideeën vergelijken (extra) extra thuis 8"
+        }
+      ],
+      "path": "/les/UX2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX2.1 Voor wie ontwerp je? Persona's en scenario's"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.1 Persona's en scenario's: voor wie ontwerp je?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het werkblad, één per leerling, met de reservekaart."
+        },
+        {
+          "kind": "added",
+          "text": "Het werkblad, één per leerling, met de reservekaart. Deel het uit bij slide 3. Achteraan staan hints."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik schrijf op wat je kunt zien, zoals een camera: ze vult het formulier in. Niet wat ze ervan vindt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Nu wat ze in haar hoofd zegt: Waarom een account? Wat is een framenummer? Daar kijk ik straks weer naar.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Wat voelt ze? Dat haal ik uit wat ik net las: gefrustreerd. Eén woord.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 93 min"
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Per stap een cijfer van 1 tot 5 voor het gevoel. Gefrustreerd is 1, opgelucht is 5. Dan trek ik de lijn.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Het laagste punt is stap 3. Daar zakten ook bijna alle lijnen van de klas.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Waarom? In de rij Denkt staat: waarom een account, wat is een framenummer. Ze snapt niet waarom het formulier dit vraagt. Dat is de oorzaak, niet het formulier zelf.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 113 min Laat eerst iedereen tegen de buur zeggen wat hij zou veranderen."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Mijn idee: een afspraak zonder account, en het framenummer is niet verplicht. Eén ding, concreet genoeg om te tekenen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Welk effect verwacht ik? Op doen: minder stappen. Op voelen: minder ergernis.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Hoe zie ik in een test dat het werkt? Ik tel de tikken tot de bevestiging en kijk of de tester afhaakt. Zonder meetteken is het alleen een wens.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 93 min De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 113 min Laat eerst iedereen tegen de buur zeggen wat hij zou veranderen. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 12 Welk idee heeft een effect dat je kunt meten? D (framenummer niet verplicht, tikken tellen) 3 Slide 11 nog eens doorklikken"
+        },
+        {
+          "kind": "added",
+          "text": "3 12 Noor weet niet hoe lang ze moet wachten. Welk idee kun je meten? D (de wachttijd tonen en tellen wie hem kan noemen) 3 Slide 11, klik 1 tot en met 3: \"Wat zie je in de test als dit werkt?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 13 Daan, stap 3: cijfer en één woord voor het gevoel Cijfer 2, een woord als gefrustreerd 1 Stap 4 van Daan samen doen"
+        },
+        {
+          "kind": "added",
+          "text": "4 13 Daan, stap 3: cijfer en één woord voor het gevoel Cijfer 1 of 2, een woord als gefrustreerd 1 Stap 4 van Daan samen doen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Jij doet: iedereen vult stap 3 alleen in en zet cijfer en woord op het wisbordje. Goed: cijfer 2 en een woord als gefrustreerd. Dat is controle 4."
+        },
+        {
+          "kind": "added",
+          "text": "Jij doet: iedereen vult stap 3 alleen in en zet cijfer en woord op het wisbordje. Goed: 1 of 2, met een woord als gefrustreerd. Twee keer het laagste cijfer? Dan mag allebei; de leerling kiest er een en zegt waarom. Dat is controle 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, A: mooier, maar de oorzaak blijft. B werkt aan een stap die goed ging. C laat Noor nog meer lezen."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3, A: mooier, maar de oorzaak blijft. B werkt aan een stap die goed ging. C geeft Noor alleen meer te lezen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 Twee ideeën vergelijken extra thuis 8"
+        },
+        {
+          "kind": "added",
+          "text": "6 Twee ideeën vergelijken (extra) extra thuis 8"
+        }
+      ],
+      "path": "/les/UX2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad UX2.2: De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad UX2.2: De reis van een gebruiker in kaart brengen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je volgt een gebruiker stap voor stap en bedenkt wat beter kan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het dalpunt en de oorzaak op. Dalpunt: stap ...... Oorzaak (uit de rij Denkt): ........................................"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het dalpunt en de oorzaak op. Dalpunt: stap ...... Oorzaak: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het dalpunt is stap ...... De oorzaak (uit de rij Denkt) is: ........................................"
+        },
+        {
+          "kind": "added",
+          "text": "Het dalpunt is stap ...... De oorzaak is: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies a of b."
+        },
+        {
+          "kind": "added",
+          "text": "Kies a of b. Schrijf of teken op de achterkant."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 6: Kies welk idee je bouwt (vwo)"
+        },
+        {
+          "kind": "removed",
+          "text": "Dit is huiswerk. Je hebt twee ideeën nodig: koos je bij opdracht 5 voor a, doe dan eerst ook 5b. Je hebt nu twee ontwerpideeën voor twee dalpunten, maar je kunt er in de volgende les maar één bouwen. Kies er een en geef in vier zinnen twee redenen. Denk aan hoe diep het dalpunt is, hoeveel van het scenario erover gaat en of je het in een prototype kunt laten zien."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: Kies welk idee je bouwt (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Dit is huiswerk voor vwo."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Je hebt twee ideeën nodig: koos je bij opdracht 5 voor a, doe dan eerst ook 5b. Je hebt nu twee ontwerpideeën voor twee dalpunten, maar je kunt er in de volgende les maar één bouwen. Kies er een en geef in vier zinnen twee redenen. Denk aan hoe diep het dalpunt is, hoeveel van het scenario erover gaat en of je het in een prototype kunt laten zien."
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een geval waarin je beter het ondiepste van de twee dalen eerst aanpakt? Leg uit met een voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 0, hint 1. Lees één zin. Zou jij daar blij of boos zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Bij Doet: wat zie je Daan in die zin doen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij Denkt: welke vraag zou Daan zichzelf daar stellen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Bij b: kijk in de rij Denkt van je dalpunt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Onderstreep in je scenario alles wat je persona doet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Vul eerst de hele rij Doet in en daarna pas de rij Denkt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Neem de rij Cijfer over en zet per stap één punt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Kijk in de rij Denkt van je dalpunt, en ook een stap ervoor."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Wat zou je persona daar niet meer hoeven doen of vragen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 3. Bij b: stel je een tester voor. Wat zie je die doen als het lukt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: kies iemand die de dienst veel vaker of juist nooit gebruikt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Leg de cijfers van je twee dalen naast elkaar."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij b: kijk of iedereen langs allebei de stappen komt."
+        }
+      ],
+      "path": "/les/UX2.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad UX2.2: De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad UX2.2: De reis van een gebruiker in kaart brengen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je volgt een gebruiker stap voor stap en bedenkt wat beter kan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het dalpunt en de oorzaak op. Dalpunt: stap ...... Oorzaak (uit de rij Denkt): ........................................"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf het dalpunt en de oorzaak op. Dalpunt: stap ...... Oorzaak: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het dalpunt is stap ...... De oorzaak (uit de rij Denkt) is: ........................................"
+        },
+        {
+          "kind": "added",
+          "text": "Het dalpunt is stap ...... De oorzaak is: ........................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies a of b."
+        },
+        {
+          "kind": "added",
+          "text": "Kies a of b. Schrijf of teken op de achterkant."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 6: Kies welk idee je bouwt (vwo)"
+        },
+        {
+          "kind": "removed",
+          "text": "Dit is huiswerk. Je hebt twee ideeën nodig: koos je bij opdracht 5 voor a, doe dan eerst ook 5b. Je hebt nu twee ontwerpideeën voor twee dalpunten, maar je kunt er in de volgende les maar één bouwen. Kies er een en geef in vier zinnen twee redenen. Denk aan hoe diep het dalpunt is, hoeveel van het scenario erover gaat en of je het in een prototype kunt laten zien."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: Kies welk idee je bouwt (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Dit is huiswerk voor vwo."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Je hebt twee ideeën nodig: koos je bij opdracht 5 voor a, doe dan eerst ook 5b. Je hebt nu twee ontwerpideeën voor twee dalpunten, maar je kunt er in de volgende les maar één bouwen. Kies er een en geef in vier zinnen twee redenen. Denk aan hoe diep het dalpunt is, hoeveel van het scenario erover gaat en of je het in een prototype kunt laten zien."
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een geval waarin je beter het ondiepste van de twee dalen eerst aanpakt? Leg uit met een voorbeeld."
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "......................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 0, hint 1. Lees één zin. Zou jij daar blij of boos zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Bij Doet: wat zie je Daan in die zin doen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij Denkt: welke vraag zou Daan zichzelf daar stellen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Bij b: kijk in de rij Denkt van je dalpunt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Onderstreep in je scenario alles wat je persona doet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Vul eerst de hele rij Doet in en daarna pas de rij Denkt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Neem de rij Cijfer over en zet per stap één punt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Kijk in de rij Denkt van je dalpunt, en ook een stap ervoor."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Wat zou je persona daar niet meer hoeven doen of vragen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 3. Bij b: stel je een tester voor. Wat zie je die doen als het lukt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: kies iemand die de dienst veel vaker of juist nooit gebruikt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Leg de cijfers van je twee dalen naast elkaar."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij b: kijk of iedereen langs allebei de stappen komt."
+        }
+      ],
+      "path": "/les/UX2.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "1 Welk deel is de naam van het scherm? B (id=\"tijd\")"
+        },
+        {
+          "kind": "added",
+          "text": "1 Wat is de naam van dit scherm? B (betaal)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        }
+      ],
+      "path": "/les/UX2.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "1 Welk deel is de naam van het scherm? B (id=\"tijd\")"
+        },
+        {
+          "kind": "added",
+          "text": "1 Wat is de naam van dit scherm? B (betaal)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "UX2.2 De reis van een gebruiker"
+        },
+        {
+          "kind": "added",
+          "text": "UX2.2 De reis van een gebruiker in kaart brengen"
+        }
+      ],
+      "path": "/les/UX2.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
