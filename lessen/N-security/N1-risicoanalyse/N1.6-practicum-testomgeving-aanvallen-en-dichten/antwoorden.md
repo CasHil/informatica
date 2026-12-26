@@ -1,4 +1,4 @@
-# Antwoorden N1.6: Een testomgeving aanvallen en dichten
+# Antwoorden N1.6: Practicum: een testomgeving aanvallen en beveiligen
 
 Alle code en alle uitvoer zijn met Python 3.13 gedraaid. De tests lopen eerst, de probes daarna, in hetzelfde bestand.
 
@@ -108,6 +108,8 @@ Uitvoer: `tests goed`.
 | `bestaat("sam")` | True | True |
 | `bestaat("eva")` | False | True |
 
+Met de lus van vier rondes zijn links en rechts in elke regel gelijk. Met de tests in hetzelfde bestand staat er in de derde en vierde regel al `Geblokkeerd`.
+
 Na de fix geeft `bestaat` voor alle namen True: de melding verraadt niets meer. (`bestaat("daan")` geeft ook True doordat daan geblokkeerd is: de uitkomst `"Geblokkeerd"` is niet gelijk aan `"Onbekende gebruiker"`, maar dat zegt niets over of daan bestaat, want elke naam wordt na drie pogingen geblokkeerd.)
 
 Een leerling die `pogingen` pas aanmaakt voor namen in `gebruikers`, laat gat 1 half open: `bestaat("sam")` geeft na vier pogingen `"Geblokkeerd"`, `bestaat("eva")` blijft `"Naam of pin klopt niet"`. De namen komen dan toch terug. Dat is de hertest van opdracht 4c in actie. Let op: `bestaat` zelf geeft hier nog steeds True voor beide namen, want hij vergelijkt alleen met de oude melding. Laat hem `inloggen("sam", "0000")` en `inloggen("eva", "0000")` vier keer aanroepen en de antwoorden naast elkaar zetten: bij sam staat er de vierde keer "Geblokkeerd", bij eva niet.
@@ -196,6 +198,8 @@ Let op: de pins staan nog in de aanroepen van `registreren` onderaan. In een ech
 3. Niemand merkt dat een naam wordt aangevallen: de blokkade gebeurt stil. Maatregel: na drie fouten krijgt de beheerder een melding; prijs: iemand moet ernaar kijken. (Dit is signaleren, geen van de drie eigenschappen rechtstreeks; het is goed als de leerling dat zegt.)
 
 Elk antwoord dat een risico, een eigenschap, kans en gevolg met reden en een maatregel met prijs noemt, is goed. Voorbeeld bij 1: kans 2 (een aanvaller hoeft alleen Sams naam te weten), gevolg 2 (Sam kan een tijd niet inloggen), risico 4, midden, verkleinen met een blokkade die na tien minuten vervalt. Een leerling die "het is nu helemaal veilig" schrijft, begrijpt de afweging niet.
+
+**5.** (I) Niet helemaal. Het programma weet alleen de naam en de pin, niet wie er typt. Een grens per naam laat een ander Sam buitensluiten. Zonder grens kan iemand alle pins proberen. Je kunt het kleiner maken: een wachttijd die langer wordt, een grens per apparaat of een tweede stap. Een goed antwoord noemt dat er altijd een prijs blijft.
 
 ## Exit-ticket
 

@@ -1,4 +1,4 @@
-# Antwoorden N2.6: Zo werkt RSA
+# Antwoorden N2.6: Hoe RSA-versleuteling werkt
 
 Alle getallen zijn met Python nagerekend (Python 3.13; elke versie vanaf 3.8 geeft hetzelfde).
 
@@ -8,10 +8,10 @@ Alle getallen zijn met Python nagerekend (Python 3.13; elke versie vanaf 3.8 gee
 
 **b.** (T1)
 
-| d | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 3 × d | 3 | 6 | 9 | 12 | 15 | 18 | 21 |
-| rest bij 20 | 3 | 6 | 9 | 12 | 15 | 18 | 1 |
+| d | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 3 × d | 3 | 6 | 9 | 12 | 15 | 18 | 21 | 24 | 27 |
+| rest bij 20 | 3 | 6 | 9 | 12 | 15 | 18 | 1 | 4 | 7 |
 
 d = **7**.
 
@@ -76,13 +76,13 @@ Uitvoer: **43** (7 × 43 = 301, 5 × 60 = 300, rest 1).
 
 **e.** (T1) De meting hangt af van de computer: ongeveer **0,4 seconde** (0,2 tot 1 seconde is goed).
 
-**f.** (I) Schatting voor priemgetallen van 20 cijfers: dat zijn 12 cijfers meer. Elke twee cijfers erbij is honderd keer zoveel werk, dus zes keer honderd keer zoveel: 10 tot de macht 12 keer zoveel. Dat is ongeveer 4 maal 10 tot de macht 11 seconden, rond de **12 000 jaar**. Goed is: tienduizenden jaren of "veel langer dan een mensenleven". Een leerling die 10 seconden of 100 seconden zegt, denkt nog lineair: terug naar slide 5.
+**f.** (I) Schatting voor priemgetallen van 20 cijfers: dat zijn 12 cijfers meer. Elke twee cijfers per priemgetal erbij is honderd keer zoveel werk, dus zes keer honderd keer zoveel: 10 tot de macht 12 keer zoveel. Dat is ongeveer 4 maal 10 tot de macht 11 seconden, rond de **12 000 jaar**. Goed is: tienduizenden jaren of "veel langer dan een mensenleven". Een leerling die 10 seconden of 100 seconden zegt, denkt nog lineair: terug naar slide 5.
 
 ## Opdracht 5: Lees een bericht zonder d (verdieping)
 
-**a.** (T2) De tabel koppelt 17 aan H, 1 aan A, 23 aan L, 20 aan O, enzovoort.
+**a.** (T2) De tabel koppelt 1 aan A, 26 aan P, 15 aan E, 23 aan L, enzovoort.
 
-**b.** (T2) `HALLO`.
+**b.** (T2) `APPEL`.
 
 **c.** (I) De aanvaller heeft het slot ook: hij versleutelt alle mogelijke berichten (26 letters) en legt ze naast het onderschepte bericht. Dat werkt zolang er weinig mogelijke berichten zijn.
 
@@ -93,6 +93,8 @@ Uitvoer: **43** (7 × 43 = 301, 5 × 60 = 300, rest 1).
 **a.** (T1) `pow(8, 27, 55)` is **2**. `pow(2, 3, 55)` is **8**. Je krijgt de oorspronkelijke 8 terug.
 
 **b.** (I) Alleen wie d kent, kan s berekenen waarvoor `pow(s, e, n)` weer m geeft. Iedereen heeft e en n, dus iedereen kan controleren. Dat is een handtekening: iedereen ziet dat het van Sam komt. Dit klopt alleen als d echt geheim is. Bij N2.3 wordt de hash van het bericht zo ondertekend, niet het bericht zelf.
+
+**c.** (I) Ja. Kies eerst s en reken dan `m = pow(s, 3, 55)`. Met s = 7 is m = 13: de controle klopt, zonder d. Eve kan niet kiezen welk bericht er uitkomt. Daarom ondertekent Sam de hash: Eve zou dan een bericht moeten vinden waarvan de hash precies m is, en dat lukt niet.
 
 ## Exit-ticket
 
