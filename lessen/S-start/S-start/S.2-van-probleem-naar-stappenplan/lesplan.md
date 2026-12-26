@@ -10,11 +10,11 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | S.1 Wat is informatica? Een probleem oplossen zonder computer |
-| **Volgende les** | D1.1 Je eerste programma: opdrachten in volgorde |
+| **Vorige les** | S.1 Wat is informatica? |
+| **Volgende les** | D1.1 Je eerste programma in Python |
 | **Voorkennis** | uit S.1: een computer lost een puzzel op door vaste stappen te volgen, zonder hem te snappen. Van buiten school: een routebeschrijving of recept volgen, de vakjes van zeeslag (A1, B3) |
 
-Gebruik steeds het woord **stappenplan**; "algoritme" komt pas in B1.1. Elke regel van een stappenplan heet een **opdracht**. De leerlingen hebben geen computer nodig.
+Gebruik steeds het woord **stappenplan**; "algoritme" komt pas bij de lessen over algoritmen. Elke regel van een stappenplan heet een **opdracht**. De leerlingen hebben geen computer nodig.
 
 ## Leerdoelen
 
@@ -47,7 +47,7 @@ Het langste stuk uitleg achter elkaar is slide 6 en 7: 6 minuten, en de klas zeg
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** "Waarom kon een computer de puzzel van de wolf, de geit en de kool oplossen?" Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 3 minuten.** Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na. "Waarom kon een computer de puzzel van de wolf, de geit en de kool oplossen?" Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: B (hij volgt vaste stappen). Laat een leerling de stappen van S.1 noemen.
 - A of C: de leerling denkt dat een computer inzicht heeft.
@@ -60,19 +60,19 @@ Zeg daarna: "Iemand moet die stappen opschrijven. Vandaag ben jij dat."
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 en 4 | De robot doet wat er staat, niet wat je bedoelt | Vaste opdrachten, het raster |
-| 1 | 6 en 7 | Een stappenplan: alleen opdrachten die de robot kent, één per regel, van boven naar beneden | Het woord algoritme, Python, "vooruit 3" |
-| 2 | 9 en 10 | De robot merkt een fout niet; jij spoort hem op door regel voor regel uit te voeren | Foutmeldingen (D1.1) |
-| 3 | 12 tot 14 | Een stuk dat zich herhaalt, schrijf je één keer op met `herhaal ... keer` | Herhalen tot iets waar is (D1.7), keuzes (D1.5) |
+| 1 | 6 en 7 | Een stappenplan: alleen opdrachten die de robot kent, één per regel, van boven naar beneden | Het woord algoritme (volgt later), Python, "vooruit 3" |
+| 2 | 9 en 10 | De robot merkt een fout niet; jij spoort hem op door regel voor regel uit te voeren | Foutmeldingen (volgende les) |
+| 3 | 12 tot 14 | Een stuk dat zich herhaalt, schrijf je één keer op met `herhaal ... keer` | Herhalen tot iets waar is en keuzes (later, in Python) |
 
 **Slides 3 en 4, 9 minuten.** Jij bent de robot: vriendelijk en dom. Je vult nooit iets in.
 
 1. Slide 3, 2 minuten: tweetallen schrijven in hoogstens zes zinnen hoe jij het huisje moet tekenen. Zeg niets over hoe precies het moet.
-2. Zet de projectie op zwart of ga met je rug naar het scherm staan: "De robot kent de tekening niet." Een tweetal leest zin voor zin voor, en jij voert elke zin letterlijk uit op het bord (5 minuten). Bijvoorbeeld:
+2. Ga met je rug naar het scherm staan: "De robot kent de tekening niet." Een tweetal leest zin voor zin voor, en jij voert elke zin letterlijk uit op het bord (3 minuten). De andere tweetallen verbeteren intussen hun eigen zinnen. Zo voer je uit:
    - "Teken een vierkant": een piepklein vierkant in een hoek.
    - "Zet er een dak op": "Wat is een dak?"
    - "Trek een lijn naar rechts": een lijn van een halve meter. "Je zei niet hoe lang."
    - "En nog een keer": "Wat nog een keer?"
-3. Een tweede tweetal verbetert eerst twee minuten zijn zinnen en leest dan voor. Het wordt beter, zelden goed.
+3. Een tweede tweetal leest zijn verbeterde zinnen voor (2 minuten). Het wordt beter, zelden goed.
 4. Slide 4, 2 minuten: "Wat moet er beter aan jullie zinnen? Eén woord." Haal uit hun woorden drie eisen: de robot moet de opdracht **kennen**, een opdracht kan maar op **één manier**, en de **volgorde** telt. Pas dan de zin van slide 4.
 
 **Slide 6, 2 minuten.** Tik in de demo elke knop één keer aan. "Vooruit: één vakje in de richting waarin hij kijkt. Draaien: een kwartslag op zijn plek." Laat de robot omlaag kijken en vraag: "Ik tik draai links. Waar kijkt hij heen?" (voor de klas naar rechts). Links en rechts zijn van de robot.
@@ -83,14 +83,7 @@ Zeg daarna: "Iemand moet die stappen opschrijven. Vandaag ben jij dat."
 
 **Slide 7, 4 minuten.** De robot staat op C1 en kijkt omhoog, de vlag staat op E3. Splits eerst het probleem; zeg daarna bij elke regel dezelfde drie zinnen: "Waar staat hij? Waar kijkt hij heen? Wat moet er nu gebeuren?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik kijk eerst naar het hele probleem. De vlag staat twee rijen hoger en twee kolommen naar rechts. Drie stukken: omhoog, draaien, naar rechts." |
-| 1 | "Hij staat op C1 en kijkt omhoog, de goede kant. Eén vakje omhoog: vooruit." |
-| 2 | "Hij staat op C2 en moet naar rij 3. 'Twee keer vooruit' kent hij niet, dus ik schrijf de regel nog een keer." |
-| 3 | "Hij staat op C3, de goede rij. Nu naar rechts. 'Ga naar rechts' kent hij niet. Eerst draaien: draai rechts. Hij blijft op C3." |
-| 4 | "Hij kijkt naar rechts. Vooruit: hij staat op D3." |
-| 5 | "Nog een vakje: vooruit. Hij staat op de vlag. Vijf regels, drie stukken. Ik lees het stappenplan nog één keer na." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 4 zegt de klas de regel voor je klikt. Zeg erbij: splitsen komt vóór schrijven, en draaien en lopen zijn twee opdrachten.
 
@@ -117,7 +110,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 5 | 11 | Hoeveel opdrachten heeft jouw stappenplan? | 7 (8 is ook goed) | 2 | Opdracht 2a samen |
 | 6 | 12 | Welke figuur loopt de robot? | een vierkant | 1 | De regels in groepjes van drie doorklikken |
 | 7 | 14 | herhaal 3 keer: vooruit, draai links. Hoeveel opdrachten? | D (6) | 3 | De zes opdrachten uitschrijven, met een haak om elke ronde |
-| 7b | 14 | Dezelfde drie regels vier keer onder elkaar schrijven: is dat een herhaling met `herhaal`? (ja of nee) | Nee | 3 | Laat slide 13 nog eens zien: één keer schrijven, met `herhaal ... keer` erboven |
+| 7b | 14 | Sam schrijft `herhaal 3 keer: vooruit`, en daaronder `herhaal 3 keer: draai links`. Doet de robot nog hetzelfde? (ja of nee) | Nee | 3 | Beide stappenplannen uitschrijven en naast elkaar leggen |
 
 Wat een fout antwoord betekent:
 
@@ -129,7 +122,7 @@ Wat een fout antwoord betekent:
 - Moment 4, links: kijkt vanuit zichzelf. Laat het werkblad een kwartslag draaien.
 - Moment 5, 6: de draai vergeten. 8 kan ook fout zijn: vier keer vooruit van rij 1 naar rij 4 geeft 8 opdrachten, maar de robot eindigt dan op D5. Kijk dus ook naar het eindvakje. 9 of meer: een stap te veel, of een omweg.
 - Moment 7, B (3): telt de rondes. A (2): leest de herhaling niet mee. C (5): telt op in plaats van te vermenigvuldigen.
-- Moment 7b, ja: verwart steeds opnieuw uitschrijven met een herhaling.
+- Moment 7b, ja: denkt dat elke opdracht zijn eigen herhaling krijgt.
 
 **Slide 11, 6 minuten: opdracht 1.** De robot moet van A1 naar D4.
 
@@ -142,16 +135,16 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 9 minuten.** Begin pas als moment 5 en 7 goed gingen. Zo niet, doe dan eerst opdracht 2a en 4a klassikaal en kort de tijd in.
 
-De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 2a, 4 en 5a. De eerste twee minuten werkt iedereen alleen. Wat niet af is, is huiswerk.
+De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 4a, 5a, 5c en 5d. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wat niet af is, is huiswerk.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Van A1 naar de vlag | samen (slide 11) | samen (slide 11) |
-| 2 | Een stappenplan uitvoeren | in de les | a in de les |
+| 2 | Een stappenplan uitvoeren | in de les | a, alleen wie moment 5 fout had |
 | 3 | Een fout opsporen (havo) | in de les | overslaan |
-| 4 | Korter schrijven met herhaal | a in de les, b en c huiswerk | in de les |
-| 5 | Waarom werkt het? (vwo) | overslaan | a in de les, b tot en met e huiswerk |
-| 6 | Een trap en een eigen opdracht (extra) | wie klaar is | wie klaar is |
+| 4 | Korter schrijven met herhaal | a in de les, b en c huiswerk | a in de les, b en c huiswerk |
+| 5 | Waarom werkt het? (vwo) | overslaan | a, c en d in de les, b en e huiswerk |
+| 6 | Kom je altijd terug? (extra) | wie klaar is | wie klaar is |
 
 Wie bij moment 5 of 7 fout had, maakt eerst met jou opdracht 2a. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3 en 4). Wie vastloopt, schuift een gum als robot over het raster.
 
@@ -163,14 +156,14 @@ Wie bij moment 5 of 7 fout had, maakt eerst met jou opdracht 2a. Vraag tijdens h
 2. De vlag staat op B3. Verbeter het stappenplan. (doel 2: vooruit, vooruit, draai rechts, vooruit)
 3. Schrijf korter: vooruit, draai links, vooruit, draai links. (doel 3: herhaal 2 keer: vooruit, draai links)
 
-Na de les: per vraag goed … %. Zet wie bij vraag 2 vastliep in D1.1 naast iemand die het goed had.
+Na de les: per vraag goed … %. Zet wie bij vraag 2 vastliep in de eerste Python-les (D1.1) naast iemand die het goed had.
 
 **Slide 17, 1 minuut.** "Onze robot kent drie opdrachten. Python kent er meer, maar de regels blijven: alleen opdrachten die hij kent, precies opgeschreven, van boven naar beneden."
 
 ## Differentiatie havo/vwo
 
 - **Havo:** stappenplannen uitvoeren, schrijven en verbeteren, en een gegeven herhaling korter opschrijven. De nadruk ligt op precies lezen wat er staat.
-- **Vwo:** schrijft zelf herhalingen (ook een rechthoek) en redeneert over stappenplannen in het algemeen: waarom een vierkant altijd sluit, dat één draaiopdracht genoeg is, en waarom m + k + 1 opdrachten niet korter kan. Dat is de aanloop naar correctheid en efficiëntie in B1.
+- **Vwo:** schrijft zelf herhalingen (ook een rechthoek) en redeneert over stappenplannen in het algemeen: waarom een vierkant altijd sluit, dat één draaiopdracht genoeg is, en waarom m + k + 1 opdrachten niet korter kan. Zo leren ze nagaan of iets klopt en niet korter kan.
 - **Sneller klaar:** opdracht 6.
 - **Meer steun nodig:** een gum met een pijltje als robot op het werkblad. Draai bij een draai het werkblad mee.
 
@@ -180,7 +173,7 @@ Na de les: per vraag goed … %. Zet wie bij vraag 2 vastliep in D1.1 naast iema
 | --- | --- | --- | --- | --- |
 | Stappenplan | stappenplan | Opdrachten onder elkaar, in volgorde, die de robot allemaal kent | `vooruit`, `draai rechts`, `vooruit` | "Ga naar de vlag" |
 | Opdracht | opdracht | Eén regel van een stappenplan | `draai links` | "Ga naar rechts" |
-| Herhaling | herhaling | Een stuk dat je één keer opschrijft met `herhaal ... keer` erboven | `herhaal 4 keer:` met drie regels eronder | Dezelfde drie regels vier keer uitschrijven |
+| Herhaling | herhaling | Een stuk dat je één keer opschrijft met `herhaal ... keer` erboven | `herhaal 4 keer:` met drie regels eronder | Voor elke opdracht een eigen `herhaal` |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
@@ -190,6 +183,6 @@ Na de les: per vraag goed … %. Zet wie bij vraag 2 vastliep in D1.1 naast iema
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, kladpapier voor de zinnen bij het huisje, een bordstift voor jou als robot, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, stift en exit-briefje; per tweetal kladpapier; een bordstift voor jou. Naamstokjes.
 - Slide 6 en 11 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
-- Bij het voorlezen op slide 3 ziet de klas het huisje, de robot niet: zet de projectie op zwart of ga met je rug naar het scherm staan.
+- Bij het voorlezen op slide 3 ziet de klas het huisje, de robot niet: ga met je rug naar het scherm staan.

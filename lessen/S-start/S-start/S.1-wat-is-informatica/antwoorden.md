@@ -122,14 +122,11 @@ Er blijven 10 veilige over, en die staan alle 10 op de kaart.
 
 ## Opdracht 5
 
-**a.** (T2) Er zijn precies twee oplossingen:
+**a.** (I) Nee. Vaart de boer alleen of met één ding, dan blijven er links minstens twee dingen samen. Elk paar mag nu niet.
 
-- `GG_BB`, `G_GBB`, `GBG_B`, `GBGB_`, `GB_BG`, `_BGBG`, `B_GBG`, `BBG_G`, `BB_GG`
-- `GG_BB`, `GGB_B`, `G_BGB`, `_GBGB`, `BG_GB`, `BGBG_`, `BGB_G`, `B_BGG`, `BB_GG`
+**b.** (T2) Drie overtochten. Bijvoorbeeld: wolf en geit heen; de boer zet de wolf af en vaart met de geit terug; daarna geit en kool heen.
 
-**b.** (T2) 8 zetten.
-
-**c.** (T2) Korter kan niet: beide oplossingen hebben er 8, en andere oplossingen zijn er niet. De kaart heeft 23 toestanden, waarvan vier waarin alles vastzit (`_GGBB`, `GGBB_`, `B_GGB`, `GBB_G`).
+**c.** (I) Meteen: vanaf het begin is geen overtocht veilig, dus er komt geen nieuwe toestand bij. Het eind staat niet op de kaart, dus er is geen oplossing.
 
 ## Controlemomenten in de les
 

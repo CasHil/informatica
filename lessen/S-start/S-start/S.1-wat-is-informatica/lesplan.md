@@ -1,4 +1,4 @@
-# Lesplan S.1: Wat is informatica? Een probleem oplossen zonder computer
+# Lesplan S.1: Wat is informatica?
 
 Een boer wil een wolf, een geit en een kool naar de overkant brengen, maar er past er steeds maar één in de boot. Met snippers papier vinden tweetallen een oplossing in zeven overtochten. Kan het korter? Om dat zeker te weten tekenen de leerlingen een kaart van alle mogelijkheden. Precies zo lost een computer de puzzel op: hij probeert alles volgens vaste stappen en begrijpt er niets van.
 
@@ -66,8 +66,8 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 | --- | --- | --- | --- |
 | 0 | 4, 5, 6 | Een oplossing vinden is iets anders dan zeker weten dat het niet beter kan (zelf ervaren) | Nog geen notatie |
 | 1 | 8, 9 | Een toestand: precies opschrijven wie links en wie rechts staat | Nog geen kaart |
-| 2 | 10 tot en met 13 | De kaart van alle toestanden: een lijn is een overtocht, een route is een oplossing | De woorden graaf, knoop en toestandsruimte (B1, B3) |
-| 3 | 14 | Een computer volgt precieze stappen en probeert alles; hij hoeft de puzzel niet te snappen | Code, het woord "algoritme" (B1.1) |
+| 2 | 10 tot en met 13 | De kaart van alle toestanden: een lijn is een overtocht, een route is een oplossing | De woorden graaf, knoop en toestandsruimte (latere lessen over algoritmen) |
+| 3 | 14 | Een computer volgt precieze stappen en probeert alles; hij hoeft de puzzel niet te snappen | Code, het woord "algoritme" (volgt bij algoritmen) |
 
 **Slides 4 tot 6, 9 minuten.**
 
@@ -86,14 +86,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slide 10, 5 minuten.** Je bouwt het begin van de kaart, één klik per denkstap. Zeg bij elke toestand dezelfde drie zinnen: "Waar is de boer? Wat kan hij meenemen? Is wat er dan ontstaat veilig?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik begin met wat ik weet. Iedereen staat links: BWGK, streep, niemand." |
-| 1 | "Waar is de boer? Links. Wat kan hij meenemen? Niets, de wolf, de geit of de kool. Ik schrijf alle vier de overtochten op, ook als ik denk dat ze fout zijn." Vraag: "Welke van deze vier zijn veilig?" |
-| 2 | "Boer alleen weg: wolf, geit en kool blijven achter, mis. Wolf mee: geit en kool samen, mis. Kool mee: wolf en geit samen, mis. Alleen met de geit kan het: WK, streep, BG." |
-| 3 | "Waar is de boer? Rechts, met de geit. Met de geit terug ben ik weer bij het begin: dezelfde lijn, de andere kant op. Alleen terug geeft iets nieuws: BWK, streep, G. Veilig? Ja." |
-| 4 | "Waar is de boer? Links. Wolf mee: K, streep, BWG. Kool mee: W, streep, BGK. Allebei veilig, want de boer staat erbij. De kaart splitst." |
-| 5 | "Nu jullie. Waar is de boer in K, streep, BWG? Wat kan hij meenemen? Wat is dan veilig?" |
+De zinnen per klik staan in de notities.
 
 Na klik 2 legt een leerling uit waarom drie van de vier overtochten niet veilig zijn. Vanaf klik 3 zegt de klas de drie zinnen mee. Zeg twee dingen met nadruk: een lijn is een overtocht die je heen en terug kunt varen, en een toestand die er al staat, teken je niet nog een keer.
 
@@ -136,17 +129,17 @@ Wat de foute antwoorden betekenen:
 
 **Slide 15, 9 minuten.** Begin pas als moment 4 en 5 goed gingen. Zo niet, loop de kaart van slide 13 lijn voor lijn na en doe 2a en 2b klassikaal; opdracht 3 wordt dan huiswerk.
 
-De slide noemt de route: havo opdracht 2a tot en met 2e en opdracht 3, vwo opdracht 2 en 3. Iedereen werkt alleen, de eerste twee minuten zonder hulp. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk.
+De slide noemt de route: havo opdracht 2a tot en met 2e en opdracht 3, vwo opdracht 2 en 3. Iedereen werkt alleen, de eerste twee minuten zonder hulp. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk; vwo maakt thuis ook opdracht 4.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | De kaart afmaken | samen | samen |
 | 2a tot en met 2e | vastzetting | De kaart lezen: kortste oplossing, aantal oplossingen, waarom "eerst de wolf" niet kan | in de les | in de les |
-| 2f | verdieping | Kan het in 8 overtochten? En in 9? | extra | in de les |
+| 2f | verdieping | Kan het in 8 overtochten? En in 9? | extra, bij slide 12 | in de les |
 | 3 | synthese | Nieuwe puzzel (kikkers): toestanden opschrijven en de kaart tekenen | in de les, met een voorgedrukte kaart | in de les, zonder hulp |
-| 4a tot en met 4d | verdieping | Hoeveel toestanden er zijn, waarom het aantal overtochten oneven is | extra | huiswerk |
+| 4a tot en met 4d | verdieping | Hoeveel toestanden er zijn, waarom het aantal overtochten oneven is | mag, na opdracht 5 | huiswerk |
 | 4e, 4f | verdieping | Waarom de kaart bewijst dat 7 het kortst is, en waarom de werkwijze stopt bij eindig veel toestanden | niet | huiswerk |
-| 5 | verdieping | Kikkers met twee tegen twee | extra | extra |
+| 5 | verdieping | Een strengere regel en een grotere boot | extra | extra |
 
 Wie bij moment 4 of 5 fout zat, begint met jou aan 2a. Vraag bij het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 3 en 4). Reken op 3 minuten voor opdracht 2 en 6 voor opdracht 3.
 
@@ -160,13 +153,13 @@ Wie bij moment 4 of 5 fout zat, begint met jou aan 2a. Vraag bij het rondlopen "
 
 Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Schrijven veel leerlingen "omdat een computer slim is" (onder de 80% bij vraag 3), stel dan aan het begin van S.2 de ophaalvraag over de computer en laat een leerling met het goede antwoord de vier stappen noemen.
 
-**Slide 17, 1 minuut.** Iedereen schrijft opnieuw één woord op: "Waar denk je nu aan bij informatica?" Vergelijk met de turflijst van het begin. Kijk vooruit: de computer volgt stappen, volgende les schrijf jij ze.
+**Slide 17, 1 minuut.** Iedereen schrijft opnieuw één woord op: "Waar denk je nu aan bij informatica?" Vergelijk met de turflijst van het begin. Kijk vooruit: de computer volgt stappen, en volgende les schrijven de leerlingen ze zelf.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** een toestand opschrijven, de kaart tekenen met een voorgedrukt begin en de kortste route aflezen. Bij de kikkerpuzzel staat de vorm van de kaart al op het werkblad.
-- **Vwo:** tekent de kaart van de kikkerpuzzel zonder hulp en redeneert thuis over het geheel (opdracht 4): hoeveel toestanden er hoogstens zijn (2⁴ = 16), waarom het aantal overtochten oneven is, waarom de kaart bewijst dat 7 het kortst is en waarom de werkwijze stopt bij eindig veel toestanden. Dat bereidt correctheid en efficiëntie in B1 voor.
-- **Sneller klaar:** opdracht 5, de kikkerpuzzel met twee tegen twee.
+- **Vwo:** tekent de kaart van de kikkerpuzzel zonder hulp en redeneert thuis over het geheel (opdracht 4): hoeveel toestanden er hoogstens zijn (2⁴ = 16), waarom het aantal overtochten oneven is, waarom de kaart bewijst dat 7 het kortst is en waarom de werkwijze stopt bij eindig veel toestanden. Dat bereidt voor op de latere vraag of een algoritme klopt en snel is.
+- **Sneller klaar:** opdracht 5, de puzzel met een strengere regel.
 - **Meer steun nodig:** de papiertjes B, W, G en K blijven op tafel. Wie een overtocht niet in het hoofd kan doen, schuift hem.
 
 ## Misconcepties
@@ -185,6 +178,6 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3 goed … %. Schrijven
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, kladpapier om in vier stukjes te scheuren, briefjes voor het exit-ticket. Geen computers voor de leerlingen.
+- Per leerling een wisbordje, stift en exit-briefje; per tweetal een kladblaadje. Naamstokjes. Geen leerlingcomputers.
 - Slide 5 is interactief. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - Bron van de puzzel: het klassieke raadsel van de boer, de wolf, de geit en de kool (10 veilige toestanden, 2 kortste oplossingen van 7 overtochten).

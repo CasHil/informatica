@@ -26,6 +26,8 @@ Ook goed, met 8 opdrachten: eerst `draai rechts`, drie keer `vooruit`, `draai li
 
 **d.** (T1) 7 opdrachten voor het kortste stappenplan; 8 is ook goed (eerst draaien, dan lopen).
 
+**e.** (I) Het kortste stappenplan heeft 7 opdrachten; wie er 8 had, kan er dus één weglaten. Minder dan 7 kan niet: je moet zes keer `vooruit` en minstens één keer draaien.
+
 Veelgemaakte fouten:
 
 - "3 vooruit" of "vooruit x3" schrijven. Die opdracht kent de robot niet. In opdracht 4 komt er een manier bij om dit korter te schrijven.
@@ -122,19 +124,11 @@ De robot loopt A1, A4, B4, B1, A1 en kijkt aan het eind weer omhoog. `herhaal 4 
 
 ## Opdracht 6
 
-**a.** (T2)
+**a.** (T2) Op B2, hij kijkt weer omhoog. Na elke ronde staat hij op C4, E3, D1 en B2.
 
-```text
-herhaal 4 keer:
-    vooruit
-    draai rechts
-    vooruit
-    draai links
-```
+**b.** (I) Bijvoorbeeld een stuk met alleen `vooruit`: vanaf A1 eindigt hij op A5. Goed is elk stuk waarbij hij verplaatst is en na één ronde dezelfde kant op kijkt.
 
-De robot eindigt op E5 en kijkt omhoog.
-
-**b.** en **c.** (T2) Eigen antwoord. Controleer het door het stappenplan van de maker zelf uit te voeren.
+**c.** (I) Als hij na één ronde een andere kant op kijkt. Bij een kwartslag wijzen de vier rondes vier kanten op en heffen ze elkaar op. Bij een halve slag heft ronde 2 ronde 1 op.
 
 ## Controlemomenten in de les
 

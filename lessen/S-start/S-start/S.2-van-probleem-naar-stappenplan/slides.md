@@ -41,7 +41,7 @@ Brug naar vandaag: "Iemand moet die stappen opschrijven. Vandaag ben jij dat."
 </svg>
 <div>
 
-In tweetallen, hoogstens zes zinnen.
+Schrijf in tweetallen op kladpapier, hoogstens zes zinnen.
 
 Ik ben de robot. Ik doe precies wat er staat.
 
@@ -56,11 +56,11 @@ Ik ben de robot. Ik doe precies wat er staat.
 </style>
 
 <!--
-ONTDEKKEN (0:03 tot 0:10). Twee minuten schrijven op kladpapier. Daarna zet ik de projectie op zwart of ga ik met mijn rug naar het scherm staan: de robot kent de tekening niet.
+ONTDEKKEN (0:03 tot 0:10). Twee minuten schrijven op kladpapier. Daarna ga ik met mijn rug naar het scherm staan: de robot kent de tekening niet.
 Eén tweetal leest zin voor zin voor. Ik voer elke zin letterlijk uit op het bord, zo onhandig als de zin toelaat.
 "Teken een vierkant": ik teken een piepklein vierkant in de hoek. "Zet er een dak op": ik schrijf het woord dak erboven, of ik vraag "wat is een dak?"
 "Trek een lijn naar rechts": ik trek een lijn van een halve meter. "Nog een keer": ik vraag "wat nog een keer?"
-Tweede tweetal mag zijn zinnen eerst verbeteren en leest dan voor. Het wordt beter, maar nog niet goed.
+Een tweede tweetal heeft intussen zijn zinnen verbeterd en leest dan voor. Het wordt beter, maar nog niet goed.
 Ik lach mee, maar ik help niet: de robot vult nooit zelf iets in.
 -->
 
@@ -86,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: zeggen waar de robot eindigt en kijkt
-- Schrijven: een stappenplan, een fout verbeteren
-- Opschrijven: een herhaling met herhaal
+- Voorspellen waar de robot eindigt en kijkt
+- Een stappenplan schrijven en verbeteren
+- Een herhaling kort opschrijven met herhaal
 
 </Stagger>
 
@@ -121,11 +121,14 @@ clicks: 5
 <RobotSpoor opbouw :opdrachten="['vooruit', 'vooruit', 'draai rechts', 'vooruit', 'vooruit']" start="C1" doel="E3" />
 
 <!--
-VOORDOEN, hardop denken (0:15 tot 0:19). Eén klik per regel die ik schrijf. De zinnen staan in het lesplan.
-Voor de eerste klik splits ik: "De vlag staat twee rijen hoger en twee kolommen naar rechts. Eerst omhoog, dan draaien, dan naar rechts. Drie stukken."
+VOORDOEN, hardop denken (0:15 tot 0:19). Eén klik per regel die ik schrijf. Bij elke regel zeg ik: "Waar staat hij? Waar kijkt hij heen? Wat moet er nu gebeuren?"
+Start: "De vlag staat twee rijen hoger en twee kolommen naar rechts. Drie stukken: omhoog, draaien, naar rechts."
+Klik 1: "Hij staat op C1 en kijkt omhoog, de goede kant. Eén vakje omhoog: vooruit."
+Klik 2: "Hij staat op C2 en moet naar rij 3. 'Twee keer vooruit' kent hij niet, dus ik schrijf de regel nog een keer."
+Klik 3: "Nu naar rechts. 'Ga naar rechts' kent hij niet. Eerst draaien: draai rechts. Hij blijft op C3."
+Klik 4: "Hij kijkt naar rechts. Vooruit: hij staat op D3."
+Klik 5: "Nog een keer vooruit. Hij staat op de vlag. Vijf regels, drie stukken."
 Ik loop het stappenplan regel voor regel na en noem het vakje en de kijkrichting hardop. Haakt een leerling af, dan voer ik één regel opnieuw uit met een gum op het raster.
-Bij elke regel zeg ik: "Waar staat hij? Waar kijkt hij heen? Wat moet er nu gebeuren?"
-Bij klik 3: "Hij moet naar rechts. Maar 'ga naar rechts' kent hij niet. Draaien en lopen zijn twee opdrachten."
 Vanaf klik 4 zegt de klas de regel voordat ik klik.
 -->
 
@@ -152,7 +155,7 @@ Minder dan 80% goed: nog één op het bord vanaf A1 (vooruit, vooruit, draai rec
 clicks: 5
 ---
 
-# Sam wil naar de vlag. Lukt dat?
+# Lukt het Sam? Schrijf zijn eindvakje op.
 
 <RobotSpoor :opdrachten="['vooruit', 'vooruit', 'draai links', 'vooruit', 'vooruit']" start="C1" doel="E3" />
 
@@ -201,7 +204,7 @@ Minder dan 80% goed: werkblad opdracht 2a samen voor we verder gaan.
 clicks: 12
 ---
 
-# Welke figuur loopt de robot?
+# Teken eerst: welke figuur loopt de robot?
 
 <RobotSpoor :opdrachten="['vooruit', 'vooruit', 'draai rechts', 'vooruit', 'vooruit', 'draai rechts', 'vooruit', 'vooruit', 'draai rechts', 'vooruit', 'vooruit', 'draai rechts']" start="B2" />
 
@@ -244,7 +247,7 @@ herhaal 3 keer:
 CONTROLE 7 en 7b (0:35 tot 0:37). Wisbordjes, tegelijk omhoog, dan klikken.
 D: 3 rondes van 2 opdrachten is 6.
 Wie A kiest, leest de herhaling niet mee. Wie B kiest, telt de rondes in plaats van de opdrachten. Wie C kiest, telt op in plaats van te vermenigvuldigen.
-CONTROLE 7b (wisbordje): "Dezelfde drie regels vier keer onder elkaar schrijven: is dat een herhaling met herhaal? Ja of nee." Goed: nee, een herhaling schrijf je één keer op met 'herhaal ... keer' erboven.
+CONTROLE 7b (wisbordje): "Sam maakt er twee herhalingen van: herhaal 3 keer vooruit, en daaronder herhaal 3 keer draai links. Doet de robot nog hetzelfde? Ja of nee." Goed: nee. Ik schrijf beide stappenplannen op het bord. Nu loopt hij eerst drie vakjes rechtdoor en draait dan drie keer op zijn plek. Wat samen terugkomt, hoort onder één herhaal.
 Minder dan 80% goed: ik schrijf de zes opdrachten uit op het bord en zet er haken om per ronde.
 -->
 
@@ -253,22 +256,18 @@ Minder dan 80% goed: ik schrijf de zes opdrachten uit op het bord en zet er hake
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, 3 en 4a
-- Vwo: opdracht 2a, 4 en 5a
+- Vwo: opdracht 4a, 5a, 5c en 5d
 - Hoe: alleen, eerste twee minuten zonder hulp
-- Hulp: eerst je buur, dan ik
+- Vast? Lees een hint, dan je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 6. Thuis havo: 4b en 4c. Thuis vwo: 4b, 4c, 5b en 5e.
 
 <Timer :minuten="9" />
 
 <!--
-ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 7 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 6).
+ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 en 7 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 6).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Tip voor wie vastloopt: schuif met een gum als robot over het raster en zet een pijltje voor de kijkrichting.
-Wat niet af is, is huiswerk: havo 4b en 4c, vwo 5b tot en met 5e.
+Wat niet af is, is huiswerk: havo 4b en 4c, vwo 4b, 4c, 5b en 5e.
 -->
 
 ---
@@ -283,7 +282,7 @@ vooruit, draai rechts, vooruit, vooruit
 
 1. Waar eindigt de robot, en waar kijkt hij heen?
 2. De vlag staat op B3. Verbeter het stappenplan.
-3. Schrijf korter met `herhaal`: `vooruit, draai links, vooruit, draai links`
+3. Schrijf korter met `herhaal`:<br>`vooruit, draai links, vooruit, draai links`
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.

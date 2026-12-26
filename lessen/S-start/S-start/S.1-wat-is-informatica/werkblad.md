@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je beschrijft een puzzel zo precies dat zelfs een computer hem kan oplossen.
+
 > **De puzzel.** Een boer staat links van een rivier met een wolf, een geit en een kool. Alles moet naar de rechterkant.
 >
 > - In de boot past naast de boer één ding.
@@ -31,25 +33,25 @@ BWGK | -  ---  WK | BG  ---  BWK | G
 
 Tip: een toestand die al op je kaart staat, teken je niet nog een keer. Trek er een lijn naartoe.
 
-Aantal toestanden op mijn kaart: ........
+Schrijf op hoeveel toestanden je kaart heeft: ........
 
 ## Opdracht 2: lees de kaart
 
 Gebruik je kaart uit opdracht 1.
 
-**a.** Hoeveel overtochten heeft de kortste oplossing?
+**a.** Hoeveel overtochten heeft de kortste oplossing? ........
 
-**b.** Hoeveel verschillende kortste oplossingen zijn er?
+**b.** Hoeveel verschillende kortste oplossingen zijn er? ........
 
 **c.** Schrijf één kortste oplossing op: noteer bij elke overtocht wat de boer meeneemt. Schrijf een streepje als hij alleen vaart.
 
 Sam zegt: "Ik breng eerst de wolf naar de overkant."
 
-**d.** Welke toestand ontstaat er dan?
+**d.** Welke toestand ontstaat er dan? ........
 
 **e.** Leg met je kaart uit waarom dat geen goed begin is.
 
-**f.** (vwo) Kan het ook in precies 8 overtochten? En in precies 9? Leg uit.
+**f.** (vwo, of als je klaar bent) Kan het ook in precies 8 overtochten? En in precies 9? Leg uit.
 
 ## Opdracht 3: los een nieuwe puzzel op
 
@@ -62,12 +64,15 @@ De regels:
 - Een groene kikker gaat alleen naar rechts, de bruine alleen naar links.
 - Een kikker stapt naar het lege blad vlak naast hem, of springt over precies één andere kikker naar het lege blad.
 - Er zit nooit meer dan één kikker op een blad.
+- Een zet is één stap of één sprong van één kikker.
 
 Een toestand schrijf je op als vier tekens, zoals `GG_B`.
 
 **a.** Vanuit `GG_B` zijn drie zetten mogelijk. Schrijf de drie toestanden op die dan ontstaan.
 
 **b.** Teken de kaart van alle toestanden. Een zet teken je als een pijl, want een kikker kan niet terug.
+
+*Vwo:* teken de kaart zelf op de achterkant van dit blad. Gebruik de kaart hieronder niet.
 
 *Havo:* de vorm van de kaart staat hieronder. Vul op elke stippellijn de toestand in.
 
@@ -83,11 +88,9 @@ GG_B  --->  G_GB  --->  .......  --->  GB_G  --->  .......  --->  B_GG
                               ->  .......  --->  .......  ----------+
 ```
 
-*Vwo:* teken de kaart zelf op de achterkant van dit blad.
+**c.** Hoeveel zetten heeft een oplossing? ........
 
-**c.** Hoeveel zetten heeft een oplossing?
-
-**d.** Hoeveel verschillende oplossingen zijn er?
+**d.** Hoeveel verschillende oplossingen zijn er? ........
 
 **e.** In één toestand kan geen enkele kikker meer bewegen, terwijl het doel niet bereikt is. Welke toestand is dat?
 
@@ -109,12 +112,27 @@ Elk van de vier (boer, wolf, geit, kool) staat links of rechts. Een mogelijke in
 
 **f.** Een computer maakt de kaart met deze stappen: schrijf de begintoestand op; probeer bij een toestand elke overtocht; teken alleen de veilige toestanden; herhaal bij elke nieuwe toestand. Leg uit waarom de computer bij deze puzzel, en bij elke puzzel met eindig veel toestanden, ooit klaar is.
 
-## Opdracht 5: vier kikkers (extra)
+## Opdracht 5: een strengere regel (extra)
 
-Nu zitten er twee groene kikkers links en twee bruine rechts, met één leeg blad in het midden: `GG_BB`. Het doel is `BB_GG`. De regels zijn dezelfde als in opdracht 3.
+Nu mogen ook de wolf en de kool niet samen zijn zonder de boer.
 
-**a.** Vind een oplossing. Schrijf alle toestanden onder elkaar.
+**a.** Bestaat er nog een veilige eerste overtocht? Leg uit.
 
-**b.** Hoeveel zetten heeft je oplossing?
+**b.** De boot krijgt naast de boer twee plaatsen. Schrijf de kortste oplossing op.
 
-**c.** Kan het korter? Leg uit.
+**c.** Een computer maakt de kaart bij a. Wanneer stopt hij, en wat weet hij dan?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Bij `K | BWG` is de boer rechts. Wat kan hij mee terugnemen?
+- **Opdracht 1, hint 2.** Ook op de terugweg mag hij iets meenemen. Probeer alles en kijk wat veilig is.
+- **Opdracht 2, hint 1.** Tel de lijnen tussen het begin en het eind.
+- **Opdracht 2, hint 2.** Zoek voor d en e de lijn vanaf `BWGK | -`. Welk dier hoort daarbij?
+- **Opdracht 3, hint 1.** Probeer bij `GG_B` elke kikker. Kan hij stappen of springen?
+- **Opdracht 3, hint 2.** Een kikker mag ook over een kikker van dezelfde kleur springen.
+- **Opdracht 4, hint 1.** Op hoeveel plekken kan de boer staan? En de wolf?
+- **Opdracht 4, hint 2.** Kijk bij d aan welke kant de boer is na 1, 2 en 3 overtochten.
+- **Opdracht 5, hint 1.** Laat de boer één ding meenemen. Wat blijft er samen achter?
+- **Opdracht 5, hint 2.** Bij b: kijk na elke overtocht naar beide kanten. Wat blijft er samen achter?
