@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema Q Maatschappij, subdomein Q3 Privacy.
 layout: cover
 ---
 
-# Werkt het echt?
+# Onderzoeken of een privacymaatregel werkt
 
-Een maatregel onderzoeken
+Werkt het echt?
 
 <!--
 Les Q3.2. Vorige les: Q3.1 (privacy beschermen: techniek, wet en gedrag). Volgende les in het thema: Q4.1 (kunst, muziek en games).
@@ -38,7 +38,7 @@ Brug: "Vorige les zeiden we dat een grotere k iemand moeilijker te vinden maakt.
 layout: statement
 ---
 
-# Staat een app standaard aan of uit?
+# Deel jij je locatie?
 
 Pak een kaartje. Lees het, schrijf D of N, en leg het ondersteboven neer.
 
@@ -153,7 +153,7 @@ Met de voorbeeldgetallen (12 van 14 tegen 5 van 14) is het verschil 50 procentpu
 clicks: 1
 ---
 
-# Welk verschil is het minst waarschijnlijk toeval?
+# Welk verschil komt het minst waarschijnlijk door toeval?
 
 Elke groep heeft 12 kaartjes. Schrijf de letter op je wisbordje.
 
@@ -277,13 +277,13 @@ clicks: 1
 
 # Welke conclusie is te sterk?
 
-Alleen de wijk bekend: k = 3. Schrijf de letter op je wisbordje.
+Een school hangt een camera op. Eerst 6 gestolen fietsen, daarna 2.
 
-<Keuze :opties="['Met alleen de wijk is niemand precies te vinden', 'Dit is één lijst, niet alle clubs', 'We weten niet wat iemand met extra gegevens kan', 'Daarom is de lijst veilig']" :goed="3" />
+<Keuze :opties="['Na de camera werden minder fietsen gestolen', 'Het is maar op één school gemeten', 'Er kan ook iets anders veranderd zijn', 'De camera voorkomt diefstal']" :goed="3" />
 
 <!--
 CONTROLE 4 (0:33 tot 0:34), doel 3. Alle bordjes gaan tegelijk omhoog.
-Goed is D: "veilig" is te sterk. A is precies wat k = 3 bewijst. B en C zijn eerlijke grenzen (wat het niet bewijst).
+Goed is D: "voorkomt" zegt dat de camera de oorzaak is, en dat is niet aangetoond. A is precies de uitkomst. B en C zijn eerlijke grenzen (wat het niet bewijst).
 Wie A, B of C kiest, leest de vraag verkeerd: er staat "te sterk". Ik lees hem voor en vraag: "Welke zin zegt meer dan het onderzoek heeft laten zien?"
 Heeft minder dan 80% het goed, dan loop ik slide 13 klik 2 en 3 na met de vraag: "Welk woord is hier groter dan het bewijs?"
 -->
@@ -321,23 +321,19 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 2c klassikaal en wordt het ze
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 4 en 5a
-- De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Havo: maak opdracht 3 en 4.
+- Vwo: maak opdracht 4 en 5a.
+- Werk eerst twee minuten zonder hulp.
+- Vast? Lees een hint, vraag je buur.
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Dan maak je opdracht 6a op papier. Ik kijk mee.
-
-</div>
+Klaar? Maak 6a of 7. Thuis maak je 6, vwo ook 5b tot en met d.
 
 <Timer :minuten="7" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:46). Ik begin pas als controle 2 en 5 goed gingen. Anders doe ik eerst opdracht 2c klassikaal en werken ze korter zelfstandig.
 Havo: opdracht 3 (een onderzoek opzetten voor een eigen maatregel, 4 minuten) en opdracht 4 (een conclusie schrijven bij gegeven getallen, 3 minuten). Vwo: opdracht 4 (3 minuten) en opdracht 5a (de schudtest lezen, 4 minuten; 5b tot en met d over de datalekmeldingen is huiswerk). Opdracht 6 (het programma op een nieuwe lijst) is huiswerk voor iedereen, ongeveer 15 minuten, met een computer.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; 5b tot en met d en 6 zijn huiswerk) en klaar (opdracht 6a op papier).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan de buur, dan ik), het werk (ik kijk mee; 5b tot en met d en 6 zijn huiswerk) en klaar (opdracht 6a op papier of opdracht 7).
 Ik loop eerst langs wie bij controle 2 of 4 twijfelde en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Ze hebben alleen een werkblad en een pen nodig.
 -->
 
@@ -345,8 +341,8 @@ Ik loop eerst langs wie bij controle 2 of 4 twijfelde en vraag "Wat is je volgen
 
 # Wat neem je mee uit deze les?
 
-1. Doel, meting en vergelijking voor een nieuwe maatregel
-2. A: 9 van 12. B: 6 van 12. Wat zeg je?
+1. Een les tegen wachtwoorden delen: doel, meting, vergelijking?
+2. A: 9 van 12 delen. B: 6 van 12. Wat zeg je?
 3. Eén zin: wat bewijst een uitkomst niet?
 4. Wat snap je nog niet?
 

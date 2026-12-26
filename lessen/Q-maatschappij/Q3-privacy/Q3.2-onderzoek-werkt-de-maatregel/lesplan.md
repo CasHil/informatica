@@ -85,11 +85,7 @@ Geen kaartjes? Verdeel de klas dan in twee helften. Dat werkt, maar de groepen k
 
 **Slide 6, 3 minuten.** Eén klik per vraag.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik wil weten of 'standaard uit' helpt. Wat moet het tegenhouden? Dat je zomaar je locatie deelt, zonder erbij na te denken." |
-| 2 | "Welk getal laat zien of dat lukt? Hoeveel leerlingen er delen. Niet hoe leuk ze de app vinden: het getal moet over het doel gaan." |
-| 3 | "Waarmee vergelijk ik? Twaalf van veertien delen: is dat veel? Ik vergelijk met een groep die de andere standaard kreeg. Daarom had iedereen een willekeurig kaartje." |
+De zinnen per klik staan in de notities.
 
 **Slide 8, 5 minuten.** De schudtest.
 
@@ -109,7 +105,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 7 | Wachtwoordmanager tegen gehackte accounts: welke meting past? | B (hoeveel accounts gehackt worden) | 1 | Slide 6: "Gaat dit getal over het doel?" |
 | 2 | 9 | Welk verschil is het minst waarschijnlijk toeval? | C (11 tegen 3 van 12) | 2 | Typ 9 en 6 in op slide 8 en schud 100 keer |
 | 3 | 10 | Waarom trokken jullie een willekeurig kaartje? | A (zodat de groepen niet al verschillen) | 1 en 2 | "Als alle sportieve leerlingen A hadden gekozen, wat weet je dan?" |
-| 4 | 14 | Welke conclusie is te sterk? | D (daarom is de lijst veilig) | 3 | Slide 13: "Welk woord is groter dan het bewijs?" |
+| 4 | 14 | Camera: eerst 6 gestolen fietsen, daarna 2. Welke conclusie is te sterk? | D (de camera voorkomt diefstal) | 3 | Slide 13: "Welk woord is groter dan het bewijs?" |
 | 5 | 15 | Waarmee vergelijk je bij de tweede stap? | Een groep zonder, of dezelfde school ervoor | 1 | Maak opdracht 2c klassikaal |
 
 Wat een fout antwoord betekent:
@@ -117,7 +113,7 @@ Wat een fout antwoord betekent:
 - Moment 1, A: meet gebruik in plaats van effect. C: meet smaak. D: meet een tussenstap.
 - Moment 2, A, B of D: kijkt of er een verschil is, niet hoe groot het is vergeleken met toeval. Vraag: "Zou je dit ook zien als niets uitmaakt?"
 - Moment 3, B: blind testen is hier niet de reden. C: willekeurig is eerlijker, niet sneller. D: een vooroordeel.
-- Moment 4, A, B of C: leest "te sterk" niet goed. A is precies wat k = 3 bewijst, B en C zijn eerlijke grenzen.
+- Moment 4, A, B of C: leest "te sterk" niet goed. A is de uitkomst zelf, B en C zijn eerlijke grenzen.
 - Moment 5, "kijken of het lukt": er is niets om mee te vergelijken. "Het kwartaal ervoor" is goed, maar zwak: vraag wat er in dat kwartaal nog meer anders was.
 
 **Slide 15, 5 minuten: werkblad opdracht 2.**
@@ -128,7 +124,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 16, 7 minuten.** Begin pas als moment 2 en 5 goed gingen; maak anders eerst opdracht 2c klassikaal. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik."
+**Slide 16, 7 minuten.** Begin pas als moment 2 en 5 goed gingen; maak anders eerst opdracht 2c klassikaal. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -137,6 +133,7 @@ Wat een fout antwoord betekent:
 | 5a | Dezelfde percentages, meer kaartjes | extra | in de les | 4 minuten |
 | 5b tot en met d | De meldingen van datalekken | extra | huiswerk | 5 minuten |
 | 6 | Python: k meten, een functie aanpassen (d en e vwo) | huiswerk | huiswerk | 15 minuten |
+| 7 | Geen toeval, en toch niet de maatregel (synthese) | extra | extra | wie tijd over heeft |
 
 Wie bij moment 2 of 5 fout had, maakt eerst met jou opdracht 2c. Vraag bij het rondlopen: "Gaat je meting over het doel?" Wie thuis geen computer heeft, maakt 6a op papier.
 
@@ -157,7 +154,7 @@ Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "bewijst niets
 
 - **Havo:** een onderzoek opzetten (opdracht 2 en 3) en een conclusie in drie delen schrijven (opdracht 4). De schudtest lezen als "hoe vaak even groot", zonder kansen.
 - **Vwo:** opdracht 5: dezelfde percentages zijn bij meer kaartjes sterker bewijs, en een meting kan iets anders meten dan je bedoelt (meldingen van datalekken).
-- **Sneller klaar:** opdracht 6a op papier.
+- **Sneller klaar:** opdracht 6a op papier of opdracht 7.
 - **Meer steun nodig:** opdracht 2 met zinsbeginnen: "Het doel is …", "Ik meet …", "Ik vergelijk met …".
 
 ## Misconcepties

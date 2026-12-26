@@ -88,6 +88,10 @@ Uitkomsten (python3): `["jaar", "geslacht"]` geeft 3; `["jaar", "postcode"]` gee
 
 **e.** (T2) Met alleen jaar en postcode staan al acht van de twaalf leden alleen, zonder dat het geslacht erbij komt. Twee kolommen die ieder voor zich weinig zeggen, wijzen samen bijna iedereen aan.
 
+## Opdracht 7 (extra)
+
+(I) Ja. De schudtest zegt alleen of het verschil door toeval kan komen, niet waardoor het wel komt. Voorbeeld: klas A krijgt de les over phishing en klas B niet, maar in klas A zitten alleen leerlingen die al veel van computers weten. Het verschil kan dan groot en bijna nooit toeval zijn, terwijl de les niets deed. Goed is elk voorbeeld met een groot verschil en een tweede verschil tussen de groepen, of iets wat in dezelfde tijd veranderde.
+
 ## Het exit-ticket
 
 1. (T2) Doel 1. Doel: minder wachtwoorden gedeeld; meting: hoeveel leerlingen zeggen dat ze een wachtwoord deelden (of het aantal gemelde gevallen); vergelijking: klassen zonder de les, of dezelfde klas ervoor. Elke meting die over het doel gaat en een vergelijking met iets is goed. Veelgemaakte fouten: een meting over tevredenheid met de les; geen vergelijking ("kijken of het lukt").
