@@ -48,7 +48,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 15: 4 minuten, en
 
 ## Voorkennis activeren
 
-**Slide 2, 2 minuten.** "Hoe heet iemand die iets wint of inlevert?" Bordjes tegelijk omhoog.
+**Slide 2, 2 minuten.** "Hoe heet iemand die door iets wint of verliest?" Bordjes tegelijk omhoog.
 
 - Goed: D, een belanghebbende.
 - A (een leverancier): noemt een voorbeeld uit F3.3, niet het woord. Zeg: "De leverancier is één belanghebbende, naast de school en de leerling."
@@ -88,29 +88,30 @@ De zinnen per klik staan in de notities.
 
 Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag minstens drie seconden en kies de leerling met een naamstokje.
 
+De ja-neevragen stel je alleen als minder dan 80% het goed had.
+
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Drones brengen pakjes. Wie verliest zonder mee te doen? | C (buren die het gezoem horen) | 1 | Slide 9 opnieuw; vraag bij elke groep: "Gebruikt hij het, en wat merkt hij ervan?" |
 | 1b | 10 | Een bestuurder komt met de app sneller aan. Is hij een verliezer? (ja of nee) | Nee | 1 | Vraag: "Wat levert hij in?" Niets, hij wint tijd |
 | 2 | 12 | Oordoppen dempen lawaai. Wat was niet de bedoeling? | A (je hoort de fietsbel niet) | 2 | Een nieuwe techniek: een zonnebril geeft minder licht (bedoeld), maar je ziet gezichten slechter (neveneffect) |
 | 2b | 12 | Een bestuurder komt met de routeapp sneller aan. Is dat een neveneffect? (ja of nee) | Nee | 2 | Vraag: "Waarvoor is de app gemaakt?" Dat is het bedoelde effect |
-| 3 | 14 | Meer leerlingen gamen in de pauze. Wat volgt? | B (er wordt minder met elkaar gepraat) | 3 | Slide 13 opnieuw; de klas zegt de volgende schakel voor de klik |
-| 3b | 14 | "Meer auto's. Minder geld bij de gemeente. Meer fietsen." Is dat een keten? (ja of nee) | Nee | 3 | Vraag: "Volgt dit uit het vorige?" Er staat geen "dus" tussen |
-| 4 | 16 | Noem één verliezer die niet op de deelstep rijdt | Voetgangers, mensen met een rolstoel, de gemeente | 1 | Maak opdracht 2a samen af met de vier vragen |
+| 3 | 14 | Welke zin is een keten? | B (meer auto's, dus meer lawaai, dus bewoners slapen slechter) | 3 | Slide 13 opnieuw; de klas zegt de volgende schakel voor de klik |
+| 4 | 16 | Noem één verliezer die niet op de deelstep rijdt | Voetgangers, mensen met een rolstoel, de gemeente | 1 | Nieuw voorbeeld: een zelfscankassa. Wie merkt het, maar scant niets? |
 
 Wat een fout antwoord betekent:
 
-- Moment 1b, ja: de leerling denkt dat elke gebruiker verliest of dat winnen niet kan. Moment 2b, ja: hij ziet elk prettig effect als neveneffect. Moment 3b, ja: hij ziet een lijstje als een keten.
+- Moment 1b, ja: de leerling denkt dat elke gebruiker verliest of dat winnen niet kan. Moment 2b, ja: hij ziet elk prettig effect als neveneffect.
 - Moment 1, A of B: noemt wie meedoet. D: ziet alleen de snelle bezorging. Vraag: "Wie hoort de drones?"
 - Moment 2, B, C of D: noemt een bedoeld effect. Vraag: "Waarvoor zijn de oordoppen gemaakt?"
-- Moment 3, A: een gevolg uit een andere keten (geld). C: een oplossing in plaats van een gevolg. D: noemt iets wat niet uit het gamen volgt. Vraag: "Volgt het uit de vorige schakel?"
+- Moment 3, A: ziet een lijstje als een keten. C: ziet één reden met "want" als keten. D: let alleen op het woord "dus". Vraag: "Volgt het uit de vorige schakel?"
 - Moment 4, "de gebruiker" of "het bedrijf": noemt wie de step gebruikt of aanbiedt. Vraag: "Rijdt die persoon op de step?"
 
 **Slide 16, 5 minuten: werkblad opdracht 2.** Doe 2a voor met de vier vragen van slide 15. Laat de leerlingen 2b in tweetallen maken (1,5 minuut). Sluit af met controle 4.
 
 ## Zelfstandig werken
 
-**Slide 17, 12 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst opdracht 2a klassikaal. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 7."
+**Slide 17, 12 minuten.** Begin pas als moment 3 en 4 goed gingen; doe anders eerst klassikaal de zelfscankassa van moment 4 met de vier vragen. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 7."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
