@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C2 Identificeren.
 layout: cover
 ---
 
-# Welke gegevens zitten erin?
+# Gegevens herkennen in een situatie
 
-Gegevens vinden in een situatie
+Welke gegevens zitten er in een verhaal?
 
 <!--
 Les C2.1. Vorige les: C1.1 Gegevens, informatie en doelen. Volgende les: C3.1 Dezelfde gegevens op verschillende manieren opschrijven.
@@ -21,9 +21,7 @@ Geen computer nodig.
 clicks: 1
 ---
 
-# Je zoekt je chatbericht van gisteren. Welk doel?
-
-Uit C1.1. Schrijf de letter op je wisbordje.
+# Je zoekt een chatbericht van gisteren. Welk doel?
 
 <Keuze :opties="['Bewaren', 'Terugvinden', 'Besturen', 'Samenvatten']" :goed="1" />
 
@@ -56,7 +54,7 @@ layout: statement
 
 # Noor leent om 8:15 fiets 14 van school
 
-Om 16:40 brengt ze hem terug. De band is lek.
+Om 16:40 brengt ze hem terug. De band is lek. Pak opdracht 1.
 
 <!--
 ONTDEKKEN (0:04 tot 0:09). Werkblad opdracht 1 heeft dezelfde tekst.
@@ -111,9 +109,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: de dingen in een situatie
-- Toewijzen: elk gegeven aan zijn ding
-- Kiezen: welke gegevens het doel nodig heeft
+- De dingen in een verhaal aanwijzen
+- Elk gegeven bij zijn ding zetten
+- Kiezen welke gegevens je nodig hebt
 
 </Stagger>
 
@@ -193,9 +191,7 @@ Niet in deze les: hoe je de verwijzing "wie: Daan" precies opslaat.
 clicks: 1
 ---
 
-# Welk gegeven hoort bij het boek?
-
-Niet bij de uitlening.
+# Welk gegeven hoort bij het boek zelf?
 
 <Keuze :opties="['Uitleendatum', 'Titel', 'Terugbrengdatum', 'Naam van de lener']" :goed="1" />
 
@@ -276,10 +272,10 @@ Minder dan 80% goed: eerst opdracht 2c samen, daarna pas zelfstandig.
 
 # Nu jij: werk alleen verder
 
-- Havo: 3 en 4. Vwo: 3 en 5.
-- Alleen, de eerste twee minuten zonder hulp
-- Hulp: eerst je buur, dan ik
-- Klaar? Opdracht 6. De rest is huiswerk
+- Havo: 3 en 4. Thuis: afmaken
+- Vwo: 3a, 3b, 5a, 5b, 5c
+- Thuis vwo: 3c, 3d, 4, 5d
+- Eerst 2 minuten alleen. Klaar? Opdracht 6
 
 <Timer :minuten="11" />
 
@@ -292,11 +288,11 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af 
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
-1. Wat is bij het lenen van een boek de gebeurtenis, en welk gegeven hoort erbij?
+1. Welke gebeurtenis zie je bij het lenen van een boek? Noem één gegeven dat erbij hoort.
 2. Waar hoort "kaft gescheurd" bij: leerling, boek of uitlening?
-3. Daan leent boek 207 op maandag. Hij moet het vrijdag inleveren. Je wilt weten wie te laat is. Welk gegeven mist nog?
+3. Daan leent boek 207 op maandag. Hij moet het vrijdag inleveren. Je wilt weten wie te laat is. Welk gegeven heb je nodig dat er niet staat?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.

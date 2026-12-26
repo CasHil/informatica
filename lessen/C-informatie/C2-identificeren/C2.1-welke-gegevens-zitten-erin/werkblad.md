@@ -2,25 +2,24 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je haalt uit een verhaal welke gegevens erin zitten, waar ze bij horen en welke je nodig hebt.
+
 ## Opdracht 1: bij wie of wat hoort elk gegeven?
 
 > Noor leent om 8:15 fiets 14 van school. Om 16:40 brengt ze hem terug. De band is lek.
 
 **a.** Onderstreep elk gegeven in de tekst.
 
-**b.** Schrijf bij elk gegeven bij wie of wat het hoort.
+**b.** Schrijf elk gegeven in de tabel. Schrijf erachter bij wie of wat het hoort. Je hebt niet alle regels nodig.
 
 | gegeven | hoort bij |
 | --- | --- |
-| Noor | |
-| 8:15 | |
-| fiets 14 | |
-| 16:40 | |
-| lek | |
-
-> **Zo vind je de gegevens.** 1. Zoek de dingen: personen, voorwerpen en gebeurtenissen. 2. Zet elk gegeven op de kaart van zijn ding: een kaart is het lijstje met alle gegevens van één ding. 3. Kies welke gegevens het doel nodig heeft.
->
-> Twijfel je bij stap 2? Stel je voor dat hetzelfde later nog een keer gebeurt. Hoort het gegeven dan nog steeds bij die persoon of dat voorwerp, dan zet je het op die kaart. Kan het die keer anders zijn, zoals een tijd of een prijs, dan hoort het bij de gebeurtenis.
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 
 ## Opdracht 2: Yara reserveert een zaal
 
@@ -40,29 +39,52 @@ Naam: ............................................  Klas: ..............
 
 ................................................ en ................................................
 
+> **Zo vind je de gegevens.** 1. Zoek de dingen: personen, voorwerpen en gebeurtenissen (iets wat gebeurt, zoals een uitlening). 2. Zet elk gegeven op de kaart van zijn ding. Een kaart is het lijstje met alle gegevens van één ding. 3. Kies welke gegevens het doel nodig heeft.
+>
+> Twijfel je bij stap 2? Stel je voor dat het later nog een keer gebeurt. Blijft het gegeven gelijk, dan hoort het bij de persoon of het voorwerp. Kan het dan anders zijn, zoals een tijd of een prijs, dan hoort het bij de gebeurtenis.
+
 ## Opdracht 3: de zwemclub
 
 > Daan is lid van zwemclub De Golf. Zijn contributie is 25 euro per maand. Op dinsdag zwemt hij in bad 2 onder leiding van trainer Yara. Hij zwemt 400 meter in 7 minuten.
 
-**a.** Welke dingen komen voor? Schrijf de namen van de kaarten op.
+**a.** Welke dingen komen voor? Schrijf hun namen op.
+
+................................................................................
 
 **b.** Zet elk gegeven op de kaart van zijn ding: Daan, 25 euro per maand, dinsdag, bad 2, Yara, 400 meter, 7 minuten.
 
-**c.** Het doel is: *Wie zwemt de 400 meter het snelst?* Welke gegevens heb je nodig?
+| kaart | gegevens |
+| --- | --- |
+| | |
+| | |
+| | |
+| | |
 
-**d.** Welk gegeven heb je voor dat doel nodig dat de tekst niet geeft?
+**c.** Het doel is: *Wie zwemt de 400 meter het snelst?* Schrijf op welke gegevens je nodig hebt.
+
+................................................................................
+
+**d.** Welk gegeven heb je voor dat doel nodig dat niet in de tekst staat?
+
+................................................................................
 
 ## Opdracht 4: wat ontbreekt er?
 
-De zwemclub heeft een kaart Lid met de gegevens `naam` en `contributie per maand`.
+De zwemclub heeft een kaart Lid met de gegevens `naam` en `contributie per maand`. Contributie is het geld dat een lid betaalt.
 
 **a.** Het doel is: *Welke leden hebben deze maand niet betaald?* Welk ding ontbreekt in de situatie?
 
+................................................................................
+
 **b.** Welke gegevens horen op de kaart van dat ding?
+
+................................................................................
 
 **c.** Het doel is: *Welke trainer geeft de meeste trainingen?* De tekst noemt één training: dinsdag, bad 2, trainer Yara. Wat heb je nog meer nodig?
 
-**d.** Bedenk zelf een doel voor de zwemclub waarvoor een gegeven ontbreekt in de tekst van opdracht 3.
+................................................................................
+
+**d.** Bedenk zelf een doel voor de zwemclub. Kies een doel waarvoor de tekst van opdracht 3 een gegeven mist.
 
 Doel: ...................................................................................
 
@@ -74,11 +96,25 @@ Gegeven dat ontbreekt: .........................................................
 
 **a.** Welke dingen komen voor? Eén ervan is geen persoon of voorwerp.
 
+................................................................................
+
 **b.** Zet elk gegeven op de kaart van zijn ding: B1, blauw licht, R1, rood licht, 21 graden, liniaal, 3 maart, 4,2 cm, 3,9 cm, Noor.
+
+| kaart | gegevens |
+| --- | --- |
+| | |
+| | |
+| | |
+| | |
+| | |
 
 **c.** Het doel is: *Groeit basilicum onder blauw licht sneller dan onder rood licht?* Noem twee gegevens die je daarvoor nodig hebt en die de tekst niet geeft.
 
+................................................................................
+
 **d.** "21 graden" is geen meting van een plant. Leg uit waarom je het toch moet bewaren.
+
+................................................................................
 
 ## Opdracht 6: je eigen situatie (extra)
 
@@ -89,3 +125,21 @@ Kies een hobby, een club of een app die je goed kent.
 **b.** Zet de gegevens uit je zinnen op de kaarten van hun dingen.
 
 **c.** Bedenk een doel waarvoor een gegeven ontbreekt. Welk gegeven is dat?
+
+**d.** Bestaat er een gegeven dat op de kaart van een voorwerp én op de kaart van een gebeurtenis moet staan? Geef een voorbeeld en leg uit waarom.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Een gegeven is één feit, zoals een naam, een tijd of een nummer. Lees elke zin nog een keer.
+- **Opdracht 1, hint 2.** Neem 8:15. Stel dat Noor morgen weer leent. Is het dan weer 8:15?
+- **Opdracht 2, hint 1.** Zoek eerst wie er iets doet, welk voorwerp er is en wat er gebeurt.
+- **Opdracht 2, hint 2.** Voor welk doel kijk je? Je wilt alleen weten welke zaal wanneer vol is.
+- **Opdracht 3, hint 1.** Er is meer dan één gebeurtenis of persoon. Wie doet er iets, en wat gebeurt er op dinsdag?
+- **Opdracht 3, hint 2.** Daan is een lid: dat is één kaart. Wat gebeurt er op dinsdag, en wat doet Daan daar?
+- **Opdracht 4, hint 1.** Wat moet er gebeurd zijn, zodat je weet dat iemand betaald heeft?
+- **Opdracht 4, hint 2.** Betalen is een gebeurtenis. Vraag jezelf af: wie, wanneer, hoeveel en waarvoor?
+- **Opdracht 5, hint 1.** Wat doet Noor elke ochtend? Dat is ook een ding.
+- **Opdracht 5, hint 2.** Bij c: kun je met één meting zien dat een plant groeit?
+- **Opdracht 6, hint 1.** Bij d: denk aan iets wat nu geldt, maar vroeger anders kon zijn, zoals een prijs.

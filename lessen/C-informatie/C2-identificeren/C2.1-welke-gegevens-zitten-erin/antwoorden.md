@@ -89,6 +89,8 @@ De eenheid (cm) en het meetmiddel (liniaal) horen bij de meting. Zonder eenheid 
 
 (T2) Eigen antwoord. Controleer: staat er een gebeurtenis bij de dingen, staat elk gegeven op één kaart, en staat het ontbrekende gegeven echt niet in de zinnen?
 
+**d.** (I) Ja. Bijvoorbeeld de prijs: op de kaart van de zaal staat wat de zaal nu kost. Op de kaart van de reservering staat wat Yara toen betaalde. Een goed antwoord noemt een voorbeeld en zegt dat het gegeven op het voorwerp later kan veranderen, terwijl de gebeurtenis bewaart hoe het toen was.
+
 ## Exit-ticket
 
 1. (R) Doel 1. De uitlening, met bijvoorbeeld de uitleendatum of de inleverdatum. Veelgemaakte fout: de lener of het boek als gebeurtenis noemen.

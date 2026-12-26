@@ -12,7 +12,7 @@ Noor leent om kwart over acht fiets 14 van school. Bij wie hoort dat tijdstip: b
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C1.1 Gegevens en informatie: wat is het verschil? |
 | **Volgende les** | C3.1 Dezelfde gegevens op verschillende manieren opschrijven |
-| **Voorkennis** | de vier doelen van gegevensverwerking (C1.1); een lijst van dictionaries als "een kaart per ding" (D1.16, D1.17). De les is op papier |
+| **Voorkennis** | de vier doelen van gegevensverwerking (C1.1, gegevens en informatie); een lijst van dictionaries als "een kaart per ding" (D1.16 en D1.17, lijsten en dictionaries). De les is op papier |
 
 ## Leerdoelen
 
@@ -23,8 +23,6 @@ Aan het eind van de les kan de leerling:
 3. bij een doel **kiezen** welke gegevens je nodig hebt en welk gegeven nog ontbreekt (analyseren). Je laat het zien door die gegevens op te schrijven.
 
 De doelen komen pas op slide 7: de klas ontdekt eerst zelf dat 8:15 bij Noor noch bij de fiets hoort.
-
-Vaardigheid A6 vraagt dat leerlingen werken in beroepscontexten, maatschappelijke contexten en (vwo) wetenschappelijke contexten (SLO, Handreiking schoolexamen informatica havo/vwo, subdomein A6, https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/, geraadpleegd 8 december 2026). De wetenschappelijke context is opdracht 5.
 
 ## Lesverloop in één oogopslag
 
@@ -42,11 +40,11 @@ Vaardigheid A6 vraagt dat leerlingen werken in beroepscontexten, maatschappelijk
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 4 minuten.
 
-> **Loopt de les uit?** Doe moment 1 mondeling, zonder wisbordje. Laat bij het zelfstandig werken alleen opdracht 3 maken; opdracht 4 en 5 worden huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Doe moment 1 mondeling, zonder wisbordje. Havo maakt in de les alleen opdracht 3; opdracht 4 wordt huiswerk. Vwo stopt na 5b; 5c wordt huiswerk. Dat kan, want moment 4 heeft doel 3 al getoetst. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Je zoekt je chatbericht van gisteren: welk doel? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 3 minuten.** Je zoekt een chatbericht van gisteren: welk doel? Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: B (terugvinden).
 - A (bewaren): de leerling denkt aan het opslaan. De zin gaat over één bericht zoeken.
@@ -55,7 +53,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 4 minuten.
 
 Daarna mondeling, uit D1.17: "Hoe pak je de prijs van de tweede bon in de lijst `bonnen`?" Goed: `bonnen[1]["prijs"]`. Zeg erbij: "Elke kaart van vandaag lijkt op zo'n dictionary. Vorige les kreeg je de gegevens kant en klaar. Vandaag zoek je ze zelf in een verhaal."
 
-**Slide 3, 1 minuut.** De drie stappen van vandaag. In C3 komen dezelfde kaarten in een andere vorm terug.
+**Slide 3, 1 minuut.** De drie stappen van vandaag. In de volgende les (C3.1) komen dezelfde kaarten in een andere vorm terug.
 
 ## Uitleg in kleine stappen
 
@@ -63,10 +61,10 @@ Daarna mondeling, uit D1.17: "Hoe pak je de prijs van de tweede bon in de lijst 
 | --- | --- | --- | --- |
 | 0 | 4 tot 6 | Een gegeven kan bij een gebeurtenis horen | Namen |
 | 1 | 8 | Zoek eerst de dingen | Gegevens op kaarten zetten |
-| 2 | 10 | Zet elk gegeven op de kaart van zijn ding | Hoe je "wie: Daan" opslaat (C5) |
+| 2 | 10 | Zet elk gegeven op de kaart van zijn ding | Hoe je "wie: Daan" opslaat (C5, tabellen) |
 | 3 | 12 | Het doel bepaalt welke gegevens je nodig hebt | Of je alles mag bewaren |
 
-**Slides 4 tot 6, 8 minuten.** Zeg tot slide 6 niets over kaarten of dingen.
+**Slides 4 tot 6, 8 minuten.** Zeg tot slide 6 niet wat goed is.
 
 1. Lees de tekst voor (werkblad opdracht 1).
 2. Alleen, 2 minuten: onderstreep elk gegeven (opdracht 1a). Er zijn er vijf.
@@ -80,16 +78,7 @@ Helpende vraag: "Als Sam morgen dezelfde fiets leent, blijft 8:15 dan hetzelfde?
 
 **Slides 8, 10 en 12, samen 11 minuten.** Drie keer dezelfde situatie, elke keer met één vraag: "Daan leent boek 207 uit de schoolbieb op maandag. Hij moet het vrijdag inleveren. De kaft is gescheurd."
 
-| Slide | Wat je zegt |
-| --- | --- |
-| 8, voor de klik | "Wie of wat komt voor? Daan is een leerling, boek 207 een boek." |
-| 8, voor de klik | "Maandag en vrijdag horen bij geen van die twee. Dus is er ook een uitlening." |
-| 8, na de klik | "De bieb? Daar houd ik voor dit doel niets van bij. Dat kies ik." |
-| 10, klik 1 | "Daan: de naam van de leerling." |
-| 10, klik 2 | "Gescheurd: bij de uitlening? Nee, het boek was ook gescheurd voor een ander." |
-| 10, klik 3 | "Maandag en vrijdag horen bij de uitlening. Die wijst naar Daan en boek 207." |
-| 12, klik 2 | "Wie is te laat? Ik heb Daan en vrijdag nodig. Nummer en kaft niet." |
-| 12, klik 2 | "Ik mis wanneer het boek terugkwam. Dat moet het systeem nog vastleggen." |
+De zinnen per klik staan in de notities.
 
 Gebruik bij stap 2 steeds dezelfde test: "Als dit later nog een keer gebeurt, hoort dit gegeven dan nog steeds bij die persoon of dat voorwerp?" Ja: het hoort daarbij. Nee: bij de gebeurtenis.
 
@@ -130,7 +119,7 @@ Wat een fout antwoord betekent:
 | 5 | Een proef met planten | 8 | extra | a tot en met c in de les, d huiswerk |
 | 6 | Je eigen situatie | 8 | extra | extra |
 
-Wat niet af is, is huiswerk. Vraag tijdens het rondlopen "Hoe weet je dat dit gegeven bij dat ding hoort?"
+Huiswerk havo: wat niet af is van 3 en 4. Huiswerk vwo: 3c, 3d, 4 en 5d, ongeveer 10 minuten. Een computer is niet nodig. Vraag tijdens het rondlopen "Hoe weet je dat dit gegeven bij dat ding hoort?"
 
 ## Afsluiting (exit-ticket)
 
@@ -168,4 +157,4 @@ Zeg "gegeven", niet "eigenschap".
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Geen computer nodig.
