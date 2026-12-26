@@ -2,25 +2,27 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B3.2 Eindige automaten tekenen en lezen"
+title: "B3.2 Een automaat tekenen en lezen"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B3 Automaten.
 layout: cover
 ---
 
-# Een machine tekenen
+# Een automaat tekenen en lezen
 
-Eindige automaten tekenen en lezen
+Leg een draaihek uit zonder één zin. Lukt dat?
 
 <!--
-Les B3.2. Vorige les: B3.1 Toestanden en overgangen. Volgende les: B3.3 Automaten die invoer herkennen.
-Klaarleggen: wisbordjes en stiften (of kladpapier voor het tekenen), werkblad B3.2 (één per leerling), exit-tickets.
+Les B3.2. Vorige les: B3.1 Toestanden: wat een machine onthoudt. Volgende les: B3.3 Automaten die invoer goedkeuren of afkeuren.
+Klaarleggen: wisbordjes en stiften (of kladpapier voor het tekenen), werkblad B3.2 (één per leerling, pas uitdelen bij slide 14), exit-tickets.
 -->
 
 ---
 clicks: 1
 ---
 
-# Het hek begint dicht: duw, munt, munt, duw
+# Welke toestand na duw, munt, munt, duw?
+
+Het hek begint dicht.
 
 | Toestand | munt | duw |
 | --- | --- | --- |
@@ -38,9 +40,9 @@ Tweede vraag, mondeling, uit B1.9: "Je tekende een graaf. Hoe heten de punten en
 
 ---
 
-# Teken het hek zonder tabel
+# Teken hoe het hek werkt
 
-Zorg dat iemand die de tabel niet kent het snapt. Schrijf geen zinnen.
+Gebruik geen tabel en geen zinnen. Iemand die het hek niet kent, moet het snappen. In tweetallen, vier minuten.
 
 | Toestand | munt | duw |
 | --- | --- | --- |
@@ -57,7 +59,7 @@ Vragen die helpen: "Hoe weet iemand die dit niet kent waar je begint?" "Wat teke
 clicks: 3
 ---
 
-# Cirkel, pijl, woord
+# Wat hebben jullie tekeningen gemeen?
 
 <Automaat
   :toestanden="[
@@ -116,8 +118,8 @@ clicks: 3
 <Stagger :at="1">
 
 - Een tabel omzetten in een tekening
-- Met je vinger de eindtoestand noemen
-- Door te tellen aanwijzen wat ontbreekt
+- Met je vinger zeggen waar je uitkomt
+- Door tellen zien welke pijl mist
 
 </Stagger>
 
@@ -130,7 +132,7 @@ Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria. Elk doel k
 clicks: 4
 ---
 
-# Elke rij van de tabel wordt pijlen
+# De kluis: elke rij wordt pijlen
 
 <div class="cols-2">
 <div>
@@ -190,7 +192,7 @@ Antwoord C: een lus is een overgang van een toestand naar zichzelf.
 Wie D kiest, denkt dat "geen verandering" geen pijl nodig heeft. Terug naar slide 7, klik 2: ook B in leeg is een lus.
 Wie A of B kiest, verwisselt van en naar of pakt de verkeerde rij: wijs de rij en de kolom in de tabel aan.
 CONTROLE 2b (wisbordje): "Een pijl van de ene cirkel naar een andere cirkel. Is dat een lus? Ja of nee." Goed: nee, een lus begint en eindigt bij dezelfde cirkel.
-CONTROLE 2c (wisbordje): "Is een cirkel een overgang? Ja of nee." Goed: nee, een overgang is een pijl, één vakje van de tabel.
+CONTROLE 2c (wisbordje): "Is een cirkel een overgang? Ja of nee." Goed: nee. Een overgang is één vakje van de tabel; je tekent hem als pijl. Op één pijl kunnen twee overgangen staan.
 Minder dan 80% goed: nog één vakje samen tekenen (open, bij A).
 -->
 
@@ -231,7 +233,7 @@ Verbinding: ik lees de tekening terug naar de invoer, de andere kant op dan op s
 clicks: 1
 ---
 
-# Lamp uit. Kort, lang, kort, kort. Welke stand?
+# Waar eindig je na kort, lang, kort, kort?
 
 <Automaat
   :toestanden="[
@@ -242,7 +244,7 @@ clicks: 1
   :overgangen="[
     { van: 'uit', naar: 'zacht', label: 'kort' },
     { van: 'zacht', naar: 'fel', label: 'kort' },
-    { van: 'zacht', naar: 'uit', label: 'lang' },
+    { van: 'zacht', naar: 'uit', label: 'lang', buig: 22 },
     { van: 'fel', naar: 'uit', label: 'kort, lang', buig: 150 },
     { van: 'uit', naar: 'uit', label: 'lang', lus: 'onder' },
   ]"
@@ -289,13 +291,13 @@ Een leerling verklaart waarom de machine vastzit. Vraag: "Welke pijl moet erbij?
 clicks: 1
 ---
 
-# Elke cirkel heeft per symbool precies één pijl
+# Uit elke cirkel: per symbool één pijl
 
-Drie toestanden en twee symbolen: zes overgangen.
+Een symbool is één soort invoer, zoals A. Drie toestanden en twee symbolen: zes overgangen.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
-Twee pijlen voor hetzelfde symbool mogen ook niet: dan weet de machine niet welke.
+Twee pijlen voor hetzelfde symbool mag ook niet: dan weet de machine niet welke.
 
 </div>
 
@@ -360,7 +362,7 @@ clicks: 1
   :overgangen="[
     { van: 'uit', naar: 'zacht', label: 'kort' },
     { van: 'zacht', naar: 'fel', label: 'kort' },
-    { van: 'zacht', naar: 'uit', label: 'lang' },
+    { van: 'zacht', naar: 'uit', label: 'lang', buig: 22 },
     { van: 'fel', naar: 'uit', label: 'kort, lang', buig: 150 },
     { van: 'uit', naar: 'uit', label: 'lang', lus: 'onder' },
   ]"
@@ -369,12 +371,13 @@ clicks: 1
 </div>
 
 <!--
-BEGELEIDE INOEFENING (0:30 tot 0:36). Werkblad opdracht 1. Er staat alleen een tabel. Klik pas om te controleren.
+BEGELEIDE INOEFENING (0:30 tot 0:36). Deel nu het werkblad uit, opdracht 1. Er staat alleen een tabel. Klik pas om te controleren.
 Ik doe: de drie cirkels en de begintoestand op het bord, plus de rij "uit" (kort naar zacht, lang een lus), met de zinnen van slide 7.
 Wij doen: de rij "zacht". De klas zegt de pijlen: kort naar fel, lang naar uit.
 Jij doet: de rij "fel" zelf, daarna maak je de hele tekening af. De klas werkt twee minuten alleen. Daarna controleren met de klik.
 Let op: bij fel zijn kort en lang allebei "naar uit": één pijl met "kort, lang". Wie twee pijlen tekent, heeft het ook goed.
 Op het werkblad staat een controle: tel de overgangen (drie toestanden, twee symbolen: zes).
+Wie de lamp zonder hulp kan tekenen, doet dat meteen en begint aan opdracht 3.
 -->
 
 ---
@@ -384,19 +387,18 @@ Op het werkblad staat een controle: tel de overgangen (drie toestanden, twee sym
 - Havo: opdracht 2 en 3
 - Vwo: opdracht 3 en 4
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Lastig? Maak opdracht 1 af. Klaar? Opdracht 5 en 6.
 
-Lastig? Maak opdracht 1 af. Klaar? Maak opdracht 5 en 6.
+Thuis vwo: 2 en 5.
 
-</div>
-
-<Timer :minuten="11" />
+<Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG WERKEN (0:36 tot 0:47). Ik begin pas als controle 3 en 4 goed gingen. Gaat het niet goed, dan maak ik eerst de lamp klassikaal af.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5 en 6).
+ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 3 en 4 goed gingen. Gaat het niet goed, dan maak ik eerst de lamp klassikaal af.
+Zeg bij huiswerk: wie havo doet, heeft geen huiswerk.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5 en 6).
 Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig.
 Opdracht 2 is voor vwo huiswerk.
 -->
@@ -405,12 +407,12 @@ Opdracht 2 is voor vwo huiswerk.
 
 # Laat zien wat je meeneemt
 
-1. Teken een lamp met een knop en een tik. De knop wisselt tussen uit en aan, een tik (een tweede soort invoer) doet niets. De lamp begint uit.
+1. Een lamp heeft een knop. Een druk op de knop wisselt tussen uit en aan. Tik je tegen de lamp, dan gebeurt er niets. De lamp begint uit. Teken de automaat met de invoer knop en tik.
 2. Hoeveel overgangen heeft een automaat met vier toestanden en drie symbolen?
 3. Hoe weet je waar een automaat begint?
 
 <!--
-EXIT-TICKET (0:47 tot 0:50). Op een briefje met je naam; inleveren bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Op een briefje met je naam; inleveren bij de deur.
 Antwoorden: 1 twee cirkels, uit (begin) en aan; pijlen met knop heen en terug; bij beide een lus met tik (doel 1).
 2 Twaalf (4 keer 3). Ik let op wie "een pijl per toestand" antwoordt (doel 3). 3 De pijl van nergens naar de begintoestand (doel 2: lezen begint bij de begintoestand).
 Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 1, dan teken ik aan het begin van de volgende les de lamp nog eens met de klas.
@@ -422,7 +424,7 @@ layout: end
 
 # Wanneer zegt een automaat ja?
 
-Volgende les: automaten die invoer herkennen
+Volgende les: automaten die invoer goedkeuren of afkeuren
 
 <!--
 AFSLUITING (0:49). Vooruitblik op B3.3: een automaat kan ook een woord herkennen of afwijzen. Hoe? Dat ontdekken we.

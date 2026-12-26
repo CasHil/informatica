@@ -1,4 +1,4 @@
-# Lesplan B3.1: Toestanden en overgangen
+# Lesplan B3.1: Toestanden: wat een machine onthoudt
 
 Munt, duw, duw, munt: je leest een rij voor en de klas moet weten of het draaihek aan het eind open of dicht is. De eerste keer schrijven de leerlingen van alles op. De tweede keer mag er maar één woord op het wisbordje staan, en dat blijkt genoeg. Dat ene woord heet de toestand. Ook van een lamp en een kluis zoeken ze uit wat het apparaat moet onthouden.
 
@@ -11,7 +11,7 @@ Munt, duw, duw, munt: je leest een rij voor en de klas moet weten of het draaihe
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B2.4 De juiste datastructuur kiezen |
-| **Volgende les** | B3.2 Eindige automaten tekenen en lezen |
+| **Volgende les** | B3.2 Een automaat tekenen en lezen |
 | **Voorkennis** | variabelen en `x = x + 1` (D1.2); invoer in een programma (D1.3) |
 
 ## Leerdoelen
@@ -22,7 +22,7 @@ Aan het eind van de les kan de leerling:
 2. met een overgangstabel de toestand **bepalen** na een rij invoer (toepassen). Je laat het zien door elke stap in de tabel te volgen.
 3. in eigen woorden **uitleggen** wat een toestand onthoudt en wat niet (begrijpen). Je laat het zien door in twee zinnen te zeggen waarom een draaihek niet hoeft te tellen.
 
-Waarom het ertoe doet: wasmachines, pinautomaten en verkeerslichten werken zo. Dit is de eerste stap naar de eindige automaat (B3.2 tot en met B3.4, B4.4). De doelen komen op slide 7: de klas vindt eerst zelf dat één woord genoeg is, daarna krijgt dat woord een naam.
+Waarom het ertoe doet: wasmachines, pinautomaten en verkeerslichten werken zo. Dit is de eerste stap naar de eindige automaat (in B3.2 tot en met B3.4 teken, herken en programmeer je die; ook in B4.4). De doelen komen op slide 7: de klas vindt eerst zelf dat één woord genoeg is, daarna krijgt dat woord een naam.
 
 ## Lesverloop in één oogopslag
 
@@ -52,7 +52,9 @@ Het langste stuk uitleg achter elkaar is de lamp op slide 10 en 11: 5 minuten, w
 - Zeg erbij: "Na elke regel is x iets anders. Het programma onthoudt iets." Zeg het woord toestand nog niet.
 - Mondeling, uit B2.1: "Een lijst heeft vier elementen. Welke index heeft het laatste?" Drie. Wacht drie seconden en kies een leerling met een naamstokje.
 
-**Slide 3, een halve minuut.** Vijf lessen, één idee: vandaag de toestand, dan tekenen en lezen, invoer herkennen, programmeren, en wat een automaat niet kan.
+**Slide 3, een halve minuut.** Vijf lessen, één idee: vandaag wat een machine onthoudt, dan tekenen en lezen, invoer herkennen, programmeren, en wat een automaat niet kan.
+
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
 
 ## Uitleg in kleine stappen
 
@@ -69,7 +71,7 @@ Het langste stuk uitleg achter elkaar is de lamp op slide 10 en 11: 5 minuten, w
 2. Ronde 2 (slide 5): nu mag er maar één woord op het bordje, dat je mag wegvegen. Lees voor: munt, munt, duw, munt, duw, duw, munt, duw, munt, munt, munt, duw. Antwoord: dicht.
 3. Vraag: "Wat had je echt nodig om te onthouden?" Alleen of het hek open of dicht is.
 
-**Slide 6, 2 minuten.** Ronde 2 op het scherm. De klas zegt voor elke klik de toestand en let op de gele cirkel. Een leerling verklaart na de laatste klik waarom de cirkel soms blijft staan. Noem het nu een toestand. Zeg erbij dat het plaatje dezelfde tabel is als op slide 8, in een andere vorm.
+**Slide 6, 2 minuten.** Ronde 2 op het scherm. De klas zegt voor elke klik de toestand en let op de gele cirkel. Een leerling verklaart na de laatste klik waarom de cirkel soms blijft staan. Noem het nu een toestand. Zeg erbij dat het plaatje dezelfde tabel is als op slide 5, in een andere vorm.
 
 **Slide 15, 4 minuten: dezelfde toestand, dezelfde toekomst.** Vraag: "Maak twee heel verschillende rijen die allebei in half eindigen", bijvoorbeeld B B A A en A. Voer ze in met **Opnieuw** ertussen. De klas voorspelt wat een B daarna doet: beide keren open. Een leerling verklaart waarom het niet uitmaakt hoe de kluis in half kwam.
 
@@ -77,13 +79,7 @@ Het langste stuk uitleg achter elkaar is de lamp op slide 10 en 11: 5 minuten, w
 
 **Slides 10 en 11, 5 minuten: de lamp.** De lamp begint uit; de invoer is kort, kort, lang, kort, kort. Zeg bij elke klik dezelfde drie zinnen: "In welke toestand ben ik? Wat komt er binnen? Wat zegt de tabel?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik ben uit. Er komt kort. Rij uit, kolom kort: zacht." |
-| 2 | "Ik ben zacht. Weer kort. Rij zacht, kolom kort: fel. Dezelfde invoer, een andere uitkomst, want ik was ergens anders." |
-| 3 | "Ik ben fel. Er komt lang. Rij fel, kolom lang: uit. De lamp weet niet meer hoe ver hij was, en dat hoeft ook niet." |
-| 4 | De klas zegt de toestand voordat je klikt: zacht. |
-| 5 | De klas zegt: fel. |
+De zinnen per klik staan in de notities.
 
 Een leerling verklaart daarna waarom kort bij zacht iets anders geeft dan kort bij uit. Tekenen en lezen van het plaatje komt volgende les.
 
@@ -121,9 +117,9 @@ Wat een fout antwoord betekent:
 
 Op de slide staat:
 
-- Havo: opdracht 2, 3 en 5. Vwo: opdracht 3 en 4.
+- Havo: opdracht 1d, 2, 3 en 5. Vwo: opdracht 1d, 3 en 4.
 - De eerste twee minuten werk je alleen.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan je buur, dan ik.
 - Lastig? Begin met 1b. Klaar? Opdracht 6.
 
 | Opdracht | Inhoud | Havo | Vwo |
@@ -135,11 +131,11 @@ Op de slide staat:
 | 5 | Uitleggen wat de toestand onthoudt | in de les, 2 min. | huiswerk |
 | 6 | Een eigen apparaat bedenken | extra | extra |
 
-Huiswerk: vwo ongeveer 5 minuten (opdracht 2 en 5). Wie bij controle 3 of 4 onder de 80% zat, begint met jou aan opdracht 1b. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
+Huiswerk: vwo ongeveer 5 minuten (opdracht 2 en 5). Havo heeft geen huiswerk. Wie bij controle 3 of 4 onder de 80% zat, begint met jou aan opdracht 1b. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur.
+**Slide 18, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur.
 
 1. Een garagedeur heeft één knop; elke druk wisselt tussen open en dicht. Noem de toestanden en de invoer. (doel 1: open en dicht; drukken op de knop. Fout: de knop als toestand)
 2. Een rolluik staat boven, midden of onder. Het begint in het midden: op, op, neer, neer, neer. Waar staat het nu? (doel 2: onder)
@@ -170,7 +166,8 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 onder de 80%, begin d
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) op het grote scherm.
+- Per leerling: een [werkblad](werkblad.md), een wisbordje met stift en een briefje voor het exit-ticket. Deel het werkblad pas uit bij slide 13.
+- Een bakje naamstokjes.
 - De automaat op slide 6, 11 en 15 komt ook terug in B3.2 en B3.3. Slide 15 bedien je zelf, in het venster dat de klas ziet.
 - Unplugged-alternatief: [Nooddienstregeling bij de spoorwegen](https://www.informaticaunplugged.nl/de-werkvormen/nooddienstregeling-bij-de-spoorwegen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 15 minuten): een kaart met treinverbindingen A en B als toestandsdiagram, voor doel 1. Haal de PowerPoint en het werkblad van de site.

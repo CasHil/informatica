@@ -1,4 +1,4 @@
-# Antwoorden B3.1: Toestanden en overgangen
+# Antwoorden B3.1: Toestanden: wat een machine onthoudt
 
 Alle rijen zijn nagerekend met een kort Python-script waarin de tabellen een dictionary zijn.
 
@@ -61,6 +61,8 @@ Alle rijen zijn nagerekend met een kort Python-script waarin de tabellen een dic
 
 Veelgemaakte fout: bij een B in `A` terugkeren naar `A` in plaats van naar `leeg`. Na A B is de laatste invoer een B en die helpt niet bij de code.
 
+**e.** (I) `leeg`, `A`, `AB` en `open`. In `leeg`: A naar `A`, B blijft `leeg`. In `A`: A blijft `A`, B naar `AB`. In `AB`: A naar `open`, B naar `leeg`.
+
 ## Opdracht 5
 
 (I) Voorbeeld: "Nee, het hek hoeft alleen te weten of het open of dicht is. Wat er eerder gebeurd is, maakt niet uit voor wat er nu gebeurt." Goed is ook: de toestand is al het geheugen dat het hek nodig heeft. Fout: "het hek onthoudt alle munten" (dat zou veel meer toestanden vragen en dat is niet nodig).
@@ -72,6 +74,8 @@ Veelgemaakte fout: bij een B in `A` terugkeren naar `A` in plaats van naar `leeg
 **b.** (I) Eigen antwoord. Controleer dat elke toestand voor elke invoer precies één uitkomst in de tabel heeft.
 
 **c.** (T2) Controleer dat de rij van vier invoeren goed is uitgerekend met de eigen tabel.
+
+**d.** (I) Ja. Bijvoorbeeld een teller die elke druk telt, zonder maximum. Elk getal is een andere toestand, dus er komt geen einde aan. Een goed antwoord noemt iets dat onbeperkt veel moet onthouden.
 
 ## Exit-ticket
 

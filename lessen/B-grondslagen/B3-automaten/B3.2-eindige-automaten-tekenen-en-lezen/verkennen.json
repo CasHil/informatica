@@ -18,7 +18,7 @@
         "uitleg": "Wat er van buiten binnenkomt, symbool voor symbool, bijvoorbeeld een druk op knop A of knop B."
       }
     ],
-    "intro": "Een **automaat** teken je met cirkels, pijlen en woorden bij de pijlen. Het voorbeeld is een draaihek dat opengaat met een munt en dichtgaat met een duw. Ga met **Volgende** door de stappen en kijk wat er bij elke stap bijkomt.",
+    "intro": "Hoe teken je een draaihek zonder zinnen? Je ziet het hek stap voor stap ontstaan. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "Nog niets getekend. We tekenen een draaihek: wat je ziet komt stap voor stap.",
       "Twee cirkels: **dicht** en **open**. Een cirkel is een toestand, een situatie waarin het hek kan zitten.",
@@ -68,7 +68,7 @@
         "uitleg": "Een pijl die uit een toestand komt en in dezelfde toestand terugkeert. De toestand verandert dan niet."
       }
     ],
-    "intro": "De kluis heeft de toestanden **leeg**, **half** en **open**, en de knoppen **A** en **B**; eerst A en dan B opent het. Hier zie je de tabel van de kluis als tekening. Ga met **Volgende** door de stappen: bij elke klik verschijnen de pijlen van één rij van de tabel.",
+    "intro": "Hoe wordt een tabel een tekening? Je ziet de tabel van een kluis met de knoppen A en B. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "De tabel heeft drie rijen: leeg, half en open. De tekening is nog leeg.",
       "Een cirkel voor elke rij van de tabel: leeg, half en open. De pijl van nergens naar leeg laat zien dat de kluis in leeg begint.",
@@ -124,7 +124,7 @@
         "uitleg": "Wat er van buiten binnenkomt, symbool voor symbool, bijvoorbeeld een druk op knop A of knop B."
       }
     ],
-    "intro": "Een automaat lezen is een invoer volgen met je vinger. Je begint in **leeg** en volgt bij elk symbool de pijl die bij de toestand van nu hoort; de gele cirkel is waar je nu bent. Ga met **Volgende** door de invoer.",
+    "intro": "Waar eindig je na B, A, A, B? Je ziet de kluis, de gele cirkel is waar je bent. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "De kluis begint in leeg. De invoer is B, A, A, B. Je leest het eerste symbool, B.",
       "B: in leeg is er een lus met B. De kluis blijft in leeg.",
@@ -185,7 +185,7 @@
         "uitleg": "Wat er van buiten binnenkomt, symbool voor symbool, bijvoorbeeld een druk op knop A of knop B."
       }
     ],
-    "intro": "Hier is weer de kluis met **leeg**, **half** en **open**, maar er is iets mis met de tekening. Ga met **Volgende** door de invoer A, B en kijk wat er gebeurt.",
+    "intro": "Wat doet de kluis als er een pijl mist? Je ziet de kluis met een fout in de tekening. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "De kluis begint in leeg. De invoer is A, B. Kijk goed welke pijlen er uit elke cirkel gaan.",
       "A: in leeg brengt A je naar half.",
