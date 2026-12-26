@@ -12,7 +12,7 @@ layout: cover
 Hoe telt een chip twee bits op?
 
 <!--
-Les K2.2. Vorige les: van formule naar poort (K2.1). Volgende les: onthouden met poorten, de flipflop (K2.3).
+Les K2.2. Vorige les: logische poorten, een formule als schakeling (K2.1). Volgende les: de flipflop, hoe een chip één bit onthoudt (K2.3).
 Klaarleggen: wisbordjes en stiften, werkblad K2.2 (één per leerling), briefjes voor het exit-ticket. Het werkblad deel ik pas uit bij slide 13.
 -->
 
