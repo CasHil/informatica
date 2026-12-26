@@ -12,7 +12,7 @@ Hoeveel blokjes heeft een trap van hoogte 4? De eerste leerling vraagt het aan e
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | D1.27 Objecten laten samenwerken |
 | **Volgende les** | D2.1 Code lezen en de uitvoer voorspellen |
-| **Voorkennis** | functies met parameters en `return`; de aanroep wordt vervangen door de waarde die terugkomt (D1.11); bij elke aanroep een kader met tijdelijke vakjes en een bladwijzer op de regel van de aanroep; een functie die een functie aanroept geeft een stapel kaders, het bovenste verdwijnt het eerst (D1.12, de vwo-instructie op slide 17 en opdracht 6, met in 6f de functie `aftellen` als vooruitblik); `if` (D1.5); `for` met `range` en een totaal opbouwen (D1.8); een lijst en een lus over een lijst (D1.13, D1.14); `type()` (D1.3, alleen in opdracht 5) |
+| **Voorkennis** | functies met parameters en `return`; de aanroep wordt vervangen door de waarde die terugkomt (D1.11); bij elke aanroep een kader met tijdelijke vakjes en een bladwijzer op de regel van de aanroep; een functie die een functie aanroept geeft een stapel kaders, het bovenste verdwijnt het eerst (D1.12, de vwo-instructie op slide 17 en opdracht 6, met in 6f en 6g de functie `aftellen` als vooruitblik); `if` (D1.5); `for` met `range` en een totaal opbouwen (D1.8); een lijst en een lus over een lijst (D1.13, D1.14); `type()` (D1.3, alleen in opdracht 5) |
 
 ## Leerdoelen
 
@@ -179,7 +179,7 @@ Sorteer de briefjes na de les op vraag 1. Wie `b + 1` of `b` schrijft, ziet nog 
 
 ## Differentiatie havo/vwo
 
-Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na het practicum verder met D2.1. Recursie hoort voor havo niet bij de stof. De vooruitblik in D1.12 (opdracht 6f) was ook alleen voor vwo.
+Deze les is alleen voor vwo. Havo slaat D1.26, D1.27 en D1.28 over en gaat na het practicum verder met D2.1. Recursie hoort voor havo niet bij de stof. De vooruitblik in D1.12 (opdracht 6f en 6g) was ook alleen voor vwo.
 
 - **Basisroute:** recursieve functies naspelen met aandacht voor de volgorde (opdracht 3), kapotte functies herstellen (opdracht 4) en thuis één recursieve functie schrijven en vergelijken met een lus (5a tot en met 5d). Dat is wat doel 1 tot en met 3 vragen.
 - **Verdiepingsroute:** doet van opdracht 3 en 4 alleen 3d, 4b en 4d en werkt het geval uit waar recursie echt nodig is: lijsten in lijsten (opdracht 6). Thuis zoeken ze de grens van de stapel op (5e tot en met 5g). Als extra tellen ze de aanroepen van Fibonacci (opdracht 7), de aanloop naar efficiëntie in B1.7.
