@@ -108,7 +108,7 @@ def terug(lijst):
     return rij
 ```
 
-## Opdracht 7 (vwo)
+## Opdracht 7 (vwo, havo extra)
 
 **a.** (T1) 2 tot de macht 3 = **8** bitrijen van 3 bits. Korter: 1 (de lege rij) + 2 + 4 = **7**.
 

@@ -321,6 +321,8 @@ Minder dan 80% goed: nog drie voorbeelden: een zip met je programmeercode (zonde
 
 Thuis havo: 2d, 2e, 4b tot en met 4e. Thuis vwo: 3d, 3e, 4, 5e, 7.
 
+Opdracht 1 lastig? Begin met 1d. Klaar? Opdracht 6.
+
 <Timer :minuten="10" />
 
 <!--

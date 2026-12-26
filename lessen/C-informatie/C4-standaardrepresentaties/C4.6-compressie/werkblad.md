@@ -174,7 +174,7 @@ print(stukken("####....####....####...."))
 
 **c.** Schrijf een functie `terug(lijst)` die van de stukken (beginnend met wit) weer de rij maakt. Test: `terug(stukken(rij)) == rij` moet `True` geven.
 
-## Opdracht 7: kan alles kleiner? (extra)
+## Opdracht 7: kan alles kleiner? (vwo, havo extra)
 
 **a.** Hoeveel verschillende bitrijen van precies 3 bits zijn er? En hoeveel bitrijen van 0, 1 of 2 bits samen?
 
@@ -200,7 +200,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 2.** Tel je getallen op. Komt er geen 24 uit, dan mis je een stuk.
 - **Opdracht 2, hint 1.** Tel eerst alle getallen in je tabel. Elk getal kost 4 bits.
 - **Opdracht 2, hint 2.** Bij d: de rij begint met zwart. Welk getal staat dan vooraan?
-- **Opdracht 3, hint 1.** Lees bit voor bit. Een `0` sluit altijd een code af.
+- **Opdracht 3, hint 1.** Begin bovenaan de boom en volg elke bit een tak. Kom je bij een woord? Schrijf het op en begin weer bovenaan.
 - **Opdracht 3, hint 2.** Bij b: reken per soort weer het aantal uur keer het aantal bits van de code.
 - **Opdracht 4, hint 1.** Wat gebeurt er als er in het bestand één klein ding anders wordt?
 - **Opdracht 4, hint 2.** Bij b: reken eerst de bits van 60 seconden uit. Deel dan door 8.
@@ -209,4 +209,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 1.** Kijk bij b welke regel de eerste kleur bepaalt.
 - **Opdracht 6, hint 2.** Bij c: begin met een lege tekst. Wissel na elk getal van kleur.
 - **Opdracht 7, hint 1.** Schrijf alle rijen van 0, 1 en 2 bits op en tel ze.
-- **Opdracht 7, hint 2.** Wat gaat er mis als twee bestanden dezelfde kleine uitkomst krijgen?
+- **Opdracht 7, hint 2.** Bij b: hoeveel verschillende uitkomsten heb je nodig? En hoeveel zijn er?
