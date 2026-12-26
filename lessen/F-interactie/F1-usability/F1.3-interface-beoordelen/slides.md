@@ -7,13 +7,13 @@ info: Informatica havo/vwo, domein F Interactie, subdomein F1 Usability.
 layout: cover
 ---
 
-# Beoordeel een interface
+# Een interface beoordelen en verbeteren
 
-Vind de problemen, geef ze een cijfer
+Vind jij alle problemen in deze app?
 
 <!--
-Les F1.3. Vorige les: F1.2 Tien vuistregels voor een interface. Volgende les: F2.1 Hoe techniek ons contact veranderde; die gaat over iets anders en leunt hier niet op.
-Klaarleggen: wisbordjes en stiften, werkblad F1.3 (één per leerling, met de plaat van Pauzehap erop en de vuistregelkaart van F1.2 achterop), briefjes voor het exit-ticket, de rubric (staat op het werkblad). Geen computers voor de leerlingen; ik bedien Pauzehap op het scherm dat de klas ziet.
+Les F1.3. Vorige les: F1.2 Tien vuistregels voor een goede interface. Volgende les: F2.1 Hoe techniek ons contact veranderde; die gaat over iets anders en leunt hier niet op.
+Klaarleggen: wisbordjes en stiften, werkblad F1.3 (één per leerling, met de plaat van Pauzehap erop en de vuistregelkaart van F1.2 achterop), briefjes voor het exit-ticket, de rubric (staat op het werkblad). Print opdracht 5 en 6 op een apart blad en deel dat pas uit na slide 5. Geen computers voor de leerlingen; ik bedien Pauzehap op het scherm dat de klas ziet.
 -->
 
 ---
@@ -22,7 +22,7 @@ clicks: 1
 
 # Alles wissen, zonder terug. Welke vuistregel?
 
-Schrijf het nummer of de letter op je wisbordje. De vuistregelkaart mag erbij.
+De vuistregelkaart mag erbij.
 
 <Keuze :opties="['Laat zien wat er gebeurt', 'Houd het eenvoudig', 'Laat de gebruiker de baas zijn', 'Wees snel voor experts']" :goed="2" />
 
@@ -50,7 +50,7 @@ Doet de leerling alles goed (typt 10:25 meteen), dan vraag ik hem het nog een ke
 
 # Zoek alleen: hoeveel problemen vind je?
 
-Gebruik de vier schermen op je werkblad. Schrijf elk probleem in een korte regel.
+Gebruik de vier schermen op je werkblad. Schrijf elk probleem kort op bij opdracht 1.
 
 <Timer :minuten="3" />
 
@@ -71,7 +71,7 @@ clicks: 8
 ONTDEKKEN (0:09 tot 0:12). Per klik één probleem, met de regel erbij. Voor de eerste klik voorspelt de klas: "Hoeveel zijn het er volgens jullie?" De klas let op welke problemen ze zelf misten. Dan klikken; na elk probleem: "Wie van jullie had deze?" Handen omhoog, ik tel mee op het bord.
 Bij de laatste klik zeg ik: "Acht. Wie vond ze allemaal?" Niemand. "Wie van jullie samen?" Dan: "Eén beoordelaar mist veel. Een groep vindt meer." Dat is het eerste idee van vandaag. Een leerling legt uit waarom niemand alle acht vond.
 De acht, met de regel: 1 Voeg toe geeft geen teken (regel 1). 2 Namen als M-3 (regel 2). 3 De reclamebalk (regel 8). 4 Hulp is een pdf (regel 10). 5 Mand legen zonder vraag (regel 3). 6 Fout E-12 en het veld leeg (regel 9). 7 Geen overzicht bij Betalen (regel 6). 8 Betaal schrijft meteen af, ook twee keer (regel 5).
-Regel 4 en regel 7 zijn niet overtreden: de Terug-knop staat overal links boven en "Zelfde als gisteren" is de snelle weg voor experts. Ik zeg erbij dat een beoordeling ook zegt wat goed gaat.
+Geen van deze acht hoort bij regel 4 of 7: de Terug-knop staat overal links boven en "Zelfde als gisteren" is de snelle weg voor experts. Ik zeg erbij dat een beoordeling ook zegt wat goed gaat.
 -->
 
 ---
@@ -80,7 +80,7 @@ layout: statement
 
 # Welke twee los je eerst op?
 
-Kies met je buurman of buurvrouw
+Kies met je buur twee nummers
 
 <!--
 ONTDEKKEN afsluiten (0:12 tot 0:13). Tweetallen kiezen in 30 seconden twee van de acht. Dan een stemronde: ik noem de acht nummers, handen omhoog bij elk. Er komt geen eenduidig antwoord uit; dat is de bedoeling.
@@ -96,9 +96,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Noteren: problemen in drie delen met regel
-- Bepalen: de ernst van een probleem
-- Schetsen: een verbetering die het oplost
+- Problemen in drie delen opschrijven, met regel
+- Bepalen hoe erg een probleem is
+- Een verbetering schetsen die het oplost
 
 </Stagger>
 
@@ -167,12 +167,12 @@ clicks: 4
 - 1 Cosmetisch: zie je, hindert niet
 - 2 Klein: hindert, taak lukt wel
 - 3 Groot: taak mislukt of kost veel
-- 4 Ramp: schade aan geld of gegevens
+- 4 Ramp: geld of gegevens kwijt, niet te herstellen
 
 </Stagger>
 
 <!--
-UITLEG stap 3 (0:17 tot 0:18). Eén nieuw idee: de schaal. Per klik één cijfer. Ik geef bij elk cijfer één voorbeeld uit Pauzehap: 1: de reclamebalk. 2: Voeg toe laat niets zien (je kunt het later nog zien in de mand). 3: Mand legen zonder vraag. 4: dubbel betalen.
+UITLEG stap 3 (0:17 tot 0:18). Eén nieuw idee: de schaal. Per klik één cijfer. Ik geef bij elk cijfer één voorbeeld uit Pauzehap: 1: de reclamebalk. 2: Voeg toe laat niets zien (je kunt het later nog zien in de mand). 3: Mand legen zonder vraag. Een mand vul je zo weer. 4: dubbel betalen.
 Ik zeg: "Bij twijfel tussen twee cijfers kies je het hoogste en schrijf je waarom. Het gaat niet om het juiste getal, het gaat om de redenering."
 De schaal is een vereenvoudiging van de schaal van 0 tot 4 van Nielsen (0 = geen probleem). Zie Materiaal.
 Ik sluit af met een wisbordvraag: "Een kleine spelfout die iedereen ziet maar niemand stoort: 1 of 4?" (goed: 1; vaak is niet hetzelfde als erg).
@@ -242,7 +242,8 @@ clicks: 1
 <!--
 CONTROLE 5 (0:28 tot 0:29). Doel 3. De klas houdt de wisbordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is D: de verbetering neemt het probleem zelf weg (terug kunnen of eerst vragen). A en B maken de knop makkelijker te vinden of te raken en schaden meer; C legt het probleem bij de gebruiker.
-Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld voor het alleen werken: "Fout E-12". Wat is een verbetering die het probleem oplost? Een melding die zegt wat er mis is en laat de tekst staan.
+Na de klik vraag ik: "Eerst vragen of Ongedaan maken: welke kies je, en wanneer is de andere beter?"
+Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld: "Een app verwijdert je account bij één tik. Welke verbetering?" Goed is: eerst vragen om je wachtwoord te typen.
 -->
 
 ---
@@ -252,13 +253,14 @@ Heeft minder dan 80% het goed, dan geef ik nog één voorbeeld voor het alleen w
 - Havo: opdracht 2 (drie problemen), 3 en 4
 - Vwo: opdracht 2 (vier problemen), 3 en 4
 - Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 6. Niet af? Huiswerk.
+- Thuis havo: 2 afmaken. Thuis vwo: 5.
 
 <Timer :minuten="15" />
 
 <!--
 ZELFSTANDIG WERKEN (0:29 tot 0:44). Begin pas als controle 1 en 5 en minstens twee van de controles 2 tot 4 goed gingen. Zo niet, doe dan eerst het eerste probleem van opdracht 2 samen met de klas en kort de tijd in tot 12 minuten.
-Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Ik zeg erbij dat ik het werkblad beoordeel met de rubric van opdracht 4.
+Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Ik zeg erbij dat ik het werkblad beoordeel met de rubric van opdracht 4. Wie klaar is: vwo begint aan opdracht 5, havo maakt opdracht 6.
+De oplossingen van slide 14 en 15 tellen niet mee bij opdracht 3. Regels en cijfers die ik heb voorgedaan, mogen terugkomen: ik beoordeel de drie delen en de reden.
 Geen computer nodig. Ik loop rond en kijk eerst bij de leerlingen die twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan het eerste probleem van opdracht 2. Ik vraag "Welke van de drie vragen bepaalt jouw cijfer?". Havo: opdracht 2 (7 minuten), opdracht 3 (6 minuten), opdracht 4 (1 minuut), overgang (1). Vwo: opdracht 2 met alle drie de vragen bij de ernst (8 minuten), opdracht 3 (6), opdracht 4 (1).
 Wat niet af is, is huiswerk: havo maakt opdracht 2 af tot vijf problemen (ongeveer 8 minuten), vwo doet opdracht 5 (ongeveer 8 minuten). Het werkblad wordt ingeleverd en beoordeeld met de rubric.
 -->
@@ -268,7 +270,7 @@ Wat niet af is, is huiswerk: havo maakt opdracht 2 af tot vijf problemen (ongeve
 # Laat zien wat je meeneemt
 
 1. Pauzehap laat je twee keer betalen: schrijf het in drie delen met de regel.
-2. Een lettertype verschilt licht op elk scherm: welke ernst, en waarom?
+2. Onder elk scherm van een app staat nog het jaartal van vorig jaar. Welke ernst, en waarom?
 3. Hulp is een pdf van 64 pagina's: geef een verbetering.
 
 <!--

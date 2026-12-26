@@ -7,12 +7,12 @@ info: Informatica havo/vwo, domein F Interactie, subdomein F2 Maatschappelijke a
 layout: cover
 ---
 
-# Van brief tot videobellen
+# Hoe techniek ons contact veranderde
 
-Hoe techniek ons contact veranderde
+Wat is er sinds de brief echt anders?
 
 <!--
-Les F2.1. Vorige les: F1.3 (een interface beoordelen). Volgende les: F2.2 (aandacht, algoritmen en sociale media).
+Les F2.1. Vorige les: F1.3 (een interface beoordelen). Volgende les: F2.2 (hoe sociale media je aandacht vasthouden).
 Klaarleggen: per tweetal één kaartenset (de kaarten van het werkblad, geknipt), wisbordjes en stiften, werkblad F2.1 (één per leerling), exit-tickets.
 -->
 
@@ -34,8 +34,8 @@ Tweede vraag mondeling, uit E1.6: "Waarom gaat een bericht in genummerde pakketj
 
 # Twee lessen over techniek en omgang
 
-- F2.1 (vandaag): drie vragen over elk contactmiddel
-- F2.2: wat een feed met je aandacht doet
+- Vandaag: drie vragen over elk contactmiddel
+- Volgende les: sociale media en je aandacht
 - Samen: wat techniek kan, wat mensen ervan maken
 
 <!--
@@ -47,9 +47,9 @@ Ik zeg erbij dat ze vandaag eerst zelf kaarten gaan leggen, voordat de vragen ee
 
 # Welk middel kwam als eerste?
 
-Zes middelen: brief, telegram, telefoon, sms, chat en videobellen.
+Zes middelen: chat, telefoon, brief, videobellen, sms en telegram.
 
-Leg de zes kaarten met je buurman of buurvrouw van oud naar nieuw.
+Leg de kaarten met je buur van oud naar nieuw. Schrijf de volgorde bij opdracht 1.
 
 <!--
 ONTDEKKEN ronde 1 (0:03 tot 0:06). Ik deel de kaartensets uit (de kaarten van het werkblad). De kaarten hebben nog geen jaartal.
@@ -98,10 +98,10 @@ clicks: 4
 
 <Stagger :at="1">
 
-- Beschrijven: zes middelen met drie vragen
-- Bepalen: de drie cijfers voor een nieuw middel
-- Uitleggen: een gewoonte, kan of vinden
-- Onderscheiden: market pull en technology push
+- Zes middelen met drie vragen beschrijven
+- Een nieuw middel drie cijfers geven
+- Zeggen of iets kan of vinden is
+- Uitleggen: eerst de vraag of techniek?
 
 </Stagger>
 
@@ -122,8 +122,8 @@ clicks: 1
 
 <!--
 UITLEG stap 1, snelheid (0:14 tot 0:16). Eén nieuw idee: snelheid is hoe lang het duurt voor de ander het heeft.
-Vóór de klik vraag ik: "Hoe zag jullie rij snelheid eruit?" Klik: de rij verschijnt. Brief dagen, telegram uren, daarna alles seconden.
-Ik zeg hardop: "De balk groeit twee keer en dan blijft hij staan. Sneller dan seconden kan contact niet worden."
+Vóór de klik vraag ik alleen: "Welke kaart gaf bij jullie ruzie?" Ik bespreek die ene kaart. Klik: de rij verschijnt. Brief dagen, telegram uren, daarna alles seconden.
+Ik zeg hardop: "De balk groeit twee keer en dan blijft hij staan. Hoger dan 3 kan op onze schaal niet."
 Wisbordvraag: "Je stuurt een chatbericht en de ander antwoordt pas na drie uur. Is de snelheid niveau 2 of 3?" (goed: 3; het gaat om wanneer de ander het heeft, niet om het antwoord).
 Wat er niet bij komt: waarom de telefoon live is en sms niet. Dat zit in blijvendheid.
 -->
@@ -154,6 +154,7 @@ clicks: 1
 
 <!--
 UITLEG stap 2, bereik (0:17 tot 0:19). Eén nieuw idee: bereik is wie je kunt bereiken, en met hoeveel mensen tegelijk.
+Vóór de klik vraag ik alleen: "Welke kaart gaf bij jullie ruzie?" Ik bespreek die ene kaart.
 Drie niveaus: een huis (brief, telegram, telefoon: je belde de gang, niet de persoon), een persoon (sms: waar hij ook is), een groep (chat, videobellen).
 Ik zeg hardop: "Bij de telefoon pakt een ouder op. Bij sms ben jij het zelf. Dat is een groot verschil, ook al is de snelheid gelijk."
 Wat er niet bij komt: wat een groep met de omgang doet. Dat komt bij stap 4.
@@ -184,6 +185,7 @@ clicks: 1
 
 <!--
 UITLEG stap 3, blijvendheid (0:20 tot 0:22). Eén nieuw idee: blijvendheid is wat er na afloop over is, en bij wie.
+Vóór de klik vraag ik alleen: "Welke kaart gaf bij jullie ruzie?" Ik bespreek die ene kaart.
 Niveau 1: niets (telefoon, videobellen: live, tenzij iemand opneemt). Niveau 2: bij jullie tweeën (brief, telegram, sms). Niveau 3: ook bij een bedrijf, en doorsturen kan.
 Ik zeg hardop: "Kijk naar de derde rij. Hij gaat omlaag bij de telefoon, omhoog bij chat, weer omlaag bij videobellen. Vragen: waarom?"
 Ik haal het antwoord uit de klas op: bellen gebeurt live, schrijven laat altijd iets achter.
@@ -218,7 +220,7 @@ clicks: 1
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Wat de techniek kan, staat vast. Wat mensen ervan vinden, is te bespreken.
+Wat de techniek kan, staat vast. Over wat mensen ervan vinden, kun je praten.
 
 </div>
 
@@ -273,7 +275,7 @@ clicks: 6
 <PullPush />
 
 <!--
-CONTROLE 6 (0:27 tot 0:29), doel 4. Per uitvinding klikken de leerlingen zelf op Market pull of Technology push (bij tweetallen: eerst overleggen, dan klikken); ik klik voor de klas op Volgende. De uitslag met de reden verschijnt direct.
+CONTROLE 6 (0:27 tot 0:29), doel 4. Per uitvinding schrijft iedereen PU of PS op het wisbordje (bij tweetallen eerst overleggen). Ik klik wat de meesten kiezen, en daarna op Volgende. De uitslag met de reden verschijnt direct.
 Verwacht: digitale fotografie (pull), sms (push), internetwinkelen (pull), deeleconomie (pull), tablet (push), slimme speaker (push). De reden telt: zoek in de uitslag naar "was er al een vraag?"
 Wie bij sms "pull" kiest, denkt aan het succes achteraf. Vraag: "Vroeg iemand er vooraf om?" Digitale fotografie is pull, zoals de SLO-handreiking het noemt: mensen wilden al meer foto's maken en ze meteen zien.
 Heeft minder dan 80% het goed, dan zet ik één voorbeeld op het bord (de videobel-boom in 2020: pull, thuisblijven).
@@ -337,7 +339,7 @@ Klik 2: "Bereik. Dit gaat naar Sam, één persoon, waar hij ook is. Niveau 2. St
 Klik 3: "Blijvendheid. Het staat in de app, bij Sam en bij Noor, en bij het bedrijf. Sam kan het morgen nog eens horen. Niveau 3, en anders dan bij de telefoon."
 Klik 4: "Wat is nu nieuw? Het is de stem van de telefoon die bewaard blijft zoals een chat. Sam hoeft er niet bij te zijn."
 Ik zeg erbij: ik stel steeds dezelfde drie vragen, in dezelfde volgorde. Dat doen jullie zo ook.
-Verbinding: het spraakbericht is de stem van kaart 3 (telefoon) met de blijvendheid van kaart 5 (chat). De klas let op: welk cijfer anders is dan bij de telefoon. Na klik 3 legt een leerling uit waarom blijvendheid hier 3 is.
+Verbinding: het spraakbericht is de stem van kaart Telefoon met de blijvendheid van kaart Chat. De klas let op: welk cijfer anders is dan bij de telefoon. Na klik 3 legt een leerling uit waarom blijvendheid hier 3 is.
 -->
 
 ---
@@ -368,16 +370,16 @@ Opmerking: e-mail is al 1971 uitgevonden maar werd pas in de jaren negentig gewo
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3 en 5
+- Havo: 3b, 3c en 5
 - Vwo: opdracht 5 en 6
-- Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 5d
+- Vast? Buur, dan ik. Klaar? 5d.
+- Thuis: 4, 7 en wat niet af is
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:39 tot 0:47). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Vwo begint met opdracht 3 als e-mail lastig was.
+Ik zeg wat er op de slide staat, zeg dat de eerste twee minuten iedereen alleen werkt, en wijs de timer aan. Vraag 3a van opdracht 3 hebben we net samen gedaan. Vwo begint met opdracht 3 als e-mail lastig was. Wie na 5d klaar is, doet opdracht 8.
 Ik loop eerst langs de tweetallen die bij controle 5 twijfelden. Wie bij controle 4 of 5 onder de 80% bleef, werkt eerst met mij aan opdracht 3. Ik vraag "Hoe controleer je dat je cijfer bij de kaart past?".
 Havo: opdracht 3 (3 minuten) en 5 (4 minuten), plus 1 minuut beginnen. Vwo: opdracht 5 (4 minuten) en het begin van 6, plus 1 minuut beginnen.
 Huiswerk: havo opdracht 4, 7 en wat niet af is (ongeveer 10 minuten); vwo opdracht 4, 7 en wat van 6 niet af is (ongeveer 15 minuten).
@@ -387,9 +389,9 @@ Huiswerk: havo opdracht 4, 7 en wat niet af is (ongeveer 10 minuten); vwo opdrac
 
 # Laat zien wat je meeneemt
 
-1. Waar ging blijvendheid omlaag, en waarom?
-2. Verdwijnend bericht: geef de drie cijfers, met een reden
-3. Een nieuwe gewoonte: kan of vinden?
+1. Bij welk middel ging blijvendheid omlaag? Waarom?
+2. Verdwijnend bericht: geef de drie cijfers, met een reden.
+3. Noem een nieuwe gewoonte. Is het kan of vinden?
 
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
@@ -403,9 +405,9 @@ Vraag 1 meet doel 1, vraag 2 doel 2, vraag 3 doel 3. Na de les noteer ik per vra
 layout: end
 ---
 
-# Eén bericht aan duizenden?
+# Wat als duizenden mensen je bericht krijgen?
 
-Volgende les: wat kiest een feed voor jou?
+Volgende les: hoe sociale media je aandacht vasthouden
 
 <!--
 AFSLUITING (0:49). Vooruitblik op F2.2. Bij chat werd de ontvanger een groep. Wat als de ontvanger duizenden mensen zijn, en een programma bepaalt wie wat ziet?
