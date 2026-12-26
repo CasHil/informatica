@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein F Interactie, subdomein F3 Privacy.
 layout: cover
 ---
 
-# Gemak tegen vrijheid
+# Privacy of gemak
 
-Een dilemma
+Een deur herkent je gezicht. Doe jij mee?
 
 <!--
 Les F3.3. Vorige les: F3.2 (de AVG). Volgende les: F4.1 (de mens als zwakke plek).
@@ -21,9 +21,9 @@ Geen computer nodig.
 clicks: 1
 ---
 
-# Hoe heet de reden die een bedrijf nodig heeft?
+# Hoe heet de reden om gegevens te gebruiken?
 
-Uit de vorige les. Schrijf de letter op je wisbordje.
+Uit de vorige les.
 
 <Keuze :opties="['Toestemming', 'Rectificatie', 'Grondslag', 'Profiel']" :goed="2" />
 
@@ -41,7 +41,7 @@ layout: statement
 
 # Het Lindehof wil een slimme deur
 
-Het Lindehof is een school. Ik laat vijf stappen zien. Na elke stap schrijf je J of N.
+Het Lindehof is een school. Schrijf na elke stap J (ik doe mee) of N (ik stop).
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). Werkvorm: bij elke stap schrijf je J (doe ik mee) of N (hier stop ik) op werkblad opdracht 1a. Eerst schrijven, dan op mijn teken tegelijk omhoog.
@@ -58,8 +58,8 @@ clicks: 4
 
 <!--
 ONTDEKKEN (0:04 tot 0:11). Bedien deze slide in het venster dat de klas ziet. Werkblad opdracht 1.
-Klik 0 (trede 1, camera): "J of N?" Wisbordje omhoog. Ik tel de N's en zet een staafje op het bord.
-Klik 1 (trede 2, gezichtsherkenning): dezelfde vraag. Klik 2 (trede 3, aankomst genoteerd, ouders krijgen een bericht). Klik 3 (trede 4, camera's in de gangen). Klik 4 (trede 5, het systeem leest je gezicht).
+Klik 0 (stap 1, camera): "J of N?" Wisbordje omhoog. Ik tel de N's en zet een staafje op het bord.
+Klik 1 (stap 2, gezichtsherkenning): dezelfde vraag. Klik 2 (stap 3, aankomst genoteerd, ouders krijgen een bericht). Klik 3 (stap 4, camera's in de gangen). Klik 4 (stap 5, het systeem leest je gezicht).
 Er is geen discussie tot alle vijf er zijn. Daarna: "Waar stopte de eerste? Waar de laatste? Dezelfde feiten, andere grens. Hoe kan dat?" Twee of drie antwoorden, zonder oordeel.
 Ik laat de klas letten op de kolommen "School wint" en "Jij levert in": wie wint wat, wie levert wat in.
 Achtergrond voor mijzelf: de AI-verordening verbiedt emoties afleiden van mensen op school, behalve om medische of veiligheidsredenen (artikel 5 lid 1 onder f, geldend sinds 2 februari 2025). Ik zeg het pas na de les als iemand ernaar vraagt. Bron: Verordening (EU) 2024/1689 (AI-verordening), art. 5 lid 1 onder f en art. 113.
@@ -87,10 +87,10 @@ clicks: 4
 
 <Stagger :at="1">
 
-- Noemen: belanghebbenden met hun waarde
-- Formuleren: argument voor en tegen, met reden
-- Onderbouwen: keuze, argument, tegenargument
-- Toetsen: een ICT-keuze aan een beroepscode
+- Belanghebbenden en hun waarden noemen
+- Een argument voor en tegen geven
+- Je eigen keuze goed onderbouwen
+- Een ICT-keuze toetsen aan een beroepscode
 
 </Stagger>
 
@@ -139,8 +139,6 @@ clicks: 1
 
 # Ouders willen weten dat je er bent. Welke waarde?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Privacy', 'Zorg', 'Winst', 'Vrijheid']" :goed="1" />
 
 <!--
@@ -186,8 +184,6 @@ clicks: 1
 
 # Welke zin is een argument tegen de gezichtsdeur?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Ik vind het gewoon niks', 'Het is nieuw en dus eng', 'Alle scholen doen het', 'Een gelekt gezicht kun je niet vervangen']" :goed="3" />
 
 <!--
@@ -212,6 +208,8 @@ clicks: 3
 
 </Stagger>
 
+Minder ingrijpend: hetzelfde doel, met minder gevolgen voor jou.
+
 <!--
 UITLEG stap 3 (0:22 tot 0:24). Eén nieuw idee: je kiest niet alleen "ja" of "nee": je kunt voorwaarden stellen.
 Klik 1: nodig voor het doel. "Wil de school alleen weten wie binnen is? Dan is een gezicht misschien te veel."
@@ -227,8 +225,6 @@ clicks: 1
 
 # Een pasje kan ook. Welke vraag hoort daarbij?
 
-Schrijf de letter op je wisbordje.
-
 <Keuze :opties="['Kan het minder ingrijpend?', 'Is het goedkoper?', 'Wie heeft het bedacht?', 'Is het nieuw?']" :goed="0" />
 
 <!--
@@ -243,6 +239,8 @@ clicks: 3
 ---
 
 # Drie lenzen om een keuze te bekijken
+
+Een lens is een manier van kijken.
 
 <Stagger :at="1">
 
@@ -267,7 +265,7 @@ clicks: 1
 
 # "Het mag niet, want je hebt recht op je gezicht."
 
-Welke lens is dit? Schrijf de letter op je wisbordje.
+Welke lens is dit?
 
 <Keuze :opties="['Gevolgen', 'Plichten en rechten', 'Deugden', 'Geen van de drie']" :goed="1" />
 
@@ -310,7 +308,7 @@ clicks: 1
 
 # Klantgegevens gebruiken voor eigen reclame?
 
-Je bouwt een webshop en ziet de klantgegevens. Mag je er reclame mee sturen voor je eigen bedrijf? Schrijf de letter op je wisbordje.
+Je bouwt een webshop en ziet de klantgegevens. Mag je er reclame mee sturen voor je eigen bedrijf?
 
 <Keuze :opties="['Ja, ze liggen toch voor het grijpen', 'Nee: je gebruikt ze alleen voor het doel waarvoor ze zijn gegeven', 'Ja, als de reclame gratis is', 'Alleen als niemand het merkt']" :goed="1" />
 
@@ -329,7 +327,7 @@ clicks: 1
 
 Werkblad opdracht 3. Mentor en ouders zien waar je bent, van 7:30 tot 17:00.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Schrijf één voorwaarde op je wisbordje die het dilemma kleiner maakt.
 
@@ -347,9 +345,11 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 3c klassikaal.
 # Nu jij: werk alleen verder op het werkblad
 
 - Eerst opdracht 3 afmaken
-- Havo 2 en 4, vwo 5a tot en met 5c
-- Alleen; twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Dan havo 2 en 4, vwo 5a-5c
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Lees een hint, dan je buur
+
+Klaar? Begin aan opdracht 6. Thuis havo: 6 en 7. Thuis vwo: 5d, 5e, 6 en 7.
 
 <Timer :minuten="9" />
 
@@ -381,7 +381,7 @@ layout: end
 
 # En als iemand anders je gegevens wil?
 
-Volgende les: de mens als zwakke plek
+Volgende les: hoe oplichters mensen misleiden
 
 <!--
 AFSLUITING (0:49). Vooruitblik op F4.1: tot nu toe wilde de school de gegevens. Wat als iemand ze met een smoes wil hebben? Dat is social engineering. Ik beloof geen vast slot voor vandaag terug.

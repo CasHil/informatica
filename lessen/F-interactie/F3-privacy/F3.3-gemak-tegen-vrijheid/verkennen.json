@@ -3,30 +3,30 @@
     "component": "Trap",
     "slug": "gemak-tegen-vrijheid",
     "titel": "Gemak tegen vrijheid",
-    "intro": "Het Lindehof voert een slimme deur in, in vijf treden. Klik op **Volgende**: bij elke klik komt er een trede bij, met wat de school wint en wat jij inlevert. Bedenk bij elke trede of jij nog meedoet.",
+    "intro": "Tot welke stap doe jij mee met een slimme schooldeur? Klik op **Start** en daarna op **Volgende**. Je ziet wat de school wint en wat jij inlevert.",
     "opdrachten": [
       {
-        "vraag": "Begin bij trede 1. Wat lever jij in?",
+        "vraag": "Begin bij stap 1. Wat lever jij in?",
         "antwoord": "Je wordt gefilmd. De school wint er bewijs mee bij een incident, en de beelden zijn na 24 uur gewist."
       },
       {
-        "vraag": "Klik door naar trede 2. Wat staat er nu van jou in een bestand?",
+        "vraag": "Klik door naar stap 2. Wat staat er nu van jou in een bestand?",
         "antwoord": "Je gezicht. In ruil daarvoor heb je geen pasje meer nodig: de deur gaat vanzelf open."
       },
       {
-        "vraag": "Klik door tot trede 5. Bij welke trede stop jij?",
-        "antwoord": "Dat is jouw keuze, er is geen goed of fout. Let wel op: elke trede vraagt iets wat de vorige nog niet vroeg."
+        "vraag": "Klik door tot stap 5. Bij welke stap stop jij?",
+        "antwoord": "Dat is jouw keuze, er is geen goed of fout. Let wel op: elke stap vraagt iets wat de vorige nog niet vroeg."
       },
       {
-        "vraag": "Trede 5 leest je gezicht: gestrest of verveeld? Wat lever je daar in?",
+        "vraag": "Stap 5 leest je gezicht: gestrest of verveeld? Wat lever je daar in?",
         "antwoord": "Anderen oordelen over je gevoel. De school wint er hulp mee voor wie het zwaar heeft."
       },
       {
-        "vraag": "Wat valt je op aan de vijf treden samen?",
-        "antwoord": "Elke trede lijkt klein, maar samen worden ze veel. Wie bij trede 1 meedoet, staat een stap dichter bij trede 5."
+        "vraag": "Wat valt je op aan de vijf stappen samen?",
+        "antwoord": "Elke stap lijkt klein, maar samen worden ze veel. Wie bij stap 1 meedoet, staat een stap dichter bij stap 5."
       }
     ],
-    "kern": "Gemak en veiligheid kosten vrijheid, stap voor stap. Elke trede lijkt klein, maar samen lever je veel in.",
+    "kern": "Gemak en veiligheid kosten vrijheid, stap voor stap. Elke stap lijkt klein, maar samen lever je veel in.",
     "begrippen": [
       {
         "term": "Dilemma",
@@ -38,11 +38,11 @@
       }
     ],
     "onderschriften": [
-      "Trede 1: een camera bij de ingang. De school wint bewijs bij een incident, jij levert in dat je wordt gefilmd. De beelden worden na 24 uur gewist.",
-      "Trede 2: de camera herkent je gezicht en de deur gaat vanzelf open. Je hebt geen pasje meer nodig, maar je gezicht staat nu in een bestand.",
-      "Trede 3: het systeem noteert wanneer je aankomt en ouders krijgen een bericht bij te laat. De school wint minder spijbelen, jij levert in dat elke minuut telt.",
-      "Trede 4: camera's in de gangen volgen waar je loopt. De school heeft overzicht bij een ontruiming, maar ze zien ook met wie je loopt.",
-      "Trede 5: het systeem leest ook je gezicht: gestrest of verveeld? De school wint hulp voor wie het zwaar heeft, maar anderen oordelen over je gevoel. Elke trede vroeg iets wat de vorige nog niet vroeg."
+      "Stap 1: een camera bij de ingang. De school wint bewijs bij een incident, jij levert in dat je wordt gefilmd. De beelden worden na 24 uur gewist.",
+      "Stap 2: de camera herkent je gezicht en de deur gaat vanzelf open. Je hebt geen pasje meer nodig, maar je gezicht staat nu in een bestand.",
+      "Stap 3: het systeem noteert wanneer je aankomt en ouders krijgen een bericht bij te laat. De school wint minder spijbelen, jij levert in dat elke minuut telt.",
+      "Stap 4: camera's in de gangen volgen waar je loopt. De school heeft overzicht bij een ontruiming, maar ze zien ook met wie je loopt.",
+      "Stap 5: het systeem leest ook je gezicht: gestrest of verveeld? De school wint hulp voor wie het zwaar heeft, maar anderen oordelen over je gevoel. Elke stap vroeg iets wat de vorige nog niet vroeg."
     ]
   }
 ]

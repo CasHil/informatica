@@ -87,6 +87,8 @@ Andere goede uitkomsten tellen mee als ze een reden noemen. Een leerling kan bij
 
 **c.** (I) Eigen keuze met een reden. Goed: weigeren en een alternatief voorstellen (eigen testgegevens maken, toestemming vragen), uitleggen waarom, en zo nodig een collega of leidinggevende erbij halen. Het gaat om het eigen handelen, niet om "dat is mijn baan niet". Bij vwo kan de leerling een lens noemen.
 
+**d.** (I) Bijvoorbeeld: een spel zo maken dat kinderen heel moeilijk kunnen stoppen. Goed is elk voorbeeld met een reden. Sommige dingen zijn volgens de wet misschien toegestaan en toch niet goed.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Bijvoorbeeld school (veiligheid) en leerling (privacy); ook ouders (zorg) of leverancier (winst). Fout: alleen de leerling en de school noemen zonder waarde, of een waarde bij de verkeerde persoon.
