@@ -1,8 +1,10 @@
-# Werkblad H1.4: Dubbele gegevens voorkomen
+# Werkblad H1.4: Normaliseren: dubbele gegevens voorkomen
 
 Naam: ............................................  Klas: ..............
 
-In deze lijsten komt elke naam maar één keer voor. In het echt kies je een nummer als sleutel, zoals lid_id.
+**Dit leer je.** Je ontdekt wat er misgaat met een lange lijst en hoe je hem beter opzet.
+
+In deze lijsten hebben twee verschillende mensen of dingen nooit dezelfde naam. In het echt kies je een nummer als sleutel, zoals lid_id.
 
 ## Opdracht 1: wat gaat er mis in de uitleenlijst?
 
@@ -39,9 +41,9 @@ De schoolbieb houdt alle uitleningen bij in één lijst. Elke rij is één uitle
 | --- | --- | --- | --- | --- | --- | --- |
 | | | | | | | |
 
-> **De test "de ... van de ...".** Bedenk waar één rij over gaat. Zeg dan bij elke kolom: "de kolom van de rij", bijvoorbeeld "de trainer van de inschrijving". Klinkt dat gek, dan hoort de kolom bij een ander ding en krijgt dat ding een eigen tabel.
-
 ## Opdracht 2: splits de lijst van de sportclub
+
+> **De test "de ... van de ...".** Bedenk waar één rij over gaat. Zeg dan bij elke kolom: "de kolom van de rij", bijvoorbeeld "de trainer van de inschrijving". Klinkt dat gek, dan hoort de kolom bij een ander ding en krijgt dat ding een eigen tabel.
 
 De sportclub schrijft op wie zich voor welke sport heeft ingeschreven. Elke rij is één inschrijving.
 
@@ -205,6 +207,42 @@ Een kolom *bepaalt* een andere kolom als bij één waarde van de eerste altijd p
 
 .........................................................................................................
 
-**c.** Schrijf de SQL-query die dat aantal per lid telt uit `uitleningen(uitleen_id, lid_id, boek_id, datum)`.
+**c.** Schrijf de SQL-query die dat aantal per lid telt uit `uitleningen(uitleen_id, lid_id, boek_id, datum)`. Gebruik `COUNT` en `GROUP BY`.
 
 .........................................................................................................
+
+## Opdracht 8 (extra): goed geknipt?
+
+Iemand knipt de lijst van de dierenarts uit opdracht 3 in twee tabellen: `bezoeken(bezoek, eigenaar, datum)` en `dieren(dier, soort, eigenaar)`.
+
+**a.** Welk dier kwam langs bij bezoek 4? Kun je dat uit deze twee tabellen halen? Leg uit.
+
+.........................................................................................................
+
+**b.** Bedenk een controle waarmee je zo'n fout vooraf merkt.
+
+.........................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk bij a naar de kolom `klas`. In welke rijen staat 4H?
+- **Opdracht 1, hint 2.** Bij b: welke vakjes van een nieuwe rij weet je niet?
+- **Opdracht 1, hint 3.** Bij c: staat alles uit rij 4 ook nog in een andere rij?
+- **Opdracht 2, hint 1.** Zeg hardop: "de trainer van de inschrijving". Klinkt dat goed?
+- **Opdracht 2, hint 2.** Maak een tabel voor het ding waar de gekke kolom bij hoort.
+- **Opdracht 3, hint 1.** Een rij gaat over één bezoek. Zeg bij elke kolom "de ... van het bezoek".
+- **Opdracht 3, hint 2.** De kolommen die gek klinken: zijn die van het dier of van de eigenaar?
+- **Opdracht 3, hint 3.** Maak eerst de tabel `bezoeken`. Welke kolommen klonken daar goed?
+- **Opdracht 4, hint 1.** Sam doet twee activiteiten. Hoeveel rijen heeft Sam dan nodig?
+- **Opdracht 4, hint 2.** Over welke dingen gaat de nieuwe tabel: deelnemer, hut of activiteit?
+- **Opdracht 5, hint 1.** Zeg bij elke kolom: "de ... van de rij". Klinkt er een gek?
+- **Opdracht 5, hint 2.** Kijk ook of er ergens twee waarden in één cel staan.
+- **Opdracht 6, hint 1.** Kies twee kolommen. Hoort bij dezelfde waarde links altijd dezelfde waarde rechts?
+- **Opdracht 6, hint 2.** Begin met `nr`. Elk nummer staat maar één keer in de lijst.
+- **Opdracht 7, hint 1.** Stel dat de prijs volgend jaar stijgt. Wat moet er op de oude bestelling staan?
+- **Opdracht 7, hint 2.** Bij b: wat moet je allemaal doen als een lid een boek leent?
+- **Opdracht 7, hint 3.** Bij c: `SELECT lid_id, COUNT(*) FROM ... GROUP BY ...;` `GROUP BY` maakt één groep per lid, `COUNT` telt de rijen in die groep.
+- **Opdracht 8, hint 1.** Zoek in de lijst wie de eigenaar is bij bezoek 4.
+- **Opdracht 8, hint 2.** Hoeveel dieren heeft die eigenaar?
