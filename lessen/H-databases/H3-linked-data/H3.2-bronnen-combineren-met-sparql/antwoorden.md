@@ -94,6 +94,8 @@ Uitkomst: Daan en Yara.
 
 **b.** Voordeel: een nummer is in alle talen hetzelfde en verandert niet als een naam verandert. Nadeel: een mens kan het nummer niet lezen en moet de naam erbij opzoeken.
 
+**c.** (I) Nee. Een patroon vindt alleen feiten die er staan, en geen enkel feit zegt dat iemand nergens speelt. Met de hand vind je Sam (leerling12). Echte SPARQL heeft daarvoor een extra woord, `FILTER NOT EXISTS`. `sparql.py` kent dat niet.
+
 ## Controlemomenten en exit-ticket
 
 - Voorkennis (slide 2): C, leerling9 speelt bij rijnoord.

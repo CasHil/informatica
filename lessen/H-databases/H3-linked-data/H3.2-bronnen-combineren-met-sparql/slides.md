@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema H Databases, subdomein H3 Linked data.
 layout: cover
 ---
 
-# Eén vraag aan alle bronnen
+# Gegevens uit meer bronnen combineren
 
-SPARQL
+Drie bronnen en maar één vraag. Lukt dat?
 
 <!--
 Les H3.2. Vorige les: H3.1 Linked data. Dit is de laatste les van thema H.
@@ -47,8 +47,10 @@ ex:leerling9 ex:speeltBij ex:rijnoord .
 ex:leerling31 ex:speeltBij ex:zwaluwen .
 ```
 
+Zoek met z'n tweeën. Schrijf je antwoord op papier.
+
 <!--
-ONTDEKKEN (0:04 tot 0:07). Dit is een deel van de gegevens van de sportclubs (werkblad opdracht 0). De klas werkt in tweetallen, drie minuten, en schrijft het antwoord op papier. Ik zeg niets over SPARQL of patronen.
+ONTDEKKEN (0:04 tot 0:07). Dit is een deel van de gegevens van de sportclubs. De klas werkt in tweetallen, drie minuten, en schrijft het antwoord op kladpapier. Het werkblad deel ik pas uit bij slide 15: daar staat de oplossing al op. Ik zeg niets over SPARQL of patronen.
 Antwoord: leerling7 en leerling9. Domtoren heeft in deze regels geen spelers en Zwaluwen ligt in Houten.
 Ik loop rond en let erop hoe ze zoeken: bijna iedereen zoekt eerst de clubs in Utrecht en daarna wie daar speelt. Ik vraag: "In welke volgorde zocht je?"
 -->
@@ -63,6 +65,8 @@ ex:leerling31 ex:naam "Noor" .
 ex:leerling7 ex:naam "Daan" .
 ex:leerling9 ex:naam "Yara" .
 ```
+
+Schrijf de namen op.
 
 <!--
 ONTDEKKEN (0:07 tot 0:10). Dit is een deel van de gegevens van de school: een andere bron. De namen staan niet bij de club.
@@ -90,9 +94,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Voorspellen: hoeveel rijen een query geeft
-- Schrijven: patronen voor een vraag
-- Uitleggen: welke variabele koppelt, en waarom
+- Voorspellen hoeveel rijen een vraag geeft
+- Een vraag schrijven als patronen
+- Uitleggen hoe een variabele bronnen koppelt
 
 </Stagger>
 
@@ -110,6 +114,8 @@ clicks: 1
 # Een vraagteken staat voor wat je zoekt
 
 <PatroonSpoor :patronen="[['?club', 'ex:ligtIn', 'ex:utrecht']]" />
+
+Een woord met `?` ervoor heet een variabele.
 
 <!--
 UITLEG stap 1 (0:13 tot 0:16). Eén nieuw idee: een patroon is een triple waarin een deel een variabele is (begint met een vraagteken). De variabele is het gat uit de ontdekking.
@@ -131,6 +137,8 @@ WHERE {
   ?club ex:ligtIn ex:utrecht .
 }
 ```
+
+Zo'n hele vraag heet een query.
 
 <!--
 UITLEG stap 2 (0:16 tot 0:19). Eén nieuw idee: de schrijfwijze. Bij elke klik hoort één onderdeel, en ik zeg erbij wat de tegenhanger in SQL is (uit C5.2).
@@ -161,7 +169,7 @@ SELECT ?x WHERE { ?x ex:woontIn ex:utrecht . }
 <Keuze :opties="['1', '2', '3', '5']" :goed="1" />
 
 <!--
-CONTROLE 1 (0:19 tot 0:20). De klas houdt de wisbordjes tegelijk omhoog. Doel 1. Gegevens: de vier regels op de slide (ook in de tabel School op het werkblad). Goed: B, twee rijen (leerling12 en leerling7).
+CONTROLE 1 (0:19 tot 0:20). De klas houdt de wisbordjes tegelijk omhoog. Doel 1. Gegevens: de vier regels op de slide. Goed: B, twee rijen (leerling12 en leerling7).
 Wie A kiest, telt alleen Sam of vergeet leerling7. Wie C kiest, telt Yara mee (die woont in Zeist, een andere plaats). Wie D kiest, telt alle leerlingen. Het patroon filtert, het geeft niet alles.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 7 en lopen we alle feiten met woontIn langs.
 Controle 1b, mondeling: "Is ex:rijnoord ex:ligtIn ex:utrecht een patroon, ja of nee?" Goed: nee, want er is geen variabele. Ik wacht minstens drie seconden en kies een leerling met een naamstokje.
@@ -234,7 +242,7 @@ Controle 3b, mondeling: "Is ex:utrecht een variabele, ja of nee? En ?club?" Goed
 clicks: 4
 ---
 
-# De query noemt geen bron
+# Wie speelt in de provincie Utrecht?
 
 <PatroonSpoor :patronen="[['?leerling', 'ex:speeltBij', '?club'], ['?club', 'ex:ligtIn', '?plaats'], ['?plaats', 'ex:inProvincie', 'ex:provincieUtrecht'], ['?leerling', 'ex:naam', '?naam']]" />
 
@@ -268,14 +276,14 @@ Heeft minder dan 80% het goed, dan laat ik slide 13, klik 3, nog eens zien.
 
 ---
 
-# Schrijf de patronen op je wisbordje
+# Opdracht 1: schrijf de patronen op
 
-1. Welke clubs liggen in Houten?
-2. Wie speelt bij een club in Houten?
-3. Hoe heten spelers van clubs in Zwolle?
+- **a.** Welke clubs liggen in Houten?
+- **b.** Wie speelt bij een club in Houten?
+- **c.** Hoe heten spelers van clubs in Zwolle?
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:35). Werkblad opdracht 1.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:35). Nu deel ik het werkblad uit: opdracht 1.
 Ik doe vraag 1 voor op het bord: "Welke clubs liggen in Houten? Dat is het patroon: ?club ligtIn houten." (SELECT ?club WHERE { ?club ex:ligtIn ex:houten . })
 Wij doen vraag 2 samen, met twee patronen. De klas zegt: eerst de clubs, dan de spelers. Welke variabele staat in beide? (?club.) Daarna draai ik de query in de terminal: python3 sparql.py -e "PREFIX ex: <http://example.org/> SELECT ?leerling WHERE { ?club ex:ligtIn ex:houten . ?leerling ex:speeltBij ?club . }" school.ttl club.ttl gemeente.ttl (uitkomst: leerling31).
 Jij doet vraag 3 alleen op het wisbordje en houdt het omhoog: drie patronen, ?club ligtIn zwolle, ?leerling speeltBij ?club, ?leerling naam ?naam. Daarna ook in de terminal: python3 sparql.py -e "PREFIX ex: <http://example.org/> SELECT ?naam WHERE { ?club ex:ligtIn ex:zwolle . ?leerling ex:speeltBij ?club . ?leerling ex:naam ?naam . }" school.ttl club.ttl gemeente.ttl (uitkomst: "Mees").
@@ -292,11 +300,7 @@ Heeft minder dan 80% het goed, dan maken we opdracht 1 samen af en kort ik het z
 - Eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Havo opdracht 6, vwo 5 en 6.
-
-</div>
+Klaar? Thuis havo: 6. Vwo: 5 en 6.
 
 <Timer :minuten="10" />
 
@@ -325,7 +329,7 @@ Na de les noteer ik per vraag het percentage goed en fout. Dit is het laatste ex
 layout: end
 ---
 
-# Afspraken over adressen maken koppelen mogelijk
+# Met dezelfde adressen koppel je bronnen
 
 Thuis: opdracht 6, vwo ook 5
 

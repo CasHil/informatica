@@ -70,32 +70,21 @@ Vraag daarna mondeling: "Wat deed `SELECT` in SQL, en wat deed `WHERE`?" (C5.2: 
 | 3 | 10 | Dezelfde variabele in twee patronen koppelt | Een derde patroon |
 | 4 | 13 | De query noemt geen bron; de gedeelde adressen doen het werk | `owl:sameAs`, `OPTIONAL`, `UNION` |
 
-**Slide 3, 3 minuten, werkblad opdracht 0a.** In tweetallen op papier: welke leerlingen spelen bij een club in Utrecht? (leerling7 en leerling9.) Zeg nog niets over patronen.
+**Slide 3, 3 minuten.** In tweetallen op kladpapier: welke leerlingen spelen bij een club in Utrecht? (leerling7 en leerling9.) Zeg nog niets over patronen.
 
-**Slide 4, 4 minuten, werkblad opdracht 0b en 0c.** De namen staan in een andere bron, bij de school: Daan en Yara. Vraag: "Hoe vaak moest je zoeken, en wat nam je mee van de ene stap naar de andere?"
+**Slide 4, 4 minuten.** De namen staan in een andere bron, bij de school: Daan en Yara. Vraag: "Hoe vaak moest je zoeken, en wat nam je mee van de ene stap naar de andere?"
 
 **Slide 5, 1 minuut.** "Een vraag is een feit met een gat. `?club ligtIn utrecht` is een feit waarin de club ontbreekt." Noem nu pas de woorden patroon en variabele.
 
 **Slide 7, 3 minuten.** Laat eerst voorspellen welke feiten op `?club ligtIn utrecht` passen. Klik 1: "Ik loop alle feiten langs. Past het feit, dan komt de waarde van `?club` in de tabel. Rijnoord en domtoren passen; zwaluwen niet, want dat ligt in Houten."
 
-**Slide 8, 3 minuten.** Eén klik per regel, met steeds de tegenhanger uit SQL:
-
-1. "`PREFIX ex:` is de afkorting, zoals `@prefix` in Turtle, maar zonder apenstaartje en zonder punt."
-2. "`SELECT`: de variabelen die ik terug wil zien, zoals de kolommen in SQL."
-3. "`WHERE`: tussen de accolades staan de patronen, zoals de voorwaarde in SQL. Elk patroon eindigt met een punt."
+**Slide 8, 3 minuten.** Eén klik per regel, met steeds de tegenhanger uit SQL. De zinnen per klik staan in de notities.
 
 **Slide 13, 3 minuten.** Drie bronnen, vier patronen. Laat bij elke klik voorspellen welke kolom erbij komt. Een leerling legt uit waarom Mees afvalt. Zeg: "Nergens in de query staat een bron. De gedeelde adressen doen het werk."
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 5 minuten.** Vraag eerst: "Hoeveel rijen verwacht je?" Stel bij elke klik drie vragen: welk patroon komt nu, welke feiten passen, wat blijft over?
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Dit zijn de twee stappen van de ontdekking, als twee patronen: eerst de clubs in Utrecht, dan de spelers van die clubs." |
-| 1 | "Eerste patroon: `?club ligtIn utrecht`. Rijnoord en domtoren passen. Twee rijen." |
-| 2 | "Tweede patroon: `?leerling speeltBij ?club`. Bij rijnoord spelen leerling7 en leerling9. Bij domtoren speelt niemand, dus die rij valt weg. Twee rijen." |
-| 3 | "`?club` staat op twee plekken. Waar dezelfde variabele staat, moet dezelfde waarde staan. Dat doet hier wat `JOIN ... ON` in SQL deed." |
+**Slide 10, 5 minuten.** Vraag eerst: "Hoeveel rijen verwacht je?" Stel bij elke klik drie vragen: welk patroon komt nu, welke feiten passen, wat blijft over? De zinnen per klik staan in de notities.
 
 Haakt iemand af, loop de feiten dan een voor een langs op het bord en zeg bij elk feit "past" of "past niet".
 
@@ -146,7 +135,7 @@ Wat een fout antwoord betekent:
 | 6 | Queries draaien met `sparql.py` | thuis | thuis | 15 |
 | 7 | Wikidata | extra | extra | 15 |
 
-**Huiswerk.** Iedereen: opdracht 6, ongeveer 15 minuten, met computer. Vwo ook opdracht 5, ongeveer 15 minuten. Wie opdracht 3 of 4 niet af had, maakt die eerst.
+**Huiswerk.** Iedereen: opdracht 6, ongeveer 15 minuten, met computer. Vwo ook opdracht 5, ongeveer 15 minuten. Wie opdracht 3 of 4 niet af had, maakt die eerst. Zonder computer thuis maakt de leerling opdracht 5 en 6 op school.
 
 Wie bij controle 4 of 5 fout had, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen: "Wat is je volgende stap?" of "Hoe controleer je dat?"
 
@@ -184,7 +173,8 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit bij slide 15: het verklapt anders de ontdekking.
+- Kladpapier voor slide 3 en 4.
 - Slide 7, 10 en 13 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - In één map op de computer van de docent, en voor opdracht 5 en 6 ook bij de leerlingen: `sparql.py`, `school.ttl`, `club.ttl`, `gemeente.ttl`, `vraag.rq` en `naar_sql.py`. Alles werkt offline met Python 3.11 of nieuwer, zonder iets te installeren.
 - `sparql.py` is een kleine SPARQL-machine voor de les. Het kent `PREFIX`, `SELECT` (ook `DISTINCT` en `*`), patronen, `FILTER` met één vergelijking, `ORDER BY` en `LIMIT`; geen `OPTIONAL`, `UNION` of `GROUP BY`. De foutmeldingen wijken af van echte SPARQL-machines.
