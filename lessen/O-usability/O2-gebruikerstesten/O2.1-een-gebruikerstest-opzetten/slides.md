@@ -38,10 +38,10 @@ Brug uit O1.4: regels en getallen zeggen wat een ontwerp zou moeten kunnen; of e
 
 # Na deze unit evalueer je een interface met een test
 
-- O2.1: een test opzetten
-- O2.2: waarnemen en meten
-- O2.3: resultaten omzetten in verbeterpunten
-- O2.4: twee versies vergelijken (vwo)
+- Vandaag zet je een test op
+- Daarna kijk en meet je
+- Dan maak je verbeterpunten
+- Vwo vergelijkt ook twee versies
 
 <!--
 OVERZICHT (binnen de eerste drie minuten, een halve minuut). Ik klik niet. Dit is de voorstructurering van de unit: wat levert hij op en hoe hangen de lessen samen?
@@ -86,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: een taak zonder schermwoorden
-- Opstellen: testvraag met wie, taak, tijd, aantal
-- Kiezen: wie je test, en een draaiboekzin
+- Een taak schrijven die niets verklapt
+- Een testvraag maken met een duidelijke uitslag
+- Kiezen wie je test en wat je zegt
 
 </Stagger>
 
@@ -183,9 +183,9 @@ Nog niet in deze stap: een steekproef trekken, statistiek over groepen (vwo, opd
 clicks: 1
 ---
 
-# Voor leden van 60 jaar of ouder: wie test je?
+# Een app voor brugklassers: wie test je?
 
-<Keuze :opties="['Vijf klasgenoten die goed zijn met apps', 'Vijf leden van 60 jaar of ouder die de app niet kennen', 'Je opa, die je altijd helpt', 'Twintig leden, voor de zekerheid']" :goed="1" />
+<Keuze :opties="['Vijf zesdeklassers die goed zijn met apps', 'Vijf brugklassers die de app niet kennen', 'Je broertje, die jij altijd helpt', 'Twintig brugklassers, voor de zekerheid']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:21 tot 0:22). Doel 3. Wisbordjes, tegelijk omhoog.
@@ -212,7 +212,7 @@ clicks: 4
 <!--
 UITLEG stap 3, vervolg (0:22 tot 0:24). Het draaiboek: de vier zinnen die je elke tester vooraf voorleest, in dezelfde woorden. Dat maakt de test eerlijk en de uitslag vergelijkbaar.
 Dit kennen ze grotendeels uit P.10: ik laat de leerlingen de inhoud zelf ophalen en leg niets opnieuw uit. Bij elke zin vraag ik: "Waar kennen we dit van?" Zin 1 en 2: de regels van P.10 (hardop denken, de tester is niet de proefpersoon die faalt). Zin 3 en 4: toestemming en privacy (P.10, F3.2): de tester zegt ja en mag altijd stoppen, alleen een voornaam of nummer.
-Nieuw is alleen: je schrijft het vooraf op en leest het elke tester in dezelfde woorden voor. Dat maakt de uitslag vergelijkbaar. Een tester onder de 16 heeft ook toestemming van thuis nodig (P.10); bij een test op school gelden de regels van school (nakijken). Ik pas het toe op een nieuw geval: "Een tester twijfelt en kijkt jou aan tijdens de test. Welke zin uit het draaiboek helpt vooraf?" ("Ik test de app, niet jou.")
+Nieuw is alleen: je schrijft het vooraf op en leest het elke tester in dezelfde woorden voor. Dat maakt de uitslag vergelijkbaar. Een tester onder de 16 heeft ook toestemming van thuis nodig (P.10); bij een test op school gelden ook de regels van school. Ik pas het toe op een nieuw geval: "Een tester twijfelt en kijkt jou aan tijdens de test. Welke zin uit het draaiboek helpt vooraf?" ("Ik test de app, niet jou.")
 Nog niet in deze stap: filmen en opnemen, bewaartermijnen.
 -->
 
@@ -239,14 +239,14 @@ Ik zeg: de volgorde gaat van de vraag naar de rest, niet andersom.
 clicks: 1
 ---
 
-# Waarvoor is een proefronde met één klasgenoot?
+# In de proefronde snapt niemand de taak. Wat nu?
 
-<Keuze :opties="['Om de app te verbeteren', 'Om de uitslag mee te tellen', 'Om de tester te laten oefenen', 'Om te zien of taak en draaiboek werken']" :goed="3" />
+<Keuze :opties="['Toch de vijf testers uitnodigen', 'De uitslag gewoon meetellen', 'Elke tester uitleggen waar de knop zit', 'De taak herschrijven en opnieuw proberen']" :goed="3" />
 
 <!--
 CONTROLE 4, wij doen (0:28 tot 0:30). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed: D. De proefronde test de test: taak, tijd en zinnen. Je telt hem niet mee.
-Wie A kiest: dat is het doel van de echte test. Wie B kiest: de klasgenoot is niet de doelgroep. Wie C kiest: de tester hoeft niets te oefenen.
+Wie A kiest: dan mislukt de echte test. Wie B kiest: de proefronde telt niet mee. Wie C kiest: dan geef je het antwoord weg.
 Vraag door: "Wat zou je in een proefronde kunnen vinden?" (een taak die je zelf al verklapt, een tijd die niet haalbaar is, een zin die niemand snapt).
 -->
 
@@ -258,20 +258,20 @@ clicks: 2
 
 Een app voor deelfietsen. Je wilt morgenochtend om acht uur een fiets bij het station.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Schrijf een taak op je wisbordje: een doel in een situatie, zonder woorden van het scherm.
 
-</div>
+</v-click>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Voorbeeld: Je gaat morgen vroeg met de trein en wilt dat er om acht uur een fiets voor je klaarstaat. Regel dat.
 
-</div>
+</v-click>
 
 <!--
-CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Klik 1: de klas schrijft zelfstandig, 2 minuten, en op mijn teken gaan de bordjes omhoog. Loopt iemand vast, dan help ik met een vraag ("Wat wil je bereiken, en waarom nu?"). Klik 2: het voorbeeld.
+CONTROLE 5, jij doet (0:30 tot 0:33). Dit is werkblad opdracht 1; het blad deel ik pas hierna uit. Klik 1: de klas schrijft zelfstandig, 2 minuten, en op mijn teken gaan de bordjes omhoog. Loopt iemand vast, dan help ik met een vraag ("Wat wil je bereiken, en waarom nu?"). Klik 2: het voorbeeld.
 Ik loop langs en controleer drie dingen: staat er een doel? Staat er een situatie? Staan er geen woorden als Huur, Reserveer of Menu?
 Veelvoorkomende fout: "Huur een fiets via de app." Dat noemt een actie van het scherm. Beter: wat wil je, en waarom nu.
 Ik ga pas door naar het zelfstandig werken als ongeveer 80% een taak zonder schermwoorden heeft. Anders verbeteren we twee taken samen op het bord.
@@ -281,16 +281,18 @@ Ik ga pas door naar het zelfstandig werken als ongeveer 80% een taak zonder sche
 
 # Maak nu zelf je eigen testplan
 
-- Havo: opdracht 2, met de hulpzinnen
-- Vwo: opdracht 2, daarna 3a en 3b
-- De eerste twee minuten werk je alleen
-- Klaar? Schrijf een tweede taak
+- Havo maakt opdracht 2, met hulpzinnen.
+- Vwo maakt opdracht 2, 3a en 3b.
+- Werk eerst twee minuten alleen.
+- Vast? Lees een hint, vraag je buur.
+
+Thuis havo: 4. Thuis vwo: 3c en 4. Ook wat niet af is. Klaar? Opdracht 5.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Anders verbeter ik eerst twee taken klassikaal.
-Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik. Klaar? Een tweede taak of opdracht 4.
+Ik deel het werkblad uit, noem de route en zet de timer aan. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint onderaan het werkblad, dan de buur, dan ik. Klaar? Opdracht 5.
 Havo: opdracht 2 (11 minuten). Vwo: opdracht 2 (8 minuten), 3a en 3b (3 minuten).
 Wie bij controle 3 tot en met 5 fout had, werkt eerst met mij aan opdracht 2 met de zinnen erbij. Ik vraag "Hoe controleer je dat er geen schermwoord in je taak staat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Huiswerk: opdracht 4 (proefronde met iemand thuis), voor vwo ook 3c (Python).

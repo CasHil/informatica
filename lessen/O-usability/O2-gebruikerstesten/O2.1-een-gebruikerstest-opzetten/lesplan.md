@@ -92,14 +92,7 @@ Zeg tot slide 5 niets over scenario's of testvragen.
 
 **Slide 14, 4 minuten.** Het testplan van Leesplein, één klik per vak. Zeg steeds wat je invult en waarom. Begin bij de vraag, niet bij de taak.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik begin niet bij de taak, maar bij de vraag: wat wil ik weten? De rest volgt daaruit." |
-| 1 | "Kunnen leden van 60 jaar of ouder zonder hulp binnen 2 minuten een boek laten vasthouden? Gelukt bij 4 van de 5. Nu weet ik al wanneer ik ja zeg." |
-| 2 | "Wie test ik? Vijf leden van 60 of ouder die de app niet kennen. Geen klasgenoten: die lopen niet vast waar zij vastlopen." |
-| 3 | "De taak volgt uit de vraag: je wilt het boek volgende week ophalen, regel dat. Houd vast staat er niet in, anders verklap ik de knop." |
-| 4 | "Het draaiboek: elke tester hoort dezelfde vier zinnen, in dezelfde volgorde. Stoppen mag altijd." |
-| 5 | "Eerst een proefronde: één klasgenoot doet de test. Klopt de taak? Zijn tijd tel ik niet mee. Zo voorkom ik een mislukte test met vijf echte leden." |
+Begin bij de vraag, niet bij de taak. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -109,8 +102,8 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | Welke taak is een goed scenario? | C (pas kwijt, zorg voor een nieuwe) | 1 | Slide 7 met taak A van slide 4 erbij |
 | 2 | 10 | Welke testvraag kun je met een test beantwoorden? | A (met tijd en 4 van de 5) | 2 | Slide 9, klik 3: wijs de vier delen aan |
-| 3 | 12 | De app is voor 60-plussers. Wie test je? | B (vijf 60-plussers die de app niet kennen) | 3 | Slide 11, klik 1 en 2 naast elkaar |
-| 4 | 15 | Waarvoor is een proefronde? | D (kijken of taak en draaiboek werken) | 3 | Bedenk samen drie dingen die een proefronde kan opleveren |
+| 3 | 12 | Een app voor brugklassers: wie test je? | B (vijf brugklassers die de app niet kennen) | 3 | Slide 11, klik 1 en 2 naast elkaar |
+| 4 | 15 | In de proefronde snapt niemand de taak. Wat nu? | D (herschrijven en opnieuw proberen) | 3 | Bedenk samen drie dingen die een proefronde kan opleveren |
 | 5 | 16 | Schrijf een taak voor een deelfietsapp | Doel, situatie, geen woorden van het scherm | 1 | Verbeter samen twee taken op het bord |
 
 Wat een fout antwoord betekent:
@@ -118,7 +111,7 @@ Wat een fout antwoord betekent:
 - Moment 1, A: een aanwijzing, stap voor stap. B: noemt de pagina bij naam. D: een vraag aan het product, geen taak voor een mens.
 - Moment 2, B: smaak kun je niet met een taak testen. D: "alles" en "goed" kun je niet beantwoorden.
 - Moment 3, A: geen doelgroep. C: een tester die je kent, geeft andere uitkomsten. D: meer testers is niet altijd beter.
-- Moment 4, B: de klasgenoot is niet de doelgroep; die tijd telt niet mee.
+- Moment 4, B: de proefronde telt niet mee. C: dan geef je het antwoord weg.
 - Moment 5, "Huur een fiets via de app": dat noemt een actie van het scherm. Vraag: "Wat wil je, en waarom nu?"
 
 **Slide 16, 3 minuten.** Dit is werkblad opdracht 1. De klas schrijft alleen, 2 minuten, op het wisbordje. Loopt iemand vast, help dan met een vraag ("Wat wil je bereiken, en waarom nu?"). Klik daarna het voorbeeld.
@@ -127,7 +120,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 12 minuten.** Begin pas als moment 3 tot en met 5 goed gingen. Ging moment 5 slecht, verbeter dan eerst twee taken klassikaal.
 
-De slide noemt de route: havo maakt opdracht 2, met de hulpzinnen; vwo maakt opdracht 2 zonder hulpzinnen en daarna 3a en 3b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, schrijft een tweede taak of begint aan opdracht 4. Huiswerk: opdracht 4, voor vwo ook 3c (computer met Python nodig).
+De slide noemt de route: havo maakt opdracht 2, met de hulpzinnen; vwo maakt opdracht 2 zonder hulpzinnen en daarna 3a en 3b. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 5. Huiswerk: opdracht 4 en wat niet af is, voor vwo ook 3c (computer met Python nodig; wie die thuis niet heeft, doet het op school).
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -136,6 +129,7 @@ De slide noemt de route: havo maakt opdracht 2, met de hulpzinnen; vwo maakt opd
 | 3a en 3b | Vijf testers en een zeldzaam probleem | overslaan | in de les |
 | 3c | Python: hoeveel testers voor 80% | overslaan | thuis |
 | 4 | Een proefronde thuis | thuis | thuis |
+| 5 | Kan een taak toch mislukken? | extra | extra |
 
 Wie bij moment 3 tot en met 5 fout had, begint opdracht 2 met jou, met de hulpzinnen. Vraag tijdens het rondlopen: "Hoe controleer je dat er geen woord van het scherm in je taak staat?"
 
@@ -155,7 +149,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Schreef minder dan 80% bij 
 
 - **Havo:** het testplan met hulpzinnen (opdracht 2), een proefronde thuis. Het aantal testers is vijf, omdat vijf testers veel vinden.
 - **Vwo:** het testplan zonder hulpzinnen, en de formule uit P.10 bij een zeldzaam probleem (opdracht 3). P.10 rekende alleen met p = 0,31; hier komen 0,5 en 0,1 erbij.
-- **Sneller klaar:** een tweede taak voor hetzelfde plan.
+- **Sneller klaar:** opdracht 5.
 - **Meer steun nodig:** laat bij opdracht 1 slide 7 op het scherm staan; opdracht 2 heeft hulpzinnen.
 
 ## Misconcepties
@@ -171,10 +165,10 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 17, na de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Vwo: een computer met Python voor opdracht 3c (thuis).
 - Er zijn geen echte merken of personen gebruikt (Leesplein, Fietsklik en de zes testers).
 - Bronnen (geraadpleegd 8 december 2026):
   - Nielsen en Landauer (1993), "A mathematical model of the finding of usability problems", INTERCHI '93, 206–213, https://doi.org/10.1145/169059.169166, en Nielsen (2000), "Why You Only Need to Test with 5 Users", nngroup.com. p = 0,31 is een gemiddelde over hun projecten, en de formule neemt aan dat testers onafhankelijk zijn. Nagerekend: n = 5 geeft 84% bij p = 0,31, 97% bij 0,5 en 41% bij 0,1.
-  - Toestemming onder de 16: art. 8 AVG en art. 5 Uitvoeringswet AVG (BWBR0040940), https://wetten.overheid.nl/BWBR0040940. Controleer zelf het beleid van de school voor testen met leerlingen.
+  - Toestemming onder de 16: art. 8 AVG en art. 5 Uitvoeringswet AVG (BWBR0040940), https://wetten.overheid.nl/BWBR0040940. Bij een test op school gelden ook de regels van de school.

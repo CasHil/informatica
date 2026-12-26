@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je maakt een plan om mensen een app te laten uitproberen, zonder iets te verklappen.
+
 > **Fietsklik.** Met de app Fietsklik huur je een deelfiets bij een station. Het scherm "Fiets huren" is nieuw. De app is voor mensen die voor het eerst in een stad zijn, zoals bezoekers en toeristen, en die de app nog nooit gebruikten. Een testplan heeft vijf vakken: **vraag, testers, taak, draaiboek** (wat je tegen elke tester zegt) en **proefronde** (een test vooraf met één persoon).
 
 ## Opdracht 1: schrijf de taak
@@ -88,3 +90,25 @@ Wat verander je daarna aan je testplan? Noem twee dingen.
 ...............................................................................................
 
 ...............................................................................................
+
+## Opdracht 5: kan een taak toch mislukken? (extra)
+
+**a.** Bestaat er een taak met een doel en zonder schermwoorden die je test toch verpest? Schrijf er een.
+
+...............................................................................................
+
+**b.** Wat gaat er mis, en hoe had de proefronde dat kunnen laten zien?
+
+...............................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Begin met "Je ..." en vertel wat de tester wil en waarom juist dan.
+- **Opdracht 2, hint 1.** Kijk in het kader voor wie de app bedoeld is. Dat heb je nodig bij a en b.
+- **Opdracht 2, hint 2.** Bij e: wat wil jij zelf horen voordat iemand meekijkt terwijl je iets probeert?
+- **Opdracht 3, hint 1.** Vul bij a voor p het getal uit de rij in en reken eerst 1 − p uit.
+- **Opdracht 3, hint 2.** Bij c: volg de lus met n = 1, 2, 3 en schrijf steeds de kans op.
+- **Opdracht 4, hint 1.** Schrijf tijdens de proef alleen op wat de ander doet en letterlijk zegt.
+- **Opdracht 5, hint 1.** Denk aan een doel dat heel vaag is, of dat bij de tester niet past.

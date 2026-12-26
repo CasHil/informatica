@@ -61,6 +61,12 @@ Veelgemaakte fout: `1 - (1 - p) * n` (keer in plaats van tot de macht). Dan word
 
 Eigen antwoord. Een goed antwoord noemt iets wat de proefpersoon zei of deed (een waarneming) en een verandering die daaruit volgt, bijvoorbeeld: "Mijn moeder vroeg wat ze moest scannen. Ik haal het woord scan uit de taak." Een antwoord als "mijn moeder is niet handig" is een oordeel over de tester.
 
+## Opdracht 5 (extra)
+
+**a.** Bijvoorbeeld: "Je wilt iets met een fiets doen. Regel dat." Er staat geen schermwoord in, maar niemand weet wat het doel is.
+
+**b.** Elke tester doet iets anders, dus je kunt niet zeggen of het gelukt is. In de proefronde had de persoon gevraagd wat er bedoeld wordt. Ook goed: een doel dat de tester zich niet kan voorstellen, of een taak die niet bij de testvraag past.
+
 ## Exit-ticket
 
 1. Doel 1. Bijvoorbeeld: "Je bent je pas kwijt. Zorg dat er een nieuwe komt." Een doel en een situatie, zonder Mijn boeken of Pas aanvragen. Veelgemaakte fouten: "Open Mijn boeken en kies Pas aanvragen" (een aanwijzing), "Vraag een pas aan via de app" (noemt de actie van het scherm).
