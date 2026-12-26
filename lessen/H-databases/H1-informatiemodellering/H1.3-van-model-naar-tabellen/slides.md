@@ -200,6 +200,7 @@ CONTROLE 2 (0:23 tot 0:24), doel 2. De klas gebruikt de wisbordjes. Ik zeg hardo
 Goed: B. De N staat bij Team: een trainer heeft veel teams, dus de verwijzing staat bij het team, want elk team heeft één trainer.
 Wie A kiest, zet de verwijzing aan de kant van de 1. Wie C kiest, bewaart het twee keer (dat geeft later problemen, zie H1.4). Wie D kiest, gebruikt de oplossing van veel-op-veel waar het één-op-veel is.
 Heeft minder dan 80% het goed, dan laat ik slide 9 nog eens zien met trainer en team: "Past een trainer_id in één cel van Trainer?"
+Controle 5, mondeling: "Is toernooi_id in toernooien een primaire sleutel, ja of nee? En trainer_id in teams?" Goed: ja, en nee, dat is een verwijzing.
 -->
 
 ---
@@ -254,7 +255,7 @@ const stappen = [
 <!--
 UITLEG stap 3, tabellen (0:27 tot 0:29). Klik 0: de tussentabel is leeg maar heeft de kolommen: een eigen sleutel, twee verwijzingen (donker) en het gegeven betaald.
 Klik 1: een rij per inschrijving. Klik 2: Yara staat drie keer, in elke rij met een ander toernooi. Dat is wat in opdracht 1 niet lukte.
-Ik laat de klas de tabel lezen: "Rij 5: lid 1, toernooi 2, betaald ja. Wie is dat?" (Yara, Beachtoernooi.)
+Ik laat de klas de tabel lezen: "Inschrijving 5: lid 1, toernooi 2, betaald ja. Wie is dat?" (Yara, Beachtoernooi.)
 In de tabel staan maar zes van de tien inschrijvingen, zodat het op de dia past.
 -->
 

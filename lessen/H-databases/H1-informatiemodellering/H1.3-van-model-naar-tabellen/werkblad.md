@@ -132,11 +132,11 @@ Teams spelen wedstrijden tegen elkaar. Een team speelt tegen meerdere teams. De 
 
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
-- **Opdracht 1, hint 1.** Elk lid speelt in één team. Kun je bij de leden een kolom toevoegen?
+- **Opdracht 1, hint 1.** Elk lid speelt in één team. Wat moet je per lid onthouden, en waar past dat?
 - **Opdracht 1, hint 2.** Schrijf bij b eerst alle toernooien van Yara op. Past dat in één vakje?
 - **Opdracht 1, hint 3.** Bij c: voor welk toernooi heeft Yara niet betaald? Bij wie hoort dat gegeven?
 - **Opdracht 2, hint 1.** Kijk bij de eerste lijn waar de N staat.
-- **Opdracht 2, hint 2.** Bij b: welke twee dingen verbindt een uitlening? Van elk heb je een nummer nodig.
+- **Opdracht 2, hint 2.** Bij b: welke twee dingen verbindt een uitlening? Hoe wijs je die allebei aan?
 - **Opdracht 3, hint 1.** Maak eerst van elk kader een tabel. Kijk daarna pas naar de lijnen.
 - **Opdracht 3, hint 2.** Instructeur en Les: aan welke kant staat de N? Daar komt de verwijzing.
 - **Opdracht 3, hint 3.** Lid en Les is veel-op-veel. Begin een nieuwe tabel `aanmeldingen`.
