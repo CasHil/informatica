@@ -12,7 +12,7 @@ layout: cover
 Hoe weet je dat het niet beter kan?
 
 <!--
-Les G1.4. Vorige les: het handelsreizigersprobleem (G1.3). Volgende les: goed genoeg, heuristieken (G1.5).
+Les G1.4. Vorige les: het handelsreizigersprobleem (G1.3). Volgende les: heuristieken, snel een oplossing die goed genoeg is (G1.5).
 Klaarleggen: wisbordjes en stiften, werkblad G1.4 (één per leerling, met de figuren), exit-tickets.
 -->
 
