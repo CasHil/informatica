@@ -103,7 +103,7 @@ Uitvoer: `1.333333333333333` en `4.0`. Met 2 bits liggen de niveaus op -4, -1,33
 
 **b.** (T1) 44 100 × 2 × 1 × 2,5 = **220 500 bytes**. Veelgemaakte fout: 88 200 (de 2,5 seconden vergeten).
 
-**c.** (I) Een opname. Blaffen is geen reeks noten met een toonhoogte en een lengte, dus notenschrift kan het niet beschrijven. Een opname meet de golf, welk geluid het ook is.
+**c.** (I) Ja. Twee metingen per golf liggen een halve golf uit elkaar. Valt de eerste meting op 0, dan vallen alle metingen op 0. De opname is dan stil. Daarom moet je meer dan twee keer per golf meten, en niet precies twee keer.
 
 ## Exit-ticket
 

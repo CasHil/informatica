@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresent
 layout: cover
 ---
 
-# Geluid is een rij metingen
+# Hoe een computer geluid opslaat
 
-Samples en bitdiepte
+Hoe maak je van een liedje een rij getallen?
 
 <!--
 Les C4.5. Vorige les: beeld, pixels en kleur (C4.4). Volgende les: compressie (C4.6); die komt in deze les niet voor.
@@ -21,9 +21,9 @@ Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 6, dat is huiswe
 clicks: 1
 ---
 
-# Hoeveel bytes is 20 × 10 pixels met 3 bytes?
+# Hoeveel bytes is dit plaatje?
 
-Elke pixel heeft 3 bytes. Schrijf de letter op je wisbordje.
+20 × 10 pixels, met 3 bytes per pixel.
 
 <Keuze :opties="['60', '200', '600', '30']" :goed="2" />
 
@@ -36,11 +36,11 @@ Vervolgvraag mondeling: "Vorige les zetten we een plaatje in getallen. Wat kun j
 
 ---
 
-# Beschrijf een golf met getallen
+# Teken een golf na uit getallen
 
-- Drie lijsten met metingen: A, B en C
-- Teken elke lijst als punten met lijnen
-- Welke lijst geeft de golf het beste weer?
+- Pak opdracht 1 op je werkblad
+- Teken de lijsten A, B en C
+- Welke tekening lijkt het meest op een golf?
 
 <Timer :minuten="6" />
 
@@ -55,7 +55,7 @@ Na zes minuten, ook als niet iedereen klaar is, naar de volgende slide.
 clicks: 3
 ---
 
-# Meer metingen geven een betere golf
+# Wat doen meer metingen met de lijn?
 
 <Bemonster />
 
@@ -85,7 +85,7 @@ layout: statement
 build: words
 ---
 
-# Metingen per seconde heet <Marker>samplefrequentie</Marker>
+# Samples per seconde heet <Marker>samplefrequentie</Marker>
 
 44 100 Hz is 44 100 samples per seconde
 
@@ -102,9 +102,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: samplefrequentie en bitdiepte
-- Uitrekenen: de bytes van geluid
-- Bepalen: is de samplefrequentie genoeg?
+- Samplefrequentie en bitdiepte uitleggen
+- De grootte van geluid uitrekenen
+- Bepalen of je vaak genoeg meet
 
 </Stagger>
 
@@ -121,7 +121,7 @@ clicks: 1
 
 # Hoeveel samples zijn er in 3 seconden?
 
-Geluid met 100 samples per seconde. Schrijf de letter op je wisbordje.
+Een opname heeft 100 samples per seconde.
 
 <Keuze :opties="['103', '300', '33', '3 000']" :goed="1" />
 
@@ -153,7 +153,7 @@ clicks: 1
 
 # Je zet de bitdiepte van 8 naar 16 bits
 
-Wat verandert er? Schrijf de letter op je wisbordje.
+Wat verandert er dan?
 
 <Keuze :opties="['Elke meting is fijner afgerond', 'Er zijn twee keer zoveel metingen per seconde', 'Het geluid wordt luider', 'Het geluid duurt langer']" :goed="0" />
 
@@ -219,7 +219,7 @@ clicks: 1
 
 # Welke samplefrequentie is te weinig?
 
-Een toon van 1 000 Hz. Schrijf de letter op je wisbordje.
+Je neemt een toon van 1 000 Hz op.
 
 <Keuze :opties="['44 100 Hz', '8 000 Hz', '1 500 Hz', '100 000 Hz']" :goed="2" />
 
@@ -275,20 +275,16 @@ Loopt de les uit: sla deze slide over en geef opdracht 7 als huiswerk.
 
 - Havo: 2d, 3a, 4a, 4b, 5a
 - Vwo: 2e, 3a tot en met 3c, 4b, 4d
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Eerst twee minuten zonder hulp
+- Vast? Hint, dan buur, dan docent
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Ga verder met opdracht 5, of maak opdracht 7.
-
-</div>
+Thuis havo: 3d, 4e, 5b, 5e, 5f, 6. Thuis vwo: 4c, 4e, 5b tot en met 5f, 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:44). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (wat niet af is, en opdracht 6, is huiswerk) en klaar (verder met opdracht 5, of opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (huiswerk staat op de dia) en klaar (begin aan het huiswerk, of maak opdracht 7).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3a.
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Wat ik veel zie: een factor vergeten (vooral het tweede kanaal), bytes en bits door elkaar, en 44 100 verkeerd opschrijven.
 Opdracht 6 (Python) is huiswerk. Computer opstarten kost te veel van deze tien minuten.
