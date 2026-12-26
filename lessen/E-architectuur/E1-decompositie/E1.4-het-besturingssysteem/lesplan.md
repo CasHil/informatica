@@ -85,13 +85,7 @@ Zeg tot slide 6 niets over beurten of geheugenbeheer. Help met: "Waarom mocht Mu
 
 **Slide 12, 5 minuten.** Wat gebeurt er als je in een foto-app op Opslaan drukt? Laat voor klik 1 voorspellen: mag de app zelf bij de opslag? (duim omhoog of omlaag). Vraag bij elke klik: "Welke laag is aan de beurt?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De foto-app wil foto.jpg bewaren. Dat is de toepassingslaag. Maar de app mag niet zelf bij de opslag, dus hij vraagt het besturingssysteem." |
-| 2 | "Het besturingssysteem zit in de logische laag. Het controleert eerst: mag dit programma schrijven, is er plek, in welke map moet het?" |
-| 3 | "Pas als alles klopt, geeft het de opslag de opdracht: schrijf dit op blok 120. De opslag is de fysieke laag." |
-| 4 | "De opslag meldt: klaar. Het besturingssysteem onthoudt waar de foto staat." |
-| 5 | "Het besturingssysteem meldt aan de app: gelukt. Jij ziet Opgeslagen." |
+De zinnen per klik staan in de notities.
 
 Vraag na klik 5: "Waarom mag de app dat niet zelf?" Twee redenen: dan moet elke app elke soort opslag kennen, en apps zouden elkaars bestanden kunnen overschrijven, zoals Spel in ronde 2.
 
@@ -128,9 +122,9 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 18, 9 minuten.** Begin pas als moment 4 en 5 goed gingen.
+**Slide 18, 9 minuten.** Begin pas als moment 4 en 5 goed gingen. Havo: ongeveer 2, 4 en 3 minuten. Vwo: ongeveer 3, 2 en 4.
 
-De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5 (havo) of 7.
+De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5 (havo) of 7. Huiswerk is opdracht 4, voor vwo ook 6, samen ongeveer 15 minuten. Wie thuis geen computer heeft, doet ze op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -176,8 +170,8 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en één [werkblad](werkblad.md) per leerling; deel het pas uit bij slide 17.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Een bord met een raster van 12 genummerde vakjes (3 rijen van 4) en een stift voor de processor.
 - Spelkaartjes, afgedrukt of met de hand geschreven:
 

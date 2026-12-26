@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
 
-# Wie beheert de computer?
+# Wat doet het besturingssysteem?
 
-Het besturingssysteem
+Wie beheert de computer?
 
 <!--
 Les E1.4. Vorige les: E1.3 Ophalen en uitvoeren. Volgende les: E1.5 Van Python-code naar machinecode.
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Hoeveel opdrachten voert één processor tegelijk uit?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Eén', 'Zoveel als er programma\'s open staan', 'Honderd', 'Dat hangt af van het geheugen']" :goed="0" />
 
@@ -73,6 +71,8 @@ layout: statement
 
 # Wat deed de beheerder?
 
+Noem iets wat de processor in ronde 1 niet deed.
+
 <!--
 ONTDEKKEN, nabespreking (0:11 tot 0:12). Ik laat drie of vier leerlingen antwoorden en schrijf het op het bord.
 Verwacht: "hij bepaalde wie aan de beurt was", "hij gaf iedereen eigen vakjes", "hij stopte Spel".
@@ -100,9 +100,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: hoe programma's tegelijk lijken te draaien
-- Noemen: de vier taken van het besturingssysteem
-- Aanwijzen: de laag van het besturingssysteem
+- Uitleggen hoe programma's tegelijk lijken te draaien
+- De vier taken van het besturingssysteem noemen
+- De laag van het besturingssysteem aanwijzen
 
 </Stagger>
 
@@ -188,9 +188,13 @@ clicks: 5
 <Keten />
 
 <!--
-VOORDOEN, hardop denken (0:21 tot 0:26). Bij elke klik hoort één denkstap. Ik lees de gedachte voor en vul aan met de zinnen uit het lesplan.
+VOORDOEN, hardop denken (0:21 tot 0:26). Bij elke klik hoort één denkstap, die ik hardop zeg.
 Voor klik 1: "De foto-app wil een foto bewaren. Mag hij zelf bij de schijf?" De klas voorspelt met duim omhoog of omlaag.
-Ik noem bij elke klik de laag: toepassingslaag (de app), logische laag (het besturingssysteem), fysieke laag (de opslag).
+Klik 1: "De foto-app wil foto.jpg bewaren. Dat is de toepassingslaag. Maar de app mag niet zelf bij de opslag, dus hij vraagt het besturingssysteem."
+Klik 2: "Het besturingssysteem zit in de logische laag. Het controleert eerst: mag dit programma schrijven, is er plek, in welke map moet het?"
+Klik 3: "Pas als alles klopt, geeft het de opslag de opdracht: schrijf dit op blok 120. De opslag is de fysieke laag."
+Klik 4: "De opslag meldt: klaar. Het besturingssysteem onthoudt waar de foto staat."
+Klik 5: "Het besturingssysteem meldt aan de app: gelukt. Jij ziet Opgeslagen."
 De klas let op welke laag aan de beurt is. Na klik 5 verklaart een leerling (naamstokje) waarom de app niet zelf bij de schijf mag; een tweede leerling zegt het in eigen woorden na.
 Dit is het pad van Opslaan in Word uit E1.1, nu met de taak van het besturingssysteem erbij.
 Het besturingssysteem is de tussenpersoon. Dat geldt ook voor een printer of een scherm: de app praat nooit rechtstreeks met de hardware.
@@ -268,6 +272,8 @@ Nieuw geval, op de wisbordjes: "Een chat-app bewaart alle berichten in een datab
 
 # Samen: welke taak is dit?
 
+Werkblad opdracht 1: Processor, Geheugen, Bestanden of Apparaten?
+
 - Muziek en browser lijken tegelijk te werken → <v-click>Processor</v-click>
 - Een spel schrijft in andermans geheugen → <v-click>Geheugen</v-click>
 - Je zet een werkstuk in een map → <v-click>Bestanden</v-click>
@@ -291,11 +297,7 @@ Valt het tegen, dan doe ik situatie 4 met de klas nog eens hardop en bedenken we
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
 Klaar? Opdracht 5 of 7. Thuis: opdracht 4, vwo ook 6.
-
-</div>
 
 <Timer :minuten="9" />
 
@@ -310,6 +312,8 @@ Opdracht 4 (Taakbeheer) en opdracht 6 (Python) hebben een computer nodig en zijn
 ---
 
 # Wat neem je mee uit deze les?
+
+Schrijf op een briefje, met je naam erop.
 
 1. Je typt terwijl muziek speelt, op één processor. Hoe kan dat?
 2. Noem drie taken van het besturingssysteem.

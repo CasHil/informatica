@@ -97,6 +97,8 @@ Aantal kernen: 4
 
 **c.** (I) De apps hoeven niet te weten hoe de bestanden zijn opgebouwd, en ze kunnen tegelijk bij dezelfde gegevens zonder elkaar in de weg te zitten. Het DBMS bewaakt ook wie waarbij mag. "De app is sneller" is niet het punt.
 
+**d.** (I) De ene verandering kan de andere overschrijven zonder dat iemand het merkt. Een goede regel: het DBMS voert de veranderingen na elkaar uit. De tweede docent ziet eerst het nieuwe cijfer, of krijgt een melding.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. De processor wisselt razendsnel van beurt tussen de programma's, daardoor lijkt het tegelijk. Veelgemaakte fouten: "twee processors" of "ze draaien echt tegelijk".
