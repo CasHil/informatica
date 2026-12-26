@@ -12,7 +12,7 @@
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | N2.2 Versleutelen met twee sleutels |
 | **Volgende les** | N2.4 Beveiliging organiseren: beleid, back-ups en oefenen |
-| **Voorkennis** | de hash als vingerafdruk (een kleine verandering geeft een totaal andere hash) en een site die een hash bewaart in plaats van het wachtwoord (E2.3); het sleutelpaar met open slot en private sleutel, en dat een open slot openbaar mag zijn (E2.2, N2.2); het slotje bij HTTPS (E2.2); een bibliotheek importeren (D1.21) en een functie met `return` (D1.11), alleen opdracht 2 en 5 |
+| **Voorkennis** | de hash als vingerafdruk (een kleine verandering geeft een totaal andere hash) en een site die een hash bewaart in plaats van het wachtwoord (E2.3); het sleutelpaar met open slot en private sleutel, en dat een open slot openbaar mag zijn (E2.2, versleuteling; N2.2); het slotje bij HTTPS (E2.2); een bibliotheek importeren (D1.21) en een functie met `return` (D1.11), alleen opdracht 2 en 5 |
 
 **Aansluiting.** N2.2 gaf het sleutelpaar, de regel dat een open slot openbaar mag zijn en de slotvraag "hoe weet Noor dat het open slot echt van Sam is?". E2.2 liet het slotje van HTTPS zien, E2.3 de hash en de tweede stap. Wie L4.2 (TLS) deed, kent het slotje al; voor die klas is slide 10 een verdieping.
 
@@ -81,20 +81,9 @@ Laat bij elke demo (slide 5, 8, 10 en 12) eerst voorspellen en daarna een leerli
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 6 minuten (de handtekening).** Vraag eerst: "Welke sleutel gebruikt Sam om te ondertekenen, de publieke of de private?" Zeg dan per klik:
+**Slide 8, 6 minuten (de handtekening).** Vraag eerst: "Welke sleutel gebruikt Sam om te ondertekenen, de publieke of de private?" De zinnen per klik staan in de notities.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Sam heeft een sleutelpaar, net als vorige les. Vorige les sloten we af met het open slot. Nu doen we het andersom: Sam sluit af met zijn eigen sleutel." |
-| 1 | "Eerst de hash van het bericht: een vingerafdruk. 48719fa9." |
-| 2 | "Dan sluit Sam de hash af met zijn private sleutel. Alleen Sam kan dat. Dat is de handtekening." |
-| 3 | "Bericht en handtekening reizen samen. Eve ziet ze, maar kan het bericht niet veranderen zonder dat het opvalt." |
-| 4 | "Noor maakt zelf de hash van het bericht en opent de handtekening met Sams publieke sleutel. Beide 48719fa9. Gelijk, dus van Sam en niet veranderd." |
-| 5 | "Eve verandert het bericht. Noors hash is nu 7f80ba98, in de handtekening staat 48719fa9. Ongeldig, en een nieuwe handtekening kan Eve niet maken." |
-
-Zeg erbij: "De handtekening houdt het bericht niet geheim; geheim houden is versleutelen. Hoe het afsluiten in getallen gaat, zie je in N2.6."
-
-**Slide 10, 4 minuten (de keten).** Vraag bij klik 0: "Welk idee van het begin werkt hier echt?" Zeg bij klik 1: "Een certificaat is een handtekening van een partij die Noor vertrouwt, onder de naam en het open slot." Klik 2: "Die partij heeft zelf ook een certificaat; de keten eindigt bij een partij die al in je telefoon staat." Klik 3: "Eve tekent haar eigen certificaat. Er zit geen vertrouwde partij in de keten, dus Noor krijgt een waarschuwing."
+**Slide 10, 4 minuten (de keten).** Vraag bij klik 0: "Welk idee van het begin werkt hier echt?" De zinnen per klik staan in de notities.
 
 Sluit af met: "Het slotje van HTTPS is dit. Het zegt dat de naam klopt, niet dat de site goed is."
 
@@ -131,9 +120,9 @@ Wat de foute antwoorden betekenen:
 
 Op de slide staat:
 
-- Wat: opdracht 3 en 4; vwo ook 4c en 4d. Lastig? Begin met 3a.
+- Wat: havo 3, 4a, 4b en 4e; vwo 3 en heel 4. Thuis: 2 en 5 (havo zonder 2g, 2h, 5c en 5d).
 - Hoe: alleen. De eerste twee minuten loop je alleen rond.
-- Hulp: eerst je buur, dan de docent.
+- Hulp: de hints onderaan het werkblad, dan de buur, dan jij.
 - Klaar: opdracht 6.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
@@ -188,8 +177,8 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 1: begin de
 ## Materiaal
 
 - De [dia's](slides.md). De animatie op slide 5 dient de ontdekking, die op slide 8 doel 1, die op slide 10 doel 2 en die op slide 12 doel 3; je kunt ze terugklikken.
-- Het [werkblad](werkblad.md), één per leerling.
-- Strookjes papier voor slide 4, wisbordjes, stiften en briefjes voor het exit-ticket.
+- Het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 14; eerder verklapt het de ontdekking.
+- Per leerling een strookje papier (slide 4), een wisbordje, een stift en een briefje voor het exit-ticket.
 - Python voor opdracht 2 en 5 (thuis); in de les is geen computer nodig.
 - Alle hashes (8 tekens) en stempels zijn berekend met Python 3. De namen, sites, bedragen, het geheim `kersen-42` en de uitdagingen bestaan niet echt; sites eindigen op `.example`, dat voor voorbeelden is gereserveerd (RFC 2606). Echte hashes zijn langer dan 8 tekens.
 - Het stempel `hash(geheim + bericht)` is een model; in de praktijk gebruikt men HMAC, omdat aan elkaar plakken bij sommige hashfuncties kwetsbaar is (bron: RFC 2104, https://www.rfc-editor.org/rfc/rfc2104; NIST FIPS 198-1; Python-documentatie hmac, https://docs.python.org/3/library/hmac.html; geraadpleegd 2026-12-08).

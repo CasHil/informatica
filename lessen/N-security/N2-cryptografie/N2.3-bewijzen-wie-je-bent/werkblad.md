@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je zoekt uit hoe je online bewijst dat iets echt van iemand komt.
+
 Je probeert niets uit op een echt systeem.
 
 > **Woorden van vandaag**
@@ -48,9 +50,9 @@ print(stempel(geheim, "Betaal Noor 5 euro"))
 print(stempel(geheim, "Betaal Noor 50 euro"))
 ```
 
-**a.** Voorspel of de twee uitvoerregels gelijk zijn. Typ de code daarna over en schrijf de uitvoer op.
+**a.** Voorspel of de twee uitvoerregels gelijk zijn. Typ de code daarna over en schrijf de uitvoer op: ........ en ........
 
-**b.** Welke tekst gaat in de hash bij `stempel(geheim, "Betaal Noor 5 euro")`?
+**b.** Welke tekst gaat in de hash bij `stempel(geheim, "Betaal Noor 5 euro")`? ........................
 
 **c.** Voeg een regel toe die het stempel voor `"Betaal Daan 5 euro"` print. Wat is er anders dan bij a, en waarom?
 
@@ -58,11 +60,11 @@ print(stempel(geheim, "Betaal Noor 50 euro"))
 
 **e.** Noor kent het geheim, Eve niet. Maak als Noor met `stempel` een geldig stempel voor `"Betaal Noor 500 euro"`.
 
-**f.** Wat zegt e over wie een stempel kan maken?
+**f.** Wat zegt e over wie een stempel kan maken? ................................................
 
 **g.** (vwo) In de praktijk gebruikt men `hmac` in plaats van `hash(geheim + bericht)`. Voeg `import hmac` toe en reken `hmac.new(geheim.encode(), bericht.encode(), "sha256").hexdigest()[:8]` uit voor `"Betaal Noor 5 euro"`. Is dat hetzelfde stempel als bij a?
 
-**h.** (vwo) Zoek op waarom `hmac` beter is.
+**h.** (vwo) Zoek op waarom `hmac` beter is. Schrijf één reden en je bron op.
 
 ## Opdracht 3: Kijk een handtekening na
 
@@ -152,7 +154,7 @@ print(controleer("8d3f21", oud))
 
 ## Opdracht 6: Vergelijk drie manieren van inloggen (extra)
 
-Vul de tabel in: wat kan er misgaan, en is dat een technisch of een menselijk probleem, zoals bij de risicoanalyse?
+**a.** Vul de tabel in: wat kan er misgaan, en is dat een technisch of een menselijk probleem, zoals bij de risicoanalyse?
 
 | manier | lek bij de site | neppe site (phishing) | apparaat kwijt |
 | --- | --- | --- | --- |
@@ -160,9 +162,32 @@ Vul de tabel in: wat kan er misgaan, en is dat een technisch of een menselijk pr
 | wachtwoord en code uit sms | | | |
 | passkey | | | |
 
+**b.** Bestaat er een aanval waar ook een passkey niet tegen helpt? Bedenk er een en leg uit waarom.
+
 ## Exit-ticket (op een briefje)
 
 1. Eve verandert één teken van een ondertekend bericht. Wat ziet Noor?
 2. Wat zit er in een certificaat?
 3. Waarom gaat er bij inloggen met een sleutelpaar geen geheim over de lijn?
 4. Wat snap je nog niet helemaal?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar de drie vragen bovenaan. Welke vraag past?
+- **Opdracht 1, hint 2.** Gaat het om de afzender, om de eigenaar van een slot of om inloggen?
+- **Opdracht 2, hint 1.** Bij b: wat doet de regel `tekst = geheim + bericht`?
+- **Opdracht 2, hint 2.** Bij d: reken in je functie het stempel opnieuw uit en vergelijk met `==`.
+- **Opdracht 2, hint 3.** Bij f: wat moet Noor kennen om te kunnen controleren?
+- **Opdracht 3, hint 1.** Vergelijk in elke rij de twee hashes teken voor teken.
+- **Opdracht 3, hint 2.** Bij b: wat rekent Noor uit als het bericht anders is?
+- **Opdracht 3, hint 3.** Bij c: wie heeft welke sleutel van Sam?
+- **Opdracht 4, hint 1.** Volg elke rij naar rechts. Waar houdt de rij op?
+- **Opdracht 4, hint 2.** Staat die laatste partij in het apparaat van Noor?
+- **Opdracht 4, hint 3.** Bij e: wat controleert een certificaat wel: de naam of de bedoeling?
+- **Opdracht 5, hint 1.** Kijk welke uitdaging in `oud` zit.
+- **Opdracht 5, hint 2.** Bij b: is de uitdaging de volgende keer dezelfde?
+- **Opdracht 5, hint 3.** Bij c: wat vindt een dief in de gegevens van de server?
+- **Opdracht 6, hint 1.** Vraag per cel: wat heeft de aanvaller nu, en kan hij daarmee inloggen?
+- **Opdracht 6, hint 2.** Bij b: wat gebeurt er nadat je bent ingelogd, of als je alle apparaten kwijt bent?

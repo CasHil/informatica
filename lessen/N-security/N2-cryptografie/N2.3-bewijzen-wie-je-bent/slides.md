@@ -7,13 +7,14 @@ info: Informatica havo/vwo, keuzethema N Security, subdomein N2 Maatregelen.
 layout: cover
 ---
 
-# Wie ben jij?
+# Digitaal bewijzen wie je bent
 
-Handtekeningen, certificaten en inloggen
+Een bericht zegt: ik ben Sam. Geloof je dat?
 
 <!--
 Les N2.3. Vorige les: N2.2 (twee sleutels). Volgende les: N2.4 (organisatie).
-Ik leg klaar: wisbordjes en stiften, werkblad N2.3 (één per leerling), strookjes papier voor het briefje (slide 4), exit-tickets.
+Ik leg klaar: per leerling een wisbordje, een stift, een strookje papier (slide 4), het werkblad N2.3 en een briefje voor het exit-ticket.
+Het werkblad deel ik pas uit op slide 14. Eerder verklapt het de ontdekking.
 -->
 
 ---
@@ -34,6 +35,8 @@ Heeft minder dan 80% het goed, dan laat ik een minuut de hash opnieuw zien voord
 
 ---
 layout: statement
+build: lines
+clicks: 1
 ---
 
 # Noor krijgt een open slot. Er staat "van Sam" bij
@@ -41,7 +44,7 @@ layout: statement
 Hoe weet ze dat het echt van Sam is?
 
 <!--
-ONTDEKKEN (0:03 tot 0:04). Dit is de vraag waarmee N2.2 eindigde. In tweetallen een halve minuut, daarna twee of drie ideeën horen (bellen, een foto, iemand die Sam kent).
+ONTDEKKEN (0:03 tot 0:04). Eerst staat alleen de situatie er. Na een klik komt de vraag. Dit is de vraag waarmee N2.2 eindigde. In tweetallen een halve minuut, daarna twee of drie ideeën horen (bellen, een foto, iemand die Sam kent).
 Ik zeg: "Bewaar die ideeën. Daar komen we in deze les op terug. Eerst een eenvoudiger vraag: hoe weet je dat een briefje echt van Sam is?"
 Ik schrijf de ideeën kort op het bord; in stap 2 (certificaat) haal ik ze terug.
 -->
@@ -50,9 +53,10 @@ Ik schrijf de ideeën kort op het bord; in stap 2 (certificaat) haal ik ze terug
 
 # Maak een briefje, onderteken het, en ruil
 
-- Schrijf "Geef Daan 5 euro" en onderteken het
-- Ruil met je buurman of buurvrouw
-- Verander het bedrag en laat de handtekening staan
+- Schrijf "Geef (naam buur) 5 euro".
+- Zet er je handtekening onder.
+- Ruil met je buur.
+- Verander het bedrag. Valt het op?
 
 <Timer :minuten="3" />
 
@@ -102,9 +106,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: wat Noor ziet bij een handtekening
-- Uitleggen: wat een certificaat bewijst en bevat
-- Uitleggen: inloggen zonder geheim; middel kiezen
+- Uitleggen wat een handtekening laat zien
+- Uitleggen wat een certificaat wel bewijst
+- Inloggen uitleggen en het juiste middel kiezen
 
 </Stagger>
 
@@ -156,7 +160,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, klik 2 en 4.
 clicks: 3
 ---
 
-# Van wie is een open slot? Dat zegt een certificaat
+# Van wie is een open slot?
 
 <Keten />
 
@@ -227,7 +231,7 @@ clicks: 1
 
 # Wij kiezen: een gedownloade update
 
-Je wilt weten: komt hij van de maker, en is hij niet veranderd?
+Komt hij van de maker, en is hij niet veranderd? Overleg met je buur: wat gebruik je?
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -247,6 +251,8 @@ clicks: 1
 
 # Jij kiest: handtekening, certificaat of uitdaging?
 
+Schrijf bij 1 en 2 je keuze op je wisbordje.
+
 1. Dit open slot hoort bij schoolportaal.example
 2. Inloggen, zonder een geheim te sturen
 
@@ -264,16 +270,16 @@ Heeft minder dan 80% het goed, dan doe ik nog één geval samen met de klas, bij
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij, op het werkblad
 
-- Opdracht 3 en 4, vwo ook 4c en 4d
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
-- Opdracht 2 en 5: huiswerk
+- Havo doet 3, 4a, 4b, 4e.
+- Vwo doet 3 en heel 4.
+- De eerste twee minuten werk je alleen.
+- Vast? Hint, dan buur, dan ik.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 3a. Klaar? Opdracht 6.
+Thuis: 2 en 5 (havo niet 2g, 2h, 5c, 5d). Klaar? 6.
 
 </div>
 
@@ -281,7 +287,7 @@ Lastig? Begin met 3a. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (de hints onderaan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3a. Heeft de klas het als geheel niet begrepen, dan doe ik eerst nog een geval samen en werkt de klas korter zelfstandig.
 De eerste minuut gaat op aan opstarten (werkblad pakken). Havo: opdracht 3a (2 minuten), 3b en 3c (2 minuten), 4a en 4b (3 minuten), 4e (2 minuten). Vwo: 3a (2 minuten), 3b en 3c (1 minuut), 4a en 4b (2 minuten), 4c en 4d (3 minuten), 4e (2 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig in de les.
