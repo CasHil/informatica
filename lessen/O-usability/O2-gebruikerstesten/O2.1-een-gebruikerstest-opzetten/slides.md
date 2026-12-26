@@ -9,7 +9,7 @@ layout: cover
 
 # Een gebruikerstest opzetten
 
-Voor je kijkt, plan je
+Kun je een test verpesten met één zin?
 
 <!--
 Les O2.1. Vorige les: O1.4 Toegankelijk ontwerpen voor iedereen. Volgende les: O2.2 Een gebruikerstest afnemen: waarnemen en meten.
@@ -36,7 +36,7 @@ Brug uit O1.4: regels en getallen zeggen wat een ontwerp zou moeten kunnen; of e
 
 ---
 
-# Na deze unit evalueer je een interface met een test
+# Na deze lessen kun je een app testen
 
 - Vandaag zet je een test op
 - Daarna kijk en meet je
@@ -52,15 +52,15 @@ Ik zeg: "Aan het eind van deze unit kun je een interface evalueren met een test.
 clicks: 2
 ---
 
-# Dezelfde app, twee taken. Hoeveel testers slagen?
+# Hoeveel van zes testers lukt het? Schrijf op.
 
 <TaakTest />
 
 <!--
 ONTDEKKEN (0:03 tot 0:09). Dit is de app van een bibliotheek, Leesplein.
 Klik 0: ik laat de app zien en vertel: een boek houd je vast om het te komen ophalen, dat doe je met de knop Houd vast.
-Klik 1: taak A. Vóór de klik: "Hoeveel van de zes slagen?" Wisbordje, omhoog. Uitkomst: 6 van 6.
-Klik 2: taak B, dezelfde app. Vóór de klik schrijft de klas opnieuw. Uitkomst: 2 van 6. De leerlingen zeggen waarom: Noor en Mees tikten op Leen af, Daan zocht bij Mijn boeken.
+Klik 1: taak A. Vóór de klik lees ik de taak voor: "Tik op de knop Houd vast." Dan: "Hoeveel van de zes slagen?" Wisbordje, omhoog. Uitkomst: 6 van 6.
+Klik 2: taak B, dezelfde app. Ik lees voor: "Je wilt het boek De reis van Noor volgende week ophalen. Regel dat." De klas schrijft opnieuw vóór de klik. Uitkomst: 2 van 6. De leerlingen zeggen waarom: Noor en Mees tikten op Leen af, Daan zocht bij Mijn boeken.
 Vragen die helpen: "Welke taak vertelt je iets over de app?" "Wat stond er in taak A dat de tester hielp?" (de naam van de knop).
 De klas voorspelt, en let op wat taak A bevat dat taak B niet heeft. Na taak B verklaart een leerling het verschil.
 Ik zeg nog niet "scenario" of "onderzoeksvraag". Eerst zelf laten merken: wat je vraagt, bepaalt wat je vindt.
@@ -239,7 +239,7 @@ Ik zeg: de volgorde gaat van de vraag naar de rest, niet andersom.
 clicks: 1
 ---
 
-# In de proefronde snapt niemand de taak. Wat nu?
+# Je proefpersoon snapt de taak niet. Wat nu?
 
 <Keuze :opties="['Toch de vijf testers uitnodigen', 'De uitslag gewoon meetellen', 'Elke tester uitleggen waar de knop zit', 'De taak herschrijven en opnieuw proberen']" :goed="3" />
 
@@ -254,7 +254,7 @@ Vraag door: "Wat zou je in een proefronde kunnen vinden?" (een taak die je zelf 
 clicks: 2
 ---
 
-# Jij doet: schrijf de taak
+# Schrijf zelf een taak voor de tester
 
 Een app voor deelfietsen. Je wilt morgenochtend om acht uur een fiets bij het station.
 
@@ -304,7 +304,9 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Huiswerk: op
 
 1. Maak er een scenario van: "Tik op Mijn boeken en kies Pas aanvragen."
 2. Maak van "Is de app handig?" een testvraag met uitslag.
-3. Noem één reden waarom klasgenoten niet altijd goed testen, en één zin uit het draaiboek.
+3. Waarom zijn klasgenoten niet altijd goede testers? Noem ook een zin uit het draaiboek.
+
+Schrijf op een briefje met je naam.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.

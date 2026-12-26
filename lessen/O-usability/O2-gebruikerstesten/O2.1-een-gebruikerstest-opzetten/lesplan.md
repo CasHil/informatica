@@ -12,7 +12,7 @@
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | O1.4 Toegankelijk ontwerpen voor iedereen |
 | **Volgende les** | O2.2 Een gebruikerstest afnemen: waarnemen en meten |
-| **Voorkennis** | een test met drie regels (geef een taak, laat hardop denken, zwijg), een waarneming tegenover een oordeel, tester, taak, bekend gebrek en "vijf testers vinden veel" (P.10); drie delen per probleem en de ernstschaal 1 tot 4 (F1.1, F1.3); persoonsgegevens en toestemming (F3.2); vwo: de formule van Nielsen en Landauer (P.10, opdracht 5); alleen voor opdracht 3c: `while` (D1.7) |
+| **Voorkennis** | een test met drie regels (geef een taak, laat hardop denken, zwijg), een waarneming tegenover een oordeel, tester, taak, bekend gebrek en "vijf testers vinden veel" (P.10, testen met echte gebruikers); drie delen per probleem en de ernstschaal 1 tot 4 (F1.1, F1.3); persoonsgegevens en toestemming (F3.2); vwo: de formule van Nielsen en Landauer (P.10, opdracht 5); alleen voor opdracht 3c: `while` (D1.7) |
 
 De drie regels van een test, waarneming tegenover oordeel en toestemming kent de klas uit P.10 en F3.2; die herhaal je niet. Nieuw zijn het scenario, de testvraag met succescriterium, de doelgroep, het draaiboek en de proefronde. O2.2 gebruikt het testplan van Leesplein uit deze les verder. Ging vraag 2 van het exit-ticket van O1.4 slecht, stel dan op slide 2 één extra contrastvraag ("#888888 op wit is 3,54 : 1: haalt gewone tekst dat?") en haal die minuut van het zelfstandig werken af.
 
@@ -73,8 +73,8 @@ Vraag daarna mondeling: "Een tester van 15 doet mee. Wie moet er ook toestemming
 
 **Slides 4 en 5, 7 minuten.** De app Leesplein van een bibliotheek. Met de knop Houd vast houd je een boek vast om het later op te halen.
 
-1. Klik 1: taak A, "Tik op de knop Houd vast." Iedereen schrijft eerst op hoeveel van de zes testers slagen. Uitkomst: 6 van 6.
-2. Klik 2: taak B, "Je wilt het boek De reis van Noor volgende week ophalen. Regel dat." Opnieuw voorspellen. Uitkomst: 2 van 6.
+1. Lees taak A voor: "Tik op de knop Houd vast." Iedereen schrijft op hoeveel van de zes testers slagen. Klik dan: 6 van 6.
+2. Lees taak B voor: "Je wilt het boek De reis van Noor volgende week ophalen. Regel dat." Opnieuw voorspellen. Klik dan: 2 van 6.
 3. Vraag: "Wat stond er in taak A dat de tester hielp?" (de naam van de knop). Een leerling legt het verschil uit: Noor en Mees tikten op Leen af, Daan zocht bij Mijn boeken, Yara gaf het op.
 4. Slide 5: een leerling zegt de regel in eigen woorden. Laat dan de zin zien: "Een goede taak is een doel, geen aanwijzing."
 
@@ -90,9 +90,7 @@ Zeg tot slide 5 niets over scenario's of testvragen.
 
 ## Voordoen (hardop denken)
 
-**Slide 14, 4 minuten.** Het testplan van Leesplein, één klik per vak. Zeg steeds wat je invult en waarom. Begin bij de vraag, niet bij de taak.
-
-Begin bij de vraag, niet bij de taak. De zinnen per klik staan in de notities.
+**Slide 14, 4 minuten.** Het testplan van Leesplein, één klik per vak. Zeg steeds wat je invult en waarom. Begin bij de vraag, niet bij de taak. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -103,7 +101,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 8 | Welke taak is een goed scenario? | C (pas kwijt, zorg voor een nieuwe) | 1 | Slide 7 met taak A van slide 4 erbij |
 | 2 | 10 | Welke testvraag kun je met een test beantwoorden? | A (met tijd en 4 van de 5) | 2 | Slide 9, klik 3: wijs de vier delen aan |
 | 3 | 12 | Een app voor brugklassers: wie test je? | B (vijf brugklassers die de app niet kennen) | 3 | Slide 11, klik 1 en 2 naast elkaar |
-| 4 | 15 | In de proefronde snapt niemand de taak. Wat nu? | D (herschrijven en opnieuw proberen) | 3 | Bedenk samen drie dingen die een proefronde kan opleveren |
+| 4 | 15 | Je proefpersoon snapt de taak niet. Wat nu? | D (herschrijven en opnieuw proberen) | 3 | Bedenk samen drie dingen die een proefronde kan opleveren |
 | 5 | 16 | Schrijf een taak voor een deelfietsapp | Doel, situatie, geen woorden van het scherm | 1 | Verbeter samen twee taken op het bord |
 
 Wat een fout antwoord betekent:
@@ -139,7 +137,7 @@ Wie bij moment 3 tot en met 5 fout had, begint opdracht 2 met jou, met de hulpzi
 
 1. Maak er een scenario van: "Tik op Mijn boeken en kies Pas aanvragen." (doel 1)
 2. Maak van "Is de app handig?" een testvraag met uitslag. (doel 2)
-3. Noem één reden waarom klasgenoten niet altijd goed testen, en één zin uit het draaiboek. (doel 3)
+3. Waarom zijn klasgenoten niet altijd goede testers? Noem ook een zin uit het draaiboek. (doel 3)
 
 Na de les: noteer per vraag hoeveel procent goed is. Schreef minder dan 80% bij vraag 1 een doel in plaats van een aanwijzing, begin O2.2 dan met één taak verbeteren.
 

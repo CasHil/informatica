@@ -24,9 +24,13 @@ Havo mag deze zin invullen: Kunnen ............................................ 
 
 ...............................................................................................
 
-**b.** Wie test je, hoeveel testers zijn het, en waar vind je ze?
+**b.** Schrijf op wie je test.
 
-...............................................................................................
+Wie: ...............................................................
+
+Hoeveel: ..........................................................
+
+Waar vind je ze: ...................................................
 
 **c.** Je vindt die testers niet. Wat doe je dan, en wat zet je in je verslag?
 
@@ -75,14 +79,14 @@ while 1 - (1 - p) ** n < 0.8:
 print(p, n)
 ```
 
-Voorspel eerst wat dit programma print, en draai het om te controleren. Pas het daarna aan met een `for`-lus zodat het hetzelfde print voor `p = 0.5`, `0.31`, `0.1` en `0.05`.
+Voorspel eerst wat dit programma print: ............ Draai het daarna om te controleren. Pas het daarna aan met een `for`-lus zodat het hetzelfde print voor `p = 0.5`, `0.31`, `0.1` en `0.05`.
 
 ## Opdracht 4: een proefronde thuis
 
-Doe de proefronde met iemand thuis, op papier:
+Doe de proefronde met iemand thuis, zonder app, op papier:
 
 1. Lees je vier zinnen uit het draaiboek voor.
-2. Geef je taak van opdracht 1 en vraag: "Wat zou je gaan doen?"
+2. Geef je taak van opdracht 2d en vraag: "Wat zou je gaan doen?"
 3. Schrijf op wat je ziet en hoort: waarnemingen, geen oordelen.
 
 Wat verander je daarna aan je testplan? Noem twee dingen.
@@ -111,4 +115,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Vul bij a voor p het getal uit de rij in en reken eerst 1 − p uit.
 - **Opdracht 3, hint 2.** Bij c: volg de lus met n = 1, 2, 3 en schrijf steeds de kans op.
 - **Opdracht 4, hint 1.** Schrijf tijdens de proef alleen op wat de ander doet en letterlijk zegt.
-- **Opdracht 5, hint 1.** Denk aan een doel dat heel vaag is, of dat bij de tester niet past.
+- **Opdracht 5, hint 1.** Lees je taak eens als iemand die je bedoeling niet kent. Wat zou die allemaal kunnen doen?
