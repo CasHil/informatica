@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde da
 layout: cover
 ---
 
-# Van vraag naar query
+# Practicum SQL: van vraag naar query
 
-Practicum met een filmhuis
+Welke film is het populairst?
 
 <!--
 OPENING (voor 0:00). Les C5.5. Vorige les: C5.4 SQL: tabellen combineren met JOIN. Volgende les: C5.6 Gestructureerde data buiten de database.
@@ -47,7 +47,7 @@ layout: statement
 
 # Welke film is het populairst?
 
-Wat bedoel je? Schrijf je vraag precies op.
+Wat bedoel je? Schrijf met je buur één precieze vraag op.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Tweetallen, 3 minuten, op papier. Nog geen database, alleen de vraag.
@@ -60,7 +60,7 @@ Op het werkblad staan de tabellen nog niet: ik laat ze de database pas zien als 
 clicks: 3
 ---
 
-# Drie opvattingen, drie verschillende winnaars
+# Welke film wint, volgens jou?
 
 <Populair />
 
@@ -93,9 +93,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Precies maken: je noemt tabellen en rijen
-- Bouwen: je query werkt en klopt
-- Controleren: je gebruikt een tweede manier
+- Een vage vraag precies maken
+- Een query bouwen die klopt
+- Je antwoord controleren en het doel noemen
 
 </Stagger>
 
@@ -205,7 +205,7 @@ CONTROLE 2b op het wisbordje: "Is 'om het te weten' een doel van een vraag, ja o
 clicks: 1
 ---
 
-# Samen: hoeveel rijen geeft vraag 2.2?
+# Hoeveel rijen geeft vraag 2.2?
 
 Datum, tijd en zaal van elke voorstelling van Pixelpret.
 
@@ -244,21 +244,19 @@ Het doel is terugvinden (rijen laten zien) of samenvatten (tellen, optellen). Da
 # Nu jij: kies drie vragen en werk
 
 - Kies 1.2 of 1.3, dan 2.3
-- Daarna 3.1 of 3.2
-- Eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Daarna 3.1 of 3.2. Vwo: ook niveau 4
+- Alleen, eerste twee minuten zonder hulp
+- Vast? Lees een hint, dan je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Dan 5.1.
 
-Alleen. Vwo: ook één vraag uit niveau 4. Klaar? Dan 5.1.
-
-</div>
+Thuis: maak je vragen af. Vwo: ook je vraag uit niveau 4.
 
 <Timer :minuten="16" />
 
 <!--
 ZELFSTANDIG WERKEN (0:29 tot 0:45). Begin pas als controle 3 goed ging. Anders bouw ik eerst 2.2 samen op en kort ik de tijd in.
-Ik zeg de zes punten: wat (de vragen per niveau), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (je levert per vraag het inleverblad in) en klaar (vraag 5.1).
+Ik zeg de zes punten: wat (de vragen per niveau), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (je levert per vraag het inleverblad in) en klaar (vraag 5.1).
 Wie bij controle 2 of 3 onder de balk zat, werkt eerst met mij aan 1.2. Daarna vraag ik "Wat is je volgende stap?" en "Hoe controleer je dat?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Vragen die ik stel: "Welk woord staat na per?" "Waar staat dat gegeven?" "Hoe weet je dat het klopt?"
 Geef geen query. Geef de vier vragen terug. Een leerling die vastloopt op een foutmelding: lees hem samen voor; meestal is het een tabelnaam of ON-regel.
@@ -270,8 +268,8 @@ In 16 minuten haalt de klas niveau 1, niveau 2 en het begin van niveau 3. Wat ni
 # Laat zien wat je meeneemt
 
 1. Maak "Welke film is het beste?" precies
-2. Welke tabellen: woonplaatsen van de klanten bij de film Zilveren Maan?
-3. Je telt 2000, er zijn 1814. Wat nu?
+2. Waar wonen de bezoekers van Zilveren Maan? Welke tabellen heb je nodig?
+3. Je telt 2000 kaartjes, er zijn er 1814. Wat doe je?
 4. Wat snap je nog niet helemaal?
 
 <!--

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je maakt van een vage vraag een zoekopdracht en controleert het antwoord.
+
 Je werkt voor het filmhuis. De bedrijfsleider stelt vragen in gewone woorden. Jij maakt er een precieze vraag en een query van, en je laat zien dat het antwoord klopt.
 
 Je docent geeft je `filmhuis.sql` en `vraag.py`. Zet ze in één map en start `python3 vraag.py`. Of plak `filmhuis.sql` in het programma in de browser. Sluit een query af met een puntkomma. Cijfers schrijf je in SQL met een punt (7.5).
@@ -32,6 +34,8 @@ Van een kaartje naar een film loop je via de voorstelling: `kaartjes`, `voorstel
 > **Optellen en gemiddelde.** `SUM(kolom)` telt de waarden van een kolom op, per groep als je `GROUP BY` gebruikt. `AVG(kolom)` geeft het gemiddelde; `ROUND(AVG(kolom), 2)` rondt af op twee cijfers achter de komma. Voorbeeld: `SELECT SUM(prijs) FROM voorstellingen;` geeft de som van alle prijzen.
 
 ## Opdracht 1: van vraag naar query
+
+Bij een vraag als 2.1 is het cijfer voor de punt het niveau.
 
 **1.1** Welke films zijn langer dan twee uur? (`duur_min` is in minuten.) Beantwoord de vier vragen en maak de query af. Toon de titel en de duur.
 
@@ -97,7 +101,11 @@ Tip: het aantal kaartjes gedeeld door het aantal verschillende voorstellingen. `
 
 ## Opdracht 3: thuis afmaken
 
-Maak thuis af wat in de les niet af is. Controleer daarna alles nog een keer op de computer en lever in wanneer je docent dat zegt.
+**a.** Maak thuis af wat in de les niet af is. Controleer alles nog een keer op de computer. Heb je geen computer? Controleer dan op school. Lever in wanneer je docent dat zegt.
+
+**b.** (extra) Welke film zit het vaakst vol? Deel per film de verkochte kaartjes door alle stoelen van zijn voorstellingen. Pas op: tel de stoelen van elke voorstelling maar één keer.
+
+........................................................................................................
 
 ## Inleverblad (één per vraag)
 
@@ -133,3 +141,16 @@ Per vraag krijg je per onderdeel 0, 1 of 2 punten. Drie vragen met vier onderdel
 | **Doel** | Staat er niet | Noemt een gebruiker, maar niet waarvoor | Zegt wie het antwoord waarvoor gebruikt, en of het terugvinden of samenvatten is |
 
 Voorbeelden van een goede controle: de aantallen per groep tellen bij elkaar op tot het totaal; een tweede query geeft hetzelfde antwoord op een andere manier; je telt één groep met de hand na met een kleine query.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Stel bij elke vraag de vier vragen. In welke tabel staat wat je wilt zien?
+- **Opdracht 1, hint 2.** Bij 2.1 begin je met `FROM voorstellingen` en haal je `zalen` erbij met `JOIN`.
+- **Opdracht 1, hint 3.** Bij 2.2 staat de titel in `films`. Welke tabel heeft de naam van de zaal?
+- **Opdracht 2, hint 1.** Kijk in de tabel hierboven in welke tabel elk gegeven staat.
+- **Opdracht 2, hint 2.** Van `kaartjes` naar een film of zaal loop je altijd via `voorstellingen`.
+- **Opdracht 2, hint 3.** Vast bij de controle? Tel alle groepen op. Komt het totaal overeen met de hele tabel?
+- **Opdracht 3, hint 1.** Bij b: tel in een `JOIN` met `kaartjes` hoe vaak dezelfde voorstelling terugkomt.
+- **Opdracht 3, hint 2.** Bij b: maak twee query's, één voor de kaartjes en één voor de stoelen.

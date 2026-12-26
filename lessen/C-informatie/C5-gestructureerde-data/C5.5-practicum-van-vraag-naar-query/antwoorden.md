@@ -193,6 +193,28 @@ ORDER BY opbrengst DESC;
 
 Controle: de opbrengst per film telt op tot 17662 euro, en `SELECT SUM(prijs)` over alle kaartjes (via de voorstelling) geeft hetzelfde. Een goed doel noemt wie het antwoord wil: een film vaker draaien (kaartjes), de prijs verhogen (opbrengst), een tevredenheidsrapport (sterren).
 
+## Opdracht 3
+
+**a.** (T1) Zie de antwoorden hierboven.
+
+**b.** (I) Twee query's, en daarna per film delen.
+
+```sql
+SELECT films.titel, COUNT(*) AS kaartjes
+FROM kaartjes
+JOIN voorstellingen ON kaartjes.voorstelling_id = voorstellingen.voorstelling_id
+JOIN films ON voorstellingen.film_id = films.film_id
+GROUP BY films.titel;
+
+SELECT films.titel, SUM(zalen.stoelen) AS stoelen
+FROM voorstellingen
+JOIN zalen ON voorstellingen.zaal_id = zalen.zaal_id
+JOIN films ON voorstellingen.film_id = films.film_id
+GROUP BY films.titel;
+```
+
+Stofjes zit het vaakst vol: 67 van de 72 stoelen (93%). Daarna komen Pixelpret (447 van 540, 83%) en Zilveren Maan (286 van 360, 79%). Wie `zalen` in de eerste query erbij zet en de stoelen optelt, telt de stoelen één keer per kaartje: bij Stofjes 1608 in plaats van 72.
+
 ## Hulp (SUM en AVG)
 
 Het voorbeeld op het werkblad, `SELECT SUM(prijs) FROM voorstellingen;`, geeft 541: de som van de 56 prijzen, zonder kaartjes. Dat is een syntaxisvoorbeeld; de opbrengst staat bij 5.1.

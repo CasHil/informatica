@@ -12,7 +12,7 @@ Welke film is het populairst? Meet je kaartjes, omzet of sterren, dan wint er el
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C5.4 SQL: tabellen combineren met JOIN |
 | **Volgende les** | C5.6 Gegevens in bestanden: CSV, JSON en XML |
-| **Voorkennis** | `SELECT`, `FROM`, `WHERE` (C5.2); `ORDER BY`, `COUNT(*)`, `GROUP BY` (C5.3); `JOIN ... ON` met twee en drie tabellen (C5.4); doelen van gegevensverwerking terugvinden en samenvatten (C1.1) |
+| **Voorkennis** | `SELECT`, `FROM`, `WHERE` (C5.2); `ORDER BY`, `COUNT(*)`, `GROUP BY` (C5.3); `JOIN ... ON` met twee en drie tabellen (C5.4); doelen van gegevensverwerking terugvinden en samenvatten (C1.1, gegevens, informatie en doelen) |
 
 ## Leerdoelen
 
@@ -47,7 +47,7 @@ Woorden: **precieze vraag**, **controle** (een tweede manier om te zien dat het 
 
 Het langste stuk uitleg achter elkaar is slide 7 tot en met 9: 6 minuten, en de klas zegt op slide 9 mee.
 
-> **Loopt de les uit?** Sla controle 2 (slide 11) over en doe bij de begeleide inoefening alleen 2.1 en 2.2. De gewonnen minuten gaan naar de werktijd. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla controle 2 (slide 11) over (`GROUP BY` kent de klas uit C5.3) en doe bij de begeleide inoefening alleen 2.1 en 2.2. De gewonnen minuten gaan naar de werktijd. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -56,7 +56,7 @@ Het langste stuk uitleg achter elkaar is slide 7 tot en met 9: 6 minuten, en de 
 - Goed: D (Biologie). Biologie heeft geen cijfers, dus geen partner en geen rij.
 - Een ander vak: kijkt naar de tabel `vakken` en niet naar de JOIN.
 
-Vraag daarna mondeling (C1.1): "Een bioscoop telt hoeveel kaartjes er vandaag zijn verkocht. Welk doel is dat: bewaren, terugvinden, samenvatten of besturen?" Samenvatten: er wordt geteld. Zegt iemand terugvinden, vraag dan: "Zie je één rij, of een getal over alle rijen?"
+Vraag daarna mondeling (uit C1.1, over doelen van gegevens): "Een bioscoop telt hoeveel kaartjes er vandaag zijn verkocht. Welk doel is dat: bewaren, terugvinden, samenvatten of besturen?" Samenvatten: er wordt geteld. Zegt iemand terugvinden, vraag dan: "Zie je één rij, of een getal over alle rijen?"
 
 Zeg: "Vandaag geen schooldatabase. Een filmhuis, en jullie krijgen de vragen in gewone woorden."
 
@@ -85,13 +85,7 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slide 9, 4 minuten.** "Hoeveel kaartjes zijn er per film verkocht, de meeste bovenaan?" Eén klik per denkstap.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Hoeveel kaartjes: ik tel kaartjes. Dus ik begin bij de tabel kaartjes, met COUNT(*)." |
-| 2 | "Per film: één rij per film. Dus de titel in SELECT en in GROUP BY. Het woord na per is de kolom." |
-| 3 | "De titel staat niet in kaartjes. Kaartjes verwijst naar voorstellingen, voorstellingen naar films. Dus twee keer JOIN, elke keer met een ON-regel." |
-| 4 | "De meeste bovenaan: ORDER BY aantal DESC." |
-| 5 | "Klopt het? Alle aantallen samen moeten 1814 zijn. Dat controleer ik met een tweede query. Pixelpret staat bovenaan met 447, dat zagen we net ook." |
+De zinnen per klik staan in de notities.
 
 Noem de waarden hardop, bijvoorbeeld "kaartjes: 1814 rijen; na de JOIN met voorstellingen nog steeds 1814, want elk kaartje heeft één voorstelling". Haakt iemand af, ga dan terug naar de route op slide 7.
 
@@ -129,7 +123,7 @@ Wat de foute antwoorden betekenen:
 
 Op slide 13 leg je het rubric uit: per vraag 0, 1 of 2 punten voor vraag, query, controle en doel. Het staat achterop het werkblad.
 
-De slide noemt de route: 1.2 of 1.3, dan 2.3, dan 3.1 of 3.2; vwo daarnaast een vraag uit niveau 4. Iedereen werkt alleen, de eerste twee minuten zonder hulp. Wie klaar is, maakt 5.1. Geef geen query, maar geef de vier vragen terug: "Welk woord staat na per?", "Waar staat dat gegeven?", "Hoe weet je dat het klopt?"
+De slide noemt de route: 1.2 of 1.3, dan 2.3, dan 3.1 of 3.2; vwo daarnaast een vraag uit niveau 4. Iedereen werkt alleen, de eerste twee minuten zonder hulp. Wie klaar is, maakt 5.1. Wie vastzit, leest een hint achter op het werkblad. Geef geen query, maar geef de vier vragen terug: "Welk woord staat na per?", "Waar staat dat gegeven?", "Hoe weet je dat het klopt?"
 
 | Vraag | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -142,7 +136,7 @@ De slide noemt de route: 1.2 of 1.3, dan 2.3, dan 3.1 of 3.2; vwo daarnaast een 
 
 Wie bij controle 2 of 3 fout zat, begint met jou aan 1.2. Vraag bij het rondlopen: "Wat is je volgende stap?" en "Hoe controleer je dat?". In 16 minuten halen de meesten twee vragen en het begin van de derde.
 
-**Huiswerk:** havo ongeveer 25 minuten (niveau 3 afmaken, alle vier de onderdelen invullen, alles controleren op de computer), vwo ongeveer 40 minuten (daarbij een vraag uit niveau 4).
+**Huiswerk:** havo ongeveer 25 minuten (niveau 3 afmaken, alle vier de onderdelen invullen, alles controleren op de computer), vwo ongeveer 40 minuten (daarbij een vraag uit niveau 4). Zonder computer schrijft de leerling de query's op papier en controleert ze op school. Opdracht 3b is extra.
 
 ## Afsluiting (exit-ticket)
 
@@ -182,8 +176,7 @@ Na de les: vraag 1 goed … %. Vraag 2: vier tabellen … %, minder … %. Vraag
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met het inleverblad en het rubric achterop.
 - `filmhuis.sql`: de database (SQLite, 5 tabellen, 1946 rijen).
-- `vraag.py`: de versie van C5.2 die `filmhuis.sql` laadt. `schooldb.sql`: de schooldatabase van C5.1, voor de ophaalvraag.
-- Computers met Python 3.8 of nieuwer (of een programma in de browser zoals sqliteonline.com); ze starten tijdens de begeleide inoefening.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Er staan geen Python-foutmeldingen in de les en geen SQLite-meldingen op de slides. Alle queries zijn gecontroleerd met SQLite 3.53.
+- `vraag.py` uit deze lesmap (het laadt `filmhuis.sql`). Zet beide in één map op de computers.
+- Per leerling een computer met Python 3.8 of nieuwer (of sqliteonline.com); start ze tijdens de begeleide inoefening.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Slide 4 en 9 zijn klikanimaties: je kunt terugklikken en naar de slide springen.
