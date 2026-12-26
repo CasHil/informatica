@@ -12,7 +12,7 @@ layout: cover
 Een deur herkent je gezicht. Doe jij mee?
 
 <!--
-Les F3.3. Vorige les: F3.2 (de AVG). Volgende les: F4.1 (de mens als zwakke plek).
+Les F3.3. Vorige les: F3.2 (de AVG). Volgende les: F4.1 (social engineering, hoe oplichters mensen misleiden).
 Klaarleggen: wisbordjes en stiften, werkblad F3.3 (één per leerling), exit-tickets, bord voor staafjes.
 Geen computer nodig.
 -->
