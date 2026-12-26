@@ -67,15 +67,15 @@ const lengte = (d: number) => (d === 1 ? 'half' : 'kwart')
 const zeg = computed(() => {
   switch (stap.value) {
     case 0:
-      return `Dit is notenschrift: ${NOTEN.length} noten. Per noot staat er hoe hoog hij klinkt en hoe lang hij duurt. Er staat niet hoe het klinkt: dat beslist degene die speelt. Klik op Luister om de noten te horen.`
+      return 'Notenschrift: per noot hoe hoog en hoe lang. Klik op Luister.'
     case 1:
-      return 'Speel je deze noten, dan trilt de lucht in een golf. Hoe hoger de toon, hoe sneller de golf op en neer gaat: de laatste noot, een octaaf hoger dan de eerste, trilt twee keer zo snel. De tijd staat hier sterk samengeperst.'
+      return 'De noten maken een golf. Een hogere noot gaat sneller op en neer.'
     case 2:
-      return `Een opname beschrijft geen noten maar meet de golf: elke stip is een sample. De tekening heeft er maar een paar, een echte opname meet ${nl.format(SAMPLES_PER_SEC)} keer per seconde. Voor ${String(totaal).replace('.', ',')} seconden zijn dat ${nl.format(samples)} samples.`
+      return `Elke stip is een sample. Een echte opname meet ${nl.format(SAMPLES_PER_SEC)} keer per seconde.`
     case 3:
-      return 'Beide bewaren iets anders. Het notenschrift bewaart wat er gespeeld moet worden en laat de uitvoering vrij. De opname bewaart precies dit geluid, met alles erop en eraan, maar niet welke noten het zijn.'
+      return 'Allebei bewaren ze iets anders.'
     default:
-      return `Het notenschrift is ${gegevens} gegevens, de opname ${nl.format(opnameBytes)} bytes. Daar staat tegenover dat een opname elk geluid kan bewaren, ook een hond die blaft.`
+      return 'De opname is veel groter dan het notenschrift.'
   }
 })
 
@@ -159,14 +159,14 @@ onBeforeUnmount(stopAlles)
     <div v-if="stap >= 3" class="ng-kaarten">
       <section class="ng-kaart">
         <h4>Notenschrift <span>(een beschrijving)</span></h4>
-        <p><b>Bewaart:</b> welke noten, hoe hoog en hoe lang.</p>
-        <p><b>Kwijt:</b> hoe het klinkt, door wie het gespeeld wordt, hoe zacht of hard.</p>
+        <p><b>Bewaart:</b> welke noten en hoe lang.</p>
+        <p><b>Kwijt:</b> hoe het klinkt en wie speelt.</p>
         <p v-if="stap >= 4" class="ng-grootte">{{ NOTEN.length }} noten × 2 gegevens = <b>{{ gegevens }} gegevens</b></p>
       </section>
       <section class="ng-kaart">
         <h4>Opname <span>(samples)</span></h4>
-        <p><b>Bewaart:</b> precies dit geluid, met klankkleur en alles wat er te horen was.</p>
-        <p><b>Kwijt:</b> welke noten het zijn; je kunt niet zomaar één noot veranderen.</p>
+        <p><b>Bewaart:</b> precies dit geluid.</p>
+        <p><b>Kwijt:</b> welke noten het zijn.</p>
         <p v-if="stap >= 4" class="ng-grootte">{{ String(totaal).replace('.', ',') }} s × {{ nl.format(SAMPLES_PER_SEC) }} × {{ BYTES_PER_SAMPLE }} bytes = <b>{{ nl.format(opnameBytes) }} bytes</b></p>
       </section>
     </div>
@@ -177,7 +177,7 @@ onBeforeUnmount(stopAlles)
 
 <style>
 .ng { margin-top: 4px; }
-.ng-svg { display: block; width: 100%; max-width: 540px; height: auto; }
+.ng-svg { display: block; width: 100%; max-width: 500px; height: auto; }
 svg.ng-svg text.ng-sleutel { font-size: 46px; font-family: serif; }
 svg.ng-svg text.ng-nm { font-size: 13px; font-weight: 700; font-family: inherit; }
 svg.ng-svg text.ng-dur { font-size: 10px; font-family: inherit; }
@@ -187,9 +187,9 @@ svg.ng-svg text.ng-dur { font-size: 10px; font-family: inherit; }
 .ng-kaart { background: #F3EDDD; border-radius: var(--r-sm); padding: 6px 12px 8px; }
 .slidev-layout .ng-kaart h4 { margin: 0; font-size: 18px; font-weight: 800; color: var(--c-forest); }
 .ng-kaart h4 span { font-weight: 500; font-size: 14px; color: var(--c-moss); }
-.slidev-layout .ng-kaart p { font-size: 14px; margin: 3px 0 0; line-height: 1.25; }
+.slidev-layout .ng-kaart p { font-size: 19px; margin: 3px 0 0; line-height: 1.25; }
 .slidev-layout .ng-kaart p.ng-grootte { color: var(--c-moss); font-variant-numeric: tabular-nums; }
-.slidev-layout p.ng-zeg { font-size: 16px; margin: 6px 0 0; line-height: 1.3; min-height: 3.6em; }
+.slidev-layout p.ng-zeg { font-size: 22px; margin: 6px 0 0; line-height: 1.3; min-height: 1.4em; }
 @container dia (max-width: 700px) {
   .ng-svg { max-width: 100%; }
   svg.ng-svg text.ng-nm { font-size: 23px; }

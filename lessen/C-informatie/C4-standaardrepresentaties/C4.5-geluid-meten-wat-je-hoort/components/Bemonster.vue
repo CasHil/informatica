@@ -42,7 +42,7 @@ const lijn = computed(() => metingen.value.map(m => `${x(m.t).toFixed(1)},${y(m.
     <div class="bm-rechts">
       <p class="bm-groot">{{ stap ? metingen.length : '?' }}</p>
       <p class="les-bijschrift">{{ stap ? `metingen, lijst ${naam[stap]}` : 'metingen' }}</p>
-      <p v-if="stap" class="bm-sub">elke {{ stapGrootte[stap] }} {{ stapGrootte[stap] === 1 ? 'stap' : 'stappen' }}</p>
+      <p v-if="stap" class="bm-sub">{{ stapGrootte[stap] === 1 ? 'elke stap' : `elke ${stapGrootte[stap]} stappen` }}</p>
     </div>
   </div>
 </template>

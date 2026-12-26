@@ -53,7 +53,8 @@ const punten = computed(() => (n.value ? Array.from({ length: 33 }, (_, t) => ({
 
 <style>
 .bd { display: flex; gap: 28px; align-items: center; margin-top: 4px; }
-.bd-svg { width: 640px; height: 320px; flex: none; }
+.bd-svg { width: 560px; height: 280px; flex: none; }
+.bd-rechts { white-space: nowrap; }
 .bd-niveau { stroke: var(--c-sage); stroke-width: 2; }
 .bd-echt { fill: none; stroke: var(--c-forest); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
 .bd-echt.is-zacht { stroke: var(--c-sage); }
