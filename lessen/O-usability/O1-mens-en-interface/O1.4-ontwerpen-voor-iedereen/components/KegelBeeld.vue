@@ -27,7 +27,7 @@ const soorten = [
 <template>
   <div class="kg">
     <div class="kg-links">
-      <p class="kg-kop">Drie soorten kegeltjes in je oog</p>
+      <p class="kg-kop">Kegeltjes: cellen in je oog die kleur meten</p>
       <div v-for="s in soorten" :key="s.k" class="kg-soort" :class="{ 'is-weg': stap === 2 && s.k === 'M' }">
         <b class="kg-letter">{{ s.k }}</b>
         <span>{{ s.naam }}<small>{{ s.tip }}</small></span>

@@ -29,7 +29,7 @@ Vul de tabel in. Schrijf bij elk geval één groep en één aanpassing.
 | 5 | donkergroen #3F6A4B op crème #F5EFE0 | 5,42 : 1 | ja / nee | ja / nee |
 | 6 | zonnebloemgeel #F2B705 op wit | 1,82 : 1 | ja / nee | ja / nee |
 
-**b.** Welke rij haalt de grens voor gewone tekst net niet? Leg in één zin uit waarom je dat niet op het oog ziet.
+**b.** Welke rij haalt de grens voor gewone tekst net niet? Op het oog lijkt hij op rij 2. Hoe weet je het toch?
 
 ...............................................................................................
 
@@ -135,7 +135,7 @@ Gelezen op: .....................................................
 
 ...............................................................................................
 
-**d.** Kies een stuk tekst op de website van je school of gemeente. Meet het contrast met een contrastmeter op internet (zoek op "contrast checker"). Haalt het 4,5 : 1?
+**d.** Kies een stuk tekst op de website van je school of gemeente. Klik op een computer in Chrome of Edge met rechts op de tekst en kies Inspecteren. Klik bij `color` op het gekleurde vierkantje. Daar staat de contrastverhouding (Contrast ratio). Haalt die 4,5 : 1?
 
 ...............................................................................................
 
@@ -155,7 +155,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Vraag bij elk geval: wat kan iemand hier niet waarnemen of niet doen?
 - **Opdracht 2, hint 1.** Vergelijk het getal in de rij met de grens boven de kolom.
-- **Opdracht 2, hint 2.** Bij c: de kleur van de letters blijft. Wat kun je dan nog veranderen?
+- **Opdracht 2, hint 2.** Bij c: contrast gaat over twee kleuren. Kijk in de tabel welke twee.
 - **Opdracht 3, hint 1.** Volg de stappen uit het kader van boven naar beneden. Rond pas aan het eind af.
 - **Opdracht 3, hint 2.** Bij c: vergelijk je twee uitkomsten en de twee getallen waarmee je begon.
 - **Opdracht 4, hint 1.** Vraag bij elk probleem: wie merkt hier niets van wat het scherm wil zeggen?

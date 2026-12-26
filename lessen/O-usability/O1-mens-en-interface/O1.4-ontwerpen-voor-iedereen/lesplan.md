@@ -102,7 +102,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 Wat een fout antwoord betekent:
 
-- Moment 1, A, C of D: de leerling zoekt de oplossing nog in de kleur zelf. Het verschil moet via tekst, vorm of plaats komen.
+- Moment 1, A, C of D: de leerling zoekt de oplossing in de kleur zelf. Het verschil moet via tekst, vorm of plaats komen. Een donkerder groen helpt een beetje, maar zegt niet welke stip "vertraagd" is.
 - Moment 2, B: de leerling leest de grens verkeerd; 4,54 mag. C of D: de leerling denkt dat een hoger getal slechter is.
 - Moment 4, A: groter lettertype betekent een grens van 3 : 1, maar 2,85 haalt ook die niet.
 - Moment 5, "horen" bij geval 3: de leerling kijkt naar de lijn, niet naar wie die niet kan zien.
@@ -132,8 +132,8 @@ Wie bij moment 4 of 5 fout had, doet opdracht 2 eerst met jou. Vraag tijdens het
 **Slide 17, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Waarom zijn rood en groen soms niet te onderscheiden? (doel 1)
-2. Wit op grijs haalt 3,54 : 1. Genoeg voor gewone tekst? En voor grote? (doel 2)
-3. Noem een aanpassing voor horen, en wie die nog meer helpt. (doel 3)
+2. Grijze tekst heeft een contrast van 4,2 : 1. Goed voor gewone tekst? En voor grote? (doel 2)
+3. Noem een aanpassing voor bewegen, en wie die ook helpt. (doel 3)
 
 Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 2 goed, begin O2.1 dan met één contrastvraag op het bord.
 
@@ -156,7 +156,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Feller of donkerder maken helpt | Moment 1, A, C of D | Slide 6, klik 2: allebei 70 | Het verschil moet via tekst, vorm of plaats | [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html), criterium 1.4.1 |
+| Een andere kleur is genoeg | Moment 1, A, C of D | Slide 6, klik 2: allebei 70 | Het verschil moet via tekst, vorm of plaats | [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html), criterium 1.4.1 |
 | Contrast is smaak | "Ik kan het best lezen" | Laat op slide 8 eerst kiezen, dan pas de getallen | #767676 haalt het op wit net, op crème niet | [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), criterium 1.4.3 |
 | Grote tekst mag alles | Moment 4, A | Noem op slide 8 beide grenzen | Groot is vanaf ongeveer 24 px, en dan nog 3 : 1 | [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), criterium 1.4.3 en definitie van large scale (text) in WCAG 2.2 |
 | Kleurenblind is zwart-wit zien | "Die ziet alleen grijs" | Laat op slide 3, klik 1 zien dat er kleur blijft | Sommige kleuren worden hetzelfde, niet alle | [National Eye Institute](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness), "What are the types of color vision deficiency?" |
@@ -173,5 +173,6 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
   - Besluit digitale toegankelijkheid overheid (BWBR0040936), https://wetten.overheid.nl/BWBR0040936, en digitoegankelijk.nl. De verplichte norm via EN 301 549 is nog WCAG 2.1 A en AA; EN 301 549 v4.1.1 met WCAG 2.2 is in september 2026 gepubliceerd maar nog niet geharmoniseerd.
   - Richtlijn (EU) 2019/882, https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX%3A32019L0882, ingevoerd met de Implementatiewet toegankelijkheidsvoorschriften producten en diensten (Stb. 2024, 87), sinds 28 juni 2025.
   - Kleurenblindheid bij ongeveer 1 op de 12 mannen en 1 op de 200 vrouwen van Noord-Europese afkomst: Birch (2012), *JOSA A* 29(3), 313–320, https://doi.org/10.1364/JOSAA.29.000313.
+  - Contrast meten in de browser (opdracht 6d): Chrome for Developers, https://developer.chrome.com/docs/devtools/accessibility/contrast, geraadpleegd 26 december 2026.
   - De simulatie op slide 3: Viénot, Brettel en Mollon (1999), *Color Research & Application* 24(4), 243–252, voor deuteranopie in lineaire RGB. Een benadering, geen exacte weergave.
   - "Altijd, een tijdje, nu even": Microsoft Design (2016), *Inclusive 101 Guidebook*, Persona Spectrum, p. 42, https://inclusive.microsoft.design/.

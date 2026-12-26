@@ -109,12 +109,13 @@ clicks: 1
 
 # Wat helpt iemand die rood en groen verwart?
 
-<Keuze :opties="['Feller rood kiezen', 'Tekst of een vorm erbij zetten', 'Het groen donkerder maken', 'De stippen groter maken']" :goed="1" />
+<Keuze :opties="['Feller rood kiezen', 'Tekst of een vorm erbij zetten', 'Rood en groen omwisselen', 'De stippen groter maken']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:13 tot 0:14). Doel 1. Wisbordjes, tegelijk omhoog, en dan pas klik ik.
 Goed: B. Het verschil moet via een ander kanaal komen: tekst ("+8 min"), een vorm (driehoek), een plaats.
-Wie A, C of D kiest: de leerling zoekt de oplossing nog in de kleur zelf. Terug naar slide 6, klik 2: beide lampjes geven dan nog steeds hetzelfde L-signaal.
+Wie A, C of D kiest: de leerling zoekt de oplossing in de kleur zelf. Terug naar slide 6, klik 2.
+Zegt iemand "maak het groen donkerder"? Dat helpt een beetje, want licht en donker zie je nog wel. Maar je weet dan niet welke stip "vertraagd" betekent. Tekst of een vorm zegt het altijd.
 Heeft minder dan 80% het goed, dan laat ik slide 3 klik 3 nog eens zien en vraag ik: "Wat staat er nu bij de kleur?"
 -->
 
@@ -136,7 +137,7 @@ UITLEG stap 2 (0:14 tot 0:18). Eén nieuw idee: contrast is een getal, geen gevo
 Voor de eerste klik: elke leerling schrijft op welke teksten (A tot D) goed te lezen zijn. De klas let op welke teksten het getal haalt; na klik 5 verklaart een leerling (naamstokje) waarom C net goed is. Een projector wast kleuren uit: dat zeg ik erbij.
 Klik 1 tot 4 onthult de verhouding van A tot D. De verhouding is de helderheid van de lichtste kleur gedeeld door die van de donkerste kleur (met 0,05 erbij).
 Klik 5 zet de grens erbij: 4,5 tegen 1 voor gewone tekst, 3 tegen 1 voor grote tekst (vanaf 24 px of 18,7 px vet). Bron: WCAG 2.2, W3C, 2023.
-"C is net goed: 4,54. Maar die kleur op een crèmeachtergrond is 3,96: de achtergrond telt mee."
+"C is net goed: 4,54. Maar die kleur op crème (#F5EFE0) is 3,96: de achtergrond telt mee."
 In Nederland moeten overheidswebsites en -apps aan WCAG voldoen (zie het lesplan voor de bron).
 Nog niet in deze stap: de formule zelf (vwo doet die op het werkblad), contrast van knoppen en pictogrammen (3 tegen 1).
 -->
@@ -172,7 +173,7 @@ clicks: 4
 
 <!--
 UITLEG stap 3 (0:19 tot 0:21). Eén nieuw idee: een beperking is niet alleen van een groep mensen, maar ook van een moment.
-Eerst voorspellen: "Wie van jullie heeft in de afgelopen week één van de vier rechterkolommen meegemaakt?" Handen. De klas let op de kolom "Nu even"; een leerling (naamstokje) verklaart waarom dit ook voor jou geldt.
+Na de laatste klik vraag ik: "Wie heeft deze week iets uit de laatste kolom meegemaakt?" Handen. De klas let op de kolom "Nu even"; een leerling (naamstokje) verklaart waarom dit ook voor jou geldt.
 Bij elke klik hoort één rij. Ik zeg de vier groepen hardop: zien, horen, bewegen, denken. Bij denken: je werkgeheugen is klein (O1.2), bij haast is het nog kleiner.
 Bron voor de indeling (altijd, tijdelijk, situatie): Microsoft Inclusive Design Toolkit, 2016. Bron: Microsoft Design (2016), Inclusive 101 Guidebook, Persona Spectrum, p. 42, https://inclusive.microsoft.design/, geraadpleegd 2026-12-08. Let op: in dat schema staan alleen aanraken, zien, horen en spreken; "denken" voegde Microsoft later toe.
 Nog niet in deze stap: namen van aandoeningen of wat je wel of niet mag zeggen over mensen; houd het bij wat het ontwerp kan doen.
@@ -300,14 +301,14 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij cont
 # Wat neem je mee uit deze les?
 
 1. Waarom zijn rood en groen soms niet te onderscheiden?
-2. Wit op grijs haalt 3,54 : 1. Genoeg voor gewone tekst? En voor grote?
-3. Noem een aanpassing voor horen en wie die ook helpt.
+2. Grijze tekst heeft een contrast van 4,2 : 1. Goed voor gewone tekst? En voor grote?
+3. Noem een aanpassing voor bewegen en wie die ook helpt.
 
 Schrijf op een briefje met je naam.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1 (doel 1) twee kleuren geven bij het L-kegeltje hetzelfde signaal als het M-kegeltje niet werkt; je hebt dan geen verschil meer. 2 (doel 2) voor gewone tekst niet (onder 4,5), voor grote tekst wel (boven 3). 3 (doel 3) ondertitels, helpen wie in een stille of lawaaiige ruimte kijkt.
+Antwoorden: 1 (doel 1) twee kleuren geven bij het L-kegeltje hetzelfde signaal als het M-kegeltje niet werkt; je hebt dan geen verschil meer. 2 (doel 2) voor gewone tekst niet (onder 4,5), voor grote tekst wel (boven 3). 3 (doel 3) bijvoorbeeld een grotere knop; die helpt ook wie in de trein staat of een arm in het gips heeft.
 Na de les noteer ik per antwoord het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende les met nog één contrastvraag op het bord.
 -->
 
