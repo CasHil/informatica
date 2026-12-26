@@ -55,6 +55,7 @@ Zoek het in tweetallen uit: werkblad, opdracht 1.
 <!--
 ONTDEKKEN (0:03 tot 0:08). Tweetallen, 5 minuten, op papier. Op het werkblad staan ook de tabellen leerlingen en vakken.
 Opdracht: schrijf bij elk van de vier cijfers de voornaam en de naam van het vak. Ik zeg niets over JOIN.
+Klaar? Schrijf bij c je zoekstappen zo op dat een computer ze kan volgen.
 Loop rond en kijk hoe leerlingen zoeken: ze zetten hun vinger op leerling_id en zoeken dat getal in de andere tabel. Dat is precies wat ik straks wil laten zien.
 Vragen die helpen: "Waar zoek je Daan?" "Hoe weet je dat het Daan is?" "Waarom staat Ravi twee keer in je antwoord?"
 Verwacht: Daan Wiskunde, Milan Wiskunde, Ravi Engels, Ravi Informatica.
@@ -221,6 +222,7 @@ CONTROLE 3 (0:23 tot 0:26). Doel 3. Eerst voorspellen: veel leerlingen zeggen 8.
 Goed: A (7). Fenna heeft nog geen cijfers. Er is geen cijfers-rij met leerling_id 8, dus er is geen paar, en dus geen resultaatrij.
 Wie B kiest, ziet de leerlingentabel en negeert de JOIN. Wie C kiest, telt alle cijfers. Wie D kiest, telt de vakken.
 Vraag na de klik: "Waar is Fenna gebleven?" en laat een leerling het zeggen in eigen woorden.
+Vraag daarna: "Er komt een tweede Sam bij, met één cijfer. Hoeveel rijen met Sam zie je dan?" Eén, met 5: de database telt beide Sams bij elkaar. Een voornaam is geen primaire sleutel (C5.1). Hier gaat het goed, omdat elke voornaam één keer voorkomt.
 Dit is een verrassing, geen fout: een JOIN houdt alleen rijen met een partner. Slide 12 zegt het.
 -->
 
@@ -252,7 +254,7 @@ GROUP BY leerlingen.voornaam;
 Fenna krijgt 0. Met `COUNT(*)` kreeg ze 1.
 
 <!--
-UITLEG stap 3, vwo (0:26 tot 0:29). Havo kijkt mee en gaat met opdracht 2 en 3 verder; LEFT JOIN is geen havostof.
+UITLEG stap 3, vwo (0:26 tot 0:29). Havo kijkt mee. LEFT JOIN is geen havostof. In een havoklas sla je deze slide over.
 Bij aankomst (alles): "Dit is dezelfde telling als op slide 11, maar met LEFT JOIN."
 Klik 1 (regel 2 tot 4): "LEFT JOIN: alle rijen van de tabel links (leerlingen), ook zonder partner. De rij zonder partner krijgt lege waarden voor de kolommen van cijfers."
 Klik 2 (regel 1): "Daarom tel ik cijfers.cijfer_id: die is leeg bij Fenna, en COUNT van een kolom telt lege waarden niet. COUNT(*) telt de rij zelf, en dan krijgt Fenna 1."

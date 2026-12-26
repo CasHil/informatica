@@ -47,7 +47,7 @@ WHERE cijfers.cijfer < 5.5;
 
 ........................................................................................................
 
-Het patroon is steeds hetzelfde: `FROM` met de tabel waar je begint, dan per extra tabel een `JOIN ... ON`.
+Het patroon is steeds hetzelfde: `FROM` met de tabel waar je begint, dan per extra tabel een `JOIN ... ON`. Na `ON` staat welke rijen bij elkaar horen: die met dezelfde sleutel. Voor de punt staat de tabel, want een kolom als `leerling_id` staat in twee tabellen.
 
 **a.** Welke cijfers heeft Noor? Maak de query af, met de naam van het vak en het cijfer.
 
@@ -105,7 +105,7 @@ Hoeveel rijen: ........
 
 ........................................................................................................
 
-**d.** Je typt `SELECT leerling_id, cijfers.cijfer FROM cijfers JOIN leerlingen ON cijfers.leerling_id = leerlingen.leerling_id` en krijgt de melding `ambiguous column name: leerling_id`. Leg uit wat dat betekent.
+**d.** Je typt `SELECT leerling_id, leerlingen.voornaam, cijfers.cijfer FROM cijfers JOIN leerlingen ON cijfers.leerling_id = leerlingen.leerling_id` en krijgt de melding `ambiguous column name: leerling_id`. Leg uit wat dat betekent. (`ambiguous` is Engels voor: kan meer dan één ding betekenen.)
 
 ........................................................................................................
 
@@ -159,9 +159,13 @@ GROUP BY leerlingen.voornaam;
 
 ........................................................................................................
 
+**e.** (extra) Er komt een tweede Sam op school. Dan klopt het voorbeeld niet meer. Welke kolom zet je er in `GROUP BY` bij?
+
+........................................................................................................
+
 ## Opdracht 6: controleer op de computer
 
-Zet `schooldb.sql` en `vraag.py` in één map en start `python3 vraag.py`, zoals in de vorige lessen. Of plak `schooldb.sql` in het programma in de browser. Een query over meer regels mag: `vraag.py` wacht tot de puntkomma.
+Zet `schooldb.sql` en `vraag.py` in één map. Open `vraag.py` en start het programma. Typ je zoekopdracht achter `sql>` en eindig met een puntkomma. Druk op Enter. Of plak `schooldb.sql` in het programma in de browser. Een query over meer regels mag: `vraag.py` wacht tot de puntkomma.
 
 Je kunt het ook zelf in Python doen:
 

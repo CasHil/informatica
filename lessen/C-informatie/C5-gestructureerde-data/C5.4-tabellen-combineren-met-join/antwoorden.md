@@ -204,6 +204,8 @@ WHERE cijfers.cijfer_id IS NULL;
 
 2 rijen. Zet je `cijfers.vak_id = 1` in `WHERE` in plaats van in `ON`, dan krijg je geen enkele rij: `WHERE` filtert de rijen nadat de JOIN klaar is, en een rij zonder partner heeft geen `vak_id`. Verder dan dit gaat de les niet; daarom staat de tip in de opdracht.
 
+**e.** (I) `GROUP BY leerlingen.leerling_id, leerlingen.voornaam`. Dan krijgt elke Sam een eigen rij.
+
 ## Opdracht 6
 
 **a.** (T1) Controle van de aantallen: 2a 4 rijen, 2b 8, 2c 3, 3a 3, 3b 32, 4a 3, 4c 6, 4d 3, 5a 4, 5d 2.
