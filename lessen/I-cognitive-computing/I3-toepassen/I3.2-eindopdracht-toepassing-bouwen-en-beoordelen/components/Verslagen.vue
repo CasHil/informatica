@@ -9,10 +9,10 @@ import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const rijen = [
-  { naam: 'Eerlijke test', a: 'Score: 98%.', b: 'Score: 98% op mijn tekeningen (trainingsdata), 71% op die van een ander tweetal (testdata).' },
-  { naam: 'Fouten verklaard', a: 'Het model herkent letters.', b: 'Het ziet een T in een L die in het midden staat: daar had het nooit een voorbeeld van.' },
+  { naam: 'Eerlijke test', a: 'Score: 98%.', b: 'Score: 98% op onze tekeningen (trainingsdata), 71% op die van een ander tweetal (testdata).' },
+  { naam: 'Fouten verklaard', a: 'Het model herkent letters.', b: 'Een L in het midden noemt het een T. Zo’n L had het nooit gezien.' },
   { naam: 'Data genoemd', a: 'Ik heb het model getraind.', b: 'Veertien tekeningen, alle door ons tweetal gemaakt, geen enkele schuin of dik.' },
-  { naam: 'Grens benoemd', a: 'Het werkt altijd.', b: 'Bij twijfel zegt het programma: weet ik niet. Dan kijkt een mens.' },
+  { naam: 'Grens benoemd', a: 'Het werkt altijd.', b: 'Bij twijfel zegt het programma: weet ik niet zeker. Dan kijkt een mens.' },
 ]
 const { $clicks } = useSlideContext()
 const stand = computed(() => Math.max(0, Math.min(rijen.length, $clicks.value ?? 0)))
