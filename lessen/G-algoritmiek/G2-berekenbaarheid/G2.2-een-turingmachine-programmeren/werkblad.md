@@ -12,7 +12,7 @@ Werk met je buur. De een is de band en houdt dit blad vast. De ander is de kop e
 - Dan zegt de kop "schrijf … en ga naar links" (of rechts), of "stop".
 - De kop begint op het meest linkse cijfer.
 
-Ronde 1: maak van 1011 het getal 1100.
+Ronde 1: maak van 1011 het getal 1100. Reken eerst op papier: 1011 + 1 = 1100. Zet een streep onder de cijfers die veranderen.
 
 | _ | _ | 1 | 0 | 1 | 1 | _ | _ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Ronde 2: wissel van rol en maak van 111 het getal 1000.
 
 **a.** Wat moest je als kop onthouden terwijl je bezig was? Schrijf het op in één zin: ........................................
 
-**b.** Je plan voor ronde 1 had twee fasen. Schrijf ze op: ........................ en ........................
+**b.** Uit welke stukken bestond je plan voor ronde 1? Schrijf ze op: ................................................
 
 ## Opdracht 2: even of oneven aantal enen?
 
@@ -136,7 +136,7 @@ Een getal heeft n cijfers en eindigt op k enen achter elkaar. 1011 heeft n = 4 e
 | 1110 | | | |
 | 1111 | | | |
 
-**b.** Controleer of stappen = n + k + 2 klopt voor je tabel. Schrijf ja of nee: ........
+**b.** Vind een formule voor het aantal stappen, met n en k. Controleer hem met je tabel: ........................
 
 **c.** Bij welke invoer met n cijfers kost plus één de meeste stappen? Schrijf de invoer en het aantal stappen op.
 
@@ -174,13 +174,13 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Als kop: waar moet je eerst heen voordat je kunt optellen?
 - **Opdracht 1, hint 2.** Zeg steeds "schrijf wat er stond, ga naar rechts", tot de band "leeg" zegt.
 - **Opdracht 2, hint 1.** Wat moet de machine na elk vakje onthouden? Kijk naar de namen van de toestanden.
-- **Opdracht 2, hint 2.** Een 0 verandert niets aan even of oneven. Dus `oneven 0` blijft `oneven`.
+- **Opdracht 2, hint 2.** Verandert een 0 iets aan even of oneven? Kies daarna de nieuwe toestand.
 - **Opdracht 3, hint 1.** Zoek in de tabel van plus één de rij met jouw toestand en jouw symbool.
 - **Opdracht 3, hint 2.** Stap 1 is: q0, 1, 1, →, q0, 1101.
 - **Opdracht 4, hint 1.** Bij a: wat gebeurt er met de overdracht als er geen 0 in het getal staat?
 - **Opdracht 4, hint 2.** Bij c: na drie stappen staat de kop op het eerste lege vakje. Tel verder.
 - **Opdracht 5, hint 1.** Wat moet de kop doen tot hij het lege vakje vindt? En wat doet hij daar?
-- **Opdracht 5, hint 2.** Bij c: bij een 0 schrijf je 1 en bij een 1 schrijf je 0. Loop daarna door.
+- **Opdracht 5, hint 2.** Bij c: wat schrijft de machine bij elk cijfer, en waar gaat de kop daarna heen?
 - **Opdracht 6, hint 1.** Tel apart: de stappen naar rechts, de stap op het lege vakje en de weg terug.
 - **Opdracht 7, hint 1.** Kijk naar q1 van plus één. Wat is er bij aftrekken andersom?
 - **Opdracht 7, hint 2.** Bij d: 2 optellen begint bij het één na laatste cijfer. Sla het laatste over.

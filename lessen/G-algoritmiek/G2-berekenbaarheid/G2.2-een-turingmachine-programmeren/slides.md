@@ -242,15 +242,15 @@ const regels = ['q0 0 0 → q0', 'q0 1 1 → q0', 'q0 _ _ ← q1', 'q1 1 0 ← q
 
 <Turingmachine tabel :regels="regels" />
 
-<Keuze :opties="['1011', '100', '10', '111']" :goed="3" />
+<Keuze :opties="['1011', '100', '10', '11']" :goed="3" />
 
 <!--
 CONTROLE 5 (0:22 tot 0:24). Doel 3. De regel voor (q1, leeg) ontbreekt in deze tabel. Welke invoer laat de machine vastlopen?
-Goed is D (111): alleen als álle cijfers 1 zijn komt q1 bij een leeg vakje. Bij 1011, 100 en 10 stopt de overdracht eerder.
+Goed is D (11): alleen als álle cijfers 1 zijn komt q1 bij een leeg vakje. Bij 1011, 100 en 10 stopt de overdracht eerder.
 Wie een andere keuze maakt, test een gewoon geval. Ik zeg: "Drie goede tests zeggen niets over de rand. Eén test op de rand wel."
 Ik noem ook welke soorten tests dit zijn: gewoon geval (1011), randgeval (111, een lege band). Dezelfde woorden als bij D2.3.
 Daarna zeg ik: "Een machine zonder regel voor wat hij tegenkomt, loopt vast. Dat is een fout in het ontwerp, geen stoppen."
-Heeft minder dan 80% het goed, dan voer ik deze tabel met de hand uit op 111 tot hij vastloopt.
+Heeft minder dan 80% het goed, dan voer ik deze tabel met de hand uit op 11 tot hij vastloopt.
 -->
 
 ---
@@ -266,17 +266,17 @@ const start = ['even 0 0 → even', 'even 1 1 → oneven']
 <Turingmachine modus="zelf" bewerkbaar band="1101" begin="even" :regels="start" :venster="11" :invoer-regels="4" />
 
 <!--
-BEGELEIDE INOEFENING (0:24 tot 0:30). Deel nu de rest van het werkblad uit. Werkblad opdracht 2. Ik doe de eerste twee regels, de klas doet de rest: ik typ wat ze zeggen.
+BEGELEIDE INOEFENING (0:24 tot 0:30). Deel nu de rest van het werkblad uit. Werkblad opdracht 2. De eerste twee regels staan er al, de klas doet de rest: ik typ wat ze zeggen.
 Taak: de machine telt de enen op de band. Is het aantal even, schrijf E achter de rij; is het oneven, schrijf N (van niet even). Beginnen in toestand even, kop op het eerste symbool.
 Toestanden hebben namen die zeggen wat ze onthouden: even en oneven. Ik zeg: "Net als bij de automaten in B3: de toestand onthoudt het enige wat nodig is."
-Ik heb twee regels getypt. Ik druk op Stap: op 1101 leest even een 1 (naar oneven), dan leest oneven de volgende 1 en daar is geen regel voor: de machine loopt vast na één stap. Dan vraag ik: "Waar loopt hij vast? Welke regel mist?"
+De eerste twee regels staan er al. Ik druk op Stap: op 1101 leest even een 1 (naar oneven), dan leest oneven de volgende 1 en daar is geen regel voor: de machine loopt vast na één stap. Dan vraag ik: "Waar loopt hij vast? Welke regel mist?"
 De klas dicteert, in deze volgorde:
   oneven 0 0 → oneven
   oneven 1 1 → even
   even _ E ← stop
   oneven _ N ← stop
 Daarna Speel af op 1101 (drie enen: N). Ik gebruik hier niet 1001: dat is de vraag van controle 6. Ik begin opnieuw met de knop Opnieuw.
-Jij doet (2 minuten): iedereen vult op het werkblad opdracht 2a aan en schrijft voor 1001 op het wisbordje wat de machine schrijft; dat is controle 6 op de volgende slide. Ik doe de eerste twee regels (2 minuten), de klas dicteert de rest (2 minuten).
+Jij doet (2 minuten): iedereen vult op het werkblad opdracht 2a aan en schrijft voor 1001 op het wisbordje wat de machine schrijft; dat is controle 6 op de volgende slide. Ik laat de eerste twee regels zien (2 minuten), de klas dicteert de rest (2 minuten).
 Ik controleer: elke toestand heeft nu drie regels (0, 1, leeg). Zes regels: de tabel is compleet.
 -->
 
