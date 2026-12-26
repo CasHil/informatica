@@ -48,7 +48,7 @@ Bij n = 7 is 202 groter dan 196, bij n = 8 en n = 9 niet. Daarna blijft het zo: 
 
 **d.** (I) Nee: n² / n = n wordt willekeurig groot, dus geen vaste c werkt.
 
-**e.** (I) O is een bovengrens, en log n ≤ n, dus O(n) klopt ook. Maar O(log n) is de kleinste klasse die past, en zegt dus het meest over de echte groei.
+**e.** (I) O(log n) zegt dat het aantal stappen hoogstens met log n meegroeit: n verdubbelen geeft maar één stap erbij. O(n) laat ook toe dat het werk met n meegroeit. O(log n) is de scherpste grens en zegt dus het meest.
 
 ## Opdracht 5
 

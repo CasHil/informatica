@@ -24,9 +24,11 @@ Naam: ............................................  Klas: ..............
 
 **a.** Vul in hoe lang het duurt. Kies een eenheid die past: microseconde, milliseconde, seconde, minuut of jaar.
 
+1 microseconde is een miljoenste seconde, 1 milliseconde een duizendste. Een jaar is ongeveer 32 miljoen seconden. Voorbeeld: 400 stappen : 1 000 000 000 per seconde = 0,000 000 4 seconde = 0,4 microseconde.
+
 | n | n² stappen | tijd | 2ⁿ stappen | tijd |
 | --- | --- | --- | --- | --- |
-| 20 | 400 | | 1 048 576 | |
+| 20 | 400 | 0,4 microseconde | 1 048 576 | |
 | 40 | 1600 | | 1 099 511 627 776 | |
 | 60 | 3600 | | 1,15 · 10¹⁸ | |
 
@@ -87,7 +89,7 @@ Naam: ............................................  Klas: ..............
 
 ............................................................................
 
-**e.** Binair zoeken is ook O(n). Waarom zeggen we toch O(log n), de klasse van binair zoeken (log n: hoe vaak je n kunt halveren)?
+**e.** Binair zoeken is O(log n): log n is hoe vaak je n kunt halveren. Dan is het ook O(n), want O betekent "hoogstens". Wat vertelt O(log n) je dat O(n) niet vertelt?
 
 ............................................................................
 
@@ -105,7 +107,7 @@ Bij kleine n is n¹⁰ veel groter dan 2ⁿ. Bij n = 10 is het 10¹⁰ tegen 102
 
 ## Opdracht 6: cadeaus kiezen
 
-Je hebt n cadeaus en wilt alle combinaties bekijken die in je budget passen. Elk cadeau zit er wel of niet bij.
+Je hebt n cadeaus. Je bekijkt elke combinatie van cadeaus om te zien of die binnen je budget past. Elk cadeau zit er wel of niet bij.
 
 **a.** Schrijf op hoeveel combinaties er zijn bij n = 10, 20, 30 en 40.
 

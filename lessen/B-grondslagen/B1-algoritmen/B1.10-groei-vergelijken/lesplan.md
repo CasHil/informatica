@@ -105,7 +105,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | 2ⁿ: n = 40 kost 18 minuten. Hoe lang n = 42? | A (73 minuten) | 1 | Slide 7, klik 1 en 2 |
-| 1b | 8 | Is n¹⁰ exponentieel? (ja of nee) | Nee | 1 | Herhaal: exponentieel is 2ⁿ, waar n in de macht staat; bij n¹⁰ staat n onderaan |
+| 1b | 8 | Is n¹⁰ exponentieel? (ja of nee) | Nee | 1 | Herhaal: exponentieel is 2ⁿ, waar n in de macht staat; bij n¹⁰ is n het grondtal en 10 de macht |
 | 2 | 10 | Welk algoritme groeit bij grote n het snelst? | B (2ⁿ) | 2 | Slide 9, klik 4: wat gebeurt er na n = 10? |
 | 2b | 10 | Is 2ⁿ polynomiaal? (ja of nee) | Nee | 2 | Herhaal: polynomiaal is een macht van n; bij 2ⁿ staat n in de macht |
 | 3 | 12 | 5n³ + 40n² + 100: welke O-notatie? | D (O(n³)) | 2 | Slide 11, klik 4 |
@@ -139,9 +139,9 @@ De slide noemt twee routes: basis en verdieping. De eerste twee minuten werkt ie
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
 | 2 | Wachttijden bij n² en 2ⁿ; een snellere computer | a en b in de les, c en d thuis | niet |
-| 3 | Schrijf in O-notatie | in de les | a in de les |
+| 3 | Schrijf in O-notatie | in de les | laatste twee rijen van a in de les |
 | 4 | Wat O precies zegt: c en n₀ | niet | a en b in de les, c tot en met e thuis |
-| 5 | n¹⁰ tegenover 2ⁿ | niet | a beginnen in de les, b thuis |
+| 5 | n¹⁰ tegenover 2ⁿ | niet | in de les, wat niet af is thuis |
 | 6 | Cadeaus kiezen: 2ⁿ combinaties | thuis | thuis |
 | 7 | Python: `rugzak.py` | extra | extra |
 
@@ -153,7 +153,7 @@ Huiswerk: basis ongeveer 15 minuten, verdieping ongeveer 20 minuten. Alleen opdr
 
 1. Een computer van 1000 keer zo snel: wat levert dat op bij 2ⁿ en bij n²? (doel 1; ongeveer 10 erbij, en n wordt ongeveer 32 keer zo groot)
 2. Zet n², 2ⁿ, n en n³ op volgorde van groei. Schrijf 7n³ + 100n in O-notatie. (doel 2; n, n², n³, 2ⁿ; O(n³))
-3. Wat zegt "is O(n²)"? Waarom wint O(n) niet bij elke n? (doel 3; vanaf een zekere n hoogstens een vaste factor keer n²; bij kleine n kan n² minder zijn, zoals n² tegen 100n bij n < 100)
+3. Wat betekent: dit algoritme is O(n²)? Waarom wint O(n) niet bij elke n? (doel 3; vanaf een zekere n hoogstens een vaste factor keer n²; bij kleine n kan n² minder zijn, zoals n² tegen 100n bij n < 100)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %, "O(n) wint altijd" … %. Wie schrijft dat O(n) altijd wint, ziet niet dat O alleen over grote n gaat. Is een vraag onder de 80%, begin B2.1 dan met één wisbordvraag van dat soort.
 

@@ -128,7 +128,7 @@ Het algoritme doet 2ⁿ stappen.
 CONTROLE 1 en 1b (0:15 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog.
 Goed is A: twee erbij is 2 × 2 = 4 keer zoveel: 18,3 × 4 = 73 minuten.
 Wie B kiest, telt 2 minuten erbij (lineair denken). Wie C kiest, verdubbelt één keer. Wie D kiest, verdubbelt drie keer in plaats van twee keer.
-CONTROLE 1b (wisbordje): "Is n¹⁰ exponentieel? Ja of nee." Goed: nee, bij 2ⁿ staat n in de macht, bij n¹⁰ staat n onderaan.
+CONTROLE 1b (wisbordje): "Is n¹⁰ exponentieel? Ja of nee." Goed: nee, bij 2ⁿ staat n in de macht, bij n¹⁰ is n het grondtal en 10 de macht.
 Heeft minder dan 80% het goed, ga dan terug naar slide 7, klik 1 en 2: één erbij is twee keer zoveel.
 -->
 
@@ -217,7 +217,7 @@ Reken 3n² + 5n + 20 uit en vergelijk met 4n².
 
 <div v-click="4" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Vaste factor c = 4, grens n₀ = 8: vanaf n₀ hoogstens c · n² stappen.
+c = 4 en n₀ = 8: vanaf n₀ hoogstens c · n² stappen.
 
 </div>
 
@@ -278,13 +278,13 @@ Heeft minder dan 80% het goed, ga dan terug naar slide 7 en laat de rij 30, 31, 
 # Nu jij: werk alleen verder op het werkblad
 
 - Basis: opdracht 2a, 2b en 3
-- Verdieping: opdracht 3a, 4a, 4b, 5a
+- Verdieping: 4a, 4b, 5 en de laatste twee rijen van 3a
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 6. Thuis basis: 2c, 2d en 6. Thuis verdieping: 4c–4e, 5b en 6.
+Klaar? Maak opdracht 6. Thuis basis: 2c, 2d en 6. Thuis verdieping: 4c–4e, de rest van 5 en 6.
 
 </div>
 
@@ -294,7 +294,7 @@ Klaar? Maak opdracht 6. Thuis basis: 2c, 2d en 6. Thuis verdieping: 4c–4e, 5b 
 ZELFSTANDIG WERKEN (0:37 tot 0:45). Ik begin pas als controle 3, 4 en 5 goed gingen. De klas werkt op papier en een rekenmachine mag.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 2a (basis) of 3a (verdieping). Ik loop eerst langs de leerlingen die bij controle 4 antwoord B of C kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Huiswerk basis: de rest van opdracht 2 en 3 en opdracht 6 (ongeveer 15 minuten). Verdieping: opdracht 4c tot en met 4e, 5b en 6 (ongeveer 20 minuten). Opdracht 7 is extra en heeft een computer nodig.
+Huiswerk basis: de rest van opdracht 2 en 3 en opdracht 6 (ongeveer 15 minuten). Verdieping: opdracht 4c tot en met 4e, de rest van 5 en 6 (ongeveer 20 minuten). Opdracht 7 is extra en heeft een computer nodig.
 -->
 
 ---
@@ -303,7 +303,7 @@ Huiswerk basis: de rest van opdracht 2 en 3 en opdracht 6 (ongeveer 15 minuten).
 
 1. Een computer wordt 1000 keer zo snel. Wat levert dat op bij 2ⁿ en bij n²?
 2. Zet n², 2ⁿ, n en n³ op volgorde van groei. Schrijf 7n³ + 100n in O-notatie.
-3. Wat zegt "is O(n²)"? Waarom wint O(n) niet bij elke n?
+3. Wat betekent: dit algoritme is O(n²)? Waarom wint O(n) niet bij elke n?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
