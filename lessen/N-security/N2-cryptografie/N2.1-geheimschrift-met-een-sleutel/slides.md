@@ -12,7 +12,7 @@ layout: cover
 Miljoenen jaren proberen. Dan is het toch veilig?
 
 <!--
-Les N2.1. Vorige les: N1.5 (een risicoanalyse maken). Volgende les: N2.2 (geheimschrift met twee sleutels).
+Les N2.1. Vorige les: N1.5 (een risicoanalyse maken). Volgende les: N2.2 (versleutelen met twee sleutels).
 Ik leg klaar: wisbordjes en stiften, werkblad N2.1 (één per leerling), een briefje per leerling voor het exit-ticket.
 Het werkblad deel ik uit op slide 5, na de eerste minuut.
 -->
