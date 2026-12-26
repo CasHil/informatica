@@ -3,7 +3,7 @@
     "component": "InvoegSpoor",
     "slug": "sorteren-door-invoegen",
     "titel": "Sorteren door invoegen",
-    "intro": "Elke staaf is een kaart: hoe groter het getal, hoe hoger de staaf. Elke ronde pakt insertion sort de volgende kaart en wisselt hem met zijn buur links, zolang die groter is. Ga met **Volgende** door de stappen en houd de tellers in de gaten.",
+    "intro": "Hoe sorteer je kaarten die je één voor één krijgt? Elke staaf is een kaart. Klik op **Start**, daarna op **Volgende**, en kijk naar de tellers.",
     "begrippen": [
       {
         "term": "Vergelijking",
@@ -25,7 +25,7 @@
     "opdrachten": [
       {
         "vraag": "Loop het voorbeeld door. Hoeveel wissels kost de kaart **1**, en waarom stopt hij pas helemaal vooraan?",
-        "antwoord": "Drie wissels: langs de 8, de 5 en de 3. Alle drie zijn groter dan 1, dus hij zakt door tot hij vooraan staat."
+        "antwoord": "Drie wissels: langs de 8, de 5 en de 3. Alle drie zijn groter dan 1, dus hij schuift door tot hij vooraan staat."
       },
       {
         "vraag": "Hoeveel vergelijkingen en wissels kost het hele voorbeeld?",
@@ -37,17 +37,17 @@
       },
       {
         "vraag": "Maak de rij precies omgekeerd: 5, 4, 3, 2, 1. Wat zijn nu de tellers?",
-        "antwoord": "10 vergelijkingen en 10 wissels. Elke kaart moet helemaal naar voren zakken. Dit is het ergste geval."
+        "antwoord": "10 vergelijkingen en 10 wissels. Elke kaart moet helemaal naar voren schuiven. Dit is het ergste geval."
       }
     ],
-    "kern": "Insertion sort pakt steeds de volgende kaart en laat hem naar links zakken tot hij goed ligt. Hoe meer de rij al op volgorde staat, hoe minder werk dat is."
+    "kern": "Insertion sort pakt steeds de volgende kaart en schuift hem naar links tot hij goed ligt. Hoe meer de rij al op volgorde staat, hoe minder werk dat is."
   },
   {
     "component": "Wedstrijd",
     "dia": 8,
     "slug": "een-rij-die-al-gesorteerd-is",
     "titel": "Een rij die al gesorteerd is",
-    "intro": "Twee algoritmen sorteren dezelfde rij, 1 tot en met 8, die al op volgorde staat. Eén klik is één ronde voor allebei. Klik op **Volgende** en kijk wie het meeste werk doet.",
+    "intro": "Wie werkt het hardst als alles al goed staat? Twee algoritmen sorteren de rij 1 tot en met 8. Klik op **Start** en daarna op **Volgende**: één klik is één ronde.",
     "begrippen": [
       {
         "term": "Selection sort",
@@ -55,7 +55,7 @@
       },
       {
         "term": "Insertion sort",
-        "uitleg": "Pakt elke ronde de volgende kaart en laat hem naar links zakken tot de buur links kleiner is."
+        "uitleg": "Pakt elke ronde de volgende kaart en schuift hem naar links tot de buur links kleiner is."
       },
       {
         "term": "Vergelijking en wissel",
@@ -101,7 +101,7 @@
     "dia": 9,
     "slug": "een-rij-die-omgekeerd-staat",
     "titel": "Een rij die omgekeerd staat",
-    "intro": "Nu krijgen beide algoritmen een rij die precies omgekeerd staat: van 8 naar 1. Eén klik is één ronde voor allebei. Klik op **Volgende** en vergelijk met de gesorteerde rij.",
+    "intro": "Wie wint als de rij precies omgekeerd staat? Twee algoritmen sorteren de rij van 8 naar 1. Klik op **Start** en daarna op **Volgende**: één klik is één ronde.",
     "begrippen": [
       {
         "term": "Selection sort",
@@ -109,7 +109,7 @@
       },
       {
         "term": "Insertion sort",
-        "uitleg": "Pakt elke ronde de volgende kaart en laat hem naar links zakken tot de buur links kleiner is."
+        "uitleg": "Pakt elke ronde de volgende kaart en schuift hem naar links tot de buur links kleiner is."
       },
       {
         "term": "Vergelijking en wissel",
@@ -145,7 +145,7 @@
       },
       {
         "vraag": "Bij een gesorteerde rij doet insertion sort 7 vergelijkingen, hier 28. Waar komt dat verschil vandaan?",
-        "antwoord": "Bij een gesorteerde rij blijft elke kaart na één vergelijking liggen. Bij een omgekeerde rij zakt elke kaart helemaal naar voren, en elke stap is een vergelijking en een wissel."
+        "antwoord": "Bij een gesorteerde rij blijft elke kaart na één vergelijking liggen. Bij een omgekeerde rij schuift elke kaart helemaal naar voren, en elke stap is een vergelijking en een wissel."
       }
     ],
     "kern": "Bij een omgekeerde rij doen de twee algoritmen evenveel vergelijkingen, maar insertion sort wisselt veel vaker. Het ergste geval van insertion sort is een omgekeerde rij."
@@ -155,7 +155,7 @@
     "slug": "beste-en-slechtste-geval",
     "titel": "Beste en ergste geval",
     "stappen": 4,
-    "intro": "Insertion sort sorteert drie rijen van acht getallen: gesorteerd, door elkaar en omgekeerd. Onder elke rij laat een balk zien hoeveel vergelijkingen het kost. Ga met **Volgende** langs de drie rijen.",
+    "intro": "Kost elke rij van acht getallen evenveel werk? Insertion sort sorteert drie verschillende rijen. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Insertion sort",
