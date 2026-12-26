@@ -45,7 +45,7 @@ De doelen staan pas op slide 8. De klas vindt het patroon eerst zelf bij het kra
 | 0:15 | 2 | Uitleg stap 1 | 9 | Balken: husselen verplaatst, maar de hoogtes blijven | Voorspelt, kijkt |
 | 0:17 | 1 | Controle van begrip | 10 | Wisbordvraag (controle 2) | Schrijft, steekt op |
 | 0:18 | 5 | Voordoen en uitleg stap 2 | 11 | Het sleutelwoord BED, een klik per denkstap | Voorspelt, zegt de schuif mee |
-| 0:23 | 2 | Uitleg stap 2, het effect | 12 | Balken: de piek verdwijnt, eerlijk over de zwakte | Voorspelt, kijkt |
+| 0:23 | 2 | Uitleg stap 2, het effect | 12 | Balken: veel vlakker, eerlijk over de zwakte | Voorspelt, kijkt |
 | 0:25 | 1 | Controle van begrip | 13 | Wisbordvraag (controle 3) | Schrijft, steekt op |
 | 0:26 | 3 | Uitleg stap 3 | 14 | Hetzelfde patroon in een plaatje | Voorspelt, noemt het idee van de klik |
 | 0:29 | 1 | Controle van begrip | 15 | Wisbordvraag (controle 4) | Schrijft, steekt op |
@@ -91,7 +91,7 @@ Laat bij elke demo (slide 4, 6, 9, 11, 12 en 14) eerst voorspellen, zeg waar de 
 
 **Slide 11, 5 minuten.** Vraag bij klik 0: "Hoe kan ik E elke keer een andere letter geven?" Neem twee antwoorden. De zinnen per klik staan in de notities.
 
-**Slide 12, 2 minuten.** Vraag eerst: "Wat gebeurt er met de hoogste balk als elke E een andere letter wordt?" Na de klik: "Dezelfde 417 letters, sleutelwoord HERFST. De hoogste balk is weg, hoogstens 32." Zeg ook: "Dit is nog niet veilig. Elke zesde letter heeft dezelfde schuif, dus het zijn zes Caesar-codes door elkaar. Het gaat om het idee: laat de uitkomst van de plek afhangen."
+**Slide 12, 2 minuten.** Vraag eerst: "Wat gebeurt er met de hoogste balk als elke E een andere letter wordt?" Na de klik: "Dezelfde 417 letters, sleutelwoord HERFST. De hoogste balk is nu 32 in plaats van 90." Zeg ook: "Dit is nog niet veilig. Elke zesde letter heeft dezelfde schuif, dus het zijn zes Caesar-codes door elkaar. Het gaat om het idee: laat de uitkomst van de plek afhangen."
 
 **Slide 14, 3 minuten.** Vraag bij klik 0: "Ik vervang elke kleur door steeds dezelfde andere kleur. Wat zie je?" Klik 1 laat het huis nog zien, klik 2 schuift per plek en de vorm is weg. Moderne versleuteling doet dit ook; alleen de modus ECB niet, en daarmee blijft de vorm van een foto zichtbaar. Zeg: "Daarom kies je geteste versleuteling en bedenk je geen eigen geheimschrift."
 
@@ -136,7 +136,7 @@ Op de slide staat:
 | --- | --- | --- | --- | --- |
 | 2d | Een briefje van 22 letters ontsleutelen met BED | eerste 6 letters in de les | eerste 6 letters in de les | 3 (vwo 2) |
 | 3 | Een versleuteld plaatje: tellen en kleuren, vaste vervanging of per plek | in de les | in de les | 4 |
-| 4 | Vier voorstellen voor de club vergelijken en onderbouwen | in de les | thuis | 3 |
+| 4 | Vier voorstellen voor de club vergelijken en onderbouwen | 4a tot en met 4c in de les, 4d tot en met 4f thuis | thuis | 3 |
 | 5c en 5d | Waarom een kort sleutelwoord kraakbaar is | niet | in de les | 4 |
 | 5b | Sleutel hergebruikt | niet | thuis | 4 |
 | 5a | Eenmalig sleutelblok: elke uitkomst kan alles betekenen | niet | thuis | 3 |
@@ -146,7 +146,7 @@ Op de slide staat:
 
 Wie controle 5 fout had, begint met jou aan opdracht 2a en 2b. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Wat is je volgende stap?" bij opdracht 2 en 3, "Hoe controleer je dat?" bij 4 en 5.
 
-**Huiswerk.** Havo: opdracht 6, ongeveer 15 minuten op de computer. Vwo: opdracht 4, 5a en 6, samen ongeveer 21 minuten. Wie opdracht 6 niet af krijgt, doet a tot en met c (voorspellen, onderzoeken en aanpassen).
+**Huiswerk.** Havo: de rest van 2d, 4d tot en met 4f en 6, samen ongeveer 20 minuten. Vwo: de rest van 2d, 4, 5a, 5b en 6, samen ongeveer 27 minuten. Wie opdracht 6 niet af krijgt, doet a tot en met c (voorspellen, onderzoeken en aanpassen).
 
 ## Afsluiting (exit-ticket)
 

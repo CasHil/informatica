@@ -214,7 +214,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 3.** Bij c: wie heeft deze manier van versleutelen getest?
 - **Opdracht 5, hint 1.** Zoek beide letters in de strook. Hoeveel plekken is het van B naar R?
 - **Opdracht 5, hint 2.** Komt er een getal onder 0 uit? Tel er dan 26 bij.
-- **Opdracht 5, hint 3.** Schrijf elke versleutelde letter als letter plus schuif. Trek de twee van elkaar af.
+- **Opdracht 5, hint 3.** Uit welke twee getallen bestaat elke versleutelde letter? Welk van de twee is bij beide berichten gelijk?
 - **Opdracht 6, hint 1.** Bij b: welke letter staat op `plek` 0 in `GEEN`, en welke in `BED`?
 - **Opdracht 6, hint 2.** Bij c: zoek de regel die de nieuwe letter uitrekent.
 - **Opdracht 6, hint 3.** Bij d: zet het hele briefje in één tekst en geef die aan `tel_letters`.
