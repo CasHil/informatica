@@ -136,7 +136,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 **Slide 15, 9 minuten.** Begin pas als moment 4 goed ging. Anders doe je 2c samen op het bord, maakt iedereen opdracht 3 en wordt opdracht 4 huiswerk.
 
-De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 4 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 3 is op papier, opdracht 4 op de computer, opdracht 6 eerst op papier en dan op de computer.
+De slide geeft de route: havo maakt opdracht 3 en 4a tot en met 4c, vwo opdracht 4a tot en met 4c en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 3 is op papier, opdracht 4 op de computer, opdracht 6 eerst op papier en dan op de computer.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -144,7 +144,7 @@ De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 4 en 6. De eer
 | 2 | vastzetting | De lijst na elke regel tekenen | samen | samen |
 | 3 | vastzetting | Voorspellen: index, `len`, de laatste, een `IndexError` | in de les | overslaan |
 | 4a tot c | vastzetting | Een boodschappenlijst met `append` in een lus; het eerste en laatste element | in de les | in de les |
-| 4d | verdieping | De gebruiker kiest zelf het aantal | huiswerk als het niet af is | huiswerk als het niet af is |
+| 4d | verdieping | De gebruiker kiest zelf het aantal | huiswerk | huiswerk |
 | 5a tot d | verdieping | Nummer 1 is index 0: de fout herstellen en een onmogelijk nummer afvangen | huiswerk | huiswerk |
 | 5e tot g | verdieping | Waarom nummer 0 geen fout geeft | overslaan | huiswerk |
 | 6a tot f | verdieping | Twee namen, één lijst | overslaan | in de les, e en f thuis als het niet af is |
@@ -154,7 +154,7 @@ De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 4 en 6. De eer
 
 Dit moet in de les af. Havo: opdracht 3 en 4a. Vwo: opdracht 4a tot en met 4c en 6a tot en met 6d.
 
-Huiswerk havo: opdracht 5a tot en met 5d en 7a tot en met 7g, ongeveer 25 minuten op de computer. Huiswerk vwo: opdracht 4d, 5 en de rest van 6, ongeveer 25 minuten. Wat van de eigen route niet af is, komt erbij. Opdracht 7j is extra. Zonder computer thuis schrijft de leerling de programma's op papier en test ze de volgende les.
+Huiswerk havo: opdracht 4d, 5a tot en met 5d en 7a tot en met 7g, ongeveer 30 minuten op de computer. Huiswerk vwo: opdracht 4d, 5 en de rest van 6, ongeveer 25 minuten. Wat van de eigen route niet af is, komt erbij. Opdracht 7j is extra. Zonder computer thuis schrijft de leerling de programma's op papier en test ze de volgende les.
 
 Wie bij moment 3 of 4 fout had, begint met jou aan opdracht 3. Loop daarna eerst langs wie twijfelde. Veel gezien bij opdracht 4:
 

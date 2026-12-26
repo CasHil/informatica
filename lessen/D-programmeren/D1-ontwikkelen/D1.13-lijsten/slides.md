@@ -336,16 +336,17 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord. Pas daarna gaat
 # Nu jij: werk verder op het werkblad
 
 - Havo: 3, 4a-c. Vwo: 4a-c, dan 6
-- Twee minuten alleen. Vast? Buur, ik
+- De eerste twee minuten werk je alleen
+- Vast? Lees een hint, vraag je buur
 - Klaar? Begin aan opdracht 7
 
-Thuis havo: 5a-d en 7a-g. Thuis vwo: 4d, 5 en de rest van 6.
+Thuis havo: 4d, 5a-d en 7a-g. Thuis vwo: 4d, 5 en de rest van 6.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint, dan je buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 3 is op papier, opdracht 4 op de computer, opdracht 6 eerst op papier en dan op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis bij opdracht 4: de lege lijst in de lus zetten (dan blijft er één element over), en boodschappen[3] voor het laatste element.

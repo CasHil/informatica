@@ -311,8 +311,8 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 2.** Bij d: bewaar het antwoord van `int(input(...))` in `aantal`. Waar gebruik je dat?
 - **Opdracht 5, hint 1.** Vergelijk het nummer dat je typt met de index die je nodig hebt.
 - **Opdracht 5, hint 2.** Bij d: welke nummers zijn goed? Schrijf de kleinste en de grootste op.
-- **Opdracht 6, hint 1.** Teken een naam als een kaartje met een lijntje naar de vakjes.
-- **Opdracht 6, hint 2.** Na `q = p` hangen er twee kaartjes aan dezelfde rij vakjes.
-- **Opdracht 7, hint 1.** Reken eerst `worp - 1` uit. Dat is de index die verandert.
+- **Opdracht 6, hint 1.** Bij a: schrijf je eerste idee op, ook als je twijfelt. Bij b zie je of het klopt.
+- **Opdracht 6, hint 2.** Bij c: lees het kader onder b. Teken een naam als een naamkaartje met een lijntje naar de vakjes.
+- **Opdracht 7, hint 1.** Bij a: reken eerst `worp - 1` uit. Welk vakje van de lijst hoort bij die uitkomst?
 - **Opdracht 7, hint 2.** Bij j: welke sommen kun je met twee dobbelstenen gooien? Zoveel vakjes heb je nodig.
-- **Opdracht 7, hint 3.** De kleinste som is 2 en die hoort in vakje 0.
+- **Opdracht 7, hint 3.** Bij j: in welk vakje tel je de kleinste som? Hoe kom je van de som bij die index?
