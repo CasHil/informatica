@@ -12,7 +12,7 @@ layout: cover
 Eva Lind trouwt. Welke database heeft nu een probleem?
 
 <!--
-Les H2.2. Vorige les: H2.1 Niet alles is een tabel (documenten en grafen). Volgende les: H2.3 Practicum: een database voor een echte situatie.
+Les H2.2. Vorige les: H2.1 Databases zonder tabellen, documenten en grafen. Volgende les: H2.3 Practicum: een database voor een echte situatie.
 Ik leg klaar: wisbordjes en stiften, kladpapier, werkblad H2.2 (één per leerling) en exit-tickets.
 Voor opdracht 6 (huiswerk) staat afweging.py in deze map. Ik zet het klaar in de leeromgeving.
 Ik kijk eerst de briefjes van het exit-ticket van H2.1 door. Heeft minder dan 80% vraag 2 goed (welke vorm bij vrienden van vrienden), dan doe ik na slide 2 nog één voorbeeld van een lijnenvraag.
