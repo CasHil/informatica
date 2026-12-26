@@ -12,7 +12,7 @@ layout: cover
 Welke film is het populairst?
 
 <!--
-OPENING (voor 0:00). Les C5.5. Vorige les: C5.4 SQL: tabellen combineren met JOIN. Volgende les: C5.6 Gestructureerde data buiten de database.
+OPENING (voor 0:00). Les C5.5. Vorige les: C5.4 SQL: tabellen combineren met JOIN. Volgende les: C5.6 Gegevens in bestanden: CSV, JSON en XML.
 Dit is een practicumles: korte uitleg, dan zestien minuten werken aan eigen vragen. Een computer is nodig in de tweede helft.
 Klaarleggen: wisbordjes en stiften, werkblad C5.5 (één per leerling, met de beoordeling achterop), exit-tickets.
 Computers: map met vraag.py en filmhuis.sql (staat in de lesmap); laat ze tijdens de begeleide inoefening al starten.

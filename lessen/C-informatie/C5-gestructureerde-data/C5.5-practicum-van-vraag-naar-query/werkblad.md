@@ -105,7 +105,7 @@ Tip: het aantal kaartjes gedeeld door het aantal verschillende voorstellingen. `
 
 **a.** Maak thuis af wat in de les niet af is. Controleer alles nog een keer op de computer. Heb je geen computer? Controleer dan op school. Lever in wanneer je docent dat zegt.
 
-**b.** (extra) Welke film zit het vaakst vol? Deel per film de verkochte kaartjes door alle stoelen van zijn voorstellingen. Pas op: tel de stoelen van elke voorstelling maar één keer.
+**b.** (extra) Bij welke film is het grootste deel van de stoelen verkocht? Deel per film de verkochte kaartjes door alle stoelen van zijn voorstellingen. Pas op: tel de stoelen van elke voorstelling maar één keer.
 
 ........................................................................................................
 

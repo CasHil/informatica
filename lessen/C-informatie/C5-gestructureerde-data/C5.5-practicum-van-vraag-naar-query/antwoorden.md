@@ -213,7 +213,7 @@ JOIN films ON voorstellingen.film_id = films.film_id
 GROUP BY films.titel;
 ```
 
-Stofjes zit het vaakst vol: 67 van de 72 stoelen (93%). Daarna komen Pixelpret (447 van 540, 83%) en Zilveren Maan (286 van 360, 79%). Wie `zalen` in de eerste query erbij zet en de stoelen optelt, telt de stoelen één keer per kaartje: bij Stofjes 1608 in plaats van 72.
+Bij Stofjes is het grootste deel verkocht: 67 van de 72 stoelen (93%). Daarna komen Pixelpret (447 van 540, 83%) en Zilveren Maan (286 van 360, 79%). Wie `zalen` in de eerste query erbij zet en de stoelen optelt, telt de stoelen één keer per kaartje: bij Stofjes 1608 in plaats van 72.
 
 ## Hulp (SUM en AVG)
 
