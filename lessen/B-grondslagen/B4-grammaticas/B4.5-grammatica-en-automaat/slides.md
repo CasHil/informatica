@@ -7,9 +7,9 @@ info: Informatica vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
 ---
 
-# Twee kanten van één taal
+# Grammatica en automaat
 
-Grammatica en automaat
+Een rijtje regels en een tekening. Wat hebben ze samen?
 
 <!--
 Les B4.5, alleen vwo. Vorige les: reguliere expressies (B4.4). Hier komen B3 (automaten), B4 (grammatica's) en vooral B3.5 (wat een automaat niet kan) samen.
@@ -49,6 +49,8 @@ import { aPlusBPlus, regelsAPlusBPlus } from './components/automaten'
 # Zoek bij elke regel de pijl
 
 <GrammaticaAutomaat :regels="regelsAPlusBPlus" :automaat="aPlusBPlus" />
+
+Schrijf achter elke regel zijn pijl. `ε` betekent: niets.
 
 <!--
 ONTDEKKEN (0:03 tot 0:10). Links een grammatica, rechts een automaat. Beide beschrijven dezelfde taal, maar ik zeg dat nog niet.
@@ -133,9 +135,9 @@ Nog niet erbij: regels met twee hulpsymbolen, en de omzetting van een regel naar
 clicks: 1
 ---
 
-# Wat wordt de regel A → bC in de automaat?
+# Wat wordt A → bC in de automaat?
 
-<Keuze :opties="['Een eindtoestand C', 'Een pijl van A naar C met b', 'Een pijl van C naar A met b', 'Een pijl van b naar A met C']" :goed="1" />
+<Keuze :opties="['Eindtoestand C', 'Pijl van A naar C met b', 'Pijl van C naar A met b', 'Pijl van b naar A met C']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:16 tot 0:17), doel 1. Wisbordjes, tegelijk omhoog, dan klikken.
@@ -149,11 +151,11 @@ CONTROLE 1b, doel 1, mondeling op een wisbordje: "In S → aA, A → bA, A → �
 clicks: 4
 ---
 
-# Nu de regel S → aSb
+# Wat maakt de regel S → aSb?
 
 <Nesten :n="3" />
 
-<p class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">S staat in het midden: de stukken zitten in elkaar. Dat heet nesten.</p>
+<p v-click="4" class="les-bijschrift" style="font-size: 22px; color: var(--c-ink)">S staat in het midden: de stukken zitten in elkaar. Dat heet nesten.</p>
 
 <!--
 VOORDOEN, hardop denken (0:17 tot 0:23). Eén nieuw idee: een regel waarbij de nonterminal in het midden staat. We leiden aaabbb af. Eerst vraag ik: "Wat denk je dat er bij een regel met S in het midden gebeurt?" Dan klik ik.
@@ -259,7 +261,7 @@ Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S �
 
 ---
 
-# Nu jij: werk zelfstandig verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
 - Basis: opdracht 2, 3 en 5
 - Verdieping: opdracht 2, 4 en 5
@@ -268,7 +270,9 @@ Fouten: de richting omgedraaid (T → Sa), de ε-regel vergeten, of de lus (S �
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 6.
+Klaar? Maak opdracht 6.<br>
+Thuis basis: 2c, 2d, 4, 5e t/m 5g.<br>
+Verdieping: 5a t/m 5d en 6.
 
 </div>
 
@@ -278,15 +282,15 @@ Klaar? Maak opdracht 6.
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik start alleen als controle 3 en 4 goed gingen. Anders doe ik eerst opdracht 1e tot en met 1g klassikaal en kort ik de tijd in tot 7 minuten.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 1e tot en met 1g. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Alles kan op papier; er is geen computer nodig.
-Huiswerk basis: opdracht 4 en de rest van 5. Huiswerk verdieping: opdracht 6 en de rest van 5.
+Huiswerk basis: opdracht 2c, 2d, 4 en 5e tot en met 5g. Huiswerk verdieping: opdracht 5a tot en met 5d en 6.
 -->
 
 ---
 
 # Laat zien wat je meeneemt
 
-1. Een pijl a van S naar A, een lus b op A en A als eindtoestand. Welke regels?
-2. Haakjes die kloppen: automaat of grammatica? Leg uit
+1. Schrijf de regels: pijl a van S naar A, lus b op A, A is eindtoestand.
+2. Haakjes die kloppen: automaat of grammatica? Leg uit.
 3. Wat snap je nog niet helemaal?
 
 <!--
