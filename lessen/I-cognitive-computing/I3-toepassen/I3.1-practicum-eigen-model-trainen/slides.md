@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I3.1 Practicum: een eigen model trainen"
+title: "I3.1 Practicum: je eigen AI-model trainen"
 info: Informatica havo/vwo, domein I Cognitive computing, subdomein I3 Toepassen.
 layout: cover
 ---
 
 # Train je eigen model
 
-Practicum
+Herkent het ook de tekeningen van je buren?
 
 <!--
-Les I3.1. Vorige les: past dit bij AI (I2.6). Volgende les: eindopdracht (I3.2).
-Klaarleggen: laptops met Python, de map materiaal (leer.py en voorbeelden.txt), wisbordjes, papier met een leeg raster van 5 bij 5, werkblad I3.1 (één per tweetal), mijn lijst voor de mijlpalen.
+Les I3.1. Vorige les: Wanneer gebruik je AI? (I2.6). Volgende les: eindopdracht (I3.2).
+Klaarleggen: laptops met Python, de map materiaal (leer.py en voorbeelden.txt), wisbordjes, papier met een leeg raster van 5 bij 5, werkblad I3.1 (één per tweetal), het reflectieformulier (één per leerling), mijn lijst voor de mijlpalen.
 -->
 
 ---
@@ -42,7 +42,7 @@ clicks: 3
 
 - Vandaag: jij traint een eigen model
 - Volgende les: jij bouwt een toepassing
-- Daarna (vwo): hoe een model bijstelt
+- Daarna (vwo): waarom trainen werkt
 
 </Stagger>
 
@@ -55,7 +55,7 @@ Elke les bouwt voort op de vorige. Ik zeg dat vandaag de eerste stap is en dat w
 
 # Welke vakjes tellen voor een T?
 
-Kleur op je blaadje de vakjes die voor T pleiten, en die voor L.
+Kleur op je blaadje de vakjes die bij een T horen. Doe hetzelfde voor L.
 
 ```text
 T       L
@@ -95,6 +95,8 @@ build: words
 
 # Trainen is de <Marker>knoppen</Marker> bijstellen
 
+Elk vakje heeft een getal: het gewicht.
+
 <!--
 TERUGBLIK EN NAAM (0:09 tot 0:10). Je kent dit uit I2.3: de knoppen zijn alle gewichten en de bias samen. Een gewicht is hier het getal bij een vakje: hoe sterk dit vakje voor T pleit. De getallen heeft niemand getypt: ze komen uit de trainingsdata. Dit is een neuraal netwerk met één neuron (I2.3), zonder verborgen laag.
 Nieuw vergeleken met I2.2 en I2.4: daar zocht je de knoppen door te proberen en een proef te houden als de fout kleiner werd. Hier laat de fout zelf zien welke kant elke knop op moet. Dat zien we op slide 9.
@@ -108,9 +110,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Trainen: eigen data en een werkende `voorspel`
-- Uitleggen: wat twee scores samen zeggen
-- Verklaren: een fout, met rij en kolom
+- Een model trainen met je eigen tekeningen
+- Uitleggen wat twee scores samen zeggen
+- Een fout verklaren met rij en kolom
 
 </Stagger>
 
@@ -123,7 +125,7 @@ Elk doel heeft een werkwoord en zegt hoe je het laat zien. Doel 1 controleer ik 
 clicks: 4
 ---
 
-# Vier mijlpalen, elk met mijn paraaf
+# Vier mijlpalen, elk met een paraaf
 
 <Stagger :at="1">
 
@@ -135,7 +137,7 @@ clicks: 4
 </Stagger>
 
 <!--
-ROUTE (0:11 tot 0:12). Per mijlpaal zeg ik wat ik wil zien (zie lesplan, Aftekenen). Ik loop één keer rond; wie eerder de hand opsteekt, komt eerder aan de beurt.
+ROUTE (0:11 tot 0:12). Per mijlpaal zeg ik wat ik wil zien (zie lesplan, Aftekenen). Mijlpaal 1 en 2 tekent een ander tweetal af, mijlpaal 3 teken ik zelf af. Niemand wacht op een paraaf.
 Mijlpaal 1 rond 0:25, mijlpaal 2 rond 0:29, mijlpaal 3 rond 0:42, mijlpaal 4 om 0:48.
 Elk tweetal heeft één laptop met leer.py en voorbeelden.txt open. Wie alleen werkt, doet alles zelf.
 -->
@@ -184,17 +186,17 @@ Daarna één nieuw geval samen op wisbordjes: het doel is L (0), het model zegt 
 
 ---
 
-# Deel 1: data klaar, model dat leert
+# Nu jij, deel 1: maak het model
 
 1. Werkblad stap 1 tot en met 4
 2. Eén typt, de ander denkt mee
 3. Vast? Eerst je buur, dan ik
-4. Klaar? Vraag mijn paraaf
+4. Klaar? Vraag een paraaf en ga door
 
 <Timer :minuten="12" />
 
 <!--
-PRACTICUM DEEL 1 (0:17 tot 0:29). Ik zeg de zes punten: wat (werkblad stap 1 tot en met 4: open de bestanden, typ vier eigen tekeningen per letter erbij, schrijf voorspel, draai en laat je score zien), hoe (in het tweetal, bestuurder en navigator; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het andere tweetal, dan ik), het werk (ik teken mijlpalen af; wat niet af komt, is huiswerk) en klaar (paraaf vragen, stap 5 alvast). Mijlpaal 1 rond 0:25, mijlpaal 2 rond 0:29.
+PRACTICUM DEEL 1 (0:17 tot 0:29). Ik zeg de zes punten: wat (werkblad stap 1 tot en met 4: open de bestanden, typ vier eigen tekeningen per letter erbij, schrijf voorspel, draai en laat je score zien), hoe (in het tweetal, bestuurder en navigator; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst het andere tweetal, dan ik), het werk (een ander tweetal tekent mijlpaal 1 en 2 af; wat niet af komt, is huiswerk) en klaar (paraaf vragen en doorgaan met stap 5). Mijlpaal 1 rond 0:25, mijlpaal 2 rond 0:29.
 Hulp bij voorspel: "Wat moet bij som komen voor vakje 0? En voor vakje 1? Hoeveel vakjes zijn er?" Dan: for i in range(AANTAL) en som = som + gewichten[i] * pixels[i].
 Een score van 50% op de trainingsdata betekent bijna altijd: voorspel is nog niet geschreven.
 Wie sneller klaar is: stap 5 alvast, bestand naar een ander tweetal sturen.
@@ -219,19 +221,21 @@ Daarna deel 2: bestand van de buren opslaan als test.txt.
 
 ---
 
-# Deel 2: testen op andermans tekeningen
+# Nu jij, deel 2: test het model
 
 1. Werkblad stap 5 tot en met 8
 2. Wissel: de ander typt nu
 3. Vast? Eerst je buur, dan ik
-4. Klaar? Vraag mijn paraaf
+4. Klaar? Vraag een paraaf en ga door
+
+Vwo ook stap 8. Niet af? Thuis stap 5 tot 7. Vwo thuis ook de verwarringstabel.
 
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM DEEL 2 (0:32 tot 0:44). Ik zeg de zes punten opnieuw, kort: wat (werkblad stap 5 tot en met 8: bestand sturen, hun bestand opslaan als test.txt, draaien, één fout verklaren met de gewichten), hoe (het tweetal wisselt van bestuurder en navigator; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp, het werk en klaar zoals bij deel 1. Mijlpaal 3 rond 0:42. Reserve: test_voorbeeld.txt uit de map materiaal.
 Ik vraag bij een fout: "Welk vakje heeft het model verleid? Past dat bij het gewichtenraster?" Stap 8: één verbetering proberen (meer tekeningen, leersnelheid, rondes) en het effect meten.
-Havo: stap 8 is extra. Vwo: stap 8 en daarna de verwarringstabel.
+Havo: stap 8 is extra. Vwo: stap 8 in de les, de verwarringstabel is huiswerk.
 -->
 
 ---
@@ -244,7 +248,7 @@ Havo: stap 8 is extra. Vwo: stap 8 en daarna de verwarringstabel.
 4. Wat doe je de volgende keer anders?
 
 <!--
-EXIT-TICKET (0:44 tot 0:48). Het reflectieformulier staat op het werkblad. Leerlingen vullen het alleen in, zetten hun naam erop en leveren het in bij de deur. Dat is mijlpaal 4.
+EXIT-TICKET (0:44 tot 0:48). Ik deel het reflectieformulier uit, één per leerling. Leerlingen vullen het alleen in, zetten hun naam erop en leveren het in bij de deur. Dat is mijlpaal 4.
 Antwoorden: 1 tekeningen met een letter erbij, van beide letters, omdat het model anders niets heeft om te vergelijken. 2 Het model is overfit op wat het zag (de trainingsdata); de testdata laten zien waar de voorbeelden iets misten. 3 Een vakje met een hoog gewicht dat bij de fout hoorde.
 Ik sorteer de formulieren op vraag 2. Wie schrijft "het model is slecht" spreek ik aan in I3.2. Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan begin ik I3.2 met de ophaalvraag over de score op trainingsdata en testdata en laat ik een leerling uitleggen waarom beide scores in een verslag horen.
 -->
@@ -258,5 +262,5 @@ layout: end
 Jij bouwt een toepassing
 
 <!--
-AFSLUITING (0:48 tot 0:50). Ik verzamel de werkbladen. De leerlingen bewaren de bestanden: voorbeelden.txt, test.txt, leer.py. Volgende les begint de eindopdracht (I3.2); daar komen deze bestanden terug.
+AFSLUITING (0:48 tot 0:50). Ik verzamel de reflectieformulieren. Het werkblad met het logboek neem je mee naar de volgende les. De leerlingen bewaren de bestanden: voorbeelden.txt, test.txt, leer.py. Volgende les begint de eindopdracht (I3.2); daar komen deze bestanden terug.
 -->
