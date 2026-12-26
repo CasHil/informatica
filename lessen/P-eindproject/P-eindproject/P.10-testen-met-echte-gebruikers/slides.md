@@ -12,7 +12,7 @@ layout: cover
 Wat doet een ander met jouw product?
 
 <!--
-Les P.10. Vorige les: P.9 Bouwronde 4. Volgende les: P.11 Eindproject 11: presenteren en opleveren.
+Les P.10. Vorige les: P.9 Afmaken en opruimen. Volgende les: P.11 Eindproject 11: presenteren en opleveren.
 Klaarleggen: wisbordjes en stiften, werkblad P.10 (één per leerling, drie per groep op papier voor de notulist), exit-tickets, de groepslijst met per groep wie de testers zijn. De testers zijn er of komen straks; zie het lesplan voor plan B.
 De beoordeling van het eindproject staat in P.1 (Beoordeling eindproject). Deze les levert het testrapport.
 -->
