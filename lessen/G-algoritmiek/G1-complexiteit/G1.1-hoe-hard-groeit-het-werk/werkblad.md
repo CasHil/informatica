@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je rekent uit hoeveel werk een computer doet als de invoer groter wordt.
+
 Je mag bij alle opdrachten een rekenmachine gebruiken.
 
 > **Rekenafspraak.** Een computer doet 10⁹ stappen per seconde. Een dag heeft 86 400 seconden, dus in een dag passen 8,64 · 10¹³ stappen. Een algoritme is **haalbaar** als het binnen een dag klaar is.
@@ -50,15 +52,15 @@ Soort groei: ............................................
 | X: 1000 · n | | | | | |
 | Y: 2ⁿ | | | | | |
 
-**c.** Bij kleine n doet Y minder stappen. Vanaf welke n doet Y meer stappen dan X?
+**c.** Bij kleine n doet Y minder stappen. Vanaf welke n doet Y meer stappen dan X? n = ........
 
-**d.** Wat zegt dit over een tabel met alleen kleine n?
+**d.** Schrijf in één zin op waarom een tabel met alleen kleine n je kan misleiden.
 
 ## Opdracht 3: teams en een snellere computer (havo)
 
 **a.** Je klas heeft 28 leerlingen. Hoeveel verschillende teams kun je maken, het lege team en het team met iedereen meegeteld? En hoe lang duurt het om ze allemaal te bekijken met 10⁹ teams per seconde?
 
-**b.** Een algoritme doet 2ⁿ stappen. Op de gewone computer duurt het bij n = 50 dertien dagen en bij n = 60 36 jaar. Je koopt een computer die 1000 keer sneller is. Hoe lang duurt het nu bij n = 50 en bij n = 60?
+**b.** Een algoritme doet 2ⁿ stappen. Op de gewone computer duurt het bij n = 50 dertien dagen en bij n = 60 37 jaar. Je koopt een computer die 1000 keer sneller is. Hoe lang duurt het nu bij n = 50 en bij n = 60?
 
 **c.** Met de gewone computer is dit algoritme haalbaar tot n = 46. Tot welke n is het haalbaar met de snellere computer?
 
@@ -108,3 +110,27 @@ Je docent geeft je het bestand `teams.py`. Open het in je programmeeromgeving, b
 **c.** Deel bij elke n de tijd door de tijd van de n ervoor. Wat valt op?
 
 **d.** Schat hoe lang n = 30 zou duren. Draai n = 30 niet echt.
+
+## Opdracht 7: kan een tabel je foppen? (extra)
+
+Bestaat er een algoritme dat in opdracht 1 polynomiaal lijkt, maar toch exponentieel is? Bedenk een formule voor het aantal stappen. Leg uit wat dat zegt over de twee proefjes.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar het voorbeeld in het kader. Welke twee getallen deel je daar door elkaar?
+- **Opdracht 1, hint 2.** Voor `10 naar 20` deel je het aantal stappen bij n = 20 door dat bij n = 10.
+- **Opdracht 2, hint 1.** Reken eerst de stappen uit. Deel dat door 10⁹, dan heb je seconden.
+- **Opdracht 2, hint 2.** In de eerste rij is n² gelijk aan 1 000 000 × 1 000 000.
+- **Opdracht 3, hint 1.** Elke leerling zit wel of niet in een team. Hoeveel keer verdubbel je dan?
+- **Opdracht 3, hint 2.** Bij b deel je de oude tijd door 1000. Zet 13 dagen eerst om in seconden.
+- **Opdracht 3, hint 3.** Bij c: elke n erbij verdubbelt het werk. Hoe vaak kun je verdubbelen tot 1000?
+- **Opdracht 4, hint 1.** Bij a: schrijf (2n)² uit als 2n × 2n.
+- **Opdracht 4, hint 2.** Bij e: neem aan beide kanten de log₂. Links blijft dan n over.
+- **Opdracht 5, hint 1.** Gebruik de machtknop van je rekenmachine. Voer 1,01 in, tot de macht n.
+- **Opdracht 5, hint 2.** Bij c: verhoog n in stappen tot 1,01ⁿ boven 8,64 · 10¹³ komt.
+- **Opdracht 6, hint 1.** Bij a: hoeveel teams komen erbij als er één speler bij komt?
+- **Opdracht 6, hint 2.** Bij d: tel hoe vaak je van n = 21 naar n = 30 moet verdubbelen.
+- **Opdracht 7, hint 1.** De proefjes kijken alleen tot n = 40. Wat mag er daarna gebeuren?
+- **Opdracht 7, hint 2.** Tel bij n² een macht van 2 op die bij kleine n heel klein is.
