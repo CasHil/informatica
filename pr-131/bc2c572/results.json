@@ -1,0 +1,673 @@
+{
+  "version": 3,
+  "sha": "bc2c572062e620b527adc71e1f02730b796ec663",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-131.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of C4.3 opens with what the student learns",
+      "path": "/les/C4.3/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je zet getallen onder nul in bits en vergelijkt kommagetallen in Python op een veilige manier.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je zet getallen onder nul in bits en vergelijkt kommagetallen in Python op een veilige manier.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "removed",
+          "text": "Mijn automaat zegt ja of nee. Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Ja of nee?"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/dia/B3.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "removed",
+          "text": "Mijn automaat zegt ja of nee. Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Ja of nee?"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/dia/B3.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "removed",
+          "text": "Mijn automaat zegt ja of nee. Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Ja of nee?"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/dia/B3.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "removed",
+          "text": "Mijn automaat zegt ja of nee. Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Ja of nee?"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/dia/B3.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een automaat programmeren in Python"
+        },
+        {
+          "kind": "removed",
+          "text": "Kan een computer een tekening lezen?"
+        },
+        {
+          "kind": "added",
+          "text": "Van tekening naar programma"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat in Python"
+        }
+      ],
+      "path": "/dia/B3.4/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een automaat programmeren in Python"
+        },
+        {
+          "kind": "removed",
+          "text": "Kan een computer een tekening lezen?"
+        },
+        {
+          "kind": "added",
+          "text": "Van tekening naar programma"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat in Python"
+        }
+      ],
+      "path": "/dia/B3.4/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een automaat programmeren in Python"
+        },
+        {
+          "kind": "removed",
+          "text": "Kan een computer een tekening lezen?"
+        },
+        {
+          "kind": "added",
+          "text": "Van tekening naar programma"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat in Python"
+        }
+      ],
+      "path": "/dia/B3.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een automaat programmeren in Python"
+        },
+        {
+          "kind": "removed",
+          "text": "Kan een computer een tekening lezen?"
+        },
+        {
+          "kind": "added",
+          "text": "Van tekening naar programma"
+        },
+        {
+          "kind": "added",
+          "text": "Een automaat in Python"
+        }
+      ],
+      "path": "/dia/B3.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Onder nul en achter de komma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Onder nul en achter de komma"
+        }
+      ],
+      "path": "/dia/C4.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Onder nul en achter de komma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Onder nul en achter de komma"
+        }
+      ],
+      "path": "/dia/C4.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Onder nul en achter de komma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Onder nul en achter de komma"
+        }
+      ],
+      "path": "/dia/C4.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Onder nul en achter de komma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Onder nul en achter de komma"
+        }
+      ],
+      "path": "/dia/C4.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten die invoer herkennen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een automaat programmeren in Python"
+        },
+        {
+          "kind": "added",
+          "text": "Van automaat naar programma"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "Automaten die invoer herkennen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een automaat programmeren in Python"
+        },
+        {
+          "kind": "added",
+          "text": "Van automaat naar programma"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Negatieve getallen en kommagetallen"
+        },
+        {
+          "kind": "added",
+          "text": "Negatieve getallen en kommagetallen in de computer"
+        }
+      ],
+      "path": "/domein/c/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Negatieve getallen en kommagetallen"
+        },
+        {
+          "kind": "added",
+          "text": "Negatieve getallen en kommagetallen in de computer"
+        }
+      ],
+      "path": "/domein/c/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/les/B3.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/les/B3.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/les/B3.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B3.3 Automaten die invoer goedkeuren of afkeuren"
+        },
+        {
+          "kind": "added",
+          "text": "B3.3 Automaten die invoer herkennen"
+        }
+      ],
+      "path": "/les/B3.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
