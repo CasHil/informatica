@@ -12,7 +12,7 @@ layout: cover
 Kun je herhalen zonder lus?
 
 <!--
-Les J1.4. Vorige les: J1.3 Functies als waarde (map, filter, reduce). Volgende les: J1.5 Objectgeoriënteerd.
+Les J1.4. Vorige les: J1.3 Functies doorgeven (map, filter, reduce). Volgende les: J1.5 Objectgeoriënteerd.
 Klaarleggen: wisbordjes en stiften, werkblad J1.4 (één per leerling), exit-tickets, vier tot zes leerlingen voor het spel.
 -->
 
