@@ -15,7 +15,7 @@
  *
  * Gedeeld met H3.2: dezelfde component staat in beide lessen.
  */
-import { computed, inject, ref, type Ref } from 'vue'
+import { computed, inject, ref, useId, type Ref } from 'vue'
 import { useSlideContext } from '@slidev/client'
 import { vind } from '../../../../../addon/gedeeld/vind'
 
@@ -34,6 +34,7 @@ const props = withDefaults(defineProps<{
 }>(), { namen: () => [], uri: () => [], opbouw: false, wisselKlik: 1, licht: () => [], hoogte: 290, legenda: '' })
 
 const { $clicks } = useSlideContext()
+const pijl = `tg-pijl-${useId()}`
 const klik = computed(() => $clicks.value ?? 0)
 const stageB = inject<Ref<number>>(Symbol.for('vis-breedte'), ref(960))
 const smal = computed(() => stageB.value < 700)
@@ -106,7 +107,7 @@ const kanten = computed(() => getoond.value.map((t, i) => {
     </div>
     <svg :viewBox="`0 0 ${W} ${hoogte}`" :width="W" :height="hoogte" class="tg-svg">
       <defs>
-        <marker v-for="m in [['tg-pijl-0', 'var(--c-forest)'], ['tg-pijl-1', 'var(--c-moss)'], ['tg-pijl-aan', 'var(--c-sunflower)']]" :id="m[0]" :key="m[0]" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <marker v-for="m in [[`${pijl}-0`, 'var(--c-forest)'], [`${pijl}-1`, 'var(--c-moss)'], [`${pijl}-aan`, 'var(--c-sunflower)']]" :id="m[0]" :key="m[0]" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
           <path d="M0,0 L10,5 L0,10 z" :fill="m[1]" />
         </marker>
       </defs>
@@ -114,7 +115,7 @@ const kanten = computed(() => getoond.value.map((t, i) => {
         <line
           :x1="k.x1" :y1="k.y1" :x2="k.x2" :y2="k.y2"
           class="tg-lijn" :class="{ 'is-aan': k.aan, 'is-stip': k.bron === 1 }"
-          :marker-end="`url(#${k.aan ? 'tg-pijl-aan' : k.bron === 1 ? 'tg-pijl-1' : 'tg-pijl-0'})`"
+          :marker-end="`url(#${pijl}-${k.aan ? 'aan' : k.bron === 1 ? '1' : '0'})`"
         />
         <text :x="k.mx" :y="k.my + 6" text-anchor="middle" class="tg-pred">{{ k.naam }}</text>
       </g>

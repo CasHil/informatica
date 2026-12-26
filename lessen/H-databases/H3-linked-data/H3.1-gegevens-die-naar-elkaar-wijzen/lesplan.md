@@ -58,7 +58,7 @@ Het langste stuk uitleg achter elkaar is slide 8: 5 minuten, met daarna een wisb
 
 Vraag daarna: "En als twee scholen allebei een leerling 12 hebben?" Laat het antwoord open: daar gaat de les over. Vraag ook mondeling: "Wat is in een graaf een knoop, en wat een kant?" (B1.9: een punt en een lijn ertussen). Weet de klas het niet meer, dan komt het terug op slide 8.
 
-**Slide 3, 1 minuut.** Het overzicht van de unit: gegevens uit meer bronnen combineren met één vraag. Vandaag de feiten als triples met eigen adressen; in H3.2 stel je er een vraag aan met SPARQL. Verklap de ontdekking niet.
+**Slide 3, 1 minuut.** Het overzicht van de unit: gegevens uit meer bronnen combineren met één vraag. Vandaag zet je de gegevens klaar; in H3.2 stel je er een vraag over met de taal SPARQL. Verklap de ontdekking niet.
 
 ## Uitleg in kleine stappen
 
@@ -77,21 +77,9 @@ Vraag daarna: "En als twee scholen allebei een leerling 12 hebben?" Laat het ant
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 5 minuten.** Eén klik per feit. Stel bij elke klik dezelfde drie vragen: wat is het onderwerp, wat is het predicaat (het verband), wat is het object?
+**Slide 8, 5 minuten.** Eén klik per feit. Stel bij elke klik dezelfde drie vragen: wat is het onderwerp, wat is het predicaat (het verband), wat is het object? De zinnen per klik staan in de notities.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Sam woont in Utrecht. Onderwerp: Sam. Predicaat: woont in. Object: Utrecht. Twee knopen en één pijl. Dit is een graaf, zoals in B1.9, maar nu staat er tekst op de pijl." |
-| 2 | "Noor woont in Houten. Zelfde vorm, andere knopen." |
-| 3 | "Sam is trainer van Rijnoord. Sam is weer onderwerp en heeft nu twee pijlen." |
-| 4 | "Rijnoord is object van het vorige feit en onderwerp van dit feit. Een knoop kan beide zijn. Bij Utrecht komen twee pijlen aan, uit twee bronnen." |
-
-**Slide 10, 4 minuten.** Vraag eerst: "Hier staan weer de namen. Wat gaat er mis?" (Sam kan twee mensen zijn.)
-
-1. Klik 1: "Nu krijgt elk ding een eigen adres: de school noemt haar leerling `leerling12`, de club haar trainer `trainer3`. Twee adressen, dus twee knopen. 'Sam' is een waarde: tekst tussen aanhalingstekens, zonder adres."
-2. Klik 2: "Utrecht heeft één adres, `ex:utrecht`, en beide bronnen gebruiken het. Daardoor hangen de tekeningen daar aan elkaar."
-
-Zeg erbij: ook een predicaat heeft een adres, net zoals een kolomnaam steeds terugkomt.
+**Slide 10, 4 minuten.** Vraag eerst: "Hier staan weer de namen. Wat gaat er mis?" (Sam kan twee mensen zijn.) De zinnen per klik staan in de notities.
 
 **Slide 13, 3 minuten.** Lees regel voor regel en zeg welk deel onderwerp, predicaat en object is. "`ex:` is een afkorting voor het begin van het adres. Dingen beginnen met `ex:`, waarden staan tussen aanhalingstekens, en elke regel eindigt met een punt. Elke regel is één pijl uit de tekening." Haakt iemand af, teken de regel dan eerst als pijl op het bord.
 
@@ -177,8 +165,8 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4.
 - Slide 5, 8 en 10 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Voor opdracht 6 (huiswerk): een computer met Python.
+- Voor opdracht 6 (huiswerk): een computer met Python. Zonder computer schrijft de leerling de uitvoer en de regels op papier.
 - De adressen met `http://example.org/` zijn voorbeeldadressen. Bronnen: W3C, OWL 2 Web Ontology Language, 2012 (`owl:sameAs`, met als namespace `http://www.w3.org/2002/07/owl#`), en W3C, Turtle, 2014 (de puntkomma).

@@ -14,7 +14,7 @@
         "uitleg": "Een tekening met punten (hier mensen, plaatsen en clubs) en pijlen die zeggen hoe ze met elkaar verbonden zijn."
       }
     ],
-    "intro": "Wat als je gegevens uit twee bronnen alleen via een naam aan elkaar kunt koppelen? Hier staan de gegevens van een school (doorgetrokken pijlen) en een sportclub (gestippelde pijlen) in één tekening, met één punt per naam. Klik op **Volgende** om de twee pijlen bij Sam te laten oplichten.",
+    "intro": "Is de Sam van de school ook de trainer? Hier staan de gegevens van een school (doorgetrokken pijlen) en een sportclub (gestippelde pijlen) in één tekening, met één punt per naam. Klik op **Start** en kijk naar de twee pijlen bij Sam.",
     "onderschriften": [
       "De gegevens van de school (doorgetrokken pijlen) en van de sportclub (gestippeld) in één tekening. Elke naam is één punt: er is één Sam, één Utrecht en één Rijnoord.",
       "De twee pijlen bij Sam lichten op: Sam woont in Utrecht (school) en Sam is trainer van Rijnoord (club). Zijn dit dezelfde Sam? Dan woont de trainer van Rijnoord in Utrecht. Maar dezelfde naam is geen bewijs dat het dezelfde persoon is."
@@ -54,7 +54,7 @@
         "uitleg": "Wat aan het eind van het feit staat: een ding of een waarde (een tekst of getal). In Sam woont in Utrecht is Utrecht het object."
       }
     ],
-    "intro": "Elk feit bestaat uit drie delen: een onderwerp, een predicaat (het verband) en een object; zo'n feit heet een triple. In de tekening is elk feit een pijl van onderwerp naar object, met het predicaat op de pijl. Klik op **Volgende** voor het volgende feit.",
+    "intro": "Uit welke drie delen bestaat een feit? Elk feit is een pijl met tekst erop. Klik op **Start**, dan komt er steeds een feit bij.",
     "onderschriften": [
       "Nog geen feiten. Bij elke klik komt er één feit bij, en elk feit heeft drie delen: onderwerp, predicaat en object.",
       "Eerste feit: Sam woont in Utrecht. Sam is het onderwerp, woont in het predicaat en Utrecht het object. Dat zijn twee punten met één pijl ertussen, met het predicaat erop.",
@@ -101,7 +101,7 @@
         "uitleg": "Een afkorting voor het begin van een adres, om het kort te kunnen schrijven. ex:utrecht is het adres utrecht."
       }
     ],
-    "intro": "Namen kunnen dubbel voorkomen, daarom geef je elk ding een eigen adres, een URI. Je ziet de feiten van een school (doorgetrokken) en een sportclub (gestippeld), eerst met namen. Klik op **Volgende**: eerst krijgt elk ding een adres, daarna licht het adres op dat beide bronnen gebruiken.",
+    "intro": "Hoe houd je twee mensen met dezelfde naam uit elkaar? Je ziet de feiten van een school en een sportclub. Klik op **Start** en kijk wat er met Sam gebeurt.",
     "onderschriften": [
       "Dezelfde feiten als eerder, met namen. Er is één punt Sam, maar het kunnen twee personen zijn: een leerling van de school en een trainer van de club.",
       "Elk ding heeft nu een eigen adres: de leerling is leerling12, de trainer is trainer3, de stad is utrecht en de club is rijnoord. De teksten tussen aanhalingstekens, zoals \"Sam\", zijn waarden en geen adressen. Er zijn nu twee punten voor Sam.",

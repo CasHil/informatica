@@ -81,6 +81,20 @@ print(len(dingen))
 ```
 Uitkomst: 9 (leerling12, Sam, utrecht, leerling31, Noor, houten, leerling7, Daan, rijnoord).
 
+**e.** (I) Eerst verzamel je alle adressen voor Utrecht, daarna zoek je wie in een daarvan woont.
+
+```python
+plaatsen = ["utrecht"]
+for feit in triples:
+    if feit[1] == "zelfdeAls" and feit[2] == "utrecht":
+        plaatsen.append(feit[0])
+for feit in triples:
+    if feit[1] == "woontIn" and feit[2] in plaatsen:
+        print(feit[0])
+```
+
+Uitvoer: `leerling12`, `leerling7` en `trainer3`, elk op een eigen regel.
+
 ## Controlemomenten en exit-ticket
 
 - Controle 1 (slide 9): C, woontIn.

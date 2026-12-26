@@ -57,7 +57,7 @@ const legenda = 'Doorgetrokken: de school. Gestippeld: de sportclub.'
   />
   <TripelGraaf
     v-else
-    :namen="namen" :uri="uri" :plek="plek" :hoogte="smal ? 430 : 290" :wissel-klik="1" :legenda="legenda"
+    :namen="namen" :uri="uri" :plek="plek" :hoogte="smal ? 430 : 290" :wissel-klik="1" :legenda="`${legenda} Rechthoek: een waarde.`"
     :licht="[{ vanaf: 2, kanten: [1, 6] }]"
   />
 </template>
