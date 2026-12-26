@@ -177,7 +177,7 @@ acht()
 acht()
 ```
 
-Minder lukt niet: met zeven aanroepregels kom je hoogstens tot 12 keer. Twee functies met elk vier aanroepen (4 keer 4) kost ook acht regels.
+Minder lukt niet: met zeven aanroepregels kom je hoogstens tot 12 keer. Eén functie met vier keer `een()` erin, die je vier keer aanroept (4 keer 4), kost ook acht regels.
 
 ## Exit-ticket
 

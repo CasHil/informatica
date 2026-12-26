@@ -223,9 +223,9 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 2.** Zoek bij elk programma de aanroep. Staat die er, en staat die op de goede plek?
 - **Opdracht 4, hint 1.** Welke regels horen samen bij het aftellen? Die komen onder `def aftellen():`.
 - **Opdracht 4, hint 2.** Begin met `def aftellen():` en zet daaronder ingesprongen `print("3")`.
-- **Opdracht 5, hint 1.** Welke regel komt drie keer op het scherm? Die hoort in de functie.
+- **Opdracht 5, hint 1.** Welke regel komt drie keer op het scherm? Denk aan wat je met het refrein deed.
 - **Opdracht 5, hint 2.** Begin met `def lijn():`. Zet daaronder ingesprongen één `print`.
 - **Opdracht 6, hint 1.** Volg het programma vanaf regel 9. Leg bij elke aanroep een vinger bij die regel.
 - **Opdracht 6, hint 2.** Op regel 10 spring je naar regel 4. Het blok van `kop` begint met weer een aanroep.
 - **Opdracht 7, hint 1.** Schrijf eerst je refrein. Zet daar `def refrein():` boven en laat de regels inspringen.
-- **Opdracht 7, hint 2.** Bij c: maak eerst een functie met de `print`. Maak dan een functie die die twee keer aanroept.
+- **Opdracht 7, hint 2.** Bij c: een functie mag een andere functie aanroepen. Wat levert dat op?

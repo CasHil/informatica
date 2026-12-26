@@ -304,7 +304,8 @@ Heeft minder dan 80% het goed, dan doen we 2c samen op het bord. Pas daarna gaat
 # Nu jij: werk verder op het werkblad
 
 - Havo: 3 en 4a-c. Vwo: 4 en 6
-- Twee minuten alleen. Vast? Buur, ik
+- De eerste twee minuten werk je alleen
+- Vast? Lees een hint, vraag je buur
 - Klaar? Begin aan opdracht 7
 
 Thuis havo: 5 en 7. Thuis vwo: 3, 7 en de rest van 6.
@@ -313,7 +314,7 @@ Thuis havo: 5 en 7. Thuis vwo: 3, 7 en de rest van 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Ik begin pas als controle 6 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Eerst de volgorde: van 0:34 tot 0:36 werkt iedereen alleen en kijk ik rond. Van 0:36 tot 0:41 zit ik aan één tafel met wie controle 6 fout had (opdracht 2b) en wie in D1.9 fase 2 niet haalde (de spoortabel van thuis). Van 0:41 tot 0:46 teken ik af wie nog op het bord staat, met één vraag per leerling. Wie niet aan de beurt komt, levert wel in; die vraag stel ik in D1.11.
 Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 4 is op de computer.
 Dit gaat vaak mis: de haakjes vergeten bij de aanroep (er gebeurt dan niets), de dubbele punt vergeten na def, de aanroep per ongeluk ingesprongen zodat hij in het blok van de functie staat.

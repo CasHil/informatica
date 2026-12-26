@@ -132,10 +132,10 @@ De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 4 en 6. De vol
 | 3 | verdieping | Vier programma's met een fout herstellen | in de les | huiswerk |
 | 4 | vastzetting en synthese | Kopieerwerk vervangen door `aftellen()`; vwo ook een lus erin | a tot c in de les | in de les |
 | 5 | synthese | Een functie `lijn()` schrijven en op één plek aanpassen | huiswerk | overslaan |
-| 6 | verdieping | Een functie die een functie aanroept: twee bladwijzers | extra | in de les, d en e thuis |
+| 6 | verdieping | Een functie die een functie aanroept: twee bladwijzers | extra | in de les, d en e thuis als het niet af is |
 | 7 | synthese | Een eigen lied met een refrein als functie | huiswerk | huiswerk |
 
-Dit moet in de les af. Vwo: opdracht 4 en 6a tot en met 6c.
+Dit moet in de les af. Havo: opdracht 3 en 4a tot en met 4c. Vwo: opdracht 4 en 6a tot en met 6c.
 
 Huiswerk: havo maakt opdracht 5 en 7 (ongeveer 20 minuten), vwo maakt opdracht 3, 7 en de rest van 6 (ongeveer 25 minuten). Wat van de eigen route niet af is, komt erbij. Opdracht 7c is extra. Zonder computer thuis schrijft de leerling de programma's op papier en test ze de volgende les.
 
