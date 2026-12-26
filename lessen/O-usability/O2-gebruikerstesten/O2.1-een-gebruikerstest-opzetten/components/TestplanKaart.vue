@@ -28,8 +28,8 @@ const vakken = [
 </template>
 
 <style>
-.tk { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
-.tk-vak { display: grid; grid-template-columns: 190px 1fr; gap: 16px; align-items: baseline; padding: 10px 16px; border-radius: var(--r-sm); font-size: 22px; line-height: 1.25; box-shadow: inset 0 0 0 2px var(--c-sage); min-height: 66px; }
+.tk { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.tk-vak { display: grid; grid-template-columns: 190px 1fr; gap: 16px; align-items: baseline; padding: 10px 16px; border-radius: var(--r-sm); font-size: 22px; line-height: 1.25; box-shadow: inset 0 0 0 2px var(--c-sage); min-height: 58px; }
 .tk-vak b { color: var(--c-forest); font-size: 24px; }
 .tk-vak span { opacity: 0; transition: opacity 0.3s; }
 .tk-vak.is-open span { opacity: 1; }

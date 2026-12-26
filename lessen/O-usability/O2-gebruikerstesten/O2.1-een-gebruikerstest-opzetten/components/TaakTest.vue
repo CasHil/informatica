@@ -50,7 +50,7 @@ const telling = computed(() => (stap.value ? uitkomst[stap.value - 1].filter((u)
             <em>{{ u.ok ? u.s + ' s' : 'gestopt' }}</em>
           </div>
         </div>
-        <p class="tt-uit">{{ telling }} van 6 testers slaagt</p>
+        <p class="tt-uit">{{ telling }} van 6 testers slagen</p>
       </template>
     </div>
   </div>

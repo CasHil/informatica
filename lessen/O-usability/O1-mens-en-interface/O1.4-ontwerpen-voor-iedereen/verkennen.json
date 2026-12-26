@@ -3,7 +3,7 @@
     "component": "KleurBord",
     "slug": "kleur-als-enig-teken",
     "titel": "Kleur als enig teken",
-    "intro": "Op dit vertrekbord zegt alleen de kleur van het bolletje of een trein te laat is. Klik op **Volgende**: je ziet het bord zoals iemand die rood en groen moeilijk uit elkaar houdt, dan in grijstinten, en dan verbeterd.",
+    "intro": "Kun je dit bord nog lezen als de kleur wegvalt? Een bolletje zegt of een trein te laat is. Klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Rood-groenkleurenblind",
@@ -40,7 +40,7 @@
     "component": "KegelBeeld",
     "slug": "kegeltjes-in-je-oog",
     "titel": "Kegeltjes in je oog",
-    "intro": "Je ziet hoe sterk de kegeltjes **L** en **M** in je oog reageren op een rood en een groen lampje. De getallen zijn gekozen om het idee te laten zien. Ga met **Volgende** door de stappen.",
+    "intro": "Hoe kunnen rood en groen er hetzelfde uitzien? Je ziet hoe kegeltjes **L** en **M** op twee lampjes reageren. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Kegeltjes",
@@ -72,7 +72,7 @@
     "component": "ContrastRij",
     "slug": "contrast-van-tekst",
     "titel": "Contrast van tekst",
-    "intro": "Je ziet vier keer dezelfde zin in grijs op wit, steeds donkerder. Kijk eerst welke regel je goed kunt lezen. Klik dan op **Volgende** voor het contrast van elke regel als getal, en de grens.",
+    "intro": "Welke grijze tekst is donker genoeg? Je ziet vier keer dezelfde zin. Kies eerst op het oog en klik dan op **Start**.",
     "begrippen": [
       {
         "term": "Contrast",
@@ -104,7 +104,7 @@
     },
     "opdrachten": [
       {
-        "vraag": "Schrijf eerst op welke regels (A tot D) je goed kunt lezen. Ga dan met **Volgende** door de getallen. Klopt het?",
+        "vraag": "Schrijf eerst op welke regels (A tot D) je goed kunt lezen. Klik dan op **Start** en ga door de getallen. Klopt het?",
         "antwoord": "A is 1,92 : 1, B is 2,85 : 1, C is 4,54 : 1 en D is 7,00 : 1. Op het oog kun je contrast niet goed beoordelen."
       },
       {
@@ -122,7 +122,7 @@
     "component": "ScherCheck",
     "slug": "toegankelijkheid-controleren",
     "titel": "Toegankelijkheid controleren",
-    "intro": "Dit bestelscherm controleer je met drie vragen, rechts. Klik op **Volgende**: bij elke vraag licht het deel op waar het misgaat. De laatste stap laat het verbeterde scherm zien.",
+    "intro": "Wie kan dit bestelscherm niet goed gebruiken? Drie vragen helpen je zoeken. Klik op **Start**, daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Toegankelijk",
@@ -161,7 +161,7 @@
     "dia": 10,
     "slug": "tijdelijke-en-situationele-beperkingen",
     "titel": "Tijdelijke en situationele beperkingen",
-    "intro": "Elke rij hoort bij een manier waarop je een app gebruikt: zien, horen, bewegen of denken. Klik op **Volgende** voor de volgende rij en lees van links naar rechts: altijd, een tijdje, nu even.",
+    "intro": "Wie heeft wel eens hulp van het ontwerp nodig? Elke rij is zien, horen, bewegen of denken. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Beperking",

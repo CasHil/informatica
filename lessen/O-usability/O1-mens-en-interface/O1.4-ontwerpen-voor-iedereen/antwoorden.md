@@ -1,4 +1,4 @@
-# Antwoorden O1.4: Ontwerpen voor iedereen
+# Antwoorden O1.4: Toegankelijk ontwerpen voor iedereen
 
 Alle getallen zijn nagerekend met de Python-code van opdracht 5.
 
@@ -116,8 +116,14 @@ Veelgemaakte fout: het `#` meenemen, bijvoorbeeld `int(kleur[0:2], 16)`. Dan gee
 
 **d.** Eigen antwoord, met de gemeten verhouding erbij.
 
+## Opdracht 7 (extra)
+
+**a.** Bijvoorbeeld: ondertitels bedekken een stuk van het beeld. Grote knoppen nemen ruimte in, dus je moet vaker scrollen. Een geluid bij een fout stoort anderen in een stil lokaal.
+
+**b.** Laat de gebruiker kiezen: ondertitels aan of uit, geluid aan of uit, grotere tekst als instelling.
+
 ## Exit-ticket
 
 1. Doel 1. Werken de M-kegeltjes niet, dan geven rood en groen bij het L-kegeltje hetzelfde signaal. Het verschil tussen L en M, dat de hersenen vergelijken, ontbreekt. Een antwoord met "kegeltjes" en "vergelijken" is goed. Veelgemaakte antwoorden: "die ziet geen kleur" en "die ogen zijn kapot".
-2. Doel 2. Voor gewone tekst niet, die moet 4,5 : 1 halen. Voor grote tekst wel, die mag 3 : 1. Veelgemaakt antwoord: "ja, 3,54 is groter dan 3", zonder te letten op gewone of grote tekst.
-3. Doel 3. Bijvoorbeeld ondertitels: die helpen ook wie in een stille of lawaaiige ruimte kijkt. Veelgemaakte fout: een aanpassing zonder te zeggen wie er nog meer iets aan heeft.
+2. Doel 2. Voor gewone tekst niet, die moet 4,5 : 1 halen. Voor grote tekst wel, die mag 3 : 1. Veelgemaakt antwoord: "ja, 4,2 is groter dan 3", zonder te letten op gewone of grote tekst.
+3. Doel 3. Bijvoorbeeld een grotere knop: die helpt ook wie in de trein staat of een arm in het gips heeft. Veelgemaakte fout: een aanpassing zonder te zeggen wie er nog meer iets aan heeft.
