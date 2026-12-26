@@ -86,13 +86,7 @@ Zeg tot slide 4 niets over kleurenblindheid. Vraag bij klik 1: "Wat is er verand
 
 **Slide 13, 4 minuten.** Een bestelscherm voor een treinkaartje. Stel steeds dezelfde drie vragen; vanaf klik 2 zegt de klas de vraag mee. Vraag na elke klik: "Wie heeft hier last van, en wanneer nog meer?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik kijk eerst naar het hele scherm: een naamveld, een datumveld met een rood randje en een knop." |
-| 1 | "Vraag 1: wat als de kleur wegvalt? Dan is het randje grijs, en er staat niets bij dat de datum fout is. Kleur is hier de enige boodschapper." |
-| 2 | "Vraag 2: is de tekst donker genoeg? Naam en Reisdatum zijn lichtgrijs, ongeveer 2,3 tegen 1. De grens is 4,5. Dat haalt het niet." |
-| 3 | "Vraag 3: kan ik alles goed raken? De knop Koop is 12 pixels hoog, de grens is 24. In een rijdende trein mis je hem." |
-| 4 | "Verbeterd: tekst bij de fout, met een driehoek. Donkere labels, 7 tegen 1. Een grote knop. Daar heeft ook iedereen in de zon of met één hand iets aan." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -113,13 +107,13 @@ Wat een fout antwoord betekent:
 - Moment 4, A: groter lettertype betekent een grens van 3 : 1, maar 2,85 haalt ook die niet.
 - Moment 5, "horen" bij geval 3: de leerling kijkt naar de lijn, niet naar wie die niet kan zien.
 
-**Slide 15, 3 minuten.** Dit is werkblad opdracht 1. De klas schrijft per geval de groep en een aanpassing op het wisbordje, alleen, in 2 minuten. Loopt iemand vast, help dan met een vraag ("Wat mist de gebruiker hier precies: beeld, geluid, beweging of overzicht?").
+**Slide 15, 3 minuten.** Dit zijn de gevallen van werkblad opdracht 1; het blad komt pas hierna. De klas schrijft per geval de groep en een aanpassing op het wisbordje, alleen, in 2 minuten. Loopt iemand vast, help dan met een vraag ("Wat mist de gebruiker hier precies: beeld, geluid, beweging of overzicht?").
 
 ## Zelfstandig werken
 
 **Slide 16, 12 minuten.** Begin pas als moment 4 en 5 goed gingen. Ging moment 5 slecht, doe geval 3 dan eerst klassikaal.
 
-De slide noemt de route: havo maakt opdracht 2 en 4, vwo opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5 of 6. Huiswerk: havo opdracht 6 (ongeveer 8 minuten), vwo opdracht 5 (ongeveer 20 minuten, computer met Python nodig).
+De slide noemt de route: havo maakt opdracht 2 en 4, vwo opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 7. Huiswerk: havo opdracht 6 (ongeveer 8 minuten), vwo opdracht 5 (ongeveer 20 minuten, computer met Python nodig), allebei ook wat niet af is. Wie thuis geen computer heeft, doet opdracht 5 op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -129,6 +123,7 @@ De slide noemt de route: havo maakt opdracht 2 en 4, vwo opdracht 3 en 4. De eer
 | 4 | Een aanmeldscherm verbeteren | in de les, drie problemen | in de les, vier problemen |
 | 5 | Contrast in Python | extra | thuis |
 | 6 | Wat zegt de wet? | thuis | extra |
+| 7 | Kan helpen ook hinderen? | extra | extra |
 
 Wie bij moment 4 of 5 fout had, doet opdracht 2 eerst met jou. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4).
 
@@ -148,7 +143,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 - **Havo:** beoordelen met verhoudingen die er al staan (opdracht 2), drie problemen in opdracht 4. De formule hoort niet bij havo.
 - **Vwo:** de verhouding zelf uitrekenen (opdracht 3), vier problemen in opdracht 4, en de berekening in Python (opdracht 5).
-- **Sneller klaar:** opdracht 5 of 6.
+- **Sneller klaar:** opdracht 7.
 - **Meer steun nodig:** laat bij opdracht 1 de tabel van slide 11 op het scherm staan; opdracht 4 heeft een voorbeeldregel.
 
 ## Misconcepties
@@ -169,7 +164,7 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 16: het kader bovenaan verklapt de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, en een goede projector: slide 3 en 8 hangen van kleur af.
 - Slide 3 gebruikt een kleurfilter. Laat de dia's zien in het venster dat de klas ziet; in de presentatorweergave kan het filter ontbreken.
 - Vwo: een computer met Python voor opdracht 5 (mag thuis).

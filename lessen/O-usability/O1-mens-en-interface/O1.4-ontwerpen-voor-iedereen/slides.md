@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema O Usability, subdomein O1 Gebruikersinter
 layout: cover
 ---
 
-# Ontwerpen voor iedereen
+# Toegankelijk ontwerpen voor iedereen
 
-Kleur, contrast en wie het nodig heeft
+Wat als niet iedereen ziet wat jij ziet?
 
 <!--
 Les O1.4. Vorige les: O1.3 Mikken en kiezen (Fitts en Hick). Volgende les: O2.1 Een gebruikerstest opzetten.
@@ -74,9 +74,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Rood-groen uitleggen met kegeltjes, in twee zinnen
-- Beoordelen: haalt dit contrast 4,5 : 1?
-- Aanpassing noemen en wie het ook helpt
+- Uitleggen waarom rood en groen verdwijnen
+- Met een getal beoordelen of tekst leesbaar is
+- Een aanpassing noemen en wie die helpt
 
 </Stagger>
 
@@ -256,20 +256,20 @@ clicks: 2
 2. Een knop van 14 px in de hoek
 3. Een grafiek met lijnen die alleen door kleur verschillen
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 Schrijf per geval op je wisbordje: zien, horen, bewegen of denken, en één aanpassing.
 
-</div>
+</v-click>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
 1: horen, ondertitels. 2: bewegen, een grotere knop. 3: zien, een andere lijnvorm of een label bij elke lijn.
 
-</div>
+</v-click>
 
 <!--
-CONTROLE 5, jij doet (0:30 tot 0:33). Werkblad opdracht 1. Eerst klik ik: de leerlingen schrijven per geval de groep en een aanpassing op, zelfstandig, 2 minuten. Loopt iemand vast, dan help ik met een vraag ("Wat mist de gebruiker hier precies?"). Op mijn teken tegelijk omhoog (dit is de controle voor het zelfstandig werken).
+CONTROLE 5, jij doet (0:30 tot 0:33). Dit zijn de gevallen van werkblad opdracht 1; het blad deel ik pas hierna uit. Eerst klik ik: de leerlingen schrijven per geval de groep en een aanpassing op, zelfstandig, 2 minuten. Loopt iemand vast, dan help ik met een vraag ("Wat mist de gebruiker hier precies?"). Op mijn teken tegelijk omhoog (dit is de controle voor het zelfstandig werken).
 Met klik 2 toon ik de antwoorden. Meerdere aanpassingen zijn goed, zolang de groep klopt.
 Wie bij 3 "horen" schrijft, kijkt naar het soort informatie (een lijn) en niet naar wie het niet ziet.
 Ik ga pas door naar het zelfstandig werken als ongeveer 80% de groep en de aanpassing goed heeft. Anders los ik geval 3 samen met de klas op.
@@ -279,22 +279,18 @@ Ik ga pas door naar het zelfstandig werken als ongeveer 80% de groep en de aanpa
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2 en 4
-- Vwo: opdracht 3 en 4
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo maakt nu opdracht 2 en 4.
+- Vwo maakt nu opdracht 3 en 4.
+- Werk eerst twee minuten alleen.
+- Vast? Lees een hint, vraag je buur.
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5 of 6.
-
-</div>
+Thuis havo: 6. Thuis vwo: 5. Ook wat niet af is. Klaar? Opdracht 7.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging. Ging die niet goed, doe dan eerst geval 3 klassikaal.
-Ik noem de route, zeg dat de eerste twee minuten iedereen alleen werkt, en zet de timer aan. Vast? Eerst de buur, dan ik.
+Ik deel het werkblad uit, noem de route en zet de timer aan. De eerste twee minuten werkt iedereen alleen. Vast? Eerst een hint onderaan het werkblad, dan de buur, dan ik.
 Havo: opdracht 2 (4 minuten) en 4 (7 minuten). Vwo: opdracht 3 (6 minuten) en 4 (5 minuten).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2. Daarna vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Huiswerk: havo opdracht 6 (de wet), vwo opdracht 5 (Python, computer nodig).
 -->

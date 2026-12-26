@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je maakt een scherm bruikbaar voor veel meer mensen, ook als iemand iets niet goed kan.
+
 > **De regels van vandaag.** Zeg nooit alleen met kleur wat iets betekent. Gewone tekst heeft een contrast van minstens **4,5 : 1**, grote tekst (vanaf ongeveer 24 px) minstens **3 : 1**. Beperkingen horen bij vier groepen: **zien**, **horen**, **bewegen** en **denken**.
 
 ## Opdracht 1: groep en aanpassing
@@ -134,3 +136,30 @@ Lees dit fragment.
 **d.** Kies een stuk tekst op de website van je school of gemeente. Meet het contrast met een kleurkiezer of met de contrastmeter van je browser. Haalt het 4,5 : 1?
 
 ...............................................................................................
+
+## Opdracht 7: kan helpen ook hinderen? (extra)
+
+**a.** Bestaat er een aanpassing die de ene gebruiker helpt en een andere in de weg zit? Geef een voorbeeld.
+
+...............................................................................................
+
+**b.** Hoe ontwerp je het zo dat allebei tevreden zijn?
+
+...............................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Vraag bij elk geval: wat kan iemand hier niet waarnemen of niet doen?
+- **Opdracht 2, hint 1.** Vergelijk het getal in de rij met de grens boven de kolom.
+- **Opdracht 2, hint 2.** Bij c: de kleur van de letters blijft. Wat kun je dan nog veranderen?
+- **Opdracht 3, hint 1.** Volg de stappen uit het kader van boven naar beneden. Rond pas aan het eind af.
+- **Opdracht 3, hint 2.** Bij c: vergelijk je twee uitkomsten en de twee getallen waarmee je begon.
+- **Opdracht 4, hint 1.** Vraag bij elk probleem: wie merkt hier niets van wat het scherm wil zeggen?
+- **Opdracht 4, hint 2.** Kijk naar de voorbeeldregel onder de tabel en doe het zo voor probleem 2.
+- **Opdracht 5, hint 1.** Kijk in opdracht 3 welke stap elke functie doet.
+- **Opdracht 5, hint 2.** Begin met `helderheid`: roep `lineair` drie keer aan en gebruik de drie gewichten.
+- **Opdracht 6, hint 1.** Onderstreep in het fragment welke organisaties genoemd worden.
+- **Opdracht 6, hint 2.** Bij c: stel dat twee mensen het oneens zijn over "goed leesbaar". Hoe beslis je dat?
+- **Opdracht 7, hint 1.** Neem de aanpassingen van vandaag en stel je een heel klein scherm of een stille klas voor.
