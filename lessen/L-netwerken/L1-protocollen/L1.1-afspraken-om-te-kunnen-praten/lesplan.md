@@ -98,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1a | 7 | Is "eerst de naam, dan de datum" een afspraak over het formaat? (ja of nee) | Ja | 1 | Terug naar ronde 2: de klas koos de vorm van het bericht, niet de gegevens zelf |
-| 1 | 11 | Het eerste bericht is `BESTEL 2 jam`: welk deel is geschonden? | B (de volgorde) | 1 | Nog een voorbeeld: `HOI` met een cijfer in plaats van een naam. Formaat of volgorde? |
+| 1 | 11 | Het eerste bericht is `BESTEL 2 jam`: welk deel is geschonden? | B (de volgorde) | 1 | Nog een voorbeeld: `HOI Sam Jansen`. Formaat of volgorde? (formaat: een naam is één woord) |
 | 1b | 11 | Is het protocol BESTEL een programma? (ja of nee) | Nee | 1 | Zeg: een protocol is de afspraak; een programma volgt die afspraak |
 | 2 | 14 | Vier berichten: geldig of fout? | geldig, fout, fout, geldig | 2 | Doe slide 13 opnieuw voor met `bestel 2 kaas` |
 | 3 | 15 | Welk bericht komt op het verkeerde moment? | D (bericht 5) | 2 | Slide 12, rechterkolom: volg de regels met je vinger |

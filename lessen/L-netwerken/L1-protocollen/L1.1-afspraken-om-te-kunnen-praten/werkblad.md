@@ -32,7 +32,7 @@ Je hebt dit protocol bij alle opdrachten nodig. Een klant bestelt pannenkoeken b
 
 - Elk bericht is één regel.
 - Een bericht begint met een opdracht in hoofdletters: `HOI`, `BESTEL` of `DAG`.
-- De berichten zijn `HOI naam`, `BESTEL aantal soort` en `DAG`. Tussen de delen staat een spatie.
+- De berichten zijn `HOI naam`, `BESTEL aantal soort` en `DAG`. Tussen de delen staat een spatie. Een naam is één woord, een soort ook.
 - Het aantal is één cijfer van 1 tot en met 9.
 - De server antwoordt `OK`, `OK prijs` (3 euro keer het aantal) of `FOUT reden`. Op `DAG` antwoordt hij `DAG`.
 
@@ -167,7 +167,7 @@ Een slimme deurbel stuurt een melding naar je telefoon. Met je telefoon kun je d
 
 ## Opdracht 5: Programmeer een server in Python
 
-De functie `antwoord` bekijkt één bericht en geeft het antwoord van de server. Ze kijkt alleen naar het formaat. `isdigit()` geeft `True` als de tekst alleen uit cijfers bestaat.
+De functie `antwoord` bekijkt één bericht en geeft het antwoord van de server. Ze kijkt alleen naar het formaat. `isdigit()` geeft `True` als de tekst alleen uit cijfers bestaat. Typ de code over in een nieuw bestand.
 
 ```python
 def antwoord(bericht):
@@ -283,4 +283,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 1.** Kijk wie de eerste regel stuurt. Kijk daarna waar elk antwoord van de server mee begint.
 - **Opdracht 6, hint 2.** Bij d: is de regel zelf goed geschreven? En komt hij op het goede moment?
 - **Opdracht 7, hint 1.** Aan welke regel ziet de server dat de tekst klaar is?
-- **Opdracht 7, hint 2.** Het mailprogramma mag de regel veranderen, als de server het weer kan terugdraaien.
+- **Opdracht 7, hint 2.** Welke twee computers krijgen deze regel te zien? Wat zou elk ermee kunnen doen?

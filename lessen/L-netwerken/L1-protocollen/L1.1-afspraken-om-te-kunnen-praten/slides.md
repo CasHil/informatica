@@ -165,7 +165,7 @@ clicks: 6
 UITLEG stap 2 (0:15 tot 0:18). Eén nieuw idee: ook de volgorde van de berichten is afgesproken. Denk aan een pannenkoekenhuis waar je via je telefoon bestelt met het bericht BESTEL.
 Vóór elke klik vraag ik de klas: "Wie is aan de beurt? Wat zegt hij?" De gele naam boven de lijn laat zien wie aan de beurt is. De klas voorspelt, dan klik ik. De klas let op de gele naam en op wat afwijkt van de voorspelling. Na klik 2 verklaart een leerling waarom de klant niet meteen BESTEL kan sturen.
 Klik 1 tot en met 4: de klant begint met HOI en zijn naam, de server zegt OK, de klant bestelt twee jam, de server noemt de prijs. Klik 5 en 6: DAG en DAG.
-Vraag na klik 2: "Wat zou er gebeuren als de klant meteen BESTEL stuurt, zonder HOI?" Laat een paar leerlingen antwoorden; dit is de opmaat naar controle 1.
+Vraag na klik 2: "Wat zou er gebeuren als de klant meteen BESTEL stuurt, zonder HOI?" Laat een paar leerlingen antwoorden; dit is de opmaat naar controle 1. Verwacht: FOUT volgorde.
 Wat hier nog niet aan bod komt: wat er gebeurt als een bericht niet of dubbel aankomt (L1.3) en hoe het bericht zelf door het net gaat (L1.2).
 -->
 
@@ -195,7 +195,7 @@ Welk deel van de afspraak klopt niet?
 CONTROLE 1 (0:18 tot 0:20). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed is B. Het bericht zelf is volledig in orde (BESTEL, een cijfer, een soort): het formaat klopt. Maar het komt voor HOI: de volgorde klopt niet.
 Wie A kiest, kijkt alleen naar de vorm van het bericht en niet naar het moment. Wie C kiest, haalt de twee door elkaar. Wie D kiest, ziet de fout niet. Ik ga terug naar slide 9 (klik 3) en vraag: wanneer komt het bericht eigenlijk binnen?
-Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: "HOI" met het cijfer 5 erachter in plaats van een naam. Is dat een formaatfout of een volgordefout? Daarna ga ik verder.
+Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord: "HOI Sam Jansen". Is dat een formaatfout of een volgordefout? Goed: een formaatfout, want een naam is één woord. Daarna ga ik verder.
 Wisbordvraag (controle 1b): "Is het protocol BESTEL een programma, ja of nee?" Goed is nee: een protocol is de afspraak, een programma volgt die afspraak.
 -->
 
@@ -213,7 +213,7 @@ class: cols-2-slide
 - Eén regel per bericht
 - HOI naam, BESTEL aantal soort, DAG
 - Opdracht in hoofdletters
-- Aantal: een cijfer van 1 tot en met 9
+- Aantal: 1 tot en met 9
 
 </div>
 <div>
