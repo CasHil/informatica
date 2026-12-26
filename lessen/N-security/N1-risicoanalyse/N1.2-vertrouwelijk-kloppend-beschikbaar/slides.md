@@ -189,7 +189,7 @@ clicks: 3
 <!--
 UITLEG stap 3, vervolg (0:22 tot 0:24). Per rij eerst iedereen op het wisbordje: hoeveel uur? Dan klik ik. De klas let op hoe elke extra negen de uitval tien keer kleiner maakt; een leerling verklaart waarom 99% toch ruim drie dagen is.
 Rekenen: een jaar heeft 365 × 24 = 8760 uur. Bij 99% valt 1% uit: 8760 × 0,01 = 87,6 uur. Bij 99,9%: 0,1%, dus 8,76 uur. Bij 99,99%: 0,01%, dus 0,876 uur, ongeveer 52,6 minuten.
-Ik zeg: "Elke extra negen maakt de uitval tien keer kleiner. Dat kost ook tien keer meer moeite en geld." Dat is weer een afweging.
+Ik zeg: "Elke extra negen maakt de uitval tien keer kleiner. Dat kost veel meer moeite en geld." Dat is weer een afweging.
 Wie de uitkomsten ver ernaast schat, denkt dat 99% bijna 100% is: ja, maar 1% van een jaar is nog steeds ruim drie dagen.
 -->
 
@@ -224,15 +224,15 @@ Eerst laat ik de klas voorspellen wat er verschijnt, dan klik ik. Ik loop de cod
 clicks: 1
 ---
 
-# Een dienst belooft 99,9%. Hoeveel uur stil per jaar?
+# Een dienst belooft 99,8%. Hoeveel uur stil per jaar?
 
-<Keuze :opties="['0,9 uur', '8,8 uur', '87,6 uur', '876 uur']" :goed="1" />
+<Keuze :opties="['1,8 uur', '17,5 uur', '87,6 uur', '175 uur']" :goed="1" />
 
 <!--
 CONTROLE 4 (0:25 tot 0:26), doel 3. De bordjes gaan tegelijk omhoog, dan klik ik.
-Goed: B (8,76 uur). Wie A kiest, neemt 0,01% in plaats van 0,1% van 8760 uur: een factor tien te klein. Wie C kiest, neemt 1% in plaats van 0,1%. Wie D vergeet het percentage helemaal: 10% van het jaar.
-CONTROLE 4b, doel 3, mondeling op het wisbordje: "Is 99,9% het deel van het jaar dat de dienst uitvalt? Ja of nee." Goed: nee, het is het deel dat hij werkt. Wie ja zegt, verwart het percentage met de uitvaltijd: ik schrijf 99,9% werkt en 0,1% valt uit op het bord.
-Heeft minder dan 80% het goed, dan reken ik samen met de klas de rij op het bord uit: 100 min 99,9 is 0,1; 0,1% van 8760 is 8,76.
+Goed: B (17,52 uur). Wie A kiest, neemt 0,02% in plaats van 0,2% van 8760 uur: een factor tien te klein. Wie C kiest, neemt 1% in plaats van 0,2%. Wie D kiest, neemt 2%: tien keer te groot.
+CONTROLE 4b, doel 3, mondeling op het wisbordje: "Is 99,8% het deel van het jaar dat de dienst uitvalt? Ja of nee." Goed: nee, het is het deel dat hij werkt. Wie ja zegt, verwart het percentage met de uitvaltijd: ik schrijf 99,8% werkt en 0,2% valt uit op het bord.
+Heeft minder dan 80% het goed, dan reken ik samen met de klas de rij op het bord uit: 100 min 99,8 is 0,2; 0,2% van 8760 is 17,52.
 -->
 
 ---
@@ -252,7 +252,7 @@ VOORDOEN (0:26 tot 0:30), hardop denken. Eerst de drie eigenschappen, dan de afw
 Klik 1: "Eerst geheim. Als de vragen vooraf uitlekken, is de toets niets meer waard. Hoog."
 Klik 2: "Dan kloppend. Wat als een antwoord verloren gaat of wordt veranderd? Het systeem bewaart na elke vraag, dus een verloren antwoord is zeldzaam. Midden."
 Klik 3: "Bereikbaar. Alleen tijdens het uur van de toets, maar dan is uitval een ramp: iedereen moet opnieuw. Dus hoog, maar alleen in dat uur."
-Dan de afweging, zonder klik, uit mijn hoofd: "Een maatregel: de toets alleen vanaf het schoolnetwerk. Dat verhoogt geheim, want niemand kan thuis meekijken. Het verlaagt bereikbaar: valt het schoolnetwerk uit, dan kan niemand toetsen. Mijn oplossing: antwoorden lokaal bewaren, dan kan de toets doorgaan."
+Dan de afweging, zonder klik, uit mijn hoofd: "Een maatregel: de toets alleen vanaf het schoolnetwerk. Dat verhoogt geheim, want niemand kan thuis meekijken. Het verlaagt bereikbaar: valt het schoolnetwerk uit, dan kan niemand toetsen. Antwoorden bewaren op het apparaat zelf: wie al begonnen is, kan doorwerken als het netwerk uitvalt."
 Vanaf klik 2 laat ik de klas eerst het niveau zeggen.
 -->
 
@@ -310,11 +310,11 @@ Opdracht 4, 5 en 6 hebben een computer nodig of zijn extra: huiswerk.
 
 1. Webagenda huisarts: hoog, midden of laag? Waarom?
 2. Alles met één sleutel: wat omhoog, wat omlaag?
-3. 99,99%: hoeveel minuten stil per jaar?
+3. 99,95%: hoeveel uur stil per jaar?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur.
-1: geheim hoog (medische gegevens), kloppend hoog (verkeerde medicijnen), bereikbaar midden of hoog: reden telt (doel 1). 2: geheim omhoog; bereikbaar omlaag want sleutel kwijt is alles kwijt (doel 2). 3: ongeveer 53 minuten (52,6) (doel 3).
+1: geheim hoog (medische gegevens), kloppend hoog (verkeerde medicijnen), bereikbaar midden of hoog: reden telt (doel 1). 2: geheim omhoog; bereikbaar omlaag want sleutel kwijt is alles kwijt (doel 2). 3: ongeveer 4,4 uur (4,38) (doel 3).
 Na de les noteer ik per antwoord het percentage (goed … %, fout … %). Is minder dan 80% goed bij vraag 2, dan geef ik aan het begin van N1.3 één voorbeeld van mij op het bord.
 -->
 

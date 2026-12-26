@@ -169,4 +169,4 @@ Naam: ............................................
 
 1. De webagenda van de huisarts. Per eigenschap hoog, midden of laag, met één zin reden.
 2. Je versleutelt alle bestanden met één sleutel. Wat gaat omhoog en wat kan omlaag?
-3. Een dienst belooft 99,99%. Hoeveel minuten per jaar is hij uit de lucht?
+3. Een dienst belooft 99,95%. Hoeveel uur per jaar is hij uit de lucht?

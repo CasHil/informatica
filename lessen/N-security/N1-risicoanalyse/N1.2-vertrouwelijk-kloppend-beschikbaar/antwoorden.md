@@ -116,7 +116,7 @@ def haalbaar(percentage, max_uren):
 
 1. (T2, doel 1) Een goed voorbeeld: geheim hoog (medische gegevens zijn privé), kloppend hoog (een verkeerde afspraak of medicijn kan schade geven), bereikbaar midden of hoog (zonder agenda geen afspraken, maar de praktijk kan bellen). De reden telt, niet het niveau. Veelgemaakt: alle drie hoog zonder reden, of alleen een niveau.
 2. (T1, doel 2) Geheim omhoog. Bereikbaar omlaag: raakt de sleutel kwijt, dan is alles kwijt. Veelgemaakt: "alles gaat omhoog" (de maatregel heeft geen prijs).
-3. (T1, doel 3) Ongeveer 53 minuten (52,6). Veelgemaakt: 5,26 (verkeerde macht van tien), 8,76 uur (het verkeerde percentage) of 0,01 minuten.
+3. (T1, doel 3) Ongeveer 4,4 uur (4,38). Veelgemaakt: 0,44 (verkeerde macht van tien), 8,76 (het percentage 99,9 genomen) of 43,8 (0,5% in plaats van 0,05%).
 
 ## Veelgemaakte fouten
 

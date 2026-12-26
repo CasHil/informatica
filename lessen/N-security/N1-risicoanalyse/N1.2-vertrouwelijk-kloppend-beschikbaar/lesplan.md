@@ -86,7 +86,7 @@ Daarna mondeling, met een naamstokje en drie seconden wachttijd: "Wat geeft `(10
 | 2 | "Dan kloppend. Wat als een antwoord verloren gaat of verandert? Het systeem bewaart na elke vraag, dus dat is zeldzaam. Midden." |
 | 3 | "Bereikbaar. Alleen tijdens het uur van de toets, maar dan is uitval een ramp: iedereen moet opnieuw. Hoog, maar alleen in dat uur." |
 
-Daarna de afweging, zonder klik: "De toets mag alleen vanaf het schoolnetwerk. Dat verhoogt geheim, want niemand kijkt thuis mee. Het verlaagt bereikbaar: valt het schoolnetwerk uit, dan kan niemand toetsen; daarom bewaar ik de antwoorden lokaal."
+Daarna de afweging, zonder klik: "De toets mag alleen vanaf het schoolnetwerk. Dat verhoogt geheim, want niemand kijkt thuis mee. Het verlaagt bereikbaar: valt het schoolnetwerk uit, dan kan niemand toetsen; daarom bewaar ik de antwoorden op het apparaat zelf: wie al begonnen is, kan doorwerken als het netwerk uitvalt."
 
 ## Begeleide inoefening en controle van begrip
 
@@ -98,8 +98,8 @@ Bij elk moment antwoordt iedereen tegelijk op het wisbordje, en je gaat pas verd
 | 2 | 7 | Brandmelder op school: welke eigenschap weegt het zwaarst? | C, beschikbaarheid | 1 | Nog een geval (de weer-app), met de reden erbij |
 | 2b | 7 | "Geheim is hoog, want ik vind het belangrijk." Is dat een goede reden? (ja of nee) | Nee | 1 | Vraag: "Wat gaat er mis als het uitvalt, en voor wie?" |
 | 3 | 9 | Bewaker bij het archief: wat gaat omhoog en omlaag? | A, geheim omhoog en bereikbaar omlaag | 2 | Nog een maatregel op het bord: een kopie op een andere plek |
-| 4 | 13 | Dienst belooft 99,9%: hoeveel uur per jaar uit de lucht? | B, 8,8 uur | 3 | Samen: 100 min 99,9 is 0,1, en 0,1% van 8760 |
-| 4b | 13 | Is 99,9% het deel van het jaar dat de dienst uitvalt? (ja of nee) | Nee, het is het deel dat hij werkt | 3 | Zeg: 99,9% werkt, 0,1% valt uit; schrijf beide op het bord |
+| 4 | 13 | Dienst belooft 99,8%: hoeveel uur per jaar uit de lucht? | B, 17,5 uur | 3 | Samen: 100 min 99,8 is 0,2, en 0,2% van 8760 |
+| 4b | 13 | Is 99,8% het deel van het jaar dat de dienst uitvalt? (ja of nee) | Nee, het is het deel dat hij werkt | 3 | Zeg: 99,8% werkt, 0,2% valt uit; schrijf beide op het bord |
 | 5 | 15 | Eigen maatregel voor het huisartsdossier | zie hieronder | 2 | Opdracht 1b samen doen |
 
 Wat de foute antwoorden zeggen:
@@ -107,7 +107,7 @@ Wat de foute antwoorden zeggen:
 - Moment 2, B (integriteit): de leerling denkt aan een vals alarm; vraag "Wat is erger: één keer te veel of één keer te weinig?" A: vraag "Wie wil iets weten van een alarm?"
 - Moment 2b, ja: de leerling noemt een voorkeur in plaats van de schade als het misgaat.
 - Moment 3, C (alles omhoog): de leerling denkt dat een maatregel gratis is; terug naar slide 8. B of D draait de eigenschappen om; vraag per eigenschap "Wie kan er nu wel of niet bij?"
-- Moment 4, A (0,9 uur): 0,01% van 8760 in plaats van 0,1%, een factor tien te klein. C: 1% in plaats van 0,1%. D: 10% van het jaar.
+- Moment 4, A (1,8 uur): 0,02% van 8760 in plaats van 0,2%, een factor tien te klein. C: 1% in plaats van 0,2%. D: 2%, tien keer te groot.
 - Moment 4b, ja: de leerling verwart het beschikbaarheidspercentage met de uitvaltijd.
 - Moment 5: een maatregel zonder prijs ("een goed wachtwoord"); vraag "Wat kost het?"
 
@@ -145,7 +145,7 @@ Loop eerst langs wie bij de wisbordjes twijfelde; wie bij moment 3 of 5 fout zat
 
 1. De webagenda van de huisarts: per eigenschap hoog, midden of laag, met één zin reden. (doel 1)
 2. Je versleutelt alle bestanden met één sleutel. Wat gaat omhoog en wat kan omlaag? (doel 2, goed: geheim omhoog, bereikbaar omlaag)
-3. Een dienst belooft 99,99%. Hoeveel minuten per jaar is hij uit de lucht? (doel 3, goed: ongeveer 53, precies 52,6)
+3. Een dienst belooft 99,95%. Hoeveel uur per jaar is hij uit de lucht? (doel 3, goed: ongeveer 4,4, precies 4,38)
 
 Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, geef dan aan het begin van N1.3 één voorbeeld van een maatregel met wat omhoog en omlaag gaat.
 
