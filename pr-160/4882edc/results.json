@@ -1,0 +1,2537 @@
+{
+  "version": 3,
+  "sha": "4882edc60174e19dfc775a802c51530b8ac1e827",
+  "baseSha": "f86437311ce2e0ae34ecef32e975efb916b7437a",
+  "preview": "https://pr-160.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of B1.5 opens with what the student learns",
+      "path": "/les/B1.5/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je sorteert op twee manieren en telt welke het minste werk doet.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je sorteert op twee manieren en telt welke het minste werk doet.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Verdeel en heers"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verdeel en heers"
+        }
+      ],
+      "path": "/dia/B1.6/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Verdeel en heers"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verdeel en heers"
+        }
+      ],
+      "path": "/dia/B1.6/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Verdeel en heers"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verdeel en heers"
+        }
+      ],
+      "path": "/dia/B1.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Verdeel en heers"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Verdeel en heers"
+        }
+      ],
+      "path": "/dia/B1.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat betekent het getal 214?"
+        },
+        {
+          "kind": "added",
+          "text": "Tupel of record"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens die bij elkaar horen"
+        }
+      ],
+      "path": "/dia/B2.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat betekent het getal 214?"
+        },
+        {
+          "kind": "added",
+          "text": "Tupel of record"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens die bij elkaar horen"
+        }
+      ],
+      "path": "/dia/B2.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat betekent het getal 214?"
+        },
+        {
+          "kind": "added",
+          "text": "Tupel of record"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens die bij elkaar horen"
+        }
+      ],
+      "path": "/dia/B2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Tupels en records"
+        },
+        {
+          "kind": "removed",
+          "text": "Wat betekent het getal 214?"
+        },
+        {
+          "kind": "added",
+          "text": "Tupel of record"
+        },
+        {
+          "kind": "added",
+          "text": "Gegevens die bij elkaar horen"
+        }
+      ],
+      "path": "/dia/B2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "Merge sort: een snelle manier om te sorteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "Tupels en records"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "Merge sort: een snelle manier om te sorteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Tupels en records: gegevens die bij elkaar horen"
+        },
+        {
+          "kind": "added",
+          "text": "Tupels en records"
+        }
+      ],
+      "path": "/domein/b/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        },
+        {
+          "before": "page-11-spot-8-before.png",
+          "after": "page-11-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "a. (T2) Insertion sort. De 30 oude namen liggen elk na één vergelijking goed; alleen de nieuwe naam zakt een stuk. Samen hoogstens 29 + 30 = 59 vergelijkingen. Selection sort doet er altijd 30 + 29 + … + 1 = 465."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Selection sort. Allebei doen 190 vergelijkingen, maar selection sort wisselt maar 10 keer en insertion sort 190 keer. Als wisselen het zware werk is, kies je selection sort."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Insertion sort. De rij staat bijna in het beste geval van insertion sort. De 30 oude namen liggen elk na één vergelijking goed; alleen de nieuwe naam schuift een stuk. Samen hoogstens 29 + 30 = 59 vergelijkingen. Selection sort doet er altijd 30 + 29 + … + 1 = 465."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Selection sort. Allebei doen 190 vergelijkingen, maar selection sort wisselt maar 10 keer en insertion sort 190 keer. Als wisselen het zware werk is, kies je selection sort. De omgekeerde rij is het ergste geval van insertion sort. Havo: \"ongeveer 10, en veel meer\" is genoeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Beste geval: een gesorteerde rij, 99 vergelijkingen (één per ronde). Ergste geval: een omgekeerde rij, 4950 vergelijkingen (in ronde i zakt de kaart i plekken, zonder \"nee\" aan het eind)."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Beste geval: een gesorteerde rij, 99 vergelijkingen (één per ronde). Ergste geval: een omgekeerde rij, 4950 vergelijkingen (in ronde i schuift de kaart i plekken, zonder \"nee\" aan het eind)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d. (I) Selection sort doet hoogstens één wissel per ronde, en er zijn n − 1 rondes. (Vwo heeft dit in B1.4, opdracht 6b, al beredeneerd; hier is het herhaling.)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d. (I) Een nieuwe kaart zakt gemiddeld tot ongeveer het midden van het gesorteerde deel. Dat is de helft van het ergste geval, waarin hij helemaal naar voren zakt. Een goed antwoord noemt \"gemiddeld halverwege\"; een exacte uitleg is niet nodig."
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Een nieuwe kaart schuift gemiddeld tot ongeveer het midden van het gesorteerde deel. Dat is de helft van het ergste geval, waarin hij helemaal naar voren schuift. Een goed antwoord noemt \"gemiddeld halverwege\"; een exacte uitleg is niet nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Ja: verwissel de eerste en de laatste kaart, 8 2 3 4 5 6 7 1. Selection sort doet 1 wissel. Insertion sort doet 13 wissels: de 8 schuift niet, elke kaart van 2 tot en met 7 moet langs de 8 (6 wissels) en de 1 moet langs alle zeven. \"Bijna goed\" betekent voor insertion sort dus: elke kaart staat dicht bij zijn plek."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        }
+      ],
+      "path": "/les/B1.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        },
+        {
+          "before": "page-12-spot-8-before.png",
+          "after": "page-12-spot-8-after.png"
+        },
+        {
+          "before": "page-12-spot-9-before.png",
+          "after": "page-12-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "a. (T2) Insertion sort. De 30 oude namen liggen elk na één vergelijking goed; alleen de nieuwe naam zakt een stuk. Samen hoogstens 29 + 30 = 59 vergelijkingen. Selection sort doet er altijd 30 + 29 + … + 1 = 465."
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Selection sort. Allebei doen 190 vergelijkingen, maar selection sort wisselt maar 10 keer en insertion sort 190 keer. Als wisselen het zware werk is, kies je selection sort."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Insertion sort. De rij staat bijna in het beste geval van insertion sort. De 30 oude namen liggen elk na één vergelijking goed; alleen de nieuwe naam schuift een stuk. Samen hoogstens 29 + 30 = 59 vergelijkingen. Selection sort doet er altijd 30 + 29 + … + 1 = 465."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Selection sort. Allebei doen 190 vergelijkingen, maar selection sort wisselt maar 10 keer en insertion sort 190 keer. Als wisselen het zware werk is, kies je selection sort. De omgekeerde rij is het ergste geval van insertion sort. Havo: \"ongeveer 10, en veel meer\" is genoeg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) Beste geval: een gesorteerde rij, 99 vergelijkingen (één per ronde). Ergste geval: een omgekeerde rij, 4950 vergelijkingen (in ronde i zakt de kaart i plekken, zonder \"nee\" aan het eind)."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Beste geval: een gesorteerde rij, 99 vergelijkingen (één per ronde). Ergste geval: een omgekeerde rij, 4950 vergelijkingen (in ronde i schuift de kaart i plekken, zonder \"nee\" aan het eind)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d. (I) Selection sort doet hoogstens één wissel per ronde, en er zijn n − 1 rondes. (Vwo heeft dit in B1.4, opdracht 6b, al beredeneerd; hier is het herhaling.)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d. (I) Een nieuwe kaart zakt gemiddeld tot ongeveer het midden van het gesorteerde deel. Dat is de helft van het ergste geval, waarin hij helemaal naar voren zakt. Een goed antwoord noemt \"gemiddeld halverwege\"; een exacte uitleg is niet nodig."
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Een nieuwe kaart schuift gemiddeld tot ongeveer het midden van het gesorteerde deel. Dat is de helft van het ergste geval, waarin hij helemaal naar voren schuift. Een goed antwoord noemt \"gemiddeld halverwege\"; een exacte uitleg is niet nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Ja: verwissel de eerste en de laatste kaart, 8 2 3 4 5 6 7 1. Selection sort doet 1 wissel. Insertion sort doet 13 wissels: de 8 schuift niet, elke kaart van 2 tot en met 7 moet langs de 8 (6 wissels) en de 1 moet langs alle zeven. \"Bijna goed\" betekent voor insertion sort dus: elke kaart staat dicht bij zijn plek."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        }
+      ],
+      "path": "/les/B1.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        },
+        {
+          "before": "page-13-spot-9-before.png",
+          "after": "page-13-spot-9-after.png"
+        },
+        {
+          "before": "page-13-spot-10-before.png",
+          "after": "page-13-spot-10-after.png"
+        },
+        {
+          "before": "page-13-spot-11-before.png",
+          "after": "page-13-spot-11-after.png"
+        },
+        {
+          "before": "page-13-spot-12-before.png",
+          "after": "page-13-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.4 Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "B1.4 Sorteren: een lijst op volgorde zetten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Alleen voor de Python-opdracht (huiswerk): een lijst, een index en len() (D1.13), for met range(start, stop, stap) (D1.8), while met and en not (D1.6, D1.7), twee waarden teruggeven met return a, b (B1.3, opdracht 4c), random.shuffle verandert de lijst zelf (D1.21)"
+        },
+        {
+          "kind": "added",
+          "text": "Alleen voor de Python-opdracht (huiswerk): een lijst, een index en len() (D1.13), for met range(start, stop, stap) (D1.8), while met and en not (D1.6, D1.7), twee waarden teruggeven met return a, b (B1.3, opdracht 5), random.shuffle verandert de lijst zelf (D1.21)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Per tweetal een stapel kaartjes 1 tot en met 8. Bewaar ze: B1.6 gebruikt dezelfde stapels."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per tweetal acht kaartjes met 1 tot en met 8. Gewone speelkaarten werken ook: aas (1) tot en met 8. Met één pak kunnen vier tweetallen werken. Bewaar ze: B1.6 gebruikt dezelfde stapels."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide Rij Wat je zegt Eindstand"
+        },
+        {
+          "kind": "removed",
+          "text": "8, klik 1 1 tot en met 8 \"Selection sort weet niet dat de 1 al vooraan staat. Insertion sort vraagt één keer: is 1 groter? Nee.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8, klik 7 \"Selection sort merkt niet dat de rij al klaar is.\" 28 en 0 tegen 7 en 0"
+        },
+        {
+          "kind": "removed",
+          "text": "9, klik 4 8 tot en met 1 \"Na vier rondes staat alles goed, maar selection sort blijft zoeken.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9, klik 7 \"Nu is insertion sort niet sneller, en hij wisselt veel vaker.\" 28 en 4 tegen 28 en 28"
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities. Eindstand, selection sort tegen insertion sort (vergelijkingen en wissels):"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 8 (1 tot en met 8): 28 en 0 tegen 7 en 0."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 9 (8 tot en met 1): 28 en 4 tegen 28 en 28."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Ik laat de nieuwe kaart naar links zakken. Is de buur links groter, dan wissel ik. Zo niet, dan ligt hij goed.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Ik schuif de nieuwe kaart naar links. Is de buur links groter, dan wissel ik. Zo niet, dan ligt hij goed.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eén kaart alleen is altijd gesorteerd. Het gesorteerde deel is de 5.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 en 3 \"Ronde 1: ik pak de 3. Is 5 groter dan 3? Ja: wissel. Eén vergelijking, één wissel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 en 5 \"Ronde 2: de 8. Is 5 groter? Nee, de 8 ligt goed. De 3 hoef ik niet te bekijken.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 tot 9 \"Ronde 3: de 1. 8 groter? Wissel. 5 groter? Wissel. 3 groter? Wissel. Drie vergelijkingen, drie wissels.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 tot 12 \"Ronde 4: de 6. 8 groter? Wissel. 5 groter? Nee. Samen zeven vergelijkingen en vijf wissels.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Vanaf klik 6 zegt de klas \"wissel\" of \"ligt goed\" voordat je klikt. Na klik 12 legt een leerling uit waarom de 3 bij klik 5 niet meer bekeken hoeft te worden. Wijs dan naar het bord: selection sort deed hier 10 vergelijkingen en 3 wissels. \"Minder vergelijkingen, meer wissels. Is dat altijd zo?\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Vanaf klik 6 zegt de klas \"wissel\" of \"ligt goed\" voordat je klikt. Na klik 12 legt een leerling uit waarom de 3 bij klik 5 niet meer bekeken hoeft te worden. Schrijf erbij op het bord: \"selection sort: 4 + 3 + 2 + 1 = 10 vergelijkingen, 3 wissels\". \"Minder vergelijkingen, meer wissels. Is dat altijd zo?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, A: de leerling onthoudt dat selection sort weinig wisselt, maar hier is zoeken het werk. C: de leerling denkt dat het werk alleen van de lengte afhangt. D: half goed; het werk hangt van de naam af, maar is altijd minder dan bij selection sort."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3, A: de leerling onthoudt dat selection sort weinig wisselt, maar hier is zoeken het werk. C: de leerling denkt dat het werk alleen van de lengte afhangt. D: half goed; het werk hangt van de naam af, maar insertion sort is hier voor elke naam sneller."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, 11 vergelijkingen: een \"nee\" niet geteld. 10 of 8 wissels: een wissel in ronde 5 vergeten."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, 11 vergelijkingen: een \"nee\" niet geteld. 8 wissels: een wissel vergeten. 10 wissels: een \"nee\" als wissel geteld."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 4a tot en met 4c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 2 en 3, vwo opdracht 3a, 3b en 4a tot en met 4c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 verdieping Welk algoritme past bij deze rij? in de les in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "4 verdieping 100 getallen, de formule, nooit meer dan niet 4a tot en met 4c in de les, 4d huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "3 verdieping Welk algoritme past bij deze rij? in de les 3a en 3b in de les"
+        },
+        {
+          "kind": "added",
+          "text": "4 verdieping 100 getallen, de formule, nooit meer dan niet 4a tot en met 4c in de les"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo opdracht 5 (ongeveer 15 minuten), vwo opdracht 4d en 5 (ongeveer 20 minuten). Zet sorteertellen.py vooraf klaar in de digitale leeromgeving. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2 (havo) of 3 (vwo)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo en vwo opdracht 5 (ongeveer 15 minuten), en wat niet af is. Zet sorteertellen.py vooraf klaar in de digitale leeromgeving. Zonder computer thuis: doe alleen 5a, de voorspelling."
+        },
+        {
+          "kind": "added",
+          "text": "Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2 (havo) of 3 (vwo)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16 \"Op een omgekeerde rij doen allebei 28 vergelijkingen. Kan het met veel minder? Volgende les: verdeel en heers.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 16 \"Op een omgekeerde rij doen allebei 28 vergelijkingen. Kan het met veel minder? Volgende les: merge sort.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Insertion sort insertion sort (sorteren door invoegen) Elke ronde de volgende kaart naar links laten zakken tot hij goed ligt De rondes van slide 6 Het kleinste in de rest zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "Insertion sort insertion sort (sorteren door invoegen) Elke ronde de volgende kaart naar links schuiven tot hij goed ligt De rondes van slide 6 Het kleinste in de rest zoeken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        }
+      ],
+      "path": "/les/B1.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        },
+        {
+          "before": "page-14-spot-11-before.png",
+          "after": "page-14-spot-11-after.png"
+        },
+        {
+          "before": "page-14-spot-12-before.png",
+          "after": "page-14-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.4 Sorteren: waarom en hoe"
+        },
+        {
+          "kind": "added",
+          "text": "B1.4 Sorteren: een lijst op volgorde zetten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Alleen voor de Python-opdracht (huiswerk): een lijst, een index en len() (D1.13), for met range(start, stop, stap) (D1.8), while met and en not (D1.6, D1.7), twee waarden teruggeven met return a, b (B1.3, opdracht 4c), random.shuffle verandert de lijst zelf (D1.21)"
+        },
+        {
+          "kind": "added",
+          "text": "Alleen voor de Python-opdracht (huiswerk): een lijst, een index en len() (D1.13), for met range(start, stop, stap) (D1.8), while met and en not (D1.6, D1.7), twee waarden teruggeven met return a, b (B1.3, opdracht 5), random.shuffle verandert de lijst zelf (D1.21)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Per tweetal een stapel kaartjes 1 tot en met 8. Bewaar ze: B1.6 gebruikt dezelfde stapels."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per tweetal acht kaartjes met 1 tot en met 8. Gewone speelkaarten werken ook: aas (1) tot en met 8. Met één pak kunnen vier tweetallen werken. Bewaar ze: B1.6 gebruikt dezelfde stapels."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide Rij Wat je zegt Eindstand"
+        },
+        {
+          "kind": "removed",
+          "text": "8, klik 1 1 tot en met 8 \"Selection sort weet niet dat de 1 al vooraan staat. Insertion sort vraagt één keer: is 1 groter? Nee.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8, klik 7 \"Selection sort merkt niet dat de rij al klaar is.\" 28 en 0 tegen 7 en 0"
+        },
+        {
+          "kind": "removed",
+          "text": "9, klik 4 8 tot en met 1 \"Na vier rondes staat alles goed, maar selection sort blijft zoeken.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9, klik 7 \"Nu is insertion sort niet sneller, en hij wisselt veel vaker.\" 28 en 4 tegen 28 en 28"
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities. Eindstand, selection sort tegen insertion sort (vergelijkingen en wissels):"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 8 (1 tot en met 8): 28 en 0 tegen 7 en 0."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 9 (8 tot en met 1): 28 en 4 tegen 28 en 28."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "\"Ik laat de nieuwe kaart naar links zakken. Is de buur links groter, dan wissel ik. Zo niet, dan ligt hij goed.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Ik schuif de nieuwe kaart naar links. Is de buur links groter, dan wissel ik. Zo niet, dan ligt hij goed.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eén kaart alleen is altijd gesorteerd. Het gesorteerde deel is de 5.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 en 3 \"Ronde 1: ik pak de 3. Is 5 groter dan 3? Ja: wissel. Eén vergelijking, één wissel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 en 5 \"Ronde 2: de 8. Is 5 groter? Nee, de 8 ligt goed. De 3 hoef ik niet te bekijken.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 tot 9 \"Ronde 3: de 1. 8 groter? Wissel. 5 groter? Wissel. 3 groter? Wissel. Drie vergelijkingen, drie wissels.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 tot 12 \"Ronde 4: de 6. 8 groter? Wissel. 5 groter? Nee. Samen zeven vergelijkingen en vijf wissels.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Vanaf klik 6 zegt de klas \"wissel\" of \"ligt goed\" voordat je klikt. Na klik 12 legt een leerling uit waarom de 3 bij klik 5 niet meer bekeken hoeft te worden. Wijs dan naar het bord: selection sort deed hier 10 vergelijkingen en 3 wissels. \"Minder vergelijkingen, meer wissels. Is dat altijd zo?\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Vanaf klik 6 zegt de klas \"wissel\" of \"ligt goed\" voordat je klikt. Na klik 12 legt een leerling uit waarom de 3 bij klik 5 niet meer bekeken hoeft te worden. Schrijf erbij op het bord: \"selection sort: 4 + 3 + 2 + 1 = 10 vergelijkingen, 3 wissels\". \"Minder vergelijkingen, meer wissels. Is dat altijd zo?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, A: de leerling onthoudt dat selection sort weinig wisselt, maar hier is zoeken het werk. C: de leerling denkt dat het werk alleen van de lengte afhangt. D: half goed; het werk hangt van de naam af, maar is altijd minder dan bij selection sort."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3, A: de leerling onthoudt dat selection sort weinig wisselt, maar hier is zoeken het werk. C: de leerling denkt dat het werk alleen van de lengte afhangt. D: half goed; het werk hangt van de naam af, maar insertion sort is hier voor elke naam sneller."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, 11 vergelijkingen: een \"nee\" niet geteld. 10 of 8 wissels: een wissel in ronde 5 vergeten."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, 11 vergelijkingen: een \"nee\" niet geteld. 8 wissels: een wissel vergeten. 10 wissels: een \"nee\" als wissel geteld."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 4a tot en met 4c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 2 en 3, vwo opdracht 3a, 3b en 4a tot en met 4c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 verdieping Welk algoritme past bij deze rij? in de les in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "4 verdieping 100 getallen, de formule, nooit meer dan niet 4a tot en met 4c in de les, 4d huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "3 verdieping Welk algoritme past bij deze rij? in de les 3a en 3b in de les"
+        },
+        {
+          "kind": "added",
+          "text": "4 verdieping 100 getallen, de formule, nooit meer dan niet 4a tot en met 4c in de les"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo opdracht 5 (ongeveer 15 minuten), vwo opdracht 4d en 5 (ongeveer 20 minuten). Zet sorteertellen.py vooraf klaar in de digitale leeromgeving. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2 (havo) of 3 (vwo)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo en vwo opdracht 5 (ongeveer 15 minuten), en wat niet af is. Zet sorteertellen.py vooraf klaar in de digitale leeromgeving. Zonder computer thuis: doe alleen 5a, de voorspelling."
+        },
+        {
+          "kind": "added",
+          "text": "Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2 (havo) of 3 (vwo)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16 \"Op een omgekeerde rij doen allebei 28 vergelijkingen. Kan het met veel minder? Volgende les: verdeel en heers.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 16 \"Op een omgekeerde rij doen allebei 28 vergelijkingen. Kan het met veel minder? Volgende les: merge sort.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Insertion sort insertion sort (sorteren door invoegen) Elke ronde de volgende kaart naar links laten zakken tot hij goed ligt De rondes van slide 6 Het kleinste in de rest zoeken"
+        },
+        {
+          "kind": "added",
+          "text": "Insertion sort insertion sort (sorteren door invoegen) Elke ronde de volgende kaart naar links schuiven tot hij goed ligt De rondes van slide 6 Het kleinste in de rest zoeken"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        }
+      ],
+      "path": "/les/B1.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je sorteert op twee manieren en telt welke het minste werk doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Insertion sort (sorteren door invoegen): pak elke ronde de volgende kaart en laat hem naar links zakken. Is de buur links groter, dan wissel je. Zo niet, dan ligt de kaart goed en is de ronde klaar. Ronde 1 pakt de tweede kaart."
+        },
+        {
+          "kind": "added",
+          "text": "Insertion sort (sorteren door invoegen): pak elke ronde de volgende kaart en schuif hem naar links. Is de buur links groter, dan wissel je. Zo niet, dan ligt de kaart goed en is de ronde klaar. Ronde 1 pakt de tweede kaart."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vergelijkingen: .................... Wissels: ...................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies bij a en b selection sort of insertion sort. Leg in één of twee zinnen uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij a en b selection sort of insertion sort. Leg in één of twee zinnen uit waarom. Gebruik de woorden \"beste geval\" of \"ergste geval\" van insertion sort."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "In een magazijn staan 20 zware dozen op een plank, precies in de omgekeerde volgorde. Een etiket lezen (vergelijken) gaat snel, maar een doos verplaatsen (wisselen) is zwaar werk. Hoeveel wissels doet elk algoritme hier?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Je weet niets over de rij, en alleen het aantal vergelijkingen telt. Is er een algoritme dat nooit meer vergelijkingen doet dan het andere? Welk?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "In een magazijn staan 20 zware dozen op een plank, precies in de omgekeerde volgorde. Een etiket lezen (vergelijken) gaat snel, maar een doos verplaatsen (wisselen) is zwaar werk. Hoeveel wissels doet elk algoritme hier? Tip: kijk in de tabel bij opdracht 5 naar de omgekeerde rij."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Je weet niets over de rij, en alleen het aantal vergelijkingen telt. Is er een algoritme dat op elke rij evenveel of minder vergelijkingen doet dan het andere? Welk?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Leg uit waarom selection sort nooit meer dan n − 1 wissels doet."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voer het programma uit en schrijf de echte getallen onder je voorspelling. Welke voorspelling klopte niet?"
+        },
+        {
+          "kind": "added",
+          "text": "Voer het programma uit en schrijf de echte getallen onder je voorspelling. Welke voorspelling klopte niet? Geen computer? Stop dan na a."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Bij \"door elkaar\" doet insertion sort ongeveer de helft van het ergste geval. Leg uit waarom. Denk aan hoe ver een nieuwe kaart gemiddeld zakt."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Bij \"door elkaar\" doet insertion sort ongeveer de helft van het ergste geval. Leg uit waarom. Denk aan hoe ver een nieuwe kaart gemiddeld schuift."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Voeg in maak_rij een soort \"bijna\" toe die zo'n rij maakt, en zet hem in het lijstje van het hoofdprogramma. Klopte je voorspelling?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Voeg in maak_rij een soort \"bijna\" toe die zo'n rij maakt, en zet hem in het lijstje van het hoofdprogramma. Klopte je voorspelling? Geen computer? Schrijf op welke regels je toevoegt en welke regel je verandert."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "In een rij van 8 staan maar twee kaarten verkeerd. Bestaat er zo'n rij waarbij insertion sort toch meer dan 10 wissels doet? Geef een rij of leg uit waarom niet."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Welke kaart pak je in ronde 2, en wie is zijn buur links?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Ronde 1: is 4 groter dan 7? Nee. Dat is één vergelijking en nul wissels."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Tel ook de vragen waarop het antwoord \"nee\" is."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zoek in elke ronde eerst het kleinste getal van wat nog niet klaar is."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Ronde 1: het kleinste is 1. Wissel het met de 4."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Staat de rij al bijna goed, of juist verkeerd om?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: welke telt hier, vergelijken of wisselen? Kijk naar de tabel van slide 11."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Tel de paren bij a. Hoeveel paren zijn er, en wat blijft over?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: hoeveel vragen stelt insertion sort als elke kaart al goed ligt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 3. Bij c: in ronde 3 liggen er 3 kaarten links. Hoeveel vragen kun je dan hoogstens stellen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Welke rij van 8 lijkt op welke rij van 100?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Selection sort doet altijd evenveel vergelijkingen. Is dat meer dan 100?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Hoeveel kaarten staan er niet op hun plek?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: tel per kaart hoeveel wissels hij nodig heeft. Wanneer zijn dat er veel?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        }
+      ],
+      "path": "/les/B1.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 9,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je sorteert op twee manieren en telt welke het minste werk doet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Insertion sort (sorteren door invoegen): pak elke ronde de volgende kaart en laat hem naar links zakken. Is de buur links groter, dan wissel je. Zo niet, dan ligt de kaart goed en is de ronde klaar. Ronde 1 pakt de tweede kaart."
+        },
+        {
+          "kind": "added",
+          "text": "Insertion sort (sorteren door invoegen): pak elke ronde de volgende kaart en schuif hem naar links. Is de buur links groter, dan wissel je. Zo niet, dan ligt de kaart goed en is de ronde klaar. Ronde 1 pakt de tweede kaart."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vergelijkingen: .................... Wissels: ...................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies bij a en b selection sort of insertion sort. Leg in één of twee zinnen uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij a en b selection sort of insertion sort. Leg in één of twee zinnen uit waarom. Gebruik de woorden \"beste geval\" of \"ergste geval\" van insertion sort."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "In een magazijn staan 20 zware dozen op een plank, precies in de omgekeerde volgorde. Een etiket lezen (vergelijken) gaat snel, maar een doos verplaatsen (wisselen) is zwaar werk. Hoeveel wissels doet elk algoritme hier?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Je weet niets over de rij, en alleen het aantal vergelijkingen telt. Is er een algoritme dat nooit meer vergelijkingen doet dan het andere? Welk?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "In een magazijn staan 20 zware dozen op een plank, precies in de omgekeerde volgorde. Een etiket lezen (vergelijken) gaat snel, maar een doos verplaatsen (wisselen) is zwaar werk. Hoeveel wissels doet elk algoritme hier? Tip: kijk in de tabel bij opdracht 5 naar de omgekeerde rij."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Je weet niets over de rij, en alleen het aantal vergelijkingen telt. Is er een algoritme dat op elke rij evenveel of minder vergelijkingen doet dan het andere? Welk?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Leg uit waarom selection sort nooit meer dan n − 1 wissels doet."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voer het programma uit en schrijf de echte getallen onder je voorspelling. Welke voorspelling klopte niet?"
+        },
+        {
+          "kind": "added",
+          "text": "Voer het programma uit en schrijf de echte getallen onder je voorspelling. Welke voorspelling klopte niet? Geen computer? Stop dan na a."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Bij \"door elkaar\" doet insertion sort ongeveer de helft van het ergste geval. Leg uit waarom. Denk aan hoe ver een nieuwe kaart gemiddeld zakt."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Bij \"door elkaar\" doet insertion sort ongeveer de helft van het ergste geval. Leg uit waarom. Denk aan hoe ver een nieuwe kaart gemiddeld schuift."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Voeg in maak_rij een soort \"bijna\" toe die zo'n rij maakt, en zet hem in het lijstje van het hoofdprogramma. Klopte je voorspelling?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Voeg in maak_rij een soort \"bijna\" toe die zo'n rij maakt, en zet hem in het lijstje van het hoofdprogramma. Klopte je voorspelling? Geen computer? Schrijf op welke regels je toevoegt en welke regel je verandert."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "In een rij van 8 staan maar twee kaarten verkeerd. Bestaat er zo'n rij waarbij insertion sort toch meer dan 10 wissels doet? Geef een rij of leg uit waarom niet."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Welke kaart pak je in ronde 2, en wie is zijn buur links?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Ronde 1: is 4 groter dan 7? Nee. Dat is één vergelijking en nul wissels."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Tel ook de vragen waarop het antwoord \"nee\" is."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zoek in elke ronde eerst het kleinste getal van wat nog niet klaar is."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Ronde 1: het kleinste is 1. Wissel het met de 4."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Staat de rij al bijna goed, of juist verkeerd om?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: welke telt hier, vergelijken of wisselen? Kijk naar de tabel van slide 11."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Tel de paren bij a. Hoeveel paren zijn er, en wat blijft over?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: hoeveel vragen stelt insertion sort als elke kaart al goed ligt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 3. Bij c: in ronde 3 liggen er 3 kaarten links. Hoeveel vragen kun je dan hoogstens stellen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Welke rij van 8 lijkt op welke rij van 100?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Selection sort doet altijd evenveel vergelijkingen. Is dat meer dan 100?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Hoeveel kaarten staan er niet op hun plek?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: tel per kaart hoeveel wissels hij nodig heeft. Wanneer zijn dat er veel?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        }
+      ],
+      "path": "/les/B1.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B1.6: Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B1.6: Merge sort: een snelle manier om te sorteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) 12 kan, bijvoorbeeld met 1 2 3 4 5 6 7 8: 4 × 1 voor de paren, 2 × 2 voor de vieren en 4 voor de laatste. 11 kan niet: elke samenvoeging kost minstens zoveel vergelijkingen als het kortste rijtje lang is."
+        }
+      ],
+      "path": "/les/B1.6/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden B1.6: Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden B1.6: Merge sort: een snelle manier om te sorteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) 12 kan, bijvoorbeeld met 1 2 3 4 5 6 7 8: 4 × 1 voor de paren, 2 × 2 voor de vieren en 4 voor de laatste. 11 kan niet: elke samenvoeging kost minstens zoveel vergelijkingen als het kortste rijtje lang is."
+        }
+      ],
+      "path": "/les/B1.6/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Gebruik beide namen op het bord: merge sort (sorteren door samenvoegen), en gebruik daarna steeds merge sort. Recursie is alleen voor vwo (opdracht 4); in de les bespreek je merge sort zonder recursie en de code alleen voor samenvoegen. De kaartjes 1 tot en met 8 komen uit B1.5."
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik beide namen op het bord: merge sort (sorteren door samenvoegen), en gebruik daarna steeds merge sort. Recursie is alleen voor vwo (opdracht 4); in de les bespreek je merge sort zonder recursie en de code alleen voor samenvoegen. De kaartjes 1 tot en met 8 komen uit B1.5, waar de klas er twee sorteeralgoritmen mee vergeleek."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Per tweetal de kaartjes 1 tot en met 8 uit B1.5."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per tweetal de kaartjes 1 tot en met 8 uit B1.5, of speelkaarten: aas (1) tot en met 8."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Regels Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "2 tot 4 \"De uitkomst is leeg, i en j wijzen naar het begin.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Zolang er in allebei nog iets over is. Waarom < en niet <=? De laatste index is len - 1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 tot 8 \"Links is kleiner of gelijk: die gaat erachter, i schuift door.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 tot 11 \"Anders gaat rechts erachter, j schuift door.\""
+        },
+        {
+          "kind": "removed",
+          "text": "12 \"Na de lus is één rij op. Wat over is, gaat erachter; die twee lussen staan op het werkblad.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Allebei gesorteerd. i en j wijzen naar het eerste getal. De uitkomst is leeg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"4 of 3? 3 gaat erachter, en j schuift op.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"4 of 7? 4 gaat erachter, en i schuift op.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 tot 7 De klas zegt het getal: 7, 9, 12, 15, 18. \"Nu is rechts op.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"De 20 gaat er zonder vergelijken achter. Zeven vergelijkingen voor acht getallen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik splits in twee helften. Ik kijk niet naar de getallen, ik knip in het midden.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 en 3 \"Weer in tweeën, tot losse kaarten. Een rijtje van één is gesorteerd.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 tot 7 \"6 en 2 samenvoegen: 2 6.\" De klas zegt de andere paren: 4 8, 1 7, 3 5."
+        },
+        {
+          "kind": "removed",
+          "text": "8 en 9 \"2 6 en 4 8: drie vergelijkingen, 2 4 6 8.\" De klas zegt 1 3 5 7."
+        },
+        {
+          "kind": "removed",
+          "text": "10 \"Laatste keer: zeven vergelijkingen. Samen 17. Selection sort deed er 28.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A: links[i] gelezen als het eerste getal. C: de verkeerde wijzer schuift door. D: beide fouten."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, A: neemt links zonder te vergelijken. C: de verkeerde wijzer schuift door. D: beide fouten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 2a tot en met 2d, vwo opdracht 2c, 2d, 4a en 4b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 2a tot en met 2d, vwo opdracht 2c, 2d, 4a en 4b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. Je kijkt mee; wat niet af is, maken ze thuis."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo opdracht 3 (ongeveer 15 minuten), vwo opdracht 3 en 4c tot en met 4e (ongeveer 25 minuten). Loop eerst langs wie bij moment 2 C koos: die splitst nog op waarde."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo opdracht 3 (ongeveer 15 minuten), vwo opdracht 3 en 4c tot en met 4e (ongeveer 25 minuten). Zonder computer thuis: 3a, 3c en 3f op papier, de rest op school. Loop eerst langs wie bij moment 2 C koos: die splitst nog op waarde."
+        }
+      ],
+      "path": "/les/B1.6/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "B1.6 Verdeel en heers: merge sort"
+        },
+        {
+          "kind": "added",
+          "text": "B1.6 Merge sort: een snelle manier om te sorteren"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "B1.7 Efficiëntie: stappen tellen"
+        },
+        {
+          "kind": "added",
+          "text": "B1.7 Efficiëntie: hoeveel stappen kost een algoritme?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Gebruik beide namen op het bord: merge sort (sorteren door samenvoegen), en gebruik daarna steeds merge sort. Recursie is alleen voor vwo (opdracht 4); in de les bespreek je merge sort zonder recursie en de code alleen voor samenvoegen. De kaartjes 1 tot en met 8 komen uit B1.5."
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik beide namen op het bord: merge sort (sorteren door samenvoegen), en gebruik daarna steeds merge sort. Recursie is alleen voor vwo (opdracht 4); in de les bespreek je merge sort zonder recursie en de code alleen voor samenvoegen. De kaartjes 1 tot en met 8 komen uit B1.5, waar de klas er twee sorteeralgoritmen mee vergeleek."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Per tweetal de kaartjes 1 tot en met 8 uit B1.5."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per tweetal de kaartjes 1 tot en met 8 uit B1.5, of speelkaarten: aas (1) tot en met 8."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Regels Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "2 tot 4 \"De uitkomst is leeg, i en j wijzen naar het begin.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Zolang er in allebei nog iets over is. Waarom < en niet <=? De laatste index is len - 1.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 tot 8 \"Links is kleiner of gelijk: die gaat erachter, i schuift door.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 tot 11 \"Anders gaat rechts erachter, j schuift door.\""
+        },
+        {
+          "kind": "removed",
+          "text": "12 \"Na de lus is één rij op. Wat over is, gaat erachter; die twee lussen staan op het werkblad.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Allebei gesorteerd. i en j wijzen naar het eerste getal. De uitkomst is leeg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"4 of 3? 3 gaat erachter, en j schuift op.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"4 of 7? 4 gaat erachter, en i schuift op.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 tot 7 De klas zegt het getal: 7, 9, 12, 15, 18. \"Nu is rechts op.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"De 20 gaat er zonder vergelijken achter. Zeven vergelijkingen voor acht getallen.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik splits in twee helften. Ik kijk niet naar de getallen, ik knip in het midden.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 en 3 \"Weer in tweeën, tot losse kaarten. Een rijtje van één is gesorteerd.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 tot 7 \"6 en 2 samenvoegen: 2 6.\" De klas zegt de andere paren: 4 8, 1 7, 3 5."
+        },
+        {
+          "kind": "removed",
+          "text": "8 en 9 \"2 6 en 4 8: drie vergelijkingen, 2 4 6 8.\" De klas zegt 1 3 5 7."
+        },
+        {
+          "kind": "removed",
+          "text": "10 \"Laatste keer: zeven vergelijkingen. Samen 17. Selection sort deed er 28.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A: links[i] gelezen als het eerste getal. C: de verkeerde wijzer schuift door. D: beide fouten."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, A: neemt links zonder te vergelijken. C: de verkeerde wijzer schuift door. D: beide fouten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 2a tot en met 2d, vwo opdracht 2c, 2d, 4a en 4b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 2a tot en met 2d, vwo opdracht 2c, 2d, 4a en 4b. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. Je kijkt mee; wat niet af is, maken ze thuis."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo opdracht 3 (ongeveer 15 minuten), vwo opdracht 3 en 4c tot en met 4e (ongeveer 25 minuten). Loop eerst langs wie bij moment 2 C koos: die splitst nog op waarde."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo opdracht 3 (ongeveer 15 minuten), vwo opdracht 3 en 4c tot en met 4e (ongeveer 25 minuten). Zonder computer thuis: 3a, 3c en 3f op papier, de rest op school. Loop eerst langs wie bij moment 2 C koos: die splitst nog op waarde."
+        }
+      ],
+      "path": "/les/B1.6/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
