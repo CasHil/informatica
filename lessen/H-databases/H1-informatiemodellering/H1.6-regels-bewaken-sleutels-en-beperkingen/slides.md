@@ -31,7 +31,7 @@ VOORKENNIS (0:00 tot 0:03). Ophalen uit C5.1 en H1.5: een verwijzing. Iedereen s
 Goed: B. lid_id in uitleningen wijst naar de rij met lid_id 4 in leden (Yara).
 Wie A kiest, verwart de sleutel van de tabel zelf (uitleen_id) met de kolom die naar een andere tabel wijst. Wie C kiest, leest het getal als een aantal. Wie D kiest, ziet geen verband met een andere tabel.
 Tweede vraag mondeling, een traceervraag uit C5.4: "Een uitlening heeft lid_id 9, maar lid 9 bestaat niet. Hoeveel rijen geeft een JOIN met leden voor die uitlening?" (nul: JOIN houdt alleen rijen met een partner). Ik heb dat straks nodig in de ontdekking. Wie "één" zegt, denkt dat de rij blijft staan. Dan laat ik de JOIN van C5.4 nog eens zien.
-Daarna zeg ik: "Vorige les kwam er nooit een fout. Vandaag kijken we of dat wel goed is."
+Daarna zeg ik: "Vorige les accepteerde de database ook een uitlening van een lid dat niet bestaat. Vandaag kijken we of dat wel goed is."
 -->
 
 ---
@@ -226,7 +226,7 @@ Controle 3b, mondeling: "Een app controleert dat de naam niet leeg is, maar naam
 clicks: 4
 ---
 
-# Ik doe voor: leden met regels
+# Ik doe voor: afspraken met regels
 
 <script setup lang="ts">
 import { voordoen } from './components/sql.json'
@@ -235,11 +235,11 @@ import { voordoen } from './components/sql.json'
 <SqlSpoor :stappen="voordoen" />
 
 <!--
-VOORDOEN (0:25 tot 0:28). Ik denk hardop, met één stap per klik. Ik loop de code regel voor regel na en noem de waarden hardop. Haken leerlingen af, dan ga ik terug naar de pijlen op het bord. De klassen 4H en 4V staan er al.
-Klik 1: "Ik schrijf de tabel leden, kolom voor kolom. lid_id is het getal en de sleutel. De naam mag niet leeg: NOT NULL. De klas mag niet leeg, en moet in klassen staan: NOT NULL REFERENCES klassen(klas)."
-Klik 2: "Sam in klas 4H. Naam is er, klas bestaat. Dat gaat goed."
-Klik 3: "Een lid zonder naam. Ik voorspel: fout, want naam is NOT NULL. Ja: NOT NULL constraint failed: leden.naam."
-Klik 4: "Noor in klas 5X. Ik voorspel: fout, want 5X staat niet in klassen. Ja: FOREIGN KEY constraint failed."
+VOORDOEN (0:25 tot 0:28). Ik denk hardop, met één stap per klik. Ik loop de code regel voor regel na en noem de waarden hardop. Haken leerlingen af, dan ga ik terug naar de pijlen op het bord. De tandarts Kok staat er al.
+Klik 1: "Ik schrijf de tabel afspraken, kolom voor kolom. afspraak_id is het getal en de sleutel. De naam mag niet leeg: NOT NULL. De tandarts mag niet leeg, en moet in tandartsen staan: NOT NULL REFERENCES tandartsen(tandarts)."
+Klik 2: "Sam bij tandarts Kok. Naam is er, Kok bestaat. Dat gaat goed."
+Klik 3: "Een afspraak zonder naam. Ik voorspel: fout, want naam is NOT NULL. Ja: NOT NULL constraint failed: afspraken.naam."
+Klik 4: "Noor bij tandarts Vos. Ik voorspel: fout, want Vos staat niet in tandartsen. Ja: FOREIGN KEY constraint failed."
 Ik zeg: "Ik lees de melding: NOT NULL is een lege kolom, FOREIGN KEY is een verwijzing naar niets, UNIQUE is een dubbele sleutel. Dat zegt me welke regel me tegenhoudt."
 -->
 
@@ -275,8 +275,8 @@ Dit is opdracht 2 en 3 op je werkblad.
 BEGELEIDE INOEFENING (0:29 tot 0:37). Werkblad opdracht 2 (klassen, samen) en 3 (leden, alleen). Computers aan.
 Regel 1 (2 minuten): de klas start bouw.py, in de versie van deze les. `nieuw` gooit de H1.5-database weg.
 Regel 2 (wij doen, 3 minuten): ik typ en zeg hardop mee wat ik typ: CREATE TABLE klassen (klas TEXT NOT NULL PRIMARY KEY, mentor TEXT NOT NULL); En twee INSERTs: 4H Jansen en 4V De Wit. Daarna `tabellen`. Dan opdracht 2c en 2d: de klas voorspelt de melding op een wisbordje, ik typ hem, en de klas past de opdracht van 2c aan zodat hij wel lukt (2e).
-Regel 3 (jij doet, 2 minuten): leden met lid_id (sleutel), naam (NOT NULL), klas (NOT NULL, REFERENCES klassen). Daarna drie rijen uit het werkblad (Sam 4H, Noor 4V, Daan 4H). Alle drie lukken. Daarna proberen ze de twee foute rijen (opdracht 3c en 3d), zodat ze de weigering lezen.
-Regel 4 (1 minuut): zonder `@rijen.sql`. Dat bestand is voor opdracht 5, wanneer alle tabellen er zijn.
+Regel 3 (jij doet, 3 minuten): leden met lid_id (sleutel), naam (NOT NULL), klas (NOT NULL, REFERENCES klassen). Daarna typen ze de drie rijen van het werkblad over (Sam 4H, Noor 4V, Daan 4H). Alle drie lukken. Daarna proberen ze de twee foute rijen (opdracht 3c en 3d), zodat ze de weigering lezen.
+@rijen.sql typen ze nog niet. Dat bestand is voor opdracht 5, wanneer alle tabellen er zijn.
 Is minder dan 80% van de leerlingen na 3 minuten bij `leden`? Dan laat ik regel 3 met de klas afmaken en kort ik het zelfstandig werken in.
 -->
 

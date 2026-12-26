@@ -26,6 +26,8 @@ De database van de vorige les heeft geen regels, behalve de primaire sleutels. J
 
 .........................................................................................................
 
+## Opdracht 2: maak samen de tabel klassen
+
 > **De drie regels van vandaag.** Je schrijft een regel achter het type van een kolom. `NULL` betekent: leeg.
 >
 > | regel | wat hij doet | voorbeeld |
@@ -33,8 +35,6 @@ De database van de vorige les heeft geen regels, behalve de primaire sleutels. J
 > | `PRIMARY KEY` | elke waarde komt maar één keer voor | `lid_id INTEGER PRIMARY KEY` |
 > | `NOT NULL` | de kolom mag niet leeg zijn | `naam TEXT NOT NULL` |
 > | `REFERENCES` | de waarde moet in een andere tabel staan | `klas TEXT REFERENCES klassen(klas)` |
-
-## Opdracht 2: maak samen de tabel klassen
 
 Typ eerst `nieuw`, zodat je met een lege database begint.
 
@@ -72,11 +72,13 @@ De tabel `leden` heeft de kolommen `lid_id` (heel getal, de sleutel), `naam` (te
 
 .........................................................................................................
 
-**b.** Schrijf de opdrachten die Sam (4H), Noor (4V) en Daan (4H) toevoegen, met `lid_id` 1, 2 en 3, en typ ze.
+**b.** Typ deze drie opdrachten over.
 
-.........................................................................................................
-
-.........................................................................................................
+```sql
+INSERT INTO leden (lid_id, naam, klas) VALUES (1, 'Sam', '4H');
+INSERT INTO leden (lid_id, naam, klas) VALUES (2, 'Noor', '4V');
+INSERT INTO leden (lid_id, naam, klas) VALUES (3, 'Daan', '4H');
+```
 
 **c.** Voeg een lid zonder naam toe. Welke melding krijg je?
 
@@ -138,7 +140,7 @@ klassen: ........  leden: ........  boeken: ........  uitleningen: ........
 
 .........................................................................................................
 
-**d.** Wat is het verschil tussen `UNIQUE` en `PRIMARY KEY`?
+**d.** Maak een tabel met `UNIQUE` bij twee kolommen. Lukt dat? En met `PRIMARY KEY` bij twee kolommen? Wat is dus het verschil?
 
 .........................................................................................................
 
@@ -180,16 +182,16 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Vraag je bij elke rij af: heeft de database hiervoor een regel?
 - **Opdracht 1, hint 2.** De database kent nu alleen de primaire sleutels. Welke kolommen zijn dat?
-- **Opdracht 2, hint 1.** Kijk in het kader boven opdracht 2. Welke regel gaat over leeg zijn?
+- **Opdracht 2, hint 1.** Kijk in het kader bij opdracht 2. Welke regel gaat over leeg zijn?
 - **Opdracht 2, hint 2.** Bij e: welke waarde uit je opdracht van c bestaat al in `klassen`?
 - **Opdracht 3, hint 1.** Kijk naar de voorbeelden in het kader. Elke regel komt achter het type.
 - **Opdracht 3, hint 2.** De laatste kolom krijgt twee regels: `klas TEXT NOT NULL REFERENCES klassen(klas)`.
 - **Opdracht 4, hint 1.** Welke kolommen van `uitleningen` wijzen naar een andere tabel?
 - **Opdracht 4, hint 2.** Begin zo: `lid_id INTEGER NOT NULL REFERENCES leden(lid_id)`.
-- **Opdracht 5, hint 1.** Lees het woord vóór `constraint failed`. In het kader staat welke regel erbij hoort.
+- **Opdracht 5, hint 1.** Lees het woord vóór `constraint failed`. NOT NULL hoort bij `NOT NULL`, UNIQUE bij `PRIMARY KEY` en FOREIGN KEY bij `REFERENCES`.
 - **Opdracht 5, hint 2.** Bij c: kijk of boek 1 nog in `uitleningen` staat.
 - **Opdracht 6, hint 1.** Bij b: welke regel uit het kader verbiedt een lege waarde?
 - **Opdracht 6, hint 2.** Bij e: zet `CHECK (...)` op de plek waar anders `NOT NULL` staat.
 - **Opdracht 7, hint 1.** Welke tabel verwijst naar de andere twee? Die maak je als laatste.
 - **Opdracht 7, hint 2.** De eerste is `CREATE TABLE concerten (concert TEXT NOT NULL PRIMARY KEY, datum TEXT NOT NULL);`.
-- **Opdracht 7, hint 3.** Bij d: is een lege tekst `''` hetzelfde als `NULL`?
+- **Opdracht 7, hint 3.** Bij d: neem je regels één voor één. Welke onzin laat elke regel toch door?

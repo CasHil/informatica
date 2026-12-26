@@ -106,7 +106,7 @@ CREATE TABLE uitleningen (
 
 **c.** `UNIQUE constraint failed: bezoekers.email`.
 
-**d.** Een tabel heeft één primaire sleutel, maar meer kolommen kunnen `UNIQUE` zijn. Een `UNIQUE`-kolom mag in SQLite bovendien meer keren leeg zijn, als je er geen `NOT NULL` bij zet.
+**d.** `UNIQUE` bij twee kolommen lukt. Bij `PRIMARY KEY` op twee kolommen meldt SQLite `table "..." has more than one primary key`. Een tabel heeft dus één primaire sleutel, maar meer kolommen kunnen `UNIQUE` zijn. Een `UNIQUE`-kolom mag in SQLite bovendien meer keren leeg zijn, als je er geen `NOT NULL` bij zet.
 
 **e.** `CHECK constraint failed: datum LIKE '____-__-__'`.
 
