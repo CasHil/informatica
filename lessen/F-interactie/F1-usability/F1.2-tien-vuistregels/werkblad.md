@@ -1,4 +1,4 @@
-# Werkblad F1.2: Tien vuistregels voor een interface
+# Werkblad F1.2: Tien vuistregels voor een goede interface
 
 Naam: ............................................  Klas: ..............
 

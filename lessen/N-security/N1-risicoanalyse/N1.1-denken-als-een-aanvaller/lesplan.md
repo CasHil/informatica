@@ -10,7 +10,7 @@ Een slimme fietsenstalling: je opent het slot met je telefoon, een camera kijkt 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | geen in N; uit de kern E2.3 Wachtwoorden, hashes en andere technische maatregelen (en F4.2 voor de mens) |
+| **Vorige les** | geen in N; uit de kern E2.3 Wachtwoorden veilig opslaan en andere beveiliging (en F4.2 voor de mens) |
 | **Volgende les** | N1.2 Vertrouwelijk, kloppend, beschikbaar |
 | **Voorkennis** | de drie eigenschappen vertrouwelijkheid, integriteit en beschikbaarheid, de bedreiging afluisteren en de drie lagen (E2.1); social engineering als vorm van misbruik van de mens (F4.1, alleen als voorbeeld); een lijst van dictionaries met een lijst als waarde, `len()`, een `for`-lus over een lijst met een teller (D1.8, D1.14, D1.16, D1.17); de lus over een dictionary is niet nodig, want die is voor havo geen leerstof (D1.16) |
 

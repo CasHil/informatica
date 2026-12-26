@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "F4.1 De mens als zwakke plek"
+title: "F4.1 Social engineering: hoe oplichters mensen misleiden"
 info: Informatica havo/vwo, domein F Interactie, subdomein F4 Security.
 layout: cover
 ---

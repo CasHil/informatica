@@ -1,4 +1,4 @@
-# Antwoorden E1.5: Van broncode naar machinecode
+# Antwoorden E1.5: Van Python-code naar machinecode
 
 ## Opdracht 1
 

@@ -153,33 +153,33 @@ Taal: Python.
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| E1.1 | [Een computer in lagen](lessen/E-architectuur/E1-decompositie/E1.1-een-computer-in-lagen/lesplan.md) | E1 | hv |
+| E1.1 | [Een computer in lagen: van app tot chip](lessen/E-architectuur/E1-decompositie/E1.1-een-computer-in-lagen/lesplan.md) | E1 | hv |
 | E1.2 | [Processor en geheugen](lessen/E-architectuur/E1-decompositie/E1.2-processor-en-geheugen/lesplan.md) | E1 | hv |
-| E1.3 | [Ophalen en uitvoeren: de processor stap voor stap](lessen/E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md) | E1 | hv |
-| E1.4 | [Het besturingssysteem](lessen/E-architectuur/E1-decompositie/E1.4-het-besturingssysteem/lesplan.md) | E1 | hv |
-| E1.5 | [Van broncode naar machinecode](lessen/E-architectuur/E1-decompositie/E1.5-van-broncode-naar-machinecode/lesplan.md) | E1 | hv |
-| E1.6 | [Hoe komt een bericht aan? Pakketjes en lagen](lessen/E-architectuur/E1-decompositie/E1.6-pakketjes-en-lagen/lesplan.md) | E1 | hv |
-| E1.7 | [Het internet: adressen, namen en routes](lessen/E-architectuur/E1-decompositie/E1.7-adressen-namen-en-routes/lesplan.md) | E1 | hv |
-| E1.8 | [Het web: client, server en HTTP](lessen/E-architectuur/E1-decompositie/E1.8-het-web-client-server-http/lesplan.md) | E1 | hv |
-| E1.9 | [Een app ontleden in lagen](lessen/E-architectuur/E1-decompositie/E1.9-een-app-ontleden-in-lagen/lesplan.md) | E1, A2 | hv |
-| E2.1 | [Wat kan er misgaan? Bedreigingen](lessen/E-architectuur/E2-security/E2.1-wat-kan-er-misgaan/lesplan.md) | E2 | hv |
-| E2.2 | [Versleuteling](lessen/E-architectuur/E2-security/E2.2-versleuteling/lesplan.md) | E2 | hv |
-| E2.3 | [Wachtwoorden, hashes en andere technische maatregelen](lessen/E-architectuur/E2-security/E2.3-wachtwoorden-hashes-maatregelen/lesplan.md) | E2 | hv |
+| E1.3 | [Hoe een processor je programma uitvoert](lessen/E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md) | E1 | hv |
+| E1.4 | [Wat doet het besturingssysteem?](lessen/E-architectuur/E1-decompositie/E1.4-het-besturingssysteem/lesplan.md) | E1 | hv |
+| E1.5 | [Van Python-code naar machinecode](lessen/E-architectuur/E1-decompositie/E1.5-van-broncode-naar-machinecode/lesplan.md) | E1 | hv |
+| E1.6 | [Hoe een bericht over internet reist](lessen/E-architectuur/E1-decompositie/E1.6-pakketjes-en-lagen/lesplan.md) | E1 | hv |
+| E1.7 | [Adressen, namen en routes op internet](lessen/E-architectuur/E1-decompositie/E1.7-adressen-namen-en-routes/lesplan.md) | E1 | hv |
+| E1.8 | [Hoe een website op je scherm komt](lessen/E-architectuur/E1-decompositie/E1.8-het-web-client-server-http/lesplan.md) | E1 | hv |
+| E1.9 | [Een app ontleden: alle lagen samen](lessen/E-architectuur/E1-decompositie/E1.9-een-app-ontleden-in-lagen/lesplan.md) | E1, A2 | hv |
+| E2.1 | [Digitale bedreigingen: wat kan er misgaan?](lessen/E-architectuur/E2-security/E2.1-wat-kan-er-misgaan/lesplan.md) | E2 | hv |
+| E2.2 | [Versleuteling: berichten geheimhouden](lessen/E-architectuur/E2-security/E2.2-versleuteling/lesplan.md) | E2 | hv |
+| E2.3 | [Wachtwoorden veilig opslaan en andere beveiliging](lessen/E-architectuur/E2-security/E2.3-wachtwoorden-hashes-maatregelen/lesplan.md) | E2 | hv |
 
 ### F: Interactie (10 lessen)
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
 | F1.1 | [Goed en slecht ontwerp herkennen](lessen/F-interactie/F1-usability/F1.1-goed-en-slecht-ontwerp/lesplan.md) | F1 | hv |
-| F1.2 | [Tien vuistregels voor een interface](lessen/F-interactie/F1-usability/F1.2-tien-vuistregels/lesplan.md) | F1 | hv |
+| F1.2 | [Tien vuistregels voor een goede interface](lessen/F-interactie/F1-usability/F1.2-tien-vuistregels/lesplan.md) | F1 | hv |
 | F1.3 | [Een interface beoordelen en verbeteren](lessen/F-interactie/F1-usability/F1.3-interface-beoordelen/lesplan.md) | F1, A1 | hv |
 | F2.1 | [Hoe techniek ons contact veranderde](lessen/F-interactie/F2-maatschappelijke-aspecten/F2.1-hoe-techniek-ons-contact-veranderde/lesplan.md) | F2 | hv |
-| F2.2 | [Aandacht, algoritmen en sociale media](lessen/F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md) | F2, A4 | hv |
-| F3.1 | [Wat weten ze van jou?](lessen/F-interactie/F3-privacy/F3.1-wat-weten-ze-van-jou/lesplan.md) | F3 | hv |
-| F3.2 | [Jouw rechten: de AVG](lessen/F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md) | F3 | hv |
-| F3.3 | [Gemak tegen vrijheid: een dilemma](lessen/F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md) | F3, A4 | hv (vwo: ethische analyse) |
-| F4.1 | [De mens als zwakke plek: social engineering](lessen/F-interactie/F4-security/F4.1-de-mens-als-zwakke-plek/lesplan.md) | F4 | hv |
-| F4.2 | [Afspraken en gewoontes als beveiliging](lessen/F-interactie/F4-security/F4.2-afspraken-en-gewoontes/lesplan.md) | F4, E2 | hv |
+| F2.2 | [Hoe sociale media je aandacht vasthouden](lessen/F-interactie/F2-maatschappelijke-aspecten/F2.2-aandacht-algoritmen-en-sociale-media/lesplan.md) | F2, A4 | hv |
+| F3.1 | [Wat apps en websites over jou weten](lessen/F-interactie/F3-privacy/F3.1-wat-weten-ze-van-jou/lesplan.md) | F3 | hv |
+| F3.2 | [Jouw privacyrechten: de AVG](lessen/F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md) | F3 | hv |
+| F3.3 | [Privacy of gemak: een dilemma](lessen/F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md) | F3, A4 | hv (vwo: ethische analyse) |
+| F4.1 | [Social engineering: hoe oplichters mensen misleiden](lessen/F-interactie/F4-security/F4.1-de-mens-als-zwakke-plek/lesplan.md) | F4 | hv |
+| F4.2 | [Veilig werken met afspraken en gewoontes](lessen/F-interactie/F4-security/F4.2-afspraken-en-gewoontes/lesplan.md) | F4, E2 | hv |
 
 ### P: Eindproject kern (12 lessen)
 

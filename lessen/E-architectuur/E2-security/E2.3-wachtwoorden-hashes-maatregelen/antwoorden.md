@@ -1,4 +1,4 @@
-# Antwoorden E2.3: Wachtwoorden, hashes en andere technische maatregelen
+# Antwoorden E2.3: Wachtwoorden veilig opslaan en andere beveiliging
 
 ## Opdracht 0
 

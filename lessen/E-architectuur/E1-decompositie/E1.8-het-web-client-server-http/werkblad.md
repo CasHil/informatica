@@ -1,4 +1,4 @@
-# Werkblad E1.8: Het web, client, server en HTTP
+# Werkblad E1.8: Hoe een website op je scherm komt
 
 Naam: ............................................  Klas: ..............
 

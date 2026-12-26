@@ -1,4 +1,4 @@
-# Lesplan F3.3: Gemak tegen vrijheid, een dilemma
+# Lesplan F3.3: Privacy of gemak: een dilemma
 
 Een school wil een deur die je gezicht herkent. Handig, maar het systeem kan steeds meer, en bij elke stap kiest iedereen: doe ik nog mee? De een stopt bij stap twee, de ander doet alles mee, en allebei hebben ze goede redenen. Dat is een dilemma. De leerlingen zoeken uit wie er belang bij heeft, bedenken voorwaarden en onderbouwen hun keuze, ook tegen het beste argument van de ander.
 
@@ -10,8 +10,8 @@ Een school wil een deur die je gezicht herkent. Handig, maar het systeem kan ste
 | **Niveau** | havo en vwo; vwo voegt een ethische analyse met drie lenzen toe |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | F3.2 Jouw rechten: de AVG |
-| **Volgende les** | F4.1 De mens als zwakke plek: social engineering |
+| **Vorige les** | F3.2 Jouw privacyrechten: de AVG |
+| **Volgende les** | F4.1 Social engineering: hoe oplichters mensen misleiden |
 | **Voorkennis** | profiel en "een nummer zonder naam kan herleidbaar zijn" ([F3.1](../F3.1-wat-weten-ze-van-jou/lesplan.md)); persoonsgegeven, grondslag, toestemming en de rechten uit de AVG ([F3.2](../F3.2-jouw-rechten-de-avg/lesplan.md)) |
 
 F3.2 sloot af met de vraag "Mag de school je gezicht scannen?"; deze les werkt die vraag uit. De les is op papier, zonder computer.

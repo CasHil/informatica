@@ -1,4 +1,4 @@
-# Antwoorden E1.4: Het besturingssysteem
+# Antwoorden E1.4: Wat doet het besturingssysteem?
 
 ## Opdracht 1
 

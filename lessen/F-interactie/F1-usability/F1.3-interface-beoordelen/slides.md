@@ -12,7 +12,7 @@ layout: cover
 Vind de problemen, geef ze een cijfer
 
 <!--
-Les F1.3. Vorige les: F1.2 Tien vuistregels voor een interface. Volgende les: F2.1 Hoe techniek ons contact veranderde; die gaat over iets anders en leunt hier niet op.
+Les F1.3. Vorige les: F1.2 Tien vuistregels voor een goede interface. Volgende les: F2.1 Hoe techniek ons contact veranderde; die gaat over iets anders en leunt hier niet op.
 Klaarleggen: wisbordjes en stiften, werkblad F1.3 (één per leerling, met de plaat van Pauzehap erop en de vuistregelkaart van F1.2 achterop), briefjes voor het exit-ticket, de rubric (staat op het werkblad). Geen computers voor de leerlingen; ik bedien Pauzehap op het scherm dat de klas ziet.
 -->
 

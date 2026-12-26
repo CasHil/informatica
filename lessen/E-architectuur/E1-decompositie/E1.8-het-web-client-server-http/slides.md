@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E1.8 Het web: client, server en HTTP"
+title: "E1.8 Hoe een website op je scherm komt"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---

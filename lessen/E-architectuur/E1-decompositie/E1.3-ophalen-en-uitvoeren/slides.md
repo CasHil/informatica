@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E1.3 Ophalen en uitvoeren"
+title: "E1.3 Hoe een processor je programma uitvoert"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Hoe weet een processor wat hij moet doen?
 
 <!--
-Les E1.3. Vorige les: E1.2 Processor en geheugen. Volgende les: E1.4 Het besturingssysteem.
+Les E1.3. Vorige les: E1.2 Processor en geheugen. Volgende les: E1.4 Wat doet het besturingssysteem?.
 Klaarleggen: wisbordjes en stiften, werkblad E1.3 (één per leerling, met de twee geheugenbladen achteraan), kladpapier, exit-tickets.
 Woorden uit eerdere lessen: fysieke laag (E1.1); adres, inhoud, werkgeheugen, LEES, SCHRIJF (E1.2). Vandaag zitten we nog steeds in de fysieke laag.
 -->

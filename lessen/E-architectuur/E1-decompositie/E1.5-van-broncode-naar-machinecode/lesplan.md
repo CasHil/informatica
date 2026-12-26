@@ -1,4 +1,4 @@
-# Lesplan E1.5: Van broncode naar machinecode
+# Lesplan E1.5: Van Python-code naar machinecode
 
 Een programmeur, een vertaler en een processor, samen aan één tafel. In de eerste ronde vertalen ze een programma regel voor regel, in de tweede alles vooraf. Wanneer merk je dan dat er een haakje ontbreekt? En wie heeft meer werk als het programma twee keer draait? Na dit spel vergelijken de leerlingen een interpreter met een compiler en zien ze dat Python van allebei iets heeft.
 
@@ -10,8 +10,8 @@ Een programmeur, een vertaler en een processor, samen aan één tafel. In de eer
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.4 Het besturingssysteem |
-| **Volgende les** | E1.6 Hoe komt een bericht aan? Pakketjes en lagen |
+| **Vorige les** | E1.4 Wat doet het besturingssysteem? |
+| **Volgende les** | E1.6 Hoe een bericht over internet reist |
 | **Voorkennis** | de processor voert instructies uit, één tegelijk (E1.2, E1.3), de kleine machine met LAAD, TEL, AFTREK en BEWAAR op celnummers (E1.3), het besturingssysteem als software tussen programma en hardware (E1.4), Python schrijven en draaien (D1) |
 
 De les gebruikt de kleine machine van E1.3, met twee dingen nieuw; zeg ze hardop bij slide 7. Een `#` voor een getal betekent het getal zelf (`LAAD #3` zet 3 in A); zonder `#` blijft het een celnummer. `TOON a` laat een cel op het scherm zien. De vertaler is zelf een programma in de logische laag, net als het besturingssysteem uit E1.4.

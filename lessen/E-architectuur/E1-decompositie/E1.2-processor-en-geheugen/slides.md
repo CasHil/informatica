@@ -12,7 +12,7 @@ layout: cover
 Wie rekent, wie onthoudt?
 
 <!--
-Les E1.2. Vorige les: E1.1 Een computer in lagen. Volgende les: E1.3 Ophalen en uitvoeren.
+Les E1.2. Vorige les: E1.1 Een computer in lagen: van app tot chip. Volgende les: E1.3 Ophalen en uitvoeren.
 Klaarleggen: wisbordjes en stiften, werkblad E1.2 (één per leerling), exit-tickets.
 Woorden uit E1.1 die ik gebruik: fysieke laag, logische laag, toepassingslaag. Vandaag zitten we in de fysieke laag.
 -->

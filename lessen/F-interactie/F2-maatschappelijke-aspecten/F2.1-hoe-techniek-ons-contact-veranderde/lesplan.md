@@ -11,7 +11,7 @@ Brief, telegram, telefoon, sms, chat, videobellen: wat kwam wanneer? Tweetallen 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F1.3 Een interface beoordelen en verbeteren |
-| **Volgende les** | F2.2 Aandacht, algoritmen en sociale media |
+| **Volgende les** | F2.2 Hoe sociale media je aandacht vasthouden |
 | **Voorkennis** | alleen ervaring: leerlingen gebruiken zelf chat, sms en videobellen. Geen vakkennis nodig |
 
 De les heeft geen kennis uit F1 nodig, en ook geen programmeerkennis. F2.2 bouwt voort op twee dingen uit deze les: bij chat bewaart een bedrijf een kopie, en wat de techniek kan is iets anders dan wat mensen ervan maken. Wat dat bedrijf met de kopie mag, komt in F3.

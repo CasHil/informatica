@@ -1,4 +1,4 @@
-# Werkblad E1.3: Ophalen en uitvoeren
+# Werkblad E1.3: Hoe een processor je programma uitvoert
 
 Naam: ............................................  Klas: ..............
 

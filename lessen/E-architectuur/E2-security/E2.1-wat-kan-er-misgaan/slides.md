@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E2.1 Wat kan er misgaan? Bedreigingen"
+title: "E2.1 Digitale bedreigingen: wat kan er misgaan?"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E2 Security.
 layout: cover
 ---

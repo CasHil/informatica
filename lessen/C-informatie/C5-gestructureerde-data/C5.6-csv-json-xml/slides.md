@@ -12,7 +12,7 @@ layout: cover
 CSV, JSON en XML
 
 <!--
-Les C5.6. Vorige les: C5.5 Practicum SQL: van vraag naar query. Volgende les: E1.1 Een computer in lagen (nieuw domein).
+Les C5.6. Vorige les: C5.5 Practicum SQL: van vraag naar query. Volgende les: E1.1 Een computer in lagen: van app tot chip (nieuw domein).
 Klaarleggen: wisbordjes en stiften, werkblad C5.6 (één per leerling; opdracht 1 bevat de drie bestanden op papier), exit-tickets. De map met leerlingen.csv, leerlingen.json, leerlingen.xml, cijfers.csv, cijfers.json en cijfers.xml op de computers (voor de begeleide inoefening en thuis).
 In de eerste minuut: de werkbladen van het practicum C5.5 innemen (zie slide 2).
 -->

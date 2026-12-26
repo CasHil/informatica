@@ -1,4 +1,4 @@
-# Lesplan F3.1: Wat weten ze van jou?
+# Lesplan F3.1: Wat apps en websites over jou weten
 
 Daans rooster is geen geheim. Zijn plekken, zijn aankopen en wat andere gegevens komen er één voor één bij, en elke keer geeft de klas een cijfer: hoe privé is dit? Dat cijfer stijgt, terwijl er nooit iets echt gevoeligs bij kwam. De leerlingen trekken zelf conclusies over iemand, zeggen hoe zeker die zijn en zien waarom een bestand zonder namen toch over een persoon kan gaan.
 
@@ -10,8 +10,8 @@ Daans rooster is geen geheim. Zijn plekken, zijn aankopen en wat andere gegevens
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | F2.2 Aandacht, algoritmen en sociale media |
-| **Volgende les** | F3.2 Jouw rechten: de AVG |
+| **Vorige les** | F2.2 Hoe sociale media je aandacht vasthouden |
+| **Volgende les** | F3.2 Jouw privacyrechten: de AVG |
 | **Voorkennis** | ding, gebeurtenis, gegeven en "een kaart per ding" ([C2.1](../../../C-informatie/C2-identificeren/C2.1-welke-gegevens-zitten-erin/lesplan.md)) |
 
 De enige echte voorkennis is C2.1: ding, gebeurtenis en gegeven. Wie C2.1 niet had, krijgt de woorden bij de ophaalvraag. De les is op papier, zonder computer.

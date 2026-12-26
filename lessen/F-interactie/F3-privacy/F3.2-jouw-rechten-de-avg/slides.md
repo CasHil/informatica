@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "F3.2 Jouw rechten: de AVG"
+title: "F3.2 Jouw privacyrechten: de AVG"
 info: Informatica havo/vwo, domein F Interactie, subdomein F3 Privacy.
 layout: cover
 ---

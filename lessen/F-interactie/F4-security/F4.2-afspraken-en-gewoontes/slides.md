@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "F4.2 Afspraken en gewoontes als beveiliging"
+title: "F4.2 Veilig werken met afspraken en gewoontes"
 info: Informatica havo/vwo, domein F Interactie, subdomein F4 Security.
 layout: cover
 ---

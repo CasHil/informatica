@@ -1,4 +1,4 @@
-# Antwoorden F3.3: Gemak tegen vrijheid, een dilemma
+# Antwoorden F3.3: Privacy of gemak: een dilemma
 
 Bron: Verordening (EU) 2016/679 (AVG); UAVG; Verordening (EU) 2024/1689 (AI-verordening), art. 5 lid 1 onder f; autoriteitpersoonsgegevens.nl. Het leerwerk (opdracht 1 tot en met 6) hangt er niet van af.
 

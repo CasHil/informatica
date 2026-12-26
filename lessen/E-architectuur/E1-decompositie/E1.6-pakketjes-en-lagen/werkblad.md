@@ -1,4 +1,4 @@
-# Werkblad E1.6: Hoe komt een bericht aan?
+# Werkblad E1.6: Hoe een bericht over internet reist
 
 Naam: ............................................  Klas: ..............
 

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "F3.3 Gemak tegen vrijheid, een dilemma"
+title: "F3.3 Privacy of gemak: een dilemma"
 info: Informatica havo/vwo, domein F Interactie, subdomein F3 Privacy.
 layout: cover
 ---

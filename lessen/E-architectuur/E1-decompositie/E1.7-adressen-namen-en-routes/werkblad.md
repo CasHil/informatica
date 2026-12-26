@@ -1,4 +1,4 @@
-# Werkblad E1.7: Adressen, namen en routes
+# Werkblad E1.7: Adressen, namen en routes op internet
 
 Naam: ............................................  Klas: ..............
 

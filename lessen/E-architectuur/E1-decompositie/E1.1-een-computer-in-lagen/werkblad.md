@@ -1,4 +1,4 @@
-# Werkblad E1.1: Een computer in lagen
+# Werkblad E1.1: Een computer in lagen: van app tot chip
 
 Naam: ............................................  Klas: ..............
 

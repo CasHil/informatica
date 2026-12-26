@@ -1,4 +1,4 @@
-# Antwoorden F3.2: Jouw rechten, de AVG
+# Antwoorden F3.2: Jouw privacyrechten: de AVG
 
 Bron: Verordening (EU) 2016/679 (AVG), art. 9, 12, 15–17, 20–21, 77 en 79; AWR art. 52 lid 4; autoriteitpersoonsgegevens.nl.
 

@@ -1,4 +1,4 @@
-# Lesplan E1.4: Het besturingssysteem
+# Lesplan E1.4: Wat doet het besturingssysteem?
 
 Muziek, Chat, Spel en Tekst willen allemaal tegelijk iets op het bord laten schrijven, en er is maar één stift. Het wordt een chaos. In de tweede ronde komt er een beheerder bij: die geeft beurten, wijst eigen vakjes toe en stopt een programma dat bij een ander naar binnen wil. Precies dat doet een besturingssysteem. Aan het eind kennen de leerlingen zijn vier taken en weten ze in welke laag het werkt.
 
@@ -10,8 +10,8 @@ Muziek, Chat, Spel en Tekst willen allemaal tegelijk iets op het bord laten schr
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.3 Ophalen en uitvoeren: de processor stap voor stap |
-| **Volgende les** | E1.5 Van broncode naar machinecode |
+| **Vorige les** | E1.3 Hoe een processor je programma uitvoert |
+| **Volgende les** | E1.5 Van Python-code naar machinecode |
 | **Voorkennis** | de drie lagen fysieke laag, logische laag en toepassingslaag (E1.1), processor en geheugen (E1.2), ophalen, decoderen en uitvoeren van één instructie tegelijk (E1.3) |
 
 E1.3 eindigde met de vraag wie het delen van processor en geheugen regelt; daar begint deze les. Het pad door de lagen kent de klas al van Opslaan in E1.1; nieuw is waarom een app niet zelf bij de opslag mag. De woorden proces en scheduler gebruik je in de les niet; "proces" staat alleen in opdracht 4 en 6, met uitleg.

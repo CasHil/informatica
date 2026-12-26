@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "F3.1 Wat weten ze van jou?"
+title: "F3.1 Wat apps en websites over jou weten"
 info: Informatica havo/vwo, domein F Interactie, subdomein F3 Privacy.
 layout: cover
 ---

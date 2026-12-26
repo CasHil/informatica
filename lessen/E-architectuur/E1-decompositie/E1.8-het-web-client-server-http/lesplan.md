@@ -1,4 +1,4 @@
-# Lesplan E1.8: Het web: client, server en HTTP
+# Lesplan E1.8: Hoe een website op je scherm komt
 
 Op het bord staat wat een server terugstuurde. Wat heeft de browser gevraagd? Tweetallen schrijven dat bericht zo kort mogelijk op en leggen het naast het echte verzoek: een paar regels gewone tekst. Daarna delen de leerlingen een webadres op, lezen ze codes zoals 200 en 404 en tellen ze hoeveel verzoeken er nodig zijn voor één pagina met plaatjes.
 
@@ -10,8 +10,8 @@ Op het bord staat wat een server terugstuurde. Wat heeft de browser gevraagd? Tw
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.7 Het internet: adressen, namen en routes |
-| **Volgende les** | E1.9 Een app ontleden in lagen |
+| **Vorige les** | E1.7 Adressen, namen en routes op internet |
+| **Volgende les** | E1.9 Een app ontleden: alle lagen samen |
 | **Voorkennis** | DNS zet een naam om in een adres en routers geven pakketjes door (E1.7); een pakketje heeft een ontvanger en een afzender (E1.6); de drie lagen fysiek, logisch en toepassing (E1.1) |
 
 E1.7 eindigde waar het pakketje bij de server aankomt; deze les kijkt wat erin zit. Zeg bij slide 5 één keer dat HTTP de afspraak van de toepassingslaag is (E1.6). "Methode" betekent hier alleen GET in een verzoek; in D1.15 is een methode iets anders. Zeg dat in één zin als een leerling erover struikelt.

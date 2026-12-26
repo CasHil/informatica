@@ -1,4 +1,4 @@
-# Antwoorden E1.8: Het web, client, server en HTTP
+# Antwoorden E1.8: Hoe een website op je scherm komt
 
 ## Opdracht 1
 

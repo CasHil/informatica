@@ -1,4 +1,4 @@
-# Werkblad F3.3: Gemak tegen vrijheid, een dilemma
+# Werkblad F3.3: Privacy of gemak: een dilemma
 
 Naam: ............................................  Klas: ..............
 

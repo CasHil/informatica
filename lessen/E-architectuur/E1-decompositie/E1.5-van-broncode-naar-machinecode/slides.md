@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E1.5 Van broncode naar machinecode"
+title: "E1.5 Van Python-code naar machinecode"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Van broncode naar machinecode
 
 <!--
-Les E1.5. Vorige les: E1.4 Het besturingssysteem. Volgende les: E1.6 Hoe komt een bericht aan?
+Les E1.5. Vorige les: E1.4 Wat doet het besturingssysteem?. Volgende les: E1.6 Hoe komt een bericht aan?
 Klaarleggen: wisbordjes, werkblad E1.5, exit-tickets, per groepje van drie strookjes papier en een geheugenblaadje (zie lesplan, Materiaal). Het vertaalblad staat bovenaan het werkblad.
 Voor de demo op slide 13: een computer met Python 3.11 of nieuwer, een bestand met regels `print("een")`, `print("twee")`, `print("drie"` en het stukje `dis.dis`.
 -->

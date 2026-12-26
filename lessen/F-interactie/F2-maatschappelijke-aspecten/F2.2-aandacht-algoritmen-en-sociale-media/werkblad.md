@@ -1,4 +1,4 @@
-# Werkblad F2.2: Aandacht, algoritmen en sociale media
+# Werkblad F2.2: Hoe sociale media je aandacht vasthouden
 
 Naam: ............................................  Klas: ..............
 

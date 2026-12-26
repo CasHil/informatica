@@ -1,4 +1,4 @@
-# Antwoorden F1.2: Tien vuistregels voor een interface
+# Antwoorden F1.2: Tien vuistregels voor een goede interface
 
 ## Ophaalvraag (slide 2)
 

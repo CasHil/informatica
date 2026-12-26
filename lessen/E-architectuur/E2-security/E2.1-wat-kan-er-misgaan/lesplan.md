@@ -1,4 +1,4 @@
-# Lesplan E2.1: Wat kan er misgaan? Bedreigingen
+# Lesplan E2.1: Digitale bedreigingen: wat kan er misgaan?
 
 Zes keer ging er iets mis, van een gelekt bestand tot een server zonder stroom. Welke gevallen lijken op elkaar? Tweetallen maken groepen en bedenken er zelf namen voor. Die blijken goed te passen bij de drie woorden die beveiligers gebruiken: vertrouwelijkheid, integriteit en beschikbaarheid. Daarna bepalen de leerlingen bij een nieuw geval wat er in gevaar is en in welke laag de zwakke plek zit.
 
@@ -10,8 +10,8 @@ Zes keer ging er iets mis, van een gelekt bestand tot een server zonder stroom. 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.9 Een app ontleden in lagen |
-| **Volgende les** | E2.2 Versleuteling |
+| **Vorige les** | E1.9 Een app ontleden: alle lagen samen |
+| **Volgende les** | E2.2 Versleuteling: berichten geheimhouden |
 | **Voorkennis** | de drie lagen fysiek, logisch en toepassing, en dat elk digitaal artefact uit zulke lagen bestaat (E1.1); dat een bericht als pakketjes over meerdere computers reist (E1.6); client en server (E1.8) |
 
 De regel voor deze les, en ook voor E2.2 en E2.3: de laag van een bedreiging is **de laag waar de zwakke plek zit**, niet waar je de schade ziet. Bij open wifi gaat het signaal door de lucht, maar de zwakke plek is dat de pakketjes leesbaar zijn: logische laag. Een schadelijk programma rekent de les tot de logische laag; legt een leerling goed uit waarom het de toepassingslaag is, dan is dat ook goed.

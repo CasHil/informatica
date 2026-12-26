@@ -1,4 +1,4 @@
-# Werkblad E2.1: Wat kan er misgaan?
+# Werkblad E2.1: Digitale bedreigingen: wat kan er misgaan?
 
 Naam: ............................................  Klas: ..............
 

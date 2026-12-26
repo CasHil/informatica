@@ -1,4 +1,4 @@
-# Antwoorden E1.9: Een app ontleden in lagen
+# Antwoorden E1.9: Een app ontleden: alle lagen samen
 
 ## Kaartjes (ontdekken)
 

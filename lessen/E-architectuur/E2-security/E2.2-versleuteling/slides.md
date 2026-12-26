@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E2.2 Versleuteling"
+title: "E2.2 Versleuteling: berichten geheimhouden"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E2 Security.
 layout: cover
 ---

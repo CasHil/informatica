@@ -1,4 +1,4 @@
-# Werkblad F3.2: Jouw rechten, de AVG
+# Werkblad F3.2: Jouw privacyrechten: de AVG
 
 Naam: ............................................  Klas: ..............
 

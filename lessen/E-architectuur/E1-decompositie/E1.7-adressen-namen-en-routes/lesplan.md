@@ -1,4 +1,4 @@
-# Lesplan E1.7: Het internet: adressen, namen en routes
+# Lesplan E1.7: Adressen, namen en routes op internet
 
 Sam wil een bericht sturen naar example.com, maar de eerste router kent alleen getallen. Zeven leerlingen spelen het na en het loopt meteen vast, tot iemand de telefoongids erbij haalt: DNS. En wie kende eigenlijk de hele route? Niemand. De leerlingen herkennen daarna een IP-adres, zoeken een adres op bij een naam en volgen een pakketje van router naar router, ook als er een uitvalt.
 
@@ -10,8 +10,8 @@ Sam wil een bericht sturen naar example.com, maar de eerste router kent alleen g
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.6 Hoe komt een bericht aan? Pakketjes en lagen |
-| **Volgende les** | E1.8 Het web: client, server en HTTP |
+| **Vorige les** | E1.6 Hoe een bericht over internet reist |
+| **Volgende les** | E1.8 Hoe een website op je scherm komt |
 | **Voorkennis** | het pakketjesspel van E1.6 (een pakketje heeft Aan, Van en een stuknummer aan de buitenkant, een tussenstation heet router, en het wordt van hand tot hand doorgegeven), bits en bytes (C4.1), hexadecimaal (C4.2, alleen voor het IPv6-voorbeeld), de drie lagen fysiek, logisch en toepassing (E1.1) |
 
 In E1.6 kozen de tussenstations zelf een buur. Deze les geeft Aan en Van een echte vorm (het IPv4-adres), laat zien hoe een naam een adres wordt (DNS) en hoe een router kiest (het begin van het adres). Zeg bij slide 6 in één zin dat dit het werk van de laag internet is. Protocol en HTTP komen nog niet voor.

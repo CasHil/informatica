@@ -1,4 +1,4 @@
-# Lesplan F2.2: Aandacht, algoritmen en sociale media
+# Lesplan F2.2: Hoe sociale media je aandacht vasthouden
 
 Je kiest twee onderwerpen en de feed doet de rest. Na acht rondes gaat nog maar een kwart van de berichten over jouw keuze, want ophef houdt je langer vast. Zet je het doel anders, dan verandert de hele feed. De leerlingen ontdekken waarom een gratis app op kijktijd stuurt. Ze onderzoeken wat er over filterbubbels te bewijzen is en verdedigen een eigen standpunt.
 
@@ -11,7 +11,7 @@ Je kiest twee onderwerpen en de feed doet de rest. Na acht rondes gaat nog maar 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | F2.1 Hoe techniek ons contact veranderde |
-| **Volgende les** | F3.1 Wat weten ze van jou? |
+| **Volgende les** | F3.1 Wat apps en websites over jou weten |
 | **Voorkennis** | F2.1: de drie vragen snelheid, bereik en blijvendheid, en het onderscheid tussen wat de techniek kan en wat mensen ervan vinden of maken. Verder alleen ervaring met een feed |
 
 Kranten en televisie verdienden ook al aan de aandacht van hun publiek. Nieuw is hoe precies en hoe snel een feed per persoon stuurt; zeg dat bij slide 10.

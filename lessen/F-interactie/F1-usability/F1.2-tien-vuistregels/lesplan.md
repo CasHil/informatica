@@ -1,4 +1,4 @@
-# Lesplan F1.2: Tien vuistregels voor een interface
+# Lesplan F1.2: Tien vuistregels voor een goede interface
 
 Tien problemen uit de vorige les, zonder naam of volgorde. Tweetallen maken er groepjes van en verzinnen er namen bij. Onderzoeker Jakob Nielsen deed in 1994 iets vergelijkbaars met 249 problemen en hield er tien vuistregels aan over. De leerlingen herkennen die regels in een deur, een formulier en een rij knoppen. Ze merken ook dat twee regels elkaar soms tegenspreken.
 

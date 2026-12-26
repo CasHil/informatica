@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "F1.2 Tien vuistregels voor een interface"
+title: "F1.2 Tien vuistregels voor een goede interface"
 info: Informatica havo/vwo, domein F Interactie, subdomein F1 Usability.
 layout: cover
 ---

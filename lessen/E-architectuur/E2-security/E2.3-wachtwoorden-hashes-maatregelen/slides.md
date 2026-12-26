@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E2.3 Wachtwoorden, hashes en andere technische maatregelen"
+title: "E2.3 Wachtwoorden veilig opslaan en andere beveiliging"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E2 Security.
 layout: cover
 ---

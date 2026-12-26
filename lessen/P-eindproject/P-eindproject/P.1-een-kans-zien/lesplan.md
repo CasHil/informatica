@@ -10,7 +10,7 @@
 | **Niveau** | havo en vwo; vwo voegt een wetenschappelijke context toe (A6) |
 | **Duur** | 50 minuten; les 1 van het eindproject van twaalf lessen (P.1 tot en met P.12) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | de laatste les van het kernprogramma (F4.2 Afspraken en gewoontes als beveiliging) |
+| **Vorige les** | de laatste les van het kernprogramma (F4.2 Veilig werken met afspraken en gewoontes) |
 | **Volgende les** | P.2 Eisen opstellen |
 | **Voorkennis** | een klacht in drie delen: wat deed ik, wat verwachtte ik, wat gebeurde er (F1.1); een ontwerpfout is meestal niet de fout van de gebruiker (F1.1); gegevens bij een situatie vinden, een kaart per ding (C2.1); doelen van gegevensverwerking (C1.1); eisen opschrijven, kern en uitbreidingen, een eis is te testen (D1.9, D1.22) |
 

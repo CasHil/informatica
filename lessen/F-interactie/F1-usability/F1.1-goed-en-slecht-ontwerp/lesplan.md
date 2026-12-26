@@ -10,8 +10,8 @@ Een leerling vult voor de klas een formulier in en krijgt alleen "Fout 17" te zi
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E2.3 Wachtwoorden, hashes en andere technische maatregelen (de laatste les van domein E) |
-| **Volgende les** | F1.2 Tien vuistregels voor een interface |
+| **Vorige les** | E2.3 Wachtwoorden veilig opslaan en andere beveiliging (de laatste les van domein E) |
+| **Volgende les** | F1.2 Tien vuistregels voor een goede interface |
 | **Voorkennis** | `int(input())` en de fout bij tekst die geen getal is (D1.3); een melding van een fout in drie delen: wat ik deed, wat ik verwachtte, wat er gebeurde (D1.24, herhaald in D2.6) |
 
 Uit domein E is niets nodig: een school die F eerder geeft, kan deze les zonder aanpassing geven. De klacht in drie delen leunt op D1.24; zonder die les duurt slide 15 een minuut langer.

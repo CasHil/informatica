@@ -1,4 +1,4 @@
-# Lesplan E1.3: Ophalen en uitvoeren: de processor stap voor stap
+# Lesplan E1.3: Hoe een processor je programma uitvoert
 
 De ene leerling is het geheugen, met een blad vol genummerde cellen. De ander is de processor en mag niet meekijken. Samen voeren ze een programma uit dat zelf ook in die cellen staat. Halverwege merken ze dat de processor moet onthouden waar hij gebleven is. Daarna noemen de leerlingen de drie stappen die een processor steeds herhaalt en voorspellen ze wat een sprong doet.
 
@@ -11,7 +11,7 @@ De ene leerling is het geheugen, met een blad vol genummerde cellen. De ander is
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | E1.2 Processor en geheugen |
-| **Volgende les** | E1.4 Het besturingssysteem |
+| **Volgende les** | E1.4 Wat doet het besturingssysteem? |
 | **Voorkennis** | de fysieke laag (E1.1); adres, inhoud, LEES, SCHRIJF, registers A en B, werkgeheugen en opslag (E1.2, [lesplan](../E1.2-processor-en-geheugen/lesplan.md)); een variabele is een vakje in het geheugen (D1.2, [lesplan](../../../D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md)); `if`, `elif` en `while` (D1.5 tot en met D1.7) en lijsten met index (D1.13) voor het huiswerk (opdracht 6; daar staat een lijst in een lijst, uitgelegd op het werkblad) en vwo-opdracht 5 |
 
 E1.2 eindigde met "een echte processor haalt zijn opdrachten uit het geheugen"; deze les maakt dat waar. De oefenmachine heeft één rekenvakje (A), terwijl E1.2 er twee had; zeg dat bij slide 4. LAAD is "LEES naar A", BEWAAR is "SCHRIJF A naar". Over echte processors zeg je alleen dat ze hetzelfde principe volgen.

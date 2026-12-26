@@ -1,4 +1,4 @@
-# Antwoorden E1.1: Een computer in lagen
+# Antwoorden E1.1: Een computer in lagen: van app tot chip
 
 ## Opdracht 1
 

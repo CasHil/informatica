@@ -1,4 +1,4 @@
-# Antwoorden E1.3: Ophalen en uitvoeren
+# Antwoorden E1.3: Hoe een processor je programma uitvoert
 
 ## Opdracht 1
 

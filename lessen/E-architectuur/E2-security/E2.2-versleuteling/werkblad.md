@@ -1,4 +1,4 @@
-# Werkblad E2.2: Versleuteling
+# Werkblad E2.2: Versleuteling: berichten geheimhouden
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Lesplan F4.1: De mens als zwakke plek (social engineering)
+# Lesplan F4.1: Social engineering: hoe oplichters mensen misleiden
 
 Zes berichten: echt of nep? De klas stemt en laat zich ook een keer foppen door een echt bericht. Een link bewijst dus niets. Wat de neppe berichten wel gemeen hebben, is dat ze je haast geven, bang maken of iets beloven. De leerlingen herkennen die trucs, leren drie vaste stappen om te reageren en bespreken waarom iemand die erin trapt dat vaak liever verzwijgt.
 
@@ -10,8 +10,8 @@ Zes berichten: echt of nep? De klas stemt en laat zich ook een keer foppen door 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | F3.3 Gemak tegen vrijheid: een dilemma |
-| **Volgende les** | F4.2 Afspraken en gewoontes als beveiliging |
+| **Vorige les** | F3.3 Privacy of gemak: een dilemma |
+| **Volgende les** | F4.2 Veilig werken met afspraken en gewoontes |
 | **Voorkennis** | eigen ervaring met nepberichten. Uit E2.1 alleen de woorden bedreiging en vertrouwelijkheid; deze les leunt daar niet op |
 
 De les begint bij de ervaring van de leerlingen; "social engineering" (slide 13) is het eerste vakwoord. Zeg "phishing" alleen als de klas het al gebruikt. De les is defensief: leerlingen herkennen, controleren en melden, en schrijven nooit zelf een bericht dat iemand moet misleiden. F4.2 bouwt voort op de hefbomen en op "stop, controleer, meld".

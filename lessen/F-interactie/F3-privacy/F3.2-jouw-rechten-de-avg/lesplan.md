@@ -1,4 +1,4 @@
-# Lesplan F3.2: Jouw rechten: de AVG
+# Lesplan F3.2: Jouw privacyrechten: de AVG
 
 Een sportclub heeft je mailadres verkeerd en een bedrijf weet meer over je dan je wilt. Wat zou je willen eisen? De klas schrijft het in eigen woorden op en ontdekt dat bijna al die wensen al in de wet staan, de AVG. De leerlingen kiezen het recht dat bij een situatie past, beoordelen of toestemming geldig is en schrijven een verzoek om hun gegevens in te zien.
 
@@ -10,8 +10,8 @@ Een sportclub heeft je mailadres verkeerd en een bedrijf weet meer over je dan j
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | F3.1 Wat weten ze van jou? |
-| **Volgende les** | F3.3 Gemak tegen vrijheid: een dilemma |
+| **Vorige les** | F3.1 Wat apps en websites over jou weten |
+| **Volgende les** | F3.3 Privacy of gemak: een dilemma |
 | **Voorkennis** | een profiel (wat je afleidt uit gegevens die je bij elkaar zet) en "een nummer zonder naam kan herleidbaar zijn" ([F3.1](../F3.1-wat-weten-ze-van-jou/lesplan.md)) |
 
 De les gaat over de AVG zoals die in Nederland geldt. De meeste leerlingen zijn 15 of 16, daarom krijgt de leeftijdsgrens voor toestemming aandacht. De les is op papier, zonder computer.

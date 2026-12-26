@@ -10,7 +10,7 @@ Bestel een tosti met Pauzehap, de nog niet voltooide app van een schoolkantine. 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | F1.2 Tien vuistregels voor een interface |
+| **Vorige les** | F1.2 Tien vuistregels voor een goede interface |
 | **Volgende les** | F2.1 Hoe techniek ons contact veranderde (een ander subdomein; deze les wordt daar niet hervat) |
 | **Voorkennis** | de tien vuistregels en de vuistregelkaart (F1.2), een probleem in drie delen beschrijven: wat deed ik, wat verwachtte ik, wat gebeurde er (F1.1) |
 

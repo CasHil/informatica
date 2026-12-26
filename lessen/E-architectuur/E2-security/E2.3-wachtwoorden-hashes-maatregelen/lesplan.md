@@ -1,4 +1,4 @@
-# Lesplan E2.3: Wachtwoorden, hashes en andere technische maatregelen
+# Lesplan E2.3: Wachtwoorden veilig opslaan en andere beveiliging
 
 Een webshop is gehackt en de lijst met klanten staat online. De wachtwoorden zijn niet te lezen, maar Sam en Daan hebben wel dezelfde code. Wat weet je dan? De klas onderzoekt de machine die zulke codes maakt en snapt waarom een site geen wachtwoorden bewaart. Daarna rekenen de leerlingen uit waarom een lang wachtwoord sterker is, en kiezen ze een maatregel bij een bedreiging.
 
@@ -10,7 +10,7 @@ Een webshop is gehackt en de lijst met klanten staat online. De wachtwoorden zij
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E2.2 Versleuteling |
+| **Vorige les** | E2.2 Versleuteling: berichten geheimhouden |
 | **Volgende les** | geen in E2 (daarna F1.1; de mens als schakel komt in F4) |
 | **Voorkennis** | de drie eigenschappen en de drie lagen met de bedreigingen uit E2.1; het open slot (publieke sleutel) uit E2.2; een bibliotheek importeren (D1.21), functie met `return` (D1.11), `if` en `else` (D1.5), machtsverheffen met `**` (D1.4) |
 

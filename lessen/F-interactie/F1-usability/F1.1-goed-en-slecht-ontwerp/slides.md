@@ -12,7 +12,7 @@ layout: cover
 Goed en slecht ontwerp herkennen
 
 <!--
-Les F1.1. Vorige les: E2.3 (laatste les van domein E; niets daaruit nodig). Volgende les: F1.2 Tien vuistregels voor een interface.
+Les F1.1. Vorige les: E2.3 (laatste les van domein E; niets daaruit nodig). Volgende les: F1.2 Tien vuistregels voor een goede interface.
 Klaarleggen: wisbordjes en stiften, werkblad F1.1 (één per leerling), briefjes voor het exit-ticket. Geen computers nodig voor de leerlingen; ik bedien de drie voorbeelden op het scherm dat de klas ziet.
 -->
 

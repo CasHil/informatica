@@ -11,7 +11,7 @@ Drie bestanden met precies dezelfde twee leerlingen, maar elk ziet er anders uit
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | C5.5 Practicum SQL: van vraag naar query |
-| **Volgende les** | E1.1 Een computer in lagen (het volgende domein) |
+| **Volgende les** | E1.1 Een computer in lagen: van app tot chip (het volgende domein) |
 | **Voorkennis** | een tekstbestand regel voor regel lezen met `with open(...)`, `for` en `strip()` (D1.18); `import` van een bibliotheek (D1.21); lijst, dictionary en lijst van dictionaries (D1.13, D1.16, D1.17); tabel, rij, kolom en sleutel (C5.1); dezelfde gegevens in meer representaties (C3.1, C3.2) |
 
 ## Leerdoelen

@@ -1,4 +1,4 @@
-# Werkblad E1.5: Van broncode naar machinecode
+# Werkblad E1.5: Van Python-code naar machinecode
 
 Naam: ............................................  Klas: ..............
 

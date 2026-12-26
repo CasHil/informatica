@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E1.6 Hoe komt een bericht aan? Pakketjes en lagen"
+title: "E1.6 Hoe een bericht over internet reist"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Pakketjes en lagen
 
 <!--
-Les E1.6. Vorige les: E1.5 Van broncode naar machinecode. Volgende les: E1.7 Het internet: adressen, namen en routes.
+Les E1.6. Vorige les: E1.5 Van Python-code naar machinecode. Volgende les: E1.7 Adressen, namen en routes op internet.
 Klaarleggen: wisbordjes en stiften, werkblad E1.6 (één per leerling), exit-tickets.
 Voor het spel: per groepje van zeven een netwerkkaart op A3 (zie lesplan, Materiaal), een zin in vier strookjes van drie woorden, losse strookjes om op te schrijven, en voor mij een stapeltje stormkaartjes.
 -->

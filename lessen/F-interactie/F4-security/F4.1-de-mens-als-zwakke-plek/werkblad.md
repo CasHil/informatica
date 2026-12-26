@@ -1,4 +1,4 @@
-# Werkblad F4.1: De mens als zwakke plek
+# Werkblad F4.1: Social engineering: hoe oplichters mensen misleiden
 
 Naam: ............................................  Klas: ..............
 

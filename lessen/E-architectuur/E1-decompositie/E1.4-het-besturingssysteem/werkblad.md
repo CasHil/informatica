@@ -1,4 +1,4 @@
-# Werkblad E1.4: Het besturingssysteem
+# Werkblad E1.4: Wat doet het besturingssysteem?
 
 Naam: ............................................  Klas: ..............
 

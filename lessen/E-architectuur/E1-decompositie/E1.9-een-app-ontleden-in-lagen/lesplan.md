@@ -1,4 +1,4 @@
-# Lesplan E1.9: Een app ontleden in lagen
+# Lesplan E1.9: Een app ontleden: alle lagen samen
 
 Je tikt op je rooster en een tel later staat het er. Wat gebeurde er in die tel? Tweetallen leggen tien kaartjes op volgorde en ontdekken een patroon: het gaat omhoog en omlaag door de lagen, eerst op je telefoon, dan op de server en weer terug. Daarna ontleden de leerlingen zelf een app en zoeken ze bij een storing uit in welke laag het probleem zit.
 
@@ -10,8 +10,8 @@ Je tikt op je rooster en een tel later staat het er. Wat gebeurde er in die tel?
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.8 Het web: client, server en HTTP |
-| **Volgende les** | E2.1 Wat kan er misgaan? Bedreigingen |
+| **Vorige les** | E1.8 Hoe een website op je scherm komt |
+| **Volgende les** | E2.1 Digitale bedreigingen: wat kan er misgaan? |
 | **Voorkennis** | de drie lagen fysiek, logisch en toepassing (E1.1), het besturingssysteem (E1.4), vertalen naar machinecode (E1.5), pakketjes (E1.6), adressen, DNS en routers (E1.7), verzoek, antwoord en statuscode (E1.8), een functie die een andere functie aanroept en een antwoord terugkrijgt (D1.11) |
 
 Deze les gebruikt de drie lagen van E1.1. De vier netwerklagen van E1.6 passen erin: toepassing is de toepassingslaag, transport en internet zitten in het besturingssysteem (logisch), verbinding is wifi of kabel (fysiek). De database van een dienst zet je in de toepassingslaag (software van de dienst zelf) en de schijf in de fysieke laag. Andere bronnen delen de database soms anders in; zeg dat als een leerling ernaar vraagt.

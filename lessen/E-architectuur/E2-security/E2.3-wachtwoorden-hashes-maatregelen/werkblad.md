@@ -1,4 +1,4 @@
-# Werkblad E2.3: Wachtwoorden, hashes en andere technische maatregelen
+# Werkblad E2.3: Wachtwoorden veilig opslaan en andere beveiliging
 
 Naam: ............................................  Klas: ..............
 

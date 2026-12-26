@@ -1,4 +1,4 @@
-# Antwoorden F2.2: Aandacht, algoritmen en sociale media
+# Antwoorden F2.2: Hoe sociale media je aandacht vasthouden
 
 De vraag in deze les heeft geen goed antwoord. Beoordeel redenen, geen kanten.
 

@@ -1,4 +1,4 @@
-# Antwoorden E1.6: Hoe komt een bericht aan?
+# Antwoorden E1.6: Hoe een bericht over internet reist
 
 ## Opdracht 1
 

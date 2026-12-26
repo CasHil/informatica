@@ -1,4 +1,4 @@
-# Lesplan E1.1: Een computer in lagen
+# Lesplan E1.1: Een computer in lagen: van app tot chip
 
 Heeft Minecraft Windows nodig, of Windows Minecraft? Tweetallen stapelen twaalf kaartjes, met onderop wat niets anders nodig heeft. Zo vinden ze zelf de drie lagen van een computer: wat je kunt aanraken, de software die dat aanstuurt en de programma's waar je mee werkt. Daarna volgen ze een bestand van Word tot de opslagchip en zeggen ze welke laag verandert bij een update of een nieuwe app.
 
@@ -10,7 +10,7 @@ Heeft Minecraft Windows nodig, of Windows Minecraft? Tweetallen stapelen twaalf 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C5.6 Gegevens als bestand: CSV, JSON en XML (laatste les van domein C; geen inhoudelijke voorkennis) |
+| **Vorige les** | C5.6 Gegevens in bestanden: CSV, JSON en XML (laatste les van domein C; geen inhoudelijke voorkennis) |
 | **Volgende les** | E1.2 Processor en geheugen |
 | **Voorkennis** | een variabele is een vakje in het geheugen (D1.2); een programma is tekst die de computer uitvoert (D1.1) |
 

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E1.4 Het besturingssysteem"
+title: "E1.4 Wat doet het besturingssysteem?"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Het besturingssysteem
 
 <!--
-Les E1.4. Vorige les: E1.3 Ophalen en uitvoeren. Volgende les: E1.5 Van broncode naar machinecode.
+Les E1.4. Vorige les: E1.3 Ophalen en uitvoeren. Volgende les: E1.5 Van Python-code naar machinecode.
 Klaarleggen: wisbordjes en stiften, werkblad E1.4 (één per leerling), exit-tickets.
 Voor het rollenspel: een bord met een raster van 12 vakjes (3 rijen van 4, genummerd 1 tot en met 12), vier spelkaartjes ronde 1, vier spelkaartjes ronde 2 en een beheerderskaart (zie lesplan, Materiaal).
 -->

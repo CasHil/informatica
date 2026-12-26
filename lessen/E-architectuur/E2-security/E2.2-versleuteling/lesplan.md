@@ -1,4 +1,4 @@
-# Lesplan E2.2: Versleuteling
+# Lesplan E2.2: Versleuteling: berichten geheimhouden
 
 De juf onderschept een briefje in geheimschrift. Kan ze het lezen? Je leerlingen spelen de juf en merken dat 25 pogingen altijd genoeg zijn. Een geheim moet dus in een betere sleutel zitten. Maar hoe spreek je een sleutel af met iemand die je nooit ziet, terwijl er wordt meegeluisterd? Met een open slot dat iedereen mag hebben, begrijpen ze daarna wat het slotje van HTTPS doet.
 
@@ -10,8 +10,8 @@ De juf onderschept een briefje in geheimschrift. Kan ze het lezen? Je leerlingen
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E2.1 Wat kan er misgaan? Bedreigingen |
-| **Volgende les** | E2.3 Wachtwoorden, hashes en andere technische maatregelen |
+| **Vorige les** | E2.1 Digitale bedreigingen: wat kan er misgaan? |
+| **Volgende les** | E2.3 Wachtwoorden veilig opslaan en andere beveiliging |
 | **Voorkennis** | de drie eigenschappen vertrouwelijkheid, integriteit en beschikbaarheid en de drie lagen met de bedreiging afluisteren in de logische laag (E2.1); een pakketje reist via meerdere computers (E1.6); client en server (E1.8); rest bij deling, `%` (D1.4) |
 
 Zoals in E2.1 is de laag van een bedreiging de laag waar de zwakke plek zit. De meeluisteraar zit in de logische laag (de pakketjes onderweg). Het versleutelen en ontsleutelen gebeurt bij browser en server, in de toepassingslaag. Zeg dat zo bij slide 15; opdracht 3b vraagt ernaar.

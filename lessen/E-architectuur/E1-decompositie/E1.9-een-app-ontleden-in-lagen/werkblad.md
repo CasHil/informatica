@@ -1,4 +1,4 @@
-# Werkblad E1.9: Een app ontleden in lagen
+# Werkblad E1.9: Een app ontleden: alle lagen samen
 
 Naam: ............................................  Klas: ..............
 

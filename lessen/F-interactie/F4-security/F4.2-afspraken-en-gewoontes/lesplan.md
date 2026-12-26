@@ -1,4 +1,4 @@
-# Lesplan F4.2: Afspraken en gewoontes als beveiliging
+# Lesplan F4.2: Veilig werken met afspraken en gewoontes
 
 De fotoclub deelt één account met acht leden en krijgt drie strenge regels. Hoelang houdt iedereen zich daaraan? Na een week plakt het wachtwoord op een geeltje, want de omweg is korter dan de regel. Een veilige weg moet dus ook de makkelijkste zijn. De leerlingen koppelen afspraken aan techniek en schrijven zelf vijf afspraken waar de club zich wel aan zal houden.
 
@@ -10,7 +10,7 @@ De fotoclub deelt één account met acht leden en krijgt drie strenge regels. Ho
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | F4.1 De mens als zwakke plek: social engineering |
+| **Vorige les** | F4.1 Social engineering: hoe oplichters mensen misleiden |
 | **Volgende les** | P.1 Een kans zien: voor wie maak je wat? (eindproject; deze les bouwt daar niet op voor) |
 | **Voorkennis** | uit F4.1: de vijf hefbomen, "stop, controleer, meld" en schaamte als reden om niets te melden; uit E2.2 en E2.3: versleuteling, de tweede stap bij het inloggen, updates, back-up (en firewall, hash met zout) |
 

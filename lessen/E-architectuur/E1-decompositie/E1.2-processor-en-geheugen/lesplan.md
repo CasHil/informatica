@@ -10,8 +10,8 @@ Jij bewaart vier getallen in dichte kluisjes, je klas moet ze optellen. De leerl
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.1 Een computer in lagen |
-| **Volgende les** | E1.3 Ophalen en uitvoeren: de processor stap voor stap |
+| **Vorige les** | E1.1 Een computer in lagen: van app tot chip |
+| **Volgende les** | E1.3 Hoe een processor je programma uitvoert |
 | **Voorkennis** | de drie lagen: fysieke laag, logische laag, toepassingslaag (E1.1); een variabele is een vakje in het geheugen (D1.2, [lesplan](../../../D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md)); een byte is acht bits en bewaart een getal van 0 tot en met 255 (C4.1, [lesplan](../../../C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md)); een lijst en zijn index (D1.13) |
 
 Vandaag blijft de klas in de fysieke laag. In D1.2 had een vakje in het geheugen een naam; deze les laat zien dat het geheugen zelf alleen nummers kent. E1.3 bouwt verder op LEES, SCHRIJF en rekenen in de processor.

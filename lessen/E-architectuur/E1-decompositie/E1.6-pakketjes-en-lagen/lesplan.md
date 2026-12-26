@@ -1,4 +1,4 @@
-# Lesplan E1.6: Hoe komt een bericht aan? Pakketjes en lagen
+# Lesplan E1.6: Hoe een bericht over internet reist
 
 "Yara, kom vanavond om zeven uur eten bij mij, ik kook pasta." De zin gaat in vier strookjes van hand tot hand door een netwerk van leerlingen, en komt er als een puzzel uit. In de tweede ronde bedenkt elk groepje zelf wat er op de buitenkant moet staan, terwijl jij stiekem een strookje weghaalt. Zo komen de leerlingen uit bij pakketjes met een nummer, een ontvanger en een afzender.
 
@@ -10,8 +10,8 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.5 Van broncode naar machinecode |
-| **Volgende les** | E1.7 Het internet: adressen, namen en routes |
+| **Vorige les** | E1.5 Van Python-code naar machinecode |
+| **Volgende les** | E1.7 Adressen, namen en routes op internet |
 | **Voorkennis** | de drie lagen fysieke laag, logische laag en toepassingslaag (E1.1), het besturingssysteem als software in de logische laag (E1.4), een lijst met genummerde onderdelen waarin je ziet dat er één mist (algemene kennis, geen les) |
 
 E1.1 zei al dat er andere indelingen in lagen bestaan; vandaag komen de vier netwerklagen: toepassing, transport, internet, verbinding. Leg ze naast de drie lagen van E1.1, maar meng ze niet. E1.7 bouwt verder op het pakketje met buitenkant en het woord router. Echte adressen, DNS en HTTP komen nog niet voor.

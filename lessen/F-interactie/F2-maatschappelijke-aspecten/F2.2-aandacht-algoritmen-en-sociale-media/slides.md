@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "F2.2 Aandacht, algoritmen en sociale media"
+title: "F2.2 Hoe sociale media je aandacht vasthouden"
 info: Informatica havo/vwo, domein F Interactie, subdomein F2 Maatschappelijke aspecten, met A4 (ethisch handelen).
 layout: cover
 ---
