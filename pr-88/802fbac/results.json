@@ -1,0 +1,2255 @@
+{
+  "version": 3,
+  "sha": "802fbacb3fe4213080b4995ac2a454abe0d6bbc7",
+  "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
+  "preview": "https://pr-88.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "only the text and drawings of the lesson change, not how the site works.",
+  "criteria": [],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "(I) Eén mogelijke oplossing:"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Eén mogelijke oplossing:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Nee, het product is weg. Ctrl + C stopt het programma vóór de regel met schrijf_lijst. Oplossing: bewaar meteen na elke verandering."
+        },
+        {
+          "kind": "added",
+          "text": "elif keuze == \"n\":"
+        },
+        {
+          "kind": "added",
+          "text": "producten.append(input(\"Wat moet erbij? \"))"
+        },
+        {
+          "kind": "added",
+          "text": "schrijf_lijst(producten)"
+        },
+        {
+          "kind": "added",
+          "text": "elif keuze == \"w\":"
+        },
+        {
+          "kind": "added",
+          "text": "producten = []"
+        },
+        {
+          "kind": "added",
+          "text": "schrijf_lijst(producten)"
+        }
+      ],
+      "path": "/les/D1.18/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "(I) Eén mogelijke oplossing:"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Eén mogelijke oplossing:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Nee, het product is weg. Ctrl + C stopt het programma vóór de regel met schrijf_lijst. Oplossing: bewaar meteen na elke verandering."
+        },
+        {
+          "kind": "added",
+          "text": "elif keuze == \"n\":"
+        },
+        {
+          "kind": "added",
+          "text": "producten.append(input(\"Wat moet erbij? \"))"
+        },
+        {
+          "kind": "added",
+          "text": "schrijf_lijst(producten)"
+        },
+        {
+          "kind": "added",
+          "text": "elif keuze == \"w\":"
+        },
+        {
+          "kind": "added",
+          "text": "producten = []"
+        },
+        {
+          "kind": "added",
+          "text": "schrijf_lijst(producten)"
+        }
+      ],
+      "path": "/les/D1.18/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        },
+        {
+          "before": "page-3-spot-4-before.png",
+          "after": "page-3-spot-4-after.png"
+        },
+        {
+          "before": "page-3-spot-5-before.png",
+          "after": "page-3-spot-5-after.png"
+        },
+        {
+          "before": "page-3-spot-6-before.png",
+          "after": "page-3-spot-6-after.png"
+        },
+        {
+          "before": "page-3-spot-7-before.png",
+          "after": "page-3-spot-7-after.png"
+        },
+        {
+          "before": "page-3-spot-8-before.png",
+          "after": "page-3-spot-8-after.png"
+        },
+        {
+          "before": "page-3-spot-9-before.png",
+          "after": "page-3-spot-9-after.png"
+        },
+        {
+          "before": "page-3-spot-10-before.png",
+          "after": "page-3-spot-10-after.png"
+        },
+        {
+          "before": "page-3-spot-11-before.png",
+          "after": "page-3-spot-11-after.png"
+        },
+        {
+          "before": "page-3-spot-12-before.png",
+          "after": "page-3-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "in als vraag met True of False als antwoord (D1.16, alleen in opdracht 3c)"
+        },
+        {
+          "kind": "added",
+          "text": "in als vraag met True of False als antwoord (D1.16, alleen in opdracht 3d)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De doelen komen op slide 6, na de ontdekking: de klas ziet eerst dat het gastenboek alles vergeet en bedenkt zelf dat een programma moet opschrijven en teruglezen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Deel het werkblad pas uit bij slide 13."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Klik op slide 8 de derde regel (klik 8 tot en met 10) vlot door en doe 1b klassikaal. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt 2a tot en met 2c, vwo 3a. Sla slide 11 en het exit-ticket nooit over: wie \"w\" en \"a\" niet kent, wist thuis zijn eigen bestand."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Klik op slide 8 de derde naam (klik 8 tot en met 10) vlot door en doe 1b klassikaal. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt 2a tot en met 2c, vwo 5a en 5b. Sla slide 11 en het exit-ticket nooit over: wie \"w\" en \"a\" niet kent, wist thuis zijn eigen bestand."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D (fout): twijfelt aan for over een lijst."
+        },
+        {
+          "kind": "added",
+          "text": "D (een foutmelding): twijfelt aan for over een lijst."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Daarna mondeling, uit S.2: \"Waarom moest het stappenplan voor de robot zo precies zijn?\" Een computer doet wat er staat, niet wat je bedoelt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbinding: op slide 4 leg je het bestand naast een agenda: wat je opschrijft, staat er morgen nog. Op slide 8 leg je strip() naast lower() uit D1.15: een methode die een nieuwe tekst teruggeeft."
+        },
+        {
+          "kind": "added",
+          "text": "Verbinding: op slide 4 leg je het bestand naast een agenda: wat je opschrijft, staat er morgen nog. Op slide 8 leg je strip() naast lower() uit D1.15 (tekst doorlopen, teken voor teken): een methode die een nieuwe tekst teruggeeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Er staat geen modus bij, dus ik ga lezen. Binnen dit blok heet het bestand: bestand.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"for loopt door het bestand zoals door een lijst. Elke ronde krijgt regel de volgende regel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik print de regel: Sam. Wat is er anders dan je voorspelde?\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 tot 7 \"De volgende regel: Noor, weer met een lege regel eronder.\" De klas zegt Daan voor."
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"De regels zijn op. Na het blok sluit with het bestand vanzelf.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Nu zie je wat er echt in het bestand staat: achter elke regel \\n. In een teksteditor zie je dat teken niet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"In regel zit Sam met \\n erachter: vier tekens. Net als de spatie in D1.15: je ziet hem niet, maar hij telt mee. En print zet zelf ook een Enter: samen een lege regel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"strip() is een methode, net als lower(). Hij geeft de tekst zonder regeleinde terug. Daarom staat er naam = voor.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ik print naam: geen lege regel meer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 tot 10 De klas zegt bij elke klik wat er in het vakje komt."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Twee gasten in een lijst, in het geheugen. Het bestand bestaat nog niet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"\"w\" is van write. Het bestand bestaat niet, dus Python maakt het. Het is nog leeg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 en 4 \"naam is Sam. Wat schrijf ik? Sam plus \\n. Anders dan print zet write zelf geen Enter.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 en 6 \"Noor komt op een nieuwe regel, omdat er achter Sam een \\n staat.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Na het blok sluit with het bestand. Nu staat alles op de schijf.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"\"w\" betekent: begin met een leeg bestand. Wat erin stond, is weg, meteen bij het openen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Daan staat erin. Sam en Noor zijn we kwijt, zonder waarschuwing.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Opnieuw, met het oude bestand. Nu \"a\", van append. Dat woord ken je van de lijst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 en 5 \"\"a\" laat staan wat er staat. Daan komt onder Noor.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 12 Met \"a\" achter rood: write(\"groen\") en write(\"blauw\\n\"). Wat staat er in het bestand? A (rood, groenblauw) 3 Slide 10, klik 3 tot en met 6; schrijf de tekens op het bord"
+        },
+        {
+          "kind": "added",
+          "text": "5 12 Met \"a\" achter \"rood\\n\": write(\"groen\") en write(\"blauw\\n\"). Wat staat er in het bestand? A (rood, groenblauw) 3 Slide 10, klik 3 tot en met 6; schrijf de tekens op het bord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, Ja: de leerling ziet het verschil niet tussen tijdelijk geheugen en een blijvend bestand op de schijf."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, 3: de leerling telt \\n niet mee als teken. 5: de leerling telt \\ en n als twee tekens."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, B (3 rood): telt vanaf 1. C (1 groen): denkt dat het hele bestand één element wordt. D (fout): denkt dat de lijst na het blok van with weg is; alleen het bestand gaat dicht."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, Ja: de leerling verwart de bestandsnaam met de modus (\"w\" of \"a\")."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, B (drie regels): denkt dat write zelf een regeleinde zet. C (alleen groenblauw): verwart \"a\" met \"w\". D (alles op één regel): vergeet dat er achter rood al \\n stond."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 6, zeven regels: denkt dat \"w\" erachter schrijft. Brood en melk: telt vanaf 1. broodthee: ziet de + \"\\n\" niet."
+        },
+        {
+          "kind": "added",
+          "text": "Wat een fout antwoord betekent, staat in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 2, dan 3a; vwo opdracht 3a, dan 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Havo maakt opdracht 2a tot en met 2c en 3a; vwo 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 vastzetting Een bestand maken, bekijken, \"w\" en \"a\" uitproberen in de les overslaan"
+        },
+        {
+          "kind": "removed",
+          "text": "3a en 3b vastzetting Het gastenboek testen en aanpassen zodat het onthoudt in de les in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "3c en 3d verdieping Nummers erbij, geen dubbele namen huiswerk overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "2a tot 2c vastzetting Een bestand maken, \"w\" en \"a\" uitproberen in de les overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "2d en 2e vastzetting Het regeleinde weghalen en het bestand lezen huiswerk overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "3a vastzetting Het gastenboek aanpassen zodat het onthoudt in de les overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "3b en 3c verdieping De modus uitleggen, nummers erbij huiswerk overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "3d verdieping Geen dubbele namen extra overslaan"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk havo is ongeveer 25 minuten, vwo ongeveer 30 minuten. Wie bij moment 5 of 6 fout had, maakt eerst met jou havo 2a of vwo 3a. Loop ook eerst langs wie bij het exit-ticket van D1.17 de lus fout had."
+        },
+        {
+          "kind": "added",
+          "text": "Wat van de route niet af is, komt bij het huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo is 2d, 2e, 3b, 3c en 4, ongeveer 25 minuten; vwo 4, 5d, 5e en 6, ongeveer 30 minuten. Wie thuis geen computer heeft, maakt opdracht 4 en schrijft de andere programma's op papier. Wie bij moment 5 of 6 fout had, maakt eerst met jou havo 2a of vwo 3a. Loop ook eerst langs wie bij het exit-ticket van D1.17 (een lijst van dictionaries) de lus fout had. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad."
+        }
+      ],
+      "path": "/les/D1.18/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        },
+        {
+          "before": "page-4-spot-5-before.png",
+          "after": "page-4-spot-5-after.png"
+        },
+        {
+          "before": "page-4-spot-6-before.png",
+          "after": "page-4-spot-6-after.png"
+        },
+        {
+          "before": "page-4-spot-7-before.png",
+          "after": "page-4-spot-7-after.png"
+        },
+        {
+          "before": "page-4-spot-8-before.png",
+          "after": "page-4-spot-8-after.png"
+        },
+        {
+          "before": "page-4-spot-9-before.png",
+          "after": "page-4-spot-9-after.png"
+        },
+        {
+          "before": "page-4-spot-10-before.png",
+          "after": "page-4-spot-10-after.png"
+        },
+        {
+          "before": "page-4-spot-11-before.png",
+          "after": "page-4-spot-11-after.png"
+        },
+        {
+          "before": "page-4-spot-12-before.png",
+          "after": "page-4-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 10,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.17 Structuren in elkaar: een lijst van dictionaries"
+        },
+        {
+          "kind": "added",
+          "text": "D1.17 Een lijst van dictionaries"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "in als vraag met True of False als antwoord (D1.16, alleen in opdracht 3c)"
+        },
+        {
+          "kind": "added",
+          "text": "in als vraag met True of False als antwoord (D1.16, alleen in opdracht 3d)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De doelen komen op slide 6, na de ontdekking: de klas ziet eerst dat het gastenboek alles vergeet en bedenkt zelf dat een programma moet opschrijven en teruglezen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Deel het werkblad pas uit bij slide 13."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Klik op slide 8 de derde regel (klik 8 tot en met 10) vlot door en doe 1b klassikaal. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt 2a tot en met 2c, vwo 3a. Sla slide 11 en het exit-ticket nooit over: wie \"w\" en \"a\" niet kent, wist thuis zijn eigen bestand."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Klik op slide 8 de derde naam (klik 8 tot en met 10) vlot door en doe 1b klassikaal. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt 2a tot en met 2c, vwo 5a en 5b. Sla slide 11 en het exit-ticket nooit over: wie \"w\" en \"a\" niet kent, wist thuis zijn eigen bestand."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D (fout): twijfelt aan for over een lijst."
+        },
+        {
+          "kind": "added",
+          "text": "D (een foutmelding): twijfelt aan for over een lijst."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Daarna mondeling, uit S.2: \"Waarom moest het stappenplan voor de robot zo precies zijn?\" Een computer doet wat er staat, niet wat je bedoelt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbinding: op slide 4 leg je het bestand naast een agenda: wat je opschrijft, staat er morgen nog. Op slide 8 leg je strip() naast lower() uit D1.15: een methode die een nieuwe tekst teruggeeft."
+        },
+        {
+          "kind": "added",
+          "text": "Verbinding: op slide 4 leg je het bestand naast een agenda: wat je opschrijft, staat er morgen nog. Op slide 8 leg je strip() naast lower() uit D1.15 (tekst doorlopen, teken voor teken): een methode die een nieuwe tekst teruggeeft."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Er staat geen modus bij, dus ik ga lezen. Binnen dit blok heet het bestand: bestand.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"for loopt door het bestand zoals door een lijst. Elke ronde krijgt regel de volgende regel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik print de regel: Sam. Wat is er anders dan je voorspelde?\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 tot 7 \"De volgende regel: Noor, weer met een lege regel eronder.\" De klas zegt Daan voor."
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"De regels zijn op. Na het blok sluit with het bestand vanzelf.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Nu zie je wat er echt in het bestand staat: achter elke regel \\n. In een teksteditor zie je dat teken niet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"In regel zit Sam met \\n erachter: vier tekens. Net als de spatie in D1.15: je ziet hem niet, maar hij telt mee. En print zet zelf ook een Enter: samen een lege regel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"strip() is een methode, net als lower(). Hij geeft de tekst zonder regeleinde terug. Daarom staat er naam = voor.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ik print naam: geen lege regel meer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 tot 10 De klas zegt bij elke klik wat er in het vakje komt."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Twee gasten in een lijst, in het geheugen. Het bestand bestaat nog niet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"\"w\" is van write. Het bestand bestaat niet, dus Python maakt het. Het is nog leeg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 en 4 \"naam is Sam. Wat schrijf ik? Sam plus \\n. Anders dan print zet write zelf geen Enter.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 en 6 \"Noor komt op een nieuwe regel, omdat er achter Sam een \\n staat.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"Na het blok sluit with het bestand. Nu staat alles op de schijf.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"\"w\" betekent: begin met een leeg bestand. Wat erin stond, is weg, meteen bij het openen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Daan staat erin. Sam en Noor zijn we kwijt, zonder waarschuwing.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Opnieuw, met het oude bestand. Nu \"a\", van append. Dat woord ken je van de lijst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 en 5 \"\"a\" laat staan wat er staat. Daan komt onder Noor.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 12 Met \"a\" achter rood: write(\"groen\") en write(\"blauw\\n\"). Wat staat er in het bestand? A (rood, groenblauw) 3 Slide 10, klik 3 tot en met 6; schrijf de tekens op het bord"
+        },
+        {
+          "kind": "added",
+          "text": "5 12 Met \"a\" achter \"rood\\n\": write(\"groen\") en write(\"blauw\\n\"). Wat staat er in het bestand? A (rood, groenblauw) 3 Slide 10, klik 3 tot en met 6; schrijf de tekens op het bord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, Ja: de leerling ziet het verschil niet tussen tijdelijk geheugen en een blijvend bestand op de schijf."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, 3: de leerling telt \\n niet mee als teken. 5: de leerling telt \\ en n als twee tekens."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, B (3 rood): telt vanaf 1. C (1 groen): denkt dat het hele bestand één element wordt. D (fout): denkt dat de lijst na het blok van with weg is; alleen het bestand gaat dicht."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, Ja: de leerling verwart de bestandsnaam met de modus (\"w\" of \"a\")."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, B (drie regels): denkt dat write zelf een regeleinde zet. C (alleen groenblauw): verwart \"a\" met \"w\". D (alles op één regel): vergeet dat er achter rood al \\n stond."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 6, zeven regels: denkt dat \"w\" erachter schrijft. Brood en melk: telt vanaf 1. broodthee: ziet de + \"\\n\" niet."
+        },
+        {
+          "kind": "added",
+          "text": "Wat een fout antwoord betekent, staat in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 2, dan 3a; vwo opdracht 3a, dan 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Havo maakt opdracht 2a tot en met 2c en 3a; vwo 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 vastzetting Een bestand maken, bekijken, \"w\" en \"a\" uitproberen in de les overslaan"
+        },
+        {
+          "kind": "removed",
+          "text": "3a en 3b vastzetting Het gastenboek testen en aanpassen zodat het onthoudt in de les in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "3c en 3d verdieping Nummers erbij, geen dubbele namen huiswerk overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "2a tot 2c vastzetting Een bestand maken, \"w\" en \"a\" uitproberen in de les overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "2d en 2e vastzetting Het regeleinde weghalen en het bestand lezen huiswerk overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "3a vastzetting Het gastenboek aanpassen zodat het onthoudt in de les overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "3b en 3c verdieping De modus uitleggen, nummers erbij huiswerk overslaan"
+        },
+        {
+          "kind": "added",
+          "text": "3d verdieping Geen dubbele namen extra overslaan"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk havo is ongeveer 25 minuten, vwo ongeveer 30 minuten. Wie bij moment 5 of 6 fout had, maakt eerst met jou havo 2a of vwo 3a. Loop ook eerst langs wie bij het exit-ticket van D1.17 de lus fout had."
+        },
+        {
+          "kind": "added",
+          "text": "Wat van de route niet af is, komt bij het huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo is 2d, 2e, 3b, 3c en 4, ongeveer 25 minuten; vwo 4, 5d, 5e en 6, ongeveer 30 minuten. Wie thuis geen computer heeft, maakt opdracht 4 en schrijft de andere programma's op papier. Wie bij moment 5 of 6 fout had, maakt eerst met jou havo 2a of vwo 3a. Loop ook eerst langs wie bij het exit-ticket van D1.17 (een lijst van dictionaries) de lus fout had. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad."
+        }
+      ],
+      "path": "/les/D1.18/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        },
+        {
+          "before": "page-5-spot-6-before.png",
+          "after": "page-5-spot-6-after.png"
+        },
+        {
+          "before": "page-5-spot-7-before.png",
+          "after": "page-5-spot-7-after.png"
+        },
+        {
+          "before": "page-5-spot-8-before.png",
+          "after": "page-5-spot-8-after.png"
+        },
+        {
+          "before": "page-5-spot-9-before.png",
+          "after": "page-5-spot-9-after.png"
+        },
+        {
+          "before": "page-5-spot-10-before.png",
+          "after": "page-5-spot-10-after.png"
+        },
+        {
+          "before": "page-5-spot-11-before.png",
+          "after": "page-5-spot-11-after.png"
+        },
+        {
+          "before": "page-5-spot-12-before.png",
+          "after": "page-5-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 5,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zo werkt een bestand. Wat in variabelen staat, is weg als het programma stopt. Een bestand op de schijf van de computer blijft. Aan het eind van elke regel in een bestand staat een regeleinde: \\n. Dat is één teken."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je laat een programma gegevens bewaren, zodat ze er de volgende keer nog zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Zo werkt een bestand. Wat in variabelen staat, is weg als het programma stopt. Een bestand op de schijf van de computer blijft. Een regel in een bestand eindigt met een regeleinde: \\n. Dat is één teken. Alleen achter de laatste regel kan het ontbreken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat zet dit programma op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf onder dit programma op wat er op het scherm komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Daarna wordt dit programma uitgevoerd. Wat staat er nu in het bestand?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Daarna draait dit programma. Schrijf op wat er nu in het bestand staat, regel voor regel. Je hoeft niet alle regels te gebruiken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Daarna wordt dit programma uitgevoerd. Wat staat er nu in het bestand?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Daarna draait dit programma. Schrijf op wat er nu in het bestand staat. Je hoeft niet alle regels te gebruiken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voer het programma nog een keer uit. Hoeveel regels heeft het bestand nu?"
+        },
+        {
+          "kind": "added",
+          "text": "Voer het programma nog een keer uit. Tel de regels in het bestand: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verander \"w\" in \"a\" en voer het programma twee keer uit. Hoeveel regels heeft het bestand nu? Leg het verschil met b uit."
+        },
+        {
+          "kind": "added",
+          "text": "Verander \"w\" in \"a\" en voer het programma twee keer uit. Tel de regels: ........ Leg uit waarom dat anders is dan bij b."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zet \"w\" terug en haal + \"\\n\" weg. Voer het programma uit. Wat staat er nu in het bestand, en hoe komt dat? Zet + \"\\n\" daarna weer terug en voer het programma nog een keer uit."
+        },
+        {
+          "kind": "added",
+          "text": "Zet \"w\" terug en haal + \"\\n\" weg. Voer het programma uit. Schrijf op wat er nu in het bestand staat en hoe dat komt. Zet + \"\\n\" daarna weer terug en voer het programma nog een keer uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit gastenboek moet elke naam bewaren in gasten.txt en daarna alle gasten printen. Voorspel wat er gebeurt als je het twee keer uitvoert, eerst met Sam en daarna met Noor. Voer het programma uit en vergelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Dit gastenboek moet elke naam bewaren in gasten.txt en daarna alle gasten printen. Schrijf op wat er volgens jou gebeurt als je het twee keer uitvoert: eerst met Sam, daarna met Noor. Voer het programma uit en vergelijk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welke modus had je nodig om het op te lossen? Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke modus je nodig had, en waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zet voor elke gast een nummer en print aan het eind hoeveel gasten er zijn. Gebruik een vakje dat elke ronde 1 groter wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Print vóór elke naam een nummer, en print aan het eind hoeveel gasten er zijn. In het bestand verandert niets. Gebruik een vakje dat elke ronde 1 groter wordt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat staat er na dit programma in test.txt?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat er na dit programma in test.txt staat. Antwoord: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Daarna wordt dit programma twee keer achter elkaar uitgevoerd. Wat staat er nu in test.txt?"
+        },
+        {
+          "kind": "added",
+          "text": "Daarna wordt dit programma twee keer achter elkaar uitgevoerd. Schrijf op wat er nu in test.txt staat. Antwoord: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Daarna wordt dit programma uitgevoerd. Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Daarna draait dit programma. Schrijf op wat er op het scherm komt. Antwoord: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom zijn de twee getallen bij c verschillend?"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit waarom de twee getallen bij c verschillen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit programma geeft een foutmelding die eindigt met io.UnsupportedOperation: not writable. Wat is er mis, en hoe los je het op?"
+        },
+        {
+          "kind": "added",
+          "text": "Dit programma geeft een foutmelding die eindigt met io.UnsupportedOperation: not writable. Schrijf op wat er mis is en hoe je het oplost."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vervang in je programma van c alles tussen de haakjes van write door alleen score en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand?"
+        },
+        {
+          "kind": "added",
+          "text": "Vervang in je programma van c alles tussen de haakjes van write door alleen score en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand? Herstel je programma daarna, en voer het programma van b nog een keer uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Doe dit op de computer. Maak met een teksteditor het bestand cijfers.txt met deze vier regels. Druk ook na de laatste regel op Enter."
+        },
+        {
+          "kind": "added",
+          "text": "Doe dit op de computer. Maak met een teksteditor het bestand cijfers.txt met deze vier regels. Druk ook na de laatste regel op Enter. Bewaar het in dezelfde map als je programma."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Laat het programma aan het eind een regel voor Tess (4A, 7.5) achter in het bestand zetten. Voer het programma nog een keer uit. Wat is het gemiddelde nu?"
+        },
+        {
+          "kind": "added",
+          "text": "Laat het programma aan het eind een regel voor Tess (4A, 7.5) achter in het bestand zetten. Voer het programma nog een keer uit. Schrijf het nieuwe gemiddelde op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welke modus gebruikt schrijf_lijst? Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke modus schrijf_lijst gebruikt, en waarom."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Voeg een product toe en stop het programma met Ctrl + C. Start het opnieuw: is het product er nog? Verander je programma zo dat je dan niets kwijtraakt."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk in de tabel bovenaan wat de modus van elk open met het bestand doet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij c: zet eerst alle regels van het bestand in een rij vakjes. Het eerste vakje heeft index 0."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zie je het bestand niet? Kijk in de map waarin je je programma hebt bewaard."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Kijk bij open naar de modus. Wat gebeurt er met de oude regels?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij e: begin met with open(\"hobbys.txt\", encoding=\"utf-8\") as bestand:."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Kijk bij de eerste open naar de modus."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: zet teller = 0 vóór de lus. Wat doe je elke ronde?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij d: maak eerst gasten = [] en vul die lijst zoals in opdracht 1c."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Schrijf elk teken dat write schrijft achter elkaar. Bij \\n begin je een nieuwe regel."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij c: tel in vier de letters. Wat staat er nog achter?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Lees de laatste regel van de foutmelding. Welk woord zegt wat er ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij c: vraag de score met int(input(...)). Vergelijk die daarna met highscore."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Maak eerst een lege lijst. Wat voeg je per regel toe?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Begin in de lus met delen = regel.strip().split(\";\"). Daarna is delen[0] de naam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Kijk naar opdracht 3d: hoe zorg je dat het bestand bestaat?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij b: op welke regel schrijft je programma nu naar het bestand? Komt het daar altijd?"
+        }
+      ],
+      "path": "/les/D1.18/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        },
+        {
+          "before": "page-6-spot-8-before.png",
+          "after": "page-6-spot-8-after.png"
+        },
+        {
+          "before": "page-6-spot-9-before.png",
+          "after": "page-6-spot-9-after.png"
+        },
+        {
+          "before": "page-6-spot-10-before.png",
+          "after": "page-6-spot-10-after.png"
+        },
+        {
+          "before": "page-6-spot-11-before.png",
+          "after": "page-6-spot-11-after.png"
+        },
+        {
+          "before": "page-6-spot-12-before.png",
+          "after": "page-6-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 11,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zo werkt een bestand. Wat in variabelen staat, is weg als het programma stopt. Een bestand op de schijf van de computer blijft. Aan het eind van elke regel in een bestand staat een regeleinde: \\n. Dat is één teken."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je laat een programma gegevens bewaren, zodat ze er de volgende keer nog zijn."
+        },
+        {
+          "kind": "added",
+          "text": "Zo werkt een bestand. Wat in variabelen staat, is weg als het programma stopt. Een bestand op de schijf van de computer blijft. Een regel in een bestand eindigt met een regeleinde: \\n. Dat is één teken. Alleen achter de laatste regel kan het ontbreken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat zet dit programma op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf onder dit programma op wat er op het scherm komt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Daarna wordt dit programma uitgevoerd. Wat staat er nu in het bestand?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Daarna draait dit programma. Schrijf op wat er nu in het bestand staat, regel voor regel. Je hoeft niet alle regels te gebruiken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Daarna wordt dit programma uitgevoerd. Wat staat er nu in het bestand?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Daarna draait dit programma. Schrijf op wat er nu in het bestand staat. Je hoeft niet alle regels te gebruiken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voer het programma nog een keer uit. Hoeveel regels heeft het bestand nu?"
+        },
+        {
+          "kind": "added",
+          "text": "Voer het programma nog een keer uit. Tel de regels in het bestand: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verander \"w\" in \"a\" en voer het programma twee keer uit. Hoeveel regels heeft het bestand nu? Leg het verschil met b uit."
+        },
+        {
+          "kind": "added",
+          "text": "Verander \"w\" in \"a\" en voer het programma twee keer uit. Tel de regels: ........ Leg uit waarom dat anders is dan bij b."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zet \"w\" terug en haal + \"\\n\" weg. Voer het programma uit. Wat staat er nu in het bestand, en hoe komt dat? Zet + \"\\n\" daarna weer terug en voer het programma nog een keer uit."
+        },
+        {
+          "kind": "added",
+          "text": "Zet \"w\" terug en haal + \"\\n\" weg. Voer het programma uit. Schrijf op wat er nu in het bestand staat en hoe dat komt. Zet + \"\\n\" daarna weer terug en voer het programma nog een keer uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit gastenboek moet elke naam bewaren in gasten.txt en daarna alle gasten printen. Voorspel wat er gebeurt als je het twee keer uitvoert, eerst met Sam en daarna met Noor. Voer het programma uit en vergelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Dit gastenboek moet elke naam bewaren in gasten.txt en daarna alle gasten printen. Schrijf op wat er volgens jou gebeurt als je het twee keer uitvoert: eerst met Sam, daarna met Noor. Voer het programma uit en vergelijk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welke modus had je nodig om het op te lossen? Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke modus je nodig had, en waarom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zet voor elke gast een nummer en print aan het eind hoeveel gasten er zijn. Gebruik een vakje dat elke ronde 1 groter wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Print vóór elke naam een nummer, en print aan het eind hoeveel gasten er zijn. In het bestand verandert niets. Gebruik een vakje dat elke ronde 1 groter wordt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat staat er na dit programma in test.txt?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat er na dit programma in test.txt staat. Antwoord: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Daarna wordt dit programma twee keer achter elkaar uitgevoerd. Wat staat er nu in test.txt?"
+        },
+        {
+          "kind": "added",
+          "text": "Daarna wordt dit programma twee keer achter elkaar uitgevoerd. Schrijf op wat er nu in test.txt staat. Antwoord: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Daarna wordt dit programma uitgevoerd. Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Daarna draait dit programma. Schrijf op wat er op het scherm komt. Antwoord: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom zijn de twee getallen bij c verschillend?"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit waarom de twee getallen bij c verschillen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit programma geeft een foutmelding die eindigt met io.UnsupportedOperation: not writable. Wat is er mis, en hoe los je het op?"
+        },
+        {
+          "kind": "added",
+          "text": "Dit programma geeft een foutmelding die eindigt met io.UnsupportedOperation: not writable. Schrijf op wat er mis is en hoe je het oplost."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vervang in je programma van c alles tussen de haakjes van write door alleen score en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand?"
+        },
+        {
+          "kind": "added",
+          "text": "Vervang in je programma van c alles tussen de haakjes van write door alleen score en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand? Herstel je programma daarna, en voer het programma van b nog een keer uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Doe dit op de computer. Maak met een teksteditor het bestand cijfers.txt met deze vier regels. Druk ook na de laatste regel op Enter."
+        },
+        {
+          "kind": "added",
+          "text": "Doe dit op de computer. Maak met een teksteditor het bestand cijfers.txt met deze vier regels. Druk ook na de laatste regel op Enter. Bewaar het in dezelfde map als je programma."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Laat het programma aan het eind een regel voor Tess (4A, 7.5) achter in het bestand zetten. Voer het programma nog een keer uit. Wat is het gemiddelde nu?"
+        },
+        {
+          "kind": "added",
+          "text": "Laat het programma aan het eind een regel voor Tess (4A, 7.5) achter in het bestand zetten. Voer het programma nog een keer uit. Schrijf het nieuwe gemiddelde op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welke modus gebruikt schrijf_lijst? Waarom?"
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op welke modus schrijf_lijst gebruikt, en waarom."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Voeg een product toe en stop het programma met Ctrl + C. Start het opnieuw: is het product er nog? Verander je programma zo dat je dan niets kwijtraakt."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk in de tabel bovenaan wat de modus van elk open met het bestand doet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij c: zet eerst alle regels van het bestand in een rij vakjes. Het eerste vakje heeft index 0."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Zie je het bestand niet? Kijk in de map waarin je je programma hebt bewaard."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Kijk bij open naar de modus. Wat gebeurt er met de oude regels?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij e: begin met with open(\"hobbys.txt\", encoding=\"utf-8\") as bestand:."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Kijk bij de eerste open naar de modus."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: zet teller = 0 vóór de lus. Wat doe je elke ronde?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij d: maak eerst gasten = [] en vul die lijst zoals in opdracht 1c."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Schrijf elk teken dat write schrijft achter elkaar. Bij \\n begin je een nieuwe regel."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij c: tel in vier de letters. Wat staat er nog achter?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Lees de laatste regel van de foutmelding. Welk woord zegt wat er ontbreekt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij c: vraag de score met int(input(...)). Vergelijk die daarna met highscore."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Maak eerst een lege lijst. Wat voeg je per regel toe?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Begin in de lus met delen = regel.strip().split(\";\"). Daarna is delen[0] de naam."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Kijk naar opdracht 3d: hoe zorg je dat het bestand bestaat?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij b: op welke regel schrijft je programma nu naar het bestand? Komt het daar altijd?"
+        }
+      ],
+      "path": "/les/D1.18/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "In het bestand gasten.txt staan drie namen. De regel die gelezen wordt, licht op. Klik op Volgende en kijk wat er op het scherm komt."
+        },
+        {
+          "kind": "added",
+          "text": "Hoe leest een programma een bestand met drie namen? De regel die gelezen wordt, licht op. Klik op Start, daarna op Volgende, en kijk naar het scherm."
+        }
+      ],
+      "path": "/visualisaties/D1.18/een-bestand-lezen/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "In het bestand gasten.txt staan drie namen. De regel die gelezen wordt, licht op. Klik op Volgende en kijk wat er op het scherm komt."
+        },
+        {
+          "kind": "added",
+          "text": "Hoe leest een programma een bestand met drie namen? De regel die gelezen wordt, licht op. Klik op Start, daarna op Volgende, en kijk naar het scherm."
+        }
+      ],
+      "path": "/visualisaties/D1.18/een-bestand-lezen/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Dit gastenboek bewaart de namen in een lijst. Links staat de code, rechts het geheugen en de uitvoer. Klik op Volgende en let op het geheugen als het programma stopt en opnieuw start."
+        },
+        {
+          "kind": "added",
+          "text": "Weet een programma na een herstart je naam nog? Dit gastenboek bewaart namen in een lijst. Klik op Start, daarna op Volgende, en let op het geheugen."
+        }
+      ],
+      "path": "/visualisaties/D1.18/geheugen-en-bestanden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Dit gastenboek bewaart de namen in een lijst. Links staat de code, rechts het geheugen en de uitvoer. Klik op Volgende en let op het geheugen als het programma stopt en opnieuw start."
+        },
+        {
+          "kind": "added",
+          "text": "Weet een programma na een herstart je naam nog? Dit gastenboek bewaart namen in een lijst. Klik op Start, daarna op Volgende, en let op het geheugen."
+        }
+      ],
+      "path": "/visualisaties/D1.18/geheugen-en-bestanden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Dit programma schrijft twee namen naar gasten.txt. Het regeleinde zet je er zelf achter. Klik op Volgende en kijk hoe het bestand groeit."
+        },
+        {
+          "kind": "added",
+          "text": "Hoe komt elke naam op een eigen regel? Dit programma schrijft twee namen naar gasten.txt. Klik op Start, daarna op Volgende, en kijk naar het bestand."
+        }
+      ],
+      "path": "/visualisaties/D1.18/naar-een-bestand-schrijven/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Dit programma schrijft twee namen naar gasten.txt. Het regeleinde zet je er zelf achter. Klik op Volgende en kijk hoe het bestand groeit."
+        },
+        {
+          "kind": "added",
+          "text": "Hoe komt elke naam op een eigen regel? Dit programma schrijft twee namen naar gasten.txt. Klik op Start, daarna op Volgende, en kijk naar het bestand."
+        }
+      ],
+      "path": "/visualisaties/D1.18/naar-een-bestand-schrijven/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Elke regel uit een bestand eindigt met een regeleinde, \\n. Hier zie je de regeleinden in het bestand. Klik op Volgende en kijk wat er in regel en naam zit."
+        },
+        {
+          "kind": "added",
+          "text": "Waar komen de lege regels op het scherm vandaan? Je ziet nu ook het regeleinde \\n in het bestand. Klik op Start, daarna op Volgende, en kijk naar regel."
+        }
+      ],
+      "path": "/visualisaties/D1.18/regeleinden-en-strip/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Elke regel uit een bestand eindigt met een regeleinde, \\n. Hier zie je de regeleinden in het bestand. Klik op Volgende en kijk wat er in regel en naam zit."
+        },
+        {
+          "kind": "added",
+          "text": "Waar komen de lege regels op het scherm vandaan? Je ziet nu ook het regeleinde \\n in het bestand. Klik op Start, daarna op Volgende, en kijk naar regel."
+        }
+      ],
+      "path": "/visualisaties/D1.18/regeleinden-en-strip/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "In gasten.txt staan al twee namen, en het programma schrijft er een derde naam bij. Eerst met \"w\", daarna met \"a\". Klik op Volgende en vergelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Blijven de oude namen staan als je iets schrijft? Het programma schrijft een derde naam, eerst met \"w\", dan met \"a\". Klik op Start, daarna op Volgende."
+        }
+      ],
+      "path": "/visualisaties/D1.18/schrijfmodus-w-en-a/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "In gasten.txt staan al twee namen, en het programma schrijft er een derde naam bij. Eerst met \"w\", daarna met \"a\". Klik op Volgende en vergelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Blijven de oude namen staan als je iets schrijft? Het programma schrijft een derde naam, eerst met \"w\", dan met \"a\". Klik op Start, daarna op Volgende."
+        }
+      ],
+      "path": "/visualisaties/D1.18/schrijfmodus-w-en-a/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Onthouden na het afsluiten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Wat weet een programma nog na het afsluiten?"
+        }
+      ],
+      "path": "/dia/D1.18/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Onthouden na het afsluiten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Wat weet een programma nog na het afsluiten?"
+        }
+      ],
+      "path": "/dia/D1.18/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Onthouden na het afsluiten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Wat weet een programma nog na het afsluiten?"
+        }
+      ],
+      "path": "/dia/D1.18/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Onthouden na het afsluiten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Wat weet een programma nog na het afsluiten?"
+        }
+      ],
+      "path": "/dia/D1.18/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
