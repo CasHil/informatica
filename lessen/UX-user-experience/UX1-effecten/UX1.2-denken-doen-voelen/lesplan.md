@@ -14,7 +14,7 @@
 | **Volgende les** | UX1.3 Hoe apps gewoontes bouwen |
 | **Voorkennis** | ontwerpkeuze, effect en verwacht effect (UX1.1); een effect is een gevoel of reactie en geen oordeel (UX1.1) |
 
-Je gaat ervan uit dat UX1.1 is gegeven. De leerlingen kennen ontwerpkeuze, effect en verwacht effect, en het verschil tussen bruikbaarheid en gebruikerservaring. Er is geen computer nodig.
+Je gaat ervan uit dat UX1.1 (de vorige les, over ontwerpkeuze en effect) is gegeven. De leerlingen kennen ontwerpkeuze, effect en verwacht effect, en het verschil tussen bruikbaarheid en gebruikerservaring. Er is geen computer nodig.
 
 Nieuw zijn de woorden cognitief, gedragsmatig en affectief. Elk krijgt een gewoon woord erbij: denken, doen en voelen.
 
@@ -35,8 +35,8 @@ De doelen komen pas op slide 7. Eerst maken de leerlingen zelf groepen.
 | Tijd | Fase | Slide | Wat jij doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis, controle 1 | 2 | Ophaalvraag over keuze en effect | Schrijft een letter op het wisbordje |
-| 0:04 | Ontdekken: de melding | 3 | Toont de melding van Taaltik | Schrijft drie zinnen (opdracht 1a) |
-| 0:06 | Ontdekken: groepjes | 4 | Laat groepjes maken | Sorteert met de buur (opdracht 1b) |
+| 0:04 | Ontdekken: de melding | 3 | Toont de melding van Taaltik | Schrijft drie zinnen op een blaadje |
+| 0:06 | Ontdekken: groepjes | 4 | Laat groepjes maken | Maakt groepjes met de buur |
 | 0:09 | Ontdekken: negen reacties | 5 | Klikt kaart voor kaart | Voorspelt de groep |
 | 0:13 | Naam geven | 6 | Cognitief, gedragsmatig, affectief | Noemt bij elke soort een kaart |
 | 0:14 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
@@ -54,7 +54,7 @@ De doelen komen pas op slide 7. Eerst maken de leerlingen zelf groepen.
 **Slide 2, 4 minuten.** Vraag uit UX1.1: "De foutmelding zegt Pech! in plaats van Fout. Wat is dat?" Iedereen steekt het wisbordje tegelijk op.
 
 1. Goed is B, een ontwerpkeuze: de ontwerper koos de woorden. Wie A kiest, verwart keuze en effect; vraag "Wat doet dat met jou?" Wie C of D kiest, haal je terug naar "Elke ontwerpkeuze heeft een effect".
-2. Vraag mondeling, uit F2.2: "Een gratis app stuurt op kijktijd. Waarom wil hij dat je langer blijft?" (De app verdient aan je aandacht.) Kies met een naamstokje.
+2. Vraag mondeling, uit F2.2, de les over maatschappelijke effecten: "Een gratis app stuurt op kijktijd. Waarom wil hij dat je langer blijft?" (De app verdient aan je aandacht.) Kies met een naamstokje.
 3. Zeg: "Vorige keer ging het over wat je voelt. Wat doet een app nog meer met jou?"
 
 Was vraag 2 van het exit-ticket van UX1.1 bij minder dan 80% goed? Laat dan eerst drie zinnen sorteren op keuze, effect of oordeel: "De app is leuk", "De knop is groen", "Ik word er rustig van".
@@ -71,25 +71,20 @@ Was vraag 2 van het exit-ticket van UX1.1 bij minder dan 80% goed? Laat dan eers
 
 **Slide 3 tot en met 6, 10 minuten.** Noem de soorten niet tot slide 6.
 
-1. Slide 3: toon de melding van Taaltik: "Je reeks van 12 dagen is bijna weg! Nog 2 uur." Iedereen schrijft drie zinnen over zichzelf (opdracht 1a). Geef geen voorbeeld.
-2. Slide 4: tweetallen leggen hun zes zinnen in groepjes en geven elk groepje een naam (opdracht 1b). Schrijf drie namen die je hoort op het bord.
+1. Slide 3: toon de melding van Taaltik: "Je reeks van 12 dagen is bijna weg! Nog 2 uur." Iedereen schrijft op een leeg blaadje drie zinnen over zichzelf. Geef geen voorbeeld.
+2. Slide 4: tweetallen leggen hun zes zinnen in groepjes en geven elk groepje een naam. Schrijf drie namen die je hoort op het bord.
 3. Slide 5: klik negen reacties, een per klik. Vraag bij de eerste drie waar de reactie over gaat en of er een nieuwe groep begint; laat vanaf kaart 4 de groep voorspellen. Bij klik 11 krijgen de groepen de namen Denken, Doen en Voelen. Vraag: "Waren jullie groepjes net zo?"
 4. Slide 6: geef de vakwoorden. Het gevoel uit UX1.1 is een van de drie soorten.
 
 Heeft een tweetal maar twee groepjes? Vraag waar "Ik snap dat mijn reeks weg is" hoort. Zo vinden ze de derde groep zelf.
 
-**Slide 8, 3 minuten.** Leg de camera-toets uit. Kan een camera het filmen, dan is het doen. Merk, snap of onthoud je iets, dan is het denken. Is het een gevoel, dan is het voelen. Vraag steeds: "Wie doet het?"
+**Slide 8, 3 minuten.** Leg de camera-toets uit en deel daarna het werkblad uit. Iedereen maakt opdracht 1. Kan een camera het filmen, dan is het doen. Merk, snap of onthoud je iets, dan is het denken. Is het een gevoel, dan is het voelen. Vraag steeds: "Wie doet het?"
 
 ## Voordoen (hardop denken)
 
 **Slide 10, 4 minuten.** De melding van Taaltik, met een klik per denkstap. Zeg elke stap in dezelfde vorm: wat staat er, welke soort is het en waarom.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik lees 12 dagen en 2 uur. Ik snap dat ik mijn reeks kwijtraak. Kan een camera dat filmen? Nee. Denken." |
-| 2 | "Daardoor schrik ik, ik word gestrest. Dat is voelen." |
-| 3 | "Daardoor open ik de app. Dat kan een camera filmen. Doen." |
-| 4 | "Daarna ben ik opgelucht. Het gevoel stuurde mijn gedrag, en mijn gedrag veranderde mijn gevoel." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij dat dit een verwacht effect is. Bij iemand anders is de volgorde anders: wie de melding wegveegt, voelt misschien niets.
 
@@ -128,16 +123,17 @@ Wat foute antwoorden betekenen:
 Zeg:
 
 1. "Havo maakt opdracht 3 en 6, vwo opdracht 3 en 4."
-2. "De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik."
-3. "Klaar? Begin aan opdracht 5, die je thuis afmaakt. Havo mag ook opdracht 4 doen."
+2. "De eerste twee minuten werk je alleen. Vast? Lees een hint onderaan het blad, dan je buur, dan ik."
+3. "Klaar? Havo begint aan opdracht 4, vwo aan opdracht 7. Thuis: havo opdracht 5, vwo opdracht 5 en 6."
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
-| 1, 2 | Reacties groeperen, Woordje | bij ontdekken en inoefenen | idem | 0 |
+| 1, 2 | Soorten bij je zinnen, Woordje | bij uitleg en inoefenen | idem | 0 |
 | 3 | Negen effecten sorteren | in de les | in de les | 6 (vwo 5) |
 | 4 | Een keten en een effect dat de ontwerper niet wilde | extra | in de les | 7 |
 | 5 | Je eigen app ontleden | huiswerk | huiswerk | 10 |
 | 6 | Twee wensen, twee keuzes | in de les | huiswerk | 5 |
+| 7 | Past elk effect in een soort? | extra | extra | 5 |
 
 Geef tijdens het rondlopen geen cijfer. Vraag bij opdracht 3 "Hoe controleer je dat?" en bij opdracht 4 en 6 "Wat is je volgende stap?".
 
@@ -158,7 +154,7 @@ Noteer na de les per vraag het percentage goed, en bij vraag 2 hoe vaak er twee 
 
 - **Havo:** opdracht 3 en 6 in de les, opdracht 5 thuis.
 - **Vwo:** opdracht 3 en 4 in de les, opdracht 5 en 6 thuis. Opdracht 4 vraagt naar een effect dat de ontwerper niet wilde, zoals stress in plaats van motivatie.
-- **Snel klaar:** havo doet opdracht 4. Of zoek een effect dat in twee soorten past, zoals "ik aarzel".
+- **Snel klaar:** havo doet opdracht 4, vwo opdracht 7.
 - **Meer steun:** begin samen aan opdracht 3 en gebruik de camera-toets uit het kader.
 
 ## Misconcepties
@@ -173,7 +169,10 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md).
+- Een leeg blaadje per leerling voor slide 3 en 4.
+- Het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 8: eerder verklapt het de drie soorten.
+- Wie thuis geen app heeft voor opdracht 5, beschrijft een ander scherm, zoals een kaartautomaat.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Op slide 5, 6, 8, 10 en 12 klik je door de stappen heen; vooruit en terug klikken werkt.
 - Er zijn geen echte merken of personen gebruikt.

@@ -2,25 +2,21 @@
 
 Naam: ............................................  Klas: ..............
 
-## Opdracht 1: Groepeer je reacties op Taaltik
+**Dit leer je.** Je zegt wat een melding met je doet en hoe dat samenhangt.
 
-De taalapp Taaltik stuurt: *"Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur."* Een reeks is het aantal dagen achter elkaar dat je oefent.
+> **De camera-toets.** Kan een camera het filmen? Dan is het **doen** (gedragsmatig). Merk, snap, onthoud of besluit je iets? Dan is het **denken** (cognitief). Is het een gevoel? Dan is het **voelen** (affectief).
 
-**a.** Schrijf drie losse zinnen over wat dit met jou doet.
+## Opdracht 1: Geef je reacties op Taaltik een soort
 
-1. ..................................................................................
-2. ..................................................................................
-3. ..................................................................................
+Je schreef op een blaadje drie zinnen over deze melding: *"Noor, je reeks van 12 dagen is bijna weg! Nog 2 uur."*
 
-**b.** Leg samen met je buur jullie zes zinnen in groepjes. Geef elk groepje een naam.
+Schrijf je zinnen over en zet erachter de soort: **denken**, **doen** of **voelen**.
 
-| Naam van het groepje | Welke zinnen horen erbij? |
+| Mijn zin | Soort |
 | --- | --- |
-| | |
-| | |
-| | |
-
-> **De camera-toets.** Kan een camera het filmen? Dan is het **doen** (gedragsmatig). Merk, snap of onthoud je iets? Dan is het **denken** (cognitief). Is het een gevoel? Dan is het **voelen** (affectief).
+| 1 | |
+| 2 | |
+| 3 | |
 
 ## Opdracht 2: Vind drie effecten bij Woordje
 
@@ -66,13 +62,13 @@ Schrijf achter elk effect of het **denken**, **doen** of **voelen** is.
 
 ## Opdracht 4: Volg een keten van effecten (vwo)
 
-Taaltik meldt dat je reeks van 12 dagen bijna weg is.
+Taaltik meldt: *"Sam heeft je ingehaald op de ranglijst."*
 
-**a.** Teken een keten van vier effecten, bijvoorbeeld denken, voelen, doen, voelen. Zet bij elk effect de soort.
+**a.** Teken een keten van vier effecten van deze melding. Zet bij elk effect de soort.
 
 ......................................................................................
 
-**b.** De ontwerper wil dat mensen vaker oefenen. Noem een effect van deze melding dat de ontwerper **niet** wilde, met de soort.
+**b.** De ontwerper wil dat mensen meer leren. Noem een effect van deze melding dat de ontwerper **niet** wilde, met de soort.
 
 ......................................................................................
 
@@ -107,3 +103,31 @@ Soort effect: ........................ Keuze en verwachting: ...................
 **b.** De app moet ervoor zorgen dat gebruikers zich rustig voelen als ze iets moeten betalen.
 
 Soort effect: ........................ Keuze en verwachting: ......................................................................................
+
+## Opdracht 7: past elk effect in een soort? (extra)
+
+Bestaat er een effect van een app dat in geen van de drie soorten past?
+
+**a.** Schrijf een kandidaat op. ..............................................................................
+
+**b.** Probeer je kandidaat toch in een soort te zetten met de camera-toets. Lukt het? Leg uit.
+
+...............................................................................................................
+
+**c.** Wat zou je doen met de indeling als je kandidaat echt nergens past?
+
+...............................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar het werkwoord in je zin. Wat doe je daar?
+- **Opdracht 2, hint 1.** Wat merk je als eerste, als je deze melding leest?
+- **Opdracht 3, hint 1.** Stel bij elke zin eerst de vraag van de camera.
+- **Opdracht 3, hint 2.** Neem zin a. Zie je op een filmpje dat iemand iets weet?
+- **Opdracht 4, hint 1.** Wat moet je eerst begrijpen voordat je iets voelt?
+- **Opdracht 4, hint 2.** Begin met wat je leest en snapt. Zet er "daardoor" achter en ga verder.
+- **Opdracht 5, hint 1.** Kies iets kleins, zoals een rood bolletje of een geluid.
+- **Opdracht 6, hint 1.** Kijk naar de wens. Moet de gebruiker iets weten, iets doen of iets voelen?
+- **Opdracht 7, hint 1.** Denk aan wat er met je gebeurt na een uur op je telefoon.

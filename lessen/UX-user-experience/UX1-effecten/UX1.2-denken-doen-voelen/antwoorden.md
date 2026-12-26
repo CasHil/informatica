@@ -2,7 +2,7 @@
 
 ## Opdracht 1
 
-**a en b.** (T1) Eigen antwoorden. Een goede indeling heeft meestal twee of drie groepjes. Voorbeelden van namen die leerlingen geven en wat erbij hoort:
+(T1) Eigen zinnen. Goed is als de soort past bij de zin (camera-toets). Op het blaadje mag elke indeling die een leerling kan uitleggen. Namen die leerlingen daar vaak geven:
 
 | Naam van een leerling | Past bij |
 | --- | --- |
@@ -10,7 +10,7 @@
 | wat ik deed, actie | gedragsmatig (doen) |
 | wat ik snapte, wat ik dacht | cognitief (denken) |
 
-Heeft een tweetal maar twee groepjes, dan zit "wat ik snapte" of "wat ik zag" vaak bij "gevoel". Dat is het begin van de derde groep. Alle indelingen die een leerling kan uitleggen zijn goed; het gaat om het zoeken.
+Heeft een tweetal maar twee groepjes, dan zit "wat ik snapte" of "wat ik zag" vaak bij "gevoel". Dat is het begin van de derde groep.
 
 De negen reacties van slide 5, ingedeeld:
 
@@ -52,11 +52,11 @@ Tel: drie van elke soort. Wie er veel mist, doet de camera-toets uit het kader o
 
 ## Opdracht 4
 
-**a.** (T2) Voorbeeld: denken (ik snap dat ik mijn reeks kwijtraak) naar voelen (ik schrik en word gestrest) naar doen (ik open de app) naar voelen (ik ben opgelucht). Ook goed: een andere volgorde of een kortere keten, met uitleg.
+**a.** (T2) Voorbeeld: denken (ik snap dat Sam meer punten heeft) naar voelen (ik baal) naar doen (ik doe drie oefeningen) naar voelen (ik ben trots). Ook goed: een andere volgorde of een kortere keten, met uitleg.
 
-**b.** (I) Voorbeelden: stress of angst (voelen), schuldgevoel (voelen), dat iemand de app wegzet of verwijdert (doen), dat iemand oefent om de reeks te redden en niet om te leren (denken of doen). Het gaat erom dat het een effect is dat de ontwerper niet nastreefde. Een leerling die "de gebruiker is lui" schrijft, zoekt de fout bij de gebruiker en niet bij het ontwerp.
+**b.** (I) Voorbeelden: stress of angst (voelen), schuldgevoel (voelen), dat iemand de app wegzet of verwijdert (doen), dat iemand alleen makkelijke oefeningen doet om Sam te verslaan en niets leert (doen). Het gaat erom dat het een effect is dat de ontwerper niet nastreefde. Een leerling die "de gebruiker is lui" schrijft, zoekt de fout bij de gebruiker en niet bij het ontwerp.
 
-**c.** (I) Een effect is wat het ontwerp met een persoon doet. Dat verschilt per persoon, dus een ontwerper kan het alleen verwachten en niet garanderen. Bijvoorbeeld: Noor schrikt, Sam haalt zijn schouders op.
+**c.** (I) Een effect is wat het ontwerp met een persoon doet. Dat verschilt per persoon, dus een ontwerper kan het alleen verwachten en niet garanderen. Bijvoorbeeld: Noor baalt, Amir haalt zijn schouders op.
 
 ## Opdracht 5
 
@@ -71,6 +71,14 @@ Tel: drie van elke soort. Wie er veel mist, doet de camera-toets uit het kader o
 **a.** (T2) Soort: doen (gedragsmatig). Voorbeeld: "Na 45 minuten verschijnt een rustig scherm met een knop Pauze. Ik verwacht dat dit bij kijkers die doorgaan zonder erbij na te denken, vaker een pauze geeft." Andere goede keuzes: een timer die zichtbaar aftelt, een natuurlijk eindpunt (aflevering uit), een melding op een moment dat niet storend is.
 
 **b.** (T2) Soort: voelen (affectief). Voorbeeld: "De betaalknop is rustig groen en toont het bedrag duidelijk. Ik verwacht dat dit bij mensen die stress hebben bij betalen een rustiger gevoel geeft." Niet goed: een keuze die iets anders bedoelt (bijvoorbeeld "een melding dat je moet haasten").
+
+## Opdracht 7
+
+**a.** (I) Eigen antwoord, bijvoorbeeld slechter slapen, moe zijn van het scherm of hoofdpijn.
+
+**b.** (I) Voorbeeld: moe zijn voel je, maar het is geen gevoel zoals blij of boos. Een camera ziet soms dat je gaapt. Elke uitleg die de toets toepast, is goed.
+
+**c.** (I) Goed is bijvoorbeeld: een soort toevoegen (lichaam), of een soort ruimer maken en zeggen wat erbij hoort. Een indeling is een hulpmiddel dat je kunt aanpassen.
 
 ## Exit-ticket
 

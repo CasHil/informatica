@@ -3,7 +3,7 @@
     "component": "EffectKaarten",
     "slug": "denken-doen-en-voelen",
     "titel": "Denken, doen en voelen",
-    "intro": "Een ontwerpkeuze heeft effect op wat je denkt, wat je doet en wat je voelt. De taalapp Taaltik stuurt Noor: je reeks van 12 dagen achter elkaar oefenen is bijna weg, nog 2 uur. Bedenk bij elke reactie bovenaan in welke groep hij hoort en klik dan op **Volgende**.",
+    "intro": "In welke groepen vallen de reacties op één melding? Taaltik stuurt Noor: je reeks van 12 dagen oefenen is bijna weg. Klik op **Start** en bedenk bij elke reactie de groep.",
     "begrippen": [
       {
         "term": "Melding",
@@ -49,7 +49,7 @@
     "dia": 10,
     "slug": "een-keten-van-effecten",
     "titel": "Een keten van effecten",
-    "intro": "Eén ontwerpkeuze kan een keten van effecten in gang zetten: eerst denk je iets, dan voel je iets, dan doe je iets. Bovenaan staat een melding van de taalapp Taaltik over je reeks van dagen achter elkaar oefenen. Met **Volgende** komen de effecten een voor een, elk met een soort: denken, doen of voelen.",
+    "intro": "Wat gebeurt er na zo'n melding, en in welke volgorde? Bovenaan staat een melding van de taalapp Taaltik. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Melding",
