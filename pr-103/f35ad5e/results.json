@@ -1,0 +1,2417 @@
+{
+  "version": 3,
+  "sha": "f35ad5ea42cefe5b12b31627c95cded033ab1a8b",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-103.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D1.19 opens with what the student learns",
+      "path": "/les/D1.19/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je knipt een groot programma in kleine stukken die je één voor één bouwt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je knipt een groot programma in kleine stukken die je één voor één bouwt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een groot probleem opdelen"
+        },
+        {
+          "kind": "removed",
+          "text": "Eerst het plan, dan de functies"
+        },
+        {
+          "kind": "added",
+          "text": "Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "added",
+          "text": "Waar begin je als iets te groot is?"
+        }
+      ],
+      "path": "/dia/D1.19/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een groot probleem opdelen"
+        },
+        {
+          "kind": "removed",
+          "text": "Eerst het plan, dan de functies"
+        },
+        {
+          "kind": "added",
+          "text": "Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "added",
+          "text": "Waar begin je als iets te groot is?"
+        }
+      ],
+      "path": "/dia/D1.19/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een groot probleem opdelen"
+        },
+        {
+          "kind": "removed",
+          "text": "Eerst het plan, dan de functies"
+        },
+        {
+          "kind": "added",
+          "text": "Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "added",
+          "text": "Waar begin je als iets te groot is?"
+        }
+      ],
+      "path": "/dia/D1.19/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een groot probleem opdelen"
+        },
+        {
+          "kind": "removed",
+          "text": "Eerst het plan, dan de functies"
+        },
+        {
+          "kind": "added",
+          "text": "Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "added",
+          "text": "Waar begin je als iets te groot is?"
+        }
+      ],
+      "path": "/dia/D1.19/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "Een groot programma opdelen in functies"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "Een groot programma opdelen in functies"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        }
+      ],
+      "path": "/les/D1.18/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        }
+      ],
+      "path": "/les/D1.18/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        }
+      ],
+      "path": "/les/D1.18/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        }
+      ],
+      "path": "/les/D1.18/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        }
+      ],
+      "path": "/les/D1.18/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        }
+      ],
+      "path": "/les/D1.18/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.19: Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.19: Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (I) Tijdens het bouwen is dat geen probleem: het doel is dat het programma draait. Vergeet je de functie af te maken, dan lijkt het programma te werken maar geeft het een fout antwoord. Wat helpt: een commentaarregel # VOORLOPIG erbij zetten, of de tests van tevoren opschrijven: een test met de verwachte uitkomst False mislukt zolang de functie altijd True teruggeeft. (Een opvallende tekst zoals \"nog niet af\" helpt bij is_over niet: in een if telt een niet-lege tekst als waar, dus het programma zegt gewoon \"Over\".), of de tests van tevoren opschrijven: een test met de verwachte uitkomst False mislukt zolang de functie voorlopig is."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Tijdens het bouwen is dat geen probleem: het doel is dat het programma draait. Vergeet je de functie af te maken, dan lijkt het programma te werken maar geeft het een fout antwoord. Wat helpt: een commentaarregel # VOORLOPIG erbij zetten, of de tests van tevoren opschrijven. Een test met de verwachte uitkomst False mislukt zolang de functie altijd True teruggeeft. Een opvallende tekst zoals \"nog niet af\" helpt bij is_over niet: in een if telt een niet-lege tekst als waar, dus het programma zegt gewoon \"Over\"."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) De voorlopige versies:"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) De voorlopige versies:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Alleen speel_quiz verandert:"
+        },
+        {
+          "kind": "added",
+          "text": "def speel_quiz(vragen):"
+        },
+        {
+          "kind": "added",
+          "text": "score = 0"
+        },
+        {
+          "kind": "added",
+          "text": "fout = []"
+        },
+        {
+          "kind": "added",
+          "text": "for vraag in vragen:"
+        },
+        {
+          "kind": "added",
+          "text": "if stel_vraag(vraag):"
+        },
+        {
+          "kind": "added",
+          "text": "score = score + 1"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "fout.append(vraag)"
+        },
+        {
+          "kind": "added",
+          "text": "for vraag in fout:"
+        },
+        {
+          "kind": "added",
+          "text": "if stel_vraag(vraag):"
+        },
+        {
+          "kind": "added",
+          "text": "score = score + 1"
+        },
+        {
+          "kind": "added",
+          "text": "return score"
+        },
+        {
+          "kind": "added",
+          "text": "stel_vraag stelt nog steeds één vraag en zegt of het goed was. geef_oordeel krijgt nog steeds de score en het aantal. De functiekaart van speel_quiz blijft ook gelijk. Een leerling die de tweede ronde niet meetelt in de score, heeft ook een goed antwoord."
+        }
+      ],
+      "path": "/les/D1.19/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.19: Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.19: Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (I) Tijdens het bouwen is dat geen probleem: het doel is dat het programma draait. Vergeet je de functie af te maken, dan lijkt het programma te werken maar geeft het een fout antwoord. Wat helpt: een commentaarregel # VOORLOPIG erbij zetten, of de tests van tevoren opschrijven: een test met de verwachte uitkomst False mislukt zolang de functie altijd True teruggeeft. (Een opvallende tekst zoals \"nog niet af\" helpt bij is_over niet: in een if telt een niet-lege tekst als waar, dus het programma zegt gewoon \"Over\".), of de tests van tevoren opschrijven: een test met de verwachte uitkomst False mislukt zolang de functie voorlopig is."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Tijdens het bouwen is dat geen probleem: het doel is dat het programma draait. Vergeet je de functie af te maken, dan lijkt het programma te werken maar geeft het een fout antwoord. Wat helpt: een commentaarregel # VOORLOPIG erbij zetten, of de tests van tevoren opschrijven. Een test met de verwachte uitkomst False mislukt zolang de functie altijd True teruggeeft. Een opvallende tekst zoals \"nog niet af\" helpt bij is_over niet: in een if telt een niet-lege tekst als waar, dus het programma zegt gewoon \"Over\"."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) De voorlopige versies:"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) De voorlopige versies:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Alleen speel_quiz verandert:"
+        },
+        {
+          "kind": "added",
+          "text": "def speel_quiz(vragen):"
+        },
+        {
+          "kind": "added",
+          "text": "score = 0"
+        },
+        {
+          "kind": "added",
+          "text": "fout = []"
+        },
+        {
+          "kind": "added",
+          "text": "for vraag in vragen:"
+        },
+        {
+          "kind": "added",
+          "text": "if stel_vraag(vraag):"
+        },
+        {
+          "kind": "added",
+          "text": "score = score + 1"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "fout.append(vraag)"
+        },
+        {
+          "kind": "added",
+          "text": "for vraag in fout:"
+        },
+        {
+          "kind": "added",
+          "text": "if stel_vraag(vraag):"
+        },
+        {
+          "kind": "added",
+          "text": "score = score + 1"
+        },
+        {
+          "kind": "added",
+          "text": "return score"
+        },
+        {
+          "kind": "added",
+          "text": "stel_vraag stelt nog steeds één vraag en zegt of het goed was. geef_oordeel krijgt nog steeds de score en het aantal. De functiekaart van speel_quiz blijft ook gelijk. Een leerling die de tweede ronde niet meetelt in de score, heeft ook een goed antwoord."
+        }
+      ],
+      "path": "/les/D1.19/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 9,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.20 Leesbare code: namen, commentaar, opbouw"
+        },
+        {
+          "kind": "added",
+          "text": "D1.20 Leesbare code schrijven"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "NameError (D1.2). een lijst maken en len() (D1.13)"
+        },
+        {
+          "kind": "added",
+          "text": "NameError (D1.2)"
+        },
+        {
+          "kind": "added",
+          "text": "een lijst maken en len() (D1.13)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Aansluiting op D1.13 tot en met D1.18. Er komt in deze les geen nieuwe Python bij; alles wat de leerling typt, is in die lessen geoefend. De lus in gemiddelde en het tellen in tel_onvoldoendes (opdracht 2) zijn het recept van D1.14: één keer langs alle elementen, met een vakje dat vóór de lus klaarstaat. In D1.14 hebben de leerlingen het gemiddelde en de onvoldoendes al eens uitgerekend (vwo ook als functie gemiddelde, opdracht 5 van dat werkblad). Dat is de bedoeling: de code is bekend, zodat de aandacht naar de werkwijze gaat. Het voorbeeld op de slides en opdracht 6 gebruiken een lijst van dictionaries met vraag[\"tekst\"], zoals in D1.17; daar heet één dictionary in de lijst een kaart en loopt de lus met for vraag in vragen: over de lijst. Opdracht 4e en 4f (extra) gebruiken len() op een tekst en een lus over de tekens (D1.15). Het woord in voor \"zit dit teken in deze tekst\" stond in D1.15 alleen in een extra opdracht; daarom staat het in 4f als tip uitgeschreven. Bestanden (D1.18) k"
+        },
+        {
+          "kind": "added",
+          "text": "Aansluiting op eerdere lessen. Er komt geen nieuwe Python bij. De lussen in opdracht 2 kennen de leerlingen uit D1.14 (door een lijst lopen), de lijst met dictionaries op de slides uit D1.17. Voor opdracht 4f staat in bij een tekst als tip op het werkblad."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De doelen komen op slide 6, nadat de klas de quiz zelf heeft opgedeeld. Het woord deeltaak valt pas daarna. Vanaf D1.22 bouwen de leerlingen vier lessen lang een eigen programma; daar hebben ze dit nodig."
+        },
+        {
+          "kind": "removed",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften (bij het ontdekken één per tweetal), naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het werkblad pas uit bij slide 13. Bovenaan staat hoe je opdeelt."
+        },
+        {
+          "kind": "added",
+          "text": "Een wisbordje en stift per tweetal bij het ontdekken, daarna per leerling; naamstokjes."
+        },
+        {
+          "kind": "added",
+          "text": "Eén briefje per leerling voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Werkblad, op de computer"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Werkblad, eigen route"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla op slide 11 klik 3 over (stel_vraag los testen). Is dat niet genoeg, dan wordt opdracht 2c huiswerk. Sla controle 5 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Klik op slide 11 klik 3 (stel_vraag los testen) zonder uitleg door. Is dat niet genoeg, dan maakt havo opdracht 2c thuis. Sla controle 5 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Elke deeltaak wordt een functie, met een werkwoord in de naam. 'Toon de uitslag' is twee keer print. Zo klein, dat laat ik in het hoofdprogramma.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Bij elke functie vraag ik: wat heeft hij nodig, en wat levert hij op? Bij stel_vraag gaat er één vraag in, en komt er True of False uit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Geef dan de vuistregel: \"Een deeltaak wordt een functie als hij één ding doet en je hem los kunt testen. Heb je 'en' nodig om te zeggen wat hij doet, deel hem dan verder op.\" Zeg erbij: \"Een functie mag een andere functie gebruiken, net zoals hij print gebruikt.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Geef dan de vuistregel: \"Een deeltaak wordt een functie als hij één ding doet en je hem los kunt testen. Heb je het woord 'en' nodig, kijk dan of je hem verder kunt opdelen.\" Zeg erbij: \"Een functie mag een andere functie gebruiken, net zoals hij print gebruikt.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Voor elke deeltaak uit de boom schrijf ik één regel. Uit 'stel alle vragen' komt de score; die bewaar ik. In 'bepaal het oordeel' gaan de score en het aantal vragen. Ik doe alsof de functies al bestaan.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 Vraag eerst: \"Wat gebeurt er als ik dit nu uitvoer?\" Klik. \"Een NameError: Python kent speel_quiz nog niet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Elke functie krijgt een voorlopige versie: de goede naam, de goede parameters, en iets van de goede soort terug. Uit speel_quiz komt een getal: 0. Uit geef_oordeel een tekst: 'nog niet af'. Het programma draait. Vanaf nu werkt het altijd.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities. Vraag vóór klik 1: \"Wat gebeurt er als ik dit nu uitvoer?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik begin met geef_oordeel, want die kan ik los testen. Drie van de drie moet 'Alles goed!' zijn, twee van de drie 'Voldoende', nul 'Nog even oefenen'. Klopt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Nu het hele programma weer. De score is nog 0, maar het oordeel is echt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Dan stel_vraag. Met het goede antwoord komt er True uit, met een fout antwoord False.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Vraag eerst: \"Wat is er nog voorlopig?\" Klik. \"speel_quiz telt de punten met stel_vraag. Nu is alles echt: twee goed, één fout, 'Voldoende'.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities. Vraag vóór klik 4: \"Wat is er nog voorlopig?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 10 Welke voorlopige versie van geef_oordeel klopt? A (return \"nog niet af\") 3 Typ versie B in en voer uit: de klas ziet None"
+        },
+        {
+          "kind": "added",
+          "text": "3 10 Welke voorlopige versie van geef_oordeel klopt? A (return \"nog niet af\") 3 Voer versie B uit (code in de notities): de klas ziet None"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, Ja: de leerling denkt dat een deeltaak één regel code is in plaats van een herkenbare klus."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, B (de lijst met vragen): geeft de functie meer dan hij nodig heeft. C: haalt geef_oordeel en stel_vraag door elkaar. D (niets): denkt dat de functie zelf bij score kan; gegevens gaan erin via de parameters."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, B: print en return door elkaar; de functie geeft None terug. C: een kale return geeft ook None. D: na def moet een ingesprongen blok komen."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A: bouwt weer alles in één keer, en weet bij een fout niet waar die zit. C: zonder voorlopige versies komt de NameError terug."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, \"maak het rapport\" is het hele probleem, geen deeltaak. \"Reken uit en print\" zijn twee dingen: laat de leerling het woord \"en\" aanwijzen. gemiddelde(cijfers) zonder toekenning gooit de uitkomst weg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1412 min Begin pas als moment 5 goed ging. Anders doe je 1c samen op het bord, beginnen de leerlingen met jouw hoofdprogramma aan opdracht 2a en wordt 2c huiswerk."
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 2, vwo opdracht 2 en dan 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1412 min Begin pas als moment 5 goed ging. Anders doe je 1c samen op het bord, beginnen de leerlingen met jouw hoofdprogramma aan opdracht 2a en maakt havo 2c thuis."
+        },
+        {
+          "kind": "added",
+          "text": "Havo maakt opdracht 2, vwo opdracht 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 vastzetting Het rapport bouwen: geraamte, dan één functie tegelijk in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "2 vastzetting Het rapport bouwen: geraamte, dan één functie tegelijk in de les huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 synthese De quiz uit de les bouwen extra extra"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk havo is ongeveer 20 minuten, vwo ongeveer 30 minuten. Laat leerlingen hun programma's testen met de testwaarden van het werkblad. Wie bij moment 5 fout had, maakt eerst met jou opdracht 2a."
+        },
+        {
+          "kind": "added",
+          "text": "6 synthese De quiz bouwen en foute vragen herhalen extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Wat van de route niet af is, komt bij het huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo is opdracht 3, ongeveer 20 minuten; vwo 2, 3 en 5, ongeveer 30 minuten. Wie thuis geen computer heeft, schrijft de code van 2 en 3 op papier. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad. Laat leerlingen hun programma's testen met de testwaarden van het werkblad. Wie bij moment 5 fout had, maakt eerst met jou opdracht 2a."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16 Vooruitblik: je programma is netjes opgedeeld. Maar snapt iemand anders wat erin staat?"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 16 Terwijl je de briefjes ophaalt. Vooruitblik: je programma is netjes opgedeeld. Maar snapt iemand anders wat erin staat?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: bouwt hetzelfde sneller en deelt daarna zelf een probleem op in twee lagen (opdracht 4). Thuis beoordeelt vwo opdelingen en tests (opdracht 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: deelt in de les zelf een probleem op in twee lagen (opdracht 4). Thuis bouwt vwo het rapport (2 en 3) en beoordeelt opdelingen en tests (5)."
+        }
+      ],
+      "path": "/les/D1.19/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 8,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.20 Leesbare code: namen, commentaar, opbouw"
+        },
+        {
+          "kind": "added",
+          "text": "D1.20 Leesbare code schrijven"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "NameError (D1.2). een lijst maken en len() (D1.13)"
+        },
+        {
+          "kind": "added",
+          "text": "NameError (D1.2)"
+        },
+        {
+          "kind": "added",
+          "text": "een lijst maken en len() (D1.13)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Aansluiting op D1.13 tot en met D1.18. Er komt in deze les geen nieuwe Python bij; alles wat de leerling typt, is in die lessen geoefend. De lus in gemiddelde en het tellen in tel_onvoldoendes (opdracht 2) zijn het recept van D1.14: één keer langs alle elementen, met een vakje dat vóór de lus klaarstaat. In D1.14 hebben de leerlingen het gemiddelde en de onvoldoendes al eens uitgerekend (vwo ook als functie gemiddelde, opdracht 5 van dat werkblad). Dat is de bedoeling: de code is bekend, zodat de aandacht naar de werkwijze gaat. Het voorbeeld op de slides en opdracht 6 gebruiken een lijst van dictionaries met vraag[\"tekst\"], zoals in D1.17; daar heet één dictionary in de lijst een kaart en loopt de lus met for vraag in vragen: over de lijst. Opdracht 4e en 4f (extra) gebruiken len() op een tekst en een lus over de tekens (D1.15). Het woord in voor \"zit dit teken in deze tekst\" stond in D1.15 alleen in een extra opdracht; daarom staat het in 4f als tip uitgeschreven. Bestanden (D1.18) k"
+        },
+        {
+          "kind": "added",
+          "text": "Aansluiting op eerdere lessen. Er komt geen nieuwe Python bij. De lussen in opdracht 2 kennen de leerlingen uit D1.14 (door een lijst lopen), de lijst met dictionaries op de slides uit D1.17. Voor opdracht 4f staat in bij een tekst als tip op het werkblad."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De doelen komen op slide 6, nadat de klas de quiz zelf heeft opgedeeld. Het woord deeltaak valt pas daarna. Vanaf D1.22 bouwen de leerlingen vier lessen lang een eigen programma; daar hebben ze dit nodig."
+        },
+        {
+          "kind": "removed",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften (bij het ontdekken één per tweetal), naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Materiaal"
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het werkblad pas uit bij slide 13. Bovenaan staat hoe je opdeelt."
+        },
+        {
+          "kind": "added",
+          "text": "Een wisbordje en stift per tweetal bij het ontdekken, daarna per leerling; naamstokjes."
+        },
+        {
+          "kind": "added",
+          "text": "Eén briefje per leerling voor het exit-ticket."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Werkblad, op de computer"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Werkblad, eigen route"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Sla op slide 11 klik 3 over (stel_vraag los testen). Is dat niet genoeg, dan wordt opdracht 2c huiswerk. Sla controle 5 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Klik op slide 11 klik 3 (stel_vraag los testen) zonder uitleg door. Is dat niet genoeg, dan maakt havo opdracht 2c thuis. Sla controle 5 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Elke deeltaak wordt een functie, met een werkwoord in de naam. 'Toon de uitslag' is twee keer print. Zo klein, dat laat ik in het hoofdprogramma.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Bij elke functie vraag ik: wat heeft hij nodig, en wat levert hij op? Bij stel_vraag gaat er één vraag in, en komt er True of False uit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Geef dan de vuistregel: \"Een deeltaak wordt een functie als hij één ding doet en je hem los kunt testen. Heb je 'en' nodig om te zeggen wat hij doet, deel hem dan verder op.\" Zeg erbij: \"Een functie mag een andere functie gebruiken, net zoals hij print gebruikt.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Geef dan de vuistregel: \"Een deeltaak wordt een functie als hij één ding doet en je hem los kunt testen. Heb je het woord 'en' nodig, kijk dan of je hem verder kunt opdelen.\" Zeg erbij: \"Een functie mag een andere functie gebruiken, net zoals hij print gebruikt.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Voor elke deeltaak uit de boom schrijf ik één regel. Uit 'stel alle vragen' komt de score; die bewaar ik. In 'bepaal het oordeel' gaan de score en het aantal vragen. Ik doe alsof de functies al bestaan.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 Vraag eerst: \"Wat gebeurt er als ik dit nu uitvoer?\" Klik. \"Een NameError: Python kent speel_quiz nog niet.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Elke functie krijgt een voorlopige versie: de goede naam, de goede parameters, en iets van de goede soort terug. Uit speel_quiz komt een getal: 0. Uit geef_oordeel een tekst: 'nog niet af'. Het programma draait. Vanaf nu werkt het altijd.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities. Vraag vóór klik 1: \"Wat gebeurt er als ik dit nu uitvoer?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik begin met geef_oordeel, want die kan ik los testen. Drie van de drie moet 'Alles goed!' zijn, twee van de drie 'Voldoende', nul 'Nog even oefenen'. Klopt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Nu het hele programma weer. De score is nog 0, maar het oordeel is echt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Dan stel_vraag. Met het goede antwoord komt er True uit, met een fout antwoord False.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Vraag eerst: \"Wat is er nog voorlopig?\" Klik. \"speel_quiz telt de punten met stel_vraag. Nu is alles echt: twee goed, één fout, 'Voldoende'.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities. Vraag vóór klik 4: \"Wat is er nog voorlopig?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3 10 Welke voorlopige versie van geef_oordeel klopt? A (return \"nog niet af\") 3 Typ versie B in en voer uit: de klas ziet None"
+        },
+        {
+          "kind": "added",
+          "text": "3 10 Welke voorlopige versie van geef_oordeel klopt? A (return \"nog niet af\") 3 Voer versie B uit (code in de notities): de klas ziet None"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, Ja: de leerling denkt dat een deeltaak één regel code is in plaats van een herkenbare klus."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, B (de lijst met vragen): geeft de functie meer dan hij nodig heeft. C: haalt geef_oordeel en stel_vraag door elkaar. D (niets): denkt dat de functie zelf bij score kan; gegevens gaan erin via de parameters."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, B: print en return door elkaar; de functie geeft None terug. C: een kale return geeft ook None. D: na def moet een ingesprongen blok komen."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A: bouwt weer alles in één keer, en weet bij een fout niet waar die zit. C: zonder voorlopige versies komt de NameError terug."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 5, \"maak het rapport\" is het hele probleem, geen deeltaak. \"Reken uit en print\" zijn twee dingen: laat de leerling het woord \"en\" aanwijzen. gemiddelde(cijfers) zonder toekenning gooit de uitkomst weg."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1412 min Begin pas als moment 5 goed ging. Anders doe je 1c samen op het bord, beginnen de leerlingen met jouw hoofdprogramma aan opdracht 2a en wordt 2c huiswerk."
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 2, vwo opdracht 2 en dan 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1412 min Begin pas als moment 5 goed ging. Anders doe je 1c samen op het bord, beginnen de leerlingen met jouw hoofdprogramma aan opdracht 2a en maakt havo 2c thuis."
+        },
+        {
+          "kind": "added",
+          "text": "Havo maakt opdracht 2, vwo opdracht 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 vastzetting Het rapport bouwen: geraamte, dan één functie tegelijk in de les in de les"
+        },
+        {
+          "kind": "added",
+          "text": "2 vastzetting Het rapport bouwen: geraamte, dan één functie tegelijk in de les huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 synthese De quiz uit de les bouwen extra extra"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk havo is ongeveer 20 minuten, vwo ongeveer 30 minuten. Laat leerlingen hun programma's testen met de testwaarden van het werkblad. Wie bij moment 5 fout had, maakt eerst met jou opdracht 2a."
+        },
+        {
+          "kind": "added",
+          "text": "6 synthese De quiz bouwen en foute vragen herhalen extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "Wat van de route niet af is, komt bij het huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo is opdracht 3, ongeveer 20 minuten; vwo 2, 3 en 5, ongeveer 30 minuten. Wie thuis geen computer heeft, schrijft de code van 2 en 3 op papier. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad. Laat leerlingen hun programma's testen met de testwaarden van het werkblad. Wie bij moment 5 fout had, maakt eerst met jou opdracht 2a."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 16 Vooruitblik: je programma is netjes opgedeeld. Maar snapt iemand anders wat erin staat?"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 16 Terwijl je de briefjes ophaalt. Vooruitblik: je programma is netjes opgedeeld. Maar snapt iemand anders wat erin staat?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: bouwt hetzelfde sneller en deelt daarna zelf een probleem op in twee lagen (opdracht 4). Thuis beoordeelt vwo opdelingen en tests (opdracht 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: deelt in de les zelf een probleem op in twee lagen (opdracht 4). Thuis bouwt vwo het rapport (2 en 3) en beoordeelt opdelingen en tests (5)."
+        }
+      ],
+      "path": "/les/D1.19/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad D1.19: Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D1.19: Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo bouw je een groot programma. Deel het probleem op in deeltaken: elke deeltaak begint met een werkwoord en doet één ding. Schrijf bij elke deeltaak een functiekaart: de naam, wat erin gaat en wat eruit komt. Schrijf dan eerst het hoofdprogramma (de regels buiten de functies, die ze aanroepen), geef elke functie een voorlopige versie, en maak daarna één functie tegelijk af."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je knipt een groot programma in kleine stukken die je één voor één bouwt."
+        },
+        {
+          "kind": "added",
+          "text": "Zo bouw je een groot programma."
+        },
+        {
+          "kind": "added",
+          "text": "Deel het probleem op in deeltaken. Elke deeltaak begint met een werkwoord en doet één ding."
+        },
+        {
+          "kind": "added",
+          "text": "Leg je deeltaken naast de opdracht: hoort bij elke eis een deeltaak?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf bij elke deeltaak een functiekaart: de naam, wat erin gaat en wat eruit komt."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf eerst het hoofdprogramma: de regels buiten de functies, die ze aanroepen."
+        },
+        {
+          "kind": "added",
+          "text": "Geef elke functie een voorlopige versie. Dan kun je het programma meteen uitvoeren. Dit heet een geraamte."
+        },
+        {
+          "kind": "added",
+          "text": "Maak één functie tegelijk af. Gaat er iets mis, dan zit de fout in de functie die je het laatst hebt veranderd."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Een functie met ja of nee als antwoord. True en False zijn waarden, net als 8 of \"Sam\". Schrijf ze met een hoofdletter en zonder aanhalingstekens. Een functie kan ze teruggeven, en de aanroep zet je dan achter if."
+        },
+        {
+          "kind": "added",
+          "text": "def is_volwassen(leeftijd):"
+        },
+        {
+          "kind": "added",
+          "text": "if leeftijd >= 18:"
+        },
+        {
+          "kind": "added",
+          "text": "return True"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "return False"
+        },
+        {
+          "kind": "added",
+          "text": "if is_volwassen(20):"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Je mag naar binnen\")"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit geraamte heeft alleen voorlopige versies. Voorspel eerst wat het op het scherm zet. Typ het daarna over, voer het uit en vergelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Dit geraamte heeft alleen voorlopige versies. Schrijf eerst op wat het volgens jou op het scherm zet: ........................ Typ het daarna over, voer het uit en vergelijk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Heb je gemiddelde al gemaakt in D1.14 (opdracht 5a)? Dan mag je die functie gebruiken. Test hem wel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Haal de twee testregels weg. Waarom is het handig om je programma zo vaak uit te voeren, in plaats van één keer aan het eind?"
+        },
+        {
+          "kind": "added",
+          "text": "Haal de twee testregels weg. Leg uit waarom je beter vaak uitvoert dan één keer aan het eind."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf een voorlopige versie van is_over die altijd True teruggeeft. Zet onderaan het hoofdprogramma de if en else uit opdracht 1c. Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een voorlopige versie van is_over die altijd True teruggeeft. Zet onderaan het hoofdprogramma de if en else uit opdracht 1c. Schrijf op wat er op het scherm komt: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Maak is_over af en test de functie los met de vier tests uit b. Is Sam over?"
+        },
+        {
+          "kind": "added",
+          "text": "Maak is_over af en test de functie los met de vier tests uit b. Schrijf op of Sam over is: ............"
+        },
+        {
+          "kind": "added",
+          "text": "Weet je nog uit D1.6? Moeten twee voorwaarden allebei waar zijn, dan zet je er and tussen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Teken een boom met twee lagen: bovenaan \"wachtwoordtest\", eronder de deeltaken. Eén deeltaak is nog te groot: deel die verder op."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Maak een functiekaart voor elke deeltaak die een functie wordt."
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het hoofdprogramma, in hoogstens drie regels."
+        },
+        {
+          "kind": "added",
+          "text": "Teken een boom met twee lagen: bovenaan \"wachtwoordtest\", eronder de deeltaken. Eén deeltaak is nog te groot: deel die verder op. Teken hier:"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Vul een functiekaart in voor elke deeltaak die een functie wordt."
+        },
+        {
+          "kind": "added",
+          "text": "naam van de functie erin eruit"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf hier het hoofdprogramma, in hoogstens drie regels."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een klasgenoot heeft voor het rapport één functie gemaakt: vraag_cijfers_en_print_gemiddelde(). De functie vraagt de cijfers met input, rekent het gemiddelde uit en print het. Noem twee nadelen vergeleken met gemiddelde(cijfers) uit opdracht 2."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "De voorlopige versie van is_over geeft altijd True terug, dus het programma zegt bij iedereen \"Over\". Hoe voorkom je dat je zo'n voorlopige versie vergeet?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Een klasgenoot schrijft is_over met or in plaats van and, en test alleen met is_over(6.2, 2). De test slaagt. Welke test uit opdracht 3b laat de fout wel zien?"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot heeft voor het rapport één functie gemaakt: vraag_cijfers_en_print_gemiddelde(). De functie vraagt de cijfers met input, rekent het gemiddelde uit en print het. Schrijf twee nadelen op, vergeleken met gemiddelde(cijfers) uit opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "De voorlopige versie van is_over geeft altijd True terug, dus het programma zegt bij iedereen \"Over\". Schrijf op hoe je voorkomt dat je zo'n voorlopige versie vergeet."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot schrijft is_over met or in plaats van and, en test alleen met is_over(6.2, 2). De test slaagt. Schrijf op welke test uit opdracht 3b de fout wel laat zien: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Begin met drie voorlopige versies, en maak dan één functie tegelijk af. Vervang daarna de vragen door je eigen vragen."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Begin met drie voorlopige versies en maak dan één functie tegelijk af. Vervang daarna de vragen door je eigen vragen."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Een vraag die je fout had, moet na de laatste vraag nog één keer komen. Verander alleen speel_quiz. Leg uit waarom de andere twee functies gelijk kunnen blijven."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk naar de drie punten boven a. Welk werkwoord past bij elk punt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij b: wat moet gemiddelde weten om te kunnen rekenen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Bij c: vang de uitkomst op, zoals in de regel met gem."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Krijg je een fout of een vreemd getal? Kijk in het stuk dat je het laatst hebt veranderd."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij b: zet vóór de lus totaal = 0. Wat doe je in de lus?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij c: begin met aantal = 0 en zet een if in de lus."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Er zijn twee eisen. Moet Sam aan allebei voldoen, of is één genoeg?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Begin met if gem >= 6. Voeg daarna de eis voor de onvoldoendes toe."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Welke deeltaak bestaat uit twee controles?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. De eerste deeltaak is: het wachtwoord vragen. Wat moet het programma daarna nog doen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: hoe zou je deze functie testen? Wat moet je dan steeds doen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij c: wanneer geven or en and een ander antwoord?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Begin met stel_vraag. vraag[\"tekst\"] is de vraag die je met input stelt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij b: maak in speel_quiz een lege lijst fout. Wanneer zet je daar een vraag in?"
+        }
+      ],
+      "path": "/les/D1.19/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 10,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad D1.19: Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D1.19: Een groot programma opdelen in functies"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo bouw je een groot programma. Deel het probleem op in deeltaken: elke deeltaak begint met een werkwoord en doet één ding. Schrijf bij elke deeltaak een functiekaart: de naam, wat erin gaat en wat eruit komt. Schrijf dan eerst het hoofdprogramma (de regels buiten de functies, die ze aanroepen), geef elke functie een voorlopige versie, en maak daarna één functie tegelijk af."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je knipt een groot programma in kleine stukken die je één voor één bouwt."
+        },
+        {
+          "kind": "added",
+          "text": "Zo bouw je een groot programma."
+        },
+        {
+          "kind": "added",
+          "text": "Deel het probleem op in deeltaken. Elke deeltaak begint met een werkwoord en doet één ding."
+        },
+        {
+          "kind": "added",
+          "text": "Leg je deeltaken naast de opdracht: hoort bij elke eis een deeltaak?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf bij elke deeltaak een functiekaart: de naam, wat erin gaat en wat eruit komt."
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf eerst het hoofdprogramma: de regels buiten de functies, die ze aanroepen."
+        },
+        {
+          "kind": "added",
+          "text": "Geef elke functie een voorlopige versie. Dan kun je het programma meteen uitvoeren. Dit heet een geraamte."
+        },
+        {
+          "kind": "added",
+          "text": "Maak één functie tegelijk af. Gaat er iets mis, dan zit de fout in de functie die je het laatst hebt veranderd."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Een functie met ja of nee als antwoord. True en False zijn waarden, net als 8 of \"Sam\". Schrijf ze met een hoofdletter en zonder aanhalingstekens. Een functie kan ze teruggeven, en de aanroep zet je dan achter if."
+        },
+        {
+          "kind": "added",
+          "text": "def is_volwassen(leeftijd):"
+        },
+        {
+          "kind": "added",
+          "text": "if leeftijd >= 18:"
+        },
+        {
+          "kind": "added",
+          "text": "return True"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "return False"
+        },
+        {
+          "kind": "added",
+          "text": "if is_volwassen(20):"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Je mag naar binnen\")"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit geraamte heeft alleen voorlopige versies. Voorspel eerst wat het op het scherm zet. Typ het daarna over, voer het uit en vergelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Dit geraamte heeft alleen voorlopige versies. Schrijf eerst op wat het volgens jou op het scherm zet: ........................ Typ het daarna over, voer het uit en vergelijk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Heb je gemiddelde al gemaakt in D1.14 (opdracht 5a)? Dan mag je die functie gebruiken. Test hem wel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Haal de twee testregels weg. Waarom is het handig om je programma zo vaak uit te voeren, in plaats van één keer aan het eind?"
+        },
+        {
+          "kind": "added",
+          "text": "Haal de twee testregels weg. Leg uit waarom je beter vaak uitvoert dan één keer aan het eind."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf een voorlopige versie van is_over die altijd True teruggeeft. Zet onderaan het hoofdprogramma de if en else uit opdracht 1c. Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een voorlopige versie van is_over die altijd True teruggeeft. Zet onderaan het hoofdprogramma de if en else uit opdracht 1c. Schrijf op wat er op het scherm komt: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Maak is_over af en test de functie los met de vier tests uit b. Is Sam over?"
+        },
+        {
+          "kind": "added",
+          "text": "Maak is_over af en test de functie los met de vier tests uit b. Schrijf op of Sam over is: ............"
+        },
+        {
+          "kind": "added",
+          "text": "Weet je nog uit D1.6? Moeten twee voorwaarden allebei waar zijn, dan zet je er and tussen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Teken een boom met twee lagen: bovenaan \"wachtwoordtest\", eronder de deeltaken. Eén deeltaak is nog te groot: deel die verder op."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Maak een functiekaart voor elke deeltaak die een functie wordt."
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf het hoofdprogramma, in hoogstens drie regels."
+        },
+        {
+          "kind": "added",
+          "text": "Teken een boom met twee lagen: bovenaan \"wachtwoordtest\", eronder de deeltaken. Eén deeltaak is nog te groot: deel die verder op. Teken hier:"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Vul een functiekaart in voor elke deeltaak die een functie wordt."
+        },
+        {
+          "kind": "added",
+          "text": "naam van de functie erin eruit"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf hier het hoofdprogramma, in hoogstens drie regels."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een klasgenoot heeft voor het rapport één functie gemaakt: vraag_cijfers_en_print_gemiddelde(). De functie vraagt de cijfers met input, rekent het gemiddelde uit en print het. Noem twee nadelen vergeleken met gemiddelde(cijfers) uit opdracht 2."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "De voorlopige versie van is_over geeft altijd True terug, dus het programma zegt bij iedereen \"Over\". Hoe voorkom je dat je zo'n voorlopige versie vergeet?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Een klasgenoot schrijft is_over met or in plaats van and, en test alleen met is_over(6.2, 2). De test slaagt. Welke test uit opdracht 3b laat de fout wel zien?"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot heeft voor het rapport één functie gemaakt: vraag_cijfers_en_print_gemiddelde(). De functie vraagt de cijfers met input, rekent het gemiddelde uit en print het. Schrijf twee nadelen op, vergeleken met gemiddelde(cijfers) uit opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "De voorlopige versie van is_over geeft altijd True terug, dus het programma zegt bij iedereen \"Over\". Schrijf op hoe je voorkomt dat je zo'n voorlopige versie vergeet."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Een klasgenoot schrijft is_over met or in plaats van and, en test alleen met is_over(6.2, 2). De test slaagt. Schrijf op welke test uit opdracht 3b de fout wel laat zien: ........................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Begin met drie voorlopige versies, en maak dan één functie tegelijk af. Vervang daarna de vragen door je eigen vragen."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Begin met drie voorlopige versies en maak dan één functie tegelijk af. Vervang daarna de vragen door je eigen vragen."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Een vraag die je fout had, moet na de laatste vraag nog één keer komen. Verander alleen speel_quiz. Leg uit waarom de andere twee functies gelijk kunnen blijven."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk naar de drie punten boven a. Welk werkwoord past bij elk punt?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij b: wat moet gemiddelde weten om te kunnen rekenen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Bij c: vang de uitkomst op, zoals in de regel met gem."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Krijg je een fout of een vreemd getal? Kijk in het stuk dat je het laatst hebt veranderd."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij b: zet vóór de lus totaal = 0. Wat doe je in de lus?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij c: begin met aantal = 0 en zet een if in de lus."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Er zijn twee eisen. Moet Sam aan allebei voldoen, of is één genoeg?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Begin met if gem >= 6. Voeg daarna de eis voor de onvoldoendes toe."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Welke deeltaak bestaat uit twee controles?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. De eerste deeltaak is: het wachtwoord vragen. Wat moet het programma daarna nog doen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: hoe zou je deze functie testen? Wat moet je dan steeds doen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij c: wanneer geven or en and een ander antwoord?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Begin met stel_vraag. vraag[\"tekst\"] is de vraag die je met input stelt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij b: maak in speel_quiz een lege lijst fout. Wanneer zet je daar een vraag in?"
+        }
+      ],
+      "path": "/les/D1.19/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        }
+      ],
+      "path": "/les/D1.20/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.19 Een groot probleem opdelen"
+        },
+        {
+          "kind": "added",
+          "text": "D1.19 Een groot programma opdelen in functies"
+        }
+      ],
+      "path": "/les/D1.20/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
