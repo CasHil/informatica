@@ -36,7 +36,7 @@ mila = {"naam": "Mila", "aanwezig": 8, "trainingen": 10}
 assert logica.percentage(mila) == 80
 ```
 
-> **Zo lees je de uitslag.** Groen betekent geslaagd, rood niet geslaagd. Slaagt de test, dan gebeurt er niets. Slaagt hij niet, dan krijg je een `AssertionError`. Geeft de code zelf een fout, zoals `ZeroDivisionError`, dan stopt het programma ook; de tests daarna worden dan niet uitgevoerd.
+> **Zo lees je de uitslag.** Groen betekent geslaagd, rood niet geslaagd. Slaagt de test, dan gebeurt er niets. Slaagt hij niet, dan krijg je een `AssertionError`. Geeft de code zelf een fout, zoals `ZeroDivisionError`, dan telt de test ook als rood. Bij de eerste rode test stopt het programma. De tests eronder zijn dan nog niet uitgevoerd. Schrijf rood op, zet een `#` voor die regel en voer opnieuw uit. Haal de `#` weg zodra je de fout gaat herstellen. Zolang er nog een `#` voor een test staat, telt "Alle tests geslaagd" niet.
 
 ## Opdracht 2: voer alle tests uit (groep)
 
@@ -57,6 +57,8 @@ Vul de bugkaart in voor een rode test van jullie product:
 - Ik verwachtte: ............................................................................
 - Het gebeurde: ..............................................................................
 - Eigenaar en ronde: .......................................................................
+
+Geen rode test? Schrijf een test voor een randgeval dat nog niemand probeerde: 0, niets of een lege lijst.
 
 Herstel nu die rode test met de vijf stappen van het debuggen. Schrijf bij elke stap wat je deed.
 

@@ -127,7 +127,7 @@ Wat een fout antwoord betekent:
 1. Elk criterium van elke gebouwde moet-eis heeft een test in de gedeelde versie. Een eis zonder code is een taak, geen bug.
 2. Voer `tests.py` uit op de gedeelde versie. Elke rode test heeft een bugkaart met een eigenaar.
 3. Minstens twee moet-eisen werken en slagen voor al hun tests.
-4. Stel een regelvraag over een functie die een ander typte, en vraag: "Welke stap van het debuggen doe je nu, en waarom?" Noteer naam en niveau (0 tot en met 3).
+4. Stel een regelvraag over een functie die een ander typte, en vraag: "Welke stap van het debuggen doe je nu, en waarom?" Noteer naam en niveau (0 tot en met 3). De vraag over de stap van het debuggen telt niet mee voor het niveau.
 
 Een groep met een rode test, een bugkaart en een eigenaar tekent af; een groep zonder tests niet. Teken bij een groep zonder afgetekende kern eerst de kern af.
 
@@ -203,5 +203,6 @@ Slide 16: "Volgende les laten jullie een demo zien aan een andere groep."
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - Het takenbord, de eisenlijst uit P.2 en het delen van versies zoals in P.5.
+- Werkblad P.7, één per leerling: opdracht 1 is huiswerk.
 - Python 3 op elke computer. De regel met `~~~^^^` onder een fout staat er pas vanaf Python 3.11; de laatste regel is in elke versie gelijk.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
