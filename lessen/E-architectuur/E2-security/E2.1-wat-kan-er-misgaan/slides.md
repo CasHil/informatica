@@ -12,7 +12,7 @@ layout: cover
 Wat kan er allemaal misgaan?
 
 <!--
-Les E2.1. Vorige les: E1.9 (een app ontleden in lagen). Volgende les: E2.2 (versleuteling).
+Les E2.1. Vorige les: E1.9 (een app ontleden, alle lagen samen). Volgende les: E2.2 (versleuteling).
 Klaarleggen: wisbordjes en stiften, kladpapier per tweetal, werkblad E2.1 (één per leerling, uitdelen bij slide 14), exit-tickets.
 -->
 
