@@ -1,6 +1,8 @@
-# Werkblad E1.8: Het web, client, server en HTTP
+# Werkblad E1.8: Hoe een website op je scherm komt
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je ontdekt wat je browser en een website tegen elkaar zeggen als je een pagina opent.
 
 De websites op dit blad zijn voorbeelden: example.com en example.nl.
 
@@ -106,13 +108,21 @@ GET  /plaatje.jpg    404
 
 **d. (extra)** Welke verzoeken kon de browser pas doen nadat hij de HTML had gelezen? Waarom?
 
+..................................................................................................
+
 ## Opdracht 5: denk verder (vwo)
 
 **a.** In het verzoek staat een regel Host, terwijl het pakketje al het adres van de server draagt. Waarom is die regel toch nodig? Denk aan een server met meer dan één website.
 
-**b.** Waarom kan de browser de plaatjes niet tegelijk met de HTML opvragen?
+..................................................................................................
+
+**b.** De server weet welke plaatjes bij de pagina horen. Stel dat hij ze meteen meestuurt, zonder dat de browser erom vraagt. Wat win je? En wanneer is het zonde?
+
+..................................................................................................
 
 **c.** Elk verzoek duurt 50 milliseconden (ms). Een pagina heeft één HTML-bestand en daarna 20 andere bestanden. Hoe lang duurt het laden als alles achter elkaar gaat? En als de browser na de HTML steeds vijf bestanden tegelijk ophaalt?
+
+Achter elkaar: ........ ms. Vijf tegelijk: ........ ms.
 
 ## Opdracht 6: kijk mee in je browser (extra)
 
@@ -148,6 +158,8 @@ print(antwoord.read().decode()[:200])
 
 **b.** Verander `"/"` in `"/bestaat-niet"`. Welke statuscode verwacht je? Schrijf je voorspelling op en voer het programma daarna uit.
 
+Voorspelling: ................  Uitkomst: ................
+
 > **Werkt het niet?** Zonder internet werkt het programma niet. Gebruik dan bij a deze ingekorte uitvoer. Een echte uitvoer heeft meer kopregels, en de waarden kunnen anders zijn.
 
 ```text
@@ -159,3 +171,24 @@ Content-Length: 1256
 <head>
     <title>Example Domain</title>
 ```
+
+**c.** Bestaat er een geval waarin de server 200 geeft, maar jij toch niet krijgt wat je vroeg? Bedenk er een en leg uit.
+
+..................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk in het verzoek achter `GET` en achter `Host:`. Kijk in het antwoord naar de eerste regel.
+- **Opdracht 1, hint 2.** Bij b: welke regel van het antwoord noemt de nieuwe plek?
+- **Opdracht 2, hint 1.** Het schema staat vóór `://`. Waar begint het pad?
+- **Opdracht 2, hint 2.** Het pad begint bij de eerste `/` na de host.
+- **Opdracht 3, hint 1.** Vraag bij elke situatie: ging het goed, en zo niet, bij wie ging het mis?
+- **Opdracht 4, hint 1.** Welk regeltje heeft een andere code dan de rest?
+- **Opdracht 4, hint 2.** Bij c: hoe weet de browser welke bestanden hij nodig heeft?
+- **Opdracht 5, hint 1.** Bij a: stel dat twee websites op dezelfde computer staan. Wat weet de server alleen uit het adres?
+- **Opdracht 5, hint 2.** Bij c: hoeveel groepjes van vijf maak je van 20 bestanden? Vergeet de HTML niet.
+- **Opdracht 6, hint 1.** Zie je niets staan? Laad de pagina opnieuw terwijl het tabblad Netwerk open is.
+- **Opdracht 7, hint 1.** Bij b: wie doet hier iets fout, de vrager of de server? Welk eerste cijfer hoort daarbij?
+- **Opdracht 7, hint 2.** Bij c: wat belooft de code 200 precies, en wat niet?

@@ -1,4 +1,4 @@
-# Antwoorden E1.8: Het web, client, server en HTTP
+# Antwoorden E1.8: Hoe een website op je scherm komt
 
 ## Opdracht 1
 
@@ -48,7 +48,7 @@ Veelgemaakte fout: 500 bij a, omdat de leerling denkt dat elke fout een serverfo
 
 **a.** (I) Eén server (één adres) kan veel websites tegelijk bedienen. Het adres brengt het pakketje bij de server; de regel Host vertelt welke website bedoeld is. Zonder Host kan de server niet kiezen.
 
-**b.** (I) De namen van de plaatjes staan in de HTML. Zolang de HTML niet binnen is, weet de browser niet welke bestanden er nodig zijn.
+**b.** (I) Je wint tijd: de browser hoeft niet eerst de HTML te lezen. Het is zonde als de browser een plaatje al heeft, zoals het logo van de vorige pagina.
 
 **c.** (T2) Achter elkaar: 1 + 20 = 21 verzoeken × 50 ms = **1050 ms**. Eerst de HTML (50 ms), daarna 20 bestanden in groepen van vijf: 20 ÷ 5 = 4 rondes × 50 ms = 200 ms. Totaal 50 + 200 = **250 ms**. In het echt hangt de tijd ook af van de grootte van de bestanden en de snelheid van de verbinding.
 
@@ -61,6 +61,8 @@ Veelgemaakte fout: 500 bij a, omdat de leerling denkt dat elke fout een serverfo
 **a.** (T1) Verwacht: 200 OK, een kopregel Content-Type met text/html en het begin van een HTML-pagina met de titel "Example Domain". Het programma is getest tegen een lokale server met Python 3.15: het stuurt `GET / HTTP/1.1`, `Host: …` en `Accept-Encoding: identity`, net als op slide 4.
 
 **b.** (T2) Verwacht: 404 (niet gevonden). Bij example.com kan dit veranderen, bijvoorbeeld in een 3xx. Waar het om gaat: een pad dat niet bestaat, geeft 4xx en geen 5xx.
+
+**c.** (I) Ja. De code zegt alleen dat de server iets kon sturen. Bijvoorbeeld: een server stuurt een pagina met de tekst "niet gevonden" met code 200. Of je vraagt een pagina en krijgt met 200 een inlogscherm.
 
 ## Exit-ticket
 
