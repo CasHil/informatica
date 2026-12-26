@@ -42,7 +42,7 @@ const fmt = (x: number) => x.toString().replace('.', ',')
       <div class="ml-knoppen">
         <button v-for="f in factoren" :key="f" class="les-knop" :class="{ 'is-stil': f !== factor }" @click.stop="factor = f">{{ fmt(f) }}</button>
       </div>
-      <p class="ml-uitslag">Na {{ n * stap }} minuten: {{ fmt(Math.round(eind)) }} graden</p>
+      <p class="ml-uitslag">Na {{ n * stap }} minuten:<br>{{ fmt(Math.round(eind)) }} graden</p>
       <p class="les-bijschrift">Gemeten: {{ gemeten[n] }} graden. Punten zijn metingen, de lijn is het model.</p>
     </div>
     <svg :viewBox="`0 0 ${B} ${H}`" class="ml-grafiek" role="img" aria-label="Metingen en model">

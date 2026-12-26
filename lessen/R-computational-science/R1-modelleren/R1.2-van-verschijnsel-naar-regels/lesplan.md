@@ -1,4 +1,4 @@
-# Lesplan R1.2: Van verschijnsel naar regels
+# Lesplan R1.2: Een model maken: van metingen naar regels
 
 Een kop thee wordt om de vijf minuten gemeten. Hoe warm is hij na een half uur? Steeds vijf graden eraf klopt net niet, want de thee koelt steeds langzamer af. De leerlingen zoeken in de tabel wat er wel gelijk blijft, en vinden een regel. Daarmee kunnen ze elk kopje voorspellen. Na deze les weten ze hoe je van metingen naar een model komt en rekenen ze dat na in Python.
 
@@ -10,8 +10,8 @@ Een kop thee wordt om de vijf minuten gemeten. Hoe warm is hij na een half uur? 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | R1.1 Waarom zou je de werkelijkheid nabouwen? |
-| **Volgende les** | R1.3 Stap voor stap in de tijd |
+| **Vorige les** | R1.1 Modellen en simulaties: de werkelijkheid nabouwen |
+| **Volgende les** | R1.3 Een model laten lopen: stap voor stap in de tijd |
 | **Voorkennis** | model, aanname, simulatie en instelling (R1.1); de vijverlus met `while` en de spoortabel (R1.1, D1.7); `for` met `range` (D1.8); rekenen met haakjes en kommagetallen (D1.4); `round()` en het afrondverschil van kommagetallen (C4.3). Voor het huiswerk: een lijst en een index (D1.13) |
 
 **Nieuwe woorden.** **Toestand** (het getal dat verandert) en **modelregel** (hoe de toestand in één stap van oud naar nieuw gaat). R1.3 en R2.3 bouwen hierop voort, met dezelfde thee en de regel `temp = temp - factor * (temp - kamer)`. Niet in deze les: de grootte van de stap (R1.3), meer toestanden tegelijk (R1.3) en toeval (R1.4).
@@ -93,16 +93,7 @@ Helpende vragen: "Waarom zou een warmer kopje sneller afkoelen?" en "Welke twee 
 
 **Slide 12, 4 minuten.** De lus in 8 klikken. Zeg de waarden van `temp`, `kamer` en `factor` hardop.
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "De toestand begint op 80 graden." |
-| 2 | 2 | "De kamer is 20 graden. Dat is een instelling." |
-| 3 | 3 | "De factor is 0,1: die vonden we net in de tabel." |
-| 4 | 4 | "Stap 1 van 6. Elke stap is 5 minuten." |
-| 5 | 5 | "De modelregel: 80 min 0,1 keer 60 is 74." |
-| 6 | 6 | "Laat zien: 5 minuten, 74 graden." |
-| 7 | 5 | "Stap 2. Dezelfde regel, nu vanaf 74. Dat geeft 68,6." |
-| 8 | 6 | "Zo door tot stap 6: na 30 minuten 52 graden. Wie had 52 voorspeld? De meting was ook 52." |
+De zinnen per klik staan in de notities.
 
 Haakt iemand af, laat dan de tabel van slide 4 zien en ga een klik terug. Het geheugen toont 51.89; `round` maakt er alleen in de uitvoer 52 van.
 
@@ -138,7 +129,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 10 minuten.** Begin pas als moment 6 goed ging; doe anders eerst stap 4 van opdracht 1 klassikaal. Alles in de les kan op papier met een rekenmachine.
 
-De slide geeft de route: havo maakt opdracht 2a tot en met 2d en 3a tot en met 3c, vwo opdracht 2. Iedereen maakt eerst opdracht 1 af. Klaar? Havo opdracht 4, vwo opdracht 3. Opdracht 6 (zelf meten, ongeveer een halfuur) is extra voor thuis.
+De slide geeft de route: havo maakt opdracht 2a tot en met 2d en 3a tot en met 3c, vwo opdracht 2. Iedereen maakt eerst opdracht 1 af. Vastgelopen? Achter op het werkblad staan hints. Klaar? Havo opdracht 4, vwo opdracht 3. Opdracht 6 (zelf meten, ongeveer een halfuur) is extra voor thuis.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -149,7 +140,7 @@ De slide geeft de route: havo maakt opdracht 2a tot en met 2d en 3a tot en met 3
 | 5 | Thee in Python | huiswerk (20 min) | huiswerk (20 min) |
 | 6 | Zelf een afkoeling meten | extra | extra |
 
-Huiswerk: havo ongeveer 25 minuten, vwo ongeveer 40 minuten.
+Huiswerk: havo ongeveer 25 minuten, vwo ongeveer 40 minuten. Wie thuis geen computer heeft, rekent bij opdracht 5 de eerste drie stappen op papier en doet de rest op school.
 
 Loop eerst langs wie bij de wisbordjes twijfelde. Bij opdracht 2a gebruiken leerlingen vaak het verschil na de stap. Vraag dan: "Met welke temperatuur begon de stap?"
 
@@ -189,7 +180,7 @@ Na de les: vraag 1: 0,1 … %, 10 … % (omgekeerd gedeeld), anders … %. Vraag
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 15: bovenaan staat hoe je de factor vindt.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine per leerling.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 5; mag thuis.
 - De metingen van thee, chocolademelk en cola zijn bedoeld om mee te rekenen; ze komen niet uit een echt experiment. Bij opdracht 6 meten leerlingen zelf.

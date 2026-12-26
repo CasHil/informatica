@@ -1,4 +1,4 @@
-# Antwoorden R1.2: Van meting naar regel
+# Antwoorden R1.2: Een model maken: van metingen naar regels
 
 Alle getallen en uitvoer zijn nagerekend met Python 3.13.
 
@@ -95,7 +95,9 @@ De hele uitvoer:
 
 ## Opdracht 6
 
-(I) Eigen antwoord. Een goed antwoord heeft minstens 6 metingen en de kamertemperatuur, per stap de daling gedeeld door het verschil, en een factor met een marge (bijvoorbeeld van 0,08 tot 0,12). Verschillen de factoren sterk per stap, dan klopt een aanname niet, bijvoorbeeld dat de kamer even warm blijft.
+**a.** (I) Eigen antwoord. Een goed antwoord heeft minstens 6 metingen en de kamertemperatuur, per stap de daling gedeeld door het verschil, en een factor met een marge (bijvoorbeeld van 0,08 tot 0,12). Verschillen de factoren sterk per stap, dan klopt een aanname niet, bijvoorbeeld dat de kamer even warm blijft.
+
+**b.** (I) Eigen antwoord. Een goed antwoord geeft de uitgerekende en de gemeten temperatuur en noemt een oorzaak, zoals tocht, roeren, een deksel, afronden of een kamer die warmer werd.
 
 ## Exit-ticket
 

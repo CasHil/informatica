@@ -1,6 +1,8 @@
-# Werkblad R1.2: Van meting naar regel
+# Werkblad R1.2: Een model maken: van metingen naar regels
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je haalt uit metingen een rekenregel en rekent daarmee vooruit.
 
 > **Zo vind je de factor.** De **daling** is het verschil tussen twee metingen. Het **verschil met de kamer** neem je aan het begin van de stap: de temperatuur waarmee de stap begint, min de kamertemperatuur. Deel daarna de daling door dat verschil.
 
@@ -21,7 +23,9 @@ Een kopje chocolademelk begint op 70 graden. De kamer is 20 graden. Elke 5 minut
 | 52 naar 46 | | | |
 | 46 naar 41 | | | |
 
-**b.** Welke factor past bij de chocolademelk?
+**b.** Schrijf op welke factor bij de chocolademelk past.
+
+Factor: ........
 
 ## Opdracht 2: cola uit de koelkast
 
@@ -42,11 +46,19 @@ Een glas cola komt uit de koelkast (5 graden) en staat in een kamer van 20 grade
 
 **b.** Welke factor past bij de cola? Rond af op één decimaal.
 
+Factor: ........
+
 **c.** Noem de toestand en de instellingen van dit model.
+
+Toestand: ........................ Instellingen: ........................
 
 **d.** Schrijf de modelregel in woorden.
 
+..................................................................
+
 **e.** (vwo) Schrijf de modelregel als één regel Python, met de namen `temp`, `kamer` en `factor`. Let op het teken: de temperatuur stijgt.
+
+..................................................................
 
 ## Opdracht 3: een emmer met een gat
 
@@ -54,7 +66,11 @@ Een emmer bevat 50 liter water. Elke minuut loopt 10% weg van het water dat er o
 
 **a.** Noem de toestand en de instelling van dit model.
 
+Toestand: ........................ Instelling: ........................
+
 **b.** Schrijf de modelregel als één regel Python, met de namen `water` en `weglopen`.
+
+..................................................................
 
 **c.** Vul de tabel in.
 
@@ -64,7 +80,9 @@ Een emmer bevat 50 liter water. Elke minuut loopt 10% weg van het water dat er o
 
 **d.** Uit een andere emmer loopt elke minuut precies 5 liter weg. Schrijf de modelregel van deze emmer op.
 
-## Opdracht 4: een stap van 10 minuten (vwo)
+..................................................................
+
+## Opdracht 4: een stap van 10 minuten (vwo, havo: extra)
 
 De thee uit de les begint op 80 graden. De kamer is 20 graden en de factor is 0,1 per stap van 5 minuten.
 
@@ -98,4 +116,22 @@ for stap in range(12):
 
 ## Opdracht 6: meet zelf een afkoeling (extra)
 
-Meet een beker thee of heet water met een thermometer: elke 5 minuten, minstens 6 metingen. Meet ook de kamertemperatuur. Zoek de factor zoals in opdracht 1. Is de factor bij elke stap ongeveer gelijk?
+Meet een beker thee of heet water met een thermometer: elke 5 minuten, minstens 6 metingen. Meet ook de kamertemperatuur. Zoek de factor zoals in opdracht 1. 
+**a.** Schrijf per stap de daling gedeeld door het verschil op. Is de factor steeds ongeveer gelijk?
+
+**b.** Reken met je factor uit hoe warm het na een uur is. Meet dat ook. Waardoor kan het verschillen?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Met welke temperatuur begint de stap die je uitrekent?
+- **Opdracht 1, hint 2.** Bij 60 naar 52 begin je op 60. Reken eerst 60 min 20 uit.
+- **Opdracht 2, hint 1.** Aan welke kant van de kamertemperatuur zit de cola?
+- **Opdracht 2, hint 2.** Bij de eerste stap reken je 20 min 5 uit. Deel daarna de stijging door dat getal.
+- **Opdracht 3, hint 1.** Van welk getal neem je elke minuut 10%? Verandert dat getal?
+- **Opdracht 3, hint 2.** Na minuut 1 reken je verder met het water dat er nog in zit.
+- **Opdracht 4, hint 1.** Reken bij a de tweede stap vanaf de uitkomst van de eerste.
+- **Opdracht 4, hint 2.** Welk deel van het verschil blijft na één stap over?
+- **Opdracht 5, hint 1.** Speel de computer voor de eerste ronde. Welk getal uit de lijst hoort bij `stap` 0?
+- **Opdracht 6, hint 1.** Meet de kamer ook aan het eind. Is die even warm gebleven?

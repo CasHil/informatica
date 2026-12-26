@@ -1,4 +1,4 @@
-# Lesplan R1.1: Waarom zou je de werkelijkheid nabouwen?
+# Lesplan R1.1: Modellen en simulaties: de werkelijkheid nabouwen
 
 Er zwemmen 150 vissen in een vijver. Elk jaar komen er jonge bij en worden er veertig gevangen. Zijn er over acht jaar nog vissen? De klas stemt, en rekent het daarna jaar voor jaar uit. Eerst gaat het langzaam, dan ineens hard. Maar klopt dat ook in een echte vijver? De leerlingen ontdekken wat ze ongemerkt hebben aangenomen, en laten Python het rekenwerk overnemen om andere plannen te proberen.
 
@@ -11,7 +11,7 @@ Er zwemmen 150 vissen in een vijver. Elk jaar komen er jonge bij en worden er ve
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen (eerste les van thema R; het thema bouwt op de kern, vooral D1) |
-| **Volgende les** | R1.2 Van verschijnsel naar regels |
+| **Volgende les** | R1.2 Een model maken: van metingen naar regels |
 | **Voorkennis** | een variabele bijwerken uit zijn eigen oude waarde, `x = x + 1` (D1.2); `for` met `range` (D1.8); `while` met `and` (D1.6, D1.7); de spoortabel (D1.7); kommagetallen en `round()` (D1.3, C4.3); `print` met twee waarden (D1.1) |
 
 **Termen voor heel thema R.** Deze les zet vier woorden vast: **model**, **aanname**, **simulatie** en **instelling**. Een instelling is een getal dat je kiest en dat in het model niet vanzelf verandert (groei, vangst, het beginaantal). Zeg niet "parameter": dat woord betekent sinds D1.11 iets anders. *Toestand* en *modelregel* komen in R1.2, *tijdstap* in R1.3, toeval in R1.4.
@@ -93,23 +93,9 @@ Helpende vragen: "Waar begin je bij het volgende jaar?" en "Welke som is steeds 
 
 **Slide 10, 6 minuten.** Het vijverprogramma, één klik per regel. De klas zegt mee vanaf de tweede ronde.
 
-| Klik | Regel | Wat je zegt |
-| --- | --- | --- |
-| 1 | 1 | "Ik maak een vakje vissen en zet er 150 in: het begin." |
-| 2 | 2 | "De groei is 0,2. Dat is 20%." |
-| 3 | 3 | "We vangen 40 per jaar." |
-| 4 | 4 | "Ik tel de jaren. Ik begin bij 0." |
-| 5 | 5 | "Zijn er nog vissen en is het nog geen jaar 20? Ja. Dan draait de lus." |
-| 6 | 6 | "De som van net: 150 plus 0,2 keer 150, min 40. Dat is 140. Het nieuwe getal komt uit het oude." |
-| 7 | 7 | "Een jaar verder." |
-| 8 | 8 | "Laat het jaar en het aantal zien, afgerond: 1 en 140." |
-| 9 | 5 | "Nog vissen? Ja. Terug naar boven." |
-| 10 | 6 | "Dezelfde regel. Nu begint hij bij 140: dat geeft 128." |
-| 11 | 7 | "Jaar 2." |
-| 12 | 8 | "Weer een regel in de uitvoer." |
-| 13 | 5 | "Zo gaat het door. Bij jaar 8 is vissen niet meer groter dan 0, en de lus stopt." |
+De zinnen per klik staan in de notities.
 
-Vraag na klik 12: "Welke regel is steeds hetzelfde, en welk getal steeds anders?" Regel 6, en vissen. Zeg bij klik 13 dat in het geheugen 140.0 staat; `round` maakt er alleen in de uitvoer 140 van.
+Zeg bij klik 13 dat in het geheugen 140.0 staat; `round` maakt er alleen in de uitvoer 140 van.
 
 **Slide 11, 1 minuut.** Het woord simulatie. "Waarom zou je nabouwen? In het echt duurt het te lang, is het te duur of kun je het niet terugdraaien. En je probeert snel veel varianten." Zeg erbij: een simulatie is zo goed als haar aannames. Vraag op het wisbordje: "Een dokter test een nieuw medicijn op echte patiënten. Is dat een simulatie, ja of nee?" (controle 3).
 
@@ -148,7 +134,7 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 9 minuten.** Begin pas als moment 7 goed ging; doe anders eerst jaar 4 van opdracht 1 klassikaal. Alles in de les gaat op papier.
 
-De slide geeft de route: havo maakt opdracht 2a, 2b en 3, vwo opdracht 2, 3 en 4. Iedereen maakt eerst opdracht 1 af. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer, ongeveer 15 minuten); vwo maakt thuis ook opdracht 6 (ongeveer 15 minuten).
+De slide geeft de route: havo maakt opdracht 2a, 2b en 3, vwo opdracht 2, 3 en 4. Iedereen maakt eerst opdracht 1 af. Vastgelopen? Achter op het werkblad staan hints. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer, ongeveer 15 minuten); vwo maakt thuis ook opdracht 6 (ongeveer 15 minuten). Wie thuis geen computer heeft, rekent bij 5b en 5c drie jaren op papier.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -170,7 +156,7 @@ Loop eerst langs wie bij de wisbordjes twijfelde. Vraag bij opdracht 2: "Hoeveel
 
 1. Wat is een model? Noem één aanname van het vijvermodel. (doel 1)
 2. 100 vissen, groei 0,5, vangst 40. Hoeveel vissen na jaar 1? (doel 2, antwoord 110)
-3. Welke regel verander je voor groei 10%? (doel 3, antwoord regel 2)
+3. De groei wordt 10%. Wat verander je in het programma? (doel 3, antwoord `groei = 0.1`, dat is regel 2)
 4. Wat snap je nog niet helemaal?
 
 Na de les: vraag 1 goed … %. Vraag 2: 110 … %, 150 … % (vangst vergeten), 60 … % (groei vergeten), anders … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, reken dan aan het begin van R1.2 eerst één vijverjaar voor op het bord.
@@ -201,7 +187,7 @@ Na de les: vraag 1 goed … %. Vraag 2: 110 … %, 150 … % (vangst vergeten), 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 17: bovenaan staat hoe je een jaar uitrekent.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 5 en 6; mag thuis.
 - De getallen van de vijver en de kassa zijn bedoeld om mee te rekenen; het zijn geen metingen.

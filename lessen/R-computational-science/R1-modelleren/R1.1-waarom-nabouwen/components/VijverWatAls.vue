@@ -5,7 +5,9 @@
  * programma op de slide: nieuw = oud + groei * oud - vangst. De klas voorspelt eerst.
  * Het beeld hangt niet aan het kliknummer; bedien het in het venster dat de klas ziet.
  */
-import { computed, ref } from 'vue'
+import { computed, ref, useId } from 'vue'
+
+const knipId = `vwa-knip-${useId()}`
 
 const props = withDefaults(defineProps<{
   vangsten?: number[]
@@ -80,8 +82,8 @@ const uitslag = computed(() => {
         <text :x="X(j)" :y="H - 6" class="vwa-as" text-anchor="middle">{{ j }}</text>
       </g>
       <text :x="(L + B) / 2" :y="H + 16" class="vwa-as" text-anchor="middle">jaar</text>
-      <clipPath id="vwa-knip"><rect :x="L - 6" :y="0" :width="B" :height="Y(0) + 6" /></clipPath>
-      <path :d="pad" class="vwa-lijn" clip-path="url(#vwa-knip)" />
+      <clipPath :id="knipId"><rect :x="L - 6" :y="0" :width="B" :height="Y(0) + 6" /></clipPath>
+      <path :d="pad" class="vwa-lijn" :clip-path="`url(#${knipId})`" />
       <template v-for="(w, j) in reeks" :key="j"><circle v-if="w <= MAX" :cx="X(j)" :cy="Y(w)" r="4" class="vwa-punt" /></template>
     </svg>
   </div>
