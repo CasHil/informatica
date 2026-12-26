@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L2.1 Adressen en routes"
+title: "L2.1 IP-adressen en routes"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L2 Internet.
 layout: cover
 ---
 
-# Adressen en routes
+# IP-adressen en routes
 
 Waar zet je de streep in een adres?
 
 <!--
-Les L2.1. Vorige les: L1.4 Wat gebeurt er als het druk wordt? Volgende les: L2.2 Namen zoeken: DNS.
+Les L2.1. Vorige les: L1.4 Drukte op het netwerk Volgende les: L2.2 DNS: van een naam naar een IP-adres.
 Klaarleggen: wisbordjes en stiften, werkblad L2.1 (één per leerling), exit-tickets.
 Voorkennis: het adres Aan staat in de kop internet en een router leest alleen die kop (L1.2); het IPv4-adres als vier getallen van 0 tot en met 255 en de routertabel met "begin van het adres, geef door aan" (E1.7, daar drie getallen als begin, bijvoorbeeld 203.0.113); bits en machten van twee (C4.1). Het practicum L1.5 (alleen vwo) is niet nodig.
 -->
@@ -23,7 +23,7 @@ clicks: 1
 
 # Router R1 ziet Aan 203.0.113.9. Waarheen?
 
-Tabel van R1: begin 192.0.2 gaat naar Sam, begin 203.0.113 gaat naar R2. Schrijf de letter op.
+Tabel van R1: begin 192.0.2 gaat naar Sam, begin 203.0.113 gaat naar R2.
 
 <Keuze :opties="['Naar Sam', 'Terug naar de afzender', 'Naar R2', 'Het pakketje valt weg']" :goed="2" />
 
@@ -38,11 +38,11 @@ Ik koppel door: "Het begin was steeds drie getallen. Is dat altijd genoeg?"
 
 ---
 
-# Eerst het adres, dan de naam
+# Vandaag adressen, volgende les namen
 
-- Vandaag: hoe groot is een netwerk?
-- Vandaag: buur, of via de router?
-- Vandaag: welke regel in de tabel wint?
+- Hoe groot is een netwerk?
+- Is het een buur, of niet?
+- Welke regel in de tabel wint?
 - Volgende les: van naam naar adres
 
 <!--
@@ -56,9 +56,9 @@ build: lines
 clicks: 1
 ---
 
-# 600 apparaten, maar drie getallen als begin geven er 256
+# 600 apparaten, maar er zijn 256 adressen
 
-Wat doe je als een school meer apparaten heeft?
+Dat krijg je met drie getallen als begin, zoals 203.0.113. Wat doe je? Bedenk twee oplossingen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Ik zet het probleem neer: de school heeft 600 apparaten (laptops, telefoons, printers, beamers). Elk apparaat heeft een eigen adres nodig. Een begin van drie getallen, zoals 203.0.113, laat er 256 toe: het laatste getal loopt van 0 tot en met 255.
@@ -76,7 +76,7 @@ clicks: 5
 <Adresbalk adres="10.4.8.77" :stappen="[24, 16, 23, 22, 21]" />
 
 <!--
-ONTDEKKEN (0:06 tot 0:11). De 32 bits van het adres 10.4.8.77. Linkerdeel (donker) is het begin dat routers lezen, het rechterdeel (licht) kiest het apparaat. Een getal is 8 bits (E1.7 en C4.1).
+ONTDEKKEN (0:06 tot 0:10). De 32 bits van het adres 10.4.8.77. Linkerdeel (donker) is het begin dat routers lezen, het rechterdeel (licht) kiest het apparaat. Een getal is 8 bits (E1.7 en C4.1).
 Klik 1: streep na 24 bits, dat is het begin van drie getallen: 2 tot de macht 8 is 256 adressen. "Dit is wat we kenden."
 Klik 2: streep na 16 bits, twee getallen: 65 536 adressen. "Te veel voor 600?"
 Vóór klik 3 vraag ik: "Ik schuif de streep één bit naar links, van 24 naar 23. Hoeveel adressen zijn er dan?" Wisbordje. Goed: 512. Klik 3 toont het. Vóór klik 4 vraag ik: "En nog één bit naar links?" 1 024. Past 600? Ja. Klik 5: 2 048, ook genoeg maar meer verspild.
@@ -94,7 +94,7 @@ build: words
 Het begin heet het netwerkdeel, de rest het apparaatdeel.
 
 <!--
-ONTDEKKEN (0:11). De ontdekking krijgt een naam. Het begin heet het netwerkdeel, de rest het apparaatdeel, en het aantal bits van het begin heet de prefixlengte, geschreven als /22 ("slash 22"). Het hele adres met streep: 10.4.8.77/22.
+ONTDEKKEN (0:10 tot 0:11). De ontdekking krijgt een naam. Het begin heet het netwerkdeel, de rest het apparaatdeel, en het aantal bits van het begin heet de prefixlengte, geschreven als /22 ("slash 22"). Het hele adres met streep: 10.4.8.77/22.
 Dit heet CIDR-notatie. Ik noem het woord één keer, de leerlingen hoeven het niet te kennen.
 Je ziet het ook in je instellingen: het subnetmasker 255.255.255.0 is dezelfde streep als /24 (24 bits aan). Een andere schrijfwijze, hetzelfde idee. Dat komt terug als extra vraag in opdracht 2d.
 Wat E1.7 het begin noemde (drie getallen), is dus /24.
@@ -109,9 +109,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Berekenen: aantal adressen bij /28
-- Beslissen: direct of via de router
-- Kiezen: de langste passende regel
+- Uitrekenen hoe groot een netwerk is
+- Beslissen: direct sturen of via router
+- De juiste regel in een routertabel kiezen
 
 </Stagger>
 
@@ -127,7 +127,7 @@ clicks: 5
 
 # Aantal adressen = 2^(32 − n)
 
-Elk bit verdubbelt het aantal. 2^8 is 2 tot de macht 8.
+n staat achter de streep. 2^8 is 2 tot de macht 8.
 
 <Voorspel :breed="140" :rijen="[
   { code: '/24', uit: '256', bij: '2^8' },
@@ -211,7 +211,7 @@ clicks: 1
 
 # Pakketje voor 10.4.7.2. Waarheen?
 
-Dezelfde tabel: /0 naar R5, /8 naar R2, /16 naar R3, /24 (begin 10.4.8) naar R4.
+Dezelfde tabel: /0 naar R5, 10 (/8) naar R2, 10.4 (/16) naar R3, 10.4.8 (/24) naar R4.
 
 <Keuze :opties="['R3', 'R2', 'R4', 'R5']" :goed="0" />
 
@@ -248,48 +248,44 @@ Opdracht 1. De router van Noors school heeft vier regels.
 
 Welke regel wint voor 10.4.8.200, 10.4.9.1 en 10.7.7.7?
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
-Naar welke router gaat het pakketje voor 10.4.9.1? Schrijf de naam op je wisbordje.
+Naar welke router gaat het pakketje voor 10.40.8.1? Schrijf de naam op je wisbordje.
 
 </div>
 
-<div v-click class="les-bijschrift" style="font-size: 28px; color: var(--c-forest); font-weight: 700">
+<div v-click>
 
-R3: de /16 past, de /24 niet.
+**R2: alleen /0 en /8 passen, want 40 is niet 4.**
 
 </div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:35). Tabel van de school staat op het werkblad (opdracht 1): /0 naar R1, /8 naar R2, /16 naar R3, /24 voor 10.4.8 naar R4.
 Ik doe 10.4.8.200 voor (1 minuut): "Welke regels passen? /0, /8, /16 en /24. De langste is /24, dus R4." Wij doen 10.4.9.1 in tweetallen (2 minuten). Jij doet 10.7.7.7 alleen (2 minuten). Dat zijn 1a, 1b en 1c op het werkblad.
-Dan wisbordje: naar welke router gaat 10.4.9.1? Goed: R3 (/0, /8 en /16 passen, /24 niet want 9 is niet 8). Klik 1 toont de vraag voor het wisbordje, klik 2 het antwoord.
-Wie R4 schrijft, vergelijkt het derde getal niet. Wie R2 schrijft, kiest de eerste die past. Wie R1 schrijft, kiest de standaardroute.
+Dan wisbordje: naar welke router gaat 10.40.8.1? Goed: R2 (/0 en /8 passen; /16 en /24 niet, want 40 is niet 4). Klik 1 toont de vraag voor het wisbordje, klik 2 het antwoord.
+Wie R3 of R4 schrijft, leest 10.40 als 10.4. Wie R1 schrijft, kiest de standaardroute.
 Heeft minder dan 80% het goed, dan doe ik opdracht 1d klassikaal.
 -->
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk op het werkblad
 
-- Havo: 2, 3, 4
-- Vwo: 2b, 3, 5
-- Eerst twee minuten alleen, zonder hulp
-- Vast? Eerst je buur, dan ik
+- Havo: opdracht 2a, 2b, 3, 4
+- Vwo: opdracht 2b, 3, 5
+- Eerst twee minuten alleen
+- Vast? Hint, buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Lastig? Begin met 1d. Klaar? 2c en 2d.
-
-</div>
+Lastig? Begin met 1d. Klaar? 2c en 2d. Thuis: 6 en wat niet af is.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:47). Begin pas als controle 4 en 5 goed gingen. Anders doe ik opdracht 1d klassikaal en kort ik de tijd in tot 9 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2c en 2d, daarna 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 2c en 2d, daarna 6).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1d. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Opdracht 6 (Python met het pakket ipaddress) is huiswerk.
+Opdracht 6 (Python met het pakket ipaddress) is huiswerk. Zonder computer doe je 6a, 6c en 6f op papier.
 -->
 
 ---
@@ -312,7 +308,7 @@ layout: end
 
 # Hoe komt een naam aan een adres?
 
-Volgende les: namen zoeken met DNS
+Volgende les: DNS, van een naam naar een IP-adres
 
 <!--
 AFSLUITING (0:49). Vooruitblik op L2.2. Niemand typt 203.0.113.80 in. Je typt een naam. Hoe weet je telefoon welk adres erbij hoort, als er niet één telefoonboek is?

@@ -35,6 +35,24 @@ interface Tik {
   gedachte: string
 }
 
+const eenOfMeer = (n: number, een: string, meer: string) => (n === 1 ? een : meer)
+
+function plekZin(t: Pick<Tik, 'binnen' | 'past' | 'weg'>) {
+  if (t.weg > 0) return `er is plek voor ${t.past}, dus ${t.weg} ${eenOfMeer(t.weg, 'valt', 'vallen')} weg`
+  return eenOfMeer(t.binnen, 'dat past', 'ze passen allemaal')
+}
+
+function vertel(t: Omit<Tik, 'gedachte' | 'totaalWeg'>) {
+  const delen = [
+    `Tik ${t.tik}: er ${eenOfMeer(t.binnen, 'komt', 'komen')} ${t.binnen} binnen${t.opnieuw > 0 ? ` (${t.nieuw} nieuw en ${t.opnieuw} opnieuw)` : ''}`,
+    plekZin(t),
+    `de router stuurt er ${t.verstuurd}`,
+    `er ${eenOfMeer(t.rij, 'blijft', 'blijven')} ${t.rij} over`,
+  ]
+  if (!props.tabel && t.wacht !== null) delen.push(`het laatste pakketje wacht ${t.wacht} ${eenOfMeer(t.wacht, 'tik', 'tikken')}`)
+  return `${delen.join(', ')}.`
+}
+
 const tikken = computed<Tik[]>(() => {
   const uit: Tik[] = [{
     tik: 0, nieuw: 0, opnieuw: 0, binnen: 0, past: 0, weg: 0, verstuurd: 0, rij: props.begin,
@@ -57,13 +75,7 @@ const tikken = computed<Tik[]>(() => {
     const wacht = past > 0 ? Math.floor((p - 1) / props.snelheid) : null
     totaalWeg += weg
     wegVorige = weg
-    const delen = [`Tik ${i + 1}: er komen ${binnen} binnen`]
-    if (opnieuw > 0) delen[0] += ` (${nieuw} nieuw en ${opnieuw} opnieuw)`
-    delen.push(weg > 0 ? `er is plek voor ${past}, dus ${weg} ${weg === 1 ? 'valt' : 'vallen'} weg` : 'ze passen allemaal')
-    delen.push(`de router stuurt er ${verstuurd}`)
-    delen.push(`er blijven ${rij} over`)
-    if (!props.tabel && wacht !== null) delen.push(`het laatste pakketje wacht ${wacht} ${wacht === 1 ? 'tik' : 'tikken'}`)
-    uit.push({ tik: i + 1, nieuw, opnieuw, binnen, past, weg, verstuurd, rij, wacht, totaalWeg, gedachte: delen.join(', ') + '.' })
+    uit.push({ tik: i + 1, nieuw, opnieuw, binnen, past, weg, verstuurd, rij, wacht, totaalWeg, gedachte: vertel({ tik: i + 1, nieuw, opnieuw, binnen, past, weg, verstuurd, rij, wacht }) })
   })
   return uit
 })

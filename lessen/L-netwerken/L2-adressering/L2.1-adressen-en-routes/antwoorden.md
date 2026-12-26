@@ -1,4 +1,4 @@
-# Antwoorden L2.1: Adressen en routes
+# Antwoorden L2.1: IP-adressen en routes
 
 Alle antwoorden zijn nagerekend met het Python-pakket `ipaddress` en met de hand.
 
@@ -101,6 +101,8 @@ False
 **d.** (T2) Met de extra regel `"10.4.9.0/24": "R5"` gaat 10.4.9.1 naar **R5**: er passen nu vier regels (/0, /8, /16 en de nieuwe /24 voor 10.4.9) en de nieuwe /24 is de langste.
 
 **e.** (I) De regel vergelijkt de lengte van het netwerk dat nu past met de lengte van de beste tot nu toe, en bewaart het langste. Zo blijft aan het eind de langste passende regel over.
+
+**f.** (I) Nee. Twee regels van lengte n vergelijken allebei de eerste n bits van de bestemming. Die bits kunnen maar met één begin gelijk zijn. Daarom is er altijd precies één langste passende regel.
 
 ## Exit-ticket
 

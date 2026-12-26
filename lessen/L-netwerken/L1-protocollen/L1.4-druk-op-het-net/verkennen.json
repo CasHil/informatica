@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "router-met-een-wachtrij",
     "titel": "Router met een wachtrij",
-    "intro": "Een router stuurt per tik maar een paar pakketjes door; wat daarboven binnenkomt, wacht in de **wachtrij**, en is die vol, dan valt er iets weg. Hier komen elke tik 3 pakketjes binnen, stuurt de router er 2 door en heeft de rij 6 plekken. Klik op **Volgende** om tik voor tik te kijken; rechts staat het aantal verloren pakketjes en onder de tekening een tabel.",
+    "intro": "Wat gebeurt er als er meer binnenkomt dan eruit kan? Elke tik komen er 3 binnen, gaan er 2 uit en zijn er 6 plekken. Klik op **Start** en daarna steeds op **Volgende**.",
     "begrippen": [
       {
         "term": "Pakketje",
@@ -70,7 +70,7 @@
     "dia": 8,
     "slug": "een-korte-drukte-opvangen",
     "titel": "Een korte drukte opvangen",
-    "intro": "Hier komen drie tikken lang 4 pakketjes per tik binnen en daarna rustig 1 per tik. De router stuurt er 2 per tik door en de rij heeft 6 plekken. Klik op **Volgende** en kijk hoe de rij vol en weer leeg loopt.",
+    "intro": "Kan een rij een korte drukte opvangen? Drie tikken komen er 4 binnen, daarna 1; er gaan er 2 uit. Klik op **Start** en kijk naar de rij.",
     "begrippen": [
       {
         "term": "Pakketje",
@@ -125,7 +125,7 @@
     "dia": 10,
     "slug": "verloren-pakketjes-opnieuw-sturen",
     "titel": "Verloren pakketjes opnieuw sturen",
-    "intro": "Raakt een pakketje kwijt, dan stuurt de zender het opnieuw, maar die herhalingen nemen ook plek in. Hier komen 3 nieuwe pakketjes per tik binnen, stuurt de router er 2 door en heeft de rij 6 plekken; elk pakketje dat wegvalt, komt de volgende tik opnieuw. Klik op **Volgende**; de tabel toont per tik **nieuw**, **opnieuw erbij** en **komt binnen** (samen).",
+    "intro": "Helpt opnieuw sturen als de rij vol is? Wat wegvalt, komt de volgende tik terug, naast 3 nieuwe pakketjes. Klik op **Start** en kijk naar de rij **komt binnen**.",
     "begrippen": [
       {
         "term": "Pakketje",
@@ -171,7 +171,7 @@
     "dia": 13,
     "slug": "een-verbinding-eerlijk-delen",
     "titel": "Een verbinding eerlijk delen",
-    "intro": "Sam en Noor delen één verbinding met een **capaciteit** van 12 pakketjes per ronde (de stippellijn). Past alles, dan sturen ze de volgende ronde elk één pakketje meer; gaat er iets verloren, dan sturen ze elk de helft, naar beneden afgerond. Klik op **Volgende** voor de volgende ronde; onder de grafiek staat wat er gebeurde.",
+    "intro": "Wie krijgt het grootste deel van de verbinding? Past alles, dan sturen Sam en Noor één meer; anders de helft. Klik op **Start** en volg de rondes.",
     "begrippen": [
       {
         "term": "Pakketje",

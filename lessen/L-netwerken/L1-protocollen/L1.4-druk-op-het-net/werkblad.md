@@ -1,6 +1,8 @@
-# Werkblad L1.4: Wat gebeurt er als het druk wordt?
+# Werkblad L1.4: Drukte op het netwerk
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je rekent uit wat een router doet als er meer binnenkomt dan eruit kan.
 
 > **Zo werkt de router.** Een tik is een klein tijdstapje. `snelheid` is het getal bij "per tik", `plekken` het aantal plekken in de rij. Per tik doe je drie dingen, in deze volgorde:
 >
@@ -48,7 +50,7 @@ Router: **2 per tik**, rij van **6 plekken**. Elke afzender stuurt elke tik **1*
 
 ..............................................................
 
-**b.** Er zijn 3 afzenders. Vul de tabel in.
+**b.** De rij heeft nu **5 plekken** en er zijn 3 afzenders. Vul de tabel in.
 
 | tik | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -57,7 +59,7 @@ Router: **2 per tik**, rij van **6 plekken**. Elke afzender stuurt elke tik **1*
 | blijft in de rij | | | | | | |
 | wachttijd (tikken) | | | | | | |
 
-**c.** Er zijn 4 afzenders. In welke tik valt er voor het eerst iets weg? ........
+**c.** De rij heeft weer **6 plekken**. Er zijn 4 afzenders. In welke tik valt er voor het eerst iets weg? ........
 
 **d.** Hoeveel pakketjes vallen er vanaf dan per tik weg? ........
 
@@ -74,6 +76,8 @@ Router: **2 per tik**, rij van **6 plekken**. Elke afzender stuurt elke tik **1*
 **a.** Een klasgenoot zegt: "Stuur verloren pakketjes gewoon opnieuw, dan komt alles alsnog aan." Leg in twee zinnen uit waarom dat bij een volle rij niet genoeg is.
 
 ..............................................................
+
+Wachtrij: de rij in de router. Vertraging: het wachten in die rij. Verlies: wat wegvalt omdat de rij vol is.
 
 **b.** Het is zaterdagavond en iedereen in huis kijkt een serie. Je videogesprek hapert. Beschrijf wat er in de router van het huis gebeurt. Gebruik de woorden wachtrij, vertraging en verlies.
 
@@ -147,7 +151,7 @@ def router(binnen_per_tik, snelheid, plekken):
 router([5, 5, 5, 2, 2, 2], 3, 5)
 ```
 
-**a.** Voorspel wat de laatste regel afdrukt.
+**a.** Voorspel de laatste regel die op het scherm komt.
 
 ..............................................................
 
@@ -185,3 +189,42 @@ for ronde in range(1, 9):
 **g.** (vwo) Wat gebeurt er met de rondes waarin het misgaat?
 
 ..............................................................
+
+## Opdracht 7: Eén die niet afremt (extra)
+
+Yara doet niet mee aan de regel: ze stuurt elke ronde **8** pakketjes. Sam en Noor volgen de regel wel. De verbinding kan **12** per ronde aan.
+
+**a.** Sam begint met 2 en Noor met 8. Vul de tabel in.
+
+| ronde | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sam | 2 | | | | | | |
+| Noor | 8 | | | | | | |
+| Yara | 8 | 8 | 8 | 8 | 8 | 8 | 8 |
+
+**b.** Sam zegt: "Dan doe ik net als Yara." Wat gebeurt er als ze dat alle drie doen?
+
+..............................................................
+
+**c.** Bedenk wat een router zou kunnen doen om Sam en Noor te beschermen.
+
+..............................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Werk één kolom helemaal af. Stel drie vragen: erbij, past het, eruit.
+- **Opdracht 1, hint 2.** Neem voor tik 2 eerst de rij van tik 1. Hoeveel plekken zijn er dan nog vrij?
+- **Opdracht 2, hint 1.** Vergelijk hoeveel er per tik binnenkomt met hoeveel eruit gaat.
+- **Opdracht 2, hint 2.** Bij e: schrijf per tik alleen de rij op. Wanneer passen er geen 3 meer bij?
+- **Opdracht 3, hint 1.** Kijk bij a naar wat er in de volgende tik allemaal binnenkomt.
+- **Opdracht 3, hint 2.** Bij b: vertraging is wachten. Verlies is wegvallen. Wat gebeurt er eerst?
+- **Opdracht 4, hint 1.** Kijk eerst bij "verlies?". Daarna weet je welke regel je gebruikt.
+- **Opdracht 4, hint 2.** Kijk voor ronde 4 wat er in ronde 3 gebeurde. Welke zin uit de regel hoort daarbij?
+- **Opdracht 5, hint 1.** Reken per regel eerst Sam en Noor uit, en daarna pas het verschil.
+- **Opdracht 5, hint 2.** Bij b: probeer het met twee getallen die je zelf kiest.
+- **Opdracht 6, hint 1.** Speel het programma na met de tabel van opdracht 1.
+- **Opdracht 6, hint 2.** Bij f: zoek elke regel met `noor`. Yara heeft zo'n regel ook nodig.
+- **Opdracht 7, hint 1.** Tel elke ronde alle drie bij elkaar op. Is het meer dan 12?
+- **Opdracht 7, hint 2.** Bij c: wat kan de router allemaal aan een pakketje zien?
