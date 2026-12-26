@@ -113,7 +113,7 @@
       },
       {
         "vraag": "Bedenk een situatie waarbij je twijfelt tussen een tupel en een record. Welke vraag helpt?",
-        "antwoord": "Bijvoorbeeld een kleur met rood, groen en blauw. Een tupel is kort, een record met de veldnamen `rood`, `groen` en `blauw` is duidelijker. De vraag die helpt: moet een lezer meteen zien wat elke waarde betekent?"
+        "antwoord": "Bijvoorbeeld een kleur met rood, groen en blauw. De vraag die helpt: is er een vaste afspraak over de volgorde? Die is er: eerst rood, dan groen, dan blauw. Een tupel past dus. Een record mag ook, als je de namen wilt zien."
       }
     ],
     "kern": "Kies een tupel voor een vaste groep in een vaste volgorde, een record voor waarden met elk een eigen naam, en een rij voor veel waarden van hetzelfde soort. Een klas is een rij van records."

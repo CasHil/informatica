@@ -12,7 +12,7 @@ layout: cover
 Wat betekent het getal 214?
 
 <!--
-Les B2.2. Vorige les: rij of keten (B2.1). Volgende les: bomen (B2.3).
+Les B2.2. Vorige les: array of gekoppelde lijst (B2.1). Volgende les: bomen (B2.3).
 Klaarleggen: wisbordjes en stiften, werkblad B2.2 (één per leerling), briefjes voor het exit-ticket. Computers alleen voor wie opdracht 6 of 7 thuis wil proberen.
 -->
 
@@ -281,7 +281,7 @@ Situatie 2 en 3 in tweetallen, twee minuten (wij doen): de temperaturen (een rij
 Situatie 4 en 5 alleen (jij doet), wisbordjes tegelijk omhoog: de robot op het raster (tupel) en het product (record).
 Waarop de klas let: de drie vragen van de vorige slide. Een leerling verklaart bij elke situatie het antwoord met die vragen.
 Goede antwoorden: 1 tupel, 2 rij, 3 record, 4 tupel, 5 record. Heeft minder dan 80% situatie 4 en 5 goed, dan doen we de drie vragen voor situatie 4 en 5 hardop met de klas voordat het zelfstandig werken begint.
-Wat de foute antwoorden betekenen: wie bij 4 "rij" kiest, ziet twee getallen van hetzelfde soort en vergeet dat de plek van elke waarde een eigen betekenis heeft (x, y). Wie bij 3 "tupel" kiest, vergeet dat een leerling verschillende soorten waarden heeft die elk een naam verdienen. Wie bij 2 "record" kiest, ziet "dagen" als velden, terwijl het aantal per maand verschilt.
+Wat de foute antwoorden betekenen: wie bij 4 "rij" kiest, ziet twee getallen van hetzelfde soort en vergeet dat de plek van elke waarde een eigen betekenis heeft (x, y). Wie bij 3 "tupel" kiest, vergeet dat er voor naam, klas en cijfer geen vaste volgorde is afgesproken, dus je hebt namen nodig. Wie bij 2 "record" kiest, ziet "dagen" als velden, terwijl het aantal per maand verschilt.
 De andere drie situaties staan op de visualisatiepagina en kunnen thuis.
 -->
 
@@ -319,7 +319,7 @@ Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 1. Ik
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Onderaan schrijft de leerling wat hij nog niet snapt.
-Vraag 1 (doel 1): een plek is een tupel (vaste groep, twee getallen in een vaste volgorde), de prijzen van een bon zijn een rij (veel waarden van hetzelfde soort, het aantal verschilt), een speler met naam en score is een record (verschillende soorten, eigen betekenis). Elk antwoord met een reden.
+Vraag 1 (doel 1): een plek is een tupel (vaste groep, twee getallen in een vaste volgorde), de prijzen van een bon zijn een rij (veel waarden van hetzelfde soort, het aantal verschilt), een speler met naam en score is een record (vast aantal, geen vaste afspraak over de volgorde, dus namen nodig). Elk antwoord met een reden.
 Vraag 2 (doel 2): `fiets = {"merk": "Gazelle", "kleur": "rood", "versnellingen": 7}`. Veldnamen als tekst, de waarden met de goede datatypes (tekst, tekst, geheel getal). Eigen merk en kleur zijn goed.
 Vraag 3 (doel 3): een rij van records. Veel leerlingen van hetzelfde soort (een rij), elke leerling met naam en klas als veldnamen (records).
 Na de les noteer ik per antwoord het percentage. Wie bij vraag 1 de speler als rij of tupel schrijft, mist de veldnamen. Wie bij vraag 3 "een record" schrijft, mist dat er 500 zijn.

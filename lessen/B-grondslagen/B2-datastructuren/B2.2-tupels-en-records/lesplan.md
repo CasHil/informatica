@@ -113,7 +113,7 @@ Wat een fout antwoord betekent:
 - Moment 3b, ja: de leerling noemt elke lijst met haken een tupel.
 - Moment 2: A (`leerling[1]`) gebruikt een index bij een dictionary: `KeyError: 1`. B (`leerling.klas`) kent de punt van klassen (D1.26), maar die werkt hier niet. C haalt de haken door elkaar.
 - Moment 3: B (één record met 1000 velden) kan niets meer opzoeken. C of D bewaart één bericht, of mist de veldnamen.
-- Moment 4: "rij" bij 4 (robot) mist dat elke plek een eigen betekenis heeft (x, y). "tupel" bij 3 (leerling) mist de verschillende soorten waarden. "record" bij 2 (temperaturen) ziet de dagen als velden, maar het aantal verschilt per maand.
+- Moment 4: "rij" bij 4 (robot) mist dat elke plek een eigen betekenis heeft (x, y). "tupel" bij 3 (leerling) mist dat er geen vaste volgorde is afgesproken, dus je hebt namen nodig. "record" bij 2 (temperaturen) ziet de dagen als velden, maar het aantal verschilt per maand.
 
 **Slide 14, 5 minuten: tupel, record of rij?** Bij elke situatie eerst het wisbordje, dan kies je op de slide en lees je de reden voor.
 
@@ -131,7 +131,7 @@ Op de slide staat:
 
 - Havo: opdracht 1, 2, 3 en 4. Vwo: opdracht 2b, 3, 4, 5b en 5c.
 - Alleen, op papier. De eerste twee minuten zonder hulp.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan buur, dan ik.
 - Klaar? Havo: opdracht 5a. Vwo: opdracht 5d.
 
 | Opdracht | Inhoud | Havo | Vwo |

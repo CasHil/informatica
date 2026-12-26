@@ -10,7 +10,7 @@ Drie vragen om te kiezen: Zijn het veel waarden van hetzelfde soort? Is het aant
 | --- | --- | --- |
 | alle cijfers die één leerling dit jaar voor wiskunde haalt | rij | veel waarden van hetzelfde soort (cijfers); na elke toets komt er een bij |
 | de afmetingen van een foto in pixels: 1920 breed en 1080 hoog | tupel | twee waarden in een vaste volgorde (breedte, hoogte) met een vaste lengte |
-| een film met titel, regisseur, jaar en of je hem gezien hebt | record | verschillende soorten waarden (tekst, tekst, geheel getal, waar of onwaar), elk met een eigen betekenis |
+| een film met titel, regisseur, jaar en of je hem gezien hebt | record | verschillende soorten waarden (tekst, tekst, geheel getal, waar of onwaar); vast aantal (vier), en geen vaste afspraak over de volgorde: je hebt namen nodig |
 | de namen van alle spelers in een team | rij | veel waarden van hetzelfde soort (tekst); er kunnen spelers bij komen of af gaan |
 | de plek van een speler op een spelbord: x is 4 en y is 7 | tupel | twee waarden in een vaste volgorde (x, y) met een vaste lengte |
 
@@ -66,7 +66,7 @@ De eerste `print` pakt de eerste waarde van het tupel. `breedte, lengte = plek` 
 
 **a.** (T2) Een tupel: twee waarden (kolom en hoogte) in een vaste volgorde, met een vaste lengte; een schaakbord verandert niet van maat. Een record met de veldnamen `kolom` en `hoogte` mag ook, als de leerling zegt dat de namen helpen. Geen goed antwoord: "een rij", want de waarden zijn niet van hetzelfde soort (een letter en een cijfer) en de plek van elke waarde heeft een eigen betekenis.
 
-**b.** (T2) Een record: vier waarden van verschillende soorten (tekst, datum, waar of onwaar, geheel getal), een vast aantal en elk een eigen betekenis. Veldnamen zoals `naam`, `geboortedatum`, `contributie_betaald` en `wedstrijden`. Veel leden samen zijn een rij van records.
+**b.** (T2) Een record: een vast aantal waarden (vier), en geen vaste afspraak over de volgorde. Je hebt dus namen nodig. Veldnamen zoals `naam`, `geboortedatum`, `contributie_betaald` en `wedstrijden`. Veel leden samen zijn een rij van records.
 
 **c.** (I) Tupel: drie getallen in een vaste volgorde (rood, groen, blauw), net als een coördinaat; kort op te schrijven. Record: de veldnamen `rood`, `groen` en `blauw` voorkomen dat je de volgorde moet onthouden; je weet meteen wat 80 is. De kracht van het record is hier leesbaarheid, die van het tupel kortheid.
 
@@ -140,6 +140,6 @@ De uitvoer is `4a`.
 
 ## Exit-ticket
 
-1. (T1, doel 1) Een plek op een raster (x is 3, y is 5) is een tupel (twee waarden in een vaste volgorde, een vaste lengte). De prijzen op een kassabon zijn een rij (veel waarden van hetzelfde soort, het aantal verschilt per bon). Een speler met naam en score is een record (verschillende soorten, elk met een eigen betekenis). Veelgemaakte fouten: "rij" voor de plek (twee getallen van hetzelfde soort, maar met een eigen betekenis per plek) en "tupel" voor de speler.
+1. (T1, doel 1) Een plek op een raster (x is 3, y is 5) is een tupel (twee waarden in een vaste volgorde, een vaste lengte). De prijzen op een kassabon zijn een rij (veel waarden van hetzelfde soort, het aantal verschilt per bon). Een speler met naam en score is een record (vast aantal, geen vaste afspraak over de volgorde, dus namen nodig). Veelgemaakte fouten: "rij" voor de plek (twee getallen van hetzelfde soort, maar met een eigen betekenis per plek) en "tupel" voor de speler.
 2. (T1, doel 2) Bijvoorbeeld `fiets = {"merk": "Gazelle", "kleur": "rood", "versnellingen": 7}`: veldnamen als tekst, de waarden `"Gazelle"` en `"rood"` als tekst en `7` als geheel getal. Eigen merk en kleur zijn goed. Veelgemaakte fouten: een lijst `["Gazelle", "rood", 7]` (geen veldnamen) en `7` als tekst (`"7"`).
 3. (T2, doel 3) Een rij van records. Veel leerlingen van hetzelfde soort vormen een rij, elke leerling is een record met de velden `naam` en `klas`. Veelgemaakte fouten: "een record" (alle 500 in één record: je kunt ze dan niet opvragen) en "een tupel" (een tupel heeft een vaste lengte en is niet bedoeld om te groeien).

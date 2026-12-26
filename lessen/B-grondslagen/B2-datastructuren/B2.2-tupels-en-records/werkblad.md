@@ -175,7 +175,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Kijk per regel of er een index of een veldnaam tussen de haken staat.
 - **Opdracht 3, hint 2.** Een index begint bij 0. Dus `plek[0]` is de eerste waarde van `plek`.
 - **Opdracht 4, hint 1.** Welke van de drie vragen geeft hier de doorslag?
-- **Opdracht 4, hint 2.** Schrijf je antwoord zo: *Een ..., want de waarden zijn ... en het aantal is ...*
+- **Opdracht 4, hint 2.** Schrijf je antwoord zo: *Een ..., want het aantal is ... en over de volgorde is wel / geen vaste afspraak.*
 - **Opdracht 5, hint 1.** Eerst de index, dan de veldnaam. Welk record pak je met index 2?
 - **Opdracht 5, hint 2.** Bij b: begin met `for leerling in leerlingen:` en zet daarin een `if`.
 - **Opdracht 5, hint 3.** Bij c: maak vóór de lus een lege lijst `resultaat = []`. Geef die pas na de lus terug.
