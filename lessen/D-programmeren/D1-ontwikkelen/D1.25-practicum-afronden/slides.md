@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.25 Practicum eigen programma: afronden, presenteren en terugkijken"
+title: "D1.25 Eigen programma 4: afronden en presenteren"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Afronden en laten zien
+# Eigen programma&nbsp;4: afronden en presenteren
 
-Practicum in vier lessen. Les 4: inleveren, demo en terugblik
+Wanneer mag je zeggen: mijn programma is af?
 
 <!--
 VOORAF. Les D1.25, de laatste van vier practicumlessen. Vorige les: uitbreiden en opknappen (D1.24). Hierna: vwo D1.26 klassen en objecten, havo D2.1 code lezen.
@@ -47,9 +47,9 @@ clicks: 3
 <!--
 ONTDEKKEN en VOORDOEN, hardop denken (0:03 tot 0:06). CONTROLE 1, zonder norm. De klas voorspelt wat er moet staan en wat er volgens haar staat, en let op de volgorde afvinken, dan tellen; een leerling verklaart waarom alle tests goed waren. Mijn uitleenlijst na les 3: vijf eisen, bij elke eis de test, alles goed.
 "Voordat ik inlever, gebruik ik hem één keer echt. Noor brengt de rekenmachine terug: a, 1. Dan vraag ik hoeveel Noor nog heeft: p, Noor. Schrijf op: wat moet er staan, en wat denk jij dat er staat?" Alleen, één minuut. Bordjes omhoog. Dan pas klikken.
-Klik 1: er staat 2. Het moet 1 zijn.
+Klik 1: er staat 2. Het moet 1 zijn. Wie "staat 1" voorspelde, vertrouwt erop dat goede tests een goed programma betekenen. Wie 2 voorspelde, zag dat tel_spullen niets weet van afvinken.
 Voor klik 2: "Alle tests waren goed. Hoe kan dit?" Klik 2: geen test deed afvinken en daarna tellen. Eis K3 is niet gehaald.
-Klik 3, hardop: "Ik heb nog tien minuten. Herstellen is één regel. Maar dan ben ik niet klaar: test 7 erbij, afvinken en dan tellen, en alle zeven opnieuw. Had ik twee minuten, dan schreef ik: bekend gebrek, een afgevinkt spul telt nog mee. Dat kost minder dan een fout die ik verzwijg."
+Klik 3, hardop: "Ik heb nog tien minuten. Herstellen is één regel. Maar dan ben ik niet klaar: test 7 erbij, afvinken en dan tellen, en alle zeven opnieuw. Had ik twee minuten, dan schreef ik: bekend gebrek, een afgevinkt spul telt nog mee. Dat kost minder dan een fout die ik verzwijg. Laten staan en hopen dat niemand afvinkt, doe ik niet."
 -->
 
 ---
@@ -74,14 +74,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Eindbalans maken: bij elke eis de test
-- Demonstreren: voor wie, proef, één functie
-- Terugkijken: noem een moment en wat verandert
+- Laten zien of elke eis werkt
+- Je programma in twee minuten demonstreren
+- Zeggen wat je volgende keer anders doet
 
 </Stagger>
 
 <!--
-DOELEN (0:07 tot 0:07.30). Per doel zie je het werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het reflectieformulier op terug.
+DOELEN (0:07 tot 0:07.30). Per doel zeg ik hoe je het laat zien: een eindbalans met bij elke eis de test, een demo met een proef en één functie, en een moment met wat je anders doet. Bij het reflectieformulier kom ik erop terug.
 Waarom dit ertoe doet: een programma is pas af als een ander kan zien wat het doet en erop kan vertrouwen. En de werkwijze van deze vier lessen gebruik je weer bij elk volgend programma.
 -->
 
@@ -94,20 +94,20 @@ Waarom dit ertoe doet: een programma is pas af als een ander kan zien wat het do
 <!--
 DE ROUTE (0:07.30 tot 0:08). Les 4. Mijlpaal 5: ingeleverd en gedemonstreerd.
 De volgorde vandaag: twaalf minuten afronden en inleveren, dan de demo's in groepen, dan kijk je alleen terug op papier.
-Wie mijlpaal 4 nog niet heeft: ik kom tijdens het afronden langs.
+Wie mijlpaal 4 nog niet heeft: laat een buurtweetal aftekenen tijdens het afronden.
 -->
 
 ---
 clicks: 1
 ---
 
-# Vijf minuten vóór het inleveren vind je een fout. Wat nu?
+# Twee minuten vóór het inleveren vind je een fout. Wat nu?
 
 <Keuze :opties="['Snel herstellen en inleveren', 'Opschrijven als bekend gebrek', 'De eis van je lijst halen', 'Niets zeggen']" :goed="1" />
 
 <!--
 CONTROLE 2 (0:08 tot 0:10). Wisbordjes, tegelijk omhoog.
-Goed is B. In vijf minuten haal je herstellen en alle tests opnieuw niet.
+Goed is B: in twee minuten herstel je niet én doe je niet alle tests opnieuw.
 Wie A kiest: een reparatie zonder tests kan iets anders breken. Wie C kiest: dan klopt de lijst met het programma, maar niet met wat je hebt afgesproken. Wie D kiest: ik vind het bij het nakijken, en dan telt het zwaarder.
 Vervolgvraag: "En met een kwartier?" Herstellen, een test erbij, alle tests opnieuw.
 Minder dan 80% goed: slide 3 terug, klik 3.
@@ -122,12 +122,14 @@ Minder dan 80% goed: slide 3 terug, klik 3.
 - Vast? Eerst een ander tweetal, dan ik
 - Klaar? Oefen je demo met de klok
 
+Thuis: geen huiswerk.
+
 <Timer :minuten="12" />
 
 <!--
 PRACTICUM, afronden (0:10 tot 0:22). Werkblad stap 1 tot en met 5. Geen nieuwe uitbreidingen.
-Ik zeg de zes punten: wat (stap 1 tot en met 5), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (om 0:22 ingeleverd; ik teken af en stel regelvragen) en klaar (de demo oefenen, niets meer veranderen).
-Ik teken mijlpaal 4 af bij wie dat nog moet, met een regelvraag aan elk van de twee. Ook wie op mijn lijst nog een regelvraag mist, stel ik nu een regelvraag.
+Ik zeg de zes punten: wat (stap 1 tot en met 5), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een ander tweetal, dan ik), het werk (om 0:22 ingeleverd; ik teken af en stel de laatste regelvragen) en klaar (de demo oefenen, niets meer veranderen).
+Wie mijlpaal 4 nog mist, laat een buurtweetal aftekenen. Ik stel de laatste regelvragen aan wie op mijn lijst nog leeg is of op 0 staat.
 Een eindbalans met overal "goed" zonder test: "Laat me de test van deze eis zien."
 Een lege lijst met bekende gebreken: "Wat gebeurt er als ik hier een letter typ?"
 Om 0:20: "Nog twee minuten. Niets meer veranderen. Inleveren, en je demo voorbereiden."
@@ -165,8 +167,7 @@ clicks: 1
 CONTROLE 3 (0:25 tot 0:27). De vorige slide is uit beeld. Wisbordjes, tegelijk omhoog.
 Goed is D: de kijker moet eerst weten wat het programma doet.
 Wie A kiest, leest code voor aan iemand die nog niet weet waar het over gaat. Wie B of C kiest: dat komt later, bij onderdeel 3 en 4.
-Bij onderdeel 3 loop ik tel_spullen regel voor regel na en noem ik de waarden hardop. De klas noemt daarna de vier onderdelen.
-Vervolgvraag: "Wat typ je bij onderdeel 2?" Wat je hebt voorbereid: de proef van je werkblad.
+Vervolgvraag: "Je hebt nog maar één minuut. Welk onderdeel schrap je, en waarom?" Meer antwoorden zijn goed, als onderdeel 2 blijft.
 Minder dan 80% goed: de vier onderdelen nog een keer, een leerling zegt bij elk waarom.
 -->
 
@@ -205,7 +206,7 @@ TERUGKIJKEN, het EXIT-TICKET (0:42 tot 0:48). Vraag 1 en 4 horen bij doel 1 en 3
 3) Wat deed jij, wat deed je partner.
 4) Noem het moment in deze vier lessen waar je dat hebt geleerd. "Beter plannen" is geen antwoord; "toen de test van Noor ineens 0 gaf" wel.
 Onderaan teken je de verklaring: dit is ons eigen werk, en ik kan elke regel uitleggen.
-Geen huiswerk. Wie niet klaar is, levert het formulier morgen in.
+Geen huiswerk. Wie niet klaar is, levert het formulier de volgende schooldag in.
 -->
 
 ---

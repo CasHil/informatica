@@ -9,7 +9,7 @@ layout: cover
 
 # Klassen en objecten
 
-Een mal voor je gegevens
+Wat hebben alle spelers in een spel gemeen?
 
 <!--
 VOORAF. Les D1.26, alleen vwo. Vorige les: het practicum (D1.25). Volgende les: objecten laten samenwerken (D1.27).
@@ -58,7 +58,7 @@ for speler in spelers:
     print(speler["naam"], speler["levens"])
 ```
 
-Het hele programma staat op je werkblad, bij opdracht 1.
+Doe met je buur opdracht 1a tot en met 1d.
 
 <!--
 ONTDEKKEN (0:03 tot 0:07). Werkblad, opdracht 1, in tweetallen, vier minuten.
@@ -105,6 +105,8 @@ layout: statement
 
 # Eén <Marker>mal</Marker> voor alle spelers, met hun functies erbij
 
+Een mal is een vorm waarmee je steeds hetzelfde maakt, zoals een koekjesvorm.
+
 <!--
 ONTDEKKEN (0:10 tot 0:11). De ontdekking van de klas in één zin: een maker die elke speler gelijk maakt, en de functies die bij een speler horen.
 Python heeft daar een vorm voor. Nu krijgt het een naam: de mal heet een klasse, een ding dat je ermee maakt heet een object.
@@ -118,16 +120,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Maken: de regel voor een object schrijven
-- Schrijven: een methode, en self aanwijzen
-- Voorspellen: de uitvoer met twee objecten
+- Met één regel een object maken
+- Een methode schrijven en self aanwijzen
+- Voorspellen wat twee objecten printen
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na het ontdekken: de klas heeft de maker en de gedeelde parameter dan zelf gevonden.
 Per doel een werkwoord en hoe je het laat zien. Dat zijn de criteria: ik kom er bij de controlemomenten en het exit-ticket op terug.
-Waarom dit ertoe doet: in het practicum had bijna iedereen dingen met eigenschappen en losse functies. In een groter programma raakt dat uit elkaar. Een klasse zet gegevens en functies op één plek. En alles met een punt (append, lower, write) blijkt zo te werken.
+Waarom dit ertoe doet: in het practicum had bijna iedereen dingen met eigenschappen en losse functies. In een groter programma raakt dat uit elkaar. Een klasse zet gegevens en functies op één plek. En append, lower en write blijken methoden te zijn.
 -->
 
 ---
@@ -171,7 +173,7 @@ const paren = [
 
 <!--
 UITLEG stap 1 (0:12 tot 0:15). Eén nieuw idee: een klasse is de maker en de functies onder één naam. Links het programma van de klas, rechts hetzelfde als klasse.
-Voor elke klik: "Welke regels rechts horen hierbij?" De klas voorspelt, dan klik ik en zeg ik de zin (lesplan). Waar de klas op let: welke regels links en rechts hetzelfde doen. Na de laatste klik verklaart een leerling in eigen woorden wat er is veranderd en wat niet.
+Eerst zeg ik: "Links jullie programma, rechts hetzelfde programma als klasse." Voor elke klik vraag ik: "Welke regels rechts horen hierbij?" De klas voorspelt, dan klik ik en lees ik de zin onder de code voor. Bij klik 4 zeg ik erbij: "Eerst de speler en een punt, zoals bij append." Waar de klas op let: welke regels links en rechts hetzelfde doen. Na de laatste klik verklaart een leerling in eigen woorden wat er is veranderd en wat niet.
 Woorden: de mal heet een klasse. Een ding dat je ermee maakt, heet een object. Een eigenschap van een object heet een attribuut.
 Hoe Python dit uitvoert, komt op de volgende slide. Hier alleen: het is hetzelfde, anders opgeschreven.
 Loopt de les uit: klik 3 en 4 doorklikken met "dit komt zo".
@@ -208,12 +210,12 @@ const stappenA = [
 
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:15 tot 0:19). Eén nieuw idee: bij het maken van een object maakt Python een lege kaart en vult __init__ hem via self.
-Ik speel de computer, één klik per denkstap, de zinnen staan in het lesplan. Vaste vraag: "Aan welke kaart hangt self?"
+Ik speel de computer, één klik per denkstap, en lees elke zin onder de code hardop voor. Vaste vraag: "Aan welke kaart hangt self?"
 Klik 3: ik geef één waarde mee en er zijn twee parameters. self vult Python zelf in.
 Voor klik 7: "Wat komt er nu bij?" Eerst voorspellen, dan klikken. Waar de klas op let: aan welke kaart hangt self? Na klik 8 verklaart een leerling waarom daan een eigen kaart krijgt.
 Na klik 6: __init__ geeft niets terug. Python maakt de kaart en geeft hem zelf af.
 Woorden: de kaart is een object, een regel op de kaart een attribuut.
-CONTROLE 1 (wisbordje): "Is Speler een klasse of een object? En noor?" Goed: Speler is een klasse (de mal), noor is een object (een kaart).
+CONTROLE 1 (wisbordje): "Is Speler een klasse of een object? En noor?" Goed: Speler is een klasse (de mal), noor is een object (een kaart). Wie ze omdraait, haalt mal en kaart door elkaar.
 -->
 
 ---
@@ -275,7 +277,8 @@ const stappenB = [
 
 <!--
 UITLEG stap 3 en VOORDOEN, hardop denken (0:21 tot 0:25). Eén nieuw idee: bij een aanroep van een methode wordt het object voor de punt self.
-Vaste vraag bij elke aanroep: "Wie staat er voor de punt?" De klas zegt het voordat ik klik. Waar de klas op let: aan welke kaart hangt self, en welke kaart verandert?
+Voor klik 1: "Schrijf op wat de laatste regel print." Bij klik 7 kijken we na.
+Ik lees elke zin onder de code hardop voor. Vaste vraag bij elke aanroep: "Wie staat er voor de punt?" De klas zegt het voordat ik klik. Waar de klas op let: aan welke kaart hangt self, en welke kaart verandert?
 Klik 4: de haakjes zijn leeg, en toch heeft raak een parameter. Die krijgt het object voor de punt.
 Na klik 7 verklaart een leerling waarom de kaart van daan niet is veranderd.
 Daarna: "Ik typ nu daan.raak(). Aan welke kaart hangt self dan?" Aan die van daan. "En raak(noor)?" Een NameError: de naam raak bestaat alleen in de klasse.
@@ -341,8 +344,9 @@ Schrijf de eerste regel van de uitvoer van 2c op je wisbordje.
 BEGELEIDE INOEFENING en CONTROLE 5 (0:30 tot 0:36). Ik doe, wij doen, jij doet.
 2a schrijf ik op het bord, hardop: "Een methode staat ingesprongen onder class. De eerste parameter is altijd self. Wat moet eruit komen? True of False. return self.levens > 0."
 2b in tweetallen: genees(self, aantal). Eén tweetal leest voor. self vooraan, de eigen parameter erachter. Bij noor.genees(5) geef je alleen de 5 mee.
+Na 2b: "En als ik levens = levens + aantal schrijf, zonder self.?" Een foutmelding: levens is dan een gewoon vakje van de methode, en dat is nog leeg.
 2c alleen. Dan klikken: de eerste regel van de uitvoer op het wisbordje. Goed: 6 2.
-Wie 6 3 schrijft, vergeet dat daan.raak() een andere kaart raakt. Wie 5 2 schrijft, leest genees als een toekenning.
+Wie 6 3 schrijft, vergeet dat daan.raak() een andere kaart raakt. Wie 5 2 schrijft, leest genees als een toekenning. Wie 4 2 schrijft, is de 5 kwijt.
 Minder dan 80% goed: 2c samen op het bord met twee kaarten, zelfstandig werken inkorten.
 -->
 
@@ -351,13 +355,13 @@ Minder dan 80% goed: 2c samen op het bord met twee kaarten, zelfstandig werken i
 # Nu jij: werk verder op het werkblad
 
 - Basisroute: opdracht 3, dan 4a
-- Verdiepingsroute: 4a, 4b, dan 6a tot en met 6d
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Verdiepingsroute: opdracht 6a tot en met 6g
+- Twee minuten alleen, dan je buur, dan ik
+- Klaar? Opdracht 7
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7.
+Thuis basis: 4b tot en met 5. Thuis verdieping: 4, 5, 6h en 6i.
 
 </div>
 
@@ -368,12 +372,12 @@ ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 3 en 5 goed gingen.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Opdracht 3 is op papier, opdracht 4 en 6 op de computer. Wie bij controle 3 of 5 twijfelde, werkt eerst met mij aan opdracht 3. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Veel gezien: self vergeten als eerste parameter, saldo zonder self. ervoor, __init__ met één streepje, een methode die niet is ingesprongen onder class. Mijn vraag: "Van welke rekening is dit saldo?"
-Huiswerk: basisroute 4b tot en met 4d en opdracht 5 (ongeveer 30 minuten), verdiepingsroute 4c, 4d, opdracht 5 en 6e tot en met 6i (ongeveer 35 minuten). Opdracht 5 heeft iedereen nodig voor D1.27.
+Huiswerk: basisroute 4b tot en met 4d en opdracht 5 (ongeveer 30 minuten), verdiepingsroute opdracht 4, opdracht 5, 6h en 6i (ongeveer 35 minuten). Opdracht 5 heeft iedereen nodig voor D1.27.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
 <div class="cols-2">
 <div>

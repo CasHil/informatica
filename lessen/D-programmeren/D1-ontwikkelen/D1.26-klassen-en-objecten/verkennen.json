@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "van-dictionary-naar-klasse",
     "titel": "Van dictionary naar klasse",
-    "intro": "Links staat een programma met een dictionary en losse functies, rechts hetzelfde programma als klasse. Klik op **Volgende** en kijk welke regels links bij welke regels rechts horen.",
+    "intro": "Wat verandert er als je programma een klasse wordt? Links staan losse functies, rechts een klasse. Klik op **Start** en vergelijk de gekleurde regels.",
     "begrippen": [
       {
         "term": "Klasse",
@@ -101,7 +101,7 @@
     "dia": 8,
     "slug": "een-object-maken",
     "titel": "Een object maken met __init__",
-    "intro": "Links staat de code, rechts zie je de kaarten met hun attributen. Klik op **Volgende** en kijk hoe een kaart ontstaat.",
+    "intro": "Wat gebeurt er als je een nieuwe speler maakt? Links staat de code, rechts de kaarten. Klik op **Start** en kijk hoe een kaart ontstaat.",
     "begrippen": [
       {
         "term": "Klasse",
@@ -134,7 +134,7 @@
         "antwoord": "`self` en `naam` verdwijnen, de kaart blijft en krijgt het naamkaartje `noor`."
       },
       {
-        "vraag": "Ga naar stap 7. Voorspel: heeft Daan ook 3 levens?",
+        "vraag": "Ga naar stap 6. Voorspel wat regel 7 doet: heeft Daan straks ook 3 levens?",
         "antwoord": "Een tweede kaart, met een eigen naam (`Daan`) en eigen levens (3). Dezelfde mal geeft elke speler zijn eigen kaart."
       }
     ],
@@ -145,7 +145,7 @@
     "dia": 10,
     "slug": "het-object-voor-de-punt-is-self",
     "titel": "Het object voor de punt is self",
-    "intro": "Links staat de code, rechts de kaarten van twee spelers. Het gele kaartje `self` hangt aan het object waarvoor de methode draait. Klik op **Volgende**.",
+    "intro": "Hoe weet een methode welke speler je bedoelt? Links staat de code, rechts twee spelers. Klik op **Start** en volg het kaartje `self`.",
     "begrippen": [
       {
         "term": "Klasse",
