@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "testen-op-de-grens",
     "titel": "Testen op de grens",
-    "intro": "Volgens de eis geeft `oordeel(cijfer)` `ongeldig` onder 1 of boven 10, `onvoldoende` onder 5,5 en `voldoende` bij 5,5 of hoger. In elke versie zit een fout. Klik op een cijfer op de lijn om het te testen, en zet **Toon de grenzen** aan om de stukken te zien.",
+    "intro": "Met welk cijfer vind je de fout? De eis van `oordeel(cijfer)`: onder 1 of boven 10 is `ongeldig`, vanaf 5,5 `voldoende`, anders `onvoldoende`. Elke versie heeft één fout: klik op een cijfer om te testen.",
     "begrippen": [
       {
         "term": "Grens",
@@ -36,7 +36,7 @@
     "dia": 9,
     "slug": "een-testtabel-opbouwen",
     "titel": "Een testtabel opbouwen",
-    "intro": "Links staat de eis van een functie die bij een leeftijd de groep geeft. Rechts komt de testtabel; de code staat er niet bij, want wat je verwacht haal je uit de eis. Klik op **Volgende** en kijk welke rijen er komen.",
+    "intro": "Hoe test je een functie zonder de code te zien? Je ziet de eis van een functie die bij een leeftijd de groep geeft. Klik op **Start**, daarna op **Volgende**, en kijk welke testrijen er komen.",
     "begrippen": [
       {
         "term": "Gewoon geval, randgeval en ongeldig",

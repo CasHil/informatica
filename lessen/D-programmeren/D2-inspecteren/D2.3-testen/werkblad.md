@@ -2,13 +2,7 @@
 
 Naam: ............................................  Klas: ..............
 
-> **Zo kies je testgevallen.** Een **testgeval** is één invoer met de uitkomst die je verwacht. Je kiest drie soorten:
->
-> - **gewoon**: een waarde midden in een stuk;
-> - **rand**: een waarde op een grens, en de waarde er vlak naast aan de andere kant;
-> - **ongeldig**: een waarde die volgens de eis niet mag.
->
-> De kolom **verwacht** vul je in uit de eis, voordat je het programma uitvoert.
+**Dit leer je.** Je kiest slimme voorbeelden om te controleren of je programma doet wat het moet doen.
 
 ## Ontdekken: waar zit de fout?
 
@@ -37,6 +31,14 @@ De eis voor de functie `oordeel(cijfer)`:
 
 ## Opdracht 1: maak samen een testtabel
 
+> **Zo kies je testgevallen.** Een **testgeval** is één invoer met de uitkomst die je verwacht. Je kiest drie soorten:
+>
+> - **gewoon**: een waarde midden in een stuk;
+> - **rand**: een waarde op een grens, en de waarde er vlak naast aan de andere kant;
+> - **ongeldig**: een waarde die volgens de eis niet mag.
+>
+> De kolom **verwacht** vul je in uit de eis, voordat je het programma uitvoert.
+
 Dezelfde eis als hierboven. Er zijn twee nieuwe versies van `oordeel`, elk met een andere fout. Maak een testtabel waarmee je ze allebei vangt. Vul alleen invoer en verwacht in. Je docent doet rij 1 voor en test daarna versie B en C met jouw invoer.
 
 | | soort | invoer | verwacht | gekregen (versie B) | gekregen (versie C) |
@@ -59,11 +61,11 @@ De getallenlijn helpt. De functie rekent met halve punten, dus naast 5,5 ligt 5.
  ongeldig: alles onder de 1 en alles boven de 10
 ```
 
-**a.** Welke rij van jouw tabel vangt de fout van versie B?
+**a.** Welke rij van jouw tabel vangt de fout van versie B? Rij ........
 
-**b.** Welke rij vangt de fout van versie C?
+**b.** Welke rij vangt de fout van versie C? Rij ........
 
-**c.** Bij twee van de randen is de buitenste waarde ook een ongeldige invoer. Welke twee waarden zijn dat in jouw tabel?
+**c.** Twee van je randwaarden zijn ook ongeldige invoer. Welke twee? ........ en ........
 
 ## Opdracht 2: test de verzendkosten
 
@@ -73,7 +75,7 @@ De eis voor de functie `verzendkosten(bedrag)`:
 - onder de 20 euro kost verzenden 4 euro: de functie geeft `4`;
 - een bedrag van 0 euro of lager is ongeldig: de functie geeft `-1`.
 
-**a.** Bij welke twee bedragen slaat de uitkomst om?
+**a.** Bij welke twee bedragen slaat de uitkomst om? ........ en ........
 
 **b.** Vul in de testtabel invoer en verwacht in. Kijk nog niet naar de code bij c.
 
@@ -100,9 +102,9 @@ def verzendkosten(bedrag):
 
 **d.** Welke rij klopt niet? ........
 
-**e.** Welke regel van de functie is fout? Schrijf op hoe hij moet zijn.
+**e.** Welke regel van de functie is fout? Schrijf op hoe hij moet zijn: ........................
 
-**f.** Noor heeft alleen getest met 50, 8 en −5. Had zij de fout gevonden? Leg uit.
+**f.** Noor heeft alleen getest met 50, 8 en −5. Had zij de fout gevonden? Leg uit in één zin.
 
 ## Opdracht 3: schrijf tests als code
 
@@ -116,7 +118,9 @@ assert verzendkosten(-5) == -1
 print("Alle tests geslaagd")
 ```
 
-**a.** Voorspel wat er gebeurt als je het programma uitvoert. Op welke regel stopt het? En komt `Alle tests geslaagd` op het scherm?
+**a.** Voorspel wat er gebeurt als je het programma uitvoert.
+
+Het stopt op regel ........ Komt `Alle tests geslaagd` op het scherm? ja / nee
 
 **b.** Typ op de computer de functie en de tests over en voer uit. Klopt je voorspelling? Herstel daarna de functie en voer opnieuw uit.
 
@@ -214,3 +218,19 @@ print("Alle tests geslaagd")
 **c.** Herstel de test met `round`. Schrijf de nieuwe regel op.
 
 **d.** Neem een functie met `return` uit je eigen programma van het practicum. Schrijf de eis op in één zin. Maak een testtabel met minstens één gewoon geval, twee randgevallen en één ongeldige invoer, en schrijf ze als `assert`. Vind je een fout?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Waar op de getallenlijn gaat het ene oordeel over in het andere?
+- **Opdracht 1, hint 2.** Bij 5,5 test je 5,5 en 5. Zoek zo ook een paar bij 10 en bij 1.
+- **Opdracht 2, hint 1.** Lees de eis. Bij welk bedrag verandert wat verzenden kost?
+- **Opdracht 2, hint 2.** De eerste grens ligt bij 20. Test 20 en een bedrag er vlak onder.
+- **Opdracht 3, hint 1.** Reken bij elke `assert` eerst uit wat de functie teruggeeft. Gebruik de code.
+- **Opdracht 3, hint 2.** `verzendkosten(50)` geeft 0, dus regel 8 gaat goed. Doe nu regel 9.
+- **Opdracht 4, hint 1.** Welk cijfer telt volgens de eis niet mee? Streep het eerst door.
+- **Opdracht 4, hint 2.** Bij rij 1 blijven 6 en 8 over. Tel ze op en deel door 2.
+- **Opdracht 5, hint 1.** Staan er in de tekst alleen cijfers? Een punt, een min en een spatie zijn geen cijfers.
+- **Opdracht 5, hint 2.** Bij d: vraag eerst één keer de leeftijd. Zet daarna een `while` met `== -1`.
+- **Opdracht 6, hint 1.** Print de uitkomst van de functie en vergelijk die met wat er in de test staat.
