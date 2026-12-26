@@ -12,7 +12,7 @@ layout: cover
 Hoeveel regels verander je voor één wens?
 
 <!--
-VOORAF. Les D2.5. Vorige les: andermans code aanpassen (D2.4). Volgende les: elkaars code beoordelen (D2.6).
+VOORAF. Les D2.5. Vorige les: de code van iemand anders aanpassen (D2.4). Volgende les: elkaars code beoordelen (D2.6).
 Klaarleggen: wisbordjes en stiften, werkblad D2.5 (één per leerling), briefjes voor het exit-ticket.
 Het bestand zwembad2.py staat klaar op de plek waar de leerlingen bestanden ophalen. Bij binnenkomst: computer aan, zwembad2.py openen, scherm omlaag.
 -->
