@@ -1,6 +1,8 @@
-# Werkblad P.8: Bouwronde 3, verwerken wat de demo opleverde
+# Werkblad P.8: Eindproject 8: feedback verwerken
 
 Naam: ............................................  Klas: ..............  Groep: ............................................
+
+**Dit leer je.** Je maakt van opmerkingen kleine taken, kiest wat in de tijd past en bouwt ze.
 
 Leg de feedbacklijst van de vorige les (de demo) ernaast. Opdracht 1, 2 en 4 doe je met je groep, opdracht 3 alleen.
 
@@ -8,7 +10,7 @@ Leg de feedbacklijst van de vorige les (de demo) ernaast. Opdracht 1, 2 en 4 doe
 
 > **Zo ziet een taak eruit.** Een taak begint met een werkwoord, heeft één eigenaar, een schatting van hoogstens 12 minuten en een **klaar-als** dat een ander kan zien. Niet: "Het menu verbeteren." Wel: "Zet 'gekocht' in het menu. Klaar als het menu 'levering (gekocht)' toont."
 
-Maak van elke opmerking die jullie in de vorige les kozen een taak. Is een taak meer dan 12 minuten, knip hem dan in twee.
+Verdeel de opmerkingen: ieder schrijft één taak. Maak van elke opmerking die jullie in de vorige les kozen een taak. Is een taak meer dan 12 minuten, knip hem dan in twee.
 
 | Nr op de feedbacklijst | Taak (begin met een werkwoord) | Klaar als | Eigenaar | Schatting (minuten) | Keer 1,5 (zie opdracht 2) |
 | --- | --- | --- | --- | --- | --- |
@@ -28,7 +30,7 @@ Vast? Begin met "Ik ga …", "Klaar als …" of "Ik schat … minuten".
 
 Aantal leden: ........  Capaciteit: ........ keer 20 = ........ bouwminuten
 
-**b.** Tel de taken (keer 1,5) op, in volgorde van belang. Stop als je over de capaciteit gaat.
+**b.** Tel de taken (keer 1,5) op, de belangrijkste eerst. Een taak past als er daarna nog minstens 5 minuten over zijn.
 
 | Taak | Keer 1,5 | Opgeteld | Past? |
 | --- | --- | --- | --- |
@@ -39,6 +41,8 @@ Aantal leden: ........  Capaciteit: ........ keer 20 = ........ bouwminuten
 | | | | |
 
 **c.** Hoeveel reserve houden jullie over? ........ minuten (minstens 5)
+
+Tel ook per persoon: niemand krijgt meer dan 20 minuten. Lukt dat niet? Knip een taak of laat er één liggen.
 
 **d.** (vwo) Welke taak moet af zijn voordat een andere kan beginnen? Schrijf de volgorde op.
 
@@ -82,9 +86,17 @@ Schrijf voor het eerste gebrek één zin voor de gebruiker: "We bouwen … niet,
 
 ............................................................................................................
 
-## Opdracht 5: schrijf het voor de gebruiker (extra)
+## Opdracht 5: klopt de optelsom wel? (extra)
 
-Schrijf zo'n zin voor de gebruiker ook voor de andere gebreken uit opdracht 4. Begin niet aan nieuwe functies: het plan is vol.
+Begin niet aan nieuwe functies: het plan is vol.
+
+**a.** Schrijf zo'n zin voor de gebruiker ook voor de andere gebreken uit opdracht 4.
+
+............................................................................................................
+
+............................................................................................................
+
+**b.** Eva, Tim en Mo hebben elk 20 minuten. Hun taken kosten (keer 1,5) 15, 15, 9 en 12 minuten. Samen is dat 51, dus het past volgens de som. Verdeel de taken, met één eigenaar per taak. Lukt dat? Wat zou jij veranderen, en speelt dit ook in jullie plan?
 
 ............................................................................................................
 
@@ -92,10 +104,22 @@ Schrijf zo'n zin voor de gebruiker ook voor de andere gebreken uit opdracht 4. B
 
 ## Huiswerk
 
-1. Maak je taken af en sluit ze af in vier stappen (havo ongeveer 15 minuten, vwo ongeveer 25 minuten). Vwo: vul bij opdracht 3 de echte duur van elke taak in.
+1. Maak je taken af en sluit ze af in vier stappen (havo ongeveer 15 minuten, vwo ongeveer 25 minuten). Vwo: vul bij opdracht 3 de echte duur van elke taak in. Geen computer thuis? Doe dit op school, vóór de volgende les.
 2. Werk de eisenlijst en de functiekaarten bij (ongeveer 5 minuten):
    - een opmerking die een nieuwe eis is, komt erbij;
    - een eis die je bouwde, krijgt een vinkje;
    - wat je liet liggen, komt bij "nu niet", met een reden;
    - een functiekaart die door een taak veranderde, pas je aan.
 3. Vul je logboek in: wat deed ik, wat deden de anderen, welke hulp of bron heb ik gebruikt?
+4. Vraag nu al twee testers voor P.10, liefst je echte gebruiker.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat moet er anders zijn op het scherm als deze opmerking is opgelost? Dat is je klaar-als.
+- **Opdracht 1, hint 2.** Begin met de taak die de hoofdtaak blokkeert. Kies eerst het werkwoord: toon, maak, vang af.
+- **Opdracht 2, hint 1.** Keer 1,5 is de schatting plus de helft. Bij 8 minuten tel je er 4 bij.
+- **Opdracht 2, hint 2.** Zet in de kolom Opgeteld steeds het vorige totaal plus deze taak.
+- **Opdracht 4, hint 1.** Wat merkt de gebruiker ervan dat dit er niet is? Wat kan die nu wel doen?
+- **Opdracht 5, hint 1.** Als iemand twee taken krijgt, welke twee zijn dan samen het kleinst?
