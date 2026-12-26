@@ -43,7 +43,7 @@ Vaste woorden: het **geheugen** (tijdelijk) tegenover de **schijf** (blijvend), 
 
 Het langste stuk uitleg achter elkaar is 8 minuten (slide 7 en 8), met een voorspelling op het wisbordje erin.
 
-> **Loopt de les uit?** Klik op slide 8 de derde naam (klik 8 tot en met 10) vlot door en doe 1b klassikaal. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt 2a tot en met 2c, vwo 3a. Sla slide 11 en het exit-ticket nooit over: wie `"w"` en `"a"` niet kent, wist thuis zijn eigen bestand.
+> **Loopt de les uit?** Klik op slide 8 de derde naam (klik 8 tot en met 10) vlot door en doe 1b klassikaal. Is dat niet genoeg, kort dan het zelfstandig werken in tot zes minuten: havo maakt 2a tot en met 2c, vwo 5a en 5b. Sla slide 11 en het exit-ticket nooit over: wie `"w"` en `"a"` niet kent, wist thuis zijn eigen bestand.
 
 ## Voorkennis activeren
 
@@ -55,6 +55,8 @@ Het langste stuk uitleg achter elkaar is 8 minuten (slide 7 en 8), met een voors
 - D (een foutmelding): twijfelt aan `for` over een lijst.
 
 Vraag daarna: "Waar staan Sam, Noor en Daan terwijl het programma loopt?" In het geheugen, in het vakje `namen`. Die vraag heb je op slide 3 nodig.
+
+Daarna mondeling, uit S.2: "Waarom moest het stappenplan voor de robot zo precies zijn?" Een computer doet wat er staat, niet wat je bedoelt.
 
 ## Uitleg in kleine stappen
 
@@ -117,17 +119,10 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 2 | 8 | Hoeveel tekens telt `"Sam\n"`? | 4 | 2 | Schrijf S, a, m en `\n` in vier vakjes op het bord |
 | 3 | 9 | `kleuren.txt` in een lijst lezen: wat print `len(kleuren), kleuren[1]`? | A (3 groen) | 2 | Speel het na op het bord, met een lijst die elke ronde groeit |
 | 4 | 11 | In `open("gasten.txt", "a")`: is `"gasten.txt"` de modus, ja of nee? | Nee | 3 | Wijs bestandsnaam en modus apart aan op slide 11 |
-| 5 | 12 | Met `"a"` achter rood: `write("groen")` en `write("blauw\n")`. Wat staat er in het bestand? | A (rood, groenblauw) | 3 | Slide 10, klik 3 tot en met 6; schrijf de tekens op het bord |
+| 5 | 12 | Met `"a"` achter `"rood\n"`: `write("groen")` en `write("blauw\n")`. Wat staat er in het bestand? | A (rood, groenblauw) | 3 | Slide 10, klik 3 tot en met 6; schrijf de tekens op het bord |
 | 6 | 13 | Werkblad 1c: wat staat er in het bestand? | brood, thee | 2 en 3 | Doe 1c samen op het bord |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, Ja: de leerling ziet het verschil niet tussen tijdelijk geheugen en een blijvend bestand op de schijf.
-- Moment 2, 3: de leerling telt `\n` niet mee als teken. 5: de leerling telt `\` en `n` als twee tekens.
-- Moment 3, B (3 rood): telt vanaf 1. C (1 groen): denkt dat het hele bestand één element wordt. D (een foutmelding): denkt dat de lijst na het blok van `with` weg is; alleen het bestand gaat dicht.
-- Moment 4, Ja: de leerling verwart de bestandsnaam met de modus (`"w"` of `"a"`).
-- Moment 5, B (drie regels): denkt dat `write` zelf een regeleinde zet. C (alleen groenblauw): verwart `"a"` met `"w"`. D (alles op één regel): vergeet dat er achter rood al `\n` stond.
-- Moment 6, zeven regels: denkt dat `"w"` erachter schrijft. Brood en melk: telt vanaf 1. `broodthee`: ziet de `+ "\n"` niet.
+Wat een fout antwoord betekent, staat in de notities.
 
 **Slide 13, 6 minuten: werkblad opdracht 1.** Op papier.
 
@@ -141,21 +136,25 @@ Wat een fout antwoord betekent:
 
 Zeg vooraf: "Bewaar je programma eerst in je eigen map. Het tekstbestand komt in dezelfde map."
 
-Havo maakt opdracht 2, 3a en 3b; vwo opdracht 3a, 3b en 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
+Havo maakt opdracht 2a tot en met 2c en 3a; vwo 5a tot en met 5c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | De boodschappenlijst (op papier) | samen | samen |
-| 2 | vastzetting | Een bestand maken, bekijken, `"w"` en `"a"` uitproberen | in de les | overslaan |
-| 3a en 3b | vastzetting | Het gastenboek testen en aanpassen zodat het onthoudt | in de les | in de les |
-| 3c en 3d | verdieping | Nummers erbij, geen dubbele namen | huiswerk | overslaan |
+| 2a tot 2c | vastzetting | Een bestand maken, `"w"` en `"a"` uitproberen | in de les | overslaan |
+| 2d en 2e | vastzetting | Het regeleinde weghalen en het bestand lezen | huiswerk | overslaan |
+| 3a | vastzetting | Het gastenboek aanpassen zodat het onthoudt | in de les | overslaan |
+| 3b en 3c | verdieping | De modus uitleggen, nummers erbij | huiswerk | overslaan |
+| 3d | verdieping | Geen dubbele namen | extra | overslaan |
 | 4 | vastzetting | Vijf vragen over een bestand (op papier) | huiswerk | huiswerk |
 | 5a tot 5c | verdieping | Een highscore lezen en schrijven | overslaan | in de les |
 | 5d en 5e | verdieping | Waarom `str()`, en waarom `"w"` | overslaan | huiswerk |
 | 6 | verdieping | Een tabel inlezen als lijst van dictionaries | overslaan | huiswerk |
 | 7 | synthese | Een boodschappenlijst met een menu | extra | extra |
 
-Huiswerk havo is 3c, 3d en 4, ongeveer 25 minuten; vwo 4, 5d, 5e en 6, ongeveer 30 minuten. Wie thuis geen computer heeft, maakt opdracht 4 en schrijft de andere programma's op papier. Wie bij moment 5 of 6 fout had, maakt eerst met jou havo 2a of vwo 3a. Loop ook eerst langs wie bij het exit-ticket van D1.17 (een lijst van dictionaries) de lus fout had. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad.
+Wat van de route niet af is, komt bij het huiswerk.
+
+Huiswerk havo is 2d, 2e, 3b, 3c en 4, ongeveer 25 minuten; vwo 4, 5d, 5e en 6, ongeveer 30 minuten. Wie thuis geen computer heeft, maakt opdracht 4 en schrijft de andere programma's op papier. Wie bij moment 5 of 6 fout had, maakt eerst met jou havo 2a of vwo 3a. Loop ook eerst langs wie bij het exit-ticket van D1.17 (een lijst van dictionaries) de lus fout had. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad.
 
 Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 5). Wat je vaak ziet:
 
@@ -201,6 +200,7 @@ Na de les: vraag 1 goed … %. Vraag 2: `["kat", "hond"]` … %, met regeleinde 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Deel het werkblad pas uit bij slide 13.
 - Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes.
 - Een computer met Python (bijvoorbeeld Thonny) per leerling voor opdracht 2, 3, 5, 6 en 7. Opdracht 1 en 4 zijn op papier.
 - Een teksteditor om een `.txt`-bestand te openen en te maken (Kladblok, Teksteditor of Thonny), geen Word.

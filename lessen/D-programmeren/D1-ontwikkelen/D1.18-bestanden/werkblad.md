@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je laat een programma gegevens bewaren, zodat ze er de volgende keer nog zijn.
 
-> **Zo werkt een bestand.** Wat in variabelen staat, is weg als het programma stopt. Een bestand op de schijf van de computer blijft. Aan het eind van elke regel in een bestand staat een regeleinde: `\n`. Dat is één teken.
+> **Zo werkt een bestand.** Wat in variabelen staat, is weg als het programma stopt. Een bestand op de schijf van de computer blijft. Een regel in een bestand eindigt met een regeleinde: `\n`. Dat is één teken. Alleen achter de laatste regel kan het ontbreken.
 
 ```python
 # schrijven
@@ -128,7 +128,7 @@ Pas het programma aan zodat het gastenboek alle namen onthoudt, en voer het drie
 
 **b.** Schrijf op welke modus je nodig had, en waarom.
 
-**c.** Zet voor elke gast een nummer en print aan het eind hoeveel gasten er zijn. Gebruik een vakje dat elke ronde 1 groter wordt.
+**c.** Print vóór elke naam een nummer, en print aan het eind hoeveel gasten er zijn. In het bestand verandert niets. Gebruik een vakje dat elke ronde 1 groter wordt.
 
 ```text
 1 Sam
@@ -195,13 +195,13 @@ print("De highscore is", highscore)
 
 **c.** Breid het programma van a uit. Het vraagt om je score. Is die hoger dan de highscore, dan print het `Nieuw record!` en schrijft het de nieuwe highscore in het bestand. Test met een paar scores.
 
-**d.** Vervang in je programma van c alles tussen de haakjes van `write` door alleen `score` en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand?
+**d.** Vervang in je programma van c alles tussen de haakjes van `write` door alleen `score` en haal een nieuw record. Welke foutmelding krijg je? Wat staat er daarna in het bestand? Herstel je programma daarna, en voer het programma van b nog een keer uit.
 
 **e.** Waarom gebruik je hier `"w"` en niet `"a"`?
 
 ## Opdracht 6: een tabel in een tekstbestand (vwo)
 
-Doe dit op de computer. Maak met een teksteditor het bestand `cijfers.txt` met deze vier regels. Druk ook na de laatste regel op Enter.
+Doe dit op de computer. Maak met een teksteditor het bestand `cijfers.txt` met deze vier regels. Druk ook na de laatste regel op Enter. Bewaar het in dezelfde map als je programma.
 
 ```text
 Sam;4A;6.5

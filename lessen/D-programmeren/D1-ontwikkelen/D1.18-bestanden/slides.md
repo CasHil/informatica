@@ -13,6 +13,7 @@ Wat weet een programma nog na het afsluiten?
 
 <!--
 VOORAF. Les D1.18. Vorige les: een lijst van dictionaries (D1.17). Volgende les: een groot programma opdelen (D1.19).
+Deel het werkblad pas uit bij slide 13.
 Klaarleggen: wisbordjes en stiften, werkblad D1.18 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny).
 Vooraf testen: bewaar een programma in een map, laat het een bestand schrijven en kijk of het tekstbestand in dezelfde map verschijnt. Zie Materiaal in het lesplan.
 -->
@@ -30,7 +31,7 @@ for naam in namen:
     print(naam)
 ```
 
-<Keuze :opties="['Sam, Noor, Daan: drie regels', 'Sam, Noor: twee regels', 'Alleen Daan', 'Een foutmelding']" :goed="0" />
+<Keuze :opties="['Sam, Noor en Daan', 'Sam en Noor', 'Alleen Daan', 'Een foutmelding']" :goed="0" />
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit D1.13 en D1.14: append zet een element achteraan, en de lus pakt elke ronde het volgende element.
@@ -96,6 +97,7 @@ ONTDEKKEN (0:07 tot 0:09). Tweetallen, één minuut, op het wisbordje: "Wat moet
 Ik zeg het woord bestand nog niet. Ik loop rond en luister. Veel leerlingen schrijven "opslaan". Ik vraag door: "Waar dan? Wat staat daar precies?"
 Twee tweetallen lezen voor. Dan klik 1 en 2: de twee helften. Opschrijven voordat het stopt, teruglezen bij de start.
 Vergelijk met jezelf: wat je alleen onthoudt, kun je kwijtraken. Wat je in je agenda schrijft, staat er morgen nog.
+Na klik 2 vraag ik, en ik laat de vraag open: "En de allereerste keer dat het spel start? Wat leest het dan terug?"
 -->
 
 ---
@@ -204,7 +206,7 @@ Dan de verklaring: print zet zelf ook een Enter achter wat hij print. Eén uit h
 Klik 3: strip is een methode van tekst, net als lower en upper uit D1.15. Hij verandert regel niet, maar geeft een nieuwe tekst terug. Ik vraag de klas: "Waarom staat er naam = voor?" Omdat je de nieuwe tekst anders kwijt bent.
 Klik 5 tot en met 10: de klas zegt bij elke klik wat er in het vakje komt. Dit gaat vlot.
 Dit patroon gebruik je bijna altijd bij lezen: regel.strip().
-CONTROLE 2 (wisbordje): "Hoeveel tekens telt \"Sam\\n\"?" Goed: 4 (S, a, m en het regeleinde \n als één teken).
+CONTROLE 2 (wisbordje): "Hoeveel tekens telt \"Sam\\n\"?" Goed: 4 (S, a, m en het regeleinde \n als één teken). Wie 3 zegt, telt \n niet mee. Wie 5 zegt, telt \ en n als twee tekens.
 -->
 
 ---
@@ -307,12 +309,12 @@ clicks: 1
 ---
 
 <script setup>
-const klein = t => `<span style="font-size: 24px">${t}</span>`
+const klein = t => `<span style="font-size: 22px">${t}</span>`
 </script>
 
 # Wat staat er daarna in het bestand?
 
-In `kleuren.txt` staat één regel: rood.
+In `kleuren.txt` staat één regel: `"rood\n"`.
 
 ```python
 with open("kleuren.txt", "a", encoding="utf-8") as bestand:
@@ -320,7 +322,7 @@ with open("kleuren.txt", "a", encoding="utf-8") as bestand:
     bestand.write("blauw\n")
 ```
 
-<Keuze :opties="[klein('Twee regels: rood, groenblauw'), klein('Drie regels: rood, groen, blauw'), klein('Eén regel: groenblauw'), klein('Eén regel: roodgroenblauw')]" :goed="0" />
+<Keuze :opties="[klein('2 regels: rood, groenblauw'), klein('3 regels: rood, groen, blauw'), klein('1 regel: groenblauw'), klein('1 regel: roodgroenblauw')]" :goed="0" />
 
 <!--
 CONTROLE 5 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog. Doel 3.
@@ -361,12 +363,12 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord, met de lijst al
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3a en 3b
-- Vwo: opdracht 3a, 3b, 5a tot 5c
+- Havo: opdracht 2a tot en met 2c, dan 3a
+- Vwo: opdracht 5a tot en met 5c
 - Eerste twee minuten alleen, zonder hulp
 - Vast? Lees een hint, vraag je buur
 
-Thuis havo: 3c, 3d en 4. Thuis vwo: 4, 5d, 5e en 6. Klaar? Opdracht 7.
+Thuis havo: 2d, 2e, 3b, 3c en 4. Thuis vwo: 4, 5d, 5e en 6. Klaar? Opdracht 7.
 
 <Timer :minuten="10" />
 
@@ -378,7 +380,8 @@ Dit gaat vaak mis: het programma niet bewaard (het tekstbestand staat dan ergens
 Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat huiswerk is, doe je thuis.
 Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 2a of 3a. Ik vraag bij het rondlopen "Wat is je volgende stap?" of "Hoe controleer je dat?".
 De hints staan op het werkblad. Helpt een hint en je buur niet, dan kom ik.
-Huiswerk havo, ongeveer 25 minuten: 3c, 3d en 4, en wat nog niet af is. Huiswerk vwo, ongeveer 30 minuten: 4, 5d, 5e en 6.
+Huiswerk havo, ongeveer 25 minuten: 2d, 2e, 3b, 3c en 4. Opdracht 3d is voor havo extra. Vwo slaat opdracht 3 over.
+Wat van de route niet af is, komt bij het huiswerk. Huiswerk vwo, ongeveer 30 minuten: 4, 5d, 5e en 6.
 -->
 
 ---
@@ -407,10 +410,10 @@ Na de les noteer ik per antwoord het percentage. Wie drie dieren opschrijft, haa
 layout: end
 ---
 
-# Je programma's worden groter. Hoe houd je overzicht?
+# Hoe houd je overzicht in een groot programma?
 
 Volgende les: een groot programma opdelen
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.19. Je kunt nu gegevens bewaren in lijsten en dictionaries, en ze in een bestand zetten. Daarmee kun je grotere programma's maken. Volgende les: hoe je een groot probleem in stukken verdeelt.
+AFSLUITING (0:49), terwijl je de briefjes ophaalt. Vooruitblik op D1.19. Je kunt nu gegevens bewaren in lijsten en dictionaries, en ze in een bestand zetten. Daarmee kun je grotere programma's maken. Volgende les: hoe je een groot probleem in stukken verdeelt.
 -->
