@@ -12,7 +12,7 @@ layout: cover
 Mag jij in de achtbaan?
 
 <!--
-VOORAF. Les D1.5. Vorige les: rekenen en expressies (D1.4). Volgende les: elif, and, or en not (D1.6).
+VOORAF. Les D1.5. Vorige les: rekenen in Python (D1.4). Volgende les: elif, and, or en not (D1.6).
 Klaarleggen: wisbordjes en stiften, werkblad D1.5 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 -->
 
