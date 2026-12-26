@@ -200,4 +200,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 5, hint 3.** Bij f: neem twee namen na elkaar uit `route`. Wie maakt de eerste sprong al?
 - **Opdracht 6, hint 1.** Begin met de lagen die bij naam op elkaar lijken.
 - **Opdracht 7, hint 1.** Wat staat er verder op een pakketje, behalve het adres?
-- **Opdracht 7, hint 2.** De router ziet het pakketje ook al op de heenweg. Wat kan hij dan onthouden?
+- **Opdracht 7, hint 2.** Volg een pakketje naar de server en het antwoord terug. Op welke momenten heeft de router het in handen?

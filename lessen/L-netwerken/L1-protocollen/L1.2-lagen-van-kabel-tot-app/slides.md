@@ -180,6 +180,7 @@ Klik 4: "Verbinding leest zijn kop. Die zegt: dit komt van router-aanbieder, voo
 Klik 5: "Verbinding haalt zijn kop weg. Nu leest internet: Aan is mijn adres. Goed."
 Klik 6: "Internet haalt zijn kop weg. Nu transport: poort 80. Dat is het webprogramma. Dat is nieuw, zo meteen."
 Klik 7: "Transport haalt zijn kop weg. Alleen het bericht blijft over, voor het webprogramma."
+In dit model blijft de kop internet gelijk. Thuis verandert je router het adres van de afzender; dat komt in opdracht 7.
 Ik zeg erbij dat wat bij Sam is ingepakt, aan de overkant van buiten naar binnen wordt uitgepakt. Elke laag praat met dezelfde laag aan de andere kant.
 -->
 
