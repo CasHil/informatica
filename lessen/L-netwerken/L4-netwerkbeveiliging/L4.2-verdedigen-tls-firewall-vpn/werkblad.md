@@ -20,7 +20,7 @@ Vul de tabel in. Rij a doet je docent voor. Rij b en c doe je met je buur.
 
 **d.** Doe deze alleen. Een tussenman zit op de wifi. Zet een kruisje bij elke maatregel die tegen hem helpt:
 
-- [ ] TLS met certificaat
+- [ ] het slotje (TLS) met certificaat
 - [ ] een VPN naar school
 - [ ] een firewall op de server
 - [ ] alleen je eigen netwerk gebruiken
@@ -50,7 +50,9 @@ De firewall van de school heeft deze regels, van boven naar beneden:
 
 **c.** Wat gebeurt er als de laatste regel (blokkeren, elk, elk) ergens anders staat?
 
-Bovenaan: ........................................ Weggelaten: ........................................
+Bovenaan: ........................................
+
+Weggelaten, zonder de regel van b: welke regel past dan nog op een pakketje voor poort 25? ........................................
 
 **d.** Het pakketje van 192.0.2.50 op poort 443 komt binnen, ook al is de afzender een aanvaller. Leg uit waarom de firewall hem niet tegenhoudt.
 
@@ -62,7 +64,7 @@ Alle apparaten in het netwerk 10.0.0.0/24 mogen beheren, niet alleen 10.0.0.5.
 
 **f.** Welke adressen vallen onder 10.0.0.0/24? ........................................
 
-**g.** Wordt een pakketje van 10.0.1.5 op poort 22 toegelaten? Bij /24: ........ Bij /22: ........
+**g.** Wordt een pakketje van 10.0.1.5 op poort 22 toegelaten bij /24? ........ (vwo) En bij /22? ........
 
 ## Opdracht 3: lees wat het slotje belooft
 
@@ -80,7 +82,7 @@ Sam krijgt een sms met een link naar `https://inlog-bank-sam.example`. Hij ziet 
 
 ..............................................................................
 
-**d.** Een tussenman wil zich op de wifi uitgeven voor `bank-van-sam.example` en stuurt Sam via een vals DNS-antwoord (een DNS-antwoord met het verkeerde adres bij de naam) naar zijn eigen adres. Leg uit waarom het certificaat dan wel helpt.
+**d.** Een tussenman op de wifi doet alsof hij `bank-van-sam.example` is. Met een vals DNS-antwoord (het verkeerde adres bij de naam) stuurt hij Sam naar zijn eigen adres. Leg uit waarom het certificaat dan helpt.
 
 ..............................................................................
 
@@ -142,7 +144,7 @@ print(beslis({"van": "10.0.0.6", "poort": 22}, regels))
 
 **g.** Voeg een regel toe die poort 25 voor iedereen toelaat. Leg uit waar je hem zet.
 
-## Opdracht 6: leg uit waarom een certificaat helpt (vwo, extra)
+## Opdracht 6: leg uit waarom een certificaat helpt (vwo, thuis)
 
 Een certificaat zegt: "deze publieke sleutel hoort bij de naam `bank-van-sam.example`", en is ondertekend door een instantie die jouw browser vertrouwt (de browser kent de publieke sleutels van die instanties).
 

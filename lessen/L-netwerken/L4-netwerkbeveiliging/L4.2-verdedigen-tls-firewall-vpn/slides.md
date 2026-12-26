@@ -145,12 +145,12 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 7, pakketje 3, en laat
 clicks: 4
 ---
 
-# Wat zegt het slotje in je browser?
+# Wat zegt het slotje (TLS) in je browser?
 
 <SlotBeeld />
 
 <!--
-UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: het slotje (TLS) is drie beloften, met een grens. De klas voorspelt eerst: "Wat betekent het slotje?" Ik zeg waarop de klas let: welke belofte hoort bij welke aanval uit L4.1. Na klik 4 verklaart een leerling wat het slotje van een nepsite wel en niet zegt.
+UITLEG stap 2 (0:17 tot 0:21). De echte bank is bank-van-sam.example. Het andere adres is nep. Eén nieuw idee: het slotje (TLS) is drie beloften, met een grens. De klas voorspelt eerst: "Wat betekent het slotje?" Ik zeg waarop de klas let: welke belofte hoort bij welke aanval uit L4.1. Na klik 4 verklaart een leerling wat het slotje van een nepsite wel en niet zegt.
 Klik 1: versleuteld. Dat kennen jullie uit E2.2 (HTTPS). Tegen lezen (L4.1).
 Klik 2: onveranderd. TLS stuurt bij elk stukje een controlegetal mee. Het lijkt op de hash uit E2.3, maar je kunt het alleen maken met een geheime sleutel die jouw browser en de server samen hebben. De tussenman heeft die niet, dus een verandering valt op. Tegen veranderen.
 Klik 3: de naam klopt. Denk aan L2.2: een naam wordt via DNS een adres. Het certificaat hoort bij de naam, niet bij het adres. Wordt je naar een ander adres gestuurd, dan moet dat adres toch een certificaat op de naam laten zien. De server laat een certificaat zien: een bewijs dat een sleutel bij deze naam hoort, ondertekend door een instantie die jouw browser vertrouwt. Een tussenman kan zichzelf bank noemen, maar krijgt geen certificaat op de naam van de bank. Tegen vervalsen.
@@ -256,7 +256,7 @@ clicks: 1
 
 # Welke maatregel helpt niet tegen een tussenman op de wifi?
 
-<Keuze :opties="['TLS met certificaat', 'Een VPN naar school', 'Een firewall op de server', 'Alleen eigen netwerken gebruiken']" :goed="2" />
+<Keuze :opties="['Het slotje (TLS) met certificaat', 'Een VPN naar school', 'Een firewall op de server', 'Alleen eigen netwerken gebruiken']" :goed="2" />
 
 <!--
 BEGELEIDE INOEFENING (0:31 tot 0:36), CONTROLE 5. Werkblad opdracht 1: ik doe 1a hardop met mijn vier vragen. Wij doen 1b en 1c in tweetallen ("Poort 22 staat in de kop transport. Wat leest de firewall, en wat niet?"). Jij doet 1d alleen; 1d is deze wisbordvraag.
@@ -289,14 +289,14 @@ Huiswerk: havo opdracht 2e tot en met 2g en 4 (ongeveer 6 minuten); vwo opdracht
 
 # Wat neem je mee uit deze les?
 
-1. Schrijf de regel: iedereen mag de beveiligde site zien. Welke regel komt als laatste?
+1. Alleen 10.0.0.5 mag bureaublad op afstand (poort 3389). Schrijf de regel. Welke komt als laatste?
 2. Noem drie dingen die het slotje belooft.
 3. Wat verandert er door een VPN, en wat niet?
 4. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-1. Doel 1: bijvoorbeeld "toelaten, Van elk, poort 443", met een laatste regel "blokkeren, elk".
+1. Doel 1: "toelaten, Van 10.0.0.5, poort 3389", met als laatste "blokkeren, elk, elk".
 2. Doel 2: versleuteld, onveranderd, naam klopt. Bonus: en wat het niet zegt.
 3. Doel 3: wie meekijkt verschuift van wifi naar VPN-aanbieder; een VPN maakt een site niet veiliger.
 Na de les noteer ik per antwoord het percentage. Is bij een vraag minder dan 80% goed, dan neem ik aan het begin van L4.3 een minuut voor de vier vragen van slide 13 en dat antwoord.

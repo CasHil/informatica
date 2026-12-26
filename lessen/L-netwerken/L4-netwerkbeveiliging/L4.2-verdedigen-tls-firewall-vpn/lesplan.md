@@ -127,7 +127,7 @@ Vraag bij opdracht 2 "Hoe controleer je dat?" en bij 3 "Wat is je volgende stap?
 
 **Slide 16, 4 minuten.** Vier vragen op een briefje met naam:
 
-1. Schrijf de regel: iedereen mag de beveiligde site zien. Welke regel komt als laatste? (doel 1; goed: toelaten, elk, 443, en als laatste blokkeren, elk, elk)
+1. Schrijf de regel: alleen 10.0.0.5 mag bureaublad op afstand gebruiken (poort 3389). Welke regel komt als laatste? (doel 1; goed: toelaten, Van 10.0.0.5, poort 3389, en als laatste blokkeren, elk, elk)
 2. Noem drie dingen die het slotje belooft. (doel 2; goed: versleuteld, niet veranderd, de naam klopt)
 3. Wat verandert er door een VPN, en wat niet? (doel 3; goed: wie meekijkt, verschuift naar de VPN-aanbieder; een site wordt er niet veiliger van)
 4. Wat snap je nog niet helemaal?

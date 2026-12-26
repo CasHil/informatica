@@ -4,11 +4,11 @@
 
 | | Eigenschap | Maatregel | Wat dekt het | Wat niet |
 | --- | --- | --- | --- | --- |
-| a (T1) | Vertrouwelijkheid | TLS (slotje), eventueel VPN | De inhoud is versleuteld | De site zelf, malware op je eigen laptop; je ziet nog welke sites je bezoekt (zonder VPN) |
+| a (T1) | Vertrouwelijkheid | TLS (slotje), eventueel VPN | De inhoud is versleuteld | De site zelf, malware op je eigen laptop; de wifi ziet nog welke sites je bezoekt (zonder VPN) |
 | b (T1) | Integriteit | TLS met certificaat | Een veranderd pakketje wordt gemerkt; de tussenman kan zich niet voor de bank uitgeven | Een nepsite met een eigen slotje; je moet de naam zelf nakijken |
-| c (T2) | Beschikbaarheid en vertrouwelijkheid (een vreemde in de server) | Firewall: poort 22 alleen toelaten voor het adres van de beheerder | Vreemde adressen komen er niet in | Een beheerder met een gelekt wachtwoord (E2.3: tweede stap); een aanvaller die het adres van de beheerder gebruikt |
+| c (T2) | Vertrouwelijkheid en integriteit (een vreemde kan lezen en veranderen) | Firewall: poort 22 alleen toelaten voor het adres van de beheerder | Vreemde adressen komen er niet in | Een beheerder met een gelekt wachtwoord (E2.3: tweede stap); een aanvaller die het adres van de beheerder gebruikt |
 
-**d.** (T2) Helpen: TLS met certificaat, een VPN naar school, alleen je eigen netwerk gebruiken. Helpt niet: een firewall op de server. De tussenman zit onderweg, de firewall staat bij de server en ziet alleen wat daar aankomt. Controle 5 (slide 14) is deze vraag: antwoord C.
+**d.** (T2) Helpen: het slotje (TLS) met certificaat, een VPN naar school, alleen je eigen netwerk gebruiken. Helpt niet: een firewall op de server. De tussenman zit onderweg, de firewall staat bij de server en ziet alleen wat daar aankomt. Controle 5 (slide 14) is deze vraag: antwoord C.
 
 ## Opdracht 2
 
@@ -27,7 +27,7 @@ Veelgemaakte fout: 10.0.0.6 (een collega van de beheerder) laten toelaten omdat 
 
 **b.** (T1) "toelaten, Van elk, poort 25", op een plek boven regel 3 (bijvoorbeeld als nieuwe regel 3). Staat hij onder "blokkeren, elk, elk", dan komt hij nooit aan de beurt: de eerste regel die past, wint.
 
-**c.** (T2) Bovenaan: alles wordt geblokkeerd, ook het web, dus niets werkt meer. Ontbreekt hij: een pakketje waar geen regel bij past, wordt niet geblokkeerd door een regel; wat er dan gebeurt, hangt van de firewall af, en er zijn firewalls die dan toelaten. Daarom schrijf je hem altijd onderaan.
+**c.** (T2) Bovenaan: alles wordt geblokkeerd, ook het web, dus niets werkt meer. Weggelaten: geen enkele. Wat er dan gebeurt, hangt af van de firewall; sommige laten het door. Daarom schrijf je de laatste regel altijd op.
 
 **d.** (I) De firewall leest alleen de koppen: Van (kop internet) en poort (kop transport). Poort 443 is toegestaan voor iedereen, en de inhoud is versleuteld, dus hij kan niet zien wat erin zit. Een aanvaller die zich aan de regels houdt, komt erdoor. Dit is de grens van de firewall.
 
@@ -102,7 +102,7 @@ def beslis(pakket, regels):
 
 ## Exit-ticket
 
-1. (T1) Doel 1. Bijvoorbeeld "toelaten, Van elk, poort 443", met als laatste regel "blokkeren, Van elk, elke poort". Veelgemaakte fouten: de blokkeerregel bovenaan zetten (dan wordt alles geblokkeerd), of geen laatste regel schrijven.
+1. (T1) Doel 1. "toelaten, Van 10.0.0.5, poort 3389", met als laatste regel "blokkeren, Van elk, elke poort". Veelgemaakte fouten: de blokkeerregel bovenaan zetten (dan wordt alles geblokkeerd), of geen laatste regel schrijven.
 2. (R) Doel 2. Versleuteld, niet veranderd en de naam klopt. Bonus: het slotje zegt niet dat de site te vertrouwen is. Veelgemaakte fouten: "de site is veilig" of "er zit geen virus op".
 3. (T1) Doel 3. Wie meekijkt verschuift van de wifi naar de VPN-aanbieder; een VPN maakt een site niet veiliger en je niet anoniem. Veelgemaakte fouten: "dan ziet niemand meer wat ik doe" of "dan ben ik beschermd tegen virussen".
 4. Eigen antwoord, geen label. Gebruik deze antwoorden voor het begin van L4.3.
