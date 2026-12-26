@@ -298,8 +298,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | L1.1 | [Protocollen: afspraken tussen computers](lessen/L-netwerken/L1-protocollen/L1.1-afspraken-om-te-kunnen-praten/lesplan.md) | hv |
 | L1.2 | [Netwerklagen: van kabel tot app](lessen/L-netwerken/L1-protocollen/L1.2-lagen-van-kabel-tot-app/lesplan.md) | hv |
 | L1.3 | [Wat als een pakketje zoekraakt?](lessen/L-netwerken/L1-protocollen/L1.3-betrouwbaar-over-een-onbetrouwbaar-net/lesplan.md) | hv |
-| L1.4 | [Wat gebeurt er als het druk wordt?](lessen/L-netwerken/L1-protocollen/L1.4-druk-op-het-net/lesplan.md) | hv |
-| L2.1 | [Adressen en routes](lessen/L-netwerken/L2-adressering/L2.1-adressen-en-routes/lesplan.md) | hv |
+| L1.4 | [Drukte op het netwerk](lessen/L-netwerken/L1-protocollen/L1.4-druk-op-het-net/lesplan.md) | hv |
+| L2.1 | [IP-adressen en routes](lessen/L-netwerken/L2-adressering/L2.1-adressen-en-routes/lesplan.md) | hv |
 | L2.2 | [Namen zoeken: DNS](lessen/L-netwerken/L2-adressering/L2.2-namen-zoeken-dns/lesplan.md) | hv |
 | L3.1 | [Client-server, peer-to-peer en de cloud](lessen/L-netwerken/L3-architecturen/L3.1-client-server-peer-to-peer-cloud/lesplan.md) | hv |
 | L4.1 | [Afluisteren, vervalsen en platleggen](lessen/L-netwerken/L4-netwerkbeveiliging/L4.1-afluisteren-vervalsen-platleggen/lesplan.md) | hv |

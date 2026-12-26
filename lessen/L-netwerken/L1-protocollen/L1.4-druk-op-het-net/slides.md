@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L1.4 Wat gebeurt er als het druk wordt?"
+title: "L1.4 Drukte op het netwerk"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
 ---
 
-# Het wordt druk
+# Drukte op het netwerk
 
-Wat een router doet met te veel pakketjes
+Wat doet een router als er te veel binnenkomt?
 
 <!--
-Les L1.4. Vorige les: L1.3 Betrouwbaar over een onbetrouwbaar net. Volgende les: L2.1 Adressen en routes.
+Les L1.4. Vorige les: L1.3 Wat als een pakketje zoekraakt?. Volgende les: L2.1 IP-adressen en routes.
 Klaarleggen: wisbordjes en stiften, werkblad L1.4 (één per leerling), exit-tickets.
 Uit L1.3 gebruik ik bevestiging, time-out en opnieuw sturen; uit L1.1 dat een protocol een afspraak is over formaat en volgorde. Het woord "venster" komt niet voor: ik zeg "hoeveel pakketjes de afzender per ronde stuurt".
 -->
@@ -23,13 +23,13 @@ clicks: 1
 
 # De time-out is om. Wat doet de zender?
 
-De zender wacht op de bevestiging van stuk 4. Schrijf de letter op je wisbordje.
+De zender wacht op de bevestiging van stuk 4.
 
 <Keuze :opties="['Alle stukken opnieuw sturen', 'Stuk 4 opnieuw sturen', 'Stoppen met sturen', 'Blijven wachten']" :goed="1" />
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit L1.3 (bevestiging, time-out, opnieuw sturen). Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog, daarna klik ik.
-Goed: B. De zender weet niet welk stuk kwijt is, dus hij stuurt alleen wat onbevestigd is.
+Goed: B. De zender weet alleen dat stuk 4 niet bevestigd is. Of het stuk kwijt is of de bevestiging, weet hij niet. Hij stuurt dus stuk 4 opnieuw.
 Wie A kiest, denkt dat verlies het hele bericht ongeldig maakt.
 Wie C kiest, vindt een gat niet erg: een foto met een gat is kapot, het stuk is wel nodig.
 Wie D kiest, ziet de time-out niet als het moment om iets te doen.
@@ -46,10 +46,10 @@ clicks: 1
 
 # Drie afzenders, één router die er twee doorgeeft
 
-Elke afzender stuurt per tik één pakketje. De rij heeft zes plekken.
+Elk stuurt per tik één pakketje. De rij heeft zes plekken. Hoe vol is de rij na zes tikken?
 
 <!--
-ONTDEKKEN (0:03 tot 0:06). Ik teken router en rij op het bord: links drie pijlen erin, rechts twee eruit. Een tik is een heel klein tijdstapje (in dit model denken we aan ongeveer 10 milliseconden).
+ONTDEKKEN (0:03 tot 0:05). Ik teken router en rij op het bord: links drie pijlen erin, rechts twee eruit. Een tik is een heel klein tijdstapje (in dit model denken we aan ongeveer 10 milliseconden).
 Regel van het model, hardop: "Eerst komen de pakketjes binnen. Wat niet in de rij past, valt weg. Daarna stuurt de router er twee door."
 Opdracht in tweetallen, 2 minuten, op het wisbordje: "Hoeveel pakketjes staan er na 6 tikken in de rij? Gaat er iets verloren? Wanneer?"
 Ik verklap niets. Ik loop rond en noteer twee voorspellingen die verschillen: die vergelijk ik straks met de uitkomst.
@@ -64,7 +64,7 @@ clicks: 8
 <Wachtrij :aankomsten="[3, 3, 3, 3, 3, 3, 3, 3]" :snelheid="2" :buffer="6" />
 
 <!--
-ONTDEKKEN (0:06 tot 0:10). Eén klik is één tik. Ik zeg niets voordat de klas het zelf ziet. Bij elke klik vraag ik eerst: "Wat is de rij na deze tik?"
+ONTDEKKEN (0:05 tot 0:08). Eén klik is één tik. Ik zeg niets voordat de klas het zelf ziet. Bij elke klik vraag ik eerst: "Wat is de rij na deze tik?"
 Klik 1 tot 3: de rij groeit, er gaat nog niets verloren. Vóór klik 4 vraag ik: "Past het nog?" (rij 3 plus 3 is 6: precies vol). Vóór klik 5: "Nu komen er 3 bij en er is plek voor 2." Het gele blokje is het pakketje dat wegvalt.
 Na klik 8: "Wat merk je als je zelf op dit netwerk zit?" (trager, soms kwijt). De klas let op wanneer de rij vol is en wat er dan gebeurt. Een leerling verklaart in eigen woorden wat er gebeurde. Ik vergelijk het met de voorspellingen van de tweetallen.
 Vraagt iemand "wat als er maar twee afzenders zijn?", dan zeg ik dat de rij leeg blijft en er niets gebeurt. Dat komt terug in opdracht 2.
@@ -79,7 +79,7 @@ build: words
 # Een volle rij kost <Marker>tijd</Marker> en <Marker>pakketjes</Marker>
 
 <!--
-ONTDEKKEN (0:10). De ontdekking in één zin, net door een leerling gezegd. Nu de namen:
+ONTDEKKEN (0:08 tot 0:10). De ontdekking in één zin, net door een leerling gezegd. Nu de namen:
 de rij heet wachtrij, het wachten heet vertraging, het weggevallen pakketje heet verlies, en het aantal dat de router per tik kan doorgeven heet capaciteit.
 Echte routers hebben veel grotere rijen en veel hogere snelheden, maar dezelfde regel: te veel aanbod, dan wachten en verlies.
 Wie ping kent: ping meet de tijd heen en terug. Die hangt onder andere af van de afstand. Is het druk, dan komt er wachten in rijen bij. Dat extra wachten is vertraging.
@@ -94,9 +94,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitrekenen: de rij tik voor tik
-- Uitleggen: waarom opnieuw sturen niet helpt
-- Voorspellen: wat afzenders de volgende ronde sturen
+- Tik voor tik een rij uitrekenen
+- Uitleggen wat opnieuw sturen met drukte doet
+- Voorspellen wat zenders daarna sturen
 
 </Stagger>
 
@@ -112,11 +112,15 @@ clicks: 4
 
 # Hoe lang wacht pakketje 5 in de rij?
 
-Er staan vier pakketjes in de rij. De router stuurt er twee per tik door.
+Er staan vier pakketjes in de rij. Pakketje 5 sluit achteraan. De router stuurt er twee per tik door.
 
 <Keuze :opties="['0 tikken', '1 tik', '2 tikken', '4 tikken']" :goed="2" />
 
+<div class="mt-5">
+
 <Wachtrij :aankomsten="[1, 0, 0]" :snelheid="2" :buffer="6" :begin="4" :tabel="false" :at="2" />
+
+</div>
 
 <!--
 UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: wachttijd is het aantal pakketjes vóór je, gedeeld door wat de router per tik doorgeeft.
@@ -207,6 +211,8 @@ clicks: 1
 
 </Stagger>
 
+Voorspel: Sam begint met 2, Noor met 8. Samen past 12. Wie stuurt na tien rondes het meest?
+
 <!--
 UITLEG stap 4 (0:26 tot 0:28). Eén nieuw idee: afzenders passen zelf hun tempo aan, met één simpele regel. Echte netwerkverbindingen doen iets wat hierop lijkt; de regel hier is een vereenvoudigd model. Hoe merkt een afzender verlies? Aan een bevestiging die uitblijft (L1.3). Dit is ook een protocol in de zin van L1.1: een afspraak tussen afzenders, zonder dat ze met elkaar praten. Het idee zit in hoe TCP (L1.2, L1.3) afremt; echt TCP heeft meer fasen, maar die laat ik hier achterwege.
 Voorspelling voor de volgende slide, in tweetallen: "Sam begint met 2, Noor met 8, samen mag er 12 per ronde door. Wie van de twee zit na tien rondes het hoogst?" Ze schrijven het op en we kijken zo.
@@ -254,13 +260,13 @@ Opdracht 1. Router: 3 per tik, rij van 5 plekken.
 
 Binnen per tik: `5  5  5  2  2  2`
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Hoeveel pakketjes zijn er in totaal weggevallen? Schrijf het getal op je wisbordje.
 
 </div>
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Antwoord: 4 (twee in tik 2 en twee in tik 3).
 
@@ -276,39 +282,35 @@ Heeft minder dan 80% het goed, dan doe ik opdracht 1c klassikaal.
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk op het werkblad
 
-- Havo: 2, 3, 4
-- Vwo: 2, 4, 5
-- De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Havo: 2a tot en met 2d, 3, 4
+- Vwo: 2a tot en met 2d, 4, 5a-c
+- Eerst twee minuten alleen
+- Vast? Hint, buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Lastig? Begin met 1c. Klaar? Opdracht 5 of 6. Ik kijk mee.
-
-</div>
+Lastig? Begin met 1c. Klaar? Havo: 7. Vwo: 2e tot en met 2g. Thuis havo: 6. Thuis vwo: 2e tot en met 2g, 5d en 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:47). Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, dan doe ik opdracht 1c klassikaal en kort ik de tijd in tot 8 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5 of 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 7, vwo 2e tot en met 2g).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1c. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer.
-Havo: opdracht 2a tot en met 2d, 3 en 4. Vwo: opdracht 2a tot en met 2d, 4 en 5a tot en met 5c; opdracht 2e tot en met 2g en 5d zijn huiswerk. Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig.
+Havo: opdracht 2a tot en met 2d, 3 en 4. Vwo: opdracht 2a tot en met 2d, 4 en 5a tot en met 5c; opdracht 2e tot en met 2g en 5d zijn huiswerk. Opdracht 6 (Python) is huiswerk, daar is een computer voor nodig. Zonder computer doe je thuis 6a en 6e op papier. Opdracht 7 is extra, voor wie meer wil.
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
-1. Een router stuurt 2 per tik door en 4 komen er binnen. De rij is leeg. Wat is de rij na tik 1, en wat is de wachttijd?
+1. In een lege rij van 6 plekken komen 6 pakketjes. De router stuurt 2 per tik. Hoe lang is de rij na tik 1? Hoe lang wacht het laatste pakketje?
 2. Waarom lost opnieuw sturen van verloren pakketjes een volle rij niet op?
-3. Noor stuurt 8 en het gaat goed. Wat stuurt Noor de volgende ronde? En als er iets wegvalt?
+3. Noor stuurt 8 en alles past. Wat stuurt Noor de volgende ronde? En als er iets wegvalt?
 
 <!--
 EXIT-TICKET (0:47 tot 0:50). Op een briefje, naam erop, inleveren bij de deur.
-Antwoorden: 1. De rij is 2 (4 binnen, 2 verstuurd) en de wachttijd is 1 tik (doel 1). 2. Het opnieuw sturen telt mee als extra aanbod: er komt meer binnen dan eruit gaat, dus de rij blijft vol (doel 2). 3. Bij succes 9, bij verlies 4 (doel 3).
+Antwoorden: 1. De rij is 4 (6 binnen, 2 verstuurd) en de wachttijd is 2 tikken (doel 1). 2. Het opnieuw sturen telt mee als extra aanbod: er komt meer binnen dan eruit gaat, dus de rij blijft vol (doel 2). 3. Bij succes 9, bij verlies 4 (doel 3).
 Na de les noteer ik per vraag het percentage goed. Heeft minder dan 80% vraag 2 goed, dan begin ik L2.1 met één minuut over de volle rij en het opnieuw sturen.
 -->
 
