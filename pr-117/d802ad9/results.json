@@ -1,0 +1,1621 @@
+{
+  "version": 3,
+  "sha": "d802ad905bb840cd61cae9327562f22ddf893606",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-117.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D1.13 opens with what the student learns",
+      "path": "/les/D1.13/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je leert veel waarden onder één naam bewaren en er precies één opvragen.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je leert veel waarden onder één naam bewaren en er precies één opvragen.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Veel waarden onder één naam"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dertig cijfers, en je wilt er één zien. Hoe?"
+        }
+      ],
+      "path": "/dia/D1.13/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Veel waarden onder één naam"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dertig cijfers, en je wilt er één zien. Hoe?"
+        }
+      ],
+      "path": "/dia/D1.13/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Veel waarden onder één naam"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dertig cijfers, en je wilt er één zien. Hoe?"
+        }
+      ],
+      "path": "/dia/D1.13/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Veel waarden onder één naam"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dertig cijfers, en je wilt er één zien. Hoe?"
+        }
+      ],
+      "path": "/dia/D1.13/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "Lijsten: veel waarden in één variabele"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "Lijsten: veel waarden in één variabele"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        }
+      ],
+      "path": "/les/D1.12/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        }
+      ],
+      "path": "/les/D1.12/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        }
+      ],
+      "path": "/les/D1.12/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        }
+      ],
+      "path": "/les/D1.12/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        }
+      ],
+      "path": "/les/D1.12/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        }
+      ],
+      "path": "/les/D1.12/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.13: Lijsten, veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.13: Lijsten: veel waarden in één variabele"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "j. (I) De som loopt van 2 tot en met 12, dus er zijn elf tellers en de index is som - 2."
+        },
+        {
+          "kind": "added",
+          "text": "import random"
+        },
+        {
+          "kind": "added",
+          "text": "tellers = [0] * 11"
+        },
+        {
+          "kind": "added",
+          "text": "for i in range(6000):"
+        },
+        {
+          "kind": "added",
+          "text": "som = random.randint(1, 6) + random.randint(1, 6)"
+        },
+        {
+          "kind": "added",
+          "text": "tellers[som - 2] = tellers[som - 2] + 1"
+        },
+        {
+          "kind": "added",
+          "text": "print(tellers)"
+        },
+        {
+          "kind": "added",
+          "text": "De som 7 valt het vaakst. Je kunt 7 op zes manieren gooien (1+6, 2+5, 3+4, 4+3, 5+2, 6+1), en 2 maar op één manier. [0] * 11 mag ook als elf nullen zijn uitgeschreven."
+        }
+      ],
+      "path": "/les/D1.13/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D1.13: Lijsten, veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D1.13: Lijsten: veel waarden in één variabele"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "j. (I) De som loopt van 2 tot en met 12, dus er zijn elf tellers en de index is som - 2."
+        },
+        {
+          "kind": "added",
+          "text": "import random"
+        },
+        {
+          "kind": "added",
+          "text": "tellers = [0] * 11"
+        },
+        {
+          "kind": "added",
+          "text": "for i in range(6000):"
+        },
+        {
+          "kind": "added",
+          "text": "som = random.randint(1, 6) + random.randint(1, 6)"
+        },
+        {
+          "kind": "added",
+          "text": "tellers[som - 2] = tellers[som - 2] + 1"
+        },
+        {
+          "kind": "added",
+          "text": "print(tellers)"
+        },
+        {
+          "kind": "added",
+          "text": "De som 7 valt het vaakst. Je kunt 7 op zes manieren gooien (1+6, 2+5, 3+4, 4+3, 5+2, 6+1), en 2 maar op één manier. [0] * 11 mag ook als elf nullen zijn uitgeschreven."
+        }
+      ],
+      "path": "/les/D1.13/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.12 Wat een functie wel en niet kan zien (scope)"
+        },
+        {
+          "kind": "added",
+          "text": "D1.12 Scope: welke variabelen een functie kan zien"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's. Per leerling een werkblad, een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Naamstokjes, één per leerling."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna mondeling, uit S.2: \"Een vakje op het raster van de robot heette bijvoorbeeld C3. Waarom wijst zo'n naam precies één vakje aan?\" Een letter en een nummer samen. Zeg: \"In D1.8 zei ik: computers tellen vanaf 0, bij lijsten komt dat goed uit. Vandaag zie je waarom.\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna mondeling, uit S.2 (het stappenplan voor de robot): \"Een vakje op het raster van de robot heette bijvoorbeeld C3. Waarom wijst zo'n naam precies één vakje aan?\" Een letter en een nummer samen. Zeg: \"In D1.8 zei ik: computers tellen vanaf 0, bij lijsten komt dat goed uit. Vandaag zie je waarom.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Regel Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 \"Rechte haken: een lijst. Eén naam, cijfers, en een rij van vijf vakjes. Onder elk vakje zet ik hoeveel stappen het van het begin af ligt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 2 \"cijfers[0]: nul stappen opzij, ik blijf bij het begin. Daar zit 7. Daarom begint de index bij 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 3 \"cijfers[3]: drie stappen opzij. Daar zit 6. Let op: dat is het vierde element.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 4 \"Een gewoon vakje plek, met 1 erin.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 5 \"Tussen de haken staat een som. Die reken ik eerst uit: 1 plus 1 is 2. Twee stappen opzij: 8. De index mag een variabele of een som zijn. Dat wilden jullie net.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Regel Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 \"Dezelfde lijst: vijf vakjes.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 2 \"len is het Engelse length. De computer telt de vakjes: 5.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 3 \"De index van het laatste vakje is niet 5. De indexen lopen van 0 tot en met 4: altijd één minder dan de lengte.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 4 \"Vier stappen opzij: het laatste vakje, met 9. Dit werkt bij elke lijst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 5 \"cijfers[5]: vijf stappen opzij, en daar is geen vakje. Python stopt met IndexError: list index out of range. Kijk dan naar twee dingen: hoe lang is de lijst, en welke index vroeg ik?\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A (hond): telt vanaf 1. Dit moet deze vraag vangen. D: de 2 gelezen als een aantal."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1b, ja: de leerling ziet de nummers in de namen als een lijst. Moment 1c, ja: de leerling haalt de lijst en een element door elkaar."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, B (8): de lengte gebruikt als laatste index. C (9): één erbij in plaats van eraf."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, B ([4, 8, 3]): de toekenning overgeslagen. C: een toekenning voegt volgens de leerling een vakje toe. D: append zet het element vooraan."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, [6, 2, 3, 4]: het vakje van append al meegeteld; de lengte wordt eerst bepaald. [1, 2, 3, 3]: regel 3 overgeslagen. [4, 2, 3, 3]: bij rij[2] het element met index 1 gepakt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 4 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 3 is op papier, opdracht 4 op de computer, opdracht 6 eerst op papier en dan op de computer."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 3 en 4a tot en met 4c, vwo opdracht 4a tot en met 4c en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 3 is op papier, opdracht 4 op de computer, opdracht 6 eerst op papier en dan op de computer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4d verdieping De gebruiker kiest zelf het aantal huiswerk als het niet af is huiswerk als het niet af is"
+        },
+        {
+          "kind": "added",
+          "text": "4d verdieping De gebruiker kiest zelf het aantal huiswerk huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6a tot f verdieping Twee namen, één lijst overslaan in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "6g en h verdieping Een functie verandert een lijst overslaan huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "7a tot g synthese Turven met een lijst: zestig worpen huiswerk huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "7h en i verdieping Een dobbelsteen met acht kanten overslaan huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk havo: opdracht 5a tot en met 5d en 7a tot en met 7g, ongeveer 25 minuten op de computer. Huiswerk vwo: opdracht 5, 6g, 6h en 7, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij."
+        },
+        {
+          "kind": "added",
+          "text": "6a tot f verdieping Twee namen, één lijst overslaan in de les, e en f thuis als het niet af is"
+        },
+        {
+          "kind": "added",
+          "text": "6g en h verdieping Een functie verandert een lijst overslaan in de les, anders huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "7a tot g synthese Turven met een lijst: zestig worpen huiswerk extra"
+        },
+        {
+          "kind": "added",
+          "text": "7h en i verdieping Een dobbelsteen met acht kanten overslaan extra"
+        },
+        {
+          "kind": "added",
+          "text": "Dit moet in de les af. Havo: opdracht 3 en 4a. Vwo: opdracht 4a tot en met 4c en 6a tot en met 6d."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo: opdracht 4d, 5a tot en met 5d en 7a tot en met 7g, ongeveer 30 minuten op de computer. Huiswerk vwo: opdracht 4d, 5 en de rest van 6, ongeveer 25 minuten. Wat van de eigen route niet af is, komt erbij. Opdracht 7j is extra. Zonder computer thuis schrijft de leerling de programma's op papier en test ze de volgende les."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: slaat opdracht 3 over en onderzoekt in opdracht 6 wat er gebeurt als twee namen naar dezelfde lijst wijzen, met in 6g en 6h de link naar D1.12: een functie kan de inhoud van een lijst die ze meekrijgt wel veranderen. Thuis ook 5e tot en met 5g (waarom geeft nummer 0 geen fout?) en 7h en 7i."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: slaat opdracht 3 over en onderzoekt in opdracht 6 wat er gebeurt als twee namen naar dezelfde lijst wijzen, met in 6g en 6h de link naar D1.12: een functie kan de inhoud van een lijst die ze meekrijgt wel veranderen. Thuis ook 5e tot en met 5g (waarom geeft nummer 0 geen fout?). Opdracht 7 is extra."
+        }
+      ],
+      "path": "/les/D1.13/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.12 Wat een functie wel en niet kan zien (scope)"
+        },
+        {
+          "kind": "added",
+          "text": "D1.12 Scope: welke variabelen een functie kan zien"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's. Per leerling een werkblad, een wisbordje, een stift en een briefje voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Naamstokjes, één per leerling."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna mondeling, uit S.2: \"Een vakje op het raster van de robot heette bijvoorbeeld C3. Waarom wijst zo'n naam precies één vakje aan?\" Een letter en een nummer samen. Zeg: \"In D1.8 zei ik: computers tellen vanaf 0, bij lijsten komt dat goed uit. Vandaag zie je waarom.\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna mondeling, uit S.2 (het stappenplan voor de robot): \"Een vakje op het raster van de robot heette bijvoorbeeld C3. Waarom wijst zo'n naam precies één vakje aan?\" Een letter en een nummer samen. Zeg: \"In D1.8 zei ik: computers tellen vanaf 0, bij lijsten komt dat goed uit. Vandaag zie je waarom.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Regel Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 \"Rechte haken: een lijst. Eén naam, cijfers, en een rij van vijf vakjes. Onder elk vakje zet ik hoeveel stappen het van het begin af ligt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 2 \"cijfers[0]: nul stappen opzij, ik blijf bij het begin. Daar zit 7. Daarom begint de index bij 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 3 \"cijfers[3]: drie stappen opzij. Daar zit 6. Let op: dat is het vierde element.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 4 \"Een gewoon vakje plek, met 1 erin.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 5 \"Tussen de haken staat een som. Die reken ik eerst uit: 1 plus 1 is 2. Twee stappen opzij: 8. De index mag een variabele of een som zijn. Dat wilden jullie net.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Regel Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 \"Dezelfde lijst: vijf vakjes.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 2 \"len is het Engelse length. De computer telt de vakjes: 5.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 3 \"De index van het laatste vakje is niet 5. De indexen lopen van 0 tot en met 4: altijd één minder dan de lengte.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 4 \"Vier stappen opzij: het laatste vakje, met 9. Dit werkt bij elke lijst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 5 \"cijfers[5]: vijf stappen opzij, en daar is geen vakje. Python stopt met IndexError: list index out of range. Kijk dan naar twee dingen: hoe lang is de lijst, en welke index vroeg ik?\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een fout antwoord betekent:"
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A (hond): telt vanaf 1. Dit moet deze vraag vangen. D: de 2 gelezen als een aantal."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1b, ja: de leerling ziet de nummers in de namen als een lijst. Moment 1c, ja: de leerling haalt de lijst en een element door elkaar."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 2, B (8): de lengte gebruikt als laatste index. C (9): één erbij in plaats van eraf."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 3, B ([4, 8, 3]): de toekenning overgeslagen. C: een toekenning voegt volgens de leerling een vakje toe. D: append zet het element vooraan."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, [6, 2, 3, 4]: het vakje van append al meegeteld; de lengte wordt eerst bepaald. [1, 2, 3, 3]: regel 3 overgeslagen. [4, 2, 3, 3]: bij rij[2] het element met index 1 gepakt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 3 en 4, vwo opdracht 4 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 3 is op papier, opdracht 4 op de computer, opdracht 6 eerst op papier en dan op de computer."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 3 en 4a tot en met 4c, vwo opdracht 4a tot en met 4c en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 3 is op papier, opdracht 4 op de computer, opdracht 6 eerst op papier en dan op de computer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4d verdieping De gebruiker kiest zelf het aantal huiswerk als het niet af is huiswerk als het niet af is"
+        },
+        {
+          "kind": "added",
+          "text": "4d verdieping De gebruiker kiest zelf het aantal huiswerk huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6a tot f verdieping Twee namen, één lijst overslaan in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "6g en h verdieping Een functie verandert een lijst overslaan huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "7a tot g synthese Turven met een lijst: zestig worpen huiswerk huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "7h en i verdieping Een dobbelsteen met acht kanten overslaan huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk havo: opdracht 5a tot en met 5d en 7a tot en met 7g, ongeveer 25 minuten op de computer. Huiswerk vwo: opdracht 5, 6g, 6h en 7, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij."
+        },
+        {
+          "kind": "added",
+          "text": "6a tot f verdieping Twee namen, één lijst overslaan in de les, e en f thuis als het niet af is"
+        },
+        {
+          "kind": "added",
+          "text": "6g en h verdieping Een functie verandert een lijst overslaan in de les, anders huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "7a tot g synthese Turven met een lijst: zestig worpen huiswerk extra"
+        },
+        {
+          "kind": "added",
+          "text": "7h en i verdieping Een dobbelsteen met acht kanten overslaan extra"
+        },
+        {
+          "kind": "added",
+          "text": "Dit moet in de les af. Havo: opdracht 3 en 4a. Vwo: opdracht 4a tot en met 4c en 6a tot en met 6d."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk havo: opdracht 4d, 5a tot en met 5d en 7a tot en met 7g, ongeveer 30 minuten op de computer. Huiswerk vwo: opdracht 4d, 5 en de rest van 6, ongeveer 25 minuten. Wat van de eigen route niet af is, komt erbij. Opdracht 7j is extra. Zonder computer thuis schrijft de leerling de programma's op papier en test ze de volgende les."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: slaat opdracht 3 over en onderzoekt in opdracht 6 wat er gebeurt als twee namen naar dezelfde lijst wijzen, met in 6g en 6h de link naar D1.12: een functie kan de inhoud van een lijst die ze meekrijgt wel veranderen. Thuis ook 5e tot en met 5g (waarom geeft nummer 0 geen fout?) en 7h en 7i."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: slaat opdracht 3 over en onderzoekt in opdracht 6 wat er gebeurt als twee namen naar dezelfde lijst wijzen, met in 6g en 6h de link naar D1.12: een functie kan de inhoud van een lijst die ze meekrijgt wel veranderen. Thuis ook 5e tot en met 5g (waarom geeft nummer 0 geen fout?). Opdracht 7 is extra."
+        }
+      ],
+      "path": "/les/D1.13/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 11,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad D1.13: Lijsten, veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D1.13: Lijsten: veel waarden in één variabele"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je leert veel waarden onder één naam bewaren en er precies één opvragen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Maak het programma af met wat je al kent. Bij nummer 1 print het cijfer1, bij nummer 2 cijfer2, enzovoort. Schrijf de eerste twee keuzes uit en zet daarna puntjes."
+        },
+        {
+          "kind": "added",
+          "text": "Maak het programma af met wat je al kent. Bij nummer 1 print het cijfer1, bij nummer 2 cijfer2, enzovoort. Schrijf de regels voor nummer 1 en nummer 2 helemaal uit, met if en elif. Zet daarna puntjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Typ nu 6. Zet een if in het programma, zodat het bij een nummer dat niet bestaat Dat nummer bestaat niet. print en geen foutmelding geeft. Gebruik len(cijfers), zodat het ook klopt als de lijst langer wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Zet een if in het programma, zodat het bij een nummer dat niet bestaat Dat nummer bestaat niet. print. Gebruik len(cijfers), zodat het ook klopt als de lijst langer wordt. Test met 6 en met 0: bij allebei moet die zin komen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In D1.12 zag je dat een functie een vakje van het hoofdprogramma niet kan veranderen."
+        },
+        {
+          "kind": "added",
+          "text": "In D1.12 zag je: punten = 10 in een functie verandert het vakje punten van het hoofdprogramma niet. Hier staat er een index bij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit programma gooit zestig keer met een dobbelsteen en turft hoe vaak elk aantal ogen valt. De regel met random.randint(1, 6) ken je uit het raadspel: die levert een willekeurig geheel getal van 1 tot en met 6."
+        },
+        {
+          "kind": "added",
+          "text": "Dit programma gooit zestig keer met een dobbelsteen en turft hoe vaak elk aantal ogen valt. De lijst heeft zes vakjes: één voor elke kant van de dobbelsteen. De regel met random.randint(1, 6) ken je uit het raadspel: die levert een willekeurig geheel getal van 1 tot en met 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "j. (extra) Gooi 6000 keer met twee dobbelstenen en turf de som van de twee. Welke som valt het vaakst? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Wat doet je programma als nummer gelijk is aan 1? Dat kan met if."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Begin met if nummer == 1: en daaronder print(cijfer1). De volgende keuze begint met elif."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Teken de vakjes en zet de index eronder. Begin bij 0."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Staat er een som tussen haakjes? Reken die eerst uit met de lijst van dat moment."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Schrijf boven elke dag zijn index. De eerste krijgt 0."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij d: reken eerst len(dagen) uit en haal daar 1 van af."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Bij c: welke index heeft het eerste element? En hoe vind je de laatste met len?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij d: bewaar het antwoord van int(input(...)) in aantal. Waar gebruik je dat?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Vergelijk het nummer dat je typt met de index die je nodig hebt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij d: welke nummers zijn goed? Schrijf de kleinste en de grootste op."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Bij a: schrijf je eerste idee op, ook als je twijfelt. Bij b zie je of het klopt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: lees het kader onder b. Teken een naam als een naamkaartje met een lijntje naar de vakjes."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Bij a: reken eerst worp - 1 uit. Welk vakje van de lijst hoort bij die uitkomst?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij j: welke sommen kun je met twee dobbelstenen gooien? Zoveel vakjes heb je nodig."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 3. Bij j: in welk vakje tel je de kleinste som? Hoe kom je van de som bij die index?"
+        }
+      ],
+      "path": "/les/D1.13/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad D1.13: Lijsten, veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D1.13: Lijsten: veel waarden in één variabele"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je leert veel waarden onder één naam bewaren en er precies één opvragen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Maak het programma af met wat je al kent. Bij nummer 1 print het cijfer1, bij nummer 2 cijfer2, enzovoort. Schrijf de eerste twee keuzes uit en zet daarna puntjes."
+        },
+        {
+          "kind": "added",
+          "text": "Maak het programma af met wat je al kent. Bij nummer 1 print het cijfer1, bij nummer 2 cijfer2, enzovoort. Schrijf de regels voor nummer 1 en nummer 2 helemaal uit, met if en elif. Zet daarna puntjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Typ nu 6. Zet een if in het programma, zodat het bij een nummer dat niet bestaat Dat nummer bestaat niet. print en geen foutmelding geeft. Gebruik len(cijfers), zodat het ook klopt als de lijst langer wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Zet een if in het programma, zodat het bij een nummer dat niet bestaat Dat nummer bestaat niet. print. Gebruik len(cijfers), zodat het ook klopt als de lijst langer wordt. Test met 6 en met 0: bij allebei moet die zin komen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In D1.12 zag je dat een functie een vakje van het hoofdprogramma niet kan veranderen."
+        },
+        {
+          "kind": "added",
+          "text": "In D1.12 zag je: punten = 10 in een functie verandert het vakje punten van het hoofdprogramma niet. Hier staat er een index bij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dit programma gooit zestig keer met een dobbelsteen en turft hoe vaak elk aantal ogen valt. De regel met random.randint(1, 6) ken je uit het raadspel: die levert een willekeurig geheel getal van 1 tot en met 6."
+        },
+        {
+          "kind": "added",
+          "text": "Dit programma gooit zestig keer met een dobbelsteen en turft hoe vaak elk aantal ogen valt. De lijst heeft zes vakjes: één voor elke kant van de dobbelsteen. De regel met random.randint(1, 6) ken je uit het raadspel: die levert een willekeurig geheel getal van 1 tot en met 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "j. (extra) Gooi 6000 keer met twee dobbelstenen en turf de som van de twee. Welke som valt het vaakst? Leg uit waarom."
+        },
+        {
+          "kind": "added",
+          "text": ".............................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Wat doet je programma als nummer gelijk is aan 1? Dat kan met if."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Begin met if nummer == 1: en daaronder print(cijfer1). De volgende keuze begint met elif."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Teken de vakjes en zet de index eronder. Begin bij 0."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Staat er een som tussen haakjes? Reken die eerst uit met de lijst van dat moment."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Schrijf boven elke dag zijn index. De eerste krijgt 0."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij d: reken eerst len(dagen) uit en haal daar 1 van af."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Bij c: welke index heeft het eerste element? En hoe vind je de laatste met len?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij d: bewaar het antwoord van int(input(...)) in aantal. Waar gebruik je dat?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Vergelijk het nummer dat je typt met de index die je nodig hebt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij d: welke nummers zijn goed? Schrijf de kleinste en de grootste op."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Bij a: schrijf je eerste idee op, ook als je twijfelt. Bij b zie je of het klopt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: lees het kader onder b. Teken een naam als een naamkaartje met een lijntje naar de vakjes."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 1. Bij a: reken eerst worp - 1 uit. Welk vakje van de lijst hoort bij die uitkomst?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 2. Bij j: welke sommen kun je met twee dobbelstenen gooien? Zoveel vakjes heb je nodig."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7, hint 3. Bij j: in welk vakje tel je de kleinste som? Hoe kom je van de som bij die index?"
+        }
+      ],
+      "path": "/les/D1.13/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "e. (I) Bij de laatste index bestaat worpen[i + 1] niet. Is de laatste worp een 6, dan krijg je een IndexError. Is de laatste worp geen 6, dan slaat Python bij and de tweede vergelijking over en merk je niets, maar de grens is dan nog steeds fout. Drie zessen achter elkaar tellen in dit programma als twee paren. Drie zessen achter elkaar tellen in dit programma als twee paren."
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) Bij de laatste index bestaat worpen[i + 1] niet. Is de laatste worp een 6, dan krijg je een IndexError. Is de laatste worp geen 6, dan slaat Python bij and de tweede vergelijking over en merk je niets, maar de grens is dan nog steeds fout. Drie zessen achter elkaar tellen in dit programma als twee paren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        }
+      ],
+      "path": "/les/D1.14/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "e. (I) Bij de laatste index bestaat worpen[i + 1] niet. Is de laatste worp een 6, dan krijg je een IndexError. Is de laatste worp geen 6, dan slaat Python bij and de tweede vergelijking over en merk je niets, maar de grens is dan nog steeds fout. Drie zessen achter elkaar tellen in dit programma als twee paren. Drie zessen achter elkaar tellen in dit programma als twee paren."
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) Bij de laatste index bestaat worpen[i + 1] niet. Is de laatste worp een 6, dan krijg je een IndexError. Is de laatste worp geen 6, dan slaat Python bij and de tweede vergelijking over en merk je niets, maar de grens is dan nog steeds fout. Drie zessen achter elkaar tellen in dit programma als twee paren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.13 Lijsten: veel waarden onder één naam"
+        },
+        {
+          "kind": "added",
+          "text": "D1.13 Lijsten: veel waarden in één variabele"
+        }
+      ],
+      "path": "/les/D1.14/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
