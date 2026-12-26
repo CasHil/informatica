@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "invoer-met-input",
     "titel": "Invoer met input",
-    "intro": "Met `input()` typt de gebruiker iets, en het antwoord komt in een variabele. Klik op **Volgende**: de computer voert dan één regel uit. Let op wat er in het vakje `leeftijd` komt, vooral op de aanhalingstekens.",
+    "intro": "Wat komt er in het vakje als je 15 typt? Je ziet een programma met `input()`. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Variabele",
@@ -36,7 +36,7 @@
     "dia": 8,
     "slug": "datatypes-in-python",
     "titel": "Datatypes in Python",
-    "intro": "Elke waarde heeft een type, bijvoorbeeld tekst of een getal. Met `type()` vraag je dat aan Python. Voorspel het antwoord en klik dan op **Volgende**.",
+    "intro": "Is `\"15\"` hetzelfde soort waarde als `15`? Voorspel wat `type()` antwoordt. Klik op **Start**.",
     "begrippen": [
       {
         "term": "str",
@@ -71,7 +71,7 @@
     "component": "PlusProef",
     "slug": "plus-bij-tekst-en-getallen",
     "titel": "Plus bij tekst en getallen",
-    "intro": "Hier staan drie sommen met een plus. Onder elke waarde staat het type. Voorspel de uitkomst en klik dan op **Volgende**.",
+    "intro": "Doet `+` altijd hetzelfde? Onder elke waarde staat het type. Voorspel de uitkomst en klik op **Start**.",
     "begrippen": [
       {
         "term": "Type",
@@ -111,7 +111,7 @@
     "dia": 13,
     "slug": "tekst-omzetten-met-int",
     "titel": "Tekst omzetten met int",
-    "intro": "Met `int()` maak je van een tekst een getal, zodat je ermee kunt rekenen. Klik op **Volgende**: de computer voert dan één regel uit. Let op het verschil tussen de vakjes `tekst` en `leeftijd`.",
+    "intro": "Hoe reken je met wat iemand typt? Let op de vakjes `tekst` en `leeftijd`. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Tekst en getal",
@@ -147,7 +147,7 @@
       "waarde": "\"42\"",
       "functie": "int"
     },
-    "intro": "Met `int()`, `float()` en `str()` zet je een waarde om naar een ander type. Dat lukt alleen als de waarde erbij past. Klik op **Volgende**, en probeer daarna andere waarden en andere omzettingen.",
+    "intro": "Kun je elke waarde in een getal omzetten? Klik op **Start**. Kies daarna andere waarden en omzettingen.",
     "begrippen": [
       {
         "term": "Tekst en getal",

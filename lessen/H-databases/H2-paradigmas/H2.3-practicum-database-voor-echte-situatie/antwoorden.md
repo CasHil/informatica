@@ -1,4 +1,4 @@
-# Antwoorden H2.3: Practicum, een database voor een echte situatie
+# Antwoorden H2.3: Practicum: een database voor een echte situatie
 
 Alle SQL is uitgevoerd in `bouw.py` (SQLite 3.55, verwijzingen aan), met de rijen van `rijen.sql`.
 
@@ -253,6 +253,11 @@ GROUP BY vrijwilligers.naam;
 ```
 
 Met één helper per reparatie uit `rijen.sql`, plus Lotte bij reparatie 1 en Milan bij reparatie 5, geeft dit: Fenna 2, Joris 2, Lotte 2, Milan 2, Ties 3. Vraag 3 krijgt nu drie `JOIN`s: reparaties, helpers, vrijwilligers, tafels.
+
+**e.** (I) Ja. Een goed antwoord noemt een rij die niet klopt, maar wel wordt geaccepteerd, en een regel ertegen. Twee voorbeelden:
+
+- Een reparatie met datum `'2026-13-45'`. Regel achter `datum`: `CHECK (date(datum) IS datum)`.
+- Twee keer dezelfde vrijwilliger als helper bij één reparatie. Regel onderaan `helpers`: `UNIQUE (reparatie_id, vrijwilliger_id)`.
 
 ## Exit-ticket
 

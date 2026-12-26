@@ -1,6 +1,8 @@
-# Werkblad M2.2: Meten, beslissen, bijsturen
+# Werkblad M2.2: De regelkring: meten, beslissen en bijsturen
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je laat een programma een kamer warm houden door steeds te meten.
 
 > **Zo werkt een regelkring.** De **sensor** meet. De **regelaar** vergelijkt de meting met het **doel** en beslist. De **actuator** stuurt bij. Het **proces** is wat je wilt sturen. Wat de actuator doet, meet de sensor weer: dat is de **terugkoppeling**.
 >
@@ -36,7 +38,7 @@ def regel(temperatuur):
 
 | systeem | sensor | doel | actuator | proces |
 | --- | --- | --- | --- | --- |
-| de cruisecontrol van een auto | | | | |
+| de cruisecontrol van een auto (houdt de auto vanzelf op dezelfde snelheid) | | | | |
 | een lamp die het licht in een lokaal op één waarde houdt, ook als de zon schijnt | | | | |
 | een koelkast | | | | |
 
@@ -100,7 +102,7 @@ Je docent geeft je `sim_microbit.py`, `kamer_wereld.py` en `regelkring.py`. Zet 
 
 ......................................................
 
-## Opdracht 5: minder vaak meten (vwo)
+## Opdracht 5: minder vaak meten (vwo, extra)
 
 Je hebt hiervoor de computer nodig, zoals bij opdracht 4.
 
@@ -117,3 +119,23 @@ Je hebt hiervoor de computer nodig, zoals bij opdracht 4.
 **c.** Bedenk hoe de regelaar minder kan schommelen zonder vaker te meten. Schrijf in twee zinnen wat de regelaar dan anders doet. Programmeren hoeft niet.
 
 ......................................................
+
+**d.** Stel: de regelaar meet heel vaak, zonder pauze. Blijft de kamer dan precies op 20 graden? Leg uit.
+
+......................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Vergelijk met de verwarming. Wanneer moet een koelkast juist iets doen?
+- **Opdracht 1, hint 2.** Bij b: vergelijk elke meting met 5. Kijk goed bij 5,0.
+- **Opdracht 2, hint 1.** Vraag bij elk systeem: wat wil je gelijk houden, en wat meet dat?
+- **Opdracht 2, hint 2.** Bij b: kijkt het systeem zelf of het resultaat er al is?
+- **Opdracht 2, hint 3.** Bij c: wat heeft een kring nodig dat een schema niet heeft?
+- **Opdracht 3, hint 1.** Reken eerst de graden uit. Vergelijk ze daarna met `DOEL`.
+- **Opdracht 3, hint 2.** Bij c: hoe maakte je in de les over meten de ruis kleiner?
+- **Opdracht 4, hint 1.** Kijk helemaal onderaan de uitvoer. Daar staan de vier getallen.
+- **Opdracht 5, hint 1.** Bij b: wat doet de verwarming in de 5 minuten tussen twee metingen?
+- **Opdracht 5, hint 2.** Bij c: de regelaar kiest wanneer hij verwarmt. Wat kan hij nog meer kiezen?
+- **Opdracht 5, hint 3.** Bij d: kijk naar het moment waarop de verwarming uitgaat.

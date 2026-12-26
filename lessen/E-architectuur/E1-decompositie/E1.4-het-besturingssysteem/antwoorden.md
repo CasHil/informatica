@@ -1,4 +1,4 @@
-# Antwoorden E1.4: Het besturingssysteem
+# Antwoorden E1.4: Wat doet het besturingssysteem?
 
 ## Opdracht 1
 
@@ -93,9 +93,11 @@ Aantal kernen: 4
 | --- | --- |
 | de cijferapp | toepassingslaag |
 | het DBMS | logische laag |
-| de bestanden met de cijfers | fysieke laag (ze staan op de opslag) |
+| de opslag waar de cijfers op staan | fysieke laag |
 
 **c.** (I) De apps hoeven niet te weten hoe de bestanden zijn opgebouwd, en ze kunnen tegelijk bij dezelfde gegevens zonder elkaar in de weg te zitten. Het DBMS bewaakt ook wie waarbij mag. "De app is sneller" is niet het punt.
+
+**d.** (I) De ene verandering kan de andere overschrijven zonder dat iemand het merkt. Een goede regel: het DBMS voert de veranderingen na elkaar uit. De tweede docent ziet eerst het nieuwe cijfer, of krijgt een melding.
 
 ## Exit-ticket
 

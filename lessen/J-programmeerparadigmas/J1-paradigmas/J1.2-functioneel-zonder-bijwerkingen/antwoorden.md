@@ -1,4 +1,4 @@
-# Antwoorden J1.2: Functioneel, functies zonder bijwerkingen
+# Antwoorden J1.2: Functioneel programmeren: functies zonder bijwerkingen
 
 Alle code is uitgevoerd met Python 3.13; de uitkomsten kloppen ook met 3.11.
 
@@ -109,10 +109,12 @@ getallen = [1, 2, 3, 4, 5, 6]
 print(som(kwadrateer(alleen_even(getallen))))   # 56
 ```
 
-Tussenresultaten: `alleen_even` geeft `[2, 4, 6]`, `kwadrateer` geeft `[4, 16, 36]`, `som` geeft 56. De functies werken van binnen naar buiten: wat je het laatst schrijft, werkt het eerst. Omdat alle drie zuiver zijn, kun je elke functie apart testen en ze zonder verrassingen aan elkaar koppelen.
+**a.** (T2) Tussenresultaten: `alleen_even` geeft `[2, 4, 6]`, `kwadrateer` geeft `[4, 16, 36]`, `som` geeft 56. De functies werken van binnen naar buiten: wat je het laatst schrijft, werkt het eerst. Omdat alle drie zuiver zijn, kun je elke functie apart testen en ze zonder verrassingen aan elkaar koppelen.
+
+**b.** (I) Nee, de uitkomst blijft 56. `alleen_even(kwadrateer(getallen))` geeft ook `[4, 16, 36]`. Het geldt voor alle gehele getallen: het kwadraat van een even getal is even, en dat van een oneven getal is oneven. Omwisselen mag dus hier, maar niet bij elke twee functies.
 
 ## Exit-ticket
 
 1. (R) Een bijwerking is alles wat een functie naast zijn `return` doet en wat je buiten de functie merkt. Drie soorten: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen (`print`) of opslaan. Veelgemaakte fouten: "een fout in de functie" of alleen `print` noemen.
-2. (T1) Nee, die functie verandert de lijst van de aanroeper. Zuivere versie: `def f(l): return l + [1]`. Veelgemaakte fouten: "ja, want er staat geen `print`", of `l.append(1)` houden en `return l` toevoegen (de oude lijst is dan nog steeds veranderd).
+2. (T1) Nee, die functie verandert de lijst van de aanroeper. Zuivere versie: `def f(l): return l + [len(l)]`. Veelgemaakte fouten: "ja, want er staat geen `print`", of `l.append(len(l))` houden en `return l` toevoegen (de oude lijst is dan nog steeds veranderd).
 3. Eigen antwoord, geen label.

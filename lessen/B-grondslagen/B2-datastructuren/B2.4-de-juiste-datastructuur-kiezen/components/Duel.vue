@@ -54,7 +54,7 @@ function term(i: number, j: number): string {
           >{{ (tot[j] === null && i > 0) ? '' : term(i, j) }}</div>
         </template>
         <div class="dl-totaal" :class="{ 'is-zichtbaar': toonTotaal }">
-          {{ tot[j] === null ? 'kan niet' : fmt(tot[j] as number) }}
+          {{ tot[j] === null ? (rekenen ? '' : 'kan niet') : fmt(tot[j] as number) }}
         </div>
       </div>
     </div>

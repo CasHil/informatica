@@ -1,4 +1,4 @@
-# Antwoorden N1.2: Vertrouwelijk, kloppend, beschikbaar
+# Antwoorden N1.2: Wat beveilig je? Vertrouwelijk, kloppend, beschikbaar
 
 Alle rekenwerk en alle code is met Python 3 gecontroleerd.
 
@@ -110,15 +110,17 @@ def haalbaar(percentage, max_uren):
 
 **b.** (I) Open. De maatregel noemt iets echts dat omlaag kan.
 
+**c.** (I) Bijna nooit. Ook een maatregel die niets aan de drie eigenschappen schaadt, kost tijd, geld of aandacht. Een update installeren kost bijvoorbeeld een herstart. Een goed antwoord noemt een voorbeeld en wat het toch kost, of legt uit waarom de prijs heel klein kan zijn.
+
 ## Exit-ticket
 
 1. (T2, doel 1) Een goed voorbeeld: geheim hoog (medische gegevens zijn privé), kloppend hoog (een verkeerde afspraak of medicijn kan schade geven), bereikbaar midden of hoog (zonder agenda geen afspraken, maar de praktijk kan bellen). De reden telt, niet het niveau. Veelgemaakt: alle drie hoog zonder reden, of alleen een niveau.
 2. (T1, doel 2) Geheim omhoog. Bereikbaar omlaag: raakt de sleutel kwijt, dan is alles kwijt. Veelgemaakt: "alles gaat omhoog" (de maatregel heeft geen prijs).
-3. (T1, doel 3) Ongeveer 53 minuten (52,6). Veelgemaakt: 5,26 (verkeerde macht van tien), 8,76 uur (het verkeerde percentage) of 0,01 minuten.
+3. (T1, doel 3) Ongeveer 4,4 uur (4,38). Veelgemaakt: 0,44 (verkeerde macht van tien), 8,76 (het percentage 99,9 genomen) of 43,8 (0,5% in plaats van 0,05%).
 
 ## Veelgemaakte fouten
 
 - Een maatregel noemen zonder prijs. Vraag: "Wat kost het?"
 - 99% lezen als "bijna altijd": het is 87,6 uur per jaar.
 - Bij opdracht 3d tot en met 3g de percentages optellen in plaats van vermenigvuldigen.
-- Het belang als gevoel opschrijven ("ik vind geheim belangrijk") in plaats van als schade bij uitval.
+- Het belang als gevoel opschrijven ("ik vind geheim belangrijk") in plaats van als schade als het misgaat.

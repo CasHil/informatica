@@ -1,4 +1,4 @@
-# Lesplan P.4: Samenwerken, taken, planning en versiebeheer
+# Lesplan P.4: Eindproject 4: taken, planning en versiebeheer
 
 Sam, Lotte en Daan slaan na elkaar hetzelfde bestand op. Wat blijft er over? Alleen het werk van Daan. Een map vol kopieën met "nieuw" en "def" in de naam helpt ook niet echt. De leerlingen leren daarom versies vastleggen, met een zin erbij die zegt wat er nu werkt, en halen een fout er weer uit. Daarna verdeelt elke groep het werk op een takenbord.
 
@@ -10,9 +10,11 @@ Sam, Lotte en Daan slaan na elkaar hetzelfde bestand op. Wat blijft er over? All
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 4 van het eindproject van 12 lessen |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.3 Ontwerpen voor je bouwt |
-| **Volgende les** | P.5 Bouwronde 1: de kern |
+| **Vorige les** | P.3 Eindproject 3: een ontwerp maken |
+| **Volgende les** | P.5 Eindproject 5: de kern bouwen |
 | **Voorkennis** | een kopie bewaren vóór je iets verandert, met de les in de naam (D1.22, D1.24, D2.4); het zoekgebied: een fout zit in wat nieuw is sinds het laatst werkte (D1.23); de functiekaart (D1.19); een melding van een fout in drie delen (D1.24); uit P.1 tot en met P.3: de eisenlijst van de groep met moet, zou moeten en kan en acceptatiecriteria, en de functiekaarten per onderdeel |
+
+**Een paar dagen vooraf:** maak de repositories (zie [Materiaal van P.5](../P.5-bouwronde-1-de-kern/lesplan.md#materiaal)), probeer git en het programma uit op een schoolcomputer, en zet de adressen klaar.
 
 **Aanname over de buren.** De groepen hebben een eisenlijst uit P.2 en functiekaarten uit P.3. De codes M1, M2 en M3 in het voorbeeld zijn een keuze; een groep mag eigen nummers gebruiken. Het delen van versies tussen computers komt in P.5.
 
@@ -20,12 +22,12 @@ Sam, Lotte en Daan slaan na elkaar hetzelfde bestand op. Wat blijft er over? All
 
 **Het project.** Deze les levert mijlpaal 4 op, plan en afspraken:
 
-- versiebeheer opgezet: afteken-punt 1, plus een lege repository per groep die je vooraf maakt;
+- versiebeheer opgezet: afteken-punt 1, plus een repository per groep met een eerste commit (zie [Materiaal van P.5](../P.5-bouwronde-1-de-kern/lesplan.md#materiaal));
 - taken per leerling: het takenbord, afteken-punt 2;
 - afspraken over elkaars werk bekijken: afspraak 4 in deel B;
 - planning per les: deel D, af als huiswerk. Teken die af aan het begin van P.5.
 
-Het bord en de geschiedenis laten later zien wat elke leerling deed; dat telt voor het individuele deel. **Nakijken:** of de school de repository van de groep al klaar heeft.
+Het bord en de geschiedenis laten later zien wat elke leerling deed; dat telt voor het individuele deel.
 
 ## Leerdoelen
 
@@ -89,7 +91,7 @@ Vraag daarna mondeling, met een naamstokje: "Je programma werkte vorige les en n
 
 Een leerling legt na klik 2 uit waarom Sams functie weg is; een tweede zegt het na in eigen woorden.
 
-**Verbinding:** het zoekgebied uit D1.23 is hier de versie met de fout (slide 11), en elke moet-eis uit P.2 en elke functiekaart uit P.3 wordt een taak (slide 14).
+**Verbinding:** het zoekgebied uit D1.23 (de kern bouwen en testen) is hier de versie met de fout (slide 11), en elke moet-eis uit P.2 en elke functiekaart uit P.3 wordt een taak (slide 14).
 
 ## Voordoen (hardop denken)
 
@@ -177,7 +179,7 @@ Tijdbewaking:
 - 0:24: wie stap 5 niet af heeft, doet de rest thuis.
 - 0:34: deel C begint. 0:41: afteken-punt 2.
 
-**Huiswerk** (havo ongeveer 15 minuten, vwo 25): de planning en het bord voor ronde 3 en 4 afmaken, wat van deel A niet af is, en het logboek. Vwo ook de extra opdracht en deel E.
+**Huiswerk** (havo ongeveer 15 minuten, vwo 25): de planning en het bord voor ronde 3 en 4 afmaken, wat van deel A niet af is, en het logboek. Vwo ook de extra opdracht bij deel A en deel E. Zonder computer: bord en planning op papier, deel A op school.
 
 ## Afsluiting (exit-ticket)
 
@@ -190,13 +192,13 @@ Tijdbewaking:
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft minder dan 80% vraag 1 goed, verbeter dan aan het begin van P.5 samen één boodschap op het bord. Ga in P.5 eerst naar groepen met kaarten zonder klaar-als of met "iedereen" als eigenaar. Wie bij vraag 2 "weggooien" schrijft, doet stap 5 thuis opnieuw.
 
-Slide 18: "In P.5 bouwen we de dunste lijn door het product en delen we de versies in de groep."
+Slide 18: "In P.5 bouwen we de kern van het product en delen we de versies in de groep."
 
 ## Differentiatie havo/vwo
 
 - **Havo:** deel A, B, C en het begin van D, met een programma met knoppen. De terminalopdrachten staan erbij maar zijn niet nodig.
 - **Vwo:** de extra opdracht bij deel A en deel E. Extra vraag bij afteken-punt 1: "Kun je ook een commit van twee lessen geleden terugdraaien?" Goed: ja, terugdraaien maakt een nieuwe commit met het omgekeerde van die ene wijziging.
-- **Sneller klaar:** het bord voor ronde 3 en 4, en het bord vergelijken met dat van een andere groep.
+- **Sneller klaar:** de extra opdracht onderaan: wanneer maakt terugdraaien iets kapot?
 - **Meer steun nodig:** een groepsgenoot die het programma kent, doet deel A naast de leerling.
 
 ## Misconcepties
@@ -217,8 +219,8 @@ Slide 18: "In P.5 bouwen we de dunste lijn door het product en delen we de versi
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - Python op elke computer, en `punten_1.py` en `punten_2.py` in de gedeelde map.
 - Eén programma voor versiebeheer voor de hele klas: GitHub Desktop (knoppen), Visual Studio Code (paneel Source Control) of de terminal. Thonny heeft geen git.
-- **Nakijken:** de namen van knoppen verschillen per versie en taal. Probeer het vooraf op een schoolcomputer en vul de kolom met knoppen op het werkblad samen in. VS Code heeft geen knop om terug te draaien; gebruik dan `git revert --no-edit <id>` in de terminal. Kijk ook of git geïnstalleerd is en of GitHub Desktop zonder account werkt.
-- Laat leerlingen in git een voornaam en hun schooladres gebruiken, geen privéadres. **Nakijken:** het schoolbeleid over accounts bij externe diensten.
+- De namen van knoppen verschillen per versie en taal. Probeer het vooraf op een schoolcomputer en vul de kolom met knoppen op het werkblad samen in. VS Code heeft geen knop om terug te draaien; gebruik dan `git revert --no-edit <id>` in de terminal. Kijk ook of git geïnstalleerd is en of GitHub Desktop zonder account werkt.
+- Laat leerlingen in git een voornaam en hun schooladres gebruiken, geen privéadres. Vraag na welke dienst de school toestaat voor accounts van leerlingen.
 - In de terminal: zonder `--no-edit` opent `git revert` een editor (vaak vim); `git show` sluit je af met `q`.
 - Per groep een A3-vel voor het bord (of een digitaal bord dat de school toestaat) en kleine briefjes in vier kleuren.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

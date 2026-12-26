@@ -1,4 +1,4 @@
-# Lesplan N2.1: Geheimschrift met één sleutel
+# Lesplan N2.1: Versleutelen met één sleutel
 
 Er zijn meer manieren om het alfabet te husselen dan een computer in miljoenen jaren kan proberen. Dat moet wel veilig zijn. Toch kraakt je klas zo'n briefje in een paar minuten, door de letters te tellen. De code verandert wel de letters, maar niet hoe vaak ze voorkomen. Daarna versleutelen de leerlingen met een sleutelwoord en beoordelen ze welke geheimschriften nog een patroon verraden.
 
@@ -11,8 +11,8 @@ Er zijn meer manieren om het alfabet te husselen dan een computer in miljoenen j
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | N1.5 Een risicoanalyse maken |
-| **Volgende les** | N2.2 Geheimschrift met twee sleutels |
-| **Voorkennis** | uit E2.2: een Caesar-code met sleutel 1 tot en met 25, dat de sleutel het geheim is en niet de methode, dat een computer 25 sleutels direct probeert, en het sleutelprobleem; `%` en tekst als rij tekens (D1.4, D1.15), een dictionary (D1.16, alleen opdracht 6); `.find` op een tekst is nieuw en wordt in opdracht 6 zelf in één zin uitgelegd |
+| **Volgende les** | N2.2 Versleutelen met twee sleutels |
+| **Voorkennis** | uit E2.2 (versleuteling als maatregel): een Caesar-code met sleutel 1 tot en met 25, dat de sleutel het geheim is en niet de methode, dat een computer 25 sleutels direct probeert, en het sleutelprobleem; `%` (D1.4, rekenen) en tekst als rij tekens (D1.15), een dictionary (D1.16, alleen opdracht 6); `.find` op een tekst is nieuw en wordt in opdracht 6 zelf in één zin uitgelegd |
 
 **Aansluiting.** N1.5 leerde dat je bij een hoog risico een maatregel kiest; versleuteling is de maatregel bij "iemand leest mee" (vertrouwelijkheid, E2.1). Is N1.5 niet gedaan, dan werkt de les ook, want dat risico kennen ze uit E2.1. De slotvraag (hoe krijgt de ander de sleutel?) komt uit E2.2 en is de opstap naar N2.2.
 
@@ -45,7 +45,7 @@ De doelen staan pas op slide 8. De klas vindt het patroon eerst zelf bij het kra
 | 0:15 | 2 | Uitleg stap 1 | 9 | Balken: husselen verplaatst, maar de hoogtes blijven | Voorspelt, kijkt |
 | 0:17 | 1 | Controle van begrip | 10 | Wisbordvraag (controle 2) | Schrijft, steekt op |
 | 0:18 | 5 | Voordoen en uitleg stap 2 | 11 | Het sleutelwoord BED, een klik per denkstap | Voorspelt, zegt de schuif mee |
-| 0:23 | 2 | Uitleg stap 2, het effect | 12 | Balken: de piek verdwijnt, eerlijk over de zwakte | Voorspelt, kijkt |
+| 0:23 | 2 | Uitleg stap 2, het effect | 12 | Balken: veel vlakker, eerlijk over de zwakte | Voorspelt, kijkt |
 | 0:25 | 1 | Controle van begrip | 13 | Wisbordvraag (controle 3) | Schrijft, steekt op |
 | 0:26 | 3 | Uitleg stap 3 | 14 | Hetzelfde patroon in een plaatje | Voorspelt, noemt het idee van de klik |
 | 0:29 | 1 | Controle van begrip | 15 | Wisbordvraag (controle 4) | Schrijft, steekt op |
@@ -58,7 +58,7 @@ Totaal: 3 + 3 + 4 + 3 + 1 + 1 + 2 + 1 + 5 + 2 + 1 + 3 + 1 + 4 + 11 + 4 + 1 = 50 
 
 Het langste stuk uitleg achter elkaar is 7 minuten: slide 11 en 12, waarbij de klas voorspelt en de schuif meezegt.
 
-> **Loopt de les uit?** Sla slide 12 over en noem de zwakte van het sleutelwoord mondeling; de piek zag de klas al op slide 9. Maak het zelfstandig werken 8 minuten: havo doet opdracht 2d en 3, vwo opdracht 3 en 5b. Het exit-ticket blijft altijd.
+> **Loopt de les uit?** Sla slide 12 over en noem de zwakte van het sleutelwoord mondeling; de piek zag de klas al op slide 9. Maak het zelfstandig werken 8 minuten: havo doet opdracht 2d en 3, vwo opdracht 3 en 5c. Het exit-ticket blijft altijd.
 
 ## Voorkennis activeren
 
@@ -68,7 +68,7 @@ Het langste stuk uitleg achter elkaar is 7 minuten: slide 11 en 12, waarbij de k
 - Vraag daarna: "Wat is dan de oplossing? Meer sleutels?" Laat twee leerlingen "ja" zeggen; dat is de aanloop naar slide 4.
 - Vraag met een naamstokje: "Wat is 27 % 26?" (1, D1.4). Weet niemand het, zeg dan: "27 gedeeld door 26 is 1, met rest 1." Dat is nodig als een letter na Z weer bij A begint.
 
-**Slide 3, een halve minuut.** Zeg: "Dit thema gaat over één vraag: hoe houd je gegevens veilig? Vandaag: waarom een geheimschrift met heel veel sleutels toch te kraken is. Dan: hoe twee mensen een geheim delen en hoe je bewijst wie je bent. Daarna: wat een organisatie erbij regelt, en aan het eind schrijf je zelf een advies."
+**Slide 3, een halve minuut.** Zeg: "Dit thema gaat over één vraag: hoe houd je gegevens veilig? Vandaag: hoe veilig een geheimschrift echt is. Dan: hoe twee mensen een geheim delen en hoe je bewijst wie je bent. Daarna: wat een organisatie erbij regelt, en aan het eind schrijf je zelf een advies."
 
 ## Uitleg in kleine stappen
 
@@ -81,7 +81,7 @@ Het langste stuk uitleg achter elkaar is 7 minuten: slide 11 en 12, waarbij de k
 
 **Slide 4, 3 minuten.** Laat het gehusseld alfabet zien en versleutel GEEN voor (FWWA). Laat eerst gokken hoeveel sleutels het zijn, klik dan: ongeveer 4 · 10^26, en alles proberen duurt bij 10^12 per seconde ongeveer 13 miljoen jaar. Vraag "Is dit veilig?" en laat het antwoord ja staan.
 
-**Slide 5, 4 minuten.** Tweetallen kraken het briefje van opdracht 1. Klik na een minuut de hint "tel eerst hoe vaak elke letter voorkomt". Wie een letter vindt, schrijft hem op en zegt hem niet hardop.
+**Slide 5, 4 minuten.** Tweetallen kraken het briefje op de slide, de eerste minuut zonder werkblad. Deel dan het werkblad uit en klik de hint: tellen met opdracht 1. Wie een letter vindt, schrijft hem op en zegt hem niet hardop.
 
 **Slide 6, 3 minuten.** In de kraakanimatie op de slide is elke klik één denkstap: de telling, W is E, A is N, XX is AA, ZWO is HET, KW en KXA zijn DE en DAN. Laat de klas steeds eerst de volgende stap zeggen. Zeg erbij: "We hebben geen enkele sleutel geprobeerd."
 
@@ -89,18 +89,9 @@ Laat bij elke demo (slide 4, 6, 9, 11, 12 en 14) eerst voorspellen, zeg waar de 
 
 ## Voordoen (hardop denken)
 
-**Slide 11, 5 minuten.** Vraag bij klik 0: "Hoe kan ik E elke keer een andere letter geven?" Neem twee antwoorden en zeg dan per klik:
+**Slide 11, 5 minuten.** Vraag bij klik 0: "Hoe kan ik E elke keer een andere letter geven?" Neem twee antwoorden. De zinnen per klik staan in de notities.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Het sleutelwoord is BED. Dat zijn drie getallen: B is 1, E is 4, D is 3, want A is 0. Ik zet het onder mijn tekst en herhaal het." |
-| 2 | "G, schuif 1: H." |
-| 3 | "E, schuif 4. E, F, G, H, I. Dat is I." |
-| 4 | "De volgende E, schuif 3. F, G, H. Dat is H. Zelfde letter, andere uitkomst." |
-| 5 | "N, het sleutelwoord begint opnieuw: schuif 1. O." |
-| 6 | "GEEN wordt HIHO. De twee E's werden I en H. Als ik nu tel, vind ik geen E meer." |
-
-**Slide 12, 2 minuten.** Vraag eerst: "Wat gebeurt er met de hoogste balk als elke E een andere letter wordt?" Na de klik: "Dezelfde 417 letters, sleutelwoord HERFST. De hoogste balk is weg, hoogstens 32." Zeg ook: "Dit is nog niet veilig. Elke zesde letter heeft dezelfde schuif, dus het zijn zes Caesar-codes door elkaar. Het gaat om het idee: laat de uitkomst van de plek afhangen."
+**Slide 12, 2 minuten.** Vraag eerst: "Wat gebeurt er met de hoogste balk als elke E een andere letter wordt?" Na de klik: "Dezelfde 417 letters, sleutelwoord HERFST. De hoogste balk is nu 32 in plaats van 90." Zeg ook: "Dit is nog niet veilig. Elke zesde letter heeft dezelfde schuif, dus het zijn zes Caesar-codes door elkaar. Het gaat om het idee: laat de uitkomst van de plek afhangen."
 
 **Slide 14, 3 minuten.** Vraag bij klik 0: "Ik vervang elke kleur door steeds dezelfde andere kleur. Wat zie je?" Klik 1 laat het huis nog zien, klik 2 schuift per plek en de vorm is weg. Moderne versleuteling doet dit ook; alleen de modus ECB niet, en daarmee blijft de vorm van een foto zichtbaar. Zeg: "Daarom kies je geteste versleuteling en bedenk je geen eigen geheimschrift."
 
@@ -117,7 +108,7 @@ Iedereen antwoordt tegelijk op een wisbordje; wacht minstens drie seconden. Ga p
 | 3b | 13 | Is Caesar met sleutel 3 een sleutelwoord? (ja of nee) | Nee, het is één schuif voor alles | 2 | Zeg: een sleutelwoord geeft per letter een andere schuif, en herhaalt zich |
 | 4 | 15 | Elke kleur wordt steeds dezelfde andere kleur. Veilig? | A (nee, de vorm is nog te zien) | 3 | Terug naar slide 14, klik 1: "Wat zie je nog?" |
 | 4b | 15 | De sleutel is HERFST. Wat is het patroon: A het woord HERFST zelf, of B wat de versleutelde tekst nog verraadt over hoe vaak een letter voorkomt? | B | 1 en 3 | Zeg: patroon is hoe vaak een letter voorkomt, niet de sleutel; terug naar slide 9 |
-| 5 | 16 | Versleutel WAT met sleutelwoord BED | XEW | 2 | Nog één woord op het bord (KOM) |
+| 5 | 16 | Versleutel WAT met sleutelwoord BED | XEW | 2 | Nog één woord op het bord (BOOT, dat wordt CSRU) |
 
 Wat de foute antwoorden betekenen:
 
@@ -132,28 +123,30 @@ Wat de foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Begin pas als controle 5 goed ging; zo niet, doe eerst KOM op het bord en houd 8 minuten over. Geen computer in de les.
+**Slide 17, 11 minuten.** Begin pas als controle 5 goed ging; zo niet, doe eerst BOOT op het bord (CSRU) en houd 8 minuten over. Geen computer in de les.
 
 Op de slide staat:
 
-- Wat: havo opdracht 2, 3 en 4; vwo opdracht 2d, 3 en 5b tot en met 5d. Lastig? Begin met 2a en 2b.
-- Hoe: alleen. De eerste twee minuten loop je alleen rond.
-- Hulp: eerst je buur, dan de docent.
-- Klaar: opdracht 2e.
+- Wat: havo 2d (eerste 6 letters), 3 en 4a tot en met 4c; vwo 2d (eerste 6 letters), 3, 5c en 5d. Thuis: havo de rest van 2d, 4d tot en met 4f en 6; vwo de rest van 2d, 4, 5a, 5b en 6.
+- Hoe: alleen. De eerste twee minuten werken zij zonder hulp en loop jij rond.
+- Hulp: de hints onderaan het werkblad, dan de buur, dan jij.
+- Klaar: opdracht 2e of 7.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
-| 2d | Een briefje van 22 letters ontsleutelen met BED | in de les | in de les (tot de eerste regel) | 3 (vwo 2) |
+| 2d | Een briefje van 22 letters ontsleutelen met BED | eerste 6 letters in de les | eerste 6 letters in de les | 3 (vwo 2) |
 | 3 | Een versleuteld plaatje: tellen en kleuren, vaste vervanging of per plek | in de les | in de les | 4 |
-| 4 | Vier voorstellen voor de club vergelijken en onderbouwen | in de les | thuis | 3 |
-| 5b tot en met 5d | Sleutel hergebruikt; waarom een kort sleutelwoord kraakbaar is | niet | in de les | 4 |
+| 4 | Vier voorstellen voor de club vergelijken en onderbouwen | 4a tot en met 4c in de les, 4d tot en met 4f thuis | thuis | 3 |
+| 5c en 5d | Waarom een kort sleutelwoord kraakbaar is | niet | in de les | 4 |
+| 5b | Sleutel hergebruikt | niet | thuis | 4 |
 | 5a | Eenmalig sleutelblok: elke uitkomst kan alles betekenen | niet | thuis | 3 |
 | 6 | Python: letters tellen en een sleutelwoord-functie | thuis | thuis | 15 |
 | 2e | Zelf een briefje maken en laten ontsleutelen | extra | extra | |
+| 7 | Twee keer versleutelen: is dat veiliger? (synthese) | extra | extra | |
 
 Wie controle 5 fout had, begint met jou aan opdracht 2a en 2b. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Wat is je volgende stap?" bij opdracht 2 en 3, "Hoe controleer je dat?" bij 4 en 5.
 
-**Huiswerk.** Havo: opdracht 6, ongeveer 15 minuten op de computer. Vwo: opdracht 4, 5a en 6, samen ongeveer 21 minuten. Wie opdracht 6 niet af krijgt, doet a tot en met c (voorspellen, onderzoeken en aanpassen).
+**Huiswerk.** Havo: de rest van 2d, 4d tot en met 4f en 6, samen ongeveer 20 minuten. Vwo: de rest van 2d, 4, 5a, 5b en 6, samen ongeveer 27 minuten. Wie opdracht 6 niet af krijgt, doet a tot en met c (voorspellen, onderzoeken en aanpassen).
 
 ## Afsluiting (exit-ticket)
 
@@ -191,8 +184,8 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 2: begin de
 ## Materiaal
 
 - De [dia's](slides.md). Slide 6, 9, 11, 12 en 14 kun je terugklikken.
-- Het [werkblad](werkblad.md) met alfabetstrook, één per leerling.
-- Wisbordjes, stiften en briefjes voor het exit-ticket.
+- Het [werkblad](werkblad.md), één per leerling. Deel het uit op slide 5, na de eerste minuut; eerder verklapt het te veel.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Python 3 voor opdracht 6 (thuis); in de les is geen computer nodig.
 - Het briefje en alle namen bestaan niet echt; er staan geen echte gegevens in.
 - Feiten: 26! = 403 291 461 126 605 635 584 000 000, ongeveer 4,0 · 10^26; bij 10^12 sleutels per seconde is dat ongeveer 12,8 miljoen jaar (een rekenhulp, geen meting). Volgens Onze Taal is 18,91% van de letters in het Nederlands een e en 10,03% een n; in het korte briefje is E 22%. Vigenère is gekraakt met werk van Kasiski (1863) en Friedman (1920, gedrukt in 1922). ECB is de modus van AES waarbij gelijke blokken gelijke uitkomsten geven; CTR en GCM voorkomen dat. AES-sleutels zijn 128, 192 of 256 bit. Bronnen: NIST FIPS 197 (2001, herzien 2023), https://csrc.nist.gov/pubs/fips/197; NIST SP 800-38A en SP 800-38D; Onze Taal, Letterfrequentie in het Nederlands (onzetaal.nl/taalloket/letterfrequentie-in-het-nederlands); geraadpleegd 2026-12-08.

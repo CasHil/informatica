@@ -2,18 +2,19 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C1.1 Gegevens, informatie en waarvoor je ze verwerkt"
+title: "C1.1 Gegevens en informatie: wat is het verschil?"
 info: Informatica havo/vwo, domein C Informatie, subdomein C1 Doelstellingen.
 layout: cover
 ---
 
-# Wat doe je met gegevens?
+# Gegevens en informatie
 
-Gegevens, informatie en doelen
+Wat doe je eigenlijk met gegevens?
 
 <!--
-Les C1.1. Vorige les: D2.6 Elkaars code beoordelen. Volgende les: C2.1 Welke gegevens zitten er in deze situatie?
-Klaarleggen: wisbordjes en stiften, werkblad C1.1 (één per leerling, opdracht 1 staat bovenaan), exit-tickets.
+Les C1.1. Vorige les: D2.6 Elkaars code beoordelen. Volgende les: C2.1 Gegevens herkennen in een situatie
+Klaarleggen: wisbordjes en stiften, werkblad C1.1 (één per leerling, dubbelzijdig), exit-tickets.
+Opdracht 1 ligt boven. De leerlingen draaien het blad pas om bij opdracht 2 (slide 14).
 Geen computer nodig. Alles in deze les kan op papier.
 -->
 
@@ -60,7 +61,7 @@ Zeg: "Wat je met gegevens wilt, bepaalt de rest. Daarom beginnen we hier."
 clicks: 4
 ---
 
-# Dezelfde acht rijen, vier mensen
+# Wat doet ieder met deze rijen?
 
 <KantineDoelen />
 
@@ -94,9 +95,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen wat informatie is, met voorbeeld
-- Noemen welk doel bij een zin hoort
-- Herkennen: twee doelen met elk een gegeven
+- Uitleggen wat informatie is
+- Bij een zin het doel noemen
+- Twee doelen vinden, elk met een gegeven
 
 </Stagger>
 
@@ -152,6 +153,7 @@ Zij wil weten wat ze om 10:15 kocht.
 <!--
 CONTROLE 1 (0:16 tot 0:17). Wisbordjes, tegelijk omhoog. Doel 1.
 Goed: B. Het beantwoordt haar vraag. A is een los gegeven (een tijd), C is een los gegeven (een prijs), D is een lijst gegevens zonder verband met haar vraag.
+Zeg bij B: "Dit is geen hele zin, en toch informatie."
 Wie A of C kiest, ziet nog niet dat informatie bij een vraag hoort. Vraag: "Wat weet Noor na dit antwoord dat ze eerst niet wist?"
 Minder dan 80% goed: nog één voorbeeld met de beheerder (de acht rijen worden "Kaas is favoriet").
 -->
@@ -165,9 +167,9 @@ clicks: 4
 <Stagger :at="1">
 
 - Bewaren: het blijft bestaan
-- Terugvinden: de juiste rijen pakken
+- Terugvinden: de juiste rij opzoeken
 - Samenvatten: tellen en vergelijken
-- Besturen: het gegeven zet iets in gang
+- Besturen: er gebeurt vanzelf iets
 
 </Stagger>
 
@@ -187,7 +189,7 @@ clicks: 3
 
 <Ontleed situatie="De thermostaat meet 17 graden. Ingesteld is 20. De verwarming gaat aan." :rijen="[
   { vraag: 'Wat zijn de gegevens?', antwoord: '17 graden en 20 graden' },
-  { vraag: 'Wat gebeurt er met de gegevens?', antwoord: 'De thermostaat vergelijkt ze: 17 is lager dan 20' },
+  { vraag: 'Wat gebeurt er met de gegevens?', antwoord: 'Hij vergelijkt ze: 17 is lager dan 20' },
   { vraag: 'Wat wil iemand ermee?', antwoord: 'Besturen: de verwarming gaat aan' },
 ]" />
 
@@ -224,7 +226,7 @@ clicks: 4
 # Een muziekapp doet alle vier tegelijk
 
 <Ontleed situatie="Vier dingen die een muziekapp doet." :rijen="[
-  { vraag: 'Je afspeellijst staat er morgen nog.', antwoord: 'Bewaren' },
+  { vraag: 'Je lijst staat er morgen nog.', antwoord: 'Bewaren' },
   { vraag: 'Je zoekt het nummer Zomer.', antwoord: 'Terugvinden' },
   { vraag: 'Aan het eind van het jaar zie je jouw top 5.', antwoord: 'Samenvatten' },
   { vraag: 'Is de lijst op, dan speelt de app iets nieuws.', antwoord: 'Besturen' },
@@ -240,7 +242,7 @@ Zeg: "De gegevens zijn dezelfde: nummers, titels, tijden. Het doel verandert per
 clicks: 1
 ---
 
-# Drie zinnen over een fietsenstalling
+# Fietsenstalling: welk doel hoort bij elke zin?
 
 1. De app slaat elke rit op.
 2. De app toont je kilometers per maand.
@@ -265,7 +267,7 @@ Minder dan 80% goed: zin voor zin hardop met de drie vragen, voor ik de klas laa
 # Samen: opdracht 2 op het werkblad
 
 - a en b doe ik met jullie samen
-- c en d doe je alleen, daarna wisbordje
+- c en d doe je alleen, op je wisbordje
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:32). Werkblad opdracht 2: vier zinnen, bij elke zin het doel.
@@ -273,16 +275,19 @@ Ik doe a (De bieb bewaart wie welk boek leent): drie vragen hardop, doel bewaren
 Wij doen b (Je zoekt het chatbericht van gisteren): klas zegt de drie vragen mee, doel terugvinden.
 Jij doet c (De app toont je uren per week) en d (Het zonnescherm sluit bij harde wind) alleen. Wisbordje: twee woorden, tegelijk omhoog.
 Goed: c samenvatten, d besturen. Verder als ongeveer 80% het goed heeft. Anders opdracht 3 niet starten: eerst c en d klassikaal.
+Klaar met c en d? "Bedenk een zin waarbij je tussen twee doelen twijfelt. Leg uit welk doel je kiest."
 -->
 
 ---
 
 # Nu jij: werk alleen verder
 
-- Havo: 3 en 4. Vwo: 3 en 5.
+- Havo: opdracht 3 en 4. Vwo: 3 en 5
 - Alleen, de eerste twee minuten zonder hulp
 - Hulp: eerst je buur, dan ik
-- Klaar? Opdracht 6. De rest is huiswerk
+- Klaar? Maak opdracht 6
+
+Thuis: wat niet af is. Vwo ook 4 en 5e.
 
 <Timer :minuten="12" />
 
@@ -298,8 +303,8 @@ Opdracht 3 kost ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5 on
 # Laat zien wat je meeneemt
 
 1. Wat is het verschil tussen gegevens en informatie?
-2. Welk doel: "De kantine telt de verkochte broodjes"?
-3. Noem bij een fietsenverhuur twee doelen met een gegeven.
+2. Welk doel hoort bij "De kantine telt de verkochte broodjes"?
+3. Een fietsenverhuur heeft gegevens. Noem twee doelen, en bij elk doel een gegeven.
 
 <!--
 EXIT-TICKET (0:44 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Doelen 1, 2 en 3.

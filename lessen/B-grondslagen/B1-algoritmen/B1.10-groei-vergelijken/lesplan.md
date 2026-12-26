@@ -1,4 +1,4 @@
-# Lesplan B1.10: Groei vergelijken, van lineair tot exponentieel
+# Lesplan B1.10: Hoe snel groeit het aantal stappen?
 
 Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun je dan aan? Je leerlingen verwachten veel, maar bij een algoritme dat 2ⁿ stappen doet, mag n maar 10 groter worden. Ze rekenen zelf na hoe verschillend n, n², n³ en 2ⁿ groeien en leren dat opschrijven in O-notatie. Ze ontdekken ook dat een O(n)-algoritme bij een kleine n soms meer werk heeft dan een O(n²)-algoritme.
 
@@ -10,11 +10,11 @@ Stel dat je computer duizend keer zo snel wordt. Hoeveel grotere problemen kun j
 | **Niveau** | alleen vwo, met een eigen route bij het zelfstandig werken (basis en verdieping) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B1.9 De kortste route: een algoritme op een graaf |
-| **Volgende les** | B2.1 Rij of keten |
+| **Vorige les** | B1.9 De kortste route vinden |
+| **Volgende les** | B2.1 Array of gekoppelde lijst |
 | **Voorkennis** | stappen tellen en de verdubbelproef: bij n verdubbelen wordt het werk bij n² vier keer zo groot, bij binair zoeken komt er één stap bij (B1.7); de namen O(n), O(n²) en O(log n) als namen (B1.7); een kleiner algoritme kan een snellere computer verslaan (B1.3); het aantal routes in een ruitenketen verdubbelt per ruit (B1.9, opdracht 5); machten van 2 en 2¹⁰ ongeveer 1000 (wiskunde) |
 
-Deze les valt in leerjaar 5 en B1.7 in leerjaar 4: haal de verdubbelproef op slide 2 echt op. B1.9 kondigde aan dat deze les uitrekent hoe snel "alles proberen" groeit; dat is opdracht 6. Woorden in deze les: **exponentieel**, **polynomiaal**, **groeiklasse**, **O-notatie**, **vaste factor c** en **grens n₀**. Noem exponentieel pas na de ontdekking.
+Deze les valt in leerjaar 5 en B1.7 in leerjaar 4: haal de verdubbelproef op slide 2 echt op. De les over de kortste route (B1.9) kondigde aan dat deze les uitrekent hoe snel "alles proberen" groeit; dat is opdracht 6. Woorden in deze les: **exponentieel**, **polynomiaal**, **groeiklasse**, **O-notatie**, **vaste factor c** en **grens n₀**. Noem exponentieel pas na de ontdekking.
 
 ## Leerdoelen
 
@@ -79,18 +79,13 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slide 9, 4 minuten.** Vraag voor elke klik: "Waar gaat deze lijn heen?" Bij n = 10 haalt 2ⁿ de lijn van n³ in. Geef de namen: machten van n heten polynomiaal, 2ⁿ exponentieel. Ook n¹⁰ verliest, vanaf n = 59 (opdracht 5). Daarna controle 2.
 
-**Verbinding:** op slide 11 komt B1.7 opdracht 5c terug: de "/ 2" in n(n − 1)/2 mocht weg, en nu zie je waarom. Op slide 13 komen K en L uit B1.7 terug: bij kleine n kan het O(n²)-algoritme minder stappen doen.
+**Verbinding:** op slide 11 komt B1.7 opdracht 5e terug: de "/ 2" in n(n − 1)/2 mocht weg, en nu zie je waarom. Op slide 13 komen K en L uit B1.7 terug: bij kleine n kan het O(n²)-algoritme minder stappen doen.
 
 ## Voordoen (hardop denken)
 
 **Slide 11, 5 minuten.** Een algoritme doet 3n² + 5n + 20 stappen. Stel jezelf steeds twee vragen: "Welke term wint bij grote n?" en "Wat doet de rest?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "n = 10: 3n² is 300, de rest 70. Totaal 370, ongeveer 3,7 keer n²." |
-| 2 | "n = 100: 3n² is bijna alles. Totaal gedeeld door n² is 3,05." |
-| 3 | "n = 1000: 3,005." |
-| 4 | "n = 10 000: 3,0005. De 5n en de 20 doen er steeds minder toe. De 3 blijft: een vaste factor." |
+De zinnen per klik staan in de notities.
 
 Geef dan de regel: "Houd de grootste term en laat de vaste factor weg. 3n² + 5n + 20 is O(n²)." Een vaste factor verandert niet wat verdubbelen doet. Daarna controle 3.
 
@@ -110,7 +105,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | 2ⁿ: n = 40 kost 18 minuten. Hoe lang n = 42? | A (73 minuten) | 1 | Slide 7, klik 1 en 2 |
-| 1b | 8 | Is n¹⁰ exponentieel? (ja of nee) | Nee | 1 | Herhaal: exponentieel is 2ⁿ, waar n in de macht staat; bij n¹⁰ staat n onderaan |
+| 1b | 8 | Is n¹⁰ exponentieel? (ja of nee) | Nee | 1 | Herhaal: exponentieel is 2ⁿ, waar n in de macht staat; bij n¹⁰ is n het grondtal en 10 de macht |
 | 2 | 10 | Welk algoritme groeit bij grote n het snelst? | B (2ⁿ) | 2 | Slide 9, klik 4: wat gebeurt er na n = 10? |
 | 2b | 10 | Is 2ⁿ polynomiaal? (ja of nee) | Nee | 2 | Herhaal: polynomiaal is een macht van n; bij 2ⁿ staat n in de macht |
 | 3 | 12 | 5n³ + 40n² + 100: welke O-notatie? | D (O(n³)) | 2 | Slide 11, klik 4 |
@@ -139,18 +134,18 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 8 minuten.** Begin pas als controle 3, 4 en 5 goed gingen. Anders doe je opdracht 3a klassikaal.
 
-De slide noemt twee routes: basis en verdieping. De eerste twee minuten werkt iedereen alleen. Alles op papier, met een rekenmachine. Wie klaar is, maakt opdracht 6.
+De slide noemt twee routes: basis en verdieping. De eerste twee minuten werkt iedereen alleen. Alles op papier, met een rekenmachine. Je kijkt mee. Wie klaar is, maakt opdracht 6.
 
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
 | 2 | Wachttijden bij n² en 2ⁿ; een snellere computer | a en b in de les, c en d thuis | niet |
-| 3 | Schrijf in O-notatie | in de les | a in de les |
+| 3 | Schrijf in O-notatie | in de les | laatste twee rijen van a in de les |
 | 4 | Wat O precies zegt: c en n₀ | niet | a en b in de les, c tot en met e thuis |
-| 5 | n¹⁰ tegenover 2ⁿ | niet | a beginnen in de les, b thuis |
+| 5 | n¹⁰ tegenover 2ⁿ | niet | in de les, wat niet af is thuis |
 | 6 | Cadeaus kiezen: 2ⁿ combinaties | thuis | thuis |
 | 7 | Python: `rugzak.py` | extra | extra |
 
-Huiswerk: basis ongeveer 15 minuten, verdieping ongeveer 20 minuten. Wie bij controle 3, 4 of 5 fout had, begint met jou aan 2a (basis) of 3a (verdieping). Loop eerst langs wie bij controle 4 B of C koos. Vraag "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5).
+Huiswerk: basis ongeveer 15 minuten, verdieping ongeveer 20 minuten. Alleen opdracht 7 (extra) vraagt een computer. Wie bij controle 3, 4 of 5 fout had, begint met jou aan 2a (basis) of 3a (verdieping). Loop eerst langs wie bij controle 4 B of C koos. Vraag "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
@@ -158,7 +153,7 @@ Huiswerk: basis ongeveer 15 minuten, verdieping ongeveer 20 minuten. Wie bij con
 
 1. Een computer van 1000 keer zo snel: wat levert dat op bij 2ⁿ en bij n²? (doel 1; ongeveer 10 erbij, en n wordt ongeveer 32 keer zo groot)
 2. Zet n², 2ⁿ, n en n³ op volgorde van groei. Schrijf 7n³ + 100n in O-notatie. (doel 2; n, n², n³, 2ⁿ; O(n³))
-3. Wat zegt "is O(n²)"? Waarom wint O(n) niet bij elke n? (doel 3; vanaf een zekere n hoogstens een vaste factor keer n²; bij kleine n kan n² minder zijn, zoals n² tegen 100n bij n < 100)
+3. Wat betekent: dit algoritme is O(n²)? Waarom wint O(n) niet bij elke n? (doel 3; vanaf een zekere n hoogstens een vaste factor keer n²; bij kleine n kan n² minder zijn, zoals n² tegen 100n bij n < 100)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %, "O(n) wint altijd" … %. Wie schrijft dat O(n) altijd wint, ziet niet dat O alleen over grote n gaat. Is een vraag onder de 80%, begin B2.1 dan met één wisbordvraag van dat soort.
 
@@ -189,7 +184,7 @@ Deze les is alleen voor vwo; de differentiatie zit in de twee routes.
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, rekenmachines.
+- Per leerling een wisbordje, een stift, een rekenmachine en een briefje voor het exit-ticket.
 - [`rugzak.py`](rugzak.py) voor opdracht 7 (extra), klaargezet in de digitale leeromgeving. De tijden hangen af van de computer: meet vooraf zelf n = 16 en pas 0,09 in opdracht 7a aan als het sterk afwijkt.
 - Slide 3, 4, 7, 9, 11 en 13 zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld.
 - Bron voor de leeftijd van het heelal (slide 7, opdracht 6d): ongeveer 13,8 miljard jaar, Planck Collaboration (2020), Planck 2018 results. VI. Cosmological parameters, Astronomy & Astrophysics 641, A6, https://doi.org/10.1051/0004-6361/201833910 (geraadpleegd 7 december 2026). 2¹⁰⁰ stappen zijn dan ongeveer 2900 keer de leeftijd van het heelal.

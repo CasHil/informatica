@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "vreemde-invoer",
     "titel": "Vreemde invoer",
-    "intro": "De functie `bestel(aantal)` van een kantine-app rekent uit wat een bestelling kost: het aantal keer 2,50 euro, van een saldo van 10 euro. Elke rij is één aanroep. Bedenk eerst zelf wat eruit komt en klik dan op **Volgende**.",
+    "intro": "Wat doet een programma met vreemde invoer? Elke rij bestelt broodjes van 2,50 euro, met 10 euro saldo. Klik op **Start** en **Volgende**, en voorspel eerst.",
     "opdrachten": [
       {
         "vraag": "Voorspel `bestel(-3)`. Wat gebeurt er met het saldo?",
@@ -72,7 +72,7 @@
     "component": "Controleband",
     "slug": "invoer-controleren",
     "titel": "Invoer controleren",
-    "intro": "Dezelfde invoer gaat door twee versies van de kantine-app; de tweede accepteert alleen een heel getal van 1 tot en met 10. Met **Volgende** zie je eerst wat de versie zonder controle uitrekent, daarna wat de versie met controle doet. Geel is een uitkomst die schade kan doen.",
+    "intro": "Welke invoer houdt een controle tegen? Je ziet dezelfde invoer zonder en met controle. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Welke invoer geeft zonder controle een uitkomst zonder schade?",
@@ -113,7 +113,7 @@
     "dia": 11,
     "slug": "injectie",
     "titel": "Injectie",
-    "intro": "Elke gebruiker staat als regel in de vorm `naam=Sam;rol=gast`. De functie `is_beheerder(naam)` bouwt zo'n regel met de ingetypte naam en kijkt of `rol=beheerder` erin staat. Bedenk eerst wat eruit komt en klik dan op **Volgende**.",
+    "intro": "Wat doet een programma met een vreemde naam? Het zet de naam in een regel met een rol. Klik op **Start** en **Volgende**, en voorspel eerst.",
     "opdrachten": [
       {
         "vraag": "Wat geeft de functie voor de gewone namen Sam en Noor?",

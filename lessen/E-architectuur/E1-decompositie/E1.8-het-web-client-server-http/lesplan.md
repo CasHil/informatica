@@ -1,4 +1,4 @@
-# Lesplan E1.8: Het web: client, server en HTTP
+# Lesplan E1.8: Hoe een website op je scherm komt
 
 Op het bord staat wat een server terugstuurde. Wat heeft de browser gevraagd? Tweetallen schrijven dat bericht zo kort mogelijk op en leggen het naast het echte verzoek: een paar regels gewone tekst. Daarna delen de leerlingen een webadres op, lezen ze codes zoals 200 en 404 en tellen ze hoeveel verzoeken er nodig zijn voor één pagina met plaatjes.
 
@@ -10,8 +10,8 @@ Op het bord staat wat een server terugstuurde. Wat heeft de browser gevraagd? Tw
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | E1.7 Het internet: adressen, namen en routes |
-| **Volgende les** | E1.9 Een app ontleden in lagen |
+| **Vorige les** | E1.7 Adressen, namen en routes op internet |
+| **Volgende les** | E1.9 Een app ontleden: alle lagen samen |
 | **Voorkennis** | DNS zet een naam om in een adres en routers geven pakketjes door (E1.7); een pakketje heeft een ontvanger en een afzender (E1.6); de drie lagen fysiek, logisch en toepassing (E1.1) |
 
 E1.7 eindigde waar het pakketje bij de server aankomt; deze les kijkt wat erin zit. Zeg bij slide 5 één keer dat HTTP de afspraak van de toepassingslaag is (E1.6). "Methode" betekent hier alleen GET in een verzoek; in D1.15 is een methode iets anders. Zeg dat in één zin als een leerling erover struikelt.
@@ -136,15 +136,15 @@ De slide zegt het al: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 3 en 5. De 
 | 2 | Splits een URL, schrijf het verzoek | in de les | in de les |
 | 3 | Welke statuscode? (e extra) | in de les | in de les |
 | 4 | Wat haalt de browser op? (d extra) | in de les | extra |
-| 5 | Host, volgorde, rekenen met tijd | extra | in de les, c huiswerk |
+| 5 | Host, vooruit meesturen, rekenen met tijd | extra | in de les, c huiswerk |
 | 6 | Kijk mee in je browser | huiswerk | huiswerk |
 | 7 | Python: het verzoek sturen en aanpassen | extra | huiswerk |
 
-Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Opdracht 6 en 7 kosten thuis 10 en 15 minuten, met een computer.
+Moment 4 fout: samen opdracht 4a en 4c. Moment 5 fout: samen opdracht 1c. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 5). Opdracht 6 en 7 kosten thuis 10 en 15 minuten, met een computer. Wie thuis geen computer heeft, maakt ze op een schoolcomputer.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
+**Slide 18, 3 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Splits `https://www.example.nl/nieuws.html` in drie delen. (doel 1)
 2. Wat betekent 404? Wie maakte de fout? (doel 2)
@@ -158,7 +158,7 @@ Na de les: vraag 1 goed … %. Vraag 2: "de vrager" … %, "de server" … %, an
 ## Differentiatie havo/vwo
 
 - **Havo:** een URL splitsen, een uitwisseling lezen en een lijst verzoeken lezen (opdracht 4).
-- **Vwo:** opdracht 5: waarom de regel Host nodig is (één server, meer websites), waarom de plaatjes na de HTML komen, en rekenen met verzoeken die tegelijk lopen.
+- **Vwo:** opdracht 5: waarom de regel Host nodig is (één server, meer websites), wat er gebeurt als de server plaatjes ongevraagd meestuurt, en rekenen met verzoeken die tegelijk lopen.
 - **Sneller klaar:** opdracht 3e, 6 of 7.
 - **Meer steun nodig:** doe opdracht 1 nog eens samen, met slide 7 erbij.
 
@@ -174,7 +174,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 16. Bij slide 3 is een los briefje genoeg.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Liever live: een computer met de ontwikkelaarstools van een browser (F12, tabblad Netwerk) of het Python-programma uit opdracht 7. Probeer het vóór de les één keer: de kopregels van example.com kunnen anders zijn dan op de slides. Zeg dan: "De afspraak is hetzelfde, de details wisselen."
 - Zonder internet: slide 3 en 4 en het kader bij opdracht 7 tonen een ingekort voorbeeld (voorpagina "Example Domain", 1256 bytes). Dat is niet gemeten; het echte antwoord heeft meer kopregels.

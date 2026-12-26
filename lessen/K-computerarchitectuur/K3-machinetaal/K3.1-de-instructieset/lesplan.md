@@ -10,7 +10,7 @@ Een processor leest geen woorden. Hij ziet 108, 209, en moet daar iets mee. De k
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K2.4 Van optelsom tot rekeneenheid |
+| **Vorige les** | K2.4 De rekeneenheid: hoe een processor rekent |
 | **Volgende les** | K3.2 Programmeren in machinetaal |
 | **Voorkennis** | de kleine machine uit E1.3 (accumulator A, teller, cellen, ophalen, decoderen, uitvoeren, LAAD, TEL, AFTREK, BEWAAR, SPRING, STOP; [lesplan](../../../E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md)); `LAAD #w` en `TOON` uit E1.5 ([lesplan](../../../E-architectuur/E1-decompositie/E1.5-van-broncode-naar-machinecode/lesplan.md)); getallen met meer dan één cijfer lezen (C4.1) |
 
@@ -43,7 +43,7 @@ De doelen komen pas op slide 8: de klas ontdekt eerst zelf dat een instructie ee
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 13: hoogstens 7 minuten, met controle 6 erbij. Vanaf klik 3 zegt de klas de opcode en de operand.
 
-> **Loopt de les uit?** Laat de mondelinge vraag over K2.4 en opdracht 1d weg, en bespreek op slide 6 maar één antwoord. Kort daarna het zelfstandig werken in: havo alleen opdracht 3, vwo opdracht 3 en 5. Sla controle 3, 4, 6, 7 en 8 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat de mondelinge vraag over K2.4 en opdracht 1d weg, en bespreek op slide 6 maar één antwoord. Kort daarna het zelfstandig werken in: havo alleen opdracht 3, vwo opdracht 4a en 5. Sla controle 3, 4, 6, 7 en 8 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -84,17 +84,9 @@ Helpende vragen: "Wat hebben 108 en 209 gemeen?", "Wat is anders aan 310 en 411?
 
 ## Voordoen (hardop denken)
 
-**Slide 13, 7 minuten.** Het programma 609, 804, 701, 410, 910, 0. Eén klik per instructie. Stel bij elke klik dezelfde drie vragen: "Wat is de opcode? Wat is de operand? Wat verandert er?"
+**Slide 13, 5 minuten.** Het programma 609, 804, 701, 410, 910, 0. Eén klik per instructie. Stel bij elke klik dezelfde drie vragen: "Wat is de opcode? Wat is de operand? Wat verandert er?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "In het geheugen staan 609, 804, 701, 410, 910 en 0. De teller en A zijn 0." |
-| 1 | "Teller 0: 609. Opcode 6, dat is `LAAD #`. Operand 9. A wordt 9." |
-| 2 | "Teller 1: 804. Opcode 8, `AFTREK #`. 9 min 4 is 5." |
-| 3 | "Teller 2: 701. Opcode 7, `TEL #`. A wordt 6." |
-| 4 | "Teller 3: 410. Opcode 4, `BEWAAR`. Operand 10 is een cel. Alleen hier verandert het geheugen: cel 10 wordt 6." |
-| 5 | "Teller 4: 910. Opcode 9, `TOON`. Cel 10 komt op het scherm: 6." |
-| 6 | "Teller 5: 0. Dat is `STOP`." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 3 zegt de klas de opcode en de operand. Haakt iemand af, ga dan terug naar de kaart op slide 11 en doe die ene instructie op het bord. Sluit af met moment 5 op het wisbordje (operand).
 
@@ -126,7 +118,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 4 minuten: werkblad opdracht 2a tot en met d.**
 
-1. Jij doet a voor: "Hekje, dus opcode 6. Operand 12. Dat is 612."
+1. Ik doe a voor: "Hekje, dus opcode 6. Operand 12. Dat is 612."
 2. Samen b (905): vraag "Wat is het eerste cijfer, en wat zeggen de laatste twee?" De klas zegt opcode en operand.
 3. Iedereen doet c en d alleen op het wisbordje. Klik daarna de antwoorden.
 
@@ -134,18 +126,18 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 11 minuten.** Begin pas als controle 6, 7 en 8 goed gingen. Anders doe je eerst opdracht 2e en 2f samen en houd je minder tijd over. Alles kan op papier.
 
-De route staat op de slide: havo maakt opdracht 2e, 2f, 3 en 4, vwo opdracht 3, 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6.
+De route staat op de slide: havo maakt opdracht 2e, 2f, 3 en 4, vwo opdracht 4a, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie bij havo klaar is, maakt opdracht 6.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | ontdekken | Wat betekent elk getal? | samen | samen |
 | 2 | vastzetting | Omzetten (a tot en met d samen) | e en f | overslaan |
-| 3 | vastzetting | Een programma van getallen uitvoeren | in de les | in de les |
-| 4 | synthese | 5 × x bouwen, in woorden en getallen | in de les | in de les |
+| 3 | vastzetting | Een programma van getallen uitvoeren | in de les | huiswerk |
+| 4 | synthese | 5 × x bouwen, in woorden en getallen | in de les | a in de les, b huiswerk |
 | 5 | verdieping | Een instructie `MAAL` erbij | extra | in de les |
-| 6 | synthese | 10 × x in hoogstens 10 instructies | extra | extra |
+| 6 | synthese | 10 × x in hoogstens 10 instructies | extra | in de les |
 
-Wat niet af is, is huiswerk (ongeveer 10 minuten). Wie bij controle 6, 7 of 8 onder de 80% zat, doet eerst met jou opdracht 2e. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4: probeer x is 3).
+Huiswerk, ongeveer 10 minuten: havo wat niet af is, vwo opdracht 3 en 4b. Wie bij controle 6, 7 of 8 onder de 80% zat, doet eerst met jou opdracht 2e. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4: probeer x is 3).
 
 ## Afsluiting (exit-ticket)
 
@@ -181,6 +173,6 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: 12 … %, 9 of 3 …
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (met de instructiekaart op de achterkant).
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (met de instructiekaart op de achterkant). Deel het uit bij slide 5, niet eerder.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Echte instructiesets hebben veel meer instructies, andere codes en meestal bytes in plaats van decimale getallen.

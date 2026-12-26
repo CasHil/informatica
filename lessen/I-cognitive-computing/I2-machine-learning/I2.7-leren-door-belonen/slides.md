@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I2.7 Leren door belonen"
+title: "I2.7 Reinforcement learning: leren door belonen"
 info: Informatica vwo, thema I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
 ---
 
 # Leren door belonen
 
-Zonder goed antwoord
+Kun jij winnen als niemand helpt?
 
 <!--
-Les I2.7 (alleen vwo). Vorige les in het thema: I3.2 Eindopdracht (I2.7 en I3.3 zijn verdieping voor vwo). Volgende les: I3.3 Onder de motorkap: gradiënten volgen.
+Les I2.7 (alleen vwo). Vorige les in het thema: I3.2 Eindopdracht (I2.7 en I3.3 zijn verdieping voor vwo). Volgende les: I3.3 Gradiënten: hoe een AI-model zichzelf verbetert.
 Klaarleggen: wisbordjes en stiften, werkblad I2.7 (één per leerling), exit-tickets. Ik bedien de ontdekslide (4) in het venster dat de klas ziet.
 -->
 
@@ -20,9 +20,11 @@ Klaarleggen: wisbordjes en stiften, werkblad I2.7 (één per leerling), exit-tic
 clicks: 1
 ---
 
-# Wat stond bij elk voorbeeld bij de lijn door acht punten?
+# Wat stond er bij elk voorbeeld?
 
-<Keuze :opties="['Hoeveel beloning het kreeg', 'Het goede cijfer erbij', 'Alleen de uren', 'Niets']" :goed="1" />
+Denk aan de lijn door acht punten.
+
+<Keuze :opties="['Hoeveel beloning het kreeg', 'Het goede cijfer', 'Alleen de uren', 'Niets']" :goed="1" />
 
 <!--
 VOORKENNIS (0:00 tot 0:04). Ophalen uit I2.2. Iedereen schrijft een letter op het wisbordje. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
@@ -38,7 +40,7 @@ layout: statement
 
 # Drie automaten, twaalf trekkingen
 
-Jullie kiezen: haal zoveel mogelijk munten.
+Haal samen zoveel mogelijk munten. Werkblad: alleen opdracht 1.
 
 <!--
 ONTDEKKEN (0:04 tot 0:05). Spelregels. Drie automaten A, B en C. Elke trekking geeft een munt of niets. Ik zeg niet welke automaat goed is, en ik zeg niet dat ze verschillen.
@@ -81,9 +83,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: het verschil, in twee zinnen
-- Bijstellen: nieuwe schatting uitrekenen na beloning
-- Uitleggen: waarom verkennen, en aanwijzen in code
+- Uitleggen wat leren door belonen anders maakt
+- Een schatting bijstellen na een beloning
+- Uitleggen waarom een systeem soms anders kiest
 
 </Stagger>
 
@@ -147,6 +149,8 @@ clicks: 8
 
 # Elke trekking schuift een schatting een stukje op
 
+Schatting: hoe groot lijkt de kans op een munt?
+
 <SchattingSpoor />
 
 <!--
@@ -187,6 +191,8 @@ clicks: 1
 
 # Nu jij: drie trekkingen na elkaar
 
+Reken trekking 2 uit op je wisbordje.
+
 | trekking | beloning | schatting was | verrassing | verandering | wordt |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 1 | 0,50 | 0,50 | 0,10 | 0,60 |
@@ -220,9 +226,9 @@ Heeft minder dan 80% het goed, dan doe ik trekking 3 samen op het bord, met de v
 clicks: 3
 ---
 
-# Alleen de beste kiezen? Dat gaat mis
+# Alleen de beste kiezen: gaat dat goed?
 
-Verkennen: soms iets anders proberen. Benutten: de beste kiezen.
+<p v-click="3">Verkennen: soms iets anders proberen. Benutten: de beste kiezen.</p>
 
 <VerkenCurve />
 
@@ -301,19 +307,22 @@ Heeft minder dan 80% het goed, dan lees ik de vier regels hardop: "als het toeva
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk op het werkblad
 
-- Basis: opdracht 3 en 4. Verdieping: 5 en 4a.
+- Trekking 3 fout? Opdracht 3 en 4. Goed? 5 en 4a.
 - Alleen, de eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 6. Ik kijk mee.
+- Klaar? Opdracht 6.
+
+Thuis basis: 6a tot 6c. Thuis verdieping: 4 en 6.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3 en 5 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 2 nog eens klassikaal.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
-Basis: 3 (4 minuten) en 4 (4 minuten). Verdieping: 5 (6 minuten, een beloning die pas aan het eind komt) en 4a (2 minuten). Opdracht 4b en 6 zijn huiswerk. Opdracht 6 heeft een computer met Python nodig.
+Wie de vraag over trekking 3 (controle 3) fout had, doet basis; wie hem goed had, doet verdieping.
+Basis: 3 (4 minuten) en 4 (4 minuten). Verdieping: 5 (6 minuten, een beloning die pas aan het eind komt) en 4a (2 minuten). Huiswerk: basis 6a tot en met 6c (ongeveer 20 minuten), verdieping 4b tot en met 4d en 6 (ongeveer 40 minuten). Opdracht 6 heeft een computer met Python nodig. Wie thuis geen computer heeft, schrijft bij 6a alleen de voorspelling op en draait het programma op school.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 -->
 
@@ -321,9 +330,11 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 
 # Wat neem je mee uit deze les?
 
-1. Wat is het verschil met leren van voorbeelden?
-2. Schatting 0,30. De trekking geeft een munt. Nieuwe schatting?
+1. Wat is anders aan belonen dan aan voorbeelden?
+2. Schatting 0,30, dan een munt. De nieuwe schatting?
 3. Waarom kiest het systeem soms willekeurig?
+
+Schrijf je antwoorden met je naam op een briefje.
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.

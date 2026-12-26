@@ -28,8 +28,7 @@ const k = computed(() => Math.min(3, $clicks.value ?? 0))
       <g class="pnp-laag" :class="{ 'is-aan': k >= 2 }">
         <ellipse cx="140" cy="235" rx="120" ry="75" class="pnp-p" />
         <text x="140" y="205" class="pnp-naam is-p" text-anchor="middle">P: ook snel te vinden</text>
-        <text x="140" y="240" class="pnp-chip" text-anchor="middle">sorteren</text>
-        <text x="140" y="268" class="pnp-chip" text-anchor="middle">kortste route</text>
+        <text x="140" y="254" class="pnp-chip" text-anchor="middle">route onder 10 km?</text>
       </g>
       <g class="pnp-laag" :class="{ 'is-aan': k >= 1 }">
         <text x="217" y="376" class="pnp-chip" text-anchor="middle">handelsreiziger</text>
@@ -55,8 +54,7 @@ const k = computed(() => Math.min(3, $clicks.value ?? 0))
       <g class="pnp-laag" :class="{ 'is-aan': k >= 2 }">
         <ellipse cx="230" cy="218" rx="170" ry="85" class="pnp-p" />
         <text x="230" y="186" class="pnp-naam is-p" text-anchor="middle">P: ook snel te vinden</text>
-        <text x="230" y="222" class="pnp-chip" text-anchor="middle">sorteren</text>
-        <text x="230" y="254" class="pnp-chip" text-anchor="middle">kortste route</text>
+        <text x="230" y="238" class="pnp-chip" text-anchor="middle">route onder 10 km?</text>
       </g>
       <g class="pnp-laag" :class="{ 'is-aan': k >= 3 }">
         <ellipse cx="660" cy="236" rx="135" ry="62" class="pnp-vraag" />

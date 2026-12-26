@@ -1,17 +1,17 @@
-# Lesplan M2.2: Meten, beslissen, bijsturen: de regelkring
+# Lesplan M2.2: De regelkring: meten, beslissen en bijsturen
 
 Hoe houd je een kamer op 20 graden? Een vast schema werkt prima, tot er een raam opengaat of het buiten kouder wordt. Een regeling die blijft meten, redt zich wel. De klas voorspelt en ziet het verschil in de grafiek. De leerlingen wijzen daarna in andere systemen aan wat er meet, wat beslist en wat bijstuurt, en verklaren waarom de temperatuur toch steeds wat schommelt.
 
 | | |
 | --- | --- |
 | **Code** | M2.2 |
-| **Domein** | M Physical computing, subdomein M2 Ontwikkeling |
+| **Domein** | M Physical computing, subdomein M2 Besturen |
 | **Eindtermen** | M2 (fysieke systemen en processen modelleren met het oog op realtime besturing en daarmee een systeem bouwen dat ze bewaakt en bestuurt), M1 (sensor en actuator functioneel beschrijven als onderdelen van een kring) |
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.1 Een proces als toestandsdiagram |
-| **Volgende les** | M2.3 Op tijd reageren |
+| **Vorige les** | M2.1 Een apparaat beschrijven met een toestandsdiagram |
+| **Volgende les** | M2.3 Hoe snel moet een besturing reageren? |
 | **Voorkennis** | een functie met parameter en `return` (D1.10, D1.11); `if` en `while True` (D1.5, D1.7); een ruwe sensorwaarde omrekenen met twee ijkpunten (M1.4); sensor, actuator en de pinnen van de micro:bit (M1.2, M1.3); een proces met toestanden, gebeurtenissen en acties (M2.1) |
 
 De sensor in `kamer_wereld.py` is dezelfde als in M1.4: `graden = (ruw - 140) * 40 / 128`. M2.3 gaat ervan uit dat de klas weet dat in de nagebootste kamer 1 seconde slapen 1 minuut is; zeg dat op slide 8. M2.7 (alleen vwo) gaat verder met het slingeren en de getallen van deze kamer (21,9 graden, 7 keer schakelen). Noem M2.7 dus alleen als vwo-vervolg.
@@ -87,13 +87,7 @@ Helpende vragen: "Wat doet plan 2 anders?" en "Wat moet plan 1 weten om te werke
 
 **Slide 8, 4 minuten.** De aan/uit-regelaar, één klik per denkstap. Haakt een leerling af, laat die dan op het bord de waarde van `temperatuur` en de uitkomst van `regel` in een tabelletje zetten.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 (regel 1) | "Het doel staat bovenaan, één keer. Wil je 22 graden, dan verander je alleen dit." |
-| 2 (regel 3 tot en met 6) | "De regelaar is een functie. Hij krijgt de temperatuur en geeft 1 of 0 terug: aan of uit. Kouder dan het doel? Dan aan. Anders uit." |
-| 3 (regel 8 tot en met 10) | "In de lus eerst meten. De sensor geeft een ruwe waarde, en met de ijking van M1.4 maak ik er graden van." |
-| 4 (regel 11) | "Bijsturen. Eerst beslist `regel(temperatuur)`, daarna schrijft `pin1` de uitkomst naar de verwarming." |
-| 5 (regel 12) | "Een kamer verandert langzaam. In de nabootsing is één seconde slapen één minuut in de kamer." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij: "Er is geen variabele `toestand`. De meting zegt alles. Het voetgangerslicht in M2.1 moest wel iets onthouden."
 
@@ -121,15 +115,17 @@ Wat een fout antwoord betekent:
 
 **Slide 13, 5 minuten: werkblad opdracht 1.**
 
+Deel het werkblad uit terwijl slide 12 nog staat: slide 13 toont de code van opdracht 1a.
+
 1. Jij doet: "Een koelkast moet koud blijven, dus het teken draait om. Bij de verwarming stond kleiner dan, hier groter dan."
 2. Wij doen: de klas zegt welke getallen er op de lege plekken komen (1 voor koelen aan, 0 voor uit). Vraag bij aarzeling: "Wanneer moet de koeling aan: als het warmer of kouder is dan 5?"
-3. Jij doet: moment 6 op het wisbordje, daarna de tabel van opdracht 1b.
+3. Jij doet: toon slide 13, moment 6 op het wisbordje, daarna de tabel van opdracht 1b.
 
 ## Zelfstandig werken
 
 **Slide 14, 11 minuten.** Begin pas als moment 4 tot en met 6 goed gingen. Anders doe je opdracht 1b eerst samen.
 
-Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2c en 3a. Wie opdracht 1b lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten.
+Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2c en 3a. Wie opdracht 1b lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
@@ -148,7 +144,7 @@ Huiswerk: havo opdracht 4 (ongeveer 15 minuten, computer nodig); vwo opdracht 3b
 **Slide 15, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Een regelkring stuurt een proces. Welke drie andere onderdelen heeft de kring, en wat is de terugkoppeling? (doel 1; sensor, regelaar, actuator en de terugkoppeling)
-2. `DOEL` is 20. Wat geven `regel(19.9)` en `regel(20.0)`? (doel 2; 1 en 0)
+2. `DOEL` is 18. Wat geven `regel(18.0)` en `regel(17.5)`? (doel 2; 0 en 1)
 3. Waarom schommelt de temperatuur bij aan/uit regelen? (doel 3; de verwarming reageert traag)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 3 onder de 80%, laat dan aan het begin van M2.3 slide 10 van deze les nog eens zien. Is vraag 2 onder de 80%, laat dan `regel(20.1)` en `regel(19.99)` op het bord invullen.
@@ -176,7 +172,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit vlak vóór slide 13.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1), `kamer_wereld.py` (de nagebootste kamer) en `regelkring.py` (opdracht 4 en 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. De uitkomsten zijn bij elke run gelijk. Op een echte micro:bit zet je `from microbit import *` bovenaan en kopieer je daaronder het programma vanaf `DOEL = 20`.
 - De kamer is een eenvoudig model, geen natuurkunde: traagheid 0,1 per minuut, afkoeling 0,03 per graad verschil per minuut, de verwarming geeft 0,01 graad per procent per minuut. Dezelfde regels staan in `regelaar.py` van M2.7.

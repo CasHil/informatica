@@ -1,4 +1,4 @@
-# Antwoorden L4.1: Afluisteren, vervalsen en platleggen
+# Antwoorden L4.1: Aanvallen op een netwerk: afluisteren, vervalsen, platleggen
 
 ## Opdracht 1
 
@@ -7,7 +7,7 @@
 | a (T1) | Op de open wifi, aan het begin van de route | Leest mee | Vertrouwelijkheid | Passief: niemand merkt het |
 | b (T1) | Op de route, bij een tussenstation | Verandert de betaalopdracht | Integriteit | Actief: het bedrag of rekeningnummer klopt niet |
 | c (T2) | Bij de afzender: het Van is vervalst | Vervalst de afzender | Integriteit (het bericht is niet van wie het zegt) | Actief. Dit is een voorbeeld van social engineering (F4.1): het gaat ook om de mens |
-| d (T2) | Op de wifi: de aanvaller is de wifi | Is de tussenman: leest en kan veranderen | Vertrouwelijkheid en integriteit | Actief mogelijk; hij kan ook alleen meelezen |
+| d (T2) | Op de wifi: de aanvaller is de wifi | Is de tussenman: leest en kan veranderen | Vertrouwelijkheid en integriteit | Actief: hij doet zich voor als het café. "Passief" is ook goed als de leerling uitlegt dat hij alleen meeleest |
 
 Controle 5 (slide 16) is opdracht 1d: antwoord C. Een leerling die alleen "vertrouwelijkheid" schrijft, mist dat de tussenman ook kan veranderen.
 
@@ -66,6 +66,8 @@ Wat telt: elke plek een bruikbare aanvaller en een kloppende handeling; de leerl
 **d.** (T2) Tot 150 nepverzoeken per seconde: 50 + 150 = 200, precies de capaciteit. Daarboven valt een deel weg. De lus met stappen van 10 laat 160 als eerste met verlies zien, dus 150 is de laatste waarbij niemand iets merkt. Controle met `aandeel(200, 50, 150)`: 1.0, en `aandeel(200, 50, 151)`: iets minder dan 1.
 
 **e.** (I) Bijvoorbeeld: in het echt valt niets precies willekeurig weg; de server kan trager worden voor iedereen; echte klanten proberen het opnieuw (L1.3) en maken de volle rij nog voller (L1.4); en de functie zegt niets over wie de nepverzoeken zijn.
+
+**f.** (I) Nee. Bij elk vast aantal servers bestaat een aantal nepverzoeken dat groter is dan wat ze samen aankunnen. Meer servers maken de aanval duurder, niet onmogelijk.
 
 ## Exit-ticket
 

@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "O2.4 Twee versies vergelijken"
+title: "O2.4 Twee ontwerpen vergelijken: is B echt beter?"
 info: Informatica vwo, keuzethema O Usability, subdomein O2 Gebruikersonderzoek.
 layout: cover
 ---
 
-# Is B echt beter?
+# Twee ontwerpen vergelijken
 
-Twee versies vergelijken
+Is B echt beter?
 
 <!--
-Les O2.4 (alleen vwo). Vorige les in het thema: O2.3 Van resultaten naar verbeterpunten.
+Les O2.4 (alleen vwo). Vorige les: O3.3. Deze les bouwt voort op O2.3 Van testresultaten naar verbeterpunten.
 Klaarleggen: per tweetal een dobbelsteen (of een dobbelsteen-app op de telefoon, als de school dat toestaat), wisbordjes en stiften, werkblad O2.4, exit-tickets.
 Zet schudtest.py en valsalarm.py klaar in de digitale leeromgeving; de code van allebei staat ook op het werkblad.
 Het bord is leeg: ik teken er straks een tabel met twee kolommen op.
@@ -23,8 +23,6 @@ clicks: 1
 ---
 
 # Welke uitkomst is een meting?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['De gebruiker vond de test leuk', 'Het ontwerp is rommelig', 'De gebruiker bestelde in 48 seconden', 'De gebruiker lijkt tevreden']" :goed="2" />
 
@@ -54,7 +52,7 @@ Mondelinge vraag uit D1.2 en D1.14 (een eerdere unit): "vaker is 0. Een lus telt
 
 # Twee gelijke knoppen: hoe vaak verschilt het?
 
-Versie A en B zijn precies hetzelfde. Elk 10 gebruikers, bij ongeveer 2 van de 3 lukt de taak. Hoe vaak verschilt het aantal geslaagden met 2 of meer?
+A en B zijn precies hetzelfde, elk met 10 gebruikers. Bij ongeveer 2 van de 3 lukt het. Hoe vaak schelen ze 2 of meer geslaagden?
 
 - **A** Bijna nooit (minder dan 1 op 10)
 - **B** Soms (ongeveer 1 op 4)
@@ -125,9 +123,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: waarom een verschil toeval kan zijn
-- Aflezen: wat de toevalskans betekent
-- Kiezen: aangetoond of niet, met het getal
+- Uitleggen waarom een verschil toeval kan zijn
+- Zeggen wat de toevalskans betekent
+- Met een getal kiezen: aangetoond of niet
 
 </Stagger>
 
@@ -141,7 +139,7 @@ Nog niet in deze stap: formules, de woorden p-waarde en t-toets, en wanneer je m
 clicks: 4
 ---
 
-# Doe alsof er geen verschil is, en schud
+# Alle gebruikers in één pot, en schudden
 
 <Schudden />
 
@@ -292,11 +290,13 @@ clicks: 1
 
 40 per versie. A: 24 gelukt. B: 32 gelukt. Uitvoer van de schudtest: `0.043`
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Schrijf op je wisbordje: aangetoond of niet, en wie hoger scoort.
+
+<v-click>
 
 Aangetoond: toeval geeft zo'n verschil in 4,3% van de rondes. B scoort hoger.
 
-</div>
+</v-click>
 
 <!--
 CONTROLE 4 (0:32 tot 0:35). De klas schrijft en laat het zien op het wisbordje. Dit is "jij doet": iedereen schrijft zelf een zin, daarna kijkt de buur mee. Loopt iemand vast, dan help ik met een vraag ("Is 0.043 kleiner of groter dan 0,05, en welk woord hoort daarbij?").
@@ -309,22 +309,17 @@ Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld op het bord (20 pe
 
 # Draai nu zelf de schudtest
 
-- Basis: opdracht 2, a tot en met d
-- Verdieping: 2a, 2c, dan 3
-- De eerste twee minuten werk je zonder hulp
-- Vast? Eerst je buur, dan ik
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+- Basis: opdracht 2. Thuis 4.
+- Verdieping: 2a, 2c, 3a. Thuis 2b, 2d, 3, 5.
+- Werk eerst twee minuten alleen.
+- Vast? Lees een hint. Klaar? Opdracht 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 2 en 3 goed gingen en minstens de helft van de zinnen bij controle 4 goed was.
 Ik zeg de zes punten: wat (de route), hoe (alleen achter een eigen computer, de eerste twee minuten zonder hulp), hoe lang (de timer, tien minuten), hulp (eerst je buur, dan ik), het werk (ik lees de conclusies mee; het werkblad neem je mee: wat niet af is, is huiswerk, en je levert het de volgende les in) en klaar (opdracht 6). Start met het bestand schudtest.py.
+Achteraan op het werkblad staan hints per opdracht.
 Wie bij controle 2 tot en met 4 fout had, werkt eerst met mij aan opdracht 2a. Ik vraag "Hoe controleer je dat je conclusie bij de toevalskans past?".
 Computers starten kost ongeveer 2 minuten; reken dat mee. Ik loop eerst langs de leerlingen die bij een wisbordje twijfelden.
 Basis: drie meetuitkomsten door het bestand laten draaien en een conclusie schrijven. Verdieping: twee uitkomsten, en dan zelf onderzoeken hoe vaak een test een vals alarm geeft.
@@ -353,7 +348,7 @@ layout: end
 
 # Wat als het verschil klein is, maar aangetoond?
 
-Opdracht 5 op het werkblad
+Opdracht 5 op het werkblad (verdieping)
 
 <!--
 AFSLUITING (0:49). Een vraag om mee te nemen: 5000 gebruikers per versie, een verschil van 2 procentpunt, aangetoond. Is het de moeite? Dat staat in opdracht 5 van het werkblad (huiswerk, verdieping). Geen belofte over de volgende les.

@@ -1,4 +1,4 @@
-# Antwoorden I3.1: Practicum, een eigen model trainen
+# Antwoorden I3.1: Practicum: je eigen AI-model trainen
 
 Alle uitvoer is gemeten met Python en de bestanden `voorbeelden.txt` (zes tekeningen) en `test_voorbeeld.txt` (twaalf tekeningen). De tekeningen van leerlingen verschillen, dus hun scores ook.
 
@@ -12,7 +12,7 @@ def voorspel(gewichten, bias, pixels):
     return 1 / (1 + math.exp(-som))
 ```
 
-Het hele werkende programma staat in [`leer_compleet.py`](materiaal/leer_compleet.py). Zonder de lus (de leerlingversie) is `som` alleen de bias; het model geeft voor elke tekening hetzelfde getal terug. Op de zes startvoorbeelden scoort het dan 3 van 6 (50%), op `test_voorbeeld.txt` 6 van 12 (50%). Dat is wat je op het scherm ziet als `voorspel` nog niet klopt.
+Het hele werkende programma staat in [`leer_compleet.py`](uitwerking/leer_compleet.py). Wil je het draaien, zet het dan in dezelfde map als `voorbeelden.txt`. Zonder de lus (de leerlingversie) is `som` alleen de bias; het model geeft voor elke tekening hetzelfde getal terug. Op de zes startvoorbeelden scoort het dan 3 van 6 (50%), op `test_voorbeeld.txt` 6 van 12 (50%). Dat is wat je op het scherm ziet als `voorspel` nog niet klopt.
 
 Veelgemaakte fouten:
 
@@ -110,10 +110,18 @@ De enige fout is een L die voor een T werd aangezien. Het model herkent T's bete
 
 O en X: de verschillen zijn groter (een O heeft een ring van zwarte vakjes, een X twee diagonalen), dus de score is meestal hoger. Het model heeft nog steeds geen idee van vorm: een O die verschoven staat, is voor het model een andere tekening. Eigen antwoord; kijk of het tweetal meet en een reden noemt.
 
+## Fop je model (extra)
+
+**a.** (T2) Bijvoorbeeld een kleine T linksonder: twee lege regels, dan `###..`, `.#...` en `.#...`. Het model van de zes startvoorbeelden zegt dan L.
+
+**b.** (I) De zwarte vakjes liggen waar het model negatieve gewichten heeft, links en onderaan. Het model telt zwarte vakjes per plek en kent de vorm niet.
+
+**c.** (I) Alleen als er van elke plek en grootte voorbeelden zijn. Zelfs dan is het niet zeker: een model met één neuron geeft elk vakje maar één gewicht, voor alle plekken van de T samen.
+
 ## Reflectieformulier
 
 1. (R, doel 1) Tekeningen van T en L, elk met de letter erboven. Beide letters moeten erin: het model leert door te vergelijken; heeft het alleen T's, dan is "altijd T" al 100% goed en leert het niets. Veelgemaakt: "zodat er genoeg tekeningen zijn" (telt alleen aantal, niet de letters), of alleen de eigen tekeningen noemen en de letters vergeten.
-2. (I, doel 2) Het model is overfit op de eigen tekeningen (de trainingsdata); op andermans tekeningen (testdata) zie je hoe goed het ook nieuwe voorbeelden aankan. Een goed antwoord noemt "nieuwe voorbeelden" of "testdata" en een reden voor het verschil, zoals te weinig of te gelijke tekeningen. Veelgemaakt: "het model is slecht" of "het model rekent fout" (de leerling zoekt de fout in de code in plaats van in de voorbeelden), of "de buren tekenen slecht".
+2. (I, doel 2) Het model is overfit op de eigen tekeningen (de trainingsdata); op andermans tekeningen (testdata) zie je hoe goed het ook nieuwe voorbeelden aankan. Een goed antwoord noemt "nieuwe voorbeelden" of "testdata" en een reden voor het verschil, zoals te weinig of te gelijke tekeningen. Is het verschil klein, dan is "geen overfit, want beide scores zijn hoog" goed. Veelgemaakt: "het model is slecht" of "het model rekent fout" (de leerling zoekt de fout in de code in plaats van in de voorbeelden), of "de buren tekenen slecht".
 3. (I, doel 3) Een vakje met een hoog positief gewicht dat bij de fout hoort, of een vakje dat alleen in de trainingsdata zwart was. Een antwoord met rij en kolom is sterk. Veelgemaakt: "het model is dom" zonder vakje, of het gewicht noemen zonder te zeggen waarom het bij de fout hoort.
 4. Eigen antwoord (geen label).
 

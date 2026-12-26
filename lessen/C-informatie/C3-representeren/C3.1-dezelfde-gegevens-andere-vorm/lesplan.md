@@ -1,4 +1,4 @@
-# Lesplan C3.1: Dezelfde gegevens, andere vorm
+# Lesplan C3.1: Dezelfde gegevens op verschillende manieren opschrijven
 
 In welke klas zit Daan? Van vier leerlingen staan de gegevens in vier verschillende vormen, en in twee daarvan is het antwoord niet te vinden. De klas ontdekt zo dat elke vorm iets anders bewaart. De leerlingen schrijven gegevens in meer dan één vorm op, zeggen wat er onderweg verdwijnt en voorspellen wat een lus doet die een lijst met kaarten omzet in een dictionary.
 
@@ -10,9 +10,9 @@ In welke klas zit Daan? Van vier leerlingen staan de gegevens in vier verschille
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C2.1 Welke gegevens zitten er in deze situatie? |
-| **Volgende les** | C3.2 Representaties vergelijken |
-| **Voorkennis** | een kaart per ding (C2.1); lijsten, `append` en `for` (D1.13, D1.14); dictionaries (D1.16); een lijst van dictionaries (D1.17); tekstbestanden (D1.18) |
+| **Vorige les** | C2.1 Gegevens herkennen in een situatie |
+| **Volgende les** | C3.2 De beste vorm voor je gegevens kiezen |
+| **Voorkennis** | een kaart per ding (C2.1, gegevens in een verhaal zoeken); lijsten, `append` en `for` (D1.13, D1.14); dictionaries (D1.16); een lijst van dictionaries (D1.17); tekstbestanden (D1.18) |
 
 ## Leerdoelen
 
@@ -24,7 +24,7 @@ Aan het eind van de les kan de leerling:
 
 De doelen komen pas op slide 6: de klas ziet eerst zelf dat twee van de vier vormen de klas weglaten.
 
-Zeg tot slide 7 "vorm", daarna "representatie". Het woord "tabel" is geen vakterm in deze les; dat komt in C5.
+Zeg tot slide 7 "vorm", daarna "representatie". Het woord "tabel" is geen vakterm in deze les; dat komt in C5 (tabellen).
 
 ## Lesverloop in één oogopslag
 
@@ -42,7 +42,7 @@ Zeg tot slide 7 "vorm", daarna "representatie". Het woord "tabel" is geen vakter
 
 Het langste stuk uitleg achter elkaar is het voordoen van de lus op slide 11: 4 minuten, met één klik per denkstap.
 
-> **Loopt de les uit?** Laat de voorspelling bij moment 4 weg. Laat bij het zelfstandig werken alleen opdracht 3 maken; opdracht 4 wordt huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Laat de voorspelling bij moment 4 weg; opdracht 3 oefent doel 3 ook. Laat bij het zelfstandig werken alleen opdracht 3 maken; opdracht 4 (havo) of 5 (vwo) wordt huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -83,14 +83,7 @@ Helpende vragen: "Wat gebeurt er met de klas in vorm 1?" en "Welke vorm zou je k
 
 **Slide 11, 4 minuten.** Een lus zet twee kaarten om in een dictionary van naam naar cijfer. Noem bij elke klik de waarden hardop.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De lijst met twee kaarten staat klaar. Ik maak een lege dictionary, vóór de lus." |
-| 2 | "De lus pakt de eerste kaart: die van Sam." |
-| 3 | "Ik haal de naam uit de kaart: `naam` is `"Sam"`." |
-| 4 | "Naam als sleutel, cijfer als waarde. De klas laat ik liggen: mijn keuze." |
-| 5 tot 7 | "Weer een kaart, weer een naam, weer een laatje erbij." |
-| 8 | "Wat laat print zien? Wat denken jullie?" Klik pas na de voorspelling. |
+De zinnen per klik staan in de notities. Vraag vóór klik 8: "Wat laat print zien?" Klik pas na de voorspelling.
 
 Een leerling legt na klik 8 uit waarom de klas er niet in staat. Haakt iemand af, ga dan terug naar klik 1 en vraag: "Welke kaart pakt de lus nu?"
 
@@ -103,7 +96,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 7 | Is `{"Sam": 7.5}` een kaart van Sam, ja of nee? | Nee | 1 | Zet vorm 2 en vorm 3 van slide 4 naast elkaar |
 | 2 | 8 | Liedjes als `{"Zomer": 3.2, "Regen": 2.8}`: wat is weg? | B (de artiest) | 2 | Nog een voorbeeld: vorm 2 van slide 4 heeft geen klas |
 | 3 | 10 | Kun je de klassen terugmaken uit naam en cijfer? | D (nee) | 2 | Terug naar slide 9: "Waar staat de klas van Sam?" |
-| 4 | 12 | Wat staat er in `klassen` na de lus? | B (de klas van elke leerling) | 3 | Loop de lus met twee kaarten na op het bord |
+| 4 | 12 | Wat staat er in `uitkomst` na de lus? | B (de klas van elke leerling) | 3 | Loop de lus met twee kaarten na op het bord |
 | 5 | 13 | Opdracht 2c | "Wie schreef Maanbrug?" of "Welke boeken schreef Noor Smit?" | 1 en 2 | Doe opdracht 2b nog eens samen |
 
 Wat een fout antwoord betekent:
@@ -129,10 +122,10 @@ Wat een fout antwoord betekent:
 | --- | --- | --- | --- | --- |
 | 3 | Wat staat er na de lus? | 4 | in de les | in de les |
 | 4 | De uitleningen in twee vormen | 6 | in de les | huiswerk |
-| 5 | Een tekstbestand inlezen | 8 | extra | in de les |
+| 5 | Een tekstbestand inlezen | 8 | extra | a tot en met c in de les (6), d huiswerk |
 | 6 | Je eigen gegevens in vier vormen | 10 | extra | extra |
 
-Wat niet af is, is huiswerk. Wie wil, typt de lussen thuis over in Python. Vraag tijdens het rondlopen "Welke kaart pakt de lus nu?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4).
+Huiswerk havo: wat niet af is van 3 en 4. Huiswerk vwo: 4 en 5d, ongeveer 8 minuten. Een computer is niet nodig. Wie wil, typt de lussen thuis over in Python. Vraag tijdens het rondlopen "Welke kaart pakt de lus nu?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -149,7 +142,7 @@ Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%,
 ## Differentiatie havo/vwo
 
 - **Havo:** opdracht 3 en 4: de lus voorspellen en de uitleningen in twee vormen schrijven.
-- **Vwo:** opdracht 3 en 5: een tekstbestand inlezen met `split(";")` en `float()`. Ze zien dat een tekstbestand alles als tekst bewaart: "7.5" is geen 7.5.
+- **Vwo:** opdracht 3 en 5a tot en met c (thuis 4 en 5d): een tekstbestand inlezen met `split(";")` en `float()`. Ze zien dat een tekstbestand alles als tekst bewaart: "7.5" is geen 7.5.
 - **Sneller klaar:** opdracht 6.
 - **Meer steun nodig:** doe opdracht 3a met de leerling samen.
 
@@ -168,5 +161,5 @@ Na de les: noteer per vraag hoeveel procent het goed had. Is dat minder dan 80%,
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Geen computer nodig.
 - Python toont een dictionary met enkele aanhalingstekens (`{'Sam': 7.5}`). Zeg dat bij slide 11.

@@ -10,8 +10,8 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D2.5 Herschrijven: zelfde gedrag, betere code |
-| **Volgende les** | C1.1 Gegevens, informatie en waarvoor je ze verwerkt |
+| **Vorige les** | D2.5 Code herschrijven zonder dat het gedrag verandert |
+| **Volgende les** | C1.1 Gegevens en informatie: wat is het verschil? |
 | **Voorkennis** | het eigen practicumprogramma met eisen, eindbalans en tests (D1.22 tot en met D1.25); een melding in drie delen: wat ik deed, wat ik verwachtte, wat er gebeurde (D1.24); de vijf vragen voor leesbare code (D1.20); `for` en `while` (D1.7, D1.8); sporen (D2.1); testgevallen en `assert` (D2.3); herschrijven in kleine stappen (D2.5) |
 
 ## Leerdoelen
@@ -78,8 +78,8 @@ Vraag daarna: "Wat waren de drie delen?" Zeg: "Vandaag kijk je ook naar de code 
 
 **Slide 7, 3 minuten.** Drie criteria, één per klik. Vraag eerst: "Waar ken je dit van?"
 
-- "Werkt: doet het wat de eisen zeggen, ook bij een rand en iets ongeldigs? Dat test je door het te gebruiken, zoals in D1.24 en D2.3."
-- "Leesbaar: de vijf vragen van D1.20. En staat er iets dubbel, zoals in D2.5?"
+- "Werkt: doet het wat de eisen zeggen, ook bij een rand en iets ongeldigs? Dat test je door het te gebruiken, zoals in het practicum."
+- "Leesbaar: de vijf vragen voor leesbare code. En staat er iets dubbel?"
 - "Getest: staan er tests, en welke soorten?"
 - "Er komt geen cijfer. Jullie beoordeling is voor de makers."
 
@@ -89,26 +89,13 @@ Vraag daarna: "Wat waren de drie delen?" Zeg: "Vandaag kijk je ook naar de code 
 
 **Slide 9, 5 minuten.** Beoordeel het programma van Sem hardop. Stel jezelf bij elk criterium drie vragen: "Waar kijk ik?", "Wat merkte ik?" en "Wat zou helpen?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "De eis: hoeveel weken sparen, en lukt het binnen tien weken? Ik voer het uit: 5 True. 45 euro met 10 per week: klopt." |
-| 1 | "Een top, en ook die maak ik precies: regel 6 tot 8, de lus stopt precies als het doel gehaald is." |
-| 2 | "Iets ongeldigs: 0 euro per week. Ik verwacht een melding, maar het programma blijft hangen. Voorstel: eerst kijken of per_week groter is dan 0." |
-| 3 | "Leesbaar. Regel 12: waarom 10? Ik moest raden dat het om weken gaat. Voorstel: een constante MAX_WEKEN." |
-| 4 | "Getest. Alleen een gewoon geval op regel 16. Ik stel een paar voor: 100 euro is precies 10 weken, 101 euro is 11." |
-| na 4 | "Ik schreef niet 'mooi', 'slordig' of 'ik zou een for-lus gebruiken'. Elke opmerking heeft een regel, wat ik merkte en een voorstel." |
+De zinnen per klik staan in de notities.
 
 Vraag vóór klik 2: "Wat gebeurt er bij 0 euro per week?" Spoor regel 6 tot 8 hardop: `s` blijft 0, dus `0 < 50` blijft waar. Vraag vóór klik 4: "Welk randgeval zou jij testen?"
 
 **Slide 11, 2 minuten.** Sem krijgt drie tips terug.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Eerst lees ik alles, en ik zeg alleen: bedankt. Ik ga niet uitleggen waarom ik het zo deed." |
-| 1 | "Regel 12, waarom 10: dat moest ik zelf ook raden. Overnemen." |
-| 2 | "Een for-lus in plaats van while: niet overnemen. Ik weet vooraf niet hoeveel weken het wordt. Die reden schrijf ik op." |
-| 3 | "Regel 3, de naam is verwarrend. Welke naam? Navragen." |
-| na 3 | "Wat ik overneem, verwerk ik zoals vorige les: tests, één stap, tests." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -139,7 +126,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slides 14 en 15, 14 minuten.** Begin pas als moment 4 goed ging; schrijf anders eerst één goede tip bij getest op het bord. De tweetallen van het practicum werken samen en vullen het formulier op één werkblad in. Wie bij moment 4 fout zat, maakt eerst 1c met jou.
+**Slides 14 en 15, 14 minuten.** Begin pas als moment 4 goed ging; schrijf anders eerst één goede tip bij getest op het bord. De tweetallen van het practicum werken samen en vullen samen het losse formulier in. Een drietal blijft samen. Start een programma niet, of ontbreekt het, dan beoordeelt dat tweetal het programma van Sem op werkt, leesbaar en getest. Wie bij moment 4 fout zat, maakt eerst 1c met jou.
 
 **Slide 14, 10 minuten: opdracht 2.** Elk tweetal schuift twee computers door (de lijst hangt bij de deur). De eerste twee minuten werkt elk tweetal zonder hulp. De tijd per criterium staat op het werkblad.
 
@@ -156,7 +143,7 @@ Na tien minuten blijft het formulier naast de computer liggen en gaat iedereen t
 | 3 | Feedback lezen en per tip een besluit | in de les | in de les |
 | 4 | Tips verwerken | huiswerk, één tip | huiswerk, twee tips |
 | 5 | Feedback op de feedback | extra | huiswerk |
-| 6 | Terugblik op D2 | extra | extra |
+| 6 | Een overgenomen tip maakt `kan` fout: testen en herstellen | extra | extra |
 
 Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 25 minuten. Wie thuis geen Python heeft, schrijft de veranderde regels op en welke tests hij zou uitvoeren.
 
@@ -169,7 +156,7 @@ Loop eerst langs wie bij moment 4 een tip zonder regel schreef. Vraag: "Op welke
 1. Iemand schreef: "Je namen zijn slecht." Maak er een bruikbare opmerking van. (doel 2: bijvoorbeeld "Regel 1: bij `l` moest ik de lus lezen om te weten dat het een lijst cijfers is. Misschien `cijfers`?")
 2. "Bij een lege lijst stopt het programma met een ZeroDivisionError." Welk criterium? (doel 1: werkt)
 3. Je neemt die opmerking over. Wat doe je, in volgorde? (doel 3: afspreken wat eruit moet komen, test, één verandering, alle tests)
-4. Welke van de zes onderwerpen van D2 vond je het lastigst, en wat helpt je? (geen goed of fout)
+4. Wat vond je het lastigst van deze lessenreeks, en wat helpt je? (geen goed of fout)
 
 Is minder dan 80% goed bij vraag 1, geef de briefjes volgende les terug en laat de zin in twee minuten herschrijven. Vraag 4 helpt je kiezen wat je bij het eindproject eerst herhaalt.
 
@@ -198,8 +185,9 @@ Is minder dan 80% goed bij vraag 1, geef de briefjes volgende les terug en laat 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
-- Computers met Python 3, met de ingeleverde versie van elk practicumprogramma (D1.25). Laat de tweetallen bij binnenkomst hun programma openen; daarna gaat het scherm omlaag tot slide 14.
+- Print de beoordelingstabel van opdracht 2 ook los, één per tweetal. Dat losse formulier blijft bij de makers liggen; de werkbladen houden de leerlingen zelf.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes.
+- Eén computer met Python 3 per tweetal, met elk practicumprogramma. De versie van D1.25, of de herschreven versie als die er is (D2.5 opdracht 6). Het gedrag is gelijk, dus de eindbalans klopt nog. Laat de tweetallen bij binnenkomst hun programma openen; daarna gaat het scherm omlaag tot slide 14.
 - De werkbladen van D1.25 met eisen en eindbalans, per tweetal klaargelegd naast de computer. Zonder eindbalans kan niemand "werkt" beoordelen.
 - De lijst wie wie beoordeelt, bij de deur: tweetal 1 beoordeelt 3, 2 beoordeelt 4, enzovoort; de laatste twee beoordelen 1 en 2. Bij vijf of minder tweetallen mag 1 ook 2 beoordelen.
 - Slide 3, 4, 9 en 11 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.

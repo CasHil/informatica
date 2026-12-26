@@ -4,7 +4,7 @@
     "dia": 10,
     "slug": "meerderheid-van-drie",
     "titel": "Meerderheid van drie",
-    "intro": "De uitgang moet 1 zijn als minstens twee van de drie ingangen **A**, **B** en **C** 1 zijn. Rechts staat de waarheidstabel met wat eruit moet komen. Elke klik op **Volgende** zet de ingangen op de volgende rij; een gele draad voert een 1, een lichtpaarse een 0.",
+    "intro": "Klopt deze schakeling in elke rij? Rechts staat wat eruit moet komen. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Voorspel de uitgang voor 101 voordat je klikt. Welke AND-poort geeft dan 1?",

@@ -1,4 +1,4 @@
-# Antwoorden L2.2: Namen zoeken: DNS
+# Antwoorden L2.2: DNS: van een naam naar een IP-adres
 
 Alle antwoorden zijn met de hand uitgewerkt en de Python-antwoorden zijn uitgevoerd.
 

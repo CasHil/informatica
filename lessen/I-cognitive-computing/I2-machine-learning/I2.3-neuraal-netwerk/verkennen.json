@@ -4,7 +4,7 @@
     "dia": 9,
     "slug": "een-neuron-en-zijn-lijn",
     "titel": "Eén neuron en zijn lijn",
-    "intro": "Een neuron heeft drie knoppen: **w1**, **w2** en **b**. Is w1 · x1 + w2 · x2 + b groter dan 0, dan is de uitvoer 1, anders 0. Kies een doel, zoals **EN**, en draai met **+** en **−** tot alle vier de rijen kloppen.",
+    "intro": "Kan één neuron EN, OF en XOR leren? Is w1 · x1 + w2 · x2 + b groter dan 0, dan is de uitvoer 1. Kies een doel en draai aan **w1**, **w2** en **b**.",
     "begrippen": [
       {
         "term": "Neuron",
@@ -55,7 +55,7 @@
     "dia": 7,
     "slug": "zo-rekent-een-neuron",
     "titel": "Zo rekent een neuron",
-    "intro": "Dit neuron heeft gewichten 1 en 1 en bias −1. Onder het plaatje staat de rekensom. Bedenk eerst zelf de uitvoer en klik dan op **Volgende**.",
+    "intro": "Geeft dit neuron een 0 of een 1? Het heeft gewichten 1 en 1 en bias −1. Bedenk zelf de uitvoer en klik op **Start**.",
     "begrippen": [
       {
         "term": "Gewicht en bias",
@@ -91,7 +91,7 @@
     "dia": 11,
     "slug": "een-netwerk-met-twee-lagen",
     "titel": "Een netwerk met twee lagen",
-    "intro": "De uitvoer van **h1** en **h2** is de invoer van het neuron **uit**. h1 en h2 vormen de verborgen laag. Ga met **Volgende** door de rekensom en probeer daarna andere invoeren.",
+    "intro": "Wat geeft dit netwerk bij invoer 1 en 0? De uitvoer van **h1** en **h2** gaat naar **uit**. Klik op **Start** en reken mee.",
     "begrippen": [
       {
         "term": "Gewicht en bias",
@@ -130,7 +130,7 @@
     "component": "Xor3D",
     "slug": "een-verborgen-neuron",
     "titel": "Een verborgen neuron",
-    "intro": "De vier invoeren liggen op de grond: geel als XOR 1 geeft, donker als XOR 0 geeft. Ga met **Volgende** door de stappen en sleep om te draaien. Met de schuifjes zet je zelf de gewichten en de bias.",
+    "intro": "Kan XOR met één plat vlak? Op de grond liggen de invoeren: geel moet 1 geven. Klik op **Start** en sleep om te draaien.",
     "begrippen": [
       {
         "term": "Neuron",
@@ -171,7 +171,7 @@
     "dia": 13,
     "slug": "een-onbekend-netwerk-doorrekenen",
     "titel": "Een onbekend netwerk doorrekenen",
-    "intro": "Een netwerk met h1 en h2 in de verborgen laag en een neuron **uit**, met andere gewichten. Ga met **Volgende** door de rekensom. Probeer daarna alle vier de invoeren en bedenk wat het netwerk doet.",
+    "intro": "Wat doet dit onbekende netwerk? Het heeft andere gewichten dan het vorige. Klik op **Start** en probeer daarna alle vier de invoeren.",
     "begrippen": [
       {
         "term": "Gewicht en bias",

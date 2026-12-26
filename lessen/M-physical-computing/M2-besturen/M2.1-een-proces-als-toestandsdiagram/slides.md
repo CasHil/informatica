@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.1 Een proces als toestandsdiagram"
-info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
+title: "M2.1 Een apparaat beschrijven met een toestandsdiagram"
+info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---
 
-# Een proces als toestandsdiagram
+# Een apparaat beschrijven met een toestandsdiagram
 
-Van voetgangerslicht tot programma
+Waarom doet een knop soms niets?
 
 <!--
-Les M2.1. Vorige les: meten is niet weten (M1.4). Volgende les: meten, beslissen, bijsturen (M2.2).
+Les M2.1. Vorige les: meetfouten, ruis en ijken (M1.4). Volgende les: meten, beslissen, bijsturen (M2.2).
 Klaarleggen: wisbordjes en stiften, werkblad M2.1 (één per leerling), exit-tickets.
 Hardware is niet nodig: de code draait ook op de computer met de nagebootste micro:bit (zie lesplan, Materiaal).
 -->
@@ -21,7 +21,7 @@ Hardware is niet nodig: de code draait ook op de computer met de nagebootste mic
 clicks: 1
 ---
 
-# Dicht. Munt, duw, munt. Hoe staat het hek?
+# Het hek is dicht. Munt, duw, munt. En nu?
 
 Een munt opent een dicht hek. Een duw sluit een open hek.
 
@@ -40,15 +40,15 @@ Brugzin: "Een draaihek is een machine met een toestand. Vandaag bouwen we er zel
 
 # Dit komt er in M2: van proces tot systeem
 
-- M2.1 en M2.2: toestand, dan meten en bijsturen
-- M2.3: op tijd reageren
-- M2.4 en M2.5: model, opstelling, besturing
-- M2.6: de eindopdracht
+- Eerst toestanden, dan meten en bijsturen
+- Daarna snel genoeg reageren
+- Dan een model, opstelling en besturing
+- Tot slot de eindopdracht
 
 <!--
 OVERZICHT (0:03 tot 0:04). Eerste les van de unit, dus eerst de lijn van het geheel.
 Ik zeg: "Aan het eind van M2 bouw je een systeem dat een proces bestuurt, zoals een verwarming of een voetgangerslicht. Vandaag begin je met het model: een toestandsdiagram."
-Daarna: de regelkring (meten, beslissen, bijsturen), op tijd reageren, dan in het practicum zelf een model en een opstelling maken en de besturing programmeren en testen. De eindopdracht sluit de unit af. Het vwo heeft daarna nog twee lessen: soepel regelen en meer dingen tegelijk doen.
+Daarna: de regelkring (meten, beslissen, bijsturen), hoe snel een besturing moet reageren, dan in het practicum zelf een model en een opstelling maken en de besturing programmeren en testen. De eindopdracht sluit de unit af. Het vwo heeft daarna nog twee lessen: soepel regelen en meer taken tegelijk doen.
 Ik kondig niets aan dat niet in de lessen van deze unit staat.
 -->
 
@@ -92,9 +92,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: toestand, gebeurtenis en actie noteren
-- Voorspellen: de eindtoestand na een reeks
-- Omzetten: elke cirkel en pijl in code
+- Toestanden, gebeurtenissen en acties aanwijzen
+- Voorspellen in welke toestand je eindigt
+- Een toestandsdiagram omzetten in code
 
 </Stagger>
 
@@ -235,6 +235,8 @@ clicks: 1
 
 # Je haalt regel 18 weg. Wat gaat er mis?
 
+Tijdens herstel drukt iemand op de knop. `was_pressed()` is `True` als er sinds de vorige vraag is gedrukt.
+
 ```python {18}{lines:true,startLine:15}
     elif toestand == "herstel":
         display.show("G")
@@ -244,7 +246,7 @@ clicks: 1
 ```
 
 
-<Keuze :opties="['Niets, de knop werkt hetzelfde', 'Na herstel wordt het meteen weer oranje', 'Het programma loopt vast', 'De knop werkt nooit meer']" :goed="1" />
+<Keuze :opties="['Er verandert niets', 'Meteen weer oranje', 'Het programma loopt vast', 'De knop werkt nooit meer']" :goed="1" />
 
 <!--
 CONTROLE 5 (0:29 tot 0:30), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
@@ -282,22 +284,18 @@ Wat er nog niet bij komt: hoe je dit met sleep programmeert. Tijdens een sleep v
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 2a, 2b, 3a
-- Vwo: 2a tot en met 2d
-- De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Havo maakt 2a, 2b en 3a
+- Vwo maakt 2a tot en met 2d
+- Werk eerst twee minuten zonder hulp
+- Vast? Lees een hint onderaan
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Ik kijk mee. Klaar? Maak opdracht 4 op de computer.
-
-</div>
+Thuis havo: 4. Vwo: 3, 4, 5. Klaar? Doe 4.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 tot en met 6 goed gingen.
-Ik zeg de zes punten: wat (de route: havo 2a, 2b en 3a; vwo 2a tot en met 2d; vond je opdracht 1 lastig, begin daar), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 met de computer).
+Ik zeg de zes punten: wat (de route: havo 2a, 2b en 3a; vwo 2a tot en met 2d; vond je opdracht 1 lastig, begin daar), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4 met de computer).
 Wie bij controle 4 tot en met 6 fout had, werkt eerst met mij aan opdracht 1. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" en "Wat is je volgende stap?".
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 2 en 3 kunnen op papier (havo: 2a, 2b en 3a; vwo: 2a tot en met 2d, en opdracht 3 is huiswerk). Opdracht 4 en 5 (oversteek.py in de nagebootste micro:bit) zijn huiswerk, of in de les voor wie klaar is en een computer heeft. Leerlingen starten de computer pas op als ze klaar zijn met opdracht 2 en 3.
@@ -308,12 +306,12 @@ Opdracht 2 en 3 kunnen op papier (havo: 2a, 2b en 3a; vwo: 2a tot en met 2d, en 
 # Wat neem je mee uit deze les?
 
 1. Wat is het verschil tussen een toestand en een gebeurtenis?
-2. Het systeem zit in "oversteken" en iemand drukt op de knop. Wat gebeurt er?
+2. Het systeem zit in "oversteken". Dan: knop, 5 s, knop. In welke toestand zit het?
 3. Hoe wordt een toestand in code een tak?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Antwoorden: 1 Een toestand is wat het systeem onthoudt (met acties), een gebeurtenis is wat het in een andere toestand brengt (knop, sensor, tijd). Doel 1. 2 Niets: er staat geen pijl voor de knop bij oversteken, dus de knop doet niets. Doel 2. 3 Een elif toestand == "naam" met de actie, en daarin een if of sleep per pijl, die de variabele toestand verandert. Doel 3.
+Antwoorden: 1 Een toestand is wat het systeem onthoudt (met acties), een gebeurtenis is wat het in een andere toestand brengt (knop, sensor, tijd). Doel 1. 2 Herstel. Bij oversteken en bij herstel staat geen pijl voor de knop, dus beide drukken doen niets. Doel 2. 3 Een elif toestand == "naam" met de actie, en daarin een if of sleep per pijl, die de variabele toestand verandert. Doel 3.
 Ik sorteer de briefjes na de les op vraag 3.
 -->
 

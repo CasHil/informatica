@@ -6,8 +6,10 @@
  *   3 verbeterd bord (tekst en vorm naast kleur) in grijstinten.
  * Zet `clicks: 3` op de slide.
  */
-import { computed } from 'vue'
+import { computed, useId } from 'vue'
 import { useSlideContext } from '@slidev/client'
+
+const filterId = `kb-deut-${useId()}`
 
 const { $clicks } = useSlideContext()
 const stap = computed(() => Math.min(3, Math.max(0, $clicks.value ?? 0)))
@@ -29,7 +31,7 @@ const namen = [
 ]
 const verbeterd = computed(() => stap.value === 3)
 const filter = computed(() => {
-  if (stap.value === 1) return 'url(#kb-deut)'
+  if (stap.value === 1) return `url(#${filterId})`
   if (stap.value >= 2) return 'grayscale(1)'
   return 'none'
 })
@@ -38,7 +40,7 @@ const filter = computed(() => {
 <template>
   <div class="kb">
     <svg width="0" height="0" style="position: absolute" aria-hidden="true">
-      <filter id="kb-deut" color-interpolation-filters="linearRGB">
+      <filter :id="filterId" color-interpolation-filters="linearRGB">
         <feColorMatrix
           type="matrix"
           values="0.29275 0.70725 0 0 0  0.29275 0.70725 0 0 0  -0.02234 0.02234 1 0 0  0 0 0 1 0"

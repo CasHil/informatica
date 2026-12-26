@@ -2,18 +2,19 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "N2.5 Eindopdracht: analyse en advies voor een echte toepassing"
+title: "N2.5 Eindopdracht: beveiligingsadvies voor een echte toepassing"
 info: Informatica havo/vwo, keuzethema N Security. Eindopdracht.
 layout: cover
 ---
 
-# Jij adviseert
+# Eindopdracht: beveiligingsadvies
 
-Eindopdracht: analyse en advies voor een toepassing
+Jij bent de adviseur. Wat pak je als eerste aan?
 
 <!--
-Les N2.5, de eindopdracht die het thema Security afsluit. Vorige les: N2.4 (organisatie). Dit is een practicumles: de tijdsverdeling wijkt af van de gewone lesopbouw (zie lesplan).
-Ik leg klaar: werkblad N2.5 met de scenariokaarten, wisbordjes en stiften, mijn lijst voor aftekenen en regelvragen, exit-tickets.
+Les N2.5, de eindopdracht die het thema Security afsluit. Vorige les: N2.4 (beveiliging organiseren). Dit is een practicumles: de tijdsverdeling wijkt af van de gewone lesopbouw (zie lesplan).
+Ik leg klaar: per leerling het werkblad N2.5 (met de scenario's), een wisbordje, een stift en een briefje voor het exit-ticket. Voor mezelf een lijst voor aftekenen en de regelvragen.
+Het werkblad deel ik pas uit op slide 7. Eerder verklapt het de ontdekking.
 -->
 
 ---
@@ -29,12 +30,13 @@ VOORKENNIS (0:00 tot 0:03). CONTROLE 1. Ophalen uit N1.5: risico is kans maal ge
 Goed: B. 3 × 2 = 6. De andere zijn 2, 2 en 3.
 Wie D kiest, kijkt alleen naar het gevolg (3 × 1 = 3, maar het scoort lager). Wie A of C kiest, kijkt naar één getal.
 Heeft minder dan 80% het goed, dan doe ik nog twee voorbeelden op het bord. Dit is het gereedschap voor de eindopdracht: elk risico krijgt een score en je begint bij de hoogste.
-Tweede vraag mondeling, uit N1.4: "Welke drie soorten kwetsbaarheid zijn er?" (mens, techniek en organisatie). Ik heb dat straks nodig bij de kolom Soort. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
+Tweede vraag mondeling, uit N1.4: "Waar kan een zwakke plek zitten?" (in techniek: N1.3, bij mensen: N1.4, en in de organisatie als een afspraak of oefening ontbreekt: N2.4). Ik heb dat straks nodig bij de kolom Soort. Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
 -->
 
 ---
 layout: statement
 build: lines
+clicks: 1
 ---
 
 # Fietsdeel: een app voor deelfietsen
@@ -42,7 +44,7 @@ build: lines
 Welke zwakke plek is het grootste risico?
 
 <!--
-ONTDEKKEN (0:03 tot 0:05). Fietsdeel bestaat niet echt. Het is een app waarmee je een fiets opent met je telefoon en betaalt via een betaaldienst; vier medewerkers gebruiken een beheerportaal. De server staat bij een hostingbedrijf.
+ONTDEKKEN (0:03 tot 0:05). Na een klik komt de vraag onder de kop. Fietsdeel bestaat niet echt. Het is een app waarmee je een fiets opent met je telefoon en betaalt via een betaaldienst; vier medewerkers gebruiken een beheerportaal. De server staat bij een hostingbedrijf.
 Ik zeg: "Ik laat zo zes zwakke plekken zien. Geef elke plek een soort en een score. Na de zesde voorspel je: welke soort staat bovenaan en waar staat de versleuteling? Schrijf het op." Dit is voorspellen. Er wordt niets aangevallen: het is een denkoefening op papier.
 -->
 
@@ -86,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Analyseren: risico's met plek, soort en score
-- Kiezen: techniek én organisatie, met grens
-- Beoordelen: wat blijft er over?
+- Risico's vinden en een score geven
+- Techniek en organisatie kiezen, met grens
+- Beoordelen wat er daarna overblijft
 
 </Stagger>
 
@@ -183,9 +185,9 @@ clicks: 1
 
 <!--
 CONTROLE 2 (0:17 tot 0:18). Doel 2. De bordjes gaan tegelijk omhoog.
-Goed: C. Het hoogste niveau heeft een technische én een organisatorische maatregel, gekoppeld aan het risico, met een grens.
+Goed: C. Dat is niveau 2: twee soorten maatregelen, gekoppeld aan het risico, met een grens.
 Wie A kiest, noemt alleen een naam (niveau 1). Wie B kiest, noemt een maatregel zonder koppeling aan het risico. Wie D kiest, geeft geen keuze.
-Bij een fout antwoord laat ik de klas de rubric op het werkblad openslaan: maatregelen, niveau 1 tegenover niveau 3.
+Bij een fout antwoord pakt de klas de tabel op het werkblad erbij, rij 3 en 4.
 CONTROLE 2b (mondeling, bordjes ja of nee): "Een passkey kost 50 euro per maand. Is dat de grens van de passkey?" Goed: nee. De grens is de aanval die nog doorkomt, zoals een kwijtgeraakte telefoon; kosten zijn een nadeel. Wie ja zegt, verwart grens met nadeel: ik vraag "welke aanval komt er nog doorheen?"
 -->
 
@@ -199,7 +201,7 @@ clicks: 1
 
 <!--
 CONTROLE 3 (0:18 tot 0:19). Doel 3. De bordjes gaan tegelijk omhoog.
-Goed: D. Een restrisico is wat blijft nadat de maatregel er is, met een nieuwe score. Het hoort bij de maatregel.
+Goed: D. Een restrisico is wat blijft nadat de maatregel er is, met een nieuwe score. Het hoort bij het risico, met de maatregelen erbij.
 Restrisico is het nieuwe woord van vandaag, gebouwd op N1.5: je scoort opnieuw en kiest dan verkleinen of accepteren. Wie A kiest, noemt een nadeel (kosten), geen restrisico. Wie B kiest, gelooft dat een maatregel alles oplost. Wie C kiest, noemt een gemak, geen risico.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 9, klik 4, en vraag ik: wat blijft er over, met een nieuwe score?
 -->
@@ -208,14 +210,14 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 9, klik 4, en vraag ik
 
 # Deel 1: de toepassing en je risico's
 
-- Kies een scenario, teken en schrijf je risico's
-- De eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Controlelijst en uitleg voorbereiden
+- Kies een scenario en teken het.
+- Schrijf twee risico's op (stap 3).
+- De eerste twee minuten werk je alleen.
+- Vast? Hint, dan buur, dan ik.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Ik teken af bij M1. Wat niet af is, maak je thuis.
+Thuis de rest: havo 4, vwo 5 risico's.
 
 </div>
 
@@ -225,8 +227,8 @@ Ik teken af bij M1. Wat niet af is, maak je thuis.
 PRACTICUM DEEL 1 (0:19 tot 0:29). Mijlpaal 1 om 0:29.
 Eerst kiest iedereen een scenario en maakt de schets (stap 1 en 2, ongeveer 4 minuten).
 CONTROLE 4 (0:23 tot 0:25), schrijf-en-toon, alleen: "Schrijf op het wisbordje je eerste risico in vier delen: plek, wat gebeurt er, soort (mens, techniek of organisatie), score." De bordjes gaan op mijn teken omhoog. Ik scan de bordjes: goed als de score klopt met kans maal gevolg en de soort past bij wat er gebeurt. Heeft minder dan 80% het goed, dan zet ik twee voorbeelden op het bord (plek 2 en 3 van Fietsdeel) en laat ik nog een bordje schrijven.
-Voor en na de controle werken ze in tweetallen of alleen (de eindopdracht is individueel, maar overleggen mag; ieder schrijft zijn eigen advies). Ik zeg de zes punten: wat (scenario, schets, risico's), hoe (alleen of met overleg, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik teken af bij M1; de rest thuis) en klaar (controlelijst en uitleg voorbereiden). Ik zeg: "Schets eerst, dan de gegevens, dan de risico's." Tijdens het rondlopen vraag ik "Hoe controleer je dat de score klopt?".
-Mijlpaal 1: ik teken af als drie dingen klaar zijn: de schets, de gegevens met de belangrijkste eigenschap, en drie risico's met plek, soort, kans, gevolg, een korte reden en een score. Regelvraag: "Waarom heeft dit risico deze score?" of "Welke soort is dit?"
+Voor en na de controle werken ze in tweetallen of alleen (de eindopdracht is individueel, maar overleggen mag; ieder schrijft zijn eigen advies). Ik zeg de zes punten: wat (scenario, schets, risico's), hoe (alleen of met overleg, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (de hints onderaan het werkblad, dan de buur, dan ik), het werk (ik teken af bij M1; de rest thuis) en klaar (controlelijst en uitleg voorbereiden). Ik zeg: "Schets eerst, dan de gegevens, dan de risico's." Tijdens het rondlopen vraag ik "Hoe controleer je dat de score klopt?".
+Mijlpaal 1: ik teken af als drie dingen klaar zijn: de schets, de gegevens met de belangrijkste eigenschap, en twee risico's met plek, soort, kans, gevolg, een korte reden en een score. Regelvraag: "Waarom heeft dit risico deze score?" of "Welke soort is dit?"
 -->
 
 ---
@@ -234,8 +236,14 @@ Mijlpaal 1: ik teken af als drie dingen klaar zijn: de schets, de gegevens met d
 # Deel 2: maatregelen en wat er overblijft
 
 - Bij je hoogste risico's: techniek en organisatie
-- Schrijf de grens en het restrisico
+- Schrijf de grens en per risico het restrisico
 - Kies verkleinen of accepteren
+
+<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+
+Thuis: afmaken, stap 5 en 6. Klaar? Stap 7.
+
+</div>
 
 <Timer :minuten="11" />
 
@@ -243,7 +251,7 @@ Mijlpaal 1: ik teken af als drie dingen klaar zijn: de schets, de gegevens met d
 PRACTICUM DEEL 2 (0:29 tot 0:40). Mijlpaal 2 om 0:40.
 Tabel: risico, maatregel, soort (techniek of organisatie), wat dekt het en wat niet (grens), nieuwe score. Daarna de keuze uit N1.5 voor wat overblijft: verkleinen, vermijden, overdragen of accepteren. Technische maatregelen uit de keuzelijst op het werkblad: versleutelen met gedeelde sleutel, sleutelpaar of hybride (N2.2), handtekening of certificaat (N2.3), passkey of tweede stap of hash met zout (N2.3, E2.3), updates. Organisatorisch: back-up met 3-2-1 (N2.4), minste rechten en beleid, een geoefend draaiboek.
 Mijlpaal 2: ik teken af als er minstens drie maatregelrijen met grens staan, voor het hoogste en het tweede risico (de rest mag thuis), waarvan minstens één technisch en één organisatorisch is. Regelvraag: "Wat blijft er over bij deze maatregel?" of "Waarom deze en niet een andere?"
-Wie klaar is, maakt de tabel met cryptokeuzes (welke techniek waar, en waarom).
+Wie klaar is, doet stap 7.
 Tijdbewaking: bij 0:34 zeg ik "Je moet nu twee maatregelen hebben" en bij 0:38 "Schrijf nu je restrisico".
 -->
 
@@ -253,7 +261,7 @@ Tijdbewaking: bij 0:34 zeg ik "Je moet nu twee maatregelen hebben" en bij 0:38 "
 
 - Elk risico heeft reden, score en soort
 - Elke maatregel heeft een grens
-- Je restrisico noemt wat blijft
+- Bij elk risico staat wat er overblijft
 - Je kunt elke keuze uitleggen
 
 <Timer :minuten="5" />
@@ -278,14 +286,14 @@ EXIT-TICKET (0:45 tot 0:49). De klas schrijft de antwoorden op een briefje met n
 2. Doel 2 (kiezen): een technische en een organisatorische maatregel die aan dat risico gekoppeld zijn.
 3. Doel 3 (beoordelen): een restrisico met een nieuwe score, en verkleinen of accepteren met een reden.
 4. Planning: wat blijft voor thuis (in minuten). Ik gebruik het om de planning te bewaken.
-Na de les noteer ik per antwoord het percentage. Is bij vraag 1, 2 of 3 minder dan 80% goed, dan begin ik M3 en M4 met een voorbeeld op het bord van wat daar misging.
+Na de les noteer ik per antwoord het percentage. Is bij vraag 1, 2 of 3 minder dan 80% goed, dan stuur ik de klas voor M3 een voorbeeld van wat daar misging.
 -->
 
 ---
 layout: end
 ---
 
-# Lever in en bereid je uitleg voor
+# Maak het thuis af en oefen je uitleg
 
 Twee minuten, één rij, vier vragen
 

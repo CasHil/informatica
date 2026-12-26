@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B4.3 Syntaxdiagrammen en BNF"
+title: "B4.3 Een grammatica opschrijven: syntaxdiagram en BNF"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B4 Grammatica's.
 layout: cover
 ---
 
-# Regels als route
+# Een grammatica opschrijven
 
-Syntaxdiagrammen en BNF
+Op hoeveel manieren kun je één regel laten zien?
 
 <!--
-Les B4.3. Vorige les: B4.2 Afleiden en ontleedbomen. Volgende les: B4.4 Reguliere expressies.
-Klaarleggen: wisbordjes en stiften, werkblad B4.3 (één per leerling), exit-tickets, een computer met Python voor opdracht 7 (en eventueel slide 13).
+Les B4.3. Vorige les: B4.2 Woorden maken met een grammatica: afleiden en ontleedbomen. Volgende les: B4.4 Reguliere expressies: tekst zoeken met een patroon.
+Klaarleggen: wisbordjes en stiften, werkblad B4.3 (één per leerling, pas uitdelen bij slide 15), exit-tickets, een computer met Python voor opdracht 7 (en eventueel slide 13).
 -->
 
 ---
@@ -41,6 +41,8 @@ Heeft bij de vorige les op het exit-ticket vraag 1 minder dan 80% het goed gedaa
   :schaal="1.7"
   :breed="640"
 />
+
+Schrijf twee woorden op die je zo kunt maken.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Het diagram is de Somtaal van B4.1, maar nu getekend. Ik leg nog niets uit.
@@ -74,6 +76,7 @@ ONTDEKKEN (0:06 tot 0:09). Eerst voorspellen: "Welk woord krijg je als je de lus
 Ik zeg erbij dat de gele plek is waar je nu bent. De cijfers kies ik zelf: "cijfer" staat voor een van tien mogelijkheden.
 De klas let op de gele plek en een leerling verklaart waarom het woord langer wordt.
 Vraag aan de klas: "Hoe vaak mag ik door de lus?" Zo vaak als ik wil. "Waar kennen jullie dat van?" Een regel die zichzelf noemt, uit B4.1.
+Wie klaar is: "Teken het diagram zo dat tussen twee cijfers ook een min mag staan." Twee wegen in de lus, zoals op slide 9.
 -->
 
 ---
@@ -81,7 +84,7 @@ layout: statement
 build: words
 ---
 
-# Een lus is een regel die <Marker>zichzelf</Marker> noemt
+# Een lus kun je schrijven als regel die <Marker>zichzelf</Marker> noemt
 
 <!--
 ONTDEKKEN, de naam (0:09 tot 0:11). De leerlingen hebben net zelf ontdekt dat de lus het woord langer maakt. Nu leggen ze het verband met B4.1: de regel SOM → CIJFER + SOM, nu getekend.
@@ -98,7 +101,7 @@ clicks: 3
 
 - Een woord maken en de route aanwijzen
 - Een diagram omzetten naar BNF en terug
-- Beslissen of een Python-getal klopt
+- Beslissen of een getal in Python mag
 
 </Stagger>
 
@@ -110,7 +113,7 @@ Doel 1 controleer ik met controle 1, doel 2 met controle 2, doel 3 met controle 
 
 ---
 
-# Een ovaal blijft staan, een rechthoek werk je nog uit
+# Een ovaal blijft staan, een rechthoek vul je in
 
 <Syntaxdiagram
   :banen="[{ items: [{ t: 'naam', k: 'nt' }, { t: '=', k: 't' }, { t: 'getal', k: 'nt' }] }]"
@@ -174,9 +177,9 @@ CONTROLE 1b, doel 1, mondeling op een wisbordje: "Is een tekening met ja-nee-vra
 </style>
 
 <!--
-VOORDOEN, hardop denken (0:16 tot 0:20). Nieuw idee: BNF. Eerst links, dan klik voor rechts. Ik zeg:
-Links: "Dit diagram heeft maar één weg. Eerst een letter, dan een cijfer, dan nog een cijfer. In tekst schrijf ik dat op in dezelfde volgorde: <letter> <cijfer> <cijfer>. De nonterminals zet ik tussen punthaken, het teken ::= betekent 'bestaat uit'."
-Rechts (klik): "Hier zijn twee wegen. Een woord kiest er één: plus of min. Dat schrijf ik op met een streepje: 'plus' of 'min'. Een terminal zet ik tussen aanhalingstekens. Twee wegen schrijf ik dus met een streepje: |."
+VOORDOEN, hardop denken (0:16 tot 0:20). Nieuw idee: BNF. Eerst boven, dan klik voor onder. Ik zeg:
+Boven: "Dit diagram heeft maar één weg. Eerst een letter, dan een cijfer, dan nog een cijfer. In tekst schrijf ik dat op in dezelfde volgorde: <letter> <cijfer> <cijfer>. De nonterminals zet ik tussen punthaken, het teken ::= betekent 'bestaat uit'."
+Onder (klik): "Hier zijn twee wegen. Een woord kiest er één: plus of min. Dat schrijf ik op met een streepje: 'plus' of 'min'. Een terminal zet ik tussen aanhalingstekens. Twee wegen schrijf ik dus met een streepje: |."
 Dit is dezelfde regel als in B4.1: PLEK → LETTER CIJFER CIJFER, en TEKEN → + | -. Alleen de schrijfwijze is anders: <...> in plaats van hoofdletters, ::= in plaats van een pijl, aanhalingstekens om terminals.
 -->
 
@@ -184,7 +187,7 @@ Dit is dezelfde regel als in B4.1: PLEK → LETTER CIJFER CIJFER, en TEKEN → +
 clicks: 1
 ---
 
-# Een lus is een regel die zichzelf noemt
+# Zo schrijf je de lus in BNF
 
 <Syntaxdiagram
   :banen="[{ items: [{ t: 'cijfer', k: 'nt', vorm: 'plus', via: '+', viaK: 't' }] }]"
@@ -203,7 +206,7 @@ clicks: 1
 </style>
 
 <!--
-VOORDOEN (0:20 tot 0:22). Het diagram van de ontdekking, nu als BNF. Ik zeg: "Hier is een lus. In tekst bestaat een lus niet: de regel verwijst naar zichzelf. Een som is een cijfer, of een cijfer, een plus en dan weer een som."
+VOORDOEN (0:20 tot 0:22). Het diagram van de ontdekking, nu als BNF. Ik zeg: "Hier is een lus. In deze regel teken je geen lus: de regel verwijst naar zichzelf. Een som is een cijfer, of een cijfer, een plus en dan weer een som."
 Klik: de BNF. Ik wijs: de <som> rechts is de lus, en die mag zo vaak als ik wil. "Als je tussen de twee schrijfwijzen kunt wisselen, snap je beide."
 Ik vergelijk met de pijl: SOM → CIJFER | CIJFER + SOM. Drie schrijfwijzen voor één taal.
 Verbinding: dit is dezelfde regel als in B4.1 en op slide 5 getekend (van weergave naar weergave).
@@ -291,7 +294,7 @@ Minder dan 80% goed: op de vorige slide nog een keer de weg voor 000 en 007 lope
 clicks: 4
 ---
 
-# Welke woorden horen bij de minitaal?
+# Hoort het bij de minitaal: ja of nee?
 
 ```text
 <toekenning> ::= <naam> "=" <getal>
@@ -310,7 +313,7 @@ clicks: 4
 />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1, 2 en 3. Werkblad opdracht 1.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1, 2 en 3. Deel nu het werkblad uit, opdracht 1.
 Ik doe, wij doen, jij doet: ik doe `ab=42` hardop op het bord (naam: a, b; dan =; dan getal: niet_nul 4, cijfer 2). Daarna doen de tweetallen `x=007` (wij doen). Dan schrijft iedereen bij elk woord alleen ja of nee op het wisbordje (jij doet), en ik klik per woord. Daarna 1b, een minuut, samen: welke regel moet anders, zodat x=007 wel een woord is? De regel voor getal wordt: een of meer cijfers.
 De letters en cijfers zelf: letter is a tot en met z, cijfer is 0 tot en met 9, niet_nul is 1 tot en met 9.
 Wie bij a1=5 ja zegt, vergeet dat deze minitaal alleen letters in de naam heeft. In Python is a1 wel een naam: dat is werkblad opdracht 5. Python staat ook spaties toe (x = 5). Onze minitaal niet, om hem klein te houden.
@@ -324,11 +327,12 @@ Minder dan 80% goed: opdracht 1 samen doen, per woord met de vinger op de regels
 - Havo: opdracht 3, 4 en 5
 - Vwo: opdracht 3c, 4 en 6
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.
+Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.<br>
+Thuis havo: 3b, 4b en 5b. Vwo: 4b en 6c.
 
 </div>
 
@@ -336,7 +340,7 @@ Lastig? Begin met opdracht 2. Klaar? Maak opdracht 7.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Ik begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 2 klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Opdracht 7 heeft een computer nodig en is extra.
 -->
 
@@ -344,7 +348,7 @@ Wie bij controle 4 fout had, werkt eerst met mij aan opdracht 2. Daarna loop ik 
 
 # Laat zien wat je meeneemt
 
-1. Laat in dit diagram zien hoe je 4,2,9 maakt.
+1. Schrijf op waar je langskomt als je 4,2,9 maakt, in de goede volgorde.
 2. Schrijf het diagram als BNF.
 3. Is 0042 een decinteger? Leg uit.
 

@@ -1,4 +1,4 @@
-# Lesplan B4.5: Grammatica en automaat: twee kanten van één taal
+# Lesplan B4.5: Grammatica en automaat vergelijken
 
 Links staat een grammatica, rechts een automaat. Tweetallen zoeken bij elke regel de pijl die erbij hoort en ontdekken dat ze twee keer dezelfde taal voor zich hebben. Daarna zetten ze de ene beschrijving om in de andere, tot er een regel komt die in geen enkele automaat past. Zo leren de leerlingen kiezen: wanneer is een patroon genoeg en wanneer heb je echt een grammatica nodig?
 
@@ -10,14 +10,14 @@ Links staat een grammatica, rechts een automaat. Tweetallen zoeken bij elke rege
 | **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | B4.4 Reguliere expressies |
+| **Vorige les** | B4.4 Reguliere expressies: tekst zoeken met een patroon |
 
 Zeg vier dingen hardop, omdat ze anders zijn dan in eerdere lessen:
 
 - **Eén letter per nonterminal.** In B4.1 waren nonterminals hele woorden zoals SOM. Hier is een nonterminal één hoofdletter, omdat hij ook de naam van een toestand is. De symbolen staan aan elkaar: `aSb`.
 - **ε is nieuw.** Het is het lege woord. De regel `B → ε` betekent: B mag verdwijnen, en hier mag het woord stoppen.
 - **Toestanden heten S, A, B en T**, net als de nonterminals, en niet q0 en q1. Een ontbrekende pijl betekent nog steeds afgewezen.
-- **`S → aSb` met `S → ε`.** In B4.1 (opdracht 6) schreven de leerlingen `S → a b | a S b`. Met ε hoort ook het lege woord erbij, zoals in B3.5.
+- **`S → aSb` met `S → ε`.** In B4.1, de les over de Somtaal (opdracht 6), schreven de leerlingen `S → a b | a S b`. Met ε hoort ook het lege woord erbij, zoals in B3.5, de les over wat een automaat niet kan.
 
 Vraagt een leerling of een syntaxdiagram uit B4.3 een automaat is: nee. In een diagram staan de tekens in de vakken, in een automaat op de pijlen. De woorden "regulier" en "contextvrij" noem je één keer; de leerling hoeft ze niet te kennen.
 
@@ -64,6 +64,8 @@ Daarna, mondeling:
 - "Welke taal is dit? En welk patroon hoort erbij?" Nul of meer a's en dan een b: `a*b`.
 - "Welke taal kan een eindige automaat niet herkennen, en waarom?" Goed: evenveel a's als b's, want een automaat heeft een eindig geheugen en kan niet zonder grens tellen. Dat heb je op slide 8 nodig.
 
+Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 ## Uitleg in kleine stappen
 
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
@@ -86,15 +88,7 @@ Daarna, mondeling:
 
 ## Voordoen (hardop denken)
 
-**Slide 8, 6 minuten: `S → aSb` met aaabbb.** Vraag eerst: "Wat gebeurt er bij een regel met S in het midden?"
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "We beginnen met het startsymbool S." |
-| 1 | "S wordt a, S, b. S staat nu in het midden, met links een a en rechts een b." |
-| 2 | "Nog een keer op de S in het midden. Links aa, rechts bb." |
-| 3 | "En nog een keer. Elke keer komt er tegelijk een a links en een b rechts bij." |
-| 4 | "Nu `S → ε`: S verdwijnt. Wat overblijft is aaabbb." |
+**Slide 8, 6 minuten: `S → aSb` met aaabbb.** Vraag eerst: "Wat gebeurt er bij een regel met S in het midden?" De zinnen per klik staan in de notities.
 
 Haal daarna B4.1 op: "In opdracht 6 schreven jullie zelf `S → a b | a S b`. Met `S → ε` hoort ook het lege woord erbij."
 
@@ -108,7 +102,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Wat wordt de regel A → bC? | B (pijl van A naar C met b) | 1 | Slide 3, klik 3 (`A → bB`); zeg de regel hardop |
+| 1 | 7 | Wat wordt A → bC in de automaat? | B (pijl van A naar C met b) | 1 | Slide 3, klik 3 (`A → bB`); zeg de regel hardop |
 | 1b | 7 | In `S → aA`, `A → bA`, `A → ε`: is S een eindtoestand? (ja of nee) | Nee | 1 | Slide 6, klik 2: alleen de ε-regel maakt een eindtoestand |
 | 2 | 9 | Welke regel past niet in een automaat? | C (`S → aSb`) | 2 | Slide 8, klik 1: waar staat de S? |
 | 2b | 9 | Is `A → bA` een regel met nesten? (ja of nee) | Nee | 2 | Vraag: "Staat de nonterminal in het midden?" |
@@ -140,19 +134,20 @@ Op de slide staat:
 
 - Basis: opdracht 2, 3 en 5. Verdieping: opdracht 2, 4 en 5.
 - De eerste twee minuten werk je alleen.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan je buur, dan ik.
 - Klaar? Maak opdracht 6.
+- Thuis basis: 2c, 2d, 4, 5e t/m 5g. Verdieping: 2c, 2d, 4d, 5a t/m 5d en 6.
 
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
 | 1 | Regels bij een automaat (begeleid) | in de les | in de les |
-| 2 | Automaat bij een grammatica | in de les, 4 min. (a en b); c en d thuis | in de les, 3 min. (a tot en met d) |
+| 2 | Automaat bij een grammatica | in de les, 4 min. (a en b); c en d thuis | in de les, 4 min. (a en b); c en d thuis |
 | 3 | Kan een regel een pijl worden? | in de les, 2 min. | overslaan |
-| 4 | Haakjes | thuis | in de les, 5 min. |
+| 4 | Haakjes | thuis | in de les, 4 min. (a tot en met c); d thuis |
 | 5 | Patroon of grammatica? | in de les, 4 min. (a tot en met d); rest thuis | in de les, 2 min. (e tot en met g); rest thuis |
-| 6 | Grammatica voor palindromen | extra | thuis |
+| 6 | Grammatica voor palindromen | extra | extra; thuis |
 
-Wie bij moment 3 of 4 onder de 80% zat, maakt eerst met jou opdracht 1e tot en met 1g. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
+Huiswerk, ongeveer 15 minuten: basis 2c, 2d, 4 en 5e tot en met 5g; verdieping 2c, 2d, 4d, 5a tot en met 5d en 6. Geef de antwoorden van het huiswerk mee. Wie bij moment 3 of 4 onder de 80% zat, maakt eerst met jou opdracht 1e tot en met 1g. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
@@ -188,7 +183,7 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op een vergeten 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De tekening bij opdracht 1 staat op het werkblad.
-- Wisbordjes en stiften, kladpapier voor slide 3, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. De tekening bij opdracht 1 staat op het werkblad. Deel het pas uit op slide 12: bovenaan staat wat de klas eerst zelf ontdekt.
+- Een wisbordje en stift per leerling, een vel kladpapier per tweetal (slide 3) en een briefje per leerling (exit-ticket).
 - Geen computer nodig.
 - Slide 10, klik 3 noemt de compiler. In de taalreferentie van Python (docs.python.org/3/reference/) beschrijft het hoofdstuk "Lexical analysis" de woorden en "Full Grammar specification" de opbouw. Kijk de hoofdstuktitels na voor je ze noemt.

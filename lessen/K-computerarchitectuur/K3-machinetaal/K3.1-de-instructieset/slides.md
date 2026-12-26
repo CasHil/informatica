@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K3.1 De instructieset"
+title: "K3.1 De instructieset: wat een processor kan"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K3 Machinetaal.
 layout: cover
 ---
 
 # De instructieset
 
-De instructieset: alle instructies die een processor kent
+Wat kan een processor eigenlijk?
 
 <!--
-Les K3.1. Vorige les: K2.4 (van optelsom tot rekeneenheid). Volgende les: K3.2 (programmeren in machinetaal).
-Klaarleggen: wisbordjes en stiften, werkblad K3.1 (één per leerling, met de instructiekaart op de achterkant), exit-tickets.
+Les K3.1. Vorige les: K2.4 (de rekeneenheid, hoe een processor rekent). Volgende les: K3.2 (programmeren in machinetaal).
+Klaarleggen: wisbordjes en stiften, werkblad K3.1 (één per leerling, met de instructiekaart op de achterkant), briefjes voor het exit-ticket. Het werkblad deel ik pas uit bij slide 5.
 Woorden uit eerdere lessen: accumulator A, teller, cel, ophalen, decoderen, uitvoeren (E1.3); LAAD #w en TOON (E1.5).
 -->
 
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # A is 4, cel 9 is 5. Wat doet TEL 9?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['A wordt 9', 'Cel 9 wordt 9', 'A wordt 5', 'De teller wordt 9']" :goed="0" />
 
@@ -59,7 +57,7 @@ Ik klik één keer per punt. Daarna ga ik meteen door naar het programma uit E1.
 
 ---
 
-# Dit programma ken je van de machine met A en teller
+# Dit programma ken je al
 
 <InstructieMachine :programma="['LAAD 8', 'TEL 9', 'AFTREK 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 8: 7, 9: 5, 10: 3 }" modus="kaal" />
 
@@ -74,7 +72,7 @@ ONTDEKKEN (0:03 tot 0:04). Het programma uit het spel van E1.3: 7 plus 5 min 3, 
 
 <InstructieMachine :programma="['LAAD 8', 'TEL 9', 'AFTREK 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 8: 7, 9: 5, 10: 3 }" modus="kaal" toon="code" />
 
-Opdracht 1: wat betekent elk getal?
+Maak opdracht 1 met je buur. Draai het blad nog niet om.
 
 <!--
 ONTDEKKEN (0:04 tot 0:11). Werkblad opdracht 1, in tweetallen, ongeveer zes minuten. Dezelfde cellen als op de vorige slide, nu zoals de processor ze ziet.
@@ -88,7 +86,7 @@ Na zes minuten stop ik; wie 1c al heeft, doet 1d.
 clicks: 1
 ---
 
-# Zo staat het er in woorden onder
+# Nu met de woorden eronder
 
 <InstructieMachine :programma="['LAAD 8', 'TEL 9', 'AFTREK 10', 'BEWAAR 11', 'TOON 11', 'STOP']" :data="{ 8: 7, 9: 5, 10: 3 }" modus="kaal" toon="code" :onthul="1" />
 
@@ -117,9 +115,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten: instructie naar getal en terug
-- Bouwen: 5 × x zonder vermenigvuldigen
-- Uitvoeren: A en geheugen opschrijven
+- Een instructie als getal schrijven, en terug
+- 5 keer x maken zonder vermenigvuldigen
+- Een programma van getallen uitvoeren
 
 </Stagger>
 
@@ -217,7 +215,7 @@ clicks: 6
 <InstructieMachine :programma="[609, 804, 701, 410, 910, 0]" toon="beide" />
 
 <!--
-VOORDOEN, hardop denken (0:19 tot 0:26). Eén klik per instructie. De klas kijkt eerst naar de getallen, ik zeg hardop wat ik doe. Voor elke klik vraag ik: "Welke instructie is dit, en wat gebeurt er?"
+VOORDOEN, hardop denken (0:19 tot 0:24). Eén klik per instructie. De klas kijkt eerst naar de getallen, ik zeg hardop wat ik doe. Voor elke klik vraag ik: "Welke instructie is dit, en wat gebeurt er?"
 Beginstand: "Het geheugen bevat 609, 804, 701, 410, 910 en 0. De teller staat op 0. A is 0."
 Klik 1: "Teller 0: daar staat 609. Opcode 6: LAAD #. Operand 9. A wordt 9. Teller wordt 1."
 Klik 2: "Teller 1: 804. Opcode 8: AFTREK #. Operand 4. 9 min 4 is 5. A is 5."
@@ -241,7 +239,7 @@ De getallen staan in cel 0 tot en met 3.
 <Keuze :opties="['8', '7', '11', '15']" :goed="3" />
 
 <!--
-CONTROLE 6 (0:25 tot 0:26). Doel 3. Wisbordjes. Kaart erbij. Iedereen rekent eerst zelf, twee minuten kladpapier mag.
+CONTROLE 6 (0:24 tot 0:26). Doel 3. Wisbordjes. Kaart erbij. Iedereen rekent eerst zelf, twee minuten kladpapier mag.
 Goed: D. 608: LAAD #8, A is 8. 707: TEL #7, A is 15. 411: BEWAAR 11, cel 11 wordt 15. 0: STOP.
 Wie A kiest, houdt na de eerste instructie op. Wie B kiest, neemt de laatste operand. Wie C kiest, neemt het celnummer van BEWAAR 11 in plaats van wat erin komt.
 Heeft minder dan 80% het goed, dan doe ik de drie stappen per instructie nog eens voor met 608: opcode, operand, wat verandert.
@@ -282,15 +280,22 @@ Heeft minder dan 80% het goed, dan schrijf ik 3 keer x en 4 keer x uit: LAAD, da
 clicks: 1
 ---
 
-# Zet om en schrijf het getal op je wisbordje
+# Opdracht 2a tot en met d: zet om
 
-<div style="font-size: 30px; line-height: 2; font-family: var(--f-mono)">
-<div>LAAD #12 </div>
-<div>905</div>
-<div>AFTREK 3</div>
-<div>412</div>
+Schrijf elk antwoord op je wisbordje.
+
+```
+a  LAAD #12
+b  905
+c  AFTREK 3
+d  412
+```
+
+<div v-click>
+
+Antwoorden: `612`, `TOON 5`, `303`, `BEWAAR 12`
+
 </div>
-<div v-click style="font-size: 26px; font-family: var(--f-mono); margin-top: 12px; color: var(--c-moss)">612 &nbsp; TOON 5 &nbsp; 303 &nbsp; BEWAAR 12</div>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 8 (0:30 tot 0:34). Werkblad opdracht 2. Ik doe a (LAAD #12) hardop voor: "Hekje, dus opcode 6. Operand 12. Dus 612." Wij doen b (905): ik vraag "Wat is het eerste cijfer, en wat zeggen de laatste twee?" Jij doet c en d alleen op het wisbordje, daarna klik ik.
@@ -304,23 +309,19 @@ Heeft minder dan 80% het goed, dan doe ik nog twee omzettingen op het bord. Pas 
 # Werk nu zelf verder
 
 - Havo: 2e, 2f, 3 en 4
-- Vwo: 3, 4 en 5
-- De eerste twee minuten werk je alleen
+- Vwo: 4a, 5 en 6
+- Eerst twee minuten alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? Havo: opdracht 6. Thuis havo: wat niet af is. Thuis vwo: 3 en 4b.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 6, 7 en 8 goed gingen. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 De instructie telt mee in de elf minuten. De eerste twee minuten werkt iedereen zonder hulp. Ik kijk tijdens het rondlopen mee; wat huiswerk is, doe je thuis. Wie bij een controle onder de 80% zat, werkt eerst met mij aan opdracht 2e. Feedbackvragen op aanpakniveau: "Wat is je volgende stap?" en "Hoe controleer je dat?"
-Richttijd: havo opdracht 2e en 2f (2 minuten), 3 (4 minuten) en 4 (5 minuten); vwo opdracht 3 (3 minuten), 4 (3 minuten) en 5 (5 minuten). Alles op papier, geen computer nodig.
-Huiswerk: wat niet af is, ongeveer 10 minuten.
+Richttijd: havo opdracht 2e en 2f (2 minuten), 3 (4 minuten) en 4 (5 minuten); vwo opdracht 4a (3 minuten), 5 (5 minuten) en 6 (3 minuten). Alles op papier, geen computer nodig.
+Huiswerk: havo wat niet af is, vwo 3 en 4b. Allebei ongeveer 10 minuten.
 -->
 
 ---
@@ -329,7 +330,7 @@ Huiswerk: wat niet af is, ongeveer 10 minuten.
 
 1. Zet om: AFTREK #3 en 207
 2. Maak 4 keer x zonder te vermenigvuldigen (x in cel 12, antwoord in cel 13)
-3. Cel 0 tot 3: 609, 703, 410, 0. Wat staat in cel 10?
+3. Cel 0 tot en met 3: 609, 703, 410, 0. Wat staat in cel 10?
 4. Wat snap je nog niet helemaal?
 
 <!--

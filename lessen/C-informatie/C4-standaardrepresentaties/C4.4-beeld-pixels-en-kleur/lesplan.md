@@ -1,4 +1,4 @@
-# Lesplan C4.4: Beeld, pixels en kleur
+# Lesplan C4.4: Hoe een computer beeld opslaat: pixels en kleur
 
 Op het werkblad staat één lange rij van 64 bits. Tweetallen kleuren de enen zwart in rijen van acht, en er verschijnt een gezichtje. Met rijen van zeven blijft er niets van over. Een plaatje is dus een rij getallen plus een breedte. Daarna rekenen de leerlingen uit hoeveel tinten en kleuren er mogelijk zijn en hoeveel bytes een foto of een vol scherm nodig heeft.
 
@@ -10,11 +10,11 @@ Op het werkblad staat één lange rij van 64 bits. Tweetallen kleuren de enen zw
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C4.3 Negatieve getallen en kommagetallen |
-| **Volgende les** | C4.5 Geluid: meten wat je hoort |
-| **Voorkennis** | bit, byte en `2 ** n` codes in n bits (C4.1), een kleurcode `#RRGGBB` als drie bytes (C4.2) |
+| **Vorige les** | C4.3 Negatieve getallen en kommagetallen in de computer |
+| **Volgende les** | C4.5 Hoe een computer geluid opslaat |
+| **Voorkennis** | bit, byte en `2 ** n` codes in n bits (C4.1, binaire getallen), een kleurcode `#RRGGBB` als drie bytes (C4.2, hexadecimaal) |
 
-Alle groottes in deze les zijn zonder compressie; hoe een jpg kleiner wordt, komt in C4.6. Spreek af: 1 kB is 1000 bytes, 1 MB is 1 000 000 bytes.
+Alle groottes in deze les zijn zonder compressie; hoe een jpg kleiner wordt, komt in C4.6 (compressie). Spreek af: 1 kB is 1000 bytes, 1 MB is 1 000 000 bytes.
 
 ## Leerdoelen
 
@@ -45,7 +45,7 @@ De doelen komen pas op slide 6: de klas ontdekt eerst zelf dat je naast de bits 
 
 Het langste stuk uitleg achter elkaar is slide 13 en 14: 6 minuten, met voorspellingen van de klas erin. Het tempo is hoog tussen slide 8 en 15.
 
-> **Loopt de les uit?** Sla slide 17 over (opdracht 7 wordt huiswerk) en slide 13 (het komt terug in opdracht 5d). Kort het zelfstandig werken in tot opdracht 3a, 4a en 5a. Sla moment 1 tot en met 5 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 17 over (opdracht 7 wordt huiswerk). Nog te laat? Laat op slide 13 alleen klik 4 zien en stel moment 4. Kort het zelfstandig werken in tot 3a, 4a en 5a (vwo 3b, 4b en 5a). Sla moment 1 tot en met 5 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -76,7 +76,7 @@ Daarna, mondeling: "Getallen kunnen we in bits zetten. Wat zouden we nog meer in
 
 Helpende vragen: "Hoeveel bits staan er in één rij?" en "Wat moet je iemand vertellen die jouw bits krijgt?"
 
-**Slide 8, 4 minuten.** Elke klik voegt een bit per pixel toe aan de bol. De klas zegt vóór elke klik hoeveel tinten het worden. Bij klik 2: "Twee bits geven vier tinten. De bol heeft er meer nodig, dus de computer rondt af. Zo krijg je ringen."
+**Slide 8, 4 minuten.** Klik 1 tot en met 4: steeds een bit erbij. Klik 5: meteen 8 bits. De klas zegt vóór elke klik hoeveel tinten het worden. Bij klik 2: "Twee bits geven vier tinten. De bol heeft er meer nodig, dus de computer rondt af. Zo krijg je ringen."
 
 **Slide 10, 3 minuten.** Vraag: "Wat geeft rood licht plus groen licht?" Veel leerlingen zeggen bruin, zoals bij verf. Klik 2 toont geel. Zeg: "Eén lampje per kleur. Alle drie vol is wit, alle drie uit is zwart."
 
@@ -107,7 +107,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 3 | 12 | Welke kleur is (200, 200, 200)? | D (lichtgrijs) | 2 | Slide 11, klik 4: alle drie gelijk is grijs |
 | 4 | 13 | Krijg je door een hogere resolutie ook meer kleuren, ja of nee? | Nee | 2 | Wijs op slide 13 aan dat het gezichtje twee kleuren houdt |
 | 5 | 15 | Bytes van 100 bij 50 met 3 bytes per pixel? | B (15 000) | 3 | Reken samen 20 bij 10 uit |
-| 6 | 16 | Bytes van 20 bij 10 met 3 bytes per pixel? | 600 | 3 | Op het bord: 30 bij 10 (900); daarna alleen 3a, 4a en 5a |
+| 6 | 16 | Bytes van 20 bij 10 met 3 bytes per pixel? | 600 | 3 | Op het bord: 30 bij 10 (900); daarna alleen 3a, 4a en 5a (vwo 3b, 4b en 5a) |
 | 7 | 17 | Is een vakantiefoto meestal een vector, ja of nee? | Nee | 3 | Leg nog eens uit: vormen zijn vector, pixels zijn bitmap |
 
 Wat een fout antwoord betekent:
@@ -130,21 +130,23 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 18, 8 minuten.** Begin pas als moment 6 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 3a, 4a en 5a.
+**Slide 18, 8 minuten.** Begin pas als moment 6 goed ging. Anders doe je 2c eerst klassikaal en maakt iedereen alleen 3a, 4a en 5a (vwo 3b, 4b en 5a).
 
-De slide zegt het al: havo maakt 3a tot en met 3c, 4a en 5a, vwo 3b tot en met 3e, 4a, 4b, 5a en 5b. De eerste twee minuten werkt iedereen alleen. Wie klaar is: havo opdracht 7, vwo opdracht 6. Wat niet af is, is huiswerk.
+De slide noemt per route wat in de les gebeurt. De eerste twee minuten werkt iedereen alleen; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, begint aan het huiswerk.
+
+Huiswerk, ongeveer 20 minuten (vwo 30), zonder computer: havo 4c, 5b tot en met 5d en 7; vwo 4c, 4d, 5b tot en met 5e en 7. Ook wat in de les niet af kwam, hoort erbij.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Welk plaatje zit in de bits? | samen (slide 3) | samen (slide 3) |
 | 2 | Grootte uitrekenen | samen | samen |
 | 3 | Van plaatje naar bits en terug | a tot en met c in de les | b tot en met e in de les |
-| 4 | Tinten en RGB | a in de les, c huiswerk | a en b in de les, c en d huiswerk |
-| 5 | Hoe groot is een plaatje? | a in de les, b tot en met d huiswerk | a en b in de les, c tot en met e huiswerk |
-| 6 | Kleiner maken: kleurdiepte en palet | overslaan | klaar of huiswerk |
-| 7 | Vector of bitmap | klaar of huiswerk | klaar of huiswerk |
+| 4 | Tinten en RGB | a in de les, c huiswerk | b in de les, c en d huiswerk, a vervalt |
+| 5 | Hoe groot is een plaatje? | a in de les, b tot en met d huiswerk | b tot en met e huiswerk, a vervalt |
+| 6 | Kleiner maken: kleurdiepte en palet | overslaan | in de les |
+| 7 | Vector of bitmap, met 7c als denkvraag | huiswerk | huiswerk |
 
-Wie bij moment 5 of 6 fout zat, begint met jou aan 4a. Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 3 en 4) of "Hoe controleer je dat?" (opdracht 5). Wat je veel ziet: bits en bytes door elkaar, de bytes per pixel vergeten, en breedte en hoogte optellen.
+Wie bij moment 5 of 6 fout zat, begint met jou aan 5a. Loop daarna eerst langs wie twijfelde. Vraag "Wat is je volgende stap?" (opdracht 3 en 4) of "Hoe controleer je dat?" (opdracht 5). Wat je veel ziet: bits en bytes door elkaar, de bytes per pixel vergeten, en breedte en hoogte optellen.
 
 ## Afsluiting (exit-ticket)
 
@@ -164,7 +166,7 @@ Na de les: per vraag goed … %. Let bij vraag 4 op 300, 1 000 en 70. Heeft mind
 
 - **Havo:** een zwart-witplaatje lezen en tekenen, tinten uitrekenen met 2 tot de macht n, een kleur lezen uit drie getallen, de grootte van een plaatje uitrekenen.
 - **Vwo:** daarnaast de breedtes die bij een aantal bits passen (3d en 3e), hoeveel bits je minstens nodig hebt (4b), waarom 24 bits (4d), video (5e) en kleiner maken met kleurdiepte en palet (opdracht 6).
-- **Sneller klaar:** havo opdracht 7, vwo opdracht 6 en 7.
+- **Sneller klaar:** begin aan het huiswerk; 7c is de denkvraag.
 - **Meer steun nodig:** schrijf de drie getallen (breedte, hoogte, bytes per pixel) eerst onder elkaar en vermenigvuldig dan twee keer.
 
 ## Misconcepties
@@ -183,6 +185,6 @@ Na de les: per vraag goed … %. Let bij vraag 4 op 300, 1 000 en 70. Heeft mind
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Het werkblad heeft de roosters voor opdracht 1 en 3.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje met stift en een briefje voor het exit-ticket.
 - Slide 17 heeft een inzoomschuif. Bedien hem in het venster dat de klas ziet, niet in de presentatorweergave.
 - De animaties op slide 10 en 11 tonen echte rood, groen en blauw licht. De andere beelden gebruiken de kleuren van de huisstijl.

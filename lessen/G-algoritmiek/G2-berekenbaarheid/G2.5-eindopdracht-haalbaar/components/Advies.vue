@@ -12,7 +12,7 @@ const { $clicks } = useSlideContext()
 const k = computed(() => Math.min(4, $clicks.value ?? 0))
 
 const regels = [
-  { naam: 'Soort', tekst: 'Dit is een kleurprobleem: vakken met dezelfde leerlingen krijgen een ander tijdstip. Alles proberen is te traag.' },
+  { naam: 'Soort', tekst: 'Te traag: dit is een kleurprobleem en alles proberen duurt jaren.' },
   { naam: 'Cijfers', tekst: 'Bij 5 tijdstippen zijn er 5⁴⁰ roosters, ongeveer 9 × 10²⁷. Bij 10⁹ per seconde duurt dat ongeveer 3 × 10¹¹ jaar.' },
   { naam: 'Advies', tekst: 'Gebruik een gulzige regel: geef elk vak het eerste tijdstip dat nog vrij is. Dat is snel.' },
   { naam: 'Niet zeker', tekst: 'Ik heb niet gemeten hoe goed die regel is, en niet of hij met 5 tijdstippen altijd een rooster vindt.' },

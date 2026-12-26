@@ -112,6 +112,6 @@ const kleurVar = (k: string) => `var(--c-${k})`
 .slidev-layout .vz-melding { font-size: 24px; font-weight: 700; margin: 4px 0 6px; min-height: 34px; }
 .vz-rij { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; min-height: 44px; }
 .vz-kop { font-size: 20px; font-weight: 900; color: var(--c-moss); margin-right: 6px; }
-.vz-stuk { font-size: 22px; background: var(--c-sage); padding: 4px 12px; border-radius: var(--r-sm); }
+.vz-stuk { font-size: 19px; background: var(--c-sage); padding: 4px 8px; border-radius: var(--r-sm); }
 .vz-stuk b { margin-right: 6px; }
 </style>

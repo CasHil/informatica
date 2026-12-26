@@ -1,4 +1,4 @@
-# Lesplan H2.2: Welk paradigma past bij welke toepassing?
+# Lesplan H2.2: Welke soort database past bij welke toepassing?
 
 Schrijfster Eva Lind trouwt en verandert haar naam. In een tabel pas je dat op één plek aan, in losse documenten bij elk boek opnieuw. Maar wil je de hele pagina van één boek laten zien, dan is het document juist handiger. Geen enkele vorm wint altijd. De leerlingen tellen, vergelijken en kiezen met drie vragen welke vorm bij een toepassing past, met redenen erbij.
 
@@ -10,7 +10,7 @@ Schrijfster Eva Lind trouwt en verandert haar naam. In een tabel pas je dat op �
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | H2.1 Niet alles is een tabel: documenten en grafen |
+| **Vorige les** | H2.1 Databases zonder tabellen: documenten en grafen |
 | **Volgende les** | H2.3 Practicum: een database voor een echte situatie |
 | **Voorkennis** | het document (een dictionary met lijsten en dictionaries erin) en de graaf als dictionary van lijsten (H2.1); redundantie, "hetzelfde feit op meer dan één plek" (H1.4); regels die de database bewaakt (H1.6); tabellen koppelen met JOIN en tellen met COUNT (C5.3, C5.4). De les is op papier; alleen opdracht 6 (huiswerk) heeft een computer nodig |
 
@@ -35,7 +35,7 @@ Waarom dit ertoe doet: de eindterm vraagt niet alleen beschrijven, maar ook afwe
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over via via | Schrijft een letter op |
+| 0:00 | Voorkennis activeren | 2 | Ophaalvraag over vrienden van vrienden | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 tot en met 6 | Eva Lind trouwt: plekken tellen, dan een hele pagina lezen | Telt in tweetallen, voorspelt |
 | 0:12 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
 | 0:13 | Uitleg en controle 1 | 8 en 9 | Een kopie moet je overal bijhouden | Schrijft een letter op |
@@ -50,11 +50,11 @@ Waarom dit ertoe doet: de eindterm vraagt niet alleen beschrijven, maar ook afwe
 
 Het langste stuk uitleg achter elkaar zijn slide 14 en 15: 6 minuten, waarin de klas bij elke vraag meezegt.
 
-> **Loopt de les uit?** Sla slide 10 en 11 over (de tabel kwam al op slide 5) en doe controle 3 mondeling. Kort het zelfstandig werken in tot 6 minuten: iedereen maakt opdracht 3a tot en met 3c. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 10 en 11 over (de tabel kwam al op slide 5) en doe controle 3 mondeling. Kort het zelfstandig werken in tot 6 minuten: havo maakt opdracht 3a tot en met 3c, vwo 3c tot en met 3e. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 3 minuten.** Welke vorm past het eerst bij "wie kent wie via via"?
+**Slide 2, 3 minuten.** Welke vorm past het best bij "wie kent wie via vrienden van vrienden"?
 
 - Goed: B (graaf). De verbindingen zijn het gegeven en je volgt lijnen.
 - A (alle drie even goed): denkt dat het niet uitmaakt. Zeg: "Dat onderzoeken we vandaag."
@@ -81,7 +81,7 @@ Vraag daarna mondeling: "Wat is redundantie, en welk probleem geeft het?" (H1.4:
 
 **Slide 6, 1 minuut.** Een leerling zegt de ontdekking in eigen woorden: de tabel wint bij wijzigen, het document bij een hele pagina lezen. Noem dan het woord paradigma en schrijf op het bord: relationeel (tabellen), document, graaf. Zeg tot hier niets over "beter".
 
-**Slide 12, 4 minuten.** Laat eerst voorspellen wat er links verandert bij elke stap erbij. Klik dan van 1 tot 4 stappen: links komt er steeds een koppeling bij, rechts draait dezelfde lus een ronde meer.
+**Slide 12, 3 minuten.** Laat eerst voorspellen wat er links verandert bij elke stap erbij. Klik dan van 1 tot 4 stappen: links komt er steeds een koppeling bij, rechts draait dezelfde lus een ronde meer.
 
 ## Voordoen (hardop denken)
 
@@ -89,12 +89,7 @@ Vraag daarna mondeling: "Wat is redundantie, en welk probleem geeft het?" (H1.4:
 
 **Slide 15, 4 minuten.** Een webwinkel met kleding (maat, kleur), boeken (schrijver) en lampen (watt). Elke productpagina toont alles van één product. Eén klik per gedachte:
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Vraag 1. Hebben alle producten dezelfde vakjes? Kleding heeft een maat, een boek een schrijver, een lamp een aantal watt. Nee. Een tabel krijgt dan veel lege vakjes." |
-| 2 | "Vraag 2. Wat gebeurt het vaakst? Bezoekers openen één productpagina, met alles erbij. Dat is één ding lezen." |
-| 3 | "Vraag 3. Hoe erg is een tegenspraak? Een verkeerde kleur op een pagina is vervelend, maar niet ernstig." |
-| 4 | "Dus: document. Twee redenen: elk product heeft eigen vakjes, en de pagina leest één ding." |
+De zinnen per klik staan in de notities.
 
 Doe daarna op het bord de betalingen van dezelfde winkel; de klas zegt elke vraag mee. "Vraag 1: ja, bedrag, datum en klant. Vraag 2: tellen en optellen. Vraag 3: een verkeerd bedrag is ernstig. Dus: tabel, met regels zoals in H1.6." Sluit af met: "Dezelfde winkel gebruikt dus twee vormen. Dat is gewoon."
 
@@ -104,23 +99,14 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | In 40 documenten staat Eva Lind, je past er 39 aan: wat is het gevolg? | C (één persoon heeft twee namen) | 1 en 2 | Slide 4 terug: wat gebeurt er als je er één mist? |
+| 1 | 9 | Je vergeet 1 van de 40 documenten met Eva Lind: wat is het gevolg? | C (één persoon heeft twee namen) | 1 en 2 | Slide 4 terug: wat gebeurt er als je er één mist? |
 | 1b | 9 | Mondeling: Eva Lind staat één keer in de tabel `auteurs`. Is dat een kopie, ja of nee? | Nee | 2 | Slide 4: in de tabel pas je één plek aan |
 | 1c | 9 | Mondeling: twee personen heten allebei Eva Lind. Is dat een tegenspraak, ja of nee? | Nee (een tegenspraak gaat over hetzelfde gegeven op twee plekken) | 2 | Slide 8: "Is dat dezelfde persoon?" |
-| 2 | 11 | Hoeveel van elk product per maand: welke vorm past het eerst? | A (tabel) | 1 | Slide 10 terug, de tabel voorlezen met de vraag erbij |
-| 3 | 13 | Waarom is "via via via" lastig in een tabel? | D (elke stap is een extra koppeling) | 1 | Slide 12 opnieuw: "Wat verandert er links?" |
+| 2 | 11 | Een winkel telt verkopen per maand: welke vorm past het best? | A (tabel) | 1 | Slide 10 terug, de tabel voorlezen met de vraag erbij |
+| 3 | 13 | Waarom is een vraag met veel stappen lastig in een tabel? | D (elke stap is een extra koppeling) | 1 | Slide 12 opnieuw: "Wat verandert er links?" |
 | 4 | 16 | Graaf, tabel of document bij drie situaties | G, T, D | 3 | Slide 14 terug, de drie vragen bij de foute situatie samen |
 | 4b | 16 | Mondeling: is Python een paradigma, ja of nee? En de graaf? | Nee, en ja | 1 | Slide 6: relationeel, document, graaf |
 | 5 | 17 | Abonnementen en betalingen: vorm en één woord als reden | tabel, met "tegenspraak" of "tellen" | 3 | Opdracht 2 samen, vóór het zelfstandig werken |
-
-Wat een fout antwoord betekent:
-
-- Moment 1b, ja: de leerling ziet elk gegeven als kopie. Moment 1c, ja: de leerling haalt een tegenspraak door elkaar met dezelfde naam. Moment 4b, ja bij Python: de leerling houdt een paradigma voor een programmeertaal.
-- Moment 1, A: denkt dat de computer de tegenspraak ziet. B: denkt dat de database weet dat het dezelfde persoon is. D: ziet niet dat 39 wel goed zijn.
-- Moment 2, B: kijkt naar één product in plaats van alle. C: ziet lijnen die er niet zijn. D: onthoudt "beide kunnen alles" en vergeet de laatste zin van slide 10.
-- Moment 3, A: denkt dat een tabel geen namen kan bewaren; het zoeken is het probleem. B: haalt "één waarde per cel" en "één kolom" door elkaar. C: vergeet dat SQL kan koppelen (C5.4).
-- Moment 4: D bij de betalingen, "een document is flexibel". Vraag: "Wat als het saldo in twee documenten staat en één klopt niet?"
-- Moment 5: document "omdat het flexibel is": vraag naar vraag 3. Graaf: vraag naar vraag 2.
 
 **Slide 17, 5 minuten: werkblad opdracht 1 en 2, en controle 5.**
 
@@ -132,14 +118,15 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 10 minuten.** Begin pas als controle 3, 4 en 5 goed gingen. Alles gaat op papier. Vertel:
 
-- Havo: opdracht 3 en 4. Vwo: opdracht 3a tot en met 3c en 5.
-- De eerste twee minuten werkt iedereen alleen. Hulp: eerst het kader met de drie vragen, dan je buur, dan de docent.
+- Havo: opdracht 3 en 4. Vwo: opdracht 3c tot en met 3e en 5.
+- De eerste twee minuten werkt iedereen alleen. Hulp: een hint op het werkblad, dan je buur, dan de docent.
 - Klaar: opdracht 7.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
-| 3a tot en met 3c | Wijzigen tellen | in de les | in de les | 4 |
-| 3d en 3e | Een kopie vermijden met een verwijzing | niet | thuis | |
+| 3a en 3b | Wijzigen tellen | in de les | niet | 2 |
+| 3c | Een vergeten kopie | in de les | in de les | 2 |
+| 3d en 3e | Een kopie vermijden met een verwijzing | niet | in de les | 2 |
 | 4 | Vier situaties, een vorm met een reden | in de les | niet | 5 |
 | 5 | De bioscoop-app, een advies | niet | in de les | 6 |
 | 6 | `afweging.py` op de computer | thuis (a tot en met d) | thuis | 15 tot 25 |
@@ -147,7 +134,7 @@ Wat een fout antwoord betekent:
 
 Voor vwo is het krap: 5b mag huiswerk worden.
 
-**Huiswerk.** Havo: opdracht 6a tot en met 6d, ongeveer 15 minuten. Vwo: opdracht 3d, 3e en 6a tot en met 6f, ongeveer 30 minuten. Zonder computer leest de leerling de code van `afweging.py` en beantwoordt 6b en 6d op papier.
+**Huiswerk.** Havo: opdracht 6a tot en met 6d, ongeveer 15 minuten. Vwo: opdracht 6a tot en met 6f, ongeveer 25 minuten. Zonder computer leest de leerling de code van `afweging.py` en beantwoordt 6b en 6d op papier.
 
 Wie bij controle 3, 4 of 5 fout had, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen: "Welke van de drie vragen heb je gesteld?" of "Hoe controleer je je reden?"
 
@@ -157,10 +144,10 @@ Wie bij controle 3, 4 of 5 fout had, maakt eerst met jou opdracht 2. Vraag tijde
 
 1. Noem één sterk en één zwak punt van een document. (doel 1)
 2. Bij welke app past een document? Geef een reden. (doel 3)
-3. Een naam staat in 12 boeken. Op hoeveel plekken pas je hem aan in documenten, en op hoeveel in tabellen? (doel 2; 12 en 1)
+3. Een band staat bij 8 optredens en krijgt een nieuwe naam. Hoeveel plekken pas je aan in documenten, en hoeveel in tabellen? (doel 2; 8 en 1)
 4. Wat snap je nog niet helemaal?
 
-Na de les: vraag 1 goed … %, een punt van de tabel genoemd … %. Vraag 2 goed … %, "omdat het flexibel is" … %. Vraag 3: 12 en 1 … %, 12 en 12 … %, anders … %. Heeft minder dan 80% vraag 2 goed, doe aan het begin van H2.4 eerst één casus samen met de drie vragen.
+Na de les: vraag 1 goed … %, een punt van de tabel genoemd … %. Vraag 2 goed … %, "omdat het flexibel is" … %. Vraag 3: 8 en 1 … %, 8 en 8 … %, anders … %. Heeft minder dan 80% vraag 2 goed, doe aan het begin van H2.4 eerst één casus samen met de drie vragen.
 
 **Slide 20, 1 minuut.** Vooruitblik: in H2.3 bouw je zelf een relationele database voor een repaircafé. De drie vragen heb je weer nodig in H2.4, bij de afweging.
 
@@ -186,7 +173,8 @@ Na de les: vraag 1 goed … %, een punt van de tabel genoemd … %. Vraag 2 goed
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 17: de drie vragen bovenaan verklappen de les.
 - Slide 4, 5 en 12 hebben een animatie. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Naamstokjes om beurten te geven.
 - Voor opdracht 6 (huiswerk): `afweging.py` uit deze map en Python 3.11 of nieuwer; `sqlite3` zit bij Python. De leerlingen voeren het alleen uit en veranderen `OUD` en `NIEUW`. Er komt geen foutmelding in voor, dus er is geen verschil per versie.

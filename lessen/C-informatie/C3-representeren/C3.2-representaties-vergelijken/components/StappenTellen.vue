@@ -39,7 +39,7 @@ const dictBreedte = computed(() => `max(8px, ${(100 / g.value.n).toFixed(4)}%)`)
 
 <style>
 .slidev-layout p.st-groep { font-size: 24px; margin: 4px 0 26px; }
-.st-rij { display: grid; grid-template-columns: 250px 1fr 150px; gap: 20px; align-items: center; margin-bottom: 26px; }
+.st-rij { display: grid; grid-template-columns: 250px 1fr 190px; gap: 20px; align-items: center; margin-bottom: 26px; }
 .st-naam { font-size: 22px; font-weight: 700; color: var(--c-forest); line-height: 1.2; }
 .st-naam span { font-weight: 300; font-size: 18px; color: var(--c-moss); }
 .st-balkvak { height: 44px; background: #F3EDDD; border-radius: var(--r-sm); }

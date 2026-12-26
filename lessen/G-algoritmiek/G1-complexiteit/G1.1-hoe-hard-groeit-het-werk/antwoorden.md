@@ -1,4 +1,4 @@
-# Antwoorden G1.1: Hoe hard groeit het werk?
+# Antwoorden G1.1: Hoe hard groeit het werk van een algoritme?
 
 Rekenafspraak: 10⁹ stappen per seconde. Een dag is 86 400 s, dus 8,64 · 10¹³ stappen.
 
@@ -40,8 +40,8 @@ Veelgemaakte fouten:
 | --- | --- | --- | --- | --- |
 | n² | 1 000 000 | 10¹² | 1000 s, ongeveer 17 minuten | ja |
 | n³ | 100 000 | 10¹⁵ | 10⁶ s, ongeveer 11,6 dagen | nee |
-| 2ⁿ | 40 | 1 099 511 627 776 (ongeveer 1,1 · 10¹²) | ongeveer 1100 s, ongeveer 18 minuten | ja |
-| 2ⁿ | 50 | 1 125 899 906 842 624 (ongeveer 1,13 · 10¹⁵) | ongeveer 1,13 · 10⁶ s, ongeveer 13 dagen | nee |
+| 2ⁿ | 45 | 35 184 372 088 832 (ongeveer 3,5 · 10¹³) | ongeveer 35 200 s, ongeveer 9,8 uur | ja |
+| 2ⁿ | 48 | 281 474 976 710 656 (ongeveer 2,8 · 10¹⁴) | ongeveer 281 000 s, ongeveer 3,3 dagen | nee |
 
 Bij n³ is n kleiner dan bij n², maar het is toch onhaalbaar. Ook een polynomiaal algoritme kan onhaalbaar worden, alleen bij een veel grotere n. Bespreek dat kort klassikaal.
 
@@ -63,7 +63,7 @@ Bij n³ is n kleiner dan bij n², maar het is toch onhaalbaar. Ook een polynomia
 **b.** (T1) De tijd wordt 1000 keer zo kort.
 
 - n = 50: 13 dagen / 1000 is ongeveer 1130 s, ongeveer 19 minuten. Haalbaar.
-- n = 60: 36 jaar / 1000 is ongeveer 13 dagen. Niet haalbaar.
+- n = 60: 37 jaar / 1000 is ongeveer 13 dagen. Niet haalbaar.
 
 **c.** (T2) In een dag passen nu 8,64 · 10¹⁶ stappen. 2⁵⁶ ≈ 7,2 · 10¹⁶ past, 2⁵⁷ ≈ 1,44 · 10¹⁷ niet. Dus tot **n = 56**: maar 10 erbij.
 
@@ -112,6 +112,10 @@ Eén uitvoer (de tijden verschillen per computer):
 
 **d.** (T2) Van n = 21 naar n = 30 is 9 keer verdubbelen: 2⁹ = 512 keer zo lang. 512 × 0,1 s is ongeveer 55 seconden. Een leerling die opmerkt dat een lijst met 2³⁰ getallen niet in het geheugen past, verdient een compliment: daar loopt het programma eerder op vast dan op de tijd.
 
+## Opdracht 7 (extra)
+
+(I) Ja. Bijvoorbeeld n² + 2ⁿ⁻⁶⁰. Tot n = 40 is het tweede deel kleiner dan 0,000001 stap, dus de proefjes geven de factoren van n². Bij n = 100 is het ongeveer 1,1 · 10¹² stappen en bepaalt de macht alles. Goed is ook: "tot n = 40 n² stappen, daarna 2ⁿ". De conclusie: vier getallen laten een patroon zien, maar bewijzen niets. Daarvoor heb je de formule of de code nodig.
+
 ## Controlemomenten (slides)
 
 | Moment | Goed | Toelichting |
@@ -127,4 +131,4 @@ Eén uitvoer (de tijden verschillen per computer):
 
 1. (T1) **Exponentieel**: elke n erbij verdubbelt. 128, 256, 512, **1024** bij n = 10. Veelgemaakte fouten: "polynomiaal" (de leerling ziet de stappen verdubbelen en denkt aan n verdubbelen), 224 (er steeds 32 bij), 640 (10 keer 64).
 2. (R) Een goed antwoord zegt dat n in de macht staat, en noemt één verschil: bij exponentieel geeft één n erbij een vaste factor, bij polynomiaal geeft verdubbelen van n een vaste factor. "Het groeit heel hard" of "het is een macht" is niet genoeg.
-3. (T2) n²: 10¹⁰ stappen is 10 seconden, **haalbaar**. 2ⁿ: al bij n = 60 duurt het 36 jaar, dus bij n = 100 000 **onhaalbaar**. Veelgemaakte fouten: "n² is onhaalbaar, want 10¹⁰ is groot" (niet vergeleken met een dag) en "2ⁿ is haalbaar" (gerekend met n = 40 of 46).
+3. (T2) n²: 10¹⁰ stappen is 10 seconden, **haalbaar**. 2ⁿ: al bij n = 60 duurt het 37 jaar, dus bij n = 100 000 **onhaalbaar**. Veelgemaakte fouten: "n² is onhaalbaar, want 10¹⁰ is groot" (niet vergeleken met een dag) en "2ⁿ is haalbaar" (gerekend met n = 40 of 46).

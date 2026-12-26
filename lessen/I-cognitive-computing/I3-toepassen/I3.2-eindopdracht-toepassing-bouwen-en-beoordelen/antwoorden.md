@@ -1,4 +1,4 @@
-# Antwoorden I3.2: Eindopdracht, een toepassing bouwen en beoordelen
+# Antwoorden I3.2: Eindopdracht: een AI-toepassing bouwen en beoordelen
 
 Inhoud:
 
@@ -6,13 +6,14 @@ Inhoud:
 2. [Individueel beoordelen: het gesprek](#individueel-beoordelen-het-gesprek), met de lijst voor de regelvragen
 3. [Een voorbeeldverslag](#een-voorbeeldverslag) (route B) met de gemeten cijfers
 4. [Eigen werk, plagiaat en hulp van een chatbot](#eigen-werk-plagiaat-en-hulp-van-een-chatbot)
-5. [Wisbordvragen en exit-ticket](#wisbordvragen-en-exit-ticket)
+5. [Stap 6: zeker en toch fout](#stap-6-zeker-en-toch-fout)
+6. [Wisbordvragen en exit-ticket](#wisbordvragen-en-exit-ticket)
 
 Het planblad en het sjabloon staan op het [werkblad](werkblad.md). Alle getallen in het voorbeeldverslag zijn gemeten met Python en de bestanden van de opdracht. Hoe zwaar het cijfer meetelt voor het schoolexamen, staat in het PTA van de school.
 
 ## Het beoordelingsmodel
 
-Het practicum levert één cijfer per leerling op. Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat je van elke leerling verwacht.
+De eindopdracht levert één cijfer per leerling op. Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3. Niveau 2 is wat je van elke leerling verwacht.
 
 | # | Onderdeel | Eindterm | Weging | Samen of alleen | Waar je het ziet |
 | --- | --- | --- | --- | --- | --- |
@@ -33,7 +34,7 @@ Zo hoort het bij de vier groepen op slide 11: probleem en data (25), werking en 
 | Onderdeel | 0 Nog niet | 1 Begin | 2 Op niveau | 3 Sterk |
 | --- | --- | --- | --- | --- |
 | **1 Probleem en keuze** (10) | Geen probleem, of een probleem waarvoor een regel volstaat zonder dat dat is gezien | Een probleem, maar de drie vragen zijn niet of niet goed beantwoord | De drie vragen zijn beantwoord en de keuze voor een model (of een mens met hulp van een model) is onderbouwd | Als 2, en het verslag noemt een alternatief (een regel of een mens) en waarom dat minder past |
-| **2 Data** (15) | Geen eigen data, of data die het tweetal niet zelf maakte zonder vermelding | Te weinig voorbeelden (havo: minder dan 8 per klasse, vwo: minder dan 12), of de herkomst staat er niet bij | Havo: minstens 8 per klasse, vwo: minstens 12; eigen werk; de herkomst staat erbij; er staat wat ontbreekt | Als 2, en de data bevat bewust moeilijke gevallen, en het verslag zegt hoe de data de uitkomst kleurt |
+| **2 Data** (15) | Geen eigen data, of data die het tweetal niet zelf maakte zonder vermelding | Te weinig voorbeelden (havo: minder dan 8 per soort, vwo: minder dan 12), of de herkomst staat er niet bij | Havo: minstens 8 per soort, vwo: minstens 12; eigen werk; de herkomst staat erbij; er staat wat ontbreekt | Als 2, en de data bevat bewust moeilijke gevallen, en het verslag zegt hoe de data de uitkomst kleurt |
 | **3 Werking van de toepassing** (20) | Het programma start niet of geeft geen antwoord | Het programma geeft een antwoord, maar zonder zekerheid of "weet ik niet zeker", of met een foutmelding bij gewone invoer | Het programma vraagt invoer, geeft een antwoord met zekerheid, en zegt "weet ik niet zeker" bij twijfel. De code is leesbaar (namen, een zin boven elke functie). Vwo: ook onderzocht wat er bij een andere drempel gebeurt | Als 2, en ongeldige invoer wordt netjes opgevangen. Havo: ook de drempel is onderzocht |
 | **4 Testen** (15) | Geen test, of alleen op de trainingsdata | De score op eigen en andermans data staat er, maar de uitleg van het verschil ontbreekt, of de testdata zijn van het eigen tweetal | De score op eigen en andermans data staat er (de testdata zijn van een ander tweetal) en wat het verschil zegt. Vwo: ook een verwarringstabel | Als 2, en er is een tweede test die iets anders meet (bijvoorbeeld de score per groep of bij een lastige invoer) |
 | **5 Fouten verklaren en verbeteren** (10) | Geen fout onderzocht | Een fout genoemd, maar niet verklaard | Minstens één fout is verklaard met een gewicht of kenmerk. Vwo: één verbetering met een meting vóór en na | Als 2, en de verbetering is eerlijk gemeten op data die het model niet zag, en het verslag noemt wat de verbetering niet oplost |
@@ -65,7 +66,7 @@ Een voorbeeld met verschillende niveaus: onderdeel 1 op 2 (10 × 2 : 3 = 6,7), 2
 
 ## Individueel beoordelen: het gesprek
 
-Elke leerling heeft een gesprek van ongeveer 5 minuten (zie het lesplan voor de planning). Kies twee regels uit het programma van het tweetal: één die de leerling volgens het logboek zelf typte en één die de partner of een chatbot schreef. Vraag in deze volgorde:
+Voer het gesprek per tweetal: 6 minuten (zie het lesplan voor de planning). Elke leerling legt twee regels uit. Kies per leerling twee regels uit het programma van het tweetal: één die de leerling volgens het logboek zelf typte en één die de partner of een chatbot schreef. Vraag in deze volgorde:
 
 1. "Wat doet deze regel?"
 2. "Waarom staat hij er?"
@@ -122,6 +123,12 @@ Leerlingen mogen een chatbot gebruiken om iets uitgelegd te krijgen of een foutm
 4. **Het verslag schrijf je zelf.** Een chatbot mag zinnen nakijken, niet het verslag schrijven. Een verslag zonder eigen cijfers en fouten is te herkennen: "het model scoort goed" zonder getal.
 
 Bij twijfel volgt een extra gesprek van tien minuten over de code en het verslag. Dit is een afspraak met de leerling, geen beschuldiging. De regels van de school over hulp van AI (het examenreglement of het PTA) gaan voor.
+
+## Stap 6: zeker en toch fout
+
+- **a.** (T2) Elke invoer met een zekerheid boven 0,7 voor het verkeerde label. Voorbeeld bij de voorbeeldbestanden: "ik ben het huiswerk vergeten" (school) krijgt 0,81 voor sport.
+- **b.** (I) De leerling noemt de woorden of vakjes met grote gewichten voor de verkeerde kant. In het voorbeeld: "ben" en "vergeten" (0,85) en "het" (0,53). "huiswerk" kent het model niet.
+- **c.** (I) Nee. "Weet ik niet zeker" werkt alleen als het model twijfelt. Hier twijfelt het niet. Een ruimere drempel vangt meer fouten, maar een mens moet dan ook vaker kijken, en zeer zekere fouten blijven.
 
 ## Wisbordvragen en exit-ticket
 

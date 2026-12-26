@@ -3,7 +3,7 @@
     "component": "MinsteWeerstand",
     "slug": "de-weg-van-de-minste-weerstand",
     "titel": "De weg van de minste weerstand",
-    "intro": "Een fotoclub heeft een zware regel voor wachtwoorden. Elke weg naar 'ingelogd' is een rij blokken, en elk blok is één stap. Klik op **Volgende** en kijk welke weg mensen kiezen als ze haast hebben.",
+    "intro": "Welke weg kiest een lid met haast? Elke weg is een rij blokken, en elk blok is één stap. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Klik op **Volgende**. Hoeveel stappen kost de weg volgens de regel?",
@@ -43,7 +43,7 @@
     "dia": 7,
     "slug": "afspraken-en-maatregelen",
     "titel": "Afspraken en maatregelen",
-    "intro": "Links staat een afspraak van een club, rechts een leeg vak. Bedenk eerst welke techniek erbij hoort, en klik dan op **Volgende**. Met **Probeer zelf** kies je een van de drie rondes.",
+    "intro": "Welke techniek hoort bij welke afspraak? Bedenk het eerst, en klik dan op **Start**. Met **Probeer zelf** kies je een van de drie rondes.",
     "stappenMax": 2,
     "instellingen": {
       "stap": {
@@ -97,8 +97,8 @@
     ],
     "onderschriften": [
       "Ronde 1: twee afspraken van een club. Welke techniek hoort erbij?",
-      "De afspraak: iedereen gebruikt een wachtwoordmanager en tweestapsverificatie, voor elk account. De maatregel is de tweede stap bij het inloggen. Zonder de afspraak staat de tweede stap uit, want het is gedoe, en dan is één gestolen wachtwoord genoeg.",
-      "De afspraak: elke eerste maandag werken we alles bij. De maatregel is updates, die bekende gaten in software dichten. Zonder de afspraak blijven updates op 'later' staan en blijven de gaten open."
+      "De afspraak: iedereen gebruikt een wachtwoordmanager en tweestapsverificatie, voor elk account. De techniek is de tweede stap bij het inloggen. Zonder de afspraak staat de tweede stap uit, want het is gedoe, en dan is één gestolen wachtwoord genoeg.",
+      "De afspraak: elke eerste maandag werken we alles bij. De techniek is updates, die bekende gaten in software dichten. Zonder de afspraak blijven updates op 'later' staan en blijven de gaten open."
     ]
   }
 ]

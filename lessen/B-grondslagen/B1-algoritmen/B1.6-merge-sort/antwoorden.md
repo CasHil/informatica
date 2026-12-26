@@ -1,4 +1,4 @@
-# Antwoorden B1.6: Verdeel en heers: merge sort
+# Antwoorden B1.6: Merge sort: een snelle manier om te sorteren
 
 Alle code is uitgevoerd; alle tellingen zijn nagerekend met een telversie van dezelfde functies.
 
@@ -150,6 +150,8 @@ Uitvoer: `1000 True`.
 **c.** (I) 8 × 1 + 4 × 3 + 2 × 7 + 1 × 15 = **49**, tegen 120 bij selection sort. Bij 8 getallen was het 17 tegen 28. De rij is twee keer zo lang: selection sort doet ruim vier keer zoveel werk, merge sort bijna drie keer. Hoe dat verder gaat bij grotere rijen, is de vraag van B1.7.
 
 Nagerekend: van 20 000 willekeurige rijen van 16 getallen had geen enkele meer dan 49 vergelijkingen nodig.
+
+**d.** (I) 12 kan, bijvoorbeeld met 1 2 3 4 5 6 7 8: 4 × 1 voor de paren, 2 × 2 voor de vieren en 4 voor de laatste. 11 kan niet: elke samenvoeging kost minstens zoveel vergelijkingen als het kortste rijtje lang is.
 
 ## Exit-ticket
 

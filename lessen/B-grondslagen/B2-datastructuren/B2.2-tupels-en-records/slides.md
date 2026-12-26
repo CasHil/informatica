@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B2.2 Tupels en records"
+title: "B2.2 Tupels en records: gegevens die bij elkaar horen"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B2 Datastructuren.
 layout: cover
 ---
 
-# Tupel of record
+# Tupels en records
 
-Gegevens die bij elkaar horen
+Wat betekent het getal 214?
 
 <!--
-Les B2.2. Vorige les: rij of keten (B2.1). Volgende les: bomen (B2.3).
+Les B2.2. Vorige les: array of gekoppelde lijst (B2.1). Volgende les: bomen (B2.3).
 Klaarleggen: wisbordjes en stiften, werkblad B2.2 (één per leerling), briefjes voor het exit-ticket. Computers alleen voor wie opdracht 6 of 7 thuis wil proberen.
 -->
 
@@ -46,6 +46,8 @@ layout: statement
 # Welk getal is de breedtegraad?
 
 `(52.37, 4.89)`
+
+Schrijf op: het eerste, het tweede of weet ik niet.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). De klas voorspelt eerst. Iedereen schrijft op het wisbordje: het eerste getal, het tweede getal, of weet ik niet. Op mijn teken tegelijk omhoog.
@@ -96,9 +98,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Onderscheiden: tupel, record of rij
-- Schrijven: een record met veldnamen
-- Kiezen: de structuur die past, met een reden
+- Zeggen of iets een tupel, record of rij is
+- Een record met veldnamen schrijven
+- De structuur kiezen die past, en zeggen waarom
 
 </Stagger>
 
@@ -227,8 +229,8 @@ clicks: 4
 <Stagger :at="1">
 
 - Dezelfde soort waarden? Nee: tekst, getal, ja of nee
-- Een vast aantal? Ja: titel, auteur, jaar, uitgeleend
-- Elk een eigen betekenis? Ja
+- Een vast aantal? Ja, vier: tupel of record
+- Een vaste afspraak over de volgorde? Nee
 
 </Stagger>
 
@@ -242,7 +244,7 @@ Dus: een record, met veldnamen.
 VOORDOEN, hardop denken (0:22 tot 0:26). Opdracht: "Een bibliotheek bewaart een boek: titel, auteur, jaar van uitgave en of het is uitgeleend. Welke structuur kies ik?" Ik denk hardop, de klas denkt mee. Elke klik is één vraag.
 Klik 1: "Eerst vraag ik: zijn de waarden van hetzelfde soort? Titel is tekst, het jaar is een getal, uitgeleend is ja of nee. Dus nee: verschillende soorten. Dan past een rij minder goed."
 Klik 2: "Dan: weet ik hoeveel waarden het zijn, en blijft dat zo? Ja, vier. Ik ga er niet vanzelf een bij zetten. Dus een vaste groep: een tupel of een record."
-Klik 3: "Tot slot: heeft elke waarde een eigen betekenis die ik wil kunnen zien? Ja. Als ik schrijf `boek[2]`, weet over een jaar niemand meer dat dat het jaar is. Dus ik wil namen."
+Klik 3: "Is er een vaste afspraak over de volgorde, zoals bij x en y? Nee. Bij `boek[2]` weet over een jaar niemand meer dat dat het jaar is. Ik wil namen."
 Klik 4: "Dus een record. In Python een dictionary: `{"titel": ..., "auteur": ..., "jaar": 1998, "uitgeleend": False}`." Ik schrijf het op het bord. Veldnamen, en per veld het datatype: tekst, tekst, geheel getal, waar of onwaar.
 Dan: "Hoe bewaar ik álle boeken van de bibliotheek? Dat zijn er veel, van hetzelfde soort: een rij van records." Een leerling zegt het in eigen woorden. Dit is de verbinding met B2.1: de rij uit de vorige les is de verpakking, het record is wat erin zit.
 Ik zeg erbij dat dit geen vaste regel is maar een manier van denken: bij twijfel kies je de structuur die voor de lezer het duidelijkst is. Dat is elegantie.
@@ -254,7 +256,7 @@ clicks: 1
 
 # 1000 berichten: elk met afzender, tekst en tijd
 
-Welke structuur bewaart ze?
+Hoe bewaar je ze?
 
 <Keuze :opties="['Een rij van records', 'Eén record met 1000 velden', 'Eén tupel met afzender, tekst en tijd', 'Een rij zonder veldnamen']" :goed="0" />
 
@@ -274,12 +276,12 @@ Heeft minder dan 80% het goed, ga dan terug naar slide 12 en laat de klas de dri
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:27 tot 0:32), doel 1 en 3. Bij elke situatie schrijft de klas eerst op het wisbordje: tupel, record of rij. Op mijn teken tegelijk omhoog. Pas daarna kies ik het antwoord op de slide en lees ik de reden voor.
-Situatie 1 doe ik voor (ik doe): "Een punt op de kaart. Hetzelfde soort? Ja, twee getallen. Vast aantal? Ja, twee. Eigen betekenis in een vaste volgorde: een tupel."
+Situatie 1 doe ik voor (ik doe): "Een punt op de kaart. Vast aantal? Ja, twee. Een vaste afspraak over de volgorde? Ja: eerst de breedtegraad, dan de lengtegraad. Een tupel."
 Situatie 2 en 3 in tweetallen, twee minuten (wij doen): de temperaturen (een rij) en de leerling (een record).
-Situatie 4 en 5 alleen (jij doet), wisbordjes tegelijk omhoog: de robot op het raster (tupel) en het boek (record).
+Situatie 4 en 5 alleen (jij doet), wisbordjes tegelijk omhoog: de robot op het raster (tupel) en het product (record).
 Waarop de klas let: de drie vragen van de vorige slide. Een leerling verklaart bij elke situatie het antwoord met die vragen.
 Goede antwoorden: 1 tupel, 2 rij, 3 record, 4 tupel, 5 record. Heeft minder dan 80% situatie 4 en 5 goed, dan doen we de drie vragen voor situatie 4 en 5 hardop met de klas voordat het zelfstandig werken begint.
-Wat de foute antwoorden betekenen: wie bij 4 "rij" kiest, ziet twee getallen van hetzelfde soort en vergeet dat de plek van elke waarde een eigen betekenis heeft (x, y). Wie bij 3 "tupel" kiest, vergeet dat een leerling verschillende soorten waarden heeft die elk een naam verdienen. Wie bij 2 "record" kiest, ziet "dagen" als velden, terwijl het aantal per maand verschilt.
+Wat de foute antwoorden betekenen: wie bij 4 "rij" kiest, ziet twee getallen van hetzelfde soort en vergeet dat de plek van elke waarde een eigen betekenis heeft (x, y). Wie bij 3 "tupel" kiest, vergeet dat er voor naam, klas en cijfer geen vaste volgorde is afgesproken, dus je hebt namen nodig. Wie bij 2 "record" kiest, ziet "dagen" als velden, terwijl het aantal per maand verschilt.
 De andere drie situaties staan op de visualisatiepagina en kunnen thuis.
 -->
 
@@ -288,13 +290,13 @@ De andere drie situaties staan op de visualisatiepagina en kunnen thuis.
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 1, 2, 3 en 4
-- Vwo: opdracht 2, 3, 4, 5a en 5b
+- Vwo: opdracht 2b, 3, 4, 5b en 5c
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 5c, op papier.
+Klaar? Havo: opdracht 5a. Vwo: opdracht 5d. Thuis havo: 5a en 5b. Thuis vwo: 5a, 5d en 6.
 
 </div>
 
@@ -302,8 +304,8 @@ Klaar? Maak opdracht 5c, op papier.
 
 <!--
 ZELFSTANDIG WERKEN (0:32 tot 0:45). Ik begin pas als controle 3 en 4 goed gingen. Ging controle 4 slecht, dan doe ik opdracht 1 eerst klassikaal op het bord en wordt opdracht 4 voor havo huiswerk.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5c, op papier).
-Tijdsindeling: havo opdracht 1 (3 minuten), 2 (4), 3 (3) en 4 (3). Vwo opdracht 2 (3 minuten), 3 (2), 4 (3) en 5a en 5b (5).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier; de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (havo opdracht 5a, vwo opdracht 5d, op papier).
+Tijdsindeling: havo opdracht 1 (3 minuten), 2 (4), 3 (3) en 4 (3). Bij vwo kost slide 11 2 minuten; het zelfstandig werken duurt dan 11 minuten: 2b (1), 3 (2), 4 (3), 5b (2) en 5c (3).
 Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 1. Ik loop eerst langs de leerlingen die bij controle 1 of 2 twijfelden. Feedbackvragen: bij opdracht 2 en 3 "Hoe controleer je dat?", bij opdracht 4 en 5 "Wat is je volgende stap?".
 -->
 
@@ -311,13 +313,13 @@ Wie bij controle 3 of 4 onder de 80% zat, werkt eerst met mij aan opdracht 1. Ik
 
 # Laat zien wat je meeneemt
 
-1. Tupel, record of rij? Een plek `(3, 5)`, de prijzen van een bon, een speler met naam en score
+1. Tupel, record of rij? Een plek op een raster (x is 3, y is 5), de prijzen van een bon, een speler met naam en score
 2. Schrijf een fiets als record: merk, kleur, aantal versnellingen
 3. 500 leerlingen met naam en klas: welke structuur, waarom?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur. Onderaan schrijft de leerling wat hij nog niet snapt.
-Vraag 1 (doel 1): een plek is een tupel (vaste groep, twee getallen in een vaste volgorde), de prijzen van een bon zijn een rij (veel waarden van hetzelfde soort, het aantal verschilt), een speler met naam en score is een record (verschillende soorten, eigen betekenis). Elk antwoord met een reden.
+Vraag 1 (doel 1): een plek is een tupel (vaste groep, twee getallen in een vaste volgorde), de prijzen van een bon zijn een rij (veel waarden van hetzelfde soort, het aantal verschilt), een speler met naam en score is een record (vast aantal, geen vaste afspraak over de volgorde, dus namen nodig). Elk antwoord met een reden.
 Vraag 2 (doel 2): `fiets = {"merk": "Gazelle", "kleur": "rood", "versnellingen": 7}`. Veldnamen als tekst, de waarden met de goede datatypes (tekst, tekst, geheel getal). Eigen merk en kleur zijn goed.
 Vraag 3 (doel 3): een rij van records. Veel leerlingen van hetzelfde soort (een rij), elke leerling met naam en klas als veldnamen (records).
 Na de les noteer ik per antwoord het percentage. Wie bij vraag 1 de speler als rij of tupel schrijft, mist de veldnamen. Wie bij vraag 3 "een record" schrijft, mist dat er 500 zijn.

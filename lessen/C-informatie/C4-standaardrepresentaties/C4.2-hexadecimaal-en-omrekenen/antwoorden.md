@@ -1,8 +1,8 @@
-# Antwoorden C4.2: Hexadecimaal en omrekenen
+# Antwoorden C4.2: Hexadecimale getallen en omrekenen
 
 ## Opdracht 1
 
-**a.** (T2) Er is niet één goed antwoord. Een goed schrift heeft groepjes van vaste lengte en één teken per groepje. In de les komen groepjes van vier: `0001 1111 0001 1101 0101 0010` wordt `1F1D52`. Groepjes van twee of drie werken ook, maar geven een langere reeks. De bytes als gewone getallen (31 29 82) is ook korter, maar terugzetten naar bits kost rekenwerk.
+**a.** (T2) Er is niet één goed antwoord. Een goede schrijfwijze heeft groepjes van vaste lengte en één teken per groepje. In de les komen groepjes van vier: `0001 1111 0001 1101 0101 0010` wordt `1F1D52`. Groepjes van twee of drie werken ook, maar geven een langere reeks. De bytes als gewone getallen (31 29 82) is ook korter, maar terugzetten naar bits kost rekenwerk.
 
 **b.** (R) 16, want 2 ** 4 = 16.
 
@@ -125,6 +125,8 @@ Uitvoer: `#1F1D52`. `CIJFERS[...]` zoekt het teken bij een waarde: de index is g
 **a.** (T2) 48 gedeeld door 4 is 12 tekens.
 
 **b.** (I) Een byte heeft acht bits. Het grootste is 11111111, dat is 255 en in hex FF. Groter past niet in twee hextekens.
+
+**c.** (I) Ja. Alle plekken links van het laatste teken tellen 16 keer of vaker, en dat is altijd even. Een hexgetal is dus even als het laatste teken 0, 2, 4, 6, 8, A, C of E is. Het is deelbaar door 16 als het op 0 eindigt.
 
 ## Exit-ticket
 

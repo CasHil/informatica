@@ -1,4 +1,4 @@
-# Lesplan B2.2: Tupels en records
+# Lesplan B2.2: Tupels en records: gegevens die bij elkaar horen
 
 Twee getallen op het bord: welk van de twee is de breedtegraad? Draai ze om en je zit in de Indische Oceaan. Bij zes losse gegevens over een leerling wordt het nog lastiger, want niemand weet wat 214 betekent. De klas komt zo zelf op het idee om elke waarde een naam te geven. Daarna kiezen de leerlingen bij een taak tussen een tupel, een record en een rij.
 
@@ -10,9 +10,9 @@ Twee getallen op het bord: welk van de twee is de breedtegraad? Draai ze om en j
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: nog niet |
-| **Vorige les** | B2.1 Rij of keten: array en gekoppelde lijst |
-| **Volgende les** | B2.3 Bomen |
-| **Voorkennis** | een lijst maken en een element opvragen met een index (D1.13); een dictionary met tekst als sleutels, `d[sleutel]` lezen en veranderen (D1.16); een lijst van dictionaries en `lijst[i]["sleutel"]` (D1.17); de datatypes `str`, `int` en `float` (D1.3); een rij en opvragen op index in één stap (B2.1). Vwo, opdracht 6: een klasse met `__init__` en attributen (D1.26) |
+| **Vorige les** | B2.1 Array of gekoppelde lijst |
+| **Volgende les** | B2.3 Bomen: gegevens met vertakkingen |
+| **Voorkennis** | een lijst maken en een element opvragen met een index (D1.13, de les over lijsten); een dictionary met tekst als sleutels, `d[sleutel]` lezen en veranderen (D1.16); een lijst van dictionaries en `lijst[i]["sleutel"]` (D1.17); de datatypes `str`, `int` en `float` (D1.3); een rij en opvragen op index in één stap (B2.1). Vwo, opdracht 6: een klasse met `__init__` en attributen (D1.26) |
 
 B2.1 vergeleek twee manieren om veel gelijke dingen te bewaren. Deze les gaat over een kleine groep gegevens die bij elkaar horen, zoals een plek of een leerling, vaak van verschillende soorten. De rij komt terug als verpakking: een klas is een rij van records. De SLO-handreiking noemt bij B2 tupels, records, rijen, lijsten en bomen, met de begrippen datatype, elementaire datatypen, veldnamen en index (<https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/>, gelezen op 12 december 2026). Bomen volgen in B2.3.
 
@@ -46,7 +46,7 @@ Waarom het ertoe doet: als een lezer meteen ziet wat elke waarde betekent, maak 
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 4 minuten. Slide 11 (klasse) is alleen voor vwo; bij havo klik je door.
 
-> **Loopt de les uit?** Klik op slide 4 klik 3 en 4 samen door en bespreek situatie 4 en 5 van slide 14 na het zelfstandig werken. Kort het zelfstandig werken in tot 10 minuten; opdracht 4 wordt huiswerk. Sla controle 3 en 4 en het exit-ticket nooit over: daar zitten doel 1 en 3.
+> **Loopt de les uit?** Klik op slide 4 klik 3 en 4 samen door en doe situatie 2 en 3 van slide 14 klassikaal, zonder overleg. Kort het zelfstandig werken in tot 10 minuten; opdracht 4 wordt huiswerk. Sla controle 3 en 4 en het exit-ticket nooit over: daar zitten doel 1 en 3.
 
 ## Voorkennis activeren
 
@@ -69,7 +69,7 @@ Brug: "Twee manieren om dezelfde gegevens op te schrijven. Het verschil merk je 
 | 0 | 3 tot 5 | Een tupel is iets anders dan een rij, en zonder namen moet je raden | Nog geen record of veldnaam, geen Python |
 | 1 | 7 | Een record geeft elke waarde een veldnaam en een datatype | Nog geen Python |
 | 2 | 9 | Tupel, record en rij van records in Python | Geen `namedtuple`, geen klassen voor havo |
-| 3 | 12 | Kiezen met drie vragen: hetzelfde soort, vast aantal, eigen betekenis | Geen efficiëntie: dat deed B2.1 |
+| 3 | 12 | Kiezen met drie vragen: hetzelfde soort, vast aantal, vaste afspraak over de volgorde | Geen efficiëntie: dat deed B2.1 |
 
 **Slides 3 tot 5, 8 minuten: ontdekken.** Laat bij elke slide eerst voorspellen op het wisbordje.
 
@@ -83,16 +83,11 @@ Brug: "Twee manieren om dezelfde gegevens op te schrijven. Het verschil merk je 
 
 **Slide 12, 4 minuten: een boek bewaren.** Eén klik per vraag; de klas denkt mee.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Zijn de waarden van hetzelfde soort? Titel is tekst, het jaar een getal, uitgeleend ja of nee. Nee, dus een rij past minder goed." |
-| 2 | "Is het aantal vast? Ja, vier. Dus een vaste groep: een tupel of een record." |
-| 3 | "Heeft elke waarde een eigen betekenis die ik wil zien? Ja. Bij `boek[2]` weet over een jaar niemand meer dat dat het jaar is. Ik wil namen." |
-| 4 | "Dus een record. In Python een dictionary: titel, auteur, jaar en uitgeleend, met de datatypen tekst, tekst, geheel getal en waar of onwaar." |
+De zinnen per klik staan in de notities.
 
 Slotvraag: "Hoe bewaar ik álle boeken?" Een rij van records. Een leerling zegt het in eigen woorden.
 
-**Slide 9, 4 minuten: de code.** Klik 1: "Een tupel schrijf je met ronde haken. `plek[0]` is 52.37. `breedte, lengte = plek` pakt ze allebei uit." Klik 2: "Een record is een dictionary; de veldnamen zijn de sleutels. `leerling["klas"]` geeft `"4a"`. Een record kun je veranderen, een tupel niet." Klik 3: "Een rij van records. `leerlingen[1]["naam"]`: eerst de index, dan de veldnaam." Haakt iemand af, schrijf dan op het bord: "plek is een tupel, leerling is een record, leerlingen is een rij van records."
+**Slide 9, 4 minuten: de code.** De zinnen per klik staan in de notities. Haakt iemand af, schrijf dan op het bord: "plek is een tupel, leerling is een record, leerlingen is een rij van records."
 
 ## Begeleide inoefening en controle van begrip
 
@@ -104,7 +99,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1b | 8 | Is `"7.4"`, met aanhalingstekens, een kommagetal? (ja of nee) | Nee | 2 | Herhaal: wat tussen aanhalingstekens staat, is tekst, ook als het op een getal lijkt |
 | 2 | 10 | Welke regel geeft de klas van Noor? | D (`leerling['klas']`) | 2 | Slide 9 klik 2 opnieuw; kleur de veldnaam tussen de haken |
 | 2b | 10 | Is `["Noor", "4a"]` een record? (ja of nee) | Nee | 2 | Herhaal: een record heeft veldnamen; hier moet je de index onthouden |
-| 2c | 10 | Is `("Noor", "4a", 214)` een rij? (ja of nee) | Nee | 1 | Herhaal: in een rij staan waarden van hetzelfde soort; dit is een tupel of record met verschillende soorten |
+| 2c | 10 | Is `("Noor", "4a", 214)` een rij? (ja of nee) | Nee | 1 | Herhaal: in een rij staan waarden van hetzelfde soort; dit is een tupel; pas met veldnamen is het een record |
 | 3 | 13 | 1000 berichten met afzender, tekst en tijd: welke structuur? | A (een rij van records) | 3 | Slide 12: de drie vragen voor de berichten |
 | 3b | 13 | Is `[18, 21, 19]`, de temperaturen van drie dagen, een tupel? (ja of nee) | Nee | 1 | Herhaal: een tupel is een vaste groep; deze lijst kan groeien met een dag, dus het is een rij |
 | 4 | 14 | Vijf situaties: tupel, record of rij? | 1 tupel, 2 rij, 3 record, 4 tupel, 5 record | 1, 3 | De drie vragen hardop voor situatie 4 en 5 |
@@ -118,11 +113,11 @@ Wat een fout antwoord betekent:
 - Moment 3b, ja: de leerling noemt elke lijst met haken een tupel.
 - Moment 2: A (`leerling[1]`) gebruikt een index bij een dictionary: `KeyError: 1`. B (`leerling.klas`) kent de punt van klassen (D1.26), maar die werkt hier niet. C haalt de haken door elkaar.
 - Moment 3: B (één record met 1000 velden) kan niets meer opzoeken. C of D bewaart één bericht, of mist de veldnamen.
-- Moment 4: "rij" bij 4 (robot) mist dat elke plek een eigen betekenis heeft (x, y). "tupel" bij 3 (leerling) mist de verschillende soorten waarden. "record" bij 2 (temperaturen) ziet de dagen als velden, maar het aantal verschilt per maand.
+- Moment 4: "rij" bij 4 (robot) mist dat elke plek een eigen betekenis heeft (x, y). "tupel" bij 3 (leerling) mist dat er geen vaste volgorde is afgesproken, dus je hebt namen nodig. "record" bij 2 (temperaturen) ziet de dagen als velden, maar het aantal verschilt per maand.
 
 **Slide 14, 5 minuten: tupel, record of rij?** Bij elke situatie eerst het wisbordje, dan kies je op de slide en lees je de reden voor.
 
-- Situatie 1, ik doe: "Een punt op de kaart. Hetzelfde soort? Ja, twee getallen. Vast aantal? Ja. Eigen betekenis in een vaste volgorde: een tupel."
+- Situatie 1, ik doe: "Een punt op de kaart. Vast aantal? Ja, twee. Een vaste afspraak over de volgorde? Ja: eerst de breedtegraad, dan de lengtegraad. Een tupel."
 - Situatie 2 en 3, wij doen: in tweetallen, 2 minuten.
 - Situatie 4 en 5, jij doet: alleen, wisbordjes tegelijk omhoog (moment 4).
 
@@ -134,23 +129,25 @@ De andere drie situaties staan in de visualisatie "Tupel, record of rij kiezen".
 
 Op de slide staat:
 
-- Havo: opdracht 1, 2, 3 en 4. Vwo: opdracht 2, 3, 4, 5a en 5b.
+- Havo: opdracht 1, 2, 3 en 4. Vwo: opdracht 2b, 3, 4, 5b en 5c.
 - Alleen, op papier. De eerste twee minuten zonder hulp.
-- Vast? Eerst je buur, dan ik.
-- Klaar? Opdracht 5c, op papier.
+- Vast? Hint, dan buur, dan ik.
+- Klaar? Havo: opdracht 5a. Vwo: opdracht 5d.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Tupel, record of rij bij vijf gegevens | in de les, 3 min. | overslaan (zit in opdracht 4) |
-| 2 | Een boek als record: tabel, dictionary, opvragen en veranderen | in de les, 4 min. | in de les, 3 min. |
+| 2 | Een game als record: tabel, dictionary, opvragen en veranderen | in de les, 4 min. | alleen b, 1 min. |
 | 3 | Code lezen: uitvoer, foutmelding, index tegen veldnaam | in de les, 3 min. | in de les, 2 min. |
 | 4 | Kiezen en verdedigen, met de pixel als lastig geval | in de les, 3 min. | in de les, 3 min. |
-| 5a, 5b | Een rij van records lezen en er een lus op schrijven | huiswerk | in de les, 3 min. |
-| 5c, 5d | De functie `namen_in_klas` | extra | huiswerk |
+| 5a | Een rij van records lezen | huiswerk | huiswerk |
+| 5b | Een lus op een rij van records | huiswerk | in de les, 2 min. |
+| 5c | De functie `namen_in_klas` schrijven | extra | in de les, 3 min. |
+| 5d | De functie testen op een lege klas | extra | huiswerk |
 | 6 | Hetzelfde record als klasse (D1.26) | overslaan | huiswerk |
 | 7 | Een tupel met veldnamen (`namedtuple`), met computer | extra | extra |
 
-De instructie kost bij vwo 2 minuten, zodat beide routes op 13 minuten uitkomen. Huiswerk: havo 5a en 5b (ongeveer 8 minuten), vwo 5c, 5d en 6 (ongeveer 17 minuten).
+Bij vwo kost slide 11 2 minuten; het zelfstandig werken duurt dan 11 minuten. Huiswerk: havo 5a en 5b (ongeveer 8 minuten), vwo 5a, 5d en 6 (ongeveer 17 minuten).
 
 Loop eerst langs wie bij moment 1 of 2 twijfelde. Wie bij moment 3 of 4 onder de 80% zat, begint met jou aan opdracht 1. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 1 en 2) of "Wat is je volgende stap?" (opdracht 3 tot en met 5).
 
@@ -158,7 +155,7 @@ Loop eerst langs wie bij moment 1 of 2 twijfelde. Wie bij moment 3 of 4 onder de
 
 **Slide 16, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur. Lees de vragen voluit voor.
 
-1. Tupel, record of rij: een plek `(3, 5)`, de prijzen op een kassabon, een speler met naam en score? Zeg waarom. (doel 1: tupel, rij, record)
+1. Tupel, record of rij: een plek op een raster (x is 3, y is 5), de prijzen op een kassabon, een speler met naam en score? Zeg waarom. (doel 1: tupel, rij, record)
 2. Schrijf een fiets op als record met merk, kleur en aantal versnellingen. (doel 2: bijvoorbeeld `{"merk": "Gazelle", "kleur": "rood", "versnellingen": 7}`, met een geheel getal voor de versnellingen)
 3. Je bewaart 500 leerlingen met naam en klas. Welke structuur kies je, en waarom? (doel 3: een rij van records)
 
@@ -170,7 +167,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 1 onder de 80%, laat da
 
 - **Havo:** tupel, record en rij onderscheiden, een record als dictionary schrijven en lezen, code voorspellen. De nadruk ligt op de drie vragen.
 - **Vwo:** schrijft ook een functie op een rij van records (opdracht 5c) en bouwt het record als klasse (opdracht 6). Daar vergelijkt vwo op elegantie: een typfout geeft een `KeyError` of een `AttributeError`, en bij een klasse kent de editor de namen.
-- **Sneller klaar:** opdracht 5c in de les; thuis opdracht 7, `namedtuple`: een tupel met namen is een record dat je niet kunt veranderen.
+- **Sneller klaar:** havo 5a, vwo 5d in de les; thuis opdracht 7, `namedtuple`: een tupel met namen is een record dat je niet kunt veranderen.
 - **Meer steun nodig:** vul bij opdracht 2 de eerste regel van de tabel samen in en laat de leerling bij opdracht 1 de drie vragen uit het kader hardop lezen.
 
 ## Misconcepties
@@ -186,9 +183,9 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Geen computers in de les. Opdracht 5c, 5d en 6 (vwo) en opdracht 7 kunnen thuis op de computer.
+- De [dia's](slides.md) op het grote scherm.
+- Per leerling: een [werkblad](werkblad.md), een wisbordje met stift en een briefje voor het exit-ticket.
+- Geen computers in de les. Opdracht 5c, 5d en 6 (vwo) kunnen thuis op de computer of op papier. Alleen opdracht 7 heeft een computer nodig.
 - Slide 4 (de tupeldoos) en slide 7 (de recordkaart) zijn animaties: vooruit en terug klikken geeft steeds hetzelfde beeld. Slide 14 is interactief: bedien hem in het venster dat de klas ziet, niet in de presentatorweergave. Ga je van de slide af, dan begint de oefening opnieuw.
 - `amsterdam.breedte = 53` (opdracht 7) geeft een `AttributeError` waarvan de tekst per Python-versie verschilt; de antwoorden noemen daarom alleen de soort fout.
 - Bron: `(52.37, 4.89)` is Amsterdam. Omgekeerd ligt de plek in de Indische Oceaan, voor de kust van Somalië.

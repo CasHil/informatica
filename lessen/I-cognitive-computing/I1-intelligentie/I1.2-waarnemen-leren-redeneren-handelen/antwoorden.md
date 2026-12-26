@@ -1,4 +1,4 @@
-# Antwoorden I1.2: Waarnemen, leren, redeneren, handelen
+# Antwoorden I1.2: Wat AI doet: waarnemen, leren, redeneren, handelen
 
 ## Opdracht 1
 
@@ -28,11 +28,11 @@ Veelgemaakte fout bij c en f: handelen. Handelen is pas het uitvoeren; kiezen is
 
 ## Opdracht 3 (havo)
 
-**a.** (T1) (30 + 45 + 60 + 30 + 45) / 5 = 210 / 5 = **42.0**.
+**a.** (T1) (20 + 40 + 50 + 30 + 60) / 5 = 200 / 5 = **40.0**.
 
-**b.** (T1) `waarnemen(1850)` is 18.5, kouder dan 20. De grens is 42 − 30 = 12. Om 10 minuten: 10 ≥ 12 is niet waar, dus **"uit"**. Om 15 minuten: 15 ≥ 12, dus **"aan"**.
+**b.** (T1) `waarnemen(1850)` is 18.5, kouder dan 20. De grens is 40 − 30 = 10. Om 5 minuten: 5 ≥ 10 is niet waar, dus **"uit"**. Om 15 minuten: 15 ≥ 10, dus **"aan"**.
 
-**c.** (T1) (210 + 90) / 6 = 300 / 6 = **50.0**.
+**c.** (T1) (200 + 100) / 6 = 300 / 6 = **50.0**.
 
 **d.** (T2) De grens wordt 50 − 30 = 20. Om 15 minuten: 15 ≥ 20 is niet waar, dus **"uit"**.
 
@@ -42,7 +42,7 @@ Veelgemaakte fout bij c en f: handelen. Handelen is pas het uitvoeren; kiezen is
 
 **a.** (T2) `waarnemen(3000)` is 30.0, en 30 < 20 is niet waar, dus **"uit"**.
 
-**b.** (T2) Redeneren gebruikt ook de temperatuur, en die is fout. Een fout bij waarnemen werkt door in het besluit en de handeling, ook al zijn het leren (42) en de code in orde.
+**b.** (T2) Redeneren gebruikt ook de temperatuur, en die is fout. Een fout bij waarnemen werkt door in het besluit en de handeling, ook al zijn het leren (40) en de code in orde.
 
 **c.** (I) Bijvoorbeeld: één uitschieter (de dag dat je tot 23:00 uur weg was) schuift het gemiddelde ver op, of in het weekend kom je op andere tijden thuis dan door de week. Verbeteren kan met aparte gemiddelden voor werkdagen en weekend, alleen de laatste paar dagen meetellen, of de middelste waarde nemen in plaats van het gemiddelde.
 
@@ -54,7 +54,16 @@ Veelgemaakte fout bij c en f: handelen. Handelen is pas het uitvoeren; kiezen is
 
 **b.** (T2) Het gemiddelde wordt 50 en de grens 20, dus nu print het `ketel uit`. De code is niet veranderd: alleen de ervaring.
 
-**c.** (T2) De grens wordt 42 − 45 = −3. De ketel gaat aan als `nu >= -3`, dus vanaf 16:57. Bij elke tijd vanaf 17:00 gaat hij aan, zolang het kouder is dan 20 graden.
+**c.** (T2) De grens wordt 40 − 45 = −5. De ketel gaat aan als `nu >= -5`, dus vanaf 16:55. Bij elke tijd vanaf 17:00 gaat hij aan, zolang het kouder is dan 20 graden.
+
+**d.** (I) Hij zet de ketel toch aan: vanaf 17:10 blijft het antwoord "aan" zolang het kouder is dan 20 graden. Hij moet ook waarnemen of jij komt, bijvoorbeeld via je telefoon of je agenda. Bijvoorbeeld:
+
+```python
+def redeneren(temp, verwacht, nu, komt_thuis):
+    if komt_thuis and temp < 20 and nu >= verwacht - 30:
+        return "aan"
+    return "uit"
+```
 
 ## Exit-ticket
 

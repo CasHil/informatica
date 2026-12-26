@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "vaak-testen-tijdens-het-bouwen",
     "titel": "Vaak testen tijdens het bouwen",
-    "intro": "Finn en Yara bouwen hetzelfde programma en krijgen dezelfde fout: het scherm zegt 1 spul, het moeten er 2 zijn. Finn typte alles en voerde één keer uit, Yara voerde uit na elke functie. Klik op **Volgende** en kijk hoeveel regels elk moet nalezen.",
+    "intro": "Hoeveel regels moet je nalezen als er iets fout gaat? Finn voerde zijn programma één keer uit, Yara na elke functie. Klik op **Start** en kijk wat elk moet nalezen.",
     "begrippen": [
       {
         "term": "Functie",
@@ -40,7 +40,7 @@
     "dia": 7,
     "slug": "een-functie-los-testen",
     "titel": "Een functie los testen",
-    "intro": "Links staat de functie `tel_spullen`, rechts de proefgegevens en drie tests met wat je verwacht. Klik op **Volgende** en kijk welke tests kloppen.",
+    "intro": "Hoe weet je of deze functie echt klopt? Links staat de code, rechts staan drie tests. Klik op **Start** en kijk welke tests goed gaan.",
     "begrippen": [
       {
         "term": "Test",

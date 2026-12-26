@@ -1,4 +1,4 @@
-# Antwoorden D1.4: Rekenen en expressies
+# Antwoorden D1.4: Rekenen in Python
 
 Alle code is uitgevoerd met Python 3.15 en alle uitkomsten zijn daarmee nagerekend.
 

@@ -1,4 +1,4 @@
-# Antwoorden F3.2: Jouw rechten, de AVG
+# Antwoorden F3.2: Jouw privacyrechten: de AVG
 
 Bron: Verordening (EU) 2016/679 (AVG), art. 9, 12, 15–17, 20–21, 77 en 79; AWR art. 52 lid 4; autoriteitpersoonsgegevens.nl.
 
@@ -14,7 +14,7 @@ Bron: Verordening (EU) 2016/679 (AVG), art. 9, 12, 15–17, 20–21, 77 en 79; A
 | 4 | Ik wil het meenemen | Dataportabiliteit (art. 20) |
 | 5 | Ik wil dat ze ophouden | Bezwaar (art. 21) |
 
-Alle wensen in eigen woorden zijn goed. Bij 4 kan een leerling "weg" schrijven: de wens is meenemen, niet verwijderen. Bij 5: tegen reclame (direct marketing) moet het bedrijf een bezwaar altijd honoreren; bij andere verwerking weegt het bedrijf nog af (art. 21). nakijken.
+Alle wensen in eigen woorden zijn goed. Bij 4 kan een leerling "weg" schrijven: de wens is meenemen, niet verwijderen. Bij 5: tegen reclame (direct marketing) moet het bedrijf een bezwaar altijd honoreren; bij andere verwerking weegt het bedrijf nog af (art. 21).
 
 ## Opdracht 2
 
@@ -31,7 +31,7 @@ Alle wensen in eigen woorden zijn goed. Bij 4 kan een leerling "weg" schrijven: 
 | Een ziektemelding van Sam bij school | P | * (gezondheid) |
 | De vingerafdruk waarmee Noor haar kluisje opent | P | * (biometrisch) |
 
-Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar persoon. Een zoekgeschiedenis is een persoonsgegeven zodra je de persoon erachter kunt vinden (zie F3.1: een nummer zonder naam kan toch herleidbaar zijn). Gezondheid is een bijzondere categorie (art. 9). Biometrische gegevens, gebruikt om iemand uniek te herkennen, ook (art. 9, lid 1). nakijken.
+Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar persoon. Een zoekgeschiedenis is een persoonsgegeven zodra je de persoon erachter kunt vinden (zie F3.1: een nummer zonder naam kan toch herleidbaar zijn). Gezondheid is een bijzondere categorie (art. 9). Biometrische gegevens, gebruikt om iemand uniek te herkennen, ook (art. 9, lid 1).
 
 ## Opdracht 3
 
@@ -47,7 +47,7 @@ Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar
 
 **a.** (T1) Bijvoorbeeld: "Onderwerp: verzoek om inzage (artikel 15 AVG). Ik ben Noor. Mijn account is noor@example.org."
 
-**b.** (T2) Bijvoorbeeld: "Ik wil een kopie van alle persoonsgegevens die u van mij hebt. Ik wil ook weten waarvoor u ze gebruikt, met wie u ze deelt, hoe lang u ze bewaart en waar ze vandaan komen." De kopie en minstens drie van de vier vragen: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan. Mag ook noemen: of er geautomatiseerd wordt besloten (art. 15 lid 1 sub h), maar dat staat niet op het werkblad.
+**b.** (T2) Bijvoorbeeld: "Ik wil een kopie van alle persoonsgegevens die u van mij hebt. Ik wil ook weten waarvoor u ze gebruikt, met wie u ze deelt, hoe lang u ze bewaart en waar ze vandaan komen." De kopie en minstens twee van de vier vragen: waarvoor, met wie gedeeld, hoe lang bewaard, waar vandaan. Mag ook noemen: of er geautomatiseerd wordt besloten (art. 15 lid 1 sub h), maar dat staat niet op het werkblad.
 
 **c.** (T1) Ze mailt vanaf haar account (`noor@example.org`). Een organisatie mag niet standaard om een kopie van een identiteitsbewijs vragen, maar moet eerst op een minder ingrijpende manier controleren. Pas als er redelijke twijfel blijft en een kopie echt nodig is, stuurt Noor een kopie met BSN en pasfoto afgeschermd en met doel en datum erop (bijvoorbeeld via de KopieID-app). Bron: Autoriteit Persoonsgegevens, Kopie van uw ID-bewijs: wat kunt u doen?
 
@@ -61,11 +61,13 @@ Toelichting: een groepsgemiddelde of een aantal zegt niets over één herkenbaar
 
 **b.** (T2) Wissen: de nieuwsbrief en het klantprofiel. Niet wissen: de factuur, zolang de wet bewaren eist.
 
-**c.** (I) Bijvoorbeeld: Bijvoorbeeld: een wet eist bewaren (zoals de bewaarplicht voor facturen voor de belasting), je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg., je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg.
+**c.** (I) Bijvoorbeeld: een wet eist bewaren (zoals de bewaarplicht voor facturen voor de belasting), je gegevens zijn nodig voor een rechtszaak, of je hebt iets gepubliceerd waar iemand anders recht op heeft (vrijheid van meningsuiting). Eén goed voorbeeld is genoeg.
 
 ## Opdracht 6
 
 (T2) Eigen onderzoek, niet inleveren. Een goed antwoord noemt de verantwoordelijke (a), minstens één grondslag, bijvoorbeeld een overeenkomst of toestemming (b), en waar je inzage vraagt (c). Bij d is elk eerlijk antwoord goed: een onduidelijke verklaring is zelf een bevinding.
+
+**e.** (I) Alleen als niemand de gegevens nog aan een persoon kan koppelen. Dan geldt de AVG niet meer (overweging 26 AVG). Alleen de naam weghalen is niet genoeg: een nummer kan herleidbaar blijven.
 
 ## Exit-ticket
 

@@ -52,7 +52,7 @@ function pct(b: number) { return `${Math.round(Math.min(b, 1) * 100)}%` }
       </div>
       <div class="cs-oordeel" :class="{ 'is-fout': cloudBelast > 1 }">{{ cloudBelast > 1 ? 'valt om' : 'werkt' }}</div>
     </div>
-    <p class="cs-onder">Betaald voor: eigen server {{ eigen }}, cloud {{ cloud }}</p>
+    <p class="cs-onder">Je betaalt voor: eigen server {{ eigen }}, cloud {{ cloud }}</p>
   </div>
 </template>
 

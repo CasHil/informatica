@@ -17,7 +17,7 @@
       "De regel `B → bB` is een lus op B met een b: er mogen meer b's volgen.",
       "De regel `B → ε` is geen pijl, maar maakt B tot eindtoestand (de dubbele cirkel). Hier mag het woord ophouden. Samen beschrijven de regels de woorden met een of meer a's en daarna een of meer b's."
     ],
-    "intro": "Links staan de regels van een grammatica, rechts een automaat voor dezelfde woorden. Bij elke klik licht een regel op, samen met de pijl of de cirkel die erbij hoort. Voorspel eerst welk stuk oplicht en klik dan op **Volgende**.",
+    "intro": "Welke pijl hoort bij welke regel? Links staan regels, rechts een automaat. Klik op **Start**, daarna op **Volgende**, en voorspel steeds wat oplicht.",
     "opdrachten": [
       { "vraag": "Welke pijl hoort bij de regel `S → aA`?", "antwoord": "De pijl van toestand S naar toestand A met de letter a. De nonterminals zijn de toestanden, de terminal a staat op de pijl." },
       { "vraag": "Welke pijl hoort bij `A → aA`?", "antwoord": "Een lus op A met een a: de regel begint en eindigt met A. Zo mag je a's blijven toevoegen." },
@@ -45,7 +45,7 @@
       "De lus op S met een b wordt `S → bS`.",
       "S is een eindtoestand, dus erbij hoort de regel `S → ε`: hier mag het woord ophouden. Alleen in S heb je een even aantal a's gelezen."
     ],
-    "intro": "Deze automaat accepteert woorden met een even aantal a's, zoals `abba`. Bij elke klik komt er een regel bij, met de pijl of eindtoestand die erbij hoort. Bedenk eerst zelf de regel en klik dan op **Volgende**.",
+    "intro": "Welke regels horen bij deze automaat? Hij accepteert woorden met een even aantal a's, zoals `abba`. Bedenk eerst de regel en klik dan op **Start** of **Volgende**.",
     "opdrachten": [
       { "vraag": "Bedenk de regel bij de pijl met a van S naar T. Klik daarna.", "antwoord": "`S → aT`. De regel begint bij de toestand waar de pijl vertrekt en eindigt met het teken en de toestand waar hij aankomt." },
       { "vraag": "Welke regel hoort bij de lus met b op S?", "antwoord": "`S → bS`. Bij een lus is de toestand aan beide kanten hetzelfde." },
@@ -68,7 +68,7 @@
     "instellingen": {
       "n": { "label": "Hoeveel a's en b's", "uitleg": "Het woord krijgt n a's gevolgd door n b's. Kies een getal van 1 tot en met 6.", "min": 1, "max": 6, "stap": 1 }
     },
-    "intro": "Met de regels `S → aSb` en `S → ε` maak je woorden met evenveel a's als b's, zoals `aaabbb`. Klik op **Volgende**: elke klik past één regel toe. Met **Hoeveel a's en b's** maak je het woord langer of korter.",
+    "intro": "Hoe maak je evenveel a's als b's? Elke klik past één regel toe. Klik op **Start**, daarna op **Volgende**, en kies met **Hoeveel a's en b's** de lengte.",
     "opdrachten": [
       { "vraag": "Leid het woord `aaabbb` af. Hoe vaak gebruik je `S → aSb` en hoe vaak `S → ε`?", "antwoord": "Drie keer `S → aSb` en één keer `S → ε`. Elke keer `S → aSb` komt er links een a en rechts een b bij." },
       { "vraag": "Waar staat de S in elke stap?", "antwoord": "Steeds in het midden, tussen de a's en de b's. Pas in de laatste stap verdwijnt hij met `S → ε`." },

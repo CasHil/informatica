@@ -8,9 +8,9 @@ import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const versies = [
-  { tekst: 'Sam kijkt mee over Daans schouder. De laptop staat open.', binnen: 'Nee', schade: 'Nee', gevolg: 'Geen binnendringen' },
+  { tekst: 'Sam kijkt naar het open scherm. Hij raakt niets aan.', binnen: 'Nee', schade: 'Nee', gevolg: 'Geen binnendringen' },
   { tekst: 'Sam raadt Daans wachtwoord en leest zijn chats.', binnen: 'Ja', schade: 'Nee', gevolg: 'Strafbaar' },
-  { tekst: 'Sam raadt het wachtwoord, ziet een gat en vertelt het Daan meteen.', binnen: 'Ja', schade: 'Nee', gevolg: 'Nog steeds binnendringen' },
+  { tekst: 'Sam raadt het wachtwoord, ziet een gat in de beveiliging en vertelt het Daan.', binnen: 'Ja', schade: 'Nee', gevolg: 'Nog steeds binnendringen' },
   { tekst: 'Sam raadt het wachtwoord en wist Daans huiswerk.', binnen: 'Ja', schade: 'Ja', gevolg: 'Strafbaar, en schade betalen' },
 ]
 const { $clicks } = useSlideContext()

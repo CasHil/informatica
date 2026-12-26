@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "een-firewall-met-regels",
     "titel": "Een firewall met regels",
-    "intro": "Een **firewall** gebruikt voor elk pakketje de eerste regel die past: toelaten of blokkeren. Hij kijkt naar de afzender (**Van**) en de **poort**. Klik op **Volgende** voor het volgende pakketje, en voorspel eerst of het wordt toegelaten.",
+    "intro": "Welke pakketjes laat de firewall binnen? Hij kijkt naar de afzender (**Van**) en de **poort**. Klik op **Start**, en voorspel elk pakketje eerst.",
     "begrippen": [
       {
         "term": "Poort",
@@ -40,7 +40,7 @@
     "dia": 9,
     "slug": "het-slotje-in-de-adresbalk",
     "titel": "Het slotje in de adresbalk",
-    "intro": "Het slotje in de adresbalk laat zien dat je via **HTTPS** met een site verbonden bent. Klik op **Volgende**: bij elke stap komt er iets bij dat het slotje wel of niet belooft, en tegen welke aanval dat helpt. De laatste stap laat een ander adres zien.",
+    "intro": "Wat belooft het slotje in je browser eigenlijk? Je ziet het adres van een site met een slotje. Klik op **Start** en lees wat erbij komt.",
     "begrippen": [
       {
         "term": "HTTPS",
@@ -83,7 +83,7 @@
     "dia": 11,
     "slug": "wat-een-vpn-doet",
     "titel": "Wat een VPN doet",
-    "intro": "Een **VPN** stuurt je verkeer versleuteld door een tunnel naar een VPN-server, en pas van daaruit naar de site. Je ziet wie er onderweg zit en wat ieder ziet. Klik op **Volgende**: eerst zonder VPN, dan met VPN.",
+    "intro": "Wie ziet met een VPN welke sites je bezoekt? Je ziet wie er onderweg zit en wat ieder ziet. Klik op **Start**: eerst zonder VPN, dan met.",
     "begrippen": [
       {
         "term": "VPN",

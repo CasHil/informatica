@@ -39,7 +39,7 @@ Eigen lijst. De klas vindt samen meestal minstens zes van de acht. Een leerling 
 
 ## Opdracht 2 (T2) en 3 (T2)
 
-Zie de tabel hierboven: opdracht 2a is de kolom met drie delen, 2b de regel, 2c de ernst en 2d de reden. Opdracht 3c en 3d: de verbetering moet het probleem zelf oplossen. Beoordeel een leerlingwerkblad zo: het probleem moet echt in Pauzehap zitten (geen smaak), de drie delen moeten er staan, de regel moet passen, de ernst moet een reden hebben en de verbetering moet het probleem zelf oplossen.
+Zie de tabel hierboven: opdracht 2a is de kolom met drie delen, 2b de regel, 2c de ernst en 2d de reden. Opdracht 3c en 3d: de verbetering moet het probleem zelf oplossen. De verbeteringen van slide 14 en 15 (Betalen en Mand legen) tellen niet mee bij opdracht 3. Beoordeel een leerlingwerkblad zo: het probleem moet echt in Pauzehap zitten (geen smaak), de drie delen moeten er staan, de regel moet passen, de ernst moet een reden hebben en de verbetering moet het probleem zelf oplossen.
 
 Veelgemaakte fouten:
 
@@ -58,7 +58,7 @@ Maximaal 12 punten. Suggestie voor het cijfer: 1 + 9 × punten ÷ 12, afgerond o
 | **Problemen** | Geen echte problemen | Minder dan 3 (havo) of 4 (vwo), of vooral smaak | Minimum gehaald, bijna alle echt | Minimum gehaald, alle echt, minstens één van ernst 3 of 4 erbij | Vier problemen waaronder Mand legen en dubbel betalen |
 | **Drie delen en regel** | Niet gedaan | Delen of regel ontbreken | Drie delen, regel past meestal | Drie delen in eigen woorden, regel past, bij twijfel verdedigd | "Ik tikte op Mand legen, ik verwachtte een vraag, de mand was meteen leeg. Regel 3 (of 5)." |
 | **Ernst en reden** | Geen cijfer | Cijfer zonder reden | Reden noemt één of twee vragen | Reden gebruikt hoe vaak, hoe erg en omzeilen, en past bij het cijfer | "3: Af en toe, maar je bestelling is weg en je begint opnieuw. Er is geen ongedaan maken." |
-| **Verbetering en schets** | Niet gedaan | Lost het probleem niet op | Lost het op, schets of drie delen onvolledig | Lost het probleem zelf op, schets met labels en alle drie de delen | Schets van Betalen met overzicht, totaal en een knop die na de eerste tik Betaald zegt |
+| **Verbetering en schets** | Niet gedaan | Lost het probleem niet op | Lost het op, schets of drie delen onvolledig | Lost het probleem zelf op, schets met labels en alle drie de delen | Schets van Afhalen met een keuzelijst van tijden, zodat 10.25 niet meer fout kan gaan |
 
 Havo: minimaal 3 problemen, de reden mag korter zijn (een of twee vragen noemt al 2 punten). Vwo: minimaal 4, voor 3 punten bij Ernst moeten alle drie de vragen erin staan.
 
@@ -80,10 +80,14 @@ Zelfcontrole met de rubric; zie hierboven.
 
 Regel 4 en regel 7 (zie hierboven). Daarnaast mag een leerling bijvoorbeeld de duidelijke knop Verder noemen (regel 4) of dat het scherm Mand het overzicht toont (regel 6).
 
+**b.** (I) Bijvoorbeeld: eerst vragen "Weet je zeker dat je wilt betalen?" voorkomt dubbel betalen, maar maakt elke bestelling trager (regel 7). Of: alle tijden in een keuzelijst voorkomt Fout E-12, maar de lijst kan heel lang worden.
+
+**c.** (I) Beide keuzes zijn goed, als de leerling vergelijkt hoe vaak, hoe erg en te omzeilen het oude en het nieuwe probleem zijn.
+
 ## Exit-ticket
 
 1. (doel 1, T1) Voorbeeld: "Ik tikte twee keer op Betaal, ik verwachtte één keer te betalen, ik betaalde twee keer. Regel 5 (Voorkom fouten)."
-2. (doel 2, T2) 1 (cosmetisch). Het komt vaak voor (op elk scherm), maar het hindert niemand en je kunt alles doen. Een antwoord "4 omdat iedereen het ziet" laat zien dat vaak en erg zijn verward.
+2. (doel 2, T2) Het oude jaartal onder elk scherm: 1 (cosmetisch). Het komt vaak voor (op elk scherm), maar het hindert niemand en je kunt alles doen. Een antwoord "4 omdat iedereen het ziet" laat zien dat vaak en erg zijn verward.
 3. (doel 3, T2) Een verbetering die het probleem zelf oplost: korte hulp bij het scherm waar je bent, die je kunt doorzoeken. Een antwoord "de pdf korter maken" is half goed (kort, maar niet bij de taak).
 
 Veelgemaakte fouten:

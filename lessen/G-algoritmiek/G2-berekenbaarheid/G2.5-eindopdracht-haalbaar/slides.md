@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G2.5 Eindopdracht: is dit probleem haalbaar?"
+title: "G2.5 Eindopdracht: is dit probleem haalbaar voor een computer?"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G2 Berekenbaarheid.
 layout: cover
 ---
 
 # Is dit probleem haalbaar?
 
-Eindopdracht thema G
+Drie mensen willen je advies. Wie moet je teleurstellen?
 
 <!--
 Les G2.5, de eindopdracht van G1 en G2. Vorige les: het practicum (G2.4). Volgende les: logica (G3.1), die losstaat van G1 en G2.
-Klaarleggen: het werkblad G2.5 (één per leerling), de meetkaart van G2.4 bij elke leerling (reserve-meetkaarten voor wie hem mist, in het lesplan), wisbordjes en stiften, rekenmachines, mijn lijst voor de regelvragen, exit-tickets.
+Klaarleggen: het werkblad G2.5 (één per leerling), de meetkaart van G2.4 bij elke leerling (reserve-meetkaarten voor wie hem mist, in de antwoorden), wisbordjes en stiften, rekenmachines, mijn lijst voor de regelvragen, exit-tickets.
 Dit is een eindopdracht: er is een cijfer. Ik zeg dat bij de opzet (slide 10). De uitleg duurt 17 minuten, het schrijven 25.
 -->
 
@@ -47,10 +47,10 @@ clicks: 5
 ONTDEKKEN (0:03 tot 0:09). Vijf situaties, één voor één. Bij elke situatie kiest iedereen A, B of C op het wisbordje, bordjes omhoog, dan klik ik: de situatie valt in het goede vak.
 Ik reken niet voor: wie twijfelt, moet zeggen waarom. Is de klas verdeeld, dan laat ik een leerling met een A en een leerling met een B hun reden zeggen.
 Klik 1: hoogste getal van 1 miljoen: A. Een miljoen stappen is een duizendste seconde.
-Klik 2: beste rondreis langs 25 steden: B. 24! routes is ongeveer 6 × 10²³, bij 10⁹ per seconde ongeveer twintig miljoen jaar.
+Klik 2: beste rondreis langs 25 steden: B. 24! : 2 rondreizen is ongeveer 3 × 10²³, bij 10⁹ per seconde ongeveer 10 miljoen jaar.
 Klik 3: stopt elk programma: C. Geen kwestie van tijd.
 Klik 4: twee gelijke scores in 100 000, alle paren: A, verrassend. Ongeveer 5 × 10⁹ paren: vijf seconden. Alle paren vergelijken klinkt veel, maar het groeit maar kwadratisch.
-Klik 5: de beste rugzak met 60 voorwerpen: B. 2⁶⁰ rugzakken: ongeveer 36 jaar.
+Klik 5: de beste rugzak met 60 voorwerpen: B. 2⁶⁰ rugzakken: ongeveer 37 jaar.
 Bij klik 5 vraag ik: "Wat is het verschil tussen B en C?" De klas moet zeggen: bij B kan het in principe wel, bij C kan het nooit.
 Ik zeg waarop de klas let: hoeveel stappen het is en hoe snel de computer is. De leerling die het verschil tussen B en C zegt, verklaart het.
 Dit is de ontdekking: dezelfde vraag, drie verschillende antwoorden. Eén woord ("moeilijk") dekt twee heel verschillende dingen.
@@ -76,9 +76,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Indelen: een probleem met één reden
-- Uitrekenen: of het haalbaar is
-- Schrijven: een eerlijk advies
+- Een probleem indelen en zeggen waarom
+- Uitrekenen of een probleem haalbaar is
+- Een eerlijk advies schrijven
 
 </Stagger>
 
@@ -99,7 +99,7 @@ clicks: 4
 
 <!--
 VOORDOEN, hardop denken (0:10 tot 0:14). Eén klik per zin. Ik zeg steeds de vraag die bij de zin hoort, en dan de zin.
-Klik 1: "Wat voor probleem is dit? Vakken met dezelfde leerlingen mogen niet op hetzelfde tijdstip: dat is het kleurprobleem uit G1.4. Dit kost te veel om alles te proberen. Dat zeg ik meteen."
+Klik 1: "Haalbaar, te traag of onmogelijk? Vakken met dezelfde leerlingen mogen niet op hetzelfde tijdstip: dat is het kleurprobleem uit G1.4. Alles proberen duurt jaren, dus te traag. Dat zeg ik meteen."
 Klik 2: "Wat kost het? Ik reken. Vijf tijdstippen, veertig vakken: 5 tot de veertigste, ongeveer 9 maal 10 tot de 27. Een computer doet 10 tot de 9 per seconde, dus ongeveer 3 maal 10 tot de 11 jaar. Een cijfer, geen gevoel."
 Klik 3: "Wat adviseer ik? Een gulzige regel: elk vak het eerste tijdstip dat nog vrij is. Dat is snel."
 Klik 4: "Wat weet ik niet? Ik heb niet gemeten hoe goed die regel is. Dat schrijf ik op, want Daan beslist erop. Een advies zonder dat is geen eerlijk advies."
@@ -144,12 +144,12 @@ clicks: 1
 
 # Welke slotzin hoort bij een eerlijk advies?
 
-<Keuze :opties="['Dit lukt altijd, hoe groot het ook wordt.', 'Ik heb op drie kaarten gemeten; bij 20 adressen weet ik het niet.', 'Dit is bewezen het beste.', 'Met een snellere computer lost dit zich op.']" :goed="1" />
+<Keuze :opties="['Dit lukt altijd, hoe groot het ook wordt.', 'Ik heb op drie kleine scholen getest. Bij een grote school weet ik het niet.', 'Dit is bewezen het beste.', 'Met een snellere computer lost dit zich op.']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:16 tot 0:17). Doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed is B: het zegt wat gemeten is en wat niet. Zo heeft Sam wat hij nodig heeft om te beslissen.
-Wie A of C kiest, doet alsof drie metingen een bewijs zijn. Dan ga ik terug naar controle 4 van G2.4. Wie D kiest, vergeet dat een snellere computer bij zo'n probleem maar een paar stappen extra oplevert (G2.4, stap 2f).
+Wie A of C kiest, doet alsof een paar tests een bewijs zijn. Dan ga ik terug naar controle 4 van G2.4. Wie D kiest, vergeet dat een snellere computer bij zo'n probleem maar een paar stappen extra oplevert (G2.4, stap 2f).
 Heeft minder dan 80% het goed, dan doe ik slide 6 klik 4 nog een keer en vraag ik: "Wat moet Daan nog weten voordat hij beslist?"
 -->
 
@@ -157,21 +157,21 @@ Heeft minder dan 80% het goed, dan doe ik slide 6 klik 4 nog een keer en vraag i
 
 # Drie vragen aan jou
 
-1. Yara: past het?
-2. Sam: wat kost het?
-3. Noor: kan het?
+1. Yara: kan de computer dit snel?
+2. Sam: hoe lang duurt het?
+3. Noor: kan het wel?
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Havo: alles zonder (vwo). Vwo: ook (vwo).
 
-Eerste twee minuten: geen hulp. Vast? Eerst je buur, dan ik. Klaar? Loop de inleverlijst na.
+Eerste twee minuten: geen hulp. Vast? Eerst je buur.
 
-</div>
+Klaar? Loop de inleverlijst na. Vwo: daarna 2g en 2h.<br>Thuis: wat niet af is.
 
 <!--
 OPZET (0:17 tot 0:19). Ik begin pas als controle 1, 2 en 3 goed gingen.
 Ik zeg de zes punten: wat (de drie casussen, per route), hoe (alleen, je eigen advies, de eerste twee minuten zonder hulp), hoe lang (de timer, 25 minuten), hulp (eerst de buur, dan ik), het werk (je levert het in en het telt mee voor het cijfer) en klaar (de inleverlijst nalopen).
 Elke leerling schrijft zijn eigen advies; de meetkaart van het practicum is je gereedschap.
-Yara wil in 100 000 scores twee gelijke vinden (haalbaar). Sam wil elke ochtend de beste route langs 20 adressen (spoor A) of de beste lading van 50 pakketten (spoor B): dat reken je met je meetkaart. Noor wil een app die van elk programma zegt of het ooit stopt.
+Yara wil in 200 000 scores twee gelijke vinden (haalbaar). Sam wil elke ochtend de beste route langs 20 adressen (spoor A) of de beste lading van 50 pakketten (spoor B): dat reken je met je meetkaart. Noor wil een app die van elk programma zegt of het ooit stopt.
 Spoor A is de rondreis, spoor B het rugzakprobleem: hetzelfde spoor als in het practicum.
 Het cijfer: dit advies telt samen met het practicum voor het cijfer van thema G. Het beoordelingsmodel is er voor jullie ook (een korte versie staat op het werkblad).
 -->
@@ -187,7 +187,7 @@ Het cijfer: dit advies telt samen met het practicum voor het cijfer van thema G.
 
 <!--
 OPZET (0:19 tot 0:20). Vier regels, ik lees ze voor en wijs naar het werkblad: daar staan de niveaus.
-Vierde regel: ik stel elke leerling twee vragen over het eigen advies, een bij mijlpaal 4 en een bij het inleveren ("Hoe kom je aan dit getal?", "Waarom is dit onmogelijk en niet te traag?"). Wat je niet kunt uitleggen, telt niet mee.
+Vierde regel: ik stel elke leerling één regelvraag over het eigen advies ("Hoe kom je aan dit getal?", "Waarom is dit onmogelijk en niet te traag?"). Wat je niet kunt uitleggen, telt niet mee.
 Hulp mag: de meetkaart, je aantekeningen, een rekenmachine en vragen aan je partner uit het practicum. Je schrijft je eigen advies. Of een AI-hulp mag, zeg ik hier (mijn keuze vooraf, de afspraken staan in het lesplan).
 -->
 
@@ -202,22 +202,22 @@ Hulp mag: de meetkaart, je aantekeningen, een rekenmachine en vragen aan je part
 <!--
 EINDOPDRACHT (0:20 tot 0:45). Ik zet de klok op 25 minuten en klik op start.
 Planning: 0:20 casus 1 (4 minuten), 0:24 casus 2 (10 minuten, met mijlpaal 4), 0:34 casus 3 (7 minuten), 0:41 nalopen met de inleverlijst, 0:44 inleveren.
-Mijlpaal 4: het advies heeft cijfers. Ik teken af bij casus 2, met één regelvraag aan elke leerling. Mijlpaal 5: ingeleverd, om 0:44. Bij het inleveren stel ik elke leerling een tweede vraag en noteer ik het niveau.
+Mijlpaal 4: het advies heeft cijfers. Ik teken af bij casus 2. Ik stel elke leerling één regelvraag, vanaf casus 2, en noteer het niveau. Wie ik niet haal, krijgt de vraag tijdens het zelfstandig werken van G3.1, met het eigen advies erbij. Mijlpaal 5: ingeleverd, om 0:44.
 Tijdbewaking: 0:24 "Wie is aan casus 2 begonnen?" 0:30 "Staat er in casus 2 een getal met een eenheid?" 0:36 "Noor: wat kan er wél?" 0:41 "Inleverlijst. Staat bij elke casus een zin over wat je niet zeker weet?"
-Ik loop eerst langs leerlingen zonder meetkaart (reserve-meetkaart uit het lesplan) en langs de leerlingen die bij controle 2 twijfelden. Wie bij controle 1 of 2 fout had, werkt de eerste minuten met mij aan casus 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan dit getal?".
+Ik loop eerst langs leerlingen zonder meetkaart (reserve-meetkaart uit de antwoorden) en langs de leerlingen die bij controle 2 twijfelden. Wie bij controle 1 of 2 fout had, werkt de eerste minuten met mij aan casus 1. Bij het rondlopen vraag ik "Hoe controleer je dat?" of "Hoe kom je aan dit getal?".
 -->
 
 ---
 
 # Exit-ticket
 
-1. Een app die van elk programma zegt of het stopt. Welke soort?
-2. n = 30 duurt 3 uur, elke n erbij dubbel. Hoe lang bij n = 33?
-3. Schrijf de slotzin van een advies
+1. Een app zegt van elk programma of het stopt. Haalbaar, te traag of onmogelijk?
+2. n = 30 duurt 3 uur. Elke n erbij verdubbelt de tijd. En n = 33?
+3. Schrijf de slotzin van een eerlijk advies
 
 <!--
-AFSLUITING (0:45 tot 0:49). Leerlingen schrijven het na het advies op een briefje met hun naam erop en leveren het in bij de deur. Bij vraag 1 dicteer ik de volle vraag: "Een app moet van elk programma zeggen of het stopt. Haalbaar, te traag of onmogelijk?" Die vraag gaat over doel 1 (onmogelijk). De volle vraag voor 2: "Bij n = 30 duurt het 3 uur en elke stap erbij is twee keer zoveel. Hoe lang bij n = 33?". Vraag 2 over doel 2 (3 × 2 × 2 × 2 = 24 uur: drie stappen, factor 8). Vraag 3 over doel 3: een slotzin die zegt wat je niet zeker weet.
-Na de les noteer ik per vraag het percentage goed en fout. Ik neem de adviezen in. Ik neem de meetkaarten ook in: ze horen bij het cijfer.
+AFSLUITING (0:45 tot 0:49). Leerlingen schrijven het na het advies op een briefje met hun naam erop en leveren het in bij de deur. Bij vraag 1 lees ik de volle vraag voor: "Een app moet van elk programma zeggen of het stopt. Haalbaar, te traag of onmogelijk?" Die vraag gaat over doel 1 (onmogelijk). De volle vraag voor 2: "Bij n = 30 duurt het 3 uur en elke stap erbij is twee keer zoveel. Hoe lang bij n = 33?". Vraag 2 over doel 2 (3 × 2 × 2 × 2 = 24 uur: drie stappen, factor 8). Vraag 3 over doel 3: een slotzin die zegt wat je niet zeker weet.
+Na de les noteer ik per vraag het percentage goed en fout. Ik neem de adviezen in. Ik neem ook de meetkaarten en de werkbladen van G2.4 in: ze horen bij het cijfer.
 -->
 
 ---

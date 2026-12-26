@@ -1,4 +1,4 @@
-# Lesplan C5.6: Gegevens als bestand: CSV, JSON en XML
+# Lesplan C5.6: Gegevens in bestanden: CSV, JSON en XML
 
 Drie bestanden met precies dezelfde twee leerlingen, maar elk ziet er anders uit. Tweetallen schrijven er een paar cijfers bij en merken waar dat lastig wordt: in het ene bestand moet Sam twee keer voorkomen, in de andere past een lijst cijfers gewoon binnen Sam. Daarna lezen de leerlingen CSV en JSON in met Python en kiezen ze bij een situatie de vorm die het beste past.
 
@@ -10,9 +10,9 @@ Drie bestanden met precies dezelfde twee leerlingen, maar elk ziet er anders uit
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken (havo: CSV en JSON in Python, XML met het oog; vwo: ook XML en `delimiter` in Python) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C5.5 Practicum: van vraag naar query |
-| **Volgende les** | E1.1 Een computer in lagen (het volgende domein) |
-| **Voorkennis** | een tekstbestand regel voor regel lezen met `with open(...)`, `for` en `strip()` (D1.18); `import` van een bibliotheek (D1.21); lijst, dictionary en lijst van dictionaries (D1.13, D1.16, D1.17); tabel, rij, kolom en sleutel (C5.1); dezelfde gegevens in meer representaties (C3.1, C3.2) |
+| **Vorige les** | C5.5 Practicum SQL: van vraag naar query |
+| **Volgende les** | E1.1 Een computer in lagen: van app tot chip (het volgende domein) |
+| **Voorkennis** | een tekstbestand regel voor regel lezen met `with open(...)`, `for` en `strip()` (D1.18, bestanden lezen en schrijven); `import` van een bibliotheek (D1.21, bibliotheken); lijst, dictionary en lijst van dictionaries (D1.13, D1.16, D1.17); tabel, rij, kolom en sleutel (C5.1); dezelfde gegevens in meer representaties (C3.1, C3.2) |
 
 ## Leerdoelen
 
@@ -45,17 +45,17 @@ Woorden: **CSV**, **kopregel** (de eerste regel met de kolomnamen), **JSON**, **
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 4 minuten, en de klas zegt mee.
 
-> **Loopt de les uit?** Sla slide 11 en 12 over; de klas las XML al op slide 4. Kort het zelfstandig werken in tot 8 minuten: havo opdracht 3 en 4a, vwo opdracht 3, 5a en 5b. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 11 en 12 over; de klas zag XML al op slide 4. Zeg dan bij slide 4: "In XML staat de waarde tussen een begintag en een eindtag." Kort het zelfstandig werken in tot 8 minuten: havo opdracht 3 en 4a, vwo opdracht 3, 5a en 5b. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
-**Slide 2, 4 minuten.** Neem eerst de werkbladen van het practicum C5.5 in (1 minuut). Vraag dan (D1.18): wat is `regel.strip()` voor de regel van Noor in `leerlingen.csv`? Iedereen houdt het wisbordje tegelijk omhoog.
+**Slide 2, 4 minuten.** Neem eerst de werkbladen van het practicum C5.5 in (1 minuut). Vraag dan (uit D1.18, over bestanden): wat print het programma voor de regel van Noor in `leerlingen.csv`? Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: B (`2,Noor,4V,Utrecht`). Een regel is één tekst; `strip` haalt alleen het regeleinde weg.
 - A (een lijst met vier teksten): denkt dat Python de komma's zelf als scheiding ziet.
 - C of D: haalt een stuk uit de regel zonder te weten hoe.
 
-Vraag daarna mondeling (D1.16): "`leerling = {"naam": "Noor", "klas": "4V"}`. Wat geeft `leerling["klas"]`?" "4V": je zoekt op een sleutel. Dat heb je straks nodig bij `DictReader`.
+Vraag daarna mondeling (uit D1.16, over dictionaries): "`leerling = {"naam": "Noor", "klas": "4V"}`. Wat geeft `leerling["klas"]`?" "4V": je zoekt op een sleutel. Dat heb je straks nodig bij `DictReader`.
 
 Zeg: "De regel is één tekst. Hoe kom je bij de woonplaats? Eerst een raadsel."
 
@@ -73,8 +73,8 @@ Elke stap brengt één nieuw idee, en tussen de stappen doet de klas iets.
 
 **Slides 3 tot 5, 7 minuten.** Zeg "bestand 1, 2 en 3", nog niet de namen.
 
-1. Slide 3: tweetallen maken werkblad opdracht 1a tot en met 1d (5 minuten, samen met stap 2).
-2. Opdracht 1e en 1f: Sam heeft twee cijfers; zet ze erbij in alle drie. In bestand 1 (CSV) past de lijst niet: de leerling herhaalt Sam of maakt extra kolommen. Dat is de ontdekking.
+1. Slide 3: tweetallen maken werkblad opdracht 1 (5 minuten).
+2. Bij 1e en 1f gebeurt de ontdekking. Sam heeft twee cijfers; zet ze erbij in alle drie. In bestand 1 (CSV) past de lijst niet: de leerling herhaalt Sam of maakt extra kolommen. Dat is de ontdekking.
 3. Slide 4, 2 minuten: laat een leerling zijn antwoord op 1e zien en laat per klik voorspellen wat er oplicht. Klik 1: Noors woonplaats. Klik 2: het woord `woonplaats` (1, 2 en 4 keer). Klik 3: Sam met twee cijfers.
 4. Een leerling legt uit waarom Sam in het CSV-bestand twee keer staat.
 5. Slide 5: "CSV is plat, JSON en XML zetten dingen in dingen." Een leerling zegt het in eigen woorden.
@@ -87,15 +87,7 @@ Vragen die helpen: "Waar zet je het tweede cijfer?" "Wat als Sam tien cijfers he
 
 **Slide 7, 4 minuten.** Een programma dat een CSV-bestand inleest. Eén klik per denkstap.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "csv is een bibliotheek, zoals random. Ik haal hem binnen met import." |
-| 2 | "Eerst een lege lijst, zoals bij elk bestand uit D1.18." |
-| 3 | "Ik open het bestand, dat doen we al sinds D1.18." |
-| 4 | "DictReader maakt van de eerste regel de sleutels. Elke volgende regel wordt een dictionary. Die heet hier rij." |
-| 5 | "Ik zet de dictionary achteraan de lijst." |
-| 6 | "Dit gaat acht keer. Kijk naar de aanhalingstekens bij het nummer: ook 1 is tekst. In een CSV-bestand is alles tekst." |
-| 7 | "Index 1 is Noor. Sleutel woonplaats. Utrecht." |
+De zinnen per klik staan in de notities.
 
 Noem de waarden hardop, bijvoorbeeld "rij is nu de dictionary van Sam, `leerling_id` is "1", tekst". Haakt iemand af, ga dan terug naar de dictionaries van D1.16.
 
@@ -127,7 +119,7 @@ Wat de foute antwoorden betekenen:
 - Moment 4. B of C: kiest dingen in dingen, terwijl de klaslijst plat is. D: denkt dat een spreadsheet alleen eigen bestanden opent.
 - Moment 5. A (6): telt het aantal Engelse cijfers. B (7.0): pakt alleen het eerste. D: denkt dat `float` niet mag.
 
-**Slide 15, 6 minuten: werkblad opdracht 2.** Computers aan, met de map met de bestanden.
+**Slide 15, 6 minuten: werkblad opdracht 2.** Alleen jouw computer staat aan. De leerlingen schrijven mee op het werkblad.
 
 1. 2a (2 minuten): lees `leerlingen.csv` en print alle voornamen. Uitvoer: acht namen, Sam tot en met Fenna.
 2. 2b (2 minuten): de klas zegt de regels voor om de cijfers van Noor uit `cijfers.json` te printen. Help wie twijfelt met een vraag: "Wat weet je nu al?" Uitvoer: 8.5, 9.0, 7.5, 8.5.
@@ -137,7 +129,7 @@ Wat de foute antwoorden betekenen:
 
 **Slide 16, 12 minuten.** Begin pas als moment 5 goed ging. Zo niet, doe 2c eerst klassikaal.
 
-De slide noemt de route: havo opdracht 3 en 4a tot en met 4c, vwo opdracht 3 en 5a tot en met 5d. Iedereen werkt alleen, op papier, de eerste twee minuten zonder hulp. Wie klaar is, maakt opdracht 6.
+De slide noemt de route: havo opdracht 3 en 4a tot en met 4c, vwo opdracht 3 en 5a tot en met 5d. Iedereen werkt alleen, op papier, de eerste twee minuten zonder hulp. Wie klaar is, maakt opdracht 6. Wie vastzit, leest een hint achter op het werkblad.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -152,9 +144,9 @@ De slide noemt de route: havo opdracht 3 en 4a tot en met 4c, vwo opdracht 3 en 
 | 5e, 5f | synthese | CSV naar JSON schrijven (computer) | overslaan | huiswerk |
 | 6 | synthese | Cijfers uit CSV per leerling groeperen | extra | extra |
 
-Wie bij moment 4 of 5 fout zat, begint met jou aan 4a (vwo: 3). Vraag bij het rondlopen "Waarom past juist deze vorm?" (opdracht 3), "Hoe controleer je dat?" (4a en 5a) of "Wat is je volgende stap?".
+Moment 4 fout: begin met jou aan 3. Moment 5 fout: 4a (vwo 5a). Vraag bij het rondlopen "Waarom past juist deze vorm?" (opdracht 3), "Hoe controleer je dat?" (4a en 5a) of "Wat is je volgende stap?".
 
-**Huiswerk:** havo ongeveer 15 minuten (4d, met 6 als extra), vwo ongeveer 20 minuten (5e en 5f, met 6 als extra).
+**Huiswerk:** havo ongeveer 15 minuten (4d, met 6 als extra), vwo ongeveer 20 minuten (5e en 5f, met 6 als extra). Zonder computer schrijft de leerling 4d of 5e op papier.
 
 ## Afsluiting (exit-ticket)
 
@@ -196,6 +188,6 @@ Na de les: vraag 1: XML, 4H … %, HTML … %, anders … %. Vraag 2: tekst … 
 - Python 3.8 of nieuwer met de ingebouwde bibliotheken `csv`, `json` en `xml.etree.ElementTree`.
 - De foutmelding `TypeError: can only concatenate str (not "int") to str` is gelijk in Python 3.8 en nieuwer.
 - SVG en RSS (slide 13) zijn XML-toepassingen, en Excel gebruikt bij Nederlandse regio-instellingen een puntkomma als scheidingsteken (opdracht 5c). Excel opent een CSV alleen direct in aparte kolommen als het scheidingsteken overeenkomt met de regio-instelling; een komma-CSV belandt bij direct openen in Nederlandse Excel vaak in één kolom en moet dan via Gegevens > Uit tekst/CSV worden geïmporteerd (bron: Microsoft Support, Import or export text (.txt or .csv) files; W3C SVG 2 (w3.org); RSS Advisory Board, RSS 2.0 Specification (rssboard.org), https://support.microsoft.com/en-us/office/import-or-export-text-txt-or-csv-files-5250ac4c-663c-47ce-937b-339e391393ba, geraadpleegd 2026-12-08).
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Per leerling een computer voor opdracht 6.
 - Op slide 4 en in opdracht 1 is de kolom `leerling_id` weggelaten om ruimte te besparen; de bestanden hebben hem wel.
 - Slide 4 is een klikanimatie: je kunt terugklikken en naar de slide springen.

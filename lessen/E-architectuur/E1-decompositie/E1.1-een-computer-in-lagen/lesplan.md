@@ -1,4 +1,4 @@
-# Lesplan E1.1: Een computer in lagen
+# Lesplan E1.1: Een computer in lagen: van app tot chip
 
 Heeft Minecraft Windows nodig, of Windows Minecraft? Tweetallen stapelen twaalf kaartjes, met onderop wat niets anders nodig heeft. Zo vinden ze zelf de drie lagen van een computer: wat je kunt aanraken, de software die dat aanstuurt en de programma's waar je mee werkt. Daarna volgen ze een bestand van Word tot de opslagchip en zeggen ze welke laag verandert bij een update of een nieuwe app.
 
@@ -10,11 +10,11 @@ Heeft Minecraft Windows nodig, of Windows Minecraft? Tweetallen stapelen twaalf 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | C5.6 Gegevens als bestand: CSV, JSON en XML (laatste les van domein C; geen inhoudelijke voorkennis) |
+| **Vorige les** | C5.6 Gegevens in bestanden: CSV, JSON en XML (laatste les van domein C; geen inhoudelijke voorkennis) |
 | **Volgende les** | E1.2 Processor en geheugen |
-| **Voorkennis** | een variabele is een vakje in het geheugen (D1.2); een programma is tekst die de computer uitvoert (D1.1) |
+| **Voorkennis** | een variabele is een vakje in het geheugen (D1.2, rekenen met variabelen); een programma is tekst die de computer uitvoert (D1.1, het eerste programma) |
 
-Deze les legt de drie woorden vast die heel domein E gebruikt: **fysieke laag, logische laag, toepassingslaag**. E1.2 en E1.3 kijken in de fysieke laag, E1.4 en E1.5 in de logische laag, E1.6 tot en met E1.9 behandelen het netwerk met een eigen indeling in lagen.
+Deze les legt de drie woorden vast die heel domein E gebruikt: **fysieke laag, logische laag, toepassingslaag**. E1.2 en E1.3 (processor en geheugen) kijken in de fysieke laag, E1.4 en E1.5 (besturingssysteem en vertalen) in de logische laag, E1.6 tot en met E1.9 behandelen het netwerk met een eigen indeling in lagen.
 
 ## Leerdoelen
 
@@ -37,14 +37,14 @@ De doelen komen pas op slide 7: de klas vindt de lagen eerst zelf met de kaartje
 | 0:15 | Controle van begrip | 8 | Wisbordvraag over de camera-app | Schrijft een letter op |
 | 0:17 | Voordoen | 9 | Speelt Opslaan door de lagen | Voorspelt, noemt de laag |
 | 0:23 | Controle van begrip | 10 | Wisbordvraag | Schrijft een letter op |
-| 0:25 | Uitleg: één laag vervangen | 11 en 12 | Drie voorbeelden, wisbordvraag | Schrijft een letter op |
+| 0:25 | Uitleg: één laag veranderen | 11 en 12 | Drie voorbeelden, wisbordvraag | Schrijft een letter op |
 | 0:29 | Begeleide inoefening | 13 | Doet 1 en 2 voor, laat dan los | Werkblad opdracht 2 |
 | 0:35 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route |
 | 0:45 | Afsluiting | 15 en 16 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 6 minuten, en de klas noemt bij elke klik de laag.
 
-> **Loopt de les uit?** Laat op slide 11 alleen het spel en het werkgeheugen zien. Laat opdracht 4 (havo) of 5 (vwo) vervallen. Sla controle 2 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat op slide 11 alleen het spel en het werkgeheugen zien. Laat opdracht 4 (havo) of 5c en 3b (vwo) vervallen. Sla controle 2 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -55,7 +55,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 6 minuten, en 
 - C: het toetsenbord is invoer, geen plek om te bewaren.
 - D: Python is een programma dat draait; de 5 staat in het geheugen.
 
-Vraag daarna: "Is het geheugen iets wat je kunt vastpakken?" Ja, het is een chip. Dan nog één vraag uit C4.1: "Wat is het grootste getal dat in een byte past?" (255). Weet de klas dat niet, noteer het dan voor E1.2.
+Vraag daarna: "Is het geheugen iets wat je kunt vastpakken?" Ja, het is een chip. Dan nog één vraag uit C4.1 (bits en bytes): "Wat is het grootste getal dat in een byte past?" (255). Weet de klas dat niet, noteer het dan voor E1.2.
 
 **Slide 3, een halve minuut.** Het overzicht van de unit: eerst de drie lagen, dan de fysieke laag van binnen, dan besturingssysteem en vertalen, dan het netwerk.
 
@@ -66,11 +66,11 @@ Vraag daarna: "Is het geheugen iets wat je kunt vastpakken?" Ja, het is een chip
 | 0 | 4 en 5 | Wat onderaan ligt, heeft niets anders nodig | Namen |
 | 1 | 6 en 8 | Drie lagen: fysiek, logisch, toepassing | Wat het besturingssysteem precies doet (E1.4) |
 | 2 | 9 | Een vraag gaat omlaag, het antwoord omhoog; elke laag praat alleen met zijn buren | Hoe de chip bits schrijft |
-| 3 | 11 | Je kunt één laag vervangen en de rest blijft werken | Wat er misgaat als een laag niet past |
+| 3 | 11 | Vaak kun je één laag veranderen en blijft de rest werken | Wat er misgaat als een laag niet past |
 
 **Slides 4 en 5, 9 minuten.**
 
-1. Deel per tweetal de twaalf kaartjes uit (achteraan het werkblad) en zeg alleen de regel: "Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft. Je mag rijen maken." Drie minuten.
+1. Deel per tweetal de twaalf kaartjes uit en zeg alleen de regel: "Onderaan ligt wat niets anders nodig heeft. Bovenaan ligt wat alles eronder nodig heeft. Je mag rijen maken." Drie minuten.
 2. Loop rond en vraag: "Heeft Minecraft Windows nodig, of Windows Minecraft?" Zeg nog niets over lagen, hardware of software.
 3. Twee tweetallen noemen hun stapel. Twee of vier rijen is allebei bruikbaar.
 4. Klik op slide 5 de rijen open, van onderaf. Vraag bij elke rij: "Waarom ligt dit onder dat?"
@@ -92,15 +92,7 @@ Zeg erbij: "Er bestaan ook andere indelingen in lagen, bijvoorbeeld voor netwerk
 
 **Slide 9, 6 minuten.** "Opslaan in Word", één klik per denkstap. Vraag voor klik 2: "Praat Word nu rechtstreeks met de opslagchip?" Laat twee leerlingen gokken.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik typ een werkstuk in Word. Alles wat je nu ziet, gebeurt in de toepassingslaag." |
-| 1 | "Ik klik op Opslaan. Word weet dat het bestand bewaard moet worden. Maar Word weet niet hoe een opslagchip werkt." |
-| 2 | "Dus Word vraagt het aan de laag eronder: het besturingssysteem. Dat is de logische laag." |
-| 3 | "Het besturingssysteem weet hoe deze chip werkt en stuurt hem aan. Nu zijn we in de fysieke laag." |
-| 4 | "De chip schrijft de bits. Nu is je werkstuk blijvend opgeslagen, ook als de computer uitgaat." |
-| 5 | "Het antwoord gaat omhoog: gelukt. Eerst naar de logische laag." |
-| 6 | "Dan naar Word. Word laat zien: opgeslagen. Jij hebt van al die lagen niets gemerkt." |
+De zinnen per klik staan in de notities.
 
 Vraag vanaf klik 3 steeds: "In welke laag zijn we nu?" Zeg bij klik 2 en 6: "Elke laag praat alleen met de laag onder zich en de laag boven zich." Laat na klik 6 een leerling uitleggen waarom Word nooit rechtstreeks met de chip praat. Pas de regel daarna toe op een nieuw geval, op de wisbordjes: "Je speelt een liedje af in Spotify. Welke laag zit tussen Spotify en de luidspreker?" Goed: de logische laag.
 
@@ -138,13 +130,13 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 10 minuten.** Begin pas als moment 3 en 4 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6; die is voor iedereen huiswerk.
+De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 5 en 3b (wie een controlevraag miste: eerst heel opdracht 3). De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6; die is voor iedereen huiswerk, samen met wat niet af is. Reken op 10 tot 15 minuten. Deel 6c is extra.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Kaartjes in een stapel | samen | samen |
 | 2 | Pinautomaat in lagen | samen | samen |
-| 3 | Welke laag verandert? | in de les | in de les |
+| 3 | Welke laag verandert? | in de les | alleen b |
 | 4 | De reis van een foto | in de les | overslaan |
 | 5 | Waarom lagen handig zijn | extra | in de les |
 | 6 | Een eigen apparaat in lagen | huiswerk | huiswerk |
@@ -185,8 +177,8 @@ Na de les: vraag 2 goed … %, vraag 1 en 3 goed … %. Heeft minder dan 80% vra
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Per tweetal twaalf kaartjes, geknipt uit het werkblad (reken op vijf minuten knippen).
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
+- De [dia's](slides.md) en één [werkblad](werkblad.md) per leerling.
+- Print de bladzijde met kaartjes apart, één per tweetal (reken op vijf minuten knippen). Deel het werkblad pas uit bij slide 6: de namen van de lagen staan erop.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Geen computer nodig.
 - Op slide 5 en 9 klik je per stap; terugklikken werkt ook.
 - Bron voor de drie lagen: examenprogramma informatica havo/vwo, subdomein E1 (examenblad.nl, examenjaar 2026), en SLO, Handreiking schoolexamen informatica havo/vwo, subdomein E1, https://www.slo.nl/handreikingen/havo-vwo/handreiking-se-info-hv/ (geraadpleegd 8 december 2026).

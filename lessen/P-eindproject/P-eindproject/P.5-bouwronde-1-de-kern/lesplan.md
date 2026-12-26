@@ -1,4 +1,4 @@
-# Lesplan P.5: Bouwronde 1, de kern
+# Lesplan P.5: Eindproject 5: de kern bouwen
 
 Negen vakjes en drie rondes. Bouw je eerst alle schermen, of één eis helemaal af? De groepen kiezen en zien wanneer er iets is wat Noor kan proberen. Bij het ene plan al na de eerste ronde, bij het andere pas op het eind. Daarna kiest elke groep zelf één eis en bouwt die van scherm tot gegevens. De les begint met een kort overleg: wat is er af, wat doe je nu en waar zit je vast?
 
@@ -10,8 +10,8 @@ Negen vakjes en drie rondes. Bouw je eerst alle schermen, of één eis helemaal 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 5 van het eindproject van 12 lessen |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.4 Samenwerken: taken, planning en versiebeheer |
-| **Volgende les** | P.6 Bouwronde 2: verder bouwen en testen |
+| **Vorige les** | P.4 Eindproject 4: taken, planning en versiebeheer |
+| **Volgende les** | P.6 Eindproject 6: verder bouwen en testen |
 | **Voorkennis** | het takenbord uit P.4: een taak heeft één eigenaar, een klaar-als en een ronde; vastleggen met een goede boodschap en terugdraaien (P.4); een geraamte met voorlopige versies en proefgegevens (D1.19, D1.23); een functie los testen en het zoekgebied (D1.23); `import` van een bibliotheek en de punt (D1.21); `assert` (D2.3); de vijf stappen van het debuggen (D2.2); uit P.2 en P.3: eisen met acceptatiecriteria en functiekaarten per onderdeel |
 
 **Aanname over de buren.** De groepen hebben een eisenlijst (P.2), functiekaarten (P.3) en een takenbord (P.4). De indeling in scherm, logica en gegevens volgt het ontwerp van P.3; het zijn de onderdelen van het programma, niet de drie lagen van E1.
@@ -81,7 +81,7 @@ Conflicten samenvoegen en vertakkingen horen niet bij deze les. Krijgt een groep
 3. Vraag voor klik 4: "Wanneer wil je horen dat je het verkeerd begrepen hebt, na ronde 1 of na ronde 3?" Een leerling legt het verschil uit.
 4. Slide 5: "Bouw eerst één eis door alle onderdelen." Dat heet de dunste lijn.
 
-**Verbinding:** het geraamte is "eerst het geraamte" uit D1.19, nu met een groep, en de kern-test is het acceptatiecriterium uit P.2 (slide 7).
+**Verbinding:** het geraamte is "eerst het geraamte" uit D1.19 (een programma opdelen in functies), nu met een groep, en de kern-test is het acceptatiecriterium uit P.2 (slide 7).
 
 ## Voordoen (hardop denken)
 
@@ -170,7 +170,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 | "Mijn deel werkt, de rest niet" | "Heb je alles opgehaald voordat je het uitvoerde?" |
 | Delen wordt geweigerd | "Heb je eerst opgehaald?" |
 
-**Huiswerk** (10 tot 15 minuten): de eigen taak afmaken, het bord bijwerken, de stand-up voor P.6 opschrijven en het logboek invullen. Vwo ook opdracht 8 als die niet af is.
+**Huiswerk** (10 tot 15 minuten): de eigen taak afmaken, het bord bijwerken, de stand-up voor P.6 opschrijven en het logboek invullen. Vwo ook opdracht 8 als die niet af is. Zonder computer: de functie op papier.
 
 ## Afsluiting (exit-ticket)
 
@@ -189,7 +189,7 @@ Slide 16: "P.6 begint met een stand-up, en dan krijgt elke eis een test."
 
 - **Havo:** de dunste lijn met het voorbeeld op het werkblad als model, en een test voor de eigen functie.
 - **Vwo:** daarnaast opdracht 8: scherm roept logica aan, logica leest gegevens, nooit andersom.
-- **Sneller klaar:** de volgende taak van het bord met een voorlopige versie, of een tweede test met een randgeval.
+- **Sneller klaar:** de volgende taak van het bord, of de extra opdracht: groen maar toch kapot.
 - **Meer steun nodig:** kopieer eerst het geraamte van het werkblad en pas de namen aan.
 
 ## Misconcepties
@@ -209,10 +209,11 @@ Slide 16: "P.6 begint met een stand-up, en dan krijgt elke eis een test."
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling). Het geraamte staat erop in vier bestanden.
 - Het takenbord en de planning van elke groep uit P.4.
+- Een map `voorbeeld` met de vier bestanden van opdracht 5.
 - **Zet het delen vooraf klaar**, op een van twee manieren:
-  1. Een repository per groep, met één eerste commit erin (bijvoorbeeld een bestand README), want bij een lege repository geeft de eerste `git pull` een foutmelding. Kies een dienst die de school toestaat (school-GitLab, GitHub, een gedeelde map met git). Zet de adressen op het groepsblad. **Nakijken:** het schoolbeleid over accounts van leerlingen.
+  1. Een repository per groep, met één eerste commit erin: een README en een bestand `.gitignore` met de regel `__pycache__/`. Doe dit vóór de eerste leerling deelt: staat de map `__pycache__` al in de repository, dan helpt `.gitignore` niet meer. Bij een lege repository geeft de eerste `git pull` een foutmelding. Kies een dienst die de school toestaat (school-GitLab, GitHub, een gedeelde map met git). Zet de adressen op het groepsblad. Vraag na welke dienst de school toestaat voor accounts van leerlingen.
   2. Noodoplossing zonder dienst: één computer per groep met de repository, de typer wisselt elke 6 minuten, de anderen sturen hun bestanden via de gedeelde map van de school.
-- Zet op elke computer `git config --global pull.rebase false`, anders geeft `git pull` soms een melding over "divergent branches". **Nakijken:** of dat bij jouw git-versie nodig is.
-- **Nakijken:** de knopnamen voor ophalen en delen (GitHub Desktop: Fetch origin of Pull origin, Push origin; VS Code: Sync Changes). Vul ze samen met de klas in bij opdracht 4.
+- Zet op elke computer `git config --global pull.rebase false`, anders stopt `git pull` bij uiteenlopende versies met "Need to specify how to reconcile divergent branches".
+- De knopnamen voor ophalen en delen: in [GitHub Desktop](https://docs.github.com/en/desktop/working-with-your-remote-repository-on-github-or-github-enterprise/syncing-your-branch-in-github-desktop) Fetch origin, Pull origin en Push origin, in [VS Code](https://code.visualstudio.com/docs/sourcecontrol/repos-remotes) Sync Changes. Vul ze samen met de klas in bij opdracht 4.
 - Python 3 op elke computer. De regel met pijltjes `^^^^` onder een `AssertionError` staat er pas vanaf Python 3.11; de laatste regel is in elke versie gelijk.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

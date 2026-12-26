@@ -10,11 +10,11 @@ Zes computers moeten vier foto's bewaren. Zet je alles op één, of verdeel je h
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L2.2 Namen zoeken: DNS |
-| **Volgende les** | L4.1 Afluisteren, vervalsen en platleggen |
+| **Vorige les** | L2.2 DNS: van een naam naar een IP-adres |
+| **Volgende les** | L4.1 Aanvallen op een netwerk: afluisteren, vervalsen, platleggen |
 | **Voorkennis** | client en server, verzoek en antwoord (E1.8); een pakketje reist via tussenstations (E1.6, E1.7); een protocol als afspraak over formaat en volgorde (L1.1); de poort die een programma kiest (L1.2); bevestiging en time-out (L1.3); een volle rij en capaciteit (L1.4); het adres dat een peer van de ander moet kennen (L2.1); een naam omzetten in een adres met een resolver (L2.2); de eigenschap beschikbaarheid en de bedreiging overbelasting (E2.1); dictionary (D1.16, alleen opdracht 6) |
 
-**Waar deze les op voortbouwt.** Client en server kent de klas uit E1.8. Noem steeds in één zin wat L1 en L2 erbij gaven: de resolver uit L2.2 is server voor je telefoon en client voor de wortelserver (een rol hoort bij een gesprek), de 20 verzoeken bij de server zijn de volle rij van L1.4, en een server is een programma dat op een poort wacht (L1.2). Niet in deze les: hoe peers elkaar vinden, welke kopie klopt (L3.2, vwo), loadbalancing en namen van aanbieders.
+**Waar deze les op voortbouwt.** Client en server kent de klas uit E1.8, de kernles over hoe een website op je scherm komt. Noem steeds in één zin wat L1 en L2 erbij gaven: de resolver uit L2.2 is server voor je telefoon en client voor de wortelserver (een rol hoort bij een gesprek), de 20 verzoeken bij de server zijn de volle rij van L1.4 (drukte op het netwerk), en een server is een programma dat op een poort wacht (L1.2). Niet in deze les: hoe peers elkaar vinden, welke kopie klopt (L3.2, vwo), loadbalancing en namen van aanbieders.
 
 ## Leerdoelen
 
@@ -38,7 +38,7 @@ De doelen komen op slide 7, na het spel met zes computers. De klas ontdekt eerst
 | 0:20 | Voordoen | 12 | Denkt hardop bij online schaken | Zegt de drie vragen mee |
 | 0:25 | Uitleg: de cloud, controle 4 | 13 tot 15 | Kopen of huren | Voorspelt, schrijft een letter op |
 | 0:30 | Begeleide inoefening, controle 5 | 16 | Doet rij a voor, b en c samen, d tot en met f alleen | Opdracht 1 |
-| 0:36 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Opdracht 2 en 3a |
+| 0:36 | Zelfstandig werken | 17 | Loopt rond, begint bij de twijfelaars | Opdracht 2 en 3a; klaar: 4 of 6 |
 | 0:46 | Afsluiting | 18, 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 5 minuten, en de klas voorspelt bij klik 2.
@@ -69,7 +69,7 @@ Minder dan 80% goed? Herhaal verzoek en antwoord uit E1.8 in één minuut. Vraag
 **Slide 4 tot en met 6, 8 minuten.** Zeg tot slide 7 niets over client, server of peer.
 
 1. **Slide 4, 3 minuten.** Teken zes blokjes op het bord met de foto's A tot en met D. Tweetallen tekenen waar ze de foto's bewaren en wie aan wie vraagt. Laat één tekening zien met alles bij één computer en één met een stuk bij iedereen.
-2. **Slide 5, 5 minuten.** De demo met de zes computers, in het venster dat de klas ziet. Bij "Alles op één computer" voorspelt de klas hoeveel computers foto's missen als de server uitvalt (5 van 5); de server krijgt 20 verzoeken, de volle rij van L1.4. Bij "Elk een stuk" zet je één computer uit: iedereen kan nog alles krijgen. Vraag dan welke twee computers samen een foto laten verdwijnen (1 en 4, 1 en 6, 2 en 5, 3 en 6).
+2. **Slide 5, 4 minuten.** De demo met de zes computers, in het venster dat de klas ziet. Bij "Alles op één computer" voorspelt de klas hoeveel computers foto's missen als de server uitvalt (5 van 5); de server krijgt 20 verzoeken, de volle rij van L1.4. Bij "Elk een stuk" zet je één computer uit: iedereen kan nog alles krijgen. Vraag dan welke twee computers samen een foto laten verdwijnen (1 en 4, 1 en 6, 2 en 5, 3 en 6).
 3. **Slide 6.** "Eén computer met alles is een zwakke schakel." Laat een leerling het voordeel van de andere indeling noemen, en een nadeel: je moet zoeken wie foto B heeft. Vraag op het wisbordje: "Een van de vijf computers die foto's vraagt, valt uit. Is die de zwakke schakel, ja of nee?" Goed: nee, de server is het (controle 1a).
 
 **Slide 13.** De demo met de servers: de klas let op de gele balk (te druk) en het aantal servers. Laat iemand uitleggen wat een huurder kan dat een koper niet kan.
@@ -78,11 +78,7 @@ Minder dan 80% goed? Herhaal verzoek en antwoord uit E1.8 in één minuut. Vraag
 
 **Slide 12, 5 minuten.** Online schaken met één server die alle partijen bijhoudt. Stel steeds dezelfde drie vragen, zodat de klas ze meezegt. Laat de klas vóór klik 2 voorspellen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wie bewaart de gegevens? De stand moet er nog zijn als ik mijn telefoon sluit. Dus staat hij bij de aanbieder, op een server." |
-| 2 | "Wie vraagt en wie antwoordt? Mijn app toont het bord en stuurt mijn zet: dat is de client. De server controleert of de zet mag; anders kon ik vals spelen." |
-| 3 | "Wat valt uit? Valt mijn telefoon uit, dan kan alleen ik niet verder. Valt de server uit, dan kan niemand nog spelen. De server is de zwakke schakel." |
+De zinnen per klik staan in de notities.
 
 Laat de drie vragen op het bord staan voor de begeleide inoefening.
 
@@ -117,7 +113,7 @@ Wat foute antwoorden betekenen:
 
 - Wat: opdracht 2 en 3a, voor havo en vwo.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
-- Hulp: eerst je buur, dan de docent.
+- Hulp: eerst een hint achteraan op het werkblad, dan je buur, dan de docent.
 - Klaar: opdracht 4, of opdracht 6 als je een computer hebt.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
@@ -128,7 +124,7 @@ Wat foute antwoorden betekenen:
 | 4a tot en met 4c | Een planning-app ontwerpen | thuis | thuis | 8 |
 | 4d | Twee kopieën die verschillen | niet | thuis | 4 |
 | 5 | De drie niveaus van de cloud | niet | extra | 8 |
-| 6 | Python: welke foto's gaan verloren | extra | extra | 15, met computer |
+| 6 | Python: welke foto's gaan verloren, en drie kopieën (6g) | extra | extra | 15, met computer |
 
 Vraag bij opdracht 2 "Hoe controleer je dat?" en bij 3a en 4 "Wat is je volgende stap?". Geef geen cijfer. **Huiswerk:** havo 4a tot en met 4c (8 minuten); vwo 3b en 4a tot en met 4d (17 minuten).
 
@@ -138,8 +134,8 @@ Vraag bij opdracht 2 "Hoe controleer je dat?" en bij 3a en 4 "Wat is je volgende
 
 1. Noem één voordeel en één nadeel van de cloud. (doel 3)
 2. Elke foto staat op twee computers en één valt uit. Kan iedereen nog bij alle foto's? (doel 2; goed: ja)
-3. Is de mail van school client-server of peer-to-peer? Waarom? (doel 1; goed: client-server, de mail staat op de server)
-4. Wat snap je nog niet helemaal?
+3. Vrienden bewaren kopieën van elkaars bestanden op hun eigen laptops. Is dat client-server of peer-to-peer? Waarom? (doel 1; goed: peer-to-peer, iedereen bewaart en geeft)
+4. Wat snap je nog niet?
 
 Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één minuut van de demo op slide 5: zet één computer uit en laat de klas voorspellen.
 
@@ -167,7 +163,8 @@ Noteer na de les per vraag het percentage goed. Heeft minder dan 80% vraag 2 goe
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit op slide 16: het kader noemt de vormen al.
+- Onderaan het werkblad staan hints.
 - Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine.
 - Computers met Python voor opdracht 6; de code draait op elke Python 3.
 - Slide 5 en 10 zijn interactief: bedien ze in het venster dat de klas ziet. Slide 13 klik je gewoon door; terugklikken werkt.

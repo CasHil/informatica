@@ -1,16 +1,16 @@
-# Lesplan M2.8: Meer dingen tegelijk doen
+# Lesplan M2.8: Meer taken tegelijk op één processor
 
 Eén leerling is de processor en voert een kaart uit, met zijn ogen dicht zodra er slapen staat. De klas steekt af en toe een hand op. Hoeveel handen heeft hij gezien? Veel te weinig. Je vwo-leerlingen zoeken uit hoe je een lamp laat knipperen zonder een knop te missen. Ze geven elke taak een eigen klok en knippen een lange taak in stukjes.
 
 | | |
 | --- | --- |
 | **Code** | M2.8 |
-| **Domein** | M Physical computing, subdomein M2 Ontwikkeling |
+| **Domein** | M Physical computing, subdomein M2 Besturen |
 | **Eindtermen** | M2 (fysieke systemen en processen modelleren met het oog op realtime besturing en daarmee een systeem bouwen dat ze bewaakt en bestuurt) |
 | **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.7 Soepel regelen |
+| **Vorige les** | M2.7 Soepel regelen: een kamer op precies 20 graden |
 | **Volgende les** | geen: dit is de laatste les van keuzethema M |
 | **Voorkennis** | een lus met `sleep()` die niets ziet, reactietijd en `running_time() - laatste >= periode` voor één taak (M2.3), `is_pressed()` (M1.1), een toestand in code (M2.1, B3.1), `while` en spoortabellen (D1.7), `if` (D1.5), een functie aanroepen (D1.10) |
 
@@ -46,7 +46,7 @@ De doelen komen pas op slide 7, na het spel: de klas bedenkt eerst zelf "kijk st
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 8: 6 minuten, waarin de klas vanaf klik 7 meezegt.
 
-> **Loopt de les uit?** Sla slide 4 en de tweede ronde van het spel over; opdracht 3 en 5 worden huiswerk. Zonder computers lezen de leerlingen bij opdracht 2 de rapporten van de drie programma's (zie Materiaal) en de tijdlijnen op slide 5, 11 en 14. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Laat de tweede leerling op slide 4 weg; de kaart lees je wel voor. Opdracht 3 en 5 worden huiswerk. Zonder computers lezen de leerlingen bij opdracht 2 de rapporten van de drie programma's (zie Materiaal) en de tijdlijnen op slide 5, 11 en 14. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -70,9 +70,9 @@ Daarna mondeling, met een naamstokje en drie seconden wachttijd: schrijf `n = 0`
 
 **Slide 3 en 4, 4 minuten.** Een leerling is de micro:bit en voert de kaart uit: lamp aan (hand omhoog), ogen dicht en tot twee tellen, lamp uit, ogen dicht en tellen, dan kijken of iemand een hand opsteekt. De klas is de knop en steekt op een eigen moment kort een hand op. Vraag na drie rondes de processor hoeveel handen hij zag en de klas hoeveel er waren.
 
-**Slide 5, 2 minuten.** De tijdlijn van `taken_1_slaap.py`. Laat eerst voorspellen welke van de drie drukken het programma ziet; klik 1 en 2 laten zien dat één druk 797 ms te laat komt, één gemist wordt en één 793 ms te laat komt. Een leerling legt uit waarom de tweede druk gemist wordt.
+**Slide 5, 3 minuten.** De tijdlijn van `taken_1_slaap.py`. Laat eerst voorspellen welke van de drie drukken het programma ziet; klik 1 en 2 laten zien dat één druk 797 ms te laat komt, één gemist wordt en één 793 ms te laat komt. Een leerling legt uit waarom de tweede druk gemist wordt.
 
-**Slide 6, 2 minuten.** "Hoe houd je knop en lamp tegelijk in de gaten?" Laat een paar leerlingen hardop zeggen wat de processor moet doen, en klik pas als iemand "op de klok kijken" zegt. Helpende vragen: "Wat moet de processor elke keer doen?" en "Hoe weet jij of de pauze bijna voorbij is?". Zeg erbij dat één processor snel wisselt; het lijkt alleen tegelijk.
+**Slide 6, 1 minuut.** "Hoe houd je knop en lamp tegelijk in de gaten?" Laat een paar leerlingen hardop zeggen wat de processor moet doen, en klik pas als iemand "op de klok kijken" zegt. Helpende vragen: "Wat moet de processor elke keer doen?" en "Hoe weet jij of de pauze bijna voorbij is?". Zeg erbij dat één processor snel wisselt; het lijkt alleen tegelijk.
 
 **Slide 11, 3 minuten.** De tijdlijn van `taken_2_klok.py`: de drukken worden gezien na 7, 5 en 3 ms. Laat een leerling het verschil met slide 5 uitleggen.
 
@@ -136,26 +136,26 @@ Wat de foute antwoorden zeggen:
 
 ## Zelfstandig werken
 
-**Slide 17, 10 minuten.** Begin pas als rij d bij ongeveer 80% goed is; anders eerst rij d en e klassikaal en 2 minuten korter zelfstandig werken. De slide toont de instructie:
+**Slide 17, 10 minuten.** De route kiest de leerling zo: had je moment 1 tot en met 4 goed? Doe de verdieping. Anders de basis. Begin pas als rij d bij ongeveer 80% goed is; anders eerst rij d en e klassikaal en 2 minuten korter zelfstandig werken. De slide toont de instructie:
 
 - Wat: basis doet 1f, 1g, 2 en 3a; verdieping doet 1f, 1g, 2 en begint aan 4.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
 - Hoe lang: 10 minuten, met de timer op de slide.
-- Hulp: eerst de buur, dan jij.
+- Hulp: eerst een hint achteraan het werkblad, dan de buur, dan jij.
 - Klaar: opdracht 6, of verder met 4 of 5.
 
 | Opdracht | Inhoud | Basis | Verdieping | Minuten |
 | --- | --- | --- | --- | --- |
 | 1f, 1g | Een ronde die te laat komt | in de les | in de les | 1 |
 | 2a tot en met 2c | Drie programma's draaien en de rapporten lezen | in de les | in de les | 6 (basis), 4 (verdieping) |
-| 2d tot en met 2f | Uitleggen wat de programma's verschilt, KNIPPER veranderen | in de les | huiswerk | 1 |
-| 3a | Een derde taak toevoegen: de drie stukjes code | in de les | huiswerk | 3 |
-| 3b tot en met 3d | Draaien en uitleggen | huiswerk | huiswerk | 5 |
+| 2d tot en met 2f | Uitleggen wat de programma's verschilt, KNIPPER veranderen | huiswerk | huiswerk | 4 |
+| 3a | Een derde taak toevoegen: de drie stukjes code | in de les | niet | 3 |
+| 3b tot en met 3d | Draaien en uitleggen | huiswerk | niet | 5 |
 | 4 (verdieping) | De trage sensor met een toestand | niet | 5 in de les, rest huiswerk | 15 |
 | 5 (verdieping) | De rondetijd en drift, op papier | niet | huiswerk | 8 |
 | 6 (extra) | De taken op de micro:bit | extra | extra | 15 |
 
-Huiswerk is voor basis ongeveer 10 minuten en voor verdieping ongeveer 25 minuten. Opdracht 2, 3 en 4 vragen een computer, opdracht 6 een micro:bit.
+Huiswerk is voor basis ongeveer 10 minuten en voor verdieping ongeveer 25 minuten. Opdracht 2, 3 en 4 vragen een computer, opdracht 6 een micro:bit. Wie thuis geen computer heeft, schrijft op wat hij verwacht en draait het later op school.
 
 Geef feedback op de aanpak, bijvoorbeeld "Hoe controleer je dat dit getal bij dit programma hoort?" of "Wat is je volgende stap?". Wie bij moment 1 of 2 twijfelde, werkt de eerste minuten met jou aan rij b en c van opdracht 1.
 
@@ -195,7 +195,7 @@ Havo slaat deze les over. Binnen vwo zijn er twee routes:
 ## Materiaal
 
 - De [dia's](slides.md). Slide 5, 11 en 14 hebben klikken; bedien ze in het venster dat de klas ziet.
-- Het [werkblad](werkblad.md), één per leerling.
+- Het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 17: het noemt de tijden van de knop.
 - De rapporten (7000 ms) van opdracht 2, voor als er geen computers zijn en om na te kijken:
 
     | | taken_1_slaap | taken_2_klok | taken_3_trage_sensor |
@@ -209,7 +209,7 @@ Havo slaat deze les over. Binnen vwo zijn er twee routes:
     Met `KNIPPER = 250` in `taken_2_klok.py` wisselt de lamp 27 keer, elke 250 ms, en de knop blijft op tijd (7, 5 en 3 ms).
 - Wisbordjes, stiften en briefjes voor het exit-ticket.
 - `materiaal/`: `sim_microbit.py` (gelijk aan die van M1.1; gebruik niet de oudere versie uit M2.3), `taken_wereld.py` met de lamp, de trage sensor, de pomp en de knop, en de programma's `taken_1_slaap.py` tot en met `taken_4_toestand.py`. Ze draaien met Python 3.11 of nieuwer, bijvoorbeeld in Thonny, met alles in dezelfde map; het rapport komt na 7 seconden. Alle getallen in de dia's en op het werkblad komen hieruit.
-- Let op: in de simulatie loopt de klok alleen bij `sleep()`, dus een lus zonder `sleep` blijft hangen.
+- Let op: in de simulatie blijft een lus zonder `sleep` hangen als hij geen knop, sensor of display gebruikt.
 - Een micro:bit, alleen voor opdracht 6. De programma's proberen eerst `from microbit import *`; linksboven knippert de lamp, rechtsonder gaat een lampje aan bij knop A. Ze zijn niet op een echt bordje getest.
 - Een echte temperatuursensor kan 750 ms nodig hebben: de DS18B20 doet er bij de hoogste resolutie ongeveer zo lang over. In de simulatie is de sensor alleen een getal.
 - Leerlingen vragen soms naar interrupts, threads of `uasyncio`. Antwoord: dat is dezelfde gedachte, taken afwisselen, maar dan geregeld door het systeem in plaats van door je eigen lus.

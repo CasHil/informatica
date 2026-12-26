@@ -3,7 +3,7 @@
     "component": "Tikken",
     "slug": "onvoorspelbare-beloningen",
     "titel": "Onvoorspelbare beloningen",
-    "intro": "Dagster (A) en Verras (B) geven allebei 4 sterren in de eerste 12 tikken; elk bolletje is een tik en geel is een ster. Na tik 12 komt er geen ster meer, maar dat weet jij niet. Klik op **Volgende** voor de volgende tik en kijk onder elke rij hoeveel tikken je achter elkaar geen ster kreeg.",
+    "intro": "Bij welke app tik je het langst door? Dagster (A) en Verras (B) geven elk 4 sterren in 12 tikken. Klik op **Start** en daarna op **Volgende**: elke klik is een tik.",
     "begrippen": [
       {
         "term": "Beloning",
@@ -35,7 +35,7 @@
     "dia": 7,
     "slug": "de-haak-van-een-gewoonte",
     "titel": "De haak van een gewoonte",
-    "intro": "Veel apps bouwen een gewoonte met een lus van vier delen: prikkel, actie, beloning en investering. Drinkie is een app die je helpt genoeg water te drinken. Ga met **Volgende** door de vier delen; bij de laatste stap wijst de lus terug naar het begin.",
+    "intro": "Hoe maakt een app van iets een gewoonte? Drinkie helpt je genoeg water te drinken. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Prikkel",
@@ -83,7 +83,7 @@
     "dia": 11,
     "slug": "variabele-beloning-en-investering",
     "titel": "Variabele beloning en investering",
-    "intro": "Een variabele beloning valt elke keer anders uit, dus je blijft kijken. Fotoplek is een app om foto's te delen, met dezelfde lus van prikkel, actie, beloning en investering. Ga met **Volgende** door de delen en let op wat variabel is.",
+    "intro": "Waarom blijf je kijken in een foto-app? Fotoplek is een app om foto's te delen. Klik op **Start** en let op wat je niet vooraf weet.",
     "begrippen": [
       {
         "term": "Prikkel",
@@ -135,7 +135,7 @@
     "dia": 12,
     "slug": "de-haak-van-een-hardloop-app",
     "titel": "De haak van een hardloop-app",
-    "intro": "Een haak is een lus van vier delen die een gewoonte vormt. Looptijd is een app voor hardlopers die zelf vaker willen rennen; de eerste twee delen staan er al. Raad wat er bij een beloning en een investering hoort, en klik dan op **Volgende**.",
+    "intro": "Welke beloning en investering passen bij hardlopen? Looptijd is voor mensen die zelf vaker willen rennen. Raad de laatste twee delen en klik op **Start**.",
     "begrippen": [
       {
         "term": "Prikkel",

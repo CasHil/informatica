@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "programma-of-mens-herkennen",
     "titel": "Programma of mens herkennen",
-    "intro": "Een van de twee, P of Q, is een programma; de ander is een mens. Klik op **Volgende** en lees wat ze antwoorden. Bedenk steeds wie het programma is.",
+    "intro": "Wie is het programma: P of Q? De ander is een mens. Klik op **Start** en lees wat ze antwoorden.",
     "begrippen": [
       {
         "term": "Programma",
@@ -45,7 +45,7 @@
     "component": "NieuweSituatie",
     "slug": "omgaan-met-iets-nieuws",
     "titel": "Omgaan met iets nieuws",
-    "intro": "Vier systemen krijgen elk een situatie die ze nog nooit meemaakten. Bedenk eerst wat elk systeem doet. Klik dan op **Volgende**.",
+    "intro": "Welk systeem gaat echt goed om met iets nieuws? Je ziet vier systemen met elk een nieuwe situatie. Voorspel wat elk doet en klik op **Start**.",
     "begrippen": [
       {
         "term": "Intelligent gedrag",
@@ -83,7 +83,7 @@
     "component": "Onderzoek",
     "slug": "ai-herkennen-met-drie-vragen",
     "titel": "AI herkennen met drie vragen",
-    "intro": "Of iets AI is, beslis je met drie vragen. Hier loop je ze langs voor een app die foto's met een hond zoekt. Beantwoord elke vraag eerst zelf en klik dan op **Volgende**.",
+    "intro": "Is een app die hondenfoto's zoekt kunstmatige intelligentie? Je krijgt drie vragen over de app. Beantwoord ze eerst zelf en klik op **Start**.",
     "begrippen": [
       {
         "term": "AI",

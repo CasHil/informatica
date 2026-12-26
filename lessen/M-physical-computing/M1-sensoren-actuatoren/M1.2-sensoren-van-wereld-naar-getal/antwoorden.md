@@ -1,4 +1,4 @@
-# Antwoorden M1.2: Sensoren, van de wereld naar een getal
+# Antwoorden M1.2: Sensoren: meten met een computer
 
 ## Opdracht 1
 
@@ -7,6 +7,8 @@
 Ziet een leerling met de hand erop een getal boven de 150, dan dekt de hand de lampjes niet af. Hand erop en opnieuw meten.
 
 **b.** (T1) Eigen antwoord: een drempel tussen de twee getallen. Een drempel dicht bij het donkere getal gaat pas aan als het echt donker is; een drempel dicht bij het lichte getal gaat al aan bij een beetje schaduw. Beide zijn goed.
+
+**c.** (T1) Ja, als de drempel boven het donkere en onder het lichte getal ligt. Bij nee staat de drempel buiten die twee getallen of is het programma niet opnieuw gestart.
 
 In de simulatie met `DREMPEL = 100` (uitgevoerd): hartje bij 0 ms, leeg bij 8000 ms, hartje bij 13000 ms, leeg bij 14000 ms, hartje bij 18000 ms. Dat zijn precies de uren uit opdracht 2a.
 
@@ -105,8 +107,10 @@ Een echte sensor heeft zijn eigen verhouding. Die bepaal je met ijken (M1.4).
 
 **c.** (I) Een stap is het kleinste verschil dat de computer ziet. Is een stap 0,04 °C, dan kun je geen verschil van 0,00001 °C zien. De extra decimalen lijken nauwkeurig, maar zeggen niets. (De sensor zelf is ook niet zo nauwkeurig; daarover gaat M1.4.)
 
+**d.** (I) Nee. De sensor kan maar 64 verschillende waarden geven en er zijn 101 procenten. Er ontbreken er dus minstens 37. Zo komt 1 procent nooit voor: 0 geeft 0 en 1 geeft al 2.
+
 ## Exit-ticket
 
 1. (R, doel 1) 0 tot en met 1023. Veelgemaakte fouten: 0 tot 100 (de procentschaal), 0 tot 255 (de lichtsensor) of 0 tot 1024.
 2. (T1, doel 2) Aan, want 59 < 60 is waar. Veelgemaakte fout: uit, omdat de leerling denkt dat de lamp pas onder een lager getal aangaat; of "aan" zonder reden.
-3. (T1, doel 3) 100 procent: 1023 * 100 / 1023. Veelgemaakte fouten: 1023 (de waarde overgeschreven) of 10 (gedeeld door 100).
+3. (T1, doel 3) 33 procent: 341 * 100 / 1023 = 33,3. Veelgemaakte fouten: 341 (de waarde overgeschreven), 3 (gedeeld door 100) of 134 (gedeeld door 255).

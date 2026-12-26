@@ -1,4 +1,4 @@
-# Lesplan K4.3: Sneller dan één instructie tegelijk
+# Lesplan K4.3: Snellere processors: pijplijn en meer kernen
 
 Vier ladingen was, elk een uur in de machine, een uur drogen en een uur vouwen. Doe je dat na elkaar, dan ben je twaalf uur bezig. Het kan ook in zes. De klas vindt uit hoe, en ziet dat een processor hetzelfde doet met opdrachten. Je vwo-leerlingen rekenen uit wat dat oplevert, waarom een sprong tijd kost en waarom meer kernen niet altijd helpen.
 
@@ -10,8 +10,8 @@ Vier ladingen was, elk een uur in de machine, een uur drogen en een uur vouwen. 
 | **Niveau** | alleen vwo (havo slaat deze les over) |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | K3.3 Sprongen, lussen en het geheugen in machinetaal (vwo) |
-| **Volgende les** | geen (laatste vwo-les van thema K) |
+| **Vorige les** | K4.1 Waarom chips van telefoon tot supercomputer verschillen |
+| **Volgende les** | K4.2 Eindopdracht |
 | **Voorkennis** | ophalen, decoderen, uitvoeren en de programmateller (E1.3, [lesplan](../../../E-architectuur/E1-decompositie/E1.3-ophalen-en-uitvoeren/lesplan.md)); SPRING (500) en SPRING0 (1008) en de lus met 19 instructies voor 4 keer 2 (K3.3, [lesplan](../../K3-machinetaal/K3.3-sprongen-lussen-en-geheugen/lesplan.md)), op de machine van K3.1 (twintig cellen, instructies als getallen); het woord kern en dat een chip meer kernen kan hebben (K4.1, [lesplan](../K4.1-waarom-chips-verschillen/lesplan.md)); een `for`-lus met indexen voor het huiswerk (D1.8 en D1.13) |
 
 **Aansluiting.** Deze les gebruikt de machine van K3.1 tot en met K3.3 en het programma voor 4 keer 2 uit K3.3 (19 instructies). Het woord kern komt uit K4.1; slide 11 herhaalt het in één zin. K4.1 rekent bij `MAAL` met "TEL kost één klokslag": dat is het tempo van een volle pijplijn. Zeg dat bij slide 7. Het tijdmodel is eenvoudig: drie stappen van één klokslag, geen cache, geen klokfrequentie. Havo slaat deze les over.
@@ -67,7 +67,7 @@ Vraag daarna mondeling: "Het programma voor 4 keer 2 uit K3.3 voerde 19 instruct
 **Slides 3 tot 5, 7 minuten.** Zeg niet welke planning goed is.
 
 1. Slide 3: "Vier ladingen was. Elke lading wordt gewassen, gedroogd en opgevouwen. Elke stap duurt een uur."
-2. Slide 4: leg de regels uit. Eén wasmachine, één droger, één persoon die opvouwt; elk doet één lading tegelijk. Tweetallen maken werkblad opdracht 1a tot en met 1c.
+2. Slide 4: deel het werkblad uit en leg de regels uit. Eén wasmachine, één droger, één persoon die opvouwt; elk doet één lading tegelijk. Tweetallen maken opdracht 1a tot en met 1c.
 3. Loop rond. Vraag aan wie 12 uur heeft: "Wat doet de wasmachine in uur 2?" (Niets.)
 4. Slide 5: klik uur voor uur. In uur 3 zijn drie ladingen tegelijk bezig. Vraag: "Wat doet de wasmachine in uur 5?" (Niets, er is geen lading meer.) Een leerling zegt in eigen woorden wat er gebeurde.
 
@@ -90,16 +90,7 @@ Vraag daarna mondeling: "Het programma voor 4 keer 2 uit K3.3 voerde 19 instruct
 
 **Slide 9, 6 minuten.** Het stukje programma: cel 0 `LAAD 13`, cel 1 `SPRING 4`, cel 2 `AFTREK 14`, cel 3 `BEWAAR 13`, cel 4 `TEL 15`, cel 5 `BEWAAR 12`, cel 6 `STOP`. De machine voert cel 0, 1, 4, 5 en 6 uit. Eén klik per klokslag, 9 klikken. Vraag bij elke klik: "Welke cel haalt hij nu op, en weet hij al wat er gebeurt?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Klokslag 1: cel 0 wordt opgehaald. De teller wordt 1." |
-| 2 | "Klokslag 2: cel 0 wordt gedecodeerd. Tegelijk haalt hij cel 1 op: `SPRING 4`." |
-| 3 | "Klokslag 3: `SPRING 4` wordt gedecodeerd, maar nog niet uitgevoerd. De teller staat op 2, dus hij haalt cel 2 op. Hij gaat ervan uit dat er geen sprong komt." |
-| 4 | "Klokslag 4: `SPRING 4` wordt uitgevoerd en de teller wordt 4. Maar cel 2 wordt al gedecodeerd en cel 3 is al opgehaald. Die zijn fout en moeten weg: de twee instructies met gele vakjes." |
-| 5 | "Klokslag 5: nu pas haalt hij cel 4 op. Zonder sprong was dat in klokslag 3 gebeurd. We zijn twee klokslagen kwijt." |
-| 6 tot 9 | "Daarna loopt de pijplijn weer vol: TEL, BEWAAR, STOP. Klaar in klokslag 9. Vijf instructies, plus twee om te vullen, plus twee voor de sprong." |
-
-Laat de klas bij klik 3 en 4 voorspellen welke cel de machine ophaalt. Laat na klik 5 een leerling uitleggen waarom cel 2 en 3 weg moeten. Haakt iemand af, doe dan klik 3 en 4 opnieuw.
+De zinnen per klik staan in de notities.
 
 Zet daarna op het bord: **klokslagen = instructies + 2 + 2 × genomen sprongen**. Zeg erbij:
 
@@ -136,7 +127,7 @@ Wat een fout antwoord betekent:
 
 **Slide 15, 12 minuten.** Begin pas als controle 3 en 4 goed gingen. Anders maak je eerst opdracht 2 samen af en kort je in tot opdracht 3. In de les is geen computer nodig.
 
-De route staat op de slide: basis maakt opdracht 3 en 4, verdieping opdracht 3, 4d, 4e en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 6.
+Basis maakt opdracht 3 en 4, verdieping opdracht 3, 4d, 4e en 5. Leerlingen kiezen zelf; wie bij de wisbordjes twijfelde, neemt basis. De eerste twee minuten werkt iedereen alleen, daarna eerst de buur, dan jij. Wie klaar is, begint aan opdracht 6 en daarna 7.
 
 | Opdracht | Soort | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- | --- |
@@ -146,8 +137,9 @@ De route staat op de slide: basis maakt opdracht 3 en 4, verdieping opdracht 3, 
 | 4 | vastzetting | Vijf taken over één, twee en honderd kernen | in de les (5 min) | alleen 4d en 4e (2 min) |
 | 5 | verdieping | Een processor die gokt | huiswerk, extra | in de les (5 min), rest huiswerk |
 | 6 | synthese | Python: klokslagen uit een lijst van cellen | huiswerk | huiswerk |
+| 7 | synthese | Hoeveel keer sneller kan deze lus worden? | extra | extra |
 
-Huiswerk: opdracht 6 (computer met Python, ongeveer 15 minuten). Basis maakt ook opdracht 5 (hoogstens 10 minuten), verdieping maakt opdracht 5 af. Opdracht 6 gebruikt een `for`-lus met indexen (D1.8 en D1.13); het begin van de functie staat op het werkblad.
+Huiswerk: opdracht 6 (computer met Python, ongeveer 15 minuten). Basis maakt ook opdracht 5 (hoogstens 10 minuten), verdieping maakt opdracht 5 af. Opdracht 6 gebruikt een `for`-lus met indexen (D1.8 en D1.13); het begin van de functie staat op het werkblad. Zonder computer thuis: 6a op papier, de rest op een schoolcomputer.
 
 Wie bij controle 3 of 4 fout had, maakt de eerste minuten met jou opdracht 3. Vraag tijdens het rondlopen: "Welke cel haalt hij nu op?" (opdracht 3), "Waar wacht deze taak op?" (opdracht 4) of "Hoe controleer je dat?" (opdracht 5).
 
@@ -162,14 +154,14 @@ Wie bij controle 3 of 4 fout had, maakt de eerste minuten met jou opdracht 3. Vr
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Wie bij vraag 2 "de sprong is langzaam" schrijft, heeft de pijplijn niet gezien. Heeft minder dan 80% vraag 2 goed, begin de volgende les met controle 2 en klik slide 9 nog eens door. Is vraag 1 of 3 onder de 80%, doe dan de som van controle 1 of 3 nog eens op het bord.
 
-**Slide 17, 1 minuut.** Slotvraag: "Waarom gebruiken een telefoon en een supercomputer dezelfde trucs, maar met andere aantallen kernen?" Dit is geen controle; het sluit thema K af met een verwijzing naar K4.1.
+**Slide 17, 1 minuut.** Slotvraag: "Waarom gebruiken een telefoon en een supercomputer dezelfde trucs, maar met andere aantallen kernen?" Dit is geen controle; het blikt terug op K4.1. Daarna volgt de eindopdracht K4.2.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** slaat deze les over. K4.1 en de eindopdracht K4.2 dekken de eindterm K4.
 - **Vwo, basis:** klokslagen uitrekenen met de formule (opdracht 2), het tijdschema tekenen (3) en tijdvakken tellen (4).
 - **Vwo, verdieping:** een processor die gokt, en waarom die gok bij lussen bijna altijd klopt (opdracht 5). Daarna de Python-opdracht (6).
-- **Sneller klaar:** opdracht 6a op papier: maak de functie af.
+- **Sneller klaar:** opdracht 6a op papier: maak de functie af. Daarna opdracht 7.
 - **Meer steun nodig:** opdracht 3 met een deel van het tijdschema al ingevuld, of opdracht 4 met alleen één kern.
 
 ## Misconcepties
@@ -184,7 +176,7 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 4, dubbelgevouwen: dan is alleen opdracht 1 te zien.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 6 (thuis).
 - Slide 4, 5, 7, 9 en 11 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

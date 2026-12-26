@@ -41,9 +41,9 @@ function uitlegBij(a: number, b: number) {
 
 const tekst = computed(() => {
   const s = stap.value
-  if (s === 0) return 'OR en XOR lijken op elkaar. Beide geven 1 als er een 1 binnenkomt, en bij 0 en 0 geven ze allebei 0. Kijk goed naar de vier rijen van beide tabellen.'
+  if (s === 0) return 'OR en XOR lijken op elkaar. Komt er één 1 binnen, dan geven ze allebei 1. Bij 0 en 0 geven ze allebei 0. Kijk goed naar de vier rijen van beide tabellen.'
   if (s === 1) return 'Het verschil zit in de laatste rij. Bij 1 en 1 geeft OR een 1, maar XOR een 0. XOR betekent "het een of het ander, maar niet allebei": 1 als de ingangen verschillen.'
-  if (s === 2) return 'XOR is te bouwen met poorten die je al kent. De OR vindt "minstens één 1". De AND met NOT erachter (een NAND) is alleen 0 bij 1 en 1. De laatste AND laat alleen een 1 door als beide kloppen.'
+  if (s === 2) return 'XOR is te bouwen met poorten die je al kent. De OR vindt "minstens één 1". De AND met NOT erachter is alleen 0 bij 1 en 1. De laatste AND geeft alleen een 1 als hij twee keer 1 krijgt.'
   if (s <= 6 && w.value) {
     return uitlegBij(w.value.a, w.value.b)
   }

@@ -1,4 +1,4 @@
-# Antwoorden J1.1: Meer dan één manier van denken
+# Antwoorden J1.1: Programmeerparadigma's: verschillende manieren van programmeren
 
 Alle code is uitgevoerd met Python 3.13; de uitkomsten kloppen ook met 3.11.
 
@@ -8,9 +8,9 @@ Alle code is uitgevoerd met Python 3.13; de uitkomsten kloppen ook met 3.11.
 | --- | --- | --- |
 | a (T1) | W | Je zegt dat je het totaal wilt; `sum` bedenkt hoe |
 | b (T1) | H | Jij schrijft de lus en laat het vakje `totaal` stap voor stap groeien |
-| c (T1) | W | Je zegt dat je een gesorteerde rij wilt, niet hoe je sorteert |
+| c (T1) | W | Je vraagt of Sam erin staat; Python bedenkt hoe je zoekt |
 | d (T1) | H | Een teller verandert in elke ronde: de toestand verandert in stappen |
-| e (T1) | W | Je telt niet zelf |
+| e (T1) | W | Je telt de letters niet zelf |
 | f (T2) | W | Je zegt welk gemiddelde je wilt; de spreadsheet bedenkt hoe |
 
 Veelgemaakte fout: a en c als H aanmerken omdat er een `=` staat. De toekenning bewaart alleen het antwoord. De vraag is wie de stappen bedenkt. Hoe en wat is een glijdende schaal: een regel kan beide laten zien.
@@ -70,6 +70,8 @@ print(zoek_kleinste(cijfers))   # 5
 **a.** (T2) Niemand op die regel: de functie weet het. Jij zegt wat je wilt (`zoek_kleinste(cijfers)`).
 
 **b.** (I) Een functie verbergt een hoe achter een naam. Wie hem aanroept, zegt wat. Zo is `min` zelf ook gemaakt.
+
+**c.** (I) Voor wie de functie schrijft, is ze hoe. Voor wie haar aanroept, is ze wat. Een programma zonder hoe kan niet: ergens heeft iemand de stappen bedacht, al is het in Python zelf.
 
 ## Exit-ticket
 

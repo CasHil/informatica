@@ -1,6 +1,8 @@
-# Werkblad K2.3: Onthouden met poorten
+# Werkblad K2.3: De flipflop: hoe een chip één bit onthoudt
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je ziet hoe een chip met poorten een 0 of 1 bewaart.
 
 > **De flipflop.** Twee NOR-poorten. Een NOR geeft alleen 1 als beide ingangen 0 zijn. De bovenste poort krijgt `R` en `niet Q` en geeft `Q`. De onderste krijgt `S` en `Q` en geeft `niet Q`.
 >
@@ -53,9 +55,13 @@ S en R zijn allebei 0. Er zijn dan twee mogelijke standen, X en Y.
 | X | 1 | 0 | | | | | | |
 | Y | 0 | 1 | | | | | | |
 
-**b.** Klopt stand X? En stand Y?
+Schrijf bij "= Q?" en "= niet Q?" ja of nee. Een stand klopt als er twee keer ja staat.
 
-**c.** Waarvan hangt het af in welke stand de flipflop staat?
+**b.** Schrijf op of stand X klopt, en of stand Y klopt: ........
+
+**c.** Schrijf op waarvan het afhangt in welke stand de flipflop staat.
+
+....................................................
 
 ## Opdracht 3: een byte in acht flipflops
 
@@ -67,7 +73,7 @@ De gewichten van links naar rechts zijn 128, 64, 32, 16, 8, 4, 2 en 1.
 
 **c.** Welk getal bewaren acht flipflops met 10010010? ................
 
-**d.** (vwo) Hoeveel verschillende getallen kunnen 10 flipflops bewaren? En 16?
+**d.** (vwo) Schrijf op hoeveel verschillende getallen 10 flipflops kunnen bewaren, en 16 flipflops: ........ en ........
 
 ## Opdracht 4: hoeveel flipflops minstens? (havo)
 
@@ -84,7 +90,7 @@ Vul de tabel in.
 
 Reken tik voor tik. In elke tik werken beide poorten tegelijk bij, met de waarden van de vorige tik. Begin met Q = 0 en niet Q = 1.
 
-**a.** Zet S = 1 en R = 1. Wat zijn Q en niet Q na één tik?
+**a.** Zet S = 1 en R = 1. Schrijf op wat Q en niet Q na één tik zijn: Q = ...... niet Q = ......
 
 **b.** Zet nu S en R tegelijk op 0. Vul de tabel in.
 
@@ -95,9 +101,11 @@ Reken tik voor tik. In elke tik werken beide poorten tegelijk bij, met de waarde
 | 3 | | |
 | 4 | | |
 
-**c.** Wat zie je in de tabel?
+**c.** Schrijf op wat je in de tabel ziet: ........................
 
-**d.** In een echte chip zijn twee poorten nooit precies even snel. Waarom kun je dan niet voorspellen of Q 0 of 1 wordt?
+**d.** In een echte chip zijn twee poorten nooit precies even snel. Leg uit waarom je dan niet kunt voorspellen of Q 0 of 1 wordt.
+
+....................................................
 
 ## Opdracht 6: één schrijflijn (vwo)
 
@@ -115,16 +123,43 @@ Je wilt één bit `D` (0 of 1) bewaren op het moment dat `E` (schrijven) 1 is. D
 | 1 | 0 | | | |
 | 1 | 1 | | | |
 
-**b.** Wat doet de flipflop als E = 0? En als E = 1?
+**b.** Schrijf op wat de flipflop doet als E = 0, en als E = 1.
+
+....................................................
 
 **c.** Leg uit waarom S = 1 en R = 1 nu nooit meer samen voorkomen.
+
+....................................................
 
 ## Opdracht 7: een heel geheugen (extra)
 
 Een flipflop bewaart één bit.
 
-**a.** Hoeveel flipflops heb je nodig voor 1000 bytes?
+**a.** Schrijf op hoeveel flipflops je nodig hebt voor 1000 bytes: ........
 
-**b.** Een telefoon heeft ongeveer 4 gigabyte werkgeheugen: 4 000 000 000 bytes. Hoeveel bits is dat?
+**b.** Een telefoon heeft ongeveer 4 gigabyte werkgeheugen: 4 000 000 000 bytes. Schrijf op hoeveel bits dat is: ........
 
 **c.** Waarom bouw je dat werkgeheugen niet uit flipflops van twee poorten, denk je?
+
+....................................................
+
+**d.** Zet drie NOT-poorten in een kring: elke uitgang gaat naar de volgende ingang. Bestaat er een stand waarin niets meer verandert? Leg uit. Wat gebeurt er met twee NOT-poorten in een kring?
+
+....................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk bij elke stap welk commando het is. Gebruik de tabel bovenaan.
+- **Opdracht 1, hint 2.** Bij 0 en 0 kijk je naar de Q van de stap erboven.
+- **Opdracht 2, hint 1.** Een NOR geeft alleen 1 bij twee nullen.
+- **Opdracht 2, hint 2.** Stand X: de bovenste NOR krijgt R = 0 en niet Q = 0. Wat geeft hij?
+- **Opdracht 3, hint 1.** Begin met het grootste gewicht dat in het getal past.
+- **Opdracht 3, hint 2.** 100: past 64? Dan blijft er 36 over.
+- **Opdracht 4, hint 1.** Wat is het grootste getal met vier flipflops?
+- **Opdracht 5, hint 1.** Reken elke poort met de waarden van de vorige regel.
+- **Opdracht 5, hint 2.** In tik 1 zijn alle ingangen van beide NOR-poorten 0.
+- **Opdracht 6, hint 1.** Vul eerst `S` in. Wanneer is een AND 1?
+- **Opdracht 7, hint 1.** Hoeveel bits zitten er in één byte?
+- **Opdracht 7, hint 2.** Bij d: kies een waarde voor de eerste uitgang en reken de kring helemaal rond.

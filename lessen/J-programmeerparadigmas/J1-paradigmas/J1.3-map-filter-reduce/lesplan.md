@@ -1,4 +1,4 @@
-# Lesplan J1.3: Functies als waarde, map, filter en reduce
+# Lesplan J1.3: Functies doorgeven: map, filter en reduce
 
 Drie functies die bijna hetzelfde zijn: alleen de rekenstap verschilt. Kun je daar één functie van maken? Tweetallen puzzelen tot ze zien dat je de rekenstap zelf kunt meegeven. Een functie is dus ook gewoon een waarde. Met dat idee lossen de leerlingen opdrachten over lijsten op met `map` en `filter`, vaak in één regel, en voorspellen ze wat `reduce` doet.
 
@@ -10,7 +10,7 @@ Drie functies die bijna hetzelfde zijn: alleen de rekenstap verschilt. Kun je da
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | J1.2 Functioneel: functies zonder bijwerkingen |
+| **Vorige les** | J1.2 Functioneel programmeren: functies zonder bijwerkingen |
 | **Volgende les** | J1.4 Recursie in plaats van lussen |
 | **Voorkennis** | functies met parameters en `return` (D1.11); een nieuwe lijst opbouwen met een lus en `append`, `for` over een lijst (D1.13, D1.14); zuivere functies en bijwerkingen (J1.2); hoe en wat, imperatief en declaratief (J1.1) |
 
@@ -78,39 +78,23 @@ Vraag daarna: "Verandert deze functie de lijst van de aanroeper?" Nee, hij is zu
 
 **Slide 10, 4 minuten.** Map: de band met `[3, 5, 2, 7]` en de functie `dubbel`, één klik per element.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "3 gaat door `dubbel`: `dubbel(3)` is 6. Die 6 komt onderaan." |
-| 2 | "5 gaat door `dubbel`: 10." |
-| 3 | "2 wordt 4." |
-| 4 | "7 wordt 14. Elk element gaat door dezelfde functie. Er komen er evenveel uit als erin gingen, in dezelfde volgorde." |
+De zinnen per klik staan in de notities.
 
 Zeg daarna: "Dit is jullie `pas_toe`. Python heeft het al: `map`." Laat `list(map(dubbel, punten))` zien en zeg: "`list` maakt er een gewone lijst van; dat schrijven we er steeds omheen."
 
 **Slide 11, 3 minuten.** Filter: de band met `[4, 7, 10, 3, 6]` en de functie `even`. Laat bij elk element voorspellen of het erdoor komt.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "4: `even(4)` is True. Mag erdoor." |
-| 2 | "7: False. Valt af." |
-| 3 | "10: True, door." |
-| 4 | "3: False, af." |
-| 5 | "6: True. Er komen er drie uit: 4, 10 en 6. Minder dan erin gingen, in dezelfde volgorde." |
+De zinnen per klik staan in de notities.
 
 **Slide 13, 4 minuten.** Reduce: de band met `[3, 5, 2, 4]`, de functie `plus` en beginwaarde 0.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De stand begint op 0. `plus(0, 3)` is 3: de nieuwe stand." |
-| 2 | "`plus(3, 5)` is 8." |
-| 3 | "`plus(8, 2)` is 10." |
-| 4 | "`plus(10, 4)` is 14. Er blijft één waarde over: de stand." |
+De zinnen per klik staan in de notities.
 
 Laat de klas daarna zeggen wat er gebeurt met `maal` en beginwaarde 1. Kan de klas niet zeggen wat er onderaan komt, zet de klik dan terug en laat een leerling het element zelf door de functie halen.
 
 ## Begeleide inoefening en controle van begrip
 
-**Slide 15, 4 minuten.** Ik doe: `list(map(len, namen))` met `namen = ["Sam", "Noor", "Yara"]` geeft `[3, 4, 4]`; ook `len` kun je doorgeven. Wij doen: moment 4, de regel samen opbouwen. Help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet: werkblad opdracht 1.
+**Slide 15, 4 minuten.** Ik doe: `list(map(len, namen))` met `namen = ["Sam", "Noor", "Yara"]` geeft `[3, 4, 4]`; ook `len` kun je doorgeven. Wij doen: moment 4, de regel samen opbouwen. Help met een vraag, niet met het antwoord: "Wat weet je nu al?" Jij doet: iedereen schrijft die regel op papier.
 
 Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamstokje.
 
@@ -141,8 +125,8 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
-| 1 | vastzetting | Zes regels: de uitvoer voorspellen, daarna controleren in Python | in de les | in de les |
-| 2a, 2b | vastzetting | Een regel aanpassen tot de voldoendes, en cijfers ophogen | in de les | in de les |
+| 1 | vastzetting | Zes regels: de uitvoer voorspellen; regel c en d in de les controleren in Python, de rest thuis | in de les, rest thuis | in de les, rest thuis |
+| 2a, 2b | vastzetting | Zelf `onvoldoende` schrijven en de onvoldoendes uitkiezen, en cijfers ophogen | in de les | in de les |
 | 2c | verdieping | Totaal met `reduce` | huiswerk | in de les |
 | 2d | synthese | Filter, map en reduce samen | huiswerk | huiswerk |
 | 3 | verdieping | Sinaasappelpers, zeef en weegschaal | huiswerk | niet |
@@ -150,7 +134,7 @@ Iedereen antwoordt tegelijk. Wacht drie seconden en kies de beurt met een naamst
 | 5 | verdieping | Een lus tegenover `map` en `filter` | niet | huiswerk |
 | 6 | synthese | Een eigen `mijn_filter` schrijven | extra | extra |
 
-Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 20 minuten (laat opdracht 5 weg als het te veel is). Begin bij wie fout zat bij moment 3 of 4 en werk samen aan opdracht 1. Vraag bij opdracht 2: "Hoe weet je dat je regel de goede lijst geeft?"
+Huiswerk: havo ongeveer 20 minuten, vwo ongeveer 25 minuten (laat opdracht 5 weg als het te veel is). Begin bij wie fout zat bij moment 3 of 4 en werk samen aan opdracht 1. Vraag bij opdracht 2: "Hoe weet je dat je regel de goede lijst geeft?"
 
 ## Afsluiting (exit-ticket)
 
@@ -158,7 +142,7 @@ Huiswerk: havo ongeveer 15 minuten, vwo ongeveer 20 minuten (laat opdracht 5 weg
 
 1. Wat is het verschil tussen `dubbel` en `dubbel(5)`? (doel 1)
 2. Wat geven `list(map(dubbel, [1, 2, 3]))` en `list(filter(even, [1, 2, 3, 4]))`? (doel 2; goed: `[2, 4, 6]` en `[2, 4]`)
-3. Schrijf één regel die van `cijfers` alleen de voldoendes geeft. (doel 3; goed: `list(filter(voldoende, cijfers))`)
+3. Met `def kort(naam): return len(naam) <= 3` op de slide: schrijf één regel die alleen de korte namen uit `namen` geeft. (doel 3; goed: `list(filter(kort, namen))`)
 4. Wat snap je nog niet helemaal?
 
 Is minder dan 80% goed bij vraag 1, begin J1.4 dan met `dubbel` tegenover `dubbel(5)` op het bord. Is minder dan 80% goed bij vraag 2 of 3, begin dan met één extra regel `map` of `filter`.
@@ -170,7 +154,7 @@ Is minder dan 80% goed bij vraag 1, begin J1.4 dan met `dubbel` tegenover `dubbe
 - **Havo:** `map`, `filter` en `reduce` met eigen `def`-functies (opdracht 1 en 2). Geen `lambda`.
 - **Vwo:** ook `lambda` als korte schrijfwijze (opdracht 4) en de vergelijking van een lus met `map` en `filter` (opdracht 5).
 - **Extra (beide):** opdracht 6, een eigen `mijn_filter`.
-- **Meer steun:** neem bij opdracht 2 het voorbeeld van slide 5 over.
+- **Meer steun:** neem bij opdracht 2 het voorbeeld van slide 12 over.
 
 ## Misconcepties
 
@@ -186,9 +170,9 @@ Is minder dan 80% goed bij vraag 1, begin J1.4 dan met `dubbel` tegenover `dubbe
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit bij slide 16: het kader verklapt de ontdekking.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python 3.11 of nieuwer, bijvoorbeeld met Thonny, voor opdracht 1 en 2.
+- Computers met Python 3.11 of nieuwer, bijvoorbeeld met Thonny, voor opdracht 1 en 2. Wie thuis geen computer heeft, schrijft de regels op papier.
 - `reduce` staat in `functools`: `from functools import reduce`.
 - Foutmeldingen voor het gesprek (niet op de slides): `TypeError: 'int' object is not callable` als je `dubbel(2)` doorgeeft, en `TypeError: dubbel() missing 1 required positional argument: 'x'` bij `dubbel()`.
 - Slide 10, 11 en 13 zijn interactief en werken met klikken. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

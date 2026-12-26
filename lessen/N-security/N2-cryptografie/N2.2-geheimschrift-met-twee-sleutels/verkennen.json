@@ -3,7 +3,7 @@
     "component": "SleutelNet",
     "slug": "aantal-sleutels",
     "titel": "Sleutels voor veel mensen",
-    "intro": "Hier staan mensen in een cirkel, met een lijn voor elke gedeelde sleutel tussen twee mensen; rechts staat hoeveel sleutels dat zijn. Klik op **Volgende** voor steeds meer mensen. Aan het eind zie je een andere aanpak: één sleutelpaar per persoon.",
+    "intro": "Hoe snel loopt het aantal sleutels op? Elke lijn is een sleutel tussen twee mensen. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: bij 4 mensen, zijn dat 6 of 7 sleutels? Klik daarna naar 4 mensen.",
@@ -47,7 +47,7 @@
     "component": "Valdeur",
     "slug": "heen-makkelijk-terug-moeilijk",
     "titel": "Heen makkelijk, terug moeilijk",
-    "intro": "Stel je een lijst van namen met een kluisnummer voor, gesorteerd op naam. Rechts staat hoeveel stappen je hoogstens nodig hebt, bij 40 namen en bij een miljoen namen. Klik op **Volgende** en vergelijk de twee zoekrichtingen.",
+    "intro": "Is terugzoeken net zo makkelijk als zoeken? Je hebt een lijst met namen en kluisnummers, op naam. Klik op **Start** en vergelijk.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: hoeveel stappen heb je hoogstens nodig om bij een naam het nummer te vinden, bij 40 namen en bij een miljoen?",
@@ -90,7 +90,7 @@
     "component": "Hybride",
     "slug": "sleutelpaar-en-gedeelde-sleutel",
     "titel": "Hybride versleutelen",
-    "intro": "Een sleutelpaar is veilig voor mensen die elkaar niet kennen, maar traag; een gedeelde sleutel is snel, maar moet eerst veilig worden afgesproken. In dit voorbeeld is een bestand 1000 stukjes groot en kost een sleutelpaar per stukje 100 keer zoveel rekenwerk. Klik op **Volgende** voor de drie aanpakken.",
+    "intro": "Hoe verstuur je een groot bestand veilig en toch snel? Het bestand telt 1000 stukjes; een sleutelpaar rekent 100 keer zoveel. Klik op **Start**.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: wat kies je, alles met het sleutelpaar of alles met een gedeelde sleutel? Klik daarna.",

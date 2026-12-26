@@ -24,6 +24,9 @@ const zichtbaar = (nr: number) => n.value >= nr
 <template>
   <div class="bn">
     <div class="bn-kaart">
+      <svg class="bn-draden" width="560" height="290" aria-hidden="true">
+        <path d="M100 75H140M240 75H290M190 110V185M50 110V280H470V265" />
+      </svg>
       <div class="bn-doos bn-internet"><strong>Internet</strong></div>
       <div class="bn-doos bn-router"><strong>Router</strong></div>
       <div class="bn-doos bn-server">
@@ -50,6 +53,7 @@ const zichtbaar = (nr: number) => n.value >= nr
 <style>
 .bn { display: grid; grid-template-columns: 560px 1fr; gap: 26px; margin-top: 4px; }
 .bn-kaart { position: relative; height: 290px; }
+.bn-draden { position: absolute; left: 0; top: 0; fill: none; stroke: var(--c-moss); stroke-width: 3; }
 .bn-doos {
   position: absolute; border-radius: 8px; background: var(--c-cream);
   box-shadow: inset 0 0 0 3px var(--c-forest); padding: 8px 10px; font-size: 19px;
@@ -69,15 +73,16 @@ const zichtbaar = (nr: number) => n.value >= nr
 }
 .bn-merk.is-zicht { opacity: 1; transform: scale(1); }
 .slidev-layout ol.bn-lijst { list-style: none; padding: 0; margin: 0; }
-.slidev-layout ol.bn-lijst > li { font-size: 20px; margin: 0 0 8px; padding: 4px 10px; border-radius: 6px; opacity: 0; line-height: 1.2; }
+.slidev-layout ol.bn-lijst > li { font-size: 20px; margin: 0 0 8px; padding: 4px 10px 4px 36px; border-radius: 6px; opacity: 0; line-height: 1.2; }
 .slidev-layout ol.bn-lijst > li.is-zicht { opacity: 1; }
 .slidev-layout ol.bn-lijst > li.is-nu { background: var(--c-sage); }
-.slidev-layout ol.bn-lijst > li strong { display: inline-block; width: 26px; color: var(--c-forest); }
-.slidev-layout ol.bn-lijst > li span { display: block; font-size: 16px; color: var(--c-forest); margin-left: 26px; }
+.slidev-layout ol.bn-lijst > li strong { display: inline-block; width: 26px; margin-left: -26px; color: var(--c-forest); }
+.slidev-layout ol.bn-lijst > li span { display: block; font-size: 16px; color: var(--c-forest); }
 @media (prefers-reduced-motion: reduce) { .bn-merk { transition: none; } }
 @container dia (max-width: 700px) {
   .bn { grid-template-columns: 1fr; gap: 12px; }
   .bn-kaart { height: 310px; }
+  .bn-draden { display: none; }
   .bn-doos span { font-size: 16px; }
   .bn-internet { left: 0; top: 40px; width: 92px; height: 70px; }
   .bn-router { left: 110px; top: 40px; width: 92px; height: 70px; }

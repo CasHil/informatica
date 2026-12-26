@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K2.4 Van optelsom tot rekeneenheid"
+title: "K2.4 De rekeneenheid: hoe een processor rekent"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K2 Digitale schakelingen.
 layout: cover
 ---
 
-# Van optelsom tot rekeneenheid
+# De rekeneenheid
 
 Hoe rekent een processor?
 
 <!--
-Les K2.4. Vorige les: onthouden met poorten, de flipflop (K2.3). Volgende les in het thema: K3.1 de instructieset.
-Klaarleggen: wisbordjes en stiften, werkblad K2.4 (één per leerling), exit-tickets.
+Les K2.4. Vorige les: de flipflop, hoe een chip één bit onthoudt (K2.3). Volgende les in het thema: K3.1 de instructieset.
+Klaarleggen: wisbordjes en stiften, werkblad K2.4 (één per leerling), briefjes voor het exit-ticket. Het werkblad deel ik pas uit bij slide 15.
 -->
 
 ---
@@ -21,8 +21,6 @@ clicks: 1
 ---
 
 # Wat is -3 in vier bits?
-
-Ophalen van negatieve getallen in binair. Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['1100', '1101', '1011', '0011']" :goed="1" />
 
@@ -39,7 +37,7 @@ layout: statement
 
 # Je hebt alleen een opteller. Hoe trek je af?
 
-Je mag ook bits omdraaien en 1 bijtellen. Reken 0101 min 0011.
+Je mag ook bits omdraaien en 1 bijtellen. Reken 0101 min 0011 in tweetallen.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). In tweetallen, 3 minuten, schrijven ze hun aanpak op papier. Ik loop rond en zeg niets over de oplossing.
@@ -87,30 +85,30 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Optellen: vier bits met vier optellers
-- Uitrekenen: aftrekken, B omdraaien, Oin 1
-- Bepalen: uitkomst en nul-vlag bij een code
+- Twee getallen van vier bits optellen
+- Aftrekken met dezelfde optellers
+- Zeggen wat de rekeneenheid uitvoert
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen na de ontdekking: je vond zelf dat één schakeling kan optellen en aftrekken.
 Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
-Waarom dit ertoe doet: elke opdracht TEL, AFTREK en vergelijken, en bijna elke sprong die je in E1.3 zag, heeft zo'n rekeneenheid nodig. Wie dit snapt, ziet dat een processor niets "weet", maar schakelt.
+Waarom dit ertoe doet: TEL, AFTREK, vergelijken en sprongen die eerst iets vergelijken, hebben zo'n rekeneenheid nodig. Wie dit snapt, ziet dat een processor niets "weet", maar schakelt.
 -->
 
 ---
 clicks: 4
 ---
 
-# Vier optellers naast elkaar: de overdracht loopt mee
+# Vier optellers: de overdracht loopt mee
 
 <Optelketen a="0110" b="0111" />
 
 <!--
 UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: de overdracht van elke kolom gaat naar de kolom links ernaast. Dat zijn vier volledige optellers uit K2.2 achter elkaar.
 Voor elke klik voorspelt de klas de som en de overdracht van die kolom. Ik zeg waarop de klas let: de overdracht die naar links loopt. Een leerling legt uit waarom kolom 3 een overdracht krijgt. Klik 1 (eerste kolom): 0 + 1 + 0 = 1, overdracht 0. Klik 2: 1 + 1 + 0 = 10. Klik 3: 1 + 1 + 1 = 11. Klik 4: 0 + 0 + 1 = 1.
-Uitkomst 1101 is 13 (6 + 7). Als de overdracht links uit 1 is, past de uitkomst niet in vier bits: overloop. Dat doen we in het werkblad.
+Uitkomst 1101 is 13 (6 + 7). Als bij optellen de overdracht links uit 1 is, past de uitkomst niet in vier bits: overloop. Dat doen we in het werkblad.
 Ik laat zien dat de eerste kolom overdracht-in 0 heeft.
 -->
 
@@ -193,7 +191,7 @@ Wie C kiest, laat A staan en trekt niets af. Heeft minder dan 80% het goed, dan 
 clicks: 5
 ---
 
-# De opdrachtcode kiest welke uitkomst naar buiten gaat
+# De opdrachtcode kiest de uitkomst
 
 De nul-vlag is 1 als de uitkomst 0000 is.
 
@@ -244,7 +242,7 @@ Opdracht 1a op je werkblad, met A = 0111 en B = 0010. Ik doe TEL.
 ]" :breed="260" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 7 (0:29 tot 0:35). Werkblad opdracht 1a.
+BEGELEIDE INOEFENING en CONTROLE 7 (0:29 tot 0:35). Nu deel ik het werkblad uit. Eerder niet, want het kader verklapt het aftrekken. Werkblad opdracht 1a.
 Ik doe TEL voor: "0111 plus 0010. Kolom voor kolom: 1 + 0 = 1, 1 + 1 = 10, 1 + 0 + 1 = 10, 0 + 0 + 1 = 1. Dat is 1001." Wij doen AFTREK samen: ik vraag "Wat wordt B na het omdraaien, en wat wordt Oin?" (1101 en 1). Jij doet AND en OR alleen: elke plek apart.
 Na ongeveer 4 minuten schrijft iedereen alle vier uitkomsten op het wisbordje. Dan klik ik. Voor controle 7 moeten alle vier goed zijn.
 Heeft minder dan 80% het goed, dan doen we opdracht 1b samen en kort ik het zelfstandig werken in.
@@ -254,16 +252,12 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1b samen en kort ik het zelf
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: 1b, 2, 3 en 4
-- Vwo: 3, 5 en 6
-- De eerste twee minuten werk je alleen
+- Havo: 2a, 3 en 4
+- Vwo: 3, 5, 6a en 6b
+- Eerst twee minuten alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 7. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 7. Thuis havo: 1b, 2b, 2c en 7a. Thuis vwo: 6c, 6d en 7.
 
 <Timer :minuten="11" />
 
@@ -272,7 +266,7 @@ ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 7 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, wordt huiswerk) en klaar (opdracht 7).
 Wie bij controle 7 onder de 80% zat, werkt eerst met mij aan opdracht 1b (havo) of 3a (vwo). Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
-Alles kan op papier. Wat niet af is, wordt huiswerk.
+Alles kan op papier. Wat niet af is, wordt ook huiswerk.
 -->
 
 ---

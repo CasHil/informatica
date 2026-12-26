@@ -1,4 +1,4 @@
-# Lesplan I1.2: Waarnemen, leren, redeneren, handelen
+# Lesplan I1.2: Wat AI doet: waarnemen, leren, redeneren, handelen
 
 Een zelfrijdende auto ziet een fietser. Wat moet er dan allemaal gebeuren voordat hij remt? De leerlingen schrijven zo veel mogelijk stappen op en verdelen die samen over vier vakken: waarnemen, leren, redeneren en handelen. Eén vak blijft bijna leeg, want hoe weet die auto eigenlijk wat een fietser is? Daarna herkennen ze de vier processen in andere systemen.
 
@@ -10,8 +10,8 @@ Een zelfrijdende auto ziet een fietser. Wat moet er dan allemaal gebeuren voorda
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I1.1 Wat noemen we intelligent? |
-| **Volgende les** | I2.1 Regels schrijven of laten leren |
+| **Vorige les** | I1.1 Wanneer noem je een computer intelligent? |
+| **Volgende les** | I2.1 Zelf regels schrijven of een computer laten leren |
 | **Voorkennis** | de test voor intelligent gedrag, vaste regels tegenover AI (I1.1); functies met return (D1.10, D1.11); if en rekenen (D1.4, D1.5); lijsten met `sum` en `len` (D1.13, D1.14) |
 
 ## Leerdoelen
@@ -58,7 +58,7 @@ Vraag daarna mondeling: "Wat geeft `sum([30, 45]) / len([30, 45])` terug?" (37.5
 | Stap | Slide | Het nieuwe idee | Wat er nog niet bij komt |
 | --- | --- | --- | --- |
 | 0 | 3 en 4 | Gedrag valt uiteen in vier soorten werk | Namen vooraf |
-| 1 | 6 | Waarnemen: een signaal wordt bruikbaar | Hoe herkennen werkt (I2.3) |
+| 1 | 6 | Waarnemen: een signaal wordt bruikbaar | Hoe herkennen werkt (I2.3, neuraal netwerk) |
 | 2 | 7 | Leren: kennis uit ervaring, het gedrag verandert | Hoe leren precies gaat (I2.1) |
 | 3 | 9 | Redeneren: een besluit uit wat het systeem ziet en weet | Rekenen met kansen |
 | 4 | 10 | Handelen, en de lus terug naar waarnemen | Robots en besturing |
@@ -79,9 +79,9 @@ Vraag daarna mondeling: "Wat geeft `sum([30, 45]) / len([30, 45])` terug?" (37.5
 
 ## Voordoen (hardop denken)
 
-**Slide 12, 2 minuten.** Per klik één functie van de thermostaat. De klas zegt welk proces het is voordat je klikt. Noem de waarden hardop: "`ruw` is 1850, gedeeld door 100 is 18,5."
+**Slide 12, 3 minuten.** Per klik één functie van de thermostaat. De klas zegt welk proces het is voordat je klikt. Noem de waarden hardop: "`ruw` is 1850, gedeeld door 100 is 18,5."
 
-**Slide 13, 5 minuten.** Eén ronde van de thermostaat, één klik per denkstap:
+**Slide 13, 4 minuten.** Eén ronde van de thermostaat, één klik per denkstap:
 
 | Klik | Wat je zegt |
 | --- | --- |
@@ -101,7 +101,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 6 | Microfoon zet geluid om in woorden: waarnemen, ja of nee? | Ja | 2 | Vergelijk op slide 6 het sensorgetal met het geluidssignaal |
 | 2 | 8 | Spamfilter wordt beter als jij berichten aanwijst: welk proces? | B (leren) | 2 | Slide 7: leren verandert wat het systeem weet |
-| 3 | 11 | Navigatie-app vindt een kortere route: welk proces? | C (redeneren) | 2 | Nog een voorbeeld op het bord |
+| 3 | 11 | Navigatie-app berekent dat route 2 sneller is: welk proces? | C (redeneren) | 2 | Nog een voorbeeld op het bord |
 | 4 | 14 | Sensor meet 10 graden te hoog: wat gaat mis? | D (alles erna) | 3 | Slide 13, klik 1 en 3 opnieuw met 28,5 graden |
 | 5 | 15 | "Het bericht gaat naar de spammap": welk proces? | handelen | 1 en 2 | Vul handelen van opdracht 1 klassikaal in |
 
@@ -123,14 +123,14 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 7 minuten.** Begin pas als moment 1 tot 5 goed gingen.
 
-De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk.
+Havo maakt opdracht 2 (4 minuten) en 3 (3 minuten), vwo opdracht 2 (4 minuten) en 4a en 4b (3 minuten). De eerste twee minuten werkt iedereen zonder hulp. Huiswerk is wat niet af is, en voor vwo 4c en 4d (ongeveer 10 minuten).
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | vastzetting | Het spamfilter in vier processen | samen | samen |
 | 2 | vastzetting | Welk proces is dit? Zes situaties | in de les | in de les |
 | 3 | vastzetting | De thermostaat met de hand | in de les | overslaan |
-| 4 | verdieping | Een kapotte sensor, een zwak gemiddelde, leren tijdens gebruik | extra | a tot en met c in de les, d thuis |
+| 4 | verdieping | Een kapotte sensor, een zwak gemiddelde, leren tijdens gebruik | extra | a en b in de les, c en d thuis |
 | 5 | synthese | De thermostaat in Python (computer) | extra | extra |
 
 Wie bij een moment fout had, maakt eerst met jou opdracht 2. Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4).
@@ -169,8 +169,8 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Heeft min
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, kladpapier, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het blad pas uit bij slide 15, want bovenaan staan de vier processen.
+- Per leerling een wisbordje, stift, vel kladpapier en briefje voor het exit-ticket.
 - Een computer met Python alleen voor opdracht 5 (mag thuis).
-- De thermostaatcode is getest met Python 3: gemiddelde 42.0, "uit" bij 10 minuten en "aan" bij 15; met een extra dag van 90 minuten gemiddelde 50.0 en "uit" bij 15.
+- De thermostaatcode is getest met Python 3: op de dia gemiddelde 42.0 en "aan" bij 15, met een extra dag van 90 minuten 50.0 en "uit". Op het werkblad 40.0, "uit" bij 5 en "aan" bij 15; met een extra dag van 100 minuten 50.0 en "uit" bij 15.
 - De zelfrijdende auto is een eenvoudige schets van de vier processen, geen beschrijving van een echt systeem.

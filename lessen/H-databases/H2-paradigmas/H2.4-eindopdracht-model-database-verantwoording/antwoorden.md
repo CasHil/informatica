@@ -1,4 +1,4 @@
-# Antwoorden H2.4: Eindopdracht, model, database en verantwoording
+# Antwoorden H2.4: Eindopdracht: je eigen database ontwerpen en bouwen
 
 Alle SQL is uitgevoerd met SQLite 3.55 en verwijzingen aan, zoals in `bouw.py`. Elke situatie heeft hieronder een uitwerking als maatstaf; een ander model dat klopt, is ook goed.
 
@@ -433,6 +433,8 @@ Foute rij (verwijzing naar een boek of ruiler die er niet is): `INSERT INTO ruil
 
 
 **De vierde tabel (vwo).** De leerling bedenkt zelf een één-op-veel verband en overlegt het met jou. Voorbeelden: A `locaties`(locatie_id, naam) met `banen.locatie_id`; B `hokken`(hok_id, naam) met `dieren.hok_id`; C `studios`(studio_id, naam) met `uitzendingen.studio_id`; D `kasten`(kast_id, plek) met `ruilen.kast_id`. De verwijzing staat aan de N-kant; het verhaal blijft kloppen en de drie vragen veranderen niet.
+
+**Verantwoording 6 (extra).** (I) Een goed antwoord noemt een vraag over gegevens die nergens staan, en de kolom of tabel die erbij moet. Voorbeeld bij de Padelclub: "Wie speelde er met Sam mee?" Er moet een tussentabel `deelnemers`(reservering_id, speler_id) bij.
 
 ## De afweging: een voorbeeld per situatie
 

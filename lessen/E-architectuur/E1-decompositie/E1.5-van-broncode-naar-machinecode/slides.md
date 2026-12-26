@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E1.5 Van broncode naar machinecode"
+title: "E1.5 Van Python-code naar machinecode"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
 
-# Hoe begrijpt de processor Python?
+# Van Python-code naar machinecode
 
-Van broncode naar machinecode
+Hoe begrijpt de processor Python?
 
 <!--
-Les E1.5. Vorige les: E1.4 Het besturingssysteem. Volgende les: E1.6 Hoe komt een bericht aan?
+Les E1.5. Vorige les: E1.4 Wat doet het besturingssysteem? Volgende les: E1.6 Hoe komt een bericht aan?
 Klaarleggen: wisbordjes, werkblad E1.5, exit-tickets, per groepje van drie strookjes papier en een geheugenblaadje (zie lesplan, Materiaal). Het vertaalblad staat bovenaan het werkblad.
 Voor de demo op slide 13: een computer met Python 3.11 of nieuwer, een bestand met regels `print("een")`, `print("twee")`, `print("drie"` en het stukje `dis.dis`.
 -->
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Wat kan een processor rechtstreeks uitvoeren?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Python-regels zoals print(b)', 'Opdrachten in machinecode', 'Elke programmeertaal', 'Alleen het besturingssysteem']" :goed="1" />
 
@@ -78,6 +76,8 @@ layout: statement
 
 # Wat was het verschil tussen ronde 1 en 2?
 
+Bedenk één verschil en zeg het straks hardop.
+
 <!--
 ONTDEKKEN, nabespreking (0:11 tot 0:13). Ik vraag drie of vier antwoorden uit de klas en schrijf ze op het bord.
 Verwacht: "in ronde 2 zag je de fout eerder", "de vertaler hoefde maar één keer te werken", "in ronde 1 was er al wat uitgevoerd".
@@ -93,9 +93,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: waarom een programma vertaald moet worden
-- Vergelijken: een interpreter en een compiler
-- Benoemen: wat Python tussendoor maakt
+- Uitleggen waarom een programma vertaald moet worden
+- Een interpreter en een compiler vergelijken
+- Noemen wat Python tussendoor maakt
 
 </Stagger>
 
@@ -145,6 +145,7 @@ Wie A kiest, denkt dat machinecode universeel is. Dan ga ik terug naar slide 7: 
 Wie B kiest, verwart geheugen met instructies (E1.2): hoeveel geheugen zegt niets over welke instructies de processor kent.
 Wie C kiest, heeft deels gelijk (een ander besturingssysteem heeft ook een ander uitvoerbaar formaat), maar de processor is de eerste voorwaarde.
 Heeft minder dan 80% het goed, dan speel ik slide 7 nog een keer af. Bij elke klik vraag ik nu: "Welke processor?"
+Meteen daarna, duim omhoog of omlaag: "Is print(b) machinecode?" (nee)
 -->
 
 ---
@@ -157,9 +158,9 @@ clicks: 5
 
 <!--
 UITLEG stap 2, deel 1 (0:18 tot 0:20). Eén nieuw idee: wanneer wordt er vertaald? De klas voorspelt eerst.
-Voor de eerste klik: "Een vergeten haakje in regel 3. Aan de linkerkant wordt er per regel vertaald en meteen uitgevoerd. Aan de rechterkant eerst alles vertaald. Wie meldt de fout eerst, en hoeveel regels zijn dan al uitgevoerd?" De klas voorspelt door een hand op te steken.
+Voor de eerste klik: "Een vergeten haakje in regel 3. Boven (ronde 1) wordt er per regel vertaald en meteen uitgevoerd. Onder (ronde 2) eerst alles vertaald. Wie meldt de fout eerst, en hoeveel regels zijn dan al uitgevoerd?" De klas voorspelt door een hand op te steken.
 Klik 1 tot 5, let op de telling onderaan. Dit zijn de twee rondes van het spel.
-De klas let op de telling onderaan en op welke regels er al zijn uitgevoerd als de fout komt. Na klik 5 verklaart een leerling (naamstokje) waarom rechts niets is uitgevoerd.
+De klas let op de telling onderaan en op welke regels er al zijn uitgevoerd als de fout komt. Na klik 5 verklaart een leerling (naamstokje) waarom onder (ronde 2) niets is uitgevoerd.
 Ik zeg erbij: bovenaan ronde 1, onderaan ronde 2. De namen interpreter en compiler krijgen ze pas op slide 11.
 -->
 
@@ -172,9 +173,9 @@ clicks: 12
 <Vertaal variant="tweemaal" />
 
 <!--
-UITLEG stap 2, deel 2 (0:20 tot 0:21). De klas voorspelt eerst: "Hoeveel regels vertaalt ronde 1 in totaal? En ronde 2?" (6 en 3)
+UITLEG stap 2, deel 2 (0:20 tot 0:21). Vóór klik 1: "Wie de getallen al weet, bedenkt een geval waarin vooraf vertalen niets oplevert." De klas voorspelt eerst: "Hoeveel regels vertaalt ronde 1 in totaal? En ronde 2?" (6 en 3)
 Ik klik door tot 12. Ronde 2 is eerder klaar, omdat er bij de tweede keer niet opnieuw vertaald wordt.
-De klas let op de twee tellingen; na klik 12 verklaart een leerling waarom de tweede keer rechts sneller klaar is.
+De klas let op de twee tellingen; na klik 12 verklaart een leerling waarom de tweede keer onder (ronde 2) sneller klaar is.
 Ik zeg eerlijk dat vertalen bij de compiler één keer veel tijd kost. Bij een programma dat één keer draait, verlies je dat. Bij een programma dat duizend keer draait, win je het terug.
 -->
 
@@ -183,7 +184,7 @@ layout: statement
 build: words
 ---
 
-# Vertalen tijdens het draaien heet <Marker>interpreter</Marker>, vooraf vertalen <Marker>compiler</Marker>
+# Tijdens het draaien vertaalt een <Marker>interpreter</Marker>, vooraf een <Marker>compiler</Marker>
 
 <!--
 UITLEG stap 2, namen (0:21 tot 0:22). Nu krijgen de twee manieren hun naam.
@@ -197,7 +198,7 @@ clicks: 1
 
 # Regel 3 heeft een fout. Wie ziet die vooraf?
 
-<Keuze :opties="['Bij de compiler', 'Bij de interpreter', 'Bij allebei', 'Bij geen van beide']" :goed="0" />
+<Keuze :opties="['De compiler', 'De interpreter', 'Allebei', 'Geen van beide']" :goed="0" />
 
 <!--
 CONTROLE 2 (0:22 tot 0:23), doel 2. De bordjes gaan tegelijk omhoog.
@@ -206,6 +207,7 @@ Wie B kiest, draait het om: dan ga ik terug naar slide 9: de interpreter had reg
 Wie C kiest, kijkt niet naar het moment van vertalen: ik laat de twee banen op slide 9 nog eens zien.
 Wie D kiest, denkt dat fouten pas bij het draaien zichtbaar worden: dat gold alleen voor de interpreter.
 Ik wacht met het goede antwoord tot iedereen het bordje omhoog houdt. Dan zeg ik: "Maar zo meteen zie je dat Python hier iets slims doet."
+Meteen daarna, duim omhoog of omlaag: "Vertaalt een interpreter een bestand dat al machinecode is?" (nee)
 -->
 
 ---
@@ -214,22 +216,23 @@ clicks: 2
 
 # Python vertaalt eerst naar bytecode
 
-Uit de functie `stap(a)`, met `dis.dis(stap)`. Bytecode is een tussenstap: eenvoudiger dan Python, nog geen machinecode.
+Bytecode is een tussenstap, nog geen machinecode. De interpreter van Python voert de bytecode uit.
 
 <Vertaling :rijen="[
   { bron: 'b = a + 1', doel: ['LOAD_FAST a', 'LOAD_CONST 1', 'BINARY_OP +', 'STORE_FAST b'] },
   { bron: 'return b', doel: ['LOAD_FAST b', 'RETURN_VALUE'] },
-]" bronTitel="Python" doelTitel="Bytecode (ingekort)" />
+]" bronTitel="Python, in de functie stap(a)" doelTitel="Bytecode (ingekort)" />
 
 <!--
 UITLEG stap 3 (0:23 tot 0:26). Eén nieuw idee: Python vertaalt de hele tekst eerst naar bytecode.
-Ik doe een demo voor de klas, in de terminal of de Thonny-shell: `import dis` en dan `dis.dis(stap)`. De uitvoer heeft meer kolommen en een regel RESUME; op de slide staat de ingekorte versie.
+Ik doe een demo voor de klas. Vooraf heb ik het programma van opdracht 5a in Thonny uitgevoerd, zodat stap bestaat. In de Shell: `import dis` en dan `dis.dis(stap)`. De uitvoer heeft meer kolommen en een regel RESUME; op de slide staat de ingekorte versie.
 Let op: de precieze uitvoer van `dis` verschilt per Python-versie (bij 3.13 staan twee LOAD_FAST-instructies soms samengevoegd). Voor deze regel `b = a + 1` is het in 3.11, 3.12 en 3.13 gelijk; vanaf 3.14 heten LOAD_FAST en LOAD_CONST hier LOAD_FAST_BORROW en LOAD_SMALL_INT.
 Klik 1: "LOAD_FAST zet de waarde van a op een werkplek, LOAD_CONST een getal, BINARY_OP + telt ze op." Dat lijkt op LAAD 0, LAAD #1 en TEL van de kleine machine.
 Klik 2: "Bytecode is machinecode voor een denkbeeldige machine. Je processor kent hem niet. Een programma dat de interpreter heet (geschreven in C en zelf gecompileerd) voert de bytecode uit."
 Dan de demo met een bestand met drie regels `print("een")`, `print("twee")`, `print("drie"` (haakje vergeten). Ik draai het: er verschijnt niets uit regel 1 en 2, alleen "SyntaxError: '(' was never closed". Dat is precies wat een compiler doet: alles vooraf vertalen. Ik verander regel 3 in `pritn("drie")` en draai opnieuw: dit keer verschijnt "een" en "twee", dan pas de NameError. Een onbekende naam ziet Python pas als hij die regel uitvoert.
 Bij de demo voorspelt de klas eerst welke regels verschijnen. Ze let op of "een" en "twee" op het scherm komen. Daarna verklaart een leerling (naamstokje) het verschil tussen SyntaxError en NameError.
 Ik ga hier niet in op wat de bytecode precies per instructie doet, de stapel en `.pyc`-bestanden.
+Vraagt iemand of Python nu een interpreter of een compiler heeft? Zeg: "Allebei. Eerst vertaalt Python alles naar bytecode, zoals een compiler. Daarna voert de interpreter die bytecode uit."
 -->
 
 ---
@@ -238,7 +241,7 @@ clicks: 1
 
 # Wat doet Python met je tekst voordat regel 1 draait?
 
-<Keuze :opties="['Python is alleen een compiler', 'Python vertaalt eerst alles, en voert de vertaling dan uit', 'Python leest regel voor regel', 'Python heeft geen vertaler']" :goed="1" />
+<Keuze :opties="['Alles vertalen en daarna stoppen', 'Eerst alles vertalen, dan de vertaling uitvoeren', 'Regel voor regel lezen en meteen uitvoeren', 'Niets: de processor leest je tekst zelf']" :goed="1" />
 
 <!--
 CONTROLE 3 (0:26 tot 0:27), doel 3. De bordjes gaan tegelijk omhoog.
@@ -257,7 +260,7 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Draait vaak: één keer vertalen loont
+- Draait vaak: vertaal één keer vooraf
 - Spelers hebben geen vertaler: lever machinecode
 - Meer soorten processor: vertaal per soort
 
@@ -285,11 +288,7 @@ print(y)
 
 x staat in cel 0, y in cel 1. Wat laat `TOON 1` zien?
 
-<div v-click class="les-bijschrift" style="font-size: 26px; color: var(--c-ink)">
-
-LAAD #9, AFTREK #4, BEWAAR 0, LAAD 0, TEL #1, BEWAAR 1, TOON 1. Op het scherm staat 6.
-
-</div>
+<p v-click>LAAD #9, AFTREK #4, BEWAAR 0, LAAD 0, TEL #1, BEWAAR 1, TOON 1. Op het scherm staat 6.</p>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:30 tot 0:35), doel 1 en 2. Werkblad opdracht 1a en 1b.
@@ -308,13 +307,9 @@ Valt het tegen, dan doe ik regel 2 nog eens hardop en daarna pas opdracht 1c.
 - Havo: opdracht 1c en 1d, 2 en 3
 - Vwo: opdracht 2, 3 en 4
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 1e. Opdracht 5 maak je thuis.
-
-</div>
+Klaar? Opdracht 1e en 6. Thuis: opdracht 5.
 
 <Timer :minuten="11" />
 
@@ -323,7 +318,7 @@ ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging.
 Ik zeg wat er op de slide staat en wijs de timer aan.
 Wie bij controle 4 onder de 80% zat, werkt eerst met mij aan opdracht 1c. Ik vraag bij opdracht 1 en 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
-Opdracht 5 heeft een computer nodig en is huiswerk.
+Opdracht 5 heeft een computer nodig en is huiswerk. Opdracht 6 is extra, voor wie klaar is.
 -->
 
 ---

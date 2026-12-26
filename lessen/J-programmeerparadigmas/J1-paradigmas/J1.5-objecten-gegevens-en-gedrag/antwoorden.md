@@ -1,4 +1,4 @@
-# Antwoorden J1.5: Objectgeoriënteerd: gegevens en gedrag samen
+# Antwoorden J1.5: Objectgeoriënteerd programmeren: gegevens en gedrag samen
 
 Alle code is uitgevoerd met Python 3.13; de foutmeldingen zijn die van 3.11 en nieuwer.
 
@@ -141,7 +141,9 @@ class Rekening:
         return True
 ```
 
-Bij het programma van opdracht 2 is de geschiedenis van `noor`: `[('storten', 15), ('opnemen', 35)]`. De mislukte opname van 30 staat er niet in.
+**a.** Bij het programma van opdracht 2 is de geschiedenis van `noor`: `[('storten', 15), ('opnemen', 35)]`. De mislukte opname van 30 staat er niet in.
+
+**b.** (I) Ja: stort een negatief bedrag. Bij saldo 20 maakt `noor.storten(-50)` er -30 van. Herstel: zet de regels van `storten` in `if bedrag > 0:`. Weiger ook in `opnemen` een bedrag onder nul, met `return False`. Anders wordt het saldo door "opnemen" hoger.
 
 ## Exit-ticket (slide 16)
 

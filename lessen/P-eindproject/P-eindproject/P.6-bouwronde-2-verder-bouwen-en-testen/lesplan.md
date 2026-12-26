@@ -1,4 +1,4 @@
-# Lesplan P.6: Bouwronde 2, verder bouwen en testen
+# Lesplan P.6: Eindproject 6: verder bouwen en testen
 
 De kern werkt, zegt de groep. Maar hoeveel van de vier criteria hebben een test? Twee, en bij een van de andere gaat het mis zodra je het probeert. De leerlingen maken bij elk criterium van hun eigen eisen een test, herstellen wat rood wordt en draaien daarna alles opnieuw. Fouten krijgen een kaart op het bord met een naam erop, zodat er niets blijft liggen. Ondertussen bouwen ze verder.
 
@@ -10,8 +10,8 @@ De kern werkt, zegt de groep. Maar hoeveel van de vier criteria hebben een test?
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten; les 6 van het eindproject van 12 lessen |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | P.5 Bouwronde 1: de kern |
-| **Volgende les** | P.7 Tussentijdse demo en feedback |
+| **Vorige les** | P.5 Eindproject 5: de kern bouwen |
+| **Volgende les** | P.7 Eindproject 7: demo en feedback |
 | **Voorkennis** | de dunste lijn, de kern en het afteken-punt, de stand-up, werken met ophalen, vastleggen en delen (P.5); het takenbord en een goede commitboodschap (P.4); gewoon geval, randgeval en ongeldig, en `assert` (D2.3); de vijf stappen van het debuggen: naspelen, inperken, vermoeden, herstellen, opnieuw testen (D2.2); een melding in drie delen en na een verandering alle tests opnieuw (D1.24); het zoekgebied (D1.23); uit P.2: eisen met acceptatiecriteria |
 
 **Aanname over de buren.** De groepen hebben een eisenlijst met criteria (P.2), functiekaarten (P.3), een bord (P.4) en een kern die draait (P.5). Scherm, logica en gegevens zijn de onderdelen uit het ontwerp van P.3.
@@ -82,7 +82,7 @@ Er komt geen nieuwe Python bij. Het scherm controleert de groep door te kijken, 
 
 Helpende vraag: "Wanneer wil je dit weten: nu, of als Noor het merkt?"
 
-**Verbinding:** elke test hoort bij een criterium uit P.2 (slide 4), en de bugkaart is de melding in drie delen uit D1.24, nu op het bord van P.4 (slide 10).
+**Verbinding:** elke test hoort bij een criterium uit P.2 (slide 4), en de bugkaart is de melding in drie delen uit D1.24 (uitbreiden en opknappen), nu op het bord van P.4 (slide 10).
 
 ## Voordoen (hardop denken)
 
@@ -127,7 +127,7 @@ Wat een fout antwoord betekent:
 1. Elk criterium van elke gebouwde moet-eis heeft een test in de gedeelde versie. Een eis zonder code is een taak, geen bug.
 2. Voer `tests.py` uit op de gedeelde versie. Elke rode test heeft een bugkaart met een eigenaar.
 3. Minstens twee moet-eisen werken en slagen voor al hun tests.
-4. Stel een regelvraag over een functie die een ander typte, en vraag: "Welke stap van het debuggen doe je nu, en waarom?" Noteer naam en niveau (0 tot en met 3).
+4. Stel een regelvraag over een functie die een ander typte, en vraag: "Welke stap van het debuggen doe je nu, en waarom?" Noteer naam en niveau (0 tot en met 3). De vraag over de stap van het debuggen telt niet mee voor het niveau.
 
 Een groep met een rode test, een bugkaart en een eigenaar tekent af; een groep zonder tests niet. Teken bij een groep zonder afgetekende kern eerst de kern af.
 
@@ -164,7 +164,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 | Na een reparatie alleen de rode test | "Welke tests voer je nu uit?" |
 | Alles tegelijk proberen | "Wat is het zoekgebied?" |
 
-**Huiswerk** (ongeveer 15 tot 20 minuten): test en functie afmaken, bord en bugkaarten bijwerken, logboek, en de opdrachtkaart voor de demo (eerste bladzijde van werkblad P.7). Vwo ook opdracht 6.
+**Huiswerk** (ongeveer 15 tot 20 minuten): test en functie afmaken, bord en bugkaarten bijwerken, logboek, en de opdrachtkaart voor de demo (eerste bladzijde van werkblad P.7). Vwo ook opdracht 6. Zonder computer: test en functie op papier.
 
 ## Afsluiting (exit-ticket)
 
@@ -183,7 +183,7 @@ Slide 16: "Volgende les laten jullie een demo zien aan een andere groep."
 
 - **Havo:** per moet-eis een gewoon geval en een randgeval; de vijf stappen als tabel op het werkblad.
 - **Vwo:** daarnaast een ongeldige invoer per eis (D2.3) en opdracht 6. `round(12.5)` geeft 12, want Python rondt een half af naar het even getal. Is dat een bug of een keuze? De gebruiker beslist; de groep legt het vast in een test.
-- **Sneller klaar:** de test van de volgende eis schrijven voordat er code is, of de bugkaarten van een andere groep lezen.
+- **Sneller klaar:** de extra opdracht: een fout vinden terwijl alle tests groen zijn.
 - **Meer steun nodig:** het voorbeeld van de aanwezigheidslijst op het werkblad.
 
 ## Misconcepties
@@ -203,5 +203,6 @@ Slide 16: "Volgende les laten jullie een demo zien aan een andere groep."
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - Het takenbord, de eisenlijst uit P.2 en het delen van versies zoals in P.5.
+- Werkblad P.7, één per leerling: opdracht 1 is huiswerk.
 - Python 3 op elke computer. De regel met `~~~^^^` onder een fout staat er pas vanaf Python 3.11; de laatste regel is in elke versie gelijk.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.

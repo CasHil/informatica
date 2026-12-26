@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "E1.4 Het besturingssysteem"
+title: "E1.4 Wat doet het besturingssysteem?"
 info: Informatica havo/vwo, domein E Architectuur, subdomein E1 Decompositie.
 layout: cover
 ---
 
-# Wie beheert de computer?
+# Wat doet het besturingssysteem?
 
-Het besturingssysteem
+Wie beheert de computer?
 
 <!--
-Les E1.4. Vorige les: E1.3 Ophalen en uitvoeren. Volgende les: E1.5 Van broncode naar machinecode.
+Les E1.4. Vorige les: E1.3 Hoe een processor je programma uitvoert. Volgende les: E1.5 Van Python-code naar machinecode.
 Klaarleggen: wisbordjes en stiften, werkblad E1.4 (één per leerling), exit-tickets.
 Voor het rollenspel: een bord met een raster van 12 vakjes (3 rijen van 4, genummerd 1 tot en met 12), vier spelkaartjes ronde 1, vier spelkaartjes ronde 2 en een beheerderskaart (zie lesplan, Materiaal).
 -->
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Hoeveel opdrachten voert één processor tegelijk uit?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Eén', 'Zoveel als er programma\'s open staan', 'Honderd', 'Dat hangt af van het geheugen']" :goed="0" />
 
@@ -73,6 +71,8 @@ layout: statement
 
 # Wat deed de beheerder?
 
+Noem iets wat de processor in ronde 1 niet deed.
+
 <!--
 ONTDEKKEN, nabespreking (0:11 tot 0:12). Ik laat drie of vier leerlingen antwoorden en schrijf het op het bord.
 Verwacht: "hij bepaalde wie aan de beurt was", "hij gaf iedereen eigen vakjes", "hij stopte Spel".
@@ -100,9 +100,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: hoe programma's tegelijk lijken te draaien
-- Noemen: de vier taken van het besturingssysteem
-- Aanwijzen: de laag van het besturingssysteem
+- Uitleggen hoe programma's tegelijk lijken te draaien
+- De vier taken van het besturingssysteem noemen
+- De laag van het besturingssysteem aanwijzen
 
 </Stagger>
 
@@ -128,7 +128,7 @@ Eén klik is één beurt. Ik zeg bij klik 3: "Nu hebben ze alle drie een keer ge
 Bij klik 5 (Chat is klaar): "Chat hoeft niet meer, de rest gaat door." Bij klik 9: alle drie klaar.
 Na de laatste klik verklaart een leerling (naamstokje) waarom het lijkt alsof alles tegelijk gebeurt; de klas let op wie elke beurt de processor heeft.
 Ik zeg erbij: in het echt duurt een beurt enkele milliseconden, dus de processor wisselt honderden keren per seconde. Daardoor zie jij geen haperingen.
-Moderne processors hebben meerdere kernen, elke kern doet één ding tegelijk. Er zijn altijd meer programma's dan kernen. Meer niet; dieper bij vwo-opdracht 5.
+Ik zeg: "Een kern doet één ding tegelijk. Deze computer heeft één kern. Je telefoon heeft er meer, maar er zijn altijd nog meer programma's." Meer niet; dieper bij vwo-opdracht 5.
 -->
 
 ---
@@ -136,6 +136,8 @@ clicks: 1
 ---
 
 # Spel en muziek lopen tegelijk. Wat gebeurt er echt?
+
+Deze computer heeft één processor, met één kern.
 
 <Keuze :opties="['Beide rekenen op precies hetzelfde moment', 'De processor wisselt razendsnel van beurt', 'Het geheugen rekent mee', 'Eén programma wacht tot het andere helemaal klaar is']" :goed="1" />
 
@@ -145,6 +147,7 @@ Wie A kiest, denkt dat één processor twee dingen tegelijk kan: dan ga ik terug
 Wie C kiest, verwart geheugen met processor (E1.2): het geheugen bewaart, de processor rekent.
 Wie D kiest, denkt dat programma's na elkaar worden afgemaakt en mist dat ze om de beurt een kort stukje krijgen.
 Heeft minder dan 80% het goed, dan speel ik slide 8 nog een keer af, klik 1 tot 3. Bij elke klik zegt de klas wie de processor heeft en wie wacht.
+Meteen daarna, duim omhoog of omlaag: "Muziek heeft één beurt gehad. Is Muziek nu helemaal uitgevoerd?" (nee)
 -->
 
 ---
@@ -188,9 +191,13 @@ clicks: 5
 <Keten />
 
 <!--
-VOORDOEN, hardop denken (0:21 tot 0:26). Bij elke klik hoort één denkstap. Ik lees de gedachte voor en vul aan met de zinnen uit het lesplan.
+VOORDOEN, hardop denken (0:21 tot 0:26). Bij elke klik hoort één denkstap, die ik hardop zeg.
 Voor klik 1: "De foto-app wil een foto bewaren. Mag hij zelf bij de schijf?" De klas voorspelt met duim omhoog of omlaag.
-Ik noem bij elke klik de laag: toepassingslaag (de app), logische laag (het besturingssysteem), fysieke laag (de opslag).
+Klik 1: "De foto-app wil foto.jpg bewaren. Dat is de toepassingslaag. Maar de app mag niet zelf bij de opslag, dus hij vraagt het besturingssysteem."
+Klik 2: "Het besturingssysteem zit in de logische laag. Het controleert eerst: mag dit programma schrijven, is er plek, in welke map moet het?"
+Klik 3: "Pas als alles klopt, geeft het de opslag de opdracht: schrijf dit op blok 120. De opslag is de fysieke laag."
+Klik 4: "De opslag meldt: klaar. Het besturingssysteem onthoudt waar de foto staat."
+Klik 5: "Het besturingssysteem meldt aan de app: gelukt. Jij ziet Opgeslagen."
 De klas let op welke laag aan de beurt is. Na klik 5 verklaart een leerling (naamstokje) waarom de app niet zelf bij de schijf mag; een tweede leerling zegt het in eigen woorden na.
 Dit is het pad van Opslaan in Word uit E1.1, nu met de taak van het besturingssysteem erbij.
 Het besturingssysteem is de tussenpersoon. Dat geldt ook voor een printer of een scherm: de app praat nooit rechtstreeks met de hardware.
@@ -231,6 +238,7 @@ CONTROLE 3 (0:27 tot 0:28), doel 2 (de vier taken). Iedereen houdt het bordje te
 Wie B kiest, denkt aan "geheugen" omdat het beeld in beeldgeheugen staat: het gaat hier om de aansluiting zelf.
 Wie C kiest, denkt aan een bestand omdat er iets "getoond" wordt: er wordt geen bestand opgeslagen of gezocht.
 Wie A kiest, kent de vier taken nog niet uit het hoofd. Ik laat de vier taken nog een keer zien.
+Meteen daarna, duim omhoog of omlaag: "Is een app starten zelf een van de vier taken?" (nee)
 -->
 
 ---
@@ -246,6 +254,7 @@ CONTROLE 4 (0:28 tot 0:29), doel 3. Iedereen houdt het bordje tegelijk omhoog.
 Wie A kiest, denkt dat het besturingssysteem hardware is omdat de computer zonder niet werkt. Dan ga ik terug naar de slide met de keten: de opslag is de fysieke laag.
 Wie C kiest, verwart het met de apps die je zelf gebruikt. Ik vraag: "Welke app open jij zelf? Het besturingssysteem start je niet zelf."
 Wie D kiest, heeft de drie lagen uit E1.1 nog niet paraat. Dan herhaal ik ze kort.
+Meteen daarna, duim omhoog of omlaag: "Is Word een besturingssysteem?" (nee)
 -->
 
 ---
@@ -268,18 +277,22 @@ Nieuw geval, op de wisbordjes: "Een chat-app bewaart alle berichten in een datab
 
 # Samen: welke taak is dit?
 
+Werkblad opdracht 1: Processor, Geheugen, Bestanden of Apparaten?
+
 - Muziek en browser lijken tegelijk te werken → <v-click>Processor</v-click>
 - Een spel schrijft in andermans geheugen → <v-click>Geheugen</v-click>
 - Je zet een werkstuk in een map → <v-click>Bestanden</v-click>
 - Je steekt een usb-stick in → <v-click>Apparaten</v-click>
 
 <!--
+Nu deel ik het werkblad uit: de vier taken staan erop.
 BEGELEIDE INOEFENING en CONTROLE 5 (0:31 tot 0:37). Werkblad opdracht 1.
 Ik doe situatie 1 en denk hardop: "Twee programma's, één processor: dat gaat over beurten. Dus processor."
 Wij doen situatie 2 en 3: de klas zegt het antwoord en ik schrijf het op het bord. Loopt iemand vast, dan help ik met een vraag: "Wat weet je nu al?"
 Jij doet situatie 4 op het wisbordje. Daarna klik ik: het antwoord (Apparaten).
 Daarna doen de leerlingen alleen situatie 5 en 6. Ik ga verder als ongeveer 80% situatie 4 goed heeft.
 Valt het tegen, dan doe ik situatie 4 met de klas nog eens hardop en bedenken we één extra situatie.
+Vwo die situatie 4 goed heeft, slaat 5 en 6 over en begint aan opdracht 2.
 -->
 
 ---
@@ -287,21 +300,17 @@ Valt het tegen, dan doe ik situatie 4 met de klas nog eens hardop en bedenken we
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 1 afmaken, 2 en 3
-- Vwo: opdracht 2, 3 en 5
+- Vwo: opdracht 2 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5 of 7. Thuis: opdracht 4, vwo ook 6.
-
-</div>
+Klaar? Havo: 5 of 7. Vwo: 7. Thuis: opdracht 4, vwo ook 5 afmaken en 6.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 goed ging.
-Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 4 (en voor vwo 6) is huiswerk: daar is een computer voor nodig.
+Ik zeg wat er op de slide staat en wijs de timer aan. Opdracht 4 (en voor vwo 6) is huiswerk: daar is een computer voor nodig. Vwo mag 5d en 5e ook thuis doen. Wie een controlevraag miste, maakt ook opdracht 3.
 Wie bij controle 4 of 5 onder de 80% zat, werkt eerst met mij aan situatie 5 en 6 van opdracht 1. Ik vraag bij opdracht 2 "Wat is je volgende stap?" en bij opdracht 3 "Hoe controleer je dat?".
 Ik loop rond en kijk eerst bij de leerlingen die bij de wisbordjes twijfelden.
 Opdracht 4 (Taakbeheer) en opdracht 6 (Python) hebben een computer nodig en zijn huiswerk.
@@ -310,6 +319,8 @@ Opdracht 4 (Taakbeheer) en opdracht 6 (Python) hebben een computer nodig en zijn
 ---
 
 # Wat neem je mee uit deze les?
+
+Schrijf op een briefje, met je naam erop.
 
 1. Je typt terwijl muziek speelt, op één processor. Hoe kan dat?
 2. Noem drie taken van het besturingssysteem.
@@ -328,7 +339,7 @@ layout: end
 
 # Hoe wordt print(a) machinecode?
 
-Volgende les: van broncode naar machinecode
+Volgende les: van Python-code naar machinecode
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op E1.5. De processor begrijpt alleen machinecode. Jouw Python-programma is geen machinecode. Wie vertaalt?

@@ -73,6 +73,8 @@ De antwoorden bij 4 en 5 mogen verschillen. Dat is de les: er is meer dan één 
 2. Zwak: "ken niets anders" is een reden om te leren, geen reden om te kiezen. Sterker: "Ik gebruik een lus, want het is een vaste volgorde van stappen in een korte klus."
 3. Zwak: "altijd sneller" klopt niet: snelheid hangt vooral van het algoritme af. Sterker: "Ik kies functioneel voor het rooster, want er is geen toestand en ik kan elke controle los testen."
 
+**b.** (I) Een goed antwoord noemt een geval en er een reden over het probleem bij. Bijvoorbeeld: een klein script dat morgen af moet, in een groep die alleen met lussen werkt. Dan kan een ander het snel lezen (begrijpelijk), en het probleem is een vaste volgorde van stappen. "Ik ken niets anders" is dan niet het enige argument.
+
 ## Exit-ticket
 
 1. (T1, doel 1) Objectgeoriënteerd, want elke rekening heeft een saldo dat verandert. Ook goed: imperatief, met een lijst van dictionaries en een duidelijke reden. Veelgemaakte fout: functioneel, omdat "er wordt gerekend"; de leerling mist dat elke rekening iets onthoudt.

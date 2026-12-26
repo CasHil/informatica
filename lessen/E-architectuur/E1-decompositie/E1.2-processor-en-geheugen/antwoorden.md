@@ -85,7 +85,7 @@ Daarna staat op adres 0 de 8 en op adres 1 de 3. Beide LEES-opdrachten moeten v√
 
 **b.** (I) LEES 0 naar A haalt de 3. SCHRIJF A naar 1 zet de 3 op adres 1, en dan is de 8 weg. Je hebt een tweede plek nodig om de 8 vast te houden, bijvoorbeeld B.
 
-**c.** (I) Twee van deze redenen: snel geheugen is duur per GB; er past weinig van in een computer; werkgeheugen vergeet alles bij stroomuitval, dus je hebt toch opslag nodig die onthoudt; opslag is goedkoop per GB, dus daar past veel in.
+**c.** (I) Twee van deze redenen: werkgeheugen is leeg zonder stroom, dus na uitzetten zijn alle programma's en bestanden weg; je moet na elke start alles opnieuw ergens vandaan halen; voor hetzelfde geld past er veel minder in dan in opslag.
 
 ## Opdracht 6
 
@@ -104,6 +104,16 @@ geheugen[5] = a
 ```
 
 Veelgemaakte fout: `geheugen[3] = a` voor LEES. Lezen gaat van het geheugen naar `a`, schrijven van `a` naar het geheugen.
+
+**e.** (I)
+
+```python
+geheugen[0] = geheugen[0] + geheugen[1]
+geheugen[1] = geheugen[0] - geheugen[1]
+geheugen[0] = geheugen[0] - geheugen[1]
+```
+
+De processor kan dit niet met alleen A. Elke regel telt twee getallen op of trekt ze af, en die moeten allebei in de processor staan. Daar zijn A en B voor nodig.
 
 ## Exit-ticket
 

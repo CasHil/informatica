@@ -19,7 +19,7 @@
         "uitleg": "De pijl van de ene toestand naar de andere. Op de pijl staat bij welke invoer de machine die kant op gaat."
       }
     ],
-    "intro": "Een draaihek heeft twee **toestanden**: **dicht** en **open**. Een munt opent het hek en een duw sluit het; de gele cirkel is de toestand van nu. Ga met **Volgende** door de invoer onderaan en kijk waar de cirkel heen gaat.",
+    "intro": "Wat moet een draaihek onthouden? Je ziet de twee **toestanden** en een rij **invoer**. Klik op **Start** en daarna op **Volgende**.",
     "onderschriften": [
       "Het hek is dicht: de gele cirkel staat bij dicht. Onderaan staat de invoer, twaalf keer munt of duw. Bij elke stap wordt één symbool gelezen.",
       "Munt: het hek is dicht en een munt opent het. Nu is het hek open.",
@@ -91,7 +91,7 @@
         "uitleg": "De pijl van de ene toestand naar de andere. Op de pijl staat bij welke invoer de machine die kant op gaat."
       }
     ],
-    "intro": "Een lamp met één schakelaar kan **uit**, **zacht** of **fel** branden, en je kunt **kort** of **lang** drukken. Wat een druk doet, hangt af van de toestand; de gele cirkel is de toestand van nu. Voorspel steeds de volgende toestand en klik dan op **Volgende**.",
+    "intro": "Kan dezelfde druk steeds iets anders doen? Een lamp kan **uit**, **zacht** of **fel** zijn. Voorspel elke toestand en klik op **Start** en **Volgende**.",
     "onderschriften": [
       "De lamp is uit: de gele cirkel staat bij uit. Onderaan staat de invoer: kort, kort, lang, kort, kort.",
       "Kort: de lamp is uit en gaat zacht branden.",
@@ -146,7 +146,7 @@
         "uitleg": "De pijl van de ene toestand naar de andere. Op de pijl staat bij welke invoer de machine die kant op gaat."
       }
     ],
-    "intro": "Hier bedien je zelf de kluis met de toestanden **leeg**, **half** en **open**, met de knoppen **A** en **B**. Elke druk is één stap; de gele cirkel laat zien waar de kluis nu zit. Met **Terug** ga je een stap terug, met **Opnieuw** begin je opnieuw.",
+    "intro": "Maakt het uit hoe je in een toestand komt? Hier bedien je zelf een kluis. Druk op de knoppen **A** en **B**.",
     "opdrachten": [
       {
         "vraag": "Druk achter elkaar op B, B, A. In welke toestand zit de kluis?",

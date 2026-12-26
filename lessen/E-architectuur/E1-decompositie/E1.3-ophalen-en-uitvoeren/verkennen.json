@@ -4,7 +4,7 @@
     "dia": 10,
     "slug": "ophalen-decoderen-uitvoeren",
     "titel": "Ophalen, decoderen, uitvoeren",
-    "intro": "Een heel kleine processor voert een programma uit. Hij heeft één rekenvakje, **A**, en een **teller** die zegt in welke cel de volgende opdracht staat. Klik op **Volgende**: elke opdracht kost drie klikken, ophalen, decoderen en uitvoeren.",
+    "intro": "Hoe weet een processor welke opdracht nu aan de beurt is? Het programma staat in genummerde cellen. Klik op **Start** en let op de **teller** en **A**.",
     "instellingen": {
       "programma": {
         "label": "Welk programma?",
@@ -17,7 +17,7 @@
     },
     "opdrachten": [
       {
-        "vraag": "Wat staat er in A na de eerste opdracht (LAAD 8)? Voorspel het eerst en klik dan drie keer op **Volgende**.",
+        "vraag": "Wat staat er in A na de eerste opdracht (LAAD 8)? Voorspel het eerst en klik dan drie keer verder.",
         "antwoord": "A wordt 7: de inhoud van cel 8. Let op dat de teller al na het ophalen op 1 staat, nog voor de opdracht is uitgevoerd."
       },
       {
@@ -54,7 +54,7 @@
     "slug": "von-neumann-architectuur",
     "stappen": 5,
     "titel": "Von Neumann-architectuur",
-    "intro": "Bijna elke computer heeft een **processor**, een **werkgeheugen**, **invoer** en **uitvoer**, verbonden door een **bus**. Het programma en de gegevens staan in hetzelfde geheugen. Klik op **Volgende** en lees onder het plaatje wat er gebeurt.",
+    "intro": "Langs welke weg komen opdrachten en getallen binnen? Je ziet de onderdelen van een computer, verbonden door een **bus**. Klik op **Start** en lees onder het plaatje mee.",
     "begrippen": [
       {
         "term": "Bus",

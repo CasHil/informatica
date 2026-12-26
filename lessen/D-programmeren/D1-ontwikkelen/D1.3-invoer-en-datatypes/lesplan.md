@@ -1,4 +1,4 @@
-# Lesplan D1.3: Invoer en datatypes
+# Lesplan D1.3: Invoer van de gebruiker en datatypes
 
 Je typt je leeftijd in, het programma telt die bij zichzelf op en 15 wordt geen 30 maar 1515. Hoe kan dat? De klas vindt de aanhalingstekens die om de 15 staan: wat je intypt is voor Python altijd tekst. De leerlingen leren tekst en getallen uit elkaar houden en zetten het ene om in het andere, zodat een programma met de invoer kan rekenen.
 
@@ -10,8 +10,8 @@ Je typt je leeftijd in, het programma telt die bij zichzelf op en 15 wordt geen 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D1.2 Variabelen: een naam voor een waarde |
-| **Volgende les** | D1.4 Rekenen en expressies |
+| **Vorige les** | D1.2 Variabelen: waarden onthouden |
+| **Volgende les** | D1.4 Rekenen in Python |
 | **Voorkennis** | `print()` met tekst en meerdere argumenten, opdrachten lopen van boven naar beneden, een foutmelding lezen (D1.1); een variabele als vakje met een naam, toekenning, `b = a` kopieert de waarde, `x = x + 1` (D1.2) |
 
 ## Leerdoelen
@@ -20,7 +20,9 @@ Aan het eind van de les kan de leerling:
 
 1. met `input()` een vraag aan de gebruiker **schrijven** en het antwoord in een variabele bewaren (toepassen). Je laat het zien in een regel die om invoer vraagt en het antwoord bewaart.
 2. van een waarde het type noemen (`str`, `int` of `float`) en **voorspellen** wat `+` doet met twee teksten, twee getallen of een tekst en een getal (toepassen). Je laat het zien door het type te noemen en de uitvoer op te schrijven.
-3. tekst **omzetten** in een getal met `int()` of `float()`, en een getal in tekst met `str()` (toepassen). Je laat het zien door de omzetting op de goede plek in een programma te zetten.
+3. tekst **omzetten** in een getal met `int()` of `float()` (toepassen). Je laat het zien door de omzetting op de goede plek in een programma te zetten.
+
+`str()` laat je zien; oefenen is extra (opdracht 7).
 
 De doelen komen pas op slide 6, na het programma dat verdubbelt: de klas ziet eerst zelf dat de computer `"15"` en `15` verschillend behandelt.
 
@@ -48,6 +50,8 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 12 tot 14: 6 minu
 
 ## Voorkennis activeren
 
+Laat iedereen bij binnenkomst inloggen. Daarna gaat het scherm dicht of uit, tot slide 18. Lukt inloggen niet, dan werkt die leerling met de buur achter één computer. Leg de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na.
+
 **Slide 2, 3 minuten.** Wat print `a = 5`, `b = a`, `a = a + 1`, `print(a, b)`? Iedereen houdt het wisbordje tegelijk omhoog.
 
 - Goed: B (`6 5`).
@@ -63,7 +67,7 @@ Vraag daarna mondeling, uit S.2: "Wat deed de robot als er een fout in het stapp
 | 0 | 3 tot 5 | `input()` geeft tekst terug, geen getal | Het woord type, een oplossing |
 | 1 | 7 | Elke waarde heeft een type: `str`, `int` of `float` | `bool`, afrondfouten |
 | 2 | 8 | Met `type()` vraag je het type op | Andere ingebouwde functies |
-| 3 | 10 | Wat `+` doet, hangt af van het type | Andere rekentekens (D1.4) |
+| 3 | 10 | Wat `+` doet, hangt af van het type | Andere rekentekens (volgende les) |
 | 4 | 12 tot 14 | `int()` maakt van tekst een heel getal | Foute invoer zoals "vijftien" |
 | 5 | 15 | `float()` en `str()` doen hetzelfde, in een andere richting | f-strings |
 
@@ -86,23 +90,9 @@ Helpende vragen: "Wat is het verschil met het vakje van vorige les?" en "Wat doe
 
 ## Voordoen (hardop denken)
 
-**Slide 12, 2 minuten.** Vraag voor de klik: "Ik typ 15. Wat gebeurt er op regel 2?" Zeg daarna:
+**Slide 12, 2 minuten.** Vraag voor de klik: "Ik typ 15. Wat gebeurt er op regel 2?" De zinnen staan in de notities.
 
-- "In het vakje leeftijd zit `"15"`. Dat is tekst."
-- "Tekst plus een getal: dat was proef 3. Dat kan Python niet."
-- "TypeError: er klopt iets niet met het type. Concatenate betekent aan elkaar plakken."
-- "Ik heb dus een manier nodig om van `"15"` het getal 15 te maken."
-
-**Slide 13, 3 minuten.** Stel bij elke regel dezelfde twee vragen: "Wat zit er in het vakje?" en "Welk type is dat?" Vanaf klik 3 beantwoordt de klas ze.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik typ 15. In het vakje tekst zit `"15"`, een str. Daar kan ik niet mee rekenen." |
-| 2 | "`int(tekst)` geeft het getal 15 terug. Dat gaat in een nieuw vakje, leeftijd. Het vakje tekst is niet veranderd." |
-| 3 | "In leeftijd zit 15, een int. Nu telt de plus gewoon op: 16." |
-| 4 | "Print laat 16 zien. Precies wat ik wilde." |
-
-Zeg bij klik 2 duidelijk dat `int()` het vakje niet verandert maar een nieuwe waarde teruggeeft. Dat komt terug in opdracht 1c.
+**Slide 13, 3 minuten.** De zinnen per klik staan in de notities. Zeg bij klik 2 duidelijk dat `int()` het vakje niet verandert maar een nieuwe waarde teruggeeft. Dat komt terug in opdracht 1c.
 
 **Slide 14, 1 minuut.** Lees de regel van binnen naar buiten: "Vraag de leeftijd. Dat geeft tekst. Maak daar een heel getal van. Stop dat in het vakje leeftijd." Wijs de twee haakjes aan het eind aan: één sluit `input`, één sluit `int`. Sluit af met moment 4 op het wisbordje: "Verandert `y = int(x)` het vakje `x`, ja of nee?" (nee: `int()` geeft een nieuwe waarde terug, in `x` blijft tekst zitten).
 
@@ -139,7 +129,7 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 10 minuten.** Begin pas als moment 5 en 6 goed gingen. Anders doe je 1c klassikaal en maakt iedereen alleen opdracht 3.
 
-De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5. Wie moment 5 of 6 lastig vond, begint met 3. Opdracht 2 is op papier, de rest op de computer. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Huiswerk (ongeveer een kwartier): de laatste opdracht van je route en opdracht 6.
+De slide geeft de route: havo maakt opdracht 2, 3 en 4, vwo 3, 4 en 5. Wie moment 5 of 6 lastig vond, begint met 3. Opdracht 2 is op papier, de rest op de computer. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt opdracht 7. Huiswerk (ongeveer een kwartier): de laatste opdracht van je route en opdracht 6. Wie thuis geen Python heeft, schrijft het programma op papier, met eronder precies wat er op het scherm komt.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -162,12 +152,12 @@ Loop eerst langs wie bij de wisbordjes twijfelde. Wie moment 5 of 6 fout had, sc
 
 Na de les: vraag 1 goed … %, `str` maar `24` … %, `int` … %, anders … %. Vraag 2 goed … %, `int()` vergeten … %. Heeft minder dan 80% vraag 1 goed, vraag dan bij de ophaalvraag van D1.4 bij elk antwoord welk type in het vakje zit.
 
-**Slide 20, 1 minuut.** Vooruitblik: je programma kan nu getallen vragen, maar alleen optellen. Hoeveel uur is 200 minuten?
+**Slide 20, terwijl je de briefjes ophaalt.** Vooruitblik: je programma kan nu getallen vragen, maar alleen optellen. Hoeveel uur is 200 minuten?
 
 ## Differentiatie havo/vwo
 
 - **Havo:** types herkennen (opdracht 2) hoort bij de basis. Omzetten gebeurt steeds met invoer die klopt.
-- **Vwo:** slaat opdracht 2 over en onderzoekt in opdracht 5 de randen: tekst die geen getal is, een kommagetal naar `int()`, en het verschil tussen een TypeError en een ValueError. Dat is de aanloop naar testen in D2.3.
+- **Vwo:** slaat opdracht 2 over en onderzoekt in opdracht 5 de randen: tekst die geen getal is, een kommagetal naar `int()`, en het verschil tussen een TypeError en een ValueError. Dat bereidt voor op de latere les over testen.
 - **Sneller klaar:** opdracht 7, plakken met `str()`.
 - **Meer steun nodig:** opdracht 4 in twee regels (eerst `input()`, dan `int()`), zoals op slide 13.
 
@@ -189,5 +179,5 @@ Na de les: vraag 1 goed … %, `str` maar `24` … %, `int` … %, anders … %.
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python voor opdracht 3 tot en met 7.
+- Per leerling een wisbordje, stift en exit-briefje. Naamstokjes.
+- Een computer met Python per leerling voor opdracht 3 tot en met 7.

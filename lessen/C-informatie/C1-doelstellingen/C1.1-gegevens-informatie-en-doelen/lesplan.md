@@ -1,4 +1,4 @@
-# Lesplan C1.1: Gegevens, informatie en waarvoor je ze verwerkt
+# Lesplan C1.1: Gegevens en informatie: wat is het verschil?
 
 Dezelfde acht rijen gegevens, vier mensen die ermee werken. Tweetallen bedenken bij iedereen een werkwoord: wat doet deze persoon ermee? De rijen veranderen niet, het doel wel. Zo zien de leerlingen het verschil tussen losse gegevens en informatie. Aan het eind herkennen ze vier doelen: bewaren, terugvinden, samenvatten en besturen, ook in apps die ze zelf gebruiken, zoals een muziekapp.
 
@@ -11,7 +11,7 @@ Dezelfde acht rijen gegevens, vier mensen die ermee werken. Tweetallen bedenken 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | D2.6 Elkaars code beoordelen |
-| **Volgende les** | C2.1 Welke gegevens zitten er in deze situatie? |
+| **Volgende les** | C2.1 Gegevens herkennen in een situatie |
 | **Voorkennis** | een lijst van dictionaries lezen: eerst de index, dan de sleutel (D1.13, D1.16, D1.17). De les is op papier, zonder computer |
 
 ## Leerdoelen
@@ -53,7 +53,7 @@ Het langste stuk uitleg achter elkaar is de thermostaat met de vier doelen (slid
 - B (2.5): de leerling pakt de eerste kaart.
 - D (KeyError): de leerling denkt dat `[2]` een sleutel is. Herhaal: bij een lijst staat tussen rechte haken een index.
 
-Daarna één vraag mondeling, uit S.1: "Je schreef de toestand van de puzzel op als `WK | BG`. Wat staat links en wat rechts van de streep?" Links de ene oever, rechts de andere. Zeg erbij: "Zo'n toestand is een rij gegevens. Vandaag gaat het over waarvoor je gegevens gebruikt."
+Daarna één vraag mondeling, uit S.1 (de les met de wolf, de geit en de kool): "Je schreef de toestand van de puzzel op als `WK | BG`. Wat staat links en wat rechts van de streep?" Links de ene oever, rechts de andere. Zeg erbij: "Zo'n toestand is een rij gegevens. Vandaag gaat het over waarvoor je gegevens gebruikt."
 
 **Slide 3, 1 minuut.** Het overzicht van domein C. Zeg: "Wat je met gegevens wilt, bepaalt de rest. Daarom beginnen we hier."
 
@@ -87,13 +87,7 @@ Helpende vragen: "Heeft de beheerder alle rijen nodig? En Noor?" en "Wat is ande
 2. "Wat gebeurt er met de gegevens?"
 3. "Wat wil iemand ermee?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik zoek de feiten: 17 graden gemeten en 20 graden ingesteld. Twee losse getallen." |
-| 2 | "De thermostaat zet ze naast elkaar: 17 is lager dan 20." |
-| 3 | "Niemand kijkt: de uitkomst zet de verwarming aan. Dus besturen." |
-
-Zeg erbij: "Bewaren? Alleen als hij het opslaat, en dat staat er niet. Ik kies het doel dat in de zin gebeurt."
+De zinnen per klik staan in de notities.
 
 **Slide 12, 3 minuten.** De muziekapp. Laat de klas nu bij elke zin de vraag stellen: "Welk werkwoord zit erin?" Blijft het bestaan, dan is het bewaren. Zoek je één ding op, dan is het terugvinden. Tel of vergelijk je, dan is het samenvatten. Gebeurt er vanzelf iets, dan is het besturen.
 
@@ -136,7 +130,7 @@ Wat een fout antwoord betekent:
 | 5 | Thermostaat als kring | 7 | extra | a tot en met d in de les, e huiswerk |
 | 6 | De vier doelen in je eigen app | 8 | extra | extra |
 
-Wat niet af is, is huiswerk. Vraag tijdens het rondlopen "Welke vraag beantwoordt deze regel?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4).
+Huiswerk, ongeveer 10 minuten: wat niet af is, en voor vwo opdracht 4 en 5e. Vraag tijdens het rondlopen "Welke vraag beantwoordt deze regel?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4).
 
 ## Afsluiting (exit-ticket)
 
@@ -144,11 +138,11 @@ Wat niet af is, is huiswerk. Vraag tijdens het rondlopen "Welke vraag beantwoord
 
 1. Wat is het verschil tussen gegevens en informatie? (doel 1)
 2. Welk doel: "De kantine telt de verkochte broodjes"? (doel 2, antwoord: samenvatten)
-3. Noem bij een fietsenverhuur twee doelen, met bij elk doel een gegeven. (doel 3)
+3. Een fietsenverhuur heeft gegevens. Noem twee doelen, en bij elk doel een gegeven. (doel 3)
 
 Na de les: noteer per vraag hoeveel procent het goed had. Is dat bij een vraag minder dan 80%, begin de volgende les dan met één extra voorbeeld bij dat doel.
 
-**Slide 17.** Vooruitblik: "Vandaag kreeg je de gegevens kant en klaar. In C2.1 zoek je ze zelf in een verhaal."
+**Slide 17.** Vooruitblik: "Vandaag kreeg je de gegevens kant en klaar. In C2.1, de volgende les, zoek je ze zelf in een verhaal."
 
 ## Differentiatie havo/vwo
 
@@ -171,5 +165,5 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Geen computer nodig.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Print dubbelzijdig. Opdracht 1 ligt boven; de leerlingen draaien het blad pas om bij opdracht 2 (slide 14).
+- Een wisbordje en stift per leerling, en een briefje per leerling voor het exit-ticket. Geen computer nodig.

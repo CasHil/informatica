@@ -1,13 +1,17 @@
-# Werkblad D2.2: Fouten zoeken
+# Werkblad D2.2: Debuggen: fouten in code vinden
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je zoekt stap voor stap waar een programma fout gaat.
+
+Schrijf je antwoorden in de tabellen, en de rest in je schrift.
 
 > **Zo zoek je een denkfout.**
 >
 > 1. **Naspelen.** Laat de fout opnieuw gebeuren met een kleine invoer die je zelf kiest. Schrijf op wat je verwacht en wat je krijgt.
 > 2. **Inperken.** Zet een print halverwege. Klopt hij, dan zit de fout eronder. Klopt hij niet, dan zit de fout erboven.
 > 3. **Vermoeden.** Schrijf in één zin op wat er volgens jou mis is, met het woord "want".
-> 4. **Herstellen.** Verander één ding. Haal je prints weg.
+> 4. **Herstellen.** Verander één ding. Hielp het niet, zet het dan terug. Klopt het wel, haal dan je prints weg.
 > 5. **Opnieuw testen.** Dezelfde invoer, en daarna een tweede invoer.
 
 ## Ontdekken: wanneer merk je de fout?
@@ -70,15 +74,15 @@ Het programma print `30`. Er komt geen foutmelding.
 
 Verwacht: ........  Gekregen: `30`
 
-**b.** Inperken. Noor heeft drie prints gezet. Vul bij elke print in wat je verwacht en of hij klopt.
+**b.** Inperken. Noor heeft drie prints gezet. Vul eerst bij elke print in wat je verwacht. Daarna schrijft je docent op het bord wat de print laat zien. Klopt het?
 
-| print | laat zien | wat ik verwacht | klopt het? |
+| print | wat ik verwacht | laat zien | klopt het? |
 | --- | --- | --- | --- |
-| `print(totaal)` na regel 4 | `60` | | |
-| `print(duurste)` na regel 8 | `30` | | |
-| `print(korting)` na regel 9 | `15.0` | | |
+| `print(totaal)` na de lus, vóór regel 5 | | | |
+| `print(duurste)` na de lus, vóór regel 9 | | | |
+| `print(korting)` na regel 9 | | | |
 
-**c.** Welke regels zijn nu bewezen goed? Op welke regel moet de fout dus zitten?
+**c.** Welke regels streep je weg? Op welke regel zoek je dus verder?
 
 **d.** Vermoeden. Schrijf op wat er mis is, in één zin met "want".
 
@@ -145,7 +149,7 @@ KeyError: 'melk'
 
 ## Opdracht 4: zoek zelf een denkfout
 
-Hiervoor heb je een computer nodig. De eis: het programma telt hoeveel cijfers voldoende zijn (5,5 of hoger) en print welk percentage dat is.
+Hiervoor heb je een computer nodig. Je docent zet het bestand `voldoendes.py` voor je klaar. Heb je het niet, bijvoorbeeld thuis? Typ de code hieronder dan precies zo over in een nieuw bestand met die naam. De eis: het programma telt hoeveel cijfers voldoende zijn (5,5 of hoger) en print welk percentage dat is.
 
 ```python
 def tel_voldoendes(cijfers):
@@ -231,3 +235,23 @@ print("Warmste:", warmste(temperaturen))
 Neem het werkende programma van Ontdekken. Verander één teken of één getal, zo dat er een denkfout in zit maar geen foutmelding komt. Geef het aan je buur.
 
 Je buur zoekt de fout met de vijf stappen en houdt een logboek bij. Hoeveel prints had je buur nodig?
+
+Kun je ook een fout verstoppen die je bij `[7, 5, 9]` niet ziet? Je mag nu ook een heel stuk van een regel veranderen. Met welke lijst zie je hem wel?
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Ontdekken, hint 1.** Vergelijk elke nieuwe regel teken voor teken met het werkende programma.
+- **Ontdekken, hint 2.** Vraag je per versie af: snapt Python de regel wel? En bestaat elke naam?
+- **Opdracht 1, hint 1.** Reken bij a alleen met de eis: tel alles op en haal de helft van het duurste eraf.
+- **Opdracht 1, hint 2.** Kloppen alle drie de prints? Kijk dan naar de regel die nog niet is nagekeken.
+- **Opdracht 2, hint 1.** Kijk eerst of er een regel heeft gedraaid. Kijk daarna of er een melding is.
+- **Opdracht 3, hint 1.** Begin bij de onderste regel van de melding en lees naar boven.
+- **Opdracht 3, hint 2.** Bij e: welke producten staan in `prijzen`, en welke in het mandje?
+- **Opdracht 4, hint 1.** Hoe vaak draait de lus? Zet een `print` als eerste regel in de lus.
+- **Opdracht 4, hint 2.** Komt je print minder vaak dan je verwacht? Kijk welke regels bij de lus horen.
+- **Opdracht 4, hint 3.** Bij f: welk cijfer uit de lijst van e had mee moeten tellen? Spoor de lus alleen voor dat cijfer.
+- **Opdracht 5, hint 1.** Voer het programma uit. Herstel alleen wat de melding noemt en voer het opnieuw uit.
+- **Opdracht 5, hint 2.** Bij de derde fout: reken `warmste` na. Met welk getal begint `hoogste`?
+- **Opdracht 6, hint 1.** Kies een regel die rekent. Welke kleine verandering geeft toch een getal?

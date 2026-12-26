@@ -1,4 +1,4 @@
-# Antwoorden K1.2: Waarheidstabellen en formules vereenvoudigen
+# Antwoorden K1.2: Waarheidstabellen en formules korter maken
 
 Alle tabellen en alle regels zijn nagerekend met Python over alle standen.
 
@@ -87,6 +87,12 @@ True True True
 **b.** (T2) De uitvoer wordt `True`, `False`, `False`, `True`. In rij 01 en 10 geven de formules iets anders, dus ze zijn niet gelijk. Dat was ook het antwoord bij controle 1.
 
 **c.** (I) Zet `for c in [False, True]:` als derde lus binnen de andere twee, met `links = a and (b or c)` en `rechts = (a and b) or (a and c)`. Alle acht regels geven `True`.
+
+## Opdracht 8
+
+**a.** (I) Ja, allebei. `A OR B` is `NOT (NOT A AND NOT B)`. `A AND B` is `NOT (NOT A OR NOT B)`. Dat volgt uit De Morgan en de dubbele ontkenning.
+
+**b.** (I) 256. Er zijn acht vakjes en elk vakje is 0 of 1, dus 2 tot de macht 8.
 
 ## Exit-ticket
 

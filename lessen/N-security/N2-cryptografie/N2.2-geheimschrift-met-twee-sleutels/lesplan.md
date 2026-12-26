@@ -1,4 +1,4 @@
-# Lesplan N2.2: Geheimschrift met twee sleutels
+# Lesplan N2.2: Versleutelen met twee sleutels
 
 Zes vrienden willen elkaar geheime berichten sturen, en elk tweetal heeft een eigen sleutel nodig. Hoeveel zijn dat er? Vijftien, en met een hele school loopt het compleet uit de hand. Met een open slot en een eigen sleutel per persoon is het probleem weg. De leerlingen ontdekken met een wedstrijd waarom zo'n slot openbaar mag zijn, en kiezen wat in welke situatie past.
 
@@ -10,9 +10,9 @@ Zes vrienden willen elkaar geheime berichten sturen, en elk tweetal heeft een ei
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N2.1 Geheimschrift met één sleutel |
-| **Volgende les** | N2.3 Bewijzen wie je bent |
-| **Voorkennis** | het hangslot met een open slot (publieke sleutel) en een eigen sleutel (private sleutel), HTTPS met een sessiesleutel en de sleutel afspreken met een vreemde (E2.2); de drie eigenschappen en de bedreiging afluisteren (E2.1); rest bij deling, `%` en `//` (D1.4); lineair en binair zoeken met het aantal stappen (B1.2, B1.3); `for` en `while` (D1.7, D1.8) en een dictionary (D1.16), alleen opdracht 5 en 6 |
+| **Vorige les** | N2.1 Versleutelen met één sleutel |
+| **Volgende les** | N2.3 Digitaal bewijzen wie je bent |
+| **Voorkennis** | het hangslot met een open slot (publieke sleutel) en een eigen sleutel (private sleutel), HTTPS met een sessiesleutel en de sleutel afspreken met een vreemde (E2.2, versleuteling als maatregel); de drie eigenschappen en de bedreiging afluisteren (E2.1); rest bij deling, `%` en `//` (D1.4); lineair en binair zoeken met het aantal stappen (B1.2, B1.3); `for` en `while` (D1.7, D1.8) en een dictionary (D1.16), alleen opdracht 5 en 6 |
 
 **Aansluiting.** N2.1 eindigde met de vraag "hoe krijgt de ander de sleutel?"; het hangslot uit E2.2 is het antwoord. Van N2.1 gebruikt deze les alleen "één sleutel voor versleutelen en ontsleutelen". De woorden zijn "gedeelde sleutel" en "sleutelpaar"; symmetrisch en asymmetrisch staan alleen tussen haakjes op het werkblad.
 
@@ -80,26 +80,11 @@ Laat bij elke demo (slide 4, 9, 10 en 12) eerst voorspellen en daarna een leerli
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 3 minuten (de valdeur).** Vraag eerst: "Hoeveel stappen hoogstens, bij 40 namen en bij een miljoen?" Zeg dan per klik:
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Naam naar nummer: de lijst staat op naam, dus ik halveer. Bij 40 namen hoogstens 6 stappen." |
-| 2 | "Nummer naar naam: de lijst staat niet op nummer. Ik moet alles doorlopen, hoogstens 40." |
-| 3 | "Bij een miljoen namen: 20 stappen tegenover een miljoen. Dat verschil groeit steeds sneller." |
-| 4 | "Wie ook een tweede lijst heeft, op nummer gesorteerd, zoekt de andere kant ook in 20 stappen. Dat is de valdeur: een geheim waarmee je terug kunt." |
-| 5 | "Eerlijk: een echt slot gebruikt geen boek maar een som. Welke som, laat N2.6 zien. Het idee blijft hetzelfde." |
+**Slide 10, 3 minuten (de valdeur).** Vraag eerst: "Hoeveel stappen hoogstens, bij 40 namen en bij een miljoen?" De zinnen per klik staan in de notities.
 
 Zegt iemand dat je die tweede lijst zelf kunt maken: bij 40 namen wel, bij een boek zo groot als een echt slot niet (opdracht 6e).
 
-**Slide 14, 3 minuten (een buurtapp van vijftig buren).** Eén klik per vraag:
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Hoeveel mensen? Vijftig. Een gedeelde sleutel per tweetal is 50 keer 49, gedeeld door twee: 1225 sleutels. Dat spreekt niemand allemaal af." |
-| 2 | "Kennen ze elkaar? Niet allemaal. Dan kun je geen sleutel in de pauze afspreken." |
-| 3 | "Hoeveel gegevens? Korte berichten. Het sleutelpaar is traag, maar voor een kort bericht merk je dat niet." |
-| 4 | "Keuze: een sleutelpaar per buur, dus 50 paren. De grens: hoe weet ik dat het open slot echt van die buur is? Dat lossen we volgende les op." |
+**Slide 14, 3 minuten (een buurtapp van vijftig buren).** Je stelt hardop de vier vragen, één klik per vraag. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -135,14 +120,14 @@ Wat de foute antwoorden betekenen:
 
 Op de slide staat:
 
-- Wat: havo opdracht 2, 3b, 3c en 4a; vwo opdracht 2a, 2c, 2d, 2e, 3b, 3c en 4a. Lastig? Begin met 2a.
-- Hoe: alleen. De eerste twee minuten loop je alleen rond.
-- Hulp: eerst je buur, dan de docent.
-- Klaar: opdracht 6.
+- Wat: havo opdracht 2a, 2b, 3b, 3c en 4a; vwo 2a, 2c, 2d, 2e, 3b, 3c en 4a. Thuis: 3d, 3e, 4b en 5; havo ook 2c.
+- Hoe: alleen. De eerste twee minuten werken zij zonder hulp en loop jij rond.
+- Hulp: de hints onderaan het werkblad, dan de buur, dan jij.
+- Klaar: havo 4b, vwo opdracht 6.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
-| 2a tot en met 2c | Sleutels tellen met een tabel en de som | in de les | 2a en 2c in de les | 3 (vwo 2) |
+| 2a tot en met 2c | Sleutels tellen met een tabel en de som | 2a en 2b in de les, 2c thuis | 2a en 2c in de les | 3 (vwo 2) |
 | 2d en 2e | Het kwadraat: 10 keer zoveel mensen, 100 keer zoveel sleutels | niet | in de les | 2 |
 | 3b en 3c | De zoekwedstrijd nabespreken: stappen tellen, invullen | in de les | in de les | 3 (vwo 2) |
 | 3d en 3e | Een miljoen namen; de woorden invullen | thuis | thuis | 2 |
@@ -153,7 +138,7 @@ Op de slide staat:
 
 Wie controle 4 of 5 fout had, begint met jou aan opdracht 2a. Geef tijdens het rondlopen opmerkingen over de aanpak, geen cijfer: "Wat is je volgende stap?" bij opdracht 2 en 3, "Hoe controleer je dat?" bij opdracht 4.
 
-**Huiswerk.** Opdracht 3d, 3e, 4b en 5, samen ongeveer 20 minuten; vwo noemt bij 4b ook getallen. Opdracht 6 is extra.
+**Huiswerk.** Opdracht 3d, 3e, 4b en 5, en voor havo ook 2c, samen ongeveer 20 minuten; vwo noemt bij 4b ook getallen. Opdracht 6 is extra voor vwo.
 
 ## Afsluiting (exit-ticket)
 
@@ -161,7 +146,7 @@ Wie controle 4 of 5 fout had, begint met jou aan opdracht 2a. Geef tijdens het r
 
 1. Twintig mensen: hoeveel gedeelde sleutels, hoeveel sleutelparen? (doel 1; 190 en 20)
 2. Waarom mag een open slot openbaar zijn? (doel 2; heen makkelijk, terug heel moeilijk, behalve met het geheim)
-3. Je stuurt een groot bestand naar een webwinkel die je niet kent. Welke keuze, en waarom? (doel 3; hybride)
+3. Jij en je zus delen elke avond een groot bestand aan de keukentafel. Welke keuze, en waarom? (doel 3; gedeelde sleutel)
 4. Wat snap je nog niet helemaal?
 
 Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 3: begin de volgende les met één minuut de vier vragen op een nieuwe situatie. Onder 80% bij vraag 1 of 2: stel die vraag begin volgende les nog eens aan een willekeurige leerling.
@@ -172,7 +157,7 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 3: begin de
 
 - **Havo:** sleutels tellen met een tabel en de som met getallen (opdracht 2a tot en met 2c), de valdeur (opdracht 3) en kiezen met de vier vragen (opdracht 4). Geen formule met letters.
 - **Vwo:** daarnaast het kwadraat (opdracht 2d en 2e), getallen bij elke keuze (opdracht 4) en Python voor het schalen (opdracht 5f). RSA volgt in N2.6.
-- **Sneller klaar:** opdracht 6, de valdeur in Python.
+- **Sneller klaar:** havo opdracht 4b, vwo opdracht 6 (de valdeur in Python).
 - **Meer steun nodig:** opdracht 2a samen met jou, met de tekening van zes punten, en de vier vragen bij elke keuze.
 
 ## Misconcepties
@@ -192,8 +177,8 @@ Tel na de les per vraag hoeveel procent goed is. Onder 80% bij vraag 3: begin de
 ## Materiaal
 
 - De [dia's](slides.md). De animatie op slide 4 dient doel 1, die op slide 10 doel 2 en die op slide 12 doel 3; je kunt ze terugklikken.
-- Het [werkblad](werkblad.md) met de kluislijst voor de zoekwedstrijd, één per leerling.
-- Wisbordjes, stiften, briefjes voor het exit-ticket en een rekenmachine.
+- Het [werkblad](werkblad.md) met de kluislijst, één per leerling. Deel het pas uit op slide 9; eerder verklapt het de ontdekking.
+- Per leerling een wisbordje, een stift, een briefje voor het exit-ticket en een rekenmachine.
 - Python voor opdracht 5 en 6 (thuis); in de les is geen computer nodig.
 - Alle getallen zijn nagerekend met Python 3. De namen en kluisnummers bestaan niet echt. Halveren op de lijst kost hoogstens 6 stappen; Yara en Wout kosten bij doorlopen 39 en 38 stappen. De getallen 6 en 20 zijn ⌊log₂ n⌋ + 1 (B1.3) voor n = 40 en n = 1 000 000.
 - Slide 12 rekent met een sleutelpaar dat 100 keer zoveel kost per stukje; dat is een rekenvoorbeeld. In de praktijk is een sleutelpaar duizenden keren trager dan een gedeelde sleutel zoals AES (meet het met `openssl speed`), en één bewerking kan maar een beperkt aantal bytes aan. Daarom werkt echte software hybride (bron: RFC 8017, sectie 7.1.1, https://www.rfc-editor.org/rfc/rfc8017; OpenSSL, openssl-speed, docs.openssl.org/man3.0/man1/openssl-speed.html; geraadpleegd 2026-12-08).

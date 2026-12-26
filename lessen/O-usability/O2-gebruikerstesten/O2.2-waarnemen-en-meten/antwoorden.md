@@ -1,4 +1,4 @@
-# Antwoorden O2.2: Waarnemen en meten
+# Antwoorden O2.2: Een gebruikerstest afnemen: waarnemen en meten
 
 ## Opdracht 1
 
@@ -6,9 +6,9 @@
 
 | Regel | Afspraak |
 | --- | --- |
-| Start | de tester legt de taakkaart neer |
-| Stop | het scherm toont "Pas aangevraagd" |
-| Fout | een tik op een knop die niet naar het doel leidt; Terug telt niet |
+| Start | de tester legt het briefje met de titel neer |
+| Stop | hij heeft het goede boek in zijn hand |
+| Fout | hij pakt een verkeerd boek uit de kast |
 
 Veelgemaakte fouten: "start als de tester begint" (dat zie je niet), "stop als de tester klaar is" (wat is klaar?) en "fout is als de tester het niet snapt" (een oordeel).
 
@@ -70,7 +70,7 @@ Veelgemaakte fouten: de even stellingen niet omdraaien (dan krijgt Daan een veel
 
 **d.** (I) "4 van de 5 binnen 120 seconden", de mediaan (75 seconden) en de langste tijd (240 seconden). Het gemiddelde van 105,4 seconden lijkt dicht bij de grens, maar bijna iedereen zat er ruim onder: één tester trekt het omhoog.
 
-**e.** (I) De waarnemingen op het telblad van die tester: wat gebeurde er? Waarschijnlijk liep hij tegen een probleem aan dat de anderen niet tegenkwamen.
+**e.** (I) De waarnemingen in je aantekeningen over die tester: wat gebeurde er? Waarschijnlijk liep hij tegen een probleem aan dat de anderen niet tegenkwamen.
 
 Veelgemaakte fout: de vijfde tester wegstrepen als "uitschieter".
 
@@ -101,6 +101,14 @@ Veelgemaakte fout: `plek % 2 == 1` voor de oneven stellingen. Plek 0 is stelling
 
 **c.** (T2) `gemiddelde_sus` hierboven. Met Noor en Daan geeft hij `58.75`.
 
+## Opdracht 6
+
+**a.** (T2) Altijd 50, welk cijfer Sam ook kiest.
+
+**b.** (I) Noem het cijfer x. De vijf oneven stellingen geven samen 5 × (x min 1) punten. De vijf even stellingen geven samen 5 × (5 min x) punten. Samen is dat altijd 20 punten, en 20 × 2,5 = 50.
+
+**c.** (I) Een goed antwoord kijkt naar de losse antwoorden. Wie goed leest, is het met een positieve en een negatieve stelling zelden even sterk eens. Sam heeft tien keer hetzelfde cijfer. Iemand die overal 3 kiest, kan wel echt neutraal zijn: vraag dan door.
+
 ## Exit-ticket
 
 1. (R) Doel 1. Anders vinden twee waarnemers een ander getal voor dezelfde sessie. Veelgemaakte fout: "dan is het eerlijker", zonder de twee waarnemers.
@@ -111,7 +119,7 @@ Veelgemaakte fout: `plek % 2 == 1` voor de oneven stellingen. Plek 0 is stelling
 
 | Moment | Goed | Toelichting |
 | --- | --- | --- |
-| 1 (slide 7) | B | Twee waarnemers zien dezelfde tik en weten of die naar het doel leidt |
+| 1 (slide 7) | B | Twee waarnemers horen allebei dezelfde vraag |
 | 2 (slide 9) | C | Gelukt (ja of nee) en de tijd |
 | 3 (slide 11) | D | Even stelling: 5 min 5 is 0 |
 | 4 (slide 13) | C | Alleen de 2 foute knoppen tellen, Terug niet |

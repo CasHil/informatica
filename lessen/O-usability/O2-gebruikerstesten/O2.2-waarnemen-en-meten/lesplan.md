@@ -1,6 +1,6 @@
-# Lesplan O2.2: Waarnemen en meten
+# Lesplan O2.2: Een gebruikerstest afnemen: waarnemen en meten
 
-De hele klas kijkt naar dezelfde test van Yara, met een klok erbij. Hoe lang deed ze erover, en hoeveel fouten maakte ze? Iedereen komt op iets anders uit. Wanneer start je eigenlijk, en wat telt als fout? De leerlingen spreken regels af tot twee kijkers hetzelfde opschrijven. Daarna kiezen ze wat je meet bij welke vraag, en berekenen ze hoe tevreden gebruikers zijn.
+De hele klas kijkt naar dezelfde test van Iris, met een klok erbij. Hoe lang deed ze erover, en hoeveel fouten maakte ze? Iedereen komt op iets anders uit. Wanneer start je eigenlijk, en wat telt als fout? De leerlingen spreken regels af tot twee kijkers hetzelfde opschrijven. Daarna kiezen ze wat je meet bij welke vraag, en berekenen ze hoe tevreden gebruikers zijn.
 
 | | |
 | --- | --- |
@@ -11,16 +11,16 @@ De hele klas kijkt naar dezelfde test van Yara, met een klok erbij. Hoe lang dee
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | O2.1 Een gebruikerstest opzetten |
-| **Volgende les** | O2.3 Van resultaten naar verbeterpunten |
+| **Volgende les** | O2.3 Van testresultaten naar verbeterpunten |
 | **Voorkennis** | een testvraag met succescriterium ("gelukt bij 4 van de 5 testers binnen 2 minuten"), een taak als scenario, tester, draaiboek, proefronde (O2.1); een waarneming tegenover een oordeel, notulist, tester, taak (P.10); alleen voor opdracht 5: een functie met een lus over `range(len(...))` en `%` (D1.4, D1.8, D1.11, D1.14) |
 
-De klas gebruikt de app Leesplein uit O2.1. Yara (slide 3) doet taak B van O2.1. De leerlingen doen vandaag geen eigen test: ze oefenen met de sessies van Yara, Daan en Mees. O2.3 gaat verder met "x van 5 testers" en de opmerkingen op het telblad; O2.4 (vwo) met "een meting is een getal dat iedere waarnemer vindt".
+De klas gebruikt de app Leesplein uit O2.1. Iris (slide 3) doet taak B van O2.1. De leerlingen doen vandaag geen eigen test: ze oefenen met de sessies van Iris, Daan en Mees. O2.3 gaat verder met "x van 5 testers" en de opmerkingen op het telblad; O2.4 (vwo) met "een meting is een getal dat iedere waarnemer vindt".
 
 ## Leerdoelen
 
 Aan het eind van de les kan de leerling:
 
-1. voor een taak meetregels **opstellen** (start, stop, fout) die twee waarnemers op dezelfde manier toepassen, en daarmee een telblad invullen (toepassen). Je laat het zien met drie meetregels voor "pas aanvragen" en het telblad van Mees.
+1. voor een taak meetregels **opstellen** (start, stop, fout) die twee waarnemers op dezelfde manier toepassen, en daarmee een telblad invullen (toepassen). Je laat het zien met drie meetregels voor "een boek zoeken" en het telblad van Mees.
 2. bij een testvraag **kiezen** welke meting past (taak gelukt, tijd, fouten of tevredenheid), en zeggen of die meting gedrag of een mening vastlegt (toepassen). Je laat het zien bij "gelukt binnen 2 minuten".
 3. uit tien antwoorden een SUS-score van 0 tot 100 **uitrekenen** (toepassen). Je laat het zien met de scores van Noor en Daan. Vwo doet het ook in Python en zet het gemiddelde tegenover de mediaan.
 
@@ -33,7 +33,7 @@ Vaste woorden: **waarneming**, **meetregel**, **meting** (een getal dat iedere w
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over een succescriterium | Schrijft een letter op |
-| 0:03 | Ontdekken | 3 en 4 | Speelt de sessie van Yara af | Noteert start, stop en fouten |
+| 0:03 | Ontdekken | 3 en 4 | Speelt de sessie van Iris af | Noteert start, stop en fouten |
 | 0:10 | Leerdoelen | 5 | Noemt de drie doelen | Luistert |
 | 0:11 | Uitleg: meetregels | 6 en 7 | Start, stop, fout; wisbordvraag | Zegt wat hij zou afspreken |
 | 0:15 | Uitleg: vier metingen | 8 en 9 | Gedrag tegenover mening; wisbordvraag | Voorspelt de volgende rij |
@@ -69,9 +69,9 @@ Vraag daarna mondeling (uit F1.3): "Met welke drie vragen bepaal je hoe ernstig 
 
 **Slides 3 en 4, 7 minuten.** Zeg tot slide 4 niets over meetregels.
 
-1. Zeg: "Yara doet taak B uit O2.1, gelukt binnen 2 minuten. Jullie zijn waarnemer. Schrijf op wanneer jij de klok start en stopt, en hoeveel fouten Yara maakt."
+1. Zeg: "Iris doet taak B uit O2.1, gelukt binnen 2 minuten. Jullie zijn waarnemer. Schrijf op wanneer jij de klok start en stopt, en hoeveel fouten Iris maakt."
 2. Klik 1 tot en met 12: één gebeurtenis per klik. Sta even stil bij klik 2 (kaart neergelegd) en klik 12.
-3. Vóór klik 13: "Slaagde Yara binnen 2 minuten? En hoeveel fouten?" Bordjes omhoog; de antwoorden verschillen.
+3. Vóór klik 13: "Slaagde Iris binnen 2 minuten? En hoeveel fouten?" Bordjes omhoog; de antwoorden verschillen.
 4. Klik 13: waarnemer A start bij het uitreiken van de kaart en telt Terug mee (125 seconden, niet gelukt, 4 fouten). Waarnemer B start bij het neerleggen (115 seconden, gelukt, 2 fouten). Vraag: "Wie heeft gelijk?" Allebei, volgens hun eigen regel.
 5. Slide 4: een leerling zegt het idee in eigen woorden. Laat dan de zin zien.
 
@@ -91,16 +91,7 @@ Helpende vragen: "Begon de taak bij het uitreiken van de kaart of bij het neerle
 
 **Slide 12, 4 minuten.** Daan vraagt een nieuwe pas aan, gelukt binnen 90 seconden. De meetregels van slide 6 gelden. Laat de klas bij elke klik zeggen welke regel je gebruikt.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Daan krijgt de kaart en leest. De regel zegt: start bij neerleggen. Dus ik wacht." |
-| 2 | "Daan legt de kaart neer. Nu start ik: 0:08." |
-| 3 | "Menu. Leidt dat naar het doel? Ja, dus geen fout." |
-| 4 | "Instellingen. Dat leidt niet naar het doel. Fout één." |
-| 5 | "Terug. Dat is herstel, geen fout. Ik schrijf wel als opmerking op: hij ging terug." |
-| 6 en 7 | "Mijn pas, Nieuwe pas aanvragen. Allebei naar het doel." |
-| 8 | "Bevestigen. Het scherm is er nog niet, dus de klok loopt door." |
-| 9 | "Pas aangevraagd. Nu stop ik: 1:03. 63 min 8 is 55 seconden. Binnen 90, dus gelukt, met één fout." |
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -108,11 +99,11 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7 | Welke regel voor "fout" kunnen twee waarnemers allebei tellen? | B (een tik die niet naar het doel leidt) | 1 | Slide 6, derde rij: is Terug een fout? |
+| 1 | 7 | Welke regel voor "hulp nodig" tellen twee waarnemers gelijk? | B (de tester stelt de waarnemer een vraag) | 1 | Vraag bij elk antwoord: "Wat zie of hoor je?" |
 | 2 | 9 | Gelukt binnen 2 minuten: welke twee metingen? | C (taak gelukt en tijd) | 2 | Slide 8: "Past deze rij bij de vraag?" |
 | 3 | 11 | Stelling 2 (negatief), antwoord 5: hoeveel punten? | D (0) | 3 | Slide 10, klik 2 opnieuw |
 | 4 | 13 | Noor: 3 keer Terug, 2 foute knoppen. Hoeveel fouten? | C (2) | 1 | Slide 6, derde rij, met het telblad van Daan |
-| 5 | 14 | Schrijf drie meetregels voor "pas aanvragen" | Start en stop op iets wat je ziet, fout als tik | 1 | Verbeter samen twee regels op het bord |
+| 5 | 14 | Schrijf drie meetregels voor "een boek zoeken" | Start, stop en fout op iets wat je ziet | 1 | Verbeter samen twee regels op het bord |
 
 Wat een fout antwoord betekent:
 
@@ -120,9 +111,9 @@ Wat een fout antwoord betekent:
 - Moment 2, A of B: een meting die niet in de vraag staat. D: de leerling vergeet dat "gelukt" een eigen meting is.
 - Moment 3, A: neemt het antwoord over. B: de regel voor oneven stellingen. C: een rekenfout.
 - Moment 4, A: telt Terug mee, zoals waarnemer A. B: telt alleen Terug. D: telt niets, omdat Noor het zelf herstelde.
-- Moment 5, "start als de tester begint": dat ziet een tweede waarnemer niet. Beter: kaart neergelegd.
+- Moment 5, "start als de tester begint": dat ziet een tweede waarnemer niet. Beter: briefje neergelegd.
 
-**Slide 14, 3 minuten.** Dit is werkblad opdracht 1. De klas schrijft 2 minuten alleen op het wisbordje. Loopt iemand vast, help dan met een vraag ("Wat precies ziet een tweede waarnemer op het moment dat de klok start?"). Klik daarna het voorbeeld.
+**Slide 14, 3 minuten.** Dit is werkblad opdracht 1, nog zonder het blad. De klas schrijft 2 minuten alleen op het wisbordje. Loopt iemand vast, help dan met een vraag ("Wat precies ziet een tweede waarnemer op het moment dat de klok start?"). Klik daarna het voorbeeld.
 
 ## Zelfstandig werken
 
@@ -130,11 +121,14 @@ Wat een fout antwoord betekent:
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
-| 1 | Drie meetregels voor "pas aanvragen" | moment 5 | moment 5 |
+| 1 | Drie meetregels voor "een boek zoeken" | moment 5 | moment 5 |
 | 2 | Het telblad van Mees | in de les | in de les |
 | 3 | De SUS-score van Noor en Daan | in de les | in de les |
 | 4 | Gemiddelde en mediaan bij een uitschieter | huiswerk | in de les |
 | 5 | De SUS-score in Python | extra | huiswerk |
+| 6 | Overal hetzelfde cijfer (extra, denkvraag) | na 4 | na 5 |
+
+Huiswerk is ongeveer 10 minuten. Zonder computer schrijft vwo de functie van opdracht 5 op papier. Achteraan op het werkblad staan hints.
 
 Wie bij moment 4 of 5 fout had, begint opdracht 2 met jou. Kijk bij opdracht 2 of de start op het neerleggen staat, de stop op het scherm en of Terug niet meetelt. Vraag: "Hoe weet je dat je start en stop uit de regel haalt?"
 
@@ -143,18 +137,18 @@ Wie bij moment 4 of 5 fout had, begint opdracht 2 met jou. Kijk bij opdracht 2 o
 **Slide 16, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Waarom spreek je vooraf af wanneer de klok start? (doel 1)
-2. Je wilt weten of de nieuwe versie sneller is. Wat meet je? Doet de tester het, of zegt hij het? (doel 2)
+2. Is de nieuwe versie sneller? Wat meet je, en is dat gedrag of een mening? (doel 2)
 3. Stelling 1 (positief) en stelling 2 (negatief) krijgen allebei antwoord 1. Hoeveel punten samen? (doel 3, antwoord 4)
 
 Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 1 goed, begin O2.3 dan met de twee waarnemers van slide 3.
 
-**Slide 17.** Vooruitblik: "Je hebt nu vijf telbladen en vijf scores. Welke problemen zitten erachter, en welke verbeter je eerst?"
+**Slide 17.** Vooruitblik: "Na een echte test heb je vijf telbladen en vijf scores. Welke problemen zitten erachter, en welke verbeter je eerst?"
 
 ## Differentiatie havo/vwo
 
 - **Havo:** meetregels, een telblad en de SUS-score van twee testers. Opdracht 4 is huiswerk.
 - **Vwo:** ook opdracht 4 in de les (één trage tester trekt het gemiddelde omhoog) en opdracht 5 in Python als huiswerk.
-- **Sneller klaar:** opdracht 5, of de SUS-score van een derde tester met eigen antwoorden.
+- **Sneller klaar:** havo begint aan opdracht 4, vwo aan opdracht 5. Daarna opdracht 6.
 - **Meer steun nodig:** de meetregels en de rekenregel staan in een kader op het werkblad. Doe bij opdracht 2 de eerste vier regels samen.
 
 ## Misconcepties
@@ -173,9 +167,10 @@ Na de les: noteer per vraag hoeveel procent goed is. Heeft minder dan 80% vraag 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Deel het werkblad pas uit bij slide 15: het kader bij opdracht 2 geeft de meetregels. Opdracht 1 heeft de klas dan al op het wisbordje gedaan (slide 14).
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Vwo: een computer met Python voor opdracht 5 (thuis).
 - Bronnen (geraadpleegd 8 december 2026):
   - ISO 9241-11:2018, *Ergonomics of human-system interaction, Part 11: Usability: Definitions and concepts*, https://www.iso.org/standard/63500.html: effectiviteit (taak gelukt, fouten), efficiëntie (tijd) en tevredenheid.
   - John Brooke (1996), "SUS: A 'Quick and Dirty' Usability Scale", in *Usability Evaluation in Industry*, Taylor & Francis, 189–194. De stellingen op slide 10 en het werkblad zijn een eigen verkorte Nederlandse versie, geen erkende vertaling.
-  - Een score rond 68 is gemiddeld: Jeff Sauro, "Measuring Usability with the System Usability Scale (SUS)", https://measuringu.com/sus/, en Sauro en Lewis (2016), *Quantifying the User Experience*, 2e druk.
+  - Een score rond 68 is gemiddeld en geen percentage: Jeff Sauro (2013), MeasuringU, https://measuringu.com/?p=170 (geraadpleegd 26 december 2026).

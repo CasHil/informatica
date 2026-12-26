@@ -32,7 +32,7 @@ function stand(plan: 'A' | 'B', laag: number, eis: number) {
   return 'leeg'
 }
 const wat = {
-  A: ['', 'Niets te zien: alleen gegevens.', 'Nog niets te zien: er is geen scherm.', 'Alles tegelijk, voor het eerst.', 'Noor kan voor het eerst reageren in ronde 3.'],
+  A: ['', 'Niets te zien: alleen gegevens.', 'Nog niets te zien: er is geen scherm.', 'Alles tegelijk, voor het eerst.', 'Noor kan pas in ronde 3 reageren.'],
   B: ['', 'Noor ziet het percentage van Mila.', 'Noor kan ook invoeren.', 'Alles werkt.', 'Noor kan al reageren in ronde 1.'],
 }
 const plannen = [

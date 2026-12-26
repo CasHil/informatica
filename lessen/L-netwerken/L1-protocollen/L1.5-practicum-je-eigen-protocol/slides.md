@@ -2,18 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L1.5 Practicum: je eigen protocol"
+title: "L1.5 Practicum: je eigen protocol ontwerpen"
 info: Informatica vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
 ---
 
-# Je eigen protocol
+# Practicum: je eigen protocol ontwerpen
 
-Practicum voor vwo
+Komt je bericht aan als de post tegenwerkt?
 
 <!--
-Les L1.5, alleen vwo. Vorige les: L1.4 Wat gebeurt er als het druk wordt? Volgende les in het thema: L2.1 Adressen en routes.
-Klaarleggen: per tweetal een dobbelsteen, zes strookjes (0 Yara, 1 kom, 2 vanavond, 3 om, 4 zeven, 5 uur) en twee lege strookjes; wisbordjes; werkblad L1.5; exit-tickets.
+Les L1.5, alleen vwo. Vorige les: L1.4 Drukte op het netwerk Volgende les in het thema: L2.1 IP-adressen en routes.
+Klaarleggen: per tweetal een dobbelsteen, zes strookjes (0 Yara, 1 kom, 2 vanavond, 3 om, 4 zeven, 5 uur) en twee lege strookjes voor de bevestigingen; potlood en gum; wisbordjes; werkblad L1.5; exit-tickets.
 Op de computers: kanaal.py en protocol.py in dezelfde map (zie lesplan, Materiaal). Nog niet openen: dat gebeurt op slide 9.
 -->
 
@@ -21,9 +21,7 @@ Op de computers: kanaal.py en protocol.py in dezelfde map (zie lesplan, Materiaa
 clicks: 1
 ---
 
-# Geen bevestiging voor pakketje 3. Wat doet de zender?
-
-Schrijf de letter op je wisbordje.
+# Geen bevestiging voor pakketje&nbsp;3. Wat doet de zender?
 
 <Keuze :opties="['Eindeloos wachten', 'Alles opnieuw sturen', 'Alleen pakketje 3 opnieuw sturen', 'Stoppen']" :goed="2" />
 
@@ -41,6 +39,8 @@ layout: statement
 
 # Verzin regels voor een slechte post
 
+Werk met z'n tweeën. Schrijf hoogstens drie regels op een strookje.
+
 <!--
 ONTDEKKEN (0:03 tot 0:05). Ik leg het spel uit met de volgende slide en deel dobbelstenen en strookjes uit.
 Tweetallen: zender en ontvanger. Eerst twee minuten regels bedenken: hoogstens drie regels op een strookje, voor zender én ontvanger.
@@ -51,13 +51,14 @@ Ik zeg niet welke regels nodig zijn.
 
 # De dobbelsteenpost
 
-- Zender: zes strookjes, hoogstens drie per ronde
+- Zender: hoogstens drie strookjes per ronde
 - De ontvanger dobbelt: 1 of 2 is kwijt
-- Bevestigingen dobbelen op dezelfde manier
-- De zender zegt klaar: is alles binnen?
+- Stuurt de ontvanger iets terug? Dobbel ook
+- Zender: zeg klaar als alles binnen is
 
 <!--
 ONTDEKKEN (0:05 tot 0:09). Spelen, vier minuten. De ontvanger dobbelt voor elk strookje dat hij krijgt; de zender dobbelt voor elke bevestiging die hij krijgt.
+De ontvanger dobbelt achter een boek en zegt niet of het strookje kwijt is. Voor een bevestiging schrijft hij het nummer met potlood op een leeg strookje. Daarna gumt hij het uit en gebruikt hij het strookje opnieuw.
 Ik tel alle strookjes en bevestigingen die op tafel komen, ook de kwijte. Is het bericht compleet bij "klaar", dan telt het getal. Anders is het mislukt.
 Ik loop rond en luister welke regels ze kiezen. Ik grijp niet in. Vragen die ik stel: "Wat doet de ontvanger als hij hetzelfde strookje twee keer krijgt?" "Hoe weet de zender dat hij klaar is?"
 -->
@@ -83,9 +84,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: een zender en een ontvanger
-- Vergelijken: twee protocollen, met getallen
-- Afleiden: wat ontbreekt, uit een mislukte test
+- Een zender en een ontvanger programmeren
+- Twee protocollen vergelijken met getallen
+- In een mislukte test de fout vinden
 
 </Stagger>
 
@@ -142,7 +143,7 @@ def ontvanger(staat, aangekomen):
 test_alles(zender, ontvanger)
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Open protocol.py en draai het. Je ziet dan: wisselvallig: goed aangekomen 0 van 20.
 
@@ -164,7 +165,7 @@ clicks: 9
 <Ronden protocol="bevestiging" />
 
 <!--
-VOORDOEN, hardop denken (0:18 tot 0:22). Bij elke klik hoort één denkstap. Vóór klik 1 vraag ik: "Wat ziet de zender als er in ronde 2 niets terugkomt?" De klas voorspelt per klik en let op wat open blijft staan. Na klik 8 verklaart een leerling waarom de ontvanger het dubbele pakketje toch bevestigt.
+VOORDOEN, hardop denken (0:18 tot 0:21). Bij elke klik hoort één denkstap. Vóór klik 1 vraag ik: "Wat ziet de zender als er in ronde 2 niets terugkomt?" De klas voorspelt per klik en let op wat open blijft staan. Na klik 8 verklaart een leerling waarom de ontvanger het dubbele pakketje toch bevestigt.
 Klik 1: ronde 1, alles open, alles gaat heen. Klik 2: 0, 2, 3 en 5 komen aan; de bevestiging van 3 raakt kwijt. Klik 3: de zender heeft ok voor 0, 2 en 5; alleen 1, 3 en 4 gaan opnieuw.
 Klik 4: 4 is weer kwijt; de ontvanger bevestigt 3 toch nog een keer, nu komt het aan. Klik 5: alleen 4 staat open. Klik 6: 4 is binnen, het bericht is compleet, maar de bevestiging raakt kwijt.
 Klik 7: de zender weet niet of pakketje of bevestiging kwijt is en stuurt 4 nog eens. Klik 8: de ontvanger krijgt 4 voor de tweede keer en bevestigt opnieuw. Klik 9: niets open, nu zegt de zender klaar: negentien berichten voor zes woorden.
@@ -174,7 +175,7 @@ Klik 7: de zender weet niet of pakketje of bevestiging kwijt is en stuurt 4 nog 
 clicks: 1
 ---
 
-# Pakketje 4 komt voor de tweede keer. Wat doet de ontvanger?
+# Pakketje 4 komt dubbel. Wat doet de ontvanger?
 
 <Keuze :opties="['Niets: hij heeft het al', 'Het woord nog eens in het bericht zetten', 'Alles weggooien en opnieuw beginnen', 'Opnieuw bevestigen']" :goed="3" />
 
@@ -243,9 +244,9 @@ clicks: 1
 
 Wat staat er bij wisselvallig? Schrijf het op je wisbordje.
 
-<div v-click class="les-bijschrift" style="font-size: 28px; color: var(--c-forest); font-weight: 700">
+<div v-click>
 
-wisselvallig: goed aangekomen 20 van 20
+**wisselvallig: goed aangekomen 20 van 20**
 
 </div>
 
@@ -280,43 +281,39 @@ Dan zeg ik: "Jullie protocol is P. Op de volgende slide ga je het Q maken."
 
 # Nu jij: drie mijlpalen
 
-- Mijlpalen: wisselvallig, druk, ver weg
-- Basis: 2, 3. Verdieping: 2, 4
-- In tweetallen, eerst twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Basis: opdracht 2 en 3
+- Verdieping: opdracht 2a-c en 4a-c
+- Eerst twee minuten zonder hulp
+- Vast? Hint, buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Opdracht 5. Thuis basis: 4. Thuis verdieping: 3, 5 en de rest van 2 en 4.
 
-Klaar? Opdracht 5. Ik teken af.
-
-</div>
-
-<Timer :minuten="15" />
+<Timer :minuten="14" />
 
 <!--
-ZELFSTANDIG WERKEN (0:30 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, dan doe ik opdracht 1c en 1d klassikaal en kort ik de tijd in tot 10 minuten (opdracht 2d en 3 vervallen).
+ZELFSTANDIG WERKEN. 0:30 tot 0:31: controle 6a en 6b. 0:31 tot 0:45: werken. Begin pas als controle 4 en 5 goed gingen. Gingen ze niet goed, dan doe ik opdracht 1c en 1d klassikaal en kort ik de tijd in tot 10 minuten (opdracht 2d en 3 vervallen).
 Mijlpaal 1 is 20 van 20 op wisselvallig, mijlpaal 2 is 20 van 20 op druk met minder dan 40 berichten, mijlpaal 3 is hetzelfde op ver weg, met time-out.
 Eerst twee wisbordvragen. Ik zeg: "Het aantal pakketjes per ronde heet het venster." Controle 6a: "Venster 3: mag de zender in één ronde vier pakketjes sturen, ja of nee?" Goed is nee. Controle 6b: "Time-out 3: de zender wacht één ronde zonder bevestiging. Stuurt hij nu opnieuw, ja of nee?" Goed is nee: hij wacht drie rondes.
-Ik zeg de zes punten: wat (de route en de mijlpalen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik teken mijlpalen af; huiswerk doe je thuis) en klaar (opdracht 5).
+Ik zeg de zes punten: wat (de route en de mijlpalen), hoe (in het tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het werkblad, dan de buur, dan ik), het werk (ik teken mijlpalen af; huiswerk doe je thuis) en klaar (opdracht 5). De mijlpalen staan op het werkblad.
 Ik loop langs, begin bij leerlingen die bij controle 4 twijfelden, en teken af. Wie onder de 80% bleef, werkt eerst met mij aan opdracht 1c en 1d. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?" en ik geef geen cijfer: M1 (al klaar), M2 (druk 20 van 20 en minder dan 40 berichten), M3 (ver weg, verdieping).
 Over het venster zeg ik dat dit het aantal pakketjes per ronde is waar L1.4 over ging ("hoeveel de afzender per ronde stuurt"). Hint bij vastlopen op druk: de zender kan minder per ronde sturen met staat.get("venster", 99). De lus uit opdracht 2c laat zien welk venster het zuinigst is.
 Hint bij ver weg: hoe lang is een pakketje met zijn bevestiging onderweg? Dat is de time-out.
-Wie klaar is: opdracht 5. De rest is huiswerk (basis 12 minuten, verdieping 20 minuten).
+Wie klaar is: opdracht 5. De rest is huiswerk (basis 12 minuten, verdieping ongeveer 20 minuten).
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
-1. Wisselvallig 0 van 20: wat kan ontbreken?
-2. Kies P of Q en leg uit waarom
+1. Test op wisselvallig: 0 van 20. Wat kan ontbreken?
+2. Kies R of S en leg uit waarom
 3. Wat snap je nog niet helemaal?
 
-P: 20 van 20, 51,0 berichten. Q: 20 van 20, 33,6 berichten.
+R: 14 van 20, 38 berichten. S: 20 van 20, 51 berichten.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-Antwoord vraag 1: bevestigingen of opnieuw sturen (doel 3). Antwoord vraag 2: Q, want even betrouwbaar en even snel maar zuiniger (doel 2). Doel 1 is gecontroleerd bij controle 4.
+Antwoord vraag 1: bevestigingen of opnieuw sturen (doel 3). Antwoord vraag 2: S. Kijk eerst hoe vaak het aankomt, daarna pas naar de kosten (doel 2). Doel 1 is gecontroleerd bij controle 4.
 Na de les noteer ik per vraag het percentage goed. Antwoorden als "het kanaal is slecht" of "Python" laten zien dat de leerling de testregel niet kan lezen; die leerling begint met opdracht 3.
 -->
 

@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "een-keer-sturen",
     "titel": "Eén keer sturen",
-    "intro": "Een bericht van zes genummerde woorden gaat van de zender (links) via het kanaal (midden) naar de ontvanger (rechts). Klik op **Volgende**: de zender stuurt alle woorden één keer. Wat kwijtraakt, is geel en doorgestreept.",
+    "intro": "Wat gebeurt er als de zender alles één keer stuurt? Zes woorden gaan via het kanaal naar de ontvanger. Klik op **Start**; wat kwijtraakt, is geel en doorgestreept.",
     "begrippen": [
       {
         "term": "Bevestiging",
@@ -32,7 +32,7 @@
     "dia": 10,
     "slug": "bevestigen-en-opnieuw-sturen",
     "titel": "Bevestigen en opnieuw sturen",
-    "intro": "De ontvanger bevestigt elk woord dat hij krijgt, en de zender stuurt alleen opnieuw wat nog niet bevestigd is. Ook bevestigingen kunnen kwijtraken. Klik op **Volgende**: elke klik is een halve ronde.",
+    "intro": "Komt alles aan als ook bevestigingen kwijtraken? De zender stuurt alleen opnieuw wat niet bevestigd is. Klik op **Start**; daarna is elke klik een halve ronde.",
     "begrippen": [
       {
         "term": "Bevestiging",

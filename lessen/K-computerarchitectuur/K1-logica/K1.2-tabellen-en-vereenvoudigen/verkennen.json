@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "gelijke-formules-herkennen",
     "titel": "Gelijke formules herkennen",
-    "intro": "Bovenaan staan zes formules, **a** tot en met **f**. Klik op **Volgende** om hun kolommen een voor een te zien. Zoek welke kolommen precies hetzelfde zijn.",
+    "intro": "Welke van de zes formules doen precies hetzelfde? Bovenaan staan de formules **a** tot en met **f**. Klik op **Start** en daarna op **Volgende** om hun kolommen te zien.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -48,16 +48,16 @@
     "component": "Waarheidstabel",
     "dia": 8,
     "slug": "tabel-met-drie-ingangen",
-    "titel": "Waarheidstabel met drie ingangen",
-    "intro": "Je maakt de tabel van `(A AND B) OR NOT C`, met drie ingangen. Klik op **Volgende**: eerst komen de rijen, daarna de kolommen `A AND B`, `NOT C` en de uitkomst.",
+    "titel": "Waarheidstabel met drie variabelen",
+    "intro": "Hoeveel rijen heeft een tabel met drie variabelen? Je maakt de tabel van `(A AND B) OR NOT C`. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Waarheidstabel",
         "uitleg": "Een tabel met alle standen van de ingangen en de uitkomst bij elke stand. Met twee ingangen zijn er vier rijen: 00, 01, 10 en 11."
       },
       {
-        "term": "Ingang",
-        "uitleg": "Een bit dat je in een formule invult, zoals A, B of C. Elk kan 0 of 1 zijn."
+        "term": "Variabele",
+        "uitleg": "Een letter in een formule, zoals A, B of C. Elk kan 0 of 1 zijn."
       },
       {
         "term": "AND, OR en NOT",
@@ -66,15 +66,15 @@
     ],
     "onderschriften": [
       "Alleen de koppen A, B en C staan er. Hoeveel rijen komen er?",
-      "Alle 8 standen, van 000 tot 111. Met twee ingangen waren het er 4: elke extra ingang verdubbelt het aantal.",
+      "Alle 8 standen, van 000 tot 111. Met twee variabelen waren het er 4: elke extra variabele verdubbelt het aantal.",
       "`A AND B` is alleen 1 in de laatste twee rijen, 110 en 111.",
       "`NOT C` draait C om: 1, 0, 1, 0, 1, 0, 1, 0.",
       "De uitkomst is 1 als `A AND B` of `NOT C` een 1 heeft: 1, 0, 1, 0, 1, 0, 1, 1."
     ],
     "opdrachten": [
       {
-        "vraag": "Voorspel: hoeveel rijen krijgt een tabel met drie ingangen? Klik daarna op **Volgende**.",
-        "antwoord": "8 rijen. Elke extra ingang verdubbelt het aantal: 4, 8, 16."
+        "vraag": "Voorspel: hoeveel rijen krijgt een tabel met drie variabelen? Klik daarna op **Start**.",
+        "antwoord": "8 rijen. Elke extra variabele verdubbelt het aantal: 4, 8, 16."
       },
       {
         "vraag": "In welke rijen is `A AND B` gelijk aan 1?",
@@ -85,14 +85,14 @@
         "antwoord": "In rij 111. Daar is `A AND B` gelijk aan 1, dus de OR geeft toch 1."
       }
     ],
-    "kern": "Elke extra ingang verdubbelt het aantal rijen. Met een kolom per tussenstap blijft ook een grote tabel overzichtelijk."
+    "kern": "Elke extra variabele verdubbelt het aantal rijen. Met een kolom per tussenstap blijft ook een grote tabel overzichtelijk."
   },
   {
     "component": "LogicaRegels",
     "dia": 11,
     "slug": "wet-van-de-morgan",
     "titel": "De wet van De Morgan",
-    "intro": "Je schrijft `NOT (A AND NOT B)` korter, zonder dat de uitkomst verandert. Elke regel is een stap, met rechts de regel die je gebruikt. Klik op **Volgende** voor de volgende stap.",
+    "intro": "Hoe schrijf je een formule korter zonder de uitkomst te veranderen? Je ziet `NOT (A AND NOT B)`, met rechts de regel per stap. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "1 en 0",
@@ -128,7 +128,7 @@
     "slug": "tautologie-en-contradictie",
     "titel": "Tautologie en contradictie",
     "stappen": 5,
-    "intro": "Kies bovenaan een voorbeeld en klik op **Volgende** om de tabel rij voor rij in te vullen. Zijn twee kolommen in elke rij gelijk, dan zijn de formules gelijk.",
+    "intro": "Wanneer zijn twee formules echt gelijk? Kies bovenaan een voorbeeld. Klik op **Start** en daarna op **Volgende** om de tabel rij voor rij te vullen.",
     "begrippen": [
       {
         "term": "Waarheidstabel",

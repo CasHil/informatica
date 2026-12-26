@@ -1,4 +1,4 @@
-# Lesplan M2.1: Een proces als toestandsdiagram
+# Lesplan M2.1: Een apparaat beschrijven met een toestandsdiagram
 
 Je drukt op de knop bij een voetgangerslicht. De ene keer springt het licht op oranje, de andere keer gebeurt er niets, terwijl de lichten er precies hetzelfde uitzien. Het systeem onthoudt dus iets wat jij niet ziet. De leerlingen tekenen alle toestanden met pijlen ertussen en voorspellen waar je uitkomt. Daarna zetten ze hun tekening stap voor stap om in een programma.
 
@@ -10,8 +10,8 @@ Je drukt op de knop bij een voetgangerslicht. De ene keer springt het licht op o
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M1.4 Meten is niet weten: ruis en ijken |
-| **Volgende les** | M2.2 De regelkring |
+| **Vorige les** | M1.4 Meetfouten: ruis en ijken |
+| **Volgende les** | M2.2 De regelkring: meten, beslissen en bijsturen |
 | **Voorkennis** | toestanden en een overgangstabel (B3.1, B3.4); `while True`, `if`, `elif`, `sleep` en `display.show` (M1.1); `for` (D1.8) voor opdracht 5 |
 
 M1.1 liet `was_pressed()` alleen aan vwo zien: leg het op slide 10 voor iedereen uit. In B3.4 betekent een ontbrekende pijl "afgewezen", hier "blijf waar je bent"; zeg dat bij slide 7. M2.3 beantwoordt de vraag hoe je het trappenhuislicht zonder lange `sleep` programmeert: stel die vraag na opdracht 1, zonder het antwoord.
@@ -57,7 +57,7 @@ Het langste stuk uitleg achter elkaar is de code op slide 10 en 11: 7 minuten, e
 
 Daarna mondeling: "Wat doet `sleep(2000)`?" Twee seconden wachten. Wie "twee milliseconden" zegt, kent de eenheid nog niet; dat speelt bij de tijden in de code.
 
-**Slide 3, 1 minuut.** Lees de lessen van de unit voor: toestanden, de regelkring, op tijd reageren, het practicum en de eindopdracht. Vwo heeft daarna nog soepel regelen en meer dingen tegelijk.
+**Slide 3, 1 minuut.** Lees de lessen van de unit voor: toestanden, de regelkring, hoe snel een besturing moet reageren, het practicum en de eindopdracht. Vwo heeft daarna nog soepel regelen en meer taken tegelijk.
 
 ## Uitleg in kleine stappen
 
@@ -86,19 +86,11 @@ Zeg erbij dat een echt voetgangerslicht langere tijden heeft. Helpende vragen: "
 
 **Slide 10, 4 minuten.** De code van de eerste twee toestanden, één klik per denkstap. Haakt een leerling af, ga dan terug naar slide 7 en laat de cirkel of pijl aanwijzen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 (regel 1 en 2) | "Het systeem onthoudt een toestand. Dat wordt een variabele, `toestand`, en die begint op groen. De lus stopt nooit." |
-| 2 (regel 3 tot en met 6) | "Ben ik in groen? Dan laat ik G zien: de actie. Dan de pijl: is de knop ingedrukt? Dan wordt de toestand oranje. Een pijl met een knop is een `if`." |
-| 3 (regel 7 tot en met 10) | "Oranje: actie O. Deze pijl is tijd: twee seconden wachten, dan oversteken. Een pijl met tijd is een `sleep`." |
-
-Zeg erbij: "`was_pressed()` is waar als de knop is ingedrukt sinds de vorige keer dat je het vroeg." En: "Tijdens `sleep` luistert het programma niet naar de knop. Hier is dat goed, want de knop doet in oranje niets."
+De zinnen per klik staan in de notities.
 
 **Slide 11, 3 minuten.** De klas zegt voor wat elke regel doet, vóór jij het zegt.
 
-1. Klik 1 (regel 11 tot en met 14): oversteken, hetzelfde patroon. Actie V, vijf seconden wachten, dan herstel.
-2. Klik 2 (regel 15 tot en met 19): herstel. Actie G, vier seconden wachten. Zeg bij regel 18: "Drukt iemand tijdens die vier seconden op de knop, dan onthoudt de micro:bit dat. Regel 18 gooit die druk weg, want in herstel doet de knop niets."
-3. Klik 3 (regel 20): een korte pauze per ronde.
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -134,7 +126,7 @@ Zeg daarna: "Dit diagram klopt, maar met `sleep(25000)` lukt de code niet. Waaro
 
 **Slide 15, 11 minuten.** Begin pas als moment 4 tot en met 6 goed gingen. Anders doe je opdracht 1 eerst nog eens samen.
 
-Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2d. Wie opdracht 1 lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten.
+Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2d. Wie opdracht 1 lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
@@ -143,16 +135,16 @@ Havo maakt opdracht 2a, 2b en 3a, vwo opdracht 2a tot en met 2d. Wie opdracht 1 
 | 2c, 2d | verdieping | De slagboom veilig maken | 3 | extra | in de les |
 | 3 | verdieping | Van code naar diagram (b: vwo) | 5 | in de les | huiswerk |
 | 4 | verdieping | `oversteek.py` starten en aanpassen | 15 | huiswerk | huiswerk |
-| 5 | synthese | Een toestand knipperen toevoegen | 15 | extra | huiswerk |
+| 5 | synthese | Knipperen toevoegen en de knop onthouden | 20 | extra | huiswerk |
 
-Huiswerk: havo opdracht 4 (ongeveer 15 minuten, computer nodig); vwo opdracht 3, 4 en 5 (ongeveer 40 minuten). Vraag tijdens het rondlopen "Hoe controleer je dat?" (loop je tabel na met een reeks gebeurtenissen) of "Wat is je volgende stap?".
+Huiswerk: havo opdracht 4 (ongeveer 15 minuten, computer nodig); vwo opdracht 3, 4 en 5 (ongeveer 45 minuten). Vraag tijdens het rondlopen "Hoe controleer je dat?" (loop je tabel na met een reeks gebeurtenissen) of "Wat is je volgende stap?".
 
 ## Afsluiting (exit-ticket)
 
 **Slide 16, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat is het verschil tussen een toestand en een gebeurtenis? (doel 1)
-2. Het systeem zit in "oversteken" en iemand drukt op de knop. Wat gebeurt er? (doel 2; niets, er staat geen pijl)
+2. Het systeem zit in "oversteken". Dan: knop, 5 s, knop. In welke toestand zit het? (doel 2; herstel, beide drukken doen niets)
 3. Hoe wordt een toestand in code een tak? (doel 3; `elif toestand == "naam":` met de actie, en per pijl een `if` of `sleep`)
 
 Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 3 onder de 80%, laat dan aan het begin van M2.2 op het bord zien welke regel bij één cirkel en één pijl hoort. Is vraag 1 of 2 onder de 80%, laat een leerling in M2.2 eerst een nieuwe reeks gebeurtenissen volgen.
@@ -180,7 +172,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit op slide 14.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1) en `oversteek.py` (het voetgangerslicht, opdracht 4 en 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. De knop wordt in de simulatie na 3, 7, 11 en 15 seconden ingedrukt. Op een echte micro:bit zet je het hele bestand `oversteek.py` en druk je zelf op knop A.
 - Slide 4 en 7 zijn klikgestuurd. Bedien ze in het venster dat de klas ziet.

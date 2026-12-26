@@ -1,4 +1,4 @@
-# Antwoorden J1.3: Functies als waarde, map, filter en reduce
+# Antwoorden J1.3: Functies doorgeven: map, filter en reduce
 
 Alle code is uitgevoerd met Python 3.13; de uitkomsten kloppen ook met 3.11.
 
@@ -10,14 +10,14 @@ Alle code is uitgevoerd met Python 3.13; de uitkomsten kloppen ook met 3.11.
 | b (T1) | `[2, 4, 6]` |
 | c (T2) | `[False, True, False]` |
 | d (T1) | `10` |
-| e (T1) | `24` |
+| e (T1) | `30` |
 | f (T2) | `[3, 4, 4]` |
 
 Veelgemaakte fouten:
 
 - c als `[2]`: de leerling denkt dat `map` met een ja-nee-functie filtert. `map` zet elk element om, ook naar `True` of `False`.
 - d als `[1, 2, 3, 4]` of een lijst: `reduce` geeft één waarde.
-- e als 10: `plus` en `maal` verwisseld.
+- e als 10: opgeteld in plaats van vermenigvuldigd.
 - Zonder `list(...)` print `map` en `filter` een tekst als `<map object at ...>`; het adres verschilt per keer. Zet `list()` eromheen; leg niet uit waarom (J1.9, vwo).
 
 ## Opdracht 2
@@ -30,19 +30,22 @@ cijfers = [4, 8, 5, 9, 6]
 def voldoende(cijfer):
     return cijfer >= 6
 
+def onvoldoende(cijfer):
+    return cijfer < 6
+
 def verhoog(cijfer):
     return cijfer + 1
 
 def plus(a, b):
     return a + b
 
-print(list(filter(voldoende, cijfers)))   # [8, 9, 6]
+print(list(filter(onvoldoende, cijfers)))  # [4, 5]
 print(list(map(verhoog, cijfers)))        # [5, 9, 6, 10, 7]
 print(reduce(plus, cijfers, 0))           # 32
 print(reduce(plus, map(verhoog, filter(voldoende, cijfers)), 0))   # 26
 ```
 
-**a.** (T1) `[8, 9, 6]`. De regel van 1b wordt `print(list(filter(voldoende, cijfers)))`: `even` wordt `voldoende` en de lijst wordt `cijfers`. **b.** (T1) `[5, 9, 6, 10, 7]`. **c.** (T1) 32. **d.** (T2) Eerst de voldoendes `[8, 9, 6]`, dan elk +1 geeft `[9, 10, 7]`, dan het totaal 26.
+**a.** (T1) `[4, 5]`. Een cijfer is onvoldoende als het kleiner is dan 6. De regel is `print(list(filter(onvoldoende, cijfers)))`. **b.** (T1) `[5, 9, 6, 10, 7]`. **c.** (T1) 32. **d.** (T2) Eerst de voldoendes `[8, 9, 6]`, dan elk +1 geeft `[9, 10, 7]`, dan het totaal 26.
 
 Veelgemaakte fouten: `filter(voldoende(cijfers))` (haakjes: er wordt een functie aangeroepen met een lijst, `TypeError`), de argumenten omdraaien (`filter(cijfers, voldoende)`: foutmelding), en `reduce` zonder `from functools import reduce` (`NameError: name 'reduce' is not defined`). In de laatste regel mag `list(...)` ontbreken: `reduce` accepteert de uitkomst van `map` en `filter` direct.
 
@@ -55,7 +58,7 @@ Veelgemaakte fouten: `filter(voldoende(cijfers))` (haakjes: er wordt een functie
 **a.** (T2)
 
 ```python
-print(list(filter(lambda cijfer: cijfer >= 6, cijfers)))        # [8, 9, 6]
+print(list(filter(lambda cijfer: cijfer < 6, cijfers)))         # [4, 5]
 print(list(map(lambda cijfer: cijfer + 1, cijfers)))            # [5, 9, 6, 10, 7]
 print(reduce(lambda a, b: a + b, cijfers, 0))                   # 32
 ```
@@ -108,9 +111,20 @@ print(mijn_filter(cijfers, voldoende))    # [8, 9, 6]
 
 **b.** (T2) Het skelet is altijd hetzelfde: een lege lijst, een lus, een `if` met `append` en een `return`. De test die bepaalt wat erin komt, geef je mee. Hij lijkt dus op `pas_toe` uit de les, met een `if` erbij.
 
+**c.** (I) De beginwaarde is een lege lijst. De stand is de lijst tot nu toe.
+
+```python
+def stap(stand, getal):
+    if even(getal):
+        return stand + [getal]
+    return stand
+
+print(reduce(stap, [1, 2, 3, 4], []))     # [2, 4]
+```
+
 ## Exit-ticket
 
 1. (R) `dubbel` is de functie zelf; `dubbel(5)` voert hem uit en is de uitkomst (10). Veelgemaakte antwoorden: "dubbel(5) is 5 keer dubbel" of "geen verschil".
 2. (T1) `list(map(dubbel, [1, 2, 3]))` geeft `[2, 4, 6]` en `list(filter(even, [1, 2, 3, 4]))` geeft `[2, 4]`. Veelgemaakte fouten: `[2]` of `[1, 2, 3]` bij map (denkt dat map filtert), `[1, 3]` bij filter (de verkeerde kant), of het geprinte `<map object ...>` zonder `list`.
-3. (T1) `list(filter(voldoende, cijfers))`. Veelgemaakte fouten: `filter(voldoende(cijfers))` (haakjes), `list` vergeten, of `map` in plaats van `filter`.
+3. (T1) `list(filter(kort, namen))`. Veelgemaakte fouten: `filter(kort(namen))` (haakjes), `list` vergeten, of `map` in plaats van `filter`.
 4. Eigen antwoord, geen label.

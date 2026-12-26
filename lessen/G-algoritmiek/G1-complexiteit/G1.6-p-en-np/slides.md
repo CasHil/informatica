@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G1.6 P en NP"
+title: "G1.6 P en NP: makkelijk te controleren, moeilijk te vinden"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
 layout: cover
 ---
 
-# Controleren of vinden
+# P en NP: makkelijk te controleren, moeilijk te vinden
 
-P en NP
+Hier hoort een vraag van een miljoen dollar bij.
 
 <!--
-Les G1.6 (alleen vwo). Vorige les: G1.5 Goed genoeg: heuristieken. Volgende les: G2.1 De Turingmachine.
+Les G1.6 (alleen vwo). Vorige les: G1.5 Heuristieken: snel een oplossing die goed genoeg is. Volgende les: G2.1 De Turingmachine.
 Klaarleggen: wisbordjes en stiften, werkblad G1.6, exit-tickets, papier voor de puzzel.
 -->
 
@@ -21,8 +21,6 @@ clicks: 1
 ---
 
 # Een algoritme doet 2ⁿ stappen. Hoeveel bij n = 30?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['60', '900', 'ongeveer 1 miljard', 'ongeveer 1 biljoen']" :goed="2" />
 
@@ -41,7 +39,7 @@ Tweede vraag mondeling, uit B1.2: "Je zoekt met lineair zoeken in 1000 getallen.
 
 <ControleOfZoek :vast="0" />
 
-Elk getal mag je één keer gebruiken.
+Elk getal mag je één keer gebruiken. Schrijf je groep op papier.
 
 <Timer :minuten="3" />
 
@@ -73,6 +71,8 @@ clicks: 3
 
 # Hoeveel groepen zijn er? Voorspel eerst
 
+Schrijf één getal op: hoeveel groepen bij 12 getallen?
+
 <ControleOfZoek :vanaf="7" />
 
 <!--
@@ -92,11 +92,11 @@ clicks: 1
 
 Een computer test een miljard groepen per seconde.
 
-<Keuze :opties="['1 seconde', '18 minuten', '13 dagen', '36 jaar']" :goed="3" />
+<Keuze :opties="['1 seconde', '18 minuten', '13 dagen', '37 jaar']" :goed="3" />
 
 <!--
 ONTDEKKEN (0:10 tot 0:11). De klas houdt de wisbordjes tegelijk omhoog.
-2^60 = 1,15 miljoen biljoen groepen, gedeeld door een miljard per seconde: 1,15 miljard seconden, ongeveer 36,5 jaar.
+2^60 = 1,15 miljoen biljoen groepen, gedeeld door een miljard per seconde: 1,15 miljard seconden, ongeveer 37 jaar.
 Ter vergelijking: 30 getallen is één seconde, 40 getallen 18 minuten, 50 getallen 13 dagen. Tien getallen erbij maakt het duizend keer zoveel.
 Wie B of C kiest, stopt bij 40 of 50 getallen.
 De aanname van een miljard per seconde is ruim: Python haalt er ongeveer een miljoenste van.
@@ -122,9 +122,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: voorstel en controle, met stappen
-- Uitleggen: P en NP, met een voorbeeld
-- Uitleggen: de vraag P = NP
+- Uitleggen hoe je een voorstel controleert
+- Uitleggen wat P en NP zijn
+- Uitleggen wat de vraag P = NP is
 
 </Stagger>
 
@@ -140,6 +140,8 @@ clicks: 3
 ---
 
 # Een voorstel controleren is een korte lus
+
+`keuze` zegt per getal of het meedoet.
 
 ```python {all|3-5|6|all}
 def controleer(getallen, keuze, doel):
@@ -190,8 +192,8 @@ clicks: 3
 <!--
 UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: twee namen voor twee soorten problemen. Ik stel steeds een ja-of-nee-vraag: "is er een groep met som 267?"
 Klik 1, hardop: "Dit is NP. Problemen waarbij ik een voorstel in polynomiale tijd kan controleren. Zoals Daans groep. Handelsreiziger: 'is er een route onder 900 kilometer?' Een voorstel is een route, ik tel de afstanden. Rugzak en kleuren ook."
-Klik 2: "En dit is P. Problemen die ik ook in polynomiale tijd kan oplossen. Sorteren, de kortste route. Waarom ligt P in NP? Als ik het zelf snel kan oplossen, kan ik elk voorstel ook snel controleren: ik los het zelf op en vergelijk."
-Klik 3: "Het stuk van NP dat buiten P ligt. Voor handelsreiziger, rugzak en kleuren kent niemand een snelle methode. Maar niemand heeft bewezen dat het niet bestaat."
+Klik 2: "En dit is P. Problemen die ik ook in polynomiale tijd kan oplossen. Zoals: "is er een route van A naar B korter dan 10 km?" De methode van B1.9 vindt de kortste snel. Waarom ligt P in NP? Als ik het zelf snel kan oplossen, kan ik elk voorstel ook snel controleren: ik los het zelf op en vergelijk."
+Klik 3: "Het stuk van NP dat buiten P ligt. Voor handelsreiziger, rugzak, kleuren en een groep getallen met een bepaalde som kent niemand een snelle methode. Maar niemand heeft bewezen dat het niet bestaat."
 Ik zeg nadrukkelijk: NP betekent niet 'niet polynomiaal'. NP betekent: een voorstel is snel te controleren. De N staat voor 'nondeterministic', de naam komt van een machinemodel (G2).
 Ik laat weg: NP-volledig, en problemen waar het antwoord geen ja of nee is.
 -->
@@ -201,6 +203,8 @@ clicks: 1
 ---
 
 # Hoe controleer je een route onder 900 km?
+
+Je krijgt één route als voorstel.
 
 <Keuze :opties="['Alle andere routes ook rekenen', 'Het aantal steden tellen', 'Elke stad een keer langs, afstanden optellen', 'De langste afstand schrappen']" :goed="2" />
 
@@ -215,19 +219,19 @@ Wie B of D kiest, ziet niet wat bij een voorstel hoort: een volledige route met 
 clicks: 4
 ---
 
-# P, NP of onbekend? Voorspel per rij
+# Schrijf per rij op: P, NP of ?
 
 <Voorspel :breed="430" :rijen="[
-  { code: 'Sorteren', uit: 'P', bij: 'snel te vinden' },
+  { code: 'Route A–B onder 10 km?', uit: 'P', bij: 'snel te vinden' },
   { code: 'Rondreis onder 900 km?', uit: 'NP', bij: 'lengte optellen is snel' },
   { code: 'Rugzak, 500 punten?', uit: 'NP', bij: 'max 10 kg: optellen is snel' },
   { code: 'Kortste rondreis?', uit: '?', bij: 'controleren: alle rondreizen vergelijken' },
 ]" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 4 (0:23 tot 0:28). Doel 2. Per rij schrijft iedereen eerst "P of NP" op het wisbordje; daarna klik ik.
+BEGELEIDE INOEFENING en CONTROLE 4 (0:23 tot 0:28). Doel 2. Deel nu het werkblad uit. Per rij schrijft iedereen eerst "P of NP" op het wisbordje; daarna klik ik.
 De klas let op wat het voorstel is en of ik het snel kan controleren; een leerling verklaart waarom de uitkomst klopt.
-Ik doe rij 1: "Sorteren vind ik zelf snel. Dus P. En dus ook in NP."
+Ik doe rij 1: "De kortste route van A naar B vind ik zelf snel, dat was B1.9. Is die korter dan 10 km, dan is het ja. Dus P. En dus ook in NP."
 Wij doen rij 2 en 3: "Wat is het voorstel? Kan ik het snel controleren? Kan ik het snel vinden?"
 Rij 3 is de vraag "is er een rugzak met minstens 500 punten en hoogstens 10 kilo?". Jij doet rij 4 alleen: de klas schrijft. Antwoord: een vraagteken: niet snel te controleren, voor zover bekend. "Is dit de kortste?" vraagt om alle andere rondreizen te vergelijken. "Is er een rondreis onder 900 km?" is de ja-nee-vorm die wel te controleren is. Ik wijs erop dat de kortste route van A naar B (B1.9) iets anders is en gewoon in P zit.
 Wie bij rij 4 NP kiest, ziet niet dat de vorm van de vraag telt. Dan ga ik terug naar slide 11.
@@ -252,7 +256,6 @@ Heeft minder dan 80% het goed, dan zeg ik de redenering hardop: "Ik los het zelf
 
 ---
 layout: statement
-build: lines
 ---
 
 # Is alles wat je snel controleert ook snel te vinden?
@@ -287,36 +290,36 @@ Pas daarna gaat de klas zelfstandig werken.
 
 # Werk nu zelf verder op het werkblad
 
-- Opdracht 1 voor iedereen
-- Basis: opdracht 2, verdieping: opdracht 3
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Iedereen eerst opdracht 1
+- Basis: daarna opdracht 2
+- Verdieping: daarna 3d, 5a–c en 5f
+- Eerst twee minuten zonder hulp
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? De opdracht van de andere route. Ik kijk mee.
-
-</div>
+Vragen over P en NP goed? Kies verdieping.
+Vast? Eerst je buur, dan ik. Klaar? Doe de andere route.
+Thuis basis: 4. Thuis verdieping: 3a–c, 4, 5d en 5e.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 tot en met 6 goed gingen.
-Opdracht 1: 6 minuten. Daarna basis opdracht 2 (6 minuten) of verdieping opdracht 3a tot en met 3c (6 minuten).
+Opdracht 1: 6 minuten. Daarna basis opdracht 2 (6 minuten) of verdieping opdracht 3d, 5a tot en met 5c en 5f (6 minuten).
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (de opdracht van de andere route).
-Opdracht 3d, 4 (Python) en 5 zijn huiswerk. Wie bij controle 4, 5 of 6 fout had, vult eerst met mij de tweede regel van opdracht 1 in. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Huiswerk is 3a tot en met 3c, 4 (Python), 5d en 5e voor de verdieping en opdracht 4 voor de basis. Wie bij controle 4, 5 of 6 fout had, vult eerst met mij de tweede regel van opdracht 1 in. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
 
+Schrijf je antwoorden met je naam op een briefje.
+
 1. Wat is bij kleuren met 3 kleuren het voorstel, en hoe controleer je het?
 2. Wat zijn P en NP? Zit P in NP?
 3. Wat is de open vraag?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Doel 1 tot en met 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende vwo-les met één voorbeeld van een probleem in P dat ook in NP ligt.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Doel 1 tot en met 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende vwo-les met één voorbeeld van een probleem in P dat ook in NP ligt.
 Goed: (1) een kleur per gebied, kijk bij elke grens of de kleuren verschillen. (2) P is snel te vinden, bij NP is een voorstel snel te controleren, P ligt binnen NP. (3) Is P gelijk aan NP, oftewel: is alles wat je snel controleert ook snel te vinden?
 -->
 

@@ -1,4 +1,4 @@
-# Antwoorden C4.4: Beeld, pixels en kleur
+# Antwoorden C4.4: Hoe een computer beeld opslaat: pixels en kleur
 
 Alle getallen zijn met Python nagerekend. Rekenregels: aantal pixels = breedte × hoogte; bytes = pixels × bytes per pixel; 1 byte = 8 bits; 1 kB = 1000 bytes en 1 MB = 1 000 000 bytes.
 
@@ -108,11 +108,13 @@ Veelgemaakte fout: (255, 0, 255) als groen lezen. Het middelste getal is groen, 
 
 **c.** (I) 10 000 pixels × 4 bits = 40 000 bits = 5 000 bytes. Het palet is 16 × 3 = 48 bytes. Samen **5 048 bytes**, tegen 30 000 bytes met 24 bits per pixel: ongeveer 6 keer kleiner. Een palet werkt alleen als een plaatje weinig verschillende kleuren heeft.
 
-## Opdracht 7 (extra)
+## Opdracht 7
 
 **a.** (T2) De vector. De computer rekent de cirkel en de lijn voor elke grootte opnieuw uit. Een bitmap heeft een vast aantal pixels en wordt bij vergroten blokkerig.
 
 **b.** (I) Bitmap. Een foto heeft geen duidelijke vormen met een rand en één kleur, maar miljoenen kleine kleurverschillen. Die kun je niet als vormen beschrijven, dus je bewaart de kleur van elke pixel.
+
+**c.** (I) Ja. Neem een klein plaatje waarin elke pixel een andere kleur heeft, zoals 8 bij 8 pixels. De bitmap is 8 × 8 × 3 = 192 bytes. De vector moet 64 vakjes als vorm beschrijven, met plaats en kleur. Dat kost per vakje veel meer dan 3 bytes.
 
 ## Exit-ticket
 

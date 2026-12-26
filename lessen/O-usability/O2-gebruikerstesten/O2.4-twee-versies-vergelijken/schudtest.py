@@ -1,10 +1,9 @@
 import random
 
-# Vul hier de uitkomsten van de test in.
-GROEP = 20         # gebruikers per versie
-GELUKT_A = 12      # hoeveel er bij versie A slaagden
-GELUKT_B = 16      # hoeveel er bij versie B slaagden
-RONDES = 1000      # hoe vaak we de pot schudden
+GROEP = 20
+GELUKT_A = 12
+GELUKT_B = 16
+RONDES = 1000
 
 pot = [1] * (GELUKT_A + GELUKT_B) + [0] * (2 * GROEP - GELUKT_A - GELUKT_B)
 vaker = 0

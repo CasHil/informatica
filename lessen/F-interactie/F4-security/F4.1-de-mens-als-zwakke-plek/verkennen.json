@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "nepberichten-herkennen",
     "titel": "Nepberichten herkennen",
-    "intro": "Je ziet een mail, een chat of een telefoongesprek. Bedenk eerst: echt of nep, en waarom? Tik daarna op de gekleurde stukjes, of klik op **Volgende** voor het oordeel en alle aanwijzingen. Met **Probeer zelf** kies je een ander bericht (1 tot en met 7).",
+    "intro": "Is dit bericht echt of nep? Tik op de gekleurde stukjes, of klik op **Start** voor het oordeel. Met **Probeer zelf** kies je een ander bericht (1 tot en met 7).",
     "stappenMax": 1,
     "instellingen": {
       "nr": {
@@ -58,7 +58,7 @@
     "dia": 16,
     "slug": "hefbomen-van-oplichters",
     "titel": "Hefbomen van oplichters",
-    "intro": "Een nepbericht zet je onder druk, zodat je klikt of betaalt voordat je nadenkt. Bij elke klik op **Volgende** licht één stukje van de mail op, soms met de naam van de **hefboom**. Met **Probeer zelf** kies je een ander bericht (1 tot en met 7).",
+    "intro": "Waar zit de druk in een nepbericht? Klik op **Start** en daarna op **Volgende**: steeds licht een stukje op. Met **Probeer zelf** kies je een ander bericht (1 tot en met 7).",
     "props": {
       "modus": "stap",
       "namen": true
@@ -115,7 +115,7 @@
     "component": "HefboomMatrix",
     "slug": "echte-en-neppe-berichten-vergeleken",
     "titel": "Echte en neppe berichten vergeleken",
-    "intro": "Zes berichten onder elkaar, met erboven de vijf **hefbomen**. Een gevulde stip is een nepbericht, een lege ring een echt bericht dat toch druk zet. Klik op **Volgende** om de kolommen één voor één te zien.",
+    "intro": "Wat hebben de neppe berichten gemeen? Klik op **Start** en daarna op **Volgende** voor elke kolom. Een stip is een nepbericht, een lege ring een echt bericht met druk.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst: welke hefboom komt het vaakst voor? Klik door tot stap 5.",

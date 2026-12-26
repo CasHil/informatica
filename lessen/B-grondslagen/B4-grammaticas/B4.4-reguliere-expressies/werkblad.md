@@ -1,6 +1,8 @@
-# Werkblad B4.4: Reguliere expressies
+# Werkblad B4.4: Reguliere expressies: tekst zoeken met een patroon
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je beschrijft met een korte regel welke woorden mogen, en Python controleert het.
 
 Een patroon past bij een woord als het **hele** woord eraan voldoet. Dit zijn de tekens:
 
@@ -116,9 +118,9 @@ Teken de automaten op de achterkant. Geef eindtoestanden een dubbele cirkel. Een
 
 **a.** Teken de automaat bij `ab*`.
 
-**b.** Teken de automaat bij `(ab)+`.
+**b.** Teken de automaat bij `(ab)+`. Tip: na ab mag er weer een a komen. Naar welke toestand gaat die pijl?
 
-**c.** Welk patroon hoort bij deze automaat? Begin bij de pijl van q0 naar q1.
+**c.** Welk patroon hoort bij deze automaat? Begin bij de pijl van q0 naar q1. Tip: schrijf eerst drie woorden op die hij accepteert. Hoe beginnen ze, hoe eindigen ze en wat mag ertussen?
 
 ![Automaat met q0, q1 en q2: een a, dan a of b, eindigend op b](afb/begint-a-eindigt-b.svg)
 
@@ -135,3 +137,21 @@ De taal a<sup>n</sup>b<sup>n</sup> bestaat uit eerst een aantal a's en dan evenv
 **c.** Leg uit waarom geen enkel patroon precies a<sup>n</sup>b<sup>n</sup> beschrijft. Gebruik wat je weet uit de les over tellen met een automaat (B3.5).
 
 ..................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Tel hoeveel tekens `[A-Z][A-Z]` vraagt.
+- **Opdracht 1, hint 2.** Bij b mag de tweede letter wegblijven. Welk teken zet je daarvoor achter iets?
+- **Opdracht 1, hint 3.** Bij c: na `[1-9]` komen nog drie cijfers. Zet er drie keer `[0-9]` achter.
+- **Opdracht 2, hint 1.** Zoek eerst het teken `?`, `*` of `+`. Wat staat er vlak voor?
+- **Opdracht 2, hint 2.** Zeg het patroon hardop: `ab*` is een a, dan nul of meer b's.
+- **Opdracht 3, hint 1.** Controleer of je de aanhalingstekens om het patroon en om het woord hebt gezet.
+- **Opdracht 3, hint 2.** Klopt je postcodepatroon niet? Kijk bij welk woord het fout gaat, en welk stuk daarbij hoort.
+- **Opdracht 4, hint 1.** Knip de beschrijving in stukken. Maak voor elk stuk een eigen patroontje.
+- **Opdracht 4, hint 2.** Mag een heel stuk wegblijven of terugkomen? Zet er haakjes om.
+- **Opdracht 4, hint 3.** Bij b: het eerste cijfer van de minuten is 0 tot en met 5.
+- **Opdracht 5, hint 1.** Teken eerst q0 met de beginpijl. Elke letter die moet komen, is een pijl naar een volgende cirkel.
+- **Opdracht 5, hint 2.** Herhaling is een lus of een pijl terug. In welke toestand mag het woord stoppen?
+- **Opdracht 6, hint 1.** Een ster onthoudt niet hoe vaak. Wat moet je onthouden bij deze taal?

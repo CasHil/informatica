@@ -2,27 +2,25 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K2.3 Onthouden met poorten"
+title: "K2.3 De flipflop: hoe een chip één bit onthoudt"
 info: Informatica havo/vwo, keuzethema K Computerarchitectuur, subdomein K2 Digitale schakelingen.
 layout: cover
 ---
 
-# Onthouden met poorten
+# De flipflop
 
-De flipflop
+Hoe onthoudt een chip één bit?
 
 <!--
-Les K2.3. Vorige les: optellen met poorten (K2.2). Volgende les: van optelsom tot rekeneenheid (K2.4).
-Klaarleggen: wisbordjes en stiften, werkblad K2.3 (één per leerling), exit-tickets.
+Les K2.3. Vorige les: optellen met logische poorten (K2.2). Volgende les: de rekeneenheid, hoe een processor rekent (K2.4).
+Klaarleggen: wisbordjes en stiften, werkblad K2.3 (één per leerling), briefjes voor het exit-ticket. Het werkblad deel ik pas uit bij slide 15.
 -->
 
 ---
 clicks: 1
 ---
 
-# 1 + 1 + 1 in de volledige opteller: wat komt eruit?
-
-Ophalen van de vorige les. Schrijf de letter op je wisbordje.
+# Volledige opteller: wat komt uit 1 + 1 + 1?
 
 <Keuze :opties="['som 0, Ouit 1', 'som 1, Ouit 0', 'som 1, Ouit 1', 'som 0, Ouit 0']" :goed="2" />
 
@@ -40,7 +38,7 @@ layout: statement
 
 # Geeft dezelfde invoer altijd dezelfde uitvoer?
 
-Ja of nee, voor elke schakeling
+Schrijf ja of nee op je wisbordje
 
 <!--
 ONTDEKKEN (0:03 tot 0:04). De opteller deed dat altijd. Iedereen schrijft ja of nee op het wisbordje, op mijn teken omhoog.
@@ -51,9 +49,9 @@ Ik verwacht dat vrijwel iedereen ja schrijft. Ik schrijf het aantal op het bord;
 clicks: 5
 ---
 
-# Wat is Q na elke klik?
+# Wat wordt Q bij elke stap?
 
-Q is de bit die de schakeling bewaart. S en R zijn twee schakelaars.
+Q is de uitgang. S en R zijn twee schakelaars.
 
 <Poortschakeling
   :ingangen="['S', 'R']"
@@ -64,7 +62,7 @@ Q is de bit die de schakeling bewaart. S en R zijn twee schakelaars.
   ]"
   :uitgangen="[{ naam: 'Q', van: 'n1' }, { naam: 'niet Q', van: 'n2' }]"
   :tekst="[
-    'R = 1: wissen. Q is 0.',
+    'R = 1. Q is 0.',
     'S en R zijn allebei 0. Q is nog steeds 0.',
     'S = 1. Q is 1.',
     'S en R weer allebei 0, net als twee klikken terug. Q is 1.',
@@ -105,16 +103,16 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bepalen: Q na elke stap
-- Uitleggen: waarom een flipflop onthoudt
-- Opslaan: een getal in acht flipflops
+- Zeggen wat Q na elke stap is
+- Uitleggen waarom een flipflop onthoudt
+- Een getal in acht flipflops zetten
 
 </Stagger>
 
 <!--
 DOELEN (0:11 tot 0:12). De doelen komen na de ontdekking: je vond zelf dat de schakeling onthoudt.
 Per doel staan het werkwoord en het criterium op de slide: ik kom er bij het exit-ticket op terug.
-Waarom dit ertoe doet: elk geheugen begint met een bit dat blijft. Registers in de processor, zoals de accumulator A uit E1.3, zijn acht van zulke flipflops naast elkaar.
+Waarom dit ertoe doet: elk geheugen begint met een bit dat blijft. Registers in de processor, zoals de accumulator A uit E1.3, zijn een rij van zulke flipflops.
 -->
 
 ---
@@ -173,7 +171,7 @@ clicks: 1
 | 0 | 1 | 0 | wissen |
 | 0 | 0 | blijft zoals het was | vasthouden |
 
-<div v-click="1" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">S = 1 en R = 1 tegelijk mag niet. Dan wordt niet Q ook 0.</div>
+<div v-click="1">S = 1 en R = 1 tegelijk mag niet. Dan zijn Q en niet Q allebei 0.</div>
 
 <!--
 UITLEG stap 2 (0:15 tot 0:17). Eén nieuw idee: de drie commando's. De waarheidstabel van een flipflop heeft een kolom die verwijst naar "wat het was". Dat is nieuw in deze tabel: tot nu toe kwam elke tabel zonder die kolom uit.
@@ -187,14 +185,14 @@ clicks: 4
 
 # Q begint op 0. Wat is Q na elke stap?
 
-Schrijf alle vier op je wisbordje. Dan klikken.
+Schrijf alle vier de waarden van Q op je wisbordje.
 
 <Voorspel :rijen="[
   { code: 'S = 1, R = 0', uit: 'Q = 1' },
   { code: 'S = 0, R = 0', uit: 'Q = 1' },
   { code: 'S = 0, R = 1', uit: 'Q = 0' },
   { code: 'S = 0, R = 0', uit: 'Q = 0' },
-]" :breed="220" />
+]" :breed="260" />
 
 <!--
 CONTROLE 4 (0:17 tot 0:19). Doel 1. Iedereen schrijft vier keer 0 of 1 (of "1 1 0 0") en houdt het tegelijk omhoog. Daarna klik ik de uitkomsten één voor één.
@@ -219,10 +217,10 @@ clicks: 5
   :uitgangen="[{ naam: 'Q', van: 'n1' }, { naam: 'niet Q', van: 'n2' }]"
   :tekst="[
     'Q is 0 en niet Q is 1. S en R zijn 0: dit blijft zo.',
-    'Ik zet S op 1. Een tik is een ronde waarin alle poorten opnieuw rekenen. Die is er nog niet.',
+    'S staat nu op 1. De poorten rekenen pas in de volgende tik.',
     'Tik 1: de onderste NOR krijgt S = 1, dus zijn uitvoer wordt 0.',
     'Tik 2: de bovenste NOR ziet R = 0 en niet Q = 0, dus Q wordt 1.',
-    'Ik zet S weer op 0.',
+    'S gaat weer naar 0.',
     'Tik 3: de onderste NOR ziet S = 0 en Q = 1, dus de uitvoer blijft 0. Q blijft 1.',
   ]"
   :hoog="260"
@@ -293,12 +291,12 @@ clicks: 1
 
 # Zet het getal 37 in acht flipflops
 
-Schrijf de acht bits op je wisbordje, van links naar rechts.
+Eerst opdracht 1. Schrijf daarna de acht bits op je wisbordje.
 
 <Register :waarden="[0, 37]" :tekst="['Welke flipflops staan aan?', '37 = 32 + 4 + 1']" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 7 (0:30 tot 0:35). Werkblad opdracht 1.
+BEGELEIDE INOEFENING en CONTROLE 7 (0:30 tot 0:35). Nu deel ik het werkblad uit. Eerder niet, want het kader verklapt de commando's. Werkblad opdracht 1.
 Ik doe 1a voor: "Q begint op 0. S = 1, R = 0: Q wordt 1. Dan S = 0, R = 0: Q blijft 1." Wij doen 1b samen. Jij doet 1c alleen.
 Daarna dit wisbordje: 37 in acht bits. Goed: 00100101. Wie 10100100 schrijft, heeft de gewichten omgedraaid (128 staat links, niet rechts).
 Eerst laat ik ze voorspellen, dan klik ik. Heeft minder dan 80% het goed, dan doen we opdracht 3a samen en kort ik het zelfstandig werken in.
@@ -309,15 +307,11 @@ Eerst laat ik ze voorspellen, dan klik ik. Heeft minder dan 80% het goed, dan do
 # Werk nu zelf verder op het werkblad
 
 - Havo: 2, 3 en 4
-- Vwo: 3, 5 en 6
-- De eerste twee minuten werk je alleen
+- Vwo: 3a, 3c, 5 en 6
+- Eerst twee minuten alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 7. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 7. Thuis havo: 7a, 7b en de rest. Thuis vwo: 3b, 3d en 7.
 
 <Timer :minuten="11" />
 
@@ -347,7 +341,7 @@ Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 go
 layout: end
 ---
 
-# Optellen en onthouden: wat kan een chip nog meer?
+# Wat kan een chip nog meer?
 
 Volgende les: een schakeling die optelt, aftrekt en meer
 

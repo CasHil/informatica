@@ -1,4 +1,4 @@
-# Antwoorden E1.3: Ophalen en uitvoeren
+# Antwoorden E1.3: Hoe een processor je programma uitvoert
 
 ## Opdracht 1
 
@@ -89,6 +89,8 @@ A: 12 teller: 5
 **b.** (R) Allebei in het werkgeheugen, in dezelfde rij cellen. Handig: een ander programma draaien is alleen andere inhoud in het geheugen zetten; de machine blijft hetzelfde. Dit heet de Von Neumann-architectuur.
 
 **c.** (I) Opdrachten en getallen gaan over dezelfde bus. De processor kan niet tegelijk een opdracht ophalen en een getal lezen, dus soms wacht hij. Dat knelpunt heet de Von Neumann-bottleneck.
+
+**d.** (I) Winst: de processor kan tegelijk een opdracht ophalen en een getal lezen. Moeilijker: een programma is dan niet meer gewoon gegevens. Een nieuw programma laden kost een aparte weg. Ook kun je de ruimte niet vrij verdelen tussen opdrachten en getallen. Dit heet de Harvard-architectuur.
 
 ## Exit-ticket
 

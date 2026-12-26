@@ -1,4 +1,4 @@
-# Lesplan L1.4: Wat gebeurt er als het druk wordt?
+# Lesplan L1.4: Drukte op het netwerk
 
 Drie afzenders sturen elk een pakketje, maar de router geeft er maar twee tegelijk door. De klas houdt de rij bij. Eerst lijkt er niets aan de hand, dan valt er steeds iets weg. En als iedereen dat opnieuw stuurt? Dan wordt het alleen maar drukker. De leerlingen rekenen een volle rij door en leren hoe computers op het internet elkaar de ruimte geven.
 
@@ -10,8 +10,8 @@ Drie afzenders sturen elk een pakketje, maar de router geeft er maar twee tegeli
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L1.3 Betrouwbaar over een onbetrouwbaar net |
-| **Volgende les** | L2.1 Adressen en routes |
+| **Vorige les** | L1.3 Wat als een pakketje zoekraakt? |
+| **Volgende les** | L2.1 IP-adressen en routes |
 | **Voorkennis** | bevestiging, time-out en opnieuw sturen (L1.3); een protocol als afspraak over formaat en volgorde (L1.1); het pakketje met Aan, Van en stuknummer (E1.6), de router die een pakketje doorgeeft (E1.7), de spoortabel (D1.8), `for` en `range` (D1.8, alleen voor de huiswerkopdracht) |
 
 **Aansluiting.** In E1.6 en E1.7 had een router altijd tijd voor het volgende pakketje. Deze les haalt dat weg: een router geeft maar een beperkt aantal pakketjes per tik door. L1.3 eindigde met de vraag wat er gebeurt als er veel kwijtraakt omdat het druk is; daar begint deze les. Uit L1.3 komen bevestiging, time-out en opnieuw sturen; in dit model duurt de time-out precies één tik. Uit L1.1 komt het idee van een protocol als afspraak: de regel "één erbij, bij verlies de helft" is zo'n afspraak. Het woord venster gebruikt de les niet; zeg "hoeveel pakketjes de afzender per ronde stuurt". Een tik is een rekenstapje van het model; de spoortabel kennen de leerlingen uit D1.
@@ -85,14 +85,7 @@ Helpt het, vraag dan: "Hoeveel komt erbij, hoeveel gaat eruit? Waar blijft het v
 
 **Slide 8, 5 minuten.** Router: 2 per tik, 6 plekken; binnen per tik 4, 4, 4, 1, 1, 1. Eén klik per tik. Zeg bij elke tik dezelfde drie vragen: "Wat komt erbij? Past het in de rij? Wat gaat eruit?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Er komen 4 binnen en de rij is leeg. Alles past. De router stuurt er 2 door, er blijven er 2. Het laatste pakketje heeft er 3 vóór zich: 1 tik wachten." |
-| 2 | "Weer 4. De rij heeft er 2, er is plek voor 4: past precies. De router stuurt er 2, er blijven er 4. Het laatste pakketje wacht 2 tikken." |
-| 3 | "Weer 4, maar de rij heeft al 4 van de 6. Plek voor 2, dus 2 vallen weg: het gele. De router stuurt er 2, er blijven er 4." |
-| 4 | "Nu maar 1 binnen. Past. Er gaan er 2 uit en er komt er 1 bij: de rij wordt 3." |
-| 5 | "Weer 1 binnen, 2 eruit. De rij is 2 en de wachttijd nog 1." |
-| 6 | "De rij loopt leeg: 1 over. De twee weggevallen pakketjes komen niet terug." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 3 zegt de klas de drie vragen mee. Benadruk de volgorde: eerst binnen, dan wegvallen, dan versturen. Een andere volgorde geeft andere getallen.
 
@@ -116,7 +109,7 @@ Wat een fout antwoord betekent:
 - Moment 1a, verlies: haalt wachten en wegvallen door elkaar.
 - Moment 1b, ja: haalt capaciteit en plekken in de rij door elkaar.
 - Moment 1, A (0): denkt dat wie achter vier anderen staat niet wacht. B (1): telt een tik te weinig. D (4): telt pakketjes in plaats van tikken.
-- Moment 2, A of B: trekt het versturen af voordat de plekken geteld zijn. C: trekt de 2 af van de rij in plaats van van de plekken.
+- Moment 2, A of B: trekt het versturen af voordat de plekken geteld zijn. C: noemt het aantal vrije plekken (2), niet wat er wegvalt.
 - Moment 2b, ja: ziet een weggevallen pakketje als nog wachtend.
 - Moment 3, A: denkt dat opnieuw sturen het oplost. B of D: ziet de rij niet als het knelpunt.
 - Moment 4, B (6): blijft hetzelfde sturen. C (7): doet er één bij, zoals bij succes. D (12): haalt opnieuw sturen en halveren door elkaar.
@@ -132,7 +125,7 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 10 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders doe je eerst opdracht 1c klassikaal en kort je in tot 8 minuten. Opdracht 2 tot en met 5 kunnen op papier.
 
-De route staat op de slide: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 5. Wie opdracht 1 lastig vond, begint met 1c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, gaat door met opdracht 5 of 6.
+De route staat op de slide: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 5. Wie opdracht 1 lastig vond, begint met 1c. De eerste twee minuten werkt iedereen alleen. Wie klaar is: havo doet opdracht 7, vwo 2e tot en met 2g. Achter op het werkblad staan hints: die lees je voordat je je buur of mij vraagt.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -140,10 +133,11 @@ De route staat op de slide: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 
 | 2 | verdieping | Hoeveel afzenders kan de router aan? | a tot en met d in de les (3 min), e tot en met g extra | a tot en met d in de les (3 min), e tot en met g huiswerk |
 | 3 | verdieping | Uitleggen: opnieuw sturen en drukte thuis | in de les (3 min) | overslaan |
 | 4 | vastzetting | De zaagtand voortzetten | in de les (4 min) | in de les (3 min) |
-| 5 | verdieping | Waarom Sam en Noor naar elkaar toe groeien | extra | a tot en met c in de les (4 min), d huiswerk |
+| 5 | verdieping | Waarom Sam en Noor naar elkaar toe groeien | niet | a tot en met c in de les (4 min), d huiswerk |
 | 6 | synthese | Python: de router en de afzenders | huiswerk (20 min) | huiswerk (20 min) |
+| 7 | synthese | Een afzender die niet afremt | extra | extra |
 
-Huiswerk: havo opdracht 6 en wat niet af is (ongeveer 25 minuten), vwo opdracht 6, 2e tot en met 2g en 5d (ongeveer 25 tot 30 minuten). Opdracht 6 gebruikt een functie, `for` met `range` en `len`, `if`, `//`, `min` en `max`. `min` en `max` staan uitgelegd op het werkblad.
+Huiswerk: havo opdracht 6 en wat niet af is (ongeveer 25 minuten), vwo opdracht 6, 2e tot en met 2g en 5d (ongeveer 25 tot 30 minuten). Opdracht 6 gebruikt een functie, `for` met `range` en `len`, `if`, `//`, `min` en `max`. `min` en `max` staan uitgelegd op het werkblad. Wie thuis geen computer heeft, doet 6a en 6e op papier.
 
 Wie bij de wisbordjes onder de 80% zat, maakt de eerste minuten met jou opdracht 1c. Vraag tijdens het rondlopen: "Wat is je volgende stap?" (opdracht 2 en 3) of "Hoe controleer je dat?" (opdracht 4 en 5).
 
@@ -151,7 +145,7 @@ Wie bij de wisbordjes onder de 80% zat, maakt de eerste minuten met jou opdracht
 
 **Slide 17, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Een router stuurt 2 per tik door en er komen 4 binnen. De rij is leeg. Hoe lang is de rij na tik 1, en hoe lang wacht het laatste pakketje? (doel 1: rij 2, wachttijd 1 tik)
+1. In een lege rij van 6 plekken komen 6 pakketjes. De router stuurt 2 per tik. Hoe lang is de rij na tik 1? Hoe lang wacht het laatste pakketje? (doel 1: rij 4, wachttijd 2 tikken)
 2. Waarom lost opnieuw sturen een volle rij niet op? (doel 2: het telt mee als extra aanbod; er komt meer binnen dan eruit kan, dus de rij blijft vol)
 3. Noor stuurt 8 en alles past. Wat stuurt Noor de volgende ronde? En als er iets wegvalt? (doel 3: 9; 4)
 
@@ -163,7 +157,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %, "opnieuw sturen helpt wel" �
 
 - **Havo:** spoortabellen uitrekenen (opdracht 1 en 2a tot en met 2d), uitleggen waarom opnieuw sturen niet helpt (3) en de zaagtand voortzetten (4). Geen formules.
 - **Vwo:** een grotere rij die het verlies uitstelt maar de wachttijd vergroot (opdracht 2e tot en met 2g, huiswerk), en redeneren waarom halveren de afzenders gelijk maakt en "één eraf" niet (5).
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** opdracht 7, op papier.
 - **Meer steun nodig:** opdracht 1c, waar tik 1 al is ingevuld.
 
 ## Misconcepties
@@ -179,8 +173,8 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Het kader bovenaan verklapt de ontdekking: deel het blad uit na slide 5.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
 - Een computer met Python voor opdracht 6 (thuis).
 - Over het woord venster: echt TCP noemt het aantal onbevestigde pakketjes dat tegelijk onderweg mag zijn het venster. In de les heet dat "hoeveel pakketjes de afzender per ronde stuurt".
 - Het model is een vereenvoudiging: echte routers verwerken miljoenen pakketjes per seconde, hebben grotere rijen en werken niet in vaste tikken. De regel "één erbij, bij verlies de helft" is de kern van de congestiebeheersing van TCP, maar echt TCP heeft meer fasen (V. Jacobson (1988), Congestion Avoidance and Control, ACM SIGCOMM '88, https://doi.org/10.1145/52324.52356; D.-M. Chiu & R. Jain (1989), Computer Networks and ISDN Systems 17(1), 1–14, https://doi.org/10.1016/0169-7552(89)90019-6; geraadpleegd 2026-12-08).

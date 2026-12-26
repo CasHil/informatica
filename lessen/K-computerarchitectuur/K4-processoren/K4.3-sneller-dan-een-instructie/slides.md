@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "K4.3 Sneller dan één instructie tegelijk"
+title: "K4.3 Snellere processors: pijplijn en meer kernen"
 info: Informatica vwo, keuzethema K Computerarchitectuur, subdomein K4 Variatie in computerarchitectuur.
 layout: cover
 ---
 
 # Sneller dan één instructie tegelijk
 
-Pijplijn en kernen
+Waarom wachten als je al kunt beginnen?
 
 <!--
-Les K4.3 (alleen vwo). Vorige les: K3.3 sprongen en lussen. Er is geen volgende les in thema K.
+Les K4.3 (alleen vwo). Vorige les: K4.1 (waarom chips verschillen). Volgende les: K4.2 (eindopdracht).
 Klaarleggen: wisbordjes en stiften, werkblad K4.3 (één per leerling), exit-tickets.
 -->
 
@@ -22,7 +22,7 @@ clicks: 1
 
 # 4 instructies van elk 3 stappen. Hoeveel stappen?
 
-Achter elkaar uitgevoerd. Schrijf de letter op je wisbordje.
+Elke instructie begint pas als de vorige klaar is.
 
 <Keuze :opties="['4', '12', '7', '16']" :goed="1" />
 
@@ -48,12 +48,12 @@ ONTDEKKEN (0:03 tot 0:04). Elke lading doorloopt drie stappen van een uur. Wat i
 
 # Plan het zelf op je werkblad
 
-Eén wasmachine, één droger, één persoon die opvouwt. Elk apparaat doet één lading tegelijk.
+Eén wasmachine, één droger, één persoon die opvouwt. Elk doet één lading tegelijk. Doe opdracht 1.
 
 <Band scenario="was" />
 
 <!--
-ONTDEKKEN (0:04 tot 0:08). Tweetallen vullen op het werkblad (opdracht 1a) een tabel met uren in en schrijven op hoe lang het duurt.
+ONTDEKKEN (0:04 tot 0:08). Vouw het blad dubbel: alleen opdracht 1 is nu nodig. Tweetallen vullen op het werkblad (opdracht 1a) een tabel met uren in en schrijven op hoe lang het duurt.
 Regels: een lading mag pas drogen als hij gewassen is, en pas opvouwen als hij droog is.
 Ik loop rond en kijk wie achter elkaar plant (12 uur) en wie overlapt (6 uur). Ik zeg niet welke goed is.
 Ik vraag aan wie 12 heeft: "Wat doet de wasmachine in uur 2?" (niets)
@@ -81,9 +81,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitrekenen: klokslagen van een pijplijn
-- Uitleggen: waarom een sprong twee kost
-- Bepalen: welke taken tegelijk kunnen
+- Klokslagen van een pijplijn uitrekenen
+- Uitleggen waarom een sprong tijd kost
+- Bepalen welke taken tegelijk kunnen
 
 </Stagger>
 
@@ -100,11 +100,7 @@ clicks: 7
 
 <Band scenario="band" />
 
-<div v-click="7" class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-n instructies kosten n + 2 klokslagen.
-
-</div>
+<p v-click="7">n instructies kosten n + 2 klokslagen.</p>
 
 <!--
 UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee. Nu met instructies in plaats van ladingen: ophalen, decoderen, uitvoeren, elk een klokslag.
@@ -138,10 +134,12 @@ clicks: 9
 <Band scenario="sprong" />
 
 <!--
-UITLEG stap 2 en VOORDOEN (0:15 tot 0:21). Bij klik 3 en 4 laat ik de klas eerst voorspellen: "Welke cel haalt hij nu op, en weet hij al dat hij springt?" Waarop de klas let: de teller en de gele vakjes. Na klik 5 legt een leerling uit waarom cel 2 en 3 weg moeten. Ik loop de cellen regel voor regel na en noem de teller hardop.
+UITLEG stap 2 en VOORDOEN (0:15 tot 0:21). Bij klik 3 en 4 laat ik de klas eerst voorspellen: "Welke cel haalt hij nu op, en weet hij al dat hij springt?" Waarop de klas let: de teller en de gele vakjes. Na klik 5 legt een leerling uit waarom cel 2 en 3 weg moeten. Haakt iemand af, dan doe ik klik 3 en 4 opnieuw. Ik loop de cellen regel voor regel na en noem de teller hardop.
+Klik 1: cel 0 wordt opgehaald, de teller wordt 1. Klik 2: cel 0 wordt gedecodeerd en hij haalt cel 1 op.
 Klik 3: SPRING 4 wordt gedecodeerd, maar de teller staat nog op 2: de machine haalt cel 2 op. De machine gokt dat het geen sprong is.
 Klik 4: SPRING 4 wordt uitgevoerd, de teller wordt 4. Cel 2 en 3 zitten al in de band, ze zijn fout en gaan weg (gele vakjes).
 Klik 5: nu pas wordt cel 4 opgehaald. Dat kost twee klokslagen.
+Klik 6 tot en met 8: de pijplijn loopt weer vol met TEL, BEWAAR en STOP.
 Klik 9: vijf instructies, 9 klokslagen. Op het bord: klokslagen = instructies + 2 + 2 per genomen sprong.
 Dat geldt in ons model. Sprongen die niet genomen worden, zoals SPRING0 bij A niet nul, kosten niets.
 -->
@@ -196,6 +194,8 @@ clicks: 3
 
 # Samen: de lus die 4 keer 2 uitrekent
 
+Welke sprongen neemt de machine? Vul opdracht 2 in.
+
 <div v-click="1">
 
 19 instructies uitgevoerd.
@@ -204,13 +204,13 @@ clicks: 3
 
 <div v-click="2">
 
-De sprong terug (SPRING 0) twee keer, de sprong naar STOP (SPRING0 8) een keer: 3 sprongen.
+De sprong terug (SPRING 0) twee keer, de sprong naar STOP (SPRING0 8) één keer: 3 sprongen.
 
 </div>
 
 <div v-click="3">
 
-19 + 2 + 3 × 2 = 27 klokslagen. Zonder pijplijn: 57 stappen.
+19 + 2 + 3 × 2 = 27 klokslagen. Zonder pijplijn: 57 klokslagen.
 
 </div>
 
@@ -225,7 +225,7 @@ Jij doet (2 min): je maakt 2d en 2e af. Daarna controle 4.
 clicks: 1
 ---
 
-# Dezelfde lus voor 7 keer 3. Hoeveel klokslagen?
+# De lus voor 7 keer 3: hoeveel klokslagen?
 
 27 instructies, 4 genomen sprongen.
 
@@ -246,16 +246,12 @@ Heeft minder dan 80% het goed, dan lopen we opdracht 2d en 2e samen na en wijzen
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Klaar? 6 en 7. Thuis basis: 5 en 6. Thuis verdieping: 6 en de rest.
 
 <Timer :minuten="12" />
 
 <!--
-ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6). Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 3.
+ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 en 7). Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 3.
 Basis: opdracht 3 (6 min) en 4 (5 min). Verdieping: opdracht 3 (5 min), 4d en 4e (2 min) en het begin van 5 (5 min). De rest is huiswerk.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Op papier; opdracht 6 heeft een computer nodig.
 -->
@@ -284,5 +280,5 @@ layout: end
 Waarom hebben een telefoon en een supercomputer andere chips?
 
 <!--
-AFRONDING (0:49 tot 0:50). Slotvraag, geen controle: dezelfde trucs, maar een telefoon heeft zuinige kernen en een supercomputer duizenden. Dit is de variatie van K4. Ik beloof niets voor een volgende les.
+AFRONDING (0:49 tot 0:50). Slotvraag, geen controle: dezelfde trucs, maar een telefoon heeft zuinige kernen en een supercomputer duizenden. Dit is de variatie van K4. Volgende les: de eindopdracht K4.2.
 -->

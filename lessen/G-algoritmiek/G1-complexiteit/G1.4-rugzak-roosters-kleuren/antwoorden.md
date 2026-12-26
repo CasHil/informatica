@@ -1,4 +1,4 @@
-# Antwoorden G1.4: Meer moeilijke problemen
+# Antwoorden G1.4: Rugzak, rooster en kleuren: meer moeilijke problemen
 
 Alle getallen zijn met Python nagerekend (aantal rugzakken, kleuringen, tijden bij 10⁹ kandidaten per seconde).
 
@@ -74,14 +74,18 @@ Veelgemaakte fouten: 2 · 50 = 100 of 50² = 2500 in plaats van 2⁵⁰.
 ## Exit-ticket
 
 1. (T1) Slaapzak, kookset, eten, boek: 3 + 2 + 3 + 2 = 10 kg, past. Punten: 7 + 5 + 8 + 3 = 23 (doel 1). Veelgemaakte antwoorden: past niet, omdat 10 kg "niet onder de 10" is (de functie geeft alleen -1 bij meer dan 10), en 8 kg of 20 punten (een voorwerp vergeten).
-2. (T1) 3¹⁰ = 59 049 (doel 2). Veelgemaakte antwoorden: 30 (10 × 3) en 100 (10²): keer drie met plus drie of een macht verward.
+2. (T1) 3⁹ = 19 683 (doel 2). Veelgemaakte antwoorden: 27 (9 × 3) en 81 (9²): keer drie per knoop verward met één keer vermenigvuldigen of een andere macht.
 3. (T2) Kleuren: de kinderen zijn knopen, een ruzie is een kant, de teams zijn kleuren (doel 3). Veelgemaakte antwoorden: rugzak ("verdelen over"), of geen van beide.
+
+## Opdracht 7 (extra)
+
+(I) Geef een knoop kleur 1, al zijn buren kleur 2, hun buren weer kleur 1, en zo verder. Een knoop die al een kleur heeft, controleer je alleen. Botsen twee buren, dan kan het niet: je had nergens iets te kiezen. Hangt de graaf niet aan elkaar, begin dan opnieuw in een los deel. Je bekijkt elke knoop en elke kant maar een paar keer, dus het werk groeit lineair met hun aantal. Met twee kleuren is dit dus geen moeilijk probleem, met drie kleuren kent niemand zo'n snelle methode.
 
 ## Controlemomenten (slides)
 
 - Moment 1 (slide 7): Nee, de lijst voorwerpen is de kandidaat en 30 is de waarde.
 - Moment 2 (slide 8): 4 + 3 + 2 + 1 + 2 = 12 kg, dus antwoord B.
-- Moment 3 (slide 9): 2²⁰ = 1 048 576, ruim een miljoen, antwoord D.
+- Moment 3 (slide 9): 2³⁰ = 1 073 741 824, ruim een miljard, antwoord D.
 - Moment 4 (slide 11): alleen kant A-H botst, antwoord C.
 - Moment 5 (slide 14): klussen met dezelfde medewerker (kant), tijdvakken: kleuren, antwoord B.
 - Moment 6 (slide 16): rugzak, geen, kleuren.

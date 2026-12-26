@@ -1,4 +1,4 @@
-# Antwoorden I1.1: Wat noemen we intelligent?
+# Antwoorden I1.1: Wanneer noem je een computer intelligent?
 
 ## Opdracht 1
 
@@ -6,7 +6,7 @@ Systeem 1 en 2 (T1), systeem 3 en 4 (T2).
 
 | Systeem | Wat is nieuw? | Doet het daar iets goeds mee? | Vaste regels (V) of AI (A)? |
 | --- | --- | --- | --- |
-| 1. Verkeerslicht | Niets: het wisselt altijd op dezelfde tijd | Er is niets nieuws om mee om te gaan | V |
+| 1. Verkeerslicht | Niets: het wisselt altijd op dezelfde tijd | Streep: er is niets nieuws om mee om te gaan | V |
 | 2. Stemassistent | Een zin die nog nooit is gezegd | Ja, hij begrijpt hem meestal toch | A |
 | 3. Webwinkel met lijstje van een medewerker | Een klant die iets anders koopt | Alleen als de medewerker het had opgeschreven | V |
 | 4. Vertaal-app | Een zin die nog nooit is vertaald | Ja, de vertaling is meestal bruikbaar | A |
@@ -15,7 +15,7 @@ Let op bij systeem 3: een lijstje dat een mens schreef, zijn vaste regels. Een k
 
 ## Opdracht 2
 
-**a.** (R) Bijvoorbeeld: "Kijk wat het systeem doet bij een situatie die niemand vooraf had uitgeschreven. Gaat het daar goed mee om, dan is het gedrag intelligent." Elk antwoord met "nieuwe situatie" en "goed mee omgaan" is goed.
+**a.** (T1) Bijvoorbeeld: "Kijk wat het systeem doet bij iets wat niemand vooraf had uitgeschreven. Gaat het daar goed mee om, dan is het gedrag intelligent. Een navigatie-app die een nieuwe afsluiting omzeilt, is zo'n voorbeeld." Goed met "nieuwe situatie", "goed mee omgaan" en een eigen voorbeeld dat klopt.
 
 **b.** (T1)
 
@@ -61,6 +61,8 @@ Test met `antwoord("Ik vind school moeilijk")`; dat geeft `Hoe gaat het op schoo
 - `antwoord("Wat is 2 + 2?")` geeft ook `Wat denk jij zelf?`.
 
 Een programma met vaste regels doet alleen goed wat de maker bedacht. Elke nieuwe situatie vraagt een nieuwe regel.
+
+**d.** (I) Nee. Je kunt eindeloos veel zinnen bedenken, ook na een miljoen regels. Een goed antwoord zegt dat er altijd een zin is die de maker niet voorzag. Ook goed: een regel die op een woord let, past soms bij een zin die iets anders bedoelt.
 
 ## Exit-ticket
 

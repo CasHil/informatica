@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "G1.4 Meer moeilijke problemen: rugzak, roosters, kleuren"
+title: "G1.4 Rugzak, rooster en kleuren: meer moeilijke problemen"
 info: Informatica havo/vwo, keuzethema G Algoritmiek, berekenbaarheid en logica, subdomein G1 Complexiteit.
 layout: cover
 ---
 
-# Moeilijke problemen
+# Rugzak, rooster en kleuren
 
-Rugzak, roosters en kleuren
+Hoe weet je dat het niet beter kan?
 
 <!--
-Les G1.4. Vorige les: het handelsreizigersprobleem (G1.3). Volgende les: goed genoeg, heuristieken (G1.5).
+Les G1.4. Vorige les: het handelsreizigersprobleem (G1.3). Volgende les: heuristieken, snel een oplossing die goed genoeg is (G1.5).
 Klaarleggen: wisbordjes en stiften, werkblad G1.4 (één per leerling, met de figuren), exit-tickets.
 -->
 
@@ -20,7 +20,7 @@ Klaarleggen: wisbordjes en stiften, werkblad G1.4 (één per leerling, met de fi
 clicks: 1
 ---
 
-# Eén element erbij: wat gebeurt er met 2ⁿ stappen?
+# n wordt 1 groter. Wat doet 2ⁿ?
 
 <Keuze :opties="['Eén stap erbij', 'n stappen erbij', 'Twee keer zoveel stappen', 'Het blijft gelijk']" :goed="2" />
 
@@ -39,7 +39,7 @@ class: cols-2-slide
 
 # Je rugzak mag 10 kilo wegen
 
-Kies wat je meeneemt, met zoveel mogelijk punten.
+Haal zoveel mogelijk punten. Schrijf op wat je meeneemt, met kilo's en punten.
 
 <div class="cols-2">
 <div>
@@ -98,7 +98,7 @@ Klik 1 tot 3: 2, 4, 8. Elk voorwerp verdubbelt het aantal. Ik vraag: "Waarom ver
 Klik 4: 8 voorwerpen, 256 rugzakken: dat was onze rij. Klik 5: 20 voorwerpen, ruim een miljoen.
 Klik 6 en 7: bij 40 voorwerpen duurt het 18 minuten en bij 60 voorwerpen 37 jaar, bij een miljard rugzakken per seconde.
 Ik zeg waar de klas op let: wat het getal doet bij elk voorwerp erbij. Een leerling verklaart waarom het verdubbelt.
-Ik zeg: "Een echte verhuizer heeft honderden spullen." De ontdekking: om zeker de beste te weten moet je alles proberen, en dat groeit met 2ⁿ.
+Ik zeg: "Een echte verhuizer heeft honderden spullen." De ontdekking: wie geen slimmere manier kent, moet alles proberen, en dat groeit met 2ⁿ.
 -->
 
 ---
@@ -109,9 +109,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Nakijken: antwoord en aantal stappen noteren
-- Uitrekenen: het aantal kandidaten, 2ⁿ of 3ⁿ
-- Indelen: R, K of G, met reden
+- Een oplossing nakijken en de stappen tellen
+- Uitrekenen hoeveel mogelijke oplossingen er zijn
+- Een situatie indelen als rugzak of kleuren
 
 </Stagger>
 
@@ -142,7 +142,7 @@ def controleer(keuze):
 <!--
 UITLEG stap 1 en VOORDOEN (0:13 tot 0:16). Eén nieuw idee: een kandidaat nakijken kost n stappen. De lijsten gewichten en waarden zijn de kolommen van slide 3; keuze is een lijst van nullen en enen (1 is meenemen).
 Ik denk hardop, per klik:
-Klik 1 (regel 4 tot 7): "Ik loop één keer langs alle voorwerpen. Bij elk vraag ik: neem ik het mee? Zo ja, dan tel ik de kilo's en de punten erbij. Acht voorwerpen, acht keer kijken. Dat zijn n stappen."
+Klik 1 (regel 4 tot 7), met na elk voorwerp gewicht en waarde hardop: "Ik loop één keer langs alle voorwerpen. Bij elk vraag ik: neem ik het mee? Zo ja, dan tel ik de kilo's en de punten erbij. Acht voorwerpen, acht keer kijken. Dat zijn n stappen."
 Klik 2 (regel 8 tot 10): "Dan één vraag: is het te zwaar? Ja: min 1, de rugzak telt niet. Nee: dan geef ik de punten terug."
 Voorbeeld: keuze = [0, 1, 0, 1, 1, 1, 1, 0] geeft 30. Ik zeg erbij: nakijken is dus snel, ook bij 1000 voorwerpen (1000 stappen). Het probleem is het zoeken van de beste.
 CONTROLE 1 (wisbordje, doel 1): "Is '30 punten' een kandidaat van het rugzakprobleem, ja of nee?" Goed: nee, de lijst met gekozen voorwerpen is de kandidaat en 30 is de waarde ervan.
@@ -168,14 +168,14 @@ Daarna vraag ik: "Hoeveel stappen kostte dit nakijken?" (vijf voorwerpen aangevi
 clicks: 1
 ---
 
-# Twintig voorwerpen. Hoeveel rugzakken zijn er?
+# Dertig voorwerpen. Hoeveel rugzakken zijn er?
 
-<Keuze :opties="['40', '400', 'Ongeveer een miljard', 'Ongeveer een miljoen']" :goed="3" />
+<Keuze :opties="['60', '900', 'Ongeveer een miljoen', 'Ongeveer een miljard']" :goed="3" />
 
 <!--
 CONTROLE 3 (0:17 tot 0:18), doel 2. De klas gebruikt de wisbordjes, daarna klik ik.
-Goed: D. 2²⁰ = 1 048 576, ruim een miljoen. Het stond op slide 5.
-Wie A kiest, telt 2 × 20 (verdubbelen en optellen verward). Wie B kiest, rekent 20 × 20. Wie C kiest, heeft 2³⁰ onthouden: bij 30 voorwerpen is het ruim een miljard.
+Goed: D. 2³⁰ = 1 073 741 824, ruim een miljard. Bij 20 voorwerpen was het ruim een miljoen; tien erbij is 1024 keer zoveel.
+Wie A kiest, telt 2 × 30 (verdubbelen en optellen verward). Wie B kiest, rekent 30 × 30. Wie C kiest, noemt het getal van 20 voorwerpen op slide 5.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 5 en doe ik drie klikken: elk voorwerp verdubbelt.
 -->
 
@@ -183,7 +183,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 5 en doe ik drie klikk
 clicks: 8
 ---
 
-# Een tweede probleem: kleur de knopen
+# Buren mogen niet dezelfde kleur hebben
 
 <KleurStappen />
 
@@ -203,13 +203,14 @@ clicks: 1
 
 <KleurGraaf :knopen="[{id:'A',x:60,y:170},{id:'B',x:180,y:60},{id:'C',x:180,y:280},{id:'D',x:310,y:170},{id:'E',x:430,y:60},{id:'F',x:430,y:280},{id:'G',x:560,y:170},{id:'H',x:310,y:300}]" :kanten="[['B','E'],['C','H'],['B','D'],['A','C'],['A','H'],['A','D'],['A','B'],['E','F'],['D','F'],['E','G'],['D','E'],['F','G']]" :kleur="{A:2,B:3,C:1,D:1,E:2,F:3,G:1,H:2}" :breedte="460" :hoogte="252" :vb-breedte="620" :vb-hoogte="340" :toon-botsing="$clicks > 0" />
 
-<Keuze :opties="['Ja, die klopt', 'Nee, er zijn twee botsingen', 'Nee, er is één botsing', 'Dat zie je pas na alles proberen']" :goed="2" />
+<Keuze :opties="['Ja, die klopt', 'Nee, er zijn twee botsingen', 'Nee, er is één botsing', 'Eerst alles proberen']" :goed="2" />
 
 <!--
 CONTROLE 4 (0:23 tot 0:24), doel 1. De klas gebruikt de wisbordjes, daarna klik ik. De tekening toont de botsing pas na de klik: de klas moet hem zelf vinden.
 Goed: C. A en H zijn buren en hebben allebei kleur 2. De andere elf kanten zijn goed.
 Wie D kiest, denkt dat nakijken even moeilijk is als zoeken: dat is precies de misvatting. Nakijken is één keer langs alle kanten (12 stappen).
 Wie A kiest, kijkt niet bij elke kant. Wie B kiest, telt een kant dubbel.
+Na de klik maakt iedereen werkblad opdracht 1c (figuur 2), een minuut. Daar is het knoop H, kleur 3.
 -->
 
 ---
@@ -295,13 +296,13 @@ Heeft minder dan 80% het goed, dan doen we werkblad opdracht 2a samen voor het z
 # Werk nu zelf verder op het werkblad
 
 - Havo: opdracht 2, 3 en 4a tot en met 4d
-- Vwo: opdracht 3a tot en met 3d, 4a tot en met 4d en 5
+- Vwo: opdracht 3e, 4b, 4c, 5 en 7
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 4e. Opdracht 6 maak je thuis.
+Klaar? Opdracht 4e.<br>Thuis havo en vwo: 4e en 6.
 
 </div>
 
@@ -319,13 +320,13 @@ Huiswerk: opdracht 4e als die niet af is, en opdracht 6 (Python, daar is een com
 # Wat neem je mee uit deze les?
 
 1. Rugzak, maximaal 10 kg: slaapzak, kookset, eten, boek. Past hij? Hoeveel punten?
-2. Je kleurt 10 knopen met 3 kleuren. Hoeveel kleuringen zijn er?
-3. Zes kinderen in drie teams, ruziemakers niet in hetzelfde team. Welk probleem is dit?
+2. Je kleurt 9 knopen met 3 kleuren. Hoeveel kleuringen zijn er?
+3. Zes kinderen, drie teams. Wie ruzie heeft, zit niet samen. Welk probleem?
 
 <!--
-EXIT-TICKET (0:45 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Op de achterkant schrijven ze wat ze nog niet snappen.
-Antwoorden: 1 past (3 + 2 + 3 + 2 = 10 kg), 23 punten (doel 1). 2 3¹⁰ = 59 049 (doel 2). 3 kleuren: kinderen zijn knopen, ruzie is een kant, teams zijn kleuren (doel 3).
-Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik G1.5 met één extra opgave over 3ⁿ. Wie 30 of 100 schrijft, heeft keer drie met plus drie verward.
+EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Op de achterkant schrijven ze wat ze nog niet snappen.
+Antwoorden: 1 past (3 + 2 + 3 + 2 = 10 kg), 23 punten (doel 1). 2 3⁹ = 19 683 (doel 2). 3 kleuren: kinderen zijn knopen, ruzie is een kant, teams zijn kleuren (doel 3).
+Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik G1.5 met één extra opgave over 3ⁿ. Wie 27 of 81 schrijft, heeft keer drie verward met een vermenigvuldiging of een andere macht.
 -->
 
 ---

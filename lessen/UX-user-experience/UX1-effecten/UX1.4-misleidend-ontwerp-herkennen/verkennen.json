@@ -3,7 +3,7 @@
     "component": "Opzegdemo",
     "slug": "opzeggen-moeilijk-maken",
     "titel": "Opzeggen moeilijk maken",
-    "intro": "Sommige apps maken opzeggen met opzet lang en lastig, zodat je blijft. Bij de trainingsapp Sportvos zie je links het aanmelden en rechts het opzeggen, met boven elk scherm het aantal schermen tot nu toe. Klik op **Volgende** en let op wat elk scherm met je doet.",
+    "intro": "Is opzeggen net zo makkelijk als aanmelden? Links meld je je aan bij Sportvos, rechts zeg je op. Klik op **Start** en daarna op **Volgende**: tel de schermen.",
     "begrippen": [
       {
         "term": "Abonnement",
@@ -52,7 +52,7 @@
     "component": "Hotelkaart",
     "slug": "valse-haast",
     "titel": "Valse haast",
-    "intro": "Een klok of de tekst Nog maar 1 kamer moet je haast geven, en dat klopt niet altijd. Links zie je de boekpagina van hotel Duinroos op de site Reisbeer, rechts drie vragen die je jezelf kunt stellen. Ga met **Volgende** door de vragen; de vierde stap controleert of de haast echt is.",
+    "intro": "Is de haast op deze boekpagina echt? Links zie je hotel Duinroos, rechts vragen die je jezelf stelt. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Kijk eerst naar de pagina. Wat voel je? Beantwoord dan de drie vragen met **Volgende**.",
@@ -73,7 +73,7 @@
     "component": "Patronen",
     "slug": "misleidend-ontwerp",
     "titel": "Misleidend ontwerp",
-    "intro": "Misleidend ontwerp duwt je een kant op die goed is voor het bedrijf en niet voor jou. Er zijn drie soorten: moeite, druk en verstopt, elk met een voorbeeld en het effect op wat je doet, voelt of denkt. Voorspel steeds het effect voordat je op **Volgende** klikt.",
+    "intro": "Hoe kan een scherm je een kant op duwen? Je ziet drie soorten, elk met een voorbeeld. Klik op **Start** en voorspel steeds het effect.",
     "begrippen": [
       {
         "term": "Effect (doen, voelen, denken)",
@@ -101,7 +101,7 @@
     "slug": "trucs-bij-het-afrekenen",
     "titel": "Trucs bij het afrekenen",
     "stappen": 0,
-    "intro": "Sommige afrekenschermen laten je meer betalen dan je wilde; zulke trucs heten misleidend ontwerp (dark patterns). Dit afrekenscherm voor een concertkaartje heeft drie trucs die je met de vakjes bovenaan aan of uit zet. Onder het scherm staat wat je echt betaalt, en het vakje voor de verzekering werkt zelf ook.",
+    "intro": "Wat betaal je echt voor dit concertkaartje? Zet bovenaan drie trucs aan of uit. Onder het scherm staat wat je betaalt.",
     "begrippen": [
       {
         "term": "Vooraf aangevinkt",

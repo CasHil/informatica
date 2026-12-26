@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H2.1 Niet alles is een tabel"
+title: "H2.1 Databases zonder tabellen: documenten en grafen"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H2 Databaseparadigma's.
 layout: cover
 ---
 
-# Niet alles is een tabel
+# Databases zonder tabellen: documenten en grafen
 
-Documenten en grafen
+Een boek heeft twee auteurs. Waar laat je die?
 
 <!--
-Les H2.1. Vorige les: H1.6 Regels bewaken (sleutels en beperkingen). Volgende les: H2.2 Welk paradigma past bij welke toepassing?
+Les H2.1. Vorige les: H1.6 Sleutels en regels, fouten in een database tegenhouden. Volgende les: H2.2 Welke soort database past bij welke toepassing?
 Ik leg klaar: wisbordjes en stiften, kladpapier of kaartjes (drie per tweetal), werkblad H2.1 (één per leerling) en exit-tickets.
 Voor opdracht 5 (huiswerk) staan boeken.json en leesclub.py in deze map. Ik zet ze klaar in de leeromgeving.
 -->
@@ -43,12 +43,12 @@ Ik zeg: "Dit soort gegevens, een ding met dingen erin, past niet netjes in een t
 
 ---
 
-# Na vier lessen kies en verantwoord je een vorm
+# Na vier lessen kies je hoe je gegevens bewaart
 
-- H2.1: documenten en grafen leren kennen
-- H2.2: kiezen en afwegen
-- H2.3: een database bouwen
-- H2.4: je eigen model en verantwoording
+- Vandaag: documenten en grafen leren kennen
+- Dan: kiezen en afwegen
+- Daarna: een database bouwen
+- Tot slot: je eigen keuze uitleggen
 
 <!--
 OVERZICHT (0:02 tot 0:03). Ik laat zien wat de unit oplevert en hoe de lessen samenhangen. Ik klik niet, want dit duurt één minuut.
@@ -66,14 +66,10 @@ Code en koffie: non-fictie, Tim Aarts en Lisa Mol, 240 pagina's, 2021.
 
 Sterrenkijken: e-boek, Eva Lind, 4,2 MB, 2022.
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 26px">
-
-Zet ze daarna alle drie in één tabel. Wat valt je op?
-
-</div>
+Werk met je buur. Zet de boeken daarna in één tabel. Wat valt je op?
 
 <!--
-ONTDEKKEN (0:03 tot 0:08). De klas werkt in tweetallen, op papier, vijf minuten. Ik zeg nog niets over documenten of lege vakjes.
+ONTDEKKEN (0:03 tot 0:08). De klas werkt in tweetallen, op kaartjes en kladpapier, vijf minuten. Ik zeg nog niets over documenten of lege vakjes.
 Eerst: elk boek op een eigen kaartje, met alles wat je weet. Daarna: alle drie in één tabel met vaste kolommen. (Dit staat niet op het werkblad.)
 Ik loop rond en kijk wat ze doen: vaak krijgt elk kaartje alleen de vakjes die het nodig heeft, en krijgt de tabel kolommen als "auteur 2" en "MB".
 Vragen die helpen: "Waar zet je Lisa Mol?" "Wat zet je bij Sterrenkijken onder pagina's?" "Heeft je kaartje ook zo'n leeg vakje?"
@@ -117,9 +113,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opschrijven: boek als document, vrienden als graaf
-- Voorspellen: de uitkomst bij een ontbrekend vakje
-- Kiezen: de vorm, met een reden
+- Een document en een graaf opschrijven
+- Voorspellen wat Python uit een document haalt
+- De beste vorm kiezen en zeggen waarom
 
 </Stagger>
 
@@ -162,6 +158,10 @@ clicks: 1
 
 # Wat geeft `boek["auteurs"][1]`?
 
+```python
+"auteurs": ["Tim Aarts", "Lisa Mol"]
+```
+
 <Keuze :opties="['Lisa Mol', 'Tim Aarts', 'Noor', 'Een foutmelding']" :goed="0" />
 
 <!--
@@ -175,6 +175,8 @@ Controle 1b, mondeling: "Mag het ene boek een vakje hebben dat een ander boek ni
 ---
 
 # Niet elk document heeft elk vakje
+
+`boeken` is de lijst met de drie boeken als documenten.
 
 ```python {all|3|4}
 totaal = 0
@@ -190,7 +192,7 @@ UITLEG stap 2 (0:17 tot 0:20). Eén idee: een vakje kan ontbreken, dus vraag je 
 Klik 1: "Eerst vragen: heeft dit document het vakje paginas? Dat is de in uit D1.16."
 Klik 2: "Alleen dan tel ik op. Sterrenkijken heeft geen paginas, dus dat boek wordt overgeslagen."
 Ik loop de lus regel voor regel na en zeg de waarden hardop: "boek is nu Het stille meer, totaal wordt 0 plus 312."
-Ik vraag de klas: "Wat komt er uit?" 312 plus 240 is 552. Dat is ook het antwoord bij controle 2.
+Ik vraag de klas: "Wat komt er uit?" 312 plus 240 is 552.
 .get() en try komen er niet bij, want die staan niet in het kernprogramma.
 -->
 
@@ -279,7 +281,7 @@ Controle 3b, mondeling: "Is 'is bevriend met' tussen Sam en Noor een lijn, ja of
 class: cols-2-slide
 ---
 
-# Een zoekopdracht moet de stappen vooraf kennen
+# Bij tabellen moet je de stappen vooraf weten
 
 <div class="cols-2">
 <div>
@@ -288,7 +290,7 @@ class: cols-2-slide
 
 Vrienden van vrienden: de tabel `vriendschap` twee keer koppelen.
 
-Drie stappen: drie keer koppelen.
+Bij drie stappen koppel je drie keer.
 
 </div>
 <div>
@@ -316,12 +318,14 @@ clicks: 3
 
 # Welke vorm past het best?
 
+Schrijf bij elke vraag T (tabel), D (document) of G (graaf).
+
 <div class="h21-vorm">
 
 <Voorspel :breed="430" :rijen="[
   { code: 'Boeken boven 300 pagina\'s', uit: 'tabel', bij: 'veel gelijke rijen' },
   { code: 'Alles over één boek', uit: 'document', bij: 'alles bij elkaar' },
-  { code: 'Wie kent wie via via?', uit: 'graaf', bij: 'lijnen volgen' },
+  { code: 'Vrienden van vrienden?', uit: 'graaf', bij: 'lijnen volgen' },
 ]" />
 
 </div>
@@ -347,6 +351,8 @@ Heeft minder dan 80% het goed, dan laat ik slide 5 en 12 nog een keer zien.
 
 Tijd voor thee: roman van Mira Vos, 288 pagina's, 2020. Yara gaf het een 5.
 
+Dit is opdracht 1 op je werkblad.
+
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:34 tot 0:38). Werkblad opdracht 1, alleen. Eerst doen we samen de eerste twee vakjes (titel en soort), en ik zeg hardop wat ik opschrijf. Daarna schrijft iedereen zelf de rest: auteurs als lijst, paginas, jaar, reviews als lijst met één dictionary.
 Iedereen schrijft het document op papier en houdt het omhoog boven het bordje. Ik loop langs en kijk: staat auteurs tussen blokhaken? Is reviews een lijst, ook met één review? Zijn de aanhalingstekens goed?
@@ -362,19 +368,17 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 8 en doen we opdracht 
 - Havo: 2a tot en met 2g, 3a tot en met 3c
 - Vwo: 3a tot en met 3c, 4a en 4b
 - Eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, dan je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Opdracht 6.
 
-Klaar? Opdracht 6. Ik kijk mee.
-
-</div>
+Thuis havo: 2h, 3d en 5a tot en met 5d. Thuis vwo: 3d, 4c, 4d en 5.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 3, 4 en 5 goed gingen.
-Ik zeg wat op de slide staat: de route, de eerste twee minuten zonder hulp, de timer, hulp (eerst de buur, dan ik) en klaar (opdracht 6).
+Ik zeg wat op de slide staat: de route, de eerste twee minuten zonder hulp, de timer, hulp (een hint op het werkblad, dan de buur, dan ik) en klaar (opdracht 6).
 Wie bij controle 3, 4 of 5 een fout antwoord had, werkt eerst met mij aan opdracht 2. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Alles gaat op papier, dus een computer is niet nodig.
 Huiswerk: havo opdracht 2h, 3d en 5a tot en met 5d; vwo opdracht 3d, 4c, 4d en 5. Opdracht 5 gaat op de computer, met leesclub.py en boeken.json.
 -->
@@ -383,19 +387,17 @@ Huiswerk: havo opdracht 2h, 3d en 5a tot en met 5d; vwo opdracht 3d, 4c, 4d en 5
 
 # Wat neem je mee uit deze les?
 
-1. Schrijf Sterrenkijken op als document: e-boek van Eva Lind, 4,2 MB, 2022
-2. Schrijf de vriendengraaf op
-3. Welke vorm past bij "via via"? Waarom?
-4. Wat snap je nog niet helemaal?
+1. Schrijf de vriendengraaf op als dictionary van lijsten
+2. Welke vorm past bij "wie kent wie via vrienden van vrienden"? Waarom?
+3. Wat snap je nog niet helemaal?
 
-Bij vraag 2: Sam kent Noor en Daan. Noor kent ook Yara.
+Bij vraag 1: Sam kent Noor en Daan. Noor kent ook Yara.
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Vraag 1 (doel 1): {"titel": "Sterrenkijken", "soort": "e-boek", "auteurs": ["Eva Lind"], "bestandsgrootte_mb": 4.2, "jaar": 2022}. Let op: geen vakje paginas.
-Vraag 2 (doel 1): {"Sam": ["Noor", "Daan"], "Noor": ["Sam", "Yara"], "Daan": ["Sam"], "Yara": ["Noor"]}. Wie de lijnen maar één kant op schrijft, mist de lijn in de andere richting.
-Vraag 3 (doel 3): de graaf, want de verbindingen zijn het gegeven en je volgt lijnen.
-Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 3 goed, dan begin ik H2.2 met één extra voorbeeld van een lijnenvraag.
+Vraag 1 (doel 1): {"Sam": ["Noor", "Daan"], "Noor": ["Sam", "Yara"], "Daan": ["Sam"], "Yara": ["Noor"]}. Wie de lijnen maar één kant op schrijft, mist de lijn in de andere richting.
+Vraag 2 (doel 3): de graaf, want de verbindingen zijn het gegeven en je volgt lijnen.
+Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 2 goed, dan begin ik H2.2 met één extra voorbeeld van een lijnenvraag.
 -->
 
 ---

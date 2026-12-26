@@ -54,8 +54,8 @@ const laatste = computed(() => (stap.value ? props.data[stap.value - 1] : null))
       </g>
     </svg>
     <div class="lc-zij">
-      <div class="lc-leg"><span class="lc-blok is-train" />bekende voorbeelden</div>
-      <div class="lc-leg"><span class="lc-blok is-nieuw" />nieuwe voorbeelden</div>
+      <div class="lc-leg"><span class="lc-blok is-train" />fout op bekende</div>
+      <div class="lc-leg"><span class="lc-blok is-nieuw" />fout op nieuwe</div>
       <div class="lc-leg"><span class="lc-blok is-ruis" />ondergrens: ruis (0,33)</div>
       <div v-if="laatste" class="lc-getal">
         {{ laatste[0] }} voorbeelden

@@ -2,20 +2,20 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "H2.4 Eindopdracht: model, database en verantwoording"
+title: "H2.4 Eindopdracht: je eigen database ontwerpen en bouwen"
 info: Informatica havo/vwo, keuzethema H Databases, subdomein H2 Databaseparadigma's.
 layout: cover
 ---
 
-# Eindopdracht databases
+# Eindopdracht: je eigen database
 
-Model, database en verantwoording
+Bouwen is stap één. Kun je ook uitleggen waarom zo?
 
 <!--
 Les H2.4, de eindopdracht van H1 en H2. Vorige les: H2.3 (practicum, repaircafé). Volgende les: H3.1 (linked data).
-Ik leg klaar: werkblad H2.4 (één per leerling, ze bewaren het tot het inleveren), de bijlage met de vier situatiekaarten, computers (één per leerling) met bouw.py van H2.3 (het bestand heet daar cafe.db; dat maakt niet uit), wisbordjes, briefjes voor het exit-ticket en een pen om af te tekenen.
-Ik beslis vooraf over de inleverdatum en over of een AI-hulp mag (dezelfde keuze als bij D1.25, Practicum afronden). Ik zeg beide bij slide 7.
-Dit is een individuele opdracht. De les is het begin: het model wordt afgetekend en de eerste tabellen staan. De rest doen de leerlingen thuis.
+Ik leg klaar: werkblad H2.4 (één per leerling, ze bewaren het tot het inleveren), de bijlage met de vier situatiekaarten, computers (één per leerling) met bouw.py van H2.3 (het bestand heet daar cafe.db; dat maakt niet uit), wisbordjes, briefjes voor het exit-ticket en naamstokjes.
+Ik beslis vooraf over de inleverdatum en over of een AI-hulp mag. De twee keuzes staan in de antwoorden van D1.25 (Practicum afronden), bij "Een keuze die ik vooraf maak". Voorstel voor deze opdracht: alleen als uitleg, met een regel in het logboek. Ik zeg datum en keuze bij slide 7.
+Dit is een individuele opdracht. De les is het begin: de buur loopt het model na en de eerste tabellen staan. De rest doen de leerlingen thuis.
 -->
 
 ---
@@ -27,7 +27,7 @@ clicks: 1
 <Keuze :opties="['Tabellen (relationeel)', 'Documenten', 'Een graaf', 'Maakt niet uit']" :goed="0" />
 
 <!--
-VOORKENNIS (0:00 tot 0:03). Ophalen uit H2.1 en H2.2: welk paradigma past bij welke toepassing. Het repaircafé van vorige les: elke reparatie dezelfde gegevens, tellen per vrijwilliger, regels die de database afdwingt.
+VOORKENNIS (0:00 tot 0:03). Ophalen uit H2.1 en H2.2: welke soort database past bij welke toepassing. Het repaircafé van vorige les: elke reparatie dezelfde gegevens, tellen per vrijwilliger, regels die de database afdwingt.
 Iedereen schrijft een letter op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarna klik ik.
 Goed is A. Wie B kiest, denkt aan gegevens die per ding verschillen: dat hadden we hier niet. Wie C kiest, denkt aan "wie kent wie via wie": niet de hoofdvraag van het café. Wie D kiest, vergeet dat het wel uitmaakt. Vandaag leer je zeggen waarom.
 Tweede vraag mondeling, uit H1.3: "Wat is een tussentabel, en wanneer heb je er een nodig?" (een tabel met twee verwijzingen, bij een veel-op-veel verband; ze bewaart ook de gegevens van de combinatie). Ik wacht minstens drie seconden en kies de leerling met een naamstokje. Ik heb dit straks nodig bij mijlpaal 1.
@@ -42,8 +42,10 @@ Ik zeg: "Vorige les bouwde je het café. Vandaag moet je ook kunnen uitleggen wa
 
 **B.** "Het café legt van elke reparatie dezelfde zes gegevens vast en telt per vrijwilliger. Dat past op vaste kolommen. Wil het later foto's per reparatie, dan past dat slecht. Daarom tabellen, en foto's naast de tabellen."
 
+Schrijf A of B op.
+
 <!--
-ONTDEKKEN (0:03 tot 0:05). CONTROLE 1: A of B, zonder norm. Werkblad opdracht 1.
+ONTDEKKEN (0:03 tot 0:05). CONTROLE 1: A of B, zonder norm. Alleen wisbordjes: het werkblad deel ik pas uit bij slide 7.
 Ik lees beide voor. Iedereen schrijft A of B op het wisbordje en steekt dat omhoog. Ik verwacht dat bijna iedereen B kiest. Ik vraag twee leerlingen: "Wat doet B wat A niet doet?" Ze zeggen het eerst in eigen woorden en ik schrijf hun woorden op het bord. Ik noem nog geen naam voor wat B doet.
 Dan zeg ik: "Zoek in B de zinnen. Welke zin zegt wat het café nodig heeft? Welke zegt wat goed gaat? Welke zegt wat het kost?" Dat zien we op de volgende slide.
 -->
@@ -79,7 +81,7 @@ layout: statement
 
 # Een afweging heeft vier delen
 
-Eis, voordeel, prijs en keuze. Zonder prijs is het reclame.
+Eis, voordeel, prijs en keuze. Zonder prijs is het geen afweging.
 
 <!--
 ONTDEKKEN, de naam (0:08 tot 0:09). De afweging: een eis uit de situatie, het voordeel van een paradigma, de prijs ervan, en de keuze die daaruit volgt.
@@ -95,9 +97,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitwerken: situatie, model en tabellen
-- Aanwijzen: de vier delen van een afweging
-- Bepalen: het niveau van een tekst
+- Een situatie uitwerken tot model en tabellen
+- De vier delen van een afweging aanwijzen
+- Het niveau van een tekst bepalen
 
 </Stagger>
 
@@ -115,21 +117,21 @@ Doel 1 controleren we bij controle 4 en mijlpaal 1. Doel 2 bij controle 2. Doel 
 - Kies een situatie uit de bijlage
 - Teken het model en bouw de database
 - Beantwoord drie vragen met SELECT
-- Schrijf je verantwoording met afweging
+- Leg uit waarom: je verantwoording
 
 <!--
-DE OPDRACHT (0:10 tot 0:12). Werkblad: de opdracht en de vier situatiekaarten (Padelclub, Dierenopvang, Schoolradio, Boekenruilkast). Een eigen situatie mag, als ik die vóór het einde van de les goedkeur: minstens drie entiteiten, één veel-op-veel verband met een tussentabel, drie vragen.
+DE OPDRACHT (0:10 tot 0:12). Nu deel ik het werkblad uit. Opdracht 1 en 2 doen ze thuis, vlak voor stap 6. Werkblad: de opdracht en de vier situatiekaarten (Padelclub, Dierenopvang, Schoolradio, Boekenruilkast). Een eigen situatie mag, als ik die vóór het einde van de les goedkeur: minstens drie entiteiten, één veel-op-veel verband met een tussentabel, drie vragen.
 De leerlingen werken alleen. Hulp vragen om iets te begrijpen mag altijd. Code van een ander nemen ze niet over en ze moeten elke regel kunnen uitleggen (regel 3 van het werkblad). Hier zeg ik ook of een AI-hulp mag en waarvoor (zie het werkblad, regel 1).
 Inleveren doen ze op de afgesproken dag. Ze leveren in: model, tabellen.sql met rijen, de uitvoer van je vragen en foute rijen, en je verantwoording.
 -->
 
 ---
 
-# Vier stappen, één afgetekend in de les
+# Vier mijlpalen, de eerste doe je nu
 
 <script setup lang="ts">
 const stappen = [
-  { titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' },
+  { titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'je buur' },
   { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' },
   { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' },
   { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' },
@@ -139,7 +141,7 @@ const stappen = [
 <MijlpalenRij :nu="0" :stappen="stappen" />
 
 <!--
-DE PLANNING (0:12 tot 0:13). Er zijn vier mijlpalen. Alleen mijlpaal 1 teken ik in de les af, want zonder model geen database. De andere drie doen de leerlingen thuis: ze plakken het bewijs (de uitvoer van bouw.py) in hun werkblad en ik controleer het bij het inleveren.
+DE PLANNING (0:12 tot 0:13). Er zijn vier mijlpalen. Mijlpaal 1 loopt de buur in de les na, want zonder model geen database. De andere drie doen de leerlingen thuis: ze plakken het bewijs (de uitvoer van bouw.py) in hun werkblad en ik controleer het bij het inleveren.
 Thuis kost mijlpaal 2 en 3 samen ongeveer 35 minuten (havo) of 50 (vwo), en mijlpaal 4 ongeveer 25 (havo) of 35 minuten (vwo). De leerlingen verdelen dat over de dagen tot de inleverdatum en zetten die dagen op de planning van het werkblad.
 Bij elke mijlpaal komt dit plaatje terug.
 -->
@@ -187,6 +189,7 @@ Klik 2: "Nu het voordeel van een graaf, voor deze eis: bezoeker, vrijwilliger, b
 Klik 3: "Nu de prijs. Dit is het deel dat ik moet durven schrijven. Wat wordt moeilijker? Tellen per vrijwilliger en per ruimte, de vragen die het café echt had. En de regels van vorige les: dat zijn de regels van de tabellen. Ik schrijf 'meestal', want het hangt van het systeem af." In H2.2 hoorde dit bij vraag 2 (wat gebeurt het vaakst) en vraag 3 (hoe erg is een tegenspraak).
 Verbinding: ik zet elk deel naast een van de drie vragen van H2.2: de eis bij vraag 1 en 2, de prijs bij vraag 2 en 3.
 Klik 4: "De keuze volgt uit eis, voordeel en prijs. Ik laat zien wanneer ik van mening zou veranderen: als 'wie kent wie' de hoofdvraag wordt."
+Ik sluit af met: "Wie met de keuze begint, schrijft naar het antwoord toe."
 -->
 
 ---
@@ -251,30 +254,30 @@ Daarna zeg ik: "Pak de situatiekaarten. De computers blijven nog dicht."
 
 # Stap 1 en 2: kies en teken
 
-<MijlpalenRij :nu="1" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
+<MijlpalenRij :nu="1" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'je buur' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
 
 - Kies een situatie, teken het model
 - Eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Eerst je buur. Klaar? Buur kijkt na
 
 <Timer :minuten="12" />
 
 <!--
 WERKTIJD, deel 1 (0:22 tot 0:34). Werkblad stap 1 en 2, alleen. Geen computer. Kiezen duurt drie minuten (wie twijfelt, neemt de kaart die het dichtst bij het repaircafé ligt: Padelclub) en het model negen.
-Ik zeg de zes punten: wat (kiezen, model en vragentest), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (buur, ik), het werk (ik teken mijlpaal 1 af; de rest is bewijs in je werkblad en inleveren op de afgesproken dag) en klaar (een vierde vraag van jezelf).
+Ik zeg de zes punten: wat (kiezen, model en vragentest), hoe (alleen; de eerste twee minuten zonder hulp), hoe lang (de timer, twaalf minuten), hulp (buur, ik), het werk (je buur loopt mijlpaal 1 na; de rest is bewijs in je werkblad en inleveren op de afgesproken dag) en klaar (een vierde vraag van jezelf).
 Wie bij controle 3 of 4 een fout antwoord had, werkt eerst met mij aan het model van de Padelclub. Ik vraag "Wat is je volgende stap?" en bij de tabellen "Hoe controleer je dat?".
-Ik loop langs en teken mijlpaal 1 af als er drie entiteiten met sleutel zijn, 1 en N op de goede plek staan, de tussentabel herkend is en eigen gegevens heeft (datum), en elk van de drie vragen een pad heeft dat doorloopt. Wat ik zie en vraag staat in het lesplan.
-Wie afgetekend is, begint met stap 3 (het model omzetten in tabellen op papier, met de regels). Een eigen situatie keur ik nu goed of af.
+Je buur loopt de punten van mijlpaal 1 met je na en zet een paraaf. De punten staan op het werkblad. Ik kijk naar de eigen situaties en naar wie bij controle 3 of 4 een fout had. Wat ik zie en vraag staat in het lesplan.
+Wie een paraaf heeft, begint met stap 3 (het model omzetten in tabellen op papier, met de regels). Een eigen situatie keur ik nu goed of af.
 -->
 
 ---
 
 # Stap 3 en 4: begin met de database
 
-<MijlpalenRij :nu="2" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'docent' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
+<MijlpalenRij :nu="2" :stappen="[{ titel: 'Het model', tijd: 'in de les, 12 min', tekent: 'je buur' }, { titel: 'De database draait', tijd: 'start in de les', tekent: 'jezelf, met bewijs' }, { titel: 'Vragen en foute rijen', tijd: 'thuis', tekent: 'jezelf, met bewijs' }, { titel: 'De verantwoording', tijd: 'thuis', tekent: 'jezelf, met bewijs' }]" />
 
 - Schrijf tabellen.sql met regels
-- Typ nieuw, dan @tabellen.sql
+- Typ in bouw.py: nieuw, @tabellen.sql
 - Typ tabellen en lees de pijlen
 
 <Timer :minuten="12" />
@@ -284,7 +287,7 @@ WERKTIJD, deel 2 (0:34 tot 0:46). Werkblad stap 3 en 4. Computers aan. Het doel 
 Ik loop `tabellen.sql` regel voor regel na en laat de leerling elke regel voorlezen. Haakt iemand af, dan doe ik de eerste tabel samen met die leerling.
 De route is dezelfde als in H2.3: tabellen.sql opslaan naast bouw.py, in bouw.py `nieuw` en `@tabellen.sql` typen, en daarna `tabellen`. De leerlingen lezen de pijlen: elke verwijzing moet een pijl hebben.
 Wie mijlpaal 1 niet heeft, maakt die eerst af. Ik werk dan met die leerling en de rest bouwt door.
-Wie alles draaiend heeft, begint aan de rijen: minstens drie per basistabel en acht in de tussentabel.
+Wie alles draaiend heeft, begint aan de rijen: 3 rijen in elk van de twee andere tabellen, 8 in de tussentabel.
 -->
 
 ---
@@ -293,10 +296,12 @@ Wie alles draaiend heeft, begint aan de rijen: minstens drie per basistabel en a
 
 1. Welke tabel is jouw tussentabel, en waarom?
 2. Schrijf de eis van je afweging.
-3. Welk onderdeel is nu je zwakste?
+3. Welk onderdeel is je zwakste, en wat doe je?
+
+Zet ook een foto van je model in de leeromgeving.
 
 <!--
-AFSLUITING (0:46 tot 0:49). Op een briefje, alleen, naam erop, inleveren bij de deur.
+AFSLUITING (0:46 tot 0:49). Op een briefje, alleen, naam erop, inleveren bij de deur. De foto van het model staat dan al in de leeromgeving. Ik bekijk de foto's en laat ieder vóór het bouwen thuis weten of hij verder kan.
 1 (doel 1): de leerling noemt de tabel met twee verwijzingen en zegt dat een veel-op-veel verband erachter zit (bijvoorbeeld reserveringen tussen spelers en banen). Fout: een tabel met alleen eigen gegevens.
 2 (doel 2): één zin die uit de situatie komt ("De club telt reserveringen per baan") en geen paradigmakenmerk ("tabellen zijn handig").
 3 (doel 3): een onderdeel uit de beoordeling van het werkblad, met één actie voor thuis.
@@ -311,6 +316,8 @@ layout: end
 # De eindopdracht is begonnen
 
 Maak mijlpaal 2 tot en met 4 thuis af
+
+Afweging: havo één paradigma, vwo twee.
 
 <!--
 VOORUITBLIK (0:49 tot 0:50). Dit sluit H1 en H2 af: model, database en afweging. Hierna volgt linked data (H3.1), een apart onderwerp. De inleverdatum en de wijze van inleveren staan op het werkblad (door mij ingevuld).

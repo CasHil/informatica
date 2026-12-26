@@ -8,7 +8,7 @@ import { computed } from 'vue'
 import { useSlideContext } from '@slidev/client'
 
 const rijen = [
-  { voorbeeld: 'Aanmelden: 1 tik. Opzeggen: 8 schermen.', soort: 'Moeite', effect: 'doen: je geeft op' },
+  { voorbeeld: 'Aanmelden: 3 schermen. Opzeggen: 8 schermen.', soort: 'Moeite', effect: 'doen: je geeft op' },
   { voorbeeld: 'Nog 1 kamer! Boek binnen 04:59', soort: 'Druk', effect: 'voelen: haast of schaamte' },
   { voorbeeld: '[x] Ja, stuur mij reclame (al aangevinkt)', soort: 'Verstopt', effect: 'denken: je ziet het niet' },
 ]

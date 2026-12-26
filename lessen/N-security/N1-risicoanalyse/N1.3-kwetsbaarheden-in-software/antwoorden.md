@@ -1,4 +1,4 @@
-# Antwoorden N1.3: Kwetsbaarheden in software
+# Antwoorden N1.3: Kwetsbare software: hoe een aanvaller binnenkomt
 
 Alle code is met Python 3.13 uitgevoerd; de foutmeldingen hebben de wording van 3.11 en nieuwer.
 
@@ -107,6 +107,8 @@ def wachtwoord_is_geldig(wachtwoord):
 **b.** (I) Drie ongeldige testgevallen met uitvoer, en een reparatie die de test laat slagen.
 
 **c.** (I) Bijvoorbeeld (1) uitzoeken welke versie ik gebruik, (2) uitzoeken in welke versie het is opgelost, (3) bijwerken en mijn tests opnieuw uitvoeren.
+
+**d.** (I) Ja, bijvoorbeeld een functie die de invoer niet gebruikt: `def groet(x): return "hallo"`. Die kan niet stuk, maar doet ook niets met de invoer. Zodra je met de invoer rekent, neem je iets aan. Een goed antwoord zegt dat: nuttige functies hebben een controle nodig.
 
 ## Exit-ticket
 

@@ -2,7 +2,7 @@
 
 ## Opdracht 1
 
-| zoektaak | valt op of zoeken? | kenmerk |
+| zoektaak | valt op of zoeken? | kenmerk of reden |
 | --- | --- | --- |
 | Eén rode knop tussen zes grijze | valt op | kleur |
 | Eén grote knop tussen zes kleine | valt op | grootte |
@@ -17,7 +17,7 @@ Veelgemaakte fout: "nu" valt op omdat het kort is. Kort is geen kenmerk dat opva
 
 **a.** 52 : 2 = 26, dus **26** keer.
 
-**b.** Je ziet maar ongeveer 1 op de 26 delen van de breedte tegelijk scherp: een heel klein stuk.
+**b.** 1/26: een heel klein stuk van de breedte.
 
 **c.** Je ogen springen steeds naar een nieuwe plek (sprong) en staan daar even stil (fixatie). Tijdens een sprong zie je bijna niets, en je brein plakt de beelden van de fixaties aan elkaar tot één beeld.
 
@@ -37,7 +37,7 @@ Opdracht 2 rekent met 2 cm (26 keer), deze opdracht met 2,09 cm (bijna 25 keer).
 
 **b.** Bijvoorbeeld: label naar eigen veld 0,3 cm, veld naar volgend label 1,2 cm, label naar eigen veld 0,3 cm. Goed als de afstand van een label tot zijn eigen veld duidelijk kleiner is dan de afstand tot het veld erboven, ongeveer twee keer zo klein of meer.
 
-**c.** Het label staat dicht boven zijn eigen veld, met meer witruimte tussen de twee paren. De wet is nabijheid.
+**c.** Het label staat dicht boven zijn eigen veld, met meer witruimte tussen de twee paren. Je gebruikt nabijheid.
 
 **d.** (vwo) Geef de velden die bij elkaar horen dezelfde kleur, bijvoorbeeld een gekleurde achtergrond per paar label en veld. Dat is gelijkheid.
 
@@ -66,6 +66,8 @@ Opdracht 2 rekent met 2 cm (26 keer), deze opdracht met 2,09 cm (bijna 25 keer).
 ## Opdracht 7 (extra)
 
 Eigen antwoord. Goed is een voorspelling met bij elk nummer een kenmerk (kleur, grootte, beweging, afstand) en een eerlijke vergelijking met wat de buur nog wist. Het model voorspelt wat meestal opvalt. Wijkt de buur af, dan komt dat vaak door wat die zocht.
+
+**d.** Ja. Het verschil kan te klein zijn, zoals een knop die maar een beetje groter is. Ook goed: op een scherm waar alles van elkaar verschilt, valt geen enkel element op.
 
 ## Exit-ticket
 

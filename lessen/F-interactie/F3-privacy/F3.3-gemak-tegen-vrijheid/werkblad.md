@@ -1,6 +1,8 @@
-# Werkblad F3.3: Gemak tegen vrijheid, een dilemma
+# Werkblad F3.3: Privacy of gemak: een dilemma
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je leert uitleggen wat jij kiest bij een lastige keuze, en waarom.
 
 ## Opdracht 1: tot welke stap doe jij mee?
 
@@ -16,7 +18,7 @@ Het Lindehof is een school en wil een slimme deur. Je docent laat de stappen é�
 | 4 | Camera's in de gangen volgen waar je loopt. | |
 | 5 | Het systeem leest ook je gezicht: gestrest of verveeld? | |
 
-**b.** Waar stopte jij, en waarom daar?
+**b.** Schrijf op bij welke stap jij stopte, en waarom.
 
 ...........................................................................................
 
@@ -24,7 +26,7 @@ Het Lindehof is een school en wil een slimme deur. Je docent laat de stappen é�
 
 ## Opdracht 2: wie wil wat bij de gezichtsdeur? (havo)
 
-Vul de tabel in. De eerste rij is een voorbeeld.
+Vul de tabel in. De eerste rij is een voorbeeld. De leverancier is het bedrijf dat de deur verkoopt.
 
 | belanghebbende | waarde | argument (met "want") | voor of tegen de deur? |
 | --- | --- | --- | --- |
@@ -130,16 +132,36 @@ De kantine van het Lindehof wil dat leerlingen met hun gezicht betalen, zonder p
 
 Je werkt als ICT'er bij het bedrijf dat de gezichtsdeur van het Lindehof bouwt. Je ziet dat de gezichten van de leerlingen ook worden gebruikt om een nieuw product te testen voor een andere klant. Je baas zegt: "Dat merkt niemand."
 
-**a.** Welke regel van de gedragscode voor ICT’ers (de VRI-gedragscode) past hierbij? Kies er één.
+Dit zijn drie regels uit de gedragscode voor ICT’ers (de VRI-gedragscode):
 
-1. Gebruik gegevens alleen voor het doel waarvoor ze zijn gegeven.
-2. Kies altijd de goedkoopste oplossing.
-3. Zeg nooit nee tegen een klant.
+1. Gebruik gegevens alleen waarvoor je ze kreeg.
+2. Werk niet mee aan systemen die mensen schaden.
+3. Denk na over de gevolgen voor de samenleving.
 
-**b.** Schrijf een argument voor en een argument tegen doen wat je baas zegt.
+**a.** Welke regel past hier het best? Zet er een cirkel om en leg uit waarom.
+
+...........................................................................................
+
+**b.** Schrijf één argument om te doen wat je baas zegt, en één argument om het niet te doen.
 
 ...........................................................................................
 
-**c.** Wat kies je, en wie kun je erover aanspreken?
+**c.** Wat kies je? Met wie praat je erover als je baas niet luistert?
 
 ...........................................................................................
+
+**d.** (extra) Bestaat er iets dat de wet toestaat, maar een goede ICT'er toch niet doet? Bedenk een voorbeeld.
+
+...........................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 2, hint 1.** Wat krijgt deze belanghebbende als de deur er komt?
+- **Opdracht 3, hint 1.** Wie kijkt op de app, en over wie gaat het?
+- **Opdracht 3, hint 2.** Bij c: lees de zin over de app nog eens. Welk stukje zou jij veranderen?
+- **Opdracht 4, hint 1.** Bij c: kies eerst een andere belanghebbende dan jezelf. Wat zou die zeggen?
+- **Opdracht 5, hint 1.** Begin bij gevolgen: noem iets goeds en iets slechts.
+- **Opdracht 5, hint 2.** Bij rechten: wat mag een leerling altijd verwachten op school?
+- **Opdracht 7, hint 1.** Waarvoor gaven de leerlingen hun gezicht?

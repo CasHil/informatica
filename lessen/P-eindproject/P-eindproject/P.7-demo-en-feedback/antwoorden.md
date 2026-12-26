@@ -1,4 +1,4 @@
-# Antwoorden P.7: Tussentijdse demo en feedback
+# Antwoorden P.7: Eindproject 7: demo en feedback
 
 Het voorbeeld: Eva, Tim en Mo maakten een voorraadhulp voor Dewi, de beheerder van de schoolkantine. De opdracht: "Je hebt drie pakken melk gekocht. Zet ze in de lijst."
 
@@ -62,13 +62,15 @@ Het logboek bewaart elke leerling zelf; je kijkt het in bij de regelvragen.
 
 ## Opdracht 7 (extra)
 
-Eigen antwoord. Goed: elke taak is kleiner dan 20 minuten en heeft een klaar-als dat je kunt controleren, zoals "Melk en melk vinden allebei het product".
+**a.** (T2) Eigen antwoord. Goed: elke taak is hoogstens 12 minuten (keer 1,5 is 18) en heeft een klaar-als dat je kunt controleren, zoals "Melk en melk vinden allebei het product".
+
+**b.** (I) Eigen antwoord. Goed is een oplossing die de fout onmogelijk maakt, met wat die kost. Voorbeeld bij "Melk": het programma maakt er zelf kleine letters van (de fout kan niet meer, één regel). Een melding "typ kleine letters" kan de gebruiker nog steeds missen.
 
 ## Mijlpaal 7: waar je op let bij het aftekenen
 
 De mijlpaal uit de tabel in P.1: de demo is gegeven en er is een feedbacklijst (tops en tips) met wat de groep ermee doet. Af als alle vier kloppen:
 
-1. Er staan minstens zes opmerkingen op de lijst, elk in drie delen, en minstens één top. Bij vwo staat de bron erbij. Was de echte gebruiker er, dan staan diens opmerkingen op de lijst.
+1. Er staan minstens vier opmerkingen op de lijst, elk in drie delen, en minstens één top. Bij vwo staat de bron erbij. Was de echte gebruiker er, dan staan diens opmerkingen op de lijst.
 2. Bij elke opmerking staan last en werk, en de reden bij een keuze gaat over de gebruiker. "Dat vond Tim leuk" is geen reden; "Dewi kan haar hoofdtaak niet zonder hulp doen" wel.
 3. Drie tot vijf opmerkingen zijn gekozen (havo: drie), en minstens één is bewust gelaten, met een reden.
 4. Een lid van de groep beantwoordt "Welke opmerking hielp jullie het meest, en van wie kwam die?". Niveau 0: weet het niet. Niveau 1: noemt een opmerking. Niveau 2: noemt ook de bron en wat de groep ermee doet. Niveau 3: zegt ook waarom een andere bron dat niet zag.

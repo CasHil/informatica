@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J1.1 Meer dan één manier van denken"
+title: "J1.1 Programmeerparadigma's: verschillende manieren van programmeren"
 info: Informatica havo/vwo, thema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
 ---
 
-# Meer dan één manier
+# Programmeerparadigma's
 
-Programmeerparadigma's
+Kan één probleem op meer dan één manier?
 
 <!--
 Les J1.1, eerste les van thema J. Vorige les uit de kern: D1.14. Volgende les: J1.2 Functioneel.
@@ -43,13 +43,13 @@ Tweede ophaalvraag mondeling, uit B1.2: "Je zoekt een getal dat er niet in zit, 
 
 # Eén probleem, steeds een andere manier
 
-- Vandaag: jij zegt hoe, of wat
-- Functioneel: functies, map, filter, reduce, recursie
-- Objectgeoriënteerd: objecten en overerving
-- Logisch, en één probleem op drie manieren
+- Vandaag: twee manieren van vragen
+- Daarna functioneel: werken met functies
+- Dan objectgeoriënteerd: werken met objecten
+- Ten slotte logisch, en alles vergelijken
 
 <!--
-OVERZICHT (0:03 tot 0:04). Dit is de voorstructurering voor het hele thema: ik noem in één minuut wat de negen lessen opleveren.
+OVERZICHT (0:03 tot 0:04). Dit is de voorstructurering voor het hele thema: ik noem in één minuut wat de lessen van dit thema opleveren.
 Elke les gaat over een andere manier van denken over hetzelfde soort probleem. Vandaag is de eerste stap: het verschil tussen zelf de stappen bedenken en zeggen wat je wilt.
 Ik leg nu nog niets uit. De namen komen in de les zelf.
 -->
@@ -119,9 +119,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: een paradigma in één zin
-- Bepalen: hoe of wat, met een reden
-- Oplossen: één opgave met lus en functie
+- Uitleggen wat een paradigma is
+- Bepalen of een regel hoe of wat zegt
+- Eén opdracht op twee manieren oplossen
 
 </Stagger>
 
@@ -135,7 +135,7 @@ Waarom dit ertoe doet: wie meer manieren van denken kent, kiest gericht, en lees
 clicks: 9
 ---
 
-# Elke regel verandert een vakje
+# Stap voor stap verandert een vakje
 
 <script setup>
 const codeI = `prijzen = [14, 9, 21, 6, 17, 11]
@@ -153,15 +153,25 @@ const stappenI = [
   { regel: 5, vars: { prijs: 6, laagste: 6 }, wijs: { prijzen: 3 }, zeg: '6 is lager. Het vakje verandert.' },
   { regel: 4, vars: { prijs: 17 }, wijs: { prijzen: 4 }, zeg: '17 is niet lager.' },
   { regel: 4, vars: { prijs: 11 }, wijs: { prijzen: 5 }, zeg: '11 is niet lager.' },
-  { regel: 6, uit: '6', zeg: 'Alle vakjes samen heten de toestand. Stappen die de toestand veranderen: imperatief.' },
+  { regel: 6, uit: '6', zeg: 'Alle vakjes samen heten de toestand. Stappen die hem veranderen heten imperatief.' },
 ]
 </script>
 
 <LijstSpoor :code="codeI" :stappen="stappenI" />
 
 <!--
-UITLEG stap 1 en VOORDOEN (0:14 tot 0:19). Bij elke klik hoort één denkstap, en ik zeg de zin uit het lesplan.
-Klik 2: "Ik kijk nu naar wat er in de vakjes staat." Na klik 9: "Alle vakjes samen, op één moment, zijn de toestand van het programma.
+UITLEG stap 1 en VOORDOEN (0:14 tot 0:19). Bij elke klik hoort één denkstap, en ik zeg deze zin:
+1 "Eerst maakt Python het vakje prijzen met de hele lijst."
+2 "De eerste prijs is voorlopig de laagste: laagste krijgt 14."
+3 "prijs is 14. Lager dan 14? Nee. Er verandert niets."
+4 "prijs is 9. Lager dan 14? Ja. laagste wordt 9."
+5 "21 is niet lager. Het vakje blijft 9."
+6 "6 is lager dan 9. laagste wordt 6."
+7 "17 is niet lager. Het blijft 6."
+8 "11 is niet lager. Het blijft 6."
+9 "De lus is klaar. print laat zien wat er in het vakje staat: 6."
+Weet de klas niet meer wat er in het vakje staat, dan klik ik terug en laat ik iemand het zeggen.
+Na klik 9: "Alle vakjes samen, op één moment, zijn de toestand van het programma.
 Een programma als reeks opdrachten die de toestand veranderen, heet imperatief."
 Zet de woorden toestand en imperatief op het bord.
 -->
@@ -191,11 +201,11 @@ prijzen = [14, 9, 21, 6, 17, 11]
 laagste = min(prijzen)
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
-Een lus loopt er nog steeds. Jij schrijft hem niet. Dit heet declaratief.
+Er loopt nog steeds een lus, maar jij schrijft hem niet. Dit heet declaratief.
 
-</div>
+</v-click>
 
 <!--
 UITLEG stap 2 (0:20 tot 0:23). Eerst laat ik de klas voorspellen: "Wat staat er in laagste?" (6). Daarna klik ik. De klas let op wat er met de lus gebeurt; een leerling verklaart waarom het antwoord dezelfde 6 is.
@@ -257,8 +267,8 @@ clicks: 5
 ]" />
 
 <!--
-CONTROLE 4 en BEGELEIDE INOEFENING (0:27 tot 0:31). Eerst alle vijf op het wisbordje: vijf letters achter elkaar (H W W H W). Daarna per klik één antwoord.
-Ik doe regel 1 voor: "Ik bepaal de stappen zelf, lus en print. Dus hoe." Regel 2 en 3 doen we samen op wisbordjes; ik help met een vraag ("Wie bedenkt de stappen?"), niet met het antwoord. Regel 4 en 5 doet iedereen alleen.
+CONTROLE 4 en BEGELEIDE INOEFENING (0:27 tot 0:31). Regel 1 doe ik voor, 2 en 3 doen we samen, 4 en 5 doet iedereen alleen. Daarna per klik één antwoord (H W W H W).
+Bij regel 1 zeg ik: "Ik bepaal de stappen zelf, lus en print. Dus hoe." Bij het samen doen help ik met een vraag ("Wie bedenkt de stappen?"), niet met het antwoord.
 Wie bij regel 3 "H" schrijft, ziet de toekenning. Ik vraag: "Wie bedenkt hoe je het grootste vindt?" Dat zegt het antwoord.
 Heeft minder dan 80% het goed, vraag dan per regel hardop: "Bepaal ik de stappen?"
 -->
@@ -272,6 +282,8 @@ clicks: 1
 ```python
 cijfers = [7, 5, 8]
 ```
+
+Schrijf het op papier: met een lus en zonder.
 
 <div v-click>
 
@@ -296,21 +308,18 @@ Heeft minder dan 80% het goed, doe dan de lus samen op het bord, zin voor zin ui
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 1, 2a en 2b
+- Havo: opdracht 1, 2a, 2b
 - Vwo: opdracht 1 en 2
-- Eerste twee minuten: geen hulp
+- Eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 5. Thuis havo: 2c, 2d, 3. Vwo: 3, 4.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:45). Begin pas als controle 4 en 5 goed gingen.
+Nu deel ik het werkblad uit. Niet eerder: het kader bovenaan verklapt de ontdekking.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; opdracht 3, 2c en 2d zijn voor havo huiswerk) en klaar (opdracht 5).
 Opdracht 1 op papier (3 min). Opdracht 2 heeft een computer nodig, start-up telt mee.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe weet je dat je lus klopt?".
@@ -318,10 +327,10 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf dit op een briefje, met naam
 
 1. Wat is een paradigma? Eén zin.
-2. Zegt <code>min(getallen)</code> hoe of wat?
+2. Zegt <code>kleinste = min(getallen)</code> hoe of wat? Leg uit.
 3. Tel met code hoeveel getallen er in de lijst <code>getallen</code> staan: één keer met een lus en één keer zonder.
 4. Wat snap je nog niet?
 

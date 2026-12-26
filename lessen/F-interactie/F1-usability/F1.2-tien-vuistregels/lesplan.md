@@ -1,4 +1,4 @@
-# Lesplan F1.2: Tien vuistregels voor een interface
+# Lesplan F1.2: Tien vuistregels voor een goede interface
 
 Tien problemen uit de vorige les, zonder naam of volgorde. Tweetallen maken er groepjes van en verzinnen er namen bij. Onderzoeker Jakob Nielsen deed in 1994 iets vergelijkbaars met 249 problemen en hield er tien vuistregels aan over. De leerlingen herkennen die regels in een deur, een formulier en een rij knoppen. Ze merken ook dat twee regels elkaar soms tegenspreken.
 
@@ -14,7 +14,7 @@ Tien problemen uit de vorige les, zonder naam of volgorde. Tweetallen maken er g
 | **Volgende les** | F1.3 Een interface beoordelen en verbeteren |
 | **Voorkennis** | de drie vragen van een gebruiker, de klacht in drie delen en de drie voorbeelden formulier, pictogrammen en deur (F1.1) |
 
-Tien vuistregels zijn veel voor één les. Daarom leren de leerlingen ze niet uit het hoofd: ze zoeken bij een probleem de regel op de vuistregelkaart (ook in F1.3). Elke regel hangt aan een voorbeeld uit F1.1.
+Tien vuistregels zijn veel voor één les. Daarom leren de leerlingen ze niet uit het hoofd: ze zoeken bij een probleem de regel op de vuistregelkaart (ook in F1.3, een app beoordelen). Elke regel hangt aan een voorbeeld uit F1.1.
 
 ## Leerdoelen
 
@@ -54,7 +54,7 @@ Het langste stuk uitleg achter elkaar loopt van slide 4 tot en met 7: 7 minuten,
 - Goed: A (Wat kan ik hier doen?).
 - B: denkt aan "er gebeurt niets na een tik", maar er is nog niets gedaan. C: denkt aan een fout na een actie.
 
-Vraag daarna: "Welke drie voorbeelden hadden we vorige les?" (formulier, pictogrammen, deur). Tweede vraag, uit E2.3: "Waarom bewaart een site een hash met zout en niet je wachtwoord?" (bij een lek zijn de wachtwoorden niet direct te lezen). Weet niemand het, zeg dan dat het een keuze van de maker was, en ga verder.
+Vraag daarna: "Welke drie voorbeelden hadden we vorige les?" (formulier, pictogrammen, deur). Tweede vraag, uit E2.3 (wachtwoorden veilig opslaan): "Waarom bewaart een site een hash met zout en niet je wachtwoord?" (bij een lek zijn de wachtwoorden niet direct te lezen). Weet niemand het, zeg dan dat het een keuze van de maker was, en ga verder.
 
 Schreef bij het exit-ticket van F1.1 een groot deel "de gebruiker", neem dan in ronde 1 extra tijd voor de vraag wie de fout maakte. Haal die minuut uit ronde 3.
 
@@ -74,7 +74,7 @@ Schreef bij het exit-ticket van F1.1 een groot deel "de gebruiker", neem dan in 
 
 Bij de tien problemen hoort precies één regel per probleem: A=1, B=4, C=10, D=2, E=9, F=3, G=8, H=6, I=5, J=7. De leerlingen delen het vaak anders in, en dat mag.
 
-**Slide 6, 1 minuut.** "Een vuistregel is een etiket op een soort probleem. Je hoeft ze niet te kennen: de kaart staat achter op je werkblad." Sluit af met een wisbordvraag (moment 1): "Is 'ik vind dit scherm lelijk' het overtreden van een vuistregel, ja of nee?" (nee: smaak is geen overtreding; een formulier dat elke datum toelaat wel).
+**Slide 6, 1 minuut.** "Een vuistregel is een etiket op een soort probleem. Je hoeft ze niet te kennen: je hebt de kaart." Sluit af met een wisbordvraag (moment 1): "Is 'ik vind dit scherm lelijk' het overtreden van een vuistregel, ja of nee?" (nee: smaak is geen overtreding; een formulier dat elke datum toelaat wel).
 
 **Slide 14, 1 minuut.** Twee goede regels kunnen elkaar tegenwerken. Dan kies je, met de gebruiker en de taak in gedachten. Vraag op wisbordjes: "Mag je een vuistregel loslaten als een andere regel zwaarder weegt, ja of nee?" (ja: daarom is het een vuistregel en geen wet).
 
@@ -82,12 +82,7 @@ Bij de tien problemen hoort precies één regel per probleem: A=1, B=4, C=10, D=
 
 **Slide 7, 3 minuten, ronde 1: de deur.** Per regel twee kliks: eerst het probleem, dan de naam van de regel.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Een staaf pak je en trek je. Maar deze deur moet je duwen. De vorm spreekt een andere taal dan wat de deur doet." |
-| 2 | "Regel 2: spreek de taal van de gebruiker. Taal is ook vormen en gewoontes." |
-| 3 | "Er staat wel 'duwen', maar klein en tussen vier stickers. Dit is een ander probleem: er staat te veel." |
-| 4 | "Regel 8: houd het eenvoudig. Laat weg wat niet helpt, zodat opvalt wat wel helpt." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij dat de deur ook onder regel 4 (doe overal hetzelfde) kan vallen. Een probleem mag twee regels hebben, als je de keuze uitlegt.
 
@@ -103,7 +98,7 @@ Ga pas verder als ongeveer 80% het goed heeft. Wacht bij een mondelinge vraag mi
 | 2 | 8 | Wasmachine met een knop "Prog 7": welke regel? | B (taal van de gebruiker) | 1 | Een trein-app die vraagt naar je "origin station" |
 | 3 | 10 | Je kunt "min 1 broodje" bestellen: welke regel? | C (voorkom fouten) | 1 | Een datumveld dat 31 februari toelaat |
 | 4 | 12 | De terugknop zit steeds ergens anders: welke regel? | A (doe overal hetzelfde) | 1 | Een formulier waar Verzenden steeds ergens anders staat |
-| 5 | 15 | Hulp bij elk veld maakt alles druk: welke regels botsen? | B (8 en 10) | 3 | "Wat kies je, en waarom?" |
+| 5 | 15 | Bij elk invulvak staat uitleg: welke regels botsen? | B (8 en 10) | 3 | "Wat kies je, en waarom?" |
 
 De goede regels in de rondes: ronde 2 is 1, 3, 5 en 9; ronde 3 is 4, 6, 7 en 10.
 
@@ -121,16 +116,17 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 13 minuten.** Begin pas als moment 2, 3 en 4 goed gingen. Zo niet, doe dan eerst probleem a en b van opdracht 3 klassikaal. Er is geen computer nodig.
 
-De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3 en 5. De eerste twee minuten werkt iedereen alleen.
+De slide zegt het al: havo maakt opdracht 3 en 4, vwo opdracht 3d, 3e, 3f en 5. De eerste twee minuten werkt iedereen alleen.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Welke problemen lijken op elkaar? | samen (slide 3) | samen (slide 3) |
 | 2 | Welke regel kiest de klas? | tijdens de rondes | tijdens de rondes |
-| 3 | Zes nieuwe problemen | in de les, met reden | in de les, alleen het nummer |
+| 3 | Zes nieuwe problemen | in de les, met reden | d, e en f, alleen het nummer |
 | 4 | Bedenk een fout die je kunt voorkomen | in de les | huiswerk |
-| 5 | Als twee regels botsen (vwo) | huiswerk | in de les |
+| 5 | Als twee regels botsen | huiswerk | in de les |
 | 6 | Zoek drie problemen in je omgeving | huiswerk | huiswerk |
+| 7 | Een elfde regel (extra) | extra | extra |
 
 Het huiswerk kost ongeveer 16 minuten. Wie bij moment 2, 3 of 4 fout had, maakt eerst met jou probleem a en b van opdracht 3. Vraag tijdens het rondlopen "Hoe weet je dat het deze regel is en niet de regel ernaast?" (opdracht 3) of "Voorkomt je verbetering de fout echt?" (opdracht 4).
 
@@ -149,8 +145,8 @@ Na de les: vraag 1 goed … %. Vraag 2 met een verbetering die de fout voorkomt 
 ## Differentiatie havo/vwo
 
 - **Havo:** zes problemen met regelnummer en reden (opdracht 3), een eigen voorbeeld bij regel 5 (opdracht 4).
-- **Vwo:** alleen het nummer bij opdracht 3, zodat er tijd is voor opdracht 5: bij botsende regels kiezen en dat uitleggen. Dat is de aanloop naar het afwegen van ernst in F1.3.
-- **Sneller klaar:** opdracht 4c, of opdracht 6 alvast beginnen.
+- **Vwo:** alleen 3d, 3e en 3f, en alleen het nummer, zodat er tijd is voor opdracht 5: bij botsende regels kiezen en dat uitleggen. Dat is de aanloop naar het afwegen van ernst in F1.3.
+- **Sneller klaar:** opdracht 4c of 6 alvast beginnen, daarna opdracht 7.
 - **Meer steun nodig:** vraag per probleem eerst "Gaat dit over wat je ziet, wat er gebeurt of wat je moet onthouden?"
 
 ## Misconcepties
@@ -167,8 +163,9 @@ Na de les: vraag 1 goed … %. Vraag 2 met een verbetering die de fout voorkomt 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling). Druk de vuistregelkaart op een los blad en deel hem uit na slide 4, want de voorbeelden erop verklappen opdracht 1.
-- Wisbordjes en stiften, briefjes voor het exit-ticket. Leerlingen hebben geen computer nodig.
+- De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling). Druk de vuistregelkaart op een los blad en deel hem uit na slide 4, want de regels erop verklappen opdracht 1.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Leerlingen hebben geen computer nodig.
+- Voor jou: een computer met beamer voor de dia's.
 - De voorbeelden op slide 3, 7, 9, 11 en 13 bevatten geen echte merken of schermafbeeldingen van echte producten.
 - De Nederlandse namen op de kaart zijn eigen vertalingen. De nummering volgt Nielsen Norman Group: 1 zichtbaarheid van de systeemstatus, 2 aansluiting bij de echte wereld, 3 gebruikerscontrole en vrijheid, 4 consistentie en standaarden, 5 foutpreventie, 6 herkennen in plaats van onthouden, 7 flexibiliteit en efficiëntie, 8 esthetisch en minimalistisch ontwerp, 9 fouten herkennen en herstellen, 10 hulp en documentatie. Welke regel bij welk probleem uit de rondes hoort, is een keuze van deze les; sommige problemen passen ook onder een tweede regel.
 - Bron: Jakob Nielsen, "Enhancing the explanatory power of usability heuristics", Proceedings of ACM CHI'94 (Boston, april 1994), en "10 Usability Heuristics for User Interface Design", nngroup.com. De 249 problemen uit 11 projecten: Nielsen, "How I Developed the 10 Usability Heuristics", jakobnielsenphd.substack.com, geraadpleegd 7 december 2026.

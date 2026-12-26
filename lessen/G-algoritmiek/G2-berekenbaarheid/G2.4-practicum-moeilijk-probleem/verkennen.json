@@ -4,7 +4,7 @@
     "dia": 3,
     "slug": "rekentijd-van-de-rondreis",
     "titel": "Rekentijd van de rondreis",
-    "intro": "Een programma zoekt de kortste route langs een aantal steden door alle routes te proberen. In de tabel staat hoe lang dat duurde bij 8, 9 en 10 steden. Voorspel hoe lang 11 steden duurt, zonder het programma te draaien.",
+    "intro": "Hoe lang zoekt de computer bij 11 steden? De tabel toont de tijden bij 8, 9 en 10 steden, waarbij alle routes zijn geprobeerd. Schat eerst en klik dan op **Start**.",
     "opdrachten": [
       {
         "vraag": "Kijk naar het aantal routes bij 8, 9 en 10 steden. Met welke factor wordt het aantal routes groter bij elke stad erbij?",
@@ -36,7 +36,7 @@
     "dia": 6,
     "slug": "rekentijd-van-de-rugzak",
     "titel": "Rekentijd van de rugzak",
-    "intro": "Bij het rugzakprobleem kies je welke voorwerpen je meeneemt, zodat de rugzak zoveel mogelijk oplevert. Een programma probeert alle combinaties, en elk voorwerp erbij verdubbelt dat aantal. In de tabel staan gemeten tijden bij 14, 16 en 18 voorwerpen.",
+    "intro": "Hoeveel voorwerpen kan de computer binnen een minuut aan? Een programma probeert alle manieren om een rugzak te vullen. Kijk naar de tijden en klik op **Start**.",
     "stappen": 3,
     "opdrachten": [
       {

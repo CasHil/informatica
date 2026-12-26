@@ -1,4 +1,4 @@
-# Antwoorden N1.4: Kwetsbaarheden in mensen
+# Antwoorden N1.4: Kwetsbare mensen: phishing en andere trucs
 
 Alle getallen zijn met Python nagerekend. Formule: kans = 1 min (1 min p) tot de macht n.
 
@@ -101,9 +101,11 @@ Uitvoer: 14.
 
 **f.** (T2) Met `kans_minstens_een(0.01, aantal) < 0.9` komt er 230 uit (bij 229 is de kans 89,99%, bij 230 90,09%).
 
+**g.** (I) Volgens de formule niet: `(1 - p) ** n` wordt heel klein, maar nooit 0, dus de kans blijft onder 100%. Python print bij `kans_minstens_een(0.05, 10000)` toch `1.0`. De rest (ongeveer 1,7 · 10^-223) kan de computer nog opslaan. Maar 1 min zo'n klein getal ligt zo dicht bij 1 dat Python het afrondt op 1.0. Echt 100% wordt het nooit.
+
 ## Exit-ticket
 
-1. (T1) 1 min 0,95^20 = 0,6415, dus ongeveer 64%. (Doel 1.) Veelgemaakte fouten: 5% (de kans van één persoon), 100% (5% twintig keer opgeteld) en 36% (het antwoord op de omgekeerde vraag: niemand klikt).
+1. (T1) 1 min 0,98^30 = 0,4545, dus ongeveer 45%. (Doel 1.) Veelgemaakte fouten: 2% (de kans van één persoon), 60% (2% dertig keer opgeteld) en 55% (het antwoord op de omgekeerde vraag: niemand klikt).
 2. (T2) Omweg: inloggen vanuit huis is te lastig. Maatregel: zorg dat veilig inloggen op afstand makkelijk werkt. Geen goed antwoord: "verbied het". (Doel 2 en 3.) Veelgemaakte fouten: "vergissing" of "misleiding" als soort (hij wist dat het niet mocht), en "let beter op" of een verbod als maatregel.
 3. (I) Elke persoon houdt kans op een fout. Bij veel mensen of veel mails is er altijd minstens één misser. Het systeem moet de fout dus opvangen (waarschuwing, uitstel, tweede paar ogen). (Doel 3.) Veelgemaakte fouten: "omdat mensen dom zijn" (de kans is een eigenschap van de situatie) en "omdat een training te duur is" (het antwoord noemt de kans niet).
 4. Eigen antwoord, geen label. Gebruik de antwoorden bij het sorteren van de briefjes op vraag 1 en 3.

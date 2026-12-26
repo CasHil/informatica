@@ -1,4 +1,4 @@
-# Antwoorden B2.1: Rij of keten
+# Antwoorden B2.1: Array of gekoppelde lijst
 
 ## Opdracht 1
 
@@ -48,9 +48,11 @@ Opmerking voor de docent: de rij en de keten zijn elkaars spiegelbeeld. Wat de e
 
 Een goed antwoord mag ook zijn: "een rij met de nieuwste regel achteraan". Dan kost invoegen 1 stap en lees je de laatste tien. Dat is geen keten, maar een slimme manier om de rij te gebruiken. Complimenteer de leerling hiermee. Een antwoord "rij" zonder die slimmigheid is fout: dan kost elke regel 100 001 stappen.
 
-**c.** (I) Geen groot verschil, dus kies de rij. Midden invoegen in een rij van 8 kost hoogstens 8 stappen. In een keten moet je eerst zoeken (maximaal 8 knopen) en daarna twee wijzers aanpassen: hoogstens 10. Omdat niemand ooit op nummer opvraagt, heeft de keten ook geen voordeel. De rij is eenvoudiger (elegant): minder om fout te doen, geen volgorde van wijzers om te onthouden.
+**c.** (I) Er is geen duidelijke winnaar. Ook "geen groot verschil" is dus een goed antwoord. In een rij van 8 kost het hoogstens 8 stappen: 7 spelers opschuiven en 1 neerzetten. In een keten kost het hoogstens 10: 8 knopen bekijken, een knoop maken en een wijzer aanpassen. Kies dan de eenvoudigste: de rij. Daar kun je minder fout doen, want je hoeft niet op de volgorde van wijzers te letten.
 
 Een leerling die de keten kiest, mag dat ook, als de reden klopt: "wie aan de beurt is, heb je al gevonden, dus een speler erachter zetten kost alleen een nieuwe knoop en één wijzer: 2 stappen, zonder opschuiven". Fout is: "de keten, want invoegen kost altijd 2 stappen" (het zoeken is vergeten).
+
+Vwo: 2 stappen (een nieuwe knoop, met zijn wijzer erin, en de wijzer van de speler aanpassen).
 
 Punten om op te letten: de leerling noemt stappen, en ziet dat bij 8 spelers het verschil klein is.
 
@@ -159,6 +161,8 @@ Er wordt gekopieerd bij toevoeging 2, 3 en 5: 1 + 2 + 4 = **7** elementen.
 **b.** (T1) Voorbeelduitvoer (de getallen verschillen per computer): voor n = 25 000, 50 000 en 100 000 komt `append` op ongeveer 0,001, 0,001 en 0,002 seconden (verhouding ongeveer 2, maar bij zulke korte tijden schommelt dat sterk), en `insert(0, ...)` op ongeveer 0,04, 0,19 en 0,8 seconden (verhouding ongeveer 4). Reken ruim: de tijd schommelt, vooral bij `append`.
 
 **c.** (T2) Een Python-lijst is een rij (array). Een nieuw element voorin zetten betekent dat alle elementen één vakje opschuiven. `append` zet alleen iets in het eerste lege vakje achteraan.
+
+**d.** (I) Houd naast de kop ook een wijzer naar de laatste knoop bij, de staart. Achteraan toevoegen is dan 3 stappen: een nieuwe knoop maken, de wijzer van de laatste knoop aanpassen en de staart aanpassen. Dat blijft 3, hoe lang de keten ook is. De laatste knoop weghalen gaat niet snel: de staart moet terug naar de knoop ervoor, en die kent niemand. Je loopt dus weer vanaf de kop bijna de hele keten door. Een goed antwoord noemt de wijzer naar de laatste knoop en waarom weghalen toch zoeken vraagt.
 
 ## Exit-ticket
 

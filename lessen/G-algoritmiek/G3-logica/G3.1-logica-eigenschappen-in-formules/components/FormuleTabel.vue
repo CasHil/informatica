@@ -102,4 +102,5 @@ const wo = (b: boolean) => (b ? 'W' : 'O')
 
 <style>
 .ft { --ft-rand: 18px; }
+.slidev-layout table.ft th, .slidev-layout table.ft td { padding-top: 2px; padding-bottom: 2px; line-height: 1.3; }
 </style>

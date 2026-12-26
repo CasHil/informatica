@@ -1,6 +1,8 @@
-# Werkblad P.7: Tussentijdse demo en feedback
+# Werkblad P.7: Eindproject 7: demo en feedback
 
 Naam: ............................................  Klas: ..............  Groep: ............................................
+
+**Dit leer je.** Je kijkt hoe iemand anders je programma gebruikt en kiest wat je eerst verbetert.
 
 Opdracht 1 maak je thuis, vóór de les. Opdracht 2 doe je als kijker bij een andere groep. Opdracht 3 en 4 doe je met je groep.
 
@@ -52,11 +54,16 @@ Geef het formulier na de ronde aan de makers.
 
 > **Zo kies je.** **Last** voor de gebruiker: 1 (merkt het nauwelijks), 2 (blijft haken, maar komt er), 3 (kan de hoofdtaak niet doen, of niet zonder hulp). **Werk** voor jullie: klein (ongeveer 10 minuten), middel (ongeveer 20 minuten) of groot (30 minuten of meer). Wat de hoofdtaak blokkeert, gaat altijd eerst.
 
-**a.** Zet alle opmerkingen over jullie product op één lijst: van het formulier van de andere groep, van de echte gebruiker en de bugkaarten die nog openstaan. Zet elke opmerking er maar één keer op. Vul alleen de eerste twee kolommen in.
+**a.** Zet alle opmerkingen over jullie product op één lijst: van het formulier van de andere groep, van de echte gebruiker en de bugkaarten die nog openstaan. Zet elke opmerking er maar één keer op. Vul nu alleen de kolommen Nr en Opmerking in.
 
 **b.** Vul last en werk in, eerst alleen. Vergelijk daarna met je groep. Zijn jullie het niet eens? Vraag: "Kan de gebruiker de hoofdtaak nog doen?"
 
-**c.** Kies per opmerking een besluit: **nu** (een taak voor P.8), **later** (een zou-moeten- of kan-eis in de eisenlijst) of **laten** ("nu niet", met een reden). Op de slides stonden vier vakken. Zo horen ze bij je besluit: doen is nu; plannen is nu als het in één les past, anders later; als er tijd is wordt later of laten; laten is laten.
+**c.** Kies per opmerking een besluit: **nu** (een taak voor P.8), **later** (een zou-moeten- of kan-eis in de eisenlijst) of **laten** ("nu niet", met een reden).
+
+| | Werk klein of middel | Werk groot |
+| --- | --- | --- |
+| **Last 2 of 3** | nu | later. Blokkeert het de hoofdtaak? Knip het en begin nu. |
+| **Last 1** | later of laten | laten |
 
 **d.** (vwo) Schrijf bij elke opmerking van wie hij komt: G (gebruiker), K (klas) of Z (zelf, bijvoorbeeld een bugkaart uit P.6).
 
@@ -73,7 +80,7 @@ Geef het formulier na de ronde aan de makers.
 
 ## Opdracht 4: kies wat jullie in P.8 aanpakken (groep)
 
-**a.** Kies drie tot vijf opmerkingen. Neem eerst alles met last 3, dan last 2 met weinig werk, dan de rest. Schrijf bij elke keuze waarom, in woorden over de gebruiker.
+**a.** Kies drie opmerkingen (vwo: drie tot vijf). Neem eerst alles met last 3, dan last 2 met weinig werk, dan de rest. Schrijf bij elke keuze waarom, in woorden over de gebruiker.
 
 | Nr uit opdracht 3 | Waarom? |
 | --- | --- |
@@ -109,12 +116,18 @@ Je docent gebruikt dit om bij te sturen. Het is geen cijfer. Geef elke groepsgen
 
 ## Opdracht 7: maak er taken van (extra)
 
-Zet de gekozen opmerkingen om in taken van minder dan 20 minuten. Schrijf bij elke taak waaraan je ziet dat hij klaar is. Begin nog niet met bouwen: dat doe je in P.8, na het plan.
+Begin nog niet met bouwen: dat doe je in de volgende les, na het plan.
+
+**a.** Zet de gekozen opmerkingen om in taken van hoogstens 12 minuten (keer 1,5 is 18). Schrijf bij elke taak waaraan je ziet dat hij klaar is.
 
 | Taak | Klaar als |
 | --- | --- |
 | | |
 | | |
+
+**b.** Kies één opmerking waarbij de gebruiker een fout maakte. Bedenk twee oplossingen. Bij welke kan de gebruiker die fout niet meer maken? Kost die meer werk?
+
+............................................................................................................
 
 ## Huiswerk
 
@@ -130,3 +143,15 @@ Wat heb ik vandaag gedaan? .....................................................
 Wat deden de anderen in mijn groep? ............................................................................
 
 Welke hulp of bronnen heb ik gebruikt? ............................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Wat wil je gebruiker te weten komen of klaar hebben? Begin met ‘Je wilt …’ of ‘Je hebt …’.
+- **Opdracht 2, hint 1.** Kijk naar de handen en het gezicht van de bediener. Waar stopt die even?
+- **Opdracht 2, hint 2.** Schrijf eerst alleen de plek op, bijvoorbeeld ‘in het menu’. Vul daarna in wat je zag.
+- **Opdracht 3, hint 1.** Kon de gebruiker de hoofdtaak doen zonder hulp?
+- **Opdracht 3, hint 2.** Neem je eerste opmerking. Kies eerst alleen de last: 1, 2 of 3. Schat daarna pas het werk.
+- **Opdracht 4, hint 1.** Welke opmerkingen hebben last 3?
+- **Opdracht 7, hint 1.** Een taak is te groot als je niet in één zin zegt wanneer hij klaar is. Knip hem dan in twee.

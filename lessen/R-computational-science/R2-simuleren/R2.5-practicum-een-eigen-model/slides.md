@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "R2.5 Practicum: een eigen model"
+title: "R2.5 Practicum: je eigen model bouwen"
 info: Informatica havo/vwo, keuzethema R Computational science, subdomein R2 Simuleren.
 layout: cover
 ---
 
-# Je eigen model
+# Practicum: je eigen model bouwen
 
-Practicum: bouw een model van een verschijnsel uit een ander vak
+Je programma geeft een getal. Geloof je het?
 
 <!--
-Les R2.5, de eerste van twee lessen van de eindopdracht van thema R (R2.5 en R2.6). Vorige les: R2.4 Proeven doen met een simulatie. Volgende les: R2.6 Eindopdracht.
+Les R2.5, de eerste van twee lessen van de eindopdracht van thema R (R2.5 en R2.6). Vorige les: R2.4 Experimenteren met een simulatie. Volgende les: R2.6 Eindopdracht.
 Ik leg klaar: werkblad R2.5 (één per leerling; ze bewaren het tot en met R2.6), wisbordjes en stiften, briefjes voor het exit-ticket, een pen om af te tekenen. De lijst met tweetallen hangt bij de deur.
 Computers: vanaf ongeveer 0:35 (practicum deel 2). In deel 1 werken de tweetallen op papier.
 -->
@@ -51,7 +51,7 @@ Zijn parachute is nog dicht. Ter vergelijking: wandelen is 1,5 m/s, een auto op 
 ONTDEKKEN (0:03 tot 0:06). Drie programma's, drie uitkomsten na 30 seconden: 294, 55 en 3 meter per seconde. Ik zeg niet welk programma wat doet.
 Iedereen schrijft een letter op en houdt het bordje tegelijk omhoog. Goed is B: 55 m/s is ongeveer 200 km/u; dat is wat een springer haalt zonder open scherm. 294 m/s is bijna de snelheid van geluid: dat kan niet. 3 m/s is wandeltempo: zo langzaam valt niemand.
 Ik vraag: "Hoe wist je dat? Het programma wist het niet." De klas gebruikte iets wat ze al wist. Ik schrijf het op het bord: een controlefeit. Zonder controlefeit weet je niet of je programma klopt.
-Ik zeg eerlijk dat de 294 van een programma zonder luchtweerstand komt (9,8 maal 30). Dat is een aanname (R1.1): het model laat iets weg. De 3 komt van een programma waarin de luchtweerstand te groot is. Dat zien we straks.
+Ik zeg eerlijk dat de 294 van een programma zonder luchtweerstand komt (9,8 maal 30). Dat is een aanname (R1.1): het model laat iets weg. De 3 komt van een programma waarin de luchtweerstand te groot is. Bij 3 m/s is c ongeveer 1,1, met een kleine tijdstap. Dat past bij een open parachute.
 Brug naar R2.3: "Vorige keer legde je een model naast metingen. Een controlefeit is zo'n meting of bekend feit, maar dan voordat je het model bouwt."
 -->
 
@@ -82,7 +82,7 @@ clicks: 3
 
 - Een modelkaart invullen
 - Elke stap met je handrekening vergelijken
-- Noemen wat af is bij mijlpaal 2
+- Vertellen wat thuis af moet zijn
 
 </Stagger>
 
@@ -185,15 +185,15 @@ Dit is opdracht 4a tot en met 4d op het werkblad. Dit komt niet in deze les: gra
 
 <!--
 PLANNING (0:19 tot 0:20). Vandaag is het eerste blok. Vijf mijlpalen, drie aftekenmomenten.
-Mijlpaal 1: de modelkaart (vandaag, door mij). Mijlpaal 2: het model draait en klopt met het controlefeit; dat is huiswerk en het wordt aan het begin van R2.6 afgetekend, door een buurtweetal en bij steekproef door mij. Mijlpaal 3 en 4: in R2.6, vraag en plan, proeven en conclusie. Mijlpaal 5: het verslag, met een gesprek van enkele minuten.
-De inleverdatum van het verslag bepaal ik en zeg ik nu: [invullen vóór de les; aanbeveling: vijf schooldagen na R2.6].
+Mijlpaal 1: de modelkaart (vandaag, door mij). Mijlpaal 2: het model draait en klopt met het controlefeit; dat is huiswerk en het wordt aan het begin van R2.6 afgetekend, door een buurtweetal en bij steekproef door mij. Mijlpaal 3 en 4: in R2.6, vraag en plan, proeven en conclusie; die controleert je buur, ik doe steekproeven. Mijlpaal 5: het verslag, met een gesprek van enkele minuten.
+Ik noem nu de inleverdatum van het verslag. Die kies ik vóór de les, bijvoorbeeld vijf schooldagen na R2.6.
 -->
 
 ---
 
 # Hiervoor krijg je een cijfer
 
-| onderdeel | weging | |
+| onderdeel | punten | wie |
 | --- | --- | --- |
 | Modelkaart en model | 25 | samen |
 | Controle van het model | 10 | samen |
@@ -252,16 +252,16 @@ Daarna starten de tweetallen. Wie nog geen model heeft gekozen, kiest nu.
 
 - Wat: opdracht 1 tot en met 3
 - De eerste twee minuten werk je zonder hulp
-- Vast? Eerst je partner, dan ik
-- Klaar? Laat mijlpaal 1 aftekenen
+- Vast? Hint, partner, dan ik
+- Klaar? Steek je hand op, start 4a
 
 <Timer :minuten="10" />
 
 <!--
-PRACTICUM, deel 1 (0:24 tot 0:34). Tweetallen, op papier: opdracht 1 tot en met 3. De typer schrijft de kaart en de meelezer rekent mee; bij de handrekening wisselen ze.
-Tijd: model kiezen 2 minuten, kaart 5 minuten, handrekening 3 minuten. Ik zeg de zes punten: wat (opdracht 1 tot en met 3), hoe (tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (partner, dan ik), het werk (ik teken mijlpaal 1 af) en klaar (alvast de computer).
-Ik loop langs elk tweetal en teken mijlpaal 1 af (zie het lesplan): is de toestand één getal dat verandert, staan de instellingen met getallen, is er een controlefeit dat je zonder het model weet, en staat de handrekening van twee stappen op papier?
-Wie klaar is voor 0:34, begint alvast met de computer.
+PRACTICUM, deel 1 (0:24 tot 0:34). Ik deel nu pas het werkblad uit: het verklapt wat een controlefeit is. Ze schrijven de inleverdatum bij mijlpaal 5. Tweetallen, op papier: opdracht 1 tot en met 3. De typer schrijft de kaart en de meelezer rekent mee; bij de handrekening wisselen ze.
+Tijd: model kiezen 2 minuten, kaart 5 minuten, handrekening 3 minuten. Ik zeg de zes punten: wat (opdracht 1 tot en met 3), hoe (tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het blad, dan de partner, dan ik), het werk (ik teken mijlpaal 1 af) en klaar (hand op en door met 4a).
+Ik loop langs elk tweetal, ongeveer een minuut per tweetal, en teken mijlpaal 1 af (zie het lesplan): is de toestand één getal dat verandert, staan de instellingen met getallen, is er een controlefeit dat je zonder het model weet, en staat de handrekening van twee stappen op papier?
+Ik teken mijlpaal 1 af tijdens deel 1 en deel 2. Niemand wacht op mij: wie klaar is, gaat door met 4a op de computer.
 -->
 
 ---
@@ -285,13 +285,14 @@ Daarna gaan de computers aan.
 
 - Wat: opdracht 4a en 4b
 - De eerste twee minuten werk je zonder hulp
-- Vast? Eerst je partner, dan ik
-- Klaar? Ga door met 4c en 4d
+- Vast? Hint, partner, dan ik
+- Klaar? 4c en 4d, anders thuis
 
 <Timer :minuten="11" />
 
 <!--
-PRACTICUM, deel 2 (0:35 tot 0:46). Computers aan; opstarten kost ongeveer 3 minuten. Ik zeg de zes punten: wat (opdracht 4a en 4b: typ één stap, vergelijk met je handrekening, maak er dan een lus van), hoe (tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (partner, dan ik), het werk (4c en 4d zijn huiswerk; mijlpaal 2 toon je in R2.6) en klaar (4c beginnen). Typer en meelezer wisselen na 4b.
+PRACTICUM, deel 2 (0:35 tot 0:46). Computers aan; opstarten kost ongeveer 3 minuten. Wie mijlpaal 1 nog niet heeft, teken ik nu af. Ik zeg de zes punten: wat (opdracht 4a en 4b: typ één stap, vergelijk met je handrekening, maak er dan een lus van), hoe (tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (partner, dan ik), het werk (4c en 4d zijn huiswerk; mijlpaal 2 toon je in R2.6) en klaar (4c beginnen). Typer en meelezer wisselen na 4b.
+Voor het einde stuurt de typer het bestand naar de partner: in R2.6 heeft ieder het programma nodig.
 Wat ik zie: een lus van honderd stappen zonder eerst één stap te controleren. Dan zeg ik: "Laat de lus eerst drie keer draaien; klopt dat met je handrekening?"
 Wie in de les al klaar is met 4c en 4d, heeft het huiswerk af: mijlpaal 2 vraagt dat het model draait en dat de uitvoer naast het controlefeit is gelegd. Opdracht 5 is extra.
 Om 0:44 zeg ik: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thuis doet."
@@ -301,7 +302,7 @@ Om 0:44 zeg ik: "Leg je pen neer. Schrijf in je logboek wat af is en wat je thui
 
 # Wat neem je mee uit deze les?
 
-1. Toestand en controlefeit van jouw model?
+1. Wat is de toestand en het controlefeit van jouw model?
 2. Wat is af bij mijlpaal 2?
 3. Handrekening en programma verschillen. Wat doe je eerst?
 

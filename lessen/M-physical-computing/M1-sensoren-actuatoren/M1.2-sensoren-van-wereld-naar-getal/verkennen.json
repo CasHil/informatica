@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "een-drempel-kiezen",
     "titel": "Een drempel kiezen",
-    "intro": "Een lichtsensor geeft elk uur van de dag een getal: 0 is donker, 255 is fel. Met de schuif kies je de drempel. Staafjes onder de drempel worden geel: dan brandt de nachtlamp.",
+    "intro": "Wanneer moet de nachtlamp aan? Je ziet een dag lichtmetingen, van 0 tot 255. Schuif aan de grens: geel betekent lamp aan.",
     "begrippen": [
       {
         "term": "Drempel",
@@ -40,7 +40,7 @@
     "dia": 11,
     "slug": "sensorwaarde-naar-procent",
     "titel": "Sensorwaarde naar procent",
-    "intro": "Een draaiknop op pin 0 geeft een getal van 0 tot en met 1023. Het programma rekent dat om naar procent: **procent = round(pin0 × 100 / 1023)**. Schuif aan de draaiknop en kijk naar de regel onder het display.",
+    "intro": "Hoe maak je van een sensorgetal iets wat je snapt? Het programma rekent: **procent = round(pin0 × 100 / 1023)**. Schuif aan de draaiknop en kijk.",
     "begrippen": [
       {
         "term": "Pin",
@@ -76,7 +76,7 @@
     "slug": "van-signaal-naar-getal",
     "titel": "Van spanning naar getal",
     "stappen": 5,
-    "intro": "Een sensor geeft een spanning die vloeiend verandert. De computer meet die op vaste momenten en rondt elke meting af op een van 1024 niveaus (0 tot en met 1023). Klik op **Volgende** en kies bovenaan ook eens de omzetter met 3 bits.",
+    "intro": "Wat bewaart een computer van een vloeiende spanning? Je ziet een signaal van een sensor. Klik op **Start** en probeer daarna ook 3 bits.",
     "begrippen": [
       {
         "term": "Spanning",

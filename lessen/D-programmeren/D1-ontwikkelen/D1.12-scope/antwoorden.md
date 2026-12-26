@@ -1,4 +1,4 @@
-# Antwoorden D1.12: Wat een functie wel en niet kan zien
+# Antwoorden D1.12: Scope: welke variabelen een functie kan zien
 
 Alle code is uitgevoerd met Python 3.15 en alle uitkomsten zijn daarmee nagekeken. De tekst van een foutmelding kan per versie iets verschillen; dat staat erbij waar het speelt.
 
@@ -151,6 +151,8 @@ Dit print `1`. Met `global teller` als eerste regel van de functie werkt het oor
 
 **g.** (T2) Op het hoogste punt liggen er vier kaders van `aftellen` op de stapel, met in `n` de waarden 3, 2, 1 en 0. Het bovenste (met 0) print niets, want `0 > 0` is niet waar. Daarna verdwijnen de kaders een voor een, van boven naar beneden. Een functie die zichzelf aanroept heet recursief; dat komt terug in D1.28.
 
+**h.** (I) Op het scherm komt `1`, `2`, `3`, onder elkaar. Elke aanroep wacht met printen tot de aanroep erboven klaar is. Het bovenste kader met een print is dat met `n` 1, dus die print eerst.
+
 ## Opdracht 7
 
 **a.** (T1) `NameError: name 'naam' is not defined`, op de laatste regel.
@@ -164,6 +166,25 @@ Dit print `1`. Met `global teller` als eerste regel van de functie werkt het oor
 **e.** (T2) Nee. Elke aanroep heeft een eigen kader met een eigen vakje `uitkomst`.
 
 **f.** (I) Je hoeft niet te weten welke namen een ander in een functie gebruikt. Jouw `uitkomst` en die van je klasgenoot zijn verschillende vakjes. Zonder lokale variabelen zou elke naam in het hele programma uniek moeten zijn, en zou een nieuwe functie een bestaande stuk kunnen maken.
+
+**g.** (I) Drie vakjes `getal`: een in het hoofdprogramma en een in elk kader.
+
+```python
+def binnen():
+    getal = 3
+    print(getal)
+
+def midden():
+    getal = 2
+    print(getal)
+    binnen()
+    print(getal)
+
+getal = 1
+print(getal)
+midden()
+print(getal)
+```
 
 ## Exit-ticket
 

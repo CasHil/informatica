@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D2.5 Herschrijven"
+title: "D2.5 Code herschrijven zonder dat het gedrag verandert"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D2 Inspecteren en aanpassen.
 layout: cover
 ---
 
-# Herschrijven
+# Code herschrijven zonder dat het gedrag verandert
 
-Hetzelfde gedrag, betere code
+Hoeveel regels verander je voor één wens?
 
 <!--
-VOORAF. Les D2.5. Vorige les: andermans code aanpassen (D2.4). Volgende les: elkaars code beoordelen (D2.6).
+VOORAF. Les D2.5. Vorige les: de code van iemand anders aanpassen (D2.4). Volgende les: elkaars code beoordelen (D2.6).
 Klaarleggen: wisbordjes en stiften, werkblad D2.5 (één per leerling), briefjes voor het exit-ticket.
 Het bestand zwembad2.py staat klaar op de plek waar de leerlingen bestanden ophalen. Bij binnenkomst: computer aan, zwembad2.py openen, scherm omlaag.
 -->
@@ -23,7 +23,7 @@ clicks: 1
 
 # Wat controleerde je na elke stap van het opknappen?
 
-Denk aan de les over leesbare code. Schrijf de letter op je wisbordje.
+Denk aan de les over leesbare code.
 
 <Keuze :opties="['Dezelfde uitvoer bij dezelfde invoer', 'Het programma is korter', 'Er staat commentaar bij', 'Het programma is sneller']" :goed="0" />
 
@@ -106,15 +106,15 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Onderscheiden: herschrijven of wens, met reden
-- Zetten: één functie, overal aangeroepen
-- Herschrijven: na elke stap alle tests
+- Herschrijven en een wens uit elkaar houden
+- Dubbele code in één functie zetten
+- In kleine stappen herschrijven, met tests
 
 </Stagger>
 
 <!--
 DOELEN (0:10 tot 0:11). De doelen komen na de puzzel: de leerlingen hebben gezien wat dubbele code kost.
-Waarom dit ertoe doet: een programma wordt na elke wens rommeliger. Wie eerst herschrijft, maakt de volgende wens klein. En de tests bewijzen dat je niets hebt stukgemaakt.
+Waarom dit ertoe doet: een programma wordt na elke wens rommeliger. Wie eerst herschrijft, maakt de volgende wens klein. En de tests waarschuwen je als je iets stukmaakt wat getest is.
 -->
 
 ---
@@ -147,9 +147,9 @@ De tests blijven gelijk, en ze slagen allemaal.
 </div>
 
 <!--
-UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: herschrijven, en de tests als bewijs.
+UITLEG stap 1 (0:11 tot 0:14). Eén nieuw idee: herschrijven, en de tests als controle.
 Links: "Vorige les bouwde ik een wens. Het programma ging iets anders doen. Er kwam een test bij, en soms veranderde er een."
-Klik, rechts: "Vandaag verander ik de code, maar het programma doet precies hetzelfde. Dat heet herschrijven. Programmeurs zeggen refactoren. De tests verander ik niet. Ze moeten na elke stap allemaal slagen: dat is mijn bewijs."
+Klik, rechts: "Vandaag verander ik de code, maar het programma doet precies hetzelfde. Dat heet herschrijven. Programmeurs zeggen refactoren. De tests verander ik niet. Ze moeten na elke stap allemaal slagen: zo controleer ik alles wat getest is. Wat geen test raakt, zoals de bon, vergelijk ik zelf."
 "In D1.20 heette dit opknappen, en je vergeleek de uitvoer met je oog. Nu doet de computer dat, met alle tests tegelijk."
 Vraag aan de klas: "Wat gebeurt er met de tests als je een wens bouwt? En als je herschrijft?"
 -->
@@ -165,10 +165,11 @@ clicks: 1
 <!--
 CONTROLE 1 (0:14 tot 0:16), doel 1. Wisbordjes, tegelijk omhoog. Daarna klikken.
 Goed is C: een andere naam, op elke plek, en het programma doet hetzelfde. Geen test verandert (de tests van tk krijgen de nieuwe naam mee; wat ze controleren blijft gelijk).
-Wie A of D kiest, ziet elke verandering als herschrijven. Vraag: "Moet er een test veranderen?"
+Wie A of D kiest, ziet elke verandering als herschrijven. Vraag bij elke optie: "Doet het programma daarna iets anders?" Bij A, B en D ja, bij C nee.
 Wie B kiest: het programma doet iets nieuws. Dat is een wens, ook al blijven de oude tests groen.
-Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, en bij elke optie samen "verandert er een test?"
-CONTROLE 1b, wisbordje: "De kindergrens gaat van 12 naar 13. Is dat herschrijven, ja of nee?" (nee: het gedrag verandert, dus dat is een wens en een test verandert mee).
+Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, en bij elke optie samen "doet het programma daarna iets anders?"
+CONTROLE 1b, wisbordje: "Iemand maakt van < 12 in tk: <= 12. Alle tests slagen. Is dat herschrijven, ja of nee?" (nee: Ben van 12 telt nu mee. Groen zegt alleen iets over wat getest is.)
+Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, klik 1 en 2: bij klik 1 was alles groen, en toch was regel 26 vergeten. Wie ja zegt, denkt dat groene tests bewijzen dat het gedrag gelijk is.
 -->
 
 ---
@@ -213,11 +214,11 @@ const rand = g('tk(twaalf) == 0')
 const paar = [g('is_kind(11) == True'), g('is_kind(12) == False')]
 const standenS = [
   { code: oud('12'), tests: [daan], zeg: 'Drie keer dezelfde vraag: is dit een kind? Eerst het vangnet: alle tests slagen.' },
-  { code: oud('12'), tests: [daan, rand], zeg: 'Is tk getest bij 12? Nee. Eerst een randtest erbij: Ben van 12 is geen kind.' },
-  { code: nieuw(A0, B0, C0, '12').replace('3|def is_kind(leeftijd):', '3|«def is_kind(leeftijd):»').replace('4|    return leeftijd < 12', '4|«    return leeftijd < 12»'), tests: [daan, rand, ...paar], zeg: 'Stap 1: de functie is_kind, met twee tests. Nog niemand roept hem aan.' },
-  { code: nieuw(`«${A1}»`, B0, C0, '12'), tests: [daan, rand, ...paar], zeg: 'Stap 2: alleen prijs. Alle tests: groen.' },
-  { code: nieuw(A1, `«${B1}»`, C0, '12'), tests: [daan, rand, ...paar], zeg: 'Stap 3: alleen tk. Alle tests: groen.' },
-  { code: nieuw(A1, B1, `«${C1}»`, '12'), tests: [daan, rand, ...paar], zeg: 'Stap 4: de bon. Groen. De vraag staat nu op één plek.' },
+  { code: oud('12'), tests: [daan, rand], zeg: 'Stap 1: een randtest erbij. Is tk getest bij 12? Nee. Ben van 12 is geen kind.' },
+  { code: nieuw(A0, B0, C0, '12').replace('3|def is_kind(leeftijd):', '3|«def is_kind(leeftijd):»').replace('4|    return leeftijd < 12', '4|«    return leeftijd < 12»'), tests: [daan, rand, ...paar], zeg: 'Stap 2: de functie is_kind, met twee tests. Nog niemand roept hem aan.' },
+  { code: nieuw(`«${A1}»`, B0, C0, '12'), tests: [daan, rand, ...paar], zeg: 'Stap 3: alleen prijs. Alle tests: groen.' },
+  { code: nieuw(A1, `«${B1}»`, C0, '12'), tests: [daan, rand, ...paar], zeg: 'Stap 4: alleen tk. Alle tests: groen.' },
+  { code: nieuw(A1, B1, `«${C1}»`, '12'), tests: [daan, rand, ...paar], zeg: 'Stap 5: de bon. Groen. De vraag staat nu op één plek.' },
   { code: nieuw(A1, B1, C1, '«13»'), tests: [g('de andere 10 tests van Daan'), g('prijs(12, False) == 4'), g('tk(twaalf) == 1'), g('is_kind(11) == True'), g('is_kind(12) == True')], zeg: 'Nu de wens: één regel. Dat is geen herschrijven: de tests over 12 veranderen mee.' },
 ]
 </script>
@@ -236,7 +237,7 @@ Vóór klik 3, 4 en 5 vraag ik: "Groen of rood?" Daarna klik ik. De klas let op 
 Klik 4: in tk zit de leeftijd in de dictionary, dus is_kind(p["leeftijd"]).
 Klik 5: de bon. De vraag staat nu op één plek. Geen test roept bon aan, dus na deze stap vergelijk ik ook de bon met die van het begin.
 Klik 6: de wens van slide 3. Eén regel. Het gedrag verandert, dus de tests over 12 veranderen mee (D2.4). De 12 van de grote groep heb ik niet aangeraakt.
-Na klik 6: "Vier stappen, en na elke stap alle tests. Dat voelt langzaam. Kijk wat er gebeurt als het misgaat."
+Na klik 6: "Vijf stappen, en na elke stap alle tests. Dat voelt langzaam. Kijk wat er gebeurt als het misgaat."
 -->
 
 ---
@@ -271,7 +272,7 @@ const tk = (regel) => `3|def is_kind(leeftijd):
 31|    return n`
 const g = (t) => ({ t, s: 'goed' })
 const standenR = [
-  { code: tk('«is_kind(p)»'), tests: [g('de tests van prijs en totaal'), { t: 'tk(familie) == 2', s: 'fout', kreeg: 'TypeError' }, { t: 'tk(twaalf) == 0', s: 'fout', kreeg: 'TypeError' }, g('is_kind(11) en is_kind(12)')], zeg: 'Stap 3, te snel getypt. Rood. Vóór deze stap was alles groen.' },
+  { code: tk('«is_kind(p)»'), tests: [g('de tests van prijs en totaal'), { t: 'tk(familie) == 2', s: 'fout', kreeg: 'TypeError' }, { t: 'tk(twaalf) == 0', s: 'fout', kreeg: 'TypeError' }, g('is_kind(11) en is_kind(12)')], zeg: 'Stap 4, te snel getypt. Rood. Vóór deze stap was alles groen.' },
   { code: tk('p["leeftijd"] < 12'), tests: [g('de tests van prijs en totaal'), g('tk(familie) == 2'), g('tk(twaalf) == 0'), g('is_kind(11) en is_kind(12)')], zeg: 'Ik repareer niet in code die rood is. Ctrl+Z: terug naar groen.' },
   { code: tk('«is_kind(p["leeftijd"])»'), tests: [g('de tests van prijs en totaal'), g('tk(familie) == 2'), g('tk(twaalf) == 0'), g('is_kind(11) en is_kind(12)')], zeg: 'Dezelfde stap opnieuw. is_kind wil een leeftijd, geen hele persoon. Groen.' },
 ]
@@ -283,10 +284,11 @@ const standenR = [
 
 <!--
 VOORDOEN, hardop denken (0:25 tot 0:28). Uitleg stap 3. Eén nieuw idee: bij een rode test draai je de laatste stap terug.
-Klik 0: "Een andere keer. Stap 3, in tk. Ik typ snel is_kind(p). Alle tests: rood. tk geeft een TypeError."
+Klik 0: "Een andere keer. Stap 4, in tk. Ik typ snel is_kind(p). Alle tests: rood. tk geeft een TypeError."
 Vóór klik 1: "Waar zit de fout?" De klas zegt het: in de regel die ik net veranderde. Het zoekgebied is één stap (D1.23).
 Klik 1: "Ik ga niet repareren in iets wat rood is. Ctrl+Z. Alles groen. Nu weet ik weer dat het werkt."
 Klik 2: "Dezelfde stap opnieuw, en beter kijken. p is een hele persoon, is_kind wil een leeftijd."
+Op de slide zie je elke test apart. Python stopt bij de eerste die niet klopt; van de tests eronder weet je dan nog niets.
 Slotzin: "Kleine stappen zijn niet traag. Grote stappen zijn traag: dan zoek je een fout in alles tegelijk."
 Niet in deze les: versiebeheer. Terug kan met Ctrl+Z of met de kopie.
 -->
@@ -357,22 +359,26 @@ Heeft minder dan 80% het goed, dan doen we klik 4 van slide 9 samen nog eens: we
 
 # Nu jij: herschrijf, één stap tegelijk
 
-- Opdracht 2; vwo daarna 4a en 4b
-- Alleen; eerste twee minuten geen hulp
-- Vast? Eerst je buur, dan ik
-- Ik kijk mee. Klaar? Opdracht 6
+- Havo: opdracht 2
+- Vwo: opdracht 4
+- Eerste twee minuten: alleen, zonder hulp
+- Vast? Lees een hint, dan je buur
+
+Klaar? Opdracht 6.
+
+Thuis havo: 3a tot en met 3c, 5 en de rest van 2. Thuis vwo: 2, 3c, 3d en 5.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 goed ging. Anders schrijf ik regel 7 en 37 samen met de klas op het bord.
-Ik zeg de zes punten: wat (opdracht 2, vwo daarna 4a en 4b), hoe (alleen, de eerste twee minuten zonder hulp, na elke stap uitvoeren en het logboek invullen), hoe lang (de timer van negen minuten), hulp (buur, dan ik), het werk (ik kijk mee; ik zeg erbij wat huiswerk is) en klaar (opdracht 6).
-Schermen omhoog: zwembad2.py staat open. Eerst een kopie, dan alle tests.
-Wie bij controle 4 onder de balk bleef, werkt eerst met mij aan opdracht 2, alleen is_kind.
+Ik zeg de zes punten: wat (havo opdracht 2, vwo opdracht 4), hoe (alleen, de eerste twee minuten zonder hulp, na elke stap uitvoeren en het logboek invullen), hoe lang (de timer van negen minuten), hulp (een hint op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk staat op de slide) en klaar (opdracht 6).
+Schermen omhoog: zwembad2.py staat open, ook voor vwo: opdracht 4 werkt op het bestand van Daan. Eerst een kopie, dan alle tests.
+Wie bij controle 4 een fout antwoord had, werkt eerst met mij aan opdracht 2, alleen is_kind.
 Ik loop eerst langs wie bij controle 4 is_senior(persoon) schreef.
 Vaste vragen: "Was het groen voor je begon?" "Wat was je laatste stap?" "Welke test is rood, en wat deed je vlak daarvoor?" "Moest je een test veranderen? Dan was het geen herschrijven."
 Havo doet de hele tijd opdracht 2; wie stap 6 tot en met 8 (is_senior) niet af heeft, maakt die thuis.
-Huiswerk: havo opdracht 3a tot en met 3c en opdracht 5. Vwo opdracht 3, 4c, 4d en 5. Klaar? Opdracht 6, in je eigen practicumprogramma.
+Huiswerk: havo opdracht 3a tot en met 3c, opdracht 5 en de rest van 2. Vwo opdracht 2, 3c, 3d en 5. Klaar? Opdracht 6, in je eigen practicumprogramma.
 -->
 
 ---
@@ -394,7 +400,7 @@ def huur_step(dagen):
 (a) De weekkorting wordt 6 euro. (b) De dubbele regels gaan naar `huur(dagen, dagprijs)`.
 
 1. Welke van de twee is herschrijven? Waarom?
-2. Schrijf `huur` en de nieuwe regel in `huur_fiets`
+2. Bouw alleen (b): schrijf `huur`. Wat staat er daarna nog in `huur_fiets`?
 3. Je doet b in drie stappen. Wanneer test je?
 
 <style>

@@ -112,7 +112,7 @@ const kop = computed(() => [
 .vd-vraag { font-size: 26px; font-weight: 700; color: var(--c-forest); min-height: 38px; }
 .vd-rij { display: grid; grid-template-columns: 0.85fr 1fr 1.25fr; gap: 0 18px; margin-top: 12px; }
 .vd-titel { font-weight: 900; font-size: 22px; color: var(--c-forest); margin-bottom: 4px; }
-.slidev-layout pre.vd-code { margin: 0; font-family: var(--f-mono); font-size: 13px; line-height: 1.42; background: #F3EDDD; border-radius: var(--r-sm); padding: 10px 12px; white-space: pre; overflow: hidden; color: var(--c-ink); min-height: 215px; }
+.slidev-layout pre.vd-code { margin: 0; font-family: var(--f-mono); font-size: 14px; line-height: 1.42; background: #F3EDDD; border-radius: var(--r-sm); padding: 10px 12px; white-space: pre; overflow: hidden; color: var(--c-ink); min-height: 215px; }
 .vd-aan { background: var(--c-sunflower); border-radius: 3px; font-weight: 700; }
 .vd-noot { margin-top: 8px; font-size: 22px; font-weight: 700; color: var(--c-moss); opacity: 0; min-height: 30px; }
 .vd-noot.is-zichtbaar { opacity: 1; }

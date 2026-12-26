@@ -1,4 +1,4 @@
-# Lesplan D2.2: Debuggen, soorten fouten en een aanpak
+# Lesplan D2.2: Debuggen: fouten in code vinden
 
 Drie keer hetzelfde programma, drie keer kapot. De ene versie start niet, de andere stopt halverwege en de derde loopt gewoon door, met een verkeerde uitkomst. Welke is het gevaarlijkst? De leerlingen herkennen drie soorten fouten en lezen een foutmelding van onder naar boven. Voor de lastigste soort, de denkfout zonder melding, leren ze een aanpak in vijf stappen.
 
@@ -10,8 +10,8 @@ Drie keer hetzelfde programma, drie keer kapot. De ene versie start niet, de and
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Fable 5.2; nagekeken: Claude Fable 5.2 |
-| **Vorige les** | D2.1 Code lezen: voorspel de uitvoer |
-| **Volgende les** | D2.3 Testen: testgevallen en randen |
+| **Vorige les** | D2.1 Code lezen en de uitvoer voorspellen |
+| **Volgende les** | D2.3 Je programma testen |
 | **Voorkennis** | een foutmelding lezen: regelnummer, pijltje, laatste regel (D1.1); `NameError` (D1.2), `TypeError` en `input()` geeft tekst (D1.3), `IndexError` (D1.13), `KeyError` (D1.16); een test met invoer en verwachte uitkomst (D1.9, D1.19); het zoekgebied (D1.23); functies die elkaar aanroepen en de bladwijzer bij de aanroep (D1.10, D1.11); het hoger-of-lagerspel (D1.9); eerst kijken, dan sporen, dan benoemen (D2.1) |
 
 ## Leerdoelen
@@ -47,7 +47,7 @@ Twee woorden betekenen iets anders dan in D1. **Naspelen** was daar een programm
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 11: 7 minuten, en de klas voorspelt vóór klik 3 en 4 wat de print laat zien.
 
-> **Loopt de les uit?** Sla op slide 9 klik 3 over (het middelste blok). Is dat niet genoeg, vertel klik 4 op slide 11 in één zin en kort het zelfstandig werken in; havo maakt opdracht 3 dan thuis. Sla controle 4 en het exit-ticket nooit over.
+> **Loopt de les uit?** Klik op slide 9 klik 3 (het middelste blok) door zonder uitleg. Is dat niet genoeg, vertel klik 4 op slide 11 in één zin en kort het zelfstandig werken in; havo maakt opdracht 3 dan thuis. Sla controle 4 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -67,7 +67,7 @@ Zeg daarna: "Deze fout wijst Python zelf aan. Vandaag gaat het over fouten waarb
 | 0 | 3 tot 5 | Fouten merk je op drie momenten, en de gevaarlijkste geeft geen melding | Namen |
 | 1 | 7 | De soorten heten syntaxfout, uitvoeringsfout en denkfout | Alle foutnamen van Python; `try` |
 | 2 | 9 | Een melding lees je van onder naar boven; waar het stukgaat is niet altijd de oorzaak | Meldingen uit bibliotheken |
-| 3 | 11 | Een print halverwege zegt in welke helft de denkfout zit | De debugger van de editor; testgevallen kiezen (D2.3) |
+| 3 | 11 | Een print halverwege zegt in welke helft de denkfout zit | De debugger van de editor; testgevallen kiezen (D2.3, testen) |
 
 **Slides 3 tot 5, 7 minuten.** Zeg tot slide 5 niets over soorten fouten.
 
@@ -78,7 +78,7 @@ Zeg daarna: "Deze fout wijst Python zelf aan. Vandaag gaat het over fouten waarb
 
 **Slide 7, 2 minuten.** Geef de drie versies een naam. Vraag: "Bij welke soort helpt Python je het meest? En het minst?"
 
-**Verbinding:** de blokken op slide 9 zijn de bladwijzers van aanroepen uit D1.10. Het inperken op slide 11 is hoger of lager uit D1.9, en maakt het zoekgebied uit D1.23 kleiner.
+**Verbinding:** de blokken op slide 9 zijn de bladwijzers van aanroepen uit D1.10 (functies). Het inperken op slide 11 is hoger of lager uit D1.9 (het raadspel). Zo maak je het zoekgebied uit D1.23 (het practicum) kleiner.
 
 ## Voordoen (hardop denken)
 
@@ -86,30 +86,9 @@ Noem bij code de waarden hardop. Kan de klas niet zeggen wat een print laat zien
 
 **Slide 9, 5 minuten.** Vraag vóór de eerste klik: "Welke soort fout?" Boven de melding staat `Sam 7.0`, dus het programma was gestart: een uitvoeringsfout.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "In D1.1 zocht je eerst het regelnummer. Hier staan er drie. Daarom begin ik onderaan: delen door nul." |
-| 2 | "Het blok erboven zegt waar het stukging: regel 5, in gemiddelde. len(cijfers) was dus 0." |
-| na 2 | "Is regel 5 fout? Het is een prima regel. Hij kreeg een lege lijst. Van wie?" |
-| 3 | "Een blok hoger: wie riep gemiddelde aan? Regel 8, in toon_rapport." |
-| 4 | "En wie riep toon_rapport aan? Regel 11, met een lege lijst. Daar zit de oorzaak." |
-| na 4 | "Waar het stukgaat, zit niet altijd de fout. De melding geeft je het spoor terug." |
+**Slide 11, 7 minuten.** De eis: het eindcijfer is het gemiddelde van je cijfers, zonder het laagste cijfer. Vóór klik 3 en 4 zegt de klas wat de print laat zien. Na klik 3 legt een leerling uit waarom de fout in regel 8 of 9 zit.
 
-Zeg erbij dat op hun eigen scherm onder sommige regels nog streepjes en dakjes staan.
-
-**Slide 11, 7 minuten.** De eis: het eindcijfer is het gemiddelde van je cijfers, zonder het laagste cijfer. Eén klik per stap.
-
-| Klik | Stap | Wat je zegt |
-| --- | --- | --- |
-| 1 | Naspelen | "Ik kies 6, 4 en 8. De 4 valt af: 14 gedeeld door 2 is 7. Ik krijg 4,67." |
-| 2 | Inperken | "Een print na de lus. Ik verwacht laagste 4 en totaal 18." |
-| 3 | Inperken | "Klopt. Tot en met regel 7 is alles goed. Van negen regels zijn er nog twee over." |
-| 4 | Inperken | "Een print na regel 8. Ik verwacht 18 min 4 is 14. Klopt ook." |
-| 5 | Vermoeden | "14 wordt gedeeld door 3, want er zijn 3 cijfers. Maar er tellen er maar 2 mee." |
-| 6 | Herstellen | "Ik verander één ding: delen door één minder. De prints haal ik weg." |
-| 7 | Opnieuw testen | "Weer 6, 4 en 8: 7.0. En 8, 2, 6 en 10: 24 gedeeld door 3 is 8.0." |
-
-Vóór klik 3 en 4 zegt de klas wat de print laat zien. Na klik 3 legt een leerling uit waarom de fout in regel 8 of 9 zit.
+De zinnen staan op de slide, de vragen vóór een klik in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -121,7 +100,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1b | 8 | Een programma start en print `3.0` terwijl het `4.0` moest zijn. Is dat een uitvoeringsfout, ja of nee? | Nee | 1 | Slide 4, klik 3: een denkfout geeft geen melding |
 | 2 | 10 | Op welke regel ging dit programma stuk? | D (regel 4) | 2 | Terug naar slide 9, klik 1 en 2 |
 | 3 | 12 | De print halverwege klopt. Waar zit de fout? | C (onder de print) | 3 | Terug naar slide 11, klik 3 |
-| 3b | 12 | Is iets veranderen tot het werkt inperken, ja of nee? | Nee | 3 | Slide 11: inperken is met een print weten in welke helft de fout zit |
+| 3b | 12 | Je verandert steeds iets, tot het werkt. Is dat inperken, ja of nee? | Nee | 3 | Slide 11: inperken is met een print weten in welke helft de fout zit |
 | 4 | 13 | Op welke regel zit de fout in `korting_prijs`? | 10 | 3 | De drie prints samen nalopen en wegstrepen |
 
 Wat een fout antwoord betekent:
@@ -143,17 +122,19 @@ Wat een fout antwoord betekent:
 
 **Slide 14, 9 minuten.** Begin pas als moment 4 goed ging; doe anders eerst 1d tot en met 1f klassikaal. De eerste twee minuten werkt iedereen alleen. Wie bij moment 4 fout zat, maakt 1d tot en met 1f met jou.
 
+Dit moet in de les af. Havo: 1d tot en met 1f, 2a en 3a tot en met 3c. Vwo: 1d tot en met 1f en 4a tot en met 4c.
+
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1d tot en met 1f | Vermoeden, herstel en test van opdracht 1 | in de les | in de les |
-| 2 | Zes situaties: welke soort fout? | in de les | overslaan |
-| 3a tot en met 3d | Een melding met drie blokken lezen | in de les | in de les |
+| 2 | Zes situaties: welke soort fout? | 2a in de les, rest thuis | overslaan |
+| 3a tot en met 3d | Een melding met drie blokken lezen | in de les | huiswerk |
 | 3e en 3f | De oorzaak en het herstel | huiswerk | huiswerk |
 | 4 | Zelf een denkfout opsporen op de computer, met een logboek | huiswerk (4a tot en met 4d) | in de les, rest thuis |
 | 5 | Drie fouten in één programma | extra | huiswerk |
 | 6 | Een fout verstoppen voor je buur | extra | extra |
 
-Huiswerk: havo ongeveer 20 minuten, vwo ongeveer 25 minuten, allebei deels op de computer.
+Huiswerk: havo ongeveer 20 minuten, vwo ongeveer 25 minuten, allebei deels op de computer. Wie thuis geen Python heeft, spoort bij 4b de lus op papier.
 
 Loop eerst langs wie bij moment 4 geen 10 had. Vraag: "Waarom zet je de print juist daar?" Wie roept "hij doet het niet", krijgt drie vragen terug: "Welke soort fout? Wat verwachtte je? Waar heb je een print gezet?"
 
@@ -163,7 +144,7 @@ Loop eerst langs wie bij moment 4 geen 10 had. Vraag: "Waarom zet je de print ju
 
 1. Welke soort fout is dit? (doel 1: een uitvoeringsfout, het programma was gestart)
 2. Op welke regel ging het stuk? (doel 2: regel 9, het onderste blok; 12 is de aanroep)
-3. Je krijgt 12, je verwachtte 15. Wat doe je eerst? (doel 3: naspelen met een kleine, vaste invoer; daarna een print halverwege)
+3. Een ander programma geeft geen melding, maar 12 in plaats van 15. Wat doe je eerst? (doel 3: naspelen met een kleine, vaste invoer; daarna een print halverwege)
 
 Wie bij vraag 3 "de code doorlezen" of "het vragen" schrijft, heeft de aanpak nog niet. Is minder dan 80% goed bij vraag 1 of 3, begin D2.3 dan met de drie soorten of de vijf stappen.
 
@@ -172,7 +153,7 @@ Wie bij vraag 3 "de code doorlezen" of "het vragen" schrijft, heeft de aanpak no
 ## Differentiatie havo/vwo
 
 - **Havo:** de drie soorten herkennen (opdracht 2) en een melding lezen (opdracht 3). In opdracht 1 staan de prints al klaar; zelf prints zetten komt thuis in opdracht 4.
-- **Vwo:** zet in de les zelf prints (opdracht 4) en vindt in 4e tot en met 4g een tweede fout die alleen op de grens van 5,5 zichtbaar is: de aanloop naar D2.3. Thuis opdracht 5.
+- **Vwo:** zet in de les zelf prints (opdracht 4) en vindt thuis in 4e tot en met 4g een tweede fout die alleen op de grens van 5,5 zichtbaar is: de aanloop naar D2.3. Thuis ook opdracht 3 en 5.
 - **Sneller klaar:** opdracht 6.
 - **Meer steun nodig:** opdracht 1 nog een keer op het bord met `[40, 10]`, daarna opdracht 2.
 
@@ -191,9 +172,9 @@ Wie bij vraag 3 "de code doorlezen" of "het vragen" schrijft, heeft de aanpak no
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
-- Computers met Python 3 voor opdracht 4 (vwo in de les, havo thuis) en opdracht 5. Zet het programma van opdracht 4 zo mogelijk klaar.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één werkblad per leerling.
+- Per leerling een wisbordje met stift en een briefje voor het exit-ticket. Verder naamstokjes.
+- Per leerling een computer met Python 3 voor opdracht 4 (vwo in de les, havo thuis) en opdracht 5. Zet vóór de les het bestand van opdracht 4, [`voldoendes.py`](voldoendes.py), klaar op een plek waar de leerlingen erbij kunnen, ook thuis. Het staat onder dit lesplan bij "Bestanden bij deze les". De code staat ook op het werkblad: zonder het bestand typt een leerling die over.
 - Slide 9 en 11 zijn animaties. Je kunt erin terugklikken of naar een slide springen: het beeld blijft hetzelfde.
 - De foutmeldingen zijn die van Python 3.11 en nieuwer (nagelopen met 3.11, 3.12 en 3.13 op 6 december 2026). Wat verschilt:
   - De streepjes en dakjes onder coderegels verschillen per versie; daarom zijn ze weggelaten uit de meldingen met meerdere blokken (slide 9, 10 en 15, opdracht 3).

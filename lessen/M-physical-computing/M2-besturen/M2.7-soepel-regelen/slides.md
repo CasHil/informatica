@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.7 Soepel regelen"
-info: Informatica vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
+title: "M2.7 Soepel regelen: een kamer op precies 20 graden"
+info: Informatica vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---
 
 # Soepel regelen
 
-Een kamer op precies 20 graden
+Hoe houd je een kamer precies op 20 graden?
 
 <!--
-Les M2.7 (alleen vwo). Vorige les in het thema: M2.6 eindopdracht. Volgende les: M2.8 Meer dingen tegelijk doen.
+Les M2.7 (alleen vwo). Vorige les in het thema: M2.6 eindopdracht. Volgende les: M2.8 Meer taken tegelijk op één processor.
 Klaarleggen: wisbordjes en stiften, werkblad M2.7 (één per leerling), exit-tickets, computers met Thonny en het bestand regelaar.py (materiaal/). Een micro:bit is niet nodig.
 -->
 
@@ -22,7 +22,7 @@ clicks: 1
 
 # De verwarming gaat uit bij 20 graden. En dan?
 
-Wat doet de temperatuur in de kamer daarna? Schrijf de letter op je wisbordje.
+Wat doet de temperatuur in de kamer daarna?
 
 <Keuze :opties="['Hij blijft precies 20', 'Hij stijgt nog even door', 'Hij daalt meteen', 'Hij schommelt zonder reden']" :goed="1" />
 
@@ -40,7 +40,7 @@ layout: statement
 
 # Jij bent de regelaar
 
-Elke drie minuten kies je een vermogen. Houd de kamer op 20 graden.
+Elke drie minuten kies je een vermogen (hoe hard de verwarming werkt, 0 tot 100%). Houd de kamer op 20 graden.
 
 <!--
 ONTDEKKEN (0:04 tot 0:05). Ik zeg nog niets over "proportioneel". De klas is de regelaar en de volgende slide is het spel.
@@ -88,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitrekenen: het vermogen bij een meting
-- Uitleggen: waarom de kamer onder 20 blijft
-- Voorspellen: wat een sterkere KP doet
+- Uitrekenen hoe hard de verwarming moet
+- Uitleggen waar de temperatuur blijft hangen
+- Voorspellen wat een andere instelling doet
 
 </Stagger>
 
@@ -105,7 +105,7 @@ Doel 1 controle ik in moment 1 en 2 en in exit-ticket vraag 1. Doel 2 in moment 
 clicks: 2
 ---
 
-# Aan/uit schiet steeds door het doel
+# Waar eindigt de lijn bij aan/uit?
 
 <KamerGrafiek regeling="aanuit" :tot="[0, 30, 60]" :cijfers-vanaf="2" />
 
@@ -226,7 +226,7 @@ Hebben leerlingen A gekozen, dan is dit precies de verrassing.
 clicks: 4
 ---
 
-# Op 20 vraagt de regelaar niets
+# Waarom blijft hij onder de 20?
 
 <Evenwicht :kp="40" />
 
@@ -294,16 +294,19 @@ De getallen zijn die na 60 minuten, net als in regelaar.py.
 
 # Eerst samen, daarna zelf
 
-- Basis begint met 2, verdieping met 3
-- Alleen werken, eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Maak opdracht 4
+Vragen over vermogen, 19 graden en KP 200 goed? Doe de verdieping. Anders de basis.
+
+- Basis maakt nu 1f, 1g, 2a–2c. Thuis 2d–3c.
+- Verdieping maakt nu 1f, 1g, 3a–3c. Thuis 2, 3d–3g.
+- Eerst twee minuten alleen. Vast? Lees een hint.
+- Klaar? Maak opdracht 4.
 
 <Timer :minuten="8" />
 
 <!--
 BEGELEIDE INOEFENING (0:34 tot 0:38) en ZELFSTANDIG WERKEN (0:38 tot 0:46).
-Ik zeg de zes punten: wat (de route; opdracht 1 deden we samen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 4).
+De route: had je moment 1 tot en met 4 (slide 9, 10, 14 en 15) goed, dan doe je de verdieping. Anders doe je de basis. Voor thuis neem je regelaar.py mee of open je het op de gedeelde plek.
+Ik zeg de zes punten: wat (de route; opdracht 1 deden we samen), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achteraan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 4).
 Ik vraag naar de aanpak: "Hoe controleer je dat dit getal bij deze KP hoort?" en "Wat is je volgende stap?".
 Eerst opdracht 1 op het werkblad: rij a doe ik voor (meting 18), rij b doen we samen (meting 19,2), rij c, d en e doen ze zelf. Na rij c en d de antwoorden op het wisbordje.
 Ik begin pas met het zelfstandig werken als rij c (100) en rij e (0) bij bijna iedereen goed zijn. Anders doe ik eerst rij e klassikaal: "Meting 21: de kamer is te warm. Wat doet de verwarming?"
@@ -318,11 +321,11 @@ Is er een micro:bit? Dan is opdracht 5 (extra) microbit_kamer.py.
 
 1. De meting is 18 en KP is 25. Wat vraagt de regelaar?
 2. Waarom blijft de kamer onder het doel?
-3. Wat verandert er als KP groter wordt?
+3. KP gaat van 100 naar 20. Wat gebeurt er met de afwijking en met het doorschieten?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Antwoorden: 1. Afwijking 2, maal 25 is 50 procent (doel 1). 2. Op het doel vraagt de regelaar 0, terwijl de kamer wel warmte verliest. Alleen met een afwijking is er vermogen (doel 2). 3. Kleinere blijvende afwijking, maar meer doorschieten (doel 3).
+Antwoorden: 1. Afwijking 2, maal 25 is 50 procent (doel 1). 2. Op het doel vraagt de regelaar 0, terwijl de kamer wel warmte verliest. Alleen met een afwijking is er vermogen (doel 2). 3. De blijvende afwijking wordt groter (0,4 naar 1,3 graden) en de kamer schiet niet meer door het doel: de hoogste temperatuur zakt van 21,2 naar 19,5 (doel 3).
 Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 2, dan neem ik aan het begin van M2.8 één minuut voor de balken van slide 13 van M2.7, voordat ik de ophaalvraag van M2.8 stel.
 -->
 

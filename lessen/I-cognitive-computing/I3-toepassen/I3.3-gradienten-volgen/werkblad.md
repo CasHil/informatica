@@ -1,10 +1,12 @@
-# Werkblad I3.3: Gradiënten volgen
+# Werkblad I3.3: Gradiënten: hoe een AI-model zichzelf verbetert
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je laat de computer stap voor stap een betere lijn zoeken, zoals een model dat leert.
+
 ## Opdracht 1: zoek het dal in de mist
 
-De fout hangt af van één knop *a*. De andere knop, *b*, staat vast op 2,7. Je ziet de kromme van de fout niet. De docent meet voor de klas: bij elke *a* krijg je de fout bij *a* en bij *a* + 0,01, en de helling. Het doel is een fout onder 2,5, met zo weinig mogelijk metingen.
+Het model is de lijn cijfer = *a* · uren + *b*. De fout hangt af van de knop *a*. De andere knop, *b*, staat vast op 2,7. Je ziet de grafiek van de fout niet. De docent meet voor de klas: bij elke *a* krijg je de fout bij *a* en bij *a* + 0,01, en de helling. Het doel is een fout onder 2,5, met zo weinig mogelijk metingen.
 
 **a.** Vul na elke meting de tabel in. Kies dan je volgende *a* en schrijf erbij waarom.
 
@@ -15,6 +17,9 @@ De fout hangt af van één knop *a*. De andere knop, *b*, staat vast op 2,7. Je 
 | 3 | | | | | |
 | 4 | | | | | |
 | 5 | | | | | |
+| 6 | | | | | |
+
+Na zes metingen stop je.
 
 **b.** Hoeveel metingen had de klas nodig? ........
 
@@ -99,7 +104,7 @@ fout bij 1: ........  fout bij 1,01: ........  helling: ........
 
 .............................................................................................
 
-**d.** In het practicum met de T en de L stelde je een gewicht bij met: gewicht min leersnelheid maal fout maal invoer. Welke berekening uit deze opdracht lijkt daarop? Leg uit waarom je in dat practicum niets hoefde te meten.
+**d.** In het practicum met de T en de L stelde je een gewicht bij met: gewicht min leersnelheid maal fout maal invoer. In het practicum was fout: voorspeld min echt, zonder kwadraat. Welke berekening uit deze opdracht lijkt daarop? Leg uit waarom je in dat practicum niets hoefde te meten.
 
 .............................................................................................
 
@@ -137,14 +142,46 @@ a, b = daal(0.002, 1000)
 print(round(a, 3), round(b, 3), round(fout(a, b), 3))
 ```
 
-**a.** Voorspel eerst rond welke *a*, *b* en fout het programma uitkomt. Voer het daarna uit en vergelijk ze met de beste lijn die je eerder vond (lijn door de acht punten): *a* = 0,70, *b* = 2,71, fout 2,15.
+**a.** Schrijf eerst op rond welke *a*, *b* en fout het programma uitkomt. Gebruik wat je in opdracht 1 zag. Voer het daarna uit en vergelijk.
 
 **b.** Verander `0.002` in `0.0005` en daarna in `0.005`. Wat gebeurt er met de fout? Verklaar dat met wat je in opdracht 3 zag.
 
 **c.** Hoeveel rondes zijn nodig voordat de fout onder 2,3 komt, met stapgrootte 0,002? Pas `daal` aan: test na elke ronde `fout(a, b)`. Komt de fout onder 2,3, print dan `ronde + 1` en stop.
 
-**d.** (verdieping) Elke ronde roept `fout` drie keer aan. Hoeveel aanroepen kost deze methode tot de fout onder 2,3 is? De methode met toevalsstappen van eerder had 200 aanroepen nodig voor een fout van 2,16. Wat valt je op bij twee knoppen?
+**d.** (verdieping) Elke ronde roept `fout` drie keer aan. Hoeveel aanroepen kost deze methode tot de fout onder 2,3 is? De methode met toevalsstappen, uit een eerdere les, had 200 aanroepen nodig voor een fout van 2,16. Wat valt je op bij twee knoppen?
 
 **e.** (verdieping) Een netwerk heeft 9 knoppen met elk 7 standen. Hoeveel lijnen kost het om alles te proberen (elke combinatie van standen is één lijn)? Hoeveel aanroepen kost deze methode bij 9 knoppen en 1000 rondes?
 
 **f.** (verdieping) Hoeveel aanroepen per ronde kost deze methode bij een miljoen knoppen? Waarom is dat voor een echt netwerk nog steeds te veel?
+
+## Opdracht 7: het verkeerde dal (extra)
+
+**a.** Teken een kromme van de fout met twee dalen. Maak het ene dal dieper dan het andere.
+
+&nbsp;
+
+**b.** Zet een kruisje waar je begint en toch in het ondiepe dal eindigt. Leg uit waarom stappen tegen de helling in dat niet merken.
+
+.............................................................................................
+
+**c.** Bedenk een manier om toch het diepste dal te vinden. Kan die manier zeker zijn?
+
+.............................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk naar de helling van je laatste meting. Is hij min of plus?
+- **Opdracht 1, hint 2.** Bij min daalt de fout als *a* groter wordt. Kijk ook hoe groot het getal van de helling is.
+- **Opdracht 2, hint 1.** Reken in de volgorde van het recept: eerst de helling, dan de stap.
+- **Opdracht 2, hint 2.** Rij 2: 7,06 min 6,45 is 0,61. Deel dat door 0,01.
+- **Opdracht 3, hint 1.** Gebruik het recept van opdracht 2. Let op het teken van de helling.
+- **Opdracht 3, hint 2.** Bij d: vergelijk de nieuwe *a* met het dal dat je in opdracht 1 vond.
+- **Opdracht 4, hint 1.** Elke knop krijgt een eigen helling. Welke meting verandert alleen *a*?
+- **Opdracht 4, hint 2.** Helling van *a*: 294,20 min 299,00, gedeeld door 0,01.
+- **Opdracht 5, hint 1.** Reken eerst wat het model voorspelt. Trek daar het echte cijfer van af.
+- **Opdracht 6, hint 1.** Bij c: in welke lus moet de test komen te staan?
+- **Opdracht 6, hint 2.** Test onderaan in de lus met een `if` of de fout klein genoeg is. Welk woord stopt een lus?
+- **Opdracht 7, hint 1.** Stel je een bol voor die alleen omlaag kan rollen. Waar blijft hij liggen?
+- **Opdracht 7, hint 2.** Wat verandert er als je niet één bol gebruikt, maar meer?

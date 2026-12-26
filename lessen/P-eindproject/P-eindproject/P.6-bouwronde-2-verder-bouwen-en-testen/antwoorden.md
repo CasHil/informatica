@@ -1,4 +1,4 @@
-# Antwoorden P.6: Bouwronde 2, verder bouwen en testen
+# Antwoorden P.6: Eindproject 6: verder bouwen en testen
 
 De code is uitgevoerd met Python 3.13. Het voorbeeld is de aanwezigheidslijst voor Noor, trainer van een jeugdteam.
 
@@ -158,6 +158,10 @@ Een groep zonder tests voor een gebouwde moet-eis tekent niet af. Een groep met 
 >>> int(100 * 1 / 8 + 0.5)
 13
 ```
+
+## Extra: alles groen en toch fout?
+
+(I) Ja: een test controleert alleen de invoer die erin staat. Bij de aanwezigheidslijst voegt `voeg_toe(spelers, "Finn")` twee keer twee spelers met de naam Finn toe. Alle tests blijven groen. Een goede test: na twee keer toevoegen is `len(spelers) == 1`. Elk antwoord met een invoer, het foute gedrag en een test die rood wordt, is goed. De groep maakt er een bugkaart van.
 
 ## Exit-ticket
 

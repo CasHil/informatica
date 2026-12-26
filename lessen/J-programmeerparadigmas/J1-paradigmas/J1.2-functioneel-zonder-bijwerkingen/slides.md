@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "J1.2 Functioneel: functies zonder bijwerkingen"
+title: "J1.2 Functioneel programmeren: functies zonder bijwerkingen"
 info: Informatica havo/vwo, thema J Programmeerparadigma's, subdomein J1 Alternatief paradigma.
 layout: cover
 ---
 
-# Functies zonder bijwerkingen
+# Functioneel programmeren
 
-Functioneel
+Weet jij zeker wat een functie doet?
 
 <!--
-Les J1.2. Vorige les: J1.1 Meer dan één manier van denken. Volgende les: J1.3 map, filter, reduce.
+Les J1.2. Vorige les: J1.1 Programmeerparadigma's: verschillende manieren van programmeren. Volgende les: J1.3 map, filter, reduce.
 Klaarleggen: wisbordjes en stiften, werkblad J1.2 (één per leerling), briefjes voor het exit-ticket, computers voor het zelfstandig werken.
 -->
 
@@ -59,11 +59,11 @@ print(nieuw)
 print(punten)
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
-`[6, 10]` en `[6, 10]`
+`nieuw` is `[6, 10]`, en `punten` ook.
 
-</div>
+</v-click>
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Iedereen schrijft twee lijsten op het wisbordje: wat print nieuw, wat print punten? Op mijn teken gaan de bordjes omhoog.
@@ -122,11 +122,11 @@ punten = [3, 5]
 nieuw = verdubbel(punten)
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<v-click>
 
-`print(nieuw)` is `[6, 10]` en `print(punten)` is `[3, 5]`
+`nieuw` is `[6, 10]` en `punten` is `[3, 5]`.
 
-</div>
+</v-click>
 
 <!--
 ONTDEKKEN (0:09 tot 0:11). De klas voorspelt op het wisbordje wat nieuw en punten printen. Daarna klik ik.
@@ -154,9 +154,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: bijwerking en drie soorten
-- Bepalen: zuiver of niet, met reden
-- Herschrijven: een functie zuiver maken
+- Uitleggen wat een bijwerking is
+- Bepalen of een functie zuiver is
+- Een functie herschrijven tot zuiver
 
 </Stagger>
 
@@ -180,8 +180,10 @@ clicks: 3
 
 </Stagger>
 
+Globaal: een vakje van het hoofdprogramma, buiten elke functie.
+
 <!--
-UITLEG stap 1 (0:13 tot 0:16). Eén idee: bijwerking. "Alles wat een functie doet buiten zijn return."
+UITLEG stap 1 (0:13 tot 0:16). Eén idee: bijwerking. "Alles wat een functie naast zijn return doet en wat je buiten de functie merkt."
 Eerste soort: slide 4. Tweede: D1.12 raadde het al af. Derde: print, een bestand schrijven, input vragen. Het scherm staat buiten de functie.
 Bijwerkingen zijn niet slecht: programma's moeten iets tonen. Het gaat erom dat je weet waar ze zitten.
 -->
@@ -192,7 +194,7 @@ clicks: 1
 
 # Welke functie heeft een bijwerking?
 
-<Keuze :opties="['<code>def f(x): return x * 2</code>', '<code>def f(l): return l + [1]</code>', '<code>def f(l): l.append(1)</code>', '<code>def f(l): return sorted(l)</code>']" :goed="2" />
+<Keuze :opties="['<code>def f(x):<br>return x * 2</code>', '<code>def f(l):<br>return l + [1]</code>', '<code>def f(l):<br>l.append(1)</code>', '<code>def f(l):<br>return sorted(l)</code>']" :goed="2" />
 
 <!--
 CONTROLE 1 (0:16 tot 0:17). Wisbordjes gaan tegelijk omhoog. Antwoord C: append verandert de lijst van de aanroeper.
@@ -204,14 +206,16 @@ Heeft minder dan 80% het goed, laat dan slide 4 nog eens zien en vraag: wat gebe
 clicks: 2
 ---
 
-# Een zuivere functie doet precies twee dingen niet
+# Wanneer is een functie zuiver?
 
 <Stagger :at="1">
 
-- Dezelfde invoer geeft een andere uitkomst
-- Er gebeurt iets buiten de uitkomst
+- Dezelfde invoer geeft altijd dezelfde uitkomst
+- Ze heeft geen bijwerking
 
 </Stagger>
+
+`random()` geeft elke keer een ander getal.
 
 <!--
 UITLEG stap 2 (0:17 tot 0:20). Eén idee: zuiver. Twee voorwaarden: dezelfde invoer geeft altijd dezelfde uitkomst, en er is geen bijwerking.
@@ -267,8 +271,15 @@ const stappenM = [
 <DeelLijst :code="codeM" :stappen="stappenM" :binnen="['lijst', 'nieuwe']" />
 
 <!--
-UITLEG stap 3 en VOORDOEN (0:23 tot 0:28). Bij elke klik hoort één denkstap, en de zinnen staan in het lesplan. Ik loop de code regel voor regel na en noem de kaartjes en rijen hardop.
-Klik 2: "Pas op: nu zijn er twee namen aan één rij." Klik 3: "Plus maakt een nieuwe rij, de oude blijft zoals hij was."
+UITLEG stap 3 en VOORDOEN (0:23 tot 0:28). Bij elke klik hoort één denkstap, en ik zeg deze zin:
+1 "a is de lijst 1, 2. Eén naamkaartje, één rij vakjes."
+2 "Ik roep met_extra aan. lijst hangt aan dezelfde rij, en getal is 3. Nu zijn er twee namen aan één rij."
+3 "Plus maakt een nieuwe rij met 1, 2, 3. De oude blijft zoals hij was. nieuwe hangt aan de nieuwe rij."
+4 "return: de functie is klaar en haar kaartjes verdwijnen. b hangt aan de nieuwe rij, a nog aan de oude."
+5 "print(a) geeft 1, 2. Niets veranderd."
+6 "print(b) geeft 1, 2, 3. De uitkomst is nieuw."
+Weet de klas niet aan welke rij a hangt, dan klik ik terug en laat ik een leerling die rij aanwijzen.
+Ik loop de code regel voor regel na en noem de kaartjes en rijen hardop.
 Na klik 6: "Een zuivere functie maakt nieuwe waarden en verandert er geen."
 -->
 
@@ -297,12 +308,12 @@ layout: statement
 build: words
 ---
 
-# Functioneel: de kern is <Marker>zuiver</Marker>, daar verandert niets
+# Functioneel: de kern van je programma is <Marker>zuiver</Marker>
 
 <!--
 FUNCTIONEEL (0:30 tot 0:32). De naam: in het functionele paradigma bouw je programma's met zuivere functies. Je verandert niets, je maakt nieuwe waarden.
 Ik vergelijk het met J1.1: imperatief verandert de toestand stap voor stap. Python mag beide, zoals je net zag.
-Daarna stel ik controle 3b op het wisbordje: "Is som(kwadrateer(lijst)) functioneel, ja of nee? En een functie die de globale totaal ophoogt?" Ja, nee: die tweede heeft een bijwerking. Heeft minder dan 80% het goed, herhaal dan: functioneel is een kern van zuivere functies, met bijwerkingen zoals tonen en opslaan aan de rand.
+Daarna stel ik controle 3b op het wisbordje: "Is sorted(met_extra(cijfers, 4)) functioneel, ja of nee? En een functie die de globale totaal ophoogt?" Ja, nee: die tweede heeft een bijwerking. Heeft minder dan 80% het goed, herhaal dan: functioneel is een kern van zuivere functies, met bijwerkingen zoals tonen en opslaan aan de rand.
 -->
 
 ---
@@ -310,6 +321,8 @@ clicks: 1
 ---
 
 # Maak deze functie zuiver
+
+Schrijf jouw versie op papier.
 
 ```python
 def voeg_toe(lijst, naam):
@@ -337,35 +350,32 @@ Heeft minder dan 80% het goed, doe dan slide 12 nog eens samen met voeg_toe.
 
 - Havo: opdracht 1 en 2
 - Vwo: opdracht 2 en 3a
-- Eerste twee minuten: geen hulp
+- Eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5. Ik kijk mee.
-
-</div>
+Klaar? Opdracht 5. Thuis havo: 3. Vwo: 3b, 3c, 4.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 3 en 4 goed gingen.
+Nu deel ik het werkblad uit. Niet eerder: het kader bovenaan verklapt de ontdekking.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 5).
 Opdracht 3 en 4 hebben een computer nodig, opstarten telt mee. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat de oude lijst ongemoeid blijft?".
-Huiswerk: havo opdracht 3, vwo 3b en 4.
+Huiswerk: havo opdracht 3, vwo 3b, 3c en 4.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf dit op een briefje, met naam
 
 1. Wat is een bijwerking? Noem drie soorten.
-2. Is <code>def f(l): l.append(1)</code> zuiver? Maak hem zuiver.
+2. Is <code>def f(l): l.append(len(l))</code> zuiver? Maak hem zuiver.
 3. Wat snap je nog niet?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
-Antwoorden: 1 iets doen buiten de return: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of opslaan. 2 nee; def f(l): return l + [1]. 
+Antwoorden: 1 iets wat je buiten de functie merkt: een meegegeven lijst veranderen, een globale variabele veranderen, iets tonen of opslaan. 2 nee; def f(l): return l + [len(l)]. 
 Na de les sorteer ik de briefjes op vraag 2 en noteer ik per antwoord het percentage.
 -->
 
@@ -375,7 +385,7 @@ layout: end
 
 # Kun je een functie doorgeven?
 
-Volgende les: map, filter, reduce
+Volgende les: functies doorgeven
 
 <!--
 AFSLUITING (0:49). Vooruitblik op J1.3: als functies zuiver zijn, kun je ze als waarde doorgeven aan andere functies.

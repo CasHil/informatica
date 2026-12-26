@@ -2,17 +2,18 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "D1.15 Tekst als rij tekens"
+title: "D1.15 Tekst doorlopen, teken voor teken"
 info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Een woord, vakje voor vakje
+# Tekst doorlopen, teken voor teken
 
-Tekst als rij tekens
+Wat ziet de computer als jij een woord typt?
 
 <!--
 VOORAF. Les D1.15. Vorige les: door een lijst lopen (D1.14). Volgende les: dictionaries (D1.16).
+Deel het werkblad pas uit bij slide 14. Bovenaan staan de antwoorden van slide 3 en 6.
 Klaarleggen: wisbordjes en stiften, werkblad D1.15 (één per leerling), briefjes voor het exit-ticket. Computers met Python (bijvoorbeeld Thonny) voor het zelfstandig werken.
 Slide 3 is interactief: bedien hem in het venster dat de klas ziet. Het eerste woord is banaan, daarna sleutel, programma en kikker.
 Veel fouten bij vraag 1 van het exit-ticket van D1.14? Dan speel ik de ophaalvraag regel voor regel na op het bord.
@@ -81,9 +82,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opvragen: tekens met een index
-- Opbouwen: een nieuwe tekst met een lus
-- Uitleggen: waarom een tekst nooit verandert
+- Een teken opvragen met zijn index
+- Met een lus een nieuwe tekst bouwen
+- Uitleggen hoe je toch een andere tekst krijgt
 
 </Stagger>
 
@@ -105,7 +106,7 @@ Voorspel voor `woord = "banaan"`. Schrijf het op je wisbordje.
   :breed="400"
   :rijen="[
     { code: 'woord[0]', uit: 'b', bij: 'het eerste teken' },
-    { code: 'woord[3]', uit: 'a', bij: 'drie stappen opzij' },
+    { code: 'woord[3]', uit: 'a', bij: 'drie stappen verder' },
     { code: 'len(woord)', uit: '6', bij: 'het aantal tekens' },
     { code: 'woord[len(woord) - 1]', uit: 'n', bij: 'het laatste teken' },
   ]"
@@ -171,11 +172,14 @@ const stappenT = [
 <!--
 UITLEG stap 2 en VOORDOEN, hardop denken (0:16 tot 0:20). Eén nieuw idee: for kan door een tekst lopen. De lusvariabele krijgt elke ronde het volgende teken.
 Dit is wat de computer bij galgje deed toen iemand de a raadde. Het recept is dat van D1.14: een vakje vóór de lus, een if in de lus, het antwoord na de lus.
-Per teken één klik. Bij elk teken dezelfde vraag, de klas zegt mee vanaf het derde: "Is dat een a?"
+Per teken één klik.
+Klik 1: "Een tekst van zes tekens: een rij vakjes, met de index eronder." Klik 2: "aantal begint op 0." Klik 3: "Het eerste teken is b. In teken zit nu een tekst van één teken. Is dat een a? Nee." Klik 4: "a. Ja. aantal wordt 1." Klik 5 tot 8: "n: nee. a: ja, 2. a: ja, 3. n: nee, en dit was het laatste teken." Klik 9: "Drie a's. De computer heeft alle zes de vakjes bekeken."
+Bij elk teken dezelfde vraag, de klas zegt mee vanaf het derde: "Is dat een a?"
 Voor klik 3: "Wat komt er in het vakje teken?" Een tekst van één teken lang, daarom staan er aanhalingstekens om.
 Na klik 9: het antwoord op de vraag van het spel. De computer bekijkt alle zes de vakjes, ook als er maar drie a's zijn.
 Mondeling, een leerling met een beurt: "En bij de tekst kop of munt, hoeveel rondes maakt de lus dan?" Elf: de twee spaties zijn ook tekens.
 Let op de vergelijking: teken == "a", met aanhalingstekens. Zonder zoekt Python een variabele die a heet.
+Wie vooruitloopt, schrijft op: "Welke regel verander je om de letters te tellen die géén a zijn?" (if teken != "a":)
 -->
 
 ---
@@ -183,6 +187,8 @@ clicks: 1
 ---
 
 # Kun je één teken van een tekst veranderen?
+
+Schrijf op wat er op het scherm komt.
 
 ```python
 woord = "kaas"
@@ -239,7 +245,8 @@ const stappenB = [
 
 <!--
 UITLEG stap 4 en VOORDOEN, hardop denken (0:22 tot 0:26). Eén nieuw idee: je kunt een tekst niet veranderen, dus je bouwt een nieuwe. Begin met een lege tekst en plak er elke ronde iets achter.
-Zo maakt galgje het rijtje met streepjes. Ik speel de computer, per teken één klik, de zinnen staan in het lesplan.
+Zo maakt galgje het rijtje met streepjes. Ik speel de computer, per teken één klik.
+Klik 1 en 2: "Het geheime woord, en de letter die geraden is." Klik 3: "Een lege tekst. Dit is voor tekst wat 0 is voor een totaal." Klik 4: "k is niet de geraden letter. Dus een streepje erachter. Eerst rechts plakken, dan links bewaren." Klik 5: "a. Ja. Het teken zelf erachter. In beeld zit nu streepje a." Klik 6 en 7: "a: het teken erachter. s: een streepje." Klik 8: "In beeld zit een nieuwe tekst. woord is nog steeds kaas."
 De lege tekst is voor tekst wat 0 is voor een totaal. Verbinding met D1.8: beeld = beeld + teken is totaal = totaal + cijfer met tekst: eerst rechts plakken, dan links bewaren. Plakken met + kennen ze uit D1.3.
 Bij elk teken dezelfde twee vragen, de klas zegt mee vanaf het tweede: "Is dat de geraden letter?" "Wat plak ik erachter?"
 Voor klik 3: "Waar begin ik mee?" CONTROLE 2 (wisbordje): "Is \" \" een lege tekst, ja of nee?" Goed: nee, een spatie is een teken (lengte 1); alleen \"\" is leeg. Voor klik 5: "Wat staat er na deze ronde in beeld?"
@@ -325,9 +332,9 @@ clicks: 1
 
 # Samen: bouw de nieuwe tekst op
 
-Werkblad opdracht 1. Per ronde één regel in de spoortabel.
+Pak werkblad opdracht 1. Vul per ronde één regel in.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink); margin-top: 24px">
+<div v-click>
 
 Opdracht 1c: schrijf de uitvoer op je wisbordje.
 
@@ -346,10 +353,12 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 2, 3a. Vwo: 3, daarna 4a
+- Havo: 2 en 3a. Vwo: 3a en 3b, dan 4a
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, vraag je buur
 - Klaar? Opdracht 7. Ik kijk mee
+
+Thuis havo: 3b, 3c, 4a, 4b en 6. Thuis vwo: 4b, 4c, 5 en 6.
 
 <Timer :minuten="9" />
 
@@ -359,7 +368,8 @@ Ik zeg wat er op de slide staat en wijs de timer aan. Wat niet af is, en wat hui
 Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 2. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Opdracht 2 is op papier, opdracht 3 en 4 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: de lege tekst in de lus zetten (dan blijft alleen het laatste teken over), teken == a zonder aanhalingstekens (NameError), bij 3b zin.lower() op een eigen regel zetten zonder de uitkomst te bewaren, en bij 3c proberen een teken te veranderen met naam[3] = "_".
-Huiswerk havo, ongeveer 30 minuten: opdracht 3b, 3c, 4a, 4b en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4c, 5 en 6, en 4a en 4b als die niet af zijn.
+Huiswerk havo, ongeveer 30 minuten: opdracht 3b, 3c, 4a, 4b en 6. Huiswerk vwo, ongeveer 30 minuten: opdracht 4b, 4c, 5 en 6. Vwo slaat 3c over: opdracht 6 oefent hetzelfde.
+Wat van de route niet af is, komt bij het huiswerk.
 -->
 
 ---
@@ -403,5 +413,5 @@ layout: end
 Volgende les: dictionaries
 
 <!--
-AFSLUITING (0:49). Vooruitblik op D1.16. In een lijst en in een tekst vind je iets met een nummer: de index. Maar het telefoonnummer van Sam zoek je niet op nummer, dat zoek je op naam. Volgende les.
+AFSLUITING (0:49), terwijl je de briefjes ophaalt. Vooruitblik op D1.16. In een lijst en in een tekst vind je iets met een nummer: de index. Maar het telefoonnummer van Sam zoek je niet op nummer, dat zoek je op naam. Volgende les.
 -->

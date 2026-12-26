@@ -21,7 +21,7 @@
         "uitleg": "Dingen die hun eigen gegevens en regels bewaren, in objecten. Past bij dingen die blijven bestaan en veranderen."
       }
     ],
-    "intro": "Bovenaan liggen zes problemen, eronder drie kolommen: imperatief, functioneel en objectgeoriënteerd. Bedenk bij elk probleem eerst zelf in welke kolom het hoort. Klik dan op **Volgende**: het probleem valt in zijn kolom, en je ziet waarom.",
+    "intro": "Welk paradigma past bij elk van deze problemen? Kies eerst zelf een kolom. Klik dan op **Start** en lees waarom.",
     "opdrachten": [
       {
         "vraag": "\"Meetwaarden filteren, omrekenen en middelen.\" In welke kolom hoort dit?",

@@ -3,7 +3,7 @@
     "component": "HandRegelen",
     "slug": "zelf-de-kamer-regelen",
     "titel": "Zelf de kamer regelen",
-    "intro": "Jij bent de regelaar: de kamer is 15 graden en het doel is 20 graden (de gestreepte lijn). Kies met de knoppen **0%** tot **100%** een vermogen voor de verwarming; elke keuze geldt drie minuten. Na tien keuzes (30 minuten) krijg je een score.",
+    "intro": "Kun jij een kamer op 20 graden houden? Je kiest tien keer een vermogen, steeds voor drie minuten. Klik op **0%** tot **100%**.",
     "begrippen": [
       {
         "term": "Doel",
@@ -43,7 +43,7 @@
     "dia": 7,
     "slug": "aan-uit-regeling",
     "titel": "Aan/uit-regeling",
-    "intro": "Een aan/uit-regelaar zet de verwarming helemaal aan als het te koud is, en anders helemaal uit. De lijn is de temperatuur van een kamer die op 15 graden begint, de staafjes zijn het gevraagde vermogen. Voorspel waar de lijn eindigt en druk dan op **Volgende**.",
+    "intro": "Blijft de kamer met aan/uit netjes op 20 graden? De verwarming staat helemaal aan of helemaal uit. Voorspel en klik op **Start**.",
     "begrippen": [
       {
         "term": "Aan/uit-regelaar",
@@ -80,7 +80,7 @@
     "dia": 8,
     "slug": "vermogen-uit-afwijking-en-kp",
     "titel": "Vermogen uit afwijking en KP",
-    "intro": "Het vermogen is de afwijking (doel min meting) maal een getal dat KP heet. De sensor meldt 17 graden, het doel is 20 en KP is 40. Druk op **Volgende** om regel voor regel te zien wat het programma doet.",
+    "intro": "Hoeveel vermogen vraagt de regelaar bij 17 graden? Het doel is 20 en KP is 40. Klik op **Start** en volg elke regel.",
     "begrippen": [
       {
         "term": "Afwijking",
@@ -120,7 +120,7 @@
     "dia": 12,
     "slug": "proportionele-regeling",
     "titel": "Proportionele regeling",
-    "intro": "Hier is het vermogen 40 maal de afwijking, begrensd tussen 0 en 100 procent. De lijn is de temperatuur van een kamer die op 15 graden begint, de staafjes zijn het gevraagde vermogen. Druk op **Volgende** om de eerste 15, 30 en 60 minuten te zien.",
+    "intro": "Komt de kamer zo wel op 20 graden? Het vermogen is nu 40 maal de afwijking. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Proportionele regelaar",
@@ -157,7 +157,7 @@
     "component": "Evenwicht",
     "slug": "evenwicht-van-de-kamer",
     "titel": "Evenwicht van de kamer",
-    "intro": "De kamer verliest warmte aan buiten (10 graden), meer naarmate het binnen warmer is. Per temperatuur zie je links wat de regelaar met KP 40 vraagt en rechts wat er nodig is om die temperatuur te houden. Druk op **Volgende** om rij voor rij te kijken.",
+    "intro": "Bij welke temperatuur blijft de kamer gelijk? Links zie je wat de regelaar vraagt, rechts wat nodig is. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Evenwicht",
@@ -206,7 +206,7 @@
     "component": "KpDemo",
     "slug": "de-waarde-van-kp",
     "titel": "De waarde van KP",
-    "intro": "Het getal KP bepaalt hoe fel de regelaar reageert. Kies een KP of **aan/uit** en kijk wat een kamer van 15 graden in een uur doet. Begin met KP **40**.",
+    "intro": "Welke KP regelt de kamer het best? Kies een KP of **aan/uit**. Vergelijk daarna de lijnen.",
     "begrippen": [
       {
         "term": "KP",

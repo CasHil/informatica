@@ -6,8 +6,10 @@
  *
  *   <GroeiKlassen />        zet `clicks: 7` op de slide
  */
-import { computed, inject, ref, type Ref } from 'vue'
+import { computed, inject, ref, type Ref, useId } from 'vue'
 import { useStap } from '../../../../../addon/gedeeld/stap'
+
+const knipId = `gk-clip-${useId()}`
 
 const props = withDefaults(defineProps<{ at?: number }>(), { at: 1 })
 const STAPPEN = 7
@@ -71,7 +73,7 @@ const tekst = computed(() => {
   <div class="gk">
     <div class="gk-boven">
       <svg :viewBox="`0 0 ${B} ${H}`" class="gk-svg" :style="{ '--gk-as': asPx + 'px', '--gk-n': Math.max(14, asPx) + 'px' }" role="img" aria-label="Grafiek van het aantal stappen tegen n">
-        <defs><clipPath id="gk-clip"><rect :x="L" :y="T" :width="B - L - 4" :height="H - T - 22" /></clipPath></defs>
+        <defs><clipPath :id="knipId"><rect :x="L" :y="T" :width="B - L - 4" :height="H - T - 22" /></clipPath></defs>
         <g class="gk-as">
           <line :x1="L" :y1="H - 22" :x2="B - 4" :y2="H - 22" />
           <line :x1="L" :y1="T" :x2="L" :y2="H - 22" />
@@ -82,7 +84,7 @@ const tekst = computed(() => {
           <text v-for="m in xMarks" :key="`x${m}`" :x="x(m)" :y="H - 6" text-anchor="middle">{{ m }}</text>
           <text :x="B - 8" :y="H - 28" text-anchor="end" class="gk-n">n</text>
         </g>
-        <g clip-path="url(#gk-clip)">
+        <g :clip-path="`url(#${knipId})`">
           <path v-for="k in zichtbaar" :key="k.naam" :d="pad(k.f)" fill="none" :stroke="k.kleur" stroke-width="3.5" stroke-linecap="round" />
           <template v-if="stap >= 6">
             <path :d="pad(MET_CONSTANTE)" fill="none" stroke="#d62828" stroke-width="3.5" />

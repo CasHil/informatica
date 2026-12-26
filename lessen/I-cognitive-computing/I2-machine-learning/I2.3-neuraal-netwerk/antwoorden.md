@@ -1,4 +1,4 @@
-# Antwoorden I2.3: Een netwerk van binnen
+# Antwoorden I2.3: Hoe een neuraal netwerk werkt
 
 ## Opdracht 1
 
@@ -58,7 +58,7 @@ Veelgemaakte fouten: bij rij (0, 1) de som 0 voor h1 en h2 als uitvoer 1 tellen;
 
 ## Opdracht 4
 
-**a.** (T1) 2 · (2 + 1) + 1 · (2 + 1) = 6 + 3 = **9** knoppen. (Het laatste neuron heeft 2 invoeren, h1 en h2, dus 2 gewichten en 1 bias.)
+**a.** (T1) 2 · (3 + 1) + 1 · (2 + 1) = 8 + 3 = **11** knoppen. (Het laatste neuron heeft 2 invoeren, h1 en h2, dus 2 gewichten en 1 bias.)
 
 **b.** (T2) Verborgen laag: 3 · (2 + 1) = 9. Uitvoerneuron: 3 invoeren, dus 3 gewichten en 1 bias: 4. Samen **13** knoppen.
 
@@ -98,7 +98,9 @@ Dat is XOR: de kolom rechts geeft 1 als precies één van de twee 1 is.
 
 **c.** (T2) EN: **10**. OF: **14**. XOR: **0** (tabellen: OF `[[0,0,0],[0,1,1],[1,0,1],[1,1,1]]`, XOR `[[0,0,0],[0,1,1],[1,0,1],[1,1,0]]`).
 
-**d.** (I) Hij vindt er geen enkele. Dat ligt niet aan te weinig proberen. Eén neuron trekt één rechte lijn (waar de som 0 is), en geen rechte lijn scheidt de hoeken (0, 1) en (1, 0) van de hoeken (0, 0) en (1, 1).
+**d.** (I) Dat ligt niet aan te weinig proberen. Eén neuron trekt één rechte lijn (waar de som 0 is), en geen rechte lijn scheidt de hoeken (0, 1) en (1, 0) van de hoeken (0, 0) en (1, 1).
+
+**e.** (I) Ja, "gelijk": uitvoer 1, 0, 0, 1, de tabel `[[0,0,1],[0,1,0],[1,0,0],[1,1,1]]`. Het is XOR omgedraaid, met dezelfde schuine hoeken. Van de 16 mogelijke doelen lukken alleen deze twee niet. Dit is ook het netwerk van opdracht 3.
 
 ## Exit-ticket
 

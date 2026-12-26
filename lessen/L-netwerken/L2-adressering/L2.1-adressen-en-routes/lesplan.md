@@ -1,4 +1,4 @@
-# Lesplan L2.1: Adressen en routes
+# Lesplan L2.1: IP-adressen en routes
 
 Een school met 600 apparaten wil allemaal eigen adressen, maar het begin dat ze kreeg biedt er maar 256. Neem je drie van die blokken, of schuif je de streep in het adres op? De klas zoekt het uit in de bits. Na deze les kiezen de leerlingen een netwerk van de goede grootte. Ook lezen ze in de tabel van een router waar een pakketje heen moet.
 
@@ -10,8 +10,8 @@ Een school met 600 apparaten wil allemaal eigen adressen, maar het begin dat ze 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L1.4 Wat gebeurt er als het druk wordt? |
-| **Volgende les** | L2.2 Namen zoeken: DNS |
+| **Vorige les** | L1.4 Drukte op het netwerk |
+| **Volgende les** | L2.2 DNS: van een naam naar een IP-adres |
 | **Voorkennis** | Aan in de kop internet en de router die alleen die kop leest (L1.2), de router en de volle rij (L1.4), het IPv4-adres als vier getallen van 0 tot en met 255 en de routertabel met "begin van het adres, geef door aan" (E1.7), bits, bytes en machten van twee (C4.1), een tabel invullen (D1.8), `for` en `if` (alleen voor de huiswerkopdracht) |
 
 **Waar deze les op voortbouwt.** Uit L1.2: een router leest alleen de kop internet, met het adres van Aan. Uit E1.7: routers kijken naar "het begin van het adres", toen steeds drie getallen. Deze les laat het begin in bits tellen; daardoor kan een netwerk elke grootte hebben en kunnen meerdere regels in een tabel passen. L1.5 (alleen vwo) is niet nodig.
@@ -74,7 +74,7 @@ Vraag daarna mondeling: "Hoeveel verschillende getallen kun je maken met 8 bits?
 **Slide 4 tot en met 6, 8 minuten.** Noem tot slide 6 geen prefixlengte, netwerkdeel of subnet.
 
 1. **Slide 4, 3 minuten.** De school heeft 600 apparaten, maar drie getallen als begin geven er 256. Tweetallen bedenken twee oplossingen. Verwacht: drie netwerken (twee is niet genoeg: 512 adressen), of een begin van twee getallen (65 536 adressen). Vraag naar het nadeel en dan: "Kan het begin ook korter of langer zijn dan een heel getal?"
-2. **Slide 5, 5 minuten.** Het adres 10.4.8.77 als 32 bits; elke klik schuift de streep. /24 en /16 kennen ze. Vraag vóór klik 3: "De streep gaat van 24 naar 23. Hoeveel adressen?" (512). Daarna /22 (1 024, genoeg voor 600) en /21 (2 048).
+2. **Slide 5, 4 minuten.** Het adres 10.4.8.77 als 32 bits; elke klik schuift de streep. /24 en /16 kennen ze. Vraag vóór klik 3: "De streep gaat van 24 naar 23. Hoeveel adressen?" (512). Daarna /22 (1 024, genoeg voor 600) en /21 (2 048).
 3. Laat een leerling de regel zeggen: één bit naar links verdubbelt het aantal. Op slide 6 krijgt de streep de naam /22. Zeg dat de drie getallen uit E1.7 hetzelfde zijn als /24. Vraag op het wisbordje: "Is /22 het aantal adressen in het netwerk, ja of nee?" Goed: nee, 22 is het aantal bits (controle 1a).
 
 **Slide 8 en 10.** Bij slide 8 let de klas op 32 min n; laat iemand uitleggen hoe hij bij /20 aan 4 096 kwam. Bij slide 10 let de klas op de gele getallen, de verschillen. Zeg erbij dat de router een nieuwe kop verbinding zet (L1.2) als de bestemming geen buur is.
@@ -83,17 +83,7 @@ Vraag daarna mondeling: "Hoeveel verschillende getallen kun je maken met 8 bits?
 
 **Slide 12, 6 minuten.** De tabel: 0.0.0.0/0 naar R5, 10.0.0.0/8 naar R2, 10.4.0.0/16 naar R3 en 10.4.8.0/24 naar R4. Stel bij elke bestemming dezelfde drie vragen: "Welke regels passen? Welke is het langst? Dat is de route."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Pakketje voor 10.4.8.77. Welke regels passen? Ik kijk per regel naar het begin." |
-| 2 | "Het begint met 10, met 10.4 en met 10.4.8. De /0 past altijd. Vier regels passen." |
-| 3 | "De /24 is het langst: 10.4.8 is een kleiner gebied dan 10. Dus R4." |
-| 4 | "Nu 10.4.200.9. Welke regels passen?" |
-| 5 | "/0, /8 en /16. De /24 niet: het derde getal is 200, niet 8." |
-| 6 | "Het langst is de /16, dus R3." |
-| 7 | "Pakketje voor 198.51.100.7. Welke regels passen?" |
-| 8 | "Alleen de /0. Die past op alles, want er hoeven nul bits te kloppen." |
-| 9 | "Dus R5, de standaardroute: de weg naar de rest van het internet." |
+De zinnen per klik staan in de notities.
 
 Benadruk twee dingen: er past altijd een regel, en bijna gelijk is niet gelijk.
 
@@ -111,7 +101,7 @@ Bij elke controle antwoordt iedereen tegelijk op het wisbordje. Ga pas verder al
 | 3 | 13 | Pakketje voor 10.4.7.2: welke router? | A (R3) | 3 | Slide 12 opnieuw met 10.4.200.9 |
 | 3b | 13 | Is 10.4.0.0/16 de standaardroute? (ja of nee) | Nee | 3 | Zeg: de standaardroute is 0.0.0.0/0, de regel die op alles past |
 | 4 | 14 | 3000 apparaten: welke lengte? | C (/20) | 1 | Tabel van /24 tot /19 op het bord |
-| 5 | 15 | Naar welke router gaat 10.4.9.1? | R3 | 3 | Opdracht 1d klassikaal |
+| 5 | 15 | Naar welke router gaat 10.40.8.1? | R2 | 3 | Opdracht 1d klassikaal |
 
 Wat foute antwoorden betekenen:
 
@@ -121,7 +111,7 @@ Wat foute antwoorden betekenen:
 - Moment 3: B (R2) neemt de eerste regel die past. C (R4) vergelijkt het derde getal niet. D (R5) kiest de standaardroute terwijl er een betere is.
 - Moment 3b, ja: denkt dat elke regel met een lange route de standaardroute is.
 - Moment 4: A (/19) past, maar is twee keer zo groot als nodig. B (/21, 2 048) en D (/22, 1 024) zijn te klein.
-- Moment 5: R4 vergelijkt het derde getal niet, R2 kiest de eerste die past, R1 kiest de standaardroute.
+- Moment 5: R3 of R4 leest 10.40 als 10.4. R1 kiest de standaardroute.
 
 **Slide 15, 5 minuten, opdracht 1.** De tabel van de school: /0 naar R1, 10.0.0.0/8 naar R2, 10.4.0.0/16 naar R3 en 10.4.8.0/24 naar R4. Doe 1a voor (10.4.8.200, R4, 1 minuut). De klas doet 1b in tweetallen (10.4.9.1, R3, 2 minuten) en 1c alleen (10.7.7.7, R2, 2 minuten). Vraag dan controle 5.
 
@@ -131,7 +121,7 @@ Wat foute antwoorden betekenen:
 
 - Wat: havo opdracht 2a, 2b, 3 en 4; vwo opdracht 2b, 3 en 5. Vond je opdracht 1 lastig, begin dan met 1d.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
-- Hulp: eerst je buur, dan de docent.
+- Hulp: eerst een hint achter op het werkblad, dan de buur, dan de docent.
 - Klaar: opdracht 2c en 2d, daarna opdracht 6.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
@@ -144,7 +134,7 @@ Wat foute antwoorden betekenen:
 | 5 | Het netwerk /22 in bits | extra | in de les; wat niet af is thuis | 7 |
 | 6 | Route kiezen met Python (`ipaddress`) | thuis | thuis | 20, met computer |
 
-Opdracht 1 tot en met 5 kunnen op papier, opdracht 6 heeft een computer nodig. Vraag bij 1d en 3 "Wat is je volgende stap?" en bij 2 en 4 "Hoe controleer je dat?". Geef geen cijfer. **Huiswerk:** opdracht 6, en wat in de les niet af kwam.
+Opdracht 1 tot en met 5 kunnen op papier, opdracht 6 heeft een computer nodig. Vraag bij 1d en 3 "Wat is je volgende stap?" en bij 2 en 4 "Hoe controleer je dat?". Geef geen cijfer. **Huiswerk:** opdracht 6, en wat in de les niet af kwam. Wie thuis geen computer heeft, doet 6a, 6c en 6f op papier.
 
 ## Afsluiting (exit-ticket)
 
@@ -177,8 +167,8 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, een rekenmachine per tweetal.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 15: de kaders verklappen de streep en welke regel wint.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Per tweetal een rekenmachine.
 - Computers met Python 3.11 of nieuwer voor opdracht 6; de module `ipaddress` zit in Python zelf.
 - Slide 5, 10 en 12 zijn klikbaar; terugklikken werkt. De animaties op slide 10 en 12 rekenen alleen met /8, /16 en /24.
 - De adressen zijn voorbeeldadressen: 192.0.2.x, 198.51.100.x en 203.0.113.x zijn voor documentatie (RFC 5737), 10.x.x.x en 192.168.x.x zijn privéadressen (RFC 1918). De notatie /n heet CIDR (RFC 4632; eerste versie RFC 1519, 1993) (bron: https://www.rfc-editor.org/rfc/rfc4632, geraadpleegd 2026-12-08).

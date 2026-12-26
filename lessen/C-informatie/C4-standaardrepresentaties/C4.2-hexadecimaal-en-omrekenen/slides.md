@@ -2,18 +2,19 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C4.2 Hexadecimaal en omrekenen"
+title: "C4.2 Hexadecimale getallen en omrekenen"
 info: Informatica havo/vwo, domein C Informatie, subdomein C4 Standaardrepresentaties.
 layout: cover
 ---
 
-# Korter dan nullen en enen
+# Hexadecimale getallen en omrekenen
 
-Hexadecimaal en omrekenen
+Kan het korter dan nullen en enen?
 
 <!--
-Les C4.2. Vorige les: tellen met twee cijfers (C4.1). Volgende les: negatieve getallen en kommagetallen (C4.3).
-Klaarleggen: wisbordjes en stiften, werkblad C4.2 (één per leerling), exit-tickets.
+Les C4.2. Vorige les: tellen met alleen 0 en 1 (C4.1). Volgende les: negatieve getallen en kommagetallen (C4.3).
+Klaarleggen: wisbordjes en stiften, werkblad C4.2 (één per leerling, dubbelzijdig), exit-tickets.
+Opdracht 1 ligt boven. De leerlingen draaien het blad pas om bij opdracht 2 (slide 16).
 Computers met Python (bijvoorbeeld Thonny) alleen voor opdracht 5, dat is huiswerk.
 -->
 
@@ -22,8 +23,6 @@ clicks: 1
 ---
 
 # Hoeveel is 1111 waard?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['4', '8', '15', '16']" :goed="2" />
 
@@ -41,7 +40,7 @@ Was bij vraag 2 van het exit-ticket van C4.1 minder dan 80% goed, dan zet ik vó
 
 <p style="font-family: var(--f-mono); font-size: 52px; font-weight: 700; letter-spacing: 0.02em; margin: 24px 0">000111110001110101010010</p>
 
-Op je wisbordje. Je hebt 30 seconden.
+Schrijf ze op je wisbordje. Je hebt 30 seconden.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Ik zet de timer op 30 seconden. Daarna wisselen de leerlingen met hun tafelgenoot en controleren elkaar: "Hoeveel fouten? Waar ging het mis?"
@@ -51,18 +50,18 @@ Dit zijn drie bytes. Ik verklap niet wat ze betekenen: dat komt aan het eind van
 
 ---
 
-# Verzin een korter schrift
+# Verzin een kortere schrijfwijze
 
-- Schrijf dezelfde bits korter op
+- Opdracht 1a: schrijf de bits korter
 - Verzin zo nodig eigen tekens
 - Je tafelgenoot zet het terug in bits
-- Wie heeft het kortste schrift?
+- Wie heeft de kortste schrijfwijze?
 
 <Timer :minuten="3" />
 
 <!--
 ONTDEKKEN (0:05 tot 0:08). Werkblad opdracht 1, in tweetallen, op papier. Ik loop rond en luister naar wat ze verzinnen.
-Wat ik verwacht: groepjes van drie of vier met een eigen teken, of de bits per byte als gewoon getal (31 29 82). Dat laatste is een goed kortschrift. Vraag erbij: "Kun je 82 terugzetten naar bits zonder te rekenen?" Nee, dat is rekenwerk uit C4.1. Is er een schrift waarbij je het terug ziet?
+Wat ik verwacht: groepjes van drie of vier met een eigen teken, of de bits per byte als gewoon getal (31 29 82). Dat laatste is een goede korte schrijfwijze. Vraag erbij: "Kun je 82 terugzetten naar bits zonder te rekenen?" Nee, dat is rekenwerk uit C4.1. Is er een schrijfwijze waarbij je het terugziet?
 Vragen die helpen: "Hoe groot is je groepje?", "Hoeveel verschillende groepjes bestaan er? Heb je genoeg tekens?", "Waar gaat het mis als een getal uit twee cijfers bestaat?"
 Na drie minuten, ook als niet iedereen klaar is, naar de volgende slide.
 -->
@@ -71,12 +70,13 @@ Na drie minuten, ook als niet iedereen klaar is, naar de volgende slide.
 clicks: 4
 ---
 
-# Vier bits passen in één teken
+# Welke korte schrijfwijze hebben jullie bedacht?
 
 <Nibbles modus="ontdek" bits="000111110001110101010010" />
 
 <!--
 ONTDEKKEN (0:08 tot 0:11). Eerst de klas laten zeggen wat ze zouden doen, dan klikken. Ik gebruik hun ideeën: "Wie had groepjes van vier?"
+Bespreek 1b bij klik 1 en 1c bij klik 2. Schrijven hoeft niet.
 Ik zeg waarop de klas let: de lengte van het resultaat en of je het kunt terugzetten. Een leerling verklaart waarom vier bits.
 Klik 1: groepjes van vier. Waarom vier? Omdat er maar 16 verschillende groepjes bestaan, en dat zijn precies 16 tekens die je nodig hebt. Bij groepjes van twee heb je nog lange rijen, bij groepjes van acht zijn het er 256 tekens.
 Klik 2: elk groepje als gewoon getal: 1, 15, 1, 13, 5, 2. Vraag: "Wat gaat er mis als ik ze achter elkaar schrijf: 11511352?" Je kunt niet meer zien waar een groepje ophoudt.
@@ -89,9 +89,9 @@ layout: statement
 build: words
 ---
 
-# Dit schrift heet <Marker>hexadecimaal</Marker>
+# Deze schrijfwijze heet <Marker>hexadecimaal</Marker>
 
-Zestien tekens: 0 tot en met 9, A tot en met F
+Kort zeg je hex. De tekens: 0–9 en A–F.
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking krijgt een naam. Hexa is zes en decimaal is tien: zestien. Vaak kort: hex.
@@ -107,14 +107,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Omzetten tussen bits en hex, per groepje
-- Omzetten tussen hex en decimaal, met berekening
-- Lezen: de drie waarden van een kleurcode
+- Bits omzetten naar hex en terug
+- Hex omzetten naar decimaal en terug
+- Rood, groen en blauw uit kleurcodes lezen
 
 </Stagger>
 
 <!--
-DOELEN (0:12 tot 0:13). Ze volgen na het ontdekken: de leerlingen hebben het kortschrift dan zelf gevonden.
+DOELEN (0:12 tot 0:13). Ze volgen na het ontdekken: de leerlingen hebben de korte schrijfwijze dan zelf gevonden.
 Waarom dit ertoe doet: hex is de schrijfwijze van de informatica voor wat in een computer zit. Kleurcodes, adressen en bestanden in de volgende lessen laten je hex zien. Wie het niet leest, ziet alleen een muur van tekens. Per doel een werkwoord en hoe je het laat zien: dat zijn de criteria, ik kom er bij de controlemomenten en het exit-ticket op terug.
 Doel 1 controleren we met wisbordjes op slide 9 en 11, doel 2 op slide 14 en 16, doel 3 op slide 16 en in het exit-ticket.
 -->
@@ -123,7 +123,7 @@ Doel 1 controleren we met wisbordjes op slide 9 en 11, doel 2 op slide 14 en 16,
 clicks: 2
 ---
 
-# Eén teken voor elke waarde van 0 tot 15
+# Een teken voor 0 tot en met 15
 
 <Hextabel />
 
@@ -144,6 +144,7 @@ clicks: 1
 
 <!--
 CONTROLE 1 (0:16 tot 0:17). Doel 1 en 2. Wisbordjes, tegelijk omhoog. Daarna klikken: A is 10, B is 11, C is 12, D is 13, E is 14.
+Weet je het meteen? "Kan dit ook met groepjes van 5 bits? Hoeveel tekens heb je dan nodig?" (32)
 Wie 5 kiest, telt de letters (E is de vijfde) en vergeet dat A bij 10 begint. Wie 13 kiest, begint een te vroeg met tellen. Wie 15 kiest, haalt E door elkaar met F.
 Minder dan 80% goed: terug naar slide 8, klik 2, en laat de klas hardop van A tot F tellen vanaf tien.
 -->
@@ -244,7 +245,7 @@ clicks: 2
 
 # Samen: zet 10110011, 90 en #3C7A00 om
 
-Opdracht 2. Bij 2b en 2c schrijf je op je wisbordje.
+Maak opdracht 2. Schrijf 2b en 2c ook op je wisbordje.
 
 <div v-click>
 
@@ -270,14 +271,15 @@ Minder dan 80% goed bij controle 6 of 7: samen nog één voorbeeld op het bord (
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 3c, 3d, 4 en 6
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: 3 en 4a
+- Vwo: 3d, 4c, 6a en 6c
+- Eerst 2 minuten alleen, daarna met je buur
+
+Thuis havo: 4b tot en met 4d, 5a en 5b. Thuis vwo: 3c, 4a, 4b, 4d, 5, 6b, 6d en 6e.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Opdracht 7 of 5 op de computer. Ik kijk mee.
+Klaar? Opdracht 7, of 5 op de computer.
 
 </div>
 
@@ -286,18 +288,18 @@ Klaar? Opdracht 7 of 5 op de computer. Ik kijk mee.
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 6 en 7 goed gingen.
 Ik zeg de instructie hardop: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik) en klaar (opdracht 7, of 5 op de computer).
-Wie bij controle 6 of 7 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 5 (Python) is huiswerk. Computer opstarten kost te veel van deze acht minuten.
+Wie bij controle 6 of 7 onder de 80% bleef, werkt eerst met mij aan opdracht 3a. Wie een controlevraag fout had, doet eerst de havo-route. Daarna loop ik rond en kijk ik eerst bij de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Opdracht 5 (Python) is huiswerk, en wat niet af is ook. Computer opstarten kost te veel van deze acht minuten.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
-1. Zet 11010100 om naar hex
-2. Zet 2F om naar decimaal
+1. Zet 11010100 om naar hex.
+2. Zet 2F om naar decimaal.
 3. Hoeveel rood zit er in #FF8000?
-4. Wat snap je nog niet?
+4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
