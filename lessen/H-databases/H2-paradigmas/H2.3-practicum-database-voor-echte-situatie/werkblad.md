@@ -10,7 +10,7 @@ Je bouwt met je partner de database van een repaircafé, in drie mijlpalen. Eén
 | --- | --- | --- | --- |
 | 1 | Het model op papier, getest met de vragen | 8 min | docent |
 | 2 | De database draait: tabellen met regels, rijen geladen | 11 min | buurtweetal (het tweetal naast je) |
-| 3 | De regels bewezen met drie foute rijen, en vraag 1 beantwoord | 7 min | docent |
+| 3 | De regels bewezen met drie foute rijen, en vraag 1 beantwoord | 7 min | buurtweetal |
 
 ## Opdracht 1: test het model van de kantine
 
@@ -133,7 +133,7 @@ Uitkomst:
 
 .........................................................................................................
 
-Docent tekent af: ............
+Het buurtweetal tekent af: ............ (naam)
 
 **c.** Beantwoord vraag 2: hoeveel spullen repareerde elke vrijwilliger? Alleen `gerepareerd` telt. Schrijf de `SELECT` en de uitkomst op.
 
@@ -191,8 +191,9 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 4, hint 1.** Welke tabel verwijst nergens naar? Die kun je als eerste vullen.
 - **Opdracht 4, hint 2.** Krijg je een foutmelding? Lees hem voor. Vergelijk je namen met het namenblad.
 - **Opdracht 5, hint 1.** Wat is er vreemd aan de rij: iets leeg, iets dubbel of iets dat niet bestaat?
-- **Opdracht 5, hint 2.** Bij b: de verwijzing naar de bezoeker staat in `reparaties`. Die tabel komt achter `FROM`.
-- **Opdracht 6, hint 1.** Zoek op wat `CHECK` met `IN` doet, of vraag het je partner.
+- **Opdracht 5, hint 2.** Bij b: zoek in welke tabel de verwijzing naar de bezoeker staat. Die komt achter `FROM`.
+- **Opdracht 5, hint 3.** Bij c is de volgorde: `SELECT`, `FROM`, `JOIN ... ON`, `WHERE`, `GROUP BY`.
+- **Opdracht 6, hint 1.** Voorbeeld met een andere kolom: `maat TEXT NOT NULL CHECK (maat IN ('S', 'M', 'L'))`. Alleen die drie waarden mogen.
 - **Opdracht 6, hint 2.** Bij c: `helpers` lijkt op `reparaties`. Hij heeft ook twee verwijzingen.
 
 &nbsp;

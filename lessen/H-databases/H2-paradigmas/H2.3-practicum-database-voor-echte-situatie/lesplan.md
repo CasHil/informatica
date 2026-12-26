@@ -20,7 +20,7 @@ Repaircafé De Schroef wil weten wie wat heeft gerepareerd. Je leerlingen bouwen
 | --- | --- | --- | --- |
 | 1 | Het model op papier, met de vragentest | 8 min | docent |
 | 2 | De database draait: tabellen met regels, rijen geladen | 11 min | het buurtweetal |
-| 3 | De regels bewezen met drie foute rijen, en vraag 1 beantwoord | 7 min | docent |
+| 3 | De regels bewezen met drie foute rijen, en vraag 1 beantwoord | 7 min | het buurtweetal |
 
 **Nieuwe woorden.** **Vragentest**: je volgt elke vraag als pad door het model, en waar het pad stopt, mist iets. **Pad**: de tabellen die een vraag nodig heeft, in volgorde, met een verwijzing tussen elke twee. Nieuw als gewoonte, niet als stof: een `SELECT` bouwen uit een pad, met eerst `FROM`, dan een `JOIN` per stap, en `SELECT` als laatste.
 
@@ -47,7 +47,7 @@ Waarom dit ertoe doet: een gat in het model vind je op papier in een minuut, in 
 | 0:18 | Mijlpaal 1 | 11 | Loopt rond, tekent af, deelt het namenblad uit | Model op papier, vragentest |
 | 0:26 | Controle 4 | 12 | De volgorde van de rijen; computers aan | Schrijft een letter op |
 | 0:28 | Mijlpaal 2 | 13 | Helpt bij foutmeldingen | Schrijft `tabellen.sql`, laadt de rijen |
-| 0:39 | Mijlpaal 3 | 14 | Tekent af met een vraag aan beide leerlingen | Drie foute rijen, vraag 1 |
+| 0:39 | Mijlpaal 3 | 14 | Stelt een paar tweetallen de twee vragen | Drie foute rijen, vraag 1 |
 | 0:46 | Afsluiting | 15 en 16 | Exit-ticket, huiswerk, vooruitblik | Vult het briefje in |
 
 Een practicumles wijkt af van de gewone lesopbouw: de instructie duurt 18 minuten, de rest werken de tweetallen. Het langste stuk uitleg achter elkaar is slide 6 tot en met 8: 6 minuten, waarin de klas meedoet.
@@ -96,7 +96,7 @@ Zegt iemand bij vraag 2 "het broodje staat toch in het model"? Het broodje wel, 
 
 De klas past daarna zelf de `SELECT` aan, zodat de datum van de bestelling ook verschijnt (opdracht 2c). Haakt iemand af, teken het pad dan met pijlen op het bord en laat die leerling de volgende regel zeggen.
 
-**Slides 9 en 10, 3 minuten.** Controle 2 op slide 9 (1 minuut), dan wij doen (1 minuut) en controle 3 en 3b op slide 10 (1 minuut). Bij wij doen schrijft de klas samen op het wisbordje de eerste regel van het pad met vier tabellen. Vraag: "Welke tabel heeft de verwijzingen?" Goed: `FROM reparaties`, de tabel in het midden.
+**Slides 9 en 10, 3 minuten.** Controle 2 op slide 9 (1 minuut), dan wij doen (1 minuut) en controle 3 en 3b op slide 10 (1 minuut). Bij wij doen schrijft de klas samen op het wisbordje de eerste regel van het pad met vier tabellen. Vraag: "Welke tabel heeft de meeste verwijzingen?" Goed: `FROM uitleningen`. Die wijst naar `leden` en naar `boeken`; `leden` wijst door naar `klassen`.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -108,22 +108,10 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1b | 4 | Mondeling: je kijkt of de rijen kloppen in een gevulde database. Is dat een vragentest, ja of nee? | Nee (de vragentest is voor je bouwt) | 1 | Slide 4: "Een gat op papier kost een minuut" |
 | 2 | 9 | Pad met vier tabellen: hoeveel `JOIN`s? | C (3) | 3 | Slide 8, klik 3, en hardop tellen: een `JOIN` per stap |
 | 3 | 10 | Welke vraag kan dit model niet aan? | D (de prijs) | 1 | Vraag C samen: welke kolommen heeft de vraag nodig? |
-| 3b | 10 | Mondeling: `bestellingen` heeft maar één verwijzing, naar `klanten`. Is dat een tussentabel, ja of nee? | Nee (een tussentabel heeft twee verwijzingen) | 2 | Teken `reparaties` met twee pijlen, naar bezoekers en vrijwilligers |
+| 3b | 10 | Mondeling: `bestellingen` heeft maar één verwijzing, naar `klanten`. Is dat een tussentabel, ja of nee? | Nee (een tussentabel heeft twee verwijzingen) | 2 | Teken `uitleningen` met twee pijlen, naar `leden` en `boeken` |
 | 4 | 12 | In welke volgorde vul je de rijen? | A (tafels, vrijwilligers, bezoekers, reparaties) | 2 | Pijlen op het bord: eerst waar naar gewezen wordt (H1.6) |
 
-Wat een fout antwoord betekent:
-
-- Moment 1b, ja: de leerling houdt elke controle voor een vragentest. Moment 3b, ja: de leerling ziet elke verwijzing als tussentabel.
-- Moment 2, D: telt de tabellen in plaats van de stappen. B: telt de eerste stap niet mee. A: denkt dat alles in één `JOIN` kan.
-- Moment 3, A, B of C: kijkt niet naar de kolommen. Alleen bij D ontbreekt een kolom: er staat nergens een prijs.
-- Moment 4, B: de volgorde van weggooien. C: vult `reparaties` vóór `vrijwilligers`. D: vult `vrijwilligers` vóór hun tafel.
-
-**Mijlpaal 1, slide 11, 8 minuten, werkblad opdracht 3.** Geen computers. Teken af als:
-
-1. er vier entiteiten zijn (tafel, vrijwilliger, bezoeker, reparatie), elk met een sleutel;
-2. elke lijn een 1 en een N op de goede plek heeft;
-3. de drie paden doorlopen;
-4. voorwerp, datum en uitkomst bij de reparatie staan.
+**Mijlpaal 1, slide 11, 8 minuten, werkblad opdracht 3.** Geen computers. Teken af. Ik kijk naar vier dingen: elke entiteit heeft een sleutel; elke lijn heeft een 1 en een N; de reparatie verbindt bezoeker en vrijwilliger en heeft voorwerp, datum en uitkomst; alle drie de paden lopen door.
 
 Vraag bij het aftekenen: "Welk pad loopt vraag 3?" (reparaties, vrijwilligers, tafels) en "Waarom staat de tafel niet bij de reparatie?" (via de vrijwilliger ken je de tafel al, H1.4). Een model dat anders is maar klopt, laat je staan, zolang het tweetal bij mijlpaal 2 de namen van het namenblad gebruikt.
 
@@ -135,7 +123,7 @@ Vraag bij het aftekenen: "Welk pad loopt vraag 3?" (reparaties, vrijwilligers, t
 | De tafel ook bij `reparaties` | "Staat dit feit al ergens anders?" (H1.4) |
 | De uitkomst als eigen entiteit | "Is dat een soort ding of een waarde?" Beide kan, als het tweetal de namen van het namenblad houdt |
 
-Geef bij het aftekenen het **namenblad** (laatste bladzijde van het werkblad); eerder niet, want het verraadt het model. Je haalt niet alle tweetallen in 8 minuten: om 0:26 krijgt iedereen het namenblad, en wie je nog niet zag, loop je tijdens mijlpaal 2 langs.
+Geef bij het aftekenen het **namenblad** (laatste bladzijde van het werkblad); eerder niet, want het verraadt het model. Wie ik om 0:26 niet heb gezien, krijgt het namenblad en kijkt zijn eigen model daarmee na.
 
 **Mijlpaal 2, slide 13, 11 minuten, werkblad opdracht 4.** De computers gaan al aan tijdens controle 4. Havo vult `tabellen_sjabloon.sql` in, vwo schrijft `tabellen.sql` zelf. Het buurtweetal typt `nieuw`, `@tabellen.sql`, `@rijen.sql` en `tabellen`, leest de verwijzingen voor en tekent af. Geeft `rijen.sql` een fout als "no such column", dan passen ze `tabellen.sql` aan, niet `rijen.sql`.
 
@@ -147,7 +135,7 @@ Geef bij het aftekenen het **namenblad** (laatste bladzijde van het werkblad); e
 | `FOREIGN KEY constraint failed` bij `@rijen.sql` | "Staat die tafel in `tafels`?" Let op hoofdletters |
 | `tabellen` toont geen pijlen | "Welke kolommen wijzen naar een andere tabel?" (`REFERENCES` vergeten) |
 
-**Mijlpaal 3, slide 14, 7 minuten, werkblad opdracht 5a en 5b.** Eerst voorspellen welke melding komt, dan typen. Daarna vraag 1. Teken af met een vraag aan elke leerling: "Welke regel hield deze rij tegen?" en "Waarom staat er `GROUP BY`?"
+**Mijlpaal 3, slide 14, 7 minuten, werkblad opdracht 5a en 5b.** Eerst voorspellen welke melding komt, dan typen. Daarna vraag 1. Het buurtweetal tekent af. Vraag een paar tweetallen: "Welke regel hield deze rij tegen?" en "Waarom staat er `GROUP BY`?"
 
 | Je ziet | Je vraagt |
 | --- | --- |
