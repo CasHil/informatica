@@ -15,7 +15,7 @@ Alle antwoorden volgen de drie vragen van het bord.
 
 **g.** (T2) Bij f: het vinden van elkaar is client-server (de server weet wie waar is), het gesprek zelf is peer-to-peer. Een leerling die "client-server" of "peer-to-peer" zegt en daarbij uitlegt welk deel, heeft het goed. Goed antwoord is niet één woord maar de uitleg.
 
-Controle 5 (slide 15) is opdracht 1d: antwoord C, peer-to-peer. Veelgemaakte fout: "client-server, want de ene telefoon vraagt en de andere antwoordt". Dan is iedereen client én server, en dat is precies peer-to-peer.
+Controle 5 (slide 16) is opdracht 1d: antwoord C, peer-to-peer. Veelgemaakte fout: "client-server, want de ene telefoon vraagt en de andere antwoordt". Dan is iedereen client én server, en dat is precies peer-to-peer.
 
 ## Opdracht 2
 
@@ -121,8 +121,10 @@ comp3 comp6 ['C']
 
 **f.** (T2) `['A', 'B', 'C', 'D']`: als de server uitvalt, verdwijnt alles.
 
+**g.** (I) Met drie kopieën mogen er altijd twee computers uitvallen: er blijft van elke foto minstens één kopie over. Met twee kopieën kan dat niet bij elk paar. Zet je precies de twee computers met foto A uit, dan is A weg.
+
 ## Exit-ticket
 
 1. (R, doel 3) Een voordeel is bijvoorbeeld extra servers bij drukte of geen eigen servers beheren; een nadeel is dat je gegevens bij een ander staan of dat je afhankelijk bent van de aanbieder. Veelgemaakte fouten: "de cloud is gratis", "de cloud is een netwerk zonder servers" of een nadeel zonder reden ("het is ver weg").
 2. (T2, doel 2) Ja, de andere kopie staat nog op een andere computer. Pas als beide computers met dezelfde foto uitvallen, is de foto weg. Veelgemaakte fout: nee, want een foto die op die computer stond, is weg (de leerling vergeet de tweede kopie).
-3. (T1, doel 1) Client-server: de gegevens (de mail) staan op de mailserver van school, de telefoon of laptop is client. Veelgemaakte fout: peer-to-peer, omdat mensen elkaar mailen (de leerling kijkt naar wie praat en niet naar waar de gegevens staan).
+3. (T2, doel 1) Peer-to-peer: iedereen bewaart en iedereen geeft, er is geen server. Veelgemaakte fout: client-server, omdat de een iets vraagt en de ander antwoordt.

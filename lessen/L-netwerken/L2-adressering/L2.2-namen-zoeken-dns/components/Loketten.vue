@@ -47,7 +47,7 @@ const laatste = (id: string, i: number) => stap.value === stappen.length && id =
         </div>
       </div>
     </div>
-    <p class="lk-zin">{{ nu ? nu.zin : 'Eerst zelf: in welke volgorde bezoek je de loketten?' }}</p>
+    <p class="lk-zin">{{ nu ? nu.zin : 'Schrijf op je wisbordje: welke loketten, en in welke volgorde?' }}</p>
   </div>
 </template>
 

@@ -61,7 +61,7 @@ const alle = computed<Bericht[]>(() => {
     { van: 'jij', naar: 'res', tekst: 'www.fietsclub.example?', zeg: 'Jij weet alleen de naam en vraagt de resolver om het adres.' },
     { van: 'res', naar: 'wortel', tekst: 'www.fietsclub.example?', zeg: 'De resolver begint altijd bij de wortelserver.' },
     { van: 'wortel', naar: 'res', tekst: 'vraag de .example-server', zeg: 'De wortelserver kent het adres niet, maar wel wie .example kent.', antwoord: true },
-    { van: 'res', naar: 'tld', tekst: 'www.fietsclub.example?', zeg: 'De resolver vraagt dezelfde vraag aan de .example-server.' },
+    { van: 'res', naar: 'tld', tekst: 'www.fietsclub.example?', zeg: 'De resolver stelt dezelfde vraag aan de .example-server.' },
     { van: 'tld', naar: 'res', tekst: 'vraag fietsclub.example', zeg: 'Ook die kent het adres niet, maar wel wie fietsclub.example kent.', antwoord: true },
     { van: 'res', naar: 'dom', tekst: 'www.fietsclub.example?', zeg: 'Nu de server van het domein zelf.' },
     { van: 'dom', naar: 'res', tekst: '203.0.113.50', zeg: 'Eindelijk een adres in plaats van een verwijzing.', antwoord: true, adres: true },
@@ -74,8 +74,13 @@ const rij = computed(() => (smal.value ? 34 : 28))
 const top = computed(() => (smal.value ? 104 : 62))
 const hoogte = computed(() => top.value + alle.value.length * rij.value + 10)
 const vrager = computed(() => (props.scenario === 'vol' ? 'Jij' : 'Noor'))
+const beginzin = {
+  vol: 'Welke server vraagt de resolver als eerste?',
+  antwoord: 'Hoeveel servers moet de resolver nu vragen?',
+  verwijzing: 'Noor vraagt een andere naam. Welke servers vraagt de resolver?',
+}
 const zin = computed(() => (stap.value === 0
-  ? 'Een resolver zoekt de naam voor je op. Welke server vraagt hij als eerste?'
+  ? beginzin[props.scenario]
   : alle.value[stap.value - 1].zeg))
 const pijl = (b: Bericht) => {
   const a = kolom(b.van).x
