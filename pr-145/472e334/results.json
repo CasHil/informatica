@@ -1,0 +1,1757 @@
+{
+  "version": 3,
+  "sha": "472e334c6b6cab5857111ee74a2cc14864ee0598",
+  "baseSha": "75ded3062e33839152034b1c90e54c4585992a48",
+  "preview": "https://pr-145.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of G2.4 opens with what the student learns",
+      "path": "/les/G2.4/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je meet hoe lang een computer zoekt en voorspelt hoe lang grotere gevallen duren.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je meet hoe lang een computer zoekt en voorspelt hoe lang grotere gevallen duren.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum: meten, voorspellen, vergelijken"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe weet je hoe lang iets duurt zonder te wachten?"
+        }
+      ],
+      "path": "/dia/G2.4/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum: meten, voorspellen, vergelijken"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe weet je hoe lang iets duurt zonder te wachten?"
+        }
+      ],
+      "path": "/dia/G2.4/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum: meten, voorspellen, vergelijken"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe weet je hoe lang iets duurt zonder te wachten?"
+        }
+      ],
+      "path": "/dia/G2.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum: meten, voorspellen, vergelijken"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe weet je hoe lang iets duurt zonder te wachten?"
+        }
+      ],
+      "path": "/dia/G2.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "Practicum: een moeilijk probleem aanpakken met een programma"
+        }
+      ],
+      "path": "/domein/g/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "Practicum: een moeilijk probleem aanpakken met een programma"
+        }
+      ],
+      "path": "/domein/g/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        }
+      ],
+      "path": "/les/G2.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        }
+      ],
+      "path": "/les/G2.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        }
+      ],
+      "path": "/les/G2.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        }
+      ],
+      "path": "/les/G2.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        }
+      ],
+      "path": "/les/G2.3/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        }
+      ],
+      "path": "/les/G2.3/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        },
+        {
+          "before": "page-13-spot-9-before.png",
+          "after": "page-13-spot-9-after.png"
+        },
+        {
+          "before": "page-13-spot-10-before.png",
+          "after": "page-13-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet een vaste factor. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart."
+        },
+        {
+          "kind": "added",
+          "text": "Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet dat elke stad erbij steeds meer keer zoveel werk geeft: 8, 9, 10 keer. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden G2.4: Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden G2.4: Practicum: een moeilijk probleem aanpakken met een programma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Exit-ticket: 1: 36 minuten (3 minuten × 12), doel 1. Veelgemaakte antwoorden: 4 of 15 minuten (een stad erbij opgeteld in plaats van vermenigvuldigd) en 6 minuten (twee keer zoveel). 2: 15% (6 : 40 = 0,15), doel 2. Veelgemaakte antwoorden: 6% (het verschil) en 87% (40 : 46). 3: n en tijd uit de eigen meetkaart; de eenheid (seconden) hoort erbij, doel 3. Veelgemaakt: een grens zonder eenheid of zonder rekensom."
+        },
+        {
+          "kind": "added",
+          "text": "Exit-ticket: 1: 520 minuten, bijna 9 uur (40 minuten × 13), doel 1. Veelgemaakte antwoorden: 41 of 53 minuten (1 of 13 erbij opgeteld), 80 minuten (twee keer zoveel) en 560 minuten (keer 14). 2: 15% (6 : 40 = 0,15), doel 2. Veelgemaakte antwoorden: 6% (het verschil) en 87% (40 : 46). 3: n en tijd uit de eigen meetkaart; de eenheid (seconden) hoort erbij, doel 3. Veelgemaakt: een grens zonder eenheid of zonder rekensom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 factor 10 (van 10 naar 11 steden: ongeveer 10 keer zoveel)"
+        },
+        {
+          "kind": "added",
+          "text": "2 A: van 10 naar 11 steden is het × 10. B: × 2 per voorwerp"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Eén regel per leerling, ingevuld bij mijlpaal 2. Niveaus en wegingen: zie het beoordelingsmodel in de antwoorden van G2.5."
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Tweetal en spoor Mijlpaal 1 Mijlpaal 2 Regelvraag (wat ik vroeg) Niveau 0 tot 3 Mijlpaal 3"
+        },
+        {
+          "kind": "added",
+          "text": "Eén regel per tweetal, ingevuld bij mijlpaal 2. Niveaus en wegingen: zie het beoordelingsmodel in de antwoorden van G2.5."
+        },
+        {
+          "kind": "added",
+          "text": "Wie antwoordde Tweetal en spoor Mijlpaal 1 Mijlpaal 2 Regelvraag (wat ik vroeg) Niveau 0 tot 3 Mijlpaal 3"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "4b (extra). Spoor A, bijvoorbeeld thuis op 0 en steden op -3, 2, 6 en 16: gulzig gaat 0, 2, 6, -3, 16, 0, samen 50. De beste ronde is 38: 32% langer. Elke weg met meer dan 30% en een juiste som is goed."
+        },
+        {
+          "kind": "added",
+          "text": "Spoor B, bijvoorbeeld een voorwerp van 1 kilo met 2 punten en een van 20 kilo met 20 punten. Gulzig neemt eerst het lichte (2 punten per kilo), daarna past het zware niet meer: 2 punten. Het beste is 20 punten. Gulzig haalt 10%."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dezelfde afspraak als bij het eigen programma (D1.22 tot en met D1.25): hulp vragen om iets te begrijpen mag altijd, en de leerling moet elke regel van de meetkaart kunnen uitleggen. Of een AI-hulp mag, beslis ik vooraf en zeg ik bij de opzet; in het logboek op het werkblad schrijft de leerling op welke hulp er was. Dit practicum levert getallen op die verschillen per computer en per kaart: een meetkaart met precies mijn getallen is dus verdacht, en een gesprek over \"waar komt dit getal vandaan\" is de controle. In G2.5 volgt dezelfde regel, met een mondelinge vraag per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "Dezelfde afspraak als bij het eigen programma (D1.22 tot en met D1.25): hulp vragen om iets te begrijpen mag altijd, en de leerling moet elke regel van de meetkaart kunnen uitleggen. Dit practicum levert getallen op die verschillen per computer en per kaart: een meetkaart met precies mijn getallen is dus verdacht, en een gesprek over \"waar komt dit getal vandaan\" is de controle. In G2.5 volgt dezelfde regel, met een mondelinge vraag per leerling."
+        }
+      ],
+      "path": "/les/G2.4/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        },
+        {
+          "before": "page-14-spot-11-before.png",
+          "after": "page-14-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet een vaste factor. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart."
+        },
+        {
+          "kind": "added",
+          "text": "Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet dat elke stad erbij steeds meer keer zoveel werk geeft: 8, 9, 10 keer. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden G2.4: Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden G2.4: Practicum: een moeilijk probleem aanpakken met een programma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Exit-ticket: 1: 36 minuten (3 minuten × 12), doel 1. Veelgemaakte antwoorden: 4 of 15 minuten (een stad erbij opgeteld in plaats van vermenigvuldigd) en 6 minuten (twee keer zoveel). 2: 15% (6 : 40 = 0,15), doel 2. Veelgemaakte antwoorden: 6% (het verschil) en 87% (40 : 46). 3: n en tijd uit de eigen meetkaart; de eenheid (seconden) hoort erbij, doel 3. Veelgemaakt: een grens zonder eenheid of zonder rekensom."
+        },
+        {
+          "kind": "added",
+          "text": "Exit-ticket: 1: 520 minuten, bijna 9 uur (40 minuten × 13), doel 1. Veelgemaakte antwoorden: 41 of 53 minuten (1 of 13 erbij opgeteld), 80 minuten (twee keer zoveel) en 560 minuten (keer 14). 2: 15% (6 : 40 = 0,15), doel 2. Veelgemaakte antwoorden: 6% (het verschil) en 87% (40 : 46). 3: n en tijd uit de eigen meetkaart; de eenheid (seconden) hoort erbij, doel 3. Veelgemaakt: een grens zonder eenheid of zonder rekensom."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 factor 10 (van 10 naar 11 steden: ongeveer 10 keer zoveel)"
+        },
+        {
+          "kind": "added",
+          "text": "2 A: van 10 naar 11 steden is het × 10. B: × 2 per voorwerp"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Eén regel per leerling, ingevuld bij mijlpaal 2. Niveaus en wegingen: zie het beoordelingsmodel in de antwoorden van G2.5."
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Tweetal en spoor Mijlpaal 1 Mijlpaal 2 Regelvraag (wat ik vroeg) Niveau 0 tot 3 Mijlpaal 3"
+        },
+        {
+          "kind": "added",
+          "text": "Eén regel per tweetal, ingevuld bij mijlpaal 2. Niveaus en wegingen: zie het beoordelingsmodel in de antwoorden van G2.5."
+        },
+        {
+          "kind": "added",
+          "text": "Wie antwoordde Tweetal en spoor Mijlpaal 1 Mijlpaal 2 Regelvraag (wat ik vroeg) Niveau 0 tot 3 Mijlpaal 3"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "4b (extra). Spoor A, bijvoorbeeld thuis op 0 en steden op -3, 2, 6 en 16: gulzig gaat 0, 2, 6, -3, 16, 0, samen 50. De beste ronde is 38: 32% langer. Elke weg met meer dan 30% en een juiste som is goed."
+        },
+        {
+          "kind": "added",
+          "text": "Spoor B, bijvoorbeeld een voorwerp van 1 kilo met 2 punten en een van 20 kilo met 20 punten. Gulzig neemt eerst het lichte (2 punten per kilo), daarna past het zware niet meer: 2 punten. Het beste is 20 punten. Gulzig haalt 10%."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dezelfde afspraak als bij het eigen programma (D1.22 tot en met D1.25): hulp vragen om iets te begrijpen mag altijd, en de leerling moet elke regel van de meetkaart kunnen uitleggen. Of een AI-hulp mag, beslis ik vooraf en zeg ik bij de opzet; in het logboek op het werkblad schrijft de leerling op welke hulp er was. Dit practicum levert getallen op die verschillen per computer en per kaart: een meetkaart met precies mijn getallen is dus verdacht, en een gesprek over \"waar komt dit getal vandaan\" is de controle. In G2.5 volgt dezelfde regel, met een mondelinge vraag per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "Dezelfde afspraak als bij het eigen programma (D1.22 tot en met D1.25): hulp vragen om iets te begrijpen mag altijd, en de leerling moet elke regel van de meetkaart kunnen uitleggen. Dit practicum levert getallen op die verschillen per computer en per kaart: een meetkaart met precies mijn getallen is dus verdacht, en een gesprek over \"waar komt dit getal vandaan\" is de controle. In G2.5 volgt dezelfde regel, met een mondelinge vraag per leerling."
+        }
+      ],
+      "path": "/les/G2.4/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 7,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet een vaste factor. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart."
+        },
+        {
+          "kind": "added",
+          "text": "Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet dat elke stad erbij steeds meer keer zoveel werk geeft: 8, 9, 10 keer. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G2.5 Eindopdracht: is dit probleem haalbaar?"
+        },
+        {
+          "kind": "added",
+          "text": "G2.5 Eindopdracht: is dit probleem haalbaar voor een computer?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "per extra voorwerp of stad groeit het werk met een vaste factor, en haalbaar is een kwestie van de tijd die je wilt wachten (G1.1, G1.2)"
+        },
+        {
+          "kind": "added",
+          "text": "per extra voorwerp wordt het werk ongeveer 2 keer zoveel, per extra stad steeds meer keer zoveel, en haalbaar is een kwestie van de tijd die je wilt wachten (G1.1, G1.2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2: de kwaliteit is gemeten docent, met een regelvraag aan elke leerling"
+        },
+        {
+          "kind": "added",
+          "text": "2: de kwaliteit is gemeten docent, met een regelvraag per tweetal"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het beoordelingsmodel van beide lessen hoort bij G2.5. Aan het eind van de les levert de leerling het werkblad in (mijlpaal 1 en 2 afgetekend); de meetkaart neemt de leerling mee naar G2.5."
+        },
+        {
+          "kind": "added",
+          "text": "Het beoordelingsmodel van beide lessen hoort bij G2.5. De meetkaart en het werkblad (mijlpaal 1 en 2 afgetekend) gaan mee naar huis. Je neemt ze in aan het eind van G2.5, samen met het advies."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling, met de meetkaart op de laatste bladzijde."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling, met de meetkaart erbij. Deel het uit bij slide 13."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Kort de les achter controle 4 (slide 12) en de vooruitblik (slide 16) in; het practicum wordt dan 18 minuten. Ligt de klas achter, dan maakt iedereen stap 2c thuis. Sla controle 1 en 3 en het exit-ticket nooit over: daar zitten de doelen."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Sla slide 12 over en zeg: \"Meet altijd op meer dan één kaart.\" Ligt de klas achter, dan maakt iedereen stap 2c thuis. Sla controle 1 en 3 en het exit-ticket nooit over: daar zitten de doelen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna mondeling: \"Welke getallen krijgt i in for i in range(5, 9)?\" (5, 6, 7 en 8, uit D1.8). Dat hebben ze nodig bij het aanpassen van de lus in stap 1. De brug naar G2.3: vorige les was het onmogelijk, vandaag is er wel een programma, maar het is te traag."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna mondeling: \"Welke getallen krijgt i in for i in range(5, 9)?\" (5, 6, 7 en 8, uit D1.8 over de for-lus). Dat hebben ze nodig bij het aanpassen van de lus in stap 1. De brug naar G2.3: vorige les was het onmogelijk, vandaag is er wel een programma, maar het is te traag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Ontdekken 3 en 4 Meet klein, reken door naar groot: de tijd groeit met een vaste factor per stap erbij"
+        },
+        {
+          "kind": "added",
+          "text": "Ontdekken 3 en 4 Meet klein, reken door naar groot. Bij elke stad erbij weet je hoeveel keer zoveel werk het wordt: 8, 9, 10 keer. Zo voorspel je een tijd die je nooit hoeft af te wachten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 64 min De rugzak, gemeten op 14, 16 en 18 voorwerpen. Stel bij elke klik dezelfde drie vragen: \"Wat heb ik gemeten? Hoeveel keer zoveel wordt het? Wat volgt daaruit?\""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Alle 2 tot de n rugzakken proberen. 18 voorwerpen duurde 0,61 seconden.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"0,14 gedeeld door 0,036 is 3,9. 0,61 gedeeld door 0,14 is 4,4. Twee voorwerpen erbij is twee keer verdubbelen, dus ongeveer vier. Ik neem de laatste factor, 4,4.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"20 voorwerpen: 0,61 keer 4,4 is 2,7 seconden. 22: 12 seconden. 24: 52 seconden. 26: bijna vier minuten.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Zeg erbij dat de voorspelling meestal iets te laag uitvalt, omdat de factor licht oploopt. Voor de grens maakt dat weinig uit."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 64 min De rugzak, gemeten op 14, 16 en 18 voorwerpen. Stel bij elke klik dezelfde drie vragen: \"Wat heb ik gemeten? Hoeveel keer zoveel wordt het? Wat volgt daaruit?\" De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 132 min Begin pas als controle 1 tot en met 3 goed gingen; anders doe je stap 1 klassikaal en maken de tweetallen stap 3 en 4. Vertel:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 132 min Begin pas als controle 1 tot en met 4 goed gingen; anders doe je stap 1 klassikaal en maken de tweetallen stap 3 en 4. Vertel:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klaar: een vierde kaart of set meten."
+        },
+        {
+          "kind": "added",
+          "text": "Klaar: opdracht 4b. Vwo maakt eerst 2d, als de meetkaart af is."
+        },
+        {
+          "kind": "added",
+          "text": "AI: beslis vooraf of een AI-hulp mag en zeg dat hier. In het logboek op het werkblad schrijft de leerling welke hulp er was."
+        },
+        {
+          "kind": "added",
+          "text": "Deel nu pas het werkblad uit: de tabellen verklappen wat de klas op slide 3 ontdekt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 synthese De meetkaart invullen in de les in de les 4"
+        },
+        {
+          "kind": "removed",
+          "text": "2d tot en met 2f (vwo) verdieping De grens van een dag met een while-lus niet thuis 8"
+        },
+        {
+          "kind": "added",
+          "text": "4a synthese De meetkaart invullen in de les in de les 4"
+        },
+        {
+          "kind": "added",
+          "text": "4b (extra) verdieping Zelf een geval bedenken waarop de gulzige regel slecht is als je klaar bent als je klaar bent 10"
+        },
+        {
+          "kind": "added",
+          "text": "2d tot en met 2f (vwo) verdieping De grens van een dag met een while-lus niet 2d als de meetkaart af is; 2e en 2f thuis 8"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpaal 2. Teken af tijdens het rondlopen, met één vraag per leerling over de eigen kaart: \"Wat betekent het percentage bij deze kaart of set?\", \"Waarom meet je op drie kaarten?\" of \"Wat verandert er als je computer twee keer zo snel is?\" (de grens schuift hoogstens één op). Noteer het antwoord per leerling op je aftekenlijst."
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk. Havo: stap 2c als die niet af is en de meetkaart, ongeveer 10 minuten. Vwo: 2d tot en met 2f, 3e en 3f en de meetkaart, ongeveer 20 minuten."
+        },
+        {
+          "kind": "added",
+          "text": "Mijlpaal 2. Teken af tijdens het rondlopen. Stel één regelvraag per tweetal en wijs aan wie antwoordt: \"Wat betekent het percentage bij deze kaart of set?\", \"Waarom meet je op drie kaarten?\" of \"Wat verandert er als je computer twee keer zo snel is?\" (de grens schuift hoogstens één op). Noteer het antwoord op je aftekenlijst."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk. Havo: stap 2c als die niet af is en de meetkaart, ongeveer 10 minuten. Vwo: 2d tot en met 2f, 3e en 3f en de meetkaart, ongeveer 20 minuten. Geen computer thuis? Dan doet de leerling 2d tot en met 2f op school in een tussenuur."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Rondreis: 12 steden duren 3 minuten. Hoe lang duren 13 steden? (doel 1: 36 minuten)"
+        },
+        {
+          "kind": "added",
+          "text": "13 steden duren 40 minuten. Hoe lang duren 14 steden? (doel 1: 13 × 40 = 520 minuten, bijna 9 uur)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wie bij vraag 1 \"4 minuten\" of \"15 minuten\" schrijft, telt op in plaats van te vermenigvuldigen. Die leerlingen krijgen aan het begin van G2.5 één extra voorspelling. Neem de werkbladen in; de meetkaarten gaan mee naar G2.5."
+        },
+        {
+          "kind": "added",
+          "text": "Wie bij vraag 1 41, 53 of 80 minuten schrijft, telt op of verdubbelt in plaats van te vermenigvuldigen met 13. Die leerlingen krijgen aan het begin van G2.5 één extra voorspelling. De meetkaart en het werkblad gaan mee naar huis; je neemt ze in aan het eind van G2.5, samen met het advies."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: een vierde kaart of set met een eigen zaad, of het andere spoor."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 4b, daarna het andere spoor."
+        }
+      ],
+      "path": "/les/G2.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 11,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet een vaste factor. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart."
+        },
+        {
+          "kind": "added",
+          "text": "Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet dat elke stad erbij steeds meer keer zoveel werk geeft: 8, 9, 10 keer. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G2.5 Eindopdracht: is dit probleem haalbaar?"
+        },
+        {
+          "kind": "added",
+          "text": "G2.5 Eindopdracht: is dit probleem haalbaar voor een computer?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "per extra voorwerp of stad groeit het werk met een vaste factor, en haalbaar is een kwestie van de tijd die je wilt wachten (G1.1, G1.2)"
+        },
+        {
+          "kind": "added",
+          "text": "per extra voorwerp wordt het werk ongeveer 2 keer zoveel, per extra stad steeds meer keer zoveel, en haalbaar is een kwestie van de tijd die je wilt wachten (G1.1, G1.2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2: de kwaliteit is gemeten docent, met een regelvraag aan elke leerling"
+        },
+        {
+          "kind": "added",
+          "text": "2: de kwaliteit is gemeten docent, met een regelvraag per tweetal"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het beoordelingsmodel van beide lessen hoort bij G2.5. Aan het eind van de les levert de leerling het werkblad in (mijlpaal 1 en 2 afgetekend); de meetkaart neemt de leerling mee naar G2.5."
+        },
+        {
+          "kind": "added",
+          "text": "Het beoordelingsmodel van beide lessen hoort bij G2.5. De meetkaart en het werkblad (mijlpaal 1 en 2 afgetekend) gaan mee naar huis. Je neemt ze in aan het eind van G2.5, samen met het advies."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling, met de meetkaart op de laatste bladzijde."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling, met de meetkaart erbij. Deel het uit bij slide 13."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Kort de les achter controle 4 (slide 12) en de vooruitblik (slide 16) in; het practicum wordt dan 18 minuten. Ligt de klas achter, dan maakt iedereen stap 2c thuis. Sla controle 1 en 3 en het exit-ticket nooit over: daar zitten de doelen."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Sla slide 12 over en zeg: \"Meet altijd op meer dan één kaart.\" Ligt de klas achter, dan maakt iedereen stap 2c thuis. Sla controle 1 en 3 en het exit-ticket nooit over: daar zitten de doelen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna mondeling: \"Welke getallen krijgt i in for i in range(5, 9)?\" (5, 6, 7 en 8, uit D1.8). Dat hebben ze nodig bij het aanpassen van de lus in stap 1. De brug naar G2.3: vorige les was het onmogelijk, vandaag is er wel een programma, maar het is te traag."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna mondeling: \"Welke getallen krijgt i in for i in range(5, 9)?\" (5, 6, 7 en 8, uit D1.8 over de for-lus). Dat hebben ze nodig bij het aanpassen van de lus in stap 1. De brug naar G2.3: vorige les was het onmogelijk, vandaag is er wel een programma, maar het is te traag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Ontdekken 3 en 4 Meet klein, reken door naar groot: de tijd groeit met een vaste factor per stap erbij"
+        },
+        {
+          "kind": "added",
+          "text": "Ontdekken 3 en 4 Meet klein, reken door naar groot. Bij elke stad erbij weet je hoeveel keer zoveel werk het wordt: 8, 9, 10 keer. Zo voorspel je een tijd die je nooit hoeft af te wachten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 64 min De rugzak, gemeten op 14, 16 en 18 voorwerpen. Stel bij elke klik dezelfde drie vragen: \"Wat heb ik gemeten? Hoeveel keer zoveel wordt het? Wat volgt daaruit?\""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Alle 2 tot de n rugzakken proberen. 18 voorwerpen duurde 0,61 seconden.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"0,14 gedeeld door 0,036 is 3,9. 0,61 gedeeld door 0,14 is 4,4. Twee voorwerpen erbij is twee keer verdubbelen, dus ongeveer vier. Ik neem de laatste factor, 4,4.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"20 voorwerpen: 0,61 keer 4,4 is 2,7 seconden. 22: 12 seconden. 24: 52 seconden. 26: bijna vier minuten.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Zeg erbij dat de voorspelling meestal iets te laag uitvalt, omdat de factor licht oploopt. Voor de grens maakt dat weinig uit."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 64 min De rugzak, gemeten op 14, 16 en 18 voorwerpen. Stel bij elke klik dezelfde drie vragen: \"Wat heb ik gemeten? Hoeveel keer zoveel wordt het? Wat volgt daaruit?\" De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 132 min Begin pas als controle 1 tot en met 3 goed gingen; anders doe je stap 1 klassikaal en maken de tweetallen stap 3 en 4. Vertel:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 132 min Begin pas als controle 1 tot en met 4 goed gingen; anders doe je stap 1 klassikaal en maken de tweetallen stap 3 en 4. Vertel:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klaar: een vierde kaart of set meten."
+        },
+        {
+          "kind": "added",
+          "text": "Klaar: opdracht 4b. Vwo maakt eerst 2d, als de meetkaart af is."
+        },
+        {
+          "kind": "added",
+          "text": "AI: beslis vooraf of een AI-hulp mag en zeg dat hier. In het logboek op het werkblad schrijft de leerling welke hulp er was."
+        },
+        {
+          "kind": "added",
+          "text": "Deel nu pas het werkblad uit: de tabellen verklappen wat de klas op slide 3 ontdekt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 synthese De meetkaart invullen in de les in de les 4"
+        },
+        {
+          "kind": "removed",
+          "text": "2d tot en met 2f (vwo) verdieping De grens van een dag met een while-lus niet thuis 8"
+        },
+        {
+          "kind": "added",
+          "text": "4a synthese De meetkaart invullen in de les in de les 4"
+        },
+        {
+          "kind": "added",
+          "text": "4b (extra) verdieping Zelf een geval bedenken waarop de gulzige regel slecht is als je klaar bent als je klaar bent 10"
+        },
+        {
+          "kind": "added",
+          "text": "2d tot en met 2f (vwo) verdieping De grens van een dag met een while-lus niet 2d als de meetkaart af is; 2e en 2f thuis 8"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Mijlpaal 2. Teken af tijdens het rondlopen, met één vraag per leerling over de eigen kaart: \"Wat betekent het percentage bij deze kaart of set?\", \"Waarom meet je op drie kaarten?\" of \"Wat verandert er als je computer twee keer zo snel is?\" (de grens schuift hoogstens één op). Noteer het antwoord per leerling op je aftekenlijst."
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk. Havo: stap 2c als die niet af is en de meetkaart, ongeveer 10 minuten. Vwo: 2d tot en met 2f, 3e en 3f en de meetkaart, ongeveer 20 minuten."
+        },
+        {
+          "kind": "added",
+          "text": "Mijlpaal 2. Teken af tijdens het rondlopen. Stel één regelvraag per tweetal en wijs aan wie antwoordt: \"Wat betekent het percentage bij deze kaart of set?\", \"Waarom meet je op drie kaarten?\" of \"Wat verandert er als je computer twee keer zo snel is?\" (de grens schuift hoogstens één op). Noteer het antwoord op je aftekenlijst."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk. Havo: stap 2c als die niet af is en de meetkaart, ongeveer 10 minuten. Vwo: 2d tot en met 2f, 3e en 3f en de meetkaart, ongeveer 20 minuten. Geen computer thuis? Dan doet de leerling 2d tot en met 2f op school in een tussenuur."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Rondreis: 12 steden duren 3 minuten. Hoe lang duren 13 steden? (doel 1: 36 minuten)"
+        },
+        {
+          "kind": "added",
+          "text": "13 steden duren 40 minuten. Hoe lang duren 14 steden? (doel 1: 13 × 40 = 520 minuten, bijna 9 uur)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wie bij vraag 1 \"4 minuten\" of \"15 minuten\" schrijft, telt op in plaats van te vermenigvuldigen. Die leerlingen krijgen aan het begin van G2.5 één extra voorspelling. Neem de werkbladen in; de meetkaarten gaan mee naar G2.5."
+        },
+        {
+          "kind": "added",
+          "text": "Wie bij vraag 1 41, 53 of 80 minuten schrijft, telt op of verdubbelt in plaats van te vermenigvuldigen met 13. Die leerlingen krijgen aan het begin van G2.5 één extra voorspelling. De meetkaart en het werkblad gaan mee naar huis; je neemt ze in aan het eind van G2.5, samen met het advies."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: een vierde kaart of set met een eigen zaad, of het andere spoor."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 4b, daarna het andere spoor."
+        }
+      ],
+      "path": "/les/G2.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet een vaste factor. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart."
+        },
+        {
+          "kind": "added",
+          "text": "Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet dat elke stad erbij steeds meer keer zoveel werk geeft: 8, 9, 10 keer. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad G2.4: Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad G2.4: Practicum: een moeilijk probleem aanpakken met een programma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je meet hoe lang een computer zoekt en voorspelt hoe lang grotere gevallen duren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Spoor B: dit is de factor voor twee voorwerpen erbij. Voor één voorwerp is het ongeveer 2."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De gulzige regel doet ongeveer n × n stappen. Alles proberen kijkt (n − 1)! routes (A; dat is (n − 1) × (n − 2) × … × 1) of 2ⁿ rugzakken (B) na."
+        },
+        {
+          "kind": "added",
+          "text": "De gulzige regel doet ongeveer n × n stappen. Alles proberen betekent: bij spoor A (n − 1)! routes nakijken, bij spoor B 2ⁿ rugzakken. (n − 1)! is (n − 1) × (n − 2) × … × 1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "b. (extra) Bestaat er een geval waarin de gulzige regel het veel slechter doet dan bij jou? Bedenk het zelf en reken het na."
+        },
+        {
+          "kind": "added",
+          "text": "Spoor A: zet thuis op plek 0 en vier steden op één rechte weg. Lukt het dat de gulzige ronde meer dan 30% langer is?"
+        },
+        {
+          "kind": "added",
+          "text": "Spoor B: bedenk twee voorwerpen voor een rugzak van 20 kilo. Haalt de gulzige regel minder dan de helft van het beste?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 De factor die ik gebruik voor één stap erbij (A: een stad, B: een voorwerp) ......"
+        },
+        {
+          "kind": "added",
+          "text": "2 De factor voor één stap erbij, uit het kader van stap 2 A: van ...... naar ...... steden is het × ...... B: één voorwerp erbij is × ......"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 1, hint 1. Bij a: welke tijd staat in de rij erboven? Deel door die tijd."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 1, hint 2. Voorbeeld met andere getallen: 0,2 s na 0,05 s geeft 0,2 : 0,05 = 4."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 2, hint 1. Met welk getal vermenigvuldig je voor één stad of voorwerp erbij? Kijk in het kader."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 2, hint 2. Bij c: reken elke stap apart, of doe 2 keer 2 keer 2 net zo vaak als er voorwerpen bijkomen."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3, hint 1. Staat de beste of de gulzige onder de deelstreep?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3, hint 2. Voorbeeld spoor A: beste 20, gulzig 25. Het verschil is 5, en 5 : 20 × 100 = 25%."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 4, hint 1. Bij b, spoor A: zet steden links en rechts van thuis. Ga steeds naar de dichtstbijzijnde."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 4, hint 2. Bij b, spoor B: maak één licht voorwerp met veel punten per kilo en één zwaar voorwerp."
+        }
+      ],
+      "path": "/les/G2.4/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet een vaste factor. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart."
+        },
+        {
+          "kind": "added",
+          "text": "Een laptop doet tien steden in 1,7 seconden. Hoe lang duurt het dan met elf? De klas gokt, kijkt en ziet dat elke stad erbij steeds meer keer zoveel werk geeft: 8, 9, 10 keer. Daarna kiezen de leerlingen een moeilijk probleem, de rondreis of de rugzak, en meten ze het zelf met Python. Ze rekenen door tot waar het haalbaar blijft en hoe dicht een snelle regel bij het beste antwoord komt. Alles komt op één meetkaart."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad G2.4: Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad G2.4: Practicum: een moeilijk probleem aanpakken met een programma"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je meet hoe lang een computer zoekt en voorspelt hoe lang grotere gevallen duren."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Spoor B: dit is de factor voor twee voorwerpen erbij. Voor één voorwerp is het ongeveer 2."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De gulzige regel doet ongeveer n × n stappen. Alles proberen kijkt (n − 1)! routes (A; dat is (n − 1) × (n − 2) × … × 1) of 2ⁿ rugzakken (B) na."
+        },
+        {
+          "kind": "added",
+          "text": "De gulzige regel doet ongeveer n × n stappen. Alles proberen betekent: bij spoor A (n − 1)! routes nakijken, bij spoor B 2ⁿ rugzakken. (n − 1)! is (n − 1) × (n − 2) × … × 1."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "b. (extra) Bestaat er een geval waarin de gulzige regel het veel slechter doet dan bij jou? Bedenk het zelf en reken het na."
+        },
+        {
+          "kind": "added",
+          "text": "Spoor A: zet thuis op plek 0 en vier steden op één rechte weg. Lukt het dat de gulzige ronde meer dan 30% langer is?"
+        },
+        {
+          "kind": "added",
+          "text": "Spoor B: bedenk twee voorwerpen voor een rugzak van 20 kilo. Haalt de gulzige regel minder dan de helft van het beste?"
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 De factor die ik gebruik voor één stap erbij (A: een stad, B: een voorwerp) ......"
+        },
+        {
+          "kind": "added",
+          "text": "2 De factor voor één stap erbij, uit het kader van stap 2 A: van ...... naar ...... steden is het × ...... B: één voorwerp erbij is × ......"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 1, hint 1. Bij a: welke tijd staat in de rij erboven? Deel door die tijd."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 1, hint 2. Voorbeeld met andere getallen: 0,2 s na 0,05 s geeft 0,2 : 0,05 = 4."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 2, hint 1. Met welk getal vermenigvuldig je voor één stad of voorwerp erbij? Kijk in het kader."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 2, hint 2. Bij c: reken elke stap apart, of doe 2 keer 2 keer 2 net zo vaak als er voorwerpen bijkomen."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3, hint 1. Staat de beste of de gulzige onder de deelstreep?"
+        },
+        {
+          "kind": "added",
+          "text": "Stap 3, hint 2. Voorbeeld spoor A: beste 20, gulzig 25. Het verschil is 5, en 5 : 20 × 100 = 25%."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 4, hint 1. Bij b, spoor A: zet steden links en rechts van thuis. Ga steeds naar de dichtstbijzijnde."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 4, hint 2. Bij b, spoor B: maak één licht voorwerp met veel punten per kilo en één zwaar voorwerp."
+        }
+      ],
+      "path": "/les/G2.4/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        }
+      ],
+      "path": "/les/G2.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken"
+        },
+        {
+          "kind": "added",
+          "text": "G2.4 Practicum: een moeilijk probleem aanpakken met een programma"
+        }
+      ],
+      "path": "/les/G2.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
