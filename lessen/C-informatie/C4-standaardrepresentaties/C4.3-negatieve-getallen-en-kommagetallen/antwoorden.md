@@ -1,4 +1,4 @@
-# Antwoorden C4.3: Negatieve getallen en kommagetallen
+# Antwoorden C4.3: Negatieve getallen en kommagetallen in de computer
 
 De plekken van een byte met min-teken: -128, 64, 32, 16, 8, 4, 2, 1.
 
@@ -30,9 +30,10 @@ Veelgemaakte fouten: 11101011 (de 1 niet bijgeteld), 10010100 (alleen een 1 voor
 | -1 | 00000001 | 11111110 | **11111111** |
 | -9 | 00001001 | 11110110 | **11110111** |
 | -100 | 01100100 | 10011011 | **10011100** |
-| 100 | 01100100 | niet nodig | **01100100** |
 
-100 is positief: dan draai je niets om. Controle -100: -128 + 16 + 8 + 4 = -100.
+100 = **01100100**, niets omdraaien: 100 is positief.
+
+Controle -100: -128 + 16 + 8 + 4 = -100.
 
 **c.** (T2) Kleinste: **-128** = 10000000. Grootste: **127** = 01111111.
 
@@ -132,13 +133,15 @@ print(0.1 + 0.2 == 0.3)
 
 De eerste regel print True, de tweede False.
 
+**d.** (I) De regel print `False`. Links komt er `0.6000000000000001` uit, rechts `0.6`. Elke tussenstap wordt afgerond, dus de volgorde doet ertoe.
+
 ## Exit-ticket
 
 **1.** (T1) Doel 1. 11110110 = -128 + 64 + 32 + 16 + 4 + 2 = **-10**. Veelgemaakte fouten: 246 (als gewoon getal gelezen), -118 (de eerste bit als min-teken en de rest gewoon gelezen) en -9 (één te weinig).
 
 **2.** (T1) Doel 1. 9 is 00001001, omgedraaid 11110110, plus 1 is **11110111**. Veelgemaakte fouten: 11110110 (de 1 vergeten), 10001001 (alleen een 1 voor 0001001) en 00001001 (het min-teken vergeten).
 
-**3.** (R) Doel 2. 0,1 is in bits een eindeloze breuk. De computer bewaart een vast aantal bits en kapt dus af. Veelgemaakte fouten: "Python heeft een bug", "de computer rekent alleen met hele getallen" en "0,1 is te klein".
+**3.** (R) Doel 2. 0,1 is in bits een eindeloze breuk. De computer bewaart een vast aantal bits en rondt dus af. Veelgemaakte fouten: "Python heeft een bug", "de computer rekent alleen met hele getallen" en "0,1 is te klein".
 
 **4.** (T1) Doel 3. Eerst afronden met `round()`, daarna vergelijken. Veelgemaakte fouten: rechtstreeks met `==`, of afronden met `int()` (dan wordt 0.3 gelijk aan 0).
 
