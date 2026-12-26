@@ -1,6 +1,8 @@
-# Werkblad M2.1: Een proces als toestandsdiagram
+# Werkblad M2.1: Een apparaat beschrijven met een toestandsdiagram
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je beschrijft stap voor stap hoe een apparaat reageert en maakt daar een programma van.
 
 > **Zo werkt een toestandsdiagram.** Een **toestand** is waar het systeem zit, met de **actie** die het daar doet (lamp aan, boom open). Een pijl gaat naar de volgende toestand; op de pijl staat de **gebeurtenis** die dat veroorzaakt (een knop, een sensor, een tijd die voorbij is). Staat er voor een gebeurtenis geen pijl, dan blijft het systeem waar het is.
 >
@@ -35,11 +37,11 @@ Een parkeergarage heeft een slagboom met twee sensoren. Sensor A kijkt vóór de
 - De boom blijft open zolang sensor B een auto onder de boom ziet.
 - Ziet sensor B niets meer, dan wacht de boom nog 3 seconden. Daarna sluit hij; dat duurt 2 seconden.
 
-**a.** Welke vijf toestanden heb je nodig? Schrijf bij elke toestand wat de boom doet.
+**a.** Welke vijf toestanden heb je nodig? Schrijf bij elke toestand wat de boom doet. Ook bewegen en wachten zijn toestanden.
 
 | toestand | actie van de boom |
 | --- | --- |
-| | |
+| dicht | de boom is dicht |
 | | |
 | | |
 | | |
@@ -104,6 +106,10 @@ while True:
 
 ......................................................
 
+**c.** (vwo) In dit alarm doet knop A in twee toestanden hetzelfde. Bedenk een manier om dat korter te schrijven.
+
+......................................................
+
 ## Opdracht 4: het voetgangerslicht in Python
 
 Hiervoor heb je een computer nodig. Je docent geeft je `sim_microbit.py` en `oversteek.py`. Zet ze in één map, open `oversteek.py` en start het. In de simulatie drukt iemand op de knop na 3, 7, 11 en 15 seconden.
@@ -131,7 +137,7 @@ Hiervoor heb je een computer nodig. Je docent geeft je `sim_microbit.py` en `ove
 
 ......................................................
 
-## Opdracht 5: knipperen toevoegen (vwo)
+## Opdracht 5: knipperen toevoegen (vwo, extra)
 
 Je voegt aan `oversteek.py` een toestand `"knipperen"` toe, tussen "oversteken" en "herstel". In die toestand knippert het display drie keer: `V` tonen, 500 ms wachten, `.` tonen, 500 ms wachten. Gebruik een `for`-lus. Daarna gaat het systeem naar "herstel".
 
@@ -143,6 +149,26 @@ Je voegt aan `oversteek.py` een toestand `"knipperen"` toe, tussen "oversteken" 
 
 ......................................................
 
-**c.** In het alarm van opdracht 3 doet knop A in twee toestanden hetzelfde. Bedenk een manier om dat korter te schrijven.
+**c.** Iemand komt aan als het voetgangerslicht net weer rood is. Hij drukt één keer. Krijgt hij ooit groen? Leg uit.
 
 ......................................................
+
+**d.** Verander `oversteek.py` zo dat hij wel groen krijgt. De auto's houden daarbij minstens 4 seconden groen. Schrijf op wat je veranderde.
+
+......................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Lees de tekst zin voor zin. Bij welke zin hoort de rij die je invult?
+- **Opdracht 2, hint 1.** Zoek in de tekst elk moment waarop er iets verandert of het systeem ergens op wacht.
+- **Opdracht 2, hint 2.** Begin bij de dichte boom. Wat moet er gebeuren voordat hij iets doet?
+- **Opdracht 2, hint 3.** Bij c: volg je tabel. Kijkt het systeem tijdens het wachten en sluiten nog naar sensor B?
+- **Opdracht 3, hint 1.** Elke regel met `toestand ==` begint een toestand. Waar staat de actie?
+- **Opdracht 3, hint 2.** Kijk bij elke knop: wat wordt `toestand` daarna?
+- **Opdracht 4, hint 1.** Elke regel in de uitvoer begint met de tijd in milliseconden.
+- **Opdracht 4, hint 2.** Bij b: zoek voor elke druk in welke toestand het programma dan is.
+- **Opdracht 5, hint 1.** Kijk bij "oversteken". Waar gaat het programma daarna heen?
+- **Opdracht 5, hint 2.** Bij c: in welke toestand zit het systeem als hij drukt?
+- **Opdracht 5, hint 3.** Bij d: zoek de regel die een druk vergeet. Op welk moment gebeurt dat?

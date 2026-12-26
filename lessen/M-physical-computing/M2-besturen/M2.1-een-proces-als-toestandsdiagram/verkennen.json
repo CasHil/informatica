@@ -3,7 +3,7 @@
     "component": "Oversteek",
     "slug": "dezelfde-lichten-andere-toestand",
     "titel": "Dezelfde lichten, andere toestand",
-    "intro": "Een voetgangerslicht met één knop. Links staan de lichten, rechts wat er gebeurd is. Ga met **Volgende** door de stappen en voorspel bij elke stap eerst wat de lichten doen.",
+    "intro": "Waarom doet de knop soms niets? Links zie je de lichten, rechts wat er gebeurde. Klik op **Start** en voorspel elke stap.",
     "begrippen": [
       {
         "term": "Toestand",
@@ -54,7 +54,7 @@
     "component": "Diagram",
     "slug": "het-toestandsdiagram",
     "titel": "Het toestandsdiagram",
-    "intro": "Het voetgangerslicht als toestandsdiagram. Cirkels zijn toestanden, pijlen tonen welke gebeurtenis naar een andere toestand leidt. Ga met **Volgende** door de stappen.",
+    "intro": "Hoe teken je wat het voetgangerslicht onthoudt? Cirkels zijn toestanden, pijlen dragen de gebeurtenis. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Toestand",

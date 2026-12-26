@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.2 Meten, beslissen, bijsturen: de regelkring"
-info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
+title: "M2.2 De regelkring: meten, beslissen en bijsturen"
+info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---
 
-# Meten, beslissen, bijsturen
+# De regelkring
 
-De regelkring
+Hoe blijft een kamer vanzelf op 20 graden?
 
 <!--
-Les M2.2. Vorige les: een proces als toestandsdiagram (M2.1). Volgende les: Op tijd reageren (M2.3).
+Les M2.2. Vorige les: een apparaat beschrijven met een toestandsdiagram (M2.1). Volgende les: Hoe snel moet een besturing reageren? (M2.3).
 Klaarleggen: wisbordjes en stiften, werkblad M2.2 (één per leerling), exit-tickets.
 Hardware is niet nodig: de kamer is nagebootst (zie lesplan, Materiaal).
 -->
@@ -74,9 +74,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Aanwijzen: de onderdelen van een regelkring
-- Voorspellen: wat de regelaar teruggeeft
-- Verklaren: waarom de temperatuur schommelt
+- De onderdelen van een regelkring aanwijzen
+- Voorspellen wat de regelaar teruggeeft
+- Verklaren waarom de temperatuur schommelt
 
 </Stagger>
 
@@ -238,15 +238,15 @@ clicks: 1
 DOEL = 5
 
 def regel(temperatuur):
-    if temperatuur > DOEL:
-        return 1      # 1 = koelen
-    return 0
+    if temperatuur ... DOEL:
+        return ...      # koelen
+    return ...
 ```
 
 <Keuze :opties="['0, koelen uit', '1, koelen aan', '5', '7,2']" :goed="1" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:35). Werkblad opdracht 1. De code staat er al; de leerlingen vullen op papier eerst de lege plekken in voordat ik klik.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:30 tot 0:35). Werkblad opdracht 1. Ik deel het blad uit terwijl slide 12 nog staat en laat opdracht 1a invullen. Deze slide toont de code, dus die komt pas daarna.
 Ik doe: "Een koelkast moet koud blijven, dus de regeling draait om. Bij een verwarming stond hier kleiner dan, bij een koelkast groter dan: koelen als het warmer is dan het doel." Ik schrijf DOEL en het teken op het bord.
 Wij doen: de klas zegt welke getallen er moeten staan (1 voor koelen aan, 0 voor uit) en waarom; bij aarzeling vraag ik: "Wanneer moet de koeling aan: als het warmer of kouder is dan 5?"
 Jij doet: bij CONTROLE 6 schrijft iedereen het antwoord op het wisbordje: meting 7,2. Goed: B (1, koelen aan): 7,2 is warmer dan 5. Daarna werkblad opdracht 1b: de tabel met vier metingen.
@@ -258,19 +258,21 @@ Heeft minder dan 80% controle 6 goed, dan doe ik opdracht 1b samen met de klas v
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 2a, 2b en 3a
-- Vwo: opdracht 2a tot en met 2c en 3a
-- De eerste twee minuten zonder hulp
-- Klaar? Opdracht 4 op de computer
+- Havo maakt 2a, 2b en 3a
+- Vwo maakt 2a, 2b, 2c, 3a
+- Werk eerst twee minuten zonder hulp
+- Vast? Lees een hint onderaan
+
+Thuis havo: 4. Vwo: 3b, 3c, 4, 5.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als moment 4 tot en met 6 goed gingen.
 Ik zeg de route: havo 2a, 2b en 3a; vwo 2a tot en met 2c en 3a. Vond je opdracht 1b lastig, dan begin je bij mij.
-De eerste twee minuten werkt iedereen zonder hulp. Daarna: eerst je buur, dan ik.
+De eerste twee minuten werkt iedereen zonder hulp. Daarna: eerst een hint onderaan het blad, dan je buur, dan ik.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik vraag "Hoe controleer je dat?" en "Wat is je volgende stap?".
-Opdracht 4 en 5 zijn huiswerk; vwo maakt thuis ook 3b en 3c. Wie klaar is en een computer heeft, begint in de les aan opdracht 4. De computer gaat pas aan als opdracht 2 en 3 af zijn.
+Thuis maakt havo opdracht 4, en vwo 3b, 3c, 4 en 5. Wie klaar is en een computer heeft, begint in de les aan opdracht 4. De computer gaat pas aan als opdracht 2 en 3 af zijn.
 -->
 
 ---
@@ -278,12 +280,12 @@ Opdracht 4 en 5 zijn huiswerk; vwo maakt thuis ook 3b en 3c. Wie klaar is en een
 # Wat neem je mee uit deze les?
 
 1. Een regelkring stuurt een proces. Welke drie andere onderdelen heeft de kring, en wat is de terugkoppeling?
-2. DOEL is 20. Wat geven regel(19.9) en regel(20.0)?
+2. DOEL is 18. Wat geven regel(18.0) en regel(17.5)?
 3. Waarom schommelt de temperatuur bij aan/uit regelen?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Antwoorden: 1 Sensor, regelaar en actuator, en de terugkoppeling: wat de actuator doet, meet de sensor weer (doel 1). 2 regel(19.9) is 1 (aan), regel(20.0) is 0 (uit) (doel 2). 3 De verwarming reageert traag: de regelaar zet hem uit bij 20, maar de kamer warmt nog door, en andersom (doel 3).
+Antwoorden: 1 Sensor, regelaar en actuator, en de terugkoppeling: wat de actuator doet, meet de sensor weer (doel 1). 2 regel(18.0) is 0 (uit), regel(17.5) is 1 (aan) (doel 2). 3 De verwarming reageert traag: de regelaar zet hem uit bij 20, maar de kamer warmt nog door, en andersom (doel 3).
 Ik sorteer de briefjes na de les op vraag 3.
 -->
 
@@ -293,7 +295,7 @@ layout: end
 
 # Hoe snel moet je reageren?
 
-Volgende les: op tijd reageren
+Volgende les: hoe snel moet een besturing reageren?
 
 <!--
 AFSLUITING (0:49). Vooruitblik op M2.3. In de nagebootste kamer was een minuut meten genoeg. Maar bij een slagboom of een robot is een seconde te laat. Hoe zorg je dat een programma op tijd reageert?

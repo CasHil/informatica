@@ -7,8 +7,11 @@
  *
  * Zet `clicks: 5` op de slide.
  */
-import { computed, inject, ref, type Ref } from 'vue'
+import { computed, inject, ref, type Ref, useId } from 'vue'
 import { useSlideContext } from '@slidev/client'
+
+const pijlSmalId = `kr-pijl-s-${useId()}`
+const pijlId = `kr-pijl-${useId()}`
 
 const { $clicks } = useSlideContext()
 const k = computed(() => $clicks.value ?? 0)
@@ -20,16 +23,16 @@ const smal = computed(() => stageB.value < 700)
   <div class="kr">
     <svg v-if="smal" viewBox="0 0 435 450" class="kr-svg">
       <defs>
-        <marker id="kr-pijl-s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+        <marker :id="pijlSmalId" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
           <path d="M0 0 L10 5 L0 10 z" fill="#1F1D52" />
         </marker>
       </defs>
       <g class="kr-pijl-lijn">
-        <line v-if="k >= 3" x1="105" y1="98" x2="105" y2="128" marker-end="url(#kr-pijl-s)" />
-        <line v-if="k >= 4" x1="202" y1="172" x2="233" y2="172" marker-end="url(#kr-pijl-s)" />
-        <line v-if="k >= 4" x1="330" y1="216" x2="330" y2="266" marker-end="url(#kr-pijl-s)" />
-        <line v-if="k >= 2" x1="233" y1="310" x2="202" y2="310" marker-end="url(#kr-pijl-s)" />
-        <line v-if="k >= 3" x1="105" y1="266" x2="105" y2="216" marker-end="url(#kr-pijl-s)" />
+        <line v-if="k >= 3" x1="105" y1="98" x2="105" y2="128" :marker-end="`url(#${pijlSmalId})`" />
+        <line v-if="k >= 4" x1="202" y1="172" x2="233" y2="172" :marker-end="`url(#${pijlSmalId})`" />
+        <line v-if="k >= 4" x1="330" y1="216" x2="330" y2="266" :marker-end="`url(#${pijlSmalId})`" />
+        <line v-if="k >= 2" x1="233" y1="310" x2="202" y2="310" :marker-end="`url(#${pijlSmalId})`" />
+        <line v-if="k >= 3" x1="105" y1="266" x2="105" y2="216" :marker-end="`url(#${pijlSmalId})`" />
       </g>
       <g v-if="k >= 3" class="kr-doel">
         <rect x="10" y="10" width="190" height="88" rx="8" />
@@ -60,16 +63,16 @@ const smal = computed(() => stageB.value < 700)
     </svg>
     <svg v-else viewBox="0 0 800 330" class="kr-svg">
       <defs>
-        <marker id="kr-pijl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+        <marker :id="pijlId" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
           <path d="M0 0 L10 5 L0 10 z" fill="#1F1D52" />
         </marker>
       </defs>
       <g class="kr-pijl-lijn">
-        <line v-if="k >= 3" x1="232" y1="64" x2="302" y2="64" marker-end="url(#kr-pijl)" />
-        <line v-if="k >= 4" x1="497" y1="64" x2="567" y2="64" marker-end="url(#kr-pijl)" />
-        <line v-if="k >= 4" x1="660" y1="110" x2="660" y2="168" marker-end="url(#kr-pijl)" />
-        <line v-if="k >= 2" x1="567" y1="226" x2="497" y2="226" marker-end="url(#kr-pijl)" />
-        <line v-if="k >= 3" x1="400" y1="170" x2="400" y2="112" marker-end="url(#kr-pijl)" />
+        <line v-if="k >= 3" x1="232" y1="64" x2="302" y2="64" :marker-end="`url(#${pijlId})`" />
+        <line v-if="k >= 4" x1="497" y1="64" x2="567" y2="64" :marker-end="`url(#${pijlId})`" />
+        <line v-if="k >= 4" x1="660" y1="110" x2="660" y2="168" :marker-end="`url(#${pijlId})`" />
+        <line v-if="k >= 2" x1="567" y1="226" x2="497" y2="226" :marker-end="`url(#${pijlId})`" />
+        <line v-if="k >= 3" x1="400" y1="170" x2="400" y2="112" :marker-end="`url(#${pijlId})`" />
       </g>
       <g v-if="k >= 1" class="kr-doos kr-proces">
         <rect x="570" y="172" width="180" height="108" rx="8" />
