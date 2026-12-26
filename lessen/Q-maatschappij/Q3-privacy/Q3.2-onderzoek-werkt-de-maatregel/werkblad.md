@@ -21,6 +21,8 @@ Naam: ............................................  Klas: ..............
 
 Verschil: ........ procentpunten (het verschil tussen de twee percentages, bijvoorbeeld 60% min 40% is 20 procentpunten).
 
+> **Zo lees je de schudtest.** Komt zo'n verschil bij schudden vaak voor, dan kan het toeval zijn. Komt het zelden voor (bijvoorbeeld 2 van de 100 keer), dan is het waarschijnlijk geen toeval. Ertussenin weet je het niet zeker.
+
 **c.** Na de schudtest: in ........ van de ........ keer was het verschil even groot of groter. Kan het verschil van de klas toeval zijn? Leg uit.
 
 ........................................................

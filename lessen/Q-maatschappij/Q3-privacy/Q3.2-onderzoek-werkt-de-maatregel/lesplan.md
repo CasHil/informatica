@@ -103,7 +103,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Wachtwoordmanager tegen gehackte accounts: welke meting past? | B (hoeveel accounts gehackt worden) | 1 | Slide 6: "Gaat dit getal over het doel?" |
-| 2 | 9 | Welk verschil is het minst waarschijnlijk toeval? | C (11 tegen 3 van 12) | 2 | Typ 9 en 6 in op slide 8 en schud 100 keer |
+| 2 | 9 | Welk verschil is het minst waarschijnlijk toeval? | C (11 tegen 3 van 12) | 2 | Zet op slide 8 beide groepen op 12, typ 9 en 6 en schud 100 keer |
 | 3 | 10 | Waarom trokken jullie een willekeurig kaartje? | A (zodat de groepen niet al verschillen) | 1 en 2 | "Als alle sportieve leerlingen A hadden gekozen, wat weet je dan?" |
 | 4 | 14 | Camera: eerst 6 gestolen fietsen, daarna 2. Welke conclusie is te sterk? | D (de camera voorkomt diefstal) | 3 | Slide 13: "Welk woord is groter dan het bewijs?" |
 | 5 | 15 | Waarmee vergelijk je bij de tweede stap? | Een groep zonder, of dezelfde school ervoor | 1 | Maak opdracht 2c klassikaal |
@@ -142,11 +142,11 @@ Wie bij moment 2 of 5 fout had, maakt eerst met jou opdracht 2c. Vraag bij het r
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. De school wil dat leerlingen minder wachtwoorden delen en geeft er een les over. Noem het doel, de meting en de vergelijking. (doel 1)
-2. Bij kaartje A deelden 9 van de 12, bij kaartje B 6 van de 12. Wat kun je zeggen? (doel 2; 25 procentpunten, maar bij 12 tegen 12 komt dat bij toeval in ongeveer 4 van de 10 keer voor: dit bewijst nog niets)
+2. Bij kaartje A deelden 9 van de 12, bij kaartje B 6 van de 12. Bij schudden kwam zo'n verschil 40 van de 100 keer voor. Wat kun je zeggen? (doel 2; dit bewijst niet dat de standaard iets uitmaakt; je hebt meer kaartjes nodig)
 3. Schrijf één zin die zegt wat een uitkomst niet bewijst. (doel 3)
 4. Wat snap je nog niet?
 
-Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "bewijst niets, meer kaartjes nodig" … %, "A deelt meer, dus het werkt" … %. Vraag 3 met een echte grens … %. Heeft minder dan 80% vraag 2 goed, stel dan bij het eerste voorbeeld in Q4.1 de vraag "Bewijst dit iets?"
+Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "kan toeval zijn, meer kaartjes nodig" … %, "A deelt meer, dus het werkt" … %. Vraag 3 met een echte grens … %. Heeft minder dan 80% vraag 2 goed, stel dan bij het eerste voorbeeld in Q4.1 de vraag "Bewijst dit iets?"
 
 **Slide 18.** Vooruitblik op Q4.1: hoe verandert techniek wat mensen maken?
 
@@ -174,7 +174,7 @@ Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "bewijst niets
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; print het blad met de kaartjes apart en deel het werkblad pas na het ophalen van de kaartjes uit).
-- De kaartjes A en B, uitgeknipt, half A en half B, in een bakje.
+- De kaartjes A en B, uitgeknipt, half A en half B, in een bakje. Voor 30 leerlingen print je het laatste blad 15 keer; knip elk blad in A en B.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 4 en 8 zijn de schudtest: bedien hem in het venster dat de klas ziet. Typ op slide 4 de getallen van de klas in (de voorbeeldgetallen zijn 12 van 14 tegen 5 van 14); ze blijven staan als je tussen slide 4 en 8 wisselt.
 - Thuis een computer met Python 3.11 of nieuwer voor opdracht 6.  Geef het programma van opdracht 6 als .py-bestand mee.
@@ -182,4 +182,4 @@ Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "bewijst niets
   - standaardinstellingen sturen gedrag: Eric Johnson en Daniel Goldstein, "Do Defaults Save Lives?", Science 302 (2003), over toestemming voor orgaandonatie in landen met opt-in en opt-out. (Science 302(5649), pp. 1338–1339; bron: Johnson en Goldstein, 2003, https://doi.org/10.1126/science.1091721, geraadpleegd 2026-12-07);
   - AVG artikel 25 lid 2 (gegevensbescherming door standaardinstellingen), artikel 33 (melding van een datalek aan de toezichthouder binnen 72 uur): Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018 (bron: Verordening (EU) 2016/679, https://eur-lex.europa.eu/eli/reg/2016/679/oj, art. 25 lid 2, 33 en 99 lid 2, geraadpleegd 2026-12-07);
   - de meldplicht datalekken gold in Nederland al sinds 1 januari 2016 (Wet bescherming persoonsgegevens) en het aantal meldingen bij de Autoriteit Persoonsgegevens steeg daarna sterk (bron: Autoriteit Persoonsgegevens, Rapportages datalekken, https://autoriteitpersoonsgegevens.nl/over-de-ap/wie-zijn-wij/rapportages-datalekken, en Staatsblad 2015, 230 en 281, geraadpleegd 2026-12-07); de cijfers per jaar staan op autoriteitpersoonsgegevens.nl;
-  - de schudtest is een permutatietest; de getallen bij de controles (ongeveer 40% bij 9 tegen 6 van 12, ongeveer 0,2% bij 11 tegen 3 van 12, ongeveer 2% bij 12 tegen 5 van 14) zijn met python3 berekend (20.000 keer schudden, vaste reeks).
+  - de schudtest is een permutatietest; de getallen bij de controles (ongeveer 40% bij 9 tegen 6 van 12, ongeveer 0,3% bij 11 tegen 3 van 12, ongeveer 2% bij 12 tegen 5 van 14) zijn met python3 berekend (20.000 keer schudden, vaste reeks).

@@ -137,6 +137,8 @@ Vervolgvraag: "Waarmee zou je vergelijken?" (mensen zonder de app, of dezelfde m
 
 <Schudden fase="schud" />
 
+<div class="les-bijschrift">Vaak zo'n verschil? Dan kan het toeval zijn. Zelden? Dan waarschijnlijk niet.</div>
+
 <!--
 UITLEG stap 2 en VOORDOEN (0:18 tot 0:23). Bedien deze slide in het venster dat de klas ziet. Nieuw idee: toeval testen door te schudden.
 Ik denk hardop: "Stel dat de letter helemaal niets uitmaakt. Dan zijn die [aantal D samen] D's gewoon mensen die D schreven, ongeacht hun kaartje. Ik schud alle kaartjes opnieuw en verdeel ze willekeurig over A en B. Hoe groot is het verschil dan?"
@@ -161,9 +163,9 @@ Elke groep heeft 12 kaartjes. Schrijf de letter op je wisbordje.
 
 <!--
 CONTROLE 2 (0:23 tot 0:25), doel 2. Alle bordjes gaan tegelijk omhoog.
-Goed is C: 11 tegen 3 is een verschil van 67 procentpunten; bij schudden komt zo'n verschil in ongeveer 0,2% van de keren voor (python3). Het verschil bij B (25 procentpunten) komt bij 12 tegen 12 in ongeveer 40% van de schudbeurten voor, dus dat kan heel goed toeval zijn. A en D zijn nog kleiner.
+Goed is C: 11 tegen 3 is een verschil van 67 procentpunten; bij schudden komt zo'n verschil in ongeveer 0,3% van de keren voor (python3). Het verschil bij B (25 procentpunten) komt bij 12 tegen 12 in ongeveer 40% van de schudbeurten voor, dus dat kan heel goed toeval zijn. A en D zijn nog kleiner.
 Wie A, B of D kiest, kijkt naar "er is een verschil" in plaats van naar hoe groot het is vergeleken met wat toeval doet. Ik vraag: "Welk verschil is het grootst? Zou je het ook zien als niets uitmaakt?"
-Heeft minder dan 80% het goed, dan typ ik op de schud-slide de getallen 9 en 6 in, schud ik 100 keer en tel ik de gele balken.
+Heeft minder dan 80% het goed, dan zet ik op de schud-slide beide groepen op 12, typ ik 9 en 6, schud ik 100 keer en tel ik de gele balken.
 -->
 
 ---
@@ -342,13 +344,13 @@ Ik loop eerst langs wie bij controle 2 of 4 twijfelde en vraag "Wat is je volgen
 # Wat neem je mee uit deze les?
 
 1. Een les tegen wachtwoorden delen: doel, meting, vergelijking?
-2. A: 9 van 12 delen. B: 6 van 12. Wat zeg je?
+2. A: 9 van 12, B: 6 van 12. Bij schudden: 40 van de 100 keer. Wat zeg je?
 3. Eén zin: wat bewijst een uitkomst niet?
 4. Wat snap je nog niet?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen: 1 "De school wil dat leerlingen minder wachtwoorden delen en geeft een les over wachtwoorden. Noem het doel, de meting en de vergelijking." 2 "Bij kaartje A deelden 9 van 12, bij kaartje B 6 van 12. Wat kun je zeggen?" 3 "Schrijf één zin die zegt wat een uitkomst niet bewijst." 4 "Wat snap je nog niet?"
-Antwoorden: 1 doel: minder wachtwoorden gedeeld; meting: hoeveel leerlingen zeggen dat ze het deden (of aantal gemelde gevallen); vergelijking: klassen zonder de les, of dezelfde klas ervoor. 2 het verschil is 25 procentpunten; bij 12 tegen 12 komt dat bij toeval vaak voor (ongeveer 40%); dus: dit bewijst niets, je hebt meer kaartjes nodig. 3 elke zin met een echte grens: toeval, te weinig leerlingen, een andere oorzaak, meet iets naast het doel. Vraag 4: wat ze nog niet snappen.
+EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Volledige vragen: 1 "De school wil dat leerlingen minder wachtwoorden delen en geeft een les over wachtwoorden. Noem het doel, de meting en de vergelijking." 2 "Bij kaartje A deelden 9 van 12, bij kaartje B 6 van 12. Bij schudden kwam zo'n verschil 40 van de 100 keer voor. Wat kun je zeggen?" 3 "Schrijf één zin die zegt wat een uitkomst niet bewijst." 4 "Wat snap je nog niet?"
+Antwoorden: 1 doel: minder wachtwoorden gedeeld; meting: hoeveel leerlingen zeggen dat ze het deden (of aantal gemelde gevallen); vergelijking: klassen zonder de les, of dezelfde klas ervoor. 2 het verschil is 25 procentpunten; bij 12 tegen 12 komt dat bij toeval vaak voor (ongeveer 40%); dus: dit bewijst niet dat de standaard iets uitmaakt; je hebt meer kaartjes nodig. 3 elke zin met een echte grens: toeval, te weinig leerlingen, een andere oorzaak, meet iets naast het doel. Vraag 4: wat ze nog niet snappen.
 Ik sorteer de briefjes na de les op vraag 2 en noteer per antwoord het percentage. Dat is het lastigste idee.
 -->
 

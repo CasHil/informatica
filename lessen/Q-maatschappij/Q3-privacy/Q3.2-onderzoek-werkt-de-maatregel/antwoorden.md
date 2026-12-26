@@ -95,7 +95,7 @@ Uitkomsten (python3): `["jaar", "geslacht"]` geeft 3; `["jaar", "postcode"]` gee
 ## Het exit-ticket
 
 1. (T2) Doel 1. Doel: minder wachtwoorden gedeeld; meting: hoeveel leerlingen zeggen dat ze een wachtwoord deelden (of het aantal gemelde gevallen); vergelijking: klassen zonder de les, of dezelfde klas ervoor. Elke meting die over het doel gaat en een vergelijking met iets is goed. Veelgemaakte fouten: een meting over tevredenheid met de les; geen vergelijking ("kijken of het lukt").
-2. (I) Doel 2. Het verschil is 25 procentpunten. Bij 12 tegen 12 komt zo'n verschil bij toeval in ongeveer 40% van de beurten voor. Dit bewijst niets, je hebt meer kaartjes nodig. Veelgemaakte fouten: "A deelt meer, dus de standaard werkt"; het verschil in procent in plaats van procentpunten.
+2. (I) Doel 2. Het verschil is 25 procentpunten. Bij 12 tegen 12 komt zo'n verschil bij toeval in ongeveer 40% van de beurten voor. Dit bewijst niet dat de standaard iets uitmaakt; je hebt meer kaartjes nodig. Veelgemaakte fouten: "A deelt meer, dus de standaard werkt"; het verschil in procent in plaats van procentpunten.
 3. (T1) Doel 3. Elke zin met een echte grens: toeval, te weinig leerlingen, een andere oorzaak, het meet iets naast het doel. Veelgemaakte fouten: "het bewijst niet dat het werkt" zonder reden; "het is niet zeker".
 4. Geen label: wat de leerling nog niet snapt; noteer en neem mee.
 
@@ -115,7 +115,7 @@ def schud(na, ja_a, nb, ja_b, keer=20000):
             even += 1
     return even / keer
 print(schud(12, 9, 12, 6))      # 0.40 (ongeveer 4 van 10)
-print(schud(12, 11, 12, 3))     # 0.002
+print(schud(12, 11, 12, 3))     # 0.003
 print(schud(14, 12, 14, 5))     # 0.02
 print(schud(120, 90, 120, 60))  # 0.0001
 ```
