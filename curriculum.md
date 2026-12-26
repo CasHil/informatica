@@ -134,8 +134,8 @@ Taal: Python.
 | --- | --- | --- | --- |
 | C1.1 | [Gegevens en informatie: wat is het verschil?](lessen/C-informatie/C1-doelstellingen/C1.1-gegevens-informatie-en-doelen/lesplan.md) | C1 | hv |
 | C2.1 | [Gegevens herkennen in een situatie](lessen/C-informatie/C2-identificeren/C2.1-welke-gegevens-zitten-erin/lesplan.md) | C2, A6 | hv |
-| C3.1 | [Dezelfde gegevens, andere vorm](lessen/C-informatie/C3-representeren/C3.1-dezelfde-gegevens-andere-vorm/lesplan.md) | C3 | hv |
-| C3.2 | [Representaties vergelijken](lessen/C-informatie/C3-representeren/C3.2-representaties-vergelijken/lesplan.md) | C3, B2 | hv |
+| C3.1 | [Dezelfde gegevens op verschillende manieren opschrijven](lessen/C-informatie/C3-representeren/C3.1-dezelfde-gegevens-andere-vorm/lesplan.md) | C3 | hv |
+| C3.2 | [De beste vorm voor je gegevens kiezen](lessen/C-informatie/C3-representeren/C3.2-representaties-vergelijken/lesplan.md) | C3, B2 | hv |
 | C4.1 | [Binaire getallen: tellen met alleen 0 en 1](lessen/C-informatie/C4-standaardrepresentaties/C4.1-tellen-met-twee-cijfers/lesplan.md) | C4 | hv |
 | C4.2 | [Hexadecimale getallen en omrekenen](lessen/C-informatie/C4-standaardrepresentaties/C4.2-hexadecimaal-en-omrekenen/lesplan.md) | C4 | hv |
 | C4.3 | [Negatieve getallen en kommagetallen in de computer](lessen/C-informatie/C4-standaardrepresentaties/C4.3-negatieve-getallen-en-kommagetallen/lesplan.md) | C4 | hv |

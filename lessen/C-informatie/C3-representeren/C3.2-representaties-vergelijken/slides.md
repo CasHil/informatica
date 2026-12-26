@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "C3.2 Representaties vergelijken"
+title: "C3.2 De beste vorm voor je gegevens kiezen"
 info: Informatica havo/vwo, domein C Informatie, subdomein C3 Representeren (B2 datastructuren).
 layout: cover
 ---
 
-# Welke vorm kies je?
+# De beste vorm voor je gegevens kiezen
 
-Representaties vergelijken
+Welke vorm kies je?
 
 <!--
-Les C3.2. Vorige les: C3.1 Dezelfde gegevens, andere vorm. Volgende les: C4.1 Tellen met twee cijfers.
+Les C3.2. Vorige les: C3.1 Dezelfde gegevens op verschillende manieren opschrijven. Volgende les: C4.1 Binaire getallen: tellen met alleen 0 en 1.
 Klaarleggen: wisbordjes en stiften, werkblad C3.2 (één per leerling), exit-tickets.
 Een computer is niet nodig. Op de slides staan twee programma's die ik stap voor stap laat zien.
 -->
@@ -21,9 +21,9 @@ Een computer is niet nodig. Op de slides staan twee programma's die ik stap voor
 clicks: 1
 ---
 
-# Een dictionary van naam naar cijfer. Wat bewaart hij niet?
+# Wat bewaart deze dictionary niet?
 
-Uit C3.1. Schrijf de letter op je wisbordje.
+Leerlingen hebben een naam, klas en cijfer. De dictionary gaat van naam naar cijfer.
 
 <Keuze :opties="['De naam', 'Het cijfer', 'De klas', 'Het aantal leerlingen']" :goed="2" />
 
@@ -85,6 +85,7 @@ ONTDEKKEN (0:06 tot 0:08). Eén klik per regel. Bij klik 4 laat ik de klas het h
 De 7.5 is weg. Een sleutel kan maar één keer voorkomen. Dat kende de klas uit D1.16 als "een naam, een laatje", maar niet de gevolgen.
 Vraag: "Wat zou je kunnen doen zodat beide Sams blijven?" Laat twee of drie ideeën horen, niet beoordelen. Het antwoord komt bij stap 1.
 De klas let op wat er met de eerste Sam gebeurt. Een leerling verklaart: het laatje Sam bestond al.
+Voor ik naar slide 5 ga: "Je zoekt de laatste van 4 leerlingen. Hoeveel kaarten bekijkt een lus, en hoeveel een dictionary?"
 -->
 
 ---
@@ -97,8 +98,8 @@ clicks: 3
 
 <!--
 ONTDEKKEN (0:08 tot 0:12). Eerst voorspellen. Voor ik klik, zeg ik de situatie: "Je zoekt de laatste leerling. Een lus loopt langs alle kaarten, een dictionary zoekt op sleutel. Hoeveel kaarten bekijkt elk?"
-Tweetallen schrijven twee getallen voor een groepje van 4. Klik 0 laat het zien: 4 en 1.
-Dan voorspellen ze voor de school (1000). Klik 1. Daarna de stad (100 000) en het land (1 000 000), klik 2 en 3.
+Klik 0 toont het groepje van 4 al: 4 en 1. Ik leg daarmee de balken uit.
+Dan voorspellen de tweetallen twee getallen voor de school (1000). Klik 1. Daarna de stad (100 000) en het land (1 000 000), klik 2 en 3.
 Vraag: "Wat valt je op?" De lus groeit mee met het aantal kaarten. De dictionary blijft op 1.
 De klas let op welke balk meegroeit. Een leerling verklaart: de lus groeit mee, de dictionary niet.
 Zeg niets over hoe de dictionary dat doet: dat valt buiten de les. Alleen: wat je merkt.
@@ -124,9 +125,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Kiezen: een sleutel die nooit dubbel is
-- Voorspellen: hoeveel kaarten een lus bekijkt
-- Onderbouwen: een vormkeuze met een reden
+- Een sleutel kiezen die nooit dubbel is
+- Voorspellen hoeveel kaarten een lus bekijkt
+- Een vorm kiezen en uitleggen waarom
 
 </Stagger>
 
@@ -147,6 +148,8 @@ clicks: 1
 leerlingen = {"101": "Sam", "102": "Noor", "103": "Sam"}
 print(len(leerlingen))
 ```
+
+<p>Wat print dit? Schrijf een getal op.</p>
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -181,7 +184,7 @@ Minder dan 80% goed: de vraag "is hij voor elk ding anders?" nog twee keer, met 
 clicks: 4
 ---
 
-# Wat kost zoeken in elke vorm?
+# Voorspel per regel: hoeveel kaarten of laatjes?
 
 <Voorspel :breed="330" :rijen="[
   { code: 'lus, 10 kaarten', uit: '10', bij: 'tot de laatste kaart' },
@@ -214,7 +217,8 @@ Hoeveel kaarten bekijkt de lus?
 <!--
 CONTROLE 3 (0:25 tot 0:27). Wisbordjes, tegelijk omhoog. Doel 2.
 Goed: C. De lus loopt langs alle kaarten tot en met de laatste.
-Wie A kiest, denkt aan de dictionary. Wie B kiest, neemt het gemiddelde (de helft). Het ergste geval is de laatste kaart. Wie D kiest, telt dubbel.
+Wie A kiest, denkt aan de dictionary. Wie B kiest, neemt het gemiddelde (de helft). We zoeken de laatste kaart, dus geen gemiddelde. Wie D kiest, telt dubbel.
+Vervolgvraag: "En als de naam er niet in staat?" Ook 2000: pas na de laatste kaart weet de lus dat.
 Minder dan 80% goed: slide 5, de klik op "een school", en de vraag: "Hoeveel kaarten bekijkt de lus daar?"
 -->
 
@@ -225,7 +229,7 @@ clicks: 3
 # Drie vragen kiezen de vorm
 
 <table>
-<thead><tr><th>De vraag</th><th>Lijst van dictionaries</th><th>Dictionary</th></tr></thead>
+<thead><tr><th>De vraag</th><th>Lijst van dictionaries</th><th>Eén dictionary voor allemaal</th></tr></thead>
 <tbody>
 <tr v-click><td>Meerdere gegevens per ding?</td><td>zoveel je wilt</td><td>één waarde per sleutel</td></tr>
 <tr v-click><td>Zoeken op een sleutel?</td><td>lus langs alle kaarten</td><td>direct</td></tr>
@@ -235,6 +239,7 @@ clicks: 3
 
 <!--
 UITLEG stap 3 en voordoen (0:27 tot 0:30). Eén klik per vraag. Eén nieuw idee: drie vragen stellen voordat je een vorm kiest.
+Zeg: "Een kaart is ook een dictionary. Hier bedoel ik één dictionary voor alle leerlingen samen, zoals van naam naar cijfer."
 Hardop met een voorbeeld, een webshop die de prijs bij een productcode opzoekt, duizenden keren per seconde: "Vraag 1: heb ik meer gegevens per ding nodig? Alleen de prijs. Een dictionary kan dat. Vraag 2: zoek ik op een sleutel? Ja, steeds, en snel. Dictionary. Vraag 3: is de productcode voor elk ding anders? Ja. Dan gaat het goed. Mijn keuze: dictionary."
 Dan het tegenvoorbeeld: "Een cijferlijst met naam, klas en cijfer, waarvan ik alle kaarten doorloop. Vraag 1: drie gegevens per ding. Een lijst van dictionaries."
 Niet in de tabel: een gewone lijst (die komt in opdracht 2a), tekstbestanden en twee lijsten (die komen in deze les niet terug).
@@ -246,7 +251,7 @@ clicks: 1
 
 # Een webshop zoekt de prijs bij een productcode
 
-Duizenden keer per seconde. Welke vorm?
+Dat gebeurt duizenden keren per seconde. Welke vorm?
 
 <Keuze :opties="['Een tekstbestand', 'Een dictionary met de productcode als sleutel', 'Een lijst van dictionaries', 'Twee lijsten']" :goed="1" />
 
@@ -268,6 +273,8 @@ a. Een afspeellijst. De volgorde telt.
 b. Een telefoonboek. Zoek het nummer bij een naam.  
 c. Een cijferlijst met naam, klas en cijfer.
 
+<p>Kies bij c zelf een vorm en schrijf hem op.</p>
+
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
 a lijst, b dictionary, c lijst van dictionaries
@@ -277,6 +284,7 @@ a lijst, b dictionary, c lijst van dictionaries
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:37). Werkblad opdracht 2: bij elke situatie de vorm en een reden uit de drie vragen.
 Ik doe a voor: "Vraag 1: één gegeven per ding, een titel. Een volgorde: een lijst. Dubbele nummers? Mogen. Een dictionary kan dat niet, want twee dezelfde titels overschrijven elkaar."
+Zeg: "De volgorde telt, en dat mag je ook als reden opschrijven."
 Wij doen b: de klas zegt de drie vragen mee. Dictionary, want opzoeken op naam.
 Jij doet c alleen. Wisbordje: één vorm, tegelijk omhoog. Klik. Goed: lijst van dictionaries (drie gegevens per ding, en alle kaarten doorlopen).
 Wie dictionary schrijft, ziet de drie gegevens niet: er is maar één waarde per sleutel. Minder dan 80% goed: opdracht 2c samen, dan pas zelfstandig.
@@ -286,26 +294,28 @@ Wie dictionary schrijft, ziet de drie gegevens niet: er is maar één waarde per
 
 # Nu jij: werk alleen verder
 
-- Havo: 3 en 4. Vwo: 3 en 5.
-- Alleen, de eerste twee minuten zonder hulp
-- Hulp: eerst je buur, dan ik
-- Klaar? Opdracht 6. De rest is huiswerk
+- Havo: 3a tot en met 3c, 4a tot en met 4c
+- Vwo: 3c, 5a tot en met 5c
+- Eerst 2 minuten alleen
+- Klaar? Opdracht 6
+
+Thuis havo: 1, 3d, 4d en 4e. Thuis vwo: 3d, 4 en 5d.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de instructie hardop: wat, hoe, hoe lang (de timer), hulp, en wat je doet als je klaar bent. De eerste twee minuten werkt iedereen zonder hulp.
-Tijdsindeling: opdracht 3 ongeveer 4 minuten, opdracht 4 ongeveer 5 minuten, opdracht 5a tot en met c ongeveer 7 minuten. Alles op papier. Wat niet af is: huiswerk.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Tijdsindeling: havo doet 3a tot en met c (4 minuten) en 4a tot en met c (5 minuten). Vwo doet 3c (2 minuten) en 5a tot en met c (7 minuten). Alles op papier. Wat niet af is, is ook huiswerk.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wie een controlevraag fout had, doet eerst de havo-route.
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf je antwoorden op een briefje
 
 1. Waarom kies je het leerlingnummer en niet de voornaam als sleutel?
-2. Een lijst heeft 5000 kaarten. Hoeveel bekijkt de lus voor de laatste?
+2. Je zoekt de laatste van 5000 kaarten. Hoeveel kaarten bekijkt de lus?
 3. Kies een vorm voor een agenda met titel, datum en plaats, en geef één reden.
 
 <!--
@@ -321,7 +331,7 @@ layout: end
 
 # Hoe slaat de computer dit op?
 
-Volgende les: tellen met twee cijfers
+Volgende les: getallen met alleen 0 en 1
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik: vandaag ging het over de vorm in Python. Onder die vormen slaat de computer alles op als bits. Daar gaat C4 over.

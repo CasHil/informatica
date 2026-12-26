@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "dictionary-en-dubbele-sleutels",
     "titel": "Dictionary en dubbele sleutels",
-    "intro": "Een dictionary bestaat uit laatjes, elk met een sleutel en een waarde. Wat gebeurt er als je twee keer dezelfde sleutel gebruikt? Klik op **Volgende**: elke klik voert één regel uit.",
+    "intro": "Wat gebeurt er als een sleutel twee keer voorkomt? Je ziet een programma met een dictionary. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Sleutel en waarde",
@@ -35,7 +35,7 @@
     "component": "StappenTellen",
     "slug": "zoeken-in-lijst-of-dictionary",
     "titel": "Zoeken in een lijst of dictionary",
-    "intro": "Je zoekt de laatste leerling van een groep. Een lus loopt de kaarten een voor een langs, een dictionary pakt direct het laatje met de sleutel. De balken tonen hoeveel kaarten elk bekijkt. Klik op **Volgende** voor een grotere groep.",
+    "intro": "Hoeveel kaarten bekijkt de computer om iemand te vinden? De balken vergelijken een lus met een dictionary. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Lus langs de kaarten",

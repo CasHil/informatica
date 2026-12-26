@@ -3,7 +3,7 @@
     "component": "VormenKaart",
     "slug": "gegevens-in-verschillende-vormen",
     "titel": "Gegevens in verschillende vormen",
-    "intro": "Vier leerlingen met hun klas en cijfer, in vier vormen. Elke vorm heet een representatie. Klik op **Volgende**: in alle vormen licht hetzelfde gegeven op, en een vorm die het niet bewaart, krijgt een label.",
+    "intro": "Bewaart elke vorm dezelfde gegevens? Je ziet vier leerlingen in vier vormen. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Lijst",
@@ -30,11 +30,11 @@
     ],
     "opdrachten": [
       {
-        "vraag": "Klik één keer op **Volgende**: de klassen lichten op. Welke vormen hebben geen klassen?",
+        "vraag": "Klik op **Start**: de klassen lichten op. Welke vormen hebben geen klassen?",
         "antwoord": "In de eerste twee vormen, de twee lijsten en de dictionary. Daar staat **klas: niet bewaard**. Alleen de lijst van dictionaries en het tekstbestand hebben de klassen bewaard."
       },
       {
-        "vraag": "Klik nog een keer: alles van Noor licht op. Welke vormen weten het meest over haar?",
+        "vraag": "Klik op **Volgende**: alles van Noor licht op. Welke vormen weten het meest over haar?",
         "antwoord": "De lijst van dictionaries en het tekstbestand: naam Noor, klas 4A en cijfer 6.0. De twee lijsten en de dictionary kennen alleen haar naam en cijfer."
       },
       {
@@ -42,7 +42,7 @@
         "antwoord": "Alleen in de lijst van dictionaries en het tekstbestand (Noor en Yara). In de andere twee vormen staat de klas niet, dus het antwoord staat er niet in."
       },
       {
-        "vraag": "Klik nog een keer: de cijfers lichten op. Wat valt op?",
+        "vraag": "Klik nog een keer op **Volgende**: de cijfers lichten op. Wat valt op?",
         "antwoord": "Alle vier de vormen bewaren de cijfers: er is geen label. Welke vorm je kiest, hangt dus af van wat je later wilt weten."
       }
     ],
@@ -53,7 +53,7 @@
     "dia": 11,
     "slug": "een-lijst-omzetten-in-een-dictionary",
     "titel": "Een lijst omzetten in een dictionary",
-    "intro": "De lijst `leerlingen` heeft twee kaarten, met elk een naam, een klas en een cijfer. Het programma maakt er een dictionary van met alleen naam en cijfer. Klik op **Volgende**: elke klik voert één regel uit.",
+    "intro": "Wat komt er in de dictionary terecht? Het programma leest twee kaarten met naam, klas en cijfer. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Dictionary",
