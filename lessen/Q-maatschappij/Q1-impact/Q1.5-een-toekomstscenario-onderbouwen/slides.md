@@ -7,9 +7,9 @@ info: Informatica vwo, keuzethema Q Maatschappelijke en individuele invloed van 
 layout: cover
 ---
 
-# Meer dan één toekomst
+# Een toekomstscenario onderbouwen
 
-Een scenario onderbouwen
+Wat gebeurt er in 2036?
 
 <!--
 Les Q1.5, alleen vwo. Vorige les: Q1.4 (voorspellen, wat doet deze techniek over tien jaar?). Volgende les: Q2.1.
@@ -41,11 +41,11 @@ layout: statement
 
 # Zes jaar gegevens. Wat zie jij in 2036?
 
-Een leerhulp-app. Hoeveel van de 1000 scholen gebruiken hem?
+Zoveel van de 1000 scholen gebruikten een leerhulp-app, van 2021 tot en met 2026: 6, 12, 25, 48, 90, 160.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Voorbeeldcijfers: aantal scholen (van 1000 in de regio) dat de app gebruikt, 2021 tot en met 2026: 6, 12, 25, 48, 90, 160.
-Ik zet ze op het bord. Iedereen krijgt een blaadje en schrijft eerst een getal voor 2036 (een gok). Daarna tekent iedereen een lijn vanaf 2026. Dat duurt twee minuten en ze werken alleen. Ik zeg nog niets over methoden.
+De cijfers staan op de slide. Iedereen krijgt een blaadje en schrijft eerst een getal voor 2036 (een gok). Daarna tekent iedereen een lijn vanaf 2026. Dat duurt twee minuten en ze werken alleen. Ik zeg nog niets over methoden.
 Ik loop rond en kijk: zijn er lijnen die rechtdoor gaan, omhoog buigen of vlak worden?
 -->
 
@@ -76,6 +76,7 @@ Wie een lijn trekt, kiest een aanname.
 
 <!--
 ONTDEKKEN (0:11 tot 0:12). De ontdekking in één zin. Ik vraag: "Welke aanname maak je als je alleen één lijn tekent?" De meeste leerlingen hebben er onbewust één gekozen.
+Daarna mondeling: ""Elk jaar komen er 70 scholen bij." Is dat een aanname of een gegeven?" (een aanname, het staat niet in de cijfers)
 Brug: "Als je de toekomst niet weet, teken je geen lijn maar een paar werelden. Dat noemen we scenario's."
 -->
 
@@ -87,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: de aanname achter elke lijn
-- Kiezen: twee onzekerheden voor vier scenario's
-- Onderbouwen: de kans op het hele verhaal
+- Uitleggen welke aanname achter een lijn zit
+- Vier werelden maken uit twee onzekerheden
+- Uitrekenen hoe waarschijnlijk een verhaal is
 
 </Stagger>
 
@@ -133,6 +134,7 @@ Schrijf de letter op je wisbordje.
 CONTROLE 1 (0:19 tot 0:20), doel 2. Alle bordjes gaan tegelijk omhoog.
 Goed: C. Een goede onzekerheid is onzeker én van grote invloed.
 Wie A kiest, noemt iets wat vrijwel zeker is (bijna iedereen heeft er een), dus niet onzeker. Wie B kiest, noemt iets onzekers zonder invloed. Wie D kiest, noemt iets onzekers dat geen invloed heeft op de techniek.
+Daarna mondeling, ja of nee: ""Het gebruik groeit." Is dat een goede onzekerheid?" (nee) En: ""Tutor voor wie betaalt." Is dat een voorspelling?" (nee, een scenario)
 Heeft minder dan 80% het goed, dan zet ik vier kandidaten in een tabel op het bord (onzeker ja of nee, invloed groot of klein) en vult de klas de vakjes in.
 -->
 
@@ -202,6 +204,7 @@ Schrijf de letter op je wisbordje.
 CONTROLE 3 (0:28 tot 0:29), doel 3. Alle bordjes gaan tegelijk omhoog.
 Goed: D. Het verschil tussen de twee scenario's is wie betaalt; het signaal moet dat meten, met moment (2030).
 Wie A kiest, kiest iets wat in beide scenario's gebeurt. Wie B kiest, kiest een mening zonder getal of moment. Wie C kiest, kiest iets wat voor beide hetzelfde is.
+Daarna mondeling: "Het aantal downloads in 2030. Is dat een scheidend signaal?" (nee, het komt in beide voor)
 Heeft minder dan 80% het goed, dan vraag ik: "Wat is het verschil tussen de twee scenario's?" Het signaal volgt daar dan uit.
 -->
 
@@ -252,28 +255,26 @@ Heeft minder dan 80% het goed, dan doe ik werkblad opdracht 3a samen met de klas
 # Werk nu zelf verder op het werkblad
 
 - Opdracht 2a of 2b, dan opdracht 3
-- Uitdaging: 2b en ook 3c
+- Uitdaging: kies 2b
 - De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Eerst een hint, je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Dan maak je opdracht 4. Ik kijk mee.
-
-</div>
+Klaar? Maak 4, dan 6. Thuis: 1 en 3c. Uitdaging ook 4 en 5.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 2 tot en met 4 goed gingen. Gingen ze niet goed, dan doe ik eerst opdracht 3a klassikaal en kort ik het zelfstandig werken in tot 8 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4). Wie bij controle 2 tot en met 4 onder de 80% zat, werkt eerst met mij aan opdracht 3a.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, daarna opdracht 6). Wie bij controle 2 tot en met 4 onder de 80% zat, werkt eerst met mij aan opdracht 3a.
 Ik loop rond en begin bij wie bij controle 2 of 4 twijfelde. Ik vraag naar de aanpak: "Hoe controleer je dat?"
-Alles gaat op papier. Opdracht 5 (Python) is huiswerk voor de verdieping.
+Alles gaat op papier. Huiswerk is opdracht 1 en 3c; de uitdagingsroute maakt ook 4 en 5 (Python).
 -->
 
 ---
 
 # Wat neem je mee uit deze les?
+
+Schrijf op je briefje, met je naam.
 
 1. Waarom geeft één lijn te weinig informatie?
 2. Wat maakt een onzekerheid geschikt voor een scenario?

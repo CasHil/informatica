@@ -117,22 +117,23 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 15, 11 minuten.** Begin pas als moment 2 tot en met 4 goed gingen; doe anders eerst opdracht 3a klassikaal en maak het zelfstandig werken 8 minuten. Zeg: "Werk alleen. Maak opdracht 2a of, als je een uitdaging wilt, 2b. Daarna opdracht 3; wie 2b koos, maakt ook 3c. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Opdracht 4."
+**Slide 15, 11 minuten.** Begin pas als moment 2 tot en met 4 goed gingen; doe anders eerst opdracht 3a klassikaal en maak het zelfstandig werken 8 minuten. Zeg: "Werk alleen. Maak opdracht 2a of, als je een uitdaging wilt, 2b. Daarna opdracht 3a en b. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 4, dan 6."
 
 | Opdracht | Inhoud | Basis | Uitdaging | Tijd |
 | --- | --- | --- | --- | --- |
 | 1 | Drie lijnen in 2031 uitrekenen en de aanname noemen | huiswerk | huiswerk | 5 minuten |
 | 2 | Bezorgrobot: vier werelden (2a met gegeven onzekerheden, 2b zelf kiezen) | 2a in de les | 2b in de les | 6 minuten |
 | 3a en b | De kans op het verhaal en de zwakste schakel | in de les | in de les | 5 minuten |
-| 3c | Een scheidend signaal | huiswerk | in de les | 3 minuten |
+| 3c | Een scheidend signaal | huiswerk | huiswerk | 3 minuten |
 | 4 | Een onderbouwing van zes zinnen | extra | huiswerk | 10 minuten |
 | 5 | Python: de lijnen en de kans narekenen | extra | huiswerk | 15 minuten |
+| 6 (extra) | Hoe sterk moet een schakel zijn? | wie klaar is | wie klaar is | 8 minuten |
 
 Wie bij moment 2 tot en met 4 twijfelde, begint met jou aan opdracht 3a. Vraag bij het rondlopen: "Hoe controleer je dat?" Opdracht 5 gaat van voorspellen (5a) via uitvoeren en uitleggen (5b) naar zelf aanpassen (5c).
 
 Goed bij opdracht 1: in 2031 lineair 510 en exponentieel ongeveer 4267 (alles rond 4300 is goed); de exponentiële kan niet kloppen, want er zijn maar 1000 scholen. Goed bij opdracht 3: 0,7 · 0,6 · 0,8 · 0,9 is ongeveer 30%; zwakste schakel 2 (60%); zonder schakel 4 ongeveer 34%, nog steeds zwak. Goed bij opdracht 5: 5a is 45 (0,9 · 0,8 · 0,7 · 0,9 = 0,4536); 5b drukt `2031 510 4267 389`, `2036 860 113778 400` en `45` af, en 113778 is onmogelijk; 5c geeft `30`.
 
-**Huiswerk:** basis ongeveer 10 minuten (opdracht 1 en 3c), uitdaging ongeveer 35 minuten (opdracht 1, 4 en 5).
+**Huiswerk:** basis ongeveer 10 minuten (opdracht 1 en 3c), uitdaging ongeveer 35 minuten (opdracht 1, 3c, 4 en 5).
 
 ## Afsluiting (exit-ticket)
 
@@ -152,7 +153,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (gemiddeld
 - **Havo:** slaat deze les over; Q1.4 gaf havo al de keten, de labels en het signaal.
 - **Vwo basis:** de drie lijnen herkennen, vier werelden invullen met gegeven onzekerheden, de kans op een keten uitrekenen en de zwakste schakel noemen.
 - **Vwo uitdaging:** zelf twee onzekerheden kiezen en verantwoorden, een scheidend signaal kiezen, en thuis een onderbouwing schrijven en de berekeningen in Python doen.
-- **Sneller klaar:** opdracht 4.
+- **Sneller klaar:** opdracht 4, daarna opdracht 6.
 - **Meer steun nodig:** opdracht 3a met de eerste twee vermenigvuldigingen al op het bord.
 
 ## Misconcepties
@@ -170,7 +171,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … % (gemiddeld
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md). Wisbordjes en stiften, blaadjes voor slide 3, briefjes voor het exit-ticket. Thuis een computer met Python 3.11 of nieuwer voor opdracht 5.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 15: eerder verklapt het de ontdekking. Doe je onder de 80% opdracht 3a samen, deel het dan al uit. De hints staan achteraan. Wisbordjes en stiften, blaadjes voor slide 3, briefjes voor het exit-ticket. Thuis een computer met Python 3.11 of nieuwer voor opdracht 5.
 - Slide 4, 7 en 9 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.
 - De drie lijnen: lineair 70 per jaar erbij (160 min 90), exponentieel 1,93 keer per jaar (de vijfdemachtswortel van 160 gedeeld door 6), verzadiging met grens 400 (`400 / (1 + e^(-0,79 × (jaar − 2026,5)))`, op de zes jaren gefit met afwijkingen van hoogstens 4 scholen). De code van opdracht 5 geeft de uitvoer die hierboven staat.
 - Bronnen: de les gebruikt geen echte voorspellingen of cijfers. De kans op een keten volgt de productregel uit de kansrekening. Over de scenariomethode met twee onzekerheden: Planbureau voor de Leefomgeving, Scenario's maken voor milieu, natuur en ruimte: een handreiking (2013), https://www.pbl.nl/publicaties/scenarios-maken-voor-milieu-natuur-en-ruimte-een-handreiking; Peter Schwartz, The Art of the Long View (1991); geraadpleegd 2026-12-07.
