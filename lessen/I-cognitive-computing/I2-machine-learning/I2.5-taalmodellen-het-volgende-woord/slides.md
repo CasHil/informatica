@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "I2.5 Taalmodellen"
+title: "I2.5 Hoe een chatbot tekst schrijft"
 info: Informatica havo/vwo, domein I Cognitive computing, subdomein I2 Kenmerken.
 layout: cover
 ---
 
-# Het volgende woord
+# Hoe een chatbot tekst schrijft
 
-Hoe een chatbot schrijft
+Weet hij eigenlijk wat hij zegt?
 
 <!--
-Les I2.5. Vorige les: trainen, testen en waarom het misgaat (I2.4). Volgende les: past dit probleem bij AI (I2.6).
+Les I2.5. Vorige les: een AI-model trainen en testen (I2.4). Volgende les: past dit probleem bij AI (I2.6).
 Klaarleggen: wisbordjes en stiften, werkblad I2.5 (één per leerling), exit-tickets.
 -->
 
@@ -20,7 +20,7 @@ Klaarleggen: wisbordjes en stiften, werkblad I2.5 (één per leerling), exit-tic
 clicks: 1
 ---
 
-# Train 98%, test 60%. Wat is er aan de hand?
+# Wat is er aan de hand?
 
 Het model scoort 98% op de trainingsdata en 60% op de testdata.
 
@@ -64,8 +64,10 @@ het kind zit op de bank .
 de kat zit op de mat .
 ```
 
+Tel in tweetallen hoe vaak elk woord volgt.
+
 <!--
-ONTDEKKEN (0:05 tot 0:08). Dit is alles wat de machine gelezen heeft. De tekst staat ook op het werkblad.
+ONTDEKKEN (0:05 tot 0:08). Dit is alles wat de machine gelezen heeft. Het werkblad deel ik pas later uit.
 In tweetallen: schrijf op welke woorden er op "de" volgen en hoe vaak. Tel ook de keren dat "de" in het midden van een zin staat.
 Ik loop rond: wie alleen de eerste woorden telt, ziet "op de" en "eet de" over het hoofd. Het punt aan het eind telt als een woord.
 Controle van het antwoord op de volgende slide: kat 4, bank 3, hond 3, mat 3, vis 1.
@@ -73,7 +75,7 @@ Controle van het antwoord op de volgende slide: kat 4, bank 3, hond 3, mat 3, vi
 
 ---
 
-# Dit is wat er op "de" volgde
+# Dit volgde er op "de"
 
 <Volgwoord :corpus="['de kat zit op de mat','de hond zit op de bank','de kat eet de vis','de hond eet het brood','de kat slaapt op de bank','de hond slaapt op de mat','het kind eet het brood','het kind zit op de bank','de kat zit op de mat']" :pad="['de']" />
 
@@ -103,9 +105,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Maken: tabel en kans uit een tekst
-- Bouwen: een zin, en waarom hij herhaalt
-- Uitleggen: hoe onwaarheden ontstaan, in twee zinnen
+- Uit tekst een tabel en kans maken
+- Een zin bouwen en herhaling voorspellen
+- Uitleggen waarom een chatbot onwaarheden schrijft
 
 </Stagger>
 
@@ -142,7 +144,7 @@ clicks: 6
 
 <!--
 VOORDOEN, hardop denken (0:15 tot 0:20). Eerst laat ik voorspellen: "Wat kan er nu komen?" Dan klik ik. Ik zeg waarop de klas let: het model gebruikt alleen het laatste woord. Aan het eind legt een leerling uit waarom het model een zin kan bouwen die nergens stond.
-Klik 0: "Ik begin met de. Kat komt het vaakst, vier van veertien. Moet ik altijd kat kiezen?"
+Klik 0: "Ik begin met de. Wat kan er volgen? Kat, bank, hond, mat of vis. Kat komt het vaakst, 4 van de 14. Moet ik altijd kat kiezen?"
 Klik 1: "Ik kies kat. Ik kijk alleen nog naar het laatste woord. Na kat: zit twee keer, eet een keer, slaapt een keer. Ik kies slaapt. Dat is niet het vaakste woord, maar het kan."
 Klik 2: "Slaapt. Daarna altijd op, twee van de twee." Klik 3: "Op. Daarna altijd de, zes van de zes."
 Klik 4: "De. De tabel is weer dezelfde als in het begin. Het model weet niet meer dat hier eerst kat slaapt op stond. Ik kies mat."
@@ -159,7 +161,7 @@ Je begint bij "de".
 
 <Keuze :opties="['De zin herhaalt zich', 'De zin eindigt snel', 'Elke zin is anders', 'Er komt een nieuwe zin uit']" :goed="0" />
 
-<div v-click="2" style="font-size: 26px; margin-top: 26px">
+<div v-click="2" class="mt-4">
 
 de kat zit op de kat zit op de kat zit op …
 
@@ -219,7 +221,7 @@ clicks: 1
 
 # Waarom schrijft een model soms onzin?
 
-Voorbeeld: "De hoogste berg van Nederland ligt in Zeeland."
+Een chatbot schrijft: "De hoogste berg van Nederland ligt in Zeeland."
 
 <Keuze :opties="['Het zocht het op in een database', 'Het voorspelt wat past, niet wat waar is', 'Het wil liegen', 'De telling bevat een rekenfout']" :goed="1" />
 
@@ -246,9 +248,9 @@ clicks: 1
 
 # Samen: wat volgt er op "eet"?
 
-Werkblad opdracht 1a. De tekst staat bovenaan het werkblad.
+Opdracht 1a. Schrijf de woorden en kansen op je wisbordje.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Antwoord: het 2 van 3, de 1 van 3. Vul daarna "slaapt" en "kind" zelf in.
 
@@ -262,20 +264,22 @@ Jij doet: opdracht 1b, "slaapt" en "kind", alleen. Heeft minder dan 80% het goed
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk op het werkblad
 
-- Havo: 2 en 3. Vwo: 2, 3, 5.
+- Havo: opdracht 2, 3. Vwo: 2, 3, 5.
 - Alleen, de eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 6. Ik kijk mee.
+- Klaar? Opdracht 6 of 7.
+
+Thuis havo: 4 en wat niet af is. Thuis vwo: 4, 6 en wat niet af is.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:37 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 of 7).
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 2 en 3 kunnen op papier.
-Opdracht 4 vraagt een computer: huiswerk. Vwo: opdracht 5 is huiswerk als de tijd op is. Opdracht 6 (stellingen) is op papier.
+Opdracht 4 vraagt een computer: huiswerk, ongeveer 15 minuten. Wie thuis geen computer heeft, maakt alleen de voorspellingen en draait het programma op school. Vwo: opdracht 5 is huiswerk als de tijd op is. Opdracht 6 (stellingen) is op papier.
 -->
 
 ---
@@ -287,8 +291,10 @@ Opdracht 4 vraagt een computer: huiswerk. Vwo: opdracht 5 is huiswerk als de tij
 3. Een chatbot noemt een bron die niet bestaat. Hoe kan dat?
 4. Wat snap je nog niet helemaal?
 
+Schrijf je antwoorden met je naam op een briefje.
+
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
 Antwoorden: 1 van 2. Dezelfde woorden herhalen zich. Het model voorspelt wat bij zo'n antwoord past. Een bron die echt lijkt, past goed, en het model controleert niet of die bron bestaat.
 Na de les noteer ik per antwoord het percentage. Is bij vraag 3 minder dan 80% goed, dan laat ik aan het begin van I2.6 de ophaalvraag op slide 2 langer duren.
 -->
@@ -299,7 +305,7 @@ layout: end
 
 # Wanneer vertrouw je een model?
 
-Volgende les: past dit probleem bij AI?
+Volgende les: wanneer gebruik je AI?
 
 <!--
 AFSLUITING (0:49). Vooruitblik op I2.6. Een model dat zo goed praat, voor welke problemen kies je het, en voor welke juist niet? Wat als de voorbeelden waarvan het leert niet eerlijk zijn?

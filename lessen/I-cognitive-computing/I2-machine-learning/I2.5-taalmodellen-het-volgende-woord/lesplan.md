@@ -1,4 +1,4 @@
-# Lesplan I2.5: Taalmodellen, het volgende woord voorspellen
+# Lesplan I2.5: Hoe een chatbot tekst schrijft
 
 "Ik ga vanavond naar de …" Iedereen vult een woord in, en veel leerlingen schrijven hetzelfde. Een taalmodel doet dat ook: het telt wat er vaak volgt. De klas maakt zo'n telling van een kort verhaaltje over een kat en een hond, en bouwt er woord voor woord een nieuwe zin mee. Die klinkt goed en is toch niet waar. De leerlingen kunnen daarna uitleggen hoe dat komt.
 
@@ -10,13 +10,13 @@
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | I2.4 Trainen, testen en waarom het misgaat |
-| **Volgende les** | I2.6 Past dit probleem bij AI? Vooroordelen en grenzen |
+| **Vorige les** | I2.4 Een AI-model trainen en testen |
+| **Volgende les** | I2.6 Wanneer gebruik je AI, en wanneer niet? |
 | **Voorkennis** | trainingsdata en testdata, en dat een model dat overfit op nieuwe voorbeelden slecht scoort (I2.4); een model met knoppen (gewichten en biassen) dat uit voorbeelden leert in plaats van uit regels (I2.1 tot en met I2.3); dictionaries, lijsten, `for` en functies met `return` (D1.8, D1.13, D1.16, D1.10, D1.11) |
 
 Woorden in deze les: de vaste woorden van I2.2 tot en met I2.4 (**model**, **knoppen**, **trainen**, **trainingsdata**, **testdata**, **overfitten**), en nieuw: **taalmodel** en **kans** ("3 van 14"). Hier is de tabel met tellingen het model, zijn de negen zinnen de trainingsdata en is het tellen het trainen. Pas bij het grote taalmodel (slide 12) zijn er weer knoppen die getraind worden.
 
-I2.6 begint met de briefjes van het exit-ticket: slide 17 hier en slide 2 daar horen bij elkaar.
+In I2.6 (wanneer gebruik je AI) kom je op het exit-ticket terug.
 
 ## Leerdoelen
 
@@ -83,21 +83,11 @@ Vraag daarna mondeling:
 
 **Slide 14, 1 minuut.** "Een taalmodel is goed in wat past. Wat het zegt, controleer je zelf."
 
-**Verbinding:** op slide 11 wijst een leerling bij elke regel code de stap in de tabel aan. Op slide 6 koppel je de tabel aan de woorden van I2.4.
+**Verbinding:** op slide 11 wijst een leerling bij elke regel code de stap in de tabel aan. Op slide 6 koppel je de tabel aan de woorden van I2.4 (trainen en testen).
 
 ## Voordoen (hardop denken)
 
-**Slide 9, 5 minuten.** Bouw "de kat slaapt op de mat". Die zin staat niet in de tekst. Laat bij elke klik eerst voorspellen welke woorden kunnen volgen.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Ik begin met 'de'. Wat kan er volgen? Kat, bank, hond, mat, vis. Kat kwam het vaakst: 4 van de 14. Moet ik altijd kat kiezen?" |
-| 1 | "Ik kies kat. Ik kijk alleen nog naar het laatste woord. Na kat: zit 2 keer, eet 1 keer, slaapt 1 keer. Ik kies slaapt. Niet het vaakste, maar het kan." |
-| 2 | "Na slaapt kwam altijd op: 2 van de 2. Geen keuze." |
-| 3 | "Na op kwam altijd de: 6 van de 6." |
-| 4 | "De, weer. De tabel is dezelfde als aan het begin. Het model weet niet meer dat er 'kat slaapt op' stond. Ik kies mat." |
-| 5 | "Na mat komt altijd een punt: de zin is af." |
-| 6 | "Deze zin stond niet in de tekst. Ik heb hem gebouwd. De kans erop is 3 van 196, ongeveer 1,5 procent." |
+**Slide 9, 5 minuten.** Bouw "de kat slaapt op de mat". Die zin staat niet in de tekst. Laat bij elke klik eerst voorspellen welke woorden kunnen volgen. De zinnen per klik staan in de notities.
 
 Sluit af met: "Zo werkt een taalmodel: kijk wat er op het laatste woord volgde, kies een woord, en herhaal."
 
@@ -133,7 +123,9 @@ Wat een fout antwoord betekent:
 
 **Slide 16, 9 minuten.** Begin pas als moment 4 en 5 goed gingen; doe anders eerst opdracht 1b klassikaal.
 
-De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Opdracht 4 is huiswerk (computer nodig, ongeveer 15 minuten); wat verder niet af is, ook.
+Havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6 of 7.
+
+Huiswerk: havo opdracht 4, vwo opdracht 4 en 6, ongeveer 15 tot 25 minuten; wat niet af is ook. Zonder computer thuis: alleen voorspellen, het programma draait op school.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -143,12 +135,13 @@ De slide zegt het al: havo maakt opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eer
 | 4 | verdieping | De telling in Python (computer) | huiswerk | huiswerk |
 | 5 | verdieping | Twee woorden als context | extra | in de les of huiswerk |
 | 6 | synthese | Stellingen over chatbots | extra | huiswerk |
+| 7 | synthese | Hoeveel zinnen kan het model maken? | extra | extra |
 
 Wie bij moment 4 of 5 fout had, maakt eerst met jou opdracht 1b. Vraag tijdens het rondlopen "Hoe controleer je dat de kansen kloppen?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
+**Slide 17, 3 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat is de kans op "zit" na "kind"? (doel 1: 1 van 2)
 2. Een model begint bij "de" en kiest steeds het vaakste woord. Wat merk je? (doel 2: dezelfde woorden herhalen zich)
@@ -163,7 +156,7 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: "voorspelt" of "past
 
 - **Havo:** tabellen maken en de kans op een korte zin uitrekenen (opdracht 1 tot en met 3), op papier. Python is huiswerk.
 - **Vwo:** daarbij twee woorden als context (opdracht 5): meer context geeft betere zinnen, maar het model overfit dan op de tekst, net als in I2.4.
-- **Sneller klaar:** opdracht 6, en thuis opdracht 4f met een eigen tekst.
+- **Sneller klaar:** opdracht 6 of 7, en thuis opdracht 4f met een eigen tekst.
 - **Meer steun nodig:** doe "slaapt" uit opdracht 1b samen op het bord.
 
 ## Misconcepties
@@ -181,14 +174,14 @@ Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: "voorspelt" of "past
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 15: eerder verklapt het de ontdekking.
+- Eén wisbordje en stift per leerling, één briefje per leerling voor het exit-ticket.
 - Een computer met Python voor opdracht 4 (huiswerk).
 - Slide 5 en 9 bouwen de telling en het kiezen van de woorden stap voor stap op.
 - Bronnen (feiten over taalmodellen veranderen snel):
-  - Claude Shannon, "A Mathematical Theory of Communication" (1948): bouwde Engelse tekst door woordparen te tellen. Nakijken: de bladzijde en het voorbeeld.
+  - Claude Shannon, "A Mathematical Theory of Communication" (1948): maakte Engelse tekst waarin elk woord volgt op het vorige, door in een boek te zoeken wat daar na dat woord stond ([artikel](https://www.uvm.edu/~cvincen1/files/teaching/spring2018-math382/shannon.pdf), sectie 3).
   - Vaswani en anderen, "Attention Is All You Need" (2017): de transformer, de bouw van de meeste taalmodellen sinds ongeveer 2018.
-  - Brown en anderen, "Language Models are Few-Shot Learners" (2020): GPT-3 met 175 miljard gewichten, getraind op ongeveer 300 miljard tokens. Nakijken: de getallen in het artikel, en wat je in 2026 over nieuwere modellen kunt zeggen.
-  - Ji en anderen, "Survey of Hallucination in Natural Language Generation" (ACM Computing Surveys, 2023): overzicht van gegenereerde tekst die niet klopt. Nakijken.
-  - Een token is een stukje tekst: een woord, een deel van een woord of een leesteken. Nederlandse woorden vallen vaak in meer tokens uiteen dan Engelse. Nakijken: dit hangt van het model af.
-  - Voorbeeld voor de klas: in 2023 kwamen advocaten in een Amerikaanse rechtszaak in de problemen omdat ze uitspraken aanhaalden die een chatbot had bedacht (Mata tegen Avianca). Nakijken: de feiten. Noem geen namen van de advocaten.
+  - Brown en anderen, "Language Models are Few-Shot Learners" (2020): GPT-3 met 175 miljard gewichten, getraind op 300 miljard tokens ([artikel](https://arxiv.org/abs/2005.14165)).
+  - Ji en anderen, "Survey of Hallucination in Natural Language Generation" (ACM Computing Surveys, 2023): overzicht van gegenereerde tekst die niet klopt ([artikel](https://arxiv.org/pdf/2202.03629)).
+  - Een token is een stukje tekst: een woord, een deel van een woord of een leesteken. Tekst in een andere taal dan Engels kost meestal meer tokens ([OpenAI](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them)).
+  - Voorbeeld voor de klas: in 2023 kwamen advocaten in een Amerikaanse rechtszaak in de problemen omdat ze uitspraken aanhaalden die een chatbot had bedacht (Mata tegen Avianca, [CNBC](https://www.cnbc.com/2023/05/30/chatgpt-cited-bogus-cases-for-a-new-york-federal-court-filing.html)). Noem geen namen van de advocaten.

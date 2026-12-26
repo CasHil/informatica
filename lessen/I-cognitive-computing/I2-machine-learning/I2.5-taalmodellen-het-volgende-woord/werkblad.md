@@ -1,6 +1,8 @@
-# Werkblad I2.5: Taalmodellen, het volgende woord voorspellen
+# Werkblad I2.5: Hoe een chatbot tekst schrijft
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je ontdekt hoe een chatbot aan zijn zinnen komt en waarom hij soms onzin schrijft.
 
 Bij alle opdrachten gebruik je deze tekst. Deze negen zinnen zijn de trainingsdata van je model. Elke zin eindigt met een punt, en de punt telt als woord.
 
@@ -70,19 +72,29 @@ Samen: 4/14 × 1/4 × 1 × 1 × 3/14 × 1 = 3/196, ongeveer 1,5 procent.
 
 Samen: ........................................
 
-**b.** Deze zin staat niet in de tekst. Kan het model hem toch maken? Leg uit.
+**b.** De zin van vraag a staat niet in de tekst. Kan het model hem toch maken? Leg uit.
 
-**c.** (vwo) Reken ook de kans uit op **de hond eet het brood .** Is die groter of kleiner dan bij a?
+.....................................................................................................
+
+**c.** (vwo) Reken ook de kans uit op **de hond eet het brood .** Schrijf op of die groter of kleiner is dan bij a.
+
+.....................................................................................................
 
 ## Opdracht 3: altijd het vaakste woord
 
 Het model kiest nu elke keer het woord dat het vaakst volgde. Volgen twee woorden even vaak, dan kiest het model het woord dat eerst komt in het alfabet.
 
-**a.** Begin bij **de**. Schrijf de eerste tien woorden op die het model kiest.
+**a.** Begin bij **hond**. Schrijf de zin op die het model maakt.
 
-**b.** Wat valt je op aan de zin?
+.....................................................................................................
 
-**c.** Begin nu bij **het**. Welke zin maakt het model?
+**b.** Begin nu bij **slaapt**. Schrijf tien woorden op.
+
+.....................................................................................................
+
+**c.** De ene zin stopt, de andere niet. Hoe komt dat?
+
+.....................................................................................................
 
 ## Opdracht 4: de telling in Python
 
@@ -114,9 +126,13 @@ def wat_volgt(woorden, woord):
 print(wat_volgt(woorden, "de"))
 ```
 
-**a.** Wat geeft `wat_volgt(woorden, "kind")` terug? Schrijf eerst je voorspelling op. Controleer het daarna met de computer.
+**a.** Voorspel wat `wat_volgt(woorden, "kind")` teruggeeft. Controleer het daarna met de computer.
 
-**b.** Wat geeft `wat_volgt(woorden, "mat")` terug? Wat betekent dat voor de zin?
+Voorspelling: ........................................
+
+**b.** Zoek uit wat `wat_volgt(woorden, "mat")` teruggeeft. Schrijf op wat dat voor de zin betekent.
+
+.....................................................................................................
 
 Zet deze code onder de functie. Nu bouwt het programma zelf zinnen.
 
@@ -141,25 +157,43 @@ print(maak_zin(woorden, "de"))
 
 **c.** Draai het programma een paar keer. Schrijf drie zinnen op.
 
-**d.** Welke van je drie zinnen staan niet in de tekst?
+1. ........................................
+2. ........................................
+3. ........................................
+
+**d.** Zet een kruisje bij je zinnen die niet in de tekst staan.
 
 **e.** Is elke zin die het programma maakt goed Nederlands? Leg uit.
 
-**f.** (extra) Vervang de tekst door een eigen tekst van minstens acht zinnen. Hoe vaak maakt het programma een goede zin?
+.....................................................................................................
+
+**f.** (extra) Vervang de tekst door een eigen tekst van minstens acht zinnen. Draai tien keer en tel de goede zinnen.
 
 ## Opdracht 5: twee woorden als context (vwo)
 
 Tot nu toe keek het model naar één woord (de context: het stuk tekst waar het model op let). Nu kijkt het naar de laatste **twee** woorden.
 
-**a.** Het model bouwt "de kat eet de …". Welke woorden kunnen volgen als het alleen naar "de" kijkt? En als het naar "eet de" kijkt?
+> **Uit de vorige les.** Een model **overfit** als het te precies op de trainingsdata past. Dan is het slecht op nieuwe voorbeelden.
+
+**a.** Het model bouwt "de kat eet de …". Schrijf op welke woorden kunnen volgen als het alleen naar "de" kijkt. Schrijf dan op welke als het naar "eet de" kijkt.
+
+Alleen "de": ........................  "eet de": ........................
 
 **b.** Reken met één woord als context de kans uit op **de kat eet de bank .** en op **de kat eet de vis .**
 
-**c.** Welke van de twee zinnen vindt het model waarschijnlijker? Is dat de zin die klopt?
+.....................................................................................................
 
-**d.** In de tekst staan 20 verschillende paren van twee woorden waarop nog een woord volgt. Bij 16 daarvan volgt altijd hetzelfde woord. Wat gebeurt er met twee woorden als context? Gebruik het woord **overfitten**.
+**c.** Schrijf op welke zin het model waarschijnlijker vindt. Is dat de zin die klopt?
 
-**e.** Wat heb je nodig om met twee woorden als context toch nieuwe, goede zinnen te bouwen?
+.....................................................................................................
+
+**d.** In de tekst staan 20 verschillende paren woorden waarop nog een woord volgt. Bij 16 paren volgt altijd hetzelfde woord. Leg uit wat er gebeurt met twee woorden als context. Gebruik het woord **overfitten**.
+
+.....................................................................................................
+
+**e.** Schrijf op wat je nodig hebt om met twee woorden toch nieuwe, goede zinnen te bouwen.
+
+.....................................................................................................
 
 ## Opdracht 6: klopt dit over chatbots?
 
@@ -171,3 +205,36 @@ Vul bij elke stelling in: klopt, klopt niet of klopt half. Leg het uit in één 
 | Een chatbot weet dat zijn antwoord waar is. | | |
 | Stel je dezelfde vraag twee keer, dan kan het antwoord verschillen. | | |
 | Een groter taalmodel maakt geen fouten meer. | | |
+
+## Opdracht 7: hoeveel zinnen kan het model maken? (extra)
+
+Gebruik weer het model dat naar één woord kijkt.
+
+**a.** Schrijf een zin van minstens tien woorden die het model kan maken, met **de** vooraan en een punt aan het eind.
+
+.....................................................................................................
+
+**b.** Hoeveel verschillende zinnen kan het model maken die met **de** beginnen en op een punt eindigen? Leg uit.
+
+.....................................................................................................
+
+**c.** Elk rondje "kat zit op de" maakt de zin vier woorden langer. Hoeveel keer zo klein wordt de kans op de zin bij elk extra rondje?
+
+.....................................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Zoek elke zin met dat woord. Welk woord staat er direct achter?
+- **Opdracht 1, hint 2.** "eet" staat in drie zinnen. Tel per woord erachter hoe vaak je het ziet.
+- **Opdracht 2, hint 1.** Schrijf eerst de stappen op: na het komt kind, na kind komt eet, enzovoort.
+- **Opdracht 2, hint 2.** Na het komt 2 van de 4 keer kind. Vul dat in bij de eerste stap.
+- **Opdracht 3, hint 1.** Kijk bij elk woord alleen in de tabel van dat woord. Welk woord volgde het vaakst?
+- **Opdracht 3, hint 2.** Na hond komen eet, slaapt en zit even vaak voor. Welk woord komt eerst in het alfabet?
+- **Opdracht 4, hint 1.** Zoek in de tekst elke keer dat "kind" staat. Wat staat erachter?
+- **Opdracht 5, hint 1.** Zoek in de tekst elke plek waar "eet de" staat.
+- **Opdracht 5, hint 2.** Vraag d: als er maar één keuze is, waar komt de zin dan vandaan?
+- **Opdracht 6, hint 1.** Denk aan de zin die het model bouwde en die nergens stond.
+- **Opdracht 7, hint 1.** Kijk nog eens naar je antwoord bij opdracht 3. Moet je daar altijd kat kiezen?
+- **Opdracht 7, hint 2.** Na "op de" mag je weer kat kiezen, of iets anders. Hoe vaak mag dat?

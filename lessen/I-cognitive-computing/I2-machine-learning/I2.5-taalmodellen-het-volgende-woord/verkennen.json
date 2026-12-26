@@ -4,7 +4,7 @@
     "dia": 9,
     "slug": "het-volgende-woord-kiezen",
     "titel": "Het volgende woord kiezen",
-    "intro": "Een taalmodel maakt een zin door steeds het volgende woord te kiezen. Het kijkt hoe vaak elk woord in negen korte zinnen op het laatste woord volgde. Klik op **Volgende** om het volgende woord te kiezen, of bouw je eigen zin bij **Probeer zelf**.",
+    "intro": "Hoe kiest een taalmodel het volgende woord? Onder de zin staat wat in negen korte zinnen op het laatste woord volgde. Klik op **Start** of bouw zelf een zin bij **Probeer zelf**.",
     "begrippen": [
       {
         "term": "Taalmodel",
@@ -61,7 +61,7 @@
     "slug": "tokens-en-temperatuur",
     "titel": "Tokens en temperatuur",
     "stappen": 3,
-    "intro": "Een taalmodel werkt in drie stappen: tekst in stukjes knippen, die stukjes in getallen veranderen en voor elk mogelijk volgend woord een kans uitrekenen. Klik op **Volgende** voor de drie stappen. Bij de laatste stap stel je met de schuif **Temperatuur** in hoe gewaagd het model kiest, en laat je het kiezen met **Trek een woord**.",
+    "intro": "Waarom geeft een chatbot niet steeds hetzelfde antwoord? Je ziet tekst in stukjes en de kans op elk volgend woord. Klik op **Start**, schuif aan de **Temperatuur** en druk op **Trek een woord**.",
     "begrippen": [
       {
         "term": "Token",

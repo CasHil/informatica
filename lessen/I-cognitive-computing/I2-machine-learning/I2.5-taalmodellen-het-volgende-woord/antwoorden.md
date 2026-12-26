@@ -1,4 +1,4 @@
-# Antwoorden I2.5: Taalmodellen, het volgende woord voorspellen
+# Antwoorden I2.5: Hoe een chatbot tekst schrijft
 
 Alle getallen zijn nagerekend met Python. De tabel met alle woorden en wat erop volgt:
 
@@ -46,11 +46,11 @@ Samen: 2/4 × 1/2 × 1/3 × 1/14 × 1 = 1/168, ongeveer 0,6 procent.
 
 ## Opdracht 3
 
-**a.** (T1) de kat zit op de kat zit op de kat. (Na de: kat, 4 keer. Na kat: zit, 2 keer. Na zit: op. Na op: de. En weer opnieuw.)
+**a.** (T1) hond eet het brood . (Na hond volgen eet, slaapt en zit elk 1 keer; eet komt eerst in het alfabet. Na eet: het. Na het: brood en kind elk 2 keer, dus brood.)
 
-**b.** (T2) De zin herhaalt zich en houdt nooit op.
+**b.** (T2) slaapt op de kat zit op de kat zit op. (Na de: kat, 4 keer. Na kat: zit, 2 keer. Na zit: op. Na op: de.)
 
-**c.** (T2) "het brood ." Na het volgen brood en kind allebei 2 keer; brood komt eerst in het alfabet, en na brood komt een punt. Wie "kind" kiest, heeft de afspraak niet gevolgd.
+**c.** (T2) Na brood komt een punt. Na op komt weer de, en dan begint het rondje opnieuw.
 
 ## Opdracht 4
 
@@ -88,6 +88,14 @@ Samen: 2/4 × 1/2 × 1/3 × 1/14 × 1 = 1/168, ongeveer 0,6 procent.
 | groter model maakt geen fouten | klopt niet | Een groter model schrijft vaak vloeiender, maar kan nog steeds dingen bedenken die niet kloppen. |
 
 Rekenen "klopt half" goed bij de eerste stelling als de leerling de zoekfunctie noemt.
+
+## Opdracht 7 (extra)
+
+**a.** (T2) Bijvoorbeeld "de kat zit op de kat zit op de mat ."
+
+**b.** (I) Oneindig veel. Na "op de" mag het model weer "kat" kiezen en hetzelfde rondje maken. Elk extra rondje geeft een nieuwe, langere zin die op een punt kan eindigen.
+
+**c.** (I) Elk rondje vermenigvuldigt de kans met 4/14 × 2/4 × 1 × 1 = 1/7. De zin kan dus altijd, maar wordt steeds onwaarschijnlijker.
 
 ## Wisbordvragen en exit-ticket
 
