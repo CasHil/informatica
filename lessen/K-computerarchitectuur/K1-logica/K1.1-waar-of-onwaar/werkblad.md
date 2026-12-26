@@ -73,7 +73,7 @@ Schrijf elke tussenstap op, zoals op de dia 'Reken van binnen naar buiten': éé
 
 ................................................................
 
-**b.** `NOT A AND NOT B` met A = 0 en B = 0
+**b.** `A OR B AND NOT B` met A = 1 en B = 1
 
 ................................................................
 
@@ -187,12 +187,12 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 1, hint 1.** Kijk alleen naar de rijen waar de lamp brandt. Wat staat er bij A en B?
 - **Opdracht 2, hint 1.** Bij a: vul eerst de kolom `NOT B` in. Kijk dan naar A en die kolom.
-- **Opdracht 2, hint 2.** Bij b: wat staat er tussen de haakjes? Dat is de kop van de tussenkolom.
+- **Opdracht 2, hint 2.** Bij b: welk deel reken je volgens de voorrang het eerst? Dat krijgt een eigen kolom.
 - **Opdracht 3, hint 1.** Schrijf eerst de formule over met 1 en 0 in plaats van A en B.
 - **Opdracht 3, hint 2.** Zijn er haakjes? Begin daar. Zo niet, reken dan eerst elke NOT uit.
 - **Opdracht 4, hint 1.** Vul één kolom tegelijk in, van links naar rechts.
 - **Opdracht 4, hint 2.** Bij c: voor `uitkomst` kijk je naar de kolommen `A OR B` en `NOT (A AND B)`.
-- **Opdracht 5, hint 1.** Vertaal het woord "en" met AND en het woord "niet" met NOT.
+- **Opdracht 5, hint 1.** Welke woorden in de zin doen hetzelfde als AND en NOT?
 - **Opdracht 5, hint 2.** Bij d: eerst "een kaartje of een pas". Haal daarna het geval "allebei" weg.
 - **Opdracht 6, hint 1.** Schrijf voor elke ronde op wat `a` en `b` zijn. Reken dan `a and not b` uit.
 - **Opdracht 7, hint 1.** Bij a: hoeveel keuzes heb je per rij, en hoeveel rijen zijn er?

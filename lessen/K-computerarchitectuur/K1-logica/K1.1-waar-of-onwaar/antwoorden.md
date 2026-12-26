@@ -38,7 +38,7 @@ Veelgemaakte fout: bij doos 2 de laatste rij op 0 zetten ("het een of het ander"
 
 **a.** (T1) 1 AND NOT 1, dan 1 AND 0, uitkomst **0**.
 
-**b.** (T1) NOT 0 AND NOT 0, dan 1 AND 1, uitkomst **1**.
+**b.** (T2) NOT B is 0. Dan AND: 1 AND 0 is 0. Dan OR: 1 OR 0 is **1**. Wie eerst de OR rekent, krijgt 0.
 
 **c.** (T2) NOT (1 AND 0), dan NOT 0, uitkomst **1**.
 

@@ -333,7 +333,7 @@ Het zelfstandig werken begint pas als ongeveer 80% het goed heeft. Is het minder
 # Nu jij: verder op het werkblad
 
 - Havo: 3, 4a, 4b, 5a-c. Thuis: 4c, 4d, 6
-- Vwo: 3c, 3d, 4c, 4d, 5. Thuis: 6
+- Vwo: 3b, 3d, 4c, 4d, 5. Thuis: 6
 - Eerst twee minuten alleen en zonder hulp
 - Vast? Hint, dan buur, dan docent
 
@@ -344,7 +344,7 @@ Klaar? Opdracht 6 of 7.
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 7 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achter op het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6 of 7). Wie bij controle 7 onder de 80% zat, werkt eerst met mij aan opdracht 2b. Onderweg vraag ik: "Welke operator reken je eerst, en waarom?"
-Havo: opdracht 3 (3 minuten), 4a en 4b (3 minuten), 5a tot en met 5c (3 minuten). Vwo: 3c en 3d (1 minuut), 4c en 4d (4 minuten), 5 (3 minuten); 7 (3 minuten) als er tijd over is.
+Havo: opdracht 3 (3 minuten), 4a en 4b (3 minuten), 5a tot en met 5c (3 minuten). Vwo: 3b en 3d (1 minuut), 4c en 4d (4 minuten), 5 (3 minuten); 7 (3 minuten) als er tijd over is.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Opdracht 6 is huiswerk (computer nodig).
 Wat niet af is, wordt huiswerk: havo ongeveer 15 minuten, vwo ongeveer 12 minuten.
 -->

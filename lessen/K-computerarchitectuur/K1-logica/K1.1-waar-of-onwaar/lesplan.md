@@ -43,7 +43,7 @@ De doelen komen pas op slide 6, na de dozen: de klas vindt de drie regels eerst 
 
 Het langste stuk uitleg achter elkaar is slide 7 tot 9: 4 minuten, met een klik per tabel en de klas die meezegt.
 
-> **Loopt de les uit?** Laat de klas de tabel van doos 3 samen invullen en sla slide 12 (haakjes) over. Kort het zelfstandig werken in tot opdracht 3 en 5. Sla controle 2, 6 en 7 en het exit-ticket nooit over.
+> **Loopt de les uit?** Laat de klas de tabel van doos 3 samen invullen. Klik slide 12 (haakjes) in één minuut door en zeg alleen de zin bij klik 2. Kort het zelfstandig werken in tot opdracht 3 en 5. Sla controle 2, 6 en 7 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -132,13 +132,13 @@ Wat een fout antwoord betekent:
 
 **Slide 18, 10 minuten.** Begin pas als moment 7 goed ging.
 
-De route staat op de slide: havo maakt opdracht 3, 4a, 4b en 5a tot en met 5c, vwo opdracht 3c, 3d, 4c, 4d en 5. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, maakt opdracht 6 of 7.
+De route staat op de slide: havo maakt opdracht 3, 4a, 4b en 5a tot en met 5c, vwo opdracht 3b, 3d, 4c, 4d en 5. De eerste twee minuten werkt iedereen zonder hulp; daarna eerst een hint, dan de buur, dan jij. Wie klaar is, maakt opdracht 6 of 7.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 1 | ontdekken | De drie dozen | samen | samen |
 | 2 | vastzetting | Een tabel met een tussenkolom | samen | samen |
-| 3 | vastzetting | Formules uitrekenen | in de les | c en d |
+| 3 | vastzetting | Formules uitrekenen | in de les | b en d |
 | 4a en 4b | vastzetting | Tabel van `NOT A AND NOT B` | in de les | overslaan |
 | 4c en 4d | verdieping | Tabel van "precies één van de twee" | huiswerk | in de les |
 | 5 | verdieping | Van zin naar formule | a tot en met c | in de les |
