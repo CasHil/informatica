@@ -37,7 +37,7 @@ Dit is een practicumles: er komt geen nieuwe Python bij. De uitleg is in twee st
 | 0:00 | Voorkennis activeren | 2 | Wisbordvraag over opknappen | Schrijft een letter op |
 | 0:03 | Ontdekken | 3 en 4 | Voert na een uitbreiding de tests opnieuw uit | Schrijft op welke tests nog moeten |
 | 0:07 | Leerdoelen en route | 5 en 6 | Noemt de doelen, wijst les 3 aan | Luistert |
-| 0:08 | Voordoen | 7 | Loopt de vier stappen van een uitbreiding langs | Zegt wat de volgende stap is |
+| 0:08 | Voordoen | 7 | Loopt de vier stappen van een uitbreiding langs | Zegt waarom elke stap nodig is |
 | 0:11 | Controle van begrip | 8 | Wisbordvraag | Schrijft een letter op |
 | 0:13 | Practicum, deel 1 | 9 | Tekent mijlpaal 3 af waar nodig, dan mijlpaal 4 | Werkblad stap 1 tot en met 4 |
 | 0:27 | Uitleg en controle | 10 | Legt een bruikbare melding uit, wisbordvraag | Handen van het toetsenbord |
@@ -73,15 +73,14 @@ Brugzin: "Bij een uitbreiding wil je dat er iets bij komt en dat de rest hetzelf
 | 1 | 7 | Een uitbreiding in vier stappen: kopie, eis en test, bouwen, alle tests | Versiebeheer (P.4) |
 | 2 | 10 | Een melding heeft drie delen: wat ik deed, verwachtte, zag | Code beoordelen (D2.6) |
 
-Opknappen leg je niet opnieuw uit: dat is D1.20, en de vijf vragen staan op het werkblad. `try` en `except` heeft de klas niet gehad; wie foute invoer wil weigeren, doet dat met een `if` of een `while`.
+Opknappen leg je niet opnieuw uit: dat was de les over leesbare code (D1.20), en de vijf vragen staan op het werkblad. `try` en `except` heeft de klas niet gehad; wie foute invoer wil weigeren, doet dat met een `if` of een `while`.
 
 **Slides 3 en 4, 4 minuten.**
 
 1. "Mijn kern werkte: vier tests, alle vier goed. Mijn eerste uitbreiding: hoofdletters maken niet uit. Ik veranderde één regel in `tel_spullen`. Test 5 is nieuw, en hij is goed."
 2. "Welke tests voer ik nu nog uit? Schrijf de nummers op, of: geen." Wisbordje, alleen, één minuut.
-3. Klik 1: alle vijf opnieuw. Test 2 is fout: `Noor` geeft nu 0. "Die was goed. Ik heb hem stukgemaakt."
-4. Vraag: "Waarom gaat `noor` goed en `Noor` fout?" Een leerling legt uit. Klik 2: links staat altijd kleine letters, rechts wat de gebruiker typte. Klik 3: beide kanten in kleine letters, en alle vijf opnieuw.
-5. Een leerling zegt wat de les is. Dan slide 4: iets nieuws kan iets ouds breken.
+3. Klik 1 tot en met 3. De zinnen per klik staan in de notities. Vraag na klik 1: "Waarom gaat `noor` goed en `Noor` fout?"
+4. Een leerling zegt wat de les is. Dan slide 4: iets nieuws kan iets ouds breken.
 
 Helpende vragen: "Welke tests gebruiken de functie die ik veranderde?" (2, 3 en 5) en "Waarom dan toch ook 1 en 4?" (je weet niet altijd wat een verandering raakt, en ze kosten een halve minuut).
 
@@ -91,14 +90,9 @@ Helpende vragen: "Welke tests gebruiken de functie die ik veranderde?" (2, 3 en 
 
 ## Voordoen (hardop denken)
 
-**Slide 7, 3 minuten: een uitbreiding in vier stappen.** Vertel hoe je de uitbreiding van slide 3 had moeten bouwen en wijs per stap de regel aan. Laat de klas bij elke stap voorspellen wat de volgende is. Haakt een tweetal af, laat dan een leerling de vier stappen voorlezen met een voorbeeld uit het eigen programma.
+**Slide 7, 3 minuten: een uitbreiding in vier stappen.** Vertel hoe je de uitbreiding van slide 3 had moeten bouwen en wijs per stap de regel aan. Alle vier de stappen staan in beeld. Vraag bij elke stap een leerling waarom die nodig is. Haakt een tweetal af, laat dan een leerling de vier stappen voorlezen met een voorbeeld uit het eigen programma.
 
-| Stap | Wat je zegt |
-| --- | --- |
-| 1 Kopie | "Mijn kern werkt. Voor ik iets verander, bewaar ik een kopie: `uitleenlijst_les2.py` blijft zoals hij is, ik werk verder in `uitleenlijst_les3.py`." |
-| 2 Eis en test | "Het programma telt ook goed als ik de naam zonder hoofdletter typ. Test: `p`, `noor`, verwacht 2. Nog geen code." |
-| 3 Bouwen | "Ik verander één regel in `tel_spullen`, dus daar zit mijn zoekgebied. `noor` wordt `noor`, `Noor` wordt ook `noor`: gelijk. Bij een grote uitbreiding maak ik eerst een functiekaart en een voorlopige versie." |
-| 4 Alle tests | "Niet alleen de nieuwe test: alle tests, van boven naar beneden. Pas als alles goed is, kruis ik de uitbreiding aan en bewaar ik." |
+De zinnen per stap staan in de notities.
 
 Slotzin: "Vier stappen, en dan opnieuw voor de volgende uitbreiding. Eén tegelijk."
 
@@ -167,7 +161,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 - Een `KeyError` na een nieuwe sleutel in de dictionary: "Hebben je proefgegevens die sleutel ook?"
 - Opknappen en uitbreiden door elkaar: "Wat verwacht je van de uitvoer: gelijk, of anders?"
 
-**Huiswerk:** de meldingen verwerken, opknappen met de vijf vragen (na elke verandering alle tests) en het logboek. Controleer met de basiseisen van D1.22 of alles erin zit. Havo ongeveer 20 minuten; vwo ongeveer 35 minuten, met de tweede uitbreiding.
+**Huiswerk:** de meldingen verwerken, opknappen met de vijf vragen (na elke verandering alle tests) en het logboek. Controleer met de basiseisen van D1.22 of alles erin zit. Havo ongeveer 20 minuten; vwo ongeveer 35 minuten, met de tweede uitbreiding. Wie thuis geen Python heeft, schrijft de veranderingen op papier en typt ze aan het begin van D1.25.
 
 ## Afsluiting (exit-ticket)
 
@@ -206,5 +200,6 @@ Na de les: vraag 1 met reden … %. Vraag 2 met controle … %. Vraag 3 met drie
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling).
 - Een computer met Python per tweetal. De werkbladen van D1.22 en D1.23.
 - De koppeling van de tweetallen voor de testronde.
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket, je lijst voor de regelvragen.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Naamstokjes en je lijst voor de regelvragen.
 - Bij fouten tijdens het uitbreiden (zoals een `KeyError`, `IndexError` of `ValueError`) wijst Python 3.11 en nieuwer met `~~~~^^^^^` aan waar het misging; oudere versies niet.

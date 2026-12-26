@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 
+**Dit leer je.** Je zet iets nieuws in je programma en laat een ander tweetal het uitproberen.
+
 Leg je werkbladen van D1.22 en D1.23 ernaast. Nog geen mijlpaal 3? Maak eerst de kern af en laat hem aftekenen.
 
 > **Een uitbreiding bouw je in vier stappen.**
@@ -137,6 +139,12 @@ with open("cijfers.txt", encoding="utf-8") as bestand:
 
 Let op: bestaat het bestand nog niet, dan geeft lezen een `FileNotFoundError`. Maak het bestand één keer zelf aan, of laat je programma eerst schrijven.
 
+## Extra (extra): twee onderdelen tegelijk
+
+Kies twee eisen of uitbreidingen die elkaar kunnen storen. Schrijf één test die ze allebei gebruikt, en voer hem uit. Slaagt hij?
+
+Wat ik typ: ............................................ Verwacht: ............ Gekregen: ............
+
 ## Aan het eind van de les
 
 - Bewaar. Stuur het programma naar je partner.
@@ -154,4 +162,17 @@ Hulp of bronnen die ik heb gebruikt: ...........................................
 
 Verwerk de meldingen en maak het opknappen af (stap 6 en 7). Kijk met de basiseisen van D1.22 of je programma aan alles voldoet. Verander je iets, stuur het programma dan naar je partner.
 
-Vwo: bouw ook de tweede uitbreiding, in dezelfde vier stappen.
+Vwo: bouw ook de tweede uitbreiding, in dezelfde vier stappen. Geen Python thuis? Schrijf de veranderingen op papier en typ ze volgende les.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Stap 2, hint 1.** Welke uitbreiding op je lijst verandert maar één functie?
+- **Stap 2, hint 2.** Begin de eis met "Het programma". Schrijf dan wat je typt en wat je wilt zien.
+- **Stap 3, hint 1.** Welke functie moet iets anders doen dan eerst?
+- **Stap 3, hint 2.** Test die ene functie los met een regel print onder je proefgegevens, zoals in les 2.
+- **Stap 4, hint 1.** Gaat een oude test fout? Welke regels heb je sinds de kopie veranderd?
+- **Stap 4, hint 2.** Gebruikt een functie een nieuwe sleutel? Kijk of je proefgegevens die ook hebben.
+- **Stap 5, hint 1.** Kijk naar hun eerste eis en typ precies wat daar staat. Verander daarna één ding.
+- **Stap 7, hint 1.** Lees één functie hardop voor. Bij welke naam moet je nadenken?

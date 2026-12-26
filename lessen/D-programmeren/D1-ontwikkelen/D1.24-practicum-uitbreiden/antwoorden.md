@@ -204,6 +204,10 @@ Resten van het testen die weg moeten: losse `print`-regels onder de proefgegeven
 - **Slide 2:** D (R). **Slide 8:** A (T1). **Slide 10:** C (T2). **Slide 12:** B (T1). De betekenis van de foute antwoorden staat in het lesplan.
 - **Slide 3 (T2):** alle vijf. Zie hierboven voor de andere antwoorden.
 
+## Extra
+
+(I) Goed is één test die twee onderdelen na elkaar gebruikt, met vooraf een verwachting. Voorbeeld: eerst `t`, `fiets`, `noor`, dan `p`, `Noor` (toevoegen en hoofdletters): verwacht en gekregen 3. Een test die niet slaagt, is ook een goed resultaat: het tweetal herstelt de fout of meldt hem.
+
 ## Exit-ticket
 
 1. (T1, doel 1) Een kopie bewaren, de eis en de test opschrijven, bouwen, alle tests opnieuw. De oude tests moeten opnieuw omdat een uitbreiding iets kan breken wat al werkte. Sterk antwoord: met een voorbeeld uit het eigen programma. Veelgemaakte fouten: bouwen als eerste stap, en "de oude tests zijn al goed" als reden.

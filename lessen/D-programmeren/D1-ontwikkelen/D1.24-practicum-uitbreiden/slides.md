@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Uitbreiden en opknappen
+# Eigen programma 3: uitbreiden en opknappen
 
-Practicum in vier lessen. Les 3: er komt iets bij
+Je kern werkt. Wat kan jouw programma nog meer?
 
 <!--
 VOORAF. Les D1.24, de derde van vier practicumlessen. Vorige les: de kern bouwen en testen (D1.23). Volgende les: afronden, presenteren en terugkijken (D1.25).
@@ -74,14 +74,14 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Toevoegen: vier stappen, alle tests opnieuw
-- Opknappen: verander de vorm, niet de uitvoer
-- Melden: wat je deed, verwachtte en zag
+- Een uitbreiding toevoegen in vier stappen
+- Je code opknappen, met dezelfde uitvoer
+- Een fout melden in drie delen
 
 </Stagger>
 
 <!--
-DOELEN (0:07 tot 0:07.30). Per doel zie je het werkwoord en hoe je het laat zien: dat zijn de criteria, en ik kom er bij het exit-ticket op terug.
+DOELEN (0:07 tot 0:07.30). Per doel zeg ik hoe je het laat zien: de vier stappen op volgorde, één verandering met een controle, en een melding in drie delen. Bij het exit-ticket kom ik erop terug.
 Waarom dit ertoe doet: bijna al het werk aan echte programma's is iets veranderen aan wat al werkt. En je eigen programma test je altijd zoals je het bedoeld hebt. Een ander typt wat jij nooit zou typen.
 -->
 
@@ -110,7 +110,7 @@ Halverwege de les test een ander tweetal jullie programma.
 VOORDOEN, hardop denken (0:08 tot 0:11). Uitleg stap 1. Ik vertel hoe ik de uitbreiding van net had moeten bouwen en wijs per stap de regel aan.
 1: "Mijn kern werkt en is afgetekend. Dat wil ik nooit meer kwijt. uitleenlijst_les2.py blijft zoals hij is, ik werk verder in uitleenlijst_les3.py. Gaat het mis, dan heb ik iets om in te leveren."
 2: "De eis: het programma telt ook goed als ik de naam zonder hoofdletter typ. De test: p, noor, verwacht 2. Nog geen code."
-3: "Komt er een functie bij, of verander ik een bestaande? Hier één regel in tel_spullen: dat is mijn zoekgebied. Bij een grote uitbreiding eerst een functiekaart en een voorlopige versie."
+3: "Komt er een functie bij, of verander ik een bestaande? Hier één regel in tel_spullen: dat is mijn zoekgebied. noor blijft noor, Noor wordt ook noor: gelijk. Bij een grote uitbreiding eerst een functiekaart en een voorlopige versie."
 4: "Niet alleen de nieuwe test. Alle tests van mijn werkblad. Pas als alles goed is, kruis ik de uitbreiding aan en bewaar ik."
 "Vier stappen, en dan opnieuw voor de volgende. Eén uitbreiding tegelijk."
 -->
@@ -212,6 +212,8 @@ Minder dan 80% goed: de vijf vragen van het werkblad hardop, en bij elke optie "
 - Vast? Eerst een ander tweetal, dan ik
 - Klaar? Volgende uitbreiding, vier stappen
 
+Thuis: stap 6, 7 en logboek. Vwo: ook U2.
+
 <Timer :minuten="7" />
 
 <!--
@@ -224,7 +226,7 @@ Om 0:44: "Bewaar. Stuur het programma naar je partner. Schrijf je logboek."
 
 ---
 
-# Laat zien wat je meeneemt
+# Schrijf in je eentje op een briefje
 
 1. De vier stappen. Waarom alle tests?
 2. Wat knap je op? Hoe controleer je?
