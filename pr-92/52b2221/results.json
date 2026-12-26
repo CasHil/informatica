@@ -1,0 +1,1271 @@
+{
+  "version": 3,
+  "sha": "52b222135ef2ae5566799196af1d5e23b38f2034",
+  "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
+  "preview": "https://pr-92.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "only the text and drawings of the lessons change, not how the site works.",
+  "criteria": [],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Alles uit de vorige lessen in één app"
+        },
+        {
+          "kind": "added",
+          "text": "Wat gebeurt er als je op je rooster tikt?"
+        }
+      ],
+      "path": "/dia/E1.9/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Alles uit de vorige lessen in één app"
+        },
+        {
+          "kind": "added",
+          "text": "Wat gebeurt er als je op je rooster tikt?"
+        }
+      ],
+      "path": "/dia/E1.9/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Alles uit de vorige lessen in één app"
+        },
+        {
+          "kind": "added",
+          "text": "Wat gebeurt er als je op je rooster tikt?"
+        }
+      ],
+      "path": "/dia/E1.9/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Alles uit de vorige lessen in één app"
+        },
+        {
+          "kind": "added",
+          "text": "Wat gebeurt er als je op je rooster tikt?"
+        }
+      ],
+      "path": "/dia/E1.9/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat kan er misgaan?"
+        },
+        {
+          "kind": "removed",
+          "text": "Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "Digitale bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "Wat kan er allemaal misgaan?"
+        }
+      ],
+      "path": "/dia/E2.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat kan er misgaan?"
+        },
+        {
+          "kind": "removed",
+          "text": "Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "Digitale bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "Wat kan er allemaal misgaan?"
+        }
+      ],
+      "path": "/dia/E2.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat kan er misgaan?"
+        },
+        {
+          "kind": "removed",
+          "text": "Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "Digitale bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "Wat kan er allemaal misgaan?"
+        }
+      ],
+      "path": "/dia/E2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat kan er misgaan?"
+        },
+        {
+          "kind": "removed",
+          "text": "Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "Digitale bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "Wat kan er allemaal misgaan?"
+        }
+      ],
+      "path": "/dia/E2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "Een app ontleden: alle lagen samen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat kan er misgaan? Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "Digitale bedreigingen: wat kan er misgaan?"
+        }
+      ],
+      "path": "/domein/e/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "Een app ontleden: alle lagen samen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat kan er misgaan? Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "Digitale bedreigingen: wat kan er misgaan?"
+        }
+      ],
+      "path": "/domein/e/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E1.9 Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "E1.9 Een app ontleden: alle lagen samen"
+        }
+      ],
+      "path": "/les/E1.8/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E1.9 Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "E1.9 Een app ontleden: alle lagen samen"
+        }
+      ],
+      "path": "/les/E1.8/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E1.9 Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "E1.9 Een app ontleden: alle lagen samen"
+        }
+      ],
+      "path": "/les/E1.8/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E1.9 Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "E1.9 Een app ontleden: alle lagen samen"
+        }
+      ],
+      "path": "/les/E1.8/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E1.9 Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "E1.9 Een app ontleden: alle lagen samen"
+        }
+      ],
+      "path": "/les/E1.8/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E1.9 Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "E1.9 Een app ontleden: alle lagen samen"
+        }
+      ],
+      "path": "/les/E1.8/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E1.9 Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "E1.9 Een app ontleden: alle lagen samen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden E1.9: Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden E1.9: Een app ontleden: alle lagen samen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1) Fysieke laag (het touchscreen): je kunt het aanraken en het is stuk. Alleen de vinger werkt niet, de rest van de telefoon wel."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T1) Fysieke laag (het touchscreen): je kunt het aanraken en het is stuk. Alleen het aanraken werkt niet, de rest van de telefoon wel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) De app-maker moet de app opnieuw bouwen (vertalen) voor het andere besturingssysteem en soms voor een andere processor. (I) De app-maker moet de app aanpassen en opnieuw bouwen voor het andere besturingssysteem, en soms ook voor een andere processor. De app vraagt alles aan het besturingssysteem, en elk besturingssysteem doet dat op zijn eigen manier. Het chatvenster verandert dus in de toepassingslaag; de server blijft hetzelfde. Het chatvenster verandert dus in de toepassingslaag; de server blijft hetzelfde."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) De oude versie is gemaakt voor het oude besturingssysteem. De logische laag is nu anders. De app-maker moet de app daarvoor aanpassen en opnieuw bouwen (vertalen), soms ook voor een andere processor. De app vraagt alles aan het besturingssysteem, en elk besturingssysteem doet dat op zijn eigen manier. De toepassingslaag van de telefoon verandert dus mee; de server blijft hetzelfde."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (I) Voor de toepassingslaag: de database is software van de dienst zelf, en de app-maker kiest en beheert hem. Voor de logische laag: een database beheert gegevens, net zoals het besturingssysteem onderdelen beheert, en andere programma's gebruiken hem. Beide antwoorden zijn goed als de reden klopt. In deze les staat hij in de toepassingslaag."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Voor de toepassingslaag: de database is software van de dienst zelf, en de app-maker kiest en beheert hem. Voor de logische laag: een database beheert gegevens, net zoals het besturingssysteem onderdelen beheert, en andere programma's gebruiken hem. Elke keuze is goed als de reden klopt. In deze les staat hij in de toepassingslaag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(I) Geen vast antwoord. Controleer: drie lagen, twee computers, minstens zes onderdelen in de juiste laag, en pijlen die omlaag, over het netwerk en omhoog lopen."
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Geen vast antwoord. Controleer: drie lagen, twee computers, minstens zes onderdelen in de juiste laag, en pijlen die omlaag, over het netwerk en omhoog lopen."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Bijvoorbeeld: een opgeslagen kaart bekijken of een bericht typen. Het netwerk en de hele server doen dan niet mee. Later kan het misgaan: je bericht gaat pas dan weg, of de server heeft intussen nieuwere gegevens dan je telefoon. Twee mensen kunnen ook hetzelfde hebben veranderd; dan moet de app kiezen wat blijft. Zegt de leerling dat niets werkt zonder internet, vraag dan of de app nog opent en wat je dan ziet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.1 Wat kan er misgaan? Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.1 Digitale bedreigingen: wat kan er misgaan?"
+        }
+      ],
+      "path": "/les/E1.9/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E1.9 Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "E1.9 Een app ontleden: alle lagen samen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden E1.9: Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden E1.9: Een app ontleden: alle lagen samen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T1) Fysieke laag (het touchscreen): je kunt het aanraken en het is stuk. Alleen de vinger werkt niet, de rest van de telefoon wel."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T1) Fysieke laag (het touchscreen): je kunt het aanraken en het is stuk. Alleen het aanraken werkt niet, de rest van de telefoon wel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c. (I) De app-maker moet de app opnieuw bouwen (vertalen) voor het andere besturingssysteem en soms voor een andere processor. (I) De app-maker moet de app aanpassen en opnieuw bouwen voor het andere besturingssysteem, en soms ook voor een andere processor. De app vraagt alles aan het besturingssysteem, en elk besturingssysteem doet dat op zijn eigen manier. Het chatvenster verandert dus in de toepassingslaag; de server blijft hetzelfde. Het chatvenster verandert dus in de toepassingslaag; de server blijft hetzelfde."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) De oude versie is gemaakt voor het oude besturingssysteem. De logische laag is nu anders. De app-maker moet de app daarvoor aanpassen en opnieuw bouwen (vertalen), soms ook voor een andere processor. De app vraagt alles aan het besturingssysteem, en elk besturingssysteem doet dat op zijn eigen manier. De toepassingslaag van de telefoon verandert dus mee; de server blijft hetzelfde."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b. (I) Voor de toepassingslaag: de database is software van de dienst zelf, en de app-maker kiest en beheert hem. Voor de logische laag: een database beheert gegevens, net zoals het besturingssysteem onderdelen beheert, en andere programma's gebruiken hem. Beide antwoorden zijn goed als de reden klopt. In deze les staat hij in de toepassingslaag."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Voor de toepassingslaag: de database is software van de dienst zelf, en de app-maker kiest en beheert hem. Voor de logische laag: een database beheert gegevens, net zoals het besturingssysteem onderdelen beheert, en andere programma's gebruiken hem. Elke keuze is goed als de reden klopt. In deze les staat hij in de toepassingslaag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(I) Geen vast antwoord. Controleer: drie lagen, twee computers, minstens zes onderdelen in de juiste laag, en pijlen die omlaag, over het netwerk en omhoog lopen."
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Geen vast antwoord. Controleer: drie lagen, twee computers, minstens zes onderdelen in de juiste laag, en pijlen die omlaag, over het netwerk en omhoog lopen."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Bijvoorbeeld: een opgeslagen kaart bekijken of een bericht typen. Het netwerk en de hele server doen dan niet mee. Later kan het misgaan: je bericht gaat pas dan weg, of de server heeft intussen nieuwere gegevens dan je telefoon. Twee mensen kunnen ook hetzelfde hebben veranderd; dan moet de app kiezen wat blijft. Zegt de leerling dat niets werkt zonder internet, vraag dan of de app nog opent en wat je dan ziet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.1 Wat kan er misgaan? Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.1 Digitale bedreigingen: wat kan er misgaan?"
+        }
+      ],
+      "path": "/les/E1.9/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E1.9 Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "E1.9 Een app ontleden: alle lagen samen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E1.8 Het web: client, server en HTTP"
+        },
+        {
+          "kind": "added",
+          "text": "E1.8 Hoe een website op je scherm komt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.1 Wat kan er misgaan? Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.1 Digitale bedreigingen: wat kan er misgaan?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's, en het werkblad: één per leerling."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket. Computers zijn niet nodig."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Computers zijn niet nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4: klik de reis stap voor stap; de klas controleert de eigen volgorde. Vraag na klik 3: \"Welke rij komt steeds terug?\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4: klik de reis stap voor stap; de klas controleert de eigen volgorde. Vraag na klik 4: \"Welke rij is nu al twee keer aan de beurt geweest?\" (de rij van het besturingssysteem)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 94 min Vraag eerst: \"Praat de rooster-app rechtstreeks met de wifi-chip?\" Klik dan:"
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Op de telefoon vraagt elke laag alleen de laag eronder. De app vraagt het besturingssysteem, dat vraagt de wifi-chip.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Op de server gaat het precies zo.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Tussen de twee computers gaan de pakketjes via routers. Een router heeft zelf ook lagen; die laten we weg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Toch praat elke laag met dezelfde laag aan de overkant: de app met het server-programma in HTTP, het besturingssysteem met het besturingssysteem in IP-pakketjes.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 94 min Vraag eerst: \"Praat de rooster-app rechtstreeks met de wifi-chip?\" Klik dan vier keer. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Bovenaan wat de gebruiker ziet: de rooster-app. Daaronder het besturingssysteem: dat regelt de tik en het netwerk. Onderaan wat je kunt aanraken: het touchscreen en de wifi-chip.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"De server heeft ook drie lagen. Bovenaan het server-programma en de database met roosters. Daaronder een besturingssysteem. Onderaan een netwerkkaart en een schijf.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Zeg hardop: \"De database zet ik in de toepassingslaag: hij hoort bij de dienst. De schijf waar de gegevens op staan, is fysiek.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 Ontleed een app die je zelf gebruikt huiswerk huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen \"Hoe controleer je dat?\" (opdracht 2 en 3) of \"Wat is je volgende stap?\" (opdracht 4 en 5). Stop na 12 minuten; wat niet af is, is huiswerk. Opdracht 6 kost thuis ongeveer 15 minuten."
+        },
+        {
+          "kind": "added",
+          "text": "6 Ontleed een app die je zelf gebruikt (b extra) huiswerk huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3 fout: samen opdracht 3a en 3b. Moment 4 fout: samen opdracht 1c. Vraag tijdens het rondlopen \"Hoe controleer je dat?\" (opdracht 2 en 3) of \"Wat is je volgende stap?\" (opdracht 4 en 5). Stop na 12 minuten; wat niet af is, is huiswerk. Opdracht 6 kost thuis ongeveer 15 minuten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 164 min Vier vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 163 min Vier vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: toepassingslaag … %, andere laag … %. Heeft minder dan 80% vraag 2 of 3 goed, begin E2.1 dan met één mondelinge vraag over de lagen. Het lesplan van E2.1 rekent daar niet op, dus houd er een paar minuten voor vrij."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: toepassingslaag … %, andere laag … %. Heeft minder dan 80% vraag 2 of 3 goed, begin E2.1 dan met één mondelinge vraag over de lagen. Doe dat bij slide 2 van E2.1, waar al twee vragen over de lagen staan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: opdracht 5: een eigen app ontleden, een reden voor en tegen de indeling van de database, en wat drie lagen goed en slecht beschrijven (A2)."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: opdracht 5: een eigen app ontleden, een reden voor elke plek van de database, en wat drie lagen goed en slecht beschrijven (A2)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.1 Wat kan er misgaan? Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.1 Digitale bedreigingen: wat kan er misgaan?"
+        }
+      ],
+      "path": "/les/E1.9/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "E1.9 Een app ontleden in lagen"
+        },
+        {
+          "kind": "added",
+          "text": "E1.9 Een app ontleden: alle lagen samen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E1.8 Het web: client, server en HTTP"
+        },
+        {
+          "kind": "added",
+          "text": "E1.8 Hoe een website op je scherm komt"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.1 Wat kan er misgaan? Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.1 Digitale bedreigingen: wat kan er misgaan?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's, en het werkblad: één per leerling."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, briefjes voor het exit-ticket. Computers zijn niet nodig."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Computers zijn niet nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4: klik de reis stap voor stap; de klas controleert de eigen volgorde. Vraag na klik 3: \"Welke rij komt steeds terug?\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4: klik de reis stap voor stap; de klas controleert de eigen volgorde. Vraag na klik 4: \"Welke rij is nu al twee keer aan de beurt geweest?\" (de rij van het besturingssysteem)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 94 min Vraag eerst: \"Praat de rooster-app rechtstreeks met de wifi-chip?\" Klik dan:"
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Op de telefoon vraagt elke laag alleen de laag eronder. De app vraagt het besturingssysteem, dat vraagt de wifi-chip.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Op de server gaat het precies zo.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Tussen de twee computers gaan de pakketjes via routers. Een router heeft zelf ook lagen; die laten we weg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Toch praat elke laag met dezelfde laag aan de overkant: de app met het server-programma in HTTP, het besturingssysteem met het besturingssysteem in IP-pakketjes.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 94 min Vraag eerst: \"Praat de rooster-app rechtstreeks met de wifi-chip?\" Klik dan vier keer. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Bovenaan wat de gebruiker ziet: de rooster-app. Daaronder het besturingssysteem: dat regelt de tik en het netwerk. Onderaan wat je kunt aanraken: het touchscreen en de wifi-chip.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"De server heeft ook drie lagen. Bovenaan het server-programma en de database met roosters. Daaronder een besturingssysteem. Onderaan een netwerkkaart en een schijf.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Zeg hardop: \"De database zet ik in de toepassingslaag: hij hoort bij de dienst. De schijf waar de gegevens op staan, is fysiek.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 Ontleed een app die je zelf gebruikt huiswerk huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1c. Vraag tijdens het rondlopen \"Hoe controleer je dat?\" (opdracht 2 en 3) of \"Wat is je volgende stap?\" (opdracht 4 en 5). Stop na 12 minuten; wat niet af is, is huiswerk. Opdracht 6 kost thuis ongeveer 15 minuten."
+        },
+        {
+          "kind": "added",
+          "text": "6 Ontleed een app die je zelf gebruikt (b extra) huiswerk huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "Moment 3 fout: samen opdracht 3a en 3b. Moment 4 fout: samen opdracht 1c. Vraag tijdens het rondlopen \"Hoe controleer je dat?\" (opdracht 2 en 3) of \"Wat is je volgende stap?\" (opdracht 4 en 5). Stop na 12 minuten; wat niet af is, is huiswerk. Opdracht 6 kost thuis ongeveer 15 minuten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 164 min Vier vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 163 min Vier vragen op een briefje met naam, inleveren bij de deur:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: toepassingslaag … %, andere laag … %. Heeft minder dan 80% vraag 2 of 3 goed, begin E2.1 dan met één mondelinge vraag over de lagen. Het lesplan van E2.1 rekent daar niet op, dus houd er een paar minuten voor vrij."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1 goed … %. Vraag 2 goed … %. Vraag 3: toepassingslaag … %, andere laag … %. Heeft minder dan 80% vraag 2 of 3 goed, begin E2.1 dan met één mondelinge vraag over de lagen. Doe dat bij slide 2 van E2.1, waar al twee vragen over de lagen staan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: opdracht 5: een eigen app ontleden, een reden voor en tegen de indeling van de database, en wat drie lagen goed en slecht beschrijven (A2)."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: opdracht 5: een eigen app ontleden, een reden voor elke plek van de database, en wat drie lagen goed en slecht beschrijven (A2)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "E2.1 Wat kan er misgaan? Bedreigingen"
+        },
+        {
+          "kind": "added",
+          "text": "E2.1 Digitale bedreigingen: wat kan er misgaan?"
+        }
+      ],
+      "path": "/les/E1.9/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
