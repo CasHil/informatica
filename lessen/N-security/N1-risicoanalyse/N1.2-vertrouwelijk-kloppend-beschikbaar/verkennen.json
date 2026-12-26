@@ -3,7 +3,7 @@
     "component": "Punten",
     "slug": "geheim-kloppend-bereikbaar",
     "titel": "Geheim, kloppend, bereikbaar",
-    "intro": "Informatie kan **geheim**, **kloppend** en **bereikbaar** moeten zijn. Verdeel per systeem 10 punten over die drie eigenschappen met **+** en **-**. Meer dan 10 punten kan niet, dus je moet kiezen.",
+    "intro": "Wat weegt bij elk systeem het zwaarst? Je ziet vier systemen. Verdeel per systeem 10 punten met **+** en **-**.",
     "opdrachten": [
       {
         "vraag": "Verdeel de punten voor het dossier op de spoedeisende hulp. Lukt het om alles hoog te maken?",
@@ -28,7 +28,7 @@
     "component": "Afweging",
     "slug": "afweging-bij-beveiligen",
     "titel": "Elke maatregel kost iets",
-    "intro": "Het dossier van een spoedeisende hulp, met drie balken: geheim, kloppend en bereikbaar. Elke klik op **Volgende** voegt een maatregel toe; de balk die verandert kleurt geel. Voorspel steeds eerst wat omhoog en wat omlaag gaat.",
+    "intro": "Wat kost een extra maatregel? Je ziet drie balken bij een ziekenhuisdossier. Klik op **Start** en daarna op **Volgende**, en voorspel steeds eerst.",
     "opdrachten": [
       {
         "vraag": "Voorspel: wat gaat omlaag als artsen inloggen met pas én sms-code?",

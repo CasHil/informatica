@@ -329,8 +329,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| N1.1 | [Denken als een aanvaller](lessen/N-security/N1-risicoanalyse/N1.1-denken-als-een-aanvaller/lesplan.md) | hv |
-| N1.2 | [Vertrouwelijk, kloppend, beschikbaar](lessen/N-security/N1-risicoanalyse/N1.2-vertrouwelijk-kloppend-beschikbaar/lesplan.md) | hv |
+| N1.1 | [Beveiliging: denken als een aanvaller](lessen/N-security/N1-risicoanalyse/N1.1-denken-als-een-aanvaller/lesplan.md) | hv |
+| N1.2 | [Wat beveilig je? Vertrouwelijk, kloppend, beschikbaar](lessen/N-security/N1-risicoanalyse/N1.2-vertrouwelijk-kloppend-beschikbaar/lesplan.md) | hv |
 | N1.3 | [Kwetsbare software: hoe een aanvaller binnenkomt](lessen/N-security/N1-risicoanalyse/N1.3-kwetsbaarheden-in-software/lesplan.md) | hv |
 | N1.4 | [Kwetsbare mensen: phishing en andere trucs](lessen/N-security/N1-risicoanalyse/N1.4-kwetsbaarheden-in-mensen/lesplan.md) | hv |
 | N1.5 | [Een risicoanalyse maken](lessen/N-security/N1-risicoanalyse/N1.5-een-risicoanalyse-maken/lesplan.md) | hv |

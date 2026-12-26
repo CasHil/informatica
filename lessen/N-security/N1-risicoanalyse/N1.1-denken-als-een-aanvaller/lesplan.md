@@ -1,4 +1,4 @@
-# Lesplan N1.1: Denken als een aanvaller
+# Lesplan N1.1: Beveiliging: denken als een aanvaller
 
 Een slimme fietsenstalling: je opent het slot met je telefoon, een camera kijkt mee en de beheerder ziet wie er staat. Waar kan dat allemaal misgaan? Tweetallen schrijven zo veel mogelijk plekken op en missen er meestal een paar, vaak die waar mensen werken. Daarna kijken ze door de ogen van een dief, een buurman en een oud-medewerker. Zo leren ze een systeem onderzoeken zoals een aanvaller dat doet.
 
@@ -10,11 +10,11 @@ Een slimme fietsenstalling: je opent het slot met je telefoon, een camera kijkt 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | geen in N; uit de kern E2.3 Wachtwoorden, hashes en andere technische maatregelen (en F4.2 voor de mens) |
-| **Volgende les** | N1.2 Vertrouwelijk, kloppend, beschikbaar |
+| **Vorige les** | geen in N; uit de kern E2.3 Wachtwoorden veilig opslaan en andere beveiliging (en F4.2 voor de mens) |
+| **Volgende les** | N1.2 Wat beveilig je? Vertrouwelijk, kloppend, beschikbaar |
 | **Voorkennis** | de drie eigenschappen vertrouwelijkheid, integriteit en beschikbaarheid, de bedreiging afluisteren en de drie lagen (E2.1); social engineering als vorm van misbruik van de mens (F4.1, alleen als voorbeeld); een lijst van dictionaries met een lijst als waarde, `len()`, een `for`-lus over een lijst met een teller (D1.8, D1.14, D1.16, D1.17); de lus over een dictionary is niet nodig, want die is voor havo geen leerstof (D1.16) |
 
-Deze les geeft de kernwoorden die elke volgende les van thema N gebruikt: aanvalsoppervlak, activum, aanvaller met motief, kwetsbaarheid en bedreiging. In E2.1 heette een kwetsbaarheid nog "de zwakke plek"; hier krijgt die zijn vaste naam, en een bedreiging wordt preciezer: wat een aanvaller met een kwetsbaarheid kan doen. Kans en schade (N1.5), menselijke zwakke plekken in detail (N1.4) en maatregelen (N2) komen later.
+Deze les geeft de kernwoorden die elke volgende les van thema N gebruikt: aanvalsoppervlak, activum, aanvaller met motief, kwetsbaarheid en bedreiging. In E2.1 (de les met de drie eigenschappen en de drie lagen) heette een kwetsbaarheid nog "de zwakke plek"; hier krijgt die zijn vaste naam, en een bedreiging wordt preciezer: wat een aanvaller met een kwetsbaarheid kan doen. Kans en schade (N1.5), menselijke zwakke plekken in detail (N1.4) en maatregelen (N2) komen later.
 
 **Alleen defensief.** Alle systemen in deze les bestaan niet echt: een fietsenstalling, een schoolportaal, een deurbel en een kantine-app. Leerlingen noemen plekken en zwakke plekken in woorden; ze proberen niets uit en bedenken niet hoe je een echt wachtwoord raadt. Zegt een leerling "dan ga ik het op school proberen", zeg dan: "Zonder toestemming is dat strafbaar. Wel kun je de school melden dat je een zwakke plek denkt te zien."
 
@@ -32,7 +32,7 @@ De doelen komen pas op slide 7: de klas heeft dan zelf negen plekken en vier soo
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 en 3 | Moment 1, een mondelinge vraag over `len`, overzicht van het thema | Schrijft een letter op, antwoordt |
+| 0:00 | Voorkennis activeren | 1 tot 3 | Moment 1, een mondelinge vraag over `len`, overzicht van het thema | Schrijft een letter op, antwoordt |
 | 0:03 | Ontdekken | 4 tot 6 | Beschrijft de stalling, toont de kaart en vier personen met een doel | Schrijft in tweetallen plekken op, koppelt personen aan plekken |
 | 0:12 | Leerdoelen | 7 | Noemt de drie doelen | Luistert |
 | 0:13 | Uitleg: aanvalsoppervlak | 8 tot 10 | Geeft de naam, laat de code voorspellen, moment 2 | Voorspelt de uitvoer, schrijft op |
@@ -72,7 +72,7 @@ Daarna mondeling, met een naamstokje en drie seconden wachttijd: "Wat geeft `len
 
 **Slide 5, 3 minuten.** De kaart, één klik per plek (negen). Bij elke klik tellen de leerlingen hardop mee wie die plek ook had (opdracht 0b). Meestal missen ze de mens (plek 1 en 9) en de database (plek 7).
 
-**Slide 6, 2 minuten.** Vier personen met elk een doel. Vraag per persoon welke plek hij kiest: de dief het slot of de qr-code, de buurtbewoner de app of de betaling, de scholier de code van de app, de ex-medewerker de beheerpagina. Een leerling zegt de ontdekking in eigen woorden: wat je wilt, bepaalt waar je kijkt.
+**Slide 6, 2 minuten.** Vier personen met elk een doel. Vraag per persoon welke plek hij kiest: de dief het slot of de qr-code, de buurtbewoner de qr-code of het inloggen, de scholier de code van de app, de ex-medewerker de gedeelde login of de database. Een leerling zegt de ontdekking in eigen woorden: wat je wilt, bepaalt waar je kijkt.
 
 **Slide 8 en 9, 3 minuten.** Slide 8 geeft de naam aanvalsoppervlak; zeg erbij dat een plek een deur is, geen fout. Op slide 9 voorspelt de klas eerst de uitvoer van de teller. Loop dan de code na en noem de waarden hardop: "totaal is 0, de app heeft drie ingangen, dus 3; het slot één, dus 4; de beheerpagina drie, dus 7."
 
@@ -130,8 +130,8 @@ Wat de foute antwoorden zeggen:
 - Wat: havo opdracht 2 en 3, vwo opdracht 2 en 5. Vond je opdracht 1 lastig, begin dan met 1b.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
 - Hoe lang: 10 minuten, met de timer op de slide.
-- Hulp: eerst de buur, dan jij.
-- Klaar: opdracht 6. Opdracht 4 is huiswerk.
+- Hulp: eerst een hint onder aan het werkblad, dan de buur, dan jij.
+- Klaar: opdracht 6. Opdracht 4 is huiswerk, ongeveer 10 tot 15 minuten. Zonder computer maakt de leerling 4a en 4b op papier.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -149,7 +149,7 @@ Loop eerst langs wie bij de wisbordjes twijfelde; wie bij moment 4 of 5 fout zat
 **Slide 20, 3 minuten.** Vier vragen op het briefje onderaan het werkblad, met naam, inleveren bij de deur:
 
 1. Hoeveel ingangen heeft de kantine? (doel 1, goed: 6)
-2. Het slot controleert alleen of de code met ST begint. Noem de kwetsbaarheid en de bedreiging. (doel 2)
+2. Een drankautomaat neemt elke ronde munt aan. Noem de kwetsbaarheid en de bedreiging. (doel 2)
 3. Je ziet een zwakke plek in de app van school. Mag je die zomaar uitproberen? Wat doe je wel? (doel 3, goed: nee, melden bij de school of het NCSC)
 4. Wat snap je nog niet helemaal?
 
@@ -182,7 +182,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 2 onder 80%, geef dan a
 ## Materiaal
 
 - De [dia's](slides.md). Slide 5 en 17 gaan per klik, ook terug.
-- Het [werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan.
+- Het [werkblad](werkblad.md), één per leerling, met het exit-ticket onderaan. Deel het uit bij slide 4. De hints staan achteraan.
 - Wisbordjes en stiften.
 - Een computer met Python, thuis, voor opdracht 4.
 - Voor jou als achtergrond: binnendringen in een computer of netwerk zonder toestemming is computervredebreuk (artikel 138ab Wetboek van Strafrecht). Hoe je een zwakke plek meldt, staat op ncsc.nl.
