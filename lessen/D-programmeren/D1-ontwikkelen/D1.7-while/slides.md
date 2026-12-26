@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Steeds opnieuw
+# Herhalen met while
 
-Herhalen met while
+Wie typt er vrijwillig duizend regels?
 
 <!--
 VOORAF. Les D1.7. Vorige les: elif, and, or, not (D1.6). Volgende les: herhalen met for en range (D1.8).
@@ -55,7 +55,7 @@ print(1)
 print("Start!")
 ```
 
-Hoeveel regels wordt het programma dan? Schrijf het getal op.
+Dit telt af vanaf 5. Hoeveel regels heb je nodig vanaf 100? Schrijf het getal op.
 
 <!--
 ONTDEKKEN (0:03 tot 0:05). Dit programma kunnen ze al sinds D1.1. Het telt af vanaf 5.
@@ -96,7 +96,7 @@ layout: statement
 build: words
 ---
 
-# Herhaal dit blok <Marker>zolang</Marker> het waar is
+# Herhaal dit blok <Marker>zolang</Marker> de voorwaarde klopt
 
 <!--
 ONTDEKKEN (0:09 tot 0:10). De zin van de klas, in één regel. Nu krijgt het een naam.
@@ -190,7 +190,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide, klik 10 en 
 clicks: 3
 ---
 
-# Elke tellus heeft drie vaste onderdelen
+# Een lus die telt, heet een tellus
 
 ```python {all|1|2|4}
 teller = 3
@@ -257,7 +257,7 @@ const stappenB = [
 ]
 </script>
 
-# Wat gebeurt er zonder de stap?
+# Voorspel: wat gebeurt er zonder de stap?
 
 <CodeSpoor :code="codeB" :stappen="stappenB" />
 
@@ -298,7 +298,7 @@ Dit moet goed gaan voordat ik naar de spoortabel ga.
 clicks: 1
 ---
 
-# Samen: na hoeveel weken heeft Noor 100 euro?
+# Samen: wanneer heeft Noor 100 euro?
 
 ```python
 saldo = 50
@@ -308,6 +308,8 @@ while saldo < 100:
     weken = weken + 1
 print(weken)
 ```
+
+Vul de spoortabel in bij opdracht 1.
 
 <div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
@@ -332,14 +334,14 @@ Heeft minder dan 80% het goed, dan maak ik opdracht 1 klassikaal af en kort ik h
 
 - Havo: 2 en 3a tot 3c. Vwo: 3 en 5
 - De eerste twee minuten werk je alleen
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, dan je buur
 - Klaar? Opdracht 7
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 6 en 8 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 7).
 Wie bij controle 6 of 8 fout had, werkt eerst met mij aan opdracht 2. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 2 is op papier. Opdracht 3 en 5 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Veel gezien: de stap staat niet ingesprongen (oneindige lus), de dubbele punt ontbreekt.

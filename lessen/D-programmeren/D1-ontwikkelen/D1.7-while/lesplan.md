@@ -57,9 +57,9 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 6 minuten, met
 Vraag daarna mondeling:
 
 - "Welke regels horen bij de `if`?" Regel 3 en 4, want die springen in.
-- Uit S.2: "Je schreef `herhaal 4 keer:` voor het vierkant. Wat wist je daar vooraf?" Hoe vaak het blok moest draaien. Vandaag weet je dat niet vooraf, alleen wanneer het ophoudt.
+- Uit S.2 (de les met de robot): "Je schreef `herhaal 4 keer:` voor het vierkant. Wat wist je daar vooraf?" Hoe vaak het blok moest draaien. Vandaag weet je dat niet vooraf, alleen wanneer het ophoudt.
 
-Ging vraag 3 van het exit-ticket van D1.6 slecht, laat de klas dan na slide 5 de voorwaarde `teller > 0` zelf op het wisbordje schrijven. Leg de uitwerking van opdracht 5 van D1.6 (`not`) klaar bij binnenkomst.
+Ging vraag 3 van het exit-ticket van D1.6 (een voorwaarde met `or`) slecht, laat de klas dan na slide 5 de voorwaarde `teller > 0` zelf op het wisbordje schrijven. Leg de uitwerking van opdracht 5 van D1.6 (`not`) klaar bij binnenkomst.
 
 ## Uitleg in kleine stappen
 
@@ -77,11 +77,11 @@ Zeg vanaf slide 5 "lus", en "ronde" voor één keer het blok doorlopen. Het woor
 1. Slide 3: een aftelprogramma van zes regels. "De raket moet aftellen vanaf 100. Hoeveel regels wordt het programma dan?" Op het wisbordje: 101. "En vanaf 1000?"
 2. Slide 4: hetzelfde programma met `print(teller)` en `teller = teller - 1`, steeds opnieuw. "Wat staat hier steeds opnieuw?" Tweetallen, dertig seconden.
 3. "Schrijf op je wisbordje één zin voor de computer. Begin met: Herhaal …" Lees drie bordjes voor. Vraag: "Wanneer moet hij ophouden?" en "Hoe weet de computer dat?"
-4. Slide 5: herhaal dit blok zolang het waar is. Nu pas de naam: zolang is in het Engels `while`.
+4. Slide 5: herhaal dit blok zolang de voorwaarde klopt. Nu pas de naam: zolang is in het Engels `while`.
 
 Schrijft iemand "Herhaal dit 5 keer", zeg dan dat dat ook goed gedacht is: zo werkt de lus van volgende les (`for`). Vraag door naar een zin die ook werkt als je het aantal niet weet.
 
-**Verbinding:** op slide 7 wordt de zin van de klas ("herhaal zolang het waar is") de regel `while teller > 0:`.
+**Verbinding:** op slide 7 wordt de zin van de klas ("herhaal zolang de voorwaarde klopt") de regel `while teller > 0:`.
 
 **Slide 9, 3 minuten.** Dezelfde code, drie klikken. Vraag bij elke regel die oplicht: "Wat gebeurt er als ik deze regel weghaal?"
 
@@ -167,7 +167,7 @@ Zeg na afloop: "Hier weet je vooraf niet hoeveel rondes het worden. De lus stopt
 
 **Slide 14, 10 minuten.** Begin pas als moment 6 en 8 goed gingen. Anders maak je opdracht 1 klassikaal af en doet iedereen alleen 3a tot en met 3c.
 
-De slide geeft de route: havo maakt opdracht 2 en 3a tot en met 3c, vwo opdracht 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7. Opdracht 3, 5, 6 en 7 zijn op de computer.
+De slide geeft de route: havo maakt opdracht 2 en 3a tot en met 3c, vwo opdracht 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt opdracht 7. Opdracht 3, 5, 6 en 7 zijn op de computer.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -179,7 +179,7 @@ De slide geeft de route: havo maakt opdracht 2 en 3a tot en met 3c, vwo opdracht
 | 6 | synthese | Wanneer is je spaargeld verdubbeld? | extra | huiswerk |
 | 7 | synthese | De rij van 3n + 1 | extra | extra |
 
-Huiswerk, ongeveer 20 minuten: havo 3d, 4a tot en met 4d en 5; vwo 4, 5c en 6. Opdracht 5 is voor iedereen nodig in het practicum van D1.9.
+Huiswerk, ongeveer 20 minuten: havo 3d, 4a tot en met 4d en 5; vwo 4, 5c en 6. Opdracht 5 is voor iedereen nodig in het practicum van D1.9 (het raadspel). Wie thuis geen Python heeft, schrijft de programma's op papier.
 
 Wie moment 6 of 8 fout had, begint met jou aan opdracht 2 (ronde 1 staat er al). Vraag "Wat is je volgende stap?" (opdracht 2) of "Hoe controleer je dat?" (opdracht 3 en 4). Veel gezien:
 
@@ -230,6 +230,6 @@ Na de les: vraag 1 16 … %, 8 … %. Vraag 2 goed … %, stap vergeten … %. V
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
-- Computers met Python (bijvoorbeeld Thonny) voor opdracht 3, 5, 6 en 7. Zoek vooraf op hoe je in de editor van school een lopend programma stopt.
-- Een editor op het grote scherm voor de oneindige lus bij slide 11.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket.
+- Een computer met Python (bijvoorbeeld Thonny) per leerling, voor opdracht 3, 5, 6 en 7. Zoek vooraf op hoe je in de editor van school een lopend programma stopt.
+- Een editor op het grote scherm, met de code van slide 11 al getypt.
