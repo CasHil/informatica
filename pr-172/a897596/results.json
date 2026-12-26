@@ -1,0 +1,601 @@
+{
+  "version": 3,
+  "sha": "a897596b36b65c40f27857bc3ff3706b6fad05c2",
+  "baseSha": "d1c47e41c3072a368611186eb4926eec6e09dd09",
+  "preview": "https://pr-172.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of E1.3 opens with what the student learns",
+      "path": "/les/E1.3/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je ontdekt hoe een computer zelf een programma uitvoert, stap voor stap.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je ontdekt hoe een computer zelf een programma uitvoert, stap voor stap.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Binaire getallen"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe tel je met maar twee cijfers?"
+        },
+        {
+          "kind": "added",
+          "text": "Tellen met twee cijfers"
+        },
+        {
+          "kind": "added",
+          "text": "Binair, bit en byte"
+        }
+      ],
+      "path": "/dia/C4.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Binaire getallen"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe tel je met maar twee cijfers?"
+        },
+        {
+          "kind": "added",
+          "text": "Tellen met twee cijfers"
+        },
+        {
+          "kind": "added",
+          "text": "Binair, bit en byte"
+        }
+      ],
+      "path": "/dia/C4.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Binaire getallen"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe tel je met maar twee cijfers?"
+        },
+        {
+          "kind": "added",
+          "text": "Tellen met twee cijfers"
+        },
+        {
+          "kind": "added",
+          "text": "Binair, bit en byte"
+        }
+      ],
+      "path": "/dia/C4.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Binaire getallen"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe tel je met maar twee cijfers?"
+        },
+        {
+          "kind": "added",
+          "text": "Tellen met twee cijfers"
+        },
+        {
+          "kind": "added",
+          "text": "Binair, bit en byte"
+        }
+      ],
+      "path": "/dia/C4.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel regels verander je voor één wens?"
+        },
+        {
+          "kind": "added",
+          "text": "Herschrijven"
+        },
+        {
+          "kind": "added",
+          "text": "Hetzelfde gedrag, betere code"
+        }
+      ],
+      "path": "/dia/D2.5/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel regels verander je voor één wens?"
+        },
+        {
+          "kind": "added",
+          "text": "Herschrijven"
+        },
+        {
+          "kind": "added",
+          "text": "Hetzelfde gedrag, betere code"
+        }
+      ],
+      "path": "/dia/D2.5/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel regels verander je voor één wens?"
+        },
+        {
+          "kind": "added",
+          "text": "Herschrijven"
+        },
+        {
+          "kind": "added",
+          "text": "Hetzelfde gedrag, betere code"
+        }
+      ],
+      "path": "/dia/D2.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel regels verander je voor één wens?"
+        },
+        {
+          "kind": "added",
+          "text": "Herschrijven"
+        },
+        {
+          "kind": "added",
+          "text": "Hetzelfde gedrag, betere code"
+        }
+      ],
+      "path": "/dia/D2.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/dia/E1.3/404",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/dia/E1.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/dia/E1.3/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/dia/E1.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Wat doet het besturingssysteem?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het besturingssysteem"
+        }
+      ],
+      "path": "/dia/E1.4/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Wat doet het besturingssysteem?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het besturingssysteem"
+        }
+      ],
+      "path": "/dia/E1.4/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Wat doet het besturingssysteem?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het besturingssysteem"
+        }
+      ],
+      "path": "/dia/E1.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Wat doet het besturingssysteem?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Het besturingssysteem"
+        }
+      ],
+      "path": "/dia/E1.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Adressen, namen en routes op internet"
+        },
+        {
+          "kind": "added",
+          "text": "Adres, naam en route"
+        }
+      ],
+      "path": "/dia/E1.7/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Adressen, namen en routes op internet"
+        },
+        {
+          "kind": "added",
+          "text": "Adres, naam en route"
+        }
+      ],
+      "path": "/dia/E1.7/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Adressen, namen en routes op internet"
+        },
+        {
+          "kind": "added",
+          "text": "Adres, naam en route"
+        }
+      ],
+      "path": "/dia/E1.7/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Adressen, namen en routes op internet"
+        },
+        {
+          "kind": "added",
+          "text": "Adres, naam en route"
+        }
+      ],
+      "path": "/dia/E1.7/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
