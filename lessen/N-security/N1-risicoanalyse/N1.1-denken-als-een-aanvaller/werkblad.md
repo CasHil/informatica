@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je zoekt in een systeem wat iemand wil hebben en waar hij kan beginnen.
 
-> **Alleen op papier.** De systemen op dit werkblad bestaan niet echt. Je schrijft op wat er mis kan gaan, zodat je het kunt voorkomen. Je probeert niets uit op een echt systeem. Zie je ergens een echte zwakke plek? Probeer niets uit. Meld het bij de eigenaar of bij je docent.
+> **Alleen op papier.** De systemen op dit werkblad bestaan niet echt. Je schrijft op wat er mis kan gaan, zodat je het kunt voorkomen. Je probeert niets uit op een echt systeem. Zie je ergens een echte zwakke plek? Meld het bij de eigenaar of bij je docent.
 
 ## Opdracht 0: zwakke plekken zoeken in een fietsenstalling
 
@@ -155,7 +155,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 2.** Bij c: waar moet de beheerder nu naartoe?
 - **Opdracht 4, hint 1.** `totaal` begint op 0. Kijk per ronde hoeveel erbij komt.
 - **Opdracht 4, hint 2.** Bij c: welke plek in de lijst heeft de kassa? Tel vanaf 0.
-- **Opdracht 4, hint 3.** Bij e: onthoud in de lus het grootste aantal tot nu toe en de naam die erbij hoort.
+- **Opdracht 4, hint 3.** Bij e: hoe zoek jij met de hand het grootste getal in een rij?
 - **Opdracht 5, hint 1.** Wie gebruikt de app, en wat doet die persoon als de app weg is?
 - **Opdracht 6, hint 1.** Gebruik de drie vragen uit het kader, in die volgorde.
 - **Opdracht 6, hint 2.** Wat moet het systeem voor de gebruiker doen? Kan dat zonder plek?

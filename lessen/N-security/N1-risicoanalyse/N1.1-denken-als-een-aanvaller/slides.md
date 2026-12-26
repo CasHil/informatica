@@ -410,7 +410,7 @@ Opdracht 4 (Python) is huiswerk voor iedereen.
 # Vul het exit-ticket in
 
 1. Hoeveel ingangen heeft de kantine?
-2. Automaat neemt elke ronde munt. Wat is zwak?
+2. Automaat neemt elke ronde munt. Kwetsbaarheid? Bedreiging?
 3. Mag je een zwakke plek uitproberen?
 4. Wat snap je nog niet?
 
