@@ -1,4 +1,4 @@
-# Lesplan Q3.1: Privacy beschermen: techniek, wet en gedrag
+# Lesplan Q3.1: Privacy beschermen met techniek, wet en gedrag
 
 Zwemclub De Brasem lekt een ledenlijst, gelukkig zonder namen. Geboortejaar, postcode en geslacht staan er wel in. In drie stappen vindt de klas Noor. Wat had de club kunnen doen, en wie had nog meer kunnen helpen? De leerlingen vergelijken maatregelen van techniek, wet en gedrag. Ze maken een lijst veiliger door hem minder precies te maken en zeggen bij elke maatregel wat er nog openblijft.
 
@@ -10,8 +10,8 @@ Zwemclub De Brasem lekt een ledenlijst, gelukkig zonder namen. Geboortejaar, pos
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q2.2 Wat mag wel en niet: computercriminaliteit en aansprakelijkheid |
-| **Volgende les** | Q3.2 Onderzoek: werkt deze maatregel? |
+| **Vorige les** | Q2.2 Computercriminaliteit en aansprakelijkheid |
+| **Volgende les** | Q3.2 Onderzoeken of een privacymaatregel werkt |
 | **Voorkennis** | een profiel en "een lijst zonder naam kan toch herleidbaar zijn" ([F3.1](../../../F-interactie/F3-privacy/F3.1-wat-weten-ze-van-jou/lesplan.md)); de AVG als wet voor persoonsgegevens en de Autoriteit Persoonsgegevens als toezichthouder ([F3.2](../../../F-interactie/F3-privacy/F3.2-jouw-rechten-de-avg/lesplan.md)); wat je wint en wat het kost afwegen ([F3.3](../../../F-interactie/F3-privacy/F3.3-gemak-tegen-vrijheid/lesplan.md)). Een datalek en de meldplicht staan niet in F3; de les geeft ze als gegeven |
 
 **Voor de les.** Uit F3.1 kent de klas herleiden zonder naam, uit F3.2 de AVG en de Autoriteit Persoonsgegevens, uit F3.3 het afwegen van wat je wint en wat het kost. Het datalek en de meldplicht zijn nieuw voor wie alleen F3 had; wie Q2.2 had, kent ze uit opdracht 2c. Hashing, versleuteling als techniek, pseudonimiseren en de vaktermen k-anonimiteit en l-diversiteit blijven weg (noem ze alleen als een leerling ernaar vraagt). De les is op papier, zonder computer.
@@ -37,7 +37,7 @@ De doelen komen op slide 7, nadat de klas zelf drie manieren heeft gevonden om i
 | 0:16 | Voordoen, controle 2 en 3 | 10 tot en met 12 | Maakt de lijst grover, telt k hardop | Schrijft vóór elke klik een getal |
 | 0:27 | Uitleg en controle 4 | 13 tot en met 15 | Het gat van techniek, wet en gedrag | Kiest het gat |
 | 0:33 | Begeleide inoefening, controle 5 | 16 | De fietsapp Trapper | Opdracht 1 |
-| 0:39 | Zelfstandig werken | 17 | Loopt rond | Havo 2 en 3, vwo 2a, 3 en 4 |
+| 0:39 | Zelfstandig werken | 17 | Loopt rond | Havo 2 en 3, vwo 2a en 4 |
 | 0:46 | Afsluiting | 18 en 19 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 7 minuten, met vóór elke klik een getal op het wisbordje.
@@ -54,7 +54,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 10: 7 minuten, me
 
 Vraag daarna, met een naamstokje: "Een lek van een ledenlijst raakt welke eigenschap: vertrouwelijkheid, integriteit of beschikbaarheid?" (E2.1; vertrouwelijkheid).
 
-**Slide 3, 1 minuut.** Twee lessen: vandaag de soorten maatregelen en wat ze openlaten, de volgende keer onderzoeken of een maatregel werkt. Zeg: "Vorige les ging het om wat niet mag en wie betaalt. Wat kun je er nu aan doen?" Had de klas Q2.3, zeg dan dat die les eindigde met "hoe bescherm je jezelf?".
+**Slide 3, 1 minuut.** Twee lessen: vandaag wat je tegen een lek doet en wat dat niet oplost, de volgende keer of het echt werkt. Zeg: "Vorige les ging het om wat niet mag en wie betaalt. Wat kun je er nu aan doen?" Had de klas Q2.3, zeg dan dat die les eindigde met "hoe bescherm je jezelf?".
 
 ## Uitleg in kleine stappen
 
@@ -79,13 +79,9 @@ Vraag daarna, met een naamstokje: "Een lek van een ledenlijst raakt welke eigens
 
 ## Voordoen (hardop denken)
 
-**Slide 10, 7 minuten, met controle 2 en 3.** De ledenlijst wordt in drie stappen grover. Vóór klik 1 schrijft de klas op hoeveel leden straks nog een eigen rij hebben (4); vóór klik 2 en 3 de k (2, daarna 3). Zeg bij klik 1: "De kleinste groep rijen die precies hetzelfde zijn, heet k." Vanaf klik 2 zegt de klas mee.
+**Slide 10, 7 minuten.** Daarna volgen controle 2 en 3 (slide 11 en 12). De ledenlijst wordt in drie stappen grover. Vóór klik 1 schrijft de klas op hoeveel leden straks nog een eigen rij hebben (4); vóór klik 2 en 3 de k (2, daarna 3). Zeg bij klik 1: "De kleinste groep rijen die precies hetzelfde zijn, heet k." Vanaf klik 2 zegt de klas mee.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik maak de postcode grover: 7411 en 7412 worden 741*. Hoeveel leden staan er nog alleen? Vier gele rijen, k is nog 1. Wat kan de club niet meer vragen? Hoeveel leden in 7411 wonen." |
-| 2 | "Nu het geboortejaar: 2010 en 2011 worden één groep, 2012 en 2013 ook. Geen gele rijen meer, k is 2. Wie mijn rij zoekt, vindt er twee. Wat vervalt? Hoeveel leden in 2013 zijn geboren." |
-| 3 | "Het geslacht gaat weg. Groepen van 3, 4 en 5, dus k is 3. Veiliger, maar de club weet niet meer hoeveel meisjes er zijn. Dat is de ruil." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij dat dit dezelfde afweging is als in F3.3: wat win je, en wat kost het? En dat k niet het aantal leden is, maar het aantal rijen in de kleinste groep.
 
@@ -95,12 +91,12 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Lek melden binnen 72 uur, anders boete: welke soort? | B (juridisch) | 1 | Slide 8 opnieuw: "Wie voert het uit?" |
+| 1 | 9 | Een club bewaart te veel en krijgt boete: welke soort? | B (juridisch) | 1 | Slide 8 opnieuw: "Wie voert het uit?" |
 | 1b | 9 | "De ledenlijst lekt via de groepsapp." Is dat een maatregel? (ja of nee) | Nee | 1 | Zeg: een maatregel maakt een lek moeilijker, het lek zelf is het probleem; slide 6 |
 | 2 | 11 | Wat is k in dit stukje van zes rijen? | A (1) | 2 | Tel samen op het bord: groepen van 2, 3 en 1 |
 | 3 | 12 | Wat kost grover maken? | C (minder vragen te beantwoorden) | 2 | Slide 10: de doorgestreepte vragen |
-| 4 | 15 | Regel: bewaar niets langer dan nodig. Wat is het gat? | D (werkt alleen met naleving en controle) | 3 | Slide 14, klik 2: "En als de club zich er niet aan houdt?" |
-| 5 | 16 | Trapper wist ritten na 30 dagen. Wat is het gat? | A (in die 30 dagen kan nog iets lekken) | 3 | Maak opdracht 1c klassikaal |
+| 4 | 15 | Regel: bewaar niets te lang. Wanneer helpt hij niet? | D (club houdt oude lijsten, niemand controleert) | 3 | Slide 14, klik 2: "En als de club zich er niet aan houdt?" |
+| 5 | 16 | Trapper wist ritten na 30 dagen vanzelf: het gat? | A (binnen 30 dagen kan een rit nog lekken) | 3 | Vraag: "Wat kan er in die 30 dagen nog gebeuren?" |
 
 Wat een fout antwoord betekent:
 
@@ -108,28 +104,32 @@ Wat een fout antwoord betekent:
 - Moment 1b, ja: de leerling ziet het probleem als een oplossing.
 - Moment 2, B: kijkt alleen naar de eerste rijen. C of D: telt de middelste of grootste groep. Zeg: "Zoek de rij die het meest alleen staat."
 - Moment 3, A: ziet de ruil niet. B of D: haalt er iets bij wat niet gebeurt.
-- Moment 4, A: verwart een gat met moeilijk te lezen. B: een regel versleutelt niets. C: denkt dat een regel werkt zodra hij bestaat.
-- Moment 5, B of C: leest de maatregel verkeerd. D: denkt dat alles met bewaren een wet is.
+- Moment 4, A: verwart een gat met moeilijke taal. B: versleutelen lost te lang bewaren niet op. C: verwart het gat met het recht op inzage.
+- Moment 5, B: noemt wat de maatregel juist tegenhoudt. C: denkt aan een afspraak. D: leest de maatregel verkeerd.
 
 **Slide 16, 6 minuten: werkblad opdracht 1.**
 
-1. Doe 1a voor op het bord, met de drie vragen: technisch; houdt tegen dat oude ritten jaren blijven liggen; gat: in die 30 dagen kan er nog iets lekken.
-2. Tweetallen maken 1b; bespreek het klassikaal.
-3. Iedereen maakt 1c alleen. Daarna controle 5.
+1. Doe 1a voor op het bord tot en met "Houdt tegen": technisch; houdt tegen dat oude ritten jaren blijven liggen. Zeg het gat niet.
+2. Klik: controle 5 vraagt het gat van 1a. Laat iedereen het daarna invullen.
+3. Tweetallen maken 1b; bespreek het klassikaal.
+4. Iedereen maakt 1c alleen.
 
 ## Zelfstandig werken
 
-**Slide 17, 7 minuten.** Begin pas als moment 2 en 5 goed gingen; maak anders eerst opdracht 1c klassikaal en werk korter. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik."
+**Slide 17, 7 minuten.** Begin pas als moment 2 en 5 goed gingen; maak anders eerst opdracht 1c klassikaal en werk korter. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
 | 2a tot en met c | k tellen bij drie versimpelingen | in de les | alleen 2a | havo 5, vwo 1 minuut |
 | 2d | Wat de club niet meer kan vragen | huiswerk | overslaan | 2 minuten |
-| 3 | Drie maatregelen voor Studiehulp | begin in de les | in de les | havo 2, vwo 3 minuten |
-| 4 | Een groep waarin iedereen hetzelfde heeft | extra | in de les | 3 minuten |
+| 3 | Drie maatregelen voor Studiehulp | begin in de les | huiswerk, of als je klaar bent | 3 minuten |
+| 4 | Een groep waarin iedereen hetzelfde heeft | extra | in de les | 4 minuten |
 | 5 | Drie maatregelen in een echte app | huiswerk | huiswerk, met gat | 10 minuten |
+| 6 | Twee berichten die samen lekken (synthese) | extra | extra | wie tijd over heeft |
 
 Wie bij moment 2 of 5 fout had, maakt eerst met jou opdracht 1c of 2a. Hebben drie of meer leerlingen 2a fout, tel dan één groep samen op het bord. Vraag bij het rondlopen: "Hoe controleer je dat?"
+
+Huiswerk havo: de rest van opdracht 3, 2d en opdracht 5. Huiswerk vwo: opdracht 3 en 5. Samen ongeveer 15 minuten. Opdracht 5 kan op een telefoon.
 
 ## Afsluiting (exit-ticket)
 
@@ -148,7 +148,7 @@ Na de les: vraag 1 sociaal … %, technisch … %, juridisch … %. Vraag 2 k go
 
 - **Havo:** de drie soorten herkennen, k tellen in een tabel van acht, per maatregel het gat noemen (opdracht 1 tot en met 3).
 - **Vwo:** opdracht 4: een groep van drie waarin iedereen hetzelfde heeft, lekt toch. Bij opdracht 5 noemt vwo ook het gat.
-- **Sneller klaar:** havo 2d of opdracht 4; daarna opdracht 5.
+- **Sneller klaar:** havo 2d, opdracht 4 en 6; vwo opdracht 3 en 6.
 - **Meer steun nodig:** opdracht 1c met zinsbeginnen: "Dit is … want …", "Het houdt … tegen", "Het gat is …".
 
 ## Misconcepties
@@ -166,7 +166,7 @@ Na de les: vraag 1 sociaal … %, technisch … %, juridisch … %. Vraag 2 k go
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit bij slide 16: het kader bovenaan verklapt de drie soorten.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 5, 10 en 13 zijn animaties van de ledenlijst (ze dienen doel 2). Bedien ze in het venster dat de klas ziet.
 - Unplugged, als alternatief: [Geheimen delen](https://www.informaticaunplugged.nl/de-werkvormen/geheimen-delen/) van Informatica Unplugged (TU Delft en Radboud Universiteit, CC BY-NC-SA 4.0, ongeveer 10 minuten): het zakgeld van de klas optellen zonder dat iemand zijn bedrag noemt. Haal de bestanden van hun site.
@@ -174,5 +174,5 @@ Na de les: vraag 1 sociaal … %, technisch … %, juridisch … %. Vraag 2 k go
   - de AVG, Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018 (eur-lex.europa.eu), met artikel 5 (beginselen: niet meer dan nodig, niet langer bewaren dan nodig), 25 (gegevensbescherming door ontwerp en standaardinstellingen), 32 (beveiliging), 33 (melding van een datalek aan de toezichthouder binnen 72 uur), 83 (boetes: tot 10 miljoen euro of 2% van de wereldwijde jaaromzet bij overtreding van onder meer artikel 25, 32 en 33, tot 20 miljoen euro of 4% bij overtreding van onder meer artikel 5, het hoogste bedrag telt). Artikel 33 kent een uitzondering (geen melding als het lek waarschijnlijk geen risico geeft; melden "zonder onredelijke vertraging en zo mogelijk binnen 72 uur nadat de organisatie het lek heeft ontdekt") (bron: Verordening (EU) 2016/679, https://eur-lex.europa.eu/eli/reg/2016/679/oj, art. 5, 25, 32, 33, 83 en 99, en autoriteitpersoonsgegevens.nl, geraadpleegd 2026-12-07);
   - Latanya Sweeney, "Simple Demographics Often Identify People Uniquely", Carnegie Mellon University, Data Privacy Working Paper 3, 2000 (87% van de Amerikaanse bevolking uniek op postcode, geslacht en geboortedatum). Latere herberekeningen kwamen lager uit (rond 63%) (bron: Sweeney, 2000, https://dataprivacylab.org/projects/identifiability/; Golle, 2006, WPES '06, doi:10.1145/1179601.1179615; geraadpleegd 2026-12-07);
   - Latanya Sweeney, "k-anonymity: a model for protecting privacy", International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems 10(5), 2002, de naam k-anonimiteit (pp. 557–570; bron: Sweeney, 2002, https://doi.org/10.1142/S0218488502001648, geraadpleegd 2026-12-07);
-  - de 72 uur is wat de slides zeggen; de boetebedragen komen alleen in de sprekersnotities en niet op een slide. Zeg ze alleen met "nakijken" als een leerling ze wil gebruiken.
+  - de 72 uur is wat de slides zeggen; de boetebedragen komen alleen in de sprekersnotities en niet op een slide.
 - Het woord "gat" is een eigen term voor "wat de maatregel openlaat"; in de literatuur heet dat de beperking of de restrisico's. Gebruik in de les steeds "gat".

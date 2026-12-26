@@ -1,4 +1,4 @@
-# Lesplan Q3.2: Onderzoek: werkt deze maatregel?
+# Lesplan Q3.2: Onderzoeken of een privacymaatregel werkt
 
 De halve klas krijgt een kaartje waarop locatie delen al aan staat, de andere helft een kaartje waarop het uit staat. Wat doen ze? Pas daarna hoort de klas dat ze zelf het onderzoek was. Is het verschil echt, of gewoon toeval? De leerlingen schudden de kaartjes opnieuw om dat uit te zoeken. Daarna zetten ze zelf een onderzoek op en schrijven ze een conclusie die niet te veel beweert.
 
@@ -10,7 +10,7 @@ De halve klas krijgt een kaartje waarop locatie delen al aan staat, de andere he
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | Q3.1 Privacy beschermen: techniek, wet en gedrag |
+| **Vorige les** | Q3.1 Privacy beschermen met techniek, wet en gedrag |
 | **Volgende les** | Q4.1 Kunst, muziek en games in een digitale wereld |
 | **Voorkennis** | maatregel, de drie soorten (technisch, juridisch, sociaal), het gat en de kleinste groep k ([Q3.1](../Q3.1-privacy-beschermen/lesplan.md)); een dictionary als teller en `.get`, `.values()`, `min` (D1.14, D1.16); een lijst van dictionaries (D1.17); de schudtest uit [O2.4](../../../O-usability/O2-gebruikerstesten/O2.4-twee-versies-vergelijken/lesplan.md) is een gewone bonus, geen voorwaarde |
 
@@ -85,11 +85,7 @@ Geen kaartjes? Verdeel de klas dan in twee helften. Dat werkt, maar de groepen k
 
 **Slide 6, 3 minuten.** Eén klik per vraag.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik wil weten of 'standaard uit' helpt. Wat moet het tegenhouden? Dat je zomaar je locatie deelt, zonder erbij na te denken." |
-| 2 | "Welk getal laat zien of dat lukt? Hoeveel leerlingen er delen. Niet hoe leuk ze de app vinden: het getal moet over het doel gaan." |
-| 3 | "Waarmee vergelijk ik? Twaalf van veertien delen: is dat veel? Ik vergelijk met een groep die de andere standaard kreeg. Daarom had iedereen een willekeurig kaartje." |
+De zinnen per klik staan in de notities.
 
 **Slide 8, 5 minuten.** De schudtest.
 
@@ -107,9 +103,9 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | Moment | Slide | Vraag | Goed | Doel | Onder de 80% |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 7 | Wachtwoordmanager tegen gehackte accounts: welke meting past? | B (hoeveel accounts gehackt worden) | 1 | Slide 6: "Gaat dit getal over het doel?" |
-| 2 | 9 | Welk verschil is het minst waarschijnlijk toeval? | C (11 tegen 3 van 12) | 2 | Typ 9 en 6 in op slide 8 en schud 100 keer |
+| 2 | 9 | Welk verschil is het minst waarschijnlijk toeval? | C (11 tegen 3 van 12) | 2 | Zet op slide 8 beide groepen op 12, typ 9 en 6 en schud 100 keer |
 | 3 | 10 | Waarom trokken jullie een willekeurig kaartje? | A (zodat de groepen niet al verschillen) | 1 en 2 | "Als alle sportieve leerlingen A hadden gekozen, wat weet je dan?" |
-| 4 | 14 | Welke conclusie is te sterk? | D (daarom is de lijst veilig) | 3 | Slide 13: "Welk woord is groter dan het bewijs?" |
+| 4 | 14 | Camera: eerst 6 gestolen fietsen, daarna 2. Welke conclusie is te sterk? | D (de camera voorkomt diefstal) | 3 | Slide 13: "Welk woord is groter dan het bewijs?" |
 | 5 | 15 | Waarmee vergelijk je bij de tweede stap? | Een groep zonder, of dezelfde school ervoor | 1 | Maak opdracht 2c klassikaal |
 
 Wat een fout antwoord betekent:
@@ -117,7 +113,7 @@ Wat een fout antwoord betekent:
 - Moment 1, A: meet gebruik in plaats van effect. C: meet smaak. D: meet een tussenstap.
 - Moment 2, A, B of D: kijkt of er een verschil is, niet hoe groot het is vergeleken met toeval. Vraag: "Zou je dit ook zien als niets uitmaakt?"
 - Moment 3, B: blind testen is hier niet de reden. C: willekeurig is eerlijker, niet sneller. D: een vooroordeel.
-- Moment 4, A, B of C: leest "te sterk" niet goed. A is precies wat k = 3 bewijst, B en C zijn eerlijke grenzen.
+- Moment 4, A, B of C: leest "te sterk" niet goed. A is de uitkomst zelf, B en C zijn eerlijke grenzen.
 - Moment 5, "kijken of het lukt": er is niets om mee te vergelijken. "Het kwartaal ervoor" is goed, maar zwak: vraag wat er in dat kwartaal nog meer anders was.
 
 **Slide 15, 5 minuten: werkblad opdracht 2.**
@@ -128,7 +124,7 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 16, 7 minuten.** Begin pas als moment 2 en 5 goed gingen; maak anders eerst opdracht 2c klassikaal. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik."
+**Slide 16, 7 minuten.** Begin pas als moment 2 en 5 goed gingen; maak anders eerst opdracht 2c klassikaal. Zeg: "Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij."
 
 | Opdracht | Inhoud | Havo | Vwo | Tijd |
 | --- | --- | --- | --- | --- |
@@ -137,6 +133,7 @@ Wat een fout antwoord betekent:
 | 5a | Dezelfde percentages, meer kaartjes | extra | in de les | 4 minuten |
 | 5b tot en met d | De meldingen van datalekken | extra | huiswerk | 5 minuten |
 | 6 | Python: k meten, een functie aanpassen (d en e vwo) | huiswerk | huiswerk | 15 minuten |
+| 7 | Geen toeval, en toch niet de maatregel (synthese) | extra | extra | wie tijd over heeft |
 
 Wie bij moment 2 of 5 fout had, maakt eerst met jou opdracht 2c. Vraag bij het rondlopen: "Gaat je meting over het doel?" Wie thuis geen computer heeft, maakt 6a op papier.
 
@@ -145,11 +142,11 @@ Wie bij moment 2 of 5 fout had, maakt eerst met jou opdracht 2c. Vraag bij het r
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
 1. De school wil dat leerlingen minder wachtwoorden delen en geeft er een les over. Noem het doel, de meting en de vergelijking. (doel 1)
-2. Bij kaartje A deelden 9 van de 12, bij kaartje B 6 van de 12. Wat kun je zeggen? (doel 2; 25 procentpunten, maar bij 12 tegen 12 komt dat bij toeval in ongeveer 4 van de 10 keer voor: dit bewijst nog niets)
+2. Bij kaartje A deelden 9 van de 12, bij kaartje B 6 van de 12. Bij schudden kwam zo'n verschil 40 van de 100 keer voor. Wat kun je zeggen? (doel 2; dit bewijst niet dat de standaard iets uitmaakt; je hebt meer kaartjes nodig)
 3. Schrijf één zin die zegt wat een uitkomst niet bewijst. (doel 3)
 4. Wat snap je nog niet?
 
-Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "bewijst niets, meer kaartjes nodig" … %, "A deelt meer, dus het werkt" … %. Vraag 3 met een echte grens … %. Heeft minder dan 80% vraag 2 goed, stel dan bij het eerste voorbeeld in Q4.1 de vraag "Bewijst dit iets?"
+Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "kan toeval zijn, meer kaartjes nodig" … %, "A deelt meer, dus het werkt" … %. Vraag 3 met een echte grens … %. Heeft minder dan 80% vraag 2 goed, stel dan bij het eerste voorbeeld in Q4.1 de vraag "Bewijst dit iets?"
 
 **Slide 18.** Vooruitblik op Q4.1: hoe verandert techniek wat mensen maken?
 
@@ -157,7 +154,7 @@ Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "bewijst niets
 
 - **Havo:** een onderzoek opzetten (opdracht 2 en 3) en een conclusie in drie delen schrijven (opdracht 4). De schudtest lezen als "hoe vaak even groot", zonder kansen.
 - **Vwo:** opdracht 5: dezelfde percentages zijn bij meer kaartjes sterker bewijs, en een meting kan iets anders meten dan je bedoelt (meldingen van datalekken).
-- **Sneller klaar:** opdracht 6a op papier.
+- **Sneller klaar:** opdracht 6a op papier of opdracht 7.
 - **Meer steun nodig:** opdracht 2 met zinsbeginnen: "Het doel is …", "Ik meet …", "Ik vergelijk met …".
 
 ## Misconcepties
@@ -177,7 +174,7 @@ Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "bewijst niets
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling; print het blad met de kaartjes apart en deel het werkblad pas na het ophalen van de kaartjes uit).
-- De kaartjes A en B, uitgeknipt, half A en half B, in een bakje.
+- De kaartjes A en B, uitgeknipt, half A en half B, in een bakje. Voor 30 leerlingen print je het laatste blad 15 keer; knip elk blad in A en B.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Slide 4 en 8 zijn de schudtest: bedien hem in het venster dat de klas ziet. Typ op slide 4 de getallen van de klas in (de voorbeeldgetallen zijn 12 van 14 tegen 5 van 14); ze blijven staan als je tussen slide 4 en 8 wisselt.
 - Thuis een computer met Python 3.11 of nieuwer voor opdracht 6.  Geef het programma van opdracht 6 als .py-bestand mee.
@@ -185,4 +182,4 @@ Na de les: vraag 1 alle drie goed … %, twee goed … %. Vraag 2 "bewijst niets
   - standaardinstellingen sturen gedrag: Eric Johnson en Daniel Goldstein, "Do Defaults Save Lives?", Science 302 (2003), over toestemming voor orgaandonatie in landen met opt-in en opt-out. (Science 302(5649), pp. 1338–1339; bron: Johnson en Goldstein, 2003, https://doi.org/10.1126/science.1091721, geraadpleegd 2026-12-07);
   - AVG artikel 25 lid 2 (gegevensbescherming door standaardinstellingen), artikel 33 (melding van een datalek aan de toezichthouder binnen 72 uur): Verordening (EU) 2016/679, van toepassing sinds 25 mei 2018 (bron: Verordening (EU) 2016/679, https://eur-lex.europa.eu/eli/reg/2016/679/oj, art. 25 lid 2, 33 en 99 lid 2, geraadpleegd 2026-12-07);
   - de meldplicht datalekken gold in Nederland al sinds 1 januari 2016 (Wet bescherming persoonsgegevens) en het aantal meldingen bij de Autoriteit Persoonsgegevens steeg daarna sterk (bron: Autoriteit Persoonsgegevens, Rapportages datalekken, https://autoriteitpersoonsgegevens.nl/over-de-ap/wie-zijn-wij/rapportages-datalekken, en Staatsblad 2015, 230 en 281, geraadpleegd 2026-12-07); de cijfers per jaar staan op autoriteitpersoonsgegevens.nl;
-  - de schudtest is een permutatietest; de getallen bij de controles (ongeveer 40% bij 9 tegen 6 van 12, ongeveer 0,2% bij 11 tegen 3 van 12, ongeveer 2% bij 12 tegen 5 van 14) zijn met python3 berekend (20.000 keer schudden, vaste reeks).
+  - de schudtest is een permutatietest; de getallen bij de controles (ongeveer 40% bij 9 tegen 6 van 12, ongeveer 0,3% bij 11 tegen 3 van 12, ongeveer 2% bij 12 tegen 5 van 14) zijn met python3 berekend (20.000 keer schudden, vaste reeks).
