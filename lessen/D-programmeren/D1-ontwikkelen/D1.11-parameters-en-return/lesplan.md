@@ -117,15 +117,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 5 | 15 | Werkblad 1e: wat print `print(gemiddelde(6, 9))`? | 7.5 | 1 en 2 | 1d en 1e samen op het bord |
 | 6 | 15 | Werkblad 1f: en als er `print` staat in plaats van `return`? | 7.5 en dan None | 3 | Slide 14 opnieuw vanaf klik 3; ook vwo maakt dan eerst 2c, 2e en 2f |
 
-Moment 4 is een voorspelling vóór de uitleg en telt niet als bewijs voor doel 3; moment 6 wel. Wat een fout antwoord betekent:
-
-- Moment 1, A (woord woord): de parameter gelezen als tekst. Een naam zonder aanhalingstekens is een vakje (D1.2). B: gestopt na de eerste aanroep.
-- Moment 1b, ja: de leerling haalt het vakje en wat erin gaat door elkaar.
-- Moment 2, B (25): `x + 10` in de som geplakt en `5 + 10 * 2` uitgerekend. C (15): de rest van de regel vergeten.
-- Moment 3, A (7): niet op de volgorde gelet.
-- Moment 4, B (twee keer Hoi Sam): wat geprint is, wordt volgens de leerling ook teruggegeven. Dit is de belangrijkste misconceptie van de les.
-- Moment 5, `10.5`: de haakjes in `(a + b) / 2` vergeten (D1.4).
-- Moment 6, alleen `7.5`: print of return maakt volgens de leerling niet uit. Twee keer `7.5`: dezelfde fout als B bij moment 4.
+Moment 4 is een voorspelling vóór de uitleg en telt niet als bewijs voor doel 3; moment 6 wel.
 
 **Slide 15, 6 minuten: werkblad opdracht 1.**
 
@@ -137,21 +129,23 @@ Kijk bij het rondlopen naar één ding: staat er `return` of `print` in de funct
 
 ## Zelfstandig werken
 
-**Slide 16, 10 minuten.** Begin pas als moment 5 goed ging. Anders doe je 1d en 1e samen op het bord en maakt iedereen alleen opdracht 2 (havo) of 3a en 3b (vwo).
+**Slide 16, 10 minuten.** Begin pas als moment 5 goed ging. Anders doe je 1d en 1e samen op het bord en maakt iedereen alleen opdracht 2 (havo) of 4a tot en met 4d (vwo).
 
-De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 3 en 4. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 2 is op papier, opdracht 3 en 4 op de computer.
+De slide geeft de route: havo maakt opdracht 2 en 3, vwo opdracht 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, begint aan opdracht 7. Opdracht 2 en 5 zijn op papier, opdracht 3 en 4 op de computer.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 2 | vastzetting | Vier keer bijna hetzelfde programma: `print` of `return`? | in de les | overslaan |
-| 3a tot c | vastzetting | `oppervlakte` en `omtrek` schrijven en in een som gebruiken | in de les | in de les |
+| 3a tot c | vastzetting | `oppervlakte` en `omtrek` schrijven en in een som gebruiken | in de les | huiswerk |
 | 3d en e | verdieping | Het programma met invoer, en waar de `input()` hoort | huiswerk | huiswerk |
 | 4 | verdieping | Een functie met `if`, en `return` die de functie stopt | overslaan | in de les |
-| 5 | verdieping | Functies koppelen, verband met wiskunde | overslaan | huiswerk |
+| 5 | verdieping | Functies koppelen, verband met wiskunde | overslaan | in de les, de rest thuis |
 | 6 | verdieping | Raad de machine, en een fout met `print` | huiswerk | huiswerk |
 | 7 | synthese | "Hoger of lager" uit D1.9 als functie | extra | extra |
 
-Huiswerk havo: opdracht 3d, 3e en 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 3d, 3e, 5 en 6, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij. Zonder computer thuis schrijft de leerling opdracht 3d op papier en test hem de volgende les.
+Dit moet in de les af. Havo: opdracht 2 en 3a. Vwo: opdracht 4 en 5a.
+
+Huiswerk havo: opdracht 3d, 3e en 6, ongeveer 20 minuten. Huiswerk vwo: opdracht 3, 6 en de rest van 5, ongeveer 30 minuten. Wat van de eigen route niet af is, komt erbij. Zonder computer thuis schrijft de leerling opdracht 3d op papier en test hem de volgende les.
 
 Wie bij moment 5 of 6 fout had, begint met jou aan opdracht 3a. Loop daarna eerst langs wie bij de wisbordjes twijfelde. Vraag bij opdracht 2 en 3 "Hoe controleer je dat?" en bij 4 en 6 "Wat is je volgende stap?". Veel gezien:
 
@@ -175,7 +169,7 @@ Na de les: vraag 1 met `return` … %, met `print` … %. Vraag 2 goed … %, 6 
 ## Differentiatie havo/vwo
 
 - **Havo:** functies met één en twee parameters schrijven, de uitkomst in een som gebruiken en `print` en `return` herkennen in gegeven programma's (opdracht 2 en 3).
-- **Vwo:** slaat opdracht 2 over en maakt opdracht 4: een functie die kiest met `if`, en `return` die de functie stopt. Thuis opdracht 5: functies koppelen, zoals samengestelde functies bij wiskunde. Dat is de aanloop naar functies die functies aanroepen in D1.12.
+- **Vwo:** slaat opdracht 2 over en maakt opdracht 4: een functie die kiest met `if`, en `return` die de functie stopt. In de les ook opdracht 5: functies koppelen, zoals samengestelde functies bij wiskunde. Dat is de aanloop naar functies die functies aanroepen in D1.12.
 - **Sneller klaar:** opdracht 7, de vergelijking uit "raad het getal" als functie die niets print.
 - **Meer steun nodig:** maak bij opdracht 3 eerst op papier een tabel zoals bij 1a voor `oppervlakte(3, 5)`: wat gaat erin, wat komt terug? Daarna pas typen.
 

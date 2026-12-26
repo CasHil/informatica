@@ -11,13 +11,16 @@ Naam: ............................................  Klas: ..............
 >     return x * 2        # return geeft een waarde terug aan de aanroep
 >
 > print(dubbel(4) + 1)    # 4 is het argument. dubbel(4) wordt 8, dus hier staat print(8 + 1)
+
+> getal = 10
+> print(dubbel(getal))    # 20: de 10 gaat in x. De namen mogen verschillen
 > ```
 >
 > - Een **parameter** is een vakje van de functie. Het wordt bij elke aanroep gevuld.
 > - Een **argument** is de waarde die je bij de aanroep tussen de haakjes zet.
 > - Bij meer parameters telt de volgorde: het eerste argument gaat in de eerste parameter.
 > - `return` geeft een waarde terug. Die waarde komt op de plek van de aanroep.
-> - `print` zet iets op het scherm. `return` geeft iets terug aan het programma. Een functie zonder `return` geeft `None` terug: niets.
+> - `print` zet iets op het scherm. `return` geeft iets terug aan het programma. Een functie zonder `return` geeft `None` terug: er is geen waarde. Print je dat, dan staat het woord `None` op het scherm. Rekenen met `None` kan niet: dan stopt Python met een foutmelding.
 
 ## Opdracht 1: bouw je eigen machines
 
@@ -138,7 +141,7 @@ print(totaal)
 
 **d.** Maak er een programma van dat de gebruiker om de lengte en de breedte vraagt. Het programma laat de oppervlakte en de omtrek zien.
 
-**e.** Staan de `input()`-regels in je functies of erbuiten? Leg uit waarom.
+**e.** Staan de `input()`-regels in je functies of erbuiten? Leg uit waarom. Denk aan opdracht b: wat gebeurt er als `input()` in de functie staat?
 
 ..............................................................................
 

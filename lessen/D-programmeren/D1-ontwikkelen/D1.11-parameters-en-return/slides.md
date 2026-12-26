@@ -261,6 +261,7 @@ CONTROLE 3 (0:24 tot 0:25). Wisbordjes, tegelijk omhoog.
 Goed is B: nu gaat 3 in a en 10 in b, en 3 - 10 is -7.
 Wie A kiest, denkt dat de functie zelf weet welke de grootste is, of let niet op de volgorde.
 Wie D kiest, denkt dat de argumenten in een vaste volgorde moeten staan.
+Wie klaar is: "Wat geeft verschil(verschil(10, 3), verschil(3, 10))?" 14: het wordt verschil(7, -7).
 -->
 
 ---
@@ -308,6 +309,7 @@ Klik 2: "Wat gaat erin? Sam, in het vakje `naam`."
 Klik 3: "De functie print. Kijk waar dat heen gaat: naar het scherm, niet terug naar het programma."
 Klik 4: "Wat komt er terug? Kijk naar de pijl: niets. Er staat geen `return`, dus zet Python `None` op de plek van de aanroep. `None` betekent niets."
 Klik 5: "In `resultaat` zit dus `None`, en dat laat de laatste regel zien."
+Vraag: "En als er print(resultaat + 1) stond?" Een foutmelding: met None kun je niet rekenen.
 De klas let op waar de uitvoer heen gaat en wat er op de pijl terug staat. Een leerling verklaart waarom resultaat None is.
 Vuistregel: wil je met de uitkomst verder rekenen, gebruik dan return. De aanroeper beslist of er iets geprint wordt.
 -->
@@ -348,10 +350,11 @@ Heeft minder dan 80% het goed, dan laat ik de vorige slide opnieuw zien vanaf kl
 
 # Nu jij: werk verder op het werkblad
 
-- Havo: 2, 3a-c. Vwo: 3a-c, 4
+- Havo: 2, 3a-c. Vwo: 4 en 5
 - Twee minuten alleen. Vast? Buur, ik
 - Klaar? Begin aan opdracht 7
-- Thuis havo: 3d, 3e, 6. Vwo: 3d, 3e, 5, 6
+
+Thuis havo: 3d, 3e en 6. Thuis vwo: 3, 6 en de rest van 5.
 
 <Timer :minuten="10" />
 
@@ -359,9 +362,9 @@ Heeft minder dan 80% het goed, dan laat ik de vorige slide opnieuw zien vanaf kl
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 7).
 Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3a. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Opdracht 2 is op papier, opdracht 3 en 4 zijn op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
+Opdracht 2 en 5 zijn op papier, opdracht 3 en 4 op de computer. Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 Dit gaat vaak mis: print in de functie waar return moet, de functie aanroepen zonder iets met de uitkomst te doen (er komt dan niets op het scherm), en de argumenten in de verkeerde volgorde.
-Huiswerk: opdracht 3d, 3e en 6 (havo, ongeveer 20 minuten), opdracht 3d, 3e, 5 en 6 (vwo, ongeveer 30 minuten).
+Huiswerk: opdracht 3d, 3e en 6 (havo, ongeveer 20 minuten), opdracht 3, 6 en de rest van 5 (vwo, ongeveer 30 minuten).
 -->
 
 ---
