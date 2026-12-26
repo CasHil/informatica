@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "acceptatiecriteria-en-tests",
     "titel": "Criteria en tests",
-    "intro": "Bij een eis schrijf je criteria: voorbeelden waaraan je ziet dat de eis goed werkt. Bij elk criterium hoort een test, een regel code die controleert of het klopt. Klik op **Volgende** en kijk welke criteria al een test hebben en welke test slaagt.",
+    "intro": "Werkt alles wat in je criteria staat? Je ziet vier criteria voor Noors programma. Klik op **Start** en kijk wat de tests zeggen.",
     "begrippen": [
       {
         "term": "Criterium",

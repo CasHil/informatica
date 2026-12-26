@@ -2,6 +2,8 @@
 
 Naam: ............................................  Groep: ..............
 
+**Dit leer je.** Je controleert of jullie product doet wat moet, en herstelt wat misgaat.
+
 Opdracht 1, 2 en 5 doe je met je groep. Opdracht 3, 4 en 6 doe je alleen.
 
 ## Opdracht 1: maak de testtabel (groep)
@@ -115,3 +117,36 @@ Een speler was bij 1 van de 8 trainingen. Dat is 12,5 procent.
 3. Vul je logboek in: wat deed ik, wat deden de anderen, welke hulp of bron heb ik gebruikt?
 4. Maak de opdrachtkaart voor de demo (één taak in één zin, in de woorden van de gebruiker): de eerste bladzijde van werkblad P.7 (ongeveer 5 minuten).
 5. Vwo: opdracht 6, als je die in de les niet deed.
+
+Geen computer thuis? Schrijf je test en functie op papier. Typ ze de volgende les over.
+
+## Extra: alles groen en toch fout? (extra)
+
+Zoek een invoer waarbij jullie programma iets fouts doet, terwijl alle tests groen zijn.
+
+Invoer: ............................................  Het programma doet: ............................................
+
+Schrijf de test die nu rood wordt:
+
+```text
+
+```
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Welke zinnen in jullie eisenlijst beginnen met **Als**?
+- **Opdracht 1, hint 2.** Neem het eerste criterium. Schrijf de invoer achter de functie en het antwoord achter `==`.
+- **Opdracht 2, hint 1.** Welke invoer heeft nog niemand geprobeerd?
+- **Opdracht 2, hint 2.** Krijg je niets te zien? Zet onderaan `tests.py` een `print` met "Alle tests geslaagd".
+- **Opdracht 3, hint 1.** Wat is de laatste regel van de melding? En welk regelnummer staat erboven?
+- **Opdracht 3, hint 2.** Begin met naspelen: voer alleen die test uit en schrijf op wat je ziet.
+- **Opdracht 4, hint 1.** Welk antwoord verwacht het criterium?
+- **Opdracht 4, hint 2.** Schrijf eerst de drie regels van de test: gegevens maken, functie aanroepen, `assert`.
+- **Opdracht 5, hint 1.** Kun je bij elke gebouwde eis een test aanwijzen?
+- **Opdracht 5, hint 2.** Lees M1 en zoek in `tests.py` de regel die erbij hoort.
+- **Opdracht 6, hint 1.** Ligt 12,5 dichter bij 12 of bij 13?
+- **Opdracht 6, hint 2.** Voer ook `round(2.5)` en `round(3.5)` uit. Vergelijk de uitkomsten.
+- **Extra, hint 1.** Wat typt een gebruiker die haast heeft of zich vergist?
+- **Extra, hint 2.** Probeer bij één functie: niets, een negatief getal of een naam met een hoofdletter.

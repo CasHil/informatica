@@ -159,6 +159,10 @@ Een groep zonder tests voor een gebouwde moet-eis tekent niet af. Een groep met 
 13
 ```
 
+## Extra: alles groen en toch fout?
+
+(I) Ja: een test controleert alleen de invoer die erin staat. Bij de aanwezigheidslijst voegt `voeg_toe(spelers, "Finn")` twee keer twee spelers met de naam Finn toe. Alle tests blijven groen. Een goede test: na twee keer toevoegen is `len(spelers) == 1`. Elk antwoord met een invoer, het foute gedrag en een test die rood wordt, is goed. De groep maakt er een bugkaart van.
+
 ## Exit-ticket
 
 1. (T2) Doel 1. Een test met invoer en verwacht uit een criterium, bijvoorbeeld `percentage(finn) is None` bij "Finn toont nog geen training". Veelgemaakte fouten: "ik test of het werkt", of een test zonder verwachte uitkomst.

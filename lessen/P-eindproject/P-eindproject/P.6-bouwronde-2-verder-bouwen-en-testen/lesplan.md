@@ -82,7 +82,7 @@ Er komt geen nieuwe Python bij. Het scherm controleert de groep door te kijken, 
 
 Helpende vraag: "Wanneer wil je dit weten: nu, of als Noor het merkt?"
 
-**Verbinding:** elke test hoort bij een criterium uit P.2 (slide 4), en de bugkaart is de melding in drie delen uit D1.24, nu op het bord van P.4 (slide 10).
+**Verbinding:** elke test hoort bij een criterium uit P.2 (slide 4), en de bugkaart is de melding in drie delen uit D1.24 (uitbreiden en opknappen), nu op het bord van P.4 (slide 10).
 
 ## Voordoen (hardop denken)
 
@@ -164,7 +164,7 @@ Wat je vaak ziet, en wat je dan vraagt:
 | Na een reparatie alleen de rode test | "Welke tests voer je nu uit?" |
 | Alles tegelijk proberen | "Wat is het zoekgebied?" |
 
-**Huiswerk** (ongeveer 15 tot 20 minuten): test en functie afmaken, bord en bugkaarten bijwerken, logboek, en de opdrachtkaart voor de demo (eerste bladzijde van werkblad P.7). Vwo ook opdracht 6.
+**Huiswerk** (ongeveer 15 tot 20 minuten): test en functie afmaken, bord en bugkaarten bijwerken, logboek, en de opdrachtkaart voor de demo (eerste bladzijde van werkblad P.7). Vwo ook opdracht 6. Zonder computer: test en functie op papier.
 
 ## Afsluiting (exit-ticket)
 
@@ -183,7 +183,7 @@ Slide 16: "Volgende les laten jullie een demo zien aan een andere groep."
 
 - **Havo:** per moet-eis een gewoon geval en een randgeval; de vijf stappen als tabel op het werkblad.
 - **Vwo:** daarnaast een ongeldige invoer per eis (D2.3) en opdracht 6. `round(12.5)` geeft 12, want Python rondt een half af naar het even getal. Is dat een bug of een keuze? De gebruiker beslist; de groep legt het vast in een test.
-- **Sneller klaar:** de test van de volgende eis schrijven voordat er code is, of de bugkaarten van een andere groep lezen.
+- **Sneller klaar:** de extra opdracht: een fout vinden terwijl alle tests groen zijn.
 - **Meer steun nodig:** het voorbeeld van de aanwezigheidslijst op het werkblad.
 
 ## Misconcepties
