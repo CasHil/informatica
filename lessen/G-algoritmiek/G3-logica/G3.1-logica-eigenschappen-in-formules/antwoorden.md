@@ -1,4 +1,4 @@
-# Antwoorden G3.1: Logica
+# Antwoorden G3.1: Logica: precies opschrijven wat een programma doet
 
 ## Opdracht 1
 
@@ -42,7 +42,7 @@ De eis is alleen onwaar als de lift overbelast is en toch rijdt.
 
 **b en c.** `(False, False, True)`: deur niet dicht, niet overbelast, knop ingedrukt. De functie geeft `True and not False = True`, dus de lift rijdt met een open deur: r waar en d onwaar. Dat is een tegenvoorbeeld. Het is de enige van de acht combinaties.
 
-**d.** `return deur_dicht and knop and not overbelast`. Bij `(False, False, True)` geeft dat `False`: de eis klopt. De andere combinaties blijven goed: de lift rijdt alleen als de deur dicht is.
+**d.** `return deur_dicht and knop and not overbelast`. Bij `(False, False, True)` geeft dat `False`: de eis klopt. De andere combinaties blijven goed: de lift rijdt alleen als de deur dicht is. `return False` voldoet ook aan de eis, maar dan rijdt de lift nooit: niet goed.
 
 **e en f.** Voorspelling: één tegenvoorbeeld (zie b en c). Eerste keer: `Tegenvoorbeeld: False False True`. Na de verbetering: geen uitvoer. **g.** Met drie ja-nee-invoeren zijn er maar 2³ = 8 gevallen. Dan kun je alle gevallen nalopen en niet alleen een paar tests doen; bij gewone getallen kan dat niet. (Het bestand `lift.py` bevat de eerste versie.)
 
@@ -89,8 +89,10 @@ De eis is alleen onwaar als de lift overbelast is en toch rijdt.
 
 **c en d.** Eis 2 wordt (k ∧ ¬o) → r: knop ingedrukt en niet overbelast, dan rijden. Controle: bij o waar is k ∧ ¬o onwaar, dus de eis is waar; bij o = W, k = W, r = O zijn nu eis 1 (W) en eis 2 (W) beide waar. Voor o onwaar verandert niets.
 
+**e. (extra)** Bijvoorbeeld p → (p ∨ q). In alle vier de rijen is de formule W: is p waar, dan is p ∨ q ook waar. Ook p → p en p ∨ ¬p zijn goed. Aan zo'n eis heb je niets: elk programma voldoet eraan, dus hij vindt nooit een fout.
+
 ## Exit-ticket
 
 1. a → d. Veelgemaakte antwoorden: d → a (de zin omgedraaid) en a ∧ d (het gelezen als "en").
 2. Alleen als p waar is en q onwaar. Veelgemaakte antwoorden: onwaar als p onwaar is, onwaar als q onwaar is, en onwaar als p en q allebei onwaar zijn.
-3. Een invoer waarbij g waar is en m waar is: de pas is geblokkeerd en het programma geeft toch `True`. Veelgemaakte antwoorden: een invoer met g waar en m onwaar (dat is precies wat de eis wil) en een invoer met g onwaar.
+3. Een bedrag groter dan het saldo en kleiner dan 100, bijvoorbeeld saldo 50 en bedrag 80: de functie geeft toch `True`. Veelgemaakte antwoorden: een bedrag dat binnen het saldo past, zoals saldo 50 en bedrag 20 (dan is de eis niet gebroken), en een bedrag van 100 of meer, zoals 150 (dan geeft de functie `False`).

@@ -1,4 +1,4 @@
-# Antwoorden G1.6: P en NP
+# Antwoorden G1.6: P en NP: makkelijk te controleren, moeilijk te vinden
 
 ## Opdracht 1
 
@@ -9,11 +9,11 @@
 | Groep met som 267? | een groep getallen | optellen en vergelijken met 267 | NP |
 | Kaart met 3 kleuren? | een kleur per gebied | bij elke grens kijken of de kleuren verschillen | NP |
 | Rugzak met minstens 20 punten en hoogstens 10 kilo? | een keuze van voorwerpen | gewicht en punten optellen | NP |
-| Sorteer de lijst | een gesorteerde lijst | buren vergelijken, en nagaan dat het dezelfde getallen zijn | P |
+| Route van A naar B korter dan 10 km? | een route | afstanden optellen en vergelijken met 10 | P |
 | Rondreis van minder dan 900 km? | een rondreis | elke stad één keer, afstanden optellen | NP |
 | Is dit de kortste rondreis? | een rondreis | alle andere rondreizen vergelijken | ? |
 
-NP bij kleuren, rugzak en rondreis: een voorstel is snel te controleren, en voor zover bekend kent niemand een snelle manier om het te vinden. Sorteren kun je zelf snel, dus P (en daarmee ook NP). Wie bij sorteren NP schrijft, heeft het niet fout, maar mist het kleinste hokje: vraag "Kun je het ook zelf snel?". Bij "is dit de kortste?" moet je alle rondreizen langs; dat is niet snel.
+NP bij kleuren, rugzak en rondreis: een voorstel is snel te controleren, en voor zover bekend kent niemand een snelle manier om het te vinden. De route van A naar B zit in P (en daarmee ook in NP): de methode van B1.9 vindt de kortste route snel. Wie daar NP schrijft, heeft het niet fout, maar mist het kleinste hokje: vraag "Kun je het ook zelf snel?". Bij "is dit de kortste?" moet je alle rondreizen langs; dat is niet snel.
 
 **b.** Als je een probleem zelf snel oplost, heb je het voorstel niet eens nodig: je rekent zelf snel uit of het antwoord ja is. Dus kun je een ja-antwoord ook snel controleren. Dat is ook snel, dus het probleem zit in NP.
 
