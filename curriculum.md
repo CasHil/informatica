@@ -305,8 +305,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | L4.1 | [Afluisteren, vervalsen en platleggen](lessen/L-netwerken/L4-netwerkbeveiliging/L4.1-afluisteren-vervalsen-platleggen/lesplan.md) | hv |
 | L4.2 | [Verdedigen: TLS, firewalls en VPN](lessen/L-netwerken/L4-netwerkbeveiliging/L4.2-verdedigen-tls-firewall-vpn/lesplan.md) | hv |
 | L4.3 | [Eindopdracht: een netwerk ontwerpen en beveiligen](lessen/L-netwerken/L4-netwerkbeveiliging/L4.3-eindopdracht-netwerk-ontwerpen-beveiligen/lesplan.md) | hv |
-| L1.5 | [Practicum: je eigen protocol](lessen/L-netwerken/L1-protocollen/L1.5-practicum-je-eigen-protocol/lesplan.md) | v |
-| L3.2 | [Het eens worden zonder baas](lessen/L-netwerken/L3-architecturen/L3.2-het-eens-worden-zonder-baas/lesplan.md) | v |
+| L1.5 | [Practicum: je eigen protocol ontwerpen](lessen/L-netwerken/L1-protocollen/L1.5-practicum-je-eigen-protocol/lesplan.md) | v |
+| L3.2 | [Hoe computers het eens worden zonder baas](lessen/L-netwerken/L3-architecturen/L3.2-het-eens-worden-zonder-baas/lesplan.md) | v |
 
 #### M: Physical computing
 

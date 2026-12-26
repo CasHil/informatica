@@ -1,4 +1,4 @@
-# Antwoorden L3.2: Het eens worden zonder baas
+# Antwoorden L3.2: Hoe computers het eens worden zonder baas
 
 Alle getallen komen uit `consensus.py` met `zaad=1` en 10000 keer draaien. Een andere uitkomst is er alleen als een leerling het zaad of het aantal keren verandert; dan klopt "ongeveer" nog steeds, met een paar tienden verschil.
 
@@ -141,5 +141,5 @@ for n in range(3, 10):
 
 1. (I, doel 1) Twee meerderheden delen altijd een knoop, en die knoop zegt maar één keer ja: dus kunnen er niet twee verschillende besluiten slagen. Bij de helft passen twee groepen naast elkaar. Veelgemaakte fouten: "een meerderheid is eerlijker", "dan zijn de meeste knopen blij" of "dan is het sneller". Die leerling mist de gedeelde knoop.
 2. (T1, doel 2) Meerderheid van 7 is 4; er mogen er 7 min 4, dus 3 uitvallen. Veelgemaakte fouten: 3 en 4 omgedraaid, of 3 als meerderheid (de helft afgerond) met 4 uitvallers.
-3. (T2, doel 3) Nee: 3 werkende knopen is minder dan de meerderheid van 6, namelijk 4. Er wordt niets besloten; de kaart blijft vrij tot er weer genoeg knopen werken. Liever geen besluit dan een fout besluit. Veelgemaakte fouten: "ja, want 3 is de helft van 6" of "nee, het systeem is kapot".
+3. (T2, doel 3) Nee: een meerderheid van 10 is 6 en er werken er maar 5. Er wordt niets besloten; de kaart blijft vrij tot er weer genoeg knopen werken. Liever geen besluit dan een fout besluit. Veelgemaakte fouten: "ja, want 5 is de helft van 10" of "nee, het systeem is kapot".
 4. Open vraag, geen label. Sorteer op vraag 1.

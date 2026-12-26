@@ -1,6 +1,8 @@
-# Werkblad L1.5: Practicum: je eigen protocol
+# Werkblad L1.5: Practicum: je eigen protocol ontwerpen
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je schrijft in Python regels waarmee een bericht heel aankomt, en je test ze.
 
 Je docent deelt `kanaal.py` en `protocol.py` uit; zet ze in dezelfde map. In `protocol.py` staan `test` en `test_alles` al klaar. Daarin schrijf je twee functies: `zender` en `ontvanger`. `staat` is een dictionary waarin de zender en de ontvanger bijhouden wat ze weten. Het kanaal raakt onderweg pakketjes en bevestigingen kwijt. Een test draait twintig keer met ander geluk en laat drie getallen zien:
 
@@ -55,6 +57,8 @@ Regel: ........
 
 **b.** Typ de zender over in `protocol.py`.
 
+`lijst.remove(x)` haalt x uit de lijst. Staat x er niet in, dan stopt het programma met een fout.
+
 **c.** Voorspel op welk kanaal de zender de meeste berichten verstuurt. ........
 
 **d.** Draai `test_alles(zender, ontvanger)` en vul de tabel in. Klopt je voorspelling?
@@ -77,6 +81,8 @@ Op "druk" laat het kanaal hoogstens vier pakketjes per ronde door. De rest valt 
 Het aantal pakketjes dat de zender per ronde stuurt, heet het **venster**.
 
 **b.** Laat de zender hoogstens `venster` pakketjes per ronde sturen. Zet daarvoor in de lus over `staat["open"]`, vóór de regel met `append`:
+
+`break` stopt de lus meteen.
 
 ```python
         if len(uit) == staat.get("venster", 99):
@@ -150,21 +156,35 @@ ValueError: list.remove(x): x not in list
 
 ## Opdracht 4: bouw een time-out in (verdieping)
 
-Op "ver weg" doet alles er een ronde langer over: een pakketje is een ronde onderweg, en de bevestiging daarna twee rondes. Jouw zender stuurt elke ronde opnieuw wat nog open staat, ook als de bevestiging al onderweg is.
+Op "ver weg" doet alles er een ronde langer over. Jouw zender stuurt elke ronde opnieuw wat nog open staat, ook als de bevestiging al onderweg is.
 
 **a.** Hoeveel berichten verstuurt jouw protocol gemiddeld op "ver weg"? ........
 
-**b.** Laat de zender per nummer onthouden in welke ronde hij het stuurde, en het pas opnieuw sturen als er minstens `timeout` rondes voorbij zijn. Gebruik deze regels. De puntjes (`...`) zijn de regels die er al staan:
+**b.** Laat de zender per nummer onthouden in welke ronde hij het stuurde. Hij stuurt het pas opnieuw als er minstens `timeout` rondes voorbij zijn.
+
+`continue` gaat meteen door naar het volgende nummer. De regels met `# nieuw` komen erbij:
 
 ```python
-if ronde == 1:
-    staat["laatst"] = {}
-...
-for nummer in staat["open"]:
-    if nummer in staat["laatst"] and ronde - staat["laatst"][nummer] < staat.get("timeout", 1):
-        continue
-    ...
-    staat["laatst"][nummer] = ronde
+def zender(staat, ronde, bevestigd):
+    if ronde == 1:
+        staat["open"] = list(range(len(staat["stukken"])))
+        staat["laatst"] = {}                                      # nieuw
+    for nummer in bevestigd:
+        if nummer in staat["open"]:
+            staat["open"].remove(nummer)
+    if not staat["open"]:
+        staat["klaar"] = True
+    uit = []
+    for nummer in staat["open"]:
+        if nummer in staat["laatst"]:                             # nieuw
+            gewacht = ronde - staat["laatst"][nummer]             # nieuw
+            if gewacht < staat.get("timeout", 1):                 # nieuw
+                continue                                          # nieuw
+        if len(uit) == staat.get("venster", 99):
+            break
+        uit.append((nummer, staat["stukken"][nummer]))
+        staat["laatst"][nummer] = ronde                           # nieuw
+    return uit
 ```
 
 **c.** Draai `test(zender, ontvanger, "ver weg", timeout=t)` voor t van 1 tot en met 5.
@@ -211,3 +231,19 @@ Draai `test(zender, ontvanger, "mijn")`. Kies de getallen zo dat je protocol zon
 ........................................................................................
 
 ........................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Bij a: kijk in de ontvanger waar het woord wordt bewaard.
+- **Opdracht 1, hint 2.** Bij c: kijk in de tabel met kanalen. Waar moet de zender vaker hetzelfde sturen?
+- **Opdracht 2, hint 1.** Zet de `if` met `break` binnen de `for`, met evenveel inspringen als `uit.append`.
+- **Opdracht 2, hint 2.** Bij d: kijk per venster naar twee dingen: hoe snel en hoe duur.
+- **Opdracht 3, hint 1.** Vergelijk "rustig" met de andere kanalen. Wat gebeurt daar niet?
+- **Opdracht 3, hint 2.** Bij c: leg de rondes van protocol 2 naast die van protocol 1.
+- **Opdracht 3, hint 3.** Bij e: lees de foutmelding. In welke regel van de zender komt dat woord voor?
+- **Opdracht 4, hint 1.** Kijk naar de regels met `# nieuw`. Wanneer slaat `continue` een nummer over?
+- **Opdracht 4, hint 2.** Bij d: volg één pakketje dat in ronde 1 vertrekt. In welke ronde hoort de zender iets?
+- **Opdracht 5, hint 1.** Vergelijk per kanaal met de tabel van opdracht 1d.
+- **Opdracht 5, hint 2.** Bij c: begin met veel verlies en kijk wat er bij verstuurd gebeurt.

@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "dubbel-verkocht-voorkomen",
     "titel": "Dubbel verkocht voorkomen",
-    "intro": "Vijf **knopen** bewaren elk een kopie van de lijst en zeggen ja tegen de eerste die om de laatste concertkaart vraagt. Sam en Noor vragen tegelijk; de **drempel** is het aantal ja's dat je nodig hebt. Klik op **Volgende**: de drempel gaat stap voor stap van 1 naar 3.",
+    "intro": "Kunnen Sam en Noor allebei de laatste kaart krijgen? Vijf computers, de **knopen**, bewaren elk een kopie van de lijst. Klik op **Start** en tel de ja's.",
     "begrippen": [
       {
         "term": "Knoop",
@@ -44,7 +44,7 @@
     "dia": 9,
     "slug": "twee-meerderheden-overlappen",
     "titel": "Twee meerderheden overlappen",
-    "intro": "Sam en Noor willen allebei ja's van een groep knopen. Je zet hun groepen zo ver mogelijk uit elkaar. Klik op **Volgende** en kijk of ze naast elkaar passen.",
+    "intro": "Passen twee groepen van knopen altijd naast elkaar? Sam en Noor willen allebei ja's van een groep. Klik op **Start** en kijk naar de gekleurde vakjes.",
     "begrippen": [
       {
         "term": "Knoop",
@@ -80,7 +80,7 @@
     "dia": 11,
     "slug": "hoeveel-knopen-mogen-uitvallen",
     "titel": "Hoeveel knopen mogen uitvallen",
-    "intro": "Klik op **Volgende** om knopen een voor een uit te zetten. Kijk wanneer de groep niet meer kan besluiten. Je kunt ook het aantal knopen veranderen.",
+    "intro": "Hoeveel knopen mogen uitvallen voordat niemand kan besluiten? Klik op **Start** om knopen een voor een uit te zetten. Je kunt ook het aantal knopen veranderen.",
     "begrippen": [
       {
         "term": "Knoop",
