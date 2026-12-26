@@ -9,7 +9,7 @@ layout: cover
 
 # Het stopprobleem
 
-Wat geen computer kan
+Kan een computer alles, als hij maar snel genoeg is?
 
 <!--
 Les G2.3. Vorige les: een Turingmachine programmeren (G2.2). Volgende les: practicum, een moeilijk probleem aanpakken (G2.4).
@@ -54,10 +54,10 @@ while n != 1:
     stappen = stappen + 1
 ```
 
-Doe het met n = 6. Kies dan zelf een n van 1 tot 20.
+Schrijf elk getal van `n` op. Begin met 6, kies dan zelf.
 
 <!--
-ONTDEKKEN (0:03 tot 0:07). Tweetallen, op papier. Eerst samen n = 6 met de hand: 6, 3, 10, 5, 16, 8, 4, 2, 1. Acht stappen. Ik leg niet uit waarom het zo werkt; het programma is een recept: even, delen door twee; oneven, keer drie plus één.
+ONTDEKKEN (0:03 tot 0:07). Tweetallen, op een kladblaadje; het werkblad deel ik pas uit bij slide 16. Eerst samen n = 6 met de hand: 6, 3, 10, 5, 16, 8, 4, 2, 1. Acht stappen. Ik leg niet uit waarom het zo werkt; het programma is een recept: even, delen door twee; oneven, keer drie plus één.
 Dan kiest elk tweetal een eigen n van 1 tot 20 en telt de stappen. Wie heeft de meeste stappen? Het verschil: sommigen krijgen er 3, anderen 20. De meeste stappen onder 20 zijn 20 (n = 18 en n = 19).
 Ik zeg niet dat het het 3n+1-probleem heet en ook niet dat niemand het snapt. Ik loop rond en kijk of ze het goed uitrekenen (veel fouten bij oneven: 3n+1, niet 3(n+1)).
 Vragen die helpen: "Stopt het altijd voor jouw getal?" (ja) "En voor het getal van je buur?" (ja) "Voor alle getallen?"
@@ -101,9 +101,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitleggen: waarom een uur wachten niet werkt
-- Navertellen: het bewijs met dwars
-- Indelen: makkelijk, te traag of onmogelijk
+- Uitleggen waarom een uur wachten niet werkt
+- Het bewijs met `dwars` navertellen
+- Te traag en onmogelijk uit elkaar houden
 
 </Stagger>
 
@@ -116,7 +116,7 @@ Doel 1 wordt gecontroleerd bij controle 1 en 2 en in het exit-ticket (vraag 1). 
 
 ---
 
-# We noemen dat programma stopt
+# Stel dat er een programma `stopt` bestaat
 
 ```python
 stopt(programma, invoer)
@@ -124,7 +124,7 @@ stopt(programma, invoer)
 # False: programma(invoer) gaat eeuwig door
 ```
 
-Altijd een antwoord. Nooit "weet ik niet".
+Het geeft altijd `True` of `False`. Nooit "weet ik niet".
 
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de vraag precies maken. We zoeken een programma stopt dat voor elk programma en elke invoer na korte tijd zegt: True of False. Niet "misschien", niet "ik ben nog bezig".
@@ -184,8 +184,8 @@ def dwars(programma):
     # anders stopt dwars meteen
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">stopt zegt True: dwars gaat eeuwig door.</div>
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">stopt zegt False: dwars stopt meteen.</div>
+<p v-click>Zegt <code>stopt</code> True? Dan gaat <code>dwars</code> eeuwig door.</p>
+<p v-click>Zegt <code>stopt</code> False? Dan stopt <code>dwars</code> meteen.</p>
 
 <!--
 UITLEG stap 3 (0:17 tot 0:19). Eén nieuw idee: dwars. Stel dat stopt bestond. Dan kunnen we dit schrijven. Het programma vraagt aan stopt: stopt `programma` als je het zichzelf geeft? Zegt stopt "ja, stopt", dan blijft dwars eeuwig doorgaan (`while True: pass` doet niets, eindeloos). Zegt stopt "nee", dan stopt dwars meteen.
@@ -274,7 +274,7 @@ clicks: 1
 
 # Wat betekent "onberekenbaar"?
 
-<Keuze :opties="['Nog niemand is slim genoeg', 'Het duurt te lang', 'Het werkt alleen op oude computers', 'Geen enkel programma kan het, ook later niet']" :goed="3" />
+<Keuze :opties="['Nog niemand is slim genoeg', 'Het duurt te lang', 'Het werkt alleen op oude computers', 'Er komt nooit een programma dat het altijd kan']" :goed="3" />
 
 <!--
 CONTROLE 5 (0:27 tot 0:28), doel 3. De klas gebruikt de wisbordjes, daarna klik ik.
@@ -289,19 +289,21 @@ clicks: 3
 
 # Makkelijk, te traag of onmogelijk?
 
+Schrijf per vraag M, T of O op.
+
 <table>
 <thead><tr><th>Vraag</th><th>Antwoord</th></tr></thead>
 <tbody>
 <tr><td>Staat er <code>while True</code> in dit programma?</td><td><span v-click="1">Makkelijk: zoek in de tekst</span></td></tr>
-<tr><td>Wat is de kortste route langs 40 steden?</td><td><span v-click="2">Te traag: veel te veel routes</span></td></tr>
-<tr><td>Gaat dit programma ooit eeuwig door?</td><td><span v-click="3">Onmogelijk voor alle programma's</span></td></tr>
+<tr><td>Wat is de beste rugzak uit 100 voorwerpen?</td><td><span v-click="2">Te traag: veel te veel rugzakken</span></td></tr>
+<tr><td>Is dit programma ooit klaar, welk programma je ook geeft?</td><td><span v-click="3">Onmogelijk voor alle programma's</span></td></tr>
 </tbody>
 </table>
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 6 (0:28 tot 0:32), doel 3. Per rij schrijft iedereen op het wisbordje M (makkelijk), T (te traag) of O (onmogelijk) en houdt het op mijn teken omhoog. Dan klik ik.
+BEGELEIDE INOEFENING en CONTROLE 6 (0:28 tot 0:32), doel 3. Nu deel ik het werkblad uit: dit is opdracht 2. Per rij schrijft iedereen op het wisbordje M (makkelijk), T (te traag) of O (onmogelijk) en houdt het op mijn teken omhoog. Dan klik ik.
 Ik doe rij 1 (hardop): "Staat er `while True`? Dat is zoeken in tekst. Ik hoef het programma niet uit te voeren. Makkelijk." Dit is het verschil tussen kijken naar wat er staat en uitrekenen wat het doet.
-Wij doen rij 2 op het wisbordje; ik help met een vraag ("Bestaat er een programma dat het kan uitrekenen, of niet?"): te traag (G1.3: bij 40 steden zijn er ongeveer 10^46 routes). Wie O kiest, haalt onberekenbaar en te traag door elkaar: er bestaat wel een programma.
+Wij doen rij 2 op het wisbordje; ik help met een vraag ("Bestaat er een programma dat het kan uitrekenen, of niet?"): te traag (G1.4: bij 100 voorwerpen zijn er 2^100, ongeveer 10^30, rugzakken). Wie O kiest, haalt onberekenbaar en te traag door elkaar: er bestaat wel een programma.
 Jij doet rij 3: de klas antwoordt: onmogelijk. Wie T kiest, denkt dat het een kwestie van tijd is: een uur wachten is geen antwoord (controle 2).
 Ik ga door als ongeveer 80% rij 2 en 3 goed heeft. Anders ga ik terug naar slide 14.
 -->
@@ -310,16 +312,12 @@ Ik ga door als ongeveer 80% rij 2 en 3 goed heeft. Anders ga ik terug naar slide
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 3, 4 en 5
-- Vwo: opdracht 3, 4 en 6
+- Havo: 3, 4, 5ab. Vwo: 3, 4, 6abc
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
+- Klaar? Schrijf de functie van 7c op papier
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Begin aan opdracht 7.
-
-</div>
+Thuis havo: 5c, 7a en 7b. Thuis vwo: 5, 6d, 7a en 7b.
 
 <Timer :minuten="12" />
 
@@ -327,7 +325,7 @@ Klaar? Begin aan opdracht 7.
 ZELFSTANDIG WERKEN (0:32 tot 0:44). Begin pas als controle 5 en 6 goed gingen.
 Opdracht 2 (makkelijk, te traag of onmogelijk) hebben ze net samen gedaan. Wie nog twijfelt, begint bij opdracht 3.
 Tijdsindeling, 12 minuten met opstarten: havo opdracht 3 vier minuten, opdracht 4 vier minuten, opdracht 5 drie minuten. Vwo: opdracht 3 drie minuten, opdracht 4 drie minuten, opdracht 6 vijf minuten. Alles op papier.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; wat niet af is, is huiswerk) en klaar (opdracht 7).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee, geen cijfer; wat niet af is, is huiswerk) en klaar (de functie van 7c op papier).
 Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Welke aanname maak je hier?".
 Wat niet af is, is huiswerk (zie lesplan). Opdracht 7 (Python) is huiswerk en heeft een computer nodig.
 Gingen controle 5 en 6 slecht, dan doe ik opdracht 4 nog een keer klassikaal. Wie bij controle 5 of 6 fout had, werkt eerst met mij aan opdracht 3.
@@ -338,7 +336,7 @@ Gingen controle 5 en 6 slecht, dan doe ik opdracht 4 nog een keer klassikaal. Wi
 # Wat neem je mee uit deze les?
 
 1. Waarom kun je het stopprobleem niet oplossen door een uur te wachten?
-2. Wat doet dwars(dwars) als stopt "True" zegt? En wat is dan de fout?
+2. `stopt` zegt True over `dwars(dwars)`. Waar zit de tegenspraak?
 3. Noem iets wat onmogelijk is en iets wat alleen te traag is.
 
 <!--
