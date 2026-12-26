@@ -1,4 +1,4 @@
-# Antwoorden G2.4: Practicum: een moeilijk probleem aanpakken
+# Antwoorden G2.4: Practicum: een moeilijk probleem aanpakken met een programma
 
 Alles in deze antwoorden is met Python 3 nagerekend. Wat afhangt van de computer van de leerling (tijden) staat erbij met een bereik en de manier waarop je het nakijkt. Tijden hieronder zijn gemeten op één laptop (een drukke machine, dus iets grillig); de leerlingen zien andere getallen.
 
@@ -6,7 +6,7 @@ Alles in deze antwoorden is met Python 3 nagerekend. Wat afhangt van de computer
 
 - **Slide 2 (ophaalvraag):** C (30%). **Slide 7 (controle 1):** B (2,6 s). **Slide 9 (controle 2):** D (11 steden). **Slide 11 (controle 3):** A (20%). **Slide 12 (controle 4):** C (meet nog een paar kaarten). De betekenis van de foute antwoorden staat in het lesplan.
 - **Slide 3, schatting voor 11 steden:** geen goed of fout bij het schatten. Rekent de leerling met 10 keer zoveel (17 s), dan heeft de leerling het idee. Wie 2 of 3 seconden schat, denkt lineair.
-- **Exit-ticket:** 1: 36 minuten (3 minuten × 12), doel 1. Veelgemaakte antwoorden: 4 of 15 minuten (een stad erbij opgeteld in plaats van vermenigvuldigd) en 6 minuten (twee keer zoveel). 2: 15% (6 : 40 = 0,15), doel 2. Veelgemaakte antwoorden: 6% (het verschil) en 87% (40 : 46). 3: n en tijd uit de eigen meetkaart; de eenheid (seconden) hoort erbij, doel 3. Veelgemaakt: een grens zonder eenheid of zonder rekensom.
+- **Exit-ticket:** 1: 520 minuten, bijna 9 uur (40 minuten × 13), doel 1. Veelgemaakte antwoorden: 41 of 53 minuten (1 of 13 erbij opgeteld), 80 minuten (twee keer zoveel) en 560 minuten (keer 14). 2: 15% (6 : 40 = 0,15), doel 2. Veelgemaakte antwoorden: 6% (het verschil) en 87% (40 : 46). 3: n en tijd uit de eigen meetkaart; de eenheid (seconden) hoort erbij, doel 3. Veelgemaakt: een grens zonder eenheid of zonder rekensom.
 
 ## De bestanden en wat ze afdrukken
 
@@ -70,7 +70,7 @@ Er is geen vast goed antwoord; de kaart wordt in G2.5 beoordeeld (onderdeel 1 en
 | | Mijn uitkomst |
 | --- | --- |
 | 1 | n = 10, tijd = 1,7 s |
-| 2 | factor 10 (van 10 naar 11 steden: ongeveer 10 keer zoveel) |
+| 2 | A: van 10 naar 11 steden is het × 10. B: × 2 per voorwerp |
 | 3 | grens van een minuut: 11 steden |
 | 4 | 12 steden: 187 s, ongeveer 3 minuten |
 | 5 | 16%, 3%, 23% |
@@ -82,9 +82,9 @@ Een kaart die ik zou terugsturen: de metingen zonder eenheid ("10 steden 1,7"), 
 
 ## De lijst voor de regelvragen
 
-Eén regel per leerling, ingevuld bij mijlpaal 2. Niveaus en wegingen: zie het beoordelingsmodel in de antwoorden van G2.5.
+Eén regel per tweetal, ingevuld bij mijlpaal 2. Niveaus en wegingen: zie het beoordelingsmodel in de antwoorden van G2.5.
 
-| Leerling | Tweetal en spoor | Mijlpaal 1 | Mijlpaal 2 | Regelvraag (wat ik vroeg) | Niveau 0 tot 3 | Mijlpaal 3 |
+| Wie antwoordde | Tweetal en spoor | Mijlpaal 1 | Mijlpaal 2 | Regelvraag (wat ik vroeg) | Niveau 0 tot 3 | Mijlpaal 3 |
 | --- | --- | --- | --- | --- | --- | --- |
 | | | | | | | |
 | | | | | | | |
@@ -99,6 +99,10 @@ Goede regelvragen en wat ik verwacht:
 | "Wat verandert er aan de grens als je computer twee keer zo snel is?" | "Spoor B: één voorwerp meer, spoor A: soms niets, want de factor is groter dan 2." Vwo: legt uit waarom |
 | "Waar komt dit getal vandaan?" (wijs er een aan op de kaart) | Wijst de meting, de som of de regel aan; niet "dat stond er al" |
 
+**4b (extra).** Spoor A, bijvoorbeeld thuis op 0 en steden op -3, 2, 6 en 16: gulzig gaat 0, 2, 6, -3, 16, 0, samen 50. De beste ronde is 38: 32% langer. Elke weg met meer dan 30% en een juiste som is goed.
+
+Spoor B, bijvoorbeeld een voorwerp van 1 kilo met 2 punten en een van 20 kilo met 20 punten. Gulzig neemt eerst het lichte (2 punten per kilo), daarna past het zware niet meer: 2 punten. Het beste is 20 punten. Gulzig haalt 10%.
+
 ## Eigen werk en hulp
 
-Dezelfde afspraak als bij het eigen programma (D1.22 tot en met D1.25): hulp vragen om iets te begrijpen mag altijd, en de leerling moet elke regel van de meetkaart kunnen uitleggen. Of een AI-hulp mag, beslis ik vooraf en zeg ik bij de opzet; in het logboek op het werkblad schrijft de leerling op welke hulp er was. Dit practicum levert getallen op die verschillen per computer en per kaart: een meetkaart met precies mijn getallen is dus verdacht, en een gesprek over "waar komt dit getal vandaan" is de controle. In G2.5 volgt dezelfde regel, met een mondelinge vraag per leerling.
+Dezelfde afspraak als bij het eigen programma (D1.22 tot en met D1.25): hulp vragen om iets te begrijpen mag altijd, en de leerling moet elke regel van de meetkaart kunnen uitleggen. Dit practicum levert getallen op die verschillen per computer en per kaart: een meetkaart met precies mijn getallen is dus verdacht, en een gesprek over "waar komt dit getal vandaan" is de controle. In G2.5 volgt dezelfde regel, met een mondelinge vraag per leerling.
