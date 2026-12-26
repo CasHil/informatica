@@ -64,8 +64,8 @@ Taal: Python.
 
 | Code | Les | Eindtermen | Niveau |
 | --- | --- | --- | --- |
-| D1.1 | [Je eerste programma: opdrachten in volgorde](lessen/D-programmeren/D1-ontwikkelen/D1.1-eerste-programma/lesplan.md) | D1, A5 | hv |
-| D1.2 | [Variabelen: een naam voor een waarde](lessen/D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md) | D1 | hv |
+| D1.1 | [Je eerste programma in Python](lessen/D-programmeren/D1-ontwikkelen/D1.1-eerste-programma/lesplan.md) | D1, A5 | hv |
+| D1.2 | [Variabelen: waarden onthouden](lessen/D-programmeren/D1-ontwikkelen/D1.2-variabelen/lesplan.md) | D1 | hv |
 | D1.3 | [Invoer en datatypes](lessen/D-programmeren/D1-ontwikkelen/D1.3-invoer-en-datatypes/lesplan.md) | D1 | hv |
 | D1.4 | [Rekenen en expressies](lessen/D-programmeren/D1-ontwikkelen/D1.4-rekenen-en-expressies/lesplan.md) | D1 | hv |
 | D1.5 | [Keuzes maken met if en else](lessen/D-programmeren/D1-ontwikkelen/D1.5-if-en-else/lesplan.md) | D1 | hv |
