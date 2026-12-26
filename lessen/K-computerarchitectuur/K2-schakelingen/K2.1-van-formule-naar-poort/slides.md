@@ -12,7 +12,7 @@ layout: cover
 Hoe voert een chip AND, OR en NOT uit?
 
 <!--
-Les K2.1. Vorige les: K1.2 (tabellen en vereenvoudigen). Volgende les: K2.2 (optellen met poorten).
+Les K2.1. Vorige les: K1.2 (tabellen en vereenvoudigen). Volgende les: K2.2 (optellen met logische poorten).
 Klaarleggen: wisbordjes en stiften, werkblad K2.1 (één per leerling), exit-tickets, papier om schakelingen te tekenen.
 -->
 
@@ -329,7 +329,7 @@ layout: end
 
 # Kun je er ook mee optellen?
 
-Volgende les: optellen met poorten
+Volgende les: optellen met logische poorten
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op K2.2: met poorten kun je rekenen, ook optellen. Eén bit plus één bit: hoe zou je dat met AND, OR en NOT doen?
