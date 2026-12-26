@@ -2,6 +2,8 @@
 
 Namen van het tweetal: ............................................  Klas: ..............
 
+**Dit leer je.** Je bedenkt een gebruiker voor een app en schrijft op wat die meemaakt.
+
 Je maakt samen een persona en een scenario voor een app. Bewaar dit werkblad, want je hebt het volgende les nodig.
 
 ## Opdracht 1: Kies een app
@@ -18,7 +20,7 @@ Onze app: ..............................
 
 ## Opdracht 2: Interview een gebruiker
 
-Stel deze twee vragen aan iemand die zo'n app gebruikt. Havo vraagt het aan elkaar, vwo aan een leerling van een ander tweetal. Schrijf de antwoorden in je eigen woorden op, zonder naam.
+Stel deze twee vragen aan elkaar. (vwo) Stel ze aan een leerling van een ander tweetal. Schrijf de antwoorden in je eigen woorden op, zonder naam. Gebruikt de ander zo'n app niet? Vraag dan wanneer die hem zou gebruiken.
 
 1. Wanneer gebruik je zo'n app? ......................................................................
 2. Wat ergert je daaraan? ......................................................................
@@ -32,8 +34,6 @@ Bedenk een persoon op basis van de antwoorden bij opdracht 2. Vul de tabel in, z
 | Naam en leeftijd (bedacht) | |
 | Doel in de app (een taak, geen "sporten") | |
 | Frustratie | |
-
-Kom je niet verder? Begin met "... wil in de app ..." en "... ergert zich eraan dat ...".
 
 Controleer:
 
@@ -70,11 +70,17 @@ Schrijf drie dingen op die je app moet doen of laten. Geef elk ontwerpbesluit ee
 
 Dit is huiswerk.
 
-**a.** Bedenk een tweede persona voor dezelfde app, met een doel dat botst met het doel van je eerste persona. Schrijf dat doel op.
+**a.** Bedenk een tweede persona voor dezelfde app, met een doel dat botst met het doel van je eerste persona. Schrijf de naam en dat doel op.
+
+......................................................................
 
 **b.** Kies voor wie je eerst ontwerpt. Leg in drie zinnen uit waarom.
 
-## Opdracht 7: Controleer je persona op aannames (vwo)
+......................................................................
+
+......................................................................
+
+## Opdracht 7: Controleer je persona op aannames (extra)
 
 Dit is huiswerk.
 
@@ -82,4 +88,29 @@ Een aanname is iets wat je dacht zonder het te weten.
 
 **a.** Schrijf bij leeftijd, doel en frustratie of het uit het gesprek komt of dat je het zelf aannam.
 
+......................................................................
+
 **b.** Schrijf op wat je nog moet vragen om je aannames te controleren.
+
+......................................................................
+
+**c.** Stel dat alles in je persona uit een echt gesprek komt. Kan het dan toch de verkeerde persona zijn om voor te ontwerpen? Leg uit met een voorbeeld.
+
+......................................................................
+
+......................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 2, hint 1.** Denk aan de laatste keer dat je zo'n app opende. Waar was je?
+- **Opdracht 3, hint 1.** Kijk naar Lars op de slides. Kun je zien of zijn doel gelukt is?
+- **Opdracht 3, hint 2.** Begin met "... wil in de app ..." en "... ergert zich eraan dat ...".
+- **Opdracht 4, hint 1.** Kijk naar de frustratie van je persona. Wanneer heeft die daar het meest last van?
+- **Opdracht 4, hint 2.** Begin je eerste zin met waar je persona is en wat er net gebeurde.
+- **Opdracht 5, hint 1.** Lees je scenario. Waar ging het mis?
+- **Opdracht 5, hint 2.** Schrijf eerst wat de app daar moet doen. Zet er dan "want" en de naam achter.
+- **Opdracht 6, hint 1.** Wie opent dezelfde app om een heel andere reden?
+- **Opdracht 7, hint 1.** Leg elk onderdeel van je persona naast de antwoorden van opdracht 2.
+- **Opdracht 7, hint 2.** Kijk bij c naar wie je gesproken hebt. Wie heb je niet gesproken?

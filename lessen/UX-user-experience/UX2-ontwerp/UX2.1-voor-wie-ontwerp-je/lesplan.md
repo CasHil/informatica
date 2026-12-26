@@ -1,6 +1,6 @@
 # Lesplan UX2.1: Persona's en scenario's: voor wie ontwerp je?
 
-Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas heeft al gekozen als Bep van 74 binnenkomt, haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft.
+Vier startschermen voor een bibliotheek-app. Welke is de beste? De klas kiest eerst zelf. Dan komt Bep van 74 binnen, en haar bril ligt in een andere kamer. Daarna Sam, in de bus, met een boekverslag. En Yusuf, met drie kinderboeken die te laat zijn. Elke keer wint een ander scherm. De leerlingen bedenken voor wie ze zelf ontwerpen en onderbouwen hun keuzes met wat die persoon nodig heeft.
 
 | | |
 | --- | --- |
@@ -46,7 +46,7 @@ Vaste woorden: **persona** (een bedachte persoon, gebouwd op wat je weet over ec
 | 0:14 | Voordoen, controle 1 | 9, 10 | Persona van Lars | Zegt de drie vragen mee, schrijft een letter |
 | 0:19 | Uitleg en voordoen, controle 2 | 11, 12, 13 | Het scenario van Lars | Zegt wat elke zin doet |
 | 0:26 | Uitleg, controle 3 | 14, 15 | Besluiten met "want" | Schrijft een letter |
-| 0:30 | Uitleg, controle 4 | 16, 17 | Twee vragen aan echte gebruikers | Schrijft een letter |
+| 0:30 | Uitleg, controle 4 | 16, 17 | Legt uit waar een persona vandaan komt | Schrijft een letter |
 | 0:33 | Zelfstandig werken | 18 | Loopt rond | Werkblad per tweetal |
 | 0:45 | Exit-ticket en vooruitblik | 19, 20 | Deelt briefjes uit | Vult het briefje alleen in |
 
@@ -84,21 +84,9 @@ Vaste woorden: **persona** (een bedachte persoon, gebouwd op wat je weet over ec
 
 **Slide 9, 3 minuten.** De persona van Lars, voor Zaalklaar, een app waarmee je laat weten of je komt trainen. De klas zegt de drie vragen mee: wie is het, wat wil hij, wat gaat er mis?
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Lars, 15. Een naam helpt me aan één mens te denken in plaats van aan jongeren. De naam is niet van iemand die ik ken." |
-| 2 | "Zijn doel is niet sporten, daar kan ik niets mee. Het doel in de app: voor 18:00 laten weten of hij komt trainen. Of dat lukt, kan ik zien." |
-| 3 | "De frustratie: elke keer inloggen en zijn team zoeken tussen veertien teams. Hier zie ik wat ik kan verbeteren." |
+De zinnen per klik staan in de notities.
 
-**Slide 12, 3 minuten.** Het scenario van Lars, een klik per zin.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De aanleiding, waarom nu: Lars fietst naar huis en bedenkt dat hij morgen een toets heeft." |
-| 2 | "Wat hij wil: zijn trainer laten weten dat hij niet komt. Dat is zijn doel, nu in een situatie." |
-| 3 | "Wat hij doet: Zaalklaar openen en weer inloggen. Ik schrijf wat hij doet, geen schermnamen." |
-| 4 | "De hindernis: zijn team zoeken tussen veertien. Dat is zijn frustratie, in actie." |
-| 5 | "De afloop: het lukt pas thuis, te laat. Een oplossing schrijf ik niet; die komt bij het ontwerpen." |
+**Slide 12, 3 minuten.** Het scenario van Lars, een klik per zin. De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -108,15 +96,15 @@ Iedereen antwoordt tegelijk op een wisbordje. Bij controle 1 en 2 overleggen twe
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Welke persona kun je gebruiken om te ontwerpen? | B (Lieke, 16, voor vrijdag een boek) | 1 | Op het bord: "Mila, 17, zoekt een rooster en heeft haast" tegenover "tieners" |
 | 2 | 13 | Welke tekst is een scenario? | C (Lieke staat bij de bushalte, zoekt een boek en geeft het op) | 2 | Slide 12 nog eens: "Wat gebeurt er, in welke volgorde?" |
-| 3 | 15 | Welk besluit steunt op een persona? | A (grote letters, want Bep legt haar bril vaak weg) | 3 | Twee besluiten op het bord: "persona of smaak?" |
-| 4 | 17 | Je maakt een persona: wat doe je eerst? | D (een of twee echte gebruikers vragen) | 1 | Slide 16 nog eens |
+| 3 | 15 | Welk ontwerpbesluit komt uit een persona? | A (grote letters, want Bep legt haar bril vaak weg) | 3 | Twee besluiten op het bord: "persona of smaak?" |
+| 4 | 17 | Welke frustratie komt van echte mensen? | D (twee reizigers zeiden het zelf) | 1 | Slide 16 nog eens |
 
 Wat foute antwoorden betekenen:
 
 - Moment 1, A: een groep in plaats van een persoon. C: een wens zonder persoon. D: de leerling ontwerpt voor zichzelf.
 - Moment 2, A: een lijst functies. B: een eis. D: een regel van de persona.
 - Moment 3, B: smaak als reden. C en D: een groep of "gebruikers" in het algemeen.
-- Moment 4, A: begint bij naam en foto. B: ontwerpt voor zichzelf. C: een gemiddelde persoon die niemand is.
+- Moment 4, A: een gok over een hele groep. B: ontwerpt voor zichzelf. C: een gemiddelde dat van niemand is.
 
 ## Zelfstandig werken
 
@@ -129,6 +117,8 @@ Zeg dan:
 1. "Maak in je tweetal opdracht 1 tot en met 4. Vwo stelt de vragen van opdracht 2 aan een ander tweetal."
 2. "De eerste twee minuten werk je zonder hulp. Vast? Eerst je buur, dan ik."
 3. "Klaar? Begin aan opdracht 5. Bewaar het werkblad voor de volgende les."
+
+Achteraan op het werkblad staan hints. Laat een leerling er één tegelijk lezen.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -175,6 +165,6 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 bij minder dan 80% go
 ## Materiaal
 
 - De [dia's](slides.md). Slide 5, 9 en 12 zijn animaties: elke klik is één stap.
-- Het [werkblad](werkblad.md), één per tweetal.
+- Het [werkblad](werkblad.md), één per tweetal. Deel het pas uit bij slide 18.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Er zijn geen echte merken of personen gebruikt. Persona's en scenario's zijn gangbare ontwerpmethoden; de lesversie is klein.

@@ -63,6 +63,8 @@ Goed is: een besluit met een "want" dat naar de persona wijst. Fout is: "want ik
 
 **b.** (I) Controleren: nog twee leerlingen vragen of zij dit ook ervaren. Goed is: onderscheid tussen gevraagd en aangenomen, en een concrete vervolgvraag.
 
+**c.** (I) Ja. Eén gesprek kan van iemand zijn die de app heel anders gebruikt dan de meeste gebruikers. Voorbeeld: Fenna pakt elke ochtend dezelfde bus, maar veel reizigers zoeken juist een nieuwe route. Goed is: een voorbeeld en de reden dat één echte persoon niet voor iedereen spreekt.
+
 ## Exit-ticket
 
 1. (T2) Voorbeeld: Lieke, 17, wil weten of haar bus van 8:05 op tijd is; ze ergert zich eraan dat de app elke keer vraagt in te loggen. (doel 1) Veelgemaakte antwoorden: een groep ("scholieren"), een doel dat geen taak is ("naar school gaan") of geen frustratie.
