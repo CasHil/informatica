@@ -86,12 +86,7 @@ Bij elke klik verschijnt de naam van een onderdeel: eerlijke test, fouten verkla
 
 **Slide 10, 4 minuten.** Maak hardop een plan voor "berichten in de klassenchat sorteren op sport en school". Eén regel per klik.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de drie vragen. Kan ik de regel opschrijven? Nee: 'training' hoort bij sport, maar 'de les' kan ook over gym gaan. Veel voorbeelden? Ja, ik kan er twintig maken. Wat kost een fout? Weinig: een bericht komt in de verkeerde map. Dus een model past." |
-| 2 | "Data: ik schrijf zelf twintig berichten en haal er twintig van een ander tweetal bij voor de test. Mijn berichten zijn allemaal van mij: dat zwakke punt moet in het verslag." |
-| 3 | "Test: de score op mijn eigen berichten én op die van het andere tweetal. Ik verwacht dat de tweede lager is. Bij elke fout kijk ik welke woorden het model de verkeerde kant op duwden." |
-| 4 | "Grens: twijfelt het model, dan zegt het 'weet ik niet' en kijkt een mens. En wie benadeelt het model? Berichten in een andere taal, of met veel typefouten." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Vier regels, en ik weet wat ik ga bouwen, testen en opschrijven." Stel daarna moment 2 op het wisbordje: "Het model geeft zekerheid 0,55. Geeft de toepassing een vast antwoord, of zegt hij 'weet ik niet zeker'?" (Weet ik niet zeker, zodat een mens kijkt.) Haakt de klas af, stel de drie vragen dan nog eens bij een tweede voorbeeld.
 
@@ -143,7 +138,7 @@ Spreek met de school twee inlevermomenten en een inleverdatum af in de weken na 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | Planblad | synthese | Plan afmaken, route kiezen, mijlpaal 1 laten aftekenen | in de les | in de les |
-| Data maken | synthese | Eigen voorbeelden in het juiste formaat | minstens 8 per klasse, 45 minuten | minstens 12 per klasse, 60 minuten |
+| Data maken | synthese | Eigen voorbeelden in het juiste formaat | minstens 8 per soort, 45 minuten | minstens 12 per soort, 60 minuten |
 | Model en toepassing | synthese | Model trainen, toepassing met "weet ik niet zeker" schrijven | 45 minuten | 45 minuten |
 | Testen | verdieping | Testen op andermans data, één fout verklaren | 30 minuten | 45 minuten, met verwarringstabel en één verbetering |
 | Verslag | synthese | Het sjabloon op het werkblad invullen | 60 minuten | 75 minuten |
@@ -174,9 +169,10 @@ Lees de briefjes na de les op vraag 1. Heeft minder dan 80% die goed, loop dan d
 
 ## Differentiatie havo/vwo
 
-- **Havo:** één route, minstens 8 eigen voorbeelden per klasse, een test op andermans data, één verklaarde fout, en in het verslag de data, de grens en één mogelijk vooroordeel. Route A gebruikt `leer.py` uit I3.1; bij route B is `model.py` af en schrijft de leerling de toepassing.
-- **Vwo:** daarbij minstens 12 voorbeelden per klasse, een verwarringstabel, onderzoeken wat er bij een andere drempel gebeurt, één verbetering met een meting, en in het verslag de score per groep en een voorstel voor toezicht door een mens.
-- **Extra (havo):** de drempel voor "weet ik niet zeker" verschuiven en meten wat er met de score en het aantal keer "weet ik niet" gebeurt.
+- **Havo:** één route, minstens 8 eigen voorbeelden per soort, een test op andermans data, één verklaarde fout, en in het verslag de data, de grens en één mogelijk vooroordeel. Route A gebruikt `leer.py` uit I3.1; bij route B is `model.py` af en schrijft de leerling de toepassing.
+- **Vwo:** daarbij minstens 12 voorbeelden per soort, een verwarringstabel, onderzoeken wat er bij een andere drempel gebeurt, één verbetering met een meting, en in het verslag de score per groep en een voorstel voor toezicht door een mens.
+- **Extra:** stap 6 op het werkblad: een invoer zoeken waarbij het model zeker is en toch fout zit.
+- **Ook voor havo:** de drempel voor "weet ik niet zeker" verschuiven en meten wat er met de score en het aantal keer "weet ik niet" gebeurt.
 - **Meer steun:** start vanuit `herken_tekening.py` (route A) of `herken_bericht.py` (route B) en maak alleen eigen data. Het verslag blijft verplicht.
 
 ## Misconcepties
@@ -193,9 +189,11 @@ Lees de briefjes na de les op vraag 1. Heeft minder dan 80% die goed, loop dan d
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md) (routes, planblad, mijlpalen, eisen, verslagsjabloon, regels voor hulp van een chatbot, controlelijst en logboek), één per tweetal.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per tweetal. Deel het uit na slide 5: het verslagsjabloon verklapt de ontdekking.
 - Bestanden bij deze les: [`model.py`](materiaal/model.py) (een model voor elke lijst getallen met doel 0 of 1), `tekst.py` (berichten omzetten in getallen), `herken_tekening.py` en `herken_bericht.py` (voorbeeldtoepassingen met "weet ik niet zeker"), en `berichten_voorbeeld.txt` en `berichten_test.txt` (berichten over sport en school). Route A gebruikt ook `leer.py` en `voorbeelden.txt` uit I3.1.
 - Een computer met Python 3.11 of nieuwer per tweetal. Er zijn geen extra bibliotheken nodig.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Zet de map `materiaal` en de inleverplek klaar in de elektronische leeromgeving (ELO).
+- Wie thuis geen computer heeft, werkt op school, bijvoorbeeld in de mediatheek. Spreek dat vooraf af.
 - De percentages op de dia's (95%, 70%, 98%, 71%) zijn voorbeelden.
 - Stem de inlevermomenten, gesprekken en weging voor het schoolexamen (PTA) vooraf af met de sectie.

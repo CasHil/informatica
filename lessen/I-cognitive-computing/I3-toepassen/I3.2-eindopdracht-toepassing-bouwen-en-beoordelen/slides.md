@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein I Cognitive computing, subdomein I3 Toepassen
 layout: cover
 ---
 
-# Bouw en beoordeel
+# Een AI-toepassing bouwen en beoordelen
 
-Eindopdracht cognitive computing
+Hoe goed is een model dat je zelf maakte?
 
 <!--
 Les I3.2. Vorige les: practicum eigen model trainen (I3.1). Dit is de laatste les van het thema.
@@ -20,7 +20,7 @@ Klaarleggen: wisbordjes en stiften, werkblad I3.2 (één per tweetal), de map ma
 clicks: 1
 ---
 
-# Train 95%, test 70%. Welke score meld je?
+# Twee scores. Welke zet je in je verslag?
 
 Het model scoort 95% op je trainingsdata en 70% op de testdata van een ander tweetal.
 
@@ -50,14 +50,14 @@ Ik zeg niets over beoordelingsonderdelen.
 clicks: 4
 ---
 
-# Wat weet je na verslag A, en na verslag B?
+# Kies verslag A of B, en zeg waarom
 
 <Verslagen />
 
 <!--
 ONTDEKKEN (0:04 tot 0:09). Eerst twee minuten in tweetallen. Dan vraag ik: "Welk is beter, en waarom?" Daarna klik ik, steeds één rij.
 Bij elke klik vraag ik eerst: "Wat mist er bij A?" Klik 1: eerlijke test (98% op eigen, 71% op andermans tekeningen). Klik 2: fouten verklaard (de L in het midden). Klik 3: data genoemd. Klik 4: grens benoemd (weet ik niet, een mens kijkt).
-De klas let op bij welke rij van A iets ontbreekt dat B wel heeft. Na elke klik legt een leerling uit waarom dat onderdeel het verslag betrouwbaarder maakt. De L in het midden is dezelfde soort fout als bij stap 7 van I3.1.
+Vóór de eerste klik zegt elk tweetal hardop A of B. De klas let op bij welke rij van A iets ontbreekt dat B wel heeft. Na elke klik legt een leerling uit waarom dat onderdeel het verslag betrouwbaarder maakt. De L in het midden is dezelfde soort fout als bij stap 7 van I3.1.
 Ik zeg: "A klinkt mooier. B is beter, want je kunt B controleren en B zegt wat niet werkt."
 -->
 
@@ -80,9 +80,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Kiezen: een probleem en plan in vier regels
-- Benoemen: wat een goed verslag bevat
-- Plannen: mijlpalen die in de uren passen
+- Een probleem kiezen met de drie vragen
+- Benoemen wat in een goed verslag staat
+- Een planning maken die past
 
 </Stagger>
 
@@ -108,7 +108,7 @@ clicks: 4
 
 <!--
 UITLEG stap 1 (0:12 tot 0:14). De opdracht in vier stappen. Het model is dat van I3.1: één neuron, met de knoppen (gewichten en bias) die je traint. Het nieuwe is dat het programma ook zegt wanneer het niet zeker is: "weet ik niet", dan kijkt een mens.
-Alles staat op het werkblad. Het eindproduct: een programma, de data en een verslag.
+Nu deel ik het werkblad uit, één per tweetal. Niet eerder: het verslagsjabloon verklapt de ontdekking. Alles staat op het werkblad. Het eindproduct: een programma, de data en een verslag.
 -->
 
 ---
@@ -117,7 +117,7 @@ Alles staat op het werkblad. Het eindproduct: een programma, de data en een vers
 
 - Route A: tekeningen van 5 bij 5 herkennen
 - Route B: berichten sorteren op onderwerp
-- Eigen idee: eerst met mij de drie vragen doen
+- Eigen idee? Laat het eerst aan mij zien
 
 <!--
 UITLEG stap 1 (0:14 tot 0:16). Route A: je eigen leer.py en voorbeelden.txt uit I3.1; je kiest zelf twee letters of tekens en bouwt de toepassing eromheen (voorbeeld: herken_tekening.py).
@@ -130,7 +130,7 @@ Wie al een werkend model heeft van I3.1: route A, meteen verder.
 clicks: 1
 ---
 
-# Welk plan past volgens de drie vragen?
+# Voor welk plan past een eigen model?
 
 <Keuze :opties="['De btw op een bon uitrekenen', 'Beslissen wie een boete krijgt', 'Berichten sorteren op onderwerp', 'Tafels van vermenigvuldiging uitrekenen']" :goed="2" />
 
@@ -146,11 +146,13 @@ clicks: 4
 
 # Een plan in vier regels
 
+Voorbeeld: berichten sorteren op sport en school.
+
 <Stagger :at="1">
 
 - Probleem en de drie vragen
 - Data: eigen en van een ander tweetal
-- Test: score op train- en testdata
+- Test: score op trainingsdata en testdata
 - Grens: wanneer kijkt een mens?
 
 </Stagger>
@@ -159,16 +161,16 @@ clicks: 4
 VOORDOEN, hardop denken (0:18 tot 0:22). Voorbeeld: berichten in de klassenchat sorteren op sport en school.
 Klik 1: "Kan ik de regel opschrijven? Nee, een woord als 'training' hoort bij sport, maar 'de les' kan ook over gym gaan. Veel voorbeelden? Ja, twintig. Wat kost een verkeerde uitkomst? Weinig. Dus een model past."
 Klik 2: "Ik schrijf zelf twintig berichten en haal er twintig van een ander tweetal bij voor de test. Mijn berichten zijn allemaal van mij: een zwak punt, dat moet in het verslag."
-Klik 3: "Ik test op mijn eigen berichten (trainingsdata) en op die van het andere tweetal (testdata). Ik verwacht dat de tweede score lager is. Bij elke fout kijk ik welke woorden het model verleidden."
+Klik 3: "Ik test op mijn eigen berichten (trainingsdata) en op die van het andere tweetal (testdata). Ik verwacht dat de tweede score lager is. Bij elke fout kijk ik welke woorden het model de verkeerde kant op duwden."
 Klik 4: "Als het model niet zeker is, zegt het weet ik niet en kijkt een mens. En ik noem wie het model benadeelt: berichten met veel typefouten of in een andere taal."
 CONTROLE 2 (wisbordje): "Het model geeft zekerheid 0,55. Geeft de toepassing een vast antwoord, of zegt hij 'weet ik niet zeker'?" (Antwoord: weet ik niet zeker, zodat een mens kijkt; wie een vast antwoord kiest, ziet twijfel als een mislukking.)
 -->
 
 ---
 
-# Waar zitten de punten?
+# Waarvoor krijg je punten?
 
-| Onderdeel | Gewicht |
+| Onderdeel | Punten |
 | --- | --- |
 | Probleem en data | 25 |
 | Werking en test | 35 |
@@ -197,12 +199,12 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, klik 3 en 4: wie be
 
 ---
 
-# Maak je plan
+# Maak je plan op het werkblad
 
 1. Kies je route en een probleem
 2. Beantwoord de drie vragen
 3. Schrijf de vier regels van je plan
-4. Maak de planning op het werkblad
+4. Vul de planning in
 
 <Timer :minuten="6" />
 
@@ -215,10 +217,12 @@ Een tweetal dat nog niet kan kiezen, wijs ik op de twee voorbeelden op het bord 
 
 # Begin met je data
 
-- Data maken, route A of B
-- Tweetal, de eerste twee minuten zonder hulp
+- Maak je data
+- Eerst twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
-- Klaar? Train je model, de rest thuis
+- Klaar? Train je model
+
+Thuis afmaken: havo 3 uur, vwo 4.
 
 <Timer :minuten="11" />
 
@@ -229,11 +233,11 @@ Wat niet af komt, is thuiswerk: havo ongeveer drie uur, vwo ongeveer vier uur (z
 
 ---
 
-# Wat neem je mee uit deze les?
+# Schrijf dit op een briefje, met naam
 
 1. Je plan in drie zinnen: probleem, data en test, grens
 2. Twee dingen in je verslag, buiten de score
-3. Hoeveel uur thuis, en wanneer?
+3. Hoeveel uur werk je thuis, en wanneer?
 
 <!--
 EXIT-TICKET (0:44 tot 0:48). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur.
@@ -247,7 +251,7 @@ layout: end
 
 # Bouwen, testen, beoordelen
 
-Zo hoort elk AI-systeem beoordeeld te worden
+Zo beoordeel je elk AI-systeem
 
 <!--
 AFSLUITING (0:48 tot 0:50). Ik verzamel de planbladen. Ik noem de inlevermomenten en de inleverdatum (de school bepaalt ze). Het thema Cognitive computing sluit hiermee af: er komt geen volgende les in dit thema.
