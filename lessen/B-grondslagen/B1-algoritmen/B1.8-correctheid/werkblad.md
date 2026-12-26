@@ -4,7 +4,7 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je zoekt fouten in programma's en legt uit wanneer je zeker weet dat ze kloppen.
 
-> **Tegenvoorbeeld en randlijsten.** Een tegenvoorbeeld is één invoer waarbij een programma een verkeerde uitvoer geeft. Eén tegenvoorbeeld bewijst dat het fout is; geslaagde tests bewijzen niet dat het goed is. Test daarom altijd de zes soorten randlijsten: leeg, één getal, al gesorteerd, omgekeerd, dubbele getallen, allemaal gelijk.
+> **Tegenvoorbeeld en randlijsten.** Een tegenvoorbeeld is één invoer waarbij een programma een verkeerde uitvoer geeft. Eén tegenvoorbeeld bewijst dat het fout is; geslaagde tests bewijzen niet dat het goed is. Test daarom altijd de zes soorten randlijsten: leeg, één getal, al gesorteerd, omgekeerd, dubbele getallen, allemaal gelijk. Kijk daarna in de code: bij welke invoer kan het misgaan?
 
 ## Opdracht 1: maak een testtabel
 
@@ -158,11 +158,11 @@ def sorteer_fout(lijst):
 
 `plek_van_kleinste(lijst, start)` geeft de index van het kleinste getal vanaf index `start`.
 
-**a.** Voer `sorteer_fout` uit op `5 3 4 1 2`. Vul de rij na elke ronde in.
+**a.** Voer `sorteer_fout` uit op `3 5 2 1 4`. Vul de rij na elke ronde in.
 
 | na ronde | rij |
 | --- | --- |
-| 0 | 5 3 4 1 2 |
+| 0 | 3 5 2 1 4 |
 | 1 | |
 | 2 | |
 | 3 | |
@@ -177,6 +177,10 @@ def sorteer_fout(lijst):
 ............................................................................
 
 **d.** Leg uit waarom het bij `2 1` toch goed gaat.
+
+............................................................................
+
+**e.** (vwo) Gaat het bij elke lijst van drie of meer verschillende getallen in dezelfde ronde mis? Leg uit.
 
 ............................................................................
 
@@ -232,7 +236,7 @@ def plaats_sorteer(lijst):
     return uitkomst
 ```
 
-**a.** Wat geeft `plaats_sorteer([4, 4, 7])` terug? Schrijf je voorspelling op. Voer de functie daarna uit en vergelijk.
+**a.** Wat geeft `plaats_sorteer([4, 4, 7])` terug? Schrijf je voorspelling op. Voer de functie thuis uit en vergelijk.
 
 ............................................................................
 
@@ -294,9 +298,11 @@ def binair_zoeken(lijst, doel):
 
 ............................................................................
 
-**c.** Welke preconditie wordt dan geschonden? Wie maakt de fout: de functie, of wie hem aanroept?
+**c.** Welke preconditie klopt dan niet? Wie maakt de fout: de functie, of wie hem aanroept?
 
 ............................................................................
+
+> **Weet je nog?** `assert som == 10` stopt het programma als `som` geen 10 is. `doel in lijst` is `True` als `doel` in de lijst staat, `doel not in lijst` als het er niet in staat.
 
 **d.** Je roept `binair_zoeken(lijst, doel)` aan met `lijst = [4, 9, 13, 21, 27, 35, 42]` en `doel = 27`. Schrijf twee `assert`-regels: één die vóór de aanroep de preconditie controleert, en één die erna de postconditie controleert. De regels moeten voor elk doel werken, dus zet de uitkomst 4 er niet in. `sorted(lijst)` geeft een gesorteerde kopie.
 
@@ -341,7 +347,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 1.** Zoek eerst het kleinste getal van de rest. Wissel het daarna naar voren.
 - **Opdracht 3, hint 2.** In ronde 1 wisselen de 2 en de 8 van plek.
 - **Opdracht 4, hint 1.** Let op de 0: waar begint het zoeken elke ronde?
-- **Opdracht 4, hint 2.** In ronde 1 is de kleinste de 1. Die wisselt met de 5.
+- **Opdracht 4, hint 2.** In ronde 1 is de kleinste de 1. Die wisselt met de 3.
 - **Opdracht 5, hint 1.** Kijk na elke ronde alleen naar de getallen die al een beurt hadden.
 - **Opdracht 5, hint 2.** Bij c: vergelijk de eerste getallen na ronde k met de eerste getallen van de beginrij.
 - **Opdracht 6, hint 1.** Speel de functie na met `[4, 4, 7]`. Welke `plek` krijgt elke 4?

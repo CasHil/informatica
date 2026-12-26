@@ -225,6 +225,7 @@ def grootste_getal(lijst):
 <!--
 CONTROLE 2 en 2b (0:16 tot 0:18), doel 1. Wisbordjes, tegelijk omhoog. Eis: geef het grootste getal van een lijst.
 Goed is B: bij alleen negatieve getallen blijft grootste op 0 staan. De functie geeft 0, de eis wil -2.
+Vraag na de klik: "Had een van de zes soorten deze fout gevonden?" Met positieve getallen niet. "De zes zijn het minimum. Kijk daarna in de code waar het mis kan gaan: hier de startwaarde 0."
 Wie A of C kiest, kiest een gewone lijst. Wie D kiest, ziet dat 0 de startwaarde is, maar bij [0, 0, 0] is 0 ook het goede antwoord: de fout blijft dan onzichtbaar.
 Hier bedenk ik de lijst vanuit de code (waar kan het misgaan?). Het verwachte antwoord haal ik nog steeds uit de eis, niet uit de code.
 CONTROLE 2b (wisbordje): "Is een lijst van 1000 verschillende getallen een randlijst? Ja of nee." Goed: nee, een randlijst is een van de zes soorten, geen grote lijst.
@@ -335,7 +336,8 @@ Klik 2 tot en met 5: de rondes. Links vindt het programma 27 in drie rondes op p
 Klik 6: de postconditie: wat het programma achteraf belooft. Voor binair zoeken: de uitkomst is de plek van het doel, of −1 als het doel er niet in staat. Ik laat het controleren als test: links staat op plek 4 echt 27 (klopt), rechts geeft het programma −1 terwijl 27 er wel in staat (klopt niet). Die controle is gewoon een test, zoals in de les: de verwachte uitkomst komt uit de eis.
 Wat de klas moet zien: de postconditie geldt alleen als de preconditie klopt. Rechts is de fout niet van binair zoeken maar van wie het aanroept met een lijst die niet gesorteerd is. Een kapotte voorwaarde vooraf is dus iets anders dan een tegenvoorbeeld: een tegenvoorbeeld mag alleen een invoer zijn die de voorwaarde wel haalt.
 Ik zeg erbij dat een programma bij een geschonden voorwaarde soms toch het goede antwoord geeft (zoek 9 rechts: gevonden op plek 1). Dat is geluk, geen garantie. Bewijzen dat het altijd klopt (vwo) valt buiten deze les.
-CONTROLE 5 en 5b, doel 1. Wisbordjes, tegelijk omhoog: "Schrijf de preconditie van binair zoeken op, in een paar woorden." Goed: de lijst is gesorteerd. Wie "het doel zit in de lijst" schrijft, noemt een wens, geen voorwaarde: het programma mag ook −1 geven. Wie "de uitkomst is de plek" schrijft, noemt de postconditie. Daarna kiest een naamstokje een leerling voor de postconditie, en een tweede leerling herhaalt hem in eigen woorden. Heeft minder dan 80% het goed, laat dan klik 1 nog eens zien en vraag: "Wat moet waar zijn voordat het programma begint?" De vraag over wat er kapot gaat, staat ook in het exit-ticket.
+CONTROLE 5 en 5b, doel 1. Stel deze vraag na klik 6: de uitleg van de voorwaarde staat dan niet meer in beeld. Is het al 0:30, sla 5b dan over.
+Wisbordjes, tegelijk omhoog: "Schrijf de preconditie van binair zoeken op, in een paar woorden." Goed: de lijst is gesorteerd. Wie "het doel zit in de lijst" schrijft, noemt een wens, geen voorwaarde: het programma mag ook −1 geven. Wie "de uitkomst is de plek" schrijft, noemt de postconditie. Daarna kiest een naamstokje een leerling voor de postconditie, en een tweede leerling herhaalt hem in eigen woorden. Heeft minder dan 80% het goed, laat dan klik 1 nog eens zien en vraag: "Wat moet waar zijn voordat het programma begint?" De vraag over wat er kapot gaat, staat ook in het exit-ticket.
 CONTROLE 5b (wisbordje): "Is 'het programma stopt' de postconditie van binair zoeken? Ja of nee." Goed: nee, de postconditie zegt iets over de uitkomst: de plek of −1.
 -->
 
@@ -397,7 +399,7 @@ Heeft minder dan 80% versie A goed, schrijf dan het verschil tussen range(len(li
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak 6a–6c. Thuis havo: 3b, 4c, 4d, 6, 7a–7d. Thuis vwo: 3a, 4, 5d, 6, 7.
+Klaar? Maak 6a–6c. Thuis havo: 3b, 4c, 4d, 6, 7a–7d. Thuis vwo: 4, 5d, 6, 7.
 
 </div>
 
@@ -407,7 +409,7 @@ Klaar? Maak 6a–6c. Thuis havo: 3b, 4c, 4d, 6, 7a–7d. Thuis vwo: 3a, 4, 5d, 6
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Ik begin pas als controle 3, 4, 5 en 6 goed gingen. Alles gaat op papier; opdracht 6 voeren de leerlingen thuis op de computer uit.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6a tot en met 6c op papier).
 Wie bij controle 3, 4, 5 of 6 onder de 80% zat, werkt eerst met mij aan opdracht 2a (havo) of 2b (vwo). Ik loop eerst langs de leerlingen die bij controle 3 of 4 een foute letter kozen en vraag "Hoe controleer je dat?" of "Wat is je volgende stap?".
-Huiswerk havo: opdracht 3b, 4c, 4d, 6 en 7a tot en met 7d (ongeveer 30 minuten). Vwo: opdracht 3a, 4, 5d, 6 en 7 (ongeveer 50 minuten); 5e en 5f zijn extra.
+Huiswerk havo: opdracht 3b, 4c, 4d, 6 en 7a tot en met 7d (ongeveer 30 minuten). Vwo: opdracht 4, 5d, 6 en 7 (ongeveer 45 minuten); 5e en 5f zijn extra.
 -->
 
 ---

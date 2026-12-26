@@ -149,13 +149,13 @@ De slide noemt de route. De eerste twee minuten werkt iedereen alleen. Alles op 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 2 | Een tegenvoorbeeld zoeken bij drie functies | in de les | b tot en met d in de les |
-| 3 | De zin bij selection sort | a in de les, b thuis | a thuis, b in de les |
-| 4 | De foute versie: in welke ronde gaat het mis? | a en b in de les, c en d thuis | thuis |
+| 3 | De zin bij selection sort | a in de les, b thuis | b in de les, a overslaan |
+| 4 | De foute versie: in welke ronde gaat het mis? | a en b in de les, c en d thuis | thuis, met e |
 | 5 | Insertion sort heeft een andere zin; wisselgeld | overslaan | a tot en met c in de les, d thuis, e en f extra |
 | 6 | Python: repareer de zwarte doos en test hem | thuis | thuis |
 | 7 | Preconditie en postconditie; klopt het en stopt het? | a tot en met d thuis | thuis, j extra |
 
-Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 50 minuten (opdracht 6 met de computer; zonder computer thuis 6a tot en met 6c op papier, 6d op school). Stel de vraag van 2d in de laatste halve minuut klassikaal.
+Huiswerk: havo ongeveer 30 minuten, vwo ongeveer 45 minuten (opdracht 6 met de computer; zonder computer thuis 6a tot en met 6c op papier, 6d op school). Stel de vraag van 2d in de laatste halve minuut klassikaal.
 
 Wie bij moment 3 tot en met 6 fout had, begint met jou aan 2a (havo) of 2b (vwo). Loop eerst langs wie bij moment 3 of 4 een foute letter koos. Vraag "Hoe controleer je dat?" (opdracht 2) of "Wat is je volgende stap?" (opdracht 3 en 4).
 
