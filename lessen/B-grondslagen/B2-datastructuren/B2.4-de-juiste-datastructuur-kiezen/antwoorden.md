@@ -17,7 +17,7 @@ Tupel en record staan niet in de tabel: een gegeven opvragen kost 1 stap, toevoe
 
 | Geval | Vorm | Vaakste bewerking | Structuur |
 | --- | --- | --- | --- |
-| Webwinkel | veel producten met een nummer | zoeken op waarde | Zoekboom |
+| Webwinkel | veel producten met een naam | zoeken op waarde | Zoekboom in balans |
 | Eén leerling | één ding, elk gegeven met een naam | een gegeven opvragen | Record |
 | Toernooi met 8 teams | veel dingen met een volgorde | doorlopen, niets toevoegen | Rij (8 is klein, volgorde telt) |
 
@@ -46,7 +46,7 @@ Veelgemaakte fouten: een "kan niet" invullen als een groot getal; het aantal kee
 | c. Eén leerling | één ding met benoemde gegevens | record | naam, klas en cijfer hebben elk een eigen veldnaam |
 | d. Top 10 | vaste volgorde | rij | de plek is de rang |
 | e. Logboek, nieuwste voorin | veel dingen, voorin invoegen | keten | voorin invoegen kost 2 stappen, bij een rij 10 001 |
-| f. Telefoonboek | veel gegevens, vaak zoeken | boom (zoekboom) | zoeken kost 14 stappen, bij een rij 10 000 |
+| f. Telefoonboek | veel gegevens, vaak zoeken, er komt steeds bij | boom (zoekboom in balans) | zoeken kost 14 stappen, bij een rij 10 000 |
 
 Bij b mag een record met de velden `breedte` en `lengte` ook, zolang de leerling zegt dat het aantal gegevens vast ligt. Bij d noemt een goede leerling dat de top 10 ook als keten kan; voor 10 elementen maakt dat niets uit en de rij is korter.
 
@@ -75,19 +75,20 @@ sam_record = {"naam": "Sam", "klas": "4a", "cijfer": 7}
 3. Een boom van knopen, bijvoorbeeld:
 
 ```python
-mappen = {
+documenten = {
     "naam": "Documenten",
-    "kinderen": [
-        {"naam": "School", "kinderen": [
-            {"naam": "Informatica", "kinderen": []},
-            {"naam": "Wiskunde", "kinderen": []},
+    "mappen": [
+        {"naam": "Foto's", "mappen": []},
+        {"naam": "School", "mappen": [
+            {"naam": "Informatica", "mappen": []},
+            {"naam": "Wiskunde", "mappen": []},
         ]},
-        {"naam": "Foto's", "kinderen": []},
     ],
 }
+print(documenten["mappen"][1]["mappen"][1]["naam"])
 ```
 
-Boom, want een map bevat mappen. Elke knoop is een record met een naam en een rij kinderen. Namen van nummers en mappen mogen anders zijn; de vorm moet kloppen.
+Boom, want een map bevat mappen. Elke knoop is een record met een naam en een rij mappen. De laatste regel is de extra vraag en print `Wiskunde`. Namen van nummers en mappen mogen anders zijn; de vorm moet kloppen.
 
 ## Opdracht 5
 
@@ -108,6 +109,8 @@ Boom, want een map bevat mappen. Elke knoop is een record met een naam en een ri
 (I)
 
 Voorbeelden (n = 10 000). Rij wint: een afspeellijst, 5000 × opvragen op index en 10 × toevoegen: rij 5010, keten 50 000 020, boom kan niet. Keten wint: laatst geopend, 10 000 × voorin invoegen: keten 20 000, rij 100 010 000, boom kan niet. Boom wint: een telefoonboek, 1000 × zoeken en 10 × toevoegen: boom 14 150, rij 10 000 010, keten 10 000 020. Ook andere mixen zijn goed als de rekensom klopt en de winnaar het laagste totaal heeft.
+
+De keten wint van de boom als je heel veel vaker toevoegt dan zoekt (meer dan ongeveer 770 keer). Voorbeeld: 1 keer zoeken en 1000 keer toevoegen: keten 12 000, boom 15 014. De rij wint dan ook van de keten: 11 000 stappen. Een goed antwoord noemt een voorbeeld met de rekensom.
 
 ## Exit-ticket
 

@@ -15,7 +15,7 @@
         "uitleg": "Eén getal bekijken en vergelijken met het getal dat je zoekt."
       }
     ],
-    "intro": "Bij **binair zoeken** in `3 7 11 14 19 23 28` kijk je steeds naar het middelste getal en ga je verder in de linker- of rechterhelft. Teken je alle plekken waar je kunt kijken, dan krijg je een **boom**. Elke klik op **Volgende** laat één niveau zien; daarna zoek je een getal.",
+    "intro": "Welke vorm krijg je als je alle zoekroutes tekent? Je ziet binair zoeken in `3 7 11 14 19 23 28`. Klik op **Start** en daarna op **Volgende**.",
     "instellingen": {
       "zoek": {
         "label": "Wat je zoekt",
@@ -58,7 +58,7 @@
         "uitleg": "De lijn tussen een knoop en een knoop eronder."
       }
     ],
-    "intro": "Een **boom** begint bovenaan bij één knoop, en vanaf elke knoop lopen lijnen naar knopen eronder. Elke klik op **Volgende** wijst een deel van de boom aan met zijn naam: wortel, kind en blad.",
+    "intro": "Hoe heten de delen van een boom? Je ziet een boom met zeven getallen. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Welke knoop is de wortel, en wat is er bijzonder aan?",
@@ -95,7 +95,7 @@
         "uitleg": "Eén knoop bekijken en vergelijken met het getal dat je zoekt."
       }
     ],
-    "intro": "In een **zoekboom** staan kleinere getallen links van een knoop en grotere rechts. Bij elke knoop kies je links of rechts, en de andere helft valt af. Ga met **Volgende** door de zoekopdrachten: het pad licht op en onder de boom staat het aantal stappen.",
+    "intro": "Hoe vind je een getal zonder alles te bekijken? Kleinere getallen staan links, grotere rechts. Klik op **Start** en daarna op **Volgende**.",
     "instellingen": {
       "zoek": {
         "label": "Wat je zoekt",
@@ -135,7 +135,7 @@
         "uitleg": "De bovenste knoop van een boom. Daar begin je altijd."
       }
     ],
-    "intro": "Elk nieuw getal begint bij de wortel en gaat naar links als het kleiner is en naar rechts als het groter is; waar niets meer staat, komt de nieuwe knoop. Elke klik op **Volgende** voegt een getal in. Een knoop bekijken of maken is één stap.",
+    "intro": "Waar komt een nieuw getal in de boom? Je ziet de getallen één voor één binnenkomen. Klik op **Start** en daarna op **Volgende**.",
     "instellingen": {
       "waarden": {
         "label": "De getallen, in deze volgorde",
@@ -175,7 +175,7 @@
         "uitleg": "Een boom waarin kleinere getallen links van een knoop staan en grotere rechts. Je voegt een getal in door vanaf de bovenste knoop te vergelijken en links of rechts te gaan."
       }
     ],
-    "intro": "Hier komen dezelfde zeven getallen binnen, maar van klein naar groot. Elk nieuw getal is groter dan alles wat er al staat. Ga met **Volgende** door de getallen en kijk welke vorm de **zoekboom** krijgt.",
+    "intro": "Wat gebeurt er als de getallen op volgorde binnenkomen? Je ziet dezelfde zeven getallen, van klein naar groot. Klik op **Start** en daarna op **Volgende**.",
     "instellingen": {
       "waarden": {
         "label": "De getallen, in deze volgorde",
@@ -222,7 +222,7 @@
         "uitleg": "De situatie waarin het werk het grootst is, bijvoorbeeld als het getal dat je zoekt helemaal onderaan staat of er niet in zit."
       }
     ],
-    "intro": "De tabel zet het ergste geval bij 1023 getallen naast elkaar voor een **gesorteerde lijst**, een **zoekboom in balans** en een **scheve zoekboom**. Voorspel eerst het getal bij het vraagteken en klik dan op **Volgende**.",
+    "intro": "Lijst of boom: wat kost minder werk bij 1023 getallen? De tabel toont het ergste geval. Bedenk elk getal en klik dan op **Start** of **Volgende**.",
     "onderschriften": [
       "Drie manieren om 1023 getallen te bewaren, twee taken: zoeken en invoegen. De vakjes zijn nog verborgen.",
       "Zoeken in een gesorteerde lijst: 10 stappen. Met binair zoeken valt de helft af, en 1023 halveren is na tien keer klaar.",
@@ -258,7 +258,7 @@
     "titel": "Een boom in volgorde doorlopen",
     "stappen": 15,
     "stappenMax": 17,
-    "intro": "Loop je een zoekboom door met de regel 'eerst alles links, dan de knoop zelf, dan alles rechts', dan krijg je alle getallen van klein naar groot. De rode pijl is de wijzer, bezochte knopen worden donker en onderaan groeit de lijst. Ga met **Volgende** door de boom.",
+    "intro": "Kun je uit een zoekboom de getallen op volgorde halen? De regel: eerst links, dan de knoop, dan rechts. Klik op **Start** en daarna op **Volgende**.",
     "begrippen": [
       {
         "term": "Zoekboom",
