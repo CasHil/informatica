@@ -12,7 +12,7 @@ Zestien kaarten liggen omgekeerd en door elkaar. De klas roept welke kaart om mo
 | **Gemaakt door** | gebouwd: Claude Opus 5.5; nagekeken: Claude Fable 5.2 |
 | **Vorige les** | B1.1 Wat is een algoritme? |
 | **Volgende les** | B1.3 Binair zoeken: snel zoeken in een gesorteerde lijst |
-| **Voorkennis** | de drie eisen van een algoritme, invoer en uitvoer (B1.1); lijsten, index en `len()` (D1.13); `for i in range(len(lijst))` als je de index nodig hebt (D1.14); functies met parameters en `return` (D1.10, D1.11), en dat `return` de functie beëindigt (vwo in D1.11, opdracht 4; een `return` midden in een lus zag iedereen bij het sporen in D2.1); spoortabel en sporen (D1.7, D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
+| **Voorkennis** | de drie eisen van een algoritme, invoer en uitvoer (B1.1); lijsten, index en `len()` (D1.13); `for i in range(len(lijst))` als je de index nodig hebt (D1.14); functies met parameters en `return` (D1.10, D1.11), en dat `return` de functie beëindigt (vwo in D1.11, opdracht 4; een `return` midden in een lus is voor de meesten nieuw); spoortabel en sporen (D1.7, D2.1); gewoon geval, randgeval en ongeldig (D2.3) |
 
 ## Leerdoelen
 
@@ -107,7 +107,7 @@ Vanaf klik 3 zegt de klas mee en roept het antwoord. Vraag na klik 7: "En als ik
 
 **Slide 9, 3 minuten.** Spoor `lineair_zoeken([12, 7, 30], 9)`. Noem bij elke klik de waarden van `i` en `lijst[i]` hardop.
 
-De zinnen per klik staan in de notities.
+De zinnen per klik staan op de slide.
 
 Een leerling legt uit waarom regel 5 pas na de lus komt. Vraag: "Stond hij in de lus, wat dan?" Dan gaf de functie al na plek 0 -1 terug.
 

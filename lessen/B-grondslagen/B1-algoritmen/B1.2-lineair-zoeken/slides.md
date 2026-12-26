@@ -25,7 +25,7 @@ clicks: 1
 
 Is dit een algoritme?
 
-<Keuze :opties="['Ja, het is een algoritme', 'Nee, omdraaien is vaag', 'Nee, zonder 7 mislukt het', 'Nee, het kan alleen de 7']" :goed="2" />
+<Keuze :opties="['Ja, het is een algoritme', 'Nee, omdraaien is vaag', 'Nee, zonder 7 mislukt het', 'Nee, het vindt alleen de 7']" :goed="2" />
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.1: de drie eisen.
@@ -139,7 +139,7 @@ def lineair_zoeken(lijst, doel):
 UITLEG stap 2 (0:20 tot 0:22). Bij elke klik: "Welke zin van net is dit?"
 Klik 1, regel 2: welke plek is aan de beurt? Alle plekken, van 0 tot en met len - 1. De lus over de indexen uit D1.14: we hebben de plek nodig, want die geven we terug.
 Klik 2, regel 3: is het mijn doel? Eén vergelijking.
-Klik 3, regel 4: gevonden. return stopt de functie meteen, ook midden in de lus. Dat ken je uit D2.1.
+Klik 3, regel 4: gevonden. return stopt de functie meteen, ook midden in de lus. Dat return stopt, ken je uit D2.1. Dat het ook midden in een lus kan, is voor de meesten nieuw.
 Klik 4, regel 5: staat NA de lus. Hier kom je alleen als alle plekken aan de beurt zijn geweest. -1 is de afspraak voor "zit er niet in": een echte plek is nooit -1.
 -->
 
@@ -294,7 +294,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en vraag ik:
 - Havo: opdracht 2, dan 3a en 3b
 - Vwo: opdracht 2d, 2e, 3a, 3b en 4a
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
 Klaar? Maak opdracht 6.
 
@@ -304,7 +304,7 @@ Thuis havo: 3c. Thuis vwo: 3c, 4b en 5.
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Ik begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 1b.
 Alles op papier. Opdracht 3c is huiswerk op de computer, voor vwo ook opdracht 4b en 5.
 Ik loop eerst langs wie twijfelde. Veelgemaakte fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 de return in de lus laten staan. "Wanneer stopt de functie?"
