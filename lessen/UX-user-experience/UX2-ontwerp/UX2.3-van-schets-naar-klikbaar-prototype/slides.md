@@ -270,5 +270,5 @@ Na de les sorteer ik de briefjes op vraag 2. Noemen meer dan een kwart iets ande
 
 <!--
 VOORUITBLIK (0:49 tot 0:50). Mijlpaal 2 (schermenlijst klopt) is vandaag. Volgende les is het practicum UX2.4: je bouwt versie 1 af (mijlpaal 3), een ander tweetal test je prototype (mijlpaal 4) en je maakt versie 2 (mijlpaal 5). Dan de eindopdracht UX2.5 met mijlpaal 6 en het cijfer.
-Neem je bestand en je schermenlijst mee, op een stick of in de gedeelde map, en maak een kopie met de naam v1.
+Neem je bestand en je schermenlijst mee, op een stick of in de gedeelde map.
 -->

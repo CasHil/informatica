@@ -8,6 +8,8 @@ Je werkt in een tweetal, met het ontwerpidee uit je reis van de vorige les. Een 
 
 > **Zo werkt het bestand.** Elk blok `<section class="scherm" id="naam">` is één scherm; de naam staat achter `id=`. Elke knop is `<a class="knop" href="#naam">Tekst</a>`; de naam achter het hekje is het scherm waar de knop heen leidt. De twee namen moeten precies gelijk zijn: kleine letters, geen spaties.
 
+Geen computer thuis? Teken de extra schermen op papier, met de schermenlijst. Je bouwt ze in de volgende les.
+
 ## Opdracht 1: lees de code van één scherm
 
 Deze opdracht maak je thuis. Hier is een stukje van het bestand van Fietsklaar.
@@ -32,7 +34,7 @@ Deze opdracht maak je thuis. Hier is een stukje van het bestand van Fietsklaar.
 
 De docent deelt `klikbaar.html` uit.
 
-1. Maak een kopie van `klikbaar.html` en noem hem `fietsklaar-v1.html`.
+1. Maak een kopie van `klikbaar.html` en noem hem `fietsklaar.html`.
 2. Open de kopie met een dubbelklik in de browser. Tik door alle schermen.
 3. Open de kopie nu met Kladblok (Windows) of TextEdit (Mac): rechtermuisknop, Openen met. Zie je op een Mac geen code? Kies in Teksteditor Instellingen, dan "Open en bewaar", en zet aan dat HTML-bestanden als HTML-code worden getoond. Open het bestand opnieuw.
 4. Verander "Afspraak maken" in "Plan een afspraak". Sla op en ververs de browser (F5).
@@ -67,7 +69,7 @@ Gaat er iets mis? Vergelijk de naam van het scherm met de naam achter het hekje 
 
 ## Opdracht 4: bouw jullie schermen in het bestand
 
-Maak een eigen kopie van `klikbaar.html`. Pas teksten en namen aan en voeg schermen toe, zoals bij opdracht 2. Het scherm `start` blijft het eerste scherm.
+Maak een kopie van `fietsklaar.html` en noem hem `eigen-app.html`. Gebruik de schermen die er al staan: pas teksten, namen en knoppen aan. Nieuwe schermen maak je thuis. Het scherm `start` blijft het eerste scherm.
 
 Zet een vinkje als het klopt:
 
@@ -132,7 +134,7 @@ Dit is huiswerk voor vwo. De docent deelt `padcheck.py` uit. Het script leest ee
 
 **b.** Verander in een kopie van je bestand één naam achter `href="#`. Voorspel: wat meldt het script? ........................
 
-**c.** Draai `python3 padcheck.py jouwbestand.html`. Wat meldt het? ........................
+**c.** Controleer je eigen bestand met het script. Zet `padcheck.py` en je bestand in één map. Open `padcheck.py` in Thonny. Verander `"klikbaar.html"` in de naam van jouw bestand en klik op de groene startknop. Wat meldt het? ........................
 
 Een bestand heeft vier schermen: start wijst naar b, b wijst naar start, c wijst naar d en d wijst naar c.
 

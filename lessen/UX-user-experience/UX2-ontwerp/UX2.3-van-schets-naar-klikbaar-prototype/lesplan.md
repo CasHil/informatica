@@ -124,14 +124,14 @@ Wat een fout antwoord betekent:
 | --- | --- | --- | --- | --- |
 | 1 | Code lezen | thuis | thuis | 2 minuten |
 | 3 | Schets en schermenlijst | minstens drie schermen | minstens vier, met mislukt | 4 minuten |
-| 4 | Bouwen in het bestand | minstens drie schermen | minstens vier | 5 (havo), 4 (vwo) minuten |
+| 4 | De schermen in `eigen-app.html` aanpassen (nieuwe thuis) | minstens drie schermen | minstens vier | 5 (havo), 4 (vwo) minuten |
 | 5 | De twee controlevragen | in de les | in de les | 2 minuten |
 | 6 | Fouten zoeken in de klimhal | thuis | thuis | 8 minuten |
 | 7 | Het script `padcheck.py` | extra | thuis | 12 minuten |
 
-Huiswerk: havo maakt opdracht 1 en 6 en bouwt het bestand uit tot vier schermen (ongeveer 17 minuten). Vwo maakt ook opdracht 7 en bouwt tot vijf schermen (ongeveer 27 minuten). Het bestand en de lijst gaan mee naar UX2.4. Wie thuis geen computer heeft, doet de vragen op papier en bouwt in UX2.4 verder.
+Huiswerk: havo maakt opdracht 1 en 6 en bouwt het bestand uit tot vier schermen (ongeveer 17 minuten). Vwo maakt ook opdracht 7 en bouwt tot vijf schermen (ongeveer 27 minuten). Het bestand en de lijst gaan mee naar UX2.4. Wie thuis geen computer heeft, tekent de extra schermen op papier met de schermenlijst en bouwt ze in blok A van UX2.4.
 
-**Mijlpaal 2:** alle knoppen leiden naar een bestaand scherm, naar elk scherm behalve `start` wijst een knop, en het bestand heeft minstens drie schermen (vwo: vier, met mislukt). Teken af op het werkblad. Haal je niet alle tweetallen, teken dan de rest af aan het begin van UX2.4.
+**Mijlpaal 2:** alle knoppen leiden naar een bestaand scherm, naar elk scherm behalve `start` wijst een knop, en het bestand heeft minstens drie schermen (vwo: vier, met mislukt). Teken af op het werkblad. Mijlpaal 2 mag je ook aan het begin van UX2.4 aftekenen.
 
 ## Afsluiting (exit-ticket)
 
