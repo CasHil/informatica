@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein D Programmeren, subdomein D1 Ontwikkelen.
 layout: cover
 ---
 
-# Praten met je programma
+# Invoer en datatypes
 
-Invoer en datatypes
+Wat doet je programma met wat jij typt?
 
 <!--
 VOORAF. Les D1.3. Vorige les: variabelen (D1.2). Volgende les: rekenen en expressies (D1.4).
@@ -109,9 +109,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Schrijven: een vraag met input()
-- Voorspellen: type en uitkomst van +
-- Omzetten: tekst naar getal met int()
+- Met input() iets aan de gebruiker vragen
+- Voorspellen wat + met twee waarden doet
+- Tekst omzetten in een getal met int()
 
 </Stagger>
 
@@ -131,7 +131,7 @@ Waarom dit ertoe doet: bijna elk programma krijgt gegevens van buiten, van een g
 | `int` | heel getal | `15`  `-3` |
 | `float` | kommagetal (met een punt) | `1.75`  `15.0` |
 
-<p class="les-bijschrift">Er is ook nog <code>bool</code>. Dat type komt in les D1.5.</p>
+<p class="les-bijschrift">Er is ook nog <code>bool</code>. Dat type komt later.</p>
 
 <!--
 UITLEG stap 1 (0:12 tot 0:14). Eén nieuw idee: de computer houdt bij elke waarde bij wat voor soort waarde het is. Dat heet het type.
@@ -239,7 +239,8 @@ Python zegt: ik kan alleen tekst aan tekst plakken, niet een int.
 
 <!--
 VOORDOEN (0:21 tot 0:23). Het programma dat ik eigenlijk wilde: je leeftijd volgend jaar. Ik loop de code regel voor regel na en noem de waarden en het type hardop.
-Voor de klik: "Ik typ 15. Wat gebeurt er op regel 2?" Laat een leerling het zeggen: in het vakje zit "15", en "15" + 1 is tekst plus getal.
+Voor de klik: "Ik typ 15. Wat gebeurt er op regel 2?" Laat een leerling het zeggen.
+Daarna zeg ik: "In het vakje zit "15", tekst. Tekst plus een getal kan Python niet."
 Klik: de foutmelding. Lezen zoals in D1.1: onderaan staat wat er mis is. TypeError: het type klopt niet. Concatenate is aan elkaar plakken.
 "Wat heb ik nodig?" Een manier om van de tekst "15" het getal 15 te maken.
 -->
@@ -266,7 +267,11 @@ const stappen = [
 <CodeSpoor :code="code" :stappen="stappen" />
 
 <!--
-VOORDOEN, hardop denken (0:23 tot 0:26). Eén klik per denkstap. De zinnen staan in het lesplan.
+VOORDOEN, hardop denken (0:23 tot 0:26). Eén klik per denkstap. Bij elke regel vraag ik: "Wat zit er in het vakje? Welk type is dat?" Vanaf klik 3 antwoordt de klas.
+Klik 1: "Ik typ 15. In het vakje tekst zit "15", een str. Daar kan ik niet mee rekenen."
+Klik 2: "int(tekst) geeft het getal 15. Dat gaat in een nieuw vakje, leeftijd. Het vakje tekst is niet veranderd."
+Klik 3: "In leeftijd zit 15, een int. Nu telt de plus gewoon op: 16."
+Klik 4: "Print laat 16 zien. Precies wat ik wilde."
 Klik 2 is de kern: twee vakjes naast elkaar, "15" met aanhalingstekens en 15 zonder. int() maakt een nieuwe waarde, het vakje tekst blijft zoals het was.
 Vraag bij klik 2: "Wat is het type van tekst? En van leeftijd?" (str en int).
 Vraag bij klik 3 eerst om een voorspelling.
@@ -349,7 +354,7 @@ y = y + 1
 print(x, y)
 ```
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Opdracht 1c: schrijf op je wisbordje wat dit programma print.
 
@@ -373,11 +378,7 @@ Heeft minder dan 80% het goed, doe dan 1c samen met vakjes op het bord en laat d
 - De eerste twee minuten werk je alleen
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 7. Thuis: opdracht 6.
-
-</div>
+Klaar? Opdracht 7. Thuis havo: 4 en 6. Thuis vwo: 5 en 6.
 
 <Timer :minuten="10" />
 

@@ -105,7 +105,7 @@ Veelgemaakte fouten: ook de naam door `int()` halen (ValueError), de tweede haak
 ValueError: invalid literal for int() with base 10: 'vijftien'
 ```
 
-`int()` kan van deze tekst geen getal maken. Wat je daaraan doet, komt later (D1.5 en D2.3).
+`int()` kan van deze tekst geen getal maken. Wat je daaraan doet, komt in latere lessen.
 
 ## Opdracht 5
 
@@ -170,6 +170,8 @@ print("Gebruikersnaam:", naam + jaar)
 ```
 
 **d.** (T2) Nee. `input()` geeft al tekst terug, en je wilt hier plakken, niet rekenen. Wie eerst `int()` gebruikt en daarna `str()`, krijgt hetzelfde resultaat met twee stappen te veel.
+
+**e.** (I) Nee. Zonder `int()` plakt Python: het resultaat is twee keer zo lang als de invoer. Het dubbele getal is hoogstens één cijfer langer. Bij één cijfer klopt het ook niet: bij 0 komt er `00` tegenover `0`.
 
 ## Exit-ticket
 
