@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema User experience, subdomein UX1 Effecten.
 layout: cover
 ---
 
-# Wie wint bij dit scherm?
+# Misleidend ontwerp herkennen
 
-Misleidend ontwerp herkennen
+Wie wint bij dit scherm?
 
 <!--
 Les UX1.4. Vorige les: haken en beloningen (UX1.3). Volgende les: een bestaande app ontleden (UX1.5).
@@ -21,8 +21,6 @@ clicks: 1
 ---
 
 # Een app is gratis. Waar verdient hij aan?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Aan je aandacht: advertenties', 'Aan de download zelf', 'Aan je wachtwoord', 'Een gratis app verdient niets']" :goed="0" />
 
@@ -38,9 +36,9 @@ Brug: "Wie aan jouw aandacht verdient, wil dat jij blijft. Vorige les eindigde m
 clicks: 1
 ---
 
-# Aanmelden bij Sportvos kost 3 schermen. Opzeggen?
+# Aanmelden bij Sportvos: 3 schermen. Opzeggen?
 
-Voorspel. Schrijf de letter op je wisbordje.
+Hoeveel schermen denk je? Voorspel het.
 
 <Keuze :opties="['3', '5', '8', '12']" :goed="2" />
 
@@ -54,7 +52,7 @@ Daarna meteen door naar de volgende slide: nu laat ik het zien.
 clicks: 11
 ---
 
-# Eén klik is één scherm
+# Tel mee: hoeveel schermen kost opzeggen?
 
 <Opzegdemo />
 
@@ -122,7 +120,7 @@ Waarom dit ertoe doet: wie dit herkent, kiest zelf in plaats van dat een scherm 
 clicks: 4
 ---
 
-# Reisbeer zegt: nog maar 1 kamer
+# Boekingssite Reisbeer: nog maar 1 kamer
 
 <Hotelkaart />
 
@@ -131,7 +129,7 @@ VOORDOEN, hardop denken (0:13 tot 0:17). Ik klik per denkstap. Eerst een halve m
 Klik 1: "Eerste vraag: wat wil de site van mij? Dat ik nu boek. Een site verdient aan een boeking."
 Klik 2: "Tweede vraag: wat zou ik doen als ik alles zag? Ik zou rustig vergelijken, ook met andere hotels."
 Klik 3: "Derde vraag: werkt het ontwerp mij tegen, dus duwt het me een andere kant op dan ik zelf kies? Ja. De klok en het getal 14 maken me gejaagd."
-Klik 4: "Maar wacht. Ik wil ook weten of het klopt. Als ik de pagina herlaad en de klok staat weer op 04:59, dan is de haast nep. Dan is dit niet gewoon een aanbieding, dan is het misleidend."
+Klik 4: "Maar wacht. Ik wil ook weten of het klopt. Als ik de pagina herlaad en de klok staat weer op 04:59, dan is de haast nep. Dan is dit niet gewoon een aanbieding, dan is het misleidend. Dit is druk."
 Ik zeg erbij: stap 4 is mijn extra controle. Zonder die controle weet ik het niet zeker. Ik noem dat nog niet de grens, dat komt straks.
 -->
 
@@ -139,15 +137,15 @@ Ik zeg erbij: stap 4 is mijn extra controle. Zonder die controle weet ik het nie
 clicks: 1
 ---
 
-# Plaatje: account verwijderen kan alleen per brief
+# Leesclub: opzeggen kan alleen dinsdagochtend per telefoon
 
 Aanmelden kost één tik. Is dit misleidend ontwerp?
 
-<Keuze :opties="['Nee, het is gewoon lastig', 'Ja: de app wil dat je blijft, jij wilt weg, het ontwerp werkt je tegen', 'Nee, het kan toch', 'Ja, want brieven zijn ouderwets']" :goed="1" />
+<Keuze :opties="['Nee: bellen is alleen een beetje lastig', 'Ja: het ontwerp werkt je tegen als je weg wilt', 'Nee: opzeggen kan toch gewoon', 'Ja: bellen is ouderwets en traag']" :goed="1" />
 
 <!--
 CONTROLE 1 (0:17 tot 0:19). De tweetallen mogen 10 seconden overleggen. Daarna schrijft iedereen en gaan de bordjes tegelijk omhoog.
-Goed: B. Wie A kiest, ziet geen reden achter de moeite: ik vraag "Wie wint bij die brief?" Wie C kiest, vergeet dat het niet eerlijk wordt doordat het kan (zie opdracht 2). Wie D kiest, kijkt naar het middel en niet naar de drie vragen.
+Goed: B. Wie A kiest, ziet geen reden achter de moeite: ik vraag "Wie wint bij die belregel?" Wie C kiest, vergeet dat het niet eerlijk wordt doordat het kan (zie opdracht 2). Wie D kiest, kijkt naar het middel en niet naar de drie vragen.
 Heeft minder dan 80% het goed, dan zet ik nog één voorbeeld met de drie vragen op het bord: een proefabonnement dat zonder melding doorloopt.
 -->
 
@@ -187,15 +185,15 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 10, rij 2.
 clicks: 1
 ---
 
-# Servicekosten staan pas op de laatste pagina, klein en grijs
+# De lage prijs geldt alleen bij een jaarcontract
 
-Welke soort?
+Dat staat klein onderaan. Welke soort?
 
 <Keuze :opties="['Verstopt', 'Moeite', 'Druk', 'Eerlijk']" :goed="0" />
 
 <!--
 CONTROLE 3 (0:24 tot 0:26). Nu zonder overleg: iedereen schrijft alleen.
-Goed: A (verstopt). De prijs klopt, alleen de kosten zie je niet op tijd: effect denken. Wie B kiest, telt de pagina's als stappen. Wie C kiest, ziet haast die er niet is. Wie D kiest, zegt: "het staat er toch". Maar de test vraagt of het ontwerp je tegenwerkt, niet of het ergens staat.
+Goed: A (verstopt). De prijs klopt, alleen de voorwaarde zie je niet op tijd: effect denken. Wie B kiest, denkt aan de moeite van een jaar vastzitten. Wie C kiest, ziet haast die er niet is. Wie D kiest, zegt: "het staat er toch". Maar de test vraagt of het ontwerp je tegenwerkt, niet of het ergens staat.
 Heeft minder dan 80% het goed, dan doen we werkblad opdracht 1B klassikaal voordat ze zelfstandig werken.
 -->
 
@@ -237,15 +235,13 @@ Een misverstand dat ik voorkom: alle tijdsdruk is misleidend. Dat is niet zo. Ee
 clicks: 1
 ---
 
-# Een site zegt "Nog 4 kaarten". Dat klopt. Misleidend?
+# Een site zegt "Morgen is de prijs hoger". Dat klopt. Misleidend?
 
-Schrijf de letter op je wisbordje.
-
-<Keuze :opties="['Ja, het zet je onder druk', 'Ja, de site wil verkopen', 'Alleen als de kaartjes goedkoop zijn', 'Nee, het is waar en nee zeggen blijft makkelijk']" :goed="3" />
+<Keuze :opties="['Ja, het zet je onder druk', 'Ja, de site wil verkopen', 'Alleen als de prijs laag is', 'Nee, het is waar en nee zeggen blijft makkelijk']" :goed="3" />
 
 <!--
 CONTROLE 4 (0:28 tot 0:30). Wisbordjes, tegelijk omhoog.
-Goed: D. Wie A kiest, vergeet dat druk pas misleidend is als het niet klopt of als nee zeggen moeilijk wordt. Wie B kiest, vergeet dat elke aanbieder wil verkopen en dat dit het nog niet misleidend maakt. Wie C kiest, koppelt de prijs aan de grens, en die hoort daar niet bij.
+Goed: D. Wie A kiest, vergeet dat druk pas misleidend is als het niet klopt of als nee zeggen moeilijk wordt. Wie B kiest, vergeet dat elke aanbieder wil verkopen en dat dit het nog niet misleidend maakt. Wie C kiest, koppelt de hoogte van de prijs aan de grens, en die hoort daar niet bij.
 Heeft minder dan 80% het goed, dan zet ik de drie grensvragen van slide 13 op het bord en doe ik de vraag opnieuw.
 -->
 
@@ -257,33 +253,27 @@ De Digital Services Act (EU, 2022), artikel 25. Een onlineplatform is een site o
 
 <!--
 UITLEG, de regel erbij (0:30 tot 0:31). Ik zeg het in één zin, als feit en niet als antwoord op de vraag wat jij ervan vindt.
-Bron: Verordening (EU) 2022/2065, artikel 25 (lid 1 en 3). Lid 2: het geldt niet voor praktijken die al onder de richtlijn oneerlijke handelspraktijken (2005/29/EG) of de AVG vallen. Ik noem twee beperkingen: het gaat om onlineplatforms (sociale media, marktplaatsen), niet om elke app of webshop, en kleine bedrijven zijn uitgezonderd. Lid 3 noemt zelf als voorbeeld: opzeggen moeilijker maken dan afnemen, zoals bij Sportvos. Nakijken: ingangsdatum (mijn informatie: 17 februari 2024) en de handhaving in Nederland.
-Ik zeg erbij: de wet noemt geen lijst van patronen. Daarom zijn de drie vragen van vandaag nuttig: ze vragen naar het effect op jouw keuze.
+Bron: Verordening (EU) 2022/2065, artikel 25. De wet geldt voor alle platforms sinds 17 februari 2024. In Nederland houden de ACM en de Autoriteit Persoonsgegevens toezicht. Lid 2: het geldt niet voor praktijken die al onder de richtlijn oneerlijke handelspraktijken (2005/29/EG) of de AVG vallen. Ik noem twee beperkingen: het gaat om onlineplatforms (sociale media, marktplaatsen), niet om elke app of webshop, en kleine bedrijven zijn uitgezonderd (artikel 19). In lid 3 staat als voorbeeld dat opzeggen moeilijker is dan aanmelden, zoals bij Sportvos. Over zulke voorbeelden mag de Europese Commissie richtlijnen maken.
+Ik zeg erbij: de wet noemt geen volledige lijst met patronen. Daarom zijn de drie vragen van vandaag nuttig: ze vragen naar het effect op jouw keuze.
 Voor vwo komt dit terug in opdracht 4.
-Ik laat het meteen toepassen: "Een webwinkel met twee medewerkers laat een klok terugspringen. Valt die onder artikel 25?" Iedereen schrijft ja of nee. Goed: nee, kleine bedrijven zijn uitgezonderd. De klok blijft misleidend, alleen deze wet geldt er niet voor. Antwoordt iemand ja, dan vraag ik: "Voor wie geldt artikel 25?"
+Ik laat het meteen toepassen: "Een marktplaats met twee medewerkers laat een klok terugspringen. Valt die onder artikel 25?" Iedereen schrijft ja of nee. Goed: nee, kleine bedrijven zijn uitgezonderd. De klok blijft misleidend, alleen deze wet geldt er niet voor. Antwoordt iemand ja, dan vraag ik: "Voor wie geldt artikel 25?"
 -->
 
 ---
 
 # Werk nu zelf verder op het werkblad
 
-- Havo: opdracht 1, 2, daarna 3
-- Vwo: opdracht 1, 2 en 4
-- De eerste twee minuten geen hulp
-- Vast? Eerst je buur, dan ik
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5. Ik kijk mee.
-
-</div>
+- Havo: 1, 2, 3. Vwo: 1, 2, 4
+- Twee minuten alleen. Vast? Hint, buur
+- Klaar? Opdracht 5
+- Thuis havo: 3. Thuis vwo: 3, 4
 
 <Timer :minuten="14" />
 
 <!--
 ZELFSTANDIG WERKEN (0:31 tot 0:45). Begin pas als controle 2, 3 en 4 goed gingen. Gingen ze niet goed, doe dan ook opdracht 1B klassikaal.
-Eerst wij doen, 2 minuten: opdracht 1A samen. Ik stel de drie vragen een voor een, iedereen schrijft op een wisbordje, en ik help met een vraag: "Wat weet je nu al?" Goed: de app wil dat je je aanmeldt, jij wilt zonder schuldgevoel nee kunnen zeggen, het ontwerp duwt, soort druk.
-Ik zeg de zes punten: wat (de route; 1A hebben we gedaan, nu 1B, dan 1C en 1D), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
+Deel nu het werkblad uit. Eerst wij doen, 2 minuten: opdracht 1A samen. Ik stel de drie vragen een voor een, iedereen schrijft op een wisbordje, en ik help met een vraag: "Wat weet je nu al?" Goed: de app wil dat je je aanmeldt, jij wilt zonder schuldgevoel nee kunnen zeggen, het ontwerp duwt, soort druk.
+Ik zeg de zes punten: wat (de route; 1A hebben we gedaan, nu 1B, dan 1C en 1D), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onderaan het blad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5).
 Wie bij controle 2, 3 of 4 fout had, werkt eerst met mij aan opdracht 1A. Ik loop eerst langs de leerlingen die bij een controle twijfelden, en vraag steeds: "Wat zeg je bij vraag 3 van de test?"
 Opdracht 3 (havo, rest) en opdracht 4 (vwo, rest) zijn huiswerk. Geen computer nodig.
 -->
@@ -294,7 +284,7 @@ Opdracht 3 (havo, rest) en opdracht 4 (vwo, rest) zijn huiswerk. Geen computer n
 
 1. Sportvos opzeggen: pas de drie vragen toe
 2. "3 mensen kijken mee" klopt niet. Welke soort, en welk effect?
-3. "Sale tot zondag", en de sale stopt echt. Misleidend?
+3. "Gratis verzending tot vrijdag", en dat klopt. Misleidend?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.

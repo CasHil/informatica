@@ -2,13 +2,15 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je test of een scherm eerlijk tegen je is, ook op je eigen telefoon.
+
 > **De test.** Stel drie vragen: 1. Wat wil de app dat ik doe? 2. Wat zou ik kiezen als ik alles zag? 3. Werkt het ontwerp mij tegen?
 
 > **Soorten en grens.** Er zijn drie soorten misleidend ontwerp: **moeite** (effect: doen), **druk** (effect: voelen) en **verstopt** (effect: denken). Eerlijk overtuigen is het als het klopt, je alles op tijd ziet en je even makkelijk nee kunt zeggen als ja, zonder dat je je hoeft te schamen.
 
 ## Opdracht 1: Test vier schermen
 
-Vul bij elk scherm de tabel in: wat wil de app, wat zou jij kiezen, duwt het ontwerp je (ja of nee), en welke soort is het.
+Vul bij elk scherm de tabel in: wat wil de app, wat zou jij kiezen, werkt het ontwerp jou tegen (ja of nee), en welke soort is het.
 
 **A. Pluspost (samen in de klas).** Een nieuwsbriefscherm met twee knoppen: een grote groene "Ja, ik wil korting" en een grijze "Nee, ik betaal liever de volle prijs".
 
@@ -34,7 +36,7 @@ Vul bij elk scherm de tabel in: wat wil de app, wat zou jij kiezen, duwt het ont
 | --- | --- | --- | --- |
 | | | | |
 
-**D (vwo).** Noem ook de tweede soort die in scherm D zit: ........................
+**D (vwo).** Schrijf ook de tweede soort die in scherm D zit: ........................
 
 ## Opdracht 2: Beoordeel of het eerlijk is
 
@@ -46,11 +48,26 @@ Beantwoord bij elk geval de drie grensvragen: klopt het, zie je alles op tijd, e
 
 **G (vwo).** Sportvos biedt je bij het opzeggen 50% korting aan. Dit is het zevende scherm van acht. Beoordeel het aanbod en de route erheen apart.
 
+| geval | klopt het? | zie je alles op tijd? | nee even makkelijk als ja? | eerlijk of misleidend? |
+| --- | --- | --- | --- | --- |
+| E | | | | |
+| F | | | | |
+| G (vwo): het aanbod | | | | |
+| G (vwo): de weg erheen | | | | |
+
 ## Opdracht 3: Maak het opzeggen eerlijk
 
 **a.** Ontwerp het opzeggen bij Sportvos opnieuw, in hoogstens drie schermen. Schrijf bij elk scherm de titel en de knop.
 
+| scherm | titel | knop |
+| --- | --- | --- |
+| 1 | | |
+| 2 | | |
+| 3 | | |
+
 **b.** Schrijf op wat Sportvos daardoor verliest en wat de gebruiker wint.
+
+...................................................................................
 
 ## Opdracht 4: Pas de wet toe (vwo)
 
@@ -58,10 +75,34 @@ In de Digital Services Act (EU, 2022) staat in artikel 25 ongeveer dit (vrij sam
 
 **a.** Neem aan dat de apps A tot en met D onlineplatforms zijn. Kies welke schermen volgens jou onder deze tekst vallen. Geef per scherm een reden.
 
-**b.** De wet noemt geen lijst met patronen. Noem een voordeel en een nadeel van een wet zonder zo'n lijst.
+...................................................................................
+
+**b.** De wet noemt geen volledige lijst met patronen. Noem een voordeel en een nadeel daarvan.
+
+...................................................................................
 
 **c.** Het eerlijke aanbod van Sportvos (opdracht 2G) staat in een misleidende route. Kies wat een toezichthouder (iemand die controleert of bedrijven zich aan de wet houden) moet beoordelen: het aanbod, de route of het geheel. Onderbouw je keuze in drie zinnen.
 
+...................................................................................
+
 ## Opdracht 5: Test een scherm op je telefoon (extra)
 
-Open op je telefoon een scherm waar je iets kiest, zoals een abonnement, meldingen of toestemming. Stel de drie vragen van de test. Schrijf op of het eerlijk of misleidend is, met de soort en je reden. Zet de naam van de app er niet bij.
+**a.** Open op je telefoon een scherm waar je iets kiest, zoals een abonnement, meldingen of toestemming. Stel de drie vragen van de test. Schrijf op of het eerlijk of misleidend is, met de soort en je reden. Zet de naam van de app er niet bij.
+
+...................................................................................
+
+**b.** Bestaat er een scherm dat de drie grensvragen haalt en je toch tegenwerkt? Teken er een, of leg uit waarom het niet kan.
+
+...................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Begin met de vraag: wat wil het bedrijf dat jij doet?
+- **Opdracht 1, hint 2.** Kijk voor de soort waar de duw zit: in werk, in gevoel of in wat je ziet.
+- **Opdracht 2, hint 1.** Kijk eerst of het getal of de klok echt is.
+- **Opdracht 3, hint 1.** Tel eerst hoe makkelijk aanmelden was.
+- **Opdracht 3, hint 2.** Scherm 1 heeft een knop om op te zeggen. Hoe groot maak je die?
+- **Opdracht 4, hint 1.** Zoek in de tekst de woorden vrij en goed geïnformeerd.
+- **Opdracht 5, hint 1.** Kijk niet alleen naar wat er op het scherm staat. Wanneer zie je het?

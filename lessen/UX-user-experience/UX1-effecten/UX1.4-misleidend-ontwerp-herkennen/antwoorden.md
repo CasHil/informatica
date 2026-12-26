@@ -45,13 +45,13 @@ Beoordeel a op: hoogstens drie schermen, opzeggen even makkelijk als aanmelden, 
 
 **c.** (I) Er is geen goed antwoord. Een goed antwoord kiest en onderbouwt: bij "het geheel" past dat de gebruiker de route ervaart, niet het losse aanbod. Bij "het aanbod" past dat een eerlijk aanbod zelf niet verboden kan zijn. Let op: lid 2 van artikel 25 zegt dat het niet geldt voor praktijken die al onder de richtlijn oneerlijke handelspraktijken of de AVG vallen; een leerling die dat zelf noemt, heeft meer gelezen dan gevraagd.
 
-Lid 3 onder c van artikel 25 noemt als voorbeeld dat opzeggen moeilijker wordt gemaakt dan afnemen: dat geldt voor C en voor Sportvos. De wet geldt alleen voor onlineplatforms; een kleine app of een gewone webshop valt er niet altijd onder, daarom staat in de opdracht dat de apps als platform gelden.
-
-Bron: Verordening (EU) 2022/2065, artikel 25 (lid 1 en 3 nagelezen). Nakijken: artikel 19 (kleine bedrijven uitgezonderd), de ingangsdatum en de werking in Nederland.
+Lid 3 onder c van artikel 25 noemt opzeggen dat moeilijker is dan aanmelden. Over zulke voorbeelden mag de Europese Commissie richtlijnen maken. Dat voorbeeld past bij C en bij Sportvos. De wet geldt alleen voor onlineplatforms. Een gewone webshop is dat niet, en kleine bedrijven zijn uitgezonderd. Daarom staat in de opdracht dat de apps als platform gelden.
 
 ## Opdracht 5
 
 (T2) Geen vast antwoord. Let op: de leerling gebruikt de drie vragen, noemt een soort en een reden, en schrijft het niet als beschuldiging van een bedrijf.
+
+**b.** (I) Een goed antwoord geeft een voorbeeld, of legt uit waarom het niet kan. Voorbeeld: alles klopt en nee is even groot als ja, maar het scherm komt midden in de nacht als je moe bent. Dan werkt het moment je tegen. Een leerling kan zo een vierde grensvraag bedenken.
 
 ## Exit-ticket
 

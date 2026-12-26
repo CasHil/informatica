@@ -78,20 +78,15 @@ Vaste woorden: **misleidend ontwerp** (in het Engels dark pattern), **de drie vr
 
 **Slide 10, 3 minuten.** Koppel elke soort aan een effect uit UX1.2. Moeite werkt op wat je doet, druk op wat je voelt en verstopt op wat je denkt. Zeg erbij dat bij verstopt alles waar kan zijn.
 
-**Slide 13 en 15, 3 minuten.** Een echte deadline is informatie: het klopt en je kunt nee zeggen. Noem daarna artikel 25 als feit, met twee beperkingen: het gaat om onlineplatforms, en kleine bedrijven zijn uitgezonderd. De wet noemt geen lijst met patronen; daarom zijn de drie vragen nuttig.
+**Slide 13 en 15, 3 minuten.** Een echte deadline is informatie: het klopt en je kunt nee zeggen. Noem daarna artikel 25 als feit, met twee beperkingen: het gaat om onlineplatforms, en kleine bedrijven zijn uitgezonderd. De wet noemt geen volledige lijst met patronen; daarom zijn de drie vragen nuttig.
 
-Laat de klas de regel meteen toepassen op een wisbordje: "Een webwinkel met twee medewerkers laat een klok terugspringen. Valt die onder artikel 25, ja of nee?" Goed: nee. Zeg erbij dat de klok wel misleidend blijft; alleen deze wet geldt er niet voor. Antwoordt iemand ja, vraag dan: "Voor wie geldt artikel 25?"
+Laat de klas de regel meteen toepassen op een wisbordje: "Een marktplaats met twee medewerkers laat een klok terugspringen. Valt die onder artikel 25, ja of nee?" Goed: nee. Zeg erbij dat de klok wel misleidend blijft; alleen deze wet geldt er niet voor. Antwoordt iemand ja, vraag dan: "Voor wie geldt artikel 25?"
 
 ## Voordoen (hardop denken)
 
 **Slide 8, 4 minuten.** Hotel Duinroos op de site Reisbeer. Vraag eerst een halve minuut: "Wat doet dit scherm met jou?" (Haast.) Klik daarna per denkstap.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wat wil de site dat ik doe? Dat ik nu boek. De site verdient aan een boeking." |
-| 2 | "Wat zou ik doen als ik alles zag? Rustig vergelijken, ook met andere hotels." |
-| 3 | "Duwt het ontwerp mij een andere kant op? Ja. De klok en het getal maken me gejaagd. Dit kan misleidend ontwerp zijn." |
-| 4 | "Klopt het wel? Ik laad de pagina opnieuw en de klok staat weer op 04:59. De haast is nep. Dit is geen aanbieding, dit is druk." |
+De zinnen per klik staan in de notities.
 
 Zeg erbij dat stap 4 een extra controle is. Zonder die controle weet je het niet zeker; dat is de grens van slide 13.
 
@@ -101,16 +96,16 @@ Iedereen antwoordt tegelijk op een wisbordje. Bij controle 1 en 2 mogen de leerl
 
 | Moment | Slide | Vraag | Goed | Doel | Valt het tegen? |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 9 | Plaatje: aanmelden in 1 tik, account verwijderen per brief. Misleidend? | B (de app wil dat je blijft, jij wilt weg, het ontwerp duwt) | 1 | Nog een voorbeeld: een proefabonnement dat zonder melding doorloopt |
+| 1 | 9 | Leesclub: aanmelden in 1 tik, opzeggen alleen dinsdagochtend per telefoon. Misleidend? | B (het ontwerp werkt je tegen als je weg wilt) | 1 | Nog een voorbeeld: een proefabonnement dat zonder melding doorloopt |
 | 2 | 11 | Weigerknop "Nee, ik wil niet gezond leven": welke soort? | C (druk) | 2 | Terug naar slide 10, rij 2 |
-| 3 | 12 | Servicekosten pas op de laatste pagina, klein en grijs: welke soort? | A (verstopt) | 2 | Opdracht 1B klassikaal |
-| 4 | 14 | "Nog 4 kaarten" en het klopt: misleidend? | D (nee: het klopt en nee zeggen blijft makkelijk) | 3 | De drie grensvragen op het bord, dan "Sale tot zondag" |
+| 3 | 12 | Lage prijs alleen bij een jaarcontract, klein onderaan: welke soort? | A (verstopt) | 2 | Opdracht 1B klassikaal |
+| 4 | 14 | "Morgen is de prijs hoger" en het klopt: misleidend? | D (nee: het klopt en nee zeggen blijft makkelijk) | 3 | De drie grensvragen op het bord, dan de vraag opnieuw |
 
 Wat foute antwoorden betekenen:
 
-- Moment 1, A: de leerling ziet geen reden achter de moeite; vraag "Wie wint bij die brief?" C: dat het kan, maakt het nog niet eerlijk. D: de leerling kijkt naar het middel en niet naar de drie vragen.
+- Moment 1, A: de leerling ziet geen reden achter de moeite; vraag "Wie wint bij die belregel?" C: dat het kan, maakt het nog niet eerlijk. D: de leerling kijkt naar het middel en niet naar de drie vragen.
 - Moment 2, A: weigeren kost maar één tik. B: beide knoppen zijn goed te zien. D: er is niets onwaar, maar de tekst werkt op je gevoel.
-- Moment 3, B: de leerling telt pagina's als stappen. D: "het staat er toch", maar de test vraagt of het ontwerp je tegenwerkt.
+- Moment 3, B: de leerling denkt aan de moeite van een jaar vastzitten. D: "het staat er toch", maar de test vraagt of het ontwerp je tegenwerkt.
 - Moment 4, A: de leerling vindt alle druk misleidend. Druk is pas misleidend als het niet klopt of als nee zeggen moeilijk wordt.
 
 ## Zelfstandig werken
@@ -122,7 +117,7 @@ Wat foute antwoorden betekenen:
 Zeg dan:
 
 1. "Havo maakt opdracht 1, 2 en daarna 3. Vwo maakt opdracht 1, 2 en 4. Begin met 1B."
-2. "De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik."
+2. "De eerste twee minuten werk je alleen. Vast? Lees een hint onderaan het blad, dan je buur, dan ik."
 3. "Klaar? Doe opdracht 5."
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
@@ -131,7 +126,7 @@ Zeg dan:
 | 2 | Eerlijk of misleidend: E en F | in de les | in de les, ook G | 4 (vwo 5) |
 | 3 | Het opzeggen bij Sportvos eerlijk maken | beginnen, rest thuis | thuis | 3 (vwo 0) |
 | 4 | Artikel 25 toepassen | overslaan | beginnen, rest thuis | vwo 3 |
-| 5 | Een scherm op je eigen telefoon | extra | extra | zelf |
+| 5 | Een scherm op je telefoon, en een scherm dat de grens test | extra | extra | zelf |
 
 Huiswerk: havo maakt opdracht 3 af (5 minuten). Vwo maakt opdracht 3 (8 minuten) en 4 (5 minuten) af.
 
@@ -143,7 +138,7 @@ Geef tijdens het rondlopen geen cijfer. Vraag bij opdracht 1 en 2 "Wat zeg je bi
 
 1. Pas de drie vragen toe op het opzeggen bij Sportvos. (Doel 1)
 2. "3 mensen kijken mee" klopt niet. Welke soort, en welk effect? (Doel 2)
-3. "Sale tot zondag", en de sale stopt echt. Misleidend? (Doel 3)
+3. "Gratis verzending tot vrijdag", en dat klopt. Misleidend? (Doel 3)
 
 Noteer na de les per vraag het percentage goed. Is vraag 3 bij minder dan 80% goed, begin UX1.5 dan met nog een voorbeeld van eerlijk overtuigen.
 
@@ -171,7 +166,8 @@ Noteer na de les per vraag het percentage goed. Is vraag 3 bij minder dan 80% go
 ## Materiaal
 
 - De [dia's](slides.md). Slide 4, 8 en 10 zijn animaties: elke klik is één stap.
-- Het [werkblad](werkblad.md), één per leerling.
+- Het [werkblad](werkblad.md), één per leerling. Deel het uit bij slide 16: de kaders verklappen de soorten en de grens.
+- Huiswerk kan zonder telefoon. Alleen opdracht 5 gebruikt een telefoon.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Er zijn geen echte merken of personen gebruikt. Vergelijkbare patronen komen in echte apps voor; noem in de les geen merken als voorbeeld van misleiding.
-- Bron voor slide 15: Verordening (EU) 2022/2065 (Digital Services Act), artikel 25. Lid 1 verbiedt onlineplatforms om interfaces zo te ontwerpen dat ze gebruikers misleiden of manipuleren, of hun vrije en geïnformeerde keuze wezenlijk verstoren. Lid 2 sluit praktijken uit die al onder richtlijn 2005/29/EG of de AVG vallen; lid 3 onder c noemt opzeggen dat moeilijker is dan afnemen. Artikel 19 zondert micro- en kleine ondernemingen uit; de verordening geldt voor alle platforms vanaf 17 februari 2024 (artikel 93). In Nederland is de ACM de digitaledienstencoördinator, met de Uitvoeringswet vanaf 4 februari 2025 (Rijksoverheid, 3 februari 2025; https://streamlex.eu/articles/dsa-en-art-19/, geraadpleegd 2026-12-08). Over Nederlandse regels voor abonnementen zeg je in de les niets.
+- Bron voor slide 15: Verordening (EU) 2022/2065 (Digital Services Act), artikel 25. Lid 1 verbiedt onlineplatforms om interfaces zo te ontwerpen dat ze gebruikers misleiden of manipuleren, of hun vrije en geïnformeerde keuze wezenlijk verstoren. Lid 2 sluit praktijken uit die al onder richtlijn 2005/29/EG of de AVG vallen; lid 3 onder c noemt opzeggen dat moeilijker is dan afnemen. Artikel 19 zondert micro- en kleine ondernemingen uit; de verordening geldt voor alle platforms vanaf 17 februari 2024 (artikel 93). In Nederland houden de ACM (digitaledienstencoördinator) en de Autoriteit Persoonsgegevens toezicht; de Uitvoeringswet geldt vanaf 4 februari 2025 ([Rijksoverheid](https://www.rijksoverheid.nl/actueel/nieuws/2025/02/03/nederlands-toezicht-van-start-op-digitale-diensten-die-onder-de-dsa-vallen); artikelen [19](https://streamlex.eu/articles/dsa-en-art-19/), [25](https://www.springlex.eu/en/packages/dsa/dsa-regulation/article-25/) en [93](https://streamlex.eu/articles/dsa-en-art-93/), geraadpleegd 2026-12-26). Over Nederlandse regels voor abonnementen zeg je in de les niets.
