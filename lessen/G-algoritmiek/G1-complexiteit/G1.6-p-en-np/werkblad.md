@@ -15,7 +15,7 @@ Naam: ............................................  Klas: ..............
 | Is er een groep getallen met som 267? | een groep getallen | de getallen optellen en kijken of het 267 is | NP |
 | Kan deze kaart met 3 kleuren worden gekleurd? | | | |
 | Is er een rugzak met minstens 20 punten en hoogstens 10 kilo? | | | |
-| Sorteer deze lijst van 100 getallen. | | | |
+| Is er een route van A naar B korter dan 10 km? | | | |
 | Is er een rondreis langs alle steden van minder dan 900 km? | | | |
 | Is dit de kortste rondreis langs alle steden? | | | |
 

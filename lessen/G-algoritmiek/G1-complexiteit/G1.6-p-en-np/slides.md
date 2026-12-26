@@ -192,8 +192,8 @@ clicks: 3
 <!--
 UITLEG stap 2 (0:17 tot 0:21). Eén nieuw idee: twee namen voor twee soorten problemen. Ik stel steeds een ja-of-nee-vraag: "is er een groep met som 267?"
 Klik 1, hardop: "Dit is NP. Problemen waarbij ik een voorstel in polynomiale tijd kan controleren. Zoals Daans groep. Handelsreiziger: 'is er een route onder 900 kilometer?' Een voorstel is een route, ik tel de afstanden. Rugzak en kleuren ook."
-Klik 2: "En dit is P. Problemen die ik ook in polynomiale tijd kan oplossen. Sorteren, de kortste route. Waarom ligt P in NP? Als ik het zelf snel kan oplossen, kan ik elk voorstel ook snel controleren: ik los het zelf op en vergelijk."
-Klik 3: "Het stuk van NP dat buiten P ligt. Voor handelsreiziger, rugzak en kleuren kent niemand een snelle methode. Maar niemand heeft bewezen dat het niet bestaat."
+Klik 2: "En dit is P. Problemen die ik ook in polynomiale tijd kan oplossen. Zoals: "is er een route van A naar B korter dan 10 km?" De methode van B1.9 vindt de kortste snel. Waarom ligt P in NP? Als ik het zelf snel kan oplossen, kan ik elk voorstel ook snel controleren: ik los het zelf op en vergelijk."
+Klik 3: "Het stuk van NP dat buiten P ligt. Voor handelsreiziger, rugzak, kleuren en een groep getallen met een bepaalde som kent niemand een snelle methode. Maar niemand heeft bewezen dat het niet bestaat."
 Ik zeg nadrukkelijk: NP betekent niet 'niet polynomiaal'. NP betekent: een voorstel is snel te controleren. De N staat voor 'nondeterministic', de naam komt van een machinemodel (G2).
 Ik laat weg: NP-volledig, en problemen waar het antwoord geen ja of nee is.
 -->
@@ -222,7 +222,7 @@ clicks: 4
 # Schrijf per rij op: P, NP of ?
 
 <Voorspel :breed="430" :rijen="[
-  { code: 'Sorteren', uit: 'P', bij: 'snel te vinden' },
+  { code: 'Route A–B onder 10 km?', uit: 'P', bij: 'snel te vinden' },
   { code: 'Rondreis onder 900 km?', uit: 'NP', bij: 'lengte optellen is snel' },
   { code: 'Rugzak, 500 punten?', uit: 'NP', bij: 'max 10 kg: optellen is snel' },
   { code: 'Kortste rondreis?', uit: '?', bij: 'controleren: alle rondreizen vergelijken' },
@@ -231,7 +231,7 @@ clicks: 4
 <!--
 BEGELEIDE INOEFENING en CONTROLE 4 (0:23 tot 0:28). Doel 2. Deel nu het werkblad uit. Per rij schrijft iedereen eerst "P of NP" op het wisbordje; daarna klik ik.
 De klas let op wat het voorstel is en of ik het snel kan controleren; een leerling verklaart waarom de uitkomst klopt.
-Ik doe rij 1: "Sorteren vind ik zelf snel. Dus P. En dus ook in NP."
+Ik doe rij 1: "De kortste route van A naar B vind ik zelf snel, dat was B1.9. Is die korter dan 10 km, dan is het ja. Dus P. En dus ook in NP."
 Wij doen rij 2 en 3: "Wat is het voorstel? Kan ik het snel controleren? Kan ik het snel vinden?"
 Rij 3 is de vraag "is er een rugzak met minstens 500 punten en hoogstens 10 kilo?". Jij doet rij 4 alleen: de klas schrijft. Antwoord: een vraagteken: niet snel te controleren, voor zover bekend. "Is dit de kortste?" vraagt om alle andere rondreizen te vergelijken. "Is er een rondreis onder 900 km?" is de ja-nee-vorm die wel te controleren is. Ik wijs erop dat de kortste route van A naar B (B1.9) iets anders is en gewoon in P zit.
 Wie bij rij 4 NP kiest, ziet niet dat de vorm van de vraag telt. Dan ga ik terug naar slide 11.
@@ -292,19 +292,20 @@ Pas daarna gaat de klas zelfstandig werken.
 
 - Iedereen eerst opdracht 1
 - Basis: daarna opdracht 2
-- Verdieping: daarna opdracht 3a–c
+- Verdieping: daarna 3d, 5a–c en 5f
 - Eerst twee minuten zonder hulp
 
+Vragen over P en NP goed? Kies verdieping.
 Vast? Eerst je buur, dan ik. Klaar? Doe de andere route.
-Thuis basis: 4. Thuis verdieping: 3d, 4 en 5.
+Thuis basis: 4. Thuis verdieping: 3a–c, 4, 5d en 5e.
 
 <Timer :minuten="12" />
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:46). Begin pas als controle 4 tot en met 6 goed gingen.
-Opdracht 1: 6 minuten. Daarna basis opdracht 2 (6 minuten) of verdieping opdracht 3a tot en met 3c (6 minuten).
+Opdracht 1: 6 minuten. Daarna basis opdracht 2 (6 minuten) of verdieping opdracht 3d, 5a tot en met 5c en 5f (6 minuten).
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (de opdracht van de andere route).
-Opdracht 3d, 4 (Python) en 5 zijn huiswerk. Wie bij controle 4, 5 of 6 fout had, vult eerst met mij de tweede regel van opdracht 1 in. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
+Huiswerk is 3a tot en met 3c, 4 (Python), 5d en 5e voor de verdieping en opdracht 4 voor de basis. Wie bij controle 4, 5 of 6 fout had, vult eerst met mij de tweede regel van opdracht 1 in. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 -->
 
 ---
@@ -318,7 +319,7 @@ Schrijf je antwoorden met je naam op een briefje.
 3. Wat is de open vraag?
 
 <!--
-EXIT-TICKET (0:46 tot 0:50). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Doel 1 tot en met 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende vwo-les met één voorbeeld van een probleem in P dat ook in NP ligt.
+EXIT-TICKET (0:46 tot 0:49). Leerlingen schrijven het op een briefje met hun naam erop en leveren het in bij de deur. Doel 1 tot en met 3. Na de les noteer ik per antwoord het percentage. Is minder dan 80% goed bij vraag 2, dan begin ik de volgende vwo-les met één voorbeeld van een probleem in P dat ook in NP ligt.
 Goed: (1) een kleur per gebied, kijk bij elke grens of de kleuren verschillen. (2) P is snel te vinden, bij NP is een voorstel snel te controleren, P ligt binnen NP. (3) Is P gelijk aan NP, oftewel: is alles wat je snel controleert ook snel te vinden?
 -->
 

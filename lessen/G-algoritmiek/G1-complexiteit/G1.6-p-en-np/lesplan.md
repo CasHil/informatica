@@ -45,7 +45,7 @@ De doelen komen op slide 8, na de puzzel: de klas heeft dan zelf gemerkt dat con
 
 Het langste stuk uitleg achter elkaar is slide 11: 4 minuten, en de klas voorspelt bij elke klik wat er in de cirkel hoort.
 
-> **Loopt de les uit?** Sla slide 6 over. Kort het zelfstandig werken met drie minuten in: alleen opdracht 1 en 2a tot en met 2c, de rest is huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 6 over. Kort het zelfstandig werken met drie minuten in: basis alleen opdracht 1 en 2a tot en met 2c, verdieping alleen 1 en 3d, de rest is huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -116,31 +116,31 @@ Wat een fout antwoord betekent:
 
 **Slide 13, 5 minuten.** Per rij schrijft iedereen P, NP of ? op, daarna klik je.
 
-1. Rij 1, jij doet: "Sorteren doe ik zelf snel. Dus P, en dus ook NP."
+1. Rij 1, jij doet: "De kortste route van A naar B vind ik zelf snel, dat was B1.9. Dus P, en dus ook NP."
 2. Rij 2 en 3, samen: "Wat is het voorstel? Kan ik het snel controleren? Kan ik het snel vinden?"
-3. Rij 4, alleen: "Is dit de kortste rondreis?" krijgt een vraagteken: controleren vraagt om alle andere rondreizen. De vorm "Is er een rondreis van minder dan 900 km?" is wel snel te controleren. De kortste route van A naar B (B1.9) is iets anders en zit in P.
+3. Rij 4, alleen: "Is dit de kortste rondreis?" krijgt een vraagteken: controleren vraagt om alle andere rondreizen. De vorm "Is er een rondreis van minder dan 900 km?" is wel snel te controleren.
 
 ## Zelfstandig werken
 
 **Slide 17, 12 minuten.** Begin pas als moment 4 tot en met 6 goed gingen. Anders doe je eerst opdracht 1 klassikaal en wordt het zelfstandig werken vier minuten korter.
 
-De slide zegt het al: iedereen maakt opdracht 1, daarna de basis opdracht 2 en de verdieping opdracht 3a tot en met 3c. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt de opdracht van de andere route.
+De slide zegt het al: iedereen maakt opdracht 1, daarna de basis opdracht 2 en de verdieping opdracht 3d, 5a tot en met 5c en 5f. Zeg: "Had je controle 4 en 5 goed? Kies de verdieping." De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt de opdracht van de andere route.
 
 | Opdracht | Inhoud | Basis | Verdieping |
 | --- | --- | --- | --- |
 | 1 | Voorstel, controle en P of NP bij vijf problemen | in de les | in de les |
 | 2 | Een kleuring controleren en voorstellen tellen | in de les | overslaan |
-| 3 | Controleren tegenover alles proberen, in stappen | extra | a tot en met c in de les, d huiswerk |
+| 3 | Controleren tegenover alles proberen, in stappen | extra | d in de les, a tot en met c huiswerk |
 | 4 | Python: controleren en alles proberen, met de tijd | huiswerk | huiswerk |
-| 5 | Factoriseren | extra | huiswerk |
+| 5 | Factoriseren | extra | a tot en met c en f in de les, d en e huiswerk |
 
-Huiswerk: basis opdracht 4 (ongeveer 15 minuten), verdieping opdracht 3d, 4 en 5 (ongeveer 30 minuten). Opdracht 4 heeft een computer nodig.
+Huiswerk: basis opdracht 4 (ongeveer 15 minuten), verdieping opdracht 3a tot en met 3c, 4, 5d en 5e (ongeveer 30 minuten). Opdracht 4 heeft een computer nodig.
 
 Wie bij moment 4, 5 of 6 fout had, vult eerst met jou de tweede regel van opdracht 1 in. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 1 en 2) of "Wat is je volgende stap?" (opdracht 3).
 
 ## Afsluiting (exit-ticket)
 
-**Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
+**Slide 18, 3 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
 1. Wat is bij kleuren met drie kleuren het voorstel, en hoe controleer je het? (doel 1)
 2. Wat zijn P en NP? Zit P in NP? (doel 2)
@@ -148,14 +148,14 @@ Wie bij moment 4, 5 of 6 fout had, vult eerst met jou de tweede regel van opdrac
 
 Na de les: vraag 1 goed … %. Vraag 2: P binnen NP … %, losse hokjes … %, NP als "niet polynomiaal" … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één voorbeeld van een probleem in P dat ook in NP ligt.
 
-**Slide 19.** Vooruitblik: met P en NP vergeleken we hoe snel algoritmen zijn. Wat een computer überhaupt kan, is de vraag van G2.
+**Slide 19, 1 minuut.** Vooruitblik: met P en NP vergeleken we hoe snel algoritmen zijn. Wat een computer überhaupt kan, is de vraag van G2.
 
 ## Differentiatie havo/vwo
 
 - **Havo:** slaat deze les over.
 - **Vwo basis:** voorstel en controle benoemen en tellen (opdracht 1 en 2). Geen formules.
-- **Vwo verdieping:** n stappen tegenover n · 2ⁿ stappen in getallen (opdracht 3), en thuis waarom "nee" lastiger te controleren is (opdracht 3d).
-- **Sneller klaar:** opdracht 5, factoriseren.
+- **Vwo verdieping:** waarom "nee" lastiger te controleren is (opdracht 3d) en factoriseren (opdracht 5), thuis het rekenen met n · 2ⁿ (3a tot en met 3c).
+- **Sneller klaar:** de opdracht van de andere route.
 - **Meer steun nodig:** vul de tweede regel van opdracht 1 samen in.
 
 ## Misconcepties
@@ -163,7 +163,7 @@ Na de les: vraag 1 goed … %. Vraag 2: P binnen NP … %, losse hokjes … %, N
 | Begrip | Vaste term | In één zin | Voorbeeld | Geen voorbeeld |
 | --- | --- | --- | --- | --- |
 | Een mogelijke oplossing | voorstel | Een mogelijke oplossing, goed of niet | Daans groep getallen | De som 267 (dat is het doel) |
-| Snel op te lossen | P | Problemen die je zelf in polynomiale tijd oplost | Sorteren | Kortste rondreis |
+| Snel op te lossen | P | Problemen die je zelf in polynomiale tijd oplost | Is er een route van A naar B korter dan 10 km? | Kortste rondreis |
 | Snel te controleren | NP | Problemen waarvan je een voorstel in polynomiale tijd controleert | Is er een rondreis van minder dan 900 km? | Is dit de kortste rondreis? |
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
