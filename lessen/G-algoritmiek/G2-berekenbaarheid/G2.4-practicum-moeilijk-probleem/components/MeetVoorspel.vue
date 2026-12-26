@@ -38,7 +38,7 @@ const data = {
       { n: 15, telt: '87 178 291 200', tijd: 'ongeveer 4,7 dagen', soort: 'voorspeld', stap: '× 14', vanaf: 4 },
     ] as Rij[],
     zinnen: [
-      'Zo lang duurde het op een laptop. Hoe lang duurt 11 steden?',
+      'Alle routes proberen op een laptop. Schrijf je schatting voor 11 steden op.',
       'Elke stad erbij: de routes worden 8, dan 9 keer zoveel.',
       'Volgende stap: 10 keer zoveel routes, dus ongeveer 10 keer zoveel tijd.',
       'Gemeten: 21 s. Iets langer, maar dezelfde orde van grootte.',
