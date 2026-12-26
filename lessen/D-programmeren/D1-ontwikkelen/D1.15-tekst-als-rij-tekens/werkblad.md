@@ -223,10 +223,10 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 1.** Schrijf het woord in vakjes en zet de index eronder. Begin bij 0.
 - **Opdracht 2, hint 2.** Bij `zin` zijn de spatie en het uitroepteken ook tekens. Geef ze een eigen vakje.
 - **Opdracht 3, hint 1.** Bij b: is `E` hetzelfde teken als `e`? Waar kun je dat gelijk maken?
-- **Opdracht 3, hint 2.** Bij b staat vóór de lus: `zin = zin.lower()`.
+- **Opdracht 3, hint 2.** Bij b: lees het kader over `.lower()`. Op welke tekst pas je het toe, en vóór of in de lus?
 - **Opdracht 3, hint 3.** Bij c: begin met `nieuw = ""`. Welke vraag stel je over elk teken?
 - **Opdracht 4, hint 1.** Bij a: welk type heeft `teken`? Kun je dat bij een getal optellen?
-- **Opdracht 4, hint 2.** Bij a staat vóór de lus `totaal = 0`. In de lus gebruik je `int(teken)`.
+- **Opdracht 4, hint 2.** Bij a: welk vakje zet je vóór de lus klaar? En hoe maakte je bij `input` van tekst een getal?
 - **Opdracht 4, hint 3.** Bij c: vergelijk na de lus het omgekeerde woord met het woord.
 - **Opdracht 5, hint 1.** Zet de index onder elk teken van `programma`. Welke tekens zie je in de uitvoer terug?
 - **Opdracht 5, hint 2.** Kijk bij `woord[0:3]`: doet het teken met index 3 mee?

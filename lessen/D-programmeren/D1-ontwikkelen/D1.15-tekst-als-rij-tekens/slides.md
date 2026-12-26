@@ -355,7 +355,7 @@ Heeft minder dan 80% het goed, dan doen we 1c samen op het bord. Pas daarna gaat
 
 - Havo: 2 en 3a. Vwo: 3a en 3b, dan 4a
 - Alleen, de eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Lees een hint, vraag je buur
 - Klaar? Opdracht 7. Ik kijk mee
 
 Thuis havo: 3b, 3c, 4a, 4b en 6. Thuis vwo: 4b, 4c, 5 en 6.
