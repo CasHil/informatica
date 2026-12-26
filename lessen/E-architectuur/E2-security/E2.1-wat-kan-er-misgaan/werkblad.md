@@ -12,7 +12,7 @@ Zes keer ging er iets mis.
 2. Op open wifi ziet een vreemde welke sites Noor opent.
 3. Een 4 wordt een 8 in het cijferprogramma van school.
 4. Op een webshop kost een trui 1 euro in plaats van 49. Niemand had dat zo ingesteld.
-5. Na een lekkage doet de server van een bakker niet meer mee.
+5. Na een lekkage doet de server van een bakker het niet meer.
 6. De ticketsite van een bioscoop valt om: te veel bezoekers tegelijk.
 
 **a.** Verdeel de gevallen in groepen. Geef elke groep een eigen naam.
@@ -39,7 +39,8 @@ Zes keer ging er iets mis.
 | diefstal, verlies of een schijfcrash | fysieke laag |
 | afluisteren of onderscheppen van pakketjes | logische laag |
 | overbelasting (door drukte, of expres met een DDoS-aanval) | logische laag |
-| misbruik van een fout (bijvoorbeeld SQL-injectie) | toepassingslaag |
+| misbruik van een fout in een app (bijvoorbeeld SQL-injectie) | toepassingslaag |
+| misbruik van een fout in het besturingssysteem (bijvoorbeeld door een virus) | logische laag |
 
 Bij overbelasting komt er meer verkeer dan een server of netwerk aankan. Dat kan door gewone drukte. Het kan ook expres: bij een DDoS-aanval sturen veel computers tegelijk nepverkeer. Bij SQL-injectie typt iemand invoer waarmee de database iets anders doet dan bedoeld.
 
@@ -53,7 +54,7 @@ Vul bij elk geval de eigenschap en de laag in.
 | --- | --- | --- |
 | Bij een stroomstoring ligt het schoolnetwerk een uur plat. | | |
 | Een hacker verandert de openingstijden op de site van een sportschool. | | |
-| Een schadelijk programma versleutelt alle bestanden van de bibliotheek. | | |
+| Een virus komt binnen via een fout in het besturingssysteem en zet alle bestanden van de bibliotheek op slot. | | |
 
 ## Opdracht 2: zes nieuwe gevallen
 
@@ -62,7 +63,7 @@ Vul bij elk geval de eigenschap en de laag in. Raakt een geval meer dan één ei
 | | geval | eigenschap | laag |
 | --- | --- | --- | --- |
 | G | Een dief steelt een laptop uit de trein. Alle bestanden staan er onbeschermd op. | | |
-| H | Een virus versleutelt alle foto's op de pc van Yara en vraagt geld om ze terug te geven. | | |
+| H | Door een fout in Windows kan een virus alle foto's op de pc van Yara op slot zetten. Het vraagt geld om ze terug te geven. | | |
 | I | Op een druk festival is het mobiele netwerk zo verstopt dat niemand kan bellen. | | |
 | J | Door een fout in de kantine-app kan een leerling zijn eigen saldo verhogen. | | |
 | K | Iemand zet in een café een eigen wifi-punt neer en leest mee met wie erop zit. | | |
@@ -110,9 +111,9 @@ Schrijf bij elke bedreiging één idee op wat je ertegen kunt doen. Gebruik je e
 | --- | --- |
 | Een verloren usb-stick met persoonlijke gegevens | |
 | Meekijken op open wifi | |
-| Een leerling verandert zijn eigen cijfer | |
-| Een webshop valt om bij te veel bezoekers | |
-| Een virus versleutelt alle bestanden | |
+| Een leerling raadt het wachtwoord van een docent en verandert zijn eigen cijfer | |
+| Een webshop is onbereikbaar door nepverkeer van veel computers | |
+| Een virus zet alle bestanden op slot | |
 | Water of brand in de serverruimte | |
 
 ## Opdracht 6: verder dan de vier namen (extra)
@@ -144,7 +145,7 @@ Schrijf één vraag op voor het begin van de volgende les.
 Probeer het eerst zelf. Lees daarna één hint tegelijk.
 
 - **Opdracht 0, hint 1.** Vraag bij elk geval: wat is hier precies misgegaan?
-- **Opdracht 0, hint 2.** Zet geval 1 en 2 naast elkaar. Wat doet de vreemde in allebei?
+- **Opdracht 0, hint 2.** Leg twee gevallen naast elkaar. Is er in allebei hetzelfde soort ding misgegaan?
 - **Opdracht 1, hint 1.** Kijk eerst naar de eigenschap: leest iemand mee, verandert er iets, of kan niemand erbij?
 - **Opdracht 1, hint 2.** Voor de laag: welk onderdeel wordt misbruikt of is kapot?
 - **Opdracht 2, hint 1.** Stel twee vragen: wat is er mis, en waar zit de zwakke plek?
@@ -152,7 +153,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 2, hint 3.** Bij G: de laptop is weg. Wat kan de dief nu, en wat kan de eigenaar niet meer?
 - **Opdracht 3, hint 1.** Denk aan iets wat geheim is, iets wat moet kloppen of iets wat moet werken.
 - **Opdracht 4, hint 1.** Loop de stappen van een bezoeker na: inloggen, kiezen, betalen. Wat kan daar misgaan?
-- **Opdracht 4, hint 2.** Bij c: denk aan een extra code op je telefoon. Wie komt er dan niet in?
+- **Opdracht 4, hint 2.** Bij c: wat moet je allemaal doen voordat je binnen bent? En als dat een keer niet lukt?
 - **Opdracht 5, hint 1.** Vraag bij elke rij: hoe zorg je dat het niet gebeurt, of dat de schade klein blijft?
 - **Opdracht 6, hint 1.** Bij a: zoek in de tabel met eigenschappen.
 - **Opdracht 6, hint 2.** Bij d: van wie zijn de computers, en wie mag bepalen wat ze doen?
