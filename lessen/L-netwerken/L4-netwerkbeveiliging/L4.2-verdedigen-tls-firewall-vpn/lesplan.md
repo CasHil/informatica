@@ -78,14 +78,7 @@ Bij slide 7 let de klas op de eerste regel die past; laat iemand uitleggen waaro
 
 **Slide 13, 3 minuten.** Daan werkt in een café en wil een bestand van school ophalen. Stel bij elke klik een van de vier vragen; laat de klas bij klik 3 en 4 eerst zelf antwoorden.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Wat is de dreiging? De wifi is van een vreemde, dus iemand kan meelezen en iets veranderen: vertrouwelijkheid en integriteit." |
-| 2 | "Welke maatregel hoort daarbij? Het slotje: versleuteld, niet veranderd, de naam klopt. Voor een bestand van school kan een VPN erbij." |
-| 3 | "Wat dekt het? De tussenman ziet alleen onleesbare tekens, en kan zich niet voor de school uitgeven: hij heeft geen certificaat op die naam." |
-| 4 | "En wat niet? Een nepsite heeft ook een slotje. En staat er al iets kwaadaardigs op zijn laptop, dan helpt een tunnel niet." |
-
-Sluit af met: "Dreiging, maatregel, wat dekt het, wat niet. Die vier vragen gebruiken jullie nu zelf, en in de eindopdracht weer."
+De zinnen per klik staan in de notities.
 
 ## Begeleide inoefening en controle van begrip
 
@@ -116,7 +109,7 @@ Wat foute antwoorden betekenen:
 
 - Wat: opdracht 2a tot en met 2d en 3, voor havo en vwo.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
-- Hulp: eerst je buur, dan de docent.
+- Hulp: eerst een hint achteraan op het werkblad, dan je buur, dan de docent.
 - Klaar: opdracht 2e tot en met 2g, of opdracht 5 als je een computer hebt.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
@@ -134,7 +127,7 @@ Vraag bij opdracht 2 "Hoe controleer je dat?" en bij 3 "Wat is je volgende stap?
 
 **Slide 16, 4 minuten.** Vier vragen op een briefje met naam:
 
-1. Schrijf een firewallregel in de vorm "doe dit, als Van ..., poort ...": iedereen mag de beveiligde site zien. Welke regel komt als laatste? (doel 1; goed: toelaten, elk, 443, en als laatste blokkeren, elk, elk)
+1. Schrijf de regel: iedereen mag de beveiligde site zien. Welke regel komt als laatste? (doel 1; goed: toelaten, elk, 443, en als laatste blokkeren, elk, elk)
 2. Noem drie dingen die het slotje belooft. (doel 2; goed: versleuteld, niet veranderd, de naam klopt)
 3. Wat verandert er door een VPN, en wat niet? (doel 3; goed: wie meekijkt, verschuift naar de VPN-aanbieder; een site wordt er niet veiliger van)
 4. Wat snap je nog niet helemaal?
@@ -166,7 +159,8 @@ Noteer na de les per vraag het percentage goed. Is bij een vraag minder dan 80% 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het werkblad pas uit op slide 14: het noemt de regels al.
+- Onderaan het werkblad staan hints.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Computers met Python voor opdracht 5; de code draait op elke Python 3.
 - Slide 7, 9 en 11 zijn animaties; terugklikken werkt.

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L4 Netwerksecurity
 layout: cover
 ---
 
-# Wat houdt aanvallers tegen?
+# Een netwerk beveiligen
 
-Verdedigen: firewall, TLS en VPN
+Wat houdt aanvallers tegen?
 
 <!--
 Les L4.2. Vorige les: L4.1 (afluisteren, vervalsen, platleggen). Volgende les: L4.3 (eindopdracht).
@@ -51,7 +51,7 @@ Ik schrijf op het bord: 443 beveiligd web, 80 gewoon web, 22 beheer op afstand, 
 clicks: 6
 ---
 
-# Wie laat je binnen?
+# Wie laat je binnen? Schrijf het op.
 
 | # | Van | poort | Jouw besluit |
 | --- | --- | --- | --- |
@@ -93,9 +93,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beslissen: firewallregels toepassen op pakketjes
-- Uitleggen: drie beloften van het slotje
-- Kiezen: een maatregel, met zijn grens
+- Met firewallregels beslissen over een pakketje
+- Uitleggen wat het slotje belooft
+- Een maatregel kiezen en zijn grens noemen
 
 </Stagger>
 
@@ -163,7 +163,9 @@ Wat hier niet aan bod komt: hoe een certificaat is ondertekend, en de uitwisseli
 clicks: 1
 ---
 
-# Slotje bij inlog-bank-sam.example. Wat weet je zeker?
+# Sam ziet een slotje. Wat weet je zeker?
+
+Het adres is inlog-bank-sam.example.
 
 <Keuze :opties="['De site is van de bank', 'De verbinding is veilig en de naam klopt met het certificaat', 'Er staat geen malware op', 'Je gegevens zijn veilig bij de site']" :goed="1" />
 
@@ -177,7 +179,7 @@ Wie A kiest, leest "slot" als "echt". Dan ga ik terug naar slide 9, klik 4. Wie 
 clicks: 2
 ---
 
-# Een VPN verlegt wie meekijkt
+# Wie ziet met een VPN je sites?
 
 <Tunnel />
 
@@ -208,7 +210,7 @@ Heeft minder dan 80% het goed, dan zet ik slide 11, klik 1 en 2, naast elkaar.
 clicks: 4
 ---
 
-# Daan werkt op café-wifi: ik adviseer
+# Daan werkt op café-wifi: ik doe het voor
 
 <div v-click class="les-stap">
 
@@ -267,16 +269,18 @@ Heeft minder dan 80% het goed, dan doen we 1d samen. Het zelfstandig werken word
 
 # Werk nu zelf verder op het werkblad
 
-- Wat: opdracht 2a-d en 3
-- Hoe: alleen; eerste twee minuten geen hulp
-- Hulp: eerst je buur, dan ik
-- Klaar? 2e tot en met 2g, of 5 met computer
+- Iedereen: doe 2a-d en 3
+- Eerst twee minuten alleen, zonder hulp
+- Vast? Eerst een hint, dan je buur
+- Klaar? 2e-g, of 5 met computer
+
+Thuis havo: 2e-g en 4. Thuis vwo: 2e-g, 4, 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst 1d samen met de klas.
-Ik zeg de zes punten: wat (opdracht 2a tot en met 2d en 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (2e tot en met 2g, of 5 met een computer).
+Ik zeg de zes punten: wat (opdracht 2a tot en met 2d en 3), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer van tien minuten), hulp (eerst een hint achteraan op het blad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (2e tot en met 2g, of 5 met een computer).
 Ik loop rond en begin bij de leerlingen die bij de wisbordjes twijfelden. Wie onder de 80% zat, werkt eerst met mij aan 1d. Ik vraag bij opdracht 2 "Hoe controleer je dat?" en bij opdracht 3 "Wat is je volgende stap?".
 Huiswerk: havo opdracht 2e tot en met 2g en 4 (ongeveer 6 minuten); vwo opdracht 2e tot en met 2g, 4 en 6 (ongeveer 12 minuten). Opdracht 5 is extra en heeft een computer nodig.
 -->
@@ -285,9 +289,9 @@ Huiswerk: havo opdracht 2e tot en met 2g en 4 (ongeveer 6 minuten); vwo opdracht
 
 # Wat neem je mee uit deze les?
 
-1. Iedereen mag de beveiligde site zien. Schrijf die firewallregel en de laatste regel
-2. Noem drie dingen die het slotje zegt
-3. VPN: wat verandert er, wat niet?
+1. Schrijf de regel: iedereen mag de beveiligde site zien. Welke regel komt als laatste?
+2. Noem drie dingen die het slotje belooft.
+3. Wat verandert er door een VPN, en wat niet?
 4. Wat snap je nog niet?
 
 <!--

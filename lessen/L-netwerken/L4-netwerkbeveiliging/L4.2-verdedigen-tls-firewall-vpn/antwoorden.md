@@ -98,6 +98,8 @@ def beslis(pakket, regels):
 
 **e.** (I) Een VPN beveiligt alleen het stuk tussen jou en de VPN-server. Wat daarna gebeurt, tussen de VPN-server en de site, valt er niet onder; dat moet TLS doen.
 
+**f.** (I) Ja: Sam haalt de publieke sleutel van de bank zelf op, bijvoorbeeld aan de balie, of de app van de bank heeft hem ingebouwd. Het nadeel: dat moet voor elke site apart, en bij miljoenen sites werkt dat niet.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Bijvoorbeeld "toelaten, Van elk, poort 443", met als laatste regel "blokkeren, Van elk, elke poort". Veelgemaakte fouten: de blokkeerregel bovenaan zetten (dan wordt alles geblokkeerd), of geen laatste regel schrijven.
