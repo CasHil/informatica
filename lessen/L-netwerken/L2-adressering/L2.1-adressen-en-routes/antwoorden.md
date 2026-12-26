@@ -1,4 +1,4 @@
-# Antwoorden L2.1: Adressen en routes
+# Antwoorden L2.1: IP-adressen en routes
 
 Alle antwoorden zijn nagerekend met het Python-pakket `ipaddress` en met de hand.
 

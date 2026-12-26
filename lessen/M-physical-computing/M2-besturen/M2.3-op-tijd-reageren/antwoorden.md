@@ -1,4 +1,4 @@
-# Antwoorden M2.3: Op tijd reageren
+# Antwoorden M2.3: Hoe snel moet een besturing reageren?
 
 De uitkomsten van de simulatie komen uit `slagboom_les.py`, `scenarios.py` en `sim_microbit.py` (gedraaid op 13 december 2026). De uitvoer bestaat uit regels als `[  6000 ms] pin1: digitaal 1`, daarna `simulatie klaar` en een samenvatting: auto's doorgereden, botsingen, langste wachttijd en nog wachtend.
 

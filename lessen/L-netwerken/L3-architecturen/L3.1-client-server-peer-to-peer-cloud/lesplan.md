@@ -10,8 +10,8 @@ Zes computers moeten vier foto's bewaren. Zet je alles op één, of verdeel je h
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L2.2 Namen zoeken: DNS |
-| **Volgende les** | L4.1 Afluisteren, vervalsen en platleggen |
+| **Vorige les** | L2.2 DNS: van een naam naar een IP-adres |
+| **Volgende les** | L4.1 Aanvallen op een netwerk: afluisteren, vervalsen, platleggen |
 | **Voorkennis** | client en server, verzoek en antwoord (E1.8); een pakketje reist via tussenstations (E1.6, E1.7); een protocol als afspraak over formaat en volgorde (L1.1); de poort die een programma kiest (L1.2); bevestiging en time-out (L1.3); een volle rij en capaciteit (L1.4); het adres dat een peer van de ander moet kennen (L2.1); een naam omzetten in een adres met een resolver (L2.2); de eigenschap beschikbaarheid en de bedreiging overbelasting (E2.1); dictionary (D1.16, alleen opdracht 6) |
 
 **Waar deze les op voortbouwt.** Client en server kent de klas uit E1.8. Noem steeds in één zin wat L1 en L2 erbij gaven: de resolver uit L2.2 is server voor je telefoon en client voor de wortelserver (een rol hoort bij een gesprek), de 20 verzoeken bij de server zijn de volle rij van L1.4, en een server is een programma dat op een poort wacht (L1.2). Niet in deze les: hoe peers elkaar vinden, welke kopie klopt (L3.2, vwo), loadbalancing en namen van aanbieders.

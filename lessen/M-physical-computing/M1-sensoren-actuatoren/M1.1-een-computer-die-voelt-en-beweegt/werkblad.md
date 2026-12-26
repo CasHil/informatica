@@ -1,4 +1,4 @@
-# Werkblad M1.1: Een computer die voelt en beweegt
+# Werkblad M1.1: Physical computing: een computer die voelt en beweegt
 
 Naam: ............................................  Klas: ..............
 

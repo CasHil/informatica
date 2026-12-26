@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.4 Practicum: het proces modelleren en de opstelling bouwen"
+title: "M2.4 Eindopdracht besturing 1: model en opstelling"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---

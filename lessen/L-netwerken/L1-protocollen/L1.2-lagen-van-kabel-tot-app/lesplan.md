@@ -1,4 +1,4 @@
-# Lesplan L1.2: Lagen: van kabel tot app
+# Lesplan L1.2: Netwerklagen: van kabel tot app
 
 Een pakketje reist van de telefoon van Sam naar een server. Welke regels op de buitenkant heeft een router nodig om het door te sturen? De leerlingen zetten kruisjes en ontdekken dat elke regel een eigen lezer heeft. Een router kijkt maar naar twee van de vier. Zo zien ze waarom het internet uit lagen bestaat, en waarom je wifi kunt ruilen voor een kabel zonder dat je app er iets van merkt.
 
@@ -10,8 +10,8 @@ Een pakketje reist van de telefoon van Sam naar een server. Welke regels op de b
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L1.1 Afspraken om te kunnen praten: protocollen |
-| **Volgende les** | L1.3 Betrouwbaar over een onbetrouwbaar net |
+| **Vorige les** | L1.1 Protocollen: afspraken tussen computers |
+| **Volgende les** | L1.3 Wat als een pakketje zoekraakt? |
 | **Voorkennis** | een protocol is een afspraak over formaat en volgorde (L1.1); de vier netwerklagen toepassing, transport, internet en verbinding en het pakketje met Aan, Van en stuknummer (E1.6); IP-adres, router en dat een router alleen de volgende stap kent (E1.7); HTTP en kopregels (E1.8); alleen opdracht 5: dictionaries in dictionaries (D1.16, D1.17) |
 
 **Aansluiting.** E1.6 voerde de vier lagen in als dozen in dozen, en E1.7 liet een router alleen het adres lezen. Deze les gaat dieper: wat elke laag op het pakketje zet (de kop), wie onderweg welke kop leest en vervangt, en waarom je een laag daardoor los kunt vervangen. Uit L1.1 komt het woord protocol; hier krijgt elke laag zijn eigen protocol. Kop, poort en TCP zijn nieuw. De lagen staan steeds van buiten naar binnen: verbinding, internet, transport, toepassing. TCP noem je alleen bij naam; wat het doet, komt in L1.3.

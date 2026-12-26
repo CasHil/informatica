@@ -1,4 +1,4 @@
-# Antwoorden M2.6: Eindopdracht, een systeem dat een proces bestuurt
+# Antwoorden M2.6: Eindopdracht besturing 3: toets en demo
 
 Hier staat alles wat je nodig hebt om de eindopdracht te beoordelen. Alle uitkomsten komen uit `draai_scenarios.py` met de uitwerkingen van M2.5 (gedraaid op 13 december 2026).
 

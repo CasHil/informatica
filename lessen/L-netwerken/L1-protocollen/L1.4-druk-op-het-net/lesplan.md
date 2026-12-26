@@ -1,4 +1,4 @@
-# Lesplan L1.4: Wat gebeurt er als het druk wordt?
+# Lesplan L1.4: Drukte op het netwerk
 
 Drie afzenders sturen elk een pakketje, maar de router geeft er maar twee tegelijk door. De klas houdt de rij bij. Eerst lijkt er niets aan de hand, dan valt er steeds iets weg. En als iedereen dat opnieuw stuurt? Dan wordt het alleen maar drukker. De leerlingen rekenen een volle rij door en leren hoe computers op het internet elkaar de ruimte geven.
 
@@ -10,8 +10,8 @@ Drie afzenders sturen elk een pakketje, maar de router geeft er maar twee tegeli
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L1.3 Betrouwbaar over een onbetrouwbaar net |
-| **Volgende les** | L2.1 Adressen en routes |
+| **Vorige les** | L1.3 Wat als een pakketje zoekraakt? |
+| **Volgende les** | L2.1 IP-adressen en routes |
 | **Voorkennis** | bevestiging, time-out en opnieuw sturen (L1.3); een protocol als afspraak over formaat en volgorde (L1.1); het pakketje met Aan, Van en stuknummer (E1.6), de router die een pakketje doorgeeft (E1.7), de spoortabel (D1.8), `for` en `range` (D1.8, alleen voor de huiswerkopdracht) |
 
 **Aansluiting.** In E1.6 en E1.7 had een router altijd tijd voor het volgende pakketje. Deze les haalt dat weg: een router geeft maar een beperkt aantal pakketjes per tik door. L1.3 eindigde met de vraag wat er gebeurt als er veel kwijtraakt omdat het druk is; daar begint deze les. Uit L1.3 komen bevestiging, time-out en opnieuw sturen; in dit model duurt de time-out precies één tik. Uit L1.1 komt het idee van een protocol als afspraak: de regel "één erbij, bij verlies de helft" is zo'n afspraak. Het woord venster gebruikt de les niet; zeg "hoeveel pakketjes de afzender per ronde stuurt". Een tik is een rekenstapje van het model; de spoortabel kennen de leerlingen uit D1.

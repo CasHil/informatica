@@ -1,4 +1,4 @@
-# Antwoorden M2.7: Soepel regelen
+# Antwoorden M2.7: Soepel regelen: een kamer op precies 20 graden
 
 Alle getallen komen uit `regelaar.py` (KP gezet zoals bij de opdracht, 60 minuten).
 

@@ -1,4 +1,4 @@
-# Antwoorden L1.4: Wat gebeurt er als het druk wordt?
+# Antwoorden L1.4: Drukte op het netwerk
 
 Alle tabellen zijn met een kort Python-programma nagerekend (de router en de afzenders van opdracht 6).
 

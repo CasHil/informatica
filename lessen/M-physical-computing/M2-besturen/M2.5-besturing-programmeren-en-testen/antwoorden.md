@@ -1,4 +1,4 @@
-# Antwoorden M2.5: Practicum, de besturing programmeren en testen
+# Antwoorden M2.5: Eindopdracht besturing 2: programmeren en testen
 
 Alle uitkomsten komen uit de drie uitwerkingen hieronder met `sim_microbit.py` en `scenarios.py` uit M2.4 (gedraaid op 13 december 2026). Dezelfde invoer geeft steeds dezelfde uitkomst.
 

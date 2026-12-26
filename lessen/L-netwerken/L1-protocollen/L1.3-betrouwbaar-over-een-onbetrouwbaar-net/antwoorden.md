@@ -1,4 +1,4 @@
-# Antwoorden L1.3: Betrouwbaar over een onbetrouwbaar net
+# Antwoorden L1.3: Wat als een pakketje zoekraakt?
 
 ## Ontdekken
 

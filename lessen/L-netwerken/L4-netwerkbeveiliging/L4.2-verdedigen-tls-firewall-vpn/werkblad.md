@@ -1,4 +1,4 @@
-# Werkblad L4.2: Verdedigen: TLS, firewalls en VPN
+# Werkblad L4.2: Een netwerk beveiligen: TLS, firewall en VPN
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Lesplan M2.5: Practicum, de besturing programmeren en testen
+# Lesplan M2.5: Eindopdracht besturing 2: programmeren en testen
 
 Het is 20,2 graden. Moet de verwarming nu aan of uit? Dat hangt ervan af wat hij net deed. Een programma dat alleen naar de meting kijkt, kan dat niet weten. De leerlingen bouwen daarom het geheugen in dat ze in hun diagram al getekend hebben. Daarna testen ze hun besturing met een gewoon geval, een grensgeval en iets wat niet kan, en zoeken ze één voor één de fouten eruit.
 
@@ -10,8 +10,8 @@ Het is 20,2 graden. Moet de verwarming nu aan of uit? Dat hangt ervan af wat hij
 | **Niveau** | havo en vwo, met een eigen extra opdracht voor vwo |
 | **Duur** | 50 minuten; les 2 van een practicum van drie lessen (M2.4 tot en met M2.6) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.4 Practicum: het proces modelleren en de opstelling bouwen |
-| **Volgende les** | M2.6 Eindopdracht: een systeem dat een proces bestuurt |
+| **Vorige les** | M2.4 Eindopdracht besturing 1: model en opstelling |
+| **Volgende les** | M2.6 Eindopdracht besturing 3: toets en demo |
 | **Voorkennis** | het model van M2.4 (eisen, toestandsdiagram, regelkring, ronde, ijkfactor); de ronde en `running_time()` (M2.3); `if`, `elif`, `while` en variabelen (D1.5 tot en met D1.7); testen met een gewoon geval, een randgeval en een ongeldig geval (D2.3); een fout inperken (D2.2) |
 
 Vandaag wordt het diagram uit M2.4 een programma, en test elk tweetal het tegen de eisen in de nagebootste wereld. Na elke run meldt de simulatie per eis goed of fout. De klas draait scenario 0 (de oefenronde) en scenario 2 (de storing); scenario 1 (een andere dag) komt in M2.6. De tweetallen, de rollen en de regels over eigen werk blijven zoals in M2.4.

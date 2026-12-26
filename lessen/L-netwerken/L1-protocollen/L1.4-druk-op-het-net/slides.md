@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L1.4 Wat gebeurt er als het druk wordt?"
+title: "L1.4 Drukte op het netwerk"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Wat een router doet met te veel pakketjes
 
 <!--
-Les L1.4. Vorige les: L1.3 Betrouwbaar over een onbetrouwbaar net. Volgende les: L2.1 Adressen en routes.
+Les L1.4. Vorige les: L1.3 Wat als een pakketje zoekraakt?. Volgende les: L2.1 IP-adressen en routes.
 Klaarleggen: wisbordjes en stiften, werkblad L1.4 (één per leerling), exit-tickets.
 Uit L1.3 gebruik ik bevestiging, time-out en opnieuw sturen; uit L1.1 dat een protocol een afspraak is over formaat en volgorde. Het woord "venster" komt niet voor: ik zeg "hoeveel pakketjes de afzender per ronde stuurt".
 -->

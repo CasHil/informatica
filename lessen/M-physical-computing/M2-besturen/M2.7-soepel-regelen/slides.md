@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.7 Soepel regelen"
+title: "M2.7 Soepel regelen: een kamer op precies 20 graden"
 info: Informatica vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Een kamer op precies 20 graden
 
 <!--
-Les M2.7 (alleen vwo). Vorige les in het thema: M2.6 eindopdracht. Volgende les: M2.8 Meer dingen tegelijk doen.
+Les M2.7 (alleen vwo). Vorige les in het thema: M2.6 eindopdracht. Volgende les: M2.8 Meer taken tegelijk op één processor.
 Klaarleggen: wisbordjes en stiften, werkblad M2.7 (één per leerling), exit-tickets, computers met Thonny en het bestand regelaar.py (materiaal/). Een micro:bit is niet nodig.
 -->
 

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.2 Meten, beslissen, bijsturen: de regelkring"
+title: "M2.2 De regelkring: meten, beslissen en bijsturen"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
 layout: cover
 ---

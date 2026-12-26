@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L2.1 Adressen en routes"
+title: "L2.1 IP-adressen en routes"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L2 Internet.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Waar zet je de streep in een adres?
 
 <!--
-Les L2.1. Vorige les: L1.4 Wat gebeurt er als het druk wordt? Volgende les: L2.2 Namen zoeken: DNS.
+Les L2.1. Vorige les: L1.4 Drukte op het netwerk Volgende les: L2.2 DNS: van een naam naar een IP-adres.
 Klaarleggen: wisbordjes en stiften, werkblad L2.1 (één per leerling), exit-tickets.
 Voorkennis: het adres Aan staat in de kop internet en een router leest alleen die kop (L1.2); het IPv4-adres als vier getallen van 0 tot en met 255 en de routertabel met "begin van het adres, geef door aan" (E1.7, daar drie getallen als begin, bijvoorbeeld 203.0.113); bits en machten van twee (C4.1). Het practicum L1.5 (alleen vwo) is niet nodig.
 -->

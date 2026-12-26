@@ -1,4 +1,4 @@
-# Lesplan L1.5: Practicum: je eigen protocol
+# Lesplan L1.5: Practicum: je eigen protocol ontwerpen
 
 De dobbelsteen bepaalt of je post aankomt. Tweetallen verzinnen hoogstens drie regels om een bericht toch compleet over te krijgen, en spelen het uit. Wie weinig strookjes nodig had, had misschien alleen geluk. Daarom schrijven je vwo-leerlingen hun protocol daarna in Python en laten ze het heel vaak testen. Met die getallen kiezen ze welk protocol het beste is.
 
@@ -10,8 +10,8 @@ De dobbelsteen bepaalt of je post aankomt. Tweetallen verzinnen hoogstens drie r
 | **Niveau** | alleen vwo (verdieping van thema L); havo slaat deze les over |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L1.4 Wat gebeurt er als het druk wordt? |
-| **Volgende les** | L2.1 Adressen en routes |
+| **Vorige les** | L1.4 Drukte op het netwerk |
+| **Volgende les** | L2.1 IP-adressen en routes |
 | **Voorkennis** | een protocol als afspraak over formaat en volgorde (L1.1), bevestigen, time-out en opnieuw sturen (L1.3), verlies door drukte en afremmen (L1.4), pakketjes met stuknummer (E1.6); Python: functies met parameters en return (D1.10, D1.11), lijsten en `for` (D1.13, D1.14), dictionaries (D1.16) |
 
 **Waar deze les op voortbouwt.** L1.3 gaf de woorden bevestiging, time-out en opnieuw sturen. L1.4 liet zien dat een volle rij pakketjes laat wegvallen; het kanaal "druk" is die router. L1.4 zei nog "hoeveel pakketjes de afzender per ronde stuurt"; pas bij opdracht 2 krijgt dat de naam **venster**.

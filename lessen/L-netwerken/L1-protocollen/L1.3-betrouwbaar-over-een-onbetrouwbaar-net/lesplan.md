@@ -1,4 +1,4 @@
-# Lesplan L1.3: Betrouwbaar over een onbetrouwbaar net
+# Lesplan L1.3: Wat als een pakketje zoekraakt?
 
 Een woord van zes letters, op zes strookjes, door de handen van een leerling die er af en toe eentje laat verdwijnen. In de eerste ronde mag alleen de zender iets sturen, en hij weet niet wat er aankwam. In de tweede ronde mag de ontvanger antwoorden. De groepjes vinden zelf uit wat je dan afspreekt. Daarna kiezen ze wanneer zekerheid belangrijk is en wanneer snelheid.
 
@@ -10,8 +10,8 @@ Een woord van zes letters, op zes strookjes, door de handen van een leerling die
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L1.2 Lagen: van kabel tot app |
-| **Volgende les** | L1.4 Wat gebeurt er als het druk wordt? |
+| **Vorige les** | L1.2 Netwerklagen: van kabel tot app |
+| **Volgende les** | L1.4 Drukte op het netwerk |
 | **Voorkennis** | de reis van een pakketje en dat een router alleen de kop verbinding vervangt (L1.2); een protocol als afspraak over formaat en volgorde (L1.1); een ontvanger vraagt een gemist stuk opnieuw en pakketjes hebben een stuknummer (E1.6); alleen opdracht 5: functies, `while`, `random` (D1.7, D1.10, D1.21) |
 
 **Aansluiting.** In E1.6 vroeg de ontvanger een gemist stuk opnieuw en zette hij met het stuknummer de zin weer in elkaar. Wat daar open bleef: de zender weet niet dat er iets kwijt is, tenzij er een bevestiging komt. Nieuw zijn **bevestiging**, **time-out**, **opnieuw sturen** en de twee protocollen van de laag transport, **TCP** en **UDP**. L1.4 gebruikt het woord venster; deze les niet, want hier stuurt de zender alle stukken tegelijk en wacht daarna. L1.5 rekent op de drie nieuwe woorden en op het idee dat de zender alleen het stuk opnieuw stuurt dat niet bevestigd is.

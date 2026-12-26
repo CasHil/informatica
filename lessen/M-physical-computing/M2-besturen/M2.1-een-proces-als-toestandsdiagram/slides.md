@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.1 Een proces als toestandsdiagram"
+title: "M2.1 Een apparaat beschrijven met een toestandsdiagram"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
 layout: cover
 ---

@@ -1,4 +1,4 @@
-# Werkblad M2.4: Practicum, het proces modelleren en de opstelling bouwen
+# Werkblad M2.4: Eindopdracht besturing 1: model en opstelling
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 

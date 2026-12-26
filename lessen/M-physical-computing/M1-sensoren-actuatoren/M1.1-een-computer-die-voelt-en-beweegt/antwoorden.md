@@ -1,4 +1,4 @@
-# Antwoorden M1.1: Een computer die voelt en beweegt
+# Antwoorden M1.1: Physical computing: een computer die voelt en beweegt
 
 ## Opdracht 1
 

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M1.3 Actuatoren: van een getal naar de wereld"
+title: "M1.3 Actuatoren: licht, geluid en beweging aansturen"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M1 Sensoren en actuatoren.
 layout: cover
 ---

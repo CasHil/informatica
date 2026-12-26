@@ -1,4 +1,4 @@
-# Antwoorden M2.8: Meer dingen tegelijk doen
+# Antwoorden M2.8: Meer taken tegelijk op één processor
 
 Alle getallen komen uit de rapporten van de simulatie (`sim_microbit.py` van M1.1 met `taken_wereld.py`, 7000 ms).
 

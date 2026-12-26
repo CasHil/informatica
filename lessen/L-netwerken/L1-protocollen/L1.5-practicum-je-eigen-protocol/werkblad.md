@@ -1,4 +1,4 @@
-# Werkblad L1.5: Practicum: je eigen protocol
+# Werkblad L1.5: Practicum: je eigen protocol ontwerpen
 
 Naam: ............................................  Klas: ..............
 

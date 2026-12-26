@@ -1,4 +1,4 @@
-# Werkblad M1.3: Actuatoren, van een getal naar de wereld
+# Werkblad M1.3: Actuatoren: licht, geluid en beweging aansturen
 
 Naam: ............................................  Klas: ..............
 

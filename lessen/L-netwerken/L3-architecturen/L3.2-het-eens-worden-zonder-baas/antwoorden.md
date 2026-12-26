@@ -1,4 +1,4 @@
-# Antwoorden L3.2: Het eens worden zonder baas
+# Antwoorden L3.2: Hoe computers het eens worden zonder baas
 
 Alle getallen komen uit `consensus.py` met `zaad=1` en 10000 keer draaien. Een andere uitkomst is er alleen als een leerling het zaad of het aantal keren verandert; dan klopt "ongeveer" nog steeds, met een paar tienden verschil.
 

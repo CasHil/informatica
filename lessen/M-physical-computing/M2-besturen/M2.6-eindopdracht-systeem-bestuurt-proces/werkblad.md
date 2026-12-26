@@ -1,4 +1,4 @@
-# Werkblad M2.6: Eindopdracht, een systeem dat een proces bestuurt
+# Werkblad M2.6: Eindopdracht besturing 3: toets en demo
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 

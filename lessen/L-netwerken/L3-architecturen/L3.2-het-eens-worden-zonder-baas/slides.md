@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L3.2 Het eens worden zonder baas"
+title: "L3.2 Hoe computers het eens worden zonder baas"
 info: Informatica vwo, keuzethema L Netwerken, subdomein L3 Distributie.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Verdieping voor vwo
 
 <!--
-Les L3.2, alleen vwo. Vorige les: L3.1 Client-server, peer-to-peer en de cloud. Volgende les in het thema: L4.1 Afluisteren, vervalsen en platleggen.
+Les L3.2, alleen vwo. Vorige les: L3.1 Client-server, peer-to-peer en de cloud. Volgende les in het thema: L4.1 Aanvallen op een netwerk: afluisteren, vervalsen, platleggen.
 Klaarleggen: wisbordjes en stiften, papier voor de puzzel (vijf cirkels per tweetal), werkblad L3.2, exit-tickets.
 Op de computers: consensus.py en knopen.py in dezelfde map (zie lesplan, Materiaal). Nog niet openen: dat gebeurt op slide 13.
 -->

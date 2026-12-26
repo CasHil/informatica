@@ -1,4 +1,4 @@
-# Werkblad M2.2: Meten, beslissen, bijsturen
+# Werkblad M2.2: De regelkring: meten, beslissen en bijsturen
 
 Naam: ............................................  Klas: ..............
 

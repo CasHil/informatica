@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L1.2 Lagen: van kabel tot app"
+title: "L1.2 Netwerklagen: van kabel tot app"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Wie leest welke kop?
 
 <!--
-Les L1.2. Vorige les: L1.1 Afspraken om te kunnen praten: protocollen. Volgende les: L1.3 Betrouwbaar over een onbetrouwbaar net.
+Les L1.2. Vorige les: L1.1 Protocollen: afspraken tussen computers. Volgende les: L1.3 Wat als een pakketje zoekraakt?.
 Klaarleggen: wisbordjes en stiften, werkblad L1.2 (één per leerling, "Ontdekken" bovenaan), exit-tickets.
 -->
 

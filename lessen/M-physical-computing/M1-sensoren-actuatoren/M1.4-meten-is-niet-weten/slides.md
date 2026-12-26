@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M1.4 Meten is niet weten"
+title: "M1.4 Meetfouten: ruis en ijken"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M1 Sensoren en actuatoren.
 layout: cover
 ---

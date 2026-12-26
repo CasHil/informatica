@@ -1,4 +1,4 @@
-# Antwoorden L1.2: Lagen, van kabel tot app
+# Antwoorden L1.2: Netwerklagen: van kabel tot app
 
 ## Ontdekken
 

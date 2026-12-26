@@ -1,4 +1,4 @@
-# Werkblad L1.3: Betrouwbaar over een onbetrouwbaar net
+# Werkblad L1.3: Wat als een pakketje zoekraakt?
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Werkblad M2.1: Een proces als toestandsdiagram
+# Werkblad M2.1: Een apparaat beschrijven met een toestandsdiagram
 
 Naam: ............................................  Klas: ..............
 

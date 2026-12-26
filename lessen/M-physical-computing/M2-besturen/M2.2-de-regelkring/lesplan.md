@@ -1,4 +1,4 @@
-# Lesplan M2.2: Meten, beslissen, bijsturen: de regelkring
+# Lesplan M2.2: De regelkring: meten, beslissen en bijsturen
 
 Hoe houd je een kamer op 20 graden? Een vast schema werkt prima, tot er een raam opengaat of het buiten kouder wordt. Een regeling die blijft meten, redt zich wel. De klas voorspelt en ziet het verschil in de grafiek. De leerlingen wijzen daarna in andere systemen aan wat er meet, wat beslist en wat bijstuurt, en verklaren waarom de temperatuur toch steeds wat schommelt.
 
@@ -10,8 +10,8 @@ Hoe houd je een kamer op 20 graden? Een vast schema werkt prima, tot er een raam
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.1 Een proces als toestandsdiagram |
-| **Volgende les** | M2.3 Op tijd reageren |
+| **Vorige les** | M2.1 Een apparaat beschrijven met een toestandsdiagram |
+| **Volgende les** | M2.3 Hoe snel moet een besturing reageren? |
 | **Voorkennis** | een functie met parameter en `return` (D1.10, D1.11); `if` en `while True` (D1.5, D1.7); een ruwe sensorwaarde omrekenen met twee ijkpunten (M1.4); sensor, actuator en de pinnen van de micro:bit (M1.2, M1.3); een proces met toestanden, gebeurtenissen en acties (M2.1) |
 
 De sensor in `kamer_wereld.py` is dezelfde als in M1.4: `graden = (ruw - 140) * 40 / 128`. M2.3 gaat ervan uit dat de klas weet dat in de nagebootste kamer 1 seconde slapen 1 minuut is; zeg dat op slide 8. M2.7 (alleen vwo) gaat verder met het slingeren en de getallen van deze kamer (21,9 graden, 7 keer schakelen). Noem M2.7 dus alleen als vwo-vervolg.

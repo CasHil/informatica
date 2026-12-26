@@ -1,4 +1,4 @@
-# Antwoorden L1.5: Practicum: je eigen protocol
+# Antwoorden L1.5: Practicum: je eigen protocol ontwerpen
 
 Alle getallen komen uit de referentieoplossing hieronder, met de vaste dobbelzaden 1 tot en met 20 van `kanaal.py`. Een andere maar goede oplossing mag een paar tienden afwijken, vooral bij het aantal rondes. Het gaat om de volgorde en de verhoudingen, niet om het tiende. Wat altijd moet kloppen: bij een goed protocol is "goed aangekomen" 20 van 20.
 

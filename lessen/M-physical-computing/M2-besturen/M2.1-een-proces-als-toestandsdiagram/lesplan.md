@@ -1,4 +1,4 @@
-# Lesplan M2.1: Een proces als toestandsdiagram
+# Lesplan M2.1: Een apparaat beschrijven met een toestandsdiagram
 
 Je drukt op de knop bij een voetgangerslicht. De ene keer springt het licht op oranje, de andere keer gebeurt er niets, terwijl de lichten er precies hetzelfde uitzien. Het systeem onthoudt dus iets wat jij niet ziet. De leerlingen tekenen alle toestanden met pijlen ertussen en voorspellen waar je uitkomt. Daarna zetten ze hun tekening stap voor stap om in een programma.
 
@@ -10,8 +10,8 @@ Je drukt op de knop bij een voetgangerslicht. De ene keer springt het licht op o
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M1.4 Meten is niet weten: ruis en ijken |
-| **Volgende les** | M2.2 De regelkring |
+| **Vorige les** | M1.4 Meetfouten: ruis en ijken |
+| **Volgende les** | M2.2 De regelkring: meten, beslissen en bijsturen |
 | **Voorkennis** | toestanden en een overgangstabel (B3.1, B3.4); `while True`, `if`, `elif`, `sleep` en `display.show` (M1.1); `for` (D1.8) voor opdracht 5 |
 
 M1.1 liet `was_pressed()` alleen aan vwo zien: leg het op slide 10 voor iedereen uit. In B3.4 betekent een ontbrekende pijl "afgewezen", hier "blijf waar je bent"; zeg dat bij slide 7. M2.3 beantwoordt de vraag hoe je het trappenhuislicht zonder lange `sleep` programmeert: stel die vraag na opdracht 1, zonder het antwoord.

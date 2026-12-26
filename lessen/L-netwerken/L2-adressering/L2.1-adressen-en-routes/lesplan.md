@@ -1,4 +1,4 @@
-# Lesplan L2.1: Adressen en routes
+# Lesplan L2.1: IP-adressen en routes
 
 Een school met 600 apparaten wil allemaal eigen adressen, maar het begin dat ze kreeg biedt er maar 256. Neem je drie van die blokken, of schuif je de streep in het adres op? De klas zoekt het uit in de bits. Na deze les kiezen de leerlingen een netwerk van de goede grootte. Ook lezen ze in de tabel van een router waar een pakketje heen moet.
 
@@ -10,8 +10,8 @@ Een school met 600 apparaten wil allemaal eigen adressen, maar het begin dat ze 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L1.4 Wat gebeurt er als het druk wordt? |
-| **Volgende les** | L2.2 Namen zoeken: DNS |
+| **Vorige les** | L1.4 Drukte op het netwerk |
+| **Volgende les** | L2.2 DNS: van een naam naar een IP-adres |
 | **Voorkennis** | Aan in de kop internet en de router die alleen die kop leest (L1.2), de router en de volle rij (L1.4), het IPv4-adres als vier getallen van 0 tot en met 255 en de routertabel met "begin van het adres, geef door aan" (E1.7), bits, bytes en machten van twee (C4.1), een tabel invullen (D1.8), `for` en `if` (alleen voor de huiswerkopdracht) |
 
 **Waar deze les op voortbouwt.** Uit L1.2: een router leest alleen de kop internet, met het adres van Aan. Uit E1.7: routers kijken naar "het begin van het adres", toen steeds drie getallen. Deze les laat het begin in bits tellen; daardoor kan een netwerk elke grootte hebben en kunnen meerdere regels in een tabel passen. L1.5 (alleen vwo) is niet nodig.

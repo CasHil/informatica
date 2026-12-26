@@ -1,4 +1,4 @@
-# Antwoorden M2.2: Meten, beslissen, bijsturen
+# Antwoorden M2.2: De regelkring: meten, beslissen en bijsturen
 
 ## Opdracht 1
 

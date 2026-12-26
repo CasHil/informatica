@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.8 Meer dingen tegelijk doen"
+title: "M2.8 Meer taken tegelijk op één processor"
 info: Informatica vwo, keuzethema M Physical computing, subdomein M2 Ontwikkeling.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Eén processor, drie taken
 
 <!--
-Les M2.8 (alleen vwo). Vorige les in het thema: M2.7 Soepel regelen. Dit is de laatste les van thema M.
+Les M2.8 (alleen vwo). Vorige les in het thema: M2.7 Soepel regelen: een kamer op precies 20 graden. Dit is de laatste les van thema M.
 Klaarleggen: wisbordjes en stiften, werkblad M2.8 (één per leerling), exit-tickets, computers met Thonny en de map materiaal/ (sim_microbit.py, taken_wereld.py en taken_1 tot en met taken_4). Een micro:bit is niet nodig.
 -->
 

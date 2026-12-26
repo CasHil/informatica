@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.3 Op tijd reageren"
+title: "M2.3 Hoe snel moet een besturing reageren?"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---

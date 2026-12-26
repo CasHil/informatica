@@ -1,4 +1,4 @@
-# Antwoorden L4.2: Verdedigen: TLS, firewalls en VPN
+# Antwoorden L4.2: Een netwerk beveiligen: TLS, firewall en VPN
 
 ## Opdracht 1
 

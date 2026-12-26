@@ -10,7 +10,7 @@ Praktijk Beweegwijs heeft vijf medewerkers, één server in de achterkamer en pa
 | **Niveau** | havo en vwo, met eigen eisen per niveau |
 | **Duur** | 50 minuten in de les, plus 25 minuten (havo) of 35 minuten (vwo) thuis |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L4.2 Verdedigen: TLS, firewalls en VPN |
+| **Vorige les** | L4.2 Een netwerk beveiligen: TLS, firewall en VPN |
 | **Volgende les** | geen in dit thema (de eindopdracht sluit het thema Netwerken af) |
 | **Voorkennis** | de keten dreiging, maatregel, wat dekt het, wat niet (L4.2); lezen, veranderen, vervalsen, tegenhouden, passief en actief (L4.1); client-server, peer-to-peer, cloud en zwakke schakel (L3.1); de drie eigenschappen en de lagen (E2.1); hash met zout, tweede stap, updates, back-up (E2.3); versleuteling (E2.2); de koppen internet en transport met Van, Aan en poort, en wat een router leest (L1.2); een netwerk met /n in een regel (L2.1); naam, resolver en geheugen van DNS (L2.2); de volle rij (L1.4); de cloud en de zwakke schakel (L3.1) |
 

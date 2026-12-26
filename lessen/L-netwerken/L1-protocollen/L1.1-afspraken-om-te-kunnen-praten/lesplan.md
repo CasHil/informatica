@@ -1,4 +1,4 @@
-# Lesplan L1.1: Afspraken om te kunnen praten: protocollen
+# Lesplan L1.1: Protocollen: afspraken tussen computers
 
 Noor reserveert een tafel, en jij schrijft dat zo kort mogelijk op: alleen haar naam en cijfers. De buur moet eruit halen wat je bedoelt. Is 3-4 nu 3 april of 4 maart? In ronde twee spreekt de klas eerst één vorm af, en dan lukt het. De leerlingen ontdekken zo wat een protocol is, controleren berichten met de regels en snappen waarom zulke afspraken openbaar moeten zijn.
 
@@ -11,7 +11,7 @@ Noor reserveert een tafel, en jij schrijft dat zo kort mogelijk op: alleen haar 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen (eerste les van keuzethema L; de kern eindigt met E2.3) |
-| **Volgende les** | L1.2 Lagen: van kabel tot app |
+| **Volgende les** | L1.2 Netwerklagen: van kabel tot app |
 | **Voorkennis** | HTTP als afspraak tussen browser en server, verzoek, antwoord en statuscode (E1.8); een pakketje met Aan, Van en stuknummer, en een router (E1.6, E1.7); een bericht splitsen met `split` (D1.15, alleen opdracht 5) |
 
 **Aansluiting.** E1.6 tot en met E1.8 spraken steeds van een "afspraak"; het woord protocol viel daar nog niet. Deze eerste les van keuzethema L voert de kernwoorden van het thema in: **formaat**, **volgorde**, **protocol** en **standaard**. E1.8 liet een HTTP-bericht lezen; deze les laat zien waarom zo'n bericht een vaste vorm en volgorde heeft. L1.2 laat zien dat een web-bericht meer dan één protocol gebruikt; noem dat alleen op de laatste slide. Verlies en opnieuw sturen komen pas in L1.3.

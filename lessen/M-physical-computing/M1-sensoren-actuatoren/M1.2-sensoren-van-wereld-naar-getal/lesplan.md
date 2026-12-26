@@ -1,4 +1,4 @@
-# Lesplan M1.2: Sensoren, van de wereld naar een getal
+# Lesplan M1.2: Sensoren: meten met een computer
 
 Een lichtsensor geeft de hele dag getallen. Onder welk getal moet de nachtlamp aan? Iedereen schrijft iets anders op, en dan zie je wat elke keuze doet. Kies je te hoog, dan gaat de lamp midden op de dag aan door één wolk. Een getal beslist dus niets, dat doe jij. De leerlingen kiezen een drempel, zetten hem in een programma en rekenen een ruwe meting om naar procenten.
 
@@ -10,8 +10,8 @@ Een lichtsensor geeft de hele dag getallen. Onder welk getal moet de nachtlamp a
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M1.1 Een computer die voelt en beweegt |
-| **Volgende les** | M1.3 Actuatoren: van een getal naar de wereld |
+| **Vorige les** | M1.1 Physical computing: een computer die voelt en beweegt |
+| **Volgende les** | M1.3 Actuatoren: licht, geluid en beweging aansturen |
 | **Voorkennis** | sensor, actuator, microcontroller en een knopprogramma (M1.1); `if` en `else` (D1.5); `<` en `<=` (D1.5, D1.6); constanten met hoofdletters (D1.20); `/` en `round` (D1.4); functies met `return` (D1.10, D1.11); randgevallen (D2.3) |
 
 Ruis en ijken komen pas in M1.4. Daarom rekent deze les om met een gegeven verhouding, en kiest de leerling een drempel zonder meetfouten. M1.4 gaat ervan uit dat de leerling `pin0.read_analog()`, het bereik 0 tot en met 1023 en omrekenen met een formule kent.

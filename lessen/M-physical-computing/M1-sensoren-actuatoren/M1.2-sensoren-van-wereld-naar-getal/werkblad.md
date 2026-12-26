@@ -1,4 +1,4 @@
-# Werkblad M1.2: Sensoren, van de wereld naar een getal
+# Werkblad M1.2: Sensoren: meten met een computer
 
 Naam: ............................................  Klas: ..............
 

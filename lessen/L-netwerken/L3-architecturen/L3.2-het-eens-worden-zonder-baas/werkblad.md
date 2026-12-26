@@ -1,4 +1,4 @@
-# Werkblad L3.2: Het eens worden zonder baas
+# Werkblad L3.2: Hoe computers het eens worden zonder baas
 
 Naam: ............................................  Klas: ..............
 

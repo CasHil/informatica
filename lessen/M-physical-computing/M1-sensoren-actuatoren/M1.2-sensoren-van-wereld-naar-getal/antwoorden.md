@@ -1,4 +1,4 @@
-# Antwoorden M1.2: Sensoren, van de wereld naar een getal
+# Antwoorden M1.2: Sensoren: meten met een computer
 
 ## Opdracht 1
 

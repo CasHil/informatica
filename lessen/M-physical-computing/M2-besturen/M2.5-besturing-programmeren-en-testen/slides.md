@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.5 Practicum: de besturing programmeren en testen"
+title: "M2.5 Eindopdracht besturing 2: programmeren en testen"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---

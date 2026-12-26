@@ -1,4 +1,4 @@
-# Antwoorden L4.3: Eindopdracht, een netwerk ontwerpen en beveiligen
+# Antwoorden L4.3: Eindopdracht: een netwerk ontwerpen en beveiligen
 
 Inhoud:
 

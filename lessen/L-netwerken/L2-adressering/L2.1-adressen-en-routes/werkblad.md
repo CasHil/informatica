@@ -1,4 +1,4 @@
-# Werkblad L2.1: Adressen en routes
+# Werkblad L2.1: IP-adressen en routes
 
 Naam: ............................................  Klas: ..............
 

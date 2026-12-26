@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L4.2 Verdedigen: TLS, firewalls en VPN"
+title: "L4.2 Een netwerk beveiligen: TLS, firewall en VPN"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L4 Netwerksecurity.
 layout: cover
 ---

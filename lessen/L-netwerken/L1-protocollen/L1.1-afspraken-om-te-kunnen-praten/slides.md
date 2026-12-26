@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L1.1 Afspraken om te kunnen praten: protocollen"
+title: "L1.1 Protocollen: afspraken tussen computers"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Protocollen
 
 <!--
-Les L1.1, de eerste les van keuzethema L Netwerken. Eerste les van het thema; de kern eindigt met E2.3. Volgende les: L1.2 Lagen: van kabel tot app.
+Les L1.1, de eerste les van keuzethema L Netwerken. Eerste les van het thema; de kern eindigt met E2.3. Volgende les: L1.2 Netwerklagen: van kabel tot app.
 Klaarleggen: wisbordjes en stiften, werkblad L1.1 (één per leerling, de kopieerpagina "Ontdekken" bovenaan), exit-tickets.
 Leerlingen hebben vandaag alleen pen en werkblad nodig. De computer is voor het huiswerk.
 -->

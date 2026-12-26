@@ -1,4 +1,4 @@
-# Antwoorden M2.4: Practicum, het proces modelleren en de opstelling bouwen
+# Antwoorden M2.4: Eindopdracht besturing 1: model en opstelling
 
 Alle getallen komen uit `opstelling_test.py` met `scenarios.py` en `sim_microbit.py` (gedraaid op 13 december 2026). De nagebootste wereld geeft bij dezelfde invoer altijd dezelfde uitvoer, ook met ruis.
 

@@ -295,35 +295,35 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| L1.1 | [Afspraken om te kunnen praten: protocollen](lessen/L-netwerken/L1-protocollen/L1.1-afspraken-om-te-kunnen-praten/lesplan.md) | hv |
-| L1.2 | [Lagen: van kabel tot app](lessen/L-netwerken/L1-protocollen/L1.2-lagen-van-kabel-tot-app/lesplan.md) | hv |
-| L1.3 | [Betrouwbaar over een onbetrouwbaar net](lessen/L-netwerken/L1-protocollen/L1.3-betrouwbaar-over-een-onbetrouwbaar-net/lesplan.md) | hv |
-| L1.4 | [Wat gebeurt er als het druk wordt?](lessen/L-netwerken/L1-protocollen/L1.4-druk-op-het-net/lesplan.md) | hv |
-| L2.1 | [Adressen en routes](lessen/L-netwerken/L2-adressering/L2.1-adressen-en-routes/lesplan.md) | hv |
-| L2.2 | [Namen zoeken: DNS](lessen/L-netwerken/L2-adressering/L2.2-namen-zoeken-dns/lesplan.md) | hv |
+| L1.1 | [Protocollen: afspraken tussen computers](lessen/L-netwerken/L1-protocollen/L1.1-afspraken-om-te-kunnen-praten/lesplan.md) | hv |
+| L1.2 | [Netwerklagen: van kabel tot app](lessen/L-netwerken/L1-protocollen/L1.2-lagen-van-kabel-tot-app/lesplan.md) | hv |
+| L1.3 | [Wat als een pakketje zoekraakt?](lessen/L-netwerken/L1-protocollen/L1.3-betrouwbaar-over-een-onbetrouwbaar-net/lesplan.md) | hv |
+| L1.4 | [Drukte op het netwerk](lessen/L-netwerken/L1-protocollen/L1.4-druk-op-het-net/lesplan.md) | hv |
+| L2.1 | [IP-adressen en routes](lessen/L-netwerken/L2-adressering/L2.1-adressen-en-routes/lesplan.md) | hv |
+| L2.2 | [DNS: van een naam naar een IP-adres](lessen/L-netwerken/L2-adressering/L2.2-namen-zoeken-dns/lesplan.md) | hv |
 | L3.1 | [Client-server, peer-to-peer en de cloud](lessen/L-netwerken/L3-architecturen/L3.1-client-server-peer-to-peer-cloud/lesplan.md) | hv |
-| L4.1 | [Afluisteren, vervalsen en platleggen](lessen/L-netwerken/L4-netwerkbeveiliging/L4.1-afluisteren-vervalsen-platleggen/lesplan.md) | hv |
-| L4.2 | [Verdedigen: TLS, firewalls en VPN](lessen/L-netwerken/L4-netwerkbeveiliging/L4.2-verdedigen-tls-firewall-vpn/lesplan.md) | hv |
+| L4.1 | [Aanvallen op een netwerk: afluisteren, vervalsen, platleggen](lessen/L-netwerken/L4-netwerkbeveiliging/L4.1-afluisteren-vervalsen-platleggen/lesplan.md) | hv |
+| L4.2 | [Een netwerk beveiligen: TLS, firewall en VPN](lessen/L-netwerken/L4-netwerkbeveiliging/L4.2-verdedigen-tls-firewall-vpn/lesplan.md) | hv |
 | L4.3 | [Eindopdracht: een netwerk ontwerpen en beveiligen](lessen/L-netwerken/L4-netwerkbeveiliging/L4.3-eindopdracht-netwerk-ontwerpen-beveiligen/lesplan.md) | hv |
-| L1.5 | [Practicum: je eigen protocol](lessen/L-netwerken/L1-protocollen/L1.5-practicum-je-eigen-protocol/lesplan.md) | v |
-| L3.2 | [Het eens worden zonder baas](lessen/L-netwerken/L3-architecturen/L3.2-het-eens-worden-zonder-baas/lesplan.md) | v |
+| L1.5 | [Practicum: je eigen protocol ontwerpen](lessen/L-netwerken/L1-protocollen/L1.5-practicum-je-eigen-protocol/lesplan.md) | v |
+| L3.2 | [Hoe computers het eens worden zonder baas](lessen/L-netwerken/L3-architecturen/L3.2-het-eens-worden-zonder-baas/lesplan.md) | v |
 
 #### M: Physical computing
 
 | Code | Les | Niveau |
 | --- | --- | --- |
-| M1.1 | [Een computer die voelt en beweegt](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.1-een-computer-die-voelt-en-beweegt/lesplan.md) | hv |
-| M1.2 | [Sensoren: van de wereld naar een getal](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.2-sensoren-van-wereld-naar-getal/lesplan.md) | hv |
-| M1.3 | [Actuatoren: van een getal naar de wereld](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.3-actuatoren-van-getal-naar-wereld/lesplan.md) | hv |
-| M1.4 | [Meten is niet weten: ruis en ijken](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.4-meten-is-niet-weten/lesplan.md) | hv |
-| M2.1 | [Een proces als toestandsdiagram](lessen/M-physical-computing/M2-besturen/M2.1-een-proces-als-toestandsdiagram/lesplan.md) | hv |
-| M2.2 | [Meten, beslissen, bijsturen: de regelkring](lessen/M-physical-computing/M2-besturen/M2.2-de-regelkring/lesplan.md) | hv |
-| M2.3 | [Op tijd reageren](lessen/M-physical-computing/M2-besturen/M2.3-op-tijd-reageren/lesplan.md) | hv |
-| M2.4 | [Practicum: het proces modelleren en de opstelling bouwen](lessen/M-physical-computing/M2-besturen/M2.4-model-en-opstelling/lesplan.md) | hv |
-| M2.5 | [Practicum: de besturing programmeren en testen](lessen/M-physical-computing/M2-besturen/M2.5-besturing-programmeren-en-testen/lesplan.md) | hv |
-| M2.6 | [Eindopdracht: een systeem dat een proces bestuurt](lessen/M-physical-computing/M2-besturen/M2.6-eindopdracht-systeem-bestuurt-proces/lesplan.md) | hv |
-| M2.7 | [Soepel regelen](lessen/M-physical-computing/M2-besturen/M2.7-soepel-regelen/lesplan.md) | v |
-| M2.8 | [Meer dingen tegelijk doen](lessen/M-physical-computing/M2-besturen/M2.8-meer-dingen-tegelijk-doen/lesplan.md) | v |
+| M1.1 | [Physical computing: een computer die voelt en beweegt](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.1-een-computer-die-voelt-en-beweegt/lesplan.md) | hv |
+| M1.2 | [Sensoren: meten met een computer](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.2-sensoren-van-wereld-naar-getal/lesplan.md) | hv |
+| M1.3 | [Actuatoren: licht, geluid en beweging aansturen](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.3-actuatoren-van-getal-naar-wereld/lesplan.md) | hv |
+| M1.4 | [Meetfouten: ruis en ijken](lessen/M-physical-computing/M1-sensoren-actuatoren/M1.4-meten-is-niet-weten/lesplan.md) | hv |
+| M2.1 | [Een apparaat beschrijven met een toestandsdiagram](lessen/M-physical-computing/M2-besturen/M2.1-een-proces-als-toestandsdiagram/lesplan.md) | hv |
+| M2.2 | [De regelkring: meten, beslissen en bijsturen](lessen/M-physical-computing/M2-besturen/M2.2-de-regelkring/lesplan.md) | hv |
+| M2.3 | [Hoe snel moet een besturing reageren?](lessen/M-physical-computing/M2-besturen/M2.3-op-tijd-reageren/lesplan.md) | hv |
+| M2.4 | [Eindopdracht besturing 1: model en opstelling](lessen/M-physical-computing/M2-besturen/M2.4-model-en-opstelling/lesplan.md) | hv |
+| M2.5 | [Eindopdracht besturing 2: programmeren en testen](lessen/M-physical-computing/M2-besturen/M2.5-besturing-programmeren-en-testen/lesplan.md) | hv |
+| M2.6 | [Eindopdracht besturing 3: toets en demo](lessen/M-physical-computing/M2-besturen/M2.6-eindopdracht-systeem-bestuurt-proces/lesplan.md) | hv |
+| M2.7 | [Soepel regelen: een kamer op precies 20 graden](lessen/M-physical-computing/M2-besturen/M2.7-soepel-regelen/lesplan.md) | v |
+| M2.8 | [Meer taken tegelijk op één processor](lessen/M-physical-computing/M2-besturen/M2.8-meer-dingen-tegelijk-doen/lesplan.md) | v |
 
 #### N: Security
 

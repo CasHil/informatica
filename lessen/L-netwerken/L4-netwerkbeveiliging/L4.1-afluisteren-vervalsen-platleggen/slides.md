@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L4.1 Afluisteren, vervalsen en platleggen"
+title: "L4.1 Aanvallen op een netwerk: afluisteren, vervalsen, platleggen"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L4 Netwerksecurity.
 layout: cover
 ---

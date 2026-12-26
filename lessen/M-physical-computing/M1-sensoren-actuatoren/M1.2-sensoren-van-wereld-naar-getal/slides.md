@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M1.2 Sensoren: van de wereld naar een getal"
+title: "M1.2 Sensoren: meten met een computer"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M1 Sensoren en actuatoren.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Sensoren
 
 <!--
-Les M1.2. Vorige les: M1.1 Een computer die voelt en beweegt. Volgende les: M1.3 Actuatoren.
+Les M1.2. Vorige les: M1.1 Physical computing: een computer die voelt en beweegt. Volgende les: M1.3 Actuatoren.
 Klaarleggen: micro:bits en USB-kabels (of de simulatie met sim_microbit.py en start.py uit M1.1), werkblad M1.2, wisbordjes, exit-tickets.
 -->
 

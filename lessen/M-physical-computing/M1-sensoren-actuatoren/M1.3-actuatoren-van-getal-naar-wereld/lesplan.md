@@ -1,4 +1,4 @@
-# Lesplan M1.3: Actuatoren, van een getal naar de wereld
+# Lesplan M1.3: Actuatoren: licht, geluid en beweging aansturen
 
 Een schakelaar kent alleen aan en uit. Hoe laat je een lamp dan half zo fel branden? De klas verzint van alles, en één idee blijkt te werken: heel snel knipperen. Vertraagd zie je het gebeuren, op volle snelheid lijkt de lamp gewoon zachter. De leerlingen rekenen uit welk getal bij welke felheid hoort en laten daarna een sensor bepalen hoe fel de lamp brandt.
 
@@ -10,8 +10,8 @@ Een schakelaar kent alleen aan en uit. Hoe laat je een lamp dan half zo fel bran
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M1.2 Sensoren: van de wereld naar een getal |
-| **Volgende les** | M1.4 Meten is niet weten: ruis en ijken |
+| **Vorige les** | M1.2 Sensoren: meten met een computer |
+| **Volgende les** | M1.4 Meetfouten: ruis en ijken |
 | **Voorkennis** | de keten merken, beslissen, doen, `sleep` en `while True` (M1.1); het bereik 0 tot en met 1023 en omrekenen naar procent (M1.2); `for` met `range(n)` (D1.8), `range(start, stop, stap)` alleen in opdracht 6; functies met `return` (D1.10, D1.11) |
 
 M1.4 gaat ervan uit dat de leerling `write_digital` en `write_analog` kent; beide staan hier. Servo's, motoren en geluid komen in dit thema niet aan bod.

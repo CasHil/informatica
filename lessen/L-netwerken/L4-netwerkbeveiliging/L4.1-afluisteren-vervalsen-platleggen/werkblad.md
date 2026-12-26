@@ -1,4 +1,4 @@
-# Werkblad L4.1: Afluisteren, vervalsen en platleggen
+# Werkblad L4.1: Aanvallen op een netwerk: afluisteren, vervalsen, platleggen
 
 Naam: ............................................  Klas: ..............
 

@@ -1,4 +1,4 @@
-# Antwoorden M1.3: Actuatoren, van een getal naar de wereld
+# Antwoorden M1.3: Actuatoren: licht, geluid en beweging aansturen
 
 ## Opdracht 1
 

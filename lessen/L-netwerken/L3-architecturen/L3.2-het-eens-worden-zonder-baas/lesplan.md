@@ -1,4 +1,4 @@
-# Lesplan L3.2: Het eens worden zonder baas
+# Lesplan L3.2: Hoe computers het eens worden zonder baas
 
 Er is nog één kaart voor het concert, en Sam en Noor willen hem allebei. Vijf computers houden de lijst bij en geen daarvan is de baas. Als één ja genoeg is, krijgen ze allebei de kaart. Hoeveel ja's heb je dan wel nodig? Je vwo-leerlingen vinden de meerderheid zelf uit en kunnen laten zien waarom het daarmee nooit misgaat, en wat er gebeurt als er computers uitvallen.
 
@@ -11,7 +11,7 @@ Er is nog één kaart voor het concert, en Sam en Noor willen hem allebei. Vijf 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | L3.1 Client-server, peer-to-peer en de cloud |
-| **Volgende les** | L4.1 Afluisteren, vervalsen en platleggen |
+| **Volgende les** | L4.1 Aanvallen op een netwerk: afluisteren, vervalsen, platleggen |
 | **Voorkennis** | een zwakke schakel (één computer met alles) en kopieën op meer computers (L3.1, ook opdracht 4d), bevestiging en time-out als manier om uitval te merken (L1.3, alleen als zin), de eigenschappen integriteit en beschikbaarheid (E2.1); Python: functies met return (D1.10, D1.11), `//` en gehele deling (D1.4) |
 
 **Waar deze les op voortbouwt.** L3.1 liet zien dat één computer met alles een zwakke schakel is; in opdracht 4d van L3.1 kreeg vwo al de vraag welke van twee kopieën klopt. Deze les geeft een derde regel: laat de meerderheid beslissen. Nieuw is het woord **knoop**: een computer in de groep die samen één lijst bewaart.

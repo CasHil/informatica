@@ -1,4 +1,4 @@
-# Lesplan L4.2: Verdedigen: TLS, firewalls en VPN
+# Lesplan L4.2: Een netwerk beveiligen: TLS, firewall en VPN
 
 Jij bent de portier van het schoolnetwerk. Zes pakketjes staan voor de deur, en je mag alleen naar de buitenkant kijken. Wie laat je binnen? De leerlingen schrijven op welke regels ze gebruikten, en dat is hun eerste firewall. Daarna onderzoeken ze wat het slotje in de browser belooft en wat een VPN doet. Bij elke maatregel vertellen ze ook waar hij niet tegen helpt.
 
@@ -10,7 +10,7 @@ Jij bent de portier van het schoolnetwerk. Zes pakketjes staan voor de deur, en 
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L4.1 Afluisteren, vervalsen en platleggen |
+| **Vorige les** | L4.1 Aanvallen op een netwerk: afluisteren, vervalsen, platleggen |
 | **Volgende les** | L4.3 Eindopdracht: een netwerk ontwerpen en beveiligen |
 | **Voorkennis** | een tussenstation kan lezen, veranderen, vervalsen en tegenhouden, passief of actief, en welke eigenschap het raakt (L4.1); versleutelen, HTTPS, publieke en private sleutel (E2.2); hash (E2.3, alleen als vergelijking bij TLS); firewall als naam en updates en back-up als maatregel (E2.3); de kop internet met Van en Aan, de kop transport met de poort en TCP als protocol van die laag (L1.2); een netwerk als begin van het adres met /n, zoals /24 (L2.1); een naam die via DNS een adres wordt (L2.2); dictionary en lijst (D1.16, alleen opdracht 5) |
 

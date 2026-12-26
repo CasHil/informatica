@@ -1,4 +1,4 @@
-# Werkblad M2.7: Soepel regelen
+# Werkblad M2.7: Soepel regelen: een kamer op precies 20 graden
 
 Naam: ............................................  Klas: ..............
 

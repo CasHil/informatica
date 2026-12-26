@@ -1,4 +1,4 @@
-# Werkblad M1.4: Meten is niet weten
+# Werkblad M1.4: Meetfouten: ruis en ijken
 
 Naam: ............................................  Klas: ..............
 

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M2.6 Eindopdracht: een systeem dat een proces bestuurt"
+title: "M2.6 Eindopdracht besturing 3: toets en demo"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M2 Besturen.
 layout: cover
 ---

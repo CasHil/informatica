@@ -1,4 +1,4 @@
-# Werkblad L1.1: Afspraken om te kunnen praten
+# Werkblad L1.1: Protocollen: afspraken tussen computers
 
 Naam: ............................................  Klas: ..............
 

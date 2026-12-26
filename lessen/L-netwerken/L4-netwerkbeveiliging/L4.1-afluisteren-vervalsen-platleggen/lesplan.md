@@ -1,4 +1,4 @@
-# Lesplan L4.1: Afluisteren, vervalsen en platleggen
+# Lesplan L4.1: Aanvallen op een netwerk: afluisteren, vervalsen, platleggen
 
 Sam stuurt een briefje naar de bank, langs drie tussenstations. Eén daarvan is niet te vertrouwen. Wat kan die allemaal doen? De klas verzint het zelf: lezen, veranderen, tegenhouden, of een eigen briefje sturen met Sams naam erop. De leerlingen delen aanvallen daarna in en leggen uit waarom een afzender niets bewijst en waarom je een overbelaste server lastig verdedigt.
 
@@ -11,7 +11,7 @@ Sam stuurt een briefje naar de bank, langs drie tussenstations. Eén daarvan is 
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | L3.1 Client-server, peer-to-peer en de cloud |
-| **Volgende les** | L4.2 Verdedigen: TLS, firewalls en VPN |
+| **Volgende les** | L4.2 Een netwerk beveiligen: TLS, firewall en VPN |
 | **Voorkennis** | de zwakke schakel en de gedachte dat één computer met alles een doelwit is (L3.1); de drie eigenschappen vertrouwelijkheid, integriteit en beschikbaarheid en de bedreigingen afluisteren en overbelasting (E2.1); een pakketje met Aan en Van gaat langs routers (E1.6, E1.7); een protocol is een afspraak (L1.1) en de kop internet bevat Van en Aan (L1.2); bevestiging en time-out (L1.3); een volle rij met een capaciteit (L1.4); het IP-adres en het netwerk met /n (L2.1); DNS (L2.2); alleen vwo-opdracht 4: elke foto op twee computers (L3.1) |
 
 **Een defensieve les.** De les legt uit wat een aanvaller kan, zodat de leerling kan kiezen wat ertegen helpt. Er komt geen gereedschap, geen stappenplan en geen opdracht om iets op een echt systeem te proberen. Vraagt een leerling erom, zeg dan: "Dat leren we niet, en het is strafbaar. Wel hoe je het tegenhoudt: volgende les."

@@ -1,4 +1,4 @@
-# Antwoorden L1.1: Afspraken om te kunnen praten
+# Antwoorden L1.1: Protocollen: afspraken tussen computers
 
 ## Ontdekken
 

@@ -1,4 +1,4 @@
-# Lesplan M1.4: Meten is niet weten: ruis en ijken
+# Lesplan M1.4: Meetfouten: ruis en ijken
 
 De sensor ligt stil en de temperatuur verandert niet. Toch geeft elke meting een ander getal. Kapot? Nee, zo zijn sensoren. De klas ziet de metingen binnenkomen en bedenkt zelf wat je beste schatting is. Daarna berekenen de leerlingen hoeveel de metingen schommelen, wat middelen oplevert en wat het kost. Ook maken ze van kale getallen echte graden.
 
@@ -10,8 +10,8 @@ De sensor ligt stil en de temperatuur verandert niet. Toch geeft elke meting een
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M1.3 Actuatoren: van een getal naar de wereld |
-| **Volgende les** | M2.1 Een proces als toestandsdiagram |
+| **Vorige les** | M1.3 Actuatoren: licht, geluid en beweging aansturen |
+| **Volgende les** | M2.1 Een apparaat beschrijven met een toestandsdiagram |
 | **Voorkennis** | een totaal in een lus en delen door `len` (D1.8, D1.14); `/` geeft een kommagetal (D1.4); functies met `return` (D1.10, D1.11); de spoortabel (D1.7); `pin0.read_analog()` (0 tot en met 1023) en `round(x)` (M1.2); `sleep(ms)` (M1.1) |
 
 M2.2 en M2.4 gebruiken dezelfde sensor (ruw is 140 plus 3,2 keer de temperatuur), `graden = (ruw - 140) * 40 / 128` en middelen tegen ruis. Ging vraag 3 van het exit-ticket van M1.3 slecht? Reken dan vóór slide 2 op het bord één voorbeeld om: lichtwaarde 204 van 255 is 80 procent.

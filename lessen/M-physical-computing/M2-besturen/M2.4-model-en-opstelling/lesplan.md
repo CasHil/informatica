@@ -1,4 +1,4 @@
-# Lesplan M2.4: Practicum, het proces modelleren en de opstelling bouwen
+# Lesplan M2.4: Eindopdracht besturing 1: model en opstelling
 
 "De kamer moet lekker warm zijn." Twee thermostaten doen hun best, en de klas wordt het niet eens over welke beter is. Met zo'n wens kun je ook niets testen. De leerlingen leren er een eis van te maken met een getal, een grens en een moment. Dan begint hun eigen project: ze kiezen een proces, tekenen hoe de besturing moet werken en meten hun sensor na.
 
@@ -10,8 +10,8 @@
 | **Niveau** | havo en vwo, met eigen eisen bij het proces |
 | **Duur** | 50 minuten; les 1 van een practicum van drie lessen (M2.4 tot en met M2.6) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.3 Op tijd reageren |
-| **Volgende les** | M2.5 Practicum: de besturing programmeren en testen |
+| **Vorige les** | M2.3 Hoe snel moet een besturing reageren? |
+| **Volgende les** | M2.5 Eindopdracht besturing 2: programmeren en testen |
 | **Voorkennis** | de regelkring: sensor, regelaar, actuator, proces (M2.2); een toestandsdiagram met overgangen en voorwaarden (M2.1); ijken met twee metingen en het gemiddelde tegen ruis (M1.4); deadline, reactietijd en de grootste sleep (M2.3); een sensor als getal en een actuator via een pin (M1.2, M1.3) |
 
 In drie lessen bouwen tweetallen een systeem dat een proces bestuurt: een kamer met een verwarming, een plantenbak met een pomp of een slagboom. Elk proces draait in een nagebootste wereld; een echte micro:bit mag ook. Vandaag maken ze de eisen, het model en de opstelling.

@@ -1,4 +1,4 @@
-# Werkblad M2.5: Practicum, de besturing programmeren en testen
+# Werkblad M2.5: Eindopdracht besturing 2: programmeren en testen
 
 Naam: ............................................  Klas: ..............  Partner: ............................................
 

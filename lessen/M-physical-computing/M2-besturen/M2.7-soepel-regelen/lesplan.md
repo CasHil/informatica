@@ -1,4 +1,4 @@
-# Lesplan M2.7: Soepel regelen
+# Lesplan M2.7: Soepel regelen: een kamer op precies 20 graden
 
 De klas is de verwarming. Elke drie minuten kiezen jullie samen hoe hard hij brandt, en in de eerste ronde schiet de temperatuur er flink overheen. In de tweede ronde gaat het beter. Welke regel gebruikten jullie? Vol aan als het koud is, zachter als je in de buurt komt. Je vwo-leerlingen maken daar een formule van en ontdekken waarom de kamer dan toch net geen 20 graden wordt.
 
@@ -10,8 +10,8 @@ De klas is de verwarming. Elke drie minuten kiezen jullie samen hoe hard hij bra
 | **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.6 Eindopdracht: een systeem dat een proces bestuurt |
-| **Volgende les** | M2.8 Meer dingen tegelijk doen |
+| **Vorige les** | M2.6 Eindopdracht besturing 3: toets en demo |
+| **Volgende les** | M2.8 Meer taken tegelijk op één processor |
 | **Voorkennis** | de regelkring en de aan/uit-regelaar `regel(temperatuur)` die slingert (M2.2), `if` en `else` (D1.5), een functie lezen die een waarde teruggeeft (D1.11), een dictionary veranderen (D1.16, alleen opdracht 4) |
 
 Deze les is het vervolg op M2.2: daar slingerde de aan/uit-regelaar tot 21,9 graden en schakelde hij 7 keer in een uur. De kamer in `materiaal/regelaar.py` heeft dezelfde regels en namen (`DOEL`, `BUITEN`, `regel`) als `kamer_wereld.py` van M2.2. Nieuw is dat `regel` een vermogen van 0 tot 100 teruggeeft in plaats van 1 of 0; zeg dat op slide 8 hardop.

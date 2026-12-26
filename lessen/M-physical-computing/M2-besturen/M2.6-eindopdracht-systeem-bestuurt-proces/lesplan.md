@@ -1,4 +1,4 @@
-# Lesplan M2.6: Eindopdracht, een systeem dat een proces bestuurt
+# Lesplan M2.6: Eindopdracht besturing 3: toets en demo
 
 Dezelfde slagboom werkt op dag één perfect en laat op dag twee een auto te lang wachten. Is hij dan goed? De klas ontdekt waarom één geslaagde dag niets bewijst. In deze les laten de tweetallen hun eigen besturing los op andere dagen, met een storing erbij. Ze verbeteren één ding, laten hun systeem zien aan de klas en schrijven eerlijk op wat er nog niet lukt.
 
@@ -10,7 +10,7 @@ Dezelfde slagboom werkt op dag één perfect en laat op dag twee een auto te lan
 | **Niveau** | havo en vwo, met een eigen extra opdracht voor vwo |
 | **Duur** | 50 minuten; les 3 van een practicum van drie lessen (M2.4 tot en met M2.6) |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.5 Practicum: de besturing programmeren en testen |
+| **Vorige les** | M2.5 Eindopdracht besturing 2: programmeren en testen |
 | **Volgende les** | geen (sluit keuzethema M af) |
 | **Voorkennis** | het programma en de testtabel uit M2.5 (toestand, `if`/`elif`, gewoon, rand en ongeldig geval); de som deadline min actuator en de ronde (M2.3); de eisen en de ijking uit M2.4; een fout inperken (D2.2) |
 

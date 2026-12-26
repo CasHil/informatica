@@ -1,4 +1,4 @@
-# Werkblad M2.8: Meer dingen tegelijk doen
+# Werkblad M2.8: Meer taken tegelijk op één processor
 
 Naam: ............................................  Klas: ..............
 

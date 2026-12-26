@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L2.2 Namen zoeken: DNS"
+title: "L2.2 DNS: van een naam naar een IP-adres"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L2 Internet.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Wie weet het adres bij een naam?
 
 <!--
-Les L2.2. Vorige les: L2.1 Adressen en routes. Volgende les: L3.1 Client-server, peer-to-peer en de cloud.
+Les L2.2. Vorige les: L2.1 IP-adressen en routes. Volgende les: L3.1 Client-server, peer-to-peer en de cloud.
 Klaarleggen: wisbordjes en stiften, werkblad L2.2 (één per leerling), exit-tickets.
 Voorkennis: DNS als telefoonboek dat een naam in een adres omzet, met een foutmelding als de naam er niet in staat (E1.7); het adres waarop routers de langste passende regel kiezen (L2.1); de rij die vol raakt (L1.4). De hiërarchie (wortelserver, .nl, domein) heeft alleen de vwo-klas van E1.7 één keer gezien. Resolver, geheugen en TTL zijn voor alle leerlingen nieuw.
 L2.1 beloofde: als veel leerlingen bij het exit-ticket van L2.1 vraag 3 (langste regel) fout hadden, eerst één minuut daarover, vóór de ophaalvraag.

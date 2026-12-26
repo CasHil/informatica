@@ -1,4 +1,4 @@
-# Lesplan L2.2: Namen zoeken: DNS
+# Lesplan L2.2: DNS: van een naam naar een IP-adres
 
 Vier loketten, en geen enkel loket heeft het hele telefoonboek. Zoek het adres van www.fietsclub.example. De klas bedenkt de route en merkt dat je de naam van rechts naar links leest: elk loket wijst het volgende aan. Zo werkt DNS. De leerlingen volgen daarna een echte zoektocht, zien waarom de tweede keer sneller gaat en waarom een verhuisde site soms nog even op het oude adres staat.
 
@@ -10,7 +10,7 @@ Vier loketten, en geen enkel loket heeft het hele telefoonboek. Zoek het adres v
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | L2.1 Adressen en routes |
+| **Vorige les** | L2.1 IP-adressen en routes |
 | **Volgende les** | L3.1 Client-server, peer-to-peer en de cloud |
 | **Voorkennis** | het adres waarop routers kiezen en dat een naam daar eerst in moet worden omgezet (L2.1), DNS als telefoonboek dat een naam omzet in een adres, en de uitkomst "server niet gevonden" als de naam ontbreekt (E1.7), een dictionary met tekst als sleutels (D1.16, alleen voor de huiswerkopdracht), een rij die vol raakt (L1.4, één verwijzing) |
 

@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L1.3 Betrouwbaar over een onbetrouwbaar net"
+title: "L1.3 Wat als een pakketje zoekraakt?"
 info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Wat als een pakketje zoekraakt?
 
 <!--
-Les L1.3. Vorige les: L1.2 Lagen: van kabel tot app. Volgende les: L1.4 Wat gebeurt er als het druk wordt?
+Les L1.3. Vorige les: L1.2 Netwerklagen: van kabel tot app. Volgende les: L1.4 Drukte op het netwerk
 Klaarleggen: wisbordjes en stiften, werkblad L1.3 (één per leerling, "Ontdekken" bovenaan), strookjes papier (ongeveer 15 per groepje), per groepje van drie één kanaalkaart (zie lesplan, Materiaal), exit-tickets.
 -->
 

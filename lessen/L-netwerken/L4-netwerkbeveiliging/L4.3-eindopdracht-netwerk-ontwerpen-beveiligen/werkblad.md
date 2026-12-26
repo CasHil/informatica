@@ -1,4 +1,4 @@
-# Werkblad L4.3: Eindopdracht, een netwerk ontwerpen en beveiligen
+# Werkblad L4.3: Eindopdracht: een netwerk ontwerpen en beveiligen
 
 Namen: ............................................  Klas: ..............
 

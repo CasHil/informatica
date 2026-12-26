@@ -1,4 +1,4 @@
-# Lesplan M1.1: Een computer die voelt en beweegt
+# Lesplan M1.1: Physical computing: een computer die voelt en beweegt
 
 Een schuifdeur gaat open als jij eraan komt. Wat merkt die deur, en wat doet hij? De leerlingen stellen die twee vragen ook bij een rookmelder en een thermostaat, en vinden overal hetzelfde: merken, beslissen, doen, en opnieuw. Daarna krijgen ze een kleine computer die dat ook kan. Aan het eind schrijven ze een programma dat een knop leest en de lampjes laat reageren.
 
@@ -11,7 +11,7 @@ Een schuifdeur gaat open als jij eraan komt. Wat merkt die deur, en wat doet hij
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | geen: dit is de eerste les van keuzethema M (de kern is klaar) |
-| **Volgende les** | M1.2 Sensoren: van de wereld naar een getal |
+| **Volgende les** | M1.2 Sensoren: meten met een computer |
 | **Voorkennis** | `while True` (D1.7); `if`, `elif` en `else` (D1.5, D1.6); een functie aanroepen met een punt, zoals `lijst.append(...)` (D1.13); `import` (D1.21); een programma met de hand volgen (D1.7) |
 
 Deze les legt alleen de begrippen en de opstelling vast. Getallen uit een sensor komen in M1.2, een actuator aansturen in M1.3, ruis en ijken in M1.4. M1.2 en M1.3 gebruiken de keten, de drie namen, `start.py` en de simulatie uit deze les.

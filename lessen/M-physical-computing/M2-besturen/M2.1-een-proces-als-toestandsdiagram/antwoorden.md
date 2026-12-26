@@ -1,4 +1,4 @@
-# Antwoorden M2.1: Een proces als toestandsdiagram
+# Antwoorden M2.1: Een apparaat beschrijven met een toestandsdiagram
 
 ## Opdracht 1
 

@@ -1,4 +1,4 @@
-# Werkblad M2.3: Op tijd reageren
+# Werkblad M2.3: Hoe snel moet een besturing reageren?
 
 Naam: ............................................  Klas: ..............
 

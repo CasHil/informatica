@@ -1,4 +1,4 @@
-# Antwoorden M1.4: Meten is niet weten
+# Antwoorden M1.4: Meetfouten: ruis en ijken
 
 IJkpunten bij de meeste opdrachten: 140 is 0 graden en 268 is 40 graden, dus `graden = (ruw - 140) * 40 / 128`. Alle getallen zijn met Python nagerekend.
 

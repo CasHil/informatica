@@ -1,4 +1,4 @@
-# Lesplan M2.8: Meer dingen tegelijk doen
+# Lesplan M2.8: Meer taken tegelijk op één processor
 
 Eén leerling is de processor en voert een kaart uit, met zijn ogen dicht zodra er slapen staat. De klas steekt af en toe een hand op. Hoeveel handen heeft hij gezien? Veel te weinig. Je vwo-leerlingen zoeken uit hoe je een lamp laat knipperen zonder een knop te missen. Ze geven elke taak een eigen klok en knippen een lange taak in stukjes.
 
@@ -10,7 +10,7 @@ Eén leerling is de processor en voert een kaart uit, met zijn ogen dicht zodra 
 | **Niveau** | alleen vwo, met een basisroute en een verdiepingsroute bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.7 Soepel regelen |
+| **Vorige les** | M2.7 Soepel regelen: een kamer op precies 20 graden |
 | **Volgende les** | geen: dit is de laatste les van keuzethema M |
 | **Voorkennis** | een lus met `sleep()` die niets ziet, reactietijd en `running_time() - laatste >= periode` voor één taak (M2.3), `is_pressed()` (M1.1), een toestand in code (M2.1, B3.1), `while` en spoortabellen (D1.7), `if` (D1.5), een functie aanroepen (D1.10) |
 

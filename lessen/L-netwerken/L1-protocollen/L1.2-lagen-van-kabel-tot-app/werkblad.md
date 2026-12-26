@@ -1,4 +1,4 @@
-# Werkblad L1.2: Lagen, van kabel tot app
+# Werkblad L1.2: Netwerklagen: van kabel tot app
 
 Naam: ............................................  Klas: ..............
 

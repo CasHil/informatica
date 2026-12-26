@@ -2,7 +2,7 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "L1.5 Practicum: je eigen protocol"
+title: "L1.5 Practicum: je eigen protocol ontwerpen"
 info: Informatica vwo, keuzethema L Netwerken, subdomein L1 Netwerkcommunicatie.
 layout: cover
 ---
@@ -12,7 +12,7 @@ layout: cover
 Practicum voor vwo
 
 <!--
-Les L1.5, alleen vwo. Vorige les: L1.4 Wat gebeurt er als het druk wordt? Volgende les in het thema: L2.1 Adressen en routes.
+Les L1.5, alleen vwo. Vorige les: L1.4 Drukte op het netwerk Volgende les in het thema: L2.1 IP-adressen en routes.
 Klaarleggen: per tweetal een dobbelsteen, zes strookjes (0 Yara, 1 kom, 2 vanavond, 3 om, 4 zeven, 5 uur) en twee lege strookjes; wisbordjes; werkblad L1.5; exit-tickets.
 Op de computers: kanaal.py en protocol.py in dezelfde map (zie lesplan, Materiaal). Nog niet openen: dat gebeurt op slide 9.
 -->

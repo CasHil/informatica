@@ -1,4 +1,4 @@
-# Lesplan M2.3: Op tijd reageren
+# Lesplan M2.3: Hoe snel moet een besturing reageren?
 
 Ogen dicht, drie tellen slapen. Ondertussen houd jij even een groene kaart omhoog. Wie zag hem? Bijna niemand. Zo voelt de klas wat er gebeurt als een programma te lang wacht. Bij een slagboom rekenen de leerlingen uit hoe lang een auto in het slechtste geval moet wachten en of dat mag. Daarna schrijven ze code die op de klok kijkt en intussen wakker blijft.
 
@@ -10,8 +10,8 @@ Ogen dicht, drie tellen slapen. Ondertussen houd jij even een groene kaart omhoo
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M2.2 Meten, beslissen, bijsturen: de regelkring |
-| **Volgende les** | M2.4 Practicum: het proces modelleren en de opstelling bouwen |
+| **Vorige les** | M2.2 De regelkring: meten, beslissen en bijsturen |
+| **Volgende les** | M2.4 Eindopdracht besturing 1: model en opstelling |
 | **Voorkennis** | de regelkring: meten, beslissen, bijsturen (M2.2); een lus met `while` en een `if` (D1.5, D1.7); een sensor als getal en een actuator aansturen met een pin (M1.2, M1.3); `is_pressed` en `was_pressed` (M1.1, alleen opdracht 6) |
 
 `running_time()` is nieuw: M1.1 noemde het alleen. In M2.2 was 1 seconde slapen 1 minuut in de nagebootste kamer; hier is 1000 ms echt 1000 ms. Zeg dat als iemand ernaar vraagt. Slide 11 beantwoordt de vraag uit M2.1 hoe je het trappenhuislicht zonder lange `sleep` programmeert. M2.4 en M2.5 gebruiken de deadline, de ronde en `running_time()`; M2.8 (vwo) bouwt voort op opdracht 6.

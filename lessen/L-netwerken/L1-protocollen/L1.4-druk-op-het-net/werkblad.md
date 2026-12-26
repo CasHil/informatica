@@ -1,4 +1,4 @@
-# Werkblad L1.4: Wat gebeurt er als het druk wordt?
+# Werkblad L1.4: Drukte op het netwerk
 
 Naam: ............................................  Klas: ..............
 

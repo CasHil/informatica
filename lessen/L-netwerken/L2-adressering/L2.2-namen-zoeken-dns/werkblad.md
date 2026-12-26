@@ -1,4 +1,4 @@
-# Werkblad L2.2: Namen zoeken: DNS
+# Werkblad L2.2: DNS: van een naam naar een IP-adres
 
 Naam: ............................................  Klas: ..............
 
