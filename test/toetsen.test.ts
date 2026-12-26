@@ -2,7 +2,10 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { test } from 'node:test'
-import { kiesVragen, minutenVoor, puntenVoor, RICHTLIJN, SOORTEN, toevalMet, totaal, verdelingVan, vervanger, type Niveau, type Vraag } from '../scripts/toets/keuze.ts'
+import {
+  advies, kiesVragen, lijktOp, minutenVoor, puntenVoor, RICHTLIJN, SOORTEN, toevalMet, totaal, verdelingVan, verplaats, voegIn, vrijeVragen,
+  type Niveau, type Soort, type Vraag,
+} from '../scripts/toets/keuze.ts'
 import { leesToetsen } from '../scripts/toets/bank.ts'
 import { bankFouten, leesVragen, overlapFouten, toetsFouten } from '../scripts/toets/vragen.ts'
 
@@ -58,11 +61,37 @@ test('een te kleine bank geeft een korte toets', () => {
   assert.ok(kiesVragen(bank.slice(0, 6), wens, toevalMet(1)).length <= 6)
 })
 
-test('een vervanger heeft hetzelfde niveau, het liefst uit dezelfde les', () => {
-  const [oud, zelfdeLes, ver] = ['B1.3-1', 'B1.3-2', 'B2.1-1'].map((id) => ({ id, les: id.split('-')[0] ?? '', soort: 'T1' as const, niveaus: ['havo' as const], punten: 2 }))
-  assert.ok(oud && zelfdeLes && ver)
-  assert.equal(vervanger(oud, { bank: [ver, oud, zelfdeLes], gekozen: [oud], niveau: 'havo' }, toevalMet(1))?.id, 'B1.3-2')
-  assert.equal(vervanger(oud, { bank: [oud], gekozen: [oud], niveau: 'havo' }, toevalMet(1)), undefined)
+const los = (id: string, soort: Soort = 'T1', punten = 2): Vraag => ({ id, les: id.split('-')[0] ?? '', soort, niveaus: ['havo'], punten })
+const ids = (vragen: readonly Vraag[]) => vragen.map((v) => v.id)
+
+test('vrije vragen staan nog niet in de toets, en wat het meest lijkt staat vooraan', () => {
+  const [oud, zelfdeLes, zelfdeUnit, ver, anderNiveau] = [los('B1.3-1'), los('B1.3-2'), los('B1.4-1'), los('B2.1-1'), los('B1.3-3', 'I')]
+  assert.ok(oud && zelfdeLes && zelfdeUnit && ver && anderNiveau)
+  const vrij = vrijeVragen([anderNiveau, ver, zelfdeUnit, oud, zelfdeLes], [oud], 'havo')
+  assert.deepEqual(ids(lijktOp(oud, vrij)), ['B1.3-2', 'B1.4-1', 'B2.1-1', 'B1.3-3'])
+  assert.deepEqual(vrijeVragen(vrij, [], 'vwo'), [])
+})
+
+test('een nieuwe vraag komt op de plek van de les, ook als de rest al versleept is', () => {
+  const stof = ['B1.1-1', 'B1.2-1', 'B1.3-1', 'B1.4-1'].map((id) => los(id))
+  const [een, twee, drie, vier] = stof
+  assert.ok(een && twee && drie && vier)
+  assert.deepEqual(ids(voegIn([een, vier], twee, stof)), ['B1.1-1', 'B1.2-1', 'B1.4-1'])
+  assert.deepEqual(ids(voegIn([vier, een], drie, stof)), ['B1.4-1', 'B1.1-1', 'B1.3-1'])
+  assert.deepEqual(ids(voegIn([], een, stof)), ['B1.1-1'])
+})
+
+test('verplaatsen houdt alle vragen', () => {
+  assert.deepEqual(verplaats(['a', 'b', 'c', 'd'], 0, 2), ['b', 'c', 'a', 'd'])
+  assert.deepEqual(verplaats(['a', 'b', 'c', 'd'], 3, 0), ['d', 'a', 'b', 'c'])
+  assert.deepEqual(verplaats(['a', 'b'], 1, 1), ['a', 'b'])
+})
+
+test('het advies zegt welk niveau erbij of eraf moet', () => {
+  const goed = [los('B1.1-1', 'R', 1), los('B1.1-2', 'T1', 4), los('B1.1-3', 'T2', 3), los('B1.1-4', 'I', 2)]
+  assert.match(advies(goed, 'havo'), /past bij de richtlijn/)
+  assert.equal(advies(goed.slice(0, 2), 'havo'), 'Dichter bij de richtlijn: meer T2 en I, minder R en T1.')
+  assert.match(advies([], 'havo'), /Voeg een vraag toe/)
 })
 
 test('tijd en punten', () => {

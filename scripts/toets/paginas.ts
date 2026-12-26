@@ -86,8 +86,19 @@ ${domeinen.map((d) => toetsLijst(d, `${d.letter} ${d.naam}`)).join('\n')}`,
   }))
 }
 
-const rij = (s: Soort) => `<li data-soort="${s}"><span class="stip s-${s}"></span><span class="soort-naam"><b>${s}</b> ${SOORTNAAM[s]}</span>
-<span class="soort-deel"></span><span class="stappen"><button type="button" data-stap="-1" aria-label="Een ${s}-vraag minder">−</button><button type="button" data-stap="1" aria-label="Een ${s}-vraag meer">+</button></span></li>`
+const rij = (s: Soort) => `<li data-soort="${s}"><b class="soort s-${s}">${s}</b><span class="soort-naam">${SOORTNAAM[s]}</span>
+<span class="stappen"><button type="button" data-stap="-1" aria-label="Een ${s}-vraag minder">−</button><button type="button" data-stap="1" aria-label="Een ${s}-vraag toevoegen">+</button></span>
+<span class="meter" aria-hidden="true"><span class="s-${s}"></span></span><span class="soort-deel"><b class="soort-nu"></b> <span class="soort-doel"></span></span></li>`
+
+function schakel(naam: string, kop: string, keuzes: readonly (readonly [string, string])[], aan: string): string {
+  const vakken = keuzes.map(([waarde, tekst]) => `<label><input type="radio" name="${naam}" value="${waarde}"${waarde === aan ? ' checked' : ''}><span>${tekst}</span></label>`)
+  return `<fieldset><legend>${kop}</legend><div class="schakel">${vakken.join('')}</div></fieldset>`
+}
+
+const KIEZER = `<dialog id="kiezer" class="kiezer" aria-labelledby="kiezer-titel"><div class="kiezer-kop"><h2 id="kiezer-titel"></h2><button type="button" id="kiezer-sluit" class="sluit">Sluiten</button><p id="kiezer-uitleg"></p></div>
+<div id="kiezer-rol" class="kiezer-rol"><form id="kiezer-filter" class="kiezer-filter">${schakel('soort', 'Soort vraag', [['', 'Alle <small data-aantal=""></small>'], ...SOORTEN.map((s) => [s, `${s} <small data-aantal="${s}"></small>`] as const)], '')}
+<label>Onderdeel<select name="unit"></select></label><label>Zoeken<input type="search" name="zoek" placeholder="zoekboom" autocomplete="off"></label></form>
+<p id="kiezer-leeg" role="status" hidden>Geen vragen gevonden. Kies een andere soort of een ander onderdeel.</p><ul id="kiezer-lijst"></ul></div></dialog>`
 
 function maakPagina(domeinen: readonly Toetsdomein[], site: Site): void {
   const keuzes = domeinen.map((d) => `<option value="${d.letter}">${attribuut(d.letter)} ${attribuut(d.naam)}</option>`).join('')
@@ -95,21 +106,25 @@ function maakPagina(domeinen: readonly Toetsdomein[], site: Site): void {
     titel: `Toets samenstellen | ${site.titel}`,
     beschrijving: 'Stel een toets informatica samen en zie meteen hoe de punten over RTTI verdeeld zijn.',
     klasse: 'toets maker',
-    kopExtra: `${STIJL}<script type="module" src="/toetsen/maker.js"></script>\n`,
+    kopExtra: `${STIJL}<link rel="stylesheet" href="/toetsen/maker.css">\n<script type="module" src="/toetsen/maker.js"></script>\n`,
     inhoud: `<section class="paneel"><p class="pad"><a href="/toetsen/">Alle toetsen</a></p><h1>Toets samenstellen</h1>
-<p class="lead">Kies de stof en de tijd. Pas daarna de vragen aan.</p></section>
+<p class="lead">Kies de stof en de tijd. Je krijgt meteen een hele toets, en daarna pas je aan wat je wilt.</p></section>
 <noscript><p>Zet JavaScript aan om een toets samen te stellen.</p></noscript>
 <form id="wens" class="wens"><label>Domein<select name="domein">${keuzes}</select></label>
-<label>Niveau<select name="niveau"><option value="havo">havo</option><option value="vwo">vwo</option></select></label>
-<label>Tijd<select name="minuten"><option value="25">25 minuten</option><option value="45" selected>45 minuten</option><option value="60">60 minuten</option><option value="90">90 minuten</option></select></label>
-<fieldset><legend>Onderdelen</legend><div id="units"></div></fieldset></form>
-<section class="blok verdeling"><h2>Verdeling van de punten</h2><p id="telling" aria-live="polite"></p>
-<div class="rtti"><div class="rtti-balk" id="balk" aria-hidden="true">${SOORTEN.map((s) => `<span class="s-${s}"></span>`).join('')}</div>
-<ul class="rtti-uitleg" id="soorten">${SOORTEN.map(rij).join('')}</ul></div>
-<p class="onder">De richtlijn geldt voor de bovenbouw en komt uit een <a href="https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2013/werkgroepen/wg_8/vraagtypes%20RTTI%20en%20percentages.pdf" rel="noopener">werkgroep over RTTI</a> op de Woudschotenconferentie. Voor I is het de rest tot 100%.</p>
-<details><summary>Toetsmatrijs</summary><div class="tabel-raam"><table id="matrijs"></table></div></details></section>
-<div class="acties maker-acties"><button type="button" class="knop vol" data-doe="toets">Toets afdrukken</button><button type="button" class="knop rand" data-doe="model">Antwoorden afdrukken</button><button type="button" class="knop rand" data-doe="nieuw">Andere vragen</button><button type="button" class="knop rand" data-doe="link">Link kopiëren</button></div>
-<section class="blok"><div class="druk-kop"><h2 id="toets-titel">Toets</h2><p class="naamregel">Naam: ........................................ Klas: ............</p><p id="druk-feiten"></p></div><ol class="toetsvragen" id="vragen"></ol></section>`,
+${schakel('niveau', 'Niveau', [['havo', 'havo'], ['vwo', 'vwo']], 'havo')}
+${schakel('minuten', 'Minuten', ['25', '45', '60', '90'].map((m) => [m, m] as const), '45')}
+<fieldset class="wens-units"><legend>Onderdelen</legend><div id="units"></div></fieldset></form>
+<div class="werkplek"><aside class="verdeling"><h2>Verdeling</h2><p id="telling" aria-live="polite"></p><p id="tekort" hidden>Voeg vragen of onderdelen toe om de tijd te vullen.</p>
+<ul class="soorten" id="soorten">${SOORTEN.map(rij).join('')}</ul><p id="advies" aria-live="polite"></p>
+<div class="maker-acties"><button type="button" class="knop vol" data-doe="toets">Toets afdrukken</button><button type="button" class="knop rand" data-doe="model">Antwoorden afdrukken</button></div>
+<div class="maker-links"><button type="button" class="tekstknop" data-doe="link">Link kopiëren</button><button type="button" class="tekstknop" data-doe="nieuw">Andere vragen</button><button type="button" class="tekstknop" data-doe="volgorde">Volgorde van de lessen</button></div>
+<details><summary>Toetsmatrijs</summary><div class="tabel-raam"><table id="matrijs"></table></div></details>
+<details><summary>Over de richtlijn</summary><p>De richtlijn geldt voor de bovenbouw en komt uit een <a href="https://www.fisme.science.uu.nl/woudschotennatuurkunde/verslagen/Vrsl2013/werkgroepen/wg_8/vraagtypes%20RTTI%20en%20percentages.pdf" rel="noopener">werkgroep over RTTI</a> op de Woudschotenconferentie. Voor I is het de rest tot 100%.</p></details></aside>
+<section class="vel" aria-label="Je toets"><textarea id="toets-titel" class="toets-titel" aria-label="Titel van de toets" rows="1" maxlength="80"></textarea><p class="naamregel">Naam: ........................................ Klas: ............</p><p id="druk-feiten"></p>
+<ol class="toetsvragen" id="vragen"></ol><button type="button" id="erbij" class="erbij">Vraag toevoegen</button></section></div>
+<div id="onderbalk" class="onderbalk"><button type="button" class="naar-verdeling" data-doe="verdeling"><span class="rtti-balk" aria-hidden="true">${SOORTEN.map((s) => `<span class="s-${s}"></span>`).join('')}</span><span id="onderbalk-feiten"></span></button><button type="button" class="knop vol" data-doe="toets">Afdrukken</button></div>
+<div id="melding" class="melding-balk" role="status" hidden><span id="melding-tekst"></span><button type="button" id="terug">Ongedaan maken</button></div>
+${KIEZER}`,
   }))
 }
 
@@ -123,8 +138,8 @@ export function bouwToetsen(map: string, domeinen: readonly Toetsdomein[], site:
   mkdirSync(join(uit, 'figuren'), { recursive: true })
   mkdirSync(join(uit, 'bank'), { recursive: true })
   for (const n of readdirSync(join(map, 'figuren'))) copyFileSync(join(map, 'figuren', n), join(uit, 'figuren', n))
-  copyFileSync(join(HIER, 'toets.css'), join(uit, 'toets.css'))
-  for (const n of ['keuze', 'maker']) writeFileSync(join(uit, `${n}.js`), browserBestand(n))
+  for (const n of ['toets.css', 'maker.css']) copyFileSync(join(HIER, n), join(uit, n))
+  for (const n of ['keuze', 'kiezer', 'maker', 'onderdelen', 'slepen']) writeFileSync(join(uit, `${n}.js`), browserBestand(n))
   for (const d of domeinen) {
     const vragen = d.bank.map((v) => ({ ...v, vraag: metFiguren(v.vraag, site.render), antwoord: modelHtml(v, site) }))
     writeFileSync(join(uit, 'bank', `${d.letter}.json`), JSON.stringify({ naam: d.naam, units: d.units, vragen }))
