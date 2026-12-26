@@ -12,7 +12,7 @@ layout: cover
 Wanneer werkt een besturing eigenlijk goed genoeg?
 
 <!--
-Les M2.4, de eerste van drie practicumlessen (M2.4, M2.5, M2.6). Vorige les: op tijd reageren (M2.3). Volgende les: de besturing programmeren en testen (M2.5).
+Les M2.4, de eerste van drie practicumlessen (M2.4, M2.5, M2.6). Vorige les: hoe snel moet een besturing reageren? (M2.3). Volgende les: de besturing programmeren en testen (M2.5).
 Klaarleggen: werkblad M2.4 (één per leerling, ze bewaren het drie lessen), wisbordjes en stiften, briefjes voor het exit-ticket, de lijst met tweetallen (vooraf gemaakt, bij de deur).
 Per tweetal één computer met Python 3.11 of nieuwer en een editor (bijvoorbeeld Thonny), met sim_microbit.py, scenarios.py en opstelling_test.py in één map.
 Wie een echte micro:bit heeft, mag hem gebruiken; elke stap werkt ook zonder.
