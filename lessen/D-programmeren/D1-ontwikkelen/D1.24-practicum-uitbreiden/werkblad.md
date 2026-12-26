@@ -153,7 +153,7 @@ def lees():
 
 Let op: bestaat het bestand nog niet, dan geeft lezen een `FileNotFoundError`. Maak het bestand één keer zelf aan, of laat je programma eerst schrijven.
 
-## Extra (extra): twee onderdelen tegelijk
+## Twee onderdelen tegelijk (extra)
 
 Kies twee eisen of uitbreidingen die elkaar kunnen storen. Schrijf één test die ze allebei gebruikt, en voer hem uit. Slaagt hij?
 

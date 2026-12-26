@@ -107,12 +107,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga bij moment 2 tot en met 4 pas v
 | 3 | 10 | Welke melding helpt de makers het meest? | C (ik typte noor, verwachtte 2, kreeg 0) | 3 | Per optie: "Kunnen de makers dit nadoen?" |
 | 4 | 12 | Welke verandering is opknappen? | B (een functie een betere naam geven) | 2 | De vijf vragen hardop; per optie: "Verandert de uitvoer?" |
 
-Wat een fout antwoord betekent:
-
-- Moment 1, "geen" of alleen 5: denkt dat wat getest is, goed blijft; daar draait de les om. "2, 3 en 5" is sterk geredeneerd; zeg erbij dat je dat bij een groot programma niet altijd overziet.
-- Moment 2, B (meteen typen): dan is er niets om op terug te vallen. C en D: nuttig, maar niet eerst. Opknappen en uitbreiden door elkaar maakt een fout moeilijk te vinden.
-- Moment 3, A: de makers weten niet wat er getypt is. B: aardig, maar je kunt er niets mee. D: de tester raadt naar de oorzaak.
-- Moment 4, A en D: uitbreidingen. C: een fout herstellen verandert de uitvoer, en dat hoort zo. Bij opknappen blijft alle uitvoer gelijk. Bij uitbreiden of herstellen verandert alleen wat je wilde veranderen.
+Wat een fout antwoord betekent, staat in de notities.
 
 **Regelvragen.** Begin bij de tweetallen die in D1.23 nog geen functie af hadden. Je doet er deze les ongeveer acht, twee minuten per tweetal; hoe je ze stelt, staat in het lesplan van D1.23. Wie mijlpaal 3 nog niet heeft, laat eerst een buurtweetal aftekenen.
 
@@ -174,7 +169,7 @@ Na de les: vraag 1 met reden … %. Vraag 2 met controle … %. Vraag 3 met drie
 
 - **Havo:** één uitbreiding in vier stappen, minstens twee meldingen, en opknappen met de vijf vragen. Met de uitbreiding erbij voldoet het programma aan de basiseisen van havo.
 - **Vwo:** twee uitbreidingen, de tweede thuis. Minstens één leest of schrijft een tekstbestand, en het programma heeft daarna minstens vier functies. Bij het testen ook randgevallen en minstens drie meldingen. Het werkblad laat zien hoe je een lijst van dictionaries bewaart (met `split`, D1.18 opdracht 6).
-- **Sneller klaar:** de volgende uitbreiding, één tegelijk.
+- **Sneller klaar:** de volgende uitbreiding, één tegelijk. Daarna: de extra opdracht op het werkblad.
 - **Meer steun nodig:** kies een uitbreiding die één bestaande functie verandert, zoals hoofdletters negeren. Wie de kern niet af heeft, krijgt in deel 1 jouw hulp bij de laatste functie.
 
 ## Misconcepties

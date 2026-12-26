@@ -49,6 +49,7 @@ ONTDEKKEN (0:03 tot 0:06). CONTROLE 1, zonder norm. De klas voorspelt met nummer
 Klik 1: alle vijf opnieuw. Test 2 is fout: Noor geeft nu 0. "Die was goed. Ik heb hem stukgemaakt."
 Voor klik 2: "Waarom gaat noor goed en Noor fout?" Een leerling legt uit. Klik 2: links altijd kleine letters, rechts wat de gebruiker typte.
 Klik 3: beide kanten in kleine letters. En weer alle vijf.
+Wie "geen" of alleen 5 schreef, denkt dat wat getest is, goed blijft. Daar draait de les om.
 Wie 2, 3 en 5 schreef, redeneerde goed over wat de verandering raakt. Bij een groter programma kun je dat niet altijd overzien.
 -->
 
@@ -93,7 +94,7 @@ Waarom dit ertoe doet: bijna al het werk aan echte programma's is iets verandere
 
 <!--
 DE ROUTE (0:07.30 tot 0:08). Les 3. Mijlpaal 4: één uitbreiding werkt, en alle tests zijn opnieuw gedaan. Een buurtweetal tekent af. Wie nog geen regelvraag kreeg, krijgt die vandaag of volgende les.
-Wie mijlpaal 3 nog niet heeft: ik kom als eerste bij jullie langs. Eerst de kern, dan pas een uitbreiding.
+Wie mijlpaal 3 nog niet heeft: maak eerst de kern af en laat een buurtweetal aftekenen.
 Halverwege de les test een ander tweetal jullie programma.
 -->
 

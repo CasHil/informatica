@@ -142,12 +142,13 @@ Let op bij `delen[2] == "ja"`: dat is een vergelijking, en de uitkomst (`True` o
 
 ## Mijlpaal 4: één uitbreiding werkt
 
-Ik teken af als alle vier kloppen:
+Een buurtweetal tekent af. Dit moet kloppen:
 
 1. Op het werkblad staan de eis en de test van de uitbreiding (stap 2).
 2. De kolom "opnieuw getest na U1" is ingevuld voor alle oude tests (stap 4).
-3. De nieuwe test en de oude test die ik aanwijs, geven wat het tweetal verwachtte.
-Een buurtweetal tekent af: het laat de nieuwe test en één oude test uitvoeren. De regelvraag staat daar los van; de soorten vragen en de niveaus staan in de antwoorden van D1.23.
+3. De nieuwe test en één oude test die het buurtweetal kiest, geven wat het tweetal verwachtte.
+
+De regelvraag staat hier los van; de soorten vragen en de niveaus staan in de antwoorden van D1.23.
 
 Regelvragen die bij uitbreidingen goed werken:
 
@@ -204,7 +205,7 @@ Resten van het testen die weg moeten: losse `print`-regels onder de proefgegeven
 - **Slide 2:** D (R). **Slide 8:** A (T1). **Slide 10:** C (T2). **Slide 12:** B (T1). De betekenis van de foute antwoorden staat in het lesplan.
 - **Slide 3 (T2):** alle vijf. Zie hierboven voor de andere antwoorden.
 
-## Extra
+## Twee onderdelen tegelijk (extra)
 
 (I) Goed is één test die twee onderdelen na elkaar gebruikt, met vooraf een verwachting. Voorbeeld: eerst `t`, `fiets`, `noor`, dan `p`, `Noor` (toevoegen en hoofdletters): verwacht en gekregen 3. Een test die niet slaagt, is ook een goed resultaat: het tweetal herstelt de fout of meldt hem.
 
