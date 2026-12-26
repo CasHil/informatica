@@ -211,7 +211,6 @@ Wat ik nog niet uitleg: waarom de lus bij 20 jaar stopt (veiligheid, zodat hij n
 
 ---
 layout: statement
-build: lines
 ---
 
 # Een model laten draaien heet een <Marker>simulatie</Marker>

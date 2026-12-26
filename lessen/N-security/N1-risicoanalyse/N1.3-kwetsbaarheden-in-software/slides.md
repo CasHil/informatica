@@ -83,7 +83,6 @@ Ik vraag: "Wie heeft de fout gemaakt? De gebruiker, of de maker?" Ik laat ze pra
 
 ---
 layout: statement
-build: lines
 ---
 
 # Het programma vertrouwt zijn invoer

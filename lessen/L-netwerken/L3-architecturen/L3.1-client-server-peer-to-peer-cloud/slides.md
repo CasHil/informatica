@@ -52,7 +52,6 @@ Er is geen vraag bij. Leerlingen lezen mee, ik klik niet.
 
 ---
 layout: statement
-build: lines
 ---
 
 # Zes computers, vier foto's

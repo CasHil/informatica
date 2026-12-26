@@ -36,7 +36,6 @@ Ophaalvraag uit een eerdere unit, mondeling (L2.1): "Hoeveel adressen heeft een 
 
 ---
 layout: statement
-build: lines
 ---
 
 # Jij bent de portier

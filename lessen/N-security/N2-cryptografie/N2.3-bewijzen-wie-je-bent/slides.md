@@ -34,7 +34,6 @@ Heeft minder dan 80% het goed, dan laat ik een minuut de hash opnieuw zien voord
 
 ---
 layout: statement
-build: lines
 ---
 
 # Noor krijgt een open slot. Er staat "van Sam" bij

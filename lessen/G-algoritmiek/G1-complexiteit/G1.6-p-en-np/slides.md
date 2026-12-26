@@ -256,7 +256,6 @@ Heeft minder dan 80% het goed, dan zeg ik de redenering hardop: "Ik los het zelf
 
 ---
 layout: statement
-build: lines
 ---
 
 # Is alles wat je snel controleert ook snel te vinden?

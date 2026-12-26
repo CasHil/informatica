@@ -34,7 +34,6 @@ Tweede vraag mondeling, uit N1.4: "Welke drie soorten kwetsbaarheid zijn er?" (m
 
 ---
 layout: statement
-build: lines
 ---
 
 # Fietsdeel: een app voor deelfietsen

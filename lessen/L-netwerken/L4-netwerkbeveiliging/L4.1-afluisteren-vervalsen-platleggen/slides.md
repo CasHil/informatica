@@ -54,7 +54,6 @@ OVERZICHT (0:02 tot 0:03). Voorstructurering: wat L4 oplevert en hoe de drie les
 
 ---
 layout: statement
-build: lines
 ---
 
 # Sam stuurt een briefje naar de bank

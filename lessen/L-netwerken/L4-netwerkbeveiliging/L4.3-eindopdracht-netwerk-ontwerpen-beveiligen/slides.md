@@ -35,7 +35,6 @@ Ophaalvraag uit een eerdere unit, mondeling (L2.2): "Een bezoeker typt een naam.
 
 ---
 layout: statement
-build: lines
 ---
 
 # Praktijk Beweegwijs

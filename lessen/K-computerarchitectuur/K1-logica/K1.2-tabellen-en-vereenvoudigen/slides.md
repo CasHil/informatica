@@ -34,7 +34,6 @@ Tweede vraag, mondeling, uit C4.1: "Je telt binair: 010, 011. Wat komt daarna?" 
 
 ---
 layout: statement
-build: lines
 ---
 
 # Welke formules doen precies hetzelfde?

@@ -123,7 +123,6 @@ Heeft minder dan 80% het goed, dan laat ik versie 2 en 3 opnieuw zien (slide 4, 
 
 ---
 layout: statement
-build: lines
 ---
 
 # Wie schade veroorzaakt, moet soms betalen

@@ -192,7 +192,6 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en leg ik he
 
 ---
 layout: statement
-build: lines
 ---
 
 # Hoe weet je over drie jaar dat je gelijk had?

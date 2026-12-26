@@ -53,7 +53,6 @@ Ik loop de drie punten langs: elke les bouwt op de vorige.
 
 ---
 layout: statement
-build: lines
 ---
 
 # In elke doos zit een geheime regel
