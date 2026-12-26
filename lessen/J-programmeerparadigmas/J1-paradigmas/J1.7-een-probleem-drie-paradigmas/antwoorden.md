@@ -169,6 +169,6 @@ def aantal_even(lijst):
 
 ## Veelgemaakte fouten in het hele werkblad
 
-- `print(filter(...))`: toont een `filter`-object. Altijd `list(...)` erom.
+- `print(filter(...))`: toont een `filter`-object. `list()` heb je nodig als je de lijst zelf wilt zien; `sum` kan er direct mee rekenen.
 - `map(is_lang, namen)` waar `filter` moest: `map` geeft `True` en `False` terug, geen namen.
 - In opdracht 1 bij Noor "som" noemen: er is geen variabele die verandert. Wijs op `sum` als functie.

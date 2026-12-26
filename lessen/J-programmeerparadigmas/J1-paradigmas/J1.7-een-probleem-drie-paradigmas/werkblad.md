@@ -149,6 +149,8 @@ def aantal_lang(namen):
 
 De winkel verkoopt ook flessen. Een fles kost 1 euro **extra** (statiegeld) en krijgt nooit korting. Een fles cola van 2 euro kost dus 3 euro, en de mand met cola erbij 21 euro.
 
+Bij Sam en Noor staat de fles zo in de mand: `{"naam": "cola", "prijs": 2, "soort": "fles"}`.
+
 **a.** Wat pas je aan in elk programma? Schrijf per programma op welke regel of welk stuk.
 
 | Programma | Wat pas je aan? |
@@ -216,11 +218,11 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Welke prijzen zijn 5 of hoger? Haal daar 1 af.
 - **Opdracht 1, hint 2.** Zoek links van een `=` naar een naam die meer dan één keer een waarde krijgt.
 - **Opdracht 2, hint 1.** Welke regel in de lus verandert de naam?
-- **Opdracht 2, hint 2.** Eerst `filter(is_lang, namen)`. Zet daar `map` omheen en dan `list`.
+- **Opdracht 2, hint 2.** Begin met `filter(is_lang, namen)`: wie mag door? Daarna pas de bewerking.
 - **Opdracht 3, hint 1.** Zoek in de lus de voorwaarde en de bewerking. Elk wordt een functie.
-- **Opdracht 3, hint 2.** `is_even` is één regel: `return getal % 2 == 0`.
+- **Opdracht 3, hint 2.** Kijk naar de regel met `if`. Die vraag geef je terug met `return`.
 - **Opdracht 4, hint 1.** Waar in het programma staat nu de regel voor de korting?
-- **Opdracht 4, hint 2.** Bij Daan hoef je `Product` niet te openen. Denk aan een subklasse.
-- **Opdracht 5, hint 1.** Een fles krijgt geen korting. Wat tel je dan bij `self.prijs` op?
+- **Opdracht 4, hint 2.** Kijk bij Daan in de lus. Weet die lus welk soort product het is?
+- **Opdracht 5, hint 1.** Lees bij opdracht 4 nog eens wat een fles kost.
 - **Opdracht 6, hint 1.** Begin met `class Cijfer:` en een `__init__` die de waarde bewaart.
 - **Opdracht 6, hint 2.** Bij c: typ `print(True + True)` en kijk wat eruit komt.

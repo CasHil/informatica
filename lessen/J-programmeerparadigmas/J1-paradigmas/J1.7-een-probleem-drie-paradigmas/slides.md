@@ -69,7 +69,7 @@ De mand is een lijst van dictionaries (D1.17).
 class: code-compact
 ---
 
-# Sam: een vakje dat steeds verandert
+# Het programma van Sam
 
 ```python
 def totaal(mand):
@@ -92,7 +92,7 @@ Ik zeg nog niets over paradigma's.
 class: code-compact
 ---
 
-# Noor: functies, en niets verandert
+# Het programma van Noor
 
 ```python
 def met_korting(product):
@@ -113,7 +113,7 @@ Eén minuut lezen. Ik vraag: "Waar staat hier de lus?" Er is geen lus: map doet 
 class: code-compact
 ---
 
-# Daan: elk product kent zijn eigen regel
+# Het programma van Daan
 
 ```python
 class Product:
@@ -298,7 +298,7 @@ Cola kost 2 euro. Wat pas je aan?
 
 <!--
 UITLEG stap 2 (0:26 tot 0:28). Eén nieuw idee: een paradigma verschilt ook in waar een nieuwe eis ingrijpt.
-Tweetallen, 1 minuut: "Waar zou jij ingrijpen in Sam, Noor of Daan?" De klas schrijft het op het werkblad (opdracht 4). Ik beantwoord het nog niet.
+Tweetallen, 1 minuut: "Waar zou jij ingrijpen in Sam, Noor of Daan?" De klas schrijft het op het werkblad (opdracht 4a). Ik beantwoord het nog niet.
 Gewone kassa-uitkomst met een fles cola van 2 erbij: 3 plus 6 plus 1 plus 8 plus 3 = 21.
 -->
 
@@ -308,13 +308,14 @@ clicks: 1
 
 # In welke aanpak blijft de lus gelijk?
 
-<Keuze :opties="['Een if voor flessen in de lus', 'Een andere lijst met prijzen', 'Noors functie in Sams lus', 'Een klasse Fles met eigen te_betalen']" :goed="3" />
+<Keuze :opties="['Een if voor flessen in de lus', 'Een andere lijst met prijzen', 'Een tweede lus voor de flessen', 'Een klasse Fles met eigen te_betalen']" :goed="3" />
 
 <!--
-CONTROLE 3 (0:28 tot 0:30). Doel 3. Wisbordjes.
+CONTROLE 3 (0:28 tot 0:31). Doel 3. Wisbordjes.
 Goed: D. Bij Daan maak je een klasse Fles(Product) met een eigen te_betalen(). De lus roept product.te_betalen() aan en weet niet welk soort product het is: polymorfie uit J1.6. De lus verandert niet.
-Wie A kiest, beschrijft de ingreep in Sam: daar verandert de lus wel (één if erbij). Wie C kiest, bedenkt iets wat niet bestaat.
+Wie A kiest, beschrijft de ingreep in Sam: daar verandert de lus wel (één if erbij). Wie C kiest, maakt een lus erbij in plaats van de lus met rust te laten.
 Na de klik zeg ik: Sam: een if in de lus (3 regels). Noor: een if in met_korting. Daan: één nieuwe klasse, de rest blijft.
+Dan zeg ik: "Vul nu 4a en 4b in op je werkblad."
 Maar dit maakt Daan niet "beter". Daan heeft meer regels om te beginnen (de klassen). Wanneer wat past: J2.1.
 -->
 
@@ -336,7 +337,7 @@ def lange_namen(namen):
 Straks op je wisbordje: de nieuwe `return`-regel.
 
 <!--
-BEGELEIDE INOEFENING (0:30 tot 0:35). Werkblad opdracht 2. Ik doe de eerste stap: "Welke regel is de voorwaarde? len(naam) > 3. Die krijgt een eigen functie."
+BEGELEIDE INOEFENING (0:31 tot 0:36). Werkblad opdracht 2. Ik doe de eerste stap: "Welke regel is de voorwaarde? len(naam) > 3. Die krijgt een eigen functie."
 We doen de tweede (in tweetallen, op papier): welke regel is de bewerking? naam.upper(). Ik help met een vraag, niet met het antwoord: "Wat weet je nu al?"
 Jij doet de derde: schrijf de functionele versie: list(map(hoofdletters, filter(is_lang, namen))).
 CONTROLE 4: na de derde stap schrijft iedereen de regel return ... op het wisbordje en laat hem zien. Ik tel wie het goed heeft; 80% is genoeg.
@@ -348,19 +349,19 @@ Op de computer testen kan thuis.
 
 # Zelfstandig werken: kies je route
 
-- Havo: opdracht 3a en 4
-- Vwo: opdracht 4 en 5
+- Havo: opdracht 3a en 3b, op papier
+- Vwo: opdracht 4c en 5, op papier
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je buur, dan ik
 
-Thuis havo: 3b en de rest van 4. Vwo: 5 testen en de rest van 4. Klaar? Opdracht 6.
+Thuis havo: 3b testen. Vwo: 5 testen. Klaar? Opdracht 6.
 
-<Timer :minuten="11" />
+<Timer :minuten="10" />
 
 <!--
-ZELFSTANDIG (0:35 tot 0:46). Begin pas als ongeveer 80% van de klas controle 4 goed had.
-Havo: opdracht 3a (5 minuten) en opdracht 4 (5 minuten). Vwo: opdracht 4 (5 minuten) en opdracht 5 op papier (5 minuten). Eén minuut om te starten. Uitvoeren op de computer is huiswerk.
-Wat niet af is, is huiswerk: havo ongeveer 15 minuten, vwo ongeveer 20 minuten.
+ZELFSTANDIG (0:36 tot 0:46). Begin pas als ongeveer 80% van de klas controle 4 goed had.
+Havo: opdracht 3a (5 minuten) en 3b (4 minuten). Vwo: opdracht 4c (3 minuten) en 5 (6 minuten). Eén minuut om te starten. Testen op de computer is huiswerk.
+Wat niet af is, is huiswerk: havo en vwo ongeveer 10 minuten.
 Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee, geen cijfer; huiswerk doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 2b. Over de aanpak vraag ik: "Hoe controleer je dat?" Ik loop eerst langs wie bij een controle twijfelde.
 -->

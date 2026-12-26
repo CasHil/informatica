@@ -35,9 +35,9 @@ De doelen komen op slide 9, na de ontdekking: de klas heeft dan zelf gezien waar
 | 0:12 | Leerdoelen | 9 | Noemt de drie doelen | Luistert |
 | 0:13 | Uitleg: kenmerken | 10 en 11 | De drie kenmerken, wisbordvraag | Wijst ze aan |
 | 0:17 | Voordoen | 12 en 13 | Zet een lus om naar `filter`, met tests; wisbordvraag | Voorspelt welke test faalt |
-| 0:26 | Uitleg: een nieuwe eis | 14 en 15 | De fles, wisbordvraag | Zoekt in tweetallen waar je ingrijpt (opdracht 4a) |
-| 0:30 | Begeleide inoefening | 16 | Werkblad 2a voor, 2b samen, 2c alleen | Werkblad opdracht 2 |
-| 0:35 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route, op papier |
+| 0:26 | Uitleg: een nieuwe eis | 14 en 15 | De fles, wisbordvraag | Zoekt in tweetallen waar je ingrijpt (opdracht 4a en 4b) |
+| 0:31 | Begeleide inoefening | 16 | Werkblad 2a voor en samen, 2b alleen, 2c klassikaal | Werkblad opdracht 2 |
+| 0:36 | Zelfstandig werken | 17 | Loopt rond, begint bij wie twijfelt | Werkblad, eigen route, op papier |
 | 0:46 | Afsluiting | 18 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 12: 7 minuten, met een voorspelling bij klik 2.
@@ -73,7 +73,7 @@ Noemt iemand bij Noor `som`, vraag dan: "Wordt er in dit programma iets verander
 
 **Slide 10, 2 minuten.** De drie kenmerken. Wijs bij elk terug naar Sam, Noor en Daan. Zeg dat programma's zelden zuiver zijn: Daans lus is imperatief, binnen een klasse. Daarom zeg je "overheerst".
 
-**Slides 14 en 15, 4 minuten.** Nieuwe eis: een fles kost 1 euro extra en krijgt nooit korting. Tweetallen schrijven in één minuut op waar ze in Sam, Noor en Daan ingrijpen (werkblad 4a). Geef het antwoord pas na controle 3: Sam een `if` in de lus, Noor een `if` in `met_korting`, Daan een nieuwe klasse. Zeg erbij dat Daan daarmee niet "beter" is: hij heeft vooraf meer regels nodig. Wanneer wat past, is J2.1.
+**Slides 14 en 15, 5 minuten.** Nieuwe eis: een fles kost 1 euro extra en krijgt nooit korting. Tweetallen schrijven in één minuut op waar ze in Sam, Noor en Daan ingrijpen (werkblad 4a). Geef het antwoord pas na controle 3: Sam een `if` in de lus, Noor een `if` in `met_korting`, Daan een nieuwe klasse. Laat daarna 4a en 4b invullen. Zeg erbij dat Daan daarmee niet "beter" is: hij heeft vooraf meer regels nodig. Wanneer wat past, is J2.1.
 
 ## Voordoen (hardop denken)
 
@@ -91,14 +91,14 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 11 | Een klasse `Teller` met `stand` en `omhoog`: welk paradigma overheerst? | A (objectgeoriënteerd) | 1 | Nog een fragment op het bord met `map` en `sum`; de klas zoekt het kenmerk |
 | 2 | 13 | Welk woord telt de cijfers die overblijven na `filter`? | B (`len`) | 2 | Slide 12, klik 3; laat `[8, 5.5]` zien: `len` geeft 2, `sum` 13,5 |
-| 3 | 15 | In welke aanpak blijft de lus gelijk bij de fles? | D (klasse `Fles`) | 3 | Slide 6: de lus roept `te_betalen()` aan en weet niet welk product het is |
+| 3 | 15 | In welke aanpak blijft de lus gelijk bij de fles? | D (klasse `Fles`) | 3 | Wijs op het werkblad de lus onder Daans klasse aan. Die roept `te_betalen()` aan en weet niet welk product het is |
 | 4 | 16 | Schrijf de `return`-regel van `lange_namen` | `return list(map(hoofdletters, filter(is_lang, namen)))` | 2 | Maak opdracht 2b samen, stap voor stap |
 
 Wat een fout antwoord betekent:
 
 - Moment 1, C: ziet de toewijzing en mist de klasse eromheen. Vraag: "Welk woord staat er om de code heen?" B: een methode die het object verandert, heeft een bijwerking.
 - Moment 2, A: telt waarden op in plaats van elementen. C: `map` houdt er geen over. D: `filter` selecteert, maar telt niet.
-- Moment 3, A: dat is de ingreep bij Sam, daar verandert de lus wel. B en C lossen de regel voor flessen niet op.
+- Moment 3, A: dat is de ingreep bij Sam, daar verandert de lus wel. B lost de regel voor flessen niet op. C maakt een lus erbij in plaats van de lus met rust te laten.
 - Moment 4, `map` en `filter` omgedraaid: werkt hier ook, omdat hoofdletters de lengte niet veranderen. Zeg dat de volgorde wel uitmaakt als de bewerking de voorwaarde verandert.
 
 **Slide 16, 5 minuten: werkblad opdracht 2.**
@@ -109,17 +109,18 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 17, 11 minuten.** Begin pas als moment 3 en 4 goed gingen; anders maak je eerst 2b samen. De slide noemt de routes; de eerste twee minuten werkt iedereen zonder hulp. Alles is op papier; uitvoeren op de computer is huiswerk.
+**Slide 17, 10 minuten.** Begin pas als moment 3 en 4 goed gingen; anders maak je eerst 2b samen. De slide noemt de routes; de eerste twee minuten werkt iedereen zonder hulp. Alles is op papier; uitvoeren op de computer is huiswerk.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
 | 3a | vastzetting | Lus omzetten: kwadraten van even getallen | in de les | overslaan |
-| 3b | vastzetting | Lus omzetten: aantal lange namen, op de computer testen | huiswerk | overslaan |
-| 4 | verdieping | Waar grijpt de fles in? 4c is vwo | in de les | in de les |
-| 5 | synthese | De klasse `Fles` schrijven | extra | in de les |
+| 3b | vastzetting | Lus omzetten: aantal lange namen, op de computer testen | in de les, testen thuis | overslaan |
+| 4a, 4b | verdieping | Waar grijpt de fles in? | samen, bij slide 14 en 15 | samen, bij slide 14 en 15 |
+| 4c | verdieping | Kiezen bij veertig soorten producten | overslaan | in de les |
+| 5 | synthese | De klasse `Fles` schrijven | extra | in de les, testen thuis |
 | 6 | synthese | `aantal_voldoende` met objecten (computer) | extra | extra |
 
-Huiswerk: havo ongeveer 15 minuten (3b, 4 afmaken), vwo ongeveer 20 minuten (5 testen, 4 afmaken). Wie thuis geen computer heeft, doet het op papier en test later op school. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2b. Wat je vaak ziet, en wat je dan vraagt:
+Huiswerk: havo ongeveer 10 minuten (3b testen), vwo ongeveer 10 minuten (5 testen). Wie thuis geen computer heeft, doet het op papier en test later op school. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 2b. Wat je vaak ziet, en wat je dan vraagt:
 
 - `filter` of `map` zonder `list(...)`: "Wat krijg je als je dit print?"
 - Een functie die door `map` wordt aangeroepen en toch `uit.append` doet: "Welke regel verandert iets buiten de functie?"
