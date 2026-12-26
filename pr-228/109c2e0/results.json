@@ -1,0 +1,2889 @@
+{
+  "version": 3,
+  "sha": "109c2e09ac77d855a8548960535aa81259c29a31",
+  "baseSha": "f4a8e9ad4e3e1d09289f26fc692f761172900aaa",
+  "preview": "https://pr-228.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of Q2.3 opens with what the student learns",
+      "path": "/les/Q2.3/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je gaat na of een mens echt meebeslist en wat een brief moet uitleggen.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je gaat na of een mens echt meebeslist en wat een brief moet uitleggen.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Opdracht 6 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) 88%. 0,87 vijf keer met zichzelf vermenigvuldigd is ongeveer 0,498, net te weinig. Met 0,88 is het ongeveer 0,528."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Nee. Je vermenigvuldigt met een getal van hoogstens 1, dus de kans wordt nooit groter. Alleen bij een schakel van 100% blijft hij gelijk."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) 30% + 30% = 60%. Het einde komt er als het ene óf het andere verhaal gebeurt. Vermenigvuldigen doe je alleen als alles na elkaar moet gebeuren."
+        }
+      ],
+      "path": "/les/Q1.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Opdracht 6 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) 88%. 0,87 vijf keer met zichzelf vermenigvuldigd is ongeveer 0,498, net te weinig. Met 0,88 is het ongeveer 0,528."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Nee. Je vermenigvuldigt met een getal van hoogstens 1, dus de kans wordt nooit groter. Alleen bij een schakel van 100% blijft hij gelijk."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) 30% + 30% = 60%. Het einde komt er als het ene óf het andere verhaal gebeurt. Vermenigvuldigen doe je alleen als alles na elkaar moet gebeuren."
+        }
+      ],
+      "path": "/les/Q1.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        },
+        {
+          "before": "page-3-spot-4-before.png",
+          "after": "page-3-spot-4-after.png"
+        },
+        {
+          "before": "page-3-spot-5-before.png",
+          "after": "page-3-spot-5-after.png"
+        },
+        {
+          "before": "page-3-spot-6-before.png",
+          "after": "page-3-spot-6-after.png"
+        },
+        {
+          "before": "page-3-spot-7-before.png",
+          "after": "page-3-spot-7-after.png"
+        },
+        {
+          "before": "page-3-spot-8-before.png",
+          "after": "page-3-spot-8-after.png"
+        },
+        {
+          "before": "page-3-spot-9-before.png",
+          "after": "page-3-spot-9-after.png"
+        },
+        {
+          "before": "page-3-spot-10-before.png",
+          "after": "page-3-spot-10-after.png"
+        },
+        {
+          "before": "page-3-spot-11-before.png",
+          "after": "page-3-spot-11-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.4 De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q2.1 Van wie is het? Auteursrecht en licenties (hv-les; havo en vwo volgen die samen)"
+        },
+        {
+          "kind": "added",
+          "text": "Q2.1 Auteursrecht en licenties: van wie is het? (hv-les; havo en vwo volgen die samen)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad. Wisbordjes en stiften, blaadjes voor slide 3, briefjes voor het exit-ticket. Thuis een computer met Python 3.11 of nieuwer voor opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 15: eerder verklapt het de ontdekking. Doe je onder de 80% opdracht 3a samen, deel het dan al uit. De hints staan achteraan. Wisbordjes en stiften, blaadjes voor slide 3, briefjes voor het exit-ticket. Thuis een computer met Python 3.11 of nieuwer voor opdracht 5."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "De ja-neevragen stel je alleen als minder dan 80% het goed had."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A (of leerlingen een laptop hebben): bijna zeker, dus niet onzeker. B (de kleur van het logo) en D (of het regent): onzeker, maar zonder invloed."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1, A (of leerlingen een laptop hebben): bijna zeker, dus niet onzeker. B (een telefoon): ook bijna zeker. D (of het regent): onzeker, maar zonder invloed."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1511 min Begin pas als moment 2 tot en met 4 goed gingen; doe anders eerst opdracht 3a klassikaal en maak het zelfstandig werken 8 minuten. Zeg: \"Werk alleen. Maak opdracht 2a of, als je een uitdaging wilt, 2b. Daarna opdracht 3; wie 2b koos, maakt ook 3c. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Opdracht 4.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1511 min Begin pas als moment 2 tot en met 4 goed gingen; doe anders eerst opdracht 3a klassikaal en maak het zelfstandig werken 8 minuten. Zeg: \"Werk alleen. Maak opdracht 2a of, als je een uitdaging wilt, 2b. Daarna opdracht 3a en b. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 4, dan 6.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3c Een scheidend signaal huiswerk in de les 3 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "3c Een scheidend signaal huiswerk huiswerk 3 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "6 (extra) Hoe sterk moet een schakel zijn? wie klaar is wie klaar is 8 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: basis ongeveer 10 minuten (opdracht 1 en 3c), uitdaging ongeveer 35 minuten (opdracht 1, 4 en 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: basis ongeveer 10 minuten (opdracht 1 en 3c), uitdaging ongeveer 35 minuten (opdracht 1, 3c, 4 en 5)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 4."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 4, daarna opdracht 6."
+        }
+      ],
+      "path": "/les/Q1.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        },
+        {
+          "before": "page-4-spot-5-before.png",
+          "after": "page-4-spot-5-after.png"
+        },
+        {
+          "before": "page-4-spot-6-before.png",
+          "after": "page-4-spot-6-after.png"
+        },
+        {
+          "before": "page-4-spot-7-before.png",
+          "after": "page-4-spot-7-after.png"
+        },
+        {
+          "before": "page-4-spot-8-before.png",
+          "after": "page-4-spot-8-after.png"
+        },
+        {
+          "before": "page-4-spot-9-before.png",
+          "after": "page-4-spot-9-after.png"
+        },
+        {
+          "before": "page-4-spot-10-before.png",
+          "after": "page-4-spot-10-after.png"
+        },
+        {
+          "before": "page-4-spot-11-before.png",
+          "after": "page-4-spot-11-after.png"
+        },
+        {
+          "before": "page-4-spot-12-before.png",
+          "after": "page-4-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q1.4 Voorspellen: wat doet deze techniek over tien jaar?"
+        },
+        {
+          "kind": "added",
+          "text": "Q1.4 De gevolgen van techniek voorspellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q2.1 Van wie is het? Auteursrecht en licenties (hv-les; havo en vwo volgen die samen)"
+        },
+        {
+          "kind": "added",
+          "text": "Q2.1 Auteursrecht en licenties: van wie is het? (hv-les; havo en vwo volgen die samen)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad. Wisbordjes en stiften, blaadjes voor slide 3, briefjes voor het exit-ticket. Thuis een computer met Python 3.11 of nieuwer voor opdracht 5."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 15: eerder verklapt het de ontdekking. Doe je onder de 80% opdracht 3a samen, deel het dan al uit. De hints staan achteraan. Wisbordjes en stiften, blaadjes voor slide 3, briefjes voor het exit-ticket. Thuis een computer met Python 3.11 of nieuwer voor opdracht 5."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "De ja-neevragen stel je alleen als minder dan 80% het goed had."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A (of leerlingen een laptop hebben): bijna zeker, dus niet onzeker. B (de kleur van het logo) en D (of het regent): onzeker, maar zonder invloed."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1, A (of leerlingen een laptop hebben): bijna zeker, dus niet onzeker. B (een telefoon): ook bijna zeker. D (of het regent): onzeker, maar zonder invloed."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1511 min Begin pas als moment 2 tot en met 4 goed gingen; doe anders eerst opdracht 3a klassikaal en maak het zelfstandig werken 8 minuten. Zeg: \"Werk alleen. Maak opdracht 2a of, als je een uitdaging wilt, 2b. Daarna opdracht 3; wie 2b koos, maakt ook 3c. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik. Klaar? Opdracht 4.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1511 min Begin pas als moment 2 tot en met 4 goed gingen; doe anders eerst opdracht 3a klassikaal en maak het zelfstandig werken 8 minuten. Zeg: \"Werk alleen. Maak opdracht 2a of, als je een uitdaging wilt, 2b. Daarna opdracht 3a en b. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij. Klaar? Opdracht 4, dan 6.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "3c Een scheidend signaal huiswerk in de les 3 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "3c Een scheidend signaal huiswerk huiswerk 3 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "6 (extra) Hoe sterk moet een schakel zijn? wie klaar is wie klaar is 8 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: basis ongeveer 10 minuten (opdracht 1 en 3c), uitdaging ongeveer 35 minuten (opdracht 1, 4 en 5)."
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: basis ongeveer 10 minuten (opdracht 1 en 3c), uitdaging ongeveer 35 minuten (opdracht 1, 3c, 4 en 5)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 4."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 4, daarna opdracht 6."
+        }
+      ],
+      "path": "/les/Q1.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        },
+        {
+          "before": "page-5-spot-6-before.png",
+          "after": "page-5-spot-6-after.png"
+        },
+        {
+          "before": "page-5-spot-7-before.png",
+          "after": "page-5-spot-7-after.png"
+        },
+        {
+          "before": "page-5-spot-8-before.png",
+          "after": "page-5-spot-8-after.png"
+        },
+        {
+          "before": "page-5-spot-9-before.png",
+          "after": "page-5-spot-9-after.png"
+        },
+        {
+          "before": "page-5-spot-10-before.png",
+          "after": "page-5-spot-10-after.png"
+        },
+        {
+          "before": "page-5-spot-11-before.png",
+          "after": "page-5-spot-11-after.png"
+        },
+        {
+          "before": "page-5-spot-12-before.png",
+          "after": "page-5-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je bedenkt meer dan één toekomst voor een techniek, en zegt hoe sterk je verhaal is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies zelf twee onzekerheden uit deze vijf. Schrijf bij elke mogelijke onzekerheid of hij onzeker is (ja of nee) en of hij veel invloed heeft (ja of nee). Vul daarna een schema in zoals bij a."
+        },
+        {
+          "kind": "added",
+          "text": "Kies zelf twee onzekerheden uit deze vijf. Schrijf achter alle vijf of het onzeker is (ja of nee) en of het veel invloed heeft (ja of nee). Teken daarna in je schrift een schema zoals bij a."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "(verdieping) Bedenk een signaal dat \"Robots overal\" scheidt van \"Alleen aangewezen routes\": het komt in het ene scenario voor en in het andere niet. Geef een getal of gebeurtenis, een plek en een moment."
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(huiswerk) Bedenk een signaal dat \"Robots overal\" scheidt van \"Alleen aangewezen routes\": het komt in het ene scenario voor en in het andere niet. Geef een getal of gebeurtenis, een plek en een moment."
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies een van je vier werelden uit opdracht 2. Schrijf zes zinnen:"
+        },
+        {
+          "kind": "added",
+          "text": "Kies een van je vier werelden uit opdracht 2. Schrijf in je schrift zes zinnen:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Je hebt een computer met Python nodig. De formules voor factor en verzadiging hoef je niet te begrijpen."
+        },
+        {
+          "kind": "added",
+          "text": "Je hebt een computer met Python nodig. Schrijf je antwoorden in je schrift. De formules voor factor en verzadiging hoef je niet te begrijpen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: hoe sterk moet een schakel zijn? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Een verhaal heeft vijf schakels die allemaal even waarschijnlijk zijn. Het hele verhaal moet minstens 50% kans hebben. Hoe groot moet elke schakel minstens zijn, in hele procenten?"
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een extra schakel die een verhaal waarschijnlijker maakt? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Twee verschillende verhalen eindigen hetzelfde. Elk heeft 30% kans, en ze kunnen niet allebei gebeuren. Hoe groot is de kans op dat einde? Waarom maak je hier geen keersom?"
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Van 2026 naar 2031 zijn het vijf stappen. Wat doe je bij elke stap?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij b: vergelijk je getallen met de eerste zin boven de tabel."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Lees eerst links en boven. Wat is er in dat vakje allebei waar?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Vraag per vakje: wie heeft hier iets aan, en wie heeft er last van?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij b: vraag bij elk ding of we nu al weten hoe het loopt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Lees het kader. Begin met alleen schakel 1 en 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Neem die uitkomst en reken verder met schakel 3."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij c: wat zie je wel bij \"overal\" en niet bij \"aangewezen routes\"?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Wat moet er na elkaar gebeuren voordat jouw wereld er is? Schrijf dat als rijtje."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: volg de lus regel voor regel en schrijf kans steeds op."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Probeer 80% en 90% met je rekenmachine. Wat zie je?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: stel je honderd mogelijke toekomsten voor. In hoeveel zie je dat einde?"
+        }
+      ],
+      "path": "/les/Q1.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        },
+        {
+          "before": "page-6-spot-8-before.png",
+          "after": "page-6-spot-8-after.png"
+        },
+        {
+          "before": "page-6-spot-9-before.png",
+          "after": "page-6-spot-9-after.png"
+        },
+        {
+          "before": "page-6-spot-10-before.png",
+          "after": "page-6-spot-10-after.png"
+        },
+        {
+          "before": "page-6-spot-11-before.png",
+          "after": "page-6-spot-11-after.png"
+        },
+        {
+          "before": "page-6-spot-12-before.png",
+          "after": "page-6-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 2,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je bedenkt meer dan één toekomst voor een techniek, en zegt hoe sterk je verhaal is."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies zelf twee onzekerheden uit deze vijf. Schrijf bij elke mogelijke onzekerheid of hij onzeker is (ja of nee) en of hij veel invloed heeft (ja of nee). Vul daarna een schema in zoals bij a."
+        },
+        {
+          "kind": "added",
+          "text": "Kies zelf twee onzekerheden uit deze vijf. Schrijf achter alle vijf of het onzeker is (ja of nee) en of het veel invloed heeft (ja of nee). Teken daarna in je schrift een schema zoals bij a."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "(verdieping) Bedenk een signaal dat \"Robots overal\" scheidt van \"Alleen aangewezen routes\": het komt in het ene scenario voor en in het andere niet. Geef een getal of gebeurtenis, een plek en een moment."
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "(huiswerk) Bedenk een signaal dat \"Robots overal\" scheidt van \"Alleen aangewezen routes\": het komt in het ene scenario voor en in het andere niet. Geef een getal of gebeurtenis, een plek en een moment."
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Kies een van je vier werelden uit opdracht 2. Schrijf zes zinnen:"
+        },
+        {
+          "kind": "added",
+          "text": "Kies een van je vier werelden uit opdracht 2. Schrijf in je schrift zes zinnen:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Je hebt een computer met Python nodig. De formules voor factor en verzadiging hoef je niet te begrijpen."
+        },
+        {
+          "kind": "added",
+          "text": "Je hebt een computer met Python nodig. Schrijf je antwoorden in je schrift. De formules voor factor en verzadiging hoef je niet te begrijpen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: hoe sterk moet een schakel zijn? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Een verhaal heeft vijf schakels die allemaal even waarschijnlijk zijn. Het hele verhaal moet minstens 50% kans hebben. Hoe groot moet elke schakel minstens zijn, in hele procenten?"
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een extra schakel die een verhaal waarschijnlijker maakt? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Twee verschillende verhalen eindigen hetzelfde. Elk heeft 30% kans, en ze kunnen niet allebei gebeuren. Hoe groot is de kans op dat einde? Waarom maak je hier geen keersom?"
+        },
+        {
+          "kind": "added",
+          "text": "................................................................"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Van 2026 naar 2031 zijn het vijf stappen. Wat doe je bij elke stap?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij b: vergelijk je getallen met de eerste zin boven de tabel."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Lees eerst links en boven. Wat is er in dat vakje allebei waar?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Vraag per vakje: wie heeft hier iets aan, en wie heeft er last van?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij b: vraag bij elk ding of we nu al weten hoe het loopt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Lees het kader. Begin met alleen schakel 1 en 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Neem die uitkomst en reken verder met schakel 3."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 3. Bij c: wat zie je wel bij \"overal\" en niet bij \"aangewezen routes\"?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Wat moet er na elkaar gebeuren voordat jouw wereld er is? Schrijf dat als rijtje."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: volg de lus regel voor regel en schrijf kans steeds op."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Probeer 80% en 90% met je rekenmachine. Wat zie je?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij c: stel je honderd mogelijke toekomsten voor. In hoeveel zie je dat einde?"
+        }
+      ],
+      "path": "/les/Q1.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "2 verhuizingen, wisselend, Noord, fout 55 controle"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d. (I) In beslissende mate: de bank volgt de score vrijwel altijd. Dan telt de score zelf als besluit, want het is in de praktijk wat bepaalt of iemand een lening krijgt. Het Hof van Justitie van de EU oordeelde in 2023 (zaak C-634/21) dat het opstellen van zo'n score zelf een geautomatiseerd besluit kan zijn. Nakijken: de formulering, zie lesplan."
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) In beslissende mate: de bank volgt de score vrijwel altijd. Dan telt de score zelf als besluit, want het is in de praktijk wat bepaalt of iemand een lening krijgt. Het Hof van Justitie van de EU oordeelde in 2023 (zaak C-634/21) dat het opstellen van zo'n score zelf een geautomatiseerd besluit kan zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Antwoorden verschillen per algoritme. Goed: de organisatie (a), het doel van het algoritme (b), en eerlijk welke briefvragen het register beantwoordt (c; meestal wie besliste en wat het doet, zelden hoe zwaar). Nakijken: of het register het gekozen algoritme nog vermeldt."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Antwoorden verschillen per algoritme. Goed: de organisatie (a), het doel van het algoritme (b), en eerlijk welke briefvragen het register beantwoordt (c; meestal wie besliste en wat het doet, zelden hoe zwaar)."
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Ja. Een brief kan netjes uitleggen dat de wijk 25 punten telt en hoe je bezwaar maakt. De regel blijft dan oneerlijk, want de wijk zegt niets over wat iemand zelf doet. Uitleg maakt een besluit controleerbaar, niet vanzelf eerlijk."
+        }
+      ],
+      "path": "/les/Q2.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "2 verhuizingen, wisselend, Noord, fout 55 controle"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d. (I) In beslissende mate: de bank volgt de score vrijwel altijd. Dan telt de score zelf als besluit, want het is in de praktijk wat bepaalt of iemand een lening krijgt. Het Hof van Justitie van de EU oordeelde in 2023 (zaak C-634/21) dat het opstellen van zo'n score zelf een geautomatiseerd besluit kan zijn. Nakijken: de formulering, zie lesplan."
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) In beslissende mate: de bank volgt de score vrijwel altijd. Dan telt de score zelf als besluit, want het is in de praktijk wat bepaalt of iemand een lening krijgt. Het Hof van Justitie van de EU oordeelde in 2023 (zaak C-634/21) dat het opstellen van zo'n score zelf een geautomatiseerd besluit kan zijn."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T2) Antwoorden verschillen per algoritme. Goed: de organisatie (a), het doel van het algoritme (b), en eerlijk welke briefvragen het register beantwoordt (c; meestal wie besliste en wat het doet, zelden hoe zwaar). Nakijken: of het register het gekozen algoritme nog vermeldt."
+        },
+        {
+          "kind": "added",
+          "text": "(T2) Antwoorden verschillen per algoritme. Goed: de organisatie (a), het doel van het algoritme (b), en eerlijk welke briefvragen het register beantwoordt (c; meestal wie besliste en wat het doet, zelden hoe zwaar)."
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Ja. Een brief kan netjes uitleggen dat de wijk 25 punten telt en hoe je bezwaar maakt. De regel blijft dan oneerlijk, want de wijk zegt niets over wat iemand zelf doet. Uitleg maakt een besluit controleerbaar, niet vanzelf eerlijk."
+        }
+      ],
+      "path": "/les/Q2.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        },
+        {
+          "before": "page-9-spot-7-before.png",
+          "after": "page-9-spot-7-after.png"
+        },
+        {
+          "before": "page-9-spot-8-before.png",
+          "after": "page-9-spot-8-after.png"
+        },
+        {
+          "before": "page-9-spot-9-before.png",
+          "after": "page-9-spot-9-after.png"
+        },
+        {
+          "before": "page-9-spot-10-before.png",
+          "after": "page-9-spot-10-after.png"
+        },
+        {
+          "before": "page-9-spot-11-before.png",
+          "after": "page-9-spot-11-after.png"
+        },
+        {
+          "before": "page-9-spot-12-before.png",
+          "after": "page-9-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 8,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q2.2 Wat mag wel en niet: computercriminaliteit en aansprakelijkheid"
+        },
+        {
+          "kind": "added",
+          "text": "Q2.2 Computercriminaliteit en aansprakelijkheid"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q3.1 Privacy beschermen: techniek, wet en gedrag (hv-les; havo en vwo volgen die samen)"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.1 Privacy beschermen met techniek, wet en gedrag (hv-les; havo en vwo volgen die samen)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "een model neemt vooroordelen uit de data over, een kolom weghalen lost dat niet op (proxy)"
+        },
+        {
+          "kind": "added",
+          "text": "alleen als de klas thema I heeft gehad: een model neemt vooroordelen uit de data over, een kolom weghalen lost dat niet op (proxy)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voor de les. Alleen vwo. Uit I2.6 kent de klas de proxy, de risicoklassen en het geval van de kinderopvangtoeslag; deze les gaat over wat de burger daarna kan eisen. Zeg bij slide 12 hardop dat bezwaar hier iets anders is dan in F3.2: daar was het bezwaar tegen het gebruik van je gegevens, hier bezwaar tegen een besluit. De vier vragen over aansprakelijkheid uit Q2.2 zijn iets anders; noem de vragen van vandaag steeds \"de vier briefvragen\". Dit is uitleg van hoofdregels voor Nederland en de EU, geen juridisch advies."
+        },
+        {
+          "kind": "added",
+          "text": "Voor de les. Alleen vwo. Uit I2.6 (alleen als de klas thema I heeft gehad) kent de klas de proxy, de risicoklassen en het geval van de kinderopvangtoeslag; deze les gaat over wat de burger daarna kan eisen. Zeg bij slide 12 hardop dat bezwaar hier iets anders is dan in F3.2: daar was het bezwaar tegen het gebruik van je gegevens, hier bezwaar tegen een besluit. De vier vragen over aansprakelijkheid uit Q2.2 zijn iets anders; noem de vragen van vandaag steeds \"de vier briefvragen\". Dit is uitleg van hoofdregels voor Nederland en de EU, geen juridisch advies."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het werkblad pas uit na controle 4 (slide 15): de kaders verklappen de regel en de briefvragen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bronnen en jaartallen (feiten over regelgeving en voorbeelden veranderen). Niet alles hieronder is gecontroleerd in de bron; kijk het na vóór je het gebruikt."
+        },
+        {
+          "kind": "removed",
+          "text": "Verordening (EU) 2016/679, de AVG: artikel 22 (geautomatiseerde individuele besluitvorming; lid 1 het recht, lid 2 de uitzonderingen, lid 3 de waarborgen) en artikel 15 lid 1 sub h (nuttige informatie over de onderliggende logica). Nakijken: de lidnummers op eur-lex.europa.eu."
+        },
+        {
+          "kind": "removed",
+          "text": "Algemene wet bestuursrecht (Awb): artikel 3:46 (deugdelijke motivering), artikel 6:7 (bezwaartermijn zes weken). Nakijken op wetten.overheid.nl, en dat de termijn voor het besluit in jullie voorbeeld ook zes weken is."
+        },
+        {
+          "kind": "removed",
+          "text": "Hof van Justitie van de EU, 7 december 2023, zaak C-634/21 (SCHUFA Holding, \"Scoring\"): het opstellen van een kredietscore kan zelf een geautomatiseerd besluit zijn als een derde een beslissende rol speelt bij het besluit (punt 50) of het besluit hoofdzakelijk afhangt van de score (punt 73). De Nederlandse tekst van het arrest gebruikt de woorden \"in beslissende mate\" niet letterlijk; de les gebruikt ze als korte samenvatting (bron: HvJ EU, 7 december 2023, C-634/21, ECLI:EU:C:2023:957, https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021CJ0634, geraadpleegd 2026-12-07). Gebruikt in opdracht 1d."
+        },
+        {
+          "kind": "removed",
+          "text": "Verordening (EU) 2024/1689, de AI-verordening: alleen als achtergrond bij slide 7 (hoog risico uit I2.6). Nakijken, alleen als een leerling ernaar vraagt: of artikel 86 (recht op uitleg bij hoog-risicosystemen) zo geldt en vanaf wanneer (I2.6 noemt 2 augustus 2026 voor de meeste regels; de stand in december 2026 is niet gecontroleerd). Niet in de slides of het werkblad."
+        },
+        {
+          "kind": "removed",
+          "text": "AVG artikel 22 lid 3 (waarborgen: menselijke tussenkomst, standpunt, aanvechten) geldt volgens de tekst voor de uitzonderingen van lid 2 onder a en c (overeenkomst, toestemming); voor onder b (bij wet toegestaan) moet de wet zelf passende waarborgen bevatten (bron: Verordening (EU) 2016/679, art. 22 lid 2 en 3, https://eur-lex.europa.eu/eli/reg/2016/679/oj, geraadpleegd 2026-12-07). De les noemt de waarborgen als hoofdregel."
+        },
+        {
+          "kind": "removed",
+          "text": "Kinderopvangtoeslag (slide 14): Autoriteit Persoonsgegevens, onderzoek naar de verwerking van nationaliteit door de Belastingdienst/Toeslagen, 2020 (onrechtmatig en discriminerend); Parlementaire ondervragingscommissie Kinderopvangtoeslag, \"Ongekend onrecht\", december 2020. Nakijken: de exacte formuleringen en of \"geen duidelijke reden\" nog zo in de bronnen staat. De les noemt geen personen en blijft bij de waarborgen."
+        },
+        {
+          "kind": "removed",
+          "text": "Algoritmeregister van de Nederlandse overheid (opdracht 6) staat op algoritmes.overheid.nl (bron: Algoritmeregister van de Nederlandse overheid, https://algoritmes.overheid.nl, geraadpleegd 2026-12-07)."
+        },
+        {
+          "kind": "added",
+          "text": "Bronnen, geraadpleegd 26 december 2026. Dit is geen juridisch advies; de les geeft hoofdregels."
+        },
+        {
+          "kind": "added",
+          "text": "AVG, Verordening (EU) 2016/679: artikel 15 lid 1 onder h en artikel 22 lid 1 tot en met 3 (https://eur-lex.europa.eu/eli/reg/2016/679/oj). Lid 3 geldt voor de uitzonderingen overeenkomst en toestemming; staat een wet het besluit toe, dan moet die wet zelf waarborgen bevatten."
+        },
+        {
+          "kind": "added",
+          "text": "Algemene wet bestuursrecht: artikel 3:46 (deugdelijke motivering) en 6:7 (zes weken), https://wetten.overheid.nl/BWBR0005537. Artikel 6:3: tegen een stap ter voorbereiding van een besluit, zoals een extra controle, kun je in de regel geen bezwaar maken, tenzij die je los van het besluit rechtstreeks raakt (aangehaald in Raad van State, zaak 201503329/1/A3, https://www.raadvanstate.nl/uitspraken/@104064/201503329-1-a3/)."
+        },
+        {
+          "kind": "added",
+          "text": "HvJ EU, 7 december 2023, zaak C-634/21 (SCHUFA Holding), punt 50 en 73, https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021CJ0634. De woorden \"in beslissende mate\" zijn de samenvatting van de les."
+        },
+        {
+          "kind": "added",
+          "text": "Autoriteit Persoonsgegevens, 17 juli 2020: het gebruik van nationaliteit was onrechtmatig en discriminerend (https://nos.nl/artikel/2340965-toezichthouder-werkwijze-belastingdienst-discriminerend-en-onrechtmatig)."
+        },
+        {
+          "kind": "added",
+          "text": "Parlementaire ondervragingscommissie Kinderopvangtoeslag, \"Ongekend onrecht\", 17 december 2020, Kamerstuk 35 510, nr. 2 (https://www.officielebekendmakingen.nl/kst-35510-2.pdf): grote terugvorderingen en besluiten die niet duidelijk aan ouders werden uitgelegd."
+        },
+        {
+          "kind": "added",
+          "text": "Algoritmeregister van de Nederlandse overheid (opdracht 6): https://algoritmes.overheid.nl."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Basis 1 en 2, verdieping 1 en 5"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Basis 1 en 2, verdieping 1 en 5a"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna, met een naamstokje: \"Met welk recht uit de AVG zie je welke gegevens een organisatie van je heeft?\" (F3.2; inzage, komt terug op slide 12). Zeg dan: \"In I2.6 zagen we dat het misgaat. Vandaag gaat het om wat jij daarna kunt eisen.\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna, met een naamstokje: \"Met welk recht uit de AVG zie je welke gegevens een organisatie van je heeft?\" (F3.2; inzage, komt terug op slide 12). Zeg dan: \"Vandaag gaat het om wat jij kunt eisen als zo'n systeem over je beslist.\" Had de klas I2.6 niet, zeg dan vóór de vraag op slide 2: \"Een systeem leerde van oude controles en koos vooral mensen uit Zuid. De kolom wijk ging eruit, maar de postcode bleef staan.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4, modus Burger (2 minuten): vul in 2 verhuizingen, wisselend inkomen, wijk Zuid, geen fout, en klik op Beoordeel deze aanvraag. Uitkomst: extra controle, zonder score. Tweetallen schrijven op waarom Noor gecontroleerd wordt."
+        },
+        {
+          "kind": "removed",
+          "text": "Modus Onderzoeker (5 minuten): de klas dicteert aanvragen, één verandering tegelijk. Vraag steeds: \"Wat verander je, en wat verwacht je?\" Goede reeks: Noord (40, geen controle), dezelfde aanvraag in Zuid (65, controle), 0 verhuizingen, vast, Zuid (25)."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik op Toon de regel pas als de klas hem zelf heeft gezegd. Vraag: \"Welk kenmerk kan een proxy zijn, zoals in I2.6, en waarvoor?\" (wijk, bijvoorbeeld voor afkomst)"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4, modus Burger (2 minuten): vul in 2 verhuizingen, wisselend inkomen, wijk Zuid, geen fout, en klik op Beoordeel deze aanvraag. Uitkomst: extra controle, zonder score. Noem de aanvrager Noor. Tweetallen schrijven op waarom Noor gecontroleerd wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Modus Onderzoeker (5 minuten): de klas dicteert aanvragen, één verandering tegelijk. Vraag steeds: \"Wat verander je, en wat verwacht je?\" Goede reeks: Noord (40, geen controle), dezelfde aanvraag in Zuid (65, controle), 0 verhuizingen, vast, Zuid (25), daarna de eerste aanvraag in Noord met een fout (55, controle)."
+        },
+        {
+          "kind": "added",
+          "text": "Klik op Toon de regel pas als de klas hem zelf heeft gezegd. Vraag: \"Welk van de vier kan iets anders verraden, bijvoorbeeld afkomst?\" (wijk)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 123 min Lees eerst de zin onder de kop: de organisatie is verantwoordelijk, niet het algoritme en niet de leverancier. Daarna één klik per stap: inzage (F3.2), bezwaar binnen zes weken (Awb artikel 6:7), de rechter, de Autoriteit Persoonsgegevens. Noem bij klik 2 ook de waarborgen van artikel 22 lid 3: een mens die kan ingrijpen, je standpunt geven, het besluit aanvechten."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 123 min Zeg eerst: de organisatie is verantwoordelijk, niet het algoritme en niet de leverancier. Daarna één klik per stap: inzage (F3.2), bezwaar binnen zes weken (Awb artikel 6:7), de rechter, de Autoriteit Persoonsgegevens. Noem bij klik 2 ook de waarborgen van artikel 22 lid 3: een mens die kan ingrijpen, je standpunt geven, het besluit aanvechten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Wie besliste? Dat staat er niet. Ik voeg toe: een medewerker, met de score als hulp. Nu weet Noor wie ze kan bellen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Welke feiten telden mee? 2 verhuizingen, wisselend inkomen, wijk Zuid. Nu ziet Noor dat de wijk meetelt. Mag dat eigenlijk?\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Hoe zwaar? 20, 20 en 25: samen 65 punten, grens 50. De wijk is 25 punten. Zonder de wijk had Noor 40 en geen controle.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Wat kan ik doen? Bezwaar binnen zes weken, en een medewerker kijkt opnieuw. Zonder dit is de brief een dichte deur.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Een mens leest het dossier en mag afwijken: uitsluitend geautomatiseerd? B (nee) 1 Slide 7, lijn 2 en 3: wat kan de mens wel en niet?"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Mag afwijken, maar 5 seconden per dossier: uitsluitend geautomatiseerd? B (ja, geen tijd om mee te beslissen) 1 Slide 7, lijn 2 en 3: wat kan de mens wel en niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A: ziet de mens niet. C: software erbij is nog niet software die beslist. D: kijkt naar de score in plaats van naar wie beslist."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1, A: telt elke mens mee. C: software erbij is nog niet software die beslist. D: kijkt naar wat mag, niet naar wat er in de praktijk kan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Nationaliteit telde mee: geen vraag. Dit is hoe het misging; de waarborgen gaan over wat daarna had moeten gebeuren. Verwijs naar de proxy uit I2.6."
+        },
+        {
+          "kind": "removed",
+          "text": "Grote bedragen terugbetalen: C, herstel."
+        },
+        {
+          "kind": "added",
+          "text": "Nationaliteit telde mee: geen vraag. Dit is hoe het misging; de waarborgen gaan over wat daarna had moeten gebeuren. Had de klas I2.6, verwijs dan naar de proxy."
+        },
+        {
+          "kind": "added",
+          "text": "Veel terugbetalen en niet snel kunnen herstellen: C, herstel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1610 min Begin pas als moment 3 en 4 goed gingen; maak anders eerst opdracht 1a samen en kort in tot 7 minuten. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1610 min Begin pas als moment 3 en 4 goed gingen; maak anders eerst opdracht 1a samen en kort in tot 7 minuten. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 Eisen aan het systeem extra in de les 5 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "5a Waarom het argument slecht is extra in de les 2 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "5b Eisen aan het systeem extra huiswerk 4 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In de les is alles op papier; opdracht 4 en 6 vragen een computer. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1a. Vraag bij het rondlopen: \"Hoe weet je dat die mens echt meebeslist?\""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: basis ongeveer 10 minuten (opdracht 3), verdieping ongeveer 30 minuten (opdracht 2, 3 en 4)."
+        },
+        {
+          "kind": "added",
+          "text": "In de les is alles op papier; opdracht 4 en 6 vragen een computer. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1a. Leerlingen kiezen zelf basis of verdieping. Vraag bij het rondlopen: \"Hoe weet je dat die mens echt meebeslist?\""
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: basis ongeveer 10 minuten (opdracht 3), verdieping ongeveer 35 minuten (opdracht 2, 3, 4 en 5b). Opdracht 4 vraagt een computer met Python. Geen computer thuis? Dan op een computer op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo verdieping: de kredietscore (1d), eisen stellen (opdracht 5) en als huiswerk de Python-simulatie (opdracht 4)."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo verdieping: de kredietscore (1d), een slecht argument doorzien (opdracht 5a) en als huiswerk eisen stellen (5b) en de Python-simulatie (opdracht 4)."
+        }
+      ],
+      "path": "/les/Q2.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        },
+        {
+          "before": "page-10-spot-9-before.png",
+          "after": "page-10-spot-9-after.png"
+        },
+        {
+          "before": "page-10-spot-10-before.png",
+          "after": "page-10-spot-10-after.png"
+        },
+        {
+          "before": "page-10-spot-11-before.png",
+          "after": "page-10-spot-11-after.png"
+        },
+        {
+          "before": "page-10-spot-12-before.png",
+          "after": "page-10-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 16,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Q2.2 Wat mag wel en niet: computercriminaliteit en aansprakelijkheid"
+        },
+        {
+          "kind": "added",
+          "text": "Q2.2 Computercriminaliteit en aansprakelijkheid"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Q3.1 Privacy beschermen: techniek, wet en gedrag (hv-les; havo en vwo volgen die samen)"
+        },
+        {
+          "kind": "added",
+          "text": "Q3.1 Privacy beschermen met techniek, wet en gedrag (hv-les; havo en vwo volgen die samen)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "een model neemt vooroordelen uit de data over, een kolom weghalen lost dat niet op (proxy)"
+        },
+        {
+          "kind": "added",
+          "text": "alleen als de klas thema I heeft gehad: een model neemt vooroordelen uit de data over, een kolom weghalen lost dat niet op (proxy)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voor de les. Alleen vwo. Uit I2.6 kent de klas de proxy, de risicoklassen en het geval van de kinderopvangtoeslag; deze les gaat over wat de burger daarna kan eisen. Zeg bij slide 12 hardop dat bezwaar hier iets anders is dan in F3.2: daar was het bezwaar tegen het gebruik van je gegevens, hier bezwaar tegen een besluit. De vier vragen over aansprakelijkheid uit Q2.2 zijn iets anders; noem de vragen van vandaag steeds \"de vier briefvragen\". Dit is uitleg van hoofdregels voor Nederland en de EU, geen juridisch advies."
+        },
+        {
+          "kind": "added",
+          "text": "Voor de les. Alleen vwo. Uit I2.6 (alleen als de klas thema I heeft gehad) kent de klas de proxy, de risicoklassen en het geval van de kinderopvangtoeslag; deze les gaat over wat de burger daarna kan eisen. Zeg bij slide 12 hardop dat bezwaar hier iets anders is dan in F3.2: daar was het bezwaar tegen het gebruik van je gegevens, hier bezwaar tegen een besluit. De vier vragen over aansprakelijkheid uit Q2.2 zijn iets anders; noem de vragen van vandaag steeds \"de vier briefvragen\". Dit is uitleg van hoofdregels voor Nederland en de EU, geen juridisch advies."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het werkblad pas uit na controle 4 (slide 15): de kaders verklappen de regel en de briefvragen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bronnen en jaartallen (feiten over regelgeving en voorbeelden veranderen). Niet alles hieronder is gecontroleerd in de bron; kijk het na vóór je het gebruikt."
+        },
+        {
+          "kind": "removed",
+          "text": "Verordening (EU) 2016/679, de AVG: artikel 22 (geautomatiseerde individuele besluitvorming; lid 1 het recht, lid 2 de uitzonderingen, lid 3 de waarborgen) en artikel 15 lid 1 sub h (nuttige informatie over de onderliggende logica). Nakijken: de lidnummers op eur-lex.europa.eu."
+        },
+        {
+          "kind": "removed",
+          "text": "Algemene wet bestuursrecht (Awb): artikel 3:46 (deugdelijke motivering), artikel 6:7 (bezwaartermijn zes weken). Nakijken op wetten.overheid.nl, en dat de termijn voor het besluit in jullie voorbeeld ook zes weken is."
+        },
+        {
+          "kind": "removed",
+          "text": "Hof van Justitie van de EU, 7 december 2023, zaak C-634/21 (SCHUFA Holding, \"Scoring\"): het opstellen van een kredietscore kan zelf een geautomatiseerd besluit zijn als een derde een beslissende rol speelt bij het besluit (punt 50) of het besluit hoofdzakelijk afhangt van de score (punt 73). De Nederlandse tekst van het arrest gebruikt de woorden \"in beslissende mate\" niet letterlijk; de les gebruikt ze als korte samenvatting (bron: HvJ EU, 7 december 2023, C-634/21, ECLI:EU:C:2023:957, https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021CJ0634, geraadpleegd 2026-12-07). Gebruikt in opdracht 1d."
+        },
+        {
+          "kind": "removed",
+          "text": "Verordening (EU) 2024/1689, de AI-verordening: alleen als achtergrond bij slide 7 (hoog risico uit I2.6). Nakijken, alleen als een leerling ernaar vraagt: of artikel 86 (recht op uitleg bij hoog-risicosystemen) zo geldt en vanaf wanneer (I2.6 noemt 2 augustus 2026 voor de meeste regels; de stand in december 2026 is niet gecontroleerd). Niet in de slides of het werkblad."
+        },
+        {
+          "kind": "removed",
+          "text": "AVG artikel 22 lid 3 (waarborgen: menselijke tussenkomst, standpunt, aanvechten) geldt volgens de tekst voor de uitzonderingen van lid 2 onder a en c (overeenkomst, toestemming); voor onder b (bij wet toegestaan) moet de wet zelf passende waarborgen bevatten (bron: Verordening (EU) 2016/679, art. 22 lid 2 en 3, https://eur-lex.europa.eu/eli/reg/2016/679/oj, geraadpleegd 2026-12-07). De les noemt de waarborgen als hoofdregel."
+        },
+        {
+          "kind": "removed",
+          "text": "Kinderopvangtoeslag (slide 14): Autoriteit Persoonsgegevens, onderzoek naar de verwerking van nationaliteit door de Belastingdienst/Toeslagen, 2020 (onrechtmatig en discriminerend); Parlementaire ondervragingscommissie Kinderopvangtoeslag, \"Ongekend onrecht\", december 2020. Nakijken: de exacte formuleringen en of \"geen duidelijke reden\" nog zo in de bronnen staat. De les noemt geen personen en blijft bij de waarborgen."
+        },
+        {
+          "kind": "removed",
+          "text": "Algoritmeregister van de Nederlandse overheid (opdracht 6) staat op algoritmes.overheid.nl (bron: Algoritmeregister van de Nederlandse overheid, https://algoritmes.overheid.nl, geraadpleegd 2026-12-07)."
+        },
+        {
+          "kind": "added",
+          "text": "Bronnen, geraadpleegd 26 december 2026. Dit is geen juridisch advies; de les geeft hoofdregels."
+        },
+        {
+          "kind": "added",
+          "text": "AVG, Verordening (EU) 2016/679: artikel 15 lid 1 onder h en artikel 22 lid 1 tot en met 3 (https://eur-lex.europa.eu/eli/reg/2016/679/oj). Lid 3 geldt voor de uitzonderingen overeenkomst en toestemming; staat een wet het besluit toe, dan moet die wet zelf waarborgen bevatten."
+        },
+        {
+          "kind": "added",
+          "text": "Algemene wet bestuursrecht: artikel 3:46 (deugdelijke motivering) en 6:7 (zes weken), https://wetten.overheid.nl/BWBR0005537. Artikel 6:3: tegen een stap ter voorbereiding van een besluit, zoals een extra controle, kun je in de regel geen bezwaar maken, tenzij die je los van het besluit rechtstreeks raakt (aangehaald in Raad van State, zaak 201503329/1/A3, https://www.raadvanstate.nl/uitspraken/@104064/201503329-1-a3/)."
+        },
+        {
+          "kind": "added",
+          "text": "HvJ EU, 7 december 2023, zaak C-634/21 (SCHUFA Holding), punt 50 en 73, https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:62021CJ0634. De woorden \"in beslissende mate\" zijn de samenvatting van de les."
+        },
+        {
+          "kind": "added",
+          "text": "Autoriteit Persoonsgegevens, 17 juli 2020: het gebruik van nationaliteit was onrechtmatig en discriminerend (https://nos.nl/artikel/2340965-toezichthouder-werkwijze-belastingdienst-discriminerend-en-onrechtmatig)."
+        },
+        {
+          "kind": "added",
+          "text": "Parlementaire ondervragingscommissie Kinderopvangtoeslag, \"Ongekend onrecht\", 17 december 2020, Kamerstuk 35 510, nr. 2 (https://www.officielebekendmakingen.nl/kst-35510-2.pdf): grote terugvorderingen en besluiten die niet duidelijk aan ouders werden uitgelegd."
+        },
+        {
+          "kind": "added",
+          "text": "Algoritmeregister van de Nederlandse overheid (opdracht 6): https://algoritmes.overheid.nl."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Leerling Basis 1 en 2, verdieping 1 en 5"
+        },
+        {
+          "kind": "added",
+          "text": "Leerling Basis 1 en 2, verdieping 1 en 5a"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna, met een naamstokje: \"Met welk recht uit de AVG zie je welke gegevens een organisatie van je heeft?\" (F3.2; inzage, komt terug op slide 12). Zeg dan: \"In I2.6 zagen we dat het misgaat. Vandaag gaat het om wat jij daarna kunt eisen.\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna, met een naamstokje: \"Met welk recht uit de AVG zie je welke gegevens een organisatie van je heeft?\" (F3.2; inzage, komt terug op slide 12). Zeg dan: \"Vandaag gaat het om wat jij kunt eisen als zo'n systeem over je beslist.\" Had de klas I2.6 niet, zeg dan vóór de vraag op slide 2: \"Een systeem leerde van oude controles en koos vooral mensen uit Zuid. De kolom wijk ging eruit, maar de postcode bleef staan.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 4, modus Burger (2 minuten): vul in 2 verhuizingen, wisselend inkomen, wijk Zuid, geen fout, en klik op Beoordeel deze aanvraag. Uitkomst: extra controle, zonder score. Tweetallen schrijven op waarom Noor gecontroleerd wordt."
+        },
+        {
+          "kind": "removed",
+          "text": "Modus Onderzoeker (5 minuten): de klas dicteert aanvragen, één verandering tegelijk. Vraag steeds: \"Wat verander je, en wat verwacht je?\" Goede reeks: Noord (40, geen controle), dezelfde aanvraag in Zuid (65, controle), 0 verhuizingen, vast, Zuid (25)."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik op Toon de regel pas als de klas hem zelf heeft gezegd. Vraag: \"Welk kenmerk kan een proxy zijn, zoals in I2.6, en waarvoor?\" (wijk, bijvoorbeeld voor afkomst)"
+        },
+        {
+          "kind": "added",
+          "text": "Slide 4, modus Burger (2 minuten): vul in 2 verhuizingen, wisselend inkomen, wijk Zuid, geen fout, en klik op Beoordeel deze aanvraag. Uitkomst: extra controle, zonder score. Noem de aanvrager Noor. Tweetallen schrijven op waarom Noor gecontroleerd wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Modus Onderzoeker (5 minuten): de klas dicteert aanvragen, één verandering tegelijk. Vraag steeds: \"Wat verander je, en wat verwacht je?\" Goede reeks: Noord (40, geen controle), dezelfde aanvraag in Zuid (65, controle), 0 verhuizingen, vast, Zuid (25), daarna de eerste aanvraag in Noord met een fout (55, controle)."
+        },
+        {
+          "kind": "added",
+          "text": "Klik op Toon de regel pas als de klas hem zelf heeft gezegd. Vraag: \"Welk van de vier kan iets anders verraden, bijvoorbeeld afkomst?\" (wijk)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 123 min Lees eerst de zin onder de kop: de organisatie is verantwoordelijk, niet het algoritme en niet de leverancier. Daarna één klik per stap: inzage (F3.2), bezwaar binnen zes weken (Awb artikel 6:7), de rechter, de Autoriteit Persoonsgegevens. Noem bij klik 2 ook de waarborgen van artikel 22 lid 3: een mens die kan ingrijpen, je standpunt geven, het besluit aanvechten."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 123 min Zeg eerst: de organisatie is verantwoordelijk, niet het algoritme en niet de leverancier. Daarna één klik per stap: inzage (F3.2), bezwaar binnen zes weken (Awb artikel 6:7), de rechter, de Autoriteit Persoonsgegevens. Noem bij klik 2 ook de waarborgen van artikel 22 lid 3: een mens die kan ingrijpen, je standpunt geven, het besluit aanvechten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Wie besliste? Dat staat er niet. Ik voeg toe: een medewerker, met de score als hulp. Nu weet Noor wie ze kan bellen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Welke feiten telden mee? 2 verhuizingen, wisselend inkomen, wijk Zuid. Nu ziet Noor dat de wijk meetelt. Mag dat eigenlijk?\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Hoe zwaar? 20, 20 en 25: samen 65 punten, grens 50. De wijk is 25 punten. Zonder de wijk had Noor 40 en geen controle.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Wat kan ik doen? Bezwaar binnen zes weken, en een medewerker kijkt opnieuw. Zonder dit is de brief een dichte deur.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Een mens leest het dossier en mag afwijken: uitsluitend geautomatiseerd? B (nee) 1 Slide 7, lijn 2 en 3: wat kan de mens wel en niet?"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Mag afwijken, maar 5 seconden per dossier: uitsluitend geautomatiseerd? B (ja, geen tijd om mee te beslissen) 1 Slide 7, lijn 2 en 3: wat kan de mens wel en niet?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A: ziet de mens niet. C: software erbij is nog niet software die beslist. D: kijkt naar de score in plaats van naar wie beslist."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1, A: telt elke mens mee. C: software erbij is nog niet software die beslist. D: kijkt naar wat mag, niet naar wat er in de praktijk kan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Nationaliteit telde mee: geen vraag. Dit is hoe het misging; de waarborgen gaan over wat daarna had moeten gebeuren. Verwijs naar de proxy uit I2.6."
+        },
+        {
+          "kind": "removed",
+          "text": "Grote bedragen terugbetalen: C, herstel."
+        },
+        {
+          "kind": "added",
+          "text": "Nationaliteit telde mee: geen vraag. Dit is hoe het misging; de waarborgen gaan over wat daarna had moeten gebeuren. Had de klas I2.6, verwijs dan naar de proxy."
+        },
+        {
+          "kind": "added",
+          "text": "Veel terugbetalen en niet snel kunnen herstellen: C, herstel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 1610 min Begin pas als moment 3 en 4 goed gingen; maak anders eerst opdracht 1a samen en kort in tot 7 minuten. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Eerst je buur, dan ik.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 1610 min Begin pas als moment 3 en 4 goed gingen; maak anders eerst opdracht 1a samen en kort in tot 7 minuten. Zeg: \"Werk alleen. De eerste twee minuten zonder hulp. Vast? Lees een hint onderaan het blad, vraag je buur, dan mij.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 Eisen aan het systeem extra in de les 5 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "5a Waarom het argument slecht is extra in de les 2 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "5b Eisen aan het systeem extra huiswerk 4 minuten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "In de les is alles op papier; opdracht 4 en 6 vragen een computer. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1a. Vraag bij het rondlopen: \"Hoe weet je dat die mens echt meebeslist?\""
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: basis ongeveer 10 minuten (opdracht 3), verdieping ongeveer 30 minuten (opdracht 2, 3 en 4)."
+        },
+        {
+          "kind": "added",
+          "text": "In de les is alles op papier; opdracht 4 en 6 vragen een computer. Wie bij moment 3 of 4 fout had, maakt eerst met jou opdracht 1a. Leerlingen kiezen zelf basis of verdieping. Vraag bij het rondlopen: \"Hoe weet je dat die mens echt meebeslist?\""
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: basis ongeveer 10 minuten (opdracht 3), verdieping ongeveer 35 minuten (opdracht 2, 3, 4 en 5b). Opdracht 4 vraagt een computer met Python. Geen computer thuis? Dan op een computer op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo verdieping: de kredietscore (1d), eisen stellen (opdracht 5) en als huiswerk de Python-simulatie (opdracht 4)."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo verdieping: de kredietscore (1d), een slecht argument doorzien (opdracht 5a) en als huiswerk eisen stellen (5b) en de Python-simulatie (opdracht 4)."
+        }
+      ],
+      "path": "/les/Q2.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        },
+        {
+          "before": "page-11-spot-7-before.png",
+          "after": "page-11-spot-7-after.png"
+        },
+        {
+          "before": "page-11-spot-8-before.png",
+          "after": "page-11-spot-8-after.png"
+        },
+        {
+          "before": "page-11-spot-9-before.png",
+          "after": "page-11-spot-9-after.png"
+        },
+        {
+          "before": "page-11-spot-10-before.png",
+          "after": "page-11-spot-10-after.png"
+        },
+        {
+          "before": "page-11-spot-11-before.png",
+          "after": "page-11-spot-11-after.png"
+        },
+        {
+          "before": "page-11-spot-12-before.png",
+          "after": "page-11-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 10,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je gaat na of een mens echt meebeslist en wat een brief moet uitleggen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Let op: een extra controle is nog geen besluit. Bezwaar maken kan meestal pas tegen het besluit op de aanvraag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "controles = 70 if wijk == meeste else 30"
+        },
+        {
+          "kind": "added",
+          "text": "if wijk == meeste:"
+        },
+        {
+          "kind": "added",
+          "text": "controles = 70"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "controles = 30"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Denk eerst na: waar vind je meer fouten, als je ergens vaker kijkt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een brief die alle vier de briefvragen beantwoordt en toch oneerlijk is? Geef een voorbeeld en leg het uit in twee zinnen."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk per situatie wat de mens kan zien en wat hij mag."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Stel steeds de vraag: kan deze mens tot een ander besluit komen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Bij d: kijk wat de medewerker van de bank in de praktijk met de score doet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Leg de brief naast de vier briefvragen in het kader."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij b: loop de regel in het bovenste kader zin voor zin langs."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij c: begin elke zin met het antwoord op één briefvraag."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Kijk wat de tekst zegt over wat ouders wel en niet te horen kregen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: aan wie zou een ouder een brief kunnen sturen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Bij a: tel de twee getallen in gevonden op. Welk deel is van Zuid?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: kijk welke wijk in ronde 1 de meeste controles krijgt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 3. Bij e: vergelijk echt met de getallen die in gevonden terechtkomen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: wat moet er gebeuren voordat je een fout kunt vinden?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: schrijf per eis op wat de gemeente moet doen en voor wie."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Zoek in het register op een woord als controle of aanvraag."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij d: kijk nog eens naar de brief aan Yara en naar de regel van Dorpsveld."
+        }
+      ],
+      "path": "/les/Q2.3/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        },
+        {
+          "before": "page-12-spot-8-before.png",
+          "after": "page-12-spot-8-after.png"
+        },
+        {
+          "before": "page-12-spot-9-before.png",
+          "after": "page-12-spot-9-after.png"
+        },
+        {
+          "before": "page-12-spot-10-before.png",
+          "after": "page-12-spot-10-after.png"
+        },
+        {
+          "before": "page-12-spot-11-before.png",
+          "after": "page-12-spot-11-after.png"
+        },
+        {
+          "before": "page-12-spot-12-before.png",
+          "after": "page-12-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 14,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je gaat na of een mens echt meebeslist en wat een brief moet uitleggen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Let op: een extra controle is nog geen besluit. Bezwaar maken kan meestal pas tegen het besluit op de aanvraag."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "controles = 70 if wijk == meeste else 30"
+        },
+        {
+          "kind": "added",
+          "text": "if wijk == meeste:"
+        },
+        {
+          "kind": "added",
+          "text": "controles = 70"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "controles = 30"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Denk eerst na: waar vind je meer fouten, als je ergens vaker kijkt?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een brief die alle vier de briefvragen beantwoordt en toch oneerlijk is? Geef een voorbeeld en leg het uit in twee zinnen."
+        },
+        {
+          "kind": "added",
+          "text": ".........................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk per situatie wat de mens kan zien en wat hij mag."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Stel steeds de vraag: kan deze mens tot een ander besluit komen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Bij d: kijk wat de medewerker van de bank in de praktijk met de score doet."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Leg de brief naast de vier briefvragen in het kader."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij b: loop de regel in het bovenste kader zin voor zin langs."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 3. Bij c: begin elke zin met het antwoord op één briefvraag."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Kijk wat de tekst zegt over wat ouders wel en niet te horen kregen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: aan wie zou een ouder een brief kunnen sturen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Bij a: tel de twee getallen in gevonden op. Welk deel is van Zuid?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij b: kijk welke wijk in ronde 1 de meeste controles krijgt."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 3. Bij e: vergelijk echt met de getallen die in gevonden terechtkomen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij a: wat moet er gebeuren voordat je een fout kunt vinden?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: schrijf per eis op wat de gemeente moet doen en voor wie."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Zoek in het register op een woord als controle of aanvraag."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij d: kijk nog eens naar de brief aan Yara en naar de regel van Dorpsveld."
+        }
+      ],
+      "path": "/les/Q2.3/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Dezelfde gegevens kun je op verschillende manieren doortrekken. De punten zijn het aantal van de 1000 scholen in de regio dat een leerhulp-app gebruikt, van 2021 tot en met 2026. Klik op Start en daarna op Volgende: er komen drie lijnen bij die na 2026 heel anders doorlopen."
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel scholen gebruiken de app in 2036? De punten tonen 2021 tot en met 2026, van 1000 scholen. Klik op Start en daarna op Volgende."
+        }
+      ],
+      "path": "/visualisaties/Q1.5/groeilijnen-voorspellen/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Dezelfde gegevens kun je op verschillende manieren doortrekken. De punten zijn het aantal van de 1000 scholen in de regio dat een leerhulp-app gebruikt, van 2021 tot en met 2026. Klik op Start en daarna op Volgende: er komen drie lijnen bij die na 2026 heel anders doorlopen."
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel scholen gebruiken de app in 2036? De punten tonen 2021 tot en met 2026, van 1000 scholen. Klik op Start en daarna op Volgende."
+        }
+      ],
+      "path": "/visualisaties/Q1.5/groeilijnen-voorspellen/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een verhaal over de toekomst gebeurt alleen als alle schakels gebeuren. Hier heeft elke schakel 80% kans, als de vorige gebeurd is. Klik op Start en daarna op Volgende: er komt steeds een schakel bij, en onder de keten zie je de kans op het hele verhaal."
+        },
+        {
+          "kind": "added",
+          "text": "Hoe waarschijnlijk is een verhaal met vijf schakels? Elke schakel heeft 80% kans, als de vorige gebeurd is. Klik op Start en daarna op Volgende."
+        }
+      ],
+      "path": "/visualisaties/Q1.5/kans-op-een-keten/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een verhaal over de toekomst gebeurt alleen als alle schakels gebeuren. Hier heeft elke schakel 80% kans, als de vorige gebeurd is. Klik op Start en daarna op Volgende: er komt steeds een schakel bij, en onder de keten zie je de kans op het hele verhaal."
+        },
+        {
+          "kind": "added",
+          "text": "Hoe waarschijnlijk is een verhaal met vijf schakels? Elke schakel heeft 80% kans, als de vorige gebeurd is. Klik op Start en daarna op Volgende."
+        }
+      ],
+      "path": "/visualisaties/Q1.5/kans-op-een-keten/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Drie besluitlijnen: steeds rekent een systeem een score uit en volgt een besluit, soms met een mens ertussen. Beslis bij elke lijn of het besluit uitsluitend geautomatiseerd is. Klik daarna op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer beslist een mens echt mee? Je ziet drie lijnen van aanvraag tot besluit. Voorspel per lijn ja of nee en klik dan op Start."
+        }
+      ],
+      "path": "/visualisaties/Q2.3/uitsluitend-geautomatiseerd-besluit/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Drie besluitlijnen: steeds rekent een systeem een score uit en volgt een besluit, soms met een mens ertussen. Beslis bij elke lijn of het besluit uitsluitend geautomatiseerd is. Klik daarna op Volgende."
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer beslist een mens echt mee? Je ziet drie lijnen van aanvraag tot besluit. Voorspel per lijn ja of nee en klik dan op Start."
+        }
+      ],
+      "path": "/visualisaties/Q2.3/uitsluitend-geautomatiseerd-besluit/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Gemeente Dorpsveld laat een systeem kiezen welke aanvragen voor kamerhuursubsidie extra gecontroleerd worden. Vul een aanvraag in en klik op Beoordeel deze aanvraag. Als Burger zie je alleen de uitkomst, als Onderzoeker ook de score; met Toon de regel zie je hoe de score berekend wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Wat telt mee als het systeem jou uitkiest? Vul een aanvraag in en klik op Beoordeel deze aanvraag. Als Onderzoeker zie je ook de score."
+        }
+      ],
+      "path": "/visualisaties/Q2.3/verborgen-beslisregel/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Gemeente Dorpsveld laat een systeem kiezen welke aanvragen voor kamerhuursubsidie extra gecontroleerd worden. Vul een aanvraag in en klik op Beoordeel deze aanvraag. Als Burger zie je alleen de uitkomst, als Onderzoeker ook de score; met Toon de regel zie je hoe de score berekend wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Wat telt mee als het systeem jou uitkiest? Vul een aanvraag in en klik op Beoordeel deze aanvraag. Als Onderzoeker zie je ook de score."
+        }
+      ],
+      "path": "/visualisaties/Q2.3/verborgen-beslisregel/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
