@@ -67,7 +67,7 @@ Brug: "De bal viel elke keer hetzelfde. Maar een fietser bij een stoplicht? Vand
 | 2 | 13 | Herhaal het model en neem het gemiddelde | Spreiding, kansverdelingen |
 | 3 | 15 | `random.seed` maakt toeval herhaalbaar | Hoe de formule achter `random` werkt |
 
-**Slides 4 tot 7, 10 minuten.** Zeg tot slide 7 niets over gemiddelden of kansen.
+**Slides 4 tot 7, 10 minuten.** Zeg tot slide 7 niets over kansen.
 
 1. Sam fietst langs 5 stoplichten. Iedereen schrijft eerst een voorspelling op: hoeveel minuten wacht Sam?
 2. Iedereen rijdt één rit: vijf keer gooien, een 1 of een 2 is rood. Zonder dobbelsteen gebruikt de leerling de rij cijfers op het werkblad.
@@ -98,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 11 | Welke regel geeft 40% kans? | D (`random.random() < 0.4`) | 1 | Teken de balk van slide 9: welk stuk is dat? |
 | 2 | 12 | Schrijf de regel voor 7 van de 10 keer | `random.random() < 0.7` | 1 | Doe werkblad opdracht 1d samen |
 | 3 | 13 | Een weermodel met toeval draait één keer en geeft 12 mm regen. Is 12 mm het gemiddelde, ja of nee? | Nee | 2 | Zeg opnieuw: één run is toeval, een gemiddelde maak je uit veel runs |
-| 4 | 14 | 9 lichten, kans 1/3: welk gemiddelde verwacht je? | A (ongeveer 3) | 2 | Terug naar slide 10: een derde van de lichten is rood |
+| 4 | 14 | 10 lichten, kans 0,4: welk gemiddelde verwacht je? | A (4) | 2 | Balk van slide 9: bij 0,4 zijn 4 van de 10 lichten rood |
 | 5 | 16 | Zelfde seed, andere `KANS_ROOD`. Wat blijft gelijk? | C (de getallen van `random`) | 3 | Terug naar slide 15 |
 
 Wat een fout antwoord betekent:
@@ -106,7 +106,7 @@ Wat een fout antwoord betekent:
 - Moment 1, A (`< 40`): de kans in procenten; `random.random()` is nooit groter dan 1, dus dit is altijd waar. B (`> 0.4`): omgedraaid, 60% kans. C (`== 0.4`): een getal is bijna nooit precies 0,4.
 - Moment 2, `> 0.7`: omgedraaid, 30% kans. `70`: dezelfde fout als A.
 - Moment 3, ja: de leerling ziet één enkele simulatie-uitkomst aan voor het gemiddelde.
-- Moment 4, B (1,7): neemt de uitkomst van vijf lichten over. C (9): elk licht rood. D (precies 4): verwacht bij toeval een precies getal.
+- Moment 4, B (1,7): neemt de uitkomst van het oude model over. C (10): elk licht rood. D (0,4): geeft alleen de kans.
 - Moment 5, A: denkt dat toeval altijd verandert. B of D: denkt dat de seed de uitkomst vastlegt, niet alleen de getallen.
 
 **Samen oefenen vóór het zelfstandig werken (werkblad opdracht 1a).** Doe licht 1 en 2 van opdracht 1a samen op het wisbordje voordat de klas zelf verdergaat. Geef hulp als vraag: "Wat is de grens voor rood?", "Is 0,52 kleiner dan 0,3?". Daarna maken de leerlingen licht 3 en 4 en de rest van opdracht 1 alleen af.
@@ -159,7 +159,7 @@ Na de les: vraag 1: `< 0.2` … %, `> 0.2` … %, anders … %. Vraag 2: nee …
 
 | Misconceptie | Herkennen | Voorkomen | Herstellen | Bron |
 | --- | --- | --- | --- | --- |
-| Een simulatie met toeval voorspelt één uitkomst (de volgende rit) | Moment 3, ja; "Het model zegt 4 minuten" (exit-ticket, vraag 2) | Eerst één rit, dan de hele klas (slide 5) | Slide 6: de eerste rit ligt ver van het gemiddelde | [Konold (1989)](https://doi.org/10.1207/s1532690xci0601_3), samenvatting, blz. 61 |
+| Een simulatie met toeval voorspelt één uitkomst (de volgende rit) | Moment 3, ja; "Het model zegt 4 minuten" (exit-ticket, vraag 2) | Eerst één rit, dan de hele klas (slide 5) | Slide 6: bij 1 rit is het gemiddelde 1,0, bij 1000 ritten 1,69 | [Konold (1989)](https://doi.org/10.1207/s1532690xci0601_3), samenvatting, blz. 61 |
 | Als je de volgende uitkomst niet kunt voorspellen, valt er niets te zeggen | "Dat weet je niet" bij controle 4 | Eerst voorspellen, dan de balken rustig zien worden | Slide 6 en controle 4 | [Konold (1989)](https://doi.org/10.1207/s1532690xci0601_3), blz. 62 |
 
 ## Materiaal

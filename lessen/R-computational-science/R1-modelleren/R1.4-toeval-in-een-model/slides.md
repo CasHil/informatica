@@ -235,16 +235,16 @@ Dat doe ik nog niet: hoe zeker het gemiddelde is (spreiding).
 clicks: 1
 ---
 
-# Nu 9 lichten. Welk gemiddelde verwacht je?
+# Tien lichten, kans op rood 0,4. Gemiddeld aantal minuten?
 
-De kans op rood is 1/3. De computer rijdt 1000 ritten.
+De computer rijdt 1000 ritten.
 
-<Keuze :opties="['Ongeveer 3', 'Ongeveer 1,7', '9', 'Precies 4']" :goed="0" />
+<Keuze :opties="['4', '1,7', '10', '0,4']" :goed="0" />
 
 <!--
 CONTROLE 4 (0:30 tot 0:31). Doel 2. Alle wisbordjes gaan tegelijk omhoog.
-Goed: A. 9 lichten maal een derde is ongeveer 3. Wie B kiest, neemt de uitkomst van vijf lichten over. Wie C kiest, denkt dat elk licht rood is. Wie D kiest, verwacht bij toeval een precies getal.
-Heeft minder dan 80% het goed, dan ga ik terug naar de balk op slide 10: een derde van de lichten is rood.
+Goed: A. 10 lichten maal 0,4 is 4. Wie B kiest, neemt de uitkomst van het oude model over. Wie C kiest, denkt dat elk licht rood is. Wie D kiest, geeft alleen de kans.
+Heeft minder dan 80% het goed, dan ga ik terug naar de balk op slide 9: het rode stuk zegt welk deel van de lichten rood is. Bij 0,4 is dat 4 van de 10.
 -->
 
 ---
@@ -256,15 +256,15 @@ clicks: 4
 Elke rij: de wachttijden van vier ritten, in minuten.
 
 <Voorspel :rijen="[
-  { code: 'start 1, zonder seed', uit: '0 1 3 1' },
-  { code: 'start 2, zonder seed', uit: '2 1 2 2' },
-  { code: 'start 1, seed(7)', uit: '3 2 3 1' },
-  { code: 'start 2, seed(7)', uit: '3 2 3 1' },
+  { code: 'keer 1, zonder seed', uit: '0 1 3 1' },
+  { code: 'keer 2, zonder seed', uit: '2 1 2 2' },
+  { code: 'keer 1, seed(7)', uit: '3 2 3 1' },
+  { code: 'keer 2, seed(7)', uit: '3 2 3 1' },
 ]" :breed="360" />
 
 <!--
 UITLEG stap 3 (0:31 tot 0:34). Eén nieuw idee: random.seed. De getallen zijn voorbeelden van vier ritten; op elke computer komen zonder seed andere uit.
-Per rij zeg ik: "Voorspel de tweede start." Bij klik 1 en 2 zie je zonder seed twee verschillende reeksen. Bij klik 3 en 4 zie je met random.seed(7) boven in het programma twee keer dezelfde reeks.
+Per rij zeg ik: "Voorspel de tweede keer." Bij klik 1 en 2 zie je zonder seed twee verschillende reeksen. Bij klik 3 en 4 zie je met random.seed(7) boven in het programma twee keer dezelfde reeks.
 "De computer maakt zijn getallen met een formule. Het startgetal heet seed. Dezelfde seed, dezelfde getallen: het lijkt toeval, maar je kunt het herhalen." Wanneer gebruik je het? Bij testen, bij het zoeken naar fouten en om een resultaat aan een ander te laten zien.
 Dat doe ik nog niet: hoe de formule werkt.
 -->

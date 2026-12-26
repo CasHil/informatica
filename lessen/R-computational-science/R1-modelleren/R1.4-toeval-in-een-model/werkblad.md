@@ -39,6 +39,8 @@ Een fietser komt langs 4 stoplichten. Elk licht is rood met kans 0,3. Een licht 
 
 Typ dit programma over (bijvoorbeeld in Thonny) en draai het. De getallen in hoofdletters bovenaan zijn instellingen die je mag veranderen.
 
+De computer maakt toevalsgetallen met een formule. Het getal waarmee die formule begint, heet de **seed**.
+
 ```python
 import random
 
@@ -121,7 +123,7 @@ Seed 3: ........ Seed 4: ........ Seed 5: ........
 
 ..................................................................
 
-**d.** Wanneer kies je voor rekenen, en wanneer voor simuleren?
+**d.** Bij b kon je de kans uitrekenen. Wanneer lukt dat niet meer, en kies je voor simuleren? Denk aan een model waarin veel dingen elkaar beïnvloeden.
 
 ..................................................................
 
