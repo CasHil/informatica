@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema O Usability, subdomein O3 Ontwerp.
 layout: cover
 ---
 
-# Ontwerp het voordat je bouwt
+# Schetsen en prototypes maken
 
-Schetsen en prototypes
+Ontwerp het voordat je bouwt
 
 <!--
 Les O3.1. Vorige les: O2.3 Van testresultaten naar verbeterpunten. Volgende les: O3.2 Practicum: een interface ontwerpen, testen en verbeteren.
@@ -22,8 +22,6 @@ clicks: 1
 ---
 
 # Wat zijn de drie delen van een verbeterpunt?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['Titel, kleur, prijs', 'Wie, wanneer, waar', 'Probleem met bewijs, verandering, controle', 'Idee, code, test']" :goed="2" />
 
@@ -55,7 +53,7 @@ Dan de overgang: "Eerst vandaag: hoe laat je zien hoe het eruitziet, voordat je 
 
 # Teken hoe je een lening verlengt
 
-Eén telefoonscherm, op papier. Een klasgenoot moet het kunnen doen.
+Eén telefoonscherm, op papier. Een klasgenoot moet het kunnen doen. Opdracht 1a.
 
 <Timer :minuten="3" />
 
@@ -69,7 +67,7 @@ Na twee minuten kondig ik kort aan dat ze gaan ruilen.
 
 # Ruil. Je buur tikt, jij zwijgt
 
-Hij zegt hardop wat hij verwacht. Jij schrijft het op.
+Je buur zegt hardop wat hij verwacht. Jij schrijft het op bij 1b.
 
 <Timer :minuten="2" />
 
@@ -83,7 +81,7 @@ Dit lijkt op de test uit O2.1 (hardop denken). Ik vraag: "Wat zeg je als de buur
 
 # Teken het scherm erna
 
-Zijn tik maakt iets gebeuren. Teken dat scherm. Je buur tikt opnieuw.
+Teken wat je buur na zijn tik ziet. Je buur tikt opnieuw. Opdracht 1c.
 
 <Timer :minuten="3" />
 
@@ -99,7 +97,7 @@ layout: statement
 
 # Wat zag je nu dat je eerst miste?
 
-Tel de problemen van ronde 2 en ronde 3.
+Tel de problemen bij 1b en bij 1c. Schrijf twee getallen op.
 
 <!--
 ONTDEKKEN, de naam (0:12 tot 0:13). Vingerstem: wie vond in ronde 3 meer problemen dan in ronde 2? Wat voor problemen waren het? (De buur wist niet wat er na Verleng kwam. Er was geen scherm voor "al verlengd". Hij tikte naast de knop en er gebeurde niets.)
@@ -116,9 +114,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Maken: schermen met tik en pijl tekenen
-- Kiezen: schets of prototype, zo goedkoop mogelijk
-- Aanwijzen: de toestand die ontbreekt
+- Schermen tekenen met een tik en een pijl
+- De goedkoopste schets of prototype kiezen
+- Aanwijzen welke toestand ontbreekt
 
 </Stagger>
 
@@ -132,7 +130,7 @@ Doel 1 wordt gecontroleerd op slide 10 en 16, doel 2 op slide 12, doel 3 op slid
 clicks: 3
 ---
 
-# Een prototype is een schets waar je mee kunt tikken
+# Verlengen, scherm voor scherm
 
 <Schermen modus="pad" />
 
@@ -221,14 +219,14 @@ Sluit af met een nieuw geval: "Je betaalt een schoolreisje in een app. Welke toe
 clicks: 1
 ---
 
-# Je tekent Reserveer, Bevestig en Gelukt. Wat ontbreekt?
+# Je tekent Inloggen, Wachten en Welkom. Wat ontbreekt?
 
-<Keuze :opties="['De toestand Mislukt, de oplader is al weg', 'Nog een scherm Gelukt', 'Het beginscherm', 'Een schermbeveiliging']" :goed="0" />
+<Keuze :opties="['De toestand Mislukt, het wachtwoord klopt niet', 'Nog een scherm Welkom', 'Het beginscherm', 'Een schermbeveiliging']" :goed="0" />
 
 <!--
 CONTROLE 3 (0:25 tot 0:26). Doel 3. Wisbordjes, tegelijk omhoog.
 Goed is A. Wie B kiest, tekent meer van hetzelfde. Wie C kiest, mist niets: het beginscherm is er al. Wie D bedenkt iets dat niet bij de taak hoort.
-Valt het tegen, dan laat ik slide 13 klik 3 nog een keer zien en vraag ik: "Wat gebeurt er als iemand anders net sneller was?"
+Valt het tegen, dan laat ik slide 13 klik 3 nog een keer zien en vraag ik: "Wat gebeurt er als je wachtwoord niet klopt?"
 -->
 
 ---
@@ -276,7 +274,7 @@ Daarna begeleide inoefening. De klas gaat pas zelf aan de slag als minstens 80% 
 
 # Maak het prototype van Reserveren
 
-Taak: een oplader voor morgen reserveren. Werkblad opdracht 2.
+Taak: een oplader voor morgen reserveren. Opdracht 2: eerst samen, dan alleen.
 
 <Timer :minuten="5" />
 
@@ -293,16 +291,17 @@ Heeft minder dan 80% het goed, dan tekenen we scherm 4 samen en pas daarna werkt
 
 # Aan het werk, op jouw route
 
-- Havo: opdracht 3. Vwo: ook 4
-- De eerste twee minuten werk je zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 6. Ik kijk mee
+- Havo: opdracht 3. Thuis 4, 5.
+- Vwo: opdracht 3, 4. Thuis 5, 6.
+- Eerst twee minuten alleen. Dan buur, docent.
+- Vast? Lees een hint. Klaar? 7.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 5 goed ging. Anders doen we eerst scherm 4 samen en kort ik de tijd in tot 7 minuten.
-Ik zeg de zes punten: wat (de route), hoe (alleen, 3d met je buur, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat huiswerk heet, doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, 3d met je buur, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat huiswerk is, doe je thuis) en klaar (opdracht 7).
+Achteraan op het werkblad staan hints per opdracht.
 Opdracht 3: een papieren prototype voor "Zeg een reservering af" met minstens vier schermen, dus ook de bevestiging en ongedaan maken (dat was probleem E in O2.3).
 Havo: 3a tot en met 3c (5 minuten), 3d testen met de buur (3 minuten), 2 minuten overgang.
 Vwo: 3a tot en met 3c (4 minuten), 3d (3 minuten), 4: je schrijft bij twee ontwerpkeuzes op welk model uit de tabel (O1) erbij past, en wat je verwacht (3 minuten).
@@ -315,7 +314,7 @@ Ik loop eerst langs de leerlingen die bij controle 3 of 4 twijfelden. Wie bij co
 # Exit-ticket
 
 1. Wat kan alleen een prototype?
-2. Welke trede: vinden mensen de knop Verleng?
+2. Vinden mensen de knop Verleng? Welke trede, en waarom?
 3. Tosti bestellen: kies, betaal, bezig, klaar. Welke toestand ontbreekt?
 4. Wat snap je nog niet?
 

@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je probeert een ontwerp voor een app uit, voordat iemand het bouwt.
+
 Je tekent met potlood of stift in de kaders, of op losse velletjes papier.
 
 ## Opdracht 1: teken, ruil, tik
@@ -42,15 +44,15 @@ In de app Leenbox van de mediatheek verleng je een lening met een knop met een k
 | | |
 | | |
 
-**d.** Welk probleem zag je bij c, dat je bij b nog niet zag?
+**d.** Schrijf op welk probleem je bij c zag, en bij b nog niet.
 
 ...............................................................................................
 
 ## Opdracht 2: teken het prototype van Reserveren
 
-Taak: een oplader voor morgen reserveren. Scherm 1 tot en met 3 teken je samen met je docent, scherm 4 alleen.
+Taak: een oplader voor morgen reserveren. Scherm 1 tot en met 3 teken je samen met je docent, de rest alleen.
 
-**a.** Teken de vier schermen. Zet een dikke rand om de knop waarop de tester tikt, en schrijf eronder naar welk scherm die tik gaat.
+**a.** Teken elk scherm dat je prototype nodig heeft. Je hoeft niet alle kaders te gebruiken. Zet een dikke rand om de knop waarop de tester tikt, en schrijf eronder naar welk scherm die tik gaat.
 
 Scherm 1
 
@@ -132,7 +134,27 @@ Scherm 4
 
 Tik op ........................ en ga naar scherm ........
 
-**b.** Hoeveel schermen heeft dit prototype minstens nodig? ........
+Scherm 5
+
+```
++--------------------------+
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
+|                          |
++--------------------------+
+```
+
+Tik op ........................ en ga naar scherm ........
+
+**b.** Schrijf op hoeveel schermen dit prototype minstens nodig heeft. ........
 
 ## Opdracht 3: maak een prototype voor afzeggen
 
@@ -150,7 +172,7 @@ In Leenbox zeg je een reservering af zonder dat de app iets vraagt. Tik je per o
 | 4 | | | | |
 | 5 | | | | |
 
-**c.** Welke toestanden heb je getekend? Kies uit normaal, bezig, gelukt en mislukt.
+**c.** Schrijf op welke toestanden je hebt getekend. Kies uit normaal, bezig, gelukt en mislukt.
 
 ...............................................................................................
 
@@ -208,3 +230,29 @@ Een zoekveld in Leenbox kan in meer toestanden staan dan alleen leeg en gevuld.
 | 5. | |
 
 **b.** Teken twee van die toestanden.
+
+## Opdracht 7: een knop die niet kan mislukken (extra)
+
+**a.** Zoek in een app die je kent een knop waarvoor je nooit een scherm Mislukt nodig hebt. Schrijf op waarom.
+
+...............................................................................................
+
+**b.** Stel dat de telefoon kapot kan gaan of het bereik wegvalt. Schrijf op of je antwoord bij a nog klopt.
+
+...............................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Teken wat iemand ziet voordat hij iets tikt. Waar staat zijn lening?
+- **Opdracht 2, hint 1.** Loop de taak van begin tot eind na. Wat ziet de tester na elke tik?
+- **Opdracht 2, hint 2.** Bedenk wat er mis kan gaan nadat de tester op Bevestig tikt.
+- **Opdracht 3, hint 1.** Begin met het scherm waarop je je reserveringen ziet.
+- **Opdracht 3, hint 2.** Stel dat je per ongeluk tikt. Welk scherm houdt je dan tegen, en welk scherm helpt je terug?
+- **Opdracht 3, hint 3.** Teken bij elke knop op elk scherm een pijl. Mist er ergens een scherm?
+- **Opdracht 4, hint 1.** Kies een knop uit je prototype. Waarom is hij zo groot, en waarom staat hij daar?
+- **Opdracht 5, hint 1.** Vraag bij elke regel: wat moet de tester kunnen doen om dit te weten te komen?
+- **Opdracht 6, hint 1.** Typ zelf iets in een zoekveld. Kijk wat er verandert, van leeg tot klaar.
+- **Opdracht 7, hint 1.** Denk aan knoppen die niets naar een andere computer sturen.
+

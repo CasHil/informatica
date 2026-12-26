@@ -75,6 +75,12 @@ Niet goed: een model noemen zonder verwachting ("Fitts") of een keuze zonder mod
 
 **b.** (T2) Twee tekeningen die passen bij de toestanden van a.
 
+## Opdracht 7
+
+**a.** (I) Voorbeelden: de knop die de rekenmachine leegmaakt, of een knop die een menu openklapt. Alles gebeurt op de telefoon zelf, en er is niets dat kan weigeren. Goed als de reden zegt waarom er niets mis kan gaan.
+
+**b.** (I) Bij een knop die niets verstuurt, verandert wegvallend bereik niets. Is de telefoon kapot, dan ziet de gebruiker ook geen scherm Mislukt, dus dat hoef je niet te tekenen. Een sterk antwoord ziet dat een knop die iets verstuurt wel Mislukt nodig heeft.
+
 ## Exit-ticket
 
 Bij elke vraag staan het doel en de veelgemaakte foute antwoorden.
@@ -91,6 +97,6 @@ Bij elke vraag staan het doel en de veelgemaakte foute antwoorden.
 | Voorkennis | De drie delen van een verbeterpunt | C (probleem met bewijs, verandering, controle) |
 | 1 | Wat kan een prototype wat een schets niet kan | B (laten zien wat er na een tik gebeurt) |
 | 2 | Tijd van een taak meten | D (klikbaar op een scherm) |
-| 3 | Reserveer, Bevestig, Gelukt: wat mist | A (de toestand Mislukt) |
+| 3 | Inloggen, Wachten, Welkom: wat mist | A (de toestand Mislukt) |
 | 4 | Tik op iets zonder scherm | C (niets laten gebeuren, opschrijven) |
 | 5 | Hoeveel schermen minstens (opdracht 2b) | 4 |

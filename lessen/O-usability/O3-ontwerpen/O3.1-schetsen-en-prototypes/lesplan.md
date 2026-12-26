@@ -118,7 +118,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10 | Wat kan een prototype wat een schets niet kan? | B (laten zien wat er na een tik gebeurt) | 1 | Slide 9, klik 1 opnieuw |
 | 2 | 12 | Je wilt de tijd van een taak meten. Welk prototype? | D (klikbaar op een scherm) | 2 | Slide 11, trede 3 en de vraag erbij |
-| 3 | 14 | Reserveer, Bevestig, Gelukt: wat mist? | A (de toestand Mislukt) | 3 | Slide 13, klik 3: "Wat als iemand je voor was?" |
+| 3 | 14 | Inloggen, Wachten, Welkom: wat mist? | A (de toestand Mislukt) | 3 | Slide 13, klik 3: "Wat als het wachtwoord niet klopt?" |
 | 4 | 16 | De tester tikt op iets zonder scherm. Wat doe je? | C (niets laten gebeuren, opschrijven) | 1 | Herhaal de regels van slide 15 met een voorbeeld |
 | 4b | 16 | Is een klikbaar prototype in HTML ook een papieren prototype? (wisbord ja/nee) | Nee: bij een papieren prototype speel jij de computer | 1 | Laat de kaartjes van slide 15 nog eens zien: wie legt het scherm neer? |
 | 5 | 17 | Hoeveel schermen heeft het prototype minstens? (opdracht 2b) | 4 | 1 en 3 | Teken scherm 4 samen |
@@ -150,7 +150,10 @@ Wat een fout antwoord betekent:
 | 3 | Een prototype voor afzeggen, en testen met de buur (3d) | in de les | in de les |
 | 4 | Twee keuzes onderbouwen met een model | huiswerk | in de les |
 | 5 | Kies het prototype bij vier vragen | huiswerk | huiswerk |
-| 6 | Toestanden van een zoekveld | extra | huiswerk |
+| 6 | Toestanden van een zoekveld | niet | huiswerk |
+| 7 | Een knop die niet kan mislukken (extra) | klaar? | klaar? |
+
+Huiswerk: havo opdracht 4 en 5, vwo 5 en 6, elk ongeveer 14 minuten. Achteraan op het werkblad staan hints.
 
 Wie bij moment 5 fout had, tekent eerst met jou scherm 4. Vraag tijdens het rondlopen: "Waar gaat deze knop heen?" en bij 3d: "Wat schreef je op, en is dat een waarneming?"
 
@@ -171,7 +174,7 @@ Vooruitblik: "Volgende les werken jullie in tweetallen aan een eigen ontwerp: sc
 
 - **Havo:** een papieren prototype met minstens vier schermen, de tabel en één test met de buur (opdracht 3). Opdracht 4 is huiswerk.
 - **Vwo:** hetzelfde in iets minder tijd, en opdracht 4 in de les: twee keuzes met een model en een verwachting. Dat bereidt de onderbouwing van O3.3 voor.
-- **Sneller klaar:** opdracht 6.
+- **Sneller klaar:** opdracht 7.
 - **Meer steun nodig:** teken scherm 1 van opdracht 3 samen en vul die rij van de tabel in (titel "Mijn reserveringen", knop "Zeg af" naar scherm 2). Vraag per scherm: "Waar tikt de tester? Waar gaat hij heen?"
 
 ## Misconcepties
@@ -189,6 +192,7 @@ Vooruitblik: "Volgende les werken jullie in tweetallen aan een eigen ontwerp: sc
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- Print opdracht 1 los en deel die uit bij slide 4. De rest deel je uit bij slide 17: daarop staan de schermen en toestanden.
 - Per leerling twee vellen papier (half A4 of A5) en een stift. Wisbordjes, briefjes voor het exit-ticket. Geen computers.
 - Voor jouw demo op slide 15: vier kaartjes (A6), zelf getekend: de drie schermen van slide 9 en "Verlengen kan niet".
 - Er zijn geen echte merken of personen gebruikt.
