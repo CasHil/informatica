@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema L Netwerken, subdomein L3 Distributie.
 layout: cover
 ---
 
-# Wie doet wat?
+# Client-server, peer-to-peer en de cloud
 
-Client-server, peer-to-peer en de cloud
+Wie doet wat?
 
 <!--
 Les L3.1. Vorige les in het thema: L2.2 (DNS). Volgende les: L4.1 (afluisteren, vervalsen en platleggen).
@@ -40,10 +40,10 @@ Heeft minder dan 80% het goed, dan besteed ik één minuut aan verzoek en antwoo
 
 # Wie bewaart wat, en wie doet wat?
 
-- Vandaag: client-server en peer-to-peer
-- Vandaag: de cloud en de zwakke schakel
+- Vandaag: wie bewaart de gegevens?
+- Vandaag: wat als een computer uitvalt?
 - Vwo daarna: het eens worden zonder baas
-- Dan: wat kan een aanvaller hiermee?
+- Dan: hoe valt iemand dit aan?
 
 <!--
 OVERZICHT (0:02 tot 0:03). Dit is de eerste les van de unit Architecturen. Ik laat in twintig seconden zien hoe de unit samenhangt: hoe werk en gegevens over computers verdeeld zijn, en wat er uitvalt als één computer uitvalt. Vandaag de vormen; vwo-leerlingen volgen daarna L3.2; in L4.1 kijken we wat een aanvaller met zo'n indeling kan.
@@ -56,7 +56,7 @@ layout: statement
 
 # Zes computers, vier foto's
 
-Iedereen wil alle foto's hebben. Hoe zet je ze neer?
+Elke computer wil alle vier de foto's. Waar bewaar je ze? Teken het met je buur.
 
 <!--
 ONTDEKKEN (0:03 tot 0:06). Ik teken op het bord zes blokjes en schrijf A, B, C, D erbij.
@@ -99,9 +99,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Bepalen: client-server of peer-to-peer
-- Voorspellen: wat uitvalt, welke schakel zwak is
-- Uitleggen: de cloud, voordeel en nadeel
+- Zeggen of iets client-server of peer-to-peer is
+- Uitval voorspellen en de zwakke schakel aanwijzen
+- De cloud uitleggen, met voordeel en nadeel
 
 </Stagger>
 
@@ -167,7 +167,7 @@ Heeft minder dan 80% het goed, dan doe ik slide 5, ronde 1, nog een keer en laat
 
 ---
 
-# Bij peer-to-peer is iedereen client én server
+# Peer-to-peer: ieder is client én server
 
 <FotoNet modus="gelijk" />
 
@@ -307,16 +307,18 @@ Heeft minder dan 80% het goed, dan doen we opdracht 1e en 1f samen. De zelfstand
 
 # Werk nu zelf verder op het werkblad
 
-- Iedereen: opdracht 2 en 3a
+- Iedereen: doe 2 en 3a
 - Eerst twee minuten alleen, zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Opdracht 4, of 6 met computer
+- Vast? Eerst een hint, dan je buur
+- Klaar? 4, of 6 met computer
+
+Thuis havo: 4a-c. Thuis vwo: 3b en 4a-d.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Begin pas als controle 4 en 5 goed gingen. Anders doe ik eerst opdracht 1e samen met de klas.
-Ik zeg de zes punten: wat (opdracht 2 en 3a, beide routes), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, of 6 met computer).
+Ik zeg de zes punten: wat (opdracht 2 en 3a, beide routes), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint achteraan op het blad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 4, of 6 met computer).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 1e. Daarna loop ik rond en vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Huiswerk: havo opdracht 4a tot en met 4c (ongeveer 8 minuten); vwo opdracht 3b en 4a tot en met 4d (ongeveer 17 minuten). Opdracht 5 en 6 zijn extra; 6 heeft een computer nodig.
 -->
@@ -325,9 +327,9 @@ Huiswerk: havo opdracht 4a tot en met 4c (ongeveer 8 minuten); vwo opdracht 3b e
 
 # Wat neem je mee uit deze les?
 
-1. Cloud: één voordeel en één nadeel
-2. Elke foto op twee computers, één valt uit. Kan iedereen nog bij alle foto's?
-3. Schoolmail: client-server of peer-to-peer?
+1. Noem één voordeel en één nadeel van de cloud.
+2. Elke foto staat op twee computers. Eén valt uit. Kan iedereen nog alles krijgen?
+3. Is de schoolmail client-server of peer-to-peer?
 4. Wat snap je nog niet?
 
 <!--

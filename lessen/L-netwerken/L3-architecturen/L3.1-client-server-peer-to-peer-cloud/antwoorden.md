@@ -121,6 +121,8 @@ comp3 comp6 ['C']
 
 **f.** (T2) `['A', 'B', 'C', 'D']`: als de server uitvalt, verdwijnt alles.
 
+**g.** (I) Met drie kopieën mogen er altijd twee computers uitvallen: er blijft van elke foto minstens één kopie over. Met twee kopieën kan dat niet bij elk paar. Zet je precies de twee computers met foto A uit, dan is A weg.
+
 ## Exit-ticket
 
 1. (R, doel 3) Een voordeel is bijvoorbeeld extra servers bij drukte of geen eigen servers beheren; een nadeel is dat je gegevens bij een ander staan of dat je afhankelijk bent van de aanbieder. Veelgemaakte fouten: "de cloud is gratis", "de cloud is een netwerk zonder servers" of een nadeel zonder reden ("het is ver weg").
