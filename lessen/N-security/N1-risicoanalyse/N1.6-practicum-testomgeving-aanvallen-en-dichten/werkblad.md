@@ -258,7 +258,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 3.** Bij d: wat weet je nu na het draaien wat je niet hoorde te weten?
 - **Opdracht 4, hint 1.** Bij a: zoek alle regels met `return` die een melding geven.
 - **Opdracht 4, hint 2.** Bij b: moet de blokkade voor of na de controle van de pin komen?
-- **Opdracht 4, hint 3.** Bij d: wie kan er nog meer foute pins intypen voor Sam?
+- **Opdracht 4, hint 3.** Bij d: wat heeft iemand nodig om de teller van Sam te laten oplopen?
 - **Opdracht 5, hint 1.** Zoek in opdracht 3 de getallen en namen op. Dat is je meting.
 - **Opdracht 6, hint 1.** Bij a: welke twee dingen bewaar je per naam?
 - **Opdracht 6, hint 2.** Bij c: hoe lang heeft iemand nodig voor alle pins?
