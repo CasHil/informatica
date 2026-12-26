@@ -12,7 +12,7 @@ Wat is 2+3*4? Bijna iedereen zegt 14, maar nergens in die vijf tekens staat dat 
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | B4.1 Wat is een grammatica? |
 | **Volgende les** | B4.3 Een grammatica opschrijven: syntaxdiagram en BNF |
-| **Voorkennis** | grammatica, regel, terminal, nonterminal, startsymbool, een woord maken met regels (B4.1); wortel, knoop, kind, blad en kant van een boom (B2.3); een SyntaxError is een fout in de vorm (D2.2) |
+| **Voorkennis** | grammatica, regel, terminal, nonterminal, startsymbool, een woord maken met regels (B4.1, de eerste les over grammatica's); wortel, knoop, kind, blad en kant van een boom (B2.3, de les over bomen); een SyntaxError is een fout in de vorm (D2.2, de les over foutmeldingen) |
 
 Zeg bij slide 5 en 10 twee verschillen met de zoekboom uit B2.3: een knoop kan hier drie kinderen hebben, en links en rechts zeggen niets over groter of kleiner. De volgorde van de kinderen is de volgorde in het woord.
 
@@ -43,7 +43,7 @@ Waarom het ertoe doet: wat Python met je code doet, begint met zo'n boom. Past j
 
 Het langste stuk uitleg achter elkaar is slide 7 en 8: 6 minuten, en de klas zegt vanaf klik 5 de regel mee.
 
-> **Loopt de les uit?** Sla slide 13 (de boom van Python) over en doe slide 12 in één minuut. Kort het zelfstandig werken in tot 5 minuten; opdracht 3 en 4 worden dan huiswerk. Sla het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 13 (de boom van Python) over en doe slide 12 in één minuut. Kort het zelfstandig werken in tot 5 minuten; wat niet af is, wordt huiswerk. Sla het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -85,16 +85,7 @@ Daarna, mondeling:
 
 **Slide 8, 4 minuten.** Je leidt 2+3*4 af. Zeg bij elke stap: "Welk hoofdletterwoord staat het meest links? Welke regel past daarbij?"
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik begin bij SOM. Er zit een plus in het woord, dus SOM → TERM + SOM." |
-| 2 | "Het meest linkse hoofdletterwoord is TERM. Voor de 2 hoeft geen sterretje, dus TERM → CIJFER." |
-| 3 | "CIJFER → 2. Links staat nu een terminal; ik ga verder naar rechts." |
-| 4 | "Nu SOM. Er komt geen tweede plus, dus SOM → TERM." |
-| 5 | "Ik wil 3 * 4: TERM → CIJFER * TERM." |
-| 6 | "CIJFER → 3." |
-| 7 | "Na 3 * komt nog maar één cijfer: TERM → CIJFER." |
-| 8 | "CIJFER → 4. Alleen terminals: 2 + 3 * 4 is een woord, in acht stappen." |
+De zinnen per klik staan in de notities.
 
 Vanaf klik 5 zegt de klas de regel voordat je klikt.
 
@@ -138,6 +129,7 @@ Op de slide staat:
 - De eerste twee minuten werk je alleen.
 - Vast? Eerst je buur, dan ik.
 - Klaar? Maak opdracht 6 of 7.
+- Thuis: wat niet af is. Vwo ook 5c.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
@@ -184,7 +176,7 @@ Noteer na de les per vraag het percentage goed. Let bij vraag 1 op overgeslagen 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
-- Wisbordjes en stiften, kladpapier voor slide 4, briefjes voor het exit-ticket.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het pas uit op slide 15: bovenaan staat wat de klas eerst zelf ontdekt.
+- Een wisbordje en stift per leerling, een vel kladpapier per tweetal (slide 4) en een briefje per leerling (exit-ticket).
 - Een computer met Python, op het scherm dat de klas ziet, voor slide 13. `ast.dump(..., indent=2)` werkt vanaf Python 3.9; de weergave kan per versie iets verschillen.
 - De Rekentaal heeft geen aftrekken of delen. Aftrekken staat alleen in opdracht 5, om dubbelzinnigheid te laten zien.

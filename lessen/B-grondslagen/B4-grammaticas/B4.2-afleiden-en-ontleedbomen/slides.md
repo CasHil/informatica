@@ -9,7 +9,7 @@ layout: cover
 
 # Afleiden en ontleedbomen
 
-Wat zegt de structuur van een woord?
+In 2+3*4 staan geen haakjes. Wat gaat eerst?
 
 <!--
 Les B4.2. Vorige les: B4.1 Een taal met regels. Volgende les: B4.3 Een grammatica opschrijven: syntaxdiagram en BNF.
@@ -112,8 +112,8 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Een woord afleiden, elke stap opgeschreven
-- Een boom tekenen: wat gaat eerst?
+- Een woord stap voor stap afleiden
+- Met een boom tonen wat eerst gaat
 - Uitleggen waarom een woord geen boom heeft
 
 </Stagger>
@@ -182,7 +182,7 @@ Ik benoem: elke stap is één regel, op één plek. De rij strings is de afleidi
 clicks: 1
 ---
 
-# CIJFER * TERM + SOM, met CIJFER → 5. Wat volgt?
+# Pas CIJFER → 5 toe op CIJFER * TERM + SOM
 
 <Keuze :opties="['5 * TERM + SOM', 'CIJFER * 5 + SOM', 'CIJFER * TERM + 5', '5 * 5 + 5']" :goed="0" />
 
@@ -243,7 +243,7 @@ CONTROLE 2b, doel 2, mondeling op een wisbordje: "De bladeren van een boom zijn 
 
 # Ontleden: van woord naar boom
 
-Lukt het niet om een boom te maken, dan is het geen woord.
+Lukt het niet om een boom te maken, dan is het geen woord van de Rekentaal.
 
 <div class="groot">
 
@@ -340,7 +340,8 @@ Minder dan 80% goed: nog één woord samen, bijvoorbeeld 6+2*3 (werkblad opdrach
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 6 of 7.
+Klaar? Maak opdracht 6 of 7.<br>
+Thuis: wat niet af is. Vwo ook 5c.
 
 </div>
 

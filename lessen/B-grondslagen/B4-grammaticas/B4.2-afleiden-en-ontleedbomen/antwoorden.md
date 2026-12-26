@@ -54,9 +54,9 @@ SOM
 
 | woord | boom: ja of nee? | waar loopt het vast? |
 | --- | --- | --- |
-| 4\*5\*6 | ja | TERM → CIJFER * TERM, twee keer |
+| 4\*5\*6 | ja | – (TERM → CIJFER * TERM, twee keer) |
 | \*4+5 | nee | Elke SOM en elke TERM begint met een CIJFER, dus niet met een sterretje |
-| 4+5+6 | ja | SOM → TERM + SOM, twee keer |
+| 4+5+6 | ja | – (SOM → TERM + SOM, twee keer) |
 | 4\*\*5 | nee | Na een sterretje moet een TERM komen, en die begint met een cijfer |
 | 45 | nee | Er is geen regel die twee cijfers achter elkaar maakt; tussen cijfers moet een teken staan |
 

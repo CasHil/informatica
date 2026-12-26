@@ -2,6 +2,8 @@
 
 Naam: ............................................  Klas: ..............
 
+**Dit leer je.** Je bouwt een som op volgens vaste regels en tekent wat bij elkaar hoort.
+
 De regels van de **Rekentaal** (startsymbool SOM):
 
 ```text
@@ -72,7 +74,7 @@ SOM
 
 ## Opdracht 3: kun je een boom maken?
 
-Probeer van elk woord een boom te maken met de regels van de Rekentaal. Lukt het niet, schrijf dan op waar het vastloopt.
+Probeer van elk woord een boom te maken met de regels van de Rekentaal. Lukt het niet, schrijf dan op waar het vastloopt. Lukt het wel, zet dan een streepje in de laatste kolom.
 
 | woord | boom: ja of nee? | waar loopt het vast? |
 | --- | --- | --- |
@@ -143,10 +145,28 @@ print(ast.dump(ast.parse("3*2+4", mode="eval"), indent=2))
 
 Welk stuk hangt het diepst? Klopt dat met je boom uit opdracht 1? ..................
 
-**b.** Wat verwacht je dat er gebeurt als je `4**5` en `*4+5` elk apart in de shell typt? Typ ze daarna en schrijf op wat er gebeurt.
+**b.** Wat verwacht je dat er gebeurt als je `4**5` en `*4+5` elk apart in de shell typt (het venster onderaan in Thonny)? Typ ze daarna en schrijf op wat er gebeurt.
 
 Verwachting: ..................  Uitkomst: ..................
 
 **c.** `4**5` hoort niet bij de Rekentaal. Wat zegt dat over de taal van Python?
 
 ..................................................................................
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Kijk in de laatste regel die is ingevuld. Welk hoofdletterwoord staat het meest links?
+- **Opdracht 1, hint 2.** In stap 4 vervang je TERM. Achter het sterretje komt nog één cijfer. Welke regel van TERM past dan?
+- **Opdracht 2, hint 1.** De bladeren zijn de regels waar niets meer onder hangt.
+- **Opdracht 2, hint 2.** Reken eerst het stuk uit dat onder één TERM met een sterretje hangt.
+- **Opdracht 3, hint 1.** Met welk teken kan een SOM beginnen? Kijk ook wat er na een sterretje mag komen.
+- **Opdracht 3, hint 2.** Begin bij SOM. Staat er een plus in het woord, gebruik dan eerst SOM → TERM + SOM.
+- **Opdracht 4, hint 1.** Kies eerst drie cijfers. Zet daarna de plus en het sterretje ertussen.
+- **Opdracht 4, hint 2.** Je eerste stap is altijd SOM → TERM + SOM, want je woord heeft een plus.
+- **Opdracht 5, hint 1.** Bij de eerste stap staat er SOM - SOM. Welke van die twee kun je nog een keer splitsen?
+- **Opdracht 5, hint 2.** Voor boom 1 splits je de linker SOM nog een keer in SOM - SOM.
+- **Opdracht 6, hint 1.** In deze grammatica begint elke SOM met een CIJFER. Wat komt er dus links in de boom?
+- **Opdracht 6, hint 2.** De eerste stap is SOM → CIJFER * SOM. Maak daarna de rechter SOM af.
+- **Opdracht 7, hint 1.** Zoek in de uitvoer het woord `Mult`. Welke BinOp staat binnen de andere?
