@@ -134,7 +134,7 @@ Een school bewaart de cijfers van alle leerlingen in een database. Tussen de cij
 | --- | --- |
 | de cijferapp | |
 | het DBMS | |
-| de bestanden met de cijfers | |
+| de opslag waar de cijfers op staan | |
 
 **c.** Ook de absentieapp wil bij dezelfde leerlinggegevens. Waarom is het handig dat beide apps het DBMS gebruiken?
 

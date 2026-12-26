@@ -122,17 +122,17 @@ Wat een fout antwoord betekent:
 
 ## Zelfstandig werken
 
-**Slide 18, 9 minuten.** Begin pas als moment 4 en 5 goed gingen. Havo: ongeveer 2, 4 en 3 minuten. Vwo: ongeveer 3, 2 en 4.
+**Slide 18, 9 minuten.** Begin pas als moment 4 en 5 goed gingen. Havo: ongeveer 2, 4 en 3 minuten. Vwo: opdracht 2 ongeveer 3 en opdracht 5 ongeveer 6.
 
-De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 2, 3 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5 (havo) of 7. Huiswerk is opdracht 4, voor vwo ook 6, samen ongeveer 15 minuten. Wie thuis geen computer heeft, doet ze op school.
+De slide zegt het al: havo maakt opdracht 1 af en daarna opdracht 2 en 3, vwo opdracht 2 en 5, waarvan d en e thuis mogen (wie een controlevraag miste: ook opdracht 3). De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 5 (havo) of 7. Huiswerk is opdracht 4, voor vwo ook de rest van 5 en opdracht 6, samen ongeveer 15 minuten. Wie thuis geen computer heeft, doet ze op school.
 
 | Opdracht | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- |
 | 1 | Welke taak is dit? | samen, 5 en 6 in de les | samen |
 | 2 | Wie heeft de processor? | in de les | in de les |
-| 3 | Een liedje door de lagen | in de les | in de les |
+| 3 | Een liedje door de lagen | in de les | overslaan |
 | 4 | Kijk in Taakbeheer | huiswerk | huiswerk |
-| 5 | Hoe lang duurt een beurt? | extra | in de les |
+| 5 | Hoe lang duurt een beurt? | extra | in de les, d en e mogen thuis |
 | 6 | Jouw programma is een proces (Python) | extra | huiswerk |
 | 7 | Het DBMS | extra | extra |
 

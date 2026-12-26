@@ -93,7 +93,7 @@ Aantal kernen: 4
 | --- | --- |
 | de cijferapp | toepassingslaag |
 | het DBMS | logische laag |
-| de bestanden met de cijfers | fysieke laag (ze staan op de opslag) |
+| de opslag waar de cijfers op staan | fysieke laag |
 
 **c.** (I) De apps hoeven niet te weten hoe de bestanden zijn opgebouwd, en ze kunnen tegelijk bij dezelfde gegevens zonder elkaar in de weg te zitten. Het DBMS bewaakt ook wie waarbij mag. "De app is sneller" is niet het punt.
 
