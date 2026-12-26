@@ -9,7 +9,7 @@ layout: cover
 
 # Bibliotheken gebruiken
 
-Wat een ander al voor je schreef
+Moet je echt alles zelf schrijven?
 
 <!--
 VOORAF. Les D1.21. Vorige les: leesbare code (D1.20). Hierna begint het practicum (D1.22 tot en met D1.25).
@@ -88,9 +88,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Importeren: schrijf `import` en de aanroep
-- Aflezen: zeg wat erin en eruit gaat
-- Bepalen: geeft de functie iets terug?
+- Een bibliotheek importeren en een functie aanroepen
+- Aflezen wat erin en eruit gaat
+- Zeggen of een functie iets teruggeeft
 
 </Stagger>
 
@@ -210,7 +210,7 @@ const stappenS = [
 ]
 </script>
 
-# Lees wat eruit komt: soms niets
+# Soms geeft een functie niets terug
 
 <CodeSpoor :code="codeS" :stappen="stappenS" />
 
@@ -221,7 +221,7 @@ Klik 1 en 2: de import en de lijst.
 Voor klik 3: "Er staat geen = op regel 4. Wat gebeurt er met het vakje namen?" Klik: het vakje verandert toch. shuffle schudt de lijst die je hem geeft.
 Klik 4: de nieuwe volgorde. Bij een volgende uitvoering een andere.
 Voor klik 3 voorspelt de klas wat er met het vakje namen gebeurt. Ze let op de lijst in het vakje na regel 4, en een leerling verklaart na de klik waarom het vakje toch veranderde. Ik noem de waarden in het vakje hardop.
-Link met D1.13: "Waar zag je eerder een regel zonder = die toch een lijst verandert?" Bij append. shuffle doet hetzelfde: de lijst zelf verandert, er komt niets terug.
+Link met D1.13: "Waar zag je eerder een regel zonder = die toch een lijst verandert?" Bij append. "Wat zat er in het vakje na rij = rij.append(3)?" None. shuffle doet hetzelfde: de lijst zelf verandert, er komt niets terug.
 Vergelijk met choice: die geeft een naam terug en laat de lijst met rust. Die uitkomst moet je dus opvangen.
 -->
 
@@ -257,11 +257,7 @@ clicks: 1
 
 Werkblad opdracht 2. Zoek op de kaart, lees wat erin en eruit gaat.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Schrijf op je wisbordje de regel die een willekeurige naam uit <code>namen</code> in <code>winnaar</code> zet.
-
-</div>
+<p v-click>Schrijf op je wisbordje de regel die een willekeurige naam uit <code>namen</code> in <code>winnaar</code> zet.</p>
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:29 tot 0:34). Werkblad opdracht 2, met de kaart ernaast.
@@ -277,16 +273,12 @@ Minder dan 80% goed: 2c samen op het bord, en opdracht 3a doe ik voor op het gro
 
 # Nu jij: laat het toeval meedoen
 
-- Havo: opdracht 3 en 4
-- Vwo: opdracht 3 en 6
-- Eerste twee minuten: alleen
-- Vast? Eerst je buur, dan ik
+- Havo: opdracht 3, 4a en 4b
+- Vwo: opdracht 3, dan 6a tot 6c
+- Eerste twee minuten alleen, zonder hulp
+- Vast? Lees een hint, vraag je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 7.
-
-</div>
+Thuis havo: 4c, 4d en 5. Thuis vwo: 5 en 6d tot 6f. Klaar? Opdracht 7.
 
 <Timer :minuten="12" />
 
@@ -296,7 +288,8 @@ Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 3 is op de computer: een loting bouwen met choice, randint en shuffle. Opdracht 4 (havo): vier kapotte programma's repareren, eerst de foutmelding lezen. Opdracht 6 (vwo): datetime, een tweede manier van importeren en een valkuil.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Ik kijk bij iedereen naar de naam van het bestand: wie zijn bestand random.py noemt, krijgt een rare fout.
-Opdracht 5 is huiswerk voor iedereen.
+De hints staan op het werkblad. Helpt een hint en je buur niet, dan kom ik.
+Thuis: havo maakt 4c, 4d en 5, vwo 5 en 6d tot 6f.
 -->
 
 ---
@@ -305,7 +298,7 @@ Opdracht 5 is huiswerk voor iedereen.
 
 De documentatie zegt: `math.floor(x)` geeft x naar beneden afgerond.
 
-1. Twee regels: `getal` wordt willekeurig 1 tot en met 10
+1. Schrijf twee regels: `getal` wordt willekeurig 1 tot en met 10
 2. Wat geeft `math.floor(7.9)`?
 3. `kaarten = random.shuffle(kaarten)`. Wat zit er in `kaarten`?
 4. Wat snap je nog niet?

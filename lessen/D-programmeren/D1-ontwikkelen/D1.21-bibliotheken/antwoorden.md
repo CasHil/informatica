@@ -164,6 +164,19 @@ De foutmelding in Python 3.11 en 3.12: `AttributeError: partially initialized mo
 
 **b.** (I) De `import` staat bovenaan omdat dat de vaste opbouw is. Het schudden staat vóór de aanroep van `speel_quiz` omdat de vragen geschud moeten zijn voordat de eerste vraag gesteld wordt, en na de lijst omdat het vakje `vragen` moet bestaan. Niet `vragen = random.shuffle(vragen)`: dan krijgt `speel_quiz` de waarde `None` en volgt een `TypeError` bij de `for`.
 
+**c.** (I) Schud de lijst en geef alleen de eerste twee vragen aan de quiz:
+
+```python
+random.shuffle(vragen)
+twee_vragen = [vragen[0], vragen[1]]
+score = speel_quiz(twee_vragen)
+oordeel = geef_oordeel(score, len(twee_vragen))
+print("Score:", score, "van", len(twee_vragen))
+print(oordeel)
+```
+
+Elke vraag staat precies één keer in de geschudde lijst. Plek 0 en plek 1 zijn dus altijd twee verschillende vragen. Twee keer `random.choice(vragen)` kan wel twee keer dezelfde vraag geven. Een lus die opnieuw kiest tot de vraag nog niet in `twee_vragen` staat, is ook goed.
+
 ## Controlemomenten in de les
 
 | Moment | Antwoord |

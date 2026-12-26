@@ -24,8 +24,6 @@ Aan het eind van de les kan de leerling:
 2. in documentatie **aflezen** wat erin gaat en wat eruit komt, ook op de grenzen (`random.randint(1, 6)` kan 6 geven) (begrijpen). Je laat het zien door dat te zeggen bij `random.randint` en bij `math.floor`.
 3. aan de documentatie **bepalen** of een functie een waarde teruggeeft of iets verandert, en hem daarnaar gebruiken (`random.choice` tegenover `random.shuffle`) (toepassen). Je laat het zien door op te schrijven wat er in `kaarten` zit na `kaarten = random.shuffle(kaarten)`.
 
-De doelen komen op slide 6, nadat de leerlingen zelf drie onbekende functies hebben gebruikt. In het practicum (D1.22 tot en met D1.25) hebben ze een dobbelsteen, een willekeurige vraag of een wortel nodig.
-
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
@@ -89,14 +87,7 @@ Speel de computer en noem de waarden hardop. Weet een leerling niet meer wat Pyt
 
 **Slide 7, 5 minuten: importeren en de punt.** Links een programma dat een dobbelsteen gooit, rechts wat Python kent en wat nog in de kast staat.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 0 | "Python kent altijd `print`, `input` en `len`. Ik heb `import random` weggelaten. Wat gebeurt er op regel 3?" De klas voorspelt. |
-| 1 | "Een `NameError`. De bibliotheek staat wel in de kast, maar ligt niet op tafel." |
-| 2 | "`import random`: pak de bibliotheek uit de kast en leg hem op tafel. Die regel staat helemaal bovenaan." |
-| 3 | "`random`: ga naar de bibliotheek. De punt: daarin. `randint`: pak deze functie. Die punt ken je van `scores.append(12)`." |
-| 4 | "De functie geeft een getal terug, deze keer 4. Ik vang het op in `worp`." |
-| 5 | "Er komt 4 op het scherm. Een volgende keer kan het een ander getal zijn. Dat is geen fout." |
+De zinnen per klik staan in de notities.
 
 Zeg na klik 1: "Vanaf Python 3.12 staat er een hint achter: Did you forget to import 'random'? Lees een foutmelding tot het eind." Zeg na klik 5: "Deze kast heet de standaardbibliotheek: die krijg je bij Python."
 
@@ -109,12 +100,7 @@ Zeg na klik 1: "Vanaf Python 3.12 staat er een hint achter: Did you forget to im
 
 **Slide 11, 3 minuten: een functie die niets teruggeeft.** Op de kaart staat bij `shuffle` onder "eruit": niets. De echte documentatie zegt "Shuffle list x in place, and return None."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Ik pak `random` uit de kast." |
-| 2 | "Een vakje `namen` met Sam, Noor, Daan." |
-| 3 | Vraag eerst: "Er staat geen `=` op regel 4. Wat gebeurt er met `namen`?" Klik. "Het vakje verandert toch. `shuffle` schudt de lijst op de plek zelf." |
-| 4 | "Ik print de lijst: een nieuwe volgorde." |
+De zinnen per klik staan in de notities.
 
 Vraag na klik 3: "Waar zag je eerder een regel zonder `=` die een lijst verandert? En wat zat er in het vakje na `rij = rij.append(3)`?" Sluit af: "`choice` geeft iets terug, dus vang je het op. `shuffle` verandert de lijst en geeft niets terug. Welke van de twee het is, staat op de kaart onder 'eruit'."
 
@@ -159,7 +145,7 @@ Wat een fout antwoord betekent:
 | 6 | verdieping | `datetime`, `from ... import`, een bestand `random.py`, `help()` | overslaan | a tot c in de les, d tot f thuis |
 | 7 | synthese | De quiz van D1.19 met geschudde vragen | extra | extra |
 
-Huiswerk is voor havo ongeveer 25 minuten, voor vwo ongeveer 30 minuten; laat leerlingen controleren dat de uitvoer en de vaste opbouw kloppen. Wie bij moment 4 of 5 fout had, begint met jou aan opdracht 3a.
+Huiswerk havo is 4c, 4d en 5, ongeveer 25 minuten; vwo 5 en 6d tot 6f, ongeveer 30 minuten. Wie thuis geen computer heeft, maakt de vragen van 5 en 6 die zonder kunnen en doet de rest in een tussenuur. Vastgelopen leerlingen lezen eerst een hint onderaan het werkblad; laat leerlingen controleren dat de uitvoer en de vaste opbouw kloppen. Wie bij moment 4 of 5 fout had, begint met jou aan opdracht 3a.
 
 Vraag tijdens het rondlopen "Wat is je volgende stap?" (opdracht 3) of "Hoe controleer je dat?" (opdracht 4). Let op:
 
@@ -203,7 +189,7 @@ Na de les: vraag 1 goed … %, `import` of bibliotheek vergeten … %. Vraag 2: 
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md) (één per leerling, met de kaart van `random` en `math`).
-- Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket; naamstokjes.
 - Computers met Python (bijvoorbeeld Thonny) voor opdracht 3 tot en met 7. Opdracht 1 en 2 zijn op papier.
 - Uitvoer met toeval is op de slides een voorbeeld (een worp van 4, de volgorde Daan, Sam, Noor). Bij echt uitvoeren is het elke keer anders.
 - Foutmeldingen verschillen per versie:
