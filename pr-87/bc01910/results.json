@@ -1,0 +1,3007 @@
+{
+  "version": 3,
+  "sha": "bc019100b6d2f83f0dbdde8b78d7e3bc33228f7f",
+  "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
+  "preview": "https://pr-87.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "only the text and drawings of the lessons change, not how the site works.",
+  "criteria": [],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is informatica?"
+        }
+      ],
+      "path": "/domein/s/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is informatica?"
+        }
+      ],
+      "path": "/domein/s/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        }
+      ],
+      "path": "/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        }
+      ],
+      "path": "/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T2) Er zijn precies twee oplossingen:"
+        },
+        {
+          "kind": "removed",
+          "text": "GG_BB, G_GBB, GBG_B, GBGB_, GB_BG, _BGBG, B_GBG, BBG_G, BB_GG"
+        },
+        {
+          "kind": "removed",
+          "text": "GG_BB, GGB_B, G_BGB, _GBGB, BG_GB, BGBG_, BGB_G, B_BGG, BB_GG"
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) 8 zetten."
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T2) Korter kan niet: beide oplossingen hebben er 8, en andere oplossingen zijn er niet. De kaart heeft 23 toestanden, waarvan vier waarin alles vastzit (_GGBB, GGBB_, B_GGB, GBB_G)."
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Nee. Vaart de boer alleen of met één ding, dan blijven er links minstens twee dingen samen. Elk paar mag nu niet."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Drie overtochten. Bijvoorbeeld: wolf en geit heen; de boer zet de wolf af en vaart met de geit terug; daarna geit en kool heen."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Meteen: vanaf het begin is geen overtocht veilig, dus er komt geen nieuwe toestand bij. Het eind staat niet op de kaart, dus er is geen oplossing."
+        }
+      ],
+      "path": "/les/S.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T2) Er zijn precies twee oplossingen:"
+        },
+        {
+          "kind": "removed",
+          "text": "GG_BB, G_GBB, GBG_B, GBGB_, GB_BG, _BGBG, B_GBG, BBG_G, BB_GG"
+        },
+        {
+          "kind": "removed",
+          "text": "GG_BB, GGB_B, G_BGB, _GBGB, BG_GB, BGBG_, BGB_G, B_BGG, BB_GG"
+        },
+        {
+          "kind": "removed",
+          "text": "b. (T2) 8 zetten."
+        },
+        {
+          "kind": "removed",
+          "text": "c. (T2) Korter kan niet: beide oplossingen hebben er 8, en andere oplossingen zijn er niet. De kaart heeft 23 toestanden, waarvan vier waarin alles vastzit (_GGBB, GGBB_, B_GGB, GBB_G)."
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Nee. Vaart de boer alleen of met één ding, dan blijven er links minstens twee dingen samen. Elk paar mag nu niet."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) Drie overtochten. Bijvoorbeeld: wolf en geit heen; de boer zet de wolf af en vaart met de geit terug; daarna geit en kool heen."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Meteen: vanaf het begin is geen overtocht veilig, dus er komt geen nieuwe toestand bij. Het eind staat niet op de kaart, dus er is geen oplossing."
+        }
+      ],
+      "path": "/les/S.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        },
+        {
+          "before": "page-7-spot-5-before.png",
+          "after": "page-7-spot-5-after.png"
+        },
+        {
+          "before": "page-7-spot-6-before.png",
+          "after": "page-7-spot-6-after.png"
+        },
+        {
+          "before": "page-7-spot-7-before.png",
+          "after": "page-7-spot-7-after.png"
+        },
+        {
+          "before": "page-7-spot-8-before.png",
+          "after": "page-7-spot-8-after.png"
+        },
+        {
+          "before": "page-7-spot-9-before.png",
+          "after": "page-7-spot-9-after.png"
+        },
+        {
+          "before": "page-7-spot-10-before.png",
+          "after": "page-7-spot-10-after.png"
+        },
+        {
+          "before": "page-7-spot-11-before.png",
+          "after": "page-7-spot-11-after.png"
+        },
+        {
+          "before": "page-7-spot-12-before.png",
+          "after": "page-7-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, kladpapier om in vier stukjes te scheuren, briefjes voor het exit-ticket. Geen computers voor de leerlingen."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, stift en exit-briefje; per tweetal een kladblaadje. Naamstokjes. Geen leerlingcomputers."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 10 tot en met 13 De kaart van alle toestanden: een lijn is een overtocht, een route is een oplossing De woorden graaf, knoop en toestandsruimte (B1, B3)"
+        },
+        {
+          "kind": "removed",
+          "text": "3 14 Een computer volgt precieze stappen en probeert alles; hij hoeft de puzzel niet te snappen Code, het woord \"algoritme\" (B1.1)"
+        },
+        {
+          "kind": "added",
+          "text": "2 10 tot en met 13 De kaart van alle toestanden: een lijn is een overtocht, een route is een oplossing De woorden graaf, knoop en toestandsruimte (latere lessen over algoritmen)"
+        },
+        {
+          "kind": "added",
+          "text": "3 14 Een computer volgt precieze stappen en probeert alles; hij hoeft de puzzel niet te snappen Code, het woord \"algoritme\" (volgt bij algoritmen)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Ik begin met wat ik weet. Iedereen staat links: BWGK, streep, niemand.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Waar is de boer? Links. Wat kan hij meenemen? Niets, de wolf, de geit of de kool. Ik schrijf alle vier de overtochten op, ook als ik denk dat ze fout zijn.\" Vraag: \"Welke van deze vier zijn veilig?\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Boer alleen weg: wolf, geit en kool blijven achter, mis. Wolf mee: geit en kool samen, mis. Kool mee: wolf en geit samen, mis. Alleen met de geit kan het: WK, streep, BG.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Waar is de boer? Rechts, met de geit. Met de geit terug ben ik weer bij het begin: dezelfde lijn, de andere kant op. Alleen terug geeft iets nieuws: BWK, streep, G. Veilig? Ja.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Waar is de boer? Links. Wolf mee: K, streep, BWG. Kool mee: W, streep, BGK. Allebei veilig, want de boer staat erbij. De kaart splitst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Nu jullie. Waar is de boer in K, streep, BWG? Wat kan hij meenemen? Wat is dan veilig?\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo opdracht 2a tot en met 2e en opdracht 3, vwo opdracht 2 en 3. Iedereen werkt alleen, de eerste twee minuten zonder hulp. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo opdracht 2a tot en met 2e en opdracht 3, vwo opdracht 2 en 3. Iedereen werkt alleen, de eerste twee minuten zonder hulp. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk; vwo maakt thuis ook opdracht 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2f verdieping Kan het in 8 overtochten? En in 9? extra in de les"
+        },
+        {
+          "kind": "added",
+          "text": "2f verdieping Kan het in 8 overtochten? En in 9? extra, bij slide 12 in de les"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4a tot en met 4d verdieping Hoeveel toestanden er zijn, waarom het aantal overtochten oneven is extra huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "4a tot en met 4d verdieping Hoeveel toestanden er zijn, waarom het aantal overtochten oneven is mag, na opdracht 5 huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 verdieping Kikkers met twee tegen twee extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "5 verdieping Een strengere regel en een grotere boot extra extra"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 17, 1 minuut. Iedereen schrijft opnieuw één woord op: \"Waar denk je nu aan bij informatica?\" Vergelijk met de turflijst van het begin. Kijk vooruit: de computer volgt stappen, volgende les schrijf jij ze."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 17, 1 minuut. Iedereen schrijft opnieuw één woord op: \"Waar denk je nu aan bij informatica?\" Vergelijk met de turflijst van het begin. Kijk vooruit: de computer volgt stappen, en volgende les schrijven de leerlingen ze zelf."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: tekent de kaart van de kikkerpuzzel zonder hulp en redeneert thuis over het geheel (opdracht 4): hoeveel toestanden er hoogstens zijn (2⁴ = 16), waarom het aantal overtochten oneven is, waarom de kaart bewijst dat 7 het kortst is en waarom de werkwijze stopt bij eindig veel toestanden. Dat bereidt correctheid en efficiëntie in B1 voor."
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 5, de kikkerpuzzel met twee tegen twee."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: tekent de kaart van de kikkerpuzzel zonder hulp en redeneert thuis over het geheel (opdracht 4): hoeveel toestanden er hoogstens zijn (2⁴ = 16), waarom het aantal overtochten oneven is, waarom de kaart bewijst dat 7 het kortst is en waarom de werkwijze stopt bij eindig veel toestanden. Dat bereidt voor op de latere vraag of een algoritme klopt en snel is."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 5, de puzzel met een strengere regel."
+        }
+      ],
+      "path": "/les/S.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        },
+        {
+          "before": "page-8-spot-5-before.png",
+          "after": "page-8-spot-5-after.png"
+        },
+        {
+          "before": "page-8-spot-6-before.png",
+          "after": "page-8-spot-6-after.png"
+        },
+        {
+          "before": "page-8-spot-7-before.png",
+          "after": "page-8-spot-7-after.png"
+        },
+        {
+          "before": "page-8-spot-8-before.png",
+          "after": "page-8-spot-8-after.png"
+        },
+        {
+          "before": "page-8-spot-9-before.png",
+          "after": "page-8-spot-9-after.png"
+        },
+        {
+          "before": "page-8-spot-10-before.png",
+          "after": "page-8-spot-10-after.png"
+        },
+        {
+          "before": "page-8-spot-11-before.png",
+          "after": "page-8-spot-11-after.png"
+        },
+        {
+          "before": "page-8-spot-12-before.png",
+          "after": "page-8-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, kladpapier om in vier stukjes te scheuren, briefjes voor het exit-ticket. Geen computers voor de leerlingen."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, stift en exit-briefje; per tweetal een kladblaadje. Naamstokjes. Geen leerlingcomputers."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 10 tot en met 13 De kaart van alle toestanden: een lijn is een overtocht, een route is een oplossing De woorden graaf, knoop en toestandsruimte (B1, B3)"
+        },
+        {
+          "kind": "removed",
+          "text": "3 14 Een computer volgt precieze stappen en probeert alles; hij hoeft de puzzel niet te snappen Code, het woord \"algoritme\" (B1.1)"
+        },
+        {
+          "kind": "added",
+          "text": "2 10 tot en met 13 De kaart van alle toestanden: een lijn is een overtocht, een route is een oplossing De woorden graaf, knoop en toestandsruimte (latere lessen over algoritmen)"
+        },
+        {
+          "kind": "added",
+          "text": "3 14 Een computer volgt precieze stappen en probeert alles; hij hoeft de puzzel niet te snappen Code, het woord \"algoritme\" (volgt bij algoritmen)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Ik begin met wat ik weet. Iedereen staat links: BWGK, streep, niemand.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Waar is de boer? Links. Wat kan hij meenemen? Niets, de wolf, de geit of de kool. Ik schrijf alle vier de overtochten op, ook als ik denk dat ze fout zijn.\" Vraag: \"Welke van deze vier zijn veilig?\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Boer alleen weg: wolf, geit en kool blijven achter, mis. Wolf mee: geit en kool samen, mis. Kool mee: wolf en geit samen, mis. Alleen met de geit kan het: WK, streep, BG.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Waar is de boer? Rechts, met de geit. Met de geit terug ben ik weer bij het begin: dezelfde lijn, de andere kant op. Alleen terug geeft iets nieuws: BWK, streep, G. Veilig? Ja.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Waar is de boer? Links. Wolf mee: K, streep, BWG. Kool mee: W, streep, BGK. Allebei veilig, want de boer staat erbij. De kaart splitst.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Nu jullie. Waar is de boer in K, streep, BWG? Wat kan hij meenemen? Wat is dan veilig?\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo opdracht 2a tot en met 2e en opdracht 3, vwo opdracht 2 en 3. Iedereen werkt alleen, de eerste twee minuten zonder hulp. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo opdracht 2a tot en met 2e en opdracht 3, vwo opdracht 2 en 3. Iedereen werkt alleen, de eerste twee minuten zonder hulp. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wie klaar is, maakt opdracht 5. Wat niet af is, is huiswerk; vwo maakt thuis ook opdracht 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2f verdieping Kan het in 8 overtochten? En in 9? extra in de les"
+        },
+        {
+          "kind": "added",
+          "text": "2f verdieping Kan het in 8 overtochten? En in 9? extra, bij slide 12 in de les"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4a tot en met 4d verdieping Hoeveel toestanden er zijn, waarom het aantal overtochten oneven is extra huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "4a tot en met 4d verdieping Hoeveel toestanden er zijn, waarom het aantal overtochten oneven is mag, na opdracht 5 huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 verdieping Kikkers met twee tegen twee extra extra"
+        },
+        {
+          "kind": "added",
+          "text": "5 verdieping Een strengere regel en een grotere boot extra extra"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 17, 1 minuut. Iedereen schrijft opnieuw één woord op: \"Waar denk je nu aan bij informatica?\" Vergelijk met de turflijst van het begin. Kijk vooruit: de computer volgt stappen, volgende les schrijf jij ze."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 17, 1 minuut. Iedereen schrijft opnieuw één woord op: \"Waar denk je nu aan bij informatica?\" Vergelijk met de turflijst van het begin. Kijk vooruit: de computer volgt stappen, en volgende les schrijven de leerlingen ze zelf."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: tekent de kaart van de kikkerpuzzel zonder hulp en redeneert thuis over het geheel (opdracht 4): hoeveel toestanden er hoogstens zijn (2⁴ = 16), waarom het aantal overtochten oneven is, waarom de kaart bewijst dat 7 het kortst is en waarom de werkwijze stopt bij eindig veel toestanden. Dat bereidt correctheid en efficiëntie in B1 voor."
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 5, de kikkerpuzzel met twee tegen twee."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: tekent de kaart van de kikkerpuzzel zonder hulp en redeneert thuis over het geheel (opdracht 4): hoeveel toestanden er hoogstens zijn (2⁴ = 16), waarom het aantal overtochten oneven is, waarom de kaart bewijst dat 7 het kortst is en waarom de werkwijze stopt bij eindig veel toestanden. Dat bereidt voor op de latere vraag of een algoritme klopt en snel is."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 5, de puzzel met een strengere regel."
+        }
+      ],
+      "path": "/les/S.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        },
+        {
+          "before": "page-9-spot-7-before.png",
+          "after": "page-9-spot-7-after.png"
+        },
+        {
+          "before": "page-9-spot-8-before.png",
+          "after": "page-9-spot-8-after.png"
+        },
+        {
+          "before": "page-9-spot-9-before.png",
+          "after": "page-9-spot-9-after.png"
+        },
+        {
+          "before": "page-9-spot-10-before.png",
+          "after": "page-9-spot-10-after.png"
+        },
+        {
+          "before": "page-9-spot-11-before.png",
+          "after": "page-9-spot-11-after.png"
+        },
+        {
+          "before": "page-9-spot-12-before.png",
+          "after": "page-9-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je beschrijft een puzzel zo precies dat zelfs een computer hem kan oplossen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Aantal toestanden op mijn kaart: ........"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op hoeveel toestanden je kaart heeft: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel overtochten heeft de kortste oplossing?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel overtochten heeft de kortste oplossing? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel verschillende kortste oplossingen zijn er?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel verschillende kortste oplossingen zijn er? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welke toestand ontstaat er dan?"
+        },
+        {
+          "kind": "added",
+          "text": "Welke toestand ontstaat er dan? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Kan het ook in precies 8 overtochten? En in precies 9? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "(vwo, of als je klaar bent) Kan het ook in precies 8 overtochten? En in precies 9? Leg uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Een zet is één stap of één sprong van één kikker."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: teken de kaart zelf op de achterkant van dit blad. Gebruik de kaart hieronder niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: teken de kaart zelf op de achterkant van dit blad."
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel zetten heeft een oplossing?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel verschillende oplossingen zijn er?"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel zetten heeft een oplossing? ........"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel verschillende oplossingen zijn er? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 5: vier kikkers (extra)"
+        },
+        {
+          "kind": "removed",
+          "text": "Nu zitten er twee groene kikkers links en twee bruine rechts, met één leeg blad in het midden: GG_BB. Het doel is BB_GG. De regels zijn dezelfde als in opdracht 3."
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Vind een oplossing. Schrijf alle toestanden onder elkaar."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel zetten heeft je oplossing?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Kan het korter? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5: een strengere regel (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Nu mogen ook de wolf en de kool niet samen zijn zonder de boer."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er nog een veilige eerste overtocht? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "De boot krijgt naast de boer twee plaatsen. Schrijf de kortste oplossing op."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Een computer maakt de kaart bij a. Wanneer stopt hij, en wat weet hij dan?"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Bij K | BWG is de boer rechts. Wat kan hij mee terugnemen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Ook op de terugweg mag hij iets meenemen. Probeer alles en kijk wat veilig is."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Tel de lijnen tussen het begin en het eind."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Zoek voor d en e de lijn vanaf BWGK | -. Welk dier hoort daarbij?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Probeer bij GG_B elke kikker. Kan hij stappen of springen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Een kikker mag ook over een kikker van dezelfde kleur springen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Op hoeveel plekken kan de boer staan? En de wolf?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Kijk bij d aan welke kant de boer is na 1, 2 en 3 overtochten."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Laat de boer één ding meenemen. Wat blijft er samen achter?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: kijk na elke overtocht naar beide kanten. Wat blijft er samen achter?"
+        }
+      ],
+      "path": "/les/S.1/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        },
+        {
+          "before": "page-10-spot-9-before.png",
+          "after": "page-10-spot-9-after.png"
+        },
+        {
+          "before": "page-10-spot-10-before.png",
+          "after": "page-10-spot-10-after.png"
+        },
+        {
+          "before": "page-10-spot-11-before.png",
+          "after": "page-10-spot-11-after.png"
+        },
+        {
+          "before": "page-10-spot-12-before.png",
+          "after": "page-10-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je beschrijft een puzzel zo precies dat zelfs een computer hem kan oplossen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Aantal toestanden op mijn kaart: ........"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op hoeveel toestanden je kaart heeft: ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel overtochten heeft de kortste oplossing?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel overtochten heeft de kortste oplossing? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel verschillende kortste oplossingen zijn er?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel verschillende kortste oplossingen zijn er? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welke toestand ontstaat er dan?"
+        },
+        {
+          "kind": "added",
+          "text": "Welke toestand ontstaat er dan? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Kan het ook in precies 8 overtochten? En in precies 9? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "(vwo, of als je klaar bent) Kan het ook in precies 8 overtochten? En in precies 9? Leg uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Een zet is één stap of één sprong van één kikker."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: teken de kaart zelf op de achterkant van dit blad. Gebruik de kaart hieronder niet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: teken de kaart zelf op de achterkant van dit blad."
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel zetten heeft een oplossing?"
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel verschillende oplossingen zijn er?"
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel zetten heeft een oplossing? ........"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel verschillende oplossingen zijn er? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 5: vier kikkers (extra)"
+        },
+        {
+          "kind": "removed",
+          "text": "Nu zitten er twee groene kikkers links en twee bruine rechts, met één leeg blad in het midden: GG_BB. Het doel is BB_GG. De regels zijn dezelfde als in opdracht 3."
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "Vind een oplossing. Schrijf alle toestanden onder elkaar."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoeveel zetten heeft je oplossing?"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Kan het korter? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5: een strengere regel (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "Nu mogen ook de wolf en de kool niet samen zijn zonder de boer."
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er nog een veilige eerste overtocht? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "De boot krijgt naast de boer twee plaatsen. Schrijf de kortste oplossing op."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Een computer maakt de kaart bij a. Wanneer stopt hij, en wat weet hij dan?"
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Bij K | BWG is de boer rechts. Wat kan hij mee terugnemen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Ook op de terugweg mag hij iets meenemen. Probeer alles en kijk wat veilig is."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Tel de lijnen tussen het begin en het eind."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Zoek voor d en e de lijn vanaf BWGK | -. Welk dier hoort daarbij?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Probeer bij GG_B elke kikker. Kan hij stappen of springen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Een kikker mag ook over een kikker van dezelfde kleur springen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Op hoeveel plekken kan de boer staan? En de wolf?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Kijk bij d aan welke kant de boer is na 1, 2 en 3 overtochten."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Laat de boer één ding meenemen. Wat blijft er samen achter?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: kijk na elke overtocht naar beide kanten. Wat blijft er samen achter?"
+        }
+      ],
+      "path": "/les/S.1/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "e. (I) Het kortste stappenplan heeft 7 opdrachten; wie er 8 had, kan er dus één weglaten. Minder dan 7 kan niet: je moet zes keer vooruit en minstens één keer draaien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T2)"
+        },
+        {
+          "kind": "removed",
+          "text": "herhaal 4 keer:"
+        },
+        {
+          "kind": "removed",
+          "text": "vooruit"
+        },
+        {
+          "kind": "removed",
+          "text": "draai rechts"
+        },
+        {
+          "kind": "removed",
+          "text": "vooruit"
+        },
+        {
+          "kind": "removed",
+          "text": "draai links"
+        },
+        {
+          "kind": "removed",
+          "text": "De robot eindigt op E5 en kijkt omhoog."
+        },
+        {
+          "kind": "removed",
+          "text": "b. en c. (T2) Eigen antwoord. Controleer het door het stappenplan van de maker zelf uit te voeren."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Op B2, hij kijkt weer omhoog. Na elke ronde staat hij op C4, E3, D1 en B2."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Bijvoorbeeld een stuk met alleen vooruit: vanaf A1 eindigt hij op A5. Goed is elk stuk waarbij hij verplaatst is en na één ronde dezelfde kant op kijkt."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Als hij na één ronde een andere kant op kijkt. Bij een kwartslag wijzen de vier rondes vier kanten op en heffen ze elkaar op. Bij een halve slag heft ronde 2 ronde 1 op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        }
+      ],
+      "path": "/les/S.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "e. (I) Het kortste stappenplan heeft 7 opdrachten; wie er 8 had, kan er dus één weglaten. Minder dan 7 kan niet: je moet zes keer vooruit en minstens één keer draaien."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "a. (T2)"
+        },
+        {
+          "kind": "removed",
+          "text": "herhaal 4 keer:"
+        },
+        {
+          "kind": "removed",
+          "text": "vooruit"
+        },
+        {
+          "kind": "removed",
+          "text": "draai rechts"
+        },
+        {
+          "kind": "removed",
+          "text": "vooruit"
+        },
+        {
+          "kind": "removed",
+          "text": "draai links"
+        },
+        {
+          "kind": "removed",
+          "text": "De robot eindigt op E5 en kijkt omhoog."
+        },
+        {
+          "kind": "removed",
+          "text": "b. en c. (T2) Eigen antwoord. Controleer het door het stappenplan van de maker zelf uit te voeren."
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) Op B2, hij kijkt weer omhoog. Na elke ronde staat hij op C4, E3, D1 en B2."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Bijvoorbeeld een stuk met alleen vooruit: vanaf A1 eindigt hij op A5. Goed is elk stuk waarbij hij verplaatst is en na één ronde dezelfde kant op kijkt."
+        },
+        {
+          "kind": "added",
+          "text": "c. (I) Als hij na één ronde een andere kant op kijkt. Bij een kwartslag wijzen de vier rondes vier kanten op en heffen ze elkaar op. Bij een halve slag heft ronde 2 ronde 1 op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        }
+      ],
+      "path": "/les/S.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        },
+        {
+          "before": "page-13-spot-7-before.png",
+          "after": "page-13-spot-7-after.png"
+        },
+        {
+          "before": "page-13-spot-8-before.png",
+          "after": "page-13-spot-8-after.png"
+        },
+        {
+          "before": "page-13-spot-9-before.png",
+          "after": "page-13-spot-9-after.png"
+        },
+        {
+          "before": "page-13-spot-10-before.png",
+          "after": "page-13-spot-10-after.png"
+        },
+        {
+          "before": "page-13-spot-11-before.png",
+          "after": "page-13-spot-11-after.png"
+        },
+        {
+          "before": "page-13-spot-12-before.png",
+          "after": "page-13-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Gebruik steeds het woord stappenplan; \"algoritme\" komt pas in B1.1. Elke regel van een stappenplan heet een opdracht. De leerlingen hebben geen computer nodig."
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik steeds het woord stappenplan; \"algoritme\" komt pas bij de lessen over algoritmen. Elke regel van een stappenplan heet een opdracht. De leerlingen hebben geen computer nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, kladpapier voor de zinnen bij het huisje, een bordstift voor jou als robot, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, stift en exit-briefje; per tweetal kladpapier; een bordstift voor jou. Naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij het voorlezen op slide 3 ziet de klas het huisje, de robot niet: zet de projectie op zwart of ga met je rug naar het scherm staan."
+        },
+        {
+          "kind": "added",
+          "text": "Bij het voorlezen op slide 3 ziet de klas het huisje, de robot niet: ga met je rug naar het scherm staan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 23 min \"Waarom kon een computer de puzzel van de wolf, de geit en de kool oplossen?\" Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 23 min Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na. \"Waarom kon een computer de puzzel van de wolf, de geit en de kool oplossen?\" Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 6 en 7 Een stappenplan: alleen opdrachten die de robot kent, één per regel, van boven naar beneden Het woord algoritme, Python, \"vooruit 3\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 9 en 10 De robot merkt een fout niet; jij spoort hem op door regel voor regel uit te voeren Foutmeldingen (D1.1)"
+        },
+        {
+          "kind": "removed",
+          "text": "3 12 tot 14 Een stuk dat zich herhaalt, schrijf je één keer op met herhaal ... keer Herhalen tot iets waar is (D1.7), keuzes (D1.5)"
+        },
+        {
+          "kind": "added",
+          "text": "1 6 en 7 Een stappenplan: alleen opdrachten die de robot kent, één per regel, van boven naar beneden Het woord algoritme (volgt later), Python, \"vooruit 3\""
+        },
+        {
+          "kind": "added",
+          "text": "2 9 en 10 De robot merkt een fout niet; jij spoort hem op door regel voor regel uit te voeren Foutmeldingen (volgende les)"
+        },
+        {
+          "kind": "added",
+          "text": "3 12 tot 14 Een stuk dat zich herhaalt, schrijf je één keer op met herhaal ... keer Herhalen tot iets waar is en keuzes (later, in Python)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zet de projectie op zwart of ga met je rug naar het scherm staan: \"De robot kent de tekening niet.\" Een tweetal leest zin voor zin voor, en jij voert elke zin letterlijk uit op het bord (5 minuten). Bijvoorbeeld:"
+        },
+        {
+          "kind": "added",
+          "text": "Ga met je rug naar het scherm staan: \"De robot kent de tekening niet.\" Een tweetal leest zin voor zin voor, en jij voert elke zin letterlijk uit op het bord (3 minuten). De andere tweetallen verbeteren intussen hun eigen zinnen. Zo voer je uit:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een tweede tweetal verbetert eerst twee minuten zijn zinnen en leest dan voor. Het wordt beter, zelden goed."
+        },
+        {
+          "kind": "added",
+          "text": "Een tweede tweetal leest zijn verbeterde zinnen voor (2 minuten). Het wordt beter, zelden goed."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Ik kijk eerst naar het hele probleem. De vlag staat twee rijen hoger en twee kolommen naar rechts. Drie stukken: omhoog, draaien, naar rechts.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Hij staat op C1 en kijkt omhoog, de goede kant. Eén vakje omhoog: vooruit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Hij staat op C2 en moet naar rij 3. 'Twee keer vooruit' kent hij niet, dus ik schrijf de regel nog een keer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Hij staat op C3, de goede rij. Nu naar rechts. 'Ga naar rechts' kent hij niet. Eerst draaien: draai rechts. Hij blijft op C3.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Hij kijkt naar rechts. Vooruit: hij staat op D3.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Nog een vakje: vooruit. Hij staat op de vlag. Vijf regels, drie stukken. Ik lees het stappenplan nog één keer na.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "7b 14 Dezelfde drie regels vier keer onder elkaar schrijven: is dat een herhaling met herhaal? (ja of nee) Nee 3 Laat slide 13 nog eens zien: één keer schrijven, met herhaal ... keer erboven"
+        },
+        {
+          "kind": "added",
+          "text": "7b 14 Sam schrijft herhaal 3 keer: vooruit, en daaronder herhaal 3 keer: draai links. Doet de robot nog hetzelfde? (ja of nee) Nee 3 Beide stappenplannen uitschrijven en naast elkaar leggen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 7b, ja: verwart steeds opnieuw uitschrijven met een herhaling."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 7b, ja: denkt dat elke opdracht zijn eigen herhaling krijgt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 2a, 4 en 5a. De eerste twee minuten werkt iedereen alleen. Wat niet af is, is huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 4a, 5a, 5c en 5d. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wat niet af is, is huiswerk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 Een stappenplan uitvoeren in de les a in de les"
+        },
+        {
+          "kind": "added",
+          "text": "2 Een stappenplan uitvoeren in de les a, alleen wie moment 5 fout had"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Korter schrijven met herhaal a in de les, b en c huiswerk in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "5 Waarom werkt het? (vwo) overslaan a in de les, b tot en met e huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "6 Een trap en een eigen opdracht (extra) wie klaar is wie klaar is"
+        },
+        {
+          "kind": "added",
+          "text": "4 Korter schrijven met herhaal a in de les, b en c huiswerk a in de les, b en c huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "5 Waarom werkt het? (vwo) overslaan a, c en d in de les, b en e huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "6 Kom je altijd terug? (extra) wie klaar is wie klaar is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: per vraag goed … %. Zet wie bij vraag 2 vastliep in D1.1 naast iemand die het goed had."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: per vraag goed … %. Zet wie bij vraag 2 vastliep in de eerste Python-les (D1.1) naast iemand die het goed had."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: schrijft zelf herhalingen (ook een rechthoek) en redeneert over stappenplannen in het algemeen: waarom een vierkant altijd sluit, dat één draaiopdracht genoeg is, en waarom m + k + 1 opdrachten niet korter kan. Dat is de aanloop naar correctheid en efficiëntie in B1."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: schrijft zelf herhalingen (ook een rechthoek) en redeneert over stappenplannen in het algemeen: waarom een vierkant altijd sluit, dat één draaiopdracht genoeg is, en waarom m + k + 1 opdrachten niet korter kan. Zo leren ze nagaan of iets klopt en niet korter kan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Herhaling herhaling Een stuk dat je één keer opschrijft met herhaal ... keer erboven herhaal 4 keer: met drie regels eronder Dezelfde drie regels vier keer uitschrijven"
+        },
+        {
+          "kind": "added",
+          "text": "Herhaling herhaling Een stuk dat je één keer opschrijft met herhaal ... keer erboven herhaal 4 keer: met drie regels eronder Voor elke opdracht een eigen herhaal"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        }
+      ],
+      "path": "/les/S.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        },
+        {
+          "before": "page-14-spot-8-before.png",
+          "after": "page-14-spot-8-after.png"
+        },
+        {
+          "before": "page-14-spot-9-before.png",
+          "after": "page-14-spot-9-after.png"
+        },
+        {
+          "before": "page-14-spot-10-before.png",
+          "after": "page-14-spot-10-after.png"
+        },
+        {
+          "before": "page-14-spot-11-before.png",
+          "after": "page-14-spot-11-after.png"
+        },
+        {
+          "before": "page-14-spot-12-before.png",
+          "after": "page-14-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 15,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D1.1 Je eerste programma: opdrachten in volgorde"
+        },
+        {
+          "kind": "added",
+          "text": "D1.1 Je eerste programma in Python"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Gebruik steeds het woord stappenplan; \"algoritme\" komt pas in B1.1. Elke regel van een stappenplan heet een opdracht. De leerlingen hebben geen computer nodig."
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik steeds het woord stappenplan; \"algoritme\" komt pas bij de lessen over algoritmen. Elke regel van een stappenplan heet een opdracht. De leerlingen hebben geen computer nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, kladpapier voor de zinnen bij het huisje, een bordstift voor jou als robot, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, stift en exit-briefje; per tweetal kladpapier; een bordstift voor jou. Naamstokjes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Bij het voorlezen op slide 3 ziet de klas het huisje, de robot niet: zet de projectie op zwart of ga met je rug naar het scherm staan."
+        },
+        {
+          "kind": "added",
+          "text": "Bij het voorlezen op slide 3 ziet de klas het huisje, de robot niet: ga met je rug naar het scherm staan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 23 min \"Waarom kon een computer de puzzel van de wolf, de geit en de kool oplossen?\" Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 23 min Leg bij binnenkomst de antwoorden van het huiswerk klaar; de leerlingen kijken zelf na. \"Waarom kon een computer de puzzel van de wolf, de geit en de kool oplossen?\" Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 6 en 7 Een stappenplan: alleen opdrachten die de robot kent, één per regel, van boven naar beneden Het woord algoritme, Python, \"vooruit 3\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 9 en 10 De robot merkt een fout niet; jij spoort hem op door regel voor regel uit te voeren Foutmeldingen (D1.1)"
+        },
+        {
+          "kind": "removed",
+          "text": "3 12 tot 14 Een stuk dat zich herhaalt, schrijf je één keer op met herhaal ... keer Herhalen tot iets waar is (D1.7), keuzes (D1.5)"
+        },
+        {
+          "kind": "added",
+          "text": "1 6 en 7 Een stappenplan: alleen opdrachten die de robot kent, één per regel, van boven naar beneden Het woord algoritme (volgt later), Python, \"vooruit 3\""
+        },
+        {
+          "kind": "added",
+          "text": "2 9 en 10 De robot merkt een fout niet; jij spoort hem op door regel voor regel uit te voeren Foutmeldingen (volgende les)"
+        },
+        {
+          "kind": "added",
+          "text": "3 12 tot 14 Een stuk dat zich herhaalt, schrijf je één keer op met herhaal ... keer Herhalen tot iets waar is en keuzes (later, in Python)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zet de projectie op zwart of ga met je rug naar het scherm staan: \"De robot kent de tekening niet.\" Een tweetal leest zin voor zin voor, en jij voert elke zin letterlijk uit op het bord (5 minuten). Bijvoorbeeld:"
+        },
+        {
+          "kind": "added",
+          "text": "Ga met je rug naar het scherm staan: \"De robot kent de tekening niet.\" Een tweetal leest zin voor zin voor, en jij voert elke zin letterlijk uit op het bord (3 minuten). De andere tweetallen verbeteren intussen hun eigen zinnen. Zo voer je uit:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Een tweede tweetal verbetert eerst twee minuten zijn zinnen en leest dan voor. Het wordt beter, zelden goed."
+        },
+        {
+          "kind": "added",
+          "text": "Een tweede tweetal leest zijn verbeterde zinnen voor (2 minuten). Het wordt beter, zelden goed."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Ik kijk eerst naar het hele probleem. De vlag staat twee rijen hoger en twee kolommen naar rechts. Drie stukken: omhoog, draaien, naar rechts.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Hij staat op C1 en kijkt omhoog, de goede kant. Eén vakje omhoog: vooruit.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Hij staat op C2 en moet naar rij 3. 'Twee keer vooruit' kent hij niet, dus ik schrijf de regel nog een keer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Hij staat op C3, de goede rij. Nu naar rechts. 'Ga naar rechts' kent hij niet. Eerst draaien: draai rechts. Hij blijft op C3.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Hij kijkt naar rechts. Vooruit: hij staat op D3.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Nog een vakje: vooruit. Hij staat op de vlag. Vijf regels, drie stukken. Ik lees het stappenplan nog één keer na.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "7b 14 Dezelfde drie regels vier keer onder elkaar schrijven: is dat een herhaling met herhaal? (ja of nee) Nee 3 Laat slide 13 nog eens zien: één keer schrijven, met herhaal ... keer erboven"
+        },
+        {
+          "kind": "added",
+          "text": "7b 14 Sam schrijft herhaal 3 keer: vooruit, en daaronder herhaal 3 keer: draai links. Doet de robot nog hetzelfde? (ja of nee) Nee 3 Beide stappenplannen uitschrijven en naast elkaar leggen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 7b, ja: verwart steeds opnieuw uitschrijven met een herhaling."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 7b, ja: denkt dat elke opdracht zijn eigen herhaling krijgt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 2a, 4 en 5a. De eerste twee minuten werkt iedereen alleen. Wat niet af is, is huiswerk."
+        },
+        {
+          "kind": "added",
+          "text": "De slide zegt het al: havo maakt opdracht 2, 3 en 4a, vwo opdracht 4a, 5a, 5c en 5d. De eerste twee minuten werkt iedereen alleen. Wie vastloopt, leest eerst een hint onderaan het werkblad. Wat niet af is, is huiswerk."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 Een stappenplan uitvoeren in de les a in de les"
+        },
+        {
+          "kind": "added",
+          "text": "2 Een stappenplan uitvoeren in de les a, alleen wie moment 5 fout had"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Korter schrijven met herhaal a in de les, b en c huiswerk in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "5 Waarom werkt het? (vwo) overslaan a in de les, b tot en met e huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "6 Een trap en een eigen opdracht (extra) wie klaar is wie klaar is"
+        },
+        {
+          "kind": "added",
+          "text": "4 Korter schrijven met herhaal a in de les, b en c huiswerk a in de les, b en c huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "5 Waarom werkt het? (vwo) overslaan a, c en d in de les, b en e huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "6 Kom je altijd terug? (extra) wie klaar is wie klaar is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: per vraag goed … %. Zet wie bij vraag 2 vastliep in D1.1 naast iemand die het goed had."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: per vraag goed … %. Zet wie bij vraag 2 vastliep in de eerste Python-les (D1.1) naast iemand die het goed had."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: schrijft zelf herhalingen (ook een rechthoek) en redeneert over stappenplannen in het algemeen: waarom een vierkant altijd sluit, dat één draaiopdracht genoeg is, en waarom m + k + 1 opdrachten niet korter kan. Dat is de aanloop naar correctheid en efficiëntie in B1."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: schrijft zelf herhalingen (ook een rechthoek) en redeneert over stappenplannen in het algemeen: waarom een vierkant altijd sluit, dat één draaiopdracht genoeg is, en waarom m + k + 1 opdrachten niet korter kan. Zo leren ze nagaan of iets klopt en niet korter kan."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Herhaling herhaling Een stuk dat je één keer opschrijft met herhaal ... keer erboven herhaal 4 keer: met drie regels eronder Dezelfde drie regels vier keer uitschrijven"
+        },
+        {
+          "kind": "added",
+          "text": "Herhaling herhaling Een stuk dat je één keer opschrijft met herhaal ... keer erboven herhaal 4 keer: met drie regels eronder Voor elke opdracht een eigen herhaal"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        }
+      ],
+      "path": "/les/S.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je geeft een robot zulke precieze opdrachten dat hij doet wat jij wilt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Ruil met je buur. Voer het stappenplan van je buur letterlijk uit met je vinger. Komt de robot op de vlag? ........"
+        },
+        {
+          "kind": "added",
+          "text": "Ruil met je buur. Voer zijn stappenplan precies uit met je vinger. Komt de robot op de vlag? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Klaar? Kan het met minder opdrachten? Leg uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voer het stappenplan van Noor uit. Waar eindigt de robot?"
+        },
+        {
+          "kind": "added",
+          "text": "Voer het stappenplan van Noor uit. Waar eindigt de robot? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Komt de robot van Daan op de vlag?"
+        },
+        {
+          "kind": "added",
+          "text": "Komt de robot van Daan op de vlag? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Herhaling. Een stuk dat zich herhaalt, schrijf je één keer op, met herhaal ... keer: erboven. Wat bij de herhaling hoort, springt in. Dit voorbeeld laat de robot een vierkant lopen:"
+        },
+        {
+          "kind": "added",
+          "text": "Herhaling. Een stuk dat zich herhaalt, schrijf je één keer op, met herhaal ... keer: erboven. De regels die herhaald worden, schrijf je iets naar rechts, onder herhaal. Dat heet inspringen. Een regel die niet inspringt, hoort niet bij de herhaling. Dit voorbeeld laat de robot een vierkant lopen:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 6: een trap en een eigen opdracht (extra)"
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "De robot staat op A1 en kijkt omhoog. Laat hem met een stappenplan van hoogstens vijf regels een trap lopen naar E5."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Bedenk een opdracht voor je buur. Teken in het raster een beginvakje met een pijltje, een vlag en drie kruisjes: vakjes waar de robot niet mag komen."
+        },
+        {
+          "kind": "removed",
+          "text": "A B C D E"
+        },
+        {
+          "kind": "removed",
+          "text": "5"
+        },
+        {
+          "kind": "removed",
+          "text": "4"
+        },
+        {
+          "kind": "removed",
+          "text": "3"
+        },
+        {
+          "kind": "removed",
+          "text": "2"
+        },
+        {
+          "kind": "removed",
+          "text": "1"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf zelf het kortste stappenplan op, voordat je de opdracht aan je buur geeft."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: kom je altijd terug? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "De robot staat op B2 en kijkt omhoog. Voorspel waar hij eindigt. Controleer het met je gum."
+        },
+        {
+          "kind": "added",
+          "text": "herhaal 4 keer:"
+        },
+        {
+          "kind": "added",
+          "text": "vooruit"
+        },
+        {
+          "kind": "added",
+          "text": "vooruit"
+        },
+        {
+          "kind": "added",
+          "text": "draai rechts"
+        },
+        {
+          "kind": "added",
+          "text": "vooruit"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Bedenk een stuk waarbij de robot na herhaal 4 keer niet terug is op zijn beginvakje."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer komt de robot na vier keer altijd terug? Leg uit. Denk aan een veld zonder rand."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Hoeveel rijen moet de robot omhoog? En hoeveel kolommen opzij?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Begin met drie keer vooruit. Dan staat hij op A4."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Leg na elke regel je gum neer. Welke kant wijst hij op?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij a: na vooruit en draai links staat hij op C2 en kijkt naar links."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Bij a: na regel 3 staat Noor op B3. Voer nu de rest uit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: tel de stappen van kolom B naar kolom E."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Welk groepje regels zie je steeds terugkomen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij a: zoek waar regel 1 en 2 samen terugkomen. Vergelijk dan de regels erna."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij een rechthoek: welk stuk komt twee keer terug?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: welke kant kijkt de robot na elke ronde op?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 3. Bij c: probeer met je gum uit welke kanten hij nog op kan kijken."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kijk na één ronde. Kijkt de robot nog dezelfde kant op?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij b: verander het aantal draaien in het stuk. Kijk welke kant hij na een ronde op kijkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        }
+      ],
+      "path": "/les/S.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je geeft een robot zulke precieze opdrachten dat hij doet wat jij wilt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Ruil met je buur. Voer het stappenplan van je buur letterlijk uit met je vinger. Komt de robot op de vlag? ........"
+        },
+        {
+          "kind": "added",
+          "text": "Ruil met je buur. Voer zijn stappenplan precies uit met je vinger. Komt de robot op de vlag? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e"
+        },
+        {
+          "kind": "added",
+          "text": "Klaar? Kan het met minder opdrachten? Leg uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Voer het stappenplan van Noor uit. Waar eindigt de robot?"
+        },
+        {
+          "kind": "added",
+          "text": "Voer het stappenplan van Noor uit. Waar eindigt de robot? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Komt de robot van Daan op de vlag?"
+        },
+        {
+          "kind": "added",
+          "text": "Komt de robot van Daan op de vlag? ........"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Herhaling. Een stuk dat zich herhaalt, schrijf je één keer op, met herhaal ... keer: erboven. Wat bij de herhaling hoort, springt in. Dit voorbeeld laat de robot een vierkant lopen:"
+        },
+        {
+          "kind": "added",
+          "text": "Herhaling. Een stuk dat zich herhaalt, schrijf je één keer op, met herhaal ... keer: erboven. De regels die herhaald worden, schrijf je iets naar rechts, onder herhaal. Dat heet inspringen. Een regel die niet inspringt, hoort niet bij de herhaling. Dit voorbeeld laat de robot een vierkant lopen:"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Opdracht 6: een trap en een eigen opdracht (extra)"
+        },
+        {
+          "kind": "removed",
+          "text": "a"
+        },
+        {
+          "kind": "removed",
+          "text": "De robot staat op A1 en kijkt omhoog. Laat hem met een stappenplan van hoogstens vijf regels een trap lopen naar E5."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Bedenk een opdracht voor je buur. Teken in het raster een beginvakje met een pijltje, een vlag en drie kruisjes: vakjes waar de robot niet mag komen."
+        },
+        {
+          "kind": "removed",
+          "text": "A B C D E"
+        },
+        {
+          "kind": "removed",
+          "text": "5"
+        },
+        {
+          "kind": "removed",
+          "text": "4"
+        },
+        {
+          "kind": "removed",
+          "text": "3"
+        },
+        {
+          "kind": "removed",
+          "text": "2"
+        },
+        {
+          "kind": "removed",
+          "text": "1"
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf zelf het kortste stappenplan op, voordat je de opdracht aan je buur geeft."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6: kom je altijd terug? (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a"
+        },
+        {
+          "kind": "added",
+          "text": "De robot staat op B2 en kijkt omhoog. Voorspel waar hij eindigt. Controleer het met je gum."
+        },
+        {
+          "kind": "added",
+          "text": "herhaal 4 keer:"
+        },
+        {
+          "kind": "added",
+          "text": "vooruit"
+        },
+        {
+          "kind": "added",
+          "text": "vooruit"
+        },
+        {
+          "kind": "added",
+          "text": "draai rechts"
+        },
+        {
+          "kind": "added",
+          "text": "vooruit"
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Bedenk een stuk waarbij de robot na herhaal 4 keer niet terug is op zijn beginvakje."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer komt de robot na vier keer altijd terug? Leg uit. Denk aan een veld zonder rand."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Hoeveel rijen moet de robot omhoog? En hoeveel kolommen opzij?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Begin met drie keer vooruit. Dan staat hij op A4."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Leg na elke regel je gum neer. Welke kant wijst hij op?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij a: na vooruit en draai links staat hij op C2 en kijkt naar links."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Bij a: na regel 3 staat Noor op B3. Voer nu de rest uit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij b: tel de stappen van kolom B naar kolom E."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Welk groepje regels zie je steeds terugkomen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij a: zoek waar regel 1 en 2 samen terugkomen. Vergelijk dan de regels erna."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Bij een rechthoek: welk stuk komt twee keer terug?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: welke kant kijkt de robot na elke ronde op?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 3. Bij c: probeer met je gum uit welke kanten hij nog op kan kijken."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Kijk na één ronde. Kijkt de robot nog dezelfde kant op?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij b: verander het aantal draaien in het stuk. Kijk welke kant hij na een ronde op kijkt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "S.1 Wat is informatica?"
+        }
+      ],
+      "path": "/les/S.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zelf proberen / S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "Zelf proberen / S.1 Wat is informatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Je ziet de hele kaart van wolf, geit en kool: 10 veilige toestanden met de overtochten ertussen, van BWGK | - (iedereen links) naar - | BWGK (iedereen rechts). Elke route van begin naar eind is een oplossing. Klik op Volgende: de routes lichten geel op."
+        },
+        {
+          "kind": "added",
+          "text": "Kan het in minder overtochten? Je ziet de hele kaart, van iedereen links tot iedereen rechts. Klik op Start en volg de gele routes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Uit les S.1 Wat is informatica? Een probleem oplossen zonder computer. Bekijk in de dia's."
+        },
+        {
+          "kind": "added",
+          "text": "Uit les S.1 Wat is informatica?. Bekijk in de dia's."
+        }
+      ],
+      "path": "/visualisaties/S.1/de-kortste-oplossing/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zelf proberen / S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "Zelf proberen / S.1 Wat is informatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Je ziet de hele kaart van wolf, geit en kool: 10 veilige toestanden met de overtochten ertussen, van BWGK | - (iedereen links) naar - | BWGK (iedereen rechts). Elke route van begin naar eind is een oplossing. Klik op Volgende: de routes lichten geel op."
+        },
+        {
+          "kind": "added",
+          "text": "Kan het in minder overtochten? Je ziet de hele kaart, van iedereen links tot iedereen rechts. Klik op Start en volg de gele routes."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Uit les S.1 Wat is informatica? Een probleem oplossen zonder computer. Bekijk in de dia's."
+        },
+        {
+          "kind": "added",
+          "text": "Uit les S.1 Wat is informatica?. Bekijk in de dia's."
+        }
+      ],
+      "path": "/visualisaties/S.1/de-kortste-oplossing/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zelf proberen / S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "Zelf proberen / S.1 Wat is informatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Je ziet de puzzel als kaart: elke toestand is een vakje (wie links | wie rechts; B is de boer, W de wolf, G de geit, K de kool), elke overtocht een lijn. Het begin is BWGK | -: iedereen links. Klik op Volgende: de kaart groeit stap voor stap."
+        },
+        {
+          "kind": "added",
+          "text": "Welke overtochten zijn veilig? Elk vakje toont wie links en wie rechts staat: B is de boer, W wolf, G geit, K kool. Klik op Start."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Uit les S.1 Wat is informatica? Een probleem oplossen zonder computer. Bekijk in de dia's."
+        },
+        {
+          "kind": "added",
+          "text": "Uit les S.1 Wat is informatica?. Bekijk in de dia's."
+        }
+      ],
+      "path": "/visualisaties/S.1/toestanden-en-overtochten/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Zelf proberen / S.1 Wat is informatica? Een probleem oplossen zonder computer"
+        },
+        {
+          "kind": "added",
+          "text": "Zelf proberen / S.1 Wat is informatica?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Je ziet de puzzel als kaart: elke toestand is een vakje (wie links | wie rechts; B is de boer, W de wolf, G de geit, K de kool), elke overtocht een lijn. Het begin is BWGK | -: iedereen links. Klik op Volgende: de kaart groeit stap voor stap."
+        },
+        {
+          "kind": "added",
+          "text": "Welke overtochten zijn veilig? Elk vakje toont wie links en wie rechts staat: B is de boer, W wolf, G geit, K kool. Klik op Start."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Uit les S.1 Wat is informatica? Een probleem oplossen zonder computer. Bekijk in de dia's."
+        },
+        {
+          "kind": "added",
+          "text": "Uit les S.1 Wat is informatica?. Bekijk in de dia's."
+        }
+      ],
+      "path": "/visualisaties/S.1/toestanden-en-overtochten/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
