@@ -1,4 +1,4 @@
-# Antwoorden M2.7: Soepel regelen
+# Antwoorden M2.7: Soepel regelen: een kamer op precies 20 graden
 
 Alle getallen komen uit `regelaar.py` (KP gezet zoals bij de opdracht, 60 minuten).
 
@@ -75,16 +75,18 @@ Voor de docent: dit onderdeel heet het integrerende deel van een PI-regelaar (P 
 
 ## Opdracht 5 (extra)
 
-Niet op een echte micro:bit geprobeerd (nakijken); op de computer met `sim_microbit.py` wel gedraaid.
+Niet op een echte micro:bit geprobeerd; op de computer met `sim_microbit.py` wel gedraaid.
 
 - a. (T1) KP 400 staat na 60 minuten op het middelste rijtje. KP 40 en 100 staan een rij eronder, KP 5, 10 en 20 onderaan (19 graden of lager).
 - b. (T1) Doorschieten: bij KP 100 en 400 komt de bovenste rij even aan bod (21,2 en 21,6 graden), bij KP 40 de rij net boven het midden (20,5).
+
+- c. (I) Nee. Tot en met KP 26 blijft de kamer onder 20, maar na 60 minuten staat ze hoogstens op 19,0. Voor 19,5 na 60 minuten is minstens KP 65 nodig, en dan komt de kamer tot 21,0. Dichter bij het doel kost dus doorschieten.
 
 ## Exit-ticket
 
 1. (T1) Doel 1. Afwijking 2, maal 25 is 50 procent. Veelgemaakte foute antwoorden: 25 (alleen KP), 450 (meting maal KP) en 2 (alleen de afwijking).
 2. (I) Doel 2. Op het doel is de afwijking 0, dus vraagt de regelaar 0 procent; de kamer verliest warmte, dus de temperatuur zakt weer. Er blijft een afwijking nodig om vermogen te krijgen. Veelgemaakt fout antwoord: "de verwarming is te zwak" of "er zit een fout in het programma".
-3. (T2) Doel 3. De blijvende afwijking wordt kleiner, maar de kamer schiet verder door en de regeling lijkt meer op aan/uit. Veelgemaakt fout antwoord: alleen "nauwkeuriger", zonder het doorschieten.
+3. (T2) Doel 3. De blijvende afwijking wordt groter (0,4 naar 1,3 graden) en de kamer schiet niet meer door het doel (hoogste 21,2 naar 19,5). Veelgemaakte foute antwoorden: "de afwijking wordt kleiner" (KP omgedraaid) of niets over het doorschieten.
 
 ## Wisbordvragen in de dia's
 

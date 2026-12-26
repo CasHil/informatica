@@ -322,8 +322,8 @@ Elk thema heeft 12 lessen. Meestal zijn er 10 voor havo en vwo en 2 verdiepende 
 | M2.4 | [Eindopdracht besturing 1: model en opstelling](lessen/M-physical-computing/M2-besturen/M2.4-model-en-opstelling/lesplan.md) | hv |
 | M2.5 | [Eindopdracht besturing 2: programmeren en testen](lessen/M-physical-computing/M2-besturen/M2.5-besturing-programmeren-en-testen/lesplan.md) | hv |
 | M2.6 | [Eindopdracht besturing 3: toets en demo](lessen/M-physical-computing/M2-besturen/M2.6-eindopdracht-systeem-bestuurt-proces/lesplan.md) | hv |
-| M2.7 | [Soepel regelen](lessen/M-physical-computing/M2-besturen/M2.7-soepel-regelen/lesplan.md) | v |
-| M2.8 | [Meer dingen tegelijk doen](lessen/M-physical-computing/M2-besturen/M2.8-meer-dingen-tegelijk-doen/lesplan.md) | v |
+| M2.7 | [Soepel regelen: een kamer op precies 20 graden](lessen/M-physical-computing/M2-besturen/M2.7-soepel-regelen/lesplan.md) | v |
+| M2.8 | [Meer taken tegelijk op één processor](lessen/M-physical-computing/M2-besturen/M2.8-meer-dingen-tegelijk-doen/lesplan.md) | v |
 
 #### N: Security
 

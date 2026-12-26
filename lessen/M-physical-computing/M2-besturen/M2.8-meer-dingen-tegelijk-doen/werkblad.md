@@ -1,6 +1,8 @@
-# Werkblad M2.8: Meer dingen tegelijk doen
+# Werkblad M2.8: Meer taken tegelijk op één processor
 
 Naam: ............................................  Klas: ..............
+
+**Dit leer je.** Je laat één programma een lamp bedienen en tegelijk op een knop letten.
 
 > **De programma's.** Je docent geeft je de bestanden. Ze draaien in Thonny of een andere editor, met de nagebootste micro:bit `sim_microbit.py` (die ken je al) en `taken_wereld.py`. Na 7 seconden stopt het programma en geeft een rapport: hoe vaak de lamp wisselde, hoe lang er tussen twee wissels zat en wat er met elke knopdruk gebeurde.
 >
@@ -91,3 +93,21 @@ Zet `taken_2_klok.py` op de micro:bit, met Mu of de online editor. Linksboven kn
 **a.** Wat zie je bij een heel korte knopdruk als de sleep 10 ms is? ........
 
 **b.** Wat zie je bij `sleep(1000)`? ........
+
+**c.** (extra, op de computer) Zet in `taken_2_klok.py` een sleep van meer dan 100 ms. Bestaat er zo'n sleep waarbij toch alle drie de drukken op tijd worden gezien? Zou je die veilig noemen? ........
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Gebruik de `laatste_knipper` van de rij erboven, niet die van het begin.
+- **Opdracht 1, hint 2.** Bij f: kijk in het programma hoe vaak de `if` van de lamp in één ronde draait.
+- **Opdracht 2, hint 1.** Bij c en d: zoek in het programma de langste `sleep`. Wanneer begint en eindigt die?
+- **Opdracht 2, hint 2.** Bij e: leg de twee bestanden naast elkaar en zoek in allebei naar `sleep`.
+- **Opdracht 3, hint 1.** Zoek in het programma alle regels over de lamp. Welke heb je voor de printtaak ook nodig?
+- **Opdracht 4, hint 1.** Teken eerst de toestanden rust en bezig. Wanneer ga je van de ene naar de andere?
+- **Opdracht 4, hint 2.** De eerste regel begint zo: `if not meting_bezig and ...:`
+- **Opdracht 5, hint 1.** Bij a: welke taken kunnen in dezelfde ronde aan de beurt zijn?
+- **Opdracht 5, hint 2.** Bij e en f: de lus kijkt op 10, 20, 30 ms. Schrijf de eerste drie wissels op.
+- **Opdracht 6, hint 1.** Druk zo kort als je kunt, en doe dat een paar keer.
+- **Opdracht 6, hint 2.** Bij c: probeer een paar waarden tussen 100 en 150. Kijk ook hoe lang de kortste druk duurt.
