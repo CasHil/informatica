@@ -127,7 +127,13 @@ Practicumlessen en projectlessen wijken hiervan af; het lesplan zegt dan waarom.
 
 Op de slide staan hoogstens vier korte punten (zeven woorden per punt, dertig woorden samen); de rest zeg ik.
 
-**Hulp in drie stappen.** Eerst een hint in de vorm van een vraag ("Wat moet je doen?", "Hoe controleer je dat?"), dan de eerste stap samen, pas daarna de uitleg. Die vragen stelt de docent; het werkblad heeft geen hulpkaart (helderheidsronde, december 2026). Hulp die de leerling echt nodig heeft, zoals een regel of een formule, staat als kader bij de opdracht.
+**Hulp in drie stappen.** Eerst een hint in de vorm van een vraag ("Wat moet je doen?", "Hoe controleer je dat?"), dan de eerste stap samen, pas daarna de uitleg. De eerste stappen staan ook als hints op het werkblad, zie "Hints" hieronder. Hulp die de leerling echt nodig heeft, zoals een regel of een formule, staat als kader bij de opdracht.
+
+**Dit leer je.** Onder de regel met naam en klas staat op elk werkblad één zin: `**Dit leer je.** …`, in gewone woorden, hoogstens twintig, zonder de ontdekking te verklappen. De site toont hem ook in de lessenlijst.
+
+**Hints.** Onderaan het werkblad staat `## Hints`, met per opdracht hoogstens drie punten in precies deze vorm: `- **Opdracht 2, hint 1.** …`. De eerste is een vraag of een aanwijzing waar je moet kijken, de laatste doet de eerste stap voor. Een hint verklapt het antwoord niet. De site zet elke hint dichtgevouwen onder zijn opdracht en stopt met bouwen als de vorm niet klopt; op papier staan ze achteraan.
+
+**Extra opdracht.** De laatste opdracht heet `(extra)` en vraagt verder denken, geen meer van hetzelfde.
 
 **Differentiatie.** Elke opdracht in de tabel van "Zelfstandig werken" heeft een soort: `demo` (voordoen), `vastzetting` (oefenen met hetzelfde type), `verdieping` (nieuwe situatie) of `synthese` (zelf iets bouwen of beredeneren). Een les met meerdere routes mag de leerling de route laten kiezen na een zelfcheck met sterren. De routes houden elke leerling in de zone van de naaste ontwikkeling: de opdracht is net te moeilijk om zonder steun te doen, en de steun (voorbeeld, aanvullen, leeg) bouwt af. Zo blijft de uitdaging passen bij wat de leerling kan (flow).
 
@@ -198,7 +204,7 @@ Een les is klaar als alle punten kloppen.
 - [ ] `antwoorden.md` zet een RTTI-label (R, T1, T2 of I) bij elke vraag van het exit-ticket en elke opdracht van het werkblad.
 - [ ] De misconceptietabel heeft de kolommen Misconceptie, Herkennen, Voorkomen, Herstellen en Bron. De tabel `Begrippen` noemt één vaste term per kernbegrip, en de slides en het werkblad gebruiken die term.
 - [ ] In een programmeerles gaan de opdrachten per nieuwe constructie van traceren via uitleggen naar schrijven, bouwt de steun af (voorbeeld, aanvullen, leeg), komt er een aanpasopdracht vóór de eerste lege opdracht (PRIMM) en zijn tweetallen met bestuurder en navigator door de docent samengesteld.
-- [ ] Het werkblad volgt "Helderheid": één handeling per vraag, geen labels voor de docent, geen hulpkaart, alles wat de leerling nodig heeft staat erop.
+- [ ] Het werkblad volgt "Helderheid": één handeling per vraag, geen labels voor de docent, hints onderaan, alles wat de leerling nodig heeft staat erop.
 - [ ] Een spel of hulpmiddel in de les noemt het doel dat het dient. Is er geen doel, dan vervalt het.
 - [ ] Motivatie: de les zegt waarom de stof ertoe doet (relevantie), heeft een uitdaging op het niveau van de route (uitdaging), laat de leerling ergens kiezen, zoals de route of een extra opdracht (keuze), en geeft binnen de les terugkoppeling (feedback).
 
@@ -240,7 +246,7 @@ Zo breng je een bestaande les op één lijn met dit model. Voorbeeld: [B1.3](les
 7. **[L] Begeleide inoefening.** Zeg in één zin dat iedereen antwoordt, dat ik minstens drie seconden wacht en de beurt willekeurig geef, en dat "zijn er vragen?" niet het controlemoment is. Zorg dat elk controlemoment onder de 80% een vervolgactie heeft.
 8. **[L, S] Zelfstandig werken.** Schrijf de zes punten van de instructie (wat, hoe, hoe lang, hulp, wat gebeurt met het werk, wat als je klaar bent) in het lesplan, met twee minuten zonder hulp. Zet ze ook op de "Nu jij"-slide: hoogstens vier punten van zeven woorden en dertig woorden samen, met de bestaande timer. Laat de bestaande routes en minuten staan.
 9. **[L] Opdrachtentabel.** Voeg de kolom `Soort` toe (demo, vastzetting, verdieping, synthese). Voeg één feedbackvraag op het niveau van de aanpak toe, en zeg wat leerlingen onder de 80% doen: eerst met mij aan de makkelijkste opdracht.
-10. **[W] Werkblad.** Vervangen door de helderheidsronde hieronder: geen hulpkaart en geen labels op het werkblad. Zet de opdrachten per constructie van traceren via uitleggen naar schrijven als dat zonder herschrijven kan.
+10. **[W] Werkblad.** Vervangen door de helderheidsronde hieronder: hints onderaan en geen labels op het werkblad. Zet de opdrachten per constructie van traceren via uitleggen naar schrijven als dat zonder herschrijven kan.
 11. **[L, A] Exit-ticket.** Zet bij elke vraag het doel. Voeg in het lesplan een regel toe waarin ik na de les het percentage per antwoord noteer ("Goed … %, fout … %") en wat ik dan aan het begin van de volgende les doe. Beloof niets over de inhoud van de volgende les dat daar niet staat. Zet in `antwoorden.md` de veelgemaakte foute antwoorden bij de vraag.
 12. **[A] RTTI.** Zet achter elke opdrachtletter en elke exit-ticketvraag in `antwoorden.md` een label: (R), (T1), (T2) of (I). Een vraag als "Wat snap je nog niet?" krijgt geen label.
 13. **[L] Misconcepties.** Maak van de tabel `Misconceptie | Herkennen | Voorkomen | Herstellen | Bron`. De oude kolom "Wat helpt" wordt Herstellen. Verzin Voorkomen en Bron niet: een bron is een echte, geopende verwijzing; zonder bron gaat de rij eruit. Voeg boven de tabel een tabel `Begrippen` toe voor de twee of drie kernbegrippen, met één vaste term per begrip. Controleer dat de slides en het werkblad die term gebruiken.
@@ -253,7 +259,7 @@ Zo breng je een bestaande les op één lijn met dit model. Voorbeeld: [B1.3](les
 
 Casper (12 december 2026): leerlingen en docenten mogen op geen enkel moment twijfelen wat er van ze gevraagd wordt. Duidelijkheid gaat boven alles, en teksten en opdrachten gaan terug naar het minimum. Waar deze regels botsen met iets hierboven, gelden deze.
 
-- **Werkblad.** Eén handeling per vraag, met het werkwoord vooraan. De kop zegt wat je doet; `(vwo)`, `(havo)` of `(extra)` staat in de kop als een opdracht niet voor iedereen is. Geen labels voor de docent (traceren, vastzetting, RTTI, huiswerk) en geen hulpkaart. Een regel, formule of voorbeeld die de leerling nodig heeft, staat als kader bij de opdracht. Alles om in te vullen staat op het blad. Hoogstens zeven opdrachten.
+- **Werkblad.** Eén handeling per vraag, met het werkwoord vooraan. De kop zegt wat je doet; `(vwo)`, `(havo)` of `(extra)` staat in de kop als een opdracht niet voor iedereen is. Geen labels voor de docent (traceren, vastzetting, RTTI, huiswerk). Een regel, formule of voorbeeld die de leerling nodig heeft, staat als kader bij de opdracht. Alles om in te vullen staat op het blad. Hoogstens zeven opdrachten.
 - **Lesplan.** De elf koppen blijven. Spreek de docent aan met "je". Elk deel bij een slide begint met `**Slide 8, 6 minuten.**`. Hoogstens drie zinnen per alinea; stappen als genummerde lijst. Niets dubbel, geen verantwoording die de docent niet nodig heeft. Wat vervalt bij tijdgebrek staat als kader `> **Loopt de les uit?** …` onder het lesverloop.
 - **Geen "verzonnen".** Een app, persoon of dataset in een voorbeeld hoeft dat label niet.
 - **Kleuren.** Decks en visualisaties gebruiken het merk van de site (indigo, crème, zonnebloem; `addon/styles/merk.css`). Noem in tekst geen kleur die op het scherm anders is.

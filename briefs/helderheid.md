@@ -21,7 +21,7 @@ Verander niets aan de inhoud van de les: dezelfde leerdoelen, dezelfde ontdekkin
 - **Eén handeling per vraag.** Elke vraag (`**a.**`) vraagt één ding, met een werkwoord vooraan: "Vul de tabel in.", "Wat print deze regel?", "Leg uit waarom …". Twee dingen vragen mag alleen als ze direct samenhangen ("Wat gaat er mis? En waarom gaat het bij 23 wel goed?").
 - **Kop zegt wat je doet.** `## Opdracht 3: hoeveel vergelijkingen?`, niet `## Opdracht 3: voorspellen`. Een opdracht die niet voor iedereen is, krijgt dat in de kop: `(vwo)`, `(havo)` of `(extra)`.
 - **Geen labels voor de docent.** Geen "(traceren)", "(vastzetting)", "(T1)", "(schrijven, huiswerk)" op het werkblad. Die horen in het lesplan of in `antwoorden.md`.
-- **Geen hulpkaart** met reflectievragen. Hulp die de leerling echt nodig heeft (een regel, een formule, een voorbeeld) staat in een kader vlak boven of in de opdracht: `> **Zo werkt één ronde.** …`. Hoogstens twee kaders per werkblad.
+- **Hints onderaan**, zoals "Hints" in `lesmodel.md` voorschrijft. Hulp die de leerling echt nodig heeft (een regel, een formule, een voorbeeld) staat in een kader vlak boven of in de opdracht: `> **Zo werkt één ronde.** …`. Hoogstens twee kaders per werkblad.
 - **Alles staat erop.** De lijst, de code, de tabel om in te vullen. Geen verwijzing naar een slide of naar "de les" als de leerling daar iets uit moet halen dat niet op het blad staat. Wil je dat de leerling iets invult, geef dan een tabel of een stippellijn.
 - **Geen "verzonnen".** Een verzonnen app, persoon of dataset is gewoon een app, persoon of dataset. Schrap "(verzonnen)", "een verzonnen …", "de testers zijn verzonnen" en dergelijke overal: werkblad, slides, notities, lesplan, antwoorden, `verkennen.json` en tekst in componenten. Een lesplan mag één keer zeggen dat geen echte merken of personen gebruikt zijn, als dat ertoe doet.
 - **Minder is meer.** Hoogstens zeven opdrachten. Schrap een opdracht die hetzelfde oefent als een andere, en een deelvraag die alleen herhaalt. Een extra oefening voor wie het lastig vindt, wordt een voorbeeld dat de docent op het bord doet (zet dat in het lesplan).
@@ -46,7 +46,7 @@ De elf vaste koppen en de koptabel blijven (`check_lessen.py`). Daarbinnen:
 
 - Kop hoogstens tien woorden, tekst onder de kop hoogstens dertig woorden, lijsten hoogstens vier punten (zie `AGENTS.md` en `../slidev-brand/DESIGN.md`).
 - Een opdracht-slide zegt precies wat de leerling doet, met de opdrachtnummers van het nieuwe werkblad.
-- Geen "verzonnen", geen verwijzing naar een hulpkaart.
+- Geen "verzonnen".
 
 ## Visualisaties (`verkennen.json`)
 
