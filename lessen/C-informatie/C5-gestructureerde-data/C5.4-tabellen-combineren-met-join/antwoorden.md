@@ -210,6 +210,8 @@ WHERE cijfers.cijfer_id IS NULL;
 
 **b.** (T1) Een afwijkend aantal betekent meestal: een ON-regel met twee verkeerde kolommen, een vergeten ON-regel (te veel rijen) of een vergeten JOIN (een kolom die niet bestaat).
 
+**c.** (I) Ja. Met de sleutel heeft elk cijfer precies één partner: 24 rijen. Is de ON-regel voor meer dan één rij waar, dan krijgt een cijfer meer partners. Bijvoorbeeld `JOIN vakken ON vakken.vak_id <= cijfers.vak_id` geeft 46 rijen (10 keer 1, 6 keer 2 en 8 keer 3), en `ON cijfers.cijfer > 0` geeft 96 rijen (24 keer 4). Goed is elke ON-regel met een kloppende voorspelling.
+
 ## Exit-ticket
 
 1. (T1) `cijfers.vak_id = vakken.vak_id` (doel 1). Wie `vakken.vak_id = cijfers.vak_id` schrijft, heeft het ook goed: de volgorde van de twee kanten maakt niet uit. Veelgemaakte fouten: `cijfers.cijfer = vakken.vak_id` (een cijfer met een nummer vergeleken) en `cijfers.vak_id = vakken.naam` (een sleutel met een naam).

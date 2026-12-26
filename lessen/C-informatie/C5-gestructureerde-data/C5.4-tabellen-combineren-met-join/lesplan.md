@@ -26,13 +26,13 @@ De doelen komen pas op slide 6, na de ontdekking: de klas zoekt eerst met de han
 
 Aanname: de klas kent uit C5.1 tot en met C5.3 de schooldatabase, `SELECT`, `FROM`, `WHERE`, `ORDER BY`, `COUNT(*)` en `GROUP BY`. C5.3 kondigde JOIN aan: je wilt de naam van het vak zien, en die staat in een andere tabel. `COUNT(kolom)` en `LEFT JOIN` zijn nieuw en alleen voor vwo.
 
-Woorden: **JOIN** (twee tabellen koppelen), **ON** (de regel die zegt welke rijen bij elkaar horen), **partner** (de rij in de andere tabel met dezelfde sleutelwaarde; nieuw en informeel), **tabelnaam.kolomnaam**, **LEFT JOIN** (vwo).
+Woorden: **JOIN** (twee tabellen koppelen), **ON** (de regel die zegt welke rijen bij elkaar horen), **partner** (de rij in de andere tabel met dezelfde sleutelwaarde), **tabelnaam.kolomnaam**, **LEFT JOIN** (vwo).
 
 ## Lesverloop in één oogopslag
 
 | Tijd | Fase | Slide | Wat de docent doet | Wat de leerling doet |
 | --- | --- | --- | --- | --- |
-| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over `WHERE` | Schrijft een letter op |
+| 0:00 | Voorkennis activeren | 2 | Wisbordvraag over `WHERE` (uit C5.2) | Schrijft een letter op |
 | 0:03 | Ontdekken | 3, 4, 5 | Geeft vier onvoldoendes: wie en welk vak? | Zoekt in tweetallen de partners op papier |
 | 0:11 | Leerdoelen | 6 | Noemt de drie doelen | Luistert |
 | 0:12 | Voordoen en controle 1 | 7, 8 | Bouwt de query met `JOIN` en `ON` op, hardop | Zegt mee, houdt het bordje omhoog |
@@ -44,7 +44,7 @@ Woorden: **JOIN** (twee tabellen koppelen), **ON** (de regel die zegt welke rije
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 5 minuten, en de klas zegt mee.
 
-> **Loopt de les uit?** Sla slide 13 over; vwo leest het voorbeeld bij opdracht 5 op het werkblad. Kort het zelfstandig werken in tot 6 minuten: havo 3b en 4a, vwo 3b en 5a. Sla controle 3 en het exit-ticket nooit over.
+> **Loopt de les uit?** Sla slide 13 over (alleen vwo-stof); vwo leest het voorbeeld bij opdracht 5 op het werkblad. Kort het zelfstandig werken in tot 6 minuten: havo 3b en 4a, vwo 3b en 5a. Sla controle 3 en het exit-ticket nooit over.
 
 ## Voorkennis activeren
 
@@ -55,7 +55,7 @@ Het langste stuk uitleg achter elkaar is het voordoen op slide 7: 5 minuten, en 
 - C (24): vergeet dat `WHERE` rijen weghaalt.
 - A (3): heeft een rij overgeslagen. Tel samen: 4,5, 5,0, 4,0 en 5,0.
 
-Vraag daarna mondeling (D1.16): "`cijfers = {"Daan": 4.5, "Sam": 6.5}`. Wat geeft `cijfers["Daan"]`?" 4.5: je zoekt op een sleutel, niet op een plek. Dat heb je straks nodig bij de partners.
+Vraag daarna mondeling (uit D1.16, over dictionaries): "`cijfers = {"Daan": 4.5, "Sam": 6.5}`. Wat geeft `cijfers["Daan"]`?" 4.5: je zoekt op een sleutel, niet op een plek. Dat heb je straks nodig bij de partners.
 
 Zeg: "Deze vier rijen gebruiken we nu."
 
@@ -86,15 +86,7 @@ Verwacht bij opdracht 1: Daan Wiskunde, Milan Wiskunde, Ravi Engels, Ravi Inform
 
 **Slide 7, 5 minuten.** De query die de klas net met de hand deed. Eén klik per denkstap: eerst waar je begint, dan wat je erbij haalt, dan hoe ze bij elkaar horen.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| bij aankomst | "Dit is de vraag van net: de voornaam erbij, bij de cijfers onder een 5,5." |
-| 1 | "Ik begin bij de tabel waar de cijfers staan: cijfers." |
-| 2 | "Ik haal leerlingen erbij met JOIN. Welke rij hoort bij welke? Dat zeg ik na ON: leerling_id in cijfers is gelijk aan leerling_id in leerlingen. Dat deden jullie net met je vinger." |
-| 3 | "Nu kies ik kolommen uit allebei de tabellen. Ik zet de tabelnaam ervoor, want leerling_id bestaat in twee tabellen." |
-| 4 | "WHERE doet wat het al deed: alleen de onvoldoendes." |
-
-Zeg bij klik 2 dat de volgorde van de twee kanten van het `=` niet uitmaakt. Dat scheelt discussie bij het nakijken.
+De zinnen per klik staan in de notities. Bij klik 2 zeg je ook dat de volgorde rond het `=` niet uitmaakt. Dat scheelt discussie bij het nakijken.
 
 **Slide 9, 3 minuten.** Een tweede JOIN. Klik 1: "Ik wil ook de naam van het vak. Zelfde patroon: JOIN, dan ON, nu met vak_id." Klik 2 en 3: de starttabel (cijfers, met beide nummers) en pas dan SELECT.
 
@@ -134,7 +126,7 @@ Wat de foute antwoorden betekenen:
 
 **Slide 15, 11 minuten.** Begin pas als controle 3 en 4 goed gingen. Zo niet, doe 2c eerst klassikaal.
 
-De slide noemt de route: havo 3a tot en met 3c en 4a tot en met 4c, vwo 3b tot en met 3e en 5a tot en met 5c. Iedereen werkt alleen, op papier, de eerste twee minuten zonder hulp. Wie klaar is, maakt 4d of 5d. Een computer opstarten kost drie minuten, dus opdracht 6 is huiswerk.
+De slide noemt de route: havo 3a tot en met 3c en 4a tot en met 4c, vwo 3b tot en met 3e en 5a tot en met 5c. Iedereen werkt alleen, op papier, de eerste twee minuten zonder hulp. Wie klaar is, maakt 4d of 5d. Wie vastzit, leest een hint achter op het werkblad. Een computer opstarten kost drie minuten, dus opdracht 6 is huiswerk.
 
 | Opdracht | Soort | Inhoud | Havo | Vwo |
 | --- | --- | --- | --- | --- |
@@ -151,7 +143,7 @@ De slide noemt de route: havo 3a tot en met 3c en 4a tot en met 4c, vwo 3b tot e
 
 Wie bij controle 3 of 4 fout zat, werkt eerst met jou aan 2c of 3a. Vraag bij het rondlopen "Wat is je volgende stap?" of, bij 3b en 4c, "Hoe controleer je dat het aantal rijen klopt?".
 
-**Huiswerk:** havo ongeveer 15 minuten (3d, 3e en 6, met 4d als extra), vwo ongeveer 15 minuten (6, met 5d als extra).
+**Huiswerk:** havo ongeveer 15 minuten (3d, 3e en 6, met 4d als extra), vwo ongeveer 15 minuten (6, met 5d als extra). Zonder computer telt de leerling bij opdracht 6 de rijen met de hand na in de tabellen; 6c gaat ook op papier.
 
 ## Afsluiting (exit-ticket)
 
@@ -190,7 +182,7 @@ Na de les: vraag 1 goed … %. Vraag 2: goed … %, "het koppelt de tabellen" �
 ## Materiaal
 
 - De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling, met de tabellen onderaan.
-- Wisbordjes en stiften, briefjes voor het exit-ticket.
+- Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. In de les is geen computer nodig.
 - `schooldb.sql` is dezelfde database als bij C5.1; `vraag.py` is het programma uit C5.2 (opdracht 6).
-- De foutmelding `ambiguous column name: leerling_id` is de tekst van SQLite, vanaf de eerste versie 3; andere databases (MySQL, PostgreSQL) formuleren dit anders ("is ambiguous"), maar de oorzaak is gelijk. `vraag.py` vraagt Python 3.8 of nieuwer (`:=`). Er staan geen Python-foutmeldingen in de les. De SQLite-melding is gecontroleerd met SQLite 3.53; oudere versies kunnen andere woorden gebruiken voor sommige meldingen, maar bij deze melding niet.
+- De melding `ambiguous column name: leerling_id` komt van SQLite; andere databases verwoorden hem anders. `vraag.py` vraagt Python 3.8 of nieuwer.
 - Slide 4 is een klikanimatie: je kunt terugklikken en naar de slide springen.

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, domein C Informatie, subdomein C5 Gestructureerde da
 layout: cover
 ---
 
-# Tabellen combineren
+# SQL: tabellen combineren met JOIN
 
-JOIN: een query (zoekopdracht) over meer tabellen
+Wie haalde welke onvoldoende?
 
 <!--
 Les C5.4. Vorige les: C5.3 SQL: sorteren, tellen en groeperen. Volgende les: C5.5 Practicum SQL: van vraag naar query.
@@ -50,7 +50,7 @@ Dan: "Deze vier rijen gebruiken we nu."
 | 17 | 7 | 2 | 4,0 |
 | 24 | 7 | 3 | 5,0 |
 
-Zoek het uit met de andere tabellen. Werkblad, opdracht 1.
+Zoek het in tweetallen uit: werkblad, opdracht 1.
 
 <!--
 ONTDEKKEN (0:03 tot 0:08). Tweetallen, 5 minuten, op papier. Op het werkblad staan ook de tabellen leerlingen en vakken.
@@ -64,7 +64,7 @@ Verwacht: Daan Wiskunde, Milan Wiskunde, Ravi Engels, Ravi Informatica.
 clicks: 4
 ---
 
-# Zo zocht je: bij elke rij hoort een partner
+# Hoe zocht je de naam en het vak?
 
 <JoinSpoor />
 
@@ -96,9 +96,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Koppelen: je schrijft een query met JOIN
-- Uitleggen: je zegt wat ON doet
-- Voorspellen: je noemt het aantal rijen
+- Tabellen koppelen met JOIN
+- Uitleggen wat de regel na ON doet
+- Voorspellen hoeveel rijen een JOIN geeft
 
 </Stagger>
 
@@ -125,7 +125,7 @@ WHERE cijfers.cijfer < 5.5;
 UITLEG stap 1 en VOORDOEN (0:12 tot 0:17). Eén nieuw idee: JOIN ... ON. Eén klik per denkstap.
 Bij aankomst (alles): "Dit is de vraag van net: de voornaam erbij, bij de cijfers onder een 5,5."
 Klik 1 (regel 2): "Ik begin bij de tabel waar ik mee start: cijfers. Daar staan de cijfers."
-Klik 2 (regel 3 en 4): "Ik haal er leerlingen bij met JOIN. Maar welke rij hoort bij welke? Dat zeg ik na ON: de leerling_id in cijfers moet gelijk zijn aan de leerling_id in leerlingen. Dat is wat jullie net met je vinger deden."
+Klik 2 (regel 3 en 4): "Ik haal er leerlingen bij met JOIN. Maar welke rij hoort bij welke? Dat zeg ik na ON: de leerling_id in cijfers moet gelijk zijn aan de leerling_id in leerlingen. Dat is wat jullie net met je vinger deden." Ik zeg erbij dat de volgorde aan de twee kanten van = niet uitmaakt.
 Ik loop de query regel voor regel na en zeg de waarden hardop: leerling_id 3 in cijfers, leerling_id 3 in leerlingen: dat is Daan. Wie afhaakt, ziet eerst de gele rijen van slide 4 terug.
 Verbinding: de gele rijen van slide 4 en de ON-regel zijn twee weergaven van hetzelfde zoeken.
 Klik 3 (regel 1): "Nu mag ik kolommen uit allebei de tabellen kiezen. Ik schrijf er de tabelnaam voor, want leerling_id bestaat in twee tabellen."
@@ -263,9 +263,9 @@ Resultaat: 8 rijen, Fenna 0. Havo: zeg dat het bestaat en dat het er is voor als
 clicks: 1
 ---
 
-# Samen: hoeveel rijen geeft 2c op het werkblad?
+# Hoeveel rijen verwacht je bij opdracht 2c?
 
-Welke docent, welk vak en welk cijfer hoort bij Ravi?
+Welke docent, welk vak en welk cijfer horen bij Ravi?
 
 <Keuze :opties="['2', '3', '4', '8']" :goed="1" />
 
@@ -286,20 +286,18 @@ Minder dan 80% goed: 2c samen op het bord opbouwen voor ik de klas loslaat.
 
 - Havo: 3a tot en met 3c, 4a tot en met 4c
 - Vwo: 3b tot en met 3e, 5a tot en met 5c
-- Eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
+- Alleen, op papier, eerst zonder hulp
+- Vast? Lees een hint, dan je buur
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Dan 4d (havo) of 5d (vwo).
 
-Alleen, op papier. Klaar? Dan 4d of 5d.
-
-</div>
+Thuis havo: 3d, 3e en 6. Thuis vwo: 6.
 
 <Timer :minuten="11" />
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Begin pas als controle 4 goed ging. Anders doe ik eerst 2c klassikaal op het bord.
-Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (4d of 5d).
+Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (een hint op het werkblad, dan je buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (4d of 5d).
 Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan 2c of 3a. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat het aantal rijen klopt?".
 Op papier. Een computer opstarten kost zo drie minuten: dat is huiswerk, met de database van C5.1 tot en met C5.3.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
@@ -311,12 +309,12 @@ Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden.
 
 1. Maak af: `FROM cijfers JOIN vakken ON ...`
 2. Wat doet de regel na ON?
-3. Staat Fenna, zonder cijfers, in het resultaat van een JOIN?
+3. Staat Fenna, zonder cijfers, in het resultaat van een JOIN? Waarom?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:46 tot 0:49). Op een briefje, naam erop, inleveren bij de deur.
-1 is doel 1: cijfers.vak_id = vakken.vak_id. 2 is doel 2: de regel zegt welke rijen bij elkaar horen: de sleutel in de ene tabel is gelijk aan de sleutel in de andere. 3 is doel 3: nee, ze heeft geen partner. Vwo: en met LEFT JOIN wel. Ik zeg erbij dat ze bij vraag 3 ook uitleggen waarom.
+1 is doel 1: cijfers.vak_id = vakken.vak_id. 2 is doel 2: de regel zegt welke rijen bij elkaar horen: de sleutel in de ene tabel is gelijk aan de sleutel in de andere. 3 is doel 3: nee, ze heeft geen partner. Vwo: en met LEFT JOIN wel.
 Na de les noteer ik per antwoord het percentage. Heeft minder dan 80% vraag 3 goed, dan begin ik C5.5 met één voorbeeld waarbij een JOIN een leerling laat verdwijnen.
 -->
 

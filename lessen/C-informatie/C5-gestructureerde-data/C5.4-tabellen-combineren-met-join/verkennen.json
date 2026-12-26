@@ -13,7 +13,7 @@
         "uitleg": "In leerlingen heeft elke rij een eigen nummer (leerling_id): de primaire sleutel. In cijfers staat zo'n nummer bij elk cijfer als verwijzing naar die leerling. Voor vakken werkt het hetzelfde met vak_id."
       }
     ],
-    "intro": "Links staan de vier onvoldoendes uit cijfers, met alleen nummers. Rechts staan de tabellen leerlingen en vakken. Klik op **Volgende**: bij elk cijfer worden de partners met hetzelfde nummer geel en komen ze samen in één resultaatrij.",
+    "intro": "Welke naam hoort bij welk nummer? Links staan vier onvoldoendes, rechts de leerlingen en vakken. Klik op **Start** en kijk welke rijen geel worden.",
     "stappen": 4,
     "onderschriften": [
       "Links de vier onvoldoendes uit cijfers, rechts de tabellen leerlingen en vakken. Het resultaat is nog leeg: daarin komen straks voornaam, vak en cijfer.",
@@ -60,7 +60,7 @@
         "uitleg": "Een JOIN die alle rijen van de linkertabel houdt, ook als er geen partner is. De ontbrekende kolommen blijven dan leeg (`NULL`)."
       }
     ],
-    "intro": "Je ziet de tabellen leerlingen en vakken, met achter elke naam hoeveel cijfers ernaar verwijzen. Een gewone **JOIN** houdt alleen rijen met een partner. Klik op **Volgende** en let op wie wegvalt.",
+    "intro": "Wie verdwijnt er bij een JOIN? Je ziet de tabellen leerlingen en vakken, met het aantal cijfers. Klik op **Start** en let op wie wegvalt.",
     "stappen": 3,
     "opdrachten": [
       {
