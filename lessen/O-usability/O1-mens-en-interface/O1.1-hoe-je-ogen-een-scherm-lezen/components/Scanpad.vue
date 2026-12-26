@@ -32,7 +32,7 @@ const gedachten = [
   'Dikgedrukt, vlak onder de titel.',
   'Een groot vlak met een vorm erin.',
   'Klein, maar het staat bij de knop.',
-  'Daar kijkt bijna niemand naar: het kleine lettertje en het menu.',
+  'Bijna niemand ziet het menu en de kleine letters.',
 ]
 const lijn = computed(() => punten.value.slice(0, Math.min(k.value, 5)).map(p => `${p.x},${p.y}`).join(' '))
 </script>
