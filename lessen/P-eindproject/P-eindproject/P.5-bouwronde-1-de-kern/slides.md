@@ -277,8 +277,9 @@ Vast? Eerst je groep, dan ik.
 PRACTICUM, deel 1 (0:15 tot 0:29). Werkblad opdracht 2 tot en met 5.
 Ik zeg de zes punten: wat (opdracht 2 tot en met 5), hoe (in de groep, de eerste twee minuten zonder hulp: dat is de stand-up), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik loop langs het bord) en klaar (de volgende taak van het bord).
 Eén ding nieuw in het geraamte: een eigen bestand importeer je net als `random` (`import logica`, dan `logica.percentage(s)`, zonder `.py`, dezelfde map). Dat staat met een voorbeeld op het werkblad bij opdracht 5; ik zeg het in één zin hardop bij de groepen die erom vragen.
-Stand-up: twee minuten, staand, de planner houdt de tijd. Drie vragen per persoon, een zin per vraag. De planner noteert blokkades op het bord.
+Stand-up: twee minuten, staand, de planner houdt de tijd. Drie vragen per persoon, een zin per vraag. De planner noteert blokkades op het bord. Teken tijdens de stand-up de planning van P.4 af.
 Het delen zet de docent vooraf klaar, de leerlingen volgen de stappen van het werkblad. Wie vastloopt, kijkt eerst op het werkblad, vraagt dan de buur en dan mij.
+Voor opdracht 5a geef ik de map voorbeeld; die hoeven ze niet over te typen.
 Het geraamte bouwen ze samen op één scherm: één typer, drie meelezers, zoals in D1.23. De functiekaarten uit P.3 liggen op tafel. Per onderdeel een bestand, met een voorlopige versie. Daarna vastleggen en delen. Iedereen haalt het geraamte op en voert uit.
 Om 0:21 help ik eerst wie het delen nog niet werkend heeft. Om 0:26 help ik eerst wie nog geen draaiend geraamte heeft. Meestal ontbreekt een `import`.
 Tijden: stand-up twee minuten, dunste lijn kiezen één, delen opzetten drie, geraamte acht.

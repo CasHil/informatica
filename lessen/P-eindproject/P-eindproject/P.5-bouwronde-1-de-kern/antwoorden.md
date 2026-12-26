@@ -163,4 +163,4 @@ Niet in deze les: een speler zonder trainingen (0 van 0) geeft `ZeroDivisionErro
 ## Materiaalcontrole
 
 - Het geraamte van de aanwezigheidslijst (vier bestanden), de uitvoer met voorlopige en met echte `percentage`, en de test zijn uitgevoerd met Python 3.13.
-- De delen-opdrachten (`clone`, `pull`, `push`) en de weigering met `rejected` zijn in een proefopstelling met twee computers en een gedeelde repository uitgevoerd; de melding hierboven komt daaruit. **Nakijken:** de knoppen en menu's van het gekozen programma.
+- De delen-opdrachten (`clone`, `pull`, `push`) en de weigering met `rejected` zijn in een proefopstelling met twee computers en een gedeelde repository uitgevoerd; de melding hierboven komt daaruit. De knoppen en menu's verschillen per programma en staan hier niet.

@@ -8,7 +8,7 @@ Opdracht 2 en 6 doe je eerst alleen. De andere opdrachten doe je met je groep.
 
 ## Opdracht 1: welke drie vakjes bouw je eerst? (groep)
 
-In ronde 1 bouwen jullie maar drie van de negen vakjes. Een vakje is één eis in één onderdeel, werk voor één persoon in één les. Kleur de drie die jullie kiezen.
+Dit is Noors aanwezigheidslijst: M1 percentages tonen, M2 een training invoeren, M3 een speler toevoegen. In ronde 1 bouw je maar drie van de negen vakjes. Een vakje is één eis in één onderdeel, werk voor één persoon in één les. Kleur de drie vakjes die jullie zouden kiezen.
 
 | | M1 tonen | M2 invoeren | M3 toevoegen |
 | --- | --- | --- | --- |
@@ -106,7 +106,7 @@ scherm.toon_percentages(gegevens.spelers)
 
 Onderzoek eerst dit voorbeeld.
 
-**a.** Wat print `hoofd.py` met dit geraamte? Schrijf je voorspelling op. Typ de vier bestanden over en voer `hoofd.py` uit. Klopt het?
+**a.** Je docent geeft je de map `voorbeeld`. Zet hem naast de map van je groep, niet erin. Wat print `hoofd.py` met dit geraamte? Schrijf je voorspelling op. Voer `hoofd.py` dan uit. Klopt het?
 
 ...............................................................................................
 
@@ -147,6 +147,10 @@ print("Alle tests geslaagd")
 ```
 
 Slagen alle tests, dan staat er `Alle tests geslaagd`. Slaagt een test niet, dan krijg je een `AssertionError` met de regel van die test.
+
+Iedereen zet tests in hetzelfde bestand. Doe dat om de beurt: haal op, zet jouw regels boven de `print`, leg vast en deel meteen.
+
+Laat jouw functie alleen iets zien? Dan past er geen `assert` bij. Schrijf bij Verwacht wat er op het scherm moet staan en vergelijk zelf.
 
 ## Opdracht 7: controleer of de kern klaar is (groep)
 
@@ -214,4 +218,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 8, hint 1.** Waar staat het woord `import` in jullie bestanden?
 - **Opdracht 8, hint 2.** Begin bij `hoofd.py`. Teken een pijl voor elke `import`-regel.
 - **Extra, hint 1.** Wat controleren de tests: wat een functie teruggeeft, of ook wat op het scherm staat?
-- **Extra, hint 2.** Zoek een regel met `print`. Verander daar iets aan.
+- **Extra, hint 2.** Loop je code langs en zet een kruisje bij elke regel die geen test uitvoert.
