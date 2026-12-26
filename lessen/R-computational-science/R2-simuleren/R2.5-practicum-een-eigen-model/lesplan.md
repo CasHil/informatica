@@ -109,13 +109,13 @@ Wat een fout antwoord betekent:
 - Moment 3b, ja: de leerling verwart toestand en instelling.
 - Moment 4, A: laat een fout zitten die later groter wordt. B: gooit de controle weg. D: past het programma aan tot het klopt.
 
-**Mijlpaal 1, tijdens deel 1 en 2.** Dertig leerlingen zijn vijftien tweetallen. Reken op een minuut per tweetal; samen heb je 21 minuten. Teken af als de toestand één getal is dat per stap verandert, de instellingen namen en getallen hebben, het controlefeit iets is wat je zonder het model weet, en de handrekening van twee stappen klopt. Ontbreekt er iets, geef dan één opmerking en kom terug.
+**Mijlpaal 1.** Teken mijlpaal 1 af tijdens deel 1 en deel 2. Niemand wacht op jou: wie klaar is, gaat door met 4a. Dertig leerlingen zijn vijftien tweetallen. Reken op een minuut per tweetal; samen heb je 21 minuten. Teken af als de toestand één getal is dat per stap verandert, de instellingen namen en getallen hebben, het controlefeit iets is wat je zonder het model weet, en de handrekening van twee stappen klopt. Ontbreekt er iets, geef dan één opmerking en kom terug.
 
 ## Zelfstandig werken
 
-**Slide 13, 10 minuten: opdracht 1 tot en met 3, op papier.** Model kiezen 2 minuten, kaart 5 minuten, handrekening 3 minuten. De typer schrijft de kaart, de meelezer rekent mee; bij de handrekening wisselen ze. Vast? Eerst een hint achter op het werkblad, dan de partner, dan jij. Wie klaar is, zet alvast de computer aan.
+**Slide 13, 10 minuten: opdracht 1 tot en met 3, op papier.** Model kiezen 2 minuten, kaart 5 minuten, handrekening 3 minuten. De typer schrijft de kaart, de meelezer rekent mee; bij de handrekening wisselen ze. Vast? Eerst een hint achter op het werkblad, dan de partner, dan jij. Wie klaar is, steekt de hand op en gaat door met 4a.
 
-**Slide 15, 11 minuten: opdracht 4a en 4b, op de computer.** Opstarten kost ongeveer 3 minuten. Typer en meelezer wisselen na 4b. Zie je een lus van honderd stappen zonder eerst één stap, zeg dan: "Laat de lus eerst drie keer draaien. Klopt dat met je handrekening?" Zeg om 0:44: "Schrijf in je logboek wat af is en wat je thuis doet."
+**Slide 15, 11 minuten: opdracht 4a en 4b, op de computer.** Opstarten kost ongeveer 3 minuten. Typer en meelezer wisselen na 4b. Zie je een lus van honderd stappen zonder eerst één stap, zeg dan: "Laat de lus eerst drie keer draaien. Klopt dat met je handrekening?" Voor het einde stuurt de typer het bestand naar de partner. Zeg om 0:44: "Schrijf in je logboek wat af is en wat je thuis doet."
 
 De volgorde is eerst voorspellen met de hand (opdracht 3), dan de code draaien en vergelijken (4a), dan het skelet aanvullen en de lus laten draaien (4b), dan de uitvoer aanpassen (4c) en naast het controlefeit leggen (4d). De eerste twee minuten van elk deel werkt het tweetal zonder hulp. Begin bij wie bij controle 2 of 3 fout zat; geef die het makkelijkste model, D (sparen). Vraag bij de handrekening "Hoe controleer je dat?" en bij het programma "Wat is je volgende stap?".
 
@@ -126,6 +126,8 @@ De volgorde is eerst voorspellen met de hand (opdracht 3), dan de code draaien e
 | 3 | Twee stappen met de hand | in de les | in de les |
 | 4 | Het programma | a en b in de les, c en d thuis | a en b in de les, c en d thuis |
 | 5 | Staafjes en een tweede controlefeit | extra | extra |
+
+Kiest een tweetal B of C, dan rekent het met de getallen van het werkblad, niet met die van de slides. Anders is de kaart overgeschreven.
 
 **Huiswerk:** opdracht 4c en 4d, zodat mijlpaal 2 af is. Havo ongeveer 30 minuten, vwo ongeveer 35. Wie thuis geen computer heeft, schrijft de code op papier en rekent vijf stappen met de hand.
 

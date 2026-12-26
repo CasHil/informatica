@@ -48,6 +48,14 @@ Gekozen: ........  Schrijf op waarom: ..........................................
 | Controlefeit (iets wat je weet zonder het model) | |
 | Aanname (vwo: wat laat het model weg of houdt het gelijk?) | |
 
+> **Hulp bij de modelregel**
+>
+> - **A.** Elk atoom vervalt per stap met een vaste kans. Loop alle atomen langs, zoals de stoplichten in R1.4. Is `random.random() < kans`, dan is er één atoom minder.
+> - **B.** De regel staat op de slides. Neem een ander eiland: begin 10, groei 0,3 en plaats 400.
+> - **C.** De regel staat op de slides. Reken met een tijdstap van 0,5 seconde: per stap komt er dan maar de helft bij.
+> - **D.** Nieuw saldo = oud saldo + de rente over het oude saldo + de inleg. Controlefeit nodig? Zet de inleg op 0. Dan kun je het saldo na 10 jaar met een macht uitrekenen.
+> - **E.** Elk uur verdwijnt een vast deel van wat er is. Om de paar uur (het interval) komt er een dosis bij.
+
 > **Controlefeit.** Een controlefeit is geen uitkomst van je eigen programma. Het is een meting of een bekend feit, zoals de thee-metingen uit les R2.3, maar dan van voordat je het model bouwt. Bijvoorbeeld een eindwaarde, een formule of een tijd die je kent.
 
 ## Opdracht 3: reken twee stappen met de hand
@@ -59,7 +67,7 @@ a. Reken met je modelregel de eerste twee stappen uit. Schrijf elke berekening o
 | 1 | | | |
 | 2 | | | |
 
-b. Laat mijlpaal 1 aftekenen. De docent kijkt of de toestand één getal is, of de instellingen namen en getallen hebben, of het controlefeit erbij staat en of de handrekening klopt.
+b. Laat mijlpaal 1 aftekenen. De docent kijkt of de toestand één getal is, of de instellingen namen en getallen hebben, of het controlefeit erbij staat en of de handrekening klopt. Wacht niet op de docent: ga door met opdracht 4a.
 
 Afgetekend: ........ (paraaf docent)
 
@@ -99,6 +107,7 @@ c. Bestaat er een instelling waarbij je model je controlefeit niet meer haalt? Z
 
 | wat | af voor | gedaan |
 | --- | --- | --- |
+| Het programma staat bij jullie allebei: stuur het bestand naar je partner | einde R2.5 | |
 | Mijlpaal 1 (opdracht 1 tot en met 3) | einde R2.5 | |
 | Opdracht 4a en 4b | einde R2.5 | |
 | Opdracht 4c en 4d | thuis | |
