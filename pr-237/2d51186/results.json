@@ -1,0 +1,4185 @@
+{
+  "version": 3,
+  "sha": "2d5118669f75c81268c14bba18e65d855b1522e7",
+  "baseSha": "95b6e86a6ce3095d258d2af572dc854f3b8be461",
+  "preview": "https://pr-237.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "There is a practice test for Programmeren",
+      "path": "/toetsen/d/havo-1/",
+      "options": {},
+      "steps": [
+        "Then see \"Oefentoets\"",
+        "When click \"Antwoord\"",
+        "Then see \"Herhaal les\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Oefentoets\", but it isn't on the page. /toetsen/d/havo-1/ answered 404."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        },
+        {
+          "before": "page-1-spot-3-before.png",
+          "after": "page-1-spot-3-after.png"
+        },
+        {
+          "before": "page-1-spot-4-before.png",
+          "after": "page-1-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        },
+        {
+          "before": "page-3-spot-3-before.png",
+          "after": "page-3-spot-3-after.png"
+        },
+        {
+          "before": "page-3-spot-4-before.png",
+          "after": "page-3-spot-4-after.png"
+        },
+        {
+          "before": "page-3-spot-5-before.png",
+          "after": "page-3-spot-5-after.png"
+        },
+        {
+          "before": "page-3-spot-6-before.png",
+          "after": "page-3-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeren 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 11 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Welk type heeft de waarde van antwoord na deze regel, als je 12 typt?"
+        },
+        {
+          "kind": "added",
+          "text": "antwoord = input(\"Aantal: \")"
+        },
+        {
+          "kind": "added",
+          "text": "A. int"
+        },
+        {
+          "kind": "added",
+          "text": "B. float"
+        },
+        {
+          "kind": "added",
+          "text": "C. str"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Reken uit zoals Python het doet. Schrijf ook op of de uitkomst een heel getal of een kommagetal is."
+        },
+        {
+          "kind": "added",
+          "text": "4 + 3 * 2 ** 2"
+        },
+        {
+          "kind": "added",
+          "text": "(4 + 8) / 4"
+        },
+        {
+          "kind": "added",
+          "text": "23 // 5 + 23 % 5"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elk programma for of while en geef een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Een kok roert precies 40 keer."
+        },
+        {
+          "kind": "added",
+          "text": "Een dobbelsteen rolt tot er een 6 komt."
+        },
+        {
+          "kind": "added",
+          "text": "Een programma print de even getallen van 2 tot en met 100. Schrijf hier ook de range op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom begin je bij een groot programma met een voorlopige versie van elke functie?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elk commentaar: nuttig, overbodig of fout. Geef steeds een reden."
+        },
+        {
+          "kind": "added",
+          "text": "teller = 0 # zet teller op 0"
+        },
+        {
+          "kind": "added",
+          "text": "if maand > 6: # vanaf juni geldt het zomertarief"
+        },
+        {
+          "kind": "added",
+          "text": "prijs = prijs + 2 # toeslag voor statiegeld, verplicht sinds 2023"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een groepje maakt een app voor boodschappen. De eis is: \"De app moet fijn werken.\" Leg uit wat er mis is met deze eis en schrijf een betere, met een test erbij."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak een spoortabel met x en t en schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "t = 10"
+        },
+        {
+          "kind": "added",
+          "text": "for x in [3, 8, 2]:"
+        },
+        {
+          "kind": "added",
+          "text": "if x < t:"
+        },
+        {
+          "kind": "added",
+          "text": "t = t - x"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "t = t + 1"
+        },
+        {
+          "kind": "added",
+          "text": "print(t)"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Traceback (most recent call last):"
+        },
+        {
+          "kind": "added",
+          "text": "File \"sport.py\", line 8, in <module>"
+        },
+        {
+          "kind": "added",
+          "text": "print(gemiddelde(tijden))"
+        },
+        {
+          "kind": "added",
+          "text": "File \"sport.py\", line 2, in gemiddelde"
+        },
+        {
+          "kind": "added",
+          "text": "return sum(lijst) / len(lijst)"
+        },
+        {
+          "kind": "added",
+          "text": "ZeroDivisionError: division by zero"
+        },
+        {
+          "kind": "added",
+          "text": "Wat ging er mis, op welke regel stopte het programma en welke regel riep de functie aan? Wat zit er waarschijnlijk in tijden?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lift mag hoogstens 8 personen vervoeren. De functie mag_omhoog(personen) geeft True of False. Een negatief aantal kan niet: dan geeft de functie False. Noem vier testgevallen met de verwachte uitkomst: een gewoon geval, twee randgevallen en een ongeldig geval."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "1 def prijs(uren):"
+        },
+        {
+          "kind": "added",
+          "text": "2 bedrag = uren * 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 if bedrag > 15:"
+        },
+        {
+          "kind": "added",
+          "text": "4 bedrag = 15"
+        },
+        {
+          "kind": "added",
+          "text": "5 return bedrag"
+        },
+        {
+          "kind": "added",
+          "text": "6"
+        },
+        {
+          "kind": "added",
+          "text": "7 def bon(naam, uren):"
+        },
+        {
+          "kind": "added",
+          "text": "8 return naam + \": \" + str(prijs(uren)) + \" euro\""
+        },
+        {
+          "kind": "added",
+          "text": "De nummers links horen niet bij het programma. De wens is: \"Het eerste uur is gratis.\" In welke functie en op welke regel verander je iets? Schrijf de nieuwe regel op, en een test die bij de wens hoort. uren is altijd 1 of meer."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is dit herschrijven of een verandering van het gedrag? Geef bij elke een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Je geeft de functie x1 overal de naam reiskosten."
+        },
+        {
+          "kind": "added",
+          "text": "Je verandert if km > 10 in if km >= 10."
+        },
+        {
+          "kind": "added",
+          "text": "Twee gelijke stukken code vervang je door één functie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/d/havo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        },
+        {
+          "before": "page-4-spot-2-before.png",
+          "after": "page-4-spot-2-after.png"
+        },
+        {
+          "before": "page-4-spot-3-before.png",
+          "after": "page-4-spot-3-after.png"
+        },
+        {
+          "before": "page-4-spot-4-before.png",
+          "after": "page-4-spot-4-after.png"
+        },
+        {
+          "before": "page-4-spot-5-before.png",
+          "after": "page-4-spot-5-after.png"
+        },
+        {
+          "before": "page-4-spot-6-before.png",
+          "after": "page-4-spot-6-after.png"
+        },
+        {
+          "before": "page-4-spot-7-before.png",
+          "after": "page-4-spot-7-after.png"
+        },
+        {
+          "before": "page-4-spot-8-before.png",
+          "after": "page-4-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeren 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 11 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Welk type heeft de waarde van antwoord na deze regel, als je 12 typt?"
+        },
+        {
+          "kind": "added",
+          "text": "antwoord = input(\"Aantal: \")"
+        },
+        {
+          "kind": "added",
+          "text": "A. int"
+        },
+        {
+          "kind": "added",
+          "text": "B. float"
+        },
+        {
+          "kind": "added",
+          "text": "C. str"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Reken uit zoals Python het doet. Schrijf ook op of de uitkomst een heel getal of een kommagetal is."
+        },
+        {
+          "kind": "added",
+          "text": "4 + 3 * 2 ** 2"
+        },
+        {
+          "kind": "added",
+          "text": "(4 + 8) / 4"
+        },
+        {
+          "kind": "added",
+          "text": "23 // 5 + 23 % 5"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elk programma for of while en geef een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Een kok roert precies 40 keer."
+        },
+        {
+          "kind": "added",
+          "text": "Een dobbelsteen rolt tot er een 6 komt."
+        },
+        {
+          "kind": "added",
+          "text": "Een programma print de even getallen van 2 tot en met 100. Schrijf hier ook de range op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom begin je bij een groot programma met een voorlopige versie van elke functie?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elk commentaar: nuttig, overbodig of fout. Geef steeds een reden."
+        },
+        {
+          "kind": "added",
+          "text": "teller = 0 # zet teller op 0"
+        },
+        {
+          "kind": "added",
+          "text": "if maand > 6: # vanaf juni geldt het zomertarief"
+        },
+        {
+          "kind": "added",
+          "text": "prijs = prijs + 2 # toeslag voor statiegeld, verplicht sinds 2023"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een groepje maakt een app voor boodschappen. De eis is: \"De app moet fijn werken.\" Leg uit wat er mis is met deze eis en schrijf een betere, met een test erbij."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak een spoortabel met x en t en schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "t = 10"
+        },
+        {
+          "kind": "added",
+          "text": "for x in [3, 8, 2]:"
+        },
+        {
+          "kind": "added",
+          "text": "if x < t:"
+        },
+        {
+          "kind": "added",
+          "text": "t = t - x"
+        },
+        {
+          "kind": "added",
+          "text": "else:"
+        },
+        {
+          "kind": "added",
+          "text": "t = t + 1"
+        },
+        {
+          "kind": "added",
+          "text": "print(t)"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Traceback (most recent call last):"
+        },
+        {
+          "kind": "added",
+          "text": "File \"sport.py\", line 8, in <module>"
+        },
+        {
+          "kind": "added",
+          "text": "print(gemiddelde(tijden))"
+        },
+        {
+          "kind": "added",
+          "text": "File \"sport.py\", line 2, in gemiddelde"
+        },
+        {
+          "kind": "added",
+          "text": "return sum(lijst) / len(lijst)"
+        },
+        {
+          "kind": "added",
+          "text": "ZeroDivisionError: division by zero"
+        },
+        {
+          "kind": "added",
+          "text": "Wat ging er mis, op welke regel stopte het programma en welke regel riep de functie aan? Wat zit er waarschijnlijk in tijden?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lift mag hoogstens 8 personen vervoeren. De functie mag_omhoog(personen) geeft True of False. Een negatief aantal kan niet: dan geeft de functie False. Noem vier testgevallen met de verwachte uitkomst: een gewoon geval, twee randgevallen en een ongeldig geval."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "1 def prijs(uren):"
+        },
+        {
+          "kind": "added",
+          "text": "2 bedrag = uren * 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 if bedrag > 15:"
+        },
+        {
+          "kind": "added",
+          "text": "4 bedrag = 15"
+        },
+        {
+          "kind": "added",
+          "text": "5 return bedrag"
+        },
+        {
+          "kind": "added",
+          "text": "6"
+        },
+        {
+          "kind": "added",
+          "text": "7 def bon(naam, uren):"
+        },
+        {
+          "kind": "added",
+          "text": "8 return naam + \": \" + str(prijs(uren)) + \" euro\""
+        },
+        {
+          "kind": "added",
+          "text": "De nummers links horen niet bij het programma. De wens is: \"Het eerste uur is gratis.\" In welke functie en op welke regel verander je iets? Schrijf de nieuwe regel op, en een test die bij de wens hoort. uren is altijd 1 of meer."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is dit herschrijven of een verandering van het gedrag? Geef bij elke een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Je geeft de functie x1 overal de naam reiskosten."
+        },
+        {
+          "kind": "added",
+          "text": "Je verandert if km > 10 in if km >= 10."
+        },
+        {
+          "kind": "added",
+          "text": "Twee gelijke stukken code vervang je door één functie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/d/havo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        },
+        {
+          "before": "page-5-spot-2-before.png",
+          "after": "page-5-spot-2-after.png"
+        },
+        {
+          "before": "page-5-spot-3-before.png",
+          "after": "page-5-spot-3-after.png"
+        },
+        {
+          "before": "page-5-spot-4-before.png",
+          "after": "page-5-spot-4-after.png"
+        },
+        {
+          "before": "page-5-spot-5-before.png",
+          "after": "page-5-spot-5-after.png"
+        },
+        {
+          "before": "page-5-spot-6-before.png",
+          "after": "page-5-spot-6-after.png"
+        },
+        {
+          "before": "page-5-spot-7-before.png",
+          "after": "page-5-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeren 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee spelers wisselen van plek. In links zit \"Isa\" en in rechts zit \"Tom\". Iemand schrijft:"
+        },
+        {
+          "kind": "added",
+          "text": "links = rechts"
+        },
+        {
+          "kind": "added",
+          "text": "rechts = links"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat er na deze regels in links en rechts zit. Schrijf daarna drie regels die de spelers wel wisselen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf precies op wat er op het scherm komt."
+        },
+        {
+          "kind": "added",
+          "text": "a = \"7\""
+        },
+        {
+          "kind": "added",
+          "text": "b = \"2\""
+        },
+        {
+          "kind": "added",
+          "text": "print(a + b)"
+        },
+        {
+          "kind": "added",
+          "text": "print(int(a) + int(b))"
+        },
+        {
+          "kind": "added",
+          "text": "print(float(b))"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een zwembad laat hoogstens 80 mensen binnen. In binnen zit het aantal mensen dat al binnen is. Schrijf een programma van vier regels dat kom binnen print als er nog iemand bij kan, en anders vol."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def bel():"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Ding dong\")"
+        },
+        {
+          "kind": "added",
+          "text": "def licht():"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Licht aan\")"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Bezoek\")"
+        },
+        {
+          "kind": "added",
+          "text": "bel()"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Even wachten\")"
+        },
+        {
+          "kind": "added",
+          "text": "bel()"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op en leg uit waarom Licht aan er wel of niet bij staat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "woord = \"banaan\""
+        },
+        {
+          "kind": "added",
+          "text": "uit = \"\""
+        },
+        {
+          "kind": "added",
+          "text": "for teken in woord:"
+        },
+        {
+          "kind": "added",
+          "text": "if teken != \"a\":"
+        },
+        {
+          "kind": "added",
+          "text": "uit = uit + teken"
+        },
+        {
+          "kind": "added",
+          "text": "print(uit)"
+        },
+        {
+          "kind": "added",
+          "text": "print(len(woord))"
+        },
+        {
+          "kind": "added",
+          "text": "print(woord[2])"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma telt hoe vaak elke vogel gezien is. In geteld staat {\"merel\": 3} en in vogel staat \"specht\". De regel geteld[vogel] = geteld[vogel] + 1 geeft een foutmelding. Leg uit waarom en schrijf code die voor elke vogel werkt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Je hebt een uitbreiding gemaakt en getest. Waarom doe je daarna ook alle oude tests opnieuw?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een groepje schrijft bij de eis \"de app rekent de korting goed uit\": \"We hebben een paar bedragen geprobeerd en het zag er goed uit.\" Is de eis bewezen? Leg uit en schrijf een test die beter is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "1 def straf(minuten):"
+        },
+        {
+          "kind": "added",
+          "text": "2 if minuten > 10:"
+        },
+        {
+          "kind": "added",
+          "text": "3 return 2"
+        },
+        {
+          "kind": "added",
+          "text": "4 return 0"
+        },
+        {
+          "kind": "added",
+          "text": "5"
+        },
+        {
+          "kind": "added",
+          "text": "6 totaal = 0"
+        },
+        {
+          "kind": "added",
+          "text": "7 for m in [4, 15, 11]:"
+        },
+        {
+          "kind": "added",
+          "text": "8 totaal = totaal + straf(m)"
+        },
+        {
+          "kind": "added",
+          "text": "9 print(totaal)"
+        },
+        {
+          "kind": "added",
+          "text": "De nummers links horen niet bij het programma. Op welke regel begint het hoofdprogramma? Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma geeft een fout op regel 12. Pim verandert steeds iets op regel 12 en kijkt of de melding weg is. Leg uit wat er mis is met deze aanpak en beschrijf een betere eerste stap."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een functie heeft 20 tests en ze slagen allemaal. De maker zegt: \"Dan zit er geen fout meer in.\" Alle tests gebruiken getallen tussen 10 en 50. Beoordeel wat de maker zegt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je past een programma van iemand anders aan. Zet deze stappen in de goede volgorde: één verandering doen, alle tests opnieuw uitvoeren, een test schrijven voor de wens, de bestaande tests uitvoeren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke opmerking het criterium: werkt, leesbaar of getest."
+        },
+        {
+          "kind": "added",
+          "text": "\"Regel 3: bij 0 personen stopt het programma met een fout.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Regel 7: ik weet niet wat q is.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Er is geen test bij precies 100.\""
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/d/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        },
+        {
+          "before": "page-6-spot-2-before.png",
+          "after": "page-6-spot-2-after.png"
+        },
+        {
+          "before": "page-6-spot-3-before.png",
+          "after": "page-6-spot-3-after.png"
+        },
+        {
+          "before": "page-6-spot-4-before.png",
+          "after": "page-6-spot-4-after.png"
+        },
+        {
+          "before": "page-6-spot-5-before.png",
+          "after": "page-6-spot-5-after.png"
+        },
+        {
+          "before": "page-6-spot-6-before.png",
+          "after": "page-6-spot-6-after.png"
+        },
+        {
+          "before": "page-6-spot-7-before.png",
+          "after": "page-6-spot-7-after.png"
+        },
+        {
+          "before": "page-6-spot-8-before.png",
+          "after": "page-6-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeren 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee spelers wisselen van plek. In links zit \"Isa\" en in rechts zit \"Tom\". Iemand schrijft:"
+        },
+        {
+          "kind": "added",
+          "text": "links = rechts"
+        },
+        {
+          "kind": "added",
+          "text": "rechts = links"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf op wat er na deze regels in links en rechts zit. Schrijf daarna drie regels die de spelers wel wisselen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf precies op wat er op het scherm komt."
+        },
+        {
+          "kind": "added",
+          "text": "a = \"7\""
+        },
+        {
+          "kind": "added",
+          "text": "b = \"2\""
+        },
+        {
+          "kind": "added",
+          "text": "print(a + b)"
+        },
+        {
+          "kind": "added",
+          "text": "print(int(a) + int(b))"
+        },
+        {
+          "kind": "added",
+          "text": "print(float(b))"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een zwembad laat hoogstens 80 mensen binnen. In binnen zit het aantal mensen dat al binnen is. Schrijf een programma van vier regels dat kom binnen print als er nog iemand bij kan, en anders vol."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def bel():"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Ding dong\")"
+        },
+        {
+          "kind": "added",
+          "text": "def licht():"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Licht aan\")"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Bezoek\")"
+        },
+        {
+          "kind": "added",
+          "text": "bel()"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Even wachten\")"
+        },
+        {
+          "kind": "added",
+          "text": "bel()"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op en leg uit waarom Licht aan er wel of niet bij staat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "woord = \"banaan\""
+        },
+        {
+          "kind": "added",
+          "text": "uit = \"\""
+        },
+        {
+          "kind": "added",
+          "text": "for teken in woord:"
+        },
+        {
+          "kind": "added",
+          "text": "if teken != \"a\":"
+        },
+        {
+          "kind": "added",
+          "text": "uit = uit + teken"
+        },
+        {
+          "kind": "added",
+          "text": "print(uit)"
+        },
+        {
+          "kind": "added",
+          "text": "print(len(woord))"
+        },
+        {
+          "kind": "added",
+          "text": "print(woord[2])"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma telt hoe vaak elke vogel gezien is. In geteld staat {\"merel\": 3} en in vogel staat \"specht\". De regel geteld[vogel] = geteld[vogel] + 1 geeft een foutmelding. Leg uit waarom en schrijf code die voor elke vogel werkt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Je hebt een uitbreiding gemaakt en getest. Waarom doe je daarna ook alle oude tests opnieuw?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een groepje schrijft bij de eis \"de app rekent de korting goed uit\": \"We hebben een paar bedragen geprobeerd en het zag er goed uit.\" Is de eis bewezen? Leg uit en schrijf een test die beter is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "1 def straf(minuten):"
+        },
+        {
+          "kind": "added",
+          "text": "2 if minuten > 10:"
+        },
+        {
+          "kind": "added",
+          "text": "3 return 2"
+        },
+        {
+          "kind": "added",
+          "text": "4 return 0"
+        },
+        {
+          "kind": "added",
+          "text": "5"
+        },
+        {
+          "kind": "added",
+          "text": "6 totaal = 0"
+        },
+        {
+          "kind": "added",
+          "text": "7 for m in [4, 15, 11]:"
+        },
+        {
+          "kind": "added",
+          "text": "8 totaal = totaal + straf(m)"
+        },
+        {
+          "kind": "added",
+          "text": "9 print(totaal)"
+        },
+        {
+          "kind": "added",
+          "text": "De nummers links horen niet bij het programma. Op welke regel begint het hoofdprogramma? Wat komt er op het scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma geeft een fout op regel 12. Pim verandert steeds iets op regel 12 en kijkt of de melding weg is. Leg uit wat er mis is met deze aanpak en beschrijf een betere eerste stap."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een functie heeft 20 tests en ze slagen allemaal. De maker zegt: \"Dan zit er geen fout meer in.\" Alle tests gebruiken getallen tussen 10 en 50. Beoordeel wat de maker zegt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je past een programma van iemand anders aan. Zet deze stappen in de goede volgorde: één verandering doen, alle tests opnieuw uitvoeren, een test schrijven voor de wens, de bestaande tests uitvoeren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Kies bij elke opmerking het criterium: werkt, leesbaar of getest."
+        },
+        {
+          "kind": "added",
+          "text": "\"Regel 3: bij 0 personen stopt het programma met een fout.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Regel 7: ik weet niet wat q is.\""
+        },
+        {
+          "kind": "added",
+          "text": "\"Er is geen test bij precies 100.\""
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/d/havo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        },
+        {
+          "before": "page-7-spot-5-before.png",
+          "after": "page-7-spot-5-after.png"
+        },
+        {
+          "before": "page-7-spot-6-before.png",
+          "after": "page-7-spot-6-after.png"
+        },
+        {
+          "before": "page-7-spot-7-before.png",
+          "after": "page-7-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeren 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Reken uit zoals Python het doet. Schrijf ook op of de uitkomst een heel getal of een kommagetal is."
+        },
+        {
+          "kind": "added",
+          "text": "4 + 3 * 2 ** 2"
+        },
+        {
+          "kind": "added",
+          "text": "(4 + 8) / 4"
+        },
+        {
+          "kind": "added",
+          "text": "23 // 5 + 23 % 5"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel heeft de eis: \"De speler heeft hoogstens 5 pogingen.\" De lus begint zo, en pogingen telt elke gok:"
+        },
+        {
+          "kind": "added",
+          "text": "pogingen = 0"
+        },
+        {
+          "kind": "added",
+          "text": "gok = 0"
+        },
+        {
+          "kind": "added",
+          "text": "while gok != geheim and pogingen <= 5:"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel gokken kan een speler doen die steeds fout zit? Verbeter de regel en schrijf een test op die de eis controleert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Bas laat een functie de globale variabele saldo veranderen, omdat er dan geen parameters nodig zijn. Geef twee redenen waarom een functie met een parameter en een return beter is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Een lijst heeft 6 elementen. Wat is de index van het laatste element?"
+        },
+        {
+          "kind": "added",
+          "text": "A. 5"
+        },
+        {
+          "kind": "added",
+          "text": "B. 6"
+        },
+        {
+          "kind": "added",
+          "text": "C. 7"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een speler typt JA, ja of Ja. Dit programma keurt alleen ja goed:"
+        },
+        {
+          "kind": "added",
+          "text": "antwoord = input(\"Doorgaan? \")"
+        },
+        {
+          "kind": "added",
+          "text": "antwoord.lower()"
+        },
+        {
+          "kind": "added",
+          "text": "if antwoord == \"ja\":"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"We gaan door\")"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit waarom .lower() hier niets oplevert en verbeter regel 2."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma werkte gisteren. Vandaag veranderde Noa de functie lees_scores. Nu stopt het programma met een fout in de functie hoogste. Noa wil hoogste herschrijven. Wat raad jij aan? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Fiets:"
+        },
+        {
+          "kind": "added",
+          "text": "def __init__(self):"
+        },
+        {
+          "kind": "added",
+          "text": "self.lek = False"
+        },
+        {
+          "kind": "added",
+          "text": "class Stalling:"
+        },
+        {
+          "kind": "added",
+          "text": "def __init__(self):"
+        },
+        {
+          "kind": "added",
+          "text": "self.fietsen = []"
+        },
+        {
+          "kind": "added",
+          "text": "f = Fiets()"
+        },
+        {
+          "kind": "added",
+          "text": "noord = Stalling()"
+        },
+        {
+          "kind": "added",
+          "text": "zuid = Stalling()"
+        },
+        {
+          "kind": "added",
+          "text": "noord.fietsen.append(f)"
+        },
+        {
+          "kind": "added",
+          "text": "zuid.fietsen.append(f)"
+        },
+        {
+          "kind": "added",
+          "text": "noord.fietsen[0].lek = True"
+        },
+        {
+          "kind": "added",
+          "text": "print(zuid.fietsen[0].lek)"
+        },
+        {
+          "kind": "added",
+          "text": "Roos zegt: \"Er komt False, want alleen de fiets in noord is lek.\" Beoordeel wat Roos zegt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def f(a):"
+        },
+        {
+          "kind": "added",
+          "text": "b = a[0]"
+        },
+        {
+          "kind": "added",
+          "text": "for c in a:"
+        },
+        {
+          "kind": "added",
+          "text": "if c < b:"
+        },
+        {
+          "kind": "added",
+          "text": "b = c"
+        },
+        {
+          "kind": "added",
+          "text": "return b"
+        },
+        {
+          "kind": "added",
+          "text": "Leg in één zin uit wat deze functie doet, zonder de regels na te vertellen. Geef f en b een betere naam."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Er zijn drie soorten fouten: syntaxfout, uitvoeringsfout en denkfout. Wanneer merk je elke soort?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lift mag hoogstens 8 personen vervoeren. De functie mag_omhoog(personen) geeft True of False. Een negatief aantal kan niet: dan geeft de functie False. Noem vier testgevallen met de verwachte uitkomst: een gewoon geval, twee randgevallen en een ongeldig geval."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "1 def prijs(uren):"
+        },
+        {
+          "kind": "added",
+          "text": "2 bedrag = uren * 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 if bedrag > 15:"
+        },
+        {
+          "kind": "added",
+          "text": "4 bedrag = 15"
+        },
+        {
+          "kind": "added",
+          "text": "5 return bedrag"
+        },
+        {
+          "kind": "added",
+          "text": "6"
+        },
+        {
+          "kind": "added",
+          "text": "7 def bon(naam, uren):"
+        },
+        {
+          "kind": "added",
+          "text": "8 return naam + \": \" + str(prijs(uren)) + \" euro\""
+        },
+        {
+          "kind": "added",
+          "text": "De nummers links horen niet bij het programma. De wens is: \"Het eerste uur is gratis.\" In welke functie en op welke regel verander je iets? Schrijf de nieuwe regel op, en een test die bij de wens hoort. uren is altijd 1 of meer."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "volwassen = 3 * 12"
+        },
+        {
+          "kind": "added",
+          "text": "if volwassen > 30:"
+        },
+        {
+          "kind": "added",
+          "text": "volwassen = volwassen - 5"
+        },
+        {
+          "kind": "added",
+          "text": "kind = 5 * 7"
+        },
+        {
+          "kind": "added",
+          "text": "if kind > 30:"
+        },
+        {
+          "kind": "added",
+          "text": "kind = kind - 5"
+        },
+        {
+          "kind": "added",
+          "text": "print(volwassen + kind)"
+        },
+        {
+          "kind": "added",
+          "text": "Herschrijf dit met één functie bedrag. De uitvoer moet hetzelfde blijven."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        }
+      ],
+      "path": "/toetsen/d/vwo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        },
+        {
+          "before": "page-8-spot-5-before.png",
+          "after": "page-8-spot-5-after.png"
+        },
+        {
+          "before": "page-8-spot-6-before.png",
+          "after": "page-8-spot-6-after.png"
+        },
+        {
+          "before": "page-8-spot-7-before.png",
+          "after": "page-8-spot-7-after.png"
+        },
+        {
+          "before": "page-8-spot-8-before.png",
+          "after": "page-8-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeren 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Reken uit zoals Python het doet. Schrijf ook op of de uitkomst een heel getal of een kommagetal is."
+        },
+        {
+          "kind": "added",
+          "text": "4 + 3 * 2 ** 2"
+        },
+        {
+          "kind": "added",
+          "text": "(4 + 8) / 4"
+        },
+        {
+          "kind": "added",
+          "text": "23 // 5 + 23 % 5"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel heeft de eis: \"De speler heeft hoogstens 5 pogingen.\" De lus begint zo, en pogingen telt elke gok:"
+        },
+        {
+          "kind": "added",
+          "text": "pogingen = 0"
+        },
+        {
+          "kind": "added",
+          "text": "gok = 0"
+        },
+        {
+          "kind": "added",
+          "text": "while gok != geheim and pogingen <= 5:"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel gokken kan een speler doen die steeds fout zit? Verbeter de regel en schrijf een test op die de eis controleert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Bas laat een functie de globale variabele saldo veranderen, omdat er dan geen parameters nodig zijn. Geef twee redenen waarom een functie met een parameter en een return beter is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Een lijst heeft 6 elementen. Wat is de index van het laatste element?"
+        },
+        {
+          "kind": "added",
+          "text": "A. 5"
+        },
+        {
+          "kind": "added",
+          "text": "B. 6"
+        },
+        {
+          "kind": "added",
+          "text": "C. 7"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een speler typt JA, ja of Ja. Dit programma keurt alleen ja goed:"
+        },
+        {
+          "kind": "added",
+          "text": "antwoord = input(\"Doorgaan? \")"
+        },
+        {
+          "kind": "added",
+          "text": "antwoord.lower()"
+        },
+        {
+          "kind": "added",
+          "text": "if antwoord == \"ja\":"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"We gaan door\")"
+        },
+        {
+          "kind": "added",
+          "text": "Leg uit waarom .lower() hier niets oplevert en verbeter regel 2."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma werkte gisteren. Vandaag veranderde Noa de functie lees_scores. Nu stopt het programma met een fout in de functie hoogste. Noa wil hoogste herschrijven. Wat raad jij aan? Leg uit."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Fiets:"
+        },
+        {
+          "kind": "added",
+          "text": "def __init__(self):"
+        },
+        {
+          "kind": "added",
+          "text": "self.lek = False"
+        },
+        {
+          "kind": "added",
+          "text": "class Stalling:"
+        },
+        {
+          "kind": "added",
+          "text": "def __init__(self):"
+        },
+        {
+          "kind": "added",
+          "text": "self.fietsen = []"
+        },
+        {
+          "kind": "added",
+          "text": "f = Fiets()"
+        },
+        {
+          "kind": "added",
+          "text": "noord = Stalling()"
+        },
+        {
+          "kind": "added",
+          "text": "zuid = Stalling()"
+        },
+        {
+          "kind": "added",
+          "text": "noord.fietsen.append(f)"
+        },
+        {
+          "kind": "added",
+          "text": "zuid.fietsen.append(f)"
+        },
+        {
+          "kind": "added",
+          "text": "noord.fietsen[0].lek = True"
+        },
+        {
+          "kind": "added",
+          "text": "print(zuid.fietsen[0].lek)"
+        },
+        {
+          "kind": "added",
+          "text": "Roos zegt: \"Er komt False, want alleen de fiets in noord is lek.\" Beoordeel wat Roos zegt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "def f(a):"
+        },
+        {
+          "kind": "added",
+          "text": "b = a[0]"
+        },
+        {
+          "kind": "added",
+          "text": "for c in a:"
+        },
+        {
+          "kind": "added",
+          "text": "if c < b:"
+        },
+        {
+          "kind": "added",
+          "text": "b = c"
+        },
+        {
+          "kind": "added",
+          "text": "return b"
+        },
+        {
+          "kind": "added",
+          "text": "Leg in één zin uit wat deze functie doet, zonder de regels na te vertellen. Geef f en b een betere naam."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Er zijn drie soorten fouten: syntaxfout, uitvoeringsfout en denkfout. Wanneer merk je elke soort?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een lift mag hoogstens 8 personen vervoeren. De functie mag_omhoog(personen) geeft True of False. Een negatief aantal kan niet: dan geeft de functie False. Noem vier testgevallen met de verwachte uitkomst: een gewoon geval, twee randgevallen en een ongeldig geval."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "1 def prijs(uren):"
+        },
+        {
+          "kind": "added",
+          "text": "2 bedrag = uren * 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 if bedrag > 15:"
+        },
+        {
+          "kind": "added",
+          "text": "4 bedrag = 15"
+        },
+        {
+          "kind": "added",
+          "text": "5 return bedrag"
+        },
+        {
+          "kind": "added",
+          "text": "6"
+        },
+        {
+          "kind": "added",
+          "text": "7 def bon(naam, uren):"
+        },
+        {
+          "kind": "added",
+          "text": "8 return naam + \": \" + str(prijs(uren)) + \" euro\""
+        },
+        {
+          "kind": "added",
+          "text": "De nummers links horen niet bij het programma. De wens is: \"Het eerste uur is gratis.\" In welke functie en op welke regel verander je iets? Schrijf de nieuwe regel op, en een test die bij de wens hoort. uren is altijd 1 of meer."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "volwassen = 3 * 12"
+        },
+        {
+          "kind": "added",
+          "text": "if volwassen > 30:"
+        },
+        {
+          "kind": "added",
+          "text": "volwassen = volwassen - 5"
+        },
+        {
+          "kind": "added",
+          "text": "kind = 5 * 7"
+        },
+        {
+          "kind": "added",
+          "text": "if kind > 30:"
+        },
+        {
+          "kind": "added",
+          "text": "kind = kind - 5"
+        },
+        {
+          "kind": "added",
+          "text": "print(volwassen + kind)"
+        },
+        {
+          "kind": "added",
+          "text": "Herschrijf dit met één functie bedrag. De uitvoer moet hetzelfde blijven."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        }
+      ],
+      "path": "/toetsen/d/vwo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        },
+        {
+          "before": "page-9-spot-6-before.png",
+          "after": "page-9-spot-6-after.png"
+        },
+        {
+          "before": "page-9-spot-7-before.png",
+          "after": "page-9-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeren 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Python geeft deze melding en print niets:"
+        },
+        {
+          "kind": "added",
+          "text": "File \"menu.py\", line 2"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Soep van de dag)"
+        },
+        {
+          "kind": "added",
+          "text": "^"
+        },
+        {
+          "kind": "added",
+          "text": "SyntaxError: unterminated string literal (detected at line 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Regel 1 van het programma is print(\"Menu\"). Schrijf op wat er mis is, hoe regel 2 moet worden, en waarom Menu ook niet op het scherm kwam."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Welk type heeft de waarde van antwoord na deze regel, als je 12 typt?"
+        },
+        {
+          "kind": "added",
+          "text": "antwoord = input(\"Aantal: \")"
+        },
+        {
+          "kind": "added",
+          "text": "A. int"
+        },
+        {
+          "kind": "added",
+          "text": "B. float"
+        },
+        {
+          "kind": "added",
+          "text": "C. str"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma geeft een label aan een pakket:"
+        },
+        {
+          "kind": "added",
+          "text": "if gewicht > 0:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"licht\")"
+        },
+        {
+          "kind": "added",
+          "text": "elif gewicht > 5:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"middel\")"
+        },
+        {
+          "kind": "added",
+          "text": "elif gewicht > 20:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"zwaar\")"
+        },
+        {
+          "kind": "added",
+          "text": "De maker zegt: \"Ik heb het getest met 3 kilo en het klopt.\" Beoordeel het programma. Leg uit welke labels nooit op het scherm komen en waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak een spoortabel met n en som en schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "n = 5"
+        },
+        {
+          "kind": "added",
+          "text": "som = 0"
+        },
+        {
+          "kind": "added",
+          "text": "while n > 1:"
+        },
+        {
+          "kind": "added",
+          "text": "som = som + n"
+        },
+        {
+          "kind": "added",
+          "text": "n = n - 2"
+        },
+        {
+          "kind": "added",
+          "text": "print(som)"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In gasten.txt staan de namen Eva en Ali, elk op een eigen regel."
+        },
+        {
+          "kind": "added",
+          "text": "gasten = []"
+        },
+        {
+          "kind": "added",
+          "text": "with open(\"gasten.txt\") as bestand:"
+        },
+        {
+          "kind": "added",
+          "text": "for regel in bestand:"
+        },
+        {
+          "kind": "added",
+          "text": "gasten.append(regel)"
+        },
+        {
+          "kind": "added",
+          "text": "if \"Eva\" in gasten:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"welkom\")"
+        },
+        {
+          "kind": "added",
+          "text": "Er komt niets op het scherm. Leg uit waarom en verbeter één regel."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Lamp:"
+        },
+        {
+          "kind": "added",
+          "text": "def __init__(self, kamer):"
+        },
+        {
+          "kind": "added",
+          "text": "self.kamer = kamer"
+        },
+        {
+          "kind": "added",
+          "text": "self.uren = 0"
+        },
+        {
+          "kind": "added",
+          "text": "def brand(self, uren):"
+        },
+        {
+          "kind": "added",
+          "text": "self.uren = self.uren + uren"
+        },
+        {
+          "kind": "added",
+          "text": "gang = Lamp(\"gang\")"
+        },
+        {
+          "kind": "added",
+          "text": "zolder = Lamp(\"zolder\")"
+        },
+        {
+          "kind": "added",
+          "text": "gang.brand(5)"
+        },
+        {
+          "kind": "added",
+          "text": "zolder.brand(1)"
+        },
+        {
+          "kind": "added",
+          "text": "gang.brand(2)"
+        },
+        {
+          "kind": "added",
+          "text": "print(gang.uren, zolder.uren)"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op. Welk object is self tijdens zolder.brand(1)?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een map op een computer kan bestanden en andere mappen bevatten, en die mappen ook weer. Je wilt tellen hoeveel bestanden er in totaal zijn. Kies een lus of recursie en geef een reden. Noem ook een probleem waarbij je juist het andere kiest."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een taxi kost 3 euro bij het instappen en 2 euro per kilometer. Bij 5 kilometer geeft deze functie 25 terug:"
+        },
+        {
+          "kind": "added",
+          "text": "def ritprijs(km):"
+        },
+        {
+          "kind": "added",
+          "text": "return (3 + 2) * km"
+        },
+        {
+          "kind": "added",
+          "text": "Wat moet er bij 5 kilometer uitkomen? Welke soort fout is dit? Verbeter de functie en noem een tweede test waarmee je controleert of het nu klopt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De eis is: \"Vanaf 18 jaar mag je mee.\" De functie bevat een fout:"
+        },
+        {
+          "kind": "added",
+          "text": "def mag_mee(leeftijd):"
+        },
+        {
+          "kind": "added",
+          "text": "return leeftijd > 18"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een assert die de fout laat zien en een assert die de fout mist. Wat gebeurt er bij elk als je ze uitvoert?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je past een programma van iemand anders aan. Zet deze stappen in de goede volgorde: één verandering doen, alle tests opnieuw uitvoeren, een test schrijven voor de wens, de bestaande tests uitvoeren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is dit herschrijven of een verandering van het gedrag? Geef bij elke een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Je geeft de functie x1 overal de naam reiskosten."
+        },
+        {
+          "kind": "added",
+          "text": "Je verandert if km > 10 in if km >= 10."
+        },
+        {
+          "kind": "added",
+          "text": "Twee gelijke stukken code vervang je door één functie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een tip luidt: \"Haal de tests weg, dan is het bestand korter.\" Zou jij deze tip overnemen? Geef een reden en leg uit hoe je een tip die je wel overneemt veilig doorvoert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "33%"
+        }
+      ],
+      "path": "/toetsen/d/vwo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        },
+        {
+          "before": "page-10-spot-8-before.png",
+          "after": "page-10-spot-8-after.png"
+        },
+        {
+          "before": "page-10-spot-9-before.png",
+          "after": "page-10-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets Programmeren 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 12 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Python geeft deze melding en print niets:"
+        },
+        {
+          "kind": "added",
+          "text": "File \"menu.py\", line 2"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"Soep van de dag)"
+        },
+        {
+          "kind": "added",
+          "text": "^"
+        },
+        {
+          "kind": "added",
+          "text": "SyntaxError: unterminated string literal (detected at line 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Regel 1 van het programma is print(\"Menu\"). Schrijf op wat er mis is, hoe regel 2 moet worden, en waarom Menu ook niet op het scherm kwam."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Welk type heeft de waarde van antwoord na deze regel, als je 12 typt?"
+        },
+        {
+          "kind": "added",
+          "text": "antwoord = input(\"Aantal: \")"
+        },
+        {
+          "kind": "added",
+          "text": "A. int"
+        },
+        {
+          "kind": "added",
+          "text": "B. float"
+        },
+        {
+          "kind": "added",
+          "text": "C. str"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een programma geeft een label aan een pakket:"
+        },
+        {
+          "kind": "added",
+          "text": "if gewicht > 0:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"licht\")"
+        },
+        {
+          "kind": "added",
+          "text": "elif gewicht > 5:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"middel\")"
+        },
+        {
+          "kind": "added",
+          "text": "elif gewicht > 20:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"zwaar\")"
+        },
+        {
+          "kind": "added",
+          "text": "De maker zegt: \"Ik heb het getest met 3 kilo en het klopt.\" Beoordeel het programma. Leg uit welke labels nooit op het scherm komen en waarom."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak een spoortabel met n en som en schrijf de uitvoer op."
+        },
+        {
+          "kind": "added",
+          "text": "n = 5"
+        },
+        {
+          "kind": "added",
+          "text": "som = 0"
+        },
+        {
+          "kind": "added",
+          "text": "while n > 1:"
+        },
+        {
+          "kind": "added",
+          "text": "som = som + n"
+        },
+        {
+          "kind": "added",
+          "text": "n = n - 2"
+        },
+        {
+          "kind": "added",
+          "text": "print(som)"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In gasten.txt staan de namen Eva en Ali, elk op een eigen regel."
+        },
+        {
+          "kind": "added",
+          "text": "gasten = []"
+        },
+        {
+          "kind": "added",
+          "text": "with open(\"gasten.txt\") as bestand:"
+        },
+        {
+          "kind": "added",
+          "text": "for regel in bestand:"
+        },
+        {
+          "kind": "added",
+          "text": "gasten.append(regel)"
+        },
+        {
+          "kind": "added",
+          "text": "if \"Eva\" in gasten:"
+        },
+        {
+          "kind": "added",
+          "text": "print(\"welkom\")"
+        },
+        {
+          "kind": "added",
+          "text": "Er komt niets op het scherm. Leg uit waarom en verbeter één regel."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "class Lamp:"
+        },
+        {
+          "kind": "added",
+          "text": "def __init__(self, kamer):"
+        },
+        {
+          "kind": "added",
+          "text": "self.kamer = kamer"
+        },
+        {
+          "kind": "added",
+          "text": "self.uren = 0"
+        },
+        {
+          "kind": "added",
+          "text": "def brand(self, uren):"
+        },
+        {
+          "kind": "added",
+          "text": "self.uren = self.uren + uren"
+        },
+        {
+          "kind": "added",
+          "text": "gang = Lamp(\"gang\")"
+        },
+        {
+          "kind": "added",
+          "text": "zolder = Lamp(\"zolder\")"
+        },
+        {
+          "kind": "added",
+          "text": "gang.brand(5)"
+        },
+        {
+          "kind": "added",
+          "text": "zolder.brand(1)"
+        },
+        {
+          "kind": "added",
+          "text": "gang.brand(2)"
+        },
+        {
+          "kind": "added",
+          "text": "print(gang.uren, zolder.uren)"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de uitvoer op. Welk object is self tijdens zolder.brand(1)?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een map op een computer kan bestanden en andere mappen bevatten, en die mappen ook weer. Je wilt tellen hoeveel bestanden er in totaal zijn. Kies een lus of recursie en geef een reden. Noem ook een probleem waarbij je juist het andere kiest."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "4 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een taxi kost 3 euro bij het instappen en 2 euro per kilometer. Bij 5 kilometer geeft deze functie 25 terug:"
+        },
+        {
+          "kind": "added",
+          "text": "def ritprijs(km):"
+        },
+        {
+          "kind": "added",
+          "text": "return (3 + 2) * km"
+        },
+        {
+          "kind": "added",
+          "text": "Wat moet er bij 5 kilometer uitkomen? Welke soort fout is dit? Verbeter de functie en noem een tweede test waarmee je controleert of het nu klopt."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De eis is: \"Vanaf 18 jaar mag je mee.\" De functie bevat een fout:"
+        },
+        {
+          "kind": "added",
+          "text": "def mag_mee(leeftijd):"
+        },
+        {
+          "kind": "added",
+          "text": "return leeftijd > 18"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf een assert die de fout laat zien en een assert die de fout mist. Wat gebeurt er bij elk als je ze uitvoert?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je past een programma van iemand anders aan. Zet deze stappen in de goede volgorde: één verandering doen, alle tests opnieuw uitvoeren, een test schrijven voor de wens, de bestaande tests uitvoeren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is dit herschrijven of een verandering van het gedrag? Geef bij elke een reden."
+        },
+        {
+          "kind": "added",
+          "text": "Je geeft de functie x1 overal de naam reiskosten."
+        },
+        {
+          "kind": "added",
+          "text": "Je verandert if km > 10 in if km >= 10."
+        },
+        {
+          "kind": "added",
+          "text": "Twee gelijke stukken code vervang je door één functie."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een tip luidt: \"Haal de tests weg, dan is het bestand korter.\" Zou jij deze tip overnemen? Geef een reden en leg uit hoe je een tip die je wel overneemt veilig doorvoert."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "33%"
+        }
+      ],
+      "path": "/toetsen/d/vwo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "D Programmeren"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "D Programmeren"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {},
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {
+        "phone": true
+      },
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    }
+  ]
+}
