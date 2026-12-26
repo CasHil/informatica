@@ -190,9 +190,9 @@ Hier komen de vaardigheden van domein A samen, in een product voor een echte geb
 | P.1 | [Eindproject 1: een probleem en een gebruiker kiezen](lessen/P-eindproject/P-eindproject/P.1-een-kans-zien/lesplan.md) | A1, A6 | hv |
 | P.2 | [Eindproject 2: eisen opstellen](lessen/P-eindproject/P-eindproject/P.2-eisen-opstellen/lesplan.md) | A1 | hv |
 | P.3 | [Eindproject 3: een ontwerp maken](lessen/P-eindproject/P-eindproject/P.3-ontwerpen-voor-je-bouwt/lesplan.md) | A1 | hv |
-| P.4 | [Samenwerken: taken, planning en versiebeheer](lessen/P-eindproject/P-eindproject/P.4-samenwerken-taken-en-versies/lesplan.md) | A3, A5 | hv |
-| P.5 | [Bouwronde 1: de kern](lessen/P-eindproject/P-eindproject/P.5-bouwronde-1-de-kern/lesplan.md) | A1, A3, D1, D2 | hv |
-| P.6 | [Bouwronde 2: verder bouwen en testen](lessen/P-eindproject/P-eindproject/P.6-bouwronde-2-verder-bouwen-en-testen/lesplan.md) | A1, A3, D1, D2 | hv |
+| P.4 | [Eindproject 4: taken, planning en versiebeheer](lessen/P-eindproject/P-eindproject/P.4-samenwerken-taken-en-versies/lesplan.md) | A3, A5 | hv |
+| P.5 | [Eindproject 5: de kern bouwen](lessen/P-eindproject/P-eindproject/P.5-bouwronde-1-de-kern/lesplan.md) | A1, A3, D1, D2 | hv |
+| P.6 | [Eindproject 6: verder bouwen en testen](lessen/P-eindproject/P-eindproject/P.6-bouwronde-2-verder-bouwen-en-testen/lesplan.md) | A1, A3, D1, D2 | hv |
 | P.7 | [Eindproject 7: demo en feedback](lessen/P-eindproject/P-eindproject/P.7-demo-en-feedback/lesplan.md) | A1, A3, D1, D2 | hv |
 | P.8 | [Eindproject 8: feedback verwerken](lessen/P-eindproject/P-eindproject/P.8-bouwronde-3-verwerken/lesplan.md) | A1, A3, D1, D2 | hv |
 | P.9 | [Eindproject 9: afmaken en opruimen](lessen/P-eindproject/P-eindproject/P.9-afmaken-en-opruimen/lesplan.md) | A1, A3, D1, D2 | hv |

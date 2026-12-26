@@ -1,4 +1,4 @@
-# Antwoorden P.4: Samenwerken, taken en versies
+# Antwoorden P.4: Eindproject 4: taken, planning en versiebeheer
 
 De uitvoer is gemaakt met Python 3.13 en git 2.43 in een proefmap. De id's in de geschiedenis (zeven tekens) zijn per computer anders.
 
@@ -138,6 +138,10 @@ b. (I) Sam en Daan kunnen hun taak niet afmaken, of alleen met een voorlopige ve
 
 c. (I) Een voorlopige versie van `percentage` (die altijd 0 teruggeeft, zoals in D1.19) laat Sam en Daan eerder beginnen. Of: Lotte begint met de functie waar anderen op wachten. Beide zijn goed.
 
+## Extra: kan terugdraaien iets kapotmaken?
+
+(I) Ja. Commit 1 zet `percentage` in `logica.py`. Commit 2 roept die functie aan in `scherm.py`. Draai je alleen commit 1 terug, dan meldt git geen probleem, maar het scherm stopt met een `AttributeError`. Terugdraaien haalt één wijziging weg, ook als latere code die nodig heeft. Daarom voer je na het terugdraaien het programma weer uit.
+
 ## Exit-ticket
 
 1. (T1) Doel 1. Een boodschap die zegt wat er nu werkt, bijvoorbeeld "Percentage per speler geeft 80 bij 8 van 10". Veelgemaakte foute antwoorden: `update`, `fix`, `klaar`, `def2`.
@@ -163,4 +167,4 @@ Het logboek (drie zinnen per les, uit P.1) voedt onderdeel 8. Een logboekregel v
 
 - `python3 punten.py` met de drie versies (stap 1 tot en met 4) is uitgevoerd; de uitvoer hierboven is die van die uitvoering.
 - De opdrachten voor git (`init`, `add`, `commit`, `log`, `show`, `diff`, `revert --no-edit`) zijn in een proefmap uitgevoerd (git 2.43; zonder `--no-edit` opent `revert` een editor), met de uitvoer van `git log --oneline` hierboven.
-- **Nakijken:** de knoppen en menu's van het gekozen programma (zie Materiaal in het lesplan) staan niet in deze antwoorden, omdat ze per versie verschillen.
+- De knoppen en menu's van het gekozen programma (zie Materiaal in het lesplan) staan niet in deze antwoorden, omdat ze per versie verschillen.

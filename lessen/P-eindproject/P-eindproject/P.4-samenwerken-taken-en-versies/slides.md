@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "P.4 Samenwerken: taken, planning en versiebeheer"
+title: "P.4 Eindproject 4: taken, planning en versiebeheer"
 info: Informatica havo/vwo, eindproject P.
 layout: cover
 ---
 
-# Samen bouwen
+# Taken, planning en versiebeheer
 
-Eindproject, les 4: taken, planning en versiebeheer
+Drie mensen, één programma. Gaat dat goed?
 
 <!--
-Les P.4. Vorige les: ontwerpen voor je bouwt (P.3). Volgende les: bouwronde 1, de kern (P.5).
+Les P.4. Vorige les: een ontwerp maken (P.3). Volgende les: de kern bouwen (P.5).
 Klaarleggen: werkblad P.4 (één per leerling, plus één groepsblad per groep), wisbordjes en stiften, briefjes voor het exit-ticket.
 Computers: elke leerling heeft er een. Op elke computer staat vooraf het gekozen gereedschap voor versiebeheer (zie lesplan, Materiaal). Daar zijn ook een naam en e-mailadres voor de commits ingesteld, en `punten_1.py` en `punten_2.py` klaar in de gedeelde map.
 De groepen (3 of 4 leerlingen) zijn al ingedeeld en zitten bij elkaar. De docent heeft de eisenlijst van elke groep uit P.2 en de functiekaarten uit P.3 bij de hand.
@@ -109,9 +109,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Vastleggen: een boodschap die zegt wat werkt
-- Terugdraaien: een versie ongedaan maken
-- Verdelen: een taakkaart met eigenaar en klaar-als
+- Een werkende versie van je code bewaren
+- Een fout uit je code terugdraaien
+- Werk verdelen: elke taak één eigenaar
 
 </Stagger>
 
@@ -157,7 +157,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, klik 1 en 3, en laa
 
 ---
 
-# Zoek deze handelingen in jouw gereedschap
+# Doe deel A, stap 1 tot en met 4
 
 | | Met knoppen | In de terminal |
 | --- | --- | --- |
@@ -171,7 +171,7 @@ Heeft minder dan 80% het goed, dan ga ik terug naar slide 8, klik 1 en 3, en laa
 <!--
 OEFENEN, deel A, stap 1 tot en met 4 (0:10 tot 0:18, alleen op de eigen computer). Werkblad deel A.
 Ik laat in de eerste minuut één keer zien hoe het gekozen gereedschap eruitziet: waar je de boodschap typt en waar de geschiedenis staat. De woorden zijn hetzelfde, maar de knoppen verschillen per programma. Bij het eerste vastleggen gebeurt "toevoegen" met knoppen vanzelf. In de terminal typ je eerst git add .
-Tijd: opstarten telt mee. Wie het gereedschap kent, helpt zijn buur. Wie na stap 4 klaar is, wacht en leest stap 5.
+Tijd: opstarten telt mee. Wie het gereedschap kent, helpt zijn buur. Wie na stap 4 klaar is, leest stap 5. Vwo die klaar is, doet nu de extra opdracht bij deel A (een oude versie bekijken).
 Om 0:15 help ik eerst wie nog geen eerste commit heeft. Afteken-punt 1 komt pas na stap 6.
 De drie commits van stap 2 tot en met 4 zijn de voorbereiding op slide 11: het programma geeft dan 13.
 Let op: de exacte knopnamen verschillen per versie en taal. Ik controleer ze vooraf op de computers van de klas.
@@ -205,12 +205,13 @@ clicks: 1
 CONTROLE 3 (0:20 tot 0:21). Wisbordjes, tegelijk omhoog.
 Goed is B. Wie A kiest, wil de geschiedenis weggooien terwijl alle eerdere versies goed waren. Wie C kiest, heeft het systeem niet nodig gehad. Wie D kiest, geeft de verantwoordelijkheid weg.
 Vervolgvraag: "Blijft commit drie in de lijst staan?" Ja, alles blijft staan. Dat is het idee.
+Vraag: "Er is ook al een vierde commit. Is die straks weg?" Nee: terugdraaien haalt alleen weg wat in commit drie veranderde.
 Heeft minder dan 80% het goed, dan ga ik terug naar slide 11, klik 3, en doet één leerling stap 5 voor op het scherm. Pas daarna ga ik verder.
 -->
 
 ---
 
-# Draai de fout zelf terug
+# Stap 5 en 6: draai de fout terug
 
 1. Zoek de commit met het bonuspunt
 2. Welke regel veranderde?
@@ -241,7 +242,7 @@ Stand 0: "Dit zijn de eisen. Een lijst is nog geen plan: wie doet wat, en wannee
 Klik 1: "Eerst de moet-eisen, dan de zou-moeten-eisen. Kan-eisen alleen als er tijd over is. Ronde 1 is M1: dat is wat de gebruiker het meest wil."
 Klik 2: "M1 is te groot voor één persoon. Ik knip hem in taken, één per functiekaart uit P.3, plus één voor de test."
 Klik 3: "Elke taak heeft één eigenaar. Niet 'iedereen', want dan doet niemand het. En een 'klaar als' dat ik kan controleren zonder dat de eigenaar erbij is: 8 van 10 geeft 80."
-Klik 4: "Het bord klopt. Yara is klaar, Lotte bezig, Sam en Daan moeten nog beginnen. Op de ontdekking is dit nog geen antwoord: het bord laat zien wie waaraan werkt, maar het voorkomt overschrijven niet. Daarvoor heb je versiebeheer nodig."
+Klik 4: "Het bord klopt. Yara is klaar, Lotte bezig, Sam en Daan moeten nog beginnen. Hiermee is het probleem van het begin nog niet opgelost: het bord laat zien wie waaraan werkt, maar het voorkomt overschrijven niet. Daarvoor heb je versiebeheer nodig."
 -->
 
 ---
@@ -264,16 +265,12 @@ Hierna volgt het groepswerk, in drie onderdelen achter elkaar.
 
 # Nu met je groep: afspraken, bord, planning
 
-- Deel B tot D, in de groep
+- Deel B, C en D, in de groep
 - Eerste twee minuten: geen hulp
 - Vast? Eerst je groep, dan ik
-- Klaar? Bord voor ronde 3 en 4 maken
+- Klaar? Doe de extra onderaan
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Niet af? Huiswerk.
-
-</div>
+Thuis: bord, deel A en logboek. Vwo ook: extra bij A en deel E.
 
 <Timer :minuten="17" />
 
@@ -282,7 +279,7 @@ OEFENEN, de groep (0:29 tot 0:46). Werkblad deel B, C en D, in deze volgorde.
 Deel B (0:29 tot 0:34, vijf minuten): rolkaart en vier werkafspraken. Ik kap de discussie niet af, maar bewaak de tijd.
 Deel C (0:34 tot 0:41, zeven minuten): het bord voor ronde 1 en 2 uit de eigen eisenlijst (P.2) en de functiekaarten (P.3). Afteken-punt 2 om 0:41: ik kijk naar het bord en vraag één leerling: "Waar zie ik dat Lotte klaar is?"
 Deel D (0:41 tot 0:46, vijf minuten): de groep begint met de planning van P.5 tot en met P.11. Het bord voor ronde 3 en 4 is huiswerk.
-Ik zeg de zes punten: wat (deel B, C en D), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik teken af en lees het bord aan het begin van P.5; wat niet af is, is huiswerk) en klaar (het bord voor ronde 3 en 4 beginnen).
+Ik zeg de zes punten: wat (deel B, C en D), hoe (in de groep, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de groep, dan ik), het werk (ik teken af en lees het bord aan het begin van P.5; wat niet af is, is huiswerk) en klaar (de extra opdracht onderaan het werkblad).
 Ik loop eerst langs groepen die bij controle 4 twijfelden en vraag "Hoe weet iemand anders dat deze taak klaar is?". Loopt een leerling vast op het gereedschap, dan helpt eerst een groepsgenoot, daarna ik.
 -->
 
@@ -311,8 +308,8 @@ layout: end
 
 # Volgende les bouw je de kern
 
-Eén eis die door je hele product werkt, en je versies delen
+Je maakt het eerste werkende stuk en deelt je versies
 
 <!--
-AFSLUITING (0:50). Vooruitblik op P.5. In P.5 bouwen we de dunste lijn en zetten we het delen van de versies binnen de groep op. Neem je werkblad en je takenbord mee.
+AFSLUITING (0:50). Vooruitblik op P.5. In P.5 bouwen we de kern en zetten we het delen van de versies binnen de groep op. Neem je werkblad en je takenbord mee.
 -->
