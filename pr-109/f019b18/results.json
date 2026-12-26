@@ -1,0 +1,1197 @@
+{
+  "version": 3,
+  "sha": "f019b184854e1085f83e30489f26af55d736fcb8",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-109.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of H1.3 opens with what the student learns",
+      "path": "/les/H1.3/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je maakt van een tekening de tabellen waar een database mee werkt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je maakt van een tekening de tabellen waar een database mee werkt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Van ER-diagram naar tabellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Van model naar tabellen"
+        }
+      ],
+      "path": "/dia/H1.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Van ER-diagram naar tabellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Van model naar tabellen"
+        }
+      ],
+      "path": "/dia/H1.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Van ER-diagram naar tabellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Van model naar tabellen"
+        }
+      ],
+      "path": "/dia/H1.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Van ER-diagram naar tabellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Van model naar tabellen"
+        }
+      ],
+      "path": "/dia/H1.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Normaliseren: dubbele gegevens voorkomen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dubbele gegevens voorkomen"
+        }
+      ],
+      "path": "/dia/H1.4/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Normaliseren: dubbele gegevens voorkomen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dubbele gegevens voorkomen"
+        }
+      ],
+      "path": "/dia/H1.4/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Normaliseren: dubbele gegevens voorkomen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dubbele gegevens voorkomen"
+        }
+      ],
+      "path": "/dia/H1.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Normaliseren: dubbele gegevens voorkomen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dubbele gegevens voorkomen"
+        }
+      ],
+      "path": "/dia/H1.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "Van ER-diagram naar tabellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dubbele gegevens voorkomen: normaliseren"
+        },
+        {
+          "kind": "added",
+          "text": "Normaliseren: dubbele gegevens voorkomen"
+        }
+      ],
+      "path": "/domein/h/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "Van ER-diagram naar tabellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dubbele gegevens voorkomen: normaliseren"
+        },
+        {
+          "kind": "added",
+          "text": "Normaliseren: dubbele gegevens voorkomen"
+        }
+      ],
+      "path": "/domein/h/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.3 Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.3 Van ER-diagram naar tabellen"
+        }
+      ],
+      "path": "/les/H1.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.3 Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.3 Van ER-diagram naar tabellen"
+        }
+      ],
+      "path": "/les/H1.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.3 Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.3 Van ER-diagram naar tabellen"
+        }
+      ],
+      "path": "/les/H1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.3 Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.3 Van ER-diagram naar tabellen"
+        }
+      ],
+      "path": "/les/H1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.3 Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.3 Van ER-diagram naar tabellen"
+        }
+      ],
+      "path": "/les/H1.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.3 Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.3 Van ER-diagram naar tabellen"
+        }
+      ],
+      "path": "/les/H1.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.3 Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.3 Van ER-diagram naar tabellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden H1.3: Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "Achter elke opdracht staat het niveau (RTTI): R reproductie, T1 toepassen zoals geoefend, T2 toepassen in een nieuwe situatie, I inzicht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden H1.3: Van ER-diagram naar tabellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) wedstrijden(wedstrijd_id, thuisteam_id, uitteam_id, datum, uitslag). thuisteam_id en uitteam_id verwijzen allebei naar teams. Andere namen zijn goed."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Een team speelt tegen meerdere teams, dus in één cel van tegenstander_id moeten meerdere nummers. Dat is veel-op-veel van teams met teams. De datum en de uitslag horen bovendien bij de wedstrijd, niet bij een team."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.4 Dubbele gegevens voorkomen: normaliseren"
+        },
+        {
+          "kind": "added",
+          "text": "H1.4 Normaliseren: dubbele gegevens voorkomen"
+        }
+      ],
+      "path": "/les/H1.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.3 Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.3 Van ER-diagram naar tabellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden H1.3: Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "Achter elke opdracht staat het niveau (RTTI): R reproductie, T1 toepassen zoals geoefend, T2 toepassen in een nieuwe situatie, I inzicht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden H1.3: Van ER-diagram naar tabellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 7 (extra)"
+        },
+        {
+          "kind": "added",
+          "text": "a. (T2) wedstrijden(wedstrijd_id, thuisteam_id, uitteam_id, datum, uitslag). thuisteam_id en uitteam_id verwijzen allebei naar teams. Andere namen zijn goed."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Een team speelt tegen meerdere teams, dus in één cel van tegenstander_id moeten meerdere nummers. Dat is veel-op-veel van teams met teams. De datum en de uitslag horen bovendien bij de wedstrijd, niet bij een team."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.4 Dubbele gegevens voorkomen: normaliseren"
+        },
+        {
+          "kind": "added",
+          "text": "H1.4 Normaliseren: dubbele gegevens voorkomen"
+        }
+      ],
+      "path": "/les/H1.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.3 Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.3 Van ER-diagram naar tabellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.2 Een ER-diagram tekenen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.2 ER-diagram: je database tekenen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.4 Dubbele gegevens voorkomen: normaliseren"
+        },
+        {
+          "kind": "added",
+          "text": "H1.4 Normaliseren: dubbele gegevens voorkomen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Nieuwe woorden. Tussentabel: een tabel waarin elke rij één combinatie van twee dingen is, met verwijzingen naar beide en de gegevens van de combinatie. Tabel, kolom, rij, primaire sleutel en verwijzing kennen ze uit C5.1. Tabelnamen staan in het meervoud (zoals in C5 en H1.4 tot en met H1.6); een kader blijft enkelvoud. Schoolboeken zeggen soms \"vreemde sleutel\" of \"koppeltabel\": kijk na welke woorden jouw boek gebruikt."
+        },
+        {
+          "kind": "added",
+          "text": "Nieuwe woorden. Tussentabel: een tabel waarin elke rij één combinatie van twee dingen is, met verwijzingen naar beide en de gegevens van de combinatie. Tabel, kolom, rij, primaire sleutel en verwijzing kennen ze uit C5.1. Tabelnamen staan in het meervoud (zoals in C5 en H1.4 tot en met H1.6); een kader blijft enkelvoud. Schoolboeken zeggen soms \"vreemde sleutel\" voor verwijzing en \"koppeltabel\" voor tussentabel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, potloden, briefjes voor het exit-ticket. Er zijn geen computers nodig."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 3."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje met stift, een potlood en een briefje met de exit-vragen."
+        },
+        {
+          "kind": "added",
+          "text": "Naamstokjes om beurten te geven."
+        },
+        {
+          "kind": "added",
+          "text": "Er zijn geen computers nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna, uit C5.4: \"Je combineert cijfers en leerlingen met JOIN. Welke kolom staat in allebei?\" (leerling_id). Dat heb je nodig bij slide 9. Zeg dan: \"Vorige les tekenden we het model. Vandaag zetten we het om in tabellen: het bouwplan.\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna, uit C5.4 (tabellen combineren met JOIN): \"Je combineert cijfers en leerlingen met JOIN. Welke kolom staat in allebei?\" (leerling_id). Dat heb je nodig bij slide 9. Zeg dan: \"Vorige les tekenden we het model. Vandaag zetten we het om in tabellen: het bouwplan.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Lid N, Team 1: een lid speelt in één team. Komt de verwijzing bij Lid of bij Team? Ik probeer het.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst maak ik van elk kader een tabel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Eerste poging: bij Team. Dames 1 heeft drie leden; dat past niet in één cel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Tweede poging: bij Lid. Elk lid heeft één team, dus één team_id. Dat past. Dit is een verwijzing, net als leerling_id in C5.1.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Foute antwoorden:"
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 1: A vergeet de sleutel, B attributen. D zet er al een verwijzing in."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 2: A zet de verwijzing aan de 1-kant, C bewaart het twee keer, D maakt een tussentabel."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 3: A en B zetten een kolom bij één kant, C is de eerste poging van slide 4."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 4: B zet de verwijzing aan de 1-kant, C mist de tussentabel, D zet alleen de kaders om."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 5: ja bij trainer_id in teams betekent dat de leerling sleutel en verwijzing door elkaar haalt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klaar: opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Klaar: opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Wat leerlingen af hebben, kijk je tijdens het rondlopen na. Er komt geen cijfer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 Extra: teams tegen elkaar als je klaar bent als je klaar bent 5"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.4 Dubbele gegevens voorkomen: normaliseren"
+        },
+        {
+          "kind": "added",
+          "text": "H1.4 Normaliseren: dubbele gegevens voorkomen"
+        }
+      ],
+      "path": "/les/H1.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "H1.3 Van model naar tabellen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.3 Van ER-diagram naar tabellen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.2 Een ER-diagram tekenen"
+        },
+        {
+          "kind": "added",
+          "text": "H1.2 ER-diagram: je database tekenen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.4 Dubbele gegevens voorkomen: normaliseren"
+        },
+        {
+          "kind": "added",
+          "text": "H1.4 Normaliseren: dubbele gegevens voorkomen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Nieuwe woorden. Tussentabel: een tabel waarin elke rij één combinatie van twee dingen is, met verwijzingen naar beide en de gegevens van de combinatie. Tabel, kolom, rij, primaire sleutel en verwijzing kennen ze uit C5.1. Tabelnamen staan in het meervoud (zoals in C5 en H1.4 tot en met H1.6); een kader blijft enkelvoud. Schoolboeken zeggen soms \"vreemde sleutel\" of \"koppeltabel\": kijk na welke woorden jouw boek gebruikt."
+        },
+        {
+          "kind": "added",
+          "text": "Nieuwe woorden. Tussentabel: een tabel waarin elke rij één combinatie van twee dingen is, met verwijzingen naar beide en de gegevens van de combinatie. Tabel, kolom, rij, primaire sleutel en verwijzing kennen ze uit C5.1. Tabelnamen staan in het meervoud (zoals in C5 en H1.4 tot en met H1.6); een kader blijft enkelvoud. Schoolboeken zeggen soms \"vreemde sleutel\" voor verwijzing en \"koppeltabel\" voor tussentabel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, potloden, briefjes voor het exit-ticket. Er zijn geen computers nodig."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 3."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje met stift, een potlood en een briefje met de exit-vragen."
+        },
+        {
+          "kind": "added",
+          "text": "Naamstokjes om beurten te geven."
+        },
+        {
+          "kind": "added",
+          "text": "Er zijn geen computers nodig."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna, uit C5.4: \"Je combineert cijfers en leerlingen met JOIN. Welke kolom staat in allebei?\" (leerling_id). Dat heb je nodig bij slide 9. Zeg dan: \"Vorige les tekenden we het model. Vandaag zetten we het om in tabellen: het bouwplan.\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna, uit C5.4 (tabellen combineren met JOIN): \"Je combineert cijfers en leerlingen met JOIN. Welke kolom staat in allebei?\" (leerling_id). Dat heb je nodig bij slide 9. Zeg dan: \"Vorige les tekenden we het model. Vandaag zetten we het om in tabellen: het bouwplan.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Lid N, Team 1: een lid speelt in één team. Komt de verwijzing bij Lid of bij Team? Ik probeer het.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst maak ik van elk kader een tabel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Eerste poging: bij Team. Dames 1 heeft drie leden; dat past niet in één cel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Tweede poging: bij Lid. Elk lid heeft één team, dus één team_id. Dat past. Dit is een verwijzing, net als leerling_id in C5.1.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Foute antwoorden:"
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 1: A vergeet de sleutel, B attributen. D zet er al een verwijzing in."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 2: A zet de verwijzing aan de 1-kant, C bewaart het twee keer, D maakt een tussentabel."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 3: A en B zetten een kolom bij één kant, C is de eerste poging van slide 4."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 4: B zet de verwijzing aan de 1-kant, C mist de tussentabel, D zet alleen de kaders om."
+        },
+        {
+          "kind": "removed",
+          "text": "Controle 5: ja bij trainer_id in teams betekent dat de leerling sleutel en verwijzing door elkaar haalt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klaar: opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Klaar: opdracht 7."
+        },
+        {
+          "kind": "added",
+          "text": "Wat leerlingen af hebben, kijk je tijdens het rondlopen na. Er komt geen cijfer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "7 Extra: teams tegen elkaar als je klaar bent als je klaar bent 5"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: opdracht 7."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "H1.4 Dubbele gegevens voorkomen: normaliseren"
+        },
+        {
+          "kind": "added",
+          "text": "H1.4 Normaliseren: dubbele gegevens voorkomen"
+        }
+      ],
+      "path": "/les/H1.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
