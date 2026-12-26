@@ -41,12 +41,12 @@ layout: statement
 
 # Dewi probeert de voorraadhulp zelf
 
-Dewi beheert de kantine. Hoe vaak blijft ze haken, denk je? Schrijf een getal op.
+Dewi beheert de kantine. Hoe vaak weet ze even niet verder, denk je? Schrijf een getal op.
 
 <!--
 ONTDEKKEN (0:02 tot 0:03). Het voorbeeld: een groep (Eva, Tim en Mo) heeft een voorraadhulp gemaakt voor Dewi, de beheerder van de kantine.
 De taak: "Je hebt drie pakken melk gekocht. Zet ze in de lijst."
-Eerst de voorspelling: iedereen schrijft een getal op het wisbordje: hoeveel keer blijft Dewi haken? Een moment waarop de gebruiker twijfelt, iets verkeerds doet of hulp nodig heeft, noem ik een haakmoment. Bordjes omhoog, ik turf even de getallen (0, 1 of 2, 3 of meer).
+Eerst de voorspelling: iedereen schrijft een getal op het wisbordje: hoe vaak weet Dewi even niet verder? Een moment waarop de gebruiker twijfelt, iets verkeerds doet of hulp nodig heeft, noem ik een haakmoment. Bordjes omhoog, ik turf even de getallen (0, 1 of 2, 3 of meer).
 Dan pas naar de volgende slide.
 -->
 

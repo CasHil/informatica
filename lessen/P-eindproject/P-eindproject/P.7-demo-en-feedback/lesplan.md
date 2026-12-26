@@ -81,7 +81,7 @@ Vraag daarna mondeling, met een naamstokje: "Welke drie delen had een melding va
 
 **Slides 3 tot 5, 4 minuten.** Zeg tot slide 5 niets over regels.
 
-1. Slide 3: vertel over Eva, Tim, Mo en Dewi. De opdracht: "Je hebt drie pakken melk gekocht. Zet ze in de lijst." Iedereen schrijft op hoe vaak Dewi blijft haken. Turf 0, 1 tot 2, en 3 of meer.
+1. Slide 3: vertel over Eva, Tim, Mo en Dewi. De opdracht: "Je hebt drie pakken melk gekocht. Zet ze in de lijst." Iedereen schrijft op hoe vaak Dewi even niet verder weet. Turf 0, 1 tot 2, en 3 of meer.
 2. Slide 4, klik 1: de maker bedient, alles gaat goed. Klik 2 tot 5: Dewi bedient. Ze zoekt "gekocht" maar het menu zegt "levering"; ze typt "Melk" en de maker moet helpen; ze typt "3 pakken" en het programma stopt; ze vraagt "15 wat?". Klik 6: vier haakmomenten, één keer hulp.
 3. Een leerling zegt in eigen woorden wat de maker niet zag. Dan slide 5: "Jij kent de weg. De gebruiker niet."
 
@@ -134,7 +134,7 @@ Wat een fout antwoord betekent:
 - Moment 3, A: overschat de last ("Kon Dewi haar taak doen?"). B of D: overschat het werk; een knoptekst veranderen kost twee minuten.
 - Moment 3b, ja: de leerling noemt elke ergernis last 3.
 
-**Slides 11 tot 13, 17 minuten: de demoronde.** Maak de paren groepen vooraf. Bij een oneven aantal laat één groep aan twee groepen zien (4 minuten bedienen per groep), of je kijkt zelf mee. Per ronde:
+**Slides 11 tot 13, 17 minuten: de demoronde.** Maak de paren groepen vooraf. Bij een oneven aantal maak je één drietal: in ronde 1 laat groep A zien aan B en C. In ronde 2 laten B en C tegelijk zien; groep A verdeelt zich. Per ronde:
 
 1. 1 minuut: de makers lezen de opdrachtkaart voor; de gebruiker pakt het toetsenbord.
 2. 4 minuten: de gebruiker bedient en denkt hardop. De makers zwijgen en noteren. De kijkers vullen opdracht 2 in: één kijkt naar de gebruiker, één naar het scherm.
@@ -144,7 +144,7 @@ Bedienen doet de echte gebruiker als die er is. Anders bedient een leerling van 
 
 **Aftekenen, mijlpaal 7.** Je hebt de demo zelf gezien. Teken af als:
 
-1. de lijst tips bevat van de andere groep (en van de echte gebruiker als die er was), elk in drie delen, en minstens één top;
+1. er minstens vier opmerkingen op de lijst staan, ook van de andere groep (en van de echte gebruiker als die er was), elk in drie delen, en er minstens één top is;
 2. bij elke opmerking last en werk staan, en elke keuze een reden over de gebruiker heeft;
 3. er drie tot vijf opmerkingen gekozen zijn en minstens één bewust blijft liggen;
 4. een lid van de groep antwoord geeft op "Welke opmerking hielp jullie het meest, en van wie kwam die?". Wissel per groep wie je het vraagt.
@@ -165,7 +165,7 @@ Ging de demo niet door, omdat er geen werkend product was? Teken dan niet af. De
 | 4 | Drie tot vijf kiezen, één laten liggen | 3 minuten | drie kiezen | drie tot vijf |
 | | Aftekenen | 2 minuten | in de les | in de les |
 | 5 | Wat zag de gebruiker dat wij niet zagen? | 10 minuten | | thuis |
-| 7 | Taken van minder dan 20 minuten | | extra | extra |
+| 7 | Taken van hoogstens 12 minuten | | extra | extra |
 
 De groep schrijft opmerkingen over van de formulieren; open bugkaarten uit P.6 horen er ook bij. Wie bij controle 3 fout zat, begint met jou aan opdracht 3a. Vraag bij 3b "Hoe weet je dat dit last 3 is?" en bij 4 "Past dit in één les?".
 
@@ -202,7 +202,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 ## Differentiatie havo/vwo
 
-- **Havo:** per demo minstens twee haakmomenten en één top; minstens zes opmerkingen op de lijst; drie kiezen.
+- **Havo:** per demo minstens twee haakmomenten en één top; minstens vier opmerkingen op de lijst; drie kiezen.
 - **Vwo:** per demo minstens drie haakmomenten en één top; bij elke opmerking de bron (opdracht 3d); drie tot vijf kiezen; thuis opdracht 5.
 - **Sneller klaar:** opdracht 7, zonder te bouwen. Bij 7b zoekt de groep een oplossing die de fout onmogelijk maakt.
 - **Meer steun nodig:** de beginzinnen bij opdracht 2b. Laat de groep beginnen bij de opmerkingen over de hoofdtaak.

@@ -58,7 +58,12 @@ Geef het formulier na de ronde aan de makers.
 
 **b.** Vul last en werk in, eerst alleen. Vergelijk daarna met je groep. Zijn jullie het niet eens? Vraag: "Kan de gebruiker de hoofdtaak nog doen?"
 
-**c.** Kies per opmerking een besluit: **nu** (een taak voor P.8), **later** (een zou-moeten- of kan-eis in de eisenlijst) of **laten** ("nu niet", met een reden). Op de dia stonden vier vakken. **Doen** wordt nu. **Plannen** wordt nu als het in één les past, anders later. **Als er tijd is** wordt later of laten. **Laten** wordt laten.
+**c.** Kies per opmerking een besluit: **nu** (een taak voor P.8), **later** (een zou-moeten- of kan-eis in de eisenlijst) of **laten** ("nu niet", met een reden).
+
+| | Werk klein of middel | Werk groot |
+| --- | --- | --- |
+| **Last 2 of 3** | nu | later. Blokkeert het de hoofdtaak? Knip het en begin nu. |
+| **Last 1** | later of laten | laten |
 
 **d.** (vwo) Schrijf bij elke opmerking van wie hij komt: G (gebruiker), K (klas) of Z (zelf, bijvoorbeeld een bugkaart uit P.6).
 
@@ -113,7 +118,7 @@ Je docent gebruikt dit om bij te sturen. Het is geen cijfer. Geef elke groepsgen
 
 Begin nog niet met bouwen: dat doe je in de volgende les, na het plan.
 
-**a.** Zet de gekozen opmerkingen om in taken van minder dan 20 minuten. Schrijf bij elke taak waaraan je ziet dat hij klaar is.
+**a.** Zet de gekozen opmerkingen om in taken van hoogstens 12 minuten (keer 1,5 is 18). Schrijf bij elke taak waaraan je ziet dat hij klaar is.
 
 | Taak | Klaar als |
 | --- | --- |
