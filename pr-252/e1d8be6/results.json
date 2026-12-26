@@ -1,0 +1,3033 @@
+{
+  "version": 3,
+  "sha": "e1d8be61d4c11e466687a8da41aef3bbf6286fe9",
+  "baseSha": "df02c3bb77c301c9b6741ac65459ad50aefb6262",
+  "preview": "https://pr-252.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "There is a practice test for User experience",
+      "path": "/toetsen/ux/havo-1/",
+      "options": {},
+      "steps": [
+        "Then see \"Oefentoets\"",
+        "When click \"Antwoord\"",
+        "Then see \"Herhaal les\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Oefentoets\", but it isn't on the page. /toetsen/ux/havo-1/ answered 404."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/ux/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        },
+        {
+          "before": "page-2-spot-2-before.png",
+          "after": "page-2-spot-2-after.png"
+        },
+        {
+          "before": "page-2-spot-3-before.png",
+          "after": "page-2-spot-3-after.png"
+        },
+        {
+          "before": "page-2-spot-4-before.png",
+          "after": "page-2-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "Toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/domein/ux/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "UX User experience"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "added",
+          "text": "UX User experience"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor havo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 1 voor vwo"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets 2 voor vwo"
+        }
+      ],
+      "path": "/toetsen/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {},
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/toetsen/maken/",
+      "options": {
+        "phone": true
+      },
+      "look": "unchecked",
+      "reason": "It looks different on every visit, so it could not be compared.",
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        },
+        {
+          "before": "page-7-spot-2-before.png",
+          "after": "page-7-spot-2-after.png"
+        },
+        {
+          "before": "page-7-spot-3-before.png",
+          "after": "page-7-spot-3-after.png"
+        },
+        {
+          "before": "page-7-spot-4-before.png",
+          "after": "page-7-spot-4-after.png"
+        },
+        {
+          "before": "page-7-spot-5-before.png",
+          "after": "page-7-spot-5-after.png"
+        },
+        {
+          "before": "page-7-spot-6-before.png",
+          "after": "page-7-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets User experience 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 14 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ziekenhuis wil dat patiënten zich rustig voelen als ze een uitslag openen. Kies een ontwerpkeuze die daarbij past. Schrijf die op als verwacht effect. Leg uit waarom je \"ik verwacht\" schrijft."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een taalapp toont een huilende uil als je een dag hebt overgeslagen. Noem een effect van denken, een van voelen en een van doen. Zet ze met \"daardoor\" achter elkaar. Welke van de drie kun je met een camera filmen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een webwinkel wil dat klanten hun mandje niet vergeten. Bedenk een ontwerpkeuze. Schrijf het verwachte effect op en zeg of het denken, doen of voelen is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een drinkapp werkt zo: je krijgt een melding, je tikt op een glas, er valt een druppel in een emmer en je reeks groeit met één dag. Wijs de vier delen van de haak aan."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is de investering in een haak?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Het geld dat de maker in de app stopt."
+        },
+        {
+          "kind": "added",
+          "text": "B. Wat je er zelf in stopt en wat blijft als je stopt, zoals een reeks of records."
+        },
+        {
+          "kind": "added",
+          "text": "C. De melding waarmee het begint."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"Alleen mensen die niet opletten, trappen in misleidend ontwerp.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een verslag over een app staat: \"Het is bewezen dat de rode knop zorgt dat mensen meer kopen, want ik kocht zelf ook meer.\" Beoordeel dat en verbeter de zin."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een scenario luidt: \"Lars gebruikt de app van de sportclub. Hij vindt die handig.\" Welke twee dingen ontbreken? Schrijf een beter scenario van drie zinnen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De reis van een persona heeft vijf stappen met dit gevoel, van 1 tot en met 5: app openen 4, boek zoeken 3, inloggen 1, reserveren 4, bericht krijgen 5. Bij inloggen denkt de persona: \"Welk wachtwoord had ik hier ook alweer?\" Wat is het dalpunt? Wat is de oorzaak?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak een schermenlijst (scherm, knop, leidt naar) bij deze schets. Op het scherm start staat de knop \"Zoek\", die naar resultaat gaat. Op resultaat staat de knop \"Terug\", die naar start gaat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een tester had bij inloggen 2 extra tikken, bij zoeken 7 en bij betalen 1. Welk probleem pak je het eerst aan? Schrijf een verwachting als getal voor versie 2."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een maker verandert in versie 2 de kleur, de tekst en de plek van een knop. De tester vindt de knop nu meteen. \"De nieuwe kleur werkt.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een verslag staat: \"Ik zette de knop onderaan. Mijn verwachting was 3 tikken, de tester had er 7. Dat komt door de tester.\" Wat is er mis met de laatste zin? Welke twee delen van een verantwoording ontbreken? Schrijf een van die delen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 14"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Uit welke vier delen bestaat een verantwoording van een ontwerpkeuze?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/ux/havo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        },
+        {
+          "before": "page-8-spot-3-before.png",
+          "after": "page-8-spot-3-after.png"
+        },
+        {
+          "before": "page-8-spot-4-before.png",
+          "after": "page-8-spot-4-after.png"
+        },
+        {
+          "before": "page-8-spot-5-before.png",
+          "after": "page-8-spot-5-after.png"
+        },
+        {
+          "before": "page-8-spot-6-before.png",
+          "after": "page-8-spot-6-after.png"
+        },
+        {
+          "before": "page-8-spot-7-before.png",
+          "after": "page-8-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets User experience 1"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 14 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ziekenhuis wil dat patiënten zich rustig voelen als ze een uitslag openen. Kies een ontwerpkeuze die daarbij past. Schrijf die op als verwacht effect. Leg uit waarom je \"ik verwacht\" schrijft."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een taalapp toont een huilende uil als je een dag hebt overgeslagen. Noem een effect van denken, een van voelen en een van doen. Zet ze met \"daardoor\" achter elkaar. Welke van de drie kun je met een camera filmen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een webwinkel wil dat klanten hun mandje niet vergeten. Bedenk een ontwerpkeuze. Schrijf het verwachte effect op en zeg of het denken, doen of voelen is."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een drinkapp werkt zo: je krijgt een melding, je tikt op een glas, er valt een druppel in een emmer en je reeks groeit met één dag. Wijs de vier delen van de haak aan."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is de investering in een haak?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Het geld dat de maker in de app stopt."
+        },
+        {
+          "kind": "added",
+          "text": "B. Wat je er zelf in stopt en wat blijft als je stopt, zoals een reeks of records."
+        },
+        {
+          "kind": "added",
+          "text": "C. De melding waarmee het begint."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"Alleen mensen die niet opletten, trappen in misleidend ontwerp.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een verslag over een app staat: \"Het is bewezen dat de rode knop zorgt dat mensen meer kopen, want ik kocht zelf ook meer.\" Beoordeel dat en verbeter de zin."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een scenario luidt: \"Lars gebruikt de app van de sportclub. Hij vindt die handig.\" Welke twee dingen ontbreken? Schrijf een beter scenario van drie zinnen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "De reis van een persona heeft vijf stappen met dit gevoel, van 1 tot en met 5: app openen 4, boek zoeken 3, inloggen 1, reserveren 4, bericht krijgen 5. Bij inloggen denkt de persona: \"Welk wachtwoord had ik hier ook alweer?\" Wat is het dalpunt? Wat is de oorzaak?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak een schermenlijst (scherm, knop, leidt naar) bij deze schets. Op het scherm start staat de knop \"Zoek\", die naar resultaat gaat. Op resultaat staat de knop \"Terug\", die naar start gaat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een tester had bij inloggen 2 extra tikken, bij zoeken 7 en bij betalen 1. Welk probleem pak je het eerst aan? Schrijf een verwachting als getal voor versie 2."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een maker verandert in versie 2 de kleur, de tekst en de plek van een knop. De tester vindt de knop nu meteen. \"De nieuwe kleur werkt.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een verslag staat: \"Ik zette de knop onderaan. Mijn verwachting was 3 tikken, de tester had er 7. Dat komt door de tester.\" Wat is er mis met de laatste zin? Welke twee delen van een verantwoording ontbreken? Schrijf een van die delen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 14"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Uit welke vier delen bestaat een verantwoording van een ontwerpkeuze?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        }
+      ],
+      "path": "/toetsen/ux/havo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        },
+        {
+          "before": "page-9-spot-3-before.png",
+          "after": "page-9-spot-3-after.png"
+        },
+        {
+          "before": "page-9-spot-4-before.png",
+          "after": "page-9-spot-4-after.png"
+        },
+        {
+          "before": "page-9-spot-5-before.png",
+          "after": "page-9-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets User experience 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwerper laat een scherm zien en zegt: \"Iedereen vindt het mooi, dus het is een goed ontwerp.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is het effect denken, doen of voelen?"
+        },
+        {
+          "kind": "added",
+          "text": "Een gebruiker merkt dat de reeks van dagen weg is."
+        },
+        {
+          "kind": "added",
+          "text": "Een gebruiker schaamt zich."
+        },
+        {
+          "kind": "added",
+          "text": "Een gebruiker opent de app om middernacht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een app voor wiskunde geeft een reeks voor elke dag dat je oefent. De maker zegt: \"Een haak is altijd slecht voor de gebruiker.\" Beoordeel dat. Wanneer is een haak wel goed, en wanneer niet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Bij een streamingdienst neem je in één tik een abonnement. Opzeggen gaat via acht schermen, en op het laatste scherm staat: \"Nee, ik geef mijn favoriete series op.\" Deel de twee trucs in als moeite, druk of verstopt. Noem bij een van de twee het effect. Herontwerp het opzeggen eerlijk."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is de truc moeite, druk of verstopt?"
+        },
+        {
+          "kind": "added",
+          "text": "Bij het afrekenen staat in heel lichte letters dat je ook lid wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Op de weigerknop staat: \"Nee, ik betaal graag te veel.\""
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een videoapp start na elk filmpje vanzelf het volgende. Nergens staat een klok. Noem een ontwerpkeuze die bestaat uit iets wat er niet staat. Ontleed die met \"omdat ..., daardoor ...\". Bedenk een meetteken."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel toont steeds hoeveel vrienden nu online zijn. Beschrijf het verwachte effect met \"omdat ..., daardoor ...\". Voor wie is dit effect goed?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand die nachtdiensten draait, vertelt: \"Ik zie in het donker de kleine letters niet, en ik wil weten of mijn dienst is veranderd.\" Schrijf een persona met een naam, een leeftijd, een doel en een frustratie. Schrijf daarna een ontwerpbesluit met een \"want\" dat naar de persona wijst."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een reis heeft vijf stappen met gevoel 4, 3, 5, 2 en 4. Welke stap is het dalpunt? In welke rij van de reis zoek je de oorzaak: doet, denkt of voelt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een klikbaar prototype staat <a href=\"#menu\">Verder</a>. Er is een scherm met id=\"kaart\". Wat gebeurt er als je op \"Verder\" tikt? Verbeter de link."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een doodlopende knop, en wat is een onbereikbaar scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Een tester zit vast. Wat doe je als je de test leidt?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Aanwijzen waar de knop zit."
+        },
+        {
+          "kind": "added",
+          "text": "B. Niets voorzeggen en opschrijven waar de tester zoekt."
+        },
+        {
+          "kind": "added",
+          "text": "C. De taak overslaan en die niet noteren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je verwachtte hoogstens 3 tikken en de tester had er 3. In je verslag staat: \"Dus 100 procent van de gebruikers kan het.\" Verbeter de zin. Welke volgende test zegt meer?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        }
+      ],
+      "path": "/toetsen/ux/havo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        },
+        {
+          "before": "page-10-spot-3-before.png",
+          "after": "page-10-spot-3-after.png"
+        },
+        {
+          "before": "page-10-spot-4-before.png",
+          "after": "page-10-spot-4-after.png"
+        },
+        {
+          "before": "page-10-spot-5-before.png",
+          "after": "page-10-spot-5-after.png"
+        },
+        {
+          "before": "page-10-spot-6-before.png",
+          "after": "page-10-spot-6-after.png"
+        },
+        {
+          "before": "page-10-spot-7-before.png",
+          "after": "page-10-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets User experience 2"
+        },
+        {
+          "kind": "added",
+          "text": "havo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwerper laat een scherm zien en zegt: \"Iedereen vindt het mooi, dus het is een goed ontwerp.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is het effect denken, doen of voelen?"
+        },
+        {
+          "kind": "added",
+          "text": "Een gebruiker merkt dat de reeks van dagen weg is."
+        },
+        {
+          "kind": "added",
+          "text": "Een gebruiker schaamt zich."
+        },
+        {
+          "kind": "added",
+          "text": "Een gebruiker opent de app om middernacht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een app voor wiskunde geeft een reeks voor elke dag dat je oefent. De maker zegt: \"Een haak is altijd slecht voor de gebruiker.\" Beoordeel dat. Wanneer is een haak wel goed, en wanneer niet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Bij een streamingdienst neem je in één tik een abonnement. Opzeggen gaat via acht schermen, en op het laatste scherm staat: \"Nee, ik geef mijn favoriete series op.\" Deel de twee trucs in als moeite, druk of verstopt. Noem bij een van de twee het effect. Herontwerp het opzeggen eerlijk."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Is de truc moeite, druk of verstopt?"
+        },
+        {
+          "kind": "added",
+          "text": "Bij het afrekenen staat in heel lichte letters dat je ook lid wordt."
+        },
+        {
+          "kind": "added",
+          "text": "Op de weigerknop staat: \"Nee, ik betaal graag te veel.\""
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een videoapp start na elk filmpje vanzelf het volgende. Nergens staat een klok. Noem een ontwerpkeuze die bestaat uit iets wat er niet staat. Ontleed die met \"omdat ..., daardoor ...\". Bedenk een meetteken."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel toont steeds hoeveel vrienden nu online zijn. Beschrijf het verwachte effect met \"omdat ..., daardoor ...\". Voor wie is dit effect goed?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand die nachtdiensten draait, vertelt: \"Ik zie in het donker de kleine letters niet, en ik wil weten of mijn dienst is veranderd.\" Schrijf een persona met een naam, een leeftijd, een doel en een frustratie. Schrijf daarna een ontwerpbesluit met een \"want\" dat naar de persona wijst."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een reis heeft vijf stappen met gevoel 4, 3, 5, 2 en 4. Welke stap is het dalpunt? In welke rij van de reis zoek je de oorzaak: doet, denkt of voelt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een klikbaar prototype staat <a href=\"#menu\">Verder</a>. Er is een scherm met id=\"kaart\". Wat gebeurt er als je op \"Verder\" tikt? Verbeter de link."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een doodlopende knop, en wat is een onbereikbaar scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Een tester zit vast. Wat doe je als je de test leidt?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Aanwijzen waar de knop zit."
+        },
+        {
+          "kind": "added",
+          "text": "B. Niets voorzeggen en opschrijven waar de tester zoekt."
+        },
+        {
+          "kind": "added",
+          "text": "C. De taak overslaan en die niet noteren."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Je verwachtte hoogstens 3 tikken en de tester had er 3. In je verslag staat: \"Dus 100 procent van de gebruikers kan het.\" Verbeter de zin. Welke volgende test zegt meer?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "31%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "17%"
+        }
+      ],
+      "path": "/toetsen/ux/havo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        },
+        {
+          "before": "page-11-spot-2-before.png",
+          "after": "page-11-spot-2-after.png"
+        },
+        {
+          "before": "page-11-spot-3-before.png",
+          "after": "page-11-spot-3-after.png"
+        },
+        {
+          "before": "page-11-spot-4-before.png",
+          "after": "page-11-spot-4-after.png"
+        },
+        {
+          "before": "page-11-spot-5-before.png",
+          "after": "page-11-spot-5-after.png"
+        },
+        {
+          "before": "page-11-spot-6-before.png",
+          "after": "page-11-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets User experience 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwerper laat een scherm zien en zegt: \"Iedereen vindt het mooi, dus het is een goed ontwerp.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spaarapp laat confetti vallen na elke storting. Wat is de ontwerpkeuze, en welk effect heeft die op de gebruiker? \"Leuk gemaakt\" is geen effect: leg uit waarom niet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een taalapp toont een huilende uil als je een dag hebt overgeslagen. Noem een effect van denken, een van voelen en een van doen. Zet ze met \"daardoor\" achter elkaar. Welke van de drie kun je met een camera filmen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is de investering in een haak?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Het geld dat de maker in de app stopt."
+        },
+        {
+          "kind": "added",
+          "text": "B. Wat je er zelf in stopt en wat blijft als je stopt, zoals een reeks of records."
+        },
+        {
+          "kind": "added",
+          "text": "C. De melding waarmee het begint."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een app voor wiskunde geeft een reeks voor elke dag dat je oefent. De maker zegt: \"Een haak is altijd slecht voor de gebruiker.\" Beoordeel dat. Wanneer is een haak wel goed, en wanneer niet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Bij een streamingdienst neem je in één tik een abonnement. Opzeggen gaat via acht schermen, en op het laatste scherm staat: \"Nee, ik geef mijn favoriete series op.\" Deel de twee trucs in als moeite, druk of verstopt. Noem bij een van de twee het effect. Herontwerp het opzeggen eerlijk."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel toont steeds hoeveel vrienden nu online zijn. Beschrijf het verwachte effect met \"omdat ..., daardoor ...\". Voor wie is dit effect goed?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwerper zegt: \"Ik neem een paarse knop, want paars is mooi.\" Beoordeel deze onderbouwing. Hoe maak je er een ontwerpbesluit van?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Het dalpunt in de reis van een bibliotheekgebruiker is het inloggen: \"Welk wachtwoord had ik hier ook alweer?\" Bedenk een ontwerpidee. Schrijf het verwachte effect op en een meetteken."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand maakt een gevoelslijn voor één persona en zegt: \"Zo voelt iedereen zich bij onze app.\" Beoordeel dat en geef advies."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een doodlopende knop, en wat is een onbereikbaar scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een tester had bij inloggen 2 extra tikken, bij zoeken 7 en bij betalen 1. Welk probleem pak je het eerst aan? Schrijf een verwachting als getal voor versie 2."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een verslag staat: \"Ik zette de knop onderaan. Mijn verwachting was 3 tikken, de tester had er 7. Dat komt door de tester.\" Wat is er mis met de laatste zin? Welke twee delen van een verantwoording ontbreken? Schrijf een van die delen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        }
+      ],
+      "path": "/toetsen/ux/vwo-1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        },
+        {
+          "before": "page-12-spot-3-before.png",
+          "after": "page-12-spot-3-after.png"
+        },
+        {
+          "before": "page-12-spot-4-before.png",
+          "after": "page-12-spot-4-after.png"
+        },
+        {
+          "before": "page-12-spot-5-before.png",
+          "after": "page-12-spot-5-after.png"
+        },
+        {
+          "before": "page-12-spot-6-before.png",
+          "after": "page-12-spot-6-after.png"
+        },
+        {
+          "before": "page-12-spot-7-before.png",
+          "after": "page-12-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets User experience 1"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 30 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwerper laat een scherm zien en zegt: \"Iedereen vindt het mooi, dus het is een goed ontwerp.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spaarapp laat confetti vallen na elke storting. Wat is de ontwerpkeuze, en welk effect heeft die op de gebruiker? \"Leuk gemaakt\" is geen effect: leg uit waarom niet."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een taalapp toont een huilende uil als je een dag hebt overgeslagen. Noem een effect van denken, een van voelen en een van doen. Zet ze met \"daardoor\" achter elkaar. Welke van de drie kun je met een camera filmen?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is de investering in een haak?"
+        },
+        {
+          "kind": "added",
+          "text": "A. Het geld dat de maker in de app stopt."
+        },
+        {
+          "kind": "added",
+          "text": "B. Wat je er zelf in stopt en wat blijft als je stopt, zoals een reeks of records."
+        },
+        {
+          "kind": "added",
+          "text": "C. De melding waarmee het begint."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een app voor wiskunde geeft een reeks voor elke dag dat je oefent. De maker zegt: \"Een haak is altijd slecht voor de gebruiker.\" Beoordeel dat. Wanneer is een haak wel goed, en wanneer niet?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Bij een streamingdienst neem je in één tik een abonnement. Opzeggen gaat via acht schermen, en op het laatste scherm staat: \"Nee, ik geef mijn favoriete series op.\" Deel de twee trucs in als moeite, druk of verstopt. Noem bij een van de twee het effect. Herontwerp het opzeggen eerlijk."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel toont steeds hoeveel vrienden nu online zijn. Beschrijf het verwachte effect met \"omdat ..., daardoor ...\". Voor wie is dit effect goed?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een ontwerper zegt: \"Ik neem een paarse knop, want paars is mooi.\" Beoordeel deze onderbouwing. Hoe maak je er een ontwerpbesluit van?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Het dalpunt in de reis van een bibliotheekgebruiker is het inloggen: \"Welk wachtwoord had ik hier ook alweer?\" Bedenk een ontwerpidee. Schrijf het verwachte effect op en een meetteken."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand maakt een gevoelslijn voor één persona en zegt: \"Zo voelt iedereen zich bij onze app.\" Beoordeel dat en geef advies."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Wat is een doodlopende knop, en wat is een onbereikbaar scherm?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een tester had bij inloggen 2 extra tikken, bij zoeken 7 en bij betalen 1. Welk probleem pak je het eerst aan? Schrijf een verwachting als getal voor versie 2."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een verslag staat: \"Ik zette de knop onderaan. Mijn verwachting was 3 tikken, de tester had er 7. Dat komt door de tester.\" Wat is er mis met de laatste zin? Welke twee delen van een verantwoording ontbreken? Schrijf een van die delen."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "20%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "40%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "30%"
+        }
+      ],
+      "path": "/toetsen/ux/vwo-1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        },
+        {
+          "before": "page-13-spot-6-before.png",
+          "after": "page-13-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets User experience 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee apps om een bus te zoeken werken even goed en even snel. Van app A word je rustig, van app B gehaast. Leg het verschil uit met de woorden bruikbaarheid en gebruikerservaring."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe controleer je met de camera-toets of een effect bij doen hoort?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel geeft na elke tien potjes een kist. Soms zit er iets bijzonders in, meestal niets. Een ouder zegt: \"Met een vaste beloning zou mijn kind net zo lang doorspelen.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"Alleen mensen die niet opletten, trappen in misleidend ontwerp.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een videoapp start na elk filmpje vanzelf het volgende. Nergens staat een klok. Noem een ontwerpkeuze die bestaat uit iets wat er niet staat. Ontleed die met \"omdat ..., daardoor ...\". Bedenk een meetteken."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een verslag over een app staat: \"Het is bewezen dat de rode knop zorgt dat mensen meer kopen, want ik kocht zelf ook meer.\" Beoordeel dat en verbeter de zin."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een sportapp zet \"Deel mijn route met iedereen\" vanzelf aan. De keuze staat onderaan een lang scherm. De maker zegt: \"Samen sporten is gezond.\" Is dit overtuigen of manipuleren? Leg uit. Herontwerp het met hetzelfde doel van de maker."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand die nachtdiensten draait, vertelt: \"Ik zie in het donker de kleine letters niet, en ik wil weten of mijn dienst is veranderd.\" Schrijf een persona met een naam, een leeftijd, een doel en een frustratie. Schrijf daarna een ontwerpbesluit met een \"want\" dat naar de persona wijst."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een reis heeft vijf stappen met gevoel 4, 3, 5, 2 en 4. Welke stap is het dalpunt? In welke rij van de reis zoek je de oorzaak: doet, denkt of voelt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak een schermenlijst (scherm, knop, leidt naar) bij deze schets. Op het scherm start staat de knop \"Zoek\", die naar resultaat gaat. Op resultaat staat de knop \"Terug\", die naar start gaat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een maker verandert in versie 2 de kleur, de tekst en de plek van een knop. De tester vindt de knop nu meteen. \"De nieuwe kleur werkt.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Uit welke vier delen bestaat een verantwoording van een ontwerpkeuze?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een huiswerkapp voegt punten toe. De minuten in de app stijgen (toevalskans 0,01), de cijfers dalen een beetje (toevalskans 0,35). De maker wil dat leerlingen beter leren. Wat is de hoofdmaat? Wat concludeer je over de minuten en over de cijfers? Wat besluit je?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "28%"
+        }
+      ],
+      "path": "/toetsen/ux/vwo-2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        },
+        {
+          "before": "page-14-spot-7-before.png",
+          "after": "page-14-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Deze pagina bestaat niet"
+        },
+        {
+          "kind": "removed",
+          "text": "Naar alle lessen"
+        },
+        {
+          "kind": "added",
+          "text": "Alle toetsen"
+        },
+        {
+          "kind": "added",
+          "text": "Oefentoets User experience 2"
+        },
+        {
+          "kind": "added",
+          "text": "vwo, 13 vragen, 29 punten, ongeveer 45 minuten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak de toets op papier en kijk pas daarna de antwoorden na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 1"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Twee apps om een bus te zoeken werken even goed en even snel. Van app A word je rustig, van app B gehaast. Leg het verschil uit met de woorden bruikbaarheid en gebruikerservaring."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 2"
+        },
+        {
+          "kind": "added",
+          "text": "1 punt"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe controleer je met de camera-toets of een effect bij doen hoort?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 3"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een spel geeft na elke tien potjes een kist. Soms zit er iets bijzonders in, meestal niets. Een ouder zegt: \"Met een vaste beloning zou mijn kind net zo lang doorspelen.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 4"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand zegt: \"Alleen mensen die niet opletten, trappen in misleidend ontwerp.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 5"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een videoapp start na elk filmpje vanzelf het volgende. Nergens staat een klok. Noem een ontwerpkeuze die bestaat uit iets wat er niet staat. Ontleed die met \"omdat ..., daardoor ...\". Bedenk een meetteken."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 6"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "In een verslag over een app staat: \"Het is bewezen dat de rode knop zorgt dat mensen meer kopen, want ik kocht zelf ook meer.\" Beoordeel dat en verbeter de zin."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 7"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een sportapp zet \"Deel mijn route met iedereen\" vanzelf aan. De keuze staat onderaan een lang scherm. De maker zegt: \"Samen sporten is gezond.\" Is dit overtuigen of manipuleren? Leg uit. Herontwerp het met hetzelfde doel van de maker."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 8"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Iemand die nachtdiensten draait, vertelt: \"Ik zie in het donker de kleine letters niet, en ik wil weten of mijn dienst is veranderd.\" Schrijf een persona met een naam, een leeftijd, een doel en een frustratie. Schrijf daarna een ontwerpbesluit met een \"want\" dat naar de persona wijst."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 9"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een reis heeft vijf stappen met gevoel 4, 3, 5, 2 en 4. Welke stap is het dalpunt? In welke rij van de reis zoek je de oorzaak: doet, denkt of voelt?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 10"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Maak een schermenlijst (scherm, knop, leidt naar) bij deze schets. Op het scherm start staat de knop \"Zoek\", die naar resultaat gaat. Op resultaat staat de knop \"Terug\", die naar start gaat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 11"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een maker verandert in versie 2 de kleur, de tekst en de plek van een knop. De tester vindt de knop nu meteen. \"De nieuwe kleur werkt.\" Beoordeel dat."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 12"
+        },
+        {
+          "kind": "added",
+          "text": "2 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Uit welke vier delen bestaat een verantwoording van een ontwerpkeuze?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Vraag 13"
+        },
+        {
+          "kind": "added",
+          "text": "3 punten"
+        },
+        {
+          "kind": "added",
+          "text": "Een huiswerkapp voegt punten toe. De minuten in de app stijgen (toevalskans 0,01), de cijfers dalen een beetje (toevalskans 0,35). De maker wil dat leerlingen beter leren. Wat is de hoofdmaat? Wat concludeer je over de minuten en over de cijfers? Wat besluit je?"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoord"
+        },
+        {
+          "kind": "added",
+          "text": "Verdeling van de punten"
+        },
+        {
+          "kind": "added",
+          "text": "R"
+        },
+        {
+          "kind": "added",
+          "text": "Reproductie: herhalen wat in de les is behandeld"
+        },
+        {
+          "kind": "added",
+          "text": "10%"
+        },
+        {
+          "kind": "added",
+          "text": "T1"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen zoals geoefend in de les"
+        },
+        {
+          "kind": "added",
+          "text": "21%"
+        },
+        {
+          "kind": "added",
+          "text": "T2"
+        },
+        {
+          "kind": "added",
+          "text": "Toepassen in een nieuwe situatie"
+        },
+        {
+          "kind": "added",
+          "text": "41%"
+        },
+        {
+          "kind": "added",
+          "text": "I"
+        },
+        {
+          "kind": "added",
+          "text": "Inzicht: beredeneren en beoordelen"
+        },
+        {
+          "kind": "added",
+          "text": "28%"
+        }
+      ],
+      "path": "/toetsen/ux/vwo-2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {},
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "dark": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    },
+    {
+      "spots": [],
+      "moreSpots": 0,
+      "words": [],
+      "path": "/domein/s/",
+      "options": {
+        "phone": true
+      },
+      "look": "same",
+      "reason": null,
+      "before": null,
+      "after": null
+    }
+  ]
+}
