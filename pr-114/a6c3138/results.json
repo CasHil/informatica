@@ -1,0 +1,1901 @@
+{
+  "version": 3,
+  "sha": "a6c3138991816e0d54599997885e4f9bdd9c66bc",
+  "baseSha": "cebc19ecefe38fae67aa518678e4d6af3082dd17",
+  "preview": "https://pr-114.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of O1.3 opens with what the student learns",
+      "path": "/les/O1.3/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je voorspelt hoe snel iemand een knop raakt en hoe lang kiezen duurt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je voorspelt hoe snel iemand een knop raakt en hoe lang kiezen duurt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Mikken en kiezen"
+        },
+        {
+          "kind": "removed",
+          "text": "De wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "Snel de juiste knop raken"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom raak je de ene knop sneller dan de andere?"
+        }
+      ],
+      "path": "/dia/O1.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Mikken en kiezen"
+        },
+        {
+          "kind": "removed",
+          "text": "De wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "Snel de juiste knop raken"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom raak je de ene knop sneller dan de andere?"
+        }
+      ],
+      "path": "/dia/O1.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Mikken en kiezen"
+        },
+        {
+          "kind": "removed",
+          "text": "De wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "Snel de juiste knop raken"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom raak je de ene knop sneller dan de andere?"
+        }
+      ],
+      "path": "/dia/O1.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Mikken en kiezen"
+        },
+        {
+          "kind": "removed",
+          "text": "De wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "Snel de juiste knop raken"
+        },
+        {
+          "kind": "added",
+          "text": "Waarom raak je de ene knop sneller dan de andere?"
+        }
+      ],
+      "path": "/dia/O1.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "Snel de juiste knop raken: de wetten van Fitts en Hick"
+        }
+      ],
+      "path": "/domein/o/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "Snel de juiste knop raken: de wetten van Fitts en Hick"
+        }
+      ],
+      "path": "/domein/o/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        }
+      ],
+      "path": "/les/O1.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        }
+      ],
+      "path": "/les/O1.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        }
+      ],
+      "path": "/les/O1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        }
+      ],
+      "path": "/les/O1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        }
+      ],
+      "path": "/les/O1.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        }
+      ],
+      "path": "/les/O1.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        },
+        {
+          "before": "page-13-spot-3-before.png",
+          "after": "page-13-spot-3-after.png"
+        },
+        {
+          "before": "page-13-spot-4-before.png",
+          "after": "page-13-spot-4-after.png"
+        },
+        {
+          "before": "page-13-spot-5-before.png",
+          "after": "page-13-spot-5-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden O1.3: Mikken en kiezen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden O1.3: Snel de juiste knop raken: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. Ja, een knop tegen de rand van het scherm. De muis stopt daar, dus in die richting telt de knop als veel breder dan hij eruitziet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Doel 2. De cursor stopt aan de rand, dus je kunt niet te ver schieten. Veelgemaakt antwoord: \"de knop in de hoek is groter\"."
+        },
+        {
+          "kind": "removed",
+          "text": "Doel 3. Er komt een vast stukje bij (0,15 s met de voorbeeldwaarden), het wordt niet het dubbele. Veelgemaakt antwoord: de keuzetijd verdubbelt."
+        },
+        {
+          "kind": "added",
+          "text": "Doel 2. Nee. De cursor stopt pas aan de rand, dus je kunt bij deze knop nog te ver schieten. Veelgemaakt antwoord: \"ja, hij zit bijna tegen de rand\"."
+        },
+        {
+          "kind": "added",
+          "text": "Doel 3. 1,0 s: elke verdubbeling kost hier 0,2 s erbij. Veelgemaakte fout: 1,6 s (de tijd verdubbelen)."
+        }
+      ],
+      "path": "/les/O1.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        },
+        {
+          "before": "page-14-spot-5-before.png",
+          "after": "page-14-spot-5-after.png"
+        },
+        {
+          "before": "page-14-spot-6-before.png",
+          "after": "page-14-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden O1.3: Mikken en kiezen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden O1.3: Snel de juiste knop raken: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "d. Ja, een knop tegen de rand van het scherm. De muis stopt daar, dus in die richting telt de knop als veel breder dan hij eruitziet."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Doel 2. De cursor stopt aan de rand, dus je kunt niet te ver schieten. Veelgemaakt antwoord: \"de knop in de hoek is groter\"."
+        },
+        {
+          "kind": "removed",
+          "text": "Doel 3. Er komt een vast stukje bij (0,15 s met de voorbeeldwaarden), het wordt niet het dubbele. Veelgemaakt antwoord: de keuzetijd verdubbelt."
+        },
+        {
+          "kind": "added",
+          "text": "Doel 2. Nee. De cursor stopt pas aan de rand, dus je kunt bij deze knop nog te ver schieten. Veelgemaakt antwoord: \"ja, hij zit bijna tegen de rand\"."
+        },
+        {
+          "kind": "added",
+          "text": "Doel 3. 1,0 s: elke verdubbeling kost hier 0,2 s erbij. Veelgemaakte fout: 1,6 s (de tijd verdubbelen)."
+        }
+      ],
+      "path": "/les/O1.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "O1.4 Ontwerpen voor iedereen"
+        },
+        {
+          "kind": "added",
+          "text": "O1.4 Toegankelijk ontwerpen voor iedereen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "met de wet van Hick voorspellen hoe de keuzetijd verandert als het aantal opties verdubbelt (toepassen). Je laat het zien voor 8 naar 16 opties."
+        },
+        {
+          "kind": "added",
+          "text": "met de wet van Hick voorspellen hoe de keuzetijd verandert als het aantal opties verdubbelt (toepassen). Je laat het zien door de tijd na een verdubbeling te voorspellen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 6: het kader verklapt de ontdekking. Opdracht 1 vullen ze in met hun tikblad."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De klas zet op papier de borden op volgorde, van snel naar traag. Niemand zegt het hardop."
+        },
+        {
+          "kind": "removed",
+          "text": "Tweetallen tikken tien seconden om en om, een stip per tik. A tikt bord 1 en 4, B bord 2 en 3; de buur telt de stippen in de vlakken. Jij zegt \"start\" en \"stop\"."
+        },
+        {
+          "kind": "added",
+          "text": "De klas zet op het tikblad de borden op volgorde, van snel naar traag. Niemand zegt het hardop."
+        },
+        {
+          "kind": "added",
+          "text": "Tweetallen tikken tien seconden om en om, een stip per tik. Scores schrijven ze op het tikblad. A tikt bord 1 en 4, B bord 2 en 3; de buur telt de stippen in de vlakken. Jij zegt \"start\" en \"stop\"."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"De muis staat links. Welke knop raak je sneller? Handen omhoog.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik schrijf de afstand D en de breedte W op: A is 60 en 40, B is 150 en 15.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"D gedeeld door W. A is 1,5, B is 10. B is veel moeilijker.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Voor de moeilijkheid tel ik er 1 bij op en neem ik log2. A is log2(2,5), dat is 1,32. B is log2(11), dat is 3,46.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De voorbeeldtijd is 0,1 plus 0,12 keer de moeilijkheid. A is 0,26 seconde, B is 0,52.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"B kost twee keer zoveel tijd. Bij elke klik, voor elke gebruiker.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Havo stopt bij klik 2, vwo rekent mee. Zeg erbij: \"Fitts zegt hoe lang iets kost, niet wat goed is. Bij Verwijderen wil je het soms juist moeilijk maken.\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag vóór klik 1: \"Welke knop raak je sneller? Handen omhoog.\" De zinnen per klik staan in de notities. Havo stopt bij klik 2, vwo rekent mee. Zeg erbij: \"Fitts zegt hoe lang iets kost, niet wat goed is. Bij Verwijderen wil je het soms juist moeilijk maken.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 15 Welke \"Opslaan\" is sneller, en waarom? 2, met D : W (1,3 tegen 12,5) 1 en 2 Nog een paar op het bord"
+        },
+        {
+          "kind": "added",
+          "text": "5 15 Welke \"Opslaan\" is sneller, en waarom? 2, met D : W (2 tegen 12) 1 en 2 Nog een paar op het bord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 154 min Ontwerp 1: 12 mm breed, 150 mm van de muis. Ontwerp 2: 30 mm breed, 40 mm van de muis. Tweetallen schrijven \"1\" of \"2\" en één zin met D : W. Loopt een tweetal vast, help dan met een vraag (\"Wat is hier D en wat is W?\"). Goed: 2 (vwo: ID 1,22 tegen 3,75). Vraag daarna: \"Hoe verbeter je ontwerp 1?\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 154 min Ontwerp 1: 10 mm breed, 120 mm van de muis. Ontwerp 2: 25 mm breed, 50 mm van de muis. Tweetallen schrijven \"1\" of \"2\" en één zin met D : W. Loopt een tweetal vast, help dan met een vraag (\"Wat is hier D en wat is W?\"). Goed: 2, want D : W is 2 tegen 12 (vwo: ID 1,58 tegen 3,70). Vraag daarna: \"Hoe verbeter je ontwerp 1?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, maken ze thuis; vwo maakt ook opdracht 3 thuis (ongeveer 15 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 5. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 6. Thuis maakt havo wat niet af is, en vwo opdracht 3 en wat niet af is (ongeveer 15 minuten)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom is een knop tegen de rand makkelijk te raken? (doel 2)"
+        },
+        {
+          "kind": "removed",
+          "text": "Een menu gaat van 8 naar 16 opties. Wat verandert er aan de keuzetijd? (doel 3)"
+        },
+        {
+          "kind": "added",
+          "text": "Een knop zit 4 pixels onder de bovenrand. Raak je hem met de muis net zo makkelijk als een knop tegen de rand? Waarom? (doel 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Kiezen uit 4 opties duurt 0,6 s, uit 8 opties 0,8 s. Hoe lang duurt kiezen uit 16? (doel 3)"
+        }
+      ],
+      "path": "/les/O1.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 3,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "O1.2 Geheugen en aandacht"
+        },
+        {
+          "kind": "added",
+          "text": "O1.2 Geheugen en aandacht van de gebruiker"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "O1.4 Ontwerpen voor iedereen"
+        },
+        {
+          "kind": "added",
+          "text": "O1.4 Toegankelijk ontwerpen voor iedereen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "met de wet van Hick voorspellen hoe de keuzetijd verandert als het aantal opties verdubbelt (toepassen). Je laat het zien voor 8 naar 16 opties."
+        },
+        {
+          "kind": "added",
+          "text": "met de wet van Hick voorspellen hoe de keuzetijd verandert als het aantal opties verdubbelt (toepassen). Je laat het zien door de tijd na een verdubbeling te voorspellen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het uit bij slide 6: het kader verklapt de ontdekking. Opdracht 1 vullen ze in met hun tikblad."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De klas zet op papier de borden op volgorde, van snel naar traag. Niemand zegt het hardop."
+        },
+        {
+          "kind": "removed",
+          "text": "Tweetallen tikken tien seconden om en om, een stip per tik. A tikt bord 1 en 4, B bord 2 en 3; de buur telt de stippen in de vlakken. Jij zegt \"start\" en \"stop\"."
+        },
+        {
+          "kind": "added",
+          "text": "De klas zet op het tikblad de borden op volgorde, van snel naar traag. Niemand zegt het hardop."
+        },
+        {
+          "kind": "added",
+          "text": "Tweetallen tikken tien seconden om en om, een stip per tik. Scores schrijven ze op het tikblad. A tikt bord 1 en 4, B bord 2 en 3; de buur telt de stippen in de vlakken. Jij zegt \"start\" en \"stop\"."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"De muis staat links. Welke knop raak je sneller? Handen omhoog.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik schrijf de afstand D en de breedte W op: A is 60 en 40, B is 150 en 15.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"D gedeeld door W. A is 1,5, B is 10. B is veel moeilijker.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Voor de moeilijkheid tel ik er 1 bij op en neem ik log2. A is log2(2,5), dat is 1,32. B is log2(11), dat is 3,46.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"De voorbeeldtijd is 0,1 plus 0,12 keer de moeilijkheid. A is 0,26 seconde, B is 0,52.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"B kost twee keer zoveel tijd. Bij elke klik, voor elke gebruiker.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Havo stopt bij klik 2, vwo rekent mee. Zeg erbij: \"Fitts zegt hoe lang iets kost, niet wat goed is. Bij Verwijderen wil je het soms juist moeilijk maken.\""
+        },
+        {
+          "kind": "added",
+          "text": "Vraag vóór klik 1: \"Welke knop raak je sneller? Handen omhoog.\" De zinnen per klik staan in de notities. Havo stopt bij klik 2, vwo rekent mee. Zeg erbij: \"Fitts zegt hoe lang iets kost, niet wat goed is. Bij Verwijderen wil je het soms juist moeilijk maken.\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "5 15 Welke \"Opslaan\" is sneller, en waarom? 2, met D : W (1,3 tegen 12,5) 1 en 2 Nog een paar op het bord"
+        },
+        {
+          "kind": "added",
+          "text": "5 15 Welke \"Opslaan\" is sneller, en waarom? 2, met D : W (2 tegen 12) 1 en 2 Nog een paar op het bord"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 154 min Ontwerp 1: 12 mm breed, 150 mm van de muis. Ontwerp 2: 30 mm breed, 40 mm van de muis. Tweetallen schrijven \"1\" of \"2\" en één zin met D : W. Loopt een tweetal vast, help dan met een vraag (\"Wat is hier D en wat is W?\"). Goed: 2 (vwo: ID 1,22 tegen 3,75). Vraag daarna: \"Hoe verbeter je ontwerp 1?\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 154 min Ontwerp 1: 10 mm breed, 120 mm van de muis. Ontwerp 2: 25 mm breed, 50 mm van de muis. Tweetallen schrijven \"1\" of \"2\" en één zin met D : W. Loopt een tweetal vast, help dan met een vraag (\"Wat is hier D en wat is W?\"). Goed: 2, want D : W is 2 tegen 12 (vwo: ID 1,58 tegen 3,70). Vraag daarna: \"Hoe verbeter je ontwerp 1?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide noemt de route: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 5. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 6. Wat niet af is, maken ze thuis; vwo maakt ook opdracht 3 thuis (ongeveer 15 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide noemt de route: havo maakt opdracht 2, 3 en 4, vwo opdracht 2, 4 en 5. De eerste twee minuten werkt iedereen alleen. Onderaan het werkblad staan hints per opdracht. Wie klaar is, maakt opdracht 6. Thuis maakt havo wat niet af is, en vwo opdracht 3 en wat niet af is (ongeveer 15 minuten)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Waarom is een knop tegen de rand makkelijk te raken? (doel 2)"
+        },
+        {
+          "kind": "removed",
+          "text": "Een menu gaat van 8 naar 16 opties. Wat verandert er aan de keuzetijd? (doel 3)"
+        },
+        {
+          "kind": "added",
+          "text": "Een knop zit 4 pixels onder de bovenrand. Raak je hem met de muis net zo makkelijk als een knop tegen de rand? Waarom? (doel 2)"
+        },
+        {
+          "kind": "added",
+          "text": "Kiezen uit 4 opties duurt 0,6 s, uit 8 opties 0,8 s. Hoe lang duurt kiezen uit 16? (doel 3)"
+        }
+      ],
+      "path": "/les/O1.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        },
+        {
+          "before": "page-17-spot-9-before.png",
+          "after": "page-17-spot-9-after.png"
+        },
+        {
+          "before": "page-17-spot-10-before.png",
+          "after": "page-17-spot-10-after.png"
+        },
+        {
+          "before": "page-17-spot-11-before.png",
+          "after": "page-17-spot-11-after.png"
+        },
+        {
+          "before": "page-17-spot-12-before.png",
+          "after": "page-17-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 6,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad O1.3: Mikken en kiezen"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad O1.3: Snel de juiste knop raken: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je voorspelt hoe snel iemand een knop raakt en hoe lang kiezen duurt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Afstand en breedte. D is de afstand van de plek waar je begint tot het midden van het doel. W is de breedte van het doel in de richting waarin je beweegt. Allebei in mm. Hoe groter D : W, hoe moeilijker het doel. Vwo rekent ook met de moeilijkheid ID = log2(D/W + 1). Wat log2 is, staat bij opdracht 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Op het tikblad (de docent deelt het uit) staan vier borden. Je tikt tien seconden om en om in de twee vlakken van een bord, met je pen. Een ander telt de stippen. Brede vlakken zijn 30 mm, smalle 5 mm. Dichtbij is 60 mm tussen de middens, ver is 180 mm."
+        },
+        {
+          "kind": "removed",
+          "text": "bord breedte W afstand D D : W mijn voorspelling (1 = snelst, 4 = traagst) stippen in tien seconden werkelijke plaats"
+        },
+        {
+          "kind": "added",
+          "text": "Op het tikblad staan vier borden. Je tikte tien seconden om en om in de twee vlakken van een bord, met je pen. Een ander telde de stippen. Brede vlakken zijn 30 mm, smalle 5 mm. Dichtbij is 60 mm tussen de middens, ver is 180 mm."
+        },
+        {
+          "kind": "added",
+          "text": "bord breedte W afstand D D : W mijn voorspelling (1 = snelst, 4 = traagst) stippen in tien seconden werkelijke plaats (klas)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de kolom D : W in."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Past D : W bij de volgorde van je stippen? Schrijf in één zin wat je ziet."
+        },
+        {
+          "kind": "added",
+          "text": "Neem je voorspelling en je stippen over van het tikblad. Deel D door W en vul de kolom D : W in."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Vergelijk van één persoon steeds twee borden: 1 met 4, en 2 met 3. Voor de hele volgorde kijk je naar het gemiddelde van de klas. Past D : W daarbij? Schrijf in één zin wat je ziet."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Afstand en breedte. D is de afstand van de plek waar je begint tot het midden van het doel. W is de breedte van het doel in de richting waarin je beweegt. Allebei in mm. Hoe groter D : W, hoe moeilijker het doel. Vwo rekent ook met de moeilijkheid ID = log2(D/W + 1). Wat log2 is, staat bij opdracht 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Kies een nieuwe plek en breedte voor \"Bestellen\" (in mm). Bereken D : W opnieuw."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Kies een nieuwe afstand D en breedte W voor \"Bestellen\" (in mm). Bereken D : W opnieuw."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Een vuistregel voor interfaces gaat over het voorkomen van fouten. Waarom is het gevaarlijk dat \"Bestellen\" en \"Annuleren\" vlak naast elkaar staan en even groot zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "\"Bestellen\" en \"Annuleren\" staan vlak naast elkaar en zijn even groot. Leg uit waarom dat gevaarlijk is."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "log2. log2(n) is hoe vaak je n kunt halveren tot je bij 1 bent, net als bij binair zoeken. Dus log2(8) = 3, want 8, 4, 2, 1. Kom je niet precies op 1 uit, gebruik dan je rekenmachine: log2(n) = log(n) : log(2). Bijvoorbeeld log2(13,5) = log(13,5) : log(2), ongeveer 3,75."
+        },
+        {
+          "kind": "added",
+          "text": "log2. log2(n) is hoe vaak je n kunt halveren tot je bij 1 bent, net als bij binair zoeken. Dus log2(128) = 7, want 128, 64, 32, 16, 8, 4, 2, 1. Kom je niet precies op 1 uit, gebruik dan je rekenmachine: log2(n) = log(n) : log(2). Bijvoorbeeld log2(20) = log(20) : log(2), ongeveer 4,32."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Een menu heeft 16 opties. Ontwerp A is één lijst van 16. Bij ontwerp B kies je eerst uit 4 groepen en daarna uit 4 opties. Bereken voor allebei de keuzetijd."
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Weet je waar je optie staat, dan wint ontwerp A. Wanneer wint ontwerp B toch? Denk aan opties die je nog niet kent."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Een menu heeft 16 opties. Ontwerp A is één lijst van 16. Bij ontwerp B kies je eerst uit 4 groepen en daarna uit 4 opties. Bereken voor allebei de keuzetijd. Bij B tel je de twee keuzetijden bij elkaar op."
+        },
+        {
+          "kind": "added",
+          "text": "A: ............ s B: ............ s"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Wanneer is ontwerp B toch sneller? Denk aan opties die je nog niet kent."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een knop met een grotere D : W die je toch sneller raakt dan een andere? Leg uit hoe dat kan."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk eerst naar jouw twee borden. Welk heeft de meeste stippen, en wat is daar D : W?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Schrijf bij elke knop eerst de deling op, dan pas de uitkomst."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij c: welke twee getallen zitten in de deling? Verander er één tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Gebruik bij a dezelfde deling als bij opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: wat doet de muis als je hem ver doorschuift naar de zijkant?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Vul eerst de rij log2 in en reken daarna pas T uit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij c: ontwerp B bestaat uit twee keer kiezen. Reken elke keer apart."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Reken eerst alle vier de waarden van ID en MT uit, met drie decimalen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: vul bord 1 en bord 4 in de twee formules in. Eerst b, dan a."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Meet of schat met je liniaal op het scherm van je telefoon of laptop."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij d: verplaats een knop in je hoofd naar allerlei plekken op het scherm. Is het overal even lastig?"
+        }
+      ],
+      "path": "/les/O1.3/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 11,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad O1.3: Mikken en kiezen"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad O1.3: Snel de juiste knop raken: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je voorspelt hoe snel iemand een knop raakt en hoe lang kiezen duurt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Afstand en breedte. D is de afstand van de plek waar je begint tot het midden van het doel. W is de breedte van het doel in de richting waarin je beweegt. Allebei in mm. Hoe groter D : W, hoe moeilijker het doel. Vwo rekent ook met de moeilijkheid ID = log2(D/W + 1). Wat log2 is, staat bij opdracht 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Op het tikblad (de docent deelt het uit) staan vier borden. Je tikt tien seconden om en om in de twee vlakken van een bord, met je pen. Een ander telt de stippen. Brede vlakken zijn 30 mm, smalle 5 mm. Dichtbij is 60 mm tussen de middens, ver is 180 mm."
+        },
+        {
+          "kind": "removed",
+          "text": "bord breedte W afstand D D : W mijn voorspelling (1 = snelst, 4 = traagst) stippen in tien seconden werkelijke plaats"
+        },
+        {
+          "kind": "added",
+          "text": "Op het tikblad staan vier borden. Je tikte tien seconden om en om in de twee vlakken van een bord, met je pen. Een ander telde de stippen. Brede vlakken zijn 30 mm, smalle 5 mm. Dichtbij is 60 mm tussen de middens, ver is 180 mm."
+        },
+        {
+          "kind": "added",
+          "text": "bord breedte W afstand D D : W mijn voorspelling (1 = snelst, 4 = traagst) stippen in tien seconden werkelijke plaats (klas)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vul de kolom D : W in."
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Past D : W bij de volgorde van je stippen? Schrijf in één zin wat je ziet."
+        },
+        {
+          "kind": "added",
+          "text": "Neem je voorspelling en je stippen over van het tikblad. Deel D door W en vul de kolom D : W in."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Vergelijk van één persoon steeds twee borden: 1 met 4, en 2 met 3. Voor de hele volgorde kijk je naar het gemiddelde van de klas. Past D : W daarbij? Schrijf in één zin wat je ziet."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Afstand en breedte. D is de afstand van de plek waar je begint tot het midden van het doel. W is de breedte van het doel in de richting waarin je beweegt. Allebei in mm. Hoe groter D : W, hoe moeilijker het doel. Vwo rekent ook met de moeilijkheid ID = log2(D/W + 1). Wat log2 is, staat bij opdracht 4."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "b"
+        },
+        {
+          "kind": "removed",
+          "text": "Kies een nieuwe plek en breedte voor \"Bestellen\" (in mm). Bereken D : W opnieuw."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "b"
+        },
+        {
+          "kind": "added",
+          "text": "Kies een nieuwe afstand D en breedte W voor \"Bestellen\" (in mm). Bereken D : W opnieuw."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "Een vuistregel voor interfaces gaat over het voorkomen van fouten. Waarom is het gevaarlijk dat \"Bestellen\" en \"Annuleren\" vlak naast elkaar staan en even groot zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "\"Bestellen\" en \"Annuleren\" staan vlak naast elkaar en zijn even groot. Leg uit waarom dat gevaarlijk is."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "log2. log2(n) is hoe vaak je n kunt halveren tot je bij 1 bent, net als bij binair zoeken. Dus log2(8) = 3, want 8, 4, 2, 1. Kom je niet precies op 1 uit, gebruik dan je rekenmachine: log2(n) = log(n) : log(2). Bijvoorbeeld log2(13,5) = log(13,5) : log(2), ongeveer 3,75."
+        },
+        {
+          "kind": "added",
+          "text": "log2. log2(n) is hoe vaak je n kunt halveren tot je bij 1 bent, net als bij binair zoeken. Dus log2(128) = 7, want 128, 64, 32, 16, 8, 4, 2, 1. Kom je niet precies op 1 uit, gebruik dan je rekenmachine: log2(n) = log(n) : log(2). Bijvoorbeeld log2(20) = log(20) : log(2), ongeveer 4,32."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "c"
+        },
+        {
+          "kind": "removed",
+          "text": "Een menu heeft 16 opties. Ontwerp A is één lijst van 16. Bij ontwerp B kies je eerst uit 4 groepen en daarna uit 4 opties. Bereken voor allebei de keuzetijd."
+        },
+        {
+          "kind": "removed",
+          "text": "d"
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Weet je waar je optie staat, dan wint ontwerp A. Wanneer wint ontwerp B toch? Denk aan opties die je nog niet kent."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "c"
+        },
+        {
+          "kind": "added",
+          "text": "Een menu heeft 16 opties. Ontwerp A is één lijst van 16. Bij ontwerp B kies je eerst uit 4 groepen en daarna uit 4 opties. Bereken voor allebei de keuzetijd. Bij B tel je de twee keuzetijden bij elkaar op."
+        },
+        {
+          "kind": "added",
+          "text": "A: ............ s B: ............ s"
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Wanneer is ontwerp B toch sneller? Denk aan opties die je nog niet kent."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "d"
+        },
+        {
+          "kind": "added",
+          "text": "Bestaat er een knop met een grotere D : W die je toch sneller raakt dan een andere? Leg uit hoe dat kan."
+        },
+        {
+          "kind": "added",
+          "text": "..............................................................................................."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk eerst naar jouw twee borden. Welk heeft de meeste stippen, en wat is daar D : W?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Schrijf bij elke knop eerst de deling op, dan pas de uitkomst."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Bij c: welke twee getallen zitten in de deling? Verander er één tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Gebruik bij a dezelfde deling als bij opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: wat doet de muis als je hem ver doorschuift naar de zijkant?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Vul eerst de rij log2 in en reken daarna pas T uit."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. Bij c: ontwerp B bestaat uit twee keer kiezen. Reken elke keer apart."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Reken eerst alle vier de waarden van ID en MT uit, met drie decimalen."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 2. Bij b: vul bord 1 en bord 4 in de twee formules in. Eerst b, dan a."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Meet of schat met je liniaal op het scherm van je telefoon of laptop."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 2. Bij d: verplaats een knop in je hoofd naar allerlei plekken op het scherm. Is het overal even lastig?"
+        }
+      ],
+      "path": "/les/O1.3/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        }
+      ],
+      "path": "/les/O1.4/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "O1.3 Mikken en kiezen: de wetten van Fitts en Hick"
+        },
+        {
+          "kind": "added",
+          "text": "O1.3 Snel de juiste knop raken: de wetten van Fitts en Hick"
+        }
+      ],
+      "path": "/les/O1.4/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
