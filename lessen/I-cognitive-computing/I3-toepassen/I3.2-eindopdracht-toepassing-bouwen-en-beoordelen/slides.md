@@ -12,7 +12,7 @@ layout: cover
 Hoe goed is een model dat je zelf maakte?
 
 <!--
-Les I3.2. Vorige les: practicum eigen model trainen (I3.1). Dit is de laatste les van het thema.
+Les I3.2. Vorige les: practicum eigen model trainen (I3.1). Dit is voor havo de laatste les van het thema; vwo heeft nog I3.3.
 Klaarleggen: wisbordjes en stiften, werkblad I3.2 (één per tweetal), de map materiaal (model.py, tekst.py, voorbeeldprogramma's), briefjes voor het exit-ticket. Leerlingen nemen hun laptop mee met de bestanden van I3.1 (leer.py, voorbeelden.txt, test.txt, logboek).
 -->
 
@@ -163,6 +163,7 @@ Klik 1: "Kan ik de regel opschrijven? Nee, een woord als 'training' hoort bij sp
 Klik 2: "Ik schrijf zelf twintig berichten en haal er twintig van een ander tweetal bij voor de test. Mijn berichten zijn allemaal van mij: een zwak punt, dat moet in het verslag."
 Klik 3: "Ik test op mijn eigen berichten (trainingsdata) en op die van het andere tweetal (testdata). Ik verwacht dat de tweede score lager is. Bij elke fout kijk ik welke woorden het model de verkeerde kant op duwden."
 Klik 4: "Als het model niet zeker is, zegt het weet ik niet en kijkt een mens. En ik noem wie het model benadeelt: berichten met veel typefouten of in een andere taal."
+Ik zeg erbij: "Tussen 0,3 en 0,7 zegt het programma: weet ik niet zeker."
 CONTROLE 2 (wisbordje): "Het model geeft zekerheid 0,55. Geeft de toepassing een vast antwoord, of zegt hij 'weet ik niet zeker'?" (Antwoord: weet ik niet zeker, zodat een mens kijkt; wie een vast antwoord kiest, ziet twijfel als een mislukking.)
 -->
 
@@ -194,7 +195,7 @@ clicks: 1
 <!--
 CONTROLE 3 (0:25 tot 0:27). Iedereen houdt het wisbordje tegelijk omhoog. Goed: A.
 Wie B kiest, vergeet dat een model de data van mensen overneemt (I2.6). Wie C kiest, vergeet dat een totaalscore een groep kan verbergen die slecht scoort. Wie D kiest, kiest iets wat niets zegt over eerlijkheid.
-Heeft minder dan 80% het goed, dan ga ik terug naar slide 4, klik 3 en 4: wie benadeelt het model?
+Heeft minder dan 80% het goed, dan zet ik op het bord: totaal 90% goed. Berichten zonder typefouten 98%, met typefouten 50%. Ik vraag: wie merkt dat het totaal iets verbergt?
 -->
 
 ---
@@ -254,5 +255,5 @@ layout: end
 Zo beoordeel je elk AI-systeem
 
 <!--
-AFSLUITING (0:48 tot 0:50). Ik verzamel de planbladen. Ik noem de inlevermomenten en de inleverdatum (de school bepaalt ze). Het thema Cognitive computing sluit hiermee af: er komt geen volgende les in dit thema.
+AFSLUITING (0:48 tot 0:50). Ik verzamel de planbladen. Ik noem de inlevermomenten en de inleverdatum (de school bepaalt ze). Havo is klaar met de theorie. Vwo krijgt nog één les.
 -->

@@ -66,7 +66,7 @@ Een voorbeeld met verschillende niveaus: onderdeel 1 op 2 (10 × 2 : 3 = 6,7), 2
 
 ## Individueel beoordelen: het gesprek
 
-Elke leerling heeft een gesprek van ongeveer 5 minuten (zie het lesplan voor de planning). Kies twee regels uit het programma van het tweetal: één die de leerling volgens het logboek zelf typte en één die de partner of een chatbot schreef. Vraag in deze volgorde:
+Voer het gesprek per tweetal: 6 minuten (zie het lesplan voor de planning). Elke leerling legt twee regels uit. Kies per leerling twee regels uit het programma van het tweetal: één die de leerling volgens het logboek zelf typte en één die de partner of een chatbot schreef. Vraag in deze volgorde:
 
 1. "Wat doet deze regel?"
 2. "Waarom staat hij er?"

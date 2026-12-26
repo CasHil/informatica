@@ -16,13 +16,30 @@ Je bouwt een toepassing met een model dat je zelf traint. Daarna beoordeel je he
 
 Je eigen voorbeelden zijn je trainingsdata. De voorbeelden van een ander tweetal zijn je testdata, net als in het vorige practicum.
 
-Je werkt in een tweetal. Het logboek en het gesprek met de docent zijn voor ieder apart. Hoe zwaar de opdracht meetelt voor je schoolexamen, staat in het PTA (programma van toetsing) van je school.
+Je werkt in een tweetal. Het logboek is voor ieder apart. Het gesprek met de docent voer je als tweetal, en ieder krijgt een eigen cijfer voor de uitleg. Hoe zwaar de opdracht meetelt voor je schoolexamen, staat in het PTA (programma van toetsing) van je school.
+
+## Waarvoor krijg je punten?
+
+Verwacht wordt niveau 2. Dat is een 7.
+
+| Onderdeel | Punten | Dit laat je zien op niveau 2 |
+| --- | --- | --- |
+| Probleem en keuze | 10 | de drie vragen beantwoord, je keuze uitgelegd |
+| Data | 15 | genoeg eigen voorbeelden, waar ze vandaan komen, wat er ontbreekt |
+| Werking | 20 | antwoord met zekerheid, "weet ik niet zeker" bij twijfel, leesbare code met een zin boven elke functie |
+| Testen | 15 | score op eigen data en op die van een ander tweetal, en wat het verschil zegt |
+| Fouten | 10 | minstens één fout verklaard |
+| Vooroordelen en grenzen | 15 | wie het model kan benadelen, waarvoor je het niet gebruikt, wie nakijkt |
+| Logboek (alleen) | 5 | bijgehouden, met alle hulp erin |
+| Je code uitleggen (alleen) | 10 | wat een regel doet en waarom hij er staat |
+
+Voor vwo gelden ook de extra eisen in de kolom "vwo".
 
 ## Stap 1: kies een route
 
 **Route A: tekeningen.** Je gebruikt je eigen `leer.py` en `voorbeelden.txt` uit het vorige practicum. Kies twee letters of tekens en maak eigen tekeningen. Schrijf een programma dat een tekening vraagt en zegt welke letter het is, hoe zeker het model is, of "weet ik niet zeker". Een voorbeeld is `herken_tekening.py`.
 
-**Route B: berichten.** Je gebruikt `model.py` en `tekst.py`; de docent geeft je die bestanden, met de voorbeeldprogramma's. Kies twee onderwerpen, bijvoorbeeld sport en school, of eten en muziek. Schrijf berichten in de vorm `label|bericht` en train het model. Schrijf een programma dat een bericht vraagt en zegt bij welk onderwerp het hoort. Een voorbeeld is `herken_bericht.py`.
+**Route B: berichten.** Je gebruikt `model.py` en `tekst.py`; de docent geeft je die bestanden, met de voorbeeldprogramma's. Kies twee onderwerpen, bijvoorbeeld sport en school, of eten en muziek. Schrijf elk bericht als `onderwerp|bericht`, bijvoorbeeld `sport|we trainen om vijf uur`, en train het model. `tekst.py` zoekt de 40 woorden die het vaakst voorkomen. Voor elk van die woorden krijgt een bericht een 1 als het woord erin staat, en anders een 0. Dat zijn de invoeren van het model. Schrijf een programma dat een bericht vraagt en zegt bij welk onderwerp het hoort. Een voorbeeld is `herken_bericht.py`.
 
 **Eigen idee.** Dat mag, als je data uit getallen of tekst bestaan, je hetzelfde model gebruikt en je idee door de drie vragen komt. Laat het eerst aan de docent zien.
 
@@ -32,7 +49,7 @@ Dit deel is het planblad. Het is mijlpaal 1.
 
 **Probleem in één zin:** ........................................................................
 
-**De drie vragen** (uit de les "Past dit bij AI?"):
+**De drie vragen** (uit de les "Wanneer gebruik je AI?"):
 
 | vraag | antwoord |
 | --- | --- |

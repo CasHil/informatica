@@ -8,10 +8,10 @@
 | **Domein** | I Cognitive computing, subdomein I3 Toepassen |
 | **Eindtermen** | I3 (een eenvoudige toepassing realiseren), I2 (beoordelen of een probleem zich voor cognitive computing leent, en de kenmerken en grenzen uitleggen), A1 (ontwerpen en ontwikkelen: plannen, bouwen, testen en terugkijken), F2 (maatschappelijke gevolgen van informatiesystemen beoordelen) |
 | **Niveau** | havo en vwo, met eigen eisen voor havo en vwo |
-| **Duur** | 50 minuten in de les (startles), daarna ongeveer 3 uur (havo) of 4 uur (vwo) thuis; sluit het thema Cognitive computing af |
+| **Duur** | 50 minuten in de les (startles), daarna ongeveer 3 uur (havo) of 4 uur (vwo) thuis |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | I3.1 Practicum: je eigen AI-model trainen |
-| **Volgende les** | geen: dit is de laatste les van het thema Cognitive computing |
+| **Volgende les** | havo: geen, dit is de laatste les van het thema. Vwo: I3.3 Gradiënten |
 | **Voorkennis** | het eigen model uit I3.1 (`leer.py`, `voorbeelden.txt`, `test.txt`, logboek) en trainingsdata, testdata en overfitten (I2.4) en trainen en testen op andermans tekeningen (I3.1); de drie vragen en vooroordelen in data (I2.6); een taalmodel voorspelt wat past (I2.5); dictionaries, bestanden en functies (D1.10, D1.16, D1.18) |
 
 **Aansluiting op de buurlessen.** Gebruik de woorden van I2.2 tot en met I2.4 en I3.1: *model*, *knoppen* (gewichten en bias), *trainen*, *trainingsdata*, *testdata* en *overfitten*. De drie vragen komen uit I2.6. Slide 2 haalt de scores op trainingsdata en testdata uit I3.1 terug; in het verslag heet de testdata ook "andermans data".
@@ -42,7 +42,7 @@ De doelen komen op slide 6, nadat de klas twee verslagen heeft vergeleken.
 | 0:25 | Controle van begrip | 12 | Wisbordvraag over bewijs van eerlijkheid | Schrijft een letter op |
 | 0:27 | Begeleide inoefening | 13 | Loopt rond, tekent mijlpaal 1 af | Maakt het planblad |
 | 0:33 | Zelfstandig werken | 14 | Loopt rond, begint bij wie twijfelt | Begint met de data |
-| 0:44 | Afsluiting | 15 en 16 | Exit-ticket, afsluiting van het thema | Schrijft het plan in drie zinnen |
+| 0:44 | Afsluiting | 15 en 16 | Exit-ticket, afsluiting | Schrijft het plan in drie zinnen |
 
 Het langste stuk uitleg achter elkaar is slide 10 en 11: 7 minuten, met daarna de wisbordvraag van slide 12.
 
@@ -98,7 +98,7 @@ Slotzin: "Vier regels, en ik weet wat ik ga bouwen, testen en opschrijven." Stel
 | --- | --- | --- | --- | --- | --- |
 | 1 | 9 | Welk plan past volgens de drie vragen? | C (berichten sorteren op onderwerp) | 1 | Loop de drie vragen bij elk antwoord langs: kun je de regel opschrijven? |
 | 2 | 10 | Het model geeft zekerheid 0,55. Vast antwoord of "weet ik niet zeker"? | Weet ik niet zeker | 1 | Slide 10, klik 4: bij twijfel kijkt een mens |
-| 3 | 12 | "Het model is eerlijk." Welk bewijs hoort erbij? | A (de score per groep apart) | 2 | Terug naar slide 4, klik 3 en 4: wie benadeelt het model? |
+| 3 | 12 | "Het model is eerlijk." Welk bewijs hoort erbij? | A (de score per groep apart) | 2 | Zet op het bord: totaal 90% goed; zonder typefouten 98%, met typefouten 50%. Vraag: wie merkt dat het totaal iets verbergt? |
 
 - Controle 1, A en D (btw, tafels): daarvoor bestaat een vaste regel. B (een boete): grote gevolgen, dus een mens beslist (I2.6).
 - Controle 2, vast antwoord: de leerling denkt dat twijfel toegeven betekent dat het model mislukt is.
@@ -120,9 +120,9 @@ Klopt het plan niet, zeg dan wat ontbreekt en kom terug.
 | 1 Plan goedgekeurd | Planblad met de drie vragen, vier regels en de planning | In de les |
 | 2 Het model werkt | Eigen data, model getraind, de toepassing geeft een antwoord en een zekerheid | Inlevermoment 1 |
 | 3 Getest | Score op eigen en andermans data, minstens één fout verklaard | Inlevermoment 2 |
-| 4 Ingeleverd en besproken | Verslag, programma, data en logboek, plus een gesprek van 5 minuten | Inleverdatum |
+| 4 Ingeleverd en besproken | Verslag, programma, data en logboek, plus een gesprek van 6 minuten per tweetal | Inleverdatum |
 
-Spreek met de school twee inlevermomenten en een inleverdatum af in de weken na deze les. De inlevermomenten kunnen digitaal en kosten dan geen les. Het gesprek over de eigen code (vijf minuten) voer je met elke leerling apart: wijs twee regels aan (één eigen regel en één van de partner of met hulp) en vraag wat die regel doet, waarom hij er staat en wat er gebeurt als je hem verandert.
+Spreek met de school twee inlevermomenten en een inleverdatum af in de weken na deze les. De inlevermomenten kunnen digitaal en kosten dan geen les. Voer het gesprek over de eigen code per tweetal, in twee werklessen van 50 minuten na inlevermoment 2: 6 minuten per tweetal, samen ongeveer 1 uur en 25 minuten voor veertien tweetallen. Elke leerling legt twee regels uit (één eigen regel en één van de partner of met hulp): wat doet de regel, waarom staat hij er en wat gebeurt er als je hem verandert.
 
 ## Zelfstandig werken
 
@@ -165,7 +165,7 @@ Wat je vaak ziet:
 
 Lees de briefjes na de les op vraag 1. Heeft minder dan 80% die goed, loop dan de plannen van die tweetallen na vóór het eerste inlevermoment. Wie "het model beslist" schrijft bij een probleem met grote gevolgen, spreek je dan aan.
 
-**Slide 16, 2 minuten.** Sluit het thema af: je hebt een model gebouwd, getest en beoordeeld. In die volgorde beoordeel je elk AI-systeem.
+**Slide 16, 2 minuten.** Havo is klaar met de theorie. Vwo krijgt nog één les. Vat samen: je hebt een model gebouwd, getest en beoordeeld. In die volgorde beoordeel je elk AI-systeem.
 
 ## Differentiatie havo/vwo
 
