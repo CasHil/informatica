@@ -1,4 +1,4 @@
-# Antwoorden B1.2: Lineair zoeken
+# Antwoorden B1.2: Lineair zoeken: van voor naar achter
 
 ## Opdracht 1
 
@@ -120,26 +120,11 @@ Uitvoer: `[1, 4]` en `[]`. Veelgemaakte fout: `return plekken` in de lus laten s
 
 ## Opdracht 6
 
-**a.** (T2)
+**a.** (T2) 31 staat op plek 0 (1 vergelijking), 19 op plek 1 (2) en 50 op plek 2 (3). Samen 20 × 1 + 10 × 2 + 70 × 3 = **250**.
 
-```python
-def zoek_leerling(leerlingen, naam):
-    for i in range(len(leerlingen)):
-        if leerlingen[i]["naam"] == naam:
-            return i
-    return -1
-```
+**b.** (T2) `[50, 31, 19]`: wat je het vaakst zoekt, staat vooraan. Samen 70 × 1 + 20 × 2 + 10 × 3 = **140**.
 
-`zoek_leerling(leerlingen, "Daan")` geeft 2 en `zoek_leerling(leerlingen, "Yara")` geeft -1.
-
-**b.** (T2)
-
-```python
-plek = zoek_leerling(leerlingen, "Noor")
-print(leerlingen[plek]["cijfer"])
-```
-
-Uitvoer: `5.0`. Let op: met een naam die er niet in zit, geeft `leerlingen[-1]` geen fout maar de laatste leerling. Wie dat ziet, verdient een compliment. Controleer dus eerst of de plek niet -1 is.
+**c.** (I) Ja. Voor één zoekactie naar 19 is `[50, 31, 19]` slechter: 3 vergelijkingen in plaats van 2. En gaat de app vooral 19 zoeken, dan is de hele volgorde slechter. De beste volgorde hangt af van wat je zoekt. Het ergste geval blijft 3.
 
 ## Exit-ticket
 

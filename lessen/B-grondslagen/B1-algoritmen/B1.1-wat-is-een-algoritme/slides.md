@@ -7,13 +7,13 @@ info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Een plan voor elk geval
+# Wat is een algoritme?
 
-Wat is een algoritme?
+Kun jij een kassa leren wisselgeld te geven?
 
 <!--
 VOORAF. Les B1.1, de eerste les van B1. Volgende les: lineair zoeken (B1.2).
-Klaarleggen: wisbordjes en stiften, kladpapier voor de stappenplannen bij slide 4, werkblad B1.1 (één per leerling), briefjes voor het exit-ticket. Geen computers nodig.
+Klaarleggen: wisbordjes en stiften, kladpapier voor de stappenplannen bij slide 5, werkblad B1.1 (één per leerling), briefjes voor het exit-ticket. Geen computers nodig.
 -->
 
 ---
@@ -21,8 +21,6 @@ clicks: 1
 ---
 
 # Welke opdracht kan de robot op het raster uitvoeren?
-
-Schrijf de letter op je wisbordje.
 
 <Keuze :opties="['loop naar de vlag', 'vooruit', 'ga een stukje naar rechts', 'teken een dak']" :goed="1" />
 
@@ -110,9 +108,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Beoordelen: noem de eis en een invoer
-- Uitvoeren: vul de spoortabel in
-- Aanwijzen: noem de regel bij elke stap
+- Zeggen of iets een algoritme is
+- Een algoritme uitvoeren met een spoortabel
+- Bij elke stap de regel aanwijzen
 
 </Stagger>
 
@@ -179,6 +177,16 @@ UITLEG stap 2 en VOORDOEN, hardop denken (0:17 tot 0:22). Eén nieuw idee: een a
 Vanaf klik 4 zegt de klas de vragen mee en voorspelt het antwoord voor ik klik. Waarop de klas let: de munt in mijn hand en of hij past. Na klik 8 verklaart een leerling waarom 20 twee keer wordt gegeven.
 Klik 7: na een munt die paste, probeer ik dezelfde munt nog een keer. Daarom kan 20 twee keer.
 Klik 8: stap 2 zorgt dat het algoritme stopt. Zonder die stap stopt het nooit.
+Goed antwoord op "waarom twee keer 20?": na de eerste 20 moet er nog 20 terug, dus 20 past weer.
+Mijn zinnen per klik:
+1: "De invoer is 140 cent. Ik neem de grootste munt, 2 euro."
+2: "Nog 140. 2 euro is 200 cent: past niet. Ik neem de volgende munt, 1 euro."
+3: "Nog 140. 1 euro past. Ik geef hem en trek hem af. Nog 40."
+4: "Nog 40. Ik heb nog steeds 1 euro. Past niet. Volgende: 50 cent."
+5: "Nog 40. 50 cent past niet. Volgende: 20 cent."
+6: "Nog 40. 20 past. Geven. Nog 20."
+7: "Nog 20. Ik houd 20 vast en pak niet meteen de volgende. Past. Nog 0."
+8: "Moet er nog iets terug? Nee, dus ik stop. De uitvoer is 100, 20, 20."
 Daarna: zo komt het in een spoortabel, één regel per klik. Dat is werkblad opdracht 1.
 -->
 
@@ -207,7 +215,7 @@ Werkblad opdracht 1. Eén regel per keer dat je een munt bekijkt.
 
 <Wisselgeld :bedrag="190" stil />
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Schrijf de uitvoer op je wisbordje.
 
@@ -229,7 +237,7 @@ clicks: 1
 
 Welke eis ontbreekt? Schrijf een bedrag op waarbij het misgaat.
 
-<Keuze :opties="['Elke stap is precies', 'Het werkt voor elke invoer', 'Het stopt altijd', 'Er ontbreekt niets']" :goed="1" />
+<Keuze :opties="['Elke stap is precies', 'Werkt voor elke invoer', 'Het stopt altijd', 'Er ontbreekt niets']" :goed="1" />
 
 <!--
 CONTROLE 4 (0:27 tot 0:29). Doel 1. Letter en bedrag op het wisbordje.
@@ -249,8 +257,9 @@ clicks: 8
 
 <!--
 UITLEG stap 3a (0:29 tot 0:31). Eén nieuw idee: je kunt hetzelfde algoritme op meer manieren opschrijven, en pseudocode en een flowchart zijn er twee van. Eerst voorspellen: "Dit is het algoritme van het wisselgeld. Wat denk je dat de middelste kolom is?" Een leerling zegt het in eigen woorden.
+Vraag vooraf: "Eén pijl in de flowchart loopt terug omhoog. Welke regel van de pseudocode is dat? Wat gebeurt er zonder die pijl?"
 Klik 0: ik wijs de drie kolommen aan. Stappenplan: kennen ze. Pseudocode: "bijna Python, maar zonder regels die je moet onthouden. Een mens leest het, geen computer." De pijl ← is "wordt": `i ← 0` is "i wordt 0". ZOLANG, ALS en ANDERS staan in hoofdletters zodat je ze ziet. Flowchart: "een tekening met vaste vormen" (ISO 5807): afgerond is begin of einde, scheef is invoer of uitvoer, een rechthoek is een opdracht en een ruit is een vraag met ja en nee.
-Klik 1 tot en met 8: bij elke klik voert het algoritme één stap uit, voor 60 cent, en die stap licht in alle drie de vormen tegelijk op. Ik vraag steeds: "Welke regel in het midden en welke vorm rechts hoort bij de gemarkeerde stap?" De klas wijst aan voor ik klik.
+Klik 1 tot en met 8: bij elke klik voert het algoritme één stap uit, voor 60 cent, en die stap licht in alle drie de vormen tegelijk op. Ik laat de klas alleen bij klik 1, 4 en 8 de regel in het midden en de vorm rechts aanwijzen; de rest klik ik door.
 Klik 1: stap 1, de grootste munt: `i ← 0` en de eerste rechthoek. Klik 2 en 3: 2 euro en 1 euro passen niet (stap 4, `i ← i + 1`). Klik 4: 50 cent past (stap 3): de ruit "munten[i] ≤ bedrag?" gaat naar ja, het vierkant eronder geeft de munt. Klik 8: de ruit "bedrag > 0?" geeft nee, de pijl gaat naar de uitvoer. Dat is stap 2 van het stappenplan.
 Verbinding: de pijl die in de flowchart terug omhoog gaat, is de herhaling. In de pseudocode is dat ZOLANG, in het stappenplan "zolang er nog iets terug moet", in Python `while`.
 Ik zeg erbij dat een flowchart bij een groot programma al snel een kluwen wordt; daarom schrijven programmeurs meestal pseudocode of meteen code.
@@ -333,30 +342,29 @@ Heeft minder dan 80% het goed, dan laat ik de vorige slide nog een keer zien en 
 
 # Nu jij: werk alleen verder op het werkblad
 
-- Havo: opdracht 2, 3a, 3b, 4a, 4b
-- Vwo: opdracht 2, 3a, 3c, 4a–4c
+- Havo: opdracht 2, 3a, 4a, 4b
+- Vwo: opdracht 2, 3a, 3c, 4b, 4c
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+Klaar? Maak 3d, daarna opdracht 7.
 
-Klaar? Maak opdracht 7.
-
-</div>
+Thuis havo: 3b, 4d en 5. Thuis vwo: 4d, 5 en 6.
 
 <Timer :minuten="10" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:46). Ik begin pas als controle 4 en 5 goed gingen. Anders doe ik opdracht 2a klassikaal en werkt de klas korter zelfstandig.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 7).
-Alles op papier. Huiswerk: opdracht 4d (computer) en 5, vwo ook opdracht 6.
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 3d, daarna 7).
+Alles op papier. Huiswerk: havo opdracht 3b, 4d (computer) en 5; vwo 4d, 5 en 6.
+Schrijft iemand bij 2d "nee, er wordt niets herhaald"? Vraag: "Welke van de drie eisen ontbreekt?" Geen: herhalen is geen eis. Bespreek 2d daarom altijd even klassikaal. Doe dat in de laatste minuut van het zelfstandig werken.
 Wie bij controle 4 of 5 een fout had, werkt eerst met mij aan opdracht 2a.
 Ik loop eerst langs wie bij de wisbordjes twijfelde. Bij opdracht 2: "Kun je deze stap op twee manieren uitvoeren?"
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Laat zien wat je nu kunt
 
 1. Begin bij 50, trek steeds 3 af, stop bij 0. Is dit een algoritme?
 2. Welke munten geeft de kassa bij 160 cent?

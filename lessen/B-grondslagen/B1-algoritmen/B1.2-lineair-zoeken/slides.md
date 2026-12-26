@@ -2,14 +2,14 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "B1.2 Lineair zoeken"
+title: "B1.2 Lineair zoeken: van voor naar achter"
 info: Informatica havo/vwo, domein B Grondslagen, subdomein B1 Algoritmen.
 layout: cover
 ---
 
-# Eén voor één
+# Lineair zoeken
 
-Lineair zoeken
+Hoe vind je iets als alles door elkaar staat?
 
 <!--
 VOORAF. Les B1.2. Vorige les: wat is een algoritme (B1.1). Volgende les: binair zoeken (B1.3).
@@ -23,9 +23,9 @@ clicks: 1
 
 # Draai de kaarten één voor één om tot je de 7 ziet
 
-Is dit een algoritme? Schrijf de letter op je wisbordje.
+Is dit een algoritme?
 
-<Keuze :opties="['Ja, het is een algoritme', 'Nee, omdraaien is niet precies', 'Nee, zonder 7 gaat het mis', 'Nee, het werkt alleen voor de 7']" :goed="2" />
+<Keuze :opties="['Ja, het is een algoritme', 'Nee, omdraaien is vaag', 'Nee, zonder 7 mislukt het', 'Nee, het vindt alleen de 7']" :goed="2" />
 
 <!--
 VOORKENNIS (0:00 tot 0:03). Ophalen uit B1.1: de drie eisen.
@@ -47,7 +47,7 @@ Mondeling: "Hoe maak je het af?" Zijn de kaarten op, dan zeg je: hij zit er niet
 ONTDEKKEN (0:03 tot 0:11). Bedien deze slide in het venster dat de klas ziet. De klas roept welke kaart om moet.
 Ronde 1: zoek 58 (plek 11). Ik draai om wat ze roepen en tel hardop.
 Ronde 2: zoek 44. Zit er NIET in; dat zeg ik niet. "Wanneer mag je zeggen dat hij er niet in zit?" Pas als alle zestien om zijn. "Hoe zorg je dat je er geen overslaat?" Van links naar rechts.
-Ronde 3: zoek 8, met de knop Van voor naar achter. Plek 3, vier kaarten. (Vervalt als de les uitloopt.)
+Ronde 3: zoek 8. Klik eerst op Ronde 3 en dan op Van voor naar achter. Plek 3, vier kaarten. (Vervalt als de les uitloopt.)
 Daarna: "Is er een slimmere manier?" Midden beginnen? "Wat weet je als in het midden 50 ligt?" Niets. "Hoeveel kaarten heb je nodig met pech?" Alle zestien.
 -->
 
@@ -70,9 +70,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Uitvoeren: geef plek of -1
-- Tellen: noem het aantal vergelijkingen
-- Voorspellen: het ergste geval bij meer elementen
+- Lineair zoeken met de hand uitvoeren
+- Tellen hoeveel vergelijkingen dat kost
+- Voorspellen wat een langere lijst kost
 
 </Stagger>
 
@@ -94,6 +94,9 @@ UITLEG stap 1 en VOORDOEN, hardop denken (0:13 tot 0:18).
 Eerst één keer: "De nummers onder de vakjes zijn de plekken. Plek en index betekenen hetzelfde: in D1 zeiden we index, hier zeggen we meestal plek."
 Bij elke klik dezelfde drie vragen: "Welke plek is aan de beurt?" "Wat staat daar?" "Is het mijn doel?" Elke keer dat je kijkt, is dat één vergelijking.
 Klik 2: "Ik ga niet springen. De rij staat door elkaar en 8 zegt niets over de rest."
+Klik 1: "Plek 0. Daar staat 27. Is het 36? Nee. Eén vergelijking."
+Klik 3 tot en met 6: "Plek 2: 41, nee. Plek 3: 15, nee. Plek 4: 63, nee. Plek 5: 4, nee."
+Klik 7: "Plek 6: 36. Gevonden, ik stop. Zeven vergelijkingen: de plek plus één."
 Vanaf klik 3 zegt de klas mee en roept het antwoord voor ik klik. Waarop de klas let: de wijzer en de teller. Klik 7: gevonden op plek 6, zeven vergelijkingen: de plek plus één.
 Na klik 7: "En als ik 45 had gezocht?" Alle tien, en dan pas weet ik dat hij er niet in zit.
 -->
@@ -136,7 +139,7 @@ def lineair_zoeken(lijst, doel):
 UITLEG stap 2 (0:20 tot 0:22). Bij elke klik: "Welke zin van net is dit?"
 Klik 1, regel 2: welke plek is aan de beurt? Alle plekken, van 0 tot en met len - 1. De lus over de indexen uit D1.14: we hebben de plek nodig, want die geven we terug.
 Klik 2, regel 3: is het mijn doel? Eén vergelijking.
-Klik 3, regel 4: gevonden. return stopt de functie meteen, ook midden in de lus. Voor de meesten is dat nieuw.
+Klik 3, regel 4: gevonden. return stopt de functie meteen, ook midden in de lus. Dat return stopt, ken je uit D2.1. Dat het ook midden in een lus kan, is voor de meesten nieuw.
 Klik 4, regel 5: staat NA de lus. Hier kom je alleen als alle plekken aan de beurt zijn geweest. -1 is de afspraak voor "zit er niet in": een echte plek is nooit -1.
 -->
 
@@ -210,7 +213,7 @@ Opdracht 1. Vul per plek de tabel in en tel de vergelijkingen.
 
 `23  8  41  15  8  62  37  4  50  19`
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 1c: wat geeft de functie terug, en na hoeveel vergelijkingen?
 
@@ -219,6 +222,7 @@ Opdracht 1. Vul per plek de tabel in en tel de vergelijkingen.
 <!--
 BEGELEIDE INOEFENING en CONTROLE 3 (0:27 tot 0:32). 1a (zoek 15) vul ik op het bord in en de klas zegt wat ik moet invullen: plek 3, vier vergelijkingen. 1b (zoek 37) in tweetallen: plek 6, zeven. 1c (zoek 30) alleen.
 Klik: op het wisbordje de uitvoer en het aantal bij 1c. Goed: -1 na 10 vergelijkingen.
+Wie klaar is, denkt na over: "Kan een slimmer algoritme in deze rij altijd met minder dan tien vergelijkingen klaar zijn?" Verklap het antwoord niet: vwo zoekt het uit in opdracht 5b.
 Wie 9 schrijft, telt de laatste plek niet mee. Wie geen -1 schrijft, vergeet de uitvoer.
 Heeft minder dan 80% het goed, dan doen we 1c samen op het bord en kort ik het zelfstandig werken in.
 -->
@@ -232,7 +236,7 @@ clicks: 3
 <Stagger :at="1">
 
 - Doel op plek 0: 1, het beste geval
-- Doel op plek p: p + 1
+- Doel op plek p: p + 1 vergelijkingen
 - Doel achteraan of afwezig: n, het ergste geval
 
 </Stagger>
@@ -288,29 +292,27 @@ Heeft minder dan 80% het goed, dan ga ik terug naar de vorige slide en vraag ik:
 # Nu jij: werk alleen verder op het werkblad
 
 - Havo: opdracht 2, dan 3a en 3b
-- Vwo: opdracht 2d, 2e, 3a, 3b en 4
+- Vwo: opdracht 2d, 2e, 3a, 3b en 4a
 - Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
-
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+- Vast? Hint, dan buur, dan ik
 
 Klaar? Maak opdracht 6.
 
-</div>
+Thuis havo: 3c. Thuis vwo: 3c, 4b en 5.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Ik begin pas als controle 3 en 4 goed gingen.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; wat niet af is, doe je thuis) en klaar (opdracht 6).
 Wie bij controle 3 of 4 een fout had, werkt eerst met mij aan opdracht 1b.
-Alles op papier. Opdracht 3c is huiswerk op de computer, voor vwo ook opdracht 5.
+Alles op papier. Opdracht 3c is huiswerk op de computer, voor vwo ook opdracht 4b en 5.
 Ik loop eerst langs wie twijfelde. Veelgemaakte fouten: de plek tellen in plaats van de vergelijkingen, en bij opdracht 4 de return in de lus laten staan. "Wanneer stopt de functie?"
 -->
 
 ---
 
-# Laat zien wat je meeneemt
+# Laat zien wat je nu kunt
 
 `[14, 3, 22, 9, 3, 17]`
 
