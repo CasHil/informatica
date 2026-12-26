@@ -336,7 +336,7 @@ print(totaal)
 <Keuze :opties="['6', '7.0', '39.5', 'TypeError']" :goed="2" />
 
 <!--
-BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:33). Werkblad opdracht 2. Alleen jouw computer staat aan. De leerlingen schrijven mee op het werkblad.
+BEGELEIDE INOEFENING en CONTROLE 5 (0:27 tot 0:33). Werkblad opdracht 2. Alleen mijn computer staat aan. De leerlingen schrijven mee op het werkblad.
 2a ik doe (2 minuten): leerlingen.csv lezen en alle voornamen printen. Ik schrijf het programma van slide 7 op, met print(rij["voornaam"]) in de lus. Uitvoer: acht namen, Sam tot Fenna.
 2b wij doen (2 minuten): cijfers.json: alle cijfers van Noor printen. Help wie twijfelt met een vraag: "Wat weet je nu al?" De klas zegt de regels voor: leerlingen[1]["cijfers"], dan een lus. Uitvoer: 8.5, 9.0, 7.5, 8.5.
 2c jij doet (2 minuten): dit programma op papier, 2 minuten. Dan op het wisbordje, dan klikken.
