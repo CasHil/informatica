@@ -1,0 +1,1147 @@
+{
+  "version": 3,
+  "sha": "2bf179e17b2c331f1c6f10fe3e4adc86e4840cb5",
+  "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
+  "preview": "https://pr-98.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "only the text and drawings of the lessons change, not how the site works.",
+  "criteria": [],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Op tijd reageren"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe snel moet een besturing zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe snel moet een besturing reageren?"
+        },
+        {
+          "kind": "added",
+          "text": "Een auto staat voor de slagboom. Hoe lang mag dat duren?"
+        }
+      ],
+      "path": "/dia/M2.3/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Op tijd reageren"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe snel moet een besturing zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe snel moet een besturing reageren?"
+        },
+        {
+          "kind": "added",
+          "text": "Een auto staat voor de slagboom. Hoe lang mag dat duren?"
+        }
+      ],
+      "path": "/dia/M2.3/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Op tijd reageren"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe snel moet een besturing zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe snel moet een besturing reageren?"
+        },
+        {
+          "kind": "added",
+          "text": "Een auto staat voor de slagboom. Hoe lang mag dat duren?"
+        }
+      ],
+      "path": "/dia/M2.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Op tijd reageren"
+        },
+        {
+          "kind": "removed",
+          "text": "Hoe snel moet een besturing zijn?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe snel moet een besturing reageren?"
+        },
+        {
+          "kind": "added",
+          "text": "Een auto staat voor de slagboom. Hoe lang mag dat duren?"
+        }
+      ],
+      "path": "/dia/M2.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een proces bestuurd"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in drie lessen. Les 1: model en opstelling"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 1"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer werkt een besturing eigenlijk goed genoeg?"
+        }
+      ],
+      "path": "/dia/M2.4/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een proces bestuurd"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in drie lessen. Les 1: model en opstelling"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 1"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer werkt een besturing eigenlijk goed genoeg?"
+        }
+      ],
+      "path": "/dia/M2.4/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een proces bestuurd"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in drie lessen. Les 1: model en opstelling"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 1"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer werkt een besturing eigenlijk goed genoeg?"
+        }
+      ],
+      "path": "/dia/M2.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een proces bestuurd"
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum in drie lessen. Les 1: model en opstelling"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 1"
+        },
+        {
+          "kind": "added",
+          "text": "Wanneer werkt een besturing eigenlijk goed genoeg?"
+        }
+      ],
+      "path": "/dia/M2.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe snel moet een besturing reageren?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum: het proces modelleren en de opstelling bouwen"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 1: model en opstelling"
+        }
+      ],
+      "path": "/domein/m/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe snel moet een besturing reageren?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Practicum: het proces modelleren en de opstelling bouwen"
+        },
+        {
+          "kind": "added",
+          "text": "Eindopdracht besturing 1: model en opstelling"
+        }
+      ],
+      "path": "/domein/m/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.3 Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "M2.3 Hoe snel moet een besturing reageren?"
+        }
+      ],
+      "path": "/les/M2.2/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.3 Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "M2.3 Hoe snel moet een besturing reageren?"
+        }
+      ],
+      "path": "/les/M2.2/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.3 Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "M2.3 Hoe snel moet een besturing reageren?"
+        }
+      ],
+      "path": "/les/M2.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.3 Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "M2.3 Hoe snel moet een besturing reageren?"
+        }
+      ],
+      "path": "/les/M2.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.3 Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "M2.3 Hoe snel moet een besturing reageren?"
+        }
+      ],
+      "path": "/les/M2.2/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.3 Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "M2.3 Hoe snel moet een besturing reageren?"
+        }
+      ],
+      "path": "/les/M2.2/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.3 Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "M2.3 Hoe snel moet een besturing reageren?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden M2.3: Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden M2.3: Hoe snel moet een besturing reageren?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) Ja. Twee drukken binnen één ronde, bijvoorbeeld op 2100 en 2500 ms: bij de blik op 3000 ms geeft was_pressed() alleen True, dus je telt er één. get_presses() telt ze wel allebei (bron: BBC micro:bit MicroPython docs, Buttons, https://microbit-micropython.readthedocs.io/en/v2-docs/button.html, geraadpleegd 2026-12-26)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1) Doel 3. if running_time() - laatste >= 2000:, met daarna laatste = running_time(). Wie sleep(2000) schrijft, maakt de lus 2 s blind. Wie == schrijft: een ronde kan net over 2000 heen springen."
+        },
+        {
+          "kind": "added",
+          "text": "(T1) Doel 3. if running_time() - laatste >= 1500:, met daarna laatste = running_time(). Wie sleep(1500) schrijft, maakt de lus 1,5 s blind. Wie == schrijft: een ronde kan net over 1500 heen springen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.4 Practicum: het proces modelleren en de opstelling bouwen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.4 Eindopdracht besturing 1: model en opstelling"
+        }
+      ],
+      "path": "/les/M2.3/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.3 Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "M2.3 Hoe snel moet een besturing reageren?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden M2.3: Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden M2.3: Hoe snel moet een besturing reageren?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e. (I) Ja. Twee drukken binnen één ronde, bijvoorbeeld op 2100 en 2500 ms: bij de blik op 3000 ms geeft was_pressed() alleen True, dus je telt er één. get_presses() telt ze wel allebei (bron: BBC micro:bit MicroPython docs, Buttons, https://microbit-micropython.readthedocs.io/en/v2-docs/button.html, geraadpleegd 2026-12-26)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1) Doel 3. if running_time() - laatste >= 2000:, met daarna laatste = running_time(). Wie sleep(2000) schrijft, maakt de lus 2 s blind. Wie == schrijft: een ronde kan net over 2000 heen springen."
+        },
+        {
+          "kind": "added",
+          "text": "(T1) Doel 3. if running_time() - laatste >= 1500:, met daarna laatste = running_time(). Wie sleep(1500) schrijft, maakt de lus 1,5 s blind. Wie == schrijft: een ronde kan net over 1500 heen springen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.4 Practicum: het proces modelleren en de opstelling bouwen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.4 Eindopdracht besturing 1: model en opstelling"
+        }
+      ],
+      "path": "/les/M2.3/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.3 Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "M2.3 Hoe snel moet een besturing reageren?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.2 Meten, beslissen, bijsturen: de regelkring"
+        },
+        {
+          "kind": "added",
+          "text": "M2.2 De regelkring: meten, beslissen en bijsturen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.4 Practicum: het proces modelleren en de opstelling bouwen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.4 Eindopdracht besturing 1: model en opstelling"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het werkblad pas uit bij slide 12: het kader verklapt de ontdekking."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 85 min Eén klik per denkstap."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"De auto mag hoogstens 3500 ms wachten. Dat is al mijn tijd.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst wat ik niet kan veranderen. De boom heeft 2000 ms nodig om open te gaan. Die gaat er altijd af.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat overblijft, is voor de sleep: 3500 min 2000 is 1500 ms. De auto kan net na mijn blik aankomen. Dan wacht hij een hele sleep. Dat is het slechtste geval.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik probeer sleep(1000). 1000 wachten en 2000 openen is 3000. Minder dan 3500, dus het past.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ik probeer sleep(2000). 2000 plus 2000 is 4000. Dat past niet. Ook als het een keer toevallig goed gaat: ik reken met het slechtste geval.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 85 min Eén klik per denkstap. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Havo maakt opdracht 2, 3a, 4a en 4b, vwo opdracht 2, 3a en 5a. Wie opdracht 1 lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Opdracht 3a vraagt een computer: laat de klas eerst opdracht 2 op papier doen. Zonder computers start jij het programma op het scherm."
+        },
+        {
+          "kind": "added",
+          "text": "Havo maakt opdracht 2a tot en met 2d, 3a, 4a en 4b, vwo 2a tot en met 2d, 3a en 5a. Wie opdracht 1 lastig vond, begint met jou. Achteraan het werkblad staan hints per opdracht. De eerste twee minuten werkt iedereen zonder hulp. Opdracht 3a vraagt een computer: laat de klas eerst opdracht 2 op papier doen. Zonder computers start jij het programma op het scherm."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 synthese is_pressed en was_pressed 6 extra huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo ongeveer 15 minuten (2e, 3b, 3c, 4c en 4d; 4d op de computer). Vwo ongeveer 30 minuten (2e, 3b, 3c, 4a tot en met 4d, 5b tot en met 5d en 6). Vraag tijdens het rondlopen bij opdracht 2: \"Hoe controleer je dat? Reken na met het slechtste geval.\" Bij opdracht 3a: \"Wat is je volgende stap?\""
+        },
+        {
+          "kind": "added",
+          "text": "6 synthese is_pressed en was_pressed; 6e is extra 6 extra huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo ongeveer 15 minuten (2e, 3b, 3c, 4c en 4d; 4d op de computer). Vwo ongeveer 30 minuten (2e, 3b, 3c, 4a tot en met 4d, 5b tot en met 5d en 6). Wie thuis geen computer heeft, schrijft bij 4d en 6 alleen op wat hij verwacht. Vraag tijdens het rondlopen bij opdracht 2: \"Hoe controleer je dat? Reken na met het slechtste geval.\" Bij opdracht 3a: \"Wat is je volgende stap?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf de regel die iets elke 2000 ms laat gebeuren zonder sleep(2000). (doel 3; if running_time() - laatste >= 2000:)"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de regel die iets elke 1500 ms laat gebeuren zonder sleep(1500). (doel 3; if running_time() - laatste >= 1500:)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: havo opdracht 4c, vwo opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.4 Practicum: het proces modelleren en de opstelling bouwen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.4 Eindopdracht besturing 1: model en opstelling"
+        }
+      ],
+      "path": "/les/M2.3/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 4,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "M2.3 Op tijd reageren"
+        },
+        {
+          "kind": "added",
+          "text": "M2.3 Hoe snel moet een besturing reageren?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.2 Meten, beslissen, bijsturen: de regelkring"
+        },
+        {
+          "kind": "added",
+          "text": "M2.2 De regelkring: meten, beslissen en bijsturen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.4 Practicum: het proces modelleren en de opstelling bouwen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.4 Eindopdracht besturing 1: model en opstelling"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het werkblad pas uit bij slide 12: het kader verklapt de ontdekking."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 85 min Eén klik per denkstap."
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"De auto mag hoogstens 3500 ms wachten. Dat is al mijn tijd.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Eerst wat ik niet kan veranderen. De boom heeft 2000 ms nodig om open te gaan. Die gaat er altijd af.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Wat overblijft, is voor de sleep: 3500 min 2000 is 1500 ms. De auto kan net na mijn blik aankomen. Dan wacht hij een hele sleep. Dat is het slechtste geval.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Ik probeer sleep(1000). 1000 wachten en 2000 openen is 3000. Minder dan 3500, dus het past.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ik probeer sleep(2000). 2000 plus 2000 is 4000. Dat past niet. Ook als het een keer toevallig goed gaat: ik reken met het slechtste geval.\""
+        },
+        {
+          "kind": "added",
+          "text": "Slide 85 min Eén klik per denkstap. De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Havo maakt opdracht 2, 3a, 4a en 4b, vwo opdracht 2, 3a en 5a. Wie opdracht 1 lastig vond, begint met jou. De eerste twee minuten werkt iedereen zonder hulp. Opdracht 3a vraagt een computer: laat de klas eerst opdracht 2 op papier doen. Zonder computers start jij het programma op het scherm."
+        },
+        {
+          "kind": "added",
+          "text": "Havo maakt opdracht 2a tot en met 2d, 3a, 4a en 4b, vwo 2a tot en met 2d, 3a en 5a. Wie opdracht 1 lastig vond, begint met jou. Achteraan het werkblad staan hints per opdracht. De eerste twee minuten werkt iedereen zonder hulp. Opdracht 3a vraagt een computer: laat de klas eerst opdracht 2 op papier doen. Zonder computers start jij het programma op het scherm."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "6 synthese is_pressed en was_pressed 6 extra huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "Huiswerk: havo ongeveer 15 minuten (2e, 3b, 3c, 4c en 4d; 4d op de computer). Vwo ongeveer 30 minuten (2e, 3b, 3c, 4a tot en met 4d, 5b tot en met 5d en 6). Vraag tijdens het rondlopen bij opdracht 2: \"Hoe controleer je dat? Reken na met het slechtste geval.\" Bij opdracht 3a: \"Wat is je volgende stap?\""
+        },
+        {
+          "kind": "added",
+          "text": "6 synthese is_pressed en was_pressed; 6e is extra 6 extra huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "Huiswerk: havo ongeveer 15 minuten (2e, 3b, 3c, 4c en 4d; 4d op de computer). Vwo ongeveer 30 minuten (2e, 3b, 3c, 4a tot en met 4d, 5b tot en met 5d en 6). Wie thuis geen computer heeft, schrijft bij 4d en 6 alleen op wat hij verwacht. Vraag tijdens het rondlopen bij opdracht 2: \"Hoe controleer je dat? Reken na met het slechtste geval.\" Bij opdracht 3a: \"Wat is je volgende stap?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf de regel die iets elke 2000 ms laat gebeuren zonder sleep(2000). (doel 3; if running_time() - laatste >= 2000:)"
+        },
+        {
+          "kind": "added",
+          "text": "Schrijf de regel die iets elke 1500 ms laat gebeuren zonder sleep(1500). (doel 3; if running_time() - laatste >= 1500:)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 6."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: havo opdracht 4c, vwo opdracht 6."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "M2.4 Practicum: het proces modelleren en de opstelling bouwen"
+        },
+        {
+          "kind": "added",
+          "text": "M2.4 Eindopdracht besturing 1: model en opstelling"
+        }
+      ],
+      "path": "/les/M2.3/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
