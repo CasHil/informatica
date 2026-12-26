@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "client-server-en-peer-to-peer",
     "titel": "Client-server en peer-to-peer",
-    "intro": "Zes computers willen dezelfde vier foto's: kies bovenaan alles op één computer, of een stuk per computer. **Klik op een computer** om hem uit of weer aan te zetten. Onderaan zie je hoeveel computers foto's missen en hoe druk de drukste computer het heeft.",
+    "intro": "Kan iedereen nog bij alle foto's als één computer uitvalt? Zes computers willen dezelfde vier foto's. **Klik op een computer** om hem uit of weer aan te zetten.",
     "begrippen": [
       {
         "term": "Client-server",
@@ -26,7 +26,7 @@
       },
       {
         "vraag": "Zet de server uit (klik erop). Wat gebeurt er?",
-        "antwoord": "Alle 5 de overgebleven computers missen alle foto's. Eén computer die uitvalt, legt het hele netwerk plat."
+        "antwoord": "Alle vijf de andere computers missen alle foto's. Eén computer die uitvalt, legt het hele netwerk plat."
       },
       {
         "vraag": "Kies 'Elk een stuk, elke foto twee keer'. Hoeveel verzoeken krijgt de drukste computer nu?",
@@ -48,7 +48,7 @@
     "dia": 13,
     "slug": "eigen-server-of-cloud",
     "titel": "Eigen server of cloud",
-    "intro": "Een **eigen server** koop je en heb je altijd; in de **cloud** huur je servers per uur. Elke server kan 500 bezoekers tegelijk aan. Klik op **Volgende** en kijk wat er gebeurt bij een drukke kaartverkoop.",
+    "intro": "Wat doe je als je server het opeens te druk heeft? Eén server kan 500 bezoekers tegelijk aan. Klik op **Start** en volg een drukke kaartverkoop.",
     "begrippen": [
       {
         "term": "Server",

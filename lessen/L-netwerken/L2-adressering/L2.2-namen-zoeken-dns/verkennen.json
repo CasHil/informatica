@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "een-adres-zoeken-bij-loketten",
     "titel": "Een adres zoeken bij loketten",
-    "intro": "Het adres bij een naam staat in een telefoonboek dat niemand helemaal kent: elk loket kent een stukje en wijst je door. Je zoekt `www.fietsclub.example` en begint bij loket P. Klik op **Volgende** en kijk welke regel je gebruikt en waar die je heen stuurt.",
+    "intro": "Welk loket kent het adres van een website? Je ziet vier loketten die elk een stukje weten. Klik op **Start** en kijk waar je heen wordt gestuurd.",
     "begrippen": [
       {
         "term": "DNS",
@@ -36,7 +36,7 @@
     "dia": 7,
     "slug": "een-naam-opzoeken-met-dns",
     "titel": "Een naam opzoeken met DNS",
-    "intro": "Je telefoon vraagt het adres bij een naam aan een **resolver**, die het zoekwerk doet. Elke pijl is een bericht tussen jou, de resolver en drie soorten servers. Klik op **Volgende** om bericht voor bericht te volgen.",
+    "intro": "Wie zoekt voor jou het adres bij een naam? Elke pijl is een bericht. Klik op **Start** en volg de resolver, de server die voor jou zoekt.",
     "begrippen": [
       {
         "term": "DNS",
@@ -72,7 +72,7 @@
     "dia": 9,
     "slug": "een-antwoord-uit-het-geheugen",
     "titel": "Een antwoord uit het geheugen",
-    "intro": "Een resolver onthoudt de adressen die hij heeft opgezocht. Noor vraagt `www.fietsclub.example`, een minuut nadat iemand anders dat deed. Klik op **Volgende** en tel de berichten.",
+    "intro": "Wat gebeurt er als iemand dezelfde naam nog eens vraagt? Noor vraagt `www.fietsclub.example`, een minuut na iemand anders. Klik op **Start** en tel de berichten.",
     "begrippen": [
       {
         "term": "DNS",
@@ -100,7 +100,7 @@
     "dia": 11,
     "slug": "een-andere-naam-in-hetzelfde-domein",
     "titel": "Een andere naam in hetzelfde domein",
-    "intro": "Een resolver onthoudt ook welke server welk deel van een naam kent. Noor vraagt `mail.fietsclub.example`, nadat de resolver `www.fietsclub.example` al heeft opgezocht. Klik op **Volgende** en kijk welke servers hij overslaat.",
+    "intro": "Moet de resolver bij een nieuwe naam helemaal opnieuw beginnen? Noor vraagt `mail.fietsclub.example`, na `www.fietsclub.example`. Klik op **Start** en kijk welke servers meedoen.",
     "begrippen": [
       {
         "term": "DNS",
@@ -132,7 +132,7 @@
     "dia": 12,
     "slug": "hoe-lang-onthoudt-een-resolver",
     "titel": "Hoe lang onthoudt een resolver",
-    "intro": "Een resolver onthoudt een adres zo lang als de **TTL** zegt, hier één uur. Verandert het adres in die tijd, dan krijgt niet iedereen meteen het nieuwe. Klik op **Volgende**: bij elke klik komt er een gebeurtenis op de tijdlijn bij.",
+    "intro": "Krijgt iedereen na een verhuizing meteen het nieuwe adres? De resolver onthoudt een adres hier één uur: de **TTL**. Klik op **Start** en volg de tijdlijn.",
     "begrippen": [
       {
         "term": "DNS",

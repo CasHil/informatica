@@ -118,7 +118,7 @@ function kies(m: 'ster' | 'gelijk') {
       </g>
     </svg>
     <p class="fn-uitslag">
-      <span class="fn-groot">{{ zonderFoto }}</span> van {{ werkend }} werkende computers missen foto's. Drukste: <span class="fn-groot">{{ drukste }}</span> verzoeken.
+      <span class="fn-groot">{{ zonderFoto }}</span> van {{ werkend }} werkende computers missen foto's. Drukste computer: <span class="fn-groot">{{ drukste }}</span> verzoeken.
     </p>
   </div>
 </template>
