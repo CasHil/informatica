@@ -9,7 +9,7 @@ layout: cover
 
 # Wat is informatica?
 
-Een probleem oplossen zonder computer
+Informatica zonder computer: kan dat?
 
 <!--
 Les S.1, de eerste les informatica. Volgende les: van probleem naar stappenplan (S.2).
@@ -101,9 +101,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Opschrijven: een toestand van de puzzel
-- Tekenen: de kaart van alle toestanden
-- Uitleggen: waarom een computer dit kan
+- Een toestand van de puzzel opschrijven
+- Een kaart van alle toestanden tekenen
+- Uitleggen waarom een computer dit kan
 
 </Stagger>
 
@@ -120,7 +120,7 @@ Waarom dit ertoe doet: informatica gaat niet over apparaten. Het gaat over een p
 
 Links van de streep staan de wolf en de kool. Rechts staan de boer en de geit.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Schrijf op je wisbordje de nieuwe toestand: de boer vaart alleen terug.
 
@@ -171,8 +171,15 @@ clicks: 5
 <ToestandKaart />
 
 <!--
-VOORDOEN, hardop denken (0:18 tot 0:23). Eén klik per denkstap. De zinnen staan in het lesplan.
-Ik zeg bij elke toestand dezelfde drie zinnen: "Waar is de boer?" "Wat kan hij meenemen?" "Is wat er dan ontstaat veilig?"
+VOORDOEN, hardop denken (0:18 tot 0:23). Eén klik per denkstap.
+Bij elke toestand zeg ik: "Waar is de boer? Wat kan hij meenemen? Is wat er dan ontstaat veilig?"
+Start: "Ik begin met wat ik weet. Iedereen staat links: BWGK, streep, niemand."
+Klik 1: "De boer is links. Hij kan niets, de wolf, de geit of de kool meenemen. Ik schrijf alle vier op, ook als ik denk dat ze fout zijn."
+Klik 2: "Boer alleen weg: wolf, geit en kool blijven achter, mis. Wolf mee: geit en kool samen, mis. Kool mee: wolf en geit samen, mis. Alleen met de geit kan het: WK, streep, BG."
+Klik 3: "De boer is rechts, met de geit. Met de geit terug ben ik weer bij het begin. Alleen terug geeft iets nieuws: BWK, streep, G. Veilig."
+Klik 4: "De boer is links. Wolf mee: K, streep, BWG. Kool mee: W, streep, BGK. Allebei veilig. De kaart splitst."
+Klik 5: "Nu jullie. Waar is de boer in K, streep, BWG? Wat kan hij meenemen? Wat is dan veilig?"
+Vanaf klik 3 zegt de klas de drie zinnen mee.
 Voor klik 2 eerst voorspellen: "Welke van deze vier zijn veilig?" Ik zeg waarop de klas let: de boer en wat er links en rechts achterblijft. Na klik 2 verklaart een leerling waarom drie van de vier niet veilig zijn. Dan klikken.
 Bij klik 3: een lijn is een overtocht en je kunt hem heen en terug varen. Terug naar het begin teken ik niet opnieuw.
 Bij klik 5 stop ik. De vraag op de volgende slide is de volgende stap van de kaart.
@@ -203,7 +210,7 @@ clicks: 1
 
 Opdracht 1. Probeer bij elke toestand alle overtochten. Teken alleen wat veilig is.
 
-<div v-click class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
+<div v-click>
 
 Hoeveel toestanden heeft jouw kaart? Schrijf het getal op je wisbordje.
 
@@ -263,18 +270,14 @@ Volgende les schrijven de leerlingen zelf zulke stappen.
 - Eerste twee minuten zonder hulp
 - Vast? Eerst je buur, dan ik
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Klaar? Opdracht 5.
-
-</div>
+Klaar? Opdracht 5. Thuis: maak af, vwo ook 4.
 
 <Timer :minuten="9" />
 
 <!--
 ZELFSTANDIG WERKEN (0:36 tot 0:45). Begin pas als controle 4 en 5 goed gingen. Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik), het werk (ik kijk mee; wat niet af is, is huiswerk) en klaar (opdracht 5).
 Opdracht 3 is een nieuwe puzzel (kikkers): daar moet blijken of de leerling zelf een toestand kan opschrijven en een kaart kan tekenen.
-Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af is, is huiswerk. Vwo maakt thuis ook opdracht 4.
+Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden. Wat niet af is, is huiswerk. Vwo maakt thuis ook opdracht 4. Opdracht 5 is extra.
 -->
 
 ---
@@ -297,9 +300,9 @@ Ik sorteer de briefjes na de les op vraag 3 en noteer het percentage per antwoor
 layout: end
 ---
 
-# Welk woord schrijf je nu op?
+# Waar denk je nu aan bij informatica?
 
-Volgende les: van probleem naar stappenplan
+Schrijf één woord op je wisbordje. Volgende les: stappenplannen.
 
 <!--
 AFSLUITING (0:49 tot 0:50). Terug naar de eerste slide: "Waar denk je nu aan bij informatica?" Iedereen schrijft opnieuw één woord op het wisbordje, omhoog.

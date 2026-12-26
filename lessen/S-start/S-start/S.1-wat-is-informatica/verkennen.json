@@ -3,11 +3,11 @@
     "component": "Rivier",
     "slug": "wolf-geit-en-kool",
     "titel": "Wolf, geit en kool",
-    "intro": "Een boer moet een wolf, een geit en een kool over de rivier brengen; in de boot past naast hem één ding. Wolf en geit, of geit en kool, mogen niet samen alleen achterblijven. Tik aan de kant van de boer op wat mee moet en klik op **Vaar over**.",
+    "intro": "Hoe krijg je alle drie heelhuids aan de overkant? Wolf en geit, of geit en kool, mogen niet zonder boer. Tik op wat mee moet en klik op **Vaar over**.",
     "begrippen": [
       {
         "term": "Overtocht",
-        "uitleg": "Één keer de rivier over varen, heen of terug. De teller bovenin telt je overtochten."
+        "uitleg": "Eén keer de rivier over varen, heen of terug. De teller bovenin telt je overtochten."
       }
     ],
     "opdrachten": [
@@ -35,7 +35,7 @@
     "dia": 10,
     "slug": "toestanden-en-overtochten",
     "titel": "Toestanden en overtochten",
-    "intro": "Je ziet de puzzel als kaart: elke toestand is een vakje (wie links | wie rechts; B is de boer, W de wolf, G de geit, K de kool), elke overtocht een lijn. Het begin is BWGK | -: iedereen links. Klik op **Volgende**: de kaart groeit stap voor stap.",
+    "intro": "Welke overtochten zijn veilig? Elk vakje toont wie links en wie rechts staat: B is de boer, W wolf, G geit, K kool. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Onveilige toestand",
@@ -67,7 +67,7 @@
     "dia": 13,
     "slug": "de-kortste-oplossing",
     "titel": "De kortste oplossing",
-    "intro": "Je ziet de hele kaart van wolf, geit en kool: 10 veilige toestanden met de overtochten ertussen, van BWGK | - (iedereen links) naar - | BWGK (iedereen rechts). Elke route van begin naar eind is een oplossing. Klik op **Volgende**: de routes lichten geel op.",
+    "intro": "Kan het in minder overtochten? Je ziet de hele kaart, van iedereen links tot iedereen rechts. Klik op **Start** en volg de gele routes.",
     "begrippen": [
       {
         "term": "Route",
