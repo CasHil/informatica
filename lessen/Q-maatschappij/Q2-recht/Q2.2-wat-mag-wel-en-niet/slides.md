@@ -12,7 +12,7 @@ layout: cover
 Wat mag wel en niet?
 
 <!--
-Les Q2.2. Vorige les: Q2.1 (Van wie is het?). Volgende les: Q3.1 (Privacy beschermen: techniek, wet en gedrag); de laatste slide kondigt die aan.
+Les Q2.2. Vorige les: Q2.1 (Van wie is het?). Volgende les: Q3.1 (Privacy beschermen met techniek, wet en gedrag); de laatste slide kondigt die aan.
 Klaarleggen: wisbordjes en stiften, losse blaadjes, werkblad Q2.2 (één per leerling), exit-tickets.
 Dit is geen juridisch advies: de les legt hoofdregels uit en laat zien hoe je erover redeneert. Bronnen en wat ik niet kon nakijken staan in het lesplan onder Materiaal.
 Bij binnenkomst geef ik de briefjes van het exit-ticket van Q2.1 terug. Wie de maker of de licentie vergat, krijgt er een extra voorbeeld op (zie lesplan).
