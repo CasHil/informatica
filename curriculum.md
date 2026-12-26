@@ -393,7 +393,7 @@ De lescodes beginnen met `UX`, omdat `P` al de code van het eindproject is.
 | Q3.1 | [Privacy beschermen: techniek, wet en gedrag](lessen/Q-maatschappij/Q3-privacy/Q3.1-privacy-beschermen/lesplan.md) | hv |
 | Q3.2 | [Onderzoek: werkt deze maatregel?](lessen/Q-maatschappij/Q3-privacy/Q3.2-onderzoek-werkt-de-maatregel/lesplan.md) | hv |
 | Q4.1 | [Kunst, muziek en games in een digitale wereld](lessen/Q-maatschappij/Q4-cultuur/Q4.1-kunst-muziek-en-games/lesplan.md) | hv |
-| Q4.2 | [Eindopdracht: een onderbouwd standpunt](lessen/Q-maatschappij/Q4-cultuur/Q4.2-eindopdracht-onderbouwd-standpunt/lesplan.md) | hv |
+| Q4.2 | [Eindopdracht: een standpunt onderbouwen](lessen/Q-maatschappij/Q4-cultuur/Q4.2-eindopdracht-onderbouwd-standpunt/lesplan.md) | hv |
 | Q2.3 | [Algoritmen die over mensen beslissen](lessen/Q-maatschappij/Q2-recht/Q2.3-algoritmen-die-over-mensen-beslissen/lesplan.md) | v |
 | Q1.5 | [Een toekomstscenario onderbouwen](lessen/Q-maatschappij/Q1-impact/Q1.5-een-toekomstscenario-onderbouwen/lesplan.md) | v |
 
