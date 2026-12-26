@@ -12,7 +12,7 @@ layout: cover
 Mag je een sensor op zijn woord geloven?
 
 <!--
-Les M1.4. Vorige les: actuatoren (M1.3). Volgende les: een proces als toestandsdiagram (M2.1).
+Les M1.4. Vorige les: actuatoren (M1.3). Volgende les: een apparaat beschrijven met een toestandsdiagram (M2.1).
 Klaarleggen: wisbordjes en stiften, werkblad M1.4 (één per leerling), exit-tickets.
 Hardware is niet nodig. Zijn er micro:bits met een temperatuursensor op pin0, dan laat ik bij slide 4 en 9 echte metingen zien (zie lesplan, Materiaal).
 -->
@@ -372,7 +372,7 @@ layout: end
 
 # Hoe bestuur je een proces?
 
-Volgende les: een proces als toestandsdiagram
+Volgende les: een apparaat beschrijven met een toestandsdiagram
 
 <!--
 AFSLUITING (0:49). Vooruitblik op M2.1. We kunnen nu een betrouwbaar getal meten. Maar wat doe je ermee? Een voetgangerslicht reageert niet altijd hetzelfde op dezelfde knop. In M2.1 beschrijf je zo'n proces met toestanden, zoals in B3.
