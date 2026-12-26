@@ -1,4 +1,4 @@
-# Lesplan M1.4: Meten is niet weten: ruis en ijken
+# Lesplan M1.4: Meetfouten: ruis en ijken
 
 De sensor ligt stil en de temperatuur verandert niet. Toch geeft elke meting een ander getal. Kapot? Nee, zo zijn sensoren. De klas ziet de metingen binnenkomen en bedenkt zelf wat je beste schatting is. Daarna berekenen de leerlingen hoeveel de metingen schommelen, wat middelen oplevert en wat het kost. Ook maken ze van kale getallen echte graden.
 
@@ -10,8 +10,8 @@ De sensor ligt stil en de temperatuur verandert niet. Toch geeft elke meting een
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | M1.3 Actuatoren: van een getal naar de wereld |
-| **Volgende les** | M2.1 Een proces als toestandsdiagram |
+| **Vorige les** | M1.3 Actuatoren: licht, geluid en beweging aansturen |
+| **Volgende les** | M2.1 Een apparaat beschrijven met een toestandsdiagram |
 | **Voorkennis** | een totaal in een lus en delen door `len` (D1.8, D1.14); `/` geeft een kommagetal (D1.4); functies met `return` (D1.10, D1.11); de spoortabel (D1.7); `pin0.read_analog()` (0 tot en met 1023) en `round(x)` (M1.2); `sleep(ms)` (M1.1) |
 
 M2.2 en M2.4 gebruiken dezelfde sensor (ruw is 140 plus 3,2 keer de temperatuur), `graden = (ruw - 140) * 40 / 128` en middelen tegen ruis. Ging vraag 3 van het exit-ticket van M1.3 slecht? Reken dan vóór slide 2 op het bord één voorbeeld om: lichtwaarde 204 van 255 is 80 procent.
@@ -84,24 +84,9 @@ Helpende vragen: "Welke van de zes zou je geloven?" en "Waarom is één meting n
 
 **Slide 10, 4 minuten.** Het gemiddelde van vier metingen met de spoortabel, één klik per denkstap. Zeg bij elke ronde: "De sensor geeft een ander getal, dus ik meet opnieuw."
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst een leeg vakje voor het totaal. Er is nog niets gemeten." |
-| 2 en 3 | "Ronde 0. De sensor geeft 204. Dat tel ik bij het totaal op: 0 plus 204." |
-| 4 en 5 | "Ronde 1. Nu geeft de sensor 207. 204 plus 207 is 411." |
-| 6 en 7 | "Ronde 2: 202. 411 plus 202 is 613." |
-| 8 en 9 | "Ronde 3, de laatste: 205. 613 plus 205 is 818." |
-| 10 | "818 gedeeld door 4 is 204,5. Die 4 staat op twee plaatsen: in de lus en bij het delen." |
-| 11 | "Eén getal, met minder ruis dan elk van de vier metingen." |
+Per klik lees je de zin onder de code voor. Wat je daarbij nog zegt, staat in de notities.
 
-**Slide 13, 3 minuten.** Ruw 236 omrekenen, één klik per stap.
-
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "De sensor geeft 236." |
-| 2 | "Hoeveel hoger is dat dan in ijswater? Daar gaf hij 140. 236 min 140 is 96." |
-| 3 | "Van ijswater tot 40 graden steeg de sensor 128. Mijn 96 is 96 van die 128, keer 40 graden: 30." |
-| 4 | "Hetzelfde antwoord als op de lijn. Eerst het begin eraf, dan de verhouding." |
+**Slide 13, 3 minuten.** Ruw 236 omrekenen, één klik per stap. Lees de zin onder de code voor. Zeg erbij: "Eerst het begin eraf, dan de verhouding."
 
 Schrijf daarna op het bord: `def graden(ruw): return (ruw - 140) * 40 / 128`.
 
@@ -113,7 +98,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | --- | --- | --- | --- | --- | --- |
 | 1 | 8 | 203, 207, 201, 205, 204, 206: wat is de spreiding? | B (6) | 1 | Nog een rij op het bord: 198, 202, 200, 205 |
 | 2 | 11 | Gemiddelde van 16 met `sleep(10)`: wat verandert er? | D (minder ruis, 16 keer zo langzaam) | 2 | Slide 9: lees spreiding en tijd samen voor |
-| 3 | 14 | Ruw 172: hoeveel graden? | A (10) | 3 | Nog een voorbeeld: ruw 204 (20 graden) |
+| 3 | 14 | Ruw 172: hoeveel graden? | A (10) | 3 | Nog een voorbeeld: ruw 212 (22,5 graden) |
 | 4 | 15 | In ijswater rustig 150 in plaats van 140: wat helpt? | B (ijken) | 2, 3 | Slide 4: wat laat het gemiddelde wel en niet zien? |
 | 5 | 16 | Ruw 252 omrekenen | 35 graden | 3 | Nog een voorbeeld: ruw 156 (5 graden) |
 
@@ -135,7 +120,7 @@ Wat een fout antwoord betekent:
 
 **Slide 17, 8 minuten.** Begin pas als moment 4 en 5 goed gingen. Anders doe je eerst ruw 156 samen.
 
-Iedereen maakt opdracht 2 en 3, alleen en op papier. De eerste twee minuten werkt iedereen zonder hulp. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten, want dat kost al snel twee minuten.
+Iedereen maakt opdracht 2 en 3, alleen en op papier. De eerste twee minuten werkt iedereen zonder hulp. Onderaan het werkblad staan hints. Wie klaar is, begint aan opdracht 4; laat de computer pas dan opstarten, want dat kost al snel twee minuten.
 
 | Opdracht | Soort | Inhoud | Minuten | Havo | Vwo |
 | --- | --- | --- | --- | --- | --- |
@@ -147,13 +132,13 @@ Iedereen maakt opdracht 2 en 3, alleen en op papier. De eerste twee minuten werk
 | 6 | verdieping | Drie ijkpunten: een sensor die niet recht loopt | 10 | extra | huiswerk |
 | 7 | synthese | Tijd tegenover ruis | 6 | extra | huiswerk |
 
-Huiswerk: havo opdracht 4 en 5, vwo opdracht 4, 6 en 7 (ongeveer 30 minuten, computer nodig voor 4 en 5). Ga eerst naar wie bij de wisbordjes twijfelde; wie bij moment 4 of 5 fout zat, begint met jou aan opdracht 2b. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2) of "Hoe weet je welk middel past?" (opdracht 3).
+Huiswerk: havo opdracht 4 en 5, vwo opdracht 4, 6 en 7 (ongeveer 30 minuten, computer nodig voor 4 en 5; wie thuis geen computer heeft, maakt die op school). Ga eerst naar wie bij de wisbordjes twijfelde; wie bij moment 4 of 5 fout zat, begint met jou aan opdracht 2b. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2) of "Hoe weet je welk middel past?" (opdracht 3).
 
 ## Afsluiting (exit-ticket)
 
 **Slide 18, 4 minuten.** Drie vragen op een briefje met naam, inleveren bij de deur:
 
-1. Een stille sensor geeft 201, 205, 203, 207. Wat is de spreiding, en waarom verschillen de getallen? (doel 1; 6, door ruis)
+1. Een stille sensor geeft 398, 405, 401, 396. Wat is de spreiding, en waarom verschillen de getallen? (doel 1; 9, door ruis)
 2. Je meet 8 keer, met 10 ms ertussen. Hoe lang duurt dat, en wat win je? (doel 2; ongeveer 80 ms, minder ruis)
 3. Ruw 204. 0 graden is 140, 40 graden is 268. Hoeveel graden? (doel 3; 20)
 
@@ -183,7 +168,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling. Deel het uit op slide 16.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Bestanden bij deze les: `sim_microbit.py` (gelijk aan dat van M1.1), `sensor_wereld.py` (een nagebootste temperatuursensor met ruis die elke run dezelfde getallen geeft), `meten.py` (opdracht 4) en `ijken.py` (opdracht 5). Zet ze in één map; ze werken met Python 3.11 of nieuwer, ook in Thonny. Op een echte micro:bit wijken de getallen af, want echte ruis is willekeurig.
 - `round(x, 1)`, `max` en `min` staan in `meten.py` en `ijken.py`, maar zijn nog niet behandeld. De leerling hoeft ze alleen te lezen; het werkblad legt ze uit.

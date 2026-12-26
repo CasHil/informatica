@@ -2,17 +2,17 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "M1.4 Meten is niet weten"
+title: "M1.4 Meetfouten: ruis en ijken"
 info: Informatica havo/vwo, keuzethema M Physical computing, subdomein M1 Sensoren en actuatoren.
 layout: cover
 ---
 
-# Meten is niet weten
+# Meetfouten: ruis en ijken
 
-Ruis en ijken
+Mag je een sensor op zijn woord geloven?
 
 <!--
-Les M1.4. Vorige les: actuatoren (M1.3). Volgende les: een proces als toestandsdiagram (M2.1).
+Les M1.4. Vorige les: actuatoren (M1.3). Volgende les: een apparaat beschrijven met een toestandsdiagram (M2.1).
 Klaarleggen: wisbordjes en stiften, werkblad M1.4 (één per leerling), exit-tickets.
 Hardware is niet nodig. Zijn er micro:bits met een temperatuursensor op pin0, dan laat ik bij slide 4 en 9 echte metingen zien (zie lesplan, Materiaal).
 -->
@@ -64,6 +64,8 @@ clicks: 6
 
 <RuisMeter />
 
+Na zes metingen schrijf je je schatting op.
+
 <!--
 ONTDEKKEN (0:06 tot 0:11). Eén klik is twee nieuwe metingen. Dit is een echte sensorwaarde (ruw, 0 tot 1023) van een sensor die stil ligt.
 De klas let op hoe de stippen verschillen. Een leerling verklaart waarom de metingen verschillen terwijl de sensor stil ligt.
@@ -78,7 +80,7 @@ layout: statement
 build: words
 ---
 
-# Elke meting wijkt af: dat heet <Marker>ruis</Marker>
+# Elke meting schommelt een beetje: dat heet <Marker>ruis</Marker>
 
 <!--
 ONTDEKKEN, de naam (0:11 tot 0:12). De ontdekking staat er al: een enkele meting is een gok, veel metingen samen geven een betere schatting.
@@ -94,9 +96,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Berekenen: de spreiding van een rij
-- Uitleggen: minder ruis, meer tijd
-- Omrekenen: ruw naar graden met ijkpunten
+- De spreiding van metingen berekenen
+- Uitleggen wat middelen oplevert en kost
+- Een ruwe waarde omrekenen naar graden
 
 </Stagger>
 
@@ -192,7 +194,7 @@ const stappen = [
 
 <!--
 VOORDOEN (0:19 tot 0:23). Eén klik per denkstap. Dit is de spoortabel uit D1.7, nu met een sensor erin. Ik lees de gedachte voor, met mijn eigen woorden, loop de code regel voor regel na en noem de waarden van totaal hardop. Haakt iemand af, dan ga ik een klik terug.
-Eerste vier metingen van de vorige slide: 204, 207, 202, 205. Bij elke ronde zeg ik dezelfde zin: "De sensor geeft een ander getal, dus ik meet opnieuw."
+De eerste vier metingen van slide 4: 204, 207, 202, 205. Bij elke ronde zeg ik dezelfde zin: "De sensor geeft een ander getal, dus ik meet opnieuw."
 Bij klik 10: "Het totaal gedeeld door het aantal metingen. Dat 4 staat op twee plaatsen: in de lus en bij het delen. Wat als ik 16 wil? Dan moet ik beide veranderen." Dat is wat de functie meet_gemiddeld(aantal) in het werkblad oplost.
 Op een echte micro:bit staat tussen de metingen een sleep(10): de sensor heeft even tijd nodig. Dat zie je in de volgende vraag.
 -->
@@ -283,7 +285,7 @@ CONTROLE 3 (0:31 tot 0:32), doel 3. De klas houdt de wisbordjes tegelijk omhoog.
 Goed: A. (172 min 140) is 32, keer 40 gedeeld door 128 is 10.
 Wie B (32 graden) kiest, trekt 140 af maar vergeet de verhouding: ruwe eenheden zijn geen graden.
 Wie C (54) kiest, deelt alleen door 3,2 zonder het begin eraf te halen. Ik ga dan terug naar klik 1 van de lijn.
-Wie D (40) kiest, pakt het tweede ijkpunt. Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld samen met de klas op het bord: ruw 204 (20 graden).
+Wie D (40) kiest, pakt het tweede ijkpunt. Heeft minder dan 80% het goed, dan doe ik nog één voorbeeld samen met de klas op het bord: ruw 212 (22,5 graden).
 -->
 
 ---
@@ -332,22 +334,18 @@ Heeft minder dan 80% 252 goed, dan doe ik eerst nog een voorbeeld samen op het b
 
 # Werk nu zelf verder op het werkblad
 
-- Iedereen: opdracht 2 en 3
-- De eerste twee minuten zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Begin aan opdracht 4
+- Maak opdracht 2 en 3 alleen
+- Werk eerst twee minuten zonder hulp
+- Vast? Lees een hint onderaan
+- Nog vast? Vraag buur, dan mij
 
-<div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
-
-Werk alleen. Ik kijk mee.
-
-</div>
+Thuis havo: 4, 5. Vwo: 4, 6, 7. Klaar? Doe 4.
 
 <Timer :minuten="8" />
 
 <!--
 ZELFSTANDIG WERKEN (0:38 tot 0:46). Begin pas als controle 4 en 5 goed gingen.
-Ik zeg: opdracht 2 en 3, alleen; de eerste twee minuten zonder hulp; vast, eerst je buur, dan ik; thuis havo opdracht 4 en 5, vwo 4, 6 en 7; klaar, dan begin je aan opdracht 4.
+Ik zeg: opdracht 2 en 3, alleen; de eerste twee minuten zonder hulp; vast, eerst een hint onderaan het blad, dan je buur, dan ik; ik kijk mee; thuis havo opdracht 4 en 5, vwo 4, 6 en 7; klaar, dan begin je aan opdracht 4.
 Wie bij controle 4 of 5 onder de 80% zat, begint met mij aan opdracht 2b.
 Ik loop eerst langs de leerlingen die bij de wisbordjes twijfelden en vraag "Hoe controleer je dat?" of "Hoe weet je welk middel past?".
 Opdracht 2 (5 minuten) en 3 (3 minuten) kunnen op papier. Opdracht 4 en 5 (Python met meten.py en ijken.py) zijn huiswerk, of in de les voor wie al klaar is en een computer heeft.
@@ -358,13 +356,13 @@ Ik laat leerlingen de computer pas opstarten als ze klaar zijn met opdracht 2 en
 
 # Wat neem je mee uit deze les?
 
-1. Een stille sensor geeft 201, 205, 203, 207. Spreiding? Waarom verschillen ze?
+1. Een stille sensor geeft 398, 405, 401, 396. Spreiding? Waarom verschillen ze?
 2. Je meet 8 keer, met 10 ms ertussen. Hoe lang duurt dat, en wat win je?
 3. Ruw 204. 0 graden is 140, 40 graden is 268. Hoeveel graden?
 
 <!--
 EXIT-TICKET (0:46 tot 0:50). De klas schrijft de antwoorden op een briefje met naam erop en levert het in bij de deur.
-Antwoorden: 1 Spreiding 6 (207 min 201), want ruis: elke meting wijkt een beetje af (doel 1). 2 Ongeveer 80 ms (8 keer 10), je wint minder ruis (doel 2). 3 (204 min 140) is 64, keer 40 gedeeld door 128 is 20 graden (doel 3).
+Antwoorden: 1 Spreiding 9 (405 min 396), want ruis: elke meting schommelt een beetje (doel 1). 2 Ongeveer 80 ms (8 keer 10), je wint minder ruis (doel 2). 3 (204 min 140) is 64, keer 40 gedeeld door 128 is 20 graden (doel 3).
 Na de les noteer ik per vraag het percentage goed en fout. Is minder dan 80% goed bij vraag 3, dan pak ik omrekenen in M2.2 uitgebreider op: die les opent met een ijkopgave. Is het bij vraag 1 of 2 minder dan 80%, dan begin ik de volgende les met één opgave over spreiding en de tijd van 8 metingen.
 -->
 
@@ -374,7 +372,7 @@ layout: end
 
 # Hoe bestuur je een proces?
 
-Volgende les: een proces als toestandsdiagram
+Volgende les: een apparaat beschrijven met een toestandsdiagram
 
 <!--
 AFSLUITING (0:49). Vooruitblik op M2.1. We kunnen nu een betrouwbaar getal meten. Maar wat doe je ermee? Een voetgangerslicht reageert niet altijd hetzelfde op dezelfde knop. In M2.1 beschrijf je zo'n proces met toestanden, zoals in B3.

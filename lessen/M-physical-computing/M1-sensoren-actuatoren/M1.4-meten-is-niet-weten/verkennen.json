@@ -4,7 +4,7 @@
     "dia": 4,
     "slug": "ruis-in-metingen",
     "titel": "Ruis in metingen",
-    "intro": "Een sensor ligt stil op tafel en meet tien keer. Elke stap zet twee metingen als stippen op de getallenlijn. Ga met **Volgende** door de stappen en kijk waar de stippen komen.",
+    "intro": "Geeft een stille sensor steeds hetzelfde getal? Je ziet zijn metingen als stippen. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Ruis",
@@ -45,7 +45,7 @@
     "dia": 7,
     "slug": "de-spreiding-van-metingen",
     "titel": "De spreiding van metingen",
-    "intro": "Hoe ver liggen de metingen uit elkaar? Dat getal heet de spreiding. Klik op **Volgende** en kijk wat er boven de stippen verschijnt.",
+    "intro": "Hoe ver liggen de metingen uit elkaar? Dat heet de spreiding. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Ruis",
@@ -76,7 +76,7 @@
     "component": "Middelen",
     "slug": "meer-metingen-minder-ruis",
     "titel": "Meer metingen, minder ruis",
-    "intro": "Dezelfde sensor, op drie manieren twaalf keer gemeten: één meting, het gemiddelde van 4 en het gemiddelde van 16. De gele streep is de echte waarde, 204. Klik op **Volgende** voor de volgende rij en kijk naar de spreiding en de tijd.",
+    "intro": "Wat gebeurt er als je meer metingen middelt? Je ziet drie rijen met stippen. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Ruis",
@@ -122,7 +122,7 @@
     "dia": 10,
     "slug": "middelen-in-code",
     "titel": "Middelen in code",
-    "intro": "Een lus meet vier keer, telt de metingen op en deelt door 4. `pin0.read_analog()` leest de sensor. Ga met **Volgende** regel voor regel door het programma en kijk naar de vakjes rechts.",
+    "intro": "Hoe rekent de computer een gemiddelde uit? Je ziet het programma regel voor regel. Klik op **Start**.",
     "begrippen": [
       {
         "term": "Gemiddelde",
@@ -153,7 +153,7 @@
     "component": "IjkLijn",
     "slug": "ijken-van-een-sensor",
     "titel": "IJken van een sensor",
-    "intro": "Een sensor geeft een ruw getal, maar jij wilt graden. Daarom meet je bij twee temperaturen die je kent: de ijkpunten. Ga met **Volgende** door de stappen; horizontaal staat de ruwe waarde, verticaal de temperatuur.",
+    "intro": "Hoe maak je van een ruw getal graden? Je ziet twee bekende temperaturen en een lijn. Klik op **Start**.",
     "begrippen": [
       {
         "term": "IJken",
@@ -185,7 +185,7 @@
     "dia": 13,
     "slug": "ijken-in-code",
     "titel": "IJken in code",
-    "intro": "Deze sensor geeft 140 in ijswater (0 graden) en 268 in water van 40 graden. Nu geeft hij 236. Ga met **Volgende** regel voor regel door het programma.",
+    "intro": "Hoe warm is het bij ruw 236? Je ziet het programma regel voor regel. Klik op **Start**.",
     "begrippen": [
       {
         "term": "IJkpunten",

@@ -1,4 +1,4 @@
-# Antwoorden M1.4: Meten is niet weten
+# Antwoorden M1.4: Meetfouten: ruis en ijken
 
 IJkpunten bij de meeste opdrachten: 140 is 0 graden en 268 is 40 graden, dus `graden = (ruw - 140) * 40 / 128`. Alle getallen zijn met Python nagerekend.
 
@@ -28,7 +28,7 @@ Veelgemaakte fouten: 140 niet aftrekken (252 keer 40 gedeeld door 128 geeft 79);
 
 ## Opdracht 3
 
-| situatie | soort fout | middel |
+| situatie | soort fout | wat helpt? |
 | --- | --- | --- |
 | **a.** (T2) Rustig steeds 2 graden te weinig | afwijking | ijken |
 | **b.** (T2) 312, 318, 309, 315, 311, 316 | ruis | middelen (gemiddelde 313,5) |
@@ -100,6 +100,8 @@ de sensor meet ruw 219.6875 dat is 24.9 graden
 
 **d.** (I) Dan komen alle temperaturen onder het tweede ijkpunt te laag uit, het meest bij lage temperaturen. Bij het tweede ijkpunt klopt het nog, en daarboven komen ze iets te hoog uit. Dat is een afwijking, geen ruis: middelen helpt niet. Daarom neem je als ijkpunt het gemiddelde van veel metingen.
 
+**e.** (T2) 10 + (300 - 200) * 40 / 200 = **30 graden**. Vergeet de 10 niet: de lijn begint niet bij 0 graden.
+
 ## Opdracht 7 (vwo)
 
 **a.** (T2) 100 min 5 is 95 ms. Een meting kost 10 ms, dus **9 metingen** (90 ms). Tien metingen plus het besluit is 105 ms: te lang.
@@ -115,6 +117,6 @@ de sensor meet ruw 219.6875 dat is 24.9 graden
 
 Exit-ticket:
 
-1. (T1, doel 1) Spreiding 6 (207 min 201). De getallen verschillen door ruis: elke meting wijkt een beetje af. Veelgemaakte fouten: 4 (207 min de eerste meting), 204 (het gemiddelde) of "de sensor is stuk".
+1. (T1, doel 1) Spreiding 9 (405 min 396). De getallen verschillen door ruis: elke meting schommelt een beetje. Veelgemaakte fouten: 2 (de eerste min de laatste meting), 400 (het gemiddelde) of "de sensor is stuk".
 2. (T1, doel 2) Ongeveer 80 ms (8 keer 10), en je krijgt minder ruis. Veelgemaakte fouten: 10 ms, of "geen ruis meer".
 3. (T2, doel 3) (204 - 140) * 40 / 128 = 64 * 40 / 128 = **20 graden**. Veelgemaakte fouten: 64 (geen verhouding), 63,75 (204 gedeeld door 3,2) en 40.
