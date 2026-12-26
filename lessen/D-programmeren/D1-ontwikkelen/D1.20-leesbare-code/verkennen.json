@@ -4,7 +4,7 @@
     "dia": 7,
     "slug": "leesbare-code",
     "titel": "Leesbare code",
-    "intro": "Links staat steeds hetzelfde programma, met geel wat in die stap is veranderd. Rechts zie je de uitvoer, die gelijk blijft. Raad eerst wat het programma doet en klik dan op **Volgende**.",
+    "intro": "Waar is dit programma voor? Links zie je de code, met geel wat verandert. Klik op **Start**, daarna op **Volgende**: de uitvoer blijft gelijk.",
     "begrippen": [
       {
         "term": "Constante",
