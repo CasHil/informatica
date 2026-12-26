@@ -77,7 +77,7 @@ Elk getal heeft precies één route van boven naar beneden.
 <!--
 ONTDEKKEN (0:09 tot 0:10). De ontdekking in één zin, door een leerling in eigen woorden. Nu krijgt het plaatje zijn naam: een boom.
 Een boom staat in de informatica op zijn kop: de wortel bovenaan. Net als een keten (B2.1) bestaat een boom uit knopen. Het verschil: een knoop heeft hier twee wijzers, links en rechts. Een keten heeft per knoop één wijzer, een boom twee.
-Ik zeg erbij: "In een boom kun je nooit een rondje lopen: er zijn geen kringen. Daarom is er naar elk getal maar één route." Dat maakt zoeken in een boom snel.
+Ik zeg erbij: "In een boom kun je nooit een rondje lopen: er zijn geen kringen. Daarom is er naar elk getal maar één route." Zoeken is snel als je bij elke knoop ongeveer de helft overslaat. Of dat altijd zo is, zien we straks.
 -->
 
 ---
@@ -196,7 +196,7 @@ Ik loop de code regel voor regel na en noem de waarden hardop: welke knoop, welk
 Klik 1 (regel 1): "Een knoop is een dictionary: de waarde, en een kind links en een kind rechts. Heeft een knoop geen kind, dan staat er None." Dat ken je van B2.1 (het einde van de keten).
 Klik 2 (regel 3 en 4): "Ik begin bij de wortel. Zolang er een knoop is, ga ik door." Nieuw is de schrijfwijze is not None: lees het als "is niet niets", er is dus nog een knoop.
 Klik 3 (regel 5 en 6): "Is dit het getal? Dan klaar: True."
-Klik 4 (regel 7 tot 10): "Te klein? Dan naar links. Anders naar rechts."
+Klik 4 (regel 7 tot 10): "Is het doel kleiner dan de waarde in de knoop? Dan naar links. Anders naar rechts."
 Klik 5 (regel 11): "Als de lus stopt, was er geen knoop meer: het getal zit er niet in. False."
 Mondelinge vraag: "Wat doet zoek(boom, 20) bij de boom van slide 9?" Eerst 14 (rechts), dan 23 (links), dan 19 (rechts), dan None: False. Dit is geen controlemoment.
 Nog niet aan bod: invoegen in code (vwo, werkblad opdracht 6c), recursie (vwo-extra, opdracht 7).
@@ -275,7 +275,7 @@ clicks: 6
 
 # Het ergste geval bij 1023 getallen: hoeveel stappen?
 
-<KostenTabel kolombreedte="minmax(0, 190px)" :kolommen="['Lijst', 'Boom in balans', 'Boom scheef']" :rijen="[
+<KostenTabel kolombreedte="minmax(0, 190px)" :kolommen="['Gesorteerde lijst', 'Boom in balans', 'Boom scheef']" :rijen="[
   { taak: 'zoeken', waarden: ['10', '10', '1023'] },
   { taak: 'invoegen', waarden: ['1034', '11', '1024'] },
 ]" />
@@ -310,6 +310,7 @@ Voeg in deze volgorde in: 40, 20, 60, 10, 30, 50, 70
 
 <!--
 BEGELEIDE INOEFENING en CONTROLE 5 (0:32 tot 0:37). Werkblad opdracht 1, kladpapier of het werkblad.
+Wie na 1c klaar is, begint alvast aan 4e.
 1a, ik doe: 40 is de wortel. 20 is kleiner, dus links. 60 is groter, dus rechts. Ik teken het op het bord en zeg bij elke knoop links of rechts.
 1b, wij doen: 10 en 30 in tweetallen, twee minuten. 10 gaat links van 20, 30 gaat rechts van 20.
 1c, jij doet: 50 en 70 alleen; 1d (wortel en bladeren) zegt de klas hardop. Daarna voegt iedereen 45 in (1e). Op het wisbordje: waar komt 45? Antwoord: links van 50. 45 is groter dan 40, kleiner dan 60, kleiner dan 50. Drie knopen bekeken en één gemaakt: vier stappen.
@@ -328,7 +329,7 @@ Heeft minder dan 80% het goed, dan doen we 1e samen op het bord en zegt de klas 
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Klaar? Maak opdracht 5c. Thuis havo: 4c, 4e, 4f, 5a, 5b, 6a en 6b. Thuis vwo: dat ook, plus 2 en 6d.
+Klaar? Maak opdracht 5c. Thuis havo: 4c, 4e, 4f, 4g, 5a, 5b, 6a en 6b. Thuis vwo: dat ook, plus 2 en 6d.
 
 </div>
 
@@ -339,7 +340,7 @@ ZELFSTANDIG WERKEN (0:37 tot 0:46). Ik begin pas als controle 3, 4 en 5 goed gin
 Ik zeg de zes punten: wat (de route), hoe (alleen, op papier, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 5c).
 Wie bij controle 3, 4 of 5 onder de 80% zat, werkt eerst met mij aan opdracht 3, het getal 45, waarvan de route in opdracht 1e al is voorgedaan. Tijdens het rondlopen vraag ik "Hoe controleer je dat?" of "Wat is je volgende stap?".
 Tijdsindeling: havo opdracht 2 duurt 3 minuten, opdracht 3 duurt 3 en opdracht 4 duurt 3. Vwo: opdracht 3 duurt 2 minuten, opdracht 4 duurt 3 en opdracht 6c duurt 4.
-Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Vwo maakt 6c op papier af; testen (6d) is huiswerk. Opdracht 4c, 4e, 4f, 5, 6a en 6b zijn huiswerk, opdracht 7 is extra voor vwo (thuis, computer).
+Ik loop eerst langs de leerlingen die bij controle 2 of 3 twijfelden. Vwo maakt 6c op papier af; testen (6d) is huiswerk. Opdracht 4c, 4e, 4f, 4g, 5, 6a en 6b zijn huiswerk, opdracht 7 is extra voor vwo (thuis, computer).
 -->
 
 ---

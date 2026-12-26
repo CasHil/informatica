@@ -55,7 +55,7 @@ Uitleg: 1 + 2 + 4 = 7 (3 niveaus), 1 + 2 + 4 + 8 = 15 (4 niveaus), 31 = 1 + 2 + 
 
 **a.** (T1)
 
-| getal | route (40 links of rechts, dan …) | naast welke knoop komt het | stappen |
+| getal | route (40 links of rechts, dan …) | onder welke knoop, en links of rechts | stappen |
 | --- | --- | --- | --- |
 | 45 | 40: rechts, 60: links, 50: links | links van 50 | 4 |
 | 5 | 40: links, 20: links, 10: links | links van 10 | 4 |
@@ -105,6 +105,8 @@ Uitleg: een getal dat op niveau k van de boom komt, kost k stappen (k − 1 beki
 **e.** (T2) Begin met het middelste getal (40), dan het midden van elke helft (20 en 60), dan de rest (10, 30, 50, 70). Ook andere volgordes geven dezelfde boom, zolang 40 eerst komt, 20 vóór 10 en 30, en 60 vóór 50 en 70. Bijvoorbeeld 40, 60, 20, 70, 10, 50, 30.
 
 **f.** (I) Binair zoeken (B1.3) bekijkt steeds eerst het midden. De boom van binair zoeken is precies de boom in balans.
+
+**g.** (T2) Nee. De wortel is weer 40, maar links hangt een schuine tak (10, 20, 30) en rechts ook (50, 60, 70). Je bekijkt hoogstens 4 knopen, tegen 3 bij opdracht 1. De eerste knoop alleen bepaalt de vorm niet.
 
 ## Opdracht 5
 

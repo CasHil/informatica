@@ -48,7 +48,7 @@ Dit is de boom van opdracht 1:
 
 **b.** Hoeveel knopen bekijk je in deze boom hoogstens? ........
 
-**c.** Elk niveau heeft hoogstens twee keer zoveel knopen als het niveau erboven (1, 2, 4, 8, …). Een boom in balans heeft alle niveaus vol. Vul de tabel in voor een boom in balans.
+**c.** Elk niveau heeft hoogstens twee keer zoveel knopen als het niveau erboven (1, 2, 4, 8, …). In een boom in balans is elk niveau zo vol mogelijk: alleen op het onderste niveau mag plek over zijn. Vul de tabel in voor een boom in balans.
 
 | aantal knopen | niveaus | hoogstens bekijken |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ Dit is de boom van opdracht 1:
 | 31 | | |
 | 1023 | | |
 
-**d.** Bij 15 getallen hoort 4. Waar zag je die twee getallen eerder in deze les?
+**d.** Bij 15 getallen kijk je hoogstens 4 keer. Bij welke vraag aan het begin van de les zag je dat ook?
 
 ................................................................
 
@@ -65,7 +65,7 @@ Dit is de boom van opdracht 1:
 
 **a.** Voeg in de boom van opdracht 2 achter elkaar **45, 5 en 65** in. Vul per getal de tabel in.
 
-| getal | route (40 links of rechts, dan …) | naast welke knoop komt het | stappen |
+| getal | route (40 links of rechts, dan …) | onder welke knoop, en links of rechts | stappen |
 | --- | --- | --- | --- |
 | 45 | | | |
 | 5 | | | |
@@ -106,6 +106,10 @@ Deze boom: ........ Opdracht 1: ........
 
 ................................................................
 
+**g.** Begin weer met 40, maar voeg de rest van klein naar groot in: 40, 10, 20, 30, 50, 60, 70. Krijg je dezelfde boom als bij opdracht 1? Hoeveel knopen bekijk je hoogstens?
+
+................................................................
+
 ## Opdracht 5: kies een lijst of een boom
 
 **a.** Vul in hoeveel stappen het in het ergste geval kost bij 1023 getallen.
@@ -117,7 +121,7 @@ Deze boom: ........ Opdracht 1: ........
 
 Tip: invoegen in een gesorteerde lijst is eerst de plek zoeken (binair zoeken) en dan opschuiven zoals bij de rij in de les over rij en keten: in het ergste geval n opschuiven en één neerzetten.
 
-**b.** Kies per situatie een gesorteerde lijst of een boom in balans. Schrijf eronder: *Ik kies ..., want dat kost ... stappen.*
+**b.** Kies per situatie een gesorteerde lijst of een boom in balans. Schrijf eronder: *Ik kies ..., want dat kost ... stappen.* Kosten ze evenveel stappen? Kies dan de eenvoudigste.
 
 1. Een woordenlijst van een miljoen woorden wordt één keer ingelezen en daarna heel vaak doorzocht. Er komt nooit iets bij.
 
@@ -126,7 +130,7 @@ Tip: invoegen in een gesorteerde lijst is eerst de plek zoeken (binair zoeken) e
 
    ............................................................
 
-**c.** (extra) Er komen telkens nieuwe getallen binnen, altijd groter dan alle getallen die er al zijn. Welke bouw kies je, een zoekboom of een gesorteerde lijst met `append`? Waarom?
+**c.** (extra) Er komen telkens nieuwe getallen binnen, altijd groter dan alle getallen die er al zijn. Welke structuur kies je, een zoekboom of een gesorteerde lijst met `append`? Waarom?
 
 ................................................................
 

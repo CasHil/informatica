@@ -137,7 +137,7 @@ Op de slide staat:
 | 2 | Zoeken in een boom, niveaus tellen | in de les, 3 min. | huiswerk |
 | 3 | 45, 5 en 65 invoegen | in de les, 3 min. | in de les, 2 min. |
 | 4a, 4b, 4d | Op volgorde invoegen: de scheve boom | in de les, 3 min. | in de les, 3 min. |
-| 4c, 4e, 4f | Stappen tellen, de volgorde voor een boom in balans | huiswerk | huiswerk |
+| 4c, 4e tot en met 4g | Stappen tellen, de volgorde voor een boom in balans | huiswerk | huiswerk |
 | 5a, 5b | Lijst, boom in balans of scheef: kiezen | huiswerk | huiswerk |
 | 5c | Getallen die altijd groter worden | extra | extra |
 | 6a, 6b | `zoek` volgen, een dictionary in een dictionary | huiswerk | huiswerk |
@@ -145,7 +145,7 @@ Op de slide staat:
 | 6d | `invoegen` testen op de computer | overslaan | huiswerk |
 | 7 | De diepte met recursie (D1.28); 7d op papier | overslaan | extra |
 
-Huiswerk: havo ongeveer 16 minuten, vwo ongeveer 24 minuten.
+Huiswerk: havo ongeveer 18 minuten, vwo ongeveer 26 minuten.
 
 Loop eerst langs wie bij moment 2 of 3 twijfelde. Wie bij moment 3, 4 of 5 onder de 80% zat, begint met jou aan opdracht 3: het getal 45 ken je al uit 1e. Vraag tijdens het rondlopen "Hoe controleer je dat?" (opdracht 2 en 3) of "Wat is je volgende stap?" (opdracht 4 en 6).
 
