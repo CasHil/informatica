@@ -12,7 +12,7 @@ layout: cover
 De kern werkt. Weet je dat zeker?
 
 <!--
-Les P.6. Vorige les: bouwronde 1, de kern (P.5). Volgende les: tussentijdse demo en feedback (P.7).
+Les P.6. Vorige les: de kern bouwen (P.5). Volgende les: demo en feedback (P.7).
 Klaarleggen: werkblad P.6 (één per leerling, plus één groepsblad per groep), wisbordjes en stiften, briefjes voor het exit-ticket. Het takenbord van elke groep en de eisenlijst uit P.2 liggen op tafel.
 Het delen van versies staat sinds P.5 klaar. Groepen die de kern in P.5 niet af kregen, laten hem vandaag aftekenen.
 -->
