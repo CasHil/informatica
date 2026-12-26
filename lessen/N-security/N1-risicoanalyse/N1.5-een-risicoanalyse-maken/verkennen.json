@@ -4,7 +4,7 @@
     "dia": 5,
     "slug": "risicomatrix",
     "titel": "Risicomatrix",
-    "intro": "Een zwemclub heeft zes zorgen, A tot en met F. Rechts komt een raster: hoe vaak het gebeurt (kans) en hoe erg het dan is (gevolg). Klik op **Volgende** en kijk waar elke zorg terechtkomt.",
+    "intro": "Welke zorg van de zwemclub pak je eerst aan? Je ziet zes zorgen. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Voorspel eerst voor zorg A (één wachtwoord overal): welke kans en welk gevolg krijgt hij? Klik daarna tot stap 2.",
@@ -50,7 +50,7 @@
     "component": "Denkstappen",
     "slug": "risico-score-en-reden",
     "titel": "Een risico beoordelen",
-    "intro": "Een nepbericht 'van de bond' vraagt de zes trainers van een zwemclub om hun inloggegevens van de trainersapp. Bij elke klik op **Volgende** komt er een vraag met een antwoord bij. Bedenk eerst zelf een antwoord.",
+    "intro": "Hoe geef je een risico een score? Een nepbericht vraagt zes trainers om hun inlog. Klik op **Start** en **Volgende**, en antwoord eerst zelf.",
     "opdrachten": [
       {
         "vraag": "Hoe zeg je het risico in één zin?",
@@ -89,7 +89,7 @@
         "uitleg": "Iets wat je doet of instelt om een risico kleiner te maken."
       }
     ],
-    "intro": "Met een risico kun je vier dingen doen: verkleinen, vermijden, overdragen of accepteren. Met elke klik op **Volgende** komt er een vak bij, met een voorbeeld uit een zwemclub. Bedenk eerst zelf wat het zou kunnen zijn.",
+    "intro": "Wat kun je met een risico doen? Elk vak is een keuze met een voorbeeld. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "De club heeft geen back-up en de pc staat in een natte kelder. Welke keuze is een back-up in de cloud?",

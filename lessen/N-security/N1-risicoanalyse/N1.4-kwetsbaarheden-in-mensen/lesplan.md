@@ -1,4 +1,4 @@
-# Lesplan N1.4: Kwetsbaarheden in mensen
+# Lesplan N1.4: Kwetsbare mensen: phishing en andere trucs
 
 Honderd medewerkers krijgen een nepmail, en elk van hen klikt maar in één op de twintig gevallen. Hoe groot is de kans dat het ergens misgaat? Bijna zeker, en dat verwacht niemand. De klas ziet het gebeuren bij een klein en een groot bedrijf. De leerlingen rekenen het na, onderscheiden drie soorten menselijke fouten en kiezen per soort iets wat echt helpt.
 
@@ -10,7 +10,7 @@ Honderd medewerkers krijgen een nepmail, en elk van hen klikt maar in één op d
 | **Niveau** | havo en vwo, met een eigen route bij het zelfstandig werken |
 | **Duur** | 50 minuten |
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
-| **Vorige les** | N1.3 Kwetsbaarheden in software |
+| **Vorige les** | N1.3 Kwetsbare software: hoe een aanvaller binnenkomt |
 | **Volgende les** | N1.5 Een risicoanalyse maken |
 | **Voorkennis** | uit F4.1: de hefboom haast en stop, controleer, meld, en dat schaamte meldingen tegenhoudt; uit F4.2: het vierogenprincipe, minste rechten en dat de veilige weg de makkelijkste moet zijn; uit E2.1: vertrouwelijkheid; uit N1.1: kwetsbaarheid (een zwakke plek in het systeem, ook een mens, zie plek 1 en 9 van de fietsenstalling en de kantine-app) en aanvaller; uit N1.3: een programma dat zijn invoer vertrouwt en injectie (alleen in één zin als overgang); machtsverheffen met `**` en een functie met `return` (D1.4, D1.11) |
 
@@ -128,8 +128,8 @@ Wat de foute antwoorden zeggen:
 - Wat: havo opdracht 1 en 2c tot en met 2e, vwo opdracht 1c, 1d, 3a tot en met 3c, 4a en 4b. Vond je opdracht 2 lastig, begin dan met 2a.
 - Hoe: alleen. De eerste twee minuten werkt iedereen zonder hulp.
 - Hoe lang: 12 minuten, met de timer op de slide.
-- Hulp: eerst de buur, dan jij.
-- Klaar: opdracht 3d en 3e.
+- Hulp: eerst een hint onder aan het werkblad, dan de buur, dan jij.
+- Klaar: opdracht 3d en 3e. Zonder computer maakt de leerling 5a tot en met 5c met de rekenmachine.
 
 | Opdracht | Inhoud | Havo | Vwo | Minuten |
 | --- | --- | --- | --- | --- |
@@ -150,12 +150,12 @@ Geef feedback op de aanpak: bij opdracht 1 en 2 "Wat is je volgende stap?", bij 
 
 **Slide 17, 4 minuten.** Vier vragen op een briefje met naam, inleveren bij de deur:
 
-1. Hoe groot is de kans dat minstens één van 20 mensen klikt, elk met 5%? (doel 1, goed: 64%)
-2. Een medewerker mailt een bestand naar zijn privémail om thuis te werken. Welke soort, en welke maatregel? (doel 2 en 3, goed: omweg; veilig thuiswerken makkelijker maken)
+1. Hoe groot is de kans dat minstens één van 30 mensen klikt, elk met 2%? De rekenmachine mag. (doel 1, goed: 45%)
+2. Thuis inloggen lukt niet. Een medewerker mailt zijn werk naar zijn privéadres, al mag dat niet. Welke soort, en welke maatregel? (doel 2 en 3, goed: omweg; veilig thuiswerken makkelijker maken)
 3. Waarom helpt "let beter op" niet tegen vergissingen? (doel 3, goed: bij veel mensen of mails is er altijd een misser, dus het systeem moet de fout opvangen)
 4. Wat snap je nog niet helemaal?
 
-Noteer na de les per vraag het percentage goed. Typische fouten bij vraag 1 zijn 5%, 100% en 36%, bij vraag 2 misleiding of vergissing. Is vraag 1 onder 80%, open N1.5 dan met één kansvoorbeeld; is vraag 2 of 3 onder 80%, begin dan met een wisbordvraag over de drie soorten.
+Noteer na de les per vraag het percentage goed. Typische fouten bij vraag 1 zijn 2%, 60% en 55%, bij vraag 2 misleiding of vergissing. Is vraag 1 onder 80%, open N1.5 dan met één kansvoorbeeld; is vraag 2 of 3 onder 80%, begin dan met een wisbordvraag over de drie soorten.
 
 **Slide 18, 1 minuut.** Vooruitblik: dit was één deel van een risico, de kans. In N1.5 komt het gevolg erbij en leer je risico's rangschikken.
 
@@ -185,7 +185,7 @@ Noteer na de les per vraag het percentage goed. Typische fouten bij vraag 1 zijn
 ## Materiaal
 
 - De [dia's](slides.md). Slide 4, 7, 11 en 13 gaan per klik, ook terug.
-- Het [werkblad](werkblad.md), één per leerling.
+- Het [werkblad](werkblad.md), één per leerling. Deel het pas uit bij slide 15: het kader met de formule verklapt anders de ontdekking. De hints staan achteraan.
 - Wisbordjes, stiften, briefjes voor het exit-ticket en rekenmachines; de telefoon blijft dicht.
 - Een computer met Python, thuis, voor opdracht 5.
 - De klikken op slide 4 zijn vooraf getrokken met kans 5% en staan vast. De kansen per persoon (5%, 1%, 0,1%) zijn rekenvoorbeelden, geen metingen; cijfers over hoeveel inbraken door mensen komen, verschillen per bron en staan daarom niet in de les.

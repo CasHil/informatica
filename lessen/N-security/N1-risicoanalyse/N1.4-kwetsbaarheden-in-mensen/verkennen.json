@@ -3,7 +3,7 @@
     "component": "Campagne",
     "slug": "nepbericht-naar-twee-bedrijven",
     "titel": "Kans bij grote groepen",
-    "intro": "Een nepbericht gaat naar een bakkerij van 10 mensen en een keten van 100 mensen; elke medewerker klikt met 5 procent kans op de link. Elke klik op **Volgende** is een nieuw nepbericht naar allebei, en gele stippen klikten. Onder elk bedrijf staat bij hoeveel berichten minstens één persoon klikte.",
+    "intro": "Hoe vaak gaat een nepbericht ergens mis? Links werken 10 mensen en rechts 100. Klik op **Start** en **Volgende**, en voorspel eerst.",
     "opdrachten": [
       {
         "vraag": "Voorspel bij elk bericht of het rechts misgaat, en klik dan. Hoe vaak klopte je gok?",
@@ -49,7 +49,7 @@
     "component": "KansBalk",
     "slug": "kans-op-minstens-een-misser",
     "titel": "Kans op minstens één misser",
-    "intro": "Elke persoon heeft 5% kans op een misser, en elke rij is een groep van een andere grootte. De donkere balk is de kans dat niemand een misser maakt, de gele balk de kans dat minstens één dat doet. Klik op **Volgende** voor een grotere groep.",
+    "intro": "Hoe snel groeit de kans met de groep? Elke rij is een groep, met 5% kans per persoon. Klik op **Start** en daarna op **Volgende**.",
     "opdrachten": [
       {
         "vraag": "Voorspel hoe vol de gele balk is bij 10 mensen, en klik dan tot 10 mensen.",
@@ -89,7 +89,7 @@
     "component": "Soorten",
     "slug": "soorten-menselijke-fouten",
     "titel": "Soorten menselijke fouten",
-    "intro": "Er zijn drie soorten menselijke fouten: **misleiding**, **vergissing** en **omweg**. Met **Volgende** komt per soort eerst een voorbeeld en daarna de oorzaak. Bedenk bij elk voorbeeld eerst zelf waarom het misgaat.",
+    "intro": "Waarom maken mensen fouten? Je ziet drie soorten fouten naast elkaar. Klik op **Start** en **Volgende**, en bedenk eerst zelf de oorzaak.",
     "opdrachten": [
       {
         "vraag": "Wat is het verschil tussen een vergissing en misleiding?",
@@ -125,7 +125,7 @@
     "component": "Denkstappen",
     "slug": "van-fout-naar-maatregel",
     "titel": "Van fout naar maatregel",
-    "intro": "Daan mailt een lijst met 300 klantadressen naar de verkeerde ontvanger. Elke klik op **Volgende** geeft één vraag met het antwoord: wat is geraakt, welke soort, welke oorzaak en welke maatregel. Bedenk eerst zelf een antwoord voor je klikt.",
+    "intro": "Welke maatregel past bij deze fout? Daan mailt 300 klantadressen naar de verkeerde. Klik op **Start** en **Volgende**, en antwoord eerst zelf.",
     "opdrachten": [
       {
         "vraag": "Welke soort fout is dit?",

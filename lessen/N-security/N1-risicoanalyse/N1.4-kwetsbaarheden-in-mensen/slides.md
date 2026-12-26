@@ -2,27 +2,25 @@
 theme: ../../../../slidev-brand/theme
 addons:
   - ../../../addon
-title: "N1.4 Kwetsbaarheden in mensen"
+title: "N1.4 Kwetsbare mensen: phishing en andere trucs"
 info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
 ---
 
-# Eén misser
+# Kwetsbare mensen
 
-Kwetsbaarheden in mensen
+Jij trapt er niet in. Geldt dat ook voor honderd mensen?
 
 <!--
-Les N1.4. Vorige les: N1.3 (kwetsbaarheden in software). Volgende les: N1.5 (een risicoanalyse maken).
-Ik leg klaar: wisbordjes en stiften, werkblad N1.4 (één per leerling), exit-tickets, rekenmachines of telefoons in de zak (alleen de rekenmachine mag, bij opdracht 1).
+Les N1.4. Vorige les: N1.3 (kwetsbare software, hoe een aanvaller binnenkomt). Volgende les: N1.5 (een risicoanalyse maken).
+Ik leg klaar: wisbordjes en stiften, werkblad N1.4 (één per leerling), exit-tickets, rekenmachines of telefoons in de zak (alleen de rekenmachine mag, bij opdracht 1 en het exit-ticket).
 -->
 
 ---
 clicks: 1
 ---
 
-# Een bericht geeft haast. Wat is stap 1?
-
-Schrijf de letter op je wisbordje.
+# Een bericht zegt: doe dit nu! Wat eerst?
 
 <Keuze :opties="['Reageren, dan is het snel opgelost', 'Stoppen en niets aanklikken', 'Het doorsturen aan vrienden', 'Het meteen verwijderen']" :goed="1" />
 
@@ -38,9 +36,9 @@ Ophaalvraag uit D1.4, mondeling, na de overgang: "Wat geeft 2 ** 3 in Python?" (
 clicks: 1
 ---
 
-# Het bericht gaat naar 100 mensen. Kans op een misser?
+# Honderd mensen krijgen het. Kans dat iemand klikt?
 
-Een misser is een klik of fout. Elke medewerker let 19 van de 20 keer goed op. Schrijf je gok op.
+Een misser is een klik of fout. Elke medewerker let 19 van de 20 keer goed op.
 
 <Keuze :opties="['5%', '25%', '50%', 'Meer dan 99%']" :goed="3" />
 
@@ -55,7 +53,7 @@ Ik zeg niets over rekenen of formules.
 clicks: 8
 ---
 
-# Het bericht gaat naar twee bedrijven
+# Gaat het deze keer mis, links en rechts?
 
 <Campagne />
 
@@ -87,9 +85,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Berekenen: de kans voor 20 mensen
-- Indelen: soort en oorzaak per geval
-- Kiezen: welke maatregel past, welke niet
+- De kans voor twintig mensen berekenen
+- Per geval soort en oorzaak noemen
+- Kiezen welke maatregel past, welke niet
 
 </Stagger>
 
@@ -279,16 +277,16 @@ Ik ga alleen verder als controle 5 goed ging.
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
-- Havo: 1, 2c, 2d, 2e
-- Vwo: 1c, 1d, 3a tot en met 3c, 4a, 4b
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: maak 1 en 2c tot en met 2e.
+- Vwo: maak 1c, 1d, 3a-3c, 4a, 4b.
+- De eerste twee minuten werk je alleen.
+- Vast? Lees een hint, vraag je buur.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 2a. Klaar? Opdracht 3d en 3e.
+Lastig? Begin met 2a. Klaar? Maak 3d en 3e.<br>Thuis havo: 3a en 5. Thuis vwo: 2c-2e, 4c, 4d en 5.
 
 </div>
 
@@ -296,23 +294,23 @@ Lastig? Begin met 2a. Klaar? Opdracht 3d en 3e.
 
 <!--
 ZELFSTANDIG WERKEN (0:33 tot 0:45). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3d en 3e).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onder aan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3d en 3e).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?".
 Opdracht 5 (Python) is huiswerk voor iedereen. Havo: 1 min opstarten, 4 min opdracht 1a en 1b, 2 min opdracht 1c en 1d, 5 min opdracht 2c tot en met 2e. Vwo: 1 min opstarten, 2 min opdracht 1c en 1d, 5 min opdracht 3a tot en met 3c, 4 min opdracht 4a en 4b.
 -->
 
 ---
 
-# Wat neem je mee uit deze les?
+# Vul het exit-ticket in
 
-1. Kans dat minstens één van 20 mensen klikt, elk 5%?
-2. Je mailt een werkbestand naar je privéadres om thuis te werken: welke soort en welke maatregel?
+1. Kans dat minstens één van 30 mensen klikt, elk 2%? Je rekenmachine mag.
+2. Thuis inloggen lukt niet. Je mailt je werk naar je privéadres, al mag dat niet. Welke soort en maatregel?
 3. Waarom helpt "let beter op" niet tegen vergissingen?
 4. Wat snap je nog niet helemaal?
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur.
-Antwoorden: 1. 1 min 0,95 tot de macht 20 is 64% (doel 1). 2. Omweg (inloggen thuis is te lastig); maatregel: veilig inloggen op afstand makkelijker maken (doel 2 en 3). 3. Elke persoon houdt kans op een fout, en bij veel mensen of veel mails is er altijd minstens één misser; het systeem moet de fout opvangen (doel 3).
+Antwoorden: 1. 1 min 0,98 tot de macht 30 is 45% (doel 1). 2. Omweg (inloggen thuis is te lastig); maatregel: veilig inloggen op afstand makkelijker maken (doel 2 en 3). 3. Elke persoon houdt kans op een fout, en bij veel mensen of veel mails is er altijd minstens één misser; het systeem moet de fout opvangen (doel 3).
 Ik sorteer de briefjes na de les op vraag 1 en 3. Bij veel fouten bij vraag 1 begin ik N1.5 met één kansvoorbeeld op het bord.
 -->
 

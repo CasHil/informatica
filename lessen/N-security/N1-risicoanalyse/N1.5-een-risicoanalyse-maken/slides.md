@@ -7,12 +7,12 @@ info: Informatica havo/vwo, keuzethema N Security, subdomein N1 Risicoanalyse.
 layout: cover
 ---
 
-# Wat eerst?
+# Een risicoanalyse maken
 
-Een risicoanalyse maken
+Geld voor twee oplossingen. Welk probleem eerst?
 
 <!--
-Les N1.5. Vorige les: N1.4 (kwetsbaarheden in mensen). Volgende les: N2.1 (geheimschrift met één sleutel).
+Les N1.5. Vorige les: N1.4 (kwetsbare mensen, phishing en andere trucs). Volgende les: N2.1 (versleutelen met één sleutel).
 Ik leg klaar: wisbordjes en stiften, werkblad N1.5 (één per leerling), exit-tickets, rekenmachines (opdracht 5, vwo).
 -->
 
@@ -22,7 +22,7 @@ clicks: 1
 
 # 20 mensen, elk 5% kans. Kans op minstens één misser?
 
-Ongeveer. Schrijf de letter op je wisbordje.
+Schat.
 
 <Keuze :opties="['5%', '20%', '64%', '100%']" :goed="2" />
 
@@ -36,7 +36,7 @@ Overgang: "Dat was de kans. Vandaag zetten we hem naast iets anders, en kiezen w
 
 ---
 
-# Je mag twee zorgen oplossen. Welke twee?
+# Je mag er twee oplossen. Schrijf twee letters.
 
 <RisicoMatrix :vast="0" />
 
@@ -51,7 +51,7 @@ Ik laat het bord met de stemmen staan voor slide 5.
 
 # Hoe vaak, en hoe erg? Geef elke zorg twee cijfers
 
-Kans: 1 zelden, 2 soms, 3 vaak. Gevolg: 1 klein, 2 middel, 3 groot.
+Opdracht 1a: alleen Kans, Gevolg en Reden.<br>Kans: 1 zelden, 2 soms, 3 vaak. Gevolg: 1 klein, 2 middel, 3 groot.
 
 <Timer :minuten="4" />
 
@@ -65,7 +65,7 @@ Ik leg nog niet uit wat de cijfers betekenen of dat je ze vermenigvuldigt. Ze do
 clicks: 4
 ---
 
-# Zet de zes zorgen in het raster
+# Waar komt elke zorg terecht?
 
 <RisicoMatrix />
 
@@ -100,9 +100,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Scoren: kans, gevolg en risico uitrekenen
-- Rangschikken: zorgen op volgorde, met reden
-- Kiezen: wat je met een risico doet
+- Kans, gevolg en risico uitrekenen
+- Zorgen op volgorde zetten, met reden
+- Kiezen wat je met een risico doet
 
 </Stagger>
 
@@ -117,7 +117,7 @@ Doel 1 controleer ik op slide 10, doel 2 op slide 12 en 15, doel 3 op slide 14 e
 clicks: 2
 ---
 
-# Kans en gevolg krijgen elk een cijfer van 1 tot 3
+# Kans en gevolg krijgen elk 1, 2 of 3
 
 <Schaal />
 
@@ -160,15 +160,15 @@ De klas let op rij 3 en 4: hetzelfde getal. Een leerling verklaart waarom het to
 clicks: 1
 ---
 
-# Kans 2, gevolg 3: hoeveel is het risico?
+# Kans 1, gevolg 2: hoeveel is het risico?
 
-<Keuze :opties="['5', '6', '8', '9']" :goed="1" />
+<Keuze :opties="['1', '2', '3', '12']" :goed="1" />
 
 <!--
 CONTROLE 2 (0:19 tot 0:20). Doel 1. De bordjes gaan tegelijk omhoog.
-2 maal 3 is 6, hoog (B van de zwemclub, de laptop).
-Wie A kiest (5), telt op in plaats van vermenigvuldigen. Wie C kiest (8), maakt van 2 en 3 iets met 2 tot de macht 3: verwart machtsverheffen met maal. Wie D kiest (9), pakt het hoogste getal van de schaal en vermenigvuldigt het met zichzelf.
-CONTROLE 2b, doel 1, mondeling op het wisbordje: "Is het risico kans plus gevolg? Ja of nee." Goed: nee, kans maal gevolg. Wie ja zegt, telt op: ik laat kans 2 en gevolg 3 zien, dat is 6 en geen 5.
+Goed: B. 1 maal 2 is 2, laag.
+Wie A kiest (1), kijkt alleen naar de kans. Wie C kiest (3), telt op in plaats van vermenigvuldigen. Wie D kiest (12), zet de twee cijfers achter elkaar.
+CONTROLE 2b, doel 1, mondeling op het wisbordje: "Is het risico kans plus gevolg? Ja of nee." Goed: nee, kans maal gevolg. Wie ja zegt, telt op: ik laat kans 1 en gevolg 2 zien, dat is 2 en geen 3.
 Heeft minder dan 80% het goed, dan laat ik de matrix van slide 5 zien bij klik 3 en wijs ik het getal in het vakje aan.
 -->
 
@@ -176,7 +176,7 @@ Heeft minder dan 80% het goed, dan laat ik de matrix van slide 5 zien bij klik 3
 clicks: 5
 ---
 
-# Zo geef je een risico een score en een reden
+# Zorg E: welke score, en waarom?
 
 <Denkstappen geval="Zorg E: een nepbericht 'van de bond' vraagt de zes trainers om hun inloggegevens van de trainersapp." :stappen="[
   { vraag: 'Het risico in een zin', antwoord: 'Als iemand een trainer misleidt, dan kan hij roosters en telefoonnummers zien en wijzigen.' },
@@ -230,7 +230,7 @@ Nog niet in deze les: welke maatregelen precies (dat is N2).
 clicks: 1
 ---
 
-# Iemand wijzigt het wedstrijdschema (risico 2). Wat past?
+# De clubsite laadt soms een uur niet (risico 2). Wat doe je?
 
 <Keuze :opties="['Verkleinen met een dure beveiliging', 'Accepteren en in de gaten houden', 'Overdragen met een verzekering', 'Vermijden: de site opheffen']" :goed="1" />
 
@@ -258,21 +258,21 @@ Wij doen (1 min): zorg D, het wedstrijdschema (de klas zegt kans, gevolg en risi
 Jij doet (2 min, CONTROLE 5): deze slide. Goed: C, kans 2 gevolg 3 (risico 6, hoog). Het account blijft meestal ongebruikt, maar iemand die het kent kan de ledenlijst met kinderen openen.
 Wie A of B kiest, onderschat het gevolg: kinderen. Wie D kiest, ziet een grote kans maar niet het gevolg.
 Ik accepteer scores die één stap afwijken, als er een reden bij staat (kans 3 mag, met reden: het account staat al jaren aan).
-Ik ga alleen verder als controle 5 goed ging.
+Ik ga alleen verder als controle 5 goed ging. Zo niet, dan geef ik een nieuw geval: de sleutel van het clubhuis ligt onder de mat en binnen staat de kassa (kans 2, gevolg 2: 4, midden).
 -->
 
 ---
 
-# Werk nu zelf verder op het werkblad
+# Nu jij: werk verder op het werkblad
 
-- Havo: 3a, 3b, 4a (A tot en met C), 4b
-- Vwo: 3a, 3b, 5a, 5b
-- Eerste twee minuten: geen hulp
-- Vast? Eerst je buur, dan ik
+- Havo: maak 3a, 3b, 4a (A-C), 4b.
+- Vwo: maak 3a, 3b, 5a en 5b.
+- De eerste twee minuten werk je alleen.
+- Vast? Lees een hint, vraag je buur.
 
 <div class="les-bijschrift" style="font-size: 24px; color: var(--c-ink)">
 
-Lastig? Begin met 3a. Klaar? Opdracht 6.
+Lastig? Begin met 3a. Klaar? Maak 3c.<br>Thuis havo: 1b, 1c, 3c, 4a (D-F), 4c en 6. Thuis vwo: 1b, 1c, 3c, 4a, 4b, 5c, 5d en 6.
 
 </div>
 
@@ -280,25 +280,25 @@ Lastig? Begin met 3a. Klaar? Opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 5 goed ging.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst een hint onder aan het werkblad, dan de buur, dan ik), het werk (ik kijk mee; huiswerk doe je thuis) en klaar (opdracht 3c; opdracht 6 vraagt een computer).
 Wie bij controle 4 of 5 fout had, werkt eerst met mij aan opdracht 2b. Daarna loop ik rond en vraag ik "Hoe controleer je dat?".
 Opdracht 6 (Python) is huiswerk voor iedereen. Havo: 1 min opstarten, 5 min opdracht 3, 5 min opdracht 4a (zorg A tot en met C) en 4b. Vwo: 1 min opstarten, 4 min opdracht 3a en 3b, 6 min opdracht 5.
 -->
 
 ---
 
-# Wat neem je mee uit deze les?
+# Vul het exit-ticket in
 
 1. Kans 2, gevolg 3: welk risico, welke klasse?
-2. Zet A, B en C in de volgorde van aanpakken
+2. Zet X, Y en Z in de volgorde van aanpakken
 3. Waarom accepteer je soms een risico?
 4. Wat snap je nog niet helemaal?
 
-A: kans 1, gevolg 3. B: kans 3, gevolg 2. C: kans 2, gevolg 1.
+X: kans 1, gevolg 3. Y: kans 3, gevolg 2. Z: kans 2, gevolg 1.
 
 <!--
 EXIT-TICKET (0:45 tot 0:49). De klas schrijft de antwoorden op een briefje met naam en levert het in bij de deur.
-Antwoorden: 1. 6, hoog. (doel 1) 2. B (6), dan A (3), dan C (2): eerst B aanpakken (doel 2). 3. Als het risico laag is, of de maatregel meer kost dan de schade; je kiest het bewust, met een reden, en schrijft het op (doel 3).
+Antwoorden: 1. 6, hoog. (doel 1) 2. Y (6), dan X (3), dan Z (2): eerst Y aanpakken (doel 2). 3. Als het risico laag is, of de maatregel meer kost dan de schade; je kiest het bewust, met een reden, en schrijft het op (doel 3).
 Ik sorteer de briefjes na de les op vraag 2 en 3. Bij veel fouten bij vraag 2 begin ik N2.1 met één voorbeeld van een matrix.
 -->
 
@@ -308,7 +308,7 @@ layout: end
 
 # Hoe maak je een risico kleiner?
 
-Volgende les: geheimschrift met één sleutel
+Volgende les: versleutelen met één sleutel
 
 <!--
 AFSLUITING (0:49 tot 0:50). Vooruitblik op N2.1. Een van de risico's op de lijst van een club is dat iemand meeleest. Versleuteling is een maatregel daarvoor. De volgende les kijkt hoe goed je met één sleutel kunt versleutelen, en wanneer dat misgaat.
