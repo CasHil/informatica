@@ -2,7 +2,9 @@
 
 Naam: ............................................  Klas: ..............
 
-Vandaag leg je uit waarom jullie ontwerp van de vorige les (O3.2) werkt. Leg het dossier van die les naast je. Het ontwerp en de test zijn van jullie tweetal. De onderbouwing, de terugblik en het logboek schrijf je alleen.
+**Dit leer je.** Je legt uit waarom jullie ontwerp werkt, en wat je nog niet weet.
+
+Leg het dossier van de vorige les naast je. Het ontwerp en de test zijn van jullie tweetal. De onderbouwing, de terugblik en het logboek schrijf je alleen.
 
 ## Wat lever je in?
 
@@ -16,13 +18,13 @@ Vandaag leg je uit waarom jullie ontwerp van de vorige les (O3.2) werkt. Leg het
 
 | Wanneer | Wat | Wie tekent af |
 | --- | --- | --- |
-| Vorige les (O3.2) | Mijlpaal 1 en 2, zoveel mogelijk van 3 | docent, testers |
+| Vorige les | Mijlpaal 1 en 2, zoveel mogelijk van 3 | docent, testers |
 | Thuis, vóór deze les | Dossier afmaken: blad 1 tot en met 4, en versie 2 tekenen | jij |
 | Vandaag, 0:00 tot 0:15 | Instructie en uitleg van de beoordeling | |
 | Vandaag, 0:15 tot 0:44 | Onderbouwing, terugblik en logboek schrijven, check door je buur om 0:30. Docent tekent mijlpaal 3 en 4 af, met een vraag aan jullie allebei | jij schrijft, docent tekent af |
 | Vandaag, 0:44 | Inleveren, of een dag afspreken voor wat niet af is | docent |
 
-## 1 Onderbouw je ontwerpkeuzes
+## Opdracht 1: onderbouw je ontwerpkeuzes
 
 Vul per keuze de vier delen in. Haal de keuzes en de verwachtingen uit blad 1 van je dossier, en de uitslag uit blad 2 en 3. Havo vult onderbouwing 1 tot en met 3 in, vwo ook 4. Vwo schrijft bij "Wat het betekent" ook wat twee testers hier niet kunnen zeggen. Lees eerst het voorbeeld.
 
@@ -61,7 +63,7 @@ Vul per keuze de vier delen in. Haal de keuzes en de verwachtingen uit blad 1 va
 | **Verwachting en uitslag** | |
 | **Wat het betekent, en wat twee testers hier niet kunnen zeggen** | |
 
-## 2 Schrijf je terugblik
+## Opdracht 2: schrijf je terugblik
 
 Schrijf een alinea. Havo: twee dingen die twee testers niet kunnen zeggen en één ding dat je nu anders zou doen. Vwo: drie dingen die twee testers niet kunnen zeggen, één ding dat je anders zou doen, en een volgende test (welke taak, hoeveel testers, wat meet je) die het antwoord zou geven, met de reden.
 
@@ -73,7 +75,7 @@ Schrijf een alinea. Havo: twee dingen die twee testers niet kunnen zeggen en é�
 
 ..............................................................................................................................
 
-## 3 Check de onderbouwing van je buur (om 0:30, 4 minuten)
+## Opdracht 3: check de onderbouwing van je buur (om 0:30, 4 minuten)
 
 Ruil je werkblad met je buur. Zoek in de onderbouwing van je buur drie dingen: een model in eigen woorden, een getal en een uitslag. Schrijf twee tips op: één over wat al sterk is, één over wat nog mist.
 
@@ -81,7 +83,7 @@ Ruil je werkblad met je buur. Zoek in de onderbouwing van je buur drie dingen: e
 | --- | --- |
 | | |
 
-## 4 Vul je logboek in
+## Opdracht 4: vul je logboek in
 
 **Wat deed ik en wat deed mijn partner?** ..........................................................................
 
@@ -92,6 +94,16 @@ Ruil je werkblad met je buur. Zoek in de onderbouwing van je buur drie dingen: e
 ..............................................................................................................................
 
 **Een moment waarop de test iets liet zien wat ik niet verwachtte, en wat ik daarna deed:** ..........................................................................
+
+..............................................................................................................................
+
+## Opdracht 5: klopt het om de goede reden? (extra)
+
+Twee testers tikten meteen goed, precies zoals het model voorspelde.
+
+**a.** Bedenk een geval waarin dat niet door jouw ontwerpkeuze komt. ..........................................
+
+**b.** Beschrijf een test die dat uitzoekt: wat verander je, en wat tel je?
 
 ..............................................................................................................................
 
@@ -114,3 +126,15 @@ Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3 (0 n
 Punten per onderdeel = het getal tussen haakjes x niveau : 3. Het cijfer is 1 + 9 x (totaal aantal punten : 100), afgerond op één decimaal. Alles op niveau 2 geeft een 7,0. Alles op niveau 1 geeft een 4,0. De grens voor een 5,5 ligt bij 50 punten. Hoe zwaar dit cijfer meetelt, staat in het PTA van je school.
 
 **Eigen werk.** Het ontwerp, de notities, de verwachtingen en de zinnen zijn van jou en je partner. Gebruik je hulp, dan schrijf je in het logboek welke en waarvoor. Je docent kan een keuze aanwijzen en vragen waarom die er is; kun je die niet uitleggen, dan krijg je eerst een gesprek en nog geen cijfer voor dat onderdeel.
+
+## Hints
+
+Probeer het eerst zelf. Lees daarna één hint tegelijk.
+
+- **Opdracht 1, hint 1.** Pak blad 1 van je dossier. Welke keuze kun je het makkelijkst tekenen?
+- **Opdracht 1, hint 2.** Leg het model uit zonder de naam te gebruiken. Lukt dat?
+- **Opdracht 1, hint 3.** Zoek in blad 2 wat de testers deden op dit scherm. Schrijf dat eerst op.
+- **Opdracht 2, hint 1.** Denk aan wie je testers waren. Wie heb je niet getest?
+- **Opdracht 3, hint 1.** Dek de naam van het model af. Snap je de zin dan nog?
+- **Opdracht 4, hint 1.** Loop de vier mijlpalen langs. Wat deed jij bij elke mijlpaal?
+- **Opdracht 5, hint 1.** Draai in gedachten je keuze terug. Wat zou de tester dan doen?

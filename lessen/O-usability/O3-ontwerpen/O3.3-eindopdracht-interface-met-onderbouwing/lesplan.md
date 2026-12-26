@@ -145,7 +145,7 @@ Wat foute antwoorden betekenen:
 
 ## Zelfstandig werken
 
-**Slide 10 en 14, 23 minuten in twee blokken.** Begin pas na controle 1. Wie dan nog vastzit, schrijft de eerste onderbouwing samen met jou.
+**Slide 10 en 14, 23 minuten in twee blokken.** Begin pas na controle 1. Wie dan nog vastzit, schrijft de eerste onderbouwing samen met jou. Achteraan op het werkblad staan hints.
 
 Zeg bij slide 10:
 
@@ -182,7 +182,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 1 bij minder dan 80% go
 
 - **Havo:** drie onderbouwingen in vier delen, een terugblik met twee dingen die twee testers niet kunnen zeggen en één ding dat je anders zou doen.
 - **Vwo:** vier onderbouwingen, bij elke ook wat twee testers niet kunnen zeggen, en een terugblik met drie dingen en een volgende test (taak, aantal testers, wat je meet).
-- **Snel klaar:** test versie 2 met een nieuwe tester, of maak versie 2 klikbaar met `klikbaar.html` of `prototype.py` uit de map van O3.2.
+- **Snel klaar:** de extra opdracht 5 op het werkblad, test versie 2 met een nieuwe tester, of maak versie 2 klikbaar met `klikbaar.html` of `prototype.py` uit de map van O3.2.
 - **Meer steun:** wijs naar het voorbeeld Studieplek op het werkblad en geef de zinsbeginnen "Ik koos … omdat …", "Het model zegt dat …", "Ik verwachtte …, de test liet zien …", "Daarom verander ik …".
 
 ## Misconcepties
@@ -196,6 +196,7 @@ Noteer na de les per vraag het percentage goed. Is vraag 1 bij minder dan 80% go
 
 - De [dia's](slides.md).
 - Het [werkblad](werkblad.md), één per leerling, met het voorbeeld Studieplek en de beoordeling achterop.
+- Deel het werkblad uit bij slide 8. Eerder verklapt het voorbeeld de drie lagen.
 - De dossiers uit O3.2, wisbordjes en stiften, briefjes voor het exit-ticket.
 - Er zijn geen echte merken of personen gebruikt. De uitslagen dienen om het onderbouwen te oefenen, niet om Fitts, Hick of contrast te bewijzen.
 - Bronnen: de lessen O1.1 tot en met O1.4 voor de modellen, het examenprogramma voor de eindtermen (O1, O2, O3). Het beoordelingsmodel volgt D1.25 en is geen vaste norm.

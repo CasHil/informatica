@@ -7,9 +7,9 @@ info: Informatica havo/vwo, keuzethema O Usability, subdomein O3 Ontwerp.
 layout: cover
 ---
 
-# Laat zien waarom het werkt
+# Een interface met onderbouwing
 
-Eindopdracht: een interface met onderbouwing
+Waarom werkt jouw ontwerp?
 
 <!--
 Les O3.3, de laatste van thema O. Vorige les: O3.2 Practicum. Hierna: geen vaste volgende les in het thema (de vwo-lessen O2.4 en O1.5 zijn een aparte route).
@@ -72,9 +72,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Onderbouwen: keuze, model, uitslag, betekenis
-- Uitleggen: wat "klopt niet" je vertelt
-- Formuleren: wat twee testers niet bewijzen
+- Je keuze uitleggen met model en test
+- Zeggen wat een foute verwachting leert
+- Zeggen wat twee testers niet bewijzen
 
 </Stagger>
 
@@ -88,7 +88,7 @@ Doel 1 wordt gecontroleerd op slide 7 en 12, doel 2 op slide 11, doel 3 in je te
 clicks: 3
 ---
 
-# Zo onderbouw je één ontwerpkeuze
+# Eén keuze onderbouwen in vier delen
 
 <Onderbouwing :delen="[
   { kop: 'De keuze', tekst: 'Kies en Boek deze plek zijn breed, over het hele scherm.' },
@@ -127,7 +127,7 @@ Valt het tegen, dan ga ik terug naar slide 3 en laat ik C zien. Daarna lopen we 
 # Dit lever je in
 
 - Het dossier van vorige les, afgerond
-- Een onderbouwing van elke keuze
+- Onderbouwingen: havo drie, vwo vier
 - Een terugblik van een alinea
 - Je logboek, ingevuld
 
@@ -157,14 +157,14 @@ Nieuw geval om af te sluiten: "Je partner heeft de matrix gemaakt. Welk deel van
 # Schrijf de onderbouwing van twee keuzes
 
 - Opdracht 1: onderbouwing 1 en 2
-- De eerste twee minuten werk je zonder hulp
-- Vast? Eerst je buur, dan ik
-- Klaar? Volgende keuze. Ik kijk mee
+- Eerst twee minuten zonder hulp
+- Vast? Lees een hint, vraag je buur
+- Klaar? Begin aan de volgende keuze
 
 <Timer :minuten="13" />
 
 <!--
-SCHRIJVEN 1 (0:15 tot 0:28). Zelfstandig schrijven. Begin pas als controle 1 goed ging. Ik zeg de zes punten: wat (opdracht 1, onderbouwing 1 en 2; havo schrijft er in totaal drie, vwo vier), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik; de zinnen schrijf je zelf), het werk (ik teken af; aan het eind lever je dossier en werkblad in) en klaar (de volgende keuze en de rubric). Ik teken af (mijlpaal 3 en 4 van O3.2) en stel mijn korte vragen. Wie klaar is met twee keuzes, gaat door met de volgende.
+SCHRIJVEN 1 (0:15 tot 0:28). Zelfstandig schrijven. Begin pas als controle 1 goed ging. Ik zeg de zes punten: wat (opdracht 1, onderbouwing 1 en 2; havo schrijft er in totaal drie, vwo vier), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik; de zinnen schrijf je zelf), het werk (ik teken af; aan het eind lever je dossier en werkblad in) en klaar (de volgende keuze en de rubric). Achteraan op het werkblad staan hints. Ik teken af (mijlpaal 3 en 4 van O3.2) en stel mijn korte vragen. Wie klaar is met twee keuzes, gaat door met de volgende.
 De leerlingen controleren zelf (op het werkblad): staat het model in eigen woorden, heeft de verwachting een getal, staat er wat de test liet zien (ook als hij niet klopt), en staat er wat het betekent?
 Havo: elke keuze vier zinnen. Vwo: ook bij elke keuze wat twee testers niet kunnen zeggen.
 Ik loop eerst langs de leerlingen die mijlpaal 3 of 4 nog niet hebben. Wie bij controle 1 onder de 80% zat, schrijft eerst met mij de eerste onderbouwing. Ik vraag "Wat is je volgende stap?" en bij de uitslag "Hoe controleer je dat?".
@@ -190,7 +190,7 @@ clicks: 1
 
 # Een leerling noemt Fitts zonder uitleg of uitslag
 
-Welk niveau krijgt dit bij Onderbouwing?
+Welk niveau krijgt dit? Kijk achterop, onderdeel 5.
 
 <Keuze :opties="['Niveau 0', 'Niveau 1', 'Niveau 2', 'Niveau 3']" :goed="1" />
 
@@ -207,7 +207,7 @@ Daarna volgt de collegiale check.
 
 <Timer :minuten="4" />
 
-Zoek in het werk van je buur drie dingen: een model in eigen woorden, een getal, een uitslag.
+Zoek bij je buur: model in eigen woorden, getal, uitslag. Schrijf twee tips.
 
 <!--
 COLLEGIALE CHECK (0:30 tot 0:34). Tweetal wisselt de werkbladen. Elke lezer geeft twee tips: één over wat al sterk is, één over wat nog ontbreekt (model niet uitgelegd, geen getal, uitslag vergeten, wat het betekent ontbreekt). Dit geeft geen punten; de lezer tekent niets af.
@@ -216,11 +216,12 @@ Ik loop rond en kijk of ze het niveau van de rubric gebruiken. Een tip als "mooi
 
 ---
 
-# Twee testers bewijzen weinig
+# Wat kunnen twee testers niet bewijzen?
 
-- Geen percentage: schrijf "2 van 2"
-- Geen uitspraak over andere gebruikers
-- Volgende test: taak, testers, meting
+- Eerst onderbouwing 3 (vwo ook 4)
+- Dan de terugblik, opdracht 2
+- Schrijf "2 van 2", geen percentage
+- Als laatste je logboek
 
 <Timer :minuten="10" />
 
@@ -238,6 +239,7 @@ Ik zeg bij 0:42 dat de laatste twee minuten voor het logboek zijn.
 - Dossier en werkblad, met naam
 - Mijlpalen afgetekend of een dag afgesproken
 - Logboek ingevuld, hulp genoteerd
+- Niet af? Maak het thuis af
 
 <Timer :minuten="2" />
 
@@ -251,8 +253,8 @@ INLEVEREN (0:44 tot 0:46). De leerlingen leggen dossier en werkblad op een stape
 
 Uitslag bij vraag 1: 2 van 2 testers vonden Boek zonder te zoeken.
 
-1. Onderbouw: menu van drie links, Hick
-2. 1 van 2 tikte ernaast. Wat zegt dat?
+1. Drie links in het menu: onderbouw met Hick.
+2. Eén van twee testers tikte ernaast. En nu?
 3. Wat bewijzen twee testers niet? Welke test wel?
 4. Wat neem je mee uit thema O?
 

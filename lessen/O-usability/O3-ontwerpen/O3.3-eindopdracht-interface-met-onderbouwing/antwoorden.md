@@ -96,6 +96,8 @@ Beide leerlingen kregen dezelfde punten voor het ontwerp en de test. Het verschi
 
 **Terugblik.** (I) Wat een goede terugblik bevat (niveau 2): "Met twee testers kan ik niet zeggen hoe vaak dit voorkomt, en geen percentage geven. Beide testers zijn leerlingen uit mijn klas, dus ze kennen de mediatheek al. Ik zou volgende keer een tester kiezen die de app niet kent. Een volgende test (niveau 3): vijf testers, taak 'boek een plek voor morgen om tien uur', meten hoeveel van de vijf de eerste keer op Kies tikken, omdat mijn versie 2 daar iets aan veranderde."
 
+**Opdracht 5 (extra).** **a.** (I) Bijvoorbeeld: er stond maar één knop op het scherm, of de tester had de app al gezien. Dan tikt hij goed, ook als de knop klein is. **b.** (I) Een goed antwoord verandert alleen de keuze (dezelfde knop, maar klein) en houdt de rest gelijk. Het noemt wat je telt, zoals misklikken of seconden, en nieuwe testers.
+
 ## Eigen werk en AI-hulp
 
 Drie regels gelden voor iedereen:
