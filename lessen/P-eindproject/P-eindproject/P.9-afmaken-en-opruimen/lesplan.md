@@ -49,12 +49,12 @@ Dit is een projectles: 15 minuten instructie (6 minuten opening, dan drie stukke
 | 0:14 | Controle 3 | 13 | Wisbordvraag | Schrijft een letter op |
 | 0:15 | Bevriezen | 14 | Stand-up, tekent 9a af | Opdracht 1 en 2 |
 | 0:22 | Opruimen | 15 | Loopt rond, stelt regelvragen | Opdracht 3 |
-| 0:34 | README | 16 | Wisselt de groepen om 0:42, tekent 9b af | Opdracht 4 en 5 |
+| 0:34 | README | 16 | Wisselt de groepen om 0:40, tekent 9b af | Opdracht 4 en 5 |
 | 0:45 | Afsluiting | 17 en 18 | Exit-ticket, vooruitblik | Vult het briefje in |
 
 Het langste stuk uitleg achter elkaar is het voordoen op slide 9: 3 minuten, met een voorspelling halverwege.
 
-> **Loopt de les uit?** Sla controle 3 (slide 13) over en zeg de vier vragen zelf nog eens. Is dat niet genoeg, laat bij het opruimen dan alleen namen, constanten en oude bestanden doen; dubbele code naar een functie wordt huiswerk. Kort de README-test (0:42) en het exit-ticket nooit in, ook vraag 4 niet.
+> **Loopt de les uit?** Sla controle 3 (slide 13) over en zeg de vier vragen zelf nog eens. Is dat niet genoeg, laat bij het opruimen dan alleen namen, constanten en oude bestanden doen; dubbele code naar een functie wordt huiswerk. Kort de README-test (0:40) en het exit-ticket nooit in, ook vraag 4 niet.
 
 ## Voorkennis activeren
 
@@ -131,7 +131,7 @@ Doe tegelijk de steekproef op mijlpaal 8: open bij een paar groepen de eisenlijs
 **Mijlpaal 9b, het product af (slide 16).** Teken af als:
 
 1. alle tests slagen; laat er één uitvoeren die jij aanwijst;
-2. de map is opgeruimd: één programma, één testbestand, een README, eventueel een map `oud`;
+2. de map is opgeruimd: alle bestanden die het programma nodig heeft, één testbestand, een README, eventueel een map `oud`;
 3. een andere groep de README heeft getest, en de groep per punt een besluit heeft;
 4. elk lid een regelvraag heeft gehad (in P.8 of nu), met niveau 0 tot en met 3.
 
@@ -161,7 +161,7 @@ Tijdbewaking:
 - 0:22: "Opruimen. Eerst alle tests groen. Eén stap, dan alle tests."
 - 0:30: "Nog vier minuten opruimen. Wat niet lukt, is huiswerk."
 - 0:34: "README. Vier vragen, in deze volgorde."
-- 0:42: "Wissel. Een ander leest alleen de README. Makers zwijgen."
+- 0:40: "Wissel. Eén lid gaat naar de koppelgroep en leest alleen de README. Makers zwijgen."
 - 0:45: "Leg vast en deel."
 
 | Wat je ziet | Wat je vraagt |
@@ -185,7 +185,7 @@ Tijdbewaking:
 
 Na de les: vraag 1 goed … %, vraag 2 terugdraaien … % (test aanpassen of weghalen … %), vraag 3 alle vier … %. Is vraag 2 bij minder dan 80% goed, begin P.10 dan met een voorbeeld op het bord: een opruimstap maakt een test rood; wat is je eerste stap? Is vraag 3 bij minder dan 80% goed, lees aan het begin van P.10 een README voor en laat zeggen welke vraag ontbreekt.
 
-Sorteer de briefjes op vraag 4. Spreek een groep zonder testers vóór P.10 aan: testers regelen kost een of twee dagen (zie het lesplan van P.10).
+Sorteer de briefjes op vraag 4. Spreek een groep zonder testers vóór P.10 aan: testers regelen kost een of twee dagen.
 
 **Slide 18.** "Volgende les testen echte gebruikers jullie product. Zorg dat ze er zijn."
 

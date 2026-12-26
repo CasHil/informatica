@@ -15,7 +15,7 @@ Het werkt bij jou. Werkt het ook bij Dewi?
 VOORAF. Les P.9. Vorige les: bouwronde 3 (P.8). Volgende les: testen met echte gebruikers (P.10).
 Klaarleggen: werkblad P.9 (één per leerling), het plan en bouwlogboek van elke groep uit P.8, wisbordjes en stiften, briefjes voor het exit-ticket, mijn lijst voor de regelvragen.
 Elke groep heeft een computer met het product. Het voorbeeld is de voorraadhulp voor Dewi uit P.7 en P.8.
-Vooraf maak ik de koppeling van de groepen voor de README-test (om 0:42), net als bij de demo's in P.7.
+Vooraf maak ik de koppeling van de groepen voor de README-test (om 0:40), dezelfde paren als in P.7.
 -->
 
 ---
@@ -268,7 +268,7 @@ Voor Dewi van de kantine. Toont wat je moet bestellen.
 Typ in de map: python voorraadhulp.py
 
 ## Een levering invoeren
-Kies 2, typ de naam (kleine letters) en het aantal.
+Kies 2, typ de naam en het aantal.
 
 ## Wat het nog niet kan
 Zoeken in de lijst. Blader dan met kiezen 1.
@@ -334,7 +334,7 @@ Opdracht 3. Vwo ook 3c.
 ZELFSTANDIG WERKEN (0:22 tot 0:34). Werkblad opdracht 3. De computers staan aan.
 Eerst: staan de tests op groen? Zo niet, eerst de fout of de test herstellen; anders loopt de rest van de les niet.
 Dan opruimen met de vijf vragen van D1.20 op het werkblad: één stap, dan alle tests. Vwo ook: dubbele code naar een functie (D2.5), met tests vooraf.
-Bestanden: één programma, één bestand voor de tests, een map "oud" als je iets wilt bewaren. De rest weg of in oud.
+Bestanden: alle bestanden die het programma nodig heeft, één testbestand, een README, eventueel een map "oud". Na het verplaatsen starten ze het programma nog een keer.
 Ik loop rond en vraag: "Wat was je laatste stap, en wat zeiden de tests?"
 Wie nog geen regelvraag kreeg (P.8 of P.9), krijgt er een over een regel uit de eigen code.
 Om 0:30 zeg ik: "Nog vier minuten opruimen. Wat niet lukt, is huiswerk."
@@ -355,8 +355,8 @@ Opdracht 4 en 5. Thuis: verwerken en afmaken.
 
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Werkblad opdracht 4 en 5.
-Tot 0:42 schrijven de groepen. Om 0:42: de groepen wisselen. Een lid van een andere groep leest alleen de README en probeert het product te starten en de hoofdtaak te doen. De makers zwijgen en schrijven op wat niet lukt, zoals in P.7. Het product dat getest wordt, is de gedeelde versie (zoals in P.4 afgesproken), niet het bestand op de laptop van de maker: werkt het ook daar?
-Om 0:45 moet elke groep een lijst hebben met wat niet lukte, en een besluit: herstellen (in de README of in het product, als het een blokkerende fout is) of een bekend gebrek.
+Tot 0:40 schrijven de groepen. Om 0:40 gaat één lid van elke groep naar de koppelgroep (dezelfde paren als in P.7) en leest daar alleen de README. Die probeert het product te starten en de hoofdtaak te doen. De rest blijft, zwijgt en schrijft op wat niet lukt. Het product dat getest wordt, is de gedeelde versie (zoals in P.4 afgesproken), niet het bestand op de laptop van de maker: werkt het ook daar?
+Om 0:45 moet elke groep een lijst hebben met wat niet lukte, en een besluit: herstellen (in de README of in het product, als het een blokkerende fout is) of een bekend gebrek. Wat je om 0:45 nog niet zag, bekijk je na de les in de gedeelde versie.
 Ik teken af (mijlpaal 9b): zie het lesplan.
 -->
 
@@ -374,7 +374,7 @@ EXIT-TICKET (0:45 tot 0:49). Na de les noteer ik per vraag het percentage goed e
 1) Wel: fouten herstellen (zeker de blokkerende), opruimen, README. Niet: nieuwe functies. Een idee gaat op de lijst voor later. Doel 1.
 2) De laatste stap terugdraaien: de test heeft gelijk, het gedrag mocht niet veranderen. Doel 2.
 3) Wat is het en voor wie, hoe start je het, hoe doe je de hoofdtaak, wat kan het niet. Doel 3.
-4) Namen en een moment: de echte gebruiker, of een klasgenoot. Testers regelen kost één of twee dagen (zie P.10).
+4) Namen en een moment: de echte gebruiker, of een klasgenoot. Testers regelen kost één of twee dagen.
 Huiswerk: opruimen en de README afmaken. Voor havo ongeveer twintig minuten, voor vwo ongeveer dertig minuten: ook dubbele code in functies en een stuk voor ontwikkelaars in de README.
 -->
 

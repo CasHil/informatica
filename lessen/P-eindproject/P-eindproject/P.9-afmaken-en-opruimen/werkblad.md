@@ -52,8 +52,8 @@ Steek je hand op: je docent tekent de bevroren lijst af (mijlpaal 9a).
 > **Opruimen** verandert de code, niet wat het programma doet. Doe één stap en voer dan alle tests uit. Faalt er een test? Maak de laatste stap ongedaan. Bij elke stap helpen de vijf vragen over leesbare code:
 >
 > 1. Zegt elke naam wat het is, zonder dat je de rest leest?
-> 2. Staat elk getal met een betekenis bovenaan als constante?
-> 3. Staat boven elke functie één zin die zegt wat hij doet?
+> 2. Staat elk getal met een betekenis bovenaan als constante (een naam in hoofdletters, zoals `MINIMUM = 5`)?
+> 3. Staat boven elke functie één zin die zegt wat hij doet (een regel met `#` boven de functie)?
 > 4. Is de volgorde `import`, constanten, functies, hoofdprogramma, met witregels?
 > 5. Geeft het programma nog dezelfde uitvoer?
 
@@ -73,7 +73,7 @@ Steek je hand op: je docent tekent de bevroren lijst af (mijlpaal 9a).
 
 ............................................................................................................
 
-**d.** Ruim de map op. Aan het eind staan er één programma, één bestand met tests en de README. Oude bestanden die je wilt bewaren, gaan in een map `oud`.
+**d.** Ruim de map op. Aan het eind staan er: alle bestanden die je programma nodig heeft (`hoofd.py` en elk bestand dat wordt geïmporteerd), het bestand met tests en de README. Oude bestanden die je wilt bewaren, gaan in een map `oud`. Heb je bestanden verplaatst? Start het programma dan nog een keer.
 
 Mijn map bevat: ............................................................................................................
 
@@ -139,4 +139,4 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 3, hint 2.** Eerste kleine stap: geef één variabele een duidelijke naam. Voer dan alle tests uit.
 - **Opdracht 4, hint 1.** Schrijf eerst de vier vragen als kopjes. Vul ze daarna in.
 - **Opdracht 7, hint 1.** Kijk naar een vergelijking in je code. Welke waarde komt in geen enkele test voor?
-- **Opdracht 7, hint 2.** Verander `<` in `<=`. Blijven de tests groen? Dan test niemand de grens.
+- **Opdracht 7, hint 2.** Verander in die vergelijking alleen het teken. Voer daarna alle tests uit. Wat zie je?

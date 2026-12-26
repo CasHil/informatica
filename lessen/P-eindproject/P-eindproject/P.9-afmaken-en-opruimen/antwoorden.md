@@ -57,7 +57,7 @@ Voor Dewi van de kantine. Toont wat je moet bestellen.
 Typ in de map: python voorraadhulp.py
 
 ## Een levering invoeren
-Kies 2, typ de naam (kleine letters) en het aantal.
+Kies 2, typ de naam en het aantal.
 
 ## Wat het nog niet kan
 Zoeken in de lijst. Blader dan met kiezen 1.
@@ -101,7 +101,7 @@ Steekproef op mijlpaal 8: de eisenlijst en de functiekaarten kloppen met wat geb
 ## Mijlpaal 9b: het product af
 
 1. Alle tests slagen; laat er één uitvoeren die jij aanwijst.
-2. De map bevat één programma, één bestand met tests, de README en eventueel `oud`.
+2. De map bevat alle bestanden die het programma nodig heeft, één testbestand, een README, eventueel een map `oud`.
 3. De groep heeft het lijstje van de testende groep, met een besluit per punt.
 4. Een regelvraag over de code van elk lid. Niveau 0: weet het niet. Niveau 1: leest de regel voor. Niveau 2: legt uit wat de regel doet en waarom hij daar staat. Niveau 3: zegt ook wat er gebeurt als je hem weglaat of verandert, of waarom hij bij het opruimen veranderde.
 
