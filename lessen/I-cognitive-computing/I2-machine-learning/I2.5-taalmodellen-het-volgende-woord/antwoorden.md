@@ -89,6 +89,14 @@ Samen: 2/4 × 1/2 × 1/3 × 1/14 × 1 = 1/168, ongeveer 0,6 procent.
 
 Rekenen "klopt half" goed bij de eerste stelling als de leerling de zoekfunctie noemt.
 
+## Opdracht 7 (extra)
+
+**a.** (T2) Bijvoorbeeld "de kat zit op de kat zit op de mat ."
+
+**b.** (I) Oneindig veel. Na "op de" mag het model weer "kat" kiezen en hetzelfde rondje maken. Elk extra rondje geeft een nieuwe, langere zin die op een punt kan eindigen.
+
+**c.** (I) Elk rondje vermenigvuldigt de kans met 4/14 × 2/4 × 1 × 1 = 1/7. De zin kan dus altijd, maar wordt steeds onwaarschijnlijker.
+
 ## Wisbordvragen en exit-ticket
 
 - Voorkennis: D (het model is overfit).

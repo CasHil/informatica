@@ -9,8 +9,10 @@
  *
  *   <TokensTemperatuur />        zet `clicks: 3` op de slide
  */
-import { computed, ref } from 'vue'
+import { computed, ref, useId } from 'vue'
 import { useSlideContext } from '@slidev/client'
+
+const schuifId = `tk-t-${useId()}`
 
 const { $clicks } = useSlideContext()
 const STAPPEN = 3
@@ -99,8 +101,8 @@ const tekst = computed(() => {
     </div>
     <div v-if="stap === 3" class="tk-kansen">
       <div class="tk-schuif">
-        <label for="tk-t">Temperatuur: <strong>{{ nl1(temperatuur) }}</strong></label>
-        <input id="tk-t" v-model.number="temperatuur" type="range" min="0.1" max="2" step="0.1" @pointerdown.stop @click.stop>
+        <label :for="schuifId">Temperatuur: <strong>{{ nl1(temperatuur) }}</strong></label>
+        <input :id="schuifId" v-model.number="temperatuur" type="range" min="0.1" max="2" step="0.1" @pointerdown.stop @click.stop>
         <div class="tk-schaal"><span>zeker van zijn zaak</span><span>gewaagd</span></div>
       </div>
       <div class="tk-lijst">
