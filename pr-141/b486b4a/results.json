@@ -1,0 +1,1585 @@
+{
+  "version": 3,
+  "sha": "b486b4af988b0828977a1b98d7770a47107663bf",
+  "baseSha": "e903e43204b8d65308614980cba836899c0c0e31",
+  "preview": "https://pr-141.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of G1.5 opens with what the student learns",
+      "path": "/les/G1.5/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je vindt snel een goede oplossing, ook als alles proberen te lang duurt.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je vindt snel een goede oplossing, ook als alles proberen te lang duurt.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Goed genoeg"
+        },
+        {
+          "kind": "removed",
+          "text": "Heuristieken: snel een goede oplossing"
+        },
+        {
+          "kind": "added",
+          "text": "Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "added",
+          "text": "Alles proberen duurt jaren. Wat doe je dan?"
+        }
+      ],
+      "path": "/dia/G1.5/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Goed genoeg"
+        },
+        {
+          "kind": "removed",
+          "text": "Heuristieken: snel een goede oplossing"
+        },
+        {
+          "kind": "added",
+          "text": "Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "added",
+          "text": "Alles proberen duurt jaren. Wat doe je dan?"
+        }
+      ],
+      "path": "/dia/G1.5/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Goed genoeg"
+        },
+        {
+          "kind": "removed",
+          "text": "Heuristieken: snel een goede oplossing"
+        },
+        {
+          "kind": "added",
+          "text": "Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "added",
+          "text": "Alles proberen duurt jaren. Wat doe je dan?"
+        }
+      ],
+      "path": "/dia/G1.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Goed genoeg"
+        },
+        {
+          "kind": "removed",
+          "text": "Heuristieken: snel een goede oplossing"
+        },
+        {
+          "kind": "added",
+          "text": "Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "added",
+          "text": "Alles proberen duurt jaren. Wat doe je dan?"
+        }
+      ],
+      "path": "/dia/G1.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat is rekenen?"
+        },
+        {
+          "kind": "removed",
+          "text": "De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "De Turingmachine: wat is rekenen?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe weinig heeft een computer nodig?"
+        }
+      ],
+      "path": "/dia/G2.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat is rekenen?"
+        },
+        {
+          "kind": "removed",
+          "text": "De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "De Turingmachine: wat is rekenen?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe weinig heeft een computer nodig?"
+        }
+      ],
+      "path": "/dia/G2.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat is rekenen?"
+        },
+        {
+          "kind": "removed",
+          "text": "De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "De Turingmachine: wat is rekenen?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe weinig heeft een computer nodig?"
+        }
+      ],
+      "path": "/dia/G2.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Wat is rekenen?"
+        },
+        {
+          "kind": "removed",
+          "text": "De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "De Turingmachine: wat is rekenen?"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe weinig heeft een computer nodig?"
+        }
+      ],
+      "path": "/dia/G2.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat is rekenen? De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "De Turingmachine: wat is rekenen?"
+        }
+      ],
+      "path": "/domein/g/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wat is rekenen? De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "De Turingmachine: wat is rekenen?"
+        }
+      ],
+      "path": "/domein/g/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G1.5 Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
+        }
+      ],
+      "path": "/les/G1.4/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G1.5 Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
+        }
+      ],
+      "path": "/les/G1.4/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G1.5 Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
+        }
+      ],
+      "path": "/les/G1.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G1.5 Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
+        }
+      ],
+      "path": "/les/G1.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G1.5 Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
+        }
+      ],
+      "path": "/les/G1.4/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G1.5 Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
+        }
+      ],
+      "path": "/les/G1.4/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G1.5 Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden G1.5: Goed genoeg"
+        },
+        {
+          "kind": "added",
+          "text": "Achter elke opdracht staat het niveau (RTTI): R reproductie, T1 toepassen zoals geoefend, T2 toepassen in een nieuwe situatie, I inzicht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden G1.5: Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Klaar? (slide 17)"
+        },
+        {
+          "kind": "added",
+          "text": "(I) Bijvoorbeeld: maximaal 10 kg, A weegt 1 kg en is 3 punten, B weegt 10 kg en is 20 punten. De regel punten per kilo pakt A, daarna past B niet meer. Dat is 3 van de 20 punten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e. (extra) Er zijn meer oplossingen. Bijvoorbeeld \"E\": [4, 4]. De beste ronde is dan 22,0. De gulzige rondes zijn dan 25,7 tot 30,1: ook de kortste, vanaf H, is ongeveer 17% te lang. Controleer een andere oplossing door het programma te draaien: elke beginstad moet langer zijn dan de beste."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Naar D, op 1,0 (doel 1). Wie B of F kiest, kijkt niet naar de kleinste afstand."
+        },
+        {
+          "kind": "removed",
+          "text": "24 ÷ 30 = 0,80: 80% van het beste (doel 2). Veelgemaakte antwoorden: 6, 20% of 25% (rekent met het verschil) en 125% (deelt andersom)."
+        },
+        {
+          "kind": "added",
+          "text": "Naar I, op 3,2 (doel 1). Wie D kiest, vergeet dat D al bezocht is. Wie F of B kiest, kijkt niet naar de kleinste afstand."
+        },
+        {
+          "kind": "added",
+          "text": "34 ÷ 40 = 0,85: 85% van het beste (doel 2). Veelgemaakte antwoorden: 6 of 15% (rekent met het verschil) en 118% (deelt andersom)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G2.1 Wat is rekenen? De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "G2.1 De Turingmachine: wat is rekenen?"
+        }
+      ],
+      "path": "/les/G1.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G1.5 Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden G1.5: Goed genoeg"
+        },
+        {
+          "kind": "added",
+          "text": "Achter elke opdracht staat het niveau (RTTI): R reproductie, T1 toepassen zoals geoefend, T2 toepassen in een nieuwe situatie, I inzicht."
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden G1.5: Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Klaar? (slide 17)"
+        },
+        {
+          "kind": "added",
+          "text": "(I) Bijvoorbeeld: maximaal 10 kg, A weegt 1 kg en is 3 punten, B weegt 10 kg en is 20 punten. De regel punten per kilo pakt A, daarna past B niet meer. Dat is 3 van de 20 punten."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "e. (extra) Er zijn meer oplossingen. Bijvoorbeeld \"E\": [4, 4]. De beste ronde is dan 22,0. De gulzige rondes zijn dan 25,7 tot 30,1: ook de kortste, vanaf H, is ongeveer 17% te lang. Controleer een andere oplossing door het programma te draaien: elke beginstad moet langer zijn dan de beste."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Naar D, op 1,0 (doel 1). Wie B of F kiest, kijkt niet naar de kleinste afstand."
+        },
+        {
+          "kind": "removed",
+          "text": "24 ÷ 30 = 0,80: 80% van het beste (doel 2). Veelgemaakte antwoorden: 6, 20% of 25% (rekent met het verschil) en 125% (deelt andersom)."
+        },
+        {
+          "kind": "added",
+          "text": "Naar I, op 3,2 (doel 1). Wie D kiest, vergeet dat D al bezocht is. Wie F of B kiest, kijkt niet naar de kleinste afstand."
+        },
+        {
+          "kind": "added",
+          "text": "34 ÷ 40 = 0,85: 85% van het beste (doel 2). Veelgemaakte antwoorden: 6 of 15% (rekent met het verschil) en 118% (deelt andersom)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G2.1 Wat is rekenen? De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "G2.1 De Turingmachine: wat is rekenen?"
+        }
+      ],
+      "path": "/les/G1.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        },
+        {
+          "before": "page-19-spot-8-before.png",
+          "after": "page-19-spot-8-after.png"
+        },
+        {
+          "before": "page-19-spot-9-before.png",
+          "after": "page-19-spot-9-after.png"
+        },
+        {
+          "before": "page-19-spot-10-before.png",
+          "after": "page-19-spot-10-after.png"
+        },
+        {
+          "before": "page-19-spot-11-before.png",
+          "after": "page-19-spot-11-after.png"
+        },
+        {
+          "before": "page-19-spot-12-before.png",
+          "after": "page-19-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 7,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G1.5 Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G1.4 Meer moeilijke problemen: rugzak, roosters, kleuren"
+        },
+        {
+          "kind": "added",
+          "text": "G1.4 Rugzak, rooster en kleuren: meer moeilijke problemen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G1.6 P en NP (alleen vwo); anders G2.1 Wat is rekenen? De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "G1.6 P en NP: makkelijk te controleren, moeilijk te vinden (alleen vwo); anders G2.1 De Turingmachine: wat is rekenen?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad met de kaart en de afstandstabel (één per leerling)."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad met de kaart en de afstandstabel (één per leerling). Print opdracht 1 met de kaart en de tabel apart en deel dat uit bij slide 3. Deel opdracht 2 tot en met 7 pas uit bij slide 14: daar staan de regel en de sommen op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dat bezorgdiensten en roosters heuristieken gebruiken, noem je alleen mondeling en als \"bijvoorbeeld\". Nakijken: hiervoor is geen bron opgezocht."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Wisbordvraag: 50 voorwerpen alles proberen"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Wisbordvraag: 45 voorwerpen alles proberen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 23 min Bij 40 voorwerpen kost alles proberen 18 minuten. Hoe lang bij 50? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "removed",
+          "text": "Goed: C (ongeveer 13 dagen). Tien erbij is 2¹⁰ = 1024 keer zoveel: 18 minuten × 1000."
+        },
+        {
+          "kind": "removed",
+          "text": "A: de leerling rekent lineair (tien erbij, tien keer zoveel)."
+        },
+        {
+          "kind": "removed",
+          "text": "B: de leerling schat 100 keer zoveel."
+        },
+        {
+          "kind": "removed",
+          "text": "D: de leerling noemt het getal voor 60 voorwerpen."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 23 min Bij 40 voorwerpen kost alles proberen 18 minuten. Hoe lang bij 45? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Goed: C (ongeveer 10 uur). Vijf erbij is 2⁵ = 32 keer zoveel: 18 minuten × 32."
+        },
+        {
+          "kind": "added",
+          "text": "A: de leerling rekent lineair (45 is iets meer dan 40)."
+        },
+        {
+          "kind": "added",
+          "text": "B: de leerling rekent vijf keer 18 minuten."
+        },
+        {
+          "kind": "added",
+          "text": "D: de leerling rekent met tien voorwerpen erbij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik sta in A. C ligt op 1,0, dat is het dichtst. Ik ga naar C.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Vanuit C: B is 4,0, D is 4,1. Net B. A telt niet mee: daar was ik al.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Vanuit B: F op 2,2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Vanuit F is B dichterbij, maar daar was ik al. I is 3,0, dus I.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Vanuit I: H op 3,2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Vanuit H: D op 1,0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"In D zijn alleen G (7,3) en E (7,6) nog over. Een lange stap, maar de regel zegt: de kleinste.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"G naar E: 1,0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 \"Alles bezocht. Terug naar A: 5,7. Totaal 28,3.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Dit is de gulzige route, 28,3. Welke lijnen kruisen?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"C–B en D–G kruisen. Wie kruist, loopt een omweg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik haal die twee weg en keer het stuk ertussen om. Nu 24,3.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Nog een kruising: C–D en E–A.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ruilen. Nu 22,7.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"C–E en G–B kruisen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Ruilen. 21,8, en er kruist niets meer. Ik stop.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 11 28,3 tegenover 21,8: hoeveel procent langer? D (30%) 2 De som op het bord: verschil gedeeld door de beste"
+        },
+        {
+          "kind": "added",
+          "text": "4 11 26,2 tegenover 21,8: hoeveel procent langer? D (20%) 2 De som op het bord: verschil gedeeld door de beste"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A: geeft het verschil en deelt niet. B: deelt andersom. C: geeft hoeveel procent van de beste (130%), niet hoeveel langer."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, A: geeft het verschil en deelt niet. B: deelt andersom. C: geeft hoeveel procent van de beste (120%), niet hoeveel langer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7b. Opdracht 7 is huiswerk (computer nodig, ongeveer 15 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4b, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, bedenkt de rugzak van de slide. Huiswerk is samen ongeveer 25 minuten; opdracht 7 vraagt een computer. Geen computer thuis? Dan maakt die leerling 7a tot en met 7c in een tussenuur op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Van het beste of langer dan het beste a in de les, b huiswerk in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "5 Kruisingen weghalen a tot en met d in de les, e en f huiswerk in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "6 Wanneer gulzig misgaat; n × n tegenover alles proberen niet a tot en met d in de les, e huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "7 Python: de gulzige regel vanaf elke stad huiswerk huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "4 Van het beste of langer dan het beste a in de les, b huiswerk b in de les"
+        },
+        {
+          "kind": "added",
+          "text": "5 Kruisingen weghalen a tot en met d in de les, e en f huiswerk a tot en met d in de les, e en f huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "6 Wanneer gulzig misgaat; n × n tegenover alles proberen niet a tot en met c in de les, d en e huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "7 Python: de gulzige regel vanaf elke stad; e is (extra) huiswerk huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Je staat in H. Nog niet bezocht: B 4,5, D 1,0, F 3,6. Waar gaat de gulzige regel heen? (doel 1, antwoord D)"
+        },
+        {
+          "kind": "removed",
+          "text": "Gulzig geeft 24, het beste is 30. Hoeveel procent van het beste? (doel 2, antwoord 80%)"
+        },
+        {
+          "kind": "added",
+          "text": "Je staat in H. Je bent al in D geweest. Afstanden: D 1,0, I 3,2, F 3,6, B 4,5. Waar ga je heen? (doel 1, antwoord I; wie D zegt, vergeet \"nog niet bezocht\")"
+        },
+        {
+          "kind": "added",
+          "text": "Gulzig geeft 34, het beste is 40. Hoeveel procent van het beste? (doel 2, antwoord 85%)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1 goed … %. Vraag 2: 80% … %, 6, 20% of 25% … %, anders … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één extra percentagesom. Wie met het verschil rekent, maakt opdracht 4a opnieuw."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1 goed … %. Vraag 2: 85% … %, 6 of 15% … %, anders … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één extra percentagesom. Wie met het verschil rekent, maakt opdracht 4a opnieuw."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 7b, de gulzige regel vanaf elke stad."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: bedenk een rugzak waarbij punten per kilo minder dan de helft van het beste haalt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G2.1 Wat is rekenen? De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "G2.1 De Turingmachine: wat is rekenen?"
+        }
+      ],
+      "path": "/les/G1.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        },
+        {
+          "before": "page-20-spot-11-before.png",
+          "after": "page-20-spot-11-after.png"
+        },
+        {
+          "before": "page-20-spot-12-before.png",
+          "after": "page-20-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 15,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "G1.5 Goed genoeg: heuristieken"
+        },
+        {
+          "kind": "added",
+          "text": "G1.5 Heuristieken: snel een oplossing die goed genoeg is"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G1.4 Meer moeilijke problemen: rugzak, roosters, kleuren"
+        },
+        {
+          "kind": "added",
+          "text": "G1.4 Rugzak, rooster en kleuren: meer moeilijke problemen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G1.6 P en NP (alleen vwo); anders G2.1 Wat is rekenen? De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "G1.6 P en NP: makkelijk te controleren, moeilijk te vinden (alleen vwo); anders G2.1 De Turingmachine: wat is rekenen?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad met de kaart en de afstandstabel (één per leerling)."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad met de kaart en de afstandstabel (één per leerling). Print opdracht 1 met de kaart en de tabel apart en deel dat uit bij slide 3. Deel opdracht 2 tot en met 7 pas uit bij slide 14: daar staan de regel en de sommen op."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Dat bezorgdiensten en roosters heuristieken gebruiken, noem je alleen mondeling en als \"bijvoorbeeld\". Nakijken: hiervoor is geen bron opgezocht."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Docent Wisbordvraag: 50 voorwerpen alles proberen"
+        },
+        {
+          "kind": "added",
+          "text": "Docent Wisbordvraag: 45 voorwerpen alles proberen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 23 min Bij 40 voorwerpen kost alles proberen 18 minuten. Hoe lang bij 50? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "removed",
+          "text": "Goed: C (ongeveer 13 dagen). Tien erbij is 2¹⁰ = 1024 keer zoveel: 18 minuten × 1000."
+        },
+        {
+          "kind": "removed",
+          "text": "A: de leerling rekent lineair (tien erbij, tien keer zoveel)."
+        },
+        {
+          "kind": "removed",
+          "text": "B: de leerling schat 100 keer zoveel."
+        },
+        {
+          "kind": "removed",
+          "text": "D: de leerling noemt het getal voor 60 voorwerpen."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 23 min Bij 40 voorwerpen kost alles proberen 18 minuten. Hoe lang bij 45? Iedereen houdt het wisbordje tegelijk omhoog."
+        },
+        {
+          "kind": "added",
+          "text": "Goed: C (ongeveer 10 uur). Vijf erbij is 2⁵ = 32 keer zoveel: 18 minuten × 32."
+        },
+        {
+          "kind": "added",
+          "text": "A: de leerling rekent lineair (45 is iets meer dan 40)."
+        },
+        {
+          "kind": "added",
+          "text": "B: de leerling rekent vijf keer 18 minuten."
+        },
+        {
+          "kind": "added",
+          "text": "D: de leerling rekent met tien voorwerpen erbij."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik sta in A. C ligt op 1,0, dat is het dichtst. Ik ga naar C.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Vanuit C: B is 4,0, D is 4,1. Net B. A telt niet mee: daar was ik al.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Vanuit B: F op 2,2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Vanuit F is B dichterbij, maar daar was ik al. I is 3,0, dus I.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Vanuit I: H op 3,2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Vanuit H: D op 1,0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 \"In D zijn alleen G (7,3) en E (7,6) nog over. Een lange stap, maar de regel zegt: de kleinste.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 \"G naar E: 1,0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 \"Alles bezocht. Terug naar A: 5,7. Totaal 28,3.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Dit is de gulzige route, 28,3. Welke lijnen kruisen?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"C–B en D–G kruisen. Wie kruist, loopt een omweg.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Ik haal die twee weg en keer het stuk ertussen om. Nu 24,3.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Nog een kruising: C–D en E–A.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Ruilen. Nu 22,7.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"C–E en G–B kruisen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Ruilen. 21,8, en er kruist niets meer. Ik stop.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 11 28,3 tegenover 21,8: hoeveel procent langer? D (30%) 2 De som op het bord: verschil gedeeld door de beste"
+        },
+        {
+          "kind": "added",
+          "text": "4 11 26,2 tegenover 21,8: hoeveel procent langer? D (20%) 2 De som op het bord: verschil gedeeld door de beste"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 4, A: geeft het verschil en deelt niet. B: deelt andersom. C: geeft hoeveel procent van de beste (130%), niet hoeveel langer."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 4, A: geeft het verschil en deelt niet. B: deelt andersom. C: geeft hoeveel procent van de beste (120%), niet hoeveel langer."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, maakt opdracht 7b. Opdracht 7 is huiswerk (computer nodig, ongeveer 15 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide zegt het al: havo maakt opdracht 3, 4 en 5, vwo opdracht 4b, 5 en 6. De eerste twee minuten werkt iedereen alleen. Wie klaar is, bedenkt de rugzak van de slide. Huiswerk is samen ongeveer 25 minuten; opdracht 7 vraagt een computer. Geen computer thuis? Dan maakt die leerling 7a tot en met 7c in een tussenuur op school."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "4 Van het beste of langer dan het beste a in de les, b huiswerk in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "5 Kruisingen weghalen a tot en met d in de les, e en f huiswerk in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "6 Wanneer gulzig misgaat; n × n tegenover alles proberen niet a tot en met d in de les, e huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "7 Python: de gulzige regel vanaf elke stad huiswerk huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "4 Van het beste of langer dan het beste a in de les, b huiswerk b in de les"
+        },
+        {
+          "kind": "added",
+          "text": "5 Kruisingen weghalen a tot en met d in de les, e en f huiswerk a tot en met d in de les, e en f huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "6 Wanneer gulzig misgaat; n × n tegenover alles proberen niet a tot en met c in de les, d en e huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "7 Python: de gulzige regel vanaf elke stad; e is (extra) huiswerk huiswerk"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Je staat in H. Nog niet bezocht: B 4,5, D 1,0, F 3,6. Waar gaat de gulzige regel heen? (doel 1, antwoord D)"
+        },
+        {
+          "kind": "removed",
+          "text": "Gulzig geeft 24, het beste is 30. Hoeveel procent van het beste? (doel 2, antwoord 80%)"
+        },
+        {
+          "kind": "added",
+          "text": "Je staat in H. Je bent al in D geweest. Afstanden: D 1,0, I 3,2, F 3,6, B 4,5. Waar ga je heen? (doel 1, antwoord I; wie D zegt, vergeet \"nog niet bezocht\")"
+        },
+        {
+          "kind": "added",
+          "text": "Gulzig geeft 34, het beste is 40. Hoeveel procent van het beste? (doel 2, antwoord 85%)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Na de les: vraag 1 goed … %. Vraag 2: 80% … %, 6, 20% of 25% … %, anders … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één extra percentagesom. Wie met het verschil rekent, maakt opdracht 4a opnieuw."
+        },
+        {
+          "kind": "added",
+          "text": "Na de les: vraag 1 goed … %. Vraag 2: 85% … %, 6 of 15% … %, anders … %. Vraag 3 goed … %. Heeft minder dan 80% vraag 2 goed, begin de volgende les dan met één extra percentagesom. Wie met het verschil rekent, maakt opdracht 4a opnieuw."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Sneller klaar: opdracht 7b, de gulzige regel vanaf elke stad."
+        },
+        {
+          "kind": "added",
+          "text": "Sneller klaar: bedenk een rugzak waarbij punten per kilo minder dan de helft van het beste haalt."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "G2.1 Wat is rekenen? De Turingmachine"
+        },
+        {
+          "kind": "added",
+          "text": "G2.1 De Turingmachine: wat is rekenen?"
+        }
+      ],
+      "path": "/les/G1.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
