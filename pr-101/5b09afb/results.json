@@ -1,0 +1,1103 @@
+{
+  "version": 3,
+  "sha": "5b09afb88f4f9ab5be445708f5a1b09a8b90cdb4",
+  "baseSha": "4a1e968369fc4be9c033ef65b64b3757a13324cf",
+  "preview": "https://pr-101.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": "only the text and drawings of the lessons change, not how the site works.",
+  "criteria": [],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een vijver nabouwen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe kijk je acht jaar vooruit?"
+        }
+      ],
+      "path": "/dia/R1.1/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een vijver nabouwen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe kijk je acht jaar vooruit?"
+        }
+      ],
+      "path": "/dia/R1.1/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een vijver nabouwen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe kijk je acht jaar vooruit?"
+        }
+      ],
+      "path": "/dia/R1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Een vijver nabouwen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Hoe kijk je acht jaar vooruit?"
+        }
+      ],
+      "path": "/dia/R1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van meting naar regel"
+        },
+        {
+          "kind": "removed",
+          "text": "Een kopje thee koelt af"
+        },
+        {
+          "kind": "added",
+          "text": "Een model maken"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe warm is je thee over een half uur?"
+        }
+      ],
+      "path": "/dia/R1.2/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van meting naar regel"
+        },
+        {
+          "kind": "removed",
+          "text": "Een kopje thee koelt af"
+        },
+        {
+          "kind": "added",
+          "text": "Een model maken"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe warm is je thee over een half uur?"
+        }
+      ],
+      "path": "/dia/R1.2/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van meting naar regel"
+        },
+        {
+          "kind": "removed",
+          "text": "Een kopje thee koelt af"
+        },
+        {
+          "kind": "added",
+          "text": "Een model maken"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe warm is je thee over een half uur?"
+        }
+      ],
+      "path": "/dia/R1.2/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Van meting naar regel"
+        },
+        {
+          "kind": "removed",
+          "text": "Een kopje thee koelt af"
+        },
+        {
+          "kind": "added",
+          "text": "Een model maken"
+        },
+        {
+          "kind": "added",
+          "text": "Hoe warm is je thee over een half uur?"
+        }
+      ],
+      "path": "/dia/R1.2/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        },
+        {
+          "before": "page-9-spot-2-before.png",
+          "after": "page-9-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Waarom zou je de werkelijkheid nabouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "Modellen en simulaties: de werkelijkheid nabouwen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Van verschijnsel naar regels"
+        },
+        {
+          "kind": "added",
+          "text": "Een model maken: van metingen naar regels"
+        }
+      ],
+      "path": "/domein/r/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Waarom zou je de werkelijkheid nabouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "Modellen en simulaties: de werkelijkheid nabouwen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Van verschijnsel naar regels"
+        },
+        {
+          "kind": "added",
+          "text": "Een model maken: van metingen naar regels"
+        }
+      ],
+      "path": "/domein/r/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.1 Waarom zou je de werkelijkheid nabouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.1 Modellen en simulaties: de werkelijkheid nabouwen"
+        }
+      ],
+      "path": "/les/Q1.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.1 Waarom zou je de werkelijkheid nabouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.1 Modellen en simulaties: de werkelijkheid nabouwen"
+        }
+      ],
+      "path": "/les/Q1.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.1 Waarom zou je de werkelijkheid nabouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.1 Modellen en simulaties: de werkelijkheid nabouwen"
+        }
+      ],
+      "path": "/les/Q1.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.1 Waarom zou je de werkelijkheid nabouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.1 Modellen en simulaties: de werkelijkheid nabouwen"
+        }
+      ],
+      "path": "/les/Q1.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.1 Waarom zou je de werkelijkheid nabouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.1 Modellen en simulaties: de werkelijkheid nabouwen"
+        }
+      ],
+      "path": "/les/Q1.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.1 Waarom zou je de werkelijkheid nabouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.1 Modellen en simulaties: de werkelijkheid nabouwen"
+        }
+      ],
+      "path": "/les/Q1.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.1 Waarom zou je de werkelijkheid nabouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.1 Modellen en simulaties: de werkelijkheid nabouwen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden R1.1: Een vijver nabouwen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden R1.1: Modellen en simulaties: de werkelijkheid nabouwen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(I) Eigen antwoord. Een goed antwoord noemt een vraag die in het echt te lang duurt, te duur of te gevaarlijk is om uit te proberen, een paar dingen die in het model zitten en minstens één ding dat je bewust weglaat."
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Eigen antwoord. Een goed antwoord noemt een vraag die in het echt te lang duurt, te duur of te gevaarlijk is om uit te proberen, een paar dingen die in het model zitten en minstens één ding dat je bewust weglaat."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Eigen antwoord. Een goed antwoord noemt één weggelaten ding en hoe de uitkomst daardoor anders wordt. Voorbeeld bij de vijver: komt er een ziekte, dan kan een vijver die vol bleef toch leeg raken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1) Doel 3. Regel 2: groei = 0.1. Veelgemaakte antwoorden: regel 3 (de vangst) en regel 6 (de stap zelf)."
+        },
+        {
+          "kind": "added",
+          "text": "(T1) Doel 3. groei = 0.1 (dat is regel 2). Veelgemaakte antwoorden: regel 3 (de vangst) en regel 6 (de stap zelf)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R1.2 Van verschijnsel naar regels"
+        },
+        {
+          "kind": "added",
+          "text": "R1.2 Een model maken: van metingen naar regels"
+        }
+      ],
+      "path": "/les/R1.1/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.1 Waarom zou je de werkelijkheid nabouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.1 Modellen en simulaties: de werkelijkheid nabouwen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden R1.1: Een vijver nabouwen"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden R1.1: Modellen en simulaties: de werkelijkheid nabouwen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(I) Eigen antwoord. Een goed antwoord noemt een vraag die in het echt te lang duurt, te duur of te gevaarlijk is om uit te proberen, een paar dingen die in het model zitten en minstens één ding dat je bewust weglaat."
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) Eigen antwoord. Een goed antwoord noemt een vraag die in het echt te lang duurt, te duur of te gevaarlijk is om uit te proberen, een paar dingen die in het model zitten en minstens één ding dat je bewust weglaat."
+        },
+        {
+          "kind": "added",
+          "text": "b. (I) Eigen antwoord. Een goed antwoord noemt één weggelaten ding en hoe de uitkomst daardoor anders wordt. Voorbeeld bij de vijver: komt er een ziekte, dan kan een vijver die vol bleef toch leeg raken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(T1) Doel 3. Regel 2: groei = 0.1. Veelgemaakte antwoorden: regel 3 (de vangst) en regel 6 (de stap zelf)."
+        },
+        {
+          "kind": "added",
+          "text": "(T1) Doel 3. groei = 0.1 (dat is regel 2). Veelgemaakte antwoorden: regel 3 (de vangst) en regel 6 (de stap zelf)."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R1.2 Van verschijnsel naar regels"
+        },
+        {
+          "kind": "added",
+          "text": "R1.2 Een model maken: van metingen naar regels"
+        }
+      ],
+      "path": "/les/R1.1/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        },
+        {
+          "before": "page-19-spot-5-before.png",
+          "after": "page-19-spot-5-after.png"
+        },
+        {
+          "before": "page-19-spot-6-before.png",
+          "after": "page-19-spot-6-after.png"
+        },
+        {
+          "before": "page-19-spot-7-before.png",
+          "after": "page-19-spot-7-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.1 Waarom zou je de werkelijkheid nabouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.1 Modellen en simulaties: de werkelijkheid nabouwen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R1.2 Van verschijnsel naar regels"
+        },
+        {
+          "kind": "added",
+          "text": "R1.2 Een model maken: van metingen naar regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het pas uit op slide 17: bovenaan staat hoe je een jaar uitrekent."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Regel Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 \"Ik maak een vakje vissen en zet er 150 in: het begin.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 2 \"De groei is 0,2. Dat is 20%.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 3 \"We vangen 40 per jaar.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 4 \"Ik tel de jaren. Ik begin bij 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 5 \"Zijn er nog vissen en is het nog geen jaar 20? Ja. Dan draait de lus.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 6 \"De som van net: 150 plus 0,2 keer 150, min 40. Dat is 140. Het nieuwe getal komt uit het oude.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 7 \"Een jaar verder.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 8 \"Laat het jaar en het aantal zien, afgerond: 1 en 140.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 5 \"Nog vissen? Ja. Terug naar boven.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 6 \"Dezelfde regel. Nu begint hij bij 140: dat geeft 128.\""
+        },
+        {
+          "kind": "removed",
+          "text": "11 7 \"Jaar 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "12 8 \"Weer een regel in de uitvoer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "13 5 \"Zo gaat het door. Bij jaar 8 is vissen niet meer groter dan 0, en de lus stopt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag na klik 12: \"Welke regel is steeds hetzelfde, en welk getal steeds anders?\" Regel 6, en vissen. Zeg bij klik 13 dat in het geheugen 140.0 staat; round maakt er alleen in de uitvoer 140 van."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Zeg bij klik 13 dat in het geheugen 140.0 staat; round maakt er alleen in de uitvoer 140 van."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 2a, 2b en 3, vwo opdracht 2, 3 en 4. Iedereen maakt eerst opdracht 1 af. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer, ongeveer 15 minuten); vwo maakt thuis ook opdracht 6 (ongeveer 15 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 2a, 2b en 3, vwo opdracht 2, 3 en 4. Iedereen maakt eerst opdracht 1 af. Vastgelopen? Achter op het werkblad staan hints. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer, ongeveer 15 minuten); vwo maakt thuis ook opdracht 6 (ongeveer 15 minuten). Wie thuis geen computer heeft, rekent bij 5b en 5c drie jaren op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welke regel verander je voor groei 10%? (doel 3, antwoord regel 2)"
+        },
+        {
+          "kind": "added",
+          "text": "De groei wordt 10%. Wat verander je in het programma? (doel 3, antwoord groei = 0.1, dat is regel 2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R1.2 Van verschijnsel naar regels"
+        },
+        {
+          "kind": "added",
+          "text": "R1.2 Een model maken: van metingen naar regels"
+        }
+      ],
+      "path": "/les/R1.1/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        },
+        {
+          "before": "page-20-spot-7-before.png",
+          "after": "page-20-spot-7-after.png"
+        },
+        {
+          "before": "page-20-spot-8-before.png",
+          "after": "page-20-spot-8-after.png"
+        },
+        {
+          "before": "page-20-spot-9-before.png",
+          "after": "page-20-spot-9-after.png"
+        },
+        {
+          "before": "page-20-spot-10-before.png",
+          "after": "page-20-spot-10-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "R1.1 Waarom zou je de werkelijkheid nabouwen?"
+        },
+        {
+          "kind": "added",
+          "text": "R1.1 Modellen en simulaties: de werkelijkheid nabouwen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R1.2 Van verschijnsel naar regels"
+        },
+        {
+          "kind": "added",
+          "text": "R1.2 Een model maken: van metingen naar regels"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De dia's en het werkblad, één per leerling."
+        },
+        {
+          "kind": "added",
+          "text": "De dia's en het werkblad, één per leerling. Deel het pas uit op slide 17: bovenaan staat hoe je een jaar uitrekent."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Regel Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "1 1 \"Ik maak een vakje vissen en zet er 150 in: het begin.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 2 \"De groei is 0,2. Dat is 20%.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 3 \"We vangen 40 per jaar.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 4 \"Ik tel de jaren. Ik begin bij 0.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 5 \"Zijn er nog vissen en is het nog geen jaar 20? Ja. Dan draait de lus.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 6 \"De som van net: 150 plus 0,2 keer 150, min 40. Dat is 140. Het nieuwe getal komt uit het oude.\""
+        },
+        {
+          "kind": "removed",
+          "text": "7 7 \"Een jaar verder.\""
+        },
+        {
+          "kind": "removed",
+          "text": "8 8 \"Laat het jaar en het aantal zien, afgerond: 1 en 140.\""
+        },
+        {
+          "kind": "removed",
+          "text": "9 5 \"Nog vissen? Ja. Terug naar boven.\""
+        },
+        {
+          "kind": "removed",
+          "text": "10 6 \"Dezelfde regel. Nu begint hij bij 140: dat geeft 128.\""
+        },
+        {
+          "kind": "removed",
+          "text": "11 7 \"Jaar 2.\""
+        },
+        {
+          "kind": "removed",
+          "text": "12 8 \"Weer een regel in de uitvoer.\""
+        },
+        {
+          "kind": "removed",
+          "text": "13 5 \"Zo gaat het door. Bij jaar 8 is vissen niet meer groter dan 0, en de lus stopt.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag na klik 12: \"Welke regel is steeds hetzelfde, en welk getal steeds anders?\" Regel 6, en vissen. Zeg bij klik 13 dat in het geheugen 140.0 staat; round maakt er alleen in de uitvoer 140 van."
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "added",
+          "text": "Zeg bij klik 13 dat in het geheugen 140.0 staat; round maakt er alleen in de uitvoer 140 van."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "De slide geeft de route: havo maakt opdracht 2a, 2b en 3, vwo opdracht 2, 3 en 4. Iedereen maakt eerst opdracht 1 af. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer, ongeveer 15 minuten); vwo maakt thuis ook opdracht 6 (ongeveer 15 minuten)."
+        },
+        {
+          "kind": "added",
+          "text": "De slide geeft de route: havo maakt opdracht 2a, 2b en 3, vwo opdracht 2, 3 en 4. Iedereen maakt eerst opdracht 1 af. Vastgelopen? Achter op het werkblad staan hints. Wie klaar is, maakt opdracht 7. Opdracht 5 is huiswerk (computer, ongeveer 15 minuten); vwo maakt thuis ook opdracht 6 (ongeveer 15 minuten). Wie thuis geen computer heeft, rekent bij 5b en 5c drie jaren op papier."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Welke regel verander je voor groei 10%? (doel 3, antwoord regel 2)"
+        },
+        {
+          "kind": "added",
+          "text": "De groei wordt 10%. Wat verander je in het programma? (doel 3, antwoord groei = 0.1, dat is regel 2)"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "R1.2 Van verschijnsel naar regels"
+        },
+        {
+          "kind": "added",
+          "text": "R1.2 Een model maken: van metingen naar regels"
+        }
+      ],
+      "path": "/les/R1.1/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
