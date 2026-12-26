@@ -12,11 +12,11 @@ De maker bedient zijn programma en alles gaat goed. Dan probeert Dewi van de kan
 | **Gemaakt door** | gebouwd: Claude Sonnet 5.5; nagekeken: Claude Sonnet 5.5 |
 | **Vorige les** | P.6 Eindproject 6: verder bouwen en testen |
 | **Volgende les** | P.8 Eindproject 8: feedback verwerken |
-| **Voorkennis** | een opmerking in drie delen (waar, wat ik merkte, voorstel) en een top en een tip (D2.6); een melding in drie delen (wat ik deed, verwachtte, zag gebeuren) en testen als iemand anders typt (D1.24); de gebruiker, probleemstelling en contextkaart (P.1); de eisenlijst met criteria (P.2); het takenbord, de gedeelde versie en de stand-up (P.4, P.5); de testtabel en bugkaarten (P.6) |
+| **Voorkennis** | een opmerking in drie delen (waar, wat ik merkte, voorstel) en een top en een tip (D2.6, elkaars code beoordelen); een melding in drie delen (wat ik deed, verwachtte, zag gebeuren) en testen als iemand anders typt (D1.24, het eigen programma uitbreiden); de gebruiker, probleemstelling en contextkaart (P.1); de eisenlijst met criteria (P.2); het takenbord, de gedeelde versie en de stand-up (P.4, P.5); de testtabel en bugkaarten (P.6) |
 
 **Mijlpaal 7: demo en feedback.** De groep geeft een demo bij een andere groep (en bij de echte gebruiker als die er is) en maakt een feedbacklijst met last, werk, drie tot vijf keuzes en minstens één opmerking die blijft liggen. Dat is bewijs voor onderdeel 6 (gebruikerstest en feedback, samen) en onderdeel 8 (samenwerken, alleen). Na deze les vullen de leerlingen ook de eerste beoordeling van hun groepsgenoten in (werkblad opdracht 6).
 
-**Wat de groep nodig heeft:** een gedeelde versie waarin minstens de eerste moet-eis werkt (mijlpaal 5), en de opdrachtkaart (huiswerk van P.6, werkblad opdracht 1). Werkt alleen de kern, dan vervalt opdracht 2 op de kaart.
+**Wat de groep nodig heeft:** een gedeelde versie waarin minstens de eerste moet-eis werkt (mijlpaal 5), en de opdrachtkaart (huiswerk van P.6, werkblad opdracht 1). Werkt alleen de kern, dan vervalt taak 2 op de kaart.
 
 **Het voorbeeld:** Eva, Tim en Mo maakten een voorraadhulp voor Dewi, de beheerder van de schoolkantine. Het is een ander product dan de aanwezigheidslijst van Noor uit P.1 tot en met P.6, zodat het niet lijkt op wat de leerlingen zelf maken. Dewi komt terug in P.8 en P.9.
 
@@ -35,7 +35,7 @@ Dit is een projectles: ongeveer 15 minuten instructie (12 aan het begin, 3 na de
 Vaste woorden:
 
 - **Opdrachtkaart:** één taak in één zin, in de woorden van de gebruiker. Dat is iets anders dan een kaart op het takenbord.
-- **Hoofdtaak:** opdracht 1 op de kaart, uit de eerste moet-eis.
+- **Hoofdtaak:** taak 1 op de kaart, uit de eerste moet-eis.
 - **Haakmoment:** de gebruiker twijfelt, doet iets verkeerds of heeft hulp nodig. Het wordt een tip; wat goed ging is een top.
 - **Gelukt:** zonder hulp, met hulp of niet gelukt.
 - **Last** (1 tot 3, de ernst uit F1.3 in drie stappen) en **werk** (klein, middel, groot). Het **besluit** op de feedbacklijst is nu, later of laten.
@@ -100,12 +100,7 @@ Helpende vragen: "Wat dacht de maker bij deze stap?" en "Wat zou je zien als de 
 
 **Slide 8, 1,5 minuut.** Schrijf het vierde haakmoment van Dewi op, één regel per klik.
 
-| Klik | Wat je zegt |
-| --- | --- |
-| 1 | "Eerst de opdracht als geheel. Dewi kreeg de melk erin, maar de maker moest één keer helpen. Dus: gelukt met hulp." |
-| 2 | "Waar? Niet in de code, want ik ben nu gebruiker. Bij het resultaat, na het invoeren." |
-| 3 | "Wat ik merkte: Dewi zei '15 wat?'. Niet: de uitvoer is onduidelijk. Dat is mijn oordeel." |
-| 4 | "Voorstel: zet er pakken achter. Dat is een idee; de maker mag nee zeggen." |
+De zinnen per klik staan in de notities.
 
 Slotzin: "Gaat iets goed, dan schrijf ik dat ook op. Dewi begreep de lijst met producten meteen. Dat mag niet verdwijnen."
 
@@ -168,7 +163,7 @@ Ging de demo niet door, omdat er geen werkend product was? Teken dan niet af. De
 | 3b en 3c | Last en werk (eerst alleen), besluit | 4 minuten | in de les | in de les |
 | 3d | Van wie is elke opmerking? | 1 minuut | | in de les |
 | 4 | Drie tot vijf kiezen, één laten liggen | 3 minuten | drie kiezen | drie tot vijf |
-| | Aftekenen | 3 minuten | in de les | in de les |
+| | Aftekenen | 2 minuten | in de les | in de les |
 | 5 | Wat zag de gebruiker dat wij niet zagen? | 10 minuten | | thuis |
 | 7 | Taken van minder dan 20 minuten | | extra | extra |
 
@@ -209,7 +204,7 @@ Na de les: vraag 1 goed … %, vraag 2 goed … %, vraag 3 goed … %. Is vraag 
 
 - **Havo:** per demo minstens twee haakmomenten en één top; minstens zes opmerkingen op de lijst; drie kiezen.
 - **Vwo:** per demo minstens drie haakmomenten en één top; bij elke opmerking de bron (opdracht 3d); drie tot vijf kiezen; thuis opdracht 5.
-- **Sneller klaar:** opdracht 7, zonder te bouwen.
+- **Sneller klaar:** opdracht 7, zonder te bouwen. Bij 7b zoekt de groep een oplossing die de fout onmogelijk maakt.
 - **Meer steun nodig:** de beginzinnen bij opdracht 2b. Laat de groep beginnen bij de opmerkingen over de hoofdtaak.
 
 ## Misconcepties
@@ -229,5 +224,5 @@ Voor deze les is geen onderzoek naar misconcepties gevonden.
 - De opdrachtkaart van elke groep (huiswerk van P.6). Controleer aan het begin of elke groep er een heeft; zo niet, schrijf hem tijdens slide 11 samen uit het criterium.
 - Per groep een computer met het product. Werkt het product niet, gebruik dan de gedeelde versie van mijlpaal 5.
 - Een lijst met de echte gebruiker van elke groep, en of die er is (op school of via een beeldverbinding). Zeg vooraf tegen de groepen wie er bedient.
-- Wisbordjes en stiften, briefjes voor het exit-ticket, je lijst voor de vraag bij het aftekenen.
+- Wisbordjes en stiften en een briefje voor het exit-ticket, één per leerling. Je lijst voor de vraag bij het aftekenen.
 - Slide 4 en 14 zijn interactief. Bedien ze in het venster dat de klas ziet, niet in de presentatorweergave.

@@ -7,9 +7,9 @@ info: Informatica havo/vwo, eindproject kern.
 layout: cover
 ---
 
-# Laat de gebruiker bedienen
+# Eindproject 7: demo en feedback
 
-Eindproject, les 7: demo en feedback
+Werkt je programma ook als jij niets zegt?
 
 <!--
 VOORAF. Les P.7. Vorige les: bouwronde 2 (P.6). Volgende les: bouwronde 3, feedback verwerken (P.8).
@@ -41,7 +41,7 @@ layout: statement
 
 # Dewi probeert de voorraadhulp zelf
 
-Dewi beheert de kantine. Hoe vaak blijft ze haken, of zit ze vast? Schrijf een getal op.
+Dewi beheert de kantine. Hoe vaak blijft ze haken, denk je? Schrijf een getal op.
 
 <!--
 ONTDEKKEN (0:02 tot 0:03). Het voorbeeld: een groep (Eva, Tim en Mo) heeft een voorraadhulp gemaakt voor Dewi, de beheerder van de kantine.
@@ -86,9 +86,9 @@ clicks: 3
 
 <Stagger :at="1">
 
-- Geven: een demo waarbij de gebruiker bedient
-- Noteren: een haakmoment in drie delen
-- Kiezen: last en werk afwegen, met reden
+- Een demo geven waarin de gebruiker bedient
+- Een haakmoment opschrijven in drie delen
+- Kiezen wat je eerst verbetert, met reden
 
 </Stagger>
 
@@ -103,10 +103,12 @@ Koppeling aan de beoordeling: wat vandaag gebeurt, is mijlpaal 7 (de demo en de 
 
 # Bij een demo bedient de gebruiker
 
-- De gebruiker bedient, jij kijkt
+- De gebruiker bedient, de maker zwijgt
 - De gebruiker denkt hardop
-- Help pas na een minuut, en noteer
-- Jij noteert elk haakmoment
+- Help pas na een minuut vastzitten
+- Schrijf elk haakmoment op
+
+Haakmoment: de gebruiker twijfelt, doet iets fout of heeft hulp nodig.
 
 <!--
 UITLEG stap 1 (0:07 tot 0:08.30). Eén idee: wie bedient. Wat er niet bij komt: geen uitleg van het programma vooraf, geen presentatietechniek (P.11), geen vragenlijst.
@@ -125,7 +127,7 @@ clicks: 4
 
 - Gelukt: met hulp
 - Waar: bij het resultaat
-- Wat ik merkte: Dewi vroeg 15 wat
+- Wat ik merkte: Dewi vroeg ‘15 wat?’
 - Voorstel: zet pakken erachter
 
 </Stagger>
@@ -192,6 +194,8 @@ Ik loop rond en kijk vooral of de makers zwijgen.
 
 # Ronde 1: de eerste groep laat zien
 
+Makers: zwijg. Kijkers: maak opdracht 2.
+
 <Timer :minuten="8" />
 
 <!--
@@ -206,6 +210,8 @@ Is de echte gebruiker er, dan laat ik die vooral hardop denken en vraag ik hoe v
 ---
 
 # Ronde 2: de tweede groep laat zien
+
+Nu andersom. Makers zwijgen, kijkers maken opdracht 2.
 
 <Timer :minuten="8" />
 
@@ -256,10 +262,12 @@ Heeft minder dan 80% het goed, dan zet ik nog twee opmerkingen uit de formuliere
 
 # Maak je feedbacklijst
 
-1. Opdracht 3 en 4, in de groep
+1. In de groep: opdracht 3 en 4
 2. Eerste twee minuten: geen hulp
 3. Vast? Eerst je buur, dan ik
-4. Klaar? Hand omhoog: ik teken af
+4. Klaar? Hand omhoog, dan opdracht 7
+
+Havo slaat 3d over. Thuis: afmaken, 6 en logboek. Vwo ook 5.
 
 <Timer :minuten="13" />
 
@@ -270,7 +278,7 @@ Wie bij controle 3 fout had, werkt eerst met mij aan opdracht 3a. Ik vraag "Hoe 
 Opdracht 3a (drie minuten): schrijf alle opmerkingen op de lijst, ook die van de echte gebruiker en die uit de eerdere lessen die nog open staan. Geen dubbele.
 Opdracht 3b en 3c (vier minuten): last 1, 2 of 3; werk klein, middel of groot. Eerst alleen, dan vergelijken. Dan het besluit: nu, later of laten.
 Opdracht 4 (drie minuten): kies drie tot vijf. Schrijf bij elke keuze waarom. Kies minstens één opmerking om te laten, met reden.
-Aftekenen (drie minuten): ik kom langs en teken de mijlpaal af: de lijst is compleet, er is een keuze met reden, en elk lid van de groep kan zeggen welke opmerking het meeste opleverde.
+Aftekenen (twee minuten): ik kom langs en teken de mijlpaal af: de lijst is compleet, er is een keuze met reden, en elk lid van de groep kan zeggen welke opmerking het meeste opleverde.
 Ik loop eerst langs groepen die bij de controle twijfelden.
 Bij elke groep vraag ik: "Welke opmerking is van de gebruiker, en welke van de klas? Waar verschillen ze?"
 -->
@@ -279,7 +287,7 @@ Bij elke groep vraag ik: "Welke opmerking is van de gebruiker, en welke van de k
 
 # Wat neem je mee uit deze les?
 
-1. Wat doet de maker? Waarom?
+1. Wat doet de maker bij een demo? Waarom?
 2. Schrijf één haakmoment in drie delen
 3. Welke opmerking pak je eerst? Waarom?
 4. Wat snap je nog niet?

@@ -62,7 +62,9 @@ Het logboek bewaart elke leerling zelf; je kijkt het in bij de regelvragen.
 
 ## Opdracht 7 (extra)
 
-Eigen antwoord. Goed: elke taak is kleiner dan 20 minuten en heeft een klaar-als dat je kunt controleren, zoals "Melk en melk vinden allebei het product".
+**a.** (T2) Eigen antwoord. Goed: elke taak is kleiner dan 20 minuten en heeft een klaar-als dat je kunt controleren, zoals "Melk en melk vinden allebei het product".
+
+**b.** (I) Eigen antwoord. Goed is een oplossing die de fout onmogelijk maakt, met wat die kost. Voorbeeld bij "Melk": het programma maakt er zelf kleine letters van (de fout kan niet meer, één regel). Een melding "typ kleine letters" kan de gebruiker nog steeds missen.
 
 ## Mijlpaal 7: waar je op let bij het aftekenen
 
