@@ -167,7 +167,7 @@ En: `NOT NOT A` is gelijk aan `A`
 </div>
 
 <!--
-UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: twee gelijke paren van de ontdekking krijgen een naam. Ik wijs naar a en d en naar b en f op de vorige tabel (zonder te klikken: op het bord).
+UITLEG stap 3 (0:20 tot 0:22). Eén nieuw idee: twee gelijke paren van de ontdekking krijgen een naam. Ik schrijf de paren van slide 4 op het bord: a en d, b en f.
 Ik zeg hardop: "Het NOT gaat naar binnen, en AND wordt OR, OR wordt AND. De haakjes verdwijnen."
 Bij de klik: dubbele ontkenning. "Twee keer NOT heft zich op. Denk aan doos 3 van vorige les: zet er nog een doos 3 achter en de lamp draait twee keer om, dus hij staat weer zoals hij was."
 Ik zeg: "Deze regels hoef je niet te onthouden: je kunt ze altijd met een tabel controleren. Ze staan op de regelkaart."
@@ -208,7 +208,7 @@ clicks: 1
 <!--
 CONTROLE 5 (0:25 tot 0:27). Doel 3. Wisbordjes.
 Goed: D. De Morgan: NOT NOT A AND NOT B, dubbele ontkenning: A AND NOT B.
-Wie A kiest, past De Morgan toe maar laat het NOT bij A staan (vergeet het dubbele NOT). Wie B kiest, verandert AND niet in OR (of andersom). Wie C kiest, draait de verkeerde variabele om.
+Wie A kiest, past De Morgan toe maar laat het NOT bij A staan (vergeet het dubbele NOT). Wie B kiest, verandert OR niet in AND. Wie C kiest, draait de verkeerde variabele om.
 Heeft minder dan 80% het goed, dan werk ik stap voor stap op het bord, met de regelnamen erbij.
 -->
 
@@ -257,7 +257,7 @@ Jij doet (2 min): iedereen controleert het antwoord alleen met de tabel van opdr
 clicks: 1
 ---
 
-# Wat is NOT (A OR NOT B) korter geschreven?
+# Wat is NOT (A OR NOT B) korter?
 
 <Keuze :opties="['A AND NOT B', 'NOT A AND B', 'NOT A OR B', 'A OR NOT B']" :goed="1" />
 

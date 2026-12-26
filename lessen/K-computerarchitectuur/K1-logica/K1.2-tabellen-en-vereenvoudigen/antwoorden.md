@@ -90,11 +90,9 @@ True True True
 
 ## Opdracht 8
 
-**a.** (I) 16. Elk van de vier vakjes is 0 of 1: 2 × 2 × 2 × 2.
+**a.** (I) Ja, allebei. `A OR B` is `NOT (NOT A AND NOT B)`. `A AND B` is `NOT (NOT A OR NOT B)`. Dat volgt uit De Morgan en de dubbele ontkenning.
 
-**b.** (I) 256. Er zijn acht vakjes, dus 2 tot de macht 8.
-
-**c.** (I) Ja. Maak voor elke rij met een 1 een stuk dat alleen in die rij 1 is, bijvoorbeeld `A AND NOT B` voor rij 10. Zet de stukken met OR aan elkaar. Is de kolom helemaal 0, neem dan `A AND NOT A`.
+**b.** (I) 256. Er zijn acht vakjes en elk vakje is 0 of 1, dus 2 tot de macht 8.
 
 ## Exit-ticket
 

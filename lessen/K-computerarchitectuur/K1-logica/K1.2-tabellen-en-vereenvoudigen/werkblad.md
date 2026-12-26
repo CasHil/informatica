@@ -34,20 +34,7 @@ Vul de tabel van `NOT A AND (B OR C)` in.
 | 1 | 1 | 0 | | | |
 | 1 | 1 | 1 | | | |
 
-> **Vereenvoudigen** is een formule korter opschrijven, met dezelfde uitkomst in elke rij.
->
-> **Regelkaart.** Deze regels mag je altijd gebruiken.
->
-> | Naam | Regel |
-> | --- | --- |
-> | De Morgan | `NOT (A AND B)` is gelijk aan `NOT A OR NOT B` |
-> | De Morgan | `NOT (A OR B)` is gelijk aan `NOT A AND NOT B` |
-> | Dubbele ontkenning | `NOT NOT A` is gelijk aan `A` |
-> | Opname | `A AND (A OR B)` is gelijk aan `A`, en `A OR (A AND B)` is gelijk aan `A` |
-> | Tegengestelde | `A AND NOT A` is 0, en `A OR NOT A` is 1 |
-> | Met 1 en 0 | `A AND 1` is `A`, `A OR 0` is `A`, `A AND 0` is 0, `A OR 1` is 1 |
-> | Verwisselen | `A AND B` is gelijk aan `B AND A`, en `A OR B` is gelijk aan `B OR A` |
-> | Verdelen (vwo) | `A AND (B OR C)` is gelijk aan `(A AND B) OR (A AND C)` |
+> **Vereenvoudigen** is een formule korter opschrijven, met dezelfde uitkomst in elke rij. De regels daarvoor staan achter op het blad, bij Regelkaart.
 
 ## Opdracht 3: schrijf een formule korter
 
@@ -143,15 +130,28 @@ for a in [False, True]:
 
 **c.** (vwo) Voeg een derde lus toe voor `c`. Controleer zo de verdeelwet uit opdracht 5.
 
-## Opdracht 8: hoeveel verschillende formules zijn er? (extra)
+## Opdracht 8: wat kun je allemaal maken? (extra)
 
-Twee formules met dezelfde laatste kolom tellen we als één.
+**a.** Kun je `A OR B` maken met alleen AND en NOT? En `A AND B` met alleen OR en NOT?
 
-**a.** Hoeveel verschillende laatste kolommen kunnen er zijn bij A en B? ........
+....................................................
 
-**b.** En bij A, B en C? ........
+**b.** Twee formules met dezelfde laatste kolom tellen we als één. Hoeveel verschillende laatste kolommen kunnen er zijn bij A, B en C? ........
 
-**c.** Iemand wijst zomaar een kolom aan. Kun je daar altijd een formule bij maken met alleen AND, OR en NOT? Leg uit hoe.
+## Regelkaart (vanaf opdracht 3)
+
+Deze regels mag je altijd gebruiken.
+
+| Naam | Regel |
+| --- | --- |
+| De Morgan | `NOT (A AND B)` is gelijk aan `NOT A OR NOT B` |
+| De Morgan | `NOT (A OR B)` is gelijk aan `NOT A AND NOT B` |
+| Dubbele ontkenning | `NOT NOT A` is gelijk aan `A` |
+| Opname | `A AND (A OR B)` is gelijk aan `A`, en `A OR (A AND B)` is gelijk aan `A` |
+| Tegengestelde | `A AND NOT A` is 0, en `A OR NOT A` is 1 |
+| Met 1 en 0 | `A AND 1` is `A`, `A OR 0` is `A`, `A AND 0` is 0, `A OR 1` is 1 |
+| Verwisselen | `A AND B` is gelijk aan `B AND A`, en `A OR B` is gelijk aan `B OR A` |
+| Verdelen (vwo) | `A AND (B OR C)` is gelijk aan `(A AND B) OR (A AND C)` |
 
 ## Hints
 
@@ -169,5 +169,5 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 6, hint 2.** Bij a: na De Morgan staat er twee keer een dubbel NOT.
 - **Opdracht 6, hint 3.** Bij c: begin met De Morgan. Daarna heb je verdelen en `A AND NOT A` nodig.
 - **Opdracht 7, hint 1.** Reken voor `a` is `False` en `b` is `False` zelf `links` en `rechts` uit.
-- **Opdracht 8, hint 1.** Een kolom heeft vier vakjes. Hoeveel keuzes heb je per vakje?
-- **Opdracht 8, hint 2.** Bij c: maak eerst een formule die maar in één rij 1 geeft, zoals `A AND NOT B`.
+- **Opdracht 8, hint 1.** Bij a: welke regel op de regelkaart verandert de ene operator in de andere?
+- **Opdracht 8, hint 2.** Bij b: hoeveel vakjes heeft zo'n kolom, en wat kun je per vakje kiezen?

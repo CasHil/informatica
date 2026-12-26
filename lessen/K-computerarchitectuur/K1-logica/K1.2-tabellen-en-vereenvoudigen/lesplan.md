@@ -74,7 +74,7 @@ Vraag daarna mondeling: "Je telt binair: 010, 011. Wat komt daarna?" Goed is `10
 
 Helpende vragen: "Zien ze er hetzelfde uit?" en "In welke rij weet je zeker dat ze verschillen?"
 
-**Slide 10, 2 minuten.** Wijs terug naar de paren a en d, b en f van slide 4. Zeg hardop: "Het NOT gaat naar binnen, en AND wordt OR." Sluit af met moment 3 op het wisbordje (De Morgan).
+**Slide 10, 2 minuten.** Schrijf de paren van slide 4 op het bord: a en d, b en f. Zeg hardop: "Het NOT gaat naar binnen, en AND wordt OR." Sluit af met moment 3 op het wisbordje (De Morgan).
 
 **Slide 13, 3 minuten.** De klas voorspelt de kolom van `A AND (A OR B)` en vergelijkt hem met A. Vraag daarna op het wisbordje: "Zijn twee rijen controleren genoeg om te bewijzen dat een regel klopt, ja of nee?" (Nee: alle rijen moeten gelijk zijn.)
 
@@ -101,7 +101,7 @@ Iedereen antwoordt tegelijk op een wisbordje. Ga pas verder als ongeveer 80% het
 | 1 | 7 | Zijn `NOT (A AND B)` en `NOT A AND NOT B` gelijk? | C (nee, rij 01 en 10) | 2 | Leg de twee kolommen naast elkaar |
 | 2 | 9 | Rijen bij vier variabelen | A (16) | 1 | Laat de acht rijen zien en verdubbel samen |
 | 3 | 10 | Wordt `NOT (A OR B)` met De Morgan gelijk aan `NOT A OR NOT B`? | Nee | 3 | Wijs op slide 10 aan: het NOT gaat naar binnen én OR wordt AND |
-| 4 | 11 | Mag je bij vereenvoudigen een NOT weglaten zonder regel? | Nee | 3 | Wijs de kolom Regel aan: bij elke stap hoort een regel van de kaart |
+| 4 | 11 | Mag je bij vereenvoudigen een NOT weglaten zonder regel? | Nee | 3 | Wijs de regel naast de stap aan: bij elke stap hoort een regel van de kaart |
 | 5 | 12 | `NOT (NOT A OR B)` omgeschreven | D (`A AND NOT B`) | 3 | Doe het stap voor stap op het bord, met regels |
 | 6 | 15 | `NOT (A OR NOT B)` korter | B (`NOT A AND B`) | 3 | Opdracht 3 klassikaal met `NOT (NOT A AND B)` |
 
@@ -111,8 +111,8 @@ Wat een fout antwoord betekent:
 - Moment 2, B (8): telt twee op in plaats van te verdubbelen. C (12): telt vier op.
 - Moment 3, Ja: vergeet AND en OR om te wisselen bij De Morgan.
 - Moment 4, Ja: ziet vereenvoudigen als gokken in plaats van omschrijven met regels.
-- Moment 5, A: de dubbele ontkenning vergeten. B: AND niet omgewisseld. C: de verkeerde variabele omgedraaid.
-- Moment 6, A: variabelen verwisseld. C: AND niet omgewisseld. D: het NOT weggehaald zonder regel.
+- Moment 5, A: de dubbele ontkenning vergeten. B: OR niet in AND veranderd. C: de verkeerde variabele omgedraaid.
+- Moment 6, A: variabelen verwisseld. C: OR niet in AND veranderd. D: het NOT weggehaald zonder regel.
 
 **Slides 14 en 15, 6 minuten: werkblad opdracht 3.**
 
@@ -137,7 +137,7 @@ De route staat op de slide: havo maakt opdracht 2, 4 en 6a, vwo opdracht 5, 6a e
 | 6b | vastzetting | Gelijkheid bewijzen met een tabel | huiswerk | overslaan |
 | 6c | verdieping | Dezelfde gelijkheid met de regels | overslaan | in de les |
 | 7 | synthese | Gelijkheid controleren met Python | huiswerk | huiswerk |
-| 8 | synthese | Alle verschillende kolommen tellen en maken | extra | extra |
+| 8 | synthese | AND en OR namaken, en kolommen tellen | extra | extra |
 
 Huiswerk: havo ongeveer 15 minuten (6b en 7), vwo ongeveer 12 minuten (7 en wat nog niet af is). Opdracht 7 vraagt een computer met Python. Zonder computer: 7a en 7b op papier.
 
@@ -178,7 +178,7 @@ Na de les: vraag 1: 32 … %, 10 … %, 25 … %, anders … %. Vraag 2: ja met 
 
 ## Materiaal
 
-- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (met de regelkaart). Deel het uit bij slide 3, niet eerder: de regelkaart verklapt de paren.
+- De [dia's](slides.md) en het [werkblad](werkblad.md), één per leerling (met de regelkaart). Deel het uit bij slide 3. De regelkaart staat achteraan: die is pas vanaf opdracht 3 nodig.
 - Wisbordjes en stiften, briefjes voor het exit-ticket.
 - Een computer met Python voor opdracht 7 (mag thuis).
 - De regels heten naar Augustus De Morgan. Spreek met je sectie af of het schoolexamen de naam vraagt.
