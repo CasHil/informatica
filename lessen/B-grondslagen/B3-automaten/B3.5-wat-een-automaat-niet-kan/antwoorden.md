@@ -14,7 +14,7 @@ Alle code is met Python 3.13 uitgevoerd en alle uitkomsten zijn nagerekend. Dat 
 
 **e.** (T1) `()` (goed) en `((()` (fout).
 
-**f.** (I) Met k toestanden neem je k + 1 voorvoegsels (a<sup>0</sup> tot en met a<sup>k</sup>), dus er eindigen altijd twee in dezelfde toestand, hoe groot k ook is. De rest van het argument verandert niet.
+**f.** (I) Met k toestanden neem je k + 1 voorvoegsels: nul tot en met k keer `(`. Er eindigen dus altijd twee in dezelfde toestand, hoe groot k ook is. De rest van het argument verandert niet.
 
 ## Opdracht 2
 

@@ -129,7 +129,7 @@ Wat een fout antwoord betekent:
 Op de slide staat:
 
 - Basis: opdracht 2 en 3. Verdieping: opdracht 2 en 4.
-- Vast? Eerst je buur, dan ik.
+- Vast? Hint, dan je buur, dan ik.
 - Thuis basis: 1f en 5. Verdieping: 1f, 4d en 5.
 - Klaar? Maak opdracht 6.
 

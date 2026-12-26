@@ -12,7 +12,7 @@ layout: cover
 Bouw jij een automaat die ik niet kan breken?
 
 <!--
-Les B3.5, alleen vwo. Vorige les: van automaat naar programma (B3.4). Volgende les: B4.1 (grammatica's); in B4.5 komen we op deze les terug.
+Les B3.5, alleen vwo. Vorige les: een automaat programmeren in Python (B3.4). Volgende les: B4.1 (grammatica's); in B4.5 komen we op deze les terug.
 Klaarleggen: wisbordjes en stiften, kladpapier voor de ontdekking, werkblad B3.5 (één per leerling, pas uitdelen bij slide 15), exit-tickets.
 -->
 
@@ -106,7 +106,7 @@ layout: statement
 build: words
 ---
 
-# Hoe groot je hem maakt: altijd een <Marker>te lang</Marker> woord
+# Bij elke automaat is een woord <Marker>te lang</Marker>
 
 <!--
 ONTDEKKEN (0:12). De ontdekking in één zin. Een leerling zegt hem in eigen woorden: "hoe groot je hem ook maakt, er is altijd een woord met één a meer".
@@ -351,7 +351,7 @@ Minder dan 80% goed: opdracht 1b klassikaal, per staart de twee woorden schrijve
 
 - Basis: opdracht 2 en 3
 - Verdieping: opdracht 2 en 4
-- Vast? Eerst je buur, dan ik
+- Vast? Hint, dan je buur, dan ik
 - Thuis basis: 1f en 5. Verdieping: 1f, 4d en 5
 
 Klaar? Maak opdracht 6.
@@ -360,7 +360,7 @@ Klaar? Maak opdracht 6.
 
 <!--
 ZELFSTANDIG WERKEN (0:35 tot 0:46). Ik begin pas als controle 4 goed ging. Anders doe ik eerst opdracht 1b klassikaal.
-Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (buur, dan ik), het werk (ik kijk mee; opdracht 1f en 5 zijn huiswerk) en klaar (opdracht 6).
+Ik zeg de zes punten: wat (de route), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (hints onderaan het werkblad, buur, dan ik), het werk (ik kijk mee; opdracht 1f en 5 zijn huiswerk) en klaar (opdracht 6).
 Wie bij controle 3 of 4 onder de balk zat, werkt eerst met mij aan opdracht 1b. Daarna loop ik rond en vraag ik "Wat is je volgende stap?" of "Hoe controleer je dat?". Geen computer nodig in de les.
 -->
 

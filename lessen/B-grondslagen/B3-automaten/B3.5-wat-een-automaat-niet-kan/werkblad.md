@@ -163,7 +163,7 @@ Probeer het eerst zelf. Lees daarna één hint tegelijk.
 - **Opdracht 1, hint 1.** Een voorvoegsel is een begin. Begin met het lege woord.
 - **Opdracht 1, hint 2.** Bij b: hoeveel `)` heeft `((` nodig om te kloppen?
 - **Opdracht 2, hint 1.** Wat moet de automaat onthouden? Kan dat getal steeds groter worden?
-- **Opdracht 2, hint 2.** Bij a hoef je maar te tellen tot een vast getal. Welk getal?
+- **Opdracht 2, hint 2.** Bij a: stel dat je al heel veel tekens hebt gelezen. Wat moet je dan nog weten?
 - **Opdracht 3, hint 1.** Volg aabb met je vinger. Wat weet je in elke toestand?
 - **Opdracht 3, hint 2.** Tel apart de q-toestanden en de r-toestanden. Doe dat voor n tot en met 3.
 - **Opdracht 4, hint 1.** Leg het kader bovenaan ernaast. Daar was k gelijk aan 3.
