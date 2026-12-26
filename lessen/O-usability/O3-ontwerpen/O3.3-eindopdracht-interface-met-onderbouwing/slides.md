@@ -31,7 +31,7 @@ Iedereen schrijft op. Op mijn teken gaan alle bordjes tegelijk omhoog. Pas daarn
 Goed is A. Wie B kiest, haalt het aantal testers erbij: de verwachting verandert dat niet. Wie C kiest, ziet de verwachting als een regel van de docent en niet als een manier om te leren. Wie D kiest, denkt dat opschrijven het ontwerp verbetert; het maakt alleen de test bruikbaar.
 Vervolgvraag, mondeling: "Wat gebeurt er met een verwachting die niet klopte?" (je leert iets: het model of het ontwerp moet anders; dat staat in je onderbouwing).
 Tweede vraag mondeling, uit O1.3 (een eerdere unit): "Wat zegt de wet van Hick over een menu met meer links?" (meer keuzes, dus langer kiezen). Ik wacht minstens drie seconden en kies de leerling met een naamstokje.
-Tijdens deze les teken ik de mijlpalen af die ik nog niet heb gezien (mijlpaal 3 en 4 uit O3.2), terwijl jullie schrijven.
+Mijlpaal 3 en 4 uit O3.2 kijk ik na de les na op papier. Tijdens het schrijven stel ik alleen mijn vraag.
 -->
 
 ---
@@ -58,6 +58,8 @@ layout: statement
 # Een onderbouwing heeft drie lagen
 
 Model, test en aanpassing.
+
+Je schrijft eerst je keuze op, en dan deze drie.
 
 <!--
 ONTDEKKEN, de naam (0:06 tot 0:07). De klas heeft het zelf gevonden: een mening is zwak, een model is beter, een model met een test is sterker, en een model met een test en een aanpassing is het sterkst.
@@ -133,8 +135,8 @@ Valt het tegen, dan ga ik terug naar slide 3 en laat ik C zien. Daarna lopen we 
 
 <!--
 DE OPDRACHT (0:12 tot 0:14). Het werkblad van O3.3 heeft de onderbouwing per keuze (havo drie, vwo vier), de terugblik en het logboek. De leerlingen werken zelfstandig: het ontwerp en de test zijn van het tweetal, de onderbouwing is van jou. Ze mogen de uitslag en de matrix uit het gedeelde dossier gebruiken; de zinnen schrijft ieder zelf.
-Mijlpalen: wie mijlpaal 3 of 4 van O3.2 nog niet heeft afgetekend, meldt zich bij mij. Dat doe ik tijdens het schrijven; ik stel aan elke leerling apart één vraag.
-Inleveren: werkblad en dossier aan het eind van de les, bij mij. Wat nog niet af is, mag tot de afgesproken dag; dat bepaalt het PTA van de school.
+Mijlpalen: mijlpaal 3 en 4 van O3.2 kijk ik na de les na op papier. Tijdens het schrijven stel ik aan elke leerling apart één vraag.
+Inleveren: werkblad en dossier aan het eind van de les, bij mij. Wat niet af is, neemt de leerling mee tot de afgesproken dag; dat bepaalt het PTA van de school.
 -->
 
 ---
@@ -164,10 +166,10 @@ Nieuw geval om af te sluiten: "Je partner heeft de matrix gemaakt. Welk deel van
 <Timer :minuten="13" />
 
 <!--
-SCHRIJVEN 1 (0:15 tot 0:28). Zelfstandig schrijven. Begin pas als controle 1 goed ging. Ik zeg de zes punten: wat (opdracht 1, onderbouwing 1 en 2; havo schrijft er in totaal drie, vwo vier), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik; de zinnen schrijf je zelf), het werk (ik teken af; aan het eind lever je dossier en werkblad in) en klaar (de volgende keuze en de rubric). Achteraan op het werkblad staan hints. Ik teken af (mijlpaal 3 en 4 van O3.2) en stel mijn korte vragen. Wie klaar is met twee keuzes, gaat door met de volgende.
+SCHRIJVEN 1 (0:15 tot 0:28). Zelfstandig schrijven. Begin pas als controle 1 goed ging. Ik zeg de zes punten: wat (opdracht 1, onderbouwing 1 en 2; havo schrijft er in totaal drie, vwo vier), hoe (alleen, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst je buur, dan ik; de zinnen schrijf je zelf), het werk (ik kijk mee; aan het eind lever je dossier en werkblad in) en klaar (de volgende keuze en de rubric). Achteraan op het werkblad staan hints. Ik stel alleen mijn korte vraag; mijlpaal 3 en 4 van O3.2 kijk ik na de les na. Wie klaar is met twee keuzes, gaat door met de volgende.
 De leerlingen controleren zelf (op het werkblad): staat het model in eigen woorden, heeft de verwachting een getal, staat er wat de test liet zien (ook als hij niet klopt), en staat er wat het betekent?
 Havo: elke keuze vier zinnen. Vwo: ook bij elke keuze wat twee testers niet kunnen zeggen.
-Ik loop eerst langs de leerlingen die mijlpaal 3 of 4 nog niet hebben. Wie bij controle 1 onder de 80% zat, schrijft eerst met mij de eerste onderbouwing. Ik vraag "Wat is je volgende stap?" en bij de uitslag "Hoe controleer je dat?".
+Wie bij controle 1 onder de 80% zat, schrijft eerst met mij de eerste onderbouwing. Ik vraag "Wat is je volgende stap?" en bij de uitslag "Hoe controleer je dat?".
 -->
 
 ---
@@ -205,9 +207,9 @@ Daarna volgt de collegiale check.
 
 # Lees een andere onderbouwing
 
-<Timer :minuten="4" />
-
 Zoek bij je buur: model in eigen woorden, getal, uitslag. Schrijf twee tips.
+
+<Timer :minuten="4" />
 
 <!--
 COLLEGIALE CHECK (0:30 tot 0:34). Tweetal wisselt de werkbladen. Elke lezer geeft twee tips: één over wat al sterk is, één over wat nog ontbreekt (model niet uitgelegd, geen getal, uitslag vergeten, wat het betekent ontbreekt). Dit geeft geen punten; de lezer tekent niets af.
@@ -218,7 +220,7 @@ Ik loop rond en kijk of ze het niveau van de rubric gebruiken. Een tip als "mooi
 
 # Wat kunnen twee testers niet bewijzen?
 
-- Eerst onderbouwing 3 (vwo ook 4)
+- Eerst onderbouwing 3 (vwo: 4 thuis)
 - Dan de terugblik, opdracht 2
 - Schrijf "2 van 2", geen percentage
 - Als laatste je logboek
@@ -226,7 +228,7 @@ Ik loop rond en kijk of ze het niveau van de rubric gebruiken. Een tip als "mooi
 <Timer :minuten="10" />
 
 <!--
-SCHRIJVEN 2 (0:34 tot 0:44). Doel 3, eerst 1 minuut voordoen, hardop denkend, met de voorbeeldterugblik van Studieplek: "Wat kunnen twee testers niet zeggen? Niet hoe vaak het voorkomt, dus ik schrijf 2 van 2 en geen 100 procent." "Beide testers zitten in mijn klas en kennen de mediatheek al. Over leerlingen die de app niet kennen weet ik niets." "Dan de volgende test, zo concreet dat een ander hem kan doen: vijf testers, de taak boek een plek voor morgen om tien uur, en ik tel hoeveel van de vijf de eerste keer op Kies tikken." Daarna schrijven de leerlingen zelfstandig (9 minuten). De rest van de onderbouwing, daarna de terugblik: wat kunnen twee testers niet zeggen (geen percentage, geen andere gebruikers), wat zou je nu anders doen, welke volgende test (welke taak, hoeveel testers, wat meten) zou het antwoord geven? Dan het logboek.
+SCHRIJVEN 2 (0:34 tot 0:44). Doel 3, eerst 1 minuut voordoen, hardop denkend, met de voorbeeldterugblik van Studieplek: "Wat kunnen twee testers niet zeggen? Niet hoe vaak het voorkomt, dus ik schrijf 2 van 2 en geen 100 procent." "Beide testers zitten in mijn klas en kennen de mediatheek al. Over leerlingen die de app niet kennen weet ik niets." "Dan de volgende test, zo concreet dat een ander hem kan doen: vijf testers, de taak boek een plek voor morgen om tien uur, en ik tel hoeveel van de vijf de eerste keer op Kies tikken." Daarna schrijven de leerlingen zelfstandig (9 minuten). Vwo doet onderbouwing 3 en de terugblik in de les. Onderbouwing 4 maken ze thuis. Eerst onderbouwing 3, daarna de terugblik: wat kunnen twee testers niet zeggen (geen percentage, geen andere gebruikers), wat zou je nu anders doen, welke volgende test (welke taak, hoeveel testers, wat meten) zou het antwoord geven? Dan het logboek.
 Vwo: de terugblik noemt drie dingen die twee testers niet kunnen zeggen, één ding dat je nu anders zou doen en een volgende test met een meting. Havo: twee dingen en één ding dat je nu anders zou doen.
 Wie klaar is, controleert zijn werk met de rubric achterop het werkblad.
 Ik zeg bij 0:42 dat de laatste twee minuten voor het logboek zijn.
@@ -237,14 +239,13 @@ Ik zeg bij 0:42 dat de laatste twee minuten voor het logboek zijn.
 # Lever je werk in
 
 - Dossier en werkblad, met naam
-- Mijlpalen afgetekend of een dag afgesproken
 - Logboek ingevuld, hulp genoteerd
-- Niet af? Maak het thuis af
+- Niet af? Spreek een dag af en neem het mee
 
 <Timer :minuten="2" />
 
 <!--
-INLEVEREN (0:44 tot 0:46). De leerlingen leggen dossier en werkblad op een stapel bij de deur. Ik controleer in de rij of mijlpaal 1 tot en met 4 getekend zijn. Wat niet af is, tekent de leerling bij mij: "nog te doen" met de afgesproken dag.
+INLEVEREN (0:44 tot 0:46). De leerlingen leggen dossier en werkblad op een stapel bij de deur. Mijlpaal 3 en 4 kijk ik na de les na op papier. Wie iets niet af heeft, spreekt met mij een dag af en neemt het mee. Die dag noteer ik.
 -->
 
 ---

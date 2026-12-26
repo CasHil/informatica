@@ -9,7 +9,7 @@ Leg het dossier van de vorige les naast je. Het ontwerp en de test zijn van jull
 ## Wat lever je in?
 
 - Het dossier van de vorige les: blad 1 tot en met 4 compleet, versie 2 getekend.
-- Alle vier de mijlpalen afgetekend, of met een reden genoteerd.
+- Mijlpaal 1 en 2 afgetekend. Mijlpaal 3 en 4 kijkt je docent na de les na.
 - Een onderbouwing van elke ontwerpkeuze: havo drie, vwo vier.
 - De terugblik.
 - Het logboek, met de hulp die je gebruikte.
@@ -21,12 +21,13 @@ Leg het dossier van de vorige les naast je. Het ontwerp en de test zijn van jull
 | Vorige les | Mijlpaal 1 en 2, zoveel mogelijk van 3 | docent, testers |
 | Thuis, vóór deze les | Dossier afmaken: blad 1 tot en met 4, en versie 2 tekenen | jij |
 | Vandaag, 0:00 tot 0:15 | Instructie en uitleg van de beoordeling | |
-| Vandaag, 0:15 tot 0:44 | Onderbouwing, terugblik en logboek schrijven, check door je buur om 0:30. Docent tekent mijlpaal 3 en 4 af, met een vraag aan jullie allebei | jij schrijft, docent tekent af |
-| Vandaag, 0:44 | Inleveren, of een dag afspreken voor wat niet af is | docent |
+| Vandaag, 0:15 tot 0:44 | Onderbouwing, terugblik en logboek schrijven, check door je buur om 0:30. Je docent stelt jullie allebei een vraag. Vwo maakt onderbouwing 4 thuis | jij schrijft, docent vraagt |
+| Vandaag, 0:44 | Inleveren. Niet af? Spreek een dag af en neem het mee | docent |
+| Na de les | Mijlpaal 3 en 4 nakijken op papier | docent |
 
 ## Opdracht 1: onderbouw je ontwerpkeuzes
 
-Vul per keuze de vier delen in. Haal de keuzes en de verwachtingen uit blad 1 van je dossier, en de uitslag uit blad 2 en 3. Havo vult onderbouwing 1 tot en met 3 in, vwo ook 4. Vwo schrijft bij "Wat het betekent" ook wat twee testers hier niet kunnen zeggen. Lees eerst het voorbeeld.
+Vul per keuze de vier delen in. Haal de keuzes en de verwachtingen uit blad 1 van je dossier, en de uitslag uit blad 2 en 3. Havo vult onderbouwing 1 tot en met 3 in, vwo ook 4 (thuis). Vwo schrijft bij "Wat het betekent" ook wat twee testers hier niet kunnen zeggen. Lees eerst het voorbeeld.
 
 | Voorbeeld (Studieplek) | |
 | --- | --- |
@@ -116,9 +117,9 @@ Er zijn acht onderdelen. Elk onderdeel krijgt een niveau van 0 tot en met 3 (0 n
 | **1 Opdracht en ontwerp** (15, samen) | Geen gebruiker of taak. Schermen ontbreken | Gebruiker en taak staan er, maar de taak bevat een aanwijzing, of er zijn te weinig schermen, of de toestand mislukt ontbreekt | Gebruiker, taak in één zin zonder aanwijzing en de beperking staan er. Havo: minstens vier schermen, vwo: vijf, met een scherm voor mislukt. Bij elk scherm staat waar de tik heen leidt | Als 2, en minstens twee keuzes volgen aantoonbaar uit de beperking. Bezig, gelukt en mislukt zijn uitgewerkt |
 | **2 Prototype** (10, samen) | Er is geen prototype waar iemand iets mee kan | Het prototype is een schets zonder pad, of de taak is niet te doen omdat schermen ontbreken | Een tester kan de taak van begin tot eind doen. Elke knop leidt ergens heen. Versie 1 en versie 2 zijn bewaard | Als 2, en versie 2 verwerkt het bovenste verbeterpunt (en de ramp, als die er is). Een nieuwe tester kan de taak zonder uitleg doen |
 | **3 Testopzet en waarnemen** (10, samen) | Geen test gedaan | Eén tester, of de taak had een aanwijzing, of de notities zijn meningen | Twee testers, taak zonder aanwijzing, de computer zweeg. De afspraak vooraf staat op het blad (wanneer is de taak gelukt, wat is een tik zonder scherm). Het notulistblad heeft waarnemingen zonder oordeel, taak gelukt en aantal tikken, en tikken zonder scherm, met handtekeningen | Als 2, en de notities scheiden wat de tester deed of zei van wat hij verwachtte. De afspraak is zo scherp dat een tweede waarnemer dezelfde aantallen zou tellen |
-| **4 Verbeterlijst** (15, samen) | Geen lijst | Een lijst van problemen zonder matrix, ernst of score. Verbeterpunten zonder bewijs of controle | De matrix klopt (een rij per oorzaak). Ernst met reden, score en volgorde kloppen, de ramp gaat mee. Havo twee, vwo drie verbeterpunten in drie delen, met een controle die je kunt uitvoeren | Als 2, en de keuze wat wel en niet wordt aangepakt is verdedigd, met een reden voor wat blijft liggen. De controles zijn getallen die de volgende test kan halen |
+| **4 Verbeterlijst** (15, samen) | Geen lijst | Een lijst van problemen zonder matrix, ernst of score. Verbeterpunten zonder bewijs of controle | De matrix klopt (een rij per oorzaak). Ernst met reden, score en volgorde kloppen, de ramp gaat mee. Havo twee, vwo drie verbeterpunten in drie delen (minder mag als er minder problemen waren), met een controle die je kunt uitvoeren | Als 2, en de keuze wat wel en niet wordt aangepakt is verdedigd, met een reden voor wat blijft liggen. De controles zijn getallen die de volgende test kan halen |
 | **5 Onderbouwing van keuzes** (25, alleen) | Geen onderbouwing, of alleen meningen ("mooi", "fijn") | Een model wordt genoemd zonder uitleg, of er is geen koppeling aan de test | Havo drie, vwo vier keuzes. Bij elke keuze: het model in eigen woorden, een verwachting met een getal, wat de test liet zien (klopt of klopt niet, met een reden uit de notities) en wat het betekent | Als 2, en bij een verwachting die niet klopte staat wat dat zegt over het model of het ontwerp en wat daarom veranderde (klopten alle verwachtingen: wat er nog mis kan zijn). Elk model past bij zijn keuze |
-| **6 Terugblik** (10, alleen) | Geen terugblik | Algemene zinnen ("het ging goed") | Havo twee, vwo drie dingen die twee testers niet kunnen zeggen (zoals geen percentage, geen andere gebruikers), en één concreet ding dat je nu anders zou doen | Als 2, en een volgende test is beschreven (taak, aantal testers, wat meten) met de reden waarom hij het antwoord geeft |
+| **6 Terugblik** (10, alleen) | Geen terugblik | Algemene zinnen ("het ging goed") | Havo twee, vwo drie dingen die twee testers niet kunnen zeggen (zoals geen percentage, geen andere gebruikers), en één concreet ding dat je nu anders zou doen. Vwo ook een volgende test | Als 2, en er staat waarom die volgende test (taak, aantal testers, wat meten) het antwoord geeft |
 | **7 Proces en logboek** (5, alleen) | Logboek leeg | Logboek voor een deel ingevuld, mijlpalen niet bijgehouden | Logboek ingevuld met de eigen bijdrage en de gebruikte hulp. Mijlpalen afgetekend of met een reden genoteerd | Als 2, en de leerling beschrijft een moment waarop de uitslag van de test de planning of het ontwerp veranderde |
 | **8 Uitleg in gesprek** (10, alleen) | Kan een eigen keuze niet uitleggen | Zegt wat er staat, niet waarom | Legt in eigen woorden een eigen keuze uit met model, verwachting en uitslag, ook een keuze die de partner bedacht | Als 2, en voorspelt wat er zou gebeuren bij een andere beperking of een andere gebruiker |
 

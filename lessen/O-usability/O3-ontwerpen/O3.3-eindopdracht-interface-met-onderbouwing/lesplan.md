@@ -16,7 +16,7 @@
 
 Je gaat ervan uit dat O3.2 is gegeven. De leerlingen hebben hun dossier bij zich, met mijlpaal 1 en 2 afgetekend en blad 1 tot en met 3 grotendeels ingevuld. O1.5 en O2.4 hoeven niet.
 
-Dit is de eindopdracht van thema O. Er komt één nieuw idee bij: een onderbouwing heeft drie lagen (model, test en aanpassing). De rest van de les schrijven de leerlingen en teken jij af. Er is geen computer nodig.
+Dit is de eindopdracht van thema O. Er komt één nieuw idee bij: een onderbouwing heeft drie lagen (model, test en aanpassing). De rest van de les schrijven de leerlingen en stel jij je vraag. Er is geen computer nodig.
 
 **De tijd wijkt af van de gewone lesopbouw.** De instructie met de uitleg van de beoordeling duurt 15 minuten. Daarna schrijven de leerlingen twee keer (13 en 10 minuten), met twee wisbordvragen en een collegiale check ertussen. Het voordoen op slide 6 en de drie wisbordvragen zijn de begeleide inoefening.
 
@@ -36,7 +36,7 @@ Dit is de eindopdracht van thema O. Er komt één nieuw idee bij: een onderbouwi
 
 Punten per onderdeel = weging x niveau : 3. Het cijfer is 1 + 9 x (punten : 100), afgerond op één decimaal. Alles op niveau 2 geeft een 7,0, alles op niveau 1 een 4,0 en alles op niveau 3 een 10,0; een 5,5 ligt bij 50 punten. Onderdeel 8 is het gemiddelde van twee korte vragen (bij mijlpaal 3 in O3.2 en tijdens het schrijven in deze les), naar beneden afgerond; klopt alleen de tweede uitleg met het werkblad, dan geeft die de doorslag.
 
-**Aftekenen.** In 23 minuten schrijftijd teken je ongeveer twaalf leerlingen af, met één vraag per leerling. De rest doe je in de pauze of de volgende les, vóór het cijfer.
+**Aftekenen.** Kijk mijlpaal 3 en 4 na op papier, na de les. Gebruik de schrijftijd alleen voor je ene vraag per leerling. Reken op één minuut per vraag. Plan voor de rest twintig minuten in een les van je volgende thema, terwijl de klas zelfstandig werkt.
 
 **Eigen werk en AI-hulp.** Het ontwerp en de zinnen zijn van de leerling, en hulp staat in het logboek. Wie een keuze niet kan uitleggen, krijgt eerst een gesprek en nog geen cijfer voor dat onderdeel. Beslis vóór O3.2 wat voor AI-hulp mag en zeg het bij slide 9 van beide lessen. Keuze 1: geen AI-hulp bij het schrijven; een leerling mag AI alleen een model laten uitleggen (wat Fitts zegt), niet zinnen van de onderbouwing, de terugblik of de verbeterpunten laten schrijven. Keuze 2: AI-hulp als lezer; de leerling laat een zelf geschreven tekst nalezen en neemt geen zinnen over. In beide gevallen noemt het logboek het gebruik, en is het gesprek de controle.
 
@@ -64,11 +64,11 @@ Vaste woorden: **onderbouwing**, **laag** (model, test, aanpassing), **terugblik
 | 0:08 | Voordoen | 6 | Een onderbouwing in vier delen, hardop | Zegt de volgende zin mee |
 | 0:11 | Controle 1 | 7 | Wisbordvraag | Schrijft, steekt op |
 | 0:12 | Opdracht en beoordeling | 8, 9 | Legt uit wat er ingeleverd wordt en hoe het telt | Luistert, stelt vragen |
-| 0:15 | Schrijven 1 | 10 | Tekent mijlpaal 3 en 4 af, stelt vragen | Schrijft onderbouwing 1 en 2 |
+| 0:15 | Schrijven 1 | 10 | Stelt per leerling één vraag | Schrijft onderbouwing 1 en 2 |
 | 0:28 | Controle 2 en 3 | 11, 12 | Twee wisbordvragen | Schrijft, steekt op |
 | 0:30 | Collegiale check | 13 | Loopt rond | Leest de onderbouwing van de buur, geeft twee tips |
-| 0:34 | Schrijven 2 | 14 | Doet de terugblik 1 minuut voor, tekent af | Schrijft verder, terugblik en logboek |
-| 0:44 | Inleveren | 15 | Controleert de mijlpalen | Legt dossier en werkblad neer |
+| 0:34 | Schrijven 2 | 14 | Doet de terugblik 1 minuut voor, stelt vragen | Schrijft verder, terugblik en logboek |
+| 0:44 | Inleveren | 15 | Noteert wat niet af is | Legt dossier en werkblad neer |
 | 0:46 | Exit-ticket | 16 | Deelt briefjes uit | Vult het briefje in |
 
 > **Loopt de les uit?** Laat eerst de collegiale check vallen, dan slide 8 (de opdracht staat op het werkblad). Wordt het nog krapper, dan wordt de terugblik huiswerk. Sla controle 2 en 3 en het exit-ticket niet over: die toetsen doel 1 en 2.
@@ -151,23 +151,23 @@ Zeg bij slide 10:
 
 1. "Schrijf opdracht 1, onderbouwing 1 en 2. Havo schrijft er drie, vwo vier."
 2. "De eerste twee minuten werk je alleen. Vast? Eerst je buur, dan ik. De zinnen schrijf je zelf."
-3. "Ik teken mijlpaal 3 en 4 af en stel je een vraag. Klaar? Ga door met de volgende keuze en kijk je werk na met de rubric."
+3. "Ik stel je een vraag over een keuze. Klaar? Ga door met de volgende keuze en kijk je werk na met de rubric."
 
 | Blok | Tijd | Havo | Vwo |
 | --- | --- | --- | --- |
 | Schrijven 1 (slide 10) | 13 min | Twee onderbouwingen in vier delen | Twee onderbouwingen, ook wat twee testers niet kunnen zeggen |
 | Collegiale check (slide 13) | 4 min | Opdracht 3: twee tips | Opdracht 3: twee tips |
-| Schrijven 2 (slide 14) | 10 min | Onderbouwing 3, terugblik met twee dingen, logboek | Onderbouwing 3 en 4, terugblik met drie dingen en een volgende test, logboek |
+| Schrijven 2 (slide 14) | 10 min | Onderbouwing 3, terugblik met twee dingen, logboek | Onderbouwing 3, terugblik met drie dingen en een volgende test, logboek; onderbouwing 4 thuis |
 
 Geef tijdens het rondlopen geen cijfer. Vraag "Wat is je volgende stap?" en bij de uitslag "Hoe controleer je dat?".
 
-**Aftekenen.** Mijlpaal 3: de matrix klopt, score en volgorde kloppen, de ramp gaat mee en de verbeterpunten hebben een controle die je kunt uitvoeren. Mijlpaal 4: versie 2 bevat minstens één verandering bij een verbeterpunt, en bij elke keuze in blad 1 staat "klopt" of "klopt niet" met een reden. Stel daarna één vraag per leerling, in de volgorde van je lijst, aan elke leerling apart. Voorbeelden: "Waarom is dit zo ontworpen? Welk model past erbij? Wat klopte er niet in de test?" over een keuze van de partner, of "Wat zou er veranderen als de gebruiker een andere beperking had?" Kan iemand het niet, vraag dan door met "Wat staat er in je tabel bij verwachting?" zonder het antwoord te geven.
+**Aftekenen.** Mijlpaal 3: de matrix klopt, score en volgorde kloppen, de ramp gaat mee en de verbeterpunten hebben een controle die je kunt uitvoeren. Mijlpaal 4: versie 2 bevat minstens één verandering bij een verbeterpunt, en bij elke keuze in blad 1 staat "klopt" of "klopt niet" met een reden. Stel tijdens het schrijven één vraag per leerling, in de volgorde van je lijst, aan elke leerling apart. Voorbeelden: "Waarom is dit zo ontworpen? Welk model past erbij? Wat klopte er niet in de test?" over een keuze van de partner, of "Wat zou er veranderen als de gebruiker een andere beperking had?" Kan iemand het niet, vraag dan door met "Wat staat er in je tabel bij verwachting?" zonder het antwoord te geven.
 
-Wat niet af is, is huiswerk: ongeveer 15 minuten voor havo en 20 voor vwo. De inleverdag bepaalt de school.
+Vwo doet onderbouwing 3 en de terugblik in de les. Onderbouwing 4 maken ze thuis. Ook wat niet af is, is huiswerk: ongeveer 15 minuten voor havo en 20 voor vwo. De inleverdag bepaalt de school.
 
 ## Afsluiting (exit-ticket)
 
-**Slide 15, 2 minuten.** De leerlingen leggen dossier en werkblad op de stapel. Noteer wat nog niet af is en tot wanneer.
+**Slide 15, 2 minuten.** De leerlingen leggen dossier en werkblad op de stapel. Wie iets niet af heeft, spreekt een dag af en neemt het mee.
 
 **Slide 16, 4 minuten.** Briefje met naam, inleveren bij de deur. Gegeven bij vraag 1: 2 van 2 testers vonden Boek zonder te zoeken.
 
