@@ -1,0 +1,1829 @@
+{
+  "version": 3,
+  "sha": "7eaadee58d0e603ab26a17278bd11b259a062cec",
+  "baseSha": "75ded3062e33839152034b1c90e54c4585992a48",
+  "preview": "https://pr-144.informatica-3ym.pages.dev",
+  "problems": [],
+  "none": null,
+  "criteria": [
+    {
+      "n": 1,
+      "title": "The worksheet of D2.5 opens with what the student learns",
+      "path": "/les/D2.5/werkblad/",
+      "options": {},
+      "steps": [
+        "Then see \"Je maakt je code beter zonder dat het programma iets anders gaat doen.\""
+      ],
+      "before": {
+        "clip": "1-before.webp",
+        "held": false,
+        "error": "Expected to see \"Je maakt je code beter zonder dat het programma iets anders gaat doen.\", but it isn't on the page."
+      },
+      "after": {
+        "clip": "1-after.webp",
+        "held": true,
+        "error": null
+      },
+      "verdict": "pass",
+      "reason": null
+    }
+  ],
+  "pages": [
+    {
+      "spots": [
+        {
+          "before": "page-1-spot-1-before.png",
+          "after": "page-1-spot-1-after.png"
+        },
+        {
+          "before": "page-1-spot-2-before.png",
+          "after": "page-1-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Herschrijven"
+        },
+        {
+          "kind": "removed",
+          "text": "Hetzelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel regels verander je voor één wens?"
+        }
+      ],
+      "path": "/dia/D2.5/404",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-1-before.png",
+      "after": "page-1-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-2-spot-1-before.png",
+          "after": "page-2-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Herschrijven"
+        },
+        {
+          "kind": "removed",
+          "text": "Hetzelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel regels verander je voor één wens?"
+        }
+      ],
+      "path": "/dia/D2.5/404",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-2-before.png",
+      "after": "page-2-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-3-spot-1-before.png",
+          "after": "page-3-spot-1-after.png"
+        },
+        {
+          "before": "page-3-spot-2-before.png",
+          "after": "page-3-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Herschrijven"
+        },
+        {
+          "kind": "removed",
+          "text": "Hetzelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel regels verander je voor één wens?"
+        }
+      ],
+      "path": "/dia/D2.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-3-before.png",
+      "after": "page-3-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-4-spot-1-before.png",
+          "after": "page-4-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Herschrijven"
+        },
+        {
+          "kind": "removed",
+          "text": "Hetzelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "added",
+          "text": "Hoeveel regels verander je voor één wens?"
+        }
+      ],
+      "path": "/dia/D2.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-4-before.png",
+      "after": "page-4-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-5-spot-1-before.png",
+          "after": "page-5-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "Code herschrijven zonder dat het gedrag verandert"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-5-before.png",
+      "after": "page-5-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-6-spot-1-before.png",
+          "after": "page-6-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "Code herschrijven zonder dat het gedrag verandert"
+        }
+      ],
+      "path": "/domein/d/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-6-before.png",
+      "after": "page-6-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-7-spot-1-before.png",
+          "after": "page-7-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        }
+      ],
+      "path": "/les/D2.4/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-7-before.png",
+      "after": "page-7-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-8-spot-1-before.png",
+          "after": "page-8-spot-1-after.png"
+        },
+        {
+          "before": "page-8-spot-2-before.png",
+          "after": "page-8-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        }
+      ],
+      "path": "/les/D2.4/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-8-before.png",
+      "after": "page-8-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-9-spot-1-before.png",
+          "after": "page-9-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        }
+      ],
+      "path": "/les/D2.4/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-9-before.png",
+      "after": "page-9-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-10-spot-1-before.png",
+          "after": "page-10-spot-1-after.png"
+        },
+        {
+          "before": "page-10-spot-2-before.png",
+          "after": "page-10-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        }
+      ],
+      "path": "/les/D2.4/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-10-before.png",
+      "after": "page-10-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-11-spot-1-before.png",
+          "after": "page-11-spot-1-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        }
+      ],
+      "path": "/les/D2.4/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-11-before.png",
+      "after": "page-11-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-12-spot-1-before.png",
+          "after": "page-12-spot-1-after.png"
+        },
+        {
+          "before": "page-12-spot-2-before.png",
+          "after": "page-12-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        }
+      ],
+      "path": "/les/D2.4/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-12-before.png",
+      "after": "page-12-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-13-spot-1-before.png",
+          "after": "page-13-spot-1-after.png"
+        },
+        {
+          "before": "page-13-spot-2-before.png",
+          "after": "page-13-spot-2-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D2.5: Herschrijven"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D2.5: Code herschrijven zonder dat het gedrag verandert"
+        }
+      ],
+      "path": "/les/D2.5/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-13-before.png",
+      "after": "page-13-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-14-spot-1-before.png",
+          "after": "page-14-spot-1-after.png"
+        },
+        {
+          "before": "page-14-spot-2-before.png",
+          "after": "page-14-spot-2-after.png"
+        },
+        {
+          "before": "page-14-spot-3-before.png",
+          "after": "page-14-spot-3-after.png"
+        },
+        {
+          "before": "page-14-spot-4-before.png",
+          "after": "page-14-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Antwoorden D2.5: Herschrijven"
+        },
+        {
+          "kind": "added",
+          "text": "Antwoorden D2.5: Code herschrijven zonder dat het gedrag verandert"
+        }
+      ],
+      "path": "/les/D2.5/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-14-before.png",
+      "after": "page-14-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-15-spot-1-before.png",
+          "after": "page-15-spot-1-after.png"
+        },
+        {
+          "before": "page-15-spot-2-before.png",
+          "after": "page-15-spot-2-after.png"
+        },
+        {
+          "before": "page-15-spot-3-before.png",
+          "after": "page-15-spot-3-after.png"
+        },
+        {
+          "before": "page-15-spot-4-before.png",
+          "after": "page-15-spot-4-after.png"
+        },
+        {
+          "before": "page-15-spot-5-before.png",
+          "after": "page-15-spot-5-after.png"
+        },
+        {
+          "before": "page-15-spot-6-before.png",
+          "after": "page-15-spot-6-after.png"
+        },
+        {
+          "before": "page-15-spot-7-before.png",
+          "after": "page-15-spot-7-after.png"
+        },
+        {
+          "before": "page-15-spot-8-before.png",
+          "after": "page-15-spot-8-after.png"
+        },
+        {
+          "before": "page-15-spot-9-before.png",
+          "after": "page-15-spot-9-after.png"
+        },
+        {
+          "before": "page-15-spot-10-before.png",
+          "after": "page-15-spot-10-after.png"
+        },
+        {
+          "before": "page-15-spot-11-before.png",
+          "after": "page-15-spot-11-after.png"
+        },
+        {
+          "before": "page-15-spot-12-before.png",
+          "after": "page-15-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 8,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.4 Andermans code aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.4 De code van iemand anders aanpassen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vaste woorden: herschrijven is de code veranderen zonder het gedrag te veranderen (noem één keer \"refactoren\"). Gedrag is wat het programma doet bij elke invoer. Dubbele code is hetzelfde stuk code op meer plekken. Een stap is één kleine verandering waarna je alle tests uitvoert. Terugdraaien is de laatste stap ongedaan maken met Ctrl+Z. In D1.20 heette herschrijven \"opknappen\" en vergeleek de klas de uitvoer met het oog; nu zijn de tests het bewijs. Op de slides is een test die slaagt groen en een test die mislukt rood."
+        },
+        {
+          "kind": "added",
+          "text": "Vaste woorden: herschrijven is de code veranderen zonder het gedrag te veranderen (noem één keer \"refactoren\"). Gedrag is wat het programma doet bij elke invoer. Dubbele code is hetzelfde stuk code op meer plekken. Een stap is één kleine verandering waarna je alle tests uitvoert. Terugdraaien is de laatste stap ongedaan maken met Ctrl+Z. In D1.20 heette herschrijven \"opknappen\" en vergeleek de klas de uitvoer met het oog; nu zijn de tests de controle. Op de slides is een test die slaagt groen en een test die mislukt rood."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "removed",
+          "text": "Computers met Python 3 voor opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes."
+        },
+        {
+          "kind": "added",
+          "text": "Eén computer met Python 3 per leerling voor opdracht 2."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Laat op slide 4 de poging van Daan (klik 3) weg; die vraag komt terug in opdracht 3c. Is dat niet genoeg, vertel slide 11 in twee zinnen en kort het zelfstandig werken in tot 7 minuten; stap 6 tot en met 8 van opdracht 2 worden dan huiswerk. Sla controle 4 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Laat op slide 4 de poging van Daan (klik 3) weg; die vraag komt terug in opdracht 3c. Is dat niet genoeg, vertel slide 11 in twee zinnen en kort het zelfstandig werken in tot 7 minuten; havo maakt stap 6 tot en met 8 van opdracht 2 dan thuis, vwo maakt 4d thuis. Sla controle 4 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna: \"Hoe controleerde je dat in D1.20? En sinds D2.3?\" Met het oog; nu met asserts. Schrijf op het bord def is_groot(x): met return x > 10 en vraag: \"Wat geeft is_groot(12)? En is_groot(10)?\" True en False. Wie \"niets\" zegt, denkt dat een vergelijking alleen in een if iets doet; loop de functie dan eerst samen na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna: \"Hoe controleerde je dat bij leesbare code (D1.20)? En sinds de les over testen (D2.3)?\" Met het oog; nu met asserts. Schrijf op het bord def is_groot(x): met return x > 10 en vraag: \"Wat geeft is_groot(12)? En is_groot(10)?\" True en False. Wie \"niets\" zegt, denkt dat een vergelijking alleen in een if iets doet; loop de functie dan eerst samen na."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 73 min Links de wens uit D2.4, rechts herschrijven."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 73 min Links een wens zoals in de vorige les (D2.4), rechts herschrijven."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbinding: herschrijven is het opknappen uit D1.20, met de tests uit D2.3 als bewijs. De wens uit D2.4 is het tegenovergestelde: daar verandert het gedrag wel."
+        },
+        {
+          "kind": "added",
+          "text": "Verbinding: herschrijven is het opknappen uit D1.20, met de tests uit D2.3 als controle. De wens uit D2.4 is het tegenovergestelde: daar verandert het gedrag wel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Drie keer < 12, drie keer dezelfde vraag. Eerst het vangnet: alle tests slagen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Is alles wat ik aanraak getest? tk niet bij 12. Ik zet er eerst een test bij: Ben van 12, verwacht 0 kinderen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"De nieuwe functie is_kind, met twee tests: 11 is een kind, 12 niet. Nog niemand roept hem aan. Groen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Eén plek: in prijs wordt het if is_kind(leeftijd):. Alle tests. Groen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Dan tk: is_kind(p[\"leeftijd\"]). Alle tests. Groen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Dan de bon. Groen. De vraag staat nu op één plek.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Nu de wens: één regel, 12 wordt 13. Dat is geen herschrijven meer, dus tests over 12 veranderen mee.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Een andere keer. In tk typ ik snel is_kind(p). Rood: een TypeError.\""
+        },
+        {
+          "kind": "removed",
+          "text": "vóór 1 \"Waar zit de fout? Vóór deze stap was alles groen. Het zoekgebied is die ene regel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik repareer niet in code die rood is. Ctrl+Z: alles groen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Dezelfde stap opnieuw. is_kind wil een leeftijd, geen hele persoon. Groen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Sluit af met: \"Kleine stappen zijn niet traag. Grote stappen zijn traag, want dan zoek je een fout in alles tegelijk.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Welke verandering is herschrijven? C (tk heet voortaan tel_kinderen) 1 Slide 7: bij elke optie \"verandert er een test?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1b 8 De kindergrens gaat van 12 naar 13. Is dat herschrijven, ja of nee? Nee 1 Slide 7: de wens verandert het gedrag, dus een test verandert mee"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Welke verandering is herschrijven? C (tk heet voortaan tel_kinderen) 1 Slide 7: bij elke optie \"doet het programma daarna iets anders?\""
+        },
+        {
+          "kind": "added",
+          "text": "1b 8 Iemand maakt van < 12 in tk: <= 12. Alle tests slagen. Is dat herschrijven, ja of nee? Nee 1 Slide 4, klik 1 en 2: bij klik 1 was alles groen, en toch was regel 26 vergeten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A of D: ziet elke verandering als herschrijven. Vraag: \"Moet er een test veranderen?\" B: het programma doet iets nieuws, dus het gedrag verandert."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1b, ja: de leerling denkt dat elke verandering van de code herschrijven is. Moment 2b, ja: de leerling denkt dat een stap alles tegelijk mag aanraken."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1, A of D: ziet elke verandering als herschrijven. Vraag: \"Doet het programma daarna iets anders?\" B: het programma doet iets nieuws, dus het gedrag verandert."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1b, ja: de leerling denkt dat groene tests bewijzen dat het gedrag gelijk is. Moment 2b, ja: de leerling denkt dat een stap alles tegelijk mag aanraken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit moet in de les af. Havo: opdracht 2, stap 0 tot en met 5. Vwo: 4a tot en met 4c."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 is_kind en is_senior invoeren, stap voor stap, met logboek in de les in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "3 Namen, constanten, en een getal met twee betekenissen 3a tot en met 3c huiswerk huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Een dubbele aanroep, en wanneer je stopt extra 4a en 4b in de les, rest huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "2 is_kind en is_senior invoeren, stap voor stap, met logboek in de les huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "3 Namen, constanten, en een getal met twee betekenissen 3a tot en met 3c huiswerk 3c en 3d huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "4 Een dubbele aanroep, en wanneer je stopt extra in de les"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf huur(dagen, dagprijs) en de nieuwe regel in huur_fiets. (doel 2: huur met if dagen >= 7: return dagen * dagprijs - 5 en anders return dagen * dagprijs; in huur_fiets wordt het return huur(dagen, 8))"
+        },
+        {
+          "kind": "added",
+          "text": "Bouw alleen (b): schrijf huur. Wat staat er daarna nog in huur_fiets? (doel 2: huur met if dagen >= 7: return dagen * dagprijs - 5 en anders return dagen * dagprijs; in huur_fiets wordt het return huur(dagen, 8))"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Is minder dan 80% goed bij vraag 3, begin D2.6 dan met de wisbordvraag: \"Wanneer voer je de tests uit als je iets verandert?\""
+        },
+        {
+          "kind": "added",
+          "text": "Is minder dan 80% goed bij vraag 3, begin de volgende les (D2.6) dan met de wisbordvraag: \"Wanneer voer je de tests uit als je iets verandert?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: daarna een dubbele aanroep met een dictionary (opdracht 4), en thuis de vraag wanneer herschrijven niets meer oplevert (4d)."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: in de les een dubbele aanroep met een dictionary (opdracht 4), met de vraag wanneer herschrijven niets meer oplevert (4d). Thuis opdracht 2."
+        }
+      ],
+      "path": "/les/D2.5/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-15-before.png",
+      "after": "page-15-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-16-spot-1-before.png",
+          "after": "page-16-spot-1-after.png"
+        },
+        {
+          "before": "page-16-spot-2-before.png",
+          "after": "page-16-spot-2-after.png"
+        },
+        {
+          "before": "page-16-spot-3-before.png",
+          "after": "page-16-spot-3-after.png"
+        },
+        {
+          "before": "page-16-spot-4-before.png",
+          "after": "page-16-spot-4-after.png"
+        },
+        {
+          "before": "page-16-spot-5-before.png",
+          "after": "page-16-spot-5-after.png"
+        },
+        {
+          "before": "page-16-spot-6-before.png",
+          "after": "page-16-spot-6-after.png"
+        },
+        {
+          "before": "page-16-spot-7-before.png",
+          "after": "page-16-spot-7-after.png"
+        },
+        {
+          "before": "page-16-spot-8-before.png",
+          "after": "page-16-spot-8-after.png"
+        },
+        {
+          "before": "page-16-spot-9-before.png",
+          "after": "page-16-spot-9-after.png"
+        },
+        {
+          "before": "page-16-spot-10-before.png",
+          "after": "page-16-spot-10-after.png"
+        },
+        {
+          "before": "page-16-spot-11-before.png",
+          "after": "page-16-spot-11-after.png"
+        },
+        {
+          "before": "page-16-spot-12-before.png",
+          "after": "page-16-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 13,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.4 Andermans code aanpassen"
+        },
+        {
+          "kind": "added",
+          "text": "D2.4 De code van iemand anders aanpassen"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vaste woorden: herschrijven is de code veranderen zonder het gedrag te veranderen (noem één keer \"refactoren\"). Gedrag is wat het programma doet bij elke invoer. Dubbele code is hetzelfde stuk code op meer plekken. Een stap is één kleine verandering waarna je alle tests uitvoert. Terugdraaien is de laatste stap ongedaan maken met Ctrl+Z. In D1.20 heette herschrijven \"opknappen\" en vergeleek de klas de uitvoer met het oog; nu zijn de tests het bewijs. Op de slides is een test die slaagt groen en een test die mislukt rood."
+        },
+        {
+          "kind": "added",
+          "text": "Vaste woorden: herschrijven is de code veranderen zonder het gedrag te veranderen (noem één keer \"refactoren\"). Gedrag is wat het programma doet bij elke invoer. Dubbele code is hetzelfde stuk code op meer plekken. Een stap is één kleine verandering waarna je alle tests uitvoert. Terugdraaien is de laatste stap ongedaan maken met Ctrl+Z. In D1.20 heette herschrijven \"opknappen\" en vergeleek de klas de uitvoer met het oog; nu zijn de tests de controle. Op de slides is een test die slaagt groen en een test die mislukt rood."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Wisbordjes en stiften, naamstokjes, briefjes voor het exit-ticket."
+        },
+        {
+          "kind": "removed",
+          "text": "Computers met Python 3 voor opdracht 2."
+        },
+        {
+          "kind": "added",
+          "text": "Per leerling een wisbordje, een stift en een briefje voor het exit-ticket. Naamstokjes."
+        },
+        {
+          "kind": "added",
+          "text": "Eén computer met Python 3 per leerling voor opdracht 2."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Loopt de les uit? Laat op slide 4 de poging van Daan (klik 3) weg; die vraag komt terug in opdracht 3c. Is dat niet genoeg, vertel slide 11 in twee zinnen en kort het zelfstandig werken in tot 7 minuten; stap 6 tot en met 8 van opdracht 2 worden dan huiswerk. Sla controle 4 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "added",
+          "text": "Loopt de les uit? Laat op slide 4 de poging van Daan (klik 3) weg; die vraag komt terug in opdracht 3c. Is dat niet genoeg, vertel slide 11 in twee zinnen en kort het zelfstandig werken in tot 7 minuten; havo maakt stap 6 tot en met 8 van opdracht 2 dan thuis, vwo maakt 4d thuis. Sla controle 4 en het exit-ticket nooit over."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vraag daarna: \"Hoe controleerde je dat in D1.20? En sinds D2.3?\" Met het oog; nu met asserts. Schrijf op het bord def is_groot(x): met return x > 10 en vraag: \"Wat geeft is_groot(12)? En is_groot(10)?\" True en False. Wie \"niets\" zegt, denkt dat een vergelijking alleen in een if iets doet; loop de functie dan eerst samen na."
+        },
+        {
+          "kind": "added",
+          "text": "Vraag daarna: \"Hoe controleerde je dat bij leesbare code (D1.20)? En sinds de les over testen (D2.3)?\" Met het oog; nu met asserts. Schrijf op het bord def is_groot(x): met return x > 10 en vraag: \"Wat geeft is_groot(12)? En is_groot(10)?\" True en False. Wie \"niets\" zegt, denkt dat een vergelijking alleen in een if iets doet; loop de functie dan eerst samen na."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Slide 73 min Links de wens uit D2.4, rechts herschrijven."
+        },
+        {
+          "kind": "added",
+          "text": "Slide 73 min Links een wens zoals in de vorige les (D2.4), rechts herschrijven."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Verbinding: herschrijven is het opknappen uit D1.20, met de tests uit D2.3 als bewijs. De wens uit D2.4 is het tegenovergestelde: daar verandert het gedrag wel."
+        },
+        {
+          "kind": "added",
+          "text": "Verbinding: herschrijven is het opknappen uit D1.20, met de tests uit D2.3 als controle. De wens uit D2.4 is het tegenovergestelde: daar verandert het gedrag wel."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Drie keer < 12, drie keer dezelfde vraag. Eerst het vangnet: alle tests slagen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Is alles wat ik aanraak getest? tk niet bij 12. Ik zet er eerst een test bij: Ben van 12, verwacht 0 kinderen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"De nieuwe functie is_kind, met twee tests: 11 is een kind, 12 niet. Nog niemand roept hem aan. Groen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "3 \"Eén plek: in prijs wordt het if is_kind(leeftijd):. Alle tests. Groen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "4 \"Dan tk: is_kind(p[\"leeftijd\"]). Alle tests. Groen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "5 \"Dan de bon. Groen. De vraag staat nu op één plek.\""
+        },
+        {
+          "kind": "removed",
+          "text": "6 \"Nu de wens: één regel, 12 wordt 13. Dat is geen herschrijven meer, dus tests over 12 veranderen mee.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Klik Wat je zegt"
+        },
+        {
+          "kind": "removed",
+          "text": "0 \"Een andere keer. In tk typ ik snel is_kind(p). Rood: een TypeError.\""
+        },
+        {
+          "kind": "removed",
+          "text": "vóór 1 \"Waar zit de fout? Vóór deze stap was alles groen. Het zoekgebied is die ene regel.\""
+        },
+        {
+          "kind": "removed",
+          "text": "1 \"Ik repareer niet in code die rood is. Ctrl+Z: alles groen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "2 \"Dezelfde stap opnieuw. is_kind wil een leeftijd, geen hele persoon. Groen.\""
+        },
+        {
+          "kind": "removed",
+          "text": "Sluit af met: \"Kleine stappen zijn niet traag. Grote stappen zijn traag, want dan zoek je een fout in alles tegelijk.\""
+        },
+        {
+          "kind": "added",
+          "text": "De zinnen per klik staan in de notities."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "1 8 Welke verandering is herschrijven? C (tk heet voortaan tel_kinderen) 1 Slide 7: bij elke optie \"verandert er een test?\""
+        },
+        {
+          "kind": "removed",
+          "text": "1b 8 De kindergrens gaat van 12 naar 13. Is dat herschrijven, ja of nee? Nee 1 Slide 7: de wens verandert het gedrag, dus een test verandert mee"
+        },
+        {
+          "kind": "added",
+          "text": "1 8 Welke verandering is herschrijven? C (tk heet voortaan tel_kinderen) 1 Slide 7: bij elke optie \"doet het programma daarna iets anders?\""
+        },
+        {
+          "kind": "added",
+          "text": "1b 8 Iemand maakt van < 12 in tk: <= 12. Alle tests slagen. Is dat herschrijven, ja of nee? Nee 1 Slide 4, klik 1 en 2: bij klik 1 was alles groen, en toch was regel 26 vergeten"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1, A of D: ziet elke verandering als herschrijven. Vraag: \"Moet er een test veranderen?\" B: het programma doet iets nieuws, dus het gedrag verandert."
+        },
+        {
+          "kind": "removed",
+          "text": "Moment 1b, ja: de leerling denkt dat elke verandering van de code herschrijven is. Moment 2b, ja: de leerling denkt dat een stap alles tegelijk mag aanraken."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1, A of D: ziet elke verandering als herschrijven. Vraag: \"Doet het programma daarna iets anders?\" B: het programma doet iets nieuws, dus het gedrag verandert."
+        },
+        {
+          "kind": "added",
+          "text": "Moment 1b, ja: de leerling denkt dat groene tests bewijzen dat het gedrag gelijk is. Moment 2b, ja: de leerling denkt dat een stap alles tegelijk mag aanraken."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Dit moet in de les af. Havo: opdracht 2, stap 0 tot en met 5. Vwo: 4a tot en met 4c."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "2 is_kind en is_senior invoeren, stap voor stap, met logboek in de les in de les"
+        },
+        {
+          "kind": "removed",
+          "text": "3 Namen, constanten, en een getal met twee betekenissen 3a tot en met 3c huiswerk huiswerk"
+        },
+        {
+          "kind": "removed",
+          "text": "4 Een dubbele aanroep, en wanneer je stopt extra 4a en 4b in de les, rest huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "2 is_kind en is_senior invoeren, stap voor stap, met logboek in de les huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "3 Namen, constanten, en een getal met twee betekenissen 3a tot en met 3c huiswerk 3c en 3d huiswerk"
+        },
+        {
+          "kind": "added",
+          "text": "4 Een dubbele aanroep, en wanneer je stopt extra in de les"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Schrijf huur(dagen, dagprijs) en de nieuwe regel in huur_fiets. (doel 2: huur met if dagen >= 7: return dagen * dagprijs - 5 en anders return dagen * dagprijs; in huur_fiets wordt het return huur(dagen, 8))"
+        },
+        {
+          "kind": "added",
+          "text": "Bouw alleen (b): schrijf huur. Wat staat er daarna nog in huur_fiets? (doel 2: huur met if dagen >= 7: return dagen * dagprijs - 5 en anders return dagen * dagprijs; in huur_fiets wordt het return huur(dagen, 8))"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Is minder dan 80% goed bij vraag 3, begin D2.6 dan met de wisbordvraag: \"Wanneer voer je de tests uit als je iets verandert?\""
+        },
+        {
+          "kind": "added",
+          "text": "Is minder dan 80% goed bij vraag 3, begin de volgende les (D2.6) dan met de wisbordvraag: \"Wanneer voer je de tests uit als je iets verandert?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Vwo: daarna een dubbele aanroep met een dictionary (opdracht 4), en thuis de vraag wanneer herschrijven niets meer oplevert (4d)."
+        },
+        {
+          "kind": "added",
+          "text": "Vwo: in de les een dubbele aanroep met een dictionary (opdracht 4), met de vraag wanneer herschrijven niets meer oplevert (4d). Thuis opdracht 2."
+        }
+      ],
+      "path": "/les/D2.5/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-16-before.png",
+      "after": "page-16-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-17-spot-1-before.png",
+          "after": "page-17-spot-1-after.png"
+        },
+        {
+          "before": "page-17-spot-2-before.png",
+          "after": "page-17-spot-2-after.png"
+        },
+        {
+          "before": "page-17-spot-3-before.png",
+          "after": "page-17-spot-3-after.png"
+        },
+        {
+          "before": "page-17-spot-4-before.png",
+          "after": "page-17-spot-4-after.png"
+        },
+        {
+          "before": "page-17-spot-5-before.png",
+          "after": "page-17-spot-5-after.png"
+        },
+        {
+          "before": "page-17-spot-6-before.png",
+          "after": "page-17-spot-6-after.png"
+        },
+        {
+          "before": "page-17-spot-7-before.png",
+          "after": "page-17-spot-7-after.png"
+        },
+        {
+          "before": "page-17-spot-8-before.png",
+          "after": "page-17-spot-8-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad D2.5: Herschrijven"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D2.5: Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo herschrijf je. Herschrijven is de code veranderen zonder dat het gedrag verandert. De tests blijven hetzelfde."
+        },
+        {
+          "kind": "removed",
+          "text": "Het vangnet. Je tests. Bewaar een kopie en voer alle tests uit. Is alles wat je gaat aanraken getest, ook bij de rand? Zo niet, schrijf eerst een test erbij."
+        },
+        {
+          "kind": "removed",
+          "text": "Eén kleine stap. Bijvoorbeeld een nieuwe functie met eigen tests, of één plek die de nieuwe functie gaat aanroepen."
+        },
+        {
+          "kind": "removed",
+          "text": "Alle tests. Slagen ze allemaal, zet dan de volgende stap. Gaat er een mis, draai je laatste stap terug (Ctrl+Z) en doe hem opnieuw. Geen enkele test roept bon aan: verander je iets in bon, vergelijk dan ook de bon met die van het begin."
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een test verwacht, verander je niet. Krijgt een functie een andere naam, dan verander je in de test alleen die naam. Moet een verwachte uitkomst veranderen, dan is het geen herschrijven maar een wens."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je maakt je code beter zonder dat het programma iets anders gaat doen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zo herschrijf je. Herschrijven is de code veranderen zonder dat het gedrag verandert. De tests blijven hetzelfde."
+        },
+        {
+          "kind": "added",
+          "text": "Het vangnet. Je tests. Bewaar een kopie en voer alle tests uit. Is alles wat je gaat aanraken getest, ook bij de rand? Zo niet, schrijf eerst een test erbij."
+        },
+        {
+          "kind": "added",
+          "text": "Eén kleine stap. Bijvoorbeeld een nieuwe functie met eigen tests, of één plek die de nieuwe functie gaat aanroepen."
+        },
+        {
+          "kind": "added",
+          "text": "Alle tests. Slagen ze allemaal, zet dan de volgende stap. Gaat er een mis, draai je laatste stap terug (Ctrl+Z) en doe hem opnieuw. Geen enkele test roept bon aan: verander je iets in bon, vergelijk dan ook de bon met die van het begin."
+        },
+        {
+          "kind": "added",
+          "text": "Wat een test verwacht, verander je niet. Krijgt een functie een andere naam, dan verander je in de test alleen die naam. Moet een verwachte uitkomst veranderen, dan is het geen herschrijven maar een wens."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Stap 2 tot en met 5: maak de functie is_kind(leeftijd) met twee tests. Laat daarna regel 5, 26 en 35 de functie aanroepen, één regel per stap."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 2 tot en met 5: zet de functie is_kind(leeftijd) boven prijs en schrijf er twee tests bij. Laat daarna is_kind aanroepen in prijs (regel 5), in tk (regel 26) en in bon (regel 35), één plek per stap. In je editor zijn de nummers opgeschoven: zoek op < 12."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Loop de vijf vragen voor leesbare code na (werkblad D1.20: namen, constanten, commentaar, opbouw, zelfde uitvoer). Welke vraag is nog niet in orde?"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Controleer vijf dingen: namen, constanten, commentaar, opbouw en dezelfde uitvoer. Wat is nog niet in orde?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Sla een kopie op als zwembad2_prijs_van.py, werk in die kopie en voer eerst alle tests uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Open je programma van het practicum. Zoek een stuk code dat op twee of meer plekken staat, en herschrijf het in stappen, met tests ervoor en erna. Houd een logboek bij zoals bij opdracht 2. Volgende les beoordeelt een ander tweetal je programma."
+        },
+        {
+          "kind": "added",
+          "text": "Open je programma van het practicum. Zoek een stuk code dat op twee of meer plekken staat, en herschrijf het in stappen, met tests ervoor en erna. Houd een logboek bij zoals bij opdracht 2. Volgende les beoordeelt een ander tweetal je programma. Zet je nieuwe versie daarom op de computer op school."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk naar regel 7. Welke vergelijking staat daar?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij a: de regel in je functie begint met return leeftijd."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Bij c: op regel 37 zit de leeftijd in persoon. Geef alleen de leeftijd mee."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Volg de rijen van het logboek. Regel 5 komt pas bij stap 3, als is_kind bestaat."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Krijg je een TypeError? Kijk wat je aan is_kind meegeeft."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Zoek met Ctrl+F naar tk(."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: wat telt de 12 op regel 32, jaren of mensen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Wat gaat er in de nieuwe functie: een leeftijd of een hele persoon?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. De functie heeft één regel onder def. Die begint met return prijs(."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Waar staat de kindergrens nu nog? Zoek je functie is_kind."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Zoek in je programma twee stukken die bijna hetzelfde zijn."
+        }
+      ],
+      "path": "/les/D2.5/werkblad/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-17-before.png",
+      "after": "page-17-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-18-spot-1-before.png",
+          "after": "page-18-spot-1-after.png"
+        },
+        {
+          "before": "page-18-spot-2-before.png",
+          "after": "page-18-spot-2-after.png"
+        },
+        {
+          "before": "page-18-spot-3-before.png",
+          "after": "page-18-spot-3-after.png"
+        },
+        {
+          "before": "page-18-spot-4-before.png",
+          "after": "page-18-spot-4-after.png"
+        },
+        {
+          "before": "page-18-spot-5-before.png",
+          "after": "page-18-spot-5-after.png"
+        },
+        {
+          "before": "page-18-spot-6-before.png",
+          "after": "page-18-spot-6-after.png"
+        },
+        {
+          "before": "page-18-spot-7-before.png",
+          "after": "page-18-spot-7-after.png"
+        },
+        {
+          "before": "page-18-spot-8-before.png",
+          "after": "page-18-spot-8-after.png"
+        },
+        {
+          "before": "page-18-spot-9-before.png",
+          "after": "page-18-spot-9-after.png"
+        },
+        {
+          "before": "page-18-spot-10-before.png",
+          "after": "page-18-spot-10-after.png"
+        },
+        {
+          "before": "page-18-spot-11-before.png",
+          "after": "page-18-spot-11-after.png"
+        },
+        {
+          "before": "page-18-spot-12-before.png",
+          "after": "page-18-spot-12-after.png"
+        }
+      ],
+      "moreSpots": 1,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Werkblad D2.5: Herschrijven"
+        },
+        {
+          "kind": "added",
+          "text": "Werkblad D2.5: Code herschrijven zonder dat het gedrag verandert"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Zo herschrijf je. Herschrijven is de code veranderen zonder dat het gedrag verandert. De tests blijven hetzelfde."
+        },
+        {
+          "kind": "removed",
+          "text": "Het vangnet. Je tests. Bewaar een kopie en voer alle tests uit. Is alles wat je gaat aanraken getest, ook bij de rand? Zo niet, schrijf eerst een test erbij."
+        },
+        {
+          "kind": "removed",
+          "text": "Eén kleine stap. Bijvoorbeeld een nieuwe functie met eigen tests, of één plek die de nieuwe functie gaat aanroepen."
+        },
+        {
+          "kind": "removed",
+          "text": "Alle tests. Slagen ze allemaal, zet dan de volgende stap. Gaat er een mis, draai je laatste stap terug (Ctrl+Z) en doe hem opnieuw. Geen enkele test roept bon aan: verander je iets in bon, vergelijk dan ook de bon met die van het begin."
+        },
+        {
+          "kind": "removed",
+          "text": "Wat een test verwacht, verander je niet. Krijgt een functie een andere naam, dan verander je in de test alleen die naam. Moet een verwachte uitkomst veranderen, dan is het geen herschrijven maar een wens."
+        },
+        {
+          "kind": "added",
+          "text": "Dit leer je. Je maakt je code beter zonder dat het programma iets anders gaat doen."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Zo herschrijf je. Herschrijven is de code veranderen zonder dat het gedrag verandert. De tests blijven hetzelfde."
+        },
+        {
+          "kind": "added",
+          "text": "Het vangnet. Je tests. Bewaar een kopie en voer alle tests uit. Is alles wat je gaat aanraken getest, ook bij de rand? Zo niet, schrijf eerst een test erbij."
+        },
+        {
+          "kind": "added",
+          "text": "Eén kleine stap. Bijvoorbeeld een nieuwe functie met eigen tests, of één plek die de nieuwe functie gaat aanroepen."
+        },
+        {
+          "kind": "added",
+          "text": "Alle tests. Slagen ze allemaal, zet dan de volgende stap. Gaat er een mis, draai je laatste stap terug (Ctrl+Z) en doe hem opnieuw. Geen enkele test roept bon aan: verander je iets in bon, vergelijk dan ook de bon met die van het begin."
+        },
+        {
+          "kind": "added",
+          "text": "Wat een test verwacht, verander je niet. Krijgt een functie een andere naam, dan verander je in de test alleen die naam. Moet een verwachte uitkomst veranderen, dan is het geen herschrijven maar een wens."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Stap 2 tot en met 5: maak de functie is_kind(leeftijd) met twee tests. Laat daarna regel 5, 26 en 35 de functie aanroepen, één regel per stap."
+        },
+        {
+          "kind": "added",
+          "text": "Stap 2 tot en met 5: zet de functie is_kind(leeftijd) boven prijs en schrijf er twee tests bij. Laat daarna is_kind aanroepen in prijs (regel 5), in tk (regel 26) en in bon (regel 35), één plek per stap. In je editor zijn de nummers opgeschoven: zoek op < 12."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "(vwo) Loop de vijf vragen voor leesbare code na (werkblad D1.20: namen, constanten, commentaar, opbouw, zelfde uitvoer). Welke vraag is nog niet in orde?"
+        },
+        {
+          "kind": "added",
+          "text": "(vwo) Controleer vijf dingen: namen, constanten, commentaar, opbouw en dezelfde uitvoer. Wat is nog niet in orde?"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Sla een kopie op als zwembad2_prijs_van.py, werk in die kopie en voer eerst alle tests uit."
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "Open je programma van het practicum. Zoek een stuk code dat op twee of meer plekken staat, en herschrijf het in stappen, met tests ervoor en erna. Houd een logboek bij zoals bij opdracht 2. Volgende les beoordeelt een ander tweetal je programma."
+        },
+        {
+          "kind": "added",
+          "text": "Open je programma van het practicum. Zoek een stuk code dat op twee of meer plekken staat, en herschrijf het in stappen, met tests ervoor en erna. Houd een logboek bij zoals bij opdracht 2. Volgende les beoordeelt een ander tweetal je programma. Zet je nieuwe versie daarom op de computer op school."
+        },
+        {
+          "kind": "added",
+          "text": "Hints"
+        },
+        {
+          "kind": "added",
+          "text": "Probeer het eerst zelf. Lees daarna één hint tegelijk."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 1. Kijk naar regel 7. Welke vergelijking staat daar?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 2. Bij a: de regel in je functie begint met return leeftijd."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 1, hint 3. Bij c: op regel 37 zit de leeftijd in persoon. Geef alleen de leeftijd mee."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 1. Volg de rijen van het logboek. Regel 5 komt pas bij stap 3, als is_kind bestaat."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 2, hint 2. Krijg je een TypeError? Kijk wat je aan is_kind meegeeft."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 1. Zoek met Ctrl+F naar tk(."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 3, hint 2. Bij c: wat telt de 12 op regel 32, jaren of mensen?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 1. Wat gaat er in de nieuwe functie: een leeftijd of een hele persoon?"
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 4, hint 2. De functie heeft één regel onder def. Die begint met return prijs(."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 5, hint 1. Waar staat de kindergrens nu nog? Zoek je functie is_kind."
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6, hint 1. Zoek in je programma twee stukken die bijna hetzelfde zijn."
+        }
+      ],
+      "path": "/les/D2.5/werkblad/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-18-before.png",
+      "after": "page-18-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-19-spot-1-before.png",
+          "after": "page-19-spot-1-after.png"
+        },
+        {
+          "before": "page-19-spot-2-before.png",
+          "after": "page-19-spot-2-after.png"
+        },
+        {
+          "before": "page-19-spot-3-before.png",
+          "after": "page-19-spot-3-after.png"
+        },
+        {
+          "before": "page-19-spot-4-before.png",
+          "after": "page-19-spot-4-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Gebruik een for-lus in plaats van while niet overnemen Je weet vooraf niet hoeveel weken het wordt; daarvoor is while (D1.7, D1.8). Zonder \"wat ik merkte\" is deze tip smaak"
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik een for-lus in plaats van while niet overnemen De lus stopt als het doel gehaald is, niet na een vast aantal rondes; dat zie je aan while meteen (D1.7, D1.8). Zonder \"wat ik merkte\" is deze tip smaak"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) True: weken(50, 0) geeft -1, en -1 is kleiner dan of gelijk aan 10. Dat klopt niet, want met 0 euro per week haal je het doel nooit."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) assert kan(50, 0) == False"
+        },
+        {
+          "kind": "added",
+          "text": "c. (T2) Bijvoorbeeld:"
+        },
+        {
+          "kind": "added",
+          "text": "def kan(doel, per_week):"
+        },
+        {
+          "kind": "added",
+          "text": "aantal = weken(doel, per_week)"
+        },
+        {
+          "kind": "added",
+          "text": "if aantal >= 0 and aantal <= 10:"
+        },
+        {
+          "kind": "added",
+          "text": "return True"
+        },
+        {
+          "kind": "added",
+          "text": "return False"
+        },
+        {
+          "kind": "added",
+          "text": "Ook goed: bovenaan kan een if per_week <= 0: met return False."
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Bijvoorbeeld: \"Regel 12: ik riep kan(50, 0) aan en verwachtte False, maar kreeg True. Misschien eerst kijken of weken -1 geeft?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        }
+      ],
+      "path": "/les/D2.6/antwoorden/",
+      "options": {},
+      "look": "different",
+      "reason": null,
+      "before": "page-19-before.png",
+      "after": "page-19-after.png"
+    },
+    {
+      "spots": [
+        {
+          "before": "page-20-spot-1-before.png",
+          "after": "page-20-spot-1-after.png"
+        },
+        {
+          "before": "page-20-spot-2-before.png",
+          "after": "page-20-spot-2-after.png"
+        },
+        {
+          "before": "page-20-spot-3-before.png",
+          "after": "page-20-spot-3-after.png"
+        },
+        {
+          "before": "page-20-spot-4-before.png",
+          "after": "page-20-spot-4-after.png"
+        },
+        {
+          "before": "page-20-spot-5-before.png",
+          "after": "page-20-spot-5-after.png"
+        },
+        {
+          "before": "page-20-spot-6-before.png",
+          "after": "page-20-spot-6-after.png"
+        }
+      ],
+      "moreSpots": 0,
+      "words": [
+        {
+          "kind": "removed",
+          "text": "Gebruik een for-lus in plaats van while niet overnemen Je weet vooraf niet hoeveel weken het wordt; daarvoor is while (D1.7, D1.8). Zonder \"wat ik merkte\" is deze tip smaak"
+        },
+        {
+          "kind": "added",
+          "text": "Gebruik een for-lus in plaats van while niet overnemen De lus stopt als het doel gehaald is, niet na een vast aantal rondes; dat zie je aan while meteen (D1.7, D1.8). Zonder \"wat ik merkte\" is deze tip smaak"
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "added",
+          "text": "Opdracht 6"
+        },
+        {
+          "kind": "added",
+          "text": "a. (I) True: weken(50, 0) geeft -1, en -1 is kleiner dan of gelijk aan 10. Dat klopt niet, want met 0 euro per week haal je het doel nooit."
+        },
+        {
+          "kind": "added",
+          "text": "b. (T2) assert kan(50, 0) == False"
+        },
+        {
+          "kind": "added",
+          "text": "c. (T2) Bijvoorbeeld:"
+        },
+        {
+          "kind": "added",
+          "text": "def kan(doel, per_week):"
+        },
+        {
+          "kind": "added",
+          "text": "aantal = weken(doel, per_week)"
+        },
+        {
+          "kind": "added",
+          "text": "if aantal >= 0 and aantal <= 10:"
+        },
+        {
+          "kind": "added",
+          "text": "return True"
+        },
+        {
+          "kind": "added",
+          "text": "return False"
+        },
+        {
+          "kind": "added",
+          "text": "Ook goed: bovenaan kan een if per_week <= 0: met return False."
+        },
+        {
+          "kind": "added",
+          "text": "d. (I) Bijvoorbeeld: \"Regel 12: ik riep kan(50, 0) aan en verwachtte False, maar kreeg True. Misschien eerst kijken of weken -1 geeft?\""
+        },
+        {
+          "kind": "gap",
+          "text": ""
+        },
+        {
+          "kind": "removed",
+          "text": "D2.5 Herschrijven: zelfde gedrag, betere code"
+        },
+        {
+          "kind": "added",
+          "text": "D2.5 Code herschrijven zonder dat het gedrag verandert"
+        }
+      ],
+      "path": "/les/D2.6/antwoorden/",
+      "options": {
+        "phone": true
+      },
+      "look": "different",
+      "reason": null,
+      "before": "page-20-before.png",
+      "after": "page-20-after.png"
+    }
+  ]
+}
