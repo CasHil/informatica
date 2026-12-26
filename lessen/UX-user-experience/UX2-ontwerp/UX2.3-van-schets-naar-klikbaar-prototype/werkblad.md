@@ -73,7 +73,7 @@ Maak een kopie van `fietsklaar.html` en noem hem `eigen-app.html`. Gebruik de sc
 
 Zet een vinkje als het klopt:
 
-- [ ] Elk scherm uit de lijst staat in het bestand.
+- [ ] Na het huiswerk: elk scherm uit de lijst staat in het bestand.
 - [ ] Elke knop uit de lijst leidt naar het goede scherm.
 - [ ] We hebben alle schermen aangetikt in de browser.
 

@@ -243,7 +243,7 @@ Thuis havo: 1 en 6. Vwo ook 7. Bouw verder.
 <!--
 ZELFSTANDIG WERKEN (0:34 tot 0:45). Begin pas als controle 3 en 4 goed gingen. Gingen ze niet goed, dan los ik eerst het kapotte pad van slide 11 samen met de klas op en kort ik de tijd in tot 8 minuten.
 Ik zeg de zes punten: wat (opdracht 3, 4 en 5), hoe (in een tweetal, de eerste twee minuten zonder hulp), hoe lang (de timer), hulp (eerst de buur, dan ik), het werk (ik teken mijlpaal 2 af, de rest is huiswerk) en klaar (het meetteken laten zien). Wie bij controle 3 of 4 fout had, werkt eerst met mij aan opdracht 3. Daarna vraag ik: "Wat is je volgende stap?" of "Hoe controleer je dat?".
-Tweetallen, met het ontwerpidee uit UX2.2. Havo: opdracht 3 (schets en schermenlijst, 4 minuten), 4 (drie schermen bouwen, 5 minuten) en 5 (controle, 2 minuten). Vwo: ook minstens vier schermen met een scherm voor mislukt (4 minuten bouwen, 1 minuut overgang).
+Tweetallen, met het ontwerpidee uit UX2.2. Havo: opdracht 3 (schets en schermenlijst, 4 minuten), 4 (schermen aanpassen, 5 minuten) en 5 (controle, 2 minuten). Vwo: ook minstens vier schermen met een scherm voor mislukt (4 minuten aanpassen, 1 minuut overgang).
 Onder het werkblad staan hints: lees er één tegelijk. Mijlpaal 2 teken ik af op papier; wie ik niet haal, teken ik aan het begin van UX2.4 af. Ik kijk of elke knop leidt naar een scherm dat bestaat, elk scherm behalve start heeft een knop die ernaar wijst, en het bestand heeft minstens drie schermen (vwo vier).
 Huiswerk: opdracht 1 en 6 (vwo ook 7), en het bestand verder bouwen tot minstens vier (havo) of vijf schermen (vwo); ongeveer 17 (havo) of 27 minuten (vwo). Het bestand en de lijst gaan mee naar UX2.4 (op een stick of in een gedeelde map).
 -->
