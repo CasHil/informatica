@@ -25,7 +25,7 @@ Bij het vooraf aangevinkte vakje kan de klas splitsen. N met reden: het werkt vo
 | toets | slaagt of zakt | reden |
 | --- | --- | --- |
 | 1 Hardop | zakt | "Ik laat je dom voelen als je nee zegt": hardop gezegd werkt het niet meer |
-| 2 Mijn doel | slaagt | 10% korting helpt de klant echt |
+| 2 Mijn doel | slaagt | Jij wilde de jas voor minder geld, en de korting helpt daarbij |
 
 **b.** (T1)
 

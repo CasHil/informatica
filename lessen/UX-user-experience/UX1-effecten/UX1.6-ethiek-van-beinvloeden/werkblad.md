@@ -4,9 +4,11 @@ Naam: ............................................  Klas: ..............
 
 **Dit leer je.** Je beoordeelt of een ontwerp je eerlijk beïnvloedt, en je maakt het eerlijker.
 
-> **De drie toetsen.** Je toetst een ontwerp dat je iets laat denken, doen of voelen. 1. **Hardop:** werkt het nog als de maker het hardop zegt? 2. **Mijn doel:** helpt het mij iets te halen wat ik zelf wil? 3. **Uitweg:** is nee zeggen even makkelijk als ja?
+> **De drie toetsen.** Je toetst een ontwerp dat je iets laat denken, doen of voelen. 1. **Hardop:** werkt het nog als de maker het hardop zegt? 2. **Mijn doel:** helpt het mij iets te halen wat ik zelf wil? 3. **Uitweg:** is nee zeggen even makkelijk als ja? Staat iets al aan? Kijk dan hoe makkelijk je het uitzet.
 
 > **Het oordeel.** Zakt er geen toets, dan overtuigt het ontwerp. Zakt er één, dan moet je voor en tegen wegen. Weegt die ene toets heel zwaar, dan kan het toch manipuleren zijn. Zakken er twee of drie, dan manipuleert het ontwerp.
+
+> **Drie lenzen.** **Gevolgen:** wat levert het op en wat kost het, en voor wie? **Plichten en rechten:** welke regel geldt en wie mag beslissen? **Deugden:** wat doet een goede ontwerper?
 
 ## Opdracht 1: Doe de hardoptoets
 
@@ -24,7 +26,7 @@ Naam: ............................................  Klas: ..............
 
 ## Opdracht 2: Toets de pop-up van Klikkoop
 
-Je wilt de pagina verlaten. Er staat: "Wacht! Wil je 10% korting?" Je kunt kiezen: **Ja, geef korting** of **Nee, ik hou niet van korting**.
+Je wilt een jas, maar hij is te duur. Je gaat weg. Er staat: "Wacht! Wil je 10% korting?" Je kunt kiezen: **Ja, geef korting** of **Nee, ik hou niet van korting**.
 
 **a.** Doe toets 1 en 2. Zet een vinkje (slaagt) of een kruisje (zakt) en schrijf een reden.
 
