@@ -2,11 +2,11 @@
 
 ## Q1.1-1 (T1, havo en vwo)
 
-Steeds meer mensen laten maaltijden bezorgen via een app. Noem een groep die wint en een groep die verliest zonder de app zelf te gebruiken. Geef bij elke groep een reden.
+Steeds meer mensen laten maaltijden bezorgen via een app. Noem een groep die wint en een groep die verliest. Beide groepen gebruiken de app niet zelf. Geef bij elke groep een reden.
 
 ### Antwoord
 
-- (1) Bijvoorbeeld bezorgers winnen: er is meer werk.
+- (1) Bijvoorbeeld fietsenmakers winnen: er zijn meer bezorgfietsen te repareren.
 - (1) Bijvoorbeeld buren van een restaurant verliezen: er rijden de hele avond scooters langs.
 
 ## Q1.1-2 (T2, havo en vwo)
@@ -21,23 +21,23 @@ Een gemeente zet slimme prullenbakken neer die melden als ze vol zijn. Wat is he
 
 ## Q1.1-3 (I, havo en vwo)
 
-Een maker zegt: "Wie onze app niet gebruikt, merkt er ook niets van." De app stuurt automobilisten door rustige straten om files te vermijden. Beoordeel de uitspraak.
+Een maker zegt: "Wie onze app niet gebruikt, merkt er ook niets van." Met de app verhuren mensen hun huis aan toeristen. Beoordeel de uitspraak.
 
 ### Antwoord
 
 - (1) Niet waar: ook niet-gebruikers kunnen verliezen.
-- (1) Bewoners van die straten krijgen meer verkeer, dus meer lawaai en gevaar.
+- (1) Buren krijgen steeds andere gasten naast zich, dus meer lawaai. Ook goed: er blijven minder huizen over voor wie een huis zoekt.
 
 ## Q1.2-1 (T1, havo en vwo)
 
-Een medewerker van een bibliotheek werkt 30 uur per week: 12 uur boeken uitlenen, 8 uur boeken terugzetten en 10 uur mensen helpen. Een automaat neemt al het uitlenen en een kwart van het terugzetten over. Hoeveel uur is dat? Hoeveel procent van alle uren, afgerond op een heel getal?
+Een medewerker van een zwembad werkt 30 uur per week: 12 uur kaartjes verkopen, 8 uur schoonmaken en 10 uur toezicht houden. Machines nemen al het verkopen en een kwart van het schoonmaken over. Hoeveel uur is dat? Hoeveel procent van alle uren, afgerond op een heel getal?
 
 ### Antwoord
 
 - (1) 12 + 2 = 14 uur.
 - (1) 14 / 30 = ongeveer 47 procent.
 
-## Q1.2-2 (T1, havo en vwo)
+## Q1.2-2 (R, havo en vwo)
 
 Een programma neemt bij een baan een deel van de uren over. Wat kan er met de vrije uren gebeuren? Noem de drie uitkomsten en zeg bij een ervan wie wint.
 
@@ -48,12 +48,12 @@ Een programma neemt bij een baan een deel van de uren over. Wat kan er met de vr
 
 ## Q1.2-3 (I, havo en vwo)
 
-Krant A schrijft: "47 procent van de banen is in gevaar." Krant B schrijft: "9 procent van de banen is in gevaar." Een lezer zegt: "Een van de twee liegt." Leg uit waarom dat niet zo hoeft te zijn.
+Krant A schrijft: "47 procent van de banen is in gevaar." Krant B schrijft: "9 procent van de banen is in gevaar." Een lezer zegt: "Een van de twee liegt." Geef twee redenen waarom dat niet zo hoeft te zijn.
 
 ### Antwoord
 
-- (1) Ze kunnen een andere drempel gebruiken: vanaf welk deel van de uren noem je een baan "in gevaar"?
-- (1) Ook telt het verschil tussen taken en hele banen: een programma kan een paar taken overnemen zonder dat de baan verdwijnt.
+- (1) Een reden, bijvoorbeeld een andere drempel: vanaf welk deel van de uren noem je een baan "in gevaar"?
+- (1) Een tweede reden, bijvoorbeeld: de een telt taken en de ander hele banen. Ook goed: een ander land of een andere periode.
 
 ## Q1.3-1 (T1, havo en vwo)
 
@@ -62,13 +62,13 @@ In een groepsapp staat om 8.00 uur dat de zwemles niet doorgaat. Dat is niet waa
 ### Antwoord
 
 - (1) De correctie begint later.
-- (1) Minder mensen geven een correctie door.
+- (1) Minder mensen geven een correctie door. Een andere reden die klopt, telt ook, zoals: wie het bericht al las, kijkt niet meer in de app.
 
 ## Q1.3-2 (T1, havo en vwo)
 
 Bij welke schakel in de reis van nieuws hoort het effect: maken, verspreiden of controleren?
 
-1. Een programma schrijft in één minuut honderd nepberichten.
+1. Met een app zet iemand een nepstem onder een filmpje.
 2. Een journalist zoekt met een zoekmachine uit waar een foto echt vandaan komt.
 
 ### Antwoord
@@ -87,13 +87,13 @@ Een platform wil dat je een bericht maar naar vijf mensen kunt doorsturen. "Dat 
 
 ## Q1.4-1 (T2, havo en vwo)
 
-Zelfrijdende bussen worden goedkoop. Schrijf een eerste gevolg en twee vervolggevolgen op. Zeg bij een van de vervolggevolgen of het zeker, waarschijnlijk of mogelijk is, en welke aanname erachter zit.
+Robots die ramen van hoge gebouwen wassen, worden goedkoop. Schrijf een eerste gevolg en twee vervolggevolgen op. Zeg bij een van de vervolggevolgen of het zeker, waarschijnlijk of mogelijk is, en welke aanname erachter zit.
 
 ### Antwoord
 
-- (1) Een eerste gevolg, bijvoorbeeld: er rijden ook 's nachts bussen in dorpen.
-- (1) Twee vervolggevolgen, bijvoorbeeld: jongeren gaan vaker naar de stad, dus cafés in het dorp hebben minder klanten.
-- (1) Een label met een aanname, bijvoorbeeld: mogelijk, als jongeren de bus durven te nemen.
+- (1) Een eerste gevolg, bijvoorbeeld: de ramen van flats worden vaker gewassen.
+- (1) Twee vervolggevolgen, bijvoorbeeld: glazenwassers krijgen minder werk, dus minder mensen leren dat vak.
+- (1) Een label met een aanname, bijvoorbeeld: waarschijnlijk, als de robots bijna nooit stukgaan.
 
 ## Q1.4-2 (R, havo en vwo)
 
@@ -112,7 +112,7 @@ Iemand voorspelt: "Later zal alles anders zijn door robots." Leg uit waarom je n
 - (1) Er staat geen moment, geen plek en niets wat je kunt meten.
 - (1) Bijvoorbeeld: "In 2035 heeft meer dan de helft van de ziekenhuizen in Nederland een robot die medicijnen rondbrengt."
 
-## Q1.5-1 (T2, vwo)
+## Q1.5-1 (T1, vwo)
 
 Een app had in jaar 1, 2 en 3 achtereenvolgens 5, 10 en 20 duizend gebruikers. Hoeveel heeft de app in jaar 5 als je de laatste stap recht doortrekt? En als het aantal blijft verdubbelen? Noem bij een van de twee lijnen de aanname.
 
@@ -124,13 +124,13 @@ Een app had in jaar 1, 2 en 3 achtereenvolgens 5, 10 en 20 duizend gebruikers. H
 
 ## Q1.5-2 (T2, vwo)
 
-Een scenario heeft drie stappen na elkaar, met kansen 0,8, 0,5 en 0,9. Hoe groot is de kans op het hele verhaal? Wat is de zwakste schakel? Iemand voegt een vierde stap toe met kans 0,9 en zegt: "Nu is het verhaal completer, dus waarschijnlijker." Klopt dat?
+Een scenario heeft drie stappen na elkaar, met kansen 0,9, 0,4 en 0,5. Hoe groot is de kans op het hele verhaal? Wat is de zwakste schakel? Iemand voegt een vierde stap toe met kans 0,9 en zegt: "Nu is het verhaal completer, dus waarschijnlijker." Klopt dat?
 
 ### Antwoord
 
-- (1) 0,8 · 0,5 · 0,9 = 0,36
-- (1) De stap met kans 0,5.
-- (1) Nee: de kans wordt 0,324. Elke extra stap maakt de kans kleiner.
+- (1) 0,9 · 0,4 · 0,5 = 0,18
+- (1) De stap met kans 0,4.
+- (1) Nee: de kans wordt 0,162. Elke extra stap maakt de kans kleiner.
 
 ## Q2.1-1 (T1, havo en vwo)
 
@@ -143,12 +143,12 @@ Je vindt een foto met licentie CC BY-ND van Ali Kaya. De titel is "Vuurwerk", en
 
 ## Q2.1-2 (I, havo en vwo)
 
-Iemand zet een foto van een zoekmachine op een poster voor een gratis schoolfeest. "We verdienen er niets aan, en de naam van de maker staat erbij." Beoordeel dat.
+Iemand zet een bekend liedje onder een filmpje op de site van een gratis buurtfeest. "We verdienen er niets aan, en de naam van de maker staat erbij." Beoordeel dat.
 
 ### Antwoord
 
 - (1) Het mag niet zonder toestemming van de maker of een uitzondering. Geen winst maken verandert dat niet.
-- (1) Een vermelding is geen toestemming. Gebruik een eigen foto of een foto met een passende licentie.
+- (1) Een vermelding is geen toestemming. Gebruik eigen muziek of muziek met een passende licentie.
 
 ## Q2.1-3 (R, havo en vwo)
 
@@ -200,7 +200,7 @@ Je ontdekt een gat in de site van een webwinkel. Zet de stappen in de goede volg
 - (1) c, b, a.
 - (1) d hoort er niet bij.
 
-## Q2.3-1 (T2, vwo)
+## Q2.3-1 (T1, vwo)
 
 Een programma wijst aanvragen voor een huurwoning af. Een medewerker klikt ongeveer 300 afwijzingen per uur door en past nooit iets aan. Is het besluit uitsluitend geautomatiseerd? Leg uit. Noem twee vragen die de afwijzingsbrief moet beantwoorden, en een stap die een afgewezen persoon kan zetten.
 
@@ -227,9 +227,9 @@ Een tabel heeft deze rijen (klas; postcode): (3A; 1011), (3A; 1011), (3A; 1012),
 
 - (1) De groepen zijn 3 en 2 rijen, dus k = 2.
 - (1) Je weet minder precies waar mensen wonen.
-- (1) Bijvoorbeeld: als iedereen in een groep hetzelfde cijfer heeft, weet je het toch.
+- (1) Bijvoorbeeld: in 3B zijn maar twee rijen, dus wie iemand kent, kan nog goed gokken. Of: komt er een kolom met ziektes bij en heeft een hele groep dezelfde ziekte, dan weet je het toch.
 
-## Q3.1-3 (R, havo en vwo)
+## Q3.1-3 (T1, havo en vwo)
 
 Is dit een technische, juridische of sociale maatregel?
 

@@ -146,7 +146,7 @@ Vwo mag ook ⌊log₂ 2000⌋ + 1 = 11 gebruiken.
 
 ## B1.3-4 (I, havo en vwo)
 
-Kim zegt: "In een gesorteerde lijst is binair zoeken altijd sneller dan lineair zoeken." Beoordeel de uitspraak van Kim. Gebruik een lijst van 40 getallen en noem aantallen vergelijkingen.
+Kim zegt: "In een gesorteerde lijst is binair zoeken altijd sneller dan lineair zoeken." Beoordeel de uitspraak van Kim. Gebruik een lijst van 40 getallen. Noem aantallen vergelijkingen voor een tegenvoorbeeld en voor het ergste geval.
 
 ### Antwoord
 
@@ -388,12 +388,12 @@ Vier plekken liggen aan deze fietspaden (in minuten): huis-park 1, park-school 9
 
 ## B1.9-3 (T1, havo en vwo)
 
-Je beschrijft een spoorkaart met reistijden als een graaf. Schrijf op wat de knopen, de kanten en de gewichten zijn.
+Je beschrijft een natuurgebied als een graaf. Tussen de hutten lopen paden en van elk pad weet je de lengte. Schrijf op wat de knopen, de kanten en de gewichten zijn.
 
 ### Antwoord
 
-- (1) De knopen zijn de stations en de kanten zijn de verbindingen ertussen.
-- (1) De gewichten zijn de reistijden.
+- (1) De knopen zijn de hutten en de kanten zijn de paden ertussen.
+- (1) De gewichten zijn de lengtes van de paden.
 
 ## B1.9-4 (I, havo en vwo)
 
@@ -438,7 +438,7 @@ Schrijf de groeiklasse in O-notatie:
 
 ## B1.10-3 (I, vwo)
 
-Programma A doet n² stappen, programma B doet 30n + 64 stappen. Iris zegt: "B is O(n) en A is O(n²), dus B is altijd sneller." Beoordeel de uitspraak van Iris en bepaal vanaf welke n programma B minder stappen doet.
+Programma A doet n² stappen, programma B doet 30n + 64 stappen. Iris zegt: "B is O(n) en A is O(n²), dus B is altijd sneller." Beoordeel de uitspraak van Iris en bepaal vanaf welke n programma B minder stappen doet. Leg ook uit wat O-notatie wel zegt.
 
 ### Antwoord
 
@@ -458,11 +458,11 @@ Dit is een keten: `kop → Ali → Sem → Bo → ×`. Je voegt Iris in na Sem. 
 
 ## B2.1-2 (T1, havo en vwo)
 
-Een rij en een keten hebben allebei 1000 elementen. Je voegt vooraan een element in. Een element opschuiven of neerzetten is 1 stap. Een nieuwe knoop maken, met zijn wijzer erin, is 1 stap. De kop of de wijzer van een andere knoop aanpassen is ook 1 stap. Hoeveel stappen kost het invoegen in de rij? En in de keten?
+Een rij en een keten hebben allebei 730 elementen. Je voegt vooraan een element in. Een element opschuiven of neerzetten is 1 stap. Een nieuwe knoop maken, met zijn wijzer erin, is 1 stap. De kop of de wijzer van een andere knoop aanpassen is ook 1 stap. Hoeveel stappen kost het invoegen in de rij? En in de keten?
 
 ### Antwoord
 
-- (1) Rij: 1001 stappen (1000 opschuiven en 1 neerzetten).
+- (1) Rij: 731 stappen (730 opschuiven en 1 neerzetten).
 - (1) Keten: 2 stappen (de nieuwe knoop maken en de kop aanpassen).
 
 ## B2.1-3 (T2, havo en vwo)
@@ -481,7 +481,7 @@ Ook goed: een rij met de nieuwste actie achteraan, met de reden dat er dan niets
 
 Kies bij elk gegeven een tupel, een record of een rij. Geef bij elke keuze een reden.
 
-1. De plek van een schip: breedtegraad en lengtegraad.
+1. De stand van een wedstrijd: altijd eerst de punten van thuis en dan die van uit.
 2. Alle temperaturen van een weerstation. Elk uur komt er één bij.
 3. Een boek met een titel, een schrijver en een jaar.
 
@@ -493,21 +493,21 @@ Kies bij elk gegeven een tupel, een record of een rij. Geef bij elke keuze een r
 
 ## B2.2-2 (T1, havo en vwo)
 
-Een fietsenwinkel bewaart van een fiets het merk (Gazelle), de framemaat (54), de prijs (649,50) en of de fiets elektrisch is (nee).
+Een winkel bewaart van een koptelefoon het merk (Sonar), het gewicht in gram (250), de prijs (89,95) en of hij een draad heeft (nee).
 
 Schrijf dit record als dictionary in Python. Noem bij elk veld het datatype. Schrijf daarna de regel die de prijs op het scherm zet.
 
 ### Antwoord
 
 ```python
-fiets = {"merk": "Gazelle", "framemaat": 54, "prijs": 649.50, "elektrisch": False}
-print(fiets["prijs"])
+koptelefoon = {"merk": "Sonar", "gewicht": 250, "prijs": 89.95, "draad": False}
+print(koptelefoon["prijs"])
 ```
 
 - (1) Een dictionary met vier veldnamen tussen aanhalingstekens.
-- (1) De waarden zijn goed geschreven: tekst met aanhalingstekens, een punt in 649.50 en `False` met een hoofdletter.
+- (1) De waarden zijn goed geschreven: tekst met aanhalingstekens, een punt in 89.95 en `False` met een hoofdletter.
 - (1) De datatypes: tekst, geheel getal, kommagetal en waar/onwaar (str, int, float, bool).
-- (1) `print(fiets["prijs"])`
+- (1) `print(koptelefoon["prijs"])`
 
 ## B2.2-3 (R, havo en vwo)
 
@@ -551,18 +551,18 @@ Is dit een zoekboom? Leg je antwoord uit.
 
 ## B2.3-3 (T2, havo en vwo)
 
-Je zet de getallen 1 tot en met 7 in een lege zoekboom. Dat kan in deze twee volgordes:
+Je zet de getallen 2, 4, 6, 8 en 10 in een lege zoekboom. Dat kan in deze twee volgordes:
 
-- volgorde P: 1, 2, 3, 4, 5, 6, 7
-- volgorde Q: 4, 2, 6, 1, 3, 5, 7
+- volgorde P: 2, 4, 6, 8, 10
+- volgorde Q: 8, 4, 10, 2, 6
 
-Hoeveel knopen bekijk je in elke boom als je 7 zoekt? Leg het verschil uit.
+Hoeveel knopen bekijk je in elke boom als je 10 zoekt? Leg het verschil uit.
 
 ### Antwoord
 
-- (1) P: 7 knopen.
-- (1) Q: 3 knopen (4, 6, 7).
-- (1) Bij P komt elk getal rechts onder het vorige: de boom is scheef en werkt als een lijst. Bij Q is de boom in balans, dus bij elke stap valt de helft af.
+- (1) P: 5 knopen.
+- (1) Q: 2 knopen (8 en 10).
+- (1) Bij P komt elk getal rechts onder het vorige: de boom is scheef en werkt als een lijst. Bij Q is de boom in balans, dus bij elke stap valt een groot deel af.
 
 ## B2.4-1 (T1, havo en vwo)
 
@@ -585,8 +585,8 @@ Een app voegt 4000 keer iets toe en zoekt 300 keer. Bereken het totaal voor alle
 
 Kies bij elke situatie de structuur die het best past: tupel, record, rij, keten of boom.
 
-1. De mappen op een laptop, met mappen in mappen.
-2. Een kleur als drie getallen: rood, groen en blauw.
+1. De onderdelen van een bedrijf: afdelingen, met teams in elke afdeling.
+2. Een tijd als twee getallen zonder naam erbij: altijd eerst het uur, dan de minuut.
 3. 100 000 kentekens waarin de politie de hele dag zoekt. Er komen elke dag kentekens bij.
 
 ### Antwoord
@@ -597,7 +597,7 @@ Kies bij elke situatie de structuur die het best past: tupel, record, rij, keten
 
 ## B2.4-3 (I, havo en vwo)
 
-Een docent bewaart de namen van een klas van 28 leerlingen. Lotte zegt: "Neem een zoekboom, want daarin zoek je het snelst." Beoordeel het advies van Lotte. Bedenk ook een verandering waardoor haar advies wel goed zou zijn.
+Een docent bewaart de namen van een klas van 28 leerlingen. Lotte zegt: "Neem een zoekboom, want daarin zoek je het snelst." Beoordeel het advies van Lotte en schrijf op welke structuur jij kiest. Bedenk ook een verandering waardoor haar advies wel goed zou zijn.
 
 ### Antwoord
 
@@ -622,13 +622,13 @@ De automaat staat op `wacht`. Schrijf de toestand op na elke invoer: munt, knop,
 - (1) Na de eerste drie: betaald, bezig, bezig.
 - (1) Na de laatste drie: wacht, wacht, betaald.
 
-## B3.1-2 (R, havo en vwo)
+## B3.1-2 (T1, havo en vwo)
 
-Een bureaulamp heeft één knop. Met elke druk gaat hij van uit naar zwak, van zwak naar fel en van fel naar uit. Schrijf de toestanden en de invoer van de lamp op.
+Een schuifdak heeft één knop. Met elke druk gaat het van dicht naar half open, van half open naar open en van open naar dicht. Schrijf de toestanden en de invoer van het schuifdak op.
 
 ### Antwoord
 
-- (1) De toestanden zijn uit, zwak en fel.
+- (1) De toestanden zijn dicht, half open en open.
 - (1) De invoer is een druk op de knop.
 
 ## B3.1-3 (I, havo en vwo)
@@ -705,7 +705,7 @@ Ontwerp een automaat voor woorden met de letters 0 en 1. Hij accepteert precies 
 
 ## B3.4-1 (T1, havo en vwo)
 
-![Automaat met de toestanden S, A en B en beginpijl naar S. B heeft een dubbele cirkel. Pijlen: S naar A met a, S naar S met b, A naar A met a, A naar B met b, B naar A met a, B naar S met b.](figuren/automaat.svg)
+Een automaat heeft de toestanden P, Q en R. De beginpijl gaat naar P en R heeft een dubbele cirkel. Pijlen: P naar Q met a, P naar P met b, Q naar R met a, Q naar P met b, R naar R met a, R naar P met b.
 
 Schrijf deze automaat in Python als `tabel`, `begin` en `eind`.
 
@@ -713,17 +713,17 @@ Schrijf deze automaat in Python als `tabel`, `begin` en `eind`.
 
 ```python
 tabel = {
-    "S": {"a": "A", "b": "S"},
-    "A": {"a": "A", "b": "B"},
-    "B": {"a": "A", "b": "S"},
+    "P": {"a": "Q", "b": "P"},
+    "Q": {"a": "R", "b": "P"},
+    "R": {"a": "R", "b": "P"},
 }
-begin = "S"
-eind = ["B"]
+begin = "P"
+eind = ["R"]
 ```
 
 - (1) Een dictionary met voor elke toestand een eigen dictionary.
 - (1) Alle zes de pijlen kloppen.
-- (1) `begin` is `"S"` en `eind` bevat alleen `"B"`.
+- (1) `begin` is `"P"` en `eind` bevat alleen `"R"`.
 
 ## B3.4-2 (T1, havo en vwo)
 
@@ -780,26 +780,26 @@ Een automaat heeft 5 toestanden. Je leest 6 verschillende voorvoegsels. Wat weet
 
 Bepaal voor elke taal of een eindige automaat hem kan herkennen. Geef bij elke taal een reden.
 
-1. Woorden van a's en b's met evenveel a's als b's.
-2. Woorden van a's en b's met een even aantal a's.
+1. Woorden van a's en b's met twee keer zoveel a's als b's.
+2. Woorden van a's en b's waarin het aantal a's deelbaar is door 5.
 3. Haakjes die kloppen, met hoogstens drie haakjes tegelijk open.
 
 ### Antwoord
 
-- (1) 1: nee, het verschil tussen het aantal a's en b's heeft geen grens.
-- (1) 2: ja, twee toestanden zijn genoeg: even en oneven.
+- (1) 1: nee, het aantal a's dat je moet onthouden heeft geen grens.
+- (1) 2: ja, vijf toestanden zijn genoeg: rest 0 tot en met 4.
 - (1) 3: ja, er zijn hoogstens drie haakjes open, dus het getal heeft een grens.
 
 ## B3.5-3 (I, vwo)
 
-Een taal heeft alle woorden van x's en y's met evenveel x'en als y's. Bewijs met het duivenhokargument dat geen eindige automaat deze taal herkent.
+Een taal heeft alle woorden van x's en y's met meer x'en dan y's. Bewijs met het duivenhokargument dat geen eindige automaat deze taal herkent.
 
 ### Antwoord
 
 - (1) Stel dat er wel zo'n automaat is, met k toestanden. Neem k + 1 voorvoegsels: x, xx, xxx en zo verder.
-- (1) Twee ervan eindigen in dezelfde toestand: i keer x en j keer x, met i en j verschillend.
+- (1) Twee ervan eindigen in dezelfde toestand: i keer x en j keer x, met i kleiner dan j.
 - (1) Zet achter allebei i keer y. De automaat behandelt ze hetzelfde: allebei goed of allebei fout.
-- (1) Het eerste woord hoort bij de taal en het tweede niet. Dat is een tegenspraak, dus zo'n automaat bestaat niet.
+- (1) Het eerste woord heeft evenveel x'en als y's en hoort er niet bij, het tweede wel. Dat is een tegenspraak, dus zo'n automaat bestaat niet.
 
 ## B4.1-1 (T1, havo en vwo)
 

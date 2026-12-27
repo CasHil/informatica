@@ -17,7 +17,7 @@ print("Goede reis!")
 - (1) `Vertrek` en `om 9 uur` op twee regels, zonder aanhalingstekens. `Spoor 4` staat er niet, want dat is commentaar.
 - (1) Daarna een lege regel en `Goede reis!`.
 
-## D1.1-2 (T2, havo en vwo)
+## D1.1-2 (T1, havo en vwo)
 
 Python geeft deze melding en print niets:
 
@@ -158,13 +158,13 @@ Reken uit zoals Python het doet. Schrijf ook op of de uitkomst een heel getal of
 
 ## D1.4-2 (T2, havo en vwo)
 
-Een film duurt `minuten` minuten. Schrijf twee regels die in `uren` en `rest` zetten hoeveel hele uren en hoeveel losse minuten dat zijn. Schrijf op wat erin zit bij 200 minuten.
+Een bakker heeft `broodjes` broodjes. In een doos gaan er 12. Schrijf twee regels die in `dozen` en `rest` zetten hoeveel volle dozen en hoeveel losse broodjes dat zijn. Schrijf op wat erin zit bij 150 broodjes.
 
 ### Antwoord
 
-- (1) `uren = minuten // 60`
-- (1) `rest = minuten % 60`
-- (1) Bij 200: 3 en 20.
+- (1) `dozen = broodjes // 12`
+- (1) `rest = broodjes % 12`
+- (1) Bij 150: 12 en 6.
 
 ## D1.4-3 (I, havo en vwo)
 
@@ -173,7 +173,7 @@ Mila wil het gemiddelde van de cijfers 6 en 9 uitrekenen en schrijft `print(6 + 
 ### Antwoord
 
 - (1) Een gemiddelde ligt altijd tussen het laagste en het hoogste cijfer, dus tussen 6 en 9.
-- (1) Python deelt eerst: 9 / 2 is 4.5, en telt daar 6 bij op. Er moeten haakjes om `6 + 9`.
+- (1) Python deelt eerst: 9 / 2 is 4.5, en telt daar 6 bij op. De verbetering met haakjes hoeft er niet bij.
 
 ## D1.5-1 (T1, havo en vwo)
 
@@ -258,7 +258,7 @@ elif gewicht > 20:
     print("zwaar")
 ```
 
-De maker zegt: "Ik heb het getest met 3 kilo en het klopt." Beoordeel het programma. Leg uit welke labels nooit op het scherm komen en waarom.
+De maker zegt: "Ik heb het getest met 3 kilo en het klopt." Beoordeel het programma. Leg uit welke labels nooit op het scherm komen en waarom. Leg ook uit wat er mis is met de test en hoe je het programma verbetert.
 
 ### Antwoord
 
@@ -305,19 +305,19 @@ Je hebt 200 euro en legt elke maand 35 euro opzij. Je wilt een fiets van 480 eur
 ## D1.7-3 (I, havo en vwo)
 
 ```python
-n = 10
+n = 14
 while n != 0:
     print(n)
-    n = n - 3
+    n = n - 4
 ```
 
 Finn zegt: "`n` wordt steeds kleiner, dus de lus stopt vanzelf bij 0." Beoordeel wat Finn zegt en verander de voorwaarde zo dat de lus wel stopt.
 
 ### Antwoord
 
-- (1) Finn heeft ongelijk: `n` wordt 10, 7, 4, 1, −2 en zo verder.
+- (1) Finn heeft ongelijk: `n` wordt 14, 10, 6, 2, −2 en zo verder.
 - (1) `n` is nooit precies 0, dus `n != 0` blijft True.
-- (1) `while n > 0:`
+- (1) `while n > 0:`. Ook goed: `n >= 1` of `n >= 0`.
 
 ## D1.8-1 (T1, havo en vwo)
 
@@ -357,14 +357,14 @@ print("eind", totaal)
 Kies bij elk programma `for` of `while` en geef een reden.
 
 1. Een kok roert precies 40 keer.
-2. Een dobbelsteen rolt tot er een 6 komt.
-3. Een programma print de even getallen van 2 tot en met 100. Schrijf hier ook de `range` op.
+2. Een speler pakt kaarten tot hij een aas heeft.
+3. Een programma print de getallen 5, 10, 15 en zo verder tot en met 200. Schrijf hier ook de `range` op.
 
 ### Antwoord
 
 - (1) 1: `for`, want het aantal keren staat vooraf vast.
 - (1) 2: `while`, want je weet vooraf niet hoe vaak het nodig is.
-- (1) 3: `for`, met `range(2, 101, 2)`. Ook goed: een andere stop boven 100 en hoogstens 102.
+- (1) 3: `for`, met `range(5, 201, 5)`. Ook goed: een andere stop boven 200 en hoogstens 205.
 
 ## D1.9-1 (T2, havo en vwo)
 
@@ -450,19 +450,19 @@ Een klusser rekent 25 euro voor de rit en 40 euro per uur. Schrijf een functie `
 ## D1.11-3 (I, havo en vwo)
 
 ```python
-def btw(prijs):
-    print(prijs * 0.21)
+def fooi(bedrag):
+    print(bedrag * 0.1)
 
-totaal = 100 + btw(100)
+totaal = 60 + fooi(60)
 ```
 
-Lotte zegt: "Er komt 21.0 op het scherm, dus de functie werkt en `totaal` is 121." Beoordeel wat Lotte zegt.
+Lotte zegt: "Er komt 6.0 op het scherm, dus de functie werkt en `totaal` is 66." Beoordeel wat Lotte zegt en verbeter de functie.
 
 ### Antwoord
 
-- (1) `21.0` komt inderdaad op het scherm, maar de functie geeft niets terug.
-- (1) De aanroep levert `None` op, en 100 + `None` geeft een foutmelding. `totaal` krijgt dus geen waarde.
-- (1) Met `return prijs * 0.21` in plaats van `print` klopt het wel.
+- (1) `6.0` komt inderdaad op het scherm, maar de functie geeft niets terug.
+- (1) De aanroep levert `None` op, en 60 + `None` geeft een foutmelding. `totaal` krijgt dus geen waarde.
+- (1) Met `return bedrag * 0.1` in plaats van `print` klopt het wel.
 
 ## D1.12-1 (T1, havo en vwo)
 
@@ -602,7 +602,7 @@ print(beste)
 - (1) `beste` verandert alleen in ronde 3.
 - (1) De uitvoer is `15`.
 
-## D1.14-2 (T2, havo en vwo)
+## D1.14-2 (T1, havo en vwo)
 
 In `slaap` staan de uren slaap van een week, bijvoorbeeld `[8, 6, 7, 9, 5, 8, 10]`. Schrijf een lus die telt hoeveel nachten korter waren dan 7 uur, en print dat aantal één keer.
 
@@ -637,10 +637,10 @@ Wie heeft gelijk? Leg uit wat er bij de ander gebeurt.
 ## D1.15-1 (T1, havo en vwo)
 
 ```python
-woord = "banaan"
+woord = "kameel"
 uit = ""
 for teken in woord:
-    if teken != "a":
+    if teken != "e":
         uit = uit + teken
 print(uit)
 print(len(woord))
@@ -651,9 +651,9 @@ Schrijf de uitvoer op.
 
 ### Antwoord
 
-- (1) `bnn`
+- (1) `kaml`
 - (1) `6`
-- (1) `n`
+- (1) `m`
 
 ## D1.15-2 (T2, havo en vwo)
 
@@ -696,7 +696,7 @@ Een programma telt hoe vaak elke vogel gezien is. In `geteld` staat `{"merel": 3
 
 - (1) De sleutel `"specht"` bestaat nog niet, dus Python kan de oude waarde niet opzoeken (KeyError).
 - (1) `if vogel in geteld:` met daaronder de regel die er 1 bij telt.
-- (1) `else:` met `geteld[vogel] = 1`.
+- (1) `else:` met `geteld[vogel] = 1`. Ook goed voor deze twee punten: eerst `if vogel not in geteld:` met `geteld[vogel] = 0` en daarna 1 erbij, of `geteld[vogel] = geteld.get(vogel, 0) + 1`.
 
 ## D1.16-3 (R, havo en vwo)
 
@@ -792,7 +792,7 @@ Er komt niets op het scherm. Leg uit waarom en verbeter één regel.
 - (1) Aan het eind van de regel staat een regeleinde. In de lijst zit `"Eva\n"`, en dat is een andere tekst dan `"Eva"`.
 - (1) `gasten.append(regel.strip())`
 
-## D1.19-1 (T2, havo en vwo)
+## D1.19-1 (T1, havo en vwo)
 
 Een programma maakt een rooster voor corvee. Het leest de namen uit een bestand, verdeelt ze over vijf dagen en print het rooster. Verdeel dit in drie deeltaken met een werkwoord. Maak bij de middelste een functiekaart: naam, wat erin gaat en wat eruit komt.
 
@@ -811,7 +811,7 @@ Waarom begin je bij een groot programma met een voorlopige versie van elke funct
 - (1) Dan kun je het hoofdprogramma meteen uitvoeren en zien of de delen op elkaar passen.
 - (1) Daarna maak je één functie tegelijk af. Gaat er iets mis, dan weet je waar je moet zoeken.
 
-## D1.20-1 (T2, havo en vwo)
+## D1.20-1 (T1, havo en vwo)
 
 ```python
 a = 12
@@ -987,7 +987,7 @@ Roos zegt: "Er komt `False`, want alleen de fiets in noord is lek." Beoordeel wa
 
 ## D1.27-2 (T2, vwo)
 
-Een klasse `Orkest` heeft een attribuut `spelers`: een lijst met objecten. Elk object heeft een attribuut `aanwezig` (True of False). Schrijf een methode `aantal_aanwezig` van `Orkest` die teruggeeft hoeveel spelers er zijn.
+Een klasse `Orkest` heeft een attribuut `spelers`: een lijst met objecten. Elk object heeft een attribuut `aanwezig` (True of False). Schrijf een methode `aantal_aanwezig` van `Orkest` die teruggeeft hoeveel spelers aanwezig zijn.
 
 ### Antwoord
 
@@ -1035,11 +1035,11 @@ Sam zegt: "Er is een basisgeval, dus de functie stopt altijd." Beoordeel wat Sam
 
 ## D1.28-3 (I, vwo)
 
-Een map op een computer kan bestanden en andere mappen bevatten, en die mappen ook weer. Je wilt tellen hoeveel bestanden er in totaal zijn. Kies een lus of recursie en geef een reden. Noem ook een probleem waarbij je juist het andere kiest.
+In een stamboom heeft elke persoon een lijst met kinderen, en die kinderen hebben zelf ook weer zo'n lijst. Je wilt tellen hoeveel nakomelingen één persoon heeft. Kies een lus of recursie en geef een reden. Noem ook een probleem waarbij je juist het andere kiest.
 
 ### Antwoord
 
-- (1) Recursie: elke map in een map is hetzelfde probleem, maar kleiner, en je weet vooraf niet hoe diep het gaat.
+- (1) Recursie: de nakomelingen van een kind tellen is hetzelfde probleem, maar kleiner, en je weet vooraf niet hoe diep het gaat.
 - (1) Een lus past bij iets dat op een rij staat, bijvoorbeeld de getallen in een lijst optellen.
 
 ## D2.1-1 (T1, havo en vwo)
@@ -1063,7 +1063,7 @@ De nummers links horen niet bij het programma. Op welke regel begint het hoofdpr
 - (1) Regel 6. Bij regel 1 bewaart Python alleen de functie.
 - (1) `4`: 0 bij 4 minuten, 2 bij 15 en 2 bij 11.
 
-## D2.1-2 (I, havo en vwo)
+## D2.1-2 (T2, havo en vwo)
 
 ```python
 def f(a):
@@ -1154,7 +1154,7 @@ Wat moet er bij 5 kilometer uitkomen? Welke soort fout is dit? Verbeter de funct
 - (1) 13 euro.
 - (1) Een denkfout: er komt geen melding, maar de uitkomst klopt niet.
 - (1) `return 3 + 2 * km`
-- (1) Een andere afstand met een verwachting, bijvoorbeeld 0 km geeft 3, of 10 km geeft 23.
+- (1) Een andere afstand met een verwachting, bijvoorbeeld 0 km geeft 3, of 10 km geeft 23. Niet goed: 1 km, want daar geeft de foute functie ook 5.
 
 ## D2.2-4 (I, havo en vwo)
 
@@ -1172,7 +1172,7 @@ Een lift mag hoogstens 8 personen vervoeren. De functie `mag_omhoog(personen)` g
 ### Antwoord
 
 - (1) Gewoon: bijvoorbeeld 4 geeft True.
-- (1) De rand: 8 geeft True en 9 geeft False.
+- (1) De rand: 8 geeft True en 9 geeft False. Ook goed: 0 geeft True als een van de twee randgevallen.
 - (1) Ongeldig: bijvoorbeeld −3 geeft False.
 
 ## D2.3-2 (T2, havo en vwo)
@@ -1231,7 +1231,7 @@ Je past een programma van iemand anders aan. Zet deze stappen in de goede volgor
 - (1) Eerst de bestaande tests uitvoeren, dan een test schrijven voor de wens.
 - (1) Daarna één verandering doen, dan alle tests opnieuw uitvoeren.
 
-## D2.5-1 (I, havo en vwo)
+## D2.5-1 (T2, havo en vwo)
 
 Is dit herschrijven of een verandering van het gedrag? Geef bij elke een reden.
 

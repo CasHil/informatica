@@ -11,13 +11,13 @@ Scherm 1 heeft 20 blauwe knoppen en 1 gele knop. Scherm 2 heeft gele ronde knopp
 
 ## O1.1-2 (T2, havo en vwo)
 
-Op een formulier staat bij elk invulvak een label. Het label "Naam" staat precies halverwege tussen twee invulvakken. Leg met groeperen uit waarom dat verwart. Geef twee manieren om het te verbeteren.
+Op een menukaart staat bij elk gerecht een foto. Een foto staat precies halverwege tussen twee gerechten. Leg met groeperen uit waarom dat verwart. Geef twee manieren om het te verbeteren.
 
 ### Antwoord
 
-- (1) Wat dicht bij elkaar staat, zie je als één groep. Hier is niet te zien bij welk vak het label hoort.
-- (1) Het label dichter bij het eigen vak zetten.
-- (1) Bijvoorbeeld elk paar een eigen achtergrondkleur geven.
+- (1) Wat dicht bij elkaar staat, zie je als één groep. Hier is niet te zien bij welk gerecht de foto hoort.
+- (1) De foto dichter bij het eigen gerecht zetten.
+- (1) Bijvoorbeeld elk gerecht met zijn foto in een eigen kader zetten.
 
 ## O1.1-3 (I, havo en vwo)
 
@@ -104,7 +104,7 @@ Een app heeft drie teksten met deze contrastverhouding: titel 12 : 1, uitleg 3,8
 ### Antwoord
 
 - (1) De uitleg: 3,8 is lager dan 4,5.
-- (1) De tekst donkerder of de achtergrond lichter maken, zodat het verschil in helderheid groter wordt.
+- (1) Het verschil in helderheid groter maken, bijvoorbeeld donkerder tekst op een lichte achtergrond. Ook goed: de tekst groot maken, want voor grote tekst is de grens 3 : 1.
 
 ## O1.4-2 (T2, havo en vwo)
 
@@ -139,13 +139,13 @@ Bij welke beperking helpt elke aanpassing vooral: zien, horen, bewegen of denken
 
 ## O1.5-1 (T2, vwo)
 
-Iemand heeft het koud en zet de thermostaat op 30 graden, "dan wordt het sneller warm". De kachel staat gewoon aan of uit. Wat is het mentale model van deze persoon? Wat is het ontwerpmodel? Wat kan de thermostaat laten zien om de botsing te verkleinen?
+Iemand sluit op de telefoon de hele dag alle apps af, "dan gaat de batterij langer mee". De telefoon zet de meeste apps zelf stil zodra je ze niet gebruikt. Wat is het mentale model van deze persoon? Wat is het ontwerpmodel? Wat kan de telefoon laten zien om de botsing te verkleinen?
 
 ### Antwoord
 
-- (1) Mentaal model: de thermostaat werkt als een gaskraan. Hoger is meer warmte.
-- (1) Ontwerpmodel: de kachel gaat aan tot de ingestelde temperatuur is bereikt, altijd even hard.
-- (1) Bijvoorbeeld: "Verwarmt. Over 40 minuten is het 20 graden."
+- (1) Mentaal model: een app is als een lamp. Zolang je hem niet uitzet, kost hij stroom.
+- (1) Ontwerpmodel: de telefoon zet een app die je niet gebruikt zelf stil. Die kost dan bijna geen stroom.
+- (1) Bijvoorbeeld bij elke app in de lijst: "Staat stil, kost geen stroom."
 
 ## O2.1-1 (T2, havo en vwo)
 
@@ -180,12 +180,12 @@ Een testvraag luidt: "Is de app makkelijk?" Welke vier dingen ontbreken? Maak er
 
 ## O2.2-1 (T1, havo en vwo)
 
-Een tester geeft op de tien stellingen van de SUS deze antwoorden: 5, 1, 4, 2, 4, 1, 5, 2, 3, 1. Bij de oneven stellingen tel je het antwoord min 1, bij de even stellingen 5 min het antwoord. Het totaal gaat keer 2,5. Bereken de score.
+Een tester geeft op de tien stellingen van de SUS deze antwoorden: 4, 2, 5, 1, 3, 2, 4, 1, 5, 3. Bij de oneven stellingen tel je het antwoord min 1, bij de even stellingen 5 min het antwoord. Het totaal gaat keer 2,5. Bereken de score.
 
 ### Antwoord
 
-- (1) Oneven: 4 + 3 + 3 + 4 + 2 = 16. Even: 4 + 3 + 4 + 3 + 4 = 18.
-- (1) 34 · 2,5 = 85
+- (1) Oneven: 3 + 4 + 2 + 3 + 4 = 16. Even: 3 + 4 + 3 + 4 + 2 = 16.
+- (1) 32 · 2,5 = 80
 
 ## O2.2-2 (T1, havo en vwo)
 
@@ -241,12 +241,12 @@ Vier van de vijf testers zagen de knop "Volgende" niet. Die stond onder de rand 
 
 ## O2.3-3 (I, havo en vwo)
 
-Drie van de vier testers vonden de zoekbalk niet. In het verslag staat: "75 procent van onze gebruikers vindt de zoekbalk niet." Beoordeel dat. Hoe schrijf je het wel op?
+Twee van de vijf testers vonden de zoekbalk niet. In het verslag staat: "40 procent van onze gebruikers vindt de zoekbalk niet." Beoordeel dat. Hoe schrijf je het wel op?
 
 ### Antwoord
 
-- (1) Vier testers zijn te weinig om iets over alle gebruikers te zeggen.
-- (1) "3 van de 4 testers vonden de zoekbalk niet."
+- (1) Vijf testers zijn te weinig om iets over alle gebruikers te zeggen.
+- (1) "2 van de 5 testers vonden de zoekbalk niet."
 
 ## O2.3-4 (R, havo en vwo)
 
