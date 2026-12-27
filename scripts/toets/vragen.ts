@@ -15,6 +15,7 @@ export interface Oefentoets {
 const KOP = /^## ((?:[A-Z]\d|[SP]|UX\d)\.\d+)-(\d+) \((R|T1|T2|I), (havo en vwo|havo|vwo)\)$/
 const PUNT = /^- \((\d+)\) /gm
 const KEUZE = /^- [A-D]\. /gm
+const VERWIJZING = /\b(werkblad|instructiekaart|bijlage|vorige vraag)\b/i
 const GRENS = { minstens: 28, hoogstens: 32 }
 
 const isSoort = (s: string): s is Soort => (SOORTEN as readonly string[]).includes(s)
@@ -48,6 +49,7 @@ function vraagFouten(v: BankVraag, niveausVanLes: ReadonlyMap<string, readonly N
     ...(les ? [] : [`${v.id}: les ${v.les} bestaat niet`]),
     ...v.niveaus.filter((n) => les && !les.includes(n)).map((n) => `${v.id}: les ${v.les} is niet voor ${n}`),
     ...(v.vraag ? [] : [`${v.id}: er is geen vraag`]),
+    ...(v.vraag.match(VERWIJZING) ?? []).slice(0, 1).map((woord) => `${v.id}: "${woord}" ligt niet bij de toets. Zet in de vraag wat de leerling nodig heeft`),
     ...(v.punten >= 1 && v.punten <= 6 ? [] : [`${v.id}: een vraag levert 1 tot en met 6 punten op, hier ${v.punten}`]),
     ...keuzeFouten(v),
   ]
