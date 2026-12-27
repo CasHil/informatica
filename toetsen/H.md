@@ -9,7 +9,7 @@
 - (1) Schilderij: titel en jaar.
 - (1) Zaal: verdieping.
 
-## H1.1-2 (T2, havo en vwo)
+## H1.1-2 (T1, havo en vwo)
 
 "Een kok maakt veel gerechten, en aan één gerecht werken soms twee koks. Elk gerecht staat op één menukaart. Op een menukaart staan veel gerechten." Bepaal voor allebei de verbanden of het één-op-veel of veel-op-veel is. Leg uit hoe je dat ziet.
 
@@ -33,12 +33,12 @@ Wat is een entiteit?
 
 ## H1.1-4 (I, havo en vwo)
 
-"Bij een sportclub betaalt elk lid per activiteit." Een leerling maakt "betaald" een attribuut van Lid. Beoordeel dat. Waar hoort het gegeven wel bij?
+"In een restaurant geeft elke gast een cijfer aan elk gerecht dat hij eet." Een leerling maakt "cijfer" een attribuut van Gast. Beoordeel dat. Waar hoort het gegeven wel bij?
 
 ### Antwoord
 
-- (1) Niet goed: een lid doet meer activiteiten en kan de ene wel en de andere niet betaald hebben.
-- (1) Het hoort bij de combinatie van een lid en een activiteit: de deelname.
+- (1) Niet goed: een gast eet meer gerechten en kan elk gerecht een ander cijfer geven.
+- (1) Het hoort bij de combinatie van een gast en een gerecht: de beoordeling.
 
 ## H1.2-1 (T1, havo en vwo)
 
@@ -61,12 +61,12 @@ In een ER-diagram staat een lijn "schrijft" tussen Auteur en Boek. Bij Auteur st
 
 ## H1.2-3 (I, havo en vwo)
 
-Een leerling tekent een ER-diagram van een bibliotheek met de entiteiten Lid en Boek, en zet "datum uitgeleend" bij Boek. Leg uit waarom dat niet goed gaat en waar de datum wel bij hoort.
+Een leerling tekent een ER-diagram van een fietsverhuur met de entiteiten Klant en Fiets, en zet "datum verhuurd" bij Fiets. Leg uit waarom dat niet goed gaat en waar de datum wel bij hoort.
 
 ### Antwoord
 
-- (1) Een boek wordt vaak uitgeleend, dus één datum bij het boek is niet genoeg.
-- (1) De datum hoort bij de combinatie van een lid en een boek: de uitlening.
+- (1) Een fiets wordt vaak verhuurd, dus één datum bij de fiets is niet genoeg.
+- (1) De datum hoort bij de combinatie van een klant en een fiets: de verhuur.
 
 ## H1.3-1 (T1, havo en vwo)
 
@@ -77,17 +77,17 @@ In een model heeft een BUS (busnummer, aantal stoelen) veel ritten. Elke RIT (ri
 - (1) `bussen(busnummer, stoelen)` met `busnummer` als primaire sleutel, en `ritten(ritnummer, tijd, ...)` met `ritnummer` als primaire sleutel.
 - (1) De verwijzing `busnummer` staat in `ritten`, aan de kant van de N.
 
-## H1.3-2 (T2, havo en vwo)
+## H1.3-2 (T1, havo en vwo)
 
-Leerlingen kunnen op veel toernooien spelen, en op een toernooi spelen veel leerlingen. Van elke deelname wil je de plaats in de eindstand bewaren. Welke tabellen heb je nodig, met welke kolommen?
+Muzikanten kunnen in veel orkesten spelen, en in een orkest spelen veel muzikanten. Een muzikant bespeelt in elk orkest één instrument. Dat instrument wil je bewaren. Welke tabellen heb je nodig, met welke kolommen?
 
 ### Antwoord
 
-- (1) `leerlingen` en `toernooien`, elk met een eigen primaire sleutel.
-- (1) Een tussentabel, bijvoorbeeld `deelnames`, met verwijzingen naar allebei.
-- (1) De kolom `plaats` staat in de tussentabel, want die hoort bij de combinatie.
+- (1) `muzikanten` en `orkesten`, elk met een eigen primaire sleutel.
+- (1) Een tussentabel, bijvoorbeeld `plekken`, met verwijzingen naar allebei.
+- (1) De kolom `instrument` staat in de tussentabel, want die hoort bij de combinatie.
 
-**Veelgemaakte fout.** `plaats` bij de leerling zetten. Een leerling heeft op elk toernooi een andere plaats.
+**Veelgemaakte fout.** `instrument` bij de muzikant zetten. Een muzikant kan in elk orkest een ander instrument bespelen.
 
 ## H1.3-3 (R, havo en vwo)
 
@@ -100,6 +100,17 @@ Wanneer heb je een tussentabel nodig?
 ### Antwoord
 
 - (1) B
+
+## H1.3-4 (T2, havo en vwo)
+
+In een bedrijf heeft elke medewerker hoogstens één chef. Een chef is zelf ook een medewerker, en kan veel medewerkers onder zich hebben. Van elke medewerker bewaart het bedrijf een nummer en een naam. De directeur heeft geen chef. Schrijf één tabel op waarin je ook ziet wie de chef is van wie. Waarnaar verwijst de verwijzing? Waarom is een tweede tabel `chefs` met nummers en namen geen goed idee? Wat staat er bij de directeur?
+
+### Antwoord
+
+- (1) `medewerkers(nummer, naam, chefnummer)`, met `nummer` als primaire sleutel.
+- (1) `chefnummer` verwijst naar `nummer` in dezelfde tabel.
+- (1) Een chef is ook een medewerker, dus de naam zou dan op twee plekken staan.
+- (1) Bij de directeur is `chefnummer` leeg.
 
 ## H1.4-1 (T1, havo en vwo)
 
@@ -118,7 +129,7 @@ Welk feit staat op meer dan één plek? Wat gaat er mis als leverancier Boom ver
 - (1) Dat Boom in Tiel zit. Na een vergeten rij staan er twee plaatsen, en weet je niet welke klopt.
 - (1) Je weet ook niet meer dat Jansen bestaat en in Gouda zit.
 
-## H1.4-2 (T2, havo en vwo)
+## H1.4-2 (T1, havo en vwo)
 
 **uitjes**
 
@@ -155,7 +166,7 @@ Schrijf een opdracht die de tabel `films` maakt, met een filmnummer als primaire
 - (1) `CREATE TABLE films (film_id INTEGER PRIMARY KEY, titel TEXT, ...);`
 - (1) `cijfer REAL`
 
-## H1.5-2 (T2, havo en vwo)
+## H1.5-2 (T1, havo en vwo)
 
 De tabel `films` heeft de kolommen `film_id`, `titel` en `cijfer`. Iemand typt:
 
@@ -176,26 +187,26 @@ SQLite geeft een foutmelding. Wat gaat er mis? Schrijf de goede regel. Hoe contr
 De controle van verwijzingen staat aan.
 
 ```sql
-CREATE TABLE klassen (klas TEXT PRIMARY KEY);
-CREATE TABLE leerlingen (
+CREATE TABLE zalen (zaal TEXT PRIMARY KEY);
+CREATE TABLE films (
   nummer INTEGER PRIMARY KEY,
-  naam TEXT NOT NULL,
-  klas TEXT REFERENCES klassen(klas)
+  titel TEXT NOT NULL,
+  zaal TEXT REFERENCES zalen(zaal)
 );
-INSERT INTO klassen VALUES ('4A');
-INSERT INTO leerlingen VALUES (1, 'Sam', '4A');
+INSERT INTO zalen VALUES ('Blauw');
+INSERT INTO films VALUES (1, 'Storm', 'Blauw');
 ```
 
-Welke van deze opdrachten wordt geweigerd? Welke regel houdt de opdracht tegen?
+Welke van deze opdrachten worden geweigerd? Welke regel houdt elke opdracht tegen?
 
-1. `INSERT INTO leerlingen VALUES (2, 'Sam', '4A');`
-2. `INSERT INTO leerlingen VALUES (3, 'Noor', '5X');`
-3. `INSERT INTO leerlingen VALUES (1, 'Lina', '4A');`
+1. `INSERT INTO films VALUES (2, 'Storm', 'Blauw');`
+2. `INSERT INTO films VALUES (3, 'Eb', 'Rood');`
+3. `INSERT INTO films VALUES (1, 'Vloed', 'Blauw');`
 
 ### Antwoord
 
-- (1) 1 is goed: twee leerlingen mogen dezelfde naam hebben.
-- (1) 2 wordt geweigerd door de verwijzing: klas 5X bestaat niet.
+- (1) 1 is goed: twee films mogen dezelfde titel hebben.
+- (1) 2 wordt geweigerd door de verwijzing: zaal Rood bestaat niet.
 - (1) 3 wordt geweigerd door de primaire sleutel: nummer 1 is al gebruikt.
 
 ## H1.6-2 (I, havo en vwo)
@@ -250,7 +261,7 @@ Op een eiland zijn er veerboten van haven A naar B en C, van B naar C en van C n
 
 ## H2.1-3 (R, havo en vwo)
 
-Waaruit bestaat een document in een documentdatabase?
+Waaruit bestaat een document in een documentdatabase? Wat kan een waarde zijn, behalve een tekst of een getal?
 
 ### Antwoord
 
@@ -268,13 +279,13 @@ Een webwinkel bewaart elke bestelling als één document, met daarin het adres v
 
 ## H2.2-2 (T2, havo en vwo)
 
-Een school bewaart alle cijfers van alle leerlingen. Elk cijfer heeft een vak, een datum en een leerling. De school rekent veel gemiddelden uit en een fout cijfer is ernstig. Kies tabellen, documenten of een graaf. Geef twee redenen en noem een nadeel.
+Een energiebedrijf bewaart alle meterstanden van alle huizen. Elke meterstand heeft een getal, een datum en een huis. Het bedrijf rekent veel gemiddelden uit en een foute meterstand is ernstig. Kies tabellen, documenten of een graaf. Geef twee redenen en noem een nadeel.
 
 ### Antwoord
 
-- (1) Tabellen, met een reden: elk cijfer heeft precies dezelfde vakjes.
+- (1) Tabellen, met een reden: elke meterstand heeft precies dezelfde vakjes.
 - (1) Een tweede reden, bijvoorbeeld: tellen en gemiddelden uitrekenen gaat makkelijk, of de database bewaakt regels.
-- (1) Een nadeel, bijvoorbeeld: om alles van één leerling te zien, moet je tabellen koppelen met een `JOIN`.
+- (1) Een nadeel, bijvoorbeeld: om alles van één huis te zien, moet je tabellen koppelen met een `JOIN`.
 
 ## H2.2-3 (I, havo en vwo)
 
@@ -282,7 +293,7 @@ Een ontwikkelaar zegt: "In documenten staan nu eenmaal kopieën. Dat is niet erg
 
 ### Antwoord
 
-- (1) Het klopt als een gegeven bijna nooit verandert, bijvoorbeeld de titel van een film bij een recensie.
+- (1) Het klopt als een gegeven bijna nooit verandert, bijvoorbeeld de titel van een film bij een recensie. Ook goed: de kopie moet juist de oude waarde bewaren, zoals de betaalde prijs bij een bestelling.
 - (1) Het klopt niet als een gegeven vaak verandert, bijvoorbeeld een telefoonnummer. Dan vergeet je makkelijk een kopie en spreken gegevens elkaar tegen.
 
 ## H2.2-4 (R, havo en vwo)
@@ -304,7 +315,7 @@ Een theater heeft deze tabellen: `stukken(stuk_id, titel)`, `avonden(avond_id, d
 - (1) `JOIN kaarten ON kaarten.avond_id = avonden.avond_id`
 - (1) `WHERE stukken.titel = 'Momo';`
 
-## H2.3-2 (I, havo en vwo)
+## H2.3-2 (T1, havo en vwo)
 
 Een model van een sportdag heeft de tabellen `leerlingen(leerling_id, naam)`, `teams(team_id, teamnaam)` en `wedstrijden(wedstrijd_id, veld, tijd)`. De database moet zeggen in welk team een leerling zit. Elke leerling zit in één team. Leg uit waarom deze vraag niet lukt en verbeter het model.
 
@@ -315,12 +326,12 @@ Een model van een sportdag heeft de tabellen `leerlingen(leerling_id, naam)`, `t
 
 ## H2.3-3 (T1, havo en vwo)
 
-Een nieuwe database heeft de tabel `bestellingen`, die verwijst naar de tabellen `klanten` en `producten`. In welke volgorde zet je de eerste rijen erin? Leg uit waarom.
+Een nieuwe database heeft de tabel `reserveringen`, die verwijst naar de tabellen `gasten` en `kamers`. In welke volgorde zet je de eerste rijen erin? Leg uit waarom.
 
 ### Antwoord
 
-- (1) Eerst `klanten` en `producten`, daarna `bestellingen`.
-- (1) Een bestelling verwijst naar een klant en een product. Die moeten er al zijn, anders weigert de database de rij.
+- (1) Eerst `gasten` en `kamers`, daarna `reserveringen`.
+- (1) Een reservering verwijst naar een gast en een kamer. Die moeten er al zijn, anders weigert de database de rij.
 
 ## H2.4-1 (I, havo en vwo)
 
